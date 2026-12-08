@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · T06 and G90 · 8 December 2026 (Eastern)**
+**Project research index · T07–T11 and G90 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -12,6 +12,11 @@ The **primary hypothesis is that time emerges from physical events**. Distance m
 
 | Experiment | Result | Reproduction |
 |---|---|---|
+| [T11 · Two readings from one arrival distribution](../experiments/T11/T11_result.md) | Uniform, separately run probes agreed on narrow gated exposures. Full-collection phase and population required a spread of exposures in the timed model. | [Code and data](../experiments/T11/) · [Archive](../project/T11_arrival_distributions.zip) |
+| [T10 · The weak-probe limit](../experiments/T10/T10_result.md) | At gate 12 both A exposures were 0.847908 ℏ/J. Moving B’s contact gave 0.707580 and 0.191901 ℏ/J. | [Code and data](../experiments/T10/) · [Archive](../project/T10_weak_contact_exposure.zip) |
+| [T09 · A coupling symmetry that makes the probes track](../experiments/T09/T09_result.md) | Proportional contacts give Q_B = 1.5 Q_A. One site broke the relation by +0.054293 on the repeated-contact route. Four frozen checks missed. | [Code and data](../experiments/T09/) · [Archive](../project/T09_common_contact_profile.zip) |
+| [T08 · The same pair with a reversible receiver](../experiments/T08/T08_result.md) | At the fixed gate A read +0.398609 and +0.340591. None of the 28 gate and length combinations retained the original A match. | [Code and data](../experiments/T08/) · [Archive](../project/T08_finite_receiver_transfer.zip) |
+| [T07 · Matching A after separate calibration](../experiments/T07/T07_result.md) | At exact A = 1/5 on two route families, B differs by at least 0.064425. Isolated calibration predicted +0.297465 for both. | [Code and data](../experiments/T07/) · [Archive](../project/T07_matched_probe_routes.zip) |
 | [T06 · A finite carrier at reunion](../experiments/T06/T06_result.md) | Adding one empty site changed the two source-relative phase readings from +0.32108 and +0.32795 to +0.18172 and +0.11979. Conventional timed propagation gave the same full collected state. | [Code and data](../experiments/T06/) · [Archive](../project/T06_finite_carrier_reunion.zip) |
 | [T05 · Preparing clock correlations locally](../experiments/T05/T05_result.md) | Starting from an energy-product state, two calibrated contacts generated 90.61% and 59.19% clock-conditioned signal contrast. Reversing contact order gave 78.08% and zero. A pulse model agrees at resonance; a detuned wait is observable. | [Code and data](../experiments/T05/) · [Archive](../project/T05_local_clock_preparation.zip) |
 | [G90 · Clock readings at reunion](../experiments/G90/G90_result.md) | At 0.6c a modeled light clock counted 10 at home and 8 on the traveler. A second, massive clock counted 12 and 9. A competing massive-clock law matched rest calibration and gave a different held-out moving reading. The causal joins and affine null rails were supplied. | [Code and data](../experiments/G90/) · [Archive](../project/G90_reunion_join.zip) |
@@ -25,7 +30,9 @@ The **primary hypothesis is that time emerges from physical events**. Distance m
 | [T02 · Scalar propagation on an event order](../experiments/T02/T02_result.md) | The known causal-set Green function matched flat 1+1 ensemble benchmarks. Two six-event intervals with nine comparable pairs gave exact responses −1/4 and +1/8 at the same coupling. Higher-order relations mattered. | [Code and data](../experiments/T02/) · [Archive](../project/T02_causal_scalar.zip) |
 | [T03 · Causal growth across scales](../experiments/T03/T03_result.md) | A constant growth probability calibrated at 48 events failed both geometric transfers and predicted the wrong sign for both scalar probes at 108 events. | [Code and data](../experiments/T03/) · [Archive](../project/T03_causal_growth.zip) |
 
-**Next primary time test.** After separate rest calibrations, use the first probe to infer an interval and predict the second probe on held-out routes. Search for a pair matched on A and separated on B. Test whether that comparison survives in a finite reversible receiver. T06 assumes a graph, quantum Hamiltonian and absorbing port.
+[T07–T11 comparison and verification](T07-T11.md) · [Archive checksums](T07-T11_checksums.sha256)
+
+**Next primary time test (T12).** Fix the finite receiver and its gate first. Use A alone to select two new route settings, lock the settings and B forecast, and score B. This distinguishes loss of the old pair from restoration of a single-valued relation on this receiver. Preserve A’s second quadrature and population to show which additional information a richer reader could use.
 
 ## G86 · A downstream commit can survive a later reflection
 

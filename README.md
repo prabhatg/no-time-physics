@@ -6,7 +6,7 @@ This project tests whether time emerges from local events and material records. 
 - [Live evidence index](docs/evidence.md)
 - [Event, field and geometry experiments](docs/evidence.md#new-experiments-on-event-records-field-response-and-causal-growth)
 - [Reader overview](docs/overview.md)
-- [Latest time experiment and replay](experiments/T06/README.md) · [T06 result](experiments/T06/T06_result.md)
+- [Five clock experiments, T07–T11](docs/T07-T11.md) · [Exact matched-route test](experiments/T07/T07_result.md) · [Latest experiment and replay](experiments/T11/README.md)
 - [G86 report](experiments/G86/G86_result.md) and [replay instructions](experiments/G86/README.md)
 - [G85 report](experiments/G85/G85_result.md) and [replay instructions](experiments/G85/README.md)
 - [Project files](project/) and [import manifest](docs/import-manifest.json)
@@ -19,7 +19,7 @@ Run these commands from the repository root. See the experiment's environment.tx
 
 ```sh
 python3 tools/collateral.py verify
-bash experiments/T06/replay.sh
+for id in T07 T08 T09 T10 T11; do bash experiments/$id/replay.sh; done
 ```
 
 The manifest records the storage paths for every archive. For example, gentle_push_experiment.zip is stored as numbered parts. To recreate the verified original outside the checkout, run:

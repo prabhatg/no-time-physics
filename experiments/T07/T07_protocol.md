@@ -1,0 +1,24 @@
+# T07 · Separate calibration and a matched pair of routes
+
+Frozen before computing any new route or calibration output. This is a design for the inherited T06 ensemble, in units J=ℏ=1. The null is one interval inferred solely from the signed source–A quadrature, with the rest-calibrated B response on every route. Different R1 and R2 B readings at the same A also challenge an arbitrary single-valued B(Q_A). A's other observable components are retained and may differ. The hidden evaluator knows the route settings. Neither interval inference nor the B forecast uses them.
+
+## Independent rest responses
+
+Prepare |S> anew for each separate two-level rest comparison with j=A,B. With only one local exchange active, the pulse Hamiltonian is g_j(|S><j|+h.c.). Supply three externally labeled rest pulse durations u=0, 1/4, 1/2 in ℏ/J. Estimate each positive exchange rate separately from its simulated Q_j at 1/4 using the rising branch; validate on the other two calibrations. Observe Q_j=−2 Im ρ[j,S], X_j=2 Re ρ[j,S], and population p_j. No route contributes a calibration datum. On the common rising branch, u=asin(Q_A)/(2g_A), B predicts sin(2g_B u). The common injective range is 0≤u≤π/(4 max(g_A,g_B)). The global branch choice is supplied. Both target matches at Q_A=1/5 have the same preregistered forecast. Compare against exp(−iH_j u) for rest evolution.
+
+## Geometry and selection
+
+Use the static T06 finite carrier, incoherent absorbing port κ=1, resonant contact strengths g_A=2/3 and g_B=1, launch |0,S>, collection at junction 1. Only the undirected hopping from launch to the first site of the upper arm is changed from −1 to −v. No route mixture, timed switch, disorder or stochastic seed is used. Each arm contains exactly one A and one B. Enumerate these ordered arm pairs in the stated order:
+
+1. (AB, AB.), (AB, .BA), (BA, BA.), (BA, .AB), (AB, .AB), (BA, .BA), (AB, A.B), (BA, B.A)
+2. If needed, append the Cartesian product of upper words (AB., A.B, .AB, BA., B.A, .BA) and lower words (AB, BA). Then append the Cartesian product of those same six upper words with the six lower words in the same order.
+
+T06's six released geometries at v=1 constitute inherited comparisons. For all new roots require |v−1|>0.0001. Test v=0.30,0.35,…,2.00 in that order. For each topology score Q_A only, retaining its grid; find the first strict sign change around 1/5, bisect to width <2e−13. Discard roots near v=1 and continue through crossings, then templates. Select the first qualifying crossing per template; stop after two distinct arm pairs. If fewer than two qualify, the matched comparison fails. Do not change target, bank or order. Freeze both route controls and the calibration-only B prediction in the selection routine before scoring either route's B. Below any pole or loss of continuity the brackets are only numerical matches; evaluate stability locally. No assumption that the complete A reduced state matches.
+
+## Scores and checks
+
+Primary: both |Q_A−0.20|<1e−9, |Q_B(R1)−Q_B(R2)|>0.02, at least one absolute calibrated B forecast error >0.01. Keep negative outcomes. A positive single-contact control is the isolated rest calibration for each material. Blank arms with the selected topology lengths and v have zero excited populations and phases (tolerance 1e−9). Compare against independently assembled conventional propagation exp(Kt) and integrated finite-window port flux out to t=65536 ℏ/J, taking the largest absolute complex matrix-entry discrepancy <1e−7. Preserve complete unnormalized 3×3 matrices, both signed quadratures per material, populations, mass, trapped launch norm, and refinement brackets. Check delivered plus trapped mass, Hermiticity, positivity, and rest fit to 1e−9. Report actual residuals and benchmark misses.
+
+An optional conditioning bound checks the extension from bracketed near-matches to mathematical roots. For stable full K, solve K†P+PK=−I and require P>0 and small residual. With c=||P||/(1−residual), the trace-norm inverse for Hermitian forcing is bounded by c. For |δv|≤bracket width, 2c|δv|<1 keeps K stable and bounds the change in the integrated launch density by 2c|δv| ||X||₁/(1−2c|δv|), where X is the full Lyapunov solution. The unit-norm port quadrature and κ=1 then bound the variation of Q_B when complete collection holds. Binary64 residuals are diagnostics; any absence of formally certified interval arithmetic must be labeled. Show the two A-bracketing signs with resolvable magnitude using a wider bracket if needed. Stated thresholds are dimensionless and deterministic.
+
+The graph, relative strengths, phase orientation, one-excitation preparation, ideal asymptotic sink, supplied ℏ/J and timed rest pulses are all model inputs. The benchmark tests the same dynamics. The result addresses a scalar reader in this apparatus and does not independently yield physical elapsed time.
