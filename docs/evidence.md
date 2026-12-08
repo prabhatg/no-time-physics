@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · through T131 and G195 · 8 December 2026 (Eastern)**
+**Project research index · through T134 and G197 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -10,7 +10,21 @@ Project instructions for recovering experiments, preserving new results, and res
 
 ## Current handoff for the next run
 
-[Batch 42](B42.md). On an encounter-driven apparatus, let exchanged momentum and stored energy determine the next contact. Carry independently built clocks with rest frequencies in a measured 1:2 ratio. Test the common-interval phase constraint in each reunion bin, alongside independently measured distance, work, missed returns and a randomized memory-erasure control. [Theory through B42](theory-after-B42.md) · [B-series history](B-series-status.md)
+[Batch 43](B43.md). Find an independent physical reason for two materials to acquire the same phase per exchange, and test distance with a second probe on the latched rod network. [Theory through B42](theory-after-B42.md) · [B-series history](B-series-status.md)
+
+## B43 · Collisions choose the next encounter for two running clocks
+
+A carrier trades momentum with a finite shuttle. Its outgoing momentum selects the next local port, while the shuttle retains its new state for the next visit. A classical rotor and a quantum doublet record those exchanges until a finite home detector reads them. A second material with the same short calibration and an independently measured rod test what the clocks establish about time and distance.
+
+| Experiment | Held result | Reproduce |
+|---|---|---|
+| [T132 · Two clocks at routed reunions](../experiments/T132/result.md) | Finite stores passed 120/120 eligible rotor, doublet and exchange readings, with largest complex error 0.006242. Resetting the stores failed 96/120. | [Files](../experiments/T132/README.md) · [ZIP](../project/T132_experiment.zip) |
+| [T133 · Testing for a common elapsed phase](../experiments/T133/result.md) | The strong-impulse rival preserved the 1:2 short calibration and violated the marginal compatibility bound in all 40 eligible bins. The extra joint reading tests lock on individual histories. | [Files](../experiments/T133/README.md) · [ZIP](../project/T133_experiment.zip) |
+| [T134 · Encounter or independent trigger](../experiments/T134/result.md) | Matching the trigger-count distribution left a 0.216890 difference in the violet route’s pooled doublet reading. | [Files](../experiments/T134/README.md) · [ZIP](../project/T134_experiment.zip) |
+| [G196 · Work and missed home visits](../experiments/G196/result.md) | On violet, encounter arming cost 2.299745 work units per launch and missed 1.507071 home entries per launch. Reset heat was 2.193806. | [Files](../experiments/G196/README.md) · [ZIP](../project/G196_experiment.zip) |
+| [G197 · A reversible material rod](../experiments/G197/result.md) | A home-activated brace reduced the mean violet rod reading from 3 to 1.922142 bond placements at identical carrier records. | [Files](../experiments/G197/README.md) · [ZIP](../project/G197_experiment.zip) |
+
+[Archive checksums](B43_checksums.sha256) · [Clean replay and history checks](replay/B43.jsonl) · [Verification program](replay/verify_archive.py)
 
 ## B42 · Two cosmic clocks, an independent ruler and an astronomical time delay
 

@@ -1,5 +1,9 @@
 # Physics areas, measurements and supplied laws
 
+## B43 · Collisions choose the next encounter for two running clocks
+
+The traveling clocks are driven by local momentum exchanges that also determine their next encounter. An impulse-sensitive material can pass the short calibration and violate a common elapsed-phase law. A physical latch changes the independent rod reading at identical clock and detector records. [Methods, readings and assumptions](B43.md)
+
 ## B42 · Two cosmic clocks, an independent ruler and an astronomical time delay
 
 The same local expansion-scale calibration drives finite material-clock transport, synthetic drift, ruler angles and lens delays under specified gravity and matter laws. A public stellar clock and galaxy-clustering ratio test different combinations of them. Recoil/QED and bound nuclear matter have separate quantitative empirical benchmarks. [Updated theory and next tests](theory-after-B42.md) [Methods, readings and assumptions](B42.md)

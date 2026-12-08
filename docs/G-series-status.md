@@ -1,5 +1,7 @@
 # Where the G-series stands
 
+Current coverage extends through G197. [Latest five-study batch](B43.md) · [All numbered batches](B-series-status.md) · [Live evidence](evidence.md)
+
 Batch 11 covers [G116](../experiments/G116/result.md), [G117](../experiments/G117/result.md). [Finite emitters, recoil and moving mirrors](B11.md)
 
 Batch 10 covers [G113](../experiments/G113/result.md), [G114](../experiments/G114/result.md), [G115](../experiments/G115/result.md). [Signal propagation, clock drift and large-scale observations](B10.md)

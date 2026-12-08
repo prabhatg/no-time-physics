@@ -1,6 +1,6 @@
 # Research goal
 
-Develop and test a candidate unified theory of physics in which time emerges from local physical events and their dependencies. The primary test is whether one dynamics predicts compatible readings from independently constructed clocks across held-out interactions and paths, without a fundamental elapsed-time input. Distance may also emerge. Test that hypothesis independently and identify any spatial geometry assumed in a time experiment. Keep the scientific paper on hold. The public repository is the home of the research record. Scheduled runs have been canceled.
+Develop and test a candidate unified theory of physics in which both time and distance emerge from local physical events, their dependencies and material records. The primary test is whether one dynamics predicts compatible readings from independently constructed clocks across held-out interactions and paths, without a fundamental elapsed-time input. Test emergent distance with an independently calibrated spatial instrument. Identify any geometry, length or temporal scale assumed by either instrument. Keep the scientific paper on hold. The public repository is the home of the research record. Scheduled runs have been canceled.
 
 ## What would count as progress
 

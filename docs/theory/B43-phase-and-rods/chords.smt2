@@ -1,0 +1,23 @@
+(set-logic QF_NRA)
+; Two roots lo<0<hi of the intersection quadratic obey lo*hi=-R.
+; The endpoint probabilities are (-lo)/(hi-lo) and hi/(hi-lo).
+(declare-fun lo () Real)
+(declare-fun hi () Real)
+(declare-fun R () Real)
+(assert (< lo 0))
+(assert (> hi 0))
+(assert (= (* lo hi) (- R)))
+(push)
+(assert (not (= (+ (* (- lo) hi) (* hi lo)) 0)))
+(check-sat)
+(pop)
+(push)
+(assert (not (= (+ (* (- lo) hi hi) (* hi lo lo)) (* R (- hi lo)))))
+(check-sat)
+(pop)
+; Covariance determinant algebra used by the disk characterization.
+(declare-fun v () Real)
+(declare-fun w () Real)
+(declare-fun c () Real)
+(assert (not (= (- (* (+ v w) (+ v w)) (* (- v w) (- v w)) (* 4 c c)) (* 4 (- (* v w) (* c c))))))
+(check-sat)
