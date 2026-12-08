@@ -1,0 +1,33 @@
+# G65 · Finite clock energy and a latency that imitates the gravity signal
+
+**Two memories agreed on the clock count in more than 99.9% of launches, even when a real difference in their response rates reproduced the proposed gravity contrast.** A guide-free model with unequal memory rates matched the signed differential on the calibration source. Changing the source coupling, with the two memory rates fixed, separated the predictions by 2.152×10⁻⁵ in the stipulated probe units.
+
+## A clock can run down
+
+The finite clock starts with N independent energy stores. Each decay emits .05 energy into an accounted output channel and advances the count once. With n decays recorded, remaining energy is (N−n)×.05 and exported energy is n×.05. The local decay rate is (N−n)α, where α=.075 matches G64's initial .30 rate at N=4. This is a supplied Markov law, with energy accounting for every value of n. Clocks of different size change both the available energy and the initial decay rate at fixed α. No elapsed-time display controls the end of a trial. Once the source clicks, each flag travels to its own receiver, and each receiver latches the clock on its own local transition.
+
+For emitter coupling .25, the short path and two rate-200 memories, the probabilities of at least four ticks at the first port were 0, .222451 and .862998 for 2, 4 and 8 charged stores. The G64 Poisson counter at optical capture gave .496096. Its sampling event precedes propagation and memory response, so this number is a baseline with a different read event. At N=4 the two memory counts agreed on .999486 of launches.
+
+The joint law follows from one exponential race for the first memory. With rates μ₁ and μ₂, its waiting time is exponential with rate μ₁+μ₂, the first port is independent of that time, and its identity probabilities are μ₁/(μ₁+μ₂) and μ₂/(μ₁+μ₂). Conditional on this event the other memory waits an additional exponential time at its own rate. For a column-vector clock generator Q, an independent rate-μ wait applies μ(μI−Q)⁻¹. The product and transpose constructions in the archive retain both ports' individual count values. The induced marginals agree with separate resolvent calculations to 2.23×10⁻¹⁶. The primary program compared the optical first-capture law against positive quadrature for all three clock sizes, with maximum discrepancy 4.92×10⁻¹⁴.
+
+Multiplying all optical, memory and clock rates by s and reducing the flight time by s leaves the count pair law unchanged. This follows by substituting u=st in all dwell distributions and holding Q times the flight time fixed. At fixed geometry and flag speed, flight time cannot be absorbed by this rate change. Doubling the rates while keeping the short path fixed changed at least one N=4 joint probability by .05437. The data can thus constrain clock rates relative to the supplied flight duration. The spatial route duration and conversion between distance and flight time were inputs.
+
+## Why agreement on counts is weak evidence for matching latencies
+
+At link .25, short-path, support .45, the matched memories with guide-sensitive gains predicted a difference of −2.34345×10⁻⁵. The guide-free setting with rates 200 and 100 already produced +3.70402×10⁻⁵ from response timing. Reversing which port waited longer reversed that universal difference. Rate 20 generated a larger mismatch, and also shifted the sign of the guide contribution in one orientation because that receiver sampled a later retarded state. The long path produced zero guide contribution in the whole grid, though a small universal timing difference could persist.
+
+A separately frozen follow-up fit guide-free rates (122.40843, 200) on the one short-path differential. This matched it within 3×10⁻¹⁹. The corresponding joint N=4 histograms have total variation distance .00027921. Their count agreement probabilities are .9992846 and .9994863. Thus observing that the memories agree almost always leaves a small difference in the joint count distributions and room for a large difference in the gravity differential. At held-out link .40 the matched guide model predicted −3.62657×10⁻⁶ and the fitted latency model predicted −2.51444×10⁻⁵. This discrimination assumes exponential latencies that stay fixed under the source intervention and the previously supplied retarded potential. A free timing response for each source would defeat this fixed-rate comparison.
+
+## Flag energy and recoil
+
+Each launch with capture draws .20 energy from a supplied reservoir for two opposite flag momenta of magnitude .10 in units c=1. At each receiver an incoming flag leaves .07 in the stored rest energy and generates a collinear outgoing quantum. For a receiver initially at rest with mass M, incident energy E and stored gap Δ, squaring its final four-momentum gives the outgoing energy
+
+    e = [2M(E−Δ)−Δ²] / [2(M+E(1−s_in s_out))].
+
+The longitudinal recoil magnitude was .070245 for a forward outgoing quantum or .129172 for a backward one. The corresponding kinetic energies were .000245 and .000828. The eventwise energy residual was below 2.5×10⁻¹⁶ and momentum closed by construction. The kinematic calculation uses the standard relativistic energy and photon momentum conservation used in Compton scattering, with different prepared initial and final rest masses. The outgoing direction probabilities, memory waiting law, and routing are supplied. [OpenStax, Compton scattering benchmark](https://openstax.org/books/university-physics-volume-3/pages/6-3-the-compton-effect)
+
+The optical and support benchmark from G64 is isolated from these new reservoirs. The code carries clock and flag energy ledgers and an independently calculated receiver recoil, while the retarded potential still contains only the G64 source and support terms. There is no stress tensor or feedback of the flag reservoir, emitted clock energy, and readout recoil in that potential. Markov clocks, ideal count latches, geometric delays and continuous quantum evolution remain model inputs. The test uses no empirical observations.
+
+## Evidence and next comparison
+
+All 261 primary numerical decisions passed. The archive includes the joint counts and signed probe readouts, energy and recoil records, both prospective protocols, the parent benchmark code, the matched counterexample, and the independent numerical checks. No random draws were used. G66 should put the clock and flag energy into competing source budgets and vary their geometry independently of the primary guide. A matched clock-only run and a reversal of the flag momentum can test whether those apparatus sources obscure the held-out contrast.

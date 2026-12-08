@@ -1,0 +1,215 @@
+# Physics without fundamental time
+
+**Project research index · mechanical distance checkpoint G19 · 7 December 2026 (Eastern)**
+
+This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
+
+Project instructions for recovering experiments, preserving new results, and resuming the research are in [AGENTS.md](AGENTS.md).
+
+## G19 · can mechanical response identify unloaded span?
+
+Twelve paired rods had identical linear dynamics and spans differing by 32.1% to 74.0%. A nonlinear estimator from terminal force and extension recovered all 36 homogeneous fixed-shape specimens after one calibration. A change of force-law shape preserved both measured coefficients yet changed the span. Each of 12 shape changes and 12 mixed chains failed the 1% span criterion. The coordinate, displacement standard and potential family were supplied. [Report](rod_span_G19.md) · [Protocol, code, measurements and checks](G19_rod_span.zip).
+
+**Next G20.** Can a second propagating field resolve G19’s equal-response rods after a single reference calibration? Compare a field coupled only to site order and stiffness with a locally coupled field sensitive to the bond state. Withhold equilibrium positions and lengths from the reader. Use direct length-dependent transit as an imposed benchmark, disclose every spatial or time scale in the simulator, and test the surviving rule under a changed source before interpreting it as gravitational geometry.
+
+## G18 · wave delay and static extension of the same material
+
+At low frequency the calibrated readouts agreed on all 16 uniform chains and all 16 disordered chains after the mass order was reversed. The zero-frequency group delay with identical leads is (Z C + M/Z)/2. Total mass M and terminal compliance C can therefore produce agreement despite local mismatch. Doubling only mass or stiffness failed every comparison, as did putting two routes in parallel. [Report](common_dynamics_G18.md) · [Protocol, code, 384 observations and checks](G18_common_dynamics.zip).
+
+**G19 protocol, now executed.** Withhold each specimen’s unloaded span. Test whether restoring-force measurements distinguish rods with the same linearized dynamics but different equilibrium lengths.
+
+## G17 · independently measured distance ratios
+
+Matched echo and spring ratios agreed on 24/24 isolated routes. A stiffness-only perturbation broke agreement on all 24, and adding parallel routes independently broke it even with the original link law. Gating both probes to the original route restored agreement. A separate weighted commute statistic reproduced mechanical compliance under the known network identity. [Report](distance_probes_G17.md) · [Protocols, code and data](G17_distance_probes.zip).
+
+**G18 protocol, now executed.** Test whether two responses of a common dynamical link state can generate compatible distance ratios after one shared calibration, without imposing reciprocal stiffness by hand.
+
+## G16 · sourced curvature and path length
+
+The local elliptic conformal benchmark passed all ten nonzero finest-grid checks. The on-site rule missed four of ten. A separately frozen absolute test handled exact symmetry nulls. Adding a harmonic boundary field preserved the continuum curvature measure K dA and shifted a dimensionless right-to-left path-length ratio from 1 to 1.14335. [Report](sourced_curvature_G16.md) · [Protocols, code and results](G16_sourced_curvature.zip).
+
+**G17 protocol, now executed.** Withhold edge lengths and compare distance ratios from two independent interaction probes under one shared reference calibration. Test the effect of changing an interaction without changing connectivity.
+
+## G15 · localized curvature benchmark
+
+Two fixed interior windows on positive and negative curvature benchmarks passed all eight finest comparisons on regular and jittered meshes. Worst relative error was 0.0085%. Identical connectivity with flat lengths gave zero curvature to roundoff. Uniform edge rescaling preserved the integrated deficit. [Report and limits](localized_curvature_G15.md) · [Frozen protocol, code and results](G15_localized_curvature.zip).
+
+**G16 protocol, now executed.** Test a fixed interior curvature observable on a sourced benchmark with independently predicted curvature, state which parts of the source-to-geometry map are supplied, and compare multiple source profiles.
+
+## G14 · boundary response under simplicial subdivision
+
+Refining one or all five daughter cells gave 0/12 within 10% of the coarse interior curvature slope in each comparison. The two affine boundary response directions agreed with the analytic massless scalar derivative to 3.0×10⁻¹² relative. The interior change canceled against the exterior-angle term to 1.03×10⁻¹⁴, as expected from flat vacuum stationarity. The massive scalar retained a nonzero flat displacement load. [Report](subdivision_G14.md) · [Protocol, code and data](G14_subdivision.zip).
+
+**G15 protocol, now executed.** Measure curvature against a common interior averaging region under shape-controlled spatial refinement. Compare against an independent continuum reference.
+
+## G13 · curvature across massive matter discretizations
+
+All nine matched linear and quadratic scalar pairs missed the 10% curvature agreement threshold, while the held-out scalar boundary responses agreed within 0.0151%. At a shared vertex the degree change altered projected integrated curvature slopes by at most 0.192%. Switching the vertex at fixed degree altered the slopes by 10.68%–46.47%. [Comparison and limitations](curvature_consistency_G13.md) · [Frozen protocols, code and raw results](G13_curvature_consistency.zip).
+
+**G14 protocol, now executed.** Test actual geometric refinement at matched boundaries. Compare a common boundary geometric response with interior curvature and control for the choice of vertex sampling.
+
+## G12 · massive scalar refinement and stationary geometry
+
+Quadratic matter elements improved the vertex-force norm in 39/40 cases but met the frozen tenfold target in 0/40. Choosing flat vertices by stationarity of the matter action and conditioning the coupled solve gave 22/22 full solutions at weak coupling, with nonzero hinge curvature. At the stronger coupling the supplemented solve passed 21/22. Two linear-element flat starts had no converged root. [Report](matter_refinement_G12.md) · [Frozen protocol, scripts and results](G12_matter_refinement.zip).
+
+**G13 protocol, now executed.** Compare the curvature and matter response across discretizations on a matched boundary, and test how much the results depend on the branch selected by the interior vertex equation.
+
+## G11 · stationarity in all edge directions
+
+The massive scalar load obstructed regular weak-source branches through all 20 prescribed flat patches for both profiles. The remaining gradient after the normal solve agreed with the leading projected matter load. The massless control passed first-order compatibility. [Derivation and scope](stationarity_G11.md) · [Protocol, code and 240 rows](G11_stationarity.zip).
+
+**G12 protocol, now executed.** Refine the massive scalar mesh and test whether the action selects a stationary vertex on the flat family before solving the curved equations.
+
+## G10 · stationary scalar matter on the G09 patch
+
+Two massless affine profiles sourced the curvature-sensitive direction in all 40 cases. The largest load fraction along flat vertex moves was 4.20×10⁻¹⁴. Massive scalar and spoke-spring controls failed the displacement test in all cases. The projected weak-source response agreed with the Hessian prediction to 7.98×10⁻⁷ relative or better. Euclidean actions and edge scales were supplied. [Report](matter_G10.md) · [Protocol, code and data](G10_matter.zip).
+
+**G11 protocol, now executed.** Test massive scalar mesh refinement and the full coupled stationary equations beyond the one-direction solve.
+
+## G09 · intrinsic curvature on a four-dimensional Euclidean patch
+
+Moving an interior vertex on 20 irregular flat subdivisions kept all hinge deficits below 6.0×10⁻¹⁵ radians. Increasing one squared spoke length by 0.1% produced a peak deficit of 0.00155–0.01058 radians in every case. An independent distance test reproduced all 80 classifications. The flat action Hessian had four displacement nulls and rank one. The Euclidean lengths and Regge action are supplied. [Checkpoint report](edge_curvature_G09.md) · [Frozen inputs, code, matrices and reproducibility map](G09_edge_curvature.zip).
+
+**G10 protocol, now executed.** Test whether stationary scalar matter loads respect the four displacement nulls and excite the independent curvature-sensitive direction, with broken-coupling and weak-source controls.
+
+## G08 · flat mesh deformation and receiver delays
+
+The sheared mesh reproduced the scalar phase delay within 0.033% at the finest resolution, and permuting the site labels preserved both full detector traces. Uncorrected logical weights missed the physical delay by 24.53%. On a separately frozen mixed deformation the scalar delay agreed within 0.0104% but pure-gauge and divergence residuals remained 0.004086 and 0.001280. Flatness, volume and a Cartesian transport frame were supplied. [Primary and supplementary results](deformed_mesh_G08.md) · [Code, protocols and 18 detector traces](G08_deformed_mesh.zip).
+
+**G09 protocol, now executed.** Test exact flat-mesh vertex-displacement cancellation for local edge lengths and angle deficits, with a non-coordinate perturbation control and explicit dimensional scope.
+
+## G07 · gauge constraints and propagation on a local lattice
+
+Centered and staggered tensor differences both preserved the G06 identities and retained two polarizations at the tested nonzero wavevectors. The centered stencil concealed seven extra static momentum zeros; a local transverse kick excited the extra low-frequency branch. Staggering removed these zeros and matched the chosen matter dispersion. Grid intervals, metric and coordinate redundancy remain inputs. [Report and formal checks](lattice_G07.md) · [Frozen protocol, real-space tests and data](G07_lattice_experiment.zip).
+
+**G08 protocol, now executed.** Test a deformed flat mesh against pure relabeling, with independent matter-wave delays, gauge residuals, and explicit accounting of volume and transport inputs.
+
+## G06 · static exchange and tensor consistency
+
+In the frozen class of five local two-derivative tensor terms, the divergence identity and gauge invariance leave one operator up to overall strength. Exact constrained inversion gives the GR trace coefficient ½ before scoring. A single dust calibration gives the null-probe exchange and all three radiative tests exactly. A fourth-derivative counterexample preserves the massless radiation pole but changes finite-momentum exchange. [Conditional derivation and controls](consistency_G06.md) · [Symbolic solver, archived predictions and reproduction map](G06_operator_experiment.zip).
+
+**G07 protocol, now executed.** Test whether a local event discretization respects both identities, has a shared propagation cone and avoids spurious low-energy sectors. State which ingredients of the geometric and gauge structure were inserted.
+
+## G05 · spherical and quadrupole radiation
+
+Removing one quarter of the four-dimensional stress trace failed all eight spherical tidal nulls and fourteen of sixteen quadrupole comparisons. In this family the extra transverse breathing term vanishes for every conserved source only at the Einstein trace-reversal coefficient of one half. The labeled Einstein control passed 24/24, and a silent model failed every quadrupole test. Two favorable views hid the primary rule's error. [Manuscript section and derivation](tensor_radiation_G05.md) · [Pre-score commitments, predictions, code and reproduction map](G05_tensor_radiation.zip).
+
+**G06 protocol, now executed.** Test whether local operator consistency fixes this coefficient, and test the static and radiative responses under one normalization. Record any dependence on imposed spacetime symmetries and gauge redundancy.
+
+## G04 · spherical source dynamics
+
+A conserved spherical redistribution coupled to a scalar wave changed the exterior supported-clock ratio in six of six mass–frequency configurations. A static redistribution canceled exactly. Source reaction closed the discrete energy ledger to 2.79×10⁻¹³ of the initial excitation; it did not remove the outgoing monopole. The GR spherical-vacuum clock ratio is constant. [Derivation, source model and controls](spherical_source_G04.md) · [Pre-score commitments, 21 histories, code and reproduction map](G04_spherical_source.zip).
+
+**G05 protocol, now executed.** Test suppression of monopole radiation together with survival of physical quadrupole modes for a locally conserved stress-energy source. Compare polarizations and tidal observables with a labeled linearized-GR benchmark.
+
+## G03 · shared electric binding and wave transport
+
+The same electric coefficient entered a Coulomb ruler and a propagating transverse mode. With electric loading alone, the fine-grid clock exponent was 1.99944–1.99976, the bound ruler expanded, and the bending coefficient was 1.00001–1.00003 versus 4 in weak GR. A magnetic adjustment restored bending while preserving both material failures. The positive control requires jointly specified electric, magnetic and matter couplings. [Report and analytic scalings](shared_field_G03.md) · [Protocol, source, predictions and controls](G03_shared_field.zip).
+
+**G04 protocol, now executed.** Test causal response to conserved spherical source redistribution, with an explicit energy ledger and weak-GR vacuum exterior as benchmark. Track whether the candidate emits a physical monopole signal.
+
+## G02 · spatial response of bound matter
+
+Weighting every local interaction by the source-dependent clock rate leaves the bound-state wavefunctions unchanged. Coulomb and harmonic devices reproduced 18/18 clock shifts and 0/18 GR ruler responses. A unitary dilation produces identical local spectra but either sign of length response. Independently changing the photon law is required to change the asymptotic bending angle. The next checkpoint should couple static binding and propagating waves through one independently frozen local interaction. [Derivation and controls](ruler_checkpoint_G02.md) · [Predictions, code and reproducibility map](G02_ruler_experiment.zip).
+
+## G01 · finite receiver and weak gravity
+
+Fast memory recovered 11/13 held-out pushed laps. With source-mass changes, the candidate reproduced the leading clock shift and radial tidal stretch, but only half the bending of light. A spatial-response control kept the clock ratios fixed while varying the leading bending coefficient from 2 to 4. G01 is complete. G02 below the project introduction tests that spatial response with independent bound rulers. [Experiment report](event_clock_gravity_report.md) · [Code and raw data](event_clock_gravity_experiments.zip) · [Result figure](event_clock_gravity_results.png).
+
+## Finite mirror and local memory · checkpoint M01
+
+The partner readout reached 99% quiet capture on 1/9 finite-mirror configurations and 0/9 with additional memory dephasing. One oscillator period restored unit capture in the coherent control. Mirror-state distinguishability survives the photon-bin eraser. The optical energy ledger and receiver bandwidth remain open. [Manuscript section and derivation](mirror_checkpoint.md) · [Frozen protocol, code, raw data and reproduction map](mirror_M01.zip).
+
+**Original protocol for G01, now executed.** Test source-mass changes against weak-GR supported-clock ratios and free-fall relative acceleration on held-out configurations. Record interval calibration, geometric inputs, source law and coupling universality. Recovery of the 3+1 Einstein equations remains open.
+
+## Manuscript and experimental evidence
+
+- [Finite-source experiment report](source_wave_report.md), [Sources, raw data and certificates](source_wave_experiment.zip), [Derivation and bounds](recoil_coherence_note.md) and [Result figure](source_wave_results.png) document the test of a local quantum emitter, the paid-marker control, and the consequences of losing its escaping photon.
+
+- the held paper derives the order-only identifiability bound, reviews exact conserving quantum dynamics and compares physical clock readings.
+- [Previous control-pulse experiment](pulse_area_control_report.md) and [reproducible control-pulse experiment](pulse_area_control_experiment.zip) cover four local control contacts, actual motion, finite reserves, branch records and finite waveforms.
+- [Verification catalog](physics_evidence_catalog.zip) includes stable file identities, versions, byte sizes, SHA-256 digests, archived member hashes and independent replays.
+- [Historical reconstruction supplement](historical_reproduction_supplement.zip) preserves 67 additional distinct files, including four early model scripts and their associated figures where available. Its manifest maps all 1,842 nonempty earlier scientific working paths examined to matching archived bytes.
+
+## Results that should survive any rewrite of the paper
+
+| Claim | Evidence | Limits or falsifying control |
+|---|---|---|
+| A local matter–flux unitary can conserve a specified energy and Gauss operators exactly. | 90-state dressed Hamiltonian, 144 off-diagonal energy entries, four zero commutators. [Code and proofs](exact_quantum_event_experiment.zip) | Changing to the bare energy gives nonzero commutators. The result depends on the chosen Hamiltonian. |
+| Heterogeneous clocks can agree during a relativistic trip. | 119.236 material cycles and 119.340 optically predicted matter cycles at the finest primary reunion. [Clock comparison](roundtrip_clock_report.md) | Fractional phase and complete native counts have different errors. The flat geometry and coupling laws are inputs. |
+| The same dependencies and local records admit different proper-length ratios. | Exact targets 3/5 and 3/4, 1,671 identically ordered bulk events, identical local orbital records. [Construction](local_matter_clock_report.md) | Independent information fixing volume or material scales can distinguish the two models. |
+| A controlled interaction density can act as a statistical interval reference. | Eight conserved charges on eight 0.8c flights and 16 realizations per flight gave 128/128 predictions within 1% of both device readings. [Counts and controls](conserved_collision_reference_report.md) | Halving the exchange probability or redistributing inlet flux gave 0/96 in each intervention. |
+| Two-sided signals reconstruct individual clock readings on recovered materials. | Four readings at once passed 336/336 on the production mesh and 335/336 on the finer mesh. [Paired optical evidence](opposite_pulse_report.md) | Five percent one-side erasure gave 0/96. An additional local boost defeats the one-sided comparison. |
+| Finite detectors can distinguish reversals and recover quantitative paths with different success rates. | Four-contact detector 102/128 accelerated laps at 0.1%, matched square 61/128. [Latest evidence](pulse_area_control_report.md) | On resonance, orthogonal branch records lower excitation to 3/8. The finite-wave calculation gives 65.05% excitation for a 1% relative shift. |
+| Finite-source recoil can make an emission bin distinguishable. | Coherent 83/128, four-rotation 102/128, same-bin pair 19/128 on the main suite. [Finite-source experiment report](source_wave_report.md) | Exact common-bin emission and an inaccessible partner give quiet capture 0.284992. Under fixed bin marginals, 99% common-bin probability bounds matched capture by 0.376052. [Derivation and bounds](recoil_coherence_note.md) |
+
+## Current research sequence
+
+Test the next physical receiver with a finite recoiling mirror and a local quantum memory that can recover the forward photon. The quiet return spacing is 1/39 of the direct spacing. Reuse the stress and fresh suites, pay for capture, storage, readout and mirror recoil, and compare committed estimates before revealing mechanical paths. The companion note gives exact bounds when the partner is inaccessible. A separate on-shell cascade can test how much path information survives even after final momentum has returned to zero.
+
+On the geometry branch, directly compare two candidate local volume standards under independent source and density interventions. Keep the 3/5 versus 3/4 witness as a mandatory conceptual control for any new universal order-only claim. Extend successful rules to transverse directions and curvature and compare independently computed redshift and reunion ratios. Gauge constraints, causal order, density, universal coupling and dynamical gravity are separate evidentiary steps.
+
+For each new experiment record the input assumptions, a quantitative prediction, controls, frozen cases, run results, failure cases, reproducible files and outstanding limitations. The twelve hourly follow-ups are scheduled from 10:13 p.m. Eastern on 6 December to 9:13 a.m. Eastern on 7 December 2026. Future executions and findings should be logged when they occur.
+
+## Experiment archive directory
+
+The entries below cover 45 historical experiment packages and the two subsequent control-pulse and finite-source packages. Titles come from their internal readme files. All earlier project files, including 25 standalone reports and the figures, are listed individually in the verification catalog. The audit retrieved and checked all 101 original project files, then verified five additional earlier archives. All 2,704 file entries in those 45 historical archives passed decompression and checksum inspection. Two archived physics checks were rerun. The archive audit does not imply scientific replication of all 45 experiments.
+
+### Local quantum dynamics and clock calibration
+
+- [Exact quantum conservation on a graph of local events](exact_quantum_event_experiment.zip)
+- [Can transferred energy predict a quantum clock phase?](relational_energy_phase_experiment.zip)
+- [A matter–field comparison triggered by local returns](autonomous_matter_field_probe.zip)
+- [Can exchanging one excitation give two probes a common phase?](two_probe_excitation_exchange.zip)
+- [Can two clocks keep agreement after exchange-driven adjustment?](exchange_feedback_and_separation.zip)
+- [Identifying a three-excitation interaction from exchange failures](three_excitation_exchange_experiment.zip)
+- [Can clock B discover an unknown interaction order?](blind_interaction_order_experiment.zip)
+- [Two clocks on three event paths](three_route_clock_experiment.zip)
+
+### Bound clocks, recoil and round trips
+
+- [Recoiling trap with two co-located clocks](recoil_clock_experiment.zip)
+- [Multiple local readouts of one recoiling quantum clock](recoil_readout_check.zip)
+- [A closed recoil trip for two event-based clocks](closed_clock_trip.zip)
+- [Longer coasts, recoil and local conservation](coast_recoil_experiment.zip)
+- [Electric backreaction on an event lattice](electric_backreaction_experiment.zip)
+- [Two clocks carried by a bound field](bound_field_clock_experiment.zip)
+- [Clocks that push back on their carrier](reciprocal_clock_backreaction.zip)
+- [Joint recurrence of a wall and a quantum field](joint_clock_recurrence.zip)
+- [Does a weaker excitation make a better matter clock?](weak_excitation_clock_experiment.zip)
+- [A local matter detector that rejects the static zero mode](local_mode_detector_experiment.zip)
+- [Does the push start the clock?](single_level_matched_coast.zip)
+- [Accelerating a single-level clock gently to 0.8c](gentle_push_experiment.zip.parts)
+- [A ticking two-level clock on a round trip to 0.8c](gentle_roundtrip_experiment.zip)
+- [What does the clock at home read at reunion?](reunion_event_counts.zip)
+
+### Irregular networks, matter and interval standards
+
+- [Predicting the reunion ratio from an irregular event network](irregular_event_reunion_experiment.zip)
+- [A two-level matter clock on irregular causal edges](local_matter_clock_experiment.zip)
+- [A self-binding pair of clock sites on an irregular event network](self_binding_clock_experiment.zip)
+- [Does a moving clock keep its rate when conserved quanta take different routes?](quantum_medium_reunion_experiment.zip)
+- [How gently must a moving clock turn?](turnaround_sweep_experiment.zip)
+- [Can a faster material bond keep pace with light during a 0.8c reversal?](fast_bond_experiment.zip)
+- [A packet-driven clock through a 0.8c reversal](packet_collision_clock_experiment.zip)
+- [Electrical binding of an event clock through a 0.8c reversal](electric_material_clock_experiment.zip)
+- [Can a vibration of charged matter keep pace with light?](intrinsic_vibration_clock_experiment.zip)
+- [Can charged layers keep an uncorrected vibration clock in step with light?](finite_charge_layer_clock_experiment.zip)
+- [A charged clock held together by passive bonds](passive_bond_clock_experiment.zip)
+- [Can an irregular event network predict a passive clock’s reunion reading?](event_network_clock_experiment.zip)
+- [Can conserved local exchanges supply a volume standard?](conserved_collision_reference_experiment.zip)
+
+### Finite emitters, readout and detector dynamics
+
+- [Can finite, recoiling emitters establish a common event density?](recoiling_emitter_experiment.zip)
+- [A cavity width selected by local charge balance](charge_bound_emitter_experiment.zip)
+- [Can a mobile charged material recover its density and keep a clock calibration?](mobile_charge_material_experiment.zip)
+- [Thermal light trapped in a clock reference](thermal_reabsorption_experiment.zip)
+- [Can matter decide when to release a clock signal?](local_release_experiment.zip)
+- [Opposite pulses from one recoiling clock reference](opposite_pulse_experiment.zip)
+- [Measuring an emitter’s path through a radiation-pressure kick](impulse_path_experiment.zip)
+- [Can a recoiling clock decide when to report its own motion?](surprise_push_experiment.zip)
+- [A clock with a finite-mass recoil sensor](finite_sensor_experiment.zip)
+- [Can a two-level absorber read a recoiling clock?](two_level_absorber_experiment.zip)
+- [A finite control pulse for a recoiling clock detector](pulse_area_control_experiment.zip)
+- [Sources, raw data and certificates](source_wave_experiment.zip) — finite quantum source, paired recoil and receiver addressing.
