@@ -1,5 +1,9 @@
 # Physics areas, measurements and supplied laws
 
+## B39 · How much clock memory can a home observer recover?
+
+Two locally measured return lengths identify adjacent persistence on the registered clock apparatus. The remaining phase ambiguity can survive even complete ordered-triple probabilities in a broader stationary source class. Reversible rod placements independently test the shortcuts present in the longer bond network. [Methods, readings and assumptions](B39.md)
+
 ## B38 · A shared redshift calibration tested with clocks, echoes, rods and massive probes
 
 A point redshift transferred to two extended clocks under a specified static metric. Echoes respond to the product of spatial and photon factors. A separately calibrated ruler and timed massive probes distinguished the two supplied worlds. The calculation uses a fixed time coordinate, static source, matter couplings and length calibration. [Theory and remaining gaps](theory-after-B38.md) [Methods, readings and assumptions](B38.md)

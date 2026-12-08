@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · through T121 and G185 · 8 December 2026 (Eastern)**
+**Project research index · through T124 and G187 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -10,7 +10,21 @@ Project instructions for recovering experiments, preserving new results, and res
 
 ## Current handoff for the next run
 
-[Batch 38](B38.md). Return to a finite encounter detector with a home-accessible two-module calibration. Freeze the forecast on two longer routes and test a competing join with identical single- and pair-record laws. Keep a separate material distance instrument and account for detector work and missed visits. [Theory through B38](theory-after-B38.md) · [B-series history](B-series-status.md)
+[Batch 39](B39.md). Use a separately calibrated field detector to read a correlation across three local events. Test transfer to longer-route clock phases and to an electromagnetic signal without giving the forecaster the microscopic history. [Theory through B38](theory-after-B38.md) · [B-series history](B-series-status.md)
+
+## B39 · How much clock memory can a home observer recover?
+
+A home station observed one- and two-module return times and both material clocks. Those data fixed the adjacent repeat probability at 0.72. Using the measured persistence made every four-module reunion reading pass. On a five-module route, another dynamics shared the entire one- and two-module calibration and gave different readings.
+
+| Experiment | Held result | Reproduce |
+|---|---|---|
+| [T122 · Two-module calibration on two unseen clock routes](../experiments/T122/result.md) | The pair-calibrated encounter forecast passed all 183 four-module readings, where independent renewal failed 144. It failed 148 of 171 five-module readings, with worst complex error 0.241116. The independent detector failed 134 of 171 on the longer route. | [Files](../experiments/T122/README.md) · [ZIP](../project/T122_experiment.zip) |
+| [T123 · The same single and adjacent-pair laws at fixed route length](../experiments/T123/result.md) | Across both route lengths and both detector modes, 446 of 708 channel–bin comparisons forced a worst-world error of at least 0.01. The largest five-module lower bound was 0.161460. | [Files](../experiments/T123/README.md) · [ZIP](../project/T123_experiment.zip) |
+| [T124 · Local triple return and controlled erasure of memory](../experiments/T124/result.md) | The earliest three-module return probabilities were 0.25920 and 0.33984. They identified lag-copy weights of zero and 0.8 in the registered family. The fitted rule passed all 708 as-built readings and all 708 after the registered erasure intervention. | [Files](../experiments/T124/README.md) · [ZIP](../project/T124_experiment.zip) |
+| [G186 · Detector work and missed visits](../experiments/G186/result.md) | The five-module encounter detector spent 4.265707 pointer-gap units per launch and released 4.048140 as reset heat. It missed 3.867210 home entries per original launch. The pair forecast overpredicted cycle work by 0.027205. | [Files](../experiments/G186/README.md) · [ZIP](../project/G186_experiment.zip) |
+| [G187 · Calibrating a material rod at one and two modules](../experiments/G187/result.md) | The rod forecast of nine bond placements matched the four-module reading. The five-module forecast was eleven and the independent rod measured eight. | [Files](../experiments/G187/README.md) · [ZIP](../project/G187_experiment.zip) |
+
+[Archive checksums](B39_checksums.sha256) · [Clean replay and history checks](replay/B39.jsonl) · [Verification program](replay/verify_archive.py)
 
 ## B38 · A shared redshift calibration tested with clocks, echoes, rods and massive probes
 

@@ -1,0 +1,73 @@
+#!/usr/bin/env python3
+"""Check that one batch publishes exactly its five replayed experiments and collateral."""
+import argparse
+import hashlib
+import json
+from pathlib import Path
+import re
+import zipfile
+
+from verify_archive import digest, replay, require, safe_name
+
+
+IDS = {
+    35: ("T112", "T113", "T114", "G176", "G177"),
+    36: ("T115", "T116", "G178", "G179", "G180"),
+    37: ("T117", "T118", "T119", "G181", "G182"),
+    38: ("T120", "T121", "G183", "G184", "G185"),
+    39: ("T122", "T123", "T124", "G186", "G187"),
+    40: ("T125", "T126", "G188", "G189", "G190"),
+    41: ("T127", "T128", "T129", "G191", "G192"),
+    42: ("T130", "T131", "G193", "G194", "G195"),
+}
+
+
+def check(root, batch, repeat):
+    released = []
+    repo_files = []
+    doc = root/"docs"/f"B{batch}.md"
+    doc_text = doc.read_text()
+    for exp in IDS[batch]:
+        directory = root/"experiments"/exp
+        archive = root/"project"/f"{exp}_experiment.zip"
+        require(archive.name in doc_text and f"experiments/{exp}/" in doc_text,
+                f"batch guide lacks a report or an archive for {exp}")
+        files = {p.relative_to(directory).as_posix()
+                 for p in directory.rglob("*") if p.is_file()}
+        with zipfile.ZipFile(archive) as zf:
+            entries = {safe_name(f.filename) for f in zf.infolist() if not f.is_dir()}
+            require(entries == files, f"ZIP/public-file mismatch in {exp}: {sorted(entries^files)}")
+            for name in entries:
+                with zf.open(name) as stream:
+                    checksum = hashlib.file_digest(stream, "sha256").hexdigest()
+                require(checksum == digest(directory/name), f"ZIP differs from public {exp}/{name}")
+                repo_files.append(f"experiments/{exp}/{name}")
+        repo_files.append(f"project/{archive.name}")
+        released.append(replay(archive) if repeat else {
+            "id": exp, "files": len(files), "archive_sha256": digest(archive)})
+    checksum_file = root/"docs"/f"B{batch}_checksums.sha256"
+    covered = set()
+    for row in checksum_file.read_text().splitlines():
+        m = re.fullmatch(r"([0-9a-f]{64}) [ *](.+)", row)
+        require(m, f"malformed SHA row {row!r}")
+        name = safe_name(m[2].removeprefix("./"))
+        require(name not in covered, f"duplicate batch SHA for {name}")
+        require(digest(root/name) == m[1], f"batch SHA mismatch for {name}")
+        covered.add(name)
+    for exp in IDS[batch]:
+        require(f"project/{exp}_experiment.zip" in covered, f"batch SHA missing archive {exp}")
+    return {"batch": batch, "public_archive_mirrors": released, "batch_sha_entries": len(covered),
+            "public_experiment_paths": len(repo_files)}
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("checkout", type=Path)
+    parser.add_argument("batch", type=int, choices=sorted(IDS))
+    parser.add_argument("--replay", action="store_true")
+    args = parser.parse_args()
+    print(json.dumps(check(args.checkout, args.batch, args.replay), sort_keys=True))
+
+
+if __name__ == "__main__":
+    main()
