@@ -1,10 +1,14 @@
 # Physics without fundamental time
 
-**Project research index · through T54 and G117 · 8 December 2026 (Eastern)**
+**Project research index · through T56 and G120 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
 Project instructions for recovering experiments, preserving new results, and resuming the research are in [AGENTS.md](../AGENTS.md). [Quantum physics in the experiments](quantum-evidence.md)
+
+## Current handoff for the next run
+
+[Batch 12](B12.md). Compare the two rest-calibrated quantum bands on the same moving event joins, then test the sensitivity of their rates to a sudden reversal.
 
 ## New experiments on event records, field response and causal growth
 
@@ -12,6 +16,11 @@ The **primary hypothesis is that time emerges from physical events**. Distance m
 
 | Experiment | Result | Reproduction |
 |---|---|---|
+| [G120 · Can an echo centroid reveal a split reflector?](../experiments/G120/result.md) | At unit detector width a centered return had stamp variance 1. Equal returns at offsets ±2 kept the mean zero and raised variance to 5. A single broadened Gaussian of variance 5 would also fit that variance, but gives fourth moment 75 versus 43 in the two-return data. | [Code and data](../experiments/G120/) · [Archive](../project/G120_experiment.zip) |
+| [T56 · Reading a marked return through a quantum eraser](../experiments/T56/result.md) | At zero delay and zero phase the two marker bins gave bright fractions 0 and 1. Each accepted half of the launches. Discarding the marker gave 0.5. At delay 2 each selected bin retained only 0.135335 fringe visibility. | [Code and data](../experiments/T56/) · [Archive](../project/T56_experiment.zip) |
+| [G119 · Two-photon timing with a frequency mismatch](../experiments/G119/result.md) | A frequency offset of two bandwidth units at zero delay gave 0.316060 opposite-port coincidences per pair. A unit delay at zero detuning gave the same result. A zero-delay frequency calibration matters for ranging with this single reading. | [Code and data](../experiments/G119/) · [Archive](../project/G119_experiment.zip) |
+| [T55 · Reabsorption with a mismatched returning packet](../experiments/T55/result.md) | With exact mode overlap the two phase settings reproduced T54’s source survival of 0.0784 and 1. At delay 3 they gave 0.404497 and 0.414735. The source still had the same one-contact emission probability. Almost 0.3600 of the total preparation occupied an orthogonal return mode before recontact. | [Code and data](../experiments/T55/) · [Archive](../project/T55_experiment.zip) |
+| [G118 · Can one mode filter tell early from late?](../experiments/G118/result.md) | At unit bandwidth the nominal filter accepted 0.367879 for either a +1 or −1 delay, down from 1 at zero delay. Timing magnitude transfers under this calibration, but the sign is unobservable with this filter alone. | [Code and data](../experiments/G118/) · [Archive](../project/G118_experiment.zip) |
 | [T54 · One source encounters its own packet again](../experiments/T54/result.md) | Reencountering the same source gave phase-dependent survival ranging from 0.0784 to 1 after two contacts. A single excitation produced zero double clicks even across repeated encounters. | [Code and data](../experiments/T54/) · [Archive](../project/T54_experiment.zip) |
 | [G117 · Separate turnaround delay from coordinate distance](../experiments/G117/result.md) | Two resolved colors identified distance and a shared mechanical wait in the chosen frame. Independently adjustable mirror waits at distance 9.5 reproduced both station echoes from distance 10. | [Code and data](../experiments/G117/) · [Archive](../project/G117_experiment.zip) |
 | [T53 · What recoil records about an interference clock](../experiments/T53/result.md) | Equal deposited kick energy produced visibilities 0.02992 and 0.94664 at two pointer widths. Reversing the kick recovered coherence when no other mark survived. | [Code and data](../experiments/T53/) · [Archive](../project/T53_experiment.zip) |
