@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · through T159 and G222 · 8 December 2026 (Eastern)**
+**Project research index · through T161 and G225 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -10,7 +10,21 @@ Project instructions for recovering experiments, preserving new results, and res
 
 ## Current handoff for the next run
 
-[Batch 53](B53.md). Use the measured signed two-impulse response to motivate a third-contact intervention. Test whether a bounded memory rule can jointly predict future clock readings and the directed marker response across unused layouts. [Theory through B50](theory-after-B50.md) · [B-series history](B-series-status.md)
+[Batch 54](B54.md). Independently measure the spatial deposition and pulse history of a source and the relative response of two probe materials. Then predict both reunion quadratures, a matter-wave fringe and independent spatial and tidal readings on unused routes without a fresh conversion. [Theory through B54](theory-after-B54.md) · [B-series history](B-series-status.md)
+
+## B54 · A shared source calibration tested by quantum, mechanical and thermal matter
+
+The exact G217 short meter record is transferred to a separate weak-field tabletop model. Atom interferometry, a driven mechanical oscillator and an optical clock, an elastic instrument and a finite thermal bath see the resulting source through different couplings. A separate astronomical and nuclear comparison and a real laboratory gravity comparison anchor the model’s units and limitations.
+
+| Experiment | Held result | Reproduce |
+|---|---|---|
+| [T160 · Closed-path matter-wave phase from a calibrated source](../experiments/T160/result.md) | The matched source and response laws passed 8/8 per world; crossed laws passed 1/8. The baseline atom phases were +0.22738 and −0.17264 rad. | [Files](../experiments/T160/README.md) · [ZIP](../project/T160_experiment.zip) |
+| [T161 · Driven oscillator and optical clock](../experiments/T161/result.md) | Matching response laws passed 10/10 per world. The near baseline optical differential phase was −0.7959 nrad, below the 0.01 raw fringe tolerance, so only the ideal signed diagnostic resolves it. | [Files](../experiments/T161/README.md) · [ZIP](../project/T161_experiment.zip) |
+| [G223 · Elastic length, period and optical echo](../experiments/G223/result.md) | Matched models passed 8/8 per world. Near-source baseline changes were +3.5624 nm in length, −53.2797 ns in period and +23.7658 as in the optical round trip. | [Files](../experiments/G223/README.md) · [ZIP](../project/G223_experiment.zip) |
+| [G224 · Finite-bath response to changing gravitational energy](../experiments/G224/result.md) | The two matched finite-bath models passed 15/16 and 13/16. The near baseline heat variance was predicted as 5.90151 and measured as 5.92055, missing the fixed 0.01 bound. | [Files](../experiments/G224/README.md) · [ZIP](../project/G224_experiment.zip) |
+| [G225 · Independent SI gravity instruments](../experiments/G225/result.md) | The selected HUST time-of-swing and MAGIA atom-interferometer measurements differ by 2.29 combined standard deviations, outside the registered two-sigma criterion. The difference cannot identify its physical origin. | [Files](../experiments/G225/README.md) · [ZIP](../project/G225_experiment.zip) |
+
+[Archive checksums](B54_checksums.sha256) · [Clean replay and history checks](replay/B54.jsonl) · [Verification program](replay/verify_archive.py)
 
 ## B53 · Two independent carriers meet a receiver that chooses which contact to serve
 

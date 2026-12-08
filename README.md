@@ -3,10 +3,11 @@
 This project tests a candidate unified theory in which time and distance both emerge from local events and material records. Clock agreement is the primary test. An independent spatial instrument tests distance on the same preparation wherever possible. Each experiment identifies the clocks, spatial structure and physical laws still supplied by its simulator.
 
 - [Research goal](RESEARCH_GOAL.md)
-- [Current theory and measured benchmarks](docs/theory-after-B50.md) · [B-series history](docs/B-series-status.md)
-- [Theory checkpoint through B46](docs/theory-after-B46.md) · [Theory checkpoint through B42](docs/theory-after-B42.md) · [Theory checkpoint through B38](docs/theory-after-B38.md) · [Theory checkpoint through B34](docs/theory-after-B34.md) · [Theory checkpoint through B30](docs/theory-after-B30.md) · [Earlier theory checkpoint through B26](docs/theory-after-B26.md)
+- [Current theory and measured benchmarks](docs/theory-after-B54.md) · [B-series history](docs/B-series-status.md)
+- [Theory checkpoint through B50](docs/theory-after-B50.md) · [Theory checkpoint through B46](docs/theory-after-B46.md) · [Theory checkpoint through B42](docs/theory-after-B42.md) · [Theory checkpoint through B38](docs/theory-after-B38.md) · [Theory checkpoint through B34](docs/theory-after-B34.md) · [Theory checkpoint through B30](docs/theory-after-B30.md) · [Earlier theory checkpoint through B26](docs/theory-after-B26.md)
 - [Live evidence index](docs/evidence.md)
 - [Physics areas, measurements and open questions](docs/physics-areas.md)
+- [A shared source calibration tested by quantum, mechanical and thermal matter](docs/B54.md) · [Five experiment archives](docs/B54_checksums.sha256)
 - [Two independent carriers meet a receiver that chooses which contact to serve](docs/B53.md) · [Five experiment archives](docs/B53_checksums.sha256)
 - [Two short flux measurements calibrate a finite-energy quantum circuit](docs/B52.md) · [Five experiment archives](docs/B52_checksums.sha256)
 - [One short gravity meter predicts clocks, rods and radar on two new layouts](docs/B51.md) · [Five experiment archives](docs/B51_checksums.sha256)

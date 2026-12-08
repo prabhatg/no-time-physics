@@ -1,0 +1,22 @@
+(set-logic QF_NRA)
+; Nondecreasing profiles of the same common dimensionless radius have nonnegative Chebyshev term.
+(declare-const L1 Real)(declare-const L2 Real)(declare-const h1 Real)(declare-const h2 Real)
+(assert (and (> L1 L2) (> h1 h2)))
+(push)
+(assert (<= (* (- L1 L2) (- h1 h2)) 0))
+(check-sat)
+(pop)
+; A calibrated source plus unknown gain can have the same sole scalar as a stronger source.
+(declare-const t Real)(declare-const gain Real)(declare-const s Real)
+(push)
+(assert (and (< t s) (< s 0) (= (* gain t) s)))
+(assert (or (<= gain 0)(>= gain 1)))
+(check-sat)
+(pop)
+; Positive shelf mass moves the midpoint field outside the short arm but leaves the matching exterior fixed.
+(declare-const drop Real)(declare-const m0 Real)(declare-const mc Real)(declare-const half Real)
+(push)
+(assert (and (> drop 0)(> half 0)(< half 1)(= mc (- m0 drop))))
+(assert (not (and (< mc (+ mc (* half drop))) (< (+ mc (* half drop)) m0))))
+(check-sat)
+(pop)
