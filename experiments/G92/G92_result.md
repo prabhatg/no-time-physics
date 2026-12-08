@@ -1,0 +1,28 @@
+# G92 · Echoes at one end predict the other end’s independent range
+
+A standard one-tile echo took **six A ticks** on one specimen and **four B ticks** on another. On four held-out stationary assemblies, A’s local emissions and returns predicted **8, 12, 20 and 28 B ticks** for independent launches from B. All eight B-origin receipts matched their preregistered return counts. Both endpoints inferred the independently assembled lengths of 2, 3, 5 and 7 reference tiles. No clock synchronization or remote timestamps entered these predictions. [Standards](standards.csv) · [A-only observations](A_only.csv) · [Locked forecasts](forecast.csv) · [Results](results.csv)
+
+| Assembly | A echo ticks | Range A inferred (tiles) | Predicted / measured B ticks | Alternative law, B ticks |
+|---|---:|---:|---:|---:|
+| P | 12 | 2 | 8 / 8 | 6 |
+| K | 18 | 3 | 12 / 12 | 8 |
+| V | 30 | 5 | 20 / 20 | 12 |
+| Z | 42 | 7 | 28 / 28 | 16 |
+
+The reader saw a local emission register, the counter when that nonce returned, and the two neighboring standards. The known length unit is one manufactured reference tile. For each source let C be its measured count per reference-tile echo. The inferred range is (return−emission)/C. Multiplying A's inferred range by C_B forecasts a fresh B-origin echo. The scales and all predictions were frozen at local revision 027f8e34 before scoring B. All six pairwise range ratios also agreed exactly with the evaluator's tile counts. [Ratios](ratios.csv) · [Figure](G92.svg)
+
+## The physical clock and the competing propagation law
+
+Each local material ring advances an internal pulse around its loop. Only a return to the ring's base changes the readable register. On a held-out launch, that register triggers a nonce-carrying signal. A distant local interaction receives and reflects it. Only a causally returned copy bearing the same nonce closes the reading. The reader never receives a ring stage, the hidden affine front index, the number of relay sites, or the depth of the directional rails. The simulator supplies those structures and the rigidity and stable transport of the assembled tiles.
+
+A physically implemented competing B-channel law gives the pulse half the two-way transit depth per tile and inserts a fixed twelve-front waiting stage at A’s reflecting boundary. It reproduces the four-tick B calibration on a single tile exactly. It gives 16 ticks over seven tiles, where the original B apparatus records 28. One reference specimen alone cannot separate propagation from a fixed turnaround latency. Held-out spans distinguish the two laws. [Alternative apparatus receipts](rival.csv) · [Evaluator quantities](evaluator.csv)
+
+When B instead holds A's incoming signal for two observed B ticks, A counts 33 ticks over a five-tile assembly and infers 5.5 tiles; B’s own zero-wait echo still gives 5. The uncorrected prediction of 22 B ticks misses the observed 20. The tagged receive-to-reflect interval at B contributes 2/4=0.5 tile under its independent scale; subtracting it recovers 5 at A. Replacing B’s six-stage counter with an eight-stage counter on a three-tile assembly gives B nine ticks and an apparent 2.25 tiles under the old calibration. These misses expose the zero-wait reflector and unchanged counter rate assumed by the transparent law. [Four-stamp logs](stamps.csv)
+
+## Exact one-way ambiguity
+
+Two implementations of a five-tile assembly had hidden outward/return transit depths of **60/60** and **66/54** affine fronts. The latter's B register origin was moved back one B cycle (six fronts). In both implementations, an A-origin nonce emitted at 20 was received and reflected at B=28 and returned at A=50. A B-origin nonce emitted at 20 was received and reflected at A=37 and returned at B=40. Every endpoint stamp on both nonces and in both directions agreed exactly. With the same asymmetric rails but the original B offset, the first A-origin reflection read 29 at B, and the first B-origin reflection read 36 at A.
+
+For a station-dependent hidden offset h, change each forward depth by h_next−h_here and its reverse by the opposite amount. Total roundtrip depth is invariant by telescoping. Translating the local affine event label at station i by h_i preserves each send-to-arrival join, and translating its local clock origin oppositely preserves what that clock reads. Here h_A=0 and h_B=6; all depths remain positive. The exact indistinguishability concerns the defined endpoint records. Probes inside the relays or an independently fixed remote synchronization can distinguish the implementations. A half-roundtrip one-way assignment adds a reciprocity convention. The experiment does not derive either one-way delay from endpoint counts.
+
+The network builder supplies oriented neighbors, affine rail joins, a common generator-front scale, stationary tile supports and ballistic transfer. Independent counter calibrations identify a two-ended operational range for this class of apparatus. They do not generate those null rails, or show that distances and elapsed time emerge in arbitrary matter. All event gates are deterministic functions of parent outputs. Induction along any topological ordering therefore fixes their stamped outputs regardless of the ready-event schedule or any bijective renaming of the gates. The executable tested 161 combinations of orientation, cases, readiness choices and opaque node labels. An independent affine-chart sum reproduced every event-derived four-stamp tuple. All 111 checks passed, and a fresh run reproduced all products byte for byte. [Schedules](schedules.csv) · [Checks](checks.csv) · [Replay](README.md)

@@ -8,6 +8,8 @@ Study which clock readings, intervals, interactions and geometric responses can 
 
 Develop and test a candidate unified theory of physics in which time emerges from local physical events and their dependencies. The primary test is whether one dynamics predicts compatible readings from independently constructed clocks across held-out interactions and paths, without a fundamental elapsed-time input. Distance may also emerge. Test that hypothesis independently and identify any spatial geometry assumed in a time experiment. Keep the manuscript on hold. Publish each experiment’s source, protocol, data, figure, report and verified replay in the project’s public GitHub repository.
 
+Develop the T and G tracks together where a shared physical rule can be tested. Start with the local update, allowed events, and what each instrument can read. When possible, freeze a calibration on one apparatus and use it unchanged to predict a different clock, ranging observation, or material exchange. Count a shared input as an assumption and a successfully predicted held-out reading as evidence. Keep independent time and distance tests visible.
+
 ### What unification means in this project
 
 Seek a common dynamics of local events for quantum matter, electromagnetic exchange, relativistic clocks and recoil, and the stress-energy that sources gravity. Ask what forces two independently constructed instruments to agree. Prefer a comparison in which one exchange and one calibrated parameter predict several readings, and where a competing rule fits the calibration but fails a held-out reading. Use individual-sector tests when they establish a necessary ingredient or distinguish a failure.

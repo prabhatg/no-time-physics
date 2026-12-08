@@ -1,0 +1,128 @@
+{
+  "format": "git-lock-objects-v1",
+  "head": "refs/heads/master",
+  "refs": {
+    "refs/heads/master": "aa574aa68eabad7d7fc2d1dbd45e654bcee3df29",
+    "HEAD": "aa574aa68eabad7d7fc2d1dbd45e654bcee3df29"
+  },
+  "commits": {
+    "470568e8f2afb38f0b26c6346398de33ac09bdb5": "tree 608b4709d82b797dd31df4f896321cc52a8203b8\nauthor Codex <codex@openai.com> 1796739304 -0500\ncommitter Codex <codex@openai.com> 1796739304 -0500\n\nFreeze G91 third-probe coupling, source handshake, tests and counterexamples\n",
+    "aa574aa68eabad7d7fc2d1dbd45e654bcee3df29": "tree 69f9eecc37f4881a4886a2c7c01db5088ebb16f8\nparent 470568e8f2afb38f0b26c6346398de33ac09bdb5\nauthor Codex <codex@openai.com> 1796739361 -0500\ncommitter Codex <codex@openai.com> 1796739361 -0500\n\nLock all G91 predicted count, phase-mark, source distributions and pair contrasts\n"
+  },
+  "trees": {
+    "608b4709d82b797dd31df4f896321cc52a8203b8": [
+      {
+        "mode": "100644",
+        "kind": "blob",
+        "id": "bfcaff92c20fcbd3128298622815e1567e6cf225",
+        "name": "G88_calibration.csv"
+      },
+      {
+        "mode": "100644",
+        "kind": "blob",
+        "id": "dd2ce91741b104d4bde65946a87f23dbdca90641",
+        "name": "G89_calibration.csv"
+      },
+      {
+        "mode": "100644",
+        "kind": "blob",
+        "id": "f691a43d8f3b067c4f684e314c8846277082c77a",
+        "name": "G91_protocol.md"
+      },
+      {
+        "mode": "100644",
+        "kind": "blob",
+        "id": "b667dc69f7673359714d2cddbaecf2d340bd26f9",
+        "name": "protocol.sha256"
+      }
+    ],
+    "69f9eecc37f4881a4886a2c7c01db5088ebb16f8": [
+      {
+        "mode": "100644",
+        "kind": "blob",
+        "id": "bfcaff92c20fcbd3128298622815e1567e6cf225",
+        "name": "G88_calibration.csv"
+      },
+      {
+        "mode": "100644",
+        "kind": "blob",
+        "id": "dd2ce91741b104d4bde65946a87f23dbdca90641",
+        "name": "G89_calibration.csv"
+      },
+      {
+        "mode": "100644",
+        "kind": "blob",
+        "id": "f691a43d8f3b067c4f684e314c8846277082c77a",
+        "name": "G91_protocol.md"
+      },
+      {
+        "mode": "100644",
+        "kind": "blob",
+        "id": "8040929be1c2743923940ae8788a87907bf30c47",
+        "name": "apparatus.csv"
+      },
+      {
+        "mode": "100644",
+        "kind": "blob",
+        "id": "974e7f72a107c3fa41ded6bb7312cbef391c3be2",
+        "name": "common.py"
+      },
+      {
+        "mode": "100644",
+        "kind": "blob",
+        "id": "5701704da122f343f520cc3985cc45565a50cf4f",
+        "name": "forecast.py"
+      },
+      {
+        "mode": "100644",
+        "kind": "blob",
+        "id": "b1fbadeb9c4daeca8e9253fd2e3103d04c5d632b",
+        "name": "forecast.sha256"
+      },
+      {
+        "mode": "100644",
+        "kind": "blob",
+        "id": "397026892e68c085715d99a346ee5977acd9d5d2",
+        "name": "isolated_calibration.csv"
+      },
+      {
+        "mode": "100644",
+        "kind": "blob",
+        "id": "c1a96d2ea9cba988148b6abadc0702f9dbce6e61",
+        "name": "predicted_joint.csv"
+      },
+      {
+        "mode": "100644",
+        "kind": "blob",
+        "id": "67162ac338581ac5146363350778600eea176cf1",
+        "name": "predicted_pairs.csv"
+      },
+      {
+        "mode": "100644",
+        "kind": "blob",
+        "id": "9e0b467933d040a95f055431227d1eaa6995299d",
+        "name": "predicted_summary.csv"
+      },
+      {
+        "mode": "100644",
+        "kind": "blob",
+        "id": "b667dc69f7673359714d2cddbaecf2d340bd26f9",
+        "name": "protocol.sha256"
+      }
+    ]
+  },
+  "blobs": {
+    "bfcaff92c20fcbd3128298622815e1567e6cf225": "G88_calibration.csv",
+    "dd2ce91741b104d4bde65946a87f23dbdca90641": "G89_calibration.csv",
+    "f691a43d8f3b067c4f684e314c8846277082c77a": "G91_protocol.md",
+    "b667dc69f7673359714d2cddbaecf2d340bd26f9": "protocol.sha256",
+    "8040929be1c2743923940ae8788a87907bf30c47": "apparatus.csv",
+    "974e7f72a107c3fa41ded6bb7312cbef391c3be2": "common.py",
+    "5701704da122f343f520cc3985cc45565a50cf4f": "forecast.py",
+    "b1fbadeb9c4daeca8e9253fd2e3103d04c5d632b": "forecast.sha256",
+    "397026892e68c085715d99a346ee5977acd9d5d2": "isolated_calibration.csv",
+    "c1a96d2ea9cba988148b6abadc0702f9dbce6e61": "predicted_joint.csv",
+    "67162ac338581ac5146363350778600eea176cf1": "predicted_pairs.csv",
+    "9e0b467933d040a95f055431227d1eaa6995299d": "predicted_summary.csv"
+  }
+}

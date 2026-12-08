@@ -1,0 +1,10 @@
+{
+  "horizon": 360,
+  "nominal": {"P":[12,12], "K":[16,8,15], "V":[9,17,8,15,17], "Z":[12,14,10,13,9,15,13]},
+  "controls": ["dwell","rate","gauge_base","gauge_shift","gauge_uncompensated"],
+  "nominal_return_depth_sum": 24,
+  "standard_length": "1",
+  "emissions": [20,26],
+  "dwell_A_emissions": [21,27],
+  "schedule_seeds": [2,7,13,19,31]
+}

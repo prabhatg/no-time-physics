@@ -6,6 +6,7 @@ This project tests whether time emerges from local events and material records. 
 - [Live evidence index](docs/evidence.md)
 - [Event, field and geometry experiments](docs/evidence.md#new-experiments-on-event-records-field-response-and-causal-growth)
 - [Reader overview](docs/overview.md)
+- [Mixed time and geometry experiments](docs/B1_T27-G93.md) · [Moving clock comparison](experiments/G93/G93_result.md)
 - [T22–T26 scattering and clock results](docs/T22-T26.md) · [T26 finite-strength clock test](experiments/T26/T26_result.md)
 - [G-series history and open questions](docs/G-series-status.md)
 - [T17–T21 results and replay](docs/T17-T21.md) · [T21 autonomous detector result](experiments/T21/T21_result.md) · [T21 walks and exact bounds](experiments/T21/formal/README.md)
