@@ -1,0 +1,29 @@
+# Can a clock delay supply an independent distance?
+
+Four images carry the same transient to the observer along four paths. In two synthetic lenses, knowing three relative brightnesses and getting both new arrival times right still left the predicted angle subtended by a separate 10 kpc ruler wrong by **23.44% and 7.53%**. A standardized unlensed comparison source at the same redshift fixed the missing magnification scale in the clean fixtures. An unmeasured loss of light in just one image spoiled the inference again. [Frozen protocol](protocol.md) · [Forecasts](forecasts.csv) · [Measured results and every score](scores.csv)
+
+## What fixes the scale
+
+On a single thin lens plane let θ be an angular position, β the source angle, ψ the lensing potential, and φ = |θ−β|²/2−ψ the Fermat potential. Under a positive mass-sheet transformation, β becomes λβ and ψ becomes λψ+(1−λ)|θ|²/2. Stationary image positions are unchanged, Fermat *differences* acquire a factor λ, and every signed magnification is divided by λ². At fixed redshifts and fixed dimensionless expansion parameters, distances scale as 1/H₀. Thus time delays (λ/H₀), flux ratios and even absolute **lensed** fluxes for a source of known fixed luminosity (proportional to H₀²/λ²) can all remain identical while distance changes. For example (λ,H₀) = (0.8,72) and (0.9,81) give equal observables in those channels and distinct distances. The separately observed apparent brightness of an equivalent unlensed source changes by (81/72)². Images alone in this single-source toy do not supply it. More complex lenses and independent kinematic constraints have additional information. [Exact witness](invariance-witness.csv) · [Time-delay cosmography review](https://doi.org/10.1007/s11214-024-01079-w)
+
+In the synthetic experiment, the reference lens shape and light-propagation law are supplied. Measured astrometry gives four Fermat values in the reference model. One independently measured arrival-time difference (D minus A) sets the product λDΔt where DΔt=(1+zₗ)DₗDₛ/Dₗₛ. The new observations are the two other delays, three brightness ratios, and the angle of an off-axis ruler at the lens redshift. The known ruler has an assumed physical size; this angular measurement is distinct from the inferred compound time-delay distance. H₀ is a synthetic generator diagnostic. A second positive control measures source brightness on an independent unlensed population, allowing a reference-image magnification to fix λ. All four lensed images are required to be resolved. SI light speed, calibrated clocks, flux/angle standards, flat FLRW expansion with matter fraction 0.3, a lens model and assumed intrinsic equivalence of the luminous probes are physical inputs.
+
+| Conditions, two lenses | Two extra delays and three flux ratios per lens | Independent ruler and H₀ per lens |
+|---|---:|---:|
+| Clean, λ fixed at one | 10/10 | 0/4 |
+| Clean, apparent flux calibrated | 10/10 | 4/4 |
+| Gray attenuation on image A, either rule | 4/10 | 0/4 |
+
+In the clean cases, calibrated H₀ was 72.293 and 72.303 km s⁻¹ Mpc⁻¹ for the hidden 72.3. Under gray attenuation the photometric rule inferred 80.826 and 80.837. All three relative-flux controls for each lens detected the biased anchor. Synthetic tolerances are 0.1 observer day for delays and 2% relative for the other channels. Reported counts share data and calibration. With 3% and 4% log-flux errors and 0.3% timing uncertainty, the first-order fractional H₀ uncertainty is 2.52% for independent flux errors and 1.36% for correlation 0.75. These illustrations hold lens shape fixed. The percentage tolerances are not asserted experimental precision. [Individual scales and distances](scales.csv) · [Uncertainty sensitivity](sensitivity.csv)
+
+## Reappearance of Supernova Refsdal
+
+Treu and collaborators published the predicted lag and brightness ratio of the reappearing image SX relative to S1. Kelly and collaborators used the later light curves to measure **376.0 days** (−5.5, +5.6) and **0.30** (−0.03, +0.05), respectively. We compare all seven model variants in Table 6 of the original model comparison, at its fixed cosmology. The quoted timing intervals overlap the later observational interval for two variants, Gri-g and Zit-g. The latter forecast spanned 224 ± 262 days. Six of the seven brightness intervals overlap. Sha-a misses both. The Gri-g timing prediction, 361 days (−27, +19), is informative even though its central value is 15 days short. [Original predictions, Table 6](https://doi.org/10.3847/0004-637X/817/1/60) · [Later measurements](https://doi.org/10.3847/1538-4357/ac4ccb) · [All residuals, both channels](refsdal-checks.csv)
+
+![Intervals for seven lens models against measured timing and relative brightness](refsdal.svg)
+
+This is a retrospective check of published forecasts. The original uncertainties cover random model errors, omit some systematics and can be strongly asymmetric. Interval overlap alone gives neither a joint probability nor a ranking. The seven models used common image data. No independently known unlensed Refsdal luminosity enters this calculation, and the synthetic lens is not fitted to this supernova. [Early reappearance and discussion of model uncertainties](https://doi.org/10.3847/2041-8205/819/1/l8)
+
+## Reproduction
+
+Run `bash replay.sh` with Python 3.12, NumPy 2.3.5, SciPy 1.17.0 and Matplotlib 3.10.8. The numerical sky evaluation finds four roots and differences its local mapping. The forecast reads the calibration table, uses an analytic Jacobian, and integrates the background distance separately. Its numerical predictions were committed before the held record was exported or scored. The historical observations were public throughout. [Protocol and inputs](protocol.md) · [Input design](design.json) · [Scoped history](history.bundle)

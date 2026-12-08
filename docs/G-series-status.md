@@ -1,6 +1,6 @@
 # Where the G-series stands
 
-Current coverage extends through G232. [Latest five-study batch](B57.md) · [All numbered batches](B-series-status.md) · [Live evidence](evidence.md)
+Current coverage extends through G235. [Latest five-study batch](B58.md) · [All numbered batches](B-series-status.md) · [Live evidence](evidence.md)
 
 Batch 11 covers [G116](../experiments/G116/result.md), [G117](../experiments/G117/result.md). [Finite emitters, recoil and moving mirrors](B11.md)
 

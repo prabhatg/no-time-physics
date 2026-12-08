@@ -2,7 +2,7 @@
 
 B numbers identify five-experiment publication batches in this repository. A T or G number identifies an individual experiment, its protocol, its simulated readings and its archive. B1 grouped T27, G91, T28, G92 and G93. B2 grouped T29, G94, T30, G95 and T31. A forecast produced in T28 carried over to a different instrument in G93. Grouping the runs preserved both the shared prediction and the separate tests. [B1 results](B1_T27-G93.md) · [B1 forecast history](B1_T27-G93_history.md) · [B2 results](B2_T29-T31.md) · [B2 forecast history](B2_T29-T31_history.md)
 
-The B1–B57 checksum lists cover 285 distinct experiments, T27–T169 and G91–G232. The 170 earlier B1–B34 archive digests were rechecked at the B34 checkpoint. B35 onward includes a per-archive record of fresh extraction, history verification and output regeneration. From the repository root, `sha256sum --quiet -c docs/B*_checksums.sha256` checks the complete archive series. [First batch](B1_T27-G93.md) · [Latest batch](B57.md) · [Live index](evidence.md)
+The B1–B58 checksum lists cover 290 distinct experiments, T27–T171 and G91–G235. The 170 earlier B1–B34 archive digests were rechecked at the B34 checkpoint. B35 onward includes a per-archive record of fresh extraction, history verification and output regeneration. From the repository root, `sha256sum --quiet -c docs/B*_checksums.sha256` checks the complete archive series. [First batch](B1_T27-G93.md) · [Latest batch](B58.md) · [Live index](evidence.md)
 
 | Batches | Questions developed | Selected handoffs |
 |---|---|---|
@@ -35,6 +35,7 @@ The B1–B57 checksum lists cover 285 distinct experiments, T27–T169 and G91�
 | B55 | Which radial and temporal source measurements suffice to predict a clock, a material length and a matter-wave phase? | [Five experiments](B55.md) · [Replays](replay/B55.jsonl) |
 | B56 | Does the phase of an extreme flux transition depend on how much energy its driver still holds? | [Five experiments](B56.md) · [Replays](replay/B56.jsonl) |
 | B57 | Can local carrier encounters determine which dock is served, when the source releases energy and what two clocks read during the wait? | [Five experiments](B57.md) · [Replays](replay/B57.jsonl) |
+| B58 | Can independently metered action predict a different material’s clocks and heat? | [Five experiments](B58.md) · [Replays](replay/B58.jsonl) |
 
 ## Earlier labels that matter for continuity
 

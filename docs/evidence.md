@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · through T169 and G232 · 8 December 2026 (Eastern)**
+**Project research index · through T171 and G235 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -10,7 +10,21 @@ Project instructions for recovering experiments, preserving new results, and res
 
 ## Current handoff for the next run
 
-[Batch 57](B57.md). Place a local oscillator and an independent displacement pickup on the piston and calibrate its response to one loaded return. Predict the next pressure-balanced admissions and the time-resolved spring pulses on two new guide layouts using only those local records. Can one measured transfer of action account for both the piston motion and the parked spin phase without supplying a laboratory duration or a new fitted conversion at each instrument? [Theory through B54](theory-after-B54.md) · [B-series history](B-series-status.md)
+[Batch 58](B58.md). Read the piston with two local material clocks and an independent displacement pickup. Tag stored energy and heat separately at the source and at a receiving radius. Freeze event-by-event forecasts for a third material, two pulse widths and two unused routes, then test both reunion phases, the atom fringe, the spatial reading and receiver heat with one work-to-action calibration. [Theory through B58](theory-after-B58.md) · [B-series history](B-series-status.md)
+
+## B58 · One measured action scale across material clocks and a finite calorimeter
+
+Eighty pairs of spring-work, hold-time and Ramsey readings measured 0.945658 ± 0.001980 radians per reference action unit. On two unused traps this calibration predicted the recombined clock fringe, independent mechanical response and signed quantum-calorimeter heat when the test material shared the reference law. A material-specific action response reproduced every short reference reading and changed the held outputs.
+
+| Experiment | Held result | Reproduce |
+|---|---|---|
+| [T170 · Transferred action in a finite-pulse Ramsey interferometer](../experiments/T170/result.md) | Matching models passed 10/10 per material world, including both complex reunion errors below 0.01. A crossed action-response model passed 0/10 in each world. Shared-law heavy and light visibilities were 0.883278 and 0.669734. | [Files](../experiments/T170/README.md) · [ZIP](../project/T170_experiment.zip) |
+| [T171 · Closed intervals from two continuously running material clocks](../experiments/T171/result.md) | Fine-resolution per-fixture 95% intervals had widths 0.01915–0.01997 and separated ratios 1 and 1.12. In the light shared-law case, the coarse interval [0.93347, 1.15539] admitted both. | [Files](../experiments/T171/README.md) · [ZIP](../project/T171_experiment.zip) |
+| [G233 · Independent separation, support recoil and work](../experiments/G233/result.md) | The finite support passed 12/12, midpoint impulses passed 3/12, and an immobile support passed 0/12. Final proof–support separations were +1.98351 and −0.71345 displacement units. | [Files](../experiments/G233/README.md) · [ZIP](../project/G233_experiment.zip) |
+| [G234 · A finite quantum receiver takes or returns energy](../experiments/G234/result.md) | Matching laws passed 14/14 in each world. The shared material deposited +0.03552 energy units in the light receiver, while the initially hot heavy receiver supplied 0.47735 to the driven modes. | [Files](../experiments/G234/README.md) · [ZIP](../project/G234_experiment.zip) |
+| [G235 · Classical gravity against a neutron spectroscopic clock](../experiments/G235/result.md) | Grenoble gravimetry and the published quantum-bouncer gravity fit differed by 1.45 combined standard deviations. A 2% increase in passive gravitational response alone missed by 3.22σ. A matching change to the neutron action scale produced the same prediction as the universal law. | [Files](../experiments/G235/README.md) · [ZIP](../project/G235_experiment.zip) |
+
+[Archive checksums](B58_checksums.sha256) · [Clean replay and history checks](replay/B58.jsonl) · [Verification program](replay/verify_archive.py)
 
 ## B57 · Finite carrier collisions determine admission and release times
 

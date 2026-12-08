@@ -1,5 +1,9 @@
 # Physics areas, measurements and supplied laws
 
+## B58 · One measured action scale across material clocks and a finite calorimeter
+
+A spring and time gate calibrate the action response. Two running clocks, a mobile support and a finite quantum receiver test different consequences. Local classical gravimetry and neutron spectroscopy bound one combination of passive response and action scale. [Methods, readings and assumptions](B58.md)
+
 ## B57 · Finite carrier collisions determine admission and release times
 
 One finite mechanical exchange now determines the next stored momentum and advances the energy-release mechanism. Its release histories feed a separate clock and atom comparison. A rod and a force-displacement meter distinguish different properties of the switched scaffold. A finite pointer reservoir supplies a reversible energy-exchange ratio and a count of the memory capacity needed for erasure. [Methods, readings and assumptions](B57.md)
