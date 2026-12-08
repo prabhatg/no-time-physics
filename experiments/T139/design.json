@@ -1,0 +1,10 @@
+{
+  "cases": [
+    {"name":"caged","initial":"111000","bath_cells":4,"initial_bath":2,"attempts":32},
+    {"name":"lean","initial":"1010100","bath_cells":3,"initial_bath":0,"attempts":32},
+    {"name":"charged","initial":"1111000","bath_cells":4,"initial_bath":4,"attempts":36}
+  ],
+  "forces":[0.0,0.08],"worlds":["pair","cooperative"],
+  "clock_tolerance":0.01,"material_tolerance":0.01,"eligible":1e-6,
+  "calibration_trials":32768,"calibration_seed":45137
+}

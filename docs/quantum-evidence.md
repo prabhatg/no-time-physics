@@ -4,6 +4,7 @@ Quantum physics enters at the point where a material device makes a prediction a
 
 | Question | What was measured | What the model supplied |
 |---|---|---|
+| Can one measured exchange probability transfer to quantum and mechanical clocks in a finite material? | All nine frequency, gap and fringe readings at the mechanical zero crossing passed. The fixed reservoir passed four. [T137](../experiments/T137/result.md) | The Newtonian oscillator, two-amplitude phase law and continuous evolution parameter are supplied. |
 | Does one short junction setting predict coherent clock, eraser, colour and flavour records? | Five model-matched comparisons passed, while a hidden loop action produced observable-specific 0.0202–0.2828 minimum worst-world errors. [B44](B44.md) | Discrete propagation, link flux, the transition unitaries, and measurement maps are supplied. |
 | Can a rotor and a doublet share an interval at a selected reunion? | Identical short calibrations gave 40/40 compatible bins for matched responses and 0/40 for an added strong-impulse rotation. [T133](../experiments/T133/result.md) | The 1:2 short calibration, unit visibility and joint Ramsey readout are supplied. |
 | Can a material coherence evolve from contacts without input elapsed time? | Reordering disjoint impulses preserved both clocks. Reordering overlapping contacts shifted the spin-clock reading by 0.034204. [T128](../experiments/T128/result.md) | Supplied impulse-driven spin rotations, a contact graph, material couplings and readout. |

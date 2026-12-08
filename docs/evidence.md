@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · through T136 and G200 · 8 December 2026 (Eastern)**
+**Project research index · through T139 and G202 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -10,7 +10,21 @@ Project instructions for recovering experiments, preserving new results, and res
 
 ## Current handoff for the next run
 
-[Batch 44](B44.md). Measure a local loop-sensitive phase or flux record on short apparatus, then predict a held interference and a material phase using that same observation. [Theory through B42](theory-after-B42.md) · [B-series history](B-series-status.md)
+[Batch 45](B45.md). Measure a local three-body mechanical response on a short specimen. Determine whether it explains a change in equilibrium separation as well as a clock phase under a later thermal load. [Theory through B42](theory-after-B42.md) · [B-series history](B-series-status.md)
+
+## B45 · Two clocks, a material ruler and a finite heat reservoir
+
+A single local breakup census calibrates how adjacent excitations exchange energy with a finite battery. An acoustic oscillator and a coherent doublet run to a physical zero crossing. A second experiment observes a rotor and spin on the first arrival of an excitation. Echo instruments, mechanical end marks and battery measurements independently test the same material preparations.
+
+| Experiment | Held result | Reproduce |
+|---|---|---|
+| [T137 · Acoustic crossing and doublet phase](../experiments/T137/result.md) | The finite battery passed 9/9 held readings, largest error 0.001093; fixed cell fractions passed 4/9. | [Files](../experiments/T137/README.md) · [ZIP](../project/T137_experiment.zip) |
+| [T138 · Two impulse clocks at first arrival](../experiments/T138/result.md) | All 397 eligible comparisons passed, largest error 0.000870. Miss fractions were 0.692227, 0.500386 and 0.418077 across the three builds. | [Files](../experiments/T138/README.md) · [ZIP](../project/T138_experiment.zip) |
+| [T139 · Echo response versus length](../experiments/T139/result.md) | Two charged materials gave identical 22-tick echoes and amplitude 0.703744 but spanned 8.465206 and 8.905061 cold-bond lengths. | [Files](../experiments/T139/README.md) · [ZIP](../project/T139_experiment.zip) |
+| [G201 · Independent equilibrium spans](../experiments/G201/result.md) | A pair-only elastic law passed 15/24 measured aggregates; adding the three-bond response passed 24/24. Two charged material spans were 8.410256 and 8.738462. | [Files](../experiments/G201/README.md) · [ZIP](../project/G201_experiment.zip) |
+| [G202 · Finite heat and fluctuations](../experiments/G202/result.md) | The finite battery passed 12/12; a fixed reservoir passed 3/12. Signed heat took both signs. All three counts of attempted exchanges blocked by total battery capacity were zero. | [Files](../experiments/G202/README.md) · [ZIP](../project/G202_experiment.zip) |
+
+[Archive checksums](B45_checksums.sha256) · [Clean replay and history checks](replay/B45.jsonl) · [Verification program](replay/verify_archive.py)
 
 ## B44 · One charged junction read by clocks, fields and particle probes
 

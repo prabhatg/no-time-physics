@@ -1,5 +1,9 @@
 # Physics areas, measurements and supplied laws
 
+## B45 · Two clocks, a material ruler and a finite heat reservoir
+
+The same finite-reservoir calibration predicts acoustic and quantum clock readings, first arrivals and heat fluctuations. Equal echoes can hide unequal mechanical spans; the first local mechanical measurement that distinguishes these worlds involves three occupied bonds. [Methods, readings and assumptions](B45.md)
+
 ## B44 · One charged junction read by clocks, fields and particle probes
 
 Quantum interference, finite measurement, discrete electromagnetism, colour exchange and flavour loss share a junction calibration. The contractible short paths leave a loop parameter unresolved. [Methods, readings and assumptions](B44.md)
