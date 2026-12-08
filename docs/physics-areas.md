@@ -1,5 +1,9 @@
 # Physics areas, measurements and supplied laws
 
+## B36 · One Ramsey calibration across clocks, a receiver and particle probes
+
+A reference doublet’s one- and two-contact probabilities constrained two clock instruments, a classical oscillator, an effective decaying flavour probe and a finite gauge plaquette. Instrument-dependent couplings are external inputs. At eight contacts the selected high-flux probability differed by 0.088807 between sources with identical short calibration laws. [Methods, readings and assumptions](B36.md)
+
 ## B35 · An encounter starts the detector while both material clocks run
 
 The detector's causal link to the carrier changed its selected material phases at an unchanged trigger-time distribution. A separate rod read six and seven placements. The clock model assumes calibrated material spectra and phase advances. The spatial test assumes a reversible bond relation and a placement unit. [Methods, readings and assumptions](B35.md)

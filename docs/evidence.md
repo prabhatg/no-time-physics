@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · through T114 and G177 · 8 December 2026 (Eastern)**
+**Project research index · through T116 and G180 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -10,7 +10,21 @@ Project instructions for recovering experiments, preserving new results, and res
 
 ## Current handoff for the next run
 
-[Batch 35](B35.md). Measure a pair of contiguous modules from the home station, then freeze a forecast for fresh routes. Keep the detector active during the clock evolution and retain a competing join rule that matches the added calibration. [Theory through B34](theory-after-B34.md) · [B-series history](B-series-status.md)
+[Batch 36](B36.md). Add a third local Ramsey contact before transfer to the heterogeneous source. Preserve the earlier single-rate forecast and test whether any remaining source ambiguity changes a new flux or material-clock reading. [Theory through B34](theory-after-B34.md) · [B-series history](B-series-status.md)
+
+## B36 · One Ramsey calibration across clocks, a receiver and particle probes
+
+Two local Ramsey counts on a reference transition fixed a contact angle of 0.628051 radians and a polarity-flip probability of 0.233742. All five experiments carried those two numbers into physically different readouts. A finite sample caused two threshold failures even in the specified uniform source. A larger failure remained when two allowed sources shared the exact calibration law.
+
+| Experiment | Held result | Reproduce |
+|---|---|---|
+| [T115 · A doublet and a three-level material clock](../experiments/T115/result.md) | Eleven of 12 clock and exchange readings met 0.01. The five-contact doublet missed at 0.013587. | [Files](../experiments/T115/README.md) · [ZIP](../project/T115_experiment.zip) |
+| [T116 · A finite pointer retains the mark during later evolution](../experiments/T116/result.md) | Seventeen of 18 readings met 0.01. At identical mark probability 0.242618, the pointer phase changed a ten-contact conditional clock fringe by 0.352859. | [Files](../experiments/T116/README.md) · [ZIP](../project/T116_experiment.zip) |
+| [G178 · Charge and current of a driven LC receiver](../experiments/G178/result.md) | All 18 second-moment readings met the energy-per-contact tolerance. The largest discrepancy was 0.007255. | [Files](../experiments/G178/README.md) · [ZIP](../project/G178_experiment.zip) |
+| [G179 · Two surviving flavours and a decay record](../experiments/G179/result.md) | All 18 probabilities met the 0.01 bound. The maximum error was 0.001583 per launch under supplied mixing and unequal decay widths. | [Files](../experiments/G179/README.md) · [ZIP](../project/G179_experiment.zip) |
+| [G180 · SU(2) flux after repeated local contacts](../experiments/G180/result.md) | At eight contacts, two sources having identical first- and second-contact Ramsey laws gave high-flux probabilities of 0.400476 and 0.311669. The uniform forecast failed eight of 12 tests on the heterogeneous source. | [Files](../experiments/G180/README.md) · [ZIP](../project/G180_experiment.zip) |
+
+[Archive checksums](B36_checksums.sha256) · [Clean replay and history checks](replay/B36.jsonl) · [Verification program](replay/verify_archive.py)
 
 ## B35 · An encounter starts the detector while both material clocks run
 
