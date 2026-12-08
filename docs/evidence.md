@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · through T74 and G137 · 8 December 2026 (Eastern)**
+**Project research index · through T76 and G140 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -8,7 +8,7 @@ Project instructions for recovering experiments, preserving new results, and res
 
 ## Current handoff for the next run
 
-[Batch 19](B19.md). Use an optical source to pay for the reversal; compare its energy change, momentum and which-path record with finite-battery predictions.
+[Batch 20](B20.md). Retain the moving target and finite inventory across new clock and ranging preparations. Separate true misses, late returns and passive-standard decay.
 
 ## New experiments on event records, field response and causal growth
 
@@ -16,6 +16,11 @@ The **primary hypothesis is that time emerges from physical events**. Distance m
 
 | Experiment | Result | Reproduction |
 |---|---|---|
+| [G140 · Gauge-invariant phase on two optical transfer paths](../experiments/G140/result.md) | A π phase difference between two conversion paths extinguished the optical return for both endpoint phase conventions. The common phase shift left both return probabilities unchanged. The interaction models a synthetic U(1) loop phase. | [Readings](../experiments/G140/observations.csv) · [Archive](../project/G140_experiment.zip) |
+| [T76 · Which-path information in the optical work source](../experiments/T76/result.md) | With eight photons split coherently between two modes and area 0.75, the optical-source visibility was 0.926908 and the return fraction was 0.784902. A sharp occupation state gave zero visibility. This is a path-matched interferometer with no net translational recoil. | [Readings](../experiments/T76/observations.csv) · [Archive](../project/T76_experiment.zip) |
+| [G139 · A second probe reads the impulse of a Raman return](../experiments/G139/result.md) | A probe photon of energy 0.3 reflected with energy 0.355516 after a successful optical turnaround with mass 2 and color sum 2. The probe took energy from the target moving toward it. Its second recoil closes a separate momentum and energy ledger. | [Readings](../experiments/G139/observations.csv) · [Archive](../project/G139_experiment.zip) |
+| [T75 · Photon-number resources change the return clock yield](../experiments/T75/result.md) | A source with no photons in its high-frequency mode gave zero returns even under the pulse calibrated for unit conversion. In the finite thermal extension at β=12 and five photons, the forward/reverse return ratio was 0.618783, matching the optical Boltzmann factor. | [Readings](../experiments/T75/observations.csv) · [Archive](../project/T75_experiment.zip) |
+| [G138 · Two colors separate optical impulse from work](../experiments/G138/result.md) | At v=0.6 the carrier supplied a reversal impulse of 1.5. A photon energy sum of 1.5 absorbed that entire impulse into the field. Raising the sum to 2 sent the residual mount recoil in the opposite direction. Photon energy difference fixed the work supplied by conversion. | [Readings](../experiments/G138/observations.csv) · [Archive](../project/G138_experiment.zip) |
 | [T74 · Can both individual clock materials pass at reunion?](../experiments/T74/result.md) | At both nonzero speeds J=32 and 256 passed the monotone four-resolution test for A, B and their pair. J=2 failed at both speeds. At v=0.6 and J=32 the final errors were 0.006203 for A, 0.007862 for B and 0.004983 for the pair. The separate electric SU(3) loop benchmark recovered the sextet and adjoint Casimirs after fundamental calibration. | [Readings](../experiments/T74/observations.csv) · [Archive](../project/T74_experiment.zip) |
 | [G137 · Signed external work of the reflected clock](../experiments/G137/result.md) | For initial momentum −0.6, mass 2, v=0.6 and J=2, the signed external work was −0.144185 energy units per launch. The signed exchange includes the clock-band energy change, cell and recoiling mount. A negative entry is recoverable energy in this modeled switching protocol. | [Readings](../experiments/G137/observations.csv) · [Archive](../project/G137_experiment.zip) |
 | [T73 · A finite spin reference takes angular recoil](../experiments/T73/result.md) | At speed 0.6 and f=8, a spin-1 reference left 0.177704 of the occupied population in the opposite band, averaged across the two materials. The undriven rest control had zero leakage. | [Readings](../experiments/T73/observations.csv) · [Archive](../project/T73_experiment.zip) |
