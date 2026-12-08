@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · through T91 and G155 · 8 December 2026 (Eastern)**
+**Project research index · through T94 and G157 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -10,7 +10,7 @@ Project instructions for recovering experiments, preserving new results, and res
 
 ## Current handoff for the next run
 
-[Batch 26](B26.md). Build a local return detector on a finite out-and-back route for the autonomous contact and record both output ports. On the independent geometry track, predict an unseen diamond or rod reading from an event-generated geometry with no supplied expansion history. [What the four batches change in the theory](theory-after-B26.md).
+[Batch 27](B27.md). Replace the scheduled home measurement with a finite physical counter. Predict both click ports, state-resolved arrival bins and detector work under a change in sensitivity; keep the same calibration and 0.01 criterion.
 
 ## New experiments on event records, field response and causal growth
 
@@ -18,6 +18,11 @@ The **primary hypothesis is that time emerges from physical events**. Distance m
 
 | Experiment | Result | Reproduction |
 |---|---|---|
+| [T92 · First return to a finite home detector](../experiments/T92/result.md) | The home detector captured 15.3659% of launches, the bypass detector 69.1658%, and 15.4683% survived to the cutoff. A transparent contact still gave 1.3454% home captures. | [Readings](../experiments/T92/observations.csv) · [Archive](../project/T92_experiment.zip) |
+| [T93 · The full flight read by a co-located clock pair](../experiments/T93/result.md) | At the held contact the pooled full-flight A, B and exchange errors were 0.005821, 0.007070 and 0.008310. Correcting the known flight phase exposed contact errors of 0.003892, 0.029929 and 0.014869. | [Readings](../experiments/T93/observations.csv) · [Archive](../project/T93_experiment.zip) |
+| [T94 · Can a returned carrier be described by a passive duration?](../experiments/T94/result.md) | Four initial clock energy states gave home yields from 13.4654% to 17.3663%. Conditioning on a home capture raised B's excited fraction from 50% to 54.8546%. | [Readings](../experiments/T94/observations.csv) · [Archive](../project/T94_experiment.zip) |
+| [G156 · Measurement work and energy of both first-click ports](../experiments/G156/result.md) | Home and bypass monitoring together supplied +0.095933 hopping-energy units per launch. Including detector work closed the energy ledger within 4.14×10⁻¹⁴ over the tested cases. | [Readings](../experiments/G156/observations.csv) · [Archive](../project/G156_experiment.zip) |
+| [G157 · Can flight range be transferred between two baselines?](../experiments/G157/result.md) | Conversion-tagged home returns estimated a 6.926130-site increase for a six-site baseline change, missing the frozen 0.5-site tolerance. | [Readings](../experiments/G157/observations.csv) · [Archive](../project/G157_experiment.zip) |
 | [T90 · Can a clock detect expansion history from two nearby wave crests?](../experiments/T90/result.md) | At the same two-to-one period ratio, exponential expansion gave redshift drift +0.693147 per observer time unit and linear expansion gave zero. An interior change to the linear history left both endpoint observables unchanged. | [Readings](../experiments/T90/observations.csv) · [Archive](../project/T90_experiment.zip) |
 | [T91 · Two order-and-count clocks on the same cosmological diamond](../experiments/T91/result.md) | At the finest density in the strongest exponential expansion, a unit proper-time diamond read 0.991655 ± 0.003674 by longest chain and 0.962907 ± 0.000921 by calibrated count (one standard error). | [Readings](../experiments/T91/observations.csv) · [Archive](../project/T91_experiment.zip) |
 | [G153 · A calibrated transverse rod tests an interval hidden between two clock readings](../experiments/G153/result.md) | The matched-redshift, matched-drift histories gave angular-diameter distances of 0.693147 and 0.681005. A calibrated transverse rod distinguished the interior histories. | [Readings](../experiments/G153/observations.csv) · [Archive](../project/G153_experiment.zip) |

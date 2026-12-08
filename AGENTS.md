@@ -10,6 +10,12 @@ Develop and test a candidate unified theory of physics in which time emerges fro
 
 Develop the T and G tracks together where a shared physical rule can be tested. Start with the local update, allowed events, and what each instrument can read. When possible, freeze a calibration on one apparatus and use it unchanged to predict a different clock, ranging observation, or material exchange. Count a shared input as an assumption and a successfully predicted held-out reading as evidence. Keep independent time and distance tests visible.
 
+### Breadth across the B, T and G records
+
+Keep the broader physics program active at each continuation. B numbers group five T/G experiments in publication order. Preserve earlier D-series controls on the identifiability of distance and other established project identifiers. At each handoff, identify the strongest transfer or counterexample for emergent time, and state independently which spatial reading was tested. Record which physical domains advanced and which lack dynamics or measurements. Carry a shared calibration across actual instruments when the models permit it.
+
+Across batches, revisit mechanics and relativity, quantum matter and measurement, electromagnetic, strong and weak interactions, statistical and many-body physics, gravity, astrophysics and cosmology. A targeted batch may go deep into one domain. Use extra sectors when they add a falsifiable observable. For a comparison with laboratory or astronomical data, supply the measurement and source, calibration, uncertainty and all assumptions connecting the event rule to that observation.
+
 ### What unification means in this project
 
 Seek a common dynamics of local events for quantum matter, electromagnetic exchange, relativistic clocks and recoil, and the stress-energy that sources gravity. Ask what forces two independently constructed instruments to agree. Prefer a comparison in which one exchange and one calibrated parameter predict several readings, and where a competing rule fits the calibration but fails a held-out reading. Use individual-sector tests when they establish a necessary ingredient or distinguish a failure.

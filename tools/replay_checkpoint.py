@@ -1,4 +1,4 @@
-"""Verify and replay an extracted B23–B26 experiment directory."""
+"""Verify and replay an extracted experiment with a protocol and checkpoint Git bundle."""
 import argparse
 import hashlib
 import json
