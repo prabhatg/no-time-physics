@@ -1,5 +1,9 @@
 # Physics areas, measurements and supplied laws
 
+## B46 · Interior matter tested with clocks, rods, radar and tides
+
+Static sourced gravity is tested using interior matter clocks, freely falling instruments, radar, rods and a tidal response. An exterior spectral observation limits the tested compactness but leaves the interior ambiguous. [Methods, readings and assumptions](B46.md)
+
 ## B45 · Two clocks, a material ruler and a finite heat reservoir
 
 The same finite-reservoir calibration predicts acoustic and quantum clock readings, first arrivals and heat fluctuations. Equal echoes can hide unequal mechanical spans; the first local mechanical measurement that distinguishes these worlds involves three occupied bonds. [Methods, readings and assumptions](B45.md)

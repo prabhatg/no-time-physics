@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · through T139 and G202 · 8 December 2026 (Eastern)**
+**Project research index · through T141 and G205 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -10,7 +10,21 @@ Project instructions for recovering experiments, preserving new results, and res
 
 ## Current handoff for the next run
 
-[Batch 45](B45.md). Measure a local three-body mechanical response on a short specimen. Determine whether it explains a change in equilibrium separation as well as a clock phase under a later thermal load. [Theory through B42](theory-after-B42.md) · [B-series history](B-series-status.md)
+[Batch 46](B46.md). On an encounter-generated network, let the same local exchange change inertial transport and material separation. Freeze the change using one short local response and predict two different continuous clock readings, a joint phase and an independent spatial probe. [Theory through B46](theory-after-B46.md) · [B-series history](B-series-status.md)
+
+## B46 · Interior matter tested with clocks, rods, radar and tides
+
+Two spherical sources have the same mass, surface redshift and areal radius. The pressure and density inside those surfaces differ. Five experiments ask which instruments can distinguish them. A separate comparison uses the published mass, radius and spectroscopic redshift of Sirius B.
+
+| Experiment | Held result | Reproduce |
+|---|---|---|
+| [T140 · Two material phases inside the source](../experiments/T140/result.md) | Profile- and material-matched models passed 32/32; the wrong density profile failed all 64 pairwise cross-profile phase comparisons. | [Files](../experiments/T140/README.md) · [ZIP](../project/T140_experiment.zip) |
+| [T141 · A falling clock and a photon](../experiments/T141/result.md) | All eight prescribed crossings were registered. Correct sources passed 32/32; swapping the interior profile left 4/32 within tolerance. | [Files](../experiments/T141/README.md) · [ZIP](../project/T141_experiment.zip) |
+| [G203 · Rod and radar through the interior](../experiments/G203/result.md) | Profile-matched rod and radar excesses passed 16/16; the alternative source passed 0/16. Largest matched error was 0.0000945 surface radii. | [Files](../experiments/G203/README.md) · [ZIP](../project/G203_experiment.zip) |
+| [G204 · Pressure and the tidal response](../experiments/G204/result.md) | Full models passed 36/36. Dropping the pressure term agreed on 12 exterior readings and failed all 24 interior readings. | [Files](../experiments/G204/README.md) · [ZIP](../project/G204_experiment.zip) |
+| [G205 · Synthetic and astronomical redshifts](../experiments/G205/result.md) | On deliberately compact synthetic sources, exact GR passed 16/16 and first order 0/16. For Sirius B the predicted 80.023 and 79.991 km/s are both compatible with 80.65 ± 0.77 km/s. | [Files](../experiments/G205/README.md) · [ZIP](../project/G205_experiment.zip) |
+
+[Archive checksums](B46_checksums.sha256) · [Clean replay and history checks](replay/B46.jsonl) · [Verification program](replay/verify_archive.py)
 
 ## B45 · Two clocks, a material ruler and a finite heat reservoir
 

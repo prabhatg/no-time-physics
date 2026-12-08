@@ -1,0 +1,17 @@
+world,model,rows,passes,max_error
+uniform,uniform,8,8,2.695483812586e-07
+uniform,uniform-pressure,8,4,0.6768963743569
+uniform,central,8,0,1.657464504888
+uniform,central-pressure,8,0,1.257795029858
+uniform-pressure,uniform,8,4,0.6768959178018
+uniform-pressure,uniform-pressure,8,8,2.156400936887e-07
+uniform-pressure,central,8,0,1.938471101565
+uniform-pressure,central-pressure,8,0,1.709845130675
+central,uniform,8,0,1.657464893832
+central,uniform-pressure,8,0,1.938471259356
+central,central,8,8,4.25435183531e-07
+central,central-pressure,8,4,0.5847404490779
+central-pressure,uniform,8,0,1.257795535316
+central-pressure,uniform-pressure,8,0,1.709845439962
+central-pressure,central,8,4,0.5847396782927
+central-pressure,central-pressure,8,8,3.805681123659e-07

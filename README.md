@@ -3,10 +3,11 @@
 This project tests a candidate unified theory in which time and distance both emerge from local events and material records. Clock agreement is the primary test. An independent spatial instrument tests distance on the same preparation wherever possible. Each experiment identifies the clocks, spatial structure and physical laws still supplied by its simulator.
 
 - [Research goal](RESEARCH_GOAL.md)
-- [Current theory and measured benchmarks](docs/theory-after-B42.md) · [B-series history](docs/B-series-status.md)
-- [Theory checkpoint through B38](docs/theory-after-B38.md) · [Theory checkpoint through B34](docs/theory-after-B34.md) · [Theory checkpoint through B30](docs/theory-after-B30.md) · [Earlier theory checkpoint through B26](docs/theory-after-B26.md)
+- [Current theory and measured benchmarks](docs/theory-after-B46.md) · [B-series history](docs/B-series-status.md)
+- [Theory checkpoint through B42](docs/theory-after-B42.md) · [Theory checkpoint through B38](docs/theory-after-B38.md) · [Theory checkpoint through B34](docs/theory-after-B34.md) · [Theory checkpoint through B30](docs/theory-after-B30.md) · [Earlier theory checkpoint through B26](docs/theory-after-B26.md)
 - [Live evidence index](docs/evidence.md)
 - [Physics areas, measurements and open questions](docs/physics-areas.md)
+- [Interior matter tested with clocks, rods, radar and tides](docs/B46.md) · [Five experiment archives](docs/B46_checksums.sha256)
 - [Two clocks, a material ruler and a finite heat reservoir](docs/B45.md) · [Five experiment archives](docs/B45_checksums.sha256)
 - [One charged junction read by clocks, fields and particle probes](docs/B44.md) · [Five experiment archives](docs/B44_checksums.sha256)
 - [Collisions choose the next encounter for two running clocks](docs/B43.md) · [Five experiment archives](docs/B43_checksums.sha256)

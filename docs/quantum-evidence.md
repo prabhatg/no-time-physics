@@ -4,6 +4,7 @@ Quantum physics enters at the point where a material device makes a prediction a
 
 | Question | What was measured | What the model supplied |
 |---|---|---|
+| Is one proper-time law adequate for two materials inside a star? | Profile-matched forecasts passed 32/32 interior clock phases. A pressure-sensitive transition shared the exterior calibration and lost agreement inside. [T140](../experiments/T140/result.md) | Static spherical general relativity, quantum phase advancement and the possible material sensitivity are inputs. |
 | Can one measured exchange probability transfer to quantum and mechanical clocks in a finite material? | All nine frequency, gap and fringe readings at the mechanical zero crossing passed. The fixed reservoir passed four. [T137](../experiments/T137/result.md) | The Newtonian oscillator, two-amplitude phase law and continuous evolution parameter are supplied. |
 | Does one short junction setting predict coherent clock, eraser, colour and flavour records? | Five model-matched comparisons passed, while a hidden loop action produced observable-specific 0.0202–0.2828 minimum worst-world errors. [B44](B44.md) | Discrete propagation, link flux, the transition unitaries, and measurement maps are supplied. |
 | Can a rotor and a doublet share an interval at a selected reunion? | Identical short calibrations gave 40/40 compatible bins for matched responses and 0/40 for an added strong-impulse rotation. [T133](../experiments/T133/result.md) | The 1:2 short calibration, unit visibility and joint Ramsey readout are supplied. |
