@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · through T66 and G130 · 8 December 2026 (Eastern)**
+**Project research index · through T69 and G132 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -8,7 +8,7 @@ Project instructions for recovering experiments, preserving new results, and res
 
 ## Current handoff for the next run
 
-[Batch 16](B16.md). Replace the externally advanced turnaround stages with a finite tape evolving under a static hopping Hamiltonian; report joint counts as well as conditional clock readings.
+[Batch 17](B17.md). Let two coherent routes rejoin. Test which source, arm and sink readings distinguish an interference zero from a missing connection.
 
 ## New experiments on event records, field response and causal growth
 
@@ -16,6 +16,11 @@ The **primary hypothesis is that time emerges from physical events**. Distance m
 
 | Experiment | Result | Reproduction |
 |---|---|---|
+| [T69 · A material-dependent local delay changes a clock reading](../experiments/T69/result.md) | A local B-only shift of two hopping units produced an antisymmetric endpoint click on 0.066750 of launches at t=π. Joint delivery was 0.861158, giving conditional antisymmetric probability 0.077512. With zero shift the antisymmetric port was dark. | [Readings](../experiments/T69/observations.csv) · [Archive](../project/T69_experiment.zip) |
+| [G132 · A weak local bond reduces successful clock delivery](../experiments/G132/result.md) | Cutting the center bond removed all endpoint clicks, including at the ideal transfer time. With a nonzero weak bond, the conditional register fidelity stayed at one to numerical precision even as successful deliveries fell. Conditional fidelity has no value at zero yield. | [Readings](../experiments/G132/observations.csv) · [Archive](../project/G132_experiment.zip) |
+| [T68 · Undoing a clock gate versus recording the return](../experiments/T68/result.md) | With two sites per leg and phase increment 0.7, applying inverse gates on the return gave bright probability 1. Advancing the clock on the return gave 0.028889 with the same number of sites and unit delivery. The return interaction determines whether the clock remembers elapsed phase. | [Readings](../experiments/T68/observations.csv) · [Archive](../project/T68_experiment.zip) |
+| [G131 · Can a programmed clock arrive with unit probability?](../experiments/G131/result.md) | At t=π a ten-edge shaped tape delivered with unit probability, while uniform unit hoppings delivered with probability 0.000143008. The shaped tape used larger central couplings. This is a fixed-time comparison under different coupling budgets. | [Readings](../experiments/G131/observations.csv) · [Archive](../project/G131_experiment.zip) |
+| [T67 · A static tape transports the two-clock turnaround](../experiments/T67/result.md) | At speed 0.6 and interrogation time π, the bright probability among arrivals was 0.0962674 for both the uniform and shaped tapes. The per-launch arrival probabilities were 0.000143008 and 1. A static Hamiltonian transported the same conditional turnaround record across very different delivery yields. | [Readings](../experiments/T67/observations.csv) · [Archive](../project/T67_experiment.zip) |
 | [G130 · Two-ended ranging with one unknown mirror wait](../experiments/G130/result.md) | With eight-tick hands, a reflector at site two and a three-tick common wait left seven compatible positions among sites 0–12. With 13-tick hands the same setup uniquely identified site two. Subtracting the end records removes the shared wait but leaves a modular constraint. | [Readings](../experiments/G130/observations.csv) · [Archive](../project/G130_experiment.zip) |
 | [T66 · Can a finite clock erase which-return information?](../experiments/T66/result.md) | For a nine-level hand delayed four ticks, ignoring the hand gave dark-port probability 0.5. Selecting its zero-energy component restored destructive interference to numerical precision, but only one launch in nine passed that selection. | [Readings](../experiments/T66/observations.csv) · [Archive](../project/T66_experiment.zip) |
 | [G129 · Optimal discrimination between two return times](../experiments/G129/result.md) | On a nine-level hand, equal-prior delays zero and one quarter tick could be distinguished with optimal success 0.716431. Measuring the tick face gave 0.593685. These are single-copy probabilities for known hypotheses under ideal measurements. | [Readings](../experiments/G129/observations.csv) · [Archive](../project/G129_experiment.zip) |

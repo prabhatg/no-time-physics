@@ -4,6 +4,7 @@ This project tests whether time emerges from local events and material records. 
 
 - [Research goal](RESEARCH_GOAL.md)
 - [Live evidence index](docs/evidence.md)
+- [Autonomous transport of a pair of clock readings](docs/B17.md) · [Five verified experiment archives](docs/B17_checksums.sha256)
 - [Finite clock faces as ranging instruments](docs/B16.md) · [Five verified experiment archives](docs/B16_checksums.sha256)
 - [Two finite clocks through a local turnaround](docs/B15.md) · [Five verified experiment archives](docs/B15_checksums.sha256)
 - [What edge spectra reveal about extent](docs/B14.md) · [Five verified experiment archives](docs/B14_checksums.sha256)
