@@ -1,0 +1,1 @@
+The centered difference removes every affine term in a quadratic variance at steps 0, 16 and 32. This is a shared batch control. Z3 checks the negated real identity; Lean source states an integer or natural-number counterpart. No physical model is certified.

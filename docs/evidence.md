@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · through T56 and G120 · 8 December 2026 (Eastern)**
+**Project research index · through T59 and G122 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -8,7 +8,7 @@ Project instructions for recovering experiments, preserving new results, and res
 
 ## Current handoff for the next run
 
-[Batch 12](B12.md). Compare the two rest-calibrated quantum bands on the same moving event joins, then test the sensitivity of their rates to a sudden reversal.
+[Batch 13](B13.md). Compare null link counts with spectral readings of a finite bound system whose hopping and extent can change independently.
 
 ## New experiments on event records, field response and causal growth
 
@@ -16,6 +16,11 @@ The **primary hypothesis is that time emerges from physical events**. Distance m
 
 | Experiment | Result | Reproduction |
 |---|---|---|
+| [T59 · What a sudden turnaround does to a clock band](../experiments/T59/result.md) | An abrupt reversal from k=0.85 to −0.85 at coin angle 0.2 transferred 0.970441 of the preparation to the opposite band. With angle 0.65 the fraction was 0.779640. Leaving momentum unchanged transferred zero to numerical precision. | [Code and data](../experiments/T59/) · [Archive](../project/T59_experiment.zip) |
+| [G122 · Packet spreading at equal centroid velocity](../experiments/G122/result.md) | At the same central speed 0.6 and bandwidth 0.08, the ballistic variance coefficients were 0.029525 and 0.002041 sites²/layer² for angles 0.25 and 0.65. Equal central speed left a factor of about 14.5 between the spreading rates. | [Code and data](../experiments/G122/) · [Archive](../project/G122_experiment.zip) |
+| [T58 · Do two rest-calibrated clocks agree in motion?](../experiments/T58/result.md) | At 24 sites in 40 layers the two bands gave rest-normalized rates 0.796941 and 0.759851. Both gave 1 at rest, and the Lorentz benchmark at this velocity is 0.8. The shared local walk and rest calibration alone did not enforce material-independent rates at these lattice scales. | [Code and data](../experiments/T58/) · [Archive](../project/T58_experiment.zip) |
+| [G121 · Transport speed of a localized quantum packet](../experiments/G121/result.md) | At angle 0.6, central wave number 0.9 and rms width 0.07 the packet centroid advanced 24.04852 sites in 32 layers, or 0.751516 sites per layer. The continuum packet predicted 0.830426. The rest-centered packet had zero net transport to numerical precision. | [Code and data](../experiments/G121/) · [Archive](../project/G121_experiment.zip) |
+| [T57 · A clock fringe on a coined walk](../experiments/T57/result.md) | For coin angle 0.6, wave number 0.9 and 13 layers, the local update gave a bright probability of 0.434948. The continuum dispersion calibrated at rest gave 0.005692. Accumulated phase made the band correction directly visible. | [Code and data](../experiments/T57/) · [Archive](../project/T57_experiment.zip) |
 | [G120 · Can an echo centroid reveal a split reflector?](../experiments/G120/result.md) | At unit detector width a centered return had stamp variance 1. Equal returns at offsets ±2 kept the mean zero and raised variance to 5. A single broadened Gaussian of variance 5 would also fit that variance, but gives fourth moment 75 versus 43 in the two-return data. | [Code and data](../experiments/G120/) · [Archive](../project/G120_experiment.zip) |
 | [T56 · Reading a marked return through a quantum eraser](../experiments/T56/result.md) | At zero delay and zero phase the two marker bins gave bright fractions 0 and 1. Each accepted half of the launches. Discarding the marker gave 0.5. At delay 2 each selected bin retained only 0.135335 fringe visibility. | [Code and data](../experiments/T56/) · [Archive](../project/T56_experiment.zip) |
 | [G119 · Two-photon timing with a frequency mismatch](../experiments/G119/result.md) | A frequency offset of two bandwidth units at zero delay gave 0.316060 opposite-port coincidences per pair. A unit delay at zero detuning gave the same result. A zero-delay frequency calibration matters for ranging with this single reading. | [Code and data](../experiments/G119/) · [Archive](../project/G119_experiment.zip) |

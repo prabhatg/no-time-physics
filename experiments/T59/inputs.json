@@ -1,0 +1,67 @@
+{
+  "id": "T59",
+  "cases": [
+    {
+      "m": 0.2,
+      "k": 0.3,
+      "action": "unchanged"
+    },
+    {
+      "m": 0.2,
+      "k": 0.3,
+      "action": "stop"
+    },
+    {
+      "m": 0.2,
+      "k": 0.3,
+      "action": "reverse"
+    },
+    {
+      "m": 0.2,
+      "k": 0.85,
+      "action": "unchanged"
+    },
+    {
+      "m": 0.2,
+      "k": 0.85,
+      "action": "stop"
+    },
+    {
+      "m": 0.2,
+      "k": 0.85,
+      "action": "reverse"
+    },
+    {
+      "m": 0.65,
+      "k": 0.3,
+      "action": "unchanged"
+    },
+    {
+      "m": 0.65,
+      "k": 0.3,
+      "action": "stop"
+    },
+    {
+      "m": 0.65,
+      "k": 0.3,
+      "action": "reverse"
+    },
+    {
+      "m": 0.65,
+      "k": 0.85,
+      "action": "unchanged"
+    },
+    {
+      "m": 0.65,
+      "k": 0.85,
+      "action": "stop"
+    },
+    {
+      "m": 0.65,
+      "k": 0.85,
+      "action": "reverse"
+    }
+  ],
+  "abs_tol": 1e-10,
+  "min_rival_error": 0.05
+}
