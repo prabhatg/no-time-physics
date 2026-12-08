@@ -1,5 +1,7 @@
 # Where the G-series stands
 
+Batch 8 covers [G108](../experiments/G108/result.md), [G109](../experiments/G109/result.md), [G110](../experiments/G110/result.md). [Bound-state and decay clocks](B8.md)
+
 Batch 7 covers [G106](../experiments/G106/result.md), [G107](../experiments/G107/result.md). [Quantum exchange between a source, mediator and receiver](B7.md)
 
 G-series results in this checkpoint include [G103](../experiments/G103/result.md), [G104](../experiments/G104/result.md), [G105](../experiments/G105/result.md). [Geometry, spin and joint source readings](B6.md)
