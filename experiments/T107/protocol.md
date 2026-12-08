@@ -1,0 +1,9 @@
+# T107 · A local sensor selects the weak-clock sampling law
+
+## Frozen comparison
+
+For the B31 held fixture aggregate all 80 home-bin masses as registered in inputs. A fresh, independent spectator K⁰ is prepared at launch and assayed at the closing edge t_hi of the bin containing the B31 home capture. The use of bin edges is a physical acquisition schedule. Use one generator unit = 10⁻¹¹ s and the inherited T98 CP-symmetric two-state Hamiltonian. Tabulate the home loss, original survivors and converted survivors, split separately from all non-home events. Compare true home-weighted spectra to a rival with identical total home yield but conditional sampling proportional to the marginal counter trigger. Include a fixed mean exposure control and a midpoint sensitivity calculation as alternative schedules. Matrix evolution and mass-eigenstate benchmark must agree <1e−11. Require true vs marginal-trigger converted fraction contrast >1e−6 per home, budget closure 1e−11. Compute hypothetical independent Bernoulli counts per arm for three standard errors versus the rival. These are simulated sensor records.
+
+## Calibration and scope
+
+The upstream one-shot interaction of a B31 finite 16-cell, four-step battery counter with an on-site sensor happens at a physical stochastic stopping time. Home need not be the first path crossing. B33 transfers the exact held joint home-bin law by a prespecified selector. It is an exogenous gate for a separate prepared test system. Weak decay and fresh path probes do not feed back on B31. Tabulate loss per original launch and explicitly label conditional readouts. Conventional timed quantum mechanics, the finite battery kinetics, binning, length standards, Planck units, register control and external weak input parameters are supplied. No random draws or parameter fit. Expected rounding tolerance is stated with each score. Protocol is frozen before the upstream scores are used.

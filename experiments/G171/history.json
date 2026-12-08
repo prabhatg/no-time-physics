@@ -1,0 +1,11 @@
+{
+  "experiment": "G171",
+  "protocol_commit": "d3a656dd1a13e4a7fcbaf10ec5afc72de0d9b34d",
+  "protocol_commit_utc": "2026-12-08T13:31:31-05:00",
+  "checkpoint_commit": "7466fc03c78b5df81612f66cd81c6be1de525b2a",
+  "checkpoint_commit_utc": "2026-12-08T13:35:26-05:00",
+  "supplemental_replays": [
+    "kinetic"
+  ],
+  "scope": "The preregistration branch freezes the protocol and any explicitly archived input files. The checkpoint branch records the completed implementation and outputs. Commit dates are recorded by the host clock."
+}

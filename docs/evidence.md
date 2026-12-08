@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · through T106 and G170 · 8 December 2026 (Eastern)**
+**Project research index · through T109 and G172 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -10,7 +10,7 @@ Project instructions for recovering experiments, preserving new results, and res
 
 ## Current handoff for the next run
 
-[Batch 32](B32.md). Use an independently measurable second spectral weight to forecast clock revival on a new ring; test how the result changes when the field probe and reference share dynamical back-action.
+[Batch 33](B33.md). Prepare an independent weak probe on a second carrier route. Predict absolute launch-weighted conversion and pointer work from one detector calibration, including signed interference data.
 
 ## New experiments on event records, field response and causal growth
 
@@ -18,6 +18,11 @@ The **primary hypothesis is that time emerges from physical events**. Distance m
 
 | Experiment | Result | Reproduction |
 |---|---|---|
+| [T107 · A local sensor selects the weak-clock sampling law](../experiments/T107/result.md) | The 80 T102 home-capture bins gave 0.163045 surviving flavour conversions per home capture, versus 0.085679 using the marginal trigger-time law normalized to the same home yield. | [Readings](../experiments/T107/observations.csv) · [Archive](../project/T107_experiment.zip) |
+| [T108 · Two balanced counters with identical clicks perturb flavour differently](../experiments/T108/result.md) | At identical initial pointer-click probability 0.00105326 per launch, two marked-branch phases produced 0.214717 and 0.131840 later surviving conversions per home capture. | [Readings](../experiments/T108/observations.csv) · [Archive](../project/T108_experiment.zip) |
+| [T109 · Work on a monitored weak probe differs from heat exported by its register](../experiments/T109/result.md) | The two pointer pulses each deposited 0.451457 gap units of heat per surviving home event. Their drive work differed, at 0.450046 and 0.434558. | [Readings](../experiments/T109/observations.csv) · [Archive](../project/T109_experiment.zip) |
+| [G171 · Conditional port phases recover a range hidden by which-path marks](../experiments/G171/result.md) | The same marker hid a spatial fringe on pooling. Reversing its recorded sign restored visibility 0.916515 and recovered a two-unit separation. An independent collisional ring transported both momentum and energy. | [Readings](../experiments/G171/observations.csv) · [Archive](../project/G171_experiment.zip) |
+| [G172 · Rewinding the same finite pointer tests whether a copy escaped](../experiments/G172/result.md) | Reversing a marker brought path X back to 1 when its record remained local. With an external orthogonal copy, the same operation gave X=0; reversing the copy before the marker restored X=1. | [Readings](../experiments/G172/observations.csv) · [Archive](../project/G172_experiment.zip) |
 | [T105 · Can a single-link calibration predict larger-ring meson lines?](../experiments/T105/result.md) | On a three-site SU(3) ring the first visible meson gap was 0.998529. A static scalar string with the same one-link electric scale predicted 1.190630. | [Readings](../experiments/T105/observations.csv) · [Archive](../project/T105_experiment.zip) |
 | [T106 · Does the lowest color line suffice for a clock prediction?](../experiments/T106/result.md) | On five sites, two positive three-line spectra matched the first gap and an early return yet predicted late returns of 0.056144 and 0.145424. The full color evolution gave 0.365394. | [Readings](../experiments/T106/observations.csv) · [Archive](../project/T106_experiment.zip) |
 | [G168 · Static color-string energy at several separations](../experiments/G168/result.md) | Pinning quark and antiquark opposite each other on a six-link ring cost 1.339291 in the magnetic ground state, compared with the zero-magnetic three-link cost of 1.5. | [Readings](../experiments/G168/observations.csv) · [Archive](../project/G168_experiment.zip) |
