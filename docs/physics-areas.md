@@ -1,5 +1,9 @@
 # Physics areas, measurements and supplied laws
 
+## B52 · Two short flux measurements calibrate a finite-energy quantum circuit
+
+The junction and two loop calibrations transfer to quantum clocks, memory reversal, field work and particle probes. Reversing a route record restores interference only when no second record retains the route. [Methods, readings and assumptions](B52.md)
+
 ## B51 · One short gravity meter predicts clocks, rods and radar on two new layouts
 
 A measured simulated work-to-gravity conversion replaces the previous assumed numerical gain in the predictions. The timing and spatial profile of a transfer remain additional physical inputs. Real detector selection changes the observed ensemble. [Methods, readings and assumptions](B51.md)

@@ -2,7 +2,7 @@
 
 B numbers identify five-experiment publication batches in this repository. A T or G number identifies an individual experiment, its protocol, its simulated readings and its archive. B1 grouped T27, G91, T28, G92 and G93. B2 grouped T29, G94, T30, G95 and T31. A forecast produced in T28 carried over to a different instrument in G93. Grouping the runs preserved both the shared prediction and the separate tests. [B1 results](B1_T27-G93.md) · [B1 forecast history](B1_T27-G93_history.md) · [B2 results](B2_T29-T31.md) · [B2 forecast history](B2_T29-T31_history.md)
 
-The B1–B51 checksum lists cover 255 distinct experiments, T27–T154 and G91–G217. The 170 earlier B1–B34 archive digests were rechecked at the B34 checkpoint. B35 onward includes a per-archive record of fresh extraction, history verification and output regeneration. From the repository root, `sha256sum --quiet -c docs/B*_checksums.sha256` checks the complete archive series. [First batch](B1_T27-G93.md) · [Latest batch](B51.md) · [Live index](evidence.md)
+The B1–B52 checksum lists cover 260 distinct experiments, T27–T156 and G91–G220. The 170 earlier B1–B34 archive digests were rechecked at the B34 checkpoint. B35 onward includes a per-archive record of fresh extraction, history verification and output regeneration. From the repository root, `sha256sum --quiet -c docs/B*_checksums.sha256` checks the complete archive series. [First batch](B1_T27-G93.md) · [Latest batch](B52.md) · [Live index](evidence.md)
 
 | Batches | Questions developed | Selected handoffs |
 |---|---|---|
@@ -29,6 +29,7 @@ The B1–B51 checksum lists cover 255 distinct experiments, T27–T154 and G91�
 | B49 | What do energy-limited detection and cooperative strain do to shared clock and distance readings? | [Five experiments](B49.md) · [Replays](replay/B49.jsonl) |
 | B50 | Which clock, photon and spatial measurements follow a redistributed source energy? | [Five experiments](B50.md) · [Replays](replay/B50.jsonl) |
 | B51 | Does one locally measured source strength transfer to clock and distance readings? | [Five experiments](B51.md) · [Replays](replay/B51.jsonl) |
+| B52 | Which hidden flux response and which stored record still change the predictions? | [Five experiments](B52.md) · [Replays](replay/B52.jsonl) |
 
 ## Earlier labels that matter for continuity
 

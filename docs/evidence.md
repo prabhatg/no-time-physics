@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · through T154 and G217 · 8 December 2026 (Eastern)**
+**Project research index · through T156 and G220 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -10,7 +10,21 @@ Project instructions for recovering experiments, preserving new results, and res
 
 ## Current handoff for the next run
 
-[Batch 51](B51.md). Use more than one source-sensitive interior reading to test whether the calibrated total fixes where and when energy is absorbed. Carry those observables to independent clock and matter-wave probes. [Theory through B50](theory-after-B50.md) · [B-series history](B-series-status.md)
+[Batch 52](B52.md). Prepare and read the cyclic flux transition itself with available work; then use a genuinely different enclosed-path circuit to test whether all calibrated transition phases suffice. [Theory through B50](theory-after-B50.md) · [B-series history](B-series-status.md)
+
+## B52 · Two short flux measurements calibrate a finite-energy quantum circuit
+
+A physically populated high-flux loop and signed cosine and sine readings on two reference loops remove the earlier sine-branch and unmeasured high-flux alternatives within the registered parameter range. Every successful charged hop must draw from a bounded work store or charge it. Refusals are observed where they occur.
+
+| Experiment | Held result | Reproduce |
+|---|---|---|
+| [T155 · Clock reunion with a bounded work store](../experiments/T155/result.md) | For the nominal locked couplings one of sixteen port tests narrowly excluded a classical mixture at 0.01 per complex reading. All sixteen susceptible cases excluded it. | [Files](../experiments/T155/README.md) · [ZIP](../project/T155_experiment.zip) |
+| [T156 · Written, erased and copied route records](../experiments/T156/result.md) | Both finite-record interventions produced their target identities in 176/176 comparisons. On removing the only record, clock readings and yields returned to the unmarked values. | [Files](../experiments/T156/README.md) · [ZIP](../project/T156_experiment.zip) |
+| [G218 · Finite field work and refused charged hops](../experiments/G218/result.md) | On the biased trident, lowering the available bank raised refusal probability from 0.04987 to 0.40300. Mean field work changed from +0.62182 to −0.30769. The full terminal energy ledger closed. | [Files](../experiments/G218/README.md) · [ZIP](../project/G218_experiment.zip) |
+| [G219 · Noncommuting colour transport and returned singlets](../experiments/G219/result.md) | Two fully short-indistinguishable cyclic laws still imposed a worst-case error floor of 0.02818, including all new quadratures. Matched laws met the registered tolerance. | [Files](../experiments/G219/README.md) · [ZIP](../project/G219_experiment.zip) |
+| [G220 · Flavour conversion, finite-bank refusals and loss](../experiments/G220/result.md) | The worst-world short-only floor was 0.05372. Absolute survival, conversion and refused/lost branches are retained for each preparation. | [Files](../experiments/G220/README.md) · [ZIP](../project/G220_experiment.zip) |
+
+[Archive checksums](B52_checksums.sha256) · [Clean replay and history checks](replay/B52.jsonl) · [Verification program](replay/verify_archive.py)
 
 ## B51 · One short gravity meter predicts clocks, rods and radar on two new layouts
 
