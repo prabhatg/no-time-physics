@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · through T94 and G157 · 8 December 2026 (Eastern)**
+**Project research index · through T96 and G160 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -10,7 +10,7 @@ Project instructions for recovering experiments, preserving new results, and res
 
 ## Current handoff for the next run
 
-[Batch 27](B27.md). Replace the scheduled home measurement with a finite physical counter. Predict both click ports, state-resolved arrival bins and detector work under a change in sensitivity; keep the same calibration and 0.01 criterion.
+[Batch 28](B28.md). Carry a clock and an energy-resolving detector into a larger gauge-invariant matter system and forecast a second spectral or scattering observable after freezing the first energy calibration.
 
 ## New experiments on event records, field response and causal growth
 
@@ -18,6 +18,11 @@ The **primary hypothesis is that time emerges from physical events**. Distance m
 
 | Experiment | Result | Reproduction |
 |---|---|---|
+| [T95 · Does one action calibration transfer to a dynamical meson?](../experiments/T95/result.md) | At reference population 0.80 the separated-quark probability was 0.381497. Multiplying the color action quantum by 1.25 at fixed energy predicted 0.265011. | [Readings](../experiments/T95/observations.csv) · [Archive](../project/T95_experiment.zip) |
+| [T96 · Read a gauge clock’s direction at the event](../experiments/T96/result.md) | At U(1) reading 0.94 and hopping 0.28, the separated-quark probability was 0.053770 on the falling branch and 0.685757 on the rising branch. The current sign identified each branch. One registered late-time cutoff check failed. | [Readings](../experiments/T96/observations.csv) · [Archive](../project/T96_experiment.zip) |
+| [G158 · Does return to the same site restore a color singlet?](../experiments/G158/result.md) | An on-site reading occurred on 29.1531% of launches. Singlets contributed 17.2308% and octets 11.9223% of all launches. The quark can also occupy the distant site. | [Readings](../experiments/G158/observations.csv) · [Archive](../project/G158_experiment.zip) |
+| [G159 · A closed color loop predicts a charged two-path response](../experiments/G159/result.md) | Two charged paths through the color link gave a signed transfer contrast of +0.210499 in squared-energy units. Finite detector acceptance shifted its absolute baseline by 0.000088445, exceeding the registered tolerance. | [Readings](../experiments/G159/observations.csv) · [Archive](../project/G159_experiment.zip) |
+| [G160 · Flux-assisted inference of loop area](../experiments/G160/result.md) | The frozen inversion accepted neither of the two true areas. A separately calibrated detector midpoint subsequently recovered 0.8 and 8.653982 from the same original measurements. | [Readings](../experiments/G160/observations.csv) · [Archive](../project/G160_experiment.zip) |
 | [T92 · First return to a finite home detector](../experiments/T92/result.md) | The home detector captured 15.3659% of launches, the bypass detector 69.1658%, and 15.4683% survived to the cutoff. A transparent contact still gave 1.3454% home captures. | [Readings](../experiments/T92/observations.csv) · [Archive](../project/T92_experiment.zip) |
 | [T93 · The full flight read by a co-located clock pair](../experiments/T93/result.md) | At the held contact the pooled full-flight A, B and exchange errors were 0.005821, 0.007070 and 0.008310. Correcting the known flight phase exposed contact errors of 0.003892, 0.029929 and 0.014869. | [Readings](../experiments/T93/observations.csv) · [Archive](../project/T93_experiment.zip) |
 | [T94 · Can a returned carrier be described by a passive duration?](../experiments/T94/result.md) | Four initial clock energy states gave home yields from 13.4654% to 17.3663%. Conditioning on a home capture raised B's excited fraction from 50% to 54.8546%. | [Readings](../experiments/T94/observations.csv) · [Archive](../project/T94_experiment.zip) |

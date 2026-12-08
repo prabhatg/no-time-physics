@@ -6,6 +6,7 @@ This project tests whether time emerges from local events and material records. 
 - [What the latest 20 experiments change in the theory](docs/theory-after-B26.md)
 - [Live evidence index](docs/evidence.md)
 - [Physics areas, measurements and open questions](docs/physics-areas.md)
+- [Dynamical color matter, quantum clock currents and flux as an area probe](docs/B28.md) · [Five experiment archives](docs/B28_checksums.sha256)
 - [First arrivals of two ticking clocks at a finite home detector](docs/B27.md) · [Five experiment archives](docs/B27_checksums.sha256)
 - [Clock counts, spacelike rulers and expansion history](docs/B26.md) · [Five experiment archives](docs/B26_checksums.sha256)
 - [Weak flavour, material clocks and a finite memory of returns](docs/B25.md) · [Five experiment archives](docs/B25_checksums.sha256)

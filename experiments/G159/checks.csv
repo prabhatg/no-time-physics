@@ -1,0 +1,12 @@
+test,measured,requirement,passed
+fundamental electric gap and vacuum,0,<1e-09,True
+left link gradients,4.343588626349e-09,<1e-07,True
+endpoint gauge transformations,3.623071274882e-14,<1e-07,True
+quadrature refinement,3.885780586188e-16,<1e-09,True
+Hermiticity,1.609823385706e-15,<1e-09,True
+normalization,2.22044604925e-16,<1e-09,True
+projected first moment forecast,8.844475739578e-05,<1e-08,False
+zero-source contrast,5.551115123126e-17,<1e-09,True
+charged path contrast,0.2104991278115,>0.02,True
+inclusive norm cross-check,2.22044604925e-16,<1e-08,True
+cutoff,0.0001728144609681,<0.001,True
