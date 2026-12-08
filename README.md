@@ -7,6 +7,7 @@ This project tests a candidate unified theory in which time and distance both em
 - [Theory checkpoint through B54](docs/theory-after-B54.md) · [Theory checkpoint through B50](docs/theory-after-B50.md) · [Theory checkpoint through B46](docs/theory-after-B46.md) · [Theory checkpoint through B42](docs/theory-after-B42.md) · [Theory checkpoint through B38](docs/theory-after-B38.md) · [Theory checkpoint through B34](docs/theory-after-B34.md) · [Theory checkpoint through B30](docs/theory-after-B30.md) · [Earlier theory checkpoint through B26](docs/theory-after-B26.md)
 - [Live evidence index](docs/evidence.md)
 - [Physics areas, measurements and open questions](docs/physics-areas.md)
+- [Signed work and heat at a receiving radius predict material clocks and an atom fringe](docs/B59.md) · [Five experiment archives](docs/B59_checksums.sha256)
 - [One measured action scale across material clocks and a finite calorimeter](docs/B58.md) · [Five experiment archives](docs/B58_checksums.sha256)
 - [Finite carrier collisions determine admission and release times](docs/B57.md) · [Five experiment archives](docs/B57_checksums.sha256)
 - [A finite-work measurement of the cyclic electric phase predicts repeated clock encounters](docs/B56.md) · [Five experiment archives](docs/B56_checksums.sha256)

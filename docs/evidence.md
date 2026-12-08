@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · through T171 and G235 · 8 December 2026 (Eastern)**
+**Project research index · through T174 and G237 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -10,7 +10,21 @@ Project instructions for recovering experiments, preserving new results, and res
 
 ## Current handoff for the next run
 
-[Batch 58](B58.md). Read the piston with two local material clocks and an independent displacement pickup. Tag stored energy and heat separately at the source and at a receiving radius. Freeze event-by-event forecasts for a third material, two pulse widths and two unused routes, then test both reunion phases, the atom fringe, the spatial reading and receiver heat with one work-to-action calibration. [Theory through B58](theory-after-B58.md) · [B-series history](B-series-status.md)
+[Batch 59](B59.md). Measure or model the transport law on a separate path, then vary an unseen thermal contact or finite relay delay while requiring the same pre-launch prediction of both reunion clocks and the full atom fringe. Test whether a coarser local record can still separate states with equal final signed energy and different histories. [Theory through B58](theory-after-B58.md) · [B-series history](B-series-status.md)
+
+## B59 · Signed work and heat at a receiving radius predict material clocks and an atom fringe
+
+Tagged stored energy and heat travel separately across a receiving radius. Local sensors record outward and inward passages, including recrossings after reflection. Two calibrated oscillator phases and an independent piston displacement pickup connect the measured traffic to two clocks at actual returns and to an atom interferometer with a moving mirror. Predictions made before launch are scored separately from reconstructions using an observed launch record.
+
+| Experiment | Held result | Reproduce |
+|---|---|---|
+| [T172 · Two clocks at moving piston reunions](../experiments/T172/result.md) | The correct transport law passed 24/24 pre-launch clock means in each world. Exchanging only the heat transport passed 1/24 in each. Keeping only the reference clock failed all 24 in each world. | [Files](../experiments/T172/README.md) · [ZIP](../project/T172_experiment.zip) |
+| [T173 · Local reconstruction, selection and finite receiver work](../experiments/T173/result.md) | Matched forecasts passed 48/48 per world. Conditional reconstruction gave 72/72 rotor and 72/72 doublet readings below 0.01, including timeouts. In the both-mobile source 24.52% and 26.08% of Cinder and Opal launches ended without a capture. | [Files](../experiments/T173/README.md) · [ZIP](../project/T173_experiment.zip) |
+| [T174 · Signed source history and the moving-mirror atom fringe](../experiments/T174/result.md) | The matched law predicted 6/6 pre-launch atom readings in each world. Counting inward and outward crossings as positive or substituting terminal net energy failed all six in each. Exponentiating the mean phase failed both fringes and both visibilities per world. | [Files](../experiments/T174/README.md) · [ZIP](../project/T174_experiment.zip) |
+| [G236 · Independent ruler and optical round-trip measurements](../experiments/G236/result.md) | The matched source-pickup law predicted all 24 rod and radar outputs per world. A vacuum optical-path model passed 16/24. Launches with zero final transport returned the unloaded lengths even when energy had crossed and recrossed. | [Files](../experiments/G236/README.md) · [ZIP](../project/G236_experiment.zip) |
+| [G237 · Per-launch signed measurements of work and heat across the receiver](../experiments/G237/result.md) | The tag-level law passed 276/276 original-launch accounting comparisons per world. In the both-mobile preparation the mean outward/inward heat was 0.51/0.21 units, leaving 0.30 net per original launch. In the insulated case 0.4325 heat units per launch stayed at the source. Both worlds shared the original calorimeter split. | [Files](../experiments/G237/README.md) · [ZIP](../project/G237_experiment.zip) |
+
+[Archive checksums](B59_checksums.sha256) · [Clean replay and history checks](replay/B59.jsonl) · [Verification program](replay/verify_archive.py)
 
 ## B58 · One measured action scale across material clocks and a finite calorimeter
 

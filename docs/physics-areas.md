@@ -1,5 +1,9 @@
 # Physics areas, measurements and supplied laws
 
+## B59 · Signed work and heat at a receiving radius predict material clocks and an atom fringe
+
+Two side sensors and a central meter distinguish outgoing work from returning energy and separate finite receiver occupancy from source dissipation. A clock-and-displacement record reconstructs trajectories conditionally, while a separately frozen physical transport model predicts their full ensemble in advance. [Methods, readings and assumptions](B59.md)
+
 ## B58 · One measured action scale across material clocks and a finite calorimeter
 
 A spring and time gate calibrate the action response. Two running clocks, a mobile support and a finite quantum receiver test different consequences. Local classical gravimetry and neutron spectroscopy bound one combination of passive response and action scale. [Methods, readings and assumptions](B58.md)

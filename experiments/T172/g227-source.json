@@ -1,0 +1,61 @@
+{
+  "cadence": 0.125,
+  "calibration_hashes": {
+    "b51-meter.json": "7f1ba417ac7810749bc6aacca397ae2f27288e208527184ce01a889a68b72655",
+    "short-clock.csv": "9e444bd0f0d1e30f17def73289395e500311eb3b85d03f1f90a8d410e8608048",
+    "short-meters.csv": "88cbe964fbf5f671a8ae4f7fdf6e7ddcdad6b317e5775db5379af37da5989a14",
+    "short-work.json": "084b3a609b3d253f918a0586451aa2f5b533ac652ea80df4874bbc988c77ae7a"
+  },
+  "channels": {
+    "between": [
+      1.86,
+      1.96
+    ],
+    "inside": [
+      1.12,
+      1.18
+    ]
+  },
+  "clock_error": 0.00012,
+  "clock_exclusion_rad": {
+    "alias": 0,
+    "central": 0.01446385151542604,
+    "spread": 0
+  },
+  "fit": {
+    "compatible_schedules": [
+      "spread",
+      "alias"
+    ],
+    "kappa": 0.00571989458117714,
+    "kappa_bounds": [
+      0.005716077257132284,
+      0.005723711912501132
+    ],
+    "schedule": "spread",
+    "trap_bounds": [
+      0.4966353723348753,
+      0.5039138843213922
+    ],
+    "trap_fraction": 0.5002771685086338
+  },
+  "meter_error": 2e-05,
+  "retarded_duration_range": [
+    0.99,
+    1.01
+  ],
+  "schema": "B55-deposition-v1",
+  "short_geometry": {
+    "D": 1.0,
+    "M": 0.2,
+    "a": 0.95,
+    "b": 2.55,
+    "jr": [
+      1.2,
+      1.47
+    ],
+    "m": 0.145,
+    "q": 4,
+    "s": 1.6
+  }
+}

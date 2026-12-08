@@ -1,0 +1,79 @@
+{
+  "bath": {
+    "bit_gap": 1,
+    "excitations": 2,
+    "sites": 6
+  },
+  "calibrants": {
+    "bridge_extension_at_unit_force": 2,
+    "mass": 1,
+    "piston_length": 6,
+    "preload_magnitude": 1,
+    "pressure_gain": 3,
+    "rod": 1,
+    "spring_extension_at_unit_force": 1
+  },
+  "eff": {
+    "hits": 424720,
+    "trials": 524288
+  },
+  "free": {
+    "ramsey": [
+      0.9899349297380737,
+      0.14152326623023773
+    ],
+    "rotor": [
+      0.9974805586421406,
+      0.07094036320010678
+    ],
+    "zeeman_work": 0.0
+  },
+  "impulse": {
+    "ramsey": [
+      -0.4511022442191659,
+      0.8220214025978223
+    ],
+    "rotor": [
+      0.9727466980222181,
+      0.2318703549116868
+    ],
+    "zeeman_work": 0.17377253733799575
+  },
+  "launch0": {
+    "hits": 245964,
+    "trials": 524288
+  },
+  "launch1": {
+    "hits": 320286,
+    "trials": 524288
+  },
+  "launch2": {
+    "hits": 277906,
+    "trials": 524288
+  },
+  "launch3": {
+    "hits": 204634,
+    "trials": 524288
+  },
+  "launch4": {
+    "hits": 293792,
+    "trials": 524288
+  },
+  "spring": {
+    "bond_retained": 0.75,
+    "heat": 0.25,
+    "impulse_to_first_release": 2,
+    "work_quanta": 1
+  },
+  "wait": {
+    "ramsey": [
+      0.9840222304099034,
+      0.1780456403822307
+    ],
+    "rotor": [
+      0.9974805586421406,
+      0.07094036320010678
+    ],
+    "zeeman_work": 0.0
+  }
+}

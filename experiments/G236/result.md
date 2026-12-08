@@ -1,0 +1,11 @@
+# G236 · Independent rod and optical radar from the measured packet flux
+
+The matched source and mechanical pickup predicted all 24 original-launch rod and radar readings in each world. The largest matched discrepancy was 0.0000334 unit, consistent with quantization. Interchanging the heat transport passed 8/24 in either world. Assuming vacuum optical propagation passed 16/24, including the rod readings and zero-load returns.
+
+On Opal preparation 5, the both-mobile case increased the equilibrium rod span to 2.4400 rods and the round-trip optical delay to 1.68677 reference radians. Holding heat inside the source gave 2.3900 and 1.53806. Closed-loop preparation 1 had outward and inward traffic but no net export and returned the unloaded values: 1.7200 rods and 1.07500 reference radians on Cinder, 2.3100 and 1.44375 on Opal. A static rod cannot identify the chronological passages that altered a transient atom phase.
+
+The material arms, force transfer, link-dependent index law, stationary readout and optical speed in rods per reference angle are inputs. The rod uses a physical displacement pickup with a measured spring calibration. Radar propagates a signal in the optically loaded lengths and is read on a separate phase standard. The scaffold is driven by a copy of measured net transport. In particular, an escaping packet that traversed R is distinct from an actual deposit in the outer wall. [Per-launch signed state](flow.csv) · [Metered spring calibration](piston-short.json)
+
+The pre-launch and held calculations use distinct numeric routes. The advance solver operates in local reference angle with measured piston response and supplied preparation geometry. The held apparatus evolves actual material quadratures and packet flight in a laboratory coordinate and reports readings from finite local counters. All registered source-closure and launch-weight checks passed. The short calibration history is included alongside the experiment's pre-score history. [Protocol, physical assumptions and units](protocol.md) · [Pre-launch predictions](predictions.csv) · [Independent observations](instrument.csv) · [All predictions including failed alternatives](observations.csv) · [Conservation and denominator checks](checks.csv)
+
+![Pre-launch model comparisons](figure.svg)
