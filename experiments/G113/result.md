@@ -1,0 +1,9 @@
+# G113 · Pulse stretching from freely separating relays
+
+Across three coasting links, pulses emitted 16 local units apart arrived **31.25** units apart. A and B were independent clocks calibrated on G92's static one-tile round trips. They recorded outgoing gaps of 48 and 32 ticks, and received gaps of 93.75 and 62.5 ticks respectively. Both give the same dimensionless ratio **1.953125**. The six-link chain gave 3.8146973. Sending toward the inner end of the expanding three-link chain gave 1.953125 again; the time-reversed contracting assembly gave 0.512. Counts here include interpolation within the ideal clock cycle.
+
+The local preparation imparts relative speed 9/41 to each adjacent pair. For the isolated endpoint the laboratory pulse gap is Δτ/(1−v); dividing by the receiver Lorentz factor gives a local ratio of 5/4. Forecasting by multiplying measured single-link ratios agrees with an independent evaluator that works only with Cartesian worldlines, ray intersections and per-station proper stamps. Replacing expansion with a static, fixed propagation delay leaves the gap unchanged. A source that slows its own emission schedule can mimic the received gap on one route when its send stamps are hidden.
+
+The graph is a coasting congruence in prescribed *flat* 1+1 spacetime. The experiment starts with velocities, a common origin, light speed and a special-relativistic clock rule. The freely moving station ledger preserves individual rest masses without driving work; its test-ray readouts neglect recoil, emission and detection costs. Energy of a single photon depends on the observer measuring it. The observable predicted here is the locally measured gap ratio. Curvature, cosmic matter content, and the cause of large-scale expansion are separate questions.
+
+[Nonce and clock stamps](stamps.csv) · [Relay mass and momentum](relay_ledger.csv) · [Cases](observations.csv) · [Doppler-chain benchmark](https://doi.org/10.1119/1.3129103)

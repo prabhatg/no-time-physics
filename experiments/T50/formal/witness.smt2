@@ -1,0 +1,6 @@
+(set-logic QF_NRA)
+(declare-const a Real)(declare-const b Real)(declare-const k Real)
+(declare-const a1 Real)(declare-const b1 Real)
+(assert (> k 0))(assert (= (* a1 k) a))(assert (= (* b1 k) b))
+(assert (not (= (* a1 b) (* b1 a))))
+(check-sat)

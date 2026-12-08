@@ -1,5 +1,7 @@
 # Where the G-series stands
 
+Batch 10 covers [G113](../experiments/G113/result.md), [G114](../experiments/G114/result.md), [G115](../experiments/G115/result.md). [Signal propagation, clock drift and large-scale observations](B10.md)
+
 Batch 9 covers [G111](../experiments/G111/result.md), [G112](../experiments/G112/result.md). [Quantum clocks, gauge transformations and particle mixing](B9.md)
 
 Batch 8 covers [G108](../experiments/G108/result.md), [G109](../experiments/G109/result.md), [G110](../experiments/G110/result.md). [Bound-state and decay clocks](B8.md)

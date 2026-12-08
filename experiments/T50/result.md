@@ -1,0 +1,9 @@
+# T50 · Transfer of two quantum phase standards through expanding links
+
+T33’s isolated A and B energy gaps were 0.64 and 0.96 in its model energy units. Its calibrated phase per action gave local angular frequencies of **0.8 and 1.2 radians per tick**. On G113’s three-link expanding assembly the quadrature analyzers returned **0.4096 and 0.6144**. Their ratio stayed 1.5. On six links they fell to 0.2097152 and 0.3145728; contract the three-link assembly and the same preparations give 1.5625 and 2.34375.
+
+The forecast divided each rest frequency by the calibrated gap stretch. The independent scorer evolved both energy amplitudes at the source, calculated the two analyzer probabilities, and solved the null-ray arrival time separately for each bin. A slope fitted to the unwrapped phase against local reception time served as the frequency measurement. The sample spacing avoided phase wrapping ambiguity in this experiment. The prepared relative source phase is mapped to ideal traveling time bins with a supplied phase reference. This model does not simulate spontaneous emission.
+
+An emitter-only rule on a static path that slows A enough to match its three-link result leaves B at 1.2, a miss of **0.5856 rad/tick**. A mechanism slowing *both* emitters by the same factor matches both frequencies on this route. At a single distance, two spectral lines can rule out a particular material dependence but cannot distinguish universal source drift from a common propagation factor. T33’s action calibration, G113’s kinematics and the identification of their local clock units are supplied. These were model experiments rather than astronomical observations.
+
+[Quadrature probabilities and send/receive stamps](analyzers.csv) · [Recovered frequencies](observations.csv) · [Transferred mechanical gaps](T33_mechanical.csv) · [Line calibration](lines.csv)

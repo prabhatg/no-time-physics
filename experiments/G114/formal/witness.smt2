@@ -1,0 +1,7 @@
+(set-logic QF_NRA)
+(declare-const k Real)(declare-const u Real)(declare-const a Real)(declare-const d Real)(declare-const v Real)
+(assert (> k 0))(assert (> (- 1 (* a k u)) 0))
+(assert (= (* (- v 24) (- 1 (* a k u))) (* k k u)))
+(assert (= (* d (- 1 (* a k u))) (* a k k u u)))
+(assert (not (= v (+ 24 (* k k u) (* k d)))))
+(check-sat)
