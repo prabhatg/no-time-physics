@@ -1,0 +1,12 @@
+platform,probe,material,analyzer,AB,BA,gap,half_gap,gap_one_sigma,excludes_one_value_at_001
+momentum,shared,forced,last_plus,1,0,1,0.5,0,1
+momentum,disjoint,forced,last_plus,1,1,0,0,0,0
+momentum,equal,forced,last_plus,0,0,0,0,0,0
+momentum,shared,proposal,last_plus,0.2535130154283,0,0.2535130154283,0.1267565077142,0.0006981462522767,1
+momentum,disjoint,proposal,last_plus,0.5505867004395,0.5505867004395,0,0,0,0
+momentum,equal,proposal,last_plus,0,0,0,0,0,0
+spin,polarized_mobile,quantum,mobile_Z,0,0.7934890582081,-0.7934890582081,0.3967445291041,0.001800384868273,1
+spin,singlet,quantum,reference_X_mobile_Z,0,-0.7934890582081,0.7934890582081,0.3967445291041,0.001800384868273,1
+spin,singlet_local,quantum,mobile_Z,0,0,0,0,0,0
+spin,disjoint,quantum,mobile_Z,0,0,0,0,0,0
+spin,same_axis,quantum,mobile_Z,0,0,0,0,0,0

@@ -1,5 +1,9 @@
 # Physics areas, measurements and supplied laws
 
+## B50 · A measured local energy transfer as a source for clocks, radar and gravity
+
+The same measured finite work partition enters a conventional dynamic spacetime model. Redshifted deposition changes interior and optical measurements and preserves the exterior monopole. The pulsar and light-element comparisons anchor different supplied parts of the theory to observations. [Methods, readings and assumptions](B50.md)
+
 ## B49 · A finite calorimeter and a nonlinear rod read the same thermal contacts
 
 Both global battery blockages occur with positive frequency. Mechanical equilibrium and stored work respond to four-body structure that leaves absolute clock frequencies and echo returns unchanged. [Methods, readings and assumptions](B49.md)

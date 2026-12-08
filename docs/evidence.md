@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · through T149 and G212 · 8 December 2026 (Eastern)**
+**Project research index · through T151 and G215 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -10,7 +10,21 @@ Project instructions for recovering experiments, preserving new results, and res
 
 ## Current handoff for the next run
 
-[Batch 49](B49.md). Look for an instrument that can anticipate cooperative strain on a new topology, using only local stress and a reference mark. Independently calibrate the contact cadence of the continuous clocks. [Theory through B46](theory-after-B46.md) · [B-series history](B-series-status.md)
+[Batch 50](B50.md). Calibrate a local energy-to-inertia or gravitational response on an independent small source. Carry it unchanged into two new source and absorber layouts and jointly predict clock phase, radar, local rod, and interior and exterior tides, with the empty source included. [Theory through B50](theory-after-B50.md) · [B-series history](B-series-status.md)
+
+## B50 · A measured local energy transfer as a source for clocks, radar and gravity
+
+The signed short calorimeter record from G206 is the source input for a spherical pair of supported shells. An outgoing null pulse transfers stored energy between them. Four synthetic studies read clocks, photons, rods and tides. A separate empirical comparison predicts orbital damping and Shapiro timing from two other measurements in a pulsar binary.
+
+| Experiment | Held result | Reproduce |
+|---|---|---|
+| [T150 · Two clocks during a finite outgoing pulse](../experiments/T150/result.md) | The transfer model passed 12/12 clock and unwrapped interval readings; both alternative pulse models passed 0/12. | [Files](../experiments/T150/README.md) · [ZIP](../project/T150_experiment.zip) |
+| [T151 · Photon frequency ratio and radar echo](../experiments/T151/result.md) | The matched model passed 16/16 while frozen or delayed alternatives each passed 1/16. | [Files](../experiments/T151/README.md) · [ZIP](../project/T151_experiment.zip) |
+| [G213 · Independent rod and radar differences](../experiments/G213/result.md) | All eight differences were predicted. Keeping the rod fixed or equating round-trip change to twice the rod change each passed 4/8. | [Files](../experiments/G213/README.md) · [ZIP](../project/G213_experiment.zip) |
+| [G214 · Interior tides and exterior mass accounting](../experiments/G214/result.md) | The redistribution model passed 22/22; adding net monopole mass passed 17/22. Emission of 0.024 local units produced 0.019488 in mass parameter and proper absorption of 0.021114 or 0.020616 by radius. | [Files](../experiments/G214/README.md) · [ZIP](../project/G214_experiment.zip) |
+| [G215 · Two conservative clock terms predict pulsar damping](../experiments/G215/result.md) | The fitted masses give an orbital-period derivative of −2.40263×10⁻¹², versus −2.398(4)×10⁻¹² after kinematic correction. The same masses also predicted the reported Shapiro range and shape within uncertainty. | [Files](../experiments/G215/README.md) · [ZIP](../project/G215_experiment.zip) |
+
+[Archive checksums](B50_checksums.sha256) · [Clean replay and history checks](replay/B50.jsonl) · [Verification program](replay/verify_archive.py)
 
 ## B49 · A finite calorimeter and a nonlinear rod read the same thermal contacts
 

@@ -3,10 +3,11 @@
 This project tests a candidate unified theory in which time and distance both emerge from local events and material records. Clock agreement is the primary test. An independent spatial instrument tests distance on the same preparation wherever possible. Each experiment identifies the clocks, spatial structure and physical laws still supplied by its simulator.
 
 - [Research goal](RESEARCH_GOAL.md)
-- [Current theory and measured benchmarks](docs/theory-after-B46.md) · [B-series history](docs/B-series-status.md)
-- [Theory checkpoint through B42](docs/theory-after-B42.md) · [Theory checkpoint through B38](docs/theory-after-B38.md) · [Theory checkpoint through B34](docs/theory-after-B34.md) · [Theory checkpoint through B30](docs/theory-after-B30.md) · [Earlier theory checkpoint through B26](docs/theory-after-B26.md)
+- [Current theory and measured benchmarks](docs/theory-after-B50.md) · [B-series history](docs/B-series-status.md)
+- [Theory checkpoint through B46](docs/theory-after-B46.md) · [Theory checkpoint through B42](docs/theory-after-B42.md) · [Theory checkpoint through B38](docs/theory-after-B38.md) · [Theory checkpoint through B34](docs/theory-after-B34.md) · [Theory checkpoint through B30](docs/theory-after-B30.md) · [Earlier theory checkpoint through B26](docs/theory-after-B26.md)
 - [Live evidence index](docs/evidence.md)
 - [Physics areas, measurements and open questions](docs/physics-areas.md)
+- [A measured local energy transfer as a source for clocks, radar and gravity](docs/B50.md) · [Five experiment archives](docs/B50_checksums.sha256)
 - [A finite calorimeter and a nonlinear rod read the same thermal contacts](docs/B49.md) · [Five experiment archives](docs/B49_checksums.sha256)
 - [A short interference loop calibrates clocks, field work and particle probes](docs/B48.md) · [Five experiment archives](docs/B48_checksums.sha256)
 - [Two local contact proposals determine which clocks and bonds change](docs/B47.md) · [Five experiment archives](docs/B47_checksums.sha256)
