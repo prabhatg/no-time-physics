@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · through T84 and G147 · 8 December 2026 (Eastern)**
+**Project research index · through T86 and G150 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -10,7 +10,7 @@ Project instructions for recovering experiments, preserving new results, and res
 
 ## Current handoff for the next run
 
-[Batch 23](B23.md). Resolve both exit ports and control energy-dependent detection in a finite home-to-contact-to-home flight. Preserve the weak-coupling control and the strong-coupling failure.
+[Batch 24](B24.md). Transfer the two-record gauge clock to new loop sizes and couplings with an independently generated second event; test whether dynamical matter changes the calibration.
 
 ## New experiments on event records, field response and causal growth
 
@@ -18,6 +18,11 @@ The **primary hypothesis is that time emerges from physical events**. Distance m
 
 | Experiment | Result | Reproduction |
 |---|---|---|
+| [T85 · A U(1) clock predicts SU(3) magnetic-loop readings](../experiments/T85/result.md) | After matching initial vacuum depletion, the U(1) and SU(3) magnetic-loop populations diverged by as much as 0.008057 on the registered first-crossing comparisons. | [Readings](../experiments/T85/observations.csv) · [Archive](../project/T85_experiment.zip) |
+| [T86 · Repeated readings challenge a one-number gauge clock](../experiments/T86/result.md) | A U(1) population of 0.94 accompanied SU(3) populations 0.939630 and 0.238585 on the first falling and rising crossings at magnetic coupling 0.75. A preceding reading identified the branch in that window. | [Readings](../experiments/T86/observations.csv) · [Archive](../project/T86_experiment.zip) |
+| [G148 · Local flux recovers transported charge on a dynamical ladder](../experiments/G148/result.md) | On a compact U(1) ladder, local electric flux recovered the transported charge distribution within 2.5×10⁻¹⁴. The largest measured probability away from the original site was 0.846977. | [Readings](../experiments/G148/observations.csv) · [Archive](../project/G148_experiment.zip) |
+| [G149 · Can vacuum-subtracted string energy measure graph distance?](../experiments/G149/result.md) | The vacuum-subtracted energies for two charge pairs at graph distance two were 0.907125 and 0.698664 at magnetic coupling 0.8. Their distinct routes defeat a distance-only string-energy rule. | [Readings](../experiments/G149/observations.csv) · [Archive](../project/G149_experiment.zip) |
+| [G150 · Distance from charge-transfer moments without elapsed time](../experiments/G150/result.md) | The first occupied transfer moments identified all six vertices’ hop distances; stretching the embedding preserved those spectra. In a separate material ruler, rings with the same fundamental tick had sixth-mode ratios 5.851149 and 4.719216. | [Readings](../experiments/G150/observations.csv) · [Archive](../project/G150_experiment.zip) |
 | [T82 · An autonomous contact exchanges stored energy and returns a finite carrier](../experiments/T82/result.md) | An autonomous contact returned 0.126220 of launches and transmitted 0.873780. Switching between the four clock-energy preparations changed the return probability from 0.106113 to 0.147920. | [Readings](../experiments/T82/observations.csv) · [Archive](../project/T82_experiment.zip) |
 | [T83 · Can one excess interval predict two continuously running materials?](../experiments/T83/result.md) | The weak-probe contact interval transferred to A with complex error 0.003791 and to B with error 0.034996. The single-interval criterion failed for B. | [Readings](../experiments/T83/observations.csv) · [Archive](../project/T83_experiment.zip) |
 | [T84 · Does the exchange fringe and each material meet the reunion bound?](../experiments/T84/result.md) | The relative fringe missed by 0.017083. A finite packet gave A, B and exchange errors of 0.003792, 0.034990 and 0.017081. All three passed when contact sensitivity was reduced to 0.03. | [Readings](../experiments/T84/observations.csv) · [Archive](../project/T84_experiment.zip) |

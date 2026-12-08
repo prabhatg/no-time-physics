@@ -1,0 +1,5 @@
+test,measured,requirement,passed
+signed equal-hop splitting,-0.2084613910891,<-0.02,True
+electric-only degeneracy,0,<1e-9,True
+sparse verifier,2,<1e-9,False
+cutoff,2.641267171644e-08,<1e-5,True
