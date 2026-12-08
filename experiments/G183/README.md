@@ -1,0 +1,5 @@
+# G183 · Two routes for an optical delay with the same redshift
+
+[Protocol](protocol.md) · [Results](result.md) · [Signed measurements](observations.csv) · [Figure](figure.svg)
+
+Run `bash replay.sh` in a clean extraction using the [reference environment](environment.txt). The script regenerates the short-fixture [calibration](calibration.csv), copies only public settings and that count into a temporary forecast directory, and then regenerates the [frozen forecasts](predictions.csv), [raw instrument records](raw.csv), [normalized readings](instrument.csv), decisions and figure. No network or random seeds are needed. Each experiment includes the common B38 model sources to permit standalone replay. Select the instrument through experiment.txt. The scoped Git history separates registration, committed numerical predictions, and observations. Compare final output bytes on the reference stack. For differing libraries, raw frequency/phase and normalized scores should agree within 2e−7; the decisions and rod counts should agree exactly.

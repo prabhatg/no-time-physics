@@ -3,10 +3,11 @@
 This project tests whether time emerges from local events and material records. Distance may also emerge and is a separate research question. Each experiment identifies the clocks, spatial structure and physical laws still supplied by its simulator.
 
 - [Research goal](RESEARCH_GOAL.md)
-- [Current theory and measured benchmarks](docs/theory-after-B34.md) · [B-series history](docs/B-series-status.md)
-- [Theory checkpoint through B30](docs/theory-after-B30.md) · [Earlier theory checkpoint through B26](docs/theory-after-B26.md)
+- [Current theory and measured benchmarks](docs/theory-after-B38.md) · [B-series history](docs/B-series-status.md)
+- [Theory checkpoint through B34](docs/theory-after-B34.md) · [Theory checkpoint through B30](docs/theory-after-B30.md) · [Earlier theory checkpoint through B26](docs/theory-after-B26.md)
 - [Live evidence index](docs/evidence.md)
 - [Physics areas, measurements and open questions](docs/physics-areas.md)
+- [A shared redshift calibration tested with clocks, echoes, rods and massive probes](docs/B38.md) · [Five experiment archives](docs/B38_checksums.sha256)
 - [From a two-body recoil census to first-return phases and heat](docs/B37.md) · [Five experiment archives](docs/B37_checksums.sha256)
 - [One Ramsey calibration across clocks, a receiver and particle probes](docs/B36.md) · [Five experiment archives](docs/B36_checksums.sha256)
 - [An encounter starts the detector while both material clocks run](docs/B35.md) · [Five experiment archives](docs/B35_checksums.sha256)

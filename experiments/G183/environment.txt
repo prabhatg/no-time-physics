@@ -1,0 +1,4 @@
+Reference environment: CPython 3.12.16, NumPy 2.3.5, SciPy 1.17.0.
+Bash, GNU coreutils, Git. No random sampling or network calls.
+Run bash replay.sh from this directory. BLAS threading is pinned to one.
+Z3 shared library for the cell-local algebraic supplement: 4.13.3.0

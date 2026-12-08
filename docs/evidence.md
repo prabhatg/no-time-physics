@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · through T119 and G182 · 8 December 2026 (Eastern)**
+**Project research index · through T121 and G185 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -10,7 +10,21 @@ Project instructions for recovering experiments, preserving new results, and res
 
 ## Current handoff for the next run
 
-[Batch 37](B37.md). Measure successive reflections with one persistent piece of material, then predict first-return phases after swapping in a second independently prepared scatterer. Measure whether finite receiver recoil changes which later carriers it accepts. [Theory through B34](theory-after-B34.md) · [B-series history](B-series-status.md)
+[Batch 38](B38.md). Return to a finite encounter detector with a home-accessible two-module calibration. Freeze the forecast on two longer routes and test a competing join with identical single- and pair-record laws. Keep a separate material distance instrument and account for detector work and missed visits. [Theory through B38](theory-after-B38.md) · [B-series history](B-series-status.md)
+
+## B38 · A shared redshift calibration tested with clocks, echoes, rods and massive probes
+
+A short-corridor reference measured 95,839,047 interior cycles per 100,000,000 boundary cycles. The resulting source coupling predicted two extended material clocks on four unseen source profiles under the metric model. A second simulated world shared the point redshift and every optical echo, while giving different clock, rod and particle readings.
+
+| Experiment | Held result | Reproduce |
+|---|---|---|
+| [T120 · A finite acoustic standing-wave clock](../experiments/T120/result.md) | All four registered metric-fixture phases met 0.01, with maximum complex error 0.00000574. The metric forecast failed on all four photon-medium fixtures. | [Files](../experiments/T120/README.md) · [ZIP](../project/T120_experiment.zip) |
+| [T121 · A massive-field beat clock](../experiments/T121/result.md) | All four metric-fixture phases passed, with maximum complex error 0.0000165. On the positive sheet pair the beat-frequency ratio was 0.898710 in the metric world and 0.989913 in the optical-medium world. | [Files](../experiments/T121/README.md) · [ZIP](../project/T121_experiment.zip) |
+| [G183 · A boundary radio echo with two possible mechanisms](../experiments/G183/result.md) | Both worlds gave the same round-trip ratio 1.125138 on the two-sheet fixture. A lapse-only forecast failed on all four nonflat profiles. | [Files](../experiments/G183/README.md) · [ZIP](../project/G183_experiment.zip) |
+| [G184 · A separately calibrated material rod](../experiments/G184/result.md) | On the same two-sheet corridor, the rod yielded 1.0603125 flat lengths in the metric world and 1.0000000 in the photon-medium world. | [Files](../experiments/G184/README.md) · [ZIP](../project/G184_experiment.zip) |
+| [G185 · Massive projectiles at two launch energies](../experiments/G185/result.md) | On the metric two-sheet fixture, transit-time ratios were 0.975508 at energy/rest mass 1.15 and 1.098393 at 1.8. The change relative to flat reversed sign. | [Files](../experiments/G185/README.md) · [ZIP](../project/G185_experiment.zip) |
+
+[Archive checksums](B38_checksums.sha256) · [Clean replay and history checks](replay/B38.jsonl) · [Verification program](replay/verify_archive.py)
 
 ## B37 · From a two-body recoil census to first-return phases and heat
 

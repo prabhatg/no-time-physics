@@ -1,5 +1,9 @@
 # Physics areas, measurements and supplied laws
 
+## B38 · A shared redshift calibration tested with clocks, echoes, rods and massive probes
+
+A point redshift transferred to two extended clocks under a specified static metric. Echoes respond to the product of spatial and photon factors. A separately calibrated ruler and timed massive probes distinguished the two supplied worlds. The calculation uses a fixed time coordinate, static source, matter couplings and length calibration. [Theory and remaining gaps](theory-after-B38.md) [Methods, readings and assumptions](B38.md)
+
 ## B37 · From a two-body recoil census to first-return phases and heat
 
 A single collision census transferred to clock spectra, first returns, impulse, deposited internal energy and correlations in heat counts. Proper time was provided by the generator. A persistent hidden type retained the one-contact law and defeated 17 of 18 clock forecasts. [Methods, readings and assumptions](B37.md)
