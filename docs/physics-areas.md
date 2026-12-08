@@ -1,5 +1,9 @@
 # Physics areas, measurements and supplied laws
 
+## B47 · Two local contact proposals determine which clocks and bonds change
+
+Order of encounters now depends on local competition and retained state. The same impact changes the future route and two independently measured distances. Summed short work fixes an energy partition that can subsequently be offered to another physical theory. [Methods, readings and assumptions](B47.md)
+
 ## B46 · Interior matter tested with clocks, rods, radar and tides
 
 Static sourced gravity is tested using interior matter clocks, freely falling instruments, radar, rods and a tidal response. An exterior spectral observation limits the tested compactness but leaves the interior ambiguous. [Methods, readings and assumptions](B46.md)

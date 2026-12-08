@@ -7,6 +7,7 @@ This project tests a candidate unified theory in which time and distance both em
 - [Theory checkpoint through B42](docs/theory-after-B42.md) · [Theory checkpoint through B38](docs/theory-after-B38.md) · [Theory checkpoint through B34](docs/theory-after-B34.md) · [Theory checkpoint through B30](docs/theory-after-B30.md) · [Earlier theory checkpoint through B26](docs/theory-after-B26.md)
 - [Live evidence index](docs/evidence.md)
 - [Physics areas, measurements and open questions](docs/physics-areas.md)
+- [Two local contact proposals determine which clocks and bonds change](docs/B47.md) · [Five experiment archives](docs/B47_checksums.sha256)
 - [Interior matter tested with clocks, rods, radar and tides](docs/B46.md) · [Five experiment archives](docs/B46_checksums.sha256)
 - [Two clocks, a material ruler and a finite heat reservoir](docs/B45.md) · [Five experiment archives](docs/B45_checksums.sha256)
 - [One charged junction read by clocks, fields and particle probes](docs/B44.md) · [Five experiment archives](docs/B44_checksums.sha256)

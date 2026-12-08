@@ -1,0 +1,13 @@
+# T144 · Does a cold strong-contact phase ratio survive a second material excitation?
+
+The fresh rotor and fresh doublet both satisfied the 1:2 phase ratio at rest and at the short strong contact. At a second consecutive reversal the dressed doublet sampled a retained internal population. Across the 17 eligible home bins on two routes and two detectors, **14 rejected per-history locking** with RMS disagreement above 0.01. Its maximum was **0.690627**, on the opal courier at receipt seven. The other three bins had zero RMS disagreement at archive precision. At pooled home capture the RMS was 0.359697 for opal encounter arming and 0.313351 for indigo encounter arming.
+
+The same 14 bins exceeded the marginal moment-disk boundary, by 0.081704 to 0.398060. Each violation persists if both complex means can move by 0.01: the signed disk excess can move by at most 0.0502, from the triangle inequality and |A|≤1. No additional bin was excluded only by the joint analyzer in this setup. Direct joint readout still gives the per-history quantity, √(2−2 Re H), which the marginal disk alone does not quantify.
+
+Quenching the doublet’s internal flag produced zero measured RMS disagreement in every eligible bin. Applying this short-calibration-compatible control to the retained fixture failed 42 of 68 phase predictions. Its worst bin error was 0.551372. The two phase evolutions are implemented independently. Their cold response ratio and their use of the same local waiting subrounds are apparatus inputs; their disagreement after repeated recoils comes from the assumed difference in material dynamics. These tests reject a universal action for the specified pair and do not establish the dynamics of real clocks.
+
+## Calibration and limits
+
+Each stochastic short rate used 262144 local Bernoulli counts. The estimates and one-standard-error binomial uncertainties are left 0.46044 ± 0.00097, right 0.55059 ± 0.00097, step0 0.69824 ± 0.00090, step1 0.63849 ± 0.00094, eff 0.79068 ± 0.00079. These calibration errors are shared across routes. Ideal one-contact phase, rod, voltage and calorimeter readings are exact inputs. The held evaluator sums finite ensembles with no sampling noise. Its limiting parameters are the supplied seven-receipt horizon, local bounded proposal law and material/circuit assumptions. No duration in seconds or inertia, electromagnetic constant or energy scale was derived. The independent courier’s motion and the clock-driving supports are outside the detector's work bill.
+
+[Protocol and physical inputs](protocol.md) · [Registered errors](scores.csv) · [Figure](figure.svg)

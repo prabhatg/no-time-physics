@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · through T141 and G205 · 8 December 2026 (Eastern)**
+**Project research index · through T144 and G207 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -10,7 +10,21 @@ Project instructions for recovering experiments, preserving new results, and res
 
 ## Current handoff for the next run
 
-[Batch 46](B46.md). On an encounter-generated network, let the same local exchange change inertial transport and material separation. Freeze the change using one short local response and predict two different continuous clock readings, a joint phase and an independent spatial probe. [Theory through B46](theory-after-B46.md) · [B-series history](B-series-status.md)
+[Batch 47](B47.md). Find a local observable that fixes how materials respond to successive strong contacts and how competing physical clocks could implement the arbitration itself. [Theory through B46](theory-after-B46.md) · [B-series history](B-series-status.md)
+
+## B47 · Two local contact proposals determine which clocks and bonds change
+
+Two neighboring contacts can each propose the carrier’s next exchange. The winning contact changes the local material, the next available route and, on a strong home impact, a spring-loaded bond. Independent short measurements of work, clock phases and detector response feed the two unused fixtures.
+
+| Experiment | Held result | Reproduce |
+|---|---|---|
+| [T142 · Clock reunion after a local race](../experiments/T142/result.md) | Short calibration predicted 68/68 eligible quadratures plus 16/16 pooled readings; largest eligible complex error 0.002419. The isolated-secondary rival missed 46/68. | [Files](../experiments/T142/README.md) · [ZIP](../project/T142_experiment.zip) |
+| [T143 · Ties and encounter-conditioned capture](../experiments/T143/result.md) | Changing only arbitration on coincident proposals missed 60/68 eligible fair-device forecasts. Identical firing marginals left a 0.241440 difference in the opal doublet. | [Files](../experiments/T143/README.md) · [ZIP](../project/T143_experiment.zip) |
+| [T144 · Second strong encounter in a dressed doublet](../experiments/T144/result.md) | A fresh 1:2 calibration held at the isolated impact. Retained internal population excluded a common phase in 14/17 eligible bins; maximum history-level rms disagreement 0.690627. | [Files](../experiments/T144/README.md) · [ZIP](../project/T144_experiment.zip) |
+| [G206 · Where the spring and detector work went](../experiments/G206/result.md) | Short source loss 4 = 3 stored + 1 heat. The held indigo encounter detector cost 1.280583 units and missed 0.809844 home entries per launch. | [Files](../experiments/G206/README.md) · [ZIP](../project/G206_experiment.zip) |
+| [G207 · A rod and a driven electrical probe](../experiments/G207/result.md) | On indigo with encounter arming, opening the chord changed the mean rod to 2.165659 placements and resistance to 1.262613 bond units, from 3 and 1.714286 with the secondary isolated. | [Files](../experiments/G207/README.md) · [ZIP](../project/G207_experiment.zip) |
+
+[Archive checksums](B47_checksums.sha256) · [Clean replay and history checks](replay/B47.jsonl) · [Verification program](replay/verify_archive.py)
 
 ## B46 · Interior matter tested with clocks, rods, radar and tides
 
