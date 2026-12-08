@@ -1,5 +1,7 @@
 # Where the G-series stands
 
+Batch 9 covers [G111](../experiments/G111/result.md), [G112](../experiments/G112/result.md). [Quantum clocks, gauge transformations and particle mixing](B9.md)
+
 Batch 8 covers [G108](../experiments/G108/result.md), [G109](../experiments/G109/result.md), [G110](../experiments/G110/result.md). [Bound-state and decay clocks](B8.md)
 
 Batch 7 covers [G106](../experiments/G106/result.md), [G107](../experiments/G107/result.md). [Quantum exchange between a source, mediator and receiver](B7.md)

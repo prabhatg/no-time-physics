@@ -4,6 +4,7 @@ This project tests whether time emerges from local events and material records. 
 
 - [Research goal](RESEARCH_GOAL.md)
 - [Live evidence index](docs/evidence.md)
+- [Quantum clocks, gauge transformations and particle mixing](docs/B9.md) · [Five verified experiment archives](docs/B9_checksums.sha256)
 - [Bound-state and decay clocks](docs/B8.md) · [Five verified experiment archives](docs/B8_checksums.sha256)
 - [Quantum exchange between a source, mediator and receiver](docs/B7.md) · [Five verified experiment archives](docs/B7_checksums.sha256)
 - [Where quantum physics enters](docs/quantum-evidence.md)

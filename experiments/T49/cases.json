@@ -1,0 +1,58 @@
+{
+  "setups": [
+    [
+      "blank",
+      "0000",
+      "0000"
+    ],
+    [
+      "single",
+      "A",
+      "0"
+    ],
+    [
+      "return",
+      "Aa",
+      "00"
+    ],
+    [
+      "common",
+      "ABCA",
+      "ABCA"
+    ],
+    [
+      "central",
+      "AAAA",
+      "0000"
+    ],
+    [
+      "exchanged",
+      "AB00",
+      "BA00"
+    ],
+    [
+      "three",
+      "ABC0",
+      "0000"
+    ],
+    [
+      "three_reverse",
+      "ACB0",
+      "0000"
+    ]
+  ],
+  "polarizations": [
+    "mixed",
+    "plus_z"
+  ],
+  "gauges": [
+    "reference",
+    "rotated"
+  ],
+  "analyzers": [
+    0,
+    1,
+    2,
+    3
+  ]
+}
