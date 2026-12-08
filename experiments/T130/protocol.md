@@ -1,0 +1,21 @@
+# T130 · Two material marks received across an expanding universe
+
+## Observable and controls
+
+A remote source starts two local clocks. Clock A is a spring oscillator prepared at maximum displacement; issue its mark at the first zero crossing. Clock B is a detuned two-state dimer initially localized on one site; issue its mark at the first 60% transfer. Ideal stationary bench calibrations give rest intervals 0.12 and 0.42 Gyr. These deliberately macroscopic time scales are instrument settings in the simulation. Each sends an initial photon and a terminal photon. Predict the receiver’s elapsed time and the complex phase against the instantaneous-stretch clock using only z, the supplied clock settings and expansion calibration.
+
+## Shared calibration and supplied laws
+
+The local expansion-scale observation is 73.9 ± 3.0 km/s/Mpc from the six-galaxy geometric water-maser analysis of Pesce et al. (2020), with the authors’ 250 km/s peculiar-motion uncertainty and no peculiar-velocity correction. Maser disk and recession-velocity modeling enter this calibration. Only H₀ receives a fitted observational value. Forecasts at the two one-standard-uncertainty scale offsets are retained per channel. Synthetic datasets are generated conditionally at the fitted central value; rows in these datasets share this calibration and are deterministic rather than statistically independent. [Megamaser calibration](https://arxiv.org/abs/2001.09213)
+
+The two prescribed histories have flat (3+1)-dimensional Lorentzian FLRW geometry, ds²=−c²dt²+a²(t)dχ² plus angular directions, observer scale a₀=1, no radiation and E(z)=sqrt[Ωm(1+z)³+1−Ωm]. Use Ωm=0.30 or 1.00 as fixed contrasts. Pressureless matter obeys ρ_m∝a⁻³. The other source, when present, is a cosmological constant. Cosmic time, foliation, homogeneous general-relativistic Friedmann dynamics, adiabatic matter dilution, c, the length and time units and the photon null/redshift law are supplied. H₀ fixes the expansion scale; adopting Newton's G could convert it to density, but none of these tests measures or derives G. Ideal observers are comoving; test emitters and rays have no backreaction. Angular geometry or thin-lens fields used in specific readouts add their own assumptions. B38’s static source coupling has different units and is not carried into this cosmological apparatus.
+
+## Forecast and instrument
+
+For spring frequency π/(2Δτ) the first zero is at Δτ. For the dimer, the Hamiltonian in angular-frequency units has diagonal ±g/2 and off-diagonal g, with g=π/(3√1.25 Δτ). The population first reaches 0.6 at Δτ. The predictor integrates cosmic time and conformal time over scale factor, matching the two light paths. The evaluator integrates mechanical or quantum amplitudes and the moving emission and reception endpoints in cosmic proper time. Equal comoving distance of successive photons gives dτ_em/dτ_obs=a_em/a_obs; the simulation supplies this relation. Test dust+Λ and pure-dust worlds, plus a rival that stretches the entire finite rest interval by its leading redshift factor. Its instantaneous limit fits both local rest settings.
+
+## Freeze, inclusion and failure rule
+
+All six source/clock readings in each world enter. Compare exp(2πi Δt_obs/[(1+z)Δτ]) to forecast on the complex plane; fail any reading with error >0.01. This compares two received marks, not the B39 traveling-carrier reunion. The report retains unwrapped elapsed time in Gyr. Bound refinement error at 0.0001 complex units. The quantum analyzer uses the Schrödinger law and supplied energy/ħ. A classical two-mode network with the same amplitudes yields identical marks.
+
+All listed settings are prespecified, with no randomized noise, adaptive case selection or held tuning. Both FLRW histories agree exactly at z=0 on the Hubble expansion rate. Source redshifts, the observer calibration and instrument settings are known to the predictor. Positive beam and lens controls keep their extra changes local to that instrument. First register this code and protocol, then commit predictions.csv from an isolated forecast directory containing only common.py, forecast.py, inputs.json and experiment.txt, before producing scores. The normal/fine ODE tolerances are 2e−9 and 2e−12 relative, with absolute tolerances one hundredth those values.

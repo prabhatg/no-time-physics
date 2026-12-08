@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · through T129 and G192 · 8 December 2026 (Eastern)**
+**Project research index · through T131 and G195 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -10,7 +10,21 @@ Project instructions for recovering experiments, preserving new results, and res
 
 ## Current handoff for the next run
 
-[Batch 41](B41.md). Make the next contact depend on the recoil and remaining source energy. Test whether two independent clock laws predict the record at the next physical reunion and whether the finite receiver changes its own subsequent acceptance. [Theory through B38](theory-after-B38.md) · [B-series history](B-series-status.md)
+[Batch 42](B42.md). On an encounter-driven apparatus, let exchanged momentum and stored energy determine the next contact. Carry independently built clocks with rest frequencies in a measured 1:2 ratio. Test the common-interval phase constraint in each reunion bin, alongside independently measured distance, work, missed returns and a randomized memory-erasure control. [Theory through B42](theory-after-B42.md) · [B-series history](B-series-status.md)
+
+## B42 · Two cosmic clocks, an independent ruler and an astronomical time delay
+
+A published megamaser expansion-rate calibration was carried through two specified expansion histories to material clock marks, repeated light pulses, a transverse ruler and a lensed transient. The simulated instruments expose a shared local calibration's limits. A separate retrospective comparison uses stellar ages and a galaxy-clustering ruler.
+
+| Experiment | Held result | Reproduce |
+|---|---|---|
+| [T130 · Receiving two finite-duration material clocks](../experiments/T130/result.md) | Two clocks at source redshift one emitted 0.12 and 0.42 Gyr apart on their respective preparations. In the dust-plus-Λ fixture the reception intervals were 0.240268 and 0.843517 Gyr. All six matched-history clock comparisons passed. | [Files](../experiments/T130/README.md) · [ZIP](../project/T130_experiment.zip) |
+| [T131 · Redshift drift on a twenty-year observer clock](../experiments/T131/result.md) | The fixed dust-plus-Λ model gave +5.42 cm/s at z=1 and −2.37 cm/s at z=2.5. These are simulated shifts between two receipts. The local expansion-rate calibration alone does not set their signs. | [Files](../experiments/T131/README.md) · [ZIP](../project/T131_experiment.zip) |
+| [G193 · Angular size of an independent transverse ruler](../experiments/G193/result.md) | At z=2.5 a 50 kpc transverse rod subtended 6.53919 arcsec or 5.07305 arcsec at identical background clock history, depending on optical focusing. | [Files](../experiments/G193/README.md) · [ZIP](../project/G193_experiment.zip) |
+| [G194 · Image pairs and transient arrival delay](../experiments/G194/result.md) | The same two image angles gave delays of 59.42285 and 46.34982 days under two different lens mass distributions. | [Files](../experiments/G194/README.md) · [ZIP](../project/G194_experiment.zip) |
+| [G195 · A public stellar chronometer and a galaxy ruler](../experiments/G195/result.md) | The fixed flat Ωm=0.30 model differed from the chronometer by 0.57 combined standard uncertainties and the selected DESI DR1 ruler bin by 2.36. Pure dust gave 3.62 and 1.52. Neither passed both registered two-standard-uncertainty checks. | [Files](../experiments/G195/README.md) · [ZIP](../project/G195_experiment.zip) |
+
+[Archive checksums](B42_checksums.sha256) · [Clean replay and history checks](replay/B42.jsonl) · [Verification program](replay/verify_archive.py)
 
 ## B41 · Clock readings from ordered recoils and finite energy exchanges
 

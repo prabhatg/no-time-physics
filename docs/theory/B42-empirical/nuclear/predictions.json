@@ -1,0 +1,43 @@
+{
+  "threshold": {
+    "free_coherent_fm": -1.868421291424914,
+    "triplet_fm": 5.4147447492712315,
+    "singlet_fm": -23.71791941351335,
+    "alternate_triplet_fm": -9.15158733212106,
+    "alternate_singlet_fm": 19.981076830663525,
+    "mu_MeV": 469.4591974577328,
+    "threshold_B_MeV": 1.4144549348717406
+  },
+  "calibration_u": {
+    "free_coherent_fm": 0.0009995834023769743,
+    "triplet_fm": 0.004326652891802115,
+    "singlet_fm": 0.012587111795051594,
+    "alternate_triplet_fm": 0.0042869753017945374,
+    "alternate_singlet_fm": 0.012627774442274892,
+    "mu_MeV": 1.7017563710256933e-05,
+    "threshold_B_MeV": 0.0022604449690171937
+  },
+  "free_range": [
+    {
+      "cutoff_MeV": 1,
+      "kappa_per_fm": 0.224319610697797,
+      "B_MeV": 2.0867939935830657,
+      "nominal_u_uncorrelated_MeV": 0.08673561378478964,
+      "nominal_u_max_covariance_MeV": 0.08877130652485105
+    },
+    {
+      "cutoff_MeV": 2,
+      "kappa_per_fm": 0.22839563245611608,
+      "B_MeV": 2.1633195866776944,
+      "nominal_u_uncorrelated_MeV": 0.015325492982945573,
+      "nominal_u_max_covariance_MeV": 0.017274690718164884
+    },
+    {
+      "cutoff_MeV": 3,
+      "kappa_per_fm": 0.22981060851171964,
+      "B_MeV": 2.190207381398235,
+      "nominal_u_uncorrelated_MeV": 0.0067347784429187835,
+      "nominal_u_max_covariance_MeV": 0.008379657207829438
+    }
+  ]
+}

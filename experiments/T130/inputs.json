@@ -1,0 +1,9 @@
+{
+ "H0": 73.9, "sigma_H0": 3.0, "calibration_source":"https://arxiv.org/abs/2001.09213",
+ "models":{"dust_lambda":0.3,"dust":1.0}, "z":[0.35,1.0,2.5],
+ "clock_Gyr":{"spring":0.12,"dimer":0.42},"baseline_years":20.0,
+ "rod_kpc":50.0,"lens_pairs":[[0.30,1.1],[0.55,1.8],[0.70,2.5]],
+ "einstein_arcsec":1.2,"source_fraction":0.22,"sheet_lambda":0.78,
+ "chronometer_z":1.965,"bao_z":0.510, "Mpc_km":3.0856775814913673e19,
+ "year_s":31557600.0, "c_kms":299792.458
+}

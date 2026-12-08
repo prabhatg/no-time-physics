@@ -1,5 +1,9 @@
 # Physics areas, measurements and supplied laws
 
+## B42 · Two cosmic clocks, an independent ruler and an astronomical time delay
+
+The same local expansion-scale calibration drives finite material-clock transport, synthetic drift, ruler angles and lens delays under specified gravity and matter laws. A public stellar clock and galaxy-clustering ratio test different combinations of them. Recoil/QED and bound nuclear matter have separate quantitative empirical benchmarks. [Updated theory and next tests](theory-after-B42.md) [Methods, readings and assumptions](B42.md)
+
 ## B41 · Clock readings from ordered recoils and finite energy exchanges
 
 Ordered local exchanges evolve two distinct clock states without an elapsed-time variable. A shared microscopic contact affects the clocks, battery and thermal receiver. A finite receiver can emit energy into the gas. The contact rule and energy law remain physical inputs. [Methods, readings and assumptions](B41.md)

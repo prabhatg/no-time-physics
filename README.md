@@ -3,10 +3,11 @@
 This project tests whether time emerges from local events and material records. Distance may also emerge and is a separate research question. Each experiment identifies the clocks, spatial structure and physical laws still supplied by its simulator.
 
 - [Research goal](RESEARCH_GOAL.md)
-- [Current theory and measured benchmarks](docs/theory-after-B38.md) · [B-series history](docs/B-series-status.md)
-- [Theory checkpoint through B34](docs/theory-after-B34.md) · [Theory checkpoint through B30](docs/theory-after-B30.md) · [Earlier theory checkpoint through B26](docs/theory-after-B26.md)
+- [Current theory and measured benchmarks](docs/theory-after-B42.md) · [B-series history](docs/B-series-status.md)
+- [Theory checkpoint through B38](docs/theory-after-B38.md) · [Theory checkpoint through B34](docs/theory-after-B34.md) · [Theory checkpoint through B30](docs/theory-after-B30.md) · [Earlier theory checkpoint through B26](docs/theory-after-B26.md)
 - [Live evidence index](docs/evidence.md)
 - [Physics areas, measurements and open questions](docs/physics-areas.md)
+- [Two cosmic clocks, an independent ruler and an astronomical time delay](docs/B42.md) · [Five experiment archives](docs/B42_checksums.sha256)
 - [Clock readings from ordered recoils and finite energy exchanges](docs/B41.md) · [Five experiment archives](docs/B41_checksums.sha256)
 - [Using the same short-contact calibration across matter, fields and particle probes](docs/B40.md) · [Five experiment archives](docs/B40_checksums.sha256)
 - [How much clock memory can a home observer recover?](docs/B39.md) · [Five experiment archives](docs/B39_checksums.sha256)
