@@ -2,7 +2,7 @@
 
 B numbers identify five-experiment publication batches in this repository. A T or G number identifies an individual experiment, its protocol, its simulated readings and its archive. B1 grouped T27, G91, T28, G92 and G93. B2 grouped T29, G94, T30, G95 and T31. A forecast produced in T28 carried over to a different instrument in G93. Grouping the runs preserved both the shared prediction and the separate tests. [B1 results](B1_T27-G93.md) · [B1 forecast history](B1_T27-G93_history.md) · [B2 results](B2_T29-T31.md) · [B2 forecast history](B2_T29-T31_history.md)
 
-The B1–B54 checksum lists cover 270 distinct experiments, T27–T161 and G91–G225. The 170 earlier B1–B34 archive digests were rechecked at the B34 checkpoint. B35 onward includes a per-archive record of fresh extraction, history verification and output regeneration. From the repository root, `sha256sum --quiet -c docs/B*_checksums.sha256` checks the complete archive series. [First batch](B1_T27-G93.md) · [Latest batch](B54.md) · [Live index](evidence.md)
+The B1–B55 checksum lists cover 275 distinct experiments, T27–T164 and G91–G227. The 170 earlier B1–B34 archive digests were rechecked at the B34 checkpoint. B35 onward includes a per-archive record of fresh extraction, history verification and output regeneration. From the repository root, `sha256sum --quiet -c docs/B*_checksums.sha256` checks the complete archive series. [First batch](B1_T27-G93.md) · [Latest batch](B55.md) · [Live index](evidence.md)
 
 | Batches | Questions developed | Selected handoffs |
 |---|---|---|
@@ -32,6 +32,7 @@ The B1–B54 checksum lists cover 270 distinct experiments, T27–T161 and G91�
 | B52 | Which hidden flux response and which stored record still change the predictions? | [Five experiments](B52.md) · [Replays](replay/B52.jsonl) |
 | B53 | Which types of reordering affect clocks when two physical carriers advance independently? | [Five experiments](B53.md) · [Replays](replay/B53.jsonl) |
 | B54 | Which material and spatial responses transfer from the short source meter? | [Five experiments](B54.md) · [Replays](replay/B54.jsonl) |
+| B55 | Which radial and temporal source measurements suffice to predict a clock, a material length and a matter-wave phase? | [Five experiments](B55.md) · [Replays](replay/B55.jsonl) |
 
 ## Earlier labels that matter for continuity
 

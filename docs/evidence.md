@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · through T161 and G225 · 8 December 2026 (Eastern)**
+**Project research index · through T164 and G227 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -10,7 +10,21 @@ Project instructions for recovering experiments, preserving new results, and res
 
 ## Current handoff for the next run
 
-[Batch 54](B54.md). Independently measure the spatial deposition and pulse history of a source and the relative response of two probe materials. Then predict both reunion quadratures, a matter-wave fringe and independent spatial and tidal readings on unused routes without a fresh conversion. [Theory through B54](theory-after-B54.md) · [B-series history](B-series-status.md)
+[Batch 55](B55.md). Test an additional local clock sample strictly inside a previous gate interval and a spatial meter between two nearby stopping radii. Measure whether their combined finite precision bounds atom phase and tidal response across the enlarged source family, and carry the detector's recoil energy into a source with independently calibrated gravitational coupling. [Theory through B54](theory-after-B54.md) · [B-series history](B-series-status.md)
+
+## B55 · Two local gravity meters locate a transfer while one clock cadence leaves its timing ambiguous
+
+On a third, smaller spherical source, one finite force-and-rod meter measured the mass leaving the emitter and a second measured the mass passing an intermediate shelf. Their bounded readings put the retained fraction between 0.49664 and 0.50391. Eight differential clock gates separated a central release from a spread release. Two distinct schedules still matched every short gate. Frozen predictions tested both schedules on two unused geometries.
+
+| Experiment | Held result | Reproduce |
+|---|---|---|
+| [T162 · Two traveling clocks at actual home impacts](../experiments/T162/result.md) | The calibrated source passed all 24 eligible and pooled complex means in each of two compatible worlds at 0.01. A central pulse also passed 24/24. Sending the full transfer to the outer receiver passed only 8/24. | [Files](../experiments/T162/README.md) · [ZIP](../project/T162_experiment.zip) |
+| [T163 · Capture selection, recoil and the work of braking](../experiments/T163/result.md) | The matched finite-mass detector passed 60/60 in both worlds. An equal-yield alternative passed 24/60, and ignoring the composition dependence of the incident kinetic energy in the trigger passed 31/60. Capture, missed visits and heat are normalized per original launch. | [Files](../experiments/T163/README.md) · [ZIP](../project/T163_experiment.zip) |
+| [T164 · A matter-wave phase inside one clock gate](../experiments/T164/result.md) | The canonical source passed 24/24 on the spread schedule and 20/24 on its compatible alternative. All four shorter-window unwrapped phases failed on the alternative even though the full-window phases remained accurate. | [Files](../experiments/T164/README.md) · [ZIP](../project/T164_experiment.zip) |
+| [G226 · A rod and a returning light ray across the stopping radius](../experiments/G226/result.md) | All eight signed length and radar forecasts passed in each world. On Mica the spanning rod changed by −0.027796 reference radii and the return time by −0.079028 radius/light-speed units. The all-through model passed 0/8; the stationary endpoints admitted both temporal profiles. | [Files](../experiments/G226/README.md) · [ZIP](../project/G226_experiment.zip) |
+| [G227 · Local mass retention and a time-resolved interior tide](../experiments/G227/result.md) | The second meter excluded complete transmission, whereas the inner meter and the exterior mass could not. The canonical source passed 48/48 on its own schedule and 36/48 on the alternative. At 5/32 of the pulse the Flint inner curvature changes were −0.002122 and −0.003071 in inverse squared reference radii. | [Files](../experiments/G227/README.md) · [ZIP](../project/G227_experiment.zip) |
+
+[Archive checksums](B55_checksums.sha256) · [Clean replay and history checks](replay/B55.jsonl) · [Verification program](replay/verify_archive.py)
 
 ## B54 · A shared source calibration tested by quantum, mechanical and thermal matter
 

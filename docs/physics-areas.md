@@ -1,5 +1,9 @@
 # Physics areas, measurements and supplied laws
 
+## B55 · Two local gravity meters locate a transfer while one clock cadence leaves its timing ambiguous
+
+An independently calibrated radial retention fraction predicts signed material length and optical range on two new geometries. Time-dependent clocks and curvature probes resolve some source histories that the static rods and exterior mass cannot distinguish. An unresolved within-gate release produced failed held atom and tidal forecasts. [Methods, readings and assumptions](B55.md)
+
 ## B54 · A shared source calibration tested by quantum, mechanical and thermal matter
 
 Matter-wave phase, driven clocks, rod deformation, optical return, and finite-bath fluctuations are tested against the same source record. Source-strength calibration alone cannot determine a material-specific coupling or its heat variance. [Methods, readings and assumptions](B54.md)

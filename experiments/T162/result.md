@@ -1,0 +1,13 @@
+# T162 · Continuously running material clocks return to a finite-mass home detector
+
+Two local gravity meters on the small calibration source gave κ=0.005719895 c⁴R₀/G per emitted work quantum and a retained fraction of 0.500277. Eight gated differential clock readings selected a spread release over a central one but admitted another release varying within each gate interval. The isolated forecast committed numerical predictions for both surviving schedules before either held world was evaluated. [Source calibration](source-tomography.json) · [Disjoint and overlapping short measurement bands](precision.csv)
+
+The two clock materials returned on actual carrier trajectories and stopped at physical impacts on the home apparatus. All 24 registered complex means fell within 0.01 in each of the two held pulse worlds. The largest error of the canonical prediction on its own world was 0.00002943. A rival that deposited all the energy at the outer receiver passed only 8/24 per world. Zero release also passed 8/24. The central pulse and the two within-cell pulse variants all passed 24/24 with these returning clocks. A successful reunion forecast therefore has limited power to reconstruct the release schedule on these routes.
+
+The two materials have different rest rates and keep running if their carrier crosses the first active plane without firing its latch. The means include two inlet mass compositions and two held geometries. The finite-device encounter probabilities weight each measured clock phase. The original-launch no-capture fractions ranged from 0.2760 to 0.3950 in the canonical source world, with mean battery expenditures from 3.8561 to 3.9875 detector quanta. The full distribution includes the unobserved returns. [Per-trajectory readings and hit weights](branches.csv) · [Recoil, heat and no-capture ledger](detector.csv)
+
+The measured short conversion, radial retention and prescribed family of release profiles all enter the forecasts. Common geodesic motion and coupling to proper time are imposed for both oscillators. The comparison tests transfer to two instruments with different rest actions.
+
+All registered numerical and closure checks passed. The two held pulse worlds and zero-release controls share prescribed spacetime, material response laws and clock and length standards. Each table entry is a deterministic readout or modeled expectation conditioned on the stated preparation. Several share readings and are statistically dependent. [Frozen laws, units and controls](protocol.md) · [Forecasts](predictions.csv) · [Raw held instruments](instrument.csv) · [Every model comparison](observations.csv) · [Validation](checks.csv)
+
+![Held source and instrument comparisons](figure.svg)

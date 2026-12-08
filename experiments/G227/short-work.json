@@ -1,0 +1,57 @@
+{
+  "eff": {
+    "hits": 207273,
+    "tries": 262144
+  },
+  "left": {
+    "hits": 120702,
+    "tries": 262144
+  },
+  "probe": {
+    "one_bond_voltage": 1,
+    "one_rod_placements": 1,
+    "unit_current": 1
+  },
+  "rest": {
+    "doublet": [
+      0.9820042351172703,
+      0.18885889497650057
+    ],
+    "rotor": [
+      0.9954908927552453,
+      0.0948571686345573
+    ]
+  },
+  "right": {
+    "hits": 144333,
+    "tries": 262144
+  },
+  "step0": {
+    "hits": 183039,
+    "tries": 262144
+  },
+  "step1": {
+    "hits": 167376,
+    "tries": 262144
+  },
+  "strong_contact": {
+    "bond_after_quanta": 3,
+    "bond_before_quanta": 0,
+    "doublet": [
+      0.689498432951747,
+      0.7242871743701426
+    ],
+    "heat_received_quanta": 1,
+    "held_attempt_subrounds": 1,
+    "p_after": -1,
+    "p_before": 1,
+    "rotor": [
+      0.9191023971657747,
+      0.39401876037078043
+    ],
+    "shuttle_after": 1,
+    "shuttle_before": -1,
+    "store_after_quanta": 0,
+    "store_before_quanta": 4
+  }
+}
