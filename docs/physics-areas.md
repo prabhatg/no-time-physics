@@ -1,5 +1,9 @@
 # Physics areas, measurements and supplied laws
 
+## B53 · Two independent carriers meet a receiver that chooses which contact to serve
+
+Redistributing computation across independent lanes changes event listings without changing observed reunions. Interchanging two physical contacts on shared material can instead alter the home state. A finite-temperature reset leaves a measurable record and a heat bill. [Methods, readings and assumptions](B53.md)
+
 ## B52 · Two short flux measurements calibrate a finite-energy quantum circuit
 
 The junction and two loop calibrations transfer to quantum clocks, memory reversal, field work and particle probes. Reversing a route record restores interference only when no second record retains the route. [Methods, readings and assumptions](B52.md)

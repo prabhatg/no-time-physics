@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · through T156 and G220 · 8 December 2026 (Eastern)**
+**Project research index · through T159 and G222 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -10,7 +10,21 @@ Project instructions for recovering experiments, preserving new results, and res
 
 ## Current handoff for the next run
 
-[Batch 52](B52.md). Prepare and read the cyclic flux transition itself with available work; then use a genuinely different enclosed-path circuit to test whether all calibrated transition phases suffice. [Theory through B50](theory-after-B50.md) · [B-series history](B-series-status.md)
+[Batch 53](B53.md). Use the measured signed two-impulse response to motivate a third-contact intervention. Test whether a bounded memory rule can jointly predict future clock readings and the directed marker response across unused layouts. [Theory through B50](theory-after-B50.md) · [B-series history](B-series-status.md)
+
+## B53 · Two independent carriers meet a receiver that chooses which contact to serve
+
+Two carriers can advance independently on their own lanes. The home receiver grants a waiting dock and can serve the same carrier repeatedly. This removes B47's shared transit subround. An actual encounter arms a finite detector while a rotor and a distinct spin keep responding to the primary carrier's local exchanges.
+
+| Experiment | Held result | Reproduce |
+|---|---|---|
+| [T157 · Two material clocks without a shared transit ticker](../experiments/T157/result.md) | The matched rule passed 50/50 eligible quadrature comparisons and 10/10 pooled readings. Largest per-bin error 0.0019985. | [Files](../experiments/T157/README.md) · [ZIP](../project/T157_experiment.zip) |
+| [T158 · Changing a schedule or changing a collision](../experiments/T158/result.md) | Opposite interleavings changed the written order in 512 preparations but preserved the receiver traces. Reversing the physical first two home exchanges changed the post-second-grant momentum with probabilities 0.42 and 0.58. | [Files](../experiments/T158/README.md) · [ZIP](../project/T158_experiment.zip) |
+| [T159 · Two-impulse tomography and an unseen third contact](../experiments/T159/result.md) | The calibrated tilt was 0.48 rad. A third-contact rival agreeing on the two-impulse calibration failed 39/50 held readings, with maximum error 0.797364. | [Files](../experiments/T159/README.md) · [ZIP](../project/T159_experiment.zip) |
+| [G221 · A material rod and two directed marker journeys](../experiments/G221/result.md) | The live basalt rod read one placement, versus three on the isolated device. Forward and reverse mean marker counts changed from 12 and 15.42857 to 5.05263 and 6.31579. | [Files](../experiments/G221/README.md) · [ZIP](../project/G221_experiment.zip) |
+| [G222 · Resetting a finite return detector](../experiments/G222/result.md) | In the live mica preparation the finite reset used 0.639923 work units, delivered 0.959884 heat units to the bath and left the bit occupied with probability 0.148466. | [Files](../experiments/G222/README.md) · [ZIP](../project/G222_experiment.zip) |
+
+[Archive checksums](B53_checksums.sha256) · [Clean replay and history checks](replay/B53.jsonl) · [Verification program](replay/verify_archive.py)
 
 ## B52 · Two short flux measurements calibrate a finite-energy quantum circuit
 

@@ -7,6 +7,7 @@ This project tests a candidate unified theory in which time and distance both em
 - [Theory checkpoint through B46](docs/theory-after-B46.md) · [Theory checkpoint through B42](docs/theory-after-B42.md) · [Theory checkpoint through B38](docs/theory-after-B38.md) · [Theory checkpoint through B34](docs/theory-after-B34.md) · [Theory checkpoint through B30](docs/theory-after-B30.md) · [Earlier theory checkpoint through B26](docs/theory-after-B26.md)
 - [Live evidence index](docs/evidence.md)
 - [Physics areas, measurements and open questions](docs/physics-areas.md)
+- [Two independent carriers meet a receiver that chooses which contact to serve](docs/B53.md) · [Five experiment archives](docs/B53_checksums.sha256)
 - [Two short flux measurements calibrate a finite-energy quantum circuit](docs/B52.md) · [Five experiment archives](docs/B52_checksums.sha256)
 - [One short gravity meter predicts clocks, rods and radar on two new layouts](docs/B51.md) · [Five experiment archives](docs/B51_checksums.sha256)
 - [A measured local energy transfer as a source for clocks, radar and gravity](docs/B50.md) · [Five experiment archives](docs/B50_checksums.sha256)
