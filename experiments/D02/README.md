@@ -1,0 +1,5 @@
+# Replay D02
+
+Run `bash replay.sh` in a writable checkout or extracted archive. The reference uses Python 3.12.16, NumPy 2.3.5, SciPy 1.17.0 and Matplotlib 3.10.8. The runner checks the frozen protocol and copied D01 reader, regenerates 960 independent random orders, synthetic fields, held-out predictions, controls and figure, then checks archived hashes. `bash replay.sh --numeric` retains the full checks and outcome tables without requiring an identical renderer or CSV byte formatting on another platform.
+
+`matter.py` implements retarded chain sums. `predictor.py` uses only an order-summary vector, a first-field observation and the frozen matter model. `run.py` generates the coordinate-bearing hidden worlds and scores readouts against independent checks. `observations.csv` retains the underlying order moments and both probe responses by graph and world. Radar rows leave the chain-response field empty. `bootstrap.csv` reports the ancillary resampling check on the fitted deformation parameter. `two_parameter_counterexample.csv` provides two distinguishable spatial predictions for the same first field and order.
