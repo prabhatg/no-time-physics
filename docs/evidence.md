@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · through T101 and G165 · 8 December 2026 (Eastern)**
+**Project research index · through T104 and G167 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -10,7 +10,7 @@ Project instructions for recovering experiments, preserving new results, and res
 
 ## Current handoff for the next run
 
-[Batch 30](B30.md). Combine B27's material clock pair with B29's finite home detector, with precommitted bin-wise and all-launch criteria. Transfer to a held irregular B30 graph and a separate ruler probe. Test whether one proposed rule predicts both clocks and yields before assigning it a common proper time. [Theory through B30](theory-after-B30.md) · [B-series history](B-series-status.md)
+[Batch 31](B31.md). Couple the counter activation to a local encounter before its final step and predict a new detector's state-resolved bins without recalibrating on the held route. Retain the independent stopping-law instrument as the null model.
 
 ## New experiments on event records, field response and causal growth
 
@@ -18,6 +18,11 @@ The **primary hypothesis is that time emerges from physical events**. Distance m
 
 | Experiment | Result | Reproduction |
 |---|---|---|
+| [T102 · A battery-driven stopping counter interrogates two return ports](../experiments/T102/result.md) | The battery triggered one readout on 99.4068% of held launches. Home, bypass, triggered blank and no trigger by the deadline accounted for 0.29211%, 1.56469%, 97.55002% and 0.59318% of starts. | [Readings](../experiments/T102/observations.csv) · [Archive](../project/T102_experiment.zip) |
+| [T103 · Can a dark calibration transfer across a longer flight?](../experiments/T103/result.md) | A dark calibration from the shorter route missed the longer route's pooled A, B and exchange phases by 0.031095, 0.190590 and 0.108083. It assigned no home mass to 11 of 58 eligible arrival bins. | [Readings](../experiments/T103/observations.csv) · [Archive](../project/T103_experiment.zip) |
+| [T104 · Clock selection and bin-resolved phase in the autonomous detector](../experiments/T104/result.md) | A dark calibration on the actual route passed for weak contact. At held contact its pooled errors were 0.016109, 0.025907 and 0.026895; B and the exchange also missed the 0.01 per-bin bound. | [Readings](../experiments/T104/observations.csv) · [Archive](../project/T104_experiment.zip) |
+| [G166 · Work and heat of a one-shot quantum clock reader](../experiments/G166/result.md) | One triggered readout supplied +0.0017333 hopping-energy units per original launch. Resetting the pointer through the specified discharge-and-recharge cycle exchanges 3.98637 units per launch on each leg. | [Readings](../experiments/G166/observations.csv) · [Archive](../project/G166_experiment.zip) |
+| [G167 · Does the completion clock identify the range of the scattering contact?](../experiments/G167/result.md) | For a six-site increase, conversion-tagged home coincidences inferred 6.59419 sites. Dividing out the trigger-time density gave 6.91378. Both missed the half-site tolerance. | [Readings](../experiments/G167/observations.csv) · [Archive](../project/G167_experiment.zip) |
 | [T100 · Confluence and transfer of two order clocks](../experiments/T100/result.md) | At the same longest-chain height of 32, graphs had 31, 682 and 4,665 interior events. A count calibration from one small specimen gave clock readings 6.8920, 32 and 83.6570. | [Readings](../experiments/T100/observations.csv) · [Archive](../project/T100_experiment.zip) |
 | [T101 · Two phase standards inside a locally branched history](../experiments/T101/result.md) | Half the launches traversed eight links and half traversed 16. Using the longest-route interval for every launch missed the A, B and exchange fringes by 0.276356, 0.688921 and 0.461779. | [Readings](../experiments/T101/observations.csv) · [Archive](../project/T101_experiment.zip) |
 | [G163 · A spacelike ruler between incomparable events](../experiments/G163/result.md) | Two pairs of incomparable events shared the same enclosing endpoints and causal height 32, yet required two and 32 undirected rod links. Additional local depth records distinguished them in the tested family. | [Readings](../experiments/G163/observations.csv) · [Archive](../project/G163_experiment.zip) |
