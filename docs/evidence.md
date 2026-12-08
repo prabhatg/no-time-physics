@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · through T176 and G240 · 8 December 2026 (Eastern)**
+**Project research index · through T179 and G242 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -10,7 +10,21 @@ Project instructions for recovering experiments, preserving new results, and res
 
 ## Current handoff for the next run
 
-[Batch 60](B60.md). Place the fourth-balance meter on a single middle link of a larger network and retain its joint arrival and clock record. Freeze a prediction for a second unused balance and compare local and pooled readings under both slope branches and localized resonances. [Theory through B58](theory-after-B58.md) · [B-series history](B-series-status.md)
+[Batch 61](B61.md). Couple a second, independently calibrated frequency ratio to a noisy finite pickup. Register the maximum detectable missing-crossing rate and test it with controlled dropped quadrants and reversed or interrupted oscillator motion on two new materials. A successful prediction would bound genuine elapsed-exposure ambiguity beyond the ideal monotone register. [Theory through B58](theory-after-B58.md) · [B-series history](B-series-status.md)
+
+## B61 · An oriented local pickup reconstructs how long two material clocks were exposed
+
+A piston can return to exactly the same mark after holding a carrier for an additional oscillator turn. Local quadrant crossings resolve that ambiguity in the tested apparatus. B61 separately measures what can be predicted for a population before launch and what can be reconstructed for an individual clock after its return, across cedar and shale guides and three piston masses.
+
+| Experiment | Held result | Reproduce |
+|---|---|---|
+| [T177 · A population forecast without the evaluator's laboratory duration](../experiments/T177/result.md) | Both guide layouts and all three masses passed all 135 eligible bin readings and 30 pooled readings. The largest bin error was 0.002145. Ignoring concealed whole-turn waits failed 106 of 135. | [Files](../experiments/T177/README.md) · [ZIP](../project/T177_experiment.zip) |
+| [T178 · An explicit same-endpoint exposure ambiguity](../experiments/T178/result.md) | All 132 paired eligible records had identical complete sparse endpoint traces with distinct actual clock readings. The largest rotor gap was 1.832918. Oriented quadrant crossings restored all 1,320 individual readings to within 0.002244 in the live apparatus. | [Files](../experiments/T178/README.md) · [ZIP](../project/T178_experiment.zip) |
+| [T179 · Noncommuting coil histories with identical timing](../experiments/T179/result.md) | Changing the two stroke field assignments while using the nominal material predictor failed 866 of 1,320 dense-record readings. A third-material strength change missed 94 readings despite matching the reference-material short calibration. | [Files](../experiments/T179/README.md) · [ZIP](../project/T179_experiment.zip) |
+| [G241 · An independent rod and static extension from G237's standard](../experiments/G241/result.md) | The transferred spring stiffness was 3 force units per rod and the encoder scale was 25,000 counts per rod. Connected shale measured one placement and extension 0.307692; the isolated secondary gave three placements and 0.571429 with identical primary clock readings. | [Files](../experiments/G241/README.md) · [ZIP](../project/G241_experiment.zip) |
+| [G242 · The heat cost of clearing an observed turn bit](../experiments/G242/result.md) | A resonant swap left the wrap bit occupied with probability 0.25. It delivered 0.12 energy units to the bath when the initial bit had occupancy 0.37 and extracted 0.25 on the initially clean control. The live shale C pickup drew 0.112890 units per original launch. | [Files](../experiments/G242/README.md) · [ZIP](../project/G242_experiment.zip) |
+
+[Archive checksums](B61_checksums.sha256) · [Clean replay and history checks](replay/B61.jsonl) · [Verification program](replay/verify_archive.py)
 
 ## B60 · A held bank setting resolves a phase that the larger circuits average away
 

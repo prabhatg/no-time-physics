@@ -1,5 +1,9 @@
 # Physics areas, measurements and supplied laws
 
+## B61 · An oriented local pickup reconstructs how long two material clocks were exposed
+
+One frozen mechanical calibration transfers from B59 to two independent B61 spatial instruments. Identical endpoint reports can hide different physical exposures, and the same total exposure can drive different spin rotations. The reset of the bit that records a turn can either deliver heat or absorb it, depending on its stopped preparation. [Methods, readings and assumptions](B61.md)
+
 ## B60 · A held bank setting resolves a phase that the larger circuits average away
 
 One bank calibration predicts selected clock pairs, work and heat export, electric work, colour singlet returns and flavour loss. A local phase difference survives in the isolated instrument while its effect on these full-network readings falls below the reunion tolerance. [Methods, readings and assumptions](B60.md)
