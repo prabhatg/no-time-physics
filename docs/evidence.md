@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · through T76 and G140 · 8 December 2026 (Eastern)**
+**Project research index · through T79 and G142 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -8,7 +8,7 @@ Project instructions for recovering experiments, preserving new results, and res
 
 ## Current handoff for the next run
 
-[Batch 20](B20.md). Retain the moving target and finite inventory across new clock and ranging preparations. Separate true misses, late returns and passive-standard decay.
+[Batch 21](B21.md). Use the complete two-site energy redistribution to predict signed gravity, clock and optical-propagation observables; distinguish weak-field from nonlinear benchmarks.
 
 ## New experiments on event records, field response and causal growth
 
@@ -16,6 +16,11 @@ The **primary hypothesis is that time emerges from physical events**. Distance m
 
 | Experiment | Result | Reproduction |
 |---|---|---|
+| [T79 · A proper-time pulse pair from the recoiling actuator](../experiments/T79/result.md) | At v=0.6 and M=1, one post-recoil emitter tick appeared as 3.302776 ticks at home. The primary contact returned only 0.047945 of its launches. The delayed pulse-pair measurement is conditioned on that recoil. | [Readings](../experiments/T79/observations.csv) · [Archive](../project/T79_experiment.zip) |
+| [G142 · Two-ended distance with motion and a shared wait](../experiments/G142/result.md) | For a reflector initially at site 3 moving at −0.12, with a two-tick proper wait, the two end echoes recovered position 3 and wait 2. A stationary range formula assigned position 2.104776. The inversion requires the independently known velocity. | [Readings](../experiments/G142/observations.csv) · [Archive](../project/G142_experiment.zip) |
+| [T78 · How many launches can an unreset actuator serve?](../experiments/T78/result.md) | With one cell, six launches and mass 16, the unreset apparatus returned one clock in expectation to numerical precision. Five launches were missed. Expected final mount kinetic energy was 0.070159, equal to the summed energy transferred to recoil. | [Readings](../experiments/T78/observations.csv) · [Archive](../project/T78_experiment.zip) |
+| [G141 · Late arrivals and true failures](../experiments/G141/result.md) | At mount momentum −0.8 the physical return fraction was 0.981355. All those returns arrived at 17.155020 and missed a ±0.25 window around 20. Treating every missed clock as a failed mechanical reflection gives the wrong mechanism. | [Readings](../experiments/G141/observations.csv) · [Archive](../project/G141_experiment.zip) |
+| [T77 · Moving contact and the actual clock reunion](../experiments/T77/result.md) | At v=0.4, M=4 and P=−0.6, home received the return at 14.589476 time units, compared with 20 for a stationary fixture. The moving-contact joint bright probability was 0.932532. A separate weak-decay control resolved physical misses, kaon decays and flavour-converted survivors. | [Readings](../experiments/T77/observations.csv) · [Archive](../project/T77_experiment.zip) |
 | [G140 · Gauge-invariant phase on two optical transfer paths](../experiments/G140/result.md) | A π phase difference between two conversion paths extinguished the optical return for both endpoint phase conventions. The common phase shift left both return probabilities unchanged. The interaction models a synthetic U(1) loop phase. | [Readings](../experiments/G140/observations.csv) · [Archive](../project/G140_experiment.zip) |
 | [T76 · Which-path information in the optical work source](../experiments/T76/result.md) | With eight photons split coherently between two modes and area 0.75, the optical-source visibility was 0.926908 and the return fraction was 0.784902. A sharp occupation state gave zero visibility. This is a path-matched interferometer with no net translational recoil. | [Readings](../experiments/T76/observations.csv) · [Archive](../project/T76_experiment.zip) |
 | [G139 · A second probe reads the impulse of a Raman return](../experiments/G139/result.md) | A probe photon of energy 0.3 reflected with energy 0.355516 after a successful optical turnaround with mass 2 and color sum 2. The probe took energy from the target moving toward it. Its second recoil closes a separate momentum and energy ledger. | [Readings](../experiments/G139/observations.csv) · [Archive](../project/G139_experiment.zip) |
