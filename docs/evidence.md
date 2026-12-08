@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · through T61 and G125 · 8 December 2026 (Eastern)**
+**Project research index · through T64 and G127 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -8,7 +8,7 @@ Project instructions for recovering experiments, preserving new results, and res
 
 ## Current handoff for the next run
 
-[Batch 14](B14.md). Replace the ideal phase reference in T58 with a second finite co-moving readout. Freeze the rest calibration and lattice-refinement rule, then predict both clocks through a local turnaround. Require the predicted discrepancy to shrink on held-out refinements and retain all band-transfer events.
+[Batch 15](B15.md). Test how much timing and distance information remains accessible when the readout itself is a finite cyclic hand.
 
 ## New experiments on event records, field response and causal growth
 
@@ -16,6 +16,11 @@ The **primary hypothesis is that time emerges from physical events**. Distance m
 
 | Experiment | Result | Reproduction |
 |---|---|---|
+| [T64 · Does the finite clock pair converge to one interval?](../experiments/T64/result.md) | The registered common-interval test passed for both steered speeds and failed for both sudden turns. At speed 0.6, eightfold refinement left an error of 0.450298 after a sudden turn and 0.006270 after steering. At speed 0.4 the respective errors were 0.316078 and 0.002431. The threshold was 0.01 with strict decrease at each refinement. | [Readings](../experiments/T64/observations.csv) · [Archive](../project/T64_experiment.zip) |
+| [G127 · One reunion and two shorter round trips](../experiments/G127/result.md) | One long excursion and two short excursions had the same path-integrated Lorentz duration. At speed 0.4 and the coarsest resolution the sudden-turn complex clock readings differed by 0.315398. Steering preserved agreement to numerical precision. | [Readings](../experiments/G127/observations.csv) · [Archive](../project/G127_experiment.zip) |
+| [T63 · Which internal band receives the turnaround impulse?](../experiments/T63/result.md) | At speed 0.6 a sudden reversal transferred 56.805% of B to its opposite band on the coarsest lattice and 36.239% at eightfold refinement. A remained 36.023% transferred at that refinement. Steering kept both opposite-band populations at numerical zero. In the small-angle limit the two band axes differ in their longitudinal component; their overlap gives a sudden-transfer probability approaching v², or 0.36 here. | [Readings](../experiments/T63/observations.csv) · [Archive](../project/T63_experiment.zip) |
+| [G126 · Radar distance while the reflector turns](../experiments/G126/result.md) | With ten outward layers at speed 0.6 the apex was six sites away. The prompt radar range was six. A five-layer wait while the carrier returned gave a range of seven, compared with 8.5 for a reflector assumed stationary during the wait. The measured receive and return events were at sites six and three. | [Readings](../experiments/G126/observations.csv) · [Archive](../project/G126_experiment.zip) |
+| [T62 · A joint reading from two finite clocks after a turn](../experiments/T62/result.md) | At speed 0.6 and refinement 8, a sudden turn gave a bright probability of 0.579127 and visibility 0.796096. Local band-preserving steering gave 0.806658 and unit visibility. Both devices reached the same reunion. The two quadratures measure their relative coherence; a single reunion cannot supply two independent absolute clock readings. | [Readings](../experiments/T62/observations.csv) · [Archive](../project/T62_experiment.zip) |
 | [G125 · Equal echo and clock gap on distinct materials](../experiments/G125/result.md) | Three ten-site samples all returned the separate null pulse in 18 link steps and had edge gap 0.0707872. Their head second moments differed, at 0.302500, 0.062892 and 0.024894. A third local measurement resolved material differences hidden by the first two readings. | [Code and data](../experiments/G125/) · [Archive](../project/G125_experiment.zip) |
 | [T61 · A finite chain as a two-frequency edge clock](../experiments/T61/result.md) | With three cells and hopping ratio 0.92 the observed pair gap was 0.759129, against the projected-edge estimate of 0.607687. At eight cells and ratio 0.45 the measured gap was 0.002682059 and the approximation gave 0.002682020. | [Code and data](../experiments/T61/) · [Archive](../project/T61_experiment.zip) |
 | [G124 · When an endpoint intensity ratio measures extent](../experiments/G124/result.md) | A three-cell sample with hopping ratio 0.75 and a six-cell sample with ratio √0.75 had the same far/near intensity ratio of 0.177979. The nominal ruler assigned three cells to both. The adjacent occupied-site intensity ratios, 0.5625 and 0.75, distinguished them. | [Code and data](../experiments/G124/) · [Archive](../project/G124_experiment.zip) |
