@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · through T34 and G97 · 8 December 2026 (Eastern)**
+**Project research index · through T36 and G100 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -12,6 +12,11 @@ The **primary hypothesis is that time emerges from physical events**. Distance m
 
 | Experiment | Result | Reproduction |
 |---|---|---|
+| [G100 · Tidal separation of two freely falling beads](../experiments/G100/result.md) | A four-tile pair closed by 0.038330 tile in the denser slab after twelve A ticks. A uniform field and an accelerating support gave identical common displacement and zero separation change. | [Code and data](../experiments/G100/) · [Archive](../project/G100_experiment.zip) |
+| [T36 · A returning driven packet with two rest-calibrated clocks](../experiments/T36/result.md) | The returning packet’s home visit tag read 1.00000 per front and its mass tag 0.72252, with 54.26% untagged acceptance. Abrupt reversal failed to return the centroid. | [Code and data](../experiments/T36/) · [Archive](../project/T36_experiment.zip) |
+| [G99 · Two observers’ radar intervals and an unseen change of metric](../experiments/G99/result.md) | A calibrated Doppler factor of 2 predicted all ten held-out radar stamps. Identical stamps also admitted a conformal patch in which a supported local clock accumulated 8 units instead of 4. | [Code and data](../experiments/G99/) · [Archive](../project/G99_experiment.zip) |
+| [T35 · Opposite charges on a changing spacetime loop](../experiments/T35/result.md) | The same measured electric and magnetic fields predicted bright probabilities 0.260287 and 0.739713 for opposite charges. A magnetic snapshot gave 0.217679 for the positive charge. | [Code and data](../experiments/T35/) · [Archive](../project/T35_experiment.zip) |
+| [G98 · A propagating magnetic pulse and the electric constraint](../experiments/G98/result.md) | A neighboring cell acquired +0.25 flux units. Phase speed approached the supplied light speed under refinement, while a deliberately injected divergence error persisted. | [Code and data](../experiments/G98/) · [Archive](../project/G98_experiment.zip) |
 | [T34 · Charge transfer with a dynamical electric link](../experiments/T34/result.md) | At positive bias, charge transfer released one unit of field energy into matter. A bare hop matched the calibration but gave 0.652905 arrival probability and violated the local Gauss constraints. | [Code and data](../experiments/T34/) · [Archive](../project/T34_experiment.zip) |
 | [G97 · Signed interference from a closed flux loop](../experiments/G97/result.md) | Flux reversal changed the sine-analyzer bright probability from 0.858678 to 0.141322. Both ports were invariant under local changes of phase convention. | [Code and data](../experiments/G97/) · [Archive](../project/G97_experiment.zip) |
 | [T33 · Phase per action across two materials and two pulse axes](../experiments/T33/result.md) | One A calibration predicted three held-out rotations, including −1.125 rad on B. A 20% smaller B action coefficient missed an analyzer probability by 0.12870. | [Code and data](../experiments/T33/) · [Archive](../project/T33_experiment.zip) |
@@ -60,9 +65,9 @@ The **primary hypothesis is that time emerges from physical events**. Distance m
 | [T02 · Scalar propagation on an event order](../experiments/T02/T02_result.md) | The known causal-set Green function matched flat 1+1 ensemble benchmarks. Two six-event intervals with nine comparable pairs gave exact responses −1/4 and +1/8 at the same coupling. Higher-order relations mattered. | [Code and data](../experiments/T02/) · [Archive](../project/T02_causal_scalar.zip) |
 | [T03 · Causal growth across scales](../experiments/T03/T03_result.md) | A constant growth probability calibrated at 48 events failed both geometric transfers and predicted the wrong sign for both scalar probes at 108 events. | [Code and data](../experiments/T03/) · [Archive](../project/T03_causal_growth.zip) |
 
-[Local energy, field response and charge](B3.md) · [Batch 3 digests](B3_checksums.sha256) · [Second mixed T/G batch](B2_T29-T31.md) · [Second batch archive digests](B2_T29-T31_checksums.sha256) · [First mixed T/G batch](B1_T27-G93.md) · [Five archive digests](B1_T27-G93_checksums.sha256) · [T22–T26 results and replay](T22-T26.md) · [T22–T26 archive checksums](T22-T26_checksums.sha256) · [G-series status and open questions](G-series-status.md) · [T17–T21 results and replay](T17-T21.md) · [T17–T21 archive checksums](T17-T21_checksums.sha256) · [T12–T16 comparison and replay](T12-T16.md) · [Five archive checksums](T12-T16_checksums.sha256) · [T07–T11 comparison and verification](T07-T11.md) · [T07–T11 archive checksums](T07-T11_checksums.sha256)
+[Fields, acceleration and operational intervals](B4.md) · [Batch 4 digests](B4_checksums.sha256) · [Local energy, field response and charge](B3.md) · [Batch 3 digests](B3_checksums.sha256) · [Second mixed T/G batch](B2_T29-T31.md) · [Second batch archive digests](B2_T29-T31_checksums.sha256) · [First mixed T/G batch](B1_T27-G93.md) · [Five archive digests](B1_T27-G93_checksums.sha256) · [T22–T26 results and replay](T22-T26.md) · [T22–T26 archive checksums](T22-T26_checksums.sha256) · [G-series status and open questions](G-series-status.md) · [T17–T21 results and replay](T17-T21.md) · [T17–T21 archive checksums](T17-T21_checksums.sha256) · [T12–T16 comparison and replay](T12-T16.md) · [Five archive checksums](T12-T16_checksums.sha256) · [T07–T11 comparison and verification](T07-T11.md) · [T07–T11 archive checksums](T07-T11_checksums.sha256)
 
-**Next time and geometry comparisons.** Measure how time-dependent fields, detector motion and acceleration affect the same local calibrations.
+**Next time and geometry comparisons.** Test how interactions among many excitations affect a finite clock, heat transport and material records.
 
 ## G86 · A downstream commit can survive a later reflection
 

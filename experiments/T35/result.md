@@ -1,0 +1,19 @@
+# T35 · Opposite charges read the same propagated field differently
+
+On a plaquette reached by the G98 pulse, the bright-port probabilities for opposite charges were **0.260287** and **0.739713** when the two arms sampled consecutive magnetic slices. The single charge-to-phase calibration from G97 predicted both without refitting. A simultaneous snapshot of the same plaquette predicted **0.217679** for the positive charge. The electric field on the intervening edges explains the difference. [Input field samples](G98_field_samples.csv) · [Observed port and open-arm data](observations.csv)
+
+| Positive-source sample | Earlier magnetic flux | Two-slice oriented action in flux units | Positive-charge snapshot bright | Positive-charge two-slice bright | Negative-charge two-slice bright |
+|---|---:|---:|---:|---:|---:|
+| Neighbor at n=2 | +0.25 | +0.125 | 0.599335 | 0.549917 | 0.450083 |
+| Center at n=3 | −0.75 | −0.625 | 0.217679 | 0.260287 | 0.739713 |
+| Outside the local propagation cone | 0 | 0 | 0.500000 | 0.500000 | 0.500000 |
+
+All table entries use the signed (π/2) analyzer. The cosine analyzer and both port outcomes are in the scored data. The G98 pickup gain and offset, applied to the raw local readings, supplied the earlier magnetic loops. G97 supplied the actual splitter and κ=0.8 radians per unit-charge flux. Charge labels +1, −1 and 0 are independent preparations with an imposed signed coupling to the same field. The neutral case and the unilluminated spacetime patch returned the zero-phase reading. [Inherited pickup](G98_pickup_calibration.csv) · [Inherited matter calibration](G97_material_calibration.csv) · [Figure](figure.svg)
+
+## Why a magnetic snapshot fails on this circuit
+
+The two arms go east–north and north–east between common endpoints. Each takes its first spatial step on the early slice, waits across a local temporal link at its corner, and takes its second on the later slice. In temporal gauge the time links are unity. Electric fields change each positively oriented spatial link by −Δt h E. The relative action is therefore W=Φ−Δt h(E_right−E_top), which can differ from either slice's magnetic flux. On the neighboring plaquette Φ was **+0.25 on both slices**, yet W was **+0.125**. The probabilities therefore resolve a specific spacetime loop, beyond a comparison of the magnetic flux before and after.
+
+The forecast used the pickup reading and the boundary-electric correction. A separate circuit propagated both charged amplitudes on independently reconstructed spatial and temporal links, checked the new circulation against G98's subsequent measured flux, and recombined them. The largest snapshot-as-dynamic bright-port error was 0.049418; treating the negative charge as positive missed by 0.479426. Changing local phase references in space **and time** preserved the measured probabilities. Keeping the temporal transporter at unity after that gauge change produced a spurious error as large as 0.313443. The exact telescoping and two-slice action identities were also checked in Lean on integer phase units and Z3 on real link integrals; neither solver formalized the numerical field, trigonometric probabilities, or their physical interpretation. [Exact identities](formal/gauge.smt2) · [Lean theorems](formal/Transport.lean) · [499 numerical checks](checks.csv)
+
+This is a transfer on a specified local test circuit. The classical field samples and ideal negligible-backreaction probes are supplied separately. The common field unit, charge labels, lattice, two-step timing, beam splitter and phase-per-action conversion are assumed or calibrated. There is no solved recoil, energy transfer back to the field, quantum photon, independent determination of ℏ, or derivation of spacetime. [Protocol](protocol.md) · [Frozen forecasts](forecast.csv)
