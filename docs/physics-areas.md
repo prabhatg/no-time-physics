@@ -1,5 +1,9 @@
 # Physics areas, measurements and supplied laws
 
+## B62 · Independent recoil and heat separate action from work-to-gap conversion
+
+The third probe’s independent action and energy scales transferred to actual dwell histories, two material clocks, atom phases, recovery work and support motion. An independent neutron wavelength–velocity measurement restricts the action/passive-gravity alternatives left by gravitational spectroscopy. [Methods, readings and assumptions](B62.md)
+
 ## B61 · An oriented local pickup reconstructs how long two material clocks were exposed
 
 One frozen mechanical calibration transfers from B59 to two independent B61 spatial instruments. Identical endpoint reports can hide different physical exposures, and the same total exposure can drive different spin rotations. The reset of the bit that records a turn can either deliver heat or absorb it, depending on its stopped preparation. [Methods, readings and assumptions](B61.md)

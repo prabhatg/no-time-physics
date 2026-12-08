@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · through T179 and G242 · 8 December 2026 (Eastern)**
+**Project research index · through T181 and G245 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -10,7 +10,21 @@ Project instructions for recovering experiments, preserving new results, and res
 
 ## Current handoff for the next run
 
-[Batch 61](B61.md). Couple a second, independently calibrated frequency ratio to a noisy finite pickup. Register the maximum detectable missing-crossing rate and test it with controlled dropped quadrants and reversed or interrupted oscillator motion on two new materials. A successful prediction would bound genuine elapsed-exposure ambiguity beyond the ideal monotone register. [Theory through B58](theory-after-B58.md) · [B-series history](B-series-status.md)
+[Batch 62](B62.md). Use a finite powered receiver with a second independent oscillator, calibrated direction-tagged transport pilots and a separate energy meter. Deliberately lose or reverse a clock crossing, vary an unseen thermal contact and test a fourth material. Freeze both reunion clocks, the atom fringe, rod or radar and heat predictions before launch, including the work needed to sustain the reference and receiver. [Theory through B62](theory-after-B62.md) · [B-series history](B-series-status.md)
+
+## B62 · Independent recoil and heat separate action from work-to-gap conversion
+
+A grating and flight measurement on a third material fixed phase per unit actual action. Independent calorimeters measured how much weak input work was stored and how much became heat. Adding a moving position gauge to a local oscillator resolved a whole-cycle ambiguity, allowing a common calibration to predict two running clocks, atom phases, elastic marks and heat recovery across two widths and boundaries.
+
+| Experiment | Held result | Reproduce |
+|---|---|---|
+| [T180 · Local winding, measured energy and two running clocks](../experiments/T180/result.md) | The durations were 1.980000 and 8.263185 reference units for identical contact orders and wrapped oscillator readings. The fully metered rule passed 32/32. Using the oscillator alone passed 16/32. | [Files](../experiments/T180/README.md) · [ZIP](../project/T180_experiment.zip) |
+| [T181 · Atom phase with a reversible internal-state tag](../experiments/T181/result.md) | The independent trajectory/action apparatus gave untagged phases 0.204308 and 3.004715 radians on the insulated short and wide paths. The metered model passed 48/48 readings, the short-product-equivalent rival 11/48. | [Files](../experiments/T181/README.md) · [ZIP](../project/T181_experiment.zip) |
+| [G243 · An independent elastic mark and servo work](../experiments/G243/result.md) | All 24 mechanical forecasts passed. On the wide schedule the relative mark changed sign between the insulated and vented boundaries, −0.10793 to +0.04293 displacement units. | [Files](../experiments/G243/README.md) · [ZIP](../project/G243_experiment.zip) |
+| [G244 · Which energy became work or escaped through the boundary?](../experiments/G244/result.md) | The calibrated model passed 40/40. The wide insulated fixture returned 0.35069 thermal-work units and exported 1.16412 heat units; venting changed these to 0.19484 and 1.89058. | [Files](../experiments/G244/README.md) · [ZIP](../project/G244_experiment.zip) |
+| [G245 · Neutron diffraction against the gravitational spectral degeneracy](../experiments/G245/result.md) | The historical neutron recoil missed the Cs-based shared-action prediction by 2.51 conservative standard uncertainties. It strongly disfavors the 4.04% action change that could hide a 2% passive-gravity change in spectroscopy alone. Possible surface lattice strain limits interpretation. | [Files](../experiments/G245/README.md) · [ZIP](../project/G245_experiment.zip) |
+
+[Archive checksums](B62_checksums.sha256) · [Clean replay and history checks](replay/B62.jsonl) · [Verification program](replay/verify_archive.py)
 
 ## B61 · An oriented local pickup reconstructs how long two material clocks were exposed
 

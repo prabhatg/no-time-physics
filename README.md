@@ -3,10 +3,11 @@
 This project tests a candidate unified theory in which time and distance both emerge from local events and material records. Clock agreement is the primary test. An independent spatial instrument tests distance on the same preparation wherever possible. Each experiment identifies the clocks, spatial structure and physical laws still supplied by its simulator.
 
 - [Research goal](RESEARCH_GOAL.md)
-- [Current theory and measured benchmarks](docs/theory-after-B58.md) · [B-series history](docs/B-series-status.md)
-- [Theory checkpoint through B54](docs/theory-after-B54.md) · [Theory checkpoint through B50](docs/theory-after-B50.md) · [Theory checkpoint through B46](docs/theory-after-B46.md) · [Theory checkpoint through B42](docs/theory-after-B42.md) · [Theory checkpoint through B38](docs/theory-after-B38.md) · [Theory checkpoint through B34](docs/theory-after-B34.md) · [Theory checkpoint through B30](docs/theory-after-B30.md) · [Earlier theory checkpoint through B26](docs/theory-after-B26.md)
+- [Current theory and measured benchmarks](docs/theory-after-B62.md) · [B-series history](docs/B-series-status.md)
+- [Theory checkpoint through B58](docs/theory-after-B58.md) · [Theory checkpoint through B54](docs/theory-after-B54.md) · [Theory checkpoint through B50](docs/theory-after-B50.md) · [Theory checkpoint through B46](docs/theory-after-B46.md) · [Theory checkpoint through B42](docs/theory-after-B42.md) · [Theory checkpoint through B38](docs/theory-after-B38.md) · [Theory checkpoint through B34](docs/theory-after-B34.md) · [Theory checkpoint through B30](docs/theory-after-B30.md) · [Earlier theory checkpoint through B26](docs/theory-after-B26.md)
 - [Live evidence index](docs/evidence.md)
 - [Physics areas, measurements and open questions](docs/physics-areas.md)
+- [Independent recoil and heat separate action from work-to-gap conversion](docs/B62.md) · [Five experiment archives](docs/B62_checksums.sha256)
 - [An oriented local pickup reconstructs how long two material clocks were exposed](docs/B61.md) · [Five experiment archives](docs/B61_checksums.sha256)
 - [A held bank setting resolves a phase that the larger circuits average away](docs/B60.md) · [Five experiment archives](docs/B60_checksums.sha256)
 - [Signed work and heat at a receiving radius predict material clocks and an atom fringe](docs/B59.md) · [Five experiment archives](docs/B59_checksums.sha256)

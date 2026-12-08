@@ -1,0 +1,38 @@
+# Solar fusion heat, escaping neutrinos and an independent orbital clock
+
+At one astronomical unit, four measured solar neutrino components carry about **32.94 W/m²**. Counting the fusion reactions that produced them implies **1,383 W/m²** deposited as heat in the Sun, expressed as an equivalent irradiance at that same radius. A separate spaceborne radiometer measured sunlight at **1,360.8 ± 0.5 W/m²** during the 2008 solar minimum. The two larger numbers agree well within the particle detector's uncertainty. The heat estimate and the energy crossing Earth in neutrinos are physically different quantities. None of these historical measurements identifies the path of an individual fusion event to the photosphere. [Borexino result](https://doi.org/10.1038/s41586-018-0624-y) · [Flux table](https://air.unimi.it/retrieve/69df0cd9-5a06-466f-bd9c-efa80d8acc8a/ICHEP2018_007.pdf) · [TIM radiometry](https://doi.org/10.1029/2010GL045777)
+
+## From number flux to power
+
+Let Φᵢ be the all-active-flavour number flux of a pp-chain species and Eᵢ its mean emitted neutrino energy. Each completed four-proton cycle releases about 26.731 MeV and emits two neutrinos. If uncompleted branches are in steady balance, the equivalent deposited flux is ΣΦᵢ(26.731/2−Eᵢ), and the neutrino energy flux is ΣΦᵢEᵢ. Assumptions include the measured nuclear mass yield, neutrino spectra and oscillation/scattering model, isotropic emission, stationarity of intermediate species and standard energy and time units. The four-channel sum excludes hep and CNO; the CNO spectral background convention for the pep flux is an additional calibration choice. These are reduced published fluxes, not raw counts fitted here. Distance cancels when comparing equivalent irradiances at the same reference radius. Recovering a total luminosity still requires an independent distance. [Channel energy table](channels.csv) · [Mean neutrino energies and an alternative luminosity-coefficient convention](https://doi.org/10.1103/PhysRevC.65.025801)
+
+| Channel | Energy in escaping neutrinos (W/m²) | Inferred deposited energy (W/m²) |
+|---|---:|---:|
+| pp | 26.075 | 1,280.172 |
+| ⁷Be | 6.508 | 100.348 |
+| pep | 0.294 | 2.426 |
+| ⁸B | 0.061 | 0.060 |
+
+The selected escaping neutrinos carry 2.326% of the selected nuclear release. Adding the quoted statistical and systematic components in quadrature within each marginal gives an independent-flux deposited uncertainty of −148.4/+122.4 W/m². The 22.2 W/m² difference from TIM is 0.15 downward standard errors under this model. Permitting any positive-semidefinite correlation among the four linearized marginal errors gives a downward standard-error range of 145.2–151.6 W/m². This is a covariance sensitivity calculation; the full spectral likelihood is not used. The quoted TIM value is from solar minimum and the neutrino and photon measurements sample different epochs. Unknown additional heating, solar heat storage and solar-cycle variations limit an interpretation at the percent level. [Error propagation and sensitivity bounds](uncertainties.csv) · [Alternate heat estimates](solar-balance.csv)
+
+SNO’s three-phase active-flavour ⁸B result was 5.25 million cm⁻² s⁻¹ versus Borexino’s 5.68 million. Their 0.43 difference is 0.95 directional standard errors if independent, holding shared spectral and oscillation-model effects fixed. Substituting SNO in the heat reconstruction changes it by only −0.00457 W/m². Using the four fluxes to reconstruct the pp-II to pp-I termination ratio gives 0.17780, an internal reaction-count check. [SNO analysis](https://doi.org/10.1103/PhysRevC.88.025501) · [Detector comparison](detector-check.csv)
+
+![Solar carrier energy measurements and the orbit-induced annual signal](solar.svg)
+
+## What an annual neutrino signal can measure
+
+The near-Earth particle flux from a steady isotropic source varies as 1/r². JPL’s approximate Earth–Moon barycentre elements at mid-2016 give eccentricity 0.0167040. The rate of mean anomaly gives an anomalistic period of 365.260 days. Borexino fitted **0.0184 ± 0.0032** and **363.1 ± 3.6 days** from its seasonal counting rate. The differences from the orbital calculation are 0.53 and 0.60 standard deviations, respectively. A circular orbit *and* steady source give zero amplitude, 5.75 marginal standard deviations away by the rounded fit. Borexino’s own profile analysis reports 5.9σ. The published fit normalizes the expected solar interaction rate using a solar-model prior, models background and uses a terrestrial time standard. Its statistics overlap the flux programme. [Orbital-rate analysis](https://doi.org/10.1016/j.astropartphys.2022.102778) · [JPL elements](https://ssd.jpl.nasa.gov/planets/approx_pos.html) · [Comparison](annual-clock.csv)
+
+The eccentricity measures a relative distance variation. A source on a circular orbit whose emitted power varies by the same factor (a/r)² gives the exact same flux curve. Even with a steady source, a → s a, GM → s³ GM, and source luminosity → s² luminosity preserve the period and observed flux in the Kepler model. Source stability, independent orbital geometry and an absolute length calibration have distinct roles. [Time series and flux-degenerate source](orbital-witness.csv)
+
+A thermal reservoir supplies another explicit ambiguity. In units of its specified release time, the model obeys dU/dt=P−U with outgoing photon power U. Two earlier heat pulses of opposite deviations from baseline can leave the final positive stored energy, present fusion rate and present outgoing flux exactly equal to a steady history. The deposited and emitted energy in each interval still balance. This toy illustrates a limit of endpoint measurements; its single release time is a supplied illustration, not a model for solar radiative transport. [Interval energy ledger](storage-witness.csv)
+
+## A distant molecular thermometer
+
+A separate retrospective check asks whether the present microwave background temperature transfers with redshift to a molecular absorber. For adiabatic expansion and conserved freely propagating blackbody radiation, T(z)=T₀(1+z). At the absorber reference redshift 0.88582, Fixsen’s local 2.72548 ± 0.00057 K gives **5.13976 K**. Müller and colleagues inferred 5.08 ± 0.10 K from many transitions and species; Kotani and colleagues inferred 5.13 ± 0.06 K using four HCN transitions. The central prediction is 0.60 and 0.16 quoted standard deviations away under the independent local-scale approximation. Both studies see the same absorber. We leave their common systematics uncombined. [Local absolute scale](https://doi.org/10.1088/0004-637X/707/2/916) · [Multi-species thermometer and absorber redshift](https://doi.org/10.1051/0004-6361/201220613) · [HCN thermometer](https://doi.org/10.3847/1538-4357/ae0a1e)
+
+The alternate T=T₀(1+z)^(1−β) with β=0.10 predicts 4.82384 K, 2.56 and 5.10 reported standard deviations below the two estimates. The 2025 measurement alone gives β=0.0030 ± 0.0184 on linear propagation. This holds redshift fixed and assumes atomic and molecular energy standards, absorption covering factors, the adopted collisional/radiative excitation model and locally appropriate thermal populations. It relates two different temperature measurements to an observed spectroscopic frequency ratio. An angular distance, cosmic age and microscopic origin of time require additional information. [Numerical sensitivity and constant-temperature control](cmb.csv)
+
+## Reproduction
+
+Run `bash replay.sh` with Python 3.12 and Matplotlib 3.10.8. The transcription and comparison rules are available in the first commit. All astronomical results are retrospective benchmarks. [Inputs](inputs.json) · [Protocol](protocol.md) · [Scoped history](history.bundle)
