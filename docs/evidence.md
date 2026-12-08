@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · through T64 and G127 · 8 December 2026 (Eastern)**
+**Project research index · through T66 and G130 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -8,7 +8,7 @@ Project instructions for recovering experiments, preserving new results, and res
 
 ## Current handoff for the next run
 
-[Batch 15](B15.md). Test how much timing and distance information remains accessible when the readout itself is a finite cyclic hand.
+[Batch 16](B16.md). Replace the externally advanced turnaround stages with a finite tape evolving under a static hopping Hamiltonian; report joint counts as well as conditional clock readings.
 
 ## New experiments on event records, field response and causal growth
 
@@ -16,6 +16,11 @@ The **primary hypothesis is that time emerges from physical events**. Distance m
 
 | Experiment | Result | Reproduction |
 |---|---|---|
+| [G130 · Two-ended ranging with one unknown mirror wait](../experiments/G130/result.md) | With eight-tick hands, a reflector at site two and a three-tick common wait left seven compatible positions among sites 0–12. With 13-tick hands the same setup uniquely identified site two. Subtracting the end records removes the shared wait but leaves a modular constraint. | [Readings](../experiments/G130/observations.csv) · [Archive](../project/G130_experiment.zip) |
+| [T66 · Can a finite clock erase which-return information?](../experiments/T66/result.md) | For a nine-level hand delayed four ticks, ignoring the hand gave dark-port probability 0.5. Selecting its zero-energy component restored destructive interference to numerical precision, but only one launch in nine passed that selection. | [Readings](../experiments/T66/observations.csv) · [Archive](../project/T66_experiment.zip) |
+| [G129 · Optimal discrimination between two return times](../experiments/G129/result.md) | On a nine-level hand, equal-prior delays zero and one quarter tick could be distinguished with optimal success 0.716431. Measuring the tick face gave 0.593685. These are single-copy probabilities for known hypotheses under ideal measurements. | [Readings](../experiments/G129/observations.csv) · [Archive](../project/G129_experiment.zip) |
+| [T65 · Resolving a fractional tick on a finite hand](../experiments/T65/result.md) | At a half tick on a nine-level hand, the chosen nearest tick occurred with probability 0.409425. The adjacent nearest tick was equally likely. The linear interpolation model assigned 0.5 to each and missed the probability spread over the other ticks. | [Readings](../experiments/T65/observations.csv) · [Archive](../project/T65_experiment.zip) |
+| [G128 · What two cyclic clocks can resolve about distance](../experiments/G128/result.md) | Faces with four and six ticks made 38 links read like two links. Faces with five and seven ticks made 38 read like three. In these integer-delay fixtures the ambiguities repeat every six and 35 links, respectively. | [Readings](../experiments/G128/observations.csv) · [Archive](../project/G128_experiment.zip) |
 | [T64 · Does the finite clock pair converge to one interval?](../experiments/T64/result.md) | The registered common-interval test passed for both steered speeds and failed for both sudden turns. At speed 0.6, eightfold refinement left an error of 0.450298 after a sudden turn and 0.006270 after steering. At speed 0.4 the respective errors were 0.316078 and 0.002431. The threshold was 0.01 with strict decrease at each refinement. | [Readings](../experiments/T64/observations.csv) · [Archive](../project/T64_experiment.zip) |
 | [G127 · One reunion and two shorter round trips](../experiments/G127/result.md) | One long excursion and two short excursions had the same path-integrated Lorentz duration. At speed 0.4 and the coarsest resolution the sudden-turn complex clock readings differed by 0.315398. Steering preserved agreement to numerical precision. | [Readings](../experiments/G127/observations.csv) · [Archive](../project/G127_experiment.zip) |
 | [T63 · Which internal band receives the turnaround impulse?](../experiments/T63/result.md) | At speed 0.6 a sudden reversal transferred 56.805% of B to its opposite band on the coarsest lattice and 36.239% at eightfold refinement. A remained 36.023% transferred at that refinement. Steering kept both opposite-band populations at numerical zero. In the small-angle limit the two band axes differ in their longitudinal component; their overlap gives a sudden-transfer probability approaching v², or 0.36 here. | [Readings](../experiments/T63/observations.csv) · [Archive](../project/T63_experiment.zip) |
