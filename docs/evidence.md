@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · through T96 and G160 · 8 December 2026 (Eastern)**
+**Project research index · through T99 and G162 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -10,7 +10,7 @@ Project instructions for recovering experiments, preserving new results, and res
 
 ## Current handoff for the next run
 
-[Batch 28](B28.md). Carry a clock and an energy-resolving detector into a larger gauge-invariant matter system and forecast a second spectral or scattering observable after freezing the first energy calibration.
+[Batch 29](B29.md). Place the finite counter at the home readout so that timing and clock state influence the same detection record. Predict the state-conditioned yield without tuning to the new detector.
 
 ## New experiments on event records, field response and causal growth
 
@@ -18,6 +18,11 @@ The **primary hypothesis is that time emerges from physical events**. Distance m
 
 | Experiment | Result | Reproduction |
 |---|---|---|
+| [T97 · A finite battery changes the statistics of a stopping clock](../experiments/T97/result.md) | A 16-cell finite battery triggered a four-step counter by the deadline on 82.9081% of starts. A continually replenished battery gave 95.5130% after matching its first step. | [Readings](../experiments/T97/observations.csv) · [Archive](../project/T97_experiment.zip) |
+| [T98 · A ticking counter changes the weak-flavour probe it reads](../experiments/T98/result.md) | At fixed counter-trigger yield, per-hop measurement disturbance reduced simulated surviving neutral-kaon conversion from 0.00612406 to 0.00380462 per original launch. | [Readings](../experiments/T98/observations.csv) · [Archive](../project/T98_experiment.zip) |
+| [T99 · The finite battery and pointer have a calculable reset cost](../experiments/T99/result.md) | Ideal reversible resetting of pointer plus finite battery costs at least 2.513484 kBT per start in the held fixture. A separate retrospective muon test compared an explicit clock-phase decay law with measured lifetimes. | [Readings](../experiments/T99/observations.csv) · [Archive](../project/T99_experiment.zip) |
+| [G161 · A common counter induces different wait distributions after a deadline](../experiments/G161/result.md) | Two identically built counters selected by one deadline gave a phase range of 0.961022 for true length 2. Inverting independently calibrated acceptances recovered 2.000000. A separate many-particle ring yielded diffusive relaxation. | [Readings](../experiments/G161/observations.csv) · [Archive](../project/G161_experiment.zip) |
+| [G162 · A local coherence witness counts backtracking invisible to net transfer](../experiments/G162/result.md) | 70.8566% of captured paths contained a backward step. A per-hop coherence probe had visibility 0.235166, while a model counting only the four net steps predicted 0.409600. | [Readings](../experiments/G162/observations.csv) · [Archive](../project/G162_experiment.zip) |
 | [T95 · Does one action calibration transfer to a dynamical meson?](../experiments/T95/result.md) | At reference population 0.80 the separated-quark probability was 0.381497. Multiplying the color action quantum by 1.25 at fixed energy predicted 0.265011. | [Readings](../experiments/T95/observations.csv) · [Archive](../project/T95_experiment.zip) |
 | [T96 · Read a gauge clock’s direction at the event](../experiments/T96/result.md) | At U(1) reading 0.94 and hopping 0.28, the separated-quark probability was 0.053770 on the falling branch and 0.685757 on the rising branch. The current sign identified each branch. One registered late-time cutoff check failed. | [Readings](../experiments/T96/observations.csv) · [Archive](../project/T96_experiment.zip) |
 | [G158 · Does return to the same site restore a color singlet?](../experiments/G158/result.md) | An on-site reading occurred on 29.1531% of launches. Singlets contributed 17.2308% and octets 11.9223% of all launches. The quark can also occupy the distant site. | [Readings](../experiments/G158/observations.csv) · [Archive](../project/G158_experiment.zip) |

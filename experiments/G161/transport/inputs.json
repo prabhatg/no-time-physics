@@ -1,0 +1,9 @@
+{
+  "lengths": [16,32,64], "modes": [1,2], "initial_fill_fraction": 0.25,
+  "replicas": 4096, "scaled_exposure": 0.5, "generator_seed": 124860,
+  "clock_length": 32, "clock_particles": [1,4,8,16,32], "clock_attempts": 192,
+  "clock_seed": 196003, "exact_length": 8, "exact_particles": 2, "exact_steps": 19,
+  "graph_seed": 43076, "graph_events": 192, "graph_sites": 16,
+  "sigma_limit": 5.5, "numerical_tolerance": 1e-11,
+  "dynamic_exponent_min": 1.85, "dynamic_exponent_max": 2.15
+}
