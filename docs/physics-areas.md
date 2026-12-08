@@ -1,5 +1,9 @@
 # Physics areas, measurements and supplied laws
 
+## B57 · Finite carrier collisions determine admission and release times
+
+One finite mechanical exchange now determines the next stored momentum and advances the energy-release mechanism. Its release histories feed a separate clock and atom comparison. A rod and a force-displacement meter distinguish different properties of the switched scaffold. A finite pointer reservoir supplies a reversible energy-exchange ratio and a count of the memory capacity needed for erasure. [Methods, readings and assumptions](B57.md)
+
 ## B56 · A finite-work measurement of the cyclic electric phase predicts repeated clock encounters
 
 A cyclic electric phase measured with a finite energy supply predicts clock reunions, detector misses, field work, colour exchange and flavour loss on circuits that reuse their own links. The higher-balance interaction remains experimentally distinguishable on those circuits. [Methods, readings and assumptions](B56.md)
