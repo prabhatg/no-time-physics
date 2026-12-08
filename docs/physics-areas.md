@@ -1,6 +1,18 @@
 # Physics areas, measurements and supplied laws
 
-## Current results through T101 and G165
+## Current results through T111 and G175
+
+| Area | Measurement across the new batches | Open question |
+|---|---|---|
+| Material clocks, measurement and relativity | A finite counter queried two traveling clocks. The short-route calibration missed all three longer-route pooled clock readings. A supplied complete route distribution predicted all three readings on six classical graphs. [B31](B31.md) · [B34](B34.md) | Can an encounter-activated detector transfer a calibration to a new route using only locally recorded information? |
+| Strong and gauge interactions | Positive spectra matched on early readings diverged on a late return. The first winding-sensitive moment recovered three through six links. [B32](B32.md) | Can a second independent spectral weight transfer to unseen rings, and can matter set a physical length scale? |
+| Weak interactions and quantum measurement | The home-selected kaon conversion fraction was 0.1630. Trigger times alone gave 0.0857 at the same home yield. An escaped record changed which interference could be recovered. [B33](B33.md) | Can an independently prepared probe be predicted per launch with actual return selection and detector back-action? |
+| Statistical physics, heat and fluids | Readout pulses with equal heat required different work. A 16-site momentum calibration predicted the 64-site energy amplitude within one Monte Carlo standard error. [B33](B33.md) | Can the clock, detector and reset share a single measured energy ledger? |
+| Spatial geometry, fields and gravity | A 16-link rod corresponded to directed radar paths of 16 or 18. Signed-integral field measurements concealed different retarded responses. A Galileo–Cassini benchmark constrains the total optical response. [B34](B34.md) | Can material probes determine the metric and distinguish spatial geometry from a photon-specific response? |
+
+[Theory and next experiment](theory-after-B34.md) · [B-series history](B-series-status.md)
+
+## Earlier results through T101 and G165
 
 | Area | Test and result | Open physical input |
 |---|---|---|

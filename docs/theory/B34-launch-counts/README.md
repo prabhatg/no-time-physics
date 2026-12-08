@@ -1,0 +1,7 @@
+# How many launches distinguish two rare home-return probabilities?
+
+In the held T103 transfer, a short-route calibration predicted home capture on 0.00318211 of launches. The longer-route instrument gave 0.00292114. The absolute difference (0.00026097) passed the registered 0.01 yield criterion while the forecast was 8.93% high relative to the simulated signal. A later feasibility calculation asked whether an ideal experiment could distinguish those two simple hypotheses by counting home captures.
+
+Take independent launches with a known forecast and a perfectly identified home port. For each fixed exposure N, reject the forecast if the number of home captures is at most k. Choose the largest integer k for which the lower binomial tail under the forecast is at most 5%. Evaluate the resulting power at the measured simulation probability. At 10,000 launches this test has 10.31% power; at 100,000 it has 41.98%. With 400,000 launches, k=1214 gives 4.99% false positives and 91.07% power. This is one tested exposure, not a minimum required exposure. The calculation uses no new observations and leaves the original registered score unchanged. Calibration uncertainty, background, drift and correlated launches would require additional modeling.
+
+Run `python3 counts.py /tmp/launch-counts.csv` from this directory with SciPy installed. [Published case table](../../../experiments/T103/observations.csv) · [Finite-count results](power.csv)

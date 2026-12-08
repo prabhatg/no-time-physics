@@ -3,10 +3,11 @@
 This project tests whether time emerges from local events and material records. Distance may also emerge and is a separate research question. Each experiment identifies the clocks, spatial structure and physical laws still supplied by its simulator.
 
 - [Research goal](RESEARCH_GOAL.md)
-- [Current theory and measured benchmarks](docs/theory-after-B30.md) · [B-series history](docs/B-series-status.md)
-- [Earlier theory checkpoint through B26](docs/theory-after-B26.md)
+- [Current theory and measured benchmarks](docs/theory-after-B34.md) · [B-series history](docs/B-series-status.md)
+- [Theory checkpoint through B30](docs/theory-after-B30.md) · [Earlier theory checkpoint through B26](docs/theory-after-B26.md)
 - [Live evidence index](docs/evidence.md)
 - [Physics areas, measurements and open questions](docs/physics-areas.md)
+- [The same stopping counter reads a held irregular event graph](docs/B34.md) · [Five experiment archives](docs/B34_checksums.sha256)
 - [What a weak clock reads after a physical detector selects its sample](docs/B33.md) · [Five experiment archives](docs/B33_checksums.sha256)
 - [Which color spectra predict a later clock or a spatial winding?](docs/B32.md) · [Five experiment archives](docs/B32_checksums.sha256)
 - [A finite counter operates the clock detector](docs/B31.md) · [Five experiment archives](docs/B31_checksums.sha256)
