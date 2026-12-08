@@ -1,0 +1,10 @@
+case,b,mu,time,start
+initial,0,0,0,L
+calibration,0,0,1,L
+transfer_down,1,1,2,L
+transfer_up,-1,-1,2,L
+detuned_positive,1,0,2,L
+detuned_negative,-1,0,2,L
+mixed_ledger,1,0.25,1.3,L
+return_transfer,1,1,2,R
+cutoff,-2,0,1,L

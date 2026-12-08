@@ -1,0 +1,34 @@
+{
+  "format": "recoverable-flat-git-sha1-v1",
+  "commits": [
+    {
+      "stage": "Freeze dimensionless phase action and noncommuting-exchange tests",
+      "commit": "69ac861061176252d9c856e941fc328b75e15f59",
+      "tree": "65541cf21e0a34cb05b510fd65e88555a1d39703",
+      "body": "tree 65541cf21e0a34cb05b510fd65e88555a1d39703\nauthor Codex <codex@openai.com> 1796740924 -0500\ncommitter Codex <codex@openai.com> 1796740924 -0500\n\nFreeze dimensionless phase action and noncommuting-exchange tests\n",
+      "sha256": {
+        "G95_fitted.csv": "b96d308f6e9f6e59616962ec6185ffdd2cb842c70d4228194315d16f4404b909",
+        "T32_source_ledger.csv": "de8a14220a227e22a010f56d673607e2b190caa33f5a089ba824c44c0663128f",
+        "inputs.json": "190b9204c478ebb21f111e07570e14b7fa68270b84a6b464335b3458e892c220",
+        "protocol.md": "de0909ae274ad373346b9b14328bcff2fde8d3c74618b5d9124af9dd84d60afb"
+      }
+    },
+    {
+      "stage": "Lock independently measured gaps and ordered spin forecasts",
+      "commit": "39aec69eb1dc70afa73e52cd6dd131043858ae02",
+      "tree": "8a501950f9f2c5d5d42f79fd9bfbfa1c2d6699c8",
+      "body": "tree 8a501950f9f2c5d5d42f79fd9bfbfa1c2d6699c8\nparent 69ac861061176252d9c856e941fc328b75e15f59\nauthor Codex <codex@openai.com> 1796740925 -0500\ncommitter Codex <codex@openai.com> 1796740925 -0500\n\nLock independently measured gaps and ordered spin forecasts\n",
+      "sha256": {
+        "G95_fitted.csv": "b96d308f6e9f6e59616962ec6185ffdd2cb842c70d4228194315d16f4404b909",
+        "T32_source_ledger.csv": "de8a14220a227e22a010f56d673607e2b190caa33f5a089ba824c44c0663128f",
+        "calibration.csv": "5e99f14e495135d6658e07f49592df80b2925ed01f7f9a30a681504e92366a32",
+        "forecast.csv": "19a6157383b7d2ccdb4084e64abe0b0a734c4af4aabd8c4a88243dc059eb5901",
+        "inputs.json": "190b9204c478ebb21f111e07570e14b7fa68270b84a6b464335b3458e892c220",
+        "io_study.py": "d35e55ea7bb32bf0e6c0487ed98b5a4ded325ac0d8dc0ddda47044b71df6d0e1",
+        "mechanical.csv": "0871ea1dfb6246a50bc5cba230c82c4d69a4893d44314856d3ba3dcf78c3ab54",
+        "predict.py": "6531137a958db4a7e3d83ba7670398245a1400a6aee87691864452266e3c4b0a",
+        "protocol.md": "de0909ae274ad373346b9b14328bcff2fde8d3c74618b5d9124af9dd84d60afb"
+      }
+    }
+  ]
+}

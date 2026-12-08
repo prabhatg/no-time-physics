@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · T31 and G95 · 8 December 2026 (Eastern)**
+**Project research index · through T34 and G97 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -12,6 +12,11 @@ The **primary hypothesis is that time emerges from physical events**. Distance m
 
 | Experiment | Result | Reproduction |
 |---|---|---|
+| [T34 · Charge transfer with a dynamical electric link](../experiments/T34/result.md) | At positive bias, charge transfer released one unit of field energy into matter. A bare hop matched the calibration but gave 0.652905 arrival probability and violated the local Gauss constraints. | [Code and data](../experiments/T34/) · [Archive](../project/T34_experiment.zip) |
+| [G97 · Signed interference from a closed flux loop](../experiments/G97/result.md) | Flux reversal changed the sine-analyzer bright probability from 0.858678 to 0.141322. Both ports were invariant under local changes of phase convention. | [Code and data](../experiments/G97/) · [Archive](../project/G97_experiment.zip) |
+| [T33 · Phase per action across two materials and two pulse axes](../experiments/T33/result.md) | One A calibration predicted three held-out rotations, including −1.125 rad on B. A 20% smaller B action coefficient missed an analyzer probability by 0.12870. | [Code and data](../experiments/T33/) · [Archive](../project/T33_experiment.zip) |
+| [G96 · A redistributed energy source, a second clock and radar](../experiments/G96/result.md) | T32’s measured energy transfer predicted opposite B-clock shifts at two sites. A radar echo to the grounded boundary gained 0.168701 A-clock ticks while the local clock stayed unchanged. | [Code and data](../experiments/G96/) · [Archive](../project/G96_experiment.zip) |
+| [T32 · A local Ramsey clock during finite energy transfer](../experiments/T32/result.md) | Reversing a three-site launch changed the local residence reading from 0.15 to 0.65 ℏ/J at the same mean capture time of 1 ℏ/J. | [Code and data](../experiments/T32/) · [Archive](../project/T32_experiment.zip) |
 | [T31 · What two spin tags count](../experiments/T31/T31_result.md) | On the same moving material at v=0.8, a visit tag read 0.999989 and a tag coupled to the material collision read 0.577659 per front. Both have limiting plane-wave rate one at rest. | [Code and data](../experiments/T31/) · [Archive](../project/T31_experiment.zip) |
 | [G95 · A source, two clock materials and radar](../experiments/G95/G95_result.md) | Two sourced scalar-field models gave a B clock rate of 32/33 of its source-free rate at eight tiles. They predicted radar-echo shifts of 21/16 and zero boundary-clock ticks. | [Code and data](../experiments/G95/) · [Archive](../project/G95_experiment.zip) |
 | [T30 · Recoil of a finite collision partner](../experiments/T30/T30_result.md) | A moving target reversed with probability 464/1445 in the approaching ballistic case. Its shared interaction conserved the total lattice-momentum distribution. A pinned reflector changed it by 0.575375 in total variation. | [Code and data](../experiments/T30/) · [Archive](../project/T30_experiment.zip) |
@@ -55,9 +60,9 @@ The **primary hypothesis is that time emerges from physical events**. Distance m
 | [T02 · Scalar propagation on an event order](../experiments/T02/T02_result.md) | The known causal-set Green function matched flat 1+1 ensemble benchmarks. Two six-event intervals with nine comparable pairs gave exact responses −1/4 and +1/8 at the same coupling. Higher-order relations mattered. | [Code and data](../experiments/T02/) · [Archive](../project/T02_causal_scalar.zip) |
 | [T03 · Causal growth across scales](../experiments/T03/T03_result.md) | A constant growth probability calibrated at 48 events failed both geometric transfers and predicted the wrong sign for both scalar probes at 108 events. | [Code and data](../experiments/T03/) · [Archive](../project/T03_causal_growth.zip) |
 
-[Second mixed T/G batch](B2_T29-T31.md) · [Second batch archive digests](B2_T29-T31_checksums.sha256) · [First mixed T/G batch](B1_T27-G93.md) · [Five archive digests](B1_T27-G93_checksums.sha256) · [T22–T26 results and replay](T22-T26.md) · [T22–T26 archive checksums](T22-T26_checksums.sha256) · [G-series status and open questions](G-series-status.md) · [T17–T21 results and replay](T17-T21.md) · [T17–T21 archive checksums](T17-T21_checksums.sha256) · [T12–T16 comparison and replay](T12-T16.md) · [Five archive checksums](T12-T16_checksums.sha256) · [T07–T11 comparison and verification](T07-T11.md) · [T07–T11 archive checksums](T07-T11_checksums.sha256)
+[Local energy, field response and charge](B3.md) · [Batch 3 digests](B3_checksums.sha256) · [Second mixed T/G batch](B2_T29-T31.md) · [Second batch archive digests](B2_T29-T31_checksums.sha256) · [First mixed T/G batch](B1_T27-G93.md) · [Five archive digests](B1_T27-G93_checksums.sha256) · [T22–T26 results and replay](T22-T26.md) · [T22–T26 archive checksums](T22-T26_checksums.sha256) · [G-series status and open questions](G-series-status.md) · [T17–T21 results and replay](T17-T21.md) · [T17–T21 archive checksums](T17-T21_checksums.sha256) · [T12–T16 comparison and replay](T12-T16.md) · [Five archive checksums](T12-T16_checksums.sha256) · [T07–T11 comparison and verification](T07-T11.md) · [T07–T11 archive checksums](T07-T11_checksums.sha256)
 
-**Next time and geometry comparisons.** T32 would measure how an autonomous local exchange changes a finite carrier’s internal energy, recoil and clock phase. G96 would use the same measured source change to predict a second clock and a radar echo at two locations, with an independently calibrated field response. Both are open tests.
+**Next time and geometry comparisons.** Measure how time-dependent fields, detector motion and acceleration affect the same local calibrations.
 
 ## G86 · A downstream commit can survive a later reflection
 

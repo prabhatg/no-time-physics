@@ -1,0 +1,29 @@
+{
+  "format": "recoverable-flat-git-sha1-v1",
+  "commits": [
+    {
+      "stage": "Freeze T32 protocol and finite source inputs",
+      "commit": "b6bcfe29a4344c1b81697e0e2abe5d5501c733c5",
+      "tree": "7edb348487ef90ee237969f9110446282df9b7a0",
+      "body": "tree 7edb348487ef90ee237969f9110446282df9b7a0\nauthor Codex <codex@openai.com> 1796740684 -0500\ncommitter Codex <codex@openai.com> 1796740684 -0500\n\nFreeze T32 protocol and finite source inputs\n",
+      "sha256": {
+        "inputs.json": "d996f7009367d870a38065424cc7cb33c1602a3018a816f49d085c5a0923ffca",
+        "protocol.md": "c2e9975927419d5dfa76e690e34021345646538b2910f0eb0ea7a493872a67b7"
+      }
+    },
+    {
+      "stage": "Lock calibration, analytic transport and Ramsey predictions before measurement",
+      "commit": "97ed6ec8e083513a202251f34bfa572ff13c5cd2",
+      "tree": "32c13d138d0770c688cd6134cb479e1a47fde859",
+      "body": "tree 32c13d138d0770c688cd6134cb479e1a47fde859\nparent b6bcfe29a4344c1b81697e0e2abe5d5501c733c5\nauthor Codex <codex@openai.com> 1796740732 -0500\ncommitter Codex <codex@openai.com> 1796740732 -0500\n\nLock calibration, analytic transport and Ramsey predictions before measurement\n",
+      "sha256": {
+        "calibration.csv": "7177824243b90054f26b2bbaa97ac942c3800ea2734067599a7a504753aceb1d",
+        "forecast.csv": "2ceab6522b3092f7244b4b14411a907d29835681d6e96f8f986c015c9ba47120",
+        "inputs.json": "d996f7009367d870a38065424cc7cb33c1602a3018a816f49d085c5a0923ffca",
+        "io_study.py": "d35e55ea7bb32bf0e6c0487ed98b5a4ded325ac0d8dc0ddda47044b71df6d0e1",
+        "predict.py": "07674973a2f928f504476e27f1083539c9bfe9156a0b6ee48541df820eec2da3",
+        "protocol.md": "c2e9975927419d5dfa76e690e34021345646538b2910f0eb0ea7a493872a67b7"
+      }
+    }
+  ]
+}
