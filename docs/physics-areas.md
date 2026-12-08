@@ -1,5 +1,9 @@
 # Physics areas, measurements and supplied laws
 
+## B40 · Using the same short-contact calibration across matter, fields and particle probes
+
+The same fitted three-contact source model drives quantum clocks, electromagnetic propagation, two coupled gauge loops and a near/far flavour instrument. A lossy inference of higher source moments and finite calibration uncertainty both matter. A separate electrical readout inferred the correlation that defeated B39. [Cross-batch test](theory/B40-clock-line/README.md) · [Plasma and condensed-matter response](theory/B40-charged-medium/README.md) [Methods, readings and assumptions](B40.md)
+
 ## B39 · How much clock memory can a home observer recover?
 
 Two locally measured return lengths identify adjacent persistence on the registered clock apparatus. The remaining phase ambiguity can survive even complete ordered-triple probabilities in a broader stationary source class. Reversible rod placements independently test the shortcuts present in the longer bond network. [Methods, readings and assumptions](B39.md)

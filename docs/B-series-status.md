@@ -2,7 +2,7 @@
 
 B numbers identify five-experiment publication batches in this repository. A T or G number identifies an individual experiment, its protocol, its simulated readings and its archive. B1 grouped T27, G91, T28, G92 and G93. B2 grouped T29, G94, T30, G95 and T31. A forecast produced in T28 carried over to a different instrument in G93. Grouping the runs preserved both the shared prediction and the separate tests. [B1 results](B1_T27-G93.md) · [B1 forecast history](B1_T27-G93_history.md) · [B2 results](B2_T29-T31.md) · [B2 forecast history](B2_T29-T31_history.md)
 
-The B1–B39 checksum lists cover 195 distinct experiments, T27–T124 and G91–G187. The 170 earlier B1–B34 archive digests were rechecked at the B34 checkpoint. B35 onward includes a per-archive record of fresh extraction, history verification and output regeneration. From the repository root, `sha256sum --quiet -c docs/B*_checksums.sha256` checks the complete archive series. [First batch](B1_T27-G93.md) · [Latest batch](B39.md) · [Live index](evidence.md)
+The B1–B40 checksum lists cover 200 distinct experiments, T27–T126 and G91–G190. The 170 earlier B1–B34 archive digests were rechecked at the B34 checkpoint. B35 onward includes a per-archive record of fresh extraction, history verification and output regeneration. From the repository root, `sha256sum --quiet -c docs/B*_checksums.sha256` checks the complete archive series. [First batch](B1_T27-G93.md) · [Latest batch](B40.md) · [Live index](evidence.md)
 
 | Batches | Questions developed | Selected handoffs |
 |---|---|---|
@@ -17,6 +17,7 @@ The B1–B39 checksum lists cover 195 distinct experiments, T27–T124 and G91�
 | B37 | Does a two-body calibration transfer to tagged clocks, a finite recoil collector and many-body heat fluctuations? | [Five experiments](B37.md) · [Replays](replay/B37.jsonl) |
 | B38 | Which material instruments distinguish gravity-like spatial response from a photon-specific index at identical redshift and optical delay? | [Five experiments](B38.md) · [Replays](replay/B38.jsonl) |
 | B39 | Which memory law can local two- and three-module records identify across material clocks, work and bond distance? | [Five experiments](B39.md) · [Replays](replay/B39.jsonl) |
+| B40 | Which signatures of longer memory survive in a clock, a transmission line, coupled flux loops and a flavour detector? | [Five experiments](B40.md) · [Replays](replay/B40.jsonl) |
 
 ## Earlier labels that matter for continuity
 

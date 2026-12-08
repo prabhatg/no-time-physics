@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · through T124 and G187 · 8 December 2026 (Eastern)**
+**Project research index · through T126 and G190 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -10,7 +10,21 @@ Project instructions for recovering experiments, preserving new results, and res
 
 ## Current handoff for the next run
 
-[Batch 39](B39.md). Use a separately calibrated field detector to read a correlation across three local events. Test transfer to longer-route clock phases and to an electromagnetic signal without giving the forecaster the microscopic history. [Theory through B38](theory-after-B38.md) · [B-series history](B-series-status.md)
+[Batch 40](B40.md). Choose the shortest new intervention that distinguishes candidate source histories, then transfer it to instruments with different response laws. Test whether the probes themselves perturb the next material contact. [Theory through B38](theory-after-B38.md) · [B-series history](B-series-status.md)
+
+## B40 · Using the same short-contact calibration across matter, fields and particle probes
+
+A third local Ramsey measurement constrained the spread of source flip rates. On the symmetric source it improved the material-clock pass count from two to nine of eighteen. Some sources agree on the full probability law of every word of up to three contacts. They still separate in longer quantum, electromagnetic and particle readings. A separate transfer puts an electrical detector on the B39 replicas and predicts the clocks carried by the B39 apparatus.
+
+| Experiment | Held result | Reproduce |
+|---|---|---|
+| [T125 · Electronic and material clock fringes after an echo sequence](../experiments/T125/result.md) | The two equal-calibration sources put a lower bound of 0.058907 on the common forecast error for an eleven-contact clock. Thirteen of eighteen clock or exchange readings had a lower bound above 0.01. | [Files](../experiments/T125/README.md) · [ZIP](../project/T125_experiment.zip) |
+| [T126 · A dimensionless comparison of material action scales](../experiments/T126/result.md) | The three-reading calibration passed four of eighteen material clock comparisons on the symmetric, shared-conversion fixture. Changing the second material’s action conversion by 12% defeated all eighteen common-action forecasts on each source. | [Files](../experiments/T126/README.md) · [ZIP](../project/T126_experiment.zip) |
+| [G188 · Energy transmission, reflection and storage in a three-section line](../experiments/G188/result.md) | Two sources with equal three-contact laws gave stored energies of 1.428824 and 1.267709 after twelve contacts. A common forecast has a worst-world error of at least 0.080557 in pulse-energy units. | [Files](../experiments/G188/README.md) · [ZIP](../project/G188_experiment.zip) |
+| [G189 · Flux in a second, indirectly driven SU(2) plaquette](../experiments/G189/result.md) | After ten contacts the remote loop had flux with probability 0.483947 or 0.543752. Opening the coupling kept it in the vacuum. A larger cutoff changed values by up to 0.005118; a subsequent refinement preserved all 72 decisions. | [Files](../experiments/G189/README.md) · [ZIP](../project/G189_experiment.zip) |
+| [G190 · Near and far flavour readings in matter](../experiments/G190/result.md) | The high-energy far conversion after eleven slabs was 0.385042 or 0.462402 across the two sources, although all three-contact calibration laws matched. | [Files](../experiments/G190/README.md) · [ZIP](../project/G190_experiment.zip) |
+
+[Archive checksums](B40_checksums.sha256) · [Clean replay and history checks](replay/B40.jsonl) · [Verification program](replay/verify_archive.py)
 
 ## B39 · How much clock memory can a home observer recover?
 
