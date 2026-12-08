@@ -1,0 +1,30 @@
+# T23 · A packet's bandwidth changes both probe readings after reflection
+
+At the same central energy, the narrow packet reflected from the repeated-contact route with a signed A reading of **−0.599944**. The broad packet gave **−0.064477**. Using the central energy alone would have predicted −0.606048 for both. Isolated A and B material calibrations, combined with the incident spectrum and coherent multiple reflections at each momentum, predicted the broad reading as well as both outgoing probabilities. An independently assembled global scattering calculation reproduced all held-out density-matrix entries within 1.59×10⁻¹⁴.
+
+| Packet | Lead | Probability | Signed A | Signed B | Internal-state purity |
+|---|---|---:|---:|---:|---:|
+| Narrow | Transmitted | 0.448932 | −0.295573 | −0.598494 | 0.990727 |
+| Narrow | Reflected | 0.551068 | −0.599944 | −0.401068 | 0.985154 |
+| Broad | Transmitted | 0.484006 | −0.255899 | −0.561925 | 0.691889 |
+| Broad | Reflected | 0.515994 | −0.064477 | −0.309319 | 0.549521 |
+
+The word is AB....BA...B..A, with each dot an empty site. Both pulses were launched in S at central wave number π/3. Their half bandwidths were 0.045 and 0.70 inverse lattice sites. Each material reading uses the phase between the indicated probe excitation and the untransferred source excitation, conditioned on the outgoing lead. Purity runs from 1/3 to 1 for these normalized three-level states. [All routes and readings](benchmark_readings.csv) · [Figure](T23.svg)
+
+## What transferring the calibration requires
+
+At the center energy, each isolated material was illuminated in three known internal basis states to measure its complex reflection and transmission. This recovered the source–A exchange 2/3 and source–B exchange 1 from synthetic calibration data. The assumed single-site Hamiltonian then transferred the fits to two held-out momenta within 5.0×10⁻¹⁶ in complex amplitude. At each momentum the packet prediction joins the local scattering matrices by free bond phases and resums multiple reflections, using the same fitted material response each time a label occurs. T22 developed the local stationary scattering construction. T23 adds a finite-bandwidth state on two straight leads. [Isolated calibration](isolated_calibration.csv) · [Fitted matrices](fitted_onsite.csv) · [Frozen design](T23_protocol.md)
+
+For an outgoing internal vector u(k), normalized per unit incoming amplitude at momentum k, the full outgoing lead has density D=∫ |f(k)|² u(k)u(k)† dk. Different outgoing momenta are orthogonal. Alternatives at the **same** momentum—including repeated visits—still interfere before this trace. For each packet ∫|f(k)|²dk=1. Since the three channels have the same group speed, a stationary scattering amplitude at that k needs no extra channel velocity factor. In the infinite-time flux integral the output current's group speed cancels the dk/dE from the time integral; a finite time window generally retains cross-energy terms.
+
+Averaging amplitudes before constructing the density gives a different measurable quantity: projection onto one specified outgoing wave-packet mode in each lead. On the broad repeated route this assigned **0.377063** to transmission and **0.290277** to reflection, leaving **33.266%** of the norm outside those two selected modes. The inclusive probabilities instead sum to one. The coherent projection always gives a pure conditional internal state when it clicks. The inclusive broad reflected state had purity 0.549521 because the outgoing internal vector varied with momentum. No random phase or environmental dephasing was introduced. [Two rivals and inclusive predictions](predictions.csv) · [Raw prediction errors](rule_errors.csv)
+
+## A packet evolved on an actual lattice
+
+A second numerical check launched finite, normalized packets 384 sites left of the repeated route on periodic lattices, evolved the complete position–internal state, and traced positions deep in each lead. In the 8,192-site box at t=1024 ℏ/J, the largest raw-entry difference from stationary scattering was **8.28×10⁻¹²** for the broad packet and **1.05×10⁻⁶** for the narrow one. The narrow packet is spatially longer. Its initial probability at or right of 32 sites before the first contact was already 2.22×10⁻⁶; its slower comparison convergence is consistent with finite-distance preparation. No initial component was subtracted. The rejected middle mass at the late gate was 2.71×10⁻¹¹ for broad and 1.96×10⁻⁸ for narrow. The real-space comparison uses specific late gates and finite boxes; it does not establish equality for arbitrary arrival-time gates. [Two box sizes and gates](realspace_convergence.csv) · [Real-space raw matrices](realspace_density.csv)
+
+All **115** frozen and implementation checks passed. The largest local 128-to-256-point quadrature change was 1.23×10⁻⁹, and the independent 384-point device calculation differed from the 256-point local prediction by less than 1.59×10⁻¹⁴. The two numerical constructions implement the same supplied quantum dynamics. Spatial lattice, dispersion, incident spectrum, reference phases, material exchange Hamiltonian, action units and timed generator remain inputs. Recovering a signed ensemble clock reading here does not infer a common elapsed interval. [Checks](checks.csv) · [Replay](README.md)
+
+### Conditional display correction
+
+The frozen bytes printed signed Q_A and Q_B as −0 in the six blank/reflected prediction rows: both bandwidths, for all three prediction rules. Their event probabilities are zero analytically and below 2×10⁻³³ in the local calculation. The original global display also printed −0 for these two signed quantities in its two blank/reflected rows. All conditional fields on those events are now exported as `nan` (undefined). This corrects a complex-NaN formatting artifact. The stored raw matrices, probabilities, all bright rows, and the 115 primary and implementation criteria are unchanged. The figure shows only accepted repeated-contact channels. [Original pre-score display](original_display/predictions.csv) · [Original freeze history](history/README.md)

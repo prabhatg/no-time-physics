@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · T21 and G90 · 8 December 2026 (Eastern)**
+**Project research index · T26 and G90 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -12,6 +12,11 @@ The **primary hypothesis is that time emerges from physical events**. Distance m
 
 | Experiment | Result | Reproduction |
 |---|---|---|
+| [T26 · Finite clock strength and duration mixtures](../experiments/T26/T26_result.md) | On a clean site the two pooled finite-strength fringes have a three-frequency moment determinant of −13312/36125. They violate a necessary condition for any one positive duration distribution across the tested strengths. | [Code and data](../experiments/T26/) · [Archive](../project/T26_experiment.zip) |
+| [T25 · Two independently calibrated weak clocks](../experiments/T25/T25_result.md) | Both probes recovered the same positive local dwell on collecting both exits. On one specimen the transmitted slope was +0.484885, reflected −0.808009 and all-exit dwell +0.341230 ℏ/J. | [Code and data](../experiments/T25/) · [Archive](../project/T25_experiment.zip) |
+| [T24 · Phase-sensitive calibration](../experiments/T24/T24_result.md) | Two scattering specimens indistinguishable by isolated per-port material tomography gave transmission probabilities 1/2 and 1 on the same AB network. Calibrated interferometry distinguished them. | [Code and data](../experiments/T24/) · [Archive](../project/T24_experiment.zip) |
+| [T23 · Broadband contact scattering](../experiments/T23/T23_result.md) | Tracing over all outgoing momenta, the broad reflected A reading was −0.064477 on a repeated-contact route. A monochromatic center-energy substitution gave −0.606048. | [Code and data](../experiments/T23/) · [Archive](../project/T23_experiment.zip) |
+| [T22 · From local scattering to recurrent networks](../experiments/T22/T22_result.md) | Isolated contacts and junctions predicted both signed material readings and transmission on 14 held-out network–energy cases. A forward-only rival missed loop responses by up to 0.503283. | [Code and data](../experiments/T22/) · [Archive](../project/T22_experiment.zip) |
 | [T21 · An autonomous chain and a shortcut](../experiments/T21/T21_result.md) | The material forecast agreed on all 15 chain configurations. A shortcut performing the same operation retained B = +0.454438. A shortcut skipping both contacts gave −0.095130. | [Code and data](../experiments/T21/) · [Archive](../project/T21_experiment.zip) |
 | [T20 · Two coherent routes and a record](../experiments/T20/T20_result.md) | Identical material words with different relative phases gave B = +0.276308 and +0.346676 at the + port. Writing a path mark and leaving it unread restored +0.319989 on both. | [Code and data](../experiments/T20/) · [Archive](../project/T20_experiment.zip) |
 | [T19 · Calibrated ordered contacts](../experiments/T19/T19_result.md) | Two calibrated local gates predicted both probes on all 20 held-out words. Two words with three A and three B contacts forced a counts-only worst error of at least 0.264211. | [Code and data](../experiments/T19/) · [Archive](../project/T19_experiment.zip) |
@@ -40,9 +45,9 @@ The **primary hypothesis is that time emerges from physical events**. Distance m
 | [T02 · Scalar propagation on an event order](../experiments/T02/T02_result.md) | The known causal-set Green function matched flat 1+1 ensemble benchmarks. Two six-event intervals with nine comparable pairs gave exact responses −1/4 and +1/8 at the same coupling. Higher-order relations mattered. | [Code and data](../experiments/T02/) · [Archive](../project/T02_causal_scalar.zip) |
 | [T03 · Causal growth across scales](../experiments/T03/T03_result.md) | A constant growth probability calibrated at 48 events failed both geometric transfers and predicted the wrong sign for both scalar probes at 108 events. | [Code and data](../experiments/T03/) · [Archive](../project/T03_causal_growth.zip) |
 
-[T17–T21 results and replay](T17-T21.md) · [T17–T21 archive checksums](T17-T21_checksums.sha256) · [T12–T16 comparison and replay](T12-T16.md) · [Five archive checksums](T12-T16_checksums.sha256) · [T07–T11 comparison and verification](T07-T11.md) · [T07–T11 archive checksums](T07-T11_checksums.sha256)
+[T22–T26 results and replay](T22-T26.md) · [T22–T26 archive checksums](T22-T26_checksums.sha256) · [G-series status and open questions](G-series-status.md) · [T17–T21 results and replay](T17-T21.md) · [T17–T21 archive checksums](T17-T21_checksums.sha256) · [T12–T16 comparison and replay](T12-T16.md) · [Five archive checksums](T12-T16_checksums.sha256) · [T07–T11 comparison and verification](T07-T11.md) · [T07–T11 archive checksums](T07-T11_checksums.sha256)
 
-**Next primary time test (T22).** Build isolated scattering contacts for A and B in both directions and use their measured transmission and reflection amplitudes to predict both signed readings on held-out chains and loops. Include a return through the same contact. The T21 chain supplied inverse gates on backward hops. The open question is whether local scattering dynamics yields a transferable rule when reversal is physical rather than encoded.
+**Next primary time test (T27).** Measure residence in the same finite scattering region with two different mechanisms, a weak spin clock and a local irreversible exchange counter. Calibrate them separately, freeze their predictions for unseen narrow and broad incident packets, collect both exits and keep disturbance and per-exit selection visible. Compare the zero-disturbance limits and identify which shared scales are supplied.
 
 ## G86 · A downstream commit can survive a later reflection
 

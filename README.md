@@ -6,6 +6,8 @@ This project tests whether time emerges from local events and material records. 
 - [Live evidence index](docs/evidence.md)
 - [Event, field and geometry experiments](docs/evidence.md#new-experiments-on-event-records-field-response-and-causal-growth)
 - [Reader overview](docs/overview.md)
+- [T22–T26 scattering and clock results](docs/T22-T26.md) · [T26 finite-strength clock test](experiments/T26/T26_result.md)
+- [G-series history and open questions](docs/G-series-status.md)
 - [T17–T21 results and replay](docs/T17-T21.md) · [T21 autonomous detector result](experiments/T21/T21_result.md) · [T21 walks and exact bounds](experiments/T21/formal/README.md)
 - [T12–T16 batch report and replay](docs/T12-T16.md) · [T16 result](experiments/T16/T16_result.md) · [Exact first-click bounds](experiments/T16/certificate/contraction.csv)
 - [T13 three-observable match](experiments/T13/T13_result.md) · [Exact bound](experiments/T13/certificate/contraction.csv) · [Replay](experiments/T13/README.md)
@@ -23,7 +25,7 @@ Run these commands from the repository root. See the experiment's environment.tx
 
 ```sh
 python3 tools/collateral.py verify
-for id in T07 T08 T09 T10 T11 T12 T13 T14 T15 T16 T17 T18 T19 T20 T21; do bash experiments/$id/replay.sh; done
+for id in T07 T08 T09 T10 T11 T12 T13 T14 T15 T16 T17 T18 T19 T20 T21 T22 T23 T24 T25 T26; do bash experiments/$id/replay.sh; done
 ```
 
 The manifest records the storage paths for every archive. For example, gentle_push_experiment.zip is stored as numbered parts. To recreate the verified original outside the checkout, run:
