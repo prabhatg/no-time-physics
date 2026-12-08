@@ -1,0 +1,1 @@
+Scaling a local hopping by b scales its squared head amplitude by b². This checks only the algebraic fragment. This is a shared batch control. Z3 checks the negated real identity; Lean source states an integer or natural-number counterpart. No physical model is certified.

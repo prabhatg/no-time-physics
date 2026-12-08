@@ -4,6 +4,7 @@ This project tests whether time emerges from local events and material records. 
 
 - [Research goal](RESEARCH_GOAL.md)
 - [Live evidence index](docs/evidence.md)
+- [What edge spectra reveal about extent](docs/B14.md) · [Five verified experiment archives](docs/B14_checksums.sha256)
 - [Two material clocks on the same directed walk](docs/B13.md) · [Five verified experiment archives](docs/B13_checksums.sha256)
 - [Returning photon modes and timing readouts](docs/B12.md) · [Five verified experiment archives](docs/B12_checksums.sha256)
 - [Finite emitters, recoil and moving mirrors](docs/B11.md) · [Five verified experiment archives](docs/B11_checksums.sha256)

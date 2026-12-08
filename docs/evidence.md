@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · through T59 and G122 · 8 December 2026 (Eastern)**
+**Project research index · through T61 and G125 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -8,7 +8,7 @@ Project instructions for recovering experiments, preserving new results, and res
 
 ## Current handoff for the next run
 
-[Batch 13](B13.md). Compare null link counts with spectral readings of a finite bound system whose hopping and extent can change independently.
+[Batch 14](B14.md). Replace the ideal phase reference in T58 with a second finite co-moving readout. Freeze the rest calibration and lattice-refinement rule, then predict both clocks through a local turnaround. Require the predicted discrepancy to shrink on held-out refinements and retain all band-transfer events.
 
 ## New experiments on event records, field response and causal growth
 
@@ -16,6 +16,11 @@ The **primary hypothesis is that time emerges from physical events**. Distance m
 
 | Experiment | Result | Reproduction |
 |---|---|---|
+| [G125 · Equal echo and clock gap on distinct materials](../experiments/G125/result.md) | Three ten-site samples all returned the separate null pulse in 18 link steps and had edge gap 0.0707872. Their head second moments differed, at 0.302500, 0.062892 and 0.024894. A third local measurement resolved material differences hidden by the first two readings. | [Code and data](../experiments/G125/) · [Archive](../project/G125_experiment.zip) |
+| [T61 · A finite chain as a two-frequency edge clock](../experiments/T61/result.md) | With three cells and hopping ratio 0.92 the observed pair gap was 0.759129, against the projected-edge estimate of 0.607687. At eight cells and ratio 0.45 the measured gap was 0.002682059 and the approximation gave 0.002682020. | [Code and data](../experiments/T61/) · [Archive](../project/T61_experiment.zip) |
+| [G124 · When an endpoint intensity ratio measures extent](../experiments/G124/result.md) | A three-cell sample with hopping ratio 0.75 and a six-cell sample with ratio √0.75 had the same far/near intensity ratio of 0.177979. The nominal ruler assigned three cells to both. The adjacent occupied-site intensity ratios, 0.5625 and 0.75, distinguished them. | [Code and data](../experiments/G124/) · [Archive](../project/G124_experiment.zip) |
+| [T60 · How much of a local excitation occupies a zero mode?](../experiments/T60/result.md) | On 21 sites, changing the hopping ratio from 0.55 to 1 to 1.35 changed the zero-mode spectral weight at the left endpoint from 0.697501 to 0.090909 to 0.001118. The energy stayed zero to numerical precision. | [Code and data](../experiments/T60/) · [Archive](../project/T60_experiment.zip) |
+| [G123 · First return sensitive to the end of a chain](../experiments/G123/result.md) | For 6 versus 7 sites and alternating hoppings 0.5 and 1, the first boundary-sensitive return moment was order 12. Its increment was 1/64. In the uniform chain the increment was 1 at the same order. Link count fixed the earliest moment, while hopping fixed its weight. | [Code and data](../experiments/G123/) · [Archive](../project/G123_experiment.zip) |
 | [T59 · What a sudden turnaround does to a clock band](../experiments/T59/result.md) | An abrupt reversal from k=0.85 to −0.85 at coin angle 0.2 transferred 0.970441 of the preparation to the opposite band. With angle 0.65 the fraction was 0.779640. Leaving momentum unchanged transferred zero to numerical precision. | [Code and data](../experiments/T59/) · [Archive](../project/T59_experiment.zip) |
 | [G122 · Packet spreading at equal centroid velocity](../experiments/G122/result.md) | At the same central speed 0.6 and bandwidth 0.08, the ballistic variance coefficients were 0.029525 and 0.002041 sites²/layer² for angles 0.25 and 0.65. Equal central speed left a factor of about 14.5 between the spreading rates. | [Code and data](../experiments/G122/) · [Archive](../project/G122_experiment.zip) |
 | [T58 · Do two rest-calibrated clocks agree in motion?](../experiments/T58/result.md) | At 24 sites in 40 layers the two bands gave rest-normalized rates 0.796941 and 0.759851. Both gave 1 at rest, and the Lorentz benchmark at this velocity is 0.8. The shared local walk and rest calibration alone did not enforce material-independent rates at these lattice scales. | [Code and data](../experiments/T58/) · [Archive](../project/T58_experiment.zip) |
