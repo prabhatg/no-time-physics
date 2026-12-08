@@ -1,0 +1,15 @@
+# T02 · Two orderings, interval counts and a scalar response
+
+## Frozen comparison
+
+Can an event rule predict a massive scalar response with only two orderings and a dimensionless interaction strength? Does the total number of events together with the number of ordered pairs determine the same response on every graph? This is a replication of a causal-set propagator and a separate exact counterexample search. It supplies a two-dimensional class of orders. It makes no dynamical gravity claim.
+
+For each parent interval, draw N from a Poisson law with mean 12, 48 or 108. Draw two independent uniform orders on its N distinct inner events. Number in the first order; an event precedes a second when it precedes it in both orders. One independent uniform permutation for the second order gives the same order law. Supply a bottom source and a top receiver. A k-inner-event causal chain contributes (−a)^k/2 to the source-to-receiver response; the direct chain contributes 1/2. The only coupling supplied to the calculation is a. Test a=0.015 and 0.045 without refitting. The second and third interval sizes and the stronger coupling are held-out comparisons. Seed 870219; 1,600 independent intervals per mean. Run both couplings on each interval. Preserve each raw response and N. The retarded response is a signed Green function, not a probability or an isolated particle's quantum amplitude.
+
+In a Poisson ensemble the continuum benchmark is J0(2√(a ν))/2 where ν is the mean N. With fixed N=n the mean response across permutations is L_n(a)/2, an ordinary Laguerre polynomial. Derive these identities in the report. Check both the unconditional Bessel mean and the paired fixed-N residual for each cell, with |sample mean minus reference| ≤ 4.5 standard errors + 2e−12. Use the sample standard deviation of per-interval residuals for the conditional check. The planned constant-response control is 1/2. Verify random renaming and an independent direct sum over all subsets for every permutation of 5 elements, a=1/4, using integer arithmetic.
+
+For the separate identifiability test enumerate all permutations of 6 inner events, classify by N and comparable-pair count and choose maximally separated responses at a=1/2, with lexicographic tie breaking. Require a nonzero exact difference and equal N and pair counts to reject the two-summary model. Report their full chain histograms and the difference as a polynomial in a to expose the assumptions of the test.
+
+For physical units the benchmark supplies Poisson intensity ρ, m²=2ρa, and proper timelike interval τ²=2ν/ρ in 1+1 flat spacetime, c=ℏ=1. These are hypotheses of the interpretation. No coordinate clock, edge length or causal-order dynamics is fitted by this procedure. An empirical matter or gravitational clock is outside the model.
+
+Reference: Steven Johnston, Particle propagators on discrete spacetime, https://arxiv.org/abs/0806.3083 . See also the equations for the retarded Green function in https://doi.org/10.1088/1361-6382/ac5fc0 .
