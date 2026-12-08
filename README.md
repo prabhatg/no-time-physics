@@ -7,6 +7,7 @@ This project tests a candidate unified theory in which time and distance both em
 - [Theory checkpoint through B42](docs/theory-after-B42.md) · [Theory checkpoint through B38](docs/theory-after-B38.md) · [Theory checkpoint through B34](docs/theory-after-B34.md) · [Theory checkpoint through B30](docs/theory-after-B30.md) · [Earlier theory checkpoint through B26](docs/theory-after-B26.md)
 - [Live evidence index](docs/evidence.md)
 - [Physics areas, measurements and open questions](docs/physics-areas.md)
+- [A finite calorimeter and a nonlinear rod read the same thermal contacts](docs/B49.md) · [Five experiment archives](docs/B49_checksums.sha256)
 - [A short interference loop calibrates clocks, field work and particle probes](docs/B48.md) · [Five experiment archives](docs/B48_checksums.sha256)
 - [Two local contact proposals determine which clocks and bonds change](docs/B47.md) · [Five experiment archives](docs/B47_checksums.sha256)
 - [Interior matter tested with clocks, rods, radar and tides](docs/B46.md) · [Five experiment archives](docs/B46_checksums.sha256)

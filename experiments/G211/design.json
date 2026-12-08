@@ -1,0 +1,1 @@
+{"cases":[{"name":"full_bridge","initial":"11110100","bits":"11","edges":[0,1,2,3,4,5,6]},{"name":"empty_split","initial":"01111010","bits":"00","edges":[0,1,3,4,5,6]}],"ticks":12,"pump":{"3":1,"8":0},"worlds":["triple","quartet"],"dt":0.55,"load":0.7,"probe":0.4,"seed":49147,"trials":65536,"tolerance":0.01}

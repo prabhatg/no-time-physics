@@ -1,5 +1,9 @@
 # Physics areas, measurements and supplied laws
 
+## B49 · A finite calorimeter and a nonlinear rod read the same thermal contacts
+
+Both global battery blockages occur with positive frequency. Mechanical equilibrium and stored work respond to four-body structure that leaves absolute clock frequencies and echo returns unchanged. [Methods, readings and assumptions](B49.md)
+
 ## B48 · A short interference loop calibrates clocks, field work and particle probes
 
 Shared calibration reaches coherent material clocks, path recording, a work register for discrete electric flux, mobile colour–impurity exchange and two-flavour conversion with loss. The calibration lacks the information needed to select between two higher-flux laws. [Methods, readings and assumptions](B48.md)

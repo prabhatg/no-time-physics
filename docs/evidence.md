@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · through T146 and G210 · 8 December 2026 (Eastern)**
+**Project research index · through T149 and G212 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -10,7 +10,21 @@ Project instructions for recovering experiments, preserving new results, and res
 
 ## Current handoff for the next run
 
-[Batch 48](B48.md). Prepare a short loop that actually populates the unresolved higher-flux sector. Predict all five instruments with the same measured phase response and retain a competing interaction with identical short records. [Theory through B46](theory-after-B46.md) · [B-series history](B-series-status.md)
+[Batch 49](B49.md). Look for an instrument that can anticipate cooperative strain on a new topology, using only local stress and a reference mark. Independently calibrate the contact cadence of the continuous clocks. [Theory through B46](theory-after-B46.md) · [B-series history](B-series-status.md)
+
+## B49 · A finite calorimeter and a nonlinear rod read the same thermal contacts
+
+Two preparations put an addressed finite battery under opposite loads. The contact selector is measured on a short fixture. A running oscillator and a two-level clock observe the resulting material, a terminal latch draws energy from the battery, and an independent loading instrument measures its span.
+
+| Experiment | Held result | Reproduce |
+|---|---|---|
+| [T147 · Continuous oscillator and spin through a battery cycle](../experiments/T147/result.md) | Finite calibrated selection passed 12/12; uniform selection passed 1/12. The largest matched error was 0.001676. | [Files](../experiments/T147/README.md) · [ZIP](../project/T147_experiment.zip) |
+| [T148 · A terminal latch that must pay to register](../experiments/T148/result.md) | A finite detector passed 111/111 and an externally powered latch 25/111. Capture probabilities were 0.195788 and 0.166376 per launch. | [Files](../experiments/T148/README.md) · [ZIP](../project/T148_experiment.zip) |
+| [T149 · Two clocks and an echo versus a quartet length](../experiments/T149/result.md) | Matched clock and 26-tick echo readings coexisted with spans of 9.689128 and 10.113678. Any common forecast errs by at least 0.212275 bond lengths. | [Files](../experiments/T149/README.md) · [ZIP](../project/T149_experiment.zip) |
+| [G211 · Independent nonlinear rod and support work](../experiments/G211/result.md) | A linear tangent passed 2/20, a nonlinear three-bond model 16/20, and adding short four-bond calibration 20/20. | [Files](../experiments/G211/README.md) · [ZIP](../project/G211_experiment.zip) |
+| [G212 · Heat, work and finite-capacity blocking](../experiments/G212/result.md) | The measured selector passed 26/26. Global full-battery release and empty-battery breakup blocks occurred 0.545125 and 1.240455 times per original launch in the respective preparations. | [Files](../experiments/G212/README.md) · [ZIP](../project/G212_experiment.zip) |
+
+[Archive checksums](B49_checksums.sha256) · [Clean replay and history checks](replay/B49.jsonl) · [Verification program](replay/verify_archive.py)
 
 ## B48 · A short interference loop calibrates clocks, field work and particle probes
 
