@@ -1,0 +1,6 @@
+(set-logic QF_NIA)
+(declare-const a Int)(declare-const c Int)(declare-const b Int)(declare-const d Int)
+(assert (and (= (* a a) 1) (= (* b b) 1) (= (* c c) 1) (= (* d d) 1)))
+(define-fun chsh () Int (+ (* a (+ b d)) (* c (- b d))))
+(assert (not (or (= chsh 2) (= chsh (- 2)))))
+(check-sat)

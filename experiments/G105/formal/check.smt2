@@ -1,0 +1,13 @@
+(set-logic QF_NRA)
+(declare-const p Real)(declare-const q Real)
+(declare-const a Real)(declare-const b Real)(declare-const c Real)
+(declare-const u Real)(declare-const v Real)(declare-const w Real)
+(define-fun r () Real (- 1 p q))
+(define-fun mP () Real (+ (* p a) (* q b) (* r c)))
+(define-fun mE () Real (+ (* p u) (* q v) (* r w)))
+; Product probabilities make the cross moment factor regardless of the local response.
+(define-fun joint () Real (+ (* p p a u) (* p q a v) (* p r a w)
+                              (* q p b u) (* q q b v) (* q r b w)
+                              (* r p c u) (* r q c v) (* r r c w)))
+(assert (not (= joint (* mP mE))))
+(check-sat-using (then (using-params simplify :som true) smt))

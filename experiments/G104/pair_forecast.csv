@@ -1,0 +1,11 @@
+case,model,first,second,common,differential
+orthogonal,scalar,x,y,0.001243397992905157,0.0
+diagonal,scalar,p,m,0.001243397992905157,0.0
+rotated,scalar,u,v,-0.00019992261016431626,0.0
+late,scalar,x,y,-0.0016245777681314977,0.0
+whole_period,scalar,x,y,-7.613616860387719e-20,0.0
+orthogonal,tensor,x,y,0.0,0.001243397992905157
+diagonal,tensor,p,m,-5.421010862427522e-20,0.0006216989964525786
+rotated,tensor,u,v,2.710505431213761e-20,0.000395526460012333
+late,tensor,x,y,0.0,-0.0016245777681314977
+whole_period,tensor,x,y,0.0,-7.613616860387719e-20

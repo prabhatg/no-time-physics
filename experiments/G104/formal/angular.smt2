@@ -1,0 +1,16 @@
+(set-logic QF_NRA)
+(declare-const x Real)
+(declare-const y Real)
+(declare-const plus Real)
+(declare-const cross Real)
+(declare-const breathing Real)
+(define-fun tensor ((a Real) (b Real)) Real
+  (+ (* plus (- (* a a) (* b b))) (* 2 cross a b)))
+(define-fun scalar ((a Real) (b Real)) Real
+  (* breathing (+ (* a a) (* b b))))
+(assert (= (+ (* x x) (* y y)) 1))
+(assert (or (distinct (+ (tensor x y) (tensor (- y) x)) 0)
+            (distinct (- (scalar x y) (scalar (- y) x)) 0)
+            (distinct (- (tensor x y) (tensor (- y) x)) (* 2 (tensor x y)))
+            (distinct (+ (scalar x y) (scalar (- y) x)) (* 2 breathing))))
+(check-sat)
