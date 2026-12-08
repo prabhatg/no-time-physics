@@ -1,0 +1,11 @@
+{
+  "experiment": "G164",
+  "protocol_commit": "3c3b90bfa694a9088e78309c0b62bd4873be7a5f",
+  "protocol_commit_utc": "2026-12-08T12:46:45-05:00",
+  "checkpoint_commit": "f452ed9dac3996182b97553aa8965c58ed876578",
+  "checkpoint_commit_utc": "2026-12-08T12:50:42-05:00",
+  "supplemental_replays": [
+    "pulsar-benchmark"
+  ],
+  "scope": "The preregistration branch freezes the protocol and any explicitly archived input files. The checkpoint branch records the completed implementation and outputs. Commit dates are recorded by the host clock."
+}

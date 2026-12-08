@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · through T99 and G162 · 8 December 2026 (Eastern)**
+**Project research index · through T101 and G165 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -10,7 +10,7 @@ Project instructions for recovering experiments, preserving new results, and res
 
 ## Current handoff for the next run
 
-[Batch 29](B29.md). Place the finite counter at the home readout so that timing and clock state influence the same detection record. Predict the state-conditioned yield without tuning to the new detector.
+[Batch 30](B30.md). Combine B27's material clock pair with B29's finite home detector, with precommitted bin-wise and all-launch criteria. Transfer to a held irregular B30 graph and a separate ruler probe. Test whether one proposed rule predicts both clocks and yields before assigning it a common proper time. [Theory through B30](theory-after-B30.md) · [B-series history](B-series-status.md)
 
 ## New experiments on event records, field response and causal growth
 
@@ -18,6 +18,11 @@ The **primary hypothesis is that time emerges from physical events**. Distance m
 
 | Experiment | Result | Reproduction |
 |---|---|---|
+| [T100 · Confluence and transfer of two order clocks](../experiments/T100/result.md) | At the same longest-chain height of 32, graphs had 31, 682 and 4,665 interior events. A count calibration from one small specimen gave clock readings 6.8920, 32 and 83.6570. | [Readings](../experiments/T100/observations.csv) · [Archive](../project/T100_experiment.zip) |
+| [T101 · Two phase standards inside a locally branched history](../experiments/T101/result.md) | Half the launches traversed eight links and half traversed 16. Using the longest-route interval for every launch missed the A, B and exchange fringes by 0.276356, 0.688921 and 0.461779. | [Readings](../experiments/T101/observations.csv) · [Archive](../project/T101_experiment.zip) |
+| [G163 · A spacelike ruler between incomparable events](../experiments/G163/result.md) | Two pairs of incomparable events shared the same enclosing endpoints and causal height 32, yet required two and 32 undirected rod links. Additional local depth records distinguished them in the tested family. | [Readings](../experiments/G163/observations.csv) · [Archive](../project/G163_experiment.zip) |
+| [G164 · A local material marker changes the scalar response of a grown network](../experiments/G164/result.md) | Changing five-event wiring from a baseline to serial or split configurations shifted terminal scalar potential by +0.214286 or −0.300000. Binary-pulsar orbital damping was evaluated separately as a target for a dynamical gravity law. | [Readings](../experiments/G164/observations.csv) · [Archive](../project/G164_experiment.zip) |
+| [G165 · Growth dimension and a diffusion clock](../experiments/G165/result.md) | Three homogeneous families of height 16 all gave mean forward passage 256 hops and an inferred clock reading of 16. On unequal arms of the same height it fell to 11.313708. | [Readings](../experiments/G165/observations.csv) · [Archive](../project/G165_experiment.zip) |
 | [T97 · A finite battery changes the statistics of a stopping clock](../experiments/T97/result.md) | A 16-cell finite battery triggered a four-step counter by the deadline on 82.9081% of starts. A continually replenished battery gave 95.5130% after matching its first step. | [Readings](../experiments/T97/observations.csv) · [Archive](../project/T97_experiment.zip) |
 | [T98 · A ticking counter changes the weak-flavour probe it reads](../experiments/T98/result.md) | At fixed counter-trigger yield, per-hop measurement disturbance reduced simulated surviving neutral-kaon conversion from 0.00612406 to 0.00380462 per original launch. | [Readings](../experiments/T98/observations.csv) · [Archive](../project/T98_experiment.zip) |
 | [T99 · The finite battery and pointer have a calculable reset cost](../experiments/T99/result.md) | Ideal reversible resetting of pointer plus finite battery costs at least 2.513484 kBT per start in the held fixture. A separate retrospective muon test compared an explicit clock-phase decay law with measured lifetimes. | [Readings](../experiments/T99/observations.csv) · [Archive](../project/T99_experiment.zip) |

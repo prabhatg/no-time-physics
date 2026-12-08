@@ -1,0 +1,16 @@
+budget,case,j,height,vertex_A,vertex_B,incomparable,common_past,common_future,lower_tip,upper_tip,rod_links,enclosing_clock,two_tip_ruler,enclosing_error_over_H,two_tip_error_over_H
+3,one_link,1,8,r/0.0/0.0/0v1,r/1.0/0.0/0v1,True,1,1,source,sink,2,8,2,0.75,0
+3,quarter,2,8,r/0.0/0v1,r/1.0/0v1,True,1,1,source,sink,4,8,4,0.5,0
+3,middle,4,8,r/0v1,r/1v1,True,1,1,source,sink,8,8,8,0,0
+3,late,6,8,r/0.1/0v1,r/1.1/0v1,True,1,1,source,sink,4,8,4,0.5,0
+3,coincident,4,8,r/0v1,r/0v1,False,12,12,r/0v1,r/0v1,0,0,0,0,0
+4,one_link,1,16,r/0.0/0.0/0.0/0v1,r/1.0/0.0/0.0/0v1,True,1,1,source,sink,2,16,2,0.875,0
+4,quarter,4,16,r/0.0/0v1,r/1.0/0v1,True,1,1,source,sink,8,16,8,0.5,0
+4,middle,8,16,r/0v1,r/1v1,True,1,1,source,sink,16,16,16,0,0
+4,late,12,16,r/0.1/0v1,r/1.1/0v1,True,1,1,source,sink,8,16,8,0.5,0
+4,coincident,8,16,r/0v1,r/0v1,False,44,44,r/0v1,r/0v1,0,0,0,0,0
+5,one_link,1,32,r/0.0/0.0/0.0/0.0/0v1,r/1.0/0.0/0.0/0.0/0v1,True,1,1,source,sink,2,32,2,0.9375,0
+5,quarter,8,32,r/0.0/0v1,r/1.0/0v1,True,1,1,source,sink,16,32,16,0.5,0
+5,middle,16,32,r/0v1,r/1v1,True,1,1,source,sink,32,32,32,0,0
+5,late,24,32,r/0.1/0v1,r/1.1/0v1,True,1,1,source,sink,16,32,16,0.5,0
+5,coincident,16,32,r/0v1,r/0v1,False,172,172,r/0v1,r/0v1,0,0,0,0,0

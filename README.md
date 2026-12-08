@@ -3,9 +3,11 @@
 This project tests whether time emerges from local events and material records. Distance may also emerge and is a separate research question. Each experiment identifies the clocks, spatial structure and physical laws still supplied by its simulator.
 
 - [Research goal](RESEARCH_GOAL.md)
-- [What the latest 20 experiments change in the theory](docs/theory-after-B26.md)
+- [Current theory and measured benchmarks](docs/theory-after-B30.md) · [B-series history](docs/B-series-status.md)
+- [Earlier theory checkpoint through B26](docs/theory-after-B26.md)
 - [Live evidence index](docs/evidence.md)
 - [Physics areas, measurements and open questions](docs/physics-areas.md)
+- [Order, reading and spacelike separation on locally grown graphs](docs/B30.md) · [Five experiment archives](docs/B30_checksums.sha256)
 - [A finite stopping clock probes weak decay, thermal work and transport](docs/B29.md) · [Five experiment archives](docs/B29_checksums.sha256)
 - [Dynamical color matter, quantum clock currents and flux as an area probe](docs/B28.md) · [Five experiment archives](docs/B28_checksums.sha256)
 - [First arrivals of two ticking clocks at a finite home detector](docs/B27.md) · [Five experiment archives](docs/B27_checksums.sha256)

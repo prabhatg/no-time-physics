@@ -1,6 +1,19 @@
 # Physics areas, measurements and supplied laws
 
-## Current results through T91 and G155
+## Current results through T101 and G165
+
+| Area | Test and result | Open physical input |
+|---|---|---|
+| Time, mechanics and quantum measurement | Two locally read home clocks pass the pooled 0.01 bound under the held contact. Arrival binning exposes a failure for B and the pair. Detection does measurable work. [B27](B27.md) | An internally clocked measurement cycle and an independently derived motion-dependent rate. |
+| Strong and electromagnetic interactions | A moving color charge couples to electric and magnetic SU(3) terms. A reference probability and current distinguish two passages. Finite detector acceptance shifts the inferred loop area. [B28](B28.md) | Larger gauge-invariant systems, dynamical light quarks and continuum/nuclear observables. |
+| Weak processes and laboratory relativity | A physically finite counter can dephase the weak probe. A phase-to-decay version of the earlier carrier fails at its former finest resolution against muon storage-ring data. [Kaons](../experiments/T98/result.md) · [Muon measurement](../experiments/T99/muon-benchmark/README.md) | Weak decay coupling, physical time units and a microscopic material scale. |
+| Thermodynamics and statistical physics | The finite battery changes clock yield and reset work. Local successful transport counts depend on density though long-wavelength density relaxes diffusively. [B29](B29.md) | Bath preparation, controller energetics, and transport of momentum and heat. |
+| Emergent order and distance | Local graph generation produces count/chain disagreement and two independent graph rods sharing the same causal bounding events. [B30](B30.md) | A physical link scale, robust continuum causal geometry and matter-generated ordering. |
+| Gravity, astrophysics and cosmology | Marked local wiring changes a static field's sign. Measured binary orbital damping gives an independent target for a radiative law. The B26 expansion histories remain benchmarks. [Graph response](../experiments/G164/result.md) · [Binary pulsar](../experiments/G164/pulsar-benchmark/README.md) · [Cosmology](B26.md) | Field propagation, back-reaction and matter-generated expansion. |
+
+[Theory update and next test](theory-after-B30.md) · [B-series continuity](B-series-status.md)
+
+## Earlier results through T91 and G155
 
 | Area | New test | Main open dependency |
 |---|---|---|
