@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · T28 and G93 · 8 December 2026 (Eastern)**
+**Project research index · T31 and G95 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -12,6 +12,11 @@ The **primary hypothesis is that time emerges from physical events**. Distance m
 
 | Experiment | Result | Reproduction |
 |---|---|---|
+| [T31 · What two spin tags count](../experiments/T31/T31_result.md) | On the same moving material at v=0.8, a visit tag read 0.999989 and a tag coupled to the material collision read 0.577659 per front. Both have limiting plane-wave rate one at rest. | [Code and data](../experiments/T31/) · [Archive](../project/T31_experiment.zip) |
+| [G95 · A source, two clock materials and radar](../experiments/G95/G95_result.md) | Two sourced scalar-field models gave a B clock rate of 32/33 of its source-free rate at eight tiles. They predicted radar-echo shifts of 21/16 and zero boundary-clock ticks. | [Code and data](../experiments/G95/) · [Archive](../project/G95_experiment.zip) |
+| [T30 · Recoil of a finite collision partner](../experiments/T30/T30_result.md) | A moving target reversed with probability 464/1445 in the approaching ballistic case. Its shared interaction conserved the total lattice-momentum distribution. A pinned reflector changed it by 0.575375 in total variation. | [Code and data](../experiments/T30/) · [Archive](../project/T30_experiment.zip) |
+| [G94 · Radar of a moving packet](../experiments/G94/G94_result.md) | A receding packet gave a radar speed of 0.594315 against a centroid speed of 0.595054. A narrow, spreading packet gave 0.201634 and 0.312089 under the finite-range crossing measurement. | [Code and data](../experiments/G94/) · [Archive](../project/G94_experiment.zip) |
+| [T29 · An internal beat for moving matter](../experiments/T29/T29_result.md) | At v=0.8 the moving beat was 0.058674 radians per front against a continuum estimate of 0.060000. High conditional interference contrast at the final receiver coincided with acceptance of 0.4983% of launches. | [Code and data](../experiments/T29/) · [Archive](../project/T29_experiment.zip) |
 | [G93 · Moving phase from the measured local collision](../experiments/G93/G93_result.md) | Using the original T28 calibration, moving packets at v=0.8 gave rest-normalized carrier phases 0.598265 and 0.592742. The lattice discrepancy from 0.6 decreased on refinement. | [Code and data](../experiments/G93/) · [Archive](../project/G93_experiment.zip) |
 | [G92 · An independently calibrated two-way ruler](../experiments/G92/G92_result.md) | A’s emission and return records predicted 8, 12, 20 and 28 ticks at B on four spans. Opposite redistributions of one-way delay can preserve all two-end stamps. | [Code and data](../experiments/G92/) · [Archive](../project/G92_experiment.zip) |
 | [T28 · A two-rail local clock](../experiments/T28/T28_result.md) | Independently calibrated vertex amplitudes predicted interference and local polarization under four firing orders. A classical transition-probability law predicted mass 1/2 at a dark port. | [Code and data](../experiments/T28/) · [Archive](../project/T28_experiment.zip) |
@@ -50,9 +55,9 @@ The **primary hypothesis is that time emerges from physical events**. Distance m
 | [T02 · Scalar propagation on an event order](../experiments/T02/T02_result.md) | The known causal-set Green function matched flat 1+1 ensemble benchmarks. Two six-event intervals with nine comparable pairs gave exact responses −1/4 and +1/8 at the same coupling. Higher-order relations mattered. | [Code and data](../experiments/T02/) · [Archive](../project/T02_causal_scalar.zip) |
 | [T03 · Causal growth across scales](../experiments/T03/T03_result.md) | A constant growth probability calibrated at 48 events failed both geometric transfers and predicted the wrong sign for both scalar probes at 108 events. | [Code and data](../experiments/T03/) · [Archive](../project/T03_causal_growth.zip) |
 
-[First mixed T/G batch](B1_T27-G93.md) · [Five archive digests](B1_T27-G93_checksums.sha256) · [T22–T26 results and replay](T22-T26.md) · [T22–T26 archive checksums](T22-T26_checksums.sha256) · [G-series status and open questions](G-series-status.md) · [T17–T21 results and replay](T17-T21.md) · [T17–T21 archive checksums](T17-T21_checksums.sha256) · [T12–T16 comparison and replay](T12-T16.md) · [Five archive checksums](T12-T16_checksums.sha256) · [T07–T11 comparison and verification](T07-T11.md) · [T07–T11 archive checksums](T07-T11_checksums.sha256)
+[Second mixed T/G batch](B2_T29-T31.md) · [Second batch archive digests](B2_T29-T31_checksums.sha256) · [First mixed T/G batch](B1_T27-G93.md) · [Five archive digests](B1_T27-G93_checksums.sha256) · [T22–T26 results and replay](T22-T26.md) · [T22–T26 archive checksums](T22-T26_checksums.sha256) · [G-series status and open questions](G-series-status.md) · [T17–T21 results and replay](T17-T21.md) · [T17–T21 archive checksums](T17-T21_checksums.sha256) · [T12–T16 comparison and replay](T12-T16.md) · [Five archive checksums](T12-T16_checksums.sha256) · [T07–T11 comparison and verification](T07-T11.md) · [T07–T11 archive checksums](T07-T11_checksums.sha256)
 
-**Next time and geometry comparisons.** Test whether T28’s actual isolated calibration also predicts a readable moving internal beat (T29), radar echoes from a spreading material packet (G94), and momentum exchanged with a finite collision partner (T30). Compare independently calibrated clocks and radar on a static sourced background (G95), and identify which local tag records proper-time-like behavior in the same moving material (T31).
+**Next time and geometry comparisons.** T32 would measure how an autonomous local exchange changes a finite carrier’s internal energy, recoil and clock phase. G96 would use the same measured source change to predict a second clock and a radar echo at two locations, with an independently calibrated field response. Both are open tests.
 
 ## G86 · A downstream commit can survive a later reflection
 

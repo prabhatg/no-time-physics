@@ -1,0 +1,128 @@
+{
+  "format": "git-lock-objects-v1",
+  "head": "refs/heads/master",
+  "refs": {
+    "refs/heads/master": "2ca324ee83b1b231b56ea92250a5188cf1ad4b66",
+    "HEAD": "2ca324ee83b1b231b56ea92250a5188cf1ad4b66"
+  },
+  "commits": {
+    "58bbc8ac5afcceb5f438881b03b79c584c567a39": "tree 9a44063ce38a08189ce8b90633ff6dab497bd2bb\nauthor Codex <codex@openai.com> 1796739685 -0500\ncommitter Codex <codex@openai.com> 1796739685 -0500\n\nFreeze scalar source, clock calibration and two-way echo transfer experiment\n",
+    "2ca324ee83b1b231b56ea92250a5188cf1ad4b66": "tree b59b1134c9fc8bcaa3c6ca503082e8558aef1442\nparent 58bbc8ac5afcceb5f438881b03b79c584c567a39\nauthor Codex <codex@openai.com> 1796739751 -0500\ncommitter Codex <codex@openai.com> 1796739751 -0500\n\nLock G95 fitted response and all held-out clock, radar, and medium predictions\n"
+  },
+  "trees": {
+    "9a44063ce38a08189ce8b90633ff6dab497bd2bb": [
+      {
+        "mode": "100644",
+        "kind": "blob",
+        "id": "be6042dc8ec4e0467c1132cdd9bbb751bd72a4a4",
+        "name": "G92_standards.csv"
+      },
+      {
+        "mode": "100644",
+        "kind": "blob",
+        "id": "3cd02f4d4bddc2737939dddd972c2b070af74fe1",
+        "name": "G95_protocol.md"
+      },
+      {
+        "mode": "100644",
+        "kind": "blob",
+        "id": "6edd9a1f619cd29d06cad3fff8fae189c340097a",
+        "name": "cases.csv"
+      },
+      {
+        "mode": "100644",
+        "kind": "blob",
+        "id": "11e414b303b9e5145412e5725fe92a2731b6cc95",
+        "name": "protocol.sha256"
+      }
+    ],
+    "b59b1134c9fc8bcaa3c6ca503082e8558aef1442": [
+      {
+        "mode": "100644",
+        "kind": "blob",
+        "id": "be6042dc8ec4e0467c1132cdd9bbb751bd72a4a4",
+        "name": "G92_standards.csv"
+      },
+      {
+        "mode": "100644",
+        "kind": "blob",
+        "id": "3cd02f4d4bddc2737939dddd972c2b070af74fe1",
+        "name": "G95_protocol.md"
+      },
+      {
+        "mode": "100644",
+        "kind": "blob",
+        "id": "f853ea22859d66b250118873edaab3c4098e9d51",
+        "name": "apparatus.py"
+      },
+      {
+        "mode": "100644",
+        "kind": "blob",
+        "id": "9b34b2eb06037f5fd269a210bc5770d4d07e9fb2",
+        "name": "calibrate.py"
+      },
+      {
+        "mode": "100644",
+        "kind": "blob",
+        "id": "4be665f427a5ae923a3858d96d31b5b351fe32eb",
+        "name": "calibration.csv"
+      },
+      {
+        "mode": "100644",
+        "kind": "blob",
+        "id": "6edd9a1f619cd29d06cad3fff8fae189c340097a",
+        "name": "cases.csv"
+      },
+      {
+        "mode": "100644",
+        "kind": "blob",
+        "id": "30e5a38f0889eb202052d2d352ecc8c109497058",
+        "name": "common.py"
+      },
+      {
+        "mode": "100644",
+        "kind": "blob",
+        "id": "732733ce67c20047f9c22938a106c309102145ba",
+        "name": "fitted.csv"
+      },
+      {
+        "mode": "100644",
+        "kind": "blob",
+        "id": "66fd758219a02144ca77397d1e12c805c7b02a62",
+        "name": "forecast.py"
+      },
+      {
+        "mode": "100644",
+        "kind": "blob",
+        "id": "4ed797ebf1c8b0473e142d4ff1c15fdcf80ee642",
+        "name": "forecast.sha256"
+      },
+      {
+        "mode": "100644",
+        "kind": "blob",
+        "id": "2f95e54d527cc46641afcfbedf6e928cad0b112b",
+        "name": "predictions.csv"
+      },
+      {
+        "mode": "100644",
+        "kind": "blob",
+        "id": "11e414b303b9e5145412e5725fe92a2731b6cc95",
+        "name": "protocol.sha256"
+      }
+    ]
+  },
+  "blobs": {
+    "be6042dc8ec4e0467c1132cdd9bbb751bd72a4a4": "G92_standards.csv",
+    "3cd02f4d4bddc2737939dddd972c2b070af74fe1": "G95_protocol.md",
+    "6edd9a1f619cd29d06cad3fff8fae189c340097a": "cases.csv",
+    "11e414b303b9e5145412e5725fe92a2731b6cc95": "protocol.sha256",
+    "f853ea22859d66b250118873edaab3c4098e9d51": "apparatus.py",
+    "9b34b2eb06037f5fd269a210bc5770d4d07e9fb2": "calibrate.py",
+    "4be665f427a5ae923a3858d96d31b5b351fe32eb": "calibration.csv",
+    "30e5a38f0889eb202052d2d352ecc8c109497058": "common.py",
+    "732733ce67c20047f9c22938a106c309102145ba": "fitted.csv",
+    "66fd758219a02144ca77397d1e12c805c7b02a62": "forecast.py",
+    "4ed797ebf1c8b0473e142d4ff1c15fdcf80ee642": "forecast.sha256",
+    "2f95e54d527cc46641afcfbedf6e928cad0b112b": "predictions.csv"
+  }
+}

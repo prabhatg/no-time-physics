@@ -1,5 +1,7 @@
 # Where the G-series stands
 
+G94 measured radar returns from the moving packets prepared with the T-series collision calibration. G95 used two clock materials and a radar echo to distinguish how light couples to a supplied scalar field. G96 is open. [G94 and G95 results](B2_T29-T31.md)
+
 The G series resumed with G91–G93. G91 tested the third probe proposed in G89. G92 tested what can be recovered from two-way ranging. G93 used the same measured local collision amplitudes as T28 to predict moving material waves. [Current results](B1_T27-G93.md)
 
 ## Earlier history through G90
