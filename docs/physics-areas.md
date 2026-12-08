@@ -1,5 +1,9 @@
 # Physics areas, measurements and supplied laws
 
+## B37 · From a two-body recoil census to first-return phases and heat
+
+A single collision census transferred to clock spectra, first returns, impulse, deposited internal energy and correlations in heat counts. Proper time was provided by the generator. A persistent hidden type retained the one-contact law and defeated 17 of 18 clock forecasts. [Methods, readings and assumptions](B37.md)
+
 ## B36 · One Ramsey calibration across clocks, a receiver and particle probes
 
 A reference doublet’s one- and two-contact probabilities constrained two clock instruments, a classical oscillator, an effective decaying flavour probe and a finite gauge plaquette. Instrument-dependent couplings are external inputs. At eight contacts the selected high-flux probability differed by 0.088807 between sources with identical short calibration laws. [Methods, readings and assumptions](B36.md)

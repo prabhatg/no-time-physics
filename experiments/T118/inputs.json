@@ -1,0 +1,17 @@
+{
+  "layouts":{
+    "east":{"length":"7","positions":["0","7/11","19/13","31/11","51/13","63/11"],"velocities":["3/5","-4/5","1/5","4/5","-3/5","-1/5"]},
+    "west":{"length":"8","positions":["0","9/11","24/13","37/11","61/13","73/11"],"velocities":["-4/5","3/5","-1/5","4/5","1/5","-3/5"]}
+  },
+  "horizons":[7,15,24],
+  "gate_deadline":24,
+  "block_launches":4096,
+  "blocks":8,
+  "clock_threshold":0.01,
+  "eligibility":0.000001,
+  "true_reflection":0.4,
+  "persistent_reflections":[0.08,0.72],
+  "collector_rest_mass":2.75,
+  "hot_tags":[0,2,3],
+  "transport_abs_tolerance":0.02
+}

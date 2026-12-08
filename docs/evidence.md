@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · through T116 and G180 · 8 December 2026 (Eastern)**
+**Project research index · through T119 and G182 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -10,7 +10,21 @@ Project instructions for recovering experiments, preserving new results, and res
 
 ## Current handoff for the next run
 
-[Batch 36](B36.md). Add a third local Ramsey contact before transfer to the heterogeneous source. Preserve the earlier single-rate forecast and test whether any remaining source ambiguity changes a new flux or material-clock reading. [Theory through B34](theory-after-B34.md) · [B-series history](B-series-status.md)
+[Batch 37](B37.md). Measure successive reflections with one persistent piece of material, then predict first-return phases after swapping in a second independently prepared scatterer. Measure whether finite receiver recoil changes which later carriers it accepts. [Theory through B34](theory-after-B34.md) · [B-series history](B-series-status.md)
+
+## B37 · From a two-body recoil census to first-return phases and heat
+
+An isolated contact reflected 26,304 of 65,536 simulated launches. Using the measured probability 0.401367 without refitting predicted the two material clocks and their exchange at all 16 eligible first-return gates in a finite gas. A scatterer type that persisted for a whole launch defeated the same clock forecast despite leaving the single-contact law identical.
+
+| Experiment | Held result | Reproduce |
+|---|---|---|
+| [T117 · Two clock spectra after successive recoils](../experiments/T117/result.md) | All 18 held clock forecasts passed 0.01. The maximum complex error was 0.001563. | [Files](../experiments/T117/README.md) · [ZIP](../project/T117_experiment.zip) |
+| [T118 · Read both clocks at actual first return](../experiments/T118/result.md) | All 48 readings at 16 eligible first-return gates passed, with maximum error 0.002432. The two ring layouts had timeout probabilities 0.150800 and 0.235050. | [Files](../experiments/T118/README.md) · [ZIP](../project/T118_experiment.zip) |
+| [T119 · A persistent scatterer with the same one-contact census](../experiments/T119/result.md) | The independent-collision clock law failed 17 of 18 readings. The largest error was 0.181172. | [Files](../experiments/T119/README.md) · [ZIP](../project/T119_experiment.zip) |
+| [G181 · A finite collector measures signed impulse and internal energy](../experiments/G181/result.md) | All 12 impulse and energy forecasts passed. One mean heat was 0.237281 rest-energy units. Using only the mean incoming momentum gave 0.000529. | [Files](../experiments/G181/README.md) · [ZIP](../project/G181_experiment.zip) |
+| [G182 · Heat-count fluctuations in a finite many-body gas](../experiments/G182/result.md) | All 12 mean and variance forecasts passed. At one cut the actual variance was 0.249976 quanta². Independent occupancies with the same marginals gave 1.249958. | [Files](../experiments/G182/README.md) · [ZIP](../project/G182_experiment.zip) |
+
+[Archive checksums](B37_checksums.sha256) · [Clean replay and history checks](replay/B37.jsonl) · [Verification program](replay/verify_archive.py)
 
 ## B36 · One Ramsey calibration across clocks, a receiver and particle probes
 

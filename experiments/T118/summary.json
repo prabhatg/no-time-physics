@@ -1,0 +1,29 @@
+{
+  "matrix_parity": 1.5700924586837752e-16,
+  "max_error": 0.0024322902970621,
+  "max_mass_error": 0.0013671874999999778,
+  "mc_max_unconditional_error": 0.00437646484375113,
+  "p": 0.4013671875,
+  "primary_count": 48,
+  "primary_fails": 0,
+  "primary_worst": [
+    "west",
+    24,
+    "395/33@1",
+    "ladder",
+    0.0024322902970621
+  ],
+  "rival_count": 48,
+  "rival_fails": 48,
+  "rival_worst": [
+    "west",
+    24,
+    "365/33@5",
+    "ladder",
+    1.6664008077490065
+  ],
+  "timeout": {
+    "east": 0.15080008758979463,
+    "west": 0.23505027072
+  }
+}
