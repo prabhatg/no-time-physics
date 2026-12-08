@@ -1,14 +1,16 @@
 # Physics without fundamental time
 
-**Project research index · through T79 and G142 · 8 December 2026 (Eastern)**
+**Project research index · through T81 and G145 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
 Project instructions for recovering experiments, preserving new results, and resuming the research are in [AGENTS.md](../AGENTS.md). [Quantum physics in the experiments](quantum-evidence.md)
 
+[Physics areas, measurements and supplied laws](physics-areas.md)
+
 ## Current handoff for the next run
 
-[Batch 21](B21.md). Use the complete two-site energy redistribution to predict signed gravity, clock and optical-propagation observables; distinguish weak-field from nonlinear benchmarks.
+[Batch 22](B22.md). Build an autonomous local actuator that lets both clocks tick during contact, includes the controller and support in the conserved source, and predicts reunion error, return yield and a signed ranging or field reading on the same held-out preparation. Keep the 0.01 bound, strong/weak standards and independent distance tests.
 
 ## New experiments on event records, field response and causal growth
 
@@ -16,6 +18,11 @@ The **primary hypothesis is that time emerges from physical events**. Distance m
 
 | Experiment | Result | Reproduction |
 |---|---|---|
+| [G145 · Redistributed energy in two relativistic shells](../experiments/G145/result.md) | In the compact shell benchmark at G=0.12, M=2 and v=0.6, the central lapse rose from 0.529150 to 0.584438. Exterior mass stayed 5.5. Proper radial length between shells changed by −0.116777; supporting the chosen ADM redistribution changed the summed proper shell masses by −0.174547. | [Readings](../experiments/G145/observations.csv) · [Archive](../project/G145_experiment.zip) |
+| [T81 · A heralded source and a mean field give different fringes](../experiments/T81/result.md) | At M=1, v=0.4 and interrogation duration 1200, the successful and missed source records gave ensemble fringe visibility 0.045800. A deterministic source equal to the mean predicted 1. This distinguishes a classical mixture from a mean-field prescription in this model. | [Readings](../experiments/T81/observations.csv) · [Archive](../project/T81_experiment.zip) |
+| [G144 · Optical path delay from the same energy transfer](../experiments/G144/result.md) | At M=2, v=0.6 and impact 0.6, the two optical paths differed by +0.027830 time units per herald. Omitting the spatial-metric perturbation halved the predicted shift. A separate cosmological fixture matched the endpoint redshift of two expansion histories while yielding different comoving distances. | [Readings](../experiments/G144/observations.csv) · [Archive](../project/G144_experiment.zip) |
+| [T80 · Two local standards in the sourced weak field](../experiments/T80/result.md) | At M=2 and v=0.6 the signed matter-clock shift after 100 units was −0.042089 cycles per herald. The light standard shifted −0.012950 cycles under the same supplied lapse. Only 0.118584 of contacts returned, giving −0.004991 expected matter cycles per launch. | [Readings](../experiments/T80/observations.csv) · [Archive](../project/T80_experiment.zip) |
+| [G143 · Can equal and opposite energy shifts source a force?](../experiments/G143/result.md) | At v=0.6 and M=4, opposite energy shifts of ±0.149797 per launch gave a midplane signed acceleration of +0.001318 at G=0.008. Including the spent cell and home control reservoir canceled the total energy increment while retaining a dipole field. | [Readings](../experiments/G143/observations.csv) · [Archive](../project/G143_experiment.zip) |
 | [T79 · A proper-time pulse pair from the recoiling actuator](../experiments/T79/result.md) | At v=0.6 and M=1, one post-recoil emitter tick appeared as 3.302776 ticks at home. The primary contact returned only 0.047945 of its launches. The delayed pulse-pair measurement is conditioned on that recoil. | [Readings](../experiments/T79/observations.csv) · [Archive](../project/T79_experiment.zip) |
 | [G142 · Two-ended distance with motion and a shared wait](../experiments/G142/result.md) | For a reflector initially at site 3 moving at −0.12, with a two-tick proper wait, the two end echoes recovered position 3 and wait 2. A stationary range formula assigned position 2.104776. The inversion requires the independently known velocity. | [Readings](../experiments/G142/observations.csv) · [Archive](../project/G142_experiment.zip) |
 | [T78 · How many launches can an unreset actuator serve?](../experiments/T78/result.md) | With one cell, six launches and mass 16, the unreset apparatus returned one clock in expectation to numerical precision. Five launches were missed. Expected final mount kinetic energy was 0.070159, equal to the summed energy transferred to recoil. | [Readings](../experiments/T78/observations.csv) · [Archive](../project/T78_experiment.zip) |
