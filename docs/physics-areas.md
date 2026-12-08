@@ -1,5 +1,9 @@
 # Physics areas, measurements and supplied laws
 
+## B51 · One short gravity meter predicts clocks, rods and radar on two new layouts
+
+A measured simulated work-to-gravity conversion replaces the previous assumed numerical gain in the predictions. The timing and spatial profile of a transfer remain additional physical inputs. Real detector selection changes the observed ensemble. [Methods, readings and assumptions](B51.md)
+
 ## B50 · A measured local energy transfer as a source for clocks, radar and gravity
 
 The same measured finite work partition enters a conventional dynamic spacetime model. Redshifted deposition changes interior and optical measurements and preserves the exterior monopole. The pulsar and light-element comparisons anchor different supplied parts of the theory to observations. [Methods, readings and assumptions](B50.md)

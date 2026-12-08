@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · through T151 and G215 · 8 December 2026 (Eastern)**
+**Project research index · through T154 and G217 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -10,7 +10,21 @@ Project instructions for recovering experiments, preserving new results, and res
 
 ## Current handoff for the next run
 
-[Batch 50](B50.md). Calibrate a local energy-to-inertia or gravitational response on an independent small source. Carry it unchanged into two new source and absorber layouts and jointly predict clock phase, radar, local rod, and interior and exterior tides, with the empty source included. [Theory through B50](theory-after-B50.md) · [B-series history](B-series-status.md)
+[Batch 51](B51.md). Use more than one source-sensitive interior reading to test whether the calibrated total fixes where and when energy is absorbed. Carry those observables to independent clock and matter-wave probes. [Theory through B50](theory-after-B50.md) · [B-series history](B-series-status.md)
+
+## B51 · One short gravity meter predicts clocks, rods and radar on two new layouts
+
+The previous shell calculation assigned the conversion between local work and gravitational source energy. Here a third, smaller fixture and 64 paired finite-gradiometer readings calibrate that conversion. A carrier with two different material clocks encounters a battery-powered detector on the two withheld layouts. Its continuing phases, missed visits, work and spatial readings all enter the forecast test.
+
+| Experiment | Held result | Reproduce |
+|---|---|---|
+| [T152 · Two clocks while a carrier encounters its detector](../experiments/T152/result.md) | All 12 complex forecasts met 0.01. Zero and doubled source conversions each passed 0/12. A delayed pulse passed 11/12. | [Files](../experiments/T152/README.md) · [ZIP](../project/T152_experiment.zip) |
+| [T153 · Which clock phases a finite detector selects](../experiments/T153/result.md) | The calibrated detector passed 30/30; a rival preserving the total capture yields passed 16/30 and missed all twelve selected phase means. | [Files](../experiments/T153/README.md) · [ZIP](../project/T153_experiment.zip) |
+| [T154 · A distribution of reunion intervals](../experiments/T154/result.md) | The matched model passed 18/18. Replacing each launch interval with its mean missed all four pooled phase readings. A delayed release passed 6/18. | [Files](../experiments/T154/README.md) · [ZIP](../project/T154_experiment.zip) |
+| [G216 · Independent rods and radar on the two layouts](../experiments/G216/result.md) | The fitted source predicted 8/8 signed changes at the registered 0.00025 tolerance. A delayed release gave the same final changes; twice the rod change matched only 4/8. | [Files](../experiments/G216/README.md) · [ZIP](../project/G216_experiment.zip) |
+| [G217 · Meter, support and location of redistributed energy](../experiments/G217/result.md) | The calibrated law passed 30/30 source, curvature and support readings; a delayed pulse passed 22/30. The short statistic rejected both zero and doubled gain. | [Files](../experiments/G217/README.md) · [ZIP](../project/G217_experiment.zip) |
+
+[Archive checksums](B51_checksums.sha256) · [Clean replay and history checks](replay/B51.jsonl) · [Verification program](replay/verify_archive.py)
 
 ## B50 · A measured local energy transfer as a source for clocks, radar and gravity
 
