@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · through T134 and G197 · 8 December 2026 (Eastern)**
+**Project research index · through T136 and G200 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -10,7 +10,21 @@ Project instructions for recovering experiments, preserving new results, and res
 
 ## Current handoff for the next run
 
-[Batch 43](B43.md). Find an independent physical reason for two materials to acquire the same phase per exchange, and test distance with a second probe on the latched rod network. [Theory through B42](theory-after-B42.md) · [B-series history](B-series-status.md)
+[Batch 44](B44.md). Measure a local loop-sensitive phase or flux record on short apparatus, then predict a held interference and a material phase using that same observation. [Theory through B42](theory-after-B42.md) · [B-series history](B-series-status.md)
+
+## B44 · One charged junction read by clocks, fields and particle probes
+
+A single signed angle from a short scattering junction feeds five different instruments on a coherent network. The held devices store flux on each link as mobile charge crosses it. An alternative agrees on the complete short calibration but applies a different local phase response to the flux on loop paths. Both predictions were frozen before the held readings.
+
+| Experiment | Held result | Reproduce |
+|---|---|---|
+| [T135 · Two clock materials on a charged return](../experiments/T135/result.md) | The short-indistinguishable loop worlds force at least 0.06351 worst-world error in a far-port dimer reading. Both worlds passed the tested pooled marginal phase condition. | [Files](../experiments/T135/README.md) · [ZIP](../project/T135_experiment.zip) |
+| [T136 · Erasable pointer and clock](../experiments/T136/result.md) | Conditional far-port eraser readout gave a 0.28281 lower bound for any common short-only forecast. | [Files](../experiments/T136/README.md) · [ZIP](../project/T136_experiment.zip) |
+| [G198 · Electric energy, charge and range](../experiments/G198/result.md) | The minimum worst-world home electric-energy numerator error was 0.17266. Signal front and independent rod agreed at 2, 3 and 4 bonds. | [Files](../experiments/G198/README.md) · [ZIP](../project/G198_experiment.zip) |
+| [G199 · A mobile colour and a quantum impurity](../experiments/G199/result.md) | A singlet-return reading separated the two loop laws, imposing a 0.02984 short-only worst-world error floor. | [Files](../experiments/G199/README.md) · [ZIP](../project/G199_experiment.zip) |
+| [G200 · Two-flavour matter and loss](../experiments/G200/result.md) | Home survival imposed a 0.02019 worst-world floor. Joint survival, loss and matter controls retain the preparation denominator. | [Files](../experiments/G200/README.md) · [ZIP](../project/G200_experiment.zip) |
+
+[Archive checksums](B44_checksums.sha256) · [Clean replay and history checks](replay/B44.jsonl) · [Verification program](replay/verify_archive.py)
 
 ## B43 · Collisions choose the next encounter for two running clocks
 

@@ -1,5 +1,9 @@
 # Physics areas, measurements and supplied laws
 
+## B44 · One charged junction read by clocks, fields and particle probes
+
+Quantum interference, finite measurement, discrete electromagnetism, colour exchange and flavour loss share a junction calibration. The contractible short paths leave a loop parameter unresolved. [Methods, readings and assumptions](B44.md)
+
 ## B43 · Collisions choose the next encounter for two running clocks
 
 The traveling clocks are driven by local momentum exchanges that also determine their next encounter. An impulse-sensitive material can pass the short calibration and violate a common elapsed-phase law. A physical latch changes the independent rod reading at identical clock and detector records. [Methods, readings and assumptions](B43.md)

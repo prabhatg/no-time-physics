@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 MPLBACKEND=Agg LC_ALL=C
+python3 short.py
+stage=$(mktemp -d)
+trap 'rm -rf "$stage"' EXIT
+cp device.py reduced.py run.py calibration.csv settings.json experiment.txt "$stage"/
+(cd "$stage" && python3 run.py predict)
+cp "$stage"/{fit.csv,predictions.csv} .
+python3 run.py held
