@@ -7,6 +7,7 @@ This project tests whether time emerges from local events and material records. 
 - [Event, field and geometry experiments](docs/evidence.md#new-experiments-on-event-records-field-response-and-causal-growth)
 - [Local energy, field response and charge](docs/B3.md) · [Five verified experiment archives](docs/B3_checksums.sha256)
 - [Fields, acceleration and operational intervals](docs/B4.md) · [Five verified experiment archives](docs/B4_checksums.sha256)
+- [Many-body clocks, heat flow and records](docs/B5.md) · [Five verified experiment archives](docs/B5_checksums.sha256)
 - [Reader overview](docs/overview.md)
 - [Moving clocks, recoil, radar and a sourced field](docs/B2_T29-T31.md) · [Visit and collision clock readings](experiments/T31/T31_result.md)
 - [Mixed time and geometry experiments](docs/B1_T27-G93.md) · [Moving clock comparison](experiments/G93/G93_result.md)

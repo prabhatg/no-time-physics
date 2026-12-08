@@ -1,0 +1,7 @@
+(set-logic QF_LRA)
+(echo "witness")
+(declare-const init Real)
+(declare-const bath Real)
+(assert (= init bath))
+(assert (distinct (+ (* (/ 16 25) init) (* (/ 9 25) bath)) init))
+(check-sat)

@@ -1,5 +1,7 @@
 # Where the G-series stands
 
+G-series results in this checkpoint include [G101](../experiments/G101/result.md), [G102](../experiments/G102/result.md). [Many-body clocks, heat flow and records](B5.md)
+
 G-series results in this checkpoint include [G98](../experiments/G98/result.md), [G99](../experiments/G99/result.md), [G100](../experiments/G100/result.md). [Fields, acceleration and operational intervals](B4.md)
 
 G-series results in this checkpoint include [G96](../experiments/G96/result.md), [G97](../experiments/G97/result.md). [Local energy, field response and charge](B3.md)

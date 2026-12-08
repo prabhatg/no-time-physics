@@ -1,0 +1,5 @@
+(set-logic QF_LRA)
+(echo "witness")
+(declare-const y Real)
+(assert (and (< (- y (/ 49 625)) (/ 288 625)) (< (- 1 y) (/ 288 625))))
+(check-sat)
