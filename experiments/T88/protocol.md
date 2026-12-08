@@ -1,0 +1,11 @@
+# T88 · Weak-flavour reading on matched first-clock ensembles
+
+## Frozen comparison
+
+Use exactly P, Q and the zero-spread fixture from T87 (k=16,20,28; weights and analyzer increments as in inputs). On a mechanical herald prepare pure K0 for the additional dwell; one count now corresponds to 1e−11 proper seconds as in T77's weak extension. Use its CP-conserving vacuum model with lifetimes 8.954e−11 and 5.116e−8 s and splitting Δm/ℏ=5.293e9 rad/s. Tag four all-launch outcomes: mechanical miss, returned+decayed, surviving original flavour and surviving converted flavour. Test an analytical ensemble prediction against repeated complex two-state gate propagation with decay loss. A fixture held fixed at its mean and a single-A-matched surrogate can both fit the rest calibration. Require normalization and independent agreement <1e−12 and at k=20 require P and Q all-launch converted masses to differ by >1e−7. Preserve the sign and magnitude, even on failure. Zero time gives no conversion/decay. No finite-count statistical significance is assumed; optional exposure uses independent Bernoulli counting at equal N per ensemble, a nominal 3-standard-error contrast without backgrounds.
+
+## Shared launch and scoring rules
+
+The gate imports only the published T80 return probability on M=2,v=0.6. The encounter and its two material clocks were simulated in B22. The new downstream fixture, independently prepared after a herald where specified, supplies its own dwell counts, speeds, measured weak parameters and thermal gaps. T89 and G152 consume the herald bit of every launch. They do not infer the actuator dynamics. All experiments use exhaustive probability calculations, double precision and no draws or fitting. Table rows exhaust the registered cases. The reader sees only output port, bit, flavour or Ramsey quadratures specified above. Hidden branch labels are used for verification.
+
+ℏ=1 in the dimensionless phase convention. Neutral-kaon splitting is provided directly in angular-frequency units. Speeds, time conversion and the thermal energy scale are inputs wherever used. The theory under test is sufficiency of the specified encounter records for predicting new readings. No claim is made here about deriving Lorentz symmetry, the weak Hamiltonian or an absolute distance scale.

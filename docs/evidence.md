@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · through T86 and G150 · 8 December 2026 (Eastern)**
+**Project research index · through T89 and G152 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -10,7 +10,7 @@ Project instructions for recovering experiments, preserving new results, and res
 
 ## Current handoff for the next run
 
-[Batch 24](B24.md). Transfer the two-record gauge clock to new loop sizes and couplings with an independently generated second event; test whether dynamical matter changes the calibration.
+[Batch 25](B25.md). Test a third material or decay standard on dwell distributions inferred from local events, and include the work of preparing the thermal tape and routing each herald.
 
 ## New experiments on event records, field response and causal growth
 
@@ -18,6 +18,11 @@ The **primary hypothesis is that time emerges from physical events**. Distance m
 
 | Experiment | Result | Reproduction |
 |---|---|---|
+| [T87 · Two material clocks on unresolved dwell records](../experiments/T87/result.md) | Two dwell ensembles matched the mean count and both quadratures of clock A to rounding. The clock B phasors at a mean of 20 ticks differed by 1.700267 on a scale of 0 to 2. | [Readings](../experiments/T87/observations.csv) · [Archive](../project/T87_experiment.zip) |
+| [T88 · Weak-flavour reading on matched first-clock ensembles](../experiments/T88/result.md) | The same two dwell ensembles gave converted neutral-kaon probabilities of 0.02271408 and 0.02265446 per launch, a difference of 0.00005962 with decay and mechanical misses included. | [Readings](../experiments/T88/observations.csv) · [Archive](../project/T88_experiment.zip) |
+| [T89 · Cost of recording a herald on one finite thermal bit](../experiments/T89/result.md) | At inverse temperature times gap equal to 2, resetting the memory placed 0.090313 gap units of heat into a finite bath bit. Its marginal blank error was 0.119203; 0.147981 nats of herald information moved to the bath. | [Readings](../experiments/T89/observations.csv) · [Archive](../project/T89_experiment.zip) |
+| [G151 · Two echo speeds separate distance from the dwell distribution](../experiments/G151/result.md) | Two echo speeds separated lengths 3 and 4 despite identical fast-probe observations. Adding two ticks only to the slower probe faked one extra unit of length. | [Readings](../experiments/G151/observations.csv) · [Archive](../project/G151_experiment.zip) |
+| [G152 · An old herald returns from a finite addressable tape](../experiments/G152/result.md) | A four-cell tape returned a record of the first herald on cycle five. The difference between the two tagged blank probabilities was +0.761594. | [Readings](../experiments/G152/observations.csv) · [Archive](../project/G152_experiment.zip) |
 | [T85 · A U(1) clock predicts SU(3) magnetic-loop readings](../experiments/T85/result.md) | After matching initial vacuum depletion, the U(1) and SU(3) magnetic-loop populations diverged by as much as 0.008057 on the registered first-crossing comparisons. | [Readings](../experiments/T85/observations.csv) · [Archive](../project/T85_experiment.zip) |
 | [T86 · Repeated readings challenge a one-number gauge clock](../experiments/T86/result.md) | A U(1) population of 0.94 accompanied SU(3) populations 0.939630 and 0.238585 on the first falling and rising crossings at magnetic coupling 0.75. A preceding reading identified the branch in that window. | [Readings](../experiments/T86/observations.csv) · [Archive](../project/T86_experiment.zip) |
 | [G148 · Local flux recovers transported charge on a dynamical ladder](../experiments/G148/result.md) | On a compact U(1) ladder, local electric flux recovered the transported charge distribution within 2.5×10⁻¹⁴. The largest measured probability away from the original site was 0.846977. | [Readings](../experiments/G148/observations.csv) · [Archive](../project/G148_experiment.zip) |
