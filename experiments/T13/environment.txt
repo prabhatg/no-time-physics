@@ -1,0 +1,9 @@
+Python 3.12.16 on Linux x86_64 glibc 2.41
+NumPy 2.3.5
+SciPy 1.17.0
+Matplotlib 3.10.8 with Agg backend
+OPENBLAS_NUM_THREADS=1
+OMP_NUM_THREADS=1
+Deterministic bounded optimization and spectral propagation; no stochastic seed.
+
+Exact existence and separation verifier: Python standard library. Optional graph-algebra supplements: Lean 4.19.0 and Z3 4.13.3.

@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · T07–T11 and G90 · 8 December 2026 (Eastern)**
+**Project research index · T16 and G90 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -12,6 +12,11 @@ The **primary hypothesis is that time emerges from physical events**. Distance m
 
 | Experiment | Result | Reproduction |
 |---|---|---|
+| [T16 · Event-selected full-state match](../experiments/T16/T16_result.md) | Two families have equal far-click probability and accepted source–A state, with a certified conditional source–B gap above 0.02867089. | [Code and data](../experiments/T16/) · [Archive](../project/T16_event_conditioned_marginal.zip) |
+| [T15 · First detection in the chain](../experiments/T15/T15_result.md) | Transferring the same T14 pair to first-click detection gave a far-fraction difference of 0.020930 and an A phase difference of 0.073930. The full A match failed. | [Code and data](../experiments/T15/) · [Archive](../project/T15_first_click_transfer.zip) |
+| [T14 · Complete local state at a fixed gate](../experiments/T14/T14_result.md) | The accepted source–A marginal and acceptance matched exactly. The B gap of 0.018070 missed the frozen 0.020 criterion while remaining provably nonzero. | [Code and data](../experiments/T14/) · [Archive](../project/T14_full_marginal.zip) |
+| [T13 · Three matched receiver readings](../experiments/T13/T13_result.md) | The same A phase (0.419072), A population (0.170576) and detection probability (0.728295) coexist with a certified B gap above 0.045560804978. The zero outcome of the three-outcome A analyzer still distinguishes the routes. | [Code and data](../experiments/T13/) · [Certificate](../experiments/T13/certificate/README.md) · [Archive](../project/T13_three_observable_match.zip) |
+| [T12 · Matched A at a fixed finite receiver](../experiments/T12/T12_result.md) | Two newly selected routes have exact conditional A = 1/5 and B separated by at least 0.028627592974. Rest-calibrated B was +0.297465 on both. Their A excitation and detection probabilities differ. | [Code and data](../experiments/T12/) · [Certificate](../experiments/T12/certificate/README.md) · [Archive](../project/T12_finite_receiver_rematch.zip) |
 | [T11 · Two readings from one arrival distribution](../experiments/T11/T11_result.md) | Uniform, separately run probes agreed on narrow gated exposures. Full-collection phase and population required a spread of exposures in the timed model. | [Code and data](../experiments/T11/) · [Archive](../project/T11_arrival_distributions.zip) |
 | [T10 · The weak-probe limit](../experiments/T10/T10_result.md) | At gate 12 both A exposures were 0.847908 ℏ/J. Moving B’s contact gave 0.707580 and 0.191901 ℏ/J. | [Code and data](../experiments/T10/) · [Archive](../project/T10_weak_contact_exposure.zip) |
 | [T09 · A coupling symmetry that makes the probes track](../experiments/T09/T09_result.md) | Proportional contacts give Q_B = 1.5 Q_A. One site broke the relation by +0.054293 on the repeated-contact route. Four frozen checks missed. | [Code and data](../experiments/T09/) · [Archive](../project/T09_common_contact_profile.zip) |
@@ -30,9 +35,9 @@ The **primary hypothesis is that time emerges from physical events**. Distance m
 | [T02 · Scalar propagation on an event order](../experiments/T02/T02_result.md) | The known causal-set Green function matched flat 1+1 ensemble benchmarks. Two six-event intervals with nine comparable pairs gave exact responses −1/4 and +1/8 at the same coupling. Higher-order relations mattered. | [Code and data](../experiments/T02/) · [Archive](../project/T02_causal_scalar.zip) |
 | [T03 · Causal growth across scales](../experiments/T03/T03_result.md) | A constant growth probability calibrated at 48 events failed both geometric transfers and predicted the wrong sign for both scalar probes at 108 events. | [Code and data](../experiments/T03/) · [Archive](../project/T03_causal_growth.zip) |
 
-[T07–T11 comparison and verification](T07-T11.md) · [Archive checksums](T07-T11_checksums.sha256)
+[T12–T16 comparison and replay](T12-T16.md) · [Five archive checksums](T12-T16_checksums.sha256) · [T07–T11 comparison and verification](T07-T11.md) · [T07–T11 archive checksums](T07-T11_checksums.sha256)
 
-**Next primary time test (T12).** Fix the finite receiver and its gate first. Use A alone to select two new route settings, lock the settings and B forecast, and score B. This distinguishes loss of the old pair from restoration of a single-valued relation on this receiver. Preserve A’s second quadrature and population to show which additional information a richer reader could use.
+**Next primary time test (T17).** Couple a local material register to contact encounters. Use it with A to predict B at a far first click on held-out routes. Fix its physical coupling, its readout and the prediction rule before scoring. Include unread-register and interaction-disabled controls so the record’s information and its back-action can be distinguished. The time scale in the underlying generator remains supplied.
 
 ## G86 · A downstream commit can survive a later reflection
 

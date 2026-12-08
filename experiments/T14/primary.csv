@@ -1,0 +1,13 @@
+case,test,value,relation,limit,passed
+R1,guarded_couplings,1,>=,1,1
+R1,A_phase_in_range,1,>=,1,1
+R1,A_population_in_range,1,>=,1,1
+R1,A_zero_in_range,1,>=,1,1
+R1,mass,0.74637930951653519,>=,0.10000000000000001,1
+R2,guarded_couplings,1,>=,1,1
+R2,A_phase_in_range,1,>=,1,1
+R2,A_population_in_range,1,>=,1,1
+R2,A_zero_in_range,1,>=,1,1
+R2,mass,0.74637930951653397,>=,0.10000000000000001,1
+pair,max_four_mismatch,3.3029134982598407e-15,<=,1e-10,1
+pair,B_gap,0.018069901155607859,>,0.02,0

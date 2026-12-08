@@ -6,7 +6,10 @@ This project tests whether time emerges from local events and material records. 
 - [Live evidence index](docs/evidence.md)
 - [Event, field and geometry experiments](docs/evidence.md#new-experiments-on-event-records-field-response-and-causal-growth)
 - [Reader overview](docs/overview.md)
-- [Five clock experiments, T07–T11](docs/T07-T11.md) · [Exact matched-route test](experiments/T07/T07_result.md) · [Latest experiment and replay](experiments/T11/README.md)
+- [T12–T16 batch report and replay](docs/T12-T16.md) · [Latest T16 result](experiments/T16/T16_result.md) · [Exact first-click bounds](experiments/T16/certificate/contraction.csv)
+- [T13 three-observable match](experiments/T13/T13_result.md) · [Exact bound](experiments/T13/certificate/contraction.csv) · [Replay](experiments/T13/README.md)
+- [T12 finite-receiver comparison](experiments/T12/T12_result.md) · [Exact crossing bounds](experiments/T12/certificate/bounds.csv) · [Replay](experiments/T12/README.md)
+- [Five clock experiments, T07–T11](docs/T07-T11.md) · [Exact matched-route test](experiments/T07/T07_result.md) · [T11 replay](experiments/T11/README.md)
 - [G86 report](experiments/G86/G86_result.md) and [replay instructions](experiments/G86/README.md)
 - [G85 report](experiments/G85/G85_result.md) and [replay instructions](experiments/G85/README.md)
 - [Project files](project/) and [import manifest](docs/import-manifest.json)
@@ -19,7 +22,7 @@ Run these commands from the repository root. See the experiment's environment.tx
 
 ```sh
 python3 tools/collateral.py verify
-for id in T07 T08 T09 T10 T11; do bash experiments/$id/replay.sh; done
+for id in T07 T08 T09 T10 T11 T12 T13 T14 T15 T16; do bash experiments/$id/replay.sh; done
 ```
 
 The manifest records the storage paths for every archive. For example, gentle_push_experiment.zip is stored as numbered parts. To recreate the verified original outside the checkout, run:

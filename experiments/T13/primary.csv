@@ -1,0 +1,11 @@
+case,test,value,relation,limit,passed
+R1,guarded_couplings,1,>=,1,1
+R1,A_phase_in_range,1,>=,1,1
+R1,A_population_in_range,1,>=,1,1
+R1,mass,0.72829534654592665,>=,0.10000000000000001,1
+R2,guarded_couplings,1,>=,1,1
+R2,A_phase_in_range,1,>=,1,1
+R2,A_population_in_range,1,>=,1,1
+R2,mass,0.72829534654592265,>=,0.10000000000000001,1
+pair,max_triple_mismatch,5.0515147620444623e-15,<=,1e-10,1
+pair,B_gap,0.045560804980224301,>,0.02,1
