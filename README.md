@@ -6,11 +6,12 @@ This project tests whether time emerges from local events and material records. 
 - [Live evidence index](docs/evidence.md)
 - [Event, field and geometry experiments](docs/evidence.md#new-experiments-on-event-records-field-response-and-causal-growth)
 - [Reader overview](docs/overview.md)
+- [Latest time experiment and replay](experiments/T06/README.md) · [T06 result](experiments/T06/T06_result.md)
 - [G86 report](experiments/G86/G86_result.md) and [replay instructions](experiments/G86/README.md)
 - [G85 report](experiments/G85/G85_result.md) and [replay instructions](experiments/G85/README.md)
 - [Project files](project/) and [import manifest](docs/import-manifest.json)
 
-The G86 import manifest lists 466 historical research artifacts, including 133 archives. The historical archive transfer is in progress. The latest experiment directories include their replay data. The G20 and G24 handoff packages include research records and updated checksum manifests. Project documents use repository links, and historical experiment archives retain their frozen evidence. The paper is on hold.
+The G86 import manifest lists 466 historical research artifacts, including 133 archives. All 466 manifest entries can be verified from a clean checkout. Large archives use numbered parts. The two public historical handoffs exclude the private manuscript. [Recovery record](docs/historical/import_completion.md) The latest experiment directories include their replay data. The G20 and G24 handoff packages include research records and updated checksum manifests. Project documents use repository links, and historical experiment archives retain their frozen evidence. The paper is on hold.
 
 ## Verify or reproduce
 
@@ -18,10 +19,10 @@ Run these commands from the repository root. See the experiment's environment.tx
 
 ```sh
 python3 tools/collateral.py verify
-bash experiments/G86/replay.sh
+bash experiments/T06/replay.sh
 ```
 
-The gentle_push_experiment.zip archive is stored as numbered parts because the original exceeds GitHub's regular file limit. To recreate the verified original outside the checkout, run:
+The manifest records the storage paths for every archive. For example, gentle_push_experiment.zip is stored as numbered parts. To recreate the verified original outside the checkout, run:
 
 ```sh
 python3 tools/collateral.py restore gentle_push_experiment.zip ../gentle_push_experiment.zip

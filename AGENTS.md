@@ -6,7 +6,7 @@ Study which clock readings, intervals, interactions and geometric responses can 
 
 ## Mission and scope
 
-Give priority to the hypothesis that time emerges from events. Distance may emerge as well; test it independently, and state when a clock experiment assumes a spatial network. Record which observations could falsify each proposed rule. Keep the paper on hold until the author resumes it. Commit experiment reports, source, data, figures and replay instructions to the public repository. Treat each as a separate hypothesis. A shared interval must be tested across different physical probes, scales and source configurations.
+Develop and test a candidate unified theory of physics in which time emerges from local physical events and their dependencies. The primary test is whether one dynamics predicts compatible readings from independently constructed clocks across held-out interactions and paths, without a fundamental elapsed-time input. Distance may also emerge. Test that hypothesis independently and identify any spatial geometry assumed in a time experiment. Keep the manuscript on hold. Publish each experiment’s source, protocol, data, figure, report and verified replay in the project’s public GitHub repository.
 
 ### What unification means in this project
 
@@ -41,7 +41,7 @@ The project has a reader-facing overview. [Website overview draft](project/websi
 - Before scoring, record the candidate rule, observable, controls, held-out cases, parameters, units, seeds or deterministic enumeration, failure threshold and established-physics benchmark. Label exploratory follow-ups and preserve the primary score.
 - Include a positive response and a counterexample when the observable permits both. A silent model can pass a null test. Use an independent analytical, numerical or refinement check appropriate to the claim. Preserve failed predictions, solver failures that affect interpretation, and the data needed to inspect them.
 - For gravity, identify what fixes the physical interval scale, how matter changes the geometry, and which probes share a coupling. Specify dimension, signature, boundary data, and any metric, slicing, transport or field equations supplied as inputs. Distinguish a flat Euclidean compatibility check, a weak-field observable, linearized spin-two dynamics and nonlinear Lorentzian Einstein dynamics.
-- Keep results in the project. External literature may supply a benchmark. Do not send project material to external parties.
+- Publish the research collateral in the designated public GitHub repository. Keep the manuscript and historical copies of it private.
 
 ## Preserving the theory and results
 

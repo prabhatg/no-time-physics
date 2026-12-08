@@ -1,10 +1,10 @@
 # Physics without fundamental time
 
-**Project research index · current research and history through G86 · 7 December 2026 (Eastern)**
+**Project research index · T06 and G90 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
-Project instructions for recovering experiments, preserving new results, and resuming the research are in [AGENTS.md](../project/AGENTS.md).
+Project instructions for recovering experiments, preserving new results, and resuming the research are in [AGENTS.md](../AGENTS.md).
 
 ## New experiments on event records, field response and causal growth
 
@@ -12,6 +12,7 @@ The **primary hypothesis is that time emerges from physical events**. Distance m
 
 | Experiment | Result | Reproduction |
 |---|---|---|
+| [T06 · A finite carrier at reunion](../experiments/T06/T06_result.md) | Adding one empty site changed the two source-relative phase readings from +0.32108 and +0.32795 to +0.18172 and +0.11979. Conventional timed propagation gave the same full collected state. | [Code and data](../experiments/T06/) · [Archive](../project/T06_finite_carrier_reunion.zip) |
 | [T05 · Preparing clock correlations locally](../experiments/T05/T05_result.md) | Starting from an energy-product state, two calibrated contacts generated 90.61% and 59.19% clock-conditioned signal contrast. Reversing contact order gave 78.08% and zero. A pulse model agrees at resonance; a detuned wait is observable. | [Code and data](../experiments/T05/) · [Archive](../project/T05_local_clock_preparation.zip) |
 | [G90 · Clock readings at reunion](../experiments/G90/G90_result.md) | At 0.6c a modeled light clock counted 10 at home and 8 on the traveler. A second, massive clock counted 12 and 9. A competing massive-clock law matched rest calibration and gave a different held-out moving reading. The causal joins and affine null rails were supplied. | [Code and data](../experiments/G90/) · [Archive](../project/G90_reunion_join.zip) |
 | [T04 · A clock inside a stationary quantum state](../experiments/T04/T04_result.md) | Identical one-clock states and the same sharp total energy gave 89.06% conditional fringe visibility with coherent preparation and zero after dephasing. Adding one energy level restored a previously invisible unit-gap reading in a second clock. A standard time-dependent description matched the conditional signal. | [Code and data](../experiments/T04/) · [Archive](../project/T04_stationary_clock.zip) |
@@ -24,7 +25,7 @@ The **primary hypothesis is that time emerges from physical events**. Distance m
 | [T02 · Scalar propagation on an event order](../experiments/T02/T02_result.md) | The known causal-set Green function matched flat 1+1 ensemble benchmarks. Two six-event intervals with nine comparable pairs gave exact responses −1/4 and +1/8 at the same coupling. Higher-order relations mattered. | [Code and data](../experiments/T02/) · [Archive](../project/T02_causal_scalar.zip) |
 | [T03 · Causal growth across scales](../experiments/T03/T03_result.md) | A constant growth probability calibrated at 48 events failed both geometric transfers and predicted the wrong sign for both scalar probes at 108 events. | [Code and data](../experiments/T03/) · [Archive](../project/T03_causal_growth.zip) |
 
-**Next primary time test.** Close the remaining link between T05 and G90: let a finite material source supply both the encounter sequence and the phase reference. Require the same local law to predict two clock readings at a held-out reunion and specify a conventional-clock control that can falsify any claimed difference. The G90 null rails and T05 ordered contact word remain supplied.
+**Next primary time test.** After separate rest calibrations, use the first probe to infer an interval and predict the second probe on held-out routes. Search for a pair matched on A and separated on B. Test whether that comparison survives in a finite reversible receiver. T06 assumes a graph, quantum Hamiltonian and absorbing port.
 
 ## G86 · A downstream commit can survive a later reflection
 
@@ -481,7 +482,7 @@ Two comparisons limit the gravitational interpretation. A calibrated orientation
 
 The emitter reconstructed the leading long-wavelength quadrupole source from modeled local kinetic, binding and surface stresses in four binaries, two extended self-gravitating dust clouds and two active elastic materials. Independent mass moments evaluated each reconstruction. In the dust clouds, kinetic transport alone missed by 84.1% and 92.7%. Including gravitational stress and measured traction gave relative RMS errors below 2.03 × 10⁻⁹. In the detector suite, one frozen expectation missed. Removing the binary surface term changed the projected strain by at most 0.9038% against a predicted value above 1%. Local clocks required calibration as well. Two tagged pulses aligned a pair of affine source clocks with a receiver, while undetected clock curvature caused a 10.78% waveform error.
 
-Two conservative rotating pairs had identical, vanishing summed stress histories as their separation varied. The modeled signal attained its maximum at half a wavelength and vanished at one wavelength. This excludes a finite-wavelength source rule based on the simultaneous sum alone. The mechanical time and length scales, Newtonian or elastic binding, and the weak retarded propagation and detector law were prescribed. The source evolved without radiation reaction. A fresh replay reproduced 122 file hashes and all 332 decision outcomes, including the missed prediction. [G35 report](../project/local_stress_G35.md) · [Results figure](../project/figure_g35.png) · [Frozen comparison](../project/G35_preregistration.md) · [Code, data and replay](../project/G35_local_stress.zip).
+Two conservative rotating pairs had identical, vanishing summed stress histories as their separation varied. The modeled signal attained its maximum at half a wavelength and vanished at one wavelength. This excludes a finite-wavelength source rule based on the simultaneous sum alone. The mechanical time and length scales, Newtonian or elastic binding, and the weak retarded propagation and detector law were prescribed. The source evolved without radiation reaction. A fresh replay reproduced 122 file hashes and all 332 decision outcomes, including the missed prediction. [G35 report](../project/local_stress_G35.md) · [Results figure](../project/figure_g35.png) · [Frozen comparison](../project/G35_preregistration.md) · [Code, data and replay](../project/G35_local_stress.zip.parts/).
 
 **G36 question, now tested.** Can a reciprocal spatially resolved matter–wave interaction preserve finite-wavelength interference and account for energy and angular momentum exchanged with the source? Freeze a change of separation, test an incoming pulse against a one-way source and check the material, field and boundary balances. Track separately the input clock and distance scales, probe coupling and the open 3+1 Einstein dynamics.
 
@@ -543,7 +544,7 @@ After one pressureless-mass calibration, the archived G06 spin-two operator fixe
 
 [Final synthesis and open problems](../project/final_synthesis.md)
 
-Two Coulomb species on 15 source paths passed all six clock, release, optical and rod comparisons when the kinetic, potential and optical coefficients were generated from the imposed weak-GR spatial scale. Uniform scaling and a half-strength spatial factor each gave 0/30 joint passes, although rods and radar agreed. Breaking the kinetic scaling also gave 0/30. This is a compatibility benchmark; the choice of spatial scale remains an input. the held paper · the held paper · [G25 report](../project/kinetic_response_G25.md) · [G25 protocol, data and code](../project/G25_kinetic_response.zip) · [Prior reproducibility bundle](../project/physics_project_handoff_G24.zip).
+Two Coulomb species on 15 source paths passed all six clock, release, optical and rod comparisons when the kinetic, potential and optical coefficients were generated from the imposed weak-GR spatial scale. Uniform scaling and a half-strength spatial factor each gave 0/30 joint passes, although rods and radar agreed. Breaking the kinetic scaling also gave 0/30. This is a compatibility benchmark; the choice of spatial scale remains an input. the held paper · the held paper · [G25 report](../project/kinetic_response_G25.md) · [G25 protocol, data and code](../project/G25_kinetic_response.zip) · [Prior reproducibility bundle](../project/physics_project_handoff_G24.zip.parts/).
 
 **G25 question taken up in G26.** Can local dynamics predict the ratio between the energy and spatial response before a clock, ruler or gravity benchmark is used to choose it? Evaluate a second binding law, a new source configuration and full detector energetics. Derivation of matter-sourced nonlinear Lorentzian Einstein dynamics in 3+1 dimensions remains open.
 
@@ -700,7 +701,7 @@ The partner readout reached 99% quiet capture on 1/9 finite-mirror configuration
 - the held paper derives the order-only identifiability bound, reviews exact conserving quantum dynamics and compares physical clock readings.
 - [Previous control-pulse experiment](../project/pulse_area_control_report.md) and [reproducible control-pulse experiment](../project/pulse_area_control_experiment.zip) cover four local control contacts, actual motion, finite reserves, branch records and finite waveforms.
 - [Verification catalog](../project/physics_evidence_catalog.zip) includes stable file identities, versions, byte sizes, SHA-256 digests, archived member hashes and independent replays.
-- [Historical reconstruction supplement](../project/historical_reproduction_supplement.zip) preserves 67 additional distinct files, including four early model scripts and their associated figures where available. Its manifest maps all 1,842 nonempty earlier scientific working paths examined to matching archived bytes.
+- [Historical reconstruction supplement](../project/historical_reproduction_supplement.zip.parts/) preserves 67 additional distinct files, including four early model scripts and their associated figures where available. Its manifest maps all 1,842 nonempty earlier scientific working paths examined to matching archived bytes.
 
 ## Results that should survive any rewrite of the paper
 
@@ -741,28 +742,28 @@ The entries below cover 45 historical experiment packages and the two subsequent
 
 - [Recoiling trap with two co-located clocks](../project/recoil_clock_experiment.zip)
 - [Multiple local readouts of one recoiling quantum clock](../project/recoil_readout_check.zip)
-- [A closed recoil trip for two event-based clocks](../project/closed_clock_trip.zip)
-- [Longer coasts, recoil and local conservation](../project/coast_recoil_experiment.zip)
+- [A closed recoil trip for two event-based clocks](../project/closed_clock_trip.zip.parts/)
+- [Longer coasts, recoil and local conservation](../project/coast_recoil_experiment.zip.parts/)
 - [Electric backreaction on an event lattice](../project/electric_backreaction_experiment.zip)
 - [Two clocks carried by a bound field](../project/bound_field_clock_experiment.zip)
-- [Clocks that push back on their carrier](../project/reciprocal_clock_backreaction.zip)
+- [Clocks that push back on their carrier](../project/reciprocal_clock_backreaction.zip.parts/)
 - [Joint recurrence of a wall and a quantum field](../project/joint_clock_recurrence.zip)
 - [Does a weaker excitation make a better matter clock?](../project/weak_excitation_clock_experiment.zip)
-- [A local matter detector that rejects the static zero mode](../project/local_mode_detector_experiment.zip)
-- [Does the push start the clock?](../project/single_level_matched_coast.zip)
+- [A local matter detector that rejects the static zero mode](../project/local_mode_detector_experiment.zip.parts/)
+- [Does the push start the clock?](../project/single_level_matched_coast.zip.parts/)
 - [Accelerating a single-level clock gently to 0.8c](../project/gentle_push_experiment.zip.parts)
-- [A ticking two-level clock on a round trip to 0.8c](../project/gentle_roundtrip_experiment.zip)
+- [A ticking two-level clock on a round trip to 0.8c](../project/gentle_roundtrip_experiment.zip.parts/)
 - [What does the clock at home read at reunion?](../project/reunion_event_counts.zip)
 
 ### Irregular networks, matter and interval standards
 
 - [Predicting the reunion ratio from an irregular event network](../project/irregular_event_reunion_experiment.zip)
 - [A two-level matter clock on irregular causal edges](../project/local_matter_clock_experiment.zip)
-- [A self-binding pair of clock sites on an irregular event network](../project/self_binding_clock_experiment.zip)
+- [A self-binding pair of clock sites on an irregular event network](../project/self_binding_clock_experiment.zip.parts/)
 - [Does a moving clock keep its rate when conserved quanta take different routes?](../project/quantum_medium_reunion_experiment.zip)
 - [How gently must a moving clock turn?](../project/turnaround_sweep_experiment.zip)
-- [Can a faster material bond keep pace with light during a 0.8c reversal?](../project/fast_bond_experiment.zip)
-- [A packet-driven clock through a 0.8c reversal](../project/packet_collision_clock_experiment.zip)
+- [Can a faster material bond keep pace with light during a 0.8c reversal?](../project/fast_bond_experiment.zip.parts/)
+- [A packet-driven clock through a 0.8c reversal](../project/packet_collision_clock_experiment.zip.parts/)
 - [Electrical binding of an event clock through a 0.8c reversal](../project/electric_material_clock_experiment.zip)
 - [Can a vibration of charged matter keep pace with light?](../project/intrinsic_vibration_clock_experiment.zip)
 - [Can charged layers keep an uncorrected vibration clock in step with light?](../project/finite_charge_layer_clock_experiment.zip)
@@ -774,13 +775,13 @@ The entries below cover 45 historical experiment packages and the two subsequent
 
 - [Can finite, recoiling emitters establish a common event density?](../project/recoiling_emitter_experiment.zip)
 - [A cavity width selected by local charge balance](../project/charge_bound_emitter_experiment.zip)
-- [Can a mobile charged material recover its density and keep a clock calibration?](../project/mobile_charge_material_experiment.zip)
+- [Can a mobile charged material recover its density and keep a clock calibration?](../project/mobile_charge_material_experiment.zip.parts/)
 - [Thermal light trapped in a clock reference](../project/thermal_reabsorption_experiment.zip)
 - [Can matter decide when to release a clock signal?](../project/local_release_experiment.zip)
 - [Opposite pulses from one recoiling clock reference](../project/opposite_pulse_experiment.zip)
 - [Measuring an emitter’s path through a radiation-pressure kick](../project/impulse_path_experiment.zip)
 - [Can a recoiling clock decide when to report its own motion?](../project/surprise_push_experiment.zip)
-- [A clock with a finite-mass recoil sensor](../project/finite_sensor_experiment.zip)
-- [Can a two-level absorber read a recoiling clock?](../project/two_level_absorber_experiment.zip)
+- [A clock with a finite-mass recoil sensor](../project/finite_sensor_experiment.zip.parts/)
+- [Can a two-level absorber read a recoiling clock?](../project/two_level_absorber_experiment.zip.parts/)
 - [A finite control pulse for a recoiling clock detector](../project/pulse_area_control_experiment.zip)
 - [Sources, raw data and certificates](../project/source_wave_experiment.zip) — finite quantum source, paired recoil and receiver addressing.

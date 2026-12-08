@@ -6,7 +6,7 @@ Study which clock readings, intervals, interactions and geometric responses can 
 
 ## Mission and scope
 
-Study whether time and distance can emerge from physical interactions. Keep the paper on hold until the author resumes it. Commit experiment reports, source, data, figures and replay instructions to the public repository. Treat each as a separate hypothesis. A shared interval must be tested across different physical probes, scales and source configurations.
+Develop and test a candidate unified theory of physics in which time emerges from local physical events and their dependencies. The primary test is whether one dynamics predicts compatible readings from independently constructed clocks across held-out interactions and paths, without a fundamental elapsed-time input. Distance may also emerge. Test that hypothesis independently and identify any spatial geometry assumed in a time experiment. Keep the manuscript on hold. Publish each experiment’s source, protocol, data, figure, report and verified replay in the project’s public GitHub repository.
 
 ### What unification means in this project
 
@@ -30,7 +30,7 @@ The project has a reader-facing overview. [Website overview draft](website/overv
 
 ## Starting or resuming work
 
-1. Open the current evidence index in the repository. It identifies the latest completed experiment, its report and archive, and the next unresolved comparison. Prefer its current contents over a checkpoint number quoted in chat. [physics_research_index.md](physics_research_index.md)
+1. Open the current evidence index in the repository. It identifies the latest completed experiment, its report and archive, and the next unresolved comparison. Prefer its current contents over a checkpoint number quoted in chat. [live evidence index](../docs/evidence.md)
 2. Read the checkpoint report for the theory, assumptions, equations, limitations and reproduction map. Trace quantitative claims to the experiment that measured them.
 3. For clock, readout and matter work, start with the pulse-area report and archive, then follow the indexed finite-source and mirror studies. Preserve their distinctions between ideal single-gate capture, simulated detector performance and full accelerated-lap reconstruction. [pulse_area_control_report.md](pulse_area_control_report.md) · [pulse_area_control_experiment.zip](pulse_area_control_experiment.zip)
 4. If the working directory has expired, recover the selected archive into a fresh directory. Verify its manifest and run its documented checks. If the index is missing, use the newest versioned index, scan for later checkpoint reports and archives, and rebuild the current index from verified files. The older evidence catalog supports recovery of earlier experiments. [physics_evidence_catalog.zip](physics_evidence_catalog.zip)
@@ -41,7 +41,7 @@ The project has a reader-facing overview. [Website overview draft](website/overv
 - Before scoring, record the candidate rule, observable, controls, held-out cases, parameters, units, seeds or deterministic enumeration, failure threshold and established-physics benchmark. Label exploratory follow-ups and preserve the primary score.
 - Include a positive response and a counterexample when the observable permits both. A silent model can pass a null test. Use an independent analytical, numerical or refinement check appropriate to the claim. Preserve failed predictions, solver failures that affect interpretation, and the data needed to inspect them.
 - For gravity, identify what fixes the physical interval scale, how matter changes the geometry, and which probes share a coupling. Specify dimension, signature, boundary data, and any metric, slicing, transport or field equations supplied as inputs. Distinguish a flat Euclidean compatibility check, a weak-field observable, linearized spin-two dynamics and nonlinear Lorentzian Einstein dynamics.
-- Keep results in the project. External literature may supply a benchmark. Do not send project material to external parties.
+- Publish the research collateral in the designated public GitHub repository. Keep the manuscript and historical copies of it private.
 
 ## Preserving the theory and results
 
