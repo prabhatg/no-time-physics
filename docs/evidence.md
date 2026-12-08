@@ -8,10 +8,12 @@ Project instructions for recovering experiments, preserving new results, and res
 
 ## New experiments on event records, field response and causal growth
 
-The working hypothesis treats **both time and distance as emergent properties**. Experiments distinguish what a reader can infer from event records, what structure the generator supplies, and whether the same law predicts held-out observables. The paper is on hold.
+The **primary hypothesis is that time emerges from physical events**. Distance may also emerge and is tested independently. Experiments distinguish what a reader can infer from event records, what structure the generator supplies, and whether the same law predicts held-out observables. The paper is on hold.
 
 | Experiment | Result | Reproduction |
 |---|---|---|
+| [G89 · Material latency and extent](../experiments/G89/G89_result.md) | Two differently responding probes distinguished different link counts in a calibrated medium. Three links plus four waits and four links plus two waits gave identical complete count and phase data when the endpoint material mimicked transit. | [Code and data](../experiments/G89/) · [Archive](../project/G89_operational_extent.zip) |
+| [D01 · Timelike and spacelike intervals](../experiments/D01/D01_result.md) | One calibration recovered both kinds of interval in homogeneous flat 1+1 simulations. At the highest event density, time RMS error was 1.50–3.30% and space RMS error was 2.56–4.24%. A density deformation preserved all records and changed both true intervals from .2800 to .2095. | [Code and data](../experiments/D01/) · [Archive](../project/D01_joint_intervals.zip) |
 | [G88 · Material exchanges and clocks](../experiments/G88/G88_result.md) | Fixed-strength exchanges predicted the retained receipt when external duration varied. A clock driven only by duration failed; a time-dependent pulse model reproduced the event rule. A shared blind spot could fool both counters. | [Code and data](../experiments/G88/) · [Archive](../project/G88_material_exchange_clock.zip) |
 | [G87 · Port acknowledgment](../experiments/G87/G87_result.md) | A marker erased itself on recrossing. A finite receiver retained a false final-port receipt on 6.029% of reference launches and 12.049% of held-out launches at the primary gate. | [Code and data](../experiments/G87/) · [Archive](../project/G87_port_acknowledgment.zip) |
 | [T01 · A spectral clock probe](../experiments/T01/T01_result.md) | Equal event counts and weak-clock delays hid different finite-strength port probabilities. The held-out values were 25.52% and 88.44%. A single-interval description predicted 51.55% for both. | [Code and data](../experiments/T01/) · [Archive](../project/T01_resonant_routes.zip) |

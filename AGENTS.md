@@ -6,7 +6,7 @@ Study which clock readings, intervals, interactions and geometric responses can 
 
 ## Mission and scope
 
-Treat time and distance as separately testable emergent properties of events. Record which assumptions are needed to reconstruct each and which observations could falsify the proposed rule. Keep the paper on hold until the author resumes it. Commit experiment reports, source, data, figures and replay instructions to the public repository. Treat each as a separate hypothesis. A shared interval must be tested across different physical probes, scales and source configurations.
+Give priority to the hypothesis that time emerges from events. Distance may emerge as well; test it independently, and state when a clock experiment assumes a spatial network. Record which observations could falsify each proposed rule. Keep the paper on hold until the author resumes it. Commit experiment reports, source, data, figures and replay instructions to the public repository. Treat each as a separate hypothesis. A shared interval must be tested across different physical probes, scales and source configurations.
 
 ### What unification means in this project
 

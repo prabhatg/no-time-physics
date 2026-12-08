@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-This project tests which physical readings can be predicted from local events and material records. Each experiment identifies the clocks, spatial structure and physical laws still supplied by its simulator.
+This project tests whether time emerges from local events and material records. Distance may also emerge and is a separate research question. Each experiment identifies the clocks, spatial structure and physical laws still supplied by its simulator.
 
 - [Research goal](RESEARCH_GOAL.md)
 - [Live evidence index](docs/evidence.md)

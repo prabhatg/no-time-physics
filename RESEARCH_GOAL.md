@@ -1,6 +1,6 @@
 # Research goal
 
-Test whether a common dynamics of local events can generate both temporal and spatial measurements and the interactions of matter. Treat both time and distance as emergent. Keep the scientific paper on hold. The public repository is the home of the research record. Scheduled runs have been canceled.
+The primary hypothesis is that time emerges from physical events. Seek a common dynamics for matter and its interactions in which independent clocks acquire compatible readings without a fundamental time parameter. Distance may also emerge. Treat that as a separate, open hypothesis and allow a supplied spatial structure when testing the time hypothesis. Keep the scientific paper on hold. The public repository is the home of the research record. Scheduled runs have been canceled.
 
 ## What would count as progress
 
