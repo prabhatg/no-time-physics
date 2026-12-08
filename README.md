@@ -5,6 +5,7 @@ This project tests whether time emerges from local events and material records. 
 - [Research goal](RESEARCH_GOAL.md)
 - [Live evidence index](docs/evidence.md)
 - [Physics areas tested with the finite actuator](docs/physics-areas.md)
+- [Two clocks through an autonomous scattering contact](docs/B23.md) · [Five experiment archives](docs/B23_checksums.sha256)
 - [From redistributed energy to gravity and clock readings](docs/B22.md) · [Five verified experiment archives](docs/B22_checksums.sha256)
 - [Recoil, proper-time readings and operational distance](docs/B21.md) · [Five verified experiment archives](docs/B21_checksums.sha256)
 - [Photons paying for a mechanical reversal](docs/B20.md) · [Five verified experiment archives](docs/B20_checksums.sha256)

@@ -1,0 +1,11 @@
+{
+  "experiment": "T84",
+  "protocol_commit": "30bc50c51910c164e96c2892a04174e7f1490bd8",
+  "protocol_commit_utc": "2026-12-08T12:27:27-05:00",
+  "checkpoint_commit": "be898b8773c880d43cf33f07edfeabce65cb8de5",
+  "checkpoint_commit_utc": "2026-12-08T12:31:48-05:00",
+  "supplemental_replays": [
+    "packet"
+  ],
+  "scope": "The preregistration branch freezes the protocol and any explicitly archived input files. The checkpoint branch records the completed implementation and outputs. Commit dates are recorded by the host clock."
+}

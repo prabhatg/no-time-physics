@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · through T81 and G145 · 8 December 2026 (Eastern)**
+**Project research index · through T84 and G147 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -10,7 +10,7 @@ Project instructions for recovering experiments, preserving new results, and res
 
 ## Current handoff for the next run
 
-[Batch 22](B22.md). Build an autonomous local actuator that lets both clocks tick during contact, includes the controller and support in the conserved source, and predicts reunion error, return yield and a signed ranging or field reading on the same held-out preparation. Keep the 0.01 bound, strong/weak standards and independent distance tests.
+[Batch 23](B23.md). Resolve both exit ports and control energy-dependent detection in a finite home-to-contact-to-home flight. Preserve the weak-coupling control and the strong-coupling failure.
 
 ## New experiments on event records, field response and causal growth
 
@@ -18,6 +18,11 @@ The **primary hypothesis is that time emerges from physical events**. Distance m
 
 | Experiment | Result | Reproduction |
 |---|---|---|
+| [T82 · An autonomous contact exchanges stored energy and returns a finite carrier](../experiments/T82/result.md) | An autonomous contact returned 0.126220 of launches and transmitted 0.873780. Switching between the four clock-energy preparations changed the return probability from 0.106113 to 0.147920. | [Readings](../experiments/T82/observations.csv) · [Archive](../project/T82_experiment.zip) |
+| [T83 · Can one excess interval predict two continuously running materials?](../experiments/T83/result.md) | The weak-probe contact interval transferred to A with complex error 0.003791 and to B with error 0.034996. The single-interval criterion failed for B. | [Readings](../experiments/T83/observations.csv) · [Archive](../project/T83_experiment.zip) |
+| [T84 · Does the exchange fringe and each material meet the reunion bound?](../experiments/T84/result.md) | The relative fringe missed by 0.017083. A finite packet gave A, B and exchange errors of 0.003792, 0.034990 and 0.017081. All three passed when contact sensitivity was reduced to 0.03. | [Readings](../experiments/T84/observations.csv) · [Archive](../project/T84_experiment.zip) |
+| [G146 · Signed source from a mobile support, controller and store](../experiments/G146/result.md) | Across all launches, energy changes at the two collection stations were −0.0140872 and +0.0140872. A downstream Newtonian field gave signed midpoint acceleration +0.000225395 in fixture units. | [Readings](../experiments/G146/observations.csv) · [Archive](../project/G146_experiment.zip) |
+| [G147 · Which two reflection records can determine range?](../experiments/G147/result.md) | Two calibrated carrier phases recovered all four registered line lengths within 6×10⁻¹⁵ length units. Ignoring the contact phase biased the range by +0.201806; a phase lag linear in wave number remains indistinguishable from extra length. | [Readings](../experiments/G147/observations.csv) · [Archive](../project/G147_experiment.zip) |
 | [G145 · Redistributed energy in two relativistic shells](../experiments/G145/result.md) | In the compact shell benchmark at G=0.12, M=2 and v=0.6, the central lapse rose from 0.529150 to 0.584438. Exterior mass stayed 5.5. Proper radial length between shells changed by −0.116777; supporting the chosen ADM redistribution changed the summed proper shell masses by −0.174547. | [Readings](../experiments/G145/observations.csv) · [Archive](../project/G145_experiment.zip) |
 | [T81 · A heralded source and a mean field give different fringes](../experiments/T81/result.md) | At M=1, v=0.4 and interrogation duration 1200, the successful and missed source records gave ensemble fringe visibility 0.045800. A deterministic source equal to the mean predicted 1. This distinguishes a classical mixture from a mean-field prescription in this model. | [Readings](../experiments/T81/observations.csv) · [Archive](../project/T81_experiment.zip) |
 | [G144 · Optical path delay from the same energy transfer](../experiments/G144/result.md) | At M=2, v=0.6 and impact 0.6, the two optical paths differed by +0.027830 time units per herald. Omitting the spatial-metric perturbation halved the predicted shift. A separate cosmological fixture matched the endpoint redshift of two expansion histories while yielding different comoving distances. | [Readings](../experiments/G144/observations.csv) · [Archive](../project/G144_experiment.zip) |

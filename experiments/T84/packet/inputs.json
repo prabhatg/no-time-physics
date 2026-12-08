@@ -1,0 +1,15 @@
+{
+  "parent_case_source": "../inputs/cases.json",
+  "held": {"k": 1.08, "g": 0.7, "eta": 0.4},
+  "weak": {"k": 1.08, "g": 0.7, "eta": 0.03},
+  "no_rate_contrast": {"k": 1.08, "g": 0.7, "eta": 0.0},
+  "Jc": 1.0, "Js": 0.3, "controller_gap": 0.16, "store_gap": 0.28,
+  "V00": 0.35, "V11": -0.15, "clock_gaps": [0.2, 0.65],
+  "packet_density_position_sigmas": [8, 24],
+  "initial_center": -195, "end_site": 880, "guard_halfwidth": 24,
+  "late_times": [205, 220], "energy_differentiation_step": 0.00001,
+  "scattering_quadrature_order": 128, "quadrature_halfwidth_sigmas": 8,
+  "bound_reunion": 0.01, "bound_oracle": 0.000002,
+  "bound_norm": 0.0000000002, "bound_guard": 0.000002,
+  "bound_edge_probability": 0.000000001, "outer_edge_strip": 36
+}
