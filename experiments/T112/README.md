@@ -1,0 +1,7 @@
+# Reproduce the experiment
+
+From a clean extraction, run `bash replay.sh`. Python 3.12 and NumPy 2.3.5 were used. The high-precision simulation is deterministic. Text tables round numeric fields to 13 significant digits. The replay on the reference installation reproduces all listed tables and figure bytes. On a different BLAS or Python, compare probabilities/numerical scores to 2e-10 absolute and all bin eligibility/pass decisions exactly. The physical threshold is separately 0.01.
+
+The first history revision fixes the plan, held generator, estimator, evaluator and scoring. The second contains numeric forecasts made with only short-route records and the launch command visible. A separate later revision adds measurements and scores. To run the forecast by itself, give an empty directory only `common.py`, `predict.py`, `short-records.json`, `plan.json` and `id.txt`, and execute `python3 predict.py` there. There is no fit against the held specimens.
+
+Read [the protocol](protocol.md) and [result](result.md). The two large CSV files ending in .gz use ordinary gzip. Run `gzip -cd forecast.csv.gz` or `gzip -cd measurements.csv.gz`. Time rows are end-labeled half-slots. The three complex numerators (x_mass and y_mass) are unconditional per-launch quadrature weights. Divide by the home weight for each conditional reading. For the independent rod, the evaluator table contains contacted layers instead. All launch probabilities are ideal ensemble values, with no random sample or confidence interval.

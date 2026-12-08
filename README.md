@@ -7,6 +7,7 @@ This project tests whether time emerges from local events and material records. 
 - [Theory checkpoint through B30](docs/theory-after-B30.md) · [Earlier theory checkpoint through B26](docs/theory-after-B26.md)
 - [Live evidence index](docs/evidence.md)
 - [Physics areas, measurements and open questions](docs/physics-areas.md)
+- [An encounter starts the detector while both material clocks run](docs/B35.md) · [Five experiment archives](docs/B35_checksums.sha256)
 - [The same stopping counter reads a held irregular event graph](docs/B34.md) · [Five experiment archives](docs/B34_checksums.sha256)
 - [What a weak clock reads after a physical detector selects its sample](docs/B33.md) · [Five experiment archives](docs/B33_checksums.sha256)
 - [Which color spectra predict a later clock or a spatial winding?](docs/B32.md) · [Five experiment archives](docs/B32_checksums.sha256)

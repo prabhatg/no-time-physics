@@ -2,7 +2,7 @@
 
 B numbers identify five-experiment publication batches in this repository. A T or G number identifies an individual experiment, its protocol, its simulated readings and its archive. B1 grouped T27, G91, T28, G92 and G93. B2 grouped T29, G94, T30, G95 and T31. A forecast produced in T28 carried over to a different instrument in G93. Grouping the runs preserved both the shared prediction and the separate tests. [B1 results](B1_T27-G93.md) · [B1 forecast history](B1_T27-G93_history.md) · [B2 results](B2_T29-T31.md) · [B2 forecast history](B2_T29-T31_history.md)
 
-The checksum lists for B1–B34 contain 170 distinct experiment archives. Their identifiers exhaust T27–T111 and G91–G175, with 85 in each range. All 170 SHA-256 digests matched in the continuity audit. Each of the 20 B31–B34 archives also passed a clean-extraction replay against its frozen protocol and completed data. From the repository root, `sha256sum --quiet -c docs/B*_checksums.sha256` repeats the archive verification. Each five-experiment total counts a checkpoint once. A supporting proof, a new solver for the same case or a fresh archive replay belongs to its parent checkpoint. [First checksum list](B1_T27-G93_checksums.sha256) · [Thirty-fourth checksum list](B34_checksums.sha256) · [Evidence index](evidence.md)
+The B1–B35 checksum lists cover 175 distinct experiments, T27–T114 and G91–G177. The 170 earlier B1–B34 archive digests were rechecked at the B34 checkpoint. B35 onward includes a per-archive record of fresh extraction, history verification and output regeneration. From the repository root, `sha256sum --quiet -c docs/B*_checksums.sha256` checks the complete archive series. [First batch](B1_T27-G93.md) · [Latest batch](B35.md) · [Live index](evidence.md)
 
 | Batches | Questions developed | Selected handoffs |
 |---|---|---|
@@ -12,6 +12,7 @@ The checksum lists for B1–B34 contain 170 distinct experiment archives. Their 
 | B23–B26 | Which differences survive when both clocks run through contact? What independent records distinguish gauge motion, a material extent or a cosmological expansion history? | [Autonomous contact](B23.md) · [Gauge dynamics and material distance](B24.md) · [Weak flavours and records](B25.md) · [Cosmological clock and ruler](B26.md) |
 | B27–B30 | What can a finite home detector, a moving colour charge, a finite dissipative counter or an order-only ruler predict across sectors? | [Home detector](B27.md) · [Dynamical gauge matter](B28.md) · [Stopping records and transport](B29.md) · [Local order and spatial ambiguities](B30.md) |
 | B31–B34 | What survives when a finite stopping clock selects a detector, a colour spectrum is transferred to a larger ring, or a calibrated reader is placed on an irregular graph? | [Finite home interrogation](B31.md) · [Colour spectra and string energy](B32.md) · [Weak probes and reversible records](B33.md) · [Irregular graphs, radar and retarded flux](B34.md) |
+| B35 | Can a local return arm a detector and make two material clock readings predictable on an unseen route? | [Five experiments](B35.md) · [Replays](replay/B35.jsonl) |
 
 ## Earlier labels that matter for continuity
 

@@ -1,6 +1,10 @@
 # Physics areas, measurements and supplied laws
 
-## Current results through T111 and G175
+## B35 · An encounter starts the detector while both material clocks run
+
+The detector's causal link to the carrier changed its selected material phases at an unchanged trigger-time distribution. A separate rod read six and seven placements. The clock model assumes calibrated material spectra and phase advances. The spatial test assumes a reversible bond relation and a placement unit. [Methods, readings and assumptions](B35.md)
+
+## Through T111 and G175
 
 | Area | Measurement across the new batches | Open question |
 |---|---|---|

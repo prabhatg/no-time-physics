@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · through T111 and G175 · 8 December 2026 (Eastern)**
+**Project research index · through T114 and G177 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -10,7 +10,21 @@ Project instructions for recovering experiments, preserving new results, and res
 
 ## Current handoff for the next run
 
-[Batch 34](B34.md). Test an encounter-activated detector alongside the independent counter on two held networks. Freeze an inference of route weights based only on local calibration records. Require joint prediction of capture, blank, timeout, conditional clock quadratures and an independently read spatial separation. [Theory through B34](theory-after-B34.md) · [B-series history](B-series-status.md)
+[Batch 35](B35.md). Measure a pair of contiguous modules from the home station, then freeze a forecast for fresh routes. Keep the detector active during the clock evolution and retain a competing join rule that matches the added calibration. [Theory through B34](theory-after-B34.md) · [B-series history](B-series-status.md)
+
+## B35 · An encounter starts the detector while both material clocks run
+
+At the home station, the carrier’s first entry arms a finite counter. The carrier can leave and re-enter while the two clocks and counter keep running. Single-module records correctly predicted both clocks and their exchange in all 69 eligible half-unit bins on the two-module route. On the three-module route, all four outcome probabilities met the 0.01 tolerance while 175 of 195 clock readings failed it.
+
+| Experiment | Held result | Reproduce |
+|---|---|---|
+| [T112 · Two material clocks at an encounter-activated detector](../experiments/T112/result.md) | The worst three-module clock error was 0.480991. The pooled errors for the doublet, exchange dimer and their relative reading were 0.001572, 0.306930 and 0.305144. | [Files](../experiments/T112/README.md) · [ZIP](../project/T112_experiment.zip) |
+| [T113 · Independent counter with the same stopping-time distribution](../experiments/T113/result.md) | Trigger-time probabilities were identical in every bin. On the three-module route the independent reader captured 0.179408 of all launches at home, compared with 0.206348 for encounter activation. | [Files](../experiments/T113/README.md) · [ZIP](../project/T113_experiment.zip) |
+| [T114 · Redrawing the transport state at each join](../experiments/T114/result.md) | The unchanged clock forecast passed all 195 eligible three-module readings after the intervention. With the original joins it failed 175. | [Files](../experiments/T114/README.md) · [ZIP](../project/T114_experiment.zip) |
+| [G176 · Work, reset and missed home entries](../experiments/G176/result.md) | The three-module encounter detector used 4.410290 pointer-gap units of cycle work per launch. Its reset discharged 4.179128 units. It missed 3.998483 home entries per launch. | [Files](../experiments/G176/README.md) · [ZIP](../project/G176_experiment.zip) |
+| [G177 · Independent reversible rod placements](../experiments/G177/result.md) | Multiplying the short specimen's three placements by the requested module count gave six and nine. Traversing the two held bond networks measured six and seven. | [Files](../experiments/G177/README.md) · [ZIP](../project/G177_experiment.zip) |
+
+[Archive checksums](B35_checksums.sha256) · [Clean replay and history checks](replay/B35.jsonl) · [Verification program](replay/verify_archive.py)
 
 ## New experiments on event records, field response and causal growth
 
