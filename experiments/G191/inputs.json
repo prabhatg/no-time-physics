@@ -1,0 +1,64 @@
+{
+  "id": "G191",
+  "title": "Work and rejected strokes of a finite reversible actuator",
+  "conditions": {
+    "stroke": {
+      "initial": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        -1
+      ],
+      "word": [
+        "S01",
+        "C02",
+        "C13",
+        "S01",
+        "C04",
+        "C15",
+        "S01",
+        "C02",
+        "C13",
+        "S01",
+        "C25",
+        "S01"
+      ]
+    },
+    "brake": {
+      "initial": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        -1
+      ],
+      "word": [
+        "S01",
+        "C04",
+        "C15",
+        "S01",
+        "C02",
+        "C13",
+        "S01",
+        "C02",
+        "C13",
+        "S01",
+        "C40",
+        "C51",
+        "S01"
+      ]
+    }
+  },
+  "models": [
+    "symmetric",
+    "unlimited",
+    "iid"
+  ],
+  "worlds": [
+    "symmetric",
+    "skewed"
+  ]
+}

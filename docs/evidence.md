@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · through T126 and G190 · 8 December 2026 (Eastern)**
+**Project research index · through T129 and G192 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -10,7 +10,21 @@ Project instructions for recovering experiments, preserving new results, and res
 
 ## Current handoff for the next run
 
-[Batch 40](B40.md). Choose the shortest new intervention that distinguishes candidate source histories, then transfer it to instruments with different response laws. Test whether the probes themselves perturb the next material contact. [Theory through B38](theory-after-B38.md) · [B-series history](B-series-status.md)
+[Batch 41](B41.md). Make the next contact depend on the recoil and remaining source energy. Test whether two independent clock laws predict the record at the next physical reunion and whether the finite receiver changes its own subsequent acceptance. [Theory through B38](theory-after-B38.md) · [B-series history](B-series-status.md)
+
+## B41 · Clock readings from ordered recoils and finite energy exchanges
+
+Two recoil populations agree on all one- and two-contact probabilities. The clock simulator evolves on ordered local impulses without a coordinate-time increment. Changing the order of two disjoint contacts preserves both clocks. Interchanging two contacts on the same material can change both readings even though the number of events is identical.
+
+| Experiment | Held result | Reproduce |
+|---|---|---|
+| [T127 · Two materials read a sequence of local impulses](../experiments/T127/result.md) | Pair-matched recoil sources produced rotor readings 0.062765 apart. A common forecast must miss one by at least 0.031383. The symmetric fit passed six of six readings in its source and failed five of six in the skewed source. | [Files](../experiments/T127/README.md) · [ZIP](../project/T127_experiment.zip) |
+| [T128 · Reordering disjoint and overlapping contacts](../experiments/T128/result.md) | Disjoint exchanges gave identical clock records. Reordering overlapping contacts shifted the rotor by 0.062528, the other clock by 0.034204 and their exchange by 0.026983. | [Files](../experiments/T128/README.md) · [ZIP](../project/T128_experiment.zip) |
+| [T129 · The first locally accumulated impulse that triggers readout](../experiments/T129/result.md) | On the skewed material, the pair-calibrated symmetric model failed six of 21 outcome probabilities and two of 18 eligible clock readings. | [Files](../experiments/T129/README.md) · [ZIP](../project/T129_experiment.zip) |
+| [G191 · Finite work supply and blocked strokes](../experiments/G191/result.md) | The source missed 0.756832 strokes per launch and delivered 0.414214 rest-energy units. An unlimited-source forecast predicted zero blocked strokes and 0.562496 units. | [Files](../experiments/G191/README.md) · [ZIP](../project/G191_experiment.zip) |
+| [G192 · A finite thermal receiver can return energy to the gas](../experiments/G192/result.md) | The loaded receiver lost 0.093486 rest-energy units. A one-way receiver predicted a gain of 0.221550. With source work 0.669694, the gas gained 0.763180. | [Files](../experiments/G192/README.md) · [ZIP](../project/G192_experiment.zip) |
+
+[Archive checksums](B41_checksums.sha256) · [Clean replay and history checks](replay/B41.jsonl) · [Verification program](replay/verify_archive.py)
 
 ## B40 · Using the same short-contact calibration across matter, fields and particle probes
 

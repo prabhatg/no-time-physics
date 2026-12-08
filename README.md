@@ -7,6 +7,7 @@ This project tests whether time emerges from local events and material records. 
 - [Theory checkpoint through B34](docs/theory-after-B34.md) · [Theory checkpoint through B30](docs/theory-after-B30.md) · [Earlier theory checkpoint through B26](docs/theory-after-B26.md)
 - [Live evidence index](docs/evidence.md)
 - [Physics areas, measurements and open questions](docs/physics-areas.md)
+- [Clock readings from ordered recoils and finite energy exchanges](docs/B41.md) · [Five experiment archives](docs/B41_checksums.sha256)
 - [Using the same short-contact calibration across matter, fields and particle probes](docs/B40.md) · [Five experiment archives](docs/B40_checksums.sha256)
 - [How much clock memory can a home observer recover?](docs/B39.md) · [Five experiment archives](docs/B39_checksums.sha256)
 - [A shared redshift calibration tested with clocks, echoes, rods and massive probes](docs/B38.md) · [Five experiment archives](docs/B38_checksums.sha256)

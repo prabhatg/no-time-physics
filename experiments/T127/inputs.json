@@ -1,0 +1,58 @@
+{
+  "id": "T127",
+  "title": "Two clock materials record contact impulses",
+  "conditions": {
+    "braid": {
+      "initial": [
+        1,
+        -1,
+        0,
+        0,
+        1,
+        -1
+      ],
+      "word": [
+        "C01",
+        "C23",
+        "C02",
+        "C14",
+        "C03",
+        "C25",
+        "C01",
+        "C34",
+        "C04"
+      ]
+    },
+    "return": {
+      "initial": [
+        0,
+        1,
+        -1,
+        -1,
+        1,
+        0
+      ],
+      "word": [
+        "C02",
+        "C14",
+        "C21",
+        "C03",
+        "C05",
+        "C24",
+        "C01",
+        "C35",
+        "C03",
+        "C05"
+      ]
+    }
+  },
+  "models": [
+    "symmetric",
+    "skewed",
+    "iid"
+  ],
+  "worlds": [
+    "symmetric",
+    "skewed"
+  ]
+}

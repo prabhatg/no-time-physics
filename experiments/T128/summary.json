@@ -1,0 +1,36 @@
+{
+ "MC_max_unconditional_error": 0.005215395761560982,
+ "calibration": {
+  "block_SE_mu": 0.0008141526818051511,
+  "block_SE_pair": 0.0010066910102716415,
+  "covariance": 0.08949646410474088,
+  "mu": 0.4996147155761719,
+  "pair": 0.339111328125
+ },
+ "exact_record_law_difference": 2.7755575615628914e-17,
+ "worlds": {
+  "symmetric": {
+   "iid": {
+    "case": "overlap_changed",
+    "comparisons": 9,
+    "largest": 0.08063298358552132,
+    "observable": "A",
+    "outside": 7
+   },
+   "spectator": {
+    "case": "disjoint_first",
+    "comparisons": 9,
+    "largest": 1.1733259993880867,
+    "observable": "A",
+    "outside": 9
+   },
+   "symmetric": {
+    "case": "overlap_changed",
+    "comparisons": 9,
+    "largest": 0.0008570731390727082,
+    "observable": "A",
+    "outside": 0
+   }
+  }
+ }
+}

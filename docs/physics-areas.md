@@ -1,5 +1,9 @@
 # Physics areas, measurements and supplied laws
 
+## B41 · Clock readings from ordered recoils and finite energy exchanges
+
+Ordered local exchanges evolve two distinct clock states without an elapsed-time variable. A shared microscopic contact affects the clocks, battery and thermal receiver. A finite receiver can emit energy into the gas. The contact rule and energy law remain physical inputs. [Methods, readings and assumptions](B41.md)
+
 ## B40 · Using the same short-contact calibration across matter, fields and particle probes
 
 The same fitted three-contact source model drives quantum clocks, electromagnetic propagation, two coupled gauge loops and a near/far flavour instrument. A lossy inference of higher source moments and finite calibration uncertainty both matter. A separate electrical readout inferred the correlation that defeated B39. [Cross-batch test](theory/B40-clock-line/README.md) · [Plasma and condensed-matter response](theory/B40-charged-medium/README.md) [Methods, readings and assumptions](B40.md)

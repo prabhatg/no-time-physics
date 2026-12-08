@@ -1,0 +1,59 @@
+{
+ "MC_max_unconditional_error": 0.003007902392389461,
+ "calibration": {
+  "block_SE_mu": 0.0008141526818051511,
+  "block_SE_pair": 0.0010066910102716415,
+  "covariance": 0.08949646410474088,
+  "mu": 0.4996147155761719,
+  "pair": 0.339111328125
+ },
+ "exact_record_law_difference": 2.7755575615628914e-17,
+ "worlds": {
+  "skewed": {
+   "iid": {
+    "case": "load",
+    "comparisons": 8,
+    "largest": 0.06941755428805335,
+    "observable": "Q",
+    "outside": 5
+   },
+   "one_way": {
+    "case": "load",
+    "comparisons": 8,
+    "largest": 0.31039350373968333,
+    "observable": "Q",
+    "outside": 8
+   },
+   "symmetric": {
+    "case": "return",
+    "comparisons": 8,
+    "largest": 0.038057839000159244,
+    "observable": "final_kinetic",
+    "outside": 4
+   }
+  },
+  "symmetric": {
+   "iid": {
+    "case": "load",
+    "comparisons": 8,
+    "largest": 0.07405998223008814,
+    "observable": "Q",
+    "outside": 6
+   },
+   "one_way": {
+    "case": "load",
+    "comparisons": 8,
+    "largest": 0.3150359316817182,
+    "observable": "Q",
+    "outside": 8
+   },
+   "symmetric": {
+    "case": "load",
+    "comparisons": 8,
+    "largest": 0.0006757793092976305,
+    "observable": "W",
+    "outside": 0
+   }
+  }
+ }
+}

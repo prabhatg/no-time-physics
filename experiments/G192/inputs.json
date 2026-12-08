@@ -1,0 +1,63 @@
+{
+  "id": "G192",
+  "title": "Heat returned by a finite thermal receiver",
+  "conditions": {
+    "load": {
+      "initial": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        -1
+      ],
+      "word": [
+        "S01",
+        "C02",
+        "C13",
+        "H23",
+        "S01",
+        "C23",
+        "C01",
+        "H23",
+        "C02",
+        "C13",
+        "S01",
+        "H23"
+      ]
+    },
+    "return": {
+      "initial": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        -1
+      ],
+      "word": [
+        "H23",
+        "S01",
+        "C02",
+        "C13",
+        "H23",
+        "C12",
+        "C03",
+        "S01",
+        "H23",
+        "C02",
+        "C13",
+        "S01"
+      ]
+    }
+  },
+  "models": [
+    "symmetric",
+    "one_way",
+    "iid"
+  ],
+  "worlds": [
+    "symmetric",
+    "skewed"
+  ]
+}
