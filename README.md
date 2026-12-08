@@ -4,6 +4,8 @@ This project tests whether time emerges from local events and material records. 
 
 - [Research goal](RESEARCH_GOAL.md)
 - [Live evidence index](docs/evidence.md)
+- [Quantum exchange between a source, mediator and receiver](docs/B7.md) · [Five verified experiment archives](docs/B7_checksums.sha256)
+- [Where quantum physics enters](docs/quantum-evidence.md)
 - [Event, field and geometry experiments](docs/evidence.md#new-experiments-on-event-records-field-response-and-causal-growth)
 - [Local energy, field response and charge](docs/B3.md) · [Five verified experiment archives](docs/B3_checksums.sha256)
 - [Fields, acceleration and operational intervals](docs/B4.md) · [Five verified experiment archives](docs/B4_checksums.sha256)

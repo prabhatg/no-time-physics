@@ -1,0 +1,22 @@
+{
+  "g": 0.8,
+  "h": 0.6,
+  "epsilon": 2.0,
+  "Ks": 0.125,
+  "Kr": 0.25,
+  "source_p_case": "normal",
+  "cuts_pi": [
+    0,
+    0.25,
+    0.5,
+    1,
+    2
+  ],
+  "phases": [
+    "plus",
+    "minus",
+    "quadrature",
+    "marked"
+  ],
+  "control": "real_SM"
+}

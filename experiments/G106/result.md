@@ -1,0 +1,14 @@
+# G106 · One transferred excitation controls a clock and an optical echo
+
+T42’s receiver controlled both a circulating clock and the optical path of an outgoing and returning signal. At the π transfer cut with the rail label read in its energy-degenerate Z basis, the mean clock period was **16.56192 A ticks** and the mean echo took **18.27648 A ticks**. Pairing the two records gave **−11.21455964 A ticks²** of covariance. Two independent samplers with the identical individual distributions gave zero. The mean-source model with independently added matched noise also gave zero. A shared classical rail label reproduces the entire Z joint record.
+
+| Receiver analysis at π | Mean clock period | Mean optical echo | Covariance |
+|---|---:|---:|---:|
+| Z, either sign of the coherent source | 16.56192 | 18.27648 | −11.21456 |
+| X, positive coherent source | 17.46593 | 12.85245 | −3.51327 |
+| X, negative coherent source | 14.82847 | 28.67715 | +1.44936 |
+| X, source with its phase marked | 16.14720 | 20.76480 | −11.46618 |
+
+The baseline period and echo were 12 and 18 A ticks. A pulse launched at A stamp 12 returned from the mirror at stamps 30, 24 or 42 for no delivery, rail 0 or rail 1. In the same cases the ring finished its circuit at stamps 24, 30 or 27. No-launch rejection was applied: all three branches contribute. G92’s measured six-tick one-tile round trip sets a three-tick hop. Internal stages and guide lengths for each switch position are specified physical input. T42’s copied receiver density predicted each result. The independent evaluator propagated the source anew, rotated the receiver basis and walked the clock and light around their selected routes. The complementary X and Y settings distinguish a coherent transfer from the frozen diagonal-source rival; an alternative carrying a coherent classical wave amplitude merits a separate test. [Branch arrival stamps](routes.csv) · [Full joint distributions](joint_bins.csv) · [Assumptions](protocol.md)
+
+Source, mobile mediator and receiver recoil momenta at π were −0.9216, zero and +0.9216. Isolating these sites at the selected cuts gave zero mean switching work within numerical precision. The clock token and two oppositely directed optical replicas retain one and two energy units respectively under the assumed permutations. Each fixed end mirror receives the opposite impulse of its counterpart. Ideal stationary supports do zero work and the model gives the timing memory degenerate levels. Preparing, powering and resetting a physical detector, and the motion of finite-mass mirrors, lie outside that ledger. The circuit uses an engineered routing response to a quantum carrier. A gravitational source equation and an emergent time scale remain open. [Probe ledger](probe_budget.csv) · [Independent measurements](observations.csv) · [Controls](checks.csv)

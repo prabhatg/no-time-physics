@@ -1,5 +1,7 @@
 # Where the G-series stands
 
+Batch 7 covers [G106](../experiments/G106/result.md), [G107](../experiments/G107/result.md). [Quantum exchange between a source, mediator and receiver](B7.md)
+
 G-series results in this checkpoint include [G103](../experiments/G103/result.md), [G104](../experiments/G104/result.md), [G105](../experiments/G105/result.md). [Geometry, spin and joint source readings](B6.md)
 
 G-series results in this checkpoint include [G101](../experiments/G101/result.md), [G102](../experiments/G102/result.md). [Many-body clocks, heat flow and records](B5.md)

@@ -1,0 +1,25 @@
+{
+  "cuts": [
+    0.5,
+    1
+  ],
+  "phase_labels": [
+    "plus",
+    "minus",
+    "marked"
+  ],
+  "modes": [
+    "unrecorded",
+    "record",
+    "erase_clock",
+    "erase_echo",
+    "erase_both",
+    "copy_then_erase",
+    "uncompute_copy_and_both"
+  ],
+  "phase_scan": [
+    0,
+    0.5,
+    1
+  ]
+}
