@@ -7,6 +7,7 @@ This project tests whether time emerges from local events and material records. 
 - [Earlier theory checkpoint through B26](docs/theory-after-B26.md)
 - [Live evidence index](docs/evidence.md)
 - [Physics areas, measurements and open questions](docs/physics-areas.md)
+- [Which color spectra predict a later clock or a spatial winding?](docs/B32.md) · [Five experiment archives](docs/B32_checksums.sha256)
 - [A finite counter operates the clock detector](docs/B31.md) · [Five experiment archives](docs/B31_checksums.sha256)
 - [Order, reading and spacelike separation on locally grown graphs](docs/B30.md) · [Five experiment archives](docs/B30_checksums.sha256)
 - [A finite stopping clock probes weak decay, thermal work and transport](docs/B29.md) · [Five experiment archives](docs/B29_checksums.sha256)

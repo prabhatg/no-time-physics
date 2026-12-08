@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · through T104 and G167 · 8 December 2026 (Eastern)**
+**Project research index · through T106 and G170 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -10,7 +10,7 @@ Project instructions for recovering experiments, preserving new results, and res
 
 ## Current handoff for the next run
 
-[Batch 31](B31.md). Couple the counter activation to a local encounter before its final step and predict a new detector's state-resolved bins without recalibrating on the held route. Retain the independent stopping-law instrument as the null model.
+[Batch 32](B32.md). Use an independently measurable second spectral weight to forecast clock revival on a new ring; test how the result changes when the field probe and reference share dynamical back-action.
 
 ## New experiments on event records, field response and causal growth
 
@@ -18,6 +18,11 @@ The **primary hypothesis is that time emerges from physical events**. Distance m
 
 | Experiment | Result | Reproduction |
 |---|---|---|
+| [T105 · Can a single-link calibration predict larger-ring meson lines?](../experiments/T105/result.md) | On a three-site SU(3) ring the first visible meson gap was 0.998529. A static scalar string with the same one-link electric scale predicted 1.190630. | [Readings](../experiments/T105/observations.csv) · [Archive](../project/T105_experiment.zip) |
+| [T106 · Does the lowest color line suffice for a clock prediction?](../experiments/T106/result.md) | On five sites, two positive three-line spectra matched the first gap and an early return yet predicted late returns of 0.056144 and 0.145424. The full color evolution gave 0.365394. | [Readings](../experiments/T106/observations.csv) · [Archive](../project/T106_experiment.zip) |
+| [G168 · Static color-string energy at several separations](../experiments/G168/result.md) | Pinning quark and antiquark opposite each other on a six-link ring cost 1.339291 in the magnetic ground state, compared with the zero-magnetic three-link cost of 1.5. | [Readings](../experiments/G168/observations.csv) · [Archive](../project/G168_experiment.zip) |
+| [G169 · Which remote charge detectors see a shortest-path flux fringe?](../experiments/G169/result.md) | The first possible transfer moment at the antipode changed by +0.630021 on a four-link ring and +0.395097 on a six-link ring when the flux phase reversed. The other earliest remote arrivals were insensitive. | [Readings](../experiments/G169/observations.csv) · [Archive](../project/G169_experiment.zip) |
+| [G170 · Winding spectroscopy estimates the number of links without a clock](../experiments/G170/result.md) | The first phase-sensitive mixed moments recovered circumferences of 3, 4, 5 and 6 hops. Doubling the embedding's link lengths preserved those moments. | [Readings](../experiments/G170/observations.csv) · [Archive](../project/G170_experiment.zip) |
 | [T102 · A battery-driven stopping counter interrogates two return ports](../experiments/T102/result.md) | The battery triggered one readout on 99.4068% of held launches. Home, bypass, triggered blank and no trigger by the deadline accounted for 0.29211%, 1.56469%, 97.55002% and 0.59318% of starts. | [Readings](../experiments/T102/observations.csv) · [Archive](../project/T102_experiment.zip) |
 | [T103 · Can a dark calibration transfer across a longer flight?](../experiments/T103/result.md) | A dark calibration from the shorter route missed the longer route's pooled A, B and exchange phases by 0.031095, 0.190590 and 0.108083. It assigned no home mass to 11 of 58 eligible arrival bins. | [Readings](../experiments/T103/observations.csv) · [Archive](../project/T103_experiment.zip) |
 | [T104 · Clock selection and bin-resolved phase in the autonomous detector](../experiments/T104/result.md) | A dark calibration on the actual route passed for weak contact. At held contact its pooled errors were 0.016109, 0.025907 and 0.026895; B and the exchange also missed the 0.01 per-bin bound. | [Readings](../experiments/T104/observations.csv) · [Archive](../project/T104_experiment.zip) |
