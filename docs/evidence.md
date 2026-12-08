@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · through T69 and G132 · 8 December 2026 (Eastern)**
+**Project research index · through T71 and G135 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -8,7 +8,7 @@ Project instructions for recovering experiments, preserving new results, and res
 
 ## Current handoff for the next run
 
-[Batch 17](B17.md). Let two coherent routes rejoin. Test which source, arm and sink readings distinguish an interference zero from a missing connection.
+[Batch 18](B18.md). Replace the ideal band-preserving turnaround gate with a finite recoiling actuator. Freeze its rest calibration, count work and missed returns, and test whether both materials meet the same 0.01 complex-error bound at reunion. Compare to the sudden and ideal-steering controls from T64.
 
 ## New experiments on event records, field response and causal growth
 
@@ -16,6 +16,11 @@ The **primary hypothesis is that time emerges from physical events**. Distance m
 
 | Experiment | Result | Reproduction |
 |---|---|---|
+| [G135 · Can a local probe distinguish a dark loop from a cut?](../experiments/G135/result.md) | A head launch gave zero sink probability for both a connected half-flux loop and a physically cut sink. At t=1 an upper-arm launch gave 0.487841 in the intact loop and zero in the cut circuit. The local preparation distinguished two rigs with identical head-to-sink records. | [Readings](../experiments/G135/observations.csv) · [Archive](../project/G135_experiment.zip) |
+| [T71 · A finite path marker opens a dark return](../experiments/T71/result.md) | A π marker rotation raised the dark-loop sink probability to 0.443433 at t=π/2. The joint sink and X-plus marker probability was zero to numerical precision; X-minus accounted for the full 0.443433. Both quantities are per launch. | [Readings](../experiments/T71/observations.csv) · [Archive](../project/T71_experiment.zip) |
+| [G134 · A local arm energy breaks a dark return](../experiments/G134/result.md) | At loop phase π and t=π/2 a shift of either +2 or −2 on the upper arm gave sink probability 0.385335. At zero shift the sink stayed dark. The chosen port probability detected detuning but did not determine its sign. | [Readings](../experiments/G134/observations.csv) · [Archive](../project/G134_experiment.zip) |
+| [T70 · Clock gates in opposite order on two arms](../experiments/T70/result.md) | Two π rotations about X and Y applied in opposite orders yielded opposite clock amplitudes. At t=π/2 their graph had zero sink probability to numerical precision. Omitting the X rotation restored unit probability. | [Readings](../experiments/T70/observations.csv) · [Archive](../project/T70_experiment.zip) |
+| [G133 · Interference can hide a connected return path](../experiments/G133/result.md) | At t=π/2 the sink received unit probability at zero loop phase. At phase π it received zero to numerical precision despite unchanged edges and hop magnitudes. The excitation remained at the head and arms. | [Readings](../experiments/G133/observations.csv) · [Archive](../project/G133_experiment.zip) |
 | [T69 · A material-dependent local delay changes a clock reading](../experiments/T69/result.md) | A local B-only shift of two hopping units produced an antisymmetric endpoint click on 0.066750 of launches at t=π. Joint delivery was 0.861158, giving conditional antisymmetric probability 0.077512. With zero shift the antisymmetric port was dark. | [Readings](../experiments/T69/observations.csv) · [Archive](../project/T69_experiment.zip) |
 | [G132 · A weak local bond reduces successful clock delivery](../experiments/G132/result.md) | Cutting the center bond removed all endpoint clicks, including at the ideal transfer time. With a nonzero weak bond, the conditional register fidelity stayed at one to numerical precision even as successful deliveries fell. Conditional fidelity has no value at zero yield. | [Readings](../experiments/G132/observations.csv) · [Archive](../project/G132_experiment.zip) |
 | [T68 · Undoing a clock gate versus recording the return](../experiments/T68/result.md) | With two sites per leg and phase increment 0.7, applying inverse gates on the return gave bright probability 1. Advancing the clock on the return gave 0.028889 with the same number of sites and unit delivery. The return interaction determines whether the clock remembers elapsed phase. | [Readings](../experiments/T68/observations.csv) · [Archive](../project/T68_experiment.zip) |
