@@ -2,7 +2,7 @@
 
 B numbers identify five-experiment publication batches in this repository. A T or G number identifies an individual experiment, its protocol, its simulated readings and its archive. B1 grouped T27, G91, T28, G92 and G93. B2 grouped T29, G94, T30, G95 and T31. A forecast produced in T28 carried over to a different instrument in G93. Grouping the runs preserved both the shared prediction and the separate tests. [B1 results](B1_T27-G93.md) · [B1 forecast history](B1_T27-G93_history.md) · [B2 results](B2_T29-T31.md) · [B2 forecast history](B2_T29-T31_history.md)
 
-The B1–B59 checksum lists cover 295 distinct experiments, T27–T174 and G91–G237. The 170 earlier B1–B34 archive digests were rechecked at the B34 checkpoint. B35 onward includes a per-archive record of fresh extraction, history verification and output regeneration. From the repository root, `sha256sum --quiet -c docs/B*_checksums.sha256` checks the complete archive series. [First batch](B1_T27-G93.md) · [Latest batch](B59.md) · [Live index](evidence.md)
+The B1–B60 checksum lists cover 300 distinct experiments, T27–T176 and G91–G240. The 170 earlier B1–B34 archive digests were rechecked at the B34 checkpoint. B35 onward includes a per-archive record of fresh extraction, history verification and output regeneration. From the repository root, `sha256sum --quiet -c docs/B*_checksums.sha256` checks the complete archive series. [First batch](B1_T27-G93.md) · [Latest batch](B60.md) · [Live index](evidence.md)
 
 | Batches | Questions developed | Selected handoffs |
 |---|---|---|
@@ -37,6 +37,7 @@ The B1–B59 checksum lists cover 295 distinct experiments, T27–T174 and G91�
 | B57 | Can local carrier encounters determine which dock is served, when the source releases energy and what two clocks read during the wait? | [Five experiments](B57.md) · [Replays](replay/B57.jsonl) |
 | B58 | Can independently metered action predict a different material’s clocks and heat? | [Five experiments](B58.md) · [Replays](replay/B58.jsonl) |
 | B59 | Can measured boundary traffic and a finite local piston clock predict another clock, an atom fringe and a spatial reading? | [Five experiments](B59.md) · [Replays](replay/B59.jsonl) |
+| B60 | Which local cyclic phase differences survive the averaging in a physically selected clock or particle measurement? | [Five experiments](B60.md) · [Replays](replay/B60.jsonl) |
 
 ## Earlier labels that matter for continuity
 

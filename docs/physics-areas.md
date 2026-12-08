@@ -1,5 +1,9 @@
 # Physics areas, measurements and supplied laws
 
+## B60 · A held bank setting resolves a phase that the larger circuits average away
+
+One bank calibration predicts selected clock pairs, work and heat export, electric work, colour singlet returns and flavour loss. A local phase difference survives in the isolated instrument while its effect on these full-network readings falls below the reunion tolerance. [Methods, readings and assumptions](B60.md)
+
 ## B59 · Signed work and heat at a receiving radius predict material clocks and an atom fringe
 
 Two side sensors and a central meter distinguish outgoing work from returning energy and separate finite receiver occupancy from source dissipation. A clock-and-displacement record reconstructs trajectories conditionally, while a separately frozen physical transport model predicts their full ensemble in advance. [Methods, readings and assumptions](B59.md)

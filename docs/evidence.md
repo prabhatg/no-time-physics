@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · through T174 and G237 · 8 December 2026 (Eastern)**
+**Project research index · through T176 and G240 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -10,7 +10,21 @@ Project instructions for recovering experiments, preserving new results, and res
 
 ## Current handoff for the next run
 
-[Batch 59](B59.md). Measure or model the transport law on a separate path, then vary an unseen thermal contact or finite relay delay while requiring the same pre-launch prediction of both reunion clocks and the full atom fringe. Test whether a coarser local record can still separate states with equal final signed energy and different histories. [Theory through B58](theory-after-B58.md) · [B-series history](B-series-status.md)
+[Batch 60](B60.md). Place the fourth-balance meter on a single middle link of a larger network and retain its joint arrival and clock record. Freeze a prediction for a second unused balance and compare local and pooled readings under both slope branches and localized resonances. [Theory through B58](theory-after-B58.md) · [B-series history](B-series-status.md)
+
+## B60 · A held bank setting resolves a phase that the larger circuits average away
+
+The same two battery-funded paths measured the cyclic flux response at pre-transfer balances Q=2, 5, 6 and 9. On the declared phase branch the fitted threshold step was 0.628840 ± 0.001722 rad and the slope above it was −0.0795830 ± 0.0006607 rad per half-gap unit. A held Q=8 interferometer distinguished a smooth ramp from a local resonance. On two larger networks of crossed paths, each model nevertheless passed all 852 registered readings even when the other law generated the data.
+
+| Experiment | Held result | Reproduce |
+|---|---|---|
+| [T175 · Two clock materials on crossed charge paths](../experiments/T175/result.md) | Both generating models passed 120/120 circuit readings. The classical locked-phase tests remained compatible in all eight locked ensembles and excluded all eight cyclic-susceptible ensembles. | [Files](../experiments/T175/README.md) · [ZIP](../project/T175_experiment.zip) |
+| [T176 · Clock readings conditioned on exported work and heat](../experiments/T176/result.md) | The matching models passed 252/252 readings. A blind reset gave identical work- and heat-conditioned clock means. The Z-coupled release separated the six-path dimer quadratures while preserving the total home capture. | [Files](../experiments/T176/README.md) · [ZIP](../project/T176_experiment.zip) |
+| [G238 · A work receiver and four heat cells across a finite boundary](../experiments/G238/result.md) | All 216 matched readings passed, as did every registered rival on these sharp-bank circuit controls. Swapping the reset couplings interchanged work and heat export, 0.07116 and 0.02033 gap per launch on the six-path ramp circuit, at the same retained latch energy 0.01017. | [Files](../experiments/G238/README.md) · [ZIP](../project/G238_experiment.zip) |
+| [G239 · A colour singlet after two layers of physical recombination](../experiments/G239/result.md) | All 144 matched readings passed. On the six-path ramp circuit the active noncommuting and commuting-axis controls returned home singlet masses 0.01182 and 0.02692 at the same reported home yield. | [Files](../experiments/G239/README.md) · [ZIP](../project/G239_experiment.zip) |
+| [G240 · Flavour conversion and absolute losses in a crossed-path medium](../experiments/G240/result.md) | All 120 matched readings passed. Matter and vacuum home conversion fractions were 0.19356 and 0.40228 on the six-path ramp circuit, with absolute converted masses 0.01412 and 0.02975. | [Files](../experiments/G240/README.md) · [ZIP](../project/G240_experiment.zip) |
+
+[Archive checksums](B60_checksums.sha256) · [Clean replay and history checks](replay/B60.jsonl) · [Verification program](replay/verify_archive.py)
 
 ## B59 · Signed work and heat at a receiving radius predict material clocks and an atom fringe
 
