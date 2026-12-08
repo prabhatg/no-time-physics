@@ -4,6 +4,7 @@ This project tests whether time emerges from local events and material records. 
 
 - [Research goal](RESEARCH_GOAL.md)
 - [Live evidence index](docs/evidence.md)
+- [Finite recoil, work and clock reunion](docs/B19.md) · [Five verified experiment archives](docs/B19_checksums.sha256)
 - [What two coherent return routes reveal](docs/B18.md) · [Five verified experiment archives](docs/B18_checksums.sha256)
 - [Autonomous transport of a pair of clock readings](docs/B17.md) · [Five verified experiment archives](docs/B17_checksums.sha256)
 - [Finite clock faces as ranging instruments](docs/B16.md) · [Five verified experiment archives](docs/B16_checksums.sha256)

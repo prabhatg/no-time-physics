@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · through T71 and G135 · 8 December 2026 (Eastern)**
+**Project research index · through T74 and G137 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -8,7 +8,7 @@ Project instructions for recovering experiments, preserving new results, and res
 
 ## Current handoff for the next run
 
-[Batch 18](B18.md). Replace the ideal band-preserving turnaround gate with a finite recoiling actuator. Freeze its rest calibration, count work and missed returns, and test whether both materials meet the same 0.01 complex-error bound at reunion. Compare to the sudden and ideal-steering controls from T64.
+[Batch 19](B19.md). Use an optical source to pay for the reversal; compare its energy change, momentum and which-path record with finite-battery predictions.
 
 ## New experiments on event records, field response and causal growth
 
@@ -16,6 +16,11 @@ The **primary hypothesis is that time emerges from physical events**. Distance m
 
 | Experiment | Result | Reproduction |
 |---|---|---|
+| [T74 · Can both individual clock materials pass at reunion?](../experiments/T74/result.md) | At both nonzero speeds J=32 and 256 passed the monotone four-resolution test for A, B and their pair. J=2 failed at both speeds. At v=0.6 and J=32 the final errors were 0.006203 for A, 0.007862 for B and 0.004983 for the pair. The separate electric SU(3) loop benchmark recovered the sextet and adjoint Casimirs after fundamental calibration. | [Readings](../experiments/T74/observations.csv) · [Archive](../project/T74_experiment.zip) |
+| [G137 · Signed external work of the reflected clock](../experiments/G137/result.md) | For initial momentum −0.6, mass 2, v=0.6 and J=2, the signed external work was −0.144185 energy units per launch. The signed exchange includes the clock-band energy change, cell and recoiling mount. A negative entry is recoverable energy in this modeled switching protocol. | [Readings](../experiments/G137/observations.csv) · [Archive](../project/G137_experiment.zip) |
+| [T73 · A finite spin reference takes angular recoil](../experiments/T73/result.md) | At speed 0.6 and f=8, a spin-1 reference left 0.177704 of the occupied population in the opposite band, averaged across the two materials. The undriven rest control had zero leakage. | [Readings](../experiments/T73/observations.csv) · [Archive](../project/T73_experiment.zip) |
+| [G136 · How recoil detunes a return](../experiments/G136/result.md) | At speed 0.6, mass 1 and nominal resonant pulse area, 0.047945 of the clocks returned. The fixed on-resonance prediction was 1. The finite mount accepted a large kinetic increment per successful recoil, detuning the contact. | [Readings](../experiments/G136/observations.csv) · [Archive](../project/G136_experiment.zip) |
+| [T72 · Two clocks meet a finite recoiling actuator](../experiments/T72/result.md) | At v=0.6, J=32 and f=8, the finite actuator gave pair error 0.004983 and returned 0.925942 of launches. It spent 0.037038 from the energy cell and drew 0.085134 of external work per launch. Recoil gained 0.129086 and the internal clocks lost 0.006914. The corresponding J=2 error was 0.102079 at the same return yield. | [Readings](../experiments/T72/observations.csv) · [Archive](../project/T72_experiment.zip) |
 | [G135 · Can a local probe distinguish a dark loop from a cut?](../experiments/G135/result.md) | A head launch gave zero sink probability for both a connected half-flux loop and a physically cut sink. At t=1 an upper-arm launch gave 0.487841 in the intact loop and zero in the cut circuit. The local preparation distinguished two rigs with identical head-to-sink records. | [Readings](../experiments/G135/observations.csv) · [Archive](../project/G135_experiment.zip) |
 | [T71 · A finite path marker opens a dark return](../experiments/T71/result.md) | A π marker rotation raised the dark-loop sink probability to 0.443433 at t=π/2. The joint sink and X-plus marker probability was zero to numerical precision; X-minus accounted for the full 0.443433. Both quantities are per launch. | [Readings](../experiments/T71/observations.csv) · [Archive](../project/T71_experiment.zip) |
 | [G134 · A local arm energy breaks a dark return](../experiments/G134/result.md) | At loop phase π and t=π/2 a shift of either +2 or −2 on the upper arm gave sink probability 0.385335. At zero shift the sink stayed dark. The chosen port probability detected detuning but did not determine its sign. | [Readings](../experiments/G134/observations.csv) · [Archive](../project/G134_experiment.zip) |
