@@ -1,0 +1,17 @@
+analyzer,initial_Q,event,left_E,right_E,port,final_Q,feeder_Q_cost,latch_Q_cost,selected,count
+cos,4,recorded,-2,1,0,6,2,2,0,93939
+cos,4,recorded,-2,1,1,6,2,2,0,93980
+cos,4,recorded,1,-2,0,3,2,2,0,94032
+cos,4,recorded,1,-2,1,3,2,2,0,93493
+cos,4,recorded,2,2,0,0,2,2,1,921
+cos,4,recorded,2,2,1,0,2,2,1,373635
+cos,1,feeder_refused,-2,2,0,1,0,0,0,375190
+cos,1,feeder_refused,2,-2,0,1,0,0,0,374810
+sin,4,recorded,-2,1,0,6,2,2,0,93109
+sin,4,recorded,-2,1,1,6,2,2,0,93693
+sin,4,recorded,1,-2,0,3,2,2,0,93569
+sin,4,recorded,1,-2,1,3,2,2,0,94045
+sin,4,recorded,2,2,0,0,2,2,1,206549
+sin,4,recorded,2,2,1,0,2,2,1,169035
+sin,1,feeder_refused,-2,2,0,1,0,0,0,375015
+sin,1,feeder_refused,2,-2,0,1,0,0,0,374985

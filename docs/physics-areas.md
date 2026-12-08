@@ -1,5 +1,9 @@
 # Physics areas, measurements and supplied laws
 
+## B56 · A finite-work measurement of the cyclic electric phase predicts repeated clock encounters
+
+A cyclic electric phase measured with a finite energy supply predicts clock reunions, detector misses, field work, colour exchange and flavour loss on circuits that reuse their own links. The higher-balance interaction remains experimentally distinguishable on those circuits. [Methods, readings and assumptions](B56.md)
+
 ## B55 · Two local gravity meters locate a transfer while one clock cadence leaves its timing ambiguous
 
 An independently calibrated radial retention fraction predicts signed material length and optical range on two new geometries. Time-dependent clocks and curvature probes resolve some source histories that the static rods and exterior mass cannot distinguish. An unresolved within-gate release produced failed held atom and tidal forecasts. [Methods, readings and assumptions](B55.md)

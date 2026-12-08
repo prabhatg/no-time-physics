@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · through T164 and G227 · 8 December 2026 (Eastern)**
+**Project research index · through T166 and G230 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -10,7 +10,21 @@ Project instructions for recovering experiments, preserving new results, and res
 
 ## Current handoff for the next run
 
-[Batch 55](B55.md). Test an additional local clock sample strictly inside a previous gate interval and a spatial meter between two nearby stopping radii. Measure whether their combined finite precision bounds atom phase and tidal response across the enlarged source family, and carry the detector's recoil energy into a source with independently calibrated gravitational coupling. [Theory through B54](theory-after-B54.md) · [B-series history](B-series-status.md)
+[Batch 56](B56.md). Prepare the same two cyclic paths with measured battery balances on both sides of the proposed three-gap threshold. Freeze predictions at an intermediate balance and at a higher balance with the same field preparation, then compare the delayed clock, latch and field records on a new circuit. [Theory through B54](theory-after-B54.md) · [B-series history](B-series-status.md)
+
+## B56 · A finite-work measurement of the cyclic electric phase predicts repeated clock encounters
+
+A short interferometer physically drove the electric link from −2 to +2. The signed quadratures measured the additional phase at 0.680031 ± 0.003131 rad. A feeder and a terminal latch each consumed one energy gap on the selected paths. Reusing that calibration on two circuits with repeated passages gave 588/588 readings within 0.01 when the generating law was specified. Omitting the cyclic phase passed 172/588. These counts include related observables.
+
+| Experiment | Held result | Reproduce |
+|---|---|---|
+| [T165 · Two material clocks at repeated home encounters](../experiments/T165/result.md) | The matched models passed 96/96 readings. All eight locked graph, fixture and port ensembles remained compatible with the common-phase tests. All eight ensembles with altered cyclic dimer susceptibility excluded the locked representation. | [Files](../experiments/T165/README.md) · [ZIP](../project/T165_experiment.zip) |
+| [T166 · A route memory controls which returning clocks trigger the detector](../experiments/T166/result.md) | The matched models passed 168/168 readings. On the larger constant-response circuit, home captures per original launch were 0.09429 with an unmarked path, 0.12220 with a retained Z record and 0.12724 with an X analyzer. | [Files](../experiments/T166/README.md) · [ZIP](../project/T166_experiment.zip) |
+| [G228 · Work spent on the field and the home latch](../experiments/G228/result.md) | The matched models passed 120/120 readings. On the larger constant-response circuit the funded bank supplied 0.56130 gap per launch, of which 0.45889 went to the field and 0.10241 to the latch. Lowering the available bank raised the blocked fraction from 0.09813 to 0.43855. | [Files](../experiments/G228/README.md) · [ZIP](../project/G228_experiment.zip) |
+| [G229 · A returned colour singlet revisits one quantum impurity](../experiments/G229/result.md) | The matched models passed 108/108 readings. On the larger constant-response circuit the home impurity-flip mass was 0.00672 with the active exchange and zero when bypassed. Two laws agreeing on all short records differed enough to leave a 0.05503 worst-case floor on home encounter count. | [Files](../experiments/G229/README.md) · [ZIP](../project/G229_experiment.zip) |
+| [G230 · Flavour conversion and tagged losses after missed returns](../experiments/G230/result.md) | The matched models passed 96/96 readings. On the larger constant-response circuit, the absolute converted masses reaching home were 0.00926 in matter and 0.02589 in vacuum. Conditional conversion fractions were 0.18490 and 0.36120. | [Files](../experiments/G230/README.md) · [ZIP](../project/G230_experiment.zip) |
+
+[Archive checksums](B56_checksums.sha256) · [Clean replay and history checks](replay/B56.jsonl) · [Verification program](replay/verify_archive.py)
 
 ## B55 · Two local gravity meters locate a transfer while one clock cadence leaves its timing ambiguous
 
