@@ -3,8 +3,10 @@
 This project tests whether time emerges from local events and material records. Distance may also emerge and is a separate research question. Each experiment identifies the clocks, spatial structure and physical laws still supplied by its simulator.
 
 - [Research goal](RESEARCH_GOAL.md)
+- [What the latest 20 experiments change in the theory](docs/theory-after-B26.md)
 - [Live evidence index](docs/evidence.md)
-- [Physics areas tested with the finite actuator](docs/physics-areas.md)
+- [Physics areas, measurements and open questions](docs/physics-areas.md)
+- [Clock counts, spacelike rulers and expansion history](docs/B26.md) · [Five experiment archives](docs/B26_checksums.sha256)
 - [Weak flavour, material clocks and a finite memory of returns](docs/B25.md) · [Five experiment archives](docs/B25_checksums.sha256)
 - [Magnetic gauge dynamics, charge transport and material distance](docs/B24.md) · [Five experiment archives](docs/B24_checksums.sha256)
 - [Two clocks through an autonomous scattering contact](docs/B23.md) · [Five experiment archives](docs/B23_checksums.sha256)

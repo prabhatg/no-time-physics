@@ -1,4 +1,21 @@
-# Physics areas tested with the finite actuator
+# Physics areas, measurements and supplied laws
+
+## Current results through T91 and G155
+
+| Area | New test | Main open dependency |
+|---|---|---|
+| Emergent time and quantum measurement | A material-dependent return probability broke the passive-duration rule. Clock B and the relative fringe missed the 0.01 criterion in the autonomous contact. [B23](B23.md) | Finite-flight reunion with an actual local reference and detector. |
+| Mechanics, recoil and gravity | The mobile carrier, support, controller and store conserved energy; the signed field of their sorted deposits was positive. [G146](../experiments/G146/result.md) | Gravitational propagation, source stresses, metric dynamics and back-reaction. |
+| Electromagnetism and strong interactions | Electric and magnetic U(1)/SU(3) loops gave distinct clock readings; a separate local U(1) matter hop obeyed Gauss's law. [B24](B24.md) | Dynamical color matter, continuum matching and an independently generated action scale. |
+| Material, fluid and plasma physics | At the same fundamental period, a neutral acoustic ring and a charged fluid had different sixth harmonics. [Material control](../experiments/G150/material-ruler/README.md) | Microscopic material scales, nonlinear transport and dissipative modes. |
+| Weak interactions and quantum clocks | A kaon clock distinguished two dwell distributions matched on the first material clock; the ideal three-standard-error count was about 112 million launches per fixture. [T88](../experiments/T88/result.md) | Lifetimes, mixing parameters, time unit, real backgrounds and efficiency. |
+| Thermodynamics and information | An unreset four-cell bath returned the first launch's correlation on the fifth cycle. [G152](../experiments/G152/result.md) | Thermal preparation, the cyclic addressing mechanism and its work cost. |
+| Relativity, geometry and cosmology | A rod distinguished histories with equal redshift and drift. Total count and longest chain differed on the same causal interval. [B26](B26.md) | FLRW metrics, sampling density and boundary data were supplied. |
+| Independent spatial measurements | Flux-path moments recovered graph distance, while two distinct embeddings gave identical data. A flat-calibrated overlap ruler failed in expansion. [G150](../experiments/G150/result.md) · [G155](../experiments/G155/result.md) | Matter-based length calibration and an event-generated metric. |
+
+[Theory update and next test](theory-after-B26.md)
+
+## Earlier tests through T81 and G145
 
 The primary question is whether two material clocks predict a common interval through the same exchange. A separate spatial question asks which return records identify a distance. Batches 19–22 link those tests to other areas of physics. Each row identifies the inputs that a stronger unification claim would need to explain.
 
@@ -16,4 +33,4 @@ The primary question is whether two material clocks predict a common interval th
 
 ## Continuing the program
 
-Keep emergent time as the primary falsifiable comparison. Track distance independently and revisit the other sectors when one event, source or calibration can predict a new reading in more than one apparatus. Separate numerical agreement with a supplied law from evidence that the law emerges. The immediate open experiment is a finite autonomous controller that lets both clocks run during contact, accounts for its work and support, and predicts the clock errors, missed returns and one independent range or field measurement. The retained reunion-error threshold is 0.01.
+Keep emergent time as the primary falsifiable comparison. Track distance independently and revisit the other sectors when one event, source or calibration can predict a new reading in more than one apparatus. Separate numerical agreement with a supplied law from evidence that the law emerges. The B22 handoff called for a finite autonomous controller that lets both clocks run during contact, accounts for its work and support, and predicts the clock errors, missed returns and one independent range or field measurement. The retained reunion-error threshold is 0.01.

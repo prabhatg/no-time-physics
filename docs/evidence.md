@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · through T89 and G152 · 8 December 2026 (Eastern)**
+**Project research index · through T91 and G155 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -10,7 +10,7 @@ Project instructions for recovering experiments, preserving new results, and res
 
 ## Current handoff for the next run
 
-[Batch 25](B25.md). Test a third material or decay standard on dwell distributions inferred from local events, and include the work of preparing the thermal tape and routing each herald.
+[Batch 26](B26.md). Build a local return detector on a finite out-and-back route for the autonomous contact and record both output ports. On the independent geometry track, predict an unseen diamond or rod reading from an event-generated geometry with no supplied expansion history. [What the four batches change in the theory](theory-after-B26.md).
 
 ## New experiments on event records, field response and causal growth
 
@@ -18,6 +18,11 @@ The **primary hypothesis is that time emerges from physical events**. Distance m
 
 | Experiment | Result | Reproduction |
 |---|---|---|
+| [T90 · Can a clock detect expansion history from two nearby wave crests?](../experiments/T90/result.md) | At the same two-to-one period ratio, exponential expansion gave redshift drift +0.693147 per observer time unit and linear expansion gave zero. An interior change to the linear history left both endpoint observables unchanged. | [Readings](../experiments/T90/observations.csv) · [Archive](../project/T90_experiment.zip) |
+| [T91 · Two order-and-count clocks on the same cosmological diamond](../experiments/T91/result.md) | At the finest density in the strongest exponential expansion, a unit proper-time diamond read 0.991655 ± 0.003674 by longest chain and 0.962907 ± 0.000921 by calibrated count (one standard error). | [Readings](../experiments/T91/observations.csv) · [Archive](../project/T91_experiment.zip) |
+| [G153 · A calibrated transverse rod tests an interval hidden between two clock readings](../experiments/G153/result.md) | The matched-redshift, matched-drift histories gave angular-diameter distances of 0.693147 and 0.681005. A calibrated transverse rod distinguished the interior histories. | [Readings](../experiments/G153/observations.csv) · [Archive](../project/G153_experiment.zip) |
+| [G154 · Inferring the sign of spatial curvature using a rod and a clock](../experiments/G154/result.md) | Holding the radial expansion history and period ratio fixed gave angular-diameter distances 0.660321, 0.693147 and 0.726933 for positive, zero and negative curvature in the held case. | [Readings](../experiments/G154/observations.csv) · [Archive](../project/G154_experiment.zip) |
+| [G155 · Spatial separation from the overlap of two labeled causal diamonds](../experiments/G155/result.md) | For true emission-slice separation 0.297556, a flat-calibrated overlap reader reported 0.587215. Giving the inverse calculation the expansion history brought its answer to 0.297015. | [Readings](../experiments/G155/observations.csv) · [Archive](../project/G155_experiment.zip) |
 | [T87 · Two material clocks on unresolved dwell records](../experiments/T87/result.md) | Two dwell ensembles matched the mean count and both quadratures of clock A to rounding. The clock B phasors at a mean of 20 ticks differed by 1.700267 on a scale of 0 to 2. | [Readings](../experiments/T87/observations.csv) · [Archive](../project/T87_experiment.zip) |
 | [T88 · Weak-flavour reading on matched first-clock ensembles](../experiments/T88/result.md) | The same two dwell ensembles gave converted neutral-kaon probabilities of 0.02271408 and 0.02265446 per launch, a difference of 0.00005962 with decay and mechanical misses included. | [Readings](../experiments/T88/observations.csv) · [Archive](../project/T88_experiment.zip) |
 | [T89 · Cost of recording a herald on one finite thermal bit](../experiments/T89/result.md) | At inverse temperature times gap equal to 2, resetting the memory placed 0.090313 gap units of heat into a finite bath bit. Its marginal blank error was 0.119203; 0.147981 nats of herald information moved to the bath. | [Readings](../experiments/T89/observations.csv) · [Archive](../project/T89_experiment.zip) |
