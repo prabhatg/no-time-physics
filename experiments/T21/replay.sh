@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+case "${1-}" in
+  ""|--formal) ;;
+  *) echo "usage: bash replay.sh [--formal]" >&2; exit 2 ;;
+esac
+if (( $# > 1 )); then echo "usage: bash replay.sh [--formal]" >&2; exit 2; fi
+python3 -B replay.py
+if [[ "${1-}" == "--formal" ]]; then bash formal/replay.sh; fi

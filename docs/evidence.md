@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · T16 and G90 · 8 December 2026 (Eastern)**
+**Project research index · T21 and G90 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -12,6 +12,11 @@ The **primary hypothesis is that time emerges from physical events**. Distance m
 
 | Experiment | Result | Reproduction |
 |---|---|---|
+| [T21 · An autonomous chain and a shortcut](../experiments/T21/T21_result.md) | The material forecast agreed on all 15 chain configurations. A shortcut performing the same operation retained B = +0.454438. A shortcut skipping both contacts gave −0.095130. | [Code and data](../experiments/T21/) · [Archive](../project/T21_experiment.zip) |
+| [T20 · Two coherent routes and a record](../experiments/T20/T20_result.md) | Identical material words with different relative phases gave B = +0.276308 and +0.346676 at the + port. Writing a path mark and leaving it unread restored +0.319989 on both. | [Code and data](../experiments/T20/) · [Archive](../project/T20_experiment.zip) |
+| [T19 · Calibrated ordered contacts](../experiments/T19/T19_result.md) | Two calibrated local gates predicted both probes on all 20 held-out words. Two words with three A and three B contacts forced a counts-only worst error of at least 0.264211. | [Code and data](../experiments/T19/) · [Archive](../project/T19_experiment.zip) |
+| [T18 · Complementary readout at first detection](../experiments/T18/T18_result.md) | On R2 the X+ and X− outcomes selected B = +0.390848 and −0.103443 at nearly equal joint far probabilities. Known-route signed-coupling reference calculations predicted both. | [Code and data](../experiments/T18/) · [Archive](../project/T18_experiment.zip) |
+| [T17 · An encounter-parity bit](../experiments/T17/T17_result.md) | On 24 held-out settings the frozen B predictor had mean absolute error 0.065931 when reading the bit and 0.062302 with it unread on the same device. Both primary criteria missed. | [Code and data](../experiments/T17/) · [Archive](../project/T17_experiment.zip) |
 | [T16 · Event-selected full-state match](../experiments/T16/T16_result.md) | Two families have equal far-click probability and accepted source–A state, with a certified conditional source–B gap above 0.02867089. | [Code and data](../experiments/T16/) · [Archive](../project/T16_event_conditioned_marginal.zip) |
 | [T15 · First detection in the chain](../experiments/T15/T15_result.md) | Transferring the same T14 pair to first-click detection gave a far-fraction difference of 0.020930 and an A phase difference of 0.073930. The full A match failed. | [Code and data](../experiments/T15/) · [Archive](../project/T15_first_click_transfer.zip) |
 | [T14 · Complete local state at a fixed gate](../experiments/T14/T14_result.md) | The accepted source–A marginal and acceptance matched exactly. The B gap of 0.018070 missed the frozen 0.020 criterion while remaining provably nonzero. | [Code and data](../experiments/T14/) · [Archive](../project/T14_full_marginal.zip) |
@@ -35,9 +40,9 @@ The **primary hypothesis is that time emerges from physical events**. Distance m
 | [T02 · Scalar propagation on an event order](../experiments/T02/T02_result.md) | The known causal-set Green function matched flat 1+1 ensemble benchmarks. Two six-event intervals with nine comparable pairs gave exact responses −1/4 and +1/8 at the same coupling. Higher-order relations mattered. | [Code and data](../experiments/T02/) · [Archive](../project/T02_causal_scalar.zip) |
 | [T03 · Causal growth across scales](../experiments/T03/T03_result.md) | A constant growth probability calibrated at 48 events failed both geometric transfers and predicted the wrong sign for both scalar probes at 108 events. | [Code and data](../experiments/T03/) · [Archive](../project/T03_causal_growth.zip) |
 
-[T12–T16 comparison and replay](T12-T16.md) · [Five archive checksums](T12-T16_checksums.sha256) · [T07–T11 comparison and verification](T07-T11.md) · [T07–T11 archive checksums](T07-T11_checksums.sha256)
+[T17–T21 results and replay](T17-T21.md) · [T17–T21 archive checksums](T17-T21_checksums.sha256) · [T12–T16 comparison and replay](T12-T16.md) · [Five archive checksums](T12-T16_checksums.sha256) · [T07–T11 comparison and verification](T07-T11.md) · [T07–T11 archive checksums](T07-T11_checksums.sha256)
 
-**Next primary time test (T17).** Couple a local material register to contact encounters. Use it with A to predict B at a far first click on held-out routes. Fix its physical coupling, its readout and the prediction rule before scoring. Include unread-register and interaction-disabled controls so the record’s information and its back-action can be distinguished. The time scale in the underlying generator remains supplied.
+**Next primary time test (T22).** Build isolated scattering contacts for A and B in both directions and use their measured transmission and reflection amplitudes to predict both signed readings on held-out chains and loops. Include a return through the same contact. The T21 chain supplied inverse gates on backward hops. The open question is whether local scattering dynamics yields a transferable rule when reversal is physical rather than encoded.
 
 ## G86 · A downstream commit can survive a later reflection
 
