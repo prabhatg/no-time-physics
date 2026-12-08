@@ -1,0 +1,7 @@
+# Replay G90
+
+Run `bash replay.sh` in a writable copy. The archived environment uses Python 3.12.16, Matplotlib 3.10.8 and NumPy 2.3.5. All standard-law flight and event coordinates use exact rational arithmetic. The comparison dispersion uses floating-point square roots; its discriminating held-out example also has exact solver-verified inequalities. The runner checks the preregistration, regenerates and verifies the scores, tables, graph-order comparisons and figure. If a different Matplotlib version renders different image bytes, `bash replay.sh --numeric` regenerates the tests independently of the PNG hash.
+
+For optional formal replay use `LEAN_BIN=/path/to/lean Z3_BIN=/path/to/z3 bash replay.sh --formal`, or with those tools on PATH run `bash replay.sh --formal`. The tested versions were Lean 4.19.0 (standard library) and Z3 4.13.3. The expected SMT output is two `unsat` lines.
+
+`rays.py` intersects each moving photon and massive particle with local mirrors and turnstrips, producing event tickets. `joins.py` constructs a finite two-parent dataflow graph and fires it using port deliveries; it latches physically completed integer registers at reunion. `run.py` separately calculates chart-based wall encounters and proper intervals and enumerates all source placements after removing the join. `impulses.csv` contains per-pulse work and longitudinal impulse at preparation, switches and rest recovery; an apparatus implementing the strips is not simulated.
