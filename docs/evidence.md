@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · through T144 and G207 · 8 December 2026 (Eastern)**
+**Project research index · through T146 and G210 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -10,7 +10,21 @@ Project instructions for recovering experiments, preserving new results, and res
 
 ## Current handoff for the next run
 
-[Batch 47](B47.md). Find a local observable that fixes how materials respond to successive strong contacts and how competing physical clocks could implement the arbitration itself. [Theory through B46](theory-after-B46.md) · [B-series history](B-series-status.md)
+[Batch 48](B48.md). Prepare a short loop that actually populates the unresolved higher-flux sector. Predict all five instruments with the same measured phase response and retain a competing interaction with identical short records. [Theory through B46](theory-after-B46.md) · [B-series history](B-series-status.md)
+
+## B48 · A short interference loop calibrates clocks, field work and particle probes
+
+A signed interference count on a short diamond measures a loop response that B44’s single junction could not identify. The same record and junction calibration feed two unused networks. A higher-flux term can still agree on the entire short calibration and change the longer readings.
+
+| Experiment | Held result | Reproduce |
+|---|---|---|
+| [T145 · Coherent reunion of two clock materials](../experiments/T145/result.md) | Models with the correct extended law passed 64/64; the old junction-only rule passed 2/64. The discrete-flux alternatives impose a short-only minimax error floor of 0.16574. | [Files](../experiments/T145/README.md) · [ZIP](../project/T145_experiment.zip) |
+| [T146 · Local marking changes the joint clock reading](../experiments/T146/result.md) | The joint criterion excluded 8/8 unmarked selections, 6/8 at half overlap and 0/8 with complete local marking. | [Files](../experiments/T146/README.md) · [ZIP](../project/T146_experiment.zip) |
+| [G208 · Electric endpoint energy and work along the route](../experiments/G208/result.md) | Work matched the independent change of electric energy on each microrecord. Matched-law finite calibrations passed 51/56 readings; all five misses were energy numerators, largest error 0.017534. | [Files](../experiments/G208/README.md) · [ZIP](../project/G208_experiment.zip) |
+| [G209 · Mobile colour and a finite quantum impurity](../experiments/G209/result.md) | Matched laws passed 40/40. On one three-arm network, returned impurity-flip mass changed from zero in the decoupled control to 0.01176 per launch. | [Files](../experiments/G209/README.md) · [ZIP](../project/G209_experiment.zip) |
+| [G210 · Survival and flavour conversion on the same routes](../experiments/G210/result.md) | Matched laws passed 64/64. On the three-arm quadratic network, the slab and vacuum home conversion fractions were 0.10655 and 0.47690; their absolute converted masses were 0.03776 and 0.14633. | [Files](../experiments/G210/README.md) · [ZIP](../project/G210_experiment.zip) |
+
+[Archive checksums](B48_checksums.sha256) · [Clean replay and history checks](replay/B48.jsonl) · [Verification program](replay/verify_archive.py)
 
 ## B47 · Two local contact proposals determine which clocks and bonds change
 

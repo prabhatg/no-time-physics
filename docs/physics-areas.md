@@ -1,5 +1,9 @@
 # Physics areas, measurements and supplied laws
 
+## B48 · A short interference loop calibrates clocks, field work and particle probes
+
+Shared calibration reaches coherent material clocks, path recording, a work register for discrete electric flux, mobile colour–impurity exchange and two-flavour conversion with loss. The calibration lacks the information needed to select between two higher-flux laws. [Methods, readings and assumptions](B48.md)
+
 ## B47 · Two local contact proposals determine which clocks and bonds change
 
 Order of encounters now depends on local competition and retained state. The same impact changes the future route and two independently measured distances. Summed short work fixes an energy partition that can subsequently be offered to another physical theory. [Methods, readings and assumptions](B47.md)
