@@ -1,0 +1,8 @@
+(set-logic QF_NRA)
+(declare-const U Real)
+(declare-const V Real)
+(declare-const Mnew Real)
+(declare-const e Real)
+(assert (= (* 2 V e) (- (* U V) (* Mnew Mnew))))
+(assert (not (= (* (- U (* 2 e)) V) (* Mnew Mnew))))
+(check-sat)

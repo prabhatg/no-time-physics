@@ -1,0 +1,5 @@
+(set-logic QF_NRA)
+(declare-const p Real)
+(declare-const q Real)
+(assert (not (= (- (+ (* (+ p q) (+ p q)) (* (- p q) (- p q))) (* 2 p p)) (* 2 q q))))
+(check-sat)
