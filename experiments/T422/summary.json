@@ -1,0 +1,27 @@
+{
+  "candidate_max": 1.42108547152e-13,
+  "candidate_pass": 10,
+  "counts": {
+    "exhausted register": 1,
+    "missed relay": 1,
+    "returned": 11
+  },
+  "heldout": 10,
+  "id": "T422",
+  "issued": 13,
+  "rival_max": 0.75,
+  "rival_pass": 1,
+  "title": "A finite optical clock counts across a reversal",
+  "tolerance": 0.0002,
+  "unit": "last return in reference time units",
+  "witness": {
+    "candidate": "78.7499999999999",
+    "measured": "78.75",
+    "rival": "78",
+    "rival_error": "-0.75",
+    "role": "holdout",
+    "signed_error": "-8.52651282912e-14",
+    "status": "returned",
+    "trial": "c01"
+  }
+}

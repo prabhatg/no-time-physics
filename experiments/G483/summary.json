@@ -1,0 +1,27 @@
+{
+  "candidate_max": 8.62088178621e-14,
+  "candidate_pass": 10,
+  "counts": {
+    "exhausted register": 1,
+    "missed relay": 1,
+    "returned": 11
+  },
+  "heldout": 10,
+  "id": "G483",
+  "issued": 13,
+  "rival_max": 0.081668348321,
+  "rival_pass": 1,
+  "title": "A reunion aperture of independently counted sites",
+  "tolerance": 0.0002,
+  "unit": "probability mass inside marked aperture",
+  "witness": {
+    "candidate": "0.4123607436247425",
+    "measured": "0.412360743625",
+    "rival": "0.3306923953036942",
+    "rival_error": "-0.081668348321",
+    "role": "holdout",
+    "signed_error": "6.05071548421e-15",
+    "status": "returned",
+    "trial": "c01"
+  }
+}

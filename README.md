@@ -1,5 +1,7 @@
 # Physics without fundamental time
 
+**B158 · Finite-bandwidth matter clocks can reverse the sign of the ideal reunion gap.** New studies cover T420–T422 and G483–G484. [Current evidence and downloads](docs/evidence.md) · [Theory](docs/theory-after-B158.md) · [Results by area](docs/physics-areas.md)
+
 [Download B138–B157, including all 100 original archives](project/B138-B157-originals.zip) · [Published SHA-256 and replay receipts](docs/B138-B157-verification.md) · [What changed in the theory](docs/B138-B157-synthesis.md)
 
 **B157 · Two clock constructions and an independently marked cosmological cavity.** The current series covers T370–T419 and G433–G482. [Results and original downloads](docs/B157.md) · [Evidence and clean replays](docs/evidence.md) · [Theory checkpoint](docs/theory-after-B157.md) · [Assumption ledger](docs/physics-areas.md)

@@ -1,0 +1,145 @@
+{
+  "c00": {
+    "aperture_halfspan": 7,
+    "capture": 0.3306923953036932,
+    "initial_capture": 0.46249298148953866,
+    "max_phase_step": 0.253334403257738,
+    "min_fidelity": 0.9404407367271724,
+    "norm": 0.9999999999999927,
+    "rate": 1.0123353760610325,
+    "rest_capture": 0.3306923953036932,
+    "visibility": 0.9404407367271724
+  },
+  "c01": {
+    "aperture_halfspan": 7,
+    "capture": 0.41236074362473646,
+    "initial_capture": 0.46478660595864896,
+    "max_phase_step": 0.3163787585619211,
+    "min_fidelity": 0.9810019497309019,
+    "norm": 0.9999999999999858,
+    "rate": 0.8018644567190819,
+    "rest_capture": 0.3306923953036932,
+    "visibility": 0.9810019497309018
+  },
+  "c02": {
+    "aperture_halfspan": 17,
+    "capture": 0.5291365843225765,
+    "initial_capture": 0.5332307175834272,
+    "max_phase_step": 0.3148437238043744,
+    "min_fidelity": 0.998809897970475,
+    "norm": 0.999999999999986,
+    "rate": 0.796875666697958,
+    "rest_capture": 0.5171670642699349,
+    "visibility": 0.9988098979704751
+  },
+  "c03": {
+    "aperture_halfspan": 7,
+    "capture": 0.39740505073997023,
+    "initial_capture": 0.4516893677646112,
+    "max_phase_step": 0.1574947257169388,
+    "min_fidelity": 0.979905300067422,
+    "norm": 0.999999999999989,
+    "rate": 0.8057100010037846,
+    "rest_capture": 0.3183841263094399,
+    "visibility": 0.9799053000674222
+  },
+  "c04": {
+    "aperture_halfspan": 17,
+    "capture": 0.5226079331813437,
+    "initial_capture": 0.5270103663093021,
+    "max_phase_step": 0.1567047417187979,
+    "min_fidelity": 0.9987362873837639,
+    "norm": 0.9999999999999889,
+    "rate": 0.8005812634432494,
+    "rest_capture": 0.5105890926834066,
+    "visibility": 0.9987362873837639
+  },
+  "c05": {
+    "aperture_halfspan": 7,
+    "capture": 0.3904654215061546,
+    "initial_capture": 0.4449188484224541,
+    "max_phase_step": 0.07866370347040785,
+    "min_fidelity": 0.9796314421765653,
+    "norm": 0.9999999999999605,
+    "rate": 0.8066444074611366,
+    "rest_capture": 0.31285062525193585,
+    "visibility": 0.9796314421765653
+  },
+  "c06": {
+    "aperture_halfspan": 17,
+    "capture": 0.5193482853733904,
+    "initial_capture": 0.5238392114439335,
+    "max_phase_step": 0.07826617176502104,
+    "min_fidelity": 0.9987178269096583,
+    "norm": 0.9999999999999604,
+    "rate": 0.801481376631466,
+    "rest_capture": 0.5073847978016309,
+    "visibility": 0.9987178269096583
+  },
+  "c07": {
+    "aperture_halfspan": 7,
+    "capture": 0.3871200981184638,
+    "initial_capture": 0.4414797544465238,
+    "max_phase_step": 0.03932143102447583,
+    "min_fidelity": 0.9795629973432525,
+    "norm": 1.0000000000000422,
+    "rate": 0.8068763787055012,
+    "rest_capture": 0.3102289852200272,
+    "visibility": 0.9795629973432525
+  },
+  "c08": {
+    "aperture_halfspan": 17,
+    "capture": 0.5177198691168667,
+    "initial_capture": 0.522238547270754,
+    "max_phase_step": 0.039122404022574386,
+    "min_fidelity": 0.9987132082111492,
+    "norm": 1.0000000000000422,
+    "rate": 0.801704816463791,
+    "rest_capture": 0.5058034568534963,
+    "visibility": 0.9987132082111491
+  },
+  "c09": {
+    "aperture_halfspan": 17,
+    "capture": 0.5095104658542329,
+    "initial_capture": 0.5216245752266078,
+    "max_phase_step": 0.03285334014189045,
+    "min_fidelity": 0.9964227879669053,
+    "norm": 0.9999999999999827,
+    "rate": 0.9569145682785072,
+    "rest_capture": 0.5058034568534963,
+    "visibility": 0.9964227879669052
+  },
+  "c10": {
+    "aperture_halfspan": 7,
+    "capture": 0.236413614319366,
+    "initial_capture": 0.244485226235924,
+    "max_phase_step": 0.25084559708275334,
+    "min_fidelity": 0.9955156834416665,
+    "norm": 0.9999999999999926,
+    "rate": 1.0033626058548628,
+    "rest_capture": 0.236413614319366,
+    "visibility": 0.9955156834416666
+  },
+  "filled-link": {
+    "aperture_halfspan": 17,
+    "capture": 0.5291365843225765,
+    "initial_capture": 0.5332307175834272,
+    "max_phase_step": 0.3148437238043744,
+    "min_fidelity": 0.998809897970475,
+    "norm": 0.999999999999986,
+    "rate": 0.796875666697958,
+    "rest_capture": 0.5171670642699349,
+    "visibility": 0.9988098979704751
+  },
+  "late-link": {
+    "aperture_halfspan": 7,
+    "capture": 0.41236074362473646,
+    "initial_capture": 0.46478660595864896,
+    "max_phase_step": 0.3163787585619211,
+    "min_fidelity": 0.9810019497309019,
+    "norm": 0.9999999999999858,
+    "rate": 0.8018644567190819,
+    "rest_capture": 0.3306923953036932,
+    "visibility": 0.9810019497309018
+  }
+}

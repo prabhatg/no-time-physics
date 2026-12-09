@@ -1,0 +1,27 @@
+{
+  "candidate_max": 1.38111744263e-13,
+  "candidate_pass": 10,
+  "counts": {
+    "exhausted register": 1,
+    "missed relay": 1,
+    "returned": 11
+  },
+  "heldout": 10,
+  "id": "G484",
+  "issued": 13,
+  "rival_max": 0.231215772841,
+  "rival_pass": 0,
+  "title": "An unloaded ruler still moves at the selected gate",
+  "tolerance": 0.0002,
+  "unit": "marked span",
+  "witness": {
+    "candidate": "3.231215772841635",
+    "measured": "3.23121577284",
+    "rival": "3",
+    "rival_error": "-0.231215772841",
+    "role": "holdout",
+    "signed_error": "1.38111744263e-13",
+    "status": "returned",
+    "trial": "c01"
+  }
+}
