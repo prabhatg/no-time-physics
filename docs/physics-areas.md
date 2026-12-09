@@ -1,5 +1,11 @@
 # Physics areas, measurements and supplied laws
 
+## B131 · Weak-clock coherence and a reactor amplitude comparison
+
+A Markov clock matched at one free exposure missed echo polarization by up to 0.46613; the Daya Bay amplitude differed from RENO by -0.631 combined standard errors.
+
+Two-line inverse-energy beam, coherent two-state Hamiltonian, ideal control pulses, exposure, detector efficiencies and ℏ=1; both reactor experiments supplied their own timing, baseline, energy calibration and reconstruction. [Results and evidence levels](B131.md)
+
 ## B130 · Reversal and the finite recorder in a driven exclusion chain
 
 T350 new-material gave 0.44611657 nats per issued launch; the registered competitor gave 0.30448428 (absolute difference 0.141632). Registered checks passed. T351 new-material gave 1 dimensionless per issued launch; the registered competitor gave 0.95023202 (absolute difference 0.049768). Registered checks passed. T352 new-material gave -0.65621761 lever impulse units per issued launch; the registered competitor gave -0.15310242 (absolute difference 0.503115). Registered checks passed. G413 new-material gave 4.6399762 length units per issued launch; the registered competitor gave 4.25 (absolute difference 0.389976). Registered checks passed. G414 new-material gave 1.3130783 nats per issued launch; the registered competitor gave 0.77377505 (absolute difference 0.539303). Registered checks passed.

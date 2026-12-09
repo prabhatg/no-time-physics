@@ -1,11 +1,12 @@
 # Physics without fundamental time
 
-**Current checkpoint B130 · T352 and G414.** T350 new-material gave 0.44611657 nats per issued launch; the registered competitor gave 0.30448428 (absolute difference 0.141632). Registered checks passed. T351 new-material gave 1 dimensionless per issued launch; the registered competitor gave 0.95023202 (absolute difference 0.049768). Registered checks passed. T352 new-material gave -0.65621761 lever impulse units per issued launch; the registered competitor gave -0.15310242 (absolute difference 0.503115). Registered checks passed. G413 new-material gave 4.6399762 length units per issued launch; the registered competitor gave 4.25 (absolute difference 0.389976). Registered checks passed. G414 new-material gave 1.3130783 nats per issued launch; the registered competitor gave 0.77377505 (absolute difference 0.539303). Registered checks passed.
+**Current checkpoint B131 · T354 and G417.** A Markov clock matched at one free exposure missed echo polarization by up to 0.46613; the Daya Bay amplitude differed from RENO by -0.631 combined standard errors.
 
-[Theory after B130](theory-after-B130.md) · [Physics areas and assumptions](physics-areas.md) · [B-series history](B-series-status.md)
+[Theory after B131](theory-after-B131.md) · [Physics areas and assumptions](physics-areas.md) · [B-series history](B-series-status.md)
 
 ## Experiments and original archives
 
+- [B131 · Weak-clock coherence and a reactor amplitude comparison](B131.md) · [Archive SHA-256](B131_checksums.sha256) · [Clean replays](replay/B131.jsonl)
 - [B130 · Reversal and the finite recorder in a driven exclusion chain](B130.md) · [Archive SHA-256](B130_checksums.sha256) · [Clean replays](replay/B130.jsonl)
 - [B129 · Finite-duration impulses in a trap with an independently specified clock](B129.md) · [Archive SHA-256](B129_checksums.sha256) · [Clean replays](replay/B129.jsonl)
 - [B128 · Finite latency in local recoil-clock compensation](B128.md) · [Archive SHA-256](B128_checksums.sha256) · [Clean replays](replay/B128.jsonl)
@@ -24,6 +25,6 @@
 
 ## Next comparison
 
-Expose a blocked exchange to a spectator excitation; test whether a symmetric kinetic barrier can preserve reversibility yet change the clock and ruler.
+Make the medium finite and quantum, then test whether returning correlations persist when the flavor probe revisits the same scatterer.
 
-The next available identifiers are T353 and G415.
+The next available identifiers are T355 and G418.
