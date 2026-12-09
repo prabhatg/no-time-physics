@@ -1,0 +1,17 @@
+case,reading,rule,prediction,observed,error,tolerance,pass
+0.55/0.72/0,negative_work_probability,full_work,0.36586440899,0.36586440899,8.0069284536e-13,0.01,1
+0.55/0.72/1.18,negative_work_probability,full_work,0.36586440899,0.36586440899,8.0069284536e-13,0.01,1
+0.55/1.5/0,negative_work_probability,full_work,0,0,0,0.01,1
+0.55/1.5/1.18,negative_work_probability,full_work,0.11324878663,0.11324878663,3.5522279562e-12,0.01,1
+1.7/0.72/0,negative_work_probability,full_work,0.15446526508,0.15446526508,3.5347003102e-12,0.01,1
+1.7/0.72/1.18,negative_work_probability,full_work,0.15446526508,0.15446526508,3.5347003102e-12,0.01,1
+1.7/1.5/0,negative_work_probability,full_work,0,0,0,0.01,1
+1.7/1.5/1.18,negative_work_probability,full_work,0.047812805555,0.047812805555,4.0270564661e-13,0.01,1
+0.55/0.72/0,negative_work_probability,commuting,0.36586440899,0.36586440899,8.0069284536e-13,0.01,1
+0.55/0.72/1.18,negative_work_probability,commuting,0.36586440899,0.36586440899,8.0069284536e-13,0.01,1
+0.55/1.5/0,negative_work_probability,commuting,0,0,0,0.01,1
+0.55/1.5/1.18,negative_work_probability,commuting,0,0.11324878663,0.11324878663,0.01,0
+1.7/0.72/0,negative_work_probability,commuting,0.15446526508,0.15446526508,3.5347003102e-12,0.01,1
+1.7/0.72/1.18,negative_work_probability,commuting,0.15446526508,0.15446526508,3.5347003102e-12,0.01,1
+1.7/1.5/0,negative_work_probability,commuting,0,0,0,0.01,1
+1.7/1.5/1.18,negative_work_probability,commuting,0,0.047812805555,0.047812805555,0.01,0
