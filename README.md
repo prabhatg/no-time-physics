@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**B195 · What each boundary weighs after a conserved relativistic transfer.** New studies cover T470–T514 and G533–G577. [Current evidence and downloads](docs/evidence.md) · [Theory](docs/theory-after-B195.md) · [Results by area](docs/physics-areas.md)
+**B196 · Rotating-source orbital clocks, returning light and a space gyroscope.** New studies cover T470–T517 and G533–G579. [Current evidence and downloads](docs/evidence.md) · [Theory](docs/theory-after-B196.md) · [Results by area](docs/physics-areas.md)
 
 [Download B158–B177, including all 100 original archives](project/B158-B177-originals.zip) · [Published SHA-256 and replay receipts](docs/B158-B177-verification.md) · [What changed in the theory](docs/B158-B177-synthesis.md)
 
