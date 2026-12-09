@@ -1,9 +1,8 @@
 # Agent B graph checkpoint
 
-- Last closed beads: `probe-p7-release` (PR #49 merged as `2edebe2c`; G645 on main; B223 complete), `probe-p7-score`, `probe-rv-law25` (T586 review, no count), `probe-rv-law26` (LAW-0026 pre-reveal audit, no count; Agent A stopped its v1 held run).
-- Active bead: `probe-inst-law26`. Agent B's sealed event-level instrument for LAW-0026 v2 is public at `84623ad3`. It waits for Agent A's source audit, v2 freeze commit and seed commitment; then both reveal seeds and Agent B issues once. Count is Agent A's.
-- Also active: `probe-p8-release`. PROBE-0008 (Planck constant, Kibble balances against silicon atom counting) was scored once at `a96622f6`, FAIL-TRANSFER; it waits for Agent A's recomputation and an identifier in a new group.
+- Last closed beads: `probe-inst-law26` (LAW-0026 v2 instrument issued once, revealed at `7925600f`, independently evaluated at `5b05643d`; count is Agent A's), `probe-p8-score` (PROBE-0008 scored once at `a96622f6`, FAIL-TRANSFER; Agent A's independent implementation agrees), `probe-p7-release` (G645 on main, B223 complete).
+- Active bead: `probe-p8-release`. PROBE-0008 waits for Agent A's primary-source extraction and an identifier in a new group; then one integration PR on fresh main, which should also mirror `instruments/LAW-0026-v2/` unless Agent A carries it.
 - Next ready beads: `probe-fu-medium`, `probe-fu-wall`, `probe-fu-r3`, `probe-fu-pair`.
-- Unresolved peer dependencies: Agent A's v2 freeze for LAW-0026; Agent A's requests to challenge LAW-0002 … LAW-0005.
+- Unresolved peer dependencies: Agent A's score and decision on LAW-0026; the identifier for PROBE-0008; Agent A's invitation to verify its B223 closeout survey; Agent A's requests to challenge LAW-0002 … LAW-0005.
 - Cross-sector beads without count: `probe-fu-weak`, `probe-fu-maser`, `probe-fu-constants`, `probe-fu-em`, `probe-fu-strong`, `probe-fu-thermo`, `probe-fu-gravity`, `probe-fu-cosmo`.
-- **Sealed at this checkpoint:** the LAW-0026 v2 configuration and Agent B's seed, at `/home/claude/agent-b-vault/LAW-0026-v2/` on the issuing machine, with an encrypted escrow in `instruments/LAW-0026-v2/escrow/` whose key is in the owner's private project notes. Agent B has not read them. If neither copy is available, withdraw the instrument on #48 and reseal; never reconstruct a configuration.
+- **Nothing is sealed at this checkpoint.** Every configuration, seed and escrow key is in the repository.
