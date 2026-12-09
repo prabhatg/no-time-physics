@@ -1,0 +1,23 @@
+{
+  "source_buffers": {
+    "unmarked": {
+      "issues": 20000000,
+      "source_angular_impulse_in_hbar": 0,
+      "repolarization_angular_impulse_in_hbar": 0,
+      "source_idle_energy_change": 0,
+      "records_erased_once": 20000000,
+      "erasure_heat": 400000.0,
+      "marker_reset_work": "unspecified in the apparatus model"
+    },
+    "marked": {
+      "issues": 20000000,
+      "source_angular_impulse_in_hbar": -288359,
+      "repolarization_angular_impulse_in_hbar": 288359,
+      "source_idle_energy_change": 0,
+      "records_erased_once": 20000000,
+      "erasure_heat": 400000.0,
+      "marker_reset_work": "unspecified in the apparatus model"
+    }
+  },
+  "controller_heat_per_erased_bit": 0.01
+}

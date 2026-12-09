@@ -39,7 +39,7 @@ for label in ('paired-record','fresh-record'):
         each = slice(2*i,2*i+2)
         d = delta[each]
         local_q = float(d @ np.linalg.solve(cov[each,each],d))
-        out[label]['local_diagnostics'][case] = dict(Q=local_q, inside99=local_q<=chi2.ppf(.99,2))
+        out[label]['local_diagnostics'][case] = dict(Q=local_q, inside99=bool(local_q<=chi2.ppf(.99,2)))
         for j in [2*i,2*i+1]:
             rows.append([case,forecasts['ordering'][j][1],label,obs[j],means[j],se[j]])
 with open('scores.csv','w',newline='') as f:
