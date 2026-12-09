@@ -1,4 +1,4 @@
-# Physics areas through B190
+# Physics areas through B191
 
 Each linked study identifies the event rule, arguments available to the instrument, signed results and physical assumptions.
 
@@ -41,5 +41,8 @@ Each linked study identifies the event rule, arguments available to the instrume
 | [B190](B190.md) | Bound nuclear/atomic transition analogue | Resolved recoil lines and signed clock phase share D(iη)σ+, and inter-sideband coherence appears in timer recovery | Vacuum recoil overlap, trap gap, line center and analyzer response | Effective two-level gap, radiation coupling, harmonic mode, external timer and ℏ=1 | Mean-shift spectra, phase-sign removal and an unread intermediate phonon tag fail. |
 | [B190](B190.md) | Quantum measurement and material clocks | Two-site resonance selects the absorber phonon distribution and a conditional local clock port | Independent absorber trap/linewidth and phase per phonon | Weak excitation, postselected resonance, supplied dispersive clock coupling | Unconditioned clock prediction fails despite correct integrated line transmission. |
 | [B190](B190.md) | Statistical mechanics | First red and blue sideband counts obey unequal thermal weights | Prepared mean vibrational occupation | Harmonic thermal state and resolved energy tags | A symmetric noise rule that matches the unsigned sum fails. |
+| [B191](B191.md) | Emergent time and quantum material clocks | Second clock Y_B=0.517640260 on a shared first-heat trigger | Isolated A/B transmission and scattering phases | Four-cell exclusion source, supplied phase references and continuous rates | Additive barrier model fits solo calibrations but overpredicts by 0.022954063 |
+| [B191](B191.md) | Thermodynamics and many-body material | Joint-adjacent mean net left-bank heat transfer 0.372188274 per issue at complete-return fraction 0.526331485 | Unit excitation energy and two end occupations | Exact energy quanta; prepared finite source with equal one-site marginals | Endpoint transfer alone misses reverse history; pairing remains observable |
+| [B191](B191.md) | Independent material distance | Pinned-branch success-weighted tip 2.658773410 at return probability 0.877319081 | Three bond-state unloaded marks and unit test-load compliances | Open chain, three elastic elements with independent length units | Additive-barrier prediction misses held-out tip; phase-free calibration survives |
 
 [B158–B177 synthesis](B158-B177-synthesis.md) · [Previous evidence](evidence_B177.md) · [Previous sector results](physics-areas_B177.md)

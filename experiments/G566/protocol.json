@@ -1,0 +1,146 @@
+{
+  "id": "G566",
+  "batch": 191,
+  "title": "Net left-bank heat at a directed bond trigger",
+  "metric": "heat",
+  "unit": "excitation-energy units",
+  "question": "Can the first forward trigger conceal earlier reverse heat motion, changing the net left-bank deposit?",
+  "meaning": "Count the change in total left-half bare excitation energy from preparation to trigger. Sign is positive for heat leaving the left bank.",
+  "cases": [
+    {
+      "name": "A-alone",
+      "source": "pinned",
+      "oa": 0.83,
+      "ob": 1.37,
+      "ca": 1,
+      "cb": 0,
+      "load": 0.5,
+      "word": [
+        1
+      ],
+      "budget": 5,
+      "watch": 0.21,
+      "A": "x",
+      "B": "y",
+      "tag": 0.0,
+      "control": true,
+      "scale": 1.0
+    },
+    {
+      "name": "B-alone",
+      "source": "adjacent",
+      "oa": 0.83,
+      "ob": 1.37,
+      "ca": 0,
+      "cb": 1,
+      "load": 0.5,
+      "word": [
+        1
+      ],
+      "budget": 5,
+      "watch": 0.21,
+      "A": "x",
+      "B": "y",
+      "tag": 0.0,
+      "control": true,
+      "scale": 1.0
+    },
+    {
+      "name": "joint-adjacent",
+      "source": "adjacent",
+      "oa": 0.83,
+      "ob": 1.37,
+      "ca": 1,
+      "cb": 1,
+      "load": 0.5,
+      "word": [
+        1
+      ],
+      "budget": 5,
+      "watch": 0.21,
+      "A": "x",
+      "B": "y",
+      "tag": 0.0,
+      "control": false,
+      "scale": 1.0
+    },
+    {
+      "name": "joint-alternating",
+      "source": "alternating",
+      "oa": 0.83,
+      "ob": 1.37,
+      "ca": 1,
+      "cb": 1,
+      "load": 0.5,
+      "word": [
+        1
+      ],
+      "budget": 5,
+      "watch": 0.21,
+      "A": "x",
+      "B": "y",
+      "tag": 0.0,
+      "control": false,
+      "scale": 1.0
+    },
+    {
+      "name": "pinned-branch",
+      "source": "pinned",
+      "oa": 0.66,
+      "ob": 1.05,
+      "ca": 1,
+      "cb": 1,
+      "load": -0.45,
+      "word": [
+        1
+      ],
+      "budget": 7,
+      "watch": 0.15,
+      "A": "up",
+      "B": "x",
+      "tag": 0.0,
+      "control": false,
+      "scale": 1.0
+    },
+    {
+      "name": "swap-phase",
+      "source": "outer",
+      "oa": 1.37,
+      "ob": 0.83,
+      "ca": 0.8,
+      "cb": 1,
+      "load": 0.7,
+      "word": [
+        1
+      ],
+      "budget": 6,
+      "watch": 0.17,
+      "A": "y",
+      "B": "mx",
+      "tag": 0.0,
+      "control": false,
+      "scale": 1.0
+    },
+    {
+      "name": "vacuum",
+      "source": "blank",
+      "oa": 0.83,
+      "ob": 1.37,
+      "ca": 1,
+      "cb": 1,
+      "load": 0.5,
+      "word": [
+        1
+      ],
+      "budget": 2,
+      "watch": 0.2,
+      "A": "x",
+      "B": "y",
+      "tag": 0.0,
+      "control": true,
+      "scale": 1.0
+    }
+  ],
+  "tol": 1e-08,
+  "sep": 0.0001
+}
