@@ -1,6 +1,8 @@
 # Physics without fundamental time
 
-**B136 · T367 and G429.** Renewal changed the clock x by up to 0.2544. Removing pair coherence, which leaves all single-site marginals unchanged, changed a two-scatterer clock by up to 0.23834. [Evidence and downloads](docs/evidence.md) · [Theory checkpoint](docs/theory-after-B136.md)
+**B137 · T369 and G432.** All five published-measurement comparisons have independent recalculations. The largest candidate discrepancy is 1.39 combined standard uncertainties. The 95 original archives from B118–B136 replayed. The five original B137 archives remain outstanding. [Live evidence](docs/evidence.md) · [Theory and next test](docs/theory-after-B137.md) · [Download the available evidence](project/B118-B137-reproducible-evidence.zip) · [SHA-256](docs/B118-B137-reproducible-evidence.sha256)
+
+**B136 · T367 and G429, last complete original-archive release.** Renewal changed the clock x by up to 0.2544. Removing pair coherence, which leaves all single-site marginals unchanged, changed a two-scatterer clock by up to 0.23834. [Evidence and downloads](docs/evidence.md) · [Theory checkpoint](docs/theory-after-B136.md)
 
 **Historical checkpoint B117 · T319 and G382.** Two funded returns give identical paid counters and rod marks but split the spin-z reading by 0.16543. A ten-contact ordered record reaches the clock target on every funded read in this grid. Its cost reduces success per launch in four of eight preparations. [Theory at B117](docs/theory-after-B117.md) · [Evidence and reports](docs/evidence.md) · [50-experiment download](project/B108-B117.zip) · [SHA-256](docs/B108-B117_download.sha256)
 

@@ -1,5 +1,9 @@
 # Physics areas, measurements and supplied laws
 
+## B137 · Measured clocks, orbital precession and astronomical distance
+
+The strontium gradient, supernova duration exponent and S2 precession coefficient each lie within 0.53 standard uncertainties of the specified relativistic prediction. Two acoustic distance transfers give signed residuals of −0.894 and +1.390 standard uncertainties. The transfers share their high-redshift radial datum. Their absolute scale is calibrated on an external measurement. The candidate supplies clock coupling, cosmological stretch, the orbital metric and the shape of the expansion history. [Measurements, alternatives and uncertainty](B137.md) · [Theory across physics areas](theory-after-B137.md)
+
 ## B136 · Finite quantum scatterers as material clock records
 
 Renewal changed the clock x by up to 0.2544. Removing pair coherence, which leaves all single-site marginals unchanged, changed a two-scatterer clock by up to 0.23834.

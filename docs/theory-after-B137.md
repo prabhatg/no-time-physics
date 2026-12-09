@@ -1,0 +1,20 @@
+# Theory after B137
+
+The most discriminating clock comparison in B118–B137 used two preparations with identical statistics at each individual scatterer. Visiting both scatterers gave clock polarizations of 0.353408 and 0.830080. A prediction using only the one-scatterer data must give the same number twice, so at least one absolute error is 0.238336 or larger. The joint material preparation carries information required for that clock. The exchange dynamics, interaction order, pulse exposures and readout were supplied. [B136 measurements](B136.md) · [T367 cases and forecast](../experiments/T367/README.md)
+
+| Physical question | What transferred, or failed to transfer | What the model or instrument supplies |
+|---|---|---|
+| Mechanics and relativistic clocks | For a clock disturbed linearly by recoil, an adjacent inverse kick brought 22 of 22 returning clocks within 0.01, from 30 launches. Eight missed reunion. A 0.19-unit delay defeated perfect cancellation. [B128](B128.md) | Flat spacetime, light speed, impulse-to-phase conversion, ordered pulses and finite detection |
+| Material distance | Two guides with identical marks and counts measured 8.072 and 8.236 length units. The longer guide returned its acoustic signal earlier, at 15.50076 against 15.95157 transit units. [B118](B118.md) | Load, marked tip, mechanical compliance, wave propagation and separate calibrations for length and transit |
+| Quantum matter and electromagnetic drive | The calibrated harmonic relation between deposited energy and Ramsey contrast failed on a nonlinear oscillator. The predicted contrast was 0.246105 and the independently inferred contrast was 0.540403. [B119](B119.md) · [B134](B134.md) | Hamiltonian, drive, phase reference and action-to-phase convention |
+| Gauge and weak-sector analogues | Closing a four-site gauge ring distinguished exchange signs. A refocusing pulse separated reversible spread of phase from irreversible loss of coherence. A separate comparison transferred a fitted reactor amplitude between experiments. [B126](B126.md) · [B131](B131.md) | Finite gauge space, charges, coupling, unitary law, flavor exposure and detector response. Continuum strong and weak dynamics remain open. |
+| Statistical and many-body physics | A spectator changed the material clock's half-response from one prescribed sweep to two while preserving the cyclic work identity. [B135](B135.md) | Specified bath, gates, boundary populations, readout and sweep definition |
+| Gravity, astrophysics and cosmology | Partition of stored energy changed an interior clock at fixed exterior mass. Calibrated strontium, supernova, S2 and acoustic measurements agreed with the supplied relativistic models at the registered tolerance. [B127](B127.md) · [B132](B132.md) · [B137](B137.md) | Static or expanding metric, matter and support model, external acceleration, astronomical distance calibration and expansion history |
+
+B137 supplies observational constraints for a candidate event dynamics to meet. Its acoustic distance ratios assume an acoustic ruler and a spatially flat geometry. The clock comparisons assume a gravitational or cosmological law and an identifiable clock response. A common microscopic law fixing clock rates, material length, the action scale, light speed and gravitational coupling remains open. [Measurements and covariance](B137.md) · [Sector assumptions](physics-areas.md)
+
+## Next comparison
+
+Hold deposited source energy and exterior gravitational mass fixed while varying the split between radiation and stored heat. Freeze one mechanical and pressure calibration. Predict two clock species against the same exterior reference, a charged oscillator's phase, and a separately calibrated loaded ruler. A split between the clocks at a correctly predicted mechanical reading would falsify universal transfer for those transducers. Count missed returns and exhausted records per issued trial. B138 starts at **T370 and G433**. [Original handoff](B137-publication-recovery.md)
+
+[Previous theory checkpoint](theory-after-B136.md) · [B137 public evidence](B137.md)

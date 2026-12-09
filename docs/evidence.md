@@ -1,11 +1,16 @@
 # Physics without fundamental time
 
-**Current checkpoint B136 · T367 and G429.** Renewal changed the clock x by up to 0.2544. Removing pair coherence, which leaves all single-site marginals unchanged, changed a two-scatterer clock by up to 0.23834.
+**B137 · T369 and G432.** All 100 studies in B118–B137 have reported scores. The 95 originals through B136 replay byte for byte. Each of the five B137 candidate and rival residuals was independently recalculated from published measurements. The original B137 ZIPs, scoped histories and historical combined download remain outstanding.
+
+[B137 results](B137.md) · [Theory and next comparison](theory-after-B137.md) · [Available evidence ZIP](../project/B118-B137-reproducible-evidence.zip) · [ZIP checksum](B118-B137-reproducible-evidence.sha256) · [Original archive identities](B118-B137_originals.sha256)
+
+**B136 · Latest batch with all five original archives.** Renewal changed the clock x by up to 0.2544. Removing pair coherence, which leaves all single-site marginals unchanged, changed a two-scatterer clock by up to 0.23834.
 
 [Theory after B136](theory-after-B136.md) · [Physics areas and assumptions](physics-areas.md) · [B-series history](B-series-status.md)
 
-## Experiments and original archives
+## Experiments and downloads
 
+- [B137 · Clock rates, orbital precession and acoustic distances](B137.md) · [Independent calculations](../supplements/B137-recalculation/README.md) · [Historical handoff](B137-publication-recovery.md)
 - [B136 · Finite quantum scatterers as material clock records](B136.md) · [Archive SHA-256](B136_checksums.sha256) · [Clean replays](replay/B136.jsonl)
 - [B135 · A spectator changes clock readings and length while preserving the cyclic identity](B135.md) · [Archive SHA-256](B135_checksums.sha256) · [Clean replays](replay/B135.jsonl)
 - [B134 · Squeezing a material clock between calibrated displacements](B134.md) · [Archive SHA-256](B134_checksums.sha256) · [Clean replays](replay/B134.jsonl)
@@ -30,6 +35,6 @@
 
 ## Next comparison
 
-Prepare two scatterer pairs matched in all one-site data, calibrate their coherence with an independent pair witness, and freeze its transfer to a different clock construction.
+At fixed deposited energy and exterior mass, vary radiation versus heat. Freeze one pressure and mechanical calibration, then forecast two clock species, a charged oscillator phase and a separately measured loaded span. Score all issued trials, including missed returns and exhausted records. The B136 pair-coherence witness remains an open material-clock comparison.
 
-The next available identifiers are T368 and G430.
+The next available identifiers are **B138, T370 and G433**.

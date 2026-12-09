@@ -1,0 +1,66 @@
+{
+  "G431": {
+    "LCDM": {
+      "alternate_minus_fine_pull": 4.664935104869983e-12,
+      "cal_target_covariance": -0.07752,
+      "coarse_minus_fine_pull": -2.843859704393381e-07,
+      "grid_128_minus_1024_pull": -1.77463728157079e-08,
+      "handoff_coarse_minus_fine_pull": -1.7746406788532454e-08,
+      "handoff_prediction": 38.388248,
+      "handoff_pull": -0.893615,
+      "inside_two_sigma": true,
+      "observed_target": 39.71,
+      "prediction": 38.38824787421144,
+      "prediction_minus_handoff": -1.257885600125519e-07,
+      "pull_minus_handoff": -9.075382922940634e-08,
+      "residual_sigma": 1.479106764718543,
+      "signed_pull": -0.8936150907538293,
+      "transfer_ratio": 4.505662896034207
+    },
+    "coasting": {
+      "alternate_minus_fine_pull": 0.0,
+      "cal_target_covariance": -0.07752,
+      "coarse_minus_fine_pull": 0.0,
+      "handoff_pull": -3.958028,
+      "inside_two_sigma": false,
+      "observed_target": 39.71,
+      "prediction": 34.13024901994943,
+      "pull_minus_handoff": 1.6781890099792918e-07,
+      "residual_sigma": 1.4097301021190163,
+      "signed_pull": -3.958027832181099,
+      "transfer_ratio": 4.005897772294534
+    }
+  },
+  "G432": {
+    "LCDM": {
+      "alternate_minus_fine_pull": -1.4654943925052066e-14,
+      "cal_target_covariance": 0.0,
+      "coarse_minus_fine_pull": 1.778585279055278e-09,
+      "grid_128_minus_1024_pull": 1.1111978004407774e-10,
+      "handoff_coarse_minus_fine_pull": 1.1122369691918266e-10,
+      "handoff_prediction": 8.84672,
+      "handoff_pull": 1.389746,
+      "inside_two_sigma": true,
+      "observed_target": 8.52,
+      "prediction": 8.846719728625875,
+      "prediction_minus_handoff": -2.7137412494937507e-07,
+      "pull_minus_handoff": -2.697546930274797e-07,
+      "residual_sigma": 0.23509316957441198,
+      "signed_pull": 1.389745730245307,
+      "transfer_ratio": 0.6495388934380232
+    },
+    "coasting": {
+      "alternate_minus_fine_pull": 0.0,
+      "cal_target_covariance": 0.0,
+      "coarse_minus_fine_pull": 0.0,
+      "handoff_pull": 5.637712,
+      "inside_two_sigma": false,
+      "observed_target": 8.52,
+      "prediction": 9.924761727574129,
+      "pull_minus_handoff": -2.4847710999864603e-07,
+      "residual_sigma": 0.24917232194332525,
+      "signed_pull": 5.63771175152289,
+      "transfer_ratio": 0.7286902883681446
+    }
+  }
+}

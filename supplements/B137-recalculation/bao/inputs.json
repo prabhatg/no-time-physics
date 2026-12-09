@@ -1,0 +1,18 @@
+{
+  "observables": {
+    "high_radial": {"quantity": "D_H/r_d", "unit": "1", "sample": "DESI DR1 Lyman-alpha forest", "z": 2.33, "mean": 8.52, "sigma": 0.17, "source": "https://arxiv.org/html/2404.03001v3#S7", "locator": "Section 7.1, equation (17), radial term; reported statistical uncertainty"},
+    "high_transverse": {"quantity": "D_M/r_d", "unit": "1", "sample": "DESI DR1 Lyman-alpha forest", "z": 2.33, "mean": 39.71, "sigma": 0.95, "source": "https://arxiv.org/html/2404.03001v3#S7", "locator": "Section 7.1, equation (17), transverse term; reported statistical uncertainty"},
+    "low_transverse": {"quantity": "D_M/r_d", "unit": "1", "sample": "DESI DR1 LRG1", "z": 0.51, "mean": 13.62, "sigma": 0.25, "source": "https://arxiv.org/pdf/2404.03000", "locator": "Table 18, LRG1 row, transverse term; uncertainties include the paper's systematics"}
+  },
+  "cases": {
+    "G431": {"calibration": "high_radial", "target": "high_transverse", "rho": -0.48, "rho_source": "DESI IV, immediately after equation (17)"},
+    "G432": {"calibration": "low_transverse", "target": "high_radial", "rho": 0.0, "rho_source": "Independence across redshift bins assumed by the B137 comparison"}
+  },
+  "omega_m": 0.3,
+  "handoff": {
+    "url": "https://github.com/prabhatg/no-time-physics/blob/be3e8858ec61daec11228381ce761eb6ce557c19/docs/B137-publication-recovery.md",
+    "absolute_pull_limit": 2,
+    "G431": {"LCDM_prediction": 38.388248, "LCDM_pull": -0.893615, "coasting_pull": -3.958028, "corrected_signed_grid_delta_pull": -1.7746406788532454e-8},
+    "G432": {"LCDM_prediction": 8.846720, "LCDM_pull": 1.389746, "coasting_pull": 5.637712, "corrected_signed_grid_delta_pull": 1.1122369691918266e-10}
+  }
+}
