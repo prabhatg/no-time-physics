@@ -1,17 +1,17 @@
 # Physics without fundamental time
 
-**B189 · 60 new studies through T499 and G562.** The five new originals passed local clean replays.
+**B189 · 60 new studies through T499 and G562.** The five originals for this batch were downloaded at their public commit and replayed from clean extractions.
 
 [Latest batch and downloads](B189.md) · [Theory checkpoint](theory-after-B189.md) · [Physics areas and assumed scales](physics-areas_B189.md)
 
 | Batch | Physical comparison | Reproduction |
 |---|---|---|
-| [B189](B189.md) | Chiral weak currents, recoil kinematics and a finite calorimeter | [Theory](theory-after-B189.md) · [SHA-256](B189_checksums.sha256) · [Replay](replay/B189-local.jsonl) |
-| [B188](B188.md) | Two closed non-Abelian loops retain information absent from either loop alone | [Theory](theory-after-B188.md) · [SHA-256](B188_checksums.sha256) · [Replay](replay/B188-recovery.jsonl) |
-| [B187](B187.md) | A reference charge-transfer clock, two interacting fermions and magnetic recoil | [Theory](theory-after-B187.md) · [SHA-256](B187_checksums.sha256) · [Replay](replay/B187-recovery.jsonl) |
-| [B186](B186.md) | A common electric edge couples two plaquette clocks | [Theory](theory-after-B186.md) · [SHA-256](B186_checksums.sha256) · [Replay](replay/B186-recovery.jsonl) |
-| [B185](B185.md) | Magnetic plaquette exchange, matter clocks and an independent ruler | [Theory](theory-after-B185.md) · [SHA-256](B185_checksums.sha256) · [Replay](replay/B185-recovery.jsonl) |
-| [B184](B184.md) | First return of a finite scattering loop | [Theory](theory-after-B184.md) · [SHA-256](B184_checksums.sha256) · [Replay](replay/B184-recovery.jsonl) |
+| [B189](B189.md) | Chiral weak currents, recoil kinematics and a finite calorimeter | [Theory](theory-after-B189.md) · [SHA-256](B189_checksums.sha256) · [Replay](replay/B189.jsonl) |
+| [B188](B188.md) | Two closed non-Abelian loops retain information absent from either loop alone | [Theory](theory-after-B188.md) · [SHA-256](B188_checksums.sha256) · [Replay](replay/B188.jsonl) |
+| [B187](B187.md) | A reference charge-transfer clock, two interacting fermions and magnetic recoil | [Theory](theory-after-B187.md) · [SHA-256](B187_checksums.sha256) · [Replay](replay/B187.jsonl) |
+| [B186](B186.md) | A common electric edge couples two plaquette clocks | [Theory](theory-after-B186.md) · [SHA-256](B186_checksums.sha256) · [Replay](replay/B186.jsonl) |
+| [B185](B185.md) | Magnetic plaquette exchange, matter clocks and an independent ruler | [Theory](theory-after-B185.md) · [SHA-256](B185_checksums.sha256) · [Replay](replay/B185.jsonl) |
+| [B184](B184.md) | First return of a finite scattering loop | [Theory](theory-after-B184.md) · [SHA-256](B184_checksums.sha256) · [Replay](replay/B184.jsonl) |
 | [B183](B183.md) | Reconstructing hidden contacts with two clock standards | [Theory](theory-after-B183.md) · [SHA-256](B183_checksums.sha256) · [Replay](replay/B183.jsonl) |
 | [B182](B182.md) | Two reversible material clocks on a causal scattering graph | [Theory](theory-after-B182.md) · [SHA-256](B182_checksums.sha256) · [Replay](replay/B182.jsonl) |
 | [B181](B181.md) | An exchange-count clock and an idle phase species separate total rates from event order | [Theory](theory-after-B181.md) · [SHA-256](B181_checksums.sha256) · [Replay](replay/B181.jsonl) |

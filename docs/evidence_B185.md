@@ -1,13 +1,13 @@
 # Physics without fundamental time
 
-**B185 · 40 new studies through T489 and G552.** The five new originals passed local clean replays.
+**B185 · 40 new studies through T489 and G552.** The five originals for this batch were downloaded at their public commit and replayed from clean extractions.
 
 [Latest batch and downloads](B185.md) · [Theory checkpoint](theory-after-B185.md) · [Physics areas and assumed scales](physics-areas_B185.md)
 
 | Batch | Physical comparison | Reproduction |
 |---|---|---|
-| [B185](B185.md) | Magnetic plaquette exchange, matter clocks and an independent ruler | [Theory](theory-after-B185.md) · [SHA-256](B185_checksums.sha256) · [Replay](replay/B185-local.jsonl) |
-| [B184](B184.md) | First return of a finite scattering loop | [Theory](theory-after-B184.md) · [SHA-256](B184_checksums.sha256) · [Replay](replay/B184-recovery.jsonl) |
+| [B185](B185.md) | Magnetic plaquette exchange, matter clocks and an independent ruler | [Theory](theory-after-B185.md) · [SHA-256](B185_checksums.sha256) · [Replay](replay/B185.jsonl) |
+| [B184](B184.md) | First return of a finite scattering loop | [Theory](theory-after-B184.md) · [SHA-256](B184_checksums.sha256) · [Replay](replay/B184.jsonl) |
 | [B183](B183.md) | Reconstructing hidden contacts with two clock standards | [Theory](theory-after-B183.md) · [SHA-256](B183_checksums.sha256) · [Replay](replay/B183.jsonl) |
 | [B182](B182.md) | Two reversible material clocks on a causal scattering graph | [Theory](theory-after-B182.md) · [SHA-256](B182_checksums.sha256) · [Replay](replay/B182.jsonl) |
 | [B181](B181.md) | An exchange-count clock and an idle phase species separate total rates from event order | [Theory](theory-after-B181.md) · [SHA-256](B181_checksums.sha256) · [Replay](replay/B181.jsonl) |

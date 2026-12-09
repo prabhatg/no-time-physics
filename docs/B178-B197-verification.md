@@ -1,0 +1,32 @@
+# Publication and clean replay through B197
+
+All 100 original study ZIPs in B178–B197 were fetched from their public commits. Their SHA-256 hashes matched the published manifests, their scoped Git histories cloned, and their declared outputs regenerated from fresh extractions. The checks covered 1,734 per-archive manifest entries and 443 deleted and regenerated output paths. The separate archive audit compared all 1,834 ZIP members with the loose experiment files and checked the pre-score protocol and numerical forecasts in each scoped history. A replay reproduces the original numerical outcome, including forecasts that failed their scientific tolerance. Each receipt identifies the freeze, result revision, downloaded object, output paths and replay command output.
+
+[Download the 100 originals and evidence reports](../project/B178-B197-originals.zip) · [SHA-256](B178-B197-download.sha256) · [Scientific synthesis](B178-B197-synthesis.md) · [Study dependencies and denominators](B178-B197-denominators.md) · [Freeze and correction history](B178-B197-freeze-integrity.md) · [Run the independent replay](../tools/verify_b178_b197.py)
+
+Collection SHA-256: `36fa25fd19b6b55323076866271fbf3ce95dd16c254f0c5b684872a89615ccbf`. The collection reproduces the evidence state at the B197 attestation. The GitHub index then adds this collection link and verification table.
+
+| Batch | Commit downloaded | Internal entries | Regenerated outputs | Replay logs |
+|---|---|---:|---:|---|
+| [B178](B178.md) | [8fef0470148b](https://github.com/prabhatg/no-time-physics/commit/8fef0470148b854969bf562d540616ee6b4a4687) | 86 | 30 | [Downloaded](replay/B178.jsonl) · [Archive and loose-file audit](replay/B178-recovery.jsonl) |
+| [B179](B179.md) | [e946c392bb23](https://github.com/prabhatg/no-time-physics/commit/e946c392bb2361a8dc57149cb9c05f969cec6496) | 80 | 25 | [Downloaded](replay/B179.jsonl) · [Archive and loose-file audit](replay/B179-recovery.jsonl) |
+| [B180](B180.md) | [be141688332f](https://github.com/prabhatg/no-time-physics/commit/be141688332f5cf20628b2e3530d3df0ce0d1110) | 80 | 25 | [Downloaded](replay/B180.jsonl) · [Archive and loose-file audit](replay/B180-recovery.jsonl) |
+| [B181](B181.md) | [fc85d63b694a](https://github.com/prabhatg/no-time-physics/commit/fc85d63b694a9255337d19e1b4d695f4241b7992) | 80 | 25 | [Downloaded](replay/B181.jsonl) · [Archive and loose-file audit](replay/B181-recovery.jsonl) |
+| [B182](B182.md) | [365da3893153](https://github.com/prabhatg/no-time-physics/commit/365da3893153cd5d211324ed202c8abfbae8d1ee) | 100 | 20 | [Downloaded](replay/B182.jsonl) · [Archive and loose-file audit](replay/B182-recovery.jsonl) |
+| [B183](B183.md) | [89502eeb8f22](https://github.com/prabhatg/no-time-physics/commit/89502eeb8f220d0c32de753497450b5a9d3c8826) | 100 | 20 | [Downloaded](replay/B183.jsonl) · [Archive and loose-file audit](replay/B183-recovery.jsonl) |
+| [B184](B184.md) | [fb4f4fe389cd](https://github.com/prabhatg/no-time-physics/commit/fb4f4fe389cdd366a585b35e472ced289f0fb2c3) | 105 | 20 | [Downloaded](replay/B184.jsonl) · [Archive and loose-file audit](replay/B184-recovery.jsonl) |
+| [B185](B185.md) | [6a7cafac2c1e](https://github.com/prabhatg/no-time-physics/commit/6a7cafac2c1e0933b7d9076f27fca72dba7b4b32) | 90 | 20 | [Downloaded](replay/B185.jsonl) · [Archive and loose-file audit](replay/B185-recovery.jsonl) |
+| [B186](B186.md) | [a3fa6d138880](https://github.com/prabhatg/no-time-physics/commit/a3fa6d138880f72481bee16ca65e04e466012dbb) | 98 | 24 | [Downloaded](replay/B186.jsonl) · [Archive and loose-file audit](replay/B186-recovery.jsonl) |
+| [B187](B187.md) | [3e242c2c731b](https://github.com/prabhatg/no-time-physics/commit/3e242c2c731b1d2771a22f136242d0fc84f5bdb7) | 92 | 21 | [Downloaded](replay/B187.jsonl) · [Archive and loose-file audit](replay/B187-recovery.jsonl) |
+| [B188](B188.md) | [bb1ce87b83ba](https://github.com/prabhatg/no-time-physics/commit/bb1ce87b83ba329a064a01e338ebadab5324cc28) | 87 | 20 | [Downloaded](replay/B188.jsonl) · [Archive and loose-file audit](replay/B188-recovery.jsonl) |
+| [B189](B189.md) | [eb57512a6128](https://github.com/prabhatg/no-time-physics/commit/eb57512a6128f0fe5530976f37b094a4ec5e7667) | 85 | 20 | [Downloaded](replay/B189.jsonl) · [Archive and loose-file audit](replay/B189-recovery.jsonl) |
+| [B190](B190.md) | [d340ee784d9c](https://github.com/prabhatg/no-time-physics/commit/d340ee784d9cfb5e10942f4dc04f22ca6987d5ba) | 85 | 20 | [Downloaded](replay/B190.jsonl) · [Archive and loose-file audit](replay/B190-recovery.jsonl) |
+| [B191](B191.md) | [c2b636c96da7](https://github.com/prabhatg/no-time-physics/commit/c2b636c96da7e35be4e1a78c443ede8dab0624aa) | 80 | 30 | [Downloaded](replay/B191.jsonl) · [Archive and loose-file audit](replay/B191-recovery.jsonl) |
+| [B192](B192.md) | [cc1899e3ae63](https://github.com/prabhatg/no-time-physics/commit/cc1899e3ae6349366ffe3167d63d33d9f58ae35b) | 80 | 30 | [Downloaded](replay/B192.jsonl) · [Archive and loose-file audit](replay/B192-recovery.jsonl) |
+| [B193](B193.md) | [a25246700b4c](https://github.com/prabhatg/no-time-physics/commit/a25246700b4c4f8c33da991a491387232304da4a) | 86 | 33 | [Downloaded](replay/B193.jsonl) · [Archive and loose-file audit](replay/B193-recovery.jsonl) |
+| [B194](B194.md) | [a7b72145af19](https://github.com/prabhatg/no-time-physics/commit/a7b72145af19613e0488d60b5476b624e8015454) | 80 | 15 | [Downloaded](replay/B194.jsonl) · [Archive and loose-file audit](replay/B194-recovery.jsonl) |
+| [B195](B195.md) | [595895a8fb93](https://github.com/prabhatg/no-time-physics/commit/595895a8fb931279b4b58d08202eb1c094b77d73) | 80 | 15 | [Downloaded](replay/B195.jsonl) · [Archive and loose-file audit](replay/B195-recovery.jsonl) |
+| [B196](B196.md) | [fb7e0e72f9f8](https://github.com/prabhatg/no-time-physics/commit/fb7e0e72f9f87ab805082ec62d970d6b4b312ed1) | 80 | 15 | [Downloaded](replay/B196.jsonl) · [Archive and loose-file audit](replay/B196-recovery.jsonl) |
+| [B197](B197.md) | [b955611bebc3](https://github.com/prabhatg/no-time-physics/commit/b955611bebc364f5ccbeccb949abef6877ba478d) | 80 | 15 | [Downloaded](replay/B197.jsonl) · [Archive and loose-file audit](replay/B197-recovery.jsonl) |
+
+B137 retains its historical status. The 95 original archives through B136 replayed. Separate calculations reproduced all five B137 comparisons with published data. The original B137 ZIPs and scoped histories remain outstanding. [Historical handoff](B137-publication-recovery.md)

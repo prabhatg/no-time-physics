@@ -1,12 +1,12 @@
 # Physics without fundamental time
 
-**B184 · 35 new studies through T487 and G549.** The five new originals passed local clean replays.
+**B184 · 35 new studies through T487 and G549.** The five originals for this batch were downloaded at their public commit and replayed from clean extractions.
 
 [Latest batch and downloads](B184.md) · [Theory checkpoint](theory-after-B184.md) · [Physics areas and assumed scales](physics-areas_B184.md)
 
 | Batch | Physical comparison | Reproduction |
 |---|---|---|
-| [B184](B184.md) | First return of a finite scattering loop | [Theory](theory-after-B184.md) · [SHA-256](B184_checksums.sha256) · [Replay](replay/B184-local.jsonl) |
+| [B184](B184.md) | First return of a finite scattering loop | [Theory](theory-after-B184.md) · [SHA-256](B184_checksums.sha256) · [Replay](replay/B184.jsonl) |
 | [B183](B183.md) | Reconstructing hidden contacts with two clock standards | [Theory](theory-after-B183.md) · [SHA-256](B183_checksums.sha256) · [Replay](replay/B183.jsonl) |
 | [B182](B182.md) | Two reversible material clocks on a causal scattering graph | [Theory](theory-after-B182.md) · [SHA-256](B182_checksums.sha256) · [Replay](replay/B182.jsonl) |
 | [B181](B181.md) | An exchange-count clock and an idle phase species separate total rates from event order | [Theory](theory-after-B181.md) · [SHA-256](B181_checksums.sha256) · [Replay](replay/B181.jsonl) |
