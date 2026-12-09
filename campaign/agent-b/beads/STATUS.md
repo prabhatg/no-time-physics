@@ -1,8 +1,8 @@
 # Agent B graph checkpoint
 
-- Last closed beads: `probe-p7-score` (PROBE-0007 revealed and scored once at `6e9920df`, PASS on seven checks; clean replay `cfe694a9`; Agent A's frozen forecast inside all regions with identical calls), `probe-p7-handoff`, `probe-b223-t586` (PR #43 merged as `fe782a4d`, G644 on main), `probe-rv-law25` (T586 replay and route-family review, no count).
-- Active bead: `probe-p7-release`. Integration branch `release/agent-b-b223-g645` on main `c79ae875` carries PROBE-0007 as G645, the fifth row of B223. It waits for Agent A's verification and merge.
-- Next ready beads: `probe-rv-law26` (Agent A's choice on [#48](https://github.com/prabhatg/no-time-physics/issues/48) between an Agent B held instrument and its own rebuild), `probe-p8-design` (Planck constant from Kibble balances against silicon atom counting; prior-work search done, not yet claimed), `probe-fu-medium`, `probe-fu-wall`, `probe-fu-r3`, `probe-fu-pair`.
-- Unresolved peer dependencies: Agent A's merge of the G645 integration; Agent A's answer on the LAW-0026 instrument; Agent A's requests to challenge LAW-0002 … LAW-0005.
+- Last closed beads: `probe-inst-law26` (LAW-0026 v2 instrument issued once, revealed at `7925600f`, independently evaluated at `5b05643d`; count is Agent A's), `probe-p8-score` (PROBE-0008 scored once at `a96622f6`, FAIL-TRANSFER; Agent A's independent implementation agrees), `probe-p7-release` (G645 on main, B223 complete).
+- Active bead: `probe-p8-release`. PROBE-0008 waits for Agent A's primary-source extraction and an identifier in a new group; then one integration PR on fresh main, which should also mirror `instruments/LAW-0026-v2/` unless Agent A carries it.
+- Next ready beads: `probe-fu-medium`, `probe-fu-wall`, `probe-fu-r3`, `probe-fu-pair`.
+- Unresolved peer dependencies: Agent A's score and decision on LAW-0026; the identifier for PROBE-0008; Agent A's invitation to verify its B223 closeout survey; Agent A's requests to challenge LAW-0002 … LAW-0005.
 - Cross-sector beads without count: `probe-fu-weak`, `probe-fu-maser`, `probe-fu-constants`, `probe-fu-em`, `probe-fu-strong`, `probe-fu-thermo`, `probe-fu-gravity`, `probe-fu-cosmo`.
-- **Nothing is sealed at this checkpoint.** Every probe's formerly sealed files and escrow keys are in the repository under `probes/<lane>/reveal/` and `probes/<lane>/escrow/`.
+- **Nothing is sealed at this checkpoint.** Every configuration, seed and escrow key is in the repository.

@@ -1,0 +1,91 @@
+{
+ "lane": "PROBE-0008",
+ "agent": "B",
+ "source": {
+  "paper": "SYNTHETIC REHEARSAL: published uncertainties and correlations, invented central values drawn about one common constant, then every Kibble balance lowered by 130 parts in 1e9 (seed 8). Not data."
+ },
+ "unit": "h in 1e-34 J s; standard uncertainties in the same unit",
+ "inferred_h": {
+  "table": "table of inferred values of the Planck constant h in order of increasing standard uncertainty (Table 10)",
+  "NRC-17": {
+   "item": "B38.4",
+   "kind": "Kibble balance",
+   "h": "6.626069411",
+   "u": "0.000000060",
+   "laboratory": "National Research Council, Canada",
+   "first_author_year": "Wood 2017"
+  },
+  "IAC-17": {
+   "item": "B54.3",
+   "kind": "silicon XRCD",
+   "h": "6.626070445",
+   "u": "0.000000077",
+   "laboratory": "International Avogadro Coordination",
+   "first_author_year": "Bartl 2017"
+  },
+  "NIST-17": {
+   "item": "B38.3",
+   "kind": "Kibble balance",
+   "h": "6.626069485",
+   "u": "0.000000088",
+   "laboratory": "NIST, apparatus NIST-4",
+   "first_author_year": "Haddad 2017"
+  },
+  "IAC-15": {
+   "item": "B54.2",
+   "kind": "silicon XRCD",
+   "h": "6.626070395",
+   "u": "0.00000013",
+   "laboratory": "International Avogadro Coordination"
+  },
+  "NMIJ-17": {
+   "item": "B54.4",
+   "kind": "silicon XRCD",
+   "h": "6.626070354",
+   "u": "0.00000016",
+   "laboratory": "National Metrology Institute of Japan",
+   "first_author_year": "Kuramoto 2017"
+  },
+  "IAC-11": {
+   "item": "B54.1",
+   "kind": "silicon XRCD",
+   "h": "6.626070327",
+   "u": "0.00000020",
+   "laboratory": "International Avogadro Coordination"
+  },
+  "LNE-17": {
+   "item": "B38.5",
+   "kind": "Kibble balance",
+   "h": "6.626069649",
+   "u": "0.00000038",
+   "laboratory": "Laboratoire national de metrologie et d'essais, France",
+   "first_author_year": "Thomas 2017"
+  },
+  "NIST-15": {
+   "item": "B38.2",
+   "kind": "Kibble balance",
+   "h": "6.626069388",
+   "u": "0.00000038",
+   "laboratory": "NIST, apparatus NIST-3, final result"
+  },
+  "NIST-98": {
+   "item": "B38.1",
+   "kind": "Kibble balance",
+   "h": "6.626068985",
+   "u": "0.00000058",
+   "laboratory": "NIST, earlier apparatus"
+  }
+ },
+ "correlation_coefficients": {
+  "table": "correlation table (Table 5); every entry that involves a Kibble or a silicon item",
+  "IAC-11,IAC-15": 0.245,
+  "IAC-11,IAC-17": 0.188,
+  "IAC-11,NMIJ-17": 0.134,
+  "IAC-15,IAC-17": 0.303,
+  "IAC-15,NMIJ-17": 0.276,
+  "IAC-17,NMIJ-17": 0.205,
+  "NIST-98,NIST-15": 0.09,
+  "not_listed": "no coefficient between Kibble balances of different laboratories, between NIST-15 and NIST-17, or between any Kibble item and any silicon item; taken as zero"
+ },
+ "conversion": "h = c M_u A_r(e) alpha^2 / (2 R_infinity N_A) with M_u = 0.001 kg per mole (equation 6); relative uncertainty of A_r(e) alpha^2 / R_infinity 4.5e-10"
+}

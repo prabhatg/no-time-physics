@@ -1,0 +1,108 @@
+{
+ "analyzer_coil_off_x_no_pointers": {
+  "issued": 30000,
+  "minus": 1555,
+  "missing": 620,
+  "plus": 27825
+ },
+ "analyzer_coil_off_x_with_pointers": {
+  "issued": 30000,
+  "minus": 1696,
+  "missing": 644,
+  "plus": 27660
+ },
+ "calorimeter_calibration": [
+  {
+   "calorimeter_kBT_per_issue": 2.2023334180832355,
+   "calorimeter_read_sd": 0.0025,
+   "code": "uniform nine-symbol table",
+   "code_length_bits": 316993,
+   "issued": 100000,
+   "stream": "rng_for('public', 'synthetic-stream/0').integers(9, size=100000)"
+  },
+  {
+   "calorimeter_kBT_per_issue": 2.20051837100713,
+   "calorimeter_read_sd": 0.0025,
+   "code": "uniform nine-symbol table",
+   "code_length_bits": 316994,
+   "issued": 100000,
+   "stream": "rng_for('public', 'synthetic-stream/1').integers(9, size=100000)"
+  },
+  {
+   "calorimeter_kBT_per_issue": 2.202964533258716,
+   "calorimeter_read_sd": 0.0025,
+   "code": "uniform nine-symbol table",
+   "code_length_bits": 316993,
+   "issued": 100000,
+   "stream": "rng_for('public', 'synthetic-stream/2').integers(9, size=100000)"
+  }
+ ],
+ "pointer_calibration": {
+  "fifth": {
+   "A": {
+    "early": 74,
+    "ideal": "late",
+    "issued": 20000,
+    "late": 19323,
+    "missing": 603
+   },
+   "B": {
+    "early": 19312,
+    "ideal": "early",
+    "issued": 20000,
+    "late": 98,
+    "missing": 590
+   },
+   "C": {
+    "early": 19314,
+    "ideal": "early",
+    "issued": 20000,
+    "late": 113,
+    "missing": 573
+   }
+  },
+  "sixth": {
+   "A": {
+    "early": 70,
+    "ideal": "late",
+    "issued": 20000,
+    "late": 19316,
+    "missing": 614
+   },
+   "B": {
+    "early": 82,
+    "ideal": "late",
+    "issued": 20000,
+    "late": 19335,
+    "missing": 583
+   },
+   "C": {
+    "early": 19260,
+    "ideal": "early",
+    "issued": 20000,
+    "late": 128,
+    "missing": 612
+   }
+  }
+ },
+ "ruler_reference_mark": {
+  "mean_m": 2.9504139734447277,
+  "reads": 2000,
+  "sample_sd_m": 0.0015354160522971512,
+  "surveyed_m": 2.95
+ },
+ "source_fifth_only": {
+  "early": 13179,
+  "issued": 20000,
+  "late": 6221,
+  "missing": 600
+ },
+ "source_sixth_only": {
+  "early": 6630,
+  "issued": 20000,
+  "late": 12714,
+  "missing": 656
+ },
+ "status": "public commissioning; not held",
+ "study": "LAW-0026 v2"
+}
