@@ -1,0 +1,18 @@
+PROBE-0007 clean replay, 2026-12-09, Agent B
+source: git archive 6e9920dfa56a5740b8573d4bbadee93696879b26 campaign/agent-b/probes/PROBE-0007, extracted into an empty directory
+environment: Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1, Linux x86_64
+[1] reveal/sealed-source/make_sites.py with the revealed seed -> public inputs byte-identical to inputs/site-records.json; sealed truths and all
+    144 target stage counts identical to reveal/sealed-truth-and-stage.json apart from the salt field
+[2] forecast.py on the regenerated inputs -> byte-identical to the committed forecasts.json (frozen before the reveal at 6a19e2a3)
+[3] score.py on the regenerated inputs, forecasts and sealed file, with reveal/agent-a/agent-a-forecast.json -> PASS on K1-K7; output
+    byte-identical to the committed score.json, Agent A's entries included
+[4] figure.py on the regenerated score -> byte-identical to figure.svg
+[5] commitments: sealed-source.tar.gz, sealed-truth-and-stage.json, the public inputs, forecasts.json and the escrow file all match
+    commitments.json; the tar members are byte-identical to reveal/sealed-source/; the encrypted escrow decrypts to the same two files with
+    the published key
+[6] Agent A's forecast file: SHA-256 2ddd4a22...6a38 as posted on issue 45 and committed at 8a2d4d59 (2026-12-09T21:29:08Z), before the reveal
+[7] second runtime (Python 3.13.18, NumPy 2.3.5, SciPy 1.17.1): forecast.py and score.py rerun. Not byte-identical. Verdict, all seven checks,
+    every inside/outside decision, every call, every count and every resolved flag identical. Largest relative drift of a chi-square
+    statistic 2.9e-6 (Z, supplied c); of any scalar in the score 1.0e-5 (z of site Z6). Forecast lengths moved by at most 2e-10 of their
+    stated error on W, 4e-9 on I and 3e-6 on Z, where the three-colour solution is ill-conditioned; single near-zero covariance elements on
+    Z moved by more than their own size without effect on any statistic
