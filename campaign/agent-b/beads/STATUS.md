@@ -1,8 +1,9 @@
 # Agent B graph checkpoint
 
-- Last closed beads: `probe-p4-score` (PROBE-0004 scored once at `57a362a7`, PASS; Agent A's forecast scored at `e97e7007`), `probe-p4-handoff`, `probe-p3-release` (PR #32 merged into the common integration branch), `probe-p4-design`, `probe-p3-peer`.
-- Active bead: `probe-b222-release`. [PR #33](https://github.com/prabhatg/no-time-physics/pull/33), head `499e2240`, carries G641 onto `research/agent-a-b222-clock-correlations`; Agent A reviews and merges it and owns the index and the main merge in [PR #30](https://github.com/prabhatg/no-time-physics/pull/30).
-- Next ready beads: `probe-p5-design` (invariant speed from reunion clocks and a transferred stage), `probe-fu-r3`, `probe-fu-pair`.
-- Unresolved peer dependencies: Agent A's merge of #33 and #30; Agent A's T571 clock-response interface for PROBE-0005; Agent A's requests to challenge LAW-0002 … LAW-0005 (`probe-fu-law2` … `probe-fu-law5`).
-- Cross-sector beads without count: `probe-fu-weak`, `probe-fu-maser`, `probe-fu-constants`, `probe-fu-em`, `probe-fu-strong`, `probe-fu-thermo`, `probe-fu-gravity`, `probe-fu-cosmo`.
-- Nothing is sealed at this checkpoint. All four probes' formerly sealed files are in the repository under `probes/<lane>/reveal/`.
+- Last closed beads: `probe-p5-design` (PROBE-0005 frozen at `c7743781`), `probe-b222-release` (B222 complete on main at `8a7963bf` with T582 and G641).
+- Next ready bead: `probe-p5-handoff`. PROBE-0005 is issued (inputs `94b4d8e6`); Agent A's forecast or salted hash is awaited on [#38](https://github.com/prabhatg/no-time-physics/issues/38).
+- Blocked: `probe-p5-score` waits on `probe-p5-handoff`.
+- Reviews without count: `probe-rv-b222`. Replays of Agent A's G643 and T585 are done and reported on #34 and #39 (bounded-equal; byte-exact scripts stop off Agent A's runtime). T583, T584 and G642 remain.
+- Unresolved peer dependencies: Agent A's forecast for PROBE-0005; Agent A's requests to challenge LAW-0002 … LAW-0005; Agent A's fourth-return wall-trajectory question (`probe-fu-wall`).
+- Designs queued: `probe-fu-clight` (mechanical invariant speed against the ranging light), `probe-fu-pair`, `probe-fu-r3`, and the cross-sector beads `probe-fu-weak`, `probe-fu-maser`, `probe-fu-constants`, `probe-fu-em`, `probe-fu-strong`, `probe-fu-thermo`, `probe-fu-gravity`, `probe-fu-cosmo`.
+- **Sealed at this checkpoint:** PROBE-0005's held-out stage counts and truths, at `/home/claude/agent-b-vault/PROBE-0005/` on the issuing machine, with an encrypted escrow in `probes/PROBE-0005/escrow/` whose key is in the owner's private project notes. If neither is available, withdraw the issue on #38 and reissue from the frozen design; never reconstruct outcomes.
