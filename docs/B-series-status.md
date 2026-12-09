@@ -1,8 +1,8 @@
 # What the B-series records
 
-B118–B125 add 40 studies. The B-series now covers 625 studies in 125 batches. Next available identifiers are T340 and G403. [Current evidence](evidence.md) · [Theory checkpoint](theory-after-B125.md)
+B118–B126 add 45 studies. The B-series now covers 630 studies in 126 batches. Next available identifiers are T343 and G405. [Current evidence](evidence.md) · [Theory checkpoint](theory-after-B126.md)
 
-[B118](B118.md) · [B119](B119.md) · [B120](B120.md) · [B121](B121.md) · [B122](B122.md) · [B123](B123.md) · [B124](B124.md) · [B125](B125.md)
+[B118](B118.md) · [B119](B119.md) · [B120](B120.md) · [B121](B121.md) · [B122](B122.md) · [B123](B123.md) · [B124](B124.md) · [B125](B125.md) · [B126](B126.md)
 
 B108–B117 add T295–T319 and G358–G382, bringing the B-series to 585 numbered studies. Each five-study batch uses the same eight guide preparations for a distinct set of instrument readings. T320 and G383 are next. [Theory and counterexamples](theory-after-B117.md) · [Live index](evidence.md) · [50-archive download](../project/B108-B117.zip)
 

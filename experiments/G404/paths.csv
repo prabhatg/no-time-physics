@@ -1,0 +1,15 @@
+case,pulse,initial_flux,electric_scale,staggered_mass,hop,seam_phase_rad,relative_seam_hop,duration
+stationary,1,sharp,0,0,0,0,0,1.17
+stationary,2,sharp,0,-0,0,-0,0,0.81
+open,1,0,0.24,0.17,0.77,0,0,1.17
+open,2,0,0.24,-0.17,0.5005,-0,0,0.81
+seam_flat,1,0,0,0,0.77,0,1,1.17
+seam_flat,2,0,0,-0,0.5005,-0,1,0.81
+seam_twist,1,0,0.24,0.17,0.77,0.88,1,1.17
+seam_twist,2,0,0.24,-0.17,0.5005,-0.66,1,0.81
+flux_eigen,1,sharp,0.63,-0.11,0.68,-0.92,1,1.17
+flux_eigen,2,sharp,0.63,0.11,0.442,0.69,1,0.81
+momentum_one,1,1,0.38,0.27,1.03,1.35,1,1.17
+momentum_one,2,1,0.38,-0.27,0.6695,-1.0125,1,0.81
+stress_seam,1,1,0.82,-0.19,0.84,0.54,1,1.17
+stress_seam,2,1,0.82,0.19,0.546,-0.405,1,0.81

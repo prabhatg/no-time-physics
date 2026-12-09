@@ -1,5 +1,11 @@
 # Physics areas, measurements and supplied laws
 
+## B126 · Dynamical matter and winding in a finite gauge ring
+
+Sign-free winding reached 0.73976 matter-return error. An unread field meter changed the initial-state projection by up to 0.49688 and matter return by up to 0.26271.
+
+Periodic four-site Z₃ lattice, staggered background, fermion statistics, electric and hopping energies, global flux preparation, switching durations, projective meter and ℏ=1. [Results and evidence levels](B126.md)
+
 ## B125 · Feedback couples microscopic exchange, drive work and a material record
 
 T338 new-material gave 0.72082828 energy units per issued launch; the registered competitor gave 0.43223818 (absolute difference 0.28859). Registered checks passed. T339 new-material gave 1 dimensionless per issued launch; the registered competitor gave 1.0979768 (absolute difference 0.0979768). Registered checks passed. G400 new-material gave 0.77997573 in-phase contrast per issued launch; the registered competitor gave 0.84754315 (absolute difference 0.0675674). Registered checks passed. G401 new-material gave 4.6493879 length units per issued launch; the registered competitor gave 4.6449327 (absolute difference 0.00445529). Registered checks passed. G402 new-material gave 0.49612632 energy units per issued launch; the registered competitor gave 0 (absolute difference 0.496126). Registered checks passed.
