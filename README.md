@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**B128 · T347 and G409.** Immediate inverse kicks brought the independently propagated material clock and scalar clock within 4.440892e-16 Bloch units. A 0.19-unit response lag left up to 0.06994171. [Evidence and downloads](docs/evidence.md) · [Theory checkpoint](docs/theory-after-B128.md)
+**B129 · T349 and G412.** Funded held-out readings ranged from -0.0970699 to 0.320208 Ramsey y. Maximum candidate error 9.53e-13; full-turn gave an alternative error of 0.320208 Ramsey y. The B124 energy-to-contrast law reached maximum error 1.28e-12 on funded harmonic hold-outs. For full-turn, measured energy predicted contrast 1; two independently read spin components gave 1 (error 6.14953e-13). Funded held-out readings ranged from 7.67924e-25 to 1.10507 E₀. Maximum candidate error 5.67e-13; full-turn gave an alternative error of 1.8432 E₀. [Evidence and downloads](docs/evidence.md) · [Theory checkpoint](docs/theory-after-B129.md)
 
 **Historical checkpoint B117 · T319 and G382.** Two funded returns give identical paid counters and rod marks but split the spin-z reading by 0.16543. A ten-contact ordered record reaches the clock target on every funded read in this grid. Its cost reduces success per launch in four of eight preparations. [Theory at B117](docs/theory-after-B117.md) · [Evidence and reports](docs/evidence.md) · [50-experiment download](project/B108-B117.zip) · [SHA-256](docs/B108-B117_download.sha256)
 

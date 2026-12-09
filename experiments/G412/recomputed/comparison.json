@@ -1,0 +1,162 @@
+{
+  "figure.svg": {
+    "differences": [],
+    "exact_bytes": true,
+    "numeric_values_compared": 217
+  },
+  "forecast.csv": {
+    "differences": [],
+    "exact_bytes": true,
+    "numeric_values_compared": 20
+  },
+  "paths.csv": {
+    "differences": [
+      {
+        "absolute_difference": "3E-12",
+        "field": "row 4/evaluator_spin_x",
+        "number": 0,
+        "original": "0.947347172125",
+        "recomputed": "0.947347172122"
+      },
+      {
+        "absolute_difference": "4E-12",
+        "field": "row 4/evaluator_spin_y",
+        "number": 0,
+        "original": "0.320208268895",
+        "recomputed": "0.320208268899"
+      },
+      {
+        "absolute_difference": "1.709407917342E-13",
+        "field": "row 4/evaluator_force_work_step",
+        "number": 0,
+        "original": "-2.6855445734e-13",
+        "recomputed": "-9.76136656058e-14"
+      },
+      {
+        "absolute_difference": "1.709407917342E-13",
+        "field": "row 4/evaluator_integrated_force_work",
+        "number": 0,
+        "original": "-2.6855445734e-13",
+        "recomputed": "-9.76136656058e-14"
+      },
+      {
+        "absolute_difference": "5.59402432823E-13",
+        "field": "row 4/evaluator_position",
+        "number": 0,
+        "original": "-8.78842406528e-13",
+        "recomputed": "-3.19439973705e-13"
+      },
+      {
+        "absolute_difference": "1.61798928256E-13",
+        "field": "row 4/evaluator_recoil",
+        "number": 0,
+        "original": "-3.45934756931e-13",
+        "recomputed": "-1.84135828675e-13"
+      },
+      {
+        "absolute_difference": "6.752893961523E-25",
+        "field": "row 4/evaluator_work",
+        "number": 0,
+        "original": "7.6792441226e-25",
+        "recomputed": "9.26350161077e-26"
+      },
+      {
+        "absolute_difference": "1E-12",
+        "field": "row 4/evaluator_norm",
+        "number": 0,
+        "original": "1",
+        "recomputed": "0.999999999999"
+      },
+      {
+        "absolute_difference": "1.84641885417E-101",
+        "field": "row 4/evaluator_boundary_population",
+        "number": 0,
+        "original": "3.34090637895e-101",
+        "recomputed": "1.49448752478e-101"
+      }
+    ],
+    "exact_bytes": false,
+    "numeric_values_compared": 306
+  },
+  "result.md": {
+    "differences": [
+      {
+        "absolute_difference": "6.75289E-25",
+        "field": "report",
+        "number": 1,
+        "original": "7.67924e-25",
+        "recomputed": "9.2635e-26"
+      },
+      {
+        "absolute_difference": "6.7528938E-25",
+        "field": "report",
+        "number": 6,
+        "original": "7.679244e-25",
+        "recomputed": "9.263502e-26"
+      },
+      {
+        "absolute_difference": "3.1262522E-25",
+        "field": "report",
+        "number": 8,
+        "original": "3.555106e-25",
+        "recomputed": "4.288538e-26"
+      }
+    ],
+    "exact_bytes": false,
+    "numeric_values_compared": 9
+  },
+  "scores.csv": {
+    "differences": [
+      {
+        "absolute_difference": "6.752893961523E-25",
+        "field": "row 4/latent",
+        "number": 0,
+        "original": "7.6792441226e-25",
+        "recomputed": "9.26350161077e-26"
+      },
+      {
+        "absolute_difference": "6.752893961523E-25",
+        "field": "row 4/funded_conditional",
+        "number": 0,
+        "original": "7.6792441226e-25",
+        "recomputed": "9.26350161077e-26"
+      },
+      {
+        "absolute_difference": "3.12625225949E-25",
+        "field": "row 4/issued_signal",
+        "number": 0,
+        "original": "3.55510606656e-25",
+        "recomputed": "4.2885380707e-26"
+      },
+      {
+        "absolute_difference": "6.752893961532E-25",
+        "field": "row 4/error",
+        "number": 0,
+        "original": "7.6792440946e-25",
+        "recomputed": "9.26350133068e-26"
+      },
+      {
+        "absolute_difference": "5.481304362527E-25",
+        "field": "row 4/refinement",
+        "number": 0,
+        "original": "6.32177573049e-25",
+        "recomputed": "8.40471367963e-26"
+      }
+    ],
+    "exact_bytes": false,
+    "numeric_values_compared": 168
+  },
+  "summary.json": {
+    "differences": [
+      {
+        "absolute_difference": "6.75289E-25",
+        "field": "report",
+        "number": 1,
+        "original": "7.67924e-25",
+        "recomputed": "9.2635e-26"
+      }
+    ],
+    "exact_bytes": false,
+    "numeric_values_compared": 7
+  }
+}

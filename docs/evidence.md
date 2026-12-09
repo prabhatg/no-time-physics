@@ -1,11 +1,12 @@
 # Physics without fundamental time
 
-**Current checkpoint B128 · T347 and G409.** Immediate inverse kicks brought the independently propagated material clock and scalar clock within 4.440892e-16 Bloch units. A 0.19-unit response lag left up to 0.06994171.
+**Current checkpoint B129 · T349 and G412.** Funded held-out readings ranged from -0.0970699 to 0.320208 Ramsey y. Maximum candidate error 9.53e-13; full-turn gave an alternative error of 0.320208 Ramsey y. The B124 energy-to-contrast law reached maximum error 1.28e-12 on funded harmonic hold-outs. For full-turn, measured energy predicted contrast 1; two independently read spin components gave 1 (error 6.14953e-13). Funded held-out readings ranged from 7.67924e-25 to 1.10507 E₀. Maximum candidate error 5.67e-13; full-turn gave an alternative error of 1.8432 E₀.
 
-[Theory after B128](theory-after-B128.md) · [Physics areas and assumptions](physics-areas.md) · [B-series history](B-series-status.md)
+[Theory after B129](theory-after-B129.md) · [Physics areas and assumptions](physics-areas.md) · [B-series history](B-series-status.md)
 
 ## Experiments and original archives
 
+- [B129 · Finite-duration impulses in a trap with an independently specified clock](B129.md) · [Archive SHA-256](B129_checksums.sha256) · [Clean replays](replay/B129.jsonl)
 - [B128 · Finite latency in local recoil-clock compensation](B128.md) · [Archive SHA-256](B128_checksums.sha256) · [Clean replays](replay/B128.jsonl)
 - [B127 · A supported hot cavity at finite compactness](B127.md) · [Archive SHA-256](B127_checksums.sha256) · [Clean replays](replay/B127.jsonl)
 - [B126 · Dynamical matter and winding in a finite gauge ring](B126.md) · [Archive SHA-256](B126_checksums.sha256) · [Clean replays](replay/B126.jsonl)
@@ -22,6 +23,6 @@
 
 ## Next comparison
 
-Close a compensated drive around two different axes, then swap their order. Compare the material clock and two marked corners under the same transducer calibration.
+Test an actively squeezed material response, calibrating the pump independently of the final spin-motion readout.
 
-The next available identifiers are T348 and G410.
+The next available identifiers are T350 and G413.

@@ -1,5 +1,11 @@
 # Physics areas, measurements and supplied laws
 
+## B129 · Finite-duration impulses in a trap with an independently specified clock
+
+Funded held-out readings ranged from -0.0970699 to 0.320208 Ramsey y. Maximum candidate error 9.53e-13; full-turn gave an alternative error of 0.320208 Ramsey y. The B124 energy-to-contrast law reached maximum error 1.28e-12 on funded harmonic hold-outs. For full-turn, measured energy predicted contrast 1; two independently read spin components gave 1 (error 6.14953e-13). Funded held-out readings ranged from 7.67924e-25 to 1.10507 E₀. Maximum candidate error 5.67e-13; full-turn gave an alternative error of 1.8432 E₀.
+
+The external pulse clock fixes dt in ω₀⁻¹, with ω given per reference coordinate time. The harmonic Hamiltonian, linear coupling, mass, charge, length reference, drive amplitude, preparation, detector and all environmental rates remain inputs. The event schedule has an externally supplied physical duration. [Results and evidence levels](B129.md)
+
 ## B128 · Finite latency in local recoil-clock compensation
 
 Immediate inverse kicks brought the independently propagated material clock and scalar clock within 4.440892e-16 Bloch units. A 0.19-unit response lag left up to 0.06994171.

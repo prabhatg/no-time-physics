@@ -1,0 +1,18 @@
+{
+  "source_commit": "8f5df53754221ce7e02246be48f2ebd1095a82f8",
+  "path": "experiments/T346/paths.csv",
+  "source_case": "1",
+  "field": "actuator_J1",
+  "signed_impulse": 0.33800903138193,
+  "decision_input": {
+    "path": "experiments/T336/scores.csv",
+    "case": "unmix-echo",
+    "field": "rival_error",
+    "value": 0.175679695759,
+    "criterion": "If the absorbing-mode contrast error exceeds 0.03 on the prior unmix echo, hold the restoring drive for a half turn to let the trap return momentum during the pulse. Otherwise test a short symmetric correction at the same latency.",
+    "first_branch_chosen": true
+  },
+  "source_selection": "first returned CSV row with 0.18 <= |actuator_J1| <= 2.40",
+  "mapped_signed_drive": 0.4225112892274125,
+  "transducer": "one source impulse unit = one p0, drive = signed impulse / 0.80"
+}
