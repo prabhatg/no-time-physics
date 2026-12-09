@@ -1,0 +1,78 @@
+{
+ "lane": "PROBE-0007",
+ "agent": "B",
+ "title": "Is the invariant speed read from a launched shuttle the speed of the ranging light on the same stage?",
+ "status": "simulation; no laboratory data",
+ "baseline_main": "c49ffec645000e31d7606da6270d554c3e4581b6",
+ "closest_study": "G644 (PROBE-0005), G641 (PROBE-0004), G640 (PROBE-0002)",
+ "units": "length in the surveyed fiducial unit of each site; time in the unit of the T571 phase standard; stage in counts; counter in cycles",
+ "mechanics": {
+  "law": "as G644: x = (c^2 / a)(cosh eta - 1), tau = 2 (c / a) eta, eta = asinh(K / (M c)); a, c and every impulse hidden",
+  "calibration_commands": {
+   "00": 3,
+   "10": 4,
+   "01": 3,
+   "11": 4
+  },
+  "supplied_c": 1.0
+ },
+ "ranging": {
+  "model": "round-trip transit time of colour k to a target at stage length l is 2 l (1 + f r_k) / c_light, timed by the reunion counter; f is the hidden density of the medium at the site",
+  "equivalent_form": "half-transit = theta ((1 - f) * 1 + f * (1 + r_k)), theta = l / c_light: the G640 two-layer system with index columns (1, 1 + r_k) and span theta",
+  "targets_per_site": 8,
+  "target_span_range": [
+   0.3,
+   1.8
+  ],
+  "density_range": [
+   0.3,
+   0.7
+  ],
+  "missing_probability": 0.02
+ },
+ "families": [
+  "W",
+  "I",
+  "Z"
+ ],
+ "family_meaning": {
+  "W": "strongly dispersive medium",
+  "I": "weakly dispersive medium",
+  "Z": "non-dispersive medium"
+ },
+ "sites_per_family": 6,
+ "calibration": {
+  "common_mode_relative_sd": 0.0005,
+  "independent_relative_sd": 0.0005,
+  "description": "as G640, applied to the calibrated index 1 + r_k of the medium; one draw per site"
+ },
+ "stage": {
+  "nominal_pitch": 0.00031,
+  "read_noise_counts": 0.6,
+  "per_read_variance_counts2": 0.4433333333333333,
+  "missing_probability": 0.005
+ },
+ "counter": {
+  "nominal_cycles_per_unit": 2000.0,
+  "read_noise_cycles": 1.5,
+  "per_read_variance_cycles2": 2.4166666666666665,
+  "missing_probability": 0.02,
+  "reference_interval": 5.0
+ },
+ "rules": [
+  "candidate_one_speed",
+  "supplied_c",
+  "no_refractive_correction",
+  "optical_ruler_control"
+ ],
+ "fit": {
+  "iterations": 60,
+  "damping": 0.001
+ },
+ "linearisation_iterations": 12,
+ "thresholds": {
+  "joint_region_level": 0.99,
+  "call_z": 3.5,
+  "resolved_relative_se": 0.005
+ }
+}

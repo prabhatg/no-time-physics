@@ -1,0 +1,68 @@
+{
+ "replicates": 300,
+ "verdicts": {
+  "PASS: where launche": 288,
+  "FAIL-FORECAST": 10,
+  "FAIL-DISCRIMINATION": 2
+ },
+ "checks_passed": {
+  "K1_optical_ruler_control_inside_on_every_family": 292,
+  "K2_W_candidate_inside_at_one_speed_sites_and_outside_at_two_speed_sites": 298,
+  "K3_W_calls_all_correct_and_no_false_call_anywhere": 297,
+  "K4_Z_candidate_inside_and_no_site_resolved": 300,
+  "K5_no_refractive_correction_outside_on_every_family": 300,
+  "K6_W_supplied_c_outside_where_light_speed_is_not_1": 300,
+  "K7_I_candidate_inside_at_one_speed_sites": 300
+ },
+ "inside_count": {
+  "W:candidate_at_one_speed_sites": 298,
+  "W:candidate_at_two_speed_sites": 0,
+  "W:optical_ruler_control": 296,
+  "W:no_refractive_correction": 0,
+  "W:supplied_c_where_light_speed_is_1": 298,
+  "W:supplied_c_where_light_speed_is_not_1": 0,
+  "I:candidate_at_one_speed_sites": 300,
+  "I:candidate_at_two_speed_sites": 296,
+  "I:optical_ruler_control": 299,
+  "I:no_refractive_correction": 0,
+  "I:supplied_c_where_light_speed_is_1": 300,
+  "I:supplied_c_where_light_speed_is_not_1": 285,
+  "Z:candidate_at_one_speed_sites": 300,
+  "Z:candidate_at_two_speed_sites": 300,
+  "Z:optical_ruler_control": 297,
+  "Z:no_refractive_correction": 0,
+  "Z:supplied_c_where_light_speed_is_1": 300,
+  "Z:supplied_c_where_light_speed_is_not_1": 300
+ },
+ "chi2_per_scored_target_mean": {
+  "W": 0.9953851115758209,
+  "I": 0.8363971465669887,
+  "Z": 0.17284881651092443,
+  "W:control": 1.0160467715442025,
+  "I:control": 1.0142272151823428,
+  "Z:control": 0.989067632214438
+ },
+ "light_calls": {
+  "W": {
+   "two_speed_called": 898,
+   "two_speed": 900,
+   "false": 1,
+   "resolved": 1800,
+   "sites": 1800
+  },
+  "I": {
+   "two_speed_called": 13,
+   "two_speed": 900,
+   "false": 0,
+   "resolved": 0,
+   "sites": 1800
+  },
+  "Z": {
+   "two_speed_called": 0,
+   "two_speed": 900,
+   "false": 0,
+   "resolved": 0,
+   "sites": 1800
+  }
+ }
+}
