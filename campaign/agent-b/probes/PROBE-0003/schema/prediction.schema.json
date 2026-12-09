@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PROBE-0003 forecast returned by a predicting agent",
+  "description": "Response-corrected probabilities on the issued denominator for the blinded settings. Either one model at top level (fields model, settings, ...) or a 'models' object whose values have that shape.",
+  "type": "object",
+  "required": ["agent"],
+  "properties": {
+    "agent": {"type": "string", "description": "A or B"},
+    "lane": {"type": "string"},
+    "rule_revision": {"type": "string", "description": "branch, commit and path of the rule that produced the numbers"},
+    "model": {"type": "string"},
+    "settings": {"$ref": "#/$defs/settings"},
+    "covariance": {"$ref": "#/$defs/covariance"},
+    "covariance_quadrature": {"$ref": "#/$defs/covariance"},
+    "issued_table": {"type": "object", "additionalProperties": {"type": "array", "items": {"type": "number"}, "minItems": 9, "maxItems": 9}},
+    "models": {"type": "object", "additionalProperties": {"type": "object", "required": ["settings"], "properties": {"settings": {"$ref": "#/$defs/settings"}, "covariance": {"$ref": "#/$defs/covariance"}, "covariance_quadrature": {"$ref": "#/$defs/covariance"}}}}
+  },
+  "$defs": {
+    "settings": {
+      "type": "object",
+      "propertyNames": {"pattern": "^H(0[1-9]|1[0-2])$"},
+      "minProperties": 12,
+      "additionalProperties": {
+        "type": "object",
+        "required": ["dark", "one_recoil", "se"],
+        "properties": {
+          "dark": {"type": "number", "description": "registered echo, negative port"},
+          "one_recoil": {"type": "number", "description": "registered echo, source away from m = J"},
+          "dark_and_one": {"type": "number"},
+          "dark_quadrature": {"type": "number", "description": "negative port with the active arm advanced by +pi/2"},
+          "se": {"type": "array", "items": {"type": "number", "minimum": 0}, "minItems": 2, "maxItems": 4, "description": "one-standard-error predictive uncertainty in the order dark, one_recoil, dark_and_one, dark_quadrature"}
+        }
+      }
+    },
+    "covariance": {
+      "type": "object",
+      "required": ["order", "matrix"],
+      "properties": {
+        "order": {"type": "array", "items": {"type": "string", "pattern": "^H(0[1-9]|1[0-2]):(dark|one_recoil|dark_quadrature)$"}},
+        "matrix": {"type": "array", "items": {"type": "array", "items": {"type": "number"}}}
+      }
+    }
+  }
+}
