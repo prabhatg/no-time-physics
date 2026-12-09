@@ -2,4 +2,4 @@
 
 Permanent lane ID **PROBE-0001**, Agent B. Executed simulation in the shared open group B221. [Manifest](../../campaign/releases/B221.csv)
 
-[Full results and surviving rivals](../../campaign/agent-b/probes/PROBE-0001/result.md) · [Frozen protocol](../../campaign/agent-b/probes/PROBE-0001/protocol.md) · [Source, inputs, observations and released sealed files](../../campaign/agent-b/probes/PROBE-0001/) · [Clean replay](../../campaign/agent-b/probes/PROBE-0001/clean-replay.log) · [Study ZIP](../../campaign/agent-b/archives/PROBE-0001.zip)
+[Full results and surviving rivals](../../campaign/agent-b/probes/PROBE-0001/result.md) · [Frozen protocol](../../campaign/agent-b/probes/PROBE-0001/protocol.md) · [Source, inputs, observations and released sealed files](../../campaign/agent-b/probes/PROBE-0001/) · [Figure](../../campaign/agent-b/probes/PROBE-0001/figure.svg) · [Clean replay](../../campaign/agent-b/probes/PROBE-0001/clean-replay.log) · [Study ZIP](../../campaign/agent-b/archives/PROBE-0001.zip)

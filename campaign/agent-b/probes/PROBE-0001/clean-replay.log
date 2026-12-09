@@ -6,3 +6,6 @@ environment: Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1, Linux x86_64
 [3] evaluator/derive_inputs.py on the regenerated raw counts -> point estimates and covariance identical (max abs difference 0.0)
 [4] reveal/sealed-source/predictor/predict.py on the regenerated inputs -> forecast identical to reveal/forecast.json apart from the salt field
 [5] commitments: sealed-source.tar.gz, hidden-settings.json, forecast.json, outcomes.json, ledger.npz all match commitments.json; Agent A commitments 853a9b5a... and b9ec9be2... verify with the published salts
+[6] 2026-12-09, second runtime (Python 3.13.18, NumPy 2.3.5, SciPy 1.17.1): bounded replay. Verdict PASS, every inside/outside decision and
+    threshold check identical; chi-square statistics within 1.9 % of the committed ones (bootstrap multinomial stream differs across NumPy versions).
+    Exact JSON equality holds only on the release runtime in ../../releases/environment.txt.

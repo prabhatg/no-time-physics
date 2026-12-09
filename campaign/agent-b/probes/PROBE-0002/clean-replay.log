@@ -5,3 +5,6 @@ environment: Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1, Linux x86_64
 [2] score.py on forecasts.json and reveal/sealed-truth-and-stage.json -> PASS; identical to committed score.json
 [3] commitments: sealed-truth-and-stage.json and sealed-source.tar.gz match commitments.json; forecasts.json unchanged since its commitment
 [4] verification/LAW-0001-rows/verify_rows.py -> all five rows reproduced, max abs difference 2.7e-9
+[5] 2026-12-09, second runtime (Python 3.13.18, NumPy 2.3.5, SciPy 1.17.1): bounded replay. Verdict PASS, checks P1-P7 and all pair decisions
+    identical; candidate spans differ by at most 4e-13 (W), 2e-9 (I), 2e-6 (Z). Exact JSON equality holds only on the release runtime.
+[6] peer/score_agent_a.py reproduces Agent A's posted figures for its pooled forecast (I: Q 42.3806, largest miss 0.028900 on I5-04; W: Q 53.1813).

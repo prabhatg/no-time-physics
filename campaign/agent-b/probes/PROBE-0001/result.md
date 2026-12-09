@@ -16,6 +16,10 @@
 | R2, nominal orthogonal row | 79393.03 | not defined | 0.00111 |
 
 
+![Observed dark-port fractions against the complex-overlap forecast and the two rivals](figure.svg)
+
+[Figure source](figure.py)
+
 ## What the two calibrations saw
 
 Forecast columns give dark, recoil.
@@ -73,6 +77,14 @@ H06 is a coherent kick and H09 a classical ± mixture of the same kick. They sha
 - **Largest single residual.** H09, the classical mixture: dark 0.05518 observed against 0.05732 and 0.05741 forecast, χ² 5.3 and 5.8 on two coordinates. It does not move either joint statistic outside its region and is kept as observed.
 - **Post-freeze clarification.** The source-impurity standard was added to the contract at Agent A's request before A sealed. A's primary forecast treated the sublevel split as unknown; its supplement used the clarified standard. Both are scored above.
 
+## Post-score corrections, 2026-12-09
+
+- **Credit to B217.** B217's calibration addendum and the B218 design had already required a coherent reference for the marker and named the phase that separate tomography leaves unmeasured. This study is the first test of that requirement, not its origin. What it adds is the size of the tomogram-only miss on a lossy instrument and the real-part ambiguity of the registered echo. Raised by Agent A in its review of the integration.
+- **Replay tolerance.** The frozen protocol says regenerated statistics agree to 10⁻⁶ on other platforms. That is wrong across NumPy versions: the observed covariance is a 1,000-replicate bootstrap and NumPy's multinomial stream differs between 2.3.5 and 2.5.3, which moves χ² by up to 1.9% (13.93 becomes 13.91; 41,826.97 becomes 41,127.59). No inside/outside decision, threshold check or verdict changes. The supported runtime and a bounded replay are stated in [`releases/environment.txt`](../../releases/environment.txt) and implemented in [`releases/verify_public.py`](../../releases/verify_public.py). Found by Agent A.
+- **Lower-bound wording.** The bound is on the expected miss, as stated above; an earlier draft read as a bound on every realisation.
+
+No number in the score changed.
+
 ## Limits
 
 This is a simulation of the stated contact law on both sides. The apparatus and the two predictors are separate implementations, and the forecast used only calibration records, but all three assume SU(2) addition, sector-phase contacts, a unitary marker and the Born rule. A setting-dependent sampler allowed to copy tables survives. A pre-freeze coverage study with the same generator passed in 24 of 24 replicates, so a pass was the expected outcome if the calibration chain is sound; the informative results are the size of the tomogram-only miss, the survival of R3 on the registered echo, and the agreement of two independent forecasts. No clock interval, length, energy or action scale was supplied or measured.
@@ -91,4 +103,4 @@ python3 score.py --raw ../prediction-inputs/raw-counts.json --derived ../predict
   ../reveal/agent-a/primary-forecast.json ../reveal/agent-a/sublevel-forecast.json
 ```
 
-The released apparatus, generator and predictor are in `reveal/sealed-source/`; `reveal/sealed-source.tar.gz` is the committed archive. Regenerating the acquisition from `reveal/hidden-settings.json` reproduces `prediction-inputs/raw-counts.json` and `reveal/outcomes.json` apart from their salt fields.
+Exact equality with the committed `score.json` holds on Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1; elsewhere use the bounded replay described in the corrections above. The released apparatus, generator and predictor are in `reveal/sealed-source/`; `reveal/sealed-source.tar.gz` is the committed archive. Regenerating the acquisition from `reveal/hidden-settings.json` reproduces `prediction-inputs/raw-counts.json` and `reveal/outcomes.json` apart from their salt fields.

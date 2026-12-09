@@ -19,6 +19,10 @@
 | Z | diagonal index rule | 13.7 | 0.0766–4.0650 | 0.25168 | 0.89556 | 0 of 6 | 0 of 24, 0 |
 | Z | G597 two-colour rule | not defined | tolerance 0.00016 | median 0.1686 | 1.5578 | identified on 6 of 6 | misses 48 of 48 |
 
+![Forecast minus stage reading for all 144 specimens](figure.svg)
+
+[Figure source](figure.py)
+
 ## What the independent stage established
 
 - **W, 25% departure.** The conditioning rule forecast every one of 48 stage readings within a predictive standard error of at most 0.0010 and ordered all 24 matched pairs. The same least-squares point estimates with timing noise as their only uncertainty have χ² = 616: the shared index-calibration error is three to four times the timing error even here.
@@ -52,4 +56,4 @@ python3 rules.py design.json inputs/optical-records.json /tmp/forecasts.json
 python3 score.py design.json forecasts.json reveal/sealed-truth-and-stage.json /tmp/score.json
 ```
 
-Regenerating the specimens from the released seed is not exposed as a command; `reveal/sealed-source/make_specimens.py` is the generator and `reveal/sealed-truth-and-stage.json` holds its seed and every draw.
+Exact equality with the committed `forecasts.json` and `score.json` holds on Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1. On NumPy 2.3.5 with SciPy 1.17.1 the regenerated spans move by 4 × 10⁻¹³ in W, 2 × 10⁻⁹ in I and 2 × 10⁻⁶ in Z, because `rules.py` inverts ill-conditioned normal matrices; every check and pair decision is unchanged. The bounded replay in [`releases/verify_public.py`](../../releases/verify_public.py) tests exactly that. Regenerating the specimens from the released seed is not exposed as a command; `reveal/sealed-source/make_specimens.py` is the generator and `reveal/sealed-truth-and-stage.json` holds its seed and every draw.
