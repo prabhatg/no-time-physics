@@ -1,4 +1,4 @@
-# Physics areas through B191
+# Physics areas through B192
 
 Each linked study identifies the event rule, arguments available to the instrument, signed results and physical assumptions.
 
@@ -44,5 +44,8 @@ Each linked study identifies the event rule, arguments available to the instrume
 | [B191](B191.md) | Emergent time and quantum material clocks | Second clock Y_B=0.517640260 on a shared first-heat trigger | Isolated A/B transmission and scattering phases | Four-cell exclusion source, supplied phase references and continuous rates | Additive barrier model fits solo calibrations but overpredicts by 0.022954063 |
 | [B191](B191.md) | Thermodynamics and many-body material | Joint-adjacent mean net left-bank heat transfer 0.372188274 per issue at complete-return fraction 0.526331485 | Unit excitation energy and two end occupations | Exact energy quanta; prepared finite source with equal one-site marginals | Endpoint transfer alone misses reverse history; pairing remains observable |
 | [B191](B191.md) | Independent material distance | Pinned-branch success-weighted tip 2.658773410 at return probability 0.877319081 | Three bond-state unloaded marks and unit test-load compliances | Open chain, three elastic elements with independent length units | Additive-barrier prediction misses held-out tip; phase-free calibration survives |
+| [B192](B192.md) | Emergent time and measurement | Same one-site data gives per-issued clock differences 0.039890357 and 0.021552622; uniform-state predictor has minimax error at least 0.009168867 | Independent prepared pair populations and two single-clock responses | Four-cell fixed-energy mixtures, rate law, heat-return stopping and external energy-to-phase scale | Single-site closure fails, also on conditional returned clock means |
+| [B192](B192.md) | Quantum coherence and many-body systems | Two-spin XX and boundary mutual information change; registered two-qubit negativity vanishes in all seven cases | Two-qubit analyzer, single-site readout and joint statistics | Local completely positive jump instrument and coarse return observation | The negativity witness does not distinguish the models in these preparations |
+| [B192](B192.md) | Independent material distance | Conditional loaded tips 3.921291278 versus 4.022299511 marks for adjacent versus outer pair mixtures | Pinned bond rest marks and load compliance | Three serial springs, supplied length unit and decoupled terminal measurement | Equal initial one-site populations do not determine the material span after heat return |
 
 [B158–B177 synthesis](B158-B177-synthesis.md) · [Previous evidence](evidence_B177.md) · [Previous sector results](physics-areas_B177.md)

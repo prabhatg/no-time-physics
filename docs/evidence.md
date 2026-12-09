@@ -1,12 +1,13 @@
 # Physics without fundamental time
 
-**B191 · 70 new studies through T504 and G567.** The five new originals passed local clean replays.
+**B192 · 75 new studies through T507 and G569.** The five new originals passed local clean replays.
 
-[Latest batch and downloads](B191.md) · [Theory checkpoint](theory-after-B191.md) · [Physics areas and assumed scales](physics-areas_B191.md)
+[Latest batch and downloads](B192.md) · [Theory checkpoint](theory-after-B192.md) · [Physics areas and assumed scales](physics-areas_B192.md)
 
 | Batch | Physical comparison | Reproduction |
 |---|---|---|
-| [B191](B191.md) | Two active material clocks on a four-cell heat source | [Theory](theory-after-B191.md) · [SHA-256](B191_checksums.sha256) · [Replay](replay/B191-local.jsonl) |
+| [B192](B192.md) | Heat return distinguishes hidden pair populations without producing a detected two-clock entanglement | [Theory](theory-after-B192.md) · [SHA-256](B192_checksums.sha256) · [Replay](replay/B192-local.jsonl) |
+| [B191](B191.md) | Two active material clocks on a four-cell heat source | [Theory](theory-after-B191.md) · [SHA-256](B191_checksums.sha256) · [Replay](replay/B191-recovery.jsonl) |
 | [B190](B190.md) | One bound transition leaves a material clock phase and discrete recoil lines | [Theory](theory-after-B190.md) · [SHA-256](B190_checksums.sha256) · [Replay](replay/B190-recovery.jsonl) |
 | [B189](B189.md) | Chiral weak currents, recoil kinematics and a finite calorimeter | [Theory](theory-after-B189.md) · [SHA-256](B189_checksums.sha256) · [Replay](replay/B189-recovery.jsonl) |
 | [B188](B188.md) | Two closed non-Abelian loops retain information absent from either loop alone | [Theory](theory-after-B188.md) · [SHA-256](B188_checksums.sha256) · [Replay](replay/B188-recovery.jsonl) |
@@ -25,4 +26,4 @@
 
 The previous 200 originals in B138–B177 were replayed. B118–B136 have 95 verified originals. B137 has five independently recalculated comparisons. Its original archives and scoped histories remain outstanding. [Historical provenance](B137-publication-recovery.md)
 
-The next identifiers are **B192, T505, G568**.
+The next identifiers are **B193, T508, G570**.
