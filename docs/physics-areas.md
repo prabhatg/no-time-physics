@@ -1,4 +1,4 @@
-# Physics areas through B147
+# Physics areas through B148
 
 The entries describe conditional deductions and simulated measurements. Each linked batch names its observable, admissible instruments, conditions for failure and data sources. The cross-sector program tests whether the same local interaction supplies multiple instrument readings.
 
@@ -29,5 +29,7 @@ The entries describe conditional deductions and simulated measurements. Each lin
 | [B147](B147.md) | Mechanics and relational clocks | At U=1.1 the charge-transfer event selects spin polarization +0.679669; reference-fitted strong-coupling extrapolation gives −0.776768 | Unstrained hopping, hopping slope, and one baseline exchange gap for the rival | Common Hamiltonian evolution parameter, Hubbard model, ℏ=1, U and analyzer reference | Exact two-state singlet gap transfers; extrapolating t²/U fails |
 | [B147](B147.md) | Condensed matter and many-body physics | Singlet bond stress changes loaded marked span by up to 0.237480; finite-force compliance differs from bare spring by up to 0.021600 | Empty-spring force/extension and hopping slope | Born–Oppenheimer equilibrium, Hookean bond, Hubbard Hamiltonian and marked length scale | Bare spring and adiabatic-only post-quench transfer fail on held-out trials |
 | [B147](B147.md) | Independent distance | Two electronic clocks are equal on firm/soft specimens of spans 3.889973 and 3.559891; clock-only minimax error ≥0.165041 | Independent rest marks, specimen-specific elastic and slope standards | Calibrated length units and given material constitutive laws; zero applied force | Clock-only absolute span identification fails even with the common rest span specified |
+| [B148](B148.md) | Strong-interaction analogue | Four-leg SU(2) singlet recoupling and ordered pair-return probabilities | One crossed-pair pulse area on positive branch | j=1/2 Gauss singlets, chosen exchange Hamiltonians, exposure and ℏ=1 | Reversal and grouping fail. Continuum SU(3) remains open. |
+| [B148](B148.md) | Quantum measurement | An unread pair measurement changes inverse-pulse return | Same bond calibration | Nonselective projective instrument and Born rule | A physically idle unread meter fails. |
 
 [Earlier physics-area ledger through B137](physics-areas_B137.md) · [Historical provenance](B137-publication-recovery.md)

@@ -1,5 +1,5 @@
 # What the B-series records
 
-B138–B147 add 50 experiments, bringing the B-series to 735 studies. B118–B136 have 95 replayed original archives. B137 has five independent recalculations against published measurements. Its original ZIPs and scoped histories remain outstanding. [B137 evidence and recovery record](B137.md).
+B138–B148 add 55 experiments, bringing the B-series to 740 studies. B118–B136 have 95 replayed original archives. B137 has five independent recalculations against published measurements. Its original ZIPs and scoped histories remain outstanding. [B137 evidence and recovery record](B137.md).
 
 [Current experiments, hashes and replays](evidence.md) · [Earlier history through B137](B-series-status_B137.md)

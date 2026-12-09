@@ -1,0 +1,46 @@
+{
+  "id": "G459",
+  "cases": [
+    {
+      "k": 0,
+      "x": 0
+    },
+    {
+      "k": 1,
+      "x": 0.42
+    },
+    {
+      "k": 2,
+      "x": 0.76
+    },
+    {
+      "k": 3,
+      "x": 1.19
+    },
+    {
+      "k": 4,
+      "x": 1.62
+    },
+    {
+      "k": 5,
+      "x": 2.1
+    },
+    {
+      "k": 6,
+      "x": -1.33
+    },
+    {
+      "k": 7,
+      "x": 2.66
+    }
+  ],
+  "issued_per_profile": 4096,
+  "tolerance": 0.01,
+  "calibration": {
+    "fixture": "one crossed-pair exchange of positive unit exposure, initially pair-12 singlet; count pair-12 returns",
+    "datum": 0.7950985455345915,
+    "branch": "0 < g < pi",
+    "fit": "P12=1-(3/4)sin^2(g/2), gives g=1.1 rad per unit exposure",
+    "rival_fit": "No paired contacts, switching, or unread operation in calibration; every registered rival agrees."
+  }
+}
