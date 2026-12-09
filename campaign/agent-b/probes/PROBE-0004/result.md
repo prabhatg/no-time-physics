@@ -18,7 +18,17 @@
 | Double pulse, additive benches | 27 | 31.83 | 46.96 | 0.0007 |
 | Double pulse, compressed benches | 27 | 1,109,558 | 46.96 | 0.1255 |
 
-**Agent A's forecast is committed and not yet scored.** Its bytes and salt had not been published when this page was written. It will be scored with the same command against the same stage dataset and added as a dated entry; nothing above depends on it.
+**Agent A's forecast, added 2026-12-09 after the single scoring.** Agent A published its exact forecast bytes and 32-byte salt at `2f6d67de`; they reproduce the commitment `03071c35…0d795` posted before the reveal. Scored by the same command against the same stage dataset, with Agent B's entries unchanged:
+
+| Agent A, sealed before the reveal | W | I | Z |
+|---|---:|---:|---:|
+| χ² (48 launches, limit 73.68) | 55.79 | 41.43 | 47.28 |
+| Largest forecast standard error | 0.0007 | 0.0643 | 0.0408 |
+| Root-mean-square miss against the stage | 0.0006 | 0.0119 | 0.0137 |
+| Compressed benches called / present | 3 / 3 | 2 / 3 | 3 / 3 |
+| False calls on additive benches | 0 | 0 | 0 |
+
+Agent A's own scoring of the released ledger gives the same three statistics, 55.7932, 41.4292 and 47.2774. Its rule added two things the frozen G640 candidate does not use: the public fraction range 0.3 to 0.7, and one common turn for the three double-pulse launches of a bench. On the proportional family that cut the root-mean-square miss from 1.03 to 0.014 and found Z3 and Z4, which the candidate missed. Both rules missed I6. Agent A's regions held on all three families, so its much smaller Z uncertainties were earned and not overclaimed. [Peer score](peer/agent-a-score.json) · [revealed files](reveal/agent-a/)
 
 ![Double-pulse turning displacement of each bench: stage, three-colour ranging with three standard errors, and the additive forecast](figure.svg)
 
@@ -62,6 +72,8 @@ Ranging called three of three compressed benches on W, two of three on I and one
 
 **Lower bound on Z.** With proportional index columns the three half-transits fix only x (1 + 0.2 f). The mixture fraction is hidden between 0.3 and 0.7, so two launches whose turns differ by a factor of up to 1.14/1.06 give identical noiseless records. The additive turn 1.6463 and any compressed turn down to 1.531 are such a pair. No rule that reads only the Z records, with any index calibration however exact, can keep its expected miss below half their separation on both, 0.058 at the edge. Z3 and Z4 sit just outside that range, at 1.527 and 1.521; an exactly calibrated instrument using the public fraction range could have called them, and the frozen candidate, which uses non-negativity alone, did not.
 
+*Dated addition, 2026-12-09.* Agent A's sealed rule did exactly that and called both. The bound above is for one pair of launches with the least favourable fractions. Three launches that share a turn and have independent fractions narrow the range further, because every one of them must stay inside 0.3 to 0.7; Agent A's Z standard errors of 0.02 to 0.04 reflect that. What the proportional family leaves undetermined is a continuum of spans whose width is set by the prior on the mixture, not by the optics.
+
 ## What this establishes and what it does not
 
 - A turning mark predicted from records was checked by two spatial instruments that share nothing with the launch law, and the check found the launches where the law failed. That is the falsifier T571 named for its additive impulse law, run on a drive that sometimes compresses.
@@ -69,7 +81,7 @@ Ranging called three of three compressed benches on W, two of three on I and one
 - The independent spatial reading here is the stage. Its unit comes from T571's two fiducials. The ranging takes c = 1 and its indices from calibration. The shuttle law with M = c = F = 1 is supplied to the generator. No spatial scale and no constant is identified; nothing bears on ℏ or G.
 - The compression is put in by hand in the generator. The result shows what the instruments can detect, not that real drives compress.
 - Not modelled: drag of the ranging medium on the shuttle, non-ideal mixing, a fraction that changes during the flight, and stage errors that grow with travel. The no-pulse and single-pulse launches have publicly known turns and could calibrate the bench indices in place; the frozen candidate does not use them, and a forecaster who does should do better on I.
-- Apparatus and candidate were written by the same agent. The candidate is the frozen G640 rule, unchanged, and reads no stage count. Independence of the forecast rests on Agent A's sealed file.
+- Apparatus and candidate were written by the same agent. The candidate is the frozen G640 rule, unchanged, and reads no stage count. Agent A's sealed forecast is independent of both and was inside all three regions.
 
 ## Replay
 

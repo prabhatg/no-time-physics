@@ -10,4 +10,6 @@ environment: Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1, Linux x86_64
     members are byte-identical to reveal/sealed-source/; the encrypted escrow decrypts to the same two files
 [6] second runtime (Python 3.13.18, NumPy 2.3.5, SciPy 1.17.1): forecast.py and score.py rerun. Verdict, all seven checks, every inside/outside
     decision and all 18 additivity calls identical; chi-square statistics within 7.3e-10 on W and I and 1.3e-5 on Z (near-singular inversions)
-not replayed here: Agent A's forecast (committed by salted hash 03071c35...0d795; bytes and salt not yet published)
+[7] 2026-12-09, after Agent A's reveal at 2f6d67de: SHA-256(domain string, zero byte, 32 salt bytes, forecast bytes) = 03071c35...0d795, verified.
+    score.py with reveal/agent-a/forecast.canonical.json appended -> every Agent B entry identical to the committed score.json; Agent A
+    W 55.7932, I 41.4292, Z 47.2774, all inside 73.6826; calls 3/3, 2/3, 3/3 with no false call (peer/agent-a-score.json)
