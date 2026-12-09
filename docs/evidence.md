@@ -1,12 +1,13 @@
 # Physics without fundamental time
 
-**B188 · 55 new studies through T497 and G559.** The five new originals passed local clean replays.
+**B189 · 60 new studies through T499 and G562.** The five new originals passed local clean replays.
 
-[Latest batch and downloads](B188.md) · [Theory checkpoint](theory-after-B188.md) · [Physics areas and assumed scales](physics-areas_B188.md)
+[Latest batch and downloads](B189.md) · [Theory checkpoint](theory-after-B189.md) · [Physics areas and assumed scales](physics-areas_B189.md)
 
 | Batch | Physical comparison | Reproduction |
 |---|---|---|
-| [B188](B188.md) | Two closed non-Abelian loops retain information absent from either loop alone | [Theory](theory-after-B188.md) · [SHA-256](B188_checksums.sha256) · [Replay](replay/B188-local.jsonl) |
+| [B189](B189.md) | Chiral weak currents, recoil kinematics and a finite calorimeter | [Theory](theory-after-B189.md) · [SHA-256](B189_checksums.sha256) · [Replay](replay/B189-local.jsonl) |
+| [B188](B188.md) | Two closed non-Abelian loops retain information absent from either loop alone | [Theory](theory-after-B188.md) · [SHA-256](B188_checksums.sha256) · [Replay](replay/B188-recovery.jsonl) |
 | [B187](B187.md) | A reference charge-transfer clock, two interacting fermions and magnetic recoil | [Theory](theory-after-B187.md) · [SHA-256](B187_checksums.sha256) · [Replay](replay/B187-recovery.jsonl) |
 | [B186](B186.md) | A common electric edge couples two plaquette clocks | [Theory](theory-after-B186.md) · [SHA-256](B186_checksums.sha256) · [Replay](replay/B186-recovery.jsonl) |
 | [B185](B185.md) | Magnetic plaquette exchange, matter clocks and an independent ruler | [Theory](theory-after-B185.md) · [SHA-256](B185_checksums.sha256) · [Replay](replay/B185-recovery.jsonl) |
@@ -22,4 +23,4 @@
 
 The previous 200 originals in B138–B177 were replayed. B118–B136 have 95 verified originals. B137 has five independently recalculated comparisons. Its original archives and scoped histories remain outstanding. [Historical provenance](B137-publication-recovery.md)
 
-The next identifiers are **B189, T498, G560**.
+The next identifiers are **B190, T500, G563**.

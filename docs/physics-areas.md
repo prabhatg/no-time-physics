@@ -1,4 +1,4 @@
-# Physics areas through B188
+# Physics areas through B189
 
 Each linked study identifies the event rule, arguments available to the instrument, signed results and physical assumptions.
 
@@ -36,5 +36,7 @@ Each linked study identifies the event rule, arguments available to the instrume
 | [B187](B187.md) | Mechanical action calibration | Exactly clock-equivalent clamped sources deposit 0.297405 and 0.892214 momentum units; worst clock-only error ≥0.297405 | Independent magnetic slope and calibrated reaction impulse meter | Common scaling of electric/magnetic/matter energies, slope and ℏ at fixed clamped geometry | Absolute action scale and reaction impulse remain unidentified from clocks alone |
 | [B188](B188.md) | Strong-interaction analogue | Shared-edge motion preserves AB, while joint Wilson phases and return amplitudes distinguish orientations | Single-loop electric hopping and Wilson phase | Finite S3, two plaquettes, edge Laplacian, magnetic Hamiltonian and exposure | Independent edges and products of single-loop characters fail; no continuum confinement result. |
 | [B188](B188.md) | Quantum measurement | Unread shared-edge electric-energy measurement changes magnetic echo | Same one-loop spectroscopy | Projective backaction, coherent gauge preparation and ℏ=1 | Two independent edge meters fail to reproduce the shared meter. |
+| [B189](B189.md) | Weak interactions | Chiral interchange, finite-mass interference and per-line flavor weights predict held-out recoil gates and counts | Beam and electron standards, exposure and calorimeter moments | Tree-level contact amplitude, gL/gR, free electron, external flavor phase and c=ℏ=1 | Unswapped antineutrino couplings, wrong interference sign and line-averaged flavor weights fail. |
+| [B189](B189.md) | Measurement and mechanics | Joint recoil energy-angle acceptance and conditional detector tail | Telescope geometry and energy response | Two-body four-momentum conservation and reconstructed noise law | Factorized acceptances and equal-variance two-point response fail. |
 
 [B158–B177 synthesis](B158-B177-synthesis.md) · [Previous evidence](evidence_B177.md) · [Previous sector results](physics-areas_B177.md)
