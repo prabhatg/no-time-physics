@@ -1,0 +1,118 @@
+{
+ "lane": "PROBE-0005",
+ "agent": "B",
+ "kind": "peer forecast scored by the owner's frozen scorer in the single scoring run of 2026-12-09",
+ "forecast_file": "agent-a-forecast.json",
+ "peer_commit": "ce8c900ee1764a1f10c156fef4aae7f03917acf6",
+ "peer_commit_time": "2026-12-09T20:51:28Z",
+ "sha256": "66fd4211bf9c84b607d8abd58426be1e283fcdb8d81b5782f4baaa893debecbc",
+ "sha256_verified": true,
+ "launches_forecast": 280,
+ "peers": {
+  "agent-a-forecast.json": {
+   "R": {
+    "n": 93,
+    "chi2": 97.11997081222702,
+    "limit": 127.63291290105586,
+    "inside": true,
+    "max_abs_residual": 0.0021611636604537132,
+    "rms_residual": 0.0007147923954758678,
+    "calls": {
+     "R1": {
+      "c_call": "none",
+      "drive_call": null
+     },
+     "R2": {
+      "c_call": "none",
+      "drive_call": null
+     },
+     "R3": {
+      "c_call": "higher",
+      "drive_call": null
+     },
+     "R4": {
+      "c_call": "higher",
+      "drive_call": null
+     },
+     "R5": {
+      "c_call": "none",
+      "drive_call": null
+     },
+     "R6": {
+      "c_call": "lower",
+      "drive_call": null
+     }
+    }
+   },
+   "M": {
+    "n": 93,
+    "chi2": 103.81589248807485,
+    "limit": 127.63291290105586,
+    "inside": true,
+    "max_abs_residual": 0.0010719475955472957,
+    "rms_residual": 0.0003880012554280551,
+    "calls": {
+     "M1": {
+      "c_call": "none",
+      "drive_call": null
+     },
+     "M2": {
+      "c_call": "none",
+      "drive_call": null
+     },
+     "M3": {
+      "c_call": "none",
+      "drive_call": null
+     },
+     "M4": {
+      "c_call": "none",
+      "drive_call": null
+     },
+     "M5": {
+      "c_call": "none",
+      "drive_call": null
+     },
+     "M6": {
+      "c_call": "none",
+      "drive_call": null
+     }
+    }
+   },
+   "N": {
+    "n": 94,
+    "chi2": 106.17119786100012,
+    "limit": 128.80324890961418,
+    "inside": true,
+    "max_abs_residual": 0.0007105860793407467,
+    "rms_residual": 0.00025377707116617897,
+    "calls": {
+     "N1": {
+      "c_call": "none",
+      "drive_call": null
+     },
+     "N2": {
+      "c_call": "none",
+      "drive_call": null
+     },
+     "N3": {
+      "c_call": "none",
+      "drive_call": null
+     },
+     "N4": {
+      "c_call": "none",
+      "drive_call": null
+     },
+     "N5": {
+      "c_call": "none",
+      "drive_call": null
+     },
+     "N6": {
+      "c_call": "none",
+      "drive_call": null
+     }
+    }
+   }
+  }
+ },
+ "c_calls_identical_to_agent_b": true
+}
