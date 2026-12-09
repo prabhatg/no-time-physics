@@ -1,0 +1,203 @@
+{
+  "id": "T408",
+  "batch": 153,
+  "metric": "no_flip",
+  "title": "A silent contact clock with persistent pinning",
+  "question": "Can consecutive contacts with no registered switch distinguish specimen-fixed mobility from a newly drawn mobility at each contact?",
+  "units": "probability",
+  "limit": "The instrument counts whether any domain switched during the entire contact word. A silent clock includes every issued history with zero switches.",
+  "cases": [
+    {
+      "name": "no-contact",
+      "force": 0.0,
+      "beta": 1.0,
+      "contacts": [],
+      "budget": 1,
+      "control": true
+    },
+    {
+      "name": "single-contact",
+      "force": 0.0,
+      "beta": 1.0,
+      "contacts": [
+        [
+          1,
+          1.6
+        ]
+      ],
+      "budget": 1,
+      "control": true
+    },
+    {
+      "name": "repeat-one",
+      "force": 0.0,
+      "beta": 1.2,
+      "contacts": [
+        [
+          1,
+          1.9
+        ],
+        [
+          1,
+          1.9
+        ],
+        [
+          1,
+          1.9
+        ],
+        [
+          1,
+          1.9
+        ],
+        [
+          1,
+          0.0
+        ]
+      ],
+      "budget": 1,
+      "control": false
+    },
+    {
+      "name": "three-pulse",
+      "force": 0.25,
+      "beta": 2.1,
+      "contacts": [
+        [
+          1,
+          -1.8
+        ],
+        [
+          1,
+          -1.8
+        ],
+        [
+          1,
+          -1.8
+        ],
+        [
+          1,
+          1.8
+        ],
+        [
+          1,
+          1.8
+        ],
+        [
+          1,
+          1.8
+        ],
+        [
+          0,
+          0.25
+        ]
+      ],
+      "budget": 1,
+      "control": false
+    },
+    {
+      "name": "neighbor-revisit",
+      "force": 0.0,
+      "beta": 1.65,
+      "contacts": [
+        [
+          0,
+          1.85
+        ],
+        [
+          1,
+          1.85
+        ],
+        [
+          0,
+          1.85
+        ],
+        [
+          1,
+          -1.2
+        ],
+        [
+          0,
+          -1.2
+        ],
+        [
+          1,
+          0.0
+        ]
+      ],
+      "budget": 1,
+      "control": false
+    },
+    {
+      "name": "tension-hold",
+      "force": -0.45,
+      "beta": 0.85,
+      "contacts": [
+        [
+          0,
+          1.8
+        ],
+        [
+          1,
+          1.8
+        ],
+        [
+          2,
+          1.8
+        ],
+        [
+          3,
+          1.8
+        ],
+        [
+          3,
+          -0.45
+        ],
+        [
+          1,
+          -0.45
+        ]
+      ],
+      "budget": 1,
+      "control": false
+    },
+    {
+      "name": "thermal-jitter",
+      "force": 0.0,
+      "beta": 0.5,
+      "contacts": [
+        [
+          0,
+          0.0
+        ],
+        [
+          1,
+          0.0
+        ],
+        [
+          1,
+          0.0
+        ],
+        [
+          0,
+          0.0
+        ],
+        [
+          2,
+          0.0
+        ],
+        [
+          2,
+          0.0
+        ],
+        [
+          1,
+          0.0
+        ]
+      ],
+      "budget": 1,
+      "control": false
+    }
+  ],
+  "tolerance": 1e-07,
+  "separation": 0.0001
+}
