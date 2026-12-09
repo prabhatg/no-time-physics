@@ -4,7 +4,7 @@ Read [the B224 checkpoint](../../docs/B224-first-three.md), the [archive manifes
 
 The linked-return simulation and independent aluminum-clock extraction are released. See [issue 48](https://github.com/prabhatg/no-time-physics/issues/48) for the four surviving fractions and the independent instrument evaluation, and [issue 52](https://github.com/prabhatg/no-time-physics/issues/52) for both reader commitments and parser correction. The next predeclared physical discriminators are a newly calibrated early-return timer on a fresh cohort, and a changed RF frequency at matched RMS speed. Reacquiring part of an existing protocol alone earns no new ID. Check the Beads dependencies and latest claims before choosing a discriminator.
 
-The [portable pre-integration graph](checkpoints/B224-first-three/README.md) records the public freezes, source checks, clean replay and two milestone assignments. Check the associated issues for the post-merge graph. The active independent databases are local.
+The [post-merge dependency graph](checkpoints/B224-main-first-three/README.md) closes both canonical releases and records the independent checks. The [earlier pre-integration graph](checkpoints/B224-first-three/README.md) records the public freezes, source checks, clean replay and two milestone assignments. Check the associated issues for the post-merge graph. The active independent databases are local.
 
 ## Earlier recovery points
 
