@@ -1,0 +1,33 @@
+{
+  "calorimeter": {
+    "Q0_kBT_per_issue": 0.0,
+    "calibration_sigma": 0.0015,
+    "held_sigma_target": 0.0025,
+    "xi": 1.0
+  },
+  "endpoint_ruler": {
+    "expected_m": 2.950891,
+    "missing_probability": 0.004,
+    "one_read_sigma_m": 0.0015
+  },
+  "fifth_only": {
+    "early": 13471,
+    "issued": 20000,
+    "late": 5926,
+    "missing": 603
+  },
+  "provenance": "deterministic public domain-separated commissioning seeds",
+  "pure_route_pointer_calibration": {
+    "conditional_wrong_bin": 0.006,
+    "efficiency": 0.97
+  },
+  "sixth_only": {
+    "early": 5126,
+    "issued": 20000,
+    "late": 14248,
+    "missing": 626
+  },
+  "status": "public commissioning; not held",
+  "study": "LAW-0026",
+  "units": "counts per issued preparation"
+}

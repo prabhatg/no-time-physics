@@ -1,0 +1,3 @@
+# T588 · Linked return records, terminal spin and reset heat
+
+Four fixed swap fractions survived the 99% joint timing, spin and heat comparison. The 50% swap, independent pointers and last-record spin rivals failed. All 330,000 issued preparations and all nine controls are accounted for. The independently read endpoint was 2.951858921 m. Agent B independently evaluated the frozen forecast. The earlier circular apparatus was stopped before issuing held observations. [Full result and limitations](../../campaign/agent-a/studies/LAW-0026/result.md) · [Scored readings](../../campaign/agent-a/studies/LAW-0026/score.json) · [Clean replay](../../campaign/agent-a/studies/LAW-0026/clean-replay.log)

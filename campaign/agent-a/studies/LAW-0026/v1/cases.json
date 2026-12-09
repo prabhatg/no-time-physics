@@ -1,0 +1,30 @@
+{
+  "study": "LAW-0026",
+  "status": "prospective",
+  "issue": "https://github.com/prabhatg/no-time-physics/issues/48",
+  "primary_issued": 100000,
+  "held_total_issued": 320000,
+  "primary_labels": [
+    "p_early_early", "p_early_late", "p_early_missing",
+    "p_late_early", "p_late_late", "p_late_missing",
+    "p_missing_early", "p_missing_late",
+    "spin_early_early", "spin_early_late",
+    "spin_late_early", "spin_late_late", "heat_kBT_per_issue"
+  ],
+  "omitted_normalization_cell": "p_missing_missing",
+  "chi2_cutoff_99_df13": 27.68825,
+  "controls": [
+    {"name": "coil_off_x", "issued": 30000, "expected": 0.0},
+    {"name": "coil_off_y", "issued": 30000, "expected": 0.0},
+    {"name": "fundamental_y", "issued": 30000, "expected": 0.0},
+    {"name": "second_harmonic_x", "issued": 30000, "expected": "mixture weighted positive"},
+    {"name": "second_harmonic_y", "issued": 30000, "expected": 0.0},
+    {"name": "timing_window_swap", "issued": 30000, "expected": "early/late labels exchange"},
+    {"name": "endpoint_ruler", "issued": 40000, "expected_m": 2.950891}
+  ],
+  "missing_policy": "retain every miss in issued denominator; no complete-case score",
+  "candidate": "one route state predicts both linked records, spin and joint reset heat",
+  "rivals": ["factorized_records", "last_record_only"],
+  "surviving_rival": "unrestricted hidden path controller"
+}
+

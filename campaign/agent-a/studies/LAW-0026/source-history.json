@@ -1,0 +1,291 @@
+{
+  "A_source_files": {
+    "v1/README.md": {
+      "git_blob": "ebcd3cd48fd4e05da722e23fe6250be9a03699d2",
+      "public_commit": "a0dee9d9986ef15324d246e1bca9c1ae0a856dd7",
+      "sha256": "088549b6f620ae54d3367f45f178e5ff0f13b0f5d79d5cba1046eeb743acee62",
+      "source_path": "campaign/agent-a/studies/LAW-0026/README.md"
+    },
+    "v1/SHA256SUMS": {
+      "git_blob": "27c5cec1ecc4189a8c3cc197741b515a5aa4f9d2",
+      "public_commit": "f61e628ff825920765a2fb3cf0fa33a4653ea859",
+      "sha256": "53de398f03bfb48f3ab9233ec52abcad1ebfe481ceb58dc689f1b11683321e5e",
+      "source_path": "campaign/agent-a/studies/LAW-0026/SHA256SUMS"
+    },
+    "v1/apparatus-v2-interface.md": {
+      "git_blob": "85d15ad469689f3593e05ed407ae3bdd5fc1cc4c",
+      "public_commit": "ca538e8496651d3526696811bc0df4b24c230f92",
+      "sha256": "e02f7cfd99ab51639b998291270530cfcf9fb38911337d7db4e20ea62963b6f3",
+      "source_path": "campaign/agent-a/studies/LAW-0026/apparatus-v2-interface.md"
+    },
+    "v1/apparatus/commission.py": {
+      "git_blob": "059bf405268ea4f74c660dcb0ee22a6e26b34caa",
+      "public_commit": "a0dee9d9986ef15324d246e1bca9c1ae0a856dd7",
+      "sha256": "fb4a9f441236582e33454923a8f272f29c804a8d1a3cae8d849286509ff8fed2",
+      "source_path": "campaign/agent-a/studies/LAW-0026/apparatus/commission.py"
+    },
+    "v1/apparatus/issue_held.py": {
+      "git_blob": "b8464d8595625a2e15d0adeddf40e0aa52e3982c",
+      "public_commit": "a0dee9d9986ef15324d246e1bca9c1ae0a856dd7",
+      "sha256": "caa61185e74860b4b37e7efbb648e84182e5de00ec286c2f9c14e8fa5fcda42f",
+      "source_path": "campaign/agent-a/studies/LAW-0026/apparatus/issue_held.py"
+    },
+    "v1/audit_forecast.py": {
+      "git_blob": "57c4759e995b8133fd58a8e3f15dcfb6fcbf261d",
+      "public_commit": "f61e628ff825920765a2fb3cf0fa33a4653ea859",
+      "sha256": "7ea0d41c14ae94c6e0c6acb684e6df73323d642ba26ab16a69fab1117aca439e",
+      "source_path": "campaign/agent-a/studies/LAW-0026/audit_forecast.py"
+    },
+    "v1/calibrate.py": {
+      "git_blob": "40af8550d0ce9ed7820b207a6333faeb66bc0aed",
+      "public_commit": "655141c9f2059aead3244f59575af91634c65cd4",
+      "sha256": "8cdd65ce26ef14644a9ced50a21f6e088b5d139abb12614915b2a6bdd815ff19",
+      "source_path": "campaign/agent-a/studies/LAW-0026/calibrate.py"
+    },
+    "v1/calibration.json": {
+      "git_blob": "9b5163cbd791e50a0d2e8493aa410340d7be0b4b",
+      "public_commit": "655141c9f2059aead3244f59575af91634c65cd4",
+      "sha256": "f34ec9bd4a698373f21a63edd29452e6a99f3d11696258b31d2a6f1cb97b28d5",
+      "source_path": "campaign/agent-a/studies/LAW-0026/calibration.json"
+    },
+    "v1/cases.json": {
+      "git_blob": "0f935317d7a9926457a7aa3dfec56932fccfeb5d",
+      "public_commit": "a0dee9d9986ef15324d246e1bca9c1ae0a856dd7",
+      "sha256": "64d0f800466eb09a227084ad3a3911ce8a3ccc598e8c93619acf3b80d110a82a",
+      "source_path": "campaign/agent-a/studies/LAW-0026/cases.json"
+    },
+    "v1/commissioning.json": {
+      "git_blob": "a2fd263f56cca3aafded594b481d5b1fca900b6e",
+      "public_commit": "655141c9f2059aead3244f59575af91634c65cd4",
+      "sha256": "41ced814c979cfd473580447587349146b67d78e7dab6af9d09764f20f00edda",
+      "source_path": "campaign/agent-a/studies/LAW-0026/commissioning.json"
+    },
+    "v1/environment.txt": {
+      "git_blob": "5a5667785ffca1e3c0a7ff2510b2e89d121e8469",
+      "public_commit": "a0dee9d9986ef15324d246e1bca9c1ae0a856dd7",
+      "sha256": "5b9cce48767dd04c338cc891683d6583d4da633b824ba92911be4e718e158870",
+      "source_path": "campaign/agent-a/studies/LAW-0026/environment.txt"
+    },
+    "v1/forecast-audit.json": {
+      "git_blob": "63b2cd4ed57aae51893da8711ccafc2b6c574c5d",
+      "public_commit": "f61e628ff825920765a2fb3cf0fa33a4653ea859",
+      "sha256": "5ca7533c6e19fa6dbcf935365d9b4d56180058fb98f84449cf52da5a80e0b555",
+      "source_path": "campaign/agent-a/studies/LAW-0026/forecast-audit.json"
+    },
+    "v1/forecast.json": {
+      "git_blob": "7172110e7e0c56b944aaeb644c8b5cd7b5795349",
+      "public_commit": "f61e628ff825920765a2fb3cf0fa33a4653ea859",
+      "sha256": "8a926b2c4eed99c174e22014ced316df31060e997f96d2d8bb4693a02e920f3e",
+      "source_path": "campaign/agent-a/studies/LAW-0026/forecast.json"
+    },
+    "v1/forecast.py": {
+      "git_blob": "fb10d7f3e1a136ec2bc06ad92fb8a18932b48b09",
+      "public_commit": "f61e628ff825920765a2fb3cf0fa33a4653ea859",
+      "sha256": "164b3d6f001215fe3cd80feae6de27d280c1ad713a64bafd137e0a16377b7181",
+      "source_path": "campaign/agent-a/studies/LAW-0026/forecast.py"
+    },
+    "v1/freeze-verification.json": {
+      "git_blob": "e373eab77890b77814bcb58237cc736399994611",
+      "public_commit": "f61e628ff825920765a2fb3cf0fa33a4653ea859",
+      "sha256": "05f16e7b51e7f88cdd74ed933bbe1be1cfa509606819ecbcb209f47deb143f36",
+      "source_path": "campaign/agent-a/studies/LAW-0026/freeze-verification.json"
+    },
+    "v1/model.py": {
+      "git_blob": "cf187f8c5032ffba1bf2e16be3f0051d8c1ae30f",
+      "public_commit": "a0dee9d9986ef15324d246e1bca9c1ae0a856dd7",
+      "sha256": "fbcb2f9affa2c8965ab47b9336832fe5aa9b3128f92933f6f4da1dd88c1a5aa8",
+      "source_path": "campaign/agent-a/studies/LAW-0026/model.py"
+    },
+    "v1/postfreeze-apparatus-failure.md": {
+      "git_blob": "9b86ac15137950485c2d359c87868fc3d3e6104d",
+      "public_commit": "ca538e8496651d3526696811bc0df4b24c230f92",
+      "sha256": "498f44caeb7266d0230945db0b96e935b4a144752b5c5561b4674f8bec1cee16",
+      "source_path": "campaign/agent-a/studies/LAW-0026/postfreeze-apparatus-failure.md"
+    },
+    "v1/protocol.md": {
+      "git_blob": "dd5f935442c59323da646d2db4aeb7a16b70e61d",
+      "public_commit": "a0dee9d9986ef15324d246e1bca9c1ae0a856dd7",
+      "sha256": "ab1c74b63b2131b65d10d2547d96a39dd2bd368418ebc4750630b66af51ca183",
+      "source_path": "campaign/agent-a/studies/LAW-0026/protocol.md"
+    },
+    "v1/score.py": {
+      "git_blob": "79696f7bafb2ad612fda22ca7e899c12a9d41b16",
+      "public_commit": "f61e628ff825920765a2fb3cf0fa33a4653ea859",
+      "sha256": "af448661611065c06e5915f5757f82d33e3ed58d7b0d3b54447678c7ad22fc3b",
+      "source_path": "campaign/agent-a/studies/LAW-0026/score.py"
+    },
+    "v1/verify_freeze.py": {
+      "git_blob": "e23ebc409c2121cfdf3ead75f2c81b416796db5e",
+      "public_commit": "f61e628ff825920765a2fb3cf0fa33a4653ea859",
+      "sha256": "9a10c6cbbb204ca02eeb0f49c864f48fba24df4087191b49c4c512b24b414860",
+      "source_path": "campaign/agent-a/studies/LAW-0026/verify_freeze.py"
+    },
+    "v2/DECISION.md": {
+      "git_blob": "0228f028e0d933e1e1314719329f63be50505b81",
+      "public_commit": "896143f6fbfee6456243b44df4ae40dfd75ae01a",
+      "sha256": "09ec028b840bf42a249f2822f537a98578ee14a0206d1fb4c2901dbbc19d6688",
+      "source_path": "campaign/agent-a/studies/LAW-0026/v2/DECISION.md"
+    },
+    "v2/README.md": {
+      "git_blob": "e8fc728353ea3de789e2303b2a5352ea2d34caeb",
+      "public_commit": "896143f6fbfee6456243b44df4ae40dfd75ae01a",
+      "sha256": "2e841f89af211baa6e1a5b6a44e7d116e82d23868f4da6494c4d85294b4f61d2",
+      "source_path": "campaign/agent-a/studies/LAW-0026/v2/README.md"
+    },
+    "v2/SHA256SUMS": {
+      "git_blob": "494e45d70a99da8b4c926438ad6b1ccfbc926f73",
+      "public_commit": "896143f6fbfee6456243b44df4ae40dfd75ae01a",
+      "sha256": "6cd12ee86ee1a752c1f26365d47b79437543f201e13bc5e55de4cb36c99fd841",
+      "source_path": "campaign/agent-a/studies/LAW-0026/v2/SHA256SUMS"
+    },
+    "v2/audit/README.md": {
+      "git_blob": "c9de6bb8998bb4551ce92a839fabdbe5503658cb",
+      "public_commit": "896143f6fbfee6456243b44df4ae40dfd75ae01a",
+      "sha256": "ad3846d0aa2a6ca556f0bb91c61996123e35ee2ccd475a3b033079c82bd79907",
+      "source_path": "campaign/agent-a/studies/LAW-0026/v2/audit/README.md"
+    },
+    "v2/audit/audit-output.json": {
+      "git_blob": "02fbfaed2634fe4c23a3526e53df6d033e0f1b59",
+      "public_commit": "896143f6fbfee6456243b44df4ae40dfd75ae01a",
+      "sha256": "017fe250c4c7d5187b06e9555b210b4b531a068a44613672be5d016918a1cbbd",
+      "source_path": "campaign/agent-a/studies/LAW-0026/v2/audit/audit-output.json"
+    },
+    "v2/audit/audit_public.py": {
+      "git_blob": "2f870ce18e5bc7dae3be9e30efe379777d41be8a",
+      "public_commit": "896143f6fbfee6456243b44df4ae40dfd75ae01a",
+      "sha256": "4b18bfc0652a8741b379932aa60a1f3d3bc3da0554a999d5827084ca862a9ed3",
+      "source_path": "campaign/agent-a/studies/LAW-0026/v2/audit/audit_public.py"
+    },
+    "v2/forecast.json": {
+      "git_blob": "545ba408e2599ae8a25dd41738cba5d4fc2fa44e",
+      "public_commit": "896143f6fbfee6456243b44df4ae40dfd75ae01a",
+      "sha256": "870371fe8e526c1671a70f2d1750680d847dba89a481ed6c27ebe15ff1b611df",
+      "source_path": "campaign/agent-a/studies/LAW-0026/v2/forecast.json"
+    },
+    "v2/graph/README.md": {
+      "git_blob": "789b2ca9715dd300178d5321e4a00b6b7b4dd243",
+      "public_commit": "896143f6fbfee6456243b44df4ae40dfd75ae01a",
+      "sha256": "efea78a56e41e754cdce2d68725614624b53a419d12a67fd6a4e21f7f733856f",
+      "source_path": "campaign/agent-a/studies/LAW-0026/v2/graph/README.md"
+    },
+    "v2/graph/SHA256SUMS": {
+      "git_blob": "6aec2743059757c8e7be3b95d67d3868ecd5c58f",
+      "public_commit": "896143f6fbfee6456243b44df4ae40dfd75ae01a",
+      "sha256": "a9227d5855051f8d4cef9ce3490ba56dc187cea4e5107794dab3a525f4fbf1b2",
+      "source_path": "campaign/agent-a/studies/LAW-0026/v2/graph/SHA256SUMS"
+    },
+    "v2/graph/public-graph.csv": {
+      "git_blob": "a401f358d7a28c0ff8a41c7de3d62a58cf99e6de",
+      "public_commit": "896143f6fbfee6456243b44df4ae40dfd75ae01a",
+      "sha256": "2e565f9c9f25c956c5f59754edfec4d7f21e1adfd61c98babfb7227466d92fc5",
+      "source_path": "campaign/agent-a/studies/LAW-0026/v2/graph/public-graph.csv"
+    },
+    "v2/graph/restore.sh": {
+      "git_blob": "89b0cedb4338f83831bf29d6886b4a7857a76502",
+      "public_commit": "896143f6fbfee6456243b44df4ae40dfd75ae01a",
+      "sha256": "27afb8526f74c8ca4465e279dc6a021e7fe333f60bf072d3dfcdc64fd0f0fad7",
+      "source_path": "campaign/agent-a/studies/LAW-0026/v2/graph/restore.sh"
+    },
+    "v2/graph/restore_graph.py": {
+      "git_blob": "7b86b4aa96092654366bc047cd50cdff2c7e3559",
+      "public_commit": "896143f6fbfee6456243b44df4ae40dfd75ae01a",
+      "sha256": "10d8e190fb29ec6f98509838384a7f16739c57ecda4d6d124d2782c75033d9f8",
+      "source_path": "campaign/agent-a/studies/LAW-0026/v2/graph/restore_graph.py"
+    },
+    "v2/predict.py": {
+      "git_blob": "bb976a0596c98bd6cd8879c0618b4fc105033d69",
+      "public_commit": "896143f6fbfee6456243b44df4ae40dfd75ae01a",
+      "sha256": "852d69e8890aef8dedd9ccf0b0fcf9aece69674ef67e7f8cd41840bd91774e09",
+      "source_path": "campaign/agent-a/studies/LAW-0026/v2/predict.py"
+    },
+    "v2/prediction-method.md": {
+      "git_blob": "27f06790f50769dbee4c73ca70a96a35e38f9cd9",
+      "public_commit": "896143f6fbfee6456243b44df4ae40dfd75ae01a",
+      "sha256": "6b49e698a37b85aa7ead572600b36d023d5636a6a866973ed137e32227590e11",
+      "source_path": "campaign/agent-a/studies/LAW-0026/v2/prediction-method.md"
+    },
+    "v2/score.py": {
+      "git_blob": "9f01cfcbdd71e0a9728b7123f30bb520d74c72fc",
+      "public_commit": "896143f6fbfee6456243b44df4ae40dfd75ae01a",
+      "sha256": "176abeb9983018fa7d83b17d2836866baf3093008c4b2148ad8c8572098e1f50",
+      "source_path": "campaign/agent-a/studies/LAW-0026/v2/score.py"
+    },
+    "v2/test_score.py": {
+      "git_blob": "b710d46c39849b0464039f5cab51f8c93f6a4fd6",
+      "public_commit": "896143f6fbfee6456243b44df4ae40dfd75ae01a",
+      "sha256": "5aaa00c2ca4d692ee949ec44578e990b6e95554394b6379cfadc023a428aeac0",
+      "source_path": "campaign/agent-a/studies/LAW-0026/v2/test_score.py"
+    },
+    "v2/verify_coins.py": {
+      "git_blob": "6248da23482b491e4f691639366d32727e233442",
+      "public_commit": "896143f6fbfee6456243b44df4ae40dfd75ae01a",
+      "sha256": "296c43d281a483e839b4ebc983a7481465a2d935d59354bca7e8a6ea9964e9a5",
+      "source_path": "campaign/agent-a/studies/LAW-0026/v2/verify_coins.py"
+    },
+    "v2/verify_predictor.py": {
+      "git_blob": "cd114dc237b84523442144c06f9abdc37fd250ff",
+      "public_commit": "896143f6fbfee6456243b44df4ae40dfd75ae01a",
+      "sha256": "1d6bed734fa43c1c45bb9dc3223c90037ae4658fcf3300266e0db7b9ea79d048",
+      "source_path": "campaign/agent-a/studies/LAW-0026/v2/verify_predictor.py"
+    }
+  },
+  "projection_notice": "Tags are path-limited archival projections assembled after scoring. The original dated Git revisions below establish prospective order. The instrument paths reference published Agent B objects.",
+  "projections": [
+    {
+      "files_seen": 7,
+      "path_limited_snapshot": "v1",
+      "public_commit": "a0dee9d9986ef15324d246e1bca9c1ae0a856dd7",
+      "public_prefix": "campaign/agent-a/studies/LAW-0026",
+      "stage": "v1-design"
+    },
+    {
+      "files_seen": 10,
+      "path_limited_snapshot": "v1",
+      "public_commit": "655141c9f2059aead3244f59575af91634c65cd4",
+      "public_prefix": "campaign/agent-a/studies/LAW-0026",
+      "stage": "v1-commissioning"
+    },
+    {
+      "files_seen": 18,
+      "path_limited_snapshot": "v1",
+      "public_commit": "f61e628ff825920765a2fb3cf0fa33a4653ea859",
+      "public_prefix": "campaign/agent-a/studies/LAW-0026",
+      "stage": "v1-forecast-freeze"
+    },
+    {
+      "files_seen": 20,
+      "path_limited_snapshot": "v1",
+      "public_commit": "ca538e8496651d3526696811bc0df4b24c230f92",
+      "public_prefix": "campaign/agent-a/studies/LAW-0026",
+      "stage": "v1-apparatus-failure"
+    },
+    {
+      "files_seen": 20,
+      "path_limited_snapshot": "v1",
+      "public_commit": "e4c9242f87b4a7bb341555e0e74bd8c8244c0dd8",
+      "public_prefix": "campaign/agent-a/studies/LAW-0026",
+      "stage": "v1-failed-state-checkpoint"
+    },
+    {
+      "files_seen": 9,
+      "path_limited_snapshot": "instrument",
+      "public_commit": "84623ad38c5e31bbe557cf7e297745e1fc365f7a",
+      "public_prefix": "campaign/agent-b/instruments/LAW-0026-v2",
+      "stage": "v2-commissioned-apparatus"
+    },
+    {
+      "files_seen": 18,
+      "path_limited_snapshot": "v2",
+      "public_commit": "896143f6fbfee6456243b44df4ae40dfd75ae01a",
+      "public_prefix": "campaign/agent-a/studies/LAW-0026/v2",
+      "stage": "v2-forecast-freeze"
+    },
+    {
+      "files_seen": 8,
+      "path_limited_snapshot": "instrument",
+      "public_commit": "7925600ff59570b7431a3525021e858edd37817e",
+      "public_prefix": "campaign/agent-b/instruments/LAW-0026-v2",
+      "stage": "v2-public-issue"
+    }
+  ]
+}

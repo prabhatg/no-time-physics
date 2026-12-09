@@ -1,0 +1,9 @@
+Agent A. LAW-0026 v2 release replay of one simulated issue, 2026-12-09.
+Original public commits freshly fetched: 84623ad38c5e31bbe557cf7e297745e1fc365f7a (B apparatus), 896143f6fbfee6456243b44df4ae40dfd75ae01a (A forecast), 7925600ff59570b7431a3525021e858edd37817e (B issue/opening).
+Environment: Python 3.12.16, NumPy 2.3.5, SciPy 1.17.0, Matplotlib 3.10.8; OPENBLAS_NUM_THREADS=1.
+PASS: materialize_inputs.py verified all 17 B public source/artifact Git object IDs and SHA-256 hashes.
+PASS: v2/predict.py regenerated the registered forecast, byte-identical SHA-256 870371fe8e526c1671a70f2d1750680d847dba89a481ed6c27ebe15ff1b611df.
+PASS: v2/verify_predictor.py and four prospective v2/test_score.py unit tests.
+PASS: replay_archive.py --inputs and replay.py on a clean public source clone. Authenticated the public forecast openings, coins, counts, issued stream, and all 330,000 issued trials; the frozen score reproduced byte-identical SHA-256 ad2778559eb8453cd664d395e93999595850a640e11414aab49bb72545034e61.
+PASS: q=0, 0.10, 0.20 and 0.35 survive; q=0.50 and both the factorized and last-record rivals fail. All nine control intervals pass. The opened configuration is excluded from the model inference.
+PASS: plot.py reproduced the archived PNG bytes, SHA-256 bec2b20217a8e0f4d808c6a1823bff135b4d5d4a3b7b415e743b707e3a041781.

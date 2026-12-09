@@ -1,0 +1,475 @@
+{
+  "lane": "LAW-0027",
+  "comparison": "signed fractional frequency at setting 7 minus setting 1",
+  "denominator_plotted_settings": 7,
+  "interrogation_counts_and_missing_returns": "unavailable in primary figure",
+  "reader_status": "two declared extractions",
+  "reader_measurements": {
+    "chromatic-wings-01": {
+      "1": {
+        "setting": 1,
+        "panel": "inset",
+        "bar_status": "resolved",
+        "note": "Upper and lower cap wings visible beyond the inset X. The blue trace passes above the center, over part of the upper shaft. Horizontal arms are too short to isolate a clean shaft, so the center uses the midpoint of the two cap-wing centroids, with the red X crossing as visual check.",
+        "center": -1.9037692074913408e-17,
+        "center_envelope": [
+          -2.7107360209811356e-17,
+          -1.0968023940015435e-17
+        ],
+        "upper_cap_envelope": [
+          8.02259507077774e-18,
+          2.4161931340573636e-17
+        ],
+        "lower_cap_envelope": [
+          -6.223731549040045e-17,
+          -4.6097979220604556e-17
+        ],
+        "stat_halfbar_upper": 4.620019633729393e-17,
+        "nominal_stat_halfbar_upper": 3.512995528058909e-17
+      },
+      "2": {
+        "setting": 2,
+        "panel": "inset",
+        "bar_status": "resolved",
+        "note": "Two red endcaps at the ends of the long vertical stroke, clear of the X. Center measured on red horizontal arms.",
+        "center": -2.0781412864395956e-16,
+        "center_envelope": [
+          -2.158837967788575e-16,
+          -1.997444605090616e-16
+        ],
+        "upper_cap_envelope": [
+          -1.4411754816583165e-16,
+          -1.2797821189603575e-16
+        ],
+        "lower_cap_envelope": [
+          -2.8765004539188326e-16,
+          -2.7151070912208737e-16
+        ],
+        "stat_halfbar_upper": 8.308452659016283e-17,
+        "nominal_stat_halfbar_upper": 7.176624861302581e-17
+      },
+      "3": {
+        "setting": 3,
+        "panel": "inset",
+        "bar_status": "resolved",
+        "note": "The blue trace crosses the upper part of the marker and right horizontal arm. Both outboard cap wings are isolated from the crossing. Center uses both horizontal arms with a 65th-percentile red signal.",
+        "center": -4.326350828822165e-16,
+        "center_envelope": [
+          -4.4070475101711443e-16,
+          -4.2456541474731854e-16
+        ],
+        "upper_cap_envelope": [
+          -3.700682559429744e-16,
+          -3.539289196731785e-16
+        ],
+        "lower_cap_envelope": [
+          -5.13331764231196e-16,
+          -4.971924279614001e-16
+        ],
+        "stat_halfbar_upper": 8.395111878406283e-17,
+        "nominal_stat_halfbar_upper": 7.262701321408157e-17
+      },
+      "4": {
+        "setting": 4,
+        "panel": "main",
+        "bar_status": "bounded",
+        "note": "Both horizontal cap bands merge into the upper/lower arms of the red X. The blue curve is above the marker. The intervals enclose the repeated broad red horizontal bands including a two-pixel allowance for overlap, stroke width, and antialiasing.",
+        "center": -1.5408373826798907e-15,
+        "center_envelope": [
+          -1.5807761432470212e-15,
+          -1.5008986221127607e-15
+        ],
+        "upper_cap_envelope": [
+          -1.543366837515809e-15,
+          -1.383611795247287e-15
+        ],
+        "lower_cap_envelope": [
+          -1.7031218797843306e-15,
+          -1.543366837515809e-15
+        ],
+        "stat_halfbar_upper": 1.759879027774689e-16,
+        "nominal_stat_halfbar_upper": 1.2234573653730941e-16
+      },
+      "5": {
+        "setting": 5,
+        "panel": "main",
+        "bar_status": "bounded",
+        "note": "The blue curve crosses the right arm and right side of the upper band. Both cap bands merge into the X. The intervals enclose the repeated broad red horizontal bands including a two-pixel allowance for overlap, stroke width, and antialiasing.",
+        "center": -2.9208546894761373e-15,
+        "center_envelope": [
+          -2.9607934500432674e-15,
+          -2.8809159289090064e-15
+        ],
+        "upper_cap_envelope": [
+          -2.914597616987286e-15,
+          -2.768155494907808e-15
+        ],
+        "lower_cap_envelope": [
+          -3.087665579444851e-15,
+          -2.9279105371763298e-15
+        ],
+        "stat_halfbar_upper": 1.805243612266224e-16,
+        "nominal_stat_halfbar_upper": 1.2687212940158386e-16
+      },
+      "6": {
+        "setting": 6,
+        "panel": "main",
+        "bar_status": "bounded",
+        "note": "The blue curve crosses part of the lower band. Both cap bands merge into the X. The intervals enclose the repeated broad red horizontal bands including a two-pixel allowance for overlap, stroke width, and antialiasing.",
+        "center": -4.810091193503295e-15,
+        "center_envelope": [
+          -4.850029954070424e-15,
+          -4.770152432936164e-15
+        ],
+        "upper_cap_envelope": [
+          -4.805032283831458e-15,
+          -4.65859016175198e-15
+        ],
+        "lower_cap_envelope": [
+          -4.9781002462890225e-15,
+          -4.8316581242095445e-15
+        ],
+        "stat_halfbar_upper": 1.8172518846316357e-16,
+        "nominal_stat_halfbar_upper": 1.280702922185982e-16
+      },
+      "7": {
+        "setting": 7,
+        "panel": "main",
+        "bar_status": "bounded",
+        "note": "The blue curve cuts the upper band and crosses the right side of the marker. Both cap bands merge into the X. The intervals enclose the repeated broad red horizontal bands including a two-pixel allowance for overlap, stroke width, and antialiasing.",
+        "center": -7.363109898156159e-15,
+        "center_envelope": [
+          -7.40304865872329e-15,
+          -7.323171137589027e-15
+        ],
+        "upper_cap_envelope": [
+          -7.347800039938759e-15,
+          -7.201357917859283e-15
+        ],
+        "lower_cap_envelope": [
+          -7.507555082207283e-15,
+          -7.361112960127803e-15
+        ],
+        "stat_halfbar_upper": 1.754542017834505e-16,
+        "nominal_stat_halfbar_upper": 1.218132197297474e-16
+      }
+    },
+    "R2-native-CMYK": {
+      "1": {
+        "setting": 1,
+        "panel": "inset",
+        "bar_status": "resolved",
+        "note": "The upper stem crosses blue above the X, but both cap wings are visible. The short transverse uncertainty at the center cannot isolate center y; the midpoint of the opposing X arms sets y.",
+        "center": -1.879537510083358e-17,
+        "center_envelope": [
+          -2.6862059693466037e-17,
+          -1.0728690508201149e-17
+        ],
+        "upper_cap_envelope": [
+          8.201129335842926e-18,
+          2.433449852110779e-17
+        ],
+        "lower_cap_envelope": [
+          -6.262436138746983e-17,
+          -4.649099220220497e-17
+        ],
+        "stat_halfbar_upper": 4.683270167839743e-17,
+        "nominal_stat_halfbar_upper": 3.5762301694003796e-17
+      },
+      "2": {
+        "setting": 2,
+        "panel": "inset",
+        "bar_status": "resolved",
+        "note": "Long vertical stem is clear. The lower cap is lighter and wider in y than the upper cap; both have distinct wings. The transverse bar flanks set center y.",
+        "center": -2.0785157300349563e-16,
+        "center_envelope": [
+          -2.15918257596128e-16,
+          -1.997848884108632e-16
+        ],
+        "upper_cap_envelope": [
+          -1.4404409787577312e-16,
+          -1.2791072869050826e-16
+        ],
+        "lower_cap_envelope": [
+          -2.88545307878462e-16,
+          -2.7241193869319715e-16
+        ],
+        "stat_halfbar_upper": 8.394694098538167e-17,
+        "nominal_stat_halfbar_upper": 7.262705028233394e-17
+      },
+      "3": {
+        "setting": 3,
+        "panel": "inset",
+        "bar_status": "resolved",
+        "note": "Blue masks a short part of the upper stem and the right-hand transverse flank near the X. The outer transverse flanks and both caps are visible.",
+        "center": -4.3240118311374026e-16,
+        "center_envelope": [
+          -4.4046786770637274e-16,
+          -4.243344985211079e-16
+        ],
+        "upper_cap_envelope": [
+          -3.703683785963969e-16,
+          -3.54235009411132e-16
+        ],
+        "lower_cap_envelope": [
+          -5.120462489916645e-16,
+          -4.959128798063996e-16
+        ],
+        "stat_halfbar_upper": 8.289117487818084e-17,
+        "nominal_stat_halfbar_upper": 7.157838128529176e-17
+      },
+      "4": {
+        "setting": 4,
+        "panel": "main",
+        "bar_status": "bounded",
+        "note": "The X and both horizontal cap stripes merge. The dashed inset connector passes above the marker. The brackets cover the dominant transverse stripes and their blurred edges.",
+        "center": -1.5410578171287816e-15,
+        "center_envelope": [
+          -1.5810005658556066e-15,
+          -1.5011150684019567e-15
+        ],
+        "upper_cap_envelope": [
+          -1.5434543820523911e-15,
+          -1.3836833871450917e-15
+        ],
+        "lower_cap_envelope": [
+          -1.7032253769596905e-15,
+          -1.5434543820523911e-15
+        ],
+        "stat_halfbar_upper": 1.7587207686063458e-16,
+        "nominal_stat_halfbar_upper": 1.2222481110408424e-16
+      },
+      "5": {
+        "setting": 5,
+        "panel": "main",
+        "bar_status": "bounded",
+        "note": "The diagonal blue overlay obscures the upper right-hand cap tip. The upper left and lower transverse stripes remain visible. The brackets cover the dominant transverse stripes and their blurred edges.",
+        "center": -2.9221449256066298e-15,
+        "center_envelope": [
+          -2.9620876743334547e-15,
+          -2.882202176879805e-15
+        ],
+        "upper_cap_envelope": [
+          -2.9148220883400457e-15,
+          -2.755051093432746e-15
+        ],
+        "lower_cap_envelope": [
+          -3.1012215823985616e-15,
+          -2.9281363379156537e-15
+        ],
+        "stat_halfbar_upper": 1.9281877925919322e-16,
+        "nominal_stat_halfbar_upper": 1.3913390806510652e-16
+      },
+      "6": {
+        "setting": 6,
+        "panel": "main",
+        "bar_status": "bounded",
+        "note": "The blue overlay cuts through the X and right part of the lower stripe. Its left part and the upper stripe are visible. The brackets cover the dominant transverse stripes and their blurred edges.",
+        "center": -4.8098392304363744e-15,
+        "center_envelope": [
+          -4.849781979163199e-15,
+          -4.7698964817095494e-15
+        ],
+        "upper_cap_envelope": [
+          -4.8054455280764235e-15,
+          -4.645674533169124e-15
+        ],
+        "lower_cap_envelope": [
+          -4.991845022134939e-15,
+          -4.8187597776520315e-15
+        ],
+        "stat_halfbar_upper": 1.9575442849358884e-16,
+        "nominal_stat_halfbar_upper": 1.4206304297173996e-16
+      },
+      "7": {
+        "setting": 7,
+        "panel": "main",
+        "bar_status": "bounded",
+        "note": "The blue overlay splits the upper stripe and crosses the right tip of the lower stripe. Red wings remain on each side of the crossing. The brackets cover the dominant transverse stripes and their blurred edges.",
+        "center": -7.363379156542287e-15,
+        "center_envelope": [
+          -7.403321905269115e-15,
+          -7.323436407815463e-15
+        ],
+        "upper_cap_envelope": [
+          -7.348467197017607e-15,
+          -7.188696202110307e-15
+        ],
+        "lower_cap_envelope": [
+          -7.534866691076123e-15,
+          -7.361781446593215e-15
+        ],
+        "stat_halfbar_upper": 1.884153054075994e-16,
+        "nominal_stat_halfbar_upper": 1.34740205705156e-16
+      }
+    }
+  },
+  "reader_reliability": {
+    "1": {
+      "signed_center_difference_first_minus_second": -2.423169740798272e-19,
+      "center_envelopes_overlap": true,
+      "first_bar_status": "resolved",
+      "second_bar_status": "resolved"
+    },
+    "2": {
+      "signed_center_difference_first_minus_second": 3.744435953607137e-20,
+      "center_envelopes_overlap": true,
+      "first_bar_status": "resolved",
+      "second_bar_status": "resolved"
+    },
+    "3": {
+      "signed_center_difference_first_minus_second": -2.3389976847622065e-19,
+      "center_envelopes_overlap": true,
+      "first_bar_status": "resolved",
+      "second_bar_status": "resolved"
+    },
+    "4": {
+      "signed_center_difference_first_minus_second": 2.2043444889087764e-19,
+      "center_envelopes_overlap": true,
+      "first_bar_status": "bounded",
+      "second_bar_status": "bounded"
+    },
+    "5": {
+      "signed_center_difference_first_minus_second": 1.290236130492527e-18,
+      "center_envelopes_overlap": true,
+      "first_bar_status": "bounded",
+      "second_bar_status": "bounded"
+    },
+    "6": {
+      "signed_center_difference_first_minus_second": -2.519630669204074e-19,
+      "center_envelopes_overlap": true,
+      "first_bar_status": "bounded",
+      "second_bar_status": "bounded"
+    },
+    "7": {
+      "signed_center_difference_first_minus_second": 2.692583861282812e-19,
+      "center_envelopes_overlap": true,
+      "first_bar_status": "bounded",
+      "second_bar_status": "bounded"
+    }
+  },
+  "frozen_model_envelopes": {
+    "kinetic_plus_stark": [
+      -8.223708623473851e-15,
+      -6.424450420631337e-15
+    ],
+    "stark_only": [
+      -1.1333441383993974e-16,
+      1.241763535588742e-16
+    ]
+  },
+  "outcome": "kinetic_plus_stark_only_survives",
+  "intersects_model_envelope": {
+    "kinetic_plus_stark": true,
+    "stark_only": false
+  },
+  "minimum_log_distance_common_speed_multiplier_for_overlap": {
+    "kinetic_plus_stark": 1.0,
+    "stark_only": 7.652082749878484
+  },
+  "reader_pairs": [
+    {
+      "low_reader": "chromatic-wings-01",
+      "high_reader": "chromatic-wings-01",
+      "central_D": -7.344072206081246e-15,
+      "unknown_correlation_interval": [
+        -8.014272015210128e-15,
+        -6.673872396952364e-15
+      ],
+      "independent_errors_interval": [
+        -7.901374619650058e-15,
+        -6.786769792512433e-15
+      ]
+    },
+    {
+      "low_reader": "chromatic-wings-01",
+      "high_reader": "R2-native-CMYK",
+      "central_D": -7.344341464467374e-15,
+      "unknown_correlation_interval": [
+        -8.050927517303941e-15,
+        -6.63775541163081e-15
+      ],
+      "independent_errors_interval": [
+        -7.936909645530317e-15,
+        -6.751773283404434e-15
+      ]
+    },
+    {
+      "low_reader": "R2-native-CMYK",
+      "high_reader": "chromatic-wings-01",
+      "central_D": -7.344314523055326e-15,
+      "unknown_correlation_interval": [
+        -8.016286812493078e-15,
+        -6.6723422336175736e-15
+      ],
+      "independent_errors_interval": [
+        -7.90206894483766e-15,
+        -6.786560101272991e-15
+      ]
+    },
+    {
+      "low_reader": "R2-native-CMYK",
+      "high_reader": "R2-native-CMYK",
+      "central_D": -7.344583781441454e-15,
+      "unknown_correlation_interval": [
+        -8.052942314586892e-15,
+        -6.6362252482960204e-15
+      ],
+      "independent_errors_interval": [
+        -7.937574532304042e-15,
+        -6.75159303057887e-15
+      ]
+    }
+  ],
+  "independent_statistical_errors_sensitivity": {
+    "outcome": "kinetic_plus_stark_only_survives",
+    "intersects_model_envelope": {
+      "kinetic_plus_stark": true,
+      "stark_only": false
+    },
+    "minimum_log_distance_common_speed_multiplier_for_overlap": {
+      "kinetic_plus_stark": 1.0,
+      "stark_only": 7.7183101600154975
+    }
+  },
+  "historical_raw_400MHz_sensitivity": {
+    "spans": {
+      "kinetic_plus_stark": [
+        -8.286825538532259e-15,
+        -6.666288611447827e-15
+      ],
+      "stark_only": [
+        -1.7645132889834778e-16,
+        -1.419452453584813e-16
+      ]
+    },
+    "outcome": "kinetic_plus_stark_only_survives",
+    "intersects_model_envelope": {
+      "kinetic_plus_stark": true,
+      "stark_only": false
+    },
+    "minimum_log_distance_common_speed_multiplier_for_overlap": {
+      "kinetic_plus_stark": 1.0,
+      "stark_only": 6.132648771415021
+    }
+  },
+  "raw_modern_coefficient_sensitivity": {
+    "outcome": "kinetic_plus_stark_only_survives",
+    "intersects_model_envelope": {
+      "kinetic_plus_stark": true,
+      "stark_only": false
+    },
+    "minimum_log_distance_common_speed_multiplier_for_overlap": {
+      "kinetic_plus_stark": 1.0,
+      "stark_only": 7.652082749878484
+    }
+  },
+  "input_sha256": {
+    "forecast": "73a4f5d59c70c0a989adf0eb84ecacdf2cc52b9617c291456a1d9736d5f04d8e",
+    "velocities": "3fdd9ee34bd3369e5fe74e6c522fe97da1a77bed2ec46093796694603db9aeae",
+    "readers": {
+      "chromatic-wings-01": "49a15575f33925d0f07592cfed62e5c4f57282d13a47006f983ef2dd6b75b789",
+      "R2-native-CMYK": "347c194e5b63b3498a82904b7db3d5e7f3d0896c3b3ad77e9bc1e52141e9915a"
+    }
+  }
+}

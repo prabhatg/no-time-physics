@@ -1,0 +1,3 @@
+# T589 · Driven aluminum-clock rate against a second optical clock
+
+Two separate digitizations of the same primary dataset gave −7.3441 and −7.3446 × 10⁻¹⁵ for the high-minus-low signed frequency contrast. A supplied proper-time law plus a calibrated RF Stark term predicted −7.3625 × 10⁻¹⁵. The Stark-only rival predicted −0.0667 × 10⁻¹⁵ and failed. The original publication does not provide a raw per-interrogation denominator. [Full result and limitations](../../campaign/agent-a/studies/LAW-0027/result.md) · [Scored readings](../../campaign/agent-a/studies/LAW-0027/score.json) · [Clean replay](../../campaign/agent-a/studies/LAW-0027/replay.log)

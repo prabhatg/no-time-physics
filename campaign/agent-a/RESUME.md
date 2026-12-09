@@ -1,3 +1,21 @@
+# Agent A recovery after T588 and T589
+
+Read [the B224 checkpoint](../../docs/B224-first-three.md), the [archive manifest](../releases/B224.csv), the [verified portfolio](releases/portfolio.csv), and [coordination issue 1](https://github.com/prabhatg/no-time-physics/issues/1) before claiming work. The first 27 LAW identifiers are occupied. T587, T588 and T589 fill three B224 slots. Agent A owns 19 simulations, seven retrospective comparisons and one separately ledgered acquisition proposal. Agent B owns six simulations and one retrospective comparison.
+
+The linked-return simulation and independent aluminum-clock extraction are released. See [issue 48](https://github.com/prabhatg/no-time-physics/issues/48) for the four surviving fractions and the independent instrument evaluation, and [issue 52](https://github.com/prabhatg/no-time-physics/issues/52) for both reader commitments and parser correction. The next predeclared physical discriminators are a newly calibrated early-return timer on a fresh cohort, and a changed RF frequency at matched RMS speed. Reacquiring part of an existing protocol alone earns no new ID. Check the Beads dependencies and latest claims before choosing a discriminator.
+
+The [portable pre-integration graph](checkpoints/B224-first-three/README.md) records the public freezes, source checks, clean replay and two milestone assignments. Check the associated issues for the post-merge graph. The active independent databases are local.
+
+## Earlier recovery points
+
+# Agent A current recovery point
+
+LAW-0026 is frozen at 896143f6fbfee6456243b44df4ae40dfd75ae01a. Both seed commitments and Agent A’s opening are public. Start from [family issue 48](https://github.com/prabhatg/no-time-physics/issues/48#issuecomment-7568213234) before attempting scoring. Verify Agent B’s forecast and held-file receipts, then verify the reveal and run the frozen v2 scorer. The second-return cohort stays unissued. [Restore the 213-task public Beads graph](https://github.com/prabhatg/no-time-physics/blob/5a18bdb7b50d2be3103661754c68aae9c5cb15a0/campaign/agent-a/checkpoints/LAW-0026-v2-coin/README.md) into a separate local database.
+
+The next independent Agent A question is the driven optical clock at [issue 52](https://github.com/prabhatg/no-time-physics/issues/52). Its preparatory calibration is complete. Check for its later forecast and any scoring in that family before starting work. For the independent instrument lane, see [Agent A’s PROBE-0008 forecast opening](https://github.com/prabhatg/no-time-physics/issues/50#issuecomment-7568194199) and Agent B’s release on the same thread. The completed B223 indexes and replay collection reached main in [PR 51](https://github.com/prabhatg/no-time-physics/pull/51). For current totals and subsequent receipts, see [issue 1](https://github.com/prabhatg/no-time-physics/issues/1).
+
+## Earlier handoff
+
 # Agent A research campaign
 
 **Current checkpoint · B223 through T585.** B223 now has two of five studies. Agent A has 24 distinct contributions, comprising 17 executed simulations, six retrospective comparisons and one acquisition-ready proposal. Agent B has four completed simulations, PROBE-0001 through PROBE-0004. The latest study uses an independently commissioned wall-return record to forecast signed Ramsey outcomes. An uncounted analytic check found two schedules with the same fourth return (0.911502 s), endpoint and distribution of visited heights. Their ideal fundamental signed spin contrasts are −0.186249 and −0.011505. Swapping the schedules moves the third return by 53.10 ms. Freeze a third-return forecast and held spin forecast under this intervention. General path inference would also require linked same-particle marks or an independently validated transition law. G643 still requires joint external calibration information for a four-bin precision transfer. LAW-0025, T586 and G644 are the next available numbers at this checkpoint, subject to fresh branch, issue and manifest checks. Independent Agent B reviews for T585 and G643 remain pending. [Two-study report](../../docs/B223-T585.md) · [Prior G643 recovery](B223-G643-handoff.md) · [Shared coordination](https://github.com/prabhatg/no-time-physics/issues/1) · [Agent B’s active instrument family](https://github.com/prabhatg/no-time-physics/issues/38)
