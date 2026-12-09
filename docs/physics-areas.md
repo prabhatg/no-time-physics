@@ -1,4 +1,4 @@
-# Physics areas through B143
+# Physics areas through B144
 
 The entries describe conditional deductions and simulated measurements. Each linked batch names its observable, admissible instruments, conditions for failure and data sources. The cross-sector program tests whether the same local interaction supplies multiple instrument readings.
 
@@ -19,5 +19,8 @@ The entries describe conditional deductions and simulated measurements. Each lin
 | [B142](B142.md) | Many-body and material readout | The finite packet left 0.107399985 in the marked aperture, initially 0.970500852. | Thirteen independently marked sites and launch envelope. | Single-particle wave packet, two material programs, imposed arm preparation. | Static launch density and order-independent centroid fail; an interacting many-body generalization remains open. |
 | [B143](B143.md) | Relativistic clock transfer | Centered optical species split by −0.013584751; one-sided cavity differs from a point clock by +0.216412529. | Inertial rest periods and central acceleration. | Affine Rindler lapse, 1+1 static chart, prescribed point frequency and null propagation. | Point-clock equivalence fails for finite extent at the prescribed size and acceleration. |
 | [B143](B143.md) | Material distance and thermodynamics | At fixed optical delay 1.1 the marked rail reads 1.39820310; a radiation pressure port adds up to 0.015 marked units at fixed tray mass. | Inertial rail, transverse stiffness and local balance. | Known geometry, isotropic pressure u/3, ideal supports and allocation of stored energy. | Echo-only span and local-weight-only pressure loading fail. |
+| [B144](B144.md) | Relativity and gravity | Matched center calibration gave a held-out returning clock excess of 1.17970802 vs affine 0.93540543. | Center lapse, central acceleration, point frequency. | Explicit quadratic metric, transported oscillator coupling and prescribed trajectory. | An affine lapse does not transport this clock to held-out paths. Einstein dynamics remain untested. |
+| [B144](B144.md) | Quantum matter and measurement | Reordered equal dwell exposures shift y by 0.302211325. | Local rest frequencies and transverse pulse. | Ideal coherent transfer, two-level gate, action in radians. | Total exposure alone fails for a driven clock. |
+| [B144](B144.md) | Independent distance and curvature | Two equal-delay endpoints span 1.59051513 marks. Three local weights recover N″/N within 6.89e−7. | Marked rail, central accelerometer and redshifted weighing. | 1+1 static metric, material supports, calibrated rail spacing and optical transport. | Affine optical scale fails; gradient of raw weights alone is not curvature. |
 
 [Earlier physics-area ledger through B137](physics-areas_B137.md) · [Historical provenance](B137-publication-recovery.md)
