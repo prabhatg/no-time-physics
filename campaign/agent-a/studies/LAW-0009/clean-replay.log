@@ -1,0 +1,19 @@
+LAW-0009 extracted scoped freeze 5731ab8a8dd6eedb68fc0ffd3772bbda383f6c5f in an empty directory.
+apparatus.py: OK
+calibrations.json: OK
+environment.txt: OK
+figure.py: OK
+forecasts.json: OK
+freeze.py: OK
+protocol.md: OK
+replay.sh: OK
+score.py: OK
+settings.json: OK
+Deleted calibration and forecast outputs, then ran sh replay.sh. Exact SHA-256 matches:
+9f09c20dd6f906753865eac1a77fbaaa4894f6d4cbf7b1c115dc629601a97fbc  calibrations.json  OK
+a560c5254691c342ac747635d5e5410fc25817422d8dda0e31e93813f1b81f2b  forecasts.json  OK
+13150cf0e65fc55d103fd98479dc205f55fb7bfa6fd689825744ce10b8376141  issued.csv  OK
+a315e695e6bd0aa38465c11f92c161cd578b95d983fe8f41f01e6071676e55a7  matrix-check.csv  OK
+e7989ba6cf27a65e9f729009891e98eca6a5d444b6276cc7201fca360ea03e2d  scores.csv  OK
+b1db0b194043d44dce90ca8b78a7407a6c687fbb9b6e14b73a7ea8421c469db0  score.json  OK
+2498b1e52dc787bc4460c7d469d2a8a70ac44e3ba59bcb409ee7970cec6f0c84  figure.svg  OK

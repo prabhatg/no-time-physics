@@ -1,0 +1,16 @@
+{
+  "lane_id": "LAW-0005",
+  "issues_per_setting": 400000,
+  "settings": ["paired", "inverted", "fresh", "no-pulse"],
+  "seeds": [650051, 650052, 650053, 650054],
+  "first_pulse": 0.25,
+  "second_pulse": 0.8,
+  "gate_open": 1.1,
+  "gate_close": 2.1,
+  "energy_cut": 0.6,
+  "truth": {"lifetime": 1.0, "polarization": 0.9, "fidelity": 0.9, "efficiency": 0.95, "hemisphere_error": 0.01, "angle1": 1.5707963267948966, "angle2": 1.5707963267948966},
+  "calibration_seed": 819405,
+  "calibration_issues": 250000,
+  "max_standard_error": 0.002,
+  "joint_confidence": 0.99
+}

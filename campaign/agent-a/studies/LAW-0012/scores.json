@@ -1,0 +1,219 @@
+{
+  "three_step_control": {
+    "rotor": [
+      0.2763,
+      0.2755708333333333,
+      0.23385833333333333,
+      0.21427083333333335
+    ],
+    "live": 0.7284249999999999,
+    "signed_rotor_marks_per_issue": 2.2535333333333334,
+    "stage_marks_per_issue": 3.0,
+    "checks": {
+      "ordered_races": {
+        "cell_max_abs": 0.0010363286391960047,
+        "cells_pass": true,
+        "rotor_pass": true,
+        "survival_pass": true,
+        "mean_stage_pass": true,
+        "mean_rotor_net_pass": true
+      },
+      "single_rotor_equivalence": {
+        "cell_max_abs": 0.0010363286391960047,
+        "cells_pass": true,
+        "rotor_pass": true,
+        "survival_pass": true,
+        "mean_stage_pass": true,
+        "mean_rotor_net_pass": true
+      }
+    },
+    "max_nominal_algebra_error": 8.326672684688674e-17,
+    "exact_check_pass": true
+  },
+  "mixture_A": {
+    "rotor": [
+      0.2530291666666667,
+      0.24989583333333334,
+      0.24780833333333335,
+      0.24926666666666666
+    ],
+    "live": 0.3173041666666666,
+    "signed_rotor_marks_per_issue": 11.349129166666666,
+    "stage_marks_per_issue": 15.131075,
+    "checks": {
+      "ordered_races": {
+        "cell_max_abs": 0.0017793885216840777,
+        "cells_pass": true,
+        "rotor_pass": true,
+        "survival_pass": true,
+        "mean_stage_pass": true,
+        "mean_rotor_net_pass": true
+      },
+      "single_rotor_equivalence": {
+        "cell_max_abs": 0.0017793885216840777,
+        "cells_pass": true,
+        "rotor_pass": true,
+        "survival_pass": true,
+        "mean_stage_pass": true,
+        "mean_rotor_net_pass": true
+      }
+    },
+    "max_nominal_algebra_error": 2.7755575615628914e-16,
+    "exact_check_pass": true
+  },
+  "mixture_B": {
+    "rotor": [
+      0.24958750000000002,
+      0.25219583333333334,
+      0.24932500000000002,
+      0.24889166666666668
+    ],
+    "live": 0.21895,
+    "signed_rotor_marks_per_issue": 11.3784875,
+    "stage_marks_per_issue": 15.1495125,
+    "checks": {
+      "ordered_races": {
+        "cell_max_abs": 0.0012898238247920912,
+        "cells_pass": true,
+        "rotor_pass": true,
+        "survival_pass": true,
+        "mean_stage_pass": true,
+        "mean_rotor_net_pass": true
+      },
+      "single_rotor_equivalence": {
+        "cell_max_abs": 0.025865947070490836,
+        "cells_pass": false,
+        "rotor_pass": true,
+        "survival_pass": false,
+        "mean_stage_pass": true,
+        "mean_rotor_net_pass": true
+      }
+    },
+    "max_nominal_algebra_error": 2.7755575615628914e-16,
+    "exact_check_pass": true
+  },
+  "disconnect_decay": {
+    "rotor": [
+      0.2513458333333333,
+      0.2498875,
+      0.2505875,
+      0.24817916666666667
+    ],
+    "live": 1.0,
+    "signed_rotor_marks_per_issue": 11.357933333333333,
+    "stage_marks_per_issue": 15.148975,
+    "checks": {
+      "ordered_races": {
+        "cell_max_abs": 0.0013502929755169757,
+        "cells_pass": true,
+        "rotor_pass": true,
+        "survival_pass": true,
+        "mean_stage_pass": true,
+        "mean_rotor_net_pass": true
+      },
+      "single_rotor_equivalence": {
+        "cell_max_abs": 0.0013493357178702703,
+        "cells_pass": true,
+        "rotor_pass": true,
+        "survival_pass": true,
+        "mean_stage_pass": true,
+        "mean_rotor_net_pass": true
+      }
+    },
+    "max_nominal_algebra_error": 1.942890293094024e-16,
+    "exact_check_pass": true
+  },
+  "slow_rotor_A": {
+    "rotor": [
+      0.49225833333333335,
+      0.26882083333333334,
+      0.12281249999999999,
+      0.11610833333333334
+    ],
+    "live": 0.31825416666666667,
+    "signed_rotor_marks_per_issue": 0.7085708333333334,
+    "stage_marks_per_issue": 15.1084,
+    "checks": {
+      "ordered_races": {
+        "cell_max_abs": 0.0006838679069548353,
+        "cells_pass": true,
+        "rotor_pass": true,
+        "survival_pass": true,
+        "mean_stage_pass": true,
+        "mean_rotor_net_pass": true
+      },
+      "single_rotor_equivalence": {
+        "cell_max_abs": 0.0006838679069548353,
+        "cells_pass": true,
+        "rotor_pass": true,
+        "survival_pass": true,
+        "mean_stage_pass": true,
+        "mean_rotor_net_pass": true
+      }
+    },
+    "max_nominal_algebra_error": 3.885780586188048e-16,
+    "exact_check_pass": true
+  },
+  "slow_rotor_B": {
+    "rotor": [
+      0.4141875,
+      0.30869583333333334,
+      0.15175416666666666,
+      0.12536250000000002
+    ],
+    "live": 0.21858333333333335,
+    "signed_rotor_marks_per_issue": 0.704675,
+    "stage_marks_per_issue": 15.135975,
+    "checks": {
+      "ordered_races": {
+        "cell_max_abs": 0.001377119621339573,
+        "cells_pass": true,
+        "rotor_pass": true,
+        "survival_pass": true,
+        "mean_stage_pass": true,
+        "mean_rotor_net_pass": true
+      },
+      "single_rotor_equivalence": {
+        "cell_max_abs": 0.08669051471685761,
+        "cells_pass": false,
+        "rotor_pass": false,
+        "survival_pass": false,
+        "mean_stage_pass": true,
+        "mean_rotor_net_pass": true
+      }
+    },
+    "max_nominal_algebra_error": 4.718447854656915e-16,
+    "exact_check_pass": true
+  },
+  "common_rescale": {
+    "rotor": [
+      0.2500833333333333,
+      0.25121666666666664,
+      0.24856666666666666,
+      0.2501333333333333
+    ],
+    "live": 0.3183,
+    "signed_rotor_marks_per_issue": 11.337283333333334,
+    "stage_marks_per_issue": 15.1297,
+    "checks": {
+      "ordered_races": {
+        "cell_max_abs": 0.001458555188350752,
+        "cells_pass": true,
+        "rotor_pass": true,
+        "survival_pass": true,
+        "mean_stage_pass": true,
+        "mean_rotor_net_pass": true
+      },
+      "single_rotor_equivalence": {
+        "cell_max_abs": 0.001458555188350752,
+        "cells_pass": true,
+        "rotor_pass": true,
+        "survival_pass": true,
+        "mean_stage_pass": true,
+        "mean_rotor_net_pass": true
+      }
+    },
+    "max_nominal_algebra_error": 2.7755575615628914e-16,
+    "exact_check_pass": true
+  }
+}

@@ -1,4 +1,24 @@
-# Evidence through B217
+# Evidence through B220
+
+**B220 is complete.** The five new canonical studies are four simulations and one retrospective comparison. LAW-0014 is an acquisition-ready proposal, counted separately. The cumulative Agent A portfolio through LAW-0016 comprises **12 simulations, 3 retrospective measurement comparisons, and 1 proposal**. Agent B’s independent lane is tracked on the [joint issue](https://github.com/prabhatg/no-time-physics/issues/1).
+
+[Checkpoint and independent clock/spatial readings](B220.md) · [Current theory and decisive falsifiers](theory-after-B220.md) · [Five-study release manifest](../campaign/agent-a/releases/B220.csv) · [Proposal ledger](../campaign/agent-a/releases/proposals.csv) · [Download full collection](../campaign/agent-a/releases/B220.zip) · [Checksums](../campaign/agent-a/releases/B220.sha256) · [Resume Agent A](../campaign/agent-a/RESUME.md) · [Previous index](evidence_B219.md)
+
+Next unallocated canonical identifiers at integration are B221, T578 and G640. Reconcile concurrent releases and partial groups before assigning any identifier.
+
+## Historical evidence through B219
+
+B219 adds three simulations and two retrospective measurement comparisons. The current Agent A lane comprises eight simulations, two retrospective comparisons and zero acquisition-ready proposals, LAW-0001–LAW-0010. [Scientific results](B219.md) · [Theory revision and arms of physics](theory-after-B219.md) · [Release manifest](../campaign/agent-a/releases/B219.csv) · [Original collection](../campaign/agent-a/releases/B219.zip) · [Checksums](../campaign/agent-a/releases/B219.sha256) · [Prior complete index](evidence_B218.md)
+
+The new IDs are T573–T574 and G635–G637. The next available group and IDs at this revision are B220, T575 and G638, subject to fresh shared allocation. The partner challenge and independent review are open on [the joint issue](https://github.com/prabhatg/no-time-physics/issues/1).
+
+## Historical evidence through B218
+
+**B218 is complete.** Five Agent A simulations, LAW-0001–LAW-0005. [Results](B218.md) · [Theory, clock transfer, counterexample and separate spatial measurement](theory-after-B218.md) · [Permanent-to-canonical mapping](../campaign/agent-a/releases/B218.csv) · [Study collection](../campaign/agent-a/releases/B218.zip) · [Checksums](../campaign/agent-a/releases/B218.sha256) · [Coordination](https://github.com/prabhatg/no-time-physics/issues/1)
+
+The group allocates T570–T572 and G633–G634. The next unallocated identifiers at integration are B219, T573 and G635. B’s review and blinded challenge are pending. [Previous complete index](evidence_B217.md)
+
+## Historical evidence through B217
 
 This release adds 100 numbered tests through this group to the [B197 evidence record](https://github.com/prabhatg/no-time-physics/blob/95df50e3514fc42ea69f8eae4d9b61759c845ce5/docs/evidence_B197.md). Each group contains five experiments. Each result links to its protocol, forecasts, readings and original archive. The current group has 4 simulations and 1 retrospective comparisons.
 

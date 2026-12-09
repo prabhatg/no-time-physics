@@ -1,0 +1,21 @@
+LAW-0005 clean replay. Extracted scoped Git freeze e32efd29c38d1d02d22bf9ba237c70939fcd5a05 into an empty directory.
+Frozen checks before documented scalar-to-bool JSON conversion:
+apparatus.py: OK
+calibrate.py: OK
+calibrations.json: OK
+environment.txt: OK
+figure.py: OK
+forecast.py: OK
+forecasts.json: OK
+protocol.md: OK
+replay.sh: OK
+score.py: OK
+settings.json: OK
+Applied one post-acquisition bool conversion to score.py. Removed both calibration and forecast outputs.
+Ran sh replay.sh. Exact SHA-256 comparisons against primary outputs:
+2cbf496de2d133d9d13e7eef9cbdc504199033bfd2513a7b93017078cdfdb857  calibrations.json  OK
+fa6c1be44689baffe0e8e1826657cecee0d69e6fa57a08a08aad51728e538062  forecasts.json  OK
+d94423e8a76a15f47b49d130f6a47560f5e5bfbe413d1629543740654f524e2b  raw-counts.csv  OK
+d7e9e734319d1c49695b4702cd37548861eaf8e8d8244e58a1003e93f1426b7f  scores.csv  OK
+9a7790c4c5372ba03f1f7a865fd23913a0923e0344400cf18b2b572e3c1fdfb8  score.json  OK
+1c00d569f331a1d813aa32175554925c459cb257c6eb9d4fc5e70da020463308  figure.svg  OK
