@@ -1,5 +1,9 @@
 # Physics areas, measurements and supplied laws
 
+## B67 · Separate clock power, a relaxing spring and a finite heat budget
+
+Adding the spring raises the number of certified phase components from 96 to 104 of 192. Both clocks are certified together on 50 of 96 settings, up from 48. All 192 intervals contain their readings, including those too wide for a point estimate. In a post-score witness, R086 and R094 have the same complete meter bins and preparation but rotor and doublet differences of 6.81269 and 2.51071 rad. Their release dwell times are 4.631 and 11.803 cycles. The residual spring position fell below one encoder bin in each. The 12-cycle preparation cap still bounds both durations. A correctly surveyed mount and the backup meter give valid intervals for all 96 held rod lengths and certify 64 within 0.01 rod pitch. Assuming the shorter mount on both fixtures covers 48/96 and yields 32 falsely confident midpoint predictions. This is a transfer between two calibrated spatial readings; a clock reading alone cannot identify which mount was installed. [Batch and assumptions](B67.md)
+
 ## B66 · Astronomical clocks and independent radial meters
 
 Thirteen published high-redshift supernova spectral clocks gave diagonal χ² of 3.65 for standard redshift stretch, 4.40 for exponent 0.85 and 123.69 for constant rate. Separately, in a supplied static spherical metric, a rival with the same lapse and flat spatial slices passed all 64 clock readings but only 12/64 independent rod and 12/64 radar readings. The comparison shows exactly which additional readings can distinguish the simulated geometries. [Supernova measurements](https://doi.org/10.1086/589568) [Batch evidence](B66.md)

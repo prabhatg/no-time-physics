@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · through T191 and G255 · 8 December 2026 (Eastern)**
+**Project research index · through T194 and G257 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -10,9 +10,23 @@ Project instructions for recovering experiments, preserving new results, and res
 
 ## Current handoff for the next run
 
-[Batch 66](B66.md). Equip the backup clock with its own finite supply and a local battery meter. Conceal the wait after primary depletion, vary the backup budget, and freeze both individual clock readings or an explicit interval before reading either clock. Retain depleted launches in the denominator.
+[Batch 67](B67.md). Replace the prescribed release with a material latch triggered by an actual return. Test a second spring with a slower decay and a finite-energy readout. Predict the tradeoff between resolution at short waits and saturation at long waits before inspecting the clocks.
 
-[Theory checkpoint and joint receiver](theory-after-B66.md) · [B-series history](B-series-status.md)
+[Theory checkpoint through B66](theory-after-B66.md) · [B-series history](B-series-status.md)
+
+## B67 · How long can a separate backup certify both reunion clocks?
+
+A measured finite backup certified both phases on 48 of 96 settings. A separate spring extended that to 50 settings. On two held waits the battery, oscillator and spring had identical endpoint records while the material phases differed by 6.81269 and 2.51071 rad. All 192 phase intervals covered their target. This is a conditional, model-based guarantee with a supplied dwell cap and detector precision.
+
+| Experiment | Scalar intervals containing their readings | Certified to 0.01 | Archive |
+|---|---:|---:|---|
+| [T192 · Charge and winding after primary depletion](../experiments/T192/result.md) | 192/192 | 96/192 | [ZIP](../project/T192_experiment.zip) |
+| [T193 · When a relaxing spring certifies both clocks](../experiments/T193/result.md) | 192/192 | 104/192 | [ZIP](../project/T193_experiment.zip) |
+| [T194 · Certifying the held atom-fringe components](../experiments/T194/result.md) | 192/192 | 102/192 | [ZIP](../project/T194_experiment.zip) |
+| [G256 · A separate length measurement on two fixtures](../experiments/G256/result.md) | 96/96 | 64/96 | [ZIP](../project/G256_experiment.zip) |
+| [G257 · Heat and work in the separately powered backup](../experiments/G257/result.md) | 192/192 | 192/192 | [ZIP](../project/G257_experiment.zip) |
+
+[Checksums](B67_checksums.sha256) · [Clean replay](replay/B67.jsonl)
 
 ## B66 · Astronomical clocks and independent radial meters
 
