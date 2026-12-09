@@ -1,0 +1,78 @@
+{
+ "replicates": 300,
+ "verdicts": {
+  "PASS: stage and cou": 274,
+  "FAIL-DISCRIMINATION": 9,
+  "FAIL-FORECAST": 17
+ },
+ "checks_passed": {
+  "C1_R_candidate_inside_and_c_resolved": 294,
+  "C2_M_candidate_inside": 294,
+  "C3_N_candidate_inside_and_c_unresolved": 297,
+  "C4_newtonian_outside_on_R_and_M": 300,
+  "C5_supplied_c_inside_where_c_is_1_and_outside_where_not_on_R": 294,
+  "C6_c_calls_all_correct_on_R_and_no_false_call_anywhere": 294,
+  "C7_records_rule_inside_before_and_outside_after_drive_change": 298,
+  "C8_drive_calls_all_correct": 298
+ },
+ "candidate_chi2_per_scored_launch_mean": {
+  "R": 1.0145301586214022,
+  "M": 0.9958590126800332,
+  "N": 1.002340060918816
+ },
+ "candidate_chi2_per_scored_launch_max": {
+  "R": 1.5468407973669753,
+  "M": 1.4212367211349848,
+  "N": 1.4946588127611125
+ },
+ "rule_inside_count": {
+  "R:candidate_hyperbolic": 294,
+  "R:newtonian": 0,
+  "R:supplied_c": 0,
+  "R:supplied_c_at_sites_with_c_1": 294,
+  "R:supplied_c_at_sites_with_c_off": 0,
+  "R:records_unchanged_drive": 270,
+  "R:records_after_drive_change": 0,
+  "M:candidate_hyperbolic": 294,
+  "M:newtonian": 0,
+  "M:supplied_c": 228,
+  "M:supplied_c_at_sites_with_c_1": 296,
+  "M:supplied_c_at_sites_with_c_off": 166,
+  "M:records_unchanged_drive": 300,
+  "M:records_after_drive_change": 0,
+  "N:candidate_hyperbolic": 297,
+  "N:newtonian": 295,
+  "N:supplied_c": 295,
+  "N:supplied_c_at_sites_with_c_1": 297,
+  "N:supplied_c_at_sites_with_c_off": 296,
+  "N:records_unchanged_drive": 300,
+  "N:records_after_drive_change": 0
+ },
+ "c_calls": {
+  "R": {
+   "off_called": 896,
+   "off": 900,
+   "false": 0,
+   "resolved": 1800,
+   "sites": 1800
+  },
+  "M": {
+   "off_called": 224,
+   "off": 900,
+   "false": 1,
+   "resolved": 0,
+   "sites": 1800
+  },
+  "N": {
+   "off_called": 0,
+   "off": 900,
+   "false": 1,
+   "resolved": 0,
+   "sites": 1800
+  }
+ },
+ "drive_calls": {
+  "correct": 5398,
+  "sites": 5400
+ }
+}

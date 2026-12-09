@@ -1,0 +1,4193 @@
+{
+ "lane": "PROBE-0005",
+ "agent": "B",
+ "kind": "counter and stage records of calibration launches, counter records of held-out launches, transfers; simulated; held-out stage counts sealed",
+ "counter_transfer": {
+  "reference_interval": 5.0,
+  "reference_count": 10268
+ },
+ "families": {
+  "R": {
+   "R1": {
+    "home_fiducial_count": 6284,
+    "unit_fiducial_count": 9458,
+    "calibration": {
+     "R1-01": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 6135,
+      "stage_count": 11279
+     },
+     "R1-02": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 4032,
+      "stage_count": 8182
+     },
+     "R1-03": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 4029,
+      "stage_count": 8178
+     },
+     "R1-04": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4143,
+      "stage_count": 8298
+     },
+     "R1-05": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 6133,
+      "stage_count": 11278
+     },
+     "R1-06": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 550,
+      "stage_count": 6317
+     },
+     "R1-07": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 4029,
+      "stage_count": 8180
+     },
+     "R1-08": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4140,
+      "stage_count": 8296
+     },
+     "R1-09": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 547,
+      "stage_count": 6317
+     },
+     "R1-10": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 549,
+      "stage_count": 6316
+     },
+     "R1-11": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 6127,
+      "stage_count": 11267
+     },
+     "R1-12": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4142,
+      "stage_count": 8297
+     },
+     "R1-13": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 6135,
+      "stage_count": 11277
+     },
+     "R1-14": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4146,
+      "stage_count": 8300
+     }
+    },
+    "heldout": {
+     "R1-15": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4145
+     },
+     "R1-16": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 6134
+     },
+     "R1-17": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 6132
+     },
+     "R1-18": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 4033
+     },
+     "R1-19": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4145
+     },
+     "R1-20": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 6131
+     },
+     "R1-21": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 4035
+     },
+     "R1-22": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 550
+     },
+     "R1-23": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 3847
+     },
+     "R1-24": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 550
+     },
+     "R1-25": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 5896
+     },
+     "R1-26": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 549
+     },
+     "R1-27": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 5897
+     },
+     "R1-28": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 3843
+     },
+     "R1-29": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 3952
+     },
+     "R1-30": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 3952
+     }
+    }
+   },
+   "R2": {
+    "home_fiducial_count": 6683,
+    "unit_fiducial_count": 9856,
+    "calibration": {
+     "R2-01": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4681,
+      "stage_count": 8840
+     },
+     "R2-02": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 7154,
+      "stage_count": 12369
+     },
+     "R2-03": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 4789,
+      "stage_count": 8944
+     },
+     "R2-04": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 7160,
+      "stage_count": 12375
+     },
+     "R2-05": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4681,
+      "stage_count": 8840
+     },
+     "R2-06": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 7154,
+      "stage_count": 12371
+     },
+     "R2-07": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 7156,
+      "stage_count": 12369
+     },
+     "R2-08": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 664,
+      "stage_count": 6721
+     },
+     "R2-09": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 661,
+      "stage_count": 6721
+     },
+     "R2-10": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4680,
+      "stage_count": 8840
+     },
+     "R2-11": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 4782,
+      "stage_count": 8942
+     },
+     "R2-12": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 4783,
+      "stage_count": 8944
+     },
+     "R2-13": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 663,
+      "stage_count": 6721
+     },
+     "R2-14": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4682,
+      "stage_count": 8839
+     }
+    },
+    "heldout": {
+     "R2-15": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4683
+     },
+     "R2-16": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4683
+     },
+     "R2-17": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 660
+     },
+     "R2-18": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 4779
+     },
+     "R2-19": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 4779
+     },
+     "R2-20": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 7156
+     },
+     "R2-21": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 7163
+     },
+     "R2-22": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 7156
+     },
+     "R2-23": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 4781
+     },
+     "R2-24": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 661
+     },
+     "R2-25": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 4780
+     },
+     "R2-26": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 661
+     },
+     "R2-27": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 7156
+     },
+     "R2-28": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4680
+     },
+     "R2-29": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4679
+     },
+     "R2-30": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 7160
+     }
+    }
+   },
+   "R3": {
+    "home_fiducial_count": 8784,
+    "unit_fiducial_count": 11958,
+    "calibration": {
+     "R3-01": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4064,
+      "stage_count": 10607
+     },
+     "R3-02": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 4030,
+      "stage_count": 10570
+     },
+     "R3-03": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 6112,
+      "stage_count": 13422
+     },
+     "R3-04": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4064,
+      "stage_count": 10606
+     },
+     "R3-05": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 569,
+      "stage_count": 8816
+     },
+     "R3-06": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 6114,
+      "stage_count": 13428
+     },
+     "R3-07": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4064,
+      "stage_count": 10607
+     },
+     "R3-08": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 4027,
+      "stage_count": 10572
+     },
+     "R3-09": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 4026,
+      "stage_count": 10571
+     },
+     "R3-10": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 568,
+      "stage_count": 8816
+     },
+     "R3-11": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 6112,
+      "stage_count": 13426
+     },
+     "R3-12": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 570,
+      "stage_count": 8817
+     },
+     "R3-13": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 6111,
+      "stage_count": 13420
+     },
+     "R3-14": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4064,
+      "stage_count": 10607
+     }
+    },
+    "heldout": {
+     "R3-15": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 6110
+     },
+     "R3-16": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 568
+     },
+     "R3-17": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 6111
+     },
+     "R3-18": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 6109
+     },
+     "R3-19": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4067
+     },
+     "R3-20": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 6110
+     },
+     "R3-21": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 4026
+     },
+     "R3-22": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 4025
+     },
+     "R3-23": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4062
+     },
+     "R3-24": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": null
+     },
+     "R3-25": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 6111
+     },
+     "R3-26": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4064
+     },
+     "R3-27": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 4034
+     },
+     "R3-28": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 571
+     },
+     "R3-29": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 570
+     },
+     "R3-30": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4062
+     }
+    }
+   },
+   "R4": {
+    "home_fiducial_count": 5723,
+    "unit_fiducial_count": 8895,
+    "calibration": {
+     "R4-01": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 5746,
+      "stage_count": 10139
+     },
+     "R4-02": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 558,
+      "stage_count": 5756
+     },
+     "R4-03": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 3891,
+      "stage_count": 7530
+     },
+     "R4-04": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 3889,
+      "stage_count": 7525
+     },
+     "R4-05": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 5745,
+      "stage_count": 10138
+     },
+     "R4-06": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 3715,
+      "stage_count": 7356
+     },
+     "R4-07": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 3714,
+      "stage_count": 7356
+     },
+     "R4-08": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 556,
+      "stage_count": 5755
+     },
+     "R4-09": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 558,
+      "stage_count": 5756
+     },
+     "R4-10": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 3887,
+      "stage_count": 7529
+     },
+     "R4-11": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 5751,
+      "stage_count": 10146
+     },
+     "R4-12": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 5749,
+      "stage_count": 10148
+     },
+     "R4-13": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": null,
+      "stage_count": 7357
+     },
+     "R4-14": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 3887,
+      "stage_count": 7527
+     }
+    },
+    "heldout": {
+     "R4-15": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 5743
+     },
+     "R4-16": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 558
+     },
+     "R4-17": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 5748
+     },
+     "R4-18": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 3888
+     },
+     "R4-19": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 3715
+     },
+     "R4-20": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 555
+     },
+     "R4-21": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 5899
+     },
+     "R4-22": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 3840
+     },
+     "R4-23": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 3840
+     },
+     "R4-24": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4019
+     },
+     "R4-25": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 5902
+     },
+     "R4-26": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 3842
+     },
+     "R4-27": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4015
+     },
+     "R4-28": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 557
+     },
+     "R4-29": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 5900
+     },
+     "R4-30": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4020
+     }
+    }
+   },
+   "R5": {
+    "home_fiducial_count": 3801,
+    "unit_fiducial_count": 6974,
+    "calibration": {
+     "R5-01": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 6700,
+      "stage_count": 8994
+     },
+     "R5-02": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 6699,
+      "stage_count": 8991
+     },
+     "R5-03": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 6699,
+      "stage_count": 8991
+     },
+     "R5-04": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4224,
+      "stage_count": 5612
+     },
+     "R5-05": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4223,
+      "stage_count": 5609
+     },
+     "R5-06": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4224,
+      "stage_count": 5610
+     },
+     "R5-07": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 575,
+      "stage_count": 3832
+     },
+     "R5-08": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4228,
+      "stage_count": 5613
+     },
+     "R5-09": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 576,
+      "stage_count": 3832
+     },
+     "R5-10": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 6701,
+      "stage_count": 8998
+     },
+     "R5-11": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 4640,
+      "stage_count": 6022
+     },
+     "R5-12": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 576,
+      "stage_count": 3830
+     },
+     "R5-13": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 4635,
+      "stage_count": 6022
+     },
+     "R5-14": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 4638,
+      "stage_count": 6022
+     }
+    },
+    "heldout": {
+     "R5-15": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 6701
+     },
+     "R5-16": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 575
+     },
+     "R5-17": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 6702
+     },
+     "R5-18": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 4642
+     },
+     "R5-19": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4226
+     },
+     "R5-20": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 4523
+     },
+     "R5-21": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 6560
+     },
+     "R5-22": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 4519
+     },
+     "R5-23": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4112
+     },
+     "R5-24": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 576
+     },
+     "R5-25": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4114
+     },
+     "R5-26": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 4518
+     },
+     "R5-27": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 575
+     },
+     "R5-28": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4113
+     },
+     "R5-29": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 6560
+     },
+     "R5-30": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 6559
+     }
+    }
+   },
+   "R6": {
+    "home_fiducial_count": 8601,
+    "unit_fiducial_count": 11774,
+    "calibration": {
+     "R6-01": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 5962,
+      "stage_count": 13233
+     },
+     "R6-02": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4113,
+      "stage_count": 10572
+     },
+     "R6-03": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 557,
+      "stage_count": 8634
+     },
+     "R6-04": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 5965,
+      "stage_count": 13233
+     },
+     "R6-05": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 3776,
+      "stage_count": 10236
+     },
+     "R6-06": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 3776,
+      "stage_count": 10236
+     },
+     "R6-07": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 556,
+      "stage_count": 8634
+     },
+     "R6-08": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 3775,
+      "stage_count": 10237
+     },
+     "R6-09": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4110,
+      "stage_count": 10571
+     },
+     "R6-10": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 5965,
+      "stage_count": 13231
+     },
+     "R6-11": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 557,
+      "stage_count": 8635
+     },
+     "R6-12": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4114,
+      "stage_count": 10573
+     },
+     "R6-13": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 5962,
+      "stage_count": 13229
+     },
+     "R6-14": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4112,
+      "stage_count": 10571
+     }
+    },
+    "heldout": {
+     "R6-15": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 5968
+     },
+     "R6-16": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 557
+     },
+     "R6-17": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 3779
+     },
+     "R6-18": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 3778
+     },
+     "R6-19": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 5965
+     },
+     "R6-20": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4113
+     },
+     "R6-21": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 3778
+     },
+     "R6-22": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 557
+     },
+     "R6-23": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 5962
+     },
+     "R6-24": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4112
+     },
+     "R6-25": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4116
+     },
+     "R6-26": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 3780
+     },
+     "R6-27": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 558
+     },
+     "R6-28": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 5960
+     },
+     "R6-29": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 5968
+     },
+     "R6-30": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4113
+     }
+    }
+   }
+  },
+  "M": {
+   "M1": {
+    "home_fiducial_count": 4289,
+    "unit_fiducial_count": 7462,
+    "calibration": {
+     "M1-01": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 2221,
+      "stage_count": 4726
+     },
+     "M1-02": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 2218,
+      "stage_count": 4726
+     },
+     "M1-03": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 3939,
+      "stage_count": 5734
+     },
+     "M1-04": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 3934,
+      "stage_count": 5732
+     },
+     "M1-05": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 451,
+      "stage_count": 4306
+     },
+     "M1-06": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 2504,
+      "stage_count": 4847
+     },
+     "M1-07": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 2222,
+      "stage_count": 4728
+     },
+     "M1-08": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 451,
+      "stage_count": 4305
+     },
+     "M1-09": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 2503,
+      "stage_count": 4849
+     },
+     "M1-10": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 2506,
+      "stage_count": 4850
+     },
+     "M1-11": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 448,
+      "stage_count": 4305
+     },
+     "M1-12": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 3942,
+      "stage_count": 5735
+     },
+     "M1-13": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 2502,
+      "stage_count": 4848
+     },
+     "M1-14": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 3936,
+      "stage_count": 5734
+     }
+    },
+    "heldout": {
+     "M1-15": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 2373
+     },
+     "M1-16": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 3741
+     },
+     "M1-17": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 2111
+     },
+     "M1-18": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 2103
+     },
+     "M1-19": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 3740
+     },
+     "M1-20": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 3738
+     },
+     "M1-21": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 2375
+     },
+     "M1-22": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 2110
+     },
+     "M1-23": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 2106
+     },
+     "M1-24": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 450
+     },
+     "M1-25": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 450
+     },
+     "M1-26": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 451
+     },
+     "M1-27": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 2374
+     },
+     "M1-28": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 2375
+     },
+     "M1-29": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 3747
+     },
+     "M1-30": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 3739
+     }
+    }
+   },
+   "M2": {
+    "home_fiducial_count": 6497,
+    "unit_fiducial_count": 9670,
+    "calibration": {
+     "M2-01": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 2454,
+      "stage_count": null
+     },
+     "M2-02": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 4141,
+      "stage_count": 8068
+     },
+     "M2-03": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 2458,
+      "stage_count": 7026
+     },
+     "M2-04": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 4135,
+      "stage_count": 8063
+     },
+     "M2-05": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 2459,
+      "stage_count": 7026
+     },
+     "M2-06": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 2457,
+      "stage_count": 7028
+     },
+     "M2-07": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 421,
+      "stage_count": 6511
+     },
+     "M2-08": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 2452,
+      "stage_count": 7024
+     },
+     "M2-09": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": null,
+      "stage_count": 7025
+     },
+     "M2-10": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 2453,
+      "stage_count": 7026
+     },
+     "M2-11": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 419,
+      "stage_count": 6511
+     },
+     "M2-12": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 4137,
+      "stage_count": 8066
+     },
+     "M2-13": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 421,
+      "stage_count": 6512
+     },
+     "M2-14": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 4136,
+      "stage_count": 8066
+     }
+    },
+    "heldout": {
+     "M2-15": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 2459
+     },
+     "M2-16": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 2458
+     },
+     "M2-17": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 2454
+     },
+     "M2-18": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 419
+     },
+     "M2-19": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 4137
+     },
+     "M2-20": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 2462
+     },
+     "M2-21": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 2455
+     },
+     "M2-22": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 2456
+     },
+     "M2-23": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 420
+     },
+     "M2-24": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 2457
+     },
+     "M2-25": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 4135
+     },
+     "M2-26": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 4132
+     },
+     "M2-27": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 2453
+     },
+     "M2-28": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 4138
+     },
+     "M2-29": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 423
+     },
+     "M2-30": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 4135
+     }
+    }
+   },
+   "M3": {
+    "home_fiducial_count": 5771,
+    "unit_fiducial_count": 8945,
+    "calibration": {
+     "M3-01": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 514,
+      "stage_count": 5794
+     },
+     "M3-02": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 4342,
+      "stage_count": 7342
+     },
+     "M3-03": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 515,
+      "stage_count": 5794
+     },
+     "M3-04": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 4337,
+      "stage_count": 7341
+     },
+     "M3-05": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 2622,
+      "stage_count": 6323
+     },
+     "M3-06": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 4342,
+      "stage_count": null
+     },
+     "M3-07": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 2621,
+      "stage_count": 6322
+     },
+     "M3-08": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 2619,
+      "stage_count": 6323
+     },
+     "M3-09": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 2621,
+      "stage_count": 6322
+     },
+     "M3-10": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 2561,
+      "stage_count": 6298
+     },
+     "M3-11": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 515,
+      "stage_count": 5793
+     },
+     "M3-12": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 2562,
+      "stage_count": 6298
+     },
+     "M3-13": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 4341,
+      "stage_count": 7344
+     },
+     "M3-14": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 2560,
+      "stage_count": 6297
+     }
+    },
+    "heldout": {
+     "M3-15": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 4340
+     },
+     "M3-16": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 2560
+     },
+     "M3-17": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 4341
+     },
+     "M3-18": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 4337
+     },
+     "M3-19": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 514
+     },
+     "M3-20": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": null
+     },
+     "M3-21": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 2562
+     },
+     "M3-22": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 4344
+     },
+     "M3-23": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 2618
+     },
+     "M3-24": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 2558
+     },
+     "M3-25": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 2619
+     },
+     "M3-26": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 514
+     },
+     "M3-27": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 2620
+     },
+     "M3-28": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 2620
+     },
+     "M3-29": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 4340
+     },
+     "M3-30": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 2561
+     }
+    }
+   },
+   "M4": {
+    "home_fiducial_count": 6553,
+    "unit_fiducial_count": 9726,
+    "calibration": {
+     "M4-01": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 1946,
+      "stage_count": 6961
+     },
+     "M4-02": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 1947,
+      "stage_count": 6962
+     },
+     "M4-03": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 351,
+      "stage_count": 6565
+     },
+     "M4-04": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 1948,
+      "stage_count": 6960
+     },
+     "M4-05": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 350,
+      "stage_count": 6565
+     },
+     "M4-06": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 1945,
+      "stage_count": 6960
+     },
+     "M4-07": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 348,
+      "stage_count": 6564
+     },
+     "M4-08": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 3278,
+      "stage_count": 7760
+     },
+     "M4-09": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 1949,
+      "stage_count": 6961
+     },
+     "M4-10": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 3275,
+      "stage_count": 7759
+     },
+     "M4-11": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 3276,
+      "stage_count": 7758
+     },
+     "M4-12": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 3275,
+      "stage_count": 7759
+     },
+     "M4-13": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 1947,
+      "stage_count": 6962
+     },
+     "M4-14": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 1946,
+      "stage_count": 6959
+     }
+    },
+    "heldout": {
+     "M4-15": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 352
+     },
+     "M4-16": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 1947
+     },
+     "M4-17": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 3277
+     },
+     "M4-18": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": null
+     },
+     "M4-19": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 1946
+     },
+     "M4-20": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 1952
+     },
+     "M4-21": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 353
+     },
+     "M4-22": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 3406
+     },
+     "M4-23": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 3410
+     },
+     "M4-24": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 3405
+     },
+     "M4-25": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 3408
+     },
+     "M4-26": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 2031
+     },
+     "M4-27": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 349
+     },
+     "M4-28": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 2032
+     },
+     "M4-29": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 2031
+     },
+     "M4-30": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 2030
+     }
+    }
+   },
+   "M5": {
+    "home_fiducial_count": 6972,
+    "unit_fiducial_count": 10146,
+    "calibration": {
+     "M5-01": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 2071,
+      "stage_count": 7412
+     },
+     "M5-02": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 1943,
+      "stage_count": 7356
+     },
+     "M5-03": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 435,
+      "stage_count": 6990
+     },
+     "M5-04": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 2075,
+      "stage_count": 7412
+     },
+     "M5-05": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 3334,
+      "stage_count": 8156
+     },
+     "M5-06": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 3331,
+      "stage_count": 8156
+     },
+     "M5-07": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": null,
+      "stage_count": 6990
+     },
+     "M5-08": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 1942,
+      "stage_count": 7357
+     },
+     "M5-09": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 2073,
+      "stage_count": 7412
+     },
+     "M5-10": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 3333,
+      "stage_count": 8154
+     },
+     "M5-11": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 435,
+      "stage_count": 6991
+     },
+     "M5-12": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 3327,
+      "stage_count": 8153
+     },
+     "M5-13": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 1941,
+      "stage_count": 7357
+     },
+     "M5-14": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 1939,
+      "stage_count": 7358
+     }
+    },
+    "heldout": {
+     "M5-15": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 3176
+     },
+     "M5-16": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 1851
+     },
+     "M5-17": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 434
+     },
+     "M5-18": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 1850
+     },
+     "M5-19": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 3177
+     },
+     "M5-20": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 1974
+     },
+     "M5-21": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 1850
+     },
+     "M5-22": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 437
+     },
+     "M5-23": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 435
+     },
+     "M5-24": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 1849
+     },
+     "M5-25": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 1975
+     },
+     "M5-26": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 3176
+     },
+     "M5-27": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": null
+     },
+     "M5-28": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 3175
+     },
+     "M5-29": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 1973
+     },
+     "M5-30": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 3176
+     }
+    }
+   },
+   "M6": {
+    "home_fiducial_count": 2990,
+    "unit_fiducial_count": 6161,
+    "calibration": {
+     "M6-01": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 395,
+      "stage_count": 3004
+     },
+     "M6-02": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 397,
+      "stage_count": 3007
+     },
+     "M6-03": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 3406,
+      "stage_count": 4270
+     },
+     "M6-04": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 1969,
+      "stage_count": 3396
+     },
+     "M6-05": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 3404,
+      "stage_count": 4269
+     },
+     "M6-06": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 1969,
+      "stage_count": 3395
+     },
+     "M6-07": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 3409,
+      "stage_count": 4270
+     },
+     "M6-08": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 1966,
+      "stage_count": 3396
+     },
+     "M6-09": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 3408,
+      "stage_count": 4268
+     },
+     "M6-10": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 2148,
+      "stage_count": 3476
+     },
+     "M6-11": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 397,
+      "stage_count": 3005
+     },
+     "M6-12": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 2148,
+      "stage_count": 3476
+     },
+     "M6-13": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 1968,
+      "stage_count": 3397
+     },
+     "M6-14": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 2147,
+      "stage_count": 3475
+     }
+    },
+    "heldout": {
+     "M6-15": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 1966
+     },
+     "M6-16": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 3409
+     },
+     "M6-17": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 2147
+     },
+     "M6-18": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 3409
+     },
+     "M6-19": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 1973
+     },
+     "M6-20": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 397
+     },
+     "M6-21": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 1968
+     },
+     "M6-22": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 3410
+     },
+     "M6-23": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 2146
+     },
+     "M6-24": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 3410
+     },
+     "M6-25": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 2148
+     },
+     "M6-26": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 393
+     },
+     "M6-27": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 2146
+     },
+     "M6-28": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 3410
+     },
+     "M6-29": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 1969
+     },
+     "M6-30": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 394
+     }
+    }
+   }
+  },
+  "N": {
+   "N1": {
+    "home_fiducial_count": 8004,
+    "unit_fiducial_count": 11177,
+    "calibration": {
+     "N1-01": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 195,
+      "stage_count": 8007
+     },
+     "N1-02": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 1079,
+      "stage_count": 8117
+     },
+     "N1-03": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 665,
+      "stage_count": 8047
+     },
+     "N1-04": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 194,
+      "stage_count": 8007
+     },
+     "N1-05": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 666,
+      "stage_count": 8047
+     },
+     "N1-06": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 617,
+      "stage_count": 8041
+     },
+     "N1-07": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 193,
+      "stage_count": 8008
+     },
+     "N1-08": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 1084,
+      "stage_count": 8118
+     },
+     "N1-09": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 661,
+      "stage_count": 8045
+     },
+     "N1-10": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 1082,
+      "stage_count": 8118
+     },
+     "N1-11": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 622,
+      "stage_count": 8040
+     },
+     "N1-12": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 1082,
+      "stage_count": 8118
+     },
+     "N1-13": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 621,
+      "stage_count": 8041
+     },
+     "N1-14": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 620,
+      "stage_count": 8041
+     }
+    },
+    "heldout": {
+     "N1-15": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 1080
+     },
+     "N1-16": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 665
+     },
+     "N1-17": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 1046
+     },
+     "N1-18": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 605
+     },
+     "N1-19": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 646
+     },
+     "N1-20": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 648
+     },
+     "N1-21": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 1047
+     },
+     "N1-22": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 603
+     },
+     "N1-23": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 601
+     },
+     "N1-24": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 194
+     },
+     "N1-25": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 1050
+     },
+     "N1-26": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 1045
+     },
+     "N1-27": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 195
+     },
+     "N1-28": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 192
+     },
+     "N1-29": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 604
+     },
+     "N1-30": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 647
+     }
+    }
+   },
+   "N2": {
+    "home_fiducial_count": 3928,
+    "unit_fiducial_count": 7101,
+    "calibration": {
+     "N2-01": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 183,
+      "stage_count": 3932
+     },
+     "N2-02": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 181,
+      "stage_count": 3930
+     },
+     "N2-03": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 630,
+      "stage_count": 3968
+     },
+     "N2-04": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 1064,
+      "stage_count": 4046
+     },
+     "N2-05": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 626,
+      "stage_count": 3968
+     },
+     "N2-06": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 626,
+      "stage_count": 3968
+     },
+     "N2-07": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 629,
+      "stage_count": 3967
+     },
+     "N2-08": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 623,
+      "stage_count": 3967
+     },
+     "N2-09": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 1066,
+      "stage_count": 4045
+     },
+     "N2-10": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 633,
+      "stage_count": 3970
+     },
+     "N2-11": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 1066,
+      "stage_count": 4045
+     },
+     "N2-12": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 1063,
+      "stage_count": 4044
+     },
+     "N2-13": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 624,
+      "stage_count": 3968
+     },
+     "N2-14": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 177,
+      "stage_count": 3931
+     }
+    },
+    "heldout": {
+     "N2-15": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 1106
+     },
+     "N2-16": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 649
+     },
+     "N2-17": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 644
+     },
+     "N2-18": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 178
+     },
+     "N2-19": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 180
+     },
+     "N2-20": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 650
+     },
+     "N2-21": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 1105
+     },
+     "N2-22": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 646
+     },
+     "N2-23": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 650
+     },
+     "N2-24": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 1109
+     },
+     "N2-25": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 1107
+     },
+     "N2-26": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 1105
+     },
+     "N2-27": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 643
+     },
+     "N2-28": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 648
+     },
+     "N2-29": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 180
+     },
+     "N2-30": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 648
+     }
+    }
+   },
+   "N3": {
+    "home_fiducial_count": 7313,
+    "unit_fiducial_count": 10486,
+    "calibration": {
+     "N3-01": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 196,
+      "stage_count": 7316
+     },
+     "N3-02": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 677,
+      "stage_count": 7358
+     },
+     "N3-03": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 193,
+      "stage_count": 7316
+     },
+     "N3-04": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 1129,
+      "stage_count": 7440
+     },
+     "N3-05": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 192,
+      "stage_count": 7315
+     },
+     "N3-06": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 679,
+      "stage_count": 7359
+     },
+     "N3-07": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 680,
+      "stage_count": 7359
+     },
+     "N3-08": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 679,
+      "stage_count": 7359
+     },
+     "N3-09": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 652,
+      "stage_count": 7355
+     },
+     "N3-10": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 1126,
+      "stage_count": 7439
+     },
+     "N3-11": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 653,
+      "stage_count": 7355
+     },
+     "N3-12": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 1131,
+      "stage_count": 7440
+     },
+     "N3-13": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 1128,
+      "stage_count": 7440
+     },
+     "N3-14": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 654,
+      "stage_count": 7356
+     }
+    },
+    "heldout": {
+     "N3-15": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 654
+     },
+     "N3-16": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 1128
+     },
+     "N3-17": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 193
+     },
+     "N3-18": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 655
+     },
+     "N3-19": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 1129
+     },
+     "N3-20": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 1124
+     },
+     "N3-21": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 193
+     },
+     "N3-22": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 653
+     },
+     "N3-23": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 678
+     },
+     "N3-24": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 1129
+     },
+     "N3-25": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 193
+     },
+     "N3-26": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 678
+     },
+     "N3-27": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 654
+     },
+     "N3-28": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": null
+     },
+     "N3-29": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 1127
+     },
+     "N3-30": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 678
+     }
+    }
+   },
+   "N4": {
+    "home_fiducial_count": 5806,
+    "unit_fiducial_count": 8980,
+    "calibration": {
+     "N4-01": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 576,
+      "stage_count": 5843
+     },
+     "N4-02": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 603,
+      "stage_count": 5845
+     },
+     "N4-03": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 183,
+      "stage_count": 5809
+     },
+     "N4-04": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 579,
+      "stage_count": 5841
+     },
+     "N4-05": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 989,
+      "stage_count": 5914
+     },
+     "N4-06": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 602,
+      "stage_count": 5846
+     },
+     "N4-07": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": null,
+      "stage_count": 5810
+     },
+     "N4-08": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 605,
+      "stage_count": 5847
+     },
+     "N4-09": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 988,
+      "stage_count": 5913
+     },
+     "N4-10": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 186,
+      "stage_count": 5809
+     },
+     "N4-11": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 989,
+      "stage_count": 5914
+     },
+     "N4-12": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 577,
+      "stage_count": 5842
+     },
+     "N4-13": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 987,
+      "stage_count": 5915
+     },
+     "N4-14": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 577,
+      "stage_count": 5842
+     }
+    },
+    "heldout": {
+     "N4-15": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 577
+     },
+     "N4-16": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 606
+     },
+     "N4-17": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 988
+     },
+     "N4-18": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 574
+     },
+     "N4-19": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 184
+     },
+     "N4-20": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 578
+     },
+     "N4-21": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 182
+     },
+     "N4-22": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 987
+     },
+     "N4-23": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 989
+     },
+     "N4-24": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 181
+     },
+     "N4-25": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 987
+     },
+     "N4-26": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 602
+     },
+     "N4-27": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 989
+     },
+     "N4-28": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 602
+     },
+     "N4-29": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 577
+     },
+     "N4-30": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 601
+     }
+    }
+   },
+   "N5": {
+    "home_fiducial_count": 8032,
+    "unit_fiducial_count": 11207,
+    "calibration": {
+     "N5-01": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 1462,
+      "stage_count": 8199
+     },
+     "N5-02": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 843,
+      "stage_count": 8088
+     },
+     "N5-03": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 839,
+      "stage_count": 8089
+     },
+     "N5-04": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 1460,
+      "stage_count": 8200
+     },
+     "N5-05": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 1466,
+      "stage_count": 8200
+     },
+     "N5-06": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 843,
+      "stage_count": 8087
+     },
+     "N5-07": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 899,
+      "stage_count": 8097
+     },
+     "N5-08": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 902,
+      "stage_count": 8096
+     },
+     "N5-09": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 903,
+      "stage_count": 8096
+     },
+     "N5-10": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 839,
+      "stage_count": 8088
+     },
+     "N5-11": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 264,
+      "stage_count": 8039
+     },
+     "N5-12": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 262,
+      "stage_count": 8039
+     },
+     "N5-13": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 262,
+      "stage_count": 8037
+     },
+     "N5-14": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 1463,
+      "stage_count": 8200
+     }
+    },
+    "heldout": {
+     "N5-15": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 265
+     },
+     "N5-16": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 901
+     },
+     "N5-17": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 1460
+     },
+     "N5-18": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 1526
+     },
+     "N5-19": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 931
+     },
+     "N5-20": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 872
+     },
+     "N5-21": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 1528
+     },
+     "N5-22": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 870
+     },
+     "N5-23": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 1528
+     },
+     "N5-24": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 870
+     },
+     "N5-25": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 264
+     },
+     "N5-26": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 937
+     },
+     "N5-27": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 264
+     },
+     "N5-28": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 1528
+     },
+     "N5-29": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 869
+     },
+     "N5-30": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 933
+     }
+    }
+   },
+   "N6": {
+    "home_fiducial_count": 2375,
+    "unit_fiducial_count": 5549,
+    "calibration": {
+     "N6-01": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 1215,
+      "stage_count": 2511
+     },
+     "N6-02": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 1216,
+      "stage_count": 2511
+     },
+     "N6-03": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 1218,
+      "stage_count": 2511
+     },
+     "N6-04": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 234,
+      "stage_count": 2381
+     },
+     "N6-05": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 725,
+      "stage_count": 2422
+     },
+     "N6-06": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 726,
+      "stage_count": 2423
+     },
+     "N6-07": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 734,
+      "stage_count": 2424
+     },
+     "N6-08": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 734,
+      "stage_count": 2424
+     },
+     "N6-09": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": null,
+      "stage_count": null
+     },
+     "N6-10": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 234,
+      "stage_count": 2379
+     },
+     "N6-11": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 234,
+      "stage_count": 2381
+     },
+     "N6-12": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 726,
+      "stage_count": 2424
+     },
+     "N6-13": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 1218,
+      "stage_count": 2512
+     },
+     "N6-14": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 736,
+      "stage_count": 2425
+     }
+    },
+    "heldout": {
+     "N6-15": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 725
+     },
+     "N6-16": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": null
+     },
+     "N6-17": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 727
+     },
+     "N6-18": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 232
+     },
+     "N6-19": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 1215
+     },
+     "N6-20": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 1216
+     },
+     "N6-21": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 728
+     },
+     "N6-22": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 1215
+     },
+     "N6-23": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 733
+     },
+     "N6-24": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 735
+     },
+     "N6-25": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 234
+     },
+     "N6-26": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 235
+     },
+     "N6-27": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 736
+     },
+     "N6-28": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 1214
+     },
+     "N6-29": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 725
+     },
+     "N6-30": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 733
+     }
+    }
+   }
+  }
+ }
+}

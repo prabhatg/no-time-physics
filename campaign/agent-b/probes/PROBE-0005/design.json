@@ -1,0 +1,71 @@
+{
+ "lane": "PROBE-0005",
+ "agent": "B",
+ "title": "Do a transferred stage and a reunion counter identify the invariant speed and each launch impulse with no impulse, force or c supplied?",
+ "status": "simulation; no laboratory data",
+ "baseline_main": "538f0c596852bb24fb6a20f6e4b77bc973c4aa51",
+ "closest_study": "G641 (PROBE-0004), T571 (LAW-0002), G640 (PROBE-0002)",
+ "units": "length in the surveyed fiducial unit of each site; time in the unit of the T571 phase standard (3 rad per unit); stage in counts; counter in cycles",
+ "shuttle": {
+  "law": "uniform inward force, outward positive from the home fiducial: with eta = asinh(K / (M c)), turn x = (c^2 / a)(cosh eta - 1) and reunion proper interval tau = 2 (c / a) eta, a = F / M",
+  "eliminated_form": "x = (a tau^2 / 8) g(z), z = beta a^2 tau^2 / 4, beta = 1 / c^2, g(z) = 2 (cosh sqrt z - 1) / z",
+  "commands": "K = base + pulse_P * P + pulse_R * R for command (P, R); every numerical impulse, a and c are hidden from all predictors",
+  "supplied_c": 1.0
+ },
+ "families": [
+  "R",
+  "M",
+  "N"
+ ],
+ "family_meaning": {
+  "R": "relativistic launches",
+  "M": "intermediate launches",
+  "N": "slow launches"
+ },
+ "sites_per_family": 6,
+ "calibration_commands": {
+  "00": 3,
+  "10": 4,
+  "01": 3,
+  "11": 4
+ },
+ "heldout_commands": {
+  "00": 3,
+  "10": 4,
+  "01": 4,
+  "11": 5
+ },
+ "stage": {
+  "nominal_pitch": 0.00031,
+  "read_noise_counts": 0.6,
+  "per_read_variance_counts2": 0.4433333333333333,
+  "missing_probability": 0.005,
+  "transfer": "one read of the home fiducial and one of the unit fiducial at each site"
+ },
+ "counter": {
+  "nominal_cycles_per_unit": 2000.0,
+  "read_noise_cycles": 1.5,
+  "per_read_variance_cycles2": 2.4166666666666665,
+  "missing_probability": 0.02,
+  "transfer": "one stationary comparison over 5 time units of the T571 phase standard, shared by all sites",
+  "reference_interval": 5.0,
+  "variance_note": "read noise plus a uniform start phase plus rounding"
+ },
+ "rules": [
+  "candidate_hyperbolic",
+  "newtonian",
+  "supplied_c",
+  "records_class_mean"
+ ],
+ "fit": {
+  "iterations": 60,
+  "damping": 0.001
+ },
+ "thresholds": {
+  "joint_region_level": 0.99,
+  "c_call_delta_chi2": 12.0,
+  "c_resolved_relative_se": 0.005,
+  "drive_call_two_sided_p": 0.0001,
+  "drive_call_last_pulse_launches": 6
+ }
+}
