@@ -1,0 +1,9 @@
+{
+  "id": "T281",
+  "batch": 102,
+  "channel": 1,
+  "title": "Adjoint return trace under local material exchange",
+  "unit": "normalized trace",
+  "group": "A changing material changes the closed color transporter",
+  "physics": "Use prescribed SU(2) links on a one-dimensional guide. The next site's excitation selects a rotation by 0.65 rad about x or 1.3 rad about z. Start with the calibration link from home to site 1. Each move samples the link after exchange, using its inverse on a backward step. A funded return closes the spatial curve. A frozen one-dimensional connection telescopes to identity on this curve, while changing matter can leave a trace. A separate x-axis reference loop of angle 0.9 gives a dressed trace and commutator. Color-flip probability uses the reference preparation. The matrices, gauge references and occupation coupling are supplied. This is an SU(2) analogue; a physical strong-interaction spectrum would require dynamical SU(3) fields."
+}

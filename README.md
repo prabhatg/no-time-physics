@@ -1,12 +1,14 @@
 # Physics without fundamental time
 
-**B97 · T269 and G332.** [Current theory](docs/theory-after-B97.md) · [Evidence](docs/evidence.md) · [50-experiment download](project/B88-B97.zip)
+**B107 · T294 and G357.** Two returns with the same counters and rod mark separate the spin readings by 0.0390123. The independent rod reading is recoverable on every funded return tested. [Current theory](docs/theory-after-B107.md) · [Live evidence and ten batch reports](docs/evidence.md) · [50-experiment download](project/B98-B107-handoff.zip) · [SHA-256](docs/B98-B107_download.sha256)
+
+[Previous checkpoint through B97](docs/theory-after-B97.md) · [B88–B97 download](project/B88-B97.zip)
 
 
 This project tests a candidate unified theory in which time and distance both emerge from local events and material records. Clock agreement is the primary test. An independent spatial instrument tests distance on the same preparation wherever possible. Each experiment identifies the clocks, spatial structure and physical laws still supplied by its simulator.
 
 - [Research goal](RESEARCH_GOAL.md)
-- [Current theory and measured benchmarks](docs/theory-after-B87.md) · [B-series history](docs/B-series-status.md)
+- [Theory and measured benchmarks through B87](docs/theory-after-B87.md) · [B-series history](docs/B-series-status.md)
 - [Theory checkpoint through B77](docs/theory-after-B77.md) · [Theory checkpoint through B66](docs/theory-after-B66.md) · [Theory checkpoint through B62](docs/theory-after-B62.md) · [Theory checkpoint through B58](docs/theory-after-B58.md) · [Theory checkpoint through B54](docs/theory-after-B54.md) · [Theory checkpoint through B50](docs/theory-after-B50.md) · [Theory checkpoint through B46](docs/theory-after-B46.md) · [Theory checkpoint through B42](docs/theory-after-B42.md) · [Theory checkpoint through B38](docs/theory-after-B38.md) · [Theory checkpoint through B34](docs/theory-after-B34.md) · [Theory checkpoint through B30](docs/theory-after-B30.md) · [Earlier theory checkpoint through B26](docs/theory-after-B26.md)
 - [Download B78–B87](project/B78-B87.zip) · [SHA-256](docs/B78-B87_download.sha256)
 - [Live evidence index](docs/evidence.md)

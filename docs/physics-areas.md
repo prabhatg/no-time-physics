@@ -1,5 +1,29 @@
 # Physics areas, measurements and supplied laws
 
+## B98–B107 · When the carrier revisits material it has changed
+
+**[B98 · Two clocks on an excitation-conserving carrier](B98.md).** The rotor’s phase follows from two counts. The spin also responds to which sites were occupied at contact. Two returns with identical counters and rod readings differ in spin y by 0.03901228156. The analyzer scales this split by 0.44, so its worst midpoint error stays below 0.01. The independent rod is exactly recoverable on the funded grid. [Two paths and their readings](theory-after-B107.md#two-returns-to-the-same-rod-mark)
+
+**[B99 · When can one scalar phase serve two clock materials?](B99.md).** The empty-site calibration predicts both quadratures on every funded path when the occupied-site tilt is 0.03 radians (largest residual 0.00103872). Increasing tilt to 0.30 gives 0.10216049. Holding the axis fixed while increasing the occupied-site angle by 18% gives 0.38450917. G336 measures the probability of a funded, agreeing return at tilt 0.30. Its observed fraction ranges from 0 to 0.603841 per issued launch. Its counter error measures prediction of this pass indicator. An exactly predictable failure still scores zero agreement.
+
+**[B100 · Relativistic clock transfer with an exchanged rest excitation](B100.md).** Changing outgoing occupation changes the proper flight time per unit leg. On this grid the counters resolve accumulated proper time, lab-minus-proper time, oscillator fringe and absolute support impulse to roundoff. Directed Doppler averaging retains route information (largest midpoint error 0.03547). Renewal misses the proper-time signal on 10 of 16 settings. The support supplies the momentum resets and the relativistic dispersion relation supplies the conversion to proper time.
+
+**[B101 · Charge transport, Gauss balance and electrical work](B101.md).** Cumulative charge independently reproduces the finite material’s link flux after every move. Field energy and support work agree because the prescribed work is the increment of field energy. Both reject renewal in 12 of 16 settings. Counters fix the energy on funded returns but leave midpoint errors of 1 in potential and 2.5 in accumulated link flux. The renewal comparator tracks carrier current only and omits the reservoir’s return current.
+
+**[B102 · A changing material changes the closed color transporter](B102.md).** All five issued signals separate changing from renewed links at the 0.01 target in all 16 settings. With links fixed, inverse traversals cancel on the closed guide. Occupation changes on revisits can obstruct that cancellation. Counters resolve the two representation traces to roundoff on this grid, while the trace against a second reference transporter has midpoint error up to 0.12307.
+
+**[B103 · Weak flavor as a probe of a depleted medium](B103.md).** Sampling material before versus after exchange distinguishes depletion from renewal in all 16 preparations. Changing the matter sign leaves the renewed appearance signal within 0.008632 per launch in every setting, even though its funded counter error reaches 0.09927. The signed matter asymmetry rejects renewal in seven settings. Two flavors and the supplied matter potential suffice for this witness.
+
+**[B104 · Statistical matter, transport and the cost of restoring a specimen](B104.md).** Renewal misses the issued energy gain, dipole, restoration-bit count and reference surprisal on every setting. Carrier plus specimen excitation is exactly conserved on each finite path. Counters fix the final energy gain and number of bits to restore here, while the dipole retains up to one excitation-site unit of ambiguity about its midpoint. The surprisal change equals 1.3 times the excitation gain by construction.
+
+**[B105 · Quantum interference with local tags that remember a visit](B105.md).** A revisit can either restore or suppress interference relative to fresh tags. Across funded paths the signed overlap difference ranges from −0.356558 to +0.122042. This within-path fresh-tag control differs from the renewed-material forecast, which changes the distribution of exchange histories. The latter misses the issued contrast-difference signal in four settings. Counter-only midpoint error reaches 0.046679 on that observable.
+
+**[B106 · Clock and ranging probes of redistributed gravitating material](B106.md).** The issued radial null-delay signal separates the sources in 12 settings, spatial length in one, and the two clock shifts and integrated radial force in zero. The null delay equals twice the length perturbation under the supplied metric. The factor of two and the fixed absolute threshold explain why those two channels reject in different numbers of settings. These are weak-field probes of a hypothetical spherical source. No astronomical measurement enters the score.
+
+**[B107 · Cosmic clocks after conversion between dust and radiation](B107.md).** The supplied Friedmann evolution responds to local dust–radiation conversion. Renewal misses the age in five settings, redshift in six, angular distance in four, luminosity distance in ten and pressure work in three. A single counter record leaves up to 0.05253 in age and 0.23045 in luminosity distance about its midpoint. Photon propagation in the specified flat geometry relates the two distances. Dust, radiation and accumulated pressure work close the model energy ledger.
+
+Each batch page lists the supplied laws and scales alongside all five observables. [Common clock preparation and distance result](theory-after-B107.md)
+
 ## B88–B97 · A common finite recorder across ten model families
 
 - [B88 · Finite reversible writes on the returning carrier](B88.md)

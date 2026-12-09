@@ -1,0 +1,9 @@
+{
+  "id": "G353",
+  "batch": 106,
+  "channel": 3,
+  "title": "Spatial length change along the same radial legs",
+  "unit": "geometric length",
+  "group": "Clock and ranging probes of redistributed gravitating material",
+  "physics": "Embed sites and carrier in concentric thin spherical shells of radii 6+j. Each occupied shell contributes −0.055/max(r,R) to the Newtonian potential in adopted c=1 units. Use snapshots after local exchange and before propagation. Subtract the initial source at the same probe coordinates. Per unit coordinate step integrate the home potential change, relay-minus-home potential and the signed radial force integral. A weak-field null delay is −2∫δΦ dr and the spatial length perturbation is −∫δΦ dr in the supplied isotropic weak-field metric. Spherical symmetry, fixed radii, instantaneous field response, coordinate step and coupling are supplied. The two propagation channels have a dependent factor-of-two relation, and the force integral is reported as potential drop, not an observed velocity."
+}

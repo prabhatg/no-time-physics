@@ -1,5 +1,7 @@
 # What the B-series records
 
+B98–B107 publish T270–T294 and G333–G357. The 50 individually archived studies bring the B-series to 535 entries in 107 publication batches. The numbering follows the original replay manifests. T295 and G358 are the next unused identifiers. [Evidence and ten batch reports](evidence.md) · [Theory through B107](theory-after-B107.md) · [Original download](../project/B98-B107-handoff.zip)
+
 B88–B97 add T245–T269 and G308–G332, 50 more numbered studies. [Theory and release index](theory-after-B97.md)
 
 
