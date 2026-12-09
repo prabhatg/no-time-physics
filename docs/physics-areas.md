@@ -1,5 +1,9 @@
 # Physics areas, measurements and supplied laws
 
+## B73 · Layered weak mixing and a solar-neutrino benchmark
+
+All pure-flavor conversion probabilities survived reversing the two complete real layers. Reversal transposes the propagator, and the off-diagonal magnitudes of a two-state unitary agree. The probability alone cannot recover order in this experiment. [Evidence](B73.md)
+
 ## B72 · Charge transport on a finite gauge string
 
 Multiplying the number of separating links by the supplied rod pitch yields the mean separation. A model without string energy changes that reading under load. [Evidence](B72.md)

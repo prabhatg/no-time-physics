@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · through T207 and G269 · 8 December 2026 (Eastern)**
+**Project research index · through T209 and G272 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -10,7 +10,21 @@ Project instructions for recovering experiments, preserving new results, and res
 
 ## Current handoff for the next run
 
-[Batch 72](B72.md). Evaluate the difference between a probability-only and a phase-sensitive readout in layered weak mixing.
+[Batch 73](B73.md). Replace deterministic dwell by a fluctuating occupation record in a boundary-driven material.
+
+## B73 · Layered weak mixing and a solar-neutrino benchmark
+
+All pure-flavor conversion probabilities survived reversing the two complete real layers. Reversal transposes the propagator, and the off-diagonal magnitudes of a two-state unitary agree. The probability alone cannot recover order in this experiment.
+
+| Experiment | Primary model | Readings within threshold | Archive |
+|---|---|---:|---|
+| [T208 · Coherent flavor quadratures in two layers](../experiments/T208/result.md) | layers | 32/32 | [ZIP](../project/T208_experiment.zip) |
+| [T209 · Can conversion probability recover layer order?](../experiments/T209/result.md) | layers | 16/16 | [ZIP](../project/T209_experiment.zip) |
+| [G270 · Matter-dependent level splitting](../experiments/G270/result.md) | layers | 16/16 | [ZIP](../project/G270_experiment.zip) |
+| [G271 · Energy deposited in a flavor-sensitive receiver](../experiments/G271/result.md) | layers | 16/16 | [ZIP](../project/G271_experiment.zip) |
+| [G272 · Solar active-flavor signal in SNO](../experiments/G272/result.md) | active mix | 1/1 | [ZIP](../project/G272_experiment.zip) |
+
+[Archive checksums](B73_checksums.sha256) · [Verified archive replays](replay/B73.jsonl)
 
 ## B72 · Charge transport on a finite gauge string
 
