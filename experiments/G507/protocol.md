@@ -1,0 +1,15 @@
+# G507 · An absolute electric calorimeter breaks a clock-scale degeneracy
+
+Do calibrated clock phases and full matter probabilities determine the absolute deposited electric energy if all generator energies and ℏ are co-scaled?
+
+## Registered rules and information
+
+Candidate: infers absolute energy from the reference material, assigning energy scale one to every otherwise indistinguishable clock record. Rival: uses an additional independent absolute energy standard for the material ratio, recovering the common physical energy multiplier before forecasting calorimetry. Both fit the designated control described in the calibration and protocol. The hidden intervention multiplies the hopping, bias, electric energy and ℏ together at unchanged ordered gate durations. The reference-only candidate does not see the multiplier. The rival calibrates it using an independent energy measurement. The readout is the final minus initial electric energy measured against one common calorimeter. The fixture definitions are in cases.json. Numeric forecasts and all competing maps are in forecasts.json and model.py. Labels never enter the scientific score.
+
+On a link with oriented electric flux l, local charge transfer |L,l⟩→|R,l+1⟩ raises flux by one. Hfield=κl²/2; hopping is −J exp(iφ); a supplied right-site potential applies bias times nR. The conserved Gauss-sector label is m=l−nR. The forecast diagonalizes only the two states with fixed m, whereas the hidden benchmark evolves the full two-site × seven-flux space and checks the squared Gauss violation. Interior preparations avoid the truncation boundary. Spectral and matrix-exponential propagation check clamped cases. When the spring is free, independent real Bloch/Newton and full complex Schrödinger/Newton solvers track the electric force with adaptive refinement.
+
+The U(1) electric basis, translation operator, generator sign, external ordered contacts, bias and phase convention, action standard and Born effect are supplied. The compact-link field is dynamical and exchanges electric energy with matter. A single open link does not implement a propagating transverse photon, magnetic plaquette, continuum Maxwell theory, or gravity. No c or G is determined. The hidden dynamics imposes ℏ=0.9 in reference units, and uses external time and marked length scales.
+
+## Scoring
+
+The residual is forecast minus observation in electric energy units. A single returned case outside 0.001 falsifies transfer on the registered set. Every issued configuration appears, including the quiet standard or symmetry control, an active intervention, a short return-budget test and a full detector. The last two cases deliberately block readout with a transaction budget or capacity flag, separately from physical integration. All other configurations yield deterministic instrument expectations. No finite-shot measurement uncertainty is assigned. The second resolution in scores.csv independently checks numerical convergence. A corresponding laboratory residual after independently verifying the material and instrument parameters would challenge this effective rule.

@@ -1,0 +1,56 @@
+[
+  {
+    "apparatus": {
+      "boundary_population": 0.0,
+      "electric_energy_change": 1.9498067963815107e-17,
+      "gauss_variance_about_initial": 0.0,
+      "right_charge": 4.4313790826852515e-17
+    },
+    "label": "off"
+  },
+  {
+    "apparatus": {
+      "boundary_population": 0.0,
+      "electric_energy_change": 0.0,
+      "gauss_variance_about_initial": 0.0,
+      "right_charge": 0.0
+    },
+    "label": "idle"
+  },
+  {
+    "apparatus": {
+      "boundary_population": 0.0,
+      "electric_energy_change": 0.009369700937898871,
+      "gauss_variance_about_initial": 0.0,
+      "right_charge": 0.02129477485886107
+    },
+    "label": "weak"
+  },
+  {
+    "apparatus": {
+      "boundary_population": 0.0,
+      "electric_energy_change": 0.20342028853459682,
+      "gauss_variance_about_initial": 0.0,
+      "right_charge": 0.4623188375786291
+    },
+    "label": "strong"
+  },
+  {
+    "apparatus": {
+      "boundary_population": 0.0,
+      "electric_energy_change": 0.24410434624151597,
+      "gauss_variance_about_initial": 0.0,
+      "right_charge": 0.18492753503145162
+    },
+    "label": "positive-flux"
+  },
+  {
+    "apparatus": {
+      "boundary_population": 0.0,
+      "electric_energy_change": -0.08136811541383877,
+      "gauss_variance_about_initial": 0.0,
+      "right_charge": 0.18492753503145165
+    },
+    "label": "release-energy"
+  }
+]

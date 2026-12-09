@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**B166 · Two material emitters, a retained field and a phase/action standard.** New studies cover T420–T442 and G483–G504. [Current evidence and downloads](docs/evidence.md) · [Theory](docs/theory-after-B166.md) · [Results by area](docs/physics-areas.md)
+**B167 · A dynamical electric link distinguishes gauge convention, force and absolute action.** New studies cover T420–T444 and G483–G507. [Current evidence and downloads](docs/evidence.md) · [Theory](docs/theory-after-B167.md) · [Results by area](docs/physics-areas.md)
 
 [Download B138–B157, including all 100 original archives](project/B138-B157-originals.zip) · [Published SHA-256 and replay receipts](docs/B138-B157-verification.md) · [What changed in the theory](docs/B138-B157-synthesis.md)
 

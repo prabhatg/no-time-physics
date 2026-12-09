@@ -1,0 +1,56 @@
+[
+  {
+    "apparatus": {
+      "boundary_population": 0.0,
+      "electric_energy_change": 0.0,
+      "gauss_variance_about_initial": 0.0,
+      "right_charge": 0.0
+    },
+    "label": "quiet"
+  },
+  {
+    "apparatus": {
+      "boundary_population": 0.0,
+      "electric_energy_change": 0.30854323121394367,
+      "gauss_variance_about_initial": 0.0,
+      "right_charge": 0.7012346163953265
+    },
+    "label": "calibrated"
+  },
+  {
+    "apparatus": {
+      "boundary_population": 0.0,
+      "electric_energy_change": 0.4726783505084253,
+      "gauss_variance_about_initial": 0.0,
+      "right_charge": 0.3580896594760799
+    },
+    "label": "positive"
+  },
+  {
+    "apparatus": {
+      "boundary_population": 0.0,
+      "electric_energy_change": -0.36047585819876504,
+      "gauss_variance_about_initial": 0.0,
+      "right_charge": 0.8192633140881023
+    },
+    "label": "negative"
+  },
+  {
+    "apparatus": {
+      "boundary_population": 0.0,
+      "electric_energy_change": -0.12710528366324572,
+      "gauss_variance_about_initial": 0.0,
+      "right_charge": 0.28887564468919497
+    },
+    "label": "short-negative"
+  },
+  {
+    "apparatus": {
+      "boundary_population": 0.0,
+      "electric_energy_change": -0.21593733915717767,
+      "gauss_variance_about_initial": 0.0,
+      "right_charge": 0.49076667990267714
+    },
+    "label": "inverted-bias"
+  }
+]

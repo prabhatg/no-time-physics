@@ -1,0 +1,214 @@
+[
+  {
+    "M": 1.0,
+    "end": 1.0,
+    "eta": 0.0,
+    "force": 0.35,
+    "free_slots": 1,
+    "gates": [
+      [
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    ],
+    "label": "quiet",
+    "m": 0,
+    "q0": 0.0,
+    "ratio": 1,
+    "required_gate": 2,
+    "return_budget": 10,
+    "v0": 0.0
+  },
+  {
+    "M": 1.0,
+    "end": 1.0,
+    "eta": 0.0,
+    "force": 0.35,
+    "free_slots": 1,
+    "gates": [
+      [
+        1.4,
+        1,
+        -1.32,
+        0,
+        0
+      ]
+    ],
+    "label": "reference",
+    "m": 1,
+    "q0": 0.0,
+    "ratio": 1,
+    "required_gate": 2,
+    "return_budget": 10,
+    "v0": 0.0
+  },
+  {
+    "M": 1.0,
+    "end": 1.0,
+    "eta": 0.0,
+    "force": 0.35,
+    "free_slots": 1,
+    "gates": [
+      [
+        1.4,
+        1,
+        -1.32,
+        0,
+        0
+      ]
+    ],
+    "label": "low-scale",
+    "m": 1,
+    "q0": 0.0,
+    "ratio": 0.6,
+    "required_gate": 2,
+    "return_budget": 10,
+    "v0": 0.0
+  },
+  {
+    "M": 1.0,
+    "end": 1.0,
+    "eta": 0.0,
+    "force": 0.35,
+    "free_slots": 1,
+    "gates": [
+      [
+        1.4,
+        1,
+        -1.32,
+        0,
+        0
+      ]
+    ],
+    "label": "high-scale",
+    "m": 1,
+    "q0": 0.0,
+    "ratio": 1.6,
+    "required_gate": 2,
+    "return_budget": 10,
+    "v0": 0.0
+  },
+  {
+    "M": 1.0,
+    "end": 1.0,
+    "eta": 0.0,
+    "force": 0.35,
+    "free_slots": 1,
+    "gates": [
+      [
+        0.7,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1.1,
+        1,
+        0,
+        0.55,
+        0
+      ]
+    ],
+    "label": "weak-tag",
+    "m": 0,
+    "q0": 0.0,
+    "ratio": 0.6,
+    "required_gate": 2,
+    "return_budget": 10,
+    "v0": 0.0
+  },
+  {
+    "M": 1.0,
+    "end": 1.0,
+    "eta": 0.0,
+    "force": 0.35,
+    "free_slots": 1,
+    "gates": [
+      [
+        0.7,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1.1,
+        1,
+        0,
+        0.55,
+        0
+      ]
+    ],
+    "label": "strong-tag",
+    "m": 0,
+    "q0": 0.0,
+    "ratio": 1.6,
+    "required_gate": 2,
+    "return_budget": 10,
+    "v0": 0.0
+  },
+  {
+    "M": 1.0,
+    "end": 1.0,
+    "eta": 0.0,
+    "force": 0.35,
+    "free_slots": 1,
+    "gates": [
+      [
+        0.7,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1.1,
+        1,
+        0,
+        0.55,
+        0
+      ]
+    ],
+    "label": "deadline",
+    "m": 0,
+    "q0": 0.0,
+    "ratio": 1.6,
+    "required_gate": 2,
+    "return_budget": 1,
+    "v0": 0.0
+  },
+  {
+    "M": 1.0,
+    "end": 1.0,
+    "eta": 0.0,
+    "force": 0.35,
+    "free_slots": 0,
+    "gates": [
+      [
+        0.7,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1.1,
+        1,
+        0,
+        0.55,
+        0
+      ]
+    ],
+    "label": "full-recorder",
+    "m": 0,
+    "q0": 0.0,
+    "ratio": 1.6,
+    "required_gate": 2,
+    "return_budget": 10,
+    "v0": 0.0
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "apparatus": {
+      "boundary_population": 0.0,
+      "electric_energy_change": 0.0,
+      "gauss_variance_about_initial": 0.0,
+      "right_charge": 0.0
+    },
+    "label": "quiet"
+  },
+  {
+    "apparatus": {
+      "boundary_population": 0.0,
+      "electric_energy_change": 0.9293115868939462,
+      "gauss_variance_about_initial": 0.0,
+      "right_charge": 0.7040239294651107
+    },
+    "label": "reference"
+  },
+  {
+    "apparatus": {
+      "boundary_population": 0.0,
+      "electric_energy_change": 0.5575869521363674,
+      "gauss_variance_about_initial": 0.0,
+      "right_charge": 0.7040239294651104
+    },
+    "label": "low-scale"
+  },
+  {
+    "apparatus": {
+      "boundary_population": 0.0,
+      "electric_energy_change": 1.4868985390303129,
+      "gauss_variance_about_initial": 0.0,
+      "right_charge": 0.7040239294651103
+    },
+    "label": "high-scale"
+  },
+  {
+    "apparatus": {
+      "boundary_population": 0.0,
+      "electric_energy_change": 0.1820924766853664,
+      "gauss_variance_about_initial": 0.0,
+      "right_charge": 0.6897442298688121
+    },
+    "label": "weak-tag"
+  },
+  {
+    "apparatus": {
+      "boundary_population": 0.0,
+      "electric_energy_change": 0.4855799378276437,
+      "gauss_variance_about_initial": 0.0,
+      "right_charge": 0.689744229868812
+    },
+    "label": "strong-tag"
+  }
+]
