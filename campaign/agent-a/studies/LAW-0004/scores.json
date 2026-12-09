@@ -1,0 +1,224 @@
+{
+  "retained": {
+    "observed_per_issue": {
+      "signed_work_into_battery": 0.9212255,
+      "ramsey_bright": 0.3819645,
+      "survival": 0.282868,
+      "both_clock_records": 0.143504
+    },
+    "absolute_bounds": {
+      "signed_work_into_battery": 0.011,
+      "ramsey_bright": 0.0025,
+      "survival": 0.0025,
+      "both_clock_records": 0.0025
+    },
+    "inside_by_model": {
+      "retained": {
+        "signed_work_into_battery": true,
+        "ramsey_bright": true,
+        "survival": true,
+        "both_clock_records": true
+      },
+      "terminal_dephasing": {
+        "signed_work_into_battery": false,
+        "ramsey_bright": false,
+        "survival": false,
+        "both_clock_records": false
+      },
+      "mean_gate_only": {
+        "signed_work_into_battery": true,
+        "ramsey_bright": false,
+        "survival": false,
+        "both_clock_records": false
+      }
+    },
+    "max_absolute_exact_difference": 6.661338147750939e-16,
+    "exact_candidate_pass": true,
+    "ledger_balance_pass": true
+  },
+  "reversed": {
+    "observed_per_issue": {
+      "signed_work_into_battery": 1.0477335,
+      "ramsey_bright": 0.358126,
+      "survival": 0.2755485,
+      "both_clock_records": 0.1318415
+    },
+    "absolute_bounds": {
+      "signed_work_into_battery": 0.011,
+      "ramsey_bright": 0.0025,
+      "survival": 0.0025,
+      "both_clock_records": 0.0025
+    },
+    "inside_by_model": {
+      "retained": {
+        "signed_work_into_battery": true,
+        "ramsey_bright": true,
+        "survival": true,
+        "both_clock_records": true
+      },
+      "terminal_dephasing": {
+        "signed_work_into_battery": false,
+        "ramsey_bright": false,
+        "survival": false,
+        "both_clock_records": false
+      },
+      "mean_gate_only": {
+        "signed_work_into_battery": true,
+        "ramsey_bright": false,
+        "survival": false,
+        "both_clock_records": false
+      }
+    },
+    "max_absolute_exact_difference": 1.6653345369377348e-16,
+    "exact_candidate_pass": true,
+    "ledger_balance_pass": true
+  },
+  "recorded": {
+    "observed_per_issue": {
+      "signed_work_into_battery": 0.9860705,
+      "ramsey_bright": 0.369652,
+      "survival": 0.279696,
+      "both_clock_records": 0.1379935
+    },
+    "absolute_bounds": {
+      "signed_work_into_battery": 0.011,
+      "ramsey_bright": 0.0025,
+      "survival": 0.0025,
+      "both_clock_records": 0.0025
+    },
+    "inside_by_model": {
+      "retained": {
+        "signed_work_into_battery": true,
+        "ramsey_bright": true,
+        "survival": true,
+        "both_clock_records": true
+      },
+      "terminal_dephasing": {
+        "signed_work_into_battery": true,
+        "ramsey_bright": true,
+        "survival": true,
+        "both_clock_records": true
+      },
+      "mean_gate_only": {
+        "signed_work_into_battery": true,
+        "ramsey_bright": false,
+        "survival": false,
+        "both_clock_records": false
+      }
+    },
+    "max_absolute_exact_difference": 3.3306690738754696e-16,
+    "exact_candidate_pass": true,
+    "ledger_balance_pass": true
+  },
+  "phase_scrambled_reference": {
+    "observed_per_issue": {
+      "signed_work_into_battery": 0.985339,
+      "ramsey_bright": 0.3698905,
+      "survival": 0.278512,
+      "both_clock_records": 0.137616
+    },
+    "absolute_bounds": {
+      "signed_work_into_battery": 0.011,
+      "ramsey_bright": 0.0025,
+      "survival": 0.0025,
+      "both_clock_records": 0.0025
+    },
+    "inside_by_model": {
+      "retained": {
+        "signed_work_into_battery": true,
+        "ramsey_bright": true,
+        "survival": true,
+        "both_clock_records": true
+      },
+      "terminal_dephasing": {
+        "signed_work_into_battery": true,
+        "ramsey_bright": true,
+        "survival": true,
+        "both_clock_records": true
+      },
+      "mean_gate_only": {
+        "signed_work_into_battery": true,
+        "ramsey_bright": false,
+        "survival": false,
+        "both_clock_records": false
+      }
+    },
+    "max_absolute_exact_difference": 3.3306690738754696e-16,
+    "exact_candidate_pass": true,
+    "ledger_balance_pass": true
+  },
+  "unmarked_echo": {
+    "observed_per_issue": {
+      "signed_work_into_battery": 0.9974275,
+      "ramsey_bright": 0.36727699999999996,
+      "survival": 0.2784625,
+      "both_clock_records": 0.1361635
+    },
+    "absolute_bounds": {
+      "signed_work_into_battery": 0.011,
+      "ramsey_bright": 0.0025,
+      "survival": 0.0025,
+      "both_clock_records": 0.0025
+    },
+    "inside_by_model": {
+      "retained": {
+        "signed_work_into_battery": true,
+        "ramsey_bright": true,
+        "survival": true,
+        "both_clock_records": true
+      },
+      "terminal_dephasing": {
+        "signed_work_into_battery": true,
+        "ramsey_bright": true,
+        "survival": true,
+        "both_clock_records": true
+      },
+      "mean_gate_only": {
+        "signed_work_into_battery": true,
+        "ramsey_bright": false,
+        "survival": false,
+        "both_clock_records": false
+      }
+    },
+    "max_absolute_exact_difference": 7.771561172376096e-16,
+    "exact_candidate_pass": true,
+    "ledger_balance_pass": true
+  },
+  "idle_load": {
+    "observed_per_issue": {
+      "signed_work_into_battery": 0.0020275,
+      "ramsey_bright": 0.5180625,
+      "survival": 0.338954,
+      "both_clock_records": 0.217806
+    },
+    "absolute_bounds": {
+      "signed_work_into_battery": 0.011,
+      "ramsey_bright": 0.0025,
+      "survival": 0.0025,
+      "both_clock_records": 0.0025
+    },
+    "inside_by_model": {
+      "retained": {
+        "signed_work_into_battery": true,
+        "ramsey_bright": true,
+        "survival": true,
+        "both_clock_records": true
+      },
+      "terminal_dephasing": {
+        "signed_work_into_battery": true,
+        "ramsey_bright": true,
+        "survival": true,
+        "both_clock_records": true
+      },
+      "mean_gate_only": {
+        "signed_work_into_battery": true,
+        "ramsey_bright": false,
+        "survival": false,
+        "both_clock_records": false
+      }
+    },
+    "max_absolute_exact_difference": 1.970645868709653e-15,
+    "exact_candidate_pass": true,
+    "ledger_balance_pass": true
+  }
+}

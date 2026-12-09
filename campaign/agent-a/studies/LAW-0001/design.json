@@ -1,0 +1,29 @@
+{
+  "lane": "LAW-0001",
+  "per_case_issues": 100000,
+  "case_order": ["overlap1","overlap04","overlap0","aligned0","inert04"],
+  "case_marker_real": [1.0,0.4,0.0,0.0,1.0],
+  "case_probe_polar_angle_from_source_rad": [0.7853981633974483,0.7853981633974483,0.7853981633974483,0.0,0.7853981633974483],
+  "arm_phase_rad": 0.0,
+  "sector_phase_lower_minus_upper_rad": [3.141592653589793,3.141592653589793],
+  "axes": "two equally likely source choices, symmetric about input spin; nominally equivalent in each source frame. Aligned control follows the selected axis.",
+  "port_miss": 0.024, "recoil_miss": 0.037, "port_flip_given_return": 0.003, "recoil_flip_given_return": 0.002,
+  "simulated_apparatus": "central parameters; no random calibration draw for the scored apparatus. Fixed seed 218570, sampled by the independent evaluator.",
+  "observed_rows": ["bright","dark","missing"],
+  "observed_columns": ["no_recoil","one_recoil","missing"],
+  "calibration_rng": "PCG64",
+  "seeds": {"observed":218570,"coherent_training":231810,"coherent_predictive":231811,"fixed_training":231820,"fixed_predictive":231821},
+  "train_replicates": 12000, "predictive_replicates": 19999, "family_alpha": 0.01,
+  "uncertainty_target": 0.003,
+  "nuisance": {
+    "shared_sector_offset_sd_rad":0.012,"each_contact_sector_sd_rad":0.012,"each_contact_switch_sd_rad":0.007,
+    "shared_recombination_sd_rad":0.008,"each_upper_phase_sd_rad":0.005,
+    "symmetric_axis_sd_rad":0.002,"antisymmetric_probe_sd_rad":0.003,"angle_spread_rms_rad":0.002,
+    "impure_spin_rotation_sd_rad":0.006,"switch_logodds_sd":0.012,
+    "marker_angle_shared_sd_rad":0.006,"marker_angle_each_sd_rad":0.005,
+    "marker_phase_shared_sd_rad":0.008,"marker_phase_each_sd_rad":0.005,
+    "electronics_common_loading":0.4,
+    "effective_detector_sd": [0.00040,0.00045,0.00012,0.00010],
+    "joint_flip_rotation_sd_rad":0.006
+  }
+}
