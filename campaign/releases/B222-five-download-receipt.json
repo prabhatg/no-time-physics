@@ -1,0 +1,69 @@
+{
+  "url": "https://codeload.github.com/prabhatg/no-time-physics/zip/eca8a96fcf6dbc68c229008dd13e16185b0f66be",
+  "http_status": 200,
+  "anonymous": true,
+  "commit": "eca8a96fcf6dbc68c229008dd13e16185b0f66be",
+  "outer_sha256": "f31b581dfd7de6bf5aaa996552b4d997883181d1157438e56ed0446bc5f7d1ad",
+  "outer_bytes": 19284409,
+  "manifest_sha256": "8a367381e7b095a8ae146a5fe37ce3f6d6dabc2e09eef45afd964d74fad81637",
+  "input_manifest_byte_identical": true,
+  "originals": {
+    "PROBE-0003.zip": {
+      "bytes": 16921402,
+      "sha256": "ce6e9f6c47cc85b0797d8e43b465fe382ec00745b9f4ef0443bd5500cbc09238",
+      "members": 51,
+      "declared_member_hashes_verified": 0
+    },
+    "LAW-0020.zip": {
+      "bytes": 98010,
+      "sha256": "bf7261e4d9e96c996fb2b36c8ad9748416cfa44b0caeec7348d1821fe57b5848",
+      "members": 22,
+      "declared_member_hashes_verified": 31
+    },
+    "LAW-0021.zip": {
+      "bytes": 1930388,
+      "sha256": "1a0e4109fd2ac8fab5425f48dca7e9e985f5c3eaf8c2abe1af3b84fef2dddb42",
+      "members": 25,
+      "declared_member_hashes_verified": 24
+    },
+    "LAW-0022.zip": {
+      "bytes": 67472,
+      "sha256": "5999f4a73e0e8a8f7f27bcefd1d5f1c11dd9c03de8707b5b7f57cc048380ef77",
+      "members": 24,
+      "declared_member_hashes_verified": 31
+    },
+    "PROBE-0004.zip": {
+      "bytes": 161792,
+      "sha256": "342003988891a015e65b2511f26a44dd9cbfe4ef3d2c577c2da524706d683e87",
+      "members": 31,
+      "declared_member_hashes_verified": 0
+    }
+  },
+  "supplements": {
+    "T582": {
+      "bytes": 13906,
+      "sha256": "d65f836bd6d1bab7d459f1830b8b6262ef9ae791ef1a7a94429d728d9224b4df",
+      "restored_bundle_sha256": "0f5b03ae015fb72cebe3adcb0071e51f3126259edbfd84cfb789bbbf1f7f6512",
+      "members": 7,
+      "declared_member_hashes_verified": 6
+    },
+    "G641": {
+      "bytes": 13395,
+      "sha256": "22f2d66bbf88a108361e67b4d072a05fffe26e2105626da93ea3447636f49a6a",
+      "restored_bundle_sha256": "cf7b5ba379571968642044b638ec603eeb4ca8ce50e2b6ac7b350c3105287487",
+      "members": 7,
+      "declared_member_hashes_verified": 6
+    }
+  },
+  "independent_checks": {
+    "PROBE-0003": {
+      "verified_checksums": 12,
+      "verified_commitment": "cceee6787b25affff71005f851a7f835ea029264867524d89c0c8597a3d4133c"
+    },
+    "PROBE-0004": {
+      "verified_checksums": 19,
+      "verified_commitment": "03071c3565f8c6a6e206a8eaaff4edd0461c9bc6880e73c7159a071f0a60d795"
+    }
+  },
+  "result": "PASS"
+}
