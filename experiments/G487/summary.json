@@ -1,0 +1,28 @@
+{
+  "candidate_max": 3.97320842893e-10,
+  "candidate_pass": 8,
+  "counts": {
+    "exhausted register": 1,
+    "missed physical rendezvous": 1,
+    "missed relay": 1,
+    "returned": 9
+  },
+  "heldout": 8,
+  "id": "G487",
+  "issued": 12,
+  "rival_max": 0.619145703914,
+  "rival_pass": 0,
+  "title": "Transverse material ruler driven by the measured acceleration history",
+  "tolerance": 0.0002,
+  "unit": "marked span",
+  "witness": {
+    "candidate": "3.619145703976826",
+    "measured": "3.61914570391",
+    "rival": "3",
+    "rival_error": "-0.619145703914",
+    "role": "holdout",
+    "signed_error": "6.25202112303e-11",
+    "status": "returned",
+    "trial": "c06"
+  }
+}

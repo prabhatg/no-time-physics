@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**B158 · Finite-bandwidth matter clocks can reverse the sign of the ideal reunion gap.** New studies cover T420–T422 and G483–G484. [Current evidence and downloads](docs/evidence.md) · [Theory](docs/theory-after-B158.md) · [Results by area](docs/physics-areas.md)
+**B159 · The paid impulse history changes a finite-band clock at its local home crossing.** New studies cover T420–T424 and G483–G487. [Current evidence and downloads](docs/evidence.md) · [Theory](docs/theory-after-B159.md) · [Results by area](docs/physics-areas.md)
 
 [Download B138–B157, including all 100 original archives](project/B138-B157-originals.zip) · [Published SHA-256 and replay receipts](docs/B138-B157-verification.md) · [What changed in the theory](docs/B138-B157-synthesis.md)
 

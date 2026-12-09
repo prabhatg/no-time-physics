@@ -1,0 +1,28 @@
+{
+  "candidate_max": 7.99005328046e-12,
+  "candidate_pass": 8,
+  "counts": {
+    "exhausted register": 1,
+    "missed physical rendezvous": 1,
+    "missed relay": 1,
+    "returned": 9
+  },
+  "heldout": 8,
+  "id": "T423",
+  "issued": 12,
+  "rival_max": 0.000350354492335,
+  "rival_pass": 3,
+  "title": "Two finite-band clocks at the paid-recoil home crossing",
+  "tolerance": 0.0002,
+  "unit": "difference of normalized matter clock rates",
+  "witness": {
+    "candidate": "0.002209090797079982",
+    "measured": "0.00220909079644",
+    "rival": "0.00255944528877794",
+    "rival_error": "0.000350354492335",
+    "role": "holdout",
+    "signed_error": "6.36823493244e-13",
+    "status": "returned",
+    "trial": "c07"
+  }
+}
