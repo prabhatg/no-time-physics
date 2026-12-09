@@ -1,11 +1,12 @@
 # Physics without fundamental time
 
-**Current checkpoint B135 · T364 and G427.** T363 drive-A gave 0.90879987 jumps per issued launch; the registered competitor gave 1.5209579 (absolute difference 0.612158). Registered checks passed. T364 drive-A gave 0.71620057 excitation probability per issued launch; the registered competitor gave 0.82450055 (absolute difference 0.1083). Registered checks passed. G425 drive-B gave 4.4323403 length units per issued launch; the registered competitor gave 4.472598 (absolute difference 0.0402576). Registered checks passed. G426 drive-B gave 1 dimensionless per issued launch; the registered competitor gave 1 (absolute difference 1.11022e-16). Registered checks passed. G427 drive-A gave 0.76438128 probability per issued launch; the registered competitor gave 0.5099627 (absolute difference 0.254419). Registered checks passed.
+**Current checkpoint B136 · T367 and G429.** Renewal changed the clock x by up to 0.2544. Removing pair coherence, which leaves all single-site marginals unchanged, changed a two-scatterer clock by up to 0.23834.
 
-[Theory after B135](theory-after-B135.md) · [Physics areas and assumptions](physics-areas.md) · [B-series history](B-series-status.md)
+[Theory after B136](theory-after-B136.md) · [Physics areas and assumptions](physics-areas.md) · [B-series history](B-series-status.md)
 
 ## Experiments and original archives
 
+- [B136 · Finite quantum scatterers as material clock records](B136.md) · [Archive SHA-256](B136_checksums.sha256) · [Clean replays](replay/B136.jsonl)
 - [B135 · A spectator changes clock readings and length while preserving the cyclic identity](B135.md) · [Archive SHA-256](B135_checksums.sha256) · [Clean replays](replay/B135.jsonl)
 - [B134 · Squeezing a material clock between calibrated displacements](B134.md) · [Archive SHA-256](B134_checksums.sha256) · [Clean replays](replay/B134.jsonl)
 - [B133 · Two-axis recoil control on a clock and a marked elastic sheet](B133.md) · [Archive SHA-256](B133_checksums.sha256) · [Clean replays](replay/B133.jsonl)
@@ -29,6 +30,6 @@
 
 ## Next comparison
 
-Swap a fourth-site spectator between the two ends while keeping the nearest flanking occupation fixed, and test the range of the calibrated barrier.
+Prepare two scatterer pairs matched in all one-site data, calibrate their coherence with an independent pair witness, and freeze its transfer to a different clock construction.
 
-The next available identifiers are T365 and G428.
+The next available identifiers are T368 and G430.

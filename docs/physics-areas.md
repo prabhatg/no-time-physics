@@ -1,5 +1,11 @@
 # Physics areas, measurements and supplied laws
 
+## B136 · Finite quantum scatterers as material clock records
+
+Renewal changed the clock x by up to 0.2544. Removing pair coherence, which leaves all single-site marginals unchanged, changed a two-scatterer clock by up to 0.23834.
+
+Three two-state modes, isotropic exchange, pulse exposure, known sign branch, phase access, initial joint coherence, resonant equal gap for the energy instrument, terminal Born readout and ℏ=1. [Results and evidence levels](B136.md)
+
 ## B135 · A spectator changes clock readings and length while preserving the cyclic identity
 
 T363 drive-A gave 0.90879987 jumps per issued launch; the registered competitor gave 1.5209579 (absolute difference 0.612158). Registered checks passed. T364 drive-A gave 0.71620057 excitation probability per issued launch; the registered competitor gave 0.82450055 (absolute difference 0.1083). Registered checks passed. G425 drive-B gave 4.4323403 length units per issued launch; the registered competitor gave 4.472598 (absolute difference 0.0402576). Registered checks passed. G426 drive-B gave 1 dimensionless per issued launch; the registered competitor gave 1 (absolute difference 1.11022e-16). Registered checks passed. G427 drive-A gave 0.76438128 probability per issued launch; the registered competitor gave 0.5099627 (absolute difference 0.254419). Registered checks passed.

@@ -1,0 +1,39 @@
+{
+  "title": "Finite quantum scatterers as material clock records",
+  "finding": "Renewal changed the clock x by up to 0.2544. Removing pair coherence, which leaves all single-site marginals unchanged, changed a two-scatterer clock by up to 0.23834.",
+  "interpretation": "One-contact scattering calibration transfers under a specified exchange Hamiltonian; the complete local marginal of each material need not identify the joint material preparation. Re-encounters and paired sampling discriminate these mechanisms.",
+  "supplied": "Three two-state modes, isotropic exchange, pulse exposure, known sign branch, phase access, initial joint coherence, resonant equal gap for the energy instrument, terminal Born readout and ℏ=1.",
+  "next": "Prepare two scatterer pairs matched in all one-site data, calibrate their coherence with an independent pair witness, and freeze its transfer to a different clock construction.",
+  "studies": [
+    {
+      "id": "T365",
+      "title": "An exchange clock revisits a finite scatterer",
+      "finding": "At the 0.01 polarization target, the candidate missed 0/6 cases and the competitor missed 4/6. Maximum errors were 1.2762e-13 and 0.254403 polarization, respectively.",
+      "level": "Calibrated one-contact exchange transferred to a clock on new material paths."
+    },
+    {
+      "id": "G428",
+      "title": "Energy stored in the finite scatterers",
+      "finding": "At the 0.01 model-energy target, the candidate missed 0/6 cases and the competitor missed 4/6. Maximum errors were 4.47864e-12 and 0.464101 model-energy, respectively.",
+      "level": "Shared hopping calibration predicts a separate, gap-calibrated material reading."
+    },
+    {
+      "id": "T366",
+      "title": "A local phase tag during flavor exchange",
+      "finding": "At the 0.01 polarization target, the candidate missed 0/6 cases and the competitor missed 3/6. Maximum errors were 3.87523e-13 and 0.210403 polarization, respectively.",
+      "level": "Single-contact exchange and a referenced phase tag transferred to a separate spin analyzer."
+    },
+    {
+      "id": "G429",
+      "title": "Correlations of a finite material and its returning probe",
+      "finding": "At the 0.01 connected-probability target, the candidate missed 0/6 cases and the competitor missed 4/6. Maximum errors were 4.25937e-13 and 0.163809 connected-probability, respectively.",
+      "level": "Joint measurement of two material records on a supplied exchange dynamics."
+    },
+    {
+      "id": "T367",
+      "title": "Indistinguishable single-scatterer preparations and a clock",
+      "finding": "At the 0.01 polarization target, the candidate missed 0/10 cases and the competitor missed 5/10. Maximum errors were 4.5286e-13 and 0.238336 polarization, respectively.",
+      "level": "A direct identifiability test of whether local material tomography suffices."
+    }
+  ]
+}
