@@ -1,0 +1,3 @@
+# Prediction for G409
+
+An optical return at c=1 reads twice the suspended length and a direct mechanical marker solves K(L−1)=F. Acoustic transport depends on tension. Compare both lengths in the same retained material; the correction acts only on the spin, leaving the recorded force and acoustic failure available for diagnosis. Freeze the numerical cases in forecast.csv before invoking the independent evaluator. The candidate is expected to pass the individual 0.01 length units threshold on every returned path; the rival is expected to fail it on one or more. All failed cases and nulls retain their original score.

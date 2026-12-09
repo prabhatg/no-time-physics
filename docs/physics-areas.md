@@ -1,5 +1,11 @@
 # Physics areas, measurements and supplied laws
 
+## B128 · Finite latency in local recoil-clock compensation
+
+Immediate inverse kicks brought the independently propagated material clock and scalar clock within 4.440892e-16 Bloch units. A 0.19-unit response lag left up to 0.06994171.
+
+Flat 1+1 Minkowski metric, c=1, beam wavelengths, prescribed event ordering, 1D elastic impact of two independent finite actuators, externally positioned collision targets, proper-time/phase conversion and reference angular frequency, radians per impulse, explicit rod, wave speed and clamp constitutive laws. Static coordinate units and bench drive supplied. No measured value or derivation of ℏ or G. [Results and evidence levels](B128.md)
+
 ## B127 · A supported hot cavity at finite compactness
 
 Evaluator readings span -9.8051323e-05 to 0 fractional frequency. At the frozen 1e-08 fractional frequency threshold the candidate passes 9/9 cases and the rival 2/9. The largest absolute candidate residual is 1.070255e-13 fractional frequency. The largest absolute rival residual is 3.8973348e-05 fractional frequency on compact_pair_B (predicted -0.00012901504, observed -9.0041692e-05). Maximum coarse-to-fine change is 2.220446e-16 fractional frequency. The weak paired law RΔg=Δz has a signed residual of 1.1258704e-05 at compact_pair_A, against the original 2×10⁻⁹ bound. The concurrently registered rod and local-clock correction has maximum absolute residual 1.49465726e-13.
