@@ -1,0 +1,7 @@
+# T242 · Matched spectroscopic redshift at pericenter
+
+Two retrospective benchmarks use the GRAVITY S2 results: the combined gravitational redshift and transverse Doppler scale f=0.90±0.09(stat)±0.15(sys), and the Schwarzschild advance scale f_SP=1.10±0.19. Test GR (1) versus Newton (0) with twice the stated uncertainty (quadrature for f). Timing and imaging share a target; do not combine the residuals as independent. Three additional ideal parameterized post-Newtonian (PPN) readouts compare γ=1 to γ=0.35 at β_PPN=1 given the same Keplerian trajectory. The weak-field spectroscopic term U+v²/2 is unchanged. Pericenter advance scales as 2+2γ−β and the light delay coefficient as 1+γ. Expand only to the declared leading orders; square-bracket combinations from these formulae are consistency benchmarks. [Spectroscopy](https://arxiv.org/abs/1807.09409) · [Astrometric advance](https://arxiv.org/abs/2004.07187)
+
+## Frozen scoring
+
+Study index 2 selects the apparatus and comparator in b86.py. Use the full deterministic enumeration there with no fitted held outcomes. The numeric forecast is committed before running the held evaluator. For simulated scalar readings, accept absolute error ≤0.01 in the stated model units, with each complex component scored separately. For published data, use the instrument-specific acceptance interval in the design and model code. Results within the same preparation are dependent; equal readings and undistinguished rivals are retained. Codes and output precisions are fixed.

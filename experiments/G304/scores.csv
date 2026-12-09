@@ -1,0 +1,9 @@
+case,reading,rule,prediction,observed,error,tolerance,pass
+0.35/0.0002,limb_delay_coefficient,metric,2,2,0,0.01,1
+0.35/0.0008,limb_delay_coefficient,metric,2,2,0,0.01,1
+0.884/0.0002,limb_delay_coefficient,metric,2,2,0,0.01,1
+0.884/0.0008,limb_delay_coefficient,metric,2,2,0,0.01,1
+0.35/0.0002,limb_delay_coefficient,matched_redshift,1.35,2,0.65,0.01,0
+0.35/0.0008,limb_delay_coefficient,matched_redshift,1.35,2,0.65,0.01,0
+0.884/0.0002,limb_delay_coefficient,matched_redshift,1.35,2,0.65,0.01,0
+0.884/0.0008,limb_delay_coefficient,matched_redshift,1.35,2,0.65,0.01,0
