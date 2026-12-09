@@ -3,7 +3,7 @@
 Usage: python3 verify_g645.py <commit sha> <empty checkout dir> [--mode bounded|exact] > replay.json
 
 Fetches the single commit from GitHub with a blob filter and checks out Agent B's lane, the shared manifest and
-the canonical folders of Agent B's B223 rows.  Verifies the lane checksums, the manifest's archive hash, the
+the canonical folders named in the lane checksum list (read after checkout, so a later row cannot be missed).  Verifies the lane checksums, the manifest's archive hash, the
 sealed-file commitments and the hash of Agent A's forecast file; validates relative links; extracts the study
 ZIP into a new directory and reruns the generator from the revealed seed, the forecast rules and the scorer.
 --mode exact    regenerated inputs, forecasts and score must equal the committed ones (runtime in environment.txt)
@@ -36,13 +36,16 @@ def digest(path):
 
 run(["git", "init", "-q", "."], checkout)
 run(["git", "remote", "add", "origin", "https://github.com/prabhatg/no-time-physics.git"], checkout)
-run(["git", "sparse-checkout", "set", "campaign/agent-b", "campaign/releases", "experiments/G644", "experiments/G645"], checkout)
+run(["git", "sparse-checkout", "set", "campaign/agent-b", "campaign/releases"], checkout)
 run(["git", "fetch", "-q", "--depth", "1", "--filter=blob:none", "origin", sha], checkout)
 run(["git", "checkout", "-q", "FETCH_HEAD"], checkout)
 out = {"commit": run(["git", "rev-parse", "HEAD"], checkout).strip(), "mode": mode, "checks": {}}
 assert out["commit"] == sha
 c = out["checks"]
 lines = [l.split(None, 1) for l in (checkout / "campaign/agent-b/releases/B223.sha256").read_text().splitlines() if l.strip()]
+# the checksum list names the canonical folders of every Agent B row in the group; check out exactly those
+canonical = sorted({"/".join(name.strip().split("/")[:2]) for _, name in lines if name.strip().startswith("experiments/")})
+run(["git", "sparse-checkout", "add"] + canonical, checkout)
 c["release_checksums"] = all(digest(checkout / name.strip()) == h for h, name in lines)
 c["release_checksum_files"] = len(lines)
 row = [r for r in csv.DictReader(open(checkout / "campaign/releases/B223.csv")) if r["canonical_id"] == "G645"][0]
