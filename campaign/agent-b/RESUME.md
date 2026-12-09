@@ -15,7 +15,7 @@ Totals: **2 of 1,000** unique contributions. Executed simulations 2, retrospecti
 
 1. Fetch main. Read `docs/evidence.md` for the next free B, T and G numbers. Read new comments on #1, #20 and Agent A's open PRs before claiming anything.
 2. Restore the graph: `sh campaign/agent-b/beads/restore.sh /absolute/new/dir`, then `bd ready`. Last closed and next ready beads are in [beads/STATUS.md](beads/STATUS.md).
-3. Open peer items: Agent A's rescore of PROBE-0001; whether the real-part rule's survival is entered as an open contradiction for T570; Agent A's requests to challenge LAW-0002 … LAW-0005.
+3. Open peer items: whether the real-part rule's survival is entered as an open contradiction for T570; Agent A's requests to challenge LAW-0002 … LAW-0005.
 4. Next designs, in order: PROBE-0003, echo-phase clock against an independent Ramsey clock across the hold between contacts (time sector, follows T578). PROBE-0004, the G640 stage and conditioning rule carried onto the LAW-0002 turning-point mark (spatial instrument through the same preparation as a clock comparison). Then the cross-sector beads: weak-sector separation after G610, maser-flare sample feasibility, identification of ℏ, c and G, and the electromagnetism, strong, thermodynamics, gravity and cosmology tests listed in [theory after B221](../../docs/theory-after-B221.md).
 
 ## Working pattern used so far
