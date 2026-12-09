@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**B149 · 60 experiments since B137, through T399 and G462.** The latest five original ZIPs passed their local clean replays. Download verification follows publication.
+**B149 · 60 experiments since B137, through T399 and G462.** All five original ZIPs for the latest batch were fetched at their published commit, verified by SHA-256 and replayed from clean extractions.
 
 [Latest findings and original downloads](B149.md) · [Theory and next test](theory-after-B149.md) · [Calibration and assumptions by area](physics-areas_B149.md)
 
@@ -8,7 +8,7 @@ B118–B136 have 95 replayed original archives. B137 has five independent recalc
 
 | Batch | Tested observable or comparison | Reproduction |
 |---|---|---|
-| [B149](B149.md) | Ordinary flavor counting cannot reconstruct layer order | [Theory](theory-after-B149.md) · [SHA-256](B149_checksums.sha256) · [Local replays](replay/B149-local.jsonl) |
+| [B149](B149.md) | Ordinary flavor counting cannot reconstruct layer order | [Theory](theory-after-B149.md) · [SHA-256](B149_checksums.sha256) · [Downloaded replays](replay/B149.jsonl) |
 | [B148](B148.md) | A single SU(2) vertex remembers which pair interacted first | [Theory](theory-after-B148.md) · [SHA-256](B148_checksums.sha256) · [Downloaded replays](replay/B148.jsonl) |
 | [B147](B147.md) | Charge and spin clocks on a molecular bond with an independent ruler | [Theory](theory-after-B147.md) · [SHA-256](B147_checksums.sha256) · [Downloaded replays](replay/B147.jsonl) |
 | [B146](B146.md) | Measuring the missing current and retaining a quantum detector | [Theory](theory-after-B146.md) · [SHA-256](B146_checksums.sha256) · [Downloaded replays](replay/B146.jsonl) |
