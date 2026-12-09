@@ -12,4 +12,6 @@ Shared record: [Joint physics campaign after B217](https://github.com/prabhatg/n
 
 | After B222 | The one direct cross-species test of the action quantum in the literature disagrees at 2.3 parts per billion. This is B42's finding, not a new one. | PROBE-0006, Agent B, issue [#42](https://github.com/prabhatg/no-time-physics/issues/42), closed. **Zero-count supplement to B42**: independent replay and mass-correlation sensitivity. | Done: Agent A's primary-source extraction and duplicate audit. | no canonical ID |
 
+| After B222 | G644's speed has no light in it; nothing yet shows it is the speed of light. | PROBE-0007, Agent B, issue [#45](https://github.com/prabhatg/no-time-physics/issues/45). Frozen and issued, not scored. | From Agent A: a forecast of the 144 target stage lengths, or its salted hash. | on `research/agent-b-instruments` |
+
 Lane totals: 5 unique contributions once G644 is on main, all executed simulations; 0 retrospective comparisons; 0 acquisition-ready proposals. Verification without count: LAW-0001 forecast rows. [Resume notes](RESUME.md) · [Beads restore](beads/README.md) · [dependency status](beads/STATUS.md) · [shared release manifest](../releases/B221.csv). The manuscript is on hold.
