@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**B151 · 70 experiments since B137, through T404 and G467.** The latest five original ZIPs passed their local clean replays. Download verification follows publication.
+**B151 · 70 experiments since B137, through T404 and G467.** All five original ZIPs for the latest batch were fetched at their published commit, verified by SHA-256 and replayed from clean extractions.
 
 [Latest findings and original downloads](B151.md) · [Theory and next test](theory-after-B151.md) · [Calibration and assumptions by area](physics-areas_B151.md)
 
@@ -8,7 +8,7 @@ B118–B136 have 95 replayed original archives. B137 has five independent recalc
 
 | Batch | Tested observable or comparison | Reproduction |
 |---|---|---|
-| [B151](B151.md) | Calibrated clocks disagree on a thermally transforming ruler | [Theory](theory-after-B151.md) · [SHA-256](B151_checksums.sha256) · [Local replays](replay/B151-local.jsonl) |
+| [B151](B151.md) | Calibrated clocks disagree on a thermally transforming ruler | [Theory](theory-after-B151.md) · [SHA-256](B151_checksums.sha256) · [Downloaded replays](replay/B151.jsonl) |
 | [B150](B150.md) | One emission gives different inclusive and recoil-selected clock readings | [Theory](theory-after-B150.md) · [SHA-256](B150_checksums.sha256) · [Downloaded replays](replay/B150.jsonl) |
 | [B149](B149.md) | Ordinary flavor counting cannot reconstruct layer order | [Theory](theory-after-B149.md) · [SHA-256](B149_checksums.sha256) · [Downloaded replays](replay/B149.jsonl) |
 | [B148](B148.md) | A single SU(2) vertex remembers which pair interacted first | [Theory](theory-after-B148.md) · [SHA-256](B148_checksums.sha256) · [Downloaded replays](replay/B148.jsonl) |
