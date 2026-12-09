@@ -1,12 +1,12 @@
 # Physics without fundamental time
 
-**B167 · 50 new studies through T444 and G507.** The five new originals passed local clean replays.
+**B167 · 50 new studies through T444 and G507.** The five originals for this batch were downloaded at their public commit and replayed from clean extractions.
 
 [Latest batch and downloads](B167.md) · [Theory checkpoint](theory-after-B167.md) · [Physics areas and assumed scales](physics-areas_B167.md)
 
 | Batch | Physical comparison | Reproduction |
 |---|---|---|
-| [B167](B167.md) | A dynamical electric link distinguishes gauge convention, force and absolute action | [Theory](theory-after-B167.md) · [SHA-256](B167_checksums.sha256) · [Replay](replay/B167-local.jsonl) |
+| [B167](B167.md) | A dynamical electric link distinguishes gauge convention, force and absolute action | [Theory](theory-after-B167.md) · [SHA-256](B167_checksums.sha256) · [Replay](replay/B167.jsonl) |
 | [B166](B166.md) | Two material emitters, a retained field and a phase/action standard | [Theory](theory-after-B166.md) · [SHA-256](B166_checksums.sha256) · [Replay](replay/B166.jsonl) |
 | [B165](B165.md) | A charged bond moves its own clock trigger and ruler | [Theory](theory-after-B165.md) · [SHA-256](B165_checksums.sha256) · [Replay](replay/B165.jsonl) |
 | [B164](B164.md) | An autonomous threshold clock can have an order-independent terminal count | [Theory](theory-after-B164.md) · [SHA-256](B164_checksums.sha256) · [Replay](replay/B164.jsonl) |
