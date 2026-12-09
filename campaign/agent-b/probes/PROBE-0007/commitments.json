@@ -8,5 +8,21 @@
    "bytes": 3609,
    "contents": "site generator and apparatus (make_sites.py), coverage study, salt"
   }
- }
+ },
+ "stage_2_after_acquisition": {
+  "sealed_truth_and_stage_json": {
+   "sha256": "6c6296bb266a8efd56da1c23c70bd20cde7e413362ae827e20209bcbe4dfc226",
+   "contents": "stage counts of the 144 targets (the stage dataset, missing reads marked), true target lengths, a, c, light ratio and medium density per site, stage pitch and sign, counter rate, seed, salt"
+  },
+  "public_inputs": {
+   "inputs/site-records.json": "6e084c2dbff972c22bedf863ad932bdc15170340e6e943f2bf28d4f396c36d6b",
+   "forecasts.json": "fa67739508a1028f57482a52ee9f5a85d98eb121a7cd2a5d61bc3adfb8009f41"
+  },
+  "escrow": {
+   "file": "escrow/sealed-escrow.tar.enc",
+   "sha256": "0670da12574e5ba6d6439c5c2713bee87b137ecd403412eca46b6ae86c395a01",
+   "note": "AES-256-CBC encryption of the two sealed files; key held outside the repository until the reveal"
+  }
+ },
+ "design_freeze_commit": "2604708c"
 }

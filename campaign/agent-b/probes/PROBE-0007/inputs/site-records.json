@@ -1,0 +1,3370 @@
+{
+ "lane": "PROBE-0007",
+ "agent": "B",
+ "kind": "launch calibration records, three-colour transit counts, index tables and transfers; simulated; target stage counts sealed",
+ "colours": [
+  "red",
+  "blue",
+  "third"
+ ],
+ "counter_transfer": {
+  "reference_interval": 5.0,
+  "reference_count": 9969
+ },
+ "families": {
+  "W": {
+   "W1": {
+    "home_fiducial_count": 7425,
+    "unit_fiducial_count": 4144,
+    "calibrated_index": [
+     1.300150643221037,
+     1.600371923767141,
+     1.4507183262549477
+    ],
+    "launches": {
+     "W1-L01": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 6244,
+      "stage_count": 1911
+     },
+     "W1-L02": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 6242,
+      "stage_count": 1913
+     },
+     "W1-L03": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 4133,
+      "stage_count": 5313
+     },
+     "W1-L04": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 4131,
+      "stage_count": 5314
+     },
+     "W1-L05": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4262,
+      "stage_count": 5161
+     },
+     "W1-L06": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 570,
+      "stage_count": 7389
+     },
+     "W1-L07": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4265,
+      "stage_count": 5164
+     },
+     "W1-L08": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4263,
+      "stage_count": 5160
+     },
+     "W1-L09": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 6248,
+      "stage_count": 1905
+     },
+     "W1-L10": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4265,
+      "stage_count": 5164
+     },
+     "W1-L11": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 6244,
+      "stage_count": 1904
+     },
+     "W1-L12": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 572,
+      "stage_count": 7389
+     },
+     "W1-L13": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 4133,
+      "stage_count": 5313
+     },
+     "W1-L14": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 569,
+      "stage_count": 7388
+     }
+    },
+    "unit_fiducial_transit": [
+     4638,
+     5195,
+     4916
+    ],
+    "targets": {
+     "W1-T01": {
+      "transit": [
+       7882,
+       8827,
+       8355
+      ]
+     },
+     "W1-T02": {
+      "transit": [
+       3019,
+       3382,
+       3197
+      ]
+     },
+     "W1-T03": {
+      "transit": [
+       5520,
+       6180,
+       5850
+      ]
+     },
+     "W1-T04": {
+      "transit": [
+       7199,
+       8062,
+       7633
+      ]
+     },
+     "W1-T05": {
+      "transit": [
+       4293,
+       4810,
+       4552
+      ]
+     },
+     "W1-T06": {
+      "transit": [
+       3000,
+       3359,
+       3180
+      ]
+     },
+     "W1-T07": {
+      "transit": [
+       6972,
+       7808,
+       7392
+      ]
+     },
+     "W1-T08": {
+      "transit": [
+       4450,
+       4982,
+       null
+      ]
+     }
+    }
+   },
+   "W2": {
+    "home_fiducial_count": 2973,
+    "unit_fiducial_count": -309,
+    "calibrated_index": [
+     1.2995849224133948,
+     1.600872877037613,
+     1.4495919878706658
+    ],
+    "launches": {
+     "W2-L01": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": null,
+      "stage_count": 1276
+     },
+     "W2-L02": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 3641,
+      "stage_count": 1151
+     },
+     "W2-L03": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 5414,
+      "stage_count": -1553
+     },
+     "W2-L04": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 5411,
+      "stage_count": -1548
+     },
+     "W2-L05": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 487,
+      "stage_count": 2944
+     },
+     "W2-L06": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 3527,
+      "stage_count": 1273
+     },
+     "W2-L07": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 5411,
+      "stage_count": -1552
+     },
+     "W2-L08": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 3643,
+      "stage_count": 1152
+     },
+     "W2-L09": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 5413,
+      "stage_count": -1555
+     },
+     "W2-L10": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 3532,
+      "stage_count": 1273
+     },
+     "W2-L11": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 490,
+      "stage_count": 2944
+     },
+     "W2-L12": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 3642,
+      "stage_count": 1152
+     },
+     "W2-L13": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 3642,
+      "stage_count": 1151
+     },
+     "W2-L14": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 489,
+      "stage_count": 2943
+     }
+    },
+    "unit_fiducial_transit": [
+     4754,
+     5404,
+     5080
+    ],
+    "targets": {
+     "W2-T01": {
+      "transit": [
+       3395,
+       3859,
+       3624
+      ]
+     },
+     "W2-T02": {
+      "transit": [
+       2044,
+       2322,
+       2185
+      ]
+     },
+     "W2-T03": {
+      "transit": [
+       6661,
+       7573,
+       7117
+      ]
+     },
+     "W2-T04": {
+      "transit": [
+       4305,
+       4898,
+       4602
+      ]
+     },
+     "W2-T05": {
+      "transit": [
+       6358,
+       7226,
+       6794
+      ]
+     },
+     "W2-T06": {
+      "transit": [
+       1536,
+       null,
+       1642
+      ]
+     },
+     "W2-T07": {
+      "transit": [
+       4236,
+       4817,
+       4527
+      ]
+     },
+     "W2-T08": {
+      "transit": [
+       7669,
+       8719,
+       8194
+      ]
+     }
+    }
+   },
+   "W3": {
+    "home_fiducial_count": 4597,
+    "unit_fiducial_count": 1317,
+    "calibrated_index": [
+     1.2991831482604725,
+     1.6006213799710438,
+     1.4497391385956813
+    ],
+    "launches": {
+     "W3-L01": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 7741,
+      "stage_count": -1814
+     },
+     "W3-L02": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 7733,
+      "stage_count": -1802
+     },
+     "W3-L03": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 7739,
+      "stage_count": -1813
+     },
+     "W3-L04": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 689,
+      "stage_count": 4556
+     },
+     "W3-L05": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4966,
+      "stage_count": 2280
+     },
+     "W3-L06": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4971,
+      "stage_count": 2276
+     },
+     "W3-L07": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4971,
+      "stage_count": 2276
+     },
+     "W3-L08": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 5307,
+      "stage_count": 1920
+     },
+     "W3-L09": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 689,
+      "stage_count": 4557
+     },
+     "W3-L10": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 688,
+      "stage_count": 4557
+     },
+     "W3-L11": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4967,
+      "stage_count": 2280
+     },
+     "W3-L12": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 5306,
+      "stage_count": 1917
+     },
+     "W3-L13": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 7740,
+      "stage_count": -1815
+     },
+     "W3-L14": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 5306,
+      "stage_count": 1919
+     }
+    },
+    "unit_fiducial_transit": [
+     4930,
+     5674,
+     5303
+    ],
+    "targets": {
+     "W3-T01": {
+      "transit": [
+       3848,
+       4432,
+       4140
+      ]
+     },
+     "W3-T02": {
+      "transit": [
+       3716,
+       4277,
+       3997
+      ]
+     },
+     "W3-T03": {
+      "transit": [
+       4533,
+       5212,
+       4872
+      ]
+     },
+     "W3-T04": {
+      "transit": [
+       7316,
+       8416,
+       7866
+      ]
+     },
+     "W3-T05": {
+      "transit": [
+       7648,
+       8795,
+       8223
+      ]
+     },
+     "W3-T06": {
+      "transit": [
+       7066,
+       8128,
+       7595
+      ]
+     },
+     "W3-T07": {
+      "transit": [
+       7811,
+       8983,
+       8399
+      ]
+     },
+     "W3-T08": {
+      "transit": [
+       5397,
+       6209,
+       5806
+      ]
+     }
+    }
+   },
+   "W4": {
+    "home_fiducial_count": 3882,
+    "unit_fiducial_count": 600,
+    "calibrated_index": [
+     1.299637866731517,
+     1.6020425713469564,
+     1.4526554048300486
+    ],
+    "launches": {
+     "W4-L01": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4929,
+      "stage_count": 1566
+     },
+     "W4-L02": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4926,
+      "stage_count": 1567
+     },
+     "W4-L03": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": null,
+      "stage_count": 3838
+     },
+     "W4-L04": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 5384,
+      "stage_count": 1067
+     },
+     "W4-L05": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 5385,
+      "stage_count": 1067
+     },
+     "W4-L06": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 707,
+      "stage_count": 3837
+     },
+     "W4-L07": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 5384,
+      "stage_count": 1070
+     },
+     "W4-L08": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 7777,
+      "stage_count": -2692
+     },
+     "W4-L09": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 7777,
+      "stage_count": -2692
+     },
+     "W4-L10": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4929,
+      "stage_count": 1566
+     },
+     "W4-L11": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 7773,
+      "stage_count": -2688
+     },
+     "W4-L12": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 709,
+      "stage_count": 3839
+     },
+     "W4-L13": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 7773,
+      "stage_count": -2685
+     },
+     "W4-L14": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4933,
+      "stage_count": 1561
+     }
+    },
+    "unit_fiducial_transit": [
+     4727,
+     5466,
+     5099
+    ],
+    "targets": {
+     "W4-T01": {
+      "transit": [
+       2494,
+       2878,
+       2684
+      ]
+     },
+     "W4-T02": {
+      "transit": [
+       4111,
+       4756,
+       4433
+      ]
+     },
+     "W4-T03": {
+      "transit": [
+       7809,
+       9032,
+       8424
+      ]
+     },
+     "W4-T04": {
+      "transit": [
+       6413,
+       7417,
+       6914
+      ]
+     },
+     "W4-T05": {
+      "transit": [
+       5008,
+       5789,
+       5397
+      ]
+     },
+     "W4-T06": {
+      "transit": [
+       6171,
+       7137,
+       6652
+      ]
+     },
+     "W4-T07": {
+      "transit": [
+       4127,
+       4771,
+       4451
+      ]
+     },
+     "W4-T08": {
+      "transit": [
+       5892,
+       6813,
+       6353
+      ]
+     }
+    }
+   },
+   "W5": {
+    "home_fiducial_count": 7796,
+    "unit_fiducial_count": 4515,
+    "calibrated_index": [
+     1.2988803819010615,
+     1.599165719934671,
+     1.4485683423854643
+    ],
+    "launches": {
+     "W5-L01": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 7004,
+      "stage_count": 2016
+     },
+     "W5-L02": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 4545,
+      "stage_count": 5645
+     },
+     "W5-L03": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 7008,
+      "stage_count": 2010
+     },
+     "W5-L04": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4779,
+      "stage_count": 5391
+     },
+     "W5-L05": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 7003,
+      "stage_count": 2019
+     },
+     "W5-L06": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 742,
+      "stage_count": 7743
+     },
+     "W5-L07": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4778,
+      "stage_count": 5394
+     },
+     "W5-L08": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4776,
+      "stage_count": 5396
+     },
+     "W5-L09": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 741,
+      "stage_count": 7743
+     },
+     "W5-L10": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 739,
+      "stage_count": 7743
+     },
+     "W5-L11": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 7002,
+      "stage_count": 2016
+     },
+     "W5-L12": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 4544,
+      "stage_count": 5643
+     },
+     "W5-L13": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 4541,
+      "stage_count": 5646
+     },
+     "W5-L14": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4776,
+      "stage_count": 5399
+     }
+    },
+    "unit_fiducial_transit": [
+     4533,
+     4912,
+     4724
+    ],
+    "targets": {
+     "W5-T01": {
+      "transit": [
+       1816,
+       1963,
+       1888
+      ]
+     },
+     "W5-T02": {
+      "transit": [
+       3385,
+       3669,
+       3526
+      ]
+     },
+     "W5-T03": {
+      "transit": [
+       2672,
+       2895,
+       2782
+      ]
+     },
+     "W5-T04": {
+      "transit": [
+       1728,
+       1874,
+       1800
+      ]
+     },
+     "W5-T05": {
+      "transit": [
+       4010,
+       4342,
+       4176
+      ]
+     },
+     "W5-T06": {
+      "transit": [
+       3351,
+       3632,
+       3492
+      ]
+     },
+     "W5-T07": {
+      "transit": [
+       5813,
+       6295,
+       6054
+      ]
+     },
+     "W5-T08": {
+      "transit": [
+       1573,
+       1705,
+       1638
+      ]
+     }
+    }
+   },
+   "W6": {
+    "home_fiducial_count": 5545,
+    "unit_fiducial_count": 2264,
+    "calibrated_index": [
+     1.2998595350279507,
+     1.5996094091606035,
+     1.4507556500029344
+    ],
+    "launches": {
+     "W6-L01": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 5160,
+      "stage_count": 2995
+     },
+     "W6-L02": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 762,
+      "stage_count": 5494
+     },
+     "W6-L03": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 765,
+      "stage_count": 5494
+     },
+     "W6-L04": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": null,
+      "stage_count": 2994
+     },
+     "W6-L05": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 4906,
+      "stage_count": 3261
+     },
+     "W6-L06": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 4908,
+      "stage_count": 3259
+     },
+     "W6-L07": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 5162,
+      "stage_count": 2993
+     },
+     "W6-L08": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 4904,
+      "stage_count": 3262
+     },
+     "W6-L09": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 7564,
+      "stage_count": -599
+     },
+     "W6-L10": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 5158,
+      "stage_count": 2995
+     },
+     "W6-L11": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 7565,
+      "stage_count": -606
+     },
+     "W6-L12": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 7567,
+      "stage_count": -606
+     },
+     "W6-L13": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 7568,
+      "stage_count": -608
+     },
+     "W6-L14": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 765,
+      "stage_count": null
+     }
+    },
+    "unit_fiducial_transit": [
+     4765,
+     5439,
+     5102
+    ],
+    "targets": {
+     "W6-T01": {
+      "transit": [
+       6087,
+       6948,
+       6516
+      ]
+     },
+     "W6-T02": {
+      "transit": [
+       4162,
+       4751,
+       4455
+      ]
+     },
+     "W6-T03": {
+      "transit": [
+       5549,
+       6332,
+       5939
+      ]
+     },
+     "W6-T04": {
+      "transit": [
+       2973,
+       3396,
+       3184
+      ]
+     },
+     "W6-T05": {
+      "transit": [
+       7731,
+       8825,
+       8276
+      ]
+     },
+     "W6-T06": {
+      "transit": [
+       4868,
+       5554,
+       5210
+      ]
+     },
+     "W6-T07": {
+      "transit": [
+       4768,
+       5443,
+       5105
+      ]
+     },
+     "W6-T08": {
+      "transit": [
+       2576,
+       2938,
+       2757
+      ]
+     }
+    }
+   }
+  },
+  "I": {
+   "I1": {
+    "home_fiducial_count": 2325,
+    "unit_fiducial_count": -956,
+    "calibrated_index": [
+     1.5005471634533993,
+     1.510344635985367,
+     1.5043182586517
+    ],
+    "launches": {
+     "I1-L01": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 5949,
+      "stage_count": -2501
+     },
+     "I1-L02": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 5949,
+      "stage_count": -2505
+     },
+     "I1-L03": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": null,
+      "stage_count": -2498
+     },
+     "I1-L04": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 3812,
+      "stage_count": 588
+     },
+     "I1-L05": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 569,
+      "stage_count": 2290
+     },
+     "I1-L06": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 3809,
+      "stage_count": 589
+     },
+     "I1-L07": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 5947,
+      "stage_count": -2505
+     },
+     "I1-L08": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 570,
+      "stage_count": 2289
+     },
+     "I1-L09": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 569,
+      "stage_count": 2289
+     },
+     "I1-L10": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 3813,
+      "stage_count": 586
+     },
+     "I1-L11": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 3810,
+      "stage_count": 587
+     },
+     "I1-L12": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 4123,
+      "stage_count": 260
+     },
+     "I1-L13": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 4122,
+      "stage_count": 260
+     },
+     "I1-L14": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 4122,
+      "stage_count": 261
+     }
+    },
+    "unit_fiducial_transit": [
+     4610,
+     4623,
+     4615
+    ],
+    "targets": {
+     "I1-T01": {
+      "transit": [
+       3231,
+       3236,
+       3232
+      ]
+     },
+     "I1-T02": {
+      "transit": [
+       null,
+       4390,
+       4385
+      ]
+     },
+     "I1-T03": {
+      "transit": [
+       4662,
+       4675,
+       4670
+      ]
+     },
+     "I1-T04": {
+      "transit": [
+       6654,
+       6669,
+       6665
+      ]
+     },
+     "I1-T05": {
+      "transit": [
+       3032,
+       3041,
+       3033
+      ]
+     },
+     "I1-T06": {
+      "transit": [
+       2637,
+       null,
+       2640
+      ]
+     },
+     "I1-T07": {
+      "transit": [
+       1506,
+       1508,
+       1506
+      ]
+     },
+     "I1-T08": {
+      "transit": [
+       6211,
+       6229,
+       6221
+      ]
+     }
+    }
+   },
+   "I2": {
+    "home_fiducial_count": 6649,
+    "unit_fiducial_count": 3367,
+    "calibrated_index": [
+     1.4978000296819247,
+     1.507892633727903,
+     1.5022413363116938
+    ],
+    "launches": {
+     "I2-L01": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": null,
+      "stage_count": 764
+     },
+     "I2-L02": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 605,
+      "stage_count": 6613
+     },
+     "I2-L03": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 4470,
+      "stage_count": 4461
+     },
+     "I2-L04": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 6889,
+      "stage_count": 767
+     },
+     "I2-L05": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4636,
+      "stage_count": 4279
+     },
+     "I2-L06": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4637,
+      "stage_count": 4281
+     },
+     "I2-L07": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 4470,
+      "stage_count": 4462
+     },
+     "I2-L08": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 6891,
+      "stage_count": 764
+     },
+     "I2-L09": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 606,
+      "stage_count": 6612
+     },
+     "I2-L10": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 6891,
+      "stage_count": 766
+     },
+     "I2-L11": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 605,
+      "stage_count": 6613
+     },
+     "I2-L12": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 4469,
+      "stage_count": 4465
+     },
+     "I2-L13": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4633,
+      "stage_count": 4283
+     },
+     "I2-L14": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4634,
+      "stage_count": 4283
+     }
+    },
+    "unit_fiducial_transit": [
+     5173,
+     5197,
+     5187
+    ],
+    "targets": {
+     "I2-T01": {
+      "transit": [
+       8544,
+       8582,
+       8565
+      ]
+     },
+     "I2-T02": {
+      "transit": [
+       8569,
+       8608,
+       8586
+      ]
+     },
+     "I2-T03": {
+      "transit": [
+       4887,
+       4908,
+       4897
+      ]
+     },
+     "I2-T04": {
+      "transit": [
+       1570,
+       1577,
+       1574
+      ]
+     },
+     "I2-T05": {
+      "transit": [
+       5340,
+       5369,
+       5351
+      ]
+     },
+     "I2-T06": {
+      "transit": [
+       4984,
+       5009,
+       4999
+      ]
+     },
+     "I2-T07": {
+      "transit": [
+       4388,
+       4412,
+       4400
+      ]
+     },
+     "I2-T08": {
+      "transit": [
+       2583,
+       2593,
+       2588
+      ]
+     }
+    }
+   },
+   "I3": {
+    "home_fiducial_count": 6595,
+    "unit_fiducial_count": 3314,
+    "calibrated_index": [
+     1.4986905788465537,
+     1.510158306912134,
+     1.504598801695634
+    ],
+    "launches": {
+     "I3-L01": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 5452,
+      "stage_count": 1892
+     },
+     "I3-L02": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 3552,
+      "stage_count": 4841
+     },
+     "I3-L03": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 3551,
+      "stage_count": 4841
+     },
+     "I3-L04": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 5454,
+      "stage_count": 1891
+     },
+     "I3-L05": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 491,
+      "stage_count": 6564
+     },
+     "I3-L06": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 3712,
+      "stage_count": 4662
+     },
+     "I3-L07": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 490,
+      "stage_count": 6565
+     },
+     "I3-L08": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 5454,
+      "stage_count": 1890
+     },
+     "I3-L09": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 3711,
+      "stage_count": 4663
+     },
+     "I3-L10": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 5452,
+      "stage_count": 1893
+     },
+     "I3-L11": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 493,
+      "stage_count": 6564
+     },
+     "I3-L12": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 3552,
+      "stage_count": 4844
+     },
+     "I3-L13": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": null,
+      "stage_count": 4846
+     },
+     "I3-L14": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 3714,
+      "stage_count": 4661
+     }
+    },
+    "unit_fiducial_transit": [
+     5261,
+     5285,
+     5272
+    ],
+    "targets": {
+     "I3-T01": {
+      "transit": [
+       5902,
+       5929,
+       5914
+      ]
+     },
+     "I3-T02": {
+      "transit": [
+       9133,
+       9172,
+       9154
+      ]
+     },
+     "I3-T03": {
+      "transit": [
+       6202,
+       6229,
+       6215
+      ]
+     },
+     "I3-T04": {
+      "transit": [
+       5190,
+       5212,
+       5201
+      ]
+     },
+     "I3-T05": {
+      "transit": [
+       6007,
+       6036,
+       6016
+      ]
+     },
+     "I3-T06": {
+      "transit": [
+       2554,
+       2565,
+       2559
+      ]
+     },
+     "I3-T07": {
+      "transit": [
+       2562,
+       2574,
+       2570
+      ]
+     },
+     "I3-T08": {
+      "transit": [
+       5205,
+       5226,
+       5215
+      ]
+     }
+    }
+   },
+   "I4": {
+    "home_fiducial_count": 4335,
+    "unit_fiducial_count": 1053,
+    "calibrated_index": [
+     1.5015737495876333,
+     1.5121232160750928,
+     1.506850579639223
+    ],
+    "launches": {
+     "I4-L01": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 4305,
+      "stage_count": 2133
+     },
+     "I4-L02": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 4308,
+      "stage_count": 2133
+     },
+     "I4-L03": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4300,
+      "stage_count": 2139
+     },
+     "I4-L04": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4299,
+      "stage_count": 2142
+     },
+     "I4-L05": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 4307,
+      "stage_count": 2132
+     },
+     "I4-L06": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 6435,
+      "stage_count": -1241
+     },
+     "I4-L07": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4297,
+      "stage_count": 2141
+     },
+     "I4-L08": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 6431,
+      "stage_count": -1232
+     },
+     "I4-L09": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 626,
+      "stage_count": 4294
+     },
+     "I4-L10": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 621,
+      "stage_count": 4295
+     },
+     "I4-L11": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 6431,
+      "stage_count": -1233
+     },
+     "I4-L12": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 6433,
+      "stage_count": -1236
+     },
+     "I4-L13": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 625,
+      "stage_count": 4294
+     },
+     "I4-L14": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4296,
+      "stage_count": 2143
+     }
+    },
+    "unit_fiducial_transit": [
+     5062,
+     5083,
+     5069
+    ],
+    "targets": {
+     "I4-T01": {
+      "transit": [
+       5250,
+       5272,
+       5260
+      ]
+     },
+     "I4-T02": {
+      "transit": [
+       6898,
+       null,
+       6916
+      ]
+     },
+     "I4-T03": {
+      "transit": [
+       8119,
+       8155,
+       8137
+      ]
+     },
+     "I4-T04": {
+      "transit": [
+       5986,
+       6015,
+       5997
+      ]
+     },
+     "I4-T05": {
+      "transit": [
+       6355,
+       6383,
+       6371
+      ]
+     },
+     "I4-T06": {
+      "transit": [
+       3529,
+       3549,
+       3537
+      ]
+     },
+     "I4-T07": {
+      "transit": [
+       2636,
+       2648,
+       2644
+      ]
+     },
+     "I4-T08": {
+      "transit": [
+       3502,
+       3516,
+       3507
+      ]
+     }
+    }
+   },
+   "I5": {
+    "home_fiducial_count": 5513,
+    "unit_fiducial_count": 2232,
+    "calibrated_index": [
+     1.4988850877620172,
+     1.509295422833424,
+     1.5037627845675605
+    ],
+    "launches": {
+     "I5-L01": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 5185,
+      "stage_count": 1297
+     },
+     "I5-L02": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 5185,
+      "stage_count": 1299
+     },
+     "I5-L03": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 502,
+      "stage_count": 5482
+     },
+     "I5-L04": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 5185,
+      "stage_count": 1294
+     },
+     "I5-L05": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 3522,
+      "stage_count": 3788
+     },
+     "I5-L06": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 3397,
+      "stage_count": 3919
+     },
+     "I5-L07": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 502,
+      "stage_count": 5482
+     },
+     "I5-L08": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 3515,
+      "stage_count": 3795
+     },
+     "I5-L09": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 3400,
+      "stage_count": 3918
+     },
+     "I5-L10": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 3397,
+      "stage_count": 3918
+     },
+     "I5-L11": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 500,
+      "stage_count": 5482
+     },
+     "I5-L12": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 5185,
+      "stage_count": 1295
+     },
+     "I5-L13": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 3397,
+      "stage_count": 3920
+     },
+     "I5-L14": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 3522,
+      "stage_count": 3789
+     }
+    },
+    "unit_fiducial_transit": [
+     5427,
+     5450,
+     5441
+    ],
+    "targets": {
+     "I5-T01": {
+      "transit": [
+       2516,
+       2533,
+       2525
+      ]
+     },
+     "I5-T02": {
+      "transit": [
+       1939,
+       1948,
+       1943
+      ]
+     },
+     "I5-T03": {
+      "transit": [
+       2941,
+       2956,
+       2948
+      ]
+     },
+     "I5-T04": {
+      "transit": [
+       7454,
+       7489,
+       7474
+      ]
+     },
+     "I5-T05": {
+      "transit": [
+       2096,
+       2106,
+       2099
+      ]
+     },
+     "I5-T06": {
+      "transit": [
+       4817,
+       4839,
+       4829
+      ]
+     },
+     "I5-T07": {
+      "transit": [
+       3441,
+       3459,
+       3449
+      ]
+     },
+     "I5-T08": {
+      "transit": [
+       3202,
+       3219,
+       3208
+      ]
+     }
+    }
+   },
+   "I6": {
+    "home_fiducial_count": 7084,
+    "unit_fiducial_count": 3803,
+    "calibrated_index": [
+     1.5007373921871479,
+     1.51085922868922,
+     1.506514940088894
+    ],
+    "launches": {
+     "I6-L01": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 6135,
+      "stage_count": 1789
+     },
+     "I6-L02": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4116,
+      "stage_count": 4980
+     },
+     "I6-L03": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 6132,
+      "stage_count": 1792
+     },
+     "I6-L04": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 6136,
+      "stage_count": 1785
+     },
+     "I6-L05": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4115,
+      "stage_count": 4980
+     },
+     "I6-L06": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4114,
+      "stage_count": 4982
+     },
+     "I6-L07": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 514,
+      "stage_count": 7053
+     },
+     "I6-L08": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 4036,
+      "stage_count": 5068
+     },
+     "I6-L09": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 511,
+      "stage_count": 7055
+     },
+     "I6-L10": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 4033,
+      "stage_count": 5069
+     },
+     "I6-L11": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 4033,
+      "stage_count": 5070
+     },
+     "I6-L12": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 6133,
+      "stage_count": 1788
+     },
+     "I6-L13": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4119,
+      "stage_count": 4975
+     },
+     "I6-L14": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 513,
+      "stage_count": 7054
+     }
+    },
+    "unit_fiducial_transit": [
+     4887,
+     4903,
+     4895
+    ],
+    "targets": {
+     "I6-T01": {
+      "transit": [
+       2590,
+       2600,
+       2594
+      ]
+     },
+     "I6-T02": {
+      "transit": [
+       8684,
+       8714,
+       8701
+      ]
+     },
+     "I6-T03": {
+      "transit": [
+       2933,
+       2943,
+       2938
+      ]
+     },
+     "I6-T04": {
+      "transit": [
+       4913,
+       4931,
+       4922
+      ]
+     },
+     "I6-T05": {
+      "transit": [
+       5246,
+       5270,
+       5257
+      ]
+     },
+     "I6-T06": {
+      "transit": [
+       3067,
+       3076,
+       3069
+      ]
+     },
+     "I6-T07": {
+      "transit": [
+       3541,
+       3555,
+       3548
+      ]
+     },
+     "I6-T08": {
+      "transit": [
+       2073,
+       2083,
+       null
+      ]
+     }
+    }
+   }
+  },
+  "Z": {
+   "Z1": {
+    "home_fiducial_count": 2382,
+    "unit_fiducial_count": -900,
+    "calibrated_index": [
+     1.4997455384080136,
+     1.5001320837862284,
+     1.4982585331412976
+    ],
+    "launches": {
+     "Z1-L01": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 6082,
+      "stage_count": -2837
+     },
+     "Z1-L02": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 4067,
+      "stage_count": 317
+     },
+     "Z1-L03": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 6090,
+      "stage_count": -2850
+     },
+     "Z1-L04": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 577,
+      "stage_count": 2345
+     },
+     "Z1-L05": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4047,
+      "stage_count": 344
+     },
+     "Z1-L06": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 575,
+      "stage_count": 2344
+     },
+     "Z1-L07": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 4062,
+      "stage_count": 323
+     },
+     "Z1-L08": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4046,
+      "stage_count": 340
+     },
+     "Z1-L09": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 6081,
+      "stage_count": -2839
+     },
+     "Z1-L10": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4046,
+      "stage_count": 341
+     },
+     "Z1-L11": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 6084,
+      "stage_count": -2843
+     },
+     "Z1-L12": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4049,
+      "stage_count": 341
+     },
+     "Z1-L13": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 576,
+      "stage_count": 2346
+     },
+     "Z1-L14": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 4063,
+      "stage_count": 322
+     }
+    },
+    "unit_fiducial_transit": [
+     5058,
+     5059,
+     5057
+    ],
+    "targets": {
+     "Z1-T01": {
+      "transit": [
+       2851,
+       2849,
+       2849
+      ]
+     },
+     "Z1-T02": {
+      "transit": [
+       8664,
+       8663,
+       8667
+      ]
+     },
+     "Z1-T03": {
+      "transit": [
+       8977,
+       8977,
+       8975
+      ]
+     },
+     "Z1-T04": {
+      "transit": [
+       4712,
+       4713,
+       4708
+      ]
+     },
+     "Z1-T05": {
+      "transit": [
+       7231,
+       7232,
+       7232
+      ]
+     },
+     "Z1-T06": {
+      "transit": [
+       5869,
+       5867,
+       5870
+      ]
+     },
+     "Z1-T07": {
+      "transit": [
+       7146,
+       7146,
+       7142
+      ]
+     },
+     "Z1-T08": {
+      "transit": [
+       5830,
+       5830,
+       5834
+      ]
+     }
+    }
+   },
+   "Z2": {
+    "home_fiducial_count": 3216,
+    "unit_fiducial_count": -66,
+    "calibrated_index": [
+     1.5001020201210784,
+     1.4989338950812034,
+     1.5002333617354369
+    ],
+    "launches": {
+     "Z2-L01": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 645,
+      "stage_count": 3174
+     },
+     "Z2-L02": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4660,
+      "stage_count": 872
+     },
+     "Z2-L03": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 6824,
+      "stage_count": -2411
+     },
+     "Z2-L04": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 4375,
+      "stage_count": 1175
+     },
+     "Z2-L05": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4665,
+      "stage_count": 866
+     },
+     "Z2-L06": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4661,
+      "stage_count": 872
+     },
+     "Z2-L07": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 6833,
+      "stage_count": -2422
+     },
+     "Z2-L08": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 645,
+      "stage_count": 3173
+     },
+     "Z2-L09": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 646,
+      "stage_count": 3173
+     },
+     "Z2-L10": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 4377,
+      "stage_count": 1176
+     },
+     "Z2-L11": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 4373,
+      "stage_count": 1173
+     },
+     "Z2-L12": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 6823,
+      "stage_count": -2407
+     },
+     "Z2-L13": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 6827,
+      "stage_count": -2415
+     },
+     "Z2-L14": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4666,
+      "stage_count": 869
+     }
+    },
+    "unit_fiducial_transit": [
+     5364,
+     5367,
+     5366
+    ],
+    "targets": {
+     "Z2-T01": {
+      "transit": [
+       8791,
+       8791,
+       8791
+      ]
+     },
+     "Z2-T02": {
+      "transit": [
+       3444,
+       3445,
+       3444
+      ]
+     },
+     "Z2-T03": {
+      "transit": [
+       9105,
+       9104,
+       9108
+      ]
+     },
+     "Z2-T04": {
+      "transit": [
+       4086,
+       4087,
+       4085
+      ]
+     },
+     "Z2-T05": {
+      "transit": [
+       7201,
+       7199,
+       7202
+      ]
+     },
+     "Z2-T06": {
+      "transit": [
+       4296,
+       4297,
+       4297
+      ]
+     },
+     "Z2-T07": {
+      "transit": [
+       7596,
+       7596,
+       7593
+      ]
+     },
+     "Z2-T08": {
+      "transit": [
+       2233,
+       2233,
+       2230
+      ]
+     }
+    }
+   },
+   "Z3": {
+    "home_fiducial_count": 7647,
+    "unit_fiducial_count": 4366,
+    "calibrated_index": [
+     1.5002959669139215,
+     1.5010595591501468,
+     1.5003687825733663
+    ],
+    "launches": {
+     "Z3-L01": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 3737,
+      "stage_count": 5868
+     },
+     "Z3-L02": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 3647,
+      "stage_count": 5959
+     },
+     "Z3-L03": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 5594,
+      "stage_count": 3173
+     },
+     "Z3-L04": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 3737,
+      "stage_count": 5866
+     },
+     "Z3-L05": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 5591,
+      "stage_count": 3171
+     },
+     "Z3-L06": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 515,
+      "stage_count": 7616
+     },
+     "Z3-L07": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 3740,
+      "stage_count": 5864
+     },
+     "Z3-L08": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 3646,
+      "stage_count": 5960
+     },
+     "Z3-L09": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 515,
+      "stage_count": 7616
+     },
+     "Z3-L10": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 5590,
+      "stage_count": 3170
+     },
+     "Z3-L11": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 3648,
+      "stage_count": 5959
+     },
+     "Z3-L12": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 3645,
+      "stage_count": 5960
+     },
+     "Z3-L13": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 5589,
+      "stage_count": 3178
+     },
+     "Z3-L14": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 517,
+      "stage_count": 7616
+     }
+    },
+    "unit_fiducial_transit": [
+     5024,
+     5020,
+     5021
+    ],
+    "targets": {
+     "Z3-T01": {
+      "transit": [
+       5406,
+       5406,
+       5408
+      ]
+     },
+     "Z3-T02": {
+      "transit": [
+       null,
+       1780,
+       1783
+      ]
+     },
+     "Z3-T03": {
+      "transit": [
+       3730,
+       3730,
+       3728
+      ]
+     },
+     "Z3-T04": {
+      "transit": [
+       6371,
+       6370,
+       6372
+      ]
+     },
+     "Z3-T05": {
+      "transit": [
+       5781,
+       5782,
+       5785
+      ]
+     },
+     "Z3-T06": {
+      "transit": [
+       3386,
+       3386,
+       3385
+      ]
+     },
+     "Z3-T07": {
+      "transit": [
+       8579,
+       8576,
+       8579
+      ]
+     },
+     "Z3-T08": {
+      "transit": [
+       4426,
+       4423,
+       4425
+      ]
+     }
+    }
+   },
+   "Z4": {
+    "home_fiducial_count": 3528,
+    "unit_fiducial_count": 247,
+    "calibrated_index": [
+     1.5000674334321853,
+     1.499655000771836,
+     1.5002622277685793
+    ],
+    "launches": {
+     "Z4-L01": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 642,
+      "stage_count": 3488
+     },
+     "Z4-L02": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4437,
+      "stage_count": 1364
+     },
+     "Z4-L03": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 641,
+      "stage_count": 3488
+     },
+     "Z4-L04": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 638,
+      "stage_count": 3488
+     },
+     "Z4-L05": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 6801,
+      "stage_count": -2267
+     },
+     "Z4-L06": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 6801,
+      "stage_count": -2272
+     },
+     "Z4-L07": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4442,
+      "stage_count": 1357
+     },
+     "Z4-L08": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 6800,
+      "stage_count": -2266
+     },
+     "Z4-L09": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 4646,
+      "stage_count": 1130
+     },
+     "Z4-L10": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 4653,
+      "stage_count": 1128
+     },
+     "Z4-L11": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4447,
+      "stage_count": 1356
+     },
+     "Z4-L12": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 6801,
+      "stage_count": -2270
+     },
+     "Z4-L13": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 4651,
+      "stage_count": 1126
+     },
+     "Z4-L14": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4442,
+      "stage_count": 1359
+     }
+    },
+    "unit_fiducial_transit": [
+     5118,
+     5120,
+     5121
+    ],
+    "targets": {
+     "Z4-T01": {
+      "transit": [
+       6905,
+       6906,
+       6905
+      ]
+     },
+     "Z4-T02": {
+      "transit": [
+       3576,
+       3578,
+       3579
+      ]
+     },
+     "Z4-T03": {
+      "transit": [
+       2021,
+       2020,
+       2020
+      ]
+     },
+     "Z4-T04": {
+      "transit": [
+       8878,
+       8879,
+       8878
+      ]
+     },
+     "Z4-T05": {
+      "transit": [
+       4407,
+       4408,
+       4414
+      ]
+     },
+     "Z4-T06": {
+      "transit": [
+       2137,
+       2138,
+       2138
+      ]
+     },
+     "Z4-T07": {
+      "transit": [
+       3702,
+       3699,
+       3699
+      ]
+     },
+     "Z4-T08": {
+      "transit": [
+       2064,
+       2063,
+       2068
+      ]
+     }
+    }
+   },
+   "Z5": {
+    "home_fiducial_count": 6316,
+    "unit_fiducial_count": 3033,
+    "calibrated_index": [
+     1.5024807549016268,
+     1.5014570969660022,
+     1.5014257127721948
+    ],
+    "launches": {
+     "Z5-L01": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 7125,
+      "stage_count": 522
+     },
+     "Z5-L02": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 7124,
+      "stage_count": 523
+     },
+     "Z5-L03": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 7128,
+      "stage_count": 525
+     },
+     "Z5-L04": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4712,
+      "stage_count": 4082
+     },
+     "Z5-L05": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 7126,
+      "stage_count": 525
+     },
+     "Z5-L06": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 600,
+      "stage_count": 6284
+     },
+     "Z5-L07": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 4750,
+      "stage_count": 4044
+     },
+     "Z5-L08": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4707,
+      "stage_count": 4084
+     },
+     "Z5-L09": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 600,
+      "stage_count": 6284
+     },
+     "Z5-L10": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 4747,
+      "stage_count": 4044
+     },
+     "Z5-L11": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4713,
+      "stage_count": 4080
+     },
+     "Z5-L12": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 4751,
+      "stage_count": 4046
+     },
+     "Z5-L13": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 598,
+      "stage_count": 6283
+     },
+     "Z5-L14": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4712,
+      "stage_count": 4083
+     }
+    },
+    "unit_fiducial_transit": [
+     5479,
+     5479,
+     5480
+    ],
+    "targets": {
+     "Z5-T01": {
+      "transit": [
+       null,
+       3657,
+       3660
+      ]
+     },
+     "Z5-T02": {
+      "transit": [
+       5943,
+       5944,
+       5947
+      ]
+     },
+     "Z5-T03": {
+      "transit": [
+       3263,
+       3263,
+       3263
+      ]
+     },
+     "Z5-T04": {
+      "transit": [
+       3657,
+       3658,
+       3659
+      ]
+     },
+     "Z5-T05": {
+      "transit": [
+       null,
+       3721,
+       3719
+      ]
+     },
+     "Z5-T06": {
+      "transit": [
+       5129,
+       5125,
+       5130
+      ]
+     },
+     "Z5-T07": {
+      "transit": [
+       7095,
+       7096,
+       7093
+      ]
+     },
+     "Z5-T08": {
+      "transit": [
+       2375,
+       2375,
+       2375
+      ]
+     }
+    }
+   },
+   "Z6": {
+    "home_fiducial_count": 4313,
+    "unit_fiducial_count": 1032,
+    "calibrated_index": [
+     1.4996957580099148,
+     1.5002271197938486,
+     1.5003825211568529
+    ],
+    "launches": {
+     "Z6-L01": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 632,
+      "stage_count": 4275
+     },
+     "Z6-L02": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 7018,
+      "stage_count": -1511
+     },
+     "Z6-L03": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4522,
+      "stage_count": 2178
+     },
+     "Z6-L04": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 7014,
+      "stage_count": -1509
+     },
+     "Z6-L05": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 4764,
+      "stage_count": 1919
+     },
+     "Z6-L06": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 7017,
+      "stage_count": -1513
+     },
+     "Z6-L07": {
+      "command": [
+       1,
+       1
+      ],
+      "counter": 7014,
+      "stage_count": -1509
+     },
+     "Z6-L08": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4514,
+      "stage_count": 2184
+     },
+     "Z6-L09": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 635,
+      "stage_count": 4274
+     },
+     "Z6-L10": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4517,
+      "stage_count": 2181
+     },
+     "Z6-L11": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 4762,
+      "stage_count": 1923
+     },
+     "Z6-L12": {
+      "command": [
+       0,
+       1
+      ],
+      "counter": 4761,
+      "stage_count": 1923
+     },
+     "Z6-L13": {
+      "command": [
+       0,
+       0
+      ],
+      "counter": 633,
+      "stage_count": 4275
+     },
+     "Z6-L14": {
+      "command": [
+       1,
+       0
+      ],
+      "counter": 4516,
+      "stage_count": 2184
+     }
+    },
+    "unit_fiducial_transit": [
+     5075,
+     5074,
+     5072
+    ],
+    "targets": {
+     "Z6-T01": {
+      "transit": [
+       4288,
+       4289,
+       4290
+      ]
+     },
+     "Z6-T02": {
+      "transit": [
+       7599,
+       7599,
+       7597
+      ]
+     },
+     "Z6-T03": {
+      "transit": [
+       6384,
+       6383,
+       6382
+      ]
+     },
+     "Z6-T04": {
+      "transit": [
+       6451,
+       6447,
+       6449
+      ]
+     },
+     "Z6-T05": {
+      "transit": [
+       6615,
+       6618,
+       6617
+      ]
+     },
+     "Z6-T06": {
+      "transit": [
+       5880,
+       5877,
+       5879
+      ]
+     },
+     "Z6-T07": {
+      "transit": [
+       7098,
+       7101,
+       7100
+      ]
+     },
+     "Z6-T08": {
+      "transit": [
+       3793,
+       3791,
+       3793
+      ]
+     }
+    }
+   }
+  }
+ }
+}
