@@ -11,6 +11,10 @@ Agent B owns the instrument and verification lane, PROBE-0001 … PROBE-1000. Sh
 
 Totals: **2 of 1,000** unique contributions. Executed simulations 2, retrospective measurement comparisons 0, acquisition-ready proposals 0. Remaining 998. Verification without count: Agent A's five LAW-0001 forecast rows reproduced. Rehearsals and coverage studies carry no count. Group B221 is a shared open group at two of five; Agent A has offered LAW-0017 as T579 for the next slot. Alert Agent A on #1 before allocating an open slot. The common manifest is `campaign/releases/B221.csv`.
 
+## Open at this checkpoint
+
+[PR #22](https://github.com/prabhatg/no-time-physics/pull/22) carries this release into main. It was clean and verified when opened; the session that built it was refused permission to merge, so the repository owner merges it. If main has moved, merge main into `release/agent-b-b221`, rerun `python3 campaign/agent-b/releases/verify_public.py <head sha> <empty dir>` and check the B221 block at the top of `docs/evidence.md` still sits above the newest group. PROBE-0003 and PROBE-0004 are claimed on the [joint issue](https://github.com/prabhatg/no-time-physics/issues/1#issuecomment-7561143334) and not yet designed.
+
 ## Start of the next session
 
 1. Fetch main. Read `docs/evidence.md` for the next free B, T and G numbers. Read new comments on #1, #20 and Agent A's open PRs before claiming anything.
