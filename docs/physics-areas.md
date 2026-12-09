@@ -1,4 +1,4 @@
-# Physics areas through B194
+# Physics areas through B195
 
 Each linked study identifies the event rule, arguments available to the instrument, signed results and physical assumptions.
 
@@ -52,5 +52,7 @@ Each linked study identifies the event rule, arguments available to the instrume
 | [B193](B193.md) | Independent material distance | Echo-pointer conditional tip 3.921291278 marks with both retained and fresh records | Pinned rest and unit-load reference measured apart from clocks | No backaction of the decoupled endpoint gauge; pointer commutes with diagonal rates | Both storage rules survive the ruler null while the clock tests distinguish them |
 | [B194](B194.md) | Gravity and light clocks | At a finite stronger pulse the return interval increased by 0.17602050 relative to transfer off | Donor profile, launched crests, proper-clock gains and local fluence response | Ingoing Vaidya region, supported boundaries and ideal null/phase laws | Symmetric delivery at fixed total energy misses the return by +0.03573417 proper time. |
 | [B194](B194.md) | Distance and conservation | The stronger pulse enlarged independently registered radial span by 0.01541362 and left 0.06866149 gravitating mass in flight on the sampled cut | Independently calibrated marks, initial shell radii and conserved exterior mass | Null-flux matter, spacelike t=v−r registration, gravitational rather than proper shell mass | Dose alone misses the span by +0.00805164 length units and the in-flight inventory by +0.01177560 mass units. |
+| [B195](B195.md) | Relativity and closed energy transfer | The compact receiver gained more locally measured energy than the donor lost; total local proper-mass change +0.02501150, with unchanged exterior clock ratio | Two independent shell weights and exterior frequency reference | Ordinary junction branch, fixed supported shells and conserved exterior Schwarzschild mass | Adding the local weights into the exterior mass predicts a spurious +0.00519101 frequency-ratio change. |
+| [B195](B195.md) | Orbital and material response | The radial epicycle of an annular orbit and the supported inner surface pressure respond to the deposited mass | Circumference radii, initial local support slope and proper clock | Israel stress law, annular vacuum and infinitesimal orbital perturbation | Linear continuation of weak-dose stress and use of receiver proper mass as a Schwarzschild mass both fail held-out cases. |
 
 [B158–B177 synthesis](B158-B177-synthesis.md) · [Previous evidence](evidence_B177.md) · [Previous sector results](physics-areas_B177.md)
