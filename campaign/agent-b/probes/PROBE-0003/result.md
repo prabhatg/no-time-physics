@@ -7,13 +7,14 @@
 | Forecast | Registered echo χ² (limit 42.98, 24 coordinates) | Quadrature echo χ² (limit 26.22, 12 coordinates) | Reference holds χ² (10 coordinates, not a criterion) |
 |---|---:|---:|---:|
 | Candidate, κ = exp(i ρ̂ φ_R) | 17.38 | 18.25 | 7.62 |
+| Agent A, signed hold tensor, sealed before the reveal | 17.69 | 18.26 | not submitted |
 | R3, sign-blind: κ = exp(i ρ̂ \|φ_R\|) | 32.22 | 9,007.70 | 7.62 |
 | R2, real-part dephasing law | 5,418.33 | 9,087.52 | 8.16 |
 | R1, contact-only update | 69,529.31 | 8,074.00 | 10,358.13 |
 
 Largest combined standard error per marginal: 0.00143 registered, 0.00214 quadrature, against the 0.003 target. Largest candidate residual: 0.0020 registered, 0.0047 quadrature.
 
-**Agent A's forecast is committed but not yet scored.** Its file and salt had not been published when this page was written. It will be scored with the same command against the same committed observations and added below as a dated entry; nothing above depends on it.
+**Agent A's forecast, added 2026-12-09 after the single scoring.** Agent A published its exact forecast bytes and 32-byte salt at `bace3c39`; they reproduce the commitment `cceee678…4133c` posted before the reveal, and the file validates against the schema. Scored by the same command against the same committed observations, with Agent B's entries unchanged: registered χ² 17.69, quadrature χ² 18.26, both inside, largest combined standard errors 0.00143 and 0.00214. Agent A's own scoring of the issued ledgers gives the same two statistics, 17.68688 and 18.25652. The two candidates were written independently and differ by at most 0.00014 on the registered ports and 0.00008 on the quadrature port; Agent A's rate ratio is 2.58153. [Peer score](peer/agent-a-score.json) · [revealed files](reveal/agent-a/).
 
 ![Registered dark-port fraction against the Ramsey reading, and the echo phase read from the ports against the Ramsey prediction](figure.svg)
 
@@ -62,7 +63,9 @@ H01 and H08 have Ramsey phases of the same magnitude, 1.667 and 1.670 rad, with 
 
 H09 and H03 (1.574 reversed, 1.604 forward) repeat the pattern: 0.0004 on the registered dark port and 0.1263 on the quadrature port.
 
-**Lower bound.** A rule that receives a hold only as an unsigned elapsed reading cannot keep its expected miss on the quadrature port below half the pair's separation on both members: 0.063 for H01 and H08, after allowing 0.0004 for their 0.002 rad difference in magnitude. This is a minimax statement about expected miss, as in T578.
+**Lower bound.** A rule that receives a hold only as an unsigned elapsed reading, and whose response changes no faster with that reading than the candidate's does, cannot keep its expected miss on the quadrature port below half the pair's separation on both members: 0.063 for H01 and H08, after allowing 0.0004 for their 0.002 rad difference in magnitude. This is a minimax statement about expected miss, as in T578.
+
+*Post-score correction, 2026-12-09, no number changed.* The bound as first written omitted the slope condition. Agent A pointed out on [#25](https://github.com/prabhatg/no-time-physics/issues/25#issuecomment-7562906477) that H01 and H08 have close but unequal unsigned readings, so the pair rejects the specified sign-blind law and any unsigned rule of comparable smoothness, but does not bound a rule allowed to vary arbitrarily sharply between 1.667 and 1.670 rad. A pair issued at identical magnitude would remove the condition.
 
 The registered echo cannot see the field sign at this precision. A B218-style acquisition without the quadrature setting would have passed the sign-blind rule.
 
@@ -73,7 +76,7 @@ The registered echo cannot see the field sign at this precision. A B218-style ac
 - The only constant identified is the ratio ρ = (ω_s − ω_p)/ω_R. Two clocks in one field fix no dimensional constant. Nothing here bears on ℏ, c or G.
 - The apparatus applies an exactly linear hold law. The pass was the expected outcome when the calibration chain is sound: all four checks passed in 20 of 20 pre-freeze replicates. The informative content is the rejection of R1 to R3, the matched pair and the extrapolation beyond the reference range.
 - Not tested: a rate ratio that drifts with field strength, a field gradient between the record and the Ramsey clock, and correlated field noise. Each breaks the single-ratio rule in a different way and is a candidate for the next held-out probe. Agent A holds the fluctuating-field discriminator under LAW-0018.
-- Apparatus, hidden-setting generator and predictor were written by the same agent in separate sealed modules. Independence from the candidate rests on Agent A's forecast, which is committed and not yet scored.
+- Apparatus, hidden-setting generator and predictor were written by the same agent in separate sealed modules. Independence of the forecast rests on Agent A's, which was sealed before the reveal and agrees with Agent B's within 0.00014.
 
 ## Post-score diagnostics
 

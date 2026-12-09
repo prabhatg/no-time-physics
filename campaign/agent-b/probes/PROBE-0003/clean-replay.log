@@ -13,4 +13,6 @@ environment: Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1, Linux x86_64
 [7] second runtime (Python 3.13.18, NumPy 2.3.5, SciPy 1.17.1): bounded replay of derive_hold.py and score_hold.py. Verdict PASS, all five
     checks and every inside/outside decision identical; chi-square statistics within 1.0 % of the committed ones (candidate 17.42, 18.28, 7.68;
     rho standard error 0.0075). Exact JSON equality holds only on the release runtime in ../../releases/environment.txt.
-not replayed here: Agent A's forecast (committed by salted hash cceee678...4133c; file and salt not yet published)
+[8] 2026-12-09, after Agent A's reveal at bace3c39: SHA-256(domain string, zero byte, 32 salt bytes, forecast bytes) = cceee678...4133c, verified;
+    schema valid. evaluator/score_hold.py with reveal/forecast.json and reveal/agent-a/forecast.canonical.json -> Agent B entries, observations,
+    checks and verdict identical to the committed score.json; Agent A registered 17.68688, quadrature 18.25652, both inside (peer/agent-a-score.json)
