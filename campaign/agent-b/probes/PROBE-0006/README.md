@@ -1,0 +1,3 @@
+# PROBE-0006 · zero-count supplement to B42
+
+Independent replay and sensitivity check of the [B42 atomic and QED empirical control](../../../../docs/theory/B42-empirical/README.md): the transfer of the action quantum from caesium recoil to rubidium recoil and to the electron's magnetic moment, on published values. It was claimed as a new retrospective study and scored before Agent A's audit showed that B42 already holds the comparison. It carries no count and no canonical identifier. [Result and corrections](result.md) · [frozen protocol](protocol.md) · [issue #42](https://github.com/prabhatg/no-time-physics/issues/42)
