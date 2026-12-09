@@ -1,0 +1,11 @@
+{
+  "type": "synthetic isolated calibration; detection of known test events",
+  "algorithm": "NumPy PCG64, binomial, order A then B",
+  "seed": 220020,
+  "issued_per_endpoint": 1000000,
+  "detected_A": 979914,
+  "detected_B": 980017,
+  "truth_in_commissioning_generator": 0.98,
+  "conditional_response": "independent, settings and true outcomes share an endpoint efficiency",
+  "sign_flip_probability_structurally_fixed": 0
+}

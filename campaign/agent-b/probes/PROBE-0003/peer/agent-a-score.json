@@ -1,0 +1,34 @@
+{
+ "lane": "PROBE-0003",
+ "agent": "B",
+ "kind": "peer forecast scored by the owner's frozen scorer against the committed observations; dated 2026-12-09 after the single scoring",
+ "peer_file": "reveal/agent-a/forecast.canonical.json",
+ "peer_commit": "bace3c39152c767682141ba992fce07a100fbddf",
+ "commitment": "cceee6787b25affff71005f851a7f835ea029264867524d89c0c8597a3d4133c",
+ "commitment_verified": true,
+ "owner_entries_identical_to_score_json": true,
+ "forecasts": {
+  "A:A signed hold tensor": {
+   "registered": {
+    "chi2": 17.68688231453925,
+    "limit": 42.97982013935165,
+    "inside": true,
+    "max_combined_se": 0.0014316415370829397,
+    "max_abs_residual": 0.0018982521678925085
+   },
+   "quadrature": {
+    "chi2": 18.256517488364402,
+    "limit": 26.216967305535853,
+    "inside": true,
+    "max_combined_se": 0.0021444585089921944,
+    "max_abs_residual": 0.004588140579201094
+   }
+  }
+ },
+ "largest_difference_from_agent_b_candidate": {
+  "registered": 0.00013870330782692064,
+  "quadrature": 7.94267680378491e-05
+ },
+ "agent_a_rate_ratio": 2.581531363811511,
+ "agent_a_rate_ratio_se": 0.007301077673442605
+}

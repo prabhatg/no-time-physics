@@ -1,0 +1,171 @@
+{
+  "pdf_sha256": "43bf2890c8b02beb2d5873d82f9d58a288ed84af2427d8d29188a6c497e8f4e9",
+  "page_1_based": 3,
+  "panel": "2b",
+  "pymupdf": "1.26.6",
+  "nominal_base_mK": 8.1,
+  "pdf_coordinate_origin": "upper left; x right, y down",
+  "x_axis_ticks_pt": [
+    339.275146484375,
+    400.7542724609375,
+    462.179931640625
+  ],
+  "x_axis_ticks_mK2": [
+    0,
+    200,
+    400
+  ],
+  "y_axis_ticks_pt": [
+    215.19085693359375,
+    60.4937744140625
+  ],
+  "y_axis_ticks_fW": [
+    0,
+    1
+  ],
+  "x_linear_mK2_per_pt": 3.254551883325586,
+  "y_linear_fW_per_pt": -0.006464246020113179,
+  "middle_xtick_calibration_residual_mK2": 0.08700523223245682,
+  "selection_x_window_and_target_mK2": [
+    120.0,
+    240.0,
+    180.0
+  ],
+  "missing_N": [],
+  "marker_definition": "centroid of the three unique triangle vertices for N=4; bounding-box center otherwise",
+  "eligible_shapes": [
+    {
+      "N": 2,
+      "drawing": 230,
+      "fill_RGB": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "path": "re",
+      "width_pt": 2.3453369140625,
+      "height_pt": 2.2873687744140625
+    },
+    {
+      "N": 2,
+      "drawing": 232,
+      "fill_RGB": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "path": "re",
+      "width_pt": 2.3453369140625,
+      "height_pt": 2.3453369140625
+    },
+    {
+      "N": 3,
+      "drawing": 256,
+      "fill_RGB": [
+        0.0,
+        0.6313729882240295,
+        0.6313729882240295
+      ],
+      "path": "cccc",
+      "width_pt": 2.61138916015625,
+      "height_pt": 2.553131103515625
+    },
+    {
+      "N": 3,
+      "drawing": 258,
+      "fill_RGB": [
+        0.0,
+        0.6313729882240295,
+        0.6313729882240295
+      ],
+      "path": "cccc",
+      "width_pt": 2.55792236328125,
+      "height_pt": 2.610992431640625
+    },
+    {
+      "N": 3,
+      "drawing": 260,
+      "fill_RGB": [
+        0.0,
+        0.6313729882240295,
+        0.6313729882240295
+      ],
+      "path": "cccc",
+      "width_pt": 2.61138916015625,
+      "height_pt": 2.55767822265625
+    },
+    {
+      "N": 4,
+      "drawing": 334,
+      "fill_RGB": [
+        1.0,
+        0.5019609928131104,
+        0.0
+      ],
+      "path": "lll",
+      "width_pt": 3.14453125,
+      "height_pt": 2.6121368408203125
+    },
+    {
+      "N": 4,
+      "drawing": 336,
+      "fill_RGB": [
+        1.0,
+        0.5019609928131104,
+        0.0
+      ],
+      "path": "lll",
+      "width_pt": 3.13885498046875,
+      "height_pt": 2.55767822265625
+    },
+    {
+      "N": 4,
+      "drawing": 338,
+      "fill_RGB": [
+        1.0,
+        0.5019609928131104,
+        0.0
+      ],
+      "path": "lll",
+      "width_pt": 3.14459228515625,
+      "height_pt": 2.6110076904296875
+    },
+    {
+      "N": 5,
+      "drawing": 412,
+      "fill_RGB": [
+        0.0,
+        0.6666669845581055,
+        0.0
+      ],
+      "path": "llll",
+      "width_pt": 3.25140380859375,
+      "height_pt": 3.2509765625
+    },
+    {
+      "N": 5,
+      "drawing": 414,
+      "fill_RGB": [
+        0.0,
+        0.6666669845581055,
+        0.0
+      ],
+      "path": "llll",
+      "width_pt": 3.2457275390625,
+      "height_pt": 3.3031768798828125
+    },
+    {
+      "N": 5,
+      "drawing": 416,
+      "fill_RGB": [
+        0.0,
+        0.6666669845581055,
+        0.0
+      ],
+      "path": "llll",
+      "width_pt": 3.30487060546875,
+      "height_pt": 3.3043060302734375
+    }
+  ],
+  "marker_source": "published figure, no raw acquisition logs or unplotted covariance"
+}

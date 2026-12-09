@@ -1,0 +1,378 @@
+{
+ "lane": "PROBE-0003",
+ "agent": "B",
+ "kind": "simulation score",
+ "labels": [
+  "H01",
+  "H02",
+  "H03",
+  "H04",
+  "H05",
+  "H06",
+  "H07",
+  "H08",
+  "H09",
+  "H10",
+  "H11",
+  "H12"
+ ],
+ "field_sign_of_label": {
+  "H01": 1,
+  "H02": 1,
+  "H03": 1,
+  "H04": 1,
+  "H05": -1,
+  "H06": 1,
+  "H07": 1,
+  "H08": 1,
+  "H09": 1,
+  "H10": -1,
+  "H11": 1,
+  "H12": -1
+ },
+ "observed": {
+  "H01": {
+   "dark": 0.11843010016373073,
+   "one_recoil": 0.025184077447744046,
+   "dark_and_one": 0.013642597283553439,
+   "dark_quadrature": 0.44480179560756683,
+   "se": [
+    0.001052817647126189,
+    0.0005316503992472832,
+    0.0004039729821125803,
+    0.0015375366588083683
+   ]
+  },
+  "H02": {
+   "dark": 0.07876791910407373,
+   "one_recoil": 0.017406425120686714,
+   "dark_and_one": 0.008821227205747446,
+   "dark_quadrature": 0.4402272502933291,
+   "se": [
+    0.0008736243598744724,
+    0.0004369892568334786,
+    0.0003038170874548217,
+    0.0015835793205940336
+   ]
+  },
+  "H03": {
+   "dark": 0.033887361961441535,
+   "one_recoil": 0.008772400118974465,
+   "dark_and_one": 0.004222184231408408,
+   "dark_quadrature": 0.5579306078561782,
+   "se": [
+    0.0005963559315280092,
+    0.0003377886566311293,
+    0.0002113950679117527,
+    0.0015866204034882165
+   ]
+  },
+  "H04": {
+   "dark": 0.11198614550917353,
+   "one_recoil": 0.026597387927996114,
+   "dark_and_one": 0.01370745190949506,
+   "dark_quadrature": 0.5438871352830692,
+   "se": [
+    0.0009906496573214606,
+    0.0005447232709255861,
+    0.0003739492069281704,
+    0.0016253853465892194
+   ]
+  },
+  "H05": {
+   "dark": 0.05443254403677202,
+   "one_recoil": 0.013907315492844019,
+   "dark_and_one": 0.006963562478887297,
+   "dark_quadrature": 0.5599852566709085,
+   "se": [
+    0.0007440822384183278,
+    0.00040086184845157166,
+    0.0002658861688709415,
+    0.001590037071723339
+   ]
+  },
+  "H06": {
+   "dark": 0.08536558131439016,
+   "one_recoil": 0.019653885786390657,
+   "dark_and_one": 0.010198761801114615,
+   "dark_quadrature": 0.4418053340895578,
+   "se": [
+    0.0009008110805004948,
+    0.0004786197621480675,
+    0.0003303296178383035,
+    0.001627082625522671
+   ]
+  },
+  "H07": {
+   "dark": 0.0810389032243865,
+   "one_recoil": 0.01850591604314853,
+   "dark_and_one": 0.009347729360367317,
+   "dark_quadrature": 0.4437248911134312,
+   "se": [
+    0.000857395949087568,
+    0.0004661996750943182,
+    0.00032118503368768874,
+    0.0016186043604837785
+   ]
+  },
+  "H08": {
+   "dark": 0.0952773353167576,
+   "one_recoil": 0.021439323240797396,
+   "dark_and_one": 0.01083518618977562,
+   "dark_quadrature": 0.43637716980258545,
+   "se": [
+    0.0009452241538060387,
+    0.0004959799937739467,
+    0.00034171679361254297,
+    0.0015431859538716892
+   ]
+  },
+  "H09": {
+   "dark": 0.04104233005532316,
+   "one_recoil": 0.010856469377625352,
+   "dark_and_one": 0.005268703038998996,
+   "dark_quadrature": 0.5450625202483953,
+   "se": [
+    0.000667782901025462,
+    0.0003642191800977337,
+    0.00023807816077433449,
+    0.0015375907328964381
+   ]
+  },
+  "H10": {
+   "dark": 0.12407763099278243,
+   "one_recoil": 0.027744982190029466,
+   "dark_and_one": 0.014475246134131219,
+   "dark_quadrature": 0.4861392065898834,
+   "se": [
+    0.0010506741274104998,
+    0.0005578475718085805,
+    0.00038117532900329545,
+    0.0015603285111736285
+   ]
+  },
+  "H11": {
+   "dark": 0.04484549056802849,
+   "one_recoil": 0.011006946885828862,
+   "dark_and_one": 0.005181491684875392,
+   "dark_quadrature": 0.44630116542154463,
+   "se": [
+    0.0006905723960510866,
+    0.00036729200535155207,
+    0.0002410074373805546,
+    0.0015901124702918507
+   ]
+  },
+  "H12": {
+   "dark": 0.13277465825237567,
+   "one_recoil": 0.029590063808386906,
+   "dark_and_one": 0.015414998124866033,
+   "dark_quadrature": 0.4865701952122882,
+   "se": [
+    0.0011130691777328345,
+    0.0005767525145817277,
+    0.00040696062199765005,
+    0.0015802933815979886
+   ]
+  }
+ },
+ "forecasts": {
+  "B:candidate": {
+   "registered": {
+    "chi2": 33.74744937898125,
+    "limit": 42.97982013935165,
+    "inside": true,
+    "max_combined_se": 0.001481307826904338,
+    "max_abs_residual": 0.0027832673443180245
+   },
+   "quadrature": {
+    "chi2": 19.757362707699937,
+    "limit": 26.216967305535853,
+    "inside": true,
+    "max_combined_se": 0.002143948356842519,
+    "max_abs_residual": 0.005113213122009519
+   },
+   "reference": {
+    "chi2": 5.803240626558558,
+    "limit": 23.209251158954356,
+    "inside": true,
+    "max_combined_se": 0.0009159932271050314,
+    "max_abs_residual": 0.0012897656504437735
+   }
+  },
+  "B:R1_contact_only": {
+   "registered": {
+    "chi2": 87391.78577078777,
+    "limit": 42.97982013935165,
+    "inside": false,
+    "max_combined_se": 0.001169029832259339,
+    "max_abs_residual": 0.13048217262572054
+   },
+   "quadrature": {
+    "chi2": 7524.004373730502,
+    "limit": 26.216967305535853,
+    "inside": false,
+    "max_combined_se": 0.0022224690988156483,
+    "max_abs_residual": 0.0698091421677669
+   },
+   "reference": {
+    "chi2": 9171.026222883262,
+    "limit": 23.209251158954356,
+    "inside": false,
+    "max_combined_se": 0.0008399797032968567,
+    "max_abs_residual": 0.05665285843739635
+   }
+  },
+  "B:R2_real_part_dephasing": {
+   "registered": {
+    "chi2": 11712.622513755809,
+    "limit": 42.97982013935165,
+    "inside": false,
+    "max_combined_se": 0.0011794101025336889,
+    "max_abs_residual": 0.06566075104339218
+   },
+   "quadrature": {
+    "chi2": 8427.67736558737,
+    "limit": 26.216967305535853,
+    "inside": false,
+    "max_combined_se": 0.002110036503256938,
+    "max_abs_residual": 0.06816293153526293
+   },
+   "reference": {
+    "chi2": 47.05734581055841,
+    "limit": 23.209251158954356,
+    "inside": false,
+    "max_combined_se": 0.0008850532299489785,
+    "max_abs_residual": 0.0041480346895575795
+   }
+  },
+  "B:R3_sign_blind": {
+   "registered": {
+    "chi2": 82.69126517548486,
+    "limit": 42.97982013935165,
+    "inside": false,
+    "max_combined_se": 0.0014820720130187582,
+    "max_abs_residual": 0.005404983033941206
+   },
+   "quadrature": {
+    "chi2": 4886.728735942778,
+    "limit": 26.216967305535853,
+    "inside": false,
+    "max_combined_se": 0.002143948356842519,
+    "max_abs_residual": 0.13228445314736575
+   },
+   "reference": {
+    "chi2": 5.803240626558558,
+    "limit": 23.209251158954356,
+    "inside": true,
+    "max_combined_se": 0.0009159932271050314,
+    "max_abs_residual": 0.0012897656504437735
+   }
+  }
+ },
+ "targets": {
+  "combined_standard_uncertainty_per_marginal": 0.003,
+  "joint_region_level": 0.99,
+  "registered_dof": 24,
+  "registered_chi2": 42.97982013935165,
+  "quadrature_dof": 12,
+  "quadrature_chi2": 26.216967305535853,
+  "reference_dof": 10,
+  "reference_chi2": 23.209251158954356
+ },
+ "two_clocks": {
+  "H01": {
+   "echo_phase_from_ports": -2.4131543334371965,
+   "overlap_modulus_from_ports": 1.03322807762998,
+   "rho_times_ramsey_phase": 3.874017554602341,
+   "difference_wrapped": -0.003986580859951271,
+   "port_se_of_phase": 0.019856065660663506
+  },
+  "H02": {
+   "echo_phase_from_ports": -1.75691606467847,
+   "overlap_modulus_from_ports": 1.037284048235947,
+   "rho_times_ramsey_phase": 4.502629990510457,
+   "difference_wrapped": 0.023639251990658992,
+   "port_se_of_phase": 0.013582437246296057
+  },
+  "H03": {
+   "echo_phase_from_ports": 1.0662819382013242,
+   "overlap_modulus_from_ports": 1.0069015371260372,
+   "rho_times_ramsey_phase": 1.073532699830149,
+   "difference_wrapped": -0.0072507616288248755,
+   "port_se_of_phase": 0.014002354829455483
+  },
+  "H04": {
+   "echo_phase_from_ports": 2.36461337477913,
+   "overlap_modulus_from_ports": 1.013647313453368,
+   "rho_times_ramsey_phase": 2.3589156081493976,
+   "difference_wrapped": 0.005697766629732204,
+   "port_se_of_phase": 0.020334919414531277
+  },
+  "H05": {
+   "echo_phase_from_ports": 1.4260119689870492,
+   "overlap_modulus_from_ports": 1.0567963061944692,
+   "rho_times_ramsey_phase": -4.850864504459891,
+   "difference_wrapped": -0.006308833732646481,
+   "port_se_of_phase": 0.011436130901335089
+  },
+  "H06": {
+   "echo_phase_from_ports": -1.8698096411533554,
+   "overlap_modulus_from_ports": 0.9664178996772426,
+   "rho_times_ramsey_phase": 4.445265748446542,
+   "difference_wrapped": -0.031890082420310974,
+   "port_se_of_phase": 0.015525227737896535
+  },
+  "H07": {
+   "echo_phase_from_ports": -1.7979923857652529,
+   "overlap_modulus_from_ports": 1.0719725643403024,
+   "rho_times_ramsey_phase": 4.476075724797039,
+   "difference_wrapped": 0.009117196617294954,
+   "port_se_of_phase": 0.013050532990122151
+  },
+  "H08": {
+   "echo_phase_from_ports": -1.9995125177220685,
+   "overlap_modulus_from_ports": 1.0115878964698821,
+   "rho_times_ramsey_phase": 4.232083639995617,
+   "difference_wrapped": 0.051589149461900755,
+   "port_se_of_phase": 0.016818915656476766
+  },
+  "H09": {
+   "echo_phase_from_ports": 1.1809188066160483,
+   "overlap_modulus_from_ports": 0.9342384604332696,
+   "rho_times_ramsey_phase": 1.2285576093835144,
+   "difference_wrapped": -0.047638802767466126,
+   "port_se_of_phase": 0.014244130177121039
+  },
+  "H10": {
+   "echo_phase_from_ports": -2.7239063822677827,
+   "overlap_modulus_from_ports": 0.9711646692520635,
+   "rho_times_ramsey_phase": -2.7086944015136276,
+   "difference_wrapped": -0.015211980754155086,
+   "port_se_of_phase": 0.02343672936267765
+  },
+  "H11": {
+   "echo_phase_from_ports": -1.2403655571479357,
+   "overlap_modulus_from_ports": 0.9870213508304585,
+   "rho_times_ramsey_phase": 5.038948718197403,
+   "difference_wrapped": 0.003871031834247663,
+   "port_se_of_phase": 0.013025392201147751
+  },
+  "H12": {
+   "echo_phase_from_ports": -3.037201171514287,
+   "overlap_modulus_from_ports": 1.0146934359297575,
+   "rho_times_ramsey_phase": -3.0390702104290845,
+   "difference_wrapped": 0.001869038914797727,
+   "port_se_of_phase": 0.02392499570322922
+  }
+ },
+ "two_clocks_rms_difference": 0.024118501867698303,
+ "checks": {
+  "C1_candidate_inside_both_regions": true,
+  "C1_uncertainty_target": true,
+  "C2_contact_only_outside_registered": true,
+  "C3_real_part_dephasing_outside_registered": true,
+  "C4_sign_blind_outside_quadrature": true
+ },
+ "verdict": "PASS: one calibrated rate ratio carries the Ramsey reading to the echo ports on held-out holds"
+}

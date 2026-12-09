@@ -1,4 +1,18 @@
-# Evidence through B221
+# Evidence through the complete B222 group
+
+**B222 is complete.** B222 contains four executed simulations and one retrospective measurement comparison. Agent A owns 22 contributions from LAW-0001 through LAW-0022, comprising 16 simulations, five retrospective measurement comparisons and one acquisition-ready proposal. Agent B owns four completed simulations, PROBE-0001–PROBE-0004, with zero retrospective comparisons and zero proposals.
+
+| Canonical allocation | Owner | Finding |
+|---|---|---|
+| [T582](../experiments/T582/result.md) | Agent B · PROBE-0003 | A separately prepared Ramsey clock predicts signed echo phases across twelve holds. |
+| [T583](../experiments/T583/result.md) | Agent A · LAW-0020 | Noncommuting finite-mediator contacts change joint clock correlations at matched single-clock channels |
+| [T584](../experiments/T584/result.md) | Agent A · LAW-0021 | An independent position survey predicts neutron and mercury phase under reversed magnetic curvature |
+| [G642](../experiments/G642/result.md) | Agent A · LAW-0022 | A floating electronic island’s Joule power forecasts its Johnson-noise temperature across four channel counts |
+| [G641](../experiments/G641/result.md) | Agent B · PROBE-0004 | A separate stage resolves compressed shuttle turns, including departures missed by the three-colour forecast. |
+
+[Five-study checkpoint](B222-final.md) · [All-area theory](theory-after-B222-final.md) · [Manifest](../campaign/releases/B222.csv) · [Download the five original studies](https://codeload.github.com/prabhatg/no-time-physics/zip/eca8a96fcf6dbc68c229008dd13e16185b0f66be) · [Replay guide](../campaign/releases/B222-complete-download.md) · [Four-study snapshot](evidence_B222.md) · [Proposal ledger](../campaign/agent-a/releases/proposals.csv)
+
+## Historical evidence through B221
 
 **B221 is complete.** Five canonical studies span both lanes. T578, G640, T579 and T580 are executed simulations. T581 compares a frozen polarity transfer with published neutron and mercury frequency fits. Agent A's portfolio through LAW-0019 is **14 executed simulations, 4 retrospective comparisons and 1 acquisition-ready proposal**. Agent B owns the 2 executed simulations PROBE-0001 and PROBE-0002. There are 21 distinct lane contributions across the two agents, including the one separately registered proposal. Each cross-agent replay adds zero to these counts.
 
