@@ -1,0 +1,34 @@
+{
+  "candidate_pass": 7,
+  "candidate_worst": {
+    "candidate": 1.0238095238095237,
+    "candidate_minus_observed": 0.0,
+    "case": "symmetric",
+    "observed": 1.0238095238095237,
+    "relabel_change": 0.0,
+    "rival": 1.0238095238095237,
+    "rival_minus_observed": 0.0,
+    "role": "held-out",
+    "status": "returned"
+  },
+  "issued": 10,
+  "relabel_change": 0.0,
+  "returned_heldout": 7,
+  "rival_pass": 1,
+  "rival_worst": {
+    "candidate": 1.1238095238095238,
+    "candidate_minus_observed": 0.0,
+    "case": "heavy-load",
+    "observed": 1.1238095238095238,
+    "relabel_change": 0.0,
+    "rival": 1.0773809523809523,
+    "rival_minus_observed": -0.046428571428571486,
+    "role": "held-out",
+    "status": "returned"
+  },
+  "status_counts": {
+    "exhausted_record": 1,
+    "missed_return": 1,
+    "returned": 8
+  }
+}

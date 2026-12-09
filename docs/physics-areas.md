@@ -1,4 +1,4 @@
-# Physics areas through B181
+# Physics areas through B182
 
 Each linked study identifies the event rule, arguments available to the instrument, signed results and physical assumptions.
 
@@ -18,5 +18,8 @@ Each linked study identifies the event rule, arguments available to the instrume
 | [B181](B181.md) | Quantum measurement and statistics | Reading at a strong-right return gave 0.219595 vs 0.999500 under mean-phase substitution. | Signed kick phase and calibrated return analyzer. | Finite event chain, conditional success and noise model. | Averaging the phase before the interference projection fails. |
 | [B181](B181.md) | Independent material distance | Under strong left drive the registered marked distribution averaged 1.617932 [1.612520,1.623345]. | Separately indexed nonlinear ruler marks. | Five allowed strain states, material readout and local returns. | Evaluating the mark at the conditional mean strain fails. |
 | [B181](B181.md) | Thermodynamics and directional transport | Saturation heat latch read +0.203695 vs an unset −1; first-end signed imbalance was −0.826580 [−0.832773,−0.820388]. | Latch threshold and equal-stream end calibration. | Assigned thermal states, transfer and loss rates, end gates. | Pure stored-energy and reference-boundary-only descriptions fail. |
+| [B182](B182.md) | Relational clocks and mechanics | Two independently rest-calibrated scattering modes split by +0.0897816894 ticks; the A-equivalent fused material misses B by −0.1815547495 rad. | Two unit-contact calibrations, oriented input and output analyzers. | Two-/three-port Cayley response, causal arrivals, no drift in storage and coherent preparation. | One scalar and one species-independent effective contact fail; relabeling survives. |
+| [B182](B182.md) | Quantum phase and electromagnetic scattering | A 1.1-rad private chart jump and a physical plate yield imbalances 0.56187484 and 0.99209081. | Port signs, coherent mode mixer and plate strength. | Local basis sewing and supplied scattering law; no universal action scale inferred. | Interpreting a gauge change as a drive fails. |
+| [B182](B182.md) | Independent distance and elasticity | At fixed end compliance and both clock phases, two upper interior marks give 1.04761905 and 1.01190476. | Signed dead load and each local stiffness; separate spring-tip response. | Spatial marks, Hookean balance, momentum-to-force latch for recoil pickup. | Endpoint compliance or a count of intermediate deflections is insufficient. |
 
 [B158–B177 synthesis](B158-B177-synthesis.md) · [Previous evidence](evidence_B177.md) · [Previous sector results](physics-areas_B177.md)

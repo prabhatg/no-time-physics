@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**B181 · An exchange-count clock and an idle phase species separate total rates from event order.** New studies cover T470–T479 and G533–G542. [Current evidence and downloads](docs/evidence.md) · [Theory](docs/theory-after-B181.md) · [Results by area](docs/physics-areas.md)
+**B182 · Two reversible material clocks on a causal scattering graph.** New studies cover T470–T482 and G533–G544. [Current evidence and downloads](docs/evidence.md) · [Theory](docs/theory-after-B182.md) · [Results by area](docs/physics-areas.md)
 
 [Download B158–B177, including all 100 original archives](project/B158-B177-originals.zip) · [Published SHA-256 and replay receipts](docs/B158-B177-verification.md) · [What changed in the theory](docs/B158-B177-synthesis.md)
 
