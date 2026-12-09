@@ -1,8 +1,8 @@
 # Physics without fundamental time
 
-**B122 · T332 and G394.** At equal work of 0.32 E0 per opposed receiver (0.001024 gravitating energy units per pair), changing the partition from field-rich to heat-rich moves the central redshift from -9.728e-06 to -1.3312e-05. The rod changes by 7.3727992e-06 L0 in both cases. R times the half-radius acceleration difference predicts the paired redshift difference at the registered 2×10⁻⁹ target. Maximum sealed-source exterior load response is 3.47e-18. [Evidence and downloads](docs/evidence.md) · [Theory checkpoint](docs/theory-after-B122.md)
+**B123 · T334 and G397.** Two finite recoil encounters returned 22/30 launched preparations by the deadline. The fine light-front comb recovered proper intervals to 0.000989345 time units, but the free scalar clock missed a recoil-coupled spin z by 0.2328418. [Evidence and downloads](docs/evidence.md) · [Theory checkpoint](docs/theory-after-B123.md)
 
-**B117 · T319 and G382.** Two funded returns give identical paid counters and rod marks but split the spin-z reading by 0.16543. A ten-contact ordered record reaches the clock target on every funded read in this grid. Its cost reduces success per launch in four of eight preparations. [Current theory](docs/theory-after-B117.md) · [Evidence and reports](docs/evidence.md) · [50-experiment download](project/B108-B117.zip) · [SHA-256](docs/B108-B117_download.sha256)
+**Historical checkpoint B117 · T319 and G382.** Two funded returns give identical paid counters and rod marks but split the spin-z reading by 0.16543. A ten-contact ordered record reaches the clock target on every funded read in this grid. Its cost reduces success per launch in four of eight preparations. [Theory at B117](docs/theory-after-B117.md) · [Evidence and reports](docs/evidence.md) · [50-experiment download](project/B108-B117.zip) · [SHA-256](docs/B108-B117_download.sha256)
 
 [Previous theory through B107](docs/theory-after-B107.md) · [B98–B107 download](project/B98-B107-handoff.zip)
 

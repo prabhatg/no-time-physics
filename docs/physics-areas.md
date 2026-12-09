@@ -1,5 +1,11 @@
 # Physics areas, measurements and supplied laws
 
+## B123 · Reunion after two finite relativistic recoils
+
+Two finite recoil encounters returned 22/30 launched preparations by the deadline. The fine light-front comb recovered proper intervals to 0.000989345 time units, but the free scalar clock missed a recoil-coupled spin z by 0.2328418.
+
+Flat 1+1 Minkowski metric, c=1, beam wavelengths, prescribed event ordering, 1D elastic impact of two independent finite actuators, externally positioned collision targets, proper-time/phase conversion and reference angular frequency, radians per impulse, explicit rod, wave speed and clamp constitutive laws. Static coordinate units and bench drive supplied. No measured value or derivation of ℏ or G. [Results and evidence levels](B123.md)
+
 ## B122 · From a calibrated kick to gravity inside a sealed calorimeter
 
 At equal work of 0.32 E0 per opposed receiver (0.001024 gravitating energy units per pair), changing the partition from field-rich to heat-rich moves the central redshift from -9.728e-06 to -1.3312e-05. The rod changes by 7.3727992e-06 L0 in both cases. R times the half-radius acceleration difference predicts the paired redshift difference at the registered 2×10⁻⁹ target. Maximum sealed-source exterior load response is 3.47e-18.
