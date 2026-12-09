@@ -5,3 +5,5 @@
 ```sh
 openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -in sealed-escrow.tar.enc -pass file:KEYFILE | tar -x
 ```
+
+**After the reveal, 2026-12-09.** Both sealed files are now public under `../reveal/`. The escrow key is `e4dff3783cb0a2d17235f41f61d7d88bcfe580cc1998537e1271a8d1f7817326`; decrypting reproduces the two committed hashes.
