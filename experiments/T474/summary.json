@@ -1,0 +1,23 @@
+{
+  "candidate": 1.1550828621853235,
+  "candidate_in": true,
+  "counts": {
+    "exhausted": 5908,
+    "issued": 320000,
+    "missed_relay": 7400,
+    "no_trigger_or_missed_gate": 38315,
+    "returned": 268377
+  },
+  "cp": 5,
+  "heldout": 6,
+  "high": 1.1562560942534874,
+  "id": "T474",
+  "low": 1.1538740401222383,
+  "observed": 1.1550650671878628,
+  "rival": 0.9309493362512627,
+  "rival_in": false,
+  "rp": 0,
+  "title": "Two traveling source pulses and one remote counter",
+  "unit": "source ticks per receiver tick",
+  "witness": "outward"
+}

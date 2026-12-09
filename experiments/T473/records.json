@@ -1,0 +1,175 @@
+{
+  "coincident": {
+    "evaluator": {
+      "clock_at_stop": 8.999999999999998,
+      "outer_radius": 12.0,
+      "p_gate": 0.8619307626891072,
+      "path_end": 12.0,
+      "path_start": 12.0,
+      "proper_exposure": 39.99999999999999,
+      "registered_gate": 70,
+      "stop_time": 9.0,
+      "transfer_deadline": 9.0,
+      "travel_initial": 0.0
+    },
+    "exhausted": 742,
+    "issued": 40000,
+    "minus": 4046,
+    "missed_relay": 971,
+    "no_trigger_or_missed_gate": 5286,
+    "plus": 28955,
+    "returned": 33001,
+    "signed_per_issue": 0.622725
+  },
+  "deep transfer": {
+    "evaluator": {
+      "clock_at_stop": 8.53585884335581,
+      "outer_radius": 12.0,
+      "p_gate": 0.8470874279673656,
+      "path_end": 9.4,
+      "path_start": 9.4,
+      "proper_exposure": 29.385155113857543,
+      "registered_gate": 70,
+      "stop_time": 9.3711234874819,
+      "transfer_deadline": 14.923204587513853,
+      "travel_initial": 2.923204587513853
+    },
+    "exhausted": 712,
+    "issued": 40000,
+    "minus": 3746,
+    "missed_relay": 951,
+    "no_trigger_or_missed_gate": 5787,
+    "plus": 28804,
+    "returned": 32550,
+    "signed_per_issue": 0.62645
+  },
+  "heavier donor": {
+    "evaluator": {
+      "clock_at_stop": 8.53585884335581,
+      "outer_radius": 12.0,
+      "p_gate": 0.8470874279673656,
+      "path_end": 9.4,
+      "path_start": 9.4,
+      "proper_exposure": 29.385155113857543,
+      "registered_gate": 70,
+      "stop_time": 9.3711234874819,
+      "transfer_deadline": 14.923204587513853,
+      "travel_initial": 2.923204587513853
+    },
+    "exhausted": 750,
+    "issued": 40000,
+    "minus": 3703,
+    "missed_relay": 912,
+    "no_trigger_or_missed_gate": 5855,
+    "plus": 28780,
+    "returned": 32483,
+    "signed_per_issue": 0.626925
+  },
+  "inward": {
+    "evaluator": {
+      "clock_at_stop": 8.453301521650703,
+      "outer_radius": 12.0,
+      "p_gate": 0.844284761614842,
+      "path_end": 10.0,
+      "path_start": 10.0,
+      "proper_exposure": 33.33041397669905,
+      "registered_gate": 70,
+      "stop_time": 8.77832649968132,
+      "transfer_deadline": 12.233144380405902,
+      "travel_initial": 2.2331443804059012
+    },
+    "exhausted": 724,
+    "issued": 40000,
+    "minus": 3556,
+    "missed_relay": 989,
+    "no_trigger_or_missed_gate": 6140,
+    "plus": 28591,
+    "returned": 32147,
+    "signed_per_issue": 0.625875
+  },
+  "lost courier": {
+    "evaluator": {
+      "clock_at_stop": 8.53585884335581,
+      "outer_radius": 12.0,
+      "p_gate": 0.8470874279673656,
+      "path_end": 9.4,
+      "path_start": 9.4,
+      "proper_exposure": 29.385155113857543,
+      "registered_gate": 1,
+      "stop_time": 9.3711234874819,
+      "transfer_deadline": 14.923204587513853,
+      "travel_initial": 2.923204587513853
+    },
+    "exhausted": 742,
+    "issued": 40000,
+    "missed_relay": 970,
+    "no_trigger_or_missed_gate": 38288,
+    "returned": 0
+  },
+  "outward": {
+    "evaluator": {
+      "clock_at_stop": 13.700710188163256,
+      "outer_radius": 12.0,
+      "p_gate": 0.9509127642038193,
+      "path_end": 7.2,
+      "path_start": 7.2,
+      "proper_exposure": 30.919344652754972,
+      "registered_gate": 70,
+      "stop_time": 14.690011748048452,
+      "transfer_deadline": 17.575681383868982,
+      "travel_initial": 5.575681383868984
+    },
+    "exhausted": 717,
+    "issued": 40000,
+    "minus": 6562,
+    "missed_relay": 987,
+    "no_trigger_or_missed_gate": 1803,
+    "plus": 29931,
+    "returned": 36493,
+    "signed_per_issue": 0.584225
+  },
+  "reverse tide": {
+    "evaluator": {
+      "clock_at_stop": 12.804927231564017,
+      "outer_radius": 12.0,
+      "p_gate": 0.940219992157924,
+      "path_end": 7.7,
+      "path_start": 7.7,
+      "proper_exposure": 34.09572065580983,
+      "registered_gate": 70,
+      "stop_time": 13.654114944652715,
+      "transfer_deadline": 15.95162903369734,
+      "travel_initial": 4.95162903369734
+    },
+    "exhausted": 761,
+    "issued": 40000,
+    "minus": 6226,
+    "missed_relay": 941,
+    "no_trigger_or_missed_gate": 2292,
+    "plus": 29780,
+    "returned": 36006,
+    "signed_per_issue": 0.58885
+  },
+  "short gate": {
+    "evaluator": {
+      "clock_at_stop": 5.073475753598951,
+      "outer_radius": 12.0,
+      "p_gate": 0.6724664104949089,
+      "path_end": 8.3,
+      "path_start": 8.3,
+      "proper_exposure": 25.96647290657836,
+      "registered_gate": 70,
+      "stop_time": 5.452398909670753,
+      "transfer_deadline": 10.621179916576198,
+      "travel_initial": 4.221179916576197
+    },
+    "exhausted": 739,
+    "issued": 40000,
+    "minus": 1361,
+    "missed_relay": 962,
+    "no_trigger_or_missed_gate": 12593,
+    "plus": 24345,
+    "returned": 25706,
+    "signed_per_issue": 0.5746
+  }
+}

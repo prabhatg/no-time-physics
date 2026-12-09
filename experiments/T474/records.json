@@ -1,0 +1,200 @@
+{
+  "coincident": {
+    "evaluator": {
+      "arrivals": [
+        2.8000000000000007,
+        5.600000000000001
+      ],
+      "emissions": [
+        2.8000000000000007,
+        5.600000000000001
+      ],
+      "outer_radius": 12.0,
+      "path_end": 12.0,
+      "path_start": 12.0,
+      "proper_exposure": 39.99999999999999,
+      "registered_gate": 70,
+      "travel_initial": 0.0
+    },
+    "exhausted": 799,
+    "issued": 40000,
+    "missed_relay": 891,
+    "no_trigger_or_missed_gate": 0,
+    "per_issued_sum": 0.9583177277224028,
+    "returned": 38310,
+    "returned_sum": 38332.70910889611
+  },
+  "deep transfer": {
+    "evaluator": {
+      "arrivals": [
+        6.14311161873168,
+        10.108065132879158
+      ],
+      "emissions": [
+        2.9070266657177695,
+        5.95941532068979
+      ],
+      "outer_radius": 12.0,
+      "path_end": 9.4,
+      "path_start": 9.4,
+      "proper_exposure": 29.385155113857543,
+      "registered_gate": 70,
+      "travel_initial": 2.923204587513853
+    },
+    "exhausted": 696,
+    "issued": 40000,
+    "missed_relay": 889,
+    "no_trigger_or_missed_gate": 0,
+    "per_issued_sum": 0.6771620030241727,
+    "returned": 38415,
+    "returned_sum": 27086.48012096691
+  },
+  "heavier donor": {
+    "evaluator": {
+      "arrivals": [
+        6.14311161873168,
+        10.108065132879158
+      ],
+      "emissions": [
+        2.9070266657177695,
+        5.95941532068979
+      ],
+      "outer_radius": 12.0,
+      "path_end": 9.4,
+      "path_start": 9.4,
+      "proper_exposure": 29.385155113857543,
+      "registered_gate": 70,
+      "travel_initial": 2.923204587513853
+    },
+    "exhausted": 739,
+    "issued": 40000,
+    "missed_relay": 944,
+    "no_trigger_or_missed_gate": 0,
+    "per_issued_sum": 0.6762463737945058,
+    "returned": 38317,
+    "returned_sum": 27049.85495178023
+  },
+  "inward": {
+    "evaluator": {
+      "arrivals": [
+        5.253372020622871,
+        8.591872003752673
+      ],
+      "emissions": [
+        2.86495702049511,
+        5.767865809569961
+      ],
+      "outer_radius": 12.0,
+      "path_end": 10.0,
+      "path_start": 10.0,
+      "proper_exposure": 33.33041397669905,
+      "registered_gate": 70,
+      "travel_initial": 2.2331443804059012
+    },
+    "exhausted": 687,
+    "issued": 40000,
+    "missed_relay": 897,
+    "no_trigger_or_missed_gate": 0,
+    "per_issued_sum": 0.8063832697206571,
+    "returned": 38416,
+    "returned_sum": 32255.330788826286
+  },
+  "lost courier": {
+    "evaluator": {
+      "arrivals": [
+        6.14311161873168,
+        10.108065132879158
+      ],
+      "emissions": [
+        2.9070266657177695,
+        5.95941532068979
+      ],
+      "outer_radius": 12.0,
+      "path_end": 9.4,
+      "path_start": 9.4,
+      "proper_exposure": 29.385155113857543,
+      "registered_gate": 1,
+      "travel_initial": 2.923204587513853
+    },
+    "exhausted": 745,
+    "issued": 40000,
+    "missed_relay": 940,
+    "no_trigger_or_missed_gate": 38315,
+    "returned": 0
+  },
+  "outward": {
+    "evaluator": {
+      "arrivals": [
+        8.358438706348705,
+        10.782507222680922
+      ],
+      "emissions": [
+        3.0145714839697892,
+        6.056241985180079
+      ],
+      "outer_radius": 12.0,
+      "path_end": 7.2,
+      "path_start": 7.2,
+      "proper_exposure": 30.919344652754972,
+      "registered_gate": 70,
+      "travel_initial": 5.575681383868984
+    },
+    "exhausted": 754,
+    "issued": 40000,
+    "missed_relay": 971,
+    "no_trigger_or_missed_gate": 0,
+    "per_issued_sum": 1.105252886165386,
+    "returned": 38275,
+    "returned_sum": 44210.11544661545
+  },
+  "reverse tide": {
+    "evaluator": {
+      "arrivals": [
+        7.717738097264558,
+        10.145840443408673
+      ],
+      "emissions": [
+        2.976849658443293,
+        5.980031254253281
+      ],
+      "outer_radius": 12.0,
+      "path_end": 7.7,
+      "path_start": 7.7,
+      "proper_exposure": 34.09572065580983,
+      "registered_gate": 70,
+      "travel_initial": 4.95162903369734
+    },
+    "exhausted": 763,
+    "issued": 40000,
+    "missed_relay": 906,
+    "no_trigger_or_missed_gate": 0,
+    "per_issued_sum": 1.1066144773274458,
+    "returned": 38331,
+    "returned_sum": 44264.57909309783
+  },
+  "short gate": {
+    "evaluator": {
+      "arrivals": [
+        7.479869292990438,
+        11.40421654911733
+      ],
+      "emissions": [
+        2.958772078474708,
+        6.0455859805689744
+      ],
+      "outer_radius": 12.0,
+      "path_end": 8.3,
+      "path_start": 8.3,
+      "proper_exposure": 25.96647290657836,
+      "registered_gate": 70,
+      "travel_initial": 4.221179916576197
+    },
+    "exhausted": 725,
+    "issued": 40000,
+    "missed_relay": 962,
+    "no_trigger_or_missed_gate": 0,
+    "per_issued_sum": 0.6837787714906544,
+    "returned": 38313,
+    "returned_sum": 27351.150859626174
+  }
+}

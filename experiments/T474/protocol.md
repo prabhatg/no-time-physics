@@ -1,0 +1,17 @@
+# T474 · Two traveling source pulses and one remote counter
+
+The observation in source ticks per receiver tick is specified by the physical reader below. The primary differential preparation is outward. A static redshift at the common launch and reunion radius omits the flight change between emissions. The first case is a zero or calibration control. The remaining cases change an actual path, timing policy, drive, source, observable or load as named in design.json.
+
+A moving emitter sends its first two rays when integrated rest-calibrated local phase reaches 2.8 and 5.6 time units. Trace those emissions to the outer station, which counts their interval. No external simultaneous phase measurement of the moving oscillator is used.
+
+Prescribed four-dimensional Schwarzschild exterior with signature (−,+,+,+), G=c=M=1, fixed static outer reference at 12M, coordinate time and static radial slice. The radial drive r(t)=r0+A sin²(πt/D) is supplied, as are initial rest spectra, first-exchange Poisson law, local clock phase, finite gate, radial null propagation, marked length registry and support work. The finite strain probe uses linearized, externally supplied radial/transverse tides projected on a small supported gauge. Its tidal drive excludes stress backreaction. These are conditioned results in an imposed geometry.
+
+## Decision, calibration and losses
+
+Freeze each finite candidate and rival in forecasts.json, case/seed, pulse or material calibration, code, control, detector budget, tolerance and fixed primary preparation before generating the observed simulated response. The independent evaluation branch uses a separate numerical or algebraic formulation of the physical reading. Before generating scores, take 200 separate metrology residuals to estimate the fresh-session error floor; the distribution and supplied within-setting read noise are recorded in calibration.json. Each setting sends 40000 trials. An exhausted register takes precedence; a failed acknowledgement, failed physical trigger or deadline miss is then recorded. Scores condition on a return, while the ledger also reports the signed or real aggregate per issued preparation. An empty ledger cell receives no imputed result. The initial control and named fine-resolution preparations remain in the raw table.
+
+Use the frozen marginal 95% measurement interval for the single prespecified primary observable. A model is excluded on that setting if its forecast falls outside the interval. If both are admitted the comparison is unresolved. Other marginal intervals are diagnostic without cross-case pooling. The noise model combines the commissioned shared session variance with binomial phase/spin uncertainty or calibrated normal read noise divided by the predicted number of readable trials. The interval accounts for finite calibration of the session mean via 1+1/200. Electronic Gaussian readouts use the sufficient statistic for independent repeats conditional on the setting offset. These are synthetic one-sigma and 95% uncertainties. Physical common-mode calibration and generator assumptions remain explicit.
+
+B178 resolved a static common redshift in the first-exchange X detector. A transported probe now traverses a changing potential, local speed and receiving light path, with a material spatial check independent of phase.
+
+Run sh replay.sh. All signed residuals, nulls, missed returns and evaluator traces are preserved.

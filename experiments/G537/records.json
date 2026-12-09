@@ -1,0 +1,152 @@
+{
+  "coincident": {
+    "evaluator": {
+      "mark_span": 1.4,
+      "orientation": 0,
+      "outer_radius": 12.0,
+      "path_end": 12.0,
+      "path_start": 12.0,
+      "proper_exposure": 39.99999999999999,
+      "registered_gate": 70,
+      "travel_initial": 0.0
+    },
+    "exhausted": 712,
+    "issued": 40000,
+    "missed_relay": 979,
+    "no_trigger_or_missed_gate": 0,
+    "per_issued_sum": 1.3408152326141265,
+    "returned": 38309,
+    "returned_sum": 53632.60930456506
+  },
+  "deep transfer": {
+    "evaluator": {
+      "mark_span": 1.400000763156821,
+      "orientation": 1.57,
+      "outer_radius": 12.0,
+      "path_end": 9.4,
+      "path_start": 9.4,
+      "proper_exposure": 29.385155113857543,
+      "registered_gate": 70,
+      "travel_initial": 2.923204587513853
+    },
+    "exhausted": 707,
+    "issued": 40000,
+    "missed_relay": 943,
+    "no_trigger_or_missed_gate": 0,
+    "per_issued_sum": 1.342250963339758,
+    "returned": 38350,
+    "returned_sum": 53690.03853359031
+  },
+  "heavier donor": {
+    "evaluator": {
+      "mark_span": 1.3999986736285037,
+      "orientation": 0.3,
+      "outer_radius": 12.0,
+      "path_end": 9.4,
+      "path_start": 9.4,
+      "proper_exposure": 29.385155113857543,
+      "registered_gate": 70,
+      "travel_initial": 2.923204587513853
+    },
+    "exhausted": 732,
+    "issued": 40000,
+    "missed_relay": 953,
+    "no_trigger_or_missed_gate": 0,
+    "per_issued_sum": 1.3410187206838668,
+    "returned": 38315,
+    "returned_sum": 53640.74882735468
+  },
+  "inward": {
+    "evaluator": {
+      "mark_span": 1.399997971319006,
+      "orientation": 0,
+      "outer_radius": 12.0,
+      "path_end": 10.0,
+      "path_start": 10.0,
+      "proper_exposure": 33.33041397669905,
+      "registered_gate": 70,
+      "travel_initial": 2.2331443804059012
+    },
+    "exhausted": 672,
+    "issued": 40000,
+    "missed_relay": 966,
+    "no_trigger_or_missed_gate": 0,
+    "per_issued_sum": 1.3426682011982394,
+    "returned": 38362,
+    "returned_sum": 53706.72804792957
+  },
+  "lost courier": {
+    "evaluator": {
+      "mark_span": 1.3999986736285037,
+      "orientation": 0.3,
+      "outer_radius": 12.0,
+      "path_end": 9.4,
+      "path_start": 9.4,
+      "proper_exposure": 29.385155113857543,
+      "registered_gate": 1,
+      "travel_initial": 2.923204587513853
+    },
+    "exhausted": 746,
+    "issued": 40000,
+    "missed_relay": 963,
+    "no_trigger_or_missed_gate": 38291,
+    "returned": 0
+  },
+  "outward": {
+    "evaluator": {
+      "mark_span": 1.400034603069074,
+      "orientation": 0,
+      "outer_radius": 12.0,
+      "path_end": 7.2,
+      "path_start": 7.2,
+      "proper_exposure": 30.919344652754972,
+      "registered_gate": 70,
+      "travel_initial": 5.575681383868984
+    },
+    "exhausted": 705,
+    "issued": 40000,
+    "missed_relay": 965,
+    "no_trigger_or_missed_gate": 0,
+    "per_issued_sum": 1.3415840101572605,
+    "returned": 38330,
+    "returned_sum": 53663.36040629042
+  },
+  "reverse tide": {
+    "evaluator": {
+      "mark_span": 1.399988947270419,
+      "orientation": 1.57,
+      "outer_radius": 12.0,
+      "path_end": 7.7,
+      "path_start": 7.7,
+      "proper_exposure": 34.09572065580983,
+      "registered_gate": 70,
+      "travel_initial": 4.95162903369734
+    },
+    "exhausted": 750,
+    "issued": 40000,
+    "missed_relay": 915,
+    "no_trigger_or_missed_gate": 0,
+    "per_issued_sum": 1.3417179220146582,
+    "returned": 38335,
+    "returned_sum": 53668.716880586326
+  },
+  "short gate": {
+    "evaluator": {
+      "mark_span": 1.3999987126818245,
+      "orientation": 0.8,
+      "outer_radius": 12.0,
+      "path_end": 8.3,
+      "path_start": 8.3,
+      "proper_exposure": 25.96647290657836,
+      "registered_gate": 70,
+      "travel_initial": 4.221179916576197
+    },
+    "exhausted": 713,
+    "issued": 40000,
+    "missed_relay": 951,
+    "no_trigger_or_missed_gate": 0,
+    "per_issued_sum": 1.3417603647114404,
+    "returned": 38336,
+    "returned_sum": 53670.41458845762
+  }
+}
