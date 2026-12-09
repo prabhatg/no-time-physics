@@ -1,0 +1,110 @@
+{
+ "comparisons": {
+  "synthetic-1": {
+   "u_kcrv_mg": 0.0074,
+   "participants": {
+    "BIPM": {
+     "method": "Kibble balance",
+     "deviation_mg": 0.0185,
+     "u_result_mg": 0.0412
+    },
+    "LNE": {
+     "method": "Kibble balance",
+     "deviation_mg": 0.1861,
+     "u_result_mg": 0.1081
+    },
+    "METAS": {
+     "method": "Kibble balance",
+     "deviation_mg": -0.0157,
+     "u_result_mg": 0.0481
+    },
+    "NIM": {
+     "method": "joule balance",
+     "deviation_mg": -0.0723,
+     "u_result_mg": 0.0406
+    },
+    "NIST": {
+     "method": "Kibble balance",
+     "deviation_mg": 0.0296,
+     "u_result_mg": 0.0266
+    },
+    "NMIJ": {
+     "method": "XRCD",
+     "deviation_mg": 0.0156,
+     "u_result_mg": 0.0234
+    },
+    "NRC": {
+     "method": "Kibble balance",
+     "deviation_mg": 0.0268,
+     "u_result_mg": 0.0112
+    },
+    "PTB": {
+     "method": "XRCD",
+     "deviation_mg": 0.0081,
+     "u_result_mg": 0.0142
+    },
+    "UME": {
+     "method": "Kibble balance",
+     "deviation_mg": 0.0189,
+     "u_result_mg": 0.0585
+    }
+   },
+   "note": "SYNTHETIC: invented central values, the 2021 report's uncertainties and methods. Not data."
+  },
+  "synthetic-2": {
+   "u_kcrv_mg": 0.0074,
+   "participants": {
+    "BIPM": {
+     "method": "Kibble balance",
+     "deviation_mg": 0.0003,
+     "u_result_mg": 0.0412
+    },
+    "LNE": {
+     "method": "Kibble balance",
+     "deviation_mg": -0.0516,
+     "u_result_mg": 0.1081
+    },
+    "METAS": {
+     "method": "Kibble balance",
+     "deviation_mg": 0.0155,
+     "u_result_mg": 0.0481
+    },
+    "NIM": {
+     "method": "joule balance",
+     "deviation_mg": -0.012,
+     "u_result_mg": 0.0406
+    },
+    "NIST": {
+     "method": "Kibble balance",
+     "deviation_mg": 0.0492,
+     "u_result_mg": 0.0266
+    },
+    "NMIJ": {
+     "method": "XRCD",
+     "deviation_mg": 0.0168,
+     "u_result_mg": 0.0234
+    },
+    "NRC": {
+     "method": "Kibble balance",
+     "deviation_mg": 0.0089,
+     "u_result_mg": 0.0112
+    },
+    "PTB": {
+     "method": "XRCD",
+     "deviation_mg": 0.0114,
+     "u_result_mg": 0.0142
+    },
+    "UME": {
+     "method": "Kibble balance",
+     "deviation_mg": 0.0263,
+     "u_result_mg": 0.0585
+    }
+   },
+   "note": "SYNTHETIC: invented central values, the 2021 report's uncertainties and methods. Not data."
+  }
+ },
+ "held_out": [
+  "synthetic-1",
+  "synthetic-2"
+ ]
+}
