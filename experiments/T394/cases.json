@@ -1,0 +1,170 @@
+[
+  {
+    "U": 2,
+    "case": "no-quench",
+    "clamp_extension": 0.0,
+    "contacts": [
+      [
+        "prepare",
+        1
+      ],
+      [
+        "read",
+        1
+      ]
+    ],
+    "initial_clamp": 0.0,
+    "load": 0.0,
+    "memory_slots": 1,
+    "return_budget": 8,
+    "specimen": "reference",
+    "state": "singlet"
+  },
+  {
+    "U": 2,
+    "case": "stretch",
+    "clamp_extension": 1.2,
+    "contacts": [
+      [
+        "prepare",
+        1
+      ],
+      [
+        "read",
+        1
+      ]
+    ],
+    "initial_clamp": 0.0,
+    "load": 0.0,
+    "memory_slots": 1,
+    "return_budget": 8,
+    "specimen": "reference",
+    "state": "singlet"
+  },
+  {
+    "U": 2,
+    "case": "large-stretch",
+    "clamp_extension": 2.35,
+    "contacts": [
+      [
+        "prepare",
+        1
+      ],
+      [
+        "read",
+        1
+      ]
+    ],
+    "initial_clamp": 0.0,
+    "load": 0.0,
+    "memory_slots": 1,
+    "return_budget": 8,
+    "specimen": "reference",
+    "state": "singlet"
+  },
+  {
+    "U": 2,
+    "case": "compress",
+    "clamp_extension": -0.9,
+    "contacts": [
+      [
+        "prepare",
+        1
+      ],
+      [
+        "read",
+        1
+      ]
+    ],
+    "initial_clamp": 0.0,
+    "load": 0.0,
+    "memory_slots": 1,
+    "return_budget": 8,
+    "specimen": "reference",
+    "state": "singlet"
+  },
+  {
+    "U": 2,
+    "case": "release",
+    "clamp_extension": 0.0,
+    "contacts": [
+      [
+        "prepare",
+        1
+      ],
+      [
+        "read",
+        1
+      ]
+    ],
+    "initial_clamp": 2.35,
+    "load": 0.0,
+    "memory_slots": 1,
+    "return_budget": 8,
+    "specimen": "reference",
+    "state": "singlet"
+  },
+  {
+    "U": 4,
+    "case": "reversal",
+    "clamp_extension": 2.2,
+    "contacts": [
+      [
+        "prepare",
+        1
+      ],
+      [
+        "read",
+        1
+      ]
+    ],
+    "initial_clamp": -1.2,
+    "load": 0.0,
+    "memory_slots": 1,
+    "return_budget": 8,
+    "specimen": "reference",
+    "state": "singlet"
+  },
+  {
+    "U": 4,
+    "case": "finite-return",
+    "clamp_extension": 2.2,
+    "contacts": [
+      [
+        "prepare",
+        1
+      ],
+      [
+        "read",
+        1
+      ]
+    ],
+    "initial_clamp": -1.2,
+    "load": 0.0,
+    "memory_slots": 1,
+    "return_budget": 0,
+    "specimen": "reference",
+    "state": "singlet"
+  },
+  {
+    "U": 4,
+    "case": "finite-recorder",
+    "clamp_extension": 2.2,
+    "contacts": [
+      [
+        "prepare",
+        1
+      ],
+      [
+        "read",
+        1
+      ]
+    ],
+    "initial_clamp": -1.2,
+    "load": 0.0,
+    "memory_slots": 0,
+    "return_budget": 8,
+    "specimen": "reference",
+    "state": "singlet"
+  }
+]

@@ -1,13 +1,14 @@
 # Physics without fundamental time
 
-**B146 · 45 experiments since B137, through T392 and G454.** All five original ZIPs for the latest batch were fetched at their published commit, verified by SHA-256 and replayed from clean extractions.
+**B147 · 50 experiments since B137, through T394 and G457.** The latest five original ZIPs passed their local clean replays. Download verification follows publication.
 
-[Latest findings and original downloads](B146.md) · [Theory and next test](theory-after-B146.md) · [Calibration and assumptions by area](physics-areas_B146.md)
+[Latest findings and original downloads](B147.md) · [Theory and next test](theory-after-B147.md) · [Calibration and assumptions by area](physics-areas_B147.md)
 
 B118–B136 have 95 replayed original archives. B137 has five independent recalculations against published measurements. Its original ZIPs and scoped histories remain outstanding. [B137 evidence and recovery record](B137.md).
 
 | Batch | Tested observable or comparison | Reproduction |
 |---|---|---|
+| [B147](B147.md) | Charge and spin clocks on a molecular bond with an independent ruler | [Theory](theory-after-B147.md) · [SHA-256](B147_checksums.sha256) · [Local replays](replay/B147-local.jsonl) |
 | [B146](B146.md) | Measuring the missing current and retaining a quantum detector | [Theory](theory-after-B146.md) · [SHA-256](B146_checksums.sha256) · [Downloaded replays](replay/B146.jsonl) |
 | [B145](B145.md) | Which material records predict a charged quantum clock? | [Theory](theory-after-B145.md) · [SHA-256](B145_checksums.sha256) · [Downloaded replays](replay/B145.jsonl) |
 | [B144](B144.md) | A central acceleration calibration under held-out tidal curvature | [Theory](theory-after-B144.md) · [SHA-256](B144_checksums.sha256) · [Downloaded replays](replay/B144.jsonl) |
@@ -20,4 +21,4 @@ B118–B136 have 95 replayed original archives. B137 has five independent recalc
 
 [Earlier evidence and original references through B137](evidence_B137.md) · [Earlier sector results](physics-areas_B137.md)
 
-The next available identifiers are **B147, T393 and G455**.
+The next available identifiers are **B148, T395 and G458**.

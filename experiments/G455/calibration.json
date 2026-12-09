@@ -1,0 +1,22 @@
+{
+  "bare_hop": 1.0,
+  "calibration_note": "Empty marked dimer: rest and displacement marks calibrate length independently. Static unit-force elongation determines k; energy splitting of an isolated one-electron bond at extensions 0 and 1 fixes t(0) and dt/dx. In model energy units the one-electron gap is 2t. The extra baseline exchange-gap measurement lets the asymptotic rival fit the reference clock exactly.",
+  "dither": 0.05,
+  "reference_U": 8.0,
+  "reference_exchange_gap": 0.4721359549995796,
+  "ruler_rest_span": 4.0,
+  "specimens": {
+    "firm": {
+      "empty_extension_under_unit_force": 0.10416666666666667,
+      "hop_at_unit_extension": 0.28
+    },
+    "reference": {
+      "empty_extension_under_unit_force": 0.4166666666666667,
+      "hop_at_unit_extension": 0.64
+    },
+    "soft": {
+      "empty_extension_under_unit_force": 1.6666666666666667,
+      "hop_at_unit_extension": 0.8200000000000001
+    }
+  }
+}

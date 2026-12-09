@@ -1,4 +1,4 @@
-# Physics areas through B146
+# Physics areas through B147
 
 The entries describe conditional deductions and simulated measurements. Each linked batch names its observable, admissible instruments, conditions for failure and data sources. The cross-sector program tests whether the same local interaction supplies multiple instrument readings.
 
@@ -26,5 +26,8 @@ The entries describe conditional deductions and simulated measurements. Each lin
 | [B145](B145.md) | Electromagnetism and clock order | Reversing two noncommuting signed contacts changes a Ramsey reading by up to 0.565639 | Hop angle; separate Stark reference | Supplied pulse order, signed pulse areas and reference axis | Sorting contact totals by axis fails |
 | [B146](B146.md) | Quantum matter and measurement | Two-site signed current restores Ramsey quadrature to below 6e-17 on six returns; joint clock/marker frequencies differ from products by 0.087631 | Independent quadrature, one-hop probability and analyzer axes | Known quantum channels, Born rule, closed two- or four-state system and ℏ=1 | Real pair witness insufficient; independent final marginal product fails |
 | [B146](B146.md) | Thermodynamics and many-body physics | Coherent write and unwrite change the predicted final marker energy by up to 0.384756 relative to repeated projection | Marker gap and one-write hopping probability | One retained two-state material, controlled contacts, isolated reversible evolution | Reading or renewing the marker at each contact fails on held-out records |
+| [B147](B147.md) | Mechanics and relational clocks | At U=1.1 the charge-transfer event selects spin polarization +0.679669; reference-fitted strong-coupling extrapolation gives −0.776768 | Unstrained hopping, hopping slope, and one baseline exchange gap for the rival | Common Hamiltonian evolution parameter, Hubbard model, ℏ=1, U and analyzer reference | Exact two-state singlet gap transfers; extrapolating t²/U fails |
+| [B147](B147.md) | Condensed matter and many-body physics | Singlet bond stress changes loaded marked span by up to 0.237480; finite-force compliance differs from bare spring by up to 0.021600 | Empty-spring force/extension and hopping slope | Born–Oppenheimer equilibrium, Hookean bond, Hubbard Hamiltonian and marked length scale | Bare spring and adiabatic-only post-quench transfer fail on held-out trials |
+| [B147](B147.md) | Independent distance | Two electronic clocks are equal on firm/soft specimens of spans 3.889973 and 3.559891; clock-only minimax error ≥0.165041 | Independent rest marks, specimen-specific elastic and slope standards | Calibrated length units and given material constitutive laws; zero applied force | Clock-only absolute span identification fails even with the common rest span specified |
 
 [Earlier physics-area ledger through B137](physics-areas_B137.md) · [Historical provenance](B137-publication-recovery.md)

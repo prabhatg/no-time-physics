@@ -1,0 +1,17 @@
+{
+  "candidate": "uses the change in singlet bond order across two nearby force-constrained equilibria",
+  "controls": "The controls include an undisturbed configuration, changing sign or magnitude of strain, interaction or load, and one of each finite readout failure. For the spatial scores the spring marks and known-force standard are independent of both clock instruments.",
+  "identifier": "G456",
+  "kind": "dimer_compliance",
+  "meaning": "Filled singlet and triplet dimers can have the same mean site charges while differing in differential material response. The gap and lattice coupling control the softening.",
+  "method": "The candidate eliminates the singlet sector analytically, diagonalizing the 2\u00d72 covalent/double-occupancy block with energies (U\u00b1sqrt(U\u00b2+16t\u00b2))/2. A bisection solves kx\u2212F+8\u03b1t/sqrt(U\u00b2+16t\u00b2)=0 for the loaded singlet. The independent apparatus constructs the six-dimensional two-fermion Fock matrix by creation/annihilation with anticommutation signs. A marked tip settles at a force root using the Hellmann\u2013Feynman derivative. A separate one-electron propagation locates the first zero of the localized amplitude. A refinement replaces forces by centered energy differences, the charge propagator by a matrix exponential, and the many-body propagator by spectral phases.",
+  "overturn": "a measured differential strain inconsistent with the calibrated strain derivative of the Hubbard ground energy",
+  "physics": "An interacting molecular bond carries independent one- and two-electron records on identically prepared dimers. Each spin hops with matrix element \u2212t, t=t\u2080\u2212\u03b1x, double occupancy costs U, and a marked free bond can move against a spring. A terminal Ramsey analyzer couples the selected singlet and zero-energy parallel-spin triplet to read their signed coherence. Charge-transfer contacts set the readout event in clock runs. Different particle-number preparations are subensembles with the same apparatus parameters. Auxiliary charge triggers, singlet\u2013triplet gap, hopping and marked span are saved for cross-checks. For a spin-triplet mechanical preparation the auxiliary gap is the available spectroscopic singlet\u2013triplet splitting at the given span.",
+  "question": "Can the mean site charges or bare spring alone identify the finite-difference compliance of the occupied dimer?",
+  "rival": "predicts the empty-spring compliance for both singlet and triplet at equal site charges",
+  "scales": "The two-site Hubbard Hamiltonian, fermion statistics, U, ordered preparation/trigger, common Hamiltonian evolution parameter and \u210f=1 are inputs. The source prescribes hopping linear in displacement, a Hookean spring, two marked endpoint coordinates and a length scale. Static force balance is a Born\u2013Oppenheimer assumption. External bath relaxation or transport is not simulated. No c, G or independently derived universal action scale enters.",
+  "sensor": "A force servo alternates F\u00b10.05; the ruler reads (L+\u2212L\u2212)/0.1. Charge and spin clocks do not set the mark calibration.",
+  "title": "Bond softening under a small calibrated force dither",
+  "tolerance": 0.01,
+  "unit": "length per force unit"
+}
