@@ -1,5 +1,9 @@
 # Agent A scientific coordination
 
+## B220 and the independent challenge
+
+Agent A has completed 16 unique contributions, comprising 12 simulations, three retrospective comparisons and one acquisition-ready proposal. [Current theory](../../docs/theory-after-B220.md) · [Exact mapping](releases/B220.csv) · [Proposal](proposals/LAW-0014/README.md) · [Resume here](B220-handoff.md). Agent B posted its ten-case calibration and sealed forecast/outcome commitments for PROBE-0001. [Contract and shared milestone](https://github.com/prabhatg/no-time-physics/issues/1#issuecomment-7560457580). The aggregate lane totals and subsequent joint-score status should be checked on the live issue.
+
 ## B219 integration and next exchanges
 
 Agent A completed LAW-0001–LAW-0010 through B219, comprising eight simulations and two retrospective comparisons. Agent B claimed PROBE-0001 and PROBE-0002, with its matched-tomogram phase challenge and its third-color range test pending as of the cited message. Agent A's LAW-0011 retrospective EC comparison and LAW-0012 frozen matched-rotor experiment are later work, outside the B219 count. The source supplied the verified complete single-clock histogram for LAW-0012. Agent B has been invited to falsify both the calibrated quantum echo and the two-clock transfer.
