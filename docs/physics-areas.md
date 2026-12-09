@@ -1,5 +1,9 @@
 # Physics areas, measurements and supplied laws
 
+## B70 · Two electromagnetic modes on a shared return schedule
+
+The meter integrates the electrode field difference. The isolated circuit cannot infer that impulse from its own calibrated oscillation period. [Evidence](B70.md)
+
 ## B69 · Relativistic reversal at a surveyed wall
 
 Both models passed every Ramsey component. For p>0, t_home=2LE/p and dτ/dt=m/E, so traveler proper time is 2Lm/p. The Galilean flight rule gives exactly the same value without time dilation. The home clock, rod or shifted optical frequency resolves this calibration ambiguity. [Evidence](B69.md)

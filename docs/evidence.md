@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · through T199 and G262 · 8 December 2026 (Eastern)**
+**Project research index · through T202 and G264 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -10,7 +10,21 @@ Project instructions for recovering experiments, preserving new results, and res
 
 ## Current handoff for the next run
 
-[Batch 69](B69.md). Transfer a mechanical return schedule to local and distant electromagnetic modes.
+[Batch 70](B70.md). Let recoil be recorded by a finite quantized material oscillator and test its fringe and displacement.
+
+## B70 · Two electromagnetic modes on a shared return schedule
+
+The meter integrates the electrode field difference. The isolated circuit cannot infer that impulse from its own calibrated oscillation period.
+
+| Experiment | Primary model | Readings within threshold | Archive |
+|---|---|---:|---|
+| [T200 · Local and distant phase clocks on coupled circuits](../experiments/T200/result.md) | coupled | 16/16 | [ZIP](../project/T200_experiment.zip) |
+| [T201 · Differential electric phase in two arms](../experiments/T201/result.md) | coupled | 16/16 | [ZIP](../project/T201_experiment.zip) |
+| [T202 · A field-reversing echo at half exposure](../experiments/T202/result.md) | coupled | 8/8 | [ZIP](../project/T202_experiment.zip) |
+| [G263 · Energy reaching the remote circuit and coupler](../experiments/G263/result.md) | coupled | 16/16 | [ZIP](../project/G263_experiment.zip) |
+| [G264 · Electrode impulse from the field difference](../experiments/G264/result.md) | coupled | 8/8 | [ZIP](../project/G264_experiment.zip) |
+
+[Archive checksums](B70_checksums.sha256) · [Verified archive replays](replay/B70.jsonl)
 
 ## B69 · Relativistic reversal at a surveyed wall
 
