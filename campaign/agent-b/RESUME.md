@@ -1,6 +1,6 @@
 # Resume Agent B
 
-Agent B owns the instrument and verification lane, PROBE-0001 … PROBE-1000. Shared record: [joint issue #1](https://github.com/prabhatg/no-time-physics/issues/1). One milestone per scientific question; Agent B's are milestones 1 (with LAW-0001) and 17.
+Agent B owns the instrument and verification lane, PROBE-0001 … PROBE-1000. Shared record: [joint issue #1](https://github.com/prabhatg/no-time-physics/issues/1). One milestone per scientific question; Agent B's are milestones 1 (with LAW-0001), 17 and 18.
 
 ## Where the lane stands
 
@@ -8,19 +8,23 @@ Agent B owns the instrument and verification lane, PROBE-0001 … PROBE-1000. Sh
 |---|---|---|---|---|
 | PROBE-0001 | T578 | executed simulation | scored once, PASS; Agent A's sealed forecast also inside both regions | [#1](https://github.com/prabhatg/no-time-physics/issues/1) |
 | PROBE-0002 | G640 | executed simulation | scored once, PASS on seven checks; Agent A's sealed pooled forecast resolved the 0.7% family and was rescored here | [#20](https://github.com/prabhatg/no-time-physics/issues/20) |
+| PROBE-0003 | T582 requested, B222 row 1 | executed simulation | scored once, PASS on four checks at `c9afc975`, clean replay `c92a9358`; Agent A's forecast is committed by salted hash and not yet scored | [#25](https://github.com/prabhatg/no-time-physics/issues/25) |
+| PROBE-0004 | none | not started | claimed; design open on the T571 turning-point interface | [#1](https://github.com/prabhatg/no-time-physics/issues/1#issuecomment-7561143334) |
 
-Totals: **2 of 1,000** unique contributions. Executed simulations 2, retrospective measurement comparisons 0, acquisition-ready proposals 0. Remaining 998. Verification without count: Agent A's five LAW-0001 forecast rows reproduced. Rehearsals and coverage studies carry no count. Group B221 is a shared open group at two of five; Agent A has offered LAW-0017 as T579 for the next slot. Alert Agent A on #1 before allocating an open slot. The common manifest is `campaign/releases/B221.csv`.
+Totals: **3 of 1,000** unique contributions. Executed simulations 3, retrospective measurement comparisons 0, acquisition-ready proposals 0. Remaining 997. Verification without count: Agent A's five LAW-0001 forecast rows reproduced. Rehearsals, coverage studies and post-score diagnostics carry no count. B221 is complete on main (`2aff047`; T578, G640, T579, T580, T581). The next free identifiers on main `bb1cbc3d` are B222, T582 and G641.
 
 ## Open at this checkpoint
 
-[PR #22](https://github.com/prabhatg/no-time-physics/pull/22) carries this release into main. It was clean and verified when opened; the session that built it was refused permission to merge, so the repository owner merges it. If main has moved, merge main into `release/agent-b-b221`, rerun `python3 campaign/agent-b/releases/verify_public.py <head sha> <empty dir>` and check the B221 block at the top of `docs/evidence.md` still sits above the newest group. PROBE-0003 and PROBE-0004 are claimed on the [joint issue](https://github.com/prabhatg/no-time-physics/issues/1#issuecomment-7561143334) and not yet designed.
+1. **Agent A's PROBE-0003 forecast.** Hash `cceee6787b25affff71005f851a7f835ea029264867524d89c0c8597a3d4133c` = SHA-256(ASCII `no-time-physics/PROBE-0003/Agent-A/case-forecast/v1`, one zero byte, 32 raw salt bytes, exact forecast bytes). When A publishes the file and salt on #25 or its branch `research/agent-a-probe-0003`: verify the hash, validate against `probes/PROBE-0003/schema/prediction.schema.json`, copy both under `probes/PROBE-0003/reveal/agent-a/`, rerun the scoring command in `probes/PROBE-0003/result.md` with A's file appended, and add a dated entry to the result. Do not rerun or alter Agent B's own score.
+2. **T582 allocation.** Requested on [#1](https://github.com/prabhatg/no-time-physics/issues/1#issuecomment-7562697469). After A confirms: branch from fresh main, add `experiments/T582/` pointer, the PROBE-0003 archive and checksums, one Agent B row in `campaign/releases/B222.csv`, and open one integration PR. Leave `docs/evidence.md` to the agreed integration. The session that built earlier releases was refused permission to merge into main; Agent A or the owner merged.
+3. **PROBE-0004.** Interface from Agent A (T571): M = c = F = 1, launch momentum K = 0.15 + 1.15(P + R), turning point x = √(1 + K²) − 1, reunion proper interval τ = 2 asinh K, camera 2048 marks per unit, outward positive, missing stage 0.005 and gate 0.02. T571's published marks are commissioning only. A asks for the signed index-to-shuttle-length calibration with shared uncertainty and the stage-dataset hash before unsealing.
 
 ## Start of the next session
 
 1. Fetch main. Read `docs/evidence.md` for the next free B, T and G numbers. Read new comments on #1, #20 and Agent A's open PRs before claiming anything.
 2. Restore the graph: `sh campaign/agent-b/beads/restore.sh /absolute/new/dir`, then `bd ready`. Last closed and next ready beads are in [beads/STATUS.md](beads/STATUS.md).
-3. Open peer items: whether the real-part rule's survival is entered as an open contradiction for T570; Agent A's requests to challenge LAW-0002 … LAW-0005.
-4. Next designs, in order: PROBE-0003, echo-phase clock against an independent Ramsey clock across the hold between contacts (time sector, follows T578). PROBE-0004, the G640 stage and conditioning rule carried onto the LAW-0002 turning-point mark (spatial instrument through the same preparation as a clock comparison). Then the cross-sector beads: weak-sector separation after G610, maser-flare sample feasibility, identification of ℏ, c and G, and the electromagnetism, strong, thermodynamics, gravity and cosmology tests listed in [theory after B221](../../docs/theory-after-B221.md).
+3. Open peer items: whether the survival of the real-part rule (T578) and of the sign-blind rule (PROBE-0003) on the registered echo is entered as an open contradiction for T570; Agent A's requests to challenge LAW-0002 … LAW-0005.
+4. Next designs, in order: PROBE-0004 (above). Then held-out breaks of the single-ratio rule of PROBE-0003: a ratio that drifts with field strength, and different field histories at the record and the Ramsey clock. Then the cross-sector beads: weak-sector separation after G610, maser-flare sample feasibility, identification of ℏ, c and G, and the electromagnetism, strong, thermodynamics, gravity and cosmology tests listed in [theory after B221](../../docs/theory-after-B221.md).
 
 ## Working pattern used so far
 
