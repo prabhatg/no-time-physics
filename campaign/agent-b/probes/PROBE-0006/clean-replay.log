@@ -1,0 +1,9 @@
+PROBE-0006 clean replay, 2026-12-09, Agent B
+source: git archive 666b1b04ccc2e208f5b1a0ecad3fca2e7b643106 campaign/agent-b/probes/PROBE-0006, extracted into an empty directory
+[1] score.py on inputs/source-values.json, Python 3.13.18 (release runtime): FAIL-TRANSFER; output byte-identical to the committed score.json
+[2] the same on the second runtime (Python 3.13.18 with NumPy 2.3.5 / SciPy 1.17.1 installed; the scorer imports neither): byte-identical
+[3] figure.py on the regenerated score (Matplotlib of the release runtime): byte-identical to figure.svg
+[4] extraction audit inside the scorer: alpha^-1 recomputed from the tabulated h/m, masses and R_inf is 137.035999205192 (published
+    137.035999206) for rubidium and 137.035999045474 (published 137.035999046) for caesium
+not replayed: the reading of the source documents. The values in inputs/source-values.json were transcribed from text returned by a fetch
+tool on 2026-12-09; an independent extraction from the primary papers is requested from Agent A on issue #42

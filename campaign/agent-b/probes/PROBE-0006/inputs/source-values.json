@@ -1,0 +1,21 @@
+{
+ "lane": "PROBE-0006",
+ "agent": "B",
+ "kind": "published values transcribed by Agent B; value and standard uncertainty as digit strings exactly as printed",
+ "read_on": "2026-12-09",
+ "primary_table": "P. J. Mohr, D. B. Newell, B. N. Taylor, E. Tiesinga, CODATA Recommended Values of the Fundamental Physical Constants: 2022, arXiv:2409.03787",
+ "values": {
+  "h_over_m_Rb87": {"value": "4.59135925890e-9", "uncertainty": "0.00000000065e-9", "unit": "m^2 s^-1", "where": "CODATA 2022 Table XXV item D3, LKB-20", "experiment": "L. Morel, Z. Yao, P. Cladé, S. Guellati-Khélifa, Nature 588, 61 (2020), doi:10.1038/s41586-020-2964-7"},
+  "h_over_m_Cs133": {"value": "3.0023694721e-9", "uncertainty": "0.0000000012e-9", "unit": "m^2 s^-1", "where": "CODATA 2022 Table XXV item D4, UCB-18", "experiment": "R. H. Parker, C. Yu, W. Zhong, B. Estey, H. Müller, Science 360, 191 (2018), arXiv:1812.04130"},
+  "a_e_measured": {"value": "1.15965218059e-3", "uncertainty": "0.00000000013e-3", "unit": "1", "where": "CODATA 2022 Table XXV item D1, NW-23 (Fan et al. 2023)", "use": "context only; the electron route enters through alpha_inverse_from_a_e"},
+  "Ar_Rb87": {"value": "86.9091805291", "uncertainty": "0.0000000065", "unit": "u", "where": "CODATA 2022 Table I, from the 2020 atomic mass evaluation"},
+  "Ar_Cs133": {"value": "132.9054519585", "uncertainty": "0.0000000086", "unit": "u", "where": "CODATA 2022 Table I, from the 2020 atomic mass evaluation"},
+  "Ar_e": {"value": "5.485799090441e-4", "uncertainty": "0.000000000097e-4", "unit": "u", "where": "CODATA 2022 Table XXXIII, electron mass in u (an adjusted constant)"},
+  "R_infinity": {"value": "10973731.568157", "uncertainty": "0.000012", "unit": "m^-1", "where": "CODATA 2022 Table XVI and recommended value"},
+  "c": {"value": "299792458", "uncertainty": "0", "unit": "m s^-1", "where": "exact in the SI"},
+  "alpha_inverse_from_a_e": {"value": "137.035999166", "uncertainty": "0.000000015", "unit": "1", "where": "CODATA 2022 text, value labelled NW-23: electron anomaly with QED theory"},
+  "alpha_inverse_published_Rb": {"value": "137.035999206", "uncertainty": "0.000000011", "unit": "1", "where": "abstract of Morel et al. 2020; CODATA 2022 text, LKB-20", "use": "extraction audit only"},
+  "alpha_inverse_published_Cs": {"value": "137.035999046", "uncertainty": "0.000000027", "unit": "1", "where": "abstract of Parker et al. 2018 (arXiv:1812.04130); CODATA 2022 text, Berkeley-18", "use": "extraction audit only"},
+  "codata_expansion_factor": {"value": "2.5", "uncertainty": "0", "unit": "1", "where": "CODATA 2022: factor applied in the adjustment to the uncertainties of the recoil input data and of the QED theory of the electron anomaly", "use": "reported beside the frozen statistic"}
+ }
+}
