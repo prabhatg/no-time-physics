@@ -1,4 +1,4 @@
-# Physics areas through B162
+# Physics areas through B163
 
 Each linked study identifies the event rule, arguments available to the instrument, signed results and physical assumptions.
 
@@ -20,5 +20,8 @@ Each linked study identifies the event rule, arguments available to the instrume
 | [B162](B162.md) | Autonomous clocks and mechanics | The same 3-by-2 endpoint has clock surpluses 1.5 or 0; two repair tokens leave +1 tick. | Single-port phase and tooth counts; local inverse-pulse gain. | Finite consumable ports, calibrated phase rotations, specified physical coupling and order. | An endpoint-only scalar fails on a coupled diamond; funded local correction survives. |
 | [B162](B162.md) | Statistical mechanics | Uniform fair schedules give variance 0.21 ticks squared on a 3-by-3 coupled specimen. | Isolated-port null and signed local coupling. | Equal weight over all finite queue interleavings; no intrinsic stochastic scheduler law. | Partial-order-only forecast fails on the shared material. |
 | [B162](B162.md) | Condensed matter and independent distance | At the same occupancies the marked ruler spans 2.605 or 2.05 depending on prior latch order. | Empty guide and single-insert dead-load calibration. | Serial spring mechanics, marked length, local ratchet and finite restoration packets. | Endpoint occupation and a freely powered repair request both omit material state. |
+| [B163](B163.md) | Autonomous clocks and joint measurement | Two marginal return probabilities of 1/2 give joint return zero; active recovery gives 1.5 trigger-weighted B teeth per issue. | Hop energy and separately registered route thresholds. | Shared finite battery, two queues, repeated local recovery, fair schedule weighting. | Independent return flags and an irreversible-depletion clock both fail. |
+| [B163](B163.md) | Thermodynamics | An independently loaded lift reads zero available height on active recharge where past B strokes predict 0.1875. | Energy per paid stroke and one-eighth length per lift packet. | Packets can transfer to material storage or heat; every recovery debits storage. | Historical stored work cannot be spent twice. |
+| [B163](B163.md) | Material distance and mechanics | Dead-load deformation is 0.09125 on the fully served chain; internal bridge mark is 0.03 on an asymmetric route. | Empty guide, spring insert, stiffness and dead-weight marks. | Linear elasticity, supplied spatial unit, local grounding contacts and applied load. | Bare-guide-only deformation and a symmetric route approximation fail. |
 
 [B138–B157 synthesis](B138-B157-synthesis.md) · [Previous evidence](evidence_B157.md) · [Previous sector results](physics-areas_B157.md)
