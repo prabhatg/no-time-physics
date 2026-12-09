@@ -1,5 +1,7 @@
 # B224 · Three original archives
 
+[Download all three original archives in one ZIP](B224-first-three.zip). The complete bundle is 565,900 bytes, with SHA-256 `9cef4b622def6ef02d50d379841d3fa9c3b8a336e317508d5a4f6adced67714d`. Its member checksums bind the three studies to the scientific merge `0fb0615f01f64018ecfb6451c70ff9b05fe6aa3c`.
+
 Each download is pinned to a verified public revision. All three archives together hold three distinct counted studies.
 
 | Canonical study | Original archive | SHA-256 |
