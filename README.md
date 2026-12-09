@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**B192 · Heat return distinguishes hidden pair populations without producing a detected two-clock entanglement.** New studies cover T470–T507 and G533–G569. [Current evidence and downloads](docs/evidence.md) · [Theory](docs/theory-after-B192.md) · [Results by area](docs/physics-areas.md)
+**B193 · A finite heat record restores two clock readings on an exact signed return.** New studies cover T470–T509 and G533–G572. [Current evidence and downloads](docs/evidence.md) · [Theory](docs/theory-after-B193.md) · [Results by area](docs/physics-areas.md)
 
 [Download B158–B177, including all 100 original archives](project/B158-B177-originals.zip) · [Published SHA-256 and replay receipts](docs/B158-B177-verification.md) · [What changed in the theory](docs/B158-B177-synthesis.md)
 

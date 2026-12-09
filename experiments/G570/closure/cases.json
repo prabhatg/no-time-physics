@@ -1,0 +1,62 @@
+[
+  {
+    "name": "clear",
+    "source": "pinned",
+    "oa": 0.83,
+    "ob": 1.37,
+    "ca": 1,
+    "cb": 1,
+    "load": 0.5,
+    "word": [
+      1,
+      -1
+    ],
+    "budget": 2,
+    "watch": 0.14,
+    "A": "x",
+    "B": "x",
+    "tag": 0.0,
+    "control": false,
+    "scale": 1.0
+  },
+  {
+    "name": "retained",
+    "source": "pinned",
+    "oa": 0.83,
+    "ob": 1.37,
+    "ca": 1,
+    "cb": 1,
+    "load": 0.5,
+    "word": [
+      1,
+      -1
+    ],
+    "budget": 2,
+    "watch": 0.14,
+    "A": "x",
+    "B": "x",
+    "tag": 0.83,
+    "control": false,
+    "scale": 1.0
+  },
+  {
+    "name": "other-initial-pair",
+    "source": "outer",
+    "oa": 0.83,
+    "ob": 1.37,
+    "ca": 1,
+    "cb": 1,
+    "load": 0.5,
+    "word": [
+      1,
+      -1
+    ],
+    "budget": 2,
+    "watch": 0.14,
+    "A": "x",
+    "B": "x",
+    "tag": 0.83,
+    "control": false,
+    "scale": 1.0
+  }
+]
