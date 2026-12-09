@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**B142 · 25 experiments since B137, through T382 and G444.** The latest five original ZIPs passed their local clean replays. Download verification follows publication.
+**B142 · 25 experiments since B137, through T382 and G444.** All five original ZIPs for the latest batch were fetched at their published commit, verified by SHA-256 and replayed from clean extractions.
 
 [Latest findings and original downloads](B142.md) · [Theory and next test](theory-after-B142.md) · [Calibration and assumptions by area](physics-areas_B142.md)
 
@@ -8,7 +8,7 @@ B118–B136 have 95 replayed original archives. B137 has five independent recalc
 
 | Batch | Tested observable or comparison | Reproduction |
 |---|---|---|
-| [B142](B142.md) | Finite-packet interference, ordering and capture | [Theory](theory-after-B142.md) · [SHA-256](B142_checksums.sha256) · [Local replays](replay/B142-local.jsonl) |
+| [B142](B142.md) | Finite-packet interference, ordering and capture | [Theory](theory-after-B142.md) · [SHA-256](B142_checksums.sha256) · [Downloaded replays](replay/B142.jsonl) |
 | [B141](B141.md) | Microscopic phase and marked transport on a reversible lattice | [Theory](theory-after-B141.md) · [SHA-256](B141_checksums.sha256) · [Downloaded replays](replay/B141.jsonl) |
 | [B140](B140.md) | A closed oscillator loop leaves a phase record | [Theory](theory-after-B140.md) · [SHA-256](B140_checksums.sha256) · [Downloaded replays](replay/B140.jsonl) |
 | [B139](B139.md) | Refocusing a material clock and locating a kick | [Theory](theory-after-B139.md) · [SHA-256](B139_checksums.sha256) · [Downloaded replays](replay/B139.jsonl) |
