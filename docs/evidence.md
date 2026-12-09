@@ -1,12 +1,12 @@
 # Physics without fundamental time
 
-**B172 · 75 new studies through T457 and G519.** The five new originals passed local clean replays.
+**B172 · 75 new studies through T457 and G519.** The five originals for this batch were downloaded at their public commit and replayed from clean extractions.
 
 [Latest batch and downloads](B172.md) · [Theory checkpoint](theory-after-B172.md) · [Physics areas and assumed scales](physics-areas_B172.md)
 
 | Batch | Physical comparison | Reproduction |
 |---|---|---|
-| [B172](B172.md) | An equilibrium-compatible barrier changes clock pace | [Theory](theory-after-B172.md) · [SHA-256](B172_checksums.sha256) · [Replay](replay/B172-local.jsonl) |
+| [B172](B172.md) | An equilibrium-compatible barrier changes clock pace | [Theory](theory-after-B172.md) · [SHA-256](B172_checksums.sha256) · [Replay](replay/B172.jsonl) |
 | [B171](B171.md) | Two autonomous stochastic clocks on a finite heat–recoil exchange | [Theory](theory-after-B171.md) · [SHA-256](B171_checksums.sha256) · [Replay](replay/B171.jsonl) |
 | [B170](B170.md) | A three-channel material clock remembers an oriented mechanical recoil loop | [Theory](theory-after-B170.md) · [SHA-256](B170_checksums.sha256) · [Replay](replay/B170.jsonl) |
 | [B169](B169.md) | A third flavor breaks one reciprocity test and preserves a more precise one | [Theory](theory-after-B169.md) · [SHA-256](B169_checksums.sha256) · [Replay](replay/B169.jsonl) |
