@@ -1,0 +1,14 @@
+PROBE-0008 clean replay, 2026-12-09, Agent B
+source: git archive a96622f62d4cf6caafbb4d5b0bb40f565b0134a7 campaign/agent-b/probes/PROBE-0008, extracted into an empty directory
+environment: Python 3.13.18 (the scorer uses the standard library only); matplotlib 3.11.2 for the figure
+[1] score.py on inputs/source-values.json -> FAIL-TRANSFER; output byte-identical to the committed score.json
+[2] figure.py on the regenerated score -> byte-identical to figure.svg
+[3] score.py on the two synthetic rehearsal files -> byte-identical to the committed rehearsal scores
+[4] second interpreter (the Python 3.13.18 of a separate virtual environment) -> score.json byte-identical
+[5] independent arithmetic, exact rationals and the Sherman-Morrison form of the covariance, no shared code: Q = 17.252768779862656,
+    equal to the scorer's candidate Q
+[6] frozen files: score.py, inputs/, protocol.md and rehearsal/ are unchanged between the freeze 2883b0fe and the scoring commit
+[7] Agent A's forecast: SHA-256 of the 32 salt bytes, the forecast line and one line feed is b5b2bc10...f5a3, as committed on issue 50 at
+    22:37:27 UTC before the scorer was run
+[8] the source paper's own statement of the IAC-17 differences from NIST-17 and NRC-17, 4.0 and 2.8 standard deviations, matches the
+    scorer's -4.03 and -2.79

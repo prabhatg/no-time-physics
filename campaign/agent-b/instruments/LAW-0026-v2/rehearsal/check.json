@@ -1,0 +1,90 @@
+{
+ "rehearsal": "public-1",
+ "twin_fraction": 0.2,
+ "weights": {
+  "A": 0.3218210457436704,
+  "B": 0.4686005957398488,
+  "C": 0.20957835851648093
+ },
+ "z": {
+  "frequency/early_early": 0.033325081765870436,
+  "frequency/early_late": -1.1697112297018746,
+  "frequency/early_missing": -0.9713879402022552,
+  "frequency/late_early": 0.014377748669338754,
+  "frequency/late_late": 1.1413232098419814,
+  "frequency/late_missing": 0.02888265729998771,
+  "frequency/missing_early": 0.31102937711530093,
+  "frequency/missing_late": 0.33177964512393815,
+  "frequency/missing_missing": 3.347308473801804,
+  "spin/early_early": 0.3932272771407387,
+  "spin/early_late": 1.7080453105575633,
+  "spin/late_early": -1.24514179019451,
+  "spin/late_late": -1.2514830247999469,
+  "control/coil_off_x": -0.20766954359143833,
+  "control/coil_off_y": -0.6711656610787802,
+  "control/fundamental_y": -0.13643058691522114,
+  "control/second_harmonic_x": -1.866004521694311,
+  "control/second_harmonic_y": 0.4299091321416664,
+  "code_length": 0.8121154361525103,
+  "calorimeter_given_code_length": -0.5024779543792768,
+  "ruler_mean": -0.4149603460825105,
+  "ruler_missing": -0.40671197287913924
+ },
+ "values": {
+  "spin/early_early": [
+   -0.02394,
+   -0.024486428565069968
+  ],
+  "spin/early_late": [
+   -0.06266,
+   -0.06618304260886448
+  ],
+  "spin/late_early": [
+   -0.00054,
+   -0.0003131448206276109
+  ],
+  "spin/late_late": [
+   -0.02306,
+   -0.020904643271102166
+  ],
+  "control/coil_off_x": [
+   0.8670666666666667,
+   0.8676381304922226
+  ],
+  "control/coil_off_y": [
+   0.0038666666666666667,
+   0.007702517329076223
+  ],
+  "control/fundamental_y": [
+   -0.0018333333333333333,
+   -0.001053581129971836
+  ],
+  "control/second_harmonic_x": [
+   0.8098333333333333,
+   0.8158733276020561
+  ],
+  "control/second_harmonic_y": [
+   0.0097,
+   0.0072429717221173355
+  ],
+  "code_length_bits_per_issue": [
+   1.88228,
+   1.8792442643931873
+  ],
+  "separate_code_length_bits_per_issue": [
+   1.999375,
+   1.9883784737416754
+  ],
+  "entropy_bits": {
+   "joint": 1.8791397304893533,
+   "sum_of_marginals": 1.9883514002357896
+  },
+  "ruler_mean_m": [
+   2.951807646598923,
+   2.951809488170768
+  ]
+ },
+ "largest_abs_z": 3.347308473801804,
+ "chi2": 26.6451347076521,
+ "n_checks": 22
+}

@@ -1,0 +1,126 @@
+{
+ "lane": "PROBE-0008",
+ "agent": "B",
+ "kind": "retrospective measurement comparison score",
+ "unit": "parts in 1e9 of 6.62607e-34 J s",
+ "values_ppb": {
+  "NRC-17": {
+   "h": 41.04997381554979,
+   "u": 9.055141282841866
+  },
+  "IAC-17": {
+   "h": 67.1589645144105,
+   "u": 11.620764646313727
+  },
+  "NIST-17": {
+   "h": 52.217981397721424,
+   "u": 13.280873881501403
+  },
+  "IAC-15": {
+   "h": 59.613013445375614,
+   "u": 19.61947277949071
+  },
+  "NMIJ-17": {
+   "h": 53.42533356876701,
+   "u": 24.14704342091164
+  },
+  "IAC-11": {
+   "h": 49.35051999148817,
+   "u": 30.18380427613955
+  },
+  "LNE-17": {
+   "h": 76.96870090415585,
+   "u": 57.349228124665146
+  },
+  "NIST-15": {
+   "h": 37.578836323793745,
+   "u": 57.349228124665146
+  },
+  "NIST-98": {
+   "h": -23.241529292627455,
+   "u": 87.5330324008047
+  }
+ },
+ "control_silicon": {
+  "NMIJ-17_minus_IAC-17_ppb": -13.73363094564349,
+  "z": -0.5592428542928146,
+  "limit": 2.575829,
+  "inside": true
+ },
+ "candidate_common_h": {
+  "Q": 3.3477106917958745,
+  "limit_99": 11.344867,
+  "inside": true,
+  "residual_ppb": {
+   "NIST-17": -14.940983116689075,
+   "NRC-17": -26.10899069886071,
+   "LNE-17": 9.809736389745353
+  },
+  "prediction_ppb_from_6.62607e-34": 67.1589645144105,
+  "common_sd_ppb": 11.620764646313727,
+  "each": {
+   "NIST-17": {
+    "residual_ppb": -14.940983116689075,
+    "z_independent": -0.8466487815452374,
+    "smallest_abs_z_over_any_correlation": 0.5999999999999999
+   },
+   "NRC-17": {
+    "residual_ppb": -26.10899069886071,
+    "z_independent": -1.7722396129984777,
+    "smallest_abs_z_over_any_correlation": 1.262773722627737
+   },
+   "LNE-17": {
+    "residual_ppb": 9.809736389745353,
+    "z_independent": 0.16764552777489808,
+    "smallest_abs_z_over_any_correlation": 0.1422319474835886
+   }
+  }
+ },
+ "rival_class_offset": {
+  "Q": 0.7960680686354489,
+  "limit_99": 11.344867,
+  "inside": true,
+  "residual_ppb": {
+   "NIST-17": 7.093194004892794,
+   "NRC-17": -4.074813577278839,
+   "LNE-17": 31.843913511327223
+  },
+  "prediction_ppb_from_6.62607e-34": 45.12478739282863,
+  "common_sd_ppb": 60.58659855576984,
+  "calibration": {
+   "NIST-15_minus_IAC-15_ppb": -22.03417712158187,
+   "sd_ppb": 60.61235582486512,
+   "z_against_zero": -0.3635261626399736
+  }
+ },
+ "kibble_self_consistency": {
+  "weighted_mean_ppb": 45.1358860763971,
+  "sd_ppb": 7.418741820121901,
+  "Q": 0.7960680355736538,
+  "limit_99": 9.21034,
+  "inside": true
+ },
+ "reported": {
+  "silicon_2017_weighted_mean_ppb": 65.39367285270133,
+  "silicon_2017_sd_ppb": 11.183836962225628,
+  "kibble_minus_silicon_ppb": -20.25778677630423,
+  "kibble_minus_silicon_z": -1.5094402340429887,
+  "candidate_with_expansion_1.7": {
+   "Q": 1.1583774020054929,
+   "limit_99": 11.344867,
+   "inside": true
+  },
+  "NIST-17_minus_NRC-17": {
+   "ppb": 11.168007582171633,
+   "z": 0.6947820837245287
+  },
+  "rival_class_offset_inside": true,
+  "candidate_and_rival_separated": false,
+  "kibble_balances_agree_with_each_other": true
+ },
+ "checks": {
+  "K1_silicon_control_inside": true,
+  "K2_candidate_common_h_inside": true
+ },
+ "verdict": "PASS: one Planck constant carries from silicon atom counting to three Kibble balances; a class offset carried from the 2015 pair is inside its own region"
+}

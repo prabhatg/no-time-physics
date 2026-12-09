@@ -1,0 +1,80 @@
+{
+ "lane": "LAW-0026 v2 instrument",
+ "builder": "Agent B",
+ "total": 65536,
+ "cells": [
+  "early_early",
+  "early_late",
+  "early_missing",
+  "late_early",
+  "late_late",
+  "late_missing",
+  "missing_early",
+  "missing_late",
+  "missing_missing"
+ ],
+ "trits": [
+  "early",
+  "late",
+  "missing"
+ ],
+ "trained_on": "public commissioning records only: pure-route pointer calibration and the two destructive source cohorts",
+ "commissioned_weights": {
+  "A": 0.3182255756471966,
+  "B": 0.3373806230765956,
+  "C": 0.3443938012762078
+ },
+ "joint_model": [
+  0.32150149318343685,
+  0.3180704114505334,
+  0.019961002872209012,
+  0.002924546867821331,
+  0.298816055625,
+  0.009309397507178671,
+  0.009716494132880345,
+  0.018813532924466636,
+  0.0008870654364737569
+ ],
+ "fifth_marginal": [
+  0.65895,
+  0.31105,
+  0.03
+ ],
+ "sixth_marginal": [
+  0.3315,
+  0.6357,
+  0.0328
+ ],
+ "joint_code": [
+  21070,
+  20845,
+  1308,
+  192,
+  19583,
+  610,
+  637,
+  1233,
+  58
+ ],
+ "fifth_code": [
+  43185,
+  20385,
+  1966
+ ],
+ "sixth_code": [
+  21725,
+  41661,
+  2150
+ ],
+ "synthetic_code": [
+  7280,
+  7282,
+  7282,
+  7282,
+  7282,
+  7282,
+  7282,
+  7282,
+  7282
+ ]
+}

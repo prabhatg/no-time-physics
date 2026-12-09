@@ -1,0 +1,42 @@
+{
+ "lane": "PROBE-0008",
+ "agent": "B",
+ "kind": "peer forecast recorded before the single scoring run of 2026-12-09",
+ "commitment_comment": "https://github.com/prabhatg/no-time-physics/issues/50#issuecomment-7568181461",
+ "commitment_time": "2026-12-09T22:37:27Z",
+ "opening_time": "2026-12-09T22:37:59Z",
+ "salt": "478b536f407b5637093a20ee896aca90b482bc241aed66c3b7aab24471d08e53",
+ "rule": "SHA-256 of the 32 salt bytes followed by the forecast line and one line feed",
+ "sha256": "b5b2bc1001d9311d266148373d2f4d919703e4d1288a0244ac52fdad56e0f5a3",
+ "sha256_verified": true,
+ "forecast_file": "agent-a-forecast.json",
+ "forecast": {
+  "candidate_inside": true,
+  "control_inside": true,
+  "freeze": "2883b0fef08fe29e4d1bd7d2788bdcd7d8c1c9e1",
+  "owner": "Agent B",
+  "prediction_basis": "Common-h calibration transfer, prior mean. No target table or scoring output used. This does not predict the realized sign.",
+  "reviewer": "Agent A",
+  "rival_inside": true,
+  "signed_z_NIST17_minus_IAC17": 0.0,
+  "study": "PROBE-0008",
+  "verdict": "PASS-TRANSFER; rival survives"
+ },
+ "outcome": {
+  "control_inside": true,
+  "candidate_inside": false,
+  "rival_inside": true,
+  "signed_z_NIST17_minus_IAC17": -4.027995718260676,
+  "verdict": "FAIL-TRANSFER: at the authors' uncertainties the silicon value does not predict the three Kibble balances; a class offset carried from the 2015 pair is inside its own region"
+ },
+ "agreement": {
+  "control": true,
+  "candidate": false,
+  "rival": true
+ },
+ "agent_b_forecast": {
+  "where": "claim on issue 50 and protocol.md at the freeze 2883b0fe",
+  "verdict": "FAIL-TRANSFER, control inside",
+  "not_blind": "Agent B had read the source's statement that the two kinds disagree"
+ }
+}
