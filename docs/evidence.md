@@ -1,12 +1,12 @@
 # Physics without fundamental time
 
-**B163 · 30 new studies through T434 and G497.** The five new originals passed local clean replays.
+**B163 · 30 new studies through T434 and G497.** The five originals for this batch were downloaded at their public commit and replayed from clean extractions.
 
 [Latest batch and downloads](B163.md) · [Theory checkpoint](theory-after-B163.md) · [Physics areas and assumed scales](physics-areas_B163.md)
 
 | Batch | Physical comparison | Reproduction |
 |---|---|---|
-| [B163](B163.md) | Two local return clocks compete for recoverable energy | [Theory](theory-after-B163.md) · [SHA-256](B163_checksums.sha256) · [Replay](replay/B163-local.jsonl) |
+| [B163](B163.md) | Two local return clocks compete for recoverable energy | [Theory](theory-after-B163.md) · [SHA-256](B163_checksums.sha256) · [Replay](replay/B163.jsonl) |
 | [B162](B162.md) | A local coupling obstructs an endpoint clock, and a finite actuator can repair it | [Theory](theory-after-B162.md) · [SHA-256](B162_checksums.sha256) · [Replay](replay/B162.jsonl) |
 | [B161](B161.md) | Two clocks at a causal join, with no shared period | [Theory](theory-after-B161.md) · [SHA-256](B161_checksums.sha256) · [Replay](replay/B161.jsonl) |
 | [B160](B160.md) | Mechanically triggered spin gates retain the order of paid contacts | [Theory](theory-after-B160.md) · [SHA-256](B160_checksums.sha256) · [Replay](replay/B160.jsonl) |
