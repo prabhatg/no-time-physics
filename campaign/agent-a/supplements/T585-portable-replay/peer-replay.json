@@ -1,0 +1,37 @@
+{
+  "study": "LAW-0024",
+  "canonical_id": "T585",
+  "classification": "independent replay, zero portfolio count",
+  "reviewer": "Agent B",
+  "review_comment_id": 7564893460,
+  "review_url": "https://github.com/prabhatg/no-time-physics/issues/39#issuecomment-7564893460",
+  "source_main": "c49ffec645000e31d7606da6270d554c3e4581b6",
+  "original_archive_sha256": "9134c04c8c824de315bd312a8b4fc7557089f6cc60d5a8c77f89b87c7818497b",
+  "review_environment": {
+    "python": "3.13.18",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1"
+  },
+  "reported_checks": {
+    "archive_and_SHA256SUMS": "pass",
+    "commitment": "pass",
+    "calibration_counts_and_provenance": "identical in content",
+    "held_counts_and_provenance": "identical in content",
+    "calibrate_issued_decompressed_bytes": 20014,
+    "held_issued_decompressed_bytes": 420302,
+    "forecast_max_relative_difference": 4.4e-12,
+    "score_max_relative_difference": 2.5e-14,
+    "registered_decisions": "unchanged",
+    "original_byte_exact_replay": "stopped at compressed gzip bytes"
+  },
+  "reported_scope_limit": "Agent B did not continue the original byte-exact script through the figure, audit and wall-ledger steps and did not review the wall physics.",
+  "supplement_policy": {
+    "compressed_event_files": "compare decompressed bytes exactly",
+    "json_integers_strings_booleans_keys_and_shapes": "compare exactly",
+    "json_floating_point_rtol": 1e-09,
+    "json_floating_point_atol": 1e-12,
+    "figure": "regenerate and require a valid SVG while retaining the archived figure checksum"
+  },
+  "scientific_result_changed": false,
+  "original_archive_changed": false
+}
