@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · through T224 and G287 · 8 December 2026 (Eastern)**
+**Project research index · through T244 and G307 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -10,7 +10,121 @@ Project instructions for recovering experiments, preserving new results, and res
 
 ## Current handoff for the next run
 
-[Batch 79](B79.md). Require invariance when two site references choose different time-dependent phase conventions.
+[Batch 87](B87.md). Make the ordered event recorder a finite reversible subsystem. Charge its memory writes and reset, observe what order survives actual capture, and freeze both individual clock bounds and a second rod or radar readout at equal total energy.
+
+[Theory through B87](theory-after-B87.md) · [Transfer and event-order supplement](theory/B87-event-return/README.md)
+
+## B87 · Gravitational lens delay, absolute flux and thermal cosmic clocks
+
+At z=6.34 the adiabatic prediction of about 20.01 K is inside the water-line interval, as is the mild exponent 0.94. Constant present-day temperature falls outside. This thermal reading does not independently measure cosmic age.
+
+| Experiment | Primary model | Readings within threshold | Archive |
+|---|---|---:|---|
+| [T243 · Differential arrival time under a mass sheet](../experiments/T243/result.md) | mass sheet | 6/6 | [ZIP](../project/T243_experiment.zip) |
+| [T244 · A lens-clock degeneracy at rescaled distance](../experiments/T244/result.md) | mass sheet | 6/6 | [ZIP](../project/T244_experiment.zip) |
+| [G305 · Separation of the two lensed images](../experiments/G305/result.md) | mass sheet | 6/6 | [ZIP](../project/G305_experiment.zip) |
+| [G306 · A standard-candle magnification test](../experiments/G306/result.md) | mass sheet | 6/6 | [ZIP](../project/G306_experiment.zip) |
+| [G307 · A water-line thermometer at redshift 6.34](../experiments/G307/result.md) | adiabatic | 1/1 | [ZIP](../project/G307_experiment.zip) |
+
+[Archive checksums](B87_checksums.sha256) · [Verified archive replays](replay/B87.jsonl)
+
+## B86 · S2 spectroscopy and pericenter geometry
+
+A second, ideal light-delay coefficient depends on 1+γ. Its predicted separation is a prospective discriminator; no new S2 light-delay datum is scored here.
+
+| Experiment | Primary model | Readings within threshold | Archive |
+|---|---|---:|---|
+| [T240 · Measured relativistic redshift scale of S2](../experiments/T240/result.md) | metric | 1/1 | [ZIP](../project/T240_experiment.zip) |
+| [T241 · Measured pericenter advance scale of S2](../experiments/T241/result.md) | metric | 1/1 | [ZIP](../project/T241_experiment.zip) |
+| [T242 · Matched spectroscopic redshift at pericenter](../experiments/T242/result.md) | metric | 4/4 | [ZIP](../project/T242_experiment.zip) |
+| [G303 · Distinguishing equal clock shifts by orbital precession](../experiments/G303/result.md) | metric | 4/4 | [ZIP](../project/G303_experiment.zip) |
+| [G304 · A separate light-delay coefficient](../experiments/G304/result.md) | metric | 4/4 | [ZIP](../project/G304_experiment.zip) |
+
+[Archive checksums](B86_checksums.sha256) · [Verified archive replays](replay/B86.jsonl)
+
+## B85 · Two-way light records during a passing plane wave
+
+Scaling a short-arm response in proportion to length misses the residual phase accumulated by a different light path on fourteen of sixteen settings.
+
+| Experiment | Primary model | Readings within threshold | Archive |
+|---|---|---:|---|
+| [T238 · Phase of a finite-arm round trip](../experiments/T238/result.md) | finite arm | 16/16 | [ZIP](../project/T238_experiment.zip) |
+| [T239 · Timing between consecutive returned pulses](../experiments/T239/result.md) | finite arm | 16/16 | [ZIP](../project/T239_experiment.zip) |
+| [G300 · Differential radar lengths](../experiments/G300/result.md) | finite arm | 16/16 | [ZIP](../project/G300_experiment.zip) |
+| [G301 · Polarization on a diagonal arm](../experiments/G301/result.md) | finite arm | 16/16 | [ZIP](../project/G301_experiment.zip) |
+| [G302 · Porting a strain calibration to an unequal arm](../experiments/G302/result.md) | finite arm | 16/16 | [ZIP](../project/G302_experiment.zip) |
+
+[Archive checksums](B85_checksums.sha256) · [Verified archive replays](replay/B85.jsonl)
+
+## B84 · Quantum work fluctuations and dissipated heat
+
+At fixed final bath temperature, the rotated population changes the signed energy eventually released to the bath. Four zero-angle preparations remain common controls.
+
+| Experiment | Primary model | Readings within threshold | Archive |
+|---|---|---:|---|
+| [T235 · Interferometric work characteristic function](../experiments/T235/result.md) | full work | 16/16 | [ZIP](../project/T235_experiment.zip) |
+| [T236 · Negative-work events on a thermal input](../experiments/T236/result.md) | full work | 8/8 | [ZIP](../project/T236_experiment.zip) |
+| [T237 · Exponential work average under a quench](../experiments/T237/result.md) | full work | 8/8 | [ZIP](../project/T237_experiment.zip) |
+| [G298 · Work paid to change the gap and axis](../experiments/G298/result.md) | full work | 8/8 | [ZIP](../project/G298_experiment.zip) |
+| [G299 · Heat released in final thermal relaxation](../experiments/G299/result.md) | full work | 8/8 | [ZIP](../project/G299_experiment.zip) |
+
+[Archive checksums](B84_checksums.sha256) · [Verified archive replays](replay/B84.jsonl)
+
+## B83 · Three-flavor transport with a complex mixing phase
+
+The signed neutrino–antineutrino contrast differs on all CP-even rival cases. In matter a nonzero asymmetry can also arise from the sign of the potential.
+
+| Experiment | Primary model | Readings within threshold | Archive |
+|---|---|---:|---|
+| [T233 · Electron appearance on a muon source](../experiments/T233/result.md) | three flavor | 12/12 | [ZIP](../project/T233_experiment.zip) |
+| [T234 · Antineutrino versus neutrino appearance](../experiments/T234/result.md) | three flavor | 12/12 | [ZIP](../project/T234_experiment.zip) |
+| [G295 · Muon survival in a matter potential](../experiments/G295/result.md) | three flavor | 12/12 | [ZIP](../project/G295_experiment.zip) |
+| [G296 · A tau-flavor appearance asymmetry](../experiments/G296/result.md) | three flavor | 12/12 | [ZIP](../project/G296_experiment.zip) |
+| [G297 · Reactor mixing transfer from RENO to Daya Bay](../experiments/G297/result.md) | RENO transfer | 1/1 | [ZIP](../project/G297_experiment.zip) |
+
+[Archive checksums](B83_checksums.sha256) · [Verified archive replays](replay/B83.jsonl)
+
+## B82 · An SU(2) gauge plaquette in two representations
+
+The traced fundamental holonomy distinguishes spectra even with the same magnetic drive. The supplement separately matches the first excitation gap before repeating the comparison.
+
+| Experiment | Primary model | Readings within threshold | Archive |
+|---|---|---:|---|
+| [T230 · Vacuum coherence of a compact non-Abelian rotor](../experiments/T230/result.md) | characters | 24/24 | [ZIP](../project/T230_experiment.zip) |
+| [T231 · Occupation of the first half-integer flux](../experiments/T231/result.md) | characters | 12/12 | [ZIP](../project/T231_experiment.zip) |
+| [T232 · Center parity after a local magnetic exchange](../experiments/T232/result.md) | characters | 12/12 | [ZIP](../project/T232_experiment.zip) |
+| [G293 · Electric energy from the quadratic Casimir](../experiments/G293/result.md) | characters | 12/12 | [ZIP](../project/G293_experiment.zip) |
+| [G294 · A Wilson-loop character readout](../experiments/G294/result.md) | characters | 12/12 | [ZIP](../project/G294_experiment.zip) |
+
+[Archive checksums](B82_checksums.sha256) · [Verified archive replays](replay/B82.jsonl)
+
+## B81 · Which quantum correlations survive every missed read?
+
+Keeping a classical outcome on each missed detection changes four of six issued-trial CHSH expectations relative to retaining only coincidences.
+
+| Experiment | Primary model | Readings within threshold | Archive |
+|---|---|---:|---|
+| [T228 · Two separated material spin analyses](../experiments/T228/result.md) | joint | 12/12 | [ZIP](../project/T228_experiment.zip) |
+| [T229 · Bell combination per original preparation](../experiments/T229/result.md) | joint | 6/6 | [ZIP](../project/T229_experiment.zip) |
+| [G290 · Conditional correlations of coincident spins](../experiments/G290/result.md) | joint | 6/6 | [ZIP](../project/G290_experiment.zip) |
+| [G291 · Absolute two-detector coincidence rate](../experiments/G291/result.md) | joint | 6/6 | [ZIP](../project/G291_experiment.zip) |
+| [G292 · Event-ready Delft Bell trials](../experiments/G292/result.md) | local bound | 1/1 | [ZIP](../project/G292_experiment.zip) |
+
+[Archive checksums](B81_checksums.sha256) · [Verified archive replays](replay/B81.jsonl)
+
+## B80 · Electromagnetic circulation and a moving gauge reference
+
+Even a gauge-invariant distance readout can change under inconsistent evolution in a moving gauge. The graph-to-rod conversion was fixed independently.
+
+| Experiment | Primary model | Readings within threshold | Archive |
+|---|---|---:|---|
+| [T225 · Complex return in a four-link gauge ring](../experiments/T225/result.md) | covariant | 48/48 | [ZIP](../project/T225_experiment.zip) |
+| [T226 · Interference at the opposite node](../experiments/T226/result.md) | covariant | 24/24 | [ZIP](../project/T226_experiment.zip) |
+| [T227 · Phase carried along a calibrated link](../experiments/T227/result.md) | covariant | 24/24 | [ZIP](../project/T227_experiment.zip) |
+| [G288 · Signed probability current through a link](../experiments/G288/result.md) | covariant | 24/24 | [ZIP](../project/G288_experiment.zip) |
+| [G289 · Independent graph-distance measurement](../experiments/G289/result.md) | covariant | 24/24 | [ZIP](../project/G289_experiment.zip) |
+
+[Archive checksums](B80_checksums.sha256) · [Verified archive replays](replay/B80.jsonl)
 
 ## B79 · A stationary dwell splits clocks with identical coasting calibration
 

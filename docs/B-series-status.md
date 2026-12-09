@@ -2,7 +2,7 @@
 
 B numbers identify five-experiment publication batches in this repository. A T or G number identifies an individual experiment, its protocol, its simulated readings and its archive. B1 grouped T27, G91, T28, G92 and G93. B2 grouped T29, G94, T30, G95 and T31. A forecast produced in T28 carried over to a different instrument in G93. Grouping the runs preserved both the shared prediction and the separate tests. [B1 results](B1_T27-G93.md) · [B1 forecast history](B1_T27-G93_history.md) · [B2 results](B2_T29-T31.md) · [B2 forecast history](B2_T29-T31_history.md)
 
-The B1–B79 checksum lists cover 395 distinct experiments, T27–T224 and G91–G287. The 170 earlier B1–B34 archive digests were rechecked at the B34 checkpoint. B35 onward includes a per-archive record of fresh extraction, history verification and output regeneration. From the repository root, `sha256sum --quiet -c docs/B*_checksums.sha256` checks the complete archive series. [First batch](B1_T27-G93.md) · [Latest batch](B79.md) · [Live index](evidence.md)
+The B1–B87 checksum lists cover 435 distinct experiments, T27–T244 and G91–G307. The 170 earlier B1–B34 archive digests were rechecked at the B34 checkpoint. B35 onward includes a per-archive record of fresh extraction, history verification and output regeneration. From the repository root, `sha256sum --quiet -c docs/B*_checksums.sha256` checks the complete archive series. [First batch](B1_T27-G93.md) · [Latest batch](B87.md) · [Live index](evidence.md)
 
 | Batches | Questions developed | Selected handoffs |
 |---|---|---|
@@ -57,6 +57,14 @@ The B1–B79 checksum lists cover 395 distinct experiments, T27–T224 and G91�
 | B77 | Expansion clocks, spatial curvature and astronomical rulers | [Results](B77.md) · [Replays](replay/B77.jsonl) |
 | B78 | A powered coherence analyzer writes a return record | [Results](B78.md) · [Replays](replay/B78.jsonl) |
 | B79 | A stationary dwell splits clocks with identical coasting calibration | [Results](B79.md) · [Replays](replay/B79.jsonl) |
+| B80 | Electromagnetic circulation and a moving gauge reference | [Results](B80.md) · [Replays](replay/B80.jsonl) |
+| B81 | Which quantum correlations survive every missed read? | [Results](B81.md) · [Replays](replay/B81.jsonl) |
+| B82 | An SU(2) gauge plaquette in two representations | [Results](B82.md) · [Replays](replay/B82.jsonl) |
+| B83 | Three-flavor transport with a complex mixing phase | [Results](B83.md) · [Replays](replay/B83.jsonl) |
+| B84 | Quantum work fluctuations and dissipated heat | [Results](B84.md) · [Replays](replay/B84.jsonl) |
+| B85 | Two-way light records during a passing plane wave | [Results](B85.md) · [Replays](replay/B85.jsonl) |
+| B86 | S2 spectroscopy and pericenter geometry | [Results](B86.md) · [Replays](replay/B86.jsonl) |
+| B87 | Gravitational lens delay, absolute flux and thermal cosmic clocks | [Results](B87.md) · [Replays](replay/B87.jsonl) |
 
 ## Earlier labels that matter for continuity
 

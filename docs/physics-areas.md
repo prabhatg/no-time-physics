@@ -1,5 +1,37 @@
 # Physics areas, measurements and supplied laws
 
+## B87 · Gravitational lens delay, absolute flux and thermal cosmic clocks
+
+At z=6.34 the adiabatic prediction of about 20.01 K is inside the water-line interval, as is the mild exponent 0.94. Constant present-day temperature falls outside. This thermal reading does not independently measure cosmic age. [Evidence](B87.md)
+
+## B86 · S2 spectroscopy and pericenter geometry
+
+A second, ideal light-delay coefficient depends on 1+γ. Its predicted separation is a prospective discriminator; no new S2 light-delay datum is scored here. [Evidence](B86.md)
+
+## B85 · Two-way light records during a passing plane wave
+
+Scaling a short-arm response in proportion to length misses the residual phase accumulated by a different light path on fourteen of sixteen settings. [Evidence](B85.md)
+
+## B84 · Quantum work fluctuations and dissipated heat
+
+At fixed final bath temperature, the rotated population changes the signed energy eventually released to the bath. Four zero-angle preparations remain common controls. [Evidence](B84.md)
+
+## B83 · Three-flavor transport with a complex mixing phase
+
+The signed neutrino–antineutrino contrast differs on all CP-even rival cases. In matter a nonzero asymmetry can also arise from the sign of the potential. [Evidence](B83.md)
+
+## B82 · An SU(2) gauge plaquette in two representations
+
+The traced fundamental holonomy distinguishes spectra even with the same magnetic drive. The supplement separately matches the first excitation gap before repeating the comparison. [Evidence](B82.md)
+
+## B81 · Which quantum correlations survive every missed read?
+
+Keeping a classical outcome on each missed detection changes four of six issued-trial CHSH expectations relative to retaining only coincidences. [Evidence](B81.md)
+
+## B80 · Electromagnetic circulation and a moving gauge reference
+
+Even a gauge-invariant distance readout can change under inconsistent evolution in a moving gauge. The graph-to-rod conversion was fixed independently. [Evidence](B80.md)
+
 ## B79 · A stationary dwell splits clocks with identical coasting calibration
 
 A fully calibrated boost identity fits the stored-lithium reference window. Omitting dilation yields sqrt(1−0.338²), far outside the stated ±2.3×10⁻⁹ test window. The laboratory bound is used as published. [Evidence](B79.md)
