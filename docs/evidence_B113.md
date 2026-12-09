@@ -1,0 +1,10 @@
+# Evidence through B113
+
+- [B113 · A dynamically driven SU(3) plaquette in a four-character truncation](B113.md)
+- [B112 · A returning charge excites two electrical normal modes](B112.md)
+- [B111 · Repeated weak clock measurements on a revisited guide](B111.md)
+- [B110 · Reunion clocks and a light signal after finite-target recoil](B110.md)
+- [B109 · Can a returned sound pulse read the length of a loaded material rod?](B109.md)
+- [B108 · Which paid record predicts both quadratures of a returning clock?](B108.md)
+
+[Earlier evidence through B107](evidence_B107.md)

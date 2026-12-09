@@ -1,20 +1,20 @@
 # Physics without fundamental time
 
-**Current checkpoint B107 · T294 and G357.** All 50 original archives in B98–B107 replayed. An empty-site phase calibration survives an aligned clock and a small occupied-site tilt. At larger tilt two funded returns with the same counters and rod mark require incompatible spin predictions. The rod mark itself is exactly recoverable on the tested funded grid.
+**Current checkpoint B117 · T319 and G382.** Fifty simulated observables test what an observer can predict when retaining a local record costs energy tokens. A paid count resolves the B107 counterexample. On longer returns the same count and rod mark can still hide a 0.16543 spin-z separation. An ordered ten-contact prefix meets the 0.01 target for both quadratures on all its funded returns in this grid, at a cost in readout coverage on four preparations relative to the count reader.
 
-[Theory and counterexample](theory-after-B107.md) · [Physics areas](physics-areas.md) · [Download all 50 original archives and replay logs](../project/B98-B107-handoff.zip) · [Download checksum](B98-B107_download.sha256) · [B-series status](B-series-status.md)
+[Theory through B117](theory-after-B117.md) · [Clock paths and coverage](theory/B108-clock-transfer/README.md) · [Clock symmetry](theory/B108-clock-transfer/symmetry.md) · [Physics areas and supplied laws](physics-areas.md) · [All 50 archives and replay logs](../project/B108-B117.zip) · [Download SHA-256](B108-B117_download.sha256)
 
-- [B107 · Cosmic clocks after conversion between dust and radiation](B107.md)
-- [B106 · Clock and ranging probes of redistributed gravitating material](B106.md)
-- [B105 · Quantum interference with local tags that remember a visit](B105.md)
-- [B104 · Statistical matter, transport and the cost of restoring a specimen](B104.md)
-- [B103 · Weak flavor as a probe of a depleted medium](B103.md)
-- [B102 · A changing material changes the closed color transporter](B102.md)
-- [B101 · Charge transport, Gauss balance and electrical work](B101.md)
-- [B100 · Relativistic clock transfer with an exchanged rest excitation](B100.md)
-- [B99 · When can one scalar phase serve two clock materials?](B99.md)
-- [B98 · Two clocks on an excitation-conserving carrier](B98.md)
+- [B117 · A moving clock and a narrow light beam through anisotropic expansion](B117.md)
+- [B116 · A compact shell changes internal clock and radar readings at fixed exterior mass](B116.md)
+- [B115 · Work, heat and relaxation of a driven two-level thermometer](B115.md)
+- [B114 · Three-flavor appearance under reversal of an occupied profile](B114.md)
+- [B113 · A dynamically driven SU(3) plaquette in a four-character truncation](B113.md)
+- [B112 · A returning charge excites two electrical normal modes](B112.md)
+- [B111 · Repeated weak clock measurements on a revisited guide](B111.md)
+- [B110 · Reunion clocks and a light signal after finite-target recoil](B110.md)
+- [B109 · Can a returned sound pulse read the length of a loaded material rod?](B109.md)
+- [B108 · Which paid record predicts both quadratures of a returning clock?](B108.md)
 
-[Earlier evidence through B97](evidence_B97.md) · [B107 snapshot](evidence_B107.md)
+[Earlier evidence through B107](evidence_B107.md) · [B117 snapshot](evidence_B117.md) · [Batch history](B-series-status.md)
 
-**Next comparison, B108.** Test whether a paid count of encounters with occupied sites suffices to predict both spin quadratures on held-out revisits, or whether their order must also be measured. Keep the 0.01 individual threshold and the separately read rod. Next unused identifiers are T295 and G358. [Proposed test](theory-after-B107.md#b108)
+**B118, proposed.** Reverse the occupied-site tilt and test a third spin analyzer for the predicted first-order, order-sensitive response. Keep paired y,z readouts, the deformed ruler and the per-launch accounting. T320 and G383 are the next unused identifiers. [Specific falsification test](theory-after-B117.md#b118)

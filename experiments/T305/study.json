@@ -1,0 +1,10 @@
+{
+  "batch": 112,
+  "id": "T305",
+  "channel": 0,
+  "title": "Home voltage of the driven line",
+  "unit": "voltage",
+  "question": "Does the local record fix the signed home voltage after the final unit tick?",
+  "group": "A returning charge excites two electrical normal modes",
+  "model": "A charge crossing a bond delivers a signed impulse to a lossless LC-line witness, localized at the departure node. A unit tick follows each impulse. Nodes j=1,…,w have grounded ends at 0 and w+1. Unit inductance, capacitance and node spacing fix angular frequencies ω_m=2sin(mπ/[2(w+1)]) and orthonormal shapes u_m(j)=sqrt(2/(w+1))sin(mπj/(w+1)). Retain m=1,2 only, initially at rest. A calibrated source kicks mode momentum by 0.7 k(y−x)u_m(x), with k the outgoing carrier occupation. The source supplies or absorbs the work of the kick. The line does not act back on the route or debit the reader’s token account. The terminal home and far pickups are projections of mode momentum at j=1,w, i.e. voltages in these normalized units. The home flux pickup projects mode displacement. A separate oscillator starts at zero phase, advances 0.22 rad per supplied tick and acquires 0.15 rad per unit of the post-tick home voltage. Its reading is cos(total phase). Mode energy sums (p²+ω²q²)/2. The forecast superposes retarded impulse responses. The evaluator alternates momentum kicks and exact free phase-space rotations and checks source work against final field energy. With no driven current both voltages and stored field energy vanish, while the oscillator retains its free phase. Moving charge is a classical imposed port drive. This two-mode line omits the other normal modes, radiation into free space and dynamical recoil. Grounded geometry, step duration, clock coupling and the dynamical field law are supplied."
+}

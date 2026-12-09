@@ -1,6 +1,8 @@
 # Physics without fundamental time
 
-**B107 · T294 and G357.** Two returns with the same counters and rod mark separate the spin readings by 0.0390123. The independent rod reading is recoverable on every funded return tested. [Current theory](docs/theory-after-B107.md) · [Live evidence and ten batch reports](docs/evidence.md) · [50-experiment download](project/B98-B107-handoff.zip) · [SHA-256](docs/B98-B107_download.sha256)
+**B117 · T319 and G382.** Two funded returns give identical paid counters and rod marks but split the spin-z reading by 0.16543. A ten-contact ordered record reaches the clock target on every funded read in this grid. Its cost reduces success per launch in four of eight preparations. [Current theory](docs/theory-after-B117.md) · [Evidence and reports](docs/evidence.md) · [50-experiment download](project/B108-B117.zip) · [SHA-256](docs/B108-B117_download.sha256)
+
+[Previous theory through B107](docs/theory-after-B107.md) · [B98–B107 download](project/B98-B107-handoff.zip)
 
 [Previous checkpoint through B97](docs/theory-after-B97.md) · [B88–B97 download](project/B88-B97.zip)
 

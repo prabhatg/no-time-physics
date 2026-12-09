@@ -1,0 +1,10 @@
+{
+  "batch": 115,
+  "id": "G375",
+  "channel": 2,
+  "title": "Heat absorbed from the bath over the route",
+  "unit": "energy",
+  "question": "Does a paid local record resolve bath heat and close the mean first-law ledger?",
+  "group": "Work, heat and relaxation of a driven two-level thermometer",
+  "model": "A passive two-level thermometer starts in Gibbs equilibrium with gap g0=0.60 in energy units and one bath at inverse temperature beta=1.30. Before each local coupling its externally controlled gap jumps to g=0.60+1.15n from the incoming site's occupation n. At fixed gap it relaxes toward f=1/(1+exp(beta*g)) for integrated rate k=0.35+0.55s, with s the swap flag. Rates up and down are k*f and k*(1-f) per contact exposure. A final isolated quench restores g0; the final population is read before further bath relaxation. Work into the probe is the sum of occupied-state gap jumps, including the final quench. Heat into the probe is the sum of g times the occupation change during each relaxation. Temperature, gaps, detailed balance, rate exposures, equilibrium preparation, quench work and a passive probe with external work source are prescribed. The underlying specimen conserves its own excitation; it encodes the gap schedule and supplies no measured heat. The observed heat, work and final excitation are conditional expectations over stochastic thermometer histories given each guide history. Entropy production is the final minus initial binary population entropy minus beta times mean absorbed heat. The fifth channel tests the cyclic Jarzynski residual <exp(-beta W)>-1, evaluated with exponential weights on the thermometer histories, including both boundary quenches. The free-energy difference is zero. Uniform empty exposures leave the Gibbs population unchanged, and a nontrivial cycle can dissipate despite the exponential-work identity. Forecasts use scalar exact relaxation and its two-state weighted update; verification uses exponentiated Markov generators and diagonal quench matrices. All log quantities use natural logarithms. No microphysical time constant or physical bath temperature is derived from the carrier."
+}

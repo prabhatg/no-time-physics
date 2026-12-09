@@ -1,5 +1,71 @@
 # Physics areas, measurements and supplied laws
 
+## B108–B117 · What changes when reading a return costs a physical token?
+
+The finite carrier revisits material that retains its excitation exchanges. Every sector reads the same eight preparations, but each supplies its own response law and scales. In the following results, a physical range or residual is evaluated on histories funded by the occupied-contact counter. A worst midpoint error measures ambiguity between histories with the same visible record, in the named observable’s units. Per-launch probabilities additionally include missed returns and unaffordable reads.
+
+The count reader funds 46.92%–94.55% of launches across the eight preparations. The ordered reader funds 27.68%–94.55%. Both receive the same recorder tokens in each preparation. The count pays for occupied increments. The ordered reader pays per retained contact and stores the first ten occupancy/swap symbols. Both pay for terminal readout. The summaries use the same 0.01 individual-error threshold throughout.
+
+### Clock transfer
+
+The 0.45-radian occupied-site tilt produces up to 0.19126 actual two-quadrature disagreement with the empty-site rule. At tilt 0.03 the maximum is 0.00086649. After adding an occupied-site axis calibration, the count reader still has worst midpoint errors of 0.04931 in y and 0.082714 in z. A retained ten-contact prefix gives 0.0038078 and 0.0030662 on its own funded returns. The independent furthest rod mark has count-reader error 0 guide edges. Each step supplies 0.31 radians and each swap adds 0.26. The spin model supplies a rotation law, a noiseless calibration contact and Born readout. Aligned axes supply the symmetry control. The guide supplies the unit edge and wall.
+
+[B108 model, scores and archives](B108.md) · [T295 histories](../experiments/T295/paths.csv) · [T296 histories](../experiments/T296/paths.csv) · [G359 histories](../experiments/G359/paths.csv)
+
+### Independent material distance
+
+Reading the equilibrium span directly gives 1.463 to 7.305 length units. The signed distance inferred from sound using the empty-specimen calibration, minus the actual span, runs from -0.74298 to 0.15046. The count reader’s worst error on the directly read span is 0.082. The physical endpoint shift from initial loading spans -0.123 to 0.494. Hooke equilibrium with occupation-dependent rest lengths, stiffness and weights supplies the loaded rod. The tip tension is 0.50. Stretched-state density and tension set the acoustic speed. The reference specimen has the same width and mark. The optical witness uses a supplied speed of 3. Its two-way duration is exactly two thirds of the span.
+
+[B109 model, scores and archives](B109.md) · [G360 histories](../experiments/G360/paths.csv) · [G361 histories](../experiments/G361/paths.csv) · [G362 histories](../experiments/G362/paths.csv)
+
+### Relativity and recoil
+
+The material standard accumulates an excess of 0 to 2.6051 radians relative to its empty-carrier proper-time calibration. Recoiling targets carry away 4.5942e-31 to 0.067491 in kinetic energy. From a funded count record the proper duration has worst midpoint error 0.22006. The model supplies a flat metric with light speed one, unit spacing, initial momentum 1.1, rest masses dependent on the exchanged excitation, a conveyor of stationary targets and an external turning impulse. The reference phase rate is 0.7 per proper unit, increasing by 18% on occupied-carrier legs. A calculation using rapidities checks the collision and flight intervals.
+
+[B110 model, scores and archives](B110.md) · [T300 histories](../experiments/T300/paths.csv) · [T302 histories](../experiments/T302/paths.csv) · [G363 histories](../experiments/G363/paths.csv)
+
+### Quantum measurement
+
+The sequence of weak measurements changes the final z polarization by -0.85259 to 1.1102e-16 relative to the unmeasured reference. With all intermediate outcomes summed, the first–last meter correlation spans -0.14463 to 1. The joint probability of an all-bright sequence and a terminal +x click spans 0.00072167 to 0.2347. The second and third readings refer to distinct detector questions. Each contact rotates a +z-prepared clock qubit about y by a signed 0.32 radians plus 0.41 for a swap, then measures x or z according to the incoming occupation. A prescribed contrast of 0.62, Lüders state update and Born probabilities specify the instrument. A one-contact history has unit endpoint autocorrelation. Bloch-component updates and explicit Kraus operations give independent calculations.
+
+[B111 model, scores and archives](B111.md) · [T304 histories](../experiments/T304/paths.csv) · [G366 histories](../experiments/G366/paths.csv) · [G367 histories](../experiments/G367/paths.csv)
+
+### Electromagnetism
+
+The local voltage ranges from -1.0424 to 1.3105, and the far voltage from -1.5005 to 1.0834. The stored field energy ranges from 0 to 5.0316. The count reader’s worst ambiguity about the voltage-coupled clock fringe is 0.086258 in cosine units. Two normal modes of a lossless grounded LC line are retained. Unit spacing, inductance, capacitance and elapsed step fix the propagation scales. Signed charge motion drives a 0.7 impulse coefficient. A free clock advances 0.22 radians per tick and samples home voltage with coupling 0.15. Final field energy equals work from the externally driven port. Zero current leaves an initially unexcited field at rest.
+
+[B112 model, scores and archives](B112.md) · [T305 histories](../experiments/T305/paths.csv) · [T307 histories](../experiments/T307/paths.csv) · [G368 histories](../experiments/G368/paths.csv)
+
+### Strong-interaction model
+
+The octet probability of the driven plaquette ranges from 0.00081187 to 0.53663. Its imaginary normalized loop expectation ranges from -0.057208 to 0.03713, with a worst count-reader midpoint error of 0.028021. This orientation-sensitive quadrature supplies information beyond electric energy, which depends on representation populations. The model truncates the SU(3) character basis to the singlet, fundamental, conjugate fundamental and adjoint. Casimir coefficient 0.40, contact duration 0.65, occupation-dependent loop strength, signed swap phase and ℏ=1 are supplied. A rephased basis checks the propagator. The test covers one driven plaquette without dynamical quarks or a continuum limit.
+
+[B113 model, scores and archives](B113.md) · [T309 histories](../experiments/T309/paths.csv) · [G372 histories](../experiments/G372/paths.csv)
+
+### Weak-interaction model
+
+Reversing the occupied-layer sequence changes electron-to-muon appearance by -0.35769 to 0.24537 in signed probability. Reversing that sequence and the phase while swapping source and detector flavors leaves a reciprocal residual bounded by 7.7716e-16. The phase-odd contrast at fixed matter potential spans -0.53759 to 0.40823. Each contact supplies a unit exposure to a three-flavor Hamiltonian with vacuum phases 0, 0.27 and 1.37, prescribed mixing angles, phase 1.12 rad and matter potential 0.10 + 1.35n for incoming occupation n. The phase-odd diagnostic fixes the material potential. A physical antineutrino comparison also changes its sign. Squared amplitudes supply the detector response.
+
+[B114 model, scores and archives](B114.md) · [T312 histories](../experiments/T312/paths.csv) · [G373 histories](../experiments/G373/paths.csv) · [G374 histories](../experiments/G374/paths.csv)
+
+### Statistical matter
+
+Mean work into the thermometer spans 0 to 0.57123 energy units and absorbed heat spans -0.67661 to 0. Route-conditioned entropy production reaches 0.66204 nats while the cyclic exponential-work residual stays within 2.2204e-16. A funded route specifies a distribution of thermometer transitions. The heat and work tabulated here average over that distribution. A Gibbs-prepared two-level system at inverse temperature 1.30 switches between gaps 0.60 and 1.75. Its externally driven quenches and finite detailed-balance contacts have prescribed integrated relaxation rates of 0.35 or 0.90. The final isolated quench closes the gap cycle. The mean first law and cyclic exponential-work identity provide independent ledger checks.
+
+[B115 model, scores and archives](B115.md) · [T314 histories](../experiments/T314/paths.csv) · [G376 histories](../experiments/G376/paths.csv) · [G377 histories](../experiments/G377/paths.csv)
+
+### Gravity and compact-source astrophysics
+
+The signed interior home-clock shift ranges from -1.6972 to -0.10919 in geometric time. The home-proper radar delay relative to the flat round trip ranges from 0.63239 to 9.3645. The signed excess of radial length on the static slice ranges from 0.52468 to 8.4836. The external clock’s response to redistribution has absolute peak 0 at fixed exterior mass. Each contact prepares an independent static spherical shell whose radius is 5 plus a prescribed excitation centroid. Its ADM mass is 0.8 in units with G=c=1. The model supplies Schwarzschild matching, junction supports, the slice, clocks, emitter and mirror. It tests timing and ranging for hypothetical compact sources, with no measured astronomical data or evolving shell during an echo.
+
+[B116 model, scores and archives](B116.md) · [T315 histories](../experiments/T315/paths.csv) · [T317 histories](../experiments/T317/paths.csv) · [G379 histories](../experiments/G379/paths.csv)
+
+### Cosmology
+
+The moving-clock lag, defined as traveler minus comoving duration, spans -0.52095 to -0.12203 in cosmic time. Axial minus transverse redshift spans 0 to 10.018, even though the mean expansion rate is fixed. The pencil-beam angular diameter distance spans 0.56629 to 3.3555 in emission-frame length. Its worst count-reader error is 0.2737. A prescribed axisymmetric Bianchi I geometry uses c=1, unit initial scale factors, massive-probe momentum 0.8, slab durations 0.48 or 0.59 and directional expansion responses at mean rate 0.14. The empty isotropic limit makes both ray ranges coincide with the angular distance. The calculation supplies cosmic proper time, shear and geodesic propagation. No cosmological parameter is fitted.
+
+[B117 model, scores and archives](B117.md) · [T318 histories](../experiments/T318/paths.csv) · [T319 histories](../experiments/T319/paths.csv) · [G382 histories](../experiments/G382/paths.csv)
+
 ## B98–B107 · When the carrier revisits material it has changed
 
 **[B98 · Two clocks on an excitation-conserving carrier](B98.md).** The rotor’s phase follows from two counts. The spin also responds to which sites were occupied at contact. Two returns with identical counters and rod readings differ in spin y by 0.03901228156. The analyzer scales this split by 0.44, so its worst midpoint error stays below 0.01. The independent rod is exactly recoverable on the funded grid. [Two paths and their readings](theory-after-B107.md#two-returns-to-the-same-rod-mark)
