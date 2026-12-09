@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**B177 · 100 new studies through T469 and G532.** The five new originals passed local clean replays.
+**B177 · 100 new studies through T469 and G532.** The five originals for this batch were downloaded at their public commit and replayed from clean extractions.
 
 [100-study synthesis](B158-B177-synthesis.md) · [Measured optical clock comparison](B158-B177-optical-network.md) · [Next decisive comparison](B178-proposed-test.md)
 
@@ -8,7 +8,7 @@
 
 | Batch | Physical comparison | Reproduction |
 |---|---|---|
-| [B177](B177.md) | A differential free-fall instrument and a pulsar timing constraint | [Theory](theory-after-B177.md) · [SHA-256](B177_checksums.sha256) · [Replay](replay/B177-local.jsonl) |
+| [B177](B177.md) | A differential free-fall instrument and a pulsar timing constraint | [Theory](theory-after-B177.md) · [SHA-256](B177_checksums.sha256) · [Replay](replay/B177.jsonl) |
 | [B176](B176.md) | Dust backreaction on directional expansion and operational instruments | [Theory](theory-after-B176.md) · [SHA-256](B176_checksums.sha256) · [Replay](replay/B176.jsonl) |
 | [B175](B175.md) | Self-binding and photon transfer from a massive moving shell | [Theory](theory-after-B175.md) · [SHA-256](B175_checksums.sha256) · [Replay](replay/B175.jsonl) |
 | [B174](B174.md) | Clock gates and a weighed annulus inside self-gravitating dust | [Theory](theory-after-B174.md) · [SHA-256](B174_checksums.sha256) · [Replay](replay/B174.jsonl) |
