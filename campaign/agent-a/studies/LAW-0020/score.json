@@ -1,0 +1,111 @@
+{
+  "primary": {
+    "interleaved": {
+      "issued_E": [
+        0.68036,
+        0.68206,
+        0.6799,
+        -0.6789
+      ],
+      "issued_S": 2.72122,
+      "double_missing_counts": [
+        46,
+        51,
+        42,
+        36
+      ],
+      "cell_failures": [],
+      "S_in_99pct_region": true,
+      "simultaneous_S_lower": 2.696201533203082
+    },
+    "grouped": {
+      "issued_E": [
+        -0.00076,
+        0.00434,
+        0.00226,
+        0.00278
+      ],
+      "issued_S": 0.00306,
+      "double_missing_counts": [
+        39,
+        44,
+        42,
+        42
+      ],
+      "cell_failures": [],
+      "S_in_99pct_region": true,
+      "simultaneous_S_lower": -0.021958466796918298
+    },
+    "commuting": {
+      "issued_E": [
+        0.00676,
+        -0.00166,
+        -2e-05,
+        -0.00122
+      ],
+      "issued_S": 0.0063,
+      "double_missing_counts": [
+        35,
+        40,
+        35,
+        32
+      ],
+      "cell_failures": [],
+      "S_in_99pct_region": true,
+      "simultaneous_S_lower": -0.0187184667969183
+    },
+    "bypass": {
+      "issued_E": [
+        0.00352,
+        -0.0014,
+        0.00302,
+        -0.00114
+      ],
+      "issued_S": 0.006280000000000001,
+      "double_missing_counts": [
+        42,
+        39,
+        36,
+        32
+      ],
+      "cell_failures": [],
+      "S_in_99pct_region": true,
+      "simultaneous_S_lower": -0.018738466796918297
+    },
+    "midrecord": {
+      "issued_E": [
+        0.00622,
+        -0.00186,
+        0.681,
+        -0.67438
+      ],
+      "issued_S": 1.35974,
+      "double_missing_counts": [
+        53,
+        35,
+        54,
+        40
+      ],
+      "cell_failures": [],
+      "S_in_99pct_region": true,
+      "simultaneous_S_lower": 1.3347215332030817
+    }
+  },
+  "control_readouts": {
+    "K": 672,
+    "delta_observed": 0.005924999999999958,
+    "delta_99pct_upper": 0.015844919231471882,
+    "target_error_observed": 0.004733333333333312,
+    "target_error_99pct_upper": 0.011950709035885895,
+    "equivalence_pass": true,
+    "phase_control_error": 0.004108333333333325,
+    "phase_99pct_radius": 0.00554442622077489,
+    "phase_positive_control_pass": true,
+    "matrix_unit_max_abs_error": 0.0,
+    "matrix_unit_pass": true
+  },
+  "candidate_joint_prediction_pass": true,
+  "trusted_digital_controls_pass": true,
+  "interleaved_exceeds_classical_CHSH": true,
+  "unrestricted_direct_route_CZ_rival": "observationally equivalent for these observables"
+}
