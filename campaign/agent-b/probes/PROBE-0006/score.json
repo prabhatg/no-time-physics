@@ -1,0 +1,96 @@
+{
+ "lane": "PROBE-0006",
+ "agent": "B",
+ "kind": "retrospective measurement comparison; published laboratory values; outcome publicly known before the freeze",
+ "h_over_m_u": {
+  "Rb87": {
+   "value": "3.990312707056948859E-7",
+   "standard_uncertainty": "6.388962270879666451E-17",
+   "relative_standard_uncertainty": "1.601118192962836533E-10"
+  },
+  "Cs133": {
+   "value": "3.990312716358535561E-7",
+   "standard_uncertainty": "1.615631427120743793E-16",
+   "relative_standard_uncertainty": "4.048884240318715149E-10"
+  },
+  "electron": {
+   "value": "3.990312709339383512E-7",
+   "standard_uncertainty": "8.764171949548741985E-17",
+   "relative_standard_uncertainty": "2.196362187112822809E-10"
+  }
+ },
+ "audit": {
+  "Rb87": {
+   "alpha_inverse_recomputed": "1.370359992051918800E+2",
+   "alpha_inverse_published": "1.370359992060000000E+2",
+   "difference": "-8.081200424812306097E-10",
+   "recomputed_standard_uncertainty": "1.103749142644425164E-8",
+   "published_standard_uncertainty": "1.100000000000000000E-8",
+   "tolerance": "2.000000000000000000E-9",
+   "pass": true
+  },
+  "Cs133": {
+   "alpha_inverse_recomputed": "1.370359990454735422E+2",
+   "alpha_inverse_published": "1.370359990460000000E+2",
+   "difference": "-5.264578374481408637E-10",
+   "recomputed_standard_uncertainty": "2.776868803533512101E-8",
+   "published_standard_uncertainty": "2.700000000000000000E-8",
+   "tolerance": "2.000000000000000000E-9",
+   "pass": true
+  }
+ },
+ "forecast": {
+  "h_over_m_Rb87_predicted_from_Cs": "4.591359269602651487E-9",
+  "prediction_standard_uncertainty": "1.890437678131886591E-18",
+  "h_over_m_Rb87_measured": "4.591359258900000000E-9",
+  "measured_standard_uncertainty": "6.500000000000000000E-19",
+  "measured_minus_predicted_relative": "-2.331042041919713676E-9",
+  "z": "-5.353832851241640857E+0",
+  "inside_99": false
+ },
+ "joint": {
+  "weighted_mean": "3.990312708637408675E-7",
+  "weighted_mean_standard_uncertainty": "4.917789298020278261E-17",
+  "chi2": "2.959988489408494319E+1",
+  "degrees_of_freedom": 2,
+  "limit_99": "9.210340371976184000E+0",
+  "inside_99": false,
+  "chi2_with_expansion_factor": "4.735981583053590911E+0",
+  "expansion_factor": "2.500000000000000000E+0",
+  "inside_99_with_expansion_factor": true
+ },
+ "pairs": {
+  "Rb87_vs_Cs133": {
+   "ratio_minus_one": "-2.331042041919713676E-9",
+   "relative_standard_uncertainty": "4.353968656219040598E-10",
+   "z": "-5.353832851609888284E+0",
+   "inside_99": false,
+   "z_with_expansion_factor": "-2.141533140643955314E+0"
+  },
+  "Rb87_vs_electron": {
+   "ratio_minus_one": "-5.719939312184696079E-10",
+   "relative_standard_uncertainty": "2.718011465173684935E-10",
+   "z": "-2.104457389753698651E+0",
+   "inside_99": true,
+   "z_with_expansion_factor": "-8.417829559014794602E-1"
+  },
+  "Cs133_vs_electron": {
+   "ratio_minus_one": "1.759048114801659178E-9",
+   "relative_standard_uncertainty": "4.606242552067821966E-10",
+   "z": "3.818835184050937415E+0",
+   "inside_99": false,
+   "z_with_expansion_factor": "1.527534073620374966E+0"
+  }
+ },
+ "thresholds": {
+  "z_99_two_sided": "2.575829303548900000E+0",
+  "chi2_2_99": "9.210340371976184000E+0"
+ },
+ "checks": {
+  "A_extraction_audit": true,
+  "F_rubidium_forecast_from_caesium_inside_99": false,
+  "J_three_routes_joint_inside_99": false,
+  "P_every_pair_inside_99": false
+ },
+ "verdict": "FAIL-TRANSFER: the three published routes to h/m_u do not agree at their stated uncertainties"
+}
