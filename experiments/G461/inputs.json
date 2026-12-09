@@ -1,0 +1,78 @@
+{
+  "id": "G461",
+  "cases": [
+    {
+      "n1": 1.4,
+      "n2": 1.4,
+      "d1": 2.2,
+      "d2": 2.6,
+      "omega": 1.05,
+      "subdivisions": 1
+    },
+    {
+      "n1": 0.1,
+      "n2": 2.7,
+      "d1": 2.2,
+      "d2": 2.6,
+      "omega": 1.05,
+      "subdivisions": 1
+    },
+    {
+      "n1": 0.1,
+      "n2": 2.7,
+      "d1": 2.2,
+      "d2": 2.6,
+      "omega": 1.05,
+      "subdivisions": 2
+    },
+    {
+      "n1": 0.1,
+      "n2": 2.7,
+      "d1": 2.2,
+      "d2": 2.6,
+      "omega": 1.05,
+      "subdivisions": 3
+    },
+    {
+      "n1": 0.1,
+      "n2": 2.7,
+      "d1": 2.2,
+      "d2": 2.6,
+      "omega": 1.05,
+      "subdivisions": 4
+    },
+    {
+      "n1": 0.1,
+      "n2": 2.7,
+      "d1": 2.2,
+      "d2": 2.6,
+      "omega": 1.05,
+      "subdivisions": 8
+    },
+    {
+      "n1": 0.1,
+      "n2": 2.7,
+      "d1": 2.2,
+      "d2": 2.6,
+      "omega": 1.05,
+      "subdivisions": 16
+    },
+    {
+      "n1": 0.1,
+      "n2": 2.7,
+      "d1": 2.2,
+      "d2": 2.6,
+      "omega": 1.05,
+      "subdivisions": 32
+    }
+  ],
+  "issued_per_profile": 4096,
+  "tolerance": 0.01,
+  "calibration": {
+    "fixture": "unit density and vacuum frequency 1; spectral splitting in a single uniform slab",
+    "datum": 0.8574993319144179,
+    "branch": "positive detuning V > cos(2theta)",
+    "fit": "V=cos(2theta)+sqrt(gap^2-sin^2(2theta)); the vacuum mixing angle 0.36 rad is prescribed.",
+    "rival_fit": "All rival interfaces/order/column rules equal the single-slab dispersive rule. For the differenced readout one uniform profile gives zero on both models."
+  }
+}

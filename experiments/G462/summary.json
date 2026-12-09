@@ -1,0 +1,23 @@
+{
+  "candidate_outside": 0,
+  "id": "G462",
+  "max_candidate_error": 0.0002283922244564196,
+  "max_grid_change": 0.0,
+  "max_independent_error": 6.661338147750939e-16,
+  "max_rival_error": 0.3288161595499872,
+  "rival_outside": 7,
+  "settings": 8,
+  "totals": {
+    "exhausted": 1200,
+    "issued": 65536,
+    "missed_return": 1760,
+    "negative_accepted": 30880,
+    "positive": 31696,
+    "returned": 62576,
+    "vetoed": 0
+  },
+  "worst_rival_case": 5,
+  "worst_rival_forecast": 0.0,
+  "worst_rival_observed": -0.3288161595499872,
+  "worst_rival_signed": 0.3288161595499872
+}

@@ -1,4 +1,4 @@
-# Physics areas through B148
+# Physics areas through B149
 
 The entries describe conditional deductions and simulated measurements. Each linked batch names its observable, admissible instruments, conditions for failure and data sources. The cross-sector program tests whether the same local interaction supplies multiple instrument readings.
 
@@ -31,5 +31,7 @@ The entries describe conditional deductions and simulated measurements. Each lin
 | [B147](B147.md) | Independent distance | Two electronic clocks are equal on firm/soft specimens of spans 3.889973 and 3.559891; clock-only minimax error ≥0.165041 | Independent rest marks, specimen-specific elastic and slope standards | Calibrated length units and given material constitutive laws; zero applied force | Clock-only absolute span identification fails even with the common rest span specified |
 | [B148](B148.md) | Strong-interaction analogue | Four-leg SU(2) singlet recoupling and ordered pair-return probabilities | One crossed-pair pulse area on positive branch | j=1/2 Gauss singlets, chosen exchange Hamiltonians, exposure and ℏ=1 | Reversal and grouping fail. Continuum SU(3) remains open. |
 | [B148](B148.md) | Quantum measurement | An unread pair measurement changes inverse-pulse return | Same bond calibration | Nonselective projective instrument and Born rule | A physically idle unread meter fails. |
+| [B149](B149.md) | Weak-interaction analogue | Two-flavor reversal degeneracy, lifted by an ideal transverse analyzer | Uniform-slab spectral splitting | Two-state Hamiltonian, vacuum mixing, matter profile, coherent transverse readout and ℏ=c=1 | Reversed order survives ordinary appearance, fails transverse readout. |
+| [B149](B149.md) | Quantum matter and measurement | Controlled interface decoherence and fixed-column cell subdivision change flavor appearance | One calibrated density coefficient | Registered meter strength, programmed exposure and cell order | Idle meter fails on six of eight. Uniform medium remains viable on the fine cell grid. |
 
 [Earlier physics-area ledger through B137](physics-areas_B137.md) · [Historical provenance](B137-publication-recovery.md)

@@ -1,0 +1,70 @@
+{
+  "id": "G462",
+  "cases": [
+    {
+      "n1": 1,
+      "n2": 1,
+      "d1": 0.7,
+      "d2": 0.6,
+      "omega": 1
+    },
+    {
+      "n1": 0,
+      "n2": 2,
+      "d1": 0.6,
+      "d2": 1.4,
+      "omega": 1
+    },
+    {
+      "n1": 2,
+      "n2": 0.1,
+      "d1": 1.1,
+      "d2": 2.2,
+      "omega": 1
+    },
+    {
+      "n1": 0.3,
+      "n2": 2.4,
+      "d1": 1.8,
+      "d2": 0.8,
+      "omega": 1.3
+    },
+    {
+      "n1": 2.8,
+      "n2": 0.1,
+      "d1": 1.5,
+      "d2": 2.9,
+      "omega": 0.9
+    },
+    {
+      "n1": 0.2,
+      "n2": 1.7,
+      "d1": 2.4,
+      "d2": 1.6,
+      "omega": 1.1
+    },
+    {
+      "n1": 2.2,
+      "n2": 0.4,
+      "d1": 0.85,
+      "d2": 1.7,
+      "omega": 1.4
+    },
+    {
+      "n1": 0,
+      "n2": 1.4,
+      "d1": 2.4,
+      "d2": 2.7,
+      "omega": 0.7
+    }
+  ],
+  "issued_per_profile": 4096,
+  "tolerance": 0.01,
+  "calibration": {
+    "fixture": "unit density and vacuum frequency 1; spectral splitting in a single uniform slab",
+    "datum": 0.8574993319144179,
+    "branch": "positive detuning V > cos(2theta)",
+    "fit": "V=cos(2theta)+sqrt(gap^2-sin^2(2theta)); the vacuum mixing angle 0.36 rad is prescribed.",
+    "rival_fit": "All rival interfaces/order/column rules equal the single-slab dispersive rule. For the differenced readout one uniform profile gives zero on both models."
+  }
+}

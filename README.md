@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**B148 · A single SU(2) vertex remembers which pair interacted first.** The current series covers T370–T397 and G433–G459. [Results and original downloads](docs/B148.md) · [Evidence and clean replays](docs/evidence.md) · [Theory checkpoint](docs/theory-after-B148.md) · [Assumption ledger](docs/physics-areas.md)
+**B149 · Ordinary flavor counting cannot reconstruct layer order.** The current series covers T370–T399 and G433–G462. [Results and original downloads](docs/B149.md) · [Evidence and clean replays](docs/evidence.md) · [Theory checkpoint](docs/theory-after-B149.md) · [Assumption ledger](docs/physics-areas.md)
 
 **B137 · T369 and G432.** All five published-measurement comparisons have independent recalculations. The largest candidate discrepancy is 1.39 combined standard uncertainties. The 95 original archives from B118–B136 replayed. The five original B137 archives remain outstanding. [Live evidence](docs/evidence.md) · [Theory and next test](docs/theory-after-B137.md) · [Download the available evidence](project/B118-B137-reproducible-evidence.zip) · [SHA-256](docs/B118-B137-reproducible-evidence.sha256)
 

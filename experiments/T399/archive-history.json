@@ -1,0 +1,17 @@
+{
+  "freeze": "4894f332af8ce05f24ef5bc29a0cdf94547fad1d",
+  "head": "685ef780589f34c5c16d37c9c7f8a69352e3b90e",
+  "commits": 5,
+  "changed_since_freeze": [
+    "forecasts.json",
+    "inputs.json",
+    "model.py",
+    "protocol.md",
+    "replay-targets.txt",
+    "replay.sh"
+  ],
+  "executables": [
+    "initial/replay.sh",
+    "replay.sh"
+  ]
+}

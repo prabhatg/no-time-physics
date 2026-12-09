@@ -1,13 +1,14 @@
 # Physics without fundamental time
 
-**B148 · 55 experiments since B137, through T397 and G459.** All five original ZIPs for the latest batch were fetched at their published commit, verified by SHA-256 and replayed from clean extractions.
+**B149 · 60 experiments since B137, through T399 and G462.** The latest five original ZIPs passed their local clean replays. Download verification follows publication.
 
-[Latest findings and original downloads](B148.md) · [Theory and next test](theory-after-B148.md) · [Calibration and assumptions by area](physics-areas_B148.md)
+[Latest findings and original downloads](B149.md) · [Theory and next test](theory-after-B149.md) · [Calibration and assumptions by area](physics-areas_B149.md)
 
 B118–B136 have 95 replayed original archives. B137 has five independent recalculations against published measurements. Its original ZIPs and scoped histories remain outstanding. [B137 evidence and recovery record](B137.md).
 
 | Batch | Tested observable or comparison | Reproduction |
 |---|---|---|
+| [B149](B149.md) | Ordinary flavor counting cannot reconstruct layer order | [Theory](theory-after-B149.md) · [SHA-256](B149_checksums.sha256) · [Local replays](replay/B149-local.jsonl) |
 | [B148](B148.md) | A single SU(2) vertex remembers which pair interacted first | [Theory](theory-after-B148.md) · [SHA-256](B148_checksums.sha256) · [Downloaded replays](replay/B148.jsonl) |
 | [B147](B147.md) | Charge and spin clocks on a molecular bond with an independent ruler | [Theory](theory-after-B147.md) · [SHA-256](B147_checksums.sha256) · [Downloaded replays](replay/B147.jsonl) |
 | [B146](B146.md) | Measuring the missing current and retaining a quantum detector | [Theory](theory-after-B146.md) · [SHA-256](B146_checksums.sha256) · [Downloaded replays](replay/B146.jsonl) |
@@ -22,4 +23,4 @@ B118–B136 have 95 replayed original archives. B137 has five independent recalc
 
 [Earlier evidence and original references through B137](evidence_B137.md) · [Earlier sector results](physics-areas_B137.md)
 
-The next available identifiers are **B149, T398 and G460**.
+The next available identifiers are **B150, T400 and G463**.

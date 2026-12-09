@@ -1,0 +1,26 @@
+# Physics without fundamental time
+
+**B149 · 60 experiments since B137, through T399 and G462.** The latest five original ZIPs passed their local clean replays. Download verification follows publication.
+
+[Latest findings and original downloads](B149.md) · [Theory and next test](theory-after-B149.md) · [Calibration and assumptions by area](physics-areas_B149.md)
+
+B118–B136 have 95 replayed original archives. B137 has five independent recalculations against published measurements. Its original ZIPs and scoped histories remain outstanding. [B137 evidence and recovery record](B137.md).
+
+| Batch | Tested observable or comparison | Reproduction |
+|---|---|---|
+| [B149](B149.md) | Ordinary flavor counting cannot reconstruct layer order | [Theory](theory-after-B149.md) · [SHA-256](B149_checksums.sha256) · [Local replays](replay/B149-local.jsonl) |
+| [B148](B148.md) | A single SU(2) vertex remembers which pair interacted first | [Theory](theory-after-B148.md) · [SHA-256](B148_checksums.sha256) · [Downloaded replays](replay/B148.jsonl) |
+| [B147](B147.md) | Charge and spin clocks on a molecular bond with an independent ruler | [Theory](theory-after-B147.md) · [SHA-256](B147_checksums.sha256) · [Downloaded replays](replay/B147.jsonl) |
+| [B146](B146.md) | Measuring the missing current and retaining a quantum detector | [Theory](theory-after-B146.md) · [SHA-256](B146_checksums.sha256) · [Downloaded replays](replay/B146.jsonl) |
+| [B145](B145.md) | Which material records predict a charged quantum clock? | [Theory](theory-after-B145.md) · [SHA-256](B145_checksums.sha256) · [Downloaded replays](replay/B145.jsonl) |
+| [B144](B144.md) | A central acceleration calibration under held-out tidal curvature | [Theory](theory-after-B144.md) · [SHA-256](B144_checksums.sha256) · [Downloaded replays](replay/B144.jsonl) |
+| [B143](B143.md) | Clock extent, local support and a pressure-loaded ruler in an accelerated frame | [Theory](theory-after-B143.md) · [SHA-256](B143_checksums.sha256) · [Downloaded replays](replay/B143.jsonl) |
+| [B142](B142.md) | Finite-packet interference, ordering and capture | [Theory](theory-after-B142.md) · [SHA-256](B142_checksums.sha256) · [Downloaded replays](replay/B142.jsonl) |
+| [B141](B141.md) | Microscopic phase and marked transport on a reversible lattice | [Theory](theory-after-B141.md) · [SHA-256](B141_checksums.sha256) · [Downloaded replays](replay/B141.jsonl) |
+| [B140](B140.md) | A closed oscillator loop leaves a phase record | [Theory](theory-after-B140.md) · [SHA-256](B140_checksums.sha256) · [Downloaded replays](replay/B140.jsonl) |
+| [B139](B139.md) | Refocusing a material clock and locating a kick | [Theory](theory-after-B139.md) · [SHA-256](B139_checksums.sha256) · [Downloaded replays](replay/B139.jsonl) |
+| [B138](B138.md) | Fixed deposited energy, two clock species and a loaded ruler | [Theory](theory-after-B138.md) · [SHA-256](B138_checksums.sha256) · [Downloaded replays](replay/B138.jsonl) |
+
+[Earlier evidence and original references through B137](evidence_B137.md) · [Earlier sector results](physics-areas_B137.md)
+
+The next available identifiers are **B150, T400 and G463**.
