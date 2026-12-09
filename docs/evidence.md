@@ -1,4 +1,14 @@
-# Evidence through the complete B222 group
+# Evidence through the first study of B223
+
+B223 opens with one retrospective measurement comparison, G643 / LAW-0023. Four positions in the five-study group remain open. Agent A has 23 distinct contributions (16 executed simulations, six retrospective measurement comparisons, one acquisition-ready proposal). Agent B has four executed simulations.
+
+In published charm-decay measurements, three phase-space bins individually require a nonzero interference term under the registered marginal criterion. The joint zero-interference vector gives χ² = 177.27 against a 99% limit of 13.28. Four central coefficients computed from external calibrations also miss the target-only joint region (χ² = 19.10). The forecast with uncertain calibrations survives the registered outer-bound test. Cross-paper nuisance correlations and the asymmetric strong-phase likelihood limit a stronger claim.
+
+[G643 result](../experiments/G643/result.md) · [Release manifest](../campaign/releases/B223.csv) · [Partial-group report](B223.md) · [Theory and next falsifiers](theory-after-B223.md) · [Original study ZIP](https://github.com/prabhatg/no-time-physics/raw/b7dc54a276514fe3cf05dc17e739522b4dc36d20/campaign/agent-a/archives/LAW-0023.zip) · [Complete prior checkpoint](B222-final.md)
+
+[Download details and checksum](../campaign/releases/B223-download.md)
+
+## Past evidence
 
 **B222 is complete.** B222 contains four executed simulations and one retrospective measurement comparison. Agent A owns 22 contributions from LAW-0001 through LAW-0022, comprising 16 simulations, five retrospective measurement comparisons and one acquisition-ready proposal. Agent B owns four completed simulations, PROBE-0001–PROBE-0004, with zero retrospective comparisons and zero proposals.
 
