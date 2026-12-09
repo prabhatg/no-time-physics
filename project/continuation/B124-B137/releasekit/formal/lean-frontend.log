@@ -1,0 +1,72 @@
+[DEBUG:A] lean_main entered, argc=4
+[DEBUG:A] argv[0]=/tmp/physics-lean/package/lean.js
+[DEBUG:A] argv[1]=-j
+[DEBUG:A] argv[2]=2
+[DEBUG:A] argv[3]=ClockRecords.lean
+[DEBUG:C] About to create lean::initializer
+[DEBUG:INIT] lean_initialize() started
+[DEBUG:INIT] save_stack_info() done
+[DEBUG:INIT] initialize_util_module() done
+[DEBUG:INIT] About to initialize_Init...
+[DEBUG:INIT] initialize_Init() done
+[DEBUG:INIT] About to initialize_Std...
+[DEBUG:INIT] initialize_Std() done
+[DEBUG:INIT] About to initialize_Lean...
+[DEBUG:INIT] initialize_Lean() done
+[DEBUG:INIT] initialize_kernel_module() done
+[DEBUG:INIT] lean_initialize() completed successfully
+[DEBUG:C] lean::initializer completed successfully
+[DEBUG:D] About to call init_search_path()
+[DEBUG:D] init_search_path() completed successfully
+[DEBUG:E] lean_enable_initializer_execution completed
+[DEBUG:E] Creating shell options
+[DEBUG:E] Shell options created, processing command line
+[DEBUG:E] getopt_long returned: 106
+[DEBUG:E] getopt_long returned: -1
+[DEBUG:E] About to call io_mark_end_initialization
+[DEBUG:E] Creating scoped_task_manager
+[DEBUG:E] scoped_task_manager created
+[DEBUG:E] About to call run_shell_main with argc=1
+[DEBUG:F] shell_main arg[0]=ClockRecords.lean
+[DEBUG:F] Checking if input file exists: ClockRecords.lean
+[DEBUG:F] Input file exists, size: 1387 bytes
+[DEBUG:F] Input file content (first 200 chars): prelude
+import Init.Prelude
+
+namespace ClockRecords
+
+universe u v w
+
+def advance {State : Type u} {Contact : Type v} (update : State → Contact → State) :
+    List Contact → State → State
+  | .nil, sta
+[DEBUG:G] run_shell_main entered, building args list
+[DEBUG:G] Args list built, preparing arguments...
+[DEBUG:G] Calling args.steal()...
+[DEBUG:G] args.steal() returned: 14742656
+[DEBUG:G] Calling shell_opts.to_obj_arg()...
+[DEBUG:G] shell_opts.to_obj_arg() returned: 14754400
+[DEBUG:G] Now calling lean_shell_main...
+[DEBUG:I] fileName = ClockRecords.lean
+[DEBUG:I] Reading file contents
+[DEBUG:I] contents length = 1359
+[DEBUG:J] Loading module setup
+[DEBUG:J] setup? = false
+[DEBUG:J] mainModuleName = ClockRecords
+[DEBUG:K] Calling Elab.runFrontend
+[DEBUG:L] runFrontend entered
+[DEBUG:L] fileName = ClockRecords.lean, mainModuleName = ClockRecords
+[DEBUG:M] About to call Language.Lean.process
+[DEBUG:M] Language.Lean.process completed
+[DEBUG:N] About to run and report snapshots
+[DEBUG:IMPORT] Emscripten detected, using level = Lean.OLeanLevel.exported
+ClockRecords.transferAlongWord.{u, v} {State : Type u} {Contact : Type v} (positive negative : State → Contact → State)
+  (reflect : State → State)
+  (contactLaw : ∀ (s : State) (a : Contact), Eq (negative (reflect s) a) (reflect (positive s a))) (word : List Contact)
+  (s : State) : Eq (ClockRecords.advance negative word (reflect s)) (reflect (ClockRecords.advance positive word s))
+ClockRecords.recordObstruction.{u, v, w} {History : Type u} {Record : Type v} {Reading : Type w}
+  (record : History → Record) (reading : History → Reading) (a b : History) (shared : Eq (record a) (record b))
+  (apart : Not (Eq (reading a) (reading b))) (predict : Record → Reading) :
+  Not (∀ (h : History), Eq (predict (record h)) (reading h))
+[DEBUG:N] Reporting complete, hasErrors = false
+[DEBUG:K] runFrontend completed, env? = true

@@ -1,0 +1,36 @@
+from author import *
+root=BASE
+common="""## Finite medium and calibration
+
+The probe P and scatterers A,B each carry two internal flavors. A contact on mode j applies exp(−ia Sₚⱼ), where S swaps both states and a is a dimensionless action in radians. The isotropic representation is S=(I+σₚ·σⱼ)/2. This finite pulsed Hamiltonian is motivated by flavor-spin forward-exchange models; its chosen pulses, local z tags and independently prepared scatterers are programmable analogue controls. [Balantekin and Pehlivan](https://doi.org/10.1088/0954-3899/34/1/004). The same isolated unlike-flavor transfer probability sin²(a) fixes a=0.64 on the supplied first positive branch. The wavefunction law, relative signs, pulse multipliers and referenced local z phases are explicit inputs; ℏ=1, two π radians per cycle. The generator operates on three distinguishable modes with prescribed contact order and external exposures, without a metric, neutrino source calibration, physical time unit, G or fitted c.
+
+The reader knows the preparation, paid contact order and port settings; it never reads internal joint amplitudes. The hidden evaluator constructs pair Hamiltonians from Pauli tensor products and matrix exponentials. Forecasts use explicit bit permutations and the identity S²=I. Exact subdivision of the interaction, adding 2π to each local phase, trace, and conservation of total flavor excitation (including any reset reservoir) must agree within 1e−9. [finite.py](finite.py) lists all inputs and interventions. Every scheduled preparation completes. Detection is funded with probability .89 and state independent; .11 losses give zero issued signal. Score conditional ensemble readings at absolute error ≤.01. The model can transfer parameters across instruments while the supplied exchange law itself remains untested in nature."""
+data=[
+ ('T365','clock','An exchange clock revisits a finite scatterer','polarization','Can the same calibrated swap predict a phase clock after encountering the same material twice?',
+  'Prepare the probe along +x; read terminal x. Compare coherent re-encounter of the same stored material with a rival that renews each revisited mode in its initial marginal and discards its correlations. Both agree for all first contacts.',
+  'An unchanged single-contact calibration may fail on a repeated material if the scatterer keeps an internal record.','Calibrated one-contact exchange transferred to a clock on new material paths.'),
+ ('G428','field','Energy stored in the finite scatterers','model-energy','Can an independent material-energy counter read how much of an injected excitation remains after a revisit?',
+  'Start the probe excited. Give each mode the same reference gap 0.8 model energy units; read 0.8⟨N_A+N_B⟩. Fully coherent resonant swaps conserve that bare energy. Compare renewal at the same initial marginal while including the lost or added reset energy when checking total excitation. This assigned equivalent-gap spin calorimeter is a separate analogue instrument; it is not the energy of physical neutrino flavor.',
+  'A reset reservoir can keep a conservation ledger while changing the energy remaining in the addressed cells at the final read.','Shared hopping calibration predicts a separate, gap-calibrated material reading.'),
+ ('T366','sign','A local phase tag during flavor exchange','polarization','Can a phase tag on the scatterer change the probe clock even when the isolated transfer probability ignores it?',
+  'Prepare +x and read terminal y. The competitor ignores the local z tag on the addressed scatterer before a contact. The on-resonance unlike-flavor transfer calibration and zero-tag schedules agree. The operation is referenced to a shared x analyzer; rephasing the reference changes the question.',
+  'Tagging phase accumulated between coherent encounters should yield a signed quadrature response. Initial population alone is insufficient.','Single-contact exchange and a referenced phase tag transferred to a separate spin analyzer.'),
+ ('G429','connected','Correlations of a finite material and its returning probe','connected-probability',
+  'Do correct single-mode marginals predict exchange after preserving particle number but discarding inter-mode correlations?',
+  'Read the covariance ⟨NₚN_A⟩−⟨Nₚ⟩⟨N_A⟩ on jointly funded runs. The signed signal per issued preparation weights this conditional covariance by joint detection probability; a covariance obtained by coding both missing bits as zero has a different normalization. The competitor factorizes the probe from both scatterers immediately before each interaction. It keeps instantaneous marginals and total mean excitation intact and fits a first-contact calibration.',
+  'Loss of correlations can change a two-instrument record even though each factorization preserves one-body populations.','Joint measurement of two material records on a supplied exchange dynamics.'),
+ ('T367','bell','Indistinguishable single-scatterer preparations and a clock','polarization',
+  'Can the same clock distinguish two materials whose complete local one-site calibrations agree?',
+  'Prepare A,B in the symmetric or antisymmetric (|01⟩±|10⟩)/√2 state, or their incoherent equal mixture. All one-site density operators are I/2. Read probe x from an initially +x probe after one mode or both. The rival removes the off-diagonal |01⟩⟨10| component and its conjugate without altering any single-mode calibration.',
+  'A clock touching one mode cannot distinguish these preparations. Clock responses after visiting both may reveal their pair coherence.','A direct identifiability test of whether local material tomography suffices.')]
+specs=[dict(id=i,key=k,title=t,unit=u,question=q,protocol=p,hypothesis=h,interpretation=l,level=l,scope='Only three two-state modes were retained. No laboratory or astronomical flavor transport, dynamical spatial propagation or universal value of the action scale was inferred.') for i,k,t,u,q,p,h,l in data]
+if __name__=='__main__':
+    if sys.argv[1]=='freeze':
+        for s in specs: freeze(root,s,'suite136.py',['finite.py','suiteio.py'],common)
+    else:
+        studies=[score(root/s['id'],s) for s in specs]
+        m=[json.loads((root/s['id']/'metrics.json').read_text()) for s in specs]
+        (root/'B136.json').write_text(json.dumps(dict(title='Finite quantum scatterers as material clock records',
+          finding=f"Renewal changed the clock x by up to {m[0]['worst_competitor']:.5g}. Removing pair coherence, which leaves all single-site marginals unchanged, changed a two-scatterer clock by up to {m[4]['worst_competitor']:.5g}.",
+          interpretation='One-contact scattering calibration transfers under a specified exchange Hamiltonian; the complete local marginal of each material need not identify the joint material preparation. Re-encounters and paired sampling discriminate these mechanisms.',
+          supplied='Three two-state modes, isotropic exchange, pulse exposure, known sign branch, phase access, initial joint coherence, resonant equal gap for the energy instrument, terminal Born readout and ℏ=1.',next='Prepare two scatterer pairs matched in all one-site data, calibrate their coherence with an independent pair witness, and freeze its transfer to a different clock construction.',studies=studies),indent=2)+'\n')
