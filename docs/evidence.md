@@ -1,12 +1,12 @@
 # Physics without fundamental time
 
-**B175 · 90 new studies through T464 and G527.** The five new originals passed local clean replays.
+**B175 · 90 new studies through T464 and G527.** The five originals for this batch were downloaded at their public commit and replayed from clean extractions.
 
 [Latest batch and downloads](B175.md) · [Theory checkpoint](theory-after-B175.md) · [Physics areas and assumed scales](physics-areas_B175.md)
 
 | Batch | Physical comparison | Reproduction |
 |---|---|---|
-| [B175](B175.md) | Self-binding and photon transfer from a massive moving shell | [Theory](theory-after-B175.md) · [SHA-256](B175_checksums.sha256) · [Replay](replay/B175-local.jsonl) |
+| [B175](B175.md) | Self-binding and photon transfer from a massive moving shell | [Theory](theory-after-B175.md) · [SHA-256](B175_checksums.sha256) · [Replay](replay/B175.jsonl) |
 | [B174](B174.md) | Clock gates and a weighed annulus inside self-gravitating dust | [Theory](theory-after-B174.md) · [SHA-256](B174_checksums.sha256) · [Replay](replay/B174.jsonl) |
 | [B173](B173.md) | Energy-limited clock records and an event-order scale ambiguity | [Theory](theory-after-B173.md) · [SHA-256](B173_checksums.sha256) · [Replay](replay/B173.jsonl) |
 | [B172](B172.md) | An equilibrium-compatible barrier changes clock pace | [Theory](theory-after-B172.md) · [SHA-256](B172_checksums.sha256) · [Replay](replay/B172.jsonl) |
