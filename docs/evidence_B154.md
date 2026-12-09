@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**B154 · 85 experiments since B137, through T412 and G474.** The latest five original ZIPs passed their local clean replays. Download verification follows publication.
+**B154 · 85 experiments since B137, through T412 and G474.** All five original ZIPs for the latest batch were fetched at their published commit, verified by SHA-256 and replayed from clean extractions.
 
 [Latest findings and original downloads](B154.md) · [Theory and next test](theory-after-B154.md) · [Calibration and assumptions by area](physics-areas_B154.md)
 
@@ -8,7 +8,7 @@ B118–B136 have 95 replayed original archives. B137 has five independent recalc
 
 | Batch | Tested observable or comparison | Reproduction |
 |---|---|---|
-| [B154](B154.md) | A plane gravitational wave read by clocks and a marked detector | [Theory](theory-after-B154.md) · [SHA-256](B154_checksums.sha256) · [Local replays](replay/B154-local.jsonl) |
+| [B154](B154.md) | A plane gravitational wave read by clocks and a marked detector | [Theory](theory-after-B154.md) · [SHA-256](B154_checksums.sha256) · [Downloaded replays](replay/B154.jsonl) |
 | [B153](B153.md) | A silent clock distinguishes specimen-fixed from renewed mobility | [Theory](theory-after-B153.md) · [SHA-256](B153_checksums.sha256) · [Downloaded replays](replay/B153.jsonl) |
 | [B152](B152.md) | A finite thermal contact leaves a measurable endpoint memory | [Theory](theory-after-B152.md) · [SHA-256](B152_checksums.sha256) · [Downloaded replays](replay/B152.jsonl) |
 | [B151](B151.md) | Calibrated clocks disagree on a thermally transforming ruler | [Theory](theory-after-B151.md) · [SHA-256](B151_checksums.sha256) · [Downloaded replays](replay/B151.jsonl) |
