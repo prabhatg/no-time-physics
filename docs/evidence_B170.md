@@ -1,12 +1,12 @@
 # Physics without fundamental time
 
-**B170 · 65 new studies through T452 and G514.** The five new originals passed local clean replays.
+**B170 · 65 new studies through T452 and G514.** The five originals for this batch were downloaded at their public commit and replayed from clean extractions.
 
 [Latest batch and downloads](B170.md) · [Theory checkpoint](theory-after-B170.md) · [Physics areas and assumed scales](physics-areas_B170.md)
 
 | Batch | Physical comparison | Reproduction |
 |---|---|---|
-| [B170](B170.md) | A three-channel material clock remembers an oriented mechanical recoil loop | [Theory](theory-after-B170.md) · [SHA-256](B170_checksums.sha256) · [Replay](replay/B170-local.jsonl) |
+| [B170](B170.md) | A three-channel material clock remembers an oriented mechanical recoil loop | [Theory](theory-after-B170.md) · [SHA-256](B170_checksums.sha256) · [Replay](replay/B170.jsonl) |
 | [B169](B169.md) | A third flavor breaks one reciprocity test and preserves a more precise one | [Theory](theory-after-B169.md) · [SHA-256](B169_checksums.sha256) · [Replay](replay/B169.jsonl) |
 | [B168](B168.md) | Three colors transport matter and electric flux across one finite link | [Theory](theory-after-B168.md) · [SHA-256](B168_checksums.sha256) · [Replay](replay/B168.jsonl) |
 | [B167](B167.md) | A dynamical electric link distinguishes gauge convention, force and absolute action | [Theory](theory-after-B167.md) · [SHA-256](B167_checksums.sha256) · [Replay](replay/B167.jsonl) |
