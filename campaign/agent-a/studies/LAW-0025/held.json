@@ -1,0 +1,126 @@
+{
+  "fourth_return": [
+    {
+      "in_gate": 9254,
+      "issued": 10000,
+      "miss": 290,
+      "outside": 456,
+      "route": "II"
+    },
+    {
+      "in_gate": 9233,
+      "issued": 10000,
+      "miss": 304,
+      "outside": 463,
+      "route": "III"
+    }
+  ],
+  "position": [
+    {
+      "above": 369,
+      "below": 153,
+      "in_gate": 9152,
+      "issued": 10000,
+      "miss": 326,
+      "route": "II"
+    },
+    {
+      "above": 304,
+      "below": 128,
+      "in_gate": 9257,
+      "issued": 10000,
+      "miss": 311,
+      "route": "III"
+    },
+    {
+      "above": 338,
+      "below": 144,
+      "in_gate": 9212,
+      "issued": 10000,
+      "miss": 306,
+      "route": "M2"
+    }
+  ],
+  "spin": [
+    {
+      "axis": "X",
+      "filter": 0,
+      "issued": 30000,
+      "minus": 1434,
+      "miss": 553,
+      "plus": 28013,
+      "route": "M2"
+    },
+    {
+      "axis": "Y",
+      "filter": 0,
+      "issued": 30000,
+      "minus": 14658,
+      "miss": 613,
+      "plus": 14729,
+      "route": "M2"
+    },
+    {
+      "axis": "X",
+      "filter": 1,
+      "issued": 30000,
+      "minus": 15806,
+      "miss": 606,
+      "plus": 13588,
+      "route": "M2"
+    },
+    {
+      "axis": "Y",
+      "filter": 1,
+      "issued": 30000,
+      "minus": 14516,
+      "miss": 619,
+      "plus": 14865,
+      "route": "M2"
+    },
+    {
+      "axis": "X",
+      "filter": 2,
+      "issued": 30000,
+      "minus": 2067,
+      "miss": 535,
+      "plus": 27398,
+      "route": "M2"
+    },
+    {
+      "axis": "Y",
+      "filter": 2,
+      "issued": 30000,
+      "minus": 14836,
+      "miss": 599,
+      "plus": 14565,
+      "route": "M2"
+    }
+  ],
+  "third_return": [
+    {
+      "gate_II": 9281,
+      "gate_III": 0,
+      "issued": 10000,
+      "miss": 266,
+      "outside": 453,
+      "route": "II"
+    },
+    {
+      "gate_II": 0,
+      "gate_III": 9230,
+      "issued": 10000,
+      "miss": 331,
+      "outside": 439,
+      "route": "III"
+    },
+    {
+      "gate_II": 3903,
+      "gate_III": 5378,
+      "issued": 10000,
+      "miss": 299,
+      "outside": 420,
+      "route": "M2"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "endpoint_difference_m": 0.0,
+  "mechanics": {
+    "II": {
+      "fourth_return_s": 0.9115017292948391,
+      "phase_coefficients_rad": {
+        "1": [
+          -2.6950944528578957,
+          -0.7701168506020979
+        ],
+        "2": [
+          -0.48641068806645144,
+          -0.28069551042297763
+        ]
+      },
+      "terminal_position_m": 2.9508914786527667,
+      "terminal_time_s": 1.7699062704754158,
+      "third_return_s": 0.6637148514282809
+    },
+    "III": {
+      "fourth_return_s": 0.9115017292948392,
+      "phase_coefficients_rad": {
+        "1": [
+          -2.343640278653492,
+          -0.6309662992257027
+        ],
+        "2": [
+          -0.2996496067651511,
+          -0.10531518142700151
+        ]
+      },
+      "terminal_position_m": 2.9508914786527667,
+      "terminal_time_s": 1.7699062704754158,
+      "third_return_s": 0.7168120395425435
+    }
+  },
+  "mode": "held",
+  "phase_refinement_max_change_rad": 2.682235700213198e-07,
+  "records": {
+    "cohorts": 14,
+    "counts_sha256": "b907a577e49b392c3dc11b9ab2b5067a885a54c1bb0caceff8e2a914268db1fa",
+    "issued": 260000,
+    "misses": 5958,
+    "raw_sha256": "a7e84969d82983aa19acc838c3a9334873ef19319b32c10725c83bd43dbad505"
+  },
+  "reveal_commitment_verified": true,
+  "third_return_separation_s": 0.05309718811426256
+}
