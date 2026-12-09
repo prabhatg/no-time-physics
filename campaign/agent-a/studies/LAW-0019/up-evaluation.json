@@ -1,0 +1,263 @@
+{
+  "source": "S. Afach et al., Phys. Lett. B 739 (2014), Table 2; retrospective",
+  "n_down": 7,
+  "n_up": 9,
+  "down_slope_cm": 0.2350704884337471,
+  "up_slope_cm": -0.2350531276148899,
+  "OLS_slope_uncertainty": {
+    "down": {
+      "primary_independent_gradient_map_by_polarity": 0.009641133762889168,
+      "independent_gradient_and_map_per_row": 0.009701019959174235,
+      "both_by_polarity": 0.007557715994547077,
+      "shared_gradient_all_map_by_polarity": 0.007557715994547077,
+      "both_shared_across_polarities": 0.007557715994547077,
+      "arbitrary_positive_semidefinite_upper": 0.016831781546776912
+    },
+    "up": {
+      "primary_independent_gradient_map_by_polarity": 0.011949551242704921,
+      "independent_gradient_and_map_per_row": 0.01198781451339233,
+      "both_by_polarity": 0.009356825333891605,
+      "shared_gradient_all_map_by_polarity": 0.009356825333891605,
+      "both_shared_across_polarities": 0.009356825333891605,
+      "arbitrary_positive_semidefinite_upper": 0.020808101472462034
+    }
+  },
+  "down_RSS_per_5_ppm2": 8.673333335182921,
+  "added_run_scatter_var_ppm2": 5.186807002274829,
+  "tolerance_multiplier": 4.03214298356,
+  "comparisons": {
+    "signed_height": {
+      "transfer_slope_cm": -0.2350704884337471,
+      "residual_cm": 1.7360818857198312e-05,
+      "independent_variance_terms_cm2": {
+        "R": 1.5283035568764744e-07,
+        "g": 1.1858600043005816e-07,
+        "B": 2.552306045584445e-13,
+        "T2": 5.023034802879377e-09,
+        "count_R": 4.126419603566481e-06,
+        "unmodeled_run_scatter": 0.00014026632130791176
+      },
+      "scenario": {
+        "primary_independent_gradient_map_by_polarity": {
+          "se_cm": 0.015353932236920683,
+          "z": 0.0011307083155839251,
+          "accept": true
+        },
+        "independent_gradient_and_map_per_row": {
+          "se_cm": 0.015421332142710522,
+          "z": 0.0011257664835008798,
+          "accept": true
+        },
+        "both_by_polarity": {
+          "se_cm": 0.012027853149385738,
+          "z": 0.0014433846706953626,
+          "accept": true
+        },
+        "shared_gradient_all_map_by_polarity": {
+          "se_cm": 0.012027855728279104,
+          "z": 0.0014433843612191568,
+          "accept": true
+        },
+        "both_shared_across_polarities": {
+          "se_cm": 0.012027855469585454,
+          "z": 0.001443384392263292,
+          "accept": true
+        },
+        "arbitrary_positive_semidefinite_upper": {
+          "se_cm": 0.03571173778228976,
+          "z": 0.00048613761007754505,
+          "accept": true
+        }
+      }
+    },
+    "equal_sampling": {
+      "transfer_slope_cm": 0.0,
+      "residual_cm": -0.2350531276148899,
+      "independent_variance_terms_cm2": {
+        "R": 9.248888545151747e-08,
+        "g": 7.192921331925132e-08,
+        "B": 1.3239258960159738e-13,
+        "T2": 3.0530843618419413e-09,
+        "count_R": 2.4971999071909722e-06,
+        "unmodeled_run_scatter": 8.488546444704605e-05
+      },
+      "scenario": {
+        "primary_independent_gradient_map_by_polarity": {
+          "se_cm": 0.011949551242704921,
+          "z": -19.67045647495653,
+          "accept": false
+        },
+        "independent_gradient_and_map_per_row": {
+          "se_cm": 0.01198781451339233,
+          "z": -19.60767138599763,
+          "accept": false
+        },
+        "both_by_polarity": {
+          "se_cm": 0.009356825333891605,
+          "z": -25.12103402887064,
+          "accept": false
+        },
+        "shared_gradient_all_map_by_polarity": {
+          "se_cm": 0.009356825333891605,
+          "z": -25.12103402887064,
+          "accept": false
+        },
+        "both_shared_across_polarities": {
+          "se_cm": 0.009356825333891605,
+          "z": -25.12103402887064,
+          "accept": false
+        },
+        "arbitrary_positive_semidefinite_upper": {
+          "se_cm": 0.020808101472462034,
+          "z": -11.296231322495478,
+          "accept": false
+        }
+      }
+    },
+    "same_slope": {
+      "transfer_slope_cm": 0.2350704884337471,
+      "residual_cm": -0.47012361604863695,
+      "independent_variance_terms_cm2": {
+        "R": 1.5283035568764744e-07,
+        "g": 1.1858600043005816e-07,
+        "B": 2.552306045584445e-13,
+        "T2": 5.023034802879377e-09,
+        "count_R": 4.126419603566481e-06,
+        "unmodeled_run_scatter": 0.00014026632130791176
+      },
+      "scenario": {
+        "primary_independent_gradient_map_by_polarity": {
+          "se_cm": 0.015353932236920683,
+          "z": -30.619101920885047,
+          "accept": false
+        },
+        "independent_gradient_and_map_per_row": {
+          "se_cm": 0.015421332142710522,
+          "z": -30.485279202734684,
+          "accept": false
+        },
+        "both_by_polarity": {
+          "se_cm": 0.012027853149385738,
+          "z": -39.08624508544537,
+          "accept": false
+        },
+        "shared_gradient_all_map_by_polarity": {
+          "se_cm": 0.012027850570491818,
+          "z": -39.086253465935236,
+          "accept": false
+        },
+        "both_shared_across_polarities": {
+          "se_cm": 0.012027850829185574,
+          "z": -39.086252625272195,
+          "accept": false
+        },
+        "arbitrary_positive_semidefinite_upper": {
+          "se_cm": 0.03571173778228976,
+          "z": -13.164400425279265,
+          "accept": false
+        }
+      }
+    }
+  },
+  "up_run_order": [
+    "6040-1",
+    "6042",
+    "6043",
+    "6047",
+    "6049",
+    "6058",
+    "6059",
+    "6060",
+    "6064"
+  ],
+  "observed_centered_ppm": [
+    -0.897174254911647,
+    -32.572397261656874,
+    34.16405356147254,
+    18.444521221334412,
+    -18.4394258895818,
+    -3.761992386086604,
+    16.146256507018734,
+    1.7074304260703457,
+    -14.791271923657746
+  ],
+  "observed_high_minus_low_ppm": -66.73645082312942,
+  "diagnostic": {
+    "signed_height": {
+      "forecast_centered_ppm": [
+        0.24773626797800838,
+        -34.501472706360936,
+        35.24358043594196,
+        17.629231481574557,
+        -17.356945718394556,
+        -1.5822267780767,
+        12.378751544549814,
+        1.1627454713657774,
+        -13.221399998577926
+      ],
+      "residual_centered_ppm": [
+        -1.1449105228896554,
+        1.9290754447040612,
+        -1.0795268744694155,
+        0.8152897397598551,
+        -1.0824801711872425,
+        -2.1797656080099035,
+        3.7675049624689194,
+        0.5446849547045682,
+        -1.5698719250798199
+      ],
+      "forecast_high_minus_low_ppm": -69.74505314230291
+    },
+    "equal_sampling": {
+      "forecast_centered_ppm": [
+        -0.0,
+        0.0,
+        -0.0,
+        -0.0,
+        0.0,
+        0.0,
+        -0.0,
+        -0.0,
+        0.0
+      ],
+      "residual_centered_ppm": [
+        -0.897174254911647,
+        -32.572397261656874,
+        34.16405356147254,
+        18.444521221334412,
+        -18.4394258895818,
+        -3.761992386086604,
+        16.146256507018734,
+        1.7074304260703457,
+        -14.791271923657746
+      ],
+      "forecast_high_minus_low_ppm": 0.0
+    },
+    "same_slope": {
+      "forecast_centered_ppm": [
+        -0.24773626797800838,
+        34.501472706360936,
+        -35.24358043594196,
+        -17.629231481574557,
+        17.356945718394556,
+        1.5822267780767,
+        -12.378751544549814,
+        -1.1627454713657774,
+        13.221399998577926
+      ],
+      "residual_centered_ppm": [
+        -0.6494379869336386,
+        -67.07386996801782,
+        69.40763399741451,
+        36.07375270290897,
+        -35.796371607976354,
+        -5.344219164163304,
+        28.52500805156855,
+        2.8701758974361233,
+        -28.012671922235672
+      ],
+      "forecast_high_minus_low_ppm": 69.74505314230291
+    }
+  },
+  "interpretation": "An intercept in each polarity is eliminated from the slope and centered contrasts. No independent surveyed neutron/Hg height or published run-by-run covariance is available."
+}
