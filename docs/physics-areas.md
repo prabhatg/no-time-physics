@@ -1,4 +1,4 @@
-# Physics areas through B187
+# Physics areas through B188
 
 Each linked study identifies the event rule, arguments available to the instrument, signed results and physical assumptions.
 
@@ -34,5 +34,7 @@ Each linked study identifies the event rule, arguments available to the instrume
 | [B187](B187.md) | Quantum matter and spectroscopic clocks | A single-electron transfer event predicts a second material’s collective phase −0.185131; the material-dependent action law gives −0.274302 | Independent static hopping energies and reference phase/action via an ensemble transfer trigger | Common Hamiltonian time, Born readouts, finite Gauss law and supplied fermion statistics | Specified material-dependent action scaling fails; unknown boundary flux can perfectly mask fermionic sign |
 | [B187](B187.md) | Many-body electromagnetic measurement | Repulsive quench gives adjacent-pair probability 0.322455 vs initial-density Hartree 0.092046; conditional drive changes electric energy | Nearest-neighbor coupling, charge tag, hopping and phase feedback | Two charged hard-core sites occupied on four-site gauge square, finite flux cutoff and closed evolution | Frozen one-particle density and shuffled feedback assignment fail |
 | [B187](B187.md) | Mechanical action calibration | Exactly clock-equivalent clamped sources deposit 0.297405 and 0.892214 momentum units; worst clock-only error ≥0.297405 | Independent magnetic slope and calibrated reaction impulse meter | Common scaling of electric/magnetic/matter energies, slope and ℏ at fixed clamped geometry | Absolute action scale and reaction impulse remain unidentified from clocks alone |
+| [B188](B188.md) | Strong-interaction analogue | Shared-edge motion preserves AB, while joint Wilson phases and return amplitudes distinguish orientations | Single-loop electric hopping and Wilson phase | Finite S3, two plaquettes, edge Laplacian, magnetic Hamiltonian and exposure | Independent edges and products of single-loop characters fail; no continuum confinement result. |
+| [B188](B188.md) | Quantum measurement | Unread shared-edge electric-energy measurement changes magnetic echo | Same one-loop spectroscopy | Projective backaction, coherent gauge preparation and ℏ=1 | Two independent edge meters fail to reproduce the shared meter. |
 
 [B158–B177 synthesis](B158-B177-synthesis.md) · [Previous evidence](evidence_B177.md) · [Previous sector results](physics-areas_B177.md)

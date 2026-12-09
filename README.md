@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**B187 · A reference charge-transfer clock, two interacting fermions and magnetic recoil.** New studies cover T470–T494 and G533–G557. [Current evidence and downloads](docs/evidence.md) · [Theory](docs/theory-after-B187.md) · [Results by area](docs/physics-areas.md)
+**B188 · Two closed non-Abelian loops retain information absent from either loop alone.** New studies cover T470–T497 and G533–G559. [Current evidence and downloads](docs/evidence.md) · [Theory](docs/theory-after-B188.md) · [Results by area](docs/physics-areas.md)
 
 [Download B158–B177, including all 100 original archives](project/B158-B177-originals.zip) · [Published SHA-256 and replay receipts](docs/B158-B177-verification.md) · [What changed in the theory](docs/B158-B177-synthesis.md)
 

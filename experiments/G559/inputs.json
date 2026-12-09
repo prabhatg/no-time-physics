@@ -1,0 +1,48 @@
+{
+  "id": "G559",
+  "cases": [
+    {
+      "index": 0,
+      "x": 0,
+      "angle": 0
+    },
+    {
+      "index": 1,
+      "x": 0.37,
+      "angle": 0.76
+    },
+    {
+      "index": 2,
+      "x": 0.8,
+      "angle": 1.35
+    },
+    {
+      "index": 3,
+      "x": 1.24,
+      "angle": 1.8
+    },
+    {
+      "index": 4,
+      "x": 1.72,
+      "angle": 2.2
+    },
+    {
+      "index": 5,
+      "x": 2.13,
+      "angle": 2.7
+    },
+    {
+      "index": 6,
+      "x": 2.54,
+      "angle": 3.2
+    },
+    {
+      "index": 7,
+      "x": 2.96,
+      "angle": 3.63
+    }
+  ],
+  "calibration": "Calibrate an electric hopping scale K=0.83 and a magnetic phase scale B=1.12 on one isolated loop. Normalize W(g)=\u03c7standard(g)/2 so W(e)=1, W(reflection)=0, W(three-cycle)=\u22121/2. The shared edge acts identically to the isolated-edge leg on a function of one loop; outer-oriented and factorized Wilson rules coincide if Bholonomy=e. The commutator meter is independently zeroed on commuting configurations.",
+  "issued_per_profile": 4096,
+  "tolerance": 0.01
+}

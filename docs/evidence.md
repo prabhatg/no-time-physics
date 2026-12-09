@@ -1,12 +1,13 @@
 # Physics without fundamental time
 
-**B187 · 50 new studies through T494 and G557.** The five new originals passed local clean replays.
+**B188 · 55 new studies through T497 and G559.** The five new originals passed local clean replays.
 
-[Latest batch and downloads](B187.md) · [Theory checkpoint](theory-after-B187.md) · [Physics areas and assumed scales](physics-areas_B187.md)
+[Latest batch and downloads](B188.md) · [Theory checkpoint](theory-after-B188.md) · [Physics areas and assumed scales](physics-areas_B188.md)
 
 | Batch | Physical comparison | Reproduction |
 |---|---|---|
-| [B187](B187.md) | A reference charge-transfer clock, two interacting fermions and magnetic recoil | [Theory](theory-after-B187.md) · [SHA-256](B187_checksums.sha256) · [Replay](replay/B187-local.jsonl) |
+| [B188](B188.md) | Two closed non-Abelian loops retain information absent from either loop alone | [Theory](theory-after-B188.md) · [SHA-256](B188_checksums.sha256) · [Replay](replay/B188-local.jsonl) |
+| [B187](B187.md) | A reference charge-transfer clock, two interacting fermions and magnetic recoil | [Theory](theory-after-B187.md) · [SHA-256](B187_checksums.sha256) · [Replay](replay/B187-recovery.jsonl) |
 | [B186](B186.md) | A common electric edge couples two plaquette clocks | [Theory](theory-after-B186.md) · [SHA-256](B186_checksums.sha256) · [Replay](replay/B186-recovery.jsonl) |
 | [B185](B185.md) | Magnetic plaquette exchange, matter clocks and an independent ruler | [Theory](theory-after-B185.md) · [SHA-256](B185_checksums.sha256) · [Replay](replay/B185-recovery.jsonl) |
 | [B184](B184.md) | First return of a finite scattering loop | [Theory](theory-after-B184.md) · [SHA-256](B184_checksums.sha256) · [Replay](replay/B184-recovery.jsonl) |
@@ -21,4 +22,4 @@
 
 The previous 200 originals in B138–B177 were replayed. B118–B136 have 95 verified originals. B137 has five independently recalculated comparisons. Its original archives and scoped histories remain outstanding. [Historical provenance](B137-publication-recovery.md)
 
-The next identifiers are **B188, T495, G558**.
+The next identifiers are **B189, T498, G560**.
