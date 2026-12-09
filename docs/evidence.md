@@ -1,12 +1,12 @@
 # Physics without fundamental time
 
-**B181 · 20 new studies through T479 and G542.** The five new originals passed local clean replays.
+**B181 · 20 new studies through T479 and G542.** The five originals for this batch were downloaded at their public commit and replayed from clean extractions.
 
 [Latest batch and downloads](B181.md) · [Theory checkpoint](theory-after-B181.md) · [Physics areas and assumed scales](physics-areas_B181.md)
 
 | Batch | Physical comparison | Reproduction |
 |---|---|---|
-| [B181](B181.md) | An exchange-count clock and an idle phase species separate total rates from event order | [Theory](theory-after-B181.md) · [SHA-256](B181_checksums.sha256) · [Replay](replay/B181-local.jsonl) |
+| [B181](B181.md) | An exchange-count clock and an idle phase species separate total rates from event order | [Theory](theory-after-B181.md) · [SHA-256](B181_checksums.sha256) · [Replay](replay/B181.jsonl) |
 | [B180](B180.md) | A finite photon recoil writes different records into two clock species | [Theory](theory-after-B180.md) · [SHA-256](B180_checksums.sha256) · [Replay](replay/B180.jsonl) |
 | [B179](B179.md) | A transported laboratory and a remote receiving gate | [Theory](theory-after-B179.md) · [SHA-256](B179_checksums.sha256) · [Replay](replay/B179.jsonl) |
 | [B178](B178.md) | One redshift law for a first-exchange phase and two independently returned pulse streams | [Theory](theory-after-B178.md) · [SHA-256](B178_checksums.sha256) · [Replay](replay/B178.jsonl) |
