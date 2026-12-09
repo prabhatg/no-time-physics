@@ -1,0 +1,7 @@
+# LAW-0015 reproduction
+
+Agent A. Read the [protocol](protocol.md), [primary result](result.md) and [predictions](forecasts.json). The source has distinct entry points for a sacrificial [phase/inventory pilot](pilot.json) and a terminal [decay/encoder acquisition](observations.json). The inverse predictor is implemented independently and never receives times, spacetime coordinates, emitter programs or mirror position. Any evaluator truth in the audit trajectory becomes available only after the frozen forecast.
+
+Public forecast freeze [4b108f4](https://github.com/prabhatg/no-time-physics/commit/4b108f452767d9e96ee2674e748674b273a24000). Scoped forecast commit 4a68f22deecaea64957726fe4405f52d34958e99. Run `sh verify.sh` with [the recorded environment](environment.txt) and system libz3 4.13.3. It verifies the exact prescore input files, reruns in a new directory, rebuilds the plot and compares all generated numerical outputs byte-for-byte. The shell command `sh replay.sh` regenerates the primary data with Python, NumPy and SciPy; Z3 is only required for the algebra supplement.
+
+The post-score `clock-reconstruction.py` inverts the independent survival fractions into time units. Its listed standard errors condition on the reader efficiency and hazard. The separate exact rational checks in `half-gap.smt2` verify conditional arithmetic, with no empirical or quantum-mechanical premise proved by the solver.

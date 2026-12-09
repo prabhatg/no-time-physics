@@ -1,0 +1,54 @@
+{
+  "artifact": "prospective design only",
+  "branches": {
+    "ground": {
+      "k": 0.1545,
+      "beta": 0.819976,
+      "p": 0.15854674717489195,
+      "odds": 0.1884201488824063,
+      "ek": 0.09641779893561934,
+      "eb": 0.23399999999999999,
+      "expected_raw_K": 24430.341894307232,
+      "expected_raw_beta": 314673.98976,
+      "nominal_lost_K": 0.9035822010643807,
+      "nominal_lost_beta": 0.766,
+      "effective_issues": 113286.57972952862,
+      "required_issued_for_target": 176543.41800899932
+    },
+    "excited": {
+      "k": 0.2421,
+      "beta": 0.71784,
+      "p": 0.252203262703919,
+      "odds": 0.3372617853560682,
+      "ek": 0.029667015057113645,
+      "eb": 0.072,
+      "expected_raw_K": 2011.0676166916203,
+      "expected_raw_beta": 14471.6544,
+      "nominal_lost_K": 0.9703329849428863,
+      "nominal_lost_beta": 0.928,
+      "effective_issues": 6241.520415740513,
+      "required_issued_for_target": 1602173.7227328399
+    }
+  },
+  "solid_angle_fraction": 0.2111456180001683,
+  "common_K_tag": 0.14833507528556822,
+  "common_beta_tag": 0.36,
+  "ratio_of_odds": 1.7899454350105335,
+  "log_ratio": 0.5821851361537016,
+  "delta_p": 0.09365651552902707,
+  "rival_ratio": 1.0,
+  "rival_delta_p": 0,
+  "allowed_model_ratio_audit": [
+    1.6194744412000064,
+    1.9783607439590107
+  ],
+  "combined_sigma_log_odds_example": 0.05422812260707199,
+  "combined_sigma_delta_example": 0.009766990838473882,
+  "target_max_sigma_log_odds": 0.085,
+  "target_max_sigma_delta": 0.015,
+  "two_sided_critical_z": 2.5758293035489,
+  "expected_parent_decays_per_live_gate": 14961.671732897483,
+  "cycles_for_example": 134,
+  "wall_hours_at_example_rate": 5.583333333333333,
+  "fraction_of_selected_run_at_rate": 0.8
+}

@@ -1,0 +1,260 @@
+{
+  "readings": {
+    "single-contact": [
+      0.14707291666666666,
+      0.3740395833333333,
+      0.3740395833333333,
+      0.6259604166666667
+    ],
+    "no-bath-mix": [
+      0.8532395833333334,
+      0.8750395833333333,
+      0.4991041666666667,
+      0.25038125,
+      0.12555416666666666,
+      0.12496041666666667
+    ],
+    "terminal-alias": [
+      0.021279166666666665,
+      0.78371875,
+      0.2490875,
+      0.31298333333333334,
+      0.14003541666666666,
+      0.0816125,
+      0.21628125
+    ],
+    "two-mixes-null": [
+      0.07313958333333333,
+      0.64105,
+      0.25075625,
+      0.31294375,
+      0.07735,
+      0.35895
+    ],
+    "two-mixes-active": [
+      0.07372708333333333,
+      0.7031520833333333,
+      0.2500875,
+      0.31233333333333335,
+      0.14073125,
+      0.29684791666666666
+    ],
+    "single-mix-late": [
+      0.3572708333333333,
+      0.8936520833333333,
+      0.3751729166666667,
+      0.2916770833333333,
+      0.14523125,
+      0.08157083333333333,
+      0.10634791666666667
+    ],
+    "single-mix-zero": [
+      0.35627291666666666,
+      0.8444770833333333,
+      0.37485416666666665,
+      0.2735166666666667,
+      0.16194166666666668,
+      0.03416458333333333,
+      0.15552291666666668
+    ],
+    "zero-lap": [
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  "scores": {
+    "shared_collision": {
+      "single-contact": {
+        "all_columns": true,
+        "passed": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "max_bound_fraction": 0.34886586922467083
+      },
+      "no-bath-mix": {
+        "all_columns": true,
+        "passed": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "max_bound_fraction": 0.22368322286803083
+      },
+      "terminal-alias": {
+        "all_columns": true,
+        "passed": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "max_bound_fraction": 0.35677309441639016
+      },
+      "two-mixes-null": {
+        "all_columns": true,
+        "passed": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "max_bound_fraction": 0.41563036091143685
+      },
+      "two-mixes-active": {
+        "all_columns": true,
+        "passed": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "max_bound_fraction": 0.2393988875377265
+      },
+      "single-mix-late": {
+        "all_columns": true,
+        "passed": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "max_bound_fraction": 0.5106139095728348
+      },
+      "single-mix-zero": {
+        "all_columns": true,
+        "passed": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "max_bound_fraction": 0.33454964554593564
+      },
+      "zero-lap": {
+        "all_columns": true,
+        "passed": [
+          true,
+          true,
+          true
+        ],
+        "max_bound_fraction": 0.0
+      }
+    },
+    "one_particle_only": {
+      "single-contact": {
+        "all_columns": true,
+        "passed": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "max_bound_fraction": 0.34886586922467083
+      },
+      "no-bath-mix": {
+        "all_columns": true,
+        "passed": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "max_bound_fraction": 0.22368322286803083
+      },
+      "terminal-alias": {
+        "all_columns": false,
+        "passed": [
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          true
+        ],
+        "max_bound_fraction": 16.85982687718439
+      },
+      "two-mixes-null": {
+        "all_columns": true,
+        "passed": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "max_bound_fraction": 0.41563036091143685
+      },
+      "two-mixes-active": {
+        "all_columns": false,
+        "passed": [
+          true,
+          false,
+          true,
+          true,
+          false,
+          false
+        ],
+        "max_bound_fraction": 16.553668615793253
+      },
+      "single-mix-late": {
+        "all_columns": false,
+        "passed": [
+          true,
+          false,
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        "max_bound_fraction": 32.2081932853702
+      },
+      "single-mix-zero": {
+        "all_columns": true,
+        "passed": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "max_bound_fraction": 0.33454964554593564
+      },
+      "zero-lap": {
+        "all_columns": true,
+        "passed": [
+          true,
+          true,
+          true
+        ],
+        "max_bound_fraction": 0.0
+      }
+    }
+  }
+}

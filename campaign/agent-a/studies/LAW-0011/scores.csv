@@ -1,0 +1,5 @@
+channel,model,published,forecast,z,inside_or_not_robustly_excluded,uncertainty
+EC H/He,spin_sector,1.49,1.5,-0.1250000000000001,True,published one-sigma ratio
+EC H/He,electron_count,1.49,0.5,12.375,False,published one-sigma ratio
+beta H from He,channel_specific,0.00161,0.00154,0.3333333333333342,True,minimum absolute z over unknown correlation
+beta H from He,common_speedup,0.00161,0.00231,2.641509433962264,False,minimum absolute z over unknown correlation
