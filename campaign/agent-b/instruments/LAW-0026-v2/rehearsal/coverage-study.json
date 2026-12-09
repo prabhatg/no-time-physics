@@ -1,0 +1,138 @@
+{
+ "study": "LAW-0026 v2 instrument, pre-freeze rehearsal study",
+ "runs": 64,
+ "configurations": "init --rehearsal coverage-0 ... coverage-63; forecast commit %040x of the run index; seeds SHA-256 of 'seed{a|b}{index}', salts likewise",
+ "checks_per_run": 22,
+ "mean_chi2": 22.795843767881312,
+ "max_chi2": 46.45215673029601,
+ "twin_fractions_drawn": {
+  "0.0": 13,
+  "0.1": 7,
+  "0.2": 20,
+  "0.35": 14,
+  "0.5": 10
+ },
+ "z_values": 1408,
+ "beyond_2.576": 14,
+ "expected_beyond_2.576": 14.08,
+ "beyond_3": 8,
+ "expected_beyond_3": 3.8016,
+ "per_check": {
+  "frequency/early_early": {
+   "mean_z": 0.08271332551889891,
+   "rms_z": 0.9734474299939636,
+   "max_abs_z": 2.149918201264938
+  },
+  "frequency/early_late": {
+   "mean_z": 0.059719491978621524,
+   "rms_z": 0.9127821883928369,
+   "max_abs_z": 2.4886879369328385
+  },
+  "frequency/early_missing": {
+   "mean_z": -0.043353062314377536,
+   "rms_z": 0.9453665786081538,
+   "max_abs_z": 2.1715423949269357
+  },
+  "frequency/late_early": {
+   "mean_z": -0.10788952806017217,
+   "rms_z": 1.1342658407886148,
+   "max_abs_z": 2.72329194585832
+  },
+  "frequency/late_late": {
+   "mean_z": -0.05638110839981607,
+   "rms_z": 1.038566099072718,
+   "max_abs_z": 2.7151196928758803
+  },
+  "frequency/late_missing": {
+   "mean_z": -0.11346517113011705,
+   "rms_z": 0.9685396709383873,
+   "max_abs_z": 3.0157343500236995
+  },
+  "frequency/missing_early": {
+   "mean_z": -0.11615502839108034,
+   "rms_z": 1.0439941668108372,
+   "max_abs_z": 3.307302907613966
+  },
+  "frequency/missing_late": {
+   "mean_z": -0.016341750024254007,
+   "rms_z": 0.9743490639583872,
+   "max_abs_z": 2.931010988071471
+  },
+  "frequency/missing_missing": {
+   "mean_z": 0.2871064381602113,
+   "rms_z": 0.9939030144805772,
+   "max_abs_z": 2.5080208334167193
+  },
+  "spin/early_early": {
+   "mean_z": -0.16246891588051374,
+   "rms_z": 1.0429401096242754,
+   "max_abs_z": 3.253168482515585
+  },
+  "spin/early_late": {
+   "mean_z": -0.23430449821918267,
+   "rms_z": 1.0204474646432873,
+   "max_abs_z": 2.8374330247838917
+  },
+  "spin/late_early": {
+   "mean_z": -0.1121472036044797,
+   "rms_z": 1.121625670370426,
+   "max_abs_z": 3.5938933686492693
+  },
+  "spin/late_late": {
+   "mean_z": 0.05119173627512528,
+   "rms_z": 1.1733875055403298,
+   "max_abs_z": 3.519702744718435
+  },
+  "control/coil_off_x": {
+   "mean_z": -0.06001681074176609,
+   "rms_z": 1.0565447862598307,
+   "max_abs_z": 2.9345738449782326
+  },
+  "control/coil_off_y": {
+   "mean_z": -0.0668330473362112,
+   "rms_z": 1.0720386117347436,
+   "max_abs_z": 3.0206337693779903
+  },
+  "control/fundamental_y": {
+   "mean_z": 0.04723838026326046,
+   "rms_z": 0.9880135724794897,
+   "max_abs_z": 3.7563365285437427
+  },
+  "control/second_harmonic_x": {
+   "mean_z": 0.015540307535198512,
+   "rms_z": 0.9967705460376964,
+   "max_abs_z": 2.5350173187607443
+  },
+  "control/second_harmonic_y": {
+   "mean_z": 0.007594620690430294,
+   "rms_z": 0.883678182452164,
+   "max_abs_z": 2.4512815296552755
+  },
+  "code_length": {
+   "mean_z": -0.042691791205261335,
+   "rms_z": 0.9057573157115906,
+   "max_abs_z": 2.472950510484214
+  },
+  "calorimeter_given_code_length": {
+   "mean_z": -0.16955887513315226,
+   "rms_z": 0.8232142519615591,
+   "max_abs_z": 2.1897699083048394
+  },
+  "ruler_mean": {
+   "mean_z": 0.18911994043767802,
+   "rms_z": 1.1977551745773602,
+   "max_abs_z": 2.56126473317232
+  },
+  "ruler_missing": {
+   "mean_z": 0.024066109642969947,
+   "rms_z": 1.0383668525428484,
+   "max_abs_z": 2.4280493047738556
+  }
+ },
+ "independence_of_pointer_misses": {
+  "cohorts": 40,
+  "particles": 4000000,
+  "total_z_of_missing_missing_count": -0.21202520503121275,
+  "note": "direct test on the public-1 configuration after its missing/missing count came out at z = 3.35"
+ }
+}
