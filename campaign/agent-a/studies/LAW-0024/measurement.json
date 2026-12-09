@@ -1,0 +1,218 @@
+{
+  "mechanical": [
+    {
+      "gate_I": 9249,
+      "gate_II": 0,
+      "issued": 10000,
+      "miss": 315,
+      "outside": 436,
+      "route": "I"
+    },
+    {
+      "gate_I": 0,
+      "gate_II": 9266,
+      "issued": 10000,
+      "miss": 286,
+      "outside": 448,
+      "route": "II"
+    },
+    {
+      "gate_I": 4057,
+      "gate_II": 5203,
+      "issued": 10000,
+      "miss": 277,
+      "outside": 463,
+      "route": "M"
+    }
+  ],
+  "position": [
+    {
+      "above": 292,
+      "below": 138,
+      "in_gate": 9285,
+      "issued": 10000,
+      "miss": 285,
+      "route": "I"
+    },
+    {
+      "above": 361,
+      "below": 130,
+      "in_gate": 9214,
+      "issued": 10000,
+      "miss": 295,
+      "route": "II"
+    },
+    {
+      "above": 346,
+      "below": 142,
+      "in_gate": 9226,
+      "issued": 10000,
+      "miss": 286,
+      "route": "M"
+    }
+  ],
+  "spin": [
+    {
+      "axis": "X",
+      "filter": 0,
+      "issued": 20000,
+      "minus": 948,
+      "miss": 398,
+      "plus": 18654,
+      "route": "I"
+    },
+    {
+      "axis": "Y",
+      "filter": 0,
+      "issued": 20000,
+      "minus": 9634,
+      "miss": 379,
+      "plus": 9987,
+      "route": "I"
+    },
+    {
+      "axis": "X",
+      "filter": 1,
+      "issued": 20000,
+      "minus": 8619,
+      "miss": 412,
+      "plus": 10969,
+      "route": "I"
+    },
+    {
+      "axis": "Y",
+      "filter": 1,
+      "issued": 20000,
+      "minus": 9848,
+      "miss": 380,
+      "plus": 9772,
+      "route": "I"
+    },
+    {
+      "axis": "X",
+      "filter": 2,
+      "issued": 20000,
+      "minus": 1071,
+      "miss": 396,
+      "plus": 18533,
+      "route": "I"
+    },
+    {
+      "axis": "Y",
+      "filter": 2,
+      "issued": 20000,
+      "minus": 9918,
+      "miss": 389,
+      "plus": 9693,
+      "route": "I"
+    },
+    {
+      "axis": "X",
+      "filter": 0,
+      "issued": 20000,
+      "minus": 984,
+      "miss": 402,
+      "plus": 18614,
+      "route": "II"
+    },
+    {
+      "axis": "Y",
+      "filter": 0,
+      "issued": 20000,
+      "minus": 9794,
+      "miss": 374,
+      "plus": 9832,
+      "route": "II"
+    },
+    {
+      "axis": "X",
+      "filter": 1,
+      "issued": 20000,
+      "minus": 11353,
+      "miss": 403,
+      "plus": 8244,
+      "route": "II"
+    },
+    {
+      "axis": "Y",
+      "filter": 1,
+      "issued": 20000,
+      "minus": 9763,
+      "miss": 384,
+      "plus": 9853,
+      "route": "II"
+    },
+    {
+      "axis": "X",
+      "filter": 2,
+      "issued": 20000,
+      "minus": 1604,
+      "miss": 364,
+      "plus": 18032,
+      "route": "II"
+    },
+    {
+      "axis": "Y",
+      "filter": 2,
+      "issued": 20000,
+      "minus": 9837,
+      "miss": 424,
+      "plus": 9739,
+      "route": "II"
+    },
+    {
+      "axis": "X",
+      "filter": 0,
+      "issued": 20000,
+      "minus": 1025,
+      "miss": 409,
+      "plus": 18566,
+      "route": "M"
+    },
+    {
+      "axis": "Y",
+      "filter": 0,
+      "issued": 20000,
+      "minus": 9740,
+      "miss": 390,
+      "plus": 9870,
+      "route": "M"
+    },
+    {
+      "axis": "X",
+      "filter": 1,
+      "issued": 20000,
+      "minus": 10181,
+      "miss": 429,
+      "plus": 9390,
+      "route": "M"
+    },
+    {
+      "axis": "Y",
+      "filter": 1,
+      "issued": 20000,
+      "minus": 9818,
+      "miss": 368,
+      "plus": 9814,
+      "route": "M"
+    },
+    {
+      "axis": "X",
+      "filter": 2,
+      "issued": 20000,
+      "minus": 1355,
+      "miss": 375,
+      "plus": 18270,
+      "route": "M"
+    },
+    {
+      "axis": "Y",
+      "filter": 2,
+      "issued": 20000,
+      "minus": 9941,
+      "miss": 419,
+      "plus": 9640,
+      "route": "M"
+    }
+  ]
+}

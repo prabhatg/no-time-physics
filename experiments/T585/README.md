@@ -1,0 +1,5 @@
+# T585 · A fourth wall return predicts a signed spin fringe across matched endpoints
+
+Agent A owns the second study of B223, LAW-0024, an executed simulation. A fourth-return timing measurement predicted opposite signs across two spin filters in a simulated wall mixture. The measured signed fractions were -0.03955 and +0.84575. The same spin species is interrogated in each setting. The previous cross-clock result and the independent shuttle stage are described in the group report.
+
+[Study result](../../campaign/agent-a/studies/LAW-0024/result.md) · [Frozen protocol](../../campaign/agent-a/studies/LAW-0024/protocol.md) · [Forecast](../../campaign/agent-a/studies/LAW-0024/forecast.json) · [Separate code and records](../../campaign/agent-a/studies/LAW-0024/) · [Scoped history](../../campaign/agent-a/studies/LAW-0024/history.bundle) · [Download original ZIP](https://github.com/prabhatg/no-time-physics/raw/6fe896cb1859fa975b4bc042334a272eef965f5b/campaign/agent-a/archives/LAW-0024.zip) · [Group report](../../docs/B223-T585.md)
