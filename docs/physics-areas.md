@@ -1,4 +1,4 @@
-# Physics areas through B141
+# Physics areas through B142
 
 The entries describe conditional deductions and simulated measurements. Each linked batch names its observable, admissible instruments, conditions for failure and data sources. The cross-sector program tests whether the same local interaction supplies multiple instrument readings.
 
@@ -15,5 +15,7 @@ The entries describe conditional deductions and simulated measurements. Each lin
 | [B140](B140.md) | Mechanics and material distance | An internal mode yields spans 2.69675953 and 3.30324047 with an identical center trajectory. | Applied impulse from pressure and independent mark scale. | Two unit masses, unit grounding and link stiffness, rest length 3, specified readout gate. | A center-only spatial rule fails. |
 | [B141](B141.md) | Mechanics and relativity | Same two legs at v=0.60 gave a −0.0666146624 split of normalized matter rates. | Two independent rest frequencies 0.25 and 0.8 rad/update. | Synchronous quantum walk, marked lattice, carrier phase, ideal reversal, c=1; optical comparator supplies Lorentz contraction. | A universal proper-interval clock fails at these finite angles. The small-angle continuum limit remains viable. |
 | [B141](B141.md) | Material distance and recoil | Stationary reflected carrier read 4.4554 bar marks; velocity-recoil forecast 4.35734197. | Marked four-spring bar compliance 1 and known reflected flux. | Bragg phase momentum, ℏ=1, perfect reflection, mechanical equilibrium. | Velocity-only recoil fitted to the origin slope fails. |
+| [B142](B142.md) | Quantum matter and measurement | Two opposite orders produced 0.8016616 echo visibility with signed y +0.27248885. | Zero-exposure unit visibility and signed analyzer. | Finite periodic lattice, fixed coin amplitudes, global update and ideal coherent split/recombination. | Scalar exposure sum fails for noncommuting coins. A common Hamiltonian beyond this toy model is open. |
+| [B142](B142.md) | Many-body and material readout | The finite packet left 0.107399985 in the marked aperture, initially 0.970500852. | Thirteen independently marked sites and launch envelope. | Single-particle wave packet, two material programs, imposed arm preparation. | Static launch density and order-independent centroid fail; an interacting many-body generalization remains open. |
 
 [Earlier physics-area ledger through B137](physics-areas_B137.md) · [Historical provenance](B137-publication-recovery.md)
