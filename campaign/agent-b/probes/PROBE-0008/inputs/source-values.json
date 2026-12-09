@@ -1,0 +1,38 @@
+{
+ "lane": "PROBE-0008",
+ "agent": "B",
+ "source": {
+  "paper": "P. J. Mohr, D. B. Newell, B. N. Taylor and E. Tiesinga, Data and analysis for the CODATA 2017 special fundamental constants adjustment, Metrologia 55, 125 (2018)",
+  "copy_read": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=923939",
+  "data_cutoff": "1 July 2017",
+  "transcription": "read twice on 2026-12-09 through separate extractions of the NIST-hosted copy; both readings agree on every digit below. Internal check: h(IAC-17) times N_A(IAC-17) gives 3.99031271e-10 J s per mole, the molar Planck constant"
+ },
+ "unit": "h in 1e-34 J s; standard uncertainties in the same unit",
+ "inferred_h": {
+  "table": "table of inferred values of the Planck constant h in order of increasing standard uncertainty (Table 10)",
+  "NRC-17":  {"item": "B38.4", "kind": "Kibble balance", "h": "6.626070133", "u": "0.000000060", "laboratory": "National Research Council, Canada", "first_author_year": "Wood 2017"},
+  "IAC-17":  {"item": "B54.3", "kind": "silicon XRCD",   "h": "6.626070405", "u": "0.000000077", "laboratory": "International Avogadro Coordination", "first_author_year": "Bartl 2017"},
+  "NIST-17": {"item": "B38.3", "kind": "Kibble balance", "h": "6.626069934", "u": "0.000000088", "laboratory": "NIST, apparatus NIST-4", "first_author_year": "Haddad 2017"},
+  "IAC-15":  {"item": "B54.2", "kind": "silicon XRCD",   "h": "6.62607022",  "u": "0.00000013",  "laboratory": "International Avogadro Coordination"},
+  "NMIJ-17": {"item": "B54.4", "kind": "silicon XRCD",   "h": "6.62607013",  "u": "0.00000016",  "laboratory": "National Metrology Institute of Japan", "first_author_year": "Kuramoto 2017"},
+  "IAC-11":  {"item": "B54.1", "kind": "silicon XRCD",   "h": "6.62606994",  "u": "0.00000020",  "laboratory": "International Avogadro Coordination"},
+  "LNE-17":  {"item": "B38.5", "kind": "Kibble balance", "h": "6.62607040",  "u": "0.00000038",  "laboratory": "Laboratoire national de metrologie et d'essais, France", "first_author_year": "Thomas 2017"},
+  "NIST-15": {"item": "B38.2", "kind": "Kibble balance", "h": "6.62606936",  "u": "0.00000038",  "laboratory": "NIST, apparatus NIST-3, final result"},
+  "NIST-98": {"item": "B38.1", "kind": "Kibble balance", "h": "6.62606891",  "u": "0.00000058",  "laboratory": "NIST, earlier apparatus"}
+ },
+ "avogadro_inputs": {
+  "table": "input data table (Table 4), N_A in 1e23 per mole",
+  "IAC-11": ["6.02214095", "0.00000018"], "IAC-15": ["6.02214070", "0.00000012"], "IAC-17": ["6.022140526", "0.000000070"], "NMIJ-17": ["6.02214078", "0.00000015"]
+ },
+ "correlation_coefficients": {
+  "table": "correlation table (Table 5); every entry that involves a Kibble or a silicon item",
+  "IAC-11,IAC-15": 0.245, "IAC-11,IAC-17": 0.188, "IAC-11,NMIJ-17": 0.134, "IAC-15,IAC-17": 0.303, "IAC-15,NMIJ-17": 0.276, "IAC-17,NMIJ-17": 0.205,
+  "NIST-98,NIST-15": 0.090,
+  "not_listed": "no coefficient between Kibble balances of different laboratories, between NIST-15 and NIST-17, or between any Kibble item and any silicon item; taken as zero"
+ },
+ "conversion": "h = c M_u A_r(e) alpha^2 / (2 R_infinity N_A) with M_u = 0.001 kg per mole (equation 6); relative uncertainty of A_r(e) alpha^2 / R_infinity 4.5e-10",
+ "source_statements_read_before_the_freeze": [
+  "the Task Group applied an expansion factor of 1.7 to the uncertainties of the Kibble-balance h data and the XRCD N_A data",
+  "the paper reports the largest XRCD-Kibble differences as IAC-17 against NIST-17, NRC-17 and NIST-15"
+ ]
+}
