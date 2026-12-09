@@ -10,7 +10,7 @@ The same masses and measured projected length predict the nearly edge-on Shapiro
 
 ## B75 · Radar and two clocks across an incoming gravitational shell
 
-The dimensionless angular curvature readout is r² times the spherical sectional curvature. It responds to the mass already inside; assigning the final mass before arrival gives the wrong sign of the change relative to baseline. [Evidence](B75.md)
+The dimensionless angular curvature readout is r² times the spherical sectional curvature. It responds to the mass already inside; assigning the final mass before arrival overestimates the curvature before the energy arrives. [Evidence](B75.md)
 
 ## B74 · Material clocks in a boundary-driven exclusion process
 

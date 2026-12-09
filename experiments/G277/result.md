@@ -1,6 +1,6 @@
 # G277 · Angular curvature before arrival
 
-The dimensionless angular curvature readout is r² times the spherical sectional curvature. It responds to the mass already inside; assigning the final mass before arrival gives the wrong sign of the change relative to baseline.
+The dimensionless angular curvature readout is r² times the spherical sectional curvature. It responds to the mass already inside; assigning the final mass before arrival overestimates the curvature before the energy arrives.
 
 | Candidate | Within threshold | Maximum absolute error | Maximum error / tolerance |
 |---|---:|---:|---:|

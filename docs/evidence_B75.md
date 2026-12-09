@@ -14,7 +14,7 @@ Project instructions for recovering experiments, preserving new results, and res
 
 ## B75 · Radar and two clocks across an incoming gravitational shell
 
-The dimensionless angular curvature readout is r² times the spherical sectional curvature. It responds to the mass already inside; assigning the final mass before arrival gives the wrong sign of the change relative to baseline.
+The dimensionless angular curvature readout is r² times the spherical sectional curvature. It responds to the mass already inside; assigning the final mass before arrival overestimates the curvature before the energy arrives.
 
 | Experiment | Primary model | Readings within threshold | Archive |
 |---|---|---:|---|
