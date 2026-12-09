@@ -1,5 +1,11 @@
 # Physics areas, measurements and supplied laws
 
+## B124 · Does the material return information as well as energy?
+
+Funded held-out readings ranged from -0.193477 to 0.293608 Ramsey y. Maximum candidate error 6.94e-16; full-swap gave an alternative error of 0.174756 Ramsey y. Funded held-out readings ranged from 1.87237e-32 to 1.20565 E₀. Maximum candidate error 7.62e-13; mixed-loop gave an alternative error of 0.64765 E₀.
+
+Two frequency-matched modes, a coherent exchange angle per pulse, a phase reference, harmonic traps, known materials and charge, vacuum initial preparations, Fock commutators with ℏ=0.9 p₀L₀/rad, beam-splitter coupling, detector efficiencies and the return protocol are supplied. No mode-resolved continuum bath, light propagation or gravitational interaction is calculated. [Results and evidence levels](B124.md)
+
 ## B123 · Reunion after two finite relativistic recoils
 
 Two finite recoil encounters returned 22/30 launched preparations by the deadline. The fine light-front comb recovered proper intervals to 0.000989345 time units, but the free scalar clock missed a recoil-coupled spin z by 0.2328418.

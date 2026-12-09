@@ -1,0 +1,296 @@
+{
+  "id": "T336",
+  "title": "Restoration of spin visibility by a reversible matter memory",
+  "model": "memory",
+  "port": "contrast",
+  "unit": "Ramsey contrast",
+  "meaning": "Measure both transverse spin quadratures on separate identical ensembles to reconstruct contrast.",
+  "cases": [
+    {
+      "name": "uncoupled-cal",
+      "word": [
+        [
+          1.0,
+          0,
+          0
+        ],
+        [
+          0,
+          1.0,
+          0
+        ]
+      ],
+      "mass": 1,
+      "omega": 1,
+      "charge": 1,
+      "role": "calibration",
+      "bank": 3
+    },
+    {
+      "name": "one-exchange",
+      "word": [
+        [
+          1.0,
+          0,
+          0.73
+        ]
+      ],
+      "mass": 1,
+      "omega": 1,
+      "charge": 1,
+      "role": "calibration",
+      "bank": 2
+    },
+    {
+      "name": "zero-drive",
+      "word": [
+        [
+          0,
+          0,
+          0.8
+        ],
+        [
+          0,
+          0,
+          -0.5
+        ]
+      ],
+      "mass": 1,
+      "omega": 1,
+      "charge": 1,
+      "role": "null",
+      "bank": 3
+    },
+    {
+      "name": "unmix-echo",
+      "word": [
+        [
+          1.0,
+          0,
+          0.94
+        ],
+        [
+          0,
+          0,
+          -0.94
+        ],
+        [
+          -1.0,
+          0,
+          0
+        ],
+        [
+          0,
+          0.96,
+          0
+        ]
+      ],
+      "mass": 1,
+      "omega": 1,
+      "charge": 1,
+      "role": "held-out",
+      "bank": 5
+    },
+    {
+      "name": "mixed-loop",
+      "word": [
+        [
+          1.2,
+          0,
+          0.95
+        ],
+        [
+          0,
+          0.95,
+          -0.74
+        ],
+        [
+          -0.35,
+          0,
+          1.05
+        ],
+        [
+          0,
+          -0.7,
+          -1.08
+        ]
+      ],
+      "mass": 1,
+      "omega": 1,
+      "charge": 1,
+      "role": "held-out",
+      "bank": 5
+    },
+    {
+      "name": "heavy-revisit",
+      "word": [
+        [
+          0,
+          0.8,
+          0.9
+        ],
+        [
+          0.8,
+          0,
+          0.9
+        ],
+        [
+          0,
+          -0.8,
+          0.9
+        ]
+      ],
+      "mass": 2.3,
+      "omega": 0.68,
+      "charge": 1.28,
+      "role": "held-out",
+      "bank": 4
+    },
+    {
+      "name": "negative-charge",
+      "word": [
+        [
+          0,
+          -0.7,
+          -1.08
+        ],
+        [
+          -0.35,
+          0,
+          1.05
+        ],
+        [
+          0,
+          0.95,
+          -0.74
+        ],
+        [
+          1.2,
+          0,
+          0.95
+        ]
+      ],
+      "mass": 0.72,
+      "omega": 1.37,
+      "charge": -0.88,
+      "role": "held-out",
+      "bank": 5
+    },
+    {
+      "name": "full-swap",
+      "word": [
+        [
+          1.3,
+          0.3,
+          1.5707963267948966
+        ],
+        [
+          0,
+          0.8,
+          -1.5707963267948966
+        ],
+        [
+          0.1,
+          0.7,
+          0.67
+        ],
+        [
+          0,
+          0.92,
+          0.68
+        ]
+      ],
+      "mass": 1,
+      "omega": 1,
+      "charge": 1,
+      "role": "held-out",
+      "bank": 5
+    },
+    {
+      "name": "memory-eraser",
+      "word": [
+        [
+          1.2,
+          0,
+          0
+        ],
+        [
+          0,
+          1.2,
+          0
+        ],
+        [
+          0,
+          0,
+          1.18
+        ]
+      ],
+      "mass": 1,
+      "omega": 1,
+      "charge": 1,
+      "role": "held-out",
+      "bank": 4
+    },
+    {
+      "name": "bank-exhausted",
+      "word": [
+        [
+          1.0,
+          0,
+          0.94
+        ],
+        [
+          0,
+          0,
+          -0.94
+        ],
+        [
+          -1.0,
+          0,
+          0
+        ],
+        [
+          0,
+          0.96,
+          0
+        ]
+      ],
+      "mass": 1,
+      "omega": 1,
+      "charge": 1,
+      "role": "held-out",
+      "bank": 3
+    },
+    {
+      "name": "returned-actuator-feed",
+      "word": [
+        [
+          0,
+          -0.26653467097788747,
+          0.78
+        ],
+        [
+          0.55,
+          0,
+          -0.78
+        ],
+        [
+          0,
+          0.26653467097788747,
+          0.31
+        ]
+      ],
+      "mass": 1,
+      "omega": 1,
+      "charge": 1,
+      "role": "held-out",
+      "bank": 4
+    }
+  ],
+  "cuts": [
+    14,
+    20
+  ],
+  "level": "The B119 impulse and action calibration transfer to an independently read resonant material mode inside a supplied quadratic quantum model.",
+  "supplied": "Two frequency-matched modes, a coherent exchange angle per pulse, a phase reference, harmonic traps, known materials and charge, vacuum initial preparations, Fock commutators with \u210f=0.9 p\u2080L\u2080/rad, beam-splitter coupling, detector efficiencies and the return protocol are supplied. No mode-resolved continuum bath, light propagation or gravitational interaction is calculated."
+}

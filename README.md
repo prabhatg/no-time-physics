@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**B123 · T334 and G397.** Two finite recoil encounters returned 22/30 launched preparations by the deadline. The fine light-front comb recovered proper intervals to 0.000989345 time units, but the free scalar clock missed a recoil-coupled spin z by 0.2328418. [Evidence and downloads](docs/evidence.md) · [Theory checkpoint](docs/theory-after-B123.md)
+**B124 · T337 and G399.** Funded held-out readings ranged from -0.193477 to 0.293608 Ramsey y. Maximum candidate error 6.94e-16; full-swap gave an alternative error of 0.174756 Ramsey y. Funded held-out readings ranged from 1.87237e-32 to 1.20565 E₀. Maximum candidate error 7.62e-13; mixed-loop gave an alternative error of 0.64765 E₀. [Evidence and downloads](docs/evidence.md) · [Theory checkpoint](docs/theory-after-B124.md)
 
 **Historical checkpoint B117 · T319 and G382.** Two funded returns give identical paid counters and rod marks but split the spin-z reading by 0.16543. A ten-contact ordered record reaches the clock target on every funded read in this grid. Its cost reduces success per launch in four of eight preparations. [Theory at B117](docs/theory-after-B117.md) · [Evidence and reports](docs/evidence.md) · [50-experiment download](project/B108-B117.zip) · [SHA-256](docs/B108-B117_download.sha256)
 

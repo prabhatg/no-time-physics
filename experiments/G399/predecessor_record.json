@@ -1,0 +1,18 @@
+{
+  "source_commit": "bd80956232a62a8341c8d2c6d7c02d28478d2cdd",
+  "path": "experiments/G395/paths.csv",
+  "source_case": "0",
+  "field": "actuator_J1",
+  "signed_impulse": -0.21322773678231,
+  "decision_input": {
+    "path": "experiments/T323/scores.csv",
+    "case": "reverse",
+    "field": "funded_conditional",
+    "value": -0.652675992788,
+    "criterion": "If signed reversed-loop Ramsey y < \u22120.10, reverse the memory coupling on recontact; otherwise retain one mixing polarity and change only drive sign.",
+    "first_branch_chosen": true
+  },
+  "source_selection": "first returned CSV row with 0.18 <= |actuator_J1| <= 2.40",
+  "mapped_signed_drive": -0.26653467097788747,
+  "transducer": "one source impulse unit = one p0, drive = signed impulse / 0.80"
+}

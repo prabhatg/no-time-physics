@@ -1,11 +1,12 @@
 # Physics without fundamental time
 
-**Current checkpoint B123 · T334 and G397.** Two finite recoil encounters returned 22/30 launched preparations by the deadline. The fine light-front comb recovered proper intervals to 0.000989345 time units, but the free scalar clock missed a recoil-coupled spin z by 0.2328418.
+**Current checkpoint B124 · T337 and G399.** Funded held-out readings ranged from -0.193477 to 0.293608 Ramsey y. Maximum candidate error 6.94e-16; full-swap gave an alternative error of 0.174756 Ramsey y. Funded held-out readings ranged from 1.87237e-32 to 1.20565 E₀. Maximum candidate error 7.62e-13; mixed-loop gave an alternative error of 0.64765 E₀.
 
-[Theory after B123](theory-after-B123.md) · [Physics areas and assumptions](physics-areas.md) · [B-series history](B-series-status.md)
+[Theory after B124](theory-after-B124.md) · [Physics areas and assumptions](physics-areas.md) · [B-series history](B-series-status.md)
 
 ## Experiments and original archives
 
+- [B124 · Does the material return information as well as energy?](B124.md) · [Archive SHA-256](B124_checksums.sha256) · [Clean replays](replay/B124.jsonl)
 - [B123 · Reunion after two finite relativistic recoils](B123.md) · [Archive SHA-256](B123_checksums.sha256) · [Clean replays](replay/B123.jsonl)
 - [B122 · From a calibrated kick to gravity inside a sealed calorimeter](B122.md) · [Archive SHA-256](B122_checksums.sha256) · [Clean replays](replay/B122.jsonl)
 - [B121 · Gauge representation transfer and weak flavor clocks across energy](B121.md) · [Archive SHA-256](B121_checksums.sha256) · [Clean replays](replay/B121.jsonl)
@@ -17,6 +18,6 @@
 
 ## Next comparison
 
-Apply the calibrated inverse mechanical pulse locally at each collision and let its latency vary. Check whether agreement survives free precession before the correction arrives.
+Test the same impulse on finite-duration interactions for which a trap can move before the drive has finished.
 
-The next available identifiers are T335 and G398.
+The next available identifiers are T338 and G400.
