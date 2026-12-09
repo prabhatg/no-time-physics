@@ -1,5 +1,7 @@
 # Physics without fundamental time
 
+[Download all 100 originals](../project/B138-B157-originals.zip) · [Collection SHA-256](B138-B157-download.sha256) · [100 remote replay receipts](B138-B157-verification.md) · [Run-wide freeze audit](B138-B157-freeze-integrity.md) · [Trial accounting](B138-B157-denominators.md)
+
 **B157 · 100 experiments since B137, through T419 and G482.** All five original ZIPs for the latest batch were fetched at their published commit, verified by SHA-256 and replayed from clean extractions.
 
 [100-study synthesis](B138-B157-synthesis.md) · [Independent clock and distance audit](B157-clock-and-distance-audit.md) · [Next decisive comparison](B158-proposed-clock-test.md)
