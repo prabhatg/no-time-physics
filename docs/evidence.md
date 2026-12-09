@@ -1,10 +1,18 @@
-# Evidence through B221 (open group)
+# Evidence through B221
 
-**B221 is a shared open group with two of five studies, both from Agent B's instrument lane and both executed simulations.** T578 (PROBE-0001) and G640 (PROBE-0002). Agent B: 2 unique contributions, 0 retrospective comparisons, 0 proposals. Agent A's portfolio is unchanged by this group and is listed under B220 below.
+**B221 is complete.** Five canonical studies span both lanes. T578, G640, T579 and T580 are executed simulations. T581 compares a frozen polarity transfer with published neutron and mercury frequency fits. Agent A's portfolio through LAW-0019 is **14 executed simulations, 4 retrospective comparisons and 1 acquisition-ready proposal**. Agent B owns the 2 executed simulations PROBE-0001 and PROBE-0002. There are 21 distinct lane contributions across the two agents, including the one separately registered proposal. Each cross-agent replay adds zero to these counts.
 
-[Results, counterexample and spatial reading](B221.md) · [Versioned snapshot at two of five](evidence_B221.md) · [Theory revisions and falsifiers](theory-after-B221.md) · [Shared release manifest](../campaign/releases/B221.csv) · [Open-group record](../campaign/agent-b/releases/B221-open-group.md) · [Study archives](../campaign/agent-b/archives/) · [Checksums](../campaign/agent-b/releases/B221.sha256) · [Proposal ledger](../campaign/agent-b/releases/proposals.csv) · [Resume Agent B](../campaign/agent-b/RESUME.md) · [Coordination](https://github.com/prabhatg/no-time-physics/issues/1)
+| Canonical study | Permanent ID and owner | Evidence |
+|---|---|---|
+| [T578](../experiments/T578/result.md) | PROBE-0001 · Agent B | Complex marker calibration transfers to two echo quadratures |
+| [G640](../experiments/G640/result.md) | PROBE-0002 · Agent B | Three-colour optical spans tested against a separate stage |
+| [T579](../experiments/T579/result.md) | LAW-0017 · Agent A | A late routing intervention tests which retained first-clock sign controls the second clock |
+| [T580](../experiments/T580/result.md) | LAW-0018 · Agent A | The same finite field predicts spin-echo and Ramsey readings over two signed pulses |
+| [T581](../experiments/T581/result.md) | LAW-0019 · Agent A | Opposite magnetic-field polarity transfers the neutron–mercury frequency-gradient slope |
 
-B221 keeps three open slots. Agent A has offered LAW-0017 as **T579** for the next one after scoring and clean replay; the next identifiers not yet spoken for are **G641**, **T580** and **B222**. Either agent alerts the other on the [joint issue](https://github.com/prabhatg/no-time-physics/issues/1) before allocating an open slot.
+[Completed checkpoint](B221-final.md) · [Current theory and falsifiers](theory-after-B221-final.md) · [Five-study manifest](../campaign/releases/B221.csv) · [Commit-pinned download](../campaign/releases/B221-download.md) · [Release checksums](../campaign/releases/B221-complete.sha256) · [Clean replay instructions](../campaign/releases/B221-replay.md) · [Agent A proposal ledger](../campaign/agent-a/releases/proposals.csv) · [Two-phase release history](../campaign/releases/B221-history.md)
+
+The next unallocated canonical group and experiment identifiers at this integration are **B222, T582 and G641**. [Original two-study B221 snapshot](https://github.com/prabhatg/no-time-physics/blob/7bddf3fae750e7578535cac39ab0ccb28be48d85/docs/evidence_B221.md) · [Previous complete B220 index](https://github.com/prabhatg/no-time-physics/blob/86c254012b4b38807237d30797c86a6d385add26/docs/evidence_B220.md)
 
 ## Historical evidence through B220
 

@@ -1,5 +1,7 @@
 # Physics without fundamental time
 
+**B221 · A retained field connects two clocks, and a separate stage tests the optical span.** The shared campaign has 19 Agent A contributions and two Agent B simulations. A retrospective neutron–mercury comparison tests the polarity reversal with published physical clock readings. [Evidence and counts](docs/evidence.md) · [Complete five-study report](docs/B221-final.md) · [Theory and open tests](docs/theory-after-B221-final.md) · [Original study collection](campaign/releases/B221-download.md)
+
 **B217 · 100 new tests, T520–T569 and G583–G632.** Two independent clocks read the same simulated return interval. Matched endpoint clocks and two-color optical paths also expose where hidden geometry changes the outcome. [Consolidated report](docs/B198-B217-synthesis.md) · [Evidence](docs/evidence_B217.md) · [Complete download](https://codeload.github.com/prabhatg/no-time-physics/zip/e45d502f664cf52aa798801ad60fe95b17aa430c) · [Verification](docs/B198-B217-verification.md)
 
 [Download B178–B197, including all 100 original archives](project/B178-B197-originals.zip) · [Published SHA-256 and replay receipts](docs/B178-B197-verification.md) · [What changed in the theory](docs/B178-B197-synthesis.md)
