@@ -1,5 +1,19 @@
 # Physics areas, measurements and supplied laws
 
+## B88–B97 · A common finite recorder across ten model families
+
+- [B88 · Finite reversible writes on the returning carrier](B88.md)
+- [B89 · Local flight standards and mechanical recoil](B89.md)
+- [B90 · Quantum coherence and measurement under local noise](B90.md)
+- [B91 · Electromagnetic energy storage and work at a contact](B91.md)
+- [B92 · Strong-sector probes of ordered SU(2) gauge loops](B92.md)
+- [B93 · Weak flavor transport in ordered matter layers](B93.md)
+- [B94 · Thermal response and finite relaxation](B94.md)
+- [B95 · Transport of a local excitation through three sites](B95.md)
+- [B96 · Gravity and astrophysical radial ranging](B96.md)
+- [B97 · Cosmological clocks and independent optical distances](B97.md)
+
+
 ## B87 · Gravitational lens delay, absolute flux and thermal cosmic clocks
 
 At z=6.34 the adiabatic prediction of about 20.01 K is inside the water-line interval, as is the mild exponent 0.94. Constant present-day temperature falls outside. This thermal reading does not independently measure cosmic age. [Evidence](B87.md)

@@ -1,5 +1,8 @@
 # Physics without fundamental time
 
+**B97 · T269 and G332.** [Current theory](docs/theory-after-B97.md) · [Evidence](docs/evidence.md) · [50-experiment download](project/B88-B97.zip)
+
+
 This project tests a candidate unified theory in which time and distance both emerge from local events and material records. Clock agreement is the primary test. An independent spatial instrument tests distance on the same preparation wherever possible. Each experiment identifies the clocks, spatial structure and physical laws still supplied by its simulator.
 
 - [Research goal](RESEARCH_GOAL.md)

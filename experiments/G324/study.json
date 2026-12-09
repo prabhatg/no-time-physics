@@ -1,0 +1,9 @@
+{
+  "id": "G324",
+  "batch": 94,
+  "channel": 4,
+  "title": "Internal energy change after return",
+  "units": "energy",
+  "system": "Thermal response and finite relaxation",
+  "physics": "Start with excited probability 0.24, gap 0.55 and inverse temperature β=1.2. An encounter quenches the gap to 0.55 or 1.7, at fixed populations, then relaxes toward 1/(1+exp(β gap)) through dimensionless contact strengths 0.37 or 0.82. Positive heat enters the witness and positive work is done on it. A matrix exponential independently checks the scalar relaxation rule. The rival equilibrates at every contact. Entropy uses natural logarithms and kB=1. The weakly coupled bath and switching protocol are external to the recorder energy account."
+}
