@@ -28,7 +28,7 @@ def digest(path):
 
 run(["git", "init", "-q", "."], checkout)
 run(["git", "remote", "add", "origin", "https://github.com/prabhatg/no-time-physics.git"], checkout)
-run(["git", "sparse-checkout", "set", "campaign/agent-b", "campaign/releases", "experiments/T586"], checkout)
+run(["git", "sparse-checkout", "set", "campaign/agent-b", "campaign/releases", "experiments/T586", "experiments/G644"], checkout)
 run(["git", "fetch", "-q", "--depth", "1", "--filter=blob:none", "origin", sha], checkout)
 run(["git", "checkout", "-q", "FETCH_HEAD"], checkout)
 out = {"commit": run(["git", "rev-parse", "HEAD"], checkout).strip(), "checks": {}}

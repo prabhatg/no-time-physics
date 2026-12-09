@@ -14,7 +14,7 @@ bd ready
 bd list --status in_progress
 ```
 
-`restore.sh` verifies the snapshot checksum, initialises an embedded Dolt workspace with prefix `probe`, imports the export, re-exports it and checks that ids, titles, statuses and dependencies are identical. A clean restore on Linux reproduced all 49 beads and 22 dependencies of this snapshot.
+`restore.sh` verifies the snapshot checksum, initialises an embedded Dolt workspace with prefix `probe`, imports the export, re-exports it and checks that ids, titles, statuses and dependencies are identical. A clean restore on Linux reproduced all 50 beads and 22 dependencies of this snapshot.
 
 ## Updating
 
