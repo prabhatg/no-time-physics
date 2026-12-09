@@ -1,13 +1,14 @@
 # Physics without fundamental time
 
-**B154 · 85 experiments since B137, through T412 and G474.** All five original ZIPs for the latest batch were fetched at their published commit, verified by SHA-256 and replayed from clean extractions.
+**B155 · 90 experiments since B137, through T414 and G477.** The latest five original ZIPs passed their local clean replays. Download verification follows publication.
 
-[Latest findings and original downloads](B154.md) · [Theory and next test](theory-after-B154.md) · [Calibration and assumptions by area](physics-areas_B154.md)
+[Latest findings and original downloads](B155.md) · [Theory and next test](theory-after-B155.md) · [Calibration and assumptions by area](physics-areas_B155.md)
 
 B118–B136 have 95 replayed original archives. B137 has five independent recalculations against published measurements. Its original ZIPs and scoped histories remain outstanding. [B137 evidence and recovery record](B137.md).
 
 | Batch | Tested observable or comparison | Reproduction |
 |---|---|---|
+| [B155](B155.md) | Ordering of gravitational-wave polarizations in a clock array | [Theory](theory-after-B155.md) · [SHA-256](B155_checksums.sha256) · [Local replays](replay/B155-local.jsonl) |
 | [B154](B154.md) | A plane gravitational wave read by clocks and a marked detector | [Theory](theory-after-B154.md) · [SHA-256](B154_checksums.sha256) · [Downloaded replays](replay/B154.jsonl) |
 | [B153](B153.md) | A silent clock distinguishes specimen-fixed from renewed mobility | [Theory](theory-after-B153.md) · [SHA-256](B153_checksums.sha256) · [Downloaded replays](replay/B153.jsonl) |
 | [B152](B152.md) | A finite thermal contact leaves a measurable endpoint memory | [Theory](theory-after-B152.md) · [SHA-256](B152_checksums.sha256) · [Downloaded replays](replay/B152.jsonl) |
@@ -28,4 +29,4 @@ B118–B136 have 95 replayed original archives. B137 has five independent recalc
 
 [Earlier evidence and original references through B137](evidence_B137.md) · [Earlier sector results](physics-areas_B137.md)
 
-The next available identifiers are **B155, T413 and G475**.
+The next available identifiers are **B156, T415 and G478**.

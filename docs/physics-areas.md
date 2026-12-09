@@ -1,4 +1,4 @@
-# Physics areas through B154
+# Physics areas through B155
 
 The entries describe conditional deductions and simulated measurements. Each linked batch names its observable, admissible instruments, conditions for failure and data sources. The cross-sector program tests whether the same local interaction supplies multiple instrument readings.
 
@@ -47,5 +47,7 @@ The entries describe conditional deductions and simulated measurements. Each lin
 | [B153](B153.md) | Quantum probe and measurement | Neighbor-revisit Ramsey contrast 0.135889570 and jitter ledger exhaustion 0.503595628 | Phase per transformed cell and single-contact mobility | Specified Ramsey readout and one-write logger | Renewed mobility fails both; no inference of an action scale |
 | [B154](B154.md) | Gravity and astrophysics | Wave-induced signed frequency shift of an oblique pulse train and y-velocity memory | Incoming plus-mode differential acceleration per marked unit arm | Brinkmann vacuum metric, geodesics, c=1, null-coordinate scale and initial rest | Plus-only projection fails oblique clocks and transverse markers. Both rules pass the co-propagating null train. |
 | [B154](B154.md) | Relativity and distance | Change of the transverse marker span at wave exit | Incoming screen length standard | Projected separation and registry at fixed null coordinate u | One-polarization rival misses up to 0.0509061 screen lengths. |
+| [B155](B155.md) | Gravitational-wave astrophysics | Opposing frequency standards resolve order of two tidal polarizations | Same unit plus-mode differential acceleration as B154 | Given ordered trace-free pulse train and synchronized outgoing inertial frame | Sorting pulses misses up to 0.105362 in the signed frequency difference. |
+| [B155](B155.md) | Geometry and mechanics | Oriented cross-response of a pair of marked orthogonal baselines | Unit incoming screen baselines | Prescribed null synchronization and plane-wave geodesic evolution | Sorting pulses misses up to 0.126060 in the antisymmetric cross-reading. |
 
 [Earlier physics-area ledger through B137](physics-areas_B137.md) · [Historical provenance](B137-publication-recovery.md)
