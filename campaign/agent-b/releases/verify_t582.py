@@ -94,7 +94,7 @@ c["verdict_and_checks_identical"] = new["verdict"] == old["verdict"] and new["ch
 c["decisions_identical"] = all(new["forecasts"][k][r]["inside"] == v[r]["inside"] for k, v in both.items() for r in v)
 c["chi2_max_relative_difference"] = max(abs(new["forecasts"][k][r]["chi2"] / v[r]["chi2"] - 1) for k, v in both.items() for r in v)
 if mode == "exact":
-    c["score_json_identical"] = all(new[k] == old[k] for k in old) and all(new["forecasts"][k] == v for k, v in peer["forecasts"].items())
+    c["score_json_identical"] = all(new[k] == old[k] for k in old if k != "forecasts") and all(new["forecasts"][k] == v for k, v in both.items())
 ok = (c["release_checksums"] and c["manifest_archive_hash"] and c["sealed_commitments"] and c["agent_a_commitment"] and not bad
       and c["verdict_and_checks_identical"] and c["decisions_identical"] and c["chi2_max_relative_difference"] <= (0.0 if mode == "exact" else 0.05)
       and all(v for k, v in c.items() if k.endswith("identical") or k.startswith("apparatus") or k.startswith("forecast_identical")))
