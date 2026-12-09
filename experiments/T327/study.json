@@ -1,0 +1,258 @@
+{
+  "id": "T327",
+  "title": "Which kinetics does exponential work select?",
+  "observable": "expwork",
+  "unit": "dimensionless",
+  "primary": "barker",
+  "rival": "metropolis",
+  "rival_mode": "law",
+  "expected_separation": 0.0,
+  "denominator": "issued launch",
+  "interpretation": "Both detailed-balance dynamics can satisfy the cyclic identity. This observable measures an ensemble invariant and by itself selects neither mechanism. The recorded finite-return subset is a second, biased ensemble.",
+  "supplied": "The simulator stipulates four ordered sites with open ends, nearest-neighbor exposure order, a two-excitation Gibbs preparation, site potential, pair repulsion, bath inverse temperature, the contact kernel, and one synthetic neutral calibration per bond class. Detector heat per debit, recoil levers, phase gain in radians per impulse, local forces, Hooke compliance and length units are supplied. The simulator has event order and no continuous duration. No laboratory temperature, elapsed time, universal action scale, \u210f, c, G or metric is inferred.",
+  "cases": [
+    {
+      "label": "neutral",
+      "profile": [
+        0,
+        1,
+        -2,
+        2
+      ],
+      "beta": 1.0,
+      "repulsion": 0,
+      "neutral_jumps": 375,
+      "neutral_trials": 1000,
+      "flanked_jumps": 150,
+      "source_neutral": 0.375,
+      "source_factor": 0.4,
+      "source_spectator": false,
+      "fields": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "bonds": [
+        2,
+        1,
+        0,
+        1
+      ],
+      "kicks": [
+        1,
+        2,
+        -1
+      ],
+      "phase_unit": 0.24,
+      "budget": 2,
+      "token": 0.125,
+      "springs": [
+        2.0,
+        3.0,
+        5.0,
+        4.0
+      ],
+      "loads": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rests": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "feedback": false,
+      "error": 0.5
+    },
+    {
+      "label": "drive-A",
+      "profile": [
+        0,
+        1,
+        -2,
+        2
+      ],
+      "beta": 0.85,
+      "repulsion": 1,
+      "neutral_jumps": 375,
+      "neutral_trials": 1000,
+      "flanked_jumps": 150,
+      "source_neutral": 0.375,
+      "source_factor": 0.4,
+      "source_spectator": false,
+      "fields": [
+        6,
+        -9,
+        3,
+        -6,
+        12,
+        -3
+      ],
+      "bonds": [
+        1,
+        2,
+        0,
+        1,
+        0,
+        2
+      ],
+      "kicks": [
+        1,
+        2,
+        -1
+      ],
+      "phase_unit": 0.24,
+      "budget": 3,
+      "token": 0.125,
+      "springs": [
+        2.0,
+        3.0,
+        5.0,
+        4.0
+      ],
+      "loads": [
+        0.15,
+        0.7,
+        -0.2,
+        1.5
+      ],
+      "rests": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "feedback": false,
+      "error": 0.12
+    },
+    {
+      "label": "drive-B",
+      "profile": [
+        2,
+        -1,
+        0,
+        3
+      ],
+      "beta": 1.25,
+      "repulsion": 3,
+      "neutral_jumps": 375,
+      "neutral_trials": 1000,
+      "flanked_jumps": 150,
+      "source_neutral": 0.375,
+      "source_factor": 0.4,
+      "source_spectator": false,
+      "fields": [
+        -6,
+        3,
+        12,
+        -9,
+        6,
+        -6
+      ],
+      "bonds": [
+        1,
+        0,
+        2,
+        1,
+        2,
+        0
+      ],
+      "kicks": [
+        1,
+        2,
+        -1
+      ],
+      "phase_unit": 0.24,
+      "budget": 2,
+      "token": 0.125,
+      "springs": [
+        2.0,
+        3.0,
+        5.0,
+        4.0
+      ],
+      "loads": [
+        0.15,
+        0.7,
+        -0.2,
+        1.5
+      ],
+      "rests": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "feedback": false,
+      "error": 0.24
+    },
+    {
+      "label": "new-material",
+      "profile": [
+        0,
+        1,
+        -2,
+        2
+      ],
+      "beta": 1.1,
+      "repulsion": 2,
+      "neutral_jumps": 375,
+      "neutral_trials": 1000,
+      "flanked_jumps": 150,
+      "source_neutral": 0.375,
+      "source_factor": 0.4,
+      "source_spectator": false,
+      "fields": [
+        9,
+        3,
+        -6,
+        12,
+        -3,
+        -9
+      ],
+      "bonds": [
+        2,
+        1,
+        2,
+        0,
+        1,
+        0
+      ],
+      "kicks": [
+        1,
+        -2,
+        3
+      ],
+      "phase_unit": 0.36,
+      "budget": 4,
+      "token": 0.1875,
+      "springs": [
+        4.0,
+        2.5,
+        8.0,
+        3.0
+      ],
+      "loads": [
+        0.15,
+        0.7,
+        -0.2,
+        1.5
+      ],
+      "rests": [
+        0.85,
+        1.1,
+        1.25,
+        1.05
+      ],
+      "feedback": false,
+      "error": 0.08
+    }
+  ],
+  "level": "Simulated population test of a local dynamics and calibration-equivalent alternative",
+  "previous_public_commit": "1b4acc4db80aa90259a721e53dae2c23e4fc3576",
+  "choice_after_predecessor": "B119 reported this closed-loop drive work intervention: Held-out funded readings spanned 3.28363e-32 to 0.83291 E\u2080. The worst transfer error was 5.55e-16. The alternative missed light-reverse by 1.37671 E\u2080. Held-out drive work from the impulse calibration and a separately specified harmonic trap. The existence of a regenerative closed-drive control motivates cycling the external field back to zero and comparing two reversible kernels against both a work identity and a material clock."
+}
