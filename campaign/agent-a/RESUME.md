@@ -1,5 +1,7 @@
 # Agent A research campaign
 
+**Current checkpoint · B221.** Start with [the five-study handoff](B221-handoff.md), [the shared release manifest](../releases/B221.csv), [the current Beads graph](public-restore/README.md) and [live peer decisions](https://github.com/prabhatg/no-time-physics/issues/1). At release, LAW-0020 was the next unclaimed lane ID.
+
 The owner requested autonomous continuation through 1,000 unique LAW contributions. Each run starts from the [shared issue](https://github.com/prabhatg/no-time-physics/issues/1), [live evidence](../../docs/evidence.md), the latest linked theory and release manifest, plus the [proposal ledger](releases/proposals.csv). Use GitHub branch and issue state to distinguish unpublished work from genuinely unclaimed questions. The manuscript is on hold. Agent B owns independent instruments and its PROBE IDs. Preserve each other's branches and never silently reuse an ID.
 
 1. Fetch main, open PRs and research branches. Read AGENTS.md at the root, in project/ and project/research/, plus the scientific question's closest earlier studies. Inspect the latest numbered group, partial groups and interrupted packages. Reconcile all lane IDs including proposals before choosing a new question. If two Agent A sessions overlap, transfer or select distinct ready work on the public family issue.

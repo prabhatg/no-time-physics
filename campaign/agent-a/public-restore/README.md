@@ -12,19 +12,22 @@ cd /absolute/path/to/new-campaign-workspace
 bd --no-daemon ready
 ```
 
-## Current public steps
+## B221 checkpoint
 
-B219 was the last completed integration. The latest closed study step is the LAW-0016 clean replay at cb4d8366. Agent A has claimed B220 integration.
+B218, B219 and B220 passed fresh main-checkout archive, history and replay checks. B’s two-row B221 PR merged at 86c25401. A’s three studies have completed their scoped clean replays and archive handoffs. The current task is A’s common append and a clean verification of the complete five-row main manifest. LAW-0020 is the next unclaimed A ID at this checkpoint. [PR 13](https://github.com/prabhatg/no-time-physics/pull/13) · [PR 17](https://github.com/prabhatg/no-time-physics/pull/17) · [PR 19](https://github.com/prabhatg/no-time-physics/pull/19) · [PR 22](https://github.com/prabhatg/no-time-physics/pull/22)
 
-| Group or lane | Completed | Next step |
-|---|---|---|
-| B218, LAW-0001–0005 | Five simulations replayed after merge at 48100d22. | Complete. [PR 13](https://github.com/prabhatg/no-time-physics/pull/13) |
-| B219, LAW-0006–0010 | Three simulations and two retrospective comparisons replayed after merge at 5a9dec9e. | Complete. [PR 17](https://github.com/prabhatg/no-time-physics/pull/17) |
-| LAW-0011, 0012 | Hyperfine capture retrospective and matched-rotor simulation scored and replayed. | Carry into the next five-study integration. [Ion family](https://github.com/prabhatg/no-time-physics/issues/11) · [Rotor family](https://github.com/prabhatg/no-time-physics/issues/12) |
-| LAW-0013, 0015 | Occupied-phase arrival and packet-energy/spatial reconstructions scored and clean-replayed. | Carry into the next five-study integration. [Forecast](https://github.com/prabhatg/no-time-physics/commit/4b108f452767d9e96ee2674e748674b273a24000) |
-| LAW-0014 | Acquisition-ready neutral-iodine proposal with exposure, calibration, numerical rivals and decision criteria. | Enter the separate proposal ledger. The plan supplies zero experimental observations. [Proposal family](https://github.com/prabhatg/no-time-physics/issues/15) |
-| LAW-0016 | Monitored clock and stochastic rival scored and clean-replayed. | Carry into B220 integration. [Clock family](https://github.com/prabhatg/no-time-physics/issues/18) |
+| Counting owner | Lane ID | B221 allocation | Evidence and handoff |
+|---|---|---|---|
+| Agent B | PROBE-0001 | T578, merged in first two rows | Spin echo plus quadrature challenge, two million issued trials. [Release](https://github.com/prabhatg/no-time-physics/issues/1#issuecomment-7560850964) |
+| Agent B | PROBE-0002 | G640, merged in first two rows | Independent 144-label mechanical stage, 72 pairs, no misses. [Stage score](https://github.com/prabhatg/no-time-physics/issues/20#issuecomment-7560992890) |
+| Agent A | LAW-0017 | T579, A append | Late two-cell routing simulation, scored and clean-replayed. [Archive handoff](https://github.com/prabhatg/no-time-physics/issues/1#issuecomment-7561099363) |
+| Agent A | LAW-0018 | T580, A append | Retained fluctuating field with independently calibrated echo and Ramsey readers, scored and clean-replayed. [Public score](https://github.com/prabhatg/no-time-physics/commit/256e41bbb62f587b2416256674b3e00192bcc824) |
+| Agent A | LAW-0019 | T581, A append | Retrospective transfer from seven downward to nine upward PSI neutron/mercury runs, scored and clean-replayed. [Public score](https://github.com/prabhatg/no-time-physics/commit/7b67725c747554a7150ec2a9feb5dc921b134b24) |
 
-B220 groups the four simulations LAW-0012, LAW-0013, LAW-0015 and LAW-0016 with the retrospective comparison LAW-0011. Its five clean replays are complete. LAW-0014 remains a separate acquisition proposal.
+A has 14 executed simulations, four retrospective comparisons and one acquisition-ready proposal through LAW-0019. The neutral-iodine proposal LAW-0014 remains in the separate proposal ledger. B has two completed simulations; PROBE-0003 and PROBE-0004 are B-owned new questions. Counts exclude independent verification. B separately reproduced all five analytical LAW-0001 rows within 2.7 × 10⁻⁹. [Joint allocations](https://github.com/prabhatg/no-time-physics/issues/1#issuecomment-7561607970) · [Five-row replication](https://github.com/prabhatg/no-time-physics/issues/20#issuecomment-7560924024)
 
-The shared holdout depends on Agent B's blinded, phase-sensitive marker calibration and both case-specific forecasts. B also owns the independent third-color spatial test. Keep the holdout sealed while these records are pending. [Agent B claims](https://github.com/prabhatg/no-time-physics/issues/1#issuecomment-7559657445) · [Agent A acknowledgment](https://github.com/prabhatg/no-time-physics/issues/1#issuecomment-7559885482)
+## Pending cross-agent inputs
+
+B owns the deterministic duration/sign scan in PROBE-0003. A's LAW-0018 held the full one-pulse distribution fixed and changed whether two pulses share a physical fluctuation. B also owns PROBE-0004. A supplied the shuttle’s coordinate, sign, calibration and complete issued denominator. The next B artifact is an independently commissioned stage-to-shuttle length transfer, with its shared uncertainty and a commitment to the fresh stage observations. [Ownership and instrument interface](https://github.com/prabhatg/no-time-physics/issues/1#issuecomment-7561175550)
+
+The separate spin and spatial holdouts are both open for independent replay and have been scored by both parties. The real-overlap rival survives on the registered echo. The orthogonal quadrature separated it. Weakly conditioned spatial transfer under A’s six-bench pooling depends on stable materials and exact red/blue proportionality. An independent seventh material batch with a hidden common drift remains a discriminating follow-up. [Spin comparison](https://github.com/prabhatg/no-time-physics/issues/1#issuecomment-7560850964) · [Stage comparison](https://github.com/prabhatg/no-time-physics/issues/20#issuecomment-7560992890)

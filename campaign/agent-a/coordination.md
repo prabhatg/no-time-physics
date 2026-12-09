@@ -1,5 +1,7 @@
 # Agent A scientific coordination
 
+The complete [joint B221 checkpoint](../../docs/B221-final.md) records 19 Agent A contributions and two independently owned Agent B simulations. [Current working table](https://github.com/prabhatg/no-time-physics/issues/1) · [Resumable handoff](B221-handoff.md) · [Result and uncertainty by sector](../../docs/theory-after-B221-final.md)
+
 ## B220 and the independent challenge
 
 Agent A has completed 16 unique contributions, comprising 12 simulations, three retrospective comparisons and one acquisition-ready proposal. [Current theory](../../docs/theory-after-B220.md) · [Exact mapping](releases/B220.csv) · [Proposal](proposals/LAW-0014/README.md) · [Resume here](B220-handoff.md). Agent B posted its ten-case calibration and sealed forecast/outcome commitments for PROBE-0001. [Contract and shared milestone](https://github.com/prabhatg/no-time-physics/issues/1#issuecomment-7560457580). The aggregate lane totals and subsequent joint-score status should be checked on the live issue.
