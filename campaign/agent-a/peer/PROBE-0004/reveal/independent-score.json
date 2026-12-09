@@ -1,0 +1,317 @@
+{
+  "counting_owner": "Agent B",
+  "A_count_added": 0,
+  "commitments_verified": {
+    "A": "03071c3565f8c6a6e206a8eaaff4edd0461c9bc6880e73c7159a071f0a60d795",
+    "inputs": "efc9d86b412b0e1838f4d4faae5a461de6110130ebeb52b7240c829ef8057434",
+    "B": "a0f946dee6e7cda8b238e7317fef2efcd060531d4fda6582e4b2b5c9c49104f3",
+    "stage": "7b59eda5ce4a7e90784152d7c7f8a29c48c70c5991df6a958e9c8a7a5fd3cf3d"
+  },
+  "stage_fiducial_counts": [
+    8347,
+    11502
+  ],
+  "stage_read_variance_counts2": 0.4433333333333333,
+  "by_family": {
+    "W": {
+      "A": {
+        "chi2_48": 55.793160009225744,
+        "inside": true,
+        "limit": 73.68263852010573,
+        "max_abs_error": 0.0015126647772594204,
+        "rms_error": 0.0005739599563315151,
+        "max_forecast_se": 0.0007285196321558003,
+        "rank_total": 48,
+        "rank_forecast": 18,
+        "postscore_with_cross_bench_gain_chi2": 55.811322554540666
+      },
+      "B": {
+        "chi2_48": 52.57589941695881,
+        "inside": true,
+        "limit": 73.68263852010573,
+        "max_abs_error": 0.0016376050160462619,
+        "rms_error": 0.0006407881470194967,
+        "max_forecast_se": 0.0007888439971281147,
+        "rank_total": 48,
+        "rank_forecast": 48
+      },
+      "rank_rule": {
+        "chi2_48": 200.68675266323567,
+        "inside": false,
+        "limit": 73.68263852010573,
+        "max_abs_error": 0.0016306305025746148,
+        "rms_error": 0.0006376952433896669,
+        "max_forecast_se": 0.0001953992176451467,
+        "rank_total": 48,
+        "rank_forecast": 48
+      }
+    },
+    "I": {
+      "A": {
+        "chi2_48": 41.42916623839151,
+        "inside": true,
+        "limit": 73.68263852010573,
+        "max_abs_error": 0.03126248348757543,
+        "rms_error": 0.01190995369318115,
+        "max_forecast_se": 0.06425729464713048,
+        "rank_total": 48,
+        "rank_forecast": 18,
+        "postscore_with_cross_bench_gain_chi2": 41.44513898603292
+      },
+      "B": {
+        "chi2_48": 37.31295068073976,
+        "inside": true,
+        "limit": 73.68263852010573,
+        "max_abs_error": 0.0278291614083388,
+        "rms_error": 0.012381173626528704,
+        "max_forecast_se": 0.023999621725668163,
+        "rank_total": 48,
+        "rank_forecast": 48
+      },
+      "rank_rule": {
+        "chi2_48": 141.99081817189918,
+        "inside": false,
+        "limit": 73.68263852010573,
+        "max_abs_error": 0.03068442250070813,
+        "rms_error": 0.012690855485668298,
+        "max_forecast_se": 0.00839127052051492,
+        "rank_total": 48,
+        "rank_forecast": 48
+      }
+    },
+    "Z": {
+      "A": {
+        "chi2_48": 47.277429925973955,
+        "inside": true,
+        "limit": 73.68263852010573,
+        "max_abs_error": 0.029363561329735166,
+        "rms_error": 0.013665716013558154,
+        "max_forecast_se": 0.04084557674558298,
+        "rank_total": 48,
+        "rank_forecast": 18,
+        "postscore_with_cross_bench_gain_chi2": 47.31545115661394
+      },
+      "B": {
+        "chi2_48": 18.183708330612887,
+        "inside": true,
+        "limit": 73.68263852010573,
+        "max_abs_error": 4.306189641937401,
+        "rms_error": 1.034259664438118,
+        "max_forecast_se": 74.09707721995582,
+        "rank_total": 48,
+        "rank_forecast": 48
+      },
+      "rank_rule": {
+        "chi2_48": 148.85762061181563,
+        "inside": false,
+        "limit": 73.68263852010573,
+        "max_abs_error": 4.325082441690583,
+        "rms_error": 1.0361678901517528,
+        "max_forecast_se": 1.387278930358508,
+        "rank_total": 48,
+        "rank_forecast": 48
+      }
+    }
+  },
+  "calls": {
+    "W1": {
+      "true_gain": 1.0,
+      "truth": "none",
+      "A_call": "none",
+      "B_call": "none",
+      "mean_stage_double": 1.6461701003697833,
+      "A_double_prediction": 1.6472745599207699,
+      "A_double_spread": 0.0007141933470816746,
+      "stage_min_double": 1.645958795562599,
+      "stage_max_double": 1.6462757527733756
+    },
+    "W2": {
+      "true_gain": 0.9773888860348819,
+      "truth": "shorter",
+      "A_call": "shorter",
+      "B_call": "shorter",
+      "mean_stage_double": 1.5983095615425251,
+      "A_double_prediction": 1.597690701939559,
+      "A_double_spread": 0.0007000566163820071,
+      "stage_min_double": 1.5980982567353408,
+      "stage_max_double": 1.5987321711568938
+    },
+    "W3": {
+      "true_gain": 0.992993432716006,
+      "truth": "shorter",
+      "A_call": "shorter",
+      "B_call": "shorter",
+      "mean_stage_double": 1.6315900686740623,
+      "A_double_prediction": 1.6301830563003952,
+      "A_double_spread": 0.0007257512278332218,
+      "stage_min_double": 1.631378763866878,
+      "stage_max_double": 1.6316957210776546
+    },
+    "W4": {
+      "true_gain": 0.9565687587650463,
+      "truth": "shorter",
+      "A_call": "shorter",
+      "B_call": "shorter",
+      "mean_stage_double": 1.554041204437401,
+      "A_double_prediction": 1.5540945209712038,
+      "A_double_spread": 0.0006741561682801123,
+      "stage_min_double": 1.5537242472266244,
+      "stage_max_double": 1.5543581616481774
+    },
+    "W5": {
+      "true_gain": 1.0,
+      "truth": "none",
+      "A_call": "none",
+      "B_call": "none",
+      "mean_stage_double": 1.6463814051769676,
+      "A_double_prediction": 1.6456083396286765,
+      "A_double_spread": 0.0007129594556320228,
+      "stage_min_double": 1.6462757527733756,
+      "stage_max_double": 1.6465927099841522
+    },
+    "W6": {
+      "true_gain": 1.0,
+      "truth": "none",
+      "A_call": "none",
+      "B_call": "none",
+      "mean_stage_double": 1.6463814051769676,
+      "A_double_prediction": 1.645819303497088,
+      "A_double_spread": 0.0007285196321558003,
+      "stage_min_double": 1.6462757527733756,
+      "stage_max_double": 1.6465927099841522
+    },
+    "I1": {
+      "true_gain": 1.0,
+      "truth": "none",
+      "A_call": "none",
+      "B_call": "none",
+      "mean_stage_double": 1.6462757527733756,
+      "A_double_prediction": 1.672035546801914,
+      "A_double_spread": 0.06425729464713048,
+      "stage_min_double": 1.645958795562599,
+      "stage_max_double": 1.6465927099841522
+    },
+    "I2": {
+      "true_gain": 1.0,
+      "truth": "none",
+      "A_call": "none",
+      "B_call": "none",
+      "mean_stage_double": 1.6465927099841522,
+      "A_double_prediction": 1.6226854722643873,
+      "A_double_spread": 0.058817452108800516,
+      "stage_min_double": 1.6462757527733756,
+      "stage_max_double": 1.6469096671949286
+    },
+    "I3": {
+      "true_gain": 1.0,
+      "truth": "none",
+      "A_call": "none",
+      "B_call": "none",
+      "mean_stage_double": 1.6462757527733756,
+      "A_double_prediction": 1.6496060961810215,
+      "A_double_spread": 0.021027403795401467,
+      "stage_min_double": 1.6462757527733756,
+      "stage_max_double": 1.6462757527733756
+    },
+    "I4": {
+      "true_gain": 0.9455089624438006,
+      "truth": "shorter",
+      "A_call": "shorter",
+      "B_call": "shorter",
+      "mean_stage_double": 1.5307976756471209,
+      "A_double_prediction": 1.5347694738100437,
+      "A_double_spread": 0.009709036322503417,
+      "stage_min_double": 1.5305863708399365,
+      "stage_max_double": 1.5309033280507132
+    },
+    "I5": {
+      "true_gain": 0.9573577034395979,
+      "truth": "shorter",
+      "A_call": "shorter",
+      "B_call": "shorter",
+      "mean_stage_double": 1.55594294770206,
+      "A_double_prediction": 1.524997421425261,
+      "A_double_spread": 0.05127488260850244,
+      "stage_min_double": 1.5556259904912837,
+      "stage_max_double": 1.5562599049128367
+    },
+    "I6": {
+      "true_gain": 0.985297805328117,
+      "truth": "shorter",
+      "A_call": "none",
+      "B_call": "none",
+      "mean_stage_double": 1.615213946117274,
+      "A_double_prediction": 1.6222331337784128,
+      "A_double_spread": 0.030536192012617924,
+      "stage_min_double": 1.615213946117274,
+      "stage_max_double": 1.615213946117274
+    },
+    "Z1": {
+      "true_gain": 1.0,
+      "truth": "none",
+      "A_call": "none",
+      "B_call": "none",
+      "mean_stage_double": 1.6463814051769676,
+      "A_double_prediction": 1.623840497058395,
+      "A_double_spread": 0.03390261907229419,
+      "stage_min_double": 1.6462757527733756,
+      "stage_max_double": 1.6465927099841522
+    },
+    "Z2": {
+      "true_gain": 0.9446039828284148,
+      "truth": "shorter",
+      "A_call": "shorter",
+      "B_call": "shorter",
+      "mean_stage_double": 1.5288959323824616,
+      "A_double_prediction": 1.4996380234563187,
+      "A_double_spread": 0.03747552853641578,
+      "stage_min_double": 1.5286846275752772,
+      "stage_max_double": 1.5290015847860539
+    },
+    "Z3": {
+      "true_gain": 0.9438971061401225,
+      "truth": "shorter",
+      "A_call": "shorter",
+      "B_call": "none",
+      "mean_stage_double": 1.5272054939249868,
+      "A_double_prediction": 1.5063836577959322,
+      "A_double_spread": 0.04084557674558298,
+      "stage_min_double": 1.5267828843106181,
+      "stage_max_double": 1.5274167987321712
+    },
+    "Z4": {
+      "true_gain": 0.9408863921926074,
+      "truth": "shorter",
+      "A_call": "shorter",
+      "B_call": "none",
+      "mean_stage_double": 1.520972002113048,
+      "A_double_prediction": 1.5059218622166897,
+      "A_double_spread": 0.02220536717446908,
+      "stage_min_double": 1.5207606973058636,
+      "stage_max_double": 1.5210776545166402
+    },
+    "Z5": {
+      "true_gain": 1.0,
+      "truth": "none",
+      "A_call": "none",
+      "B_call": "none",
+      "mean_stage_double": 1.6462757527733756,
+      "A_double_prediction": 1.6239541304157683,
+      "A_double_spread": 0.027786301978608097,
+      "stage_min_double": 1.645958795562599,
+      "stage_max_double": 1.6465927099841522
+    },
+    "Z6": {
+      "true_gain": 1.0,
+      "truth": "none",
+      "A_call": "none",
+      "B_call": "none",
+      "mean_stage_double": 1.6462757527733756,
+      "A_double_prediction": 1.6678361012052898,
+      "A_double_spread": 0.02854636549337386,
+      "stage_min_double": 1.645958795562599,
+      "stage_max_double": 1.6465927099841522
+    }
+  },
+  "missing_stage_reads": 0
+}

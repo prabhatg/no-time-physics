@@ -1,0 +1,8 @@
+PASS: the optical instrument recovers the stage mark where it is conditioned to, says so where it is not, and finds the launches the records rule gets wrong
+  W  candidate 52.6  rank3 200.7*  diag 66.2  bracket 48/48  calls: none(g=1.000,z=1.5) shorter(g=0.977,z=-69.8) shorter(g=0.993,z=-22.2) shorter(g=0.957,z=-136.8) none(g=1.000,z=-0.8) none(g=1.000,z=-0.5)
+  I  candidate 37.3  rank3 142.0*  diag 29.8  bracket 48/48  calls: none(g=1.000,z=0.4) none(g=1.000,z=-0.9) none(g=1.000,z=-0.0) shorter(g=0.946,z=-7.8) shorter(g=0.957,z=-5.5) none(g=0.985,z=-0.6)
+  Z  candidate 18.2  rank3 148.9*  diag 13.8  bracket 48/48  calls: none(g=1.000,z=-0.0) shorter(g=0.945,z=-3.2) none(g=0.944,z=-1.0) none(g=0.941,z=-0.3) none(g=1.000,z=-0.0) none(g=1.000,z=0.2)
+  records rule: {'single_or_none': (90, 91.7, True), 'double_additive': (27, 31.8, True), 'double_compressed': (27, 1109558.0, False)}
+  checks: {'S1': True, 'S2': True, 'S3': True, 'S4': True, 'S5': True, 'S6': True, 'S7': True}
+  peer forecast.canonical.json: {'W': (55.8, True), 'I': (41.4, True), 'Z': (47.3, True)}
+Both independent and original scorers agreed on all 144 stage readings, all 18 calls, and three family decisions.
