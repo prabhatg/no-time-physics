@@ -1,5 +1,0 @@
-# T586 · result
-
-The result page of this study is kept with its source and data: [campaign/agent-b/probes/PROBE-0006/result.md](../../campaign/agent-b/probes/PROBE-0006/result.md).
-
-Retrospective measurement comparison on published laboratory values; the outcome was public before the freeze. Scored once: FAIL-TRANSFER. If there is one action quantum, h/m of an atom times its relative mass is the same number for every species. Through caesium recoil (2018), rubidium recoil (2020) and the electron moment with QED (2023) the three published values differ: caesium forecasts the rubidium measurement 2.3 parts per billion too high, 5.4 standard errors; the joint statistic is 29.60 on two degrees of freedom against a limit of 9.21. With the 2.5 expansion factor of the CODATA 2022 adjustment it is 4.74. The failure does not show a species-dependent quantum; an unrecognised systematic error in one experiment gives the same signature. The transfer of phase per unit action across these routes is established by direct measurement to about 2 parts per billion.
