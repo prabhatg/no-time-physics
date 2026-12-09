@@ -1,0 +1,15 @@
+{
+ "kind": "post-score sensitivity, not part of the frozen decision rule",
+ "mass_correlation": "0.1032",
+ "source": "CODATA 2022 (arXiv:2409.03787) Table I",
+ "frozen_uncorrelated": {
+  "forecast_z": "-5.353833",
+  "measured_minus_predicted_ppb": "-2.3310",
+  "joint_chi2": "29.5999"
+ },
+ "with_mass_correlation": {
+  "forecast_z": "-5.367994",
+  "measured_minus_predicted_ppb": "-2.3310",
+  "joint_chi2": "29.7833"
+ }
+}
