@@ -1,0 +1,8 @@
+{
+ "lane":"LAW-0010","models":{"FLRW":1.0,"DES_transfer":1.003,"mild":0.85,"static":0.0},
+ "DES_stat_sd":0.005,"DES_sys_sd":0.010,"weight_floor_dex":0.35,"bootstrap_seed":2180010,
+ "bootstrap_draws":4999, "primary_two_sided_alpha":0.01,"diagnostic_alpha":0.05,
+ "source_commit":"1585052c994a31643d316226e507502495670609",
+ "source_sha256":"b5083690440a8c2f62d2bd0b04494d07f31ed6ada32e6461eb1e6f3d03bb1af1",
+ "held_sha256":"e34d6ea0a68d10ae225d571b7b7604a875fed5a6e89c7054492a10a43fc86dec"
+}
