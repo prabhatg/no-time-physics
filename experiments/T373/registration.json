@@ -1,0 +1,7 @@
+{
+  "absolute_tolerance": 1e-06,
+  "availability": "every issuance counted; misses and exhausted records are unresolved",
+  "plot": "echo_inphase",
+  "primary": "every channel within absolute tolerance on each returned record",
+  "selected_because": "T372 returned 12/36 issued trials. The largest magnitude rival error on signed fringe was +1.9834081, with candidate error +2.7755576e-16 at its own worst case. A loss of fringe with conserved mean motivates a refocusing experiment that distinguishes static offsets from offsets changing during the exposure."
+}

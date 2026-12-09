@@ -1,0 +1,7 @@
+{
+  "absolute_tolerance": 1e-06,
+  "availability": "every issuance counted; misses and exhausted records are unresolved",
+  "plot": "right_mark",
+  "primary": "every channel within absolute tolerance on each returned record",
+  "selected_because": "G436 returned 12/36 issued trials. The largest magnitude rival error on zero momentum tip was -0.309504, with candidate error +2.7755576e-16 at its own worst case. Test whether equal impulse at opposite sites of a coupled pair gives different tip marks despite identical center response."
+}

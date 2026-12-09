@@ -1,4 +1,4 @@
-# Physics areas through B138
+# Physics areas through B139
 
 The entries describe conditional deductions and simulated measurements. Each linked batch names its observable, admissible instruments, conditions for failure and data sources. The cross-sector program tests whether the same local interaction supplies multiple instrument readings.
 
@@ -8,5 +8,8 @@ The entries describe conditional deductions and simulated measurements. Each lin
 | [B138](B138.md) | Quantum matter and electromagnetism | Signed thermal doublet has Ramsey fringe −0.983408 with unchanged mean; closed charged-displacement loop predicted to 2.78e-17 rad. | Mechanical force and stroke; independent analyzer normalization. | Two-level evolution, coherent oscillator, quadrature phase reference, unit action. | Single line at the mean is ruled out for the fringe. |
 | [B138](B138.md) | Condensed matter and independent distance | Series-spring marks span 2.97240–3.07955 under signed dead loads. | Independent unloaded and unit dead-weight ruler marks. | Supplied length marks, serial springs, pressure force and prescribed external load. | Partition-blind pressure misses by 0.03636. |
 | [B138](B138.md) | Thermodynamics and gravity | Fixed-mass exterior acceleration has a partition null, with a +0.000298884 ballast response. | Mechanical pressure pickup and reference mass. | Heat and radiation virial coefficients, supported source, negligible backreaction, fixed Schwarzschild mass. | Uncompensated pressure as a source fails; enclosure dynamics remain open. |
+| [B139](B139.md) | Quantum matter and time | Identical one-exposure offset distributions yield echo +1 or −0.983408 depending on cross-exposure pairing; worst-case marginal-only error at least 0.991704. | Mechanical pressure scale, longitudinal coupling and analyzer phase. | Two-level gates, site pairing, an external clock and refocusing pulse. | Always-static echo and commutative total exposure both fail. |
+| [B139](B139.md) | Mechanics | Signed finite-delay inverse kicks give ±0.309504 tip shift at the same zero terminal momentum. | Force pickup and externally calibrated actuator settings. | Unit mass, externally supplied duration and position scale. | Net impulse alone fails for position. |
+| [B139](B139.md) | Condensed matter and spatial measurement | Equal impulses at opposite sites give different right marks; a center-only prediction errs by 0.0758101. | Pulse strength from pressure calibration. | Two grounded oscillators, intersite stiffness, spatial marks and gate. | Center mode alone fails; antisymmetric mode is required by this readout. |
 
 [Earlier physics-area ledger through B137](physics-areas_B137.md) · [Historical provenance](B137-publication-recovery.md)

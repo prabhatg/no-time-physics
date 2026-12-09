@@ -1,0 +1,7 @@
+{
+  "absolute_tolerance": 1e-06,
+  "availability": "every issuance counted; misses and exhausted records are unresolved",
+  "plot": "zero_momentum_tip",
+  "primary": "every channel within absolute tolerance on each returned record",
+  "selected_because": "G435 returned 12/36 issued trials. The largest magnitude rival error on end displacement was +0.11173828, with candidate error -1.3764961e-08 at its own worst case. Use equal and opposite impulses to separate displacement memory from net momentum."
+}
