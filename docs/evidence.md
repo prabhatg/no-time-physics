@@ -1,5 +1,7 @@
 # Physics without fundamental time
 
+[Download all 100 originals](../project/B158-B177-originals.zip) · [Collection SHA-256](B158-B177-download.sha256) · [100 remote replay receipts](B158-B177-verification.md) · [Run-wide freeze audit](B158-B177-freeze-integrity.md) · [Trial accounting](B158-B177-denominators.md)
+
 **B177 · 100 new studies through T469 and G532.** The five originals for this batch were downloaded at their public commit and replayed from clean extractions.
 
 [100-study synthesis](B158-B177-synthesis.md) · [Measured optical clock comparison](B158-B177-optical-network.md) · [Next decisive comparison](B178-proposed-test.md)

@@ -1,5 +1,7 @@
 # Physics without fundamental time
 
+[Download B158–B177, including all 100 original archives](project/B158-B177-originals.zip) · [Published SHA-256 and replay receipts](docs/B158-B177-verification.md) · [What changed in the theory](docs/B158-B177-synthesis.md)
+
 **B177 · A differential free-fall instrument and a pulsar timing constraint.** New studies cover T420–T469 and G483–G532. [Current evidence and downloads](docs/evidence.md) · [Theory](docs/theory-after-B177.md) · [Results by area](docs/physics-areas.md)
 
 [Download B138–B157, including all 100 original archives](project/B138-B157-originals.zip) · [Published SHA-256 and replay receipts](docs/B138-B157-verification.md) · [What changed in the theory](docs/B138-B157-synthesis.md)
