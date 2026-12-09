@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · through T217 and G279 · 8 December 2026 (Eastern)**
+**Project research index · through T219 and G282 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -10,7 +10,23 @@ Project instructions for recovering experiments, preserving new results, and res
 
 ## Current handoff for the next run
 
-[Batch 76](B76.md). Check expansion clocks against an independent spatial measurement and an explicit opacity rival.
+[Batch 77](B77.md). Build a powered local analyzer that converts store–guide coherence into a counted event at a material return. Freeze the additional energy cost and both individual clock intervals. Repeat the same comparison with irreversible storage, and measure a rod or radar response on the same preparation.
+
+[Theory through B77](theory-after-B77.md) · [Transfer and event-order supplement](theory/B77-local-records/README.md)
+
+## B77 · Expansion clocks, spatial curvature and astronomical rulers
+
+All five anisotropic DESI DR1 bins enter pointwise. A fixed flat Ωm=0.3 ΛCDM model passes four and misses z=0.510; flat coasting passes three and Milne passes two. The compressed ratios remove the absolute sound horizon and use each bin’s reported covariance. This was not a global cosmological likelihood.
+
+| Experiment | Primary model | Readings within threshold | Archive |
+|---|---|---:|---|
+| [T218 · A supernova light-curve stretch exponent](../experiments/T218/result.md) | FLRW | 1/1 | [ZIP](../project/T218_experiment.zip) |
+| [T219 · Expansion drift at matched recession history](../experiments/T219/result.md) | open coast | 5/5 | [ZIP](../project/T219_experiment.zip) |
+| [G280 · Angular distance at fixed expansion rate](../experiments/G280/result.md) | open coast | 5/5 | [ZIP](../project/G280_experiment.zip) |
+| [G281 · An opacity ambiguity in flux distance](../experiments/G281/result.md) | open coast | 5/5 | [ZIP](../project/G281_experiment.zip) |
+| [G282 · Five anisotropic BAO ruler ratios](../experiments/G282/result.md) | flat LCDM | 4/5 | [ZIP](../project/G282_experiment.zip) |
+
+[Archive checksums](B77_checksums.sha256) · [Verified archive replays](replay/B77.jsonl)
 
 ## B76 · One binary-pulsar mass calibration and five measured readouts
 

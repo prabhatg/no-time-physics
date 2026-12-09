@@ -1,5 +1,9 @@
 # Physics areas, measurements and supplied laws
 
+## B77 · Expansion clocks, spatial curvature and astronomical rulers
+
+All five anisotropic DESI DR1 bins enter pointwise. A fixed flat Ωm=0.3 ΛCDM model passes four and misses z=0.510; flat coasting passes three and Milne passes two. The compressed ratios remove the absolute sound horizon and use each bin’s reported covariance. This was not a global cosmological likelihood. [Evidence](B77.md)
+
 ## B76 · One binary-pulsar mass calibration and five measured readouts
 
 The same masses and measured projected length predict the nearly edge-on Shapiro shape. Calibration uncertainty and projection are important near the physical bound s≤1. [Evidence](B76.md)

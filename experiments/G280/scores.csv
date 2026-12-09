@@ -1,0 +1,11 @@
+case,reading,rule,prediction,observed,error,tolerance,pass
+0.51,angular_distance_H0_over_c,open_coast,0.28071137231,0.28071137231,1.7680301667e-12,0.01,1
+0.706,angular_distance_H0_over_c,open_coast,0.32820443397,0.32820443397,4.8407389208e-12,0.01,1
+0.93,angular_distance_H0_over_c,open_coast,0.36576820854,0.36576820854,2.5111024371e-12,0.01,1
+1.317,angular_distance_H0_over_c,open_coast,0.40686392391,0.40686392391,1.4291900996e-12,0.01,1
+2.33,angular_distance_H0_over_c,open_coast,0.45490986482,0.45490986482,2.252642517e-13,0.01,1
+0.51,angular_distance_H0_over_c,flat_coast,0.27292029856,0.28071137231,0.0077910737482,0.01,1
+0.706,angular_distance_H0_over_c,flat_coast,0.31310167003,0.32820443397,0.015102763945,0.01,0
+0.93,angular_distance_H0_over_c,flat_coast,0.34068393934,0.36576820854,0.025084269203,0.01,0
+1.317,angular_distance_H0_over_c,flat_coast,0.36265569506,0.40686392391,0.044208228849,0.01,0
+2.33,angular_distance_H0_over_c,flat_coast,0.36125294414,0.45490986482,0.09365692068,0.01,0

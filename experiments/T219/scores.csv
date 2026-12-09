@@ -1,0 +1,16 @@
+case,reading,rule,prediction,observed,error,tolerance,pass
+0.51,redshift_drift_over_H0,open_coast,0,0,0,0.01,1
+0.706,redshift_drift_over_H0,open_coast,0,0,0,0.01,1
+0.93,redshift_drift_over_H0,open_coast,0,0,0,0.01,1
+1.317,redshift_drift_over_H0,open_coast,0,0,0,0.01,1
+2.33,redshift_drift_over_H0,open_coast,0,0,0,0.01,1
+0.51,redshift_drift_over_H0,flat_coast,0,0,0,0.01,1
+0.706,redshift_drift_over_H0,flat_coast,0,0,0,0.01,1
+0.93,redshift_drift_over_H0,flat_coast,0,0,0,0.01,1
+1.317,redshift_drift_over_H0,flat_coast,0,0,0,0.01,1
+2.33,redshift_drift_over_H0,flat_coast,0,0,0,0.01,1
+0.51,redshift_drift_over_H0,flat_LCDM,0.19360898666,0,0.19360898666,0.01,0
+0.706,redshift_drift_over_H0,flat_LCDM,0.22628342417,0,0.22628342417,0.01,0
+0.93,redshift_drift_over_H0,flat_LCDM,0.2398174359,0,0.2398174359,0.01,0
+1.317,redshift_drift_over_H0,flat_LCDM,0.21185470718,0,0.21185470718,0.01,0
+2.33,redshift_drift_over_H0,flat_LCDM,-0.10188156847,0,0.10188156847,0.01,0
