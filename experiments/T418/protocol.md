@@ -1,0 +1,21 @@
+# T418 · Matter-clock cycles accumulated during a material cavity echo
+
+At the source, count continuous atomic phase in cycles until the specified echo returns. Subtract the flat calibration prediction for the same launch span and lap count. A stationary two-level oscillator has frequency 2 cycles per proper time unit.
+
+## Preparations and rules
+
+Change from point probes to extended optical round-trip clocks. Compare a calibrated atomic oscillator at the emitter to the optical return at that same worldline. The rival transports the flat-space cavity period or uses the elapsed echo as a direct length. A second preparation holds the entire echo fixed while changing the direction and physical arm length. The supported mirror keeps the proper separation on prescribed cosmic slices fixed; that boundary control is external.
+
+Forecast using the analytic primitive of dx/dt=t^(−p) and bracket each crossing. The numerical evaluator locates crossings with midpoint ray integrations at 96 and 192 panels, separately on each leg. Instantaneous reflection is lossless. The phase clock at the source accumulates fΔt, equivalent to propagating the phase of an unperturbed two-level transition at fixed proper frequency. This ideal transducer supplies f, rather than deriving it. The optical clock counts round trips of a null pulse and has separately set flat period 2L. The spatial registry reads a(t)Δx at reflection on a specified simultaneous leaf. G481 fabricates two coordinate lengths from half of each axis’s conformal interval so the pulse returns at exactly t=1.7 in both arms. These lengths are recorded before measurement. Arms fixed in proper span require driven end mirrors. The externally supplied time and marking standards limit all emergence claims.
+
+The 3+1 diagonal Bianchi I metric ds²=−dt²+Σ t^(2pᵢ)dxᵢ² with t>0 and signature −+++ is prescribed, with comoving proper time in units of a reference epoch, a spatially flat homogeneous slice and prealigned orthonormal triads. Permuted (−2,3,6)/7 are vacuum Kasner exponents. The equal-exponent expanding control is a prescribed nonvacuum metric; static controls are flat. Proper length, normalization of each scale factor, common cosmic slicing, geodesic transport and c=1 are supplied. No matter field is evolved to source curvature, and G is absent from the test-particle propagation. An ideal matter standard uses prescribed proper-time phase; ℏ and an energy gap would be needed to fix its physical frequency separately. The ruler uses synchronized co-moving marks and a reference length. These constructed interventions are synthetic.
+
+## Freeze and scoring
+
+T416 separated the directional spectral prediction from the volume-only rule by 0.155545 in fractional frequency. This selects the registered extended-clock branch. Its decisive paired intervention builds two unequal arms to return at the same clock event, while a pre-calibrated proper-length registry records the physical span at each reflection.
+
+Numeric forecasts and every deterministic case are in forecasts.csv and design.json. Unit: atomic cycles. A reading passes if |prediction minus measured| ≤ 2e-06, below the intended percent-scale or sub-percent transfer signals. Retain the signed residual for each rival alongside candidate and numerical refinement (fine minus coarse). A numerical change near threshold limits interpretation. All issued cases count. A missed acquisition remains in scores.csv with a blank reading. A full record needed for the prescribed return must fit in its register. Ideal pass-through detectors in B154–156 have unbounded acceptance for this finite design. No measurements from real objects enter. The control named zero sets the tidal or expansion source to zero; isotropic or aligned controls preserve the rival's calibration where applicable. A positive control is a case with a resolved response. The silent T411 channel instead checks an exact invariant.
+
+**Decision for the next batch.** Construct a local elastic support for the mirrors, measure its memory with a third marked baseline, then use its state to predict both clocks through a shear pulse without a supplied mirror trajectory.
+
+Analytical benchmark: P. Fleury et al., [Light propagation in a homogeneous and anisotropic universe](https://arxiv.org/abs/1410.8473).

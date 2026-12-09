@@ -1,0 +1,91 @@
+{
+  "calibration": {
+    "atom_cycles": 4.0,
+    "rest_interval": 2.0
+  },
+  "tolerance": 3e-06,
+  "units": "source proper time",
+  "cases": [
+    {
+      "name": "flat with dwell",
+      "p": 0,
+      "dwell_cycles": 0.4,
+      "laps": 3,
+      "gate": 8,
+      "capacity": 5,
+      "arm": 0.22
+    },
+    {
+      "name": "no dwell",
+      "p": 0.8571428571428571,
+      "dwell_cycles": 0,
+      "laps": 2,
+      "gate": 8,
+      "capacity": 5,
+      "arm": 0.22
+    },
+    {
+      "name": "one lap",
+      "p": 0.8571428571428571,
+      "dwell_cycles": 0.4,
+      "laps": 1,
+      "gate": 8,
+      "capacity": 5,
+      "arm": 0.22
+    },
+    {
+      "name": "contracting",
+      "p": -0.2857142857142857,
+      "dwell_cycles": 0.4,
+      "laps": 3,
+      "gate": 8,
+      "capacity": 5,
+      "arm": 0.22
+    },
+    {
+      "name": "expanding",
+      "p": 0.8571428571428571,
+      "dwell_cycles": 0.4,
+      "laps": 3,
+      "gate": 8,
+      "capacity": 5,
+      "arm": 0.22
+    },
+    {
+      "name": "short hold",
+      "p": 0.42857142857142855,
+      "dwell_cycles": 0.2,
+      "laps": 2,
+      "gate": 8,
+      "capacity": 5,
+      "arm": 0.22
+    },
+    {
+      "name": "long hold",
+      "p": 0.42857142857142855,
+      "dwell_cycles": 0.8,
+      "laps": 2,
+      "gate": 8,
+      "capacity": 5,
+      "arm": 0.22
+    },
+    {
+      "name": "late echo",
+      "p": 0.8571428571428571,
+      "dwell_cycles": 0.4,
+      "laps": 3,
+      "gate": 1.5,
+      "capacity": 5,
+      "arm": 0.22
+    },
+    {
+      "name": "finite record",
+      "p": 0.8571428571428571,
+      "dwell_cycles": 0.4,
+      "laps": 3,
+      "gate": 8,
+      "capacity": 2,
+      "arm": 0.22
+    }
+  ]
+}

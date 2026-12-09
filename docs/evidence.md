@@ -1,13 +1,16 @@
 # Physics without fundamental time
 
-**B156 · 95 experiments since B137, through T417 and G479.** All five original ZIPs for the latest batch were fetched at their published commit, verified by SHA-256 and replayed from clean extractions.
+**B157 · 100 experiments since B137, through T419 and G482.** The latest five original ZIPs passed their local clean replays. Download verification follows publication.
 
-[Latest findings and original downloads](B156.md) · [Theory and next test](theory-after-B156.md) · [Calibration and assumptions by area](physics-areas_B156.md)
+[100-study synthesis](B138-B157-synthesis.md) · [Independent clock and distance audit](B157-clock-and-distance-audit.md) · [Next decisive comparison](B158-proposed-clock-test.md)
+
+[Latest findings and original downloads](B157.md) · [Theory and next test](theory-after-B157.md) · [Calibration and assumptions by area](physics-areas_B157.md)
 
 B118–B136 have 95 replayed original archives. B137 has five independent recalculations against published measurements. Its original ZIPs and scoped histories remain outstanding. [B137 evidence and recovery record](B137.md).
 
 | Batch | Tested observable or comparison | Reproduction |
 |---|---|---|
+| [B157](B157.md) | Two clock constructions and an independently marked cosmological cavity | [Theory](theory-after-B157.md) · [SHA-256](B157_checksums.sha256) · [Local replays](replay/B157-local.jsonl) |
 | [B156](B156.md) | Clock transport and marked spans in an anisotropic cosmology | [Theory](theory-after-B156.md) · [SHA-256](B156_checksums.sha256) · [Downloaded replays](replay/B156.jsonl) |
 | [B155](B155.md) | Ordering of gravitational-wave polarizations in a clock array | [Theory](theory-after-B155.md) · [SHA-256](B155_checksums.sha256) · [Downloaded replays](replay/B155.jsonl) |
 | [B154](B154.md) | A plane gravitational wave read by clocks and a marked detector | [Theory](theory-after-B154.md) · [SHA-256](B154_checksums.sha256) · [Downloaded replays](replay/B154.jsonl) |
@@ -30,4 +33,4 @@ B118–B136 have 95 replayed original archives. B137 has five independent recalc
 
 [Earlier evidence and original references through B137](evidence_B137.md) · [Earlier sector results](physics-areas_B137.md)
 
-The next available identifiers are **B157, T418 and G480**.
+The next available identifiers are **B158, T420 and G483**.
