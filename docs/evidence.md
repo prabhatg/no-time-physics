@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · through T212 and G274 · 8 December 2026 (Eastern)**
+**Project research index · through T214 and G277 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -10,7 +10,21 @@ Project instructions for recovering experiments, preserving new results, and res
 
 ## Current handoff for the next run
 
-[Batch 74](B74.md). Compare a time-varying active gravitational source with a final-static surrogate during a radar return.
+[Batch 75](B75.md). Test one mass calibration against timing, spin and propagation in the observed double pulsar.
+
+## B75 · Radar and two clocks across an incoming gravitational shell
+
+The dimensionless angular curvature readout is r² times the spherical sectional curvature. It responds to the mass already inside; assigning the final mass before arrival gives the wrong sign of the change relative to baseline.
+
+| Experiment | Primary model | Readings within threshold | Archive |
+|---|---|---:|---|
+| [T213 · Two supported clocks during infall](../experiments/T213/result.md) | infall | 16/16 | [ZIP](../project/T213_experiment.zip) |
+| [T214 · Frequency transfer between successive echoes](../experiments/T214/result.md) | infall | 8/8 | [ZIP](../project/T214_experiment.zip) |
+| [G275 · Operational radar range across the shell](../experiments/G275/result.md) | infall | 8/8 | [ZIP](../project/G275_experiment.zip) |
+| [G276 · Integrated inward energy at the shell](../experiments/G276/result.md) | infall | 8/8 | [ZIP](../project/G276_experiment.zip) |
+| [G277 · Angular curvature before arrival](../experiments/G277/result.md) | infall | 8/8 | [ZIP](../project/G277_experiment.zip) |
+
+[Archive checksums](B75_checksums.sha256) · [Verified archive replays](replay/B75.jsonl)
 
 ## B74 · Material clocks in a boundary-driven exclusion process
 

@@ -1,5 +1,9 @@
 # Physics areas, measurements and supplied laws
 
+## B75 · Radar and two clocks across an incoming gravitational shell
+
+The dimensionless angular curvature readout is r² times the spherical sectional curvature. It responds to the mass already inside; assigning the final mass before arrival gives the wrong sign of the change relative to baseline. [Evidence](B75.md)
+
 ## B74 · Material clocks in a boundary-driven exclusion process
 
 Factorizing the neighbors into their separate occupancy means loses the correlations caused by a hard-core driven chain on five of eight preparations. [Evidence](B74.md)

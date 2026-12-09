@@ -7,6 +7,7 @@ This project tests a candidate unified theory in which time and distance both em
 - [Theory checkpoint through B62](docs/theory-after-B62.md) · [Theory checkpoint through B58](docs/theory-after-B58.md) · [Theory checkpoint through B54](docs/theory-after-B54.md) · [Theory checkpoint through B50](docs/theory-after-B50.md) · [Theory checkpoint through B46](docs/theory-after-B46.md) · [Theory checkpoint through B42](docs/theory-after-B42.md) · [Theory checkpoint through B38](docs/theory-after-B38.md) · [Theory checkpoint through B34](docs/theory-after-B34.md) · [Theory checkpoint through B30](docs/theory-after-B30.md) · [Earlier theory checkpoint through B26](docs/theory-after-B26.md)
 - [Live evidence index](docs/evidence.md)
 - [Physics areas, measurements and open questions](docs/physics-areas.md)
+- [Radar and two clocks across an incoming gravitational shell](docs/B75.md) · [Five archives](docs/B75_checksums.sha256)
 - [Material clocks in a boundary-driven exclusion process](docs/B74.md) · [Five archives](docs/B74_checksums.sha256)
 - [Layered weak mixing and a solar-neutrino benchmark](docs/B73.md) · [Five archives](docs/B73_checksums.sha256)
 - [Charge transport on a finite gauge string](docs/B72.md) · [Five archives](docs/B72_checksums.sha256)
