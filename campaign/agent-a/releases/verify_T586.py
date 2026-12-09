@@ -54,7 +54,10 @@ with zipfile.ZipFile(archive) as package:
 study = work / "LAW-0025"
 run(["sha256sum", "-c", "SHA256SUMS"], study)
 replay = run([sys.executable, "replay.py"], study)
-checks["law25_replay"] = "PASS clean replay" in replay
+checks["law25_replay"] = all(marker in replay for marker in (
+    "PASS reveal commitment", "PASS commissioning counts and decompressed event stream",
+    "PASS held counts and decompressed event stream", "PASS forecast.json",
+    "PASS score.json", "PASS figure regenerated"))
 
 collections = [
     (checkout / "campaign/releases/B223-first-two.zip", "3ea938cb867753d406891b6b4c8c08810424bebf972cd4846544e4984b400790"),
