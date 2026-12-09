@@ -1,11 +1,12 @@
 # Physics without fundamental time
 
-**Current checkpoint B131 · T354 and G417.** A Markov clock matched at one free exposure missed echo polarization by up to 0.46613; the Daya Bay amplitude differed from RENO by -0.631 combined standard errors.
+**Current checkpoint B132 · T357 and G419.** Evaluator readings span -3.4266074e-06 to 0 t0. At the frozen 3e-09 t0 threshold the candidate passes 9/9 cases and the rival 2/9. The largest absolute candidate residual is 5.2596816e-15 t0. The largest absolute rival residual is 3.4266074e-06 t0 on early (predicted 0, observed -3.4266074e-06). Maximum coarse-to-fine change is 6.1062266e-16 t0.
 
-[Theory after B131](theory-after-B131.md) · [Physics areas and assumptions](physics-areas.md) · [B-series history](B-series-status.md)
+[Theory after B132](theory-after-B132.md) · [Physics areas and assumptions](physics-areas.md) · [B-series history](B-series-status.md)
 
 ## Experiments and original archives
 
+- [B132 · A local calorimetric exchange changes an evolving cosmic fluid](B132.md) · [Archive SHA-256](B132_checksums.sha256) · [Clean replays](replay/B132.jsonl)
 - [B131 · Weak-clock coherence and a reactor amplitude comparison](B131.md) · [Archive SHA-256](B131_checksums.sha256) · [Clean replays](replay/B131.jsonl)
 - [B130 · Reversal and the finite recorder in a driven exclusion chain](B130.md) · [Archive SHA-256](B130_checksums.sha256) · [Clean replays](replay/B130.jsonl)
 - [B129 · Finite-duration impulses in a trap with an independently specified clock](B129.md) · [Archive SHA-256](B129_checksums.sha256) · [Clean replays](replay/B129.jsonl)
@@ -25,6 +26,6 @@
 
 ## Next comparison
 
-Make the medium finite and quantum, then test whether returning correlations persist when the flavor probe revisits the same scatterer.
+Compare the restricted clock, orbital geometry and cosmological distance laws with calibrated empirical summaries, using their actual uncertainties and identifying which predictions require supplied geometry.
 
-The next available identifiers are T355 and G418.
+The next available identifiers are T358 and G420.
