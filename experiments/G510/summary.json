@@ -1,0 +1,23 @@
+{
+  "candidate_outside": 0,
+  "id": "G510",
+  "max_candidate_error": 0.00019255231928380634,
+  "max_grid_change": 0.0,
+  "max_independent_error": 1.9984014443252818e-15,
+  "max_rival_error": 0.1810278701099463,
+  "rival_outside": 5,
+  "settings": 8,
+  "totals": {
+    "exhausted": 1200,
+    "issued": 65536,
+    "missed_return": 1760,
+    "negative_accepted": 38909,
+    "positive": 23667,
+    "returned": 62576,
+    "vetoed": 0
+  },
+  "worst_rival_case": 2,
+  "worst_rival_forecast": 0.0,
+  "worst_rival_observed": -0.1810278701099463,
+  "worst_rival_signed": 0.1810278701099463
+}

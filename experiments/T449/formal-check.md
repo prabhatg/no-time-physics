@@ -1,0 +1,3 @@
+# Reversed propagation
+
+For a real diagonal matter potential and a complex mixing matrix with U(−δ) = U(δ)*, H(−δ) is the transpose of H(δ). The exponential power series transfers this relation to every slab propagator. Taking the transpose of a product reverses its order. Swapping the source and receiving flavor then yields exactly the same complex amplitude. `LayerConjugation.transpose_transport` proves the ordered-product step from its stated hypotheses. Lean 4.14.0 kernel-checked the file, with propext reported as its only axiom. Run `lean Reciprocity.lean` to check the supplement. The Hamiltonian symmetry is the analytical premise.

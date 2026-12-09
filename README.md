@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**B168 · Three colors transport matter and electric flux across one finite link.** New studies cover T420–T447 and G483–G509. [Current evidence and downloads](docs/evidence.md) · [Theory](docs/theory-after-B168.md) · [Results by area](docs/physics-areas.md)
+**B169 · A third flavor breaks one reciprocity test and preserves a more precise one.** New studies cover T420–T449 and G483–G512. [Current evidence and downloads](docs/evidence.md) · [Theory](docs/theory-after-B169.md) · [Results by area](docs/physics-areas.md)
 
 [Download B138–B157, including all 100 original archives](project/B138-B157-originals.zip) · [Published SHA-256 and replay receipts](docs/B138-B157-verification.md) · [What changed in the theory](docs/B138-B157-synthesis.md)
 

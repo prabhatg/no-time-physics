@@ -1,4 +1,4 @@
-# Physics areas through B168
+# Physics areas through B169
 
 Each linked study identifies the event rule, arguments available to the instrument, signed results and physical assumptions.
 
@@ -36,5 +36,7 @@ Each linked study identifies the event rule, arguments available to the instrume
 | [B167](B167.md) | Quantum action and measurement | Two exactly clock-equivalent rescalings have deposited energies 0.557587 and 1.486899; minimax absolute-energy error at least 0.464656 | External absolute energy calibration needed to fix the material multiplier | Common ratios H/ℏ, source duration, Born rule, reference energy and charge clock | Absolute ℏ remains unidentifiable from the clock records alone |
 | [B168](B168.md) | Strong-interaction analogue | 20-configurational-state gauge-link transport reproduces the 3J,4J,3J singlet hopping and Casimir-sensitive returns | Edge hopping and fundamental electric gap | Three colors, microscopic color contraction, fermions, finite quantum link with no plaquette | Additive color flux cost and constant middle hopping fail in held-out transfer. |
 | [B168](B168.md) | Quantum measurement and clocks | Casimir-degenerate projection and conditional Ramsey phase respond to transported flux | Same edge calibration and prescribed ancilla coupling | Born instrument, externally ordered Hamiltonian and ℏ=1 | Full k readout and initial-flux-only clock fail. |
+| [B169](B169.md) | Weak-interaction analogue | Ordinary three-flavor asymmetries distinguish complex phase or asymmetric matter, while combined phase-conjugate reversal gives zero | Two vacuum line spacings and unit-density shift | Synthetic mixing angles and phase, potential, external exposure and ℏ=c=1 | Real mixing fails for vacuum asymmetry. Unconjugated reversal fails. Conjugate reciprocity survives. |
+| [B169](B169.md) | Quantum measurement | Internal tau absorber and unread mu meter change flavor appearance | Single-flavor sheet transmission and meter strength | Specified local Kraus interventions and common flavor basis | Moving absorption to the endpoint or treating a meter as idle fails. |
 
 [B138–B157 synthesis](B138-B157-synthesis.md) · [Previous evidence](evidence_B157.md) · [Previous sector results](physics-areas_B157.md)
