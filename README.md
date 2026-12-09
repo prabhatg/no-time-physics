@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**B196 · Rotating-source orbital clocks, returning light and a space gyroscope.** New studies cover T470–T517 and G533–G579. [Current evidence and downloads](docs/evidence.md) · [Theory](docs/theory-after-B196.md) · [Results by area](docs/physics-areas.md)
+**B197 · Curvature at matched expansion and a distant molecular thermometer.** New studies cover T470–T519 and G533–G582. [Current evidence and downloads](docs/evidence.md) · [Theory](docs/theory-after-B197.md) · [Results by area](docs/physics-areas.md)
 
 [Download B158–B177, including all 100 original archives](project/B158-B177-originals.zip) · [Published SHA-256 and replay receipts](docs/B158-B177-verification.md) · [What changed in the theory](docs/B158-B177-synthesis.md)
 

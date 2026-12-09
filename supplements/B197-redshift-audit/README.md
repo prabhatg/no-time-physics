@@ -1,0 +1,19 @@
+# Independent source and sign audit of the clock redshift comparison
+
+Independent transcription of the three primary reports gives **χ² = 0.32674549 on two degrees of freedom (p = 0.84927)** for the shared response. The half-response aluminum rival gives **χ² = 2.29632720 (p = 0.31722)**. A zero response gives **χ² = 24.69371589 (p = 4.3434 × 10⁻⁶)**. The two held-out measurements distinguish the zero response under the registered uncertainty model while retaining the half-aluminum rival. [Registered comparison](../../docs/B178-B197-laboratory-redshift.md)
+
+| Primary record | Native readout and independent reference | Interpretation |
+|---|---|---|
+| Takamoto et al., Table 1 and accompanying text, MJD 58571–58577 | Tokyo elevated Sr clock frequency shift +(49,337.8 ± 4.3) × 10⁻¹⁸; laser-ranged 452.596 ± 0.013 m and gravity give +(49,337.1 ± 1.4) × 10⁻¹⁸ | The authors give α = (1.4 ± 9.1) × 10⁻⁵. The calibrated multiplier is 1+α. |
+| Chou et al., Fig. 3 caption and Eq. 2 | Changes in the height of the Al–Mg clock by +33 cm and the fractional frequency difference by +(4.1 ± 1.6) × 10⁻¹⁷. The quoted local acceleration is approximately 9.80 m/s². | The reference uses the imposed change. The reported clock-inferred 37 ± 15 cm would be circular here. Fig. 3 labels the plotted and averaged errors statistical. |
+| Bothwell et al., corrected-gradient and known-redshift rows of the systematic budget | Measured −9.8 ± 2.3 and expected −10.9 with uncertainty <0.1, both in 10⁻²⁰/mm. The gravity survey gives −9.796 m/s² in the paper's convention. | The −10.0 ± 1.2 statistical slope precedes systematic corrections. The final 2.3 includes the pixel calibration contribution. Its slope error must be counted once. |
+
+Primary publications and viewable full text: [Takamoto DOI](https://doi.org/10.1038/s41566-020-0619-8) · [Tokyo Table 1, copy of the published article](https://materias.df.uba.ar/l5a2022v/files/2022/02/TEP-Grupo-8-Relojes-opticos-transportables.pdf) · [Chou DOI](https://doi.org/10.1126/science.1192720) · [Chou Fig. 3, copy of the published article](https://mctoon.net/wp-content/uploads/2022/07/optical-clocks-and-relativity-chou-2010.pdf) · [Bothwell DOI](https://doi.org/10.1038/s41586-021-04349-7) · [Bothwell author paper and systematic budget](https://arxiv.org/pdf/2109.12238).
+
+## Calculation and limitations
+
+The native-unit calculation retains the published signs throughout. Under common transfer the residuals (observation minus forecast) are +0.501639 in aluminum units and +1.100153 in the strontium paper's slope units. The latter is less negative than predicted. Dividing it by the negative signed reference of −10.9 produces a negative residual for the normalized response, in agreement with the registered table. The common tower uncertainty likewise gives a negative off-diagonal covariance in native units and a positive one in normalized units. A nuisance-parameter fit of the two native readings and the common tower coefficient reproduces all three joint quadratic forms.
+
+The height-change precision for the aluminum comparison is unspecified in the cited description, so the result conditions on 0.33 m. A 0.14674 m height change corresponds to one quoted statistical standard error. The analysis treats the Sr reference bound of 0.1 conservatively as a standard uncertainty. Cross-study covariance is unavailable; the central fit assumes independent target errors. These are retrospective, corrected instrument-level observations. Neither the individual atom histories nor an absolute clock response for every species follows from the fit.
+
+Run `python3 audit.py` using Python's standard library. The script uses its own transcription rather than importing the registered score or observations. [Independent code](audit.py) · [Numerical output](result.json)

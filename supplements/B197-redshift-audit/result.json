@@ -1,0 +1,52 @@
+{
+  "Al_height_equivalent_to_one_stat_error_m": 0.14673553938560288,
+  "Al_prediction_in_1e-17": 3.598310281277402,
+  "models": {
+    "common": {
+      "chi2": 0.326745490205254,
+      "native_covariance_off_diagonal": -3.24793921087914e-07,
+      "native_measured_minus_predicted": [
+        0.5016393423786601,
+        1.1001526
+      ],
+      "native_z": [
+        0.3135245824209535,
+        0.47796213238227636
+      ],
+      "p": 0.8492745664731787
+    },
+    "half_Al": {
+      "chi2": 2.296327198068653,
+      "native_covariance_off_diagonal": -1.62396960543957e-07,
+      "native_measured_minus_predicted": [
+        2.30081967118933,
+        1.1001526
+      ],
+      "native_z": [
+        1.4380122869647587,
+        0.47796213238227636
+      ],
+      "p": 0.3172187756830164
+    },
+    "zero": {
+      "chi2": 24.693715888831562,
+      "native_covariance_off_diagonal": -0.0,
+      "native_measured_minus_predicted": [
+        4.1,
+        -9.8
+      ],
+      "native_z": [
+        2.5625,
+        -4.257617836165144
+      ],
+      "p": 4.3433789866967435e-06
+    }
+  },
+  "targets_native_stat_and_reference_sd": [
+    1.6,
+    2.301756610646602
+  ],
+  "tower_error_from_rounded_entries": 9.165868628867382e-05,
+  "tower_from_rounded_entries": 1.0000141881059081,
+  "tower_geo_from_height_gravity_1e18": 49337.0759992746
+}

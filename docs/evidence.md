@@ -1,12 +1,15 @@
 # Physics without fundamental time
 
-**B196 · 95 new studies through T517 and G579.** The five new originals passed local clean replays.
+**B197 · 100 new studies through T519 and G582.** The five new originals passed local clean replays.
 
-[Latest batch and downloads](B196.md) · [Theory checkpoint](theory-after-B196.md) · [Physics areas and assumed scales](physics-areas_B196.md)
+[100-study synthesis](B178-B197-synthesis.md) · [Measured laboratory redshift across three instruments](B178-B197-laboratory-redshift.md) · [Next decisive comparison](B198-proposed-test.md)
+
+[Latest batch and downloads](B197.md) · [Theory checkpoint](theory-after-B197.md) · [Physics areas and assumed scales](physics-areas_B197.md)
 
 | Batch | Physical comparison | Reproduction |
 |---|---|---|
-| [B196](B196.md) | Rotating-source orbital clocks, returning light and a space gyroscope | [Theory](theory-after-B196.md) · [SHA-256](B196_checksums.sha256) · [Replay](replay/B196-local.jsonl) |
+| [B197](B197.md) | Curvature at matched expansion and a distant molecular thermometer | [Theory](theory-after-B197.md) · [SHA-256](B197_checksums.sha256) · [Replay](replay/B197-local.jsonl) |
+| [B196](B196.md) | Rotating-source orbital clocks, returning light and a space gyroscope | [Theory](theory-after-B196.md) · [SHA-256](B196_checksums.sha256) · [Replay](replay/B196-recovery.jsonl) |
 | [B195](B195.md) | What each boundary weighs after a conserved relativistic transfer | [Theory](theory-after-B195.md) · [SHA-256](B195_checksums.sha256) · [Replay](replay/B195-recovery.jsonl) |
 | [B194](B194.md) | Energy in flight gravitates between a finite donor and receiver | [Theory](theory-after-B194.md) · [SHA-256](B194_checksums.sha256) · [Replay](replay/B194-recovery.jsonl) |
 | [B193](B193.md) | A finite heat record restores two clock readings on an exact signed return | [Theory](theory-after-B193.md) · [SHA-256](B193_checksums.sha256) · [Replay](replay/B193-recovery.jsonl) |
@@ -30,4 +33,4 @@
 
 The previous 200 originals in B138–B177 were replayed. B118–B136 have 95 verified originals. B137 has five independently recalculated comparisons. Its original archives and scoped histories remain outstanding. [Historical provenance](B137-publication-recovery.md)
 
-The next identifiers are **B197, T518, G580**.
+The next identifiers are **B198, T520, G583**.

@@ -1,0 +1,13 @@
+# G580 · A calibrated transverse source changes angular size at matched redshift history
+
+Read the small angle subtended by a fixed, separately calibrated transverse proper rod at emission. Subtract the flat equal-expansion angle.
+
+T515 resolved a +1.19646443 signed proper-time splitting of the counter-orbiting clocks on the close-orbit configuration, with a zero spin-blind gap. The registered next comparison holds an entire cosmic expansion history fixed while changing spatial curvature and tests which further readings can distinguish those cosmologies.
+
+Exchange the curvature term in the Friedmann constraint for a flat w=−1/3 fluid with the same a⁻² expansion contribution. Hold H(a) and the perfect-fluid redshift ticks fixed. Spatial marks, angles and matched transverse offset independently test the sign of curvature. A remote molecular thermometer separately tests photon adiabaticity, not curvature in isolation.
+
+3+1 FLRW geometry with present a=1, comoving proper time, homogeneous isotropic spatial curvature k, c=1 and constant expansion coefficients normalized to chosen units. H²=M/a³+R/a⁴+Λ−k/a². The rival is flat with added fluid density coefficient −k and p=−ρ/3, keeping H(a) identical. Positive curvature requires a negative-energy compensator in the flat rival; the negative-curvature degeneracy allows positive energy. Radial photon integral is ∫da/(a²H), transverse comoving mark S_k(χ) solves S″=−kS. Angular-diameter rods supply a proper length standard. Survey triangles require independent local tangent frames and the comoving hypersurface. No experiment derives those standards, the field law or the common absolute rate. The cross-redshift astronomical thermometer uses spectroscopic excitation modeling. [Distance and curvature conventions](https://arxiv.org/abs/astro-ph/9905116).
+
+The evaluator records every issued preparation. A filled register is exhausted. A one-hop budget on a two-hop telemetry return misses delivery. The corresponding row retains its frozen forecast with no fabricated reading. Signed residuals are forecast minus observation; fine-minus-coarse documents solver sensitivity. A model fails a returned case outside its preregistered absolute bound. The designated calibration and no-variable-source controls use identical initial conditions in both models. Results conditional on the same source or observer are correlated. No random selection after scoring.
+
+The frozen bound is 3e-06 radian. The two numeric forecasts per held-out case, controls included, appear in forecasts.csv. Measure a marked transverse ruler and a return-clock interval over multiple redshift bins with an independently calibrated evolving source spectrum. Fit its curvature, thermometry and shared calibration covariance jointly.

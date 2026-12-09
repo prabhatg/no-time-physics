@@ -1,0 +1,14 @@
+case,a_over_pi,b_over_pi,s,chart,reverse,stiffness,load,status
+idle,0,0,0,0,0,3,0.5,returned
+one_arm,1,0,1,0,0,3,0.5,returned
+aligned,1,1,0,0,0,3,0.5,returned
+quarter_turn,1,1,1,0,0,3,0.5,returned
+new_chart,1,1,1,1,0,3,0.5,returned
+reverse_A,1,1,1,0,1,3,0.5,returned
+asymmetric_phases,0.35,0.72,-0.6,0,0,2,0.25,returned
+opposite_tilt,0.35,0.72,0.6,1,1,2,0.25,returned
+almost_aligned,1,0.7,0.025,1,0,2,0.25,returned
+soft_material,1,1,1,0,0,1.5,0.5,returned
+low_source,0.05,-0.06,0.65,1,0,3,0.5,returned
+missed_return,1,1,1,1,0,3,0.5,missed
+exhausted,1,1,1,0,0,3,0.5,exhausted
