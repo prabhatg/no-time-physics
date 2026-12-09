@@ -1,0 +1,5 @@
+Agent B · PROBE-0003 · post-score dispersion check, run once on 2026-12-09 after scoring (60 replicate runs of the twelve holds,
+fresh seeds, true reader table; about seven minutes). Command: python3 post_score_dispersion.py 60
+
+holdout: groups 60  mean sum z^2 12.04 (expect ~12)  max 26.4  fraction >= 24.5: 0.017   rms z 1.002  max|z| 3.49
+quadrature: groups 60  mean sum z^2 12.52 (expect ~12)  max 31.7  fraction >= 24.5: 0.067   rms z 1.021  max|z| 3.39
