@@ -1,0 +1,117 @@
+D01	# D01 · One reference interval reconstructs time and space on a homogeneous causal order
+D02	# D02 · A volume-sensitive material probe predicts another field and a radar reading within a specified family
+G02	project/G02_ruler_experiment.zip
+G03	project/G03_shared_field.zip
+G04	project/G04_spherical_source.zip
+G05	project/G05_tensor_radiation.zip
+G06	project/G06_operator_experiment.zip
+G07	project/G07_lattice_experiment.zip
+G08	project/G08_deformed_mesh.zip
+G09	project/G09_edge_curvature.zip
+G10	project/G10_matter.zip
+G11	project/G11_stationarity.zip
+G12	project/G12_matter_refinement.zip
+G13	project/G13_curvature_consistency.zip
+G14	project/G14_subdivision.zip
+G15	project/G15_localized_curvature.zip
+G16	project/G16_sourced_curvature.zip
+G17	project/G17_distance_probes.zip
+G18	project/G18_common_dynamics.zip
+G19	project/G19_rod_span.zip
+G20	project/G20_separate_field.zip
+G21	project/G21_stressed_shell.zip
+G22	project/G22_internal_state.zip
+G23	project/G23_one_field.zip
+G24	project/G24_gradient_cone.zip
+G25	project/G25_kinetic_response.zip
+G26	project/G26_tensor_bound_matter.zip
+G27	project/G27_gravitational_stress.zip
+G28	project/G28_covariant_clocks.zip
+G29	project/G29_exterior_tides.zip
+G30	project/G30_finite_companion.zip
+G31	project/G31_free_flyby.zip
+G32	project/G32_single_encounter.zip
+G33	project/G33_reciprocal_radiation.zip
+G34	project/G34_full_tensor.zip
+G35	# G35 · local momentum transport as the source of a weak radiation field
+G36	# G36 · Can the interaction that emits a wave also change its source?
+G37	# G37 · What does conserved material stress predict about gravitational radiation?
+G38	# G38 · Can one field predict what clocks, matter and light will read?
+G39	# G39 · Can participating emitters and receivers carry a distance-dependent signal?
+G40	# G40 · What does a shared action scale predict on a second material?
+G41	# G41 · Can the same exchange generate a clock fringe and an absorption line?
+G42	# G42 · Formal verification of two-material exchange and a two-probe test
+G43	# G43 · Can a local event read a finite quantum phase reference?
+G44	# G44 · A finite battery writes a bit that can later be lost and recovered
+G45	# G45 · What does a finite read head retrieve?
+G46	# G46 · Can a pairwise read head retrieve a bit without changing the memory?
+G47	# G47 · Can two local attempts read the same receiver?
+G48	# G48 · What protects a locally written record?
+G49	# G49 · Did the second carrier write the record?
+G50	# G50 · Can a finite source trigger a second local reading?
+G51	# G51 · Does reciprocity force stored excitation to gravitate like ordinary mass?
+G52	# G52 · Can matter and light have different gravitational weights during conversion?
+G63	# G63 · Finite coherent pulses, support recoil and two gravitational probes
+G64	# G64 · Can a local absorption event serve as the clock reading?
+G65	# G65 supplement · Read the direction of the clock disagreement
+G66	# G66 · Does the gravity of the apparatus obscure the guide signal?
+G67	# G67 · What a finite detector records at a gravitational wavefront
+G68	# G68 · A local strain reading constrains the gravity of a passive support
+G69	# G69 · Does strain predict the gravitational tide when a finite detector clicks?
+G70	# G70 supplement · Can a finite recoil reservoir pay for a phase-sensitive click?
+G71	# G71 · Can returning light pulses give a detector click its own time tag?
+G72	# G72 · A finite packet can write a local mark that survives a second reading
+G73	# G73 · A local mark is readable at a second detector after the first reads blank
+G74	# G74 · A distant receiver keeps a mark after the carrier leaves
+G75	# G75 · A carrier can write a stationary memory and leave without a prescribed swap
+G76	# G76 · Can a returning carrier read a surviving mark?
+G77	# G77 · A fixed writer can erase a mark on the return trip
+G78	# G78 · A finite phase source can keep a record while the memory returns to blank
+G79	# G79 · A pitch predicted from recoil restores a verified blank return
+G80	# G80 · A local departure witness and a delivered blank return receipt
+G81	# G81 · What can a returning carrier tell us about repeated crossings?
+G82	# G82 · Does a local record survive a carrier retrace?
+G83	# G83 · A stationary head can infer direction from two local interactions
+G84	# G84 · Can a local pointer protect a completed write?
+G85	# G85 · A spent token protects a committed record until it returns
+G86	# G86 · A downstream commit can survive reflection
+G87	# G87 · A reversible port receipt clears on return. A finite receiver can retain the visit.
+G88	# G88 · Material encounters drive a finite clock at reunion
+G89	# G89 · Two mobile clocks can separate route extent from a material wait
+G90	# G90 · A local reunion gives a definite reading on the clock at home
+G91	# G91 · A third probe separates selective waits, and still has an exact blind spot
+G92	# G92 · Echoes at one end predict the other end’s independent range
+G93	# G93 · Rest-calibrated carrier phases approach a common Lorentz rate at long wavelengths
+G94	# G94 · A source clock reads radar echoes from a propagating material packet
+G95	# G95 · A scalar source, two rest clocks, and a radar echo
+T01	# T01 · Three encounters and one calibrated delay leave a measurable ambiguity
+T02	# T02 · How much causal structure does a scalar wave need?
+T03	# T03 · A causal growth rule calibrated at one size fails at the other two
+T04	# T04 · What makes a stationary quantum record act as a clock?
+T05	# T05 · Two local exchanges created readable clock correlations
+T06	# T06 · Two clock probes can use the same finite carrier as a phase reference
+T07	# T07 · One phase reading matches, the second separates the routes
+T08	# T08 · A finite receiver breaks the original probe-A match
+T09	# T09 · A common contact profile fixes the ratio of probe readings
+T10	# T10 · Weak clocks read the exposure of their own contacts
+T11	# T11 · Two probe readings from one arrival distribution
+T12	# T12 · Matching one probe on the finite receiver
+T13	# T13 · Equal A phase, A population and detector acceptance still leave B undetermined
+T14	# T14 · The complete local A record leaves a smaller B ambiguity
+T15	# T15 · A first-click detector separates routes that matched at a fixed gate
+T16	# T16 · Equal source–A records at first detection, different source–B phases
+T17	# T17 · Reading one encounter bit did not improve the held-out B forecast
+T18	# T18 · Complementary pointer outcomes select two different signed clock readings
+T19	# T19 · Two calibrated exchange cells predict a single-pass sequence
+T20	# T20 · A relative path phase changes B’s reading on the same two contact words
+T21	# T21 · A terminal click reads the calibrated word after reversible transport
+T22	# T22 · Isolated complex scattering calibrations predict two probe phases around a loop
+T23	# T23 · A packet's bandwidth changes both probe readings after reflection
+T24	# T24 · Isolated material tomography misses a phase that halves transmission
+T25	# T25 · Two weak clocks recover local dwell when both exits are counted
+T26	# T26 · Finite Larmor fringes fail a positive-duration test
+T27	# T27 · A weak spin clock and a destructive capture counter agree on packet residence
+T28	# T28 · A two-rail clock can run on local message arrivals
+T29	# T29 · A local two-material Ramsey clock on the diamond graph
+T30	# T30 · A mobile partner recoils while the pair retains its total crystal momentum
+T31	# T31 · Two rest-calibrated Ramsey tags read different moving quantities

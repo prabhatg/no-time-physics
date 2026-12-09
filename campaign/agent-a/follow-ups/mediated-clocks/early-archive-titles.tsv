@@ -1,0 +1,18 @@
+G02	protocol.md # G02 frozen before spectral or optical scoring
+G03	protocol.md # G03 pre-score specification, 7 December 2026
+G05	protocol.md # Frozen G05 comparison
+G06	protocol.md # G06 frozen comparison
+G07	protocol.md # Frozen G07, before computation
+G09	followup.md # Additional checks after the primary score
+G10	protocol.md Reuse all 20 G09 patches. Solve the interior value of P1 scalar matter at fixed boundary data sampled from X and Y+Z. Compare massless, consistent mass squ
+G11	protocol.md G11. Reuse 20 G10 patches and both profiles. Solve the normal equation as before at epsilon 1e-3, 1e-4, 1e-5. For every solution inspect the full five-comp
+G12	followup.md Supplement after primary scoring. For accepted flat roots, repeat the coupled solve with the same equations and acceptance threshold. Condition them by app
+G13	followup.md Supplement after scoring. Isolate sensitivity to polynomial degree from sensitivity to the selected vertex on each of the nine accepted pairs. At each flat
+G14	followup.md Supplement frozen after primary scores. Add exterior-angle curvature on the unchanged boundary and test whether its first-order slope cancels the interior 
+G15	protocol.md G15. Two-dimensional Riemannian curvature benchmark on logical square [-.6,.6]^2. Prescribe stereographic curvature K=+1 or Poincare disk curvature K=-1. B
+G16	followup.md After primary scoring. The centered window and (2,1) source have exactly zero integral by x-reflection parity. Archive original quadrature-based relative s
+G17	followup.md Supplement frozen after primary results. On the 24 three-times-slower parallel graphs, compare mechanical compliance to an independently computed random-wa
+G18	README.md # G18 reproducibility map
+G19	README.md # G19 reproducibility map
+G20	results.txt Material passes per family (state / stiffness / imposed)
+G25	results.txt uniform 0 / 30 [('A', np.float64(0.0), np.float64(0.0)), ('B', np.float64(0.0), np.float64(-0.0))]
