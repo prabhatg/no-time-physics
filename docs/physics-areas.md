@@ -1,5 +1,9 @@
 # Physics areas, measurements and supplied laws
 
+## B64 · A fourth material with indistinguishable weak calibration
+
+Two possible fourth materials gave the same 80 weak calibration readings. Their pilot ground-state widths at ω=0.9 were 0.555435 and 0.498795 in rod units. The weak phase alone passed every extended internal-clock reading in either world. Adding a width measurement selected the simulated material response and predicted all 32 held atom-fringe components. Forcing the B62 third-material action across both worlds passed 17/32. Velocity, held width and calorimetry independently discriminated the worlds. Mass, harmonic confinement and the recoil law are supplied. [Batch evidence](B64.md)
+
 ## B63 · A finite receiver with two reference oscillators
 
 Two separately read oscillators corrected a lost or reversed primary crossing on every branch that remained powered. All 168 individual phase readings on the 84 funded branches met 0.01 rad, with maximum error 0.0000365 rad. Both readings missed on each of the 12 depleted branches. The single-reference reconstruction passed 56/192 overall. All advance population forecasts passed under the specified transport and contact distribution. The largest 480-to-960 subdivision change was below 1.64×10⁻⁷. Distances use calibrated rod pitch and thermal spring compliance. [Batch evidence](B63.md)

@@ -1,0 +1,11 @@
+# G249 · Ground-state widths on two held traps
+
+Transfer a width reading at angular frequency 0.9 to held frequencies 1.1 and 1.5. The independently calibrated mass enters.
+
+The two synthetic realizations A and B share mass 1.7 and have phase per reference action χ_A=1.0592833460160171 (the B62 third-material recoil fit) and χ_B=1.24χ_A. Their storage fractions are 0.68 and 0.68/1.24. Weak pulse phase is χηW for a unit-duration pilot. Use deterministic least squares through zero on 80 shots with balanced small offsets. A universal action hypothesis and a changed-action hypothesis both fit this calibration. The independently read trap pilot has frequency 0.9. Given the inertial mass and the harmonic ground-state law, its position variance is 1/(2mωχ). Use the pilot and weak slope jointly or force one of the two action values. No held result enters this fit.
+
+For energy W and exposure t the internal phase in radians is χηWt. The calibrated grating supplies momentum 2π/(χd), and exponential propagation of the kicked and stationary arms supplies the kinetic term. Compare components, with signed detuning as an external controlled phase rate. The position-width evaluator integrates the sampled squared Gaussian ground-state wavefunction to form its second moment; reconstruction uses the closed-form width. Velocity uses two external flight marks and a flight interval, heat uses input minus retained work. All scales are simulation units. These preparations do not measure a change in the physical Planck constant. Counts over controls and model worlds are deterministic contrast tests. Positive controls are the matched model in each world; the phase-only measurement should be unable to select the realized world. Width, recoil, heat and kicked fringes are distinct candidate discriminants.
+
+## Registration
+
+Enumerate every setting of this study exactly as listed in its frozen source. No random seed or sampled noise. For simulated readings accept absolute error ≤0.01 per scalar in its stated units. For a complex readout each Cartesian component is scored separately. T190 instead uses twice each object’s quoted error. Retain all failed predictions and zero controls. Rows with common preparations are dependent. The independent check uses a separate numerical representation within the same assumed model.

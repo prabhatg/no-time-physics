@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · through T184 and G247 · 8 December 2026 (Eastern)**
+**Project research index · through T186 and G250 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -10,7 +10,21 @@ Project instructions for recovering experiments, preserving new results, and res
 
 ## Current handoff for the next run
 
-[Batch 63](B63.md). Carry the weak-phase calibration to a fourth material and compare a spatial width, recoil and heat meter.
+[Batch 64](B64.md). Read the same area-calibrated contact pair with order-sensitive and mixed-state quantum instruments.
+
+## B64 · A fourth material with indistinguishable weak calibration
+
+Two possible fourth materials gave the same 80 weak calibration readings. Their pilot ground-state widths at ω=0.9 were 0.555435 and 0.498795 in rod units. The weak phase alone passed every extended internal-clock reading in either world. Adding a width measurement selected the simulated material response and predicted all 32 held atom-fringe components. Forcing the B62 third-material action across both worlds passed 17/32. Velocity, held width and calorimetry independently discriminated the worlds. Mass, harmonic confinement and the recoil law are supplied.
+
+| Experiment | Primary model | Readings within threshold | Archive |
+|---|---|---:|---|
+| [T185 · Do matched weak slopes determine a phase clock?](../experiments/T185/result.md) | weak plus width | 8/8 | [ZIP](../project/T185_experiment.zip) |
+| [T186 · Recoil separates fourth-material atom fringes](../experiments/T186/result.md) | weak plus width | 32/32 | [ZIP](../project/T186_experiment.zip) |
+| [G248 · Independent recoil velocity on two gratings](../experiments/G248/result.md) | weak plus width | 4/4 | [ZIP](../project/G248_experiment.zip) |
+| [G249 · Ground-state widths on two held traps](../experiments/G249/result.md) | weak plus width | 4/4 | [ZIP](../project/G249_experiment.zip) |
+| [G250 · A calorimeter distinguishes the hidden storage fraction](../experiments/G250/result.md) | weak plus width | 6/6 | [ZIP](../project/G250_experiment.zip) |
+
+[Archive checksums](B64_checksums.sha256) · [Clean replay](replay/B64.jsonl)
 
 ## B63 · A finite receiver with two reference oscillators
 
