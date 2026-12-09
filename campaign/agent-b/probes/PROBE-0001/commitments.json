@@ -9,5 +9,41 @@
    "contents": "apparatus (spin model, readers, acquisition, coverage study), hidden-settings generator, predictor, salt"
   }
  },
- "stage_2_after_acquisition": "hidden settings, forecast and outcome ledger hashes are added by the next commit"
+ "stage_2_after_acquisition": {
+  "hidden_settings_json": {
+   "sha256": "631bdb9c7cbb8b2e466110eaabbd0cb01386bb4806c8de7cc5fb1d329cee7fa6",
+   "bytes": 4090,
+   "contents": "label-to-member assignment, kick phases, apparatus truth, seed, salt"
+  },
+  "forecast_json": {
+   "sha256": "904438b35d0733205b6331491aeda60dd451aeee8a6bf27f79a3277d8355951b",
+   "bytes": 88756,
+   "contents": "Agent B candidate, R1, R2, R3 forecasts for H01-H10 with covariance; control forecasts; salt"
+  },
+  "outcomes_json": {
+   "sha256": "93eeaacb20784c458775c6f5945663791dc548989b5858b5a10f5f1d92850ae4",
+   "bytes": 7854,
+   "contents": "holdout and quadrature 3x3 counts per source axis for H01-H10; apparatus latent means; salt"
+  },
+  "ledger_npz": {
+   "sha256": "cde156ab1d86d4672ef21a8d1d0cc8306de6596f55f5f96e315a658be5a461b0",
+   "bytes": 5944840,
+   "contents": "per-issue position, source axis and recorded cell for holdout and quadrature issues"
+  },
+  "public_inputs": {
+   "raw-counts.json": {
+    "sha256": "d8d2efade4966d138b1b519a55dcf49ab24d7ad037f7578f24420089c32a2e90",
+    "bytes": 45428
+   },
+   "derived-inputs.json": {
+    "sha256": "58472d0bc7fe5add912c1c2353b9bc877e2a5f8808542ae94cc54468c13eac67",
+    "bytes": 922322
+   },
+   "derived-draws.npz": {
+    "sha256": "e0fb08489960fc7c7fcc15e024f1502d7fc92ecf8de66f115c372c041eff4f95",
+    "bytes": 1257627
+   }
+  }
+ },
+ "design_freeze_commit": "d2618c0c81911239f84561b04911fa350c588e75"
 }
