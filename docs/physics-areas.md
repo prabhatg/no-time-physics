@@ -1,5 +1,11 @@
 # Physics areas, measurements and supplied laws
 
+## B125 · Feedback couples microscopic exchange, drive work and a material record
+
+T338 new-material gave 0.72082828 energy units per issued launch; the registered competitor gave 0.43223818 (absolute difference 0.28859). Registered checks passed. T339 new-material gave 1 dimensionless per issued launch; the registered competitor gave 1.0979768 (absolute difference 0.0979768). Registered checks passed. G400 new-material gave 0.77997573 in-phase contrast per issued launch; the registered competitor gave 0.84754315 (absolute difference 0.0675674). Registered checks passed. G401 new-material gave 4.6493879 length units per issued launch; the registered competitor gave 4.6449327 (absolute difference 0.00445529). Registered checks passed. G402 new-material gave 0.49612632 energy units per issued launch; the registered competitor gave 0 (absolute difference 0.496126). Registered checks passed.
+
+The simulator stipulates four ordered sites with open ends, nearest-neighbor exposure order, a two-excitation Gibbs preparation, site potential, pair repulsion, bath inverse temperature, the contact kernel, and one synthetic neutral calibration per bond class. Detector heat per debit, recoil levers, phase gain in radians per impulse, local forces, Hooke compliance and length units are supplied. The simulator has event order and no continuous duration. No laboratory temperature, elapsed time, universal action scale, ℏ, c, G or metric is inferred. [Results and evidence levels](B125.md)
+
 ## B124 · Does the material return information as well as energy?
 
 Funded held-out readings ranged from -0.193477 to 0.293608 Ramsey y. Maximum candidate error 6.94e-16; full-swap gave an alternative error of 0.174756 Ramsey y. Funded held-out readings ranged from 1.87237e-32 to 1.20565 E₀. Maximum candidate error 7.62e-13; mixed-loop gave an alternative error of 0.64765 E₀.
