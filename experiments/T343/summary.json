@@ -1,0 +1,9 @@
+{
+  "finding": "Evaluator readings span -9.8051323e-05 to 0 fractional frequency. At the frozen 1e-08 fractional frequency threshold the candidate passes 9/9 cases and the rival 2/9. The largest absolute candidate residual is 1.070255e-13 fractional frequency. The largest absolute rival residual is 3.8973348e-05 fractional frequency on compact_pair_B (predicted -0.00012901504, observed -9.0041692e-05). Maximum coarse-to-fine change is 2.220446e-16 fractional frequency.",
+  "passed": 9,
+  "cases": 9,
+  "rival_passed": 2,
+  "worst": 1.0702549957386509e-13,
+  "alt": 3.897334823510512e-05,
+  "refinement": 2.220446049250313e-16
+}

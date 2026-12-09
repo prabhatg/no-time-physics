@@ -1,5 +1,11 @@
 # Physics areas, measurements and supplied laws
 
+## B127 · A supported hot cavity at finite compactness
+
+Evaluator readings span -9.8051323e-05 to 0 fractional frequency. At the frozen 1e-08 fractional frequency threshold the candidate passes 9/9 cases and the rival 2/9. The largest absolute candidate residual is 1.070255e-13 fractional frequency. The largest absolute rival residual is 3.8973348e-05 fractional frequency on compact_pair_B (predicted -0.00012901504, observed -9.0041692e-05). Maximum coarse-to-fine change is 2.220446e-16 fractional frequency. The weak paired law RΔg=Δz has a signed residual of 1.1258704e-05 at compact_pair_A, against the original 2×10⁻⁹ bound. The concurrently registered rod and local-clock correction has maximum absolute residual 1.49465726e-13.
+
+This is a family of separate static, regular 3+1 spherical GR solutions with (−+++) signature and lapse normalized at infinity, G tabulated per specimen and c=1. It takes the areal radius, boundary pressure, positive shell energy and fluid isotropy as inputs. A phenomenological incompressible scaffold supports the gradient over the prescribed uniform energy density. Its baseline 0.35 includes scaffold rest energy. No microscopic constitutive or causal propagation law for the scaffold is derived. ADM conservation and no exterior flux are boundary conditions. The simulation does not evolve the transfer transient. The thin wall's tangential stress follows the Israel junction. The signed binding entry is ADM minus total local proper matter energy in this static foliation; localizing gravitational field energy is not required or unique. [Results and evidence levels](B127.md)
+
 ## B126 · Dynamical matter and winding in a finite gauge ring
 
 Sign-free winding reached 0.73976 matter-return error. An unread field meter changed the initial-state projection by up to 0.49688 and matter return by up to 0.26271.

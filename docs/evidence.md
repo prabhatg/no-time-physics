@@ -1,11 +1,12 @@
 # Physics without fundamental time
 
-**Current checkpoint B126 · T342 and G404.** Sign-free winding reached 0.73976 matter-return error. An unread field meter changed the initial-state projection by up to 0.49688 and matter return by up to 0.26271.
+**Current checkpoint B127 · T344 and G407.** Evaluator readings span -9.8051323e-05 to 0 fractional frequency. At the frozen 1e-08 fractional frequency threshold the candidate passes 9/9 cases and the rival 2/9. The largest absolute candidate residual is 1.070255e-13 fractional frequency. The largest absolute rival residual is 3.8973348e-05 fractional frequency on compact_pair_B (predicted -0.00012901504, observed -9.0041692e-05). Maximum coarse-to-fine change is 2.220446e-16 fractional frequency. The weak paired law RΔg=Δz has a signed residual of 1.1258704e-05 at compact_pair_A, against the original 2×10⁻⁹ bound. The concurrently registered rod and local-clock correction has maximum absolute residual 1.49465726e-13.
 
-[Theory after B126](theory-after-B126.md) · [Physics areas and assumptions](physics-areas.md) · [B-series history](B-series-status.md)
+[Theory after B127](theory-after-B127.md) · [Physics areas and assumptions](physics-areas.md) · [B-series history](B-series-status.md)
 
 ## Experiments and original archives
 
+- [B127 · A supported hot cavity at finite compactness](B127.md) · [Archive SHA-256](B127_checksums.sha256) · [Clean replays](replay/B127.jsonl)
 - [B126 · Dynamical matter and winding in a finite gauge ring](B126.md) · [Archive SHA-256](B126_checksums.sha256) · [Clean replays](replay/B126.jsonl)
 - [B125 · Feedback couples microscopic exchange, drive work and a material record](B125.md) · [Archive SHA-256](B125_checksums.sha256) · [Clean replays](replay/B125.jsonl)
 - [B124 · Does the material return information as well as energy?](B124.md) · [Archive SHA-256](B124_checksums.sha256) · [Clean replays](replay/B124.jsonl)
@@ -20,6 +21,6 @@
 
 ## Next comparison
 
-Test whether momentum averaging of a flavor clock can be distinguished from genuine measurement-induced dephasing once mean calibration spectra match.
+Release the static boundary and let a prescribed microscopic heat partition feed an expanding homogeneous energy density, then compare integration of clocks and null rays with the equality of endpoint redshift.
 
-The next available identifiers are T343 and G405.
+The next available identifiers are T345 and G408.
