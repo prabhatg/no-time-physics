@@ -1,0 +1,200 @@
+{
+ "analyzer_coil_off_x_no_pointers": {
+  "issued": 30000,
+  "minus": 1426,
+  "missing": 615,
+  "plus": 27959
+ },
+ "analyzer_coil_off_x_with_pointers": {
+  "issued": 30000,
+  "minus": 1746,
+  "missing": 594,
+  "plus": 27660
+ },
+ "pointer_calibration": {
+  "fifth": {
+   "A": {
+    "early": 114,
+    "ideal": "late",
+    "issued": 20000,
+    "late": 19262,
+    "missing": 624
+   },
+   "A-swapped": {
+    "early": 136,
+    "ideal": "late",
+    "issued": 20000,
+    "late": 19159,
+    "missing": 705
+   },
+   "B": {
+    "early": 19210,
+    "ideal": "early",
+    "issued": 20000,
+    "late": 145,
+    "missing": 645
+   },
+   "B-swapped": {
+    "early": 19180,
+    "ideal": "early",
+    "issued": 20000,
+    "late": 156,
+    "missing": 664
+   },
+   "C": {
+    "early": 19277,
+    "ideal": "early",
+    "issued": 20000,
+    "late": 166,
+    "missing": 557
+   },
+   "C-swapped": {
+    "early": 19236,
+    "ideal": "early",
+    "issued": 20000,
+    "late": 148,
+    "missing": 616
+   }
+  },
+  "second": {
+   "A": {
+    "early": 127,
+    "ideal": "late",
+    "issued": 20000,
+    "late": 19273,
+    "missing": 600
+   },
+   "A-swapped": {
+    "early": 19273,
+    "ideal": "early",
+    "issued": 20000,
+    "late": 153,
+    "missing": 574
+   },
+   "B": {
+    "early": 111,
+    "ideal": "late",
+    "issued": 20000,
+    "late": 19387,
+    "missing": 502
+   },
+   "B-swapped": {
+    "early": 19301,
+    "ideal": "early",
+    "issued": 20000,
+    "late": 132,
+    "missing": 567
+   },
+   "C": {
+    "early": 119,
+    "ideal": "late",
+    "issued": 20000,
+    "late": 19273,
+    "missing": 608
+   },
+   "C-swapped": {
+    "early": 19302,
+    "ideal": "early",
+    "issued": 20000,
+    "late": 137,
+    "missing": 561
+   }
+  },
+  "sixth": {
+   "A": {
+    "early": 66,
+    "ideal": "late",
+    "issued": 20000,
+    "late": 19357,
+    "missing": 577
+   },
+   "A-swapped": {
+    "early": 101,
+    "ideal": "late",
+    "issued": 20000,
+    "late": 19282,
+    "missing": 617
+   },
+   "B": {
+    "early": 84,
+    "ideal": "late",
+    "issued": 20000,
+    "late": 19323,
+    "missing": 593
+   },
+   "B-swapped": {
+    "early": 84,
+    "ideal": "late",
+    "issued": 20000,
+    "late": 19376,
+    "missing": 540
+   },
+   "C": {
+    "early": 19285,
+    "ideal": "early",
+    "issued": 20000,
+    "late": 140,
+    "missing": 575
+   },
+   "C-swapped": {
+    "early": 19264,
+    "ideal": "early",
+    "issued": 20000,
+    "late": 132,
+    "missing": 604
+   }
+  }
+ },
+ "source_fifth_only": {
+  "early": 16313,
+  "issued": 20000,
+  "late": 3055,
+  "missing": 632
+ },
+ "source_linked": {
+  "cells": {
+   "early_early_early": 6116,
+   "early_early_late": 2578,
+   "early_early_missing": 277,
+   "early_late_early": 61,
+   "early_late_late": 804,
+   "early_late_missing": 23,
+   "early_missing_early": 188,
+   "early_missing_late": 110,
+   "early_missing_missing": 7,
+   "late_early_early": 11980,
+   "late_early_late": 10064,
+   "late_early_missing": 684,
+   "late_late_early": 109,
+   "late_late_late": 4730,
+   "late_late_missing": 138,
+   "late_missing_early": 378,
+   "late_missing_late": 513,
+   "late_missing_missing": 17,
+   "missing_early_early": 558,
+   "missing_early_late": 415,
+   "missing_early_missing": 22,
+   "missing_late_early": 1,
+   "missing_late_late": 190,
+   "missing_late_missing": 3,
+   "missing_missing_early": 16,
+   "missing_missing_late": 18,
+   "missing_missing_missing": 0
+  },
+  "issued": 40000
+ },
+ "source_second_only": {
+  "early": 5038,
+  "issued": 20000,
+  "late": 14387,
+  "missing": 575
+ },
+ "source_sixth_only": {
+  "early": 9606,
+  "issued": 20000,
+  "late": 9772,
+  "missing": 622
+ },
+ "status": "public commissioning; not held",
+ "study": "PROBE-0009"
+}

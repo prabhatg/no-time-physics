@@ -1,0 +1,46 @@
+{
+ "study": "PROBE-0009 pre-freeze rehearsal study",
+ "runs": 48,
+ "configurations": "init --rehearsal coverage-0 ... coverage-47; forecast commit %040x of the run index; seeds and salts SHA-256 of 'seed{a|b}{index}' and 'salt{a|b}{index}'",
+ "candidate": {
+  "mean_Q": 11.4445261064488,
+  "max_Q": 21.790889733370424,
+  "inside": 48,
+  "mean_Q_frequencies": 5.83932173269448,
+  "mean_Q_spin_given_frequencies": 5.605204373754319
+ },
+ "separate_second_outside": 48,
+ "min_Q_separate_second": 398.2642309661104,
+ "last_two_records_outside": 47,
+ "min_Q_last_two_records": 17.870642517862493,
+ "coil_off_inside": 48,
+ "controls_rms_z": {
+  "coil_off_x": 0.8132055502169943,
+  "second_harmonic_x": 0.766872831632816
+ },
+ "verdicts": {
+  "PASS": 47,
+  "FAIL-DISCRIMINATION": 1
+ },
+ "runs_not_passing": [
+  {
+   "label": "coverage-4",
+   "verdict": "FAIL-DISCRIMINATION",
+   "swap": {
+    "A": 0.030930468397281682,
+    "B": 0.05652482695529384,
+    "C": 0.4811503883665619
+   },
+   "weights": {
+    "A": 0.2704729915785623,
+    "B": 0.33349466658792765,
+    "C": 0.3960323418335101
+   },
+   "Q": {
+    "candidate": 12.056087317609622,
+    "separate_second": 47583.24568605364,
+    "last_two_records": 17.870642517862493
+   }
+  }
+ ]
+}
