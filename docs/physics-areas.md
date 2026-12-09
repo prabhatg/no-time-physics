@@ -1,5 +1,11 @@
 # Physics areas, measurements and supplied laws
 
+## B119 · Mechanical impulse and loop phase on a charged oscillator
+
+Held-out funded readings spanned -0.652676 to 0.677927 Ramsey y. The worst transfer error was 2.33e-15. The alternative missed reverse by 1.30535 Ramsey y. Held-out funded readings spanned 3.28363e-32 to 0.83291 E₀. The worst transfer error was 5.55e-16. The alternative missed light-reverse by 1.37671 E₀.
+
+Harmonic trap, unitary displacement law, rotating phase reference, force and position standards, ordering and pulse survival, readout efficiencies and bank, initial state, action calibration. The hidden benchmark supplies ℏ=0.9 in reference action per radian. [Results and evidence levels](B119.md)
+
 ## B118 · A signed analyzer tests the hidden component of two returning clocks
 
 Signed x slopes were 0.32830 ± 0.01681 and 1.12884 ± 0.01679 per radian (1 SE); finite-angle x at +0.45 rad was 0.173427 and 0.474620 for the two equal-record histories. Width-six returns with the same count 15.4.1.9 and mark 6 had loaded lengths 8.072 and 8.236 adopted length units.

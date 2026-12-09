@@ -1,0 +1,276 @@
+{
+  "id": "G386",
+  "title": "Regenerated drive work on a closed recoil loop",
+  "port": "work",
+  "unit": "E\u2080",
+  "meaning": "The pulse-by-pulse oscillator energy readback gives the signed source work relative to the ground state. For a closing loop the source can recover its work even with a surviving Ramsey phase.",
+  "alternative": "The rival assigns a positive independent kick cost to each pulse. It agrees on a single kick.",
+  "level": "Held-out drive work from the impulse calibration and a separately specified harmonic trap.",
+  "cases": [
+    {
+      "name": "reference-loop",
+      "word": [
+        [
+          1.0,
+          0
+        ],
+        [
+          0,
+          1.0
+        ],
+        [
+          -1.0,
+          0
+        ],
+        [
+          0,
+          -1.0
+        ]
+      ],
+      "mass": 1.0,
+      "omega": 1.0,
+      "charge": 1.0,
+      "tag": 0,
+      "role": "calibration",
+      "bank": 5
+    },
+    {
+      "name": "reference-kick",
+      "word": [
+        [
+          0,
+          1.0
+        ]
+      ],
+      "mass": 1.0,
+      "omega": 1.0,
+      "charge": 1.0,
+      "tag": 0,
+      "role": "calibration",
+      "bank": 2
+    },
+    {
+      "name": "idle",
+      "word": [
+        [
+          0,
+          0
+        ]
+      ],
+      "mass": 1.0,
+      "omega": 1.0,
+      "charge": 1.0,
+      "tag": 0,
+      "role": "null",
+      "bank": 2
+    },
+    {
+      "name": "reverse",
+      "word": [
+        [
+          0,
+          1.0
+        ],
+        [
+          1.0,
+          0
+        ],
+        [
+          0,
+          -1.0
+        ],
+        [
+          -1.0,
+          0
+        ]
+      ],
+      "mass": 1.0,
+      "omega": 1.0,
+      "charge": 1.0,
+      "tag": 0,
+      "role": "held-out",
+      "bank": 5
+    },
+    {
+      "name": "heavy-loop",
+      "word": [
+        [
+          1.0,
+          0
+        ],
+        [
+          0,
+          1.0
+        ],
+        [
+          -1.0,
+          0
+        ],
+        [
+          0,
+          -1.0
+        ]
+      ],
+      "mass": 2.3,
+      "omega": 0.68,
+      "charge": 1.28,
+      "tag": 0,
+      "role": "held-out",
+      "bank": 5
+    },
+    {
+      "name": "light-reverse",
+      "word": [
+        [
+          0,
+          1.0
+        ],
+        [
+          1.0,
+          0
+        ],
+        [
+          0,
+          -1.0
+        ],
+        [
+          -1.0,
+          0
+        ]
+      ],
+      "mass": 0.72,
+      "omega": 1.37,
+      "charge": -0.88,
+      "tag": 0,
+      "role": "held-out",
+      "bank": 5
+    },
+    {
+      "name": "heavy-open",
+      "word": [
+        [
+          0.6,
+          0
+        ],
+        [
+          0,
+          -1.15
+        ],
+        [
+          0.35,
+          0.55
+        ]
+      ],
+      "mass": 2.3,
+      "omega": 0.68,
+      "charge": 1.28,
+      "tag": 0.91,
+      "role": "held-out",
+      "bank": 4
+    },
+    {
+      "name": "light-open",
+      "word": [
+        [
+          0.3,
+          0
+        ],
+        [
+          0,
+          0.9
+        ],
+        [
+          -1.4,
+          0.2
+        ]
+      ],
+      "mass": 0.72,
+      "omega": 1.37,
+      "charge": -0.88,
+      "tag": 0.68,
+      "role": "held-out",
+      "bank": 4
+    },
+    {
+      "name": "tagged-reverse",
+      "word": [
+        [
+          0,
+          1.0
+        ],
+        [
+          1.0,
+          0
+        ],
+        [
+          0,
+          -1.0
+        ],
+        [
+          -1.0,
+          0
+        ]
+      ],
+      "mass": 1.7,
+      "omega": 0.89,
+      "charge": 1.18,
+      "tag": 1.45,
+      "role": "held-out",
+      "bank": 5
+    },
+    {
+      "name": "tagged-positive",
+      "word": [
+        [
+          1.0,
+          0
+        ],
+        [
+          0,
+          1.0
+        ],
+        [
+          -1.0,
+          0
+        ],
+        [
+          0,
+          -1.0
+        ]
+      ],
+      "mass": 1.7,
+      "omega": 0.89,
+      "charge": 1.18,
+      "tag": 1.45,
+      "role": "held-out",
+      "bank": 5
+    },
+    {
+      "name": "unfunded",
+      "word": [
+        [
+          0,
+          1.0
+        ],
+        [
+          1.0,
+          0
+        ],
+        [
+          0,
+          -1.0
+        ],
+        [
+          -1.0,
+          0
+        ]
+      ],
+      "mass": 1.8,
+      "omega": 0.82,
+      "charge": 1.15,
+      "tag": 0.9,
+      "role": "held-out",
+      "bank": 4
+    }
+  ]
+}

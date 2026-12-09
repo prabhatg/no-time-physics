@@ -1,0 +1,276 @@
+{
+  "id": "G385",
+  "title": "Measuring the displaced trap centre with a position port",
+  "port": "x",
+  "unit": "L\u2080",
+  "meaning": "The driven wave packet's independently read mean position tests the spatial response at fixed impulse calibration. This is a displacement against a supplied length standard.",
+  "alternative": "The rival gives the reference displacement per signed X-pulse for all materials, irrespective of trap impedance.",
+  "level": "Held-out mechanical displacement from a force/impulse calibration, with independent position readout.",
+  "cases": [
+    {
+      "name": "reference-loop",
+      "word": [
+        [
+          1.0,
+          0
+        ],
+        [
+          0,
+          1.0
+        ],
+        [
+          -1.0,
+          0
+        ],
+        [
+          0,
+          -1.0
+        ]
+      ],
+      "mass": 1.0,
+      "omega": 1.0,
+      "charge": 1.0,
+      "tag": 0,
+      "role": "calibration",
+      "bank": 5
+    },
+    {
+      "name": "reference-kick",
+      "word": [
+        [
+          0,
+          1.0
+        ]
+      ],
+      "mass": 1.0,
+      "omega": 1.0,
+      "charge": 1.0,
+      "tag": 0,
+      "role": "calibration",
+      "bank": 2
+    },
+    {
+      "name": "idle",
+      "word": [
+        [
+          0,
+          0
+        ]
+      ],
+      "mass": 1.0,
+      "omega": 1.0,
+      "charge": 1.0,
+      "tag": 0,
+      "role": "null",
+      "bank": 2
+    },
+    {
+      "name": "reverse",
+      "word": [
+        [
+          0,
+          1.0
+        ],
+        [
+          1.0,
+          0
+        ],
+        [
+          0,
+          -1.0
+        ],
+        [
+          -1.0,
+          0
+        ]
+      ],
+      "mass": 1.0,
+      "omega": 1.0,
+      "charge": 1.0,
+      "tag": 0,
+      "role": "held-out",
+      "bank": 5
+    },
+    {
+      "name": "heavy-loop",
+      "word": [
+        [
+          1.0,
+          0
+        ],
+        [
+          0,
+          1.0
+        ],
+        [
+          -1.0,
+          0
+        ],
+        [
+          0,
+          -1.0
+        ]
+      ],
+      "mass": 2.3,
+      "omega": 0.68,
+      "charge": 1.28,
+      "tag": 0,
+      "role": "held-out",
+      "bank": 5
+    },
+    {
+      "name": "light-reverse",
+      "word": [
+        [
+          0,
+          1.0
+        ],
+        [
+          1.0,
+          0
+        ],
+        [
+          0,
+          -1.0
+        ],
+        [
+          -1.0,
+          0
+        ]
+      ],
+      "mass": 0.72,
+      "omega": 1.37,
+      "charge": -0.88,
+      "tag": 0,
+      "role": "held-out",
+      "bank": 5
+    },
+    {
+      "name": "heavy-open",
+      "word": [
+        [
+          0.6,
+          0
+        ],
+        [
+          0,
+          -1.15
+        ],
+        [
+          0.35,
+          0.55
+        ]
+      ],
+      "mass": 2.3,
+      "omega": 0.68,
+      "charge": 1.28,
+      "tag": 0.91,
+      "role": "held-out",
+      "bank": 4
+    },
+    {
+      "name": "light-open",
+      "word": [
+        [
+          0.3,
+          0
+        ],
+        [
+          0,
+          0.9
+        ],
+        [
+          -1.4,
+          0.2
+        ]
+      ],
+      "mass": 0.72,
+      "omega": 1.37,
+      "charge": -0.88,
+      "tag": 0.68,
+      "role": "held-out",
+      "bank": 4
+    },
+    {
+      "name": "tagged-reverse",
+      "word": [
+        [
+          0,
+          1.0
+        ],
+        [
+          1.0,
+          0
+        ],
+        [
+          0,
+          -1.0
+        ],
+        [
+          -1.0,
+          0
+        ]
+      ],
+      "mass": 1.7,
+      "omega": 0.89,
+      "charge": 1.18,
+      "tag": 1.45,
+      "role": "held-out",
+      "bank": 5
+    },
+    {
+      "name": "tagged-positive",
+      "word": [
+        [
+          1.0,
+          0
+        ],
+        [
+          0,
+          1.0
+        ],
+        [
+          -1.0,
+          0
+        ],
+        [
+          0,
+          -1.0
+        ]
+      ],
+      "mass": 1.7,
+      "omega": 0.89,
+      "charge": 1.18,
+      "tag": 1.45,
+      "role": "held-out",
+      "bank": 5
+    },
+    {
+      "name": "unfunded",
+      "word": [
+        [
+          0,
+          1.0
+        ],
+        [
+          1.0,
+          0
+        ],
+        [
+          0,
+          -1.0
+        ],
+        [
+          -1.0,
+          0
+        ]
+      ],
+      "mass": 1.8,
+      "omega": 0.82,
+      "charge": 1.15,
+      "tag": 0.9,
+      "role": "held-out",
+      "bank": 4
+    }
+  ]
+}
