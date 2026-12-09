@@ -1,0 +1,5179 @@
+{
+  "alpha": 0.01,
+  "cohorts": {
+    "analyzer/A0/x+": {
+      "counts": [
+        160000,
+        0
+      ],
+      "ideal_probabilities": [
+        1.0,
+        0.0
+      ]
+    },
+    "analyzer/A0/y+": {
+      "counts": [
+        79978,
+        80022
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "analyzer/A0/z+": {
+      "counts": [
+        80227,
+        79773
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "analyzer/A0/z-": {
+      "counts": [
+        79920,
+        80080
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "analyzer/A1/x+": {
+      "counts": [
+        80168,
+        79832
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "analyzer/A1/y+": {
+      "counts": [
+        80380,
+        79620
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "analyzer/A1/z+": {
+      "counts": [
+        160000,
+        0
+      ],
+      "ideal_probabilities": [
+        1.0,
+        0.0
+      ]
+    },
+    "analyzer/A1/z-": {
+      "counts": [
+        0,
+        160000
+      ],
+      "ideal_probabilities": [
+        0.0,
+        1.0
+      ]
+    },
+    "analyzer/B0/x+": {
+      "counts": [
+        136446,
+        23554
+      ],
+      "ideal_probabilities": [
+        0.853553390593,
+        0.146446609407
+      ]
+    },
+    "analyzer/B0/y+": {
+      "counts": [
+        80022,
+        79978
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "analyzer/B0/z+": {
+      "counts": [
+        136345,
+        23655
+      ],
+      "ideal_probabilities": [
+        0.853553390593,
+        0.146446609407
+      ]
+    },
+    "analyzer/B0/z-": {
+      "counts": [
+        23279,
+        136721
+      ],
+      "ideal_probabilities": [
+        0.146446609407,
+        0.853553390593
+      ]
+    },
+    "analyzer/B1/x+": {
+      "counts": [
+        23464,
+        136536
+      ],
+      "ideal_probabilities": [
+        0.146446609407,
+        0.853553390593
+      ]
+    },
+    "analyzer/B1/y+": {
+      "counts": [
+        80123,
+        79877
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "analyzer/B1/z+": {
+      "counts": [
+        136779,
+        23221
+      ],
+      "ideal_probabilities": [
+        0.853553390593,
+        0.146446609407
+      ]
+    },
+    "analyzer/B1/z-": {
+      "counts": [
+        23565,
+        136435
+      ],
+      "ideal_probabilities": [
+        0.146446609407,
+        0.853553390593
+      ]
+    },
+    "contact/A/x+,x+/XX": {
+      "counts": [
+        160000,
+        0,
+        0,
+        0
+      ],
+      "ideal_probabilities": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "contact/A/x+,x+/XY": {
+      "counts": [
+        79684,
+        80316,
+        0,
+        0
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5,
+        0.0,
+        0.0
+      ]
+    },
+    "contact/A/x+,x+/XZ": {
+      "counts": [
+        79990,
+        80010,
+        0,
+        0
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5,
+        0.0,
+        0.0
+      ]
+    },
+    "contact/A/x+,x+/YX": {
+      "counts": [
+        80086,
+        0,
+        79914,
+        0
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ]
+    },
+    "contact/A/x+,x+/YY": {
+      "counts": [
+        40115,
+        40071,
+        39840,
+        39974
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/x+,x+/YZ": {
+      "counts": [
+        40071,
+        40407,
+        39521,
+        40001
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/x+,x+/ZX": {
+      "counts": [
+        79878,
+        0,
+        80122,
+        0
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ]
+    },
+    "contact/A/x+,x+/ZY": {
+      "counts": [
+        40080,
+        40091,
+        40048,
+        39781
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/x+,x+/ZZ": {
+      "counts": [
+        40294,
+        39927,
+        39965,
+        39814
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/x+,y+/XX": {
+      "counts": [
+        80006,
+        0,
+        0,
+        79994
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.0,
+        0.0,
+        0.5
+      ]
+    },
+    "contact/A/x+,y+/XY": {
+      "counts": [
+        39780,
+        40151,
+        40147,
+        39922
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/x+,y+/XZ": {
+      "counts": [
+        40123,
+        39708,
+        40010,
+        40159
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/x+,y+/YX": {
+      "counts": [
+        40153,
+        39873,
+        39876,
+        40098
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/x+,y+/YY": {
+      "counts": [
+        39726,
+        39928,
+        40391,
+        39955
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/x+,y+/YZ": {
+      "counts": [
+        79867,
+        0,
+        0,
+        80133
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.0,
+        0.0,
+        0.5
+      ]
+    },
+    "contact/A/x+,y+/ZX": {
+      "counts": [
+        40118,
+        40319,
+        39752,
+        39811
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/x+,y+/ZY": {
+      "counts": [
+        79950,
+        0,
+        0,
+        80050
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.0,
+        0.0,
+        0.5
+      ]
+    },
+    "contact/A/x+,y+/ZZ": {
+      "counts": [
+        39903,
+        40187,
+        40030,
+        39880
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/x+,z+/XX": {
+      "counts": [
+        79809,
+        0,
+        0,
+        80191
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.0,
+        0.0,
+        0.5
+      ]
+    },
+    "contact/A/x+,z+/XY": {
+      "counts": [
+        40137,
+        39947,
+        39906,
+        40010
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/x+,z+/XZ": {
+      "counts": [
+        39938,
+        39845,
+        39978,
+        40239
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/x+,z+/YX": {
+      "counts": [
+        40221,
+        39922,
+        39869,
+        39988
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/x+,z+/YY": {
+      "counts": [
+        0,
+        79761,
+        80239,
+        0
+      ],
+      "ideal_probabilities": [
+        0.0,
+        0.5,
+        0.5,
+        0.0
+      ]
+    },
+    "contact/A/x+,z+/YZ": {
+      "counts": [
+        39797,
+        39853,
+        40161,
+        40189
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/x+,z+/ZX": {
+      "counts": [
+        39964,
+        40169,
+        39960,
+        39907
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/x+,z+/ZY": {
+      "counts": [
+        40283,
+        39722,
+        40022,
+        39973
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/x+,z+/ZZ": {
+      "counts": [
+        80107,
+        0,
+        0,
+        79893
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.0,
+        0.0,
+        0.5
+      ]
+    },
+    "contact/A/x+,z-/XX": {
+      "counts": [
+        79784,
+        0,
+        0,
+        80216
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.0,
+        0.0,
+        0.5
+      ]
+    },
+    "contact/A/x+,z-/XY": {
+      "counts": [
+        39816,
+        40121,
+        39981,
+        40082
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/x+,z-/XZ": {
+      "counts": [
+        40040,
+        39863,
+        40067,
+        40030
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/x+,z-/YX": {
+      "counts": [
+        40204,
+        40166,
+        39876,
+        39754
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/x+,z-/YY": {
+      "counts": [
+        80192,
+        0,
+        0,
+        79808
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.0,
+        0.0,
+        0.5
+      ]
+    },
+    "contact/A/x+,z-/YZ": {
+      "counts": [
+        39882,
+        40236,
+        39925,
+        39957
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/x+,z-/ZX": {
+      "counts": [
+        39924,
+        40028,
+        40077,
+        39971
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/x+,z-/ZY": {
+      "counts": [
+        40095,
+        40133,
+        39687,
+        40085
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/x+,z-/ZZ": {
+      "counts": [
+        0,
+        79809,
+        80191,
+        0
+      ],
+      "ideal_probabilities": [
+        0.0,
+        0.5,
+        0.5,
+        0.0
+      ]
+    },
+    "contact/A/y+,x+/XX": {
+      "counts": [
+        79832,
+        0,
+        80168,
+        0
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ]
+    },
+    "contact/A/y+,x+/XY": {
+      "counts": [
+        39923,
+        40005,
+        40051,
+        40021
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/y+,x+/XZ": {
+      "counts": [
+        40025,
+        40051,
+        39779,
+        40145
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/y+,x+/YX": {
+      "counts": [
+        160000,
+        0,
+        0,
+        0
+      ],
+      "ideal_probabilities": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "contact/A/y+,x+/YY": {
+      "counts": [
+        79977,
+        80023,
+        0,
+        0
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5,
+        0.0,
+        0.0
+      ]
+    },
+    "contact/A/y+,x+/YZ": {
+      "counts": [
+        79675,
+        80325,
+        0,
+        0
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5,
+        0.0,
+        0.0
+      ]
+    },
+    "contact/A/y+,x+/ZX": {
+      "counts": [
+        80147,
+        0,
+        79853,
+        0
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ]
+    },
+    "contact/A/y+,x+/ZY": {
+      "counts": [
+        40129,
+        39879,
+        40012,
+        39980
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/y+,x+/ZZ": {
+      "counts": [
+        39642,
+        39868,
+        40272,
+        40218
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/y+,y+/XX": {
+      "counts": [
+        40429,
+        39937,
+        39928,
+        39706
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/y+,y+/XY": {
+      "counts": [
+        39843,
+        39902,
+        40131,
+        40124
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/y+,y+/XZ": {
+      "counts": [
+        0,
+        79882,
+        80118,
+        0
+      ],
+      "ideal_probabilities": [
+        0.0,
+        0.5,
+        0.5,
+        0.0
+      ]
+    },
+    "contact/A/y+,y+/YX": {
+      "counts": [
+        79894,
+        0,
+        0,
+        80106
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.0,
+        0.0,
+        0.5
+      ]
+    },
+    "contact/A/y+,y+/YY": {
+      "counts": [
+        40213,
+        40102,
+        39656,
+        40029
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/y+,y+/YZ": {
+      "counts": [
+        39965,
+        40119,
+        39918,
+        39998
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/y+,y+/ZX": {
+      "counts": [
+        39868,
+        39998,
+        39737,
+        40397
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/y+,y+/ZY": {
+      "counts": [
+        80185,
+        0,
+        0,
+        79815
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.0,
+        0.0,
+        0.5
+      ]
+    },
+    "contact/A/y+,y+/ZZ": {
+      "counts": [
+        40154,
+        39999,
+        40014,
+        39833
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/y+,z+/XX": {
+      "counts": [
+        40207,
+        40056,
+        40013,
+        39724
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/y+,z+/XY": {
+      "counts": [
+        80003,
+        0,
+        0,
+        79997
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.0,
+        0.0,
+        0.5
+      ]
+    },
+    "contact/A/y+,z+/XZ": {
+      "counts": [
+        40000,
+        39747,
+        40213,
+        40040
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/y+,z+/YX": {
+      "counts": [
+        79854,
+        0,
+        0,
+        80146
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.0,
+        0.0,
+        0.5
+      ]
+    },
+    "contact/A/y+,z+/YY": {
+      "counts": [
+        40112,
+        39847,
+        40047,
+        39994
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/y+,z+/YZ": {
+      "counts": [
+        39769,
+        40059,
+        40021,
+        40151
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/y+,z+/ZX": {
+      "counts": [
+        39968,
+        40178,
+        39825,
+        40029
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/y+,z+/ZY": {
+      "counts": [
+        40105,
+        39923,
+        39950,
+        40022
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/y+,z+/ZZ": {
+      "counts": [
+        80156,
+        0,
+        0,
+        79844
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.0,
+        0.0,
+        0.5
+      ]
+    },
+    "contact/A/y+,z-/XX": {
+      "counts": [
+        39907,
+        40059,
+        39992,
+        40042
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/y+,z-/XY": {
+      "counts": [
+        0,
+        79828,
+        80172,
+        0
+      ],
+      "ideal_probabilities": [
+        0.0,
+        0.5,
+        0.5,
+        0.0
+      ]
+    },
+    "contact/A/y+,z-/XZ": {
+      "counts": [
+        40265,
+        40123,
+        39684,
+        39928
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/y+,z-/YX": {
+      "counts": [
+        80016,
+        0,
+        0,
+        79984
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.0,
+        0.0,
+        0.5
+      ]
+    },
+    "contact/A/y+,z-/YY": {
+      "counts": [
+        39540,
+        40276,
+        40054,
+        40130
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/y+,z-/YZ": {
+      "counts": [
+        40285,
+        39829,
+        40050,
+        39836
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/y+,z-/ZX": {
+      "counts": [
+        40065,
+        39588,
+        39959,
+        40388
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/y+,z-/ZY": {
+      "counts": [
+        39879,
+        39901,
+        39807,
+        40413
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/y+,z-/ZZ": {
+      "counts": [
+        0,
+        80080,
+        79920,
+        0
+      ],
+      "ideal_probabilities": [
+        0.0,
+        0.5,
+        0.5,
+        0.0
+      ]
+    },
+    "contact/A/z+,x+/XX": {
+      "counts": [
+        79793,
+        0,
+        80207,
+        0
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ]
+    },
+    "contact/A/z+,x+/XY": {
+      "counts": [
+        40153,
+        40075,
+        40078,
+        39694
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/z+,x+/XZ": {
+      "counts": [
+        40041,
+        40195,
+        39819,
+        39945
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/z+,x+/YX": {
+      "counts": [
+        80149,
+        0,
+        79851,
+        0
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ]
+    },
+    "contact/A/z+,x+/YY": {
+      "counts": [
+        39638,
+        39792,
+        40233,
+        40337
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/z+,x+/YZ": {
+      "counts": [
+        39835,
+        39934,
+        40207,
+        40024
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/z+,x+/ZX": {
+      "counts": [
+        160000,
+        0,
+        0,
+        0
+      ],
+      "ideal_probabilities": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "contact/A/z+,x+/ZY": {
+      "counts": [
+        80398,
+        79602,
+        0,
+        0
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5,
+        0.0,
+        0.0
+      ]
+    },
+    "contact/A/z+,x+/ZZ": {
+      "counts": [
+        79712,
+        80288,
+        0,
+        0
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5,
+        0.0,
+        0.0
+      ]
+    },
+    "contact/A/z+,y+/XX": {
+      "counts": [
+        40006,
+        40040,
+        40159,
+        39795
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/z+,y+/XY": {
+      "counts": [
+        80184,
+        0,
+        79816,
+        0
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ]
+    },
+    "contact/A/z+,y+/XZ": {
+      "counts": [
+        39986,
+        40200,
+        39772,
+        40042
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/z+,y+/YX": {
+      "counts": [
+        39795,
+        40234,
+        40125,
+        39846
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/z+,y+/YY": {
+      "counts": [
+        79822,
+        0,
+        80178,
+        0
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ]
+    },
+    "contact/A/z+,y+/YZ": {
+      "counts": [
+        40161,
+        39698,
+        40035,
+        40106
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/z+,y+/ZX": {
+      "counts": [
+        80238,
+        79762,
+        0,
+        0
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5,
+        0.0,
+        0.0
+      ]
+    },
+    "contact/A/z+,y+/ZY": {
+      "counts": [
+        160000,
+        0,
+        0,
+        0
+      ],
+      "ideal_probabilities": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "contact/A/z+,y+/ZZ": {
+      "counts": [
+        80169,
+        79831,
+        0,
+        0
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5,
+        0.0,
+        0.0
+      ]
+    },
+    "contact/A/z+,z+/XX": {
+      "counts": [
+        40061,
+        39947,
+        40120,
+        39872
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/z+,z+/XY": {
+      "counts": [
+        39577,
+        40281,
+        40100,
+        40042
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/z+,z+/XZ": {
+      "counts": [
+        79891,
+        0,
+        80109,
+        0
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ]
+    },
+    "contact/A/z+,z+/YX": {
+      "counts": [
+        39747,
+        39993,
+        40135,
+        40125
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/z+,z+/YY": {
+      "counts": [
+        39893,
+        40083,
+        39881,
+        40143
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/z+,z+/YZ": {
+      "counts": [
+        80178,
+        0,
+        79822,
+        0
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ]
+    },
+    "contact/A/z+,z+/ZX": {
+      "counts": [
+        80274,
+        79726,
+        0,
+        0
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5,
+        0.0,
+        0.0
+      ]
+    },
+    "contact/A/z+,z+/ZY": {
+      "counts": [
+        79928,
+        80072,
+        0,
+        0
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5,
+        0.0,
+        0.0
+      ]
+    },
+    "contact/A/z+,z+/ZZ": {
+      "counts": [
+        160000,
+        0,
+        0,
+        0
+      ],
+      "ideal_probabilities": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "contact/A/z+,z-/XX": {
+      "counts": [
+        39959,
+        40191,
+        39895,
+        39955
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/z+,z-/XY": {
+      "counts": [
+        39802,
+        40247,
+        40094,
+        39857
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/z+,z-/XZ": {
+      "counts": [
+        0,
+        80035,
+        0,
+        79965
+      ],
+      "ideal_probabilities": [
+        0.0,
+        0.5,
+        0.0,
+        0.5
+      ]
+    },
+    "contact/A/z+,z-/YX": {
+      "counts": [
+        40291,
+        39582,
+        40254,
+        39873
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/z+,z-/YY": {
+      "counts": [
+        39890,
+        39776,
+        40207,
+        40127
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/z+,z-/YZ": {
+      "counts": [
+        0,
+        80074,
+        0,
+        79926
+      ],
+      "ideal_probabilities": [
+        0.0,
+        0.5,
+        0.0,
+        0.5
+      ]
+    },
+    "contact/A/z+,z-/ZX": {
+      "counts": [
+        79895,
+        80105,
+        0,
+        0
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5,
+        0.0,
+        0.0
+      ]
+    },
+    "contact/A/z+,z-/ZY": {
+      "counts": [
+        79667,
+        80333,
+        0,
+        0
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5,
+        0.0,
+        0.0
+      ]
+    },
+    "contact/A/z+,z-/ZZ": {
+      "counts": [
+        0,
+        160000,
+        0,
+        0
+      ],
+      "ideal_probabilities": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    "contact/A/z-,x+/XX": {
+      "counts": [
+        79817,
+        0,
+        80183,
+        0
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ]
+    },
+    "contact/A/z-,x+/XY": {
+      "counts": [
+        40140,
+        39695,
+        40124,
+        40041
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/z-,x+/XZ": {
+      "counts": [
+        40241,
+        39869,
+        39941,
+        39949
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/z-,x+/YX": {
+      "counts": [
+        80033,
+        0,
+        79967,
+        0
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ]
+    },
+    "contact/A/z-,x+/YY": {
+      "counts": [
+        39748,
+        39986,
+        39948,
+        40318
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/z-,x+/YZ": {
+      "counts": [
+        39989,
+        39984,
+        40097,
+        39930
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/z-,x+/ZX": {
+      "counts": [
+        0,
+        0,
+        160000,
+        0
+      ],
+      "ideal_probabilities": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    "contact/A/z-,x+/ZY": {
+      "counts": [
+        0,
+        0,
+        79944,
+        80056
+      ],
+      "ideal_probabilities": [
+        0.0,
+        0.0,
+        0.5,
+        0.5
+      ]
+    },
+    "contact/A/z-,x+/ZZ": {
+      "counts": [
+        0,
+        0,
+        80137,
+        79863
+      ],
+      "ideal_probabilities": [
+        0.0,
+        0.0,
+        0.5,
+        0.5
+      ]
+    },
+    "contact/A/z-,y+/XX": {
+      "counts": [
+        39685,
+        39723,
+        40481,
+        40111
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/z-,y+/XY": {
+      "counts": [
+        0,
+        80027,
+        0,
+        79973
+      ],
+      "ideal_probabilities": [
+        0.0,
+        0.5,
+        0.0,
+        0.5
+      ]
+    },
+    "contact/A/z-,y+/XZ": {
+      "counts": [
+        40151,
+        40184,
+        39821,
+        39844
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/z-,y+/YX": {
+      "counts": [
+        40102,
+        39991,
+        39904,
+        40003
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/z-,y+/YY": {
+      "counts": [
+        0,
+        80024,
+        0,
+        79976
+      ],
+      "ideal_probabilities": [
+        0.0,
+        0.5,
+        0.0,
+        0.5
+      ]
+    },
+    "contact/A/z-,y+/YZ": {
+      "counts": [
+        39825,
+        40025,
+        40042,
+        40108
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/z-,y+/ZX": {
+      "counts": [
+        0,
+        0,
+        79929,
+        80071
+      ],
+      "ideal_probabilities": [
+        0.0,
+        0.0,
+        0.5,
+        0.5
+      ]
+    },
+    "contact/A/z-,y+/ZY": {
+      "counts": [
+        0,
+        0,
+        0,
+        160000
+      ],
+      "ideal_probabilities": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "contact/A/z-,y+/ZZ": {
+      "counts": [
+        0,
+        0,
+        80088,
+        79912
+      ],
+      "ideal_probabilities": [
+        0.0,
+        0.0,
+        0.5,
+        0.5
+      ]
+    },
+    "contact/A/z-,z+/XX": {
+      "counts": [
+        40096,
+        40306,
+        39765,
+        39833
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/z-,z+/XY": {
+      "counts": [
+        40049,
+        39870,
+        39719,
+        40362
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/z-,z+/XZ": {
+      "counts": [
+        0,
+        79849,
+        0,
+        80151
+      ],
+      "ideal_probabilities": [
+        0.0,
+        0.5,
+        0.0,
+        0.5
+      ]
+    },
+    "contact/A/z-,z+/YX": {
+      "counts": [
+        40264,
+        40144,
+        39689,
+        39903
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/z-,z+/YY": {
+      "counts": [
+        39973,
+        39944,
+        40158,
+        39925
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/z-,z+/YZ": {
+      "counts": [
+        0,
+        79758,
+        0,
+        80242
+      ],
+      "ideal_probabilities": [
+        0.0,
+        0.5,
+        0.0,
+        0.5
+      ]
+    },
+    "contact/A/z-,z+/ZX": {
+      "counts": [
+        0,
+        0,
+        80053,
+        79947
+      ],
+      "ideal_probabilities": [
+        0.0,
+        0.0,
+        0.5,
+        0.5
+      ]
+    },
+    "contact/A/z-,z+/ZY": {
+      "counts": [
+        0,
+        0,
+        79833,
+        80167
+      ],
+      "ideal_probabilities": [
+        0.0,
+        0.0,
+        0.5,
+        0.5
+      ]
+    },
+    "contact/A/z-,z+/ZZ": {
+      "counts": [
+        0,
+        0,
+        0,
+        160000
+      ],
+      "ideal_probabilities": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "contact/A/z-,z-/XX": {
+      "counts": [
+        40230,
+        39829,
+        40283,
+        39658
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/z-,z-/XY": {
+      "counts": [
+        40316,
+        39841,
+        39773,
+        40070
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/z-,z-/XZ": {
+      "counts": [
+        79960,
+        0,
+        80040,
+        0
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ]
+    },
+    "contact/A/z-,z-/YX": {
+      "counts": [
+        40161,
+        40001,
+        39902,
+        39936
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/z-,z-/YY": {
+      "counts": [
+        39866,
+        39874,
+        39891,
+        40369
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/A/z-,z-/YZ": {
+      "counts": [
+        79940,
+        0,
+        80060,
+        0
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ]
+    },
+    "contact/A/z-,z-/ZX": {
+      "counts": [
+        0,
+        0,
+        80304,
+        79696
+      ],
+      "ideal_probabilities": [
+        0.0,
+        0.0,
+        0.5,
+        0.5
+      ]
+    },
+    "contact/A/z-,z-/ZY": {
+      "counts": [
+        0,
+        0,
+        80229,
+        79771
+      ],
+      "ideal_probabilities": [
+        0.0,
+        0.0,
+        0.5,
+        0.5
+      ]
+    },
+    "contact/A/z-,z-/ZZ": {
+      "counts": [
+        0,
+        0,
+        160000,
+        0
+      ],
+      "ideal_probabilities": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    "contact/B/x+,x+/XX": {
+      "counts": [
+        39861,
+        40157,
+        40184,
+        39798
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/x+,x+/XY": {
+      "counts": [
+        40073,
+        39994,
+        40052,
+        39881
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/x+,x+/XZ": {
+      "counts": [
+        79969,
+        0,
+        0,
+        80031
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.0,
+        0.0,
+        0.5
+      ]
+    },
+    "contact/B/x+,x+/YX": {
+      "counts": [
+        40393,
+        39479,
+        40170,
+        39958
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/x+,x+/YY": {
+      "counts": [
+        79952,
+        0,
+        0,
+        80048
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.0,
+        0.0,
+        0.5
+      ]
+    },
+    "contact/B/x+,x+/YZ": {
+      "counts": [
+        39956,
+        40256,
+        39996,
+        39792
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/x+,x+/ZX": {
+      "counts": [
+        80106,
+        0,
+        0,
+        79894
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.0,
+        0.0,
+        0.5
+      ]
+    },
+    "contact/B/x+,x+/ZY": {
+      "counts": [
+        40246,
+        39990,
+        39940,
+        39824
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/x+,x+/ZZ": {
+      "counts": [
+        39780,
+        39911,
+        39990,
+        40319
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/x+,y+/XX": {
+      "counts": [
+        39987,
+        40110,
+        40061,
+        39842
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/x+,y+/XY": {
+      "counts": [
+        40108,
+        39860,
+        39961,
+        40071
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/x+,y+/XZ": {
+      "counts": [
+        80045,
+        0,
+        0,
+        79955
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.0,
+        0.0,
+        0.5
+      ]
+    },
+    "contact/B/x+,y+/YX": {
+      "counts": [
+        0,
+        80084,
+        79916,
+        0
+      ],
+      "ideal_probabilities": [
+        0.0,
+        0.5,
+        0.5,
+        0.0
+      ]
+    },
+    "contact/B/x+,y+/YY": {
+      "counts": [
+        40108,
+        40021,
+        39527,
+        40344
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/x+,y+/YZ": {
+      "counts": [
+        40179,
+        39982,
+        39721,
+        40118
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/x+,y+/ZX": {
+      "counts": [
+        40042,
+        40183,
+        39744,
+        40031
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/x+,y+/ZY": {
+      "counts": [
+        79940,
+        0,
+        0,
+        80060
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.0,
+        0.0,
+        0.5
+      ]
+    },
+    "contact/B/x+,y+/ZZ": {
+      "counts": [
+        39770,
+        39920,
+        40026,
+        40284
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/x+,z+/XX": {
+      "counts": [
+        79968,
+        80032,
+        0,
+        0
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5,
+        0.0,
+        0.0
+      ]
+    },
+    "contact/B/x+,z+/XY": {
+      "counts": [
+        80067,
+        79933,
+        0,
+        0
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5,
+        0.0,
+        0.0
+      ]
+    },
+    "contact/B/x+,z+/XZ": {
+      "counts": [
+        160000,
+        0,
+        0,
+        0
+      ],
+      "ideal_probabilities": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "contact/B/x+,z+/YX": {
+      "counts": [
+        39816,
+        40226,
+        39787,
+        40171
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/x+,z+/YY": {
+      "counts": [
+        40079,
+        40182,
+        39673,
+        40066
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/x+,z+/YZ": {
+      "counts": [
+        79788,
+        0,
+        80212,
+        0
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ]
+    },
+    "contact/B/x+,z+/ZX": {
+      "counts": [
+        40040,
+        39801,
+        39919,
+        40240
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/x+,z+/ZY": {
+      "counts": [
+        39956,
+        39800,
+        40296,
+        39948
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/x+,z+/ZZ": {
+      "counts": [
+        79884,
+        0,
+        80116,
+        0
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ]
+    },
+    "contact/B/x+,z-/XX": {
+      "counts": [
+        0,
+        0,
+        80085,
+        79915
+      ],
+      "ideal_probabilities": [
+        0.0,
+        0.0,
+        0.5,
+        0.5
+      ]
+    },
+    "contact/B/x+,z-/XY": {
+      "counts": [
+        0,
+        0,
+        79811,
+        80189
+      ],
+      "ideal_probabilities": [
+        0.0,
+        0.0,
+        0.5,
+        0.5
+      ]
+    },
+    "contact/B/x+,z-/XZ": {
+      "counts": [
+        0,
+        0,
+        0,
+        160000
+      ],
+      "ideal_probabilities": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "contact/B/x+,z-/YX": {
+      "counts": [
+        40205,
+        40135,
+        39721,
+        39939
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/x+,z-/YY": {
+      "counts": [
+        39901,
+        39813,
+        40261,
+        40025
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/x+,z-/YZ": {
+      "counts": [
+        0,
+        80346,
+        0,
+        79654
+      ],
+      "ideal_probabilities": [
+        0.0,
+        0.5,
+        0.0,
+        0.5
+      ]
+    },
+    "contact/B/x+,z-/ZX": {
+      "counts": [
+        40027,
+        40038,
+        40120,
+        39815
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/x+,z-/ZY": {
+      "counts": [
+        39906,
+        40310,
+        39822,
+        39962
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/x+,z-/ZZ": {
+      "counts": [
+        0,
+        79852,
+        0,
+        80148
+      ],
+      "ideal_probabilities": [
+        0.0,
+        0.5,
+        0.0,
+        0.5
+      ]
+    },
+    "contact/B/y+,x+/XX": {
+      "counts": [
+        39932,
+        40351,
+        39778,
+        39939
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/y+,x+/XY": {
+      "counts": [
+        0,
+        79616,
+        80384,
+        0
+      ],
+      "ideal_probabilities": [
+        0.0,
+        0.5,
+        0.5,
+        0.0
+      ]
+    },
+    "contact/B/y+,x+/XZ": {
+      "counts": [
+        40149,
+        39845,
+        40105,
+        39901
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/y+,x+/YX": {
+      "counts": [
+        39801,
+        40077,
+        39891,
+        40231
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/y+,x+/YY": {
+      "counts": [
+        39966,
+        40216,
+        39999,
+        39819
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/y+,x+/YZ": {
+      "counts": [
+        80116,
+        0,
+        0,
+        79884
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.0,
+        0.0,
+        0.5
+      ]
+    },
+    "contact/B/y+,x+/ZX": {
+      "counts": [
+        79815,
+        0,
+        0,
+        80185
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.0,
+        0.0,
+        0.5
+      ]
+    },
+    "contact/B/y+,x+/ZY": {
+      "counts": [
+        39795,
+        40059,
+        40343,
+        39803
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/y+,x+/ZZ": {
+      "counts": [
+        39949,
+        39993,
+        39869,
+        40189
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/y+,y+/XX": {
+      "counts": [
+        79650,
+        0,
+        0,
+        80350
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.0,
+        0.0,
+        0.5
+      ]
+    },
+    "contact/B/y+,y+/XY": {
+      "counts": [
+        39868,
+        40315,
+        39807,
+        40010
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/y+,y+/XZ": {
+      "counts": [
+        40150,
+        40260,
+        39886,
+        39704
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/y+,y+/YX": {
+      "counts": [
+        40109,
+        39700,
+        40097,
+        40094
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/y+,y+/YY": {
+      "counts": [
+        40097,
+        39619,
+        40278,
+        40006
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/y+,y+/YZ": {
+      "counts": [
+        80008,
+        0,
+        0,
+        79992
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.0,
+        0.0,
+        0.5
+      ]
+    },
+    "contact/B/y+,y+/ZX": {
+      "counts": [
+        40025,
+        40198,
+        40067,
+        39710
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/y+,y+/ZY": {
+      "counts": [
+        79900,
+        0,
+        0,
+        80100
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.0,
+        0.0,
+        0.5
+      ]
+    },
+    "contact/B/y+,y+/ZZ": {
+      "counts": [
+        40058,
+        40092,
+        39991,
+        39859
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/y+,z+/XX": {
+      "counts": [
+        40210,
+        39977,
+        39653,
+        40160
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/y+,z+/XY": {
+      "counts": [
+        39409,
+        40304,
+        40247,
+        40040
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/y+,z+/XZ": {
+      "counts": [
+        80192,
+        0,
+        79808,
+        0
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ]
+    },
+    "contact/B/y+,z+/YX": {
+      "counts": [
+        80100,
+        79900,
+        0,
+        0
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5,
+        0.0,
+        0.0
+      ]
+    },
+    "contact/B/y+,z+/YY": {
+      "counts": [
+        79970,
+        80030,
+        0,
+        0
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5,
+        0.0,
+        0.0
+      ]
+    },
+    "contact/B/y+,z+/YZ": {
+      "counts": [
+        160000,
+        0,
+        0,
+        0
+      ],
+      "ideal_probabilities": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "contact/B/y+,z+/ZX": {
+      "counts": [
+        40008,
+        39969,
+        40113,
+        39910
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/y+,z+/ZY": {
+      "counts": [
+        40019,
+        40026,
+        39905,
+        40050
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/y+,z+/ZZ": {
+      "counts": [
+        79675,
+        0,
+        80325,
+        0
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ]
+    },
+    "contact/B/y+,z-/XX": {
+      "counts": [
+        40039,
+        39649,
+        40143,
+        40169
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/y+,z-/XY": {
+      "counts": [
+        39867,
+        39902,
+        40120,
+        40111
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/y+,z-/XZ": {
+      "counts": [
+        0,
+        80250,
+        0,
+        79750
+      ],
+      "ideal_probabilities": [
+        0.0,
+        0.5,
+        0.0,
+        0.5
+      ]
+    },
+    "contact/B/y+,z-/YX": {
+      "counts": [
+        0,
+        0,
+        79744,
+        80256
+      ],
+      "ideal_probabilities": [
+        0.0,
+        0.0,
+        0.5,
+        0.5
+      ]
+    },
+    "contact/B/y+,z-/YY": {
+      "counts": [
+        0,
+        0,
+        80019,
+        79981
+      ],
+      "ideal_probabilities": [
+        0.0,
+        0.0,
+        0.5,
+        0.5
+      ]
+    },
+    "contact/B/y+,z-/YZ": {
+      "counts": [
+        0,
+        0,
+        0,
+        160000
+      ],
+      "ideal_probabilities": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "contact/B/y+,z-/ZX": {
+      "counts": [
+        40037,
+        40061,
+        39843,
+        40059
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/y+,z-/ZY": {
+      "counts": [
+        40041,
+        40297,
+        39743,
+        39919
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/y+,z-/ZZ": {
+      "counts": [
+        0,
+        80142,
+        0,
+        79858
+      ],
+      "ideal_probabilities": [
+        0.0,
+        0.5,
+        0.0,
+        0.5
+      ]
+    },
+    "contact/B/z+,x+/XX": {
+      "counts": [
+        80068,
+        0,
+        79932,
+        0
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ]
+    },
+    "contact/B/z+,x+/XY": {
+      "counts": [
+        39948,
+        40131,
+        39805,
+        40116
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/z+,x+/XZ": {
+      "counts": [
+        39800,
+        39790,
+        40086,
+        40324
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/z+,x+/YX": {
+      "counts": [
+        79901,
+        0,
+        80099,
+        0
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ]
+    },
+    "contact/B/z+,x+/YY": {
+      "counts": [
+        40198,
+        39768,
+        39983,
+        40051
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/z+,x+/YZ": {
+      "counts": [
+        39951,
+        39901,
+        40034,
+        40114
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/z+,x+/ZX": {
+      "counts": [
+        160000,
+        0,
+        0,
+        0
+      ],
+      "ideal_probabilities": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "contact/B/z+,x+/ZY": {
+      "counts": [
+        79991,
+        80009,
+        0,
+        0
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5,
+        0.0,
+        0.0
+      ]
+    },
+    "contact/B/z+,x+/ZZ": {
+      "counts": [
+        79918,
+        80082,
+        0,
+        0
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5,
+        0.0,
+        0.0
+      ]
+    },
+    "contact/B/z+,y+/XX": {
+      "counts": [
+        40250,
+        39684,
+        40110,
+        39956
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/z+,y+/XY": {
+      "counts": [
+        80028,
+        0,
+        79972,
+        0
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ]
+    },
+    "contact/B/z+,y+/XZ": {
+      "counts": [
+        40013,
+        39803,
+        40157,
+        40027
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/z+,y+/YX": {
+      "counts": [
+        39871,
+        40305,
+        39787,
+        40037
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/z+,y+/YY": {
+      "counts": [
+        79904,
+        0,
+        80096,
+        0
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ]
+    },
+    "contact/B/z+,y+/YZ": {
+      "counts": [
+        40183,
+        40054,
+        39867,
+        39896
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/z+,y+/ZX": {
+      "counts": [
+        80071,
+        79929,
+        0,
+        0
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5,
+        0.0,
+        0.0
+      ]
+    },
+    "contact/B/z+,y+/ZY": {
+      "counts": [
+        160000,
+        0,
+        0,
+        0
+      ],
+      "ideal_probabilities": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "contact/B/z+,y+/ZZ": {
+      "counts": [
+        79758,
+        80242,
+        0,
+        0
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5,
+        0.0,
+        0.0
+      ]
+    },
+    "contact/B/z+,z+/XX": {
+      "counts": [
+        39824,
+        40162,
+        39963,
+        40051
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/z+,z+/XY": {
+      "counts": [
+        40067,
+        40164,
+        39990,
+        39779
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/z+,z+/XZ": {
+      "counts": [
+        79832,
+        0,
+        80168,
+        0
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ]
+    },
+    "contact/B/z+,z+/YX": {
+      "counts": [
+        40009,
+        39932,
+        40271,
+        39788
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/z+,z+/YY": {
+      "counts": [
+        40002,
+        40090,
+        39957,
+        39951
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/z+,z+/YZ": {
+      "counts": [
+        80022,
+        0,
+        79978,
+        0
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ]
+    },
+    "contact/B/z+,z+/ZX": {
+      "counts": [
+        79712,
+        80288,
+        0,
+        0
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5,
+        0.0,
+        0.0
+      ]
+    },
+    "contact/B/z+,z+/ZY": {
+      "counts": [
+        80039,
+        79961,
+        0,
+        0
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5,
+        0.0,
+        0.0
+      ]
+    },
+    "contact/B/z+,z+/ZZ": {
+      "counts": [
+        160000,
+        0,
+        0,
+        0
+      ],
+      "ideal_probabilities": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "contact/B/z+,z-/XX": {
+      "counts": [
+        40142,
+        39777,
+        40090,
+        39991
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/z+,z-/XY": {
+      "counts": [
+        39774,
+        40197,
+        39897,
+        40132
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/z+,z-/XZ": {
+      "counts": [
+        0,
+        79701,
+        0,
+        80299
+      ],
+      "ideal_probabilities": [
+        0.0,
+        0.5,
+        0.0,
+        0.5
+      ]
+    },
+    "contact/B/z+,z-/YX": {
+      "counts": [
+        39731,
+        40069,
+        40213,
+        39987
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/z+,z-/YY": {
+      "counts": [
+        40182,
+        39886,
+        39942,
+        39990
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/z+,z-/YZ": {
+      "counts": [
+        0,
+        80196,
+        0,
+        79804
+      ],
+      "ideal_probabilities": [
+        0.0,
+        0.5,
+        0.0,
+        0.5
+      ]
+    },
+    "contact/B/z+,z-/ZX": {
+      "counts": [
+        79805,
+        80195,
+        0,
+        0
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5,
+        0.0,
+        0.0
+      ]
+    },
+    "contact/B/z+,z-/ZY": {
+      "counts": [
+        80008,
+        79992,
+        0,
+        0
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5,
+        0.0,
+        0.0
+      ]
+    },
+    "contact/B/z+,z-/ZZ": {
+      "counts": [
+        0,
+        160000,
+        0,
+        0
+      ],
+      "ideal_probabilities": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    "contact/B/z-,x+/XX": {
+      "counts": [
+        0,
+        80223,
+        0,
+        79777
+      ],
+      "ideal_probabilities": [
+        0.0,
+        0.5,
+        0.0,
+        0.5
+      ]
+    },
+    "contact/B/z-,x+/XY": {
+      "counts": [
+        39887,
+        40081,
+        40149,
+        39883
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/z-,x+/XZ": {
+      "counts": [
+        39986,
+        39794,
+        40018,
+        40202
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/z-,x+/YX": {
+      "counts": [
+        0,
+        80133,
+        0,
+        79867
+      ],
+      "ideal_probabilities": [
+        0.0,
+        0.5,
+        0.0,
+        0.5
+      ]
+    },
+    "contact/B/z-,x+/YY": {
+      "counts": [
+        39946,
+        40184,
+        40080,
+        39790
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/z-,x+/YZ": {
+      "counts": [
+        39872,
+        40143,
+        40074,
+        39911
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/z-,x+/ZX": {
+      "counts": [
+        0,
+        0,
+        0,
+        160000
+      ],
+      "ideal_probabilities": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "contact/B/z-,x+/ZY": {
+      "counts": [
+        0,
+        0,
+        80182,
+        79818
+      ],
+      "ideal_probabilities": [
+        0.0,
+        0.0,
+        0.5,
+        0.5
+      ]
+    },
+    "contact/B/z-,x+/ZZ": {
+      "counts": [
+        0,
+        0,
+        79673,
+        80327
+      ],
+      "ideal_probabilities": [
+        0.0,
+        0.0,
+        0.5,
+        0.5
+      ]
+    },
+    "contact/B/z-,y+/XX": {
+      "counts": [
+        40281,
+        39688,
+        39966,
+        40065
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/z-,y+/XY": {
+      "counts": [
+        0,
+        80426,
+        0,
+        79574
+      ],
+      "ideal_probabilities": [
+        0.0,
+        0.5,
+        0.0,
+        0.5
+      ]
+    },
+    "contact/B/z-,y+/XZ": {
+      "counts": [
+        39960,
+        39723,
+        40102,
+        40215
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/z-,y+/YX": {
+      "counts": [
+        39969,
+        39994,
+        39985,
+        40052
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/z-,y+/YY": {
+      "counts": [
+        0,
+        79703,
+        0,
+        80297
+      ],
+      "ideal_probabilities": [
+        0.0,
+        0.5,
+        0.0,
+        0.5
+      ]
+    },
+    "contact/B/z-,y+/YZ": {
+      "counts": [
+        39923,
+        40199,
+        40001,
+        39877
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/z-,y+/ZX": {
+      "counts": [
+        0,
+        0,
+        79955,
+        80045
+      ],
+      "ideal_probabilities": [
+        0.0,
+        0.0,
+        0.5,
+        0.5
+      ]
+    },
+    "contact/B/z-,y+/ZY": {
+      "counts": [
+        0,
+        0,
+        0,
+        160000
+      ],
+      "ideal_probabilities": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "contact/B/z-,y+/ZZ": {
+      "counts": [
+        0,
+        0,
+        79897,
+        80103
+      ],
+      "ideal_probabilities": [
+        0.0,
+        0.0,
+        0.5,
+        0.5
+      ]
+    },
+    "contact/B/z-,z+/XX": {
+      "counts": [
+        40205,
+        39727,
+        40045,
+        40023
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/z-,z+/XY": {
+      "counts": [
+        40023,
+        40144,
+        39864,
+        39969
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/z-,z+/XZ": {
+      "counts": [
+        79900,
+        0,
+        80100,
+        0
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ]
+    },
+    "contact/B/z-,z+/YX": {
+      "counts": [
+        39772,
+        40267,
+        39892,
+        40069
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/z-,z+/YY": {
+      "counts": [
+        39759,
+        39867,
+        40160,
+        40214
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/z-,z+/YZ": {
+      "counts": [
+        79823,
+        0,
+        80177,
+        0
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ]
+    },
+    "contact/B/z-,z+/ZX": {
+      "counts": [
+        0,
+        0,
+        80041,
+        79959
+      ],
+      "ideal_probabilities": [
+        0.0,
+        0.0,
+        0.5,
+        0.5
+      ]
+    },
+    "contact/B/z-,z+/ZY": {
+      "counts": [
+        0,
+        0,
+        79993,
+        80007
+      ],
+      "ideal_probabilities": [
+        0.0,
+        0.0,
+        0.5,
+        0.5
+      ]
+    },
+    "contact/B/z-,z+/ZZ": {
+      "counts": [
+        0,
+        0,
+        160000,
+        0
+      ],
+      "ideal_probabilities": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    "contact/B/z-,z-/XX": {
+      "counts": [
+        39832,
+        40059,
+        39815,
+        40294
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/z-,z-/XY": {
+      "counts": [
+        39854,
+        40016,
+        40037,
+        40093
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/z-,z-/XZ": {
+      "counts": [
+        0,
+        79973,
+        0,
+        80027
+      ],
+      "ideal_probabilities": [
+        0.0,
+        0.5,
+        0.0,
+        0.5
+      ]
+    },
+    "contact/B/z-,z-/YX": {
+      "counts": [
+        40176,
+        39888,
+        39980,
+        39956
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/z-,z-/YY": {
+      "counts": [
+        39949,
+        40172,
+        39692,
+        40187
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "contact/B/z-,z-/YZ": {
+      "counts": [
+        0,
+        80024,
+        0,
+        79976
+      ],
+      "ideal_probabilities": [
+        0.0,
+        0.5,
+        0.0,
+        0.5
+      ]
+    },
+    "contact/B/z-,z-/ZX": {
+      "counts": [
+        0,
+        0,
+        80045,
+        79955
+      ],
+      "ideal_probabilities": [
+        0.0,
+        0.0,
+        0.5,
+        0.5
+      ]
+    },
+    "contact/B/z-,z-/ZY": {
+      "counts": [
+        0,
+        0,
+        79821,
+        80179
+      ],
+      "ideal_probabilities": [
+        0.0,
+        0.0,
+        0.5,
+        0.5
+      ]
+    },
+    "contact/B/z-,z-/ZZ": {
+      "counts": [
+        0,
+        0,
+        0,
+        160000
+      ],
+      "ideal_probabilities": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "twirl/A/I/x+/X": {
+      "counts": [
+        160000,
+        0
+      ],
+      "ideal_probabilities": [
+        1.0,
+        0.0
+      ]
+    },
+    "twirl/A/I/x+/Y": {
+      "counts": [
+        80076,
+        79924
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "twirl/A/I/x+/Z": {
+      "counts": [
+        80058,
+        79942
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "twirl/A/I/y+/X": {
+      "counts": [
+        79892,
+        80108
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "twirl/A/I/y+/Y": {
+      "counts": [
+        160000,
+        0
+      ],
+      "ideal_probabilities": [
+        1.0,
+        0.0
+      ]
+    },
+    "twirl/A/I/y+/Z": {
+      "counts": [
+        79706,
+        80294
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "twirl/A/I/z+/X": {
+      "counts": [
+        80174,
+        79826
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "twirl/A/I/z+/Y": {
+      "counts": [
+        79923,
+        80077
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "twirl/A/I/z+/Z": {
+      "counts": [
+        160000,
+        0
+      ],
+      "ideal_probabilities": [
+        1.0,
+        0.0
+      ]
+    },
+    "twirl/A/I/z-/X": {
+      "counts": [
+        80222,
+        79778
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "twirl/A/I/z-/Y": {
+      "counts": [
+        79861,
+        80139
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "twirl/A/I/z-/Z": {
+      "counts": [
+        0,
+        160000
+      ],
+      "ideal_probabilities": [
+        0.0,
+        1.0
+      ]
+    },
+    "twirl/A/X/x+/X": {
+      "counts": [
+        160000,
+        0
+      ],
+      "ideal_probabilities": [
+        1.0,
+        0.0
+      ]
+    },
+    "twirl/A/X/x+/Y": {
+      "counts": [
+        80091,
+        79909
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "twirl/A/X/x+/Z": {
+      "counts": [
+        79998,
+        80002
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "twirl/A/X/y+/X": {
+      "counts": [
+        80233,
+        79767
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "twirl/A/X/y+/Y": {
+      "counts": [
+        0,
+        160000
+      ],
+      "ideal_probabilities": [
+        0.0,
+        1.0
+      ]
+    },
+    "twirl/A/X/y+/Z": {
+      "counts": [
+        80043,
+        79957
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "twirl/A/X/z+/X": {
+      "counts": [
+        80225,
+        79775
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "twirl/A/X/z+/Y": {
+      "counts": [
+        79850,
+        80150
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "twirl/A/X/z+/Z": {
+      "counts": [
+        0,
+        160000
+      ],
+      "ideal_probabilities": [
+        0.0,
+        1.0
+      ]
+    },
+    "twirl/A/X/z-/X": {
+      "counts": [
+        79654,
+        80346
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "twirl/A/X/z-/Y": {
+      "counts": [
+        80282,
+        79718
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "twirl/A/X/z-/Z": {
+      "counts": [
+        160000,
+        0
+      ],
+      "ideal_probabilities": [
+        1.0,
+        0.0
+      ]
+    },
+    "twirl/A/Y/x+/X": {
+      "counts": [
+        0,
+        160000
+      ],
+      "ideal_probabilities": [
+        0.0,
+        1.0
+      ]
+    },
+    "twirl/A/Y/x+/Y": {
+      "counts": [
+        80033,
+        79967
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "twirl/A/Y/x+/Z": {
+      "counts": [
+        80164,
+        79836
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "twirl/A/Y/y+/X": {
+      "counts": [
+        80494,
+        79506
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "twirl/A/Y/y+/Y": {
+      "counts": [
+        160000,
+        0
+      ],
+      "ideal_probabilities": [
+        1.0,
+        0.0
+      ]
+    },
+    "twirl/A/Y/y+/Z": {
+      "counts": [
+        79944,
+        80056
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "twirl/A/Y/z+/X": {
+      "counts": [
+        79751,
+        80249
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "twirl/A/Y/z+/Y": {
+      "counts": [
+        80178,
+        79822
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "twirl/A/Y/z+/Z": {
+      "counts": [
+        0,
+        160000
+      ],
+      "ideal_probabilities": [
+        0.0,
+        1.0
+      ]
+    },
+    "twirl/A/Y/z-/X": {
+      "counts": [
+        80306,
+        79694
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "twirl/A/Y/z-/Y": {
+      "counts": [
+        79959,
+        80041
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "twirl/A/Y/z-/Z": {
+      "counts": [
+        160000,
+        0
+      ],
+      "ideal_probabilities": [
+        1.0,
+        0.0
+      ]
+    },
+    "twirl/A/Z/x+/X": {
+      "counts": [
+        0,
+        160000
+      ],
+      "ideal_probabilities": [
+        0.0,
+        1.0
+      ]
+    },
+    "twirl/A/Z/x+/Y": {
+      "counts": [
+        79774,
+        80226
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "twirl/A/Z/x+/Z": {
+      "counts": [
+        80083,
+        79917
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "twirl/A/Z/y+/X": {
+      "counts": [
+        80201,
+        79799
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "twirl/A/Z/y+/Y": {
+      "counts": [
+        0,
+        160000
+      ],
+      "ideal_probabilities": [
+        0.0,
+        1.0
+      ]
+    },
+    "twirl/A/Z/y+/Z": {
+      "counts": [
+        80018,
+        79982
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "twirl/A/Z/z+/X": {
+      "counts": [
+        79777,
+        80223
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "twirl/A/Z/z+/Y": {
+      "counts": [
+        80200,
+        79800
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "twirl/A/Z/z+/Z": {
+      "counts": [
+        160000,
+        0
+      ],
+      "ideal_probabilities": [
+        1.0,
+        0.0
+      ]
+    },
+    "twirl/A/Z/z-/X": {
+      "counts": [
+        80056,
+        79944
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "twirl/A/Z/z-/Y": {
+      "counts": [
+        80091,
+        79909
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "twirl/A/Z/z-/Z": {
+      "counts": [
+        0,
+        160000
+      ],
+      "ideal_probabilities": [
+        0.0,
+        1.0
+      ]
+    },
+    "twirl/B/I/x+/X": {
+      "counts": [
+        160000,
+        0
+      ],
+      "ideal_probabilities": [
+        1.0,
+        0.0
+      ]
+    },
+    "twirl/B/I/x+/Y": {
+      "counts": [
+        79827,
+        80173
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "twirl/B/I/x+/Z": {
+      "counts": [
+        79996,
+        80004
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "twirl/B/I/y+/X": {
+      "counts": [
+        79571,
+        80429
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "twirl/B/I/y+/Y": {
+      "counts": [
+        160000,
+        0
+      ],
+      "ideal_probabilities": [
+        1.0,
+        0.0
+      ]
+    },
+    "twirl/B/I/y+/Z": {
+      "counts": [
+        79955,
+        80045
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "twirl/B/I/z+/X": {
+      "counts": [
+        79802,
+        80198
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "twirl/B/I/z+/Y": {
+      "counts": [
+        79520,
+        80480
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "twirl/B/I/z+/Z": {
+      "counts": [
+        160000,
+        0
+      ],
+      "ideal_probabilities": [
+        1.0,
+        0.0
+      ]
+    },
+    "twirl/B/I/z-/X": {
+      "counts": [
+        79583,
+        80417
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "twirl/B/I/z-/Y": {
+      "counts": [
+        79934,
+        80066
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "twirl/B/I/z-/Z": {
+      "counts": [
+        0,
+        160000
+      ],
+      "ideal_probabilities": [
+        0.0,
+        1.0
+      ]
+    },
+    "twirl/B/X/x+/X": {
+      "counts": [
+        160000,
+        0
+      ],
+      "ideal_probabilities": [
+        1.0,
+        0.0
+      ]
+    },
+    "twirl/B/X/x+/Y": {
+      "counts": [
+        79597,
+        80403
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "twirl/B/X/x+/Z": {
+      "counts": [
+        80122,
+        79878
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "twirl/B/X/y+/X": {
+      "counts": [
+        79948,
+        80052
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "twirl/B/X/y+/Y": {
+      "counts": [
+        0,
+        160000
+      ],
+      "ideal_probabilities": [
+        0.0,
+        1.0
+      ]
+    },
+    "twirl/B/X/y+/Z": {
+      "counts": [
+        79967,
+        80033
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "twirl/B/X/z+/X": {
+      "counts": [
+        80083,
+        79917
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "twirl/B/X/z+/Y": {
+      "counts": [
+        80360,
+        79640
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "twirl/B/X/z+/Z": {
+      "counts": [
+        0,
+        160000
+      ],
+      "ideal_probabilities": [
+        0.0,
+        1.0
+      ]
+    },
+    "twirl/B/X/z-/X": {
+      "counts": [
+        79856,
+        80144
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "twirl/B/X/z-/Y": {
+      "counts": [
+        80137,
+        79863
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "twirl/B/X/z-/Z": {
+      "counts": [
+        160000,
+        0
+      ],
+      "ideal_probabilities": [
+        1.0,
+        0.0
+      ]
+    },
+    "twirl/B/Y/x+/X": {
+      "counts": [
+        0,
+        160000
+      ],
+      "ideal_probabilities": [
+        0.0,
+        1.0
+      ]
+    },
+    "twirl/B/Y/x+/Y": {
+      "counts": [
+        79991,
+        80009
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "twirl/B/Y/x+/Z": {
+      "counts": [
+        79906,
+        80094
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "twirl/B/Y/y+/X": {
+      "counts": [
+        79836,
+        80164
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "twirl/B/Y/y+/Y": {
+      "counts": [
+        160000,
+        0
+      ],
+      "ideal_probabilities": [
+        1.0,
+        0.0
+      ]
+    },
+    "twirl/B/Y/y+/Z": {
+      "counts": [
+        80021,
+        79979
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "twirl/B/Y/z+/X": {
+      "counts": [
+        79882,
+        80118
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "twirl/B/Y/z+/Y": {
+      "counts": [
+        79865,
+        80135
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "twirl/B/Y/z+/Z": {
+      "counts": [
+        0,
+        160000
+      ],
+      "ideal_probabilities": [
+        0.0,
+        1.0
+      ]
+    },
+    "twirl/B/Y/z-/X": {
+      "counts": [
+        79521,
+        80479
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "twirl/B/Y/z-/Y": {
+      "counts": [
+        80140,
+        79860
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "twirl/B/Y/z-/Z": {
+      "counts": [
+        160000,
+        0
+      ],
+      "ideal_probabilities": [
+        1.0,
+        0.0
+      ]
+    },
+    "twirl/B/Z/x+/X": {
+      "counts": [
+        0,
+        160000
+      ],
+      "ideal_probabilities": [
+        0.0,
+        1.0
+      ]
+    },
+    "twirl/B/Z/x+/Y": {
+      "counts": [
+        80191,
+        79809
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "twirl/B/Z/x+/Z": {
+      "counts": [
+        80159,
+        79841
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "twirl/B/Z/y+/X": {
+      "counts": [
+        80209,
+        79791
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "twirl/B/Z/y+/Y": {
+      "counts": [
+        0,
+        160000
+      ],
+      "ideal_probabilities": [
+        0.0,
+        1.0
+      ]
+    },
+    "twirl/B/Z/y+/Z": {
+      "counts": [
+        79954,
+        80046
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "twirl/B/Z/z+/X": {
+      "counts": [
+        79488,
+        80512
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "twirl/B/Z/z+/Y": {
+      "counts": [
+        79845,
+        80155
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "twirl/B/Z/z+/Z": {
+      "counts": [
+        160000,
+        0
+      ],
+      "ideal_probabilities": [
+        1.0,
+        0.0
+      ]
+    },
+    "twirl/B/Z/z-/X": {
+      "counts": [
+        80071,
+        79929
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "twirl/B/Z/z-/Y": {
+      "counts": [
+        79964,
+        80036
+      ],
+      "ideal_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "twirl/B/Z/z-/Z": {
+      "counts": [
+        0,
+        160000
+      ],
+      "ideal_probabilities": [
+        0.0,
+        1.0
+      ]
+    },
+    "twirl/label": {
+      "counts": [
+        39851,
+        39901,
+        40095,
+        40153
+      ],
+      "ideal_probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    }
+  },
+  "coordinates": 1380,
+  "equivalence_margin": 0.016,
+  "familywise_half_width": 0.006257035076790386,
+  "issued_per_cohort": 160000,
+  "seed": 220026,
+  "within_margin": true,
+  "worst_abs_difference": 0.0036937499999999956,
+  "worst_key": "contact/B/y+,z+/XY"
+}
