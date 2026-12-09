@@ -1,0 +1,12 @@
+{
+ "lane": "PROBE-0005",
+ "agent": "B",
+ "algorithm": "SHA-256 of the exact file bytes; each sealed file carries its own random salt",
+ "stage_1_design_freeze": {
+  "sealed_source_tar_gz": {
+   "sha256": "121baf7629230a31ff12ffdd1bea824963e27c3229d87ce1656a05d54bcbbe63",
+   "bytes": 3607,
+   "contents": "site generator and apparatus (make_sites.py), coverage study, salt"
+  }
+ }
+}
