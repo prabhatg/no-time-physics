@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · through T214 and G277 · 8 December 2026 (Eastern)**
+**Project research index · through T217 and G279 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -10,7 +10,21 @@ Project instructions for recovering experiments, preserving new results, and res
 
 ## Current handoff for the next run
 
-[Batch 75](B75.md). Test one mass calibration against timing, spin and propagation in the observed double pulsar.
+[Batch 76](B76.md). Check expansion clocks against an independent spatial measurement and an explicit opacity rival.
+
+## B76 · One binary-pulsar mass calibration and five measured readouts
+
+The same masses and measured projected length predict the nearly edge-on Shapiro shape. Calibration uncertainty and projection are important near the physical bound s≤1.
+
+| Experiment | Primary model | Readings within threshold | Archive |
+|---|---|---:|---|
+| [T215 · Einstein delay from the binary masses](../experiments/T215/result.md) | GR | 1/1 | [ZIP](../project/T215_experiment.zip) |
+| [T216 · Precession of pulsar B measured in eclipse](../experiments/T216/result.md) | GR | 1/1 | [ZIP](../project/T216_experiment.zip) |
+| [T217 · Orbital decay from the radiation-reaction law](../experiments/T217/result.md) | GR | 1/1 | [ZIP](../project/T217_experiment.zip) |
+| [G278 · Shapiro range of the companion](../experiments/G278/result.md) | GR | 1/1 | [ZIP](../project/G278_experiment.zip) |
+| [G279 · Orbital inclination from projected length](../experiments/G279/result.md) | GR | 1/1 | [ZIP](../project/G279_experiment.zip) |
+
+[Archive checksums](B76_checksums.sha256) · [Verified archive replays](replay/B76.jsonl)
 
 ## B75 · Radar and two clocks across an incoming gravitational shell
 
