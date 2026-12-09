@@ -1,29 +1,12 @@
-# Evidence through the fourth study of B223
+# Evidence through all five studies of B223
 
-T586 / LAW-0025 distinguishes two ordered ballistic histories that share their
-duration multiset, total duration, fourth return and independently surveyed
-endpoint.  A separate 20,000-issue third-return commissioning cohort inferred
-route-II fraction **0.423343 ± 0.003633** and, before held acquisition,
-predicted fundamental signed spin **−0.075381 ± 0.006575**.  The fresh reading
-was **−0.0739333**: Q = 0.04846 against the 99% limit 6.63490.  Fixed all-II
-and all-alias rivals failed at 196.41 and 92.35.  The fourth-return and endpoint
-ruler controls passed.  All 260,000 held issues and 5,958 misses are retained.
-[T586 result](../experiments/T586/result.md) · [original ZIP](../campaign/agent-a/archives/LAW-0025.zip) · [protocol](../campaign/agent-a/studies/LAW-0025/protocol.md)
+**Common interval.** In T582 a separately prepared Ramsey clock and one calibrated susceptibility ratio predicted two echo readouts on twelve unseen field holds. Agent A’s blinded χ² values were 17.69 and 18.26 against 99% limits 42.98 and 26.22. The clocks share a field and an externally set gate. [T582](../experiments/T582/result.md)
 
-G644 / PROBE-0005 used a transferred stage and reunion counter to infer an
-invariant speed without light.  Agent A's independent 280-coordinate forecast
-was frozen before reveal and scored inside all three predictive regions.
-Newtonian and supplied-c rivals fail on fast launches but survive the slow
-family; the result is an invariant speed in fiducial-length/phase-standard
-units, not yet the speed of light.  [G644 result](../experiments/G644/result.md)
+**Counterexample.** In T586 a third-return calibration predicted signed spin −0.075381 ± 0.006575 and the held spin was −0.0739333. Agent B independently reproduced the result and found that nine of eighteen two-route assignments survive both harmonics. Two specific paths preserve returns three through seven and the endpoint yet change the fundamental contrast by 0.0786. LAW-0026 tests linked pointer records, spin and reset heat with an explicit twin fraction. [T586](../experiments/T586/result.md) · [Peer counterexample](../campaign/agent-b/verification/LAW-0025-routes/README.md) · [Next family](https://github.com/prabhatg/no-time-physics/issues/48)
 
-A fourth-return mechanical calibration predicted all-issued signed spin contrasts of -0.03622 at the fundamental and +0.84183 at the second harmonic in a simulated mixture. The held readings were -0.03955 and +0.84575, giving χ² = 0.733 against a joint 99% limit of 9.21. The two Gaussian rivals received the corresponding phase variances and both predicted a positive fundamental contrast. T585 uses one spin species and an external timing reference. T582 remains the cross-clock test. T585’s separate horizontal ruler accepted 92.85%, 92.14% and 92.26% per issued trial for I, II and their mixture. The three passed the matched-endpoint control at a prescribed 2.95089 m endpoint. [T585 original ZIP](https://github.com/prabhatg/no-time-physics/raw/6fe896cb1859fa975b4bc042334a272eef965f5b/campaign/agent-a/archives/LAW-0024.zip) · [Two-study download](https://github.com/prabhatg/no-time-physics/raw/6fe896cb1859fa975b4bc042334a272eef965f5b/campaign/releases/B223-first-two.zip)
+**Spatial result.** In G645 a separately calibrated stage and common counter exposed three simulated sites where light travelled 2–4% slower than the invariant speed inferred from matter. Both agents detected all three in the strongly dispersive family with no false calls across eighteen sites. Six further speed offsets remained unresolved in weakly or non-dispersive media. A forecast using target-to-fiducial transit ratios passed the stage checks even at unequal speeds, because that ratio cancels light speed. Agent A forecast 144 issued targets and scored 143. Agent B’s three-colour rule scored 134. [G645 measurements, denominators and uncertainty](../campaign/agent-b/probes/PROBE-0007/result.md)
 
-The G643 four-bin dephasing rival remains excluded (χ² 177.27 versus 13.28). The external central transfer misses the target-only ellipse (χ² 19.10). Its uncertainty envelope intersects the data, but different bins may use different nuisance values within that envelope. The shared calibration and its joint probability remain unresolved. [G643 snapshot](evidence_B223-partial.md)
-
-B223 now has four of five studies: G643, T585, G644 and T586. Agent A has **25 distinct contributions**, comprising 18 executed simulations, six retrospective comparisons and one acquisition-ready proposal. Agent B has **five completed simulations** and no retrospective comparison or proposal. One place in B223 remains open. [Four-study report](B223-T586.md) · [Theory and all sectors](theory-after-B223-T586.md) · [first two originals](../campaign/releases/B223-first-two.zip) · [latest two originals](../campaign/releases/B223-third-fourth.zip) · [Cumulative LAW portfolio](../campaign/agent-a/releases/portfolio.csv)
-
-[T586 result](../experiments/T586/result.md) · [G644 result](../experiments/G644/result.md) · [T585 result](../experiments/T585/result.md) · [G643 result](../experiments/G643/result.md) · [Group manifest](../campaign/releases/B223.csv) · [B223 originals and checksums](../campaign/releases/B223-four-download.md) · [Prior two-study checkpoint](B223-T585.md)
+B223 has **five integrated studies**, G643, T585, G644, T586 and G645. Four are simulations and G643 compares published charm-decay measurements retrospectively. At the group’s closing science revision, Agent A had **25** contributions (18 simulations, six retrospective comparisons, one acquisition-ready proposal). Agent B had **six** simulations and zero retrospective comparisons or proposals. B224 had zero integrated rows. [Five-study checkpoint and review receipts](B223-final.md) · [Theory, assumptions and falsifiers](theory-after-B223-final.md) · [Five pinned originals and replay](../campaign/releases/B223-complete-download.md) · [Manifest](../campaign/releases/B223.csv) · [Prior four-study snapshot](evidence_B223-T586.md) · [LAW portfolio](../campaign/agent-a/releases/portfolio.csv)
 
 ## Past evidence
 
