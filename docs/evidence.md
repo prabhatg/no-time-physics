@@ -26,3 +26,5 @@
 Test an actively squeezed material response, calibrating the pump independently of the final spin-motion readout.
 
 The next available identifiers are T350 and G413.
+
+**B129 replay navigation.** Each public supplementary report links to its primary frozen protocol. In an original standalone ZIP, open `../protocol.md` from `recomputed/`. This navigation addendum preserves all original ZIP bytes, checksums, reported values and scoped commits. [Five frozen protocols](B129-replay-navigation.md)
