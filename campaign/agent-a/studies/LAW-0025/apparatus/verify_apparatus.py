@@ -23,6 +23,12 @@ FIELDS = {
     "fourth_return": {"I": "in_gate", "O": "outside", "?": "miss"},
     "position": {"L": "below", "C": "in_gate", "H": "above", "?": "miss"},
 }
+META_KEYS = {
+    "spin": ("route", "filter", "axis"),
+    "third_return": ("route",),
+    "fourth_return": ("route",),
+    "position": ("route",),
+}
 
 
 def sha(data):
@@ -73,7 +79,7 @@ def recount(directory, mode):
     expected = {}
     for kind, rows in summary.items():
         for row in rows:
-            metadata = [str(row[key]) for key in row if key not in {"issued", *FIELDS[kind].values()}]
+            metadata = [str(row[key]) for key in META_KEYS[kind]]
             expected["/".join([kind, *metadata])] = row
     issued = misses = cohorts = 0
     for line in raw.splitlines():
@@ -114,16 +120,19 @@ if __name__ == "__main__":
         if not reveal_verified:
             raise SystemExit("reveal misses commitment")
     route_metrics = {}
+    convergence_errors = []
     for route in ROUTES:
         returns, endpoint = mechanics(route)
+        refined = {str(h): list(refined_coefficients(route, h)) for h in (1, 2)}
+        coarse = {str(h): list(refined_coefficients(route, h, 4096)) for h in (1, 2)}
+        for harmonic in refined:
+            convergence_errors.extend(abs(a - b) for a, b in zip(refined[harmonic], coarse[harmonic]))
         route_metrics[route] = {
             "third_return_s": returns[2],
             "fourth_return_s": returns[3],
             "terminal_time_s": returns[-1],
             "terminal_position_m": endpoint,
-            "phase_coefficients_rad": {
-                str(h): list(refined_coefficients(route, h)) for h in (1, 2)
-            },
+            "phase_coefficients_rad": refined,
         }
     result = {
         "mode": args.mode,
@@ -131,6 +140,7 @@ if __name__ == "__main__":
         "mechanics": route_metrics,
         "third_return_separation_s": abs(route_metrics["II"]["third_return_s"] -
                                          route_metrics["III"]["third_return_s"]),
+        "phase_refinement_max_change_rad": max(convergence_errors),
         "endpoint_difference_m": abs(route_metrics["II"]["terminal_position_m"] -
                                      route_metrics["III"]["terminal_position_m"]),
         "reveal_commitment_verified": reveal_verified,

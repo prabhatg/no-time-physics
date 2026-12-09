@@ -1,0 +1,77 @@
+{
+  "primary": {
+    "ordered": {
+      "q": 0.048458610019836715,
+      "dimensions": 1,
+      "cutoff_99": 6.6348966010212145,
+      "inside": true
+    },
+    "all_II": {
+      "q": 196.4121284880652,
+      "dimensions": 1,
+      "cutoff_99": 6.6348966010212145,
+      "inside": false
+    },
+    "all_III": {
+      "q": 92.35152182735787,
+      "dimensions": 1,
+      "cutoff_99": 6.6348966010212145,
+      "inside": false
+    }
+  },
+  "six_spin_coordinates": {
+    "ordered": {
+      "q": 7.446505334682714,
+      "dimensions": 6,
+      "cutoff_99": 16.811893829770927,
+      "inside": true
+    },
+    "all_II": {
+      "q": 257.345074170059,
+      "dimensions": 6,
+      "cutoff_99": 16.811893829770927,
+      "inside": false
+    },
+    "all_III": {
+      "q": 124.1405280389462,
+      "dimensions": 6,
+      "cutoff_99": 16.811893829770927,
+      "inside": false
+    }
+  },
+  "whole_apparatus": {
+    "ordered": {
+      "q": 34.53761145952633,
+      "dimensions": 31,
+      "cutoff_99": 52.19139483319193,
+      "inside": true
+    },
+    "all_II": {
+      "q": 187589.92460366891,
+      "dimensions": 31,
+      "cutoff_99": 52.19139483319193,
+      "inside": false
+    },
+    "all_III": {
+      "q": 98575.00402449921,
+      "dimensions": 31,
+      "cutoff_99": 52.19139483319193,
+      "inside": false
+    }
+  },
+  "ruler_control": {
+    "fractions": [
+      0.9152,
+      0.9257,
+      0.9212
+    ],
+    "passing": true
+  },
+  "fourth_return_null": {
+    "fractions": [
+      0.9254,
+      0.9233
+    ],
+    "passing": true
+  }
+}
