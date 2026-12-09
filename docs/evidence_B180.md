@@ -1,12 +1,12 @@
 # Physics without fundamental time
 
-**B180 · 15 new studies through T477 and G539.** The five new originals passed local clean replays.
+**B180 · 15 new studies through T477 and G539.** The five originals for this batch were downloaded at their public commit and replayed from clean extractions.
 
 [Latest batch and downloads](B180.md) · [Theory checkpoint](theory-after-B180.md) · [Physics areas and assumed scales](physics-areas_B180.md)
 
 | Batch | Physical comparison | Reproduction |
 |---|---|---|
-| [B180](B180.md) | A finite photon recoil writes different records into two clock species | [Theory](theory-after-B180.md) · [SHA-256](B180_checksums.sha256) · [Replay](replay/B180-local.jsonl) |
+| [B180](B180.md) | A finite photon recoil writes different records into two clock species | [Theory](theory-after-B180.md) · [SHA-256](B180_checksums.sha256) · [Replay](replay/B180.jsonl) |
 | [B179](B179.md) | A transported laboratory and a remote receiving gate | [Theory](theory-after-B179.md) · [SHA-256](B179_checksums.sha256) · [Replay](replay/B179.jsonl) |
 | [B178](B178.md) | One redshift law for a first-exchange phase and two independently returned pulse streams | [Theory](theory-after-B178.md) · [SHA-256](B178_checksums.sha256) · [Replay](replay/B178.jsonl) |
 
