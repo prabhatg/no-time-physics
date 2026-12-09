@@ -1,0 +1,150 @@
+{
+  "agent": "A",
+  "all_regions_inside": true,
+  "calls": {
+    "I1": "none",
+    "I2": "none",
+    "I3": "none",
+    "I4": "none",
+    "I5": "none",
+    "I6": "none",
+    "W1": "none",
+    "W2": "slower",
+    "W3": "slower",
+    "W4": "none",
+    "W5": "slower",
+    "W6": "none",
+    "Z1": "none",
+    "Z2": "none",
+    "Z3": "none",
+    "Z4": "none",
+    "Z5": "none",
+    "Z6": "none"
+  },
+  "false_calls": [],
+  "forecast_sha256": "2ddd4a2287b31678fc0fd8e9d4015ce584cc8abfdbb0fd5c6d03f26b5afc6a38",
+  "interpretation": "Target/unit transit ratios predict length but cancel speed; calls use the separate mechanical/optical speed fit.",
+  "kind": "independent post-reveal score",
+  "lane": "PROBE-0007",
+  "maximum_abs_Q_difference_from_published_score": 7.105427357601002e-15,
+  "missed_nonunit_sites": [
+    "I1",
+    "I2",
+    "I3",
+    "Z1",
+    "Z4",
+    "Z6"
+  ],
+  "pass": true,
+  "results": {
+    "I": {
+      "all": {
+        "Q": 41.02975772418746,
+        "covariance_min_eigenvalue": 6.841018621730023e-08,
+        "inside": true,
+        "limit_99": 73.68263852010573,
+        "max_abs_residual": 0.0009864416134928167,
+        "n": 48,
+        "rms_residual": 0.00039297661410276453
+      },
+      "one_speed_sites": {
+        "Q": 16.63172601719196,
+        "covariance_min_eigenvalue": 6.841018621730023e-08,
+        "inside": true,
+        "limit_99": 42.97982013935165,
+        "max_abs_residual": 0.0009864416134928167,
+        "n": 24,
+        "rms_residual": 0.00035933498063817765
+      },
+      "two_speed_sites": {
+        "Q": 24.39803170699551,
+        "covariance_min_eigenvalue": 7.015865660746811e-08,
+        "inside": true,
+        "limit_99": 42.97982013935165,
+        "max_abs_residual": 0.0007657369643107037,
+        "n": 24,
+        "rms_residual": 0.0004239570852729162
+      }
+    },
+    "W": {
+      "all": {
+        "Q": 50.033321129443465,
+        "covariance_min_eigenvalue": 6.976682684836563e-08,
+        "inside": true,
+        "limit_99": 73.68263852010573,
+        "max_abs_residual": 0.0010327429499485952,
+        "n": 48,
+        "rms_residual": 0.0004702884619696045
+      },
+      "one_speed_sites": {
+        "Q": 29.1288188413158,
+        "covariance_min_eigenvalue": 7.20399610991752e-08,
+        "inside": true,
+        "limit_99": 42.97982013935165,
+        "max_abs_residual": 0.0010327429499485952,
+        "n": 24,
+        "rms_residual": 0.0005530956511352942
+      },
+      "two_speed_sites": {
+        "Q": 20.904502288127663,
+        "covariance_min_eigenvalue": 6.976682684836566e-08,
+        "inside": true,
+        "limit_99": 42.97982013935165,
+        "max_abs_residual": 0.0007110762861279873,
+        "n": 24,
+        "rms_residual": 0.000369361172321479
+      }
+    },
+    "Z": {
+      "all": {
+        "Q": 43.176769600537845,
+        "covariance_min_eigenvalue": 6.796403011669802e-08,
+        "inside": true,
+        "limit_99": 72.44330737654823,
+        "max_abs_residual": 0.0012067851046133615,
+        "n": 47,
+        "rms_residual": 0.00034594172983330214
+      },
+      "one_speed_sites": {
+        "Q": 29.162956993124794,
+        "covariance_min_eigenvalue": 6.796403011669798e-08,
+        "inside": true,
+        "limit_99": 41.638398118858476,
+        "max_abs_residual": 0.0012067851046133615,
+        "n": 23,
+        "rms_residual": 0.0004124939071240466
+      },
+      "two_speed_sites": {
+        "Q": 14.013812607413055,
+        "covariance_min_eigenvalue": 7.1916500551915e-08,
+        "inside": true,
+        "limit_99": 42.97982013935165,
+        "max_abs_residual": 0.0004908703338697418,
+        "n": 24,
+        "rms_residual": 0.00026702674976411376
+      }
+    }
+  },
+  "sealed_sha256": "6c6296bb266a8efd56da1c23c70bd20cde7e413362ae827e20209bcbe4dfc226",
+  "source_result_commit": "cfe694a9",
+  "truth_calls": {
+    "I1": "faster",
+    "I2": "slower",
+    "I3": "slower",
+    "I4": "none",
+    "I5": "none",
+    "I6": "none",
+    "W1": "none",
+    "W2": "slower",
+    "W3": "slower",
+    "W4": "none",
+    "W5": "slower",
+    "W6": "none",
+    "Z1": "slower",
+    "Z2": "none",
+    "Z3": "none",
+    "Z4": "slower",
+    "Z5": "none",
+    "Z6": "faster"
+  }
+}
