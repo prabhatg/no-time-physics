@@ -1,5 +1,11 @@
 # Physics areas, measurements and supplied laws
 
+## B121 · Gauge representation transfer and weak flavor clocks across energy
+
+The four-character gauge model missed 5 sextet fixtures at 0.01. Rescaling all matter phases with inverse energy missed 12 appearance fixtures; holding the antiparticle potential sign fixed missed 16 signed contrasts.
+
+SU(3) representation algebra, electric calibration on a known phase branch, driven port times, clock-arm coupling, PMNS angles, mass-phase scale, signed matter potential, coherent evolution and ℏ=1. [Results and evidence levels](B121.md)
+
 ## B120 · Do equal equilibrium kinetics give the same event clock?
 
 T325 new-material gave 0.68920247 excitation probability per issued launch; the registered competitor gave 0.6419733 (absolute difference 0.0472292). T326 drive-A gave 0.94914094 in-phase contrast per issued launch; the registered competitor gave 0.89875809 (absolute difference 0.0503829). T327 drive-A gave 1 dimensionless per issued launch; the registered competitor gave 1 (absolute difference 4.44089e-16). G388 new-material gave 4.7271286 length units per issued launch; the registered competitor gave 4.6840254 (absolute difference 0.0431032). G389 new-material gave 0.39732364 energy units per issued launch; the registered competitor gave 0.32926253 (absolute difference 0.0680611).

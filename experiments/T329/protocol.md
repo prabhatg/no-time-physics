@@ -1,0 +1,19 @@
+# T329 · An energy scan of a three-flavor clock in matter
+
+Can spectra away from the reference momentum distinguish an energy-independent forward potential from a model that rescales all phases together?
+
+Three coherent active flavors have U=R23 U13(δ) R12, angles (0.61,0.28,0.80) and δ=1.12 radians as in B114. At the calibration energy E₀, the vacuum eigenphase exposures are (0,0.27,1.37) rad per duration unit. Each ordered layer contributes a supplied signed electron potential times its duration. The preparation is pure electron flavor; an ideal flavor projective analyzer supplies a probability. Candidate vacuum phases scale as E₀/E, and the potential is independent of E. Antineutrinos conjugate the mixing matrix and reverse the potential. E₀, layers, densities, durations, preparation, coherent unitary propagation and the Born rule are inputs. Radians are dimensionless, there are 2π radians per cycle; ℏ=1 and c=1 are supplied. These dimensionless fixtures do not determine a length, absolute neutrino mass, or physical Fermi coupling. The standard matter and vacuum energy dependencies follow the [PDG review, Eqs. 14.40 and 14.58](https://pdg.lbl.gov/2024/download/db2024.pdf).
+
+The benchmark uses explicit PMNS matrix elements and matrix exponentials. Forecasts multiply the three rotations and use Hermitian diagonalization. Halving every constant layer must preserve probabilities within 1e−9. The transpose relation predicts forward e→μ equals reversed μ→e when δ also reverses; normalization and reciprocity must close within 1e−9. A vacuum specimen and the E₀ line anchor the identifiable limits.
+
+Read e→μ appearance at E/E₀=0.62, 1, 1.64 and 2.2. The competitor multiplies the entire calibrated Hamiltonian, matter included, by E₀/E. It fits all E₀ profiles and all vacuum paths.
+
+## Reader and scoring
+
+The reader receives the predeclared ordered port list, supplied exposure, preparation and calibration. Internal amplitudes and evaluator matrices stay hidden. [study.py](study.py) lists every held-out schedule and the zero or vacuum controls explicitly. Distinct signed observables are assembled using repeated identical preparations. Stable detection efficiency 0.89 and one funded terminal read are stipulated, with zero motion or recorder loss in this fixed-port fixture. Report the expectation among detections and multiply by 0.89 for signed signal per issued preparation; record the 0.11 detector losses. There is no sampled shot noise, elapsed-time inference, or experimental measurement. The primary test requires absolute error ≤0.01 in every named case. Keep all positive controls, nulls and failures. A lack of discrimination on an insensitive case is part of the outcome.
+
+## Selection after the preceding public replay
+
+T325 new-material gave 0.68920247 excitation probability per issued launch; the registered competitor gave 0.6419733 (absolute difference 0.0472292). T326 drive-A gave 0.94914094 in-phase contrast per issued launch; the registered competitor gave 0.89875809 (absolute difference 0.0503829). T327 drive-A gave 1 dimensionless per issued launch; the registered competitor gave 1 (absolute difference 4.44089e-16). G388 new-material gave 4.7271286 length units per issued launch; the registered competitor gave 4.6840254 (absolute difference 0.0431032). G389 new-material gave 0.39732364 energy units per issued launch; the registered competitor gave 0.32926253 (absolute difference 0.0680611).
+
+The spin-half calibration transferred to the first moments of the linear spin-one clock to 1.1 × 10⁻¹⁴ on held-out guides. An occupied 0.12 rad Jz² term invisible in spin-half calibration moved a spin-one component by up to 0.198417 on those guides. The observed spin-one quadratic response selects an extra strong-drive sextet-access fixture and an off-calibration flavor-energy profile. See [selection record](selection.json) for the verified predecessor commit.
