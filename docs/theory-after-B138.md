@@ -21,3 +21,5 @@ The failure in T370 selected T371's susceptibility reversal. The fringe reversal
 [Trace the results to protocols, scores and original archives](B138.md) · [Previous theory checkpoint](theory-after-B137.md)
 
 [Lean and Z3 checks of the shared-record error bound](../supplements/B138-observability/README.md)
+
+[Independent recalculation of all 72 returned T370 channel readings and audit of all issued B138 trials](B138-audit.md)
