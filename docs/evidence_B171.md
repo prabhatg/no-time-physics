@@ -1,12 +1,12 @@
 # Physics without fundamental time
 
-**B171 · 70 new studies through T454 and G517.** The five new originals passed local clean replays.
+**B171 · 70 new studies through T454 and G517.** The five originals for this batch were downloaded at their public commit and replayed from clean extractions.
 
 [Latest batch and downloads](B171.md) · [Theory checkpoint](theory-after-B171.md) · [Physics areas and assumed scales](physics-areas_B171.md)
 
 | Batch | Physical comparison | Reproduction |
 |---|---|---|
-| [B171](B171.md) | Two autonomous stochastic clocks on a finite heat–recoil exchange | [Theory](theory-after-B171.md) · [SHA-256](B171_checksums.sha256) · [Replay](replay/B171-local.jsonl) |
+| [B171](B171.md) | Two autonomous stochastic clocks on a finite heat–recoil exchange | [Theory](theory-after-B171.md) · [SHA-256](B171_checksums.sha256) · [Replay](replay/B171.jsonl) |
 | [B170](B170.md) | A three-channel material clock remembers an oriented mechanical recoil loop | [Theory](theory-after-B170.md) · [SHA-256](B170_checksums.sha256) · [Replay](replay/B170.jsonl) |
 | [B169](B169.md) | A third flavor breaks one reciprocity test and preserves a more precise one | [Theory](theory-after-B169.md) · [SHA-256](B169_checksums.sha256) · [Replay](replay/B169.jsonl) |
 | [B168](B168.md) | Three colors transport matter and electric flux across one finite link | [Theory](theory-after-B168.md) · [SHA-256](B168_checksums.sha256) · [Replay](replay/B168.jsonl) |
