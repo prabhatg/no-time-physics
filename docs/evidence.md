@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · through T204 and G267 · 8 December 2026 (Eastern)**
+**Project research index · through T207 and G269 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -10,7 +10,21 @@ Project instructions for recovering experiments, preserving new results, and res
 
 ## Current handoff for the next run
 
-[Batch 71](B71.md). Test a local exchange rule in an explicitly constrained charge-and-link sector.
+[Batch 72](B72.md). Evaluate the difference between a probability-only and a phase-sensitive readout in layered weak mixing.
+
+## B72 · Charge transport on a finite gauge string
+
+Multiplying the number of separating links by the supplied rod pitch yields the mean separation. A model without string energy changes that reading under load.
+
+| Experiment | Primary model | Readings within threshold | Archive |
+|---|---|---:|---|
+| [T205 · Coherent return of a gauge-dressed charge](../experiments/T205/result.md) | string | 16/16 | [ZIP](../project/T205_experiment.zip) |
+| [T206 · Capture at the opposite string endpoint](../experiments/T206/result.md) | string | 8/8 | [ZIP](../project/T206_experiment.zip) |
+| [T207 · Charge echo with a staggered phase pulse](../experiments/T207/result.md) | string | 16/16 | [ZIP](../project/T207_experiment.zip) |
+| [G268 · String energy and local charge constraints](../experiments/G268/result.md) | string | 16/16 | [ZIP](../project/G268_experiment.zip) |
+| [G269 · Mean charge separation in rod units](../experiments/G269/result.md) | string | 8/8 | [ZIP](../project/G269_experiment.zip) |
+
+[Archive checksums](B72_checksums.sha256) · [Verified archive replays](replay/B72.jsonl)
 
 ## B71 · Quantum recoil and the material record of a kick
 

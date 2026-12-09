@@ -1,5 +1,9 @@
 # Physics areas, measurements and supplied laws
 
+## B72 · Charge transport on a finite gauge string
+
+Multiplying the number of separating links by the supplied rod pitch yields the mean separation. A model without string energy changes that reading under load. [Evidence](B72.md)
+
 ## B71 · Quantum recoil and the material record of a kick
 
 A position-sensitive terminal pickup reads the real quadrature of the coherent displacement. An intensity-only description loses its sign and magnitude. [Evidence](B71.md)
