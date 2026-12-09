@@ -1,5 +1,11 @@
 # Physics areas, measurements and supplied laws
 
+## B135 · A spectator changes clock readings and length while preserving the cyclic identity
+
+T363 drive-A gave 0.90879987 jumps per issued launch; the registered competitor gave 1.5209579 (absolute difference 0.612158). Registered checks passed. T364 drive-A gave 0.71620057 excitation probability per issued launch; the registered competitor gave 0.82450055 (absolute difference 0.1083). Registered checks passed. G425 drive-B gave 4.4323403 length units per issued launch; the registered competitor gave 4.472598 (absolute difference 0.0402576). Registered checks passed. G426 drive-B gave 1 dimensionless per issued launch; the registered competitor gave 1 (absolute difference 1.11022e-16). Registered checks passed. G427 drive-A gave 0.76438128 probability per issued launch; the registered competitor gave 0.5099627 (absolute difference 0.254419). Registered checks passed.
+
+The simulator stipulates four ordered sites with open ends, nearest-neighbor exposure order, a two-excitation Gibbs preparation, site potential, pair repulsion, bath inverse temperature, the contact kernel, and one synthetic neutral calibration per bond class. Detector heat per debit, recoil levers, phase gain in radians per impulse, local forces, Hooke compliance and length units are supplied. The simulator has event order and no continuous duration. No laboratory temperature, elapsed time, universal action scale, ℏ, c, G or metric is inferred. [Results and evidence levels](B135.md)
+
 ## B134 · Squeezing a material clock between calibrated displacements
 
 Funded held-out readings ranged from -0.0980717 to 0.616623 Ramsey y. Maximum candidate error 0.0737; heavy-closed gave an alternative error of 0.301793 Ramsey y. The linear controls had maximum error 2.44e-15. The opposite-splitting gave 0.3206031 versus 0.3942728 under the harmonic law (absolute error 0.07367 Ramsey y). Funded held-out readings ranged from 2.06462e-31 to 2.5236 E₀. Maximum candidate error 1.74; harmonic-matched gave an alternative error of 1.35321 E₀. The linear controls had maximum error 4.44e-16. The opposite-splitting gave 2.523595 versus 0.7885721 under the harmonic law (absolute error 1.735 E₀).

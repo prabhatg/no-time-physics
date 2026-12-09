@@ -1,11 +1,12 @@
 # Physics without fundamental time
 
-**Current checkpoint B134 · T362 and G424.** Funded held-out readings ranged from -0.0980717 to 0.616623 Ramsey y. Maximum candidate error 0.0737; heavy-closed gave an alternative error of 0.301793 Ramsey y. The linear controls had maximum error 2.44e-15. The opposite-splitting gave 0.3206031 versus 0.3942728 under the harmonic law (absolute error 0.07367 Ramsey y). Funded held-out readings ranged from 2.06462e-31 to 2.5236 E₀. Maximum candidate error 1.74; harmonic-matched gave an alternative error of 1.35321 E₀. The linear controls had maximum error 4.44e-16. The opposite-splitting gave 2.523595 versus 0.7885721 under the harmonic law (absolute error 1.735 E₀).
+**Current checkpoint B135 · T364 and G427.** T363 drive-A gave 0.90879987 jumps per issued launch; the registered competitor gave 1.5209579 (absolute difference 0.612158). Registered checks passed. T364 drive-A gave 0.71620057 excitation probability per issued launch; the registered competitor gave 0.82450055 (absolute difference 0.1083). Registered checks passed. G425 drive-B gave 4.4323403 length units per issued launch; the registered competitor gave 4.472598 (absolute difference 0.0402576). Registered checks passed. G426 drive-B gave 1 dimensionless per issued launch; the registered competitor gave 1 (absolute difference 1.11022e-16). Registered checks passed. G427 drive-A gave 0.76438128 probability per issued launch; the registered competitor gave 0.5099627 (absolute difference 0.254419). Registered checks passed.
 
-[Theory after B134](theory-after-B134.md) · [Physics areas and assumptions](physics-areas.md) · [B-series history](B-series-status.md)
+[Theory after B135](theory-after-B135.md) · [Physics areas and assumptions](physics-areas.md) · [B-series history](B-series-status.md)
 
 ## Experiments and original archives
 
+- [B135 · A spectator changes clock readings and length while preserving the cyclic identity](B135.md) · [Archive SHA-256](B135_checksums.sha256) · [Clean replays](replay/B135.jsonl)
 - [B134 · Squeezing a material clock between calibrated displacements](B134.md) · [Archive SHA-256](B134_checksums.sha256) · [Clean replays](replay/B134.jsonl)
 - [B133 · Two-axis recoil control on a clock and a marked elastic sheet](B133.md) · [Archive SHA-256](B133_checksums.sha256) · [Clean replays](replay/B133.jsonl)
 - [B132 · A local calorimetric exchange changes an evolving cosmic fluid](B132.md) · [Archive SHA-256](B132_checksums.sha256) · [Clean replays](replay/B132.jsonl)
@@ -28,6 +29,6 @@
 
 ## Next comparison
 
-On fresh paths test whether two-mode material memory can spoil the same quadrature-gain calibration while the gain-axis control and total energy still agree.
+Swap a fourth-site spectator between the two ends while keeping the nearest flanking occupation fixed, and test the range of the calibrated barrier.
 
-The next available identifiers are T363 and G425.
+The next available identifiers are T365 and G428.
