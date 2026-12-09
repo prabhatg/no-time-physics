@@ -1,4 +1,4 @@
-# Physics areas through B193
+# Physics areas through B194
 
 Each linked study identifies the event rule, arguments available to the instrument, signed results and physical assumptions.
 
@@ -50,5 +50,7 @@ Each linked study identifies the event rule, arguments available to the instrume
 | [B193](B193.md) | Quantum matter, thermal clocks and measurement | Twisted record gives X_A −0.088765124 and Y_B +0.109791588; fresh tags predict −0.004838938 and +0.055316019 | Same one-hop completely positive detector and isolated clock responses | Degenerate finite pointer, controlled signed rotation, joint conditional barrier | Repeated fresh tags fail the returning-clock quadratures |
 | [B193](B193.md) | Thermodynamics and many-body information | Matched exactly two opposite exchanges restore pointer Z=+1 and both original clock readings; blocked middle bonds give zero returns | Signed central heat transfers and independent pointer analyzer | Hard-core four-cell fixed-energy material and ideal reversible retained information | One-hop energy accounting does not distinguish a reused tag from newly written tags |
 | [B193](B193.md) | Independent material distance | Echo-pointer conditional tip 3.921291278 marks with both retained and fresh records | Pinned rest and unit-load reference measured apart from clocks | No backaction of the decoupled endpoint gauge; pointer commutes with diagonal rates | Both storage rules survive the ruler null while the clock tests distinguish them |
+| [B194](B194.md) | Gravity and light clocks | At a finite stronger pulse the return interval increased by 0.17602050 relative to transfer off | Donor profile, launched crests, proper-clock gains and local fluence response | Ingoing Vaidya region, supported boundaries and ideal null/phase laws | Symmetric delivery at fixed total energy misses the return by +0.03573417 proper time. |
+| [B194](B194.md) | Distance and conservation | The stronger pulse enlarged independently registered radial span by 0.01541362 and left 0.06866149 gravitating mass in flight on the sampled cut | Independently calibrated marks, initial shell radii and conserved exterior mass | Null-flux matter, spacelike t=v−r registration, gravitational rather than proper shell mass | Dose alone misses the span by +0.00805164 length units and the in-flight inventory by +0.01177560 mass units. |
 
 [B158–B177 synthesis](B158-B177-synthesis.md) · [Previous evidence](evidence_B177.md) · [Previous sector results](physics-areas_B177.md)

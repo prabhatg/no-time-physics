@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**B193 · A finite heat record restores two clock readings on an exact signed return.** New studies cover T470–T509 and G533–G572. [Current evidence and downloads](docs/evidence.md) · [Theory](docs/theory-after-B193.md) · [Results by area](docs/physics-areas.md)
+**B194 · Energy in flight gravitates between a finite donor and receiver.** New studies cover T470–T512 and G533–G574. [Current evidence and downloads](docs/evidence.md) · [Theory](docs/theory-after-B194.md) · [Results by area](docs/physics-areas.md)
 
 [Download B158–B177, including all 100 original archives](project/B158-B177-originals.zip) · [Published SHA-256 and replay receipts](docs/B158-B177-verification.md) · [What changed in the theory](docs/B158-B177-synthesis.md)
 
