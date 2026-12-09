@@ -1,0 +1,13 @@
+{
+ "lane": "PROBE-0001",
+ "agent": "B",
+ "algorithm": "SHA-256 of the exact file bytes; each sealed file carries its own random salt",
+ "stage_1_design_freeze": {
+  "sealed_source_tar_gz": {
+   "sha256": "dc6a8af1be288d500ca06a2df782d9e3182ec0b9a36bc28d65b0000765424023",
+   "bytes": 12406,
+   "contents": "apparatus (spin model, readers, acquisition, coverage study), hidden-settings generator, predictor, salt"
+  }
+ },
+ "stage_2_after_acquisition": "hidden settings, forecast and outcome ledger hashes are added by the next commit"
+}

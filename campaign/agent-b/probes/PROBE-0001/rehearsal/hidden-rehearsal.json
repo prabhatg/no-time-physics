@@ -1,0 +1,179 @@
+{
+ "lane": "PROBE-0001",
+ "agent": "B",
+ "rehearsal": true,
+ "salt": "public-rehearsal",
+ "seed": "20261209",
+ "J": 1,
+ "truth": {
+  "reader": {
+   "common_dropout": 0.0008943439045585289,
+   "port_miss_given_recoil": [
+    0.022866246350665125,
+    0.029979292093003682
+   ],
+   "port_flip_bright_to_dark": 0.0023511765623412707,
+   "port_flip_dark_to_bright": 0.0033456044006297896,
+   "recoil_miss_given_port_record": [
+    0.03528757056601535,
+    0.03736053335481945,
+    0.039708415380550824
+   ],
+   "recoil_false_positive": 0.0015671366582871611,
+   "recoil_false_negative": 0.006002361990338962,
+   "crosstalk_dark_to_recoil": 0.0013440629888292457
+  },
+  "contacts": {
+   "upper": [
+    [
+     -0.005182596630349293,
+     -0.00016699777798532937
+    ],
+    [
+     -0.0027746751177256503,
+     0.00046602654402843106
+    ]
+   ],
+   "lower_minus_pi": [
+    [
+     -0.0017127901398264686,
+     -0.007059068922741553
+    ],
+    [
+     -0.027458327664522518,
+     0.009499552732827286
+    ]
+   ]
+  },
+  "prep": {
+   "bisector_theta": [
+    0.7878732304098438,
+    0.7814009837371129
+   ],
+   "aligned_theta": [
+    0.003080177367210901,
+    0.001793178594149782
+   ],
+   "antiparallel_theta": [
+    3.1290900523365157,
+    3.132301879340338
+   ],
+   "spread_rms": 0.004,
+   "depol": 0.0012723202724828383,
+   "switch_p1": 0.4955234692739916
+  },
+  "phase": {
+   "jitter_rms": 0.05,
+   "drift_rms": 0.025,
+   "drift_tau": 4000.0,
+   "offset_sd": 0.015
+  },
+  "shifter": {
+   "chi0": -0.029417052164860392,
+   "scale": 0.002959556207870734
+  },
+  "label1_prep_fidelity": 0.9999,
+  "compensator": 1.592715068848123
+ },
+ "settings": {
+  "H01": {
+   "member": "P-K",
+   "tomogram_class": "P",
+   "arm_kick": 0.004234433685081236,
+   "eta": 1.158102821638865,
+   "phi": -1.0
+  },
+  "H02": {
+   "member": "U-K2",
+   "tomogram_class": "U",
+   "arm_kick": -0.00567640368570365,
+   "eta": 0.02,
+   "phi": 1.0
+  },
+  "H03": {
+   "member": "U-K2q",
+   "tomogram_class": "U",
+   "arm_kick": 0.016989839766918993,
+   "eta": 0.02,
+   "phi": 1.0,
+   "compensator": true
+  },
+  "H04": {
+   "member": "O-E",
+   "tomogram_class": "O",
+   "arm_kick": 0.013679744189904737,
+   "eta": 1.5625850221965383,
+   "phi": -0.005456420193802951
+  },
+  "H05": {
+   "member": "U-E",
+   "tomogram_class": "U",
+   "arm_kick": 0.0032552674267858324,
+   "eta": 0.02,
+   "phi": -0.004364307146895952
+  },
+  "H06": {
+   "member": "U-K1",
+   "tomogram_class": "U",
+   "arm_kick": -0.015075315357370047,
+   "eta": 0.02,
+   "phi": 3.0
+  },
+  "H07": {
+   "member": "U-D",
+   "tomogram_class": "U",
+   "arm_kick": -0.07507489336538772,
+   "eta": 0.02,
+   "phi": 1.0,
+   "mixture": true
+  },
+  "H08": {
+   "member": "P-E",
+   "tomogram_class": "P",
+   "arm_kick": -0.033203976564530155,
+   "eta": 1.158102821638865,
+   "phi": 0.0006368010329185003
+  },
+  "H09": {
+   "member": "U-Dq",
+   "tomogram_class": "U",
+   "arm_kick": -0.025677866914503508,
+   "eta": 0.02,
+   "phi": 1.0,
+   "mixture": true,
+   "compensator": true
+  },
+  "H10": {
+   "member": "O-K",
+   "tomogram_class": "O",
+   "arm_kick": 0.008161793876129978,
+   "eta": 1.5625850221965383,
+   "phi": 2.0
+  }
+ },
+ "controls": {
+  "C1_aligned": {
+   "prep": "aligned",
+   "marker": {
+    "eta": 1.5625850221965383,
+    "phi": 0.0,
+    "arm_kick": -0.006900722693659143
+   },
+   "description": "aligned source and probe through both contacts with the orthogonal-marker hardware; null for both rules"
+  },
+  "C2_sham": {
+   "prep": "bisector",
+   "marker": null,
+   "description": "bisector preparation, both contacts, marker coupling shuttered (inert, mechanically equivalent); coherent rule gives a closed echo, fixed-record rival gives the orthogonal row"
+  },
+  "C3_single": {
+   "prep": "bisector",
+   "marker": null,
+   "contacts": [
+    true,
+    false
+   ],
+   "description": "bisector preparation, first contact only; single-contact positive control (T520 values at ideal settings)"
+  }
+ }
+}

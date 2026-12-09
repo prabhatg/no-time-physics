@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PROBE-0001 raw prediction inputs (raw-counts.json)",
+  "type": "object",
+  "required": ["commissioning", "preparation", "contact_calibration", "settings", "controls", "recorded_cell_order"],
+  "properties": {
+    "recorded_cell_order": {"type": "array", "minItems": 9, "maxItems": 9},
+    "commissioning": {"type": "object", "description": "before / after: counts[truth cell][recorded cell], truth order +0, -0, +1, -1", "required": ["before", "after"]},
+    "preparation": {"type": "object", "description": "bisector / antiparallel / aligned: down_by_switch and issued_by_switch of the probe analyzer along the selected source axis; bare_source_counts_by_switch: 3x3 table with contacts and marker shuttered", "required": ["bisector", "antiparallel", "aligned", "bare_source_counts_by_switch"]},
+    "contact_calibration": {"type": "object", "description": "contact1 / contact2: antiparallel0, antiparallel+, antiparallel-, monitor0, monitor+, monitor-; each a 3x3 table per source axis", "required": ["contact1", "contact2"]},
+    "settings": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["issued", "holdout_switch_counts", "quadrature_switch_counts", "tomography", "kappa_meter", "monitor"],
+        "properties": {
+          "tomography": {"description": "label0 / label1: X, Y, Z -> [plus outcomes, issued]"},
+          "kappa_meter": {"description": "chi_nominal_rad (8 values); on and off: one 3x3 table per phase"},
+          "monitor": {"description": "monitor0, monitor+, monitor-: 3x3 table per source axis, aligned preparation with the setting's marker pulse"}
+        }
+      }
+    },
+    "controls": {"type": "object", "description": "as settings, plus preparation, contacts, marker and the full holdout_counts_by_switch and quadrature_counts_by_switch"}
+  }
+}
