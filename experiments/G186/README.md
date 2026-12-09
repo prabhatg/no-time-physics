@@ -1,7 +1,0 @@
-# Reproduce the measurements
-
-Run `bash replay.sh` from the experiment directory. The reference implementation uses Python 3.12.16 and NumPy 2.3.5. Outputs include gzip CSVs with fixed timestamps and 13-significant-digit numbers. On the reference environment they replay byte-for-byte. On another BLAS implementation compare numerical outputs within 2e−10 absolute and every decision exactly. Git’s first scoped revision holds the source, inputs and score rules, its second the short observations and numerical forecasts, and the later result revision the held measurements. The forecast step runs inside a temporary directory containing only `id.txt`, `plan.json`, `common.py`, `predict.py` and the local short observations. T124 also receives a calibrated triple-click probability per source family.
-
-[Protocol](protocol.md) · [Interpretation](result.md) · [Frozen forecasts](forecast.csv.gz) · [Held measurements](measurements.csv.gz) · [Scores](scores.csv) · [Figure](figure.svg)
-
-Clock CSVs give the upper edge of each half-unit bin, per-original-launch masses for all outcomes, and unconditional X/Y Ramsey numerators for A, B and relative exchange. Divide a summed numerator by the corresponding physical or predicted home mass to obtain its conditional phasor. Raw values are exact finite-model expectations. For a rod readout the measurement CSV contains local contact layers. Sources and energy boundaries are described in the protocol.

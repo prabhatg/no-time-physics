@@ -1,0 +1,75 @@
+{
+  "kind": "Post-score reconstruction of three public per-study tree snapshots",
+  "original_manifest_revision": "ff1846db72d733f1fda5feb2e9f2cab2ca9ce989",
+  "fixed_reconstruction_timestamp": "2026-12-09T13:19:40-05:00",
+  "studies": [
+    {
+      "lane": "PROBE-0001",
+      "canonical_id": "T578",
+      "original_path": "campaign/agent-b/probes/PROBE-0001",
+      "snapshots": [
+        {
+          "stage": "design",
+          "original_public_commit": "d2618c0c81911239f84561b04911fa350c588e75",
+          "original_subtree": "542694032b9c9c0f20a88dae9b61507e93f69c25",
+          "reconstructed_commit": "ad96464c83c6a80df8975f118c8a8cb2d46024f4",
+          "file_count": 20,
+          "source_url": "https://github.com/prabhatg/no-time-physics/tree/d2618c0c81911239f84561b04911fa350c588e75/campaign/agent-b/probes/PROBE-0001"
+        },
+        {
+          "stage": "forecast",
+          "original_public_commit": "c2dafb3d93adf0f1351f7548809ec8ff179043b3",
+          "original_subtree": "6f9f24a5f0536cfa57f87c1d0629db293b3d0d58",
+          "reconstructed_commit": "0f914d821303ab9d0840ee93aba030461961ebe4",
+          "file_count": 25,
+          "source_url": "https://github.com/prabhatg/no-time-physics/tree/c2dafb3d93adf0f1351f7548809ec8ff179043b3/campaign/agent-b/probes/PROBE-0001"
+        },
+        {
+          "stage": "score",
+          "original_public_commit": "a01eef83860adb29484af3010395840adf3366c5",
+          "original_subtree": "f9d8fa6c27b679f061235c88ddb1d544ac5036d8",
+          "reconstructed_commit": "b8e6b1f985ef60d988e1774a38678454f784459b",
+          "file_count": 44,
+          "source_url": "https://github.com/prabhatg/no-time-physics/tree/a01eef83860adb29484af3010395840adf3366c5/campaign/agent-b/probes/PROBE-0001"
+        }
+      ],
+      "bundle": "PROBE-0001.bundle",
+      "sha256": "35a424e4c1238e5ff3ddc56a3b7079d3be34bddaec7f647a58aacd5e6b7ee4d8",
+      "bytes": 14810389
+    },
+    {
+      "lane": "PROBE-0002",
+      "canonical_id": "G640",
+      "original_path": "campaign/agent-b/probes/PROBE-0002",
+      "snapshots": [
+        {
+          "stage": "design",
+          "original_public_commit": "bbb9569a1e3e125a270cd3046b743153aadd3dbb",
+          "original_subtree": "765c12c54064b4fe787bd7fdba3c7212c6be162a",
+          "reconstructed_commit": "fba842a3682f8eb25b051b86398389fee07e5c81",
+          "file_count": 10,
+          "source_url": "https://github.com/prabhatg/no-time-physics/tree/bbb9569a1e3e125a270cd3046b743153aadd3dbb/campaign/agent-b/probes/PROBE-0002"
+        },
+        {
+          "stage": "forecast",
+          "original_public_commit": "1deea5a469ce1112ecc22c002d459292c705c43f",
+          "original_subtree": "da750e0a8d252d65b7cec5c811a8ef50f84ba0a1",
+          "reconstructed_commit": "7cb8bbe31dc250a8aa17dbf55dce6f186e27955b",
+          "file_count": 12,
+          "source_url": "https://github.com/prabhatg/no-time-physics/tree/1deea5a469ce1112ecc22c002d459292c705c43f/campaign/agent-b/probes/PROBE-0002"
+        },
+        {
+          "stage": "score",
+          "original_public_commit": "6dff9245e1e4019c92ee346f5e0bcd2802c93b32",
+          "original_subtree": "413d4be618d297419630c7c77419cce96079357e",
+          "reconstructed_commit": "411d2fddd66fedd77550c3a56587b9e7c2ee239e",
+          "file_count": 19,
+          "source_url": "https://github.com/prabhatg/no-time-physics/tree/6dff9245e1e4019c92ee346f5e0bcd2802c93b32/campaign/agent-b/probes/PROBE-0002"
+        }
+      ],
+      "bundle": "PROBE-0002.bundle",
+      "sha256": "611cc6e817d5bfca2b5ac34a8d26d98a8063dc52327e80b0d12f7f5c7208e347",
+      "bytes": 112094
+    }
+  ]
+}

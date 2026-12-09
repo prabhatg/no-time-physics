@@ -1,9 +1,0 @@
-{
-  "id": "G332",
-  "batch": 97,
-  "channel": 4,
-  "title": "Proper separation per accumulated cosmic duration",
-  "units": "speed (c units)",
-  "system": "Cosmological clocks and independent optical distances",
-  "physics": "Use a spatially flat FLRW witness with c=1 and a_emit=1. Each T or R selects a slab of H=0.085 or 0.19 and cosmic proper duration 0.65 or 0.9. Propagate a exponentially in each slab; integrate χ=∫dt/a. Redshift is a_obs−1. Angular diameter distance is χ at this normalization and luminosity distance a_obs²χ assumes photon conservation. Redshift drift is (1+z)H_obs−H_emit using one-sided interior endpoint H (fixed comoving emitter/observer). The last reading is proper separation at observation divided by the supplied duration. Compare direct quadrature with analytic conformal increments. The rival retains the T expansion rate on all slabs. The scale factors and durations are prescribed. Neither the recorder clock nor a Friedmann equation generates cosmic expansion."
-}

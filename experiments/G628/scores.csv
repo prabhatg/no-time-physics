@@ -1,6 +1,0 @@
-case,purpose,observable,candidate,rival,measured,candidate_residual,rival_residual,candidate_limit,rival_limit,candidate_pass,rival_pass
-edge-on front calibration,control,length units,80.0,79.99999999999996,80.00000000000266,2.6574298317427747e-12,2.7000623958883807e-12,2e-06,2e-06,True,True
-near-side spot,holdout,length units,80.0,96.78452318147724,79.99999999999616,-3.836930773104541e-12,-16.784523181481077,2e-06,2e-06,True,False
-far-side matched spot,holdout,length units,80.0,96.78452318147727,80.00000000001023,1.0231815394945443e-11,-16.784523181467037,2e-06,2e-06,True,False
-inner tilted annulus,holdout,length units,80.0,96.95930066092751,80.00000000000907,9.066525308298878e-12,-16.959300660918444,2e-06,2e-06,True,False
-unreadable line,miss,length units,,,,,,2e-06,2e-06,,

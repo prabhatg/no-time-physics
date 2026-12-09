@@ -1,7 +1,0 @@
-# Two rates from the same local collision
-
-For the positive band of the homogeneous two-rail walk, cos ω = cos θ cos k. Write a,b = cos θ,sin θ and c,d = cos k,sin k. With h = sin ω > 0, differentiation of this dispersion gives hv = ad for the group velocity and hm = bc for the angle sensitivity at fixed k. From the two unit-circle identities it follows that h²(1−v²) = b². In the sector b>0 the signed mass-tag response is therefore m = cos k √(1−v²). At k=0 this is one. In a moving state with 0<cos k<1 the mass-tag response is smaller than the Lorentz factor √(1−v²), while an identity-phase tag on every front retains unit rate.
-
-The [Z3 queries](rates.smt2) prove the squared rate identity for all real inputs under the stated assumptions, exclude equality in the moving forward sector, and verify the rest limit. The satisfiable moving specimen checks the constraints admit a nontrivial state. [Lean](Rates.lean) checks a separate rational example with v²=1296/1921, m²=400/1921 and 1−v²=625/1921 (Lean reports propext). These are algebraic consequences of the dispersion and derivative formulas. The finite packet, interference readout, coupling mechanism, sampling event, and transfer from the independent calibration are covered by the experiment rather than the formal proof.
-
-Run `bash replay.sh` with Lean 4.19.0 and Z3 4.13.3 on the path, or the Z3 shared library available to Python.

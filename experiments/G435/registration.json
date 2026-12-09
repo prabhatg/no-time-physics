@@ -1,7 +1,0 @@
-{
-  "absolute_tolerance": 1e-06,
-  "availability": "every issuance counted; misses and exhausted records are unresolved",
-  "plot": "end_displacement",
-  "primary": "every channel within absolute tolerance on each returned record",
-  "selected_because": "T374 returned 12/36 issued trials. The largest magnitude rival error on population difference was -0.61796217, with candidate error +2.9143354e-16 at its own worst case. Check for an independently recorded material response to transients with the same final force."
-}

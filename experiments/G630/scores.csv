@@ -1,7 +1,0 @@
-case,purpose,observable,candidate,rival,measured,candidate_residual,rival_residual,candidate_limit,rival_limit,candidate_pass,rival_pass
-near transparent control,control,distance-duality ratio,1.0,1.0,1.0,0.0,0.0,2e-08,2e-08,True,True
-mid redshift clear,holdout,distance-duality ratio,1.0,1.0,1.0000000000000002,2.220446049250313e-16,2.220446049250313e-16,2e-08,2e-08,True,True
-matched screen,holdout,distance-duality ratio,1.0,1.161834242728283,1.161834242728283,0.16183424272828306,0.0,2e-08,2e-08,False,True
-early dust era,holdout,distance-duality ratio,1.0,1.0618365465453596,1.0618365465453599,0.06183654654535986,2.220446049250313e-16,2e-08,2e-08,False,True
-coasting-control epoch,control,distance-duality ratio,1.0,1.0,1.0000000000000002,2.220446049250313e-16,2.220446049250313e-16,2e-08,2e-08,True,True
-lost trigger,miss,distance-duality ratio,,,,,,2e-08,2e-08,,

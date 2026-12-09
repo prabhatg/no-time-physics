@@ -1,3 +1,0 @@
-# Exact source-moment checks
-
-Post-freeze supplement; these outcomes do not change the forecast, case counts or tolerance. Run `python3 check_moments.py` here with the Z3 shared library. The three negated hypotheses returned unsat in Z3 4.13.3.0. Under the prescribed four signed point masses, their sum and mass dipole vanish for arbitrary rotor coordinates, the quarter-turn xx−yy second moment is −4Wa²/c², and the half-turn moment is zero. These statements concern the imposed source positions and energy ledger. The solver does not establish the potential law, stress closure or the thermal origin of a mass change. The interface to libz3 follows the B217 coherent-echo supplement. No Lean verification is claimed.

@@ -1,5 +1,0 @@
-{
-  "tower": {"species":"87Sr","height_m":452.596,"height_sd_m":0.013,"shift_attounits":49337.8,"shift_sd_attounits":4.3,"geodesy_attounits":49337.1,"geodesy_sd_attounits":1.4,"paper_k":1.000014,"paper_k_sd":0.000091,"reference":"Takamoto et al., Nat. Photonics 14, 411 (2020), Eq. 1 and Table 1, MJD 58571–58577","doi":"10.1038/s41566-020-0619-8"},
-  "elevated_aluminum":{"species":"27Al+","height_change_m":0.33,"g_m_s2":9.80,"c_m_s":299792458,"observed":4.1,"sd":1.6,"unit":"1e-17 fractional frequency","reference":"Chou et al., Science 329, 1630 (2010), Eq. 2, Fig. 3 and accompanying before/after difference","doi":"10.1126/science.1192720","geodesy_uncertainty":"not stated for the 33 cm change; conditioned on reported value"},
-  "millimetre_strontium":{"species":"87Sr","paper_observed":-9.8,"paper_expected":-10.9,"sd":2.3,"reference_sd_upper":0.1,"unit":"1e-20 fractional frequency per mm along paper axis","reference":"Bothwell et al., Nature 602, 420 (2022), Fig. 3 and Extended Data Table 1, gradient after systematic corrections","doi":"10.1038/s41586-021-04349-7","g_m_s2":9.796,"pixel_um":6.04,"pixel_uncertainty_um":0.5}
-}

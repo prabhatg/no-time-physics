@@ -1,5 +1,0 @@
-# G384 pre-score forecast
-
-Use the G383 spring preparation. In adopted mechanical units the transverse-wave line density is 0.70+0.40n, speed sqrt(tension/density); no dispersion, impedance loss or group delay. Forecast the echo from the sum of one-way segment transit times doubled. Empty calibration at equal width and mark fixes alpha=L_empty/E_empty; apply unchanged on the loaded chain. Compare alpha E_loaded to independent solved endpoint coordinate L_loaded. Reject an individual length inference for signed error outside ±0.01. Also score what the count reader can guarantee to 0.01 about the apparent echo length alpha E itself; explicitly distinguish this coverage from conversion accuracy. Preserve failures and physical length/echo pairs. Look for two admissible returns at fixed preparation and mark with reversed ordering of length and round trip; report signed range at held-out widths.
-
-The frozen forecast table contains unrounded model readings to 14 significant digits for each funded route. The registered zero or alternative model is defined above. Controls and primary thresholds appear in protocol.md.

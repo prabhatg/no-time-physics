@@ -1,9 +1,0 @@
-{
-  "id": "T266",
-  "batch": 96,
-  "channel": 1,
-  "title": "Differential age of static relay clocks",
-  "units": "geometric time",
-  "system": "Gravity and astrophysical radial ranging",
-  "physics": "Use a static Schwarzschild exterior in geometric units, signature (−,+,+,+), with areal radii r=5+site and mass 0.65. A radial null leg contributes coordinate flight ∫dr/(1−2M/r); stationary clocks at home and each emitting relay accumulate the appropriate lapse times that flight. Sum switched relay ages and compare with home. Calibrate an independent static radial rod via ∫dr/sqrt(1−2M/r) to the furthest site; the home radar half-return is its lapse times one-way coordinate flight. Integrate the outward radial stretching coefficient 2M/r³ over absolute areal path. Check radial quadratures against primitives. Subtract the same flat configuration for clock delay, rod and radar. The rival sets mass to zero. Graph width, static supports, the mass, metric, local null law, and conversion G=c=1 are supplied. No stellar fit or dynamical field solve is performed."
-}

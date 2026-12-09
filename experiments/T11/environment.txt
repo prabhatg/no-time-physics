@@ -1,9 +1,0 @@
-Linux x86_64
-Python 3.12.16
-NumPy 2.3.5
-SciPy 1.17.0
-Matplotlib 3.10.8 (Agg, SVG)
-Z3 4.13.3.0 via libz3.so.4 (supplemental exact check only)
-OPENBLAS_NUM_THREADS=1
-Run: python run.py --out <output-dir>
-Optional formal replay: python formal_check.py

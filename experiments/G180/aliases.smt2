@@ -1,7 +1,0 @@
-(set-logic QF_NRA)
-(declare-const q Real)
-(declare-const d Real)
-(define-fun m1 () Real (/ (+ (- q d) (+ q d)) 2))
-(define-fun m2 () Real (/ (+ (* (- q d) (- q d)) (* (+ q d) (+ q d))) 2))
-(assert (or (distinct m1 q) (distinct (- m2 (* q q)) (* d d))))
-(check-sat)

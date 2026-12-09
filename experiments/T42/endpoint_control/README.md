@@ -1,7 +1,0 @@
-# How much can the receiving clock reveal about the mediator?
-
-Exchanging the left and right contact strengths preserves the full receiver population history, even though the mediator is occupied differently. This is an inverse check added after the primary T42 investigation. It compares two Hamiltonians with the same unordered contact strengths. The independently labelled contact calibrations in T42 distinguish them.
-
-For a launch at the source, let Ω² = g² + h² and use units with ℏ = 1. The receiver amplitude is gh[cos(Ωt)−1]/Ω². The mediator amplitude is −i(g/Ω)sin(Ωt). Interchanging g and h preserves the first expression at every t and changes the second. At t = π/(2Ω) the receiver probability was 0.2304 in both runs, while the mediator probabilities were **0.64** and **0.36**. At t = π/Ω both receiver probabilities reached 0.9216. The accumulated mediator residence divided by that external duration was **0.32** versus **0.18**. An endpoint population time series alone cannot identify that residence for this pair.
-
-The analytic predictor also covered equal contacts. An independently written complex ODE integrated the amplitudes together with the local occupation accumulator at 65 sample cuts for each device. All forecast comparisons for this supplementary control met the 2×10⁻¹² tolerance. The ODE uses Python with NumPy and SciPy. Run `bash replay.sh` in this directory. [Frozen specification](protocol.md) · [Direct readouts](readout.csv) · [Forecast](forecast.csv)
