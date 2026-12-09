@@ -1,7 +1,0 @@
-(set-logic QF_LRA)
-(declare-const a Real)(declare-const b Real)(declare-const c Real)(declare-const z Real)
-(assert (= (* 6 z) (+ (* 3 a) (* 2 b) c)))
-(assert (not (and (= (* 18 (- a z)) (+ (* 6 (- a b)) (* 3 (- a c))))
-                  (= (* 12 (- b z)) (+ (* 6 (- b a)) (* 2 (- b c))))
-                  (= (* 6 (- c z)) (+ (* 3 (- c a)) (* 2 (- c b)))))))
-(check-sat)

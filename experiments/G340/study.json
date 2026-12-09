@@ -1,9 +1,0 @@
-{
-  "id": "G340",
-  "batch": 101,
-  "channel": 2,
-  "title": "Potential difference across the guide",
-  "unit": "potential",
-  "group": "Charge transport, Gauss balance and electrical work",
-  "physics": "An excitation carries one unit of charge. A contact transfers it locally, then any outgoing carrier charge crosses one bond. Neutralizing fixed background cancels the initial site and carrier charges. Start at zero field, with zero external left boundary flux. The oriented flux on a crossed bond changes by −k times the signed displacement. An independent cumulative-charge evaluation checks Gauss balance on every finite-material trajectory. The external support pays the field work equal to the increment in half the squared link flux. The renewed comparison replaces a site from a reservoir: its field channel retains only transported carrier current, so it can omit the reservoir return current. Unit capacitance, prescribed motion and a one-dimensional electrostatic law are assumptions."
-}

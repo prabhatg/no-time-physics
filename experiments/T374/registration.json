@@ -1,7 +1,0 @@
-{
-  "absolute_tolerance": 1e-06,
-  "availability": "every issuance counted; misses and exhausted records are unresolved",
-  "plot": "population_difference",
-  "primary": "every channel within absolute tolerance on each returned record",
-  "selected_because": "T373 returned 12/36 issued trials. The largest magnitude rival error on echo inphase was +1.9834081, with candidate error -1.6653345e-16 at its own worst case. Change the generator axis during the second exposure to test whether matching scalar phase totals suffices."
-}

@@ -1,5 +1,0 @@
-(set-logic QF_UF)
-(declare-const l Bool)(declare-const e Bool)(declare-const r Bool)(declare-const n Bool)(declare-const m Bool)
-(define-fun P ((a Bool)(b Bool)(c Bool)) Bool (xor a b c))
-(assert (not (and (= (P l (not e) (not n)) (P l e n)) (= (P (not e) r (not m)) (P e r m)))))
-(check-sat)

@@ -1,7 +1,0 @@
-{
-  "sizes": [16,32,64], "replicas": 4096, "hydro_seed": 260881, "scaled_exposure": 0.4,
-  "sensor_n": 16, "sensor_site": 4, "sensor_steps": [64,256], "sensor_seed": 72612,
-  "positive_impulse": 2, "clock_cross_threshold": 0.05, "max_z": 5.5,
-  "max_conservation_error": 2e-10, "min_returned_detector_energy": 0.25,
-  "min_bath_energy_depletion": 0.03, "min_diffusion_z": 1.8, "max_diffusion_z": 2.2
-}

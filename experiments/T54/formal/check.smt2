@@ -1,8 +1,0 @@
-(set-logic QF_NRA)
-(declare-const c Real)
-(declare-const s Real)
-(declare-const x Real)
-(declare-const y Real)
-(assert (= (+ (* c c) (* s s)) 1))
-(assert (not (= (+ (* (- (* c x) (* s y)) (- (* c x) (* s y))) (* (+ (* s x) (* c y)) (+ (* s x) (* c y)))) (+ (* x x) (* y y)))))
-(check-sat)

@@ -1,9 +1,0 @@
-{
-  "id": "G352",
-  "batch": 105,
-  "channel": 4,
-  "title": "Purity after tracing out all addressed tags",
-  "unit": "purity",
-  "group": "Quantum interference with local tags that remember a visit",
-  "physics": "One branch of a path interferometer rotates a site tag about x through signed angle (direction)(0.42+0.69s), where s records a local exchange; the other branch leaves the tag in |0〉. Repeated visits act on the same tag. The branch overlap is the product over sites of cos(total signed angle/2). A fresh-tag control instead takes that product over individual encounters. The probe gains phase 0.17 times the summed difference of outgoing carrier and incoming site occupation. Read its overlap, contrast recovery, two analyzer probabilities and reduced purity. The tags are coherent ancillary qubits distinct from the measured exchange cells. Their pulse areas and Born readout are prescribed."
-}

@@ -1,7 +1,0 @@
-# G174 · Retarded signed flux from a local source on irregular wiring
-
-Run `bash replay.sh` from this directory with Python 3, NumPy, SciPy and Matplotlib. It regenerates [observations.csv](observations.csv) and [figure.svg](figure.svg). Read the [frozen protocol](protocol.md), [result](result.md) and [reference software](environment.txt).
-
-The signed response appears in impulses.csv for all propagation layers. Use bash radio-delay/replay.sh to check the independently sourced Galileo–Cassini comparison.
-
-The numerical tables contain 13 significant digits. The local graph growth and integer path lengths are deterministic. Cross-platform sparse evolution can differ near floating-point roundoff; compare integrated launch weights to 1e−9 absolute tolerance.

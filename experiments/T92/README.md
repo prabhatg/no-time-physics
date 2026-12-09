@@ -1,3 +1,0 @@
-# Reproduce T92
-
-Run `bash replay.sh` from this directory. It reads the [registered preparations](inputs/cases.json), evolves both particles and their clocks, applies the two-port instrument, checks probability and energy balance, and recreates [observations](observations.csv), [all first-click bins](arrival_bins.csv) and the [figure](figure.svg). The independent check uses a dense matrix exponential on a smaller open lattice. Analysis uses float64 and complex128, with checks and units specified in the [protocol](protocol.md). [Interpretation](result.md) · [Numerical environment](environment.txt)

@@ -1,3 +1,0 @@
-Python 3.12.16 with standard library only; deterministic. No seed or dependencies. Git and POSIX shell for reproduction.
-Z3 4.13.3 shared library via Python ctypes for the supplemental exact algebra.
-The additive first-event phase extension uses NumPy 2.3.5 and SciPy 1.17.0 for DOP853 integration. The original numerical comparisons still use the Python standard library.

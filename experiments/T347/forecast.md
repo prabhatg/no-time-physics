@@ -1,3 +1,0 @@
-# Prediction for T347
-
-On previously held accelerations independently predict the 0.095-lag clock; alternative transfers the 0.19-lag residual unchanged. Report both success probabilities and the per-path ratio when the initial error is nonzero. A positive ratio above one on a valid path counts against monotone improvement. Freeze the numerical cases in forecast.csv before invoking the independent evaluator. The candidate is expected to pass the individual 0.01 max Bloch error threshold on every returned path; the rival is expected to fail it on one or more. All failed cases and nulls retain their original score.

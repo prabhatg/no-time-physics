@@ -1,3 +1,0 @@
-# Prediction for G396
-
-Flat 1+1 null emission and return reach home at t2−x2 and t2+x2. Forecast half the home-clock round-trip. The independent direct-coordinate comparator is x2 from collision propagation; assuming the turning target remained at D supplies a competing fixed-mark rule. This spatial check uses supplied c and a known inertial home clock. Freeze the numerical cases in forecast.csv before invoking the independent evaluator. The candidate is expected to pass the individual 0.01 length units threshold on every returned path; the rival is expected to fail it on one or more. All failed cases and nulls retain their original score.

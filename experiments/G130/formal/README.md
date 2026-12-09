@@ -1,1 +1,0 @@
-Z3 excludes two distinct positions on the 12-link chain with equal difference modulo 13. Lean states the wait-cancellation identity. Shared across these five experiments. It certifies only this algebraic fragment.

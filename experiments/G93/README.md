@@ -1,9 +1,0 @@
-# G93 replay
-
-Run `bash replay.sh` from this directory. It verifies frozen inputs, reconstructs both T28 coin calibrations from the preserved raw bypass-reference measurements, predicts all modes again, and reruns the real-space packets into a temporary directory. It checks the forecasts, five generated data tables and SVG structure. NumPy and Matplotlib are the only external dependencies. [Environment](environment.txt) · [Result](G93_result.md) · [Protocol](G93_protocol.md)
-
-- `T28_bench.csv` and `T28_calibration.csv` are byte-for-byte copies of T28's independent primitive measurements and rate table. Their SHA-256 hashes are in `frozen_files.sha256`; the numerical checks use their recovered signed entries.
-- `forecast.py` reads those calibrated materials and generates `predictions.csv` without looking at packet outcomes. `packet.py` implements the local collision and shifts, centroid and coherent-projection readout. `run.py --out DIR` scores 19 settings at two widths.
-- [packets.csv](packets.csv) gives grid, packet width, fitted speed and phase, both theory comparisons, normalization and projection diagnostics. [trace.csv](trace.csv) gives centroid, norm, projected field and unwrapped phase at each sampled front. [refinement.csv](refinement.csv) is a compact table of the two materials' matched-speed settings.
-- [checks.csv](checks.csv) records the 229 frozen tests. [phase_sampling.csv](phase_sampling.csv) verifies in a post-score audit that sampling every five fronts agrees with every-front unwrapping. [Figure](G93_phase.svg) shows the finite-spacing difference and its refinement.
-- The periodic numerical grid is wide enough that the initial Gaussian tails near wraparound are negligible at the simulated horizon. The reference projection, coordinate grid, front number, phases and calibration branch are all supplied. Read the report for the distinction between comoving carrier phase and an internally read clock.

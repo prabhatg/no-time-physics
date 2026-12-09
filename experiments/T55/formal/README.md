@@ -1,1 +1,0 @@
-Complementary marker bins cancel the interference term. The identity assumes equally weighted ports. This is a shared batch control. Z3 checks the negated real identity; Lean source states an integer or natural-number counterpart. No physical model is certified.

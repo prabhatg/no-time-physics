@@ -1,1 +1,0 @@
-Short contact calibration comes from B47 G206, work-clock branch experiment history at commit `4231806`, file `short-records.json`. The SHA-256 in provider.txt pins the complete original bytes. The prediction code uses only the released and retained component energy fields. Zero B47 held-route records were imported.

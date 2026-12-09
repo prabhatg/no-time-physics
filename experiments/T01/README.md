@@ -1,5 +1,0 @@
-# Replay T01
-
-From a writable checkout or extracted experiment directory run `bash replay.sh`. Use Python 3.12.16, NumPy 2.3.5, SciPy 1.17.0, SymPy 1.14.0 and Matplotlib 3.10.8 for the archived reference environment. The runner verifies the preregistration, reruns both solvers, runs exact algebra and regenerates the figure. The default check compares all generated files to the recorded checksums. On a different floating-point platform use `bash replay.sh --numeric`: scientific tolerances, raw outputs and all frozen tests remain available. For figure details see `figure.py`.
-
-The local-scattering and scalar rules are compared to the specified laboratory-time input–output equations, with no observations supplied from a physical detector. Each probability in `joint.csv` is per original launch. `scores.csv` separately labels the probabilities conditioned on measuring a spin label with probability 1/2. `checks.csv` records convergence and invariance tests. `predictions.csv` retains the preregistered outcomes. No sampling noise was added.

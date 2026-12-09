@@ -1,5 +1,0 @@
-# T105 · Replay
-
-Run `bash replay.sh` inside this directory using Python 3, NumPy, SciPy and Matplotlib. The program regenerates observations.csv, checks.csv and figure.svg. The T106 and G170 replay scripts additionally regenerate their secondary tables. G170 checks the lower bound using a Z3 executable or shared library and checks the Lean theorem when a kernel is on PATH. All inputs and acceptance criteria are in [protocol.md](protocol.md). [result.md](result.md) explains the observation and limitations. Tests and figures refer to the provided simulated values in energy units.
-
-[ring.py](ring.py) implements the source-preparation and the multi-link kinetic and electric blocks. [color.py](color.py) contains the SU(3) invariant quadrature, local link gradients and U(1) reference from B28. [bench.py](bench.py) implements deterministic cases and independent checks. Krylov energies, cutoff shifts and algebraic residuals are numerical validation. The physical Hamiltonian, phase convention and compact ring are supplied. [Hamiltonian gauge benchmark](https://doi.org/10.1103/PhysRevD.11.395)

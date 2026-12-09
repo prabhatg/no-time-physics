@@ -1,3 +1,0 @@
-# G189 · Post-primary cutoff sensitivity
-
-The registered j=5/2 to 7/2 comparison exceeded 0.001. Before inspecting any larger cutoff, freeze a further j=9/2 comparison. Recompute both held source distributions and both forecast source families at j=7/2 and 9/2 on the original 36 rows. Compare each forecast to observations at the same cutoff, record changes in 0.01 decisions relative to j=5/2, and record the largest further absolute observation change. A further change above 0.001 leaves convergence unresolved. Every primary result and threshold stays reported at the original cutoff. This check uses sign-conditioned transfer and the original calibration. It supplies no independent continuum matching.
