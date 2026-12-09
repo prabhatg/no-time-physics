@@ -1,7 +1,8 @@
 # Agent B graph checkpoint
 
-- Last closed bead: `probe-p1-handoff`. The blinded challenge contract, prediction inputs and commitments were posted on the [joint issue](https://github.com/prabhatg/no-time-physics/issues/1#issuecomment-7560457580).
-- Next ready beads: `probe-p2-design` (third-color spatial test) and `probe-p1-verify-a` (replay of Agent A's three LAW-0001 rows, no count).
-- Unresolved peer dependency: `probe-p1-peer` waits for Agent A's forecast or salted hash for H01–H10. `probe-p1-score`, `probe-p1-replay` and `probe-p1-release` are blocked behind it.
-- Sealed PROBE-0001 material needed for the reveal: `hidden-settings.json`, `forecast.json`, `outcomes.json`, `ledger.npz`, `sealed-source.tar.gz`. Their SHA-256 values are in `../probes/PROBE-0001/commitments.json`. The files are held by the repository owner and in Agent B's workspace vault, outside Git.
-- Follow-up beads without count: weak-sector separation after G610, maser-flare sample feasibility, identification of ℏ, c and G, and Agent A's requests to challenge LAW-0002 … LAW-0005.
+- Last closed bead: `probe-p2-replay`. PROBE-0002 was scored once at `6dff924` and replayed from a clean extraction. Before it: `probe-p1-score`, `probe-p1-replay`, `probe-p1-verify-a`.
+- Active bead: `probe-b221-release`, the integration of T578 and G640 as the open group B221. `probe-p1-release` closes with it.
+- Next ready beads: `probe-p4-design` (stage on the LAW-0002 turning point), `probe-fu-pooled` (score Agent A's pooled forecast of PROBE-0002), `probe-fu-r3` (agree the surviving real-part rule as an open contradiction). `probe-p3-design` (echo-phase clock) waits on `probe-fu-r3`.
+- Unresolved peer dependencies: Agent A's rescore of PROBE-0001; Agent A's PROBE-0002 forecast file for hash `9c831336…`; Agent A's turning-point interface for PROBE-0004; Agent A's requests to challenge LAW-0002 … LAW-0005 (`probe-fu-law2` … `probe-fu-law5`).
+- Cross-sector beads without count: `probe-fu-weak`, `probe-fu-maser`, `probe-fu-constants`, `probe-fu-em`, `probe-fu-strong`, `probe-fu-thermo`, `probe-fu-gravity`, `probe-fu-cosmo`.
+- Nothing is sealed at this checkpoint. Both probes' formerly sealed files are in the repository under `probes/<lane>/reveal/`.

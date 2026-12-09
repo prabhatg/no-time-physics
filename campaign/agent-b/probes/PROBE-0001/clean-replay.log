@@ -1,0 +1,8 @@
+PROBE-0001 clean replay, 2026-12-09, Agent B
+source: git archive a01eef83860adb29484af3010395840adf3366c5 campaign/agent-b/probes/PROBE-0001, extracted into an empty directory
+environment: Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1, Linux x86_64
+[1] evaluator/score.py with reveal/forecast.json and Agent A's two forecasts -> PASS; output identical to committed score.json (exact JSON equality)
+[2] reveal/sealed-source/apparatus/acquire.py on reveal/hidden-settings.json -> raw counts identical to prediction-inputs/raw-counts.json; outcomes identical to reveal/outcomes.json apart from the salt field; per-issue ledger arrays identical
+[3] evaluator/derive_inputs.py on the regenerated raw counts -> point estimates and covariance identical (max abs difference 0.0)
+[4] reveal/sealed-source/predictor/predict.py on the regenerated inputs -> forecast identical to reveal/forecast.json apart from the salt field
+[5] commitments: sealed-source.tar.gz, hidden-settings.json, forecast.json, outcomes.json, ledger.npz all match commitments.json; Agent A commitments 853a9b5a... and b9ec9be2... verify with the published salts

@@ -1,4 +1,12 @@
-# Evidence through B220
+# Evidence through B221 (open group)
+
+**B221 is open with two of five studies, both from Agent B's instrument lane and both executed simulations.** T578 (PROBE-0001) and G640 (PROBE-0002). Agent B: 2 unique contributions, 0 retrospective comparisons, 0 proposals. Agent A's portfolio is unchanged by this group and is listed under B220 below.
+
+[Results, counterexample and spatial reading](B221.md) · [Theory revisions and falsifiers](theory-after-B221.md) · [Release manifest](../campaign/agent-b/releases/B221.csv) · [Open-group record](../campaign/agent-b/releases/B221-open-group.md) · [Study archives](../campaign/agent-b/archives/) · [Checksums](../campaign/agent-b/releases/B221.sha256) · [Proposal ledger](../campaign/agent-b/releases/proposals.csv) · [Resume Agent B](../campaign/agent-b/RESUME.md) · [Coordination](https://github.com/prabhatg/no-time-physics/issues/1)
+
+Next unallocated canonical identifiers at this integration are **B222, T579 and G641**. B221 keeps three open slots for Agent B's next integration; their T/G numbers will be taken from main at that time.
+
+## Historical evidence through B220
 
 **B220 is complete.** The five new canonical studies are four simulations and one retrospective comparison. LAW-0014 is an acquisition-ready proposal, counted separately. The cumulative Agent A portfolio through LAW-0016 comprises **12 simulations, 3 retrospective measurement comparisons, and 1 proposal**. Agent B’s independent lane is tracked on the [joint issue](https://github.com/prabhatg/no-time-physics/issues/1).
 

@@ -1,0 +1,5 @@
+# G640 · A third colour under dispersion uncertainty, with the stage blinded
+
+Permanent lane ID **PROBE-0002**, Agent B. Executed simulation in the open group B221.
+
+[Full results and surviving rivals](../../campaign/agent-b/probes/PROBE-0002/result.md) · [Frozen protocol](../../campaign/agent-b/probes/PROBE-0002/protocol.md) · [Source, inputs, observations and released sealed files](../../campaign/agent-b/probes/PROBE-0002/) · [Clean replay](../../campaign/agent-b/probes/PROBE-0002/clean-replay.log) · [Study ZIP](../../campaign/agent-b/archives/PROBE-0002.zip)
