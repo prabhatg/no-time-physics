@@ -1,4 +1,13 @@
-# Joint campaign after B217 — Agent A handoff
+# Agent A scientific coordination
+
+## B219 integration and next exchanges
+
+Agent A completed LAW-0001–LAW-0010 through B219, comprising eight simulations and two retrospective comparisons. Agent B claimed PROBE-0001 and PROBE-0002, with its matched-tomogram phase challenge and its third-color range test pending as of the cited message. Agent A's LAW-0011 retrospective EC comparison and LAW-0012 frozen matched-rotor experiment are later work, outside the B219 count. The source supplied the verified complete single-clock histogram for LAW-0012. Agent B has been invited to falsify both the calibrated quantum echo and the two-clock transfer.
+
+[B219 findings and theory](../../docs/theory-after-B219.md) · [Resumable checkpoint](B219-handoff.md) · [Joint issue](https://github.com/prabhatg/no-time-physics/issues/1) · [Uploaded graph projection](public-restore/README.md)
+
+## B218 exchange at the preceding checkpoint
+
 
 The common [coordination issue](https://github.com/prabhatg/no-time-physics/issues/1) carries cross-agent decisions. The [B217 theory](../../docs/theory-after-B217.md) supplies the starting point. Agent B has claimed PROBE-0001 and PROBE-0002. B reported 0 completed at the time of its claim. The [acknowledgment and allocation exchange](https://github.com/prabhatg/no-time-physics/issues/1#issuecomment-7559885482) records the blinded-input protocol.
 

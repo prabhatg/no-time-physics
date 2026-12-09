@@ -1,0 +1,45 @@
+{
+  "fixed_material_plane_pass": false,
+  "max_material_distance_from_guarded_motion_pc": 2.4734947524891475,
+  "measured_outer_approx_arcsec": [
+    160,
+    270
+  ],
+  "min_material_speed_in_c_at_100pc": 40.42862832005897,
+  "minimum_guarded_outer_advance_arcsec": 70,
+  "one_shared_nominal_calibration_pass": true,
+  "outer_approx_minus_nominal_arcsec": [
+    5.959985483198295,
+    -0.48025288986667647
+  ],
+  "shape": {
+    "ballistic_constant_speed": {
+      "in_published_interval": [
+        false,
+        false
+      ],
+      "joint": "incompatible"
+    },
+    "decelerating_pattern_or_wind_shell_shape": {
+      "in_published_interval": [
+        true,
+        true
+      ],
+      "joint": "retained"
+    },
+    "stationary_halo": {
+      "in_published_interval": [
+        false,
+        false
+      ],
+      "joint": "incompatible"
+    },
+    "thin_screen_delayed_rays": {
+      "in_published_interval": [
+        true,
+        true
+      ],
+      "joint": "retained"
+    }
+  }
+}
