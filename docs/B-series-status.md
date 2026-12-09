@@ -2,7 +2,7 @@
 
 B numbers identify five-experiment publication batches in this repository. A T or G number identifies an individual experiment, its protocol, its simulated readings and its archive. B1 grouped T27, G91, T28, G92 and G93. B2 grouped T29, G94, T30, G95 and T31. A forecast produced in T28 carried over to a different instrument in G93. Grouping the runs preserved both the shared prediction and the separate tests. [B1 results](B1_T27-G93.md) · [B1 forecast history](B1_T27-G93_history.md) · [B2 results](B2_T29-T31.md) · [B2 forecast history](B2_T29-T31_history.md)
 
-The B1–B67 checksum lists cover 335 distinct experiments, T27–T194 and G91–G257. The 170 earlier B1–B34 archive digests were rechecked at the B34 checkpoint. B35 onward includes a per-archive record of fresh extraction, history verification and output regeneration. From the repository root, `sha256sum --quiet -c docs/B*_checksums.sha256` checks the complete archive series. [First batch](B1_T27-G93.md) · [Latest batch](B67.md) · [Live index](evidence.md)
+The B1–B68 checksum lists cover 340 distinct experiments, T27–T197 and G91–G259. The 170 earlier B1–B34 archive digests were rechecked at the B34 checkpoint. B35 onward includes a per-archive record of fresh extraction, history verification and output regeneration. From the repository root, `sha256sum --quiet -c docs/B*_checksums.sha256` checks the complete archive series. [First batch](B1_T27-G93.md) · [Latest batch](B68.md) · [Live index](evidence.md)
 
 | Batches | Questions developed | Selected handoffs |
 |---|---|---|
@@ -45,6 +45,7 @@ The B1–B67 checksum lists cover 335 distinct experiments, T27–T194 and G91�
 | B65 | The same two contact records at five quantum readouts | [Results](B65.md) · [Replays](replay/B65.jsonl) |
 | B66 | Astronomical clocks and independent radial meters | [Results](B66.md) · [Replays](replay/B66.jsonl) |
 | B67 | Which local meter certifies a clock after main power runs out? | [Results](B67.md) · [Replays](replay/B67.jsonl) |
+| B68 | A return-triggered material latch and two paid spring readings | [Results](B68.md) · [Replays](replay/B68.jsonl) |
 
 ## Earlier labels that matter for continuity
 

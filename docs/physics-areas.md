@@ -1,5 +1,9 @@
 # Physics areas, measurements and supplied laws
 
+## B68 · A return-triggered material latch and two paid spring readings
+
+At 0.01 rad the two actual encoder readings recovered 16/32 individual phases. The fast-only and slow-only reductions recovered 4/32 and 14/32. An unavailable or deeply relaxed spring gives a broad interval; here a midpoint pass is an observed error, not a guaranteed certificate. [Evidence](B68.md)
+
 ## B67 · Separate clock power, a relaxing spring and a finite heat budget
 
 Adding the spring raises the number of certified phase components from 96 to 104 of 192. Both clocks are certified together on 50 of 96 settings, up from 48. All 192 intervals contain their readings, including those too wide for a point estimate. In a post-score witness, R086 and R094 have the same complete meter bins and preparation but rotor and doublet differences of 6.81269 and 2.51071 rad. Their release dwell times are 4.631 and 11.803 cycles. The residual spring position fell below one encoder bin in each. The 12-cycle preparation cap still bounds both durations. A correctly surveyed mount and the backup meter give valid intervals for all 96 held rod lengths and certify 64 within 0.01 rod pitch. Assuming the shorter mount on both fixtures covers 48/96 and yields 32 falsely confident midpoint predictions. This is a transfer between two calibrated spatial readings; a clock reading alone cannot identify which mount was installed. [Batch and assumptions](B67.md)

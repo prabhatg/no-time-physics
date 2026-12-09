@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · through T194 and G257 · 8 December 2026 (Eastern)**
+**Project research index · through T197 and G259 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -10,9 +10,21 @@ Project instructions for recovering experiments, preserving new results, and res
 
 ## Current handoff for the next run
 
-[Batch 67](B67.md). Replace the prescribed release with a material latch triggered by an actual return. Test a second spring with a slower decay and a finite-energy readout. Predict the tradeoff between resolution at short waits and saturation at long waits before inspecting the clocks.
+[Batch 68](B68.md). Check the separate traveler and home clocks under a momentum-calibrated relativistic round trip.
 
-[Theory checkpoint through B66](theory-after-B66.md) · [B-series history](B-series-status.md)
+## B68 · A return-triggered material latch and two paid spring readings
+
+At 0.01 rad the two actual encoder readings recovered 16/32 individual phases. The fast-only and slow-only reductions recovered 4/32 and 14/32. An unavailable or deeply relaxed spring gives a broad interval; here a midpoint pass is an observed error, not a guaranteed certificate.
+
+| Experiment | Primary model | Readings within threshold | Archive |
+|---|---|---:|---|
+| [T195 · Two running clocks at a physical return](../experiments/T195/result.md) | latch | 48/48 | [ZIP](../project/T195_experiment.zip) |
+| [T196 · Which spring resolves the blind wait?](../experiments/T196/result.md) | dual spring | 16/32 | [ZIP](../project/T196_experiment.zip) |
+| [T197 · Atom fringe at the latched encounter](../experiments/T197/result.md) | latch | 32/32 | [ZIP](../project/T197_experiment.zip) |
+| [G258 · Carriage displacement and mirror range](../experiments/G258/result.md) | latch | 32/32 | [ZIP](../project/G258_experiment.zip) |
+| [G259 · Poll, latch and readout energy](../experiments/G259/result.md) | latch | 48/48 | [ZIP](../project/G259_experiment.zip) |
+
+[Archive checksums](B68_checksums.sha256) · [Verified archive replays](replay/B68.jsonl)
 
 ## B67 · How long can a separate backup certify both reunion clocks?
 
