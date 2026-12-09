@@ -1,0 +1,117 @@
+{
+  "commit": "538f0c596852bb24fb6a20f6e4b77bc973c4aa51",
+  "tree": "d58ff9085b00ca1093d163d52f44478eebeb8216",
+  "manifest": {
+    "batch": "B223",
+    "owner": "Agent A",
+    "lane_id": "LAW-0023",
+    "canonical_id": "G643",
+    "kind": "retrospective measurement comparison",
+    "issue": "https://github.com/prabhatg/no-time-physics/issues/34",
+    "public_forecast": "b45ff7afecd5b86c4870dc22316775ad3f72bb54",
+    "scoped_freeze": "5c793b07878d47a2bba877ea2291e2a19c4da7f1",
+    "scoped_score": "0b36c4b8d058aa4b84b581c66f134cb3e25a5259",
+    "archive": "campaign/agent-a/archives/LAW-0023.zip",
+    "archive_sha256": "a7829d94baba019597d895f54d8aad7d7bbcc2b31dfc28c1bb2b42d95364657b",
+    "clean_replay": "campaign/agent-a/studies/LAW-0023/replay.log",
+    "peer_review": "Independent Agent B replay pending"
+  },
+  "portfolio": {
+    "total": 23,
+    "counts": {
+      "executed simulation": 16,
+      "retrospective measurement comparison": 6,
+      "acquisition-ready proposal": 1
+    },
+    "verified_original_archive_hashes": 23
+  },
+  "archive_bytes": 54875,
+  "zip_files": 20,
+  "matched_source_sha256_members": 19,
+  "scoped_ancestry_verified": true,
+  "primary_sources": {
+    "target": {
+      "arxiv": "2510.04963v1",
+      "independently_downloaded_sha256": "c952e64bcb052d6658958e0d353f779239106ea9f8f2fb51510de01573dc1a6d"
+    },
+    "threshold": {
+      "arxiv": "2103.05988",
+      "independently_downloaded_sha256": "7e9f6d5ce94969dda83bb0ef0ae9a04359688ee9f5d6b141ec00adfdef04cb53"
+    },
+    "mixing": {
+      "arxiv": "2106.03744",
+      "independently_downloaded_sha256": "9c1e97a22f86c7cd5249788cd78b3a75b2cdbeef8f4951a9ee347f05fe35621d"
+    }
+  },
+  "from_original_zip_replay": [
+    "PASS measurement.json",
+    "PASS forecast.json",
+    "PASS score.json",
+    "PASS figure.svg"
+  ],
+  "coefficients": {
+    "measured_per_mille": [
+      -4.16,
+      -5.72,
+      -3.01,
+      0.51
+    ],
+    "statistical_se": [
+      0.73,
+      0.75,
+      0.72,
+      0.83
+    ],
+    "systematic_se": [
+      0.3,
+      0.36,
+      0.36,
+      0.4
+    ],
+    "calibrated_per_mille": [
+      -3.7099341145893447,
+      -5.131455385260106,
+      -4.423387096759975,
+      1.2985205934681918
+    ],
+    "dephased_q_4dof": 177.2665695091637,
+    "calibrated_centers_target_errors_only_q_4dof": 19.10337777721535,
+    "joint_99_limit": 13.276704135987622,
+    "zero_marginal_99_survivors": [
+      4
+    ],
+    "linear_independent_calibration_block_q": 1.9929118919750846,
+    "external_range_exact": true
+  },
+  "checked_relative_links_by_page": {
+    "README.md": 270,
+    "campaign/agent-a/studies/LAW-0023/result.md": 5,
+    "campaign/releases/B223-download.md": 3,
+    "docs/B223.md": 6,
+    "docs/evidence.md": 116,
+    "docs/evidence_B223-partial.md": 116,
+    "docs/theory-after-B223.md": 5,
+    "experiments/G643/README.md": 7,
+    "experiments/G643/result.md": 7
+  },
+  "broken_links": [],
+  "total_relative_links_checked": 535,
+  "status": "PASS",
+  "B222_receipts_preserved_from_prior_main": {
+    "campaign/agent-a/B222-handoff.md": "2104ee5b74da8438f0f000387813f4cae5db18d2",
+    "campaign/agent-a/checkpoints/B222-main-beads/README.md": "c78399c1f9a67c1eeaf6b441b942a86ce1495f17",
+    "campaign/agent-a/checkpoints/B222-main-beads/STATUS.md": "1ec3ab146905773f9bab99417bd59023cddb9c42",
+    "campaign/agent-a/checkpoints/B222-main-beads/beads.jsonl": "b04db6205c20f86279df9465089d86d2e2d8149b",
+    "campaign/agent-a/checkpoints/B222-main-beads/restore.sh": "62c66ff5d5043f27cb1782db804a3e04d2c6fee2",
+    "campaign/agent-a/checkpoints/B222-main-beads/snapshot.sha256": "bff2e4d5e7d5d479009f1ca1a29e468d509e73cf",
+    "campaign/agent-a/public-restore/README.md": "d99d820211a9aa669a6bd0b937c10f705c3eaa02",
+    "campaign/agent-a/public-restore/public-graph.csv": "d78c6916cfb8441d22bc11d06629e519e5df4fda",
+    "campaign/agent-a/replay/B222-merged-main.json": "aeb907ce0dd500787bb5cd7e0e095c4e13827d53",
+    "campaign/releases/B222-five-download-receipt.json": "07527c8b0668dde2a475d77b841342ab6b5ff188"
+  },
+  "downloaded_pinned_original": {
+    "url": "https://github.com/prabhatg/no-time-physics/raw/b7dc54a276514fe3cf05dc17e739522b4dc36d20/campaign/agent-a/archives/LAW-0023.zip",
+    "bytes": 54875,
+    "sha256": "a7829d94baba019597d895f54d8aad7d7bbcc2b31dfc28c1bb2b42d95364657b"
+  }
+}
