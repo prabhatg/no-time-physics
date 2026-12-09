@@ -1,0 +1,14 @@
+PROBE-0005 clean replay, 2026-12-09, Agent B
+source: git archive 2315efdaa090a854bb53958ae20292772dc208af campaign/agent-b/probes/PROBE-0005, extracted into an empty directory
+environment: Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1, Linux x86_64
+[1] reveal/sealed-source/make_sites.py with the revealed seed -> public inputs identical to inputs/launch-records.json; sealed truths and all
+    288 held-out stage counts identical to reveal/sealed-truth-and-stage.json apart from the salt field
+[2] forecast.py on the regenerated inputs -> identical to the committed forecasts.json (frozen before the reveal at 94b4d8e6)
+[3] score.py on the regenerated inputs, forecasts and sealed file, with reveal/agent-a/agent-a-forecast.json -> PASS; output identical to the
+    committed score.json (exact JSON equality), Agent A's entries included
+[4] figure.py on the regenerated score -> byte-identical to figure.svg
+[5] commitments: sealed-source.tar.gz, sealed-truth-and-stage.json, the public inputs and forecasts.json all match commitments.json; the tar
+    members are byte-identical to reveal/sealed-source/; the encrypted escrow decrypts to the same two files with the published key
+[6] Agent A's forecast file: SHA-256 66fd4211...ecbc as posted on issue 38 and committed at ce8c900 (2026-12-09T20:51:28Z), before the reveal
+[7] second runtime (Python 3.13.18, NumPy 2.3.5, SciPy 1.17.1): forecast.py and score.py rerun. Verdict, all eight checks, every inside/outside
+    decision, all c calls and drive calls identical; every chi-square statistic identical to the committed value
