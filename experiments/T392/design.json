@@ -1,0 +1,17 @@
+{
+  "candidate": "retains the noncommuting amplitudes of the same marker",
+  "controls": "Includes zero-contact or zero-tag response, a positive drive, or path-order or sign reversal, plus one budget test of each failure channel.",
+  "identifier": "T392",
+  "kind": "marker_phase",
+  "meaning": "Changing only the order or initial detector polarization reverses the clock fringe. Magnitude-only visibility cannot carry this sign.",
+  "method": "The hidden evaluator constructs the full path \u00d7 marker density operator, exponentiates a controlled Hamiltonian at every contact and applies a terminal Born effect. An eigensystem check recomputes the four-state propagator. The forecast reduces the retained detector to a unit quaternion and Bloch vector and computes the required moment.",
+  "overturn": "the wrong sign on one of the reversed XY/YX clock paths with both contacts resolved",
+  "physics": "The measured clock is an interferometer with one bypass arm and one arm that drives a finite two-state material marker. Both begin uncorrelated. The material is retained through the ordered contacts and the clock arms reunite. This defines an effective quantum event rule with explicit detector memory. B145 partial measurements calibrated outcome probabilities but left conditional phase backaction open.",
+  "question": "Can one-contact complex overlaps predict the sign of a clock fringe on reversed noncommuting marker paths?",
+  "rival": "assigns independent markers, multiplying the individual complex overlaps on both paths",
+  "scales": "The path and marker Hilbert spaces, coherent initial arm splitter, contact order and areas, gate axes, \u210f=1, recombination phase and marker energy gap are supplied. The branch-level geometry has no metric distance. c and G do not enter.",
+  "sensor": "The output is the Ramsey Y-port imbalance. One-axis contact scans and \u00b1z marker preparations are calibrated independently of the final quadrature.",
+  "title": "Signed fringe from ordered detector rotation axes",
+  "tolerance": 0.01,
+  "unit": "polarization"
+}

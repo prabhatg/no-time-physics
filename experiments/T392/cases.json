@@ -1,0 +1,146 @@
+[
+  {
+    "case": "single-X",
+    "contacts": [
+      [
+        "X",
+        1.3
+      ]
+    ],
+    "memory_slots": 1,
+    "pair_X": 0,
+    "return_budget": 16,
+    "site_Z": 1
+  },
+  {
+    "case": "XY",
+    "contacts": [
+      [
+        "X",
+        1.3
+      ],
+      [
+        "Y",
+        1.8
+      ]
+    ],
+    "memory_slots": 1,
+    "pair_X": 0,
+    "return_budget": 16,
+    "site_Z": 1
+  },
+  {
+    "case": "YX",
+    "contacts": [
+      [
+        "Y",
+        1.8
+      ],
+      [
+        "X",
+        1.3
+      ]
+    ],
+    "memory_slots": 1,
+    "pair_X": 0,
+    "return_budget": 16,
+    "site_Z": 1
+  },
+  {
+    "case": "inverted-XY",
+    "contacts": [
+      [
+        "X",
+        1.3
+      ],
+      [
+        "Y",
+        1.8
+      ]
+    ],
+    "memory_slots": 1,
+    "pair_X": 0,
+    "return_budget": 16,
+    "site_Z": -1
+  },
+  {
+    "case": "mixed-XY",
+    "contacts": [
+      [
+        "X",
+        1.3
+      ],
+      [
+        "Y",
+        1.8
+      ]
+    ],
+    "memory_slots": 1,
+    "pair_X": 0,
+    "return_budget": 16,
+    "site_Z": 0
+  },
+  {
+    "case": "mixed-coherent",
+    "contacts": [
+      [
+        "Y",
+        1.9
+      ],
+      [
+        "X",
+        1.8
+      ],
+      [
+        "Y",
+        -0.6
+      ]
+    ],
+    "memory_slots": 1,
+    "pair_X": 0,
+    "return_budget": 16,
+    "site_Z": 0.6
+  },
+  {
+    "case": "finite-return",
+    "contacts": [
+      [
+        "Y",
+        1.9
+      ],
+      [
+        "X",
+        1.8
+      ],
+      [
+        "Y",
+        -0.6
+      ]
+    ],
+    "memory_slots": 1,
+    "pair_X": 0,
+    "return_budget": 0,
+    "site_Z": 0.6
+  },
+  {
+    "case": "finite-recorder",
+    "contacts": [
+      [
+        "Y",
+        1.9
+      ],
+      [
+        "X",
+        1.8
+      ],
+      [
+        "Y",
+        -0.6
+      ]
+    ],
+    "memory_slots": 0,
+    "pair_X": 0,
+    "return_budget": 16,
+    "site_Z": 0.6
+  }
+]

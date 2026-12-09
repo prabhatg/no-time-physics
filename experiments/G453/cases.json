@@ -1,0 +1,129 @@
+[
+  {
+    "case": "no-write",
+    "contacts": [],
+    "marker_analyzer": "Z",
+    "memory_slots": 1,
+    "pair_X": 0,
+    "return_budget": 16,
+    "site_Z": 1
+  },
+  {
+    "case": "written-Z",
+    "contacts": [
+      [
+        "X",
+        2.1
+      ]
+    ],
+    "marker_analyzer": "Z",
+    "memory_slots": 1,
+    "pair_X": 0,
+    "return_budget": 16,
+    "site_Z": 1
+  },
+  {
+    "case": "written-Y",
+    "contacts": [
+      [
+        "X",
+        2.1
+      ]
+    ],
+    "marker_analyzer": "Y",
+    "memory_slots": 1,
+    "pair_X": 0,
+    "return_budget": 16,
+    "site_Z": 1
+  },
+  {
+    "case": "phase-erase",
+    "contacts": [
+      [
+        "Y",
+        1.8
+      ],
+      [
+        "X",
+        1.4
+      ]
+    ],
+    "marker_analyzer": "X",
+    "memory_slots": 1,
+    "pair_X": 0,
+    "return_budget": 16,
+    "site_Z": 1
+  },
+  {
+    "case": "reverse",
+    "contacts": [
+      [
+        "X",
+        1.9
+      ],
+      [
+        "Y",
+        1.8
+      ]
+    ],
+    "marker_analyzer": "Y",
+    "memory_slots": 1,
+    "pair_X": 0,
+    "return_budget": 16,
+    "site_Z": -1
+  },
+  {
+    "case": "unwritten",
+    "contacts": [
+      [
+        "X",
+        2.1
+      ],
+      [
+        "X",
+        -2.1
+      ]
+    ],
+    "marker_analyzer": "Z",
+    "memory_slots": 1,
+    "pair_X": 0,
+    "return_budget": 16,
+    "site_Z": 1
+  },
+  {
+    "case": "finite-return",
+    "contacts": [
+      [
+        "X",
+        2.1
+      ],
+      [
+        "X",
+        -2.1
+      ]
+    ],
+    "marker_analyzer": "Z",
+    "memory_slots": 1,
+    "pair_X": 0,
+    "return_budget": 0,
+    "site_Z": 1
+  },
+  {
+    "case": "finite-recorder",
+    "contacts": [
+      [
+        "X",
+        2.1
+      ],
+      [
+        "X",
+        -2.1
+      ]
+    ],
+    "marker_analyzer": "Z",
+    "memory_slots": 0,
+    "pair_X": 0,
+    "return_budget": 16,
+    "site_Z": 1
+  }
+]

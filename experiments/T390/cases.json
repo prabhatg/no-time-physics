@@ -1,0 +1,125 @@
+[
+  {
+    "case": "empty",
+    "contacts": [],
+    "memory_slots": 1,
+    "pair_X": 0.35,
+    "return_budget": 16,
+    "signed_current": 0.72,
+    "site_Z": 0.1
+  },
+  {
+    "case": "matched-A",
+    "contacts": [
+      [
+        "Y",
+        1.4
+      ]
+    ],
+    "memory_slots": 1,
+    "pair_X": 0.35,
+    "return_budget": 16,
+    "signed_current": 0.72,
+    "site_Z": 0.1
+  },
+  {
+    "case": "matched-B",
+    "contacts": [
+      [
+        "Y",
+        1.4
+      ]
+    ],
+    "memory_slots": 1,
+    "pair_X": 0.35,
+    "return_budget": 16,
+    "signed_current": -0.72,
+    "site_Z": 0.1
+  },
+  {
+    "case": "reversed-A",
+    "contacts": [
+      [
+        "Y",
+        -1.4
+      ]
+    ],
+    "memory_slots": 1,
+    "pair_X": 0.35,
+    "return_budget": 16,
+    "signed_current": 0.72,
+    "site_Z": 0.1
+  },
+  {
+    "case": "crossed-A",
+    "contacts": [
+      [
+        "Z",
+        0.9
+      ],
+      [
+        "X",
+        1.5
+      ]
+    ],
+    "memory_slots": 1,
+    "pair_X": 0.35,
+    "return_budget": 16,
+    "signed_current": 0.72,
+    "site_Z": 0.1
+  },
+  {
+    "case": "crossed-B",
+    "contacts": [
+      [
+        "Z",
+        0.9
+      ],
+      [
+        "X",
+        1.5
+      ]
+    ],
+    "memory_slots": 1,
+    "pair_X": 0.35,
+    "return_budget": 16,
+    "signed_current": -0.72,
+    "site_Z": 0.1
+  },
+  {
+    "case": "finite-return",
+    "contacts": [
+      [
+        "Z",
+        0.9
+      ],
+      [
+        "X",
+        1.5
+      ]
+    ],
+    "memory_slots": 1,
+    "pair_X": 0.35,
+    "return_budget": 0,
+    "signed_current": -0.72,
+    "site_Z": 0.1
+  },
+  {
+    "case": "finite-recorder",
+    "contacts": [
+      [
+        "Z",
+        0.9
+      ],
+      [
+        "X",
+        1.5
+      ]
+    ],
+    "memory_slots": 0,
+    "pair_X": 0.35,
+    "return_budget": 16,
+    "signed_current": -0.72,
+    "site_Z": 0.1
+  }
+]

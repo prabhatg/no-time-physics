@@ -1,0 +1,137 @@
+[
+  {
+    "case": "quiet",
+    "contacts": [],
+    "memory_slots": 1,
+    "pair_X": 0,
+    "return_budget": 16,
+    "site_Z": 1
+  },
+  {
+    "case": "one-tag",
+    "contacts": [
+      [
+        "X",
+        1.8
+      ]
+    ],
+    "memory_slots": 1,
+    "pair_X": 0,
+    "return_budget": 16,
+    "site_Z": 1
+  },
+  {
+    "case": "echo",
+    "contacts": [
+      [
+        "X",
+        1.8
+      ],
+      [
+        "X",
+        -1.8
+      ]
+    ],
+    "memory_slots": 1,
+    "pair_X": 0,
+    "return_budget": 16,
+    "site_Z": 1
+  },
+  {
+    "case": "same-sign",
+    "contacts": [
+      [
+        "X",
+        1.8
+      ],
+      [
+        "X",
+        1.8
+      ]
+    ],
+    "memory_slots": 1,
+    "pair_X": 0,
+    "return_budget": 16,
+    "site_Z": 1
+  },
+  {
+    "case": "partial-echo",
+    "contacts": [
+      [
+        "X",
+        1.8
+      ],
+      [
+        "X",
+        -0.8
+      ]
+    ],
+    "memory_slots": 1,
+    "pair_X": 0,
+    "return_budget": 16,
+    "site_Z": 0.4
+  },
+  {
+    "case": "three-tags",
+    "contacts": [
+      [
+        "X",
+        1
+      ],
+      [
+        "X",
+        1
+      ],
+      [
+        "X",
+        -2
+      ]
+    ],
+    "memory_slots": 1,
+    "pair_X": 0,
+    "return_budget": 16,
+    "site_Z": 1
+  },
+  {
+    "case": "finite-return",
+    "contacts": [
+      [
+        "X",
+        1
+      ],
+      [
+        "X",
+        1
+      ],
+      [
+        "X",
+        -2
+      ]
+    ],
+    "memory_slots": 1,
+    "pair_X": 0,
+    "return_budget": 0,
+    "site_Z": 1
+  },
+  {
+    "case": "finite-recorder",
+    "contacts": [
+      [
+        "X",
+        1
+      ],
+      [
+        "X",
+        1
+      ],
+      [
+        "X",
+        -2
+      ]
+    ],
+    "memory_slots": 0,
+    "pair_X": 0,
+    "return_budget": 16,
+    "site_Z": 1
+  }
+]

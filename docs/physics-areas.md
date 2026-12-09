@@ -1,4 +1,4 @@
-# Physics areas through B145
+# Physics areas through B146
 
 The entries describe conditional deductions and simulated measurements. Each linked batch names its observable, admissible instruments, conditions for failure and data sources. The cross-sector program tests whether the same local interaction supplies multiple instrument readings.
 
@@ -24,5 +24,7 @@ The entries describe conditional deductions and simulated measurements. Each lin
 | [B144](B144.md) | Independent distance and curvature | Two equal-delay endpoints span 1.59051513 marks. Three local weights recover N″/N within 6.89e−7. | Marked rail, central accelerometer and redshifted weighing. | 1+1 static metric, material supports, calibrated rail spacing and optical transport. | Affine optical scale fails; gradient of raw weights alone is not curvature. |
 | [B145](B145.md) | Quantum matter and measurement | Same X and site Z with opposite hidden current forces at least 0.309734 occupation error for one preparation | Hopping angle from one site-transfer probability; pair X from a separate analyzer | Two-site Hilbert space, Hamiltonian, Born readout, partial-measurement Kraus operators and ℏ=1 | Site marginals plus one real bond witness fail on complex preparations |
 | [B145](B145.md) | Electromagnetism and clock order | Reversing two noncommuting signed contacts changes a Ramsey reading by up to 0.565639 | Hop angle; separate Stark reference | Supplied pulse order, signed pulse areas and reference axis | Sorting contact totals by axis fails |
+| [B146](B146.md) | Quantum matter and measurement | Two-site signed current restores Ramsey quadrature to below 6e-17 on six returns; joint clock/marker frequencies differ from products by 0.087631 | Independent quadrature, one-hop probability and analyzer axes | Known quantum channels, Born rule, closed two- or four-state system and ℏ=1 | Real pair witness insufficient; independent final marginal product fails |
+| [B146](B146.md) | Thermodynamics and many-body physics | Coherent write and unwrite change the predicted final marker energy by up to 0.384756 relative to repeated projection | Marker gap and one-write hopping probability | One retained two-state material, controlled contacts, isolated reversible evolution | Reading or renewing the marker at each contact fails on held-out records |
 
 [Earlier physics-area ledger through B137](physics-areas_B137.md) · [Historical provenance](B137-publication-recovery.md)

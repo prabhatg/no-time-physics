@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**B145 · Which material records predict a charged quantum clock?.** The current series covers T370–T389 and G433–G452. [Results and original downloads](docs/B145.md) · [Evidence and clean replays](docs/evidence.md) · [Theory checkpoint](docs/theory-after-B145.md) · [Assumption ledger](docs/physics-areas.md)
+**B146 · Measuring the missing current and retaining a quantum detector.** The current series covers T370–T392 and G433–G454. [Results and original downloads](docs/B146.md) · [Evidence and clean replays](docs/evidence.md) · [Theory checkpoint](docs/theory-after-B146.md) · [Assumption ledger](docs/physics-areas.md)
 
 **B137 · T369 and G432.** All five published-measurement comparisons have independent recalculations. The largest candidate discrepancy is 1.39 combined standard uncertainties. The 95 original archives from B118–B136 replayed. The five original B137 archives remain outstanding. [Live evidence](docs/evidence.md) · [Theory and next test](docs/theory-after-B137.md) · [Download the available evidence](project/B118-B137-reproducible-evidence.zip) · [SHA-256](docs/B118-B137-reproducible-evidence.sha256)
 

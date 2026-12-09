@@ -1,0 +1,10 @@
+{
+  "calibration_preparation": "localized 01 (site Z=1), one positive X contact, opposite site counted; 0<angle<pi/2; ideal moment. Site and pair analyzers use eigenvalue \u00b11 standards.",
+  "marker_calibration": "Same 0.37-radian contact pulse on independently initialized target excitation; separate gap spectroscopy standard 1.7 energy units. All rival processes have the same one-contact action.",
+  "marker_gap": 1.7,
+  "one_contact_transfer_probability": 0.13076572063520606,
+  "phase_convention": "radians. n=(|01>,|10>); Pauli Y upper off-diagonal -i. Ramsey reads terminal +Y expectation.",
+  "reference_area": 1.0,
+  "stark_angle_per_area": 0.53,
+  "stark_calibration": "0.53 radians per area supplied by separate Stark reference. Qubit transverse angle inferred from single-contact population."
+}
