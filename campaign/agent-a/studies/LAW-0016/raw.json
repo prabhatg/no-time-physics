@@ -1,0 +1,299 @@
+{
+  "detuned_off": {
+    "terminal_counts_A_B_escapeA_escapeB": [
+      11380,
+      150394,
+      38036,
+      100190
+    ],
+    "tomography_plus_minus_empty": [
+      2550839,
+      6072081,
+      7377080
+    ],
+    "nominal_terminal_probabilities": [
+      0.03811809550700596,
+      0.5008929516817845,
+      0.12706031835668657,
+      0.33392863445452303
+    ],
+    "nominal_tomography_probabilities": [
+      0.15938658101860018,
+      0.3796244661701902,
+      0.4609889528112097
+    ],
+    "integrated_energy_ledger": {
+      "measurement_work_in": 0.0,
+      "reservoirA_energy_out": 2.6823844986411594,
+      "reservoirB_energy_out": 6.605160060706595,
+      "stored_terminal_energy": 10.71245544065224,
+      "initial_energy": 20,
+      "balance": -7.105427357601002e-15
+    },
+    "missed": 0
+  },
+  "detuned_mid": {
+    "terminal_counts_A_B_escapeA_escapeB": [
+      20487,
+      126663,
+      68341,
+      84509
+    ],
+    "tomography_plus_minus_empty": [
+      3217575,
+      4635506,
+      8146919
+    ],
+    "nominal_terminal_probabilities": [
+      0.06818181818181818,
+      0.4227272727272728,
+      0.2272727272727273,
+      0.2818181818181818
+    ],
+    "nominal_tomography_probabilities": [
+      0.2011363636363636,
+      0.28977272727272724,
+      0.5090909090909091
+    ],
+    "integrated_energy_ledger": {
+      "measurement_work_in": 0.915909090909091,
+      "reservoirA_energy_out": 5.30681818181818,
+      "reservoirB_energy_out": 5.606818181818181,
+      "stored_terminal_energy": 10.002272727272725,
+      "initial_energy": 20,
+      "balance": -5.329070518200751e-15
+    },
+    "missed": 0
+  },
+  "detuned_strong": {
+    "terminal_counts_A_B_escapeA_escapeB": [
+      5840,
+      164951,
+      19724,
+      109485
+    ],
+    "tomography_plus_minus_empty": [
+      4527067,
+      4568596,
+      6904337
+    ],
+    "nominal_terminal_probabilities": [
+      0.019711373759856186,
+      0.5487504282243739,
+      0.06570457919952062,
+      0.36583361881624926
+    ],
+    "nominal_tomography_probabilities": [
+      0.2829778552274298,
+      0.2854839467568003,
+      0.43153819801577004
+    ],
+    "integrated_energy_ledger": {
+      "measurement_work_in": 0.33414553724939045,
+      "reservoirA_energy_out": 1.5727330815728773,
+      "reservoirB_energy_out": 7.315837012481861,
+      "stored_terminal_energy": 11.445575443194654,
+      "initial_energy": 20,
+      "balance": 6.661338147750939e-16
+    },
+    "missed": 0
+  },
+  "resonant_off": {
+    "terminal_counts_A_B_escapeA_escapeB": [
+      43105,
+      68245,
+      143157,
+      45493
+    ],
+    "tomography_plus_minus_empty": [
+      2965751,
+      2965927,
+      10068322
+    ],
+    "nominal_terminal_probabilities": [
+      0.14336917562724016,
+      0.22724014336917564,
+      0.4778972520908005,
+      0.15149342891278378
+    ],
+    "nominal_tomography_probabilities": [
+      0.18530465949820782,
+      0.18530465949820782,
+      0.6293906810035843
+    ],
+    "integrated_energy_ledger": {
+      "measurement_work_in": 0.0,
+      "reservoirA_energy_out": 9.557945041816009,
+      "reservoirB_energy_out": 3.0298685782556745,
+      "stored_terminal_energy": 7.412186379928315,
+      "initial_energy": 20,
+      "balance": -3.552713678800501e-15
+    },
+    "missed": 0
+  },
+  "resonant_mid": {
+    "terminal_counts_A_B_escapeA_escapeB": [
+      29384,
+      104518,
+      96456,
+      69642
+    ],
+    "tomography_plus_minus_empty": [
+      3562380,
+      3560618,
+      8877002
+    ],
+    "nominal_terminal_probabilities": [
+      0.09677419354838711,
+      0.34838709677419355,
+      0.32258064516129037,
+      0.23225806451612904
+    ],
+    "nominal_tomography_probabilities": [
+      0.22258064516129025,
+      0.22258064516129025,
+      0.5548387096774194
+    ],
+    "integrated_energy_ledger": {
+      "measurement_work_in": 1.1102230246251565e-15,
+      "reservoirA_energy_out": 6.451612903225805,
+      "reservoirB_energy_out": 4.64516129032258,
+      "stored_terminal_energy": 8.903225806451612,
+      "initial_energy": 20,
+      "balance": -4.6629367034256575e-15
+    },
+    "missed": 0
+  },
+  "resonant_strong": {
+    "terminal_counts_A_B_escapeA_escapeB": [
+      6012,
+      164486,
+      19946,
+      109556
+    ],
+    "tomography_plus_minus_empty": [
+      4545342,
+      4546446,
+      6908212
+    ],
+    "nominal_terminal_probabilities": [
+      0.0198774225608746,
+      0.548318701341726,
+      0.06625807520291534,
+      0.365545800894484
+    ],
+    "nominal_tomography_probabilities": [
+      0.2840980619513003,
+      0.2840980619513003,
+      0.43180387609739945
+    ],
+    "integrated_energy_ledger": {
+      "measurement_work_in": 0.0,
+      "reservoirA_energy_out": 1.3251615040583067,
+      "reservoirB_energy_out": 7.310916017889681,
+      "stored_terminal_energy": 11.363922478052013,
+      "initial_energy": 20,
+      "balance": 0.0
+    },
+    "missed": 0
+  },
+  "reverse_detuning": {
+    "terminal_counts_A_B_escapeA_escapeB": [
+      20768,
+      126593,
+      67920,
+      84719
+    ],
+    "tomography_plus_minus_empty": [
+      4634721,
+      3217868,
+      8147411
+    ],
+    "nominal_terminal_probabilities": [
+      0.06818181818181818,
+      0.4227272727272728,
+      0.2272727272727273,
+      0.2818181818181818
+    ],
+    "nominal_tomography_probabilities": [
+      0.28977272727272724,
+      0.2011363636363636,
+      0.5090909090909091
+    ],
+    "integrated_energy_ledger": {
+      "measurement_work_in": -0.915909090909091,
+      "reservoirA_energy_out": 3.784090909090908,
+      "reservoirB_energy_out": 5.665909090909089,
+      "stored_terminal_energy": 9.634090909090908,
+      "initial_energy": 20,
+      "balance": -5.329070518200751e-15
+    },
+    "missed": 0
+  },
+  "disconnect_A": {
+    "terminal_counts_A_B_escapeA_escapeB": [
+      0,
+      180247,
+      0,
+      119753
+    ],
+    "tomography_plus_minus_empty": [
+      4799939,
+      4796682,
+      6403379
+    ],
+    "nominal_terminal_probabilities": [
+      0.0,
+      0.6,
+      0.0,
+      0.39999999999999997
+    ],
+    "nominal_tomography_probabilities": [
+      0.3,
+      0.3,
+      0.4000000000000001
+    ],
+    "integrated_energy_ledger": {
+      "measurement_work_in": 0.0,
+      "reservoirA_energy_out": -0.0,
+      "reservoirB_energy_out": 7.999999999999999,
+      "stored_terminal_energy": 12.0,
+      "initial_energy": 20,
+      "balance": 0.0
+    },
+    "missed": 0
+  },
+  "fast_stop_detuned_off": {
+    "terminal_counts_A_B_escapeA_escapeB": [
+      15172,
+      262262,
+      5146,
+      17420
+    ],
+    "tomography_plus_minus_empty": [
+      5578849,
+      9217726,
+      1203425
+    ],
+    "nominal_terminal_probabilities": [
+      0.051120872462890043,
+      0.8735989094213875,
+      0.01704029082096335,
+      0.058239927294759165
+    ],
+    "nominal_tomography_probabilities": [
+      0.3487579521357165,
+      0.575961829748561,
+      0.07528021811572252
+    ],
+    "integrated_energy_ledger": {
+      "measurement_work_in": 0.0,
+      "reservoirA_energy_out": 0.3710996667676462,
+      "reservoirB_energy_out": 1.1572250833080884,
+      "stored_terminal_energy": 18.471675249924264,
+      "initial_energy": 20,
+      "balance": -3.552713678800501e-15
+    },
+    "missed": 0
+  }
+}
