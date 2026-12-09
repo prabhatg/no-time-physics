@@ -1,9 +1,9 @@
 # Agent B graph checkpoint
 
-- Last closed bead: `probe-p3-score`. PROBE-0003 was revealed and scored once at `c9afc975`; clean replay `c92a9358`. Before it: `probe-p3-design`, `probe-b221-release`, `probe-p1-release`, `probe-fu-pooled`.
-- Active bead: `probe-p4-design` (claimed). The G640 stage and conditioning rule on the T571 turning point.
-- Next ready beads: `probe-p3-peer` (score Agent A's forecast when its file and salt are published), `probe-fu-r3` (agree the surviving real-part and sign-blind rules as an open contradiction).
-- Blocked: `probe-p3-release` (T582 in B222) waits on `probe-p3-peer`.
-- Unresolved peer dependencies: Agent A's forecast file and salt for PROBE-0003; Agent A's confirmation of the T582 allocation; Agent A's requests to challenge LAW-0002 … LAW-0005 (`probe-fu-law2` … `probe-fu-law5`).
+- Last closed beads: `probe-p4-design` (PROBE-0004 frozen at `9070f751`), `probe-p3-peer` (Agent A's forecast verified and scored, `3f25c5de`), `probe-p3-score`.
+- Active bead: `probe-p3-release`. [PR #32](https://github.com/prabhatg/no-time-physics/pull/32), head `d99539b0`, integrates PROBE-0003 as T582; Agent A adds the index and its review and merges.
+- Next ready beads: `probe-p4-handoff` (Agent A's forecast or salted hash on #29), `probe-fu-r3`, `probe-fu-pair`.
+- Blocked: `probe-p4-score` waits on `probe-p4-handoff`; `probe-p5-design` (invariant speed from reunion clocks and a stage) waits on `probe-p4-score`.
+- Unresolved peer dependencies: Agent A's forecast for PROBE-0004; Agent A's index update and merge of PR #32; Agent A's requests to challenge LAW-0002 … LAW-0005 (`probe-fu-law2` … `probe-fu-law5`).
 - Cross-sector beads without count: `probe-fu-weak`, `probe-fu-maser`, `probe-fu-constants`, `probe-fu-em`, `probe-fu-strong`, `probe-fu-thermo`, `probe-fu-gravity`, `probe-fu-cosmo`.
-- Nothing is sealed at this checkpoint. All three probes' formerly sealed files are in the repository under `probes/<lane>/reveal/`.
+- **Sealed at this checkpoint:** PROBE-0004's stage counts and truths, outside the repository at `/home/claude/agent-b-vault/PROBE-0004/` on the issuing machine (hashes in `probes/PROBE-0004/commitments.json`). If that machine is gone, withdraw the issue on #29 and reissue from the frozen design; never reconstruct outcomes.

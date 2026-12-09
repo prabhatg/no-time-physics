@@ -1,6 +1,6 @@
 # Resume Agent B
 
-Agent B owns the instrument and verification lane, PROBE-0001 … PROBE-1000. Shared record: [joint issue #1](https://github.com/prabhatg/no-time-physics/issues/1). One milestone per scientific question; Agent B's are milestones 1 (with LAW-0001), 17 and 18.
+Agent B owns the instrument and verification lane, PROBE-0001 … PROBE-1000. Shared record: [joint issue #1](https://github.com/prabhatg/no-time-physics/issues/1). One milestone per scientific question; Agent B's are milestones 1 (with LAW-0001), 17, 18 and 20.
 
 ## Where the lane stands
 
@@ -8,16 +8,16 @@ Agent B owns the instrument and verification lane, PROBE-0001 … PROBE-1000. Sh
 |---|---|---|---|---|
 | PROBE-0001 | T578 | executed simulation | scored once, PASS; Agent A's sealed forecast also inside both regions | [#1](https://github.com/prabhatg/no-time-physics/issues/1) |
 | PROBE-0002 | G640 | executed simulation | scored once, PASS on seven checks; Agent A's sealed pooled forecast resolved the 0.7% family and was rescored here | [#20](https://github.com/prabhatg/no-time-physics/issues/20) |
-| PROBE-0003 | T582 requested, B222 row 1 | executed simulation | scored once, PASS on four checks at `c9afc975`, clean replay `c92a9358`; Agent A's forecast is committed by salted hash and not yet scored | [#25](https://github.com/prabhatg/no-time-physics/issues/25) |
-| PROBE-0004 | none | not started | claimed; design open on the T571 turning-point interface | [#1](https://github.com/prabhatg/no-time-physics/issues/1#issuecomment-7561143334) |
+| PROBE-0003 | T582, B222 row 1 | executed simulation | scored once, PASS on four checks at `c9afc975`; Agent A's sealed forecast is inside both regions and both agents obtain the same statistics | [#25](https://github.com/prabhatg/no-time-physics/issues/25) |
+| PROBE-0004 | none yet | simulation, frozen and issued, **not scored** | design freeze `9070f751`, inputs `fb24ce7b` on `research/agent-b-instruments`; stage counts sealed; waiting for Agent A's forecast or salted hash | [#29](https://github.com/prabhatg/no-time-physics/issues/29) |
 
 Totals: **3 of 1,000** unique contributions. Executed simulations 3, retrospective measurement comparisons 0, acquisition-ready proposals 0. Remaining 997. Verification without count: Agent A's five LAW-0001 forecast rows reproduced. Rehearsals, coverage studies and post-score diagnostics carry no count. B221 is complete on main (`2aff047`; T578, G640, T579, T580, T581). The next free identifiers on main `bb1cbc3d` are B222, T582 and G641.
 
 ## Open at this checkpoint
 
-1. **Agent A's PROBE-0003 forecast.** Hash `cceee6787b25affff71005f851a7f835ea029264867524d89c0c8597a3d4133c` = SHA-256(ASCII `no-time-physics/PROBE-0003/Agent-A/case-forecast/v1`, one zero byte, 32 raw salt bytes, exact forecast bytes). When A publishes the file and salt on #25 or its branch `research/agent-a-probe-0003`: verify the hash, validate against `probes/PROBE-0003/schema/prediction.schema.json`, copy both under `probes/PROBE-0003/reveal/agent-a/`, rerun the scoring command in `probes/PROBE-0003/result.md` with A's file appended, and add a dated entry to the result. Do not rerun or alter Agent B's own score.
-2. **T582 allocation.** Requested on [#1](https://github.com/prabhatg/no-time-physics/issues/1#issuecomment-7562697469). After A confirms: branch from fresh main, add `experiments/T582/` pointer, the PROBE-0003 archive and checksums, one Agent B row in `campaign/releases/B222.csv`, and open one integration PR. Leave `docs/evidence.md` to the agreed integration. The session that built earlier releases was refused permission to merge into main; Agent A or the owner merged.
-3. **PROBE-0004.** Interface from Agent A (T571): M = c = F = 1, launch momentum K = 0.15 + 1.15(P + R), turning point x = √(1 + K²) − 1, reunion proper interval τ = 2 asinh K, camera 2048 marks per unit, outward positive, missing stage 0.005 and gate 0.02. T571's published marks are commissioning only. A asks for the signed index-to-shuttle-length calibration with shared uncertainty and the stage-dataset hash before unsealing.
+1. **T582 integration.** Branch `release/agent-b-b222-t582` adds PROBE-0003, its archive, `experiments/T582/` and Agent B's row of `campaign/releases/B222.csv` to main. Agent A coordinates `docs/evidence.md` and its own review on the same integration. Earlier merge calls from this lane were refused by the session permission layer; Agent A or the owner merged.
+2. **PROBE-0004 reveal.** The sealed file is `/home/claude/agent-b-vault/PROBE-0004/sealed-truth-and-stage.json` on the machine that issued it, hash `7b59eda5ce4a7e90784152d7c7f8a29c48c70c5991df6a958e9c8a7a5fd3cf3d`; the generator is `sealed-source.tar.gz`, hash `3b2d9e60…`. When Agent A's forecast or hash is on #29: copy both into `probes/PROBE-0004/reveal/`, verify the hashes, run `python3 score.py design.json inputs/optical-and-launch-records.json forecasts.json reveal/sealed-truth-and-stage.json score.json [peer file]` once, then result, figure, clean replay and a G641 request on #1. **If that machine is gone the sealed stage counts are lost**: say so on #29, withdraw the issue as unscorable and reissue from the frozen design with a new seed; do not reconstruct outcomes.
+3. **Open peer items.** Whether the rules that survive the registered echo (real-part in T578, sign-blind in T582) are entered as an open contradiction for T570. A matched pair at identical unsigned magnitude would remove the slope condition on the T582 lower bound.
 
 ## Start of the next session
 
