@@ -1,0 +1,39 @@
+{
+  "title": "A signed analyzer tests the hidden component of two returning clocks",
+  "finding": "Signed x slopes were 0.32830 ± 0.01681 and 1.12884 ± 0.01679 per radian (1 SE); finite-angle x at +0.45 rad was 0.173427 and 0.474620 for the two equal-record histories. Width-six returns with the same count 15.4.1.9 and mark 6 had loaded lengths 8.072 and 8.236 adopted length units.",
+  "interpretation": "The ordered pulse law predicts an independent x response and transfers across spin representations when generators remain linear. The spin-one quadratic counterexample fits every spin-half calibration, and finite counted records still lose order. Independent equilibrium lengths can disagree at equal mark and count.",
+  "supplied": "Finite guide and ordered contact schedule, sin² swap probability, spin axes and local pulse angles in radians, detector noise model and calibrated gain, occupancy marking and recording costs, Hooke law, spring scales, tip and bead loads, sound-wave dispersion and coordinate units. No absolute time, length or action scale was inferred.",
+  "next": "Identify which material interaction permits a common pulse calibration to survive changes in clock construction; vary a mechanical or field coupling and test independently paid phase and spatial records.",
+  "studies": [
+    {
+      "id": "T320",
+      "title": "A signed tilt reveals the hidden third clock component",
+      "finding": "Signed x slopes were 0.32830 ± 0.01681 and 1.12884 ± 0.01679 per radian (1 SE); finite-angle x at +0.45 rad was 0.173427 and 0.474620 for the two equal-record histories.",
+      "level": "held-out path expectations from independent analyzer calibration"
+    },
+    {
+      "id": "G383",
+      "title": "An independent loaded ruler on the returning guide",
+      "finding": "Width-six returns with the same count 15.4.1.9 and mark 6 had loaded lengths 8.072 and 8.236 adopted length units.",
+      "level": "shared guide histories, independent mechanical instrument"
+    },
+    {
+      "id": "T321",
+      "title": "Clock parity under material-axis reversal",
+      "finding": "Signed x reversed and y,z were even on every funded path; largest noisy parity residual was 1.852 SE. The identical paid records retained a spin-z split of 0.165428521206.",
+      "level": "symmetry derivation tested on held-out paths and finite-shot controls"
+    },
+    {
+      "id": "G384",
+      "title": "A fixed empty echo conversion on longer loaded guides",
+      "finding": "On the two new widths, the empty acoustic conversion underestimated length by 0.175404 to 1.298321 units. Among identically marked width-six returns, lengths 8.072 and 8.236 gave echoes 15.95157 and 15.50076 in adopted transit-time units.",
+      "level": "failed cross-instrument calibration transfer"
+    },
+    {
+      "id": "T322",
+      "title": "Transfer of the spin calibration to a spin-one clock",
+      "finding": "The spin-half calibration transferred to the first moments of the linear spin-one clock to 1.1 × 10⁻¹⁴ on held-out guides. An occupied 0.12 rad Jz² term invisible in spin-half calibration moved a spin-one component by up to 0.198417 on those guides.",
+      "level": "material/representation transfer of the same pulse calibration in a specified generator class"
+    }
+  ]
+}

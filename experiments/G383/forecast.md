@@ -1,0 +1,5 @@
+# G383 pre-score forecast
+
+Apply the frozen empty-rod length as the rigid alternative versus the final-mask spring response. Clamp x0=0, full suspended chain of width w with tip load 0.50 and weights 0.04+0.18n. Each spring has rest length 1+0.12n and stiffness 4/(1+0.4n). Forecast length to the furthest mark by summing rest length plus supported load divided by local stiffness. Score against an independent nodal force-balance solve within 1e−9 adopted length units. A paid-record-only predictor sees the preparation and count, cannot see the mask or a spatial measurement, and succeeds if compatible lengths have half-width ≤0.01. Also inspect equal count AND mark with unequal length. A supplied reference coordinate ruler reads equilibrium displacement independently of the spin/rotor and acoustic clocks. Predict the rigid comparison will fail a 0.01 absolute error on held-out loaded guides; test by signed individual paths.
+
+The frozen forecast table contains unrounded model readings to 14 significant digits for each funded route. The registered zero or alternative model is defined above. Controls and primary thresholds appear in protocol.md.

@@ -1,5 +1,11 @@
 # Physics areas, measurements and supplied laws
 
+## B118 · A signed analyzer tests the hidden component of two returning clocks
+
+Signed x slopes were 0.32830 ± 0.01681 and 1.12884 ± 0.01679 per radian (1 SE); finite-angle x at +0.45 rad was 0.173427 and 0.474620 for the two equal-record histories. Width-six returns with the same count 15.4.1.9 and mark 6 had loaded lengths 8.072 and 8.236 adopted length units.
+
+Finite guide and ordered contact schedule, sin² swap probability, spin axes and local pulse angles in radians, detector noise model and calibrated gain, occupancy marking and recording costs, Hooke law, spring scales, tip and bead loads, sound-wave dispersion and coordinate units. No absolute time, length or action scale was inferred. [Results and evidence levels](B118.md)
+
 ## B108–B117 · What changes when reading a return costs a physical token?
 
 The finite carrier revisits material that retains its excitation exchanges. Every sector reads the same eight preparations, but each supplies its own response law and scales. In the following results, a physical range or residual is evaluated on histories funded by the occupied-contact counter. A worst midpoint error measures ambiguity between histories with the same visible record, in the named observable’s units. Per-launch probabilities additionally include missed returns and unaffordable reads.

@@ -1,5 +1,7 @@
 # Physics without fundamental time
 
+**B118 · T322 and G384.** Signed x slopes were 0.32830 ± 0.01681 and 1.12884 ± 0.01679 per radian (1 SE); finite-angle x at +0.45 rad was 0.173427 and 0.474620 for the two equal-record histories. Width-six returns with the same count 15.4.1.9 and mark 6 had loaded lengths 8.072 and 8.236 adopted length units. [Evidence and downloads](docs/evidence.md) · [Theory checkpoint](docs/theory-after-B118.md)
+
 **B117 · T319 and G382.** Two funded returns give identical paid counters and rod marks but split the spin-z reading by 0.16543. A ten-contact ordered record reaches the clock target on every funded read in this grid. Its cost reduces success per launch in four of eight preparations. [Current theory](docs/theory-after-B117.md) · [Evidence and reports](docs/evidence.md) · [50-experiment download](project/B108-B117.zip) · [SHA-256](docs/B108-B117_download.sha256)
 
 [Previous theory through B107](docs/theory-after-B107.md) · [B98–B107 download](project/B98-B107-handoff.zip)
