@@ -1,11 +1,12 @@
 # Physics without fundamental time
 
-**B182 · 25 new studies through T482 and G544.** The five originals for this batch were downloaded at their public commit and replayed from clean extractions.
+**B183 · 30 new studies through T484 and G547.** The five new originals passed local clean replays.
 
-[Latest batch and downloads](B182.md) · [Theory checkpoint](theory-after-B182.md) · [Physics areas and assumed scales](physics-areas_B182.md)
+[Latest batch and downloads](B183.md) · [Theory checkpoint](theory-after-B183.md) · [Physics areas and assumed scales](physics-areas_B183.md)
 
 | Batch | Physical comparison | Reproduction |
 |---|---|---|
+| [B183](B183.md) | Reconstructing hidden contacts with two clock standards | [Theory](theory-after-B183.md) · [SHA-256](B183_checksums.sha256) · [Replay](replay/B183-local.jsonl) |
 | [B182](B182.md) | Two reversible material clocks on a causal scattering graph | [Theory](theory-after-B182.md) · [SHA-256](B182_checksums.sha256) · [Replay](replay/B182.jsonl) |
 | [B181](B181.md) | An exchange-count clock and an idle phase species separate total rates from event order | [Theory](theory-after-B181.md) · [SHA-256](B181_checksums.sha256) · [Replay](replay/B181.jsonl) |
 | [B180](B180.md) | A finite photon recoil writes different records into two clock species | [Theory](theory-after-B180.md) · [SHA-256](B180_checksums.sha256) · [Replay](replay/B180.jsonl) |
@@ -16,4 +17,4 @@
 
 The previous 200 originals in B138–B177 were replayed. B118–B136 have 95 verified originals. B137 has five independently recalculated comparisons. Its original archives and scoped histories remain outstanding. [Historical provenance](B137-publication-recovery.md)
 
-The next identifiers are **B183, T483, G545**.
+The next identifiers are **B184, T485, G548**.

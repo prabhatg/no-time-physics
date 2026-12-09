@@ -1,0 +1,456 @@
+[
+  {
+    "alt": [
+      0.15,
+      0.26
+    ],
+    "gauge": 0.0,
+    "label": "bare",
+    "label_seed": 17,
+    "load": 0.0,
+    "other_springs": [
+      12.0,
+      12.0
+    ],
+    "plate": 0.0,
+    "rails": [
+      [
+        [
+          1.0,
+          10.0
+        ]
+      ],
+      [
+        [
+          1.5,
+          8.0
+        ]
+      ]
+    ],
+    "role": "calibration",
+    "route_credit": 2,
+    "route_hops": 2,
+    "sequence": [
+      0.24,
+      0.62
+    ],
+    "slots": 1,
+    "springs": [
+      9.0,
+      9.0
+    ]
+  },
+  {
+    "alt": [
+      0.15,
+      0.26
+    ],
+    "gauge": 0.0,
+    "label": "two-short",
+    "label_seed": 17,
+    "load": 0.5,
+    "other_springs": [
+      12.0,
+      12.0
+    ],
+    "plate": 0.0,
+    "rails": [
+      [
+        [
+          0.4,
+          9.0
+        ],
+        [
+          0.4,
+          9.0
+        ]
+      ],
+      [
+        [
+          1.5,
+          8.0
+        ]
+      ]
+    ],
+    "role": "held-out",
+    "route_credit": 2,
+    "route_hops": 2,
+    "sequence": [
+      0.24,
+      0.62
+    ],
+    "slots": 1,
+    "springs": [
+      9.0,
+      9.0
+    ]
+  },
+  {
+    "alt": [
+      0.15,
+      0.26
+    ],
+    "gauge": 0.0,
+    "label": "subdivided",
+    "label_seed": 17,
+    "load": 0.5,
+    "other_springs": [
+      12.0,
+      12.0
+    ],
+    "plate": 0.0,
+    "rails": [
+      [
+        [
+          0.2,
+          18.0
+        ],
+        [
+          0.2,
+          18.0
+        ],
+        [
+          0.4,
+          9.0
+        ]
+      ],
+      [
+        [
+          1.5,
+          8.0
+        ]
+      ]
+    ],
+    "role": "held-out",
+    "route_credit": 2,
+    "route_hops": 2,
+    "sequence": [
+      0.24,
+      0.62
+    ],
+    "slots": 1,
+    "springs": [
+      9.0,
+      9.0
+    ]
+  },
+  {
+    "alt": [
+      0.15,
+      0.26
+    ],
+    "gauge": 0.0,
+    "label": "soft-arm",
+    "label_seed": 17,
+    "load": 0.5,
+    "other_springs": [
+      12.0,
+      12.0
+    ],
+    "plate": 0.0,
+    "rails": [
+      [
+        [
+          0.4,
+          0.9
+        ],
+        [
+          0.4,
+          0.9
+        ]
+      ],
+      [
+        [
+          1.5,
+          8.0
+        ]
+      ]
+    ],
+    "role": "held-out",
+    "route_credit": 2,
+    "route_hops": 2,
+    "sequence": [
+      0.24,
+      0.62
+    ],
+    "slots": 1,
+    "springs": [
+      9.0,
+      9.0
+    ]
+  },
+  {
+    "alt": [
+      0.15,
+      0.26
+    ],
+    "gauge": 0.0,
+    "label": "heavy",
+    "label_seed": 17,
+    "load": 1.0,
+    "other_springs": [
+      12.0,
+      12.0
+    ],
+    "plate": 0.0,
+    "rails": [
+      [
+        [
+          0.4,
+          0.9
+        ],
+        [
+          0.4,
+          0.9
+        ]
+      ],
+      [
+        [
+          1.5,
+          8.0
+        ]
+      ]
+    ],
+    "role": "held-out",
+    "route_credit": 2,
+    "route_hops": 2,
+    "sequence": [
+      0.24,
+      0.62
+    ],
+    "slots": 1,
+    "springs": [
+      9.0,
+      9.0
+    ]
+  },
+  {
+    "alt": [
+      0.15,
+      0.26
+    ],
+    "gauge": 0.0,
+    "label": "relabeled",
+    "label_seed": 99,
+    "load": 0.5,
+    "other_springs": [
+      12.0,
+      12.0
+    ],
+    "plate": 0.0,
+    "rails": [
+      [
+        [
+          0.4,
+          9.0
+        ],
+        [
+          0.4,
+          9.0
+        ]
+      ],
+      [
+        [
+          1.5,
+          8.0
+        ]
+      ]
+    ],
+    "role": "held-out",
+    "route_credit": 2,
+    "route_hops": 2,
+    "sequence": [
+      0.24,
+      0.62
+    ],
+    "slots": 1,
+    "springs": [
+      9.0,
+      9.0
+    ]
+  },
+  {
+    "alt": [
+      0.15,
+      0.26
+    ],
+    "gauge": 0.0,
+    "label": "equal-route",
+    "label_seed": 17,
+    "load": 0.5,
+    "other_springs": [
+      12.0,
+      12.0
+    ],
+    "plate": 0.0,
+    "rails": [
+      [
+        [
+          0.6,
+          10.0
+        ]
+      ],
+      [
+        [
+          0.6,
+          10.0
+        ]
+      ]
+    ],
+    "role": "held-out",
+    "route_credit": 2,
+    "route_hops": 2,
+    "sequence": [
+      0.24,
+      0.62
+    ],
+    "slots": 1,
+    "springs": [
+      9.0,
+      9.0
+    ]
+  },
+  {
+    "alt": [
+      0.15,
+      0.26
+    ],
+    "gauge": 0.0,
+    "label": "offset",
+    "label_seed": 17,
+    "load": 0.5,
+    "other_springs": [
+      12.0,
+      12.0
+    ],
+    "plate": 0.0,
+    "rails": [
+      [
+        [
+          0.3,
+          30.0
+        ],
+        [
+          0.6,
+          12.0
+        ]
+      ],
+      [
+        [
+          1.4,
+          4.0
+        ]
+      ]
+    ],
+    "role": "held-out",
+    "route_credit": 2,
+    "route_hops": 2,
+    "sequence": [
+      0.24,
+      0.62
+    ],
+    "slots": 1,
+    "springs": [
+      9.0,
+      9.0
+    ]
+  },
+  {
+    "alt": [
+      0.15,
+      0.26
+    ],
+    "gauge": 0.0,
+    "label": "late-link",
+    "label_seed": 17,
+    "load": 0.5,
+    "other_springs": [
+      12.0,
+      12.0
+    ],
+    "plate": 0.0,
+    "rails": [
+      [
+        [
+          0.2,
+          18.0
+        ],
+        [
+          0.2,
+          18.0
+        ],
+        [
+          0.4,
+          9.0
+        ]
+      ],
+      [
+        [
+          1.5,
+          8.0
+        ]
+      ]
+    ],
+    "role": "receiver-control",
+    "route_credit": 2,
+    "route_hops": 3,
+    "sequence": [
+      0.24,
+      0.62
+    ],
+    "slots": 1,
+    "springs": [
+      9.0,
+      9.0
+    ]
+  },
+  {
+    "alt": [
+      0.15,
+      0.26
+    ],
+    "gauge": 0.0,
+    "label": "full-recorder",
+    "label_seed": 17,
+    "load": 0.5,
+    "other_springs": [
+      12.0,
+      12.0
+    ],
+    "plate": 0.0,
+    "rails": [
+      [
+        [
+          0.2,
+          18.0
+        ],
+        [
+          0.2,
+          18.0
+        ],
+        [
+          0.4,
+          9.0
+        ]
+      ],
+      [
+        [
+          1.5,
+          8.0
+        ]
+      ]
+    ],
+    "role": "receiver-control",
+    "route_credit": 2,
+    "route_hops": 2,
+    "sequence": [
+      0.24,
+      0.62
+    ],
+    "slots": 0,
+    "springs": [
+      9.0,
+      9.0
+    ]
+  }
+]
