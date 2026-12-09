@@ -1,4 +1,4 @@
-# Physics areas through B142
+# Physics areas through B143
 
 The entries describe conditional deductions and simulated measurements. Each linked batch names its observable, admissible instruments, conditions for failure and data sources. The cross-sector program tests whether the same local interaction supplies multiple instrument readings.
 
@@ -17,5 +17,7 @@ The entries describe conditional deductions and simulated measurements. Each lin
 | [B141](B141.md) | Material distance and recoil | Stationary reflected carrier read 4.4554 bar marks; velocity-recoil forecast 4.35734197. | Marked four-spring bar compliance 1 and known reflected flux. | Bragg phase momentum, ℏ=1, perfect reflection, mechanical equilibrium. | Velocity-only recoil fitted to the origin slope fails. |
 | [B142](B142.md) | Quantum matter and measurement | Two opposite orders produced 0.8016616 echo visibility with signed y +0.27248885. | Zero-exposure unit visibility and signed analyzer. | Finite periodic lattice, fixed coin amplitudes, global update and ideal coherent split/recombination. | Scalar exposure sum fails for noncommuting coins. A common Hamiltonian beyond this toy model is open. |
 | [B142](B142.md) | Many-body and material readout | The finite packet left 0.107399985 in the marked aperture, initially 0.970500852. | Thirteen independently marked sites and launch envelope. | Single-particle wave packet, two material programs, imposed arm preparation. | Static launch density and order-independent centroid fail; an interacting many-body generalization remains open. |
+| [B143](B143.md) | Relativistic clock transfer | Centered optical species split by −0.013584751; one-sided cavity differs from a point clock by +0.216412529. | Inertial rest periods and central acceleration. | Affine Rindler lapse, 1+1 static chart, prescribed point frequency and null propagation. | Point-clock equivalence fails for finite extent at the prescribed size and acceleration. |
+| [B143](B143.md) | Material distance and thermodynamics | At fixed optical delay 1.1 the marked rail reads 1.39820310; a radiation pressure port adds up to 0.015 marked units at fixed tray mass. | Inertial rail, transverse stiffness and local balance. | Known geometry, isotropic pressure u/3, ideal supports and allocation of stored energy. | Echo-only span and local-weight-only pressure loading fail. |
 
 [Earlier physics-area ledger through B137](physics-areas_B137.md) · [Historical provenance](B137-publication-recovery.md)
