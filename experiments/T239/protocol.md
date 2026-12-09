@@ -1,0 +1,7 @@
+# T239 · Timing between consecutive returned pulses
+
+A transverse-traceless sinusoidal plane wave is incident normal to a planar interferometer. End masses initially at rest keep their TT coordinates to leading order. In c=1 units, the first-order change in round-trip clock time per unit strain equals one half the integral of the projected wave over the entire outbound and inbound unperturbed ray. Compare direct numerical quadrature and the analytic oscillatory transfer function with a response to instantaneous launch strain. Vary frequency, phase, polarization and arm length. Read timing, radar and scaled unequal-arm residuals. All values are linear response coefficients; nonlinear path deflection, mirror noise, a generated gravitational source and physical strain measurement are outside this calculation.
+
+## Frozen scoring
+
+Study index 1 selects the apparatus and comparator in b85.py. Use the full deterministic enumeration there with no fitted held outcomes. The numeric forecast is committed before running the held evaluator. For simulated scalar readings, accept absolute error ≤0.01 in the stated model units, with each complex component scored separately. For published data, use the instrument-specific acceptance interval in the design and model code. Results within the same preparation are dependent; equal readings and undistinguished rivals are retained. Codes and output precisions are fixed.
