@@ -1,5 +1,9 @@
 # Physics areas, measurements and supplied laws
 
+## B66 · Astronomical clocks and independent radial meters
+
+Thirteen published high-redshift supernova spectral clocks gave diagonal χ² of 3.65 for standard redshift stretch, 4.40 for exponent 0.85 and 123.69 for constant rate. Separately, in a supplied static spherical metric, a rival with the same lapse and flat spatial slices passed all 64 clock readings but only 12/64 independent rod and 12/64 radar readings. The comparison shows exactly which additional readings can distinguish the simulated geometries. [Supernova measurements](https://doi.org/10.1086/589568) [Batch evidence](B66.md)
+
 ## B65 · The same two contact records at five quantum readouts
 
 Quaternion predictions and direct complex state propagation agreed across all five protocols. Both orderings fit an isolated contact. Reversing field order subsequently passed 8/24 transverse spin components and 4/12 singlet returns. The energy change in a mixed receiver also distinguished the histories. These tests cover interference, two-state flavor and colour analogues, and a finite mixed-state energy measurement. They supply the rotations, pulse areas, phase standard and receiver coupling. [Batch evidence](B65.md)

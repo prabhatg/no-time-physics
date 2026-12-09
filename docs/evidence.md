@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · through T189 and G252 · 8 December 2026 (Eastern)**
+**Project research index · through T191 and G255 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -10,7 +10,23 @@ Project instructions for recovering experiments, preserving new results, and res
 
 ## Current handoff for the next run
 
-[Batch 65](B65.md). Test a real spectral clock benchmark, then distinguish a rate measurement from a rod and radar in the same metric.
+[Batch 66](B66.md). Equip the backup clock with its own finite supply and a local battery meter. Conceal the wait after primary depletion, vary the backup budget, and freeze both individual clock readings or an explicit interval before reading either clock. Retain depleted launches in the denominator.
+
+[Theory checkpoint and joint receiver](theory-after-B66.md) · [B-series history](B-series-status.md)
+
+## B66 · Astronomical clocks and independent radial meters
+
+Thirteen published high-redshift supernova spectral clocks gave diagonal χ² of 3.65 for standard redshift stretch, 4.40 for exponent 0.85 and 123.69 for constant rate. Separately, in a supplied static spherical metric, a rival with the same lapse and flat spatial slices passed all 64 clock readings but only 12/64 independent rod and 12/64 radar readings. The comparison shows exactly which additional readings can distinguish the simulated geometries. [Supernova measurements](https://doi.org/10.1086/589568)
+
+| Experiment | Primary model | Readings within threshold | Archive |
+|---|---|---:|---|
+| [T190 · Thirteen supernova spectral clocks](../experiments/T190/result.md) | stretch | 13/13 | [ZIP](../project/T190_experiment.zip) |
+| [T191 · Two stationary clock readings in a known exterior](../experiments/T191/result.md) | exterior | 64/64 | [ZIP](../project/T191_experiment.zip) |
+| [G253 · Radial distance on a static slice](../experiments/G253/result.md) | exterior | 64/64 | [ZIP](../project/G253_experiment.zip) |
+| [G254 · Return radar with an inner emitting clock](../experiments/G254/result.md) | exterior | 64/64 | [ZIP](../project/G254_experiment.zip) |
+| [G255 · Does the settled exterior count trapped heat?](../experiments/G255/result.md) | exterior | 192/192 | [ZIP](../project/G255_experiment.zip) |
+
+[Archive checksums](B66_checksums.sha256) · [Clean replay](replay/B66.jsonl)
 
 ## B65 · The same two contact records at five quantum readouts
 
