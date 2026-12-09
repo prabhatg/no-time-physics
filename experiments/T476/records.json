@@ -1,0 +1,264 @@
+{
+  "broad meter": {
+    "evaluator": {
+      "absorber_final_speed": 0.532121237929062,
+      "absorber_invariant_heat": 0.4223934354332628,
+      "common_final_energy": 3.25586315675493,
+      "common_final_momentum": 0.6752756789986285,
+      "donor_recoil_kinetic": 0.19850210970471194,
+      "donor_rest_debit": 0.97,
+      "emitted": 0.771497890295505,
+      "ordered_phase": [
+        3.304551537704724,
+        2.624671323436887,
+        0.4223934354332628
+      ],
+      "photon_killing_energy": 0.6299253896192337,
+      "receiver_energy_after": 2.5658144658755604,
+      "receiver_p_after": 1.3653243698779982,
+      "receiver_photon_energy": 0.6900486908793698,
+      "rendezvous": 3.1,
+      "reverse_phase": [
+        4.939477178702163,
+        3.0999486165934704,
+        0.8157719367504703
+      ]
+    },
+    "exhausted": 765,
+    "issued": 40000,
+    "missed_relay": 954,
+    "no_trigger_or_missed_gate": 0,
+    "per_issued_sum": -1.564683945361221,
+    "returned": 38281,
+    "returned_sum": -62587.357814448835
+  },
+  "early closure": {
+    "evaluator": {
+      "absorber_final_speed": 0.532121237929062,
+      "absorber_invariant_heat": 0.4223934354332628,
+      "common_final_energy": 3.25586315675493,
+      "common_final_momentum": 0.6752756789986285,
+      "donor_recoil_kinetic": 0.19850210970471194,
+      "donor_rest_debit": 0.97,
+      "emitted": 0.771497890295505,
+      "ordered_phase": [
+        3.304551537704724,
+        2.624671323436887,
+        0.4223934354332628
+      ],
+      "photon_killing_energy": 0.6299253896192337,
+      "receiver_energy_after": 2.5658144658755604,
+      "receiver_p_after": 1.3653243698779982,
+      "receiver_photon_energy": 0.6900486908793698,
+      "rendezvous": 3.1,
+      "reverse_phase": [
+        4.939477178702163,
+        3.0999486165934704,
+        0.8157719367504703
+      ]
+    },
+    "exhausted": 733,
+    "issued": 40000,
+    "missed_relay": 914,
+    "no_trigger_or_missed_gate": 38353,
+    "returned": 0
+  },
+  "hard pump": {
+    "evaluator": {
+      "absorber_final_speed": 0.532121237929062,
+      "absorber_invariant_heat": 0.4223934354332628,
+      "common_final_energy": 3.25586315675493,
+      "common_final_momentum": 0.6752756789986285,
+      "donor_recoil_kinetic": 0.19850210970471194,
+      "donor_rest_debit": 0.97,
+      "emitted": 0.771497890295505,
+      "ordered_phase": [
+        3.304551537704724,
+        2.624671323436887,
+        0.4223934354332628
+      ],
+      "photon_killing_energy": 0.6299253896192337,
+      "receiver_energy_after": 2.5658144658755604,
+      "receiver_p_after": 1.3653243698779982,
+      "receiver_photon_energy": 0.6900486908793698,
+      "rendezvous": 3.1,
+      "reverse_phase": [
+        4.939477178702163,
+        3.0999486165934704,
+        0.8157719367504703
+      ]
+    },
+    "exhausted": 726,
+    "issued": 40000,
+    "missed_relay": 955,
+    "no_trigger_or_missed_gate": 0,
+    "per_issued_sum": -1.5669664796163365,
+    "returned": 38319,
+    "returned_sum": -62678.65918465346
+  },
+  "inbound": {
+    "evaluator": {
+      "absorber_final_speed": -0.07391223519133433,
+      "absorber_invariant_heat": 0.8466144709588859,
+      "common_final_energy": 3.366794538242477,
+      "common_final_momentum": 0.5706102245155767,
+      "donor_recoil_kinetic": 0.15750000000004616,
+      "donor_rest_debit": 0.84,
+      "emitted": 0.6825000000001055,
+      "ordered_phase": [
+        4.361019016502301,
+        2.692614824859836,
+        0.8466144709588859
+      ],
+      "photon_killing_energy": 0.6230344091622227,
+      "receiver_energy_after": 2.603736340920556,
+      "receiver_p_after": -0.1924479728063444,
+      "receiver_photon_energy": 0.7630581973219212,
+      "rendezvous": 2.7,
+      "reverse_phase": [
+        3.0454443292759006,
+        2.318917316860695,
+        0.48624047759265876
+      ]
+    },
+    "exhausted": 669,
+    "issued": 40000,
+    "missed_relay": 919,
+    "no_trigger_or_missed_gate": 0,
+    "per_issued_sum": 1.26254194783267,
+    "returned": 38412,
+    "returned_sum": 50501.677913306805
+  },
+  "outward": {
+    "evaluator": {
+      "absorber_final_speed": 0.2645617435936767,
+      "absorber_invariant_heat": 0.2840765087707826,
+      "common_final_energy": 2.45572436613677,
+      "common_final_momentum": 0.21152852805666233,
+      "donor_recoil_kinetic": 0.05260869565217563,
+      "donor_rest_debit": 0.44,
+      "emitted": 0.3873913043478324,
+      "ordered_phase": [
+        3.0822209746867033,
+        2.7002324968789484,
+        0.2840765087707826
+      ],
+      "photon_killing_energy": 0.3163036754811373,
+      "receiver_energy_after": 2.109231049971145,
+      "receiver_p_after": 0.5580218442222875,
+      "receiver_photon_energy": 0.34649331616562523,
+      "rendezvous": 2.8,
+      "reverse_phase": [
+        3.357787138467056,
+        2.794261929120608,
+        0.3549085795190918
+      ]
+    },
+    "exhausted": 730,
+    "issued": 40000,
+    "missed_relay": 981,
+    "no_trigger_or_missed_gate": 0,
+    "per_issued_sum": -0.26451264273385167,
+    "returned": 38289,
+    "returned_sum": -10580.505709354067
+  },
+  "reverse launch": {
+    "evaluator": {
+      "absorber_final_speed": -0.29357373577458407,
+      "absorber_invariant_heat": 0.3490971998495964,
+      "common_final_energy": 2.6289710242195827,
+      "common_final_momentum": -0.21152852805666233,
+      "donor_recoil_kinetic": 0.05260869565217563,
+      "donor_rest_debit": 0.44,
+      "emitted": 0.3873913043478324,
+      "ordered_phase": [
+        3.203200869322732,
+        2.6766220090705186,
+        0.3490971998495964
+      ],
+      "photon_killing_energy": 0.35363825995442827,
+      "receiver_energy_after": 2.195854379012551,
+      "receiver_p_after": -0.644645173263694,
+      "receiver_photon_energy": 0.4331166452070316,
+      "rendezvous": 2.8,
+      "reverse_phase": [
+        3.5363116103224073,
+        2.785706987436396,
+        0.43464531678859686
+      ]
+    },
+    "exhausted": 740,
+    "issued": 40000,
+    "missed_relay": 930,
+    "no_trigger_or_missed_gate": 0,
+    "per_issued_sum": -0.3193488788973607,
+    "returned": 38330,
+    "returned_sum": -12773.955155894428
+  },
+  "short exposure": {
+    "evaluator": {
+      "absorber_final_speed": 0.057819460757092406,
+      "absorber_invariant_heat": 0.5448584331216297,
+      "common_final_energy": 2.8074955046465764,
+      "common_final_momentum": -0.375881639627558,
+      "donor_recoil_kinetic": 0.11115384615386614,
+      "donor_rest_debit": 0.68,
+      "emitted": 0.5688461538462071,
+      "ordered_phase": [
+        1.4969341508206788,
+        1.0981597611681502,
+        0.5448584331216297
+      ],
+      "photon_killing_energy": 0.4644609396893153,
+      "receiver_energy_after": 2.298704037150807,
+      "receiver_p_after": 0.13290982786821098,
+      "receiver_photon_energy": 0.508791467495769,
+      "rendezvous": 1.1,
+      "reverse_phase": [
+        1.2344727944341014,
+        1.0152736810306764,
+        0.3716488267256146
+      ]
+    },
+    "exhausted": 725,
+    "issued": 40000,
+    "missed_relay": 921,
+    "no_trigger_or_missed_gate": 0,
+    "per_issued_sum": 0.2511360835907347,
+    "returned": 38354,
+    "returned_sum": 10045.443343629388
+  },
+  "unloaded": {
+    "evaluator": {
+      "absorber_final_speed": 0.0,
+      "absorber_invariant_heat": 0.0,
+      "common_final_energy": 1.75,
+      "common_final_momentum": 0.0,
+      "donor_recoil_kinetic": 0.0,
+      "donor_rest_debit": 0.0,
+      "emitted": 0.0,
+      "ordered_phase": [
+        2.0700000000001895,
+        2.3,
+        0.0
+      ],
+      "photon_killing_energy": 0.0,
+      "receiver_energy_after": 1.75,
+      "receiver_p_after": 0.0,
+      "receiver_photon_energy": 0.0,
+      "rendezvous": 2.3,
+      "reverse_phase": [
+        2.0700000000001895,
+        2.3,
+        0.0
+      ]
+    },
+    "exhausted": 769,
+    "issued": 40000,
+    "missed_relay": 987,
+    "no_trigger_or_missed_gate": 0,
+    "per_issued_sum": 0.00045405421102652765,
+    "returned": 38244,
+    "returned_sum": 18.162168441061105
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "broad meter": {
+    "evaluator": {
+      "absorber_final_speed": 0.532121237929062,
+      "absorber_invariant_heat": 0.4223934354332628,
+      "donor_recoil_kinetic": 0.19850210970471194,
+      "donor_rest_debit": 0.97,
+      "emitted": 0.771497890295505,
+      "photon_killing_energy": 0.6299253896192337,
+      "receiver_energy_after": 2.5658144658755604,
+      "receiver_p_after": 1.3653243698779982,
+      "receiver_photon_energy": 0.6900486908793698,
+      "rendezvous": 3.1,
+      "rest_frame_incident": 0.4733694966610095
+    },
+    "exhausted": 717,
+    "issued": 40000,
+    "missed_relay": 956,
+    "no_trigger_or_missed_gate": 0,
+    "per_issued_sum": 0.40486592223522017,
+    "returned": 38327,
+    "returned_sum": 16194.636889408806
+  },
+  "early closure": {
+    "evaluator": {
+      "absorber_final_speed": 0.532121237929062,
+      "absorber_invariant_heat": 0.4223934354332628,
+      "donor_recoil_kinetic": 0.19850210970471194,
+      "donor_rest_debit": 0.97,
+      "emitted": 0.771497890295505,
+      "photon_killing_energy": 0.6299253896192337,
+      "receiver_energy_after": 2.5658144658755604,
+      "receiver_p_after": 1.3653243698779982,
+      "receiver_photon_energy": 0.6900486908793698,
+      "rendezvous": 3.1,
+      "rest_frame_incident": 0.4733694966610095
+    },
+    "exhausted": 739,
+    "issued": 40000,
+    "missed_relay": 946,
+    "no_trigger_or_missed_gate": 38315,
+    "returned": 0
+  },
+  "hard pump": {
+    "evaluator": {
+      "absorber_final_speed": 0.532121237929062,
+      "absorber_invariant_heat": 0.4223934354332628,
+      "donor_recoil_kinetic": 0.19850210970471194,
+      "donor_rest_debit": 0.97,
+      "emitted": 0.771497890295505,
+      "photon_killing_energy": 0.6299253896192337,
+      "receiver_energy_after": 2.5658144658755604,
+      "receiver_p_after": 1.3653243698779982,
+      "receiver_photon_energy": 0.6900486908793698,
+      "rendezvous": 3.1,
+      "rest_frame_incident": 0.4733694966610095
+    },
+    "exhausted": 709,
+    "issued": 40000,
+    "missed_relay": 1004,
+    "no_trigger_or_missed_gate": 0,
+    "per_issued_sum": 0.40334875176109564,
+    "returned": 38287,
+    "returned_sum": 16133.950070443825
+  },
+  "inbound": {
+    "evaluator": {
+      "absorber_final_speed": -0.07391223519133433,
+      "absorber_invariant_heat": 0.8466144709588859,
+      "donor_recoil_kinetic": 0.15750000000004616,
+      "donor_rest_debit": 0.84,
+      "emitted": 0.6825000000001055,
+      "photon_killing_energy": 0.6230344091622227,
+      "receiver_energy_after": 2.603736340920556,
+      "receiver_p_after": -0.1924479728063444,
+      "receiver_photon_energy": 0.7630581973219212,
+      "rendezvous": 2.7,
+      "rest_frame_incident": 1.0514019173694555
+    },
+    "exhausted": 740,
+    "issued": 40000,
+    "missed_relay": 915,
+    "no_trigger_or_missed_gate": 0,
+    "per_issued_sum": 0.8115026359425921,
+    "returned": 38345,
+    "returned_sum": 32460.10543770368
+  },
+  "outward": {
+    "evaluator": {
+      "absorber_final_speed": 0.2645617435936767,
+      "absorber_invariant_heat": 0.2840765087707826,
+      "donor_recoil_kinetic": 0.05260869565217563,
+      "donor_rest_debit": 0.44,
+      "emitted": 0.3873913043478324,
+      "photon_killing_energy": 0.3163036754811373,
+      "receiver_energy_after": 2.109231049971145,
+      "receiver_p_after": 0.5580218442222875,
+      "receiver_photon_energy": 0.34649331616562523,
+      "rendezvous": 2.8,
+      "rest_frame_incident": 0.3071334981523241
+    },
+    "exhausted": 724,
+    "issued": 40000,
+    "missed_relay": 895,
+    "no_trigger_or_missed_gate": 0,
+    "per_issued_sum": 0.27210683809772385,
+    "returned": 38381,
+    "returned_sum": 10884.273523908954
+  },
+  "reverse launch": {
+    "evaluator": {
+      "absorber_final_speed": -0.29357373577458407,
+      "absorber_invariant_heat": 0.3490971998495964,
+      "donor_recoil_kinetic": 0.05260869565217563,
+      "donor_rest_debit": 0.44,
+      "emitted": 0.3873913043478324,
+      "photon_killing_energy": 0.35363825995442827,
+      "receiver_energy_after": 2.195854379012551,
+      "receiver_p_after": -0.644645173263694,
+      "receiver_photon_energy": 0.4331166452070316,
+      "rendezvous": 2.8,
+      "rest_frame_incident": 0.3839168726904051
+    },
+    "exhausted": 750,
+    "issued": 40000,
+    "missed_relay": 975,
+    "no_trigger_or_missed_gate": 0,
+    "per_issued_sum": 0.33415160651701564,
+    "returned": 38275,
+    "returned_sum": 13366.064260680625
+  },
+  "short exposure": {
+    "evaluator": {
+      "absorber_final_speed": 0.057819460757092406,
+      "absorber_invariant_heat": 0.5448584331216297,
+      "donor_recoil_kinetic": 0.11115384615386614,
+      "donor_rest_debit": 0.68,
+      "emitted": 0.5688461538462071,
+      "photon_killing_energy": 0.4644609396893153,
+      "receiver_energy_after": 2.298704037150807,
+      "receiver_p_after": 0.13290982786821098,
+      "receiver_photon_energy": 0.508791467495769,
+      "rendezvous": 1.1,
+      "rest_frame_incident": 0.6296786365912747
+    },
+    "exhausted": 693,
+    "issued": 40000,
+    "missed_relay": 905,
+    "no_trigger_or_missed_gate": 0,
+    "per_issued_sum": 0.523250687342202,
+    "returned": 38402,
+    "returned_sum": 20930.02749368808
+  },
+  "unloaded": {
+    "evaluator": {
+      "absorber_final_speed": 0.0,
+      "absorber_invariant_heat": 0.0,
+      "donor_recoil_kinetic": 0.0,
+      "donor_rest_debit": 0.0,
+      "emitted": 0.0,
+      "photon_killing_energy": 0.0,
+      "receiver_energy_after": 1.75,
+      "receiver_p_after": 0.0,
+      "receiver_photon_energy": 0.0,
+      "rendezvous": 2.3,
+      "rest_frame_incident": 0.0
+    },
+    "exhausted": 705,
+    "issued": 40000,
+    "missed_relay": 892,
+    "no_trigger_or_missed_gate": 0,
+    "per_issued_sum": 8.718183373769679e-06,
+    "returned": 38403,
+    "returned_sum": 0.34872733495078717
+  }
+}

@@ -1,4 +1,4 @@
-# Physics areas through B179
+# Physics areas through B180
 
 Each linked study identifies the event rule, arguments available to the instrument, signed results and physical assumptions.
 
@@ -11,5 +11,8 @@ Each linked study identifies the event rule, arguments available to the instrume
 | [B179](B179.md) | Emergent time and relativity | A gated transported X read 0.769831 [0.761885,0.777777] against static 0.682036. | Outer reference, local Poisson hazard and phase in radians. | Transport waveform, supported Schwarzschild geometry and received-light gate. | A static launch-site transfer fails at the prespecified deep excursion. |
 | [B179](B179.md) | Gravitation and optical propagation | The moving source produced received rate 1.155065 [1.153874,1.156256]. | Two equal local phase intervals and calibrated propagation scale. | Prescribed null geometry and moving boundary. | Endpoint gravitational redshift alone omits arrival timing. |
 | [B179](B179.md) | Independent material distance and work | Radial rack measured 4.212094 marks vs areal difference 3.6. Lowering heavier donor gave −0.055459 outer-reference energy. | Local indexed marks, invariant mass and support-force calibration. | Fixed exterior field and static slicing, weak load, compensated spring. | Areal coordinate difference and Newtonian work fail; tiny closed-loop strain remains unresolved on the primary case. |
+| [B180](B180.md) | Relativistic mechanics and emergent time | Equal final energy/momentum but reversed arrivals changed the measured phase by 1.314737 rad [1.313704,1.315770]. | Donor transition, finite absorber mass, elapsed local gate and heat-to-phase gain. | Local Lorentz geometry, supported gravitational port redshift and prescribed transition law. | Endpoint four-momentum alone cannot predict the accumulated phase. |
+| [B180](B180.md) | Quantum measurement | Coherent erasure minus unselected X gave 0.347011 in half-difference units. | Recoil momentum spread and fixed analyzer. | Gaussian meter, unitary coupling, selected even-port projection. | The registered inert-eraser hypothesis fails; universal collapse or a value of ℏ is not established. |
+| [B180](B180.md) | Thermodynamics and material distance | Invariant heat 0.846528 vs 1.051402 available photon energy; zero-net kicks produced 1.395796 marked span. | Independent mass and bar compliance/readout. | One-photon emission/absorption, linear ringing and fixed gate. | All energy as stored heat, and zero net recoil as resting span, both fail. |
 
 [B158–B177 synthesis](B158-B177-synthesis.md) · [Previous evidence](evidence_B177.md) · [Previous sector results](physics-areas_B177.md)

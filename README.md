@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**B179 · A transported laboratory and a remote receiving gate.** New studies cover T470–T474 and G533–G537. [Current evidence and downloads](docs/evidence.md) · [Theory](docs/theory-after-B179.md) · [Results by area](docs/physics-areas.md)
+**B180 · A finite photon recoil writes different records into two clock species.** New studies cover T470–T477 and G533–G539. [Current evidence and downloads](docs/evidence.md) · [Theory](docs/theory-after-B180.md) · [Results by area](docs/physics-areas.md)
 
 [Download B158–B177, including all 100 original archives](project/B158-B177-originals.zip) · [Published SHA-256 and replay receipts](docs/B158-B177-verification.md) · [What changed in the theory](docs/B158-B177-synthesis.md)
 
