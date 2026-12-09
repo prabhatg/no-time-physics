@@ -1,4 +1,4 @@
-# Physics areas through B164
+# Physics areas through B165
 
 Each linked study identifies the event rule, arguments available to the instrument, signed results and physical assumptions.
 
@@ -26,5 +26,8 @@ Each linked study identifies the event rule, arguments available to the instrume
 | [B164](B164.md) | Autonomous clocks and integrability | At (2,3,2) both legal priorities give three central firings at stabilization, but two versus zero probe firings at the first return. | One tooth per firing and endpoint charge census. | Grounded graph, local threshold, finite conserved grains, ideal trigger link and specified priorities. | Final odometer is schedule invariant; endpoint-only inference fails for an intermediate clock. |
 | [B164](B164.md) | Statistical mechanics and dissipation | One-use bridge gives terminal center-minus-left difference zero or one under opposite legal priorities. | Single-use transmission credit and terminal tooth counters. | Local capacity and heat sink, wired contact graph. | The unsaturable linear transfer law fails; finite material memory survives. |
 | [B164](B164.md) | Material measurement and mechanics | Mirrored boundary loads yield 3.80027778 versus 3.73472222 span. A repair signal alone overestimates the loaded second-stage mark by 0.425. | Separate end-insert stiffnesses, dead weights, rest lengths and bridge marker. | Marked spatial unit, Hookean response and paid replacement credits. | Direction-blind discharge and complete unpaid renewal fail. |
+| [B165](B165.md) | Mechanics and clock transfer | At a 0.42 mark crossing the charge clock reads 0.124915; the passive-trajectory rival gives 0.169465 | Empty spring, hopping versus extension, independently read endpoint | Ehrenfest dynamics, two-state Hubbard singlet and common evolution parameter | One-way coupling fails; retained energy ledger closes within 1.94e-10 |
+| [B165](B165.md) | Quantum matter and electromagnetic response | One action calibration predicts spin polarization −0.371518 at U=1.5; hidden bond/spring pairing forces at least 0.148869 occupation error for one member | 0.7 rad per 0.63 reference action units; calibrated hopping slope and gap | Common underlying ℏ=0.9, coherent drives, phase reference and classical conditional ensembles | Material-dependent action rescaling and unrestricted marginal-only prediction fail on held-out inputs |
+| [B165](B165.md) | Independent distance | An independently marked free spring reached span 5.609026 while the static equilibrium law predicted 4.810616 | Rest marks, force, stiffness and mass | Geometric mark scale, spring law, linear strain response and common source gate | Instantaneous static equilibrium fails for finite inertia |
 
 [B138–B157 synthesis](B138-B157-synthesis.md) · [Previous evidence](evidence_B157.md) · [Previous sector results](physics-areas_B157.md)
