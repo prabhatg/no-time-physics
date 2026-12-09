@@ -1,0 +1,3 @@
+# Prediction for G420
+
+Sheet begins as a unit square on a separate tabletop specimen. A z-channel command adds q times y to x; a y-channel command adds q times x to y. Reverse signs for inverse operations. These mechanical mappings and the unit conversion from the same transducer are supplied. Compare the independently measured edge norm to a scalar zero-signed-command displacement hypothesis predicting unit span. Freeze the numerical cases in forecast.csv before invoking the independent evaluator. The candidate is expected to pass the individual 0.01 length units threshold on every returned path; the rival is expected to fail it on one or more. All failed cases and nulls retain their original score.

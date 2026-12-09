@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**B132 · T357 and G419.** Evaluator readings span -3.4266074e-06 to 0 t0. At the frozen 3e-09 t0 threshold the candidate passes 9/9 cases and the rival 2/9. The largest absolute candidate residual is 5.2596816e-15 t0. The largest absolute rival residual is 3.4266074e-06 t0 on early (predicted 0, observed -3.4266074e-06). Maximum coarse-to-fine change is 6.1062266e-16 t0. [Evidence and downloads](docs/evidence.md) · [Theory checkpoint](docs/theory-after-B132.md)
+**B133 · T359 and G422.** Interchanging the axes of a zero-sum control loop split signed spin z by up to 1.361674 and the marked edge span by 2.761449 adopted length units. Both planar maps preserved area to 3.330669e-16. [Evidence and downloads](docs/evidence.md) · [Theory checkpoint](docs/theory-after-B133.md)
 
 **Historical checkpoint B117 · T319 and G382.** Two funded returns give identical paid counters and rod marks but split the spin-z reading by 0.16543. A ten-contact ordered record reaches the clock target on every funded read in this grid. Its cost reduces success per launch in four of eight preparations. [Theory at B117](docs/theory-after-B117.md) · [Evidence and reports](docs/evidence.md) · [50-experiment download](project/B108-B117.zip) · [SHA-256](docs/B108-B117_download.sha256)
 

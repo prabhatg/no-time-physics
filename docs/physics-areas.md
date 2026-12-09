@@ -1,5 +1,11 @@
 # Physics areas, measurements and supplied laws
 
+## B133 · Two-axis recoil control on a clock and a marked elastic sheet
+
+Interchanging the axes of a zero-sum control loop split signed spin z by up to 1.361674 and the marked edge span by 2.761449 adopted length units. Both planar maps preserved area to 3.330669e-16.
+
+Flat 1+1 Minkowski metric, c=1, beam wavelengths, prescribed event ordering, 1D elastic impact of two independent finite actuators, externally positioned collision targets, proper-time/phase conversion and reference angular frequency, radians per impulse, explicit rod, wave speed and clamp constitutive laws. Static coordinate units and bench drive supplied. No measured value or derivation of ℏ or G. [Results and evidence levels](B133.md)
+
 ## B132 · A local calorimetric exchange changes an evolving cosmic fluid
 
 Evaluator readings span -3.4266074e-06 to 0 t0. At the frozen 3e-09 t0 threshold the candidate passes 9/9 cases and the rival 2/9. The largest absolute candidate residual is 5.2596816e-15 t0. The largest absolute rival residual is 3.4266074e-06 t0 on early (predicted 0, observed -3.4266074e-06). Maximum coarse-to-fine change is 6.1062266e-16 t0.

@@ -1,11 +1,12 @@
 # Physics without fundamental time
 
-**Current checkpoint B132 · T357 and G419.** Evaluator readings span -3.4266074e-06 to 0 t0. At the frozen 3e-09 t0 threshold the candidate passes 9/9 cases and the rival 2/9. The largest absolute candidate residual is 5.2596816e-15 t0. The largest absolute rival residual is 3.4266074e-06 t0 on early (predicted 0, observed -3.4266074e-06). Maximum coarse-to-fine change is 6.1062266e-16 t0.
+**Current checkpoint B133 · T359 and G422.** Interchanging the axes of a zero-sum control loop split signed spin z by up to 1.361674 and the marked edge span by 2.761449 adopted length units. Both planar maps preserved area to 3.330669e-16.
 
-[Theory after B132](theory-after-B132.md) · [Physics areas and assumptions](physics-areas.md) · [B-series history](B-series-status.md)
+[Theory after B133](theory-after-B133.md) · [Physics areas and assumptions](physics-areas.md) · [B-series history](B-series-status.md)
 
 ## Experiments and original archives
 
+- [B133 · Two-axis recoil control on a clock and a marked elastic sheet](B133.md) · [Archive SHA-256](B133_checksums.sha256) · [Clean replays](replay/B133.jsonl)
 - [B132 · A local calorimetric exchange changes an evolving cosmic fluid](B132.md) · [Archive SHA-256](B132_checksums.sha256) · [Clean replays](replay/B132.jsonl)
 - [B131 · Weak-clock coherence and a reactor amplitude comparison](B131.md) · [Archive SHA-256](B131_checksums.sha256) · [Clean replays](replay/B131.jsonl)
 - [B130 · Reversal and the finite recorder in a driven exclusion chain](B130.md) · [Archive SHA-256](B130_checksums.sha256) · [Clean replays](replay/B130.jsonl)
@@ -26,6 +27,6 @@
 
 ## Next comparison
 
-Compare the restricted clock, orbital geometry and cosmological distance laws with calibrated empirical summaries, using their actual uncertainties and identifying which predictions require supplied geometry.
+Measure the cross-actuation gain in a separate bench calibration, then test the order contrast on another physical sheet and another clock material with the drive-axis coupling held fixed.
 
-The next available identifiers are T358 and G420.
+The next available identifiers are T360 and G423.
