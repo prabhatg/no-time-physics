@@ -1,0 +1,162 @@
+[
+  {
+    "amplitude": 0,
+    "detector": 2,
+    "field": [
+      [
+        0,
+        0,
+        1.0,
+        0.0
+      ]
+    ],
+    "free_slots": 1,
+    "gates": [],
+    "label": "quiet",
+    "meter_on": true,
+    "mode": 4,
+    "required_gate": 2,
+    "return_budget": 10,
+    "time": 2
+  },
+  {
+    "amplitude": 1,
+    "detector": 5,
+    "field": [
+      [
+        0,
+        0,
+        1.0,
+        0.0
+      ]
+    ],
+    "free_slots": 1,
+    "gates": [],
+    "label": "fundamental",
+    "meter_on": true,
+    "mode": 1,
+    "required_gate": 2,
+    "return_budget": 10,
+    "time": 2
+  },
+  {
+    "amplitude": 1,
+    "detector": 2,
+    "field": [
+      [
+        0,
+        0,
+        1.0,
+        0.0
+      ]
+    ],
+    "free_slots": 1,
+    "gates": [],
+    "label": "second",
+    "meter_on": true,
+    "mode": 2,
+    "required_gate": 2,
+    "return_budget": 10,
+    "time": 3
+  },
+  {
+    "amplitude": 1,
+    "detector": 1,
+    "field": [
+      [
+        0,
+        0,
+        1.0,
+        0.0
+      ]
+    ],
+    "free_slots": 1,
+    "gates": [],
+    "label": "fourth",
+    "meter_on": true,
+    "mode": 4,
+    "required_gate": 2,
+    "return_budget": 10,
+    "time": 3.2
+  },
+  {
+    "amplitude": 1,
+    "detector": 0,
+    "field": [
+      [
+        0,
+        0,
+        1.0,
+        0.0
+      ]
+    ],
+    "free_slots": 1,
+    "gates": [],
+    "label": "eighth",
+    "meter_on": true,
+    "mode": 8,
+    "required_gate": 2,
+    "return_budget": 10,
+    "time": 2.6
+  },
+  {
+    "amplitude": -1,
+    "detector": 0,
+    "field": [
+      [
+        0,
+        0,
+        1.0,
+        0.0
+      ]
+    ],
+    "free_slots": 1,
+    "gates": [],
+    "label": "reverse-field",
+    "meter_on": true,
+    "mode": 8,
+    "required_gate": 2,
+    "return_budget": 10,
+    "time": 2.6
+  },
+  {
+    "amplitude": -1,
+    "detector": 0,
+    "field": [
+      [
+        0,
+        0,
+        1.0,
+        0.0
+      ]
+    ],
+    "free_slots": 1,
+    "gates": [],
+    "label": "deadline",
+    "meter_on": true,
+    "mode": 8,
+    "required_gate": 2,
+    "return_budget": 1,
+    "time": 2.6
+  },
+  {
+    "amplitude": -1,
+    "detector": 0,
+    "field": [
+      [
+        0,
+        0,
+        1.0,
+        0.0
+      ]
+    ],
+    "free_slots": 0,
+    "gates": [],
+    "label": "full-recorder",
+    "meter_on": true,
+    "mode": 8,
+    "required_gate": 2,
+    "return_budget": 10,
+    "time": 2.6
+  }
+]

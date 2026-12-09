@@ -1,4 +1,4 @@
-# Physics areas through B185
+# Physics areas through B186
 
 Each linked study identifies the event rule, arguments available to the instrument, signed results and physical assumptions.
 
@@ -29,5 +29,7 @@ Each linked study identifies the event rule, arguments available to the instrume
 | [B184](B184.md) | Geometry and independent distance | Changing a separately loaded bending joint gives chords 1.8 and 1.44567558 at the same circulating phases and rail lengths. | Rod lengths, static torque, torsional stiffness and planar marks. | Euclidean embedding and prescribed link elasticity; independent capped ring. | Intrinsic path length alone fails for the endpoint chord. |
 | [B185](B185.md) | Electromagnetism and quantum matter | Matched electric histograms give Wilson-loop quadratures −0.5 and +0.5; matter routes and magnetic drive change charge counter and flux | Hopping and magnetic splittings, electric link gain, reference phase/action | Finite compact U(1) square, closed magnetic translation, Gauss constraint, time parameter, Born ports | Electric-histogram-only loop readout fails; continuum magnetic propagation untested |
 | [B185](B185.md) | Mechanics and independent distance | Moving marked tip under a light magnetic load reaches 4.83218846; frozen stress predicts 4.54149216 | Empty spring, slope of magnetic exchange versus extension and marked rest span | Supplied elastic constitutive relation, mass, reference gate and length units | Frozen magnetic stress fails under finite release |
+| [B186](B186.md) | Electromagnetism and matter clocks | Isolated-reference-equal clocks separate by +0.689895 with neighbor loaded; an unread remote tag changes a later right readout by 0.102306 | Single-plaquette electric/magnetic splittings, reference phase/action and two dispersive gains | Two gauge loops, seven finite electric links, shared update parameter and registered coupling | Independent duplicate edges and universal transfer between sensors fail |
+| [B186](B186.md) | Field propagation and spatial calibration | Eighth-mode marked magnetic detector reads +0.341273 vs extrapolated +0.563150 | First standing-mode frequency, independent impedance and spacing of staggered marks | Classical 24-cell periodic Maxwell strip, given source gate and geometric scale | A fundamental-fitted nondispersive extrapolation fails at short wavelengths on this grid |
 
 [B158–B177 synthesis](B158-B177-synthesis.md) · [Previous evidence](evidence_B177.md) · [Previous sector results](physics-areas_B177.md)

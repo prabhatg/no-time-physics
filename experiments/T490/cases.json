@@ -1,0 +1,186 @@
+[
+  {
+    "field": [
+      [
+        0,
+        0,
+        1.0,
+        0.0
+      ]
+    ],
+    "free_slots": 1,
+    "gates": [
+      [
+        0,
+        1,
+        0,
+        1.7
+      ]
+    ],
+    "label": "isolated-empty",
+    "meter_on": true,
+    "required_gate": 2,
+    "return_budget": 10
+  },
+  {
+    "field": [
+      [
+        1,
+        1,
+        1.0,
+        0.0
+      ]
+    ],
+    "free_slots": 1,
+    "gates": [
+      [
+        0,
+        0,
+        0,
+        1.4
+      ]
+    ],
+    "label": "idle",
+    "meter_on": true,
+    "required_gate": 2,
+    "return_budget": 10
+  },
+  {
+    "field": [
+      [
+        1,
+        1,
+        1.0,
+        0.0
+      ]
+    ],
+    "free_slots": 1,
+    "gates": [
+      [
+        0,
+        1,
+        0,
+        1.9
+      ]
+    ],
+    "label": "positive",
+    "meter_on": true,
+    "required_gate": 2,
+    "return_budget": 10
+  },
+  {
+    "field": [
+      [
+        -1,
+        1,
+        1.0,
+        0.0
+      ]
+    ],
+    "free_slots": 1,
+    "gates": [
+      [
+        0,
+        1,
+        0,
+        1.9
+      ]
+    ],
+    "label": "negative",
+    "meter_on": true,
+    "required_gate": 2,
+    "return_budget": 10
+  },
+  {
+    "field": [
+      [
+        1,
+        0,
+        1.0,
+        0.0
+      ]
+    ],
+    "free_slots": 1,
+    "gates": [
+      [
+        1,
+        1,
+        0,
+        2.4
+      ]
+    ],
+    "label": "both-driven",
+    "meter_on": true,
+    "required_gate": 2,
+    "return_budget": 10
+  },
+  {
+    "field": [
+      [
+        -1,
+        1,
+        1.0,
+        0.0
+      ]
+    ],
+    "free_slots": 1,
+    "gates": [
+      [
+        1,
+        1,
+        0,
+        2.4
+      ]
+    ],
+    "label": "reverse-neighbor",
+    "meter_on": true,
+    "required_gate": 2,
+    "return_budget": 10
+  },
+  {
+    "field": [
+      [
+        -1,
+        1,
+        1.0,
+        0.0
+      ]
+    ],
+    "free_slots": 1,
+    "gates": [
+      [
+        1,
+        1,
+        0,
+        2.4
+      ]
+    ],
+    "label": "deadline",
+    "meter_on": true,
+    "required_gate": 2,
+    "return_budget": 1
+  },
+  {
+    "field": [
+      [
+        -1,
+        1,
+        1.0,
+        0.0
+      ]
+    ],
+    "free_slots": 0,
+    "gates": [
+      [
+        1,
+        1,
+        0,
+        2.4
+      ]
+    ],
+    "label": "full-recorder",
+    "meter_on": true,
+    "required_gate": 2,
+    "return_budget": 10
+  }
+]
