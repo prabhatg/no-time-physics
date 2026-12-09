@@ -1,0 +1,27 @@
+{
+  "all_channel_candidate_pass": 12,
+  "all_channel_rival_pass": 4,
+  "channels": {
+    "quadrature": {
+      "candidate_trial": "f0-p-0",
+      "max_observed": 2.220446049250313e-16,
+      "min_observed": -5.551115123125783e-17,
+      "rival_trial": "f0-p-0",
+      "worst_candidate_signed": -2.220446049250313e-16,
+      "worst_rival_signed": -2.220446049250313e-16
+    },
+    "signed_fringe": {
+      "candidate_trial": "f1-p-0",
+      "max_observed": 1.0,
+      "min_observed": -0.983408081006229,
+      "rival_trial": "f3-p-0",
+      "worst_candidate_signed": 2.7755575615628914e-16,
+      "worst_rival_signed": 1.9834080810062291
+    }
+  },
+  "exhausted_record": 12,
+  "issued": 36,
+  "missed_return": 12,
+  "observed": 12,
+  "tolerance": 1e-06
+}

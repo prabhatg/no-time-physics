@@ -1,0 +1,7 @@
+{
+  "absolute_tolerance": 1e-06,
+  "availability": "every issuance counted; misses and exhausted records are unresolved",
+  "plot": "marked_span",
+  "primary": "every channel within absolute tolerance on each returned record",
+  "selected_because": "T371 returned 12/36 issued trials. The largest magnitude rival error on odd rate was -0.047027852, with candidate error +3.3306691e-16 at its own worst case. Ask if identical mean clock shifts guarantee the same interferometer visibility for an unresolved two-site ensemble."
+}

@@ -1,5 +1,7 @@
 # Physics without fundamental time
 
+**B138 · Fixed deposited energy, two clock species and a loaded ruler.** The current series covers T370–T372 and G433–G434. [Results and original downloads](docs/B138.md) · [Evidence and clean replays](docs/evidence.md) · [Theory checkpoint](docs/theory-after-B138.md) · [Assumption ledger](docs/physics-areas.md)
+
 **B137 · T369 and G432.** All five published-measurement comparisons have independent recalculations. The largest candidate discrepancy is 1.39 combined standard uncertainties. The 95 original archives from B118–B136 replayed. The five original B137 archives remain outstanding. [Live evidence](docs/evidence.md) · [Theory and next test](docs/theory-after-B137.md) · [Download the available evidence](project/B118-B137-reproducible-evidence.zip) · [SHA-256](docs/B118-B137-reproducible-evidence.sha256)
 
 **B136 · T367 and G429, last complete original-archive release.** Renewal changed the clock x by up to 0.2544. Removing pair coherence, which leaves all single-site marginals unchanged, changed a two-scatterer clock by up to 0.23834. [Evidence and downloads](docs/evidence.md) · [Theory checkpoint](docs/theory-after-B136.md)
