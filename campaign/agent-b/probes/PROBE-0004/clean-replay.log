@@ -1,0 +1,13 @@
+PROBE-0004 clean replay, 2026-12-09, Agent B
+source: git archive 57a362a7d3e8c708211e359febf79bbd4f60e55b campaign/agent-b/probes/PROBE-0004, extracted into an empty directory
+environment: Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1, Linux x86_64
+[1] reveal/sealed-source/make_launches.py with the revealed seed -> public inputs identical to inputs/optical-and-launch-records.json;
+    sealed truths and all 144 stage counts identical to reveal/sealed-truth-and-stage.json apart from the salt field
+[2] forecast.py on the regenerated inputs -> identical to the committed forecasts.json (frozen before the reveal at fb24ce7b)
+[3] score.py on the regenerated inputs, forecasts and sealed file -> PASS; output identical to committed score.json (exact JSON equality)
+[4] figure.py on the regenerated score -> byte-identical to figure.svg
+[5] commitments: sealed-source.tar.gz, sealed-truth-and-stage.json, the public inputs and forecasts.json all match commitments.json; the tar
+    members are byte-identical to reveal/sealed-source/; the encrypted escrow decrypts to the same two files
+[6] second runtime (Python 3.13.18, NumPy 2.3.5, SciPy 1.17.1): forecast.py and score.py rerun. Verdict, all seven checks, every inside/outside
+    decision and all 18 additivity calls identical; chi-square statistics within 7.3e-10 on W and I and 1.3e-5 on Z (near-singular inversions)
+not replayed here: Agent A's forecast (committed by salted hash 03071c35...0d795; bytes and salt not yet published)
