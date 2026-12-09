@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**B183 · Reconstructing hidden contacts with two clock standards.** New studies cover T470–T484 and G533–G547. [Current evidence and downloads](docs/evidence.md) · [Theory](docs/theory-after-B183.md) · [Results by area](docs/physics-areas.md)
+**B184 · First return of a finite scattering loop.** New studies cover T470–T487 and G533–G549. [Current evidence and downloads](docs/evidence.md) · [Theory](docs/theory-after-B184.md) · [Results by area](docs/physics-areas.md)
 
 [Download B158–B177, including all 100 original archives](project/B158-B177-originals.zip) · [Published SHA-256 and replay receipts](docs/B158-B177-verification.md) · [What changed in the theory](docs/B158-B177-synthesis.md)
 

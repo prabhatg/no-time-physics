@@ -1,0 +1,552 @@
+[
+  {
+    "alt": [
+      0.15,
+      0.26
+    ],
+    "arms": [
+      1.0,
+      0.8
+    ],
+    "erase": true,
+    "gauge": 0.0,
+    "keep": 0.63,
+    "label": "straight",
+    "label_seed": 17,
+    "load": 0.5,
+    "other_springs": [
+      12.0,
+      12.0
+    ],
+    "plate": 0.0,
+    "rails": [
+      [
+        [
+          1.0,
+          9.0
+        ],
+        [
+          1.0,
+          9.0
+        ]
+      ],
+      [
+        [
+          1.8,
+          6.0
+        ]
+      ]
+    ],
+    "reserve": 5,
+    "role": "calibration",
+    "route_credit": 2,
+    "route_hops": 2,
+    "sequence": [
+      0.24,
+      0.62
+    ],
+    "slots": 1,
+    "spring": 1.2,
+    "springs": [
+      9.0,
+      9.0
+    ],
+    "threshold": 2,
+    "torque": 0.0
+  },
+  {
+    "alt": [
+      0.15,
+      0.26
+    ],
+    "arms": [
+      1.0,
+      0.8
+    ],
+    "erase": true,
+    "gauge": 0.0,
+    "keep": 0.63,
+    "label": "loaded",
+    "label_seed": 17,
+    "load": 0.5,
+    "other_springs": [
+      12.0,
+      12.0
+    ],
+    "plate": 0.0,
+    "rails": [
+      [
+        [
+          1.0,
+          9.0
+        ],
+        [
+          1.0,
+          9.0
+        ]
+      ],
+      [
+        [
+          1.8,
+          6.0
+        ]
+      ]
+    ],
+    "reserve": 5,
+    "role": "held-out",
+    "route_credit": 2,
+    "route_hops": 2,
+    "sequence": [
+      0.24,
+      0.62
+    ],
+    "slots": 1,
+    "spring": 1.2,
+    "springs": [
+      9.0,
+      9.0
+    ],
+    "threshold": 2,
+    "torque": 0.9
+  },
+  {
+    "alt": [
+      0.15,
+      0.26
+    ],
+    "arms": [
+      1.0,
+      0.8
+    ],
+    "erase": true,
+    "gauge": 0.0,
+    "keep": 0.63,
+    "label": "reversed-torque",
+    "label_seed": 17,
+    "load": 0.5,
+    "other_springs": [
+      12.0,
+      12.0
+    ],
+    "plate": 0.0,
+    "rails": [
+      [
+        [
+          1.0,
+          9.0
+        ],
+        [
+          1.0,
+          9.0
+        ]
+      ],
+      [
+        [
+          1.8,
+          6.0
+        ]
+      ]
+    ],
+    "reserve": 5,
+    "role": "held-out",
+    "route_credit": 2,
+    "route_hops": 2,
+    "sequence": [
+      0.24,
+      0.62
+    ],
+    "slots": 1,
+    "spring": 1.2,
+    "springs": [
+      9.0,
+      9.0
+    ],
+    "threshold": 2,
+    "torque": -0.9
+  },
+  {
+    "alt": [
+      0.15,
+      0.26
+    ],
+    "arms": [
+      1.0,
+      0.8
+    ],
+    "erase": true,
+    "gauge": 0.0,
+    "keep": 0.63,
+    "label": "stiff-joint",
+    "label_seed": 17,
+    "load": 0.5,
+    "other_springs": [
+      12.0,
+      12.0
+    ],
+    "plate": 0.0,
+    "rails": [
+      [
+        [
+          1.0,
+          9.0
+        ],
+        [
+          1.0,
+          9.0
+        ]
+      ],
+      [
+        [
+          1.8,
+          6.0
+        ]
+      ]
+    ],
+    "reserve": 5,
+    "role": "held-out",
+    "route_credit": 2,
+    "route_hops": 2,
+    "sequence": [
+      0.24,
+      0.62
+    ],
+    "slots": 1,
+    "spring": 2.4,
+    "springs": [
+      9.0,
+      9.0
+    ],
+    "threshold": 2,
+    "torque": 0.9
+  },
+  {
+    "alt": [
+      0.15,
+      0.26
+    ],
+    "arms": [
+      1.0,
+      0.8
+    ],
+    "erase": true,
+    "gauge": 0.0,
+    "keep": 0.63,
+    "label": "soft-joint",
+    "label_seed": 17,
+    "load": 0.5,
+    "other_springs": [
+      12.0,
+      12.0
+    ],
+    "plate": 0.0,
+    "rails": [
+      [
+        [
+          1.0,
+          9.0
+        ],
+        [
+          1.0,
+          9.0
+        ]
+      ],
+      [
+        [
+          1.8,
+          6.0
+        ]
+      ]
+    ],
+    "reserve": 5,
+    "role": "held-out",
+    "route_credit": 2,
+    "route_hops": 2,
+    "sequence": [
+      0.24,
+      0.62
+    ],
+    "slots": 1,
+    "spring": 0.7,
+    "springs": [
+      9.0,
+      9.0
+    ],
+    "threshold": 2,
+    "torque": 0.9
+  },
+  {
+    "alt": [
+      0.15,
+      0.26
+    ],
+    "arms": [
+      0.7,
+      1.2
+    ],
+    "erase": true,
+    "gauge": 0.0,
+    "keep": 0.63,
+    "label": "different-arms",
+    "label_seed": 17,
+    "load": 0.5,
+    "other_springs": [
+      12.0,
+      12.0
+    ],
+    "plate": 0.0,
+    "rails": [
+      [
+        [
+          1.0,
+          9.0
+        ],
+        [
+          1.0,
+          9.0
+        ]
+      ],
+      [
+        [
+          1.8,
+          6.0
+        ]
+      ]
+    ],
+    "reserve": 5,
+    "role": "held-out",
+    "route_credit": 2,
+    "route_hops": 2,
+    "sequence": [
+      0.24,
+      0.62
+    ],
+    "slots": 1,
+    "spring": 1.2,
+    "springs": [
+      9.0,
+      9.0
+    ],
+    "threshold": 2,
+    "torque": 0.9
+  },
+  {
+    "alt": [
+      0.15,
+      0.26
+    ],
+    "arms": [
+      1.0,
+      0.8
+    ],
+    "erase": true,
+    "gauge": 0.0,
+    "keep": 0.63,
+    "label": "relabeled",
+    "label_seed": 822,
+    "load": 0.5,
+    "other_springs": [
+      12.0,
+      12.0
+    ],
+    "plate": 0.0,
+    "rails": [
+      [
+        [
+          1.0,
+          9.0
+        ],
+        [
+          1.0,
+          9.0
+        ]
+      ],
+      [
+        [
+          1.8,
+          6.0
+        ]
+      ]
+    ],
+    "reserve": 5,
+    "role": "held-out",
+    "route_credit": 2,
+    "route_hops": 2,
+    "sequence": [
+      0.24,
+      0.62
+    ],
+    "slots": 1,
+    "spring": 1.2,
+    "springs": [
+      9.0,
+      9.0
+    ],
+    "threshold": 2,
+    "torque": 0.9
+  },
+  {
+    "alt": [
+      0.15,
+      0.26
+    ],
+    "arms": [
+      1.0,
+      0.8
+    ],
+    "erase": true,
+    "gauge": 0.0,
+    "keep": 0.63,
+    "label": "small-angle",
+    "label_seed": 17,
+    "load": 0.5,
+    "other_springs": [
+      12.0,
+      12.0
+    ],
+    "plate": 0.0,
+    "rails": [
+      [
+        [
+          1.0,
+          9.0
+        ],
+        [
+          1.0,
+          9.0
+        ]
+      ],
+      [
+        [
+          1.8,
+          6.0
+        ]
+      ]
+    ],
+    "reserve": 5,
+    "role": "held-out",
+    "route_credit": 2,
+    "route_hops": 2,
+    "sequence": [
+      0.24,
+      0.62
+    ],
+    "slots": 1,
+    "spring": 1.2,
+    "springs": [
+      9.0,
+      9.0
+    ],
+    "threshold": 2,
+    "torque": 0.12
+  },
+  {
+    "alt": [
+      0.15,
+      0.26
+    ],
+    "arms": [
+      1.0,
+      0.8
+    ],
+    "erase": true,
+    "gauge": 0.0,
+    "keep": 0.63,
+    "label": "late-link",
+    "label_seed": 17,
+    "load": 0.5,
+    "other_springs": [
+      12.0,
+      12.0
+    ],
+    "plate": 0.0,
+    "rails": [
+      [
+        [
+          1.0,
+          9.0
+        ],
+        [
+          1.0,
+          9.0
+        ]
+      ],
+      [
+        [
+          1.8,
+          6.0
+        ]
+      ]
+    ],
+    "reserve": 5,
+    "role": "receiver-control",
+    "route_credit": 2,
+    "route_hops": 3,
+    "sequence": [
+      0.24,
+      0.62
+    ],
+    "slots": 1,
+    "spring": 1.2,
+    "springs": [
+      9.0,
+      9.0
+    ],
+    "threshold": 2,
+    "torque": -0.9
+  },
+  {
+    "alt": [
+      0.15,
+      0.26
+    ],
+    "arms": [
+      1.0,
+      0.8
+    ],
+    "erase": true,
+    "gauge": 0.0,
+    "keep": 0.63,
+    "label": "full-recorder",
+    "label_seed": 17,
+    "load": 0.5,
+    "other_springs": [
+      12.0,
+      12.0
+    ],
+    "plate": 0.0,
+    "rails": [
+      [
+        [
+          1.0,
+          9.0
+        ],
+        [
+          1.0,
+          9.0
+        ]
+      ],
+      [
+        [
+          1.8,
+          6.0
+        ]
+      ]
+    ],
+    "reserve": 5,
+    "role": "receiver-control",
+    "route_credit": 2,
+    "route_hops": 2,
+    "sequence": [
+      0.24,
+      0.62
+    ],
+    "slots": 0,
+    "spring": 1.2,
+    "springs": [
+      9.0,
+      9.0
+    ],
+    "threshold": 2,
+    "torque": -0.9
+  }
+]
