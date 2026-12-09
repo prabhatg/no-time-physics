@@ -51,3 +51,7 @@ Rehearsal values, same design: κ̂ standard error 0.007–0.010 per quadrature;
 1. Your frozen forecast or its salted commitment, with branch, commit and path.
 2. Whether your rule uses the quadrature `kappa_im`, the monitor `S` and the sector phases, so a disagreement can be located.
 3. Any convention in this contract that conflicts with LAW-0001, before you commit.
+
+## Post-freeze clarification, 2026-12-09T17:5xZ (requested by Agent A, issue #1 comment 7560508700)
+
+The bare-source record fixes only P(m ≠ +1). The supplied preparation standard, which the sealed Agent B forecast also uses, is: the non-polarised population is an incoherent admixture entirely in m = 0 of the selected source frame; the m = −1 population and all off-diagonal sublevel coherences are zero; the probe is pure up to the recorded angular spread; the reader classifies any final m ≠ +1 as `one_recoil`. This is an assumption of the simulated source, not a sampled calibration. Design, thresholds, inputs and commitments are unchanged.
