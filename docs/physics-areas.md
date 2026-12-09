@@ -1,4 +1,4 @@
-# Physics areas through B167
+# Physics areas through B168
 
 Each linked study identifies the event rule, arguments available to the instrument, signed results and physical assumptions.
 
@@ -34,5 +34,7 @@ Each linked study identifies the event rule, arguments available to the instrume
 | [B167](B167.md) | Electromagnetism and clock transport | Chart jump leaves charge probability at 0.890327; same numerical physical pulse gives 0.179287 | Reference gap/action, hopping, electric energy and signed flux meter | Finite U(1) electric link, ordered gates, temporal chart transports and prescribed Hamiltonian | Unsigned flux and omitted temporal chart transport fail; a continuum Maxwell source is open |
 | [B167](B167.md) | Mechanics and independent distance | Light gauge-loaded spring reads 4.449555 instead of initial-field stress prediction 4.637377 | Rest marks, stiffness, mass and electric energy slope | Classical spring, open flux link, supplied sample gate and geometric length scale | Frozen electric stress fails despite matching its initial calibration |
 | [B167](B167.md) | Quantum action and measurement | Two exactly clock-equivalent rescalings have deposited energies 0.557587 and 1.486899; minimax absolute-energy error at least 0.464656 | External absolute energy calibration needed to fix the material multiplier | Common ratios H/ℏ, source duration, Born rule, reference energy and charge clock | Absolute ℏ remains unidentifiable from the clock records alone |
+| [B168](B168.md) | Strong-interaction analogue | 20-configurational-state gauge-link transport reproduces the 3J,4J,3J singlet hopping and Casimir-sensitive returns | Edge hopping and fundamental electric gap | Three colors, microscopic color contraction, fermions, finite quantum link with no plaquette | Additive color flux cost and constant middle hopping fail in held-out transfer. |
+| [B168](B168.md) | Quantum measurement and clocks | Casimir-degenerate projection and conditional Ramsey phase respond to transported flux | Same edge calibration and prescribed ancilla coupling | Born instrument, externally ordered Hamiltonian and ℏ=1 | Full k readout and initial-flux-only clock fail. |
 
 [B138–B157 synthesis](B138-B157-synthesis.md) · [Previous evidence](evidence_B157.md) · [Previous sector results](physics-areas_B157.md)

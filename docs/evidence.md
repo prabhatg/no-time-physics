@@ -1,11 +1,12 @@
 # Physics without fundamental time
 
-**B167 · 50 new studies through T444 and G507.** The five originals for this batch were downloaded at their public commit and replayed from clean extractions.
+**B168 · 55 new studies through T447 and G509.** The five new originals passed local clean replays.
 
-[Latest batch and downloads](B167.md) · [Theory checkpoint](theory-after-B167.md) · [Physics areas and assumed scales](physics-areas_B167.md)
+[Latest batch and downloads](B168.md) · [Theory checkpoint](theory-after-B168.md) · [Physics areas and assumed scales](physics-areas_B168.md)
 
 | Batch | Physical comparison | Reproduction |
 |---|---|---|
+| [B168](B168.md) | Three colors transport matter and electric flux across one finite link | [Theory](theory-after-B168.md) · [SHA-256](B168_checksums.sha256) · [Replay](replay/B168-local.jsonl) |
 | [B167](B167.md) | A dynamical electric link distinguishes gauge convention, force and absolute action | [Theory](theory-after-B167.md) · [SHA-256](B167_checksums.sha256) · [Replay](replay/B167.jsonl) |
 | [B166](B166.md) | Two material emitters, a retained field and a phase/action standard | [Theory](theory-after-B166.md) · [SHA-256](B166_checksums.sha256) · [Replay](replay/B166.jsonl) |
 | [B165](B165.md) | A charged bond moves its own clock trigger and ruler | [Theory](theory-after-B165.md) · [SHA-256](B165_checksums.sha256) · [Replay](replay/B165.jsonl) |
@@ -21,4 +22,4 @@
 
 All 100 originals in B138–B157 were replayed. B118–B136 have 95 verified originals. B137 has five independently recalculated comparisons. Its original archives and scoped histories remain outstanding. [Historical provenance](B137-publication-recovery.md)
 
-The next identifiers are **B168, T445, G508**.
+The next identifiers are **B169, T448, G510**.
