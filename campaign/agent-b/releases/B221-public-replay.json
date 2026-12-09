@@ -1,0 +1,38 @@
+{
+ "revision": "0bd78e2980420bf845b56831e14cf3e8465dda72",
+ "checks": {
+  "release_checksums": true,
+  "manifest_rows": {
+   "PROBE-0001": "T578",
+   "PROBE-0002": "G640"
+  },
+  "relative_links": true,
+  "PROBE-0001": {
+   "score_identical": true,
+   "verdict": "PASS: the phase-sensitive calibration separates matched-tomogram preparations and its forecast holds",
+   "registered_chi2": {
+    "B:candidate": 13.93,
+    "B:R1_tomogram": 41826.97,
+    "B:R2_fixed_record": 46058.42,
+    "B:R3_real_part": 24.39,
+    "A:A direct tensor coherent": 13.8,
+    "A:A direct tensor coherent, clarified m0 supplemental": 13.1,
+    "B:R1_nominal": 48644.74,
+    "B:R2_nominal": 79393.03
+   },
+   "commitments": true
+  },
+  "PROBE-0002": {
+   "forecasts_identical": true,
+   "score_identical": true,
+   "verdict": "PASS: conditioning rule holds; absolute span and pair differences separate as forecast",
+   "commitments": true,
+   "candidate_chi2": {
+    "W": 42.5,
+    "I": 40.2,
+    "Z": 45.4
+   }
+  }
+ },
+ "all_passed": true
+}
