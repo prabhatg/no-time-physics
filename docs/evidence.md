@@ -1,12 +1,12 @@
 # Physics without fundamental time
 
-**B179 · 10 new studies through T474 and G537.** The five new originals passed local clean replays.
+**B179 · 10 new studies through T474 and G537.** The five originals for this batch were downloaded at their public commit and replayed from clean extractions.
 
 [Latest batch and downloads](B179.md) · [Theory checkpoint](theory-after-B179.md) · [Physics areas and assumed scales](physics-areas_B179.md)
 
 | Batch | Physical comparison | Reproduction |
 |---|---|---|
-| [B179](B179.md) | A transported laboratory and a remote receiving gate | [Theory](theory-after-B179.md) · [SHA-256](B179_checksums.sha256) · [Replay](replay/B179-local.jsonl) |
+| [B179](B179.md) | A transported laboratory and a remote receiving gate | [Theory](theory-after-B179.md) · [SHA-256](B179_checksums.sha256) · [Replay](replay/B179.jsonl) |
 | [B178](B178.md) | One redshift law for a first-exchange phase and two independently returned pulse streams | [Theory](theory-after-B178.md) · [SHA-256](B178_checksums.sha256) · [Replay](replay/B178.jsonl) |
 
 [B158–B177 synthesis](B158-B177-synthesis.md) · [Previous evidence](evidence_B177.md) · [Previous sector results](physics-areas_B177.md)
