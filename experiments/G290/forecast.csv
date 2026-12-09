@@ -1,0 +1,13 @@
+case,reading,rule,prediction,tolerance
+0.65/0.65,conditional_CHSH,joint,1.8384776311,0.01
+0.65/0.9,conditional_CHSH,joint,1.8384776311,0.01
+0.65/1,conditional_CHSH,joint,1.8384776311,0.01
+0.94/0.65,conditional_CHSH,joint,2.6587214973,0.01
+0.94/0.9,conditional_CHSH,joint,2.6587214973,0.01
+0.94/1,conditional_CHSH,joint,2.6587214973,0.01
+0.65/0.65,conditional_CHSH,separable,0.91923881554,0.01
+0.65/0.9,conditional_CHSH,separable,0.91923881554,0.01
+0.65/1,conditional_CHSH,separable,0.91923881554,0.01
+0.94/0.65,conditional_CHSH,separable,1.3293607486,0.01
+0.94/0.9,conditional_CHSH,separable,1.3293607486,0.01
+0.94/1,conditional_CHSH,separable,1.3293607486,0.01

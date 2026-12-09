@@ -1,0 +1,13 @@
+case,reading,rule,prediction,tolerance
+0.65/0.65,double_detection_probability,joint,0.4225,0.01
+0.65/0.9,double_detection_probability,joint,0.81,0.01
+0.65/1,double_detection_probability,joint,1,0.01
+0.94/0.65,double_detection_probability,joint,0.4225,0.01
+0.94/0.9,double_detection_probability,joint,0.81,0.01
+0.94/1,double_detection_probability,joint,1,0.01
+0.65/0.65,double_detection_probability,discard_misses,1,0.01
+0.65/0.9,double_detection_probability,discard_misses,1,0.01
+0.65/1,double_detection_probability,discard_misses,1,0.01
+0.94/0.65,double_detection_probability,discard_misses,1,0.01
+0.94/0.9,double_detection_probability,discard_misses,1,0.01
+0.94/1,double_detection_probability,discard_misses,1,0.01
