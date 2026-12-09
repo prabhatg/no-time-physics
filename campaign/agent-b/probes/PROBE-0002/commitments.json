@@ -1,0 +1,13 @@
+{
+ "lane": "PROBE-0002",
+ "agent": "B",
+ "algorithm": "SHA-256 of the exact file bytes; each sealed file carries its own random salt",
+ "stage_1_design_freeze": {
+  "sealed_source_tar_gz": {
+   "sha256": "87003430306b93a5f55f7d3bd87475b0e5c225e9946c778a19dd9dad31ae11eb",
+   "bytes": 3056,
+   "contents": "specimen and stage generator, coverage study, salt"
+  }
+ },
+ "stage_2_after_issue": "hash of the sealed truth and stage counts is added by the next commit"
+}

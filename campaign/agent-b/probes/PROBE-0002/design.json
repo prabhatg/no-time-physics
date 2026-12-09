@@ -1,0 +1,49 @@
+{
+  "lane": "PROBE-0002",
+  "agent": "B",
+  "title": "Does an independently calibrated third colour restore a span hidden by two proportional optical equations?",
+  "status": "simulation; no laboratory data",
+  "baseline_main": "7fb59fb1e041351442940e4f504416d02d0e89bd",
+  "closest_study": "G597 and supplements/B217-spatial-audit",
+  "units": "G597 bench units: half-transit = group index x thickness with c = 1; stage length units",
+  "families": [
+    "W",
+    "I",
+    "Z"
+  ],
+  "calibration": {
+    "common_mode_relative_sd": 0.0005,
+    "independent_relative_sd": 0.0005,
+    "description": "calibrated index = truth x (1 + common-mode per material + independent per colour and material); one independent draw per bench (calibration campaign)"
+  },
+  "timing": {
+    "half_transit_sd": 0.0004
+  },
+  "stage": {
+    "pitch": 0.00031,
+    "zero_count": 137,
+    "calibration": "separate specimen, 3.10 length units in 10000 counts (G597)",
+    "rounding_sd": 8.948929172439144e-05
+  },
+  "rules": [
+    "candidate_conditioned",
+    "rank3_timing_only",
+    "diag_index",
+    "g597_two_colour"
+  ],
+  "thresholds": {
+    "absolute_resolution_target": 0.016666666666666666,
+    "absolute_resolution_origin": "one third of the G597 matched-pair half-gap 0.05",
+    "pair_call_z": 3.0,
+    "joint_region_level": 0.99,
+    "joint_region_dof": 48,
+    "joint_region_chi2": 73.68263852010573,
+    "g597_tolerance": 0.00016,
+    "g597_determinant_floor": 1e-05,
+    "bracket_slack_relative": 0.005,
+    "I_min_pairs_called": 18
+  },
+  "linearisation_iterations": 12,
+  "benches_per_family": 6,
+  "pairs_per_bench": 4
+}
