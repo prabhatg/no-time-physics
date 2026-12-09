@@ -1,12 +1,12 @@
 # Physics without fundamental time
 
-**B166 · 45 new studies through T442 and G504.** The five new originals passed local clean replays.
+**B166 · 45 new studies through T442 and G504.** The five originals for this batch were downloaded at their public commit and replayed from clean extractions.
 
 [Latest batch and downloads](B166.md) · [Theory checkpoint](theory-after-B166.md) · [Physics areas and assumed scales](physics-areas_B166.md)
 
 | Batch | Physical comparison | Reproduction |
 |---|---|---|
-| [B166](B166.md) | Two material emitters, a retained field and a phase/action standard | [Theory](theory-after-B166.md) · [SHA-256](B166_checksums.sha256) · [Replay](replay/B166-local.jsonl) |
+| [B166](B166.md) | Two material emitters, a retained field and a phase/action standard | [Theory](theory-after-B166.md) · [SHA-256](B166_checksums.sha256) · [Replay](replay/B166.jsonl) |
 | [B165](B165.md) | A charged bond moves its own clock trigger and ruler | [Theory](theory-after-B165.md) · [SHA-256](B165_checksums.sha256) · [Replay](replay/B165.jsonl) |
 | [B164](B164.md) | An autonomous threshold clock can have an order-independent terminal count | [Theory](theory-after-B164.md) · [SHA-256](B164_checksums.sha256) · [Replay](replay/B164.jsonl) |
 | [B163](B163.md) | Two local return clocks compete for recoverable energy | [Theory](theory-after-B163.md) · [SHA-256](B163_checksums.sha256) · [Replay](replay/B163.jsonl) |
