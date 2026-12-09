@@ -1,4 +1,4 @@
-# Physics areas through B139
+# Physics areas through B140
 
 The entries describe conditional deductions and simulated measurements. Each linked batch names its observable, admissible instruments, conditions for failure and data sources. The cross-sector program tests whether the same local interaction supplies multiple instrument readings.
 
@@ -11,5 +11,7 @@ The entries describe conditional deductions and simulated measurements. Each lin
 | [B139](B139.md) | Quantum matter and time | Identical one-exposure offset distributions yield echo +1 or −0.983408 depending on cross-exposure pairing; worst-case marginal-only error at least 0.991704. | Mechanical pressure scale, longitudinal coupling and analyzer phase. | Two-level gates, site pairing, an external clock and refocusing pulse. | Always-static echo and commutative total exposure both fail. |
 | [B139](B139.md) | Mechanics | Signed finite-delay inverse kicks give ±0.309504 tip shift at the same zero terminal momentum. | Force pickup and externally calibrated actuator settings. | Unit mass, externally supplied duration and position scale. | Net impulse alone fails for position. |
 | [B139](B139.md) | Condensed matter and spatial measurement | Equal impulses at opposite sites give different right marks; a center-only prediction errs by 0.0758101. | Pulse strength from pressure calibration. | Two grounded oscillators, intersite stiffness, spatial marks and gate. | Center mode alone fails; antisymmetric mode is required by this readout. |
+| [B140](B140.md) | Electromagnetism and quantum mechanics | Closed oscillator loops return to the same zero occupation with phases ±0.3404544 rad; a finite force burst gives 0.008891402 rad. | Pressure-force scale and displacement quadrature gain. | Harmonic Hamiltonian, canonical action unit, finite pulse duration and reference arm. | Final energy alone and unsigned second-loop area fail; a classical wave-phase model remains open. |
+| [B140](B140.md) | Mechanics and material distance | An internal mode yields spans 2.69675953 and 3.30324047 with an identical center trajectory. | Applied impulse from pressure and independent mark scale. | Two unit masses, unit grounding and link stiffness, rest length 3, specified readout gate. | A center-only spatial rule fails. |
 
 [Earlier physics-area ledger through B137](physics-areas_B137.md) · [Historical provenance](B137-publication-recovery.md)

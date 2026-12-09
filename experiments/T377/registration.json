@@ -1,0 +1,7 @@
+{
+  "absolute_tolerance": 1e-06,
+  "availability": "every issuance counted; misses and exhausted records are unresolved",
+  "plot": "force_branch_phase",
+  "primary": "every channel within absolute tolerance on each returned record",
+  "selected_because": "T376 returned 12/36 issued trials. The largest magnitude rival error on analyzer sine was -0.25920512, with candidate error -1.110223e-16 at its own worst case. Replace the loop vertices by a finite-duration force burst and predict the phase generated while the oscillator moves."
+}

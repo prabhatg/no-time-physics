@@ -1,0 +1,27 @@
+{
+  "all_channel_candidate_pass": 12,
+  "all_channel_rival_pass": 2,
+  "channels": {
+    "ringdown_mark": {
+      "candidate_trial": "f2-p-0",
+      "max_observed": 0.1338742497784191,
+      "min_observed": -0.1338742497784191,
+      "rival_trial": "f1-p-0",
+      "worst_candidate_signed": -2.4644520632555178e-08,
+      "worst_rival_signed": -0.1338742497784191
+    },
+    "ringdown_velocity": {
+      "candidate_trial": "f2-p-0",
+      "max_observed": 0.3020151811349621,
+      "min_observed": -0.3020151811349621,
+      "rival_trial": "f2-p-0",
+      "worst_candidate_signed": 3.287059219259092e-08,
+      "worst_rival_signed": 0.3020151811349621
+    }
+  },
+  "exhausted_record": 12,
+  "issued": 36,
+  "missed_return": 12,
+  "observed": 12,
+  "tolerance": 1e-06
+}

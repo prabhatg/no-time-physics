@@ -1,0 +1,7 @@
+{
+  "absolute_tolerance": 1e-06,
+  "availability": "every issuance counted; misses and exhausted records are unresolved",
+  "plot": "marked_separation",
+  "primary": "every channel within absolute tolerance on each returned record",
+  "selected_because": "G438 returned 12/36 issued trials. The largest magnitude rival error on ringdown mark was -0.13387425, with candidate error -2.4644521e-08 at its own worst case. Construct two preparations with the same center record and score whether a separate marked separation distinguishes them."
+}

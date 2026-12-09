@@ -1,0 +1,7 @@
+{
+  "absolute_tolerance": 1e-06,
+  "availability": "every issuance counted; misses and exhausted records are unresolved",
+  "plot": "analyzer_sine",
+  "primary": "every channel within absolute tolerance on each returned record",
+  "selected_because": "T375 returned 12/36 issued trials. The largest magnitude rival error on ramsey loop phase was -0.3404544, with candidate error -5.5511151e-17 at its own worst case. Compose two unequal signed loops and test phase transfer into a measured analyzer population."
+}
