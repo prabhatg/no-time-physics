@@ -1,12 +1,12 @@
 # Physics without fundamental time
 
-**B159 · 10 new studies through T424 and G487.** The five new originals passed local clean replays.
+**B159 · 10 new studies through T424 and G487.** The five originals for this batch were downloaded at their public commit and replayed from clean extractions.
 
 [Latest batch and downloads](B159.md) · [Theory checkpoint](theory-after-B159.md) · [Physics areas and assumed scales](physics-areas_B159.md)
 
 | Batch | Physical comparison | Reproduction |
 |---|---|---|
-| [B159](B159.md) | The paid impulse history changes a finite-band clock at its local home crossing | [Theory](theory-after-B159.md) · [SHA-256](B159_checksums.sha256) · [Replay](replay/B159-local.jsonl) |
+| [B159](B159.md) | The paid impulse history changes a finite-band clock at its local home crossing | [Theory](theory-after-B159.md) · [SHA-256](B159_checksums.sha256) · [Replay](replay/B159.jsonl) |
 | [B158](B158.md) | Finite-bandwidth matter clocks can reverse the sign of the ideal reunion gap | [Theory](theory-after-B158.md) · [SHA-256](B158_checksums.sha256) · [Replay](replay/B158.jsonl) |
 
 [B138–B157 synthesis](B138-B157-synthesis.md) · [Previous evidence](evidence_B157.md) · [Previous sector results](physics-areas_B157.md)
