@@ -1,12 +1,12 @@
 # Physics without fundamental time
 
-**B161 · 20 new studies through T429 and G492.** The five new originals passed local clean replays.
+**B161 · 20 new studies through T429 and G492.** The five originals for this batch were downloaded at their public commit and replayed from clean extractions.
 
 [Latest batch and downloads](B161.md) · [Theory checkpoint](theory-after-B161.md) · [Physics areas and assumed scales](physics-areas_B161.md)
 
 | Batch | Physical comparison | Reproduction |
 |---|---|---|
-| [B161](B161.md) | Two clocks at a causal join, with no shared period | [Theory](theory-after-B161.md) · [SHA-256](B161_checksums.sha256) · [Replay](replay/B161-local.jsonl) |
+| [B161](B161.md) | Two clocks at a causal join, with no shared period | [Theory](theory-after-B161.md) · [SHA-256](B161_checksums.sha256) · [Replay](replay/B161.jsonl) |
 | [B160](B160.md) | Mechanically triggered spin gates retain the order of paid contacts | [Theory](theory-after-B160.md) · [SHA-256](B160_checksums.sha256) · [Replay](replay/B160.jsonl) |
 | [B159](B159.md) | The paid impulse history changes a finite-band clock at its local home crossing | [Theory](theory-after-B159.md) · [SHA-256](B159_checksums.sha256) · [Replay](replay/B159.jsonl) |
 | [B158](B158.md) | Finite-bandwidth matter clocks can reverse the sign of the ideal reunion gap | [Theory](theory-after-B158.md) · [SHA-256](B158_checksums.sha256) · [Replay](replay/B158.jsonl) |
