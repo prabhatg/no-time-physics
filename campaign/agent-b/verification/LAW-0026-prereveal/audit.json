@@ -1,0 +1,69 @@
+{
+ "coherence_factor_inferred_from_published_route_readings": 0.988036,
+ "route_readings_own_quadrature_times_coherence": {
+  "A": -0.08768088860000461,
+  "B": -0.16230667236080304,
+  "C": -0.1269364139789162
+ },
+ "published_route_readings": {
+  "A": -0.087681,
+  "B": -0.162307,
+  "C": -0.126936
+ },
+ "joint_both_read_cells": {
+  "early_early": 0.24668217443508644,
+  "early_late": 0.4068068255639473,
+  "late_early": 0.0031898256002176207,
+  "late_late": 0.28422117440074846
+ },
+ "second_return_twin_rival": {
+  "definition": "a hidden fraction q of particles has flights 2 and 3 exchanged; every pointer record, joint frequency, heat and ruler reading is unchanged",
+  "signed_spin_sums_per_issue_candidate_q0": {
+   "early_early": -0.03139872399310859,
+   "early_late": -0.06584838920764366,
+   "late_early": -0.00033865703528032247,
+   "late_late": -0.02510293337136221
+  },
+  "signed_spin_sums_per_issue_q_half": {
+   "early_early": -0.03135523715694854,
+   "early_late": -0.05864407001712111,
+   "late_early": -0.0002723566327773159,
+   "late_late": -0.01411916669003075
+  },
+  "change_per_unit_q": {
+   "early_early": 8.697367232011338e-05,
+   "early_late": 0.014408638381045093,
+   "late_early": 0.00013260080500601313,
+   "late_late": 0.021967533362662918
+  },
+  "sampling_sd_per_issue": {
+   "early_early": 0.0015548264563814984,
+   "early_late": 0.0019966739569911465,
+   "late_early": 0.00017680579991089852,
+   "late_late": 0.0016689420328841068
+  },
+  "shift_in_sampling_sd_at_q_half": {
+   "early_early": 0.02796893246932672,
+   "early_late": 3.6081600430042027,
+   "late_early": 0.3749899750823713,
+   "late_late": 6.581275122150504
+  },
+  "noncentrality_per_q_squared_sampling_only": 225.89360348785985,
+  "q_at_which_expected_Q_reaches_cutoff_27.68825": 0.25499581990659104
+ },
+ "heat": {
+  "candidate_entropy_nats": 1.333962216941116,
+  "sampling_sd_of_plug_in_entropy_at_100000": 0.0025240704306937907,
+  "calorimeter_noise_sd": 0.0025,
+  "note": "the sampling term is an exact linear function of the eight frequency residuals and is absent from sampling_cov() in the frozen scorer"
+ },
+ "factorized_rival": {
+  "late_early_cell_candidate": 0.0031898256002176207,
+  "late_early_cell_factorized": 0.07632688001104068,
+  "events_at_100000": [
+   319,
+   7633
+  ],
+  "z_of_candidate_truth_under_factorized_from_this_cell_alone": -87.10429246759479
+ }
+}
