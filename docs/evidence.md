@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · through T202 and G264 · 8 December 2026 (Eastern)**
+**Project research index · through T204 and G267 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -10,7 +10,21 @@ Project instructions for recovering experiments, preserving new results, and res
 
 ## Current handoff for the next run
 
-[Batch 70](B70.md). Let recoil be recorded by a finite quantized material oscillator and test its fringe and displacement.
+[Batch 71](B71.md). Test a local exchange rule in an explicitly constrained charge-and-link sector.
+
+## B71 · Quantum recoil and the material record of a kick
+
+A position-sensitive terminal pickup reads the real quadrature of the coherent displacement. An intensity-only description loses its sign and magnitude.
+
+| Experiment | Primary model | Readings within threshold | Archive |
+|---|---|---:|---|
+| [T203 · Ramsey quadratures after two quantum kicks](../experiments/T203/result.md) | coherent recoil | 32/32 | [ZIP](../project/T203_experiment.zip) |
+| [T204 · Return to the motional ground state](../experiments/T204/result.md) | coherent recoil | 16/16 | [ZIP](../project/T204_experiment.zip) |
+| [G265 · Single-phonon sideband yield](../experiments/G265/result.md) | coherent recoil | 16/16 | [ZIP](../project/G265_experiment.zip) |
+| [G266 · Energy deposited in a bound emitter](../experiments/G266/result.md) | coherent recoil | 16/16 | [ZIP](../project/G266_experiment.zip) |
+| [G267 · Position shift at the final pulse](../experiments/G267/result.md) | coherent recoil | 16/16 | [ZIP](../project/G267_experiment.zip) |
+
+[Archive checksums](B71_checksums.sha256) · [Verified archive replays](replay/B71.jsonl)
 
 ## B70 · Two electromagnetic modes on a shared return schedule
 

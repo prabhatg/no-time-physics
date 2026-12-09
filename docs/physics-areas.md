@@ -1,5 +1,9 @@
 # Physics areas, measurements and supplied laws
 
+## B71 · Quantum recoil and the material record of a kick
+
+A position-sensitive terminal pickup reads the real quadrature of the coherent displacement. An intensity-only description loses its sign and magnitude. [Evidence](B71.md)
+
 ## B70 · Two electromagnetic modes on a shared return schedule
 
 The meter integrates the electrode field difference. The isolated circuit cannot infer that impulse from its own calibrated oscillation period. [Evidence](B70.md)
