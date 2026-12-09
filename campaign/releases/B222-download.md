@@ -1,8 +1,10 @@
-# B222 originals and replay
+# B222 originals and replay at four studies
+
+The [complete five-study release](B222-complete-download.md) includes the subsequent shuttle-stage study. The four original study ZIPs are permanently pinned in a [standalone download](https://codeload.github.com/prabhatg/no-time-physics/zip/069896c1dbb5e3038b94a60e8d4cc35b651d48ce).
 
 [Download the four original study ZIPs together, with the manifest and offline T582 history supplement](https://codeload.github.com/prabhatg/no-time-physics/zip/069896c1dbb5e3038b94a60e8d4cc35b651d48ce). [T582 history restoration](../agent-a/peer/PROBE-0003/history/README.md).
 
-B222 has four verified studies on its common manifest, three simulations (T582–T584) and one retrospective measurement comparison (G642). The fifth slot remains open for G641, reserved for B’s independent spatial instrument. The downloadable Agent A subset below includes the unaltered study archives with their forecasts, measurements, scoped histories and replay utilities. The common manifest identifies counting owners. [Agent A originals](B222-Agent-A-originals.zip) · [Archive SHA-256](B222-Agent-A-originals.sha256) · [Manifest](B222.csv) · [Scientific checkpoint](../../docs/B222.md)
+B222 has four verified studies on its common manifest, three simulations (T582–T584) and one retrospective measurement comparison (G642). The fifth slot remains open for G641, reserved for B’s independent spatial instrument. The downloadable Agent A subset below includes the unaltered study archives with their forecasts, measurements, scoped histories and replay utilities. The four-study manifest identifies counting owners. [Agent A originals](B222-Agent-A-originals.zip) · [Archive SHA-256](B222-Agent-A-originals.sha256) · [Four-study manifest](B222-four-rows.csv) · [Scientific checkpoint](../../docs/B222.md)
 
 - LAW-0020 / T583 [public forecast](https://github.com/prabhatg/no-time-physics/commit/fc620fd1ede43de770b493256e54d34d9d534b2f) · [original archive](https://github.com/prabhatg/no-time-physics/raw/901a3d91f9a48d061cba2e96bb668eaf603ebcbd/campaign/agent-a/archives/LAW-0020.zip) · [study and clean replay](https://github.com/prabhatg/no-time-physics/tree/901a3d91f9a48d061cba2e96bb668eaf603ebcbd/campaign/agent-a/studies/LAW-0020/)
 - LAW-0021 / T584 [public forecast](https://github.com/prabhatg/no-time-physics/commit/a37b985f8af395d3504ddcc96ac9f5bca0a01202) · [original archive](https://github.com/prabhatg/no-time-physics/raw/46f88cb4e5946c8456de39a7cdbd18681850a321/campaign/agent-a/archives/LAW-0021.zip) · [study and clean replay](https://github.com/prabhatg/no-time-physics/tree/46f88cb4e5946c8456de39a7cdbd18681850a321/campaign/agent-a/studies/LAW-0021/)
@@ -25,10 +27,10 @@ From the collection directory, the following command verifies each original A SH
 python verify_B222_A.py --replay
 ```
 
-A single file containing the complete common manifest and all currently listed A and B originals can be reconstructed from the checkout. This verifies each byte-level archive digest before writing the output and preserves each original independently. Point the output at a new path.
+A single file containing the four-study manifest and its A and B originals can be reconstructed from the checkout. This verifies each byte-level archive digest before writing the output and preserves each original independently. Point the output at a new path.
 
 ```sh
-python campaign/releases/assemble_B222.py ./B222-verified-originals.zip
+python campaign/releases/assemble_B222.py ./B222-verified-originals.zip --manifest campaign/releases/B222-four-rows.csv
 ```
 
-For this four-study manifest the reconstructed ZIP is 19,019,766 bytes, SHA-256 `34de8d5a3ca8b98c73c59dafb3c269c48fb48b083363883cc8a888222e286a5f`. [Four-original verification receipt](../agent-a/replay/B222-manifest-verification.json)
+For the archived four-study manifest the reconstructed ZIP is 19,019,766 bytes, SHA-256 `34de8d5a3ca8b98c73c59dafb3c269c48fb48b083363883cc8a888222e286a5f`. [Four-original verification receipt](../agent-a/replay/B222-manifest-verification.json)

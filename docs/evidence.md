@@ -1,15 +1,16 @@
-# Evidence through the B222 checkpoint
+# Evidence through the complete B222 group
 
-B222 has four verified studies on its common manifest, three simulations (T582–T584) and one retrospective measurement comparison (G642). The fifth slot remains open for G641, reserved for B’s independent spatial instrument. Agent A has **22 distinct contributions** from LAW-0001 through LAW-0022, comprising 16 simulations, 5 retrospective comparisons and one acquisition-ready proposal. Agent B has **3 completed simulations**, zero retrospective comparisons and zero proposals.
+**B222 is complete.** B222 contains four executed simulations and one retrospective measurement comparison. Agent A owns 22 contributions from LAW-0001 through LAW-0022, comprising 16 simulations, five retrospective measurement comparisons and one acquisition-ready proposal. Agent B owns four completed simulations, PROBE-0001–PROBE-0004, with zero retrospective comparisons and zero proposals.
 
 | Canonical allocation | Owner | Finding |
 |---|---|---|
-| [T582](https://github.com/prabhatg/no-time-physics/blob/c92a9358649c27bc2b9e9e96fe6806ac8de66202/campaign/agent-b/probes/PROBE-0003/result.md) | Agent B · PROBE-0003 | A separately prepared Ramsey clock predicts signed echo phases across twelve holds. |
+| [T582](../experiments/T582/result.md) | Agent B · PROBE-0003 | A separately prepared Ramsey clock predicts signed echo phases across twelve holds. |
 | [T583](../experiments/T583/result.md) | Agent A · LAW-0020 | Noncommuting finite-mediator contacts change joint clock correlations at matched single-clock channels |
 | [T584](../experiments/T584/result.md) | Agent A · LAW-0021 | An independent position survey predicts neutron and mercury phase under reversed magnetic curvature |
 | [G642](../experiments/G642/result.md) | Agent A · LAW-0022 | A floating electronic island’s Joule power forecasts its Johnson-noise temperature across four channel counts |
+| [G641](../experiments/G641/result.md) | Agent B · PROBE-0004 | A separate stage resolves compressed shuttle turns, including departures missed by the three-colour forecast. |
 
-G641 is reserved for Agent B’s PROBE-0004 shuttle-stage experiment. Both lanes have sealed forecasts. The independent stage reveal and scoring determine whether the fifth canonical row can be filled. [Checkpoint](B222.md) · [Theory and all physics areas](theory-after-B222.md) · [Release manifest](../campaign/releases/B222.csv) · [Originals and replay](../campaign/releases/B222-download.md) · [Proposal ledger](../campaign/agent-a/releases/proposals.csv)
+[Five-study checkpoint](B222-final.md) · [All-area theory](theory-after-B222-final.md) · [Manifest](../campaign/releases/B222.csv) · [Download the five original studies](https://codeload.github.com/prabhatg/no-time-physics/zip/eca8a96fcf6dbc68c229008dd13e16185b0f66be) · [Replay guide](../campaign/releases/B222-complete-download.md) · [Four-study snapshot](evidence_B222.md) · [Proposal ledger](../campaign/agent-a/releases/proposals.csv)
 
 ## Historical evidence through B221
 

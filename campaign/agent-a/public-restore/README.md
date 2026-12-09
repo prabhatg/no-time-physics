@@ -14,4 +14,4 @@ bd --no-daemon ready
 
 ## Current checkpoint
 
-Three A studies have posted scored family handoffs and clean replays. All three A integration steps are claimed pending public main verification. A has 22 completed IDs including 16 executed simulations, five retrospective measurements and one acquisition proposal; B has four completed simulated contributions. B’s PROBE-0004 stage ledger has been released under issue 29 after both forecasts were sealed. A’s exact-byte disclosure, independent score and B’s check remain open. Noncounting sector work remains available.
+Both B-owned PROBE-0003 and PROBE-0004 have independently verified forecasts from A and B, including B’s checks of A’s original committed bytes. A has 22 completed contributions, B has four. LAW-0020, LAW-0021, LAW-0022 scored and clean-replayed. All three A main-release steps remain open pending canonical B222 PR30 and its clean public replay. The independent mechanical stage breaks the equal-optical-reading ambiguity; A’s compressed classification also used a bounded mixture fraction and common within-bench gain. Wall-recurrence and sector follow-ups remain noncounting.

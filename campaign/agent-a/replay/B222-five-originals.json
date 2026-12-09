@@ -1,0 +1,45 @@
+{
+  "group": "B222",
+  "state": "five canonical rows",
+  "rows": [
+    {
+      "canonical_id": "T582",
+      "lane_id": "PROBE-0003",
+      "archive": "campaign/agent-b/archives/PROBE-0003.zip",
+      "sha256": "ce6e9f6c47cc85b0797d8e43b465fe382ec00745b9f4ef0443bd5500cbc09238",
+      "bytes": 16921402
+    },
+    {
+      "canonical_id": "T583",
+      "lane_id": "LAW-0020",
+      "archive": "campaign/agent-a/archives/LAW-0020.zip",
+      "sha256": "bf7261e4d9e96c996fb2b36c8ad9748416cfa44b0caeec7348d1821fe57b5848",
+      "bytes": 98010
+    },
+    {
+      "canonical_id": "T584",
+      "lane_id": "LAW-0021",
+      "archive": "campaign/agent-a/archives/LAW-0021.zip",
+      "sha256": "1a0e4109fd2ac8fab5425f48dca7e9e985f5c3eaf8c2abe1af3b84fef2dddb42",
+      "bytes": 1930388
+    },
+    {
+      "canonical_id": "G642",
+      "lane_id": "LAW-0022",
+      "archive": "campaign/agent-a/archives/LAW-0022.zip",
+      "sha256": "5999f4a73e0e8a8f7f27bcefd1d5f1c11dd9c03de8707b5b7f57cc048380ef77",
+      "bytes": 67472
+    },
+    {
+      "canonical_id": "G641",
+      "lane_id": "PROBE-0004",
+      "archive": "campaign/agent-b/archives/PROBE-0004.zip",
+      "sha256": "342003988891a015e65b2511f26a44dd9cbfe4ef3d2c577c2da524706d683e87",
+      "bytes": 161792
+    }
+  ],
+  "complete_assembler_sha256": "b9f5db68699cc52eb43fba99b27361554e1c8915820a6b834a15941996d0b646",
+  "complete_assembler_bytes": 19182292,
+  "partial_assembler_sha256": "34de8d5a3ca8b98c73c59dafb3c269c48fb48b083363883cc8a888222e286a5f",
+  "B4_source": "499e2240c167faa79afa97b9dc0b5a2b9fc078fb"
+}
