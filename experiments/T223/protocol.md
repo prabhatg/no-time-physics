@@ -1,7 +1,0 @@
-# T223 · Home and traveler clock deficit
-
-Flat 1+1 kinematics in c=1 units. A clock coasts at ±β to a surveyed wall and back, with an additional stationary dwell. For β=0 use a static control of exposure 2L+dwell. Integrate segment Minkowski norms or use the boost formula; compare to a model using the speed averaged over dwell and motion. Frequencies are ratios and Ramsey phase uses 0.81 rad per proper unit. The coasting rod is measured at equal moving-frame time. Rod and boost transfer are analytic checks with shared prescribed geometry. G287 uses the published 7Li+ storage-ring bound at β=0.338 on γ sqrt(1−β²) near unity, ±2.3×10⁻⁹; 1 is the reported testing reference, not a new central measurement from raw frequencies. [Stored-ion measurement](https://doi.org/10.1103/PhysRevLett.113.120405)
-
-## Frozen scoring
-
-Study index 0 selects the apparatus and comparator in b79.py. Use the full deterministic enumeration there with no fitted held outcomes. The numeric forecast is committed before running the held evaluator. For simulated scalar readings, accept absolute error ≤0.01 in the stated model units, with each complex component scored separately. For published data, use the instrument-specific acceptance interval in the design and model code. Results within the same preparation are dependent; equal readings and undistinguished rivals are retained. Codes and output precisions are fixed.

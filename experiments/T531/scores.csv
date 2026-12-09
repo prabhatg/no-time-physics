@@ -1,7 +1,0 @@
-case,role,reading,observed,candidate,rival,threshold,candidate_status,rival_status
-cold twin,control,signed echo Y,-2.220446049250313e-16,0.0,0.0,2e-07,pass,pass
-single deposit,control,signed echo Y,0.9999205954695254,0.9999205954695245,0.9999205954695245,2e-07,pass,pass
-early heating,held out,signed echo Y,-0.1456187268016797,-0.14561872680161217,0.2025838345417168,2e-07,pass,miss
-late heating,held out,signed echo Y,-0.9004856957638209,-0.9004856957638687,-0.8949772810943392,2e-07,pass,miss
-double hot,held out,signed echo Y,-0.20299699710040994,-0.2029969971004005,0.0,2e-07,pass,miss
-low dose,held out,signed echo Y,-0.34807296817729416,-0.3480729681772904,-0.3126678217577771,2e-07,pass,miss

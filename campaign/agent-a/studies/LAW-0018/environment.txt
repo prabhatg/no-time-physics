@@ -1,5 +1,0 @@
-Reference run: Debian GNU/Linux 13 (trixie), x86_64, glibc 2.41, Linux 6.18.64.
-CPython 3.12.16 and NumPy 2.3.5. PCG64 streams 180020 for independent finite calibration and 180021 for the issued apparatus.
-Run OPENBLAS_NUM_THREADS=1 python3 replay.py from this directory.
-Integer fields and the loss-inclusive compressed ledger are reproduced exactly. Floating values are checked within 1e-10 absolute or 1e-12 relative tolerance for numerical implementation differences.
-Matplotlib 3.10.8 renders the deterministic SVG with the default DejaVu Sans font.

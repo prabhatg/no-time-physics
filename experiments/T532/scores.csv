@@ -1,7 +1,0 @@
-case,role,reading,observed,candidate,rival,threshold,candidate_status,rival_status
-cold twin,control,first threshold interval or -1,-1.0,-1.0,-1.0,2e-07,pass,pass
-single deposit,control,first threshold interval or -1,-1.0,-1.0,-1.0,2e-07,pass,pass
-early heating,held out,first threshold interval or -1,2.184531078155362,2.1845310781555134,-1.0,2e-07,pass,miss
-late heating,held out,first threshold interval or -1,1.7426448158615937,1.742644815861635,1.754938938298471,2e-07,pass,miss
-double hot,held out,first threshold interval or -1,1.7299994448711713,1.7299994448716574,-1.0,2e-07,pass,miss
-low dose,held out,first threshold interval or -1,-1.0,-1.0,-1.0,2e-07,pass,pass

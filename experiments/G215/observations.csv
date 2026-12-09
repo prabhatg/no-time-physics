@@ -1,7 +1,0 @@
-layout,model,obs,forecast_real,forecast_imag,observed_real,observed_imag,error_real,error_imag,error,tolerance,passed
-PSR,GR,pbdot_1e12,-2.4026302117,0,-2.398,0,-0.0046302117,0,0.0046302117,0.00800062497559,1
-PSR,GR,shapiro_range_us,6.84887419641,0,9.6,0,-2.75112580359,0,2.75112580359,7,1
-PSR,GR,shapiro_shape,0.732645169508,0,0.68,0,0.052645169508,0,0.052645169508,0.2,1
-PSR,no_radiation,pbdot_1e12,0,0,-2.398,0,2.398,0,2.398,0.00800062497559,0
-PSR,no_radiation,shapiro_range_us,6.84887419641,0,9.6,0,-2.75112580359,0,2.75112580359,7,1
-PSR,no_radiation,shapiro_shape,0.732645169508,0,0.68,0,0.052645169508,0,0.052645169508,0.2,1

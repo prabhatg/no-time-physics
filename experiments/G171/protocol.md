@@ -1,9 +1,0 @@
-# G171 · Conditional port phases recover a range hidden by which-path marks
-
-## Frozen comparison
-
-Keep the same raw B31 home gate and two-qubit marking law on a fresh stable two-path interferometer. Use χ1=0 or π, gap settings e0=.7 and e1=.3, ideal blank pointer. Impose path phase kL in a prescribed one-dimensional interferometer at k=.2,.5 inverse length, L=0,2,4, additionally L=12 as a branch-alias control. Compare unconditional and pointer-resolved X,Y Ramsey fringes with independent exact branch formulas. χ1=π should extinguish pooled visibility to <1e−11 but each retained port carries phase; reverse the known click sign and sum raw complex fringes. Two wave numbers identify range from their relative argument within |L|<π/.3. Require recovered in-domain range error <1e−10, recovered visibility >.8; L=12 should alias. Report raw quadratures per launch and conditional masses to retain herald and pointer losses. A common unmeasured phase origin cancels from the two-colour comparison if shared, while a frequency-dependent phase offset can imitate length. No spatial geometry is derived.
-
-## Calibration and scope
-
-The upstream one-shot interaction of a B31 finite 16-cell, four-step battery counter with an on-site sensor happens at a physical stochastic stopping time. Home need not be the first path crossing. B33 transfers the exact held joint home-bin law by a prespecified selector. It is an exogenous gate for a separate prepared test system. Weak decay and fresh path probes do not feed back on B31. Tabulate loss per original launch and explicitly label conditional readouts. Conventional timed quantum mechanics, the finite battery kinetics, binning, length standards, Planck units, register control and external weak input parameters are supplied. No random draws or parameter fit. Expected rounding tolerance is stated with each score. Protocol is frozen before the upstream scores are used.

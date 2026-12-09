@@ -1,7 +1,0 @@
-case,purpose,observable,candidate,rival,measured,candidate_residual,rival_residual,candidate_limit,rival_limit,candidate_pass,rival_pass
-release gate,control,mark units,0.0,0,0.0,0.0,0.0,2e-07,2e-07,True,True
-equal masses,control,mark units,0.7500000000000001,0,0.750000000000039,3.885780586188048e-14,0.750000000000039,2e-07,2e-07,True,False
-light test body,holdout,mark units,0.19090909090909094,0,0.19090909090909136,4.163336342344337e-16,0.19090909090909136,2e-07,2e-07,True,False
-comparable masses,holdout,mark units,1.1936170212765957,0,1.1936170212766894,9.370282327836321e-14,1.1936170212766894,2e-07,2e-07,True,False
-reversed masses,holdout,mark units,1.4274418604651162,0,1.4274418604650478,-6.838973831690964e-14,1.4274418604650478,2e-07,2e-07,True,False
-closed gate,miss,mark units,,,,,,2e-07,2e-07,,

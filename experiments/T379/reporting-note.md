@@ -1,1 +1,0 @@
-The initial scorer displayed residuals below 5e-11 as zero. The original score commit is preserved. This output-format correction retains the sign and twelve significant digits of each nonzero floating-point residual. The apparatus, forecasts, preparations and acceptance thresholds are identical across both scores.

@@ -1,7 +1,0 @@
-# Reproduce the G161 exclusion-transport supplement
-
-Run `bash replay.sh` in this directory. It validates the independent pre-scoring Git bundle, regenerates and checks every numerical CSV, compares integer records for each Monte Carlo trajectory and the explicit dependency graph, and renders the figure in a temporary directory. The reference environment used Python 3.12.16, NumPy 2.3.5 and Matplotlib. The exact code uses a complete transition matrix and a separate discrete Fourier recurrence. Randomized runs construct microscopic bit configurations with NumPy PCG64; every seed and sample size is in the frozen input.
-
-[Results](result.md) · [Plan](protocol.md) · [Model and simulation](transport.py) · [Measured exponent](exponent.csv)
-
-In trajectories.npz, `final_states_N` holds every final occupancy pattern for the Fourier measurements at size N. Each array `clock_K` holds the fixed-bond proposal count, observed success count and final particle number for each equilibrium realization at filling K/32. graph.json preserves both topological schedules and their complete success records. All times in modes.csv count proposed exchanges divided by ring size. The benchmark relies on independently observed initial mode amplitudes and the known symmetric exchange law. The fixed-bond clock only observes proposals at bond zero or the subset of those that move occupancy, depending on its readout channel.

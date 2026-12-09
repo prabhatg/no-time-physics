@@ -1,7 +1,0 @@
-# T228 · Two separated material spin analyses
-
-Prepare a two-spin singlet mixed with white noise at visibility 0.65 or 0.94. Select two directions at each wing for an ideal CHSH measurement. Efficiencies are 0.65, 0.90, or 1, independent of state and basis; assign +1 for each missing result. The primary analytic correlations are benchmarked with two-qubit density matrices and POVM expectations. A separable z-basis mixture removes transverse coherence; a discarded-misses rival uses conditional correlations as per-issued signals. Record total coincidence yield as well as conditional and unconditional signals. These are expectations, not new Bell trials. G292 compares 196 wins in 245 reported Delft trials with the 0.75 local boundary and a stipulated visibility 0.86 quantum comparator using a two-sided plug-in normal interval; the paper’s memory-aware test is distinct. [Hensen et al., Fig. 4](https://arxiv.org/abs/1508.05949)
-
-## Frozen scoring
-
-Study index 0 selects the apparatus and comparator in b81.py. Use the full deterministic enumeration there with no fitted held outcomes. The numeric forecast is committed before running the held evaluator. For simulated scalar readings, accept absolute error ≤0.01 in the stated model units, with each complex component scored separately. For published data, use the instrument-specific acceptance interval in the design and model code. Results within the same preparation are dependent; equal readings and undistinguished rivals are retained. Codes and output precisions are fixed.

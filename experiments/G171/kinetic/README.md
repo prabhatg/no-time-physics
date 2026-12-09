@@ -1,7 +1,0 @@
-# Replay G171's finite kinetic detector and ring
-
-Run `bash replay.sh` in this directory with Python, NumPy, Matplotlib and Git. The reference implementation uses Python 3.12.16 and NumPy 2.3.5. Replay checks the input table and protocol against the bundled preregistration commit, simulates every independent trial, compares raw trajectory records and scored summaries, and renders the plot in a temporary directory.
-
-[Result](result.md) · [Protocol](protocol.md) · [Input parameters](inputs.json) · [Simulator and independent expectation solvers](kinetic.py) · [All numerical tests](checks.csv)
-
-In trajectory_records.npz the hydro arrays contain the final normalized Fourier readings for 4,096 trajectories per size for each of the two fields. Each sensor array stores four columns, detector momentum, detector kinetic energy, ring momentum and ring kinetic energy. Case names describe source preparation, active/off detector and proposal count. Positive and negative launches share random rotations for their paired sign control. Statistical errors for their mixture refer to the mean over the two matched preparations per independently drawn collision history. A physically sampled mixture of single random signs would add sampling noise to the mean momentum. The stored energy estimates and ensemble predictions are unchanged by this distinction. Seeds, collision counts, kinetic scale and thresholds are recorded in inputs.json.
