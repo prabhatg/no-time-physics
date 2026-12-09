@@ -1,0 +1,157 @@
+{
+ "lane": "PROBE-0003",
+ "agent": "B",
+ "rehearsal": true,
+ "salt": "public-rehearsal",
+ "seed": "20261211",
+ "J": 1,
+ "truth": {
+  "reader": {
+   "common_dropout": 0.0008847328026758272,
+   "port_miss_given_recoil": [
+    0.023696608760173002,
+    0.030162437626615787
+   ],
+   "port_flip_bright_to_dark": 0.0023361378516728597,
+   "port_flip_dark_to_bright": 0.003432404229187418,
+   "recoil_miss_given_port_record": [
+    0.035725107331179506,
+    0.04279631417567175,
+    0.03712847182659063
+   ],
+   "recoil_false_positive": 0.00160391872836382,
+   "recoil_false_negative": 0.006190263973060364,
+   "crosstalk_dark_to_recoil": 0.0016225249811726821
+  },
+  "contacts": {
+   "upper": [
+    [
+     0.007153849037100859,
+     -0.0032642784194661335
+    ],
+    [
+     0.0020630293234873585,
+     -0.011259005498000112
+    ]
+   ],
+   "lower_minus_pi": [
+    [
+     -0.005183464790390306,
+     -0.04990504629119716
+    ],
+    [
+     -0.013184305103918473,
+     -0.005862547676158211
+    ]
+   ]
+  },
+  "prep": {
+   "bisector_theta": [
+    0.7818392375020695,
+    0.7875879067831943
+   ],
+   "aligned_theta": [
+    0.0012386616253341914,
+    0.0017733215456105296
+   ],
+   "antiparallel_theta": [
+    3.11857976543556,
+    3.0963349169019994
+   ],
+   "spread_rms": 0.004,
+   "depol": 0.0011806417174395636,
+   "switch_p1": 0.5032025942129663
+  },
+  "phase": {
+   "jitter_rms": 0.05,
+   "drift_rms": 0.025,
+   "drift_tau": 4000.0,
+   "offset_sd": 0.015
+  },
+  "shifter": {
+   "chi0": -0.09376004512554614,
+   "scale": 0.0010762244013161292
+  },
+  "label1_prep_fidelity": 0.9999,
+  "compensator": 1.5599522068354494,
+  "hold": {
+   "rho": 2.561297587160997,
+   "field_noise": 0.005,
+   "ramsey": {
+    "contrast": 0.975336782145668,
+    "phase_offset": -0.001988660151828012,
+    "missing": 0.03451115149037777
+   }
+  }
+ },
+ "reference_holds": {
+  "R0": {
+   "ramsey_phase": 0.0
+  },
+  "R1": {
+   "ramsey_phase": 0.12170771282599355
+  },
+  "R2": {
+   "ramsey_phase": 0.23824322774792403
+  },
+  "R3": {
+   "ramsey_phase": 0.35063394453892605
+  },
+  "R4": {
+   "ramsey_phase": 0.46114896321579646
+  },
+  "R5": {
+   "ramsey_phase": 0.5887295507288562
+  }
+ },
+ "settings": {
+  "H01": {
+   "ramsey_phase": 1.5150831969295957,
+   "field_sign": 1
+  },
+  "H02": {
+   "ramsey_phase": 1.7634820828437694,
+   "field_sign": 1
+  },
+  "H03": {
+   "ramsey_phase": 0.4182110159234618,
+   "field_sign": 1
+  },
+  "H04": {
+   "ramsey_phase": 0.925588784185227,
+   "field_sign": 1
+  },
+  "H05": {
+   "ramsey_phase": -1.8980247295912256,
+   "field_sign": -1
+  },
+  "H06": {
+   "ramsey_phase": 1.7349913423195003,
+   "field_sign": 1
+  },
+  "H07": {
+   "ramsey_phase": 1.7483316490904868,
+   "field_sign": 1
+  },
+  "H08": {
+   "ramsey_phase": 1.6534863621435376,
+   "field_sign": 1
+  },
+  "H09": {
+   "ramsey_phase": 0.4776164450680661,
+   "field_sign": 1
+  },
+  "H10": {
+   "ramsey_phase": -1.0553848343088572,
+   "field_sign": -1
+  },
+  "H11": {
+   "ramsey_phase": 1.9703262889388222,
+   "field_sign": 1
+  },
+  "H12": {
+   "ramsey_phase": -1.1906254587700478,
+   "field_sign": -1
+  }
+ }
+}

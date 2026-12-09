@@ -1,0 +1,13 @@
+{
+ "lane": "PROBE-0003",
+ "agent": "B",
+ "algorithm": "SHA-256 of the exact file bytes; each sealed file carries its own random salt",
+ "stage_1_design_freeze": {
+  "sealed_source_tar_gz": {
+   "sha256": "fe1dfb12d749798c002cdb55e6c9e1df45ce5340339d597d35dcf35bbb3e4e11",
+   "bytes": 15587,
+   "contents": "hold apparatus, Ramsey clock, hidden-hold generator, predictor, coverage study, unchanged PROBE-0001 modules, salt"
+  }
+ },
+ "stage_2_after_acquisition": "hidden settings, forecast and outcome ledger hashes are added by the next commit"
+}
