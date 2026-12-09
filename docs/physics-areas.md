@@ -1,4 +1,4 @@
-# Physics areas through B184
+# Physics areas through B185
 
 Each linked study identifies the event rule, arguments available to the instrument, signed results and physical assumptions.
 
@@ -27,5 +27,7 @@ Each linked study identifies the event rule, arguments available to the instrume
 | [B184](B184.md) | Relational clocks and statistical mechanics | First-exit sine polarization is 0.53619038 where averaging the lap number first gives 0.87391301; clocks at a common exit need not factorize. | Retention splitter, two isolated rotation gains and physical lap capacity. | Repeated local returns, orthogonal exit register and finite credit; no elapsed duration. | A mean-event-count phase and product of conditional marginals fail. |
 | [B184](B184.md) | Quantum matter and measurement | The uniform lap-register port reads 0.59016424 with coherent erasure and 0.18015127 after unread dephasing on the same exit distribution. | Fourier-analysis port, fringe reference and splitter amplitudes. | Supplied coherent tag storage, zero phase drift while buffered and controlled measurement. | A fully classical lap register fails on the coherent setting. |
 | [B184](B184.md) | Geometry and independent distance | Changing a separately loaded bending joint gives chords 1.8 and 1.44567558 at the same circulating phases and rail lengths. | Rod lengths, static torque, torsional stiffness and planar marks. | Euclidean embedding and prescribed link elasticity; independent capped ring. | Intrinsic path length alone fails for the endpoint chord. |
+| [B185](B185.md) | Electromagnetism and quantum matter | Matched electric histograms give Wilson-loop quadratures −0.5 and +0.5; matter routes and magnetic drive change charge counter and flux | Hopping and magnetic splittings, electric link gain, reference phase/action | Finite compact U(1) square, closed magnetic translation, Gauss constraint, time parameter, Born ports | Electric-histogram-only loop readout fails; continuum magnetic propagation untested |
+| [B185](B185.md) | Mechanics and independent distance | Moving marked tip under a light magnetic load reaches 4.83218846; frozen stress predicts 4.54149216 | Empty spring, slope of magnetic exchange versus extension and marked rest span | Supplied elastic constitutive relation, mass, reference gate and length units | Frozen magnetic stress fails under finite release |
 
 [B158–B177 synthesis](B158-B177-synthesis.md) · [Previous evidence](evidence_B177.md) · [Previous sector results](physics-areas_B177.md)

@@ -1,0 +1,15 @@
+# G552 · A marked support feels a changing magnetic plaquette stress
+
+Does an independently calibrated elastic support follow the initial magnetic force or the evolving loop observable?
+
+## Registered rules and information
+
+Candidate: uses the instantaneous magnetic expectation in Mq″=F−kq+β⟨Re W⟩ and K(q)=K+βq reciprocally. Rival: holds the initially calibrated magnetic force through release while allowing the electronic field to change. Both fit the designated control described in the calibration and protocol. A moving marked endpoint carries the independent length calibration. Only its displacement enters the score. The catalyst is a spring-sensitive magnetic coupling; the site is pinned and the initial support velocity is zero. The fixture definitions are in cases.json. Numeric forecasts and all competing maps are in forecasts.json and model.py. Labels never enter the scientific score.
+
+The compact U(1) square Hamiltonian contains electric energy χΣE²/2, oriented magnetic ring exchange −K(W+W†)/2, and optional matter hopping −JΣ(ψ†ⱼUᵢψᵢ+h.c.). The magnetic plaquette raises all four electric registers; a hopping charge raises only its traversed link. The static compensating charge sits at the preparation site. Gauss' equation is Eᵢ₋₁−Eᵢ=nᵢ−nᵢ,background. Finite link levels −3…3 truncate the ladder; terminal boundary population remains in instrument.json. The canonical benchmark follows Kogut and Susskind, Phys. Rev. D 11, 395 (1975), https://doi.org/10.1103/PhysRevD.11.395. The finite apparatus and couplings here are specified synthetic matter. They are not a continuum Maxwell solution.
+
+The forecast works with independent winding and matter labels and a spectral propagator. The evaluator scans all 7⁴ electric basis configurations, imposes Gauss by taking their divergence, constructs explicit gauged hopping and loop raising, and uses matrix exponentiation. A Krylov exponential independently checks fixed gates; for the free spring, real-time Schrödinger/Newton solvers compare RK45 against refined DOP853. Ordered gate exposure, the lattice, external phase, χ, J, K, ideal Born ports, initial state and marked length are supplied. The independent 0.7-radian reference phase accumulated on 0.63 action units calibrates ℏ=0.9. No c, G, clock synchronization law or geometric scale is derived.
+
+## Scoring
+
+The residual is forecast minus observation in marked length units. A single returned case outside 0.001 falsifies transfer on the registered set. Every issued configuration appears, including the quiet standard or symmetry control, an active intervention, a short return-budget test and a full detector. The last two cases deliberately block readout with a transaction budget or capacity flag, separately from physical integration. All other configurations yield deterministic instrument expectations. No finite-shot measurement uncertainty is assigned. The second resolution in scores.csv independently checks numerical convergence. A corresponding laboratory residual after independently verifying the material and instrument parameters would challenge this effective rule.

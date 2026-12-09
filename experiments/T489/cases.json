@@ -1,0 +1,181 @@
+[
+  {
+    "direction": 1,
+    "field": [
+      [
+        0,
+        1,
+        0
+      ]
+    ],
+    "force": 0.3,
+    "free_slots": 1,
+    "label": "localized",
+    "mag": 1,
+    "mass": 1.0,
+    "required_gate": 2,
+    "return_budget": 10,
+    "time": 0
+  },
+  {
+    "direction": 1,
+    "field": [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        1
+      ]
+    ],
+    "force": 0.3,
+    "free_slots": 1,
+    "label": "phase-plus",
+    "mag": 1,
+    "mass": 1.0,
+    "required_gate": 2,
+    "return_budget": 10,
+    "time": 0
+  },
+  {
+    "direction": 1,
+    "field": [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        -1
+      ]
+    ],
+    "force": 0.3,
+    "free_slots": 1,
+    "label": "phase-minus",
+    "mag": 1,
+    "mass": 1.0,
+    "required_gate": 2,
+    "return_budget": 10,
+    "time": 0
+  },
+  {
+    "direction": -1,
+    "field": [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        1
+      ]
+    ],
+    "force": 0.3,
+    "free_slots": 1,
+    "label": "inverse-loop",
+    "mag": 1,
+    "mass": 1.0,
+    "required_gate": 2,
+    "return_budget": 10,
+    "time": 0
+  },
+  {
+    "direction": 1,
+    "field": [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        1
+      ]
+    ],
+    "force": 0.3,
+    "free_slots": 1,
+    "label": "after-ring",
+    "mag": 1,
+    "mass": 1.0,
+    "required_gate": 2,
+    "return_budget": 10,
+    "time": 1.5
+  },
+  {
+    "direction": -1,
+    "field": [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0
+      ]
+    ],
+    "force": 0.3,
+    "free_slots": 1,
+    "label": "real-then-drive",
+    "mag": 1,
+    "mass": 1.0,
+    "required_gate": 2,
+    "return_budget": 10,
+    "time": 1.1
+  },
+  {
+    "direction": -1,
+    "field": [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0
+      ]
+    ],
+    "force": 0.3,
+    "free_slots": 1,
+    "label": "deadline",
+    "mag": 1,
+    "mass": 1.0,
+    "required_gate": 2,
+    "return_budget": 1,
+    "time": 1.1
+  },
+  {
+    "direction": -1,
+    "field": [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0
+      ]
+    ],
+    "force": 0.3,
+    "free_slots": 0,
+    "label": "full-recorder",
+    "mag": 1,
+    "mass": 1.0,
+    "required_gate": 2,
+    "return_budget": 10,
+    "time": 1.1
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "apparatus": {
+      "boundary_probability": 0.0,
+      "electric_energy": 0.0,
+      "gauss_residual": 0.0
+    },
+    "label": "release"
+  },
+  {
+    "apparatus": {
+      "boundary_probability": 0.0005700126257744086,
+      "electric_energy": 0.7463639000969682,
+      "gauss_residual": 0.0
+    },
+    "label": "electric-eigenstate"
+  },
+  {
+    "apparatus": {
+      "boundary_probability": 0.0011449174790491641,
+      "electric_energy": 0.7423986589224092,
+      "gauss_residual": 0.0
+    },
+    "label": "phase"
+  },
+  {
+    "apparatus": {
+      "boundary_probability": 0.00047182130068583564,
+      "electric_energy": 0.4180371644352964,
+      "gauss_residual": 0.0
+    },
+    "label": "real-pair"
+  },
+  {
+    "apparatus": {
+      "boundary_probability": 0.00022475091706733571,
+      "electric_energy": 0.26937899713587926,
+      "gauss_residual": 0.0
+    },
+    "label": "light-load"
+  },
+  {
+    "apparatus": {
+      "boundary_probability": 0.00012449091072072702,
+      "electric_energy": 0.3174892046984892,
+      "gauss_residual": 0.0
+    },
+    "label": "heavy-load"
+  }
+]

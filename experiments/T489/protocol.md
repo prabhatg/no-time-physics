@@ -1,0 +1,15 @@
+# T489 · A charged path interferometer closes a Wilson loop
+
+Can an external bypass and one complete charged circuit detect phase coherence between neighboring closed electric strings?
+
+## Registered rules and information
+
+Candidate: transports a charge by four ideal signed-area π/2 link swaps and reads the imaginary overlap of the transported and bypass arms. Rival: dephases the field in its electric basis on entry, preserving all electric histograms, then performs the same swaps. Both fit the designated control described in the calibration and protocol. The same controlled route is traversed in either orientation and the output is a signed interference port. The field is prepared with matter pinned; preparation tomography can verify the signed winding coherence separately. The fixture definitions are in cases.json. Numeric forecasts and all competing maps are in forecasts.json and model.py. Labels never enter the scientific score.
+
+The compact U(1) square Hamiltonian contains electric energy χΣE²/2, oriented magnetic ring exchange −K(W+W†)/2, and optional matter hopping −JΣ(ψ†ⱼUᵢψᵢ+h.c.). The magnetic plaquette raises all four electric registers; a hopping charge raises only its traversed link. The static compensating charge sits at the preparation site. Gauss' equation is Eᵢ₋₁−Eᵢ=nᵢ−nᵢ,background. Finite link levels −3…3 truncate the ladder; terminal boundary population remains in instrument.json. The canonical benchmark follows Kogut and Susskind, Phys. Rev. D 11, 395 (1975), https://doi.org/10.1103/PhysRevD.11.395. The finite apparatus and couplings here are specified synthetic matter. They are not a continuum Maxwell solution.
+
+The forecast works with independent winding and matter labels and a spectral propagator. The evaluator scans all 7⁴ electric basis configurations, imposes Gauss by taking their divergence, constructs explicit gauged hopping and loop raising, and uses matrix exponentiation. A Krylov exponential independently checks fixed gates; for the free spring, real-time Schrödinger/Newton solvers compare RK45 against refined DOP853. Ordered gate exposure, the lattice, external phase, χ, J, K, ideal Born ports, initial state and marked length are supplied. The independent 0.7-radian reference phase accumulated on 0.63 action units calibrates ℏ=0.9. No c, G, clock synchronization law or geometric scale is derived.
+
+## Scoring
+
+The residual is forecast minus observation in Ramsey Y polarization. A single returned case outside 0.001 falsifies transfer on the registered set. Every issued configuration appears, including the quiet standard or symmetry control, an active intervention, a short return-budget test and a full detector. The last two cases deliberately block readout with a transaction budget or capacity flag, separately from physical integration. All other configurations yield deterministic instrument expectations. No finite-shot measurement uncertainty is assigned. The second resolution in scores.csv independently checks numerical convergence. A corresponding laboratory residual after independently verifying the material and instrument parameters would challenge this effective rule.
