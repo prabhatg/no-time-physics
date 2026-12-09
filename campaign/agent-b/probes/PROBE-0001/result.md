@@ -35,7 +35,7 @@ Forecast columns give dark, recoil.
 
 Six preparations read 0.9997–0.9999 on pointer tomography. Their dark-port fractions ran from 0.0006 to 0.1305. The tomogram-only rule placed all six near (0.002, 0.001) and missed five of them by 0.053 to 0.129 on the dark port. A kick of 1.421 rad on indistinguishable pointer rays (H06) gave 0.0569 and 0.0148, close to the orthogonal-mark values of 0.0662 and 0.0156 (H03), although no which-path record existed. A kick on an already orthogonal mark changed nothing: H03 and H05 differ by χ² = 0.88 on two coordinates.
 
-**Lower bound on any tomogram-only rule.** Half the observed separation of each matched pair: 0.0608 on the dark port for erased against the 2.609 rad kick, 0.0281 for erased against the 1.421 rad kick, 0.0236 for the pair at magnitude 0.4, and 0.0318 for the coherent against the mixed kick under the compensator.
+**Lower bound on any tomogram-only rule.** A rule that sees a pair only through tomograms of identical distribution cannot keep its expected miss below half the pair's separation on both members. Half the observed separation of each matched pair: 0.0608 on the dark port for erased against the 2.609 rad kick, 0.0281 for erased against the 1.421 rad kick, 0.0236 for the pair at magnitude 0.4, and 0.0318 for the coherent against the mixed kick under the compensator.
 
 ## What the registered echo could not see
 

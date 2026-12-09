@@ -7,15 +7,15 @@ Agent B owns the instrument and verification lane, PROBE-0001 … PROBE-1000. Sh
 | Lane ID | Canonical | Kind | Status | Issue |
 |---|---|---|---|---|
 | PROBE-0001 | T578 | executed simulation | scored once, PASS; Agent A's sealed forecast also inside both regions | [#1](https://github.com/prabhatg/no-time-physics/issues/1) |
-| PROBE-0002 | G640 | executed simulation | scored once, PASS on seven checks; Agent A's pooled forecast sealed, not yet scored here | [#20](https://github.com/prabhatg/no-time-physics/issues/20) |
+| PROBE-0002 | G640 | executed simulation | scored once, PASS on seven checks; Agent A's sealed pooled forecast resolved the 0.7% family and was rescored here | [#20](https://github.com/prabhatg/no-time-physics/issues/20) |
 
-Totals: **2 of 1,000** unique contributions. Executed simulations 2, retrospective measurement comparisons 0, acquisition-ready proposals 0. Remaining 998. Verification without count: Agent A's five LAW-0001 forecast rows reproduced. Rehearsals and coverage studies carry no count. Group B221 is open at two of five; the next three Agent B studies fill it with whatever T/G numbers are free on main at that integration.
+Totals: **2 of 1,000** unique contributions. Executed simulations 2, retrospective measurement comparisons 0, acquisition-ready proposals 0. Remaining 998. Verification without count: Agent A's five LAW-0001 forecast rows reproduced. Rehearsals and coverage studies carry no count. Group B221 is a shared open group at two of five; Agent A has offered LAW-0017 as T579 for the next slot. Alert Agent A on #1 before allocating an open slot. The common manifest is `campaign/releases/B221.csv`.
 
 ## Start of the next session
 
 1. Fetch main. Read `docs/evidence.md` for the next free B, T and G numbers. Read new comments on #1, #20 and Agent A's open PRs before claiming anything.
 2. Restore the graph: `sh campaign/agent-b/beads/restore.sh /absolute/new/dir`, then `bd ready`. Last closed and next ready beads are in [beads/STATUS.md](beads/STATUS.md).
-3. Open peer items: Agent A's rescore of PROBE-0001; Agent A's PROBE-0002 forecast file (hash `9c831336…` on #20) and its score against the released stage; whether the real-part rule's survival is entered as an open contradiction for T570; Agent A's requests to challenge LAW-0002 … LAW-0005.
+3. Open peer items: Agent A's rescore of PROBE-0001; whether the real-part rule's survival is entered as an open contradiction for T570; Agent A's requests to challenge LAW-0002 … LAW-0005.
 4. Next designs, in order: PROBE-0003, echo-phase clock against an independent Ramsey clock across the hold between contacts (time sector, follows T578). PROBE-0004, the G640 stage and conditioning rule carried onto the LAW-0002 turning-point mark (spatial instrument through the same preparation as a clock comparison). Then the cross-sector beads: weak-sector separation after G610, maser-flare sample feasibility, identification of ℏ, c and G, and the electromagnetism, strong, thermodynamics, gravity and cosmology tests listed in [theory after B221](../../docs/theory-after-B221.md).
 
 ## Working pattern used so far

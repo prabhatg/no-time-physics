@@ -1,0 +1,52 @@
+{
+ "forecast_sha256": "9c831336ebc7f15f6ce7b20e8be5a29ec16f1c6e1f14291474f877525f53b724",
+ "families": {
+  "W": {
+   "absolute_calls": 48,
+   "of": 48,
+   "Q": 53.18133280665754,
+   "mc_joint_99_cutoff": 73.24061114485845,
+   "rms_miss": 0.0003217603035017143,
+   "largest_miss": 0.0006404813765283901,
+   "largest_miss_label": "W5-08",
+   "forecast_se_range": [
+    0.00033551906804747645,
+    0.00046456755490538394
+   ],
+   "agent_b_single_bench_rms_miss": 0.0007650657692932114,
+   "agent_b_single_bench_se_range": [
+    0.0006728975008524025,
+    0.0010309190652052628
+   ],
+   "genuine_pairs_ordered_correctly": 24,
+   "genuine_pairs_wrong": 0,
+   "genuine_pairs": 24
+  },
+  "I": {
+   "absolute_calls": 48,
+   "of": 48,
+   "Q": 42.380604157920786,
+   "mc_joint_99_cutoff": 80.3265551563931,
+   "rms_miss": 0.010114945744400259,
+   "largest_miss": 0.02889990968396905,
+   "largest_miss_label": "I5-04",
+   "forecast_se_range": [
+    0.01052675611715474,
+    0.01409966716024936
+   ],
+   "agent_b_single_bench_rms_miss": 0.02961524223952931,
+   "agent_b_single_bench_se_range": [
+    0.01688452306791074,
+    0.04567375495184612
+   ],
+   "genuine_pairs_ordered_correctly": 24,
+   "genuine_pairs_wrong": 0,
+   "genuine_pairs": 24
+  },
+  "Z": {
+   "absolute_calls": 0,
+   "of": 48,
+   "all_stage_readings_inside_bracket": true
+  }
+ }
+}

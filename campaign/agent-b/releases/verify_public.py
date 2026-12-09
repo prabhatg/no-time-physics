@@ -28,7 +28,7 @@ git("config", "remote.origin.promisor", "true")
 git("config", "remote.origin.partialclonefilter", "blob:none")
 git("fetch", "--depth=1", "--filter=blob:none", "origin", sha)
 git("sparse-checkout", "init", "--no-cone")
-git("sparse-checkout", "set", "--no-cone", "/campaign/agent-b/", "/docs/evidence.md", "/docs/B221.md", "/docs/theory-after-B221.md",
+git("sparse-checkout", "set", "--no-cone", "/campaign/agent-b/", "/campaign/releases/", "/docs/evidence.md", "/docs/B221.md", "/docs/theory-after-B221.md",
     "/experiments/T578/", "/experiments/G640/")
 git("checkout", "--detach", "FETCH_HEAD")
 assert git("rev-parse", "HEAD") == sha
@@ -40,7 +40,7 @@ run(["sha256sum", "-c", "campaign/agent-b/releases/B221.sha256"], checkout)
 out["checks"]["release_checksums"] = True
 
 # 2. manifest and archive hashes
-rows = list(csv.DictReader((checkout / "campaign/agent-b/releases/B221.csv").open()))
+rows = list(csv.DictReader((checkout / "campaign/releases/B221.csv").open()))
 for row in rows:
     digest = hashlib.sha256((checkout / row["archive"]).read_bytes()).hexdigest()
     assert digest == row["archive_sha256"], row["lane_id"]
