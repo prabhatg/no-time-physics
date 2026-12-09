@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · through T186 and G250 · 8 December 2026 (Eastern)**
+**Project research index · through T189 and G252 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -10,7 +10,21 @@ Project instructions for recovering experiments, preserving new results, and res
 
 ## Current handoff for the next run
 
-[Batch 64](B64.md). Read the same area-calibrated contact pair with order-sensitive and mixed-state quantum instruments.
+[Batch 65](B65.md). Test a real spectral clock benchmark, then distinguish a rate measurement from a rod and radar in the same metric.
+
+## B65 · The same two contact records at five quantum readouts
+
+Quaternion predictions and direct complex state propagation agreed across all five protocols. Both orderings fit an isolated contact. Reversing field order subsequently passed 8/24 transverse spin components and 4/12 singlet returns. The energy change in a mixed receiver also distinguished the histories. These tests cover interference, two-state flavor and colour analogues, and a finite mixed-state energy measurement. They supply the rotations, pulse areas, phase standard and receiver coupling.
+
+| Experiment | Primary model | Readings within threshold | Archive |
+|---|---|---:|---|
+| [T187 · Two quadratures of a running spin clock](../experiments/T187/result.md) | ordered | 24/24 | [ZIP](../project/T187_experiment.zip) |
+| [T188 · Two-level conversion after a third analyzing pulse](../experiments/T188/result.md) | ordered | 12/12 | [ZIP](../project/T188_experiment.zip) |
+| [T189 · Coherence with an idle interferometer arm](../experiments/T189/result.md) | ordered | 24/24 | [ZIP](../project/T189_experiment.zip) |
+| [G251 · Two-colour singlet return after a local exchange](../experiments/G251/result.md) | ordered | 12/12 | [ZIP](../project/G251_experiment.zip) |
+| [G252 · Heat after rotating and swapping a mixed pair](../experiments/G252/result.md) | ordered | 12/12 | [ZIP](../project/G252_experiment.zip) |
+
+[Archive checksums](B65_checksums.sha256) · [Clean replay](replay/B65.jsonl)
 
 ## B64 · A fourth material with indistinguishable weak calibration
 

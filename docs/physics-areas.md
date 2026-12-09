@@ -1,5 +1,9 @@
 # Physics areas, measurements and supplied laws
 
+## B65 · The same two contact records at five quantum readouts
+
+Quaternion predictions and direct complex state propagation agreed across all five protocols. Both orderings fit an isolated contact. Reversing field order subsequently passed 8/24 transverse spin components and 4/12 singlet returns. The energy change in a mixed receiver also distinguished the histories. These tests cover interference, two-state flavor and colour analogues, and a finite mixed-state energy measurement. They supply the rotations, pulse areas, phase standard and receiver coupling. [Batch evidence](B65.md)
+
 ## B64 · A fourth material with indistinguishable weak calibration
 
 Two possible fourth materials gave the same 80 weak calibration readings. Their pilot ground-state widths at ω=0.9 were 0.555435 and 0.498795 in rod units. The weak phase alone passed every extended internal-clock reading in either world. Adding a width measurement selected the simulated material response and predicted all 32 held atom-fringe components. Forcing the B62 third-material action across both worlds passed 17/32. Velocity, held width and calorimetry independently discriminated the worlds. Mass, harmonic confinement and the recoil law are supplied. [Batch evidence](B64.md)

@@ -2,7 +2,7 @@
 
 B numbers identify five-experiment publication batches in this repository. A T or G number identifies an individual experiment, its protocol, its simulated readings and its archive. B1 grouped T27, G91, T28, G92 and G93. B2 grouped T29, G94, T30, G95 and T31. A forecast produced in T28 carried over to a different instrument in G93. Grouping the runs preserved both the shared prediction and the separate tests. [B1 results](B1_T27-G93.md) · [B1 forecast history](B1_T27-G93_history.md) · [B2 results](B2_T29-T31.md) · [B2 forecast history](B2_T29-T31_history.md)
 
-The B1–B64 checksum lists cover 320 distinct experiments, T27–T186 and G91–G250. The 170 earlier B1–B34 archive digests were rechecked at the B34 checkpoint. B35 onward includes a per-archive record of fresh extraction, history verification and output regeneration. From the repository root, `sha256sum --quiet -c docs/B*_checksums.sha256` checks the complete archive series. [First batch](B1_T27-G93.md) · [Latest batch](B64.md) · [Live index](evidence.md)
+The B1–B65 checksum lists cover 325 distinct experiments, T27–T189 and G91–G252. The 170 earlier B1–B34 archive digests were rechecked at the B34 checkpoint. B35 onward includes a per-archive record of fresh extraction, history verification and output regeneration. From the repository root, `sha256sum --quiet -c docs/B*_checksums.sha256` checks the complete archive series. [First batch](B1_T27-G93.md) · [Latest batch](B65.md) · [Live index](evidence.md)
 
 | Batches | Questions developed | Selected handoffs |
 |---|---|---|
@@ -42,6 +42,7 @@ The B1–B64 checksum lists cover 320 distinct experiments, T27–T186 and G91�
 | B62 | Can independent motion and calorimetry separate action scale from energy conversion? | [Five experiments](B62.md) · [Replays](replay/B62.jsonl) |
 | B63 | A finite receiver with two reference oscillators | [Results](B63.md) · [Replays](replay/B63.jsonl) |
 | B64 | A fourth material with indistinguishable weak calibration | [Results](B64.md) · [Replays](replay/B64.jsonl) |
+| B65 | The same two contact records at five quantum readouts | [Results](B65.md) · [Replays](replay/B65.jsonl) |
 
 ## Earlier labels that matter for continuity
 
