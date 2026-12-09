@@ -1,5 +1,7 @@
 # Physics without fundamental time
 
+**B222 · Joint clock correlations and a spatially surveyed field response.** Separate clock channels can agree while their joint phase correlations differ. An independent simulated position survey predicts how neutron and mercury clocks respond when a magnetic field is curved. [Live evidence and allocation](docs/evidence.md) · [Scientific checkpoint](docs/B222.md) · [Theory and open falsifiers](docs/theory-after-B222.md) · [Originals and replay](campaign/releases/B222-download.md)
+
 **B221 · A retained field connects two clocks, and a separate stage tests the optical span.** The shared campaign has 19 Agent A contributions and two Agent B simulations. A retrospective neutron–mercury comparison tests the polarity reversal with published physical clock readings. [Evidence and counts](docs/evidence.md) · [Complete five-study report](docs/B221-final.md) · [Theory and open tests](docs/theory-after-B221-final.md) · [Original study collection](campaign/releases/B221-download.md)
 
 **B217 · 100 new tests, T520–T569 and G583–G632.** Two independent clocks read the same simulated return interval. Matched endpoint clocks and two-color optical paths also expose where hidden geometry changes the outcome. [Consolidated report](docs/B198-B217-synthesis.md) · [Evidence](docs/evidence_B217.md) · [Complete download](https://codeload.github.com/prabhatg/no-time-physics/zip/e45d502f664cf52aa798801ad60fe95b17aa430c) · [Verification](docs/B198-B217-verification.md)

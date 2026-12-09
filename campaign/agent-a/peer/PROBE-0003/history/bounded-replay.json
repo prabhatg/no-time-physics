@@ -1,0 +1,21 @@
+{
+ "commit": "d99539b0f53e494457b4d59f218485210259d9d1",
+ "mode": "bounded",
+ "checks": {
+  "release_checksums": true,
+  "release_checksum_files": 9,
+  "manifest_archive_hash": true,
+  "sealed_commitments": true,
+  "agent_a_commitment": true,
+  "relative_links_broken": [],
+  "verdict_and_checks_identical": true,
+  "decisions_identical": true,
+  "chi2_max_relative_difference": 0.009888908572042165
+ },
+ "environment": {
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0"
+ },
+ "result": "PASS"
+}
