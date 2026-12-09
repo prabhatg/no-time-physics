@@ -1,4 +1,4 @@
-# Physics areas through B170
+# Physics areas through B171
 
 Each linked study identifies the event rule, arguments available to the instrument, signed results and physical assumptions.
 
@@ -40,5 +40,7 @@ Each linked study identifies the event rule, arguments available to the instrume
 | [B169](B169.md) | Quantum measurement | Internal tau absorber and unread mu meter change flavor appearance | Single-flavor sheet transmission and meter strength | Specified local Kraus interventions and common flavor basis | Moving absorption to the endpoint or treating a meter as idle fails. |
 | [B170](B170.md) | Quantum matter and clocks | Ordered closed recoil loops leave a flavor phase at zero pointer endpoint | Vacuum displacement scale and external signed quadrature | Three coherent channels, oscillator algebra, pulse order, analyzer and ℏ=1 | Endpoint-only phase and idle parity meter fail. |
 | [B170](B170.md) | Mechanics and statistical physics | Branch impulses excite a one-phonon tag and thermal pointer occupancy affects a distinct clock | Same vacuum kick and independently specified thermal occupancy | Finite oscillator expansion and prepared force history | Mean-force recoil and cold-mode surrogate fail. |
+| [B171](B171.md) | Statistical mechanics and finite-reservoir clocks | 1.065773458 forward ticks per issued hot preparation; returned fraction 0.486877396 | Single-triple rate and independent gate response | Exponential rates, exchangeable binary modes, finite cutoffs | Initial activities clamped over the trajectory miss 1.357350027 ticks |
+| [B171](B171.md) | Heat, recoil and condensed matter | Hot-launch conditional readable span 2.692456353; half-filled zero-net-heat excursions 0.097057508 per issue | Separate pinned marks at two loads and recoil populations | One hot excitation converts to cold and mechanical excitations with opposite momenta; linear springs | Equilibrium endpoint energy alone cannot recover whether a clock ticked |
 
 [B138–B157 synthesis](B138-B157-synthesis.md) · [Previous evidence](evidence_B157.md) · [Previous sector results](physics-areas_B157.md)
