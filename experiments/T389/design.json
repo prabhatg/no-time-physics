@@ -1,0 +1,17 @@
+{
+  "candidate": "composes the recorded rotations in their issued order",
+  "controls": "Includes zero-contact or zero-tag response, a positive drive, or path-order or sign reversal, plus one budget test of each failure channel.",
+  "identifier": "T389",
+  "kind": "order",
+  "meaning": "Two contact orders can carry different clock phases although both totals and the prepared bond witness are the same. The ordering remains supplied.",
+  "method": "The hidden evaluator propagates density matrices using complex matrix exponentials and Born effects. An eigensystem evaluation checks each contact. The forecast uses real rotations or quaternion multiplication, with the hop angle inferred from one population transfer.",
+  "overturn": "identical fringes on the swapped-order pairs with the predicted nonzero splitting",
+  "physics": "A single excitation is shared by two sites. Contact X swaps a charged excitation, Y is the same swap with a quarter-turn of the hopping phase, and Z is a differential on-site Stark tag. Gates are exp(\u2212i a \u03c3). A microstate has Bloch moments X,Y,Z. A population difference supplies Z, a real pair witness supplies X. The input phase branch is fixed by the source standard. B136 found preparations with identical site marginals. This protocol tests whether a measured real bond witness also suffices.",
+  "question": "Can an ordered exchange clock distinguish two material visits with the same total signed X/Y/Z exposures?",
+  "rival": "groups all Y actions before Z actions, preserving both signed exposure totals and a single-pulse calibration",
+  "scales": "The simulator supplies a two-site geometry, ordered gates, each pulse area, absolute signs, a two-state Hamiltonian, transducer phases and the convention \u210f=1. Exposure is an integrated coupling, so converting a fitted phase to elapsed time requires independently known coupling. There is no macroscopic length, c or G in these equations.",
+  "sensor": "A Ramsey +Y minus \u2212Y analyzer sees only the ancilla, with a fixed laboratory reference axis.",
+  "title": "Same contact totals on differently ordered clock paths",
+  "tolerance": 0.01,
+  "unit": "polarization"
+}

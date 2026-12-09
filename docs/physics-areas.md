@@ -1,4 +1,4 @@
-# Physics areas through B144
+# Physics areas through B145
 
 The entries describe conditional deductions and simulated measurements. Each linked batch names its observable, admissible instruments, conditions for failure and data sources. The cross-sector program tests whether the same local interaction supplies multiple instrument readings.
 
@@ -22,5 +22,7 @@ The entries describe conditional deductions and simulated measurements. Each lin
 | [B144](B144.md) | Relativity and gravity | Matched center calibration gave a held-out returning clock excess of 1.17970802 vs affine 0.93540543. | Center lapse, central acceleration, point frequency. | Explicit quadratic metric, transported oscillator coupling and prescribed trajectory. | An affine lapse does not transport this clock to held-out paths. Einstein dynamics remain untested. |
 | [B144](B144.md) | Quantum matter and measurement | Reordered equal dwell exposures shift y by 0.302211325. | Local rest frequencies and transverse pulse. | Ideal coherent transfer, two-level gate, action in radians. | Total exposure alone fails for a driven clock. |
 | [B144](B144.md) | Independent distance and curvature | Two equal-delay endpoints span 1.59051513 marks. Three local weights recover N″/N within 6.89e−7. | Marked rail, central accelerometer and redshifted weighing. | 1+1 static metric, material supports, calibrated rail spacing and optical transport. | Affine optical scale fails; gradient of raw weights alone is not curvature. |
+| [B145](B145.md) | Quantum matter and measurement | Same X and site Z with opposite hidden current forces at least 0.309734 occupation error for one preparation | Hopping angle from one site-transfer probability; pair X from a separate analyzer | Two-site Hilbert space, Hamiltonian, Born readout, partial-measurement Kraus operators and ℏ=1 | Site marginals plus one real bond witness fail on complex preparations |
+| [B145](B145.md) | Electromagnetism and clock order | Reversing two noncommuting signed contacts changes a Ramsey reading by up to 0.565639 | Hop angle; separate Stark reference | Supplied pulse order, signed pulse areas and reference axis | Sorting contact totals by axis fails |
 
 [Earlier physics-area ledger through B137](physics-areas_B137.md) · [Historical provenance](B137-publication-recovery.md)

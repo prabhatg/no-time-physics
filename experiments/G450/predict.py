@@ -1,0 +1,41 @@
+"""Forecast from observed density moments, the ordered contact list and instrument operations."""
+import cmath
+import math
+
+def dot(a,b): return sum(x*y for x,y in zip(a,b))
+def cross(a,b): return (a[1]*b[2]-a[2]*b[1], a[2]*b[0]-a[0]*b[2], a[0]*b[1]-a[1]*b[0])
+def rotate(r,axis,angle):
+    c,s=math.cos(angle),math.sin(angle)
+    return tuple(c*x+s*y+(1-c)*dot(r,axis)*n for x,y,n in zip(r,cross(axis,r),axis))
+def qmul(g,h):
+    a,b=g; c,d=h
+    return (a*c-dot(b,d),tuple(a*x+c*y+z for x,y,z in zip(d,b,cross(b,d))))
+def action(cal):
+    return math.asin(math.sqrt(cal['one_contact_transfer_probability']))/cal['reference_area']
+def axes(gates,cal):
+    for name,area in gates:
+        axis={'X':(1,0,0),'Y':(0,1,0),'Z':(0,0,1)}[name]
+        yield axis,action(cal)*area if name!='Z' else cal['stark_angle_per_area']*area
+
+def forecast(kind,case,cal,rival=False):
+    x,z=case['pair_X'],case['site_Z']
+    y=0 if 'signed_current' not in case else case['signed_current']
+    if rival and kind=='ramsey': x=0 if case['contacts'] else x
+    if rival and kind=='hidden': y=0.5*x
+    r=(x,y,z)
+    gates=list(case['contacts'])
+    if rival and kind=='order': gates=sorted(gates,key=lambda g:g[0])
+    if kind in ('ramsey','order','fullramsey'):
+        h=(1,(0,0,0))
+        for n,a in axes(gates,cal):
+            h=qmul((math.cos(a),tuple(math.sin(a)*v for v in n)),h)
+        if rival and kind=='fullramsey': r=(x,0,z)
+        return -dot(h[1],r)
+    for j,(n,a) in enumerate(axes(gates,cal),1):
+        r=rotate(r,n,2*a)
+        if kind=='hopping' and rival: r=(0,0,r[2])
+        if kind=='tag' and j==case['tag_after']:
+            eta=case['tag_strength']
+            factor=0 if rival and eta>0 else math.sqrt(1-eta**2)
+            r=(r[0]*factor,r[1]*factor,r[2])
+    return (1+r[2])/2
