@@ -1,0 +1,17 @@
+# Independent finite-register apparatus · LAW-0018
+
+The spin-½ probe stays coherent with one polarized spin-1 source through two contacts on the active arm. A separate balanced Ramsey qubit sees the same realized field sign at each hold pulse. For either sign history the apparatus evolves the full complex amplitudes in path × probe × spin-1 source × Ramsey space. It builds each sector contact by diagonalizing the total-spin Casimir. The conditional hold rotates the active-arm components with m≠+1. It rotates the Ramsey excited component on both arms. Readout applies the bright/dark path analyzer and the signed X or Y Ramsey basis before projecting onto recoil and summing over the unread probe spin.
+
+The finite classical field is diagonal in its two sign states. A retained field preserves its occupation through both pulses. The forced swap samples a companion field independently from the same preparation and exchanges the two registers after pulse one. Evolution within each definite sign history, followed by averaging over the input distribution, is the exact block-diagonal evaluation of this field model. The recorded energy change of the active register is (final occupation − initial occupation) times the supplied gap. The spare receives its opposite. This ledger accounts for the exchange of the two registers. Preparation, measurement, erasure and the magnet or apparatus supplying the calibrated hold pulses require separate energy standards.
+
+The sign histories are simulator truth. Ordinary clock inputs receive only pulse commands and calibrated population statistics. The actual truth labels and coincidences become available for auditing after scoring. The per-issued simulation separately samples a field history, the joint physical output, and each detector's symmetric conditional flip and missed return. Clock responses are separable conditional on the classical field. They can be correlated after pooling shared histories. Both echo contacts share the same spin and source.
+
+Run after freeze with Python and NumPy:
+
+```sh
+python3 apparatus.py --settings design.json --raw raw.json --ledger ledger.npz
+```
+
+The compressed ledger retains a two-byte unsigned word for each issue. Keys join case and block with `__`, and a word stores `record + 27*(latent + 8*field)`. Record has three base-3 digits (port, recoil, Ramsey), with digit 2 marking loss by that reader. Latent has three base-2 digits in the same order. Field has two base-2 digits (first and second field sign), with 0 minus and 1 plus. The word order is issue order within the block. All missing digits remain on the issued denominator. The raw JSON carries both the pooled 3×3×3 count and each sign pair's 27-cell histogram. The recorded source populations and true mixed joint probabilities support a complete numerical replay. The source history and latent output are diagnostic fields. They do not enter the registered forecast or its scoring estimator.
+
+The apparatus also enumerates every field sign pair directly to compare true retained and fresh joint response tables over all four analyzer combinations in the one-pulse case. The identical tables result from the vanishing action of the second pulse. The stipulated field phase per pulse and Ramsey susceptibility are dynamical inputs. The experiment measures phase at operational intervention counts, with no absolute seconds or separately surveyed span.
