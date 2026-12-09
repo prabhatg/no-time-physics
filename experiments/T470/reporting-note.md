@@ -1,0 +1,1 @@
+The first acquisition wrote the full eight-channel scores, branch records and joint tests. Summary export stopped because NumPy returned a non-native integer from the pass count. The initial outputs are preserved in this history. Casting those two counts to Python integers repairs the summary. No seed, forecast, cases, measurement or statistical rule changed.

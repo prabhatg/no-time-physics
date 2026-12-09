@@ -1,5 +1,7 @@
 # Physics without fundamental time
 
+**B178 · One redshift law for a first-exchange phase and two independently returned pulse streams.** New studies cover T470–T472 and G533–G534. [Current evidence and downloads](docs/evidence.md) · [Theory](docs/theory-after-B178.md) · [Results by area](docs/physics-areas.md)
+
 [Download B158–B177, including all 100 original archives](project/B158-B177-originals.zip) · [Published SHA-256 and replay receipts](docs/B158-B177-verification.md) · [What changed in the theory](docs/B158-B177-synthesis.md)
 
 **B177 · A differential free-fall instrument and a pulsar timing constraint.** New studies cover T420–T469 and G483–G532. [Current evidence and downloads](docs/evidence.md) · [Theory](docs/theory-after-B177.md) · [Results by area](docs/physics-areas.md)

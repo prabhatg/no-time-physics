@@ -1,0 +1,65 @@
+[
+  {
+    "candidate_chi2": 3.991933852063024,
+    "case": "outer1",
+    "cutoff": 15.50731305586545,
+    "df": 8,
+    "rival_chi2": 3.991933852063024
+  },
+  {
+    "candidate_chi2": 6.643696099028746,
+    "case": "outer2",
+    "cutoff": 15.50731305586545,
+    "df": 8,
+    "rival_chi2": 6.643696099028746
+  },
+  {
+    "candidate_chi2": 11.504161934159812,
+    "case": "inner1",
+    "cutoff": 15.50731305586545,
+    "df": 8,
+    "rival_chi2": 11.504161934159812
+  },
+  {
+    "candidate_chi2": 4.145330940636036,
+    "case": "inner2",
+    "cutoff": 15.50731305586545,
+    "df": 8,
+    "rival_chi2": 4.145330940636036
+  },
+  {
+    "candidate_chi2": 13.42171984225293,
+    "case": "same-radius swap",
+    "cutoff": 15.50731305586545,
+    "df": 8,
+    "rival_chi2": 13.42171984225293
+  },
+  {
+    "candidate_chi2": 8.863693605602512,
+    "case": "inner species swap",
+    "cutoff": 15.50731305586545,
+    "df": 8,
+    "rival_chi2": 8.863693605602512
+  },
+  {
+    "candidate_chi2": 13.89657394786443,
+    "case": "loaded reference",
+    "cutoff": 15.50731305586545,
+    "df": 8,
+    "rival_chi2": 35400.89758866949
+  },
+  {
+    "candidate_chi2": 12.526917663303154,
+    "case": "soft dead load",
+    "cutoff": 15.50731305586545,
+    "df": 8,
+    "rival_chi2": 101798.85513869031
+  },
+  {
+    "candidate_chi2": 9.851173853940464,
+    "case": "stiff dead load",
+    "cutoff": 15.50731305586545,
+    "df": 8,
+    "rival_chi2": 76638.05055430152
+  }
+]

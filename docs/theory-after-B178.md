@@ -1,0 +1,21 @@
+# Theory after B178
+
+At the inner laboratory, r=6M, with the outer reference at 12M and calibrated R/Ω=1, conditional X was **0.457287**. The common redshift forecast including finite gates, pressure, recoil and detection was **0.460774**. The rival that keeps the probe frequency on the outer time scale predicted **0.408543**. The prespecified simultaneous 95% interval was **[0.446536, 0.468039]**. Its full width 0.021503 is below both the proposed ideal separation 0.05556 and the finite registered separation 0.052231. The combined standard uncertainty 0.002730 meets the 0.01 target. Both optical predictions were the same under the two rivals. The two measured optical ratios were 0.895640 and 0.892863. The independent circumference survey gave an inner/outer ratio of 0.500431 and the loaded span was 1.754368 marks.
+
+| Study | Registered intervention | Result at its prespecified discriminating preparation |
+|---|---|---|
+| T470 | Redshift both exchange and phase versus redshifting only exchange/emission | The eight-channel joint test admitted the common rule in 7/7 preparations and the rival in 3/7. Conditional inner Y's simultaneous interval [0.492829, 0.513916] included both models. |
+| T471 | Move the heat-bath hazard-change event earlier or later | Early-switch conditional Y=0.511116, with corrected 95% full width 0.021024. Both forecasts survived this one channel. The joint test rejected the fixed-switch rival on two preparations. |
+| T472 | Rearm a source locally between optical emissions | Reset-source ratio A=0.738815, versus 0.731967 after rearming and 0.894463 with no renewal penalty. Corrected width 0.028864 excluded the latter. |
+| G533 | Replace a load-bearing bar by a softer reference alloy | Independently read 2.006785 marks versus 2.006523 from the material-specific calibration and 1.916746 under reference-only compliance. Corrected width 0.007194. |
+| G534 | Move a finite-pitch circumference survey to 8M, then 18M | The intermediate raw-tape ratio was 0.668567 versus 0.667987 from the supplied surface and 0.950562 from substituting an optical ratio. Corrected width 0.004796. |
+
+In the T470 inner, ratio-one X preparation, 112,063 of 120,000 issued attempts returned, 3,250 exhausted their register, 1,231 failed to exchange by the gate and 3,456 lost acknowledgment. The per-issued X reading was 0.427042. The Y acquisition retained 111,935 readings of 120,000. The two optical ports returned 37,145/38,732 and 31,025/32,373 emitted pulses, separately from unlaunched opportunities. The figure, full counts, per-issued and per-returned readings, frozen covariance and all signed residuals accompany each study. The calibration dataset contains 192 simulated commissioning sessions. Each of these five independent synthetic cohorts includes the common baseline and 120,000 opportunities per phase basis and per emitter at each preparation; shared settings do not create five distinct redshift laws.
+
+## Change to the candidate theory
+
+In this prescribed exterior, the first-exchange phase resolves whether the exchange hazard and phase oscillator transform together; the two optical species alone cannot distinguish the registered rivals. Finite recording changed the relevant X forecasts from ideal values 0.5 and 0.444444. The trigger order, recoil phase and shared mount/gain covariance must be carried into the observable. The independent marks support a separate material calibration. The simulator supplies Schwarzschild geometry, supported radii, the exterior clock, G=c=M=1, local rates, pressure, phase and constitutive laws. The experiment establishes a conditional transfer, leaving the origin of redshift and an absolute time scale open. A simultaneous interval excluding the common-law forecast on held-out paths with measured support and unchanged calibrations would overturn that transfer. Next move the probe and its receiver gate on a closed radial path.
+
+T470 retains a reporting-only correction. Its original acquisition committed scores, branch records and joint statistics before converting two NumPy integers for JSON summary export. The scientific source, fixtures, predicted numbers and all three original output files are preserved.
+
+[Trace the results to protocols, scores and original archives](B178.md) · [Previous theory checkpoint](theory-after-B177.md)

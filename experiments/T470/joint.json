@@ -1,0 +1,51 @@
+[
+  {
+    "candidate_chi2": 12.075747316958676,
+    "case": "outer1",
+    "cutoff": 15.50731305586545,
+    "df": 8,
+    "rival_chi2": 12.075747316958676
+  },
+  {
+    "candidate_chi2": 1.8878850226537272,
+    "case": "outer2",
+    "cutoff": 15.50731305586545,
+    "df": 8,
+    "rival_chi2": 1.8878850226537272
+  },
+  {
+    "candidate_chi2": 7.863085367431903,
+    "case": "inner1",
+    "cutoff": 15.50731305586545,
+    "df": 8,
+    "rival_chi2": 331.61823909703486
+  },
+  {
+    "candidate_chi2": 8.265128952935136,
+    "case": "inner2",
+    "cutoff": 15.50731305586545,
+    "df": 8,
+    "rival_chi2": 501.17905390823694
+  },
+  {
+    "candidate_chi2": 12.561839687635127,
+    "case": "same-radius swap",
+    "cutoff": 15.50731305586545,
+    "df": 8,
+    "rival_chi2": 12.561839687635127
+  },
+  {
+    "candidate_chi2": 5.677102119246918,
+    "case": "inner species swap",
+    "cutoff": 15.50731305586545,
+    "df": 8,
+    "rival_chi2": 253.84288840445328
+  },
+  {
+    "candidate_chi2": 7.329238377734054,
+    "case": "loaded reference",
+    "cutoff": 15.50731305586545,
+    "df": 8,
+    "rival_chi2": 355.10697182133197
+  }
+]

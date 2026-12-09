@@ -1,0 +1,398 @@
+{
+  "early hazard switch": {
+    "A": {
+      "emitted": 38507,
+      "exhausted": 3245,
+      "issued": 120000,
+      "missed": 1564,
+      "no_emission": 78248,
+      "received": 36943
+    },
+    "B": {
+      "emitted": 32452,
+      "exhausted": 3336,
+      "issued": 120000,
+      "missed": 1296,
+      "no_emission": 84212,
+      "received": 31156
+    },
+    "X": {
+      "absent": 8107,
+      "exhausted": 3305,
+      "issued": 120000,
+      "minus": 31564,
+      "no_exchange_by_gate": 1358,
+      "plus": 80329,
+      "return_lost": 3444,
+      "returned": 111893
+    },
+    "Y": {
+      "absent": 8043,
+      "exhausted": 3332,
+      "issued": 120000,
+      "minus": 27367,
+      "no_exchange_by_gate": 1256,
+      "plus": 84590,
+      "return_lost": 3455,
+      "returned": 111957
+    },
+    "survey": {
+      "bar_tip": 1.7869021457696976,
+      "end_fraction": 0.7819827145907539,
+      "mark_count": 37,
+      "paired_repeats": 1200
+    }
+  },
+  "inner species swap": {
+    "A": {
+      "emitted": 32463,
+      "exhausted": 3194,
+      "issued": 120000,
+      "missed": 1281,
+      "no_emission": 84343,
+      "received": 31182
+    },
+    "B": {
+      "emitted": 38516,
+      "exhausted": 3168,
+      "issued": 120000,
+      "missed": 1454,
+      "no_emission": 78316,
+      "received": 37062
+    },
+    "X": {
+      "absent": 8002,
+      "exhausted": 3254,
+      "issued": 120000,
+      "minus": 36135,
+      "no_exchange_by_gate": 1199,
+      "plus": 75863,
+      "return_lost": 3549,
+      "returned": 111998
+    },
+    "Y": {
+      "absent": 7893,
+      "exhausted": 3209,
+      "issued": 120000,
+      "minus": 28473,
+      "no_exchange_by_gate": 1279,
+      "plus": 83634,
+      "return_lost": 3405,
+      "returned": 112107
+    },
+    "survey": {
+      "bar_tip": 1.844319647044318,
+      "end_fraction": 0.7408241272310008,
+      "mark_count": 37,
+      "paired_repeats": 1200
+    }
+  },
+  "inner1": {
+    "A": {
+      "emitted": 38922,
+      "exhausted": 3110,
+      "issued": 120000,
+      "missed": 1542,
+      "no_emission": 77968,
+      "received": 37380
+    },
+    "B": {
+      "emitted": 32645,
+      "exhausted": 3214,
+      "issued": 120000,
+      "missed": 1343,
+      "no_emission": 84141,
+      "received": 31302
+    },
+    "X": {
+      "absent": 7876,
+      "exhausted": 3169,
+      "issued": 120000,
+      "minus": 30309,
+      "no_exchange_by_gate": 1217,
+      "plus": 81815,
+      "return_lost": 3490,
+      "returned": 112124
+    },
+    "Y": {
+      "absent": 7980,
+      "exhausted": 3346,
+      "issued": 120000,
+      "minus": 28022,
+      "no_exchange_by_gate": 1230,
+      "plus": 83998,
+      "return_lost": 3404,
+      "returned": 112020
+    },
+    "survey": {
+      "bar_tip": 1.7517396909245835,
+      "end_fraction": 0.6564966467240438,
+      "mark_count": 37,
+      "paired_repeats": 1200
+    }
+  },
+  "inner2": {
+    "A": {
+      "emitted": 38421,
+      "exhausted": 3251,
+      "issued": 120000,
+      "missed": 1572,
+      "no_emission": 78328,
+      "received": 36849
+    },
+    "B": {
+      "emitted": 32375,
+      "exhausted": 3180,
+      "issued": 120000,
+      "missed": 1258,
+      "no_emission": 84445,
+      "received": 31117
+    },
+    "X": {
+      "absent": 6677,
+      "exhausted": 3174,
+      "issued": 120000,
+      "minus": 13399,
+      "no_exchange_by_gate": 14,
+      "plus": 99924,
+      "return_lost": 3489,
+      "returned": 113323
+    },
+    "Y": {
+      "absent": 6814,
+      "exhausted": 3245,
+      "issued": 120000,
+      "minus": 32901,
+      "no_exchange_by_gate": 22,
+      "plus": 80285,
+      "return_lost": 3547,
+      "returned": 113186
+    },
+    "survey": {
+      "bar_tip": 1.753830368327837,
+      "end_fraction": 0.7298934349735333,
+      "mark_count": 37,
+      "paired_repeats": 1200
+    }
+  },
+  "late hazard switch": {
+    "A": {
+      "emitted": 38416,
+      "exhausted": 3253,
+      "issued": 120000,
+      "missed": 1612,
+      "no_emission": 78331,
+      "received": 36804
+    },
+    "B": {
+      "emitted": 32346,
+      "exhausted": 3256,
+      "issued": 120000,
+      "missed": 1197,
+      "no_emission": 84398,
+      "received": 31149
+    },
+    "X": {
+      "absent": 7962,
+      "exhausted": 3281,
+      "issued": 120000,
+      "minus": 31132,
+      "no_exchange_by_gate": 1204,
+      "plus": 80906,
+      "return_lost": 3477,
+      "returned": 112038
+    },
+    "Y": {
+      "absent": 7818,
+      "exhausted": 3251,
+      "issued": 120000,
+      "minus": 26338,
+      "no_exchange_by_gate": 1171,
+      "plus": 85844,
+      "return_lost": 3396,
+      "returned": 112182
+    },
+    "survey": {
+      "bar_tip": 1.9026307988991573,
+      "end_fraction": 0.7256722576424295,
+      "mark_count": 37,
+      "paired_repeats": 1200
+    }
+  },
+  "loaded reference": {
+    "A": {
+      "emitted": 38669,
+      "exhausted": 3194,
+      "issued": 120000,
+      "missed": 1532,
+      "no_emission": 78137,
+      "received": 37137
+    },
+    "B": {
+      "emitted": 32295,
+      "exhausted": 3159,
+      "issued": 120000,
+      "missed": 1291,
+      "no_emission": 84546,
+      "received": 31004
+    },
+    "X": {
+      "absent": 7959,
+      "exhausted": 3283,
+      "issued": 120000,
+      "minus": 31398,
+      "no_exchange_by_gate": 1212,
+      "plus": 80643,
+      "return_lost": 3464,
+      "returned": 112041
+    },
+    "Y": {
+      "absent": 7933,
+      "exhausted": 3135,
+      "issued": 120000,
+      "minus": 26596,
+      "no_exchange_by_gate": 1202,
+      "plus": 85471,
+      "return_lost": 3596,
+      "returned": 112067
+    },
+    "survey": {
+      "bar_tip": 1.826106119291873,
+      "end_fraction": 0.7021459582815197,
+      "mark_count": 37,
+      "paired_repeats": 1200
+    }
+  },
+  "outer1": {
+    "A": {
+      "emitted": 43181,
+      "exhausted": 3208,
+      "issued": 120000,
+      "missed": 1734,
+      "no_emission": 73611,
+      "received": 41447
+    },
+    "B": {
+      "emitted": 36254,
+      "exhausted": 3265,
+      "issued": 120000,
+      "missed": 1493,
+      "no_emission": 80481,
+      "received": 34761
+    },
+    "X": {
+      "absent": 7535,
+      "exhausted": 3217,
+      "issued": 120000,
+      "minus": 30481,
+      "no_exchange_by_gate": 761,
+      "plus": 81984,
+      "return_lost": 3557,
+      "returned": 112465
+    },
+    "Y": {
+      "absent": 7535,
+      "exhausted": 3234,
+      "issued": 120000,
+      "minus": 28053,
+      "no_exchange_by_gate": 729,
+      "plus": 84412,
+      "return_lost": 3572,
+      "returned": 112465
+    },
+    "survey": {
+      "bar_tip": 1.7507395882401646,
+      "end_fraction": 0.39888992790963584,
+      "mark_count": 75,
+      "paired_repeats": 1200
+    }
+  },
+  "outer2": {
+    "A": {
+      "emitted": 43316,
+      "exhausted": 3303,
+      "issued": 120000,
+      "missed": 1747,
+      "no_emission": 73381,
+      "received": 41569
+    },
+    "B": {
+      "emitted": 36365,
+      "exhausted": 3214,
+      "issued": 120000,
+      "missed": 1483,
+      "no_emission": 80421,
+      "received": 34882
+    },
+    "X": {
+      "absent": 6845,
+      "exhausted": 3237,
+      "issued": 120000,
+      "minus": 13498,
+      "no_exchange_by_gate": 3,
+      "plus": 99657,
+      "return_lost": 3605,
+      "returned": 113155
+    },
+    "Y": {
+      "absent": 6769,
+      "exhausted": 3277,
+      "issued": 120000,
+      "minus": 32604,
+      "no_exchange_by_gate": 3,
+      "plus": 80627,
+      "return_lost": 3489,
+      "returned": 113231
+    },
+    "survey": {
+      "bar_tip": 1.7503274623104612,
+      "end_fraction": 0.3640042258093956,
+      "mark_count": 75,
+      "paired_repeats": 1200
+    }
+  },
+  "same-radius swap": {
+    "A": {
+      "emitted": 36300,
+      "exhausted": 3302,
+      "issued": 120000,
+      "missed": 1478,
+      "no_emission": 80398,
+      "received": 34822
+    },
+    "B": {
+      "emitted": 43212,
+      "exhausted": 3178,
+      "issued": 120000,
+      "missed": 1763,
+      "no_emission": 73610,
+      "received": 41449
+    },
+    "X": {
+      "absent": 7418,
+      "exhausted": 3197,
+      "issued": 120000,
+      "minus": 31085,
+      "no_exchange_by_gate": 740,
+      "plus": 81497,
+      "return_lost": 3481,
+      "returned": 112582
+    },
+    "Y": {
+      "absent": 7396,
+      "exhausted": 3218,
+      "issued": 120000,
+      "minus": 27523,
+      "no_exchange_by_gate": 723,
+      "plus": 85081,
+      "return_lost": 3455,
+      "returned": 112604
+    },
+    "survey": {
+      "bar_tip": 1.8413426149182412,
+      "end_fraction": 0.41899098140036983,
+      "mark_count": 75,
+      "paired_repeats": 1200
+    }
+  }
+}

@@ -1,0 +1,65 @@
+[
+  {
+    "candidate_chi2": 4.201327546393145,
+    "case": "outer1",
+    "cutoff": 15.50731305586545,
+    "df": 8,
+    "rival_chi2": 4.201327546393145
+  },
+  {
+    "candidate_chi2": 3.764906067811414,
+    "case": "outer2",
+    "cutoff": 15.50731305586545,
+    "df": 8,
+    "rival_chi2": 3.764906067811414
+  },
+  {
+    "candidate_chi2": 12.315490472793494,
+    "case": "inner1",
+    "cutoff": 15.50731305586545,
+    "df": 8,
+    "rival_chi2": 12.315490472793494
+  },
+  {
+    "candidate_chi2": 7.1470129461172345,
+    "case": "inner2",
+    "cutoff": 15.50731305586545,
+    "df": 8,
+    "rival_chi2": 7.1470129461172345
+  },
+  {
+    "candidate_chi2": 8.844010907747755,
+    "case": "same-radius swap",
+    "cutoff": 15.50731305586545,
+    "df": 8,
+    "rival_chi2": 8.844010907747755
+  },
+  {
+    "candidate_chi2": 2.199941999380166,
+    "case": "inner species swap",
+    "cutoff": 15.50731305586545,
+    "df": 8,
+    "rival_chi2": 2.199941999380166
+  },
+  {
+    "candidate_chi2": 2.3240918663014076,
+    "case": "loaded reference",
+    "cutoff": 15.50731305586545,
+    "df": 8,
+    "rival_chi2": 2.3240918663014076
+  },
+  {
+    "candidate_chi2": 8.377395576495124,
+    "case": "early hazard switch",
+    "cutoff": 15.50731305586545,
+    "df": 8,
+    "rival_chi2": 64.06811816570442
+  },
+  {
+    "candidate_chi2": 7.4174314405154655,
+    "case": "late hazard switch",
+    "cutoff": 15.50731305586545,
+    "df": 8,
+    "rival_chi2": 23.94988477832424
+  }
+]
