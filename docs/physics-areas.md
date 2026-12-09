@@ -1,4 +1,4 @@
-# Physics areas through B161
+# Physics areas through B162
 
 Each linked study identifies the event rule, arguments available to the instrument, signed results and physical assumptions.
 
@@ -17,5 +17,8 @@ Each linked study identifies the event rule, arguments available to the instrume
 | [B161](B161.md) | Quantum matter and measurement | Two admissible local arbitration policies gave terminal z difference −0.862353967. | Local axis and angle per incident ticket. | Supplied unitary and detector, causality and priority. | Causal partial order alone cannot fix a unique noncommuting readout. |
 | [B161](B161.md) | Independent material distance | Same-count/equal-load specimens spanned 4.074242424 and 3.657575758 marks; a plastic ruler retained up to 2.30000002 difference. | Independent mark spacing, stiffnesses and yield limit. | Static force balance and rate-independent yielding. | Clock/return counts alone fail to determine metric span. |
 | [B161](B161.md) | Quantum thermodynamics | Control of local receipt order transferred up to 0.20477197 more energy to the cold stream. | Known population in each bath and unit gap. | Specified partial swap and fresh thermal carrier per record. | Event inventories alone do not fix bath heat. |
+| [B162](B162.md) | Autonomous clocks and mechanics | The same 3-by-2 endpoint has clock surpluses 1.5 or 0; two repair tokens leave +1 tick. | Single-port phase and tooth counts; local inverse-pulse gain. | Finite consumable ports, calibrated phase rotations, specified physical coupling and order. | An endpoint-only scalar fails on a coupled diamond; funded local correction survives. |
+| [B162](B162.md) | Statistical mechanics | Uniform fair schedules give variance 0.21 ticks squared on a 3-by-3 coupled specimen. | Isolated-port null and signed local coupling. | Equal weight over all finite queue interleavings; no intrinsic stochastic scheduler law. | Partial-order-only forecast fails on the shared material. |
+| [B162](B162.md) | Condensed matter and independent distance | At the same occupancies the marked ruler spans 2.605 or 2.05 depending on prior latch order. | Empty guide and single-insert dead-load calibration. | Serial spring mechanics, marked length, local ratchet and finite restoration packets. | Endpoint occupation and a freely powered repair request both omit material state. |
 
 [B138–B157 synthesis](B138-B157-synthesis.md) · [Previous evidence](evidence_B157.md) · [Previous sector results](physics-areas_B157.md)

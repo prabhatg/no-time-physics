@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**B161 · Two clocks at a causal join, with no shared period.** New studies cover T420–T429 and G483–G492. [Current evidence and downloads](docs/evidence.md) · [Theory](docs/theory-after-B161.md) · [Results by area](docs/physics-areas.md)
+**B162 · A local coupling obstructs an endpoint clock, and a finite actuator can repair it.** New studies cover T420–T432 and G483–G494. [Current evidence and downloads](docs/evidence.md) · [Theory](docs/theory-after-B162.md) · [Results by area](docs/physics-areas.md)
 
 [Download B138–B157, including all 100 original archives](project/B138-B157-originals.zip) · [Published SHA-256 and replay receipts](docs/B138-B157-verification.md) · [What changed in the theory](docs/B138-B157-synthesis.md)
 

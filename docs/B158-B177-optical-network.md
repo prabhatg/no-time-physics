@@ -1,0 +1,9 @@
+# Do ten physical clocks admit a common frequency calibration?
+
+We used nine published frequency ratios to calibrate a connected network of ten optical clocks from the March 2022 international comparison. The calibration predicts 29 other measured ratios. The joint residual is **χ² = 34.99 on 29 degrees of freedom (p = 0.205)** using the authors' correlation coefficients. Dropping their input correlations gives **χ² = 50.59 (p = 0.00779)**. Thus the treatment of shared uncertainty changes the decision at the registered 0.05 threshold.
+
+A local discrepancy survives that overall fit. For the GNSS comparison of PTB Yb⁺(E3) and INRIM Yb, the tree underpredicts the measured ratio by **(4.069 ± 0.912) × 10⁻¹⁶**. Direct comparisons of this pair via fiber and GNSS differ by 4.20 marginal standard uncertainties. The original investigators identified the signal distribution at INRIM as a likely source and considered its GNSS ratios unreliable. We kept those rows, the other local residuals, and the global test. The input consists of published frequency-ratio means and their uncertainties. The comparison is retrospective. It cannot establish a microscopic law from which elapsed time or material distance emerges.
+
+[Protocol, data, covariance and replay](../supplements/B162-optical-network/README.md) · [Scoped analysis history](../supplements/B162-optical-network/history.bundle) · [T. Lindvall et al., Optica 12 (2025) 843–852](https://doi.org/10.1364/OPTICA.561754)
+
+An independent extraction from the source PDF recovered all 38 numerical ratios and 242 printed correlations. A direct 75-digit fit to the original ten-node frequency graph reproduced both χ² values, without using the tree residuals as fit data. [Independent source and covariance audit](../supplements/B162-optical-network/audit/README.md)

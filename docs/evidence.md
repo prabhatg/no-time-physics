@@ -1,11 +1,12 @@
 # Physics without fundamental time
 
-**B161 · 20 new studies through T429 and G492.** The five originals for this batch were downloaded at their public commit and replayed from clean extractions.
+**B162 · 25 new studies through T432 and G494.** The five new originals passed local clean replays.
 
-[Latest batch and downloads](B161.md) · [Theory checkpoint](theory-after-B161.md) · [Physics areas and assumed scales](physics-areas_B161.md)
+[Latest batch and downloads](B162.md) · [Theory checkpoint](theory-after-B162.md) · [Physics areas and assumed scales](physics-areas_B162.md)
 
 | Batch | Physical comparison | Reproduction |
 |---|---|---|
+| [B162](B162.md) | A local coupling obstructs an endpoint clock, and a finite actuator can repair it | [Theory](theory-after-B162.md) · [SHA-256](B162_checksums.sha256) · [Replay](replay/B162-local.jsonl) |
 | [B161](B161.md) | Two clocks at a causal join, with no shared period | [Theory](theory-after-B161.md) · [SHA-256](B161_checksums.sha256) · [Replay](replay/B161.jsonl) |
 | [B160](B160.md) | Mechanically triggered spin gates retain the order of paid contacts | [Theory](theory-after-B160.md) · [SHA-256](B160_checksums.sha256) · [Replay](replay/B160.jsonl) |
 | [B159](B159.md) | The paid impulse history changes a finite-band clock at its local home crossing | [Theory](theory-after-B159.md) · [SHA-256](B159_checksums.sha256) · [Replay](replay/B159.jsonl) |
@@ -15,4 +16,4 @@
 
 All 100 originals in B138–B157 were replayed. B118–B136 have 95 verified originals. B137 has five independently recalculated comparisons. Its original archives and scoped histories remain outstanding. [Historical provenance](B137-publication-recovery.md)
 
-The next identifiers are **B162, T430, G493**.
+The next identifiers are **B163, T433, G495**.
