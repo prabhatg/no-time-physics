@@ -1,0 +1,23 @@
+{
+  "candidate_outside": 0,
+  "id": "T400",
+  "max_candidate_error": 0.00012642980459820485,
+  "max_grid_change": 2.220446049250313e-16,
+  "max_independent_error": 4.440892098500626e-16,
+  "max_rival_error": 0.4430255169111445,
+  "rival_outside": 6,
+  "settings": 8,
+  "totals": {
+    "exhausted": 600,
+    "issued": 32768,
+    "missed_return": 880,
+    "negative_accepted": 10013,
+    "positive": 21275,
+    "returned": 31288,
+    "vetoed": 0
+  },
+  "worst_rival_case": 4,
+  "worst_rival_forecast": 0.10951858945551368,
+  "worst_rival_observed": 0.5525441063666582,
+  "worst_rival_signed": -0.4430255169111445
+}

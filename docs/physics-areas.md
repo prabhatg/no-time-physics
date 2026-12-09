@@ -1,4 +1,4 @@
-# Physics areas through B149
+# Physics areas through B150
 
 The entries describe conditional deductions and simulated measurements. Each linked batch names its observable, admissible instruments, conditions for failure and data sources. The cross-sector program tests whether the same local interaction supplies multiple instrument readings.
 
@@ -33,5 +33,8 @@ The entries describe conditional deductions and simulated measurements. Each lin
 | [B148](B148.md) | Quantum measurement | An unread pair measurement changes inverse-pulse return | Same bond calibration | Nonselective projective instrument and Born rule | A physically idle unread meter fails. |
 | [B149](B149.md) | Weak-interaction analogue | Two-flavor reversal degeneracy, lifted by an ideal transverse analyzer | Uniform-slab spectral splitting | Two-state Hamiltonian, vacuum mixing, matter profile, coherent transverse readout and ℏ=c=1 | Reversed order survives ordinary appearance, fails transverse readout. |
 | [B149](B149.md) | Quantum matter and measurement | Controlled interface decoherence and fixed-column cell subdivision change flavor appearance | One calibrated density coefficient | Registered meter strength, programmed exposure and cell order | Idle meter fails on six of eight. Uniform medium remains viable on the fine cell grid. |
+| [B150](B150.md) | Weak-source analogue | Conditional and inclusive flavor fringes from one recoiling source | Single-line recoil width 0.16 | Two mass channels, source weights, external phase and ideal analyzers | Recoil-blind contrast and independent-tag factorization fail. |
+| [B150](B150.md) | Mechanics and relativity | On-shell recoil centers and momentum-threshold counts | Same single-line momentum width | Parent rest frame, c=1 and Gaussian envelope | Common recoil center fails on seven of eight. |
+| [B150](B150.md) | Quantum measurement and clocks | Matched event-by-event recoil feedback restored phase-cycle contrast from 0.203529 to 0.732549 | Single-line recoil width and labeled phase-actuator gain | Gaussian pointer, imposed source shear, continuous analog recoil read and coherent phase actuator | Mean-record feedback missed six of eight. Initial threshold ratio reuses G463 and G464 counts. |
 
 [Earlier physics-area ledger through B137](physics-areas_B137.md) · [Historical provenance](B137-publication-recovery.md)
