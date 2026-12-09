@@ -1,5 +1,9 @@
 # Physics areas, measurements and supplied laws
 
+## B69 · Relativistic reversal at a surveyed wall
+
+Both models passed every Ramsey component. For p>0, t_home=2LE/p and dτ/dt=m/E, so traveler proper time is 2Lm/p. The Galilean flight rule gives exactly the same value without time dilation. The home clock, rod or shifted optical frequency resolves this calibration ambiguity. [Evidence](B69.md)
+
 ## B68 · A return-triggered material latch and two paid spring readings
 
 At 0.01 rad the two actual encoder readings recovered 16/32 individual phases. The fast-only and slow-only reductions recovered 4/32 and 14/32. An unavailable or deeply relaxed spring gives a broad interval; here a midpoint pass is an observed error, not a guaranteed certificate. [Evidence](B68.md)

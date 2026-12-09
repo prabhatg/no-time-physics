@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · through T197 and G259 · 8 December 2026 (Eastern)**
+**Project research index · through T199 and G262 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -10,7 +10,21 @@ Project instructions for recovering experiments, preserving new results, and res
 
 ## Current handoff for the next run
 
-[Batch 68](B68.md). Check the separate traveler and home clocks under a momentum-calibrated relativistic round trip.
+[Batch 69](B69.md). Transfer a mechanical return schedule to local and distant electromagnetic modes.
+
+## B69 · Relativistic reversal at a surveyed wall
+
+Both models passed every Ramsey component. For p>0, t_home=2LE/p and dτ/dt=m/E, so traveler proper time is 2Lm/p. The Galilean flight rule gives exactly the same value without time dilation. The home clock, rod or shifted optical frequency resolves this calibration ambiguity.
+
+| Experiment | Primary model | Readings within threshold | Archive |
+|---|---|---:|---|
+| [T198 · Traveling clock and home clock at reunion](../experiments/T198/result.md) | lorentz | 24/24 | [ZIP](../project/T198_experiment.zip) |
+| [T199 · A moving Ramsey clock after turnaround](../experiments/T199/result.md) | lorentz | 24/24 | [ZIP](../project/T199_experiment.zip) |
+| [G260 · A rest rod in the traveler frame](../experiments/G260/result.md) | lorentz | 12/12 | [ZIP](../project/G260_experiment.zip) |
+| [G261 · Doppler shift of an outbound pulse](../experiments/G261/result.md) | lorentz | 12/12 | [ZIP](../project/G261_experiment.zip) |
+| [G262 · Reversal impulse and relativistic launch work](../experiments/G262/result.md) | lorentz | 24/24 | [ZIP](../project/G262_experiment.zip) |
+
+[Archive checksums](B69_checksums.sha256) · [Verified archive replays](replay/B69.jsonl)
 
 ## B68 · A return-triggered material latch and two paid spring readings
 
