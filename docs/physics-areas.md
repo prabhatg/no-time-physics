@@ -1,4 +1,4 @@
-# Physics areas through B151
+# Physics areas through B152
 
 The entries describe conditional deductions and simulated measurements. Each linked batch names its observable, admissible instruments, conditions for failure and data sources. The cross-sector program tests whether the same local interaction supplies multiple instrument readings.
 
@@ -39,5 +39,8 @@ The entries describe conditional deductions and simulated measurements. Each lin
 | [B151](B151.md) | Emergent time and many-body clocks | Gap and torsional phases split by +0.174074320 cycles in cooled tension | Pinned uniform-cell phase gains | Exterior gate, two-state splitting and strain-dependent stiffness | Universal transfer of synchronized rates fails; pair transducer rule survives |
 | [B151](B151.md) | Material distance and condensed matter | Thermal ensemble endpoint from four-cell stress balance | Pinned monomer marks and compliances; mixed-dimer excess span | Open chain, local springs and material length unit | Three-cell penalty of 0.75 fails held-out endpoint |
 | [B151](B151.md) | Statistical mechanics | Configurational heat capacity from force-controlled enthalpy variance | Free monomer occupancy and dimer odds | Canonical population and minimized strain; no vibrations | Three-cell penalty misses cold-compression calorimeter by −0.225255381 |
+| [B152](B152.md) | Thermodynamics and mechanics | Double return gives 0.175022892 work and 0.207027984 bath heat | B151 static Hamiltonian and endpoint response | Conditional heat-bath contact and prescribed force schedule | Whole-specimen Gibbs renewal fails |
+| [B152](B152.md) | Emergent time | Accumulated strain and gap phase split by 0.087087064 cycles on double return | Pinned gap and torsion clock readouts | Exterior reference gates, finite local contact word | Instantaneous canonical relaxation misses phase difference |
+| [B152](B152.md) | Material distance | Released endpoint retains +0.128460372 marks in tension-return relative to full renewal | Independent pinned reference and compliance | Harmonic stress balance and finite contact locality | Mirror-related scan still viable; instantaneous renewal fails |
 
 [Earlier physics-area ledger through B137](physics-areas_B137.md) · [Historical provenance](B137-publication-recovery.md)

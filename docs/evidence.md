@@ -1,13 +1,14 @@
 # Physics without fundamental time
 
-**B151 · 70 experiments since B137, through T404 and G467.** All five original ZIPs for the latest batch were fetched at their published commit, verified by SHA-256 and replayed from clean extractions.
+**B152 · 75 experiments since B137, through T407 and G469.** The latest five original ZIPs passed their local clean replays. Download verification follows publication.
 
-[Latest findings and original downloads](B151.md) · [Theory and next test](theory-after-B151.md) · [Calibration and assumptions by area](physics-areas_B151.md)
+[Latest findings and original downloads](B152.md) · [Theory and next test](theory-after-B152.md) · [Calibration and assumptions by area](physics-areas_B152.md)
 
 B118–B136 have 95 replayed original archives. B137 has five independent recalculations against published measurements. Its original ZIPs and scoped histories remain outstanding. [B137 evidence and recovery record](B137.md).
 
 | Batch | Tested observable or comparison | Reproduction |
 |---|---|---|
+| [B152](B152.md) | A finite thermal contact leaves a measurable endpoint memory | [Theory](theory-after-B152.md) · [SHA-256](B152_checksums.sha256) · [Local replays](replay/B152-local.jsonl) |
 | [B151](B151.md) | Calibrated clocks disagree on a thermally transforming ruler | [Theory](theory-after-B151.md) · [SHA-256](B151_checksums.sha256) · [Downloaded replays](replay/B151.jsonl) |
 | [B150](B150.md) | One emission gives different inclusive and recoil-selected clock readings | [Theory](theory-after-B150.md) · [SHA-256](B150_checksums.sha256) · [Downloaded replays](replay/B150.jsonl) |
 | [B149](B149.md) | Ordinary flavor counting cannot reconstruct layer order | [Theory](theory-after-B149.md) · [SHA-256](B149_checksums.sha256) · [Downloaded replays](replay/B149.jsonl) |
@@ -25,4 +26,4 @@ B118–B136 have 95 replayed original archives. B137 has five independent recalc
 
 [Earlier evidence and original references through B137](evidence_B137.md) · [Earlier sector results](physics-areas_B137.md)
 
-The next available identifiers are **B152, T405 and G468**.
+The next available identifiers are **B153, T408 and G470**.
