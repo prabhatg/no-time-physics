@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**B145 · 40 experiments since B137, through T389 and G452.** The latest five original ZIPs passed their local clean replays. Download verification follows publication.
+**B145 · 40 experiments since B137, through T389 and G452.** All five original ZIPs for the latest batch were fetched at their published commit, verified by SHA-256 and replayed from clean extractions.
 
 [Latest findings and original downloads](B145.md) · [Theory and next test](theory-after-B145.md) · [Calibration and assumptions by area](physics-areas_B145.md)
 
@@ -8,7 +8,7 @@ B118–B136 have 95 replayed original archives. B137 has five independent recalc
 
 | Batch | Tested observable or comparison | Reproduction |
 |---|---|---|
-| [B145](B145.md) | Which material records predict a charged quantum clock? | [Theory](theory-after-B145.md) · [SHA-256](B145_checksums.sha256) · [Local replays](replay/B145-local.jsonl) |
+| [B145](B145.md) | Which material records predict a charged quantum clock? | [Theory](theory-after-B145.md) · [SHA-256](B145_checksums.sha256) · [Downloaded replays](replay/B145.jsonl) |
 | [B144](B144.md) | A central acceleration calibration under held-out tidal curvature | [Theory](theory-after-B144.md) · [SHA-256](B144_checksums.sha256) · [Downloaded replays](replay/B144.jsonl) |
 | [B143](B143.md) | Clock extent, local support and a pressure-loaded ruler in an accelerated frame | [Theory](theory-after-B143.md) · [SHA-256](B143_checksums.sha256) · [Downloaded replays](replay/B143.jsonl) |
 | [B142](B142.md) | Finite-packet interference, ordering and capture | [Theory](theory-after-B142.md) · [SHA-256](B142_checksums.sha256) · [Downloaded replays](replay/B142.jsonl) |
