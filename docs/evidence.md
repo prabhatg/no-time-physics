@@ -1,11 +1,12 @@
 # Physics without fundamental time
 
-**B165 · 40 new studies through T439 and G502.** The five originals for this batch were downloaded at their public commit and replayed from clean extractions.
+**B166 · 45 new studies through T442 and G504.** The five new originals passed local clean replays.
 
-[Latest batch and downloads](B165.md) · [Theory checkpoint](theory-after-B165.md) · [Physics areas and assumed scales](physics-areas_B165.md)
+[Latest batch and downloads](B166.md) · [Theory checkpoint](theory-after-B166.md) · [Physics areas and assumed scales](physics-areas_B166.md)
 
 | Batch | Physical comparison | Reproduction |
 |---|---|---|
+| [B166](B166.md) | Two material emitters, a retained field and a phase/action standard | [Theory](theory-after-B166.md) · [SHA-256](B166_checksums.sha256) · [Replay](replay/B166-local.jsonl) |
 | [B165](B165.md) | A charged bond moves its own clock trigger and ruler | [Theory](theory-after-B165.md) · [SHA-256](B165_checksums.sha256) · [Replay](replay/B165.jsonl) |
 | [B164](B164.md) | An autonomous threshold clock can have an order-independent terminal count | [Theory](theory-after-B164.md) · [SHA-256](B164_checksums.sha256) · [Replay](replay/B164.jsonl) |
 | [B163](B163.md) | Two local return clocks compete for recoverable energy | [Theory](theory-after-B163.md) · [SHA-256](B163_checksums.sha256) · [Replay](replay/B163.jsonl) |
@@ -19,4 +20,4 @@
 
 All 100 originals in B138–B157 were replayed. B118–B136 have 95 verified originals. B137 has five independently recalculated comparisons. Its original archives and scoped histories remain outstanding. [Historical provenance](B137-publication-recovery.md)
 
-The next identifiers are **B166, T440, G503**.
+The next identifiers are **B167, T443, G505**.

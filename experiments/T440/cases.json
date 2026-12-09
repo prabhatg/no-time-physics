@@ -1,0 +1,186 @@
+[
+  {
+    "A": "e",
+    "B": "g",
+    "contacts": [
+      [
+        "A",
+        0,
+        0
+      ]
+    ],
+    "eta": 0.0,
+    "free_slots": 1,
+    "label": "no-contact",
+    "material": 1.0,
+    "n": 0,
+    "parity": 1,
+    "photons": [
+      0,
+      2
+    ],
+    "required_gate": 2,
+    "return_budget": 10
+  },
+  {
+    "A": "e",
+    "B": "g",
+    "contacts": [
+      [
+        "A",
+        1.2,
+        0
+      ]
+    ],
+    "eta": 0.0,
+    "free_slots": 1,
+    "label": "one-bin",
+    "material": 1.0,
+    "n": 0,
+    "parity": -1,
+    "photons": [
+      1,
+      1
+    ],
+    "required_gate": 2,
+    "return_budget": 10
+  },
+  {
+    "A": "e",
+    "B": "g",
+    "contacts": [
+      [
+        "A",
+        1.5,
+        0
+      ]
+    ],
+    "eta": 0.0,
+    "free_slots": 1,
+    "label": "plus",
+    "material": 1.0,
+    "n": 0,
+    "parity": 1,
+    "photons": [
+      0,
+      2
+    ],
+    "required_gate": 2,
+    "return_budget": 10
+  },
+  {
+    "A": "e",
+    "B": "g",
+    "contacts": [
+      [
+        "A",
+        1.5,
+        0
+      ]
+    ],
+    "eta": 0.0,
+    "free_slots": 1,
+    "label": "minus",
+    "material": 1.0,
+    "n": 0,
+    "parity": -1,
+    "photons": [
+      0,
+      2
+    ],
+    "required_gate": 2,
+    "return_budget": 10
+  },
+  {
+    "A": "e",
+    "B": "g",
+    "contacts": [
+      [
+        "A",
+        1.2,
+        0
+      ]
+    ],
+    "eta": 0.0,
+    "free_slots": 1,
+    "label": "wider",
+    "material": 1.0,
+    "n": 0,
+    "parity": 1,
+    "photons": [
+      0,
+      3
+    ],
+    "required_gate": 2,
+    "return_budget": 10
+  },
+  {
+    "A": "e",
+    "B": "g",
+    "contacts": [
+      [
+        "A",
+        1.2,
+        0
+      ]
+    ],
+    "eta": 0.0,
+    "free_slots": 1,
+    "label": "wider-reverse",
+    "material": 1.0,
+    "n": 0,
+    "parity": -1,
+    "photons": [
+      0,
+      3
+    ],
+    "required_gate": 2,
+    "return_budget": 10
+  },
+  {
+    "A": "e",
+    "B": "g",
+    "contacts": [
+      [
+        "A",
+        1.2,
+        0
+      ]
+    ],
+    "eta": 0.0,
+    "free_slots": 1,
+    "label": "deadline",
+    "material": 1.0,
+    "n": 0,
+    "parity": -1,
+    "photons": [
+      0,
+      3
+    ],
+    "required_gate": 2,
+    "return_budget": 1
+  },
+  {
+    "A": "e",
+    "B": "g",
+    "contacts": [
+      [
+        "A",
+        1.2,
+        0
+      ]
+    ],
+    "eta": 0.0,
+    "free_slots": 0,
+    "label": "full-recorder",
+    "material": 1.0,
+    "n": 0,
+    "parity": -1,
+    "photons": [
+      0,
+      3
+    ],
+    "required_gate": 2,
+    "return_budget": 10
+  }
+]

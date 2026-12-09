@@ -1,4 +1,4 @@
-# Physics areas through B165
+# Physics areas through B166
 
 Each linked study identifies the event rule, arguments available to the instrument, signed results and physical assumptions.
 
@@ -29,5 +29,7 @@ Each linked study identifies the event rule, arguments available to the instrume
 | [B165](B165.md) | Mechanics and clock transfer | At a 0.42 mark crossing the charge clock reads 0.124915; the passive-trajectory rival gives 0.169465 | Empty spring, hopping versus extension, independently read endpoint | Ehrenfest dynamics, two-state Hubbard singlet and common evolution parameter | One-way coupling fails; retained energy ledger closes within 1.94e-10 |
 | [B165](B165.md) | Quantum matter and electromagnetic response | One action calibration predicts spin polarization −0.371518 at U=1.5; hidden bond/spring pairing forces at least 0.148869 occupation error for one member | 0.7 rad per 0.63 reference action units; calibrated hopping slope and gap | Common underlying ℏ=0.9, coherent drives, phase reference and classical conditional ensembles | Material-dependent action rescaling and unrestricted marginal-only prediction fail on held-out inputs |
 | [B165](B165.md) | Independent distance | An independently marked free spring reached span 5.609026 while the static equilibrium law predicted 4.810616 | Rest marks, force, stiffness and mass | Geometric mark scale, spring law, linear strain response and common source gate | Instantaneous static equilibrium fails for finite inertia |
+| [B166](B166.md) | Quantum matter and measurement | At an inverse contact a retained one-photon mode restores Ramsey X to 1.0; an unread number projection gives 0.017470 | Two vacuum splittings, independently recorded atom/photon pairing and reference phase/action | Resonant rotating-wave interaction, isolated finite mode, ordered pulse areas, prepared states and Born ports | Number-sector erasure fails; the joint atom/field witness repairs the marginal-only prediction |
+| [B166](B166.md) | Electromagnetism and spectroscopic clocks | The retained bosonic ladder changes the second-emitter polarization by up to 0.528918 and photon-pair deposition by 0.435101 relative to vacuum extrapolation | Material dipole ratios, vacuum coupling energies, common phase/action calibration | Common generator parameter and ℏ=0.9, single electromagnetic mode, no spatial propagation or continuum gauge field | Vacuum-only ladder extrapolation cannot explain held-out occupied fields |
 
 [B138–B157 synthesis](B138-B157-synthesis.md) · [Previous evidence](evidence_B157.md) · [Previous sector results](physics-areas_B157.md)
