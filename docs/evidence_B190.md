@@ -1,0 +1,27 @@
+# Physics without fundamental time
+
+**B190 · 65 new studies through T502 and G564.** The five new originals passed local clean replays.
+
+[Latest batch and downloads](B190.md) · [Theory checkpoint](theory-after-B190.md) · [Physics areas and assumed scales](physics-areas_B190.md)
+
+| Batch | Physical comparison | Reproduction |
+|---|---|---|
+| [B190](B190.md) | One bound transition leaves a material clock phase and discrete recoil lines | [Theory](theory-after-B190.md) · [SHA-256](B190_checksums.sha256) · [Replay](replay/B190-local.jsonl) |
+| [B189](B189.md) | Chiral weak currents, recoil kinematics and a finite calorimeter | [Theory](theory-after-B189.md) · [SHA-256](B189_checksums.sha256) · [Replay](replay/B189-recovery.jsonl) |
+| [B188](B188.md) | Two closed non-Abelian loops retain information absent from either loop alone | [Theory](theory-after-B188.md) · [SHA-256](B188_checksums.sha256) · [Replay](replay/B188-recovery.jsonl) |
+| [B187](B187.md) | A reference charge-transfer clock, two interacting fermions and magnetic recoil | [Theory](theory-after-B187.md) · [SHA-256](B187_checksums.sha256) · [Replay](replay/B187-recovery.jsonl) |
+| [B186](B186.md) | A common electric edge couples two plaquette clocks | [Theory](theory-after-B186.md) · [SHA-256](B186_checksums.sha256) · [Replay](replay/B186-recovery.jsonl) |
+| [B185](B185.md) | Magnetic plaquette exchange, matter clocks and an independent ruler | [Theory](theory-after-B185.md) · [SHA-256](B185_checksums.sha256) · [Replay](replay/B185-recovery.jsonl) |
+| [B184](B184.md) | First return of a finite scattering loop | [Theory](theory-after-B184.md) · [SHA-256](B184_checksums.sha256) · [Replay](replay/B184-recovery.jsonl) |
+| [B183](B183.md) | Reconstructing hidden contacts with two clock standards | [Theory](theory-after-B183.md) · [SHA-256](B183_checksums.sha256) · [Replay](replay/B183.jsonl) |
+| [B182](B182.md) | Two reversible material clocks on a causal scattering graph | [Theory](theory-after-B182.md) · [SHA-256](B182_checksums.sha256) · [Replay](replay/B182.jsonl) |
+| [B181](B181.md) | An exchange-count clock and an idle phase species separate total rates from event order | [Theory](theory-after-B181.md) · [SHA-256](B181_checksums.sha256) · [Replay](replay/B181.jsonl) |
+| [B180](B180.md) | A finite photon recoil writes different records into two clock species | [Theory](theory-after-B180.md) · [SHA-256](B180_checksums.sha256) · [Replay](replay/B180.jsonl) |
+| [B179](B179.md) | A transported laboratory and a remote receiving gate | [Theory](theory-after-B179.md) · [SHA-256](B179_checksums.sha256) · [Replay](replay/B179.jsonl) |
+| [B178](B178.md) | One redshift law for a first-exchange phase and two independently returned pulse streams | [Theory](theory-after-B178.md) · [SHA-256](B178_checksums.sha256) · [Replay](replay/B178.jsonl) |
+
+[B158–B177 synthesis](B158-B177-synthesis.md) · [Previous evidence](evidence_B177.md) · [Previous sector results](physics-areas_B177.md)
+
+The previous 200 originals in B138–B177 were replayed. B118–B136 have 95 verified originals. B137 has five independently recalculated comparisons. Its original archives and scoped histories remain outstanding. [Historical provenance](B137-publication-recovery.md)
+
+The next identifiers are **B191, T503, G565**.

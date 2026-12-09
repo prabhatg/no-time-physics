@@ -1,4 +1,4 @@
-# Physics areas through B189
+# Physics areas through B190
 
 Each linked study identifies the event rule, arguments available to the instrument, signed results and physical assumptions.
 
@@ -38,5 +38,8 @@ Each linked study identifies the event rule, arguments available to the instrume
 | [B188](B188.md) | Quantum measurement | Unread shared-edge electric-energy measurement changes magnetic echo | Same one-loop spectroscopy | Projective backaction, coherent gauge preparation and ℏ=1 | Two independent edge meters fail to reproduce the shared meter. |
 | [B189](B189.md) | Weak interactions | Chiral interchange, finite-mass interference and per-line flavor weights predict held-out recoil gates and counts | Beam and electron standards, exposure and calorimeter moments | Tree-level contact amplitude, gL/gR, free electron, external flavor phase and c=ℏ=1 | Unswapped antineutrino couplings, wrong interference sign and line-averaged flavor weights fail. |
 | [B189](B189.md) | Measurement and mechanics | Joint recoil energy-angle acceptance and conditional detector tail | Telescope geometry and energy response | Two-body four-momentum conservation and reconstructed noise law | Factorized acceptances and equal-variance two-point response fail. |
+| [B190](B190.md) | Bound nuclear/atomic transition analogue | Resolved recoil lines and signed clock phase share D(iη)σ+, and inter-sideband coherence appears in timer recovery | Vacuum recoil overlap, trap gap, line center and analyzer response | Effective two-level gap, radiation coupling, harmonic mode, external timer and ℏ=1 | Mean-shift spectra, phase-sign removal and an unread intermediate phonon tag fail. |
+| [B190](B190.md) | Quantum measurement and material clocks | Two-site resonance selects the absorber phonon distribution and a conditional local clock port | Independent absorber trap/linewidth and phase per phonon | Weak excitation, postselected resonance, supplied dispersive clock coupling | Unconditioned clock prediction fails despite correct integrated line transmission. |
+| [B190](B190.md) | Statistical mechanics | First red and blue sideband counts obey unequal thermal weights | Prepared mean vibrational occupation | Harmonic thermal state and resolved energy tags | A symmetric noise rule that matches the unsigned sum fails. |
 
 [B158–B177 synthesis](B158-B177-synthesis.md) · [Previous evidence](evidence_B177.md) · [Previous sector results](physics-areas_B177.md)
