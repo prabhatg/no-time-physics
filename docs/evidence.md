@@ -1,11 +1,12 @@
 # Physics without fundamental time
 
-**B173 · 80 new studies through T459 and G522.** The five originals for this batch were downloaded at their public commit and replayed from clean extractions.
+**B174 · 85 new studies through T462 and G524.** The five new originals passed local clean replays.
 
-[Latest batch and downloads](B173.md) · [Theory checkpoint](theory-after-B173.md) · [Physics areas and assumed scales](physics-areas_B173.md)
+[Latest batch and downloads](B174.md) · [Theory checkpoint](theory-after-B174.md) · [Physics areas and assumed scales](physics-areas_B174.md)
 
 | Batch | Physical comparison | Reproduction |
 |---|---|---|
+| [B174](B174.md) | Clock gates and a weighed annulus inside self-gravitating dust | [Theory](theory-after-B174.md) · [SHA-256](B174_checksums.sha256) · [Replay](replay/B174-local.jsonl) |
 | [B173](B173.md) | Energy-limited clock records and an event-order scale ambiguity | [Theory](theory-after-B173.md) · [SHA-256](B173_checksums.sha256) · [Replay](replay/B173.jsonl) |
 | [B172](B172.md) | An equilibrium-compatible barrier changes clock pace | [Theory](theory-after-B172.md) · [SHA-256](B172_checksums.sha256) · [Replay](replay/B172.jsonl) |
 | [B171](B171.md) | Two autonomous stochastic clocks on a finite heat–recoil exchange | [Theory](theory-after-B171.md) · [SHA-256](B171_checksums.sha256) · [Replay](replay/B171.jsonl) |
@@ -27,4 +28,4 @@
 
 All 100 originals in B138–B157 were replayed. B118–B136 have 95 verified originals. B137 has five independently recalculated comparisons. Its original archives and scoped histories remain outstanding. [Historical provenance](B137-publication-recovery.md)
 
-The next identifiers are **B174, T460, G523**.
+The next identifiers are **B175, T463, G525**.

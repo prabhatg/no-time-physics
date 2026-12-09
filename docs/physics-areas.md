@@ -1,4 +1,4 @@
-# Physics areas through B173
+# Physics areas through B174
 
 Each linked study identifies the event rule, arguments available to the instrument, signed results and physical assumptions.
 
@@ -48,5 +48,7 @@ Each linked study identifies the event rule, arguments available to the instrume
 | [B173](B173.md) | Thermodynamics and readout | Connecting recoil writes changed heat from 0.530266722 to 1.221444591 energy per issue | 0.30 energy per spent detector token | Finite reservoir, irreversible write and independent terminal calorimeter | Replenished reference rate fails held-out write and return tests |
 | [B173](B173.md) | Independent distance and recoil | Cold-recoil readable tip 2.629875324 length units; separate recoil latch reads failures | Independent unloaded and unit-load marks at two pinned recoil populations | Separate ruler, strain-energy readout after decoupling, clock-selected sample | Finite-charge and replenished gates differ in selected length; absolute metric remains supplied |
 | [B173](B173.md) | Internal quantum phase and time | At a local heat/recoil trigger the fixed-gap Ramsey X,Y change from (0.581261,0.438531) to (0.795485,0.296238) when all hazards double; returned fraction 0.902948 and tip unchanged | Independent spectroscopy at gap 0.91, action conversion 0.70, pinned ruler marks | Weak spectator, two-level Hamiltonian, phase basis, homogeneous jump process, continuous generator time | Jump-locked phase fails fixed-gap transfer; co-scaling gap and rates preserves full readings |
+| [B174](B174.md) | Self-gravity and clocks | In an evolving dust cloud the two-crest interval and the delayed echo respond to the internal density gradient at fixed exterior mass; the homogeneous echo error reaches +0.0263106 | Boundary mass, launch radii and comoving oscillator dwell | Spherical marginally bound Einstein dust, c=G=1, synchronous proper time, ideal shell clocks | Uniformizing the initial source profile fails five of seven acquired echoes; a source-free clock never achieves its compression trigger. |
+| [B174](B174.md) | Operational distance and density | Final radial mark span at the later gate is smaller by 0.0710952, with an independently weighed shell density change | Initial shell marks and annulus rest mass | Comoving simultaneity, areal radius, spherical volume law, dust conservation | Equal total mass leaves a 0.0067233 length error for the uniform-profile rival. |
 
 [B138–B157 synthesis](B138-B157-synthesis.md) · [Previous evidence](evidence_B157.md) · [Previous sector results](physics-areas_B157.md)
