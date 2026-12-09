@@ -1,0 +1,37 @@
+{
+  "baseline_and_test_settings": [
+    1,
+    7
+  ],
+  "signed_high_minus_low_v2_over_minus_2c2": -7.295794961346892e-15,
+  "shared_stark_beta": 0.00914394689628542,
+  "coefficient_99p5_interval": [
+    0.006445445547676297,
+    0.013974005503385453
+  ],
+  "raw_conditional_forecasts": {
+    "kinetic_plus_stark": -7.362507323039635e-15,
+    "stark_only": -6.671236169274272e-17
+  },
+  "raw_conditional_spans": {
+    "kinetic_plus_stark": [
+      -8.223708623473851e-15,
+      -6.566395665989818e-15
+    ],
+    "stark_only": [
+      -1.1333441383993974e-16,
+      -4.205229990047196e-17
+    ]
+  },
+  "correction_convention_spans": {
+    "kinetic_plus_stark": [
+      -8.223708623473851e-15,
+      -6.424450420631337e-15
+    ],
+    "stark_only": [
+      -1.1333441383993974e-16,
+      1.241763535588742e-16
+    ]
+  },
+  "ordinate_critical_z_two_sided_99p5": 2.8070337683438114
+}

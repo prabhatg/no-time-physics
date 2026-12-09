@@ -1,4 +1,8 @@
-# Evidence through all five studies of B223
+# Evidence through the first three studies of B224
+
+The 2010 comparison of two optical clocks gives a signed frequency change of −7.344 × 10⁻¹⁵ as the driven clock’s RMS speed increases. The frozen kinetic-plus-Stark prediction passes and the calibrated Stark-only explanation fails. In the linked-return simulation the 2.951858921 m ruler reading checks the endpoint while spin constrains how often two earlier flights exchanged order. Four swap fractions remain possible. The silicon-to-Kibble comparison fails its common-h transfer at the registered uncertainty and passes after a 1.7 uncertainty expansion. [Checkpoint, per-area evidence and supplied scales](B224-first-three.md) · [T587](../experiments/T587/result.md) · [T588](../experiments/T588/result.md) · [T589](../experiments/T589/result.md) · [Pinned downloads](../campaign/releases/B224-first-three-download.md)
+
+## Prior checkpoint through all five studies of B223
 
 **Common interval.** In T582 a separately prepared Ramsey clock and one calibrated susceptibility ratio predicted two echo readouts on twelve unseen field holds. Agent A’s blinded χ² values were 17.69 and 18.26 against 99% limits 42.98 and 26.22. The clocks share a field and an externally set gate. [T582](../experiments/T582/result.md)
 

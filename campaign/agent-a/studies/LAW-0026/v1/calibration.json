@@ -1,0 +1,42 @@
+{
+  "calorimeter": {
+    "Q0_kBT_per_issue": 0.0,
+    "calibration_sigma": 0.0015,
+    "held_sigma_target": 0.0025,
+    "xi": 1.0
+  },
+  "commissioning_sha256": "41ced814c979cfd473580447587349146b67d78e7dab6af9d09764f20f00edda",
+  "denominator": "both 20,000-shot commissioning cohorts retain misses",
+  "endpoint_ruler": {
+    "expected_m": 2.950891,
+    "missing_probability": 0.004,
+    "one_read_sigma_m": 0.0015
+  },
+  "pointer_conditional_wrong_bin": 0.006,
+  "pointer_efficiency": 0.97,
+  "source_weight_covariance": [
+    [
+      1.1350940551343713e-05,
+      -1.1350940551343713e-05,
+      0.0
+    ],
+    [
+      -1.1350940551343713e-05,
+      2.250480697403538e-05,
+      -1.1153866422691669e-05
+    ],
+    [
+      0.0,
+      -1.1153866422691669e-05,
+      1.1153866422691669e-05
+    ]
+  ],
+  "source_weights": {
+    "A": 0.30310113109896075,
+    "B": 0.43417922283901667,
+    "C": 0.2627196460620226
+  },
+  "status": "pre-forecast calibration",
+  "study": "LAW-0026",
+  "units": "weights dimensionless; ruler metres; heat k_B T per issued preparation"
+}

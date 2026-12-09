@@ -1,0 +1,3 @@
+# Post-freeze input adapter
+
+Both independent readers used reader_id as the JSON spelling of their identifier. The frozen reader instructions requested a unique identifier and the frozen evaluator expected reader. The first invocation stopped with KeyError before calculating a score. Both original commitments remain intact. The adapter verifies the published original SHA-256, renames exactly the one identifier field, and compares every remaining field for exact equality. It changes no measured coordinate, uncertainty, calibration, or decision. The original reader files and the derived inputs both ship with this study. The numerical evaluator and predictions remain the registered versions.

@@ -1,0 +1,17 @@
+{
+  "commissioning_public_rows_verified": 7,
+  "public_uniform_code_roundtrips": 3,
+  "nominal_flight_check": {
+    "phase_max_abs_rad": 7.993605777301127e-15,
+    "nominal_span_m": 2.950891478652766,
+    "max_span_difference_m": 8.881784197001252e-16,
+    "max_late_return_difference_s": 2.220446049250313e-16
+  },
+  "coder_fixture": {
+    "issued": 60592,
+    "cell": "early_early",
+    "bits": 99197,
+    "ideal_bits": 99194.99998304673,
+    "excess_bits": 2.0000169532722794
+  }
+}

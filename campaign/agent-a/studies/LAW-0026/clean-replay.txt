@@ -1,0 +1,9 @@
+LAW-0026 v2 · Agent A · 2026-12-09
+Remote: https://github.com/prabhatg/no-time-physics.git
+Fresh git clone --no-checkout --filter=blob:none --depth=1 --single-branch of research/agent-b-instruments.
+Fetched forecast 896143f6fbfee6456243b44df4ae40dfd75ae01a, commissioning instrument 84623ad38c5e31bbe557cf7e297745e1fc365f7a, and issue 7925600ff59570b7431a3525021e858edd37817e by immutable revision.
+Ran python replay.py CLEAN_CLONE --miss-ledger misses.csv > score.json
+Compared score and eight-cohort missing ledger against first A scoring execution using cmp. Both were byte-identical.
+SHA-256
+ad2778559eb8453cd664d395e93999595850a640e11414aab49bb72545034e61  score.json
+4dd177cca7ade17984759b5d3190df935b215e54d204f62339c3f609b93ae6a8  all-cohort-misses.csv

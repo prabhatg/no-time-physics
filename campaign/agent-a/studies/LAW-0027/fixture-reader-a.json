@@ -1,0 +1,107 @@
+{
+  "schema": "LAW-0027-ordinate-reader-1",
+  "reader": "invented-a",
+  "method": "fabricated pixel values for scorer test a; no physical source read",
+  "source_sha256": "e687c386989c820f171aca25fe0f55165c19506a144609efe83f4f16178d5d7b",
+  "axes": {
+    "main": [
+      [
+        100.0,
+        3e-15
+      ],
+      [
+        600.0,
+        -1.2e-14
+      ]
+    ],
+    "inset": [
+      [
+        100.0,
+        3e-15
+      ],
+      [
+        600.0,
+        -1.2e-14
+      ]
+    ]
+  },
+  "settings": [
+    {
+      "setting": 1,
+      "panel": "inset",
+      "x_px": 950.881,
+      "center_y_px": 200.0,
+      "marker_radius_px": 2.0,
+      "cap_top_y_px": 195.0,
+      "cap_bottom_y_px": 205.0,
+      "bar_status": "resolved",
+      "note": "invented test setting"
+    },
+    {
+      "setting": 2,
+      "panel": "inset",
+      "x_px": 1112.544,
+      "center_y_px": 238.0,
+      "marker_radius_px": 2.0,
+      "cap_top_y_px": 233.0,
+      "cap_bottom_y_px": 243.0,
+      "bar_status": "resolved",
+      "note": "invented test setting"
+    },
+    {
+      "setting": 3,
+      "panel": "inset",
+      "x_px": 1317.097,
+      "center_y_px": 225.0,
+      "marker_radius_px": 2.0,
+      "cap_top_y_px": 220.0,
+      "cap_bottom_y_px": 230.0,
+      "bar_status": "resolved",
+      "note": "invented test setting"
+    },
+    {
+      "setting": 4,
+      "panel": "main",
+      "x_px": 604.955,
+      "center_y_px": 297.0,
+      "marker_radius_px": 2.0,
+      "cap_top_y_px": 292.0,
+      "cap_bottom_y_px": 302.0,
+      "bar_status": "resolved",
+      "note": "invented test setting"
+    },
+    {
+      "setting": 5,
+      "panel": "main",
+      "x_px": 801.543,
+      "center_y_px": 266.0,
+      "marker_radius_px": 2.0,
+      "cap_top_y_px": 261.0,
+      "cap_bottom_y_px": 271.0,
+      "bar_status": "resolved",
+      "note": "invented test setting"
+    },
+    {
+      "setting": 6,
+      "panel": "main",
+      "x_px": 1004.497,
+      "center_y_px": 267.0,
+      "marker_radius_px": 2.0,
+      "cap_top_y_px": 262.0,
+      "cap_bottom_y_px": 272.0,
+      "bar_status": "resolved",
+      "note": "invented test setting"
+    },
+    {
+      "setting": 7,
+      "panel": "main",
+      "x_px": 1181.969,
+      "center_y_px": 330.0,
+      "marker_radius_px": 2.0,
+      "cap_top_y_px": 325.0,
+      "cap_bottom_y_px": 335.0,
+      "bar_status": "resolved",
+      "note": "invented test setting"
+    }
+  ]
+}

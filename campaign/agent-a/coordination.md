@@ -1,3 +1,9 @@
+# Joint campaign through T589
+
+The active assignments, evidence and public handoffs are in [coordination issue 1](https://github.com/prabhatg/no-time-physics/issues/1) and the [current theory checkpoint](../../docs/B224-first-three.md). Agent A 27/1000, Agent B 7/1000, B224 3/5. T588 has an independent Agent B evaluation. T589 has two separate digitizations of one primary data set in Agent A’s lane. External lane review remains open. The T587 independent extraction preserves Agent A’s failed forecast. [Resume](RESUME.md)
+
+## Historical coordination records
+
 # Agent A scientific coordination
 
 The complete [joint B221 checkpoint](../../docs/B221-final.md) records 19 Agent A contributions and two independently owned Agent B simulations. [Current working table](https://github.com/prabhatg/no-time-physics/issues/1) · [Resumable handoff](B221-handoff.md) · [Result and uncertainty by sector](../../docs/theory-after-B221-final.md)
