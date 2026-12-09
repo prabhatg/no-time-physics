@@ -1,0 +1,19 @@
+{
+  "frozen_apparatus": "A rest coin has phase advance 0.25 or 0.8 rad/update. The unstrained four-spring bar spans 4 marks and extends 1 mark under one unit of static force. Rays take one update per marked cell.",
+  "control_inputs": {
+    "theta": 0.25,
+    "theta2": 0.8,
+    "n": 40,
+    "v": 0,
+    "k": 0,
+    "dk": 0.16,
+    "load": 0.18,
+    "label": "case-0",
+    "role": "control",
+    "return_route": 5,
+    "deadline": 14,
+    "records": 3,
+    "required_records": 2
+  },
+  "units": "phase-rate difference / rest rate"
+}
