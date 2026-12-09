@@ -1,0 +1,31 @@
+{
+  "candidate_pass": 8,
+  "candidate_worst": {
+    "candidate": 2.1405555555555558,
+    "candidate_minus_observed": 4.440892098500626e-16,
+    "case": "left-priority",
+    "histories": 1,
+    "observed": 2.1405555555555553,
+    "rival": 2.5655555555555556,
+    "rival_minus_observed": 0.42500000000000027
+  },
+  "cohorts": 24,
+  "history_counts": {
+    "exhausted_record": 8,
+    "missed_return": 8,
+    "returned": 8
+  },
+  "maximum": 2.3344444444444443,
+  "minimum": 2.0555555555555554,
+  "returned_cohorts": 8,
+  "rival_pass": 3,
+  "rival_worst": {
+    "candidate": 2.1405555555555558,
+    "candidate_minus_observed": 4.440892098500626e-16,
+    "case": "left-priority",
+    "histories": 1,
+    "observed": 2.1405555555555553,
+    "rival": 2.5655555555555556,
+    "rival_minus_observed": 0.42500000000000027
+  }
+}

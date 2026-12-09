@@ -1,0 +1,31 @@
+{
+  "candidate_pass": 8,
+  "candidate_worst": {
+    "candidate": 1.0,
+    "candidate_minus_observed": 0.0,
+    "case": "isolated-cal",
+    "histories": 1,
+    "observed": 1,
+    "rival": 1.0,
+    "rival_minus_observed": 0.0
+  },
+  "cohorts": 24,
+  "history_counts": {
+    "exhausted_record": 8,
+    "missed_return": 8,
+    "returned": 8
+  },
+  "maximum": 1,
+  "minimum": -2,
+  "returned_cohorts": 8,
+  "rival_pass": 3,
+  "rival_worst": {
+    "candidate": 0.0,
+    "candidate_minus_observed": 0.0,
+    "case": "left-priority",
+    "histories": 1,
+    "observed": 0,
+    "rival": 1.0,
+    "rival_minus_observed": 1.0
+  }
+}

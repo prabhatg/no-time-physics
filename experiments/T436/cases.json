@@ -1,0 +1,482 @@
+[
+  {
+    "capacity": 3,
+    "chips": [
+      0,
+      2,
+      0
+    ],
+    "injection": [
+      0,
+      0,
+      0
+    ],
+    "label": "isolated-cal",
+    "load": "1/2",
+    "port": "return",
+    "probe": 0,
+    "repair": 1,
+    "side": "left",
+    "trigger": 2
+  },
+  {
+    "capacity": 3,
+    "chips": [
+      0,
+      2,
+      0
+    ],
+    "injection": [
+      0,
+      0,
+      0
+    ],
+    "label": "isolated-cal",
+    "load": "1/2",
+    "port": "missed_return",
+    "probe": 0,
+    "repair": 1,
+    "side": "left",
+    "trigger": 2
+  },
+  {
+    "capacity": 3,
+    "chips": [
+      0,
+      2,
+      0
+    ],
+    "injection": [
+      0,
+      0,
+      0
+    ],
+    "label": "isolated-cal",
+    "load": "1/2",
+    "port": "exhausted_record",
+    "probe": 0,
+    "repair": 1,
+    "side": "left",
+    "trigger": 2
+  },
+  {
+    "capacity": 1,
+    "chips": [
+      0,
+      0,
+      0
+    ],
+    "injection": [
+      0,
+      0,
+      0
+    ],
+    "label": "no-drive",
+    "load": "1/2",
+    "port": "return",
+    "probe": 0,
+    "repair": 1,
+    "side": "left",
+    "trigger": 2
+  },
+  {
+    "capacity": 1,
+    "chips": [
+      0,
+      0,
+      0
+    ],
+    "injection": [
+      0,
+      0,
+      0
+    ],
+    "label": "no-drive",
+    "load": "1/2",
+    "port": "missed_return",
+    "probe": 0,
+    "repair": 1,
+    "side": "left",
+    "trigger": 2
+  },
+  {
+    "capacity": 1,
+    "chips": [
+      0,
+      0,
+      0
+    ],
+    "injection": [
+      0,
+      0,
+      0
+    ],
+    "label": "no-drive",
+    "load": "1/2",
+    "port": "exhausted_record",
+    "probe": 0,
+    "repair": 1,
+    "side": "left",
+    "trigger": 2
+  },
+  {
+    "capacity": 1,
+    "chips": [
+      2,
+      3,
+      2
+    ],
+    "injection": [
+      0,
+      4,
+      0
+    ],
+    "label": "left-priority",
+    "load": "1/2",
+    "port": "return",
+    "probe": 0,
+    "repair": 1,
+    "side": "left",
+    "trigger": 2
+  },
+  {
+    "capacity": 1,
+    "chips": [
+      2,
+      3,
+      2
+    ],
+    "injection": [
+      0,
+      4,
+      0
+    ],
+    "label": "left-priority",
+    "load": "1/2",
+    "port": "missed_return",
+    "probe": 0,
+    "repair": 1,
+    "side": "left",
+    "trigger": 2
+  },
+  {
+    "capacity": 1,
+    "chips": [
+      2,
+      3,
+      2
+    ],
+    "injection": [
+      0,
+      4,
+      0
+    ],
+    "label": "left-priority",
+    "load": "1/2",
+    "port": "exhausted_record",
+    "probe": 0,
+    "repair": 1,
+    "side": "left",
+    "trigger": 2
+  },
+  {
+    "capacity": 1,
+    "chips": [
+      2,
+      3,
+      2
+    ],
+    "injection": [
+      0,
+      4,
+      0
+    ],
+    "label": "right-priority",
+    "load": "1/2",
+    "port": "return",
+    "probe": 0,
+    "repair": 1,
+    "side": "right",
+    "trigger": 2
+  },
+  {
+    "capacity": 1,
+    "chips": [
+      2,
+      3,
+      2
+    ],
+    "injection": [
+      0,
+      4,
+      0
+    ],
+    "label": "right-priority",
+    "load": "1/2",
+    "port": "missed_return",
+    "probe": 0,
+    "repair": 1,
+    "side": "right",
+    "trigger": 2
+  },
+  {
+    "capacity": 1,
+    "chips": [
+      2,
+      3,
+      2
+    ],
+    "injection": [
+      0,
+      4,
+      0
+    ],
+    "label": "right-priority",
+    "load": "1/2",
+    "port": "exhausted_record",
+    "probe": 0,
+    "repair": 1,
+    "side": "right",
+    "trigger": 2
+  },
+  {
+    "capacity": 1,
+    "chips": [
+      6,
+      1,
+      1
+    ],
+    "injection": [
+      0,
+      4,
+      0
+    ],
+    "label": "left-loaded",
+    "load": "1/2",
+    "port": "return",
+    "probe": 0,
+    "repair": 0,
+    "side": "left",
+    "trigger": 2
+  },
+  {
+    "capacity": 1,
+    "chips": [
+      6,
+      1,
+      1
+    ],
+    "injection": [
+      0,
+      4,
+      0
+    ],
+    "label": "left-loaded",
+    "load": "1/2",
+    "port": "missed_return",
+    "probe": 0,
+    "repair": 0,
+    "side": "left",
+    "trigger": 2
+  },
+  {
+    "capacity": 1,
+    "chips": [
+      6,
+      1,
+      1
+    ],
+    "injection": [
+      0,
+      4,
+      0
+    ],
+    "label": "left-loaded",
+    "load": "1/2",
+    "port": "exhausted_record",
+    "probe": 0,
+    "repair": 0,
+    "side": "left",
+    "trigger": 2
+  },
+  {
+    "capacity": 1,
+    "chips": [
+      1,
+      1,
+      6
+    ],
+    "injection": [
+      0,
+      4,
+      0
+    ],
+    "label": "right-loaded",
+    "load": "1/2",
+    "port": "return",
+    "probe": 0,
+    "repair": 0,
+    "side": "right",
+    "trigger": 2
+  },
+  {
+    "capacity": 1,
+    "chips": [
+      1,
+      1,
+      6
+    ],
+    "injection": [
+      0,
+      4,
+      0
+    ],
+    "label": "right-loaded",
+    "load": "1/2",
+    "port": "missed_return",
+    "probe": 0,
+    "repair": 0,
+    "side": "right",
+    "trigger": 2
+  },
+  {
+    "capacity": 1,
+    "chips": [
+      1,
+      1,
+      6
+    ],
+    "injection": [
+      0,
+      4,
+      0
+    ],
+    "label": "right-loaded",
+    "load": "1/2",
+    "port": "exhausted_record",
+    "probe": 0,
+    "repair": 0,
+    "side": "right",
+    "trigger": 2
+  },
+  {
+    "capacity": 0,
+    "chips": [
+      4,
+      3,
+      4
+    ],
+    "injection": [
+      0,
+      4,
+      0
+    ],
+    "label": "empty-bridge",
+    "load": "1/2",
+    "port": "return",
+    "probe": 0,
+    "repair": 0,
+    "side": "left",
+    "trigger": 2
+  },
+  {
+    "capacity": 0,
+    "chips": [
+      4,
+      3,
+      4
+    ],
+    "injection": [
+      0,
+      4,
+      0
+    ],
+    "label": "empty-bridge",
+    "load": "1/2",
+    "port": "missed_return",
+    "probe": 0,
+    "repair": 0,
+    "side": "left",
+    "trigger": 2
+  },
+  {
+    "capacity": 0,
+    "chips": [
+      4,
+      3,
+      4
+    ],
+    "injection": [
+      0,
+      4,
+      0
+    ],
+    "label": "empty-bridge",
+    "load": "1/2",
+    "port": "exhausted_record",
+    "probe": 0,
+    "repair": 0,
+    "side": "left",
+    "trigger": 2
+  },
+  {
+    "capacity": 1,
+    "chips": [
+      2,
+      4,
+      4
+    ],
+    "injection": [
+      0,
+      4,
+      0
+    ],
+    "label": "fully-repaired",
+    "load": "-1/2",
+    "port": "return",
+    "probe": 0,
+    "repair": 20,
+    "side": "left",
+    "trigger": 2
+  },
+  {
+    "capacity": 1,
+    "chips": [
+      2,
+      4,
+      4
+    ],
+    "injection": [
+      0,
+      4,
+      0
+    ],
+    "label": "fully-repaired",
+    "load": "-1/2",
+    "port": "missed_return",
+    "probe": 0,
+    "repair": 20,
+    "side": "left",
+    "trigger": 2
+  },
+  {
+    "capacity": 1,
+    "chips": [
+      2,
+      4,
+      4
+    ],
+    "injection": [
+      0,
+      4,
+      0
+    ],
+    "label": "fully-repaired",
+    "load": "-1/2",
+    "port": "exhausted_record",
+    "probe": 0,
+    "repair": 20,
+    "side": "left",
+    "trigger": 2
+  }
+]

@@ -1,4 +1,4 @@
-# Physics areas through B163
+# Physics areas through B164
 
 Each linked study identifies the event rule, arguments available to the instrument, signed results and physical assumptions.
 
@@ -23,5 +23,8 @@ Each linked study identifies the event rule, arguments available to the instrume
 | [B163](B163.md) | Autonomous clocks and joint measurement | Two marginal return probabilities of 1/2 give joint return zero; active recovery gives 1.5 trigger-weighted B teeth per issue. | Hop energy and separately registered route thresholds. | Shared finite battery, two queues, repeated local recovery, fair schedule weighting. | Independent return flags and an irreversible-depletion clock both fail. |
 | [B163](B163.md) | Thermodynamics | An independently loaded lift reads zero available height on active recharge where past B strokes predict 0.1875. | Energy per paid stroke and one-eighth length per lift packet. | Packets can transfer to material storage or heat; every recovery debits storage. | Historical stored work cannot be spent twice. |
 | [B163](B163.md) | Material distance and mechanics | Dead-load deformation is 0.09125 on the fully served chain; internal bridge mark is 0.03 on an asymmetric route. | Empty guide, spring insert, stiffness and dead-weight marks. | Linear elasticity, supplied spatial unit, local grounding contacts and applied load. | Bare-guide-only deformation and a symmetric route approximation fail. |
+| [B164](B164.md) | Autonomous clocks and integrability | At (2,3,2) both legal priorities give three central firings at stabilization, but two versus zero probe firings at the first return. | One tooth per firing and endpoint charge census. | Grounded graph, local threshold, finite conserved grains, ideal trigger link and specified priorities. | Final odometer is schedule invariant; endpoint-only inference fails for an intermediate clock. |
+| [B164](B164.md) | Statistical mechanics and dissipation | One-use bridge gives terminal center-minus-left difference zero or one under opposite legal priorities. | Single-use transmission credit and terminal tooth counters. | Local capacity and heat sink, wired contact graph. | The unsaturable linear transfer law fails; finite material memory survives. |
+| [B164](B164.md) | Material measurement and mechanics | Mirrored boundary loads yield 3.80027778 versus 3.73472222 span. A repair signal alone overestimates the loaded second-stage mark by 0.425. | Separate end-insert stiffnesses, dead weights, rest lengths and bridge marker. | Marked spatial unit, Hookean response and paid replacement credits. | Direction-blind discharge and complete unpaid renewal fail. |
 
 [B138–B157 synthesis](B138-B157-synthesis.md) · [Previous evidence](evidence_B157.md) · [Previous sector results](physics-areas_B157.md)

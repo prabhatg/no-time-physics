@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**B163 · Two local return clocks compete for recoverable energy.** New studies cover T420–T434 and G483–G497. [Current evidence and downloads](docs/evidence.md) · [Theory](docs/theory-after-B163.md) · [Results by area](docs/physics-areas.md)
+**B164 · An autonomous threshold clock can have an order-independent terminal count.** New studies cover T420–T437 and G483–G499. [Current evidence and downloads](docs/evidence.md) · [Theory](docs/theory-after-B164.md) · [Results by area](docs/physics-areas.md)
 
 [Download B138–B157, including all 100 original archives](project/B138-B157-originals.zip) · [Published SHA-256 and replay receipts](docs/B138-B157-verification.md) · [What changed in the theory](docs/B138-B157-synthesis.md)
 
