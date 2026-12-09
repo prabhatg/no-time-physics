@@ -1,0 +1,12 @@
+trial,role,status,candidate,rival,measured,signed_error,rival_error
+c00,calibration,returned,0,0,8.881784197e-16,-8.881784197e-16,-8.881784197e-16
+c01,holdout,returned,1,0,1,0,-1
+c02,holdout,returned,1,0,1,0,-1
+c03,holdout,returned,3,0,3,0,-3
+c04,holdout,returned,3,0,3,0,-3
+c05,holdout,returned,2,0,2,8.881784197e-16,-2
+c06,holdout,returned,2,0,2,0,-2
+c07,holdout,returned,0,0,0,0,0
+c08,holdout,returned,3,0,3,0,-3
+late-link,holdout,missed relay,1,0,,,
+filled-link,holdout,exhausted register,1,0,,,

@@ -1,0 +1,250 @@
+{
+  "id": "G490",
+  "batch": 161,
+  "title": "Untimed stress commands leave a permanent marked difference",
+  "units": "marked span difference",
+  "query": "Apply steps from two causal senders to a spring-slider specimen, reverse its local priority rule, then release the external stress. Compare the unloaded marked span of each specimen.",
+  "rival": "the signed total commanded displacement determines the final unloaded span even after yielding.",
+  "access": "The reader sees only the final independent free marks, plus a separate hidden strain ledger. Rate-independent plasticity sets the reference and yield scale. A quasistatic sequence must physically equilibrate between commands, an order assumption that supplies no duration.",
+  "tolerance": 0.0002,
+  "assumptions": "The causal chains, local priority rule, conserved ticket energy per record, conversion to threshold crossings or rotor angle, initial material states and detector response are supplied. Thus an independent pair of clocks can agree on integrated energy under the tested records without independently deriving a duration. No common oscillator or external physical time interval enters the transition functions. The finite observer still needs local event order at resource conflicts. The numerical program sequentially realizes a lawful ordering. Spatial calibration, compliance, quantum partial-swap angle and gap are input when used. No dimensional value of \u210f, c or G is obtained.",
+  "cases": [
+    {
+      "A": [
+        2
+      ],
+      "B": [
+        2
+      ],
+      "amplitude": 0,
+      "orientation": 1,
+      "material": 1,
+      "hot": 0.5,
+      "cold": 0.5,
+      "force": 0,
+      "label": "c00",
+      "role": "calibration",
+      "route": 4,
+      "deadline": 12,
+      "capacity": 3,
+      "slots": 2
+    },
+    {
+      "A": [
+        2,
+        1
+      ],
+      "B": [
+        2
+      ],
+      "amplitude": 0.52,
+      "orientation": 1,
+      "material": 1,
+      "hot": 0.85,
+      "cold": 0.15,
+      "force": 0.25,
+      "label": "c01",
+      "role": "holdout",
+      "route": 5,
+      "deadline": 12,
+      "capacity": 3,
+      "slots": 2
+    },
+    {
+      "A": [
+        2,
+        1
+      ],
+      "B": [
+        2
+      ],
+      "amplitude": 0.52,
+      "orientation": -1,
+      "material": 1,
+      "hot": 0.85,
+      "cold": 0.15,
+      "force": 0.25,
+      "label": "c02",
+      "role": "holdout",
+      "route": 6,
+      "deadline": 12,
+      "capacity": 3,
+      "slots": 2
+    },
+    {
+      "A": [
+        2,
+        2
+      ],
+      "B": [
+        1,
+        2
+      ],
+      "amplitude": 0.8,
+      "orientation": 1,
+      "material": 0.7,
+      "hot": 0.85,
+      "cold": 0.15,
+      "force": 0.42,
+      "label": "c03",
+      "role": "holdout",
+      "route": 4,
+      "deadline": 12,
+      "capacity": 3,
+      "slots": 2
+    },
+    {
+      "A": [
+        2,
+        2
+      ],
+      "B": [
+        1,
+        2
+      ],
+      "amplitude": 0.8,
+      "orientation": 1,
+      "material": 1.7,
+      "hot": 0.85,
+      "cold": 0.15,
+      "force": 0.42,
+      "label": "c04",
+      "role": "holdout",
+      "route": 5,
+      "deadline": 12,
+      "capacity": 3,
+      "slots": 2
+    },
+    {
+      "A": [
+        3,
+        1
+      ],
+      "B": [
+        1,
+        1
+      ],
+      "amplitude": 1.2,
+      "orientation": -1,
+      "material": 0.8,
+      "hot": 0.72,
+      "cold": 0.12,
+      "force": 0.3,
+      "label": "c05",
+      "role": "holdout",
+      "route": 6,
+      "deadline": 12,
+      "capacity": 3,
+      "slots": 2
+    },
+    {
+      "A": [
+        3,
+        1,
+        1
+      ],
+      "B": [
+        3,
+        2
+      ],
+      "amplitude": 0.65,
+      "orientation": 1,
+      "material": 1.6,
+      "hot": 0.88,
+      "cold": 0.4,
+      "force": 0.31,
+      "label": "c06",
+      "role": "holdout",
+      "route": 4,
+      "deadline": 12,
+      "capacity": 3,
+      "slots": 2
+    },
+    {
+      "A": [
+        2
+      ],
+      "B": [
+        1,
+        1
+      ],
+      "amplitude": 0.32,
+      "orientation": 1,
+      "material": 1.2,
+      "hot": 0.9,
+      "cold": 0.1,
+      "force": 0.28,
+      "label": "c07",
+      "role": "holdout",
+      "route": 5,
+      "deadline": 12,
+      "capacity": 3,
+      "slots": 2
+    },
+    {
+      "A": [
+        1,
+        3
+      ],
+      "B": [
+        1,
+        1,
+        1
+      ],
+      "amplitude": 0.9,
+      "orientation": -1,
+      "material": 0.75,
+      "hot": 0.57,
+      "cold": 0.46,
+      "force": -0.14,
+      "label": "c08",
+      "role": "holdout",
+      "route": 6,
+      "deadline": 12,
+      "capacity": 3,
+      "slots": 2
+    },
+    {
+      "A": [
+        2,
+        1
+      ],
+      "B": [
+        2
+      ],
+      "amplitude": 0.52,
+      "orientation": 1,
+      "material": 1,
+      "hot": 0.85,
+      "cold": 0.15,
+      "force": 0.25,
+      "label": "late-link",
+      "role": "holdout",
+      "route": 15,
+      "deadline": 12,
+      "capacity": 3,
+      "slots": 2
+    },
+    {
+      "A": [
+        2,
+        1
+      ],
+      "B": [
+        2
+      ],
+      "amplitude": 0.52,
+      "orientation": -1,
+      "material": 1,
+      "hot": 0.85,
+      "cold": 0.15,
+      "force": 0.25,
+      "label": "filled-link",
+      "role": "holdout",
+      "route": 6,
+      "deadline": 12,
+      "capacity": 1,
+      "slots": 2
+    }
+  ]
+}

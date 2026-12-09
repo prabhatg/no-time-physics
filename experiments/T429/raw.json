@@ -1,0 +1,535 @@
+{
+  "c00": {
+    "A_first": [
+      [
+        "A",
+        0,
+        2
+      ],
+      [
+        "B",
+        0,
+        2
+      ]
+    ],
+    "A_read": 0.0,
+    "B_first": [
+      [
+        "B",
+        0,
+        2
+      ],
+      [
+        "A",
+        0,
+        2
+      ]
+    ],
+    "B_read": 0.0,
+    "admissible_max": 0.0,
+    "admissible_min": 0.0,
+    "contact_order_units": "causal precedence only",
+    "event_count": 2,
+    "total_energy": 4
+  },
+  "c01": {
+    "A_first": [
+      [
+        "A",
+        0,
+        2
+      ],
+      [
+        "A",
+        1,
+        1
+      ],
+      [
+        "B",
+        0,
+        2
+      ]
+    ],
+    "A_read": 0.0,
+    "B_first": [
+      [
+        "B",
+        0,
+        2
+      ],
+      [
+        "A",
+        0,
+        2
+      ],
+      [
+        "A",
+        1,
+        1
+      ]
+    ],
+    "B_read": 0.8623539665232982,
+    "admissible_max": 0.8623539665232982,
+    "admissible_min": 0.0,
+    "contact_order_units": "causal precedence only",
+    "event_count": 3,
+    "total_energy": 5
+  },
+  "c02": {
+    "A_first": [
+      [
+        "A",
+        0,
+        2
+      ],
+      [
+        "A",
+        1,
+        1
+      ],
+      [
+        "B",
+        0,
+        2
+      ]
+    ],
+    "A_read": 0.0,
+    "B_first": [
+      [
+        "B",
+        0,
+        2
+      ],
+      [
+        "A",
+        0,
+        2
+      ],
+      [
+        "A",
+        1,
+        1
+      ]
+    ],
+    "B_read": -0.8623539665232982,
+    "admissible_max": 0.0,
+    "admissible_min": -0.8623539665232982,
+    "contact_order_units": "causal precedence only",
+    "event_count": 3,
+    "total_energy": 5
+  },
+  "c03": {
+    "A_first": [
+      [
+        "A",
+        0,
+        2
+      ],
+      [
+        "A",
+        1,
+        2
+      ],
+      [
+        "B",
+        0,
+        1
+      ],
+      [
+        "B",
+        1,
+        2
+      ]
+    ],
+    "A_read": 0.0,
+    "B_first": [
+      [
+        "B",
+        0,
+        1
+      ],
+      [
+        "B",
+        1,
+        2
+      ],
+      [
+        "A",
+        0,
+        2
+      ],
+      [
+        "A",
+        1,
+        2
+      ]
+    ],
+    "B_read": -0.03942958458154239,
+    "admissible_max": 0.7170502124442054,
+    "admissible_min": -0.041875047338817084,
+    "contact_order_units": "causal precedence only",
+    "event_count": 4,
+    "total_energy": 7
+  },
+  "c04": {
+    "A_first": [
+      [
+        "A",
+        0,
+        2
+      ],
+      [
+        "A",
+        1,
+        2
+      ],
+      [
+        "B",
+        0,
+        1
+      ],
+      [
+        "B",
+        1,
+        2
+      ]
+    ],
+    "A_read": 0.0,
+    "B_first": [
+      [
+        "B",
+        0,
+        1
+      ],
+      [
+        "B",
+        1,
+        2
+      ],
+      [
+        "A",
+        0,
+        2
+      ],
+      [
+        "A",
+        1,
+        2
+      ]
+    ],
+    "B_read": -0.03942958458154239,
+    "admissible_max": 0.7170502124442054,
+    "admissible_min": -0.041875047338817084,
+    "contact_order_units": "causal precedence only",
+    "event_count": 4,
+    "total_energy": 7
+  },
+  "c05": {
+    "A_first": [
+      [
+        "A",
+        0,
+        3
+      ],
+      [
+        "A",
+        1,
+        1
+      ],
+      [
+        "B",
+        0,
+        1
+      ],
+      [
+        "B",
+        1,
+        1
+      ]
+    ],
+    "A_read": 0.0,
+    "B_first": [
+      [
+        "B",
+        0,
+        1
+      ],
+      [
+        "B",
+        1,
+        1
+      ],
+      [
+        "A",
+        0,
+        3
+      ],
+      [
+        "A",
+        1,
+        1
+      ]
+    ],
+    "B_read": 0.6728725150367503,
+    "admissible_max": 0.9284643514922565,
+    "admissible_min": -0.8686968577706227,
+    "contact_order_units": "causal precedence only",
+    "event_count": 4,
+    "total_energy": 6
+  },
+  "c06": {
+    "A_first": [
+      [
+        "A",
+        0,
+        3
+      ],
+      [
+        "A",
+        1,
+        1
+      ],
+      [
+        "A",
+        2,
+        1
+      ],
+      [
+        "B",
+        0,
+        3
+      ],
+      [
+        "B",
+        1,
+        2
+      ]
+    ],
+    "A_read": 0.0,
+    "B_first": [
+      [
+        "B",
+        0,
+        3
+      ],
+      [
+        "B",
+        1,
+        2
+      ],
+      [
+        "A",
+        0,
+        3
+      ],
+      [
+        "A",
+        1,
+        1
+      ],
+      [
+        "A",
+        2,
+        1
+      ]
+    ],
+    "B_read": 0.011706187135987867,
+    "admissible_max": 0.8951067373148007,
+    "admissible_min": -0.20148597603297919,
+    "contact_order_units": "causal precedence only",
+    "event_count": 5,
+    "total_energy": 10
+  },
+  "c07": {
+    "A_first": [
+      [
+        "A",
+        0,
+        2
+      ],
+      [
+        "B",
+        0,
+        1
+      ],
+      [
+        "B",
+        1,
+        1
+      ]
+    ],
+    "A_read": -1.1102230246251565e-16,
+    "B_first": [
+      [
+        "B",
+        0,
+        1
+      ],
+      [
+        "B",
+        1,
+        1
+      ],
+      [
+        "A",
+        0,
+        2
+      ]
+    ],
+    "B_read": 0.3566423951840223,
+    "admissible_max": 0.3566423951840223,
+    "admissible_min": -1.1102230246251565e-16,
+    "contact_order_units": "causal precedence only",
+    "event_count": 3,
+    "total_energy": 4
+  },
+  "c08": {
+    "A_first": [
+      [
+        "A",
+        0,
+        1
+      ],
+      [
+        "A",
+        1,
+        3
+      ],
+      [
+        "B",
+        0,
+        1
+      ],
+      [
+        "B",
+        1,
+        1
+      ],
+      [
+        "B",
+        2,
+        1
+      ]
+    ],
+    "A_read": 0.0,
+    "B_first": [
+      [
+        "B",
+        0,
+        1
+      ],
+      [
+        "B",
+        1,
+        1
+      ],
+      [
+        "B",
+        2,
+        1
+      ],
+      [
+        "A",
+        0,
+        1
+      ],
+      [
+        "A",
+        1,
+        3
+      ]
+    ],
+    "B_read": 0.18912433405637535,
+    "admissible_max": 0.6049052877271235,
+    "admissible_min": -0.4162028838507221,
+    "contact_order_units": "causal precedence only",
+    "event_count": 5,
+    "total_energy": 7
+  },
+  "filled-link": {
+    "A_first": [
+      [
+        "A",
+        0,
+        2
+      ],
+      [
+        "A",
+        1,
+        1
+      ],
+      [
+        "B",
+        0,
+        2
+      ]
+    ],
+    "A_read": 0.0,
+    "B_first": [
+      [
+        "B",
+        0,
+        2
+      ],
+      [
+        "A",
+        0,
+        2
+      ],
+      [
+        "A",
+        1,
+        1
+      ]
+    ],
+    "B_read": -0.8623539665232982,
+    "admissible_max": 0.0,
+    "admissible_min": -0.8623539665232982,
+    "contact_order_units": "causal precedence only",
+    "event_count": 3,
+    "total_energy": 5
+  },
+  "late-link": {
+    "A_first": [
+      [
+        "A",
+        0,
+        2
+      ],
+      [
+        "A",
+        1,
+        1
+      ],
+      [
+        "B",
+        0,
+        2
+      ]
+    ],
+    "A_read": 0.0,
+    "B_first": [
+      [
+        "B",
+        0,
+        2
+      ],
+      [
+        "A",
+        0,
+        2
+      ],
+      [
+        "A",
+        1,
+        1
+      ]
+    ],
+    "B_read": 0.8623539665232982,
+    "admissible_max": 0.8623539665232982,
+    "admissible_min": 0.0,
+    "contact_order_units": "causal precedence only",
+    "event_count": 3,
+    "total_energy": 5
+  }
+}

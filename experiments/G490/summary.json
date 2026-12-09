@@ -1,0 +1,27 @@
+{
+  "candidate_max": 1.91843367858e-08,
+  "candidate_pass": 8,
+  "counts": {
+    "exhausted register": 1,
+    "missed relay": 1,
+    "returned": 9
+  },
+  "heldout": 8,
+  "id": "G490",
+  "issued": 11,
+  "rival_max": 2.30000001918,
+  "rival_pass": 1,
+  "title": "Untimed stress commands leave a permanent marked difference",
+  "tolerance": 0.0002,
+  "unit": "marked span difference",
+  "witness": {
+    "candidate": "2.300000000000001",
+    "measured": "2.30000001918",
+    "rival": "0",
+    "rival_error": "-2.30000001918",
+    "role": "holdout",
+    "signed_error": "-1.91843367858e-08",
+    "status": "returned",
+    "trial": "c08"
+  }
+}

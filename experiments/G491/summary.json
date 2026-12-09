@@ -1,0 +1,27 @@
+{
+  "candidate_max": 4.4408920985e-16,
+  "candidate_pass": 8,
+  "counts": {
+    "exhausted register": 1,
+    "missed relay": 1,
+    "returned": 9
+  },
+  "heldout": 8,
+  "id": "G491",
+  "issued": 11,
+  "rival_max": 0.2125,
+  "rival_pass": 2,
+  "title": "A four-link material ruler at fixed return and event counts",
+  "tolerance": 0.0002,
+  "unit": "marked span",
+  "witness": {
+    "candidate": "4.074242424242424",
+    "measured": "4.07424242424",
+    "rival": "3.861742424242424",
+    "rival_error": "-0.2125",
+    "role": "holdout",
+    "signed_error": "0",
+    "status": "returned",
+    "trial": "c03"
+  }
+}

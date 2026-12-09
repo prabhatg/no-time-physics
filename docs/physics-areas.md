@@ -1,4 +1,4 @@
-# Physics areas through B160
+# Physics areas through B161
 
 Each linked study identifies the event rule, arguments available to the instrument, signed results and physical assumptions.
 
@@ -13,5 +13,9 @@ Each linked study identifies the event rule, arguments available to the instrume
 | [B160](B160.md) | Quantum matter and time | Mechanically signaled echo gave +0.99909164 vs −0.02387072 for the global midpoint trigger. | Two rest rates, impulse-to-angle gains and common analyzer. | Assigned two-level Hamiltonian, instantaneous pulses, proper-phase conversion and prescribed mechanical worldline. | End-point phase and halfway schedule each fail. Global evolution parameter still supplied. |
 | [B160](B160.md) | Quantum measurement | Retaining a two-state contact tag changed a signed quadrature by up to 1.03504105. | Meter rotation from the first measured impulse. | Two-level auxiliary, coherent amplitudes and unobserved-register trace. | An inert recorder fails at nonzero exposure. |
 | [B160](B160.md) | Material mechanics and electromagnetism | A three-mass ruler spanned 4.33651020; the coil retained up to 0.334883950 magnetic energy units. | Marked ruler, stiffness matrix and inductance/capacitance. | Linear normal modes, ideal impulse pickup and no damping. | Rigid-span and static charge-only predictions fail. |
+| [B161](B161.md) | Emergent time and event order | Full clock disagreement ≤1.78×10⁻¹⁵ energy units, whole ticks alone missed up to 3. | One carry per four energy units and 0.24 rad per energy unit. | Local conserved ticket bypasses need for a global clock; no physical elapsed interval calibrates edges. | Whole ticks alone fail; conversion of this cumulative observable into a universal physical duration remains open. |
+| [B161](B161.md) | Quantum matter and measurement | Two admissible local arbitration policies gave terminal z difference −0.862353967. | Local axis and angle per incident ticket. | Supplied unitary and detector, causality and priority. | Causal partial order alone cannot fix a unique noncommuting readout. |
+| [B161](B161.md) | Independent material distance | Same-count/equal-load specimens spanned 4.074242424 and 3.657575758 marks; a plastic ruler retained up to 2.30000002 difference. | Independent mark spacing, stiffnesses and yield limit. | Static force balance and rate-independent yielding. | Clock/return counts alone fail to determine metric span. |
+| [B161](B161.md) | Quantum thermodynamics | Control of local receipt order transferred up to 0.20477197 more energy to the cold stream. | Known population in each bath and unit gap. | Specified partial swap and fresh thermal carrier per record. | Event inventories alone do not fix bath heat. |
 
 [B138–B157 synthesis](B138-B157-synthesis.md) · [Previous evidence](evidence_B157.md) · [Previous sector results](physics-areas_B157.md)

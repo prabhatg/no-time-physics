@@ -1,0 +1,27 @@
+{
+  "candidate_max": 4.4408920985e-16,
+  "candidate_pass": 8,
+  "counts": {
+    "exhausted register": 1,
+    "missed relay": 1,
+    "returned": 9
+  },
+  "heldout": 8,
+  "id": "T429",
+  "issued": 11,
+  "rival_max": 0.862353966523,
+  "rival_pass": 0,
+  "title": "Local arbitration changes a spin at an untimed causal join",
+  "tolerance": 0.0002,
+  "unit": "signed z difference",
+  "witness": {
+    "candidate": "-0.8623539665232987",
+    "measured": "-0.862353966523",
+    "rival": "0",
+    "rival_error": "0.862353966523",
+    "role": "holdout",
+    "signed_error": "-4.4408920985e-16",
+    "status": "returned",
+    "trial": "c01"
+  }
+}
