@@ -1,11 +1,12 @@
 # Physics without fundamental time
 
-**B172 · 75 new studies through T457 and G519.** The five originals for this batch were downloaded at their public commit and replayed from clean extractions.
+**B173 · 80 new studies through T459 and G522.** The five new originals passed local clean replays.
 
-[Latest batch and downloads](B172.md) · [Theory checkpoint](theory-after-B172.md) · [Physics areas and assumed scales](physics-areas_B172.md)
+[Latest batch and downloads](B173.md) · [Theory checkpoint](theory-after-B173.md) · [Physics areas and assumed scales](physics-areas_B173.md)
 
 | Batch | Physical comparison | Reproduction |
 |---|---|---|
+| [B173](B173.md) | Energy-limited clock records and an event-order scale ambiguity | [Theory](theory-after-B173.md) · [SHA-256](B173_checksums.sha256) · [Replay](replay/B173-local.jsonl) |
 | [B172](B172.md) | An equilibrium-compatible barrier changes clock pace | [Theory](theory-after-B172.md) · [SHA-256](B172_checksums.sha256) · [Replay](replay/B172.jsonl) |
 | [B171](B171.md) | Two autonomous stochastic clocks on a finite heat–recoil exchange | [Theory](theory-after-B171.md) · [SHA-256](B171_checksums.sha256) · [Replay](replay/B171.jsonl) |
 | [B170](B170.md) | A three-channel material clock remembers an oriented mechanical recoil loop | [Theory](theory-after-B170.md) · [SHA-256](B170_checksums.sha256) · [Replay](replay/B170.jsonl) |
@@ -26,4 +27,4 @@
 
 All 100 originals in B138–B157 were replayed. B118–B136 have 95 verified originals. B137 has five independently recalculated comparisons. Its original archives and scoped histories remain outstanding. [Historical provenance](B137-publication-recovery.md)
 
-The next identifiers are **B173, T458, G520**.
+The next identifiers are **B174, T460, G523**.

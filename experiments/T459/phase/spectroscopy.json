@@ -1,0 +1,11 @@
+{
+  "gap": 0.91,
+  "action_per_radian": 0.7,
+  "units": "energy; energy times time / radian",
+  "initial_state": "two-level |+x>",
+  "analyzers": [
+    "X",
+    "Y"
+  ],
+  "coupling": "passive trigger, weak-probe limit; calibration in dimensionless simulator units; no exterior timestamps supplied to analyzer"
+}
