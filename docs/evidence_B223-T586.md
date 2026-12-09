@@ -11,4 +11,4 @@ This versioned snapshot records the shared open group after four unique studies.
 
 Agent A totals: 18 simulations, six retrospective comparisons and one acquisition-ready proposal, **25 unique contributions**. Agent B totals: five simulations, zero retrospective comparisons, zero proposals. Replays, forecasts and supplements add no count. One B223 slot remains open.
 
-[Live evidence](evidence.md) · [report](B223-T586.md) · [theory](theory-after-B223-T586.md) · [manifest](../campaign/releases/B223.csv) · [four originals](../campaign/releases/B223-first-four.zip)
+[Live evidence](evidence.md) · [report](B223-T586.md) · [theory](theory-after-B223-T586.md) · [manifest](../campaign/releases/B223.csv) · [first two originals](../campaign/releases/B223-first-two.zip) · [latest two originals](../campaign/releases/B223-third-fourth.zip)

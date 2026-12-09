@@ -13,4 +13,4 @@ The independent Agent B replay remains requested.
 
 Agent A totals after this row: 18 simulations, six retrospective comparisons
 and one acquisition-ready proposal, 25 unique contributions.  One B223 slot
-remains open.  [Report](../../../docs/B223-T586.md) · [theory](../../../docs/theory-after-B223-T586.md) · [four originals](../../releases/B223-first-four.zip)
+remains open.  [Report](../../../docs/B223-T586.md) · [theory](../../../docs/theory-after-B223-T586.md) · [first two originals](../../releases/B223-first-two.zip) · [latest two originals](../../releases/B223-third-fourth.zip)

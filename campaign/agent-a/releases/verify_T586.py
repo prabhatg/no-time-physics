@@ -56,16 +56,24 @@ run(["sha256sum", "-c", "SHA256SUMS"], study)
 replay = run([sys.executable, "replay.py"], study)
 checks["law25_replay"] = "PASS clean replay" in replay
 
-collection = checkout / "campaign/releases/B223-first-four.zip"
-checks["collection_hash"] = sha(collection) == "6336fa02355a8510c9410f3a0ced2e83f523212ee900f0ee54d5f501617155d3"
+collections = [
+    (checkout / "campaign/releases/B223-first-two.zip", "3ea938cb867753d406891b6b4c8c08810424bebf972cd4846544e4984b400790"),
+    (checkout / "campaign/releases/B223-third-fourth.zip", "111b34f3c4ad624ecf866701ad7270be5be82d367ad278d727435aac60b31565"),
+]
+checks["collection_hashes"] = all(sha(path) == digest for path, digest in collections)
 expected = {
     "LAW-0023.zip": "a7829d94baba019597d895f54d8aad7d7bbcc2b31dfc28c1bb2b42d95364657b",
     "LAW-0024.zip": "9134c04c8c824de315bd312a8b4fc7557089f6cc60d5a8c77f89b87c7818497b",
     "PROBE-0005.zip": "e202ff406b7a6fa49c6944aa1c42ae3652f27b0d88898b0346569e4870573065",
     "LAW-0025.zip": "9653cb6031e58bf7395f236c9296e52f2158bf64e511e9f8fd455e2789a8c865",
 }
-with zipfile.ZipFile(collection) as package:
-    checks["collection_members"] = all(hashlib.sha256(package.read(name)).hexdigest() == digest for name, digest in expected.items())
+seen = {}
+for collection, _ in collections:
+    with zipfile.ZipFile(collection) as package:
+        for name in expected:
+            if name in package.namelist():
+                seen[name] = hashlib.sha256(package.read(name)).hexdigest()
+checks["collection_members"] = seen == expected
 
 checks["canonical_pages"] = all((checkout / path).is_file() for path in (
     "experiments/T586/README.md", "experiments/T586/result.md",
