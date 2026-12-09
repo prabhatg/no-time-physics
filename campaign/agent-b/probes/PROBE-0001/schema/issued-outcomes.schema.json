@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PROBE-0001 sealed holdout outcomes, released at scoring",
+  "type": "object",
+  "required": ["settings"],
+  "properties": {
+    "settings": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["holdout_counts_by_switch", "quadrature_counts_by_switch"],
+        "properties": {
+          "holdout_counts_by_switch": {"$ref": "#/$defs/byswitch", "description": "registered echo; 3x3 recorded table per source axis, flattened row-major: rows bright, dark, missing; columns no_recoil, one_recoil, missing"},
+          "quadrature_counts_by_switch": {"$ref": "#/$defs/byswitch"},
+          "latent_mean": {"type": "array", "minItems": 4, "maxItems": 4, "description": "apparatus truth, block mean latent probabilities (+0, -0, +1, -1); diagnostic only"},
+          "quadrature_latent_mean": {"type": "array", "minItems": 4, "maxItems": 4}
+        }
+      }
+    }
+  },
+  "$defs": {"byswitch": {"type": "array", "minItems": 2, "maxItems": 2, "items": {"type": "array", "minItems": 9, "maxItems": 9, "items": {"type": "integer", "minimum": 0}}}},
+  "ledger": "ledger.npz holds, per setting and for holdout and quadrature issues, int32 position in the interleaved block, int8 source axis and int8 recorded cell index (3*row + col)"
+}

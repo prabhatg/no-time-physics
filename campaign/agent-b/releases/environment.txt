@@ -1,0 +1,23 @@
+Agent B release runtime (the one that produced every committed number)
+
+  Python 3.13.18
+  NumPy  2.5.3
+  SciPy  1.18.1
+  matplotlib 3.11.2 (figures only)
+  Linux x86_64, OPENBLAS_NUM_THREADS=1
+
+Reproduce it:  python3 -m venv venv && venv/bin/pip install numpy==2.5.3 scipy==1.18.1 matplotlib==3.11.2
+
+Two kinds of replay
+  exact    Only on the runtime above.  Regenerated JSON must equal the committed JSON.
+  bounded  Any recent NumPy/SciPy.  The committed bytes are verified by checksum; the regenerated
+           science must reproduce every verdict, every inside/outside decision, every registered check,
+           every pair decision and the scored statistics within the tolerances printed by
+           verify_public.py.  Checked on NumPy 2.3.5 / SciPy 1.17.1.
+
+Why exact equality does not travel
+  PROBE-0001  The observed covariance is a 1,000-replicate parametric bootstrap.  NumPy's multinomial
+              sampler does not return the same stream on 2.3.5 as on 2.5.3, so chi-square statistics
+              move by up to 1.9 % (13.93 becomes 13.91; 41826.97 becomes 41127.59).  No decision changes.
+  PROBE-0002  rules.py inverts ill-conditioned normal matrices.  Spans move by 4e-13 (W), 2e-9 (I)
+              and 2e-6 (Z); family Z makes no claim.  No check or pair decision changes.
