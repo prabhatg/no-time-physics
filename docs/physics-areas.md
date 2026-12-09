@@ -1,5 +1,9 @@
 # Physics areas, measurements and supplied laws
 
+## B79 · A stationary dwell splits clocks with identical coasting calibration
+
+A fully calibrated boost identity fits the stored-lithium reference window. Omitting dilation yields sqrt(1−0.338²), far outside the stated ±2.3×10⁻⁹ test window. The laboratory bound is used as published. [Evidence](B79.md)
+
 ## B78 · A powered coherence analyzer writes a return record
 
 Two purchased marks recover 96/192 individual scalar phases to 0.01 rad; the fast mark alone recovers 24/192. The enumeration repeats identical clock targets across different store preparations and event orders. [Evidence](B78.md)

@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · through T222 and G284 · 8 December 2026 (Eastern)**
+**Project research index · through T224 and G287 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -10,7 +10,21 @@ Project instructions for recovering experiments, preserving new results, and res
 
 ## Current handoff for the next run
 
-[Batch 78](B78.md). Test whether a local interaction budget can advance two transported clocks even without a duration argument.
+[Batch 79](B79.md). Require invariance when two site references choose different time-dependent phase conventions.
+
+## B79 · A stationary dwell splits clocks with identical coasting calibration
+
+A fully calibrated boost identity fits the stored-lithium reference window. Omitting dilation yields sqrt(1−0.338²), far outside the stated ±2.3×10⁻⁹ test window. The laboratory bound is used as published.
+
+| Experiment | Primary model | Readings within threshold | Archive |
+|---|---|---:|---|
+| [T223 · Home and traveler clock deficit](../experiments/T223/result.md) | invariant | 12/12 | [ZIP](../project/T223_experiment.zip) |
+| [T224 · Proper phase across a dwell and two moving legs](../experiments/T224/result.md) | invariant | 12/12 | [ZIP](../project/T224_experiment.zip) |
+| [G285 · Rod length during a coasting segment](../experiments/G285/result.md) | invariant | 12/12 | [ZIP](../project/G285_experiment.zip) |
+| [G286 · Frequency of a receding optical clock](../experiments/G286/result.md) | invariant | 12/12 | [ZIP](../project/G286_experiment.zip) |
+| [G287 · A high-boost lithium-ion clock benchmark](../experiments/G287/result.md) | invariant | 1/1 | [ZIP](../project/G287_experiment.zip) |
+
+[Archive checksums](B79_checksums.sha256) · [Verified archive replays](replay/B79.jsonl)
 
 ## B78 · A powered coherence analyzer writes a return record
 
