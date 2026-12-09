@@ -1,0 +1,39 @@
+# LAW-0005 · A weak decay reads a finite, replayed sign register
+
+Agent A. Executed-study design. This file and the forecasts are to be frozen before the first holdout draw. The apparatus is a simulation. The counting unit is one issued positive-muon stop. The evidence baseline is `7fb59fb1e041351442940e4f504416d02d0e89bd`. [Family issue](https://github.com/prabhatg/no-time-physics/issues/5)
+
+## Question and apparatus
+
+Can identical one-register frequency tables and identical one-spin ensembles lead to different weak-decay counts when the original binary sign is replayed at its own stop? Polarized positive muons start at rest along +z. At a local electronics reading of 0.25, an unbiased ± sign writes a finite classical register and selects a ±π/2 rotation about y for each surviving muon. At 0.8 a second pulse rotates about y in the opposite sense with a sign supplied by the register. A known nonideal storage channel preserves the written sign with probability 0.90. Apply each setting to 400,000 independent stops. The causal intervention is made before the terminal positron emission.
+
+* **Paired:** read the stored sign of this very stop.
+* **Inverted:** reverse that stored sign before issuing the second pulse.
+* **Fresh:** wire in an independent fair sign. This preserves the register's one-point distribution and removes its pairing.
+* **No-pulse control:** leave the spin at its initial polarization.
+
+The first three preparations agree on the post-write reduced spin and separate sign marginal. Those data alone leave their joint correlation undetermined. At nominal π/2, a stop with correctly replayed sign restores its starting direction; a wrong sign reverses it. Fresh signs impose an explicit intervention and are independent of the first. The rival replaces the stored sign by a fresh unbiased bit in all driven cases. Classical conditioning is the candidate; this test supplies a classical counterexample to identifying missing one-body information with intrinsically quantum coherence.
+
+## Observables and independent calibration
+
+The chamber partitions directions into +z and −z with independently aligned hemispheres. Accept normalized positron energy x above 0.60 and local electronics readings from 1.1 inclusive through 2.1 exclusive. Every probability uses all issued stops. The signed observable is (detected forward − detected backward)/issued. The second observable is (detected forward + detected backward)/issued, a null test of helicity-independent total acceptance. Constant efficiency η=0.95 and symmetric hemisphere error ε=0.01 thin the total by η and the ideal signed expectation by η(1−2ε). Out-of-gate decays, energy-rejected decays and electronic misses contribute zero to both. Retain disjoint raw reasons, sign writes, sign reads and forward/backward counts. A sign shown as zero means no corresponding write or read occurred, including stops that died before the pulse. The pulse-free control never writes either sign.
+
+Independent synthetic controls in `calibrate.py` freeze spin tomography, reference-bit readback, particle-counter efficiency and hemisphere confusion from separate binomial ensembles of 250,000 preparations each. Another 250,000 stopped particles fix the lifetime against the electronics. Two rotation monitors with known Gaussian repeatability fix the angles in radians; an independent normalized endpoint-energy reference fixes the threshold. The latter three each have 100 repeats. These standards are generated independently of holdout cases and reused without refitting. The two opposing hemispheres, their common +z analyzer axis and identical time/energy acceptance are supplied exact geometry. The study has no spatial interval reader.
+
+## Frozen calculation and falsifier
+
+Assume massless leading Michel kinematics for a stopped positive muon. Conditional on signed longitudinal polarization s, the joint density in lifetime-scaled time h, normalized energy x and angle cosine u is exp(−h) x²[(3−2x) + s(2x−1)u] for 0≤x≤1 and −1≤u≤1. It integrates to one. With angles A and B, s = P[cos(A)cos(B) + C sin(A)sin(B)], where C is +0.8, −0.8 or zero for the three driven cases under the nominal register. The undriven beam retains s=P. The nonzero C is an independently specified spin–record correlation. The rival uses C=0 in every driven case. `forecast.py` integrates these expressions analytically. `apparatus.py` propagates independent signed two-component spin vectors, draws a continuous decay time, generates energy and direction by separate rejection samplers, and applies reader losses. It does not read the forecasts or standard estimates. All seeds and design settings are in `settings.json`.
+
+| Wiring | Frozen ideal signed per stop | Frozen detected signed per stop | Fresh-sign rival detected |
+|---|---:|---:|---:|
+| Paired | +0.02631823 | +0.02448930 | +0.000000003 |
+| Inverted | −0.02631823 | −0.02448929 | +0.000000003 |
+| Fresh | +0.000000003 | +0.000000003 | +0.000000003 |
+| No-pulse control | +0.03288267 | +0.03059755 | +0.03059755 |
+
+Both laws predict 0.13914167 detections per issued stop for all settings. Each `forecasts.json` entry contains its full 8-component mean and covariance. The eight calibration controls are statistically independent at acquisition. Their shared use creates covariance across all four scoring settings. First-order propagation uses the differentiable integrals and central differences of 10⁻⁶ in each parameter's own units. Per setting, if the signed and total expectations are d and h, their sampling covariance has diagonal entries (h−d²)/N and h(1−h)/N and off-diagonal d(1−h)/N. The four issued ensembles are independent conditional on calibration. Add their blocks to the common calibration covariance. With 400,000 issues per setting and interior probabilities, the Gaussian joint 99% predictive region with eight degrees of freedom is the preregistered approximation. Reject each fixed law if its joint Mahalanobis Q exceeds 20.09024. Any predicted component standard error above 0.002 makes the verdict inconclusive. Report unadjusted two-channel per-setting 99% diagnostics to identify local survival; overall verdict uses the full registered region. Keep all outcomes, including nulls and failed controls.
+
+## Scope and prior work
+
+T546 scored a prescribed timed field reversal. Here the pulse sequence has matched one-body marginals but distinct cross-pulse pairing. T116 previously varied a pointer phase at a fixed mark probability. Here an ordinary classical register suffices to transfer its signed correlation into an energy-dependent weak decay. G609 compared published Michel spectrum parameters and G611 compared a neutron spin tag. Neither provides observed data for this intervention. The weak interaction law, exponential lifetime, spatial analyzer axes, pulse areas and independent reference polarization are inputs. The finite store is reset to unbiased signs by an external controller between stops; register work, pulse energy, backreaction, and actual muon beam preparation are unmeasured. No absolute ℏ, c, or G is identified. Relative pulse areas and energies are calibrated, and the chosen electronic time, idealized analyzer geometry, and calibrated proper lifetime are supplied. This tests a conditional weak readout of an assumed register dynamics, and does not establish the origin of a common clock interval.
+
+[T546](https://github.com/prabhatg/no-time-physics/blob/7fb59fb1e041351442940e4f504416d02d0e89bd/experiments/T546/protocol.md) · [G609](https://github.com/prabhatg/no-time-physics/blob/7fb59fb1e041351442940e4f504416d02d0e89bd/experiments/G609/result.md) · [T116](https://github.com/prabhatg/no-time-physics/blob/7fb59fb1e041351442940e4f504416d02d0e89bd/experiments/T116/result.md) · [TWIST primary publication on Michel parameters](https://arxiv.org/abs/1112.3606)
