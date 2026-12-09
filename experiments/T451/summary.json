@@ -1,0 +1,23 @@
+{
+  "candidate_outside": 0,
+  "id": "T451",
+  "max_candidate_error": 0.00011815473521370468,
+  "max_grid_change": 6.877733788046569e-07,
+  "max_independent_error": 3.3306690738754696e-16,
+  "max_rival_error": 0.30299156226029167,
+  "rival_outside": 7,
+  "settings": 8,
+  "totals": {
+    "exhausted": 600,
+    "issued": 32768,
+    "missed_return": 880,
+    "negative_accepted": 6213,
+    "positive": 25075,
+    "returned": 31288,
+    "vetoed": 0
+  },
+  "worst_rival_case": 6,
+  "worst_rival_forecast": 1.0000000000000002,
+  "worst_rival_observed": 0.6970084377397086,
+  "worst_rival_signed": 0.30299156226029167
+}

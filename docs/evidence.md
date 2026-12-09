@@ -1,11 +1,12 @@
 # Physics without fundamental time
 
-**B169 · 60 new studies through T449 and G512.** The five originals for this batch were downloaded at their public commit and replayed from clean extractions.
+**B170 · 65 new studies through T452 and G514.** The five new originals passed local clean replays.
 
-[Latest batch and downloads](B169.md) · [Theory checkpoint](theory-after-B169.md) · [Physics areas and assumed scales](physics-areas_B169.md)
+[Latest batch and downloads](B170.md) · [Theory checkpoint](theory-after-B170.md) · [Physics areas and assumed scales](physics-areas_B170.md)
 
 | Batch | Physical comparison | Reproduction |
 |---|---|---|
+| [B170](B170.md) | A three-channel material clock remembers an oriented mechanical recoil loop | [Theory](theory-after-B170.md) · [SHA-256](B170_checksums.sha256) · [Replay](replay/B170-local.jsonl) |
 | [B169](B169.md) | A third flavor breaks one reciprocity test and preserves a more precise one | [Theory](theory-after-B169.md) · [SHA-256](B169_checksums.sha256) · [Replay](replay/B169.jsonl) |
 | [B168](B168.md) | Three colors transport matter and electric flux across one finite link | [Theory](theory-after-B168.md) · [SHA-256](B168_checksums.sha256) · [Replay](replay/B168.jsonl) |
 | [B167](B167.md) | A dynamical electric link distinguishes gauge convention, force and absolute action | [Theory](theory-after-B167.md) · [SHA-256](B167_checksums.sha256) · [Replay](replay/B167.jsonl) |
@@ -23,4 +24,4 @@
 
 All 100 originals in B138–B157 were replayed. B118–B136 have 95 verified originals. B137 has five independently recalculated comparisons. Its original archives and scoped histories remain outstanding. [Historical provenance](B137-publication-recovery.md)
 
-The next identifiers are **B170, T450, G513**.
+The next identifiers are **B171, T453, G515**.

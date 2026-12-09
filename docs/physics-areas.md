@@ -1,4 +1,4 @@
-# Physics areas through B169
+# Physics areas through B170
 
 Each linked study identifies the event rule, arguments available to the instrument, signed results and physical assumptions.
 
@@ -38,5 +38,7 @@ Each linked study identifies the event rule, arguments available to the instrume
 | [B168](B168.md) | Quantum measurement and clocks | Casimir-degenerate projection and conditional Ramsey phase respond to transported flux | Same edge calibration and prescribed ancilla coupling | Born instrument, externally ordered Hamiltonian and ℏ=1 | Full k readout and initial-flux-only clock fail. |
 | [B169](B169.md) | Weak-interaction analogue | Ordinary three-flavor asymmetries distinguish complex phase or asymmetric matter, while combined phase-conjugate reversal gives zero | Two vacuum line spacings and unit-density shift | Synthetic mixing angles and phase, potential, external exposure and ℏ=c=1 | Real mixing fails for vacuum asymmetry. Unconjugated reversal fails. Conjugate reciprocity survives. |
 | [B169](B169.md) | Quantum measurement | Internal tau absorber and unread mu meter change flavor appearance | Single-flavor sheet transmission and meter strength | Specified local Kraus interventions and common flavor basis | Moving absorption to the endpoint or treating a meter as idle fails. |
+| [B170](B170.md) | Quantum matter and clocks | Ordered closed recoil loops leave a flavor phase at zero pointer endpoint | Vacuum displacement scale and external signed quadrature | Three coherent channels, oscillator algebra, pulse order, analyzer and ℏ=1 | Endpoint-only phase and idle parity meter fail. |
+| [B170](B170.md) | Mechanics and statistical physics | Branch impulses excite a one-phonon tag and thermal pointer occupancy affects a distinct clock | Same vacuum kick and independently specified thermal occupancy | Finite oscillator expansion and prepared force history | Mean-force recoil and cold-mode surrogate fail. |
 
 [B138–B157 synthesis](B138-B157-synthesis.md) · [Previous evidence](evidence_B157.md) · [Previous sector results](physics-areas_B157.md)

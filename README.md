@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**B169 · A third flavor breaks one reciprocity test and preserves a more precise one.** New studies cover T420–T449 and G483–G512. [Current evidence and downloads](docs/evidence.md) · [Theory](docs/theory-after-B169.md) · [Results by area](docs/physics-areas.md)
+**B170 · A three-channel material clock remembers an oriented mechanical recoil loop.** New studies cover T420–T452 and G483–G514. [Current evidence and downloads](docs/evidence.md) · [Theory](docs/theory-after-B170.md) · [Results by area](docs/physics-areas.md)
 
 [Download B138–B157, including all 100 original archives](project/B138-B157-originals.zip) · [Published SHA-256 and replay receipts](docs/B138-B157-verification.md) · [What changed in the theory](docs/B138-B157-synthesis.md)
 
