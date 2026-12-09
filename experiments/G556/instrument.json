@@ -1,0 +1,68 @@
+[
+  {
+    "apparatus": {
+      "before_feedback_site0_outcome_probability": 1.0,
+      "boundary_probability": 0.0,
+      "fermion_count": 2,
+      "gate": 0.0,
+      "mean_adjacent_pair": 0.0,
+      "winding_phase_quadrature": 0.0
+    },
+    "label": "idle"
+  },
+  {
+    "apparatus": {
+      "before_feedback_site0_outcome_probability": 0.5116530294206607,
+      "boundary_probability": 0.016842832407535226,
+      "fermion_count": 2,
+      "gate": 1.8,
+      "mean_adjacent_pair": 0.769648330766579,
+      "winding_phase_quadrature": 0.4248702634138768
+    },
+    "label": "no-tag"
+  },
+  {
+    "apparatus": {
+      "before_feedback_site0_outcome_probability": 0.5443526878615743,
+      "boundary_probability": 0.010962637737885535,
+      "fermion_count": 2,
+      "gate": 2.4,
+      "mean_adjacent_pair": 0.6116065924840732,
+      "winding_phase_quadrature": 0.49102414331026795
+    },
+    "label": "positive"
+  },
+  {
+    "apparatus": {
+      "before_feedback_site0_outcome_probability": 0.5443526878615743,
+      "boundary_probability": 0.010962637737885535,
+      "fermion_count": 2,
+      "gate": 2.4,
+      "mean_adjacent_pair": 0.6116065924840732,
+      "winding_phase_quadrature": 0.49102414331026795
+    },
+    "label": "negative"
+  },
+  {
+    "apparatus": {
+      "before_feedback_site0_outcome_probability": 0.5705010295683397,
+      "boundary_probability": 0.017451581314407636,
+      "fermion_count": 2,
+      "gate": 2.6,
+      "mean_adjacent_pair": 0.5136493645118606,
+      "winding_phase_quadrature": 0.147700714244188
+    },
+    "label": "incoming-phase"
+  },
+  {
+    "apparatus": {
+      "before_feedback_site0_outcome_probability": 0.5348292720966723,
+      "boundary_probability": 0.00639366159416251,
+      "fermion_count": 2,
+      "gate": 3.1,
+      "mean_adjacent_pair": 0.2805965776785929,
+      "winding_phase_quadrature": -0.025185661393291744
+    },
+    "label": "longer"
+  }
+]

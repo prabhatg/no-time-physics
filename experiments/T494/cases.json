@@ -1,0 +1,232 @@
+[
+  {
+    "U": 0.9,
+    "feedback_angle": 0.0,
+    "fermion": true,
+    "field": [
+      [
+        0,
+        1,
+        0
+      ]
+    ],
+    "force": 0.0,
+    "free_slots": 1,
+    "hop": 1.0,
+    "label": "reference",
+    "mag": 1.0,
+    "mask": 5,
+    "mass": 1.0,
+    "material": 1,
+    "n": 2,
+    "ref_material": 1,
+    "required_gate": 2,
+    "return_budget": 10,
+    "time": 1.9
+  },
+  {
+    "U": 0.9,
+    "feedback_angle": 0.0,
+    "fermion": true,
+    "field": [
+      [
+        0,
+        1,
+        0
+      ]
+    ],
+    "force": 0.0,
+    "free_slots": 1,
+    "hop": 1.0,
+    "label": "fast-B",
+    "mag": 1.0,
+    "mask": 5,
+    "mass": 1.0,
+    "material": 1.7,
+    "n": 2,
+    "ref_material": 1,
+    "required_gate": 2,
+    "return_budget": 10,
+    "time": 1.9
+  },
+  {
+    "U": 0.9,
+    "feedback_angle": 0.0,
+    "fermion": true,
+    "field": [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0
+      ]
+    ],
+    "force": 0.0,
+    "free_slots": 1,
+    "hop": 1.0,
+    "label": "slow-B",
+    "mag": 1.0,
+    "mask": 5,
+    "mass": 1.0,
+    "material": 0.55,
+    "n": 2,
+    "ref_material": 1,
+    "required_gate": 2,
+    "return_budget": 10,
+    "time": 1.9
+  },
+  {
+    "U": 0.9,
+    "feedback_angle": 0.0,
+    "fermion": true,
+    "field": [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        1
+      ]
+    ],
+    "force": 0.0,
+    "free_slots": 1,
+    "hop": 1.0,
+    "label": "fast-trigger",
+    "mag": 1.0,
+    "mask": 5,
+    "mass": 1.0,
+    "material": 1.7,
+    "n": 2,
+    "ref_material": 1.65,
+    "required_gate": 2,
+    "return_budget": 10,
+    "time": 1.9
+  },
+  {
+    "U": 2.0,
+    "feedback_angle": 0.0,
+    "fermion": true,
+    "field": [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0
+      ]
+    ],
+    "force": 0.0,
+    "free_slots": 1,
+    "hop": 1.0,
+    "label": "slow-trigger",
+    "mag": 1.0,
+    "mask": 5,
+    "mass": 1.0,
+    "material": 0.55,
+    "n": 2,
+    "ref_material": 0.7,
+    "required_gate": 2,
+    "return_budget": 10,
+    "time": 1.9
+  },
+  {
+    "U": 3.2,
+    "feedback_angle": 0.0,
+    "fermion": true,
+    "field": [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        1
+      ]
+    ],
+    "force": 0.0,
+    "free_slots": 1,
+    "hop": 1.0,
+    "label": "repulsive",
+    "mag": 1.0,
+    "mask": 5,
+    "mass": 1.0,
+    "material": 1.4,
+    "n": 2,
+    "ref_material": 0.8,
+    "required_gate": 2,
+    "return_budget": 10,
+    "time": 1.9
+  },
+  {
+    "U": 3.2,
+    "feedback_angle": 0.0,
+    "fermion": true,
+    "field": [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        1
+      ]
+    ],
+    "force": 0.0,
+    "free_slots": 1,
+    "hop": 1.0,
+    "label": "deadline",
+    "mag": 1.0,
+    "mask": 5,
+    "mass": 1.0,
+    "material": 1.4,
+    "n": 2,
+    "ref_material": 0.8,
+    "required_gate": 2,
+    "return_budget": 1,
+    "time": 1.9
+  },
+  {
+    "U": 3.2,
+    "feedback_angle": 0.0,
+    "fermion": true,
+    "field": [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        1
+      ]
+    ],
+    "force": 0.0,
+    "free_slots": 0,
+    "hop": 1.0,
+    "label": "full-recorder",
+    "mag": 1.0,
+    "mask": 5,
+    "mass": 1.0,
+    "material": 1.4,
+    "n": 2,
+    "ref_material": 0.8,
+    "required_gate": 2,
+    "return_budget": 10,
+    "time": 1.9
+  }
+]

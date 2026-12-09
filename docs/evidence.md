@@ -1,12 +1,13 @@
 # Physics without fundamental time
 
-**B186 · 45 new studies through T492 and G554.** The five new originals passed local clean replays.
+**B187 · 50 new studies through T494 and G557.** The five new originals passed local clean replays.
 
-[Latest batch and downloads](B186.md) · [Theory checkpoint](theory-after-B186.md) · [Physics areas and assumed scales](physics-areas_B186.md)
+[Latest batch and downloads](B187.md) · [Theory checkpoint](theory-after-B187.md) · [Physics areas and assumed scales](physics-areas_B187.md)
 
 | Batch | Physical comparison | Reproduction |
 |---|---|---|
-| [B186](B186.md) | A common electric edge couples two plaquette clocks | [Theory](theory-after-B186.md) · [SHA-256](B186_checksums.sha256) · [Replay](replay/B186-local.jsonl) |
+| [B187](B187.md) | A reference charge-transfer clock, two interacting fermions and magnetic recoil | [Theory](theory-after-B187.md) · [SHA-256](B187_checksums.sha256) · [Replay](replay/B187-local.jsonl) |
+| [B186](B186.md) | A common electric edge couples two plaquette clocks | [Theory](theory-after-B186.md) · [SHA-256](B186_checksums.sha256) · [Replay](replay/B186-recovery.jsonl) |
 | [B185](B185.md) | Magnetic plaquette exchange, matter clocks and an independent ruler | [Theory](theory-after-B185.md) · [SHA-256](B185_checksums.sha256) · [Replay](replay/B185-recovery.jsonl) |
 | [B184](B184.md) | First return of a finite scattering loop | [Theory](theory-after-B184.md) · [SHA-256](B184_checksums.sha256) · [Replay](replay/B184-recovery.jsonl) |
 | [B183](B183.md) | Reconstructing hidden contacts with two clock standards | [Theory](theory-after-B183.md) · [SHA-256](B183_checksums.sha256) · [Replay](replay/B183.jsonl) |
@@ -20,4 +21,4 @@
 
 The previous 200 originals in B138–B177 were replayed. B118–B136 have 95 verified originals. B137 has five independently recalculated comparisons. Its original archives and scoped histories remain outstanding. [Historical provenance](B137-publication-recovery.md)
 
-The next identifiers are **B187, T493, G555**.
+The next identifiers are **B188, T495, G558**.

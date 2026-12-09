@@ -1,0 +1,62 @@
+[
+  {
+    "apparatus": {
+      "boundary_probability": 0.0,
+      "fermion_count": 2,
+      "gate": 0.0,
+      "mean_adjacent_pair": 0.0,
+      "winding_phase_quadrature": 0.0
+    },
+    "label": "zero"
+  },
+  {
+    "apparatus": {
+      "boundary_probability": 0.006006517973357343,
+      "fermion_count": 2,
+      "gate": 1.8,
+      "mean_adjacent_pair": 0.22351861402511394,
+      "winding_phase_quadrature": 0.29195058434452076
+    },
+    "label": "reference"
+  },
+  {
+    "apparatus": {
+      "boundary_probability": 0.006006517973357279,
+      "fermion_count": 2,
+      "gate": 1.8,
+      "mean_adjacent_pair": 0.22351861402511403,
+      "winding_phase_quadrature": 0.291950584344521
+    },
+    "label": "soft-standard"
+  },
+  {
+    "apparatus": {
+      "boundary_probability": 0.006006517973357551,
+      "fermion_count": 2,
+      "gate": 1.8,
+      "mean_adjacent_pair": 0.22351861402511386,
+      "winding_phase_quadrature": 0.29195058434451976
+    },
+    "label": "stiff-standard"
+  },
+  {
+    "apparatus": {
+      "boundary_probability": 0.022627769558130617,
+      "fermion_count": 2,
+      "gate": 2.4,
+      "mean_adjacent_pair": 0.4327067900379964,
+      "winding_phase_quadrature": 0.2462959201076979
+    },
+    "label": "phase-low"
+  },
+  {
+    "apparatus": {
+      "boundary_probability": 0.022627769558130666,
+      "fermion_count": 2,
+      "gate": 2.4,
+      "mean_adjacent_pair": 0.43270679003799695,
+      "winding_phase_quadrature": 0.24629592010769782
+    },
+    "label": "phase-high"
+  }
+]

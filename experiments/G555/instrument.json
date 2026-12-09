@@ -1,0 +1,62 @@
+[
+  {
+    "apparatus": {
+      "boundary_probability": 0.010663502616100561,
+      "fermion_count": 2,
+      "gate": 1.8,
+      "mean_adjacent_pair": 0.3160558738172647,
+      "winding_phase_quadrature": 1.6653345369377348e-16
+    },
+    "label": "no-U"
+  },
+  {
+    "apparatus": {
+      "boundary_probability": 0.0,
+      "fermion_count": 2,
+      "gate": 0.0,
+      "mean_adjacent_pair": 1.0,
+      "winding_phase_quadrature": 0.0
+    },
+    "label": "initial-adjacent"
+  },
+  {
+    "apparatus": {
+      "boundary_probability": 0.010632723645764472,
+      "fermion_count": 2,
+      "gate": 1.8,
+      "mean_adjacent_pair": 0.3224554368510774,
+      "winding_phase_quadrature": 8.326672684688674e-17
+    },
+    "label": "repulsive"
+  },
+  {
+    "apparatus": {
+      "boundary_probability": 0.0021147175869566806,
+      "fermion_count": 2,
+      "gate": 1.8,
+      "mean_adjacent_pair": 0.20137959438534153,
+      "winding_phase_quadrature": 2.7755575615628914e-16
+    },
+    "label": "attractive"
+  },
+  {
+    "apparatus": {
+      "boundary_probability": 0.0023071617111880857,
+      "fermion_count": 2,
+      "gate": 1.9,
+      "mean_adjacent_pair": 0.8509507979789359,
+      "winding_phase_quadrature": 0.21160780980942318
+    },
+    "label": "neighbor-prep"
+  },
+  {
+    "apparatus": {
+      "boundary_probability": 0.006273046183856959,
+      "fermion_count": 2,
+      "gate": 2.7,
+      "mean_adjacent_pair": 0.17315356242815863,
+      "winding_phase_quadrature": 0.2892414070281162
+    },
+    "label": "later"
+  }
+]
