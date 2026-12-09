@@ -7,6 +7,7 @@ This project tests a candidate unified theory in which time and distance both em
 - [Theory checkpoint through B66](docs/theory-after-B66.md) · [Theory checkpoint through B62](docs/theory-after-B62.md) · [Theory checkpoint through B58](docs/theory-after-B58.md) · [Theory checkpoint through B54](docs/theory-after-B54.md) · [Theory checkpoint through B50](docs/theory-after-B50.md) · [Theory checkpoint through B46](docs/theory-after-B46.md) · [Theory checkpoint through B42](docs/theory-after-B42.md) · [Theory checkpoint through B38](docs/theory-after-B38.md) · [Theory checkpoint through B34](docs/theory-after-B34.md) · [Theory checkpoint through B30](docs/theory-after-B30.md) · [Earlier theory checkpoint through B26](docs/theory-after-B26.md)
 - [Live evidence index](docs/evidence.md)
 - [Physics areas, measurements and open questions](docs/physics-areas.md)
+- [A powered coherence analyzer writes a return record](docs/B78.md) · [Five archives](docs/B78_checksums.sha256)
 - [Expansion clocks, spatial curvature and astronomical rulers](docs/B77.md) · [Five archives](docs/B77_checksums.sha256)
 - [One binary-pulsar mass calibration and five measured readouts](docs/B76.md) · [Five archives](docs/B76_checksums.sha256)
 - [Radar and two clocks across an incoming gravitational shell](docs/B75.md) · [Five archives](docs/B75_checksums.sha256)

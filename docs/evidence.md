@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · through T219 and G282 · 8 December 2026 (Eastern)**
+**Project research index · through T222 and G284 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -10,9 +10,21 @@ Project instructions for recovering experiments, preserving new results, and res
 
 ## Current handoff for the next run
 
-[Batch 77](B77.md). Build a powered local analyzer that converts store–guide coherence into a counted event at a material return. Freeze the additional energy cost and both individual clock intervals. Repeat the same comparison with irreversible storage, and measure a rod or radar response on the same preparation.
+[Batch 78](B78.md). Test whether a local interaction budget can advance two transported clocks even without a duration argument.
 
-[Theory through B77](theory-after-B77.md) · [Transfer and event-order supplement](theory/B77-local-records/README.md)
+## B78 · A powered coherence analyzer writes a return record
+
+Two purchased marks recover 96/192 individual scalar phases to 0.01 rad; the fast mark alone recovers 24/192. The enumeration repeats identical clock targets across different store preparations and event orders.
+
+| Experiment | Primary model | Readings within threshold | Archive |
+|---|---|---:|---|
+| [T220 · Two local reads of the return memory](../experiments/T220/result.md) | paid | 288/288 | [ZIP](../project/T220_experiment.zip) |
+| [T221 · Two clock phases after paying for the analyzer](../experiments/T221/result.md) | two marks | 96/192 | [ZIP](../project/T221_experiment.zip) |
+| [T222 · Which event order leaves a durable bit?](../experiments/T222/result.md) | coherent meter | 96/96 | [ZIP](../project/T222_experiment.zip) |
+| [G283 · A separate carriage mark on a missed return](../experiments/G283/result.md) | paid | 96/96 | [ZIP](../project/G283_experiment.zip) |
+| [G284 · Work and capture budget per launch](../experiments/G284/result.md) | paid | 192/192 | [ZIP](../project/G284_experiment.zip) |
+
+[Archive checksums](B78_checksums.sha256) · [Verified archive replays](replay/B78.jsonl)
 
 ## B77 · Expansion clocks, spatial curvature and astronomical rulers
 

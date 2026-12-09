@@ -1,5 +1,9 @@
 # Physics areas, measurements and supplied laws
 
+## B78 · A powered coherence analyzer writes a return record
+
+Two purchased marks recover 96/192 individual scalar phases to 0.01 rad; the fast mark alone recovers 24/192. The enumeration repeats identical clock targets across different store preparations and event orders. [Evidence](B78.md)
+
 ## B77 · Expansion clocks, spatial curvature and astronomical rulers
 
 All five anisotropic DESI DR1 bins enter pointwise. A fixed flat Ωm=0.3 ΛCDM model passes four and misses z=0.510; flat coasting passes three and Milne passes two. The compressed ratios remove the absolute sound horizon and use each bin’s reported covariance. This was not a global cosmological likelihood. [Evidence](B77.md)
