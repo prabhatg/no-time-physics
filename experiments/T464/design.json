@@ -1,0 +1,90 @@
+{
+  "id": "T464",
+  "key": "photons",
+  "title": "A distant static clock receives photons at two shell crossings",
+  "units": "receiver proper time",
+  "tolerance": 2e-07,
+  "panels": 192,
+  "cases": [
+    {
+      "label": "zero mass",
+      "capacity": 1,
+      "m": 0,
+      "radius": 1.2,
+      "speed": 0.17,
+      "target": 0.94,
+      "age": 0.42,
+      "apocenter": 1.5
+    },
+    {
+      "label": "dilute and slow",
+      "capacity": 1,
+      "m": 0.002,
+      "radius": 1.2,
+      "speed": 0.1,
+      "target": 0.94,
+      "age": 0.42,
+      "apocenter": 1.5
+    },
+    {
+      "label": "bound shell",
+      "capacity": 1,
+      "m": 0.19,
+      "radius": 1.2,
+      "speed": 0.17,
+      "target": 0.94,
+      "age": 0.42,
+      "apocenter": 1.5
+    },
+    {
+      "label": "lighter shell",
+      "capacity": 1,
+      "m": 0.09,
+      "radius": 1.2,
+      "speed": 0.17,
+      "target": 0.94,
+      "age": 0.42,
+      "apocenter": 1.5
+    },
+    {
+      "label": "inward launch",
+      "capacity": 1,
+      "m": 0.19,
+      "radius": 1.2,
+      "speed": 0.26,
+      "target": 0.94,
+      "age": 0.42,
+      "apocenter": 1.6
+    },
+    {
+      "label": "deeper gate",
+      "capacity": 1,
+      "m": 0.19,
+      "radius": 1.2,
+      "speed": 0.17,
+      "target": 0.87,
+      "age": 0.42,
+      "apocenter": 1.8
+    },
+    {
+      "label": "larger shell",
+      "capacity": 1,
+      "m": 0.24,
+      "radius": 1.4,
+      "speed": 0.2,
+      "target": 0.93,
+      "age": 0.42,
+      "apocenter": 1.55
+    },
+    {
+      "label": "finite register",
+      "capacity": 0,
+      "m": 0.19,
+      "radius": 1.2,
+      "speed": 0.17,
+      "target": 0.94,
+      "age": 0.42,
+      "apocenter": 1.5
+    }
+  ]
+}

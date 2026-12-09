@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**B174 · Clock gates and a weighed annulus inside self-gravitating dust.** New studies cover T420–T462 and G483–G524. [Current evidence and downloads](docs/evidence.md) · [Theory](docs/theory-after-B174.md) · [Results by area](docs/physics-areas.md)
+**B175 · Self-binding and photon transfer from a massive moving shell.** New studies cover T420–T464 and G483–G527. [Current evidence and downloads](docs/evidence.md) · [Theory](docs/theory-after-B175.md) · [Results by area](docs/physics-areas.md)
 
 [Download B138–B157, including all 100 original archives](project/B138-B157-originals.zip) · [Published SHA-256 and replay receipts](docs/B138-B157-verification.md) · [What changed in the theory](docs/B138-B157-synthesis.md)
 
