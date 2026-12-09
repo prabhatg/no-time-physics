@@ -1,0 +1,75 @@
+{
+ "replicates": 300,
+ "verdicts": {
+  "PASS: the optical i": 277,
+  "FAIL-DISCRIMINATION": 16,
+  "FAIL-FORECAST": 7
+ },
+ "checks_passed": {
+  "S1_W_candidate_inside_and_resolved": 297,
+  "S2_W_every_bench_called_correctly": 298,
+  "S3_no_false_call_in_any_bench": 297,
+  "S4_Z_candidate_inside_unresolved_and_bracketed": 300,
+  "S5_rank3_outside_on_I_and_Z": 290,
+  "S6_records_rule_passes_controls_and_fails_compressed": 294,
+  "S7_I_candidate_inside": 299
+ },
+ "chi2_mean": {
+  "W:candidate": 48.66109559806639,
+  "W:rank3": 158.35389321975995,
+  "W:diag": 56.425704431466,
+  "I:candidate": 45.78760451576122,
+  "I:rank3": 189.76542598294665,
+  "I:diag": 31.593613535629515,
+  "Z:candidate": 21.094176213517873,
+  "Z:rank3": 180.86606940569988,
+  "Z:diag": 14.584356296121113,
+  "records:single_or_none": 91.27374276767699,
+  "records:double_additive": 27.25614204812231,
+  "records:double_compressed": 731864.653427158
+ },
+ "chi2_q99": {
+  "W:candidate": 72.56599452822965,
+  "W:rank3": 365.39112748187574,
+  "W:diag": 114.22376622261876,
+  "I:candidate": 69.6117431491504,
+  "I:rank3": 439.2755532239226,
+  "I:diag": 55.4435506420752,
+  "Z:candidate": 42.23339406402479,
+  "Z:rank3": 386.7835939696301,
+  "Z:diag": 26.559932626777712,
+  "records:single_or_none": 122.33086521357583,
+  "records:double_additive": 42.728651833559965,
+  "records:double_compressed": 1285062.387871319
+ },
+ "chi2_min": {
+  "W:candidate": 25.785607738420552,
+  "W:rank3": 43.64559016869363,
+  "W:diag": 20.36950633309893,
+  "I:candidate": 20.630410705613745,
+  "I:rank3": 51.291521899248096,
+  "I:diag": 12.18577367246143,
+  "Z:candidate": 7.751715200725763,
+  "Z:rank3": 61.573052685527315,
+  "Z:diag": 5.372048827070589,
+  "records:single_or_none": 55.81125044486357,
+  "records:double_additive": 9.251436101622575,
+  "records:double_compressed": 128990.00477031468
+ },
+ "compressed_benches_detected": {
+  "W": {
+   "called": 900,
+   "of": 900
+  },
+  "I": {
+   "called": 524,
+   "of": 900
+  },
+  "Z": {
+   "called": 2,
+   "of": 900
+  }
+ },
+ "false_calls": 3,
+ "benches_total": 5400
+}
