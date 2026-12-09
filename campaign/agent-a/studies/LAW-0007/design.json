@@ -1,0 +1,22 @@
+{
+  "lane":"LAW-0007",
+  "issues_per_orientation":80000,
+  "seed":730017,
+  "visibility":0.8,
+  "efficiency":0.94,
+  "flip_given_detected":0.015,
+  "calibration_abs_bounds":{"visibility":0.002,"efficiency":0.001,"flip":0.001,"analyzer_phase_rad":0.003},
+  "cases":[
+    {"id":"positive", "sectors":[1], "reference_quarters":1},
+    {"id":"negative", "sectors":[3], "reference_quarters":1},
+    {"id":"balanced", "sectors":[1,3], "reference_quarters":1},
+    {"id":"cosine", "sectors":[1], "reference_quarters":0},
+    {"id":"identity", "identity":true, "sectors":[0], "reference_quarters":0}
+  ],
+  "orientation_labels":["ccw","cw"],
+  "positive_orientation":"ccw",
+  "record_labels":["bright","dark","missing"],
+  "observable":"half_difference_of_signed_issued_fractions",
+  "absolute_tolerance":0.015,
+  "local_gauge_quarters":[2,0,3,1]
+}

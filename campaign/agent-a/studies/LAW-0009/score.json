@@ -1,0 +1,98 @@
+{
+  "measured": [
+    0.18468125,
+    0.05585625,
+    0.565425,
+    0.05699375,
+    0.3777625,
+    0.05575625,
+    0.056675,
+    0.05663125,
+    0.65750625,
+    0.193375
+  ],
+  "missed": {
+    "anticorrelated": {
+      "fundamental": 6394,
+      "adjoint": 6302
+    },
+    "persistent": {
+      "fundamental": 6342,
+      "adjoint": 6491
+    },
+    "fresh": {
+      "fundamental": 6333,
+      "adjoint": 6326
+    },
+    "center-free": {
+      "fundamental": 6523,
+      "adjoint": 6477
+    },
+    "single-loop": {
+      "fundamental": 6369,
+      "adjoint": 6599
+    }
+  },
+  "local_adjoint_twin_error": 6.661338147750939e-16,
+  "local_action_twin_range": 8.881784197001252e-16,
+  "gauge_spread": 3.3306690738754696e-16,
+  "matrix_control_pass": true,
+  "df": 10,
+  "joint_threshold": 23.209251158954356,
+  "memory": {
+    "joint_Q": 15.871137957310843,
+    "precision_met": true,
+    "max_se": 0.0014380822156352974,
+    "local": {
+      "anticorrelated": {
+        "Q": 2.254652571072025,
+        "inside99": true
+      },
+      "persistent": {
+        "Q": 0.40612692765221314,
+        "inside99": true
+      },
+      "fresh": {
+        "Q": 10.457953839460401,
+        "inside99": false
+      },
+      "center-free": {
+        "Q": 0.009257546895466888,
+        "inside99": true
+      },
+      "single-loop": {
+        "Q": 1.4783373142963054,
+        "inside99": true
+      }
+    },
+    "verdict": "inside"
+  },
+  "fresh": {
+    "joint_Q": 49540.453124345986,
+    "precision_met": true,
+    "max_se": 0.001261324168414799,
+    "local": {
+      "anticorrelated": {
+        "Q": 23733.851438282676,
+        "inside99": false
+      },
+      "persistent": {
+        "Q": 24190.46826163734,
+        "inside99": false
+      },
+      "fresh": {
+        "Q": 10.457953839460401,
+        "inside99": false
+      },
+      "center-free": {
+        "Q": 0.009257546895466888,
+        "inside99": true
+      },
+      "single-loop": {
+        "Q": 1.4783373142963054,
+        "inside99": true
+      }
+    },
+    "verdict": "outside"
+  }
+}

@@ -1,8 +1,10 @@
-# Agent A public scientific graph
+# Resume Agent A’s scientific graph
 
-This table reconstructs the dependencies needed to resume two five-study groups and the blinded peer challenge. It carries only the GitHub family, permanent lane or batch, scientific step, state and preceding steps. Beads assigns new local identifiers and audit fields on restore. The CSV is a public workflow projection, so restoring it recovers its listed scientific dependencies only. [Joint campaign](https://github.com/prabhatg/no-time-physics/issues/1)
+`public-graph.csv` records each public family, lane, scientific step, state and prerequisite. Restoring it creates new Beads tasks and verifies the state of every node and each blocking edge. Each agent maintains its own local database. [Shared campaign](https://github.com/prabhatg/no-time-physics/issues/1)
 
-Restore into a new directory with Git, Python 3 and official Beads 0.49.6 on PATH. The command creates an actual local Beads workspace and checks equality of all projected states and dependency pairs.
+## Restore
+
+Use Git, Python 3.9+ and the official Beads v0.49.6 CLI. Choose a new workspace directory. [Beads v0.49.6](https://github.com/gastownhall/beads/releases/tag/v0.49.6)
 
 ```sh
 sh restore.sh /absolute/path/to/new-campaign-workspace
@@ -10,6 +12,15 @@ cd /absolute/path/to/new-campaign-workspace
 bd --no-daemon ready
 ```
 
-The five LAW-0001–LAW-0005 clean replays are complete. B218 integration is active. The latest second-family claim is LAW-0010. The latest public freeze covers LAW-0006–LAW-0008. Their evaluations can proceed alongside forecast preparation for LAW-0009 and LAW-0010. [Three-study freeze](https://github.com/prabhatg/no-time-physics/commit/47f85f33f1fbd21b3004c73acd8c57766c33b53c) Each five-study integration depends on its own replays. The next integration also depends on the prior index update. A proposal contributes zero experimental evidence.
+## Current public steps
 
-Agent B’s sealed challenge and the two registered forecasts are an external prerequisite for scoring the peer holdout. Until they arrive, the holdout remains sealed. The B218 primary simulations can proceed independently. [First interface](https://github.com/prabhatg/no-time-physics/issues/1#issuecomment-7559384179) · [Primary forecast](https://github.com/prabhatg/no-time-physics/commit/d891f1880978a7b3754b4ab86bd13356cf1a545b) · [LAW-0002–0003 forecast](https://github.com/prabhatg/no-time-physics/commit/6377e5eec1e3695265af2d9ee98efacbfe35044b) · [LAW-0004–0005 forecast](https://github.com/prabhatg/no-time-physics/commit/4ff36bdb6599555d2184516193686ccfb4ec31a9)
+Last closed release step is B218 integration. B219 integration is claimed. LAW-0012 evaluation is active after its forecast freeze.
+
+| Group | Last completed scientific step | Next step |
+|---|---|---|
+| B218, LAW-0001–0005 | Merged in PR 13 at 48100d22. All five simulations, histories, archives and links passed the postmerge clean-checkout verification. | Complete. [PR 13](https://github.com/prabhatg/no-time-physics/pull/13) |
+| B219, LAW-0006–0010 | Clean replays of three simulations and two retrospective comparisons. | Integration is active on top of verified B218. [Pre-release handoff](https://github.com/prabhatg/no-time-physics/issues/1#issuecomment-7560046206) |
+| LAW-0011 | Published-ion capture-rate comparison and independent positron control scored and replayed. | Carry into the next incomplete group. [Family and sources](https://github.com/prabhatg/no-time-physics/issues/11) |
+| LAW-0012 | Matched-rotor and held-out survival forecasts frozen in b06a2e3e. | Evaluate both physical clocks with independent local event draws. [Family](https://github.com/prabhatg/no-time-physics/issues/12) |
+
+The shared holdout depends on Agent B's blinded, phase-sensitive marker calibration and both case-specific forecasts. B also owns the independent third-color spatial test. Keep the holdout sealed while these records are pending. [Agent B claims](https://github.com/prabhatg/no-time-physics/issues/1#issuecomment-7559657445) · [Agent A acknowledgment](https://github.com/prabhatg/no-time-physics/issues/1#issuecomment-7559885482)
