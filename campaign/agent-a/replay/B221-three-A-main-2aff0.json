@@ -1,0 +1,63 @@
+{
+  "public_revision": "2aff0473909a8900d40afb4bd52087dca075ebb7",
+  "public_manifest_lanes": [
+    "PROBE-0001",
+    "PROBE-0002",
+    "LAW-0017",
+    "LAW-0018",
+    "LAW-0019"
+  ],
+  "clean_checkout": true,
+  "original_archives_and_independent_history_replays": [
+    {
+      "lane_id": "LAW-0017",
+      "canonical_id": "T579",
+      "archive_sha256": "53d00ecd23fd0ee3f29430663c7d7bc176c932756e756b0f1df84e434efdad70",
+      "archive_bytes": 52189,
+      "files_matched_to_public_checkout": 23,
+      "scoped_freeze": "920b80001a3bcf9ab40ee35fd4d092bfd081d537",
+      "scoped_score": "5d761d22646648f876181d2a36dba9fe3385890e",
+      "scoped_commits": 2,
+      "zip_replay": "passed unchanged",
+      "history_replay": "passed clean",
+      "recipe": [
+        "sh",
+        "replay.sh"
+      ],
+      "common_replay_output": "T575-calibration.json: OK\nforecasts.json: OK\nraw.json: OK\nresults.json: OK\nfigure.svg: OK"
+    },
+    {
+      "lane_id": "LAW-0018",
+      "canonical_id": "T580",
+      "archive_sha256": "1c4b59672c0c652cac6ae7fafabc1ff1539c41a2f899ed5df31abf3d33a2ea99",
+      "archive_bytes": 7419300,
+      "files_matched_to_public_checkout": 24,
+      "scoped_freeze": "f1959612fc95775615c83f43a26a5e690db0a5ba",
+      "scoped_score": "d72f51ed33c3776be1c7962cb83a9d9aec3aec3a",
+      "scoped_commits": 2,
+      "zip_replay": "passed unchanged",
+      "history_replay": "passed clean",
+      "recipe": [
+        "replay.py"
+      ],
+      "common_replay_output": "PASS calibration.json\nPASS forecasts.json\nPASS raw.json\nPASS ledger-audit.json\nPASS score.json\nPASS phase-readings.json\nPASS figure.svg (byte-identical)\nPASS ledger.npz (byte-identical 7,680,000 issue records)"
+    },
+    {
+      "lane_id": "LAW-0019",
+      "canonical_id": "T581",
+      "archive_sha256": "2cc08c3d2f5a1b13c665066874b07844db6681fe838b11b08e1fc1e0485d49a7",
+      "archive_bytes": 64503,
+      "files_matched_to_public_checkout": 21,
+      "scoped_freeze": "a0b396d75c5c00bb9a7a891507566c1b426dd674",
+      "scoped_score": "6eacd497206d0fee910d6683d548b05a16d2f4a3",
+      "scoped_commits": 2,
+      "zip_replay": "passed unchanged",
+      "history_replay": "passed clean",
+      "recipe": [
+        "sh",
+        "replay.sh"
+      ],
+      "common_replay_output": "protocol.md: OK\nsource.md: OK\nsource/extract_table.py: OK\nsource/extraction-audit.json: OK\nsource/table2.csv: OK\nsplit_source.py: OK\ncalibration.csv: OK\nacquisition.csv: OK\npredict.py: OK\nforecasts.json: OK\nevaluate_field_up.py: OK\nfigure.py: OK\nreplay.sh: OK\nenvironment.txt: OK"
+    }
+  ]
+}
