@@ -1,0 +1,32 @@
+{
+ "commissioning_seed": "22cc0d79ff3def342e6536f9ceb1d746a6428ade479e747f62121f28e3d4ca64",
+ "rehearsal": null,
+ "salt": "267bb5b17962cfa90799048a148d78e71f3e32827ebec1dc176f1e9d9831fa23",
+ "schema": "LAW-0026-v2-sealed-instrument",
+ "standards_z": {
+  "analyzer_zero_rad": 2.3176434943698982,
+  "apex_scale": 1.6875019453853581,
+  "calorimeter_scale": 1.3248939350179225,
+  "drive_frequency_scale": 1.234510585201057,
+  "fifth_coherence": 1.3328684320342352,
+  "fifth_efficiency": -0.621059424889419,
+  "fifth_timing_sd_s": -1.2675926744342783,
+  "fifth_zero_s": 0.8079923489437413,
+  "gradient_scale": -1.2552982341630432,
+  "ruler_efficiency": 0.8008410920003343,
+  "ruler_read_sd_m": 0.9208090024716118,
+  "ruler_zero_m": 0.8098460699526002,
+  "sixth_coherence": -0.6613651081579796,
+  "sixth_efficiency": 0.001899886457683612,
+  "sixth_timing_sd_s": -0.4272451756300625,
+  "sixth_zero_s": 1.381671026042655,
+  "spin_efficiency": -0.5138150619227947,
+  "visibility": -1.7749468985354917
+ },
+ "twin_fraction": 0.1,
+ "weights": {
+  "A": 0.3166884067919459,
+  "B": 0.34317045650526573,
+  "C": 0.3401411367027884
+ }
+}

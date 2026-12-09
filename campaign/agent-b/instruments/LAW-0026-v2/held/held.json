@@ -1,0 +1,126 @@
+{
+ "forecast_commit": "896143f6fbfee6456243b44df4ae40dfd75ae01a",
+ "primary": {
+  "issued": 100000,
+  "joint_counts": {
+   "early_early": 31847,
+   "early_late": 32423,
+   "early_missing": 1945,
+   "late_early": 294,
+   "late_late": 29423,
+   "late_missing": 966,
+   "missing_early": 1016,
+   "missing_late": 1999,
+   "missing_missing": 87
+  },
+  "reset_joint_code": {
+   "calorimeter_kBT_per_issue": 1.3601959079400716,
+   "calorimeter_read_sd": 0.0025,
+   "code_length_bits": 196102,
+   "issued": 100000
+  },
+  "ruler": {
+   "above": 0,
+   "below": 0,
+   "in_gate": 99624,
+   "issued": 100000,
+   "mean_m": 2.951854041470893,
+   "missing": 376,
+   "sample_sd_m": 0.001556118833061472
+  },
+  "spin_minus": {
+   "early_early": 17550,
+   "early_late": 18445,
+   "early_missing": 1089,
+   "late_early": 158,
+   "late_late": 15528,
+   "late_missing": 505,
+   "missing_early": 560,
+   "missing_late": 1072,
+   "missing_missing": 46
+  },
+  "spin_missing": {
+   "early_early": 630,
+   "early_late": 676,
+   "early_missing": 40,
+   "late_early": 2,
+   "late_late": 593,
+   "late_missing": 21,
+   "missing_early": 15,
+   "missing_late": 46,
+   "missing_missing": 3
+  },
+  "spin_plus": {
+   "early_early": 13667,
+   "early_late": 13302,
+   "early_missing": 816,
+   "late_early": 134,
+   "late_late": 13302,
+   "late_missing": 440,
+   "missing_early": 441,
+   "missing_late": 881,
+   "missing_missing": 38
+  }
+ },
+ "reset_separate_codes": {
+  "calorimeter_kBT_per_issue": 1.5041221421586866,
+  "calorimeter_read_sd": 0.0025,
+  "code_length_bits": 86635,
+  "issued": 40000,
+  "joint_counts": {
+   "early_early": 12624,
+   "early_late": 12823,
+   "early_missing": 842,
+   "late_early": 126,
+   "late_late": 12048,
+   "late_missing": 352,
+   "missing_early": 343,
+   "missing_late": 803,
+   "missing_missing": 39
+  }
+ },
+ "ruler_control": {
+  "above": 0,
+  "below": 0,
+  "in_gate": 39847,
+  "issued": 40000,
+  "mean_m": 2.9518589210489576,
+  "missing": 153,
+  "sample_sd_m": 0.0015514161617133351
+ },
+ "spin_controls": {
+  "coil_off_x": {
+   "issued": 30000,
+   "minus": 1703,
+   "missing": 665,
+   "plus": 27632
+  },
+  "coil_off_y": {
+   "issued": 30000,
+   "minus": 14649,
+   "missing": 614,
+   "plus": 14737
+  },
+  "fundamental_y": {
+   "issued": 30000,
+   "minus": 14830,
+   "missing": 620,
+   "plus": 14550
+  },
+  "second_harmonic_x": {
+   "issued": 30000,
+   "minus": 2465,
+   "missing": 575,
+   "plus": 26960
+  },
+  "second_harmonic_y": {
+   "issued": 30000,
+   "minus": 14662,
+   "missing": 589,
+   "plus": 14749
+  }
+ },
+ "status": "held; one issue only",
+ "study": "LAW-0026 v2",
+ "total_issued": 330000
+}

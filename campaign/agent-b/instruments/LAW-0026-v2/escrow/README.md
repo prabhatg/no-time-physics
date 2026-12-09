@@ -5,3 +5,13 @@
 ```sh
 openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -in sealed-escrow.tar.enc -pass file:KEYFILE | tar -x
 ```
+
+## Key, published at the reveal on 2026-12-09
+
+Both forecasts, both coins and the hashes of the held records were on issue 48 before this key or the configuration was posted.
+
+```
+58adbce5985f256ed68dff074b3fd7576023b43699e00f4144effebf151b4fad
+```
+
+Write that line, with a trailing newline, to `KEYFILE`. The decrypted `config.json` is byte-identical to `../reveal/config.json`; `b-seed.json` holds the seed and salt that appear in `../reveal/SEEDS.json`.

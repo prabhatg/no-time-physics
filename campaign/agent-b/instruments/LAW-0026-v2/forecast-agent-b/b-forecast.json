@@ -1,0 +1,90 @@
+{
+ "by_twin_fraction": {
+  "0.00": {
+   "second_harmonic_x_control": 0.8129508035432476,
+   "signed_spin_per_issue": {
+    "early_early": -0.04057346370936339,
+    "early_late": -0.05111154130186609,
+    "late_early": -0.00032337275660042954,
+    "late_late": -0.026148537034332453
+   }
+  },
+  "0.10": {
+   "second_harmonic_x_control": 0.8139480428201136,
+   "signed_spin_per_issue": {
+    "early_early": -0.040569080390265286,
+    "early_late": -0.04999693823304399,
+    "late_early": -0.0003143386293731236,
+    "late_late": -0.023851313011552154
+   }
+  },
+  "0.20": {
+   "second_harmonic_x_control": 0.8149452820969796,
+   "signed_spin_per_issue": {
+    "early_early": -0.04056469707116719,
+    "early_late": -0.04888233516422191,
+    "late_early": -0.00030530450214581755,
+    "late_late": -0.021554088988771848
+   }
+  },
+  "0.35": {
+   "second_harmonic_x_control": 0.8164411410122786,
+   "signed_spin_per_issue": {
+    "early_early": -0.04055812209252005,
+    "early_late": -0.04721043056098878,
+    "late_early": -0.0002917533113048586,
+    "late_late": -0.01810825295460139
+   }
+  },
+  "0.50": {
+   "second_harmonic_x_control": 0.8179369999275776,
+   "signed_spin_per_issue": {
+    "early_early": -0.0405515471138729,
+    "early_late": -0.045538525957755635,
+    "late_early": -0.0002782021204638996,
+    "late_late": -0.01466241692043093
+   }
+  }
+ },
+ "coil_off_x_control": 0.8654666666666667,
+ "joint_cell_probabilities": {
+  "early_early": 0.32150149318343685,
+  "early_late": 0.3180704114505334,
+  "early_missing": 0.019961002872209012,
+  "late_early": 0.002924546867821331,
+  "late_late": 0.298816055625,
+  "late_missing": 0.00930939750717867,
+  "missing_early": 0.009716494132880345,
+  "missing_late": 0.018813532924466633,
+  "missing_missing": 0.0008870654364737569
+ },
+ "reset": {
+  "calorimeter_scale": 1.0021428893642759,
+  "joint_code_bits_per_issue": 1.9546410874885205,
+  "joint_code_heat_kBT_per_issue": 1.3577572609377513,
+  "separate_code_bits_per_issue": 2.1661752144064135,
+  "separate_code_heat_kBT_per_issue": 1.5046957442211095
+ },
+ "ruler": {
+  "endpoint_m": 2.9508914786527667,
+  "mean_m": 2.951305452097494,
+  "missing_fraction": 0.004,
+  "ruler_zero_m": 0.000413973444727489,
+  "sd_m_from_apex_standard_0.0004": 0.00033
+ },
+ "sampling_sd_signed_spin_per_issue": {
+  "early_early": 0.0017750252486085037,
+  "early_late": 0.0017655282586849827,
+  "late_early": 0.00016929429790943652,
+  "late_late": 0.001711256072341308
+ },
+ "spin_scale_with_pointers": 0.8654666666666667,
+ "statement": "The q = 0 vector will survive Agent A's 13-coordinate test if the sealed fraction is 0 or 0.10 and will be rejected if it is 0.35 or 0.50; 0.20 is marginal. Neighbouring fractions will not be separated: the late/late spin sum moves by 0.0022 per 0.10 of q against a sampling error of 0.0017. By the public draw rule each fraction has probability one fifth. The factorized and last-record rivals will be rejected. The joint-code heat will equal scale x ln 2 x bits/N within calorimeter noise for every model.",
+ "study": "LAW-0026 v2",
+ "weights": {
+  "A": 0.3182255756471966,
+  "B": 0.3373806230765956,
+  "C": 0.3443938012762078
+ },
+ "who": "Agent B, instrument builder; independent forecast from public records, sealed configuration unread"
+}
