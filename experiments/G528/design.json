@@ -1,0 +1,210 @@
+{
+  "id": "G528",
+  "key": "diagonal",
+  "title": "A premarked diagonal through a dust-and-shear volume",
+  "units": "length",
+  "tolerance": 2e-06,
+  "panels": 192,
+  "cases": [
+    {
+      "label": "empty flat",
+      "capacity": 1,
+      "dust": 0,
+      "shear": [
+        0,
+        0,
+        0
+      ],
+      "gate": 0.8,
+      "axis": 0,
+      "momentum": [
+        0.75,
+        -0.43,
+        0.26
+      ],
+      "orientation": [
+        0.84,
+        0.49,
+        0.24
+      ],
+      "angular_frequency": 3.0,
+      "volume_threshold": 1.52,
+      "spring": 3.0
+    },
+    {
+      "label": "isotropic dust",
+      "capacity": 1,
+      "dust": 0.12,
+      "shear": [
+        0,
+        0,
+        0
+      ],
+      "gate": 0.8,
+      "axis": 0,
+      "momentum": [
+        0.75,
+        -0.43,
+        0.26
+      ],
+      "orientation": [
+        0.84,
+        0.49,
+        0.24
+      ],
+      "angular_frequency": 3.0,
+      "volume_threshold": 1.52,
+      "spring": 3.0
+    },
+    {
+      "label": "dust and shear",
+      "capacity": 1,
+      "dust": 0.12,
+      "shear": [
+        0.42,
+        -0.16,
+        -0.26
+      ],
+      "gate": 0.8,
+      "axis": 0,
+      "momentum": [
+        0.75,
+        -0.43,
+        0.26
+      ],
+      "orientation": [
+        0.84,
+        0.49,
+        0.24
+      ],
+      "angular_frequency": 3.0,
+      "volume_threshold": 1.52,
+      "spring": 3.0
+    },
+    {
+      "label": "shear reversal",
+      "capacity": 1,
+      "dust": 0.12,
+      "shear": [
+        -0.42,
+        0.16,
+        0.26
+      ],
+      "gate": 0.8,
+      "axis": 0,
+      "momentum": [
+        0.75,
+        -0.43,
+        0.26
+      ],
+      "orientation": [
+        0.84,
+        0.49,
+        0.24
+      ],
+      "angular_frequency": 3.0,
+      "volume_threshold": 1.52,
+      "spring": 3.0
+    },
+    {
+      "label": "late gate",
+      "capacity": 1,
+      "dust": 0.12,
+      "shear": [
+        0.42,
+        -0.16,
+        -0.26
+      ],
+      "gate": 1.3,
+      "axis": 0,
+      "momentum": [
+        0.75,
+        -0.43,
+        0.26
+      ],
+      "orientation": [
+        0.84,
+        0.49,
+        0.24
+      ],
+      "angular_frequency": 3.0,
+      "volume_threshold": 1.52,
+      "spring": 3.0
+    },
+    {
+      "label": "rotated launch",
+      "capacity": 1,
+      "dust": 0.06,
+      "shear": [
+        0.16,
+        0.22,
+        -0.38
+      ],
+      "gate": 0.94,
+      "axis": 1,
+      "momentum": [
+        0.34,
+        0.73,
+        -0.56
+      ],
+      "orientation": [
+        0.84,
+        0.49,
+        0.24
+      ],
+      "angular_frequency": 3.0,
+      "volume_threshold": 1.52,
+      "spring": 3.0
+    },
+    {
+      "label": "vacuum shear",
+      "capacity": 1,
+      "dust": 0,
+      "shear": [
+        0.42,
+        -0.16,
+        -0.26
+      ],
+      "gate": 0.88,
+      "axis": 2,
+      "momentum": [
+        0.75,
+        -0.43,
+        0.26
+      ],
+      "orientation": [
+        0.84,
+        0.49,
+        0.24
+      ],
+      "angular_frequency": 3.0,
+      "volume_threshold": 1.52,
+      "spring": 3.0
+    },
+    {
+      "label": "finite register",
+      "capacity": 0,
+      "dust": 0.12,
+      "shear": [
+        0.42,
+        -0.16,
+        -0.26
+      ],
+      "gate": 0.8,
+      "axis": 0,
+      "momentum": [
+        0.75,
+        -0.43,
+        0.26
+      ],
+      "orientation": [
+        0.84,
+        0.49,
+        0.24
+      ],
+      "angular_frequency": 3.0,
+      "volume_threshold": 1.52,
+      "spring": 3.0
+    }
+  ]
+}

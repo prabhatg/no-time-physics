@@ -1,4 +1,4 @@
-# Physics areas through B175
+# Physics areas through B176
 
 Each linked study identifies the event rule, arguments available to the instrument, signed results and physical assumptions.
 
@@ -52,5 +52,7 @@ Each linked study identifies the event rule, arguments available to the instrume
 | [B174](B174.md) | Operational distance and density | Final radial mark span at the later gate is smaller by 0.0710952, with an independently weighed shell density change | Initial shell marks and annulus rest mass | Comoving simultaneity, areal radius, spherical volume law, dust conservation | Equal total mass leaves a 0.0067233 length error for the uniform-profile rival. |
 | [B175](B175.md) | Strong-field gravity and astrophysical clocks | Proper shell and distant photon arrival clocks depend on self-binding and shell motion | Initial proper radial velocity, circumference radius and shell rest mass | Thin-shell junction with flat interior and external Schwarzschild solution, geometric units, ideal clocks | Rival retaining only the Newtonian half-self force and dropping ADM binding misses the external clock by 0.0267203. |
 | [B175](B175.md) | Gravitational mass and distance | The initial shell ADM is 0.02057143 mass units below interior kinetic plus rest energy in the large-shell witness; at fixed age the marked circumference also tests the acceleration | Orbit-calibrated exterior mass and circumference marks | Vacuum constraints, no escaping flux, static exterior detector, pressureless dust shell | Unbound mass sum fails; the required outward kick to reach an outer radius also departs from the Newtonian threshold. |
+| [B176](B176.md) | Cosmology and clock transport | In dust plus shear the late signed beam quadrature rejects an energy reservoir that redilutes as dust, with rival error +0.010348 | Initial dust-density scale, shear tensor and initial principal expansion rates | Bianchi I Hamiltonian constraint, flat spatial slices, proper time, fixed wavevectors and phase convention | Equal initial rates and total expansion energy do not fix the later clock signal if the shear dilution law is wrong. |
+| [B176](B176.md) | Many-body probes and cosmological distance | A spring transduces the directional tide into a marked displacement; the diagonal span differs from the dustlike-shear prediction by 0.025043 at the late gate | Initial length registry, orientation and k/m | Co-moving simultaneous leaves and local linear tidal detector; backreaction of the probe is omitted | The rival's vacuum-shear spring error is +0.00334234 length units; the flat trigger never reaches the density threshold. |
 
 [B138–B157 synthesis](B138-B157-synthesis.md) · [Previous evidence](evidence_B157.md) · [Previous sector results](physics-areas_B157.md)

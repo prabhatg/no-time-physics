@@ -1,0 +1,9 @@
+case,candidate,rival,status,measured,signed_candidate,signed_rival,refinement,evaluator_record
+empty flat,0.0,0.0,returned,0.0,0.0,0.0,0.0,"{""analyzer"": ""sine quadrature"", ""angular_frequency"": 3.0}"
+isotropic dust,0.0,0.0,returned,0.0,0.0,0.0,0.0,"{""analyzer"": ""sine quadrature"", ""angular_frequency"": 3.0}"
+dust and shear,-0.33549380272500257,-0.33221531217209666,returned,-0.3354938016903542,-1.0346483669820827e-09,0.0032784895182575435,-1.6255996548864005e-11,"{""analyzer"": ""sine quadrature"", ""angular_frequency"": 3.0}"
+shear reversal,0.36852173705891555,0.36468031847412274,returned,0.36852173483996314,2.2189524107041336e-09,-0.0038414163658404,-1.266781124442673e-11,"{""analyzer"": ""sine quadrature"", ""angular_frequency"": 3.0}"
+late gate,-0.6601086323999358,-0.6497606688321663,returned,-0.6601086198975903,-1.2502345492215738e-08,0.010347951065423966,-9.830003477873106e-11,"{""analyzer"": ""sine quadrature"", ""angular_frequency"": 3.0}"
+rotated launch,-0.5273632996947154,-0.5212425459979668,returned,-0.5273632975871207,-2.1075946543547275e-09,0.006120751589153928,9.885869900472244e-12,"{""analyzer"": ""sine quadrature"", ""angular_frequency"": 3.0}"
+vacuum shear,0.5551808608251988,0.5471048562501681,returned,0.555180860538785,2.864137815805634e-10,-0.008076004288616878,6.1631810766016315e-12,"{""analyzer"": ""sine quadrature"", ""angular_frequency"": 3.0}"
+finite register,-0.33549380272500257,-0.33221531217209666,exhausted,,,,,{}

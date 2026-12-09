@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**B175 · Self-binding and photon transfer from a massive moving shell.** New studies cover T420–T464 and G483–G527. [Current evidence and downloads](docs/evidence.md) · [Theory](docs/theory-after-B175.md) · [Results by area](docs/physics-areas.md)
+**B176 · Dust backreaction on directional expansion and operational instruments.** New studies cover T420–T467 and G483–G529. [Current evidence and downloads](docs/evidence.md) · [Theory](docs/theory-after-B176.md) · [Results by area](docs/physics-areas.md)
 
 [Download B138–B157, including all 100 original archives](project/B138-B157-originals.zip) · [Published SHA-256 and replay receipts](docs/B138-B157-verification.md) · [What changed in the theory](docs/B138-B157-synthesis.md)
 
