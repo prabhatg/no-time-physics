@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**B144 · 35 experiments since B137, through T387 and G449.** The latest five original ZIPs passed their local clean replays. Download verification follows publication.
+**B144 · 35 experiments since B137, through T387 and G449.** All five original ZIPs for the latest batch were fetched at their published commit, verified by SHA-256 and replayed from clean extractions.
 
 [Latest findings and original downloads](B144.md) · [Theory and next test](theory-after-B144.md) · [Calibration and assumptions by area](physics-areas_B144.md)
 
@@ -8,7 +8,7 @@ B118–B136 have 95 replayed original archives. B137 has five independent recalc
 
 | Batch | Tested observable or comparison | Reproduction |
 |---|---|---|
-| [B144](B144.md) | A central acceleration calibration under held-out tidal curvature | [Theory](theory-after-B144.md) · [SHA-256](B144_checksums.sha256) · [Local replays](replay/B144-local.jsonl) |
+| [B144](B144.md) | A central acceleration calibration under held-out tidal curvature | [Theory](theory-after-B144.md) · [SHA-256](B144_checksums.sha256) · [Downloaded replays](replay/B144.jsonl) |
 | [B143](B143.md) | Clock extent, local support and a pressure-loaded ruler in an accelerated frame | [Theory](theory-after-B143.md) · [SHA-256](B143_checksums.sha256) · [Downloaded replays](replay/B143.jsonl) |
 | [B142](B142.md) | Finite-packet interference, ordering and capture | [Theory](theory-after-B142.md) · [SHA-256](B142_checksums.sha256) · [Downloaded replays](replay/B142.jsonl) |
 | [B141](B141.md) | Microscopic phase and marked transport on a reversible lattice | [Theory](theory-after-B141.md) · [SHA-256](B141_checksums.sha256) · [Downloaded replays](replay/B141.jsonl) |
