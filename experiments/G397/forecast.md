@@ -1,0 +1,3 @@
+# Prediction for G397
+
+The clamp from the second event applies F=0.60 tanh(J2) to a benchtop unit rod of stiffness 7, density 1.12 and baseline acoustic tension 1.8. Compare a force-aware transit conversion and fixed unloaded conversion to an independent static equilibrium reading. Clamp holds F in a separate apparatus; accounting for stored elastic energy does not imply the clamp energy came from the traveler. Freeze the numerical cases in forecast.csv before invoking the independent evaluator. The candidate is expected to pass the individual 0.01 length units threshold on every returned path; the rival is expected to fail it on one or more. All failed cases and nulls retain their original score.

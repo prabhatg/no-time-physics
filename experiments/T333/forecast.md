@@ -1,0 +1,3 @@
+# Prediction for T333
+
+Fine comb pitch 1/1024; the coarse alternative has pitch 1/8. Require all returned paths within 0.01 on the fine estimate. A finite-window discrepancy is permitted and counted. The clock uses local front counts per inertial leg and sums pitch times sqrt(Nleft Nright). Matter benchmark is a scalar phase clock with calibrated angular frequency 0.74 rad per proper-time unit, with phase unwrapped by a reversible cycle register. Freeze the numerical cases in forecast.csv before invoking the independent evaluator. The candidate is expected to pass the individual 0.01 proper-time units threshold on every returned path; the rival is expected to fail it on one or more. All failed cases and nulls retain their original score.
