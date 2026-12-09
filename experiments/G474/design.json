@@ -1,0 +1,143 @@
+{
+  "batch": 154,
+  "cases": [
+    {
+      "calibration": {
+        "baseline": 1.0,
+        "differential_acceleration": 0.36
+      },
+      "drift": 0.84,
+      "label": "zero",
+      "marker": [
+        0.7,
+        -0.34
+      ],
+      "pulses": [
+        [
+          0,
+          0,
+          0.63
+        ]
+      ]
+    },
+    {
+      "calibration": {
+        "baseline": 1.0,
+        "differential_acceleration": 0.36
+      },
+      "drift": 0.84,
+      "label": "aligned",
+      "marker": [
+        0.7,
+        -0.34
+      ],
+      "pulses": [
+        [
+          0,
+          1,
+          0.63
+        ]
+      ]
+    },
+    {
+      "calibration": {
+        "baseline": 1.0,
+        "differential_acceleration": 0.36
+      },
+      "drift": 0.84,
+      "label": "cross",
+      "marker": [
+        0.7,
+        -0.34
+      ],
+      "pulses": [
+        [
+          0.7853981633974483,
+          1,
+          0.63
+        ]
+      ]
+    },
+    {
+      "calibration": {
+        "baseline": 1.0,
+        "differential_acceleration": 0.36
+      },
+      "drift": 0.84,
+      "label": "reversed sign",
+      "marker": [
+        0.7,
+        -0.34
+      ],
+      "pulses": [
+        [
+          0.7853981633974483,
+          -1,
+          0.63
+        ]
+      ]
+    },
+    {
+      "calibration": {
+        "baseline": 1.0,
+        "differential_acceleration": 0.36
+      },
+      "drift": 0.84,
+      "label": "mixed",
+      "marker": [
+        0.7,
+        -0.34
+      ],
+      "pulses": [
+        [
+          0.63,
+          0.75,
+          0.83
+        ]
+      ]
+    },
+    {
+      "calibration": {
+        "baseline": 1.0,
+        "differential_acceleration": 0.36
+      },
+      "drift": 0.84,
+      "label": "long weak",
+      "marker": [
+        0.7,
+        -0.34
+      ],
+      "pulses": [
+        [
+          -0.44,
+          0.45,
+          1.13
+        ]
+      ]
+    },
+    {
+      "calibration": {
+        "baseline": 1.0,
+        "differential_acceleration": 0.36
+      },
+      "drift": 0.84,
+      "label": "tilted mark",
+      "marker": [
+        -0.33,
+        0.81
+      ],
+      "pulses": [
+        [
+          0.55,
+          1.2,
+          0.47
+        ]
+      ]
+    }
+  ],
+  "id": "G474",
+  "key": "kick",
+  "title": "Cross-axis velocity memory in an initially stationary detector",
+  "tolerance": 2e-08,
+  "units": "screen length / u"
+}

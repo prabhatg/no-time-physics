@@ -1,4 +1,4 @@
-# Physics areas through B153
+# Physics areas through B154
 
 The entries describe conditional deductions and simulated measurements. Each linked batch names its observable, admissible instruments, conditions for failure and data sources. The cross-sector program tests whether the same local interaction supplies multiple instrument readings.
 
@@ -45,5 +45,7 @@ The entries describe conditional deductions and simulated measurements. Each lin
 | [B153](B153.md) | Emergent time and statistical mechanics | Silent fraction 0.262940782 at fixed mobility versus 0.127880964 at renewed mobility | One-contact openings and each tagged mobility | Two hidden mobility classes, independent reference contacts | Renewal fails multi-contact histories; persistence survives |
 | [B153](B153.md) | Condensed matter and material distance | Neighbor-revisit span 4.324849114 marks; unloaded equilibrium span remains degenerate | Independent strain ruler and one-contact response | Ordered chain, load pulse and hidden mobility | Renewed mobility misses driven tip by +0.018669462 |
 | [B153](B153.md) | Quantum probe and measurement | Neighbor-revisit Ramsey contrast 0.135889570 and jitter ledger exhaustion 0.503595628 | Phase per transformed cell and single-contact mobility | Specified Ramsey readout and one-write logger | Renewed mobility fails both; no inference of an action scale |
+| [B154](B154.md) | Gravity and astrophysics | Wave-induced signed frequency shift of an oblique pulse train and y-velocity memory | Incoming plus-mode differential acceleration per marked unit arm | Brinkmann vacuum metric, geodesics, c=1, null-coordinate scale and initial rest | Plus-only projection fails oblique clocks and transverse markers. Both rules pass the co-propagating null train. |
+| [B154](B154.md) | Relativity and distance | Change of the transverse marker span at wave exit | Incoming screen length standard | Projected separation and registry at fixed null coordinate u | One-polarization rival misses up to 0.0509061 screen lengths. |
 
 [Earlier physics-area ledger through B137](physics-areas_B137.md) · [Historical provenance](B137-publication-recovery.md)
