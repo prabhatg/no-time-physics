@@ -1,0 +1,6 @@
+case,role,channel,observed,candidate,rival,tolerance,candidate_pass,rival_pass
+disabled phase,control,same-issue covariance,0.0,0.0,0.0,0.012,True,True
+disabled click,control,same-issue covariance,0.0,1.3988212020992972e-13,0.0,0.012,True,True
+slow Ramsey,held out,same-issue covariance,0.06943229234375004,0.06924971800707047,0.0,0.012,True,False
+phase near wrap,held out,same-issue covariance,-0.015246983750000054,-0.015856396021794783,0.0,0.012,True,False
+fast bank,held out,same-issue covariance,0.026006459062499994,0.02590586391431103,0.0,0.012,True,False

@@ -1,0 +1,47 @@
+{
+  "id": "T522",
+  "title": "A stored port tag drives the next probe and changes the terminal recoil",
+  "question": "Can the prior optical tag predict the same-contact port and pointer after a local feedback preparation?",
+  "design": "T521 showed that a reused reference changes the optical marginal while its loss barely moves. A latch now flips the next probe polar direction after every recorded negative optical bit. A missing bit leaves the default spin in place. The open-loop rival preserves source depletion but ignores this detector-controlled preparation. A dark aligned contact probes false-tag feedback.",
+  "interpret": "The recorded optical bit can causally redirect a later material kick.",
+  "limitations": "The feedback transducer, phase reference, conditional preparation, nominal detector error probabilities and local sequencing are supplied. The terminal detector uncertainty includes calibration, while the nominal electronic probabilities used by the feedback prediction are held fixed.",
+  "seed": 124569,
+  "cases": [
+    {
+      "name": "fourth-feedback-contact",
+      "j": 1,
+      "theta": 45,
+      "n": 20000,
+      "depth": 4,
+      "feedback": true,
+      "rival": "open-loop"
+    },
+    {
+      "name": "second-feedback-contact",
+      "j": 1,
+      "theta": 45,
+      "n": 20000,
+      "depth": 2,
+      "feedback": true,
+      "rival": "open-loop"
+    },
+    {
+      "name": "open-control",
+      "j": 1,
+      "theta": 45,
+      "n": 10000,
+      "depth": 3,
+      "feedback": false,
+      "rival": "open-loop"
+    },
+    {
+      "name": "aligned-false-tags",
+      "j": 1,
+      "theta": 0,
+      "n": 10000,
+      "depth": 2,
+      "feedback": true,
+      "rival": "open-loop"
+    }
+  ]
+}

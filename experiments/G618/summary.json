@@ -1,0 +1,10 @@
+{
+  "id": "G618",
+  "title": "A local energy record limits whole-specimen reversal",
+  "kind": "simulation",
+  "assumptions": "All gates are externally sequenced. The apparatus supplies the exchange unitary, dimensionless scattering angles, energy degeneracy, preparation probabilities and projective-meter basis. This sequence does not generate its own propagation times, interaction scale or irreversible thermal law.",
+  "finding": "At both baths marked, joint initial-string return probability was 0.35172783; the candidate predicted 0.35172783 and the rival 1. The candidate met 3/3 held-out channel bounds and the rival 0/3.",
+  "heldout_channel_count": 3,
+  "candidate_pass": 3,
+  "rival_pass": 0
+}

@@ -1,0 +1,21 @@
+# Evidence through B210
+
+This release adds 65 numbered tests through this group to the [B197 evidence record](https://github.com/prabhatg/no-time-physics/blob/95df50e3514fc42ea69f8eae4d9b61759c845ce5/docs/evidence_B197.md). Each group contains five experiments. Each result links to its protocol, forecasts, readings and original archive. The current group has 5 simulations and 0 retrospective comparisons.
+
+| Group | Physics comparison | Experiments | Reproduction |
+|---|---|---|---|
+| [B210](B210.md) | Timing and response interventions after the neutron discrepancy | T550, T551, T552, G613, G614 | [Checksums](B210_checksums.sha256) · [Replays](replay/B210.jsonl) |
+| [B209](B209.md) | Neutron recoil clocks and a failed calibration transfer | T548, T549, G610, G611, G612 | [Checksums](B209_checksums.sha256) · [Replays](replay/B209.jsonl) |
+| [B208](B208.md) | Weak decays at a material readout gate | T545, T546, T547, G608, G609 | [Checksums](B208_checksums.sha256) · [Replays](replay/B208.jsonl) |
+| [B207](B207.md) | Order and readout of finite color contacts | T543, T544, G605, G606, G607 | [Checksums](B207_checksums.sha256) · [Replays](replay/B207.jsonl) |
+| [B206](B206.md) | Charge transfer on an occupied electric link | T540, T541, T542, G603, G604 | [Checksums](B206_checksums.sha256) · [Replays](replay/B206.jsonl) |
+| [B205](B205.md) | Action scale from phase and mechanical recoil | T538, T539, G600, G601, G602 | [Checksums](B205_checksums.sha256) · [Replays](replay/B205.jsonl) |
+| [B204](B204.md) | Atomic readouts of a finite photon reservoir | T535, T536, T537, G598, G599 | [Checksums](B204_checksums.sha256) · [Replays](replay/B204.jsonl) |
+| [B203](B203.md) | Timing, propagation speed and independently surveyed length | T533, T534, G595, G596, G597 | [Checksums](B203_checksums.sha256) · [Replays](replay/B203.jsonl) |
+| [B202](B202.md) | A heated clock and a material witness | T530, T531, T532, G593, G594 | [Checksums](B202_checksums.sha256) · [Replays](replay/B202.jsonl) |
+| [B201](B201.md) | What a return count and final velocity omit | T528, T529, G590, G591, G592 | [Checksums](B201_checksums.sha256) · [Replays](replay/B201.jsonl) |
+| [B200](B200.md) | Two co-moving clocks at a light return | T525, T526, T527, G588, G589 | [Checksums](B200_checksums.sha256) · [Replays](replay/B200.jsonl) |
+| [B199](B199.md) | What survives source reuse | T523, T524, G585, G586, G587 | [Checksums](B199_checksums.sha256) · [Replays](replay/B199.jsonl) |
+| [B198](B198.md) | A finite source at the two clock ports | T520, T521, T522, G583, G584 | [Checksums](B198_checksums.sha256) · [Replays](replay/B198.jsonl) |
+
+Earlier history and provenance remain addressable through the [previous cumulative index](https://github.com/prabhatg/no-time-physics/blob/95df50e3514fc42ea69f8eae4d9b61759c845ce5/docs/evidence_B197.md). The earlier B137 record still identifies five outstanding original archives and scoped histories.

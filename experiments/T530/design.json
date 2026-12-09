@@ -1,0 +1,184 @@
+{
+  "assumptions": "The first three groups use 1+1 flat Minkowski propagation in the inertial simulator, c=1, and programmed Born-rigid accelerating segments terminated by the rear return. The two mirror worldlines and instantaneous coordinated changes in support acceleration are supplied. An optical receiver or stage sees local colors, events or marks. It cannot inspect an inertial trajectory. A fixed optical history no longer determines the heated clock. The simulated reservoir law and thermal susceptibility are decisive.",
+  "batch": 202,
+  "cases": [
+    {
+      "apparatus": {
+        "doses": [
+          0.0,
+          0.0
+        ],
+        "g": [
+          0.0,
+          0.0
+        ],
+        "gate_phase": 1.72,
+        "length": 1.0
+      },
+      "name": "cold twin",
+      "reader": {
+        "colors": [
+          1.0,
+          1.0
+        ],
+        "doses": [
+          0.0,
+          0.0
+        ],
+        "gate_phase": 1.72,
+        "length": 1.0
+      },
+      "role": "control"
+    },
+    {
+      "apparatus": {
+        "doses": [
+          0.7
+        ],
+        "g": [
+          0.0
+        ],
+        "gate_phase": 1.72,
+        "length": 1.0
+      },
+      "name": "single deposit",
+      "reader": {
+        "colors": [
+          1.0
+        ],
+        "doses": [
+          0.7
+        ],
+        "gate_phase": 1.72,
+        "length": 1.0
+      },
+      "role": "control"
+    },
+    {
+      "apparatus": {
+        "doses": [
+          1.4,
+          0.05
+        ],
+        "g": [
+          0.4,
+          -0.25
+        ],
+        "gate_phase": 1.72,
+        "length": 1.0
+      },
+      "name": "early heating",
+      "reader": {
+        "colors": [
+          0.7142857142857143,
+          1.3333333333333333
+        ],
+        "doses": [
+          1.4,
+          0.05
+        ],
+        "gate_phase": 1.72,
+        "length": 1.0
+      },
+      "role": "held out"
+    },
+    {
+      "apparatus": {
+        "doses": [
+          0.05,
+          1.4
+        ],
+        "g": [
+          0.4,
+          -0.25
+        ],
+        "gate_phase": 1.72,
+        "length": 1.0
+      },
+      "name": "late heating",
+      "reader": {
+        "colors": [
+          0.7142857142857143,
+          1.3333333333333333
+        ],
+        "doses": [
+          0.05,
+          1.4
+        ],
+        "gate_phase": 1.72,
+        "length": 1.0
+      },
+      "role": "held out"
+    },
+    {
+      "apparatus": {
+        "doses": [
+          1.0,
+          1.0
+        ],
+        "g": [
+          0.25,
+          0.25
+        ],
+        "gate_phase": 1.72,
+        "length": 1.0
+      },
+      "name": "double hot",
+      "reader": {
+        "colors": [
+          0.8,
+          0.8
+        ],
+        "doses": [
+          1.0,
+          1.0
+        ],
+        "gate_phase": 1.72,
+        "length": 1.0
+      },
+      "role": "held out"
+    },
+    {
+      "apparatus": {
+        "doses": [
+          0.15,
+          0.0
+        ],
+        "g": [
+          0.4,
+          -0.25
+        ],
+        "gate_phase": 1.72,
+        "length": 1.0
+      },
+      "name": "low dose",
+      "reader": {
+        "colors": [
+          0.7142857142857143,
+          1.3333333333333333
+        ],
+        "doses": [
+          0.15,
+          0.0
+        ],
+        "gate_phase": 1.72,
+        "length": 1.0
+      },
+      "role": "held out"
+    }
+  ],
+  "focus": "early heating",
+  "id": "T530",
+  "interpretation": "A fixed optical history no longer determines the heated clock. The simulated reservoir law and thermal susceptibility are decisive.",
+  "labels": [
+    "heated Ramsey X",
+    "shielded survival fraction"
+  ],
+  "mode": "warm",
+  "seed": 29886,
+  "title": "Heat retained at successive contacts splits two clocks",
+  "tol": [
+    2e-07,
+    0.009
+  ]
+}

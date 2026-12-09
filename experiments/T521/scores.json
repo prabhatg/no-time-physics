@@ -1,0 +1,178 @@
+[
+  {
+    "case": "second-use",
+    "observable": "port",
+    "observed": 0.11223524166764764,
+    "se": 0.0023715718508459534,
+    "candidate": 0.11297231598867288,
+    "rival": 0.0976310729378175,
+    "tolerance": 0.009486287403383814,
+    "candidate_within": true,
+    "rival_within": false
+  },
+  {
+    "case": "second-use",
+    "observable": "loss",
+    "observed": 0.06506214313039302,
+    "se": 0.0019704278395818713,
+    "candidate": 0.06508738195854501,
+    "rival": 0.06508738195854501,
+    "tolerance": 0.007881711358327485,
+    "candidate_within": true,
+    "rival_within": true
+  },
+  {
+    "case": "second-use",
+    "observable": "both",
+    "observed": 0.03211758639615137,
+    "se": 0.001300993911920211,
+    "candidate": 0.032543690979272503,
+    "rival": 0.032543690979272503,
+    "tolerance": 0.005203975647680844,
+    "candidate_within": true,
+    "rival_within": true
+  },
+  {
+    "case": "second-use",
+    "observable": "cov",
+    "observed": 0.02481532103849663,
+    "se": 0.0011185778249425658,
+    "candidate": 0.02519061869777631,
+    "rival": 0.026189140043946207,
+    "tolerance": 0.004474311299770263,
+    "candidate_within": true,
+    "rival_within": true
+  },
+  {
+    "case": "fresh-control",
+    "observable": "port",
+    "observed": 0.09713156348035532,
+    "se": 0.0035629516992453933,
+    "candidate": 0.0976310729378175,
+    "rival": 0.0976310729378175,
+    "tolerance": 0.014251806796981573,
+    "candidate_within": true,
+    "rival_within": true
+  },
+  {
+    "case": "fresh-control",
+    "observable": "loss",
+    "observed": 0.060605754066670244,
+    "se": 0.0029430757218380454,
+    "candidate": 0.06508738195854501,
+    "rival": 0.06508738195854501,
+    "tolerance": 0.011772302887352181,
+    "candidate_within": true,
+    "rival_within": true
+  },
+  {
+    "case": "fresh-control",
+    "observable": "both",
+    "observed": 0.02883725082503596,
+    "se": 0.0020153426581229618,
+    "candidate": 0.032543690979272503,
+    "rival": 0.032543690979272503,
+    "tolerance": 0.008061370632491847,
+    "candidate_within": true,
+    "rival_within": true
+  },
+  {
+    "case": "fresh-control",
+    "observable": "cov",
+    "observed": 0.022950519176634376,
+    "se": 0.0017431544061673218,
+    "candidate": 0.026189140043946207,
+    "rival": 0.026189140043946207,
+    "tolerance": 0.006972617624669287,
+    "candidate_within": true,
+    "rival_within": true
+  },
+  {
+    "case": "fourth-use",
+    "observable": "port",
+    "observed": 0.12462723836227875,
+    "se": 0.002453272147405334,
+    "candidate": 0.12871696598690302,
+    "rival": 0.0976310729378175,
+    "tolerance": 0.009813088589621335,
+    "candidate_within": true,
+    "rival_within": false
+  },
+  {
+    "case": "fourth-use",
+    "observable": "loss",
+    "observed": 0.06528555503845732,
+    "se": 0.0018534200142002269,
+    "candidate": 0.06450527672934875,
+    "rival": 0.06508738195854501,
+    "tolerance": 0.0074136800568009075,
+    "candidate_within": true,
+    "rival_within": true
+  },
+  {
+    "case": "fourth-use",
+    "observable": "both",
+    "observed": 0.03189409569920836,
+    "se": 0.001294442371299551,
+    "candidate": 0.032252638364674374,
+    "rival": 0.032543690979272503,
+    "tolerance": 0.005177769485198204,
+    "candidate_within": true,
+    "rival_within": true
+  },
+  {
+    "case": "fourth-use",
+    "observable": "cov",
+    "observed": 0.02375773726981687,
+    "se": 0.0011091181289422608,
+    "candidate": 0.023949714853927023,
+    "rival": 0.026189140043946207,
+    "tolerance": 0.004436472515769043,
+    "candidate_within": true,
+    "rival_within": true
+  },
+  {
+    "case": "aligned-train",
+    "observable": "port",
+    "observed": -0.0013791408723418323,
+    "se": 0.0013236337431461538,
+    "candidate": 0.0,
+    "rival": 0.0,
+    "tolerance": 0.005294534972584615,
+    "candidate_within": true,
+    "rival_within": true
+  },
+  {
+    "case": "aligned-train",
+    "observable": "loss",
+    "observed": -0.00023286991628536022,
+    "se": 0.0009720277446602052,
+    "candidate": 0.0,
+    "rival": 0.0,
+    "tolerance": 0.003888110978640821,
+    "candidate_within": true,
+    "rival_within": true
+  },
+  {
+    "case": "aligned-train",
+    "observable": "both",
+    "observed": -5.9425628020545325e-05,
+    "se": 1.3081014105944037e-05,
+    "candidate": 0.0,
+    "rival": 0.0,
+    "tolerance": 0.003,
+    "candidate_within": true,
+    "rival_within": true
+  },
+  {
+    "case": "aligned-train",
+    "observable": "cov",
+    "observed": -5.9746788440033287e-05,
+    "se": 1.2080392786967691e-05,
+    "candidate": 0.0,
+    "rival": 0.0,
+    "tolerance": 0.003,
+    "candidate_within": true,
+    "rival_within": true
+  }
+]

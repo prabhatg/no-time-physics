@@ -1,0 +1,64 @@
+{
+  "first photon": {
+    "issued": 80000,
+    "returned": 80000,
+    "heat_histogram": [
+      [
+        1.0,
+        7995
+      ],
+      [
+        3.0,
+        72005
+      ]
+    ]
+  },
+  "equal gaps": {
+    "issued": 80000,
+    "returned": 80000,
+    "heat_histogram": [
+      [
+        3.0,
+        80000
+      ]
+    ]
+  },
+  "fast blue": {
+    "issued": 80000,
+    "returned": 80000,
+    "heat_histogram": [
+      [
+        5.0,
+        2543
+      ],
+      [
+        7.0,
+        77457
+      ]
+    ]
+  },
+  "fast red": {
+    "issued": 80000,
+    "returned": 80000,
+    "heat_histogram": [
+      [
+        5.0,
+        77425
+      ],
+      [
+        7.0,
+        2575
+      ]
+    ]
+  },
+  "whole specimen": {
+    "issued": 80000,
+    "returned": 80000,
+    "heat_histogram": [
+      [
+        8.0,
+        80000
+      ]
+    ]
+  }
+}

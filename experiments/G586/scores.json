@@ -1,0 +1,134 @@
+[
+  {
+    "case": "wide-pair",
+    "observable": "port",
+    "observed": 0.4012731161783715,
+    "se": 0.0038150412565257797,
+    "candidate": 0.3999999999999999,
+    "rival": 0.4,
+    "tolerance": 0.015260165026103119,
+    "candidate_within": true,
+    "rival_within": true
+  },
+  {
+    "case": "wide-pair",
+    "observable": "loss",
+    "observed": 0.05658913402010986,
+    "se": 0.0018552769474897955,
+    "candidate": 0.05929447639179835,
+    "rival": 0.177883429175395,
+    "tolerance": 0.007421107789959182,
+    "candidate_within": true,
+    "rival_within": false
+  },
+  {
+    "case": "wide-pair",
+    "observable": "both",
+    "observed": 0.027377942301497652,
+    "se": 0.0012622644775641607,
+    "candidate": 0.029647238195899175,
+    "rival": 0.0889417145876975,
+    "tolerance": 0.005049057910256643,
+    "candidate_within": true,
+    "rival_within": false
+  },
+  {
+    "case": "wide-pair",
+    "observable": "cov",
+    "observed": 0.004670244151412671,
+    "se": 0.0008539538835837483,
+    "candidate": 0.005929447639179842,
+    "rival": 0.0177883429175395,
+    "tolerance": 0.0034158155343349933,
+    "candidate_within": true,
+    "rival_within": false
+  },
+  {
+    "case": "narrow-pair",
+    "observable": "port",
+    "observed": 0.4008825827038026,
+    "se": 0.0037529199577004276,
+    "candidate": 0.39999999999999997,
+    "rival": 0.4,
+    "tolerance": 0.01501167983080171,
+    "candidate_within": true,
+    "rival_within": true
+  },
+  {
+    "case": "narrow-pair",
+    "observable": "loss",
+    "observed": 0.14833179951009587,
+    "se": 0.0026511297376538645,
+    "candidate": 0.14823619097949586,
+    "rival": 0.177883429175395,
+    "tolerance": 0.010604518950615458,
+    "candidate_within": true,
+    "rival_within": false
+  },
+  {
+    "case": "narrow-pair",
+    "observable": "both",
+    "observed": 0.07586638986839503,
+    "se": 0.002044966023383969,
+    "candidate": 0.07411809548974793,
+    "rival": 0.0889417145876975,
+    "tolerance": 0.008179864093535875,
+    "candidate_within": true,
+    "rival_within": false
+  },
+  {
+    "case": "narrow-pair",
+    "observable": "cov",
+    "observed": 0.016402754983685153,
+    "se": 0.0013970173194211837,
+    "candidate": 0.014823619097949589,
+    "rival": 0.0177883429175395,
+    "tolerance": 0.005588069277684735,
+    "candidate_within": true,
+    "rival_within": true
+  },
+  {
+    "case": "zero-m",
+    "observable": "port",
+    "observed": 0.4033875209779506,
+    "se": 0.003842178135825824,
+    "candidate": 0.4,
+    "rival": 0.4,
+    "tolerance": 0.015368712543303296,
+    "candidate_within": true,
+    "rival_within": true
+  },
+  {
+    "case": "zero-m",
+    "observable": "loss",
+    "observed": 0.17766272498659094,
+    "se": 0.0026929661855910306,
+    "candidate": 0.177883429175395,
+    "rival": 0.177883429175395,
+    "tolerance": 0.010771864742364122,
+    "candidate_within": true,
+    "rival_within": true
+  },
+  {
+    "case": "zero-m",
+    "observable": "both",
+    "observed": 0.08900118151988552,
+    "se": 0.0020762729317183293,
+    "candidate": 0.0889417145876975,
+    "rival": 0.0889417145876975,
+    "tolerance": 0.008305091726873317,
+    "candidate_within": true,
+    "rival_within": true
+  },
+  {
+    "case": "zero-m",
+    "observable": "cov",
+    "observed": 0.017334255317357203,
+    "se": 0.0014338778583644087,
+    "candidate": 0.0177883429175395,
+    "rival": 0.0177883429175395,
+    "tolerance": 0.005735511433457635,
+    "candidate_within": true,
+    "rival_within": true
+  }
+]

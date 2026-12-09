@@ -1,0 +1,37 @@
+{
+  "additional_postfreeze_files": [
+    "extension/design.json",
+    "extension/forecast.json",
+    "extension/observe.py",
+    "extension/predict.py",
+    "extension/protocol.md",
+    "extension/replay.sh",
+    "extension/report.py",
+    "replay-targets.txt"
+  ],
+  "changed_since_freeze": [
+    "replay.sh"
+  ],
+  "commits": 5,
+  "executables": [
+    "extension/replay.sh",
+    "replay.sh"
+  ],
+  "experiment": "G630",
+  "forecasts": [
+    "forecast.json"
+  ],
+  "freeze": "e31f24bb93fd68aba0a27712604732b82366b1ff",
+  "head": "334ab4089ae70d7cc04ab2d2836dfff56931e1cf",
+  "output_paths": [
+    "instrument.json",
+    "scores.csv",
+    "summary.json",
+    "result.md",
+    "figure.svg",
+    "extension/rays.csv",
+    "extension/readings.json",
+    "extension/figure.svg",
+    "extension.md"
+  ]
+}

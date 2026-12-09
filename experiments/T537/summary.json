@@ -1,0 +1,21 @@
+{
+  "assumptions": "In the rotating-wave resonant cavity, an excited two-state atom converts to a ground atom and one extra photon with coupling proportional to the square root of the final occupation. Pulse areas are integrals of g dt, preset in radians. A number-selective reader and an independently aligned internal-state analyzer have ideal unit detection. The full ladder-matrix evolution is the apparatus. Contact area, mode structure and the interaction Hamiltonian are supplied; an internal-state return is a phase-sensitive contact reading, not an elapsed-time derivation.",
+  "candidate_misses": 0,
+  "configurations": 5,
+  "finding": "At reversed analysis, Ramsey X per issue was -0.81963834. The candidate predicted -0.81963834 and the rival predicted -0.9745497. Across 5 configured preparations, 0 candidate and 8 rival channel readings exceeded the tolerance.",
+  "id": "T537",
+  "kind": "simulation",
+  "readings": 10,
+  "rival_misses": 8,
+  "title": "A dispersive Ramsey probe resolves a fluctuating photon record",
+  "worst_heldout": {
+    "candidate": -0.819638338547,
+    "candidate_error": 0.0,
+    "case": "reversed analysis",
+    "channel": "Ramsey X per issue",
+    "reading": -0.819638338547,
+    "rival": -0.974549704122,
+    "rival_error": -0.154911365575,
+    "role": "held out"
+  }
+}

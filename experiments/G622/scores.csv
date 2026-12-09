@@ -1,0 +1,6 @@
+case,role,channel,observed,candidate,rival,tolerance,candidate_pass,rival_pass
+no exchange,control,inverse-temperature-weighted bath heat,0.0,0.0,0.0,1e-09,True,True
+equal thermal states,control,inverse-temperature-weighted bath heat,-3.512929872915504e-17,0.0,0.0,1e-09,True,True
+half contact,held out,inverse-temperature-weighted bath heat,0.37856173129113907,0.37856173129113907,0.0740465161343582,1e-09,True,False
+complete exchange,held out,inverse-temperature-weighted bath heat,0.7571234625822784,0.7571234625822784,0.3262221892872357,1e-09,True,False
+warm bath,held out,inverse-temperature-weighted bath heat,0.07674491465200482,0.07674491465200482,0.035052792245196196,1e-09,True,False

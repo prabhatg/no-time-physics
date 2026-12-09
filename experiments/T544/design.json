@@ -1,0 +1,58 @@
+{
+  "id": "T544",
+  "title": "Two differently paired color contacts reverse a singlet analyzer asymmetry",
+  "channels": [
+    "qq then quark\u2013antiquark Y-plus probability",
+    "quark\u2013antiquark then qq Y-plus probability"
+  ],
+  "candidate": "Transport the invariant singlet state with the two ordered color-pair operators. The 13 quark\u2013antiquark contact splits singlet and octet by 3/2 per unit area.",
+  "rival": "A model insensitive to pair order uses the reverse-order reading for both preparations.",
+  "calibration": "Set Y+ with phase-selected invariant superposition (A+iD)/\u221a2 and calibrate each single-pair contact phase independently.",
+  "assumptions": "The device is a finite global SU(3) color-singlet contact model, using distinguishable quark slots and paired antiquark slots. A pair contact has supplied generator sum T_i^a T_j^a, with generator trace normalization 1/2 and antiquark generator \u2212T*. A direct meson pair A and crossed pair B have overlap 1/3; D=(B\u2212A/3)/sqrt(8/9) completes a two-state invariant space. The forecast works in invariant amplitudes; the apparatus diagonalizes the full four-slot tensor operator built from eight explicit generators. Apparatus access is restricted to invariant projectors and energy differences. Contact areas and any spatial potential are supplied. This tests color algebra in a toy model with prescribed interactions, without confinement or continuum QCD predictions.",
+  "scope": "Compare both orders with the same elapsed gate areas. Detecting the sign requires a coherent singlet analyzer with an external phase standard.",
+  "cases": [
+    {
+      "case": "open control",
+      "role": "control",
+      "a": 0.0,
+      "b": 0.0,
+      "l": 0.0
+    },
+    {
+      "case": "first contact only",
+      "role": "control",
+      "a": 1.12,
+      "b": 0.0,
+      "l": 0.55
+    },
+    {
+      "case": "weak analyser",
+      "role": "held out",
+      "a": 0.86,
+      "b": 0.37,
+      "l": 0.7
+    },
+    {
+      "case": "quarter tag",
+      "role": "held out",
+      "a": 1.56,
+      "b": 1.5707963267948966,
+      "l": 1.19
+    },
+    {
+      "case": "negative coupling",
+      "role": "held out",
+      "a": -1.43,
+      "b": -0.95,
+      "l": -0.8
+    },
+    {
+      "case": "strong tag",
+      "role": "held out",
+      "a": 2.12,
+      "b": 3.141592653589793,
+      "l": 1.4008778720678356
+    }
+  ],
+  "tolerance": 2e-08
+}

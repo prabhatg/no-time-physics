@@ -1,0 +1,13 @@
+case,role,channel,candidate,rival,reading,candidate_error,rival_error
+zero gate,control,change of electric energy [energy],0.0,0.0,0.0,0.0,0.0
+zero gate,control,transfer/energy covariance [energy],0.0,0.0,0.0,0.0,0.0
+neutral link,control,change of electric energy [energy],0.129908516952,0.129908516952,0.129908516952,0.0,0.0
+neutral link,control,transfer/energy covariance [energy],0.096156071399,0.096156071399,0.096156071399,0.0,0.0
+positive background,held out,change of electric energy [energy],0.199308919756,0.039861783951,0.199308919757,-1e-12,-0.159447135806
+positive background,held out,transfer/energy covariance [energy],0.183419301559,0.036683860312,0.183419301559,0.0,-0.146735441247
+negative background,held out,change of electric energy [energy],-0.36228889617,0.12076296539,-0.36228889617,0.0,0.48305186156
+negative background,held out,transfer/energy covariance [energy],-0.274786733311,0.09159557777,-0.274786733311,0.0,0.366382311081
+reversed drive,held out,change of electric energy [energy],-0.063635473577,0.063635473577,-0.063635473577,0.0,0.127270947154
+reversed drive,held out,transfer/energy covariance [energy],-0.055536526582,0.055536526582,-0.055536526582,0.0,0.111073053164
+resonant preparation,held out,change of electric energy [energy],0.590138670027,0.196712890009,0.590138670027,0.0,-0.393425780018
+resonant preparation,held out,transfer/energy covariance [energy],0.357962903453,0.119320967818,0.357962903453,0.0,-0.238641935635

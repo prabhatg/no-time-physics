@@ -1,0 +1,75 @@
+{
+  "id": "T540",
+  "title": "One charge transfer sees the electric field that preceded it",
+  "channels": [
+    "arrival probability at R"
+  ],
+  "candidate": "For each initial flux, use detuning D=v+g(m+1/2) and \u03a9\u00b2=D\u00b2+4k\u00b2. Arrival has probability (2k/\u03a9)\u00b2 sin\u00b2(\u03a9t/2).",
+  "rival": "Retain the neutral-link calibration at all backgrounds by replacing m with zero.",
+  "calibration": "Calibrate g from stationary field-energy levels, k from the neutral resonant link, and v independently by a site shift.",
+  "assumptions": "An oriented electric link joins two occupation sites. Moving a quantum from L to R increases flux by one unit. The prescribed electric energy is gE\u00b2/2, the hopping amplitude is \u2212k, and v is the potential added on R. A field-independent matter preparation sets the boundary flux m. The full matter \u00d7 electric-link Hamiltonian supplies a numerical apparatus. A level-resolved electric meter, site meter, and reference-assisted hopping analyzer have ideal response. Gauge charge, Hilbert space, hopping in energy units, \u210f=1, boundary field, gate duration, orientation and controls are supplied. The model has one link and no propagating photon.",
+  "scope": "Tests whether an initially present electric field alters an independently measured matter arrival.",
+  "cases": [
+    {
+      "case": "zero gate",
+      "role": "control",
+      "m": 0,
+      "bias": 0.3,
+      "t": 0.0,
+      "b": 0.0,
+      "electric": 1.0,
+      "hop": 0.6
+    },
+    {
+      "case": "neutral link",
+      "role": "control",
+      "m": 0,
+      "bias": 0.0,
+      "t": 0.9,
+      "b": 0.5,
+      "electric": 1.0,
+      "hop": 0.6
+    },
+    {
+      "case": "positive background",
+      "role": "held out",
+      "m": 2,
+      "bias": 0.81,
+      "t": 1.23,
+      "b": 0.72,
+      "electric": 1.0,
+      "hop": 0.6
+    },
+    {
+      "case": "negative background",
+      "role": "held out",
+      "m": -2,
+      "bias": -0.58,
+      "t": 1.46,
+      "b": 0.82,
+      "electric": 1.0,
+      "hop": 0.6
+    },
+    {
+      "case": "reversed drive",
+      "role": "held out",
+      "m": -1,
+      "bias": 0.95,
+      "t": 0.61,
+      "b": 1.12,
+      "electric": 1.0,
+      "hop": 0.6
+    },
+    {
+      "case": "resonant preparation",
+      "role": "held out",
+      "m": 1,
+      "bias": -1.5,
+      "t": 1.13,
+      "b": 0.65,
+      "electric": 1.0,
+      "hop": 0.6
+    }
+  ],
+  "tolerance": 2e-08
+}

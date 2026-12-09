@@ -1,0 +1,77 @@
+{
+  "no exchange": {
+    "issued_weight": 1.0,
+    "returned_weight": 1.0,
+    "joint_populations": [
+      0.44,
+      0.06,
+      0.44,
+      0.06
+    ],
+    "post_contact_bath_excitation": 0.12,
+    "entropy_loss_nats": 0.0,
+    "mutual_information_nats": 0.0,
+    "bath_relative_entropy_nats": 0.0,
+    "balance_residual": 0.0
+  },
+  "equal thermal states": {
+    "issued_weight": 1.0,
+    "returned_weight": 1.0,
+    "joint_populations": [
+      0.6084,
+      0.17159999999999997,
+      0.17159999999999997,
+      0.0484
+    ],
+    "post_contact_bath_excitation": 0.21999999999999997,
+    "entropy_loss_nats": 0.0,
+    "mutual_information_nats": 0.0,
+    "bath_relative_entropy_nats": -2.442490654175344e-17,
+    "balance_residual": -1.07043921874016e-17
+  },
+  "half contact": {
+    "issued_weight": 1.0,
+    "returned_weight": 1.0,
+    "joint_populations": [
+      0.44,
+      0.24999999999999994,
+      0.25,
+      0.06
+    ],
+    "post_contact_bath_excitation": 0.30999999999999994,
+    "entropy_loss_nats": 0.0740465161343582,
+    "mutual_information_nats": 0.17812915701851928,
+    "bath_relative_entropy_nats": 0.12638605813826168,
+    "balance_residual": -8.326672684688674e-17
+  },
+  "complete exchange": {
+    "issued_weight": 1.0,
+    "returned_weight": 1.0,
+    "joint_populations": [
+      0.44,
+      0.44,
+      0.06,
+      0.06
+    ],
+    "post_contact_bath_excitation": 0.5,
+    "entropy_loss_nats": 0.3262221892872357,
+    "mutual_information_nats": 0.0,
+    "bath_relative_entropy_nats": 0.43090127329504274,
+    "balance_residual": -5.551115123125783e-17
+  },
+  "warm bath": {
+    "issued_weight": 1.0,
+    "returned_weight": 1.0,
+    "joint_populations": [
+      0.385,
+      0.2555760751206588,
+      0.2244239248793412,
+      0.135
+    ],
+    "post_contact_bath_excitation": 0.3905760751206588,
+    "entropy_loss_nats": 0.035052792245196196,
+    "mutual_information_nats": 0.023087980632083394,
+    "bath_relative_entropy_nats": 0.018604141774725497,
+    "balance_residual": -2.636779683484747e-16
+  }
+}

@@ -1,0 +1,6 @@
+case,purpose,observable,candidate,rival,measured,candidate_residual,rival_residual,candidate_limit,rival_limit,candidate_pass,rival_pass
+edge-on front calibration,control,ratio of angular speeds,1.0,1,1.0,0.0,0.0,1e-08,1e-08,True,True
+near-side spot,holdout,ratio of angular speeds,0.625,1,0.6249999999999102,-8.981704269217516e-14,-0.3750000000000898,1e-08,1e-08,True,False
+far-side matched spot,holdout,ratio of angular speeds,0.625,1,0.6249999999998564,-1.4355183708403274e-13,-0.37500000000014355,1e-08,1e-08,True,False
+inner tilted annulus,holdout,ratio of angular speeds,1.3333333333333333,1,1.333333333333374,4.063416270128073e-14,0.3333333333333739,1e-08,1e-08,True,False
+unreadable line,miss,ratio of angular speeds,,,,,,1e-08,1e-08,,

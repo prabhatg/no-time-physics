@@ -1,0 +1,12 @@
+{
+  "id": "G626",
+  "title": "Can two separated proof masses resolve the radial tide around the emitter",
+  "kind": "simulation",
+  "finding": "near periapsis: instrument 0.0454567411, candidate 0.0454567413, rival 0 mark units per tick squared. Candidate 3/3, rival 0/3 within the registered bounds on returned held-out cases.",
+  "assumptions": "3+1 weak-field Kepler geometry, a Euclidean length standard and an external inertial time are supplied. Binary masses, G, speed c, inclination, line of nodes and far-field small-angle optics are known inputs. Post-Newtonian clock corrections are integrated along Newtonian trajectories.",
+  "issued": 6,
+  "misses": 1,
+  "heldouts": 3,
+  "candidate_passes": 3,
+  "rival_passes": 0
+}

@@ -1,0 +1,77 @@
+[
+  {
+    "case": "idle control",
+    "observed": [
+      0.0,
+      0.0
+    ],
+    "raw": {
+      "emitted_amplitudes_imag": [
+        0.0,
+        0.0
+      ],
+      "field_plus_momentum_plus": 0.0,
+      "no_emission": 1.0
+    }
+  },
+  {
+    "case": "vacuum",
+    "observed": [
+      0.267287112164,
+      0.235859785832
+    ],
+    "raw": {
+      "emitted_amplitudes_imag": [
+        -0.516998174236,
+        -0.516998174236
+      ],
+      "field_plus_momentum_plus": 0.235859785832,
+      "no_emission": 0.465425775673
+    }
+  },
+  {
+    "case": "right-biased emitter",
+    "observed": [
+      0.405090403003,
+      0.301703990852
+    ],
+    "raw": {
+      "emitted_amplitudes_imag": [
+        -0.779509848882,
+        -0.450050221088
+      ],
+      "field_plus_momentum_plus": 0.301703990852,
+      "no_emission": 0.189819193994
+    }
+  },
+  {
+    "case": "left-biased emitter",
+    "observed": [
+      0.16880092889,
+      0.145691619822
+    ],
+    "raw": {
+      "emitted_amplitudes_imag": [
+        -0.278654673906,
+        -0.509856284154
+      ],
+      "field_plus_momentum_plus": 0.145691619822,
+      "no_emission": 0.662398142219
+    }
+  },
+  {
+    "case": "reversed phase",
+    "observed": [
+      0.47383607646,
+      0.314340472739
+    ],
+    "raw": {
+      "emitted_amplitudes_imag": [
+        -0.87071104411,
+        -0.435355522055
+      ],
+      "field_plus_momentum_plus": 0.314340472739,
+      "no_emission": 0.05232784708
+    }
+  }
+]

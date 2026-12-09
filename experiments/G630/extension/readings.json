@@ -1,0 +1,236 @@
+[
+  {
+    "case": "clear",
+    "role": "control",
+    "readings": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "coarse": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "max_refinement": 0.0,
+    "direct_delay_microticks": 0.0,
+    "absorbed_per_issue": 0.0,
+    "first_last_detected_halo_microticks": [],
+    "channels": [
+      "steady_core",
+      "delayed_halo_all",
+      "halo_through_3_microticks",
+      "outer_halo_after_9_microticks",
+      "inner_halo_all"
+    ],
+    "absorb_residuals": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "absorb_pass": true,
+    "scatter_residuals": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scatter_pass": true
+  },
+  {
+    "case": "absorbing_twin",
+    "role": "positive control",
+    "readings": [
+      0.7408182206817179,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "coarse": [
+      0.7408182206817179,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "max_refinement": 0.0,
+    "direct_delay_microticks": 0.0,
+    "absorbed_per_issue": 0.2591817793182821,
+    "first_last_detected_halo_microticks": [],
+    "channels": [
+      "steady_core",
+      "delayed_halo_all",
+      "halo_through_3_microticks",
+      "outer_halo_after_9_microticks",
+      "inner_halo_all"
+    ],
+    "absorb_residuals": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "absorb_pass": true,
+    "scatter_residuals": [
+      0.0,
+      -0.2591817793182821,
+      -0.15223326934183187,
+      0.0,
+      -0.12959088965914106
+    ],
+    "scatter_pass": false
+  },
+  {
+    "case": "near_echo",
+    "role": "held out",
+    "readings": [
+      0.7408182206817179,
+      0.2591817793182826,
+      0.15211743102567174,
+      0.0,
+      0.1295908896591413
+    ],
+    "coarse": [
+      0.7408182206817179,
+      0.2591817793182826,
+      0.15237053823203722,
+      0.0,
+      0.12959088965914128
+    ],
+    "max_refinement": 0.0002531072063654827,
+    "direct_delay_microticks": 0.0,
+    "absorbed_per_issue": 0.0,
+    "first_last_detected_halo_microticks": [
+      1.087727611,
+      4.3429528111
+    ],
+    "channels": [
+      "steady_core",
+      "delayed_halo_all",
+      "halo_through_3_microticks",
+      "outer_halo_after_9_microticks",
+      "inner_halo_all"
+    ],
+    "absorb_residuals": [
+      0.0,
+      0.2591817793182826,
+      0.15211743102567174,
+      0.0,
+      0.1295908896591413
+    ],
+    "absorb_pass": false,
+    "scatter_residuals": [
+      0.0,
+      4.996003610813204e-16,
+      -0.00011583831616013285,
+      0.0,
+      2.498001805406602e-16
+    ],
+    "scatter_pass": true
+  },
+  {
+    "case": "far_echo",
+    "role": "held out",
+    "readings": [
+      0.7408182206817179,
+      0.2591817793182826,
+      0.0,
+      0.10706434829261088,
+      0.1295908896591413
+    ],
+    "coarse": [
+      0.7408182206817179,
+      0.2591817793182826,
+      0.0,
+      0.10681124108624536,
+      0.12959088965914128
+    ],
+    "max_refinement": 0.0002531072063655243,
+    "direct_delay_microticks": 0.0,
+    "absorbed_per_issue": 0.0,
+    "first_last_detected_halo_microticks": [
+      3.2631826514,
+      13.028855539
+    ],
+    "channels": [
+      "steady_core",
+      "delayed_halo_all",
+      "halo_through_3_microticks",
+      "outer_halo_after_9_microticks",
+      "inner_halo_all"
+    ],
+    "absorb_residuals": [
+      0.0,
+      0.2591817793182826,
+      0.0,
+      0.10706434829261088,
+      0.1295908896591413
+    ],
+    "absorb_pass": false,
+    "scatter_residuals": [
+      0.0,
+      4.996003610813204e-16,
+      0.0,
+      0.00011583831616060469,
+      2.498001805406602e-16
+    ],
+    "scatter_pass": true
+  },
+  {
+    "case": "mix",
+    "role": "challenge",
+    "readings": [
+      0.7408182206817179,
+      0.1295908896591413,
+      0.0,
+      0.05353217414630544,
+      0.06479544482957066
+    ],
+    "coarse": [
+      0.7408182206817179,
+      0.1295908896591413,
+      0.0,
+      0.05340562054312268,
+      0.06479544482957064
+    ],
+    "max_refinement": 0.00012655360318276215,
+    "direct_delay_microticks": 0.0,
+    "absorbed_per_issue": 0.12959088965914106,
+    "first_last_detected_halo_microticks": [
+      3.2631826514,
+      13.028855539
+    ],
+    "channels": [
+      "steady_core",
+      "delayed_halo_all",
+      "halo_through_3_microticks",
+      "outer_halo_after_9_microticks",
+      "inner_halo_all"
+    ],
+    "absorb_residuals": [
+      0.0,
+      0.1295908896591413,
+      0.0,
+      0.05353217414630544,
+      0.06479544482957066
+    ],
+    "absorb_pass": false,
+    "scatter_residuals": [
+      0.0,
+      -0.1295908896591408,
+      0.0,
+      -0.05341633583014484,
+      -0.0647954448295704
+    ],
+    "scatter_pass": false
+  }
+]

@@ -1,0 +1,4 @@
+case,role,reading,observed,candidate,rival,threshold,candidate_status,rival_status
+rest standard,control,surveyed span (stage units),1.00006,1.0,1.0,0.00016,pass,pass
+forward,held out,surveyed span (stage units),1.20001,1.2,0.9731162594595945,0.00016,pass,miss
+inward,held out,surveyed span (stage units),1.00006,1.0,1.2770640594149767,0.00016,pass,miss

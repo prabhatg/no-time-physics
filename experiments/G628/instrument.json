@@ -1,0 +1,54 @@
+[
+  {
+    "case": "edge-on front calibration",
+    "status": "returned",
+    "velocity_constant": 0.19364916731037085,
+    "angular_velocity_gradient": 26.666666666666668,
+    "absolute_acceleration": 0.3333333333333222,
+    "independent_inclinations": [
+      1.5707963267948966,
+      1.5707963267948966
+    ],
+    "proposed_distance": 80.00000000000266
+  },
+  {
+    "case": "near-side spot",
+    "status": "returned",
+    "velocity_constant": 0.19246178099078606,
+    "angular_velocity_gradient": 14.559386854892269,
+    "absolute_acceleration": 0.12244692026782207,
+    "independent_inclinations": [
+      1.13,
+      1.46
+    ],
+    "proposed_distance": 79.99999999999616
+  },
+  {
+    "case": "far-side matched spot",
+    "status": "returned",
+    "velocity_constant": 0.19246178099078606,
+    "angular_velocity_gradient": 14.559386854892029,
+    "absolute_acceleration": 0.12244692026779787,
+    "independent_inclinations": [
+      1.13,
+      1.46
+    ],
+    "proposed_distance": 80.00000000001023
+  },
+  {
+    "case": "inner tilted annulus",
+    "status": "returned",
+    "velocity_constant": 0.18495448538139841,
+    "angular_velocity_gradient": 32.079872838321315,
+    "absolute_acceleration": 0.3412693524544994,
+    "independent_inclinations": [
+      0.94,
+      1.27
+    ],
+    "proposed_distance": 80.00000000000907
+  },
+  {
+    "case": "unreadable line",
+    "status": "systemic line not detected"
+  }
+]

@@ -1,0 +1,76 @@
+{
+  "id": "T538",
+  "title": "Matched dimensionless phase impulses leave the grating action scale unresolved",
+  "channels": [
+    "zero-order in-phase amplitude",
+    "first-order quadrature amplitude"
+  ],
+  "candidate": "Forecast Ramsey amplitudes J\u2080(z), \u2212J\u2081(z) from the calibrated dimensionless pulse.",
+  "rival": "Rescale the integrated potential and \u210f by the same factor; the phase mask and both quadratures are identical.",
+  "calibration": "Calibrate z with a one-period phase map and calibrate the reference quadrature with an unpulsed beam. No mechanical transducer enters this phase comparison.",
+  "assumptions": "A short standing field pulse imprints exp(\u2212iz cos(kx)), with z equal to the integrated potential divided by \u210f. One period is sampled uniformly. A momentum analyzer with separately calibrated impulse marks reads diffraction orders; its scale and the standing-wave period are external. A phase-controlled reference supplies the quadrature origin. The independent numerical apparatus samples the phase mask, applies Fourier propagation at 128 and 256 sites and reads momentum bins. The impulsive approximation, a plane input wave, \u210f, free kinetic energy and any wait between pulses are inputs. A free wait uses t in external clock units.",
+  "scope": "A numerical null tests identifiability for a clamped phase grating under simultaneous action rescaling.",
+  "cases": [
+    {
+      "case": "pilot",
+      "role": "control",
+      "z": 0.6,
+      "hbar": 1.0,
+      "k": 1.0,
+      "mass": 1.0,
+      "t": 0.0,
+      "noise": 0.0
+    },
+    {
+      "case": "soft pulse",
+      "role": "held out",
+      "z": 0.93,
+      "hbar": 1.0,
+      "k": 1.0,
+      "mass": 1.4,
+      "t": 0.8,
+      "noise": 0.0
+    },
+    {
+      "case": "negative pulse",
+      "role": "held out",
+      "z": -1.64,
+      "hbar": 1.0,
+      "k": 1.4,
+      "mass": 2.0,
+      "t": 1.25,
+      "noise": 0.0
+    },
+    {
+      "case": "action matching",
+      "role": "held out",
+      "z": 1.57,
+      "hbar": 1.0,
+      "k": 0.83,
+      "mass": 1.3,
+      "t": 1.6,
+      "noise": 0.0
+    },
+    {
+      "case": "rescale action",
+      "role": "held out",
+      "z": 1.57,
+      "hbar": 2.3,
+      "k": 0.83,
+      "mass": 1.3,
+      "t": 1.6,
+      "noise": 0.0
+    },
+    {
+      "case": "antiresonance",
+      "role": "held out",
+      "z": 1.29,
+      "hbar": 1.0,
+      "k": 1.0,
+      "mass": 1.0,
+      "t": 6.283185307179586,
+      "noise": 0.0
+    }
+  ],
+  "tolerance": 2e-08
+}

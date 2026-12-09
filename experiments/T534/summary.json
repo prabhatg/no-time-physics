@@ -1,0 +1,12 @@
+{
+  "assumptions": "The evaluator supplies flat relativistic kinematics, a changeable common vacuum propagation speed, material proper-time dynamics and the same local clock rates at each scale. Scaled proper acceleration is chosen to hold aL/c\u00b2 fixed. The rescaled systems share clock-based observations and dimensionless acceleration, even at different marked lengths.",
+  "batch": 203,
+  "candidate_pass": 8,
+  "finding": "In double unit, Ramsey bright probability read 0.7520625; the frozen candidate predicted 0.7517878 and the rival 0.2535883. Across 8 held-out readings, 8 met the candidate limit and 2 the rival limit.",
+  "id": "T534",
+  "interpretation": "The rescaled systems share clock-based observations and dimensionless acceleration, even at different marked lengths.",
+  "kind": "simulation",
+  "num_heldout": 8,
+  "rival_pass": 2,
+  "title": "Joint clock records under a rescaling of ruler and signal speed"
+}

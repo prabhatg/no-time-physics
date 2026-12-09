@@ -1,0 +1,128 @@
+[
+  {
+    "case": "open control",
+    "observed": [
+      0.333333333333,
+      0.111111111111,
+      -0.074074074074
+    ],
+    "raw": {
+      "rows_antisym_symmetric_cols_analyzer_yes_no": [
+        [
+          0.111111111111,
+          0.222222222222
+        ],
+        [
+          0.444444444444,
+          0.222222222222
+        ]
+      ],
+      "state_norm": 1.0
+    }
+  },
+  {
+    "case": "first contact only",
+    "observed": [
+      0.333333333333,
+      0.001427155978,
+      -0.220319347585
+    ],
+    "raw": {
+      "rows_antisym_symmetric_cols_analyzer_yes_no": [
+        [
+          0.001427155978,
+          0.331906177355
+        ],
+        [
+          0.663812354711,
+          0.002854311956
+        ]
+      ],
+      "state_norm": 1.0
+    }
+  },
+  {
+    "case": "weak analyser",
+    "observed": [
+      0.333333333333,
+      0.002375561707,
+      -0.219054806613
+    ],
+    "raw": {
+      "rows_antisym_symmetric_cols_analyzer_yes_no": [
+        [
+          0.002375561707,
+          0.330957771626
+        ],
+        [
+          0.661915543253,
+          0.004751123414
+        ]
+      ],
+      "state_norm": 1.0
+    }
+  },
+  {
+    "case": "quarter tag",
+    "observed": [
+      0.333333333333,
+      0.098439504283,
+      -0.090969549844
+    ],
+    "raw": {
+      "rows_antisym_symmetric_cols_analyzer_yes_no": [
+        [
+          0.098439504283,
+          0.23489382905
+        ],
+        [
+          0.4697876581,
+          0.196879008567
+        ]
+      ],
+      "state_norm": 1.0
+    }
+  },
+  {
+    "case": "negative coupling",
+    "observed": [
+      0.333333333333,
+      0.325356700796,
+      0.211586712172
+    ],
+    "raw": {
+      "rows_antisym_symmetric_cols_analyzer_yes_no": [
+        [
+          0.325356700796,
+          0.007976632538
+        ],
+        [
+          0.015953265075,
+          0.650713401592
+        ]
+      ],
+      "state_norm": 1.0
+    }
+  },
+  {
+    "case": "strong tag",
+    "observed": [
+      0.333333333333,
+      0.166666666667,
+      0.0
+    ],
+    "raw": {
+      "rows_antisym_symmetric_cols_analyzer_yes_no": [
+        [
+          0.166666666667,
+          0.166666666667
+        ],
+        [
+          0.333333333333,
+          0.333333333333
+        ]
+      ],
+      "state_norm": 1.0
+    }
+  }
+]

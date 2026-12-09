@@ -1,0 +1,7 @@
+case,purpose,observable,candidate,rival,measured,candidate_residual,rival_residual,candidate_limit,rival_limit,candidate_pass,rival_pass
+release gate,control,fraction of carrier frequency,0.0,0,0.0,0.0,0.0,2e-08,2e-08,True,True
+equal masses,control,fraction of carrier frequency,0.01035098339013531,0,0.010350983390840089,7.047782496494293e-13,0.010350983390840089,2e-08,2e-08,True,False
+light test body,holdout,fraction of carrier frequency,0.002222004517375046,0,0.0022220045178713214,4.962753298587419e-13,0.0022220045178713214,2e-08,2e-08,True,False
+comparable masses,holdout,fraction of carrier frequency,0.011536230487866837,0,0.011536230500021316,1.2154478812309577e-11,0.011536230500021316,2e-08,2e-08,True,False
+reversed masses,holdout,fraction of carrier frequency,0.020952207917336436,0,0.020952207923140037,5.803600655607255e-12,0.020952207923140037,2e-08,2e-08,True,False
+closed gate,miss,fraction of carrier frequency,,,,,,2e-08,2e-08,,

@@ -1,0 +1,74 @@
+[
+  {
+    "case": "coasting at rest",
+    "monopole": [
+      0.0,
+      0.0
+    ],
+    "local_drive": [
+      -0.0,
+      -0.0
+    ],
+    "combined_antipode": 0.0
+  },
+  {
+    "case": "cosmic twin",
+    "monopole": [
+      0.13199222353713902,
+      0.0
+    ],
+    "local_drive": [
+      -0.13199222353713902,
+      -0.13199222353713902
+    ],
+    "combined_antipode": 0.13199222353713902
+  },
+  {
+    "case": "accelerated twin",
+    "monopole": [
+      0.13199222353713902,
+      0.0
+    ],
+    "local_drive": [
+      -0.13199222353713902,
+      -0.13199222353713902
+    ],
+    "combined_antipode": -0.13199222353713902
+  },
+  {
+    "case": "mixed twin",
+    "monopole": [
+      0.13199222353713902,
+      0.0
+    ],
+    "local_drive": [
+      -0.13199222353713902,
+      -0.13199222353713902
+    ],
+    "combined_antipode": 0.30811995998374
+  },
+  {
+    "case": "reversed local drive",
+    "monopole": [
+      -0.13199222353713902,
+      0.0
+    ],
+    "local_drive": [
+      0.13199222353713902,
+      0.13199222353713902
+    ],
+    "combined_antipode": 0.13199222353713902
+  },
+  {
+    "case": "missing antipode and proof mass",
+    "monopole": [
+      0.13199222353713902,
+      0.0
+    ],
+    "local_drive": [
+      -0.13199222353713902,
+      -0.13199222353713902
+    ],
+    "combined_antipode": null
+  }
+]

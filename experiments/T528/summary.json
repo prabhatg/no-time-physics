@@ -1,0 +1,12 @@
+{
+  "assumptions": "The first three groups use 1+1 flat Minkowski propagation in the inertial simulator, c=1, and programmed Born-rigid accelerating segments terminated by the rear return. The two mirror worldlines and instantaneous coordinated changes in support acceleration are supplied. An optical receiver or stage sees local colors, events or marks. It cannot inspect an inertial trajectory. A gate after two reciprocal accelerations restores the launch velocity. The two runs have different displacements, so this is a local return comparison, not a spacetime reunion of the platforms.",
+  "batch": 201,
+  "candidate_pass": 4,
+  "finding": "In out then brake, rear proper interval read 4.103849; the frozen candidate predicted 4.103849 and the rival 4. Across 4 held-out readings, 4 met the candidate limit and 0 the rival limit.",
+  "id": "T528",
+  "interpretation": "A gate after two reciprocal accelerations restores the launch velocity. The two runs have different displacements, so this is a local return comparison, not a spacetime reunion of the platforms.",
+  "kind": "simulation",
+  "num_heldout": 4,
+  "rival_pass": 0,
+  "title": "Zero final boost and equal return count conceal a clock difference"
+}

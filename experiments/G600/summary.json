@@ -1,0 +1,21 @@
+{
+  "assumptions": "A short standing field pulse imprints exp(\u2212iz cos(kx)), with z equal to the integrated potential divided by \u210f. One period is sampled uniformly. A momentum analyzer with separately calibrated impulse marks reads diffraction orders; its scale and the standing-wave period are external. A phase-controlled reference supplies the quadrature origin. The independent numerical apparatus samples the phase mask, applies Fourier propagation at 128 and 256 sites and reads momentum bins. The impulsive approximation, a plane input wave, \u210f, free kinetic energy and any wait between pulses are inputs. A free wait uses t in external clock units.",
+  "candidate_misses": 0,
+  "configurations": 6,
+  "finding": "At negative pulse, second momentum moment [p\u00b2] was 2.635808. The candidate predicted 2.635808 and the rival predicted 2.635808. Across 6 configured preparations, 0 candidate and 0 rival channel readings exceeded the tolerance. Both descriptions survive this instrument.",
+  "id": "G600",
+  "kind": "simulation",
+  "readings": 6,
+  "rival_misses": 0,
+  "title": "Can the second momentum moment distinguish a classical force grating?",
+  "worst_heldout": {
+    "candidate": 2.635808,
+    "candidate_error": 0.0,
+    "case": "negative pulse",
+    "channel": "second momentum moment [p\u00b2]",
+    "reading": 2.635808,
+    "rival": 2.635808,
+    "rival_error": 0.0,
+    "role": "held out"
+  }
+}

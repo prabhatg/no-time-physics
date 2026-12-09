@@ -1,0 +1,9 @@
+{
+  "assumptions": "Prescribed temporal gate and pulse delay, Bernoulli true-trigger efficiency and a stationary Poisson background independent of the real return. A simulated truth tag identifies the first arrival. Neither a weak matrix element nor a clock rate is inferred.",
+  "candidate_misses": 0,
+  "finding": "high occupancy read 0.4783167 (standard uncertainty 0.00102), with candidate 0.4760762 and rival 0.09256607. Candidate missed 0/5 and rival 3/5 registered component bounds.",
+  "id": "T552",
+  "kind": "simulation",
+  "rival_misses": 3,
+  "title": "First-hit competition in a delayed recoil tag"
+}

@@ -1,0 +1,76 @@
+{
+  "id": "T547",
+  "title": "The mean age of an energy- and direction-selected decay clock",
+  "observable": "Mean registered t/tau of forward positrons in the energy and timing window. Numerator retains the t weight before integrating spin phase.",
+  "rival": "Assume this selected cohort has the mean of all decays in the same time window.",
+  "cal": "Unpolarized or nonprecessing sources remove the time-dependent directional weighting.",
+  "interpret": "An apparent change in a fitted mean delay can arise from the selected weak-decay mark while the underlying survival curve retains the same lifetime.",
+  "unit": "mean age in lifetimes",
+  "kind": "simulation",
+  "cases": [
+    {
+      "lo": 0.1,
+      "hi": 2.8,
+      "w": 1.8,
+      "P": 0,
+      "phi": 0.1,
+      "flip": 0.9,
+      "x0": 0.62,
+      "x1": 0.98,
+      "N": 240000,
+      "label": "unpolarized"
+    },
+    {
+      "lo": 0.1,
+      "hi": 2.8,
+      "w": 1.8,
+      "P": 0.95,
+      "phi": 0.1,
+      "flip": 0.9,
+      "x0": 0.81,
+      "x1": 1.0,
+      "N": 240000,
+      "label": "endpoint positrons"
+    },
+    {
+      "lo": 0.1,
+      "hi": 2.8,
+      "w": 1.8,
+      "P": -0.95,
+      "phi": 0.1,
+      "flip": 0.9,
+      "x0": 0.81,
+      "x1": 1.0,
+      "N": 240000,
+      "label": "spin reversed"
+    },
+    {
+      "lo": 0.1,
+      "hi": 2.8,
+      "w": 0,
+      "P": 0.95,
+      "phi": 0.1,
+      "flip": 0.9,
+      "x0": 0.62,
+      "x1": 0.98,
+      "N": 240000,
+      "label": "static field"
+    },
+    {
+      "lo": 0.1,
+      "hi": 2.8,
+      "w": 1.8,
+      "P": 0.95,
+      "phi": 0.1,
+      "flip": 0.9,
+      "x0": 0.15,
+      "x1": 0.48,
+      "N": 240000,
+      "label": "low energy band"
+    }
+  ],
+  "seed": 419299,
+  "sources": "",
+  "tol": 0.01,
+  "assumptions": "Positive muons start at rest, polarized along the analyzer, with an externally calibrated exponential mean life. A uniform field sets angular speed in radians per mean life. The massless leading V\u2212A spectrum, stable timing electronics, perfect angular sign, and independent energy endpoint are supplied. The clock and weak interaction law are model inputs."
+}

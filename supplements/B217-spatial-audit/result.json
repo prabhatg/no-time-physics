@@ -1,0 +1,95 @@
+{
+  "source_files": {
+    "acquisition.json": "16533f4bc5e21ab07534086aaf1e314532d9739d0f5efbca1d93d9bb97c42fda",
+    "design.json": "b60d87933e97b5df24635950999362da29c267cba737534452b879e839be37dd",
+    "scores.csv": "c828d295578bf1af8fbfe37553dc924bf86388acc269b1279e8e1d559cf2a786"
+  },
+  "half_echoes": [
+    "47/20",
+    "141/50"
+  ],
+  "serialized_half_echoes": [
+    [
+      "2.35",
+      "2.8200000000000003"
+    ],
+    [
+      "2.35",
+      "2.82"
+    ]
+  ],
+  "serialized_blue_gap": "3/10000000000000000",
+  "red_indices": [
+    "5/4",
+    "3/2"
+  ],
+  "blue_indices": [
+    "3/2",
+    "9/5"
+  ],
+  "blue_over_red": "6/5",
+  "determinant": "0",
+  "geometry_difference": [
+    "3/5",
+    "-1/2"
+  ],
+  "coeff_sum_difference": "1/10",
+  "encoder_counts": [
+    5621,
+    5943
+  ],
+  "pitch": {
+    "fraction": "31/100000",
+    "decimal": 0.00031
+  },
+  "stage_lengths": [
+    {
+      "fraction": "42501/25000",
+      "decimal": 1.70004
+    },
+    {
+      "fraction": "89993/50000",
+      "decimal": 1.79986
+    }
+  ],
+  "true_lengths": [
+    {
+      "fraction": "17/10",
+      "decimal": 1.7
+    },
+    {
+      "fraction": "9/5",
+      "decimal": 1.8
+    }
+  ],
+  "stage_gap": {
+    "fraction": "4991/50000",
+    "decimal": 0.09982
+  },
+  "encoder_half_gap": {
+    "fraction": "4991/100000",
+    "decimal": 0.04991
+  },
+  "latent_half_gap": {
+    "fraction": "1/20",
+    "decimal": 0.05
+  },
+  "conservative_half_gap_from_quantized_ends": {
+    "fraction": "9951/200000",
+    "decimal": 0.049755
+  },
+  "prospective_third_indices": [
+    "29/20",
+    "13/10"
+  ],
+  "prospective_half_echoes": [
+    {
+      "fraction": "233/100",
+      "decimal": 2.33
+    },
+    {
+      "fraction": "51/20",
+      "decimal": 2.55
+    }
+  ]
+}

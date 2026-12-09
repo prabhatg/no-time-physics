@@ -1,0 +1,4 @@
+case,role,reading,observed,candidate,rival,threshold,candidate_status,rival_status
+rest standard,control,front proper acceleration,0.0,0.0,0.0,1e-06,pass,pass
+forward,held out,front proper acceleration,0.33333333259259257,0.3333333333333333,0.5,1e-06,pass,miss
+inward,held out,front proper acceleration,-0.6666666607407408,-0.6666666666666667,-0.4,1e-06,pass,miss

@@ -1,0 +1,316 @@
+[
+  {
+    "case": "coasting at rest",
+    "sampling": [
+      {
+        "half": 0.0004,
+        "emissions": [
+          {
+            "tau": -0.0004,
+            "log_one_plus_z": {
+              "1": 0.47000362924573535,
+              "-1": 0.47000362924573535
+            },
+            "signed_proof_displacement": 0.0
+          },
+          {
+            "tau": 0.0004,
+            "log_one_plus_z": {
+              "1": 0.47000362924573535,
+              "-1": 0.47000362924573535
+            },
+            "signed_proof_displacement": 0.0
+          }
+        ],
+        "forward": 0.0,
+        "antipode": 0.0,
+        "acceleration": 0.0
+      },
+      {
+        "half": 0.0002,
+        "emissions": [
+          {
+            "tau": -0.0002,
+            "log_one_plus_z": {
+              "1": 0.47000362924573547,
+              "-1": 0.47000362924573547
+            },
+            "signed_proof_displacement": 0.0
+          },
+          {
+            "tau": 0.0002,
+            "log_one_plus_z": {
+              "1": 0.47000362924573547,
+              "-1": 0.47000362924573547
+            },
+            "signed_proof_displacement": 0.0
+          }
+        ],
+        "forward": 0.0,
+        "antipode": 0.0,
+        "acceleration": 0.0
+      }
+    ]
+  },
+  {
+    "case": "cosmic twin",
+    "sampling": [
+      {
+        "half": 0.0004,
+        "emissions": [
+          {
+            "tau": -0.0004,
+            "log_one_plus_z": {
+              "1": 0.46995086312718537,
+              "-1": 0.46995086312718537
+            },
+            "signed_proof_displacement": 0.0
+          },
+          {
+            "tau": 0.0004,
+            "log_one_plus_z": {
+              "1": 0.4700564568955336,
+              "-1": 0.4700564568955336
+            },
+            "signed_proof_displacement": 0.0
+          }
+        ],
+        "forward": 0.13199221043529163,
+        "antipode": 0.13199221043529163,
+        "acceleration": 0.0
+      },
+      {
+        "half": 0.0002,
+        "emissions": [
+          {
+            "tau": -0.0002,
+            "log_one_plus_z": {
+              "1": 0.46997723849308876,
+              "-1": 0.46997723849308876
+            },
+            "signed_proof_displacement": 0.0
+          },
+          {
+            "tau": 0.0002,
+            "log_one_plus_z": {
+              "1": 0.4700300353811935,
+              "-1": 0.4700300353811935
+            },
+            "signed_proof_displacement": 0.0
+          }
+        ],
+        "forward": 0.13199222026180624,
+        "antipode": 0.13199222026180624,
+        "acceleration": 0.0
+      }
+    ]
+  },
+  {
+    "case": "accelerated twin",
+    "sampling": [
+      {
+        "half": 0.0004,
+        "emissions": [
+          {
+            "tau": -0.0004,
+            "log_one_plus_z": {
+              "1": 0.46995083235632057,
+              "-1": 0.47005642613515025
+            },
+            "signed_proof_displacement": -1.0559377885423978e-08
+          },
+          {
+            "tau": 0.0004,
+            "log_one_plus_z": {
+              "1": 0.47005642613515053,
+              "-1": 0.46995083235632074
+            },
+            "signed_proof_displacement": -1.0559377885423986e-08
+          }
+        ],
+        "forward": 0.13199222353744988,
+        "antipode": -0.13199222353689477,
+        "acceleration": -0.13199222356779977
+      },
+      {
+        "half": 0.0002,
+        "emissions": [
+          {
+            "tau": -0.0002,
+            "log_one_plus_z": {
+              "1": 0.46997723080102816,
+              "-1": 0.47003002769044294
+            },
+            "signed_proof_displacement": -2.639844470896084e-09
+          },
+          {
+            "tau": 0.0002,
+            "log_one_plus_z": {
+              "1": 0.470030027690443,
+              "-1": 0.469977230801028
+            },
+            "signed_proof_displacement": -2.6398444708960845e-09
+          }
+        ],
+        "forward": 0.13199222353710294,
+        "antipode": -0.1319922235373805,
+        "acceleration": -0.13199222354480422
+      }
+    ]
+  },
+  {
+    "case": "mixed twin",
+    "sampling": [
+      {
+        "half": 0.0004,
+        "emissions": [
+          {
+            "tau": -0.0004,
+            "log_one_plus_z": {
+              "1": 0.46995086059969177,
+              "-1": 0.4698804064049839
+            },
+            "signed_proof_displacement": 7.045109527158836e-09
+          },
+          {
+            "tau": 0.0004,
+            "log_one_plus_z": {
+              "1": 0.47005645437344457,
+              "-1": 0.47012690236687615
+            },
+            "signed_proof_displacement": 7.045109527171012e-09
+          }
+        ],
+        "forward": 0.13199221719099874,
+        "antipode": 0.3081199523653072,
+        "acceleration": 0.08806386908956154
+      },
+      {
+        "half": 0.0002,
+        "emissions": [
+          {
+            "tau": -0.0002,
+            "log_one_plus_z": {
+              "1": 0.46997723786155343,
+              "-1": 0.4699420115391679
+            },
+            "signed_proof_displacement": 1.7612773687971239e-09
+          },
+          {
+            "tau": 0.0002,
+            "log_one_plus_z": {
+              "1": 0.4700300347503337,
+              "-1": 0.4700652595223998
+            },
+            "signed_proof_displacement": 1.7612773687975046e-09
+          }
+        ],
+        "forward": 0.131992221950733,
+        "antipode": 0.3081199580796945,
+        "acceleration": 0.0880638684398657
+      }
+    ]
+  },
+  {
+    "case": "reversed local drive",
+    "sampling": [
+      {
+        "half": 0.0004,
+        "emissions": [
+          {
+            "tau": -0.0004,
+            "log_one_plus_z": {
+              "1": 0.47005642613515025,
+              "-1": 0.46995083235632057
+            },
+            "signed_proof_displacement": 1.0559377885423978e-08
+          },
+          {
+            "tau": 0.0004,
+            "log_one_plus_z": {
+              "1": 0.46995083235632074,
+              "-1": 0.47005642613515053
+            },
+            "signed_proof_displacement": 1.0559377885423986e-08
+          }
+        ],
+        "forward": -0.13199222353689477,
+        "antipode": 0.13199222353744988,
+        "acceleration": 0.13199222356779977
+      },
+      {
+        "half": 0.0002,
+        "emissions": [
+          {
+            "tau": -0.0002,
+            "log_one_plus_z": {
+              "1": 0.47003002769044294,
+              "-1": 0.46997723080102816
+            },
+            "signed_proof_displacement": 2.639844470896084e-09
+          },
+          {
+            "tau": 0.0002,
+            "log_one_plus_z": {
+              "1": 0.469977230801028,
+              "-1": 0.470030027690443
+            },
+            "signed_proof_displacement": 2.6398444708960845e-09
+          }
+        ],
+        "forward": -0.1319922235373805,
+        "antipode": 0.13199222353710294,
+        "acceleration": 0.13199222354480422
+      }
+    ]
+  },
+  {
+    "case": "missing antipode and proof mass",
+    "sampling": [
+      {
+        "half": 0.0004,
+        "emissions": [
+          {
+            "tau": -0.0004,
+            "log_one_plus_z": {
+              "1": 0.46995083235632057
+            },
+            "signed_proof_displacement": null
+          },
+          {
+            "tau": 0.0004,
+            "log_one_plus_z": {
+              "1": 0.47005642613515053
+            },
+            "signed_proof_displacement": null
+          }
+        ],
+        "forward": 0.13199222353744988,
+        "antipode": null,
+        "acceleration": null
+      },
+      {
+        "half": 0.0002,
+        "emissions": [
+          {
+            "tau": -0.0002,
+            "log_one_plus_z": {
+              "1": 0.46997723080102816
+            },
+            "signed_proof_displacement": null
+          },
+          {
+            "tau": 0.0002,
+            "log_one_plus_z": {
+              "1": 0.470030027690443
+            },
+            "signed_proof_displacement": null
+          }
+        ],
+        "forward": 0.13199222353710294,
+        "antipode": null,
+        "acceleration": null
+      }
+    ]
+  }
+]

@@ -1,0 +1,7 @@
+case,role,reading,observed,candidate,rival,threshold,candidate_status,rival_status
+cold twin,control,heat caught in sink,0.0,0.0,0.0,2e-07,pass,pass
+single deposit,control,heat caught in sink,0.41540123818149816,0.4154012381815806,0.4154012381815806,2e-07,pass,pass
+early heating,held out,heat caught in sink,1.1991405340982078,1.1991405340984218,0.7755912366845449,2e-07,pass,miss
+late heating,held out,heat caught in sink,0.9446835822050877,0.9446835822052846,0.9295568215833604,2e-07,pass,miss
+double hot,held out,heat caught in sink,1.3515972387485735,1.3515972387488657,1.1043177890256666,2e-07,pass,miss
+low dose,held out,heat caught in sink,0.12502395161894334,0.12502395161896754,0.079643669753195,2e-07,pass,miss

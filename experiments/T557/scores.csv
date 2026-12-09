@@ -1,0 +1,11 @@
+case,role,channel,observed,candidate,rival,tolerance,candidate_pass,rival_pass
+one contact,control,probe excitation probability,0.6718228731580232,0.6718228731580235,0.6718228731580235,1e-09,True,True
+one contact,control,first bath cell excitation probability,0.32817712684197636,0.32817712684197653,0.32817712684197653,1e-09,True,True
+sorted pair,control,probe excitation probability,0.410794879647321,0.4107948796473213,0.4107948796473213,1e-09,True,True
+sorted pair,control,first bath cell excitation probability,0.27320193928721126,0.27320193928721137,0.27320193928721137,1e-09,True,True
+first cell revisited,held out,probe excitation probability,0.12423966365262498,0.12423966365262505,0.0064075217080024355,1e-09,True,False
+first cell revisited,held out,first bath cell excitation probability,0.523454656530432,0.5234546565304323,0.9829896561989874,1e-09,True,False
+second cell revisited,held out,probe excitation probability,0.5381142350528922,0.5381142350528926,0.16763145773734214,1e-09,True,False
+second cell revisited,held out,first bath cell excitation probability,0.10713817602567864,0.1071381760256787,0.5644222471477626,1e-09,True,False
+alternating cells,held out,probe excitation probability,0.17470332273094544,0.17470332273094566,0.0012933837541576655,1e-09,True,False
+alternating cells,held out,first bath cell excitation probability,0.154216209409869,0.1542162094098692,0.9640363551046662,1e-09,True,False

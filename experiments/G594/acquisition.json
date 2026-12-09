@@ -1,0 +1,238 @@
+[
+  {
+    "case": "cold twin",
+    "independent_ensemble_sizes": {
+      "instability": 0,
+      "oscillator": 0
+    },
+    "meter": {},
+    "rays": [
+      {
+        "a": 0.0,
+        "d_eta": 0.0,
+        "eta": 0.0,
+        "far_a": 0.0,
+        "far_proper": 2.0,
+        "lab_time": 2.0,
+        "lab_x": 0.0,
+        "mirror_color": 1.0,
+        "proper": 2.0,
+        "reflection_lab_t": 1.0,
+        "retained_heat": 0.0,
+        "return_segment_t": 2.0,
+        "returned_color": 1.0,
+        "sink_total": 0.0
+      },
+      {
+        "a": 0.0,
+        "d_eta": 0.0,
+        "eta": 0.0,
+        "far_a": 0.0,
+        "far_proper": 2.0,
+        "lab_time": 4.0,
+        "lab_x": 0.0,
+        "mirror_color": 1.0,
+        "proper": 2.0,
+        "reflection_lab_t": 1.0,
+        "retained_heat": 0.0,
+        "return_segment_t": 2.0,
+        "returned_color": 1.0,
+        "sink_total": 0.0
+      }
+    ]
+  },
+  {
+    "case": "single deposit",
+    "independent_ensemble_sizes": {
+      "instability": 0,
+      "oscillator": 0
+    },
+    "meter": {},
+    "rays": [
+      {
+        "a": 0.0,
+        "d_eta": 0.0,
+        "eta": 0.0,
+        "far_a": 0.0,
+        "far_proper": 2.0,
+        "lab_time": 2.0,
+        "lab_x": 0.0,
+        "mirror_color": 1.0,
+        "proper": 2.0,
+        "reflection_lab_t": 1.0,
+        "retained_heat": 0.28459876181850186,
+        "return_segment_t": 2.0,
+        "returned_color": 1.0,
+        "sink_total": 0.41540123818149816
+      }
+    ]
+  },
+  {
+    "case": "early heating",
+    "independent_ensemble_sizes": {
+      "instability": 0,
+      "oscillator": 0
+    },
+    "meter": {},
+    "rays": [
+      {
+        "a": 0.4,
+        "d_eta": 0.6729444732424259,
+        "eta": 0.6729444732424259,
+        "far_a": 0.28571428571428575,
+        "far_proper": 2.35530565634849,
+        "lab_time": 1.8122448979591839,
+        "lab_x": 0.5877551020408165,
+        "mirror_color": 0.7142857142857143,
+        "proper": 1.6823611831060645,
+        "reflection_lab_t": 1.2,
+        "retained_heat": 0.6566590823036458,
+        "return_segment_t": 1.8122448979591839,
+        "returned_color": 1.0000000000000002,
+        "sink_total": 0.7433409176963539
+      },
+      {
+        "a": -0.25,
+        "d_eta": -0.5753641449035609,
+        "eta": 0.09758032833886499,
+        "far_a": -0.3333333333333333,
+        "far_proper": 1.7260924347106825,
+        "lab_time": 4.320895691609974,
+        "lab_x": 1.5091043083900226,
+        "mirror_color": 1.3333333333333335,
+        "proper": 2.301456579614243,
+        "reflection_lab_t": 0.875,
+        "retained_heat": 0.2508594659017924,
+        "return_segment_t": 2.430555555555551,
+        "returned_color": 1.000000000000001,
+        "sink_total": 1.1991405340982078
+      }
+    ]
+  },
+  {
+    "case": "late heating",
+    "independent_ensemble_sizes": {
+      "instability": 0,
+      "oscillator": 0
+    },
+    "meter": {},
+    "rays": [
+      {
+        "a": 0.4,
+        "d_eta": 0.6729444732424259,
+        "eta": 0.6729444732424259,
+        "far_a": 0.28571428571428575,
+        "far_proper": 2.35530565634849,
+        "lab_time": 1.8122448979591839,
+        "lab_x": 0.5877551020408165,
+        "mirror_color": 0.7142857142857143,
+        "proper": 1.6823611831060645,
+        "reflection_lab_t": 1.2,
+        "retained_heat": 0.023452110082274675,
+        "return_segment_t": 1.8122448979591839,
+        "returned_color": 1.0000000000000002,
+        "sink_total": 0.02654788991772534
+      },
+      {
+        "a": -0.25,
+        "d_eta": -0.5753641449035609,
+        "eta": 0.09758032833886499,
+        "far_a": -0.3333333333333333,
+        "far_proper": 1.7260924347106825,
+        "lab_time": 4.320895691609974,
+        "lab_x": 1.5091043083900226,
+        "mirror_color": 1.3333333333333335,
+        "proper": 2.301456579614243,
+        "reflection_lab_t": 0.875,
+        "retained_heat": 0.5053164177949124,
+        "return_segment_t": 2.430555555555551,
+        "returned_color": 1.000000000000001,
+        "sink_total": 0.9446835822050877
+      }
+    ]
+  },
+  {
+    "case": "double hot",
+    "independent_ensemble_sizes": {
+      "instability": 0,
+      "oscillator": 0
+    },
+    "meter": {},
+    "rays": [
+      {
+        "a": 0.25,
+        "d_eta": 0.44628710262841953,
+        "eta": 0.44628710262841953,
+        "far_a": 0.2,
+        "far_proper": 2.2314355131420975,
+        "lab_time": 1.845,
+        "lab_x": 0.4049999999999999,
+        "mirror_color": 0.8,
+        "proper": 1.785148410513678,
+        "reflection_lab_t": 1.125,
+        "retained_heat": 0.4478411054872697,
+        "return_segment_t": 1.845,
+        "returned_color": 1.0000000000000002,
+        "sink_total": 0.5521588945127307
+      },
+      {
+        "a": 0.25,
+        "d_eta": 0.44628710262841953,
+        "eta": 0.8925742052568391,
+        "far_a": 0.2,
+        "far_proper": 2.2314355131420975,
+        "lab_time": 4.0636125000000005,
+        "lab_x": 1.7020125,
+        "mirror_color": 0.8,
+        "proper": 1.785148410513678,
+        "reflection_lab_t": 1.125,
+        "retained_heat": 0.6484027612514267,
+        "return_segment_t": 1.845,
+        "returned_color": 1.0000000000000002,
+        "sink_total": 1.3515972387485735
+      }
+    ]
+  },
+  {
+    "case": "low dose",
+    "independent_ensemble_sizes": {
+      "instability": 0,
+      "oscillator": 0
+    },
+    "meter": {},
+    "rays": [
+      {
+        "a": 0.4,
+        "d_eta": 0.6729444732424259,
+        "eta": 0.6729444732424259,
+        "far_a": 0.28571428571428575,
+        "far_proper": 2.35530565634849,
+        "lab_time": 1.8122448979591839,
+        "lab_x": 0.5877551020408165,
+        "mirror_color": 0.7142857142857143,
+        "proper": 1.6823611831060645,
+        "reflection_lab_t": 1.2,
+        "retained_heat": 0.07035633024682111,
+        "return_segment_t": 1.8122448979591839,
+        "returned_color": 1.0000000000000002,
+        "sink_total": 0.0796436697531789
+      },
+      {
+        "a": -0.25,
+        "d_eta": -0.5753641449035609,
+        "eta": 0.09758032833886499,
+        "far_a": -0.3333333333333333,
+        "far_proper": 1.7260924347106825,
+        "lab_time": 4.320895691609974,
+        "lab_x": 1.5091043083900226,
+        "mirror_color": 1.3333333333333335,
+        "proper": 2.301456579614243,
+        "reflection_lab_t": 0.875,
+        "retained_heat": 0.024976048381056676,
+        "return_segment_t": 2.430555555555551,
+        "returned_color": 1.000000000000001,
+        "sink_total": 0.12502395161894334
+      }
+    ]
+  }
+]

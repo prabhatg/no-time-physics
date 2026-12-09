@@ -1,0 +1,21 @@
+{
+  "assumptions": "In the rotating-wave resonant cavity, an excited two-state atom converts to a ground atom and one extra photon with coupling proportional to the square root of the final occupation. Pulse areas are integrals of g dt, preset in radians. A number-selective reader and an independently aligned internal-state analyzer have ideal unit detection. The full ladder-matrix evolution is the apparatus. Contact area, mode structure and the interaction Hamiltonian are supplied; an internal-state return is a phase-sensitive contact reading, not an elapsed-time derivation.",
+  "candidate_misses": 0,
+  "configurations": 5,
+  "finding": "At three photons, second-atom excitation probability was 0.35550313. The candidate predicted 0.35550313 and the rival predicted 0.65394758. Across 5 configured preparations, 0 candidate and 8 rival channel readings exceeded the tolerance.",
+  "id": "T536",
+  "kind": "simulation",
+  "readings": 10,
+  "rival_misses": 8,
+  "title": "An absorber interrogates a mode after one unreset emitting atom",
+  "worst_heldout": {
+    "candidate": 0.355503133583,
+    "candidate_error": 0.0,
+    "case": "three photons",
+    "channel": "second-atom excitation probability",
+    "reading": 0.355503133583,
+    "rival": 0.653947582181,
+    "rival_error": 0.298444448598,
+    "role": "held out"
+  }
+}

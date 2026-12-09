@@ -1,0 +1,86 @@
+[
+  {
+    "case": "zero gate",
+    "observed": [
+      0.0,
+      0.0
+    ],
+    "raw": {
+      "joint_dressed_hop_plus": 0.5,
+      "site_probabilities": [
+        1.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "case": "neutral link",
+    "observed": [
+      0.531109623182,
+      0.442591352652
+    ],
+    "raw": {
+      "joint_dressed_hop_plus": 0.721295676326,
+      "site_probabilities": [
+        0.468890376818,
+        0.531109623182
+      ]
+    }
+  },
+  {
+    "case": "positive background",
+    "observed": [
+      0.022606119219,
+      0.278927535805
+    ],
+    "raw": {
+      "joint_dressed_hop_plus": 0.639463767903,
+      "site_probabilities": [
+        0.977393880781,
+        0.022606119219
+      ]
+    }
+  },
+  {
+    "case": "negative background",
+    "observed": [
+      0.148129401655,
+      -0.694081882046
+    ],
+    "raw": {
+      "joint_dressed_hop_plus": 0.152959058977,
+      "site_probabilities": [
+        0.851870598345,
+        0.148129401655
+      ]
+    }
+  },
+  {
+    "case": "reversed drive",
+    "observed": [
+      0.572429869208,
+      -0.98034751793
+    ],
+    "raw": {
+      "joint_dressed_hop_plus": 0.009826241035,
+      "site_probabilities": [
+        0.427570130792,
+        0.572429869208
+      ]
+    }
+  },
+  {
+    "case": "resonant preparation",
+    "observed": [
+      0.572140317367,
+      0.893572686745
+    ],
+    "raw": {
+      "joint_dressed_hop_plus": 0.946786343372,
+      "site_probabilities": [
+        0.427859682633,
+        0.572140317367
+      ]
+    }
+  }
+]

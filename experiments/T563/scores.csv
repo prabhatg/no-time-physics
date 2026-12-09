@@ -1,0 +1,7 @@
+case,purpose,observable,candidate,rival,measured,candidate_residual,rival_residual,candidate_limit,rival_limit,candidate_pass,rival_pass
+circular reference,control,ticks,-0.0,-0.0,9.682468466780356e-19,9.682468466780356e-19,9.682468466780356e-19,1e-07,1e-07,True,True
+pericentre reference,control,ticks,-0.0,-0.0,-0.0,0.0,0.0,1e-07,1e-07,True,True
+outbound survey,holdout,ticks,-0.001837776331616106,-0.0010838168109530881,-0.0018377763315485414,6.756466046364817e-14,-0.0007539595205954533,1e-07,1e-07,True,False
+inbound survey,holdout,ticks,0.002499805796327509,0.001388780997959727,0.0024998057975227817,1.1952726135244784e-12,0.0011110247995630546,1e-07,1e-07,True,False
+near periapsis,holdout,ticks,-0.0008749961772771933,-0.0005531585028763865,-0.0008749961772768056,3.877106968808164e-16,-0.00032183767440041914,1e-07,1e-07,True,False
+missing gate,miss,ticks,,,,,,1e-07,1e-07,,

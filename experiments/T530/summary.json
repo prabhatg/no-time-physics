@@ -1,0 +1,12 @@
+{
+  "assumptions": "The first three groups use 1+1 flat Minkowski propagation in the inertial simulator, c=1, and programmed Born-rigid accelerating segments terminated by the rear return. The two mirror worldlines and instantaneous coordinated changes in support acceleration are supplied. An optical receiver or stage sees local colors, events or marks. It cannot inspect an inertial trajectory. A fixed optical history no longer determines the heated clock. The simulated reservoir law and thermal susceptibility are decisive.",
+  "batch": 202,
+  "candidate_pass": 8,
+  "finding": "In early heating, heated Ramsey X read -0.9493411; the frozen candidate predicted -0.9493411 and the rival -0.9995358. Across 8 held-out readings, 8 met the candidate limit and 4 the rival limit.",
+  "id": "T530",
+  "interpretation": "A fixed optical history no longer determines the heated clock. The simulated reservoir law and thermal susceptibility are decisive.",
+  "kind": "simulation",
+  "num_heldout": 8,
+  "rival_pass": 4,
+  "title": "Heat retained at successive contacts splits two clocks"
+}

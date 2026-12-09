@@ -1,0 +1,157 @@
+{
+  "id": "G618",
+  "title": "A local energy record limits whole-specimen reversal",
+  "kind": "simulation",
+  "model": "collision",
+  "mode": "echo",
+  "channels": [
+    "joint initial-string return probability"
+  ],
+  "cases": [
+    {
+      "name": "unmarked inverse",
+      "mode": "echo",
+      "role": "control",
+      "preparation": {
+        "100": 1.0
+      },
+      "schedule": [
+        [
+          1,
+          0.7,
+          false
+        ],
+        [
+          1,
+          -0.7,
+          false
+        ]
+      ],
+      "tolerance": [
+        1e-09
+      ]
+    },
+    {
+      "name": "meter in sharp state",
+      "mode": "echo",
+      "role": "control",
+      "preparation": {
+        "100": 1.0
+      },
+      "schedule": [
+        [
+          1,
+          0,
+          true
+        ],
+        [
+          1,
+          0,
+          false
+        ]
+      ],
+      "tolerance": [
+        1e-09
+      ]
+    },
+    {
+      "name": "half exchange mark",
+      "mode": "echo",
+      "role": "held out",
+      "preparation": {
+        "100": 1.0
+      },
+      "schedule": [
+        [
+          1,
+          0.7853981633974483,
+          true
+        ],
+        [
+          1,
+          -0.7853981633974483,
+          false
+        ]
+      ],
+      "tolerance": [
+        1e-09
+      ]
+    },
+    {
+      "name": "inverse on two bonds",
+      "mode": "echo",
+      "role": "held out",
+      "preparation": {
+        "100": 1.0
+      },
+      "schedule": [
+        [
+          1,
+          0.61,
+          false
+        ],
+        [
+          2,
+          0.93,
+          true
+        ],
+        [
+          2,
+          -0.93,
+          false
+        ],
+        [
+          1,
+          -0.61,
+          false
+        ]
+      ],
+      "tolerance": [
+        1e-09
+      ]
+    },
+    {
+      "name": "both baths marked",
+      "mode": "echo",
+      "role": "held out",
+      "preparation": {
+        "100": 1.0
+      },
+      "schedule": [
+        [
+          1,
+          0.61,
+          true
+        ],
+        [
+          2,
+          0.93,
+          true
+        ],
+        [
+          2,
+          -0.93,
+          false
+        ],
+        [
+          1,
+          -0.61,
+          false
+        ]
+      ],
+      "tolerance": [
+        1e-09
+      ]
+    }
+  ],
+  "question": "Does reversing every exchange restore the complete microscopic preparation after an intermediate bath observation?",
+  "theory": "Trace out the independent bath marks before applying the inverse contact sequence. The rival reverses only the exchange pulses and treats the intervening observation as reversible on the three cells alone.",
+  "decision": "B211 showed that one common stopping event leaves clock covariance and that single-cell calibration can miss a collective preparation failure. The next question is whether repeated exchanges also retain amplitudes and meter records that population calibration misses.",
+  "meaning": "Reversing the unitary contacts can leave entropy in an inaccessible detector. Whole-specimen return directly tests this loss of reversibility.",
+  "reader": "The three cells carry binary equal-gap excitations. Terminal counters read computational-basis populations or coincidences. Each contact partial swap acts on the probe and the addressed bath cell only. If enabled, a perfectly resolving meter marks that bath cell in its energy basis after the contact. Ignoring its readout traces over the marks.",
+  "assumptions": "All gates are externally sequenced. The apparatus supplies the exchange unitary, dimensionless scattering angles, energy degeneracy, preparation probabilities and projective-meter basis. This sequence does not generate its own propagation times, interaction scale or irreversible thermal law.",
+  "calibration": "A one-contact exchange on unlike cells transfers population sin\u00b2(theta). A phase-referenced calibration sets the sign and branch of theta, including an inverse pulse. Preparations and meters are calibrated separately; no gate or visibility is adjusted on held-out schedules.",
+  "limits": "The first two schedules are controls. Remaining schedules are held out. The 1e-9 absolute probability bound allows floating-point error and is far below changes of order 1e-2. The apparatus enumerates the complete quantum ensemble, including discarded meter records. Issued and returned weight are each one.",
+  "method": "The forecast adds amplitudes for exchange/no-exchange histories with the same final bit string and same meter record, then squares them. The benchmark independently constructs 8\u00d78 swap matrices by tensor permutation, diagonalizes them for unitary evolution, and applies a density-matrix dephasing channel for each meter. Raw final basis distributions are saved by preparation.",
+  "seed": 908618
+}

@@ -1,0 +1,155 @@
+[
+  {
+    "case": "idle control",
+    "observed": [
+      1.0,
+      0.0
+    ],
+    "raw": {
+      "columns": [
+        "first_emission",
+        "occupation",
+        "weight",
+        "second_positive_conditional",
+        "second_signal"
+      ],
+      "record_bins": [
+        [
+          0,
+          0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ]
+    }
+  },
+  {
+    "case": "vacuum",
+    "observed": [
+      0.874290694673,
+      -0.058508350941
+    ],
+    "raw": {
+      "columns": [
+        "first_emission",
+        "occupation",
+        "weight",
+        "second_positive_conditional",
+        "second_signal"
+      ],
+      "record_bins": [
+        [
+          1,
+          1,
+          0.534574224327,
+          0.882421093642,
+          0.764842187284
+        ],
+        [
+          0,
+          0,
+          0.465425775673,
+          1.0,
+          1.0
+        ]
+      ]
+    }
+  },
+  {
+    "case": "one photon",
+    "observed": [
+      -0.360713393575,
+      -0.000159459101
+    ],
+    "raw": {
+      "columns": [
+        "first_emission",
+        "occupation",
+        "weight",
+        "second_positive_conditional",
+        "second_signal"
+      ],
+      "record_bins": [
+        [
+          1,
+          2,
+          0.99982780035,
+          0.31956355993,
+          -0.36087288014
+        ],
+        [
+          0,
+          1,
+          0.00017219965,
+          0.78264976558,
+          0.56529953116
+        ]
+      ]
+    }
+  },
+  {
+    "case": "three photons",
+    "observed": [
+      -0.468965883172,
+      -0.047446721292
+    ],
+    "raw": {
+      "columns": [
+        "first_emission",
+        "occupation",
+        "weight",
+        "second_positive_conditional",
+        "second_signal"
+      ],
+      "record_bins": [
+        [
+          1,
+          4,
+          0.894507373615,
+          0.238995912423,
+          -0.522008175155
+        ],
+        [
+          0,
+          3,
+          0.105492626385,
+          0.490398753549,
+          -0.019202492902
+        ]
+      ]
+    }
+  },
+  {
+    "case": "reversed analysis",
+    "observed": [
+      -0.819638338547,
+      -0.071280163552
+    ],
+    "raw": {
+      "columns": [
+        "first_emission",
+        "occupation",
+        "weight",
+        "second_positive_conditional",
+        "second_signal"
+      ],
+      "record_bins": [
+        [
+          1,
+          3,
+          0.535217224009,
+          0.023590892703,
+          -0.952818214594
+        ],
+        [
+          0,
+          2,
+          0.464782775991,
+          0.16686198936,
+          -0.66627602128
+        ]
+      ]
+    }
+  }
+]

@@ -1,0 +1,98 @@
+{
+  "cases": [
+    {
+      "name": "coasting at rest",
+      "role": "control",
+      "z": 0.6,
+      "apparatus": {
+        "omega_m": null,
+        "A": 0.0
+      },
+      "pilot": 0.0,
+      "bench_A": 0.0,
+      "beams": [
+        -1
+      ],
+      "local_reader": true
+    },
+    {
+      "name": "cosmic twin",
+      "role": "holdout",
+      "z": 0.6,
+      "apparatus": {
+        "omega_m": 0.3,
+        "A": 0.0
+      },
+      "pilot": 0.13199222353713902,
+      "bench_A": 0.0,
+      "beams": [
+        -1
+      ],
+      "local_reader": true
+    },
+    {
+      "name": "accelerated twin",
+      "role": "holdout",
+      "z": 0.6,
+      "apparatus": {
+        "omega_m": null,
+        "A": -0.13199222353713902
+      },
+      "pilot": 0.13199222353713902,
+      "bench_A": -0.13199222353713902,
+      "beams": [
+        -1
+      ],
+      "local_reader": true
+    },
+    {
+      "name": "mixed twin",
+      "role": "holdout",
+      "z": 0.6,
+      "apparatus": {
+        "omega_m": 0.18,
+        "A": 0.08806386822330048
+      },
+      "pilot": 0.13199222353713902,
+      "bench_A": 0.08806386822330048,
+      "beams": [
+        -1
+      ],
+      "local_reader": true
+    },
+    {
+      "name": "reversed local drive",
+      "role": "holdout",
+      "z": 0.6,
+      "apparatus": {
+        "omega_m": null,
+        "A": 0.13199222353713902
+      },
+      "pilot": -0.13199222353713902,
+      "bench_A": 0.13199222353713902,
+      "beams": [
+        -1
+      ],
+      "local_reader": true
+    },
+    {
+      "name": "missing antipode and proof mass",
+      "role": "missing",
+      "z": 0.6,
+      "apparatus": {
+        "omega_m": null,
+        "A": -0.13199222353713902
+      },
+      "pilot": 0.13199222353713902,
+      "bench_A": null,
+      "beams": [],
+      "local_reader": false
+    }
+  ],
+  "half_baselines": [
+    0.0004,
+    0.0002
+  ],
+  "tolerance": 3e-07,
+  "calibration": "c=H0=1, local proper-clock intervals; unity signed proof-mass gain in cH0 units"
+}

@@ -1,0 +1,6 @@
+case,role,channel,observed,candidate,rival,tolerance,candidate_pass,rival_pass
+one balanced contact,control,probe excitation probability,0.708797251979179,0.7087972519791792,0.7087972519791792,1e-09,True,True
+idle source,control,probe excitation probability,0.9999999999999996,1.0,1.0,1e-09,True,True
+two square roots,held out,probe excitation probability,1.232595164407831e-32,4.930380657631324e-32,0.5,1e-09,True,False
+three weak contacts,held out,probe excitation probability,0.357405470377489,0.3574054703774896,0.7695557888428224,1e-09,True,False
+one spectator visit,held out,probe excitation probability,0.10601182248873144,0.10601182248873145,0.5258896840340914,1e-09,True,False

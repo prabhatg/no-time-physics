@@ -1,0 +1,42 @@
+{
+  "id": "T521",
+  "title": "The second use of a measured spin reference",
+  "question": "Does the first scattering condition the joint law at the second and fourth contact when the same physical reference is reused?",
+  "design": "T520 observed positive same-shot covariance and source losses. Reuse the selected source with fresh identical probe spins, reading source m through a projective pointer at every contact and retaining the source level even when the electrical read fails. The branch (X or Z) is selected before the train. Conditional backaction includes both gains and losses. Independent trains at fresh, twice-used, and four-use depths avoid treating correlated contacts as independent samples. Compare with repolarizing after each contact.",
+  "interpret": "A reference carried through measured contacts produces a depth-dependent record.",
+  "limitations": "The projective m readout dephases the source after every contact, including missed electrical outputs; entangled and unread coherent sources require a different quantum instrument.",
+  "seed": 124565,
+  "cases": [
+    {
+      "name": "second-use",
+      "j": 1,
+      "theta": 45,
+      "n": 20000,
+      "depth": 2,
+      "rival": "reset"
+    },
+    {
+      "name": "fresh-control",
+      "j": 1,
+      "theta": 45,
+      "n": 8000,
+      "rival": "reset"
+    },
+    {
+      "name": "fourth-use",
+      "j": 1,
+      "theta": 45,
+      "n": 20000,
+      "depth": 4,
+      "rival": "reset"
+    },
+    {
+      "name": "aligned-train",
+      "j": 1,
+      "theta": 0,
+      "n": 8000,
+      "depth": 4,
+      "rival": "reset"
+    }
+  ]
+}

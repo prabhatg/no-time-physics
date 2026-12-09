@@ -1,0 +1,5 @@
+# Bibliographic correction
+
+The frozen input identifies the correct TWIST paper by arXiv ID, journal, volume and article number. Its first author is A. Hillairet and its second author is R. Bayes. Cite A. Hillairet et al. (TWIST Collaboration), Physical Review D 85, 092013 (2012). The input's first-author shorthand is incorrect. The inspected abstract gives δ = 0.75049 ± 0.00021 (statistical) ± 0.00027 (systematic). The source, coefficient, errors and two forecasts are identical to those in the original registered calculation. [Primary paper](https://doi.org/10.1103/PhysRevD.85.092013)
+
+In the massless Michel basis, the δ term in the angle-dependent spectrum is proportional to x²(4x−3). Its integral on [0,1] vanishes. At fixed ρ=3/4 and δ=1/4 the angular contrast is independent of x; at δ=3/4 it is proportional to (2x−1)/(3−2x). Radiative and apparatus corrections enter the published fit. The distant factorized rival is scored as a diagnostic of coefficient size. Extrapolating the local Gaussian fit to assign it a discovery significance would require a new likelihood evaluation.

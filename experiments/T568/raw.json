@@ -1,0 +1,344 @@
+[
+  {
+    "case": "calibration source plane",
+    "issued": [
+      {
+        "issuance": 13.4,
+        "hits": {
+          "+": {
+            "tick": 41966,
+            "pixel": 5545
+          },
+          "-": {
+            "tick": 49830,
+            "pixel": -3545
+          }
+        }
+      },
+      {
+        "issuance": 19.7602,
+        "hits": {
+          "+": {
+            "tick": 68017,
+            "pixel": 5545
+          },
+          "-": {
+            "tick": 75881,
+            "pixel": -3545
+          }
+        }
+      },
+      {
+        "issuance": 35.2117,
+        "hits": {
+          "+": {
+            "tick": 131306,
+            "pixel": 5545
+          },
+          "-": {
+            "tick": 139171,
+            "pixel": -3545
+          }
+        }
+      },
+      {
+        "issuance": 55.034,
+        "hits": {
+          "+": {
+            "tick": 212498,
+            "pixel": 5545
+          },
+          "-": {
+            "tick": 220363,
+            "pixel": -3545
+          }
+        }
+      },
+      {
+        "issuance": 75.1062,
+        "hits": {
+          "+": {
+            "tick": 294714,
+            "pixel": 5545
+          },
+          "-": {
+            "tick": 302579,
+            "pixel": -3545
+          }
+        }
+      }
+    ]
+  },
+  {
+    "case": "near source plane",
+    "issued": [
+      {
+        "issuance": 13.4,
+        "hits": {
+          "+": {
+            "tick": 45944,
+            "pixel": 3626
+          },
+          "-": {
+            "tick": 53021,
+            "pixel": -1826
+          }
+        }
+      },
+      {
+        "issuance": 19.7602,
+        "hits": {
+          "+": {
+            "tick": 71995,
+            "pixel": 3626
+          },
+          "-": {
+            "tick": 79073,
+            "pixel": -1826
+          }
+        }
+      },
+      {
+        "issuance": 35.2117,
+        "hits": {
+          "+": {
+            "tick": 135284,
+            "pixel": 3626
+          }
+        }
+      },
+      {
+        "issuance": 55.034,
+        "hits": {
+          "+": {
+            "tick": 216476,
+            "pixel": 3626
+          },
+          "-": {
+            "tick": 223554,
+            "pixel": -1826
+          }
+        }
+      },
+      {
+        "issuance": 75.1062,
+        "hits": {
+          "+": {
+            "tick": 298692,
+            "pixel": 3626
+          },
+          "-": {
+            "tick": 305770,
+            "pixel": -1826
+          }
+        }
+      }
+    ]
+  },
+  {
+    "case": "far source plane",
+    "issued": [
+      {
+        "issuance": 13.4,
+        "hits": {
+          "+": {
+            "tick": 38405,
+            "pixel": 7199
+          },
+          "-": {
+            "tick": 47449,
+            "pixel": -4899
+          }
+        }
+      },
+      {
+        "issuance": 19.7602,
+        "hits": {
+          "-": {
+            "tick": 73501,
+            "pixel": -4899
+          }
+        }
+      },
+      {
+        "issuance": 35.2117,
+        "hits": {
+          "+": {
+            "tick": 127746,
+            "pixel": 7199
+          },
+          "-": {
+            "tick": 136790,
+            "pixel": -4899
+          }
+        }
+      },
+      {
+        "issuance": 55.034,
+        "hits": {
+          "+": {
+            "tick": 208938,
+            "pixel": 7199
+          },
+          "-": {
+            "tick": 217982,
+            "pixel": -4899
+          }
+        }
+      },
+      {
+        "issuance": 75.1062,
+        "hits": {
+          "+": {
+            "tick": 291154,
+            "pixel": 7199
+          },
+          "-": {
+            "tick": 300198,
+            "pixel": -4899
+          }
+        }
+      }
+    ]
+  },
+  {
+    "case": "opposite source offset",
+    "issued": [
+      {
+        "issuance": 13.4,
+        "hits": {
+          "+": {
+            "tick": 43616,
+            "pixel": 6372
+          },
+          "-": {
+            "tick": 38505,
+            "pixel": -7672
+          }
+        }
+      },
+      {
+        "issuance": 19.7602,
+        "hits": {
+          "+": {
+            "tick": 69668,
+            "pixel": 6372
+          },
+          "-": {
+            "tick": 64556,
+            "pixel": -7672
+          }
+        }
+      },
+      {
+        "issuance": 35.2117,
+        "hits": {
+          "+": {
+            "tick": 132957,
+            "pixel": 6372
+          },
+          "-": {
+            "tick": 127845,
+            "pixel": -7672
+          }
+        }
+      },
+      {
+        "issuance": 55.034,
+        "hits": {
+          "+": {
+            "tick": 214149,
+            "pixel": 6372
+          },
+          "-": {
+            "tick": 209037,
+            "pixel": -7672
+          }
+        }
+      },
+      {
+        "issuance": 75.1062,
+        "hits": {
+          "+": {
+            "tick": 296365,
+            "pixel": 6372
+          },
+          "-": {
+            "tick": 291253,
+            "pixel": -7672
+          }
+        }
+      }
+    ]
+  },
+  {
+    "case": "symmetric held-out double",
+    "issued": [
+      {
+        "issuance": 13.4,
+        "hits": {
+          "+": {
+            "tick": 44182,
+            "pixel": 5444
+          },
+          "-": {
+            "tick": 44182,
+            "pixel": -5444
+          }
+        }
+      },
+      {
+        "issuance": 19.7602,
+        "hits": {
+          "+": {
+            "tick": 70234,
+            "pixel": 5444
+          },
+          "-": {
+            "tick": 70234,
+            "pixel": -5444
+          }
+        }
+      },
+      {
+        "issuance": 35.2117,
+        "hits": {
+          "+": {
+            "tick": 133523,
+            "pixel": 5444
+          },
+          "-": {
+            "tick": 133523,
+            "pixel": -5444
+          }
+        }
+      },
+      {
+        "issuance": 55.034,
+        "hits": {
+          "+": {
+            "tick": 214715,
+            "pixel": 5444
+          },
+          "-": {
+            "tick": 214715,
+            "pixel": -5444
+          }
+        }
+      },
+      {
+        "issuance": 75.1062,
+        "hits": {
+          "+": {
+            "tick": 296931,
+            "pixel": 5444
+          },
+          "-": {
+            "tick": 296931,
+            "pixel": -5444
+          }
+        }
+      }
+    ]
+  }
+]

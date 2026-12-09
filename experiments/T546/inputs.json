@@ -1,0 +1,76 @@
+{
+  "id": "T546",
+  "title": "Weak-decay polarimetry after a reversible phase pulse",
+  "observable": "Signed hemisphere yield per issued stop following a reverse-frequency pulse at t_flip; decays before the pulse keep their original phase.",
+  "rival": "Propagate the original positive frequency through the reversal.",
+  "cal": "Pulse-free gate ends before t_flip; calibrate initial polarization at zero field and the flip sign separately.",
+  "interpret": "The reverse-frequency intervention tests which side of a material pulse each terminal decay occurs on. Its timing is set by an external sequencer.",
+  "unit": "signed events per issue",
+  "kind": "simulation",
+  "cases": [
+    {
+      "lo": 0.1,
+      "hi": 0.7,
+      "w": 1.8,
+      "P": 0.95,
+      "phi": 0.1,
+      "flip": 0.9,
+      "x0": 0.62,
+      "x1": 0.98,
+      "N": 240000,
+      "label": "before pulse"
+    },
+    {
+      "lo": 1.0,
+      "hi": 2.8,
+      "w": 1.8,
+      "P": 0.95,
+      "phi": 0.1,
+      "flip": 0.9,
+      "x0": 0.62,
+      "x1": 0.98,
+      "N": 240000,
+      "label": "echo window"
+    },
+    {
+      "lo": 0.4,
+      "hi": 2.8,
+      "w": 2.9,
+      "P": 0.95,
+      "phi": 0.1,
+      "flip": 0.26,
+      "x0": 0.62,
+      "x1": 0.98,
+      "N": 240000,
+      "label": "early reversal"
+    },
+    {
+      "lo": 0.1,
+      "hi": 2.8,
+      "w": 0,
+      "P": 0.95,
+      "phi": 0.1,
+      "flip": 0.9,
+      "x0": 0.62,
+      "x1": 0.98,
+      "N": 240000,
+      "label": "zero field"
+    },
+    {
+      "lo": 1.0,
+      "hi": 2.8,
+      "w": 1.8,
+      "P": -0.95,
+      "phi": 0.1,
+      "flip": 0.9,
+      "x0": 0.62,
+      "x1": 0.98,
+      "N": 240000,
+      "label": "reversed preparation"
+    }
+  ],
+  "seed": 419282,
+  "sources": "",
+  "tol": 0.01,
+  "assumptions": "Positive muons start at rest, polarized along the analyzer, with an externally calibrated exponential mean life. A uniform field sets angular speed in radians per mean life. The massless leading V\u2212A spectrum, stable timing electronics, perfect angular sign, and independent energy endpoint are supplied. The clock and weak interaction law are model inputs."
+}

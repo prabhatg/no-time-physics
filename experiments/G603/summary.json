@@ -1,0 +1,21 @@
+{
+  "assumptions": "An oriented electric link joins two occupation sites. Moving a quantum from L to R increases flux by one unit. The prescribed electric energy is gE\u00b2/2, the hopping amplitude is \u2212k, and v is the potential added on R. A field-independent matter preparation sets the boundary flux m. The full matter \u00d7 electric-link Hamiltonian supplies a numerical apparatus. A level-resolved electric meter, site meter, and reference-assisted hopping analyzer have ideal response. Gauge charge, Hilbert space, hopping in energy units, \u210f=1, boundary field, gate duration, orientation and controls are supplied. The model has one link and no propagating photon.",
+  "candidate_misses": 0,
+  "configurations": 6,
+  "finding": "At negative background, change of electric energy [energy] was -0.3622889. The candidate predicted -0.3622889 and the rival predicted 0.12076297. Across 6 configured preparations, 0 candidate and 8 rival channel readings exceeded the tolerance.",
+  "id": "G603",
+  "kind": "simulation",
+  "readings": 12,
+  "rival_misses": 8,
+  "title": "A field calorimeter can register energy release on a forward matter transfer",
+  "worst_heldout": {
+    "candidate": -0.36228889617,
+    "candidate_error": 0.0,
+    "case": "negative background",
+    "channel": "change of electric energy [energy]",
+    "reading": -0.36228889617,
+    "rival": 0.12076296539,
+    "rival_error": 0.48305186156,
+    "role": "held out"
+  }
+}

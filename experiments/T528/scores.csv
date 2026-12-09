@@ -1,0 +1,6 @@
+case,role,reading,observed,candidate,rival,threshold,candidate_status,rival_status
+two rest returns,control,rear proper interval,4.0,4.0,4.0,1e-07,pass,pass
+out then brake,held out,rear proper interval,4.103849111526433,4.103849111526433,4.0,1e-07,pass,miss
+brake then out,held out,rear proper interval,4.103849111526433,4.103849111526433,4.0,1e-07,pass,miss
+unequal order A,held out,rear proper interval,5.583813135073646,5.583813135073657,6.0,1e-07,pass,miss
+unequal order B,held out,rear proper interval,5.583813135073646,5.583813135073657,6.0,1e-07,pass,miss

@@ -1,0 +1,13 @@
+case,role,reading,observed,candidate,rival,threshold,candidate_status,rival_status
+cold twin,control,heated Ramsey X,-0.7890147472295314,-0.7890147472295311,-0.7890147472295311,2e-07,pass,pass
+cold twin,control,shielded survival fraction,0.3248,0.32627979462303947,0.32627979462303947,0.009,pass,pass
+single deposit,control,heated Ramsey X,-0.012601696547281493,-0.012601696547349656,-0.012601696547349656,2e-07,pass,pass
+single deposit,control,shielded survival fraction,0.5707375,0.5712090638488149,0.5712090638488149,0.009,pass,pass
+early heating,held out,heated Ramsey X,-0.9493411005050014,-0.949341100504945,-0.9995358188111613,2e-07,pass,miss
+early heating,held out,shielded survival fraction,0.3250875,0.3277615313578953,0.3277615313578953,0.009,pass,pass
+late heating,held out,heated Ramsey X,-0.9940313042949179,-0.9940313042948999,-0.9953177641737175,2e-07,pass,miss
+late heating,held out,shielded survival fraction,0.32855,0.3277615313578953,0.3277615313578953,0.009,pass,pass
+double hot,held out,heated Ramsey X,-0.9821339828757963,-0.9821339828757508,-0.9998859077757849,2e-07,pass,miss
+double hot,held out,shielded survival fraction,0.3667875,0.36799603700194,0.36799603700194,0.009,pass,pass
+low dose,held out,heated Ramsey X,-0.8428319288753783,-0.8428319288753907,-0.8220542991206954,2e-07,pass,miss
+low dose,held out,shielded survival fraction,0.326225,0.3277615313578953,0.3277615313578953,0.009,pass,pass

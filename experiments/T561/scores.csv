@@ -1,0 +1,7 @@
+case,purpose,observable,candidate,rival,measured,candidate_residual,rival_residual,candidate_limit,rival_limit,candidate_pass,rival_pass
+release gate,control,ticks,-0.0,-0.0,0.0,0.0,0.0,2e-08,2e-08,True,True
+equal masses,control,ticks,-0.0,-0.0,0.0,0.0,0.0,2e-08,2e-08,True,True
+light test body,holdout,ticks,-0.002381774013479167,-0.002071135324848517,-0.002381774013674302,-1.951347070039411e-13,-0.00031063868882578484,2e-08,2e-08,True,False
+comparable masses,holdout,ticks,-0.0012023033861861614,-0.0010000266153614244,-0.0012023033865134862,-3.2732475584162923e-13,-0.00020227677115206184,2e-08,2e-08,True,False
+reversed masses,holdout,ticks,0.0013685447363792585,0.001182038349812535,0.0013685447365110236,1.3176504158607383e-13,0.00018650638669848868,2e-08,2e-08,True,False
+closed gate,miss,ticks,,,,,,2e-08,2e-08,,

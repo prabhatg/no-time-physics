@@ -1,0 +1,6 @@
+case,purpose,observable,candidate,rival,measured,candidate_residual,rival_residual,candidate_limit,rival_limit,candidate_pass,rival_pass
+edge-on front calibration,control,ticks,0.0,0.0,0.0,0.0,0.0,1e-08,1e-08,True,True
+near-side spot,holdout,ticks,0.0588025428532996,0.0588025428532996,0.0588025428532994,-1.942890293094024e-16,-1.942890293094024e-16,1e-08,1e-08,True,True
+far-side matched spot,holdout,ticks,0.3611974571467004,0.058802542853299625,0.36119745714670015,-2.220446049250313e-16,0.30239491429340054,1e-08,1e-08,True,False
+inner tilted annulus,holdout,ticks,0.04579626314476391,0.04579626314476391,0.04579626314476357,-3.400058012914542e-16,-3.400058012914542e-16,1e-08,1e-08,True,True
+unreadable line,miss,ticks,,,,,,1e-08,1e-08,,

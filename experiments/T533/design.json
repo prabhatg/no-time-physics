@@ -1,0 +1,66 @@
+{
+  "assumptions": "The evaluator supplies a static 1+1 metric ds\u00b2=\u2212N(x)\u00b2dt\u00b2+dx\u00b2 with positive lapse N=1+q x/L (1\u2212x/L), a fixed marked span and synchronized supported emitters. The rear clock sets the time unit. No field equation or G is inferred. One interior frequency standard is informative within the specified quadratic family. A general lapse profile requires more information; geometry is supplied.",
+  "batch": 203,
+  "cases": [
+    {
+      "apparatus": {
+        "length": 1.0,
+        "q": 0.0
+      },
+      "name": "flat control",
+      "reader": {
+        "length": 1.0,
+        "mid_ratio": 1.0
+      },
+      "role": "control"
+    },
+    {
+      "apparatus": {
+        "length": 1.0,
+        "q": 2.4
+      },
+      "name": "fast center",
+      "reader": {
+        "length": 1.0,
+        "mid_ratio": 1.6
+      },
+      "role": "held out"
+    },
+    {
+      "apparatus": {
+        "length": 1.0,
+        "q": -1.8
+      },
+      "name": "slow center",
+      "reader": {
+        "length": 1.0,
+        "mid_ratio": 0.55
+      },
+      "role": "held out"
+    },
+    {
+      "apparatus": {
+        "length": 1.7,
+        "q": 0.75
+      },
+      "name": "long channel",
+      "reader": {
+        "length": 1.7,
+        "mid_ratio": 1.1875
+      },
+      "role": "held out"
+    }
+  ],
+  "focus": "fast center",
+  "id": "T533",
+  "interpretation": "One interior frequency standard is informative within the specified quadratic family. A general lapse profile requires more information; geometry is supplied.",
+  "labels": [
+    "rear light-return interval"
+  ],
+  "mode": "curved_lapse",
+  "seed": 29971,
+  "title": "Equal endpoint clock colors can hide a different light-return interval",
+  "tol": [
+    2e-07
+  ]
+}

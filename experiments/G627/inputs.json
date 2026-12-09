@@ -1,0 +1,19 @@
+{
+  "binary": "NLTT 11748",
+  "P_day": 0.235060485,
+  "sigma_P_day": 0.000000003,
+  "K1_km_s": 273.4,
+  "sigma_K1_km_s": 0.5,
+  "c_km_s": 299792.458,
+  "day_in_seconds": 86400,
+  "calibration_models": [
+    {"radius_factor": 1.00, "q": 0.192, "sigma_q": 0.008},
+    {"radius_factor": 1.02, "q": 0.201, "sigma_q": 0.008},
+    {"radius_factor": 1.04, "q": 0.210, "sigma_q": 0.007},
+    {"radius_factor": 1.06, "q": 0.219, "sigma_q": 0.007}
+  ],
+  "primary_radius_factor": 1.02,
+  "sigma_observed_s": 0.6,
+  "z_critical": 1.96,
+  "provenance": "Kaplan et al. 2014, ApJ 780:167, Section 4.1 equations 4–5 and Table 2. https://arxiv.org/pdf/1311.6831 ; https://doi.org/10.1088/0004-637X/780/2/167"
+}

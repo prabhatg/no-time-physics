@@ -1,0 +1,23 @@
+{
+  "additional_postfreeze_files": [
+    "replay-targets.txt"
+  ],
+  "changed_since_freeze": [],
+  "commits": 2,
+  "executables": [
+    "replay.sh"
+  ],
+  "experiment": "T562",
+  "forecasts": [
+    "forecast.json"
+  ],
+  "freeze": "1b41963dd21676b851a218fccae217281c125868",
+  "head": "22df39608eace50cfc3bb7fc081f033b3960708c",
+  "output_paths": [
+    "instrument.json",
+    "scores.csv",
+    "summary.json",
+    "result.md",
+    "figure.svg"
+  ]
+}

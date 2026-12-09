@@ -1,0 +1,32 @@
+{
+  "additional_postfreeze_files": [
+    "environment.txt",
+    "replay-targets.txt"
+  ],
+  "changed_since_freeze": [],
+  "commits": 3,
+  "executables": [
+    "replay.sh"
+  ],
+  "experiment": "G585",
+  "forecasts": [
+    "forecasts.json"
+  ],
+  "freeze": "58aa23f576e594268802f9449d0315c96e25bb7d",
+  "head": "1e05862d49bbe8b6cf67a1eb0dd3837329cd638c",
+  "output_paths": [
+    "aligned-zero.audit-i8.z",
+    "aligned-zero.i16le.z",
+    "figure.svg",
+    "forecasts.json",
+    "result.md",
+    "scores.json",
+    "soft-heldout.audit-i8.z",
+    "soft-heldout.i16le.z",
+    "soft-higher-force.audit-i8.z",
+    "soft-higher-force.i16le.z",
+    "stiff-matched.audit-i8.z",
+    "stiff-matched.i16le.z",
+    "summary.json"
+  ]
+}

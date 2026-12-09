@@ -1,0 +1,51 @@
+[
+  {
+    "case": "release gate",
+    "force": 0.27,
+    "calibrated_inertial_acceleration": 0.27,
+    "old_GM": 4,
+    "new_GM": 4.0,
+    "scale": 1,
+    "status": "returned"
+  },
+  {
+    "case": "equal masses",
+    "force": 0.27,
+    "calibrated_inertial_acceleration": 0.135,
+    "old_GM": 4,
+    "new_GM": 4.0,
+    "scale": 1,
+    "status": "returned"
+  },
+  {
+    "case": "light test body",
+    "force": 0.27,
+    "calibrated_inertial_acceleration": 0.6428571428571429,
+    "old_GM": 3.3,
+    "new_GM": 3.2999999999999994,
+    "scale": 1.4,
+    "status": "returned"
+  },
+  {
+    "case": "comparable masses",
+    "force": 0.27,
+    "calibrated_inertial_acceleration": 0.07941176470588236,
+    "old_GM": 3.995,
+    "new_GM": 3.995,
+    "scale": 2,
+    "status": "returned"
+  },
+  {
+    "case": "reversed masses",
+    "force": 0.27,
+    "calibrated_inertial_acceleration": 0.13399503722084366,
+    "old_GM": 3.87,
+    "new_GM": 3.8699999999999997,
+    "scale": 0.65,
+    "status": "returned"
+  },
+  {
+    "case": "closed gate",
+    "status": "separation gate disconnected"
+  }
+]

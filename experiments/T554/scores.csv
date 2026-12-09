@@ -1,0 +1,11 @@
+case,role,channel,observed,candidate,rival,tolerance,candidate_pass,rival_pass
+uniform late,control,Ramsey dark probability,0.6374,0.6371430463602463,0.6371430463602463,0.012,True,True
+uniform late,control,two-step latch probability,0.6034,0.6019977354191202,0.6019977354191202,0.012,True,True
+mixed first,control,Ramsey dark probability,0.0771875,0.07649550026469032,0.07649550026469032,0.012,True,True
+mixed first,control,two-step latch probability,0.0513,0.049863323593175635,0.049863323593175635,0.012,True,True
+mixed third,held out,Ramsey dark probability,0.5451875,0.5447284009127317,0.515586344426009,0.012,True,False
+mixed third,held out,two-step latch probability,0.669,0.6705908286169151,0.334974955243789,0.012,True,False
+mixed fourth,held out,Ramsey dark probability,0.510675,0.510505271172787,0.6371430463602463,0.012,True,False
+mixed fourth,held out,two-step latch probability,0.9369875,0.939430085607759,0.6019977354191202,0.012,True,False
+one slow cell,held out,Ramsey dark probability,0.5333,0.5309189057795622,0.6371430463602463,0.012,True,False
+one slow cell,held out,two-step latch probability,0.8832125,0.8847530532139718,0.6019977354191202,0.012,True,False

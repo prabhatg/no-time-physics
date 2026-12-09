@@ -1,0 +1,30 @@
+{
+  "additional_postfreeze_files": [
+    "environment.txt",
+    "replay-targets.txt"
+  ],
+  "changed_since_freeze": [],
+  "commits": 3,
+  "executables": [
+    "replay.sh"
+  ],
+  "experiment": "T524",
+  "forecasts": [
+    "forecasts.json"
+  ],
+  "freeze": "af5693d98d6ecc85bf2f2e6ceeb84f090265cc93",
+  "head": "f2b86904569b42d8e90b9a2d0c010f84f7934b5c",
+  "output_paths": [
+    "bisector-null.i16le.z",
+    "figure.svg",
+    "forecasts.json",
+    "identical-pumps.i16le.z",
+    "result.md",
+    "scores.json",
+    "summary.json",
+    "xy-read-x.i16le.z",
+    "xy-read-y-quarter.i16le.z",
+    "yx-read-x.i16le.z",
+    "yx-read-y-quarter.i16le.z"
+  ]
+}

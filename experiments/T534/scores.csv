@@ -1,0 +1,11 @@
+case,role,reading,observed,candidate,rival,threshold,candidate_status,rival_status
+stationary,control,Ramsey bright probability,0.659725,0.6623981422193881,0.6623981422193881,0.009,pass,pass
+stationary,control,survival fraction,0.5706375,0.5712090638488149,0.5712090638488149,0.009,pass,pass
+reference moving,held out,Ramsey bright probability,0.7514875,0.7517877680126022,0.7517877680126022,0.009,pass,pass
+reference moving,held out,survival fraction,0.624625,0.6243394105839076,0.6243394105839076,0.009,pass,pass
+double unit,held out,Ramsey bright probability,0.7520625,0.7517877680126022,0.25358832048307167,0.009,pass,miss
+double unit,held out,survival fraction,0.6245,0.6243394105839076,0.3897996996082612,0.009,pass,miss
+compact unit,held out,Ramsey bright probability,0.7517,0.7517877680126022,0.8894170223386602,0.009,pass,miss
+compact unit,held out,survival fraction,0.6252125,0.6243394105839076,0.7362469141552427,0.009,pass,miss
+long reversing,held out,Ramsey bright probability,0.563825,0.5625646186712623,0.11263793758272883,0.009,pass,miss
+long reversing,held out,survival fraction,0.5219875,0.5206207670009189,0.32967539029937,0.009,pass,miss

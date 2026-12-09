@@ -1,0 +1,113 @@
+{
+  "assumptions": "The evaluator supplies flat kinematics, rigid rest slicing and fixed stage pitch calibrated independently of both clocks. Scaling c,L and a together preserves L/c and aL/c\u00b2. A matched family at fixed L/c and aL/c\u00b2 has the same timing and optics. Transfer of a length standard across specimens breaks the degeneracy in simulation.",
+  "batch": 203,
+  "cases": [
+    {
+      "apparatus": {
+        "g": [
+          0.0
+        ],
+        "length": 1.0,
+        "speed": 1.0
+      },
+      "name": "stationary",
+      "reader": {
+        "anchor_L": 1.0,
+        "anchor_T": 1.0,
+        "colors": [
+          1.0
+        ],
+        "scale_knob": 1.0
+      },
+      "role": "control"
+    },
+    {
+      "apparatus": {
+        "g": [
+          0.4
+        ],
+        "length": 1.0,
+        "speed": 1.0
+      },
+      "name": "reference moving",
+      "reader": {
+        "anchor_L": 1.0,
+        "anchor_T": 1.0,
+        "colors": [
+          0.7142857142857143
+        ],
+        "scale_knob": 1.0
+      },
+      "role": "held out"
+    },
+    {
+      "apparatus": {
+        "g": [
+          0.4
+        ],
+        "length": 2.0,
+        "speed": 2.0
+      },
+      "name": "double unit",
+      "reader": {
+        "anchor_L": 1.0,
+        "anchor_T": 1.0,
+        "colors": [
+          0.7142857142857143
+        ],
+        "scale_knob": 2.0
+      },
+      "role": "held out"
+    },
+    {
+      "apparatus": {
+        "g": [
+          0.4
+        ],
+        "length": 0.65,
+        "speed": 0.65
+      },
+      "name": "compact unit",
+      "reader": {
+        "anchor_L": 1.0,
+        "anchor_T": 1.0,
+        "colors": [
+          0.7142857142857143
+        ],
+        "scale_knob": 0.65
+      },
+      "role": "held out"
+    },
+    {
+      "apparatus": {
+        "g": [
+          -0.27
+        ],
+        "length": 1.7,
+        "speed": 1.7
+      },
+      "name": "long reversing",
+      "reader": {
+        "anchor_L": 1.0,
+        "anchor_T": 1.0,
+        "colors": [
+          1.36986301369863
+        ],
+        "scale_knob": 1.7
+      },
+      "role": "held out"
+    }
+  ],
+  "focus": "double unit",
+  "id": "G595",
+  "interpretation": "A matched family at fixed L/c and aL/c\u00b2 has the same timing and optics. Transfer of a length standard across specimens breaks the degeneracy in simulation.",
+  "labels": [
+    "surveyed span (stage units)"
+  ],
+  "mode": "scale_rod",
+  "seed": 30005,
+  "title": "An independent stage separates spans on optically identical clocks",
+  "tol": [
+    0.00016
+  ]
+}

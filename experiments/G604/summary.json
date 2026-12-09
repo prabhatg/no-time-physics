@@ -1,0 +1,21 @@
+{
+  "assumptions": "An oriented electric link joins two occupation sites. Moving a quantum from L to R increases flux by one unit. The prescribed electric energy is gE\u00b2/2, the hopping amplitude is \u2212k, and v is the potential added on R. A field-independent matter preparation sets the boundary flux m. The full matter \u00d7 electric-link Hamiltonian supplies a numerical apparatus. A level-resolved electric meter, site meter, and reference-assisted hopping analyzer have ideal response. Gauge charge, Hilbert space, hopping in energy units, \u210f=1, boundary field, gate duration, orientation and controls are supplied. The model has one link and no propagating photon.",
+  "candidate_misses": 0,
+  "configurations": 6,
+  "finding": "At reversed drive, quarter-turn quadrature was 0.37569355. The candidate predicted 0.37569355 and the rival predicted 0.95801586. Across 6 configured preparations, 0 candidate and 12 rival channel readings exceeded the tolerance.",
+  "id": "G604",
+  "kind": "simulation",
+  "readings": 12,
+  "rival_misses": 12,
+  "title": "A local electric record reduces the visibility of a two-route matter clock",
+  "worst_heldout": {
+    "candidate": 0.375693547854,
+    "candidate_error": 0.0,
+    "case": "reversed drive",
+    "channel": "quarter-turn quadrature",
+    "reading": 0.375693547854,
+    "rival": 0.958015860289,
+    "rival_error": 0.582322312435,
+    "role": "held out"
+  }
+}

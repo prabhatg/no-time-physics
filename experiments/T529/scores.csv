@@ -1,0 +1,6 @@
+case,role,reading,observed,candidate,rival,threshold,candidate_status,rival_status
+two rest returns,control,inertial end timestamp,4.0,4.0,4.0,1e-07,pass,pass
+out then brake,held out,inertial end timestamp,5.01594387755102,5.01594387755102,4.103849111526433,1e-07,pass,miss
+brake then out,held out,inertial end timestamp,5.01594387755102,5.01594387755102,4.103849111526433,1e-07,pass,miss
+unequal order A,held out,inertial end timestamp,6.818355715136676,6.818355715136688,8.153213711864911,1e-07,pass,miss
+unequal order B,held out,inertial end timestamp,5.977698201402502,5.977698201402511,8.153213711864911,1e-07,pass,miss

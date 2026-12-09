@@ -1,0 +1,26 @@
+{
+  "id": "G632",
+  "batch": 217,
+  "title": "Does a radial BAO ruler forecast the transverse ruler in the same galaxy sample",
+  "unit": "sound-horizon units",
+  "candidate": "Transfer the measured D_H/r_d to D_M/r_d using F(z)=E(z) integral_0^z du/E(u) in flat fixed \u03a9m=0.30 \u039bCDM.",
+  "rival": "Use the same radial calibration with E=1+z for flat coasting.",
+  "reader": "Use the DESI DR2 LRG3+ELG1 effective z=0.934 bin, the survey\u2019s most numerous galaxy tracer. Freeze radial calibration 17.641\u00b10.193, transverse error 0.152 and correlation \u22120.416. For model F, use Var(M\u2212FR)=\u03c3M\u00b2+F\u00b2\u03c3R\u00b2\u22122F Cov(M,R). Both model residuals are correlated. No other bins are included.",
+  "assumptions": "DESI reconstruction and template fits, the shared sound horizon, FLRW radial/transverse conversion and the fixed expansion histories. Taking the ratio eliminates the scalar H0 r_d/c and cannot determine the absolute distance standard. Source https://arxiv.org/html/2503.14738v3 (Table IV).",
+  "interpretation": "This is a retrospective cross-channel consistency check at one redshift. It neither fits all DR2 measurements nor separates H0, c and r_d. The instrumental table includes the complete 2\u00d72 propagated covariance of both model residuals.",
+  "tolerance": 1.0,
+  "kind": "published measurement",
+  "cases": [
+    {
+      "name": "DESI DR2 LRG3+ELG1",
+      "z": 0.934,
+      "transverse": 21.576,
+      "radial": 17.641,
+      "sigmaM": 0.152,
+      "sigmaR": 0.193,
+      "rho": -0.416,
+      "source": "DESI Collaboration, DESI DR2 Results II, Table IV, LRG3+ELG1 (v3): https://arxiv.org/html/2503.14738v3",
+      "purpose": "holdout"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+case,role,channel,observed,candidate,rival,tolerance,candidate_pass,rival_pass
+one emitter,control,Ramsey dark probability,0.370575,0.37146529562982,0.37146529562982,0.012,True,True
+one emitter,control,two-step latch probability,0.283225,0.286100594916171,0.286100594916171,0.012,True,True
+first photon,control,Ramsey dark probability,0.0745125,0.07649550026469032,0.07649550026469032,0.012,True,True
+first photon,control,two-step latch probability,0.049925,0.049863323593175635,0.049863323593175635,0.012,True,True
+third of four,held out,Ramsey dark probability,0.5134125,0.515586344426009,0.36080678355742907,0.012,True,False
+third of four,held out,two-step latch probability,0.3354125,0.334974955243789,0.21756276612352782,0.012,True,False
+last of four,held out,Ramsey dark probability,0.6351875,0.6371430463602463,0.5131568555331016,0.012,True,False
+last of four,held out,two-step latch probability,0.5982875,0.6019977354191202,0.31101711173668056,0.012,True,False
+third detuned bank,held out,Ramsey dark probability,0.55695,0.5534906550394856,0.36463672147279513,0.012,True,False
+third detuned bank,held out,two-step latch probability,0.3321,0.332306773222479,0.16576127303071725,0.012,True,False

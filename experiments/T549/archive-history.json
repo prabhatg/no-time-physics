@@ -1,0 +1,22 @@
+{
+  "additional_postfreeze_files": [],
+  "changed_since_freeze": [],
+  "commits": 2,
+  "executables": [
+    "replay.sh"
+  ],
+  "experiment": "T549",
+  "forecasts": [
+    "forecasts.json"
+  ],
+  "freeze": "830c9de4bdbee0f757a27f1a52b24395e9d0cd36",
+  "head": "d53a620340df37fced9eb7777e14a4487eb40899",
+  "output_paths": [
+    "forecasts.json",
+    "readings.json",
+    "scores.csv",
+    "result.md",
+    "summary.json",
+    "figure.svg"
+  ]
+}

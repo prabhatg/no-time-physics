@@ -1,0 +1,140 @@
+[
+  {
+    "case": "open control",
+    "observed": [
+      0.0,
+      0.0
+    ],
+    "raw": {
+      "pair_energy_readings": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "separations_relative_to_pilot": [
+        -0.025,
+        0.025
+      ]
+    }
+  },
+  {
+    "case": "first contact only",
+    "observed": [
+      0.366666666667,
+      0.733333333333
+    ],
+    "raw": {
+      "pair_energy_readings": [
+        [
+          0.009166666667,
+          -0.009166666667
+        ],
+        [
+          0.018333333333,
+          -0.018333333333
+        ]
+      ],
+      "separations_relative_to_pilot": [
+        -0.025,
+        0.025
+      ]
+    }
+  },
+  {
+    "case": "weak analyser",
+    "observed": [
+      0.466666666667,
+      0.933333333333
+    ],
+    "raw": {
+      "pair_energy_readings": [
+        [
+          0.011666666667,
+          -0.011666666667
+        ],
+        [
+          0.023333333333,
+          -0.023333333333
+        ]
+      ],
+      "separations_relative_to_pilot": [
+        -0.025,
+        0.025
+      ]
+    }
+  },
+  {
+    "case": "quarter tag",
+    "observed": [
+      0.793333333333,
+      1.586666666667
+    ],
+    "raw": {
+      "pair_energy_readings": [
+        [
+          0.019833333333,
+          -0.019833333333
+        ],
+        [
+          0.039666666667,
+          -0.039666666667
+        ]
+      ],
+      "separations_relative_to_pilot": [
+        -0.025,
+        0.025
+      ]
+    }
+  },
+  {
+    "case": "negative coupling",
+    "observed": [
+      -0.533333333333,
+      -1.066666666667
+    ],
+    "raw": {
+      "pair_energy_readings": [
+        [
+          -0.013333333333,
+          0.013333333333
+        ],
+        [
+          -0.026666666667,
+          0.026666666667
+        ]
+      ],
+      "separations_relative_to_pilot": [
+        -0.025,
+        0.025
+      ]
+    }
+  },
+  {
+    "case": "strong tag",
+    "observed": [
+      0.933918581379,
+      1.867837162757
+    ],
+    "raw": {
+      "pair_energy_readings": [
+        [
+          0.023347964534,
+          -0.023347964534
+        ],
+        [
+          0.046695929069,
+          -0.046695929069
+        ]
+      ],
+      "separations_relative_to_pilot": [
+        -0.025,
+        0.025
+      ]
+    }
+  }
+]

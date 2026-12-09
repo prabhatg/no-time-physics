@@ -1,5 +1,7 @@
 # Physics without fundamental time
 
+**B217 · 100 new tests, T520–T569 and G583–G632.** Two independent clocks read the same simulated return interval. Matched endpoint clocks and two-color optical paths also expose where hidden geometry changes the outcome. [Consolidated report](docs/B198-B217-synthesis.md) · [Evidence](docs/evidence_B217.md) · [Complete download](https://codeload.github.com/prabhatg/no-time-physics/zip/e45d502f664cf52aa798801ad60fe95b17aa430c) · [Verification](docs/B198-B217-verification.md)
+
 [Download B178–B197, including all 100 original archives](project/B178-B197-originals.zip) · [Published SHA-256 and replay receipts](docs/B178-B197-verification.md) · [What changed in the theory](docs/B178-B197-synthesis.md)
 
 **B197 · Curvature at matched expansion and a distant molecular thermometer.** New studies cover T470–T519 and G533–G582. [Current evidence and downloads](docs/evidence.md) · [Theory](docs/theory-after-B197.md) · [Results by area](docs/physics-areas.md)

@@ -1,0 +1,6 @@
+case,role,reading,observed,candidate,rival,threshold,candidate_status,rival_status
+pure calibration,control,surveyed two-layer span,1.00006,1.0000000000000002,1.0,0.00016,pass,pass
+mixed block,held out,surveyed two-layer span,2.00012,2.0,2.379166666666667,0.00016,pass,miss
+blue swap,held out,surveyed two-layer span,1.70004,1.6999999999999993,1.7857142857142858,0.00016,pass,miss
+indistinguishable colors,held out,surveyed two-layer span,1.70004,-1.0,1.8800000000000001,0.00016,unidentified,miss
+matched second stack,held out,surveyed two-layer span,1.79986,-1.0,1.8800000000000001,0.00016,unidentified,miss

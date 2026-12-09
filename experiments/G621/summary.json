@@ -1,0 +1,10 @@
+{
+  "id": "G621",
+  "title": "Rare work returns test the exponential work identity",
+  "kind": "simulation",
+  "assumptions": "A classical bit has tunable energy gap g in kBT units. Each contact supplies a fresh Gibbs ancilla with excitation 1/(1+exp(g)). Bath temperature, work control, gap calibration, swap probability and ordering are supplied. A real reset would also pay for the controller and for recycling any side-memory register. Seconds per contact are unmeasured.",
+  "finding": "At return excursion, mean exp(\u2212work/kBT) was 0.99208005; the candidate predicted 1 and the rival 0.39633127. The candidate met 3/3 held-out channel bounds and the rival 0/3.",
+  "heldout_channel_count": 3,
+  "candidate_pass": 3,
+  "rival_pass": 0
+}

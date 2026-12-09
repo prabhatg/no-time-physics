@@ -1,0 +1,52 @@
+{
+  "uniform late": {
+    "issued": 80000,
+    "returned": 80000,
+    "joint_counts_00_01_10_11": [
+      11293,
+      17715,
+      20435,
+      30557
+    ]
+  },
+  "mixed first": {
+    "issued": 80000,
+    "returned": 80000,
+    "joint_counts_00_01_10_11": [
+      70884,
+      2941,
+      5012,
+      1163
+    ]
+  },
+  "mixed third": {
+    "issued": 80000,
+    "returned": 80000,
+    "joint_counts_00_01_10_11": [
+      12541,
+      23844,
+      13939,
+      29676
+    ]
+  },
+  "mixed fourth": {
+    "issued": 80000,
+    "returned": 80000,
+    "joint_counts_00_01_10_11": [
+      1901,
+      37245,
+      3140,
+      37714
+    ]
+  },
+  "one slow cell": {
+    "issued": 80000,
+    "returned": 80000,
+    "joint_counts_00_01_10_11": [
+      3328,
+      34008,
+      6015,
+      36649
+    ]
+  }
+}

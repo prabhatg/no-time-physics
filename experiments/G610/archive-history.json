@@ -1,0 +1,26 @@
+{
+  "additional_postfreeze_files": [
+    "sensitivity.json",
+    "transfer-audit.py"
+  ],
+  "changed_since_freeze": [],
+  "commits": 3,
+  "executables": [
+    "replay.sh"
+  ],
+  "experiment": "G610",
+  "forecasts": [
+    "forecasts.json"
+  ],
+  "freeze": "bfa380bfaca0b9aa3dc7da5647913fd27cfa0cc2",
+  "head": "86109fa03e1f866f4622913640c9bad29ae8d83a",
+  "output_paths": [
+    "forecasts.json",
+    "readings.json",
+    "scores.csv",
+    "result.md",
+    "summary.json",
+    "figure.svg",
+    "covariance.json"
+  ]
+}

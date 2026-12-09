@@ -1,0 +1,12 @@
+{
+  "assumptions": "The simulated vacuum and medium obey isotropic nondispersive transport at c and c/n. Local clocks, a vacuum reference path, a separate refractive-index bench and a survey standard are supplied. A length standard, time standard and independent index are required to recover this simulated vacuum speed. The frequency-independent refractive law is given.",
+  "batch": 203,
+  "candidate_pass": 3,
+  "finding": "In glass bar, vacuum propagation speed read 1; the frozen candidate predicted 1 and the rival 0.6896552. Across 3 held-out readings, 3 met the candidate limit and 0 the rival limit.",
+  "id": "G596",
+  "interpretation": "A length standard, time standard and independent index are required to recover this simulated vacuum speed. The frequency-independent refractive law is given.",
+  "kind": "simulation",
+  "num_heldout": 3,
+  "rival_pass": 0,
+  "title": "An independently calibrated material index corrects a velocity inferred from echoes"
+}

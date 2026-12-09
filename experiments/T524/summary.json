@@ -1,0 +1,7 @@
+{
+  "id": "T524",
+  "kind": "simulation",
+  "title": "Two contact orders with equal pump counts leave different terminal phase-reader responses",
+  "finding": "The terminal reader can retain which noncommuting pump was last even though pump counts agree. First terminal port 0.248639 \u00b1 0.002828, candidate 0.246914, rival 0.230453.",
+  "assumptions": "The two phase readers use independent trains from the same specified source ensemble. The sector phases, axes, partial-trace model and spatial pointer marks are inputs. This does not establish autonomous clock rates or an absolute elapsed interval."
+}

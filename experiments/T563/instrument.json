@@ -1,0 +1,46 @@
+[
+  {
+    "case": "circular reference",
+    "status": "returned",
+    "refinement": 9.682468466780356e-19,
+    "period": 46.75999331705004,
+    "full_orbit_mean_rate_defect": -0.0004700854700854702,
+    "true_anomaly": 1.2
+  },
+  {
+    "case": "pericentre reference",
+    "status": "returned",
+    "refinement": 0.0,
+    "period": 44.02307814849452,
+    "full_orbit_mean_rate_defect": -0.00045454545454545455,
+    "true_anomaly": 0.0
+  },
+  {
+    "case": "outbound survey",
+    "status": "returned",
+    "refinement": -1.0136121542797527e-12,
+    "period": 43.0554198036145,
+    "full_orbit_mean_rate_defect": -0.0004492753623188406,
+    "true_anomaly": 1.7918357627953128
+  },
+  {
+    "case": "inbound survey",
+    "status": "returned",
+    "refinement": -1.773482402600557e-11,
+    "period": 46.17179388582709,
+    "full_orbit_mean_rate_defect": -0.0004666666666666668,
+    "true_anomaly": 3.9304665202334053
+  },
+  {
+    "case": "near periapsis",
+    "status": "returned",
+    "refinement": -5.812407846694789e-15,
+    "period": 39.37543812752772,
+    "full_orbit_mean_rate_defect": -0.0004303030303030303,
+    "true_anomaly": 0.8696387518880111
+  },
+  {
+    "case": "missing gate",
+    "status": "missing orbital phase gate"
+  }
+]

@@ -1,0 +1,46 @@
+{
+  "six-contact-reset": {
+    "candidate": {
+      "port": 0.33696725062944183,
+      "meter": 0.6269994081097843
+    },
+    "rival": {
+      "port": 0.33696725062944183,
+      "meter": 0.874851713537682
+    },
+    "port_times_meter": 0.1863484563985618
+  },
+  "one-contact": {
+    "candidate": {
+      "port": 0.4196063483675069,
+      "meter": 0.16784253934700274
+    },
+    "rival": {
+      "port": 0.4196063483675069,
+      "meter": 0.16784253934700274
+    },
+    "port_times_meter": 0.08392126967350137
+  },
+  "larger-gap": {
+    "candidate": {
+      "port": 0.3592518258386715,
+      "meter": 0.7605767896062916
+    },
+    "rival": {
+      "port": 0.3592518258386715,
+      "meter": 0.9457623029588202
+    },
+    "port_times_meter": 0.24969770997303353
+  },
+  "aligned-zero": {
+    "candidate": {
+      "port": 0.0,
+      "meter": 0.0
+    },
+    "rival": {
+      "port": 0.0,
+      "meter": 0.0
+    },
+    "port_times_meter": 0.0
+  }
+}

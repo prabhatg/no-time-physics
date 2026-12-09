@@ -1,0 +1,15 @@
+{
+  "source_redshift": 0.52, "source_comoving_marks": 130.33641625116252, "c_marks_per_tick": 20,
+  "rod_radians": 0.0013994551597896648, "theta_radians": 0.001,
+  "inner_edge_squared": 1, "annulus_split_squared": 2.5, "outer_edge_squared": 4,
+  "early_microticks": 3, "late_microticks": 9, "probability_tolerance": 0.0011,
+  "radial_strata": [512,1024],
+  "cases": [
+    {"id":"clear","role":"control","screen":"scatter","depth":0,"fraction":0.25},
+    {"id":"absorbing_twin","role":"positive control","screen":"absorb","depth":0.3,"fraction":0.25},
+    {"id":"near_echo","role":"held out","screen":"scatter","depth":0.3,"fraction":0.25},
+    {"id":"far_echo","role":"held out","screen":"scatter","depth":0.3,"fraction":0.5},
+    {"id":"mix","role":"challenge","screen":"mixed","depth":0.3,"fraction":0.5}
+  ],
+  "channels":["steady_core","delayed_halo_all","halo_through_3_microticks","outer_halo_after_9_microticks","inner_halo_all"]
+}

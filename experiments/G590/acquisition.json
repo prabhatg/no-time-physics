@@ -1,0 +1,230 @@
+[
+  {
+    "case": "two rest returns",
+    "independent_ensemble_sizes": {
+      "instability": 0,
+      "oscillator": 0
+    },
+    "meter": {
+      "stage_encoder_count": 137
+    },
+    "rays": [
+      {
+        "a": 0.0,
+        "d_eta": 0.0,
+        "eta": 0.0,
+        "far_a": 0.0,
+        "far_proper": 2.0,
+        "lab_time": 2.0,
+        "lab_x": 0.0,
+        "mirror_color": 1.0,
+        "proper": 2.0,
+        "reflection_lab_t": 1.0,
+        "return_segment_t": 2.0,
+        "returned_color": 1.0
+      },
+      {
+        "a": 0.0,
+        "d_eta": 0.0,
+        "eta": 0.0,
+        "far_a": 0.0,
+        "far_proper": 2.0,
+        "lab_time": 4.0,
+        "lab_x": 0.0,
+        "mirror_color": 1.0,
+        "proper": 2.0,
+        "reflection_lab_t": 1.0,
+        "return_segment_t": 2.0,
+        "returned_color": 1.0
+      }
+    ]
+  },
+  {
+    "case": "out then brake",
+    "independent_ensemble_sizes": {
+      "instability": 0,
+      "oscillator": 0
+    },
+    "meter": {
+      "stage_encoder_count": 8352
+    },
+    "rays": [
+      {
+        "a": 0.75,
+        "d_eta": 1.1192315758708453,
+        "eta": 1.1192315758708453,
+        "far_a": 0.42857142857142855,
+        "far_proper": 2.6115403436986386,
+        "lab_time": 1.8239795918367343,
+        "lab_x": 0.926020408163265,
+        "mirror_color": 0.5714285714285715,
+        "proper": 1.4923087678277938,
+        "reflection_lab_t": 1.3749999999999998,
+        "return_segment_t": 1.8239795918367343,
+        "returned_color": 1.0000000000000002
+      },
+      {
+        "a": -0.4285714285714286,
+        "d_eta": -1.1192315758708453,
+        "eta": 0.0,
+        "far_a": -0.7500000000000001,
+        "far_proper": 1.4923087678277938,
+        "lab_time": 5.01594387755102,
+        "lab_x": 2.5465561224489797,
+        "mirror_color": 1.7500000000000002,
+        "proper": 2.611540343698639,
+        "reflection_lab_t": 0.7857142857142857,
+        "return_segment_t": 3.1919642857142856,
+        "returned_color": 1.0000000000000004
+      }
+    ]
+  },
+  {
+    "case": "brake then out",
+    "independent_ensemble_sizes": {
+      "instability": 0,
+      "oscillator": 0
+    },
+    "meter": {
+      "stage_encoder_count": -8078
+    },
+    "rays": [
+      {
+        "a": -0.4285714285714286,
+        "d_eta": -1.1192315758708453,
+        "eta": -1.1192315758708453,
+        "far_a": -0.7500000000000001,
+        "far_proper": 1.4923087678277938,
+        "lab_time": 3.1919642857142856,
+        "lab_x": -1.620535714285714,
+        "mirror_color": 1.7500000000000002,
+        "proper": 2.611540343698639,
+        "reflection_lab_t": 0.7857142857142857,
+        "return_segment_t": 3.1919642857142856,
+        "returned_color": 1.0000000000000004
+      },
+      {
+        "a": 0.75,
+        "d_eta": 1.1192315758708453,
+        "eta": 0.0,
+        "far_a": 0.42857142857142855,
+        "far_proper": 2.6115403436986386,
+        "lab_time": 5.01594387755102,
+        "lab_x": -2.5465561224489797,
+        "mirror_color": 0.5714285714285715,
+        "proper": 1.4923087678277938,
+        "reflection_lab_t": 1.3749999999999998,
+        "return_segment_t": 1.8239795918367343,
+        "returned_color": 1.0000000000000002
+      }
+    ]
+  },
+  {
+    "case": "unequal order A",
+    "independent_ensemble_sizes": {
+      "instability": 0,
+      "oscillator": 0
+    },
+    "meter": {
+      "stage_encoder_count": 12198
+    },
+    "rays": [
+      {
+        "a": 0.55,
+        "d_eta": 0.8765098618623104,
+        "eta": 0.8765098618623104,
+        "far_a": 0.3548387096774194,
+        "far_proper": 2.470164156157421,
+        "lab_time": 1.8056971904266388,
+        "lab_x": 0.744302809573361,
+        "mirror_color": 0.6451612903225806,
+        "proper": 1.5936542942951102,
+        "reflection_lab_t": 1.275,
+        "return_segment_t": 1.8056971904266388,
+        "returned_color": 0.9999999999999999
+      },
+      {
+        "a": -0.18,
+        "d_eta": -0.3969018774476743,
+        "eta": 0.4796079844146361,
+        "far_a": -0.2195121951219512,
+        "far_proper": 1.8081085528171832,
+        "lab_time": 4.555285861430394,
+        "lab_x": 2.3672641385695856,
+        "mirror_color": 1.21951219512195,
+        "proper": 2.205010430264857,
+        "reflection_lab_t": 0.9099999999999959,
+        "return_segment_t": 2.2633610945865423,
+        "returned_color": 1.0000000000000002
+      },
+      {
+        "a": 0.25,
+        "d_eta": 0.44628710262841953,
+        "eta": 0.9258950870430556,
+        "far_a": 0.2,
+        "far_proper": 2.2314355131420975,
+        "lab_time": 6.818355715136676,
+        "lab_x": 3.7389365348633117,
+        "mirror_color": 0.8,
+        "proper": 1.785148410513678,
+        "reflection_lab_t": 1.125,
+        "return_segment_t": 1.845,
+        "returned_color": 1.0000000000000002
+      }
+    ]
+  },
+  {
+    "case": "unequal order B",
+    "independent_ensemble_sizes": {
+      "instability": 0,
+      "oscillator": 0
+    },
+    "meter": {
+      "stage_encoder_count": 5928
+    },
+    "rays": [
+      {
+        "a": 0.25,
+        "d_eta": 0.44628710262841953,
+        "eta": 0.44628710262841953,
+        "far_a": 0.2,
+        "far_proper": 2.2314355131420975,
+        "lab_time": 1.845,
+        "lab_x": 0.4049999999999999,
+        "mirror_color": 0.8,
+        "proper": 1.785148410513678,
+        "reflection_lab_t": 1.125,
+        "return_segment_t": 1.845,
+        "returned_color": 1.0000000000000002
+      },
+      {
+        "a": -0.18,
+        "d_eta": -0.3969018774476743,
+        "eta": 0.04938522518074523,
+        "far_a": -0.2195121951219512,
+        "far_proper": 1.8081085528171832,
+        "lab_time": 4.133026100535384,
+        "lab_x": 0.9607238994646038,
+        "mirror_color": 1.21951219512195,
+        "proper": 2.205010430264857,
+        "reflection_lab_t": 0.9099999999999959,
+        "return_segment_t": 2.2633610945865423,
+        "returned_color": 1.0000000000000002
+      },
+      {
+        "a": 0.55,
+        "d_eta": 0.8765098618623104,
+        "eta": 0.9258950870430556,
+        "far_a": 0.3548387096774194,
+        "far_proper": 2.470164156157421,
+        "lab_time": 5.977698201402502,
+        "lab_x": 1.7951455485974916,
+        "mirror_color": 0.6451612903225806,
+        "proper": 1.5936542942951102,
+        "reflection_lab_t": 1.275,
+        "return_segment_t": 1.8056971904266388,
+        "returned_color": 0.9999999999999999
+      }
+    ]
+  }
+]

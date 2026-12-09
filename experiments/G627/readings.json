@@ -1,0 +1,84 @@
+{
+  "measurements": 1,
+  "shape_variants": 4,
+  "rows": [
+    {
+      "radius_factor": 1.0,
+      "candidate_s": 4.763571253286343,
+      "rival_s": 0,
+      "independent_residual_se_s": 0.6019139006729824,
+      "residual_se_min_s": 0.5441241423467971,
+      "residual_se_max_s": 0.6558758576532029,
+      "P_K_q_error_contributions_s": [
+        6.079590008443582e-08,
+        0.008711725042586582,
+        0.04716407181471627
+      ],
+      "measured_s": 4.2,
+      "candidate_error_s": 0.5635712532863426,
+      "candidate_status": "compatible throughout",
+      "rival_status": "fails throughout",
+      "eccentricity_projection": -4.358884276209798e-05
+    },
+    {
+      "radius_factor": 1.02,
+      "candidate_s": 4.710511672494787,
+      "rival_s": 0,
+      "independent_residual_se_s": 0.6019125040469929,
+      "residual_se_min_s": 0.544221179565295,
+      "residual_se_max_s": 0.6557788204347049,
+      "P_K_q_error_contributions_s": [
+        6.01187180290399e-08,
+        0.008614688501270644,
+        0.04716407181471627
+      ],
+      "measured_s": 4.2,
+      "candidate_error_s": 0.5105116724947871,
+      "candidate_status": "compatible throughout",
+      "rival_status": "fails throughout",
+      "eccentricity_projection": -3.9485003698875135e-05
+    },
+    {
+      "radius_factor": 1.04,
+      "candidate_s": 4.657452091703231,
+      "rival_s": 0,
+      "independent_residual_se_s": 0.6014778837776317,
+      "residual_se_min_s": 0.5502137257606325,
+      "residual_se_max_s": 0.6497862742393674,
+      "P_K_q_error_contributions_s": [
+        5.9441535973643936e-08,
+        0.008517651959954702,
+        0.04126856283787673
+      ],
+      "measured_s": 4.2,
+      "candidate_error_s": 0.45745209170323076,
+      "candidate_status": "compatible throughout",
+      "rival_status": "fails throughout",
+      "eccentricity_projection": -3.538116463565223e-05
+    },
+    {
+      "radius_factor": 1.06,
+      "candidate_s": 4.6043925109116755,
+      "rival_s": 0,
+      "independent_residual_se_s": 0.6014765174491319,
+      "residual_se_min_s": 0.5503107629791306,
+      "residual_se_max_s": 0.6496892370208693,
+      "P_K_q_error_contributions_s": [
+        5.8764353918247996e-08,
+        0.008420615418638764,
+        0.04126856283787673
+      ],
+      "measured_s": 4.2,
+      "candidate_error_s": 0.4043925109116753,
+      "candidate_status": "compatible throughout",
+      "rival_status": "fails throughout",
+      "eccentricity_projection": -3.127732557242939e-05
+    }
+  ],
+  "no_flight_mimic_ecosomega": 0.00032484470869168804,
+  "no_flight_mimic_sigma_upper": 4.6406391101842084e-05,
+  "checks_s": {
+    "equal_mass": 0.0,
+    "swap_sum": 0.0
+  }
+}

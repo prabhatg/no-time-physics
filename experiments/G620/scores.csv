@@ -1,0 +1,6 @@
+case,role,channel,observed,candidate,rival,tolerance,candidate_pass,rival_pass
+uninformative tag,control,heat and cyclic work in kBT,0.52828,0.5305355773257601,0.5305355773257601,0.025,True,True
+unused initial bias,control,heat and cyclic work in kBT,0.379096,0.37924983131218926,0.37924983131218926,0.025,True,True
+accurate tag,held out,heat and cyclic work in kBT,0.15304186038102577,0.15632221645866679,1.0352120473931548,0.025,True,False
+noisier tag,held out,heat and cyclic work in kBT,0.3554305819909184,0.35877932513814254,0.6334323973051699,0.025,True,False
+biased weak contact,held out,heat and cyclic work in kBT,0.18393784042215525,0.18249521596441232,0.8330334375959145,0.025,True,False

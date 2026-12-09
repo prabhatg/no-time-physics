@@ -1,0 +1,6 @@
+case,role,channel,observed,candidate,rival,tolerance,candidate_pass,rival_pass
+product reference,control,probe and second-cell joint excitation probability,0.08916059879600555,0.08916059879600557,0.08916059879600557,1e-09,True,True
+no exchange,control,probe and second-cell joint excitation probability,2.502340233832623e-34,0.0,0.0,1e-09,True,True
+paired bath,held out,probe and second-cell joint excitation probability,0.40509040300316984,0.40509040300317,0.202545201501585,1e-09,True,False
+antipaired bath,held out,probe and second-cell joint excitation probability,0.0,0.0,0.202545201501585,1e-09,True,False
+weak return to first,held out,probe and second-cell joint excitation probability,0.4519073869801122,0.45190738698011246,0.22595369349005623,1e-09,True,False

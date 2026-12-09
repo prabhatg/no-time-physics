@@ -1,0 +1,76 @@
+{
+  "id": "T545",
+  "title": "Spin projection at a random weak decay",
+  "observable": "Signed forward-minus-backward count inside both gates, divided by all issued stops. A known stochastic decay window samples many precession phases.",
+  "rival": "Assign the phase at the conditional mean decay age to every decay in the gate.",
+  "cal": "Set energy endpoint, tau, field and polarization using separate standards. A stationary field gives identical predictions.",
+  "interpret": "A mean proper age can lose phase dispersion when a decay triggers the read. Inspect the spread of phases in each prescribed temporal gate.",
+  "unit": "signed events per issue",
+  "kind": "simulation",
+  "cases": [
+    {
+      "lo": 0.1,
+      "hi": 2.8,
+      "w": 0,
+      "P": 0.95,
+      "phi": 0.1,
+      "flip": 0.9,
+      "x0": 0.62,
+      "x1": 0.98,
+      "N": 240000,
+      "label": "stationary field"
+    },
+    {
+      "lo": 0.1,
+      "hi": 2.8,
+      "w": 1.8,
+      "P": 0.95,
+      "phi": 0.1,
+      "flip": 0.9,
+      "x0": 0.62,
+      "x1": 0.98,
+      "N": 240000,
+      "label": "broad phase gate"
+    },
+    {
+      "lo": 0.1,
+      "hi": 2.8,
+      "w": -3.8,
+      "P": 0.95,
+      "phi": 0.9,
+      "flip": 0.9,
+      "x0": 0.62,
+      "x1": 0.98,
+      "N": 240000,
+      "label": "field reversal"
+    },
+    {
+      "lo": 0.7,
+      "hi": 0.78,
+      "w": 1.8,
+      "P": 0.95,
+      "phi": 0.1,
+      "flip": 0.9,
+      "x0": 0.62,
+      "x1": 0.98,
+      "N": 240000,
+      "label": "narrow gate"
+    },
+    {
+      "lo": 0.1,
+      "hi": 2.8,
+      "w": 1.8,
+      "P": 0,
+      "phi": 0.1,
+      "flip": 0.9,
+      "x0": 0.62,
+      "x1": 0.98,
+      "N": 240000,
+      "label": "unpolarized"
+    }
+  ],
+  "seed": 419265,
+  "sources": "",
+  "tol": 0.01,
+  "assumptions": "Positive muons start at rest, polarized along the analyzer, with an externally calibrated exponential mean life. A uniform field sets angular speed in radians per mean life. The massless leading V\u2212A spectrum, stable timing electronics, perfect angular sign, and independent energy endpoint are supplied. The clock and weak interaction law are model inputs."
+}

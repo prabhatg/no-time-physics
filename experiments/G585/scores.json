@@ -1,0 +1,142 @@
+[
+  {
+    "case": "soft-heldout",
+    "issued": 22000,
+    "missing": 398,
+    "covariance": [
+      [
+        1.140737329990988e-05,
+        4.0653179629571993e-07
+      ],
+      [
+        4.0653179629571993e-07,
+        1.6844730975758757e-06
+      ]
+    ],
+    "values": {
+      "port": {
+        "observed": 0.41807072764301567,
+        "se": 0.003377480318212066,
+        "candidate": 0.4196063483675069,
+        "rival": 0.4196063483675069,
+        "band": 0.013509921272848264,
+        "candidate_within": true,
+        "rival_within": true
+      },
+      "meter": {
+        "observed": 0.11787122755045318,
+        "se": 0.00129787252747559,
+        "candidate": 0.11856782991291115,
+        "rival": 0.06888989948649459,
+        "band": 0.00519149010990236,
+        "candidate_within": true,
+        "rival_within": false
+      }
+    }
+  },
+  {
+    "case": "stiff-matched",
+    "issued": 22000,
+    "missing": 391,
+    "covariance": [
+      [
+        1.1415001136872412e-05,
+        2.6994360609434983e-07
+      ],
+      [
+        2.6994360609434983e-07,
+        5.725968200847164e-07
+      ]
+    ],
+    "values": {
+      "port": {
+        "observed": 0.4189964821329256,
+        "se": 0.003378609349550849,
+        "candidate": 0.4196063483675069,
+        "rival": 0.4196063483675069,
+        "band": 0.013514437398203396,
+        "candidate_within": true,
+        "rival_within": true
+      },
+      "meter": {
+        "observed": 0.0691833456767267,
+        "se": 0.0007567012753291198,
+        "candidate": 0.06888989948649459,
+        "rival": 0.06888989948649459,
+        "band": 0.003026805101316479,
+        "candidate_within": true,
+        "rival_within": true
+      }
+    }
+  },
+  {
+    "case": "soft-higher-force",
+    "issued": 22000,
+    "missing": 388,
+    "covariance": [
+      [
+        1.1430394622203462e-05,
+        7.412153272132204e-07
+      ],
+      [
+        7.412153272132204e-07,
+        3.2956406552350326e-06
+      ]
+    ],
+    "values": {
+      "port": {
+        "observed": 0.42089427883724095,
+        "se": 0.0033808866621351658,
+        "candidate": 0.4196063483675069,
+        "rival": 0.4196063483675069,
+        "band": 0.013523546648540663,
+        "candidate_within": true,
+        "rival_within": true
+      },
+      "meter": {
+        "observed": 0.16571880207369147,
+        "se": 0.0018153899457788766,
+        "candidate": 0.16567625698764837,
+        "rival": 0.10788355091640846,
+        "band": 0.007261559783115506,
+        "candidate_within": true,
+        "rival_within": false
+      }
+    }
+  },
+  {
+    "case": "aligned-zero",
+    "issued": 22000,
+    "missing": 397,
+    "covariance": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.6684123853314767e-09
+      ]
+    ],
+    "values": {
+      "port": {
+        "observed": 0.0,
+        "se": 0.0,
+        "candidate": 0.0,
+        "rival": 0.0,
+        "band": 0.003,
+        "candidate_within": true,
+        "rival_within": true
+      },
+      "meter": {
+        "observed": -5.517496759859286e-05,
+        "se": 4.084620405045586e-05,
+        "candidate": 0.0,
+        "rival": 0.0,
+        "band": 0.003,
+        "candidate_within": true,
+        "rival_within": true
+      }
+    }
+  }
+]

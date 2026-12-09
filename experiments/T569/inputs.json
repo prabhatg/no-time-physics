@@ -1,0 +1,81 @@
+{
+  "id": "T569",
+  "batch": 217,
+  "title": "Can expansion histories with the same instantaneous redshift predict the next pair of spectral arrivals",
+  "unit": "redshift drift divided by H0",
+  "candidate": "Predict dz/dt_observer divided by H0 as (1+z)\u2212H_emission/H0.",
+  "rival": "Extrapolate a constant observed redshift, as in an exactly coasting expansion with fixed comoving source.",
+  "reader": "Anchor the comoving source on the first received ray. Solve the two new radial null integrals on either side of that arrival, then difference the spectroscopic redshifts by the observer-clock reading. No Hubble-law velocities or analytic drift appear in the reader.",
+  "assumptions": "Flat 3+1 FLRW metric with signature \u2212+++, a present comoving observer at a=1, comoving source, Friedmann H(a) with dust and a cosmological constant, local clock law, photon propagation and c=20 mark units per tick. Redshifts are spectroscopic. Spatial surveys supply a transverse rod or a simultaneous present-day baseline. Rates, luminosity, and beam attenuation are prescribed when used. This is kinematics in a supplied metric.",
+  "interpretation": "The drift can reverse sign across redshift and cosmology. Predicting it requires the expansion history beyond an individual arrival ratio and a calibrated observing interval.",
+  "tolerance": 2e-07,
+  "kind": "simulation",
+  "cases": [
+    {
+      "name": "near transparent control",
+      "z": 0.02,
+      "om": 0.3,
+      "H": 0.07,
+      "c": 20,
+      "B": 0.05,
+      "depth": 0,
+      "open": true,
+      "purpose": "control"
+    },
+    {
+      "name": "mid redshift clear",
+      "z": 0.52,
+      "om": 0.3,
+      "H": 0.07,
+      "c": 20,
+      "B": 0.08,
+      "depth": 0,
+      "open": true,
+      "purpose": "holdout"
+    },
+    {
+      "name": "matched screen",
+      "z": 0.52,
+      "om": 0.3,
+      "H": 0.07,
+      "c": 20,
+      "B": 0.08,
+      "depth": 0.3,
+      "open": true,
+      "purpose": "holdout"
+    },
+    {
+      "name": "early dust era",
+      "z": 2.8,
+      "om": 0.42,
+      "H": 0.07,
+      "c": 20,
+      "B": 0.13,
+      "depth": 0.12,
+      "open": true,
+      "purpose": "holdout"
+    },
+    {
+      "name": "coasting-control epoch",
+      "z": 1.1,
+      "om": 0.3,
+      "H": 0.07,
+      "c": 20,
+      "B": 0,
+      "depth": 0,
+      "open": true,
+      "purpose": "control"
+    },
+    {
+      "name": "lost trigger",
+      "z": 0.9,
+      "om": 0.3,
+      "H": 0.07,
+      "c": 20,
+      "B": 0.2,
+      "depth": 0.6,
+      "open": false,
+      "purpose": "miss"
+    }
+  ]
+}

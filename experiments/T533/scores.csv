@@ -1,0 +1,5 @@
+case,role,reading,observed,candidate,rival,threshold,candidate_status,rival_status
+flat control,control,rear light-return interval,1.9999999999999996,2.0,2.0,2e-07,pass,pass
+fast center,held out,rear light-return interval,1.4548100755167197,1.454810075517008,2.0,2e-07,pass,miss
+slow center,held out,rear light-return interval,2.9560753247498677,2.9560753247495497,2.0,2e-07,pass,miss
+long channel,held out,rear light-return interval,3.029963869385023,3.0299638693852975,3.4,2e-07,pass,miss

@@ -1,0 +1,38 @@
+[
+  {
+    "case": "edge-on front calibration",
+    "status": "returned",
+    "vminus": 0.0009999998333333417,
+    "vplus": -0.0009999998333333417,
+    "dt": 0.003,
+    "refinement": -1.6666662500108842e-07
+  },
+  {
+    "case": "near-side spot",
+    "status": "returned",
+    "vminus": -0.46197627550207665,
+    "vplus": -0.46319327695840185,
+    "dt": 0.0049695070178036775,
+    "refinement": -6.122345209969016e-08
+  },
+  {
+    "case": "far-side matched spot",
+    "status": "returned",
+    "vminus": -0.46319327695840173,
+    "vplus": -0.46197627550207676,
+    "dt": 0.0049695070178036775,
+    "refinement": 6.122344652081946e-08
+  },
+  {
+    "case": "inner tilted annulus",
+    "status": "returned",
+    "vminus": 0.6157383903431165,
+    "vplus": 0.6143638473182054,
+    "dt": 0.0020138685822731002,
+    "refinement": -1.7063462148803055e-07
+  },
+  {
+    "case": "unreadable line",
+    "status": "systemic line not detected"
+  }
+]

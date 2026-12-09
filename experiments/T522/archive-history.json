@@ -1,0 +1,31 @@
+{
+  "additional_postfreeze_files": [
+    "environment.txt",
+    "replay-targets.txt"
+  ],
+  "changed_since_freeze": [],
+  "commits": 3,
+  "executables": [
+    "replay.sh"
+  ],
+  "experiment": "T522",
+  "forecasts": [
+    "forecasts.json"
+  ],
+  "freeze": "b0df9f60001f021f37b35a11f23f59b761d32cb0",
+  "head": "21bc23ace7d7ddbed6992b66bda5768c1fecf43f",
+  "output_paths": [
+    "aligned-false-tags.i16le.z",
+    "calibration.json",
+    "figure.svg",
+    "forecasts.json",
+    "fourth-feedback-contact.i16le.z",
+    "ledger.json",
+    "open-control.i16le.z",
+    "pointer-calibration.i16le.z",
+    "result.md",
+    "scores.json",
+    "second-feedback-contact.i16le.z",
+    "summary.json"
+  ]
+}

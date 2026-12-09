@@ -1,0 +1,6 @@
+case,role,reading,observed,candidate,rival,threshold,candidate_status,rival_status
+two rest returns,control,signed lab displacement,0.0,0.0,0.0,0.00016,pass,pass
+out then brake,held out,signed lab displacement,2.54665,2.5465561224489797,9.112375546408275e-16,0.00016,pass,miss
+brake then out,held out,signed lab displacement,-2.54665,-2.546556122448979,9.112375546408275e-16,0.00016,pass,miss
+unequal order A,held out,signed lab displacement,3.73891,3.7389365348633135,5.94103734241091,0.00016,pass,miss
+unequal order B,held out,signed lab displacement,1.79521,1.7951455485974868,5.94103734241091,0.00016,pass,miss

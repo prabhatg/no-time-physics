@@ -1,0 +1,24 @@
+{
+  "additional_postfreeze_files": [
+    "measurement.json"
+  ],
+  "changed_since_freeze": [],
+  "commits": 2,
+  "executables": [
+    "replay.sh"
+  ],
+  "experiment": "G627",
+  "forecasts": [
+    "forecasts.json"
+  ],
+  "freeze": "fabf57a69388773a75ec4eec73551768b3832381",
+  "head": "a7af4b30f05e151261d18cbed3d5a1133503515f",
+  "output_paths": [
+    "forecasts.json",
+    "scores.csv",
+    "readings.json",
+    "summary.json",
+    "result.md",
+    "figure.svg"
+  ]
+}

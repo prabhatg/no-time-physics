@@ -1,0 +1,13 @@
+case,role,channel,candidate,rival,reading,candidate_error,rival_error
+open control,control,direct singlet-pair return,1.0,1.0,1.0,0.0,0.0
+open control,control,crossed singlet-pair return,0.111111111111,0.111111111111,0.111111111111,0.0,0.0
+first contact only,control,direct singlet-pair return,0.749192198345,1.0,0.749192198345,0.0,0.250807801655
+first contact only,control,crossed singlet-pair return,0.361918912766,0.111111111111,0.361918912766,0.0,-0.250807801655
+weak analyser,held out,direct singlet-pair return,0.845527763628,1.0,0.845527763628,0.0,0.154472236372
+weak analyser,held out,crossed singlet-pair return,0.265583347483,0.111111111111,0.265583347483,0.0,-0.154472236372
+quarter tag,held out,direct singlet-pair return,0.560353829804,1.0,0.560353829804,0.0,0.439646170196
+quarter tag,held out,crossed singlet-pair return,0.550757281307,0.111111111111,0.550757281307,0.0,-0.439646170196
+negative coupling,held out,direct singlet-pair return,0.617925158154,1.0,0.617925158154,0.0,0.382074841846
+negative coupling,held out,crossed singlet-pair return,0.493185952957,0.111111111111,0.493185952957,0.0,-0.382074841846
+strong tag,held out,direct singlet-pair return,0.323551922153,1.0,0.323551922153,0.0,0.676448077847
+strong tag,held out,crossed singlet-pair return,0.787559188958,0.111111111111,0.787559188958,0.0,-0.676448077847
