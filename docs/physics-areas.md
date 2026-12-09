@@ -1,4 +1,4 @@
-# Physics areas through B155
+# Physics areas through B156
 
 The entries describe conditional deductions and simulated measurements. Each linked batch names its observable, admissible instruments, conditions for failure and data sources. The cross-sector program tests whether the same local interaction supplies multiple instrument readings.
 
@@ -49,5 +49,7 @@ The entries describe conditional deductions and simulated measurements. Each lin
 | [B154](B154.md) | Relativity and distance | Change of the transverse marker span at wave exit | Incoming screen length standard | Projected separation and registry at fixed null coordinate u | One-polarization rival misses up to 0.0509061 screen lengths. |
 | [B155](B155.md) | Gravitational-wave astrophysics | Opposing frequency standards resolve order of two tidal polarizations | Same unit plus-mode differential acceleration as B154 | Given ordered trace-free pulse train and synchronized outgoing inertial frame | Sorting pulses misses up to 0.105362 in the signed frequency difference. |
 | [B155](B155.md) | Geometry and mechanics | Oriented cross-response of a pair of marked orthogonal baselines | Unit incoming screen baselines | Prescribed null synchronization and plane-wave geodesic evolution | Sorting pulses misses up to 0.126060 in the antisymmetric cross-reading. |
+| [B156](B156.md) | Cosmology and clock transport | Off-axis fractional spectral shift and accumulated moving-clock proper time | Initial photon frequency, massive launch momentum and reference epoch | Given Bianchi I power laws, proper time and diagonal spatial metric; vacuum Kasner in anisotropic cases | Volume-equivalent isotropic transport misses an oblique fractional frequency by 0.155545. |
+| [B156](B156.md) | Cosmological distance | Simultaneous change of a marked diagonal span | Initial physical length and registered directional components | Common spatial slice and local orthonormal length standard | Volume-only prediction misses up to 0.216973 proper length units. |
 
 [Earlier physics-area ledger through B137](physics-areas_B137.md) · [Historical provenance](B137-publication-recovery.md)
