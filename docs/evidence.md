@@ -1,12 +1,12 @@
-# Evidence through the first study of B223
+# Evidence through the second study of B223
 
-B223 opens with one retrospective measurement comparison, G643 / LAW-0023. Four positions in the five-study group remain open. Agent A has 23 distinct contributions (16 executed simulations, six retrospective measurement comparisons, one acquisition-ready proposal). Agent B has four executed simulations.
+A fourth-return mechanical calibration predicted all-issued signed spin contrasts of -0.03622 at the fundamental and +0.84183 at the second harmonic in a simulated mixture. The held readings were -0.03955 and +0.84575, giving χ² = 0.733 against a joint 99% limit of 9.21. The two Gaussian rivals received the corresponding phase variances and both predicted a positive fundamental contrast. T585 uses one spin species and an external timing reference. T582 remains the cross-clock test. T585’s separate horizontal ruler accepted 92.85%, 92.14% and 92.26% per issued trial for I, II and their mixture. The three passed the matched-endpoint control at a prescribed 2.95089 m endpoint. [T585 original ZIP](https://github.com/prabhatg/no-time-physics/raw/6fe896cb1859fa975b4bc042334a272eef965f5b/campaign/agent-a/archives/LAW-0024.zip) · [Two-study download](https://github.com/prabhatg/no-time-physics/raw/6fe896cb1859fa975b4bc042334a272eef965f5b/campaign/releases/B223-first-two.zip)
 
-In published charm-decay measurements, three phase-space bins individually require a nonzero interference term under the registered marginal criterion. The joint zero-interference vector gives χ² = 177.27 against a 99% limit of 13.28. Four central coefficients computed from external calibrations also miss the target-only joint region (χ² = 19.10). The forecast with uncertain calibrations survives the registered outer-bound test. Cross-paper nuisance correlations and the asymmetric strong-phase likelihood limit a stronger claim.
+The G643 four-bin dephasing rival remains excluded (χ² 177.27 versus 13.28). The external central transfer misses the target-only ellipse (χ² 19.10). Its uncertainty envelope intersects the data, but different bins may use different nuisance values within that envelope. The shared calibration and its joint probability remain unresolved. [G643 snapshot](evidence_B223-partial.md)
 
-[G643 result](../experiments/G643/result.md) · [Release manifest](../campaign/releases/B223.csv) · [Partial-group report](B223.md) · [Theory and next falsifiers](theory-after-B223.md) · [Original study ZIP](https://github.com/prabhatg/no-time-physics/raw/b7dc54a276514fe3cf05dc17e739522b4dc36d20/campaign/agent-a/archives/LAW-0023.zip) · [Complete prior checkpoint](B222-final.md)
+B223 now has two of five studies. Agent A has 24 distinct contributions, comprising 17 executed simulations, six retrospective comparisons and one acquisition-ready proposal. Agent B has four completed simulations, PROBE-0001 through PROBE-0004. Three places in B223 remain open. [Two-study report](B223-T585.md) · [Theory and all sectors](theory-after-B223-T585.md) · [Cumulative LAW portfolio](../campaign/agent-a/releases/portfolio.csv)
 
-[Download details and checksum](../campaign/releases/B223-download.md)
+[T585 result](../experiments/T585/result.md) · [G643 result](../experiments/G643/result.md) · [Group manifest](../campaign/releases/B223.csv) · [B223 originals and checksums](../campaign/releases/B223-download.md) · [Prior G643 checkpoint](B223.md)
 
 ## Past evidence
 
