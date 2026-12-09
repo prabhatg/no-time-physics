@@ -1,0 +1,13 @@
+# G525 · Bonded shell mass inferred by an exterior orbital probe
+
+Read the Schwarzschild mass parameter from the exterior calibrated circular-orbit field, subtracting shell kinetic plus rest energy measured in the Minkowski interior.
+
+T460 separated the homogeneous rival from the calibrated matter profile, selecting the shell-junction intervention. A moving finite shell permits an independent exterior gravitating-mass measurement against its interior kinetic and rest energy.
+
+Change from pressureless continuous dust to one moving self-gravitating dust shell. Hold the initial circumferential radius and measured proper velocity as boundary data. Vary proper rest mass and launch. The rival keeps Newtonian half-self-force and omits binding from exterior mass. It fits the zero-source control and the leading weak, slow limit.
+
+3+1 Einstein thin-shell junction with −+++ signature, flat interior, vacuum Schwarzschild exterior, G=c=1 and no flux. On the ordinary exterior branch sqrt(1+Rdot²)−sqrt(1−2M/R+Rdot²)=m/R. Hence M/m=e=sqrt(1+v₀²)−m/(2R₀), Rdot²=(e+m/2R)²−1. Radius is inferred from calibrated circumference, the shell proper clock and fixed exterior clock are ideal, and the exterior receiver is held static at 4.5. The candidate quadratures use the energy integral. The clock/mark evaluator separately advances shell acceleration, solves the original junction jump or matches a turning point as appropriate. G and c, Einstein matching, proper time and mark standards are supplied; the experiments give no microscopic clock or material equation of state. [Israel thin-shell junction](https://doi.org/10.1007/BF02710419).
+
+The evaluator records every issued preparation. A reserved finite register whose capacity has already been used is exhausted before acquisition. A source-free preparation that never reaches its trigger remains missed. Values are deterministic dimensionless or geometric-unit calculations, without random draws. Scores are not independent across the different readouts of the same source. The sign is forecast minus observation; the refinement column is fine minus coarse. Baseline and calibrated controls, registered variants and units are in design.json. A model fails a returned case when its absolute error exceeds the preregistered bound; any source-law inference ends at the stated symmetry, metric and material assumptions.
+
+The frozen bound is 2e-07 geometric mass. The two numeric forecasts per held-out case, controls included, appear in forecasts.csv. If G525 resolves binding in the exterior mass, include individually evolving dust and shear contributions in a cosmological field constraint. Otherwise isolate the boundary mass observable before transferring it.

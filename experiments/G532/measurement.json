@@ -1,0 +1,13 @@
+{
+  "central_ppm": 0.5,
+  "interval95_ppm": [
+    -1.3,
+    2.3
+  ],
+  "later_abs_bounds": {
+    "planet": 1.5,
+    "red_noise": 2.3
+  },
+  "source": "Voisin et al. 2020 A&A; DOI 10.1051/0004-6361/202038104, abstract; Voisin et al. arXiv:2411.10066 abstract.",
+  "covariance": "Marginal interval from a common timing fit; later same-system alternative nuisance models share observations. Never pool widths or count independent cases."
+}

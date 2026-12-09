@@ -1,4 +1,4 @@
-"""Verify one B138–B157 original ZIP and regenerate its declared outputs in a fresh directory."""
+"""Verify one T- or G-series original ZIP and regenerate its declared outputs in a fresh directory."""
 import argparse
 import hashlib
 import json

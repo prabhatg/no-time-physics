@@ -1,0 +1,146 @@
+{
+  "id": "T469",
+  "key": "peak",
+  "title": "After a tidal kick the first elastic peak triggers a clock",
+  "units": "proper time",
+  "tolerance": 2e-09,
+  "panels": 192,
+  "cases": [
+    {
+      "label": "zero source",
+      "capacity": 1,
+      "w": 1.34,
+      "pulses": [
+        [
+          0,
+          0,
+          0.52
+        ],
+        [
+          0,
+          0,
+          0.38
+        ]
+      ]
+    },
+    {
+      "label": "pure gradient",
+      "capacity": 1,
+      "w": 1.34,
+      "pulses": [
+        [
+          0,
+          0.18,
+          0.52
+        ],
+        [
+          0,
+          -0.12,
+          0.38
+        ]
+      ]
+    },
+    {
+      "label": "uniform pulse",
+      "capacity": 1,
+      "w": 1.34,
+      "pulses": [
+        [
+          15,
+          0,
+          0.52
+        ],
+        [
+          7,
+          0,
+          0.38
+        ]
+      ]
+    },
+    {
+      "label": "coupled pulses",
+      "capacity": 1,
+      "w": 1.34,
+      "pulses": [
+        [
+          15,
+          0.18,
+          0.52
+        ],
+        [
+          7,
+          -0.12,
+          0.38
+        ]
+      ]
+    },
+    {
+      "label": "opposed drive",
+      "capacity": 1,
+      "w": 1.34,
+      "pulses": [
+        [
+          -15,
+          0.18,
+          0.52
+        ],
+        [
+          -7,
+          -0.12,
+          0.38
+        ]
+      ]
+    },
+    {
+      "label": "order reversed",
+      "capacity": 1,
+      "w": 1.34,
+      "pulses": [
+        [
+          7,
+          -0.12,
+          0.38
+        ],
+        [
+          15,
+          0.18,
+          0.52
+        ]
+      ]
+    },
+    {
+      "label": "long exposure",
+      "capacity": 1,
+      "w": 1.34,
+      "pulses": [
+        [
+          10,
+          0.27,
+          0.79
+        ],
+        [
+          -6,
+          0.08,
+          0.58
+        ]
+      ]
+    },
+    {
+      "label": "finite register",
+      "capacity": 0,
+      "w": 1.34,
+      "pulses": [
+        [
+          15,
+          0.18,
+          0.52
+        ],
+        [
+          7,
+          -0.12,
+          0.38
+        ]
+      ]
+    }
+  ]
+}

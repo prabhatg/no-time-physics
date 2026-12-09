@@ -1,0 +1,38 @@
+{
+  "circumference": {
+    "candidate_failures": 0,
+    "candidate_max_abs": 1.4210854715202004e-14,
+    "clock_scale_rival_max_abs": 0.03449446983803739,
+    "max_refinement": 7.247891176120902e-11,
+    "mean_rival_failures": 6,
+    "mean_rival_max_abs": 0.00024175536571746647,
+    "number": 8
+  },
+  "mass": {
+    "candidate_failures": 0,
+    "candidate_max_abs": 7.216449660063518e-16,
+    "clock_scale_rival_max_abs": 0.15817198721123715,
+    "max_refinement": 0.0,
+    "mean_rival_failures": 6,
+    "mean_rival_max_abs": 0.012047715795430625,
+    "number": 8
+  },
+  "receiver_clock": {
+    "candidate_failures": 0,
+    "candidate_max_abs": 6.661338147750939e-15,
+    "clock_scale_rival_max_abs": 0.2586910351173213,
+    "max_refinement": 5.221512111575066e-11,
+    "mean_rival_failures": 6,
+    "mean_rival_max_abs": 0.06756966971347378,
+    "number": 8
+  },
+  "shell_clock": {
+    "candidate_failures": 0,
+    "candidate_max_abs": 5.995204332975845e-15,
+    "clock_scale_rival_max_abs": 0.0019255927118471128,
+    "max_refinement": 1.3440359936112145e-12,
+    "mean_rival_failures": 6,
+    "mean_rival_max_abs": 3.702556368123666e-05,
+    "number": 8
+  }
+}

@@ -1,0 +1,1906 @@
+{
+  "B158_v06_refinement": [
+    {
+      "archived_forecast_A": 0.795165664582,
+      "archived_forecast_B": 0.728551002171,
+      "archived_forecast_gap": -0.066614662411,
+      "finite_packets": [
+        {
+          "frozen_finite_forecast": -0.06396120683217821,
+          "gap_minus_ideal": 0.002653455578800007,
+          "measured_gap": -0.0639612068322,
+          "normalized_A": 0.7920936832604953,
+          "normalized_B": 0.7281324764283172,
+          "physical_width": 12.0,
+          "trial": "c01"
+        },
+        {
+          "frozen_finite_forecast": -0.0657601002260858,
+          "gap_minus_ideal": 0.0008545621849000012,
+          "measured_gap": -0.0657601002261,
+          "normalized_A": 0.7942050680860501,
+          "normalized_B": 0.7284449678599646,
+          "physical_width": 24.0,
+          "trial": "c02"
+        }
+      ],
+      "postscore_monochromatic_A": 0.7951656645822847,
+      "postscore_monochromatic_B": 0.7285510021712234,
+      "step_scale": 1.0
+    },
+    {
+      "archived_forecast_A": 0.798819180977,
+      "archived_forecast_B": 0.786981975462,
+      "archived_forecast_gap": -0.011837205515,
+      "finite_packets": [
+        {
+          "frozen_finite_forecast": -0.00915535063823758,
+          "gap_minus_ideal": 0.002681854876759999,
+          "measured_gap": -0.00915535063824,
+          "normalized_A": 0.7957610772088596,
+          "normalized_B": 0.7866057265706231,
+          "physical_width": 12.0,
+          "trial": "c03"
+        },
+        {
+          "frozen_finite_forecast": -0.0109704614939462,
+          "gap_minus_ideal": 0.0008667440210999994,
+          "measured_gap": -0.0109704614939,
+          "normalized_A": 0.797856063606378,
+          "normalized_B": 0.7868856021124316,
+          "physical_width": 24.0,
+          "trial": "c04"
+        }
+      ],
+      "postscore_monochromatic_A": 0.7988191809772911,
+      "postscore_monochromatic_B": 0.7869819754621139,
+      "step_scale": 0.5
+    },
+    {
+      "archived_forecast_A": 0.799706475765,
+      "archived_forecast_B": 0.796940600648,
+      "archived_forecast_gap": -0.002765875118,
+      "finite_packets": [
+        {
+          "frozen_finite_forecast": -8.836786643950933e-05,
+          "gap_minus_ideal": 0.0026775072515574,
+          "measured_gap": -8.83678664426e-05,
+          "normalized_A": 0.7966513641478972,
+          "normalized_B": 0.7965629962814545,
+          "physical_width": 12.0,
+          "trial": "c05"
+        },
+        {
+          "frozen_finite_forecast": -0.001898971237084823,
+          "gap_minus_ideal": 0.0008669038809100001,
+          "measured_gap": -0.00189897123709,
+          "normalized_A": 0.7987426027680671,
+          "normalized_B": 0.7968436315309795,
+          "physical_width": 24.0,
+          "trial": "c06"
+        }
+      ],
+      "postscore_monochromatic_A": 0.7997064757653611,
+      "postscore_monochromatic_B": 0.79694060064777,
+      "step_scale": 0.25
+    },
+    {
+      "archived_forecast_A": 0.799926723149,
+      "archived_forecast_B": 0.799246347631,
+      "archived_forecast_gap": -0.000680375518,
+      "finite_packets": [
+        {
+          "frozen_finite_forecast": 0.001995716793778746,
+          "gap_minus_ideal": 0.00267609231177,
+          "measured_gap": 0.00199571679377,
+          "normalized_A": 0.7968723312838568,
+          "normalized_B": 0.7988680480776226,
+          "physical_width": 12.0,
+          "trial": "c07"
+        },
+        {
+          "frozen_finite_forecast": 0.0001864845739104615,
+          "gap_minus_ideal": 0.0008668600919009999,
+          "measured_gap": 0.000186484573901,
+          "normalized_A": 0.7989626537899446,
+          "normalized_B": 0.7991491383638458,
+          "physical_width": 24.0,
+          "trial": "c08"
+        }
+      ],
+      "postscore_monochromatic_A": 0.799926723149183,
+      "postscore_monochromatic_B": 0.7992463476311851,
+      "step_scale": 0.125
+    }
+  ],
+  "T459_first_event_addendum": {
+    "cases": 10,
+    "exhausted": 1.90294785626417,
+    "missed": 1.1051686028812144,
+    "no_exchange": 0.8493098511749478,
+    "returned": 6.142573689679645,
+    "scalar_channels": 70,
+    "unit": "new normalized ensemble mass"
+  },
+  "by_batch": {
+    "158": {
+      "simulated study-case rows": {
+        "exhausted": 5,
+        "issued": 65,
+        "missed": 5,
+        "returned": 55
+      }
+    },
+    "159": {
+      "simulated study-case rows": {
+        "exhausted": 5,
+        "issued": 60,
+        "missed": 10,
+        "returned": 45
+      }
+    },
+    "160": {
+      "simulated study-case rows": {
+        "exhausted": 5,
+        "issued": 60,
+        "missed": 10,
+        "returned": 45
+      }
+    },
+    "161": {
+      "simulated study-case rows": {
+        "exhausted": 5,
+        "issued": 55,
+        "missed": 5,
+        "returned": 45
+      }
+    },
+    "162": {
+      "case-port cohorts": {
+        "exhausted": 40,
+        "issued": 120,
+        "missed": 40,
+        "returned": 40
+      },
+      "enumerated issued histories": {
+        "exhausted": 137,
+        "issued": 411,
+        "missed": 137,
+        "returned": 137
+      }
+    },
+    "163": {
+      "case-port cohorts": {
+        "exhausted": 40,
+        "issued": 120,
+        "missed": 40,
+        "returned": 40
+      },
+      "enumerated issued histories": {
+        "exhausted": 490,
+        "issued": 1470,
+        "missed": 490,
+        "returned": 490
+      }
+    },
+    "164": {
+      "case-port cohorts": {
+        "exhausted": 40,
+        "issued": 120,
+        "missed": 40,
+        "returned": 40
+      },
+      "enumerated issued histories": {
+        "exhausted": 40,
+        "issued": 120,
+        "missed": 40,
+        "returned": 40
+      }
+    },
+    "165": {
+      "simulated study-case rows": {
+        "exhausted": 5,
+        "issued": 40,
+        "missed": 5,
+        "returned": 30
+      }
+    },
+    "166": {
+      "simulated study-case rows": {
+        "exhausted": 5,
+        "issued": 40,
+        "missed": 5,
+        "returned": 30
+      }
+    },
+    "167": {
+      "simulated study-case rows": {
+        "exhausted": 5,
+        "issued": 40,
+        "missed": 5,
+        "returned": 30
+      }
+    },
+    "168": {
+      "deterministic simulated detector issues": {
+        "accepted_negative": 113759,
+        "accepted_positive": 42681,
+        "exhausted": 3000,
+        "issued": 163840,
+        "missed": 4400,
+        "returned": 156440,
+        "vetoed": 0
+      }
+    },
+    "169": {
+      "deterministic simulated detector issues": {
+        "accepted_negative": 196154,
+        "accepted_positive": 85438,
+        "exhausted": 5400,
+        "issued": 294912,
+        "missed": 7920,
+        "returned": 281592,
+        "vetoed": 0
+      }
+    },
+    "170": {
+      "deterministic simulated detector issues": {
+        "accepted_negative": 91692,
+        "accepted_positive": 64748,
+        "exhausted": 3000,
+        "issued": 163840,
+        "missed": 4400,
+        "returned": 156440,
+        "vetoed": 0
+      }
+    },
+    "171": {
+      "study-weighted ensemble mass": {
+        "exhausted": 11.825013678456653,
+        "issued": 35,
+        "missed": 6.168641463804287,
+        "returned": 17.00634485773906
+      },
+      "unique ensemble mass within batch": {
+        "exhausted": 2.3650027356913306,
+        "issued": 7,
+        "missed": 1.2337282927608573,
+        "returned": 3.4012689715478115
+      }
+    },
+    "172": {
+      "study-weighted ensemble mass": {
+        "exhausted": 3.84361493991194,
+        "issued": 35,
+        "missed": 11.345836078796188,
+        "returned": 19.810548981291877
+      },
+      "unique ensemble mass within batch": {
+        "exhausted": 0.768722987982388,
+        "issued": 7,
+        "missed": 2.2691672157592375,
+        "returned": 3.962109796258375
+      }
+    },
+    "173": {
+      "study-weighted ensemble mass": {
+        "exhausted": 20.69282116835385,
+        "issued": 40,
+        "missed": 10.042604040531042,
+        "returned": 9.264574791115109
+      },
+      "unique ensemble mass within batch": {
+        "exhausted": 4.1385642336707695,
+        "issued": 8,
+        "missed": 2.0085208081062085,
+        "returned": 1.8529149582230218
+      }
+    },
+    "174": {
+      "simulated study-case rows": {
+        "exhausted": 5,
+        "issued": 40,
+        "missed": 1,
+        "returned": 34
+      }
+    },
+    "175": {
+      "simulated study-case rows": {
+        "exhausted": 5,
+        "issued": 40,
+        "missed": 0,
+        "returned": 35
+      }
+    },
+    "176": {
+      "simulated study-case rows": {
+        "exhausted": 5,
+        "issued": 40,
+        "missed": 1,
+        "returned": 34
+      }
+    },
+    "177": {
+      "simulated study-case rows": {
+        "exhausted": 4,
+        "issued": 32,
+        "missed": 0,
+        "returned": 28
+      }
+    }
+  },
+  "study_records": {
+    "G483": {
+      "batch": 158,
+      "primary_score_rows": 13,
+      "raw_statuses": {
+        "exhausted register": 1,
+        "missed relay": 1,
+        "returned": 11
+      },
+      "totals": {
+        "exhausted": 1,
+        "issued": 13,
+        "missed": 1,
+        "returned": 11
+      },
+      "unit": "simulated study-case rows"
+    },
+    "G484": {
+      "batch": 158,
+      "primary_score_rows": 13,
+      "raw_statuses": {
+        "exhausted register": 1,
+        "missed relay": 1,
+        "returned": 11
+      },
+      "totals": {
+        "exhausted": 1,
+        "issued": 13,
+        "missed": 1,
+        "returned": 11
+      },
+      "unit": "simulated study-case rows"
+    },
+    "G485": {
+      "batch": 159,
+      "primary_score_rows": 12,
+      "raw_statuses": {
+        "exhausted register": 1,
+        "missed physical rendezvous": 1,
+        "missed relay": 1,
+        "returned": 9
+      },
+      "totals": {
+        "exhausted": 1,
+        "issued": 12,
+        "missed": 2,
+        "returned": 9
+      },
+      "unit": "simulated study-case rows"
+    },
+    "G486": {
+      "batch": 159,
+      "primary_score_rows": 12,
+      "raw_statuses": {
+        "exhausted register": 1,
+        "missed physical rendezvous": 1,
+        "missed relay": 1,
+        "returned": 9
+      },
+      "totals": {
+        "exhausted": 1,
+        "issued": 12,
+        "missed": 2,
+        "returned": 9
+      },
+      "unit": "simulated study-case rows"
+    },
+    "G487": {
+      "batch": 159,
+      "primary_score_rows": 12,
+      "raw_statuses": {
+        "exhausted register": 1,
+        "missed physical rendezvous": 1,
+        "missed relay": 1,
+        "returned": 9
+      },
+      "totals": {
+        "exhausted": 1,
+        "issued": 12,
+        "missed": 2,
+        "returned": 9
+      },
+      "unit": "simulated study-case rows"
+    },
+    "G488": {
+      "batch": 160,
+      "primary_score_rows": 12,
+      "raw_statuses": {
+        "exhausted register": 1,
+        "missed physical rendezvous": 1,
+        "missed relay": 1,
+        "returned": 9
+      },
+      "totals": {
+        "exhausted": 1,
+        "issued": 12,
+        "missed": 2,
+        "returned": 9
+      },
+      "unit": "simulated study-case rows"
+    },
+    "G489": {
+      "batch": 160,
+      "primary_score_rows": 12,
+      "raw_statuses": {
+        "exhausted register": 1,
+        "missed physical rendezvous": 1,
+        "missed relay": 1,
+        "returned": 9
+      },
+      "totals": {
+        "exhausted": 1,
+        "issued": 12,
+        "missed": 2,
+        "returned": 9
+      },
+      "unit": "simulated study-case rows"
+    },
+    "G490": {
+      "batch": 161,
+      "primary_score_rows": 11,
+      "raw_statuses": {
+        "exhausted register": 1,
+        "missed relay": 1,
+        "returned": 9
+      },
+      "totals": {
+        "exhausted": 1,
+        "issued": 11,
+        "missed": 1,
+        "returned": 9
+      },
+      "unit": "simulated study-case rows"
+    },
+    "G491": {
+      "batch": 161,
+      "primary_score_rows": 11,
+      "raw_statuses": {
+        "exhausted register": 1,
+        "missed relay": 1,
+        "returned": 9
+      },
+      "totals": {
+        "exhausted": 1,
+        "issued": 11,
+        "missed": 1,
+        "returned": 9
+      },
+      "unit": "simulated study-case rows"
+    },
+    "G492": {
+      "batch": 161,
+      "primary_score_rows": 11,
+      "raw_statuses": {
+        "exhausted register": 1,
+        "missed relay": 1,
+        "returned": 9
+      },
+      "totals": {
+        "exhausted": 1,
+        "issued": 11,
+        "missed": 1,
+        "returned": 9
+      },
+      "unit": "simulated study-case rows"
+    },
+    "G493": {
+      "batch": 162,
+      "cohorts": {
+        "exhausted": 8,
+        "issued": 24,
+        "missed": 8,
+        "returned": 8
+      },
+      "primary_score_rows": 8,
+      "totals": {
+        "exhausted": 17,
+        "issued": 51,
+        "missed": 17,
+        "returned": 17
+      },
+      "unit": "enumerated issued histories"
+    },
+    "G494": {
+      "batch": 162,
+      "cohorts": {
+        "exhausted": 8,
+        "issued": 24,
+        "missed": 8,
+        "returned": 8
+      },
+      "primary_score_rows": 8,
+      "totals": {
+        "exhausted": 17,
+        "issued": 51,
+        "missed": 17,
+        "returned": 17
+      },
+      "unit": "enumerated issued histories"
+    },
+    "G495": {
+      "batch": 163,
+      "cohorts": {
+        "exhausted": 8,
+        "issued": 24,
+        "missed": 8,
+        "returned": 8
+      },
+      "primary_score_rows": 8,
+      "totals": {
+        "exhausted": 98,
+        "issued": 294,
+        "missed": 98,
+        "returned": 98
+      },
+      "unit": "enumerated issued histories"
+    },
+    "G496": {
+      "batch": 163,
+      "cohorts": {
+        "exhausted": 8,
+        "issued": 24,
+        "missed": 8,
+        "returned": 8
+      },
+      "primary_score_rows": 8,
+      "totals": {
+        "exhausted": 98,
+        "issued": 294,
+        "missed": 98,
+        "returned": 98
+      },
+      "unit": "enumerated issued histories"
+    },
+    "G497": {
+      "batch": 163,
+      "cohorts": {
+        "exhausted": 8,
+        "issued": 24,
+        "missed": 8,
+        "returned": 8
+      },
+      "primary_score_rows": 8,
+      "totals": {
+        "exhausted": 98,
+        "issued": 294,
+        "missed": 98,
+        "returned": 98
+      },
+      "unit": "enumerated issued histories"
+    },
+    "G498": {
+      "batch": 164,
+      "cohorts": {
+        "exhausted": 8,
+        "issued": 24,
+        "missed": 8,
+        "returned": 8
+      },
+      "primary_score_rows": 8,
+      "totals": {
+        "exhausted": 8,
+        "issued": 24,
+        "missed": 8,
+        "returned": 8
+      },
+      "unit": "enumerated issued histories"
+    },
+    "G499": {
+      "batch": 164,
+      "cohorts": {
+        "exhausted": 8,
+        "issued": 24,
+        "missed": 8,
+        "returned": 8
+      },
+      "primary_score_rows": 8,
+      "totals": {
+        "exhausted": 8,
+        "issued": 24,
+        "missed": 8,
+        "returned": 8
+      },
+      "unit": "enumerated issued histories"
+    },
+    "G500": {
+      "batch": 165,
+      "primary_score_rows": 8,
+      "raw_statuses": {
+        "exhausted record": 1,
+        "missed return": 1,
+        "returned": 6
+      },
+      "totals": {
+        "exhausted": 1,
+        "issued": 8,
+        "missed": 1,
+        "returned": 6
+      },
+      "unit": "simulated study-case rows"
+    },
+    "G501": {
+      "batch": 165,
+      "primary_score_rows": 8,
+      "raw_statuses": {
+        "exhausted record": 1,
+        "missed return": 1,
+        "returned": 6
+      },
+      "totals": {
+        "exhausted": 1,
+        "issued": 8,
+        "missed": 1,
+        "returned": 6
+      },
+      "unit": "simulated study-case rows"
+    },
+    "G502": {
+      "batch": 165,
+      "primary_score_rows": 8,
+      "raw_statuses": {
+        "exhausted record": 1,
+        "missed return": 1,
+        "returned": 6
+      },
+      "totals": {
+        "exhausted": 1,
+        "issued": 8,
+        "missed": 1,
+        "returned": 6
+      },
+      "unit": "simulated study-case rows"
+    },
+    "G503": {
+      "batch": 166,
+      "primary_score_rows": 8,
+      "raw_statuses": {
+        "exhausted record": 1,
+        "missed return": 1,
+        "returned": 6
+      },
+      "totals": {
+        "exhausted": 1,
+        "issued": 8,
+        "missed": 1,
+        "returned": 6
+      },
+      "unit": "simulated study-case rows"
+    },
+    "G504": {
+      "batch": 166,
+      "primary_score_rows": 8,
+      "raw_statuses": {
+        "exhausted record": 1,
+        "missed return": 1,
+        "returned": 6
+      },
+      "totals": {
+        "exhausted": 1,
+        "issued": 8,
+        "missed": 1,
+        "returned": 6
+      },
+      "unit": "simulated study-case rows"
+    },
+    "G505": {
+      "batch": 167,
+      "primary_score_rows": 8,
+      "raw_statuses": {
+        "exhausted record": 1,
+        "missed return": 1,
+        "returned": 6
+      },
+      "totals": {
+        "exhausted": 1,
+        "issued": 8,
+        "missed": 1,
+        "returned": 6
+      },
+      "unit": "simulated study-case rows"
+    },
+    "G506": {
+      "batch": 167,
+      "primary_score_rows": 8,
+      "raw_statuses": {
+        "exhausted record": 1,
+        "missed return": 1,
+        "returned": 6
+      },
+      "totals": {
+        "exhausted": 1,
+        "issued": 8,
+        "missed": 1,
+        "returned": 6
+      },
+      "unit": "simulated study-case rows"
+    },
+    "G507": {
+      "batch": 167,
+      "primary_score_rows": 8,
+      "raw_statuses": {
+        "exhausted record": 1,
+        "missed return": 1,
+        "returned": 6
+      },
+      "totals": {
+        "exhausted": 1,
+        "issued": 8,
+        "missed": 1,
+        "returned": 6
+      },
+      "unit": "simulated study-case rows"
+    },
+    "G508": {
+      "batch": 168,
+      "primary_score_rows": 8,
+      "profile_rows": 8,
+      "totals": {
+        "accepted_negative": 20100,
+        "accepted_positive": 11188,
+        "exhausted": 600,
+        "issued": 32768,
+        "missed": 880,
+        "returned": 31288,
+        "vetoed": 0
+      },
+      "unit": "deterministic simulated detector issues"
+    },
+    "G509": {
+      "batch": 168,
+      "primary_score_rows": 8,
+      "profile_rows": 8,
+      "totals": {
+        "accepted_negative": 28918,
+        "accepted_positive": 2370,
+        "exhausted": 600,
+        "issued": 32768,
+        "missed": 880,
+        "returned": 31288,
+        "vetoed": 0
+      },
+      "unit": "deterministic simulated detector issues"
+    },
+    "G510": {
+      "batch": 169,
+      "primary_score_rows": 8,
+      "profile_rows": 16,
+      "totals": {
+        "accepted_negative": 38909,
+        "accepted_positive": 23667,
+        "exhausted": 1200,
+        "issued": 65536,
+        "missed": 1760,
+        "returned": 62576,
+        "vetoed": 0
+      },
+      "unit": "deterministic simulated detector issues"
+    },
+    "G511": {
+      "batch": 169,
+      "primary_score_rows": 8,
+      "profile_rows": 8,
+      "totals": {
+        "accepted_negative": 22120,
+        "accepted_positive": 9168,
+        "exhausted": 600,
+        "issued": 32768,
+        "missed": 880,
+        "returned": 31288,
+        "vetoed": 0
+      },
+      "unit": "deterministic simulated detector issues"
+    },
+    "G512": {
+      "batch": 169,
+      "primary_score_rows": 8,
+      "profile_rows": 16,
+      "totals": {
+        "accepted_negative": 42243,
+        "accepted_positive": 20333,
+        "exhausted": 1200,
+        "issued": 65536,
+        "missed": 1760,
+        "returned": 62576,
+        "vetoed": 0
+      },
+      "unit": "deterministic simulated detector issues"
+    },
+    "G513": {
+      "batch": 170,
+      "primary_score_rows": 8,
+      "profile_rows": 8,
+      "totals": {
+        "accepted_negative": 26237,
+        "accepted_positive": 5051,
+        "exhausted": 600,
+        "issued": 32768,
+        "missed": 880,
+        "returned": 31288,
+        "vetoed": 0
+      },
+      "unit": "deterministic simulated detector issues"
+    },
+    "G514": {
+      "batch": 170,
+      "primary_score_rows": 8,
+      "profile_rows": 8,
+      "totals": {
+        "accepted_negative": 29505,
+        "accepted_positive": 1783,
+        "exhausted": 600,
+        "issued": 32768,
+        "missed": 880,
+        "returned": 31288,
+        "vetoed": 0
+      },
+      "unit": "deterministic simulated detector issues"
+    },
+    "G515": {
+      "batch": 171,
+      "primary_score_rows": 7,
+      "totals": {
+        "exhausted": 2.3650027356913306,
+        "issued": 7,
+        "missed": 1.2337282927608573,
+        "returned": 3.4012689715478115
+      },
+      "unit": "study-weighted ensemble mass"
+    },
+    "G516": {
+      "batch": 171,
+      "primary_score_rows": 7,
+      "totals": {
+        "exhausted": 2.3650027356913306,
+        "issued": 7,
+        "missed": 1.2337282927608573,
+        "returned": 3.4012689715478115
+      },
+      "unit": "study-weighted ensemble mass"
+    },
+    "G517": {
+      "batch": 171,
+      "primary_score_rows": 7,
+      "totals": {
+        "exhausted": 2.3650027356913306,
+        "issued": 7,
+        "missed": 1.2337282927608573,
+        "returned": 3.4012689715478115
+      },
+      "unit": "study-weighted ensemble mass"
+    },
+    "G518": {
+      "batch": 172,
+      "primary_score_rows": 7,
+      "totals": {
+        "exhausted": 0.768722987982388,
+        "issued": 7,
+        "missed": 2.2691672157592375,
+        "returned": 3.962109796258375
+      },
+      "unit": "study-weighted ensemble mass"
+    },
+    "G519": {
+      "batch": 172,
+      "primary_score_rows": 7,
+      "totals": {
+        "exhausted": 0.768722987982388,
+        "issued": 7,
+        "missed": 2.2691672157592375,
+        "returned": 3.962109796258375
+      },
+      "unit": "study-weighted ensemble mass"
+    },
+    "G520": {
+      "batch": 173,
+      "primary_score_rows": 8,
+      "totals": {
+        "exhausted": 4.1385642336707695,
+        "issued": 8,
+        "missed": 2.0085208081062085,
+        "returned": 1.8529149582230218
+      },
+      "unit": "study-weighted ensemble mass"
+    },
+    "G521": {
+      "batch": 173,
+      "primary_score_rows": 8,
+      "totals": {
+        "exhausted": 4.1385642336707695,
+        "issued": 8,
+        "missed": 2.0085208081062085,
+        "returned": 1.8529149582230218
+      },
+      "unit": "study-weighted ensemble mass"
+    },
+    "G522": {
+      "batch": 173,
+      "primary_score_rows": 8,
+      "totals": {
+        "exhausted": 4.1385642336707695,
+        "issued": 8,
+        "missed": 2.0085208081062085,
+        "returned": 1.8529149582230218
+      },
+      "unit": "study-weighted ensemble mass"
+    },
+    "G523": {
+      "batch": 174,
+      "primary_score_rows": 8,
+      "raw_statuses": {
+        "exhausted": 1,
+        "returned": 7
+      },
+      "totals": {
+        "exhausted": 1,
+        "issued": 8,
+        "missed": 0,
+        "returned": 7
+      },
+      "unit": "simulated study-case rows"
+    },
+    "G524": {
+      "batch": 174,
+      "primary_score_rows": 8,
+      "raw_statuses": {
+        "exhausted": 1,
+        "returned": 7
+      },
+      "totals": {
+        "exhausted": 1,
+        "issued": 8,
+        "missed": 0,
+        "returned": 7
+      },
+      "unit": "simulated study-case rows"
+    },
+    "G525": {
+      "batch": 175,
+      "primary_score_rows": 8,
+      "raw_statuses": {
+        "exhausted": 1,
+        "returned": 7
+      },
+      "totals": {
+        "exhausted": 1,
+        "issued": 8,
+        "missed": 0,
+        "returned": 7
+      },
+      "unit": "simulated study-case rows"
+    },
+    "G526": {
+      "batch": 175,
+      "primary_score_rows": 8,
+      "raw_statuses": {
+        "exhausted": 1,
+        "returned": 7
+      },
+      "totals": {
+        "exhausted": 1,
+        "issued": 8,
+        "missed": 0,
+        "returned": 7
+      },
+      "unit": "simulated study-case rows"
+    },
+    "G527": {
+      "batch": 175,
+      "primary_score_rows": 8,
+      "raw_statuses": {
+        "exhausted": 1,
+        "returned": 7
+      },
+      "totals": {
+        "exhausted": 1,
+        "issued": 8,
+        "missed": 0,
+        "returned": 7
+      },
+      "unit": "simulated study-case rows"
+    },
+    "G528": {
+      "batch": 176,
+      "primary_score_rows": 8,
+      "raw_statuses": {
+        "exhausted": 1,
+        "returned": 7
+      },
+      "totals": {
+        "exhausted": 1,
+        "issued": 8,
+        "missed": 0,
+        "returned": 7
+      },
+      "unit": "simulated study-case rows"
+    },
+    "G529": {
+      "batch": 176,
+      "primary_score_rows": 8,
+      "raw_statuses": {
+        "exhausted": 1,
+        "returned": 7
+      },
+      "totals": {
+        "exhausted": 1,
+        "issued": 8,
+        "missed": 0,
+        "returned": 7
+      },
+      "unit": "simulated study-case rows"
+    },
+    "G530": {
+      "batch": 177,
+      "primary_score_rows": 8,
+      "raw_statuses": {
+        "exhausted": 1,
+        "returned": 7
+      },
+      "totals": {
+        "exhausted": 1,
+        "issued": 8,
+        "missed": 0,
+        "returned": 7
+      },
+      "unit": "simulated study-case rows"
+    },
+    "G531": {
+      "batch": 177,
+      "primary_score_rows": 8,
+      "raw_statuses": {
+        "exhausted": 1,
+        "returned": 7
+      },
+      "totals": {
+        "exhausted": 1,
+        "issued": 8,
+        "missed": 0,
+        "returned": 7
+      },
+      "unit": "simulated study-case rows"
+    },
+    "G532": {
+      "batch": 177,
+      "external_fit": {
+        "later_same_system_alternative_bounds": 2,
+        "primary_systems": 1
+      },
+      "primary_score_rows": 1
+    },
+    "T420": {
+      "batch": 158,
+      "primary_score_rows": 13,
+      "raw_statuses": {
+        "exhausted register": 1,
+        "missed relay": 1,
+        "returned": 11
+      },
+      "totals": {
+        "exhausted": 1,
+        "issued": 13,
+        "missed": 1,
+        "returned": 11
+      },
+      "unit": "simulated study-case rows"
+    },
+    "T421": {
+      "batch": 158,
+      "primary_score_rows": 13,
+      "raw_statuses": {
+        "exhausted register": 1,
+        "missed relay": 1,
+        "returned": 11
+      },
+      "totals": {
+        "exhausted": 1,
+        "issued": 13,
+        "missed": 1,
+        "returned": 11
+      },
+      "unit": "simulated study-case rows"
+    },
+    "T422": {
+      "batch": 158,
+      "primary_score_rows": 13,
+      "raw_statuses": {
+        "exhausted register": 1,
+        "missed relay": 1,
+        "returned": 11
+      },
+      "totals": {
+        "exhausted": 1,
+        "issued": 13,
+        "missed": 1,
+        "returned": 11
+      },
+      "unit": "simulated study-case rows"
+    },
+    "T423": {
+      "batch": 159,
+      "primary_score_rows": 12,
+      "raw_statuses": {
+        "exhausted register": 1,
+        "missed physical rendezvous": 1,
+        "missed relay": 1,
+        "returned": 9
+      },
+      "totals": {
+        "exhausted": 1,
+        "issued": 12,
+        "missed": 2,
+        "returned": 9
+      },
+      "unit": "simulated study-case rows"
+    },
+    "T424": {
+      "batch": 159,
+      "primary_score_rows": 12,
+      "raw_statuses": {
+        "exhausted register": 1,
+        "missed physical rendezvous": 1,
+        "missed relay": 1,
+        "returned": 9
+      },
+      "totals": {
+        "exhausted": 1,
+        "issued": 12,
+        "missed": 2,
+        "returned": 9
+      },
+      "unit": "simulated study-case rows"
+    },
+    "T425": {
+      "batch": 160,
+      "primary_score_rows": 12,
+      "raw_statuses": {
+        "exhausted register": 1,
+        "missed physical rendezvous": 1,
+        "missed relay": 1,
+        "returned": 9
+      },
+      "totals": {
+        "exhausted": 1,
+        "issued": 12,
+        "missed": 2,
+        "returned": 9
+      },
+      "unit": "simulated study-case rows"
+    },
+    "T426": {
+      "batch": 160,
+      "primary_score_rows": 12,
+      "raw_statuses": {
+        "exhausted register": 1,
+        "missed physical rendezvous": 1,
+        "missed relay": 1,
+        "returned": 9
+      },
+      "totals": {
+        "exhausted": 1,
+        "issued": 12,
+        "missed": 2,
+        "returned": 9
+      },
+      "unit": "simulated study-case rows"
+    },
+    "T427": {
+      "batch": 160,
+      "primary_score_rows": 12,
+      "raw_statuses": {
+        "exhausted register": 1,
+        "missed physical rendezvous": 1,
+        "missed relay": 1,
+        "returned": 9
+      },
+      "totals": {
+        "exhausted": 1,
+        "issued": 12,
+        "missed": 2,
+        "returned": 9
+      },
+      "unit": "simulated study-case rows"
+    },
+    "T428": {
+      "batch": 161,
+      "primary_score_rows": 11,
+      "raw_statuses": {
+        "exhausted register": 1,
+        "missed relay": 1,
+        "returned": 9
+      },
+      "totals": {
+        "exhausted": 1,
+        "issued": 11,
+        "missed": 1,
+        "returned": 9
+      },
+      "unit": "simulated study-case rows"
+    },
+    "T429": {
+      "batch": 161,
+      "primary_score_rows": 11,
+      "raw_statuses": {
+        "exhausted register": 1,
+        "missed relay": 1,
+        "returned": 9
+      },
+      "totals": {
+        "exhausted": 1,
+        "issued": 11,
+        "missed": 1,
+        "returned": 9
+      },
+      "unit": "simulated study-case rows"
+    },
+    "T430": {
+      "batch": 162,
+      "cohorts": {
+        "exhausted": 8,
+        "issued": 24,
+        "missed": 8,
+        "returned": 8
+      },
+      "primary_score_rows": 8,
+      "totals": {
+        "exhausted": 17,
+        "issued": 51,
+        "missed": 17,
+        "returned": 17
+      },
+      "unit": "enumerated issued histories"
+    },
+    "T431": {
+      "batch": 162,
+      "cohorts": {
+        "exhausted": 8,
+        "issued": 24,
+        "missed": 8,
+        "returned": 8
+      },
+      "primary_score_rows": 8,
+      "totals": {
+        "exhausted": 17,
+        "issued": 51,
+        "missed": 17,
+        "returned": 17
+      },
+      "unit": "enumerated issued histories"
+    },
+    "T432": {
+      "batch": 162,
+      "cohorts": {
+        "exhausted": 8,
+        "issued": 24,
+        "missed": 8,
+        "returned": 8
+      },
+      "primary_score_rows": 8,
+      "totals": {
+        "exhausted": 69,
+        "issued": 207,
+        "missed": 69,
+        "returned": 69
+      },
+      "unit": "enumerated issued histories"
+    },
+    "T433": {
+      "batch": 163,
+      "cohorts": {
+        "exhausted": 8,
+        "issued": 24,
+        "missed": 8,
+        "returned": 8
+      },
+      "primary_score_rows": 8,
+      "totals": {
+        "exhausted": 98,
+        "issued": 294,
+        "missed": 98,
+        "returned": 98
+      },
+      "unit": "enumerated issued histories"
+    },
+    "T434": {
+      "batch": 163,
+      "cohorts": {
+        "exhausted": 8,
+        "issued": 24,
+        "missed": 8,
+        "returned": 8
+      },
+      "primary_score_rows": 8,
+      "totals": {
+        "exhausted": 98,
+        "issued": 294,
+        "missed": 98,
+        "returned": 98
+      },
+      "unit": "enumerated issued histories"
+    },
+    "T435": {
+      "batch": 164,
+      "cohorts": {
+        "exhausted": 8,
+        "issued": 24,
+        "missed": 8,
+        "returned": 8
+      },
+      "primary_score_rows": 8,
+      "totals": {
+        "exhausted": 8,
+        "issued": 24,
+        "missed": 8,
+        "returned": 8
+      },
+      "unit": "enumerated issued histories"
+    },
+    "T436": {
+      "batch": 164,
+      "cohorts": {
+        "exhausted": 8,
+        "issued": 24,
+        "missed": 8,
+        "returned": 8
+      },
+      "primary_score_rows": 8,
+      "totals": {
+        "exhausted": 8,
+        "issued": 24,
+        "missed": 8,
+        "returned": 8
+      },
+      "unit": "enumerated issued histories"
+    },
+    "T437": {
+      "batch": 164,
+      "cohorts": {
+        "exhausted": 8,
+        "issued": 24,
+        "missed": 8,
+        "returned": 8
+      },
+      "primary_score_rows": 8,
+      "totals": {
+        "exhausted": 8,
+        "issued": 24,
+        "missed": 8,
+        "returned": 8
+      },
+      "unit": "enumerated issued histories"
+    },
+    "T438": {
+      "batch": 165,
+      "primary_score_rows": 8,
+      "raw_statuses": {
+        "exhausted record": 1,
+        "missed return": 1,
+        "returned": 6
+      },
+      "totals": {
+        "exhausted": 1,
+        "issued": 8,
+        "missed": 1,
+        "returned": 6
+      },
+      "unit": "simulated study-case rows"
+    },
+    "T439": {
+      "batch": 165,
+      "primary_score_rows": 8,
+      "raw_statuses": {
+        "exhausted record": 1,
+        "missed return": 1,
+        "returned": 6
+      },
+      "totals": {
+        "exhausted": 1,
+        "issued": 8,
+        "missed": 1,
+        "returned": 6
+      },
+      "unit": "simulated study-case rows"
+    },
+    "T440": {
+      "batch": 166,
+      "primary_score_rows": 8,
+      "raw_statuses": {
+        "exhausted record": 1,
+        "missed return": 1,
+        "returned": 6
+      },
+      "totals": {
+        "exhausted": 1,
+        "issued": 8,
+        "missed": 1,
+        "returned": 6
+      },
+      "unit": "simulated study-case rows"
+    },
+    "T441": {
+      "batch": 166,
+      "primary_score_rows": 8,
+      "raw_statuses": {
+        "exhausted record": 1,
+        "missed return": 1,
+        "returned": 6
+      },
+      "totals": {
+        "exhausted": 1,
+        "issued": 8,
+        "missed": 1,
+        "returned": 6
+      },
+      "unit": "simulated study-case rows"
+    },
+    "T442": {
+      "batch": 166,
+      "primary_score_rows": 8,
+      "raw_statuses": {
+        "exhausted record": 1,
+        "missed return": 1,
+        "returned": 6
+      },
+      "totals": {
+        "exhausted": 1,
+        "issued": 8,
+        "missed": 1,
+        "returned": 6
+      },
+      "unit": "simulated study-case rows"
+    },
+    "T443": {
+      "batch": 167,
+      "primary_score_rows": 8,
+      "raw_statuses": {
+        "exhausted record": 1,
+        "missed return": 1,
+        "returned": 6
+      },
+      "totals": {
+        "exhausted": 1,
+        "issued": 8,
+        "missed": 1,
+        "returned": 6
+      },
+      "unit": "simulated study-case rows"
+    },
+    "T444": {
+      "batch": 167,
+      "primary_score_rows": 8,
+      "raw_statuses": {
+        "exhausted record": 1,
+        "missed return": 1,
+        "returned": 6
+      },
+      "totals": {
+        "exhausted": 1,
+        "issued": 8,
+        "missed": 1,
+        "returned": 6
+      },
+      "unit": "simulated study-case rows"
+    },
+    "T445": {
+      "batch": 168,
+      "primary_score_rows": 8,
+      "profile_rows": 8,
+      "totals": {
+        "accepted_negative": 30730,
+        "accepted_positive": 558,
+        "exhausted": 600,
+        "issued": 32768,
+        "missed": 880,
+        "returned": 31288,
+        "vetoed": 0
+      },
+      "unit": "deterministic simulated detector issues"
+    },
+    "T446": {
+      "batch": 168,
+      "primary_score_rows": 8,
+      "profile_rows": 8,
+      "totals": {
+        "accepted_negative": 12545,
+        "accepted_positive": 18743,
+        "exhausted": 600,
+        "issued": 32768,
+        "missed": 880,
+        "returned": 31288,
+        "vetoed": 0
+      },
+      "unit": "deterministic simulated detector issues"
+    },
+    "T447": {
+      "batch": 168,
+      "primary_score_rows": 8,
+      "profile_rows": 8,
+      "totals": {
+        "accepted_negative": 21466,
+        "accepted_positive": 9822,
+        "exhausted": 600,
+        "issued": 32768,
+        "missed": 880,
+        "returned": 31288,
+        "vetoed": 0
+      },
+      "unit": "deterministic simulated detector issues"
+    },
+    "T448": {
+      "batch": 169,
+      "primary_score_rows": 8,
+      "profile_rows": 16,
+      "totals": {
+        "accepted_negative": 47736,
+        "accepted_positive": 14840,
+        "exhausted": 1200,
+        "issued": 65536,
+        "missed": 1760,
+        "returned": 62576,
+        "vetoed": 0
+      },
+      "unit": "deterministic simulated detector issues"
+    },
+    "T449": {
+      "batch": 169,
+      "primary_score_rows": 8,
+      "profile_rows": 16,
+      "totals": {
+        "accepted_negative": 45146,
+        "accepted_positive": 17430,
+        "exhausted": 1200,
+        "issued": 65536,
+        "missed": 1760,
+        "returned": 62576,
+        "vetoed": 0
+      },
+      "unit": "deterministic simulated detector issues"
+    },
+    "T450": {
+      "batch": 170,
+      "primary_score_rows": 8,
+      "profile_rows": 8,
+      "totals": {
+        "accepted_negative": 21238,
+        "accepted_positive": 10050,
+        "exhausted": 600,
+        "issued": 32768,
+        "missed": 880,
+        "returned": 31288,
+        "vetoed": 0
+      },
+      "unit": "deterministic simulated detector issues"
+    },
+    "T451": {
+      "batch": 170,
+      "primary_score_rows": 8,
+      "profile_rows": 8,
+      "totals": {
+        "accepted_negative": 6213,
+        "accepted_positive": 25075,
+        "exhausted": 600,
+        "issued": 32768,
+        "missed": 880,
+        "returned": 31288,
+        "vetoed": 0
+      },
+      "unit": "deterministic simulated detector issues"
+    },
+    "T452": {
+      "batch": 170,
+      "primary_score_rows": 8,
+      "profile_rows": 8,
+      "totals": {
+        "accepted_negative": 8499,
+        "accepted_positive": 22789,
+        "exhausted": 600,
+        "issued": 32768,
+        "missed": 880,
+        "returned": 31288,
+        "vetoed": 0
+      },
+      "unit": "deterministic simulated detector issues"
+    },
+    "T453": {
+      "batch": 171,
+      "primary_score_rows": 7,
+      "totals": {
+        "exhausted": 2.3650027356913306,
+        "issued": 7,
+        "missed": 1.2337282927608573,
+        "returned": 3.4012689715478115
+      },
+      "unit": "study-weighted ensemble mass"
+    },
+    "T454": {
+      "batch": 171,
+      "primary_score_rows": 7,
+      "totals": {
+        "exhausted": 2.3650027356913306,
+        "issued": 7,
+        "missed": 1.2337282927608573,
+        "returned": 3.4012689715478115
+      },
+      "unit": "study-weighted ensemble mass"
+    },
+    "T455": {
+      "batch": 172,
+      "primary_score_rows": 7,
+      "totals": {
+        "exhausted": 0.768722987982388,
+        "issued": 7,
+        "missed": 2.2691672157592375,
+        "returned": 3.962109796258375
+      },
+      "unit": "study-weighted ensemble mass"
+    },
+    "T456": {
+      "batch": 172,
+      "primary_score_rows": 7,
+      "totals": {
+        "exhausted": 0.768722987982388,
+        "issued": 7,
+        "missed": 2.2691672157592375,
+        "returned": 3.962109796258375
+      },
+      "unit": "study-weighted ensemble mass"
+    },
+    "T457": {
+      "batch": 172,
+      "primary_score_rows": 7,
+      "totals": {
+        "exhausted": 0.768722987982388,
+        "issued": 7,
+        "missed": 2.2691672157592375,
+        "returned": 3.962109796258375
+      },
+      "unit": "study-weighted ensemble mass"
+    },
+    "T458": {
+      "batch": 173,
+      "primary_score_rows": 8,
+      "totals": {
+        "exhausted": 4.1385642336707695,
+        "issued": 8,
+        "missed": 2.0085208081062085,
+        "returned": 1.8529149582230218
+      },
+      "unit": "study-weighted ensemble mass"
+    },
+    "T459": {
+      "batch": 173,
+      "primary_score_rows": 8,
+      "totals": {
+        "exhausted": 4.1385642336707695,
+        "issued": 8,
+        "missed": 2.0085208081062085,
+        "returned": 1.8529149582230218
+      },
+      "unit": "study-weighted ensemble mass"
+    },
+    "T460": {
+      "batch": 174,
+      "primary_score_rows": 8,
+      "raw_statuses": {
+        "exhausted": 1,
+        "returned": 7
+      },
+      "totals": {
+        "exhausted": 1,
+        "issued": 8,
+        "missed": 0,
+        "returned": 7
+      },
+      "unit": "simulated study-case rows"
+    },
+    "T461": {
+      "batch": 174,
+      "primary_score_rows": 8,
+      "raw_statuses": {
+        "exhausted": 1,
+        "missed": 1,
+        "returned": 6
+      },
+      "totals": {
+        "exhausted": 1,
+        "issued": 8,
+        "missed": 1,
+        "returned": 6
+      },
+      "unit": "simulated study-case rows"
+    },
+    "T462": {
+      "batch": 174,
+      "primary_score_rows": 8,
+      "raw_statuses": {
+        "exhausted": 1,
+        "returned": 7
+      },
+      "totals": {
+        "exhausted": 1,
+        "issued": 8,
+        "missed": 0,
+        "returned": 7
+      },
+      "unit": "simulated study-case rows"
+    },
+    "T463": {
+      "batch": 175,
+      "primary_score_rows": 8,
+      "raw_statuses": {
+        "exhausted": 1,
+        "returned": 7
+      },
+      "totals": {
+        "exhausted": 1,
+        "issued": 8,
+        "missed": 0,
+        "returned": 7
+      },
+      "unit": "simulated study-case rows"
+    },
+    "T464": {
+      "batch": 175,
+      "primary_score_rows": 8,
+      "raw_statuses": {
+        "exhausted": 1,
+        "returned": 7
+      },
+      "totals": {
+        "exhausted": 1,
+        "issued": 8,
+        "missed": 0,
+        "returned": 7
+      },
+      "unit": "simulated study-case rows"
+    },
+    "T465": {
+      "batch": 176,
+      "primary_score_rows": 8,
+      "raw_statuses": {
+        "exhausted": 1,
+        "returned": 7
+      },
+      "totals": {
+        "exhausted": 1,
+        "issued": 8,
+        "missed": 0,
+        "returned": 7
+      },
+      "unit": "simulated study-case rows"
+    },
+    "T466": {
+      "batch": 176,
+      "primary_score_rows": 8,
+      "raw_statuses": {
+        "exhausted": 1,
+        "returned": 7
+      },
+      "totals": {
+        "exhausted": 1,
+        "issued": 8,
+        "missed": 0,
+        "returned": 7
+      },
+      "unit": "simulated study-case rows"
+    },
+    "T467": {
+      "batch": 176,
+      "primary_score_rows": 8,
+      "raw_statuses": {
+        "exhausted": 1,
+        "missed": 1,
+        "returned": 6
+      },
+      "totals": {
+        "exhausted": 1,
+        "issued": 8,
+        "missed": 1,
+        "returned": 6
+      },
+      "unit": "simulated study-case rows"
+    },
+    "T468": {
+      "batch": 177,
+      "primary_score_rows": 8,
+      "raw_statuses": {
+        "exhausted": 1,
+        "returned": 7
+      },
+      "totals": {
+        "exhausted": 1,
+        "issued": 8,
+        "missed": 0,
+        "returned": 7
+      },
+      "unit": "simulated study-case rows"
+    },
+    "T469": {
+      "batch": 177,
+      "primary_score_rows": 8,
+      "raw_statuses": {
+        "exhausted": 1,
+        "returned": 7
+      },
+      "totals": {
+        "exhausted": 1,
+        "issued": 8,
+        "missed": 0,
+        "returned": 7
+      },
+      "unit": "simulated study-case rows"
+    }
+  },
+  "totals_by_unit": {
+    "case-port cohorts": {
+      "exhausted": 120,
+      "issued": 360,
+      "missed": 120,
+      "returned": 120
+    },
+    "deterministic simulated detector issues": {
+      "accepted_negative": 401605,
+      "accepted_positive": 192867,
+      "exhausted": 11400,
+      "issued": 622592,
+      "missed": 16720,
+      "returned": 594472,
+      "vetoed": 0
+    },
+    "enumerated issued histories": {
+      "exhausted": 667,
+      "issued": 2001,
+      "missed": 667,
+      "returned": 667
+    },
+    "simulated study-case rows": {
+      "exhausted": 54,
+      "issued": 512,
+      "missed": 47,
+      "returned": 411
+    },
+    "study-weighted ensemble mass": {
+      "exhausted": 36.361449786722446,
+      "issued": 110,
+      "missed": 27.557081583131517,
+      "returned": 46.08146863014605
+    },
+    "unique ensemble mass within batch": {
+      "exhausted": 7.272289957344488,
+      "issued": 22,
+      "missed": 5.5114163166263035,
+      "returned": 9.216293726029209
+    }
+  },
+  "unnumbered": {
+    "field_gravity_transfer": {
+      "branch_rows": 18,
+      "configurations": {
+        "exhausted": 1,
+        "issued": 10,
+        "missed": 1,
+        "returned": 8
+      },
+      "input_measurement_scope": "G507",
+      "new_electric_link_shots": 0,
+      "sensor_rows": 40
+    },
+    "optical_ratio_campaign": {
+      "calibration_edges": 9,
+      "closure_rows": 29,
+      "independent_new_measurements": 0,
+      "instruments": 10,
+      "published_ratios": 38
+    }
+  }
+}
