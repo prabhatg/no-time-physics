@@ -1,0 +1,51 @@
+{
+ "verified_commit": "6c1f5fb4f2f32223ef2af91dcc9370ea77cd9aa1",
+ "note": "record of the revision before the one that contains this file; the only later changes are this file, its link on the group page and the checksum list",
+ "exact": {
+  "commit": "6c1f5fb4f2f32223ef2af91dcc9370ea77cd9aa1",
+  "mode": "exact",
+  "checks": {
+   "release_checksums": true,
+   "release_checksum_files": 8,
+   "manifest_archive_hash": true,
+   "sealed_commitments": true,
+   "agent_a_commitment": true,
+   "relative_links_broken": [],
+   "apparatus_reproduces_public_inputs": true,
+   "apparatus_reproduces_outcomes": true,
+   "derived_inputs_identical": true,
+   "forecast_identical_apart_from_salt": true,
+   "verdict_and_checks_identical": true,
+   "decisions_identical": true,
+   "chi2_max_relative_difference": 0.0,
+   "score_json_identical": true
+  },
+  "environment": {
+   "python": "3.13.18",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1"
+  },
+  "result": "PASS"
+ },
+ "bounded": {
+  "commit": "6c1f5fb4f2f32223ef2af91dcc9370ea77cd9aa1",
+  "mode": "bounded",
+  "checks": {
+   "release_checksums": true,
+   "release_checksum_files": 8,
+   "manifest_archive_hash": true,
+   "sealed_commitments": true,
+   "agent_a_commitment": true,
+   "relative_links_broken": [],
+   "verdict_and_checks_identical": true,
+   "decisions_identical": true,
+   "chi2_max_relative_difference": 0.00988890857203839
+  },
+  "environment": {
+   "python": "3.13.18",
+   "numpy": "2.3.5",
+   "scipy": "1.17.1"
+  },
+  "result": "PASS"
+ }
+}
