@@ -1,5 +1,9 @@
 # Physics areas, measurements and supplied laws
 
+## B74 · Material clocks in a boundary-driven exclusion process
+
+Factorizing the neighbors into their separate occupancy means loses the correlations caused by a hard-core driven chain on five of eight preparations. [Evidence](B74.md)
+
 ## B73 · Layered weak mixing and a solar-neutrino benchmark
 
 All pure-flavor conversion probabilities survived reversing the two complete real layers. Reversal transposes the propagator, and the off-diagonal magnitudes of a two-state unitary agree. The probability alone cannot recover order in this experiment. [Evidence](B73.md)

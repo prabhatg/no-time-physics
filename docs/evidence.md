@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · through T209 and G272 · 8 December 2026 (Eastern)**
+**Project research index · through T212 and G274 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -10,7 +10,21 @@ Project instructions for recovering experiments, preserving new results, and res
 
 ## Current handoff for the next run
 
-[Batch 73](B73.md). Replace deterministic dwell by a fluctuating occupation record in a boundary-driven material.
+[Batch 74](B74.md). Compare a time-varying active gravitational source with a final-static surrogate during a radar return.
+
+## B74 · Material clocks in a boundary-driven exclusion process
+
+Factorizing the neighbors into their separate occupancy means loses the correlations caused by a hard-core driven chain on five of eight preparations.
+
+| Experiment | Primary model | Readings within threshold | Archive |
+|---|---|---:|---|
+| [T210 · Counting jumps in a finite driven conductor](../experiments/T210/result.md) | exclusion | 8/8 | [ZIP](../project/T210_experiment.zip) |
+| [T211 · A clock accumulating occupation time](../experiments/T211/result.md) | exclusion | 16/16 | [ZIP](../project/T211_experiment.zip) |
+| [T212 · Visibility loss from stochastic exposure](../experiments/T212/result.md) | exclusion | 8/8 | [ZIP](../project/T212_experiment.zip) |
+| [G273 · Signed energy transport into the right bath](../experiments/G273/result.md) | exclusion | 8/8 | [ZIP](../project/G273_experiment.zip) |
+| [G274 · Two-site occupancy under exclusion](../experiments/G274/result.md) | exclusion | 8/8 | [ZIP](../project/G274_experiment.zip) |
+
+[Archive checksums](B74_checksums.sha256) · [Verified archive replays](replay/B74.jsonl)
 
 ## B73 · Layered weak mixing and a solar-neutrino benchmark
 

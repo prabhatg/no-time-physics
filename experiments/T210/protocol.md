@@ -1,0 +1,7 @@
+# T210 · Counting jumps in a finite driven conductor
+
+Three hard-core sites, one particle initially on the left. A permitted adjacent exchange occurs at rate 0.8. Boundary reservoirs inject/remove with rates 0.5±bias, opposite on the right. Track all eight occupation states with an exact master equation and a direct independent ODE integration. For the middle-site occupation time, the tilted generator adds i0.94 times the occupation indicator. Compare its characteristic function with the phase of the mean exposure. The disconnected rival drops intersite hopping; the factorization rival keeps single-site marginals and takes their product. Reservoir particle energy is one and signed bath energy counts right exits minus entries. The process has given rates and a physical clock scale. No many-body continuum limit or microscopic origin of rates is inferred.
+
+## Frozen scoring
+
+Study index 0 selects the apparatus and comparator in b74.py. Use the full deterministic enumeration there with no fitted held outcomes. The numeric forecast is committed before running the held evaluator. For simulated scalar readings, accept absolute error ≤0.01 in the stated model units, with each complex component scored separately. For published data, use two specified uncertainty budgets. Results within the same preparation are dependent; equal readings and undistinguished rivals are retained. Codes and output precisions are fixed.

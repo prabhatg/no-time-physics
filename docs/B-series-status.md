@@ -2,7 +2,7 @@
 
 B numbers identify five-experiment publication batches in this repository. A T or G number identifies an individual experiment, its protocol, its simulated readings and its archive. B1 grouped T27, G91, T28, G92 and G93. B2 grouped T29, G94, T30, G95 and T31. A forecast produced in T28 carried over to a different instrument in G93. Grouping the runs preserved both the shared prediction and the separate tests. [B1 results](B1_T27-G93.md) · [B1 forecast history](B1_T27-G93_history.md) · [B2 results](B2_T29-T31.md) · [B2 forecast history](B2_T29-T31_history.md)
 
-The B1–B73 checksum lists cover 365 distinct experiments, T27–T209 and G91–G272. The 170 earlier B1–B34 archive digests were rechecked at the B34 checkpoint. B35 onward includes a per-archive record of fresh extraction, history verification and output regeneration. From the repository root, `sha256sum --quiet -c docs/B*_checksums.sha256` checks the complete archive series. [First batch](B1_T27-G93.md) · [Latest batch](B73.md) · [Live index](evidence.md)
+The B1–B74 checksum lists cover 370 distinct experiments, T27–T212 and G91–G274. The 170 earlier B1–B34 archive digests were rechecked at the B34 checkpoint. B35 onward includes a per-archive record of fresh extraction, history verification and output regeneration. From the repository root, `sha256sum --quiet -c docs/B*_checksums.sha256` checks the complete archive series. [First batch](B1_T27-G93.md) · [Latest batch](B74.md) · [Live index](evidence.md)
 
 | Batches | Questions developed | Selected handoffs |
 |---|---|---|
@@ -51,6 +51,7 @@ The B1–B73 checksum lists cover 365 distinct experiments, T27–T209 and G91�
 | B71 | Quantum recoil and the material record of a kick | [Results](B71.md) · [Replays](replay/B71.jsonl) |
 | B72 | Charge transport on a finite gauge string | [Results](B72.md) · [Replays](replay/B72.jsonl) |
 | B73 | Layered weak mixing and a solar-neutrino benchmark | [Results](B73.md) · [Replays](replay/B73.jsonl) |
+| B74 | Material clocks in a boundary-driven exclusion process | [Results](B74.md) · [Replays](replay/B74.jsonl) |
 
 ## Earlier labels that matter for continuity
 
