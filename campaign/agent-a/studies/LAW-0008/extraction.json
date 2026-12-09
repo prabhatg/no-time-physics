@@ -1,0 +1,13 @@
+{
+  "measurement_class": "published fitted summaries and approximate peak positions; not an event-list reanalysis",
+  "slope_fits": [
+    {"ring":"inner","exponent":0.53,"half_width":0.04,"confidence":0.9},
+    {"ring":"outer","exponent":0.51,"half_width":0.05,"confidence":0.9}
+  ],
+  "outer_approx_arcsec": [160,270],
+  "map_positions_pc": {"outer_L19":880,"outer_L22":870,"outer_L22_fwhm":52,"inner_L19":1375,"inner_L22":1360},
+  "xray_source": {"citation":"Vaughan et al., ApJ 603, L5–L8 (2004), §2–3 and Figs 1–3","doi":"10.1086/382785","url":"https://arxiv.org/pdf/astro-ph/0312603v2","sha256":"89901d88c314571f7a34ef52dfe16122add63e3e35a353529c0e107e250a026b"},
+  "map_source": {"citation":"Šiljeg et al., MNRAS 526, 2605–2619 (2023), Table 2, §3.2.2(i) and Fig A1","doi":"10.1093/mnras/stad2946","url":"https://arxiv.org/pdf/2309.14147v1","sha256":"12eb31f0d5bb903ac1ff43ec4326a8300e97c37e751573dbd1fac25e35211ce2"},
+  "trigger_source":{"citation":"Götz et al., INTEGRAL IBAS localization team, GCN Circular 2459, 2003-12-03","url":"https://gcn.nasa.gov/circulars/2459"},
+  "epoch_systematics":{"citation":"Watson et al., reanalysis of the same soft pulse, §3","doi":"10.1086/498089","url":"https://arxiv.org/abs/astro-ph/0509477","inferred_delay_s":600,"reported_error_s":700}
+}

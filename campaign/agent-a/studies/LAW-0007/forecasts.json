@@ -1,0 +1,82 @@
+{
+  "positive": {
+    "retained": {
+      "oriented_signed": [
+        0.72944,
+        -0.72944
+      ],
+      "difference": 0.72944
+    },
+    "factorized": {
+      "oriented_signed": [
+        0.0,
+        0.0
+      ],
+      "difference": 0.0
+    }
+  },
+  "negative": {
+    "retained": {
+      "oriented_signed": [
+        -0.72944,
+        0.72944
+      ],
+      "difference": -0.72944
+    },
+    "factorized": {
+      "oriented_signed": [
+        0.0,
+        0.0
+      ],
+      "difference": 0.0
+    }
+  },
+  "balanced": {
+    "retained": {
+      "oriented_signed": [
+        0.0,
+        0.0
+      ],
+      "difference": 0.0
+    },
+    "factorized": {
+      "oriented_signed": [
+        0.0,
+        0.0
+      ],
+      "difference": 0.0
+    }
+  },
+  "cosine": {
+    "retained": {
+      "oriented_signed": [
+        0.0,
+        0.0
+      ],
+      "difference": 0.0
+    },
+    "factorized": {
+      "oriented_signed": [
+        0.0,
+        0.0
+      ],
+      "difference": 0.0
+    }
+  },
+  "identity": {
+    "retained": {
+      "oriented_signed": [
+        0.72944,
+        0.72944
+      ],
+      "difference": 0.0
+    },
+    "factorized": {
+      "oriented_signed": [
+        0.72944,
+        0.72944
+      ],
+      "difference": 0.0
+    }
+  }
+}
