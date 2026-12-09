@@ -1,11 +1,12 @@
 # Physics without fundamental time
 
-**Current checkpoint B129 · T349 and G412.** Funded held-out readings ranged from -0.0970699 to 0.320208 Ramsey y. Maximum candidate error 9.53e-13; full-turn gave an alternative error of 0.320208 Ramsey y. The B124 energy-to-contrast law reached maximum error 1.28e-12 on funded harmonic hold-outs. For full-turn, measured energy predicted contrast 1; two independently read spin components gave 1 (error 6.14953e-13). Funded held-out readings ranged from 7.67924e-25 to 1.10507 E₀. Maximum candidate error 5.67e-13; full-turn gave an alternative error of 1.8432 E₀.
+**Current checkpoint B130 · T352 and G414.** T350 new-material gave 0.44611657 nats per issued launch; the registered competitor gave 0.30448428 (absolute difference 0.141632). Registered checks passed. T351 new-material gave 1 dimensionless per issued launch; the registered competitor gave 0.95023202 (absolute difference 0.049768). Registered checks passed. T352 new-material gave -0.65621761 lever impulse units per issued launch; the registered competitor gave -0.15310242 (absolute difference 0.503115). Registered checks passed. G413 new-material gave 4.6399762 length units per issued launch; the registered competitor gave 4.25 (absolute difference 0.389976). Registered checks passed. G414 new-material gave 1.3130783 nats per issued launch; the registered competitor gave 0.77377505 (absolute difference 0.539303). Registered checks passed.
 
-[Theory after B129](theory-after-B129.md) · [Physics areas and assumptions](physics-areas.md) · [B-series history](B-series-status.md)
+[Theory after B130](theory-after-B130.md) · [Physics areas and assumptions](physics-areas.md) · [B-series history](B-series-status.md)
 
 ## Experiments and original archives
 
+- [B130 · Reversal and the finite recorder in a driven exclusion chain](B130.md) · [Archive SHA-256](B130_checksums.sha256) · [Clean replays](replay/B130.jsonl)
 - [B129 · Finite-duration impulses in a trap with an independently specified clock](B129.md) · [Archive SHA-256](B129_checksums.sha256) · [Clean replays](replay/B129.jsonl)
 - [B128 · Finite latency in local recoil-clock compensation](B128.md) · [Archive SHA-256](B128_checksums.sha256) · [Clean replays](replay/B128.jsonl)
 - [B127 · A supported hot cavity at finite compactness](B127.md) · [Archive SHA-256](B127_checksums.sha256) · [Clean replays](replay/B127.jsonl)
@@ -23,8 +24,6 @@
 
 ## Next comparison
 
-Test an actively squeezed material response, calibrating the pump independently of the final spin-motion readout.
+Expose a blocked exchange to a spectator excitation; test whether a symmetric kinetic barrier can preserve reversibility yet change the clock and ruler.
 
-The next available identifiers are T350 and G413.
-
-**B129 replay navigation.** Each public supplementary report links to its primary frozen protocol. In an original standalone ZIP, open `../protocol.md` from `recomputed/`. This navigation addendum preserves all original ZIP bytes, checksums, reported values and scoped commits. [Five frozen protocols](B129-replay-navigation.md)
+The next available identifiers are T353 and G415.

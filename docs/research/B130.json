@@ -1,0 +1,44 @@
+{
+  "title": "Reversal and the finite recorder in a driven exclusion chain",
+  "finding": "T350 new-material gave 0.44611657 nats per issued launch; the registered competitor gave 0.30448428 (absolute difference 0.141632). Registered checks passed. T351 new-material gave 1 dimensionless per issued launch; the registered competitor gave 0.95023202 (absolute difference 0.049768). Registered checks passed. T352 new-material gave -0.65621761 lever impulse units per issued launch; the registered competitor gave -0.15310242 (absolute difference 0.503115). Registered checks passed. G413 new-material gave 4.6399762 length units per issued launch; the registered competitor gave 4.25 (absolute difference 0.389976). Registered checks passed. G414 new-material gave 1.3130783 nats per issued launch; the registered competitor gave 0.77377505 (absolute difference 0.539303). Registered checks passed.",
+  "interpretation": "The reverse path product tests the fluctuation relation per path. Selecting the afforded material returns introduces a second path weighting.",
+  "supplied": "The simulator stipulates four ordered sites with open ends, nearest-neighbor exposure order, a two-excitation Gibbs preparation, site potential, pair repulsion, bath inverse temperature, the contact kernel, and one synthetic neutral calibration per bond class. Detector heat per debit, recoil levers, phase gain in radians per impulse, local forces, Hooke compliance and length units are supplied. The simulator has event order and no continuous duration. No laboratory temperature, elapsed time, universal action scale, ℏ, c, G or metric is inferred.",
+  "next": "Expose a blocked exchange to a spectator excitation; test whether a symmetric kinetic barrier can preserve reversibility yet change the clock and ruler.",
+  "studies": [
+    {
+      "finding": "new-material gave 0.44611657 nats per issued launch; the registered competitor gave 0.30448428 (absolute difference 0.141632).",
+      "id": "T350",
+      "level": "Simulated population test of a local dynamics and calibration-equivalent alternative",
+      "status": "passed",
+      "title": "Radon–Nikodym weight of a reversed exchange protocol"
+    },
+    {
+      "finding": "new-material gave 1 dimensionless per issued launch; the registered competitor gave 0.95023202 (absolute difference 0.049768).",
+      "id": "T351",
+      "level": "Simulated population test of a local dynamics and calibration-equivalent alternative",
+      "status": "passed",
+      "title": "Apparent work identity on affordable returns"
+    },
+    {
+      "finding": "new-material gave -0.65621761 lever impulse units per issued launch; the registered competitor gave -0.15310242 (absolute difference 0.503115).",
+      "id": "T352",
+      "level": "Cross-instrument simulated ensemble forecast from a kinetic calibration",
+      "status": "passed",
+      "title": "Mirror-drive recoil clock"
+    },
+    {
+      "finding": "new-material gave 4.6399762 length units per issued launch; the registered competitor gave 4.25 (absolute difference 0.389976).",
+      "id": "G413",
+      "level": "Cross-instrument simulated ensemble forecast from a kinetic calibration",
+      "status": "passed",
+      "title": "Elastic recoil and decoupled distance standard"
+    },
+    {
+      "finding": "new-material gave 1.3130783 nats per issued launch; the registered competitor gave 0.77377505 (absolute difference 0.539303).",
+      "id": "G414",
+      "level": "Simulated population test of a local dynamics and calibration-equivalent alternative",
+      "status": "passed",
+      "title": "Entropy produced by reversed driving"
+    }
+  ]
+}

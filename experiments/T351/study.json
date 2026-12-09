@@ -1,0 +1,258 @@
+{
+  "id": "T351",
+  "title": "Apparent work identity on affordable returns",
+  "observable": "expwork",
+  "unit": "dimensionless",
+  "primary": "barker",
+  "rival": "metropolis",
+  "rival_mode": "postselect_identity",
+  "expected_separation": 0.0001,
+  "denominator": "issued launch",
+  "interpretation": "The competitor substitutes the mean exponential work of funded returns. This selection alters the path measure. The full population retains its exact normalization.",
+  "supplied": "The simulator stipulates four ordered sites with open ends, nearest-neighbor exposure order, a two-excitation Gibbs preparation, site potential, pair repulsion, bath inverse temperature, the contact kernel, and one synthetic neutral calibration per bond class. Detector heat per debit, recoil levers, phase gain in radians per impulse, local forces, Hooke compliance and length units are supplied. The simulator has event order and no continuous duration. No laboratory temperature, elapsed time, universal action scale, \u210f, c, G or metric is inferred.",
+  "cases": [
+    {
+      "label": "neutral",
+      "profile": [
+        0,
+        1,
+        -2,
+        2
+      ],
+      "beta": 1.0,
+      "repulsion": 0,
+      "neutral_jumps": 375,
+      "neutral_trials": 1000,
+      "flanked_jumps": 150,
+      "source_neutral": 0.375,
+      "source_factor": 0.4,
+      "source_spectator": false,
+      "fields": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "bonds": [
+        1,
+        0,
+        1,
+        2
+      ],
+      "kicks": [
+        1,
+        2,
+        -1
+      ],
+      "phase_unit": 0.24,
+      "budget": 2,
+      "token": 0.125,
+      "springs": [
+        2.0,
+        3.0,
+        5.0,
+        4.0
+      ],
+      "loads": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rests": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "feedback": false,
+      "error": 0.5
+    },
+    {
+      "label": "drive-A",
+      "profile": [
+        0,
+        1,
+        -2,
+        2
+      ],
+      "beta": 0.85,
+      "repulsion": 1,
+      "neutral_jumps": 375,
+      "neutral_trials": 1000,
+      "flanked_jumps": 150,
+      "source_neutral": 0.375,
+      "source_factor": 0.4,
+      "source_spectator": false,
+      "fields": [
+        -2,
+        8,
+        -4,
+        2,
+        -6,
+        4
+      ],
+      "bonds": [
+        0,
+        2,
+        1,
+        2,
+        0,
+        1
+      ],
+      "kicks": [
+        1,
+        2,
+        -1
+      ],
+      "phase_unit": 0.24,
+      "budget": 3,
+      "token": 0.125,
+      "springs": [
+        2.0,
+        3.0,
+        5.0,
+        4.0
+      ],
+      "loads": [
+        0.15,
+        0.7,
+        -0.2,
+        1.5
+      ],
+      "rests": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "feedback": false,
+      "error": 0.12
+    },
+    {
+      "label": "drive-B",
+      "profile": [
+        2,
+        -1,
+        0,
+        3
+      ],
+      "beta": 1.25,
+      "repulsion": 3,
+      "neutral_jumps": 375,
+      "neutral_trials": 1000,
+      "flanked_jumps": 150,
+      "source_neutral": 0.375,
+      "source_factor": 0.4,
+      "source_spectator": false,
+      "fields": [
+        -4,
+        4,
+        -6,
+        8,
+        2,
+        -4
+      ],
+      "bonds": [
+        2,
+        0,
+        1,
+        0,
+        2,
+        1
+      ],
+      "kicks": [
+        1,
+        2,
+        -1
+      ],
+      "phase_unit": 0.24,
+      "budget": 1,
+      "token": 0.125,
+      "springs": [
+        2.0,
+        3.0,
+        5.0,
+        4.0
+      ],
+      "loads": [
+        0.15,
+        0.7,
+        -0.2,
+        1.5
+      ],
+      "rests": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "feedback": false,
+      "error": 0.24
+    },
+    {
+      "label": "new-material",
+      "profile": [
+        0,
+        1,
+        -2,
+        2
+      ],
+      "beta": 1.1,
+      "repulsion": 2,
+      "neutral_jumps": 375,
+      "neutral_trials": 1000,
+      "flanked_jumps": 150,
+      "source_neutral": 0.375,
+      "source_factor": 0.4,
+      "source_spectator": false,
+      "fields": [
+        -6,
+        -2,
+        8,
+        -4,
+        2,
+        6
+      ],
+      "bonds": [
+        2,
+        1,
+        2,
+        0,
+        1,
+        0
+      ],
+      "kicks": [
+        1,
+        -2,
+        3
+      ],
+      "phase_unit": 0.36,
+      "budget": 4,
+      "token": 0.1875,
+      "springs": [
+        4.0,
+        2.5,
+        8.0,
+        3.0
+      ],
+      "loads": [
+        0.15,
+        0.7,
+        -0.2,
+        1.5
+      ],
+      "rests": [
+        0.85,
+        1.1,
+        1.25,
+        1.05
+      ],
+      "feedback": false,
+      "error": 0.08
+    }
+  ],
+  "level": "Simulated population test of a local dynamics and calibration-equivalent alternative",
+  "previous_public_commit": "02cb7fc44143410ed4f3ee6d9162a0dad010437b",
+  "choice_after_predecessor": "B129 reported this recovery after broad drive intervention: Funded held-out readings ranged from 7.67924e-25 to 1.10507 E\u2080. Maximum candidate error 5.67e-13; full-turn gave an alternative error of 1.8432 E\u2080. Held-out quantum and spatial/mechanical port transfer of the same impulse and action calibration with independently supplied durations. The previous exclusion-chain batch B125 yielded new-material gave 0.72082828 energy units per issued launch; the registered competitor gave 0.43223818 (absolute difference 0.28859). Conditional work recovery motivates reversing entire finite protocols, comparing every forward and reverse path probability, and auditing affordable returns against the issued population. The published G412 held-out alternate-law error peaked at 1.8432 in its own readout units. The branch threshold is 0.03 G412 readout units. With that observed outcome we limit drive-B to one instrument token and examine strong selection of reverse paths. This selects a new stress regime; it does not transfer a number with mismatched units to the chain. B120 T326 failed its registered forecast with error 0.0271414557. The independent evaluator multiplied sequential hop signs by the three lever entries using zip, stopping after three contacts. The registered apparatus instead selects a lever by bond at every contact. Prior phase/current diagnostics and phase counter witnesses in B120 are affected. Population, jump count, work, heat, funding and rod diagnostics are independent of this error. The original archive and failed score are retained. This evaluator implements the registered bond-indexed lever for all contacts. Freeze a separate four-hop regression: start with mask 5, request successive bond swaps 0,2,1,1 and require all four to succeed. Their signed lever sum is +1\u22121+2\u22122=0, and the in-phase contrast must be 1, both to 1e\u221212. The old chronological zip would give +2. G400 tests the correction on previously unexamined feedback schedules."
+}

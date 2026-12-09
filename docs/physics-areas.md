@@ -1,5 +1,11 @@
 # Physics areas, measurements and supplied laws
 
+## B130 · Reversal and the finite recorder in a driven exclusion chain
+
+T350 new-material gave 0.44611657 nats per issued launch; the registered competitor gave 0.30448428 (absolute difference 0.141632). Registered checks passed. T351 new-material gave 1 dimensionless per issued launch; the registered competitor gave 0.95023202 (absolute difference 0.049768). Registered checks passed. T352 new-material gave -0.65621761 lever impulse units per issued launch; the registered competitor gave -0.15310242 (absolute difference 0.503115). Registered checks passed. G413 new-material gave 4.6399762 length units per issued launch; the registered competitor gave 4.25 (absolute difference 0.389976). Registered checks passed. G414 new-material gave 1.3130783 nats per issued launch; the registered competitor gave 0.77377505 (absolute difference 0.539303). Registered checks passed.
+
+The simulator stipulates four ordered sites with open ends, nearest-neighbor exposure order, a two-excitation Gibbs preparation, site potential, pair repulsion, bath inverse temperature, the contact kernel, and one synthetic neutral calibration per bond class. Detector heat per debit, recoil levers, phase gain in radians per impulse, local forces, Hooke compliance and length units are supplied. The simulator has event order and no continuous duration. No laboratory temperature, elapsed time, universal action scale, ℏ, c, G or metric is inferred. [Results and evidence levels](B130.md)
+
 ## B129 · Finite-duration impulses in a trap with an independently specified clock
 
 Funded held-out readings ranged from -0.0970699 to 0.320208 Ramsey y. Maximum candidate error 9.53e-13; full-turn gave an alternative error of 0.320208 Ramsey y. The B124 energy-to-contrast law reached maximum error 1.28e-12 on funded harmonic hold-outs. For full-turn, measured energy predicted contrast 1; two independently read spin components gave 1 (error 6.14953e-13). Funded held-out readings ranged from 7.67924e-25 to 1.10507 E₀. Maximum candidate error 5.67e-13; full-turn gave an alternative error of 1.8432 E₀.
