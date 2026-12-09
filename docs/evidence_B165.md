@@ -1,12 +1,12 @@
 # Physics without fundamental time
 
-**B165 · 40 new studies through T439 and G502.** The five new originals passed local clean replays.
+**B165 · 40 new studies through T439 and G502.** The five originals for this batch were downloaded at their public commit and replayed from clean extractions.
 
 [Latest batch and downloads](B165.md) · [Theory checkpoint](theory-after-B165.md) · [Physics areas and assumed scales](physics-areas_B165.md)
 
 | Batch | Physical comparison | Reproduction |
 |---|---|---|
-| [B165](B165.md) | A charged bond moves its own clock trigger and ruler | [Theory](theory-after-B165.md) · [SHA-256](B165_checksums.sha256) · [Replay](replay/B165-local.jsonl) |
+| [B165](B165.md) | A charged bond moves its own clock trigger and ruler | [Theory](theory-after-B165.md) · [SHA-256](B165_checksums.sha256) · [Replay](replay/B165.jsonl) |
 | [B164](B164.md) | An autonomous threshold clock can have an order-independent terminal count | [Theory](theory-after-B164.md) · [SHA-256](B164_checksums.sha256) · [Replay](replay/B164.jsonl) |
 | [B163](B163.md) | Two local return clocks compete for recoverable energy | [Theory](theory-after-B163.md) · [SHA-256](B163_checksums.sha256) · [Replay](replay/B163.jsonl) |
 | [B162](B162.md) | A local coupling obstructs an endpoint clock, and a finite actuator can repair it | [Theory](theory-after-B162.md) · [SHA-256](B162_checksums.sha256) · [Replay](replay/B162.jsonl) |
