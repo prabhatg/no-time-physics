@@ -1,0 +1,22 @@
+{
+  "max_candidate_error": 5.551115123125783e-17,
+  "max_rival_error": 0.07471624644727085,
+  "issued_cases": 7,
+  "heldout_cases": 5,
+  "eligible_rival_misses": 5,
+  "candidate_misses": 0,
+  "most_separated": {
+    "case": "phase-zero",
+    "candidate": 0.13272753472932258,
+    "rival": 0.05801128828205174,
+    "measured": 0.13272753472932258,
+    "issued_mass": 1.0,
+    "returned_mass": 1.0,
+    "exhausted_mass": 0.0,
+    "missed_mass": 0.0,
+    "terminal_paths": 16,
+    "signed_candidate_error": 0.0,
+    "signed_rival_error": -0.07471624644727085
+  },
+  "largest_logger_exhaustion": 0.0
+}

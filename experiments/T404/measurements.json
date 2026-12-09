@@ -1,0 +1,65 @@
+[
+  {
+    "case": "unloaded",
+    "measured": 0.026599130112889526,
+    "issued_mass": 1.0,
+    "returned_mass": 1.0,
+    "exhausted_mass": 0.0,
+    "missed_mass": 0.0,
+    "terminal_paths": 16
+  },
+  {
+    "case": "phase-zero",
+    "measured": 0.0,
+    "issued_mass": 1.0,
+    "returned_mass": 1.0,
+    "exhausted_mass": 0.0,
+    "missed_mass": 0.0,
+    "terminal_paths": 16
+  },
+  {
+    "case": "cold-compressed",
+    "measured": 0.000890787671007934,
+    "issued_mass": 1.0,
+    "returned_mass": 1.0,
+    "exhausted_mass": 0.0,
+    "missed_mass": 0.0,
+    "terminal_paths": 16
+  },
+  {
+    "case": "warm-tension",
+    "measured": 0.08447396186092127,
+    "issued_mass": 1.0,
+    "returned_mass": 1.0,
+    "exhausted_mass": 0.0,
+    "missed_mass": 0.0,
+    "terminal_paths": 16
+  },
+  {
+    "case": "cooled-tension",
+    "measured": 0.17407432002729817,
+    "issued_mass": 1.0,
+    "returned_mass": 1.0,
+    "exhausted_mass": 0.0,
+    "missed_mass": 0.0,
+    "terminal_paths": 16
+  },
+  {
+    "case": "cold-reversal",
+    "measured": -0.0011017610762754054,
+    "issued_mass": 1.0,
+    "returned_mass": 1.0,
+    "exhausted_mass": 0.0,
+    "missed_mass": 0.0,
+    "terminal_paths": 16
+  },
+  {
+    "case": "hot-release",
+    "measured": 0.09270482338615825,
+    "issued_mass": 1.0,
+    "returned_mass": 1.0,
+    "exhausted_mass": 0.0,
+    "missed_mass": 0.0,
+    "terminal_paths": 16
+  }
+]

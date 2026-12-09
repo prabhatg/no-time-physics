@@ -1,4 +1,4 @@
-# Physics areas through B150
+# Physics areas through B151
 
 The entries describe conditional deductions and simulated measurements. Each linked batch names its observable, admissible instruments, conditions for failure and data sources. The cross-sector program tests whether the same local interaction supplies multiple instrument readings.
 
@@ -36,5 +36,8 @@ The entries describe conditional deductions and simulated measurements. Each lin
 | [B150](B150.md) | Weak-source analogue | Conditional and inclusive flavor fringes from one recoiling source | Single-line recoil width 0.16 | Two mass channels, source weights, external phase and ideal analyzers | Recoil-blind contrast and independent-tag factorization fail. |
 | [B150](B150.md) | Mechanics and relativity | On-shell recoil centers and momentum-threshold counts | Same single-line momentum width | Parent rest frame, c=1 and Gaussian envelope | Common recoil center fails on seven of eight. |
 | [B150](B150.md) | Quantum measurement and clocks | Matched event-by-event recoil feedback restored phase-cycle contrast from 0.203529 to 0.732549 | Single-line recoil width and labeled phase-actuator gain | Gaussian pointer, imposed source shear, continuous analog recoil read and coherent phase actuator | Mean-record feedback missed six of eight. Initial threshold ratio reuses G463 and G464 counts. |
+| [B151](B151.md) | Emergent time and many-body clocks | Gap and torsional phases split by +0.174074320 cycles in cooled tension | Pinned uniform-cell phase gains | Exterior gate, two-state splitting and strain-dependent stiffness | Universal transfer of synchronized rates fails; pair transducer rule survives |
+| [B151](B151.md) | Material distance and condensed matter | Thermal ensemble endpoint from four-cell stress balance | Pinned monomer marks and compliances; mixed-dimer excess span | Open chain, local springs and material length unit | Three-cell penalty of 0.75 fails held-out endpoint |
+| [B151](B151.md) | Statistical mechanics | Configurational heat capacity from force-controlled enthalpy variance | Free monomer occupancy and dimer odds | Canonical population and minimized strain; no vibrations | Three-cell penalty misses cold-compression calorimeter by −0.225255381 |
 
 [Earlier physics-area ledger through B137](physics-areas_B137.md) · [Historical provenance](B137-publication-recovery.md)
