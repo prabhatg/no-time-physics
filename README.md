@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**B180 · A finite photon recoil writes different records into two clock species.** New studies cover T470–T477 and G533–G539. [Current evidence and downloads](docs/evidence.md) · [Theory](docs/theory-after-B180.md) · [Results by area](docs/physics-areas.md)
+**B181 · An exchange-count clock and an idle phase species separate total rates from event order.** New studies cover T470–T479 and G533–G542. [Current evidence and downloads](docs/evidence.md) · [Theory](docs/theory-after-B181.md) · [Results by area](docs/physics-areas.md)
 
 [Download B158–B177, including all 100 original archives](project/B158-B177-originals.zip) · [Published SHA-256 and replay receipts](docs/B158-B177-verification.md) · [What changed in the theory](docs/B158-B177-synthesis.md)
 

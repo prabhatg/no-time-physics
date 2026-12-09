@@ -1,4 +1,4 @@
-# Physics areas through B180
+# Physics areas through B181
 
 Each linked study identifies the event rule, arguments available to the instrument, signed results and physical assumptions.
 
@@ -14,5 +14,9 @@ Each linked study identifies the event rule, arguments available to the instrume
 | [B180](B180.md) | Relativistic mechanics and emergent time | Equal final energy/momentum but reversed arrivals changed the measured phase by 1.314737 rad [1.313704,1.315770]. | Donor transition, finite absorber mass, elapsed local gate and heat-to-phase gain. | Local Lorentz geometry, supported gravitational port redshift and prescribed transition law. | Endpoint four-momentum alone cannot predict the accumulated phase. |
 | [B180](B180.md) | Quantum measurement | Coherent erasure minus unselected X gave 0.347011 in half-difference units. | Recoil momentum spread and fixed analyzer. | Gaussian meter, unitary coupling, selected even-port projection. | The registered inert-eraser hypothesis fails; universal collapse or a value of ℏ is not established. |
 | [B180](B180.md) | Thermodynamics and material distance | Invariant heat 0.846528 vs 1.051402 available photon energy; zero-net kicks produced 1.395796 marked span. | Independent mass and bar compliance/readout. | One-photon emission/absorption, linear ringing and fixed gate. | All energy as stored heat, and zero net recoil as resting span, both fail. |
+| [B181](B181.md) | Emergent time and quantum phase | Embedded-clock X stayed at predicted 0.71353420 for a factor-four speed range; independent idle X read 0.626225 vs 0.336273 on the fast fixture. | Event angle, idle spectrum and finite-rate calibration. | Discrete competing events for T478; exponential waiting law and independent frequency for T479. | A fixed-speed transfer fails the idle species, while a common rate-and-gap rescaling remains viable. |
+| [B181](B181.md) | Quantum measurement and statistics | Reading at a strong-right return gave 0.219595 vs 0.999500 under mean-phase substitution. | Signed kick phase and calibrated return analyzer. | Finite event chain, conditional success and noise model. | Averaging the phase before the interference projection fails. |
+| [B181](B181.md) | Independent material distance | Under strong left drive the registered marked distribution averaged 1.617932 [1.612520,1.623345]. | Separately indexed nonlinear ruler marks. | Five allowed strain states, material readout and local returns. | Evaluating the mark at the conditional mean strain fails. |
+| [B181](B181.md) | Thermodynamics and directional transport | Saturation heat latch read +0.203695 vs an unset −1; first-end signed imbalance was −0.826580 [−0.832773,−0.820388]. | Latch threshold and equal-stream end calibration. | Assigned thermal states, transfer and loss rates, end gates. | Pure stored-energy and reference-boundary-only descriptions fail. |
 
 [B158–B177 synthesis](B158-B177-synthesis.md) · [Previous evidence](evidence_B177.md) · [Previous sector results](physics-areas_B177.md)

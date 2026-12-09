@@ -1,0 +1,183 @@
+{
+  "depleted link": {
+    "evaluator": {
+      "p_gate": 0.9251410099456824,
+      "path_cutoff": 2e-14,
+      "rendezvous": 1,
+      "return_prob": 0.9251410099456824,
+      "terminal_mark_probability": [
+        0.04097167057847901,
+        0.0,
+        0.0,
+        0.0,
+        0.959028329421521
+      ]
+    },
+    "exhausted": 700,
+    "issued": 40000,
+    "missed_relay": 920,
+    "no_trigger_or_missed_gate": 38380,
+    "returned": 0
+  },
+  "fast reservoir": {
+    "evaluator": {
+      "p_gate": 0.8274323317686905,
+      "path_cutoff": 2e-14,
+      "rendezvous": 1,
+      "return_prob": 0.8274323317686905,
+      "terminal_mark_probability": [
+        0.5354497243624736,
+        0.0,
+        0.0,
+        0.0,
+        0.4645502756375264
+      ]
+    },
+    "exhausted": 746,
+    "issued": 40000,
+    "minus": 16969,
+    "missed_relay": 910,
+    "no_trigger_or_missed_gate": 6570,
+    "plus": 14805,
+    "returned": 31774,
+    "signed_per_issue": -0.0541
+  },
+  "hot recapture": {
+    "evaluator": {
+      "p_gate": 0.8843731117149682,
+      "path_cutoff": 2e-14,
+      "rendezvous": 1,
+      "return_prob": 0.8843731117149682,
+      "terminal_mark_probability": [
+        0.4952489158806401,
+        0.0,
+        0.0,
+        0.0,
+        0.5047510841193599
+      ]
+    },
+    "exhausted": 718,
+    "issued": 40000,
+    "minus": 16809,
+    "missed_relay": 929,
+    "no_trigger_or_missed_gate": 4425,
+    "plus": 17119,
+    "returned": 33928,
+    "signed_per_issue": 0.00775
+  },
+  "matched speed": {
+    "evaluator": {
+      "p_gate": 0.8274323317686905,
+      "path_cutoff": 2e-14,
+      "rendezvous": 1,
+      "return_prob": 0.8274323317686905,
+      "terminal_mark_probability": [
+        0.5354497243624736,
+        0.0,
+        0.0,
+        0.0,
+        0.4645502756375264
+      ]
+    },
+    "exhausted": 712,
+    "issued": 40000,
+    "minus": 16978,
+    "missed_relay": 950,
+    "no_trigger_or_missed_gate": 6535,
+    "plus": 14825,
+    "returned": 31803,
+    "signed_per_issue": -0.053825
+  },
+  "neutral": {
+    "evaluator": {
+      "p_gate": 0.8289117577235896,
+      "path_cutoff": 2e-14,
+      "rendezvous": 1,
+      "return_prob": 0.8289117577235896,
+      "terminal_mark_probability": [
+        0.37924880549131845,
+        0.0,
+        0.0,
+        0.0,
+        0.6207511945086815
+      ]
+    },
+    "exhausted": 711,
+    "issued": 40000,
+    "minus": 12109,
+    "missed_relay": 978,
+    "no_trigger_or_missed_gate": 6588,
+    "plus": 19614,
+    "returned": 31723,
+    "signed_per_issue": 0.187625
+  },
+  "slow reservoir": {
+    "evaluator": {
+      "p_gate": 0.8274323317686905,
+      "path_cutoff": 2e-14,
+      "rendezvous": 1,
+      "return_prob": 0.8274323317686905,
+      "terminal_mark_probability": [
+        0.5354497243624736,
+        0.0,
+        0.0,
+        0.0,
+        0.4645502756375264
+      ]
+    },
+    "exhausted": 780,
+    "issued": 40000,
+    "minus": 16997,
+    "missed_relay": 978,
+    "no_trigger_or_missed_gate": 6656,
+    "plus": 14589,
+    "returned": 31586,
+    "signed_per_issue": -0.0602
+  },
+  "strong left drive": {
+    "evaluator": {
+      "p_gate": 0.8862353759118329,
+      "path_cutoff": 2e-14,
+      "rendezvous": 1,
+      "return_prob": 0.8862353759118329,
+      "terminal_mark_probability": [
+        0.9152720469745537,
+        0.0,
+        0.0,
+        0.0,
+        0.08472795302544636
+      ]
+    },
+    "exhausted": 723,
+    "issued": 40000,
+    "minus": 31061,
+    "missed_relay": 940,
+    "no_trigger_or_missed_gate": 4327,
+    "plus": 2949,
+    "returned": 34010,
+    "signed_per_issue": -0.7028
+  },
+  "strong right drive": {
+    "evaluator": {
+      "p_gate": 0.9251410099456824,
+      "path_cutoff": 2e-14,
+      "rendezvous": 1,
+      "return_prob": 0.9251410099456824,
+      "terminal_mark_probability": [
+        0.04097167057847901,
+        0.0,
+        0.0,
+        0.0,
+        0.959028329421521
+      ]
+    },
+    "exhausted": 729,
+    "issued": 40000,
+    "minus": 1386,
+    "missed_relay": 984,
+    "no_trigger_or_missed_gate": 2836,
+    "plus": 34065,
+    "returned": 35451,
+    "signed_per_issue": 0.816975
+  }
+}

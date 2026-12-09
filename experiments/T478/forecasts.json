@@ -1,0 +1,58 @@
+{
+  "neutral": {
+    "candidate": 1.0000000000000002,
+    "rival": 1.0,
+    "sigma": 0.0012201460849791898,
+    "halfwidth95": 0.0023914423824366944,
+    "expected_return_fraction": 0.7698879999999995
+  },
+  "slow reservoir": {
+    "candidate": 0.7135342012369027,
+    "rival": 0.9484422470161763,
+    "sigma": 0.004259511031587471,
+    "halfwidth95": 0.008348488213662266,
+    "expected_return_fraction": 0.7368334451629847
+  },
+  "matched speed": {
+    "candidate": 0.7135342012369027,
+    "rival": 0.9484422470161763,
+    "sigma": 0.004259511031587471,
+    "halfwidth95": 0.008348488213662266,
+    "expected_return_fraction": 0.7368334451629847
+  },
+  "fast reservoir": {
+    "candidate": 0.7135342012369027,
+    "rival": 0.9484422470161763,
+    "sigma": 0.004259511031587471,
+    "halfwidth95": 0.008348488213662266,
+    "expected_return_fraction": 0.7368334451629847
+  },
+  "strong right drive": {
+    "candidate": 0.21618658702923102,
+    "rival": 0.9994995866213116,
+    "sigma": 0.0059260299739720135,
+    "halfwidth95": 0.01161480532028966,
+    "expected_return_fraction": 0.7086601145878082
+  },
+  "strong left drive": {
+    "candidate": 0.4937803575762774,
+    "rival": 0.5951377408436663,
+    "sigma": 0.00526385373588083,
+    "halfwidth95": 0.010316963742212757,
+    "expected_return_fraction": 0.7210128450534868
+  },
+  "hot recapture": {
+    "candidate": 0.42112020337125433,
+    "rival": 0.4519037927093505,
+    "sigma": 0.005435817781368638,
+    "halfwidth95": 0.010654007078004658,
+    "expected_return_fraction": 0.7329620301144288
+  },
+  "depleted link": {
+    "candidate": 0.21618658702923102,
+    "rival": 0.9994995866213116,
+    "sigma": 0.0059260299739720135,
+    "halfwidth95": 0.01161480532028966,
+    "expected_return_fraction": 0.0
+  }
+}
