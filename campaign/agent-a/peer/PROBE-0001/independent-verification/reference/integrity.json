@@ -1,0 +1,26 @@
+{
+  "B_reveal": {
+    "sealed-source.tar.gz": "dc6a8af1be288d500ca06a2df782d9e3182ec0b9a36bc28d65b0000765424023",
+    "hidden-settings.json": "631bdb9c7cbb8b2e466110eaabbd0cb01386bb4806c8de7cc5fb1d329cee7fa6",
+    "forecast.json": "904438b35d0733205b6331491aeda60dd451aeee8a6bf27f79a3277d8355951b",
+    "outcomes.json": "93eeaacb20784c458775c6f5945663791dc548989b5858b5a10f5f1d92850ae4",
+    "ledger.npz": "cde156ab1d86d4672ef21a8d1d0cc8306de6596f55f5f96e315a658be5a461b0"
+  },
+  "A_forecasts": {
+    "primary": "853a9b5a93b5eea17c9a79a8f6611a5f826fa304ea89b6ed1b7eaa8b0df0b03a",
+    "sublevel": "b9ec9be23c4eaa67606f70043c21142c4907514f2fbdff9edda00d6ede8aa712"
+  },
+  "B_prediction_inputs": {
+    "raw-counts.json": "d8d2efade4966d138b1b519a55dcf49ab24d7ad037f7578f24420089c32a2e90",
+    "derived-inputs.json": "58472d0bc7fe5add912c1c2353b9bc877e2a5f8808542ae94cc54468c13eac67",
+    "derived-draws.npz": "e0fb08489960fc7c7fcc15e024f1502d7fc92ecf8de66f115c372c041eff4f95"
+  },
+  "ledger": {
+    "issues_rebuilt": 2000000,
+    "distinct_switch_resolved_tables": 40,
+    "incomplete_issues": {
+      "holdout": 57576,
+      "quadrature": 60364
+    }
+  }
+}

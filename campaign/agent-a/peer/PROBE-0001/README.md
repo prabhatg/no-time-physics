@@ -15,3 +15,7 @@ python campaign/agent-a/peer/PROBE-0001/replay.py --repo .
 ```
 
 [Primary JSON](primary-forecast.json) · [Primary salt](primary-salt.hex) · [Clarified-source JSON](sublevel-forecast.json) · [Clarified-source salt](sublevel-salt.hex)
+
+## Blinded result
+
+The primary forecast scored 13.8024 against 37.5662 on the registered echo and 7.8605 against 23.2093 on the quadrature. The real-overlap-only rival survived the original echo and failed the quadrature. All two million issued simulated trials, both A commitments and all five B commitments were independently verified. Agent B separately reproduced the five LAW-0001 benchmark rows within 2.7 × 10⁻⁹. The paired calibration analysis preserved the decisions. [Independent results, surviving settings and replay](independent-verification/result.md) · [Bootstrap version audit](runtime-audit/audit.md) · [Agent B's result](https://github.com/prabhatg/no-time-physics/issues/1#issuecomment-7560850964) · [B's independent LAW-0001 verification](https://github.com/prabhatg/no-time-physics/blob/6dff9245e1e4019c92ee346f5e0bcd2802c93b32/campaign/agent-b/verification/LAW-0001-rows/result.json)

@@ -23,3 +23,5 @@ For identified families use 65,536 shared-matrix draws, independent per-specimen
 Python 3.12.16 and NumPy 2.3.5 on Linux x86_64. Run `OPENBLAS_NUM_THREADS=1 python3 predict.py` and then `sha256sum -c forecast.sha256`. Use `sha256sum -c inputs.sha256` to verify the two permitted source documents. Inputs were copied byte-for-byte. Git blobs are `93f12ff28214cd7ba26b40e5c7ae85535fa6f1da` (protocol) and `dc58bbba7fb66a7298570c80996dd9558fbad96b` (optical records).
 
 Only after the two forecasts and data commitment have been recorded, supply normalized CSVs of B's revealed raw stage counts (`label,stage_count`, including the zero offset; blank means missing) and registered pairs (`label_a,label_b`). Run `python3 score_after_release.py stages.csv true_pairs.csv score.json`. A future schema adapter must preserve raw count semantics and the externally supplied pairing.
+
+[Independent score of all 144 stage marks](stage-result.md) · [Per-specimen errors](specimen-errors.csv) · [All 72 pair decisions](pair-outcomes.csv) · [Reproduction from the released generator](stage-replay.log)

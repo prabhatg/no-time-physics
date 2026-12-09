@@ -1,0 +1,88 @@
+{
+  "B:candidate": {
+    "registered": {
+      "official_Q": 13.933059750068194,
+      "independent_Q_numpy_2.5.5": 13.93305975006823,
+      "independent_Q_numpy_2.3.5": 13.906128260961935
+    },
+    "quadrature": {
+      "official_Q": 7.615334502739012,
+      "independent_Q_numpy_2.5.5": 7.615334502738913,
+      "independent_Q_numpy_2.3.5": 7.603941414285917
+    }
+  },
+  "B:R1_tomogram": {
+    "registered": {
+      "official_Q": 41826.97247666541,
+      "independent_Q_numpy_2.5.5": 41826.972476665396,
+      "independent_Q_numpy_2.3.5": 41127.59370414948
+    },
+    "quadrature": {
+      "official_Q": 1277.6840286345441,
+      "independent_Q_numpy_2.5.5": 1277.6840286345569,
+      "independent_Q_numpy_2.3.5": 1299.0851692989513
+    }
+  },
+  "B:R2_fixed_record": {
+    "registered": {
+      "official_Q": 46058.424000398765,
+      "independent_Q_numpy_2.5.5": 46058.42400039876,
+      "independent_Q_numpy_2.3.5": 45402.00275081641
+    },
+    "quadrature": {
+      "official_Q": 1466.825482201798,
+      "independent_Q_numpy_2.5.5": 1466.825482201814,
+      "independent_Q_numpy_2.3.5": 1493.535519651755
+    }
+  },
+  "B:R3_real_part": {
+    "registered": {
+      "official_Q": 24.392687867023383,
+      "independent_Q_numpy_2.5.5": 24.392687867023504,
+      "independent_Q_numpy_2.3.5": 24.550590860623654
+    },
+    "quadrature": {
+      "official_Q": 1465.172429677881,
+      "independent_Q_numpy_2.5.5": 1465.1724296778978,
+      "independent_Q_numpy_2.3.5": 1493.0173292519428
+    }
+  },
+  "A:A direct tensor coherent": {
+    "registered": {
+      "official_Q": 13.802442834114004,
+      "independent_Q_numpy_2.5.5": 13.8024428341141,
+      "independent_Q_numpy_2.3.5": 13.816536929379867
+    },
+    "quadrature": {
+      "official_Q": 7.860516185107338,
+      "independent_Q_numpy_2.5.5": 7.860516185107242,
+      "independent_Q_numpy_2.3.5": 7.853365098254599
+    }
+  },
+  "A:A direct tensor coherent, clarified m0 supplemental": {
+    "registered": {
+      "official_Q": 13.100705944660477,
+      "independent_Q_numpy_2.5.5": 13.100705944660556,
+      "independent_Q_numpy_2.3.5": 13.113835599738486
+    },
+    "quadrature": {
+      "official_Q": 7.916463844356174,
+      "independent_Q_numpy_2.5.5": 7.916463844356073,
+      "independent_Q_numpy_2.3.5": 7.910383389998068
+    }
+  },
+  "B:R1_nominal": {
+    "registered": {
+      "official_Q": 48644.735250228456,
+      "independent_Q_numpy_2.5.5": 48644.7352502284,
+      "independent_Q_numpy_2.3.5": 47733.02949271264
+    }
+  },
+  "B:R2_nominal": {
+    "registered": {
+      "official_Q": 79393.03289073224,
+      "independent_Q_numpy_2.5.5": 79393.03289073212,
+      "independent_Q_numpy_2.3.5": 78192.53266338704
+    }
+  }
+}
