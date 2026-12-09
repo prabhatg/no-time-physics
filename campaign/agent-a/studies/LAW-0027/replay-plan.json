@@ -1,0 +1,28 @@
+{
+  "steps": [
+    {
+      "script": "contrast_forecast.py",
+      "stdout": "design-forecast.json",
+      "outputs": ["design-forecast.json"]
+    },
+    {
+      "script": "reader_schema.py",
+      "outputs": ["readers/one/score-input.json", "readers/two/score-input.json"]
+    },
+    {
+      "script": "ordinate_score.py",
+      "args": [
+        "--forecast", "design-forecast.json", "--velocities", "velocities.csv",
+        "--reader", "readers/one/score-input.json", "49a15575f33925d0f07592cfed62e5c4f57282d13a47006f983ef2dd6b75b789",
+        "--reader", "readers/two/score-input.json", "347c194e5b63b3498a82904b7db3d5e7f3d0896c3b3ad77e9bc1e52141e9915a"
+      ],
+      "stdout": "score.json",
+      "outputs": ["score.json"]
+    },
+    {
+      "script": "plot_contrast.py",
+      "args": ["score.json", "figure.svg"],
+      "outputs": ["figure.svg"]
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "schema": "LAW-0027-ordinate-reader-1",
+  "reader": "chromatic-wings-01",
+  "source_sha256": "e687c386989c820f171aca25fe0f55165c19506a144609efe83f4f16178d5d7b",
+  "source_exposure": "After explicit release, opened only the registered PDF's native Figure 2 via page index 1. Saw its points and fitted curve, and used only the designated panel for each point. No published numerical ordinates, other reader output, or outcome forecasts were consulted.",
+  "method": "Native PDF CMYK image converted to RGB with MuPDF, red dominance R-max(G,B), horizontal-shaft and cap-wing profiles, straight axis calibration. Main-panel bands overlap X limbs, so their coordinates are interval-censored. See measure.py and README.md.",
+  "coordinate_convention": "Native raster, pixel centers integer, y increasing downward.",
+  "pixel_controls": "One-pixel upward/downward motion changes an ordinate by the per-record magnitude with positive/negative sign. Independent one-pixel endpoint motion widens each half-bar range by one pixel at either end. Perturb axis endpoints independently by one pixel in either direction for calibration sensitivity.",
+  "axes": {
+    "inset": [
+      [
+        61.83,
+        2e-16
+      ],
+      [
+        359.24,
+        -6e-16
+      ]
+    ],
+    "main": [
+      [
+        25.84,
+        2e-15
+      ],
+      [
+        927.22,
+        -1e-14
+      ]
+    ]
+  },
+  "settings": [
+    {
+      "setting": 1,
+      "panel": "inset",
+      "x_px": 950.61,
+      "center_y_px": 143.26,
+      "marker_radius_px": 6,
+      "cap_top_y_px": 130.2,
+      "cap_bottom_y_px": 156.32,
+      "bar_status": "resolved",
+      "note": "Upper and lower cap wings visible beyond the inset X. The blue trace passes above the center, over part of the upper shaft. Horizontal arms are too short to isolate a clean shaft, so the center uses the midpoint of the two cap-wing centroids, with the red X crossing as visual check.",
+      "center_fractional_frequency": -1.9037692e-17,
+      "mean_vertical_half_bar_fractional_range": [
+        3.5129955e-17,
+        3.5129955e-17
+      ],
+      "one_pixel_center_shift_fractional": 2.6898894e-18
+    },
+    {
+      "setting": 2,
+      "panel": "inset",
+      "x_px": 1112.68,
+      "center_y_px": 213.44,
+      "marker_radius_px": 6,
+      "cap_top_y_px": 186.76,
+      "cap_bottom_y_px": 240.12,
+      "bar_status": "resolved",
+      "note": "Two red endcaps at the ends of the long vertical stroke, clear of the X. Center measured on red horizontal arms.",
+      "center_fractional_frequency": -2.0781413e-16,
+      "mean_vertical_half_bar_fractional_range": [
+        7.1766249e-17,
+        7.1766249e-17
+      ],
+      "one_pixel_center_shift_fractional": 2.6898894e-18
+    },
+    {
+      "setting": 3,
+      "panel": "inset",
+      "x_px": 1317.24,
+      "center_y_px": 297.02,
+      "marker_radius_px": 6,
+      "cap_top_y_px": 270.76,
+      "cap_bottom_y_px": 324.02,
+      "bar_status": "resolved",
+      "note": "The blue trace crosses the upper part of the marker and right horizontal arm. Both outboard cap wings are isolated from the crossing. Center uses both horizontal arms with a 65th-percentile red signal.",
+      "center_fractional_frequency": -4.3263508e-16,
+      "mean_vertical_half_bar_fractional_range": [
+        7.1631754e-17,
+        7.1631754e-17
+      ],
+      "one_pixel_center_shift_fractional": 2.6898894e-18
+    },
+    {
+      "setting": 4,
+      "panel": "main",
+      "x_px": 605.02,
+      "center_y_px": 291.81,
+      "marker_radius_px": 9,
+      "cap_top_y_px": [
+        283,
+        289
+      ],
+      "cap_bottom_y_px": [
+        295,
+        301
+      ],
+      "bar_status": "bounded",
+      "note": "Both horizontal cap bands merge into the upper/lower arms of the red X. The blue curve is above the marker. The intervals enclose the repeated broad red horizontal bands including a two-pixel allowance for overlap, stroke width, and antialiasing.",
+      "center_fractional_frequency": -1.5408374e-15,
+      "mean_vertical_half_bar_fractional_range": [
+        3.9938761e-17,
+        1.1981628e-16
+      ],
+      "one_pixel_center_shift_fractional": 1.331292e-17
+    },
+    {
+      "setting": 5,
+      "panel": "main",
+      "x_px": 803.27,
+      "center_y_px": 395.47,
+      "marker_radius_px": 9,
+      "cap_top_y_px": [
+        387,
+        392
+      ],
+      "cap_bottom_y_px": [
+        399,
+        405
+      ],
+      "bar_status": "bounded",
+      "note": "The blue curve crosses the right arm and right side of the upper band. Both cap bands merge into the X. The intervals enclose the repeated broad red horizontal bands including a two-pixel allowance for overlap, stroke width, and antialiasing.",
+      "center_fractional_frequency": -2.9208547e-15,
+      "mean_vertical_half_bar_fractional_range": [
+        4.6595221e-17,
+        1.1981628e-16
+      ],
+      "one_pixel_center_shift_fractional": 1.331292e-17
+    },
+    {
+      "setting": 6,
+      "panel": "main",
+      "x_px": 1004.4,
+      "center_y_px": 537.38,
+      "marker_radius_px": 9,
+      "cap_top_y_px": [
+        529,
+        534
+      ],
+      "cap_bottom_y_px": [
+        542,
+        547
+      ],
+      "bar_status": "bounded",
+      "note": "The blue curve crosses part of the lower band. Both cap bands merge into the X. The intervals enclose the repeated broad red horizontal bands including a two-pixel allowance for overlap, stroke width, and antialiasing.",
+      "center_fractional_frequency": -4.8100912e-15,
+      "mean_vertical_half_bar_fractional_range": [
+        5.3251681e-17,
+        1.1981628e-16
+      ],
+      "one_pixel_center_shift_fractional": 1.331292e-17
+    },
+    {
+      "setting": 7,
+      "panel": "main",
+      "x_px": 1181.97,
+      "center_y_px": 729.15,
+      "marker_radius_px": 9,
+      "cap_top_y_px": [
+        720,
+        725
+      ],
+      "cap_bottom_y_px": [
+        732,
+        737
+      ],
+      "bar_status": "bounded",
+      "note": "The blue curve cuts the upper band and crosses the right side of the marker. Both cap bands merge into the X. The intervals enclose the repeated broad red horizontal bands including a two-pixel allowance for overlap, stroke width, and antialiasing.",
+      "center_fractional_frequency": -7.3631099e-15,
+      "mean_vertical_half_bar_fractional_range": [
+        4.6595221e-17,
+        1.1315982e-16
+      ],
+      "one_pixel_center_shift_fractional": 1.331292e-17
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "comparison": "exact bytes from fresh output paths",
+  "products": [
+    {
+      "path": "design-forecast.json",
+      "sha256": "73a4f5d59c70c0a989adf0eb84ecacdf2cc52b9617c291456a1d9736d5f04d8e"
+    },
+    {
+      "path": "readers/one/score-input.json",
+      "sha256": "49a15575f33925d0f07592cfed62e5c4f57282d13a47006f983ef2dd6b75b789"
+    },
+    {
+      "path": "readers/two/score-input.json",
+      "sha256": "347c194e5b63b3498a82904b7db3d5e7f3d0896c3b3ad77e9bc1e52141e9915a"
+    },
+    {
+      "path": "score.json",
+      "sha256": "6976719071443e9433adda5c3e1775baeca11e6a107ee9d64b6118d2ca5f6bf1"
+    },
+    {
+      "path": "figure.svg",
+      "sha256": "be0050160cab37520842a2b7f6ff1b56cfdf0f34b2a08acd3f5da49321b96200"
+    }
+  ]
+}
