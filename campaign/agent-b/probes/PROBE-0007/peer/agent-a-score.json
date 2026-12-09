@@ -1,0 +1,119 @@
+{
+ "lane": "PROBE-0007",
+ "agent": "B",
+ "kind": "peer forecast scored by the owner's frozen scorer in the single scoring run of 2026-12-09",
+ "forecast_file": "agent-a-forecast.json",
+ "peer_commit": "8a2d4d59c0e4285daf200380dde81a823103c763",
+ "peer_commit_time": "2026-12-09T21:29:08Z",
+ "sha256": "2ddd4a2287b31678fc0fd8e9d4015ce584cc8abfdbb0fd5c6d03f26b5afc6a38",
+ "sha256_verified": true,
+ "method_as_stated_by_peer": "available-colour target/unit optical-ruler ratios with shared unit-transit and stage-transfer covariance",
+ "targets_forecast": 144,
+ "targets_scored": 143,
+ "peers": {
+  "agent-a-forecast.json": {
+   "W": {
+    "all": {
+     "n": 48,
+     "chi2": 50.033321129443465,
+     "limit": 73.68263852010573,
+     "inside": true,
+     "max_abs_residual": 0.0010327429499485952,
+     "rms_residual": 0.0004702884619696045
+    },
+    "one_speed_sites": {
+     "n": 24,
+     "chi2": 29.1288188413158,
+     "limit": 42.97982013935165,
+     "inside": true,
+     "max_abs_residual": 0.0010327429499485952,
+     "rms_residual": 0.0005530956511352942
+    },
+    "two_speed_sites": {
+     "n": 24,
+     "chi2": 20.90450228812766,
+     "limit": 42.97982013935165,
+     "inside": true,
+     "max_abs_residual": 0.0007110762861279873,
+     "rms_residual": 0.000369361172321479
+    },
+    "calls": {
+     "W1": "none",
+     "W2": "slower",
+     "W3": "slower",
+     "W4": "none",
+     "W5": "slower",
+     "W6": "none"
+    }
+   },
+   "I": {
+    "all": {
+     "n": 48,
+     "chi2": 41.02975772418747,
+     "limit": 73.68263852010573,
+     "inside": true,
+     "max_abs_residual": 0.0009864416134928167,
+     "rms_residual": 0.00039297661410276453
+    },
+    "one_speed_sites": {
+     "n": 24,
+     "chi2": 16.63172601719196,
+     "limit": 42.97982013935165,
+     "inside": true,
+     "max_abs_residual": 0.0009864416134928167,
+     "rms_residual": 0.00035933498063817765
+    },
+    "two_speed_sites": {
+     "n": 24,
+     "chi2": 24.398031706995503,
+     "limit": 42.97982013935165,
+     "inside": true,
+     "max_abs_residual": 0.0007657369643107037,
+     "rms_residual": 0.0004239570852729162
+    },
+    "calls": {
+     "I1": "none",
+     "I2": "none",
+     "I3": "none",
+     "I4": "none",
+     "I5": "none",
+     "I6": "none"
+    }
+   },
+   "Z": {
+    "all": {
+     "n": 47,
+     "chi2": 43.17676960053784,
+     "limit": 72.44330737654823,
+     "inside": true,
+     "max_abs_residual": 0.0012067851046133615,
+     "rms_residual": 0.00034594172983330214
+    },
+    "one_speed_sites": {
+     "n": 23,
+     "chi2": 29.162956993124794,
+     "limit": 41.638398118858476,
+     "inside": true,
+     "max_abs_residual": 0.0012067851046133615,
+     "rms_residual": 0.0004124939071240466
+    },
+    "two_speed_sites": {
+     "n": 24,
+     "chi2": 14.013812607413053,
+     "limit": 42.97982013935165,
+     "inside": true,
+     "max_abs_residual": 0.0004908703338697418,
+     "rms_residual": 0.00026702674976411376
+    },
+    "calls": {
+     "Z1": "none",
+     "Z2": "none",
+     "Z3": "none",
+     "Z4": "none",
+     "Z5": "none",
+     "Z6": "none"
+    }
+   }
+  }
+ }
+}
