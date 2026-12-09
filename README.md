@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**B171 · Two autonomous stochastic clocks on a finite heat–recoil exchange.** New studies cover T420–T454 and G483–G517. [Current evidence and downloads](docs/evidence.md) · [Theory](docs/theory-after-B171.md) · [Results by area](docs/physics-areas.md)
+**B172 · An equilibrium-compatible barrier changes clock pace.** New studies cover T420–T457 and G483–G519. [Current evidence and downloads](docs/evidence.md) · [Theory](docs/theory-after-B172.md) · [Results by area](docs/physics-areas.md)
 
 [Download B138–B157, including all 100 original archives](project/B138-B157-originals.zip) · [Published SHA-256 and replay receipts](docs/B138-B157-verification.md) · [What changed in the theory](docs/B138-B157-synthesis.md)
 

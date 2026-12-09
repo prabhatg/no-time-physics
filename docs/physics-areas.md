@@ -1,4 +1,4 @@
-# Physics areas through B171
+# Physics areas through B172
 
 Each linked study identifies the event rule, arguments available to the instrument, signed results and physical assumptions.
 
@@ -42,5 +42,7 @@ Each linked study identifies the event rule, arguments available to the instrume
 | [B170](B170.md) | Mechanics and statistical physics | Branch impulses excite a one-phonon tag and thermal pointer occupancy affects a distinct clock | Same vacuum kick and independently specified thermal occupancy | Finite oscillator expansion and prepared force history | Mean-force recoil and cold-mode surrogate fail. |
 | [B171](B171.md) | Statistical mechanics and finite-reservoir clocks | 1.065773458 forward ticks per issued hot preparation; returned fraction 0.486877396 | Single-triple rate and independent gate response | Exponential rates, exchangeable binary modes, finite cutoffs | Initial activities clamped over the trajectory miss 1.357350027 ticks |
 | [B171](B171.md) | Heat, recoil and condensed matter | Hot-launch conditional readable span 2.692456353; half-filled zero-net-heat excursions 0.097057508 per issue | Separate pinned marks at two loads and recoil populations | One hot excitation converts to cold and mechanical excitations with opposite momenta; linear springs | Equilibrium endpoint energy alone cannot recover whether a clock ticked |
+| [B172](B172.md) | Statistical mechanics and clock pace | Cold-crowding wait 3.067388746; saturated barrier 2.147535062 | Single-triple rate and transmission of first two kinetic edges | Unscaled stopwatch, symmetric kinetic conductance and exponential hazards | Unpumped detailed balance shared; saturating high-occupancy kinetics fails held-out waits |
+| [B172](B172.md) | Thermodynamics and mechanics | Unpumped reciprocity residual below 4.5e−17; externally pumped 0.386968073 nats per issue | Mode multiplicities, directed equilibrium rates and separate test load | Chemostat on pumped control; specified reaction energy and mode structure | Reciprocity null cannot resolve clock pace; powered control distinguishes trajectory populations |
 
 [B138–B157 synthesis](B138-B157-synthesis.md) · [Previous evidence](evidence_B157.md) · [Previous sector results](physics-areas_B157.md)
