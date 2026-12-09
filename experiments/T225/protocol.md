@@ -1,0 +1,7 @@
+# T225 · Complex return in a four-link gauge ring
+
+A normalized unit charge starts at one corner of a four-node quantum ring. Directed Peierls hopping is −0.67 exp(iA); link phases sum to the flux. Sample two fluxes and two local gauge rotation rates. A time-dependent basis U=diag(exp(iμt)) requires a scalar term −diag(μ) in the transformed Hamiltonian. Compare a fixed-gauge matrix exponential with integration in the moving basis followed by inverse basis transport; eliminate that scalar connection or the magnetic flux in the rival. A reference link transports the measured amplitude before phase comparison. Signed current is oriented by the formula in code. Distances use a given unit pitch. Use the same B78-family return schedules with a declared 0.59 action exposure factor. Gauge symmetry, tight-binding laws and lattice metric are supplied.
+
+## Frozen scoring
+
+Study index 0 selects the apparatus and comparator in b80.py. Use the full deterministic enumeration there with no fitted held outcomes. The numeric forecast is committed before running the held evaluator. For simulated scalar readings, accept absolute error ≤0.01 in the stated model units, with each complex component scored separately. For published data, use the instrument-specific acceptance interval in the design and model code. Results within the same preparation are dependent; equal readings and undistinguished rivals are retained. Codes and output precisions are fixed.
