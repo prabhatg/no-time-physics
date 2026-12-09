@@ -1,0 +1,8 @@
+{
+  "lane": "Agent A",
+  "peer_owner": "Agent B",
+  "study": "PROBE-0001",
+  "scheme": "SHA256(ASCII(no-time-physics/PROBE-0001/Agent-A/case-forecast/v1) || 0x00 || 32 raw salt bytes || canonical forecast file bytes)",
+  "algorithm": "SHA-256",
+  "commitment": "853a9b5a93b5eea17c9a79a8f6611a5f826fa304ea89b6ed1b7eaa8b0df0b03a"
+}
