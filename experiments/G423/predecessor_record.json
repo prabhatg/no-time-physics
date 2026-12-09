@@ -1,0 +1,18 @@
+{
+  "source_commit": "cbcadd09bd82a7fbfa05895a2f64ca1901a52921",
+  "path": "experiments/T358/paths.csv",
+  "source_case": "1",
+  "field": "actuator_J1",
+  "signed_impulse": 0.38869367142959,
+  "decision_input": {
+    "path": "experiments/T348/scores.csv",
+    "case": "full-turn",
+    "field": "latent",
+    "value": 0.320208268899,
+    "criterion": "If the magnitude of a closed finite-pulse Ramsey y exceeds 0.10, select the enclosed-area squeezed loop; otherwise use the adjacent-inverse zero-area control at matched pulses.",
+    "first_branch_chosen": true
+  },
+  "source_selection": "first returned CSV row with 0.18 <= |actuator_J1| <= 2.40",
+  "mapped_signed_drive": 0.48586708928698746,
+  "transducer": "one source impulse unit = one p0, drive = signed impulse / 0.80"
+}

@@ -1,11 +1,12 @@
 # Physics without fundamental time
 
-**Current checkpoint B133 · T359 and G422.** Interchanging the axes of a zero-sum control loop split signed spin z by up to 1.361674 and the marked edge span by 2.761449 adopted length units. Both planar maps preserved area to 3.330669e-16.
+**Current checkpoint B134 · T362 and G424.** Funded held-out readings ranged from -0.0980717 to 0.616623 Ramsey y. Maximum candidate error 0.0737; heavy-closed gave an alternative error of 0.301793 Ramsey y. The linear controls had maximum error 2.44e-15. The opposite-splitting gave 0.3206031 versus 0.3942728 under the harmonic law (absolute error 0.07367 Ramsey y). Funded held-out readings ranged from 2.06462e-31 to 2.5236 E₀. Maximum candidate error 1.74; harmonic-matched gave an alternative error of 1.35321 E₀. The linear controls had maximum error 4.44e-16. The opposite-splitting gave 2.523595 versus 0.7885721 under the harmonic law (absolute error 1.735 E₀).
 
-[Theory after B133](theory-after-B133.md) · [Physics areas and assumptions](physics-areas.md) · [B-series history](B-series-status.md)
+[Theory after B134](theory-after-B134.md) · [Physics areas and assumptions](physics-areas.md) · [B-series history](B-series-status.md)
 
 ## Experiments and original archives
 
+- [B134 · Squeezing a material clock between calibrated displacements](B134.md) · [Archive SHA-256](B134_checksums.sha256) · [Clean replays](replay/B134.jsonl)
 - [B133 · Two-axis recoil control on a clock and a marked elastic sheet](B133.md) · [Archive SHA-256](B133_checksums.sha256) · [Clean replays](replay/B133.jsonl)
 - [B132 · A local calorimetric exchange changes an evolving cosmic fluid](B132.md) · [Archive SHA-256](B132_checksums.sha256) · [Clean replays](replay/B132.jsonl)
 - [B131 · Weak-clock coherence and a reactor amplitude comparison](B131.md) · [Archive SHA-256](B131_checksums.sha256) · [Clean replays](replay/B131.jsonl)
@@ -27,6 +28,6 @@
 
 ## Next comparison
 
-Measure the cross-actuation gain in a separate bench calibration, then test the order contrast on another physical sheet and another clock material with the drive-axis coupling held fixed.
+On fresh paths test whether two-mode material memory can spoil the same quadrature-gain calibration while the gain-axis control and total energy still agree.
 
-The next available identifiers are T360 and G423.
+The next available identifiers are T363 and G425.

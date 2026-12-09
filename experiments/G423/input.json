@@ -1,0 +1,328 @@
+{
+  "id": "G423",
+  "title": "Independent position readout of the squeezed material",
+  "model": "squeezed",
+  "port": "position",
+  "unit": "L\u2080",
+  "meaning": "The terminal position port measures a signed, material-dependent spatial response with a fixed impulse calibration.",
+  "cases": [
+    {
+      "name": "gain-cal",
+      "word": [
+        [
+          0.65,
+          0,
+          0.27,
+          0
+        ]
+      ],
+      "mass": 1,
+      "omega": 1,
+      "charge": 1,
+      "role": "calibration",
+      "bank": 2
+    },
+    {
+      "name": "unsqueezed-cal",
+      "word": [
+        [
+          0.5,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0.6,
+          0,
+          0
+        ]
+      ],
+      "mass": 1,
+      "omega": 1,
+      "charge": 1,
+      "role": "calibration",
+      "bank": 3
+    },
+    {
+      "name": "zero-drive",
+      "word": [
+        [
+          0,
+          0,
+          0.39,
+          1.8
+        ]
+      ],
+      "mass": 1,
+      "omega": 1,
+      "charge": 1,
+      "role": "null",
+      "bank": 2
+    },
+    {
+      "name": "orthogonal",
+      "word": [
+        [
+          0,
+          0.82,
+          0.48,
+          0
+        ]
+      ],
+      "mass": 1,
+      "omega": 1,
+      "charge": 1,
+      "role": "held-out",
+      "bank": 2
+    },
+    {
+      "name": "oblique",
+      "word": [
+        [
+          0.72,
+          0.27,
+          0.44,
+          1.12
+        ],
+        [
+          -0.43,
+          0.81,
+          0.52,
+          0.63
+        ]
+      ],
+      "mass": 1,
+      "omega": 1,
+      "charge": 1,
+      "role": "held-out",
+      "bank": 3
+    },
+    {
+      "name": "heavy-closed",
+      "word": [
+        [
+          0.69,
+          0,
+          0.42,
+          0.67
+        ],
+        [
+          0,
+          0.93,
+          0.47,
+          -1.1
+        ],
+        [
+          -0.69,
+          0,
+          0.42,
+          0.67
+        ],
+        [
+          0,
+          -0.93,
+          0.47,
+          -1.1
+        ]
+      ],
+      "mass": 2.3,
+      "omega": 0.68,
+      "charge": 1.28,
+      "role": "held-out",
+      "bank": 5
+    },
+    {
+      "name": "light-recoil",
+      "word": [
+        [
+          0.9,
+          0,
+          0.43,
+          1.94
+        ],
+        [
+          0,
+          -0.68,
+          0.38,
+          0.65
+        ]
+      ],
+      "mass": 0.72,
+      "omega": 1.37,
+      "charge": -0.88,
+      "role": "held-out",
+      "bank": 3
+    },
+    {
+      "name": "isotropic-rival",
+      "word": [
+        [
+          0.84,
+          0,
+          0.49,
+          3.141592653589793
+        ],
+        [
+          0.2,
+          0.84,
+          -0.35,
+          0.8
+        ]
+      ],
+      "mass": 1,
+      "omega": 1,
+      "charge": 1,
+      "role": "held-out",
+      "bank": 3
+    },
+    {
+      "name": "harmonic-matched",
+      "word": [
+        [
+          1.28,
+          0.4,
+          0.37,
+          0.42
+        ],
+        [
+          0.35,
+          1.2,
+          0.41,
+          -0.86
+        ],
+        [
+          -0.55,
+          -0.3,
+          0.28,
+          0.8
+        ]
+      ],
+      "mass": 1,
+      "omega": 1,
+      "charge": 1,
+      "role": "held-out",
+      "bank": 4
+    },
+    {
+      "name": "nonlinear-material",
+      "word": [
+        [
+          1.28,
+          0.4,
+          0.37,
+          0.42
+        ],
+        [
+          0.35,
+          1.2,
+          0.41,
+          -0.86
+        ],
+        [
+          -0.55,
+          -0.3,
+          0.28,
+          0.8
+        ]
+      ],
+      "mass": 1,
+      "omega": 1,
+      "charge": 1,
+      "role": "held-out",
+      "bank": 4,
+      "kerr": 0.82
+    },
+    {
+      "name": "opposite-splitting",
+      "word": [
+        [
+          1.28,
+          0.4,
+          0.37,
+          0.42
+        ],
+        [
+          0.35,
+          1.2,
+          0.41,
+          -0.86
+        ],
+        [
+          -0.55,
+          -0.3,
+          0.28,
+          0.8
+        ]
+      ],
+      "mass": 1,
+      "omega": 1,
+      "charge": 1,
+      "role": "held-out",
+      "bank": 4,
+      "kerr": -0.82
+    },
+    {
+      "name": "bank-exhausted",
+      "word": [
+        [
+          0.5,
+          0,
+          0.3,
+          0
+        ],
+        [
+          0,
+          0.7,
+          0.33,
+          1
+        ]
+      ],
+      "mass": 1,
+      "omega": 1,
+      "charge": 1,
+      "role": "held-out",
+      "bank": 2
+    },
+    {
+      "name": "returned-actuator-feed",
+      "word": [
+        [
+          0.48586708928698746,
+          0,
+          0.42,
+          0.77
+        ],
+        [
+          0,
+          0.48586708928698746,
+          0.42,
+          0.77
+        ],
+        [
+          -0.48586708928698746,
+          0,
+          0.42,
+          0.77
+        ],
+        [
+          0,
+          -0.48586708928698746,
+          0.42,
+          0.77
+        ]
+      ],
+      "mass": 1,
+      "omega": 1,
+      "charge": 1,
+      "role": "held-out",
+      "bank": 5
+    }
+  ],
+  "cuts": [
+    70,
+    104
+  ],
+  "level": "Transfer test of the B119 action/impulse calibration for both harmonic and nonlinear held-out material. T362 also benchmarks a published laboratory calibration, retrospectively.",
+  "supplied": "Each squeeze angle, pump duration/gain, phase reference, trap frequency, quadrature Hamiltonian, unit conversion, preparation and ideal regenerative driver are supplied. The external pump can exchange work. The nonlinear fixture includes an integrated Kerr splitting; it agrees identically on energies at n=0,1. There is no independent microscopic derivation of the drive law or of \u210f."
+}

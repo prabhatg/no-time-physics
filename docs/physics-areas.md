@@ -1,5 +1,11 @@
 # Physics areas, measurements and supplied laws
 
+## B134 · Squeezing a material clock between calibrated displacements
+
+Funded held-out readings ranged from -0.0980717 to 0.616623 Ramsey y. Maximum candidate error 0.0737; heavy-closed gave an alternative error of 0.301793 Ramsey y. The linear controls had maximum error 2.44e-15. The opposite-splitting gave 0.3206031 versus 0.3942728 under the harmonic law (absolute error 0.07367 Ramsey y). Funded held-out readings ranged from 2.06462e-31 to 2.5236 E₀. Maximum candidate error 1.74; harmonic-matched gave an alternative error of 1.35321 E₀. The linear controls had maximum error 4.44e-16. The opposite-splitting gave 2.523595 versus 0.7885721 under the harmonic law (absolute error 1.735 E₀).
+
+Each squeeze angle, pump duration/gain, phase reference, trap frequency, quadrature Hamiltonian, unit conversion, preparation and ideal regenerative driver are supplied. The external pump can exchange work. The nonlinear fixture includes an integrated Kerr splitting; it agrees identically on energies at n=0,1. There is no independent microscopic derivation of the drive law or of ℏ. [Results and evidence levels](B134.md)
+
 ## B133 · Two-axis recoil control on a clock and a marked elastic sheet
 
 Interchanging the axes of a zero-sum control loop split signed spin z by up to 1.361674 and the marked edge span by 2.761449 adopted length units. Both planar maps preserved area to 3.330669e-16.
