@@ -1,5 +1,9 @@
 # Physics areas, measurements and supplied laws
 
+## B63 · A finite receiver with two reference oscillators
+
+Two separately read oscillators corrected a lost or reversed primary crossing on every branch that remained powered. All 168 individual phase readings on the 84 funded branches met 0.01 rad, with maximum error 0.0000365 rad. Both readings missed on each of the 12 depleted branches. The single-reference reconstruction passed 56/192 overall. All advance population forecasts passed under the specified transport and contact distribution. The largest 480-to-960 subdivision change was below 1.64×10⁻⁷. Distances use calibrated rod pitch and thermal spring compliance. [Batch evidence](B63.md)
+
 ## B62 · Independent recoil and heat separate action from work-to-gap conversion
 
 The third probe’s independent action and energy scales transferred to actual dwell histories, two material clocks, atom phases, recovery work and support motion. An independent neutron wavelength–velocity measurement restricts the action/passive-gravity alternatives left by gravitational spectroscopy. [Methods, readings and assumptions](B62.md)

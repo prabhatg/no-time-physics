@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**Project research index · through T181 and G245 · 8 December 2026 (Eastern)**
+**Project research index · through T184 and G247 · 8 December 2026 (Eastern)**
 
 This is the entry point for the project. A clock reading is a local event count or phase reading at an encounter. The goal is to identify which relations between readings can be derived with only local dependencies, what physical structure must be added, and what can distinguish the proposed dynamics from competing descriptions.
 
@@ -10,7 +10,21 @@ Project instructions for recovering experiments, preserving new results, and res
 
 ## Current handoff for the next run
 
-[Batch 62](B62.md). Use a finite powered receiver with a second independent oscillator, calibrated direction-tagged transport pilots and a separate energy meter. Deliberately lose or reverse a clock crossing, vary an unseen thermal contact and test a fourth material. Freeze both reunion clocks, the atom fringe, rod or radar and heat predictions before launch, including the work needed to sustain the reference and receiver. [Theory through B62](theory-after-B62.md) · [B-series history](B-series-status.md)
+[Batch 63](B63.md). Carry the weak-phase calibration to a fourth material and compare a spatial width, recoil and heat meter.
+
+## B63 · A finite receiver with two reference oscillators
+
+Two separately read oscillators corrected a lost or reversed primary crossing on every branch that remained powered. All 168 individual phase readings on the 84 funded branches met 0.01 rad, with maximum error 0.0000365 rad. Both readings missed on each of the 12 depleted branches. The single-reference reconstruction passed 56/192 overall. All advance population forecasts passed under the specified transport and contact distribution. The largest 480-to-960 subdivision change was below 1.64×10⁻⁷. Distances use calibrated rod pitch and thermal spring compliance.
+
+| Experiment | Primary model | Readings within threshold | Archive |
+|---|---|---:|---|
+| [T182 · Two reunion clocks and capture yield](../experiments/T182/result.md) | directional | 72/72 | [ZIP](../project/T182_experiment.zip) |
+| [T183 · Repairing a missed or reversed crossing](../experiments/T183/result.md) | dual reference | 168/192 | [ZIP](../project/T183_experiment.zip) |
+| [T184 · Atom fringe after a delayed heat encounter](../experiments/T184/result.md) | directional | 48/48 | [ZIP](../project/T184_experiment.zip) |
+| [G246 · An independent spring mark at return](../experiments/G246/result.md) | directional | 24/24 | [ZIP](../project/G246_experiment.zip) |
+| [G247 · Heat export and reference battery debit](../experiments/G247/result.md) | directional | 72/72 | [ZIP](../project/G247_experiment.zip) |
+
+[Archive checksums](B63_checksums.sha256) · [Clean replay](replay/B63.jsonl)
 
 ## B62 · Independent recoil and heat separate action from work-to-gap conversion
 
