@@ -1,7 +1,0 @@
-case,role,forward,antipode,acceleration,monopole_antipode_forecast,monopole_antipode_pass,monopole_acceleration_forecast,monopole_acceleration_pass,local_drive_antipode_forecast,local_drive_antipode_pass,local_drive_acceleration_forecast,local_drive_acceleration_pass,combined_antipode_forecast,combined_antipode_pass
-coasting at rest,control,0.0,0.0,0.0,0.0,True,0.0,True,-0.0,True,-0.0,True,0.0,True
-cosmic twin,holdout,0.13199222026180624,0.13199222026180624,0.0,0.13199222353713902,True,0.0,True,-0.13199222353713902,False,-0.13199222353713902,False,0.13199222353713902,True
-accelerated twin,holdout,0.13199222353710294,-0.1319922235373805,-0.13199222354480422,0.13199222353713902,False,0.0,False,-0.13199222353713902,True,-0.13199222353713902,True,-0.13199222353713902,True
-mixed twin,holdout,0.131992221950733,0.3081199580796945,0.0880638684398657,0.13199222353713902,False,0.0,False,-0.13199222353713902,False,-0.13199222353713902,False,0.30811995998374,True
-reversed local drive,holdout,-0.1319922235373805,0.13199222353710294,0.13199222354480422,-0.13199222353713902,False,0.0,False,0.13199222353713902,True,0.13199222353713902,True,0.13199222353713902,True
-missing antipode and proof mass,missing,0.13199222353710294,,,0.13199222353713902,,0.0,,-0.13199222353713902,,-0.13199222353713902,,,

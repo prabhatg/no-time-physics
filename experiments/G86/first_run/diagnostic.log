@@ -1,4 +1,0 @@
-initial norm (0.9999999999999996+0j) energy (1.0368382318748712e-16-6.673084428997848e-20j)
-140 two-gate norm, E (1.2215302709191937e+152+0j) (1.5270140497857024e+152-2.325883917745942e+136j) separate solve (0.9999999999999979+0j) (9.31871767251291e-17-6.5052130349130266e-18j)
-180 two-gate norm, E (1.2215302709150337e+152+0j) (1.5270140497802133e+152+1.162941958872971e+136j) separate solve (0.9999999999999967+0j) (1.4994440160189569e-16+6.988158476134194e-18j)
-After switching to fixed-time propagation the isolated barrier test raised ValueError: shapes of matrices A (2, 2) and B (701,) are incompatible. Its diagonal generator inferred a 2×2 shape from the scalar hopping inputs. The correction declares the 701×701 shape. The prior source is saved as fixed_time_before_barrier_shape.py.

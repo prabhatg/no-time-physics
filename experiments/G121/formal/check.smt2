@@ -1,5 +1,0 @@
-(declare-const a Real)
-(declare-const b Real)
-(declare-const c Real)
-(assert (not (= (+ (+ (* 1024 a) (* 32 b) c) (* (- 2) (+ (* 256 a) (* 16 b) c)) c) (* 512 a))))
-(check-sat)

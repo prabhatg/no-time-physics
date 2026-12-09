@@ -1,6 +1,0 @@
-case,role,reading,observed,candidate,rival,threshold,candidate_status,rival_status
-rest standard,control,rear return color ratio,1.0,1.0,1.0,1e-07,pass,pass
-forward,held out,rear return color ratio,1.0000000000000002,1.0,0.4444444444444444,1e-07,pass,miss
-inward,held out,rear return color ratio,1.0,1.0,2.777777777777778,1e-07,pass,miss
-two switched arcs,held out,rear return color ratio,1.000000000000001,1.0,1.7777777777777777,1e-07,pass,miss
-three signed arcs,held out,rear return color ratio,0.9999999999999999,1.0,0.4565376186997808,1e-07,pass,miss

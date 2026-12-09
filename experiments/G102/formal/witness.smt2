@@ -1,6 +1,0 @@
-(set-logic QF_LRA)
-(echo "witness")
-(declare-const left Real)
-(declare-const right Real)
-(assert (distinct (+ (+ (* (/ 16 25) left) (* (/ 9 25) right)) (+ (* (/ 9 25) left) (* (/ 16 25) right))) (+ left right)))
-(check-sat)

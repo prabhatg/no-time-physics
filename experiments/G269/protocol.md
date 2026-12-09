@@ -1,7 +1,0 @@
-# G269 · Mean charge separation in rod units
-
-Pinned charge at the left endpoint, one mobile charge, four open Z₂ electric links and five matter sites. Start with both charges together and electric vacuum. Hopping amplitude 0.67 flips the crossed electric link. A set link costs the prepared string tension; constrain endpoints by Gauss's law. The reduced string-length Hamiltonian has potential σj. Compare its tridiagonal eigensystem with the full 80-state charge-and-link space by sparse exponentiation. The B68 exposure is scaled by the 0.7 sector calibration. T207 inserts a staggered local π phase between two equal forward propagations. The free rival turns off the string energy but keeps kinematics. The link count, signed amplitudes and length unit are supplied. This is a finite Z₂ gauge model of a confining string; physical QCD spectra and SU(3) are open.
-
-## Frozen scoring
-
-Study index 4 selects the apparatus and comparator in b72.py. Use the full deterministic enumeration there with no fitted held outcomes. The numeric forecast is committed before running the held evaluator. For simulated scalar readings, accept absolute error ≤0.01 in the stated model units, with each complex component scored separately. For published data, use two specified uncertainty budgets. Results within the same preparation are dependent; equal readings and undistinguished rivals are retained. Codes and output precisions are fixed.

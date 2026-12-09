@@ -1,2 +1,0 @@
-CPython 3.12.16; standard library only. Deterministic four-cell state enumeration; no random seed. Snapshot files use floating-point text and LF data.
-Supplemental algebra check uses the system libz3.so.4 shared library through Python ctypes. formal.py prints the solver version and the two query responses.

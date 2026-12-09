@@ -1,7 +1,0 @@
-{
-  "absolute_tolerance": 1e-06,
-  "availability": "every issuance counted; misses and exhausted records are unresolved",
-  "plot": "exterior_accel_change",
-  "primary": "every channel within absolute tolerance on each returned record",
-  "selected_because": "G433 returned 12/36 issued trials. The largest magnitude rival error on marked span was +0.036363636, with candidate error +4.4408921e-16 at its own worst case. Test whether the same partition changes a force observable outside the radius enclosing the supported source."
-}

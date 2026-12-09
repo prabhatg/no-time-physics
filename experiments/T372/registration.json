@@ -1,7 +1,0 @@
-{
-  "absolute_tolerance": 1e-06,
-  "availability": "every issuance counted; misses and exhausted records are unresolved",
-  "plot": "signed_fringe",
-  "primary": "every channel within absolute tolerance on each returned record",
-  "selected_because": "G434 returned 12/36 issued trials. The largest magnitude rival error on exterior accel change was -0.0012409404, with candidate error -8.2791792e-14 at its own worst case. An exterior null leaves local susceptibility unconstrained; probe visibility when opposite microscopic offsets coexist."
-}

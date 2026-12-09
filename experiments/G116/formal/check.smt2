@@ -1,8 +1,0 @@
-(set-logic QF_NRA)
-(declare-const U Real)
-(declare-const V Real)
-(declare-const e Real)
-(declare-const f Real)
-(assert (= (* (+ U (* 2 e)) f) (* e V)))
-(assert (not (= (* (+ U (* 2 e)) (- V (* 2 f))) (* U V))))
-(check-sat)

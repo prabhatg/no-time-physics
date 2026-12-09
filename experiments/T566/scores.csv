@@ -1,6 +1,0 @@
-case,purpose,observable,candidate,rival,measured,candidate_residual,rival_residual,candidate_limit,rival_limit,candidate_pass,rival_pass
-edge-on front calibration,control,velocity units per tick squared,0.0,0,0.0,0.0,0.0,2e-07,2e-07,True,True
-near-side spot,holdout,velocity units per tick squared,0.01873117134445755,0,0.018731171339903402,-4.5541487248002e-12,0.018731171339903402,2e-07,2e-07,True,False
-far-side matched spot,holdout,velocity units per tick squared,0.01873117134445755,0,0.018731171340278033,-4.179517842928249e-12,0.018731171340278033,2e-07,2e-07,True,False
-inner tilted annulus,holdout,velocity units per tick squared,-0.15165236122865505,0,-0.1516523613216114,-9.295633707218087e-11,-0.1516523613216114,2e-07,2e-07,True,False
-unreadable line,miss,velocity units per tick squared,,,,,,2e-07,2e-07,,

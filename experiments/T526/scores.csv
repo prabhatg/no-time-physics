@@ -1,6 +1,0 @@
-case,role,reading,observed,candidate,rival,threshold,candidate_status,rival_status
-rest standard,control,far proper interval,2.0,2.0,2.0,1e-07,pass,pass
-forward,held out,far proper interval,2.4327906486489863,2.4327906486489863,1.6218604324326575,1e-07,pass,miss
-inward,held out,far proper interval,1.532476871297972,1.532476871297972,2.5541281188299534,1e-07,pass,miss
-two switched arcs,held out,far proper interval,4.158883083359669,4.1588830833596715,3.9233170120469048,1e-07,pass,miss
-three signed arcs,held out,far proper interval,6.209828258733914,6.209828258733914,5.920616570948376,1e-07,pass,miss

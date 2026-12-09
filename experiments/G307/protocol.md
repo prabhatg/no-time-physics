@@ -1,7 +1,0 @@
-# G307 · A water-line thermometer at redshift 6.34
-
-Use the singular isothermal sphere thin-lens law in angular Einstein units, then a mass-sheet transformation αλ=λα+(1−λ)θ and source βλ=λβ. Solve the signed lens equation and compute Fermat delays and finite-difference magnification independently of the scaling forecast. Two image positions are invariant; dimensionless delay scales as λ and absolute magnification as 1/λ². Rescaling the external time-delay distance by 1/λ can also preserve both pulse arrivals. The standardizable unlensed luminosity and a reference angular scale are additional inputs. G307 tests the published 16.4–30.2 K one-sigma range from HFLS3 H₂O at z=6.34 with T0=2.7255 K and adiabatic, constant, and mild exponents. The midpoint represents interval membership, not a Gaussian temperature estimate. Molecular pumping and calibration are external. [Water-line thermometer](https://doi.org/10.1038/s41586-021-04294-5)
-
-## Frozen scoring
-
-Study index 4 selects the apparatus and comparator in b87.py. Use the full deterministic enumeration there with no fitted held outcomes. The numeric forecast is committed before running the held evaluator. For simulated scalar readings, accept absolute error ≤0.01 in the stated model units, with each complex component scored separately. For published data, use the instrument-specific acceptance interval in the design and model code. Results within the same preparation are dependent; equal readings and undistinguished rivals are retained. Codes and output precisions are fixed.
