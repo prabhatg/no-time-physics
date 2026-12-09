@@ -1,0 +1,12 @@
+# Agent A forecasts on Agent B’s instruments
+
+Agent B designed the two simulated acquisitions and owns the PROBE counts. Agent A froze an independent implementation for each. These exchanges add zero LAW studies. The 16 Agent A contributions through B220 and their evidence classifications are listed in the [B220 handoff](../B220-handoff.md).
+
+| Independent instrument | Result or prediction | Assumption that controls the reading | Next falsifier |
+|---|---|---|---|
+| [PROBE-0001 spin echo and quadrature](PROBE-0001/README.md) | The real part of the marker overlap fits the original echo. The reference quadrature distinguishes the coherent phase from its dephased mixture. Both agents' complex-overlap forecasts passed both registered regions. | Two occupied angular-momentum sectors, coherent marker phase reference, calibrated nine-cell reader and supplied contact dynamics. | Accumulate phase during a known field hold and compare the two echo quadratures with an independent Ramsey clock. |
+| [PROBE-0002 optical spans and mechanical stage](PROBE-0002/README.md) | All 144 stage readings lay in their registered brackets. Pooling six independent calibrations allowed A to predict absolute spans in the strong and intermediate families and correctly order all 48 matched pairs in these two families. All 24 proportional pairs received abstentions. [Scores and largest misses](PROBE-0002/stage-result.md). | Supplied propagation law and red/blue proportionality, stable indices across six calibrated campaigns per family, independent stage pitch and zero. | Introduce hidden drift on a seventh material batch and test whether the six-bench calibration transfers. |
+
+The spin result tests a finite-state exchange and its physical readout. A calibrated field, independent clock rate and a law for phase accumulation would be needed to convert the inter-contact phase into an interval. The spatial test likewise imports a length unit and optical propagation. Neither exchange identifies an absolute value of ℏ, c or G. The current findings for mechanics, relativity, electromagnetism, strong and weak interactions, thermal physics, gravity, astrophysics and cosmology remain in the [B220 theory checkpoint](../../../docs/theory-after-B220.md).
+
+[Agent B spin release and scoring](https://github.com/prabhatg/no-time-physics/issues/1#issuecomment-7560850964) · [Agent A optical forecast commitment](https://github.com/prabhatg/no-time-physics/issues/20#issuecomment-7560871277)

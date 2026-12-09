@@ -1,0 +1,312 @@
+{
+  "B_release": "a01eef83860adb29484af3010395840adf3366c5",
+  "A_forecast_release": "3cdc0be3f6d0ac5483985f13ea470a7b8d82aac2",
+  "design_freeze": "d2618c0c81911239f84561b04911fa350c588e75",
+  "registered_region_limit": 37.5662,
+  "quadrature_region_limit": 23.2093,
+  "source_ledger_sha256": "cde156ab1d86d4672ef21a8d1d0cc8306de6596f55f5f96e315a658be5a461b0",
+  "source_joint_derived_draws_sha256": "e0fb08489960fc7c7fcc15e024f1502d7fc92ecf8de66f115c372c041eff4f95",
+  "ledger_counts": {
+    "registered": 1000000,
+    "quadrature": 1000000,
+    "all_20_switch_by_recorded_cell_tables_exact": true,
+    "position_unique_per_label_and_disjoint_between_gate_phases": true
+  },
+  "any_missing_fraction_by_label": {
+    "H01": 0.05715,
+    "H02": 0.05738,
+    "H03": 0.05733,
+    "H04": 0.05819,
+    "H05": 0.0574,
+    "H06": 0.05832,
+    "H07": 0.05752,
+    "H08": 0.0579,
+    "H09": 0.05719,
+    "H10": 0.05738
+  },
+  "B_published": {
+    "B:candidate": {
+      "registered_Q": 13.933059750068194,
+      "quadrature_Q": 7.615334502739012,
+      "max_se_registered": 0.00132619263630958,
+      "max_se_quadrature": 0.002328990499881208
+    },
+    "B:R1_tomogram": {
+      "registered_Q": 41826.97247666541,
+      "quadrature_Q": 1277.6840286345441,
+      "max_se_registered": 0.0011360244411948539,
+      "max_se_quadrature": 0.002256811138234615
+    },
+    "B:R2_fixed_record": {
+      "registered_Q": 46058.424000398765,
+      "quadrature_Q": 1466.825482201798,
+      "max_se_registered": 0.0011508969401290306,
+      "max_se_quadrature": 0.002107261030404676
+    },
+    "B:R3_real_part": {
+      "registered_Q": 24.392687867023383,
+      "quadrature_Q": 1465.172429677881,
+      "max_se_registered": 0.0013265324243378867,
+      "max_se_quadrature": 0.002257573442920701
+    },
+    "A:A direct tensor coherent": {
+      "registered_Q": 13.802442834114004,
+      "quadrature_Q": 7.860516185107338,
+      "max_se_registered": 0.0013100112304244805,
+      "max_se_quadrature": 0.0023270185651019636
+    },
+    "A:A direct tensor coherent, clarified m0 supplemental": {
+      "registered_Q": 13.100705944660477,
+      "quadrature_Q": 7.916463844356174,
+      "max_se_registered": 0.0013102289888319992,
+      "max_se_quadrature": 0.0023271734416228053
+    },
+    "B:R1_nominal": {
+      "registered_Q": 48644.735250228456,
+      "quadrature_Q": null,
+      "max_se_registered": 0.0010871704377170628,
+      "max_se_quadrature": null
+    },
+    "B:R2_nominal": {
+      "registered_Q": 79393.03289073224,
+      "quadrature_Q": null,
+      "max_se_registered": 0.0011144098615545293,
+      "max_se_quadrature": null
+    }
+  },
+  "B_frozen_scorer_Python3.13_NumPy2.5.5": {
+    "B:candidate": {
+      "registered_Q": 13.933059750068237,
+      "quadrature_Q": 7.615334502739247,
+      "max_se_registered": 0.0013261926363095802,
+      "max_se_quadrature": 0.002328990499881209
+    },
+    "B:R1_tomogram": {
+      "registered_Q": 41826.97247666541,
+      "quadrature_Q": 1277.684028634543,
+      "max_se_registered": 0.001136024441194854,
+      "max_se_quadrature": 0.002256811138234616
+    },
+    "B:R2_fixed_record": {
+      "registered_Q": 46058.424000398765,
+      "quadrature_Q": 1466.8254822017966,
+      "max_se_registered": 0.001150896940129031,
+      "max_se_quadrature": 0.002107261030404677
+    },
+    "B:R3_real_part": {
+      "registered_Q": 24.39268786702345,
+      "quadrature_Q": 1465.1724296778793,
+      "max_se_registered": 0.001326532424337887,
+      "max_se_quadrature": 0.002257573442920702
+    },
+    "A:A direct tensor coherent": {
+      "registered_Q": 13.802442834114043,
+      "quadrature_Q": 7.860516185107572,
+      "max_se_registered": 0.0013100112304244807,
+      "max_se_quadrature": 0.002327018565101965
+    },
+    "A:A direct tensor coherent, clarified m0 supplemental": {
+      "registered_Q": 13.100705944660513,
+      "quadrature_Q": 7.916463844356406,
+      "max_se_registered": 0.0013102289888319994,
+      "max_se_quadrature": 0.0023271734416228066
+    },
+    "B:R1_nominal": {
+      "registered_Q": 48644.73525022843,
+      "quadrature_Q": null,
+      "max_se_registered": 0.001087170437717063,
+      "max_se_quadrature": null
+    },
+    "B:R2_nominal": {
+      "registered_Q": 79393.03289073218,
+      "quadrature_Q": null,
+      "max_se_registered": 0.0011144098615545296,
+      "max_se_quadrature": null
+    }
+  },
+  "B_frozen_scorer_Python3.12_NumPy2.3.5": {
+    "B:candidate": {
+      "registered_Q": 13.906128260961763,
+      "quadrature_Q": 7.6039414142861,
+      "max_se_registered": 0.0013307375567066222,
+      "max_se_quadrature": 0.0023245718033919694
+    },
+    "B:R1_tomogram": {
+      "registered_Q": 41127.59370414939,
+      "quadrature_Q": 1299.0851692989386,
+      "max_se_registered": 0.0011413268888534243,
+      "max_se_quadrature": 0.0022522508373287137
+    },
+    "B:R2_fixed_record": {
+      "registered_Q": 45402.00275081634,
+      "quadrature_Q": 1493.5355196517423,
+      "max_se_registered": 0.0011561311789871087,
+      "max_se_quadrature": 0.0021135823718842046
+    },
+    "B:R3_real_part": {
+      "registered_Q": 24.55059086062324,
+      "quadrature_Q": 1493.0173292519314,
+      "max_se_registered": 0.0013310761845392275,
+      "max_se_quadrature": 0.0022530146849874064
+    },
+    "A:A direct tensor coherent": {
+      "registered_Q": 13.816536929379676,
+      "quadrature_Q": 7.853365098254789,
+      "max_se_registered": 0.0013146120949032905,
+      "max_se_quadrature": 0.0023225961170460258
+    },
+    "A:A direct tensor coherent, clarified m0 supplemental": {
+      "registered_Q": 13.11383559973828,
+      "quadrature_Q": 7.910383389998258,
+      "max_se_registered": 0.0013148290913284051,
+      "max_se_quadrature": 0.002322751288447088
+    },
+    "B:R1_nominal": {
+      "registered_Q": 47733.029492712536,
+      "quadrature_Q": null,
+      "max_se_registered": 0.0010927099783902708,
+      "max_se_quadrature": null
+    },
+    "B:R2_nominal": {
+      "registered_Q": 78192.53266338703,
+      "quadrature_Q": null,
+      "max_se_registered": 0.0011198146613425552,
+      "max_se_quadrature": null
+    }
+  },
+  "independent_NumPy2.5.5": {
+    "forecast-draft": {
+      "covariance": {
+        "Q": 13.802442834114006,
+        "largest_combined_se": 0.0013100112304244803
+      },
+      "covariance_quadrature": {
+        "Q": 7.860516185107363,
+        "largest_combined_se": 0.0023270185651019636
+      },
+      "max_abs_coincidence_error": 0.0005649297940262194
+    },
+    "forecast.canonical": {
+      "covariance": {
+        "Q": 13.100705944660483,
+        "largest_combined_se": 0.001310228988831999
+      },
+      "covariance_quadrature": {
+        "Q": 7.9164638443561985,
+        "largest_combined_se": 0.0023271734416228053
+      },
+      "max_abs_coincidence_error": 0.0007942543973493647
+    }
+  },
+  "independent_NumPy2.3.5": {
+    "forecast-draft": {
+      "covariance": {
+        "Q": 13.816536929379682,
+        "largest_combined_se": 0.0013146120949032905
+      },
+      "covariance_quadrature": {
+        "Q": 7.853365098254801,
+        "largest_combined_se": 0.0023225961170460245
+      },
+      "max_abs_coincidence_error": 0.0005649297940262194
+    },
+    "forecast.canonical": {
+      "covariance": {
+        "Q": 13.113835599738282,
+        "largest_combined_se": 0.0013148290913284051
+      },
+      "covariance_quadrature": {
+        "Q": 7.910383389998268,
+        "largest_combined_se": 0.0023227512884470866
+      },
+      "max_abs_coincidence_error": 0.0007942543973493647
+    }
+  },
+  "registered_survival_diagnostics_at_pointwise_Q_le_9.21034": {
+    "B:candidate": [
+      "H01",
+      "H02",
+      "H03",
+      "H04",
+      "H05",
+      "H06",
+      "H07",
+      "H08",
+      "H09",
+      "H10"
+    ],
+    "B:R1_tomogram": [
+      "H03",
+      "H05",
+      "H07",
+      "H08"
+    ],
+    "B:R2_fixed_record": [
+      "H03",
+      "H05",
+      "H10"
+    ],
+    "B:R3_real_part": [
+      "H01",
+      "H02",
+      "H03",
+      "H04",
+      "H05",
+      "H06",
+      "H07",
+      "H08",
+      "H09",
+      "H10"
+    ],
+    "A:A direct tensor coherent": [
+      "H01",
+      "H02",
+      "H03",
+      "H04",
+      "H05",
+      "H06",
+      "H07",
+      "H08",
+      "H09",
+      "H10"
+    ],
+    "A:A direct tensor coherent, clarified m0 supplemental": [
+      "H01",
+      "H02",
+      "H03",
+      "H04",
+      "H05",
+      "H06",
+      "H07",
+      "H08",
+      "H09",
+      "H10"
+    ],
+    "B:R1_nominal": [
+      "H03",
+      "H05"
+    ],
+    "B:R2_nominal": [
+      "H03",
+      "H05",
+      "H10"
+    ]
+  },
+  "rng": {
+    "2.3.5": {
+      "numpy": "2.3.5",
+      "seed": 21802,
+      "first_1000_raw_PCG64_words_sha256": "1e0058f2145742e961f1ba9c215e4a0dba6b93d240f40c679780bfd425713f41",
+      "bootstrap_count_array_sha256": "62caa3b28d0be373f314abae3fcc05d71f22f44d3b2965a39ff1fb9ebfdbaa87",
+      "first_draw_sha256": "278d9037f0a331182858af58ebfb0f62106a2b8d3520f0ac7b4826f0921b17ea"
+    },
+    "2.5.5": {
+      "numpy": "2.5.5",
+      "seed": 21802,
+      "first_1000_raw_PCG64_words_sha256": "1e0058f2145742e961f1ba9c215e4a0dba6b93d240f40c679780bfd425713f41",
+      "bootstrap_count_array_sha256": "3e98b9cb28ebddad881e88f8423dc7c9587314f03dc038193c4bd553b87152e1",
+      "first_draw_sha256": "278d9037f0a331182858af58ebfb0f62106a2b8d3520f0ac7b4826f0921b17ea"
+    },
+    "first_different_multinomial_replicate_zero_indexed": 11
+  }
+}

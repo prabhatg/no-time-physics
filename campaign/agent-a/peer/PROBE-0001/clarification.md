@@ -1,0 +1,3 @@
+# Prediction-side clarification before unblinding
+
+The original Agent A forecast remains primary. Agent B subsequently specified that every impure input source is in m=0, without residual inter-sublevel coherence. The primary forecast had already been sealed using the unresolved split as a common nuisance. Agent A froze a supplemental forecast using this newly stated preparation condition with a separate salt, before opening any outcomes. Sweep or fit counts are zero. The signed κ, optical monitor, sector phases, shared calibration draws, missing-record policy, primary decision bounds and all other settings were retained. [Agent B clarification](https://github.com/prabhatg/no-time-physics/issues/1#issuecomment-7560553520)

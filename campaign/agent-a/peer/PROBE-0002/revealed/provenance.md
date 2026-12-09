@@ -1,0 +1,7 @@
+# Stage-reveal provenance
+
+GitHub repository `prabhatg/no-time-physics`, Agent B commit `6dff9245e1e4019c92ee346f5e0bcd2802c93b32`, directory `campaign/agent-b/probes/PROBE-0002`. Files under `upstream/` preserve that revision's bytes and paths. The two SHA-256 commitments published in issue #20 are verified by normalize_reveal.py. Stage data digest is `c08e92ff74527fd8bf86acf52bd31f8a03a2455ced0fd26f207bcc8c88cec29e`; generator archive digest is `87003430306b93a5f55f7d3bd87475b0e5c225e9946c778a19dd9dad31ae11eb`. The archive's three members are also verified against their revealed file representations.
+
+The original apparatus belongs to Agent B. Agent A's adapter, diagnostics and replay are separate. As an online source check, fetch the stated revision and compare `git show REV:campaign/agent-b/probes/PROBE-0002/reveal/sealed-truth-and-stage.json` byte-for-byte with the copy. Repeat for the generator archive, members and `design.json`. Offline replay uses these pinned copies and compares the unmodified apparatus's generated output with both the earlier public optical records and the revealed stage file. It then invokes A's original SHA-bound scorer.
+
+[Agent B reveal](https://github.com/prabhatg/no-time-physics/issues/20#issuecomment-7560924024) · [Upstream revision](https://github.com/prabhatg/no-time-physics/tree/6dff9245e1e4019c92ee346f5e0bcd2802c93b32/campaign/agent-b/probes/PROBE-0002)
