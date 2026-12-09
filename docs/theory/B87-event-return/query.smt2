@@ -1,0 +1,22 @@
+(set-logic QF_NRA)
+; A fixed rotor angle and same budget cannot guarantee a midpoint for a
+; second reading separated by more than twice the tolerance.
+(declare-const y Real)
+(declare-const z Real)
+(declare-const estimate Real)
+(declare-const tol Real)
+(assert (> tol 0))
+(assert (> (- z y) (* 2 tol)))
+(assert (and (>= estimate (- z tol)) (<= estimate (+ y tol))))
+(check-sat)
+(reset)
+(set-logic QF_NRA)
+; A nonzero sheet rescales the Fermat difference and its distance inversely.
+(declare-const l Real)
+(declare-const d Real)
+(declare-const d2 Real)
+(declare-const f Real)
+(assert (> l 0))
+(assert (= (* l d2) d))
+(assert (not (= (* d2 l f) (* d f))))
+(check-sat)

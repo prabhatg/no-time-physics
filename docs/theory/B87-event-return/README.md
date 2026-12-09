@@ -1,0 +1,17 @@
+# A finite return and two clock records driven entirely by local events
+
+A carrier on a finite graph can leave a durable record without taking elapsed time as input. A source token is consumed at each scatter. Reflections deposit heat, transmissions store work, and arrival at home triggers readout if the separate meter has two tokens. Return and energy exhaustion are both terminal conditions. The rotor accumulates an action-calibrated phase per transfer; an independent two-level probe rotates about different axes on transmissions and reflections.
+
+Conditional-state dynamic programming predicted all 312 coherent setting/readout comparisons at 0.01 against exhaustive independent propagation (24 settings × 13 readings). Across settings the evaluator recorded 792 weighted terminal path entries, 216 of them home returns. These counts repeat histories across different probabilities and meter budgets. The coherent-dephased rival preserves the pre-analyzer spin and populations but misses the pointer probability on all twelve detector-funded settings. Every terminal path closes its source energy ledger; readout work is separately recorded.
+
+Consider a three-site guide, ten source tokens, seven encounters, four transmissions, three reflections, and the same furthest mark. The return paths TRRTRTT and TTRTRRT give indistinguishable rotor phases and a spin-y gap of **1.51231859**. Both paths are possible with a funded meter as well as an unfunded one. A scalar point estimate based only on those counters must incur at least 0.75616 error on one of the two spin readings. The signed fringe can distinguish them when the analyzer is funded and preserves coherence. Recording the transmission run lengths before each reflection reconstructs both probes on all 216 return entries to numerical precision. Retaining such an ordered log is an ideal memory assumption, separate from the paid terminal pointer.
+
+This supports a conditional statement about the model: ordered local energy exchanges can advance two clocks, trigger a return and pay for a readout. The graph, source quanta, unitary rotation per exchange, scattering probabilities and analyzer response are supplied. No choice of physical seconds, continuum metric, universal rate or microscopic material law has been derived.
+
+[Design](protocol.md) · [Predictions](forecasts.csv) · [All histories](paths.csv) · [Record ambiguities](pairs.csv) · [Ordered reader](ordered-reader.csv) · [All scores](scores.csv)
+
+## Additional checks
+
+Matching the first SU(2) electric gap by multiplying the j² rival by three still failed 33/48 held readouts; 16 and 32 character states agreed to 1.7×10⁻¹⁵ on the eight checked duration/coupling settings. A centered null-ray calculation confirmed the linear finite-arm wave response as strain was reduced. The quantum exponential work equals the partition ratio on all eight preparations. For the 196/245 Delft statistic a one-sided ideal uniform-input binomial calculation gives 0.03908; Hensen et al. report a bound of 0.039 using their input and memory treatment. [Delft report, Fig. 4](https://arxiv.org/abs/1508.05949) · [Matched-gap data](gauge-refinement.csv) · [Numerical ray limit](radar-limit.csv) · [Work identity](partition-check.csv)
+
+Two exact Z3 queries reject a shared narrow estimate for separated readings and check mass-sheet delay invariance. The Lean energy-balance excerpt is source only. The graph and clock results are numerical. Run `bash replay.sh` with Python 3.12.16, NumPy 2.3.5, SciPy 1.17.0 and the Z3 shared library 4.13.3.

@@ -1,0 +1,13 @@
+case,reading,rule,prediction,observed,error,tolerance,pass
+0.25/0.72,image_separation,mass_sheet,2,2,4.4408920985e-16,0.01,1
+0.25/1,image_separation,mass_sheet,2,2,0,0.01,1
+0.25/1.21,image_separation,mass_sheet,2,2,0,0.01,1
+0.6/0.72,image_separation,mass_sheet,2,2,0,0.01,1
+0.6/1,image_separation,mass_sheet,2,2,4.4408920985e-16,0.01,1
+0.6/1.21,image_separation,mass_sheet,2,2,4.4408920985e-16,0.01,1
+0.25/0.72,image_separation,fixed_lens,2,2,4.4408920985e-16,0.01,1
+0.25/1,image_separation,fixed_lens,2,2,0,0.01,1
+0.25/1.21,image_separation,fixed_lens,2,2,0,0.01,1
+0.6/0.72,image_separation,fixed_lens,2,2,0,0.01,1
+0.6/1,image_separation,fixed_lens,2,2,4.4408920985e-16,0.01,1
+0.6/1.21,image_separation,fixed_lens,2,2,4.4408920985e-16,0.01,1
