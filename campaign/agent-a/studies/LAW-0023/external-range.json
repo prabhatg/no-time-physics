@@ -1,0 +1,54 @@
+{
+  "units": "per mille",
+  "independent_external_calculation": [
+    {
+      "bin": 1,
+      "central_per_mille": -3.7099341145893447,
+      "two_error_variation_per_mille": [
+        -9.070007057058756,
+        -0.720961347393959
+      ],
+      "three_error_variation_per_mille": [
+        -10.602098712661988,
+        -0.030138541832684825
+      ]
+    },
+    {
+      "bin": 2,
+      "central_per_mille": -5.131455385260106,
+      "two_error_variation_per_mille": [
+        -9.071728872823488,
+        -0.28104262842631134
+      ],
+      "three_error_variation_per_mille": [
+        -10.602098712661988,
+        2.98436120332261
+      ]
+    },
+    {
+      "bin": 3,
+      "central_per_mille": -4.423387096759975,
+      "two_error_variation_per_mille": [
+        -9.071728872823488,
+        -0.0028805802715908603
+      ],
+      "three_error_variation_per_mille": [
+        -10.602098712661988,
+        3.228525320943472
+      ]
+    },
+    {
+      "bin": 4,
+      "central_per_mille": 1.2985205934681918,
+      "two_error_variation_per_mille": [
+        -1.5007061031346463,
+        5.119091063979971
+      ],
+      "three_error_variation_per_mille": [
+        -5.5229246855330185,
+        7.73953206024325
+      ]
+    }
+  ],
+  "note": "Rectangular sensitivity scans, no calibrated joint coverage; shared x,y mean not all per-bin extremes can be reached together."
+}

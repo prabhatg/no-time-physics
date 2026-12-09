@@ -1,0 +1,49 @@
+{
+  "observed": [
+    -4.16,
+    -5.72,
+    -3.01,
+    0.51
+  ],
+  "prediction": [
+    -3.7099341145893447,
+    -5.131455385260106,
+    -4.423387096759975,
+    1.2985205934681918
+  ],
+  "residuals": [
+    -0.4500658854106554,
+    -0.5885446147398934,
+    1.4133870967599753,
+    -0.7885205934681918
+  ],
+  "chi2_4_99": 13.276704135987622,
+  "shared_centers_target_only_q": 19.10337777721535,
+  "zero_marginal_99_survivors": [
+    4
+  ],
+  "zero_interference_q": 177.2665695091637,
+  "zero_interference_rejected": true,
+  "nonlinear_calibration_sensitivity": {
+    "1": {
+      "minimum_q": 1.188763188042679e-28,
+      "target_region_intersects_outer_box": true
+    },
+    "2": {
+      "minimum_q": 1.188763188042679e-28,
+      "target_region_intersects_outer_box": true
+    },
+    "3": {
+      "minimum_q": 1.188763188042679e-28,
+      "target_region_intersects_outer_box": true
+    }
+  },
+  "diagonal_marginal_observation_se": [
+    0.7892401408950256,
+    0.8319254774317228,
+    0.8049844718999243,
+    0.9213576938409967
+  ],
+  "linear_independent_blocks_q": 1.9929118919750846,
+  "linear_worst_dependence_upper_cov_q": 0.6643039639916948
+}

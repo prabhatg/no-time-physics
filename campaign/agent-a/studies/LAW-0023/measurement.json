@@ -1,0 +1,148 @@
+{
+  "central": [
+    -4.16,
+    -5.72,
+    -3.01,
+    0.51
+  ],
+  "stat_cov": [
+    [
+      0.5328999999999999,
+      0.4067925,
+      0.40050719999999995,
+      0.4871436
+    ],
+    [
+      0.4067925,
+      0.5625,
+      0.39582,
+      0.481815
+    ],
+    [
+      0.40050719999999995,
+      0.39582,
+      0.5184,
+      0.47389679999999995
+    ],
+    [
+      0.4871436,
+      0.481815,
+      0.47389679999999995,
+      0.6889
+    ]
+  ],
+  "syst_cov": [
+    [
+      0.09,
+      0.084456,
+      0.07743599999999999,
+      0.09516
+    ],
+    [
+      0.084456,
+      0.1296,
+      0.09538559999999999,
+      0.11620799999999999
+    ],
+    [
+      0.07743599999999999,
+      0.09538559999999999,
+      0.1296,
+      0.11347199999999999
+    ],
+    [
+      0.09516,
+      0.11620799999999999,
+      0.11347199999999999,
+      0.16000000000000003
+    ]
+  ],
+  "stat_per_mille": [
+    0.73,
+    0.75,
+    0.72,
+    0.83
+  ],
+  "syst_per_mille": [
+    0.3,
+    0.36,
+    0.36,
+    0.4
+  ],
+  "stat_corr": [
+    [
+      1.0,
+      0.743,
+      0.762,
+      0.804
+    ],
+    [
+      0.743,
+      1.0,
+      0.733,
+      0.774
+    ],
+    [
+      0.762,
+      0.733,
+      1.0,
+      0.793
+    ],
+    [
+      0.804,
+      0.774,
+      0.793,
+      1.0
+    ]
+  ],
+  "syst_corr": [
+    [
+      1.0,
+      0.782,
+      0.717,
+      0.793
+    ],
+    [
+      0.782,
+      1.0,
+      0.736,
+      0.807
+    ],
+    [
+      0.717,
+      0.736,
+      1.0,
+      0.788
+    ],
+    [
+      0.793,
+      0.807,
+      0.788,
+      1.0
+    ]
+  ],
+  "bin_order": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "quantity": "kappa*yprime, not the derivative -r*kappa*yprime",
+  "units": "central and widths per mille; covariance per mille squared",
+  "arxiv": "https://arxiv.org/pdf/2510.04963v1",
+  "source_sha256": "c952e64bcb052d6658958e0d353f779239106ea9f8f2fb51510de01573dc1a6d",
+  "doi": "10.1007/JHEP12(2025)153",
+  "physical_pdf_pages": [
+    13,
+    18,
+    27
+  ],
+  "source_tables": [
+    "3 binned normalized slopes",
+    "6 last four statistical and total systematic widths",
+    "10 binned last four normalized coordinates",
+    "11 binned last four normalized coordinates"
+  ],
+  "extraction": "Poppler layout parser matched independent PyMuPDF geometric parser cell by cell; Table 3 widths matched Table 6 after multiplying Table 6 values by 0.01",
+  "rounding": "Use displayed precisions. Covariances formed from published correlation matrices and separate component widths, without re-rounding or refitting."
+}
