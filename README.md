@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**B121 · T329 and G392.** The four-character gauge model missed 5 sextet fixtures at 0.01. Rescaling all matter phases with inverse energy missed 12 appearance fixtures; holding the antiparticle potential sign fixed missed 16 signed contrasts. [Evidence and downloads](docs/evidence.md) · [Theory checkpoint](docs/theory-after-B121.md)
+**B122 · T332 and G394.** At equal work of 0.32 E0 per opposed receiver (0.001024 gravitating energy units per pair), changing the partition from field-rich to heat-rich moves the central redshift from -9.728e-06 to -1.3312e-05. The rod changes by 7.3727992e-06 L0 in both cases. R times the half-radius acceleration difference predicts the paired redshift difference at the registered 2×10⁻⁹ target. Maximum sealed-source exterior load response is 3.47e-18. [Evidence and downloads](docs/evidence.md) · [Theory checkpoint](docs/theory-after-B122.md)
 
 **B117 · T319 and G382.** Two funded returns give identical paid counters and rod marks but split the spin-z reading by 0.16543. A ten-contact ordered record reaches the clock target on every funded read in this grid. Its cost reduces success per launch in four of eight preparations. [Current theory](docs/theory-after-B117.md) · [Evidence and reports](docs/evidence.md) · [50-experiment download](project/B108-B117.zip) · [SHA-256](docs/B108-B117_download.sha256)
 

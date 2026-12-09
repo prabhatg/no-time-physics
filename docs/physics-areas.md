@@ -1,5 +1,11 @@
 # Physics areas, measurements and supplied laws
 
+## B122 · From a calibrated kick to gravity inside a sealed calorimeter
+
+At equal work of 0.32 E0 per opposed receiver (0.001024 gravitating energy units per pair), changing the partition from field-rich to heat-rich moves the central redshift from -9.728e-06 to -1.3312e-05. The rod changes by 7.3727992e-06 L0 in both cases. R times the half-radius acceleration difference predicts the paired redshift difference at the registered 2×10⁻⁹ target. Maximum sealed-source exterior load response is 3.47e-18.
+
+The 3+1, −+++ static spherical metric in areal coordinates, linearized Einstein constraint and hydrostatic lapse, a flat asymptotic time standard, c=1, G=0.024, units L0,t0,E0 with the gravitational speed conversion stipulated, reciprocity, an isotropic photon gas and a dilute monatomic gas equation of state are supplied. A coordinate-pinned mirror and quasi-static shell are supported. Stress maintaining self gravity, gravitational binding energy and geometric backreaction change the metric at O(G²) and lie beyond the retained order. The kick is nonrelativistic in the source apparatus. Its conversion into relativistic gravity units prescribes an additional energy scale. These stationary comparisons assume the preparation has equilibrated. [Results and evidence levels](B122.md)
+
 ## B121 · Gauge representation transfer and weak flavor clocks across energy
 
 The four-character gauge model missed 5 sextet fixtures at 0.01. Rescaling all matter phases with inverse energy missed 12 appearance fixtures; holding the antiparticle potential sign fixed missed 16 signed contrasts.

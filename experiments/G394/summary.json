@@ -1,0 +1,9 @@
+{
+  "finding": "Evaluator readings span -1.7447535e-05 to 0 L0/t0^2. At the frozen 2e-09 L0/t0^2 threshold the candidate passes 9/9 cases and the rival 2/9. The largest absolute candidate residual is 1.0842022e-19 L0/t0^2. The largest absolute rival residual is 1.0856244e-05 L0/t0^2 on light (predicted -6.5912909e-06, observed -1.7447535e-05). Maximum coarse-to-fine change is 0 L0/t0^2.",
+  "passed": 9,
+  "cases": 9,
+  "rival_passed": 2,
+  "worst": 1.0842021724855044e-19,
+  "alt": 1.0856243767313036e-05,
+  "refinement": 0.0
+}
