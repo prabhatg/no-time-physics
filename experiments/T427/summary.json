@@ -1,0 +1,28 @@
+{
+  "candidate_max": 5.04612907015e-10,
+  "candidate_pass": 8,
+  "counts": {
+    "exhausted register": 1,
+    "missed physical rendezvous": 1,
+    "missed relay": 1,
+    "returned": 9
+  },
+  "heldout": 8,
+  "id": "T427",
+  "issued": 12,
+  "rival_max": 1.03504104937,
+  "rival_pass": 0,
+  "title": "A retained detector tag changes a returned material fringe",
+  "tolerance": 0.0002,
+  "unit": "difference in signed y",
+  "witness": {
+    "candidate": "1.035041049739936",
+    "measured": "1.03504104937",
+    "rival": "0",
+    "rival_error": "-1.03504104937",
+    "role": "holdout",
+    "signed_error": "3.7109004758e-10",
+    "status": "returned",
+    "trial": "c04"
+  }
+}

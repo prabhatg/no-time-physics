@@ -1,0 +1,28 @@
+{
+  "candidate_max": 5.86301174277e-10,
+  "candidate_pass": 8,
+  "counts": {
+    "exhausted register": 1,
+    "missed physical rendezvous": 1,
+    "missed relay": 1,
+    "returned": 9
+  },
+  "heldout": 8,
+  "id": "T426",
+  "issued": 12,
+  "rival_max": 1.02296236129,
+  "rival_pass": 0,
+  "title": "Mechanically triggered spin echo on a recoiling carrier",
+  "tolerance": 0.0002,
+  "unit": "signed Ramsey y",
+  "witness": {
+    "candidate": "0.9990916437000833",
+    "measured": "0.999091643671",
+    "rival": "-0.02387071761985799",
+    "rival_error": "-1.02296236129",
+    "role": "holdout",
+    "signed_error": "2.88562507222e-11",
+    "status": "returned",
+    "trial": "c01"
+  }
+}

@@ -1,4 +1,4 @@
-# Physics areas through B159
+# Physics areas through B160
 
 Each linked study identifies the event rule, arguments available to the instrument, signed results and physical assumptions.
 
@@ -10,5 +10,8 @@ Each linked study identifies the event rule, arguments available to the instrume
 | [B159](B159.md) | Mechanics and emergent time | At the local home pad, an end-speed model missed the two-clock rate gap by 0.00035035449; a contact-order pair separated by only 0.00004495. | Rest-matched finite packets; stiffnesses and two finite actuator masses. | Newtonian moving contacts; externally locked positive-band clock; scheduled approach rails. | Universal end-speed transfer fails on five of eight returned settings; the order pair alone remains unresolved at 0.0002. |
 | [B159](B159.md) | Relativistic optics | At the home gate the last-echo age was 0.55262735 vs 2.25004193 for a kink with equal end speeds. | Beam speed and prescribed mirror gap. | Null propagation and a mechanically driven lab-gap boundary. | End-speed history fails the gate-age observable. |
 | [B159](B159.md) | Mechanics and material distance | Positive actuator work reached 0.18 while net work vanished; the freely ringing ruler reached 3.61914570 marks. | Separate stiffness, actuator masses, tip rest span and proof mass. | Hooke contact, ideal energy recorder, linear driven ruler. | Net work and static endpoint equilibrium each omit a retained record. |
+| [B160](B160.md) | Quantum matter and time | Mechanically signaled echo gave +0.99909164 vs −0.02387072 for the global midpoint trigger. | Two rest rates, impulse-to-angle gains and common analyzer. | Assigned two-level Hamiltonian, instantaneous pulses, proper-phase conversion and prescribed mechanical worldline. | End-point phase and halfway schedule each fail. Global evolution parameter still supplied. |
+| [B160](B160.md) | Quantum measurement | Retaining a two-state contact tag changed a signed quadrature by up to 1.03504105. | Meter rotation from the first measured impulse. | Two-level auxiliary, coherent amplitudes and unobserved-register trace. | An inert recorder fails at nonzero exposure. |
+| [B160](B160.md) | Material mechanics and electromagnetism | A three-mass ruler spanned 4.33651020; the coil retained up to 0.334883950 magnetic energy units. | Marked ruler, stiffness matrix and inductance/capacitance. | Linear normal modes, ideal impulse pickup and no damping. | Rigid-span and static charge-only predictions fail. |
 
 [B138–B157 synthesis](B138-B157-synthesis.md) · [Previous evidence](evidence_B157.md) · [Previous sector results](physics-areas_B157.md)

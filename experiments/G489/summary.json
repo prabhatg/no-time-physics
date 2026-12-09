@@ -1,0 +1,28 @@
+{
+  "candidate_max": 2.79667289327e-10,
+  "candidate_pass": 8,
+  "counts": {
+    "exhausted register": 1,
+    "missed physical rendezvous": 1,
+    "missed relay": 1,
+    "returned": 9
+  },
+  "heldout": 8,
+  "id": "G489",
+  "issued": 12,
+  "rival_max": 0.334883949874,
+  "rival_pass": 0,
+  "title": "Magnetic energy of a release-triggered RLC pickup in the lossless limit",
+  "tolerance": 0.0002,
+  "unit": "inductive energy units",
+  "witness": {
+    "candidate": "0.3348839499069933",
+    "measured": "0.334883949874",
+    "rival": "0",
+    "rival_error": "-0.334883949874",
+    "role": "holdout",
+    "signed_error": "3.3039571079e-11",
+    "status": "returned",
+    "trial": "c07"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "candidate_max": 6.34246988263e-10,
+  "candidate_pass": 8,
+  "counts": {
+    "exhausted register": 1,
+    "missed physical rendezvous": 1,
+    "missed relay": 1,
+    "returned": 9
+  },
+  "heldout": 8,
+  "id": "T425",
+  "issued": 12,
+  "rival_max": 0.398201446221,
+  "rival_pass": 0,
+  "title": "Noncommuting release gates on two traveling spin clocks",
+  "tolerance": 0.0002,
+  "unit": "signed difference of Ramsey y",
+  "witness": {
+    "candidate": "1.508181367012166",
+    "measured": "1.50818136728",
+    "rival": "1.906382813504333",
+    "rival_error": "0.398201446221",
+    "role": "holdout",
+    "signed_error": "-2.71060285328e-10",
+    "status": "returned",
+    "trial": "c05"
+  }
+}

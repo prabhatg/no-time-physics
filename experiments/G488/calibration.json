@@ -1,0 +1,50 @@
+{
+  "carrier_mass": 1,
+  "actuator_masses": [
+    3,
+    5
+  ],
+  "contact_K": [
+    2.8,
+    5.2
+  ],
+  "force_equals_K_times_compression": true,
+  "reference_rates_rad": [
+    0.25,
+    0.8
+  ],
+  "ruler_K": 2.0,
+  "ruler_mass": 1,
+  "mark_span": 3,
+  "ray_c": 1,
+  "ray_lab_gap": 1.0,
+  "local_reunion_x": 0,
+  "spin_rates": [
+    0.25,
+    0.8
+  ],
+  "signed_impulse_gain": [
+    0.8,
+    1.45
+  ],
+  "meter_angle_per_impulse": 2.3,
+  "marked_trimer_K": [
+    [
+      2,
+      -1,
+      0
+    ],
+    [
+      -1,
+      2,
+      -1
+    ],
+    [
+      0,
+      -1,
+      2
+    ]
+  ],
+  "circuit_C": 1.0,
+  "circuit_L": 1.7
+}
