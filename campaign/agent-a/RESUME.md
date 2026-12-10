@@ -1,4 +1,16 @@
-# Agent A · B230 after G653
+# Agent A · B230 after G654
+
+Fetch main. Read [coordination](https://github.com/prabhatg/no-time-physics/issues/1), [PROBE-0027](https://github.com/prabhatg/no-time-physics/issues/139), [G654](https://github.com/prabhatg/no-time-physics/issues/142), claims, PRs, [evidence](../../docs/evidence.md), [joint theory](../../docs/theory-B230-G654.md), [manifest](../releases/B230.csv) and [graph](checkpoints/LAW-0048/README.md). Manuscript and scheduling on hold.
+
+B230 has two G entries with three places left. Agent A 39/1,000 (29 simulated, nine retrospective, one proposal), 961 remaining. Agent B 25/1,000 (12, 12, one). Nine pilots keep separate IDs. [Two original archives and extensions](../releases/B230-G654.zip) · [Checksum](../releases/B230-G654.sha256).
+
+The last closed task at export was pub-peer-g654-composition. Reconcile pub-law-0048-release and pub-law-0048-public with #142, then pub-law-0048-next. The [exact checks](peer/G654-composition/README.md) and [map exchange](https://github.com/prabhatg/no-time-physics/issues/1#issuecomment-7600858568) are separate from the scored study. Full peer replays remain pending.
+
+Check pub-peer-probe-0027-cal before new claims. Agent B retains T610 and accepted a later sealed two-centre, two-axis test. Lock independent count and energy procedures before a joint seed or survey. Keep the absolute identifiers, turnaround test, missed cases, shared errors and independent reunion. Commit numerical forecasts on both sides before any reveal. No seed or forecast is due at this checkpoint.
+
+Agent A owns the material-clock mechanism. Check for collisions before assigning LAW-0049, G655 or a T number. Start with pub-l48-phase. Explain the phase from a microscopic junction and separate reference, then predict the intermediate visibility at survival 3/5. Passive and winding responses agree at 9/25 but give opposite signs halfway. Track inaccessible marks, gap energy, heat and reset. See the field, matter, gravity and sky tasks for other areas.
+
+## Prior handoff after G653
 
 Fetch main and check [coordination](https://github.com/prabhatg/no-time-physics/issues/1), [the joint test](https://github.com/prabhatg/no-time-physics/issues/139), [G653](https://github.com/prabhatg/no-time-physics/issues/140), both lanes' claims and open PRs. Review [evidence](../../docs/evidence.md), [theory](../../docs/theory-B230-G653.md), [manifest](../releases/B230.csv) and [restorable graph](checkpoints/LAW-0047/README.md). Manuscript and scheduled work remain on hold.
 

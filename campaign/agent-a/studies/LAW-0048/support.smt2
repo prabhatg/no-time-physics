@@ -1,0 +1,73 @@
+; LAW-0048. Real-valued identities, independent of rounding and apparatus.
+(set-logic QF_NRA)
+(define-fun sq ((x Real)) Real (* x x))
+(define-fun Q ((x Real)) Real (- (* 2 (sq x)) 1))
+(declare-const d Real)
+(declare-const c Real)
+; 1. Clearing positive denominators gives C(d^2) = 2 C(d)^2 - 1.
+(push)
+(assert (> d 0))
+(assert (= (* 2 d c) (+ (sq d) 1)))
+(assert (distinct (* 2 (sq d) (Q c)) (+ (sq (sq d)) 1)))
+(check-sat)
+(pop)
+
+(declare-const a Real)
+(declare-const b Real)
+(declare-const z Real)
+(define-fun plus () Real (+ (* a b) z))
+(define-fun minus () Real (- (* a b) z))
+(define-fun R2 () Real (- (/ (+ (Q plus) (Q minus)) 2) (* (Q a) (Q b))))
+(define-fun transverse () Real (- (* (- (sq a) 1) (- (sq b) 1)) (sq z)))
+; 2. Linear response.
+(push)
+(assert (distinct (/ (+ plus minus) 2) (* a b)))
+(check-sat)
+(pop)
+; 3. Squared response identity.
+(push)
+(assert (distinct R2 (* (- 2) transverse)))
+(check-sat)
+(pop)
+; 4. Strictly negative squared residual away from collinearity.
+(push)
+(assert (> transverse 0))
+(assert (>= R2 0))
+(check-sat)
+(pop)
+; 5. Collinear degeneracy even for nonzero axial motions.
+(push)
+(assert (and (> a 1) (> b 1) (= transverse 0) (= R2 0)))
+(assert (= a (/ 5 4)))
+(assert (= b (/ 5 4)))
+(assert (= z (/ 9 16)))
+(check-sat)
+(pop)
+
+; 6. Two distinct perpendicular relationships. The second set of
+; slopes is larger on every edge, including the antipodal pair.
+(define-fun C ((q Real)) Real (/ (+ q (/ 1 q)) 2))
+(define-fun x () Real (/ 17 11))
+(define-fun y () Real (/ 15 8))
+(define-fun h () Real (/ 24 11))
+(define-fun X () Real (/ 11 3))
+(define-fun Y () Real 4)
+(define-fun H () Real (/ 33 4))
+(push)
+(assert (not (and (= (C h) (* (C x) (C y))) (= (C H) (* (C X) (C Y)))
+                  (> X x) (> Y y) (> H h) (> (sq X) (sq x)))))
+(check-sat)
+(pop)
+; 7. Exact right-angle square-law residual.
+(push)
+(assert (distinct (- (C (sq h)) (* (C (sq x)) (C (sq y)))) (/ (- 1270129) 6993800)))
+(check-sat)
+(pop)
+; 8. A sign flip on a nonzero real two-quantum amplitude changes
+; signed coherence but preserves its squared magnitude.
+(declare-const t Real)
+(push)
+(assert (distinct t 0))
+(assert (or (distinct (sq (- (sq t))) (sq (sq t))) (= (- (sq t)) (sq t))))
+(check-sat)
+(pop)
