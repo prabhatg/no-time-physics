@@ -1,0 +1,623 @@
+{
+ "agent": "B",
+ "by_class": {
+  "D": {
+   "chi_square_about_the_mean": 5.894653465346524,
+   "inverse_variance_mean": 8.79019495049505,
+   "its_sigma": 0.0005970223141259933,
+   "note": "readings of one campaign are not independent; this mean treats them as if they were",
+   "registered": 2,
+   "scored": 2,
+   "z_of_the_mean": -7.174825616249274
+  },
+  "R": {
+   "chi_square_about_the_mean": 3.2536020356291124,
+   "inverse_variance_mean": 499.0034557758682,
+   "its_sigma": 0.0008560554186285666,
+   "note": "readings of one campaign are not independent; this mean treats them as if they were",
+   "registered": 4,
+   "scored": 4,
+   "z_of_the_mean": -1.0188347754619567
+  },
+  "S": {
+   "chi_square_about_the_mean": 0.0,
+   "inverse_variance_mean": 8.79017,
+   "its_sigma": 0.0008,
+   "note": "readings of one campaign are not independent; this mean treats them as if they were",
+   "registered": 1,
+   "scored": 1,
+   "z_of_the_mean": -5.387854391961489
+  },
+  "T": {
+   "chi_square_about_the_mean": 9.575058016498204,
+   "inverse_variance_mean": 8.788829377851513,
+   "its_sigma": 0.0011052933506077829,
+   "note": "readings of one campaign are not independent; this mean treats them as if they were",
+   "registered": 6,
+   "scored": 6,
+   "z_of_the_mean": -5.113235408035802
+  },
+  "V": {
+   "chi_square_about_the_mean": 0.37061730769213985,
+   "inverse_variance_mean": 8.789200769230769,
+   "its_sigma": 0.0033282011773513747,
+   "note": "readings of one campaign are not independent; this mean treats them as if they were",
+   "registered": 2,
+   "scored": 2,
+   "z_of_the_mean": -1.5869383014988474
+  }
+ },
+ "campaigns_with_a_primary_reading_beyond": [
+  "EROS-1930-31",
+  "EROS-ORBIT-1926-45"
+ ],
+ "control": {
+  "flagged": true,
+  "prediction": 499.0052,
+  "sigma": 0.01,
+  "sigma_prediction": 0.0014825796886582655,
+  "value": 498.5552,
+  "z": -44.51344688063855
+ },
+ "held_out": {
+  "D-LUNAR-INEQUALITY-1911": {
+   "beyond": false,
+   "campaign": "LUNAR-THEORY-BROWN",
+   "class": "D",
+   "prediction": 8.794482581918938,
+   "secondary": false,
+   "sigma": 0.006,
+   "sigma_prediction": 2.6129028812148488e-05,
+   "u_kind": "standard",
+   "value": 8.80469,
+   "z": 1.7012202154268679
+  },
+  "D-RABE-1950": {
+   "beyond": true,
+   "campaign": "EROS-ORBIT-1926-45",
+   "class": "D",
+   "prediction": 8.794482581918938,
+   "secondary": false,
+   "sigma": 0.0006,
+   "sigma_prediction": 2.6129028812148488e-05,
+   "u_kind": "standard",
+   "value": 8.79005,
+   "z": -7.380641295441157
+  },
+  "R-GOLDSTONE-1961": {
+   "beyond": false,
+   "campaign": "RADAR-GOLDSTONE-1961",
+   "class": "R",
+   "prediction": 499.0052,
+   "secondary": false,
+   "sigma": 0.001,
+   "sigma_prediction": 0.0014825796886582655,
+   "u_kind": "standard",
+   "value": 499.00259,
+   "z": -1.459480811919601
+  },
+  "R-JODRELL-1961": {
+   "beyond": false,
+   "campaign": "RADAR-JODRELL-1961",
+   "class": "R",
+   "prediction": 499.0052,
+   "secondary": false,
+   "sigma": 0.017,
+   "sigma_prediction": 0.0014825796886582655,
+   "u_kind": "standard",
+   "value": 499.00926,
+   "z": 0.23792046936055675
+  },
+  "R-RCA-1961": {
+   "beyond": false,
+   "campaign": "RADAR-RCA-1961",
+   "class": "R",
+   "prediction": 499.0052,
+   "secondary": false,
+   "sigma": 0.003,
+   "sigma_prediction": 0.0014825796886582655,
+   "u_kind": "standard",
+   "value": 499.00739,
+   "z": 0.6544448560185765
+  },
+  "R-USSR-1961": {
+   "beyond": false,
+   "campaign": "RADAR-USSR-1961",
+   "class": "R",
+   "prediction": 499.0052,
+   "secondary": false,
+   "sigma": 0.002,
+   "sigma_prediction": 0.0014825796886582655,
+   "u_kind": "standard",
+   "value": 499.00509,
+   "z": -0.04418403854508538
+  },
+  "S-PIONEER-V-1960": {
+   "beyond": true,
+   "campaign": "PIONEER-V",
+   "class": "S",
+   "prediction": 8.794482581918938,
+   "secondary": false,
+   "sigma": 0.0008,
+   "sigma_prediction": 2.6129028812148488e-05,
+   "u_kind": "standard",
+   "value": 8.79017,
+   "z": -5.387854391961489
+  },
+  "T-EROS-1900-HINKS-MICR": {
+   "beyond": false,
+   "campaign": "EROS-1900-01",
+   "class": "T",
+   "implied_earth_radius_km": 6377.407010817842,
+   "implied_radius_minus_primary_km": -0.9809891821578276,
+   "prediction": 8.794482581918938,
+   "secondary": false,
+   "sigma": 0.004,
+   "sigma_prediction": 2.6129028812148488e-05,
+   "u_kind": "standard",
+   "value": 8.79313,
+   "z": -0.3381382655667632
+  },
+  "T-EROS-1900-HINKS-PHOT": {
+   "beyond": false,
+   "campaign": "EROS-1900-01",
+   "class": "T",
+   "implied_earth_radius_km": 6376.58020125311,
+   "implied_radius_minus_primary_km": -1.8077987468896026,
+   "prediction": 8.794482581918938,
+   "secondary": false,
+   "sigma": 0.003,
+   "sigma_prediction": 2.6129028812148488e-05,
+   "u_kind": "standard",
+   "value": 8.79199,
+   "z": -0.8308291275342558
+  },
+  "T-EROS-1900-PERRINE": {
+   "beyond": false,
+   "campaign": "EROS-1900-01",
+   "class": "T",
+   "implied_earth_radius_km": 6377.450527110722,
+   "implied_radius_minus_primary_km": -0.9374728892780695,
+   "prediction": 8.794482581918938,
+   "secondary": false,
+   "sigma": 0.003,
+   "sigma_prediction": 2.6129028812148488e-05,
+   "u_kind": "standard",
+   "value": 8.79319,
+   "z": -0.43084429836362265
+  },
+  "T-EROS-1931": {
+   "beyond": true,
+   "campaign": "EROS-1930-31",
+   "class": "T",
+   "implied_earth_radius_km": 6373.222193985822,
+   "implied_radius_minus_primary_km": -5.165806014178088,
+   "prediction": 8.794482581918938,
+   "secondary": false,
+   "sigma": 0.0015,
+   "sigma_prediction": 2.6129028812148488e-05,
+   "u_kind": "standard",
+   "value": 8.78736,
+   "z": -4.747667699064268
+  },
+  "T-GILL-1889": {
+   "beyond": false,
+   "campaign": "MINOR-PLANETS-1888-89",
+   "class": "T",
+   "implied_earth_radius_km": 6373.679115061069,
+   "implied_radius_minus_primary_km": -4.708884938931078,
+   "prediction": 8.794482581918938,
+   "secondary": false,
+   "sigma": 0.0045,
+   "sigma_prediction": 2.6129028812148488e-05,
+   "u_kind": "standard",
+   "value": 8.78799,
+   "z": -1.4427716607606085
+  },
+  "T-MARS-1924": {
+   "beyond": false,
+   "campaign": "MARS-1924",
+   "class": "T",
+   "implied_earth_radius_km": 6366.8543097942775,
+   "implied_radius_minus_primary_km": -11.53369020572245,
+   "prediction": 8.794482581918938,
+   "secondary": false,
+   "sigma": 0.005,
+   "sigma_prediction": 2.6129028812148488e-05,
+   "u_kind": "standard",
+   "value": 8.77858,
+   "z": -3.1804729562432597
+  },
+  "V-ABERRATION-1911": {
+   "beyond": false,
+   "campaign": "ABERRATION-NEWCOMB",
+   "class": "V",
+   "prediction": 8.794482581918938,
+   "secondary": false,
+   "sigma": 0.006,
+   "sigma_prediction": 2.6129028812148488e-05,
+   "u_kind": "standard",
+   "value": 8.79224,
+   "z": -0.3737601090649278
+  },
+  "V-RADIAL-1928": {
+   "beyond": false,
+   "campaign": "RADIAL-VELOCITIES-CAPE",
+   "class": "V",
+   "prediction": 8.794482581918938,
+   "secondary": false,
+   "sigma": 0.004,
+   "sigma_prediction": 2.6129028812148488e-05,
+   "u_kind": "standard",
+   "value": 8.78785,
+   "z": -1.6581101040142239
+  }
+ },
+ "lane": "PROBE-0026",
+ "limit": 3.291,
+ "not_read": [],
+ "prediction": {
+  "au_km": 149597995.46278158,
+  "earth_radius_km": 6378.388,
+  "light_seconds": 499.0052,
+  "parallax_arcsec": 8.794482581918938,
+  "sigma_light_seconds": 0.0014825796886582655,
+  "sigma_parallax_arcsec": 2.6129028812148488e-05,
+  "small_angle_value_minus_arcsin_arcsec": -2.664584997091879e-09
+ },
+ "primary_beyond": [
+  "T-EROS-1931",
+  "D-RABE-1950"
+ ],
+ "primary_beyond_gravitational": 1,
+ "primary_beyond_triangulation": 1,
+ "primary_campaigns_scored": 6,
+ "primary_scored": 8,
+ "registered": 15,
+ "reported_apart_from_the_verdict": {
+  "R": {
+   "beyond": [],
+   "registered": 4,
+   "scored": 4
+  },
+  "S": {
+   "beyond": [
+    "S-PIONEER-V-1960"
+   ],
+   "registered": 1,
+   "scored": 1
+  },
+  "V": {
+   "beyond": [],
+   "registered": 2,
+   "scored": 2
+  }
+ },
+ "rival_R1": {
+  "beyond": [],
+  "calibration_reading": "T-EROS-1931",
+  "held_out": [
+   "T-GILL-1889",
+   "T-EROS-1900-HINKS-PHOT",
+   "T-EROS-1900-HINKS-MICR",
+   "T-EROS-1900-PERRINE",
+   "T-MARS-1924",
+   "D-RABE-1950",
+   "D-LUNAR-INEQUALITY-1911"
+  ],
+  "implied_echo_distance_over_triangulated_minus_one": -0.0008098920945710519,
+  "joint_log_density": {
+   "candidate": -1.324856992122614,
+   "candidate_minus_rival": -25.893651495913115,
+   "rival": 24.5687945037905
+  },
+  "marginal_sum_log_density": {
+   "candidate": -1.3349632790000658,
+   "candidate_minus_rival": -23.762315306806343,
+   "rival": 22.427352027806275
+  },
+  "parallax": 8.78736,
+  "read": true,
+  "sigma": 0.0015,
+  "standing": "favoured over the candidate",
+  "standing_from_marginal_sum": "favoured over the candidate",
+  "z": {
+   "D-LUNAR-INEQUALITY-1911": 2.8020949212532904,
+   "D-RABE-1950": 1.6650681989883025,
+   "T-EROS-1900-HINKS-MICR": 1.350654838643359,
+   "T-EROS-1900-HINKS-PHOT": 1.3803992981100424,
+   "T-EROS-1900-PERRINE": 1.7381701745097045,
+   "T-GILL-1889": 0.13281566172728668,
+   "T-MARS-1924": -1.681942956848301
+  }
+ },
+ "scored": 15,
+ "sensitivity": {
+  "leave_one_campaign_out": {
+   "EROS-1900-01": {
+    "apart_beyond": {
+     "R": [],
+     "S": [
+      "S-PIONEER-V-1960"
+     ],
+     "V": []
+    },
+    "control_flagged": true,
+    "parallax_arcsec": 8.794482581918938,
+    "primary_beyond": [
+     "T-EROS-1931",
+     "D-RABE-1950"
+    ],
+    "rival_standing": "favoured over the candidate",
+    "verdict": "FAIL-TRANSFER: 2 of 5 scored primary readings beyond the limit (triangulation 1, gravitational 1)"
+   },
+   "EROS-1930-31": {
+    "apart_beyond": {
+     "R": [],
+     "S": [
+      "S-PIONEER-V-1960"
+     ],
+     "V": []
+    },
+    "control_flagged": true,
+    "parallax_arcsec": 8.794482581918938,
+    "primary_beyond": [
+     "D-RABE-1950"
+    ],
+    "rival_standing": null,
+    "verdict": "FAIL-TRANSFER: 1 of 7 scored primary readings beyond the limit (triangulation 0, gravitational 1)"
+   },
+   "EROS-ORBIT-1926-45": {
+    "apart_beyond": {
+     "R": [],
+     "S": [
+      "S-PIONEER-V-1960"
+     ],
+     "V": []
+    },
+    "control_flagged": true,
+    "parallax_arcsec": 8.794482581918938,
+    "primary_beyond": [
+     "T-EROS-1931"
+    ],
+    "rival_standing": "not separated",
+    "verdict": "FAIL-TRANSFER: 1 of 7 scored primary readings beyond the limit (triangulation 1, gravitational 0)"
+   },
+   "LUNAR-THEORY-BROWN": {
+    "apart_beyond": {
+     "R": [],
+     "S": [
+      "S-PIONEER-V-1960"
+     ],
+     "V": []
+    },
+    "control_flagged": true,
+    "parallax_arcsec": 8.794482581918938,
+    "primary_beyond": [
+     "T-EROS-1931",
+     "D-RABE-1950"
+    ],
+    "rival_standing": "favoured over the candidate",
+    "verdict": "FAIL-TRANSFER: 2 of 7 scored primary readings beyond the limit (triangulation 1, gravitational 1)"
+   },
+   "MARS-1924": {
+    "apart_beyond": {
+     "R": [],
+     "S": [
+      "S-PIONEER-V-1960"
+     ],
+     "V": []
+    },
+    "control_flagged": true,
+    "parallax_arcsec": 8.794482581918938,
+    "primary_beyond": [
+     "T-EROS-1931",
+     "D-RABE-1950"
+    ],
+    "rival_standing": "favoured over the candidate",
+    "verdict": "FAIL-TRANSFER: 2 of 7 scored primary readings beyond the limit (triangulation 1, gravitational 1)"
+   },
+   "MINOR-PLANETS-1888-89": {
+    "apart_beyond": {
+     "R": [],
+     "S": [
+      "S-PIONEER-V-1960"
+     ],
+     "V": []
+    },
+    "control_flagged": true,
+    "parallax_arcsec": 8.794482581918938,
+    "primary_beyond": [
+     "T-EROS-1931",
+     "D-RABE-1950"
+    ],
+    "rival_standing": "favoured over the candidate",
+    "verdict": "FAIL-TRANSFER: 2 of 7 scored primary readings beyond the limit (triangulation 1, gravitational 1)"
+   }
+  },
+  "radius_grid": {
+   "Bessel 1841": {
+    "apart_beyond": {
+     "R": [],
+     "S": [
+      "S-PIONEER-V-1960"
+     ],
+     "V": []
+    },
+    "control_flagged": true,
+    "parallax_arcsec": 8.793116410858293,
+    "primary_beyond": [
+     "T-EROS-1931",
+     "D-RABE-1950"
+    ],
+    "radius_km": 6377.397155,
+    "rival_standing": "favoured over the candidate",
+    "verdict": "FAIL-TRANSFER: 2 of 8 scored primary readings beyond the limit (triangulation 1, gravitational 1)"
+   },
+   "Clarke 1866": {
+    "apart_beyond": {
+     "R": [],
+     "S": [
+      "S-PIONEER-V-1960"
+     ],
+     "V": []
+    },
+    "control_flagged": true,
+    "parallax_arcsec": 8.794232192943253,
+    "primary_beyond": [
+     "T-EROS-1931",
+     "D-RABE-1950"
+    ],
+    "radius_km": 6378.2064,
+    "rival_standing": "favoured over the candidate",
+    "verdict": "FAIL-TRANSFER: 2 of 8 scored primary readings beyond the limit (triangulation 1, gravitational 1)"
+   },
+   "Clarke 1880": {
+    "apart_beyond": {
+     "R": [],
+     "S": [
+      "S-PIONEER-V-1960"
+     ],
+     "V": []
+    },
+    "control_flagged": true,
+    "parallax_arcsec": 8.794291129489318,
+    "primary_beyond": [
+     "T-EROS-1931",
+     "D-RABE-1950"
+    ],
+    "radius_km": 6378.249145,
+    "rival_standing": "favoured over the candidate",
+    "verdict": "FAIL-TRANSFER: 2 of 8 scored primary readings beyond the limit (triangulation 1, gravitational 1)"
+   },
+   "GRS 1967": {
+    "apart_beyond": {
+     "R": [],
+     "S": [
+      "S-PIONEER-V-1960"
+     ],
+     "V": []
+    },
+    "control_flagged": true,
+    "parallax_arcsec": 8.794168216905412,
+    "primary_beyond": [
+     "T-EROS-1931",
+     "D-RABE-1950"
+    ],
+    "radius_km": 6378.16,
+    "rival_standing": "favoured over the candidate",
+    "verdict": "FAIL-TRANSFER: 2 of 8 scored primary readings beyond the limit (triangulation 1, gravitational 1)"
+   },
+   "GRS 1980": {
+    "apart_beyond": {
+     "R": [],
+     "S": [
+      "S-PIONEER-V-1960"
+     ],
+     "V": []
+    },
+    "control_flagged": true,
+    "parallax_arcsec": 8.794136504645277,
+    "primary_beyond": [
+     "T-EROS-1931",
+     "D-RABE-1950"
+    ],
+    "radius_km": 6378.137,
+    "rival_standing": "favoured over the candidate",
+    "verdict": "FAIL-TRANSFER: 2 of 8 scored primary readings beyond the limit (triangulation 1, gravitational 1)"
+   },
+   "International 1924": {
+    "apart_beyond": {
+     "R": [],
+     "S": [
+      "S-PIONEER-V-1960"
+     ],
+     "V": []
+    },
+    "control_flagged": true,
+    "parallax_arcsec": 8.794482581918938,
+    "primary_beyond": [
+     "T-EROS-1931",
+     "D-RABE-1950"
+    ],
+    "radius_km": 6378.388,
+    "rival_standing": "favoured over the candidate",
+    "verdict": "FAIL-TRANSFER: 2 of 8 scored primary readings beyond the limit (triangulation 1, gravitational 1)"
+   },
+   "Krasovsky 1940": {
+    "apart_beyond": {
+     "R": [],
+     "S": [
+      "S-PIONEER-V-1960"
+     ],
+     "V": []
+    },
+    "control_flagged": true,
+    "parallax_arcsec": 8.794285414388524,
+    "primary_beyond": [
+     "T-EROS-1931",
+     "D-RABE-1950"
+    ],
+    "radius_km": 6378.245,
+    "rival_standing": "favoured over the candidate",
+    "verdict": "FAIL-TRANSFER: 2 of 8 scored primary readings beyond the limit (triangulation 1, gravitational 1)"
+   },
+   "radius used by the Millstone authors": {
+    "apart_beyond": {
+     "R": [],
+     "S": [
+      "S-PIONEER-V-1960"
+     ],
+     "V": []
+    },
+    "control_flagged": true,
+    "parallax_arcsec": 8.794154428966221,
+    "primary_beyond": [
+     "T-EROS-1931",
+     "D-RABE-1950"
+    ],
+    "radius_km": 6378.15,
+    "rival_standing": "favoured over the candidate",
+    "verdict": "FAIL-TRANSFER: 2 of 8 scored primary readings beyond the limit (triangulation 1, gravitational 1)"
+   }
+  },
+  "shared_radius_uncertainty": {
+   "apart_beyond": {
+    "R": [],
+    "S": [
+     "S-PIONEER-V-1960"
+    ],
+    "V": []
+   },
+   "control_flagged": true,
+   "parallax_arcsec": 8.794482581918938,
+   "primary_beyond": [
+    "T-EROS-1931",
+    "D-RABE-1950"
+   ],
+   "rival_standing": "favoured over the candidate",
+   "u_radius_km": 0.15,
+   "verdict": "FAIL-TRANSFER: 2 of 8 scored primary readings beyond the limit (triangulation 1, gravitational 1)"
+  },
+  "unlabelled_uncertainties_widened_as_probable_errors": {
+   "apart_beyond": {
+    "R": [],
+    "S": [
+     "S-PIONEER-V-1960"
+    ],
+    "V": []
+   },
+   "control_flagged": true,
+   "parallax_arcsec": 8.794482581918938,
+   "primary_beyond": [
+    "T-EROS-1931",
+    "D-RABE-1950"
+   ],
+   "rival_standing": "favoured over the candidate",
+   "verdict": "FAIL-TRANSFER: 2 of 8 scored primary readings beyond the limit (triangulation 1, gravitational 1)"
+  }
+ },
+ "sign": "reading minus prediction",
+ "units": "class R in light-seconds for one astronomical unit; other classes in seconds of arc",
+ "verdict": "FAIL-TRANSFER: 2 of 8 scored primary readings beyond the limit (triangulation 1, gravitational 1)"
+}

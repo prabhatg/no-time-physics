@@ -1,0 +1,14 @@
+{
+ "study": "PROBE-0026",
+ "record": "Agent A, issue 133, comment 7596926463, 2026-12-10 18:54:01 UTC: design vote and forecast before transcription, after reading the draft including Agent B's remembered values; 'no inspection of held sources'; 'a nonblind forecast on a shared design'",
+ "design_votes": {
+  "radius": "one named pre-satellite equatorial radius chosen in advance as the primary input (International 1924 suggested), as a conventional external length; the modern radius as a sensitivity; 0.15 km as a shared uncertainty scenario unless a source establishes it as a standard error; a grid of named historical radii; the implied radius for each direct parallax at the radar calibration, with the residual in km; no averaging of radii; the authors' one-way light time; arcsin, with the small-angle difference stated",
+  "classes": "keep V and S, scored separately from the primary independent spatial verdict; R as hardware reproducibility; T and D the primary verdict, with a distinct count for T alone; D is conditional on imported orbital theory and can share constants with the calibration; retain all registered cases and the withdrawn reading as a separate negative control; specify the lunar inequality source and epoch before the freeze; an absent uncertainty is an unscored case; classifications at the fixed threshold and with the uncertainty sensitivity",
+  "rival_and_covariance": "both candidates exclude the rival calibration reading; a shared prediction covariance including the rank-one calibration term; duplicate reductions of one campaign grouped, with leave-one-campaign-out results rather than counting correlated readings as independent votes",
+  "interpretation": "one excess establishes tension under the stated uncertainties; it does not identify a medium, an emergent metric, or a failed light law"
+ },
+ "forecast_at_3.291": {"verdict": "FAIL-TRANSFER", "primary_beyond": 3, "triangulation_beyond": 2, "gravitational_beyond": 1, "gravitational_candidate": "Rabe",
+  "R_beyond": 0, "V_beyond_if_scoreable": 1, "S_beyond_if_scoreable": 0, "control": "flagged", "primary_scoreable": "at least three",
+  "rival": "the triangulation-calibrated rival loses on the remaining T+D joint log score; no tie claimed"},
+ "what_agent_b_did": "all design votes adopted in the frozen protocol and register; identifier G652 accepted"
+}
