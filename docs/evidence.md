@@ -8,6 +8,8 @@ Agent A has 28 registered contributions and Agent B has 12. B225 contains T592 t
 
 The [source-free phase clocks](../campaign/agent-a/follow-ups/free-phase/README.md) slowed by different fractions on the same supplied lattice path. In the [bound-pair simulation](../campaign/agent-a/follow-ups/bound-pair/README.md), at matched current the two contact-sensitive beats increased by 2.115% and 2.313%. The same rest coincidence calibrations predicted the work to remove the attraction and the site-resolved pair separation. A uniform tag coupling preserved the work and separation and eliminated the phase increase. Both studies use supplied geometry and evolution parameters. These unallocated pilots leave the B225 and lane totals above unchanged.
 
+At a [localized bound-pair return](../campaign/agent-a/follow-ups/ring-return/README.md), the contact-sensitive clock gained 2.165% and 2.339% over the onboard uniform reference after rest calibration. Local position records set the endpoint. The primary home readout covered 14.17% and 21.01% of the respective untagged packet probabilities. This simulated ensemble comparison adds no canonical allocation.
+
 ## Historical checkpoint through T594 · B225 has three of five studies
 
 [T592](../experiments/T592/result.md) measured a −108.900 kHz shift in the strontium cancellation frequency across two confinement settings. The fundamental-only rival failed and the two-harmonic rival survived.
