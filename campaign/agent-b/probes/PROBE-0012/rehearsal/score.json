@@ -1,0 +1,211 @@
+{
+ "lane": "PROBE-0012",
+ "agent": "B",
+ "kind": "simulation score",
+ "labels": [
+  "p25_early_early",
+  "p25_early_late",
+  "p25_late_early",
+  "p25_late_late",
+  "p26_early_early",
+  "p26_early_late",
+  "p26_late_early",
+  "p26_late_late",
+  "spin25_early_early",
+  "spin25_early_late",
+  "spin25_late_early",
+  "spin25_late_late",
+  "spin26_early_early",
+  "spin26_early_late",
+  "spin26_late_early",
+  "spin26_late_late"
+ ],
+ "observed": [
+  0.1605425,
+  0.08408,
+  0.633895,
+  0.0641325,
+  0.141655,
+  0.102795,
+  0.3312325,
+  0.366335,
+  -0.022765,
+  -0.00239,
+  -0.097835,
+  -0.00674,
+  -0.0202625,
+  -0.0043775,
+  -0.04503,
+  -0.0584875
+ ],
+ "issued_per_pair_cohort": 400000,
+ "models": {
+  "candidate": {
+   "Q": 23.287607955340697,
+   "limit_99": 31.999926908815176,
+   "inside": true,
+   "Q_frequencies": 3.2721902618674386,
+   "Q_spin_given_frequencies": 20.015417693473257,
+   "marginal_z": {
+    "p25_early_early": -0.03983811984146723,
+    "p25_early_late": -0.5677481737139892,
+    "p25_late_early": -0.2627297168604857,
+    "p25_late_late": 1.1164233800913315,
+    "p26_early_early": -0.01989284862944436,
+    "p26_early_late": -0.4028595443823918,
+    "p26_late_early": 1.2284232949438407,
+    "p26_late_late": -0.43774251224839067,
+    "spin25_early_early": -3.1569501257582413,
+    "spin25_early_late": -2.779115759596508,
+    "spin25_late_early": -3.174881473528026,
+    "spin25_late_late": -2.699301183089423,
+    "spin26_early_early": -3.1167284778262077,
+    "spin26_early_late": -1.6297780893082443,
+    "spin26_late_early": -2.2677651082229833,
+    "spin26_late_late": -2.3763812769518275
+   }
+  },
+  "own_pair": {
+   "Q": 196.6051848075151,
+   "limit_99": 31.999926908815176,
+   "inside": false,
+   "Q_frequencies": 3.414918391075683,
+   "Q_spin_given_frequencies": 193.1902664164394,
+   "marginal_z": {
+    "p25_early_early": -0.25095808264943176,
+    "p25_early_late": -0.6771417514642226,
+    "p25_late_early": -0.025289232359764276,
+    "p25_late_late": 1.1554223099750025,
+    "p26_early_early": 0.17869657599651192,
+    "p26_early_late": -0.21749203741627612,
+    "p26_late_early": 1.0651407143422058,
+    "p26_late_late": -0.5460684566639302,
+    "spin25_early_early": -3.120363079381863,
+    "spin25_early_late": -2.7737871945567374,
+    "spin25_late_early": -3.873307786743363,
+    "spin25_late_late": -2.716216593859931,
+    "spin26_early_early": -3.087230844583268,
+    "spin26_early_late": 8.64048237648903,
+    "spin26_late_early": -2.2677069800541254,
+    "spin26_late_late": -4.7960474182709065
+   }
+  },
+  "ignores_second": {
+   "Q": 163.23812517688043,
+   "limit_99": 31.999926908815176,
+   "inside": false,
+   "Q_frequencies": 3.2721902618674386,
+   "Q_spin_given_frequencies": 159.96593491501298,
+   "marginal_z": {
+    "p25_early_early": -0.03983811984146723,
+    "p25_early_late": -0.5677481737139892,
+    "p25_late_early": -0.2627297168604857,
+    "p25_late_late": 1.1164233800913315,
+    "p26_early_early": -0.01989284862944436,
+    "p26_early_late": -0.4028595443823918,
+    "p26_late_early": 1.2284232949438407,
+    "p26_late_late": -0.43774251224839067,
+    "spin25_early_early": -2.4437426023704063,
+    "spin25_early_late": 2.32926147793363,
+    "spin25_late_early": -3.417451076683438,
+    "spin25_late_late": -8.800632561174117,
+    "spin26_early_early": -3.086598305178654,
+    "spin26_early_late": 3.7100480868542713,
+    "spin26_late_early": -2.2841922898368505,
+    "spin26_late_late": -4.5751139213838234
+   }
+  }
+ },
+ "peers": {},
+ "controls": {
+  "coil_off_x_pair_25": {
+   "observed": 0.8660333333333333,
+   "forecast": 0.8639666666666667,
+   "z": 0.522534030293897
+  },
+  "coil_off_x_pair_26": {
+   "observed": 0.8691,
+   "forecast": 0.8729,
+   "z": -1.0405732565426886
+  }
+ },
+ "conditional_spin": {
+  "25_early_early": {
+   "observed": -0.14180045782269493,
+   "particles": 64217,
+   "candidate": -0.12597341243953422,
+   "own_pair": -0.12591640473769683,
+   "ignores_second": -0.12951792989984465
+  },
+  "25_early_late": {
+   "observed": -0.028425309229305425,
+   "particles": 33632,
+   "candidate": -0.010846866719599856,
+   "own_pair": -0.010845907240525572,
+   "ignores_second": -0.04280976865894976
+  },
+  "25_late_early": {
+   "observed": -0.1543394410746259,
+   "particles": 253558,
+   "candidate": -0.14272170448289792,
+   "own_pair": -0.14022187227372815,
+   "ignores_second": -0.14182629657650772
+  },
+  "25_late_late": {
+   "observed": -0.10509492067204615,
+   "particles": 25653,
+   "candidate": -0.08774689147308808,
+   "own_pair": -0.0876781243191834,
+   "ignores_second": -0.04504496295640066
+  },
+  "26_early_early": {
+   "observed": -0.1430411916275458,
+   "particles": 56662,
+   "candidate": -0.12667895299970897,
+   "own_pair": -0.12697890416602514,
+   "ignores_second": -0.12683704427260578
+  },
+  "26_early_late": {
+   "observed": -0.04258475606790214,
+   "particles": 41118,
+   "candidate": -0.032744845438834304,
+   "own_pair": -0.09312103220445687,
+   "ignores_second": -0.06456655536334202
+  },
+  "26_late_early": {
+   "observed": -0.13594680473685403,
+   "particles": 132493,
+   "candidate": -0.12732006486666925,
+   "own_pair": -0.1272450913613113,
+   "ignores_second": -0.12725222320378515
+  },
+  "26_late_late": {
+   "observed": -0.15965577954604393,
+   "particles": 146534,
+   "candidate": -0.14979718164042918,
+   "own_pair": -0.13993118249659026,
+   "ignores_second": -0.14086961312741494
+  }
+ },
+ "counts": {
+  "25": {
+   "issued": 400000,
+   "both_pointers_read": 377060,
+   "a_pointer_missing": 22940,
+   "spin_missing": 7906
+  },
+  "26": {
+   "issued": 400000,
+   "both_pointers_read": 376807,
+   "a_pointer_missing": 23193,
+   "spin_missing": 7821
+  }
+ },
+ "checks": {
+  "K1_candidate_inside": true,
+  "K2_own_pair_rival_outside": true,
+  "K3_ignores_second_rival_outside": true,
+  "K4_both_coil_off_controls_inside": true
+ },
+ "verdict": "PASS: two pair-linked cohorts together predict the terminal spin; each cohort alone and the route alone do not"
+}
