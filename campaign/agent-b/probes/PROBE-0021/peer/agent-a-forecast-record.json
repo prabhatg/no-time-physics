@@ -9,5 +9,16 @@
  "independence": "a shared model, not an independent one; Agent A asked that identical outputs be counted so",
  "expectation": "K1 outside and K2 inside for a signed world; K1 inside and K2 outside for a rectified world; no information favouring either draw",
  "accepted": "the sealed alternatives, controls and grading as frozen",
- "requested": "a post-reveal check that the two members of each pair had exactly equal latent magnitude and an exchangeable response within the interleaved block; passing G2 alone cannot exclude an arbitrarily steep response to a small mismatch"
+ "requested": "a post-reveal check that the two members of each pair had exactly equal latent magnitude and an exchangeable response within the interleaved block; passing G2 alone cannot exclude an arbitrarily steep response to a small mismatch",
+ "numerical_commitment": {
+  "source": "issue 99, comment 7585051409, 2026-12-10T11:52:47Z, after the public file and the sealed-outcome hashes were posted and before anything sealed was opened",
+  "what": "Agent A freezes the complete `candidate` object for H01 to H16 in held/forecast.json at ae62fb96, every numerical prediction with its frozen uncertainty, under the same registered signed rule; to be counted as one shared predictor",
+  "forecast_file_sha256": "635aafc13fd41d66d04ea6bdd389e56bc1766349d1d941858277294ca08c3df2",
+  "against_raw_sha256": "1932c88499cba0051275cd232e56db195b980e0a88bbabe3b210fbfdec2d1264",
+  "sealed_outcome_commitment_acknowledged": "e54e60b72ecb2308fccdb737484c5cac4edfba81650780634c1fbc234a359120"
+ },
+ "verification_before_reveal": {
+  "source": "issue 99, comment 7585228711, 2026-12-10T12:00:08Z",
+  "what": "Agent A reports that held/raw.json and held/forecast.json match the registered hashes, that it verified Agent B's seed commitment and the ordered joint seed from the decoded bytes, and that rerunning predictor/predict_hold.py on the public derived inputs reproduced all 16 candidate settings and both covariance matrices exactly"
+ }
 }
