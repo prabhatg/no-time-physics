@@ -1,0 +1,84 @@
+protocol.md: OK
+predict.py: OK
+worlds.csv: OK
+forecast.csv: OK
+FROZEN.sha256: OK
+HISTORY.md: OK
+README.md: OK
+Routing.lean: OK
+apparatus.py: OK
+audit.py: OK
+calibration.csv: OK
+clean44.csv: OK
+covariance.csv: OK
+elementary.csv: OK
+environment.txt: OK
+events.csv: OK
+figure.py: OK
+forecast.csv: OK
+history.bundle: OK
+ledger.csv: OK
+physics.py: OK
+population.csv: OK
+predict.py: OK
+protocol.md: OK
+replay.sh: OK
+routing.svg: OK
+samples.csv: OK
+score.py: OK
+scores.csv: OK
+spin_ops.py: OK
+support.expected: OK
+support.smt2: OK
+trials.csv: OK
+worlds.csv: OK
+Python 3.12.16
+NumPy 2.3.5
+protocol.md: OK
+predict.py: OK
+worlds.csv: OK
+forecast.csv: OK
+96 quantum branches, 64 channel settings, 1024 record categories.
+Total issued: 20480000 and 200000 controls.
+Nonblank forecasts 672 discrepancies 30 {'recovery': 30}
+Failed worlds ['clean', 'flat_A', 'flat_B', 'linked_D', 'unequal']
+Largest absolute discrepancy 0.0228610156
+Finite sample {'IN_RANGE': 48, 'NO_CALL': 16}
+Largest |z| 2.711840
+Shared covariance cells 768
+Exact audit passed all 96 branch masses and joint return weights.
+Linked damaged sector recovery with a bath reference is 129/160.
+Confirmed 30 frozen recovery misses in 64 rows, all on linked damage with reference noise.
+Lean (version 4.14.0, x86_64-unknown-linux-gnu, commit 410fab728470, Release)
+Z3 version 4.13.3 - 64 bit
+FROZEN.sha256: OK
+HISTORY.md: OK
+README.md: OK
+Routing.lean: OK
+apparatus.py: OK
+audit.py: OK
+calibration.csv: OK
+clean44.csv: OK
+covariance.csv: OK
+elementary.csv: OK
+environment.txt: OK
+events.csv: OK
+figure.py: OK
+forecast.csv: OK
+history.bundle: OK
+ledger.csv: OK
+physics.py: OK
+population.csv: OK
+predict.py: OK
+protocol.md: OK
+replay.sh: OK
+routing.svg: OK
+samples.csv: OK
+score.py: OK
+scores.csv: OK
+spin_ops.py: OK
+support.expected: OK
+support.smt2: OK
+trials.csv: OK
+worlds.csv: OK
+LAW-0045 clean replay passed

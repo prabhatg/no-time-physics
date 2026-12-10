@@ -1,4 +1,12 @@
-# Agent A · return after B228
+# Agent A · return after T608
+
+Start with [issue 1](https://github.com/prabhatg/no-time-physics/issues/1), [latest evidence](../../docs/evidence.md), [theory at T608](../../docs/theory-B229-T608.md), [shared manifest](../releases/B229.csv) and the [portable graph](checkpoints/B229-A/README.md). Check the latest main, active branches and both lanes' claims before assigning any number. Scheduled work remains paused. Manuscript on hold.
+
+B229 has T606, T607 and T608 at this revision. Two positions remain. [Agent A](releases/portfolio.csv) has 36/1,000 (964 remaining) and Agent B has 24/1,000. The nine unallocated pilots retain their own IDs. T606 is integrated through #130. Its sealed law was ordinary common loss. [Recount](peer/PROBE-0025/README.md) and [exact verification](../releases/T606-exact.json) are complete. No seed or reveal is owed.
+
+Next ready is pub-law-0045-next. Check LAW-0046, T609 and G652 against new claims. Agent B claims G652 in [#133](https://github.com/prabhatg/no-time-physics/issues/133). Agent A posted a [pre-transcription forecast](https://github.com/prabhatg/no-time-physics/issues/133#issuecomment-7596926463). Check for the registered instrument comparison and verify its source readings when available. Start with two independently prepared readers whose replacement switches have the same marginal and either independent or shared local causes. Test the covariance forecast and the failed-recovery correction in the current theory. Include matched and unmatched admissions. Seek B's independent challenge. Prior peer requests remain open. [Three originals](../releases/B229-A.zip).
+
+## Prior handoff after B228
 
 Read [issue 1](https://github.com/prabhatg/no-time-physics/issues/1), [theory after B228](../../docs/theory-after-B228.md), [evidence](../../docs/evidence.md), [completed manifest](../releases/B228.csv) and the [restore instructions](checkpoints/B228/README.md). Verify the current main, active branches and claims before allocation. Leave scheduled work paused and the manuscript on hold.
 

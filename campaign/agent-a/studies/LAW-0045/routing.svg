@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 590" width="980" height="590">
+<title>Routing corrects physical line bias. Reference noise also changes record recovery.</title>
+<rect width="980" height="590" fill="#f6f8fb"/>
+<text x="32" y="39" font-family="DejaVu Sans,sans-serif" font-size="26" font-weight="700" fill="#192f47" text-anchor="start">Which losses can a private key correct?</text>
+<text x="32" y="72" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#192f47" text-anchor="start">Wrong reports per 100 admitted specimens at full reference visibility</text>
+<rect x="34" y="94" width="20.0000" height="14" fill="#007064"/>
+<text x="64" y="107" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#192f47" text-anchor="start">Actual</text>
+<rect x="180" y="94" width="20.0000" height="14" fill="#b74526"/>
+<text x="210" y="107" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#192f47" text-anchor="start">Estimated</text>
+<text x="32" y="159" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#192f47" text-anchor="start">Direct wiring</text>
+<rect x="275" y="130" width="560.0000" height="16" fill="#dde5ee"/>
+<rect x="275" y="130" width="157.5000" height="16" fill="#007064"/>
+<text x="441.5" y="144" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700" fill="#007064" text-anchor="start">1.125%</text>
+<rect x="275" y="153" width="560.0000" height="16" fill="#dde5ee"/>
+<rect x="275" y="153" width="525.0000" height="16" fill="#b74526"/>
+<text x="809.0" y="167" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700" fill="#b74526" text-anchor="start">3.75%</text>
+<text x="32" y="223" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#192f47" text-anchor="start">Keyed, loss on wire</text>
+<rect x="275" y="194" width="560.0000" height="16" fill="#dde5ee"/>
+<rect x="275" y="194" width="280.0000" height="16" fill="#007064"/>
+<text x="564.0" y="208" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700" fill="#007064" text-anchor="start">2%</text>
+<rect x="275" y="217" width="560.0000" height="16" fill="#dde5ee"/>
+<rect x="275" y="217" width="280.0000" height="16" fill="#b74526"/>
+<text x="564.0" y="231" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700" fill="#b74526" text-anchor="start">2%</text>
+<text x="32" y="287" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#192f47" text-anchor="start">Keyed, loss on label</text>
+<rect x="275" y="258" width="560.0000" height="16" fill="#dde5ee"/>
+<rect x="275" y="258" width="157.5000" height="16" fill="#007064"/>
+<text x="441.5" y="272" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700" fill="#007064" text-anchor="start">1.125%</text>
+<rect x="275" y="281" width="560.0000" height="16" fill="#dde5ee"/>
+<rect x="275" y="281" width="525.0000" height="16" fill="#b74526"/>
+<text x="809.0" y="295" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700" fill="#b74526" text-anchor="start">3.75%</text>
+<rect x="32" y="326" width="915.0000" height="1" fill="#b5c3d3"/>
+<text x="32" y="363" font-family="DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#192f47" text-anchor="start">The recovery forecast failed when the reference was noisy</text>
+<text x="32" y="393" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#192f47" text-anchor="start">Chance of restoring the clock sector on linked, damaged records</text>
+<text x="30" y="430" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700" fill="#192f47" text-anchor="start">Reference visibility</text>
+<text x="440" y="430" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700" fill="#192f47" text-anchor="end">Forecast</text>
+<text x="658" y="430" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700" fill="#192f47" text-anchor="end">Simulated</text>
+<text x="902" y="430" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700" fill="#192f47" text-anchor="end">Difference</text>
+<text x="30" y="461" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#192f47" text-anchor="start">1</text>
+<text x="440" y="461" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#456a97" text-anchor="end">78.339%</text>
+<text x="658" y="461" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#007064" text-anchor="end">78.339%</text>
+<text x="902" y="461" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#b74526" text-anchor="end">0.000 pp</text>
+<text x="30" y="491" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#192f47" text-anchor="start">1/2</text>
+<text x="440" y="491" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#456a97" text-anchor="end">78.339%</text>
+<text x="658" y="491" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#007064" text-anchor="end">79.482%</text>
+<text x="902" y="491" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#b74526" text-anchor="end">+1.143 pp</text>
+<text x="30" y="521" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#192f47" text-anchor="start">1/4</text>
+<text x="440" y="521" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#456a97" text-anchor="end">78.339%</text>
+<text x="658" y="521" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#007064" text-anchor="end">80.053%</text>
+<text x="902" y="521" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#b74526" text-anchor="end">+1.715 pp</text>
+<text x="30" y="551" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#192f47" text-anchor="start">0</text>
+<text x="440" y="551" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#456a97" text-anchor="end">78.339%</text>
+<text x="658" y="551" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#007064" text-anchor="end">80.625%</text>
+<text x="902" y="551" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#b74526" text-anchor="end">+2.286 pp</text>
+<text x="32" y="578" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="400" fill="#192f47" text-anchor="start">pp = percentage points. The last row uses a completely uncorrelated reference.</text>
+</svg>

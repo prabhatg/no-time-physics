@@ -1,0 +1,50 @@
+{
+ "commit": "ca575eb760e6da82980c4cfb291ee6ccf2fa7c86",
+ "mode": "exact",
+ "checks": {
+  "release_checksums": true,
+  "release_checksum_files": 59,
+  "new_files_are_listed": true,
+  "manifest_ids_unique": true,
+  "manifest_archive_hashes_of_agent_b_rows": true,
+  "relative_links_broken": [],
+  "pages_checked": 9
+ },
+ "study": {
+  "manifest_row": true,
+  "manifest_archive_hash": true,
+  "unchanged_since_design_freeze": true,
+  "files_frozen": 45,
+  "nothing_sealed_or_issued_at_the_freeze": true,
+  "sealing_files_are_the_blobs_of_the_sealing_commit": true,
+  "no_held_unit_reveal_or_score_at_the_sealing": true,
+  "held_issue_and_calls_are_the_blobs_of_their_commit": true,
+  "no_reveal_or_score_at_the_held_issue": true,
+  "score_and_reveal_are_the_blobs_of_the_scoring_commit": true,
+  "configuration_matches_its_commitment": true,
+  "seed_matches_its_commitment": true,
+  "joint_seed_is_b_then_a": true,
+  "ledger_public_file_and_calls_match_the_hashes_posted_before_opening": true,
+  "escrow_file_matches_its_commitment": true,
+  "archive_equals_study_directory": true,
+  "reissued_and_rerun_files_identical": true,
+  "files_compared": 11,
+  "files_different": [],
+  "study_result": "PASS",
+  "sealed_law": "common",
+  "result_as_registered": true,
+  "no_wrong_call": true,
+  "called_primary": {
+   "V": 23000,
+   "VF": 20684
+  },
+  "construction_check": true,
+  "witnesses_fool_the_instruments_as_stated": true,
+  "six_rehearsal_worlds_reproduced": true,
+  "coverage_study_reproduced": true
+ },
+ "environment": {
+  "python": "3.12.16"
+ },
+ "result": "PASS"
+}
