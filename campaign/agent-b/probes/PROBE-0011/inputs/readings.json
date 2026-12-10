@@ -1,0 +1,109 @@
+{
+ "study": "PROBE-0011",
+ "agent": "B",
+ "transcribed": "2026-12-10, after the freeze 11440830 and after Agent A's forecast on issue 61 (comment 7570930011)",
+ "sign": "every value used by the scorer has positive = neutrinos earlier than light. Two papers define their time difference the other way; their values are entered with the sign reversed and the paper's own value is kept beside it",
+ "method": "each arXiv PDF was read through an extraction model asked for the definition of the time difference, the value, the uncertainties, the baseline and any shared timing equipment",
+ "held_out": [
+  {
+   "id": "ICARUS-2011-short-bunch",
+   "source": "ICARUS Collaboration, Phys. Lett. B 713 (2012) 17, arXiv:1203.3433",
+   "shared_group": "LNGS",
+   "paper_definition": "delta t = tof_c - tof_nu",
+   "paper_value_ns": 0.3,
+   "dt_ns": 0.3,
+   "stat_ns": 4.9,
+   "sys_ns": 9.0,
+   "baseline_m": 731222.3,
+   "events": 7,
+   "note": "paper gives tof_c = 2439098 +/- 1.7 ns including 2.2 ns for the Earth's rotation"
+  },
+  {
+   "id": "ICARUS-2012-bunched",
+   "source": "ICARUS Collaboration, JHEP 11 (2012) 049, arXiv:1208.2629",
+   "shared_group": "LNGS",
+   "paper_definition": "delta t = tof_c - tof_nu",
+   "paper_value_ns": 0.1,
+   "dt_ns": 0.1,
+   "stat_ns": 0.67,
+   "sys_ns": 2.39,
+   "baseline_m": 731221.95,
+   "eps": 4e-08,
+   "eps_stat": 2.8e-07,
+   "eps_sys": 9.8e-07,
+   "events": 25,
+   "note": "the paper's own delta(v/c) = (0.4 +/- 2.8 stat +/- 9.8 syst) x 1e-7 is used, as the frozen rule says when a paper gives both. The paper states cross-correlations of 0.5 to 1.0 ns from the common use of GPS signals and says ICARUS had access to the timing facility built by Borexino by agreement among Borexino, LVD and ICARUS"
+  },
+  {
+   "id": "Borexino-2012-bunched",
+   "source": "Borexino Collaboration, Phys. Lett. B 716 (2012) 401, arXiv:1207.6860",
+   "shared_group": "LNGS",
+   "paper_definition": "delta t = t_BX - t_CERN - D/c, so positive means later than light",
+   "paper_value_ns": 0.8,
+   "dt_ns": -0.8,
+   "stat_ns": 0.7,
+   "sys_ns": 2.9,
+   "baseline_m": 730472.082,
+   "events": 62,
+   "note": "sign reversed on entry. The paper gives only |v - c|/c < 2.1e-6 at 90% C.L., no signed value"
+  },
+  {
+   "id": "LVD-2012-bunched",
+   "source": "LVD Collaboration, Phys. Rev. Lett. 109 (2012) 070801, arXiv:1208.1392",
+   "shared_group": "LNGS",
+   "paper_definition": "delta t = tof_nu - tof_c, so positive means later than light",
+   "paper_value_ns": -0.3,
+   "paper_value_main_text_ns": 0.9,
+   "dt_ns": 0.3,
+   "stat_ns": 0.6,
+   "sys_ns": 3.2,
+   "baseline_m": 731291.87,
+   "events": 48,
+   "note": "sign reversed on entry. The main text and abstract give 0.9 +/- 0.6 +/- 3.2 ns; a note added in proof replaces it with -0.3 +/- 0.6 +/- 3.2 ns after CERN remeasured the sum of its constant delays (9522.4 instead of 9521.1 ns, each +/- 2.0). Decision made at transcription, before the scorer was run: the authors' correction in the same paper is the reading, as with OPERA's corrected analysis; the main-text value is reported as a sensitivity. The main-text limit -3.8e-6 < (v - c)/c < 3.1e-6 at 99% C.L. confirms the sign convention"
+  },
+  {
+   "id": "OPERA-2012-bunched-neutrino",
+   "source": "OPERA Collaboration, JHEP 01 (2013) 153, arXiv:1212.1276",
+   "shared_group": "LNGS",
+   "paper_definition": "delta t_nu = TOF_c - TOF_nu",
+   "paper_value_ns": 0.6,
+   "dt_ns": 0.6,
+   "stat_ns": 0.4,
+   "sys_ns": 3.0,
+   "baseline_m": 731278.0,
+   "note": "paper gives the limit -1.8e-6 < (v - c)/c < 2.3e-6 at 90% C.L. and no central value of (v - c)/c"
+  },
+  {
+   "id": "MINOS-2015",
+   "source": "MINOS Collaboration, NIST and USNO, Phys. Rev. D 92, 052005 (2015), arXiv:1507.04328",
+   "shared_group": "",
+   "paper_definition": "v/c - 1",
+   "eps": 1.0e-06,
+   "eps_total": 1.1e-06,
+   "note": "734 km, Fermilab to Soudan; the only reading from outside Gran Sasso; statistical and systematic combined by the authors"
+  }
+ ],
+ "reported_not_scored": [
+  {
+   "id": "OPERA-2012-bunched-antineutrino",
+   "source": "arXiv:1212.1276",
+   "shared_group": "LNGS",
+   "paper_definition": "delta t = TOF_c - TOF_nubar",
+   "dt_ns": 1.7,
+   "stat_ns": 1.4,
+   "sys_ns": 3.1,
+   "baseline_m": 731278.0,
+   "note": "three antineutrino events; shares the neutrino reading's timing systematics"
+  },
+  {
+   "id": "LVD-2012-bunched-main-text-value",
+   "source": "arXiv:1208.1392, equation 6 and abstract",
+   "shared_group": "LNGS",
+   "dt_ns": -0.9,
+   "stat_ns": 0.6,
+   "sys_ns": 3.2,
+   "baseline_m": 731291.87,
+   "note": "the value before the note added in proof; sensitivity only"
+  }
+ ]
+}

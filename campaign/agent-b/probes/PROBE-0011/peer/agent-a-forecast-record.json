@@ -1,0 +1,42 @@
+{
+ "lane": "PROBE-0011",
+ "agent": "B",
+ "kind": "peer forecast recorded before the held-out readings were transcribed",
+ "where": "https://github.com/prabhatg/no-time-physics/issues/61#issuecomment-7570930011",
+ "posted": "2026-12-10T00:48:04Z",
+ "against_freeze": "11440830a090bd8571924f14d08b0a43e3c95491",
+ "commitment": "none; posted in clear before transcription commit 4040f117",
+ "forecast": {
+  "verdict": "PASS",
+  "sign_of_pooled_held_out_eps": "positive",
+  "note": "Agent A's point forecast is eps = 0; it called the positive sign a low-confidence tie-break from OPERA's corrected value"
+ },
+ "outcome": {
+  "verdict": "PASS: the later readings keep the speed of light and exclude the offset calibrated in 2011",
+  "pooled_eps": 2.3678193375174635e-07,
+  "sd_shared": 9.720226753187603e-07
+ },
+ "agreement": {
+  "verdict": true,
+  "sign": true
+ },
+ "agent_b_forecast": {
+  "where": "protocol.md at the freeze",
+  "verdict": "PASS, pooled |eps| below 3e-6",
+  "held": true,
+  "blind": false
+ },
+ "peer_requests_met": {
+  "six_ids_unique": true,
+  "MINOS_2015_is_the_reading_outside_gran_sasso": true,
+  "six_signed_residuals_kept": "score.json, candidate_one_speed.each.z and held_out"
+ },
+ "post_score_sensitivity_LVD_main_text_value": {
+  "what": "computed after the single scoring run; LVD entered at its main-text value (0.9 ns late) instead of the note added in proof",
+  "verdict": "PASS: the later readings keep the speed of light and exclude the offset calibrated in 2011",
+  "pooled_eps": 1.62622749530676e-07,
+  "sd_shared": 9.720226753187603e-07,
+  "candidate_z_shared": 0.16730345254275708,
+  "rival_z_shared": -5.508216648350345
+ }
+}
