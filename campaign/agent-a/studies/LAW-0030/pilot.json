@@ -1,0 +1,38 @@
+[
+  {
+    "u": 0,
+    "issued": 4000,
+    "mean_squared_temperature": 1.0005939699325113,
+    "sample_sd": 0.10113237565334837,
+    "binomial_plus_thermometer_sd": 0.1,
+    "candidate": 1.0,
+    "rival": 1.0
+  },
+  {
+    "u": 0.01,
+    "issued": 4000,
+    "mean_squared_temperature": 1.0048353190231125,
+    "sample_sd": 0.10300034782287192,
+    "binomial_plus_thermometer_sd": 0.10000192258894014,
+    "candidate": 1.005625,
+    "rival": 1.0056188782270439
+  },
+  {
+    "u": 3,
+    "issued": 4000,
+    "mean_squared_temperature": 2.6948748011211068,
+    "sample_sd": 0.21152682400645895,
+    "binomial_plus_thermometer_sd": 0.2112035359404525,
+    "candidate": 2.6875,
+    "rival": 2.44140625
+  },
+  {
+    "u": 8,
+    "issued": 4000,
+    "mean_squared_temperature": 5.509247314881465,
+    "sample_sd": 0.5056554487667007,
+    "binomial_plus_thermometer_sd": 0.5060570619999291,
+    "candidate": 5.5,
+    "rival": 4.515625
+  }
+]
