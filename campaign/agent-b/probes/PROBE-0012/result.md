@@ -58,7 +58,7 @@ The sealed source sent 36.0%, 13.9% and 50.1% of particles down routes A, B and 
 - **Measured false-alarm rate, stated before scoring.** At the count level a correct candidate exceeds the limit about 2% of the time, not 1%; the cause was not found. It could have produced a false failure and did not arise here.
 - One sealed standard was well off nominal: the second pointer's zero, 2.39 uncertainties high. It is calibrated by the pure-order cohorts and does not enter through its nominal value.
 - The commissioning tables identified which of A and B had the high band, as the protocol said they would. Agent A registered a forecast for each ordering.
-- On NumPy 2.3.5 the bootstrap draws a different stream; the candidate's statistic moves by about two parts in a thousand and every decision is the same. See the clean replay.
+- On NumPy 2.3.5 the bootstrap draws a different stream. Here the candidate's statistic moves from 7.4180 to 7.4186 and every decision is the same; on the public rehearsal it moved by two parts in a thousand. See the clean replay. (Wording corrected after the clean replay; no number in the score changed.)
 
 ## Replay
 

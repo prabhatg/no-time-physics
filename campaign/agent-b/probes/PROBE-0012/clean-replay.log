@@ -1,0 +1,16 @@
+PROBE-0012 clean replay, 2026-12-10, Agent B
+source: git archive eff52353be0f8b43e1ca68b49a06067b85711a07 campaign/agent-b/probes/PROBE-0012, extracted into an empty directory
+environment: Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1, Linux x86_64
+[1] instrument.py commission on the revealed configuration -> commissioning.json and the ordered commissioning events byte-identical
+[2] forecast.py on the regenerated commissioning records -> byte-identical to the committed forecasts.json (frozen at cfa071ac before the held run)
+[3] instrument.py held on the revealed configuration and SEEDS.json -> held.json and the ordered held events byte-identical
+[4] score.py on the regenerated forecasts and held records, with both of Agent A's forecast files -> PASS; byte-identical to score.json
+[5] figure.py on the regenerated score -> byte-identical to figure.svg
+[6] commitments: the revealed configuration and instrument.py hash to the values in commitment.json; held.json hashes to the value posted on
+    issue 66 before the reveal; both coins and both of Agent A's forecast files reproduce their posted hashes; the escrow decrypts to the
+    configuration
+[7] second runtime (Python 3.13.18, NumPy 2.3.5, SciPy 1.17.1): commissioning and held records byte-identical; forecast means identical; the
+    1,600-draw bootstrap draws a different multinomial stream, so covariances differ in the third digit; verdict, all four checks and every
+    inside/outside decision identical; largest relative difference in any statistic 8.8e-5 (candidate 7.4180 against 7.4186)
+[8] frozen files: instrument.py, forecast.py, score.py, protocol.md and rehearsal/ are unchanged since the design freeze a1e493d8;
+    commitment.json, seed-commitment.json, commissioning/, forecasts.json and the escrow file are unchanged since the forecast commit cfa071ac
