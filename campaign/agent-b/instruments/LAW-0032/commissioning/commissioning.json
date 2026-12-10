@@ -1,0 +1,393 @@
+{
+ "arms": {
+  "H0_blocked": {
+   "lengths": [
+    0
+   ],
+   "path": {
+    "depth": 2,
+    "order": "fifo"
+   },
+   "preparations": 2000,
+   "tap": false
+  },
+  "H1_double_N": {
+   "lengths": [
+    8,
+    16,
+    32,
+    64,
+    128
+   ],
+   "path": {
+    "depth": 2,
+    "order": "fifo"
+   },
+   "preparations": 4000,
+   "tap": true
+  },
+  "H2_changed_order": {
+   "lengths": [
+    4,
+    8,
+    16,
+    32,
+    64
+   ],
+   "path": {
+    "depth": 2,
+    "order": "swapped"
+   },
+   "preparations": 4000,
+   "tap": true
+  },
+  "H3_changed_depth": {
+   "lengths": [
+    4,
+    8,
+    16,
+    32,
+    64
+   ],
+   "path": {
+    "depth": 6,
+    "order": "fifo"
+   },
+   "preparations": 4000,
+   "tap": true
+  },
+  "H4_calibration_path": {
+   "lengths": [
+    4,
+    8,
+    16,
+    32,
+    64
+   ],
+   "path": {
+    "depth": 2,
+    "order": "fifo"
+   },
+   "preparations": 4000,
+   "tap": true
+  }
+ },
+ "calibration_arm": {
+  "a": 48673,
+  "b": 48280,
+  "by_length": {
+   "16": {
+    "a": 6306,
+    "b": 6214,
+    "meter_hits": 12452,
+    "preparations": 800,
+    "refused_A": 27,
+    "refused_B": 68,
+    "sum_squared_a_minus_b": 12773,
+    "ticks_A": 1838,
+    "ticks_B": 898
+   },
+   "32": {
+    "a": 12457,
+    "b": 12586,
+    "meter_hits": 24888,
+    "preparations": 800,
+    "refused_A": 39,
+    "refused_B": 174,
+    "sum_squared_a_minus_b": 25054,
+    "ticks_A": 3887,
+    "ticks_B": 2215
+   },
+   "4": {
+    "a": 1608,
+    "b": 1540,
+    "meter_hits": 3104,
+    "preparations": 800,
+    "refused_A": 5,
+    "refused_B": 9,
+    "sum_squared_a_minus_b": 3384,
+    "ticks_A": 269,
+    "ticks_B": 0
+   },
+   "64": {
+    "a": 25135,
+    "b": 24818,
+    "meter_hits": 49756,
+    "preparations": 800,
+    "refused_A": 92,
+    "refused_B": 445,
+    "sum_squared_a_minus_b": 49346,
+    "ticks_A": 8116,
+    "ticks_B": 4655
+   },
+   "8": {
+    "a": 3167,
+    "b": 3122,
+    "meter_hits": 6228,
+    "preparations": 800,
+    "refused_A": 9,
+    "refused_B": 32,
+    "sum_squared_a_minus_b": 5834,
+    "ticks_A": 796,
+    "ticks_B": 266
+   }
+  },
+  "issued": 99200,
+  "lengths": [
+   4,
+   8,
+   16,
+   32,
+   64
+  ],
+  "meter_hits": 96428,
+  "path": {
+   "depth": 2,
+   "order": "fifo"
+  },
+  "preparations": 4000,
+  "refused_A": 172,
+  "refused_B": 728,
+  "ticks_A": 14906,
+  "ticks_B": 8034
+ },
+ "path_bench": {
+  "cal": {
+   "delivered": 63130,
+   "issued": 64000,
+   "marks_of_delivered": {
+    "0": 15615,
+    "1": 31507,
+    "2": 16008,
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 0,
+    "7": 0,
+    "8": 0
+   },
+   "meter_hits": 62213,
+   "path": {
+    "depth": 2,
+    "order": "fifo"
+   }
+  },
+  "depth": {
+   "delivered": 61299,
+   "issued": 64000,
+   "marks_of_delivered": {
+    "0": 934,
+    "1": 5662,
+    "2": 14313,
+    "3": 19128,
+    "4": 14431,
+    "5": 5826,
+    "6": 1005,
+    "7": 0,
+    "8": 0
+   },
+   "meter_hits": 60415,
+   "path": {
+    "depth": 6,
+    "order": "fifo"
+   }
+  },
+  "order": {
+   "delivered": 62896,
+   "issued": 64000,
+   "marks_of_delivered": {
+    "0": 11659,
+    "1": 27512,
+    "2": 19688,
+    "3": 4037,
+    "4": 0,
+    "5": 0,
+    "6": 0,
+    "7": 0,
+    "8": 0
+   },
+   "meter_hits": 61985,
+   "path": {
+    "depth": 2,
+    "order": "swapped"
+   }
+  }
+ },
+ "reader_bench": {
+  "A": {
+   "a": 49431,
+   "b": 0,
+   "by_length": {
+    "16": {
+     "a": 6380,
+     "b": 0,
+     "meter_hits": 6306,
+     "preparations": 400,
+     "refused_A": 20,
+     "refused_B": 0,
+     "sum_squared_a_minus_b": 102400,
+     "ticks_A": 1999,
+     "ticks_B": 0
+    },
+    "32": {
+     "a": 12757,
+     "b": 0,
+     "meter_hits": 12623,
+     "preparations": 400,
+     "refused_A": 43,
+     "refused_B": 0,
+     "sum_squared_a_minus_b": 409600,
+     "ticks_A": 4000,
+     "ticks_B": 0
+    },
+    "4": {
+     "a": 1594,
+     "b": 0,
+     "meter_hits": 1580,
+     "preparations": 400,
+     "refused_A": 6,
+     "refused_B": 0,
+     "sum_squared_a_minus_b": 6400,
+     "ticks_A": 400,
+     "ticks_B": 0
+    },
+    "64": {
+     "a": 25506,
+     "b": 0,
+     "meter_hits": 25210,
+     "preparations": 400,
+     "refused_A": 94,
+     "refused_B": 0,
+     "sum_squared_a_minus_b": 1638400,
+     "ticks_A": 8391,
+     "ticks_B": 0
+    },
+    "8": {
+     "a": 3194,
+     "b": 0,
+     "meter_hits": 3157,
+     "preparations": 400,
+     "refused_A": 6,
+     "refused_B": 0,
+     "sum_squared_a_minus_b": 25600,
+     "ticks_A": 800,
+     "ticks_B": 0
+    }
+   },
+   "issued": 49600,
+   "meter_hits": 48876,
+   "preparations": 2000,
+   "refused_A": 169,
+   "refused_B": 0,
+   "ticks_A": 15590,
+   "ticks_B": 0
+  },
+  "B": {
+   "a": 0,
+   "b": 48814,
+   "by_length": {
+    "16": {
+     "a": 0,
+     "b": 6298,
+     "meter_hits": 6303,
+     "preparations": 400,
+     "refused_A": 0,
+     "refused_B": 102,
+     "sum_squared_a_minus_b": 102400,
+     "ticks_A": 0,
+     "ticks_B": 1195
+    },
+    "32": {
+     "a": 0,
+     "b": 12588,
+     "meter_hits": 12623,
+     "preparations": 400,
+     "refused_A": 0,
+     "refused_B": 212,
+     "sum_squared_a_minus_b": 409600,
+     "ticks_A": 0,
+     "ticks_B": 2396
+    },
+    "4": {
+     "a": 0,
+     "b": 1592,
+     "meter_hits": 1578,
+     "preparations": 400,
+     "refused_A": 0,
+     "refused_B": 8,
+     "sum_squared_a_minus_b": 6400,
+     "ticks_A": 0,
+     "ticks_B": 0
+    },
+    "64": {
+     "a": 0,
+     "b": 25182,
+     "meter_hits": 25244,
+     "preparations": 400,
+     "refused_A": 0,
+     "refused_B": 418,
+     "sum_squared_a_minus_b": 1638400,
+     "ticks_A": 0,
+     "ticks_B": 4800
+    },
+    "8": {
+     "a": 0,
+     "b": 3154,
+     "meter_hits": 3139,
+     "preparations": 400,
+     "refused_A": 0,
+     "refused_B": 46,
+     "sum_squared_a_minus_b": 25600,
+     "ticks_A": 0,
+     "ticks_B": 400
+    }
+   },
+   "issued": 49600,
+   "meter_hits": 48887,
+   "preparations": 2000,
+   "refused_A": 0,
+   "refused_B": 786,
+   "ticks_A": 0,
+   "ticks_B": 8791
+  }
+ },
+ "scatter_bench": {
+  "0": {
+   "issued": 30000,
+   "to_A": 14977,
+   "to_B": 15023
+  },
+  "1": {
+   "issued": 30000,
+   "to_A": 14875,
+   "to_B": 15125
+  },
+  "2": {
+   "issued": 30000,
+   "to_A": 15096,
+   "to_B": 14904
+  },
+  "3": {
+   "issued": 30000,
+   "to_A": 14894,
+   "to_B": 15106
+  },
+  "4": {
+   "issued": 30000,
+   "to_A": 14950,
+   "to_B": 15050
+  },
+  "5": {
+   "issued": 30000,
+   "to_A": 15117,
+   "to_B": 14883
+  },
+  "6": {
+   "issued": 30000,
+   "to_A": 15017,
+   "to_B": 14983
+  }
+ },
+ "status": "public commissioning; not held",
+ "study": "LAW-0032"
+}
