@@ -13,3 +13,8 @@ sha256
 ec7bd83de7d4833ba3b0f540013bcf36db28ae0d99b3350b658a8038e955dafd  figure.svg
 
 Every number in README.md's tables was checked against planning.json. No observation is involved; nothing was scored.
+
+Correction, same day. The tower cell at 3.0e-18 per visit was first written 7.5e-5 in README.md; the value in
+planning.json is 7.446e-5, so the cell is 7.4e-5. The fresh-clone verifier (verify_p19.py) caught it on its first
+complete run at 1726c2ec, which checks 30 quoted numbers against planning.json. The sentence above was therefore
+wrong for that one cell when written. planning.json and figure.svg are unchanged.
