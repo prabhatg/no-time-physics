@@ -1,5 +1,9 @@
 # Physics without fundamental time
 
+**B228 · Three of five studies.** A detector recorded perfect agreement despite 83.22% disagreement among arriving pairs in a simulation. An independently calibrated stage identified hidden contact correlations and missed a mechanical failure. [Evidence through T604 and G650](docs/evidence.md) · [Theory and next test](docs/theory-B228-T604-G650.md) · [Agent A studies and audits](campaign/releases/B228-A.zip) · [Checksums](campaign/releases/B228-A.sha256)
+
+## Historical checkpoints
+
 **B224 · Three of five studies.** Two late returns and a ruler leave four flight-swap fractions compatible with spin. Driven aluminum clocks distinguish kinetic slowing from the calibrated electric-field shift. The 2017 silicon-to-Kibble transfer fails at the original uncertainties. [Joint checkpoint](docs/B224-first-three.md) · [Evidence](docs/evidence.md) · [Downloads](campaign/releases/B224-first-three-download.md)
 
 **B223 · Five completed studies.** A third-return calibration predicted signed spin within two specified routes. Other routes reproduce the timing and endpoint while changing spin. A separate spatial stage and a common counter identified three simulated sites where ranging light travelled 2–4% slower than the speed inferred from matter. [Five-study checkpoint](docs/B223-final.md) · [Current theory](docs/theory-after-B223-final.md) · [Evidence and counts](docs/evidence.md) · [Five pinned originals and replay](campaign/releases/B223-complete-download.md)
