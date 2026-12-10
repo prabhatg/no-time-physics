@@ -1,0 +1,51 @@
+{
+ "synthetic": true,
+ "world": "special-relativity",
+ "held_out": [
+  {
+   "id": "TSR-2003",
+   "epsilon": "1.10839751010127e-09",
+   "u": "2e-09",
+   "beta": "0.064",
+   "u_kind": "synthetic",
+   "source": "synthetic",
+   "secondary": false
+  },
+  {
+   "id": "TSR-2007-SLOW",
+   "epsilon": "9.568446176801892e-10",
+   "u": "1e-09",
+   "beta": "0.03",
+   "u_kind": "synthetic",
+   "source": "synthetic",
+   "secondary": false
+  },
+  {
+   "id": "TSR-2007-FAST",
+   "epsilon": "-7.889271736776089e-10",
+   "u": "7e-10",
+   "beta": "0.064",
+   "u_kind": "synthetic",
+   "source": "synthetic",
+   "secondary": false
+  },
+  {
+   "id": "ESR-2009",
+   "epsilon": "-2.2299399575438663e-08",
+   "u": "2e-08",
+   "beta": "0.338",
+   "u_kind": "synthetic",
+   "source": "synthetic",
+   "secondary": false
+  },
+  {
+   "id": "ESR-2014",
+   "epsilon": "-3.685631535458823e-10",
+   "u": "2.3e-09",
+   "beta": "0.338",
+   "u_kind": "synthetic",
+   "source": "synthetic",
+   "secondary": false
+  }
+ ]
+}

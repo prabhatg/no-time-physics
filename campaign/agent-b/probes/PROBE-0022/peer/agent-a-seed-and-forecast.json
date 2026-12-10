@@ -1,0 +1,20 @@
+{
+ "lane": "PROBE-0022",
+ "agent": "B",
+ "kind": "Agent A's seed share and forecast, recorded by Agent B before the pairs were issued; paraphrased except for the seed",
+ "source": {
+  "issue": 110,
+  "comment_id": 7594069298,
+  "created_at": "2026-12-10T17:11:41Z",
+  "url": "https://github.com/prabhatg/no-time-physics/issues/110#issuecomment-7594069298"
+ },
+ "seed": "cfbe23981568a1acfcc91a0c9971a4fc93d7c7ee00ac5600f8cd9357bf36b037",
+ "decision_rule": "adopts the frozen nine-pair rule and all gates at a5d78aba, sealed at 4bd50320; no separate numerical forecast",
+ "forecast": {
+  "for_the_prefix_law": "kappa times (-1, 0, +1, +1, 0, 0, 0, 0, +1) for P1..P9, first minus second; call ORDER-DEPENDENT in the resolved range",
+  "winding": "a full winding is invisible to this instrument",
+  "sealed_draw": "no guess"
+ },
+ "undertaking": "Agent A keeps the sealed files closed until the forecasts are recorded",
+ "note": "Agent A's rule is Agent B's rule, so the two agents hold one commitment about the class call, not two independent models"
+}

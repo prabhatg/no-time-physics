@@ -1,0 +1,21 @@
+{
+ "lane": "PROBE-0022",
+ "agent": "B",
+ "kind": "post-score, exploratory; not part of the registered score",
+ "order_contrast_without_P9": {
+  "pairs": [
+   "P5",
+   "P6"
+  ],
+  "chi2": 3.385018023765983,
+  "dof": 4,
+  "limit_of_the_first_design": 15.777091901407607,
+  "beyond": false
+ },
+ "P9_alone": {
+  "chi2": 282.6013448200283,
+  "dof": 2
+ },
+ "what_the_first_design_would_have_called": "SIZE-DEPENDENT: its order contrast (the two reversals) is within its limit, and the size contrast is 699.28 against 15.78. The sealed law was the prefix memory, so that call would have been wrong.",
+ "caveat": "the first design had sixteen holds and six sealed laws without the prefix law; this is the registered data regrouped, not a run of the first design"
+}
