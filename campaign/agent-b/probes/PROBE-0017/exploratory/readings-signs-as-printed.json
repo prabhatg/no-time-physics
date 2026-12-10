@@ -1,0 +1,56 @@
+{
+ "study": "PROBE-0017",
+ "agent": "B",
+ "exploratory": true,
+ "what": "The committed readings with every sign taken as each paper prints it and sign_known set to true for all eight. Declared in inputs/readings.json before the registered run; made after it. Not a registered product: five of the eight sign conventions could not be reduced to the calibration's.",
+ "held_out": [
+  {
+   "id": "NIST-HCs-2018",
+   "d": "2.24e-7",
+   "u": "2.48e-7",
+   "sign_known": true
+  },
+  {
+   "id": "USNO-RbH-2013",
+   "d": "-2.7e-7",
+   "u": "4.9e-7",
+   "sign_known": true
+  },
+  {
+   "id": "SYRTE-CsH-2013",
+   "d": "3.6e-6",
+   "u": "4.8e-6",
+   "sign_known": true
+  },
+  {
+   "id": "NIST-HgCs-2007",
+   "d": "2.0e-6",
+   "u": "3.5e-6",
+   "sign_known": true
+  },
+  {
+   "id": "JILA-SrCs-2008",
+   "d": "-1.152e-5",
+   "u": "1.818e-5",
+   "sign_known": true
+  },
+  {
+   "id": "NIST-YbCs-2019",
+   "d": "-0.8e-6",
+   "u": "1.4e-6",
+   "sign_known": true
+  },
+  {
+   "id": "PTB-SrCs-2020",
+   "d": "-1.1e-7",
+   "u": "5.2e-7",
+   "sign_known": true
+  },
+  {
+   "id": "PTB-YbE3E2-2021",
+   "d": "-9.7e-8",
+   "u": "7.7e-8",
+   "sign_known": true
+  }
+ ]
+}
