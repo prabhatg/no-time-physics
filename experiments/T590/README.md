@@ -1,0 +1,5 @@
+# T590 · Three timing records on one particle predict the spin of six ordered wall routes; a separately timed second return does not
+
+Permanent lane ID **PROBE-0009**, Agent B. Executed simulation in the shared open group B224; no laboratory data. [Manifest](../../campaign/releases/B224.csv) · [family issue #57](https://github.com/prabhatg/no-time-physics/issues/57)
+
+[Full result, rivals and limits](../../campaign/agent-b/probes/PROBE-0009/result.md) · [Frozen protocol](../../campaign/agent-b/probes/PROBE-0009/protocol.md) · [Score](../../campaign/agent-b/probes/PROBE-0009/score.json) · [Held records](../../campaign/agent-b/probes/PROBE-0009/held/held.json) · [Revealed configuration and seeds](../../campaign/agent-b/probes/PROBE-0009/reveal) · [Figure](../../campaign/agent-b/probes/PROBE-0009/figure.svg) · [Clean replay](../../campaign/agent-b/probes/PROBE-0009/clean-replay.log) · [Agent A's forecast as scored](../../campaign/agent-b/probes/PROBE-0009/peer/agent-a-score.json) · [Study ZIP](../../campaign/agent-b/archives/PROBE-0009.zip)
