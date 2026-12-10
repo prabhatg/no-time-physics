@@ -1,0 +1,473 @@
+{
+ "lane": "PROBE-0021",
+ "agent": "B",
+ "kind": "post-reveal construction check; not part of the registered score",
+ "sealed_law": "signed",
+ "true_rho": 2.485186911113268,
+ "1_latent_magnitudes": {
+  "P1": {
+   "members": [
+    "H15",
+    "H02"
+   ],
+   "kind": "opposite",
+   "abs_ramsey_phase": [
+    0.6044335594932677,
+    0.6044335594932677
+   ],
+   "magnitudes_identical": true,
+   "field_signs": [
+    -1,
+    1
+   ],
+   "sign_pattern_as_registered": true,
+   "echo_drive_is_signed_phase": true,
+   "echo_drive_magnitudes_identical": true
+  },
+  "P2": {
+   "members": [
+    "H16",
+    "H10"
+   ],
+   "kind": "same",
+   "abs_ramsey_phase": [
+    0.4363636326004182,
+    0.4363636326004182
+   ],
+   "magnitudes_identical": true,
+   "field_signs": [
+    1,
+    1
+   ],
+   "sign_pattern_as_registered": true,
+   "echo_drive_is_signed_phase": true,
+   "echo_drive_magnitudes_identical": true
+  },
+  "P3": {
+   "members": [
+    "H14",
+    "H05"
+   ],
+   "kind": "opposite",
+   "abs_ramsey_phase": [
+    1.5697844435709285,
+    1.5697844435709285
+   ],
+   "magnitudes_identical": true,
+   "field_signs": [
+    1,
+    -1
+   ],
+   "sign_pattern_as_registered": true,
+   "echo_drive_is_signed_phase": true,
+   "echo_drive_magnitudes_identical": true
+  },
+  "P4": {
+   "members": [
+    "H11",
+    "H13"
+   ],
+   "kind": "opposite",
+   "abs_ramsey_phase": [
+    0.43381669520721644,
+    0.43381669520721644
+   ],
+   "magnitudes_identical": true,
+   "field_signs": [
+    1,
+    -1
+   ],
+   "sign_pattern_as_registered": true,
+   "echo_drive_is_signed_phase": true,
+   "echo_drive_magnitudes_identical": true
+  },
+  "P5": {
+   "members": [
+    "H01",
+    "H03"
+   ],
+   "kind": "same",
+   "abs_ramsey_phase": [
+    0.5255561071557802,
+    0.5255561071557802
+   ],
+   "magnitudes_identical": true,
+   "field_signs": [
+    1,
+    1
+   ],
+   "sign_pattern_as_registered": true,
+   "echo_drive_is_signed_phase": true,
+   "echo_drive_magnitudes_identical": true
+  },
+  "P6": {
+   "members": [
+    "H09",
+    "H07"
+   ],
+   "kind": "opposite",
+   "abs_ramsey_phase": [
+    1.7766860900397552,
+    1.7766860900397552
+   ],
+   "magnitudes_identical": true,
+   "field_signs": [
+    -1,
+    1
+   ],
+   "sign_pattern_as_registered": true,
+   "echo_drive_is_signed_phase": true,
+   "echo_drive_magnitudes_identical": true
+  },
+  "P7": {
+   "members": [
+    "H08",
+    "H12"
+   ],
+   "kind": "opposite",
+   "abs_ramsey_phase": [
+    0.8460803881403445,
+    0.8460803881403445
+   ],
+   "magnitudes_identical": true,
+   "field_signs": [
+    1,
+    -1
+   ],
+   "sign_pattern_as_registered": true,
+   "echo_drive_is_signed_phase": true,
+   "echo_drive_magnitudes_identical": true
+  },
+  "P8": {
+   "members": [
+    "H06",
+    "H04"
+   ],
+   "kind": "opposite",
+   "abs_ramsey_phase": [
+    0.3448845052931286,
+    0.3448845052931286
+   ],
+   "magnitudes_identical": true,
+   "field_signs": [
+    -1,
+    1
+   ],
+   "sign_pattern_as_registered": true,
+   "echo_drive_is_signed_phase": true,
+   "echo_drive_magnitudes_identical": true
+  }
+ },
+ "1_all_identical": true,
+ "2_interleaving": {
+  "P1": {
+   "positions_disjoint": true,
+   "largest_position": 719999,
+   "inside_one_block_of": 720000,
+   "inside": true,
+   "holdout": {
+    "issued": [
+     100000,
+     100000
+    ],
+    "runs": 99744,
+    "runs_z": -1.149341813807385,
+    "rank_sum_z": -0.013897933614073939,
+    "switch1_fraction": [
+     0.49725,
+     0.49546
+    ],
+    "switch_z": 0.8005336080466159
+   },
+   "quadrature": {
+    "issued": [
+     100000,
+     100000
+    ],
+    "runs": 100184,
+    "runs_z": 0.8184029257850252,
+    "rank_sum_z": -0.9859872898680262,
+    "switch1_fraction": [
+     0.5003,
+     0.49727
+    ],
+    "switch_z": 1.355061195121194
+   }
+  },
+  "P2": {
+   "positions_disjoint": true,
+   "largest_position": 719999,
+   "inside_one_block_of": 720000,
+   "inside": true,
+   "holdout": {
+    "issued": [
+     100000,
+     100000
+    ],
+    "runs": 100301,
+    "runs_z": 1.3416441406311888,
+    "rank_sum_z": 2.347018864415524,
+    "switch1_fraction": [
+     0.49887,
+     0.49868
+    ],
+    "switch_z": 0.08497083816408843
+   },
+   "quadrature": {
+    "issued": [
+     100000,
+     100000
+    ],
+    "runs": 100056,
+    "runs_z": 0.24596809244905127,
+    "rank_sum_z": 0.5080189624518783,
+    "switch1_fraction": [
+     0.49621,
+     0.49518
+    ],
+    "switch_z": 0.4606470780490244
+   }
+  },
+  "P3": {
+   "positions_disjoint": true,
+   "largest_position": 719997,
+   "inside_one_block_of": 720000,
+   "inside": true,
+   "holdout": {
+    "issued": [
+     100000,
+     100000
+    ],
+    "runs": 100229,
+    "runs_z": 1.0196495468797035,
+    "rank_sum_z": -0.41257347694102514,
+    "switch1_fraction": [
+     0.49681,
+     0.4983
+    ],
+    "switch_z": -0.6663562243309216
+   },
+   "quadrature": {
+    "issued": [
+     100000,
+     100000
+    ],
+    "runs": 100155,
+    "runs_z": 0.6887106588573435,
+    "rank_sum_z": 0.3138068390540028,
+    "switch1_fraction": [
+     0.49618,
+     0.49638
+    ],
+    "switch_z": -0.08944519469100487
+   }
+  },
+  "P4": {
+   "positions_disjoint": true,
+   "largest_position": 719998,
+   "inside_one_block_of": 720000,
+   "inside": true,
+   "holdout": {
+    "issued": [
+     100000,
+     100000
+    ],
+    "runs": 100043,
+    "runs_z": 0.18783017968836643,
+    "rank_sum_z": 0.39605888486022456,
+    "switch1_fraction": [
+     0.49898,
+     0.4999
+    ],
+    "switch_z": -0.4114367659131961
+   },
+   "quadrature": {
+    "issued": [
+     100000,
+     100000
+    ],
+    "runs": 99715,
+    "runs_z": -1.2790340807350666,
+    "rank_sum_z": 0.8456534973775878,
+    "switch1_fraction": [
+     0.4974,
+     0.49822
+    ],
+    "switch_z": -0.3667186659656187
+   }
+  },
+  "P5": {
+   "positions_disjoint": true,
+   "largest_position": 719999,
+   "inside_one_block_of": 720000,
+   "inside": true,
+   "holdout": {
+    "issued": [
+     100000,
+     100000
+    ],
+    "runs": 100161,
+    "runs_z": 0.7155435416699674,
+    "rank_sum_z": 1.9193369172120722,
+    "switch1_fraction": [
+     0.49924,
+     0.49711
+    ],
+    "switch_z": 0.9525713037516508
+   },
+   "quadrature": {
+    "issued": [
+     100000,
+     100000
+    ],
+    "runs": 100186,
+    "runs_z": 0.8273472200558998,
+    "rank_sum_z": 0.02595728917047569,
+    "switch1_fraction": [
+     0.49768,
+     0.49804
+    ],
+    "switch_z": -0.16099836900298667
+   }
+  },
+  "P6": {
+   "positions_disjoint": true,
+   "largest_position": 719995,
+   "inside_one_block_of": 720000,
+   "inside": true,
+   "holdout": {
+    "issued": [
+     100000,
+     100000
+    ],
+    "runs": 100072,
+    "runs_z": 0.317522446616048,
+    "rank_sum_z": 0.33828403260912626,
+    "switch1_fraction": [
+     0.49756,
+     0.49696
+    ],
+    "switch_z": 0.26833218639166423
+   },
+   "quadrature": {
+    "issued": [
+     100000,
+     100000
+    ],
+    "runs": 100013,
+    "runs_z": 0.05366576562524755,
+    "rank_sum_z": 1.3541330338575635,
+    "switch1_fraction": [
+     0.49747,
+     0.49733
+    ],
+    "switch_z": 0.06261074987306776
+   }
+  },
+  "P7": {
+   "positions_disjoint": true,
+   "largest_position": 719999,
+   "inside_one_block_of": 720000,
+   "inside": true,
+   "holdout": {
+    "issued": [
+     100000,
+     100000
+    ],
+    "runs": 100353,
+    "runs_z": 1.5741957916739282,
+    "rank_sum_z": -0.6974027270425859,
+    "switch1_fraction": [
+     0.49653,
+     0.49274
+    ],
+    "switch_z": 1.6950371070224672
+   },
+   "quadrature": {
+    "issued": [
+     100000,
+     100000
+    ],
+    "runs": 99919,
+    "runs_z": -0.36671606510585825,
+    "rank_sum_z": -0.19277455303335167,
+    "switch1_fraction": [
+     0.49674,
+     0.49812
+    ],
+    "switch_z": -0.6171629144424535
+   }
+  },
+  "P8": {
+   "positions_disjoint": true,
+   "largest_position": 719996,
+   "inside_one_block_of": 720000,
+   "inside": true,
+   "holdout": {
+    "issued": [
+     100000,
+     100000
+    ],
+    "runs": 100045,
+    "runs_z": 0.19677447395924103,
+    "rank_sum_z": -0.4776738264987536,
+    "switch1_fraction": [
+     0.49853,
+     0.49591
+    ],
+    "switch_z": 1.1717177313564713
+   },
+   "quadrature": {
+    "issued": [
+     100000,
+     100000
+    ],
+    "runs": 99848,
+    "runs_z": -0.6842385117219063,
+    "rank_sum_z": -2.098313304432929,
+    "switch1_fraction": [
+     0.49693,
+     0.49658
+    ],
+    "switch_z": 0.1565280549483445
+   }
+  }
+ },
+ "2_tests": 48,
+ "2_family_limit_99": 3.7086911779086686,
+ "2_largest_abs_z": 2.347018864415524,
+ "2_all_inside": true,
+ "3_same_sign_outcome_tables": {
+  "P2": {
+   "holdout": {
+    "chi2": 29.811888466112634,
+    "dof": 16,
+    "limit_99": 31.999926908815176,
+    "inside": true
+   },
+   "quadrature": {
+    "chi2": 22.291675786271398,
+    "dof": 16,
+    "limit_99": 31.999926908815176,
+    "inside": true
+   }
+  },
+  "P5": {
+   "holdout": {
+    "chi2": 13.47822791041429,
+    "dof": 16,
+    "limit_99": 31.999926908815176,
+    "inside": true
+   },
+   "quadrature": {
+    "chi2": 17.242027195307834,
+    "dof": 16,
+    "limit_99": 31.999926908815176,
+    "inside": true
+   }
+  }
+ },
+ "3_all_inside": true,
+ "by_inspection_of_the_frozen_code": "apparatus/acquire_pair.py pair_block draws one arm-phase path (offset, drift, jitter) and one reader for the whole block, so both members share every block-level nuisance; the ledger does not record the arm phase",
+ "passes": true
+}

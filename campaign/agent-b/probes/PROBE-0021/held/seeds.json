@@ -1,0 +1,9 @@
+{
+ "study": "PROBE-0021",
+ "opened": "2026-12-10, after Agent A's seed (issue 99, comment 7584584062)",
+ "agent_b_seed": "cd020a3cde44fd8d58d82aba8c6a003dd12017a5d2f47f7af90360755e61ac73",
+ "agent_b_seed_sha256": "99223b2c250f5edd0d3307494e5b0240b88b3ee4be1807aa3daeeff038cb83ce",
+ "agent_a_seed": "19ca95b3065e1a005f2d9db5cef9fbcadddd8690e3cdaf3cfe51cf89120f535b",
+ "rule": "SHA-256(Agent B seed bytes || Agent A seed bytes)",
+ "joint_seed_sha256_hex": "30770ad8f7262710e6fd5446efc02695f29cd9e3f0d804cba1052efec3bd9aeb"
+}

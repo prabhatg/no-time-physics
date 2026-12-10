@@ -1,0 +1,33 @@
+{
+ "study": "PROBE-0020",
+ "agent": "B",
+ "question": "Does the expansion rate fixed by the sound-horizon ruler predict what one-step distance instruments read?",
+ "observable": "H0 in km/s/Mpc",
+ "sign": "z = (H0 of the instrument - H0 of the calibration) / sqrt(u_instrument^2 + u_calibration^2); positive means the instrument reads a faster expansion. For an asymmetric uncertainty the side facing the calibration value is used.",
+ "calibrations": {
+  "ruler": {"role": "candidate", "H0": "67.4", "u": "0.5", "what": "sound horizon read in the cosmic microwave background, base LambdaCDM",
+            "source": "Planck Collaboration, Planck 2018 results. VI. Cosmological parameters, Astronomy and Astrophysics 641, A6 (2020), arXiv:1807.06209, abstract", "read": "2026-12-10, before the freeze"},
+  "ladder": {"role": "rival", "H0": "73.04", "u": "1.04", "what": "parallax, masers and eclipsing binaries to Cepheids to type Ia supernovae, baseline",
+             "source": "Riess and others, Astrophysical Journal Letters 934, L7 (2022), arXiv:2112.04510, abstract", "read": "2026-12-10, before the freeze"}
+ },
+ "selection_rule": "One reading per method that measures an absolute distance in one step, uses neither a rung calibrated on Cepheids or the tip of the red giant branch nor the sound horizon, needs no expansion model beyond the low-redshift Hubble law or the flat LambdaCDM background the paper itself states, and reports H0 with an uncertainty of at most 10% on the side facing each calibration. The latest collaboration result per method as of the freeze.",
+ "held_out_sources": [
+  {"id": "MASER-2020", "method": "water megamasers in six galaxies in the Hubble flow, geometric distances from VLBI and orbital dynamics", "source": "Pesce and others, The Megamaser Cosmology Project. XIII, Astrophysical Journal Letters 891, L1 (2020)", "seen": "remembered roughly, not checked"},
+  {"id": "LENS-latest", "method": "time delays between images of strongly lensed quasars, with the lens mass profiles constrained by stellar kinematics", "source": "the most recent TDCOSMO collaboration result for flat LambdaCDM as of 2026-12-10; identified by search at transcription and recorded with its reference", "seen": "remembered only as lying between the two calibrations with a few per cent uncertainty"},
+  {"id": "SIREN-GW170817", "method": "gravitational-wave amplitude of a binary neutron star merger with its host redshift, inclination constrained by radio imaging of the jet", "source": "Hotokezaka and others, Nature Astronomy 3, 940 (2019)", "seen": "remembered roughly, not checked"},
+  {"id": "SNII-2024", "method": "type II supernovae, distances from tailored spectral modelling of the expanding photosphere", "source": "Vogl and others, No rungs attached: a distance-ladder free determination of the Hubble constant through type II supernova spectral modelling (2024)", "seen": "remembered roughly, with a statistical uncertainty only"}
+ ],
+ "excluded_by_the_rule": [
+  {"method": "tip of the red giant branch, surface-brightness fluctuations, Tully-Fisher, Mira variables, type II supernovae standardised on Cepheid or TRGB hosts", "why": "a rung calibrated on the same anchors or hosts as the ladder"},
+  {"method": "baryon acoustic oscillations with a nucleosynthesis prior, ground-based microwave background experiments", "why": "use the sound horizon"},
+  {"method": "cosmic chronometers, gamma-ray attenuation, fast radio bursts", "why": "need a stellar-evolution, background-light or baryon model, or an expansion model over a long redshift range"},
+  {"method": "Sunyaev-Zeldovich clusters, GW170817 without the jet constraint, dark sirens", "why": "uncertainty above 10%"}
+ ],
+ "reading_rule": [
+  "1. The H0 the paper gives as its headline result for flat LambdaCDM or the low-redshift Hubble law, with its uncertainty; statistical and systematic parts added in quadrature when both are given.",
+  "2. Asymmetric uncertainties are kept two-sided.",
+  "3. If a paper gives only a statistical uncertainty, that is recorded with a flag and used; the result page must say so.",
+  "4. A reading that turns out to breach the selection rule (a hidden ladder rung, the sound horizon, more than 10%) is recorded as excluded with the reason. Fewer than three of the four found and admitted: UNRESOLVED-INCOMPLETE."
+ ],
+ "seen_before_the_freeze": "Agent B remembers approximate values for three of the four and the general position of the fourth. No held-out value is written in the frozen study. The selection rule was written knowing those approximate values; that is why it is a rule about method, stated with its exclusions, and why a leave-one-out table is registered."
+}

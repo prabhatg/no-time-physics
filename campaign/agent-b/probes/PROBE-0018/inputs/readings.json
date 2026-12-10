@@ -1,0 +1,28 @@
+{
+ "study": "PROBE-0018",
+ "transcribed": "2026-12-10, after Agent A's forecast (issue 94, comment 7584570510)",
+ "sources": {
+  "SgrA": "Event Horizon Telescope Collaboration, First Sagittarius A* Event Horizon Telescope Results. VI. Testing the Black Hole Metric, Astrophysical Journal Letters 930, L17 (2022); full text read at https://pure.uva.nl/ws/files/77438522/First_Sagittarius_A_Event_Horizon_Telescope_Results_VI.pdf through an extraction model. Section 5 states the two bounds the paper adopts for its metric tests; Table 2 gives every method. The extraction dropped signs and superscripts; the typeset form of the two fiducial bounds was taken from equation 35 of arXiv:2208.01995, which quotes them.",
+  "M87": "Event Horizon Telescope Collaboration, Astrophysical Journal Letters 875, L6 (2019), arXiv:1906.11243, Section 9.5, read through an extraction model"
+ },
+ "how_the_reading_rule_was_applied": "The rule named the paper's abstract or conclusions for Sgr A*. Neither gives a per-prior number; the paper states its per-prior bounds in Section 5 and calls the analyses behind them fiducial (eht-imaging with the GRMHD calibration). Those two bounds are taken as the readings. The rule's fallback, the unweighted mean of the per-method central values with the largest uncertainties, is transcribed among the secondary readings and scored beside them. This choice was written down before the scorer was run.",
+ "orbit_priors_as_adopted_by_the_2022_paper": {"VLTI_theta_g_microarcsec": "5.125 +/- 0.009 +/- 0.020", "Keck_theta_g_microarcsec": "4.92 +/- 0.03 +/- 0.01"},
+ "kerr_band_as_printed_in_the_2022_paper": "[-0.075, 0]; the frozen band is [-0.0762, 0]",
+ "held_out": [
+  {"id": "EHT-SgrA-VLTI-2022", "delta": "-0.08", "u_plus": "0.09", "u_minus": "0.09", "where": "Section 5; Table 2, eht-imaging with the GRMHD calibration, VLTI prior"},
+  {"id": "EHT-SgrA-Keck-2022", "delta": "-0.04", "u_plus": "0.09", "u_minus": "0.10", "where": "Section 5; Table 2, eht-imaging with the GRMHD calibration, Keck prior"},
+  {"id": "EHT-M87-stars-2019", "delta": "-0.01", "u_plus": "0.17", "u_minus": "0.17", "where": "Section 9.5, 68% credible interval, stellar-dynamics prior"}
+ ],
+ "rival_G": {"id": "EHT-M87-gas-2019", "delta": "0.78", "u_plus": "0.3", "u_minus": "0.3", "where": "Section 9.5, 68% credible interval, gas-dynamics prior"},
+ "secondary": [
+  {"id": "SgrA-VLTI-SMILI-GRMHD", "delta": "-0.10", "u_plus": "0.12", "u_minus": "0.10"},
+  {"id": "SgrA-VLTI-DIFMAP-GRMHD", "delta": "-0.12", "u_plus": "0.10", "u_minus": "0.08"},
+  {"id": "SgrA-VLTI-mGring-GRMHD", "delta": "-0.17", "u_plus": "0.11", "u_minus": "0.10"},
+  {"id": "SgrA-Keck-SMILI-GRMHD", "delta": "-0.06", "u_plus": "0.13", "u_minus": "0.10"},
+  {"id": "SgrA-Keck-DIFMAP-GRMHD", "delta": "-0.08", "u_plus": "0.09", "u_minus": "0.09"},
+  {"id": "SgrA-Keck-mGring-GRMHD", "delta": "-0.13", "u_plus": "0.11", "u_minus": "0.11"},
+  {"id": "SgrA-VLTI-fallback-mean-of-four-methods", "delta": "-0.1175", "u_plus": "0.12", "u_minus": "0.10"},
+  {"id": "SgrA-Keck-fallback-mean-of-four-methods", "delta": "-0.0775", "u_plus": "0.13", "u_minus": "0.11"}
+ ],
+ "caveat_on_the_secondary_rows": "Table 2 was read from text in which signs and superscripts were lost. Central values are taken as negative, as in the two fiducial rows whose typeset form is known; of the two uncertainties printed for each entry the first is taken as the lower and the second as the upper, the order that reproduces the typeset Keck fiducial row. These rows are outside the family and do not enter the verdict."
+}

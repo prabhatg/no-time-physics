@@ -1,0 +1,119 @@
+{
+ "lane": "PROBE-0018",
+ "agent": "B",
+ "kind": "retrospective comparison of published measurements",
+ "synthetic": false,
+ "units": "dimensionless fractional deviation of the shadow diameter",
+ "family_limit_99": 2.9351994688666982,
+ "candidate_band": [
+  -0.0762,
+  0.0
+ ],
+ "missing_ids": [],
+ "held_out": {
+  "EHT-SgrA-VLTI-2022": {
+   "delta": -0.08,
+   "u_plus": 0.09,
+   "u_minus": 0.09,
+   "z_candidate": -0.0422222222222222
+  },
+  "EHT-SgrA-Keck-2022": {
+   "delta": -0.04,
+   "u_plus": 0.09,
+   "u_minus": 0.1,
+   "z_candidate": 0.0
+  },
+  "EHT-M87-stars-2019": {
+   "delta": -0.01,
+   "u_plus": 0.17,
+   "u_minus": 0.17,
+   "z_candidate": 0.0
+  }
+ },
+ "decision": {
+  "largest_abs_z": 0.0422222222222222,
+  "largest_id": "EHT-SgrA-VLTI-2022",
+  "beyond_family_limit": []
+ },
+ "not_in_the_decision": {
+  "rivals": {
+   "X": {
+    "rule": "exponential metric, g_tt = -exp(-2GM/rc^2) with the matching spatial factor: same first post-Newtonian limit, no horizon, critical impact parameter 2e GM/c^2 against sqrt(27)",
+    "delta": 0.0463,
+    "z": {
+     "EHT-SgrA-VLTI-2022": -1.4033333333333333,
+     "EHT-SgrA-Keck-2022": -0.9588888888888889,
+     "EHT-M87-stars-2019": -0.3311764705882353
+    },
+    "largest_abs_z": 1.4033333333333333,
+    "excluded": false
+   },
+   "Q": {
+    "rule": "a non-rotating central object with the largest charge-like hair (Reissner-Nordstrom, Q = M): critical impact parameter 4 GM/c^2. It changes the precession of S2 by one sixth, inside the 19% uncertainty used in G430",
+    "delta": -0.2302,
+    "z": {
+     "EHT-SgrA-VLTI-2022": 1.6688888888888889,
+     "EHT-SgrA-Keck-2022": 1.9019999999999997,
+     "EHT-M87-stars-2019": 1.2952941176470587
+    },
+    "largest_abs_z": 1.9019999999999997,
+    "excluded": false
+   },
+   "D": {
+    "rule": "a Newtonian dark star: light as particles captured by a surface at 2GM/c^2, critical impact parameter 2*sqrt(2) GM/c^2",
+    "delta": -0.4557,
+    "z": {
+     "EHT-SgrA-VLTI-2022": 4.174444444444444,
+     "EHT-SgrA-Keck-2022": 4.157,
+     "EHT-M87-stars-2019": 2.6217647058823528
+    },
+    "largest_abs_z": 4.174444444444444,
+    "excluded": true
+   }
+  },
+  "gas_dynamics_mass_of_M87": {
+   "id": "EHT-M87-gas-2019",
+   "delta": 0.78,
+   "u_plus": 0.3,
+   "u_minus": 0.3,
+   "z_against_band": 2.6,
+   "excluded_at_family_limit": false,
+   "beyond_2.576": true
+  },
+  "secondary": {
+   "SgrA-VLTI-SMILI-GRMHD": {
+    "delta": -0.1,
+    "z_candidate": -0.19833333333333336
+   },
+   "SgrA-VLTI-DIFMAP-GRMHD": {
+    "delta": -0.12,
+    "z_candidate": -0.4379999999999999
+   },
+   "SgrA-VLTI-mGring-GRMHD": {
+    "delta": -0.17,
+    "z_candidate": -0.8527272727272728
+   },
+   "SgrA-Keck-SMILI-GRMHD": {
+    "delta": -0.06,
+    "z_candidate": 0.0
+   },
+   "SgrA-Keck-DIFMAP-GRMHD": {
+    "delta": -0.08,
+    "z_candidate": -0.0422222222222222
+   },
+   "SgrA-Keck-mGring-GRMHD": {
+    "delta": -0.13,
+    "z_candidate": -0.4890909090909091
+   },
+   "SgrA-VLTI-fallback-mean-of-four-methods": {
+    "delta": -0.1175,
+    "z_candidate": -0.34416666666666657
+   },
+   "SgrA-Keck-fallback-mean-of-four-methods": {
+    "delta": -0.0775,
+    "z_candidate": -0.009999999999999966
+   }
+  }
+ },
+ "verdict": "PASS: the orbital mass-to-distance ratio predicts every shadow within the family-wise limit"
+}

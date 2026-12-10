@@ -1,0 +1,89 @@
+{
+ "study": "PROBE-0018 coverage of the decision rule",
+ "synthetic": true,
+ "sets_per_point": 20000,
+ "family_limit_99": 2.9351994688666982,
+ "uncertainty_sizes": [
+  0.09,
+  0.1,
+  0.17
+ ],
+ "correlation_of_the_two_SgrA_readings": 0.9,
+ "candidate_band": [
+  -0.0762,
+  0.0
+ ],
+ "rival_deltas": {
+  "X": 0.0463,
+  "Q": -0.2302,
+  "D": -0.4557
+ },
+ "by_true_delta": {
+  "+0.0000": {
+   "FAIL_TRANSFER": 0.004,
+   "rival_X_excluded": 0.01495,
+   "rival_Q_excluded": 0.41915,
+   "rival_D_excluded": 0.99075
+  },
+  "-0.0381": {
+   "FAIL_TRANSFER": 0.0027,
+   "rival_X_excluded": 0.0385,
+   "rival_Q_excluded": 0.2619,
+   "rival_D_excluded": 0.9731
+  },
+  "-0.0762": {
+   "FAIL_TRANSFER": 0.0045,
+   "rival_X_excluded": 0.0831,
+   "rival_Q_excluded": 0.1527,
+   "rival_D_excluded": 0.9323
+  },
+  "+0.0463": {
+   "FAIL_TRANSFER": 0.01465,
+   "rival_X_excluded": 0.00825,
+   "rival_Q_excluded": 0.622,
+   "rival_D_excluded": 0.9978
+  },
+  "+0.1500": {
+   "FAIL_TRANSFER": 0.13345,
+   "rival_X_excluded": 0.05425,
+   "rival_Q_excluded": 0.93305,
+   "rival_D_excluded": 1.0
+  },
+  "+0.2500": {
+   "FAIL_TRANSFER": 0.4996,
+   "rival_X_excluded": 0.3032,
+   "rival_Q_excluded": 0.99595,
+   "rival_D_excluded": 1.0
+  },
+  "+0.3500": {
+   "FAIL_TRANSFER": 0.87405,
+   "rival_X_excluded": 0.7255,
+   "rival_Q_excluded": 0.99995,
+   "rival_D_excluded": 1.0
+  },
+  "-0.1500": {
+   "FAIL_TRANSFER": 0.0287,
+   "rival_X_excluded": 0.2802,
+   "rival_Q_excluded": 0.0345,
+   "rival_D_excluded": 0.7357
+  },
+  "-0.2302": {
+   "FAIL_TRANSFER": 0.1442,
+   "rival_X_excluded": 0.61965,
+   "rival_Q_excluded": 0.0089,
+   "rival_D_excluded": 0.3968
+  },
+  "-0.3500": {
+   "FAIL_TRANSFER": 0.61195,
+   "rival_X_excluded": 0.95445,
+   "rival_Q_excluded": 0.07995,
+   "rival_D_excluded": 0.05585
+  },
+  "-0.4557": {
+   "FAIL_TRANSFER": 0.92995,
+   "rival_X_excluded": 0.9978,
+   "rival_Q_excluded": 0.40085,
+   "rival_D_excluded": 0.0088
+  }
+ }
+}

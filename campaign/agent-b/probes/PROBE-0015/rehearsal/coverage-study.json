@@ -1,0 +1,32 @@
+{
+ "study": "PROBE-0015 coverage of the decision rule",
+ "synthetic": true,
+ "sets_per_world": 20000,
+ "family_limit_99": 3.1888152586384755,
+ "uncertainty_sizes_fm": {
+  "Beyer-2017": 0.0095,
+  "Fleurbaey-2018": 0.013,
+  "Bezginov-2019": 0.01,
+  "Grinin-2020": 0.004,
+  "Brandt-2022": 0.005,
+  "Xiong-2019": 0.014,
+  "Mihovilovic-2021": 0.033
+ },
+ "worlds": {
+  "one-length": {
+   "FAIL-TRANSFER": 0.0092,
+   "PASS": 0.9908
+  },
+  "older-value": {
+   "FAIL-TRANSFER": 1.0
+  },
+  "one-high": {
+   "FAIL-TRANSFER": 0.7943,
+   "PASS": 0.2057
+  },
+  "understated": {
+   "FAIL-TRANSFER": 0.5596,
+   "PASS": 0.4404
+  }
+ }
+}
