@@ -1,0 +1,50 @@
+{
+ "lane": "PROBE-0026",
+ "kind": "synthetic rehearsal, no published reading",
+ "verdicts": {
+  "one-length": "PASS: all 8 scored primary readings within the limit",
+  "echo-excess": "FAIL-TRANSFER: 2 of 8 scored primary readings beyond the limit (triangulation 1, gravitational 1)",
+  "gravitational-bias": "FAIL-TRANSFER: 1 of 8 scored primary readings beyond the limit (triangulation 0, gravitational 1)",
+  "campaign-bias": "FAIL-TRANSFER: 1 of 8 scored primary readings beyond the limit (triangulation 1, gravitational 0)",
+  "most-unread": "UNRESOLVED-INCOMPLETE: none beyond the limit, 2 primary readings scored, three needed",
+  "control-not-flagged": "NO-CALL: the control that must be flagged lies within the limit"
+ },
+ "coverage": {
+  "worlds_per_row": 4000,
+  "candidate_true": {
+   "primary_verdict_not_PASS": 39,
+   "fraction": 0.00975,
+   "nominal_for_eight_independent_primary_readings": 0.00797205593005601
+  },
+  "excess": {
+   "-1e-04": {
+    "fail_transfer_fraction": 0.043,
+    "rival_favoured_fraction": 0.022
+   },
+   "-2e-04": {
+    "fail_transfer_fraction": 0.37,
+    "rival_favoured_fraction": 0.354
+   },
+   "-3e-04": {
+    "fail_transfer_fraction": 0.853,
+    "rival_favoured_fraction": 0.863
+   },
+   "-5e-04": {
+    "fail_transfer_fraction": 1.0,
+    "rival_favoured_fraction": 1.0
+   },
+   "-8e-04": {
+    "fail_transfer_fraction": 1.0,
+    "rival_favoured_fraction": 1.0
+   },
+   "+3e-04": {
+    "fail_transfer_fraction": 0.872,
+    "rival_favoured_fraction": 0.876
+   },
+   "+8e-04": {
+    "fail_transfer_fraction": 1.0,
+    "rival_favoured_fraction": 1.0
+   }
+  }
+ }
+}

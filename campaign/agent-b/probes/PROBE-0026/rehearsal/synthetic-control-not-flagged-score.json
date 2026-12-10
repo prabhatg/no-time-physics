@@ -1,0 +1,539 @@
+{
+ "agent": "B",
+ "by_class": {
+  "D": {
+   "chi_square_about_the_mean": 0.05237623762370702,
+   "inverse_variance_mean": 8.795243663366335,
+   "its_sigma": 0.0005970223141259933,
+   "note": "readings of one campaign are not independent; this mean treats them as if they were",
+   "registered": 2,
+   "scored": 2,
+   "z_of_the_mean": 1.2735765099612306
+  },
+  "R": {
+   "chi_square_about_the_mean": 6.57598236950495,
+   "inverse_variance_mean": 499.0032114200183,
+   "its_sigma": 0.0008560554186285666,
+   "note": "readings of one campaign are not independent; this mean treats them as if they were",
+   "registered": 4,
+   "scored": 4,
+   "z_of_the_mean": -1.1615677149375145
+  },
+  "S": {
+   "chi_square_about_the_mean": 0.0,
+   "inverse_variance_mean": 8.79341,
+   "its_sigma": 0.0008,
+   "note": "readings of one campaign are not independent; this mean treats them as if they were",
+   "registered": 1,
+   "scored": 1,
+   "z_of_the_mean": -1.3400128533938758
+  },
+  "T": {
+   "chi_square_about_the_mean": 3.6589584660370864,
+   "inverse_variance_mean": 8.794777921269935,
+   "its_sigma": 0.0011052933506077829,
+   "note": "readings of one campaign are not independent; this mean treats them as if they were",
+   "registered": 6,
+   "scored": 6,
+   "z_of_the_mean": 0.267129862798297
+  },
+  "V": {
+   "chi_square_about_the_mean": 3.9821557692310843,
+   "inverse_variance_mean": 8.788532307692307,
+   "its_sigma": 0.0033282011773513747,
+   "note": "readings of one campaign are not independent; this mean treats them as if they were",
+   "registered": 2,
+   "scored": 2,
+   "z_of_the_mean": -1.7877798082111067
+  }
+ },
+ "campaigns_with_a_primary_reading_beyond": [],
+ "control": {
+  "flagged": false,
+  "prediction": 499.0052,
+  "sigma": 0.01,
+  "sigma_prediction": 0.0014825796886582655,
+  "value": 499.0032,
+  "z": -0.19783754169267653
+ },
+ "held_out": {
+  "D-LUNAR-INEQUALITY-1911": {
+   "beyond": false,
+   "campaign": "LUNAR-THEORY-BROWN",
+   "class": "D",
+   "prediction": 8.794482581918938,
+   "secondary": false,
+   "sigma": 0.006,
+   "sigma_prediction": 2.6129028812148488e-05,
+   "u_kind": "standard",
+   "value": 8.79661,
+   "z": 0.3545663180858991
+  },
+  "D-RABE-1950": {
+   "beyond": false,
+   "campaign": "EROS-ORBIT-1926-45",
+   "class": "D",
+   "prediction": 8.794482581918938,
+   "secondary": false,
+   "sigma": 0.0006,
+   "sigma_prediction": 2.6129028812148488e-05,
+   "u_kind": "standard",
+   "value": 8.79523,
+   "z": 1.244517271181446
+  },
+  "R-GOLDSTONE-1961": {
+   "beyond": false,
+   "campaign": "RADAR-GOLDSTONE-1961",
+   "class": "R",
+   "prediction": 499.0052,
+   "secondary": false,
+   "sigma": 0.001,
+   "sigma_prediction": 0.0014825796886582655,
+   "u_kind": "standard",
+   "value": 499.00295,
+   "z": -1.258173113723794
+  },
+  "R-JODRELL-1961": {
+   "beyond": false,
+   "campaign": "RADAR-JODRELL-1961",
+   "class": "R",
+   "prediction": 499.0052,
+   "secondary": false,
+   "sigma": 0.017,
+   "sigma_prediction": 0.0014825796886582655,
+   "u_kind": "standard",
+   "value": 499.03556,
+   "z": 1.77912942113631
+  },
+  "R-RCA-1961": {
+   "beyond": false,
+   "campaign": "RADAR-RCA-1961",
+   "class": "R",
+   "prediction": 499.0052,
+   "secondary": false,
+   "sigma": 0.003,
+   "sigma_prediction": 0.0014825796886582655,
+   "u_kind": "standard",
+   "value": 498.99943,
+   "z": -1.7242679539923853
+  },
+  "R-USSR-1961": {
+   "beyond": false,
+   "campaign": "RADAR-USSR-1961",
+   "class": "R",
+   "prediction": 499.0052,
+   "secondary": false,
+   "sigma": 0.002,
+   "sigma_prediction": 0.0014825796886582655,
+   "u_kind": "standard",
+   "value": 499.00549,
+   "z": 0.116485192523801
+  },
+  "S-PIONEER-V-1960": {
+   "beyond": false,
+   "campaign": "PIONEER-V",
+   "class": "S",
+   "prediction": 8.794482581918938,
+   "secondary": false,
+   "sigma": 0.0008,
+   "sigma_prediction": 2.6129028812148488e-05,
+   "u_kind": "standard",
+   "value": 8.79341,
+   "z": -1.3400128533938758
+  },
+  "T-EROS-1900-HINKS-MICR": {
+   "beyond": false,
+   "campaign": "EROS-1900-01",
+   "class": "T",
+   "implied_earth_radius_km": 6376.50767409831,
+   "implied_radius_minus_primary_km": -1.8803259016895026,
+   "prediction": 8.794482581918938,
+   "secondary": false,
+   "sigma": 0.004,
+   "sigma_prediction": 2.6129028812148488e-05,
+   "u_kind": "standard",
+   "value": 8.79189,
+   "z": -0.6481316518686838
+  },
+  "T-EROS-1900-HINKS-PHOT": {
+   "beyond": false,
+   "campaign": "EROS-1900-01",
+   "class": "T",
+   "implied_earth_radius_km": 6376.6382229769515,
+   "implied_radius_minus_primary_km": -1.7497770230484093,
+   "prediction": 8.794482581918938,
+   "secondary": false,
+   "sigma": 0.003,
+   "sigma_prediction": 2.6129028812148488e-05,
+   "u_kind": "standard",
+   "value": 8.79207,
+   "z": -0.8041634722560163
+  },
+  "T-EROS-1900-PERRINE": {
+   "beyond": false,
+   "campaign": "EROS-1900-01",
+   "class": "T",
+   "implied_earth_radius_km": 6380.395129595643,
+   "implied_radius_minus_primary_km": 2.007129595643164,
+   "prediction": 8.794482581918938,
+   "secondary": false,
+   "sigma": 0.003,
+   "sigma_prediction": 2.6129028812148488e-05,
+   "u_kind": "standard",
+   "value": 8.79725,
+   "z": 0.9224377069984503
+  },
+  "T-EROS-1931": {
+   "beyond": false,
+   "campaign": "EROS-1930-31",
+   "class": "T",
+   "implied_earth_radius_km": 6378.567445294657,
+   "implied_radius_minus_primary_km": 0.1794452946569436,
+   "prediction": 8.794482581918938,
+   "secondary": false,
+   "sigma": 0.0015,
+   "sigma_prediction": 2.6129028812148488e-05,
+   "u_kind": "standard",
+   "value": 8.79473,
+   "z": 0.16492036806139243
+  },
+  "T-GILL-1889": {
+   "beyond": false,
+   "campaign": "MINOR-PLANETS-1888-89",
+   "class": "T",
+   "implied_earth_radius_km": 6382.701493118312,
+   "implied_radius_minus_primary_km": 4.313493118312181,
+   "prediction": 8.794482581918938,
+   "secondary": false,
+   "sigma": 0.0045,
+   "sigma_prediction": 2.6129028812148488e-05,
+   "u_kind": "standard",
+   "value": 8.80043,
+   "z": 1.3216261834176024
+  },
+  "T-MARS-1924": {
+   "beyond": false,
+   "campaign": "MARS-1924",
+   "class": "T",
+   "implied_earth_radius_km": 6377.675361290606,
+   "implied_radius_minus_primary_km": -0.7126387093940139,
+   "prediction": 8.794482581918938,
+   "secondary": false,
+   "sigma": 0.005,
+   "sigma_prediction": 2.6129028812148488e-05,
+   "u_kind": "standard",
+   "value": 8.7935,
+   "z": -0.19651370050517064
+  },
+  "V-ABERRATION-1911": {
+   "beyond": false,
+   "campaign": "ABERRATION-NEWCOMB",
+   "class": "V",
+   "prediction": 8.794482581918938,
+   "secondary": false,
+   "sigma": 0.006,
+   "sigma_prediction": 2.6129028812148488e-05,
+   "u_kind": "standard",
+   "value": 8.77857,
+   "z": -2.6520718388479736
+  },
+  "V-RADIAL-1928": {
+   "beyond": false,
+   "campaign": "RADIAL-VELOCITIES-CAPE",
+   "class": "V",
+   "prediction": 8.794482581918938,
+   "secondary": false,
+   "sigma": 0.004,
+   "sigma_prediction": 2.6129028812148488e-05,
+   "u_kind": "standard",
+   "value": 8.79296,
+   "z": -0.38063735884984035
+  }
+ },
+ "lane": "PROBE-0026",
+ "limit": 3.291,
+ "not_read": [],
+ "prediction": {
+  "au_km": 149597995.46278158,
+  "earth_radius_km": 6378.388,
+  "light_seconds": 499.0052,
+  "parallax_arcsec": 8.794482581918938,
+  "sigma_light_seconds": 0.0014825796886582655,
+  "sigma_parallax_arcsec": 2.6129028812148488e-05,
+  "small_angle_value_minus_arcsin_arcsec": -2.664584997091879e-09
+ },
+ "primary_beyond": [],
+ "primary_beyond_gravitational": 0,
+ "primary_beyond_triangulation": 0,
+ "primary_campaigns_scored": 6,
+ "primary_scored": 8,
+ "registered": 15,
+ "reported_apart_from_the_verdict": {
+  "R": {
+   "beyond": [],
+   "registered": 4,
+   "scored": 4
+  },
+  "S": {
+   "beyond": [],
+   "registered": 1,
+   "scored": 1
+  },
+  "V": {
+   "beyond": [],
+   "registered": 2,
+   "scored": 2
+  }
+ },
+ "rival_R1": {
+  "beyond": [],
+  "calibration_reading": "T-EROS-1931",
+  "held_out": [
+   "T-GILL-1889",
+   "T-EROS-1900-HINKS-PHOT",
+   "T-EROS-1900-HINKS-MICR",
+   "T-EROS-1900-PERRINE",
+   "T-MARS-1924",
+   "D-RABE-1950",
+   "D-LUNAR-INEQUALITY-1911"
+  ],
+  "implied_echo_distance_over_triangulated_minus_one": 2.81333300460318e-05,
+  "joint_log_density": {
+   "candidate": 31.254100560492258,
+   "candidate_minus_rival": 0.28401402697682343,
+   "rival": 30.970086533515435
+  },
+  "marginal_sum_log_density": {
+   "candidate": 31.253915227070298,
+   "candidate_minus_rival": 0.37722009535656653,
+   "rival": 30.87669513171373
+  },
+  "parallax": 8.79473,
+  "read": true,
+  "sigma": 0.0015,
+  "standing": "not separated",
+  "standing_from_marginal_sum": "not separated",
+  "z": {
+   "D-LUNAR-INEQUALITY-1911": 0.3039779833788515,
+   "D-RABE-1950": 0.3094922302954647,
+   "T-EROS-1900-HINKS-MICR": -0.6647937160738029,
+   "T-EROS-1900-HINKS-PHOT": -0.79305877601956,
+   "T-EROS-1900-PERRINE": 0.7513188404400849,
+   "T-GILL-1889": 1.2016655108641796,
+   "T-MARS-1924": -0.2356252661643305
+  }
+ },
+ "scored": 15,
+ "sensitivity": {
+  "leave_one_campaign_out": {
+   "EROS-1900-01": {
+    "apart_beyond": {
+     "R": [],
+     "S": [],
+     "V": []
+    },
+    "control_flagged": false,
+    "parallax_arcsec": 8.794482581918938,
+    "primary_beyond": [],
+    "rival_standing": "not separated",
+    "verdict": "NO-CALL: the control that must be flagged lies within the limit"
+   },
+   "EROS-1930-31": {
+    "apart_beyond": {
+     "R": [],
+     "S": [],
+     "V": []
+    },
+    "control_flagged": false,
+    "parallax_arcsec": 8.794482581918938,
+    "primary_beyond": [],
+    "rival_standing": null,
+    "verdict": "NO-CALL: the control that must be flagged lies within the limit"
+   },
+   "EROS-ORBIT-1926-45": {
+    "apart_beyond": {
+     "R": [],
+     "S": [],
+     "V": []
+    },
+    "control_flagged": false,
+    "parallax_arcsec": 8.794482581918938,
+    "primary_beyond": [],
+    "rival_standing": "not separated",
+    "verdict": "NO-CALL: the control that must be flagged lies within the limit"
+   },
+   "LUNAR-THEORY-BROWN": {
+    "apart_beyond": {
+     "R": [],
+     "S": [],
+     "V": []
+    },
+    "control_flagged": false,
+    "parallax_arcsec": 8.794482581918938,
+    "primary_beyond": [],
+    "rival_standing": "not separated",
+    "verdict": "NO-CALL: the control that must be flagged lies within the limit"
+   },
+   "MARS-1924": {
+    "apart_beyond": {
+     "R": [],
+     "S": [],
+     "V": []
+    },
+    "control_flagged": false,
+    "parallax_arcsec": 8.794482581918938,
+    "primary_beyond": [],
+    "rival_standing": "not separated",
+    "verdict": "NO-CALL: the control that must be flagged lies within the limit"
+   },
+   "MINOR-PLANETS-1888-89": {
+    "apart_beyond": {
+     "R": [],
+     "S": [],
+     "V": []
+    },
+    "control_flagged": false,
+    "parallax_arcsec": 8.794482581918938,
+    "primary_beyond": [],
+    "rival_standing": "not separated",
+    "verdict": "NO-CALL: the control that must be flagged lies within the limit"
+   }
+  },
+  "radius_grid": {
+   "Bessel 1841": {
+    "apart_beyond": {
+     "R": [],
+     "S": [],
+     "V": []
+    },
+    "control_flagged": false,
+    "parallax_arcsec": 8.793116410858293,
+    "primary_beyond": [
+     "D-RABE-1950"
+    ],
+    "radius_km": 6377.397155,
+    "rival_standing": "favoured over the candidate",
+    "verdict": "NO-CALL: the control that must be flagged lies within the limit"
+   },
+   "Clarke 1866": {
+    "apart_beyond": {
+     "R": [],
+     "S": [],
+     "V": []
+    },
+    "control_flagged": false,
+    "parallax_arcsec": 8.794232192943253,
+    "primary_beyond": [],
+    "radius_km": 6378.2064,
+    "rival_standing": "not separated",
+    "verdict": "NO-CALL: the control that must be flagged lies within the limit"
+   },
+   "Clarke 1880": {
+    "apart_beyond": {
+     "R": [],
+     "S": [],
+     "V": []
+    },
+    "control_flagged": false,
+    "parallax_arcsec": 8.794291129489318,
+    "primary_beyond": [],
+    "radius_km": 6378.249145,
+    "rival_standing": "not separated",
+    "verdict": "NO-CALL: the control that must be flagged lies within the limit"
+   },
+   "GRS 1967": {
+    "apart_beyond": {
+     "R": [],
+     "S": [],
+     "V": []
+    },
+    "control_flagged": false,
+    "parallax_arcsec": 8.794168216905412,
+    "primary_beyond": [],
+    "radius_km": 6378.16,
+    "rival_standing": "not separated",
+    "verdict": "NO-CALL: the control that must be flagged lies within the limit"
+   },
+   "GRS 1980": {
+    "apart_beyond": {
+     "R": [],
+     "S": [],
+     "V": []
+    },
+    "control_flagged": false,
+    "parallax_arcsec": 8.794136504645277,
+    "primary_beyond": [],
+    "radius_km": 6378.137,
+    "rival_standing": "not separated",
+    "verdict": "NO-CALL: the control that must be flagged lies within the limit"
+   },
+   "International 1924": {
+    "apart_beyond": {
+     "R": [],
+     "S": [],
+     "V": []
+    },
+    "control_flagged": false,
+    "parallax_arcsec": 8.794482581918938,
+    "primary_beyond": [],
+    "radius_km": 6378.388,
+    "rival_standing": "not separated",
+    "verdict": "NO-CALL: the control that must be flagged lies within the limit"
+   },
+   "Krasovsky 1940": {
+    "apart_beyond": {
+     "R": [],
+     "S": [],
+     "V": []
+    },
+    "control_flagged": false,
+    "parallax_arcsec": 8.794285414388524,
+    "primary_beyond": [],
+    "radius_km": 6378.245,
+    "rival_standing": "not separated",
+    "verdict": "NO-CALL: the control that must be flagged lies within the limit"
+   },
+   "radius used by the Millstone authors": {
+    "apart_beyond": {
+     "R": [],
+     "S": [],
+     "V": []
+    },
+    "control_flagged": false,
+    "parallax_arcsec": 8.794154428966221,
+    "primary_beyond": [],
+    "radius_km": 6378.15,
+    "rival_standing": "not separated",
+    "verdict": "NO-CALL: the control that must be flagged lies within the limit"
+   }
+  },
+  "shared_radius_uncertainty": {
+   "apart_beyond": {
+    "R": [],
+    "S": [],
+    "V": []
+   },
+   "control_flagged": false,
+   "parallax_arcsec": 8.794482581918938,
+   "primary_beyond": [],
+   "rival_standing": "not separated",
+   "u_radius_km": 0.15,
+   "verdict": "NO-CALL: the control that must be flagged lies within the limit"
+  },
+  "unlabelled_uncertainties_widened_as_probable_errors": {
+   "apart_beyond": {
+    "R": [],
+    "S": [],
+    "V": []
+   },
+   "control_flagged": false,
+   "parallax_arcsec": 8.794482581918938,
+   "primary_beyond": [],
+   "rival_standing": "not separated",
+   "verdict": "NO-CALL: the control that must be flagged lies within the limit"
+  }
+ },
+ "sign": "reading minus prediction",
+ "units": "class R in light-seconds for one astronomical unit; other classes in seconds of arc",
+ "verdict": "NO-CALL: the control that must be flagged lies within the limit"
+}
