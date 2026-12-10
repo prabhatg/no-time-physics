@@ -1,0 +1,107 @@
+{
+ "study": "LAW-0032",
+ "agent": "B",
+ "kind": "frozen forecasts of Agent B's rules from public commissioning records",
+ "observable": "routed share q = r_A / (r_A + r_B) per held arm",
+ "arms": [
+  "H1_double_N",
+  "H2_changed_order",
+  "H3_changed_depth",
+  "H4_calibration_path"
+ ],
+ "calibration_share": {
+  "q": 0.49916711802397473,
+  "sd": 0.0015983884377918376,
+  "routed": 97853
+ },
+ "scatter_bench_line": {
+  "intercept": 0.4980118434894836,
+  "slope_per_mark": 0.0005452582095673418,
+  "sd_slope": 0.000545538822458427,
+  "chi2_on_5_dof": 5.974968819344498
+ },
+ "mean_mark_of_delivered": {
+  "cal": 1.0062252494851893,
+  "depth": 3.010750583206904,
+  "order": 1.2560258204019334
+ },
+ "transmission": {
+  "cal": 0.98640625,
+  "depth": 0.957796875,
+  "order": 0.98275
+ },
+ "meter_efficiency": {
+  "value": 0.9855224876551448,
+  "sd": 0.0002759830249990031
+ },
+ "reader_bench": {
+  "A": {
+   "refused_per_delivery": 0.0034072580645161292,
+   "ticks_per_delivery": 0.3143145161290323
+  },
+  "B": {
+   "refused_per_delivery": 0.015846774193548387,
+   "ticks_per_delivery": 0.17723790322580646
+  }
+ },
+ "rules": {
+  "unit_balance": {
+   "H1_double_N": {
+    "q": 0.5,
+    "var": 0.0
+   },
+   "H2_changed_order": {
+    "q": 0.5,
+    "var": 0.0
+   },
+   "H3_changed_depth": {
+    "q": 0.5,
+    "var": 0.0
+   },
+   "H4_calibration_path": {
+    "q": 0.5,
+    "var": 0.0
+   }
+  },
+  "fitted_balance": {
+   "H1_double_N": {
+    "q": 0.49916711802397473,
+    "var": 2.5548455980666307e-06
+   },
+   "H2_changed_order": {
+    "q": 0.49916711802397473,
+    "var": 2.5548455980666307e-06
+   },
+   "H3_changed_depth": {
+    "q": 0.49916711802397473,
+    "var": 2.5548455980666307e-06
+   },
+   "H4_calibration_path": {
+    "q": 0.49916711802397473,
+    "var": 2.5548455980666307e-06
+   }
+  },
+  "path_marked": {
+   "H1_double_N": {
+    "q": 0.49916711802397473,
+    "var": 2.5548455980666307e-06,
+    "change_in_mean_mark": 0.0
+   },
+   "H2_changed_order": {
+    "q": 0.4993033238360217,
+    "var": 2.5734223400276086e-06,
+    "change_in_mean_mark": 0.24980057091674412
+   },
+   "H3_changed_depth": {
+    "q": 0.5002601019184723,
+    "var": 3.750698954631101e-06,
+    "change_in_mean_mark": 2.0045253337217144
+   },
+   "H4_calibration_path": {
+    "q": 0.49916711802397473,
+    "var": 2.5548455980666307e-06,
+    "change_in_mean_mark": 0.0
+   }
+  }
+ }
+}

@@ -1,0 +1,107 @@
+{
+ "study": "LAW-0032",
+ "agent": "B",
+ "kind": "frozen forecasts of Agent B's rules from public commissioning records",
+ "observable": "routed share q = r_A / (r_A + r_B) per held arm",
+ "arms": [
+  "H1_double_N",
+  "H2_changed_order",
+  "H3_changed_depth",
+  "H4_calibration_path"
+ ],
+ "calibration_share": {
+  "q": 0.5030855943883323,
+  "sd": 0.001603505762872824,
+  "routed": 97226
+ },
+ "scatter_bench_line": {
+  "intercept": 0.4981962754688935,
+  "slope_per_mark": 0.00021550272929934656,
+  "sd_slope": 0.0005455358266016668,
+  "chi2_on_5_dof": 5.2220678772133375
+ },
+ "mean_mark_of_delivered": {
+  "cal": 0.641053017385623,
+  "depth": 1.9202323651452282,
+  "order": 0.8009066444544115
+ },
+ "transmission": {
+  "cal": 0.980515625,
+  "depth": 0.94140625,
+  "order": 0.9754375
+ },
+ "meter_efficiency": {
+  "value": 0.9724425797196801,
+  "sd": 0.0003801544626449896
+ },
+ "reader_bench": {
+  "A": {
+   "refused_per_delivery": 0.03233870967741936,
+   "ticks_per_delivery": 0.3075
+  },
+  "B": {
+   "refused_per_delivery": 0.014112903225806451,
+   "ticks_per_delivery": 0.1772782258064516
+  }
+ },
+ "rules": {
+  "unit_balance": {
+   "H1_double_N": {
+    "q": 0.5,
+    "var": 0.0
+   },
+   "H2_changed_order": {
+    "q": 0.5,
+    "var": 0.0
+   },
+   "H3_changed_depth": {
+    "q": 0.5,
+    "var": 0.0
+   },
+   "H4_calibration_path": {
+    "q": 0.5,
+    "var": 0.0
+   }
+  },
+  "fitted_balance": {
+   "H1_double_N": {
+    "q": 0.5030855943883323,
+    "var": 2.5712307315663574e-06
+   },
+   "H2_changed_order": {
+    "q": 0.5030855943883323,
+    "var": 2.5712307315663574e-06
+   },
+   "H3_changed_depth": {
+    "q": 0.5030855943883323,
+    "var": 2.5712307315663574e-06
+   },
+   "H4_calibration_path": {
+    "q": 0.5030855943883323,
+    "var": 2.5712307315663574e-06
+   }
+  },
+  "path_marked": {
+   "H1_double_N": {
+    "q": 0.5030855943883323,
+    "var": 2.5712307315663574e-06,
+    "change_in_mean_mark": 0.0
+   },
+   "H2_changed_order": {
+    "q": 0.503120043281254,
+    "var": 2.578836342079354e-06,
+    "change_in_mean_mark": 0.15985362706878847
+   },
+   "H3_changed_depth": {
+    "q": 0.5033612610290379,
+    "var": 3.058210161060371e-06,
+    "change_in_mean_mark": 1.2791793477596052
+   },
+   "H4_calibration_path": {
+    "q": 0.5030855943883323,
+    "var": 2.5712307315663574e-06,
+    "change_in_mean_mark": 0.0
+   }
+  }
+ }
+}

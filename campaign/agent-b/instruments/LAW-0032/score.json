@@ -1,0 +1,205 @@
+{
+ "study": "LAW-0032",
+ "agent": "B",
+ "kind": "Agent B's evaluation of the held apparatus record",
+ "family_limit_99_four_arms": 3.0233414397391534,
+ "arms": {
+  "H1_double_N": {
+   "issued": 198400,
+   "routed": 195669,
+   "r_A": 97964,
+   "r_B": 97705,
+   "a": 97625,
+   "b": 96205,
+   "routed_share": 0.5006618319713394,
+   "meter_hits": 192915,
+   "corrected_tick_ratio_a_over_3_to_b_over_5": 1.6912669126691267
+  },
+  "H2_changed_order": {
+   "issued": 99200,
+   "routed": 97460,
+   "r_A": 48635,
+   "r_B": 48825,
+   "a": 48476,
+   "b": 48086,
+   "routed_share": 0.4990252411245639,
+   "meter_hits": 96017,
+   "corrected_tick_ratio_a_over_3_to_b_over_5": 1.6801841145725018
+  },
+  "H3_changed_depth": {
+   "issued": 99200,
+   "routed": 95076,
+   "r_A": 47604,
+   "r_B": 47472,
+   "a": 47432,
+   "b": 46771,
+   "routed_share": 0.5006941814969077,
+   "meter_hits": 93687,
+   "corrected_tick_ratio_a_over_3_to_b_over_5": 1.690221148432433
+  },
+  "H4_calibration_path": {
+   "issued": 99200,
+   "routed": 97817,
+   "r_A": 48947,
+   "r_B": 48870,
+   "a": 48770,
+   "b": 48156,
+   "routed_share": 0.5003935921158899,
+   "meter_hits": 96378,
+   "corrected_tick_ratio_a_over_3_to_b_over_5": 1.6879170473738128
+  }
+ },
+ "rules": {
+  "unit_balance": {
+   "z": {
+    "H1_double_N": 0.5855159785640228,
+    "H2_changed_order": -0.608611840720922,
+    "H3_changed_depth": 0.42809334867951704,
+    "H4_calibration_path": 0.2461974529661932
+   },
+   "survives": true,
+   "largest_abs_z": 0.608611840720922
+  },
+  "fitted_balance": {
+   "z": {
+    "H1_double_N": 0.7635130095107279,
+    "H2_changed_order": -0.06270136385873697,
+    "H3_changed_depth": 0.6706739747670152,
+    "H4_calibration_path": 0.5425266747488504
+   },
+   "survives": true,
+   "largest_abs_z": 0.7635130095107279
+  },
+  "path_marked": {
+   "z": {
+    "H1_double_N": 0.7635130095107279,
+    "H2_changed_order": -0.1226740642423077,
+    "H3_changed_depth": 0.17185141263739204,
+    "H4_calibration_path": 0.5425266747488504
+   },
+   "survives": true,
+   "largest_abs_z": 0.7635130095107279
+  }
+ },
+ "diagnostics": {
+  "S_adjacent_same_branch": {
+   "H1_double_N": {
+    "pairs": 189531,
+    "observed": 0.4982087363017132,
+    "expected": 0.5000008760431166,
+    "z": -1.560421743378715
+   },
+   "H2_changed_order": {
+    "pairs": 92401,
+    "observed": 0.49921537645696473,
+    "expected": 0.5000019003097305,
+    "z": -0.47816769216740673
+   },
+   "H3_changed_depth": {
+    "pairs": 90060,
+    "observed": 0.4986342438374417,
+    "expected": 0.5000009637759013,
+    "z": -0.8203052615228141
+   },
+   "H4_calibration_path": {
+    "pairs": 92761,
+    "observed": 0.49648020180894986,
+    "expected": 0.5000003098295074,
+    "z": -2.1442168145513008
+   }
+  },
+  "W_first_quartet": {
+   "H1_double_N": {
+    "quartets": 4000,
+    "preparations_with_fewer_than_four_entries": 0,
+    "observed": -0.01,
+    "z_against_zero": -1.2439408271422459,
+    "stateful_router_forecast": 0.2392511695595248,
+    "z_against_stateful_router": -31.005370602804746
+   },
+   "H2_changed_order": {
+    "quartets": 3924,
+    "preparations_with_fewer_than_four_entries": 76,
+    "observed": 0.0,
+    "z_against_zero": 0.0,
+    "stateful_router_forecast": 0.23930982904570225,
+    "z_against_stateful_router": -29.905500677672652
+   },
+   "H3_changed_depth": {
+    "quartets": 3846,
+    "preparations_with_fewer_than_four_entries": 154,
+    "observed": -0.00026001040041601667,
+    "z_against_zero": -0.03253000243161778,
+    "stateful_router_forecast": 0.23948388698072207,
+    "z_against_stateful_router": -29.994452346120585
+   },
+   "H4_calibration_path": {
+    "quartets": 3931,
+    "preparations_with_fewer_than_four_entries": 69,
+    "observed": 0.013228186212159756,
+    "z_against_zero": 1.694251552372794,
+    "stateful_router_forecast": 0.23937789545287305,
+    "z_against_stateful_router": -28.965006222661657
+   }
+  },
+  "closure_routed_minus_metered": {
+   "H1_double_N": {
+    "routed": 195669,
+    "metered_estimate": 195748.95795529024,
+    "relative_excess": -0.00040847193326314383,
+    "z": -1.0426890283619896
+   },
+   "H2_changed_order": {
+    "routed": 97460,
+    "metered_estimate": 97427.50794906101,
+    "relative_excess": 0.00033349976431687364,
+    "z": 0.6966052085615975
+   },
+   "H3_changed_depth": {
+    "routed": 95076,
+    "metered_estimate": 95063.27980694751,
+    "relative_excess": 0.00013380763927272102,
+    "z": 0.2772350523077693
+   },
+   "H4_calibration_path": {
+    "routed": 97817,
+    "metered_estimate": 97793.81110756013,
+    "relative_excess": 0.00023712024490344933,
+    "z": 0.49590164927717606
+   }
+  },
+  "double_taps": {
+   "H1_double_N": {
+    "labels_on_both_branches": 0,
+    "tap_entries": 193531
+   },
+   "H2_changed_order": {
+    "labels_on_both_branches": 0,
+    "tap_entries": 96401
+   },
+   "H3_changed_depth": {
+    "labels_on_both_branches": 0,
+    "tap_entries": 94060
+   },
+   "H4_calibration_path": {
+    "labels_on_both_branches": 0,
+    "tap_entries": 96761
+   }
+  },
+  "blocked_source": {
+   "preparations": 2000,
+   "with_any_reading": 0,
+   "a": 0,
+   "b": 0
+  }
+ },
+ "flags": {
+  "memory_in_adjacent_arrivals": false,
+  "four_arrival_order_differs_from_independent": false,
+  "stateful_router_survives_W": false,
+  "routed_exceeds_or_falls_short_of_metered": false,
+  "a_quantum_reached_both_counters": false,
+  "a_counter_advanced_with_the_source_blocked": false
+ },
+ "summary": "unit balance, independent routing, single delivery and an empty start all survive"
+}

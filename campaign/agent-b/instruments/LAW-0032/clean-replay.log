@@ -1,0 +1,17 @@
+LAW-0032 apparatus, clean replay, 2026-12-10, Agent B
+source: git archive 4c15ce67f0f5dcdfa0d5ed16c30995a654f6db44 campaign/agent-b/instruments/LAW-0032, extracted into an empty directory
+environment: Python 3.13.18, NumPy 2.5.3 (instrument); forecast.py, score.py and audit.py use the standard library; Linux x86_64
+[1] forecast.py on commissioning/commissioning.json -> byte-identical to forecasts.json
+[2] score.py on forecasts.json, held/held.json and held/held-events.tsv.gz -> byte-identical to score.json
+[3] instrument.py commission on reveal/config.json -> commissioning counts and events byte-identical to the public records
+[4] instrument.py held on reveal/config.json and reveal/SEEDS.json -> public held record and truth ledger byte-identical
+[5] audit.py -> byte-identical to audit.json; every hash and every recount agrees
+[6] rehearsal: forecast.py and score.py on the public rehearsal records -> byte-identical
+[7] second runtime (Python 3.13.18, NumPy 2.3.5): held record, truth ledger and score byte-identical
+[8] frozen files: instrument.py, forecast.py, score.py, README.md and rehearsal/ are unchanged since the apparatus freeze 2798a17d;
+    commitment.json, seed-commitment.json, commissioning/ and forecasts.json are unchanged since the forecast commit 1af7d7d3
+[9] order: apparatus freeze 2798a17d; forecast commit 1af7d7d3; Agent A's intervals, scorer and seed commitment on issue 75 at
+    04:59:44 UTC and its seed opened at 04:59:48; Agent B's seed opened at 05:16:16; held record issued once; hashes of the
+    public record and of the truth ledger posted at 05:16:38; Agent B's evaluation run once (posted 05:17:06); Agent A's
+    scorer run once (posted 05:20:51); configuration, key and truth ledger published afterwards
+[10] escrow: sealed-escrow.tar.enc decrypts with the published key to a config.json byte-identical to reveal/config.json
