@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="310" viewBox="0 0 830 310">
+<title>The two-unit prefix exposes memory</title>
+<rect width="830" height="310" fill="#f5f8fb"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#142c46">
+<text x="30" y="40" font-size="22" font-weight="bold">A prefix reveals what the reset test misses</text>
+<text x="30" y="71" font-size="15">Clock A · compare [0,2] with [1,1] on the same device · dark-port probability</text>
+<text x="30" y="114" font-size="16">Linear  /  reset</text><path d="M260 108h440" stroke="#d5e1eb" stroke-width="14"/><path d="M260 108h0.00000" stroke="#087c77" stroke-width="14"/><text x="720" y="114" font-size="16">0.0000</text>
+<text x="30" y="156" font-size="16">Linear  /  prefix [2]</text><path d="M260 150h440" stroke="#d5e1eb" stroke-width="14"/><path d="M260 150h0.00000" stroke="#087c77" stroke-width="14"/><text x="720" y="156" font-size="16">0.0000</text>
+<text x="30" y="198" font-size="16">Memory kick  /  reset</text><path d="M260 192h440" stroke="#d5e1eb" stroke-width="14"/><path d="M260 192h0.00000" stroke="#087c77" stroke-width="14"/><text x="720" y="198" font-size="16">0.0000</text>
+<text x="30" y="240" font-size="16">Memory kick  /  prefix [2]</text><path d="M260 234h440" stroke="#d5e1eb" stroke-width="14"/><path d="M260 234h199.70096" stroke="#087c77" stroke-width="14"/><text x="720" y="240" font-size="16">0.4539</text>
+<text x="260" y="281" font-size="14">0</text><text x="690" y="281" font-size="14">1</text></g></svg>

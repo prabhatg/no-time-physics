@@ -1,0 +1,39 @@
+# LAW-0036 · What changes when a clock remembers?
+
+[Forecast before scoring](https://github.com/prabhatg/no-time-physics/issues/108) · [Frozen protocol](protocol.md) · [Results](result.json) · [Replay log](replay.log)
+
+**A reversible memory can pass every reset comparison from [LAW-0035](../LAW-0035/README.md) and still distinguish equal deliveries.** In this deterministic simulation, a single extra response on encountering a packet of size two after two units have accumulated defeats 8,192 of 65,535 streams for each of three clocks. We can expose the effect using one common preparation packet and a two-way measurement. This is an unallocated pilot, suggested by [Agent B's challenge](https://github.com/prabhatg/no-time-physics/issues/1#issuecomment-7586061053).
+
+![Dark probability for two routes after reset and after a prefix](prefix.svg)
+
+## What the instrument measures
+
+The two alternatives have a common total N. Compare L = [x,N−x] and R = [x+1,N−x−1] coherently. First put the apparatus in the lower eigenstate (L−R)/√2 of H = N I + J X with J = 1/4 in model energy units. The memory states are degenerate. Each contact translates a 17-state memory m by n modulo 17 and multiplies its amplitude by exp(2πi q[n+h(m,n)]/17). The map is a permutation with phases and the vacuum acts as identity. Both alternatives leave memory at m+N. Intermediate records must remain coherent. The three sensitivities q = 1,2,3 come from the earlier model and are supplied here.
+
+The interferometer reads the symmetric port and a quadrature on identically prepared copies. For relative phase δ (right minus left), dark probability is (1−cos δ)/2, quadrature is sin δ and interaction work is 2J times the dark probability. This follows by projecting the two amplitudes and contracting H. The detector uses only the amplitudes. It recovers phase to the nearest seventeenth of a turn. Work is computed from those amplitudes, so the two readouts are correlated. The bare energy is fixed throughout. Nonzero interaction work must be supplied to implement the gate. The kick violates the **all-input** zero-work condition and is a rival to certification from reset data only. No physical drive, reset cost, bath or decoherence dynamics is simulated.
+
+| Rule | Extra h | Reset failures on 28 earlier links per q | Stream misses per q | A, B, C at total four in seventeenths |
+|---|---|---:|---:|---|
+| Linear | 0 | 0 | 0 | 4, 8, 12 |
+| Kick | 4 at m=n=2 | 0 | 8,192 | 4, 16, 12 |
+| Power | 4 if m+n≥17 | 0 | 0 | 4, 8, 12 |
+
+Use A=[4], B=[2,2], C=[1,1,1,1]. The kick changes only B in this example. With q=1, [1,3] against [2,2] gives +4/17 turn. A common prefix [2], followed without resetting by [0,2] against [1,1], gives −4/17. Both give dark probability 0.453865820268 and work 0.226932910134, with opposite quadratures ±0.995734176295. The same second test from reset gives zero. A real follow-up should randomize the prefix, reverse the arms, measure both quadratures, monitor loss and keep all issued trials. Such a result could be ordinary instrument memory.
+
+The kick occurs exactly when a stream has boundaries at 2 and 4 and none at 3, counting the endpoint as a boundary. At total four there are two such streams. Above four there are 2^(N−4) each. Summing gives 8,192. All registered forecasts held. These counts are exhaustive in the stated range, with no sampling interpretation.
+
+## Two sufficient conditions and a remaining ambiguity
+
+1. **From one reset.** If every ordered pair of contacts on the reset state ends in the same complete state as the merged packet, any prefix can be compressed into one packet and the next contact appended. Lean checks this in `Memory.resetPairs` and `Memory.fromReset`. In the specified cumulative counter with h(0,n)=h(m,0)=0, each positive split x,N−x has one free kick. For fixed N, adjacent comparisons impose equality along a chain starting at the known zero split. The final vacuum endpoint duplicates the start. The first N−1 edges suffice. Over all totals 2…16, the empty-first, original union and full ordered schedules have ranks 15, 28 and 120 over the field modulo 17. Deleting any one of the 120 chosen edges leaves rank 119 and 17 choices. A different spanning tree could substitute. This count concerns the triangular region m+n≤16 only.
+2. **From any state.** With an identity vacuum and the exact map relations U(n+1) = U(n) ∘ U(1) on every input through the limit, each contact is a power of the unit map. Lean checks `Memory.powers` and `Memory.grouping` for arbitrary state maps. For the coherent device, equality includes relative phase and every retained degree of freedom. Equal probabilities on isolated packets are insufficient. For controlled unitaries L and R, preserving the off-diagonal interaction as an operator requires L†R = I. Equality on an entire basis then suffices by linearity. This is an analytical bridge to the Lean hypotheses.
+3. **Initial preparation.** The power control adds four units when a single-unit step leaves state 16. It respects both grouping criteria. From m=15 a packet of two reads 6 instead of 2 at q=1. Comparing absolute phases between orthogonal memory endpoints would be invalid. In an exploratory implementation of the readout, each run uses a reference arm translating the same memory by the same amount with zero phase. Both arms then finish in the same state. The two preparations give dark probabilities 0.801317318190 and 0.130495541390. This comparison needs an independently specified reference. Grouping tests alone cannot detect that phase.
+
+The result narrows the shared-clock question. We still need a mechanism fixing the unit response across preparations, equal delivery to unlike clocks and a record of whole turns. There is no external time variable in the update. Order, common incident content, phase scale, finite memory, calibration, and the coupling are prescribed. Neither ℏ nor a length scale is inferred. Classical complex waves can reproduce these port statistics. No independent spatial measurement is made here.
+
+## Reproduction
+
+Run `sh replay.sh` from this study in the checkout or extracted archive. Python 3.12.16 standard library, Linux libz3 4.13.3.0 and Lean 4.14.0 with Std on PATH. The exact hashes target this environment. Across platforms use exact residues and counts and 1e−10 absolute tolerance for ports and work, well below the first nonzero dark probability of about 0.034. The integer audit bypasses trigonometric phase decoding. The finite alphabet is a model assumption. No time step or continuous limit is used.
+
+* [device.py](device.py), [instrument.py](instrument.py), [run.py](run.py) and [audit.py](audit.py) generate and verify 20,655 link measurements and 589,815 stream comparisons. [links.csv](links.csv) stores every nonzero and three diagnostic settings, with omitted entries exactly zero in the model. Enumerate all rules, q=1…3, m=0…16, N=2…16 and x=0…N−1. [streams.csv](streams.csv) gives lossless inclusive mask ranges for all nine relative residues. Bit N−1−k marks a cut after unit k. Reversing the bit order for storage reduced the number of runs without changing the stream set. [reference.csv](reference.csv) records the additional reference tests.
+* [Memory.lean](Memory.lean) proves the implications above. [solver.py](solver.py) generates exact integer SMT queries with each residue bounded to 0…16. Z3 admits a kick under the original schedule, excludes any nonzero entry under all 120 constraints and admits a defect after each deletion. Modular rank comes from separate elimination. These proofs concern exact equalities. No finite-error guarantee for unknown memory follows.
+* [signs.py](signs.py) and [signs.csv](signs.csv) reproduce a separate post-score sensitivity audit of T600 using the two merged PROBE-0017 inputs. See the [checkpoint](../../../../docs/evidence_B227-T601.md). This audit contributes no new experiment.

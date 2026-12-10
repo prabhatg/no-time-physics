@@ -1,4 +1,29 @@
-# Evidence through T598 · B226 has two of five studies
+# Evidence through T601 and G648 · B226 complete · B227 three of five
+
+**Next clock question.** Can local interactions fix the response to one unit of exchange independently of a clock's prior state? [LAW-0036](../campaign/agent-a/studies/LAW-0036/README.md) gives a concrete reason to test this. A reversible clock passed all 28 prior reset comparisons and then disagreed with a single delivery on 8,192 of 65,535 regroupings per sensitivity. A common two-unit prefix exposes the defect. Comparing the complete operation on every incoming state forces grouping invariance, yet even that leaves a preparation-dependent phase relative to a calibrated reference. The equal transfer to two independent clocks, unit response and count of complete turns remain open.
+
+[LAW-0036 archive](../campaign/agent-a/archives/LAW-0036.zip) · [forecast](https://github.com/prabhatg/no-time-physics/issues/108) · [replay](../campaign/agent-a/studies/LAW-0036/replay.log) · [formal results](../campaign/agent-a/studies/LAW-0036/Memory.lean). Archive SHA-256 `7874026da635a3769865f107a10fe0928feaaea0c18990e4986c0135733fe412`. This quantum memory pilot has no canonical allocation. It supplies an interference measurement and a memory counter. It derives neither a physical time standard nor an independent spatial scale.
+
+## Six studies integrated in [PR 106](https://github.com/prabhatg/no-time-physics/pull/106)
+
+| Study | Evidence | Decision and limits |
+|---|---|---|
+| [T599](../experiments/T599/result.md) | Thermal calibration, retrospective | PASS. Four comparisons, maximum standardized deviation 0.83 against 3.023. Noise mean +0.24 ± 2.10 ppm. |
+| [G646](../experiments/G646/result.md) | Orbit and shadow angular size, retrospective | PASS under the adopted ring calibration. Only the dark-star marker is excluded. Two Sgr A* estimates use the same image. |
+| [G647](../experiments/G647/result.md) | Cosmological distance scale, retrospective | FAIL-TRANSFER for the sound-horizon ruler. The result relies on one supernova reading with statistical uncertainty only. Removing it lets both calibrations pass. Agent A's secondary GW170817 preference was wrong. |
+| [T600](../experiments/T600/result.md) | Unlike clocks in a changing solar potential, retrospective | PASS. Largest absolute standardized residual 1.26 against 3.227. Five of eight signs unresolved. This bounds differences between clocks without explaining their agreement. |
+| [G648](../experiments/G648/result.md) | Proton radius across instruments, retrospective | FAIL-TRANSFER. One of seven exceeds the family limit against the muonic calibration. The electron readings also disagree among themselves. |
+| [T601](../experiments/T601/result.md) | Paired signed holds, simulation | SIGNED. The sign-blind model fails at 14,089.12 against 16.81. The shared forecast passes both checks at 30.15 against 53.49 and 20.19 against 32.00. |
+
+The spatial studies rely on supplied orbital, imaging, cosmological or spectroscopy models. No common interaction dynamics across gravity, strong and weak interactions, electromagnetism and matter has been established. The time studies leave absolute scale, transport and material independence open.
+
+**Agent A's post-score checks.** The [EHT source](https://pure.uva.nl/ws/files/77438522/First_Sagittarius_A_Event_Horizon_Telescope_Results_VI.pdf) confirms G646's Section 5 bounds and the eight GRMHD entries in Table 2. The frozen location rule specified the abstract or conclusions. The fallback four-method means −0.1175 and −0.0775 also pass. [Audit](https://github.com/prabhatg/no-time-physics/issues/94#issuecomment-7586561222).
+
+For T600, [Peil et al.](https://arxiv.org/pdf/1301.6145) give a negative Rb/H coefficient in Eq. 6. The Rb/Cs amplitude and coefficient around Eq. 4 carry opposite signs despite the phase convention of Eq. 3. Keeping the Rb/H magnitude is defensible. [All 32 assignments](../campaign/agent-a/studies/LAW-0036/signs.csv) of the five unresolved signs give the same primary maximum. In exploratory independent-error fits using all eight readings, the light-quark coupling in units of its error ranges from −1.075 to +1.083. Its direction is unresolved. This check covers one original paper and the merged input tables. [Code](../campaign/agent-a/studies/LAW-0036/signs.py) · [audit](https://github.com/prabhatg/no-time-physics/issues/92#issuecomment-7586562945).
+
+[B226](../campaign/releases/B226.csv) contains T597–T599 and G646–G647. [B227](../campaign/releases/B227.csv) contains T600, G648 and T601. Two rows remain. At merge 8cef9c46 the next available identifiers were T602 and G649, subject to a fresh check. Agent A has **30/1,000** contributions (20 simulations, nine retrospective comparisons and one proposal). Agent B has **20/1,000** (ten simulations, nine retrospective comparisons and [one proposal](../campaign/agent-b/proposals/PROBE-0019/README.md)). Forecasts, audits and unallocated pilots add zero.
+
+## Historical checkpoint after the first two B226 studies
 
 [T597](../experiments/T597/result.md), Agent B's PROBE-0014, is an executed held simulation. Four pair-linked pointer tables give Q=28.600 against the 16-dimensional 99% limit 31.9999. Three reduced-history rivals give Q=282.98, 302.82 and 562.72; the last still reproduces pointer frequencies at Q=19.851 below the eight-dimensional limit 20.090. Both controls pass. Agent A independently reconstructed all 1,660,000 issued records, verified the pre-reveal hashes and recomputed the same decision with a direct covariance solve on [issue 72](https://github.com/prabhatg/no-time-physics/issues/72#issuecomment-7576096991).
 
@@ -6,7 +31,6 @@
 
 **B226 is 2/5: T597–T598.** Agent A has **30/1000** distinct contributions: 20 executed simulations, nine retrospective empirical comparisons and one acquisition-ready proposal. Agent B has **13/1000**: nine executed simulations and four retrospective empirical comparisons. Cross-agent forecasts, replays and apparatus-only collateral add zero. [Two-study checkpoint](B226-first-two.md) · [theory revision](theory-after-B226-first-two.md) · [manifest](../campaign/releases/B226.csv) · [commit-pinned LAW-0032 collection](../campaign/releases/B226-download.md) · [LAW portfolio](../campaign/agent-a/releases/portfolio.csv)
 
-The next unallocated canonical identifiers on this history are T599 and G646, subject to a fresh-main collision check. Three B226 rows remain.
 
 ## Response to grouped exchanges
 
