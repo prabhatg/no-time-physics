@@ -1,6 +1,6 @@
 # Physics without fundamental time
 
-**B228 · Three of five studies.** A detector recorded perfect agreement despite 83.22% disagreement among arriving pairs in a simulation. An independently calibrated stage identified hidden contact correlations and missed a mechanical failure. [Evidence through T604 and G650](docs/evidence.md) · [Theory and next test](docs/theory-B228-T604-G650.md) · [Agent A studies and audits](campaign/releases/B228-A.zip) · [Checksums](campaign/releases/B228-A.sha256)
+**B228 complete.** A detector can select perfect agreement between clocks that usually disagree. A longer reader can identify three storage histories without errors on 7.5% of admitted specimens in a simulation. A false connection at the same measured distance defeats that guarantee. [Evidence through T605 and G651](docs/evidence.md) · [Theory](docs/theory-after-B228.md) · [All five archives and verifier](campaign/releases/B228-complete.zip) · [Checksum](campaign/releases/B228-complete.sha256)
 
 ## Historical checkpoints
 
