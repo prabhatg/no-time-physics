@@ -1,0 +1,16 @@
+kind,returned,exported,initial,final,dump,reverse,parasitic,bypass,misroute
+quiet,0,0,0,0,0,0,0,0,0
+inlet,15,0,0,0,0,0,0,0,0
+shunt,0,0,0,0,3,0,0,0,0
+combined,15,0,0,0,3,0,0,0,0
+store_release,0,0,15,0,3,0,0,0,0
+export,7,13,6,11,2,0,0,0,0
+one_dump,0,0,0,0,1,0,0,0,0
+five_back,0,0,0,0,0,5,0,0,0
+five_warm,0,0,0,0,0,0,5,0,0
+wrong_bath,0,0,0,0,1,0,0,0,1
+mixed_back,11,6,23,5,4,8,0,0,0
+mixed_warm,11,6,23,5,4,3,5,0,0
+hidden_inlet,0,0,0,0,3,0,0,15,0
+cancel,0,0,0,0,0,8,0,15,0
+weak_back,5,8,10,4,2,1,0,0,0
