@@ -1,0 +1,49 @@
+{
+ "lane": "PROBE-0013",
+ "agent": "B",
+ "kind": "peer forecast recorded before the held-out ratios were transcribed",
+ "commitment_time": "2026-12-10T02:42:15Z",
+ "opening_time": "2026-12-10T02:42:41Z",
+ "salt": "ef14a07dbde000deac6418da808ec99d4d5a873c175306324abf06d7a83af845",
+ "rule": "SHA-256 of the 32 salt bytes, the forecast line and one line feed",
+ "sha256": "56a3d0d6278265580dd647ee540967cdc25c4c9f0ebc52e904c8bda0ffbea8f5",
+ "sha256_verified": true,
+ "forecast_file": "agent-a-forecast.json",
+ "forecast": {
+  "count_primary_abs_z_gt_2.576": 2,
+  "freeze": "2896854850e6d11dd3232953847a620c8071d23a",
+  "lane": "PROBE-0013",
+  "primary_verdict": "PASS"
+ },
+ "outcome": {
+  "verdict": "FAIL-TRANSFER: at the stated uncertainties the 2021 ratios do not predict every primary 2022 ratio",
+  "primary_beyond_family_limit": [
+   9,
+   12
+  ],
+  "primary_beyond_2.576": [
+   9,
+   11,
+   12
+  ]
+ },
+ "agreement": {
+  "verdict": false,
+  "count_beyond_2.576": {
+   "forecast": 2,
+   "observed": 3
+  }
+ },
+ "agent_b_forecast": {
+  "where": "protocol.md at the freeze",
+  "verdict": "FAIL-TRANSFER on the primary set, low confidence",
+  "held": true,
+  "blind": "no value seen; the authors' remarks about the INRIM satellite link and the PTB and SYRTE strontium clocks had been seen"
+ },
+ "peer_collision_audit": {
+  "posted": "2026-12-10T02:45:49Z, after the forecast was opened",
+  "finding": "supplements/B162-optical-network on main uses the same 38 ratios and the paper's correlation table to test 29 internal cycle closures with one frequency per instrument; it uses no external reference",
+  "peer_judgment": "distinct question; preserve the freeze, disclose the reuse, count no additional independent laboratory dataset"
+ },
+ "peer_caveat_on_the_rule": "the family-wise limit controls false rejection under arbitrary dependence between ratios for calibrated marginal uncertainties; it does not correct a misestimated within-ratio uncertainty, including covariance with the reference adjustment"
+}
