@@ -1,0 +1,77 @@
+{
+ "lane": "PROBE-0024",
+ "agent": "B",
+ "kind": "coverage study on synthetic readings; no published value",
+ "family_limit_for_five": 3.090232306167813,
+ "synthetic_uncertainties": {
+  "TSR-2003": 2e-09,
+  "TSR-2007-SLOW": 1e-09,
+  "TSR-2007-FAST": 7e-10,
+  "ESR-2009": 2e-08,
+  "ESR-2014": 2.3e-09
+ },
+ "worlds": {
+  "alpha-hat = 0": {
+   "draws": 20000,
+   "candidate_fail_transfer_rate": 0.0102,
+   "R1_standing": {
+    "disfavoured": 0.01775,
+    "favoured": 0.00025,
+    "not_separated": 0.982
+   },
+   "share_of_draws_each_reading_is_beyond": {
+    "ESR-2009": 0.0021,
+    "ESR-2014": 0.0021,
+    "TSR-2003": 0.0025,
+    "TSR-2007-FAST": 0.00185,
+    "TSR-2007-SLOW": 0.00185
+   }
+  },
+  "alpha-hat = 1e-08": {
+   "draws": 20000,
+   "candidate_fail_transfer_rate": 0.0258,
+   "R1_standing": {
+    "disfavoured": 0.0144,
+    "favoured": 0.0028,
+    "not_separated": 0.9828
+   },
+   "share_of_draws_each_reading_is_beyond": {
+    "ESR-2009": 0.00215,
+    "ESR-2014": 0.0177,
+    "TSR-2003": 0.00235,
+    "TSR-2007-FAST": 0.00215,
+    "TSR-2007-SLOW": 0.0017
+   }
+  },
+  "alpha-hat = 3e-08": {
+   "draws": 20000,
+   "candidate_fail_transfer_rate": 0.4622,
+   "R1_standing": {
+    "disfavoured": 0.0021,
+    "favoured": 0.2153,
+    "not_separated": 0.7826
+   },
+   "share_of_draws_each_reading_is_beyond": {
+    "ESR-2009": 0.0033,
+    "ESR-2014": 0.45665,
+    "TSR-2003": 0.00205,
+    "TSR-2007-FAST": 0.0039,
+    "TSR-2007-SLOW": 0.00145
+   }
+  },
+  "alpha-hat = 1e-07": {
+   "draws": 20000,
+   "candidate_fail_transfer_rate": 1.0,
+   "R1_standing": {
+    "favoured": 1.0
+   },
+   "share_of_draws_each_reading_is_beyond": {
+    "ESR-2009": 0.02495,
+    "ESR-2014": 1.0,
+    "TSR-2003": 0.0034,
+    "TSR-2007-FAST": 0.0285,
+    "TSR-2007-SLOW": 0.00195
+   }
+  }
+ }
+}
