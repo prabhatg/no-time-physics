@@ -1,0 +1,62 @@
+protocol.md: OK
+predict.py: OK
+forecast.csv: OK
+FROZEN.sha256: OK
+HISTORY.md: OK
+README.md: OK
+Reunion.lean: OK
+apparatus.py: OK
+audit_matrix.py: OK
+calibration.csv: OK
+environment.txt: OK
+figure.py: OK
+forecast.csv: OK
+history.bundle: OK
+predict.py: OK
+protocol.md: OK
+raw.csv: OK
+replay.sh: OK
+score.py: OK
+sectors.csv: OK
+summary.csv: OK
+support.expected: OK
+support.smt2: OK
+support.svg: OK
+Python 3.12.16
+NumPy 2.3.5
+protocol.md: OK
+predict.py: OK
+forecast.csv: OK
+192 launch settings and 1739 sector branches
+Exact comparison of all 192 cells, failures: []
+ideal   4 hit cells, 4 components, P(hit)=1885/663552, P(unequal|hit)=0
+bare   16 hit cells, 1 components, P(hit)=12169/663552, P(unequal|hit)=8709/12169
+wide   10 hit cells, 1 components, P(hit)=10837/663552, P(unequal|hit)=3297/10837
+half    7 hit cells, 1 components, P(hit)=14285/5308416, P(unequal|hit)=4683/57140
+swap    7 hit cells, 1 components, P(hit)=6745/2654208, P(unequal|hit)=4683/26980
+undo    4 hit cells, 4 components, P(hit)=1885/663552, P(unequal|hit)=0
+Direct spin matrices agree on 48 arrival and hit pairs and 6 calibration traces at absolute tolerance 1e-11.
+Lean (version 4.14.0, x86_64-unknown-linux-gnu, commit 410fab728470, Release)
+Z3 version 4.13.3 - 64 bit
+FROZEN.sha256: OK
+HISTORY.md: OK
+README.md: OK
+Reunion.lean: OK
+apparatus.py: OK
+audit_matrix.py: OK
+calibration.csv: OK
+environment.txt: OK
+figure.py: OK
+forecast.csv: OK
+history.bundle: OK
+predict.py: OK
+protocol.md: OK
+raw.csv: OK
+replay.sh: OK
+score.py: OK
+sectors.csv: OK
+summary.csv: OK
+support.expected: OK
+support.smt2: OK
+support.svg: OK
+LAW-0040 clean replay passed
