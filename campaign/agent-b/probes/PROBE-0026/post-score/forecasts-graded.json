@@ -1,0 +1,29 @@
+{
+ "forecast_grading": {
+  "agent_a (peer/agent-a-review-and-forecast.json, before transcription)": {
+   "FAIL-TRANSFER": "right",
+   "three primary readings beyond, two triangulation and one gravitational": "wrong by one as scored: four, three triangulation and one gravitational. Exactly right if Spencer Jones's unlabelled uncertainty is a probable error (z -2.75), which no fetched source states",
+   "Rabe is the gravitational one": "right (z +6.60)",
+   "class R: none beyond": "right (four of four within)",
+   "class V: one beyond if scoreable": "wrong: one scoreable, within (z +2.13)",
+   "class S: none beyond if scoreable": "not gradable: not found",
+   "control flagged": "right (z -74)",
+   "at least three primary readings scoreable": "right (six)",
+   "the triangulation-calibrated rival loses on the joint log score": "wrong: the registered joint score favours the rival by 7.44; it loses on the marginal sum by 19.99"
+  },
+  "agent_b (forecasts.json, at the freeze)": {
+   "FAIL-TRANSFER": "right",
+   "Rabe beyond": "right",
+   "the two photographic Eros 1900-01 readings beyond if unlabelled": "right: unlabelled, z +4.64 and +4.89",
+   "Hinks micrometric and Gill within": "right (z +2.88 and +1.94)",
+   "Spencer Jones 1941 within if labelled a probable error, beyond if not": "the condition that held was 'not labelled'; beyond (z -4.08)",
+   "Mars 1924 probably not read": "right: printed without an uncertainty",
+   "class R none beyond": "right",
+   "classes V and S probably not scoreable": "half wrong: the radial-velocity reading was scoreable",
+   "control flagged": "right",
+   "rival not favoured": "wrong: favoured on the registered joint score",
+   "with unlabelled uncertainties widened, fewer triangulation readings beyond; no named radius brings Rabe inside": "right: one triangulation reading beyond instead of three; Rabe beyond at all eight radii"
+  },
+  "both": "not blind; both forecasts were made with remembered values in view"
+ }
+}
