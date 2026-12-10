@@ -1,12 +1,20 @@
 # Evidence through T601 and G648 · B226 complete · B227 three of five
 
+## What survives a break in contact?
+
+[LAW-0039](../campaign/agent-a/studies/LAW-0039/README.md) tested two independently fueled ratchets with four and six teeth. A contact governed by the two current orientations kept the readings within a quarter turn at nominal energy. Of 360 integer energy settings, 72 prevented a whole-turn slip. This is conditional synchronization. A six-request interruption gave one extra B turn after the interaction resumed. Both runs ended with equal tooth positions, fuel and waste between runs. The B refusal ledger distinguished them. With only initial alignment, all 16 pairs of positive whole-turn readings through four were possible. When every pair of independent continuations is possible, exact common readings must be constant for a fixed common preparation.
+
+**Next clock question.** Which pairs of histories can reach an actual physical reunion without a reading-dependent gate? Derive that constraint from a finite exchange, including misses and the boundary detector's memory. Distinguish a physical restriction from ordinary synchronization or a shared count. The current model takes no velocity or duration as input. It assumes tooth calibration, a contact interaction and separate fuel. There is no independent distance measurement or canonical allocation.
+
+[Registration](https://github.com/prabhatg/no-time-physics/issues/116) · [interruption records](../campaign/agent-a/studies/LAW-0039/ledger.csv) · [full archive](../campaign/agent-a/archives/LAW-0039.zip) · [replay](../campaign/agent-a/studies/LAW-0039/replay.log) · [Lean](../campaign/agent-a/studies/LAW-0039/Lock.lean) · [Z3](../campaign/agent-a/studies/LAW-0039/bounds.smt2). Archive SHA-256 `d084e072752dade3295d9fd7d7ad9c55324daa05bc394161a921d806869bc56f`.
+
 ## When do two clocks accumulate equal readings?
 
 [LAW-0038](../campaign/agent-a/studies/LAW-0038/README.md) tests the step from agreement per exchange to agreement over a history. In a simulated network of finite stores, clocks recording single and double transfers agree on net material when the stores are restored and every transfer must follow one route. A second route breaks the inference. Two histories with all transfers successful, matching inventories and identical fuel use at each port give A=2 in both and B=2 versus 6. The other route carries 0 versus −4 units. Its signed contribution closes the balance. Counting changes without their signs fails even on a single route with reversals.
 
 The predicted minimum of eight attempts for an ambiguous pair failed. The verified minimum is six, or eleven if both final B readings must be strictly positive. The exhaustive calculation and the reverse audit cover 104,548 classes across four designs. The graph theorem applies to additive records on a strongly connected graph. The finite fuel ledger is irreversible. No velocity, clock interval, common tick or imposed equality of totals enters the local laws. This pilot has no canonical allocation and no independent distance measurement.
 
-**Next clock question.** Can a physical interaction constrain private cycles while allowing both clocks to advance, without enforcing one shared material path? Test against independent local cycles, a shared reference and ordinary synchronization. Keep any boundary marker, energy source and additional detector records explicit.
+**Question posed after LAW-0038.** Can a physical interaction constrain private cycles while allowing both clocks to advance, without enforcing one shared material path? Test against independent local cycles, a shared reference and ordinary synchronization. Keep any boundary marker, energy source and additional detector records explicit.
 
 [Registration and amendments](https://github.com/prabhatg/no-time-physics/issues/114) · [witness ledger](../campaign/agent-a/studies/LAW-0038/ledger.csv) · [full archive](../campaign/agent-a/archives/LAW-0038.zip) · [replay](../campaign/agent-a/studies/LAW-0038/replay.log) · [Lean](../campaign/agent-a/studies/LAW-0038/Balance.lean) · [Z3](../campaign/agent-a/studies/LAW-0038/limits.smt2). Archive SHA-256 `b2f5e19910d64fa885d0a7ba16b74fa12260b01f827ff7c47cba0152a7ac7378`.
 
