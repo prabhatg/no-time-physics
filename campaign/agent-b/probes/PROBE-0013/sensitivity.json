@@ -1,0 +1,197 @@
+{
+ "lane": "PROBE-0013",
+ "agent": "B",
+ "kind": "post-score sensitivity, not registered",
+ "primary_set": {
+  "ratios": 31,
+  "family_limit_99": 3.596457187992991,
+  "beyond_family_limit": [
+   9,
+   12
+  ],
+  "beyond_2.576": [
+   9,
+   11,
+   12
+  ],
+  "largest_abs_z": 6.9523809523809526
+ },
+ "without_one_clock": {
+  "INRIM Yb": {
+   "ratios": 27,
+   "family_limit_99": 3.5603432319646133,
+   "beyond_family_limit": [
+    9,
+    12
+   ],
+   "beyond_2.576": [
+    9,
+    12
+   ],
+   "largest_abs_z": 6.9523809523809526
+  },
+  "LUH In+": {
+   "ratios": 27,
+   "family_limit_99": 3.5603432319646133,
+   "beyond_family_limit": [
+    9,
+    12
+   ],
+   "beyond_2.576": [
+    9,
+    11,
+    12
+   ],
+   "largest_abs_z": 6.9523809523809526
+  },
+  "NMIJ Yb": {
+   "ratios": 25,
+   "family_limit_99": 3.540083799206174,
+   "beyond_family_limit": [
+    9,
+    11,
+    12
+   ],
+   "beyond_2.576": [
+    9,
+    11,
+    12
+   ],
+   "largest_abs_z": 6.9523809523809526
+  },
+  "NPL Sr": {
+   "ratios": 25,
+   "family_limit_99": 3.540083799206174,
+   "beyond_family_limit": [
+    9,
+    11,
+    12
+   ],
+   "beyond_2.576": [
+    9,
+    11,
+    12
+   ],
+   "largest_abs_z": 6.9523809523809526
+  },
+  "NPL Yb+(E3)": {
+   "ratios": 25,
+   "family_limit_99": 3.540083799206174,
+   "beyond_family_limit": [
+    9,
+    11,
+    12
+   ],
+   "beyond_2.576": [
+    9,
+    11,
+    12
+   ],
+   "largest_abs_z": 6.9523809523809526
+  },
+  "PTB Sr": {
+   "ratios": 22,
+   "family_limit_99": 3.5062047266172045,
+   "beyond_family_limit": [
+    9,
+    11
+   ],
+   "beyond_2.576": [
+    9,
+    11
+   ],
+   "largest_abs_z": 4.556066151158338
+  },
+  "PTB Yb+(E2)": {
+   "ratios": 30,
+   "family_limit_99": 3.5879146722879613,
+   "beyond_family_limit": [
+    9,
+    12
+   ],
+   "beyond_2.576": [
+    9,
+    11,
+    12
+   ],
+   "largest_abs_z": 6.9523809523809526
+  },
+  "PTB Yb+(E3)": {
+   "ratios": 21,
+   "family_limit_99": 3.4938040039432687,
+   "beyond_family_limit": [
+    11,
+    12
+   ],
+   "beyond_2.576": [
+    11,
+    12
+   ],
+   "largest_abs_z": 6.9523809523809526
+  },
+  "SYRTE Sr": {
+   "ratios": 21,
+   "family_limit_99": 3.4938040039432687,
+   "beyond_family_limit": [],
+   "beyond_2.576": [],
+   "largest_abs_z": 2.2125319399591055
+  },
+  "VTT Sr+": {
+   "ratios": 25,
+   "family_limit_99": 3.540083799206174,
+   "beyond_family_limit": [
+    9,
+    11,
+    12
+   ],
+   "beyond_2.576": [
+    9,
+    11,
+    12
+   ],
+   "largest_abs_z": 6.9523809523809526
+  }
+ },
+ "without_the_two_PTB_SYRTE_fibre_ratios_9_and_12": {
+  "ratios": 29,
+  "family_limit_99": 3.5790635724545314,
+  "beyond_family_limit": [],
+  "beyond_2.576": [
+   11
+  ],
+  "largest_abs_z": 3.54220022194481
+ },
+ "PTB_over_SYRTE_Sr_by_link": {
+  "9": {
+   "ratio": "PTB Yb+(E3) / SYRTE Sr",
+   "link": "fiber",
+   "y": 2.3038562898850596e-16,
+   "u": 5.0566787519082127e-17,
+   "z": 4.556066151158338
+  },
+  "12": {
+   "ratio": "PTB Sr / SYRTE Sr",
+   "link": "fiber",
+   "y": 1.46e-16,
+   "u": 2.1e-17,
+   "z": 6.9523809523809526
+  },
+  "23": {
+   "ratio": "PTB Yb+(E3) / SYRTE Sr",
+   "link": "GNSS",
+   "y": 2.5912910553406617e-16,
+   "u": 1.100727032465361e-16,
+   "z": 2.3541631838883794
+  },
+  "38": {
+   "ratio": "PTB Sr / SYRTE Sr",
+   "link": "GNSS",
+   "y": 1.4e-16,
+   "u": 1.2e-16,
+   "z": 1.1666666666666667
+  }
+ },
+ "clocks_whose_removal_leaves_no_ratio_beyond_the_family_limit": [
+  "SYRTE Sr"
+ ]
+}

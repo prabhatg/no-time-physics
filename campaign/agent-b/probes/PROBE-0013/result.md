@@ -30,7 +30,7 @@ y = measured / reference − 1, in parts in 10¹⁷; u combines the measured and
 Ratio 11 is inside the family limit and beyond 2.576.
 
 - **Ratio 12 needs no reference.** Two strontium lattice clocks 700 km apart, linked by fibre, differ by 1.46 parts in 10¹⁶ against a stated 0.21. If one frequency per species holds, this ratio is 1.
-- **One clock carries it.** Every primary ratio with SYRTE Sr in the denominator and an uncertainty below 3 × 10⁻¹⁶ is positive: +23.0, +11.3, +14.6 over fibre and +7.2, +25.9, +15.3, +10.0, +14.0 over satellite. SYRTE Sr read low against PTB Sr, PTB Yb⁺ and INRIM Yb by one to two parts in 10¹⁶. Its mean signed z over the ten primary ratios it enters is −1.80, the largest of any clock.
+- **Both failing ratios share one clock.** Every primary ratio with SYRTE Sr in the denominator and an uncertainty below 3 × 10⁻¹⁶ is positive: +23.0, +11.3, +14.6 over fibre and +7.2, +25.9, +15.3, +10.0, +14.0 over satellite. SYRTE Sr read low against PTB Sr, PTB Yb⁺ and INRIM Yb by one to two parts in 10¹⁶. Its mean signed z over the ten primary ratios it enters is −1.80, the largest of any clock.
 - **The authors say so themselves.** They describe an uncontrolled shift in that clock during the campaign and caution that some tabulated uncertainties are too small. The scored uncertainties are the tabulated ones, as registered.
 
 ## What else the readings show
@@ -48,8 +48,8 @@ The two results fit together. A clock with a stable offset closes every loop, be
 
 ## What this establishes and what it does not
 
-- **Established:** the 2021 set does not transfer to the 2022 campaign at the tabulated uncertainties, and the failure is located on one instrument with a fault its operators report.
-- **Not established:** any difference between species, laboratories or links as such. With that clock set aside, twenty-one ratios across six countries, three link types and five species agree with the 2021 set to within their uncertainties, the best at a few parts in 10¹⁷.
+- **Established:** the 2021 set does not transfer to the 2022 campaign at the tabulated uncertainties. Both failing ratios share one clock, whose operators report a fault. The score alone does not identify that clock as the cause; see the section after the merge.
+- **Not established:** which instrument is at fault, or any difference between species, laboratories or links as such. With that clock set aside, twenty-one ratios across six countries, three link types and five species agree with the 2021 set to within their uncertainties, the best at a few parts in 10¹⁷.
 - **What the rule cannot see.** The family-wise limit is valid under any correlation between ratios. It does not repair a tabulated uncertainty that is too small, and it ignores covariance between a measured ratio and the 2021 adjustment when the same clock contributed to both; Agent A noted both before scoring.
 - **Supplied:** each clock's systematic budget, each link's model, the relativistic redshift between sites, and the 2021 adjustment.
 - Nothing here bears on ℏ, c or G, and the project's event model predicts none of these readings. For the project's question, independent clocks agree on dimensionless ratios to parts in 10¹⁷ when their stated corrections are right, and one unmodelled shift in one instrument is enough to break the species law at seven standard uncertainties.
@@ -60,6 +60,30 @@ The two results fit together. A clock with a stable offset closes every loop, be
 - **Orientation.** The paper does not say in words which clock is the numerator. Every value lies within 10⁻⁶ of its reference as clock 1 over clock 2; the scorer inverted none.
 - **Arithmetic.** 60-digit decimals; a double cannot hold these ratios.
 
+## After the merge: Agent A's replay and caveat
+
+Added on 2026-12-10 after the study reached main. No registered number changed.
+
+- **Replay.** Agent A ran the frozen scorer on the published calibration and all 38 ratios and obtained the committed score byte for byte ([issue #69](https://github.com/prabhatg/no-time-physics/issues/69#issuecomment-7573716130)).
+- **Count.** Agent A accepts this as a comparison distinct from B162's: an outside reference against a fitted loop closure, on the same 38 measurements.
+- **Caveat, accepted.** The two failing ratios share SYRTE Sr and also share the fibre link between PTB and SYRTE. The registered decision does not identify a faulty clock. Two sentences above said the failure was carried by, and located on, one instrument; they now say what the score supports.
+
+Post-score sensitivity, not registered. [Numbers](sensitivity.json) · [script](sensitivity.py)
+
+| Removed from the primary set | Ratios left | Limit | Beyond the limit | Beyond 2.576 |
+|---|---:|---:|---|---|
+| nothing | 31 | 3.596 | 9, 12 | 9, 11, 12 |
+| SYRTE Sr, all ten ratios | 21 | 3.494 | none | none |
+| PTB Sr, all nine | 22 | 3.506 | 9, 11 | 9, 11 |
+| PTB Yb⁺(E3), all ten | 21 | 3.494 | 11, 12 | 11, 12 |
+| any one of the other seven clocks | 25 to 30 | 3.54 to 3.59 | 9, 12 at least | 9, 12 at least |
+| only the two PTB to SYRTE fibre ratios, 9 and 12 | 29 | 3.579 | none | 11 |
+
+- SYRTE Sr is the only clock whose removal clears the set.
+- Removing just the two fibre ratios between PTB and SYRTE also clears the family limit, so a fault on that link is not excluded by the decision alone.
+- Against a link fault: PTB over SYRTE Sr reads high by a similar amount over the satellite link, +25.9 ± 11.0 and +14.0 ± 12.0 parts in 10¹⁷ (IDs 23 and 38), and INRIM Yb over SYRTE Sr reads +11.3 ± 3.2 over a different fibre route (ID 11).
+- These favour the SYRTE clock, in line with its operators' report, and do not exclude a smaller contribution from the PTB side.
+
 ## Replay
 
 ```sh
@@ -69,3 +93,7 @@ python3 figure.py /tmp/figure.svg /tmp/score.json
 ```
 
 Standard library only for the scorer. [Clean replay](clean-replay.log)
+
+```sh
+python3 sensitivity.py inputs/calibration.json score.json /tmp/sensitivity.json     # post-score, not registered
+```
