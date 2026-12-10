@@ -1,0 +1,41 @@
+{
+  "checks": {
+    "candidate_residual_within_3sigma": true,
+    "independent_height_readers_within_3sigma": true,
+    "same_height_control_within_3sigma": true,
+    "zero_redshift_rejected_above_5sigma": true
+  },
+  "controls": {
+    "height_cross_check": {
+      "combined_standard_uncertainty_m": 0.041109609582188934,
+      "gnss_minus_laser_m": 0.053999999999973625,
+      "z": 1.313561489607762
+    },
+    "same_height": {
+      "combined_standard_uncertainty_1e_minus_18": 4.675467891024384,
+      "value_1e_minus_18": -0.3,
+      "z": -0.06416470115769968
+    }
+  },
+  "denominators": {
+    "measurement_dates_mjd": "58571-58577",
+    "same_height_aggregate": 1,
+    "skytree_frequency_aggregates": 11
+  },
+  "kind": "retrospective empirical comparison; source-aware",
+  "primary": {
+    "combined_standard_uncertainty_1e_minus_18": 4.522167621838005,
+    "signed_residual_1e_minus_18": 0.7000000000043656,
+    "z": 0.15479302373136167
+  },
+  "rho_sensitivity_primary_z": {
+    "-0.5": 0.13605705596737053,
+    "0.0": 0.15479302373136164,
+    "0.5": 0.18427434427357897
+  },
+  "rival": {
+    "no_redshift_z": 11473.906976744187
+  },
+  "study": "LAW-0033",
+  "verdict": "PASS-CANDIDATE"
+}
