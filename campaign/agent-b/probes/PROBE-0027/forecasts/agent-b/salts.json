@@ -1,0 +1,8 @@
+{
+ "salts": {
+  "calls": "4704b2989f5d6da61a7aa02efcc7abd291fa27f406148354192228dfd9235b07",
+  "count": "d840e21e57f894013f814cb201501d5044c0b2a6b66575576762f66203cf9967",
+  "energy": "d04695571ad81eb035e949bb9822a90c1295adc09d08d4c994abbd8d56bccb7e"
+ },
+ "what": "salts of Agent B's three reports; each commitment in sealing/forecast-commitments-agent-b.json is SHA-256 of the salt (hex text) followed by the file's bytes"
+}

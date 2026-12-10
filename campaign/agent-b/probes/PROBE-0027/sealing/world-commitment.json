@@ -1,0 +1,5 @@
+{
+ "what": "SHA-256 of the salt (hex text) followed by the canonical JSON of the sealed world",
+ "sha256": "5350f7b44e3b17105e6cbfe07322318c1e16457cb7cd937f897ad462ae25794b",
+ "note": "the byte length that hidden/make_hidden.py also writes is withheld until the reveal; see sealing/README.md"
+}

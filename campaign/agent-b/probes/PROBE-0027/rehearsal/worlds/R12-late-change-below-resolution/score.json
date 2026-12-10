@@ -1,0 +1,114 @@
+{
+ "calls_right": true,
+ "forecast_checks": {
+  "count_right": 75,
+  "count_wrong_late": 0,
+  "count_wrong_other": 0,
+  "issued": 80,
+  "largest_accepted_error": 0.00014988095371526455,
+  "late_trips": 12,
+  "ledger_due": 63,
+  "ledger_inside": 63,
+  "missing": 5,
+  "no_count_forecast": 0,
+  "paused_flagged": 0,
+  "paused_trips": 0,
+  "wrong_other": []
+ },
+ "graded": {
+  "bridge_grouped_X": {
+   "called": "HOLDS",
+   "right": true,
+   "truth": "HOLDS"
+  },
+  "bridge_grouped_Y": {
+   "called": "HOLDS",
+   "right": true,
+   "truth": "HOLDS"
+  },
+  "bridge_split_X": {
+   "called": "HOLDS",
+   "right": true,
+   "truth": "HOLDS"
+  },
+  "bridge_split_Y": {
+   "called": "HOLDS",
+   "right": true,
+   "truth": "HOLDS"
+  },
+  "inertia": {
+   "called": "FULL/FULL",
+   "right": true,
+   "truth": "FULL/FULL"
+  },
+  "law": {
+   "called": "HYPERBOLIC",
+   "right": true,
+   "truth": "HYPERBOLIC"
+  },
+  "mutual_predicted": {
+   "called": "AGREE",
+   "right": true,
+   "truth": "AGREE"
+  },
+  "reciprocity_grouped_X": {
+   "called": "RECIPROCAL",
+   "right": true,
+   "truth": "RECIPROCAL"
+  },
+  "reciprocity_grouped_Y": {
+   "called": "RECIPROCAL",
+   "right": true,
+   "truth": "RECIPROCAL"
+  },
+  "reciprocity_split_X": {
+   "called": "RECIPROCAL",
+   "right": true,
+   "truth": "RECIPROCAL"
+  },
+  "reciprocity_split_Y": {
+   "called": "RECIPROCAL",
+   "right": true,
+   "truth": "RECIPROCAL"
+  },
+  "turn": {
+   "called": "CONTINUOUS",
+   "right": true,
+   "truth": "CONTINUOUS"
+  },
+  "work_closure": {
+   "called": "CLOSED",
+   "right": true,
+   "truth": "CLOSED"
+  }
+ },
+ "sealed_world": {
+  "bridge": [
+   "HOLDS"
+  ],
+  "hidden": {
+   "carrier": "direct",
+   "eta": {
+    "X": 1.0,
+    "Y": 1.0
+   },
+   "g": {
+    "X": 1.0,
+    "Y": 1.0
+   },
+   "g_split": 1.0,
+   "lam": 1.0,
+   "late": 0.0002,
+   "late_frac": 0.3,
+   "law": "hyp",
+   "loss": 0.02,
+   "m0": 3.0,
+   "miss": 0.05,
+   "pause": 0.0,
+   "pause_frac": 0.0,
+   "store": 0.0
+  }
+ },
+ "verdict": "PASS",
+ "wrong_calls": []
+}

@@ -1,0 +1,168 @@
+{
+ "clock_trips": {
+  "bridge_truth": {
+   "FAILS": 80,
+   "HOLDS": 0,
+   "UNRESOLVED": 0
+  },
+  "count_forecast": 80,
+  "count_no_call": 0,
+  "energy_forecast_checked_without_count_forecast": 0,
+  "issued": 80,
+  "late_and_missing": 0,
+  "late_and_no_call": 0,
+  "late_sealed": 15,
+  "missing": 0,
+  "returned": 80
+ },
+ "count_forecast_error": {
+  "tolerance": 0.0005,
+  "with_late_change": {
+   "largest": 0.0036582394482695957,
+   "n": 15,
+   "smallest": 0.0010877309164658566
+  },
+  "without_late_change": {
+   "largest": 1.3574146191075442e-05,
+   "n": 65
+  }
+ },
+ "exponent_read_from_grouped_trips": {
+  "high": 1.3047732304911188,
+  "low": 1.3043527040910445,
+  "mean": 1.3046100484266792,
+  "n": 48,
+  "sealed": 1.3,
+  "what": "ln(count stretch) / ln(centre of the ledger ratio range); exploratory"
+ },
+ "forecasts": {
+  "agent_a": "PASS for the instrument, no class forecast: right; its three primary reports equal Agent B's byte for byte; its independent numerical check differs by at most 2.23e-16 on 80 count forecasts and 4.69e-11 on 18 ledger endpoints (its statement, issue 139 comment 7601938817)",
+  "agent_b": "PASS for the instrument, no class forecast: right"
+ },
+ "kind": "after the single score; not part of the verdict",
+ "ledger_forecast_had_it_been_due": {
+  "1,1": {
+   "ledger_range": [
+    0.9793635434022457,
+    0.9801105855050637
+   ],
+   "reunion_ratio": [
+    0.9658986917175926,
+    0.9659105951448113
+   ],
+   "trips": 5
+  },
+  "1,2": {
+   "ledger_range": [
+    0.9603171180030453,
+    0.9617016954304894
+   ],
+   "reunion_ratio": [
+    0.9352382764853167,
+    0.9352720003591691
+   ],
+   "trips": 11
+  },
+  "1,3": {
+   "ledger_range": [
+    0.943542471654883,
+    0.945422277104726
+   ],
+   "reunion_ratio": [
+    0.9091613537465123,
+    0.9091954129143118
+   ],
+   "trips": 7
+  },
+  "2,1": {
+   "ledger_range": [
+    0.9603171180030453,
+    0.9617016954304894
+   ],
+   "reunion_ratio": [
+    0.9352437930462795,
+    0.9352437930462795
+   ],
+   "trips": 1
+  },
+  "2,2": {
+   "ledger_range": [
+    0.9243635214619568,
+    0.9268833908307895
+   ],
+   "reunion_ratio": [
+    0.8743081660105928,
+    0.8787205424714374
+   ],
+   "trips": 8
+  },
+  "2,3": {
+   "ledger_range": [
+    0.8932185326103973,
+    0.8965840221274357
+   ],
+   "reunion_ratio": [
+    0.8268037754523503,
+    0.8318238906774069
+   ],
+   "trips": 6
+  },
+  "3,1": {
+   "ledger_range": [
+    0.943542471654883,
+    0.945422277104726
+   ],
+   "reunion_ratio": [
+    0.9069458204298617,
+    0.9091791777435877
+   ],
+   "trips": 11
+  },
+  "3,2": {
+   "ledger_range": [
+    0.8932185326103973,
+    0.8965840221274357
+   ],
+   "reunion_ratio": [
+    0.8285428839441408,
+    0.8318434894336592
+   ],
+   "trips": 7
+  },
+  "3,3": {
+   "ledger_range": [
+    0.8502469147365223,
+    0.8546756243914574
+   ],
+   "reunion_ratio": [
+    0.7652233625827927,
+    0.7690962864303458
+   ],
+   "trips": 9
+  }
+ },
+ "mutual_agreement_at_reunion": {
+  "trips_with_late_change": {
+   "largest": 0.0036373623247362152,
+   "n": 15,
+   "smallest": 0.0010825032707063587
+  },
+  "trips_without_late_change": {
+   "largest": 2.3102389219764596e-05,
+   "n": 25
+  }
+ },
+ "no_trips_calls": [],
+ "rest_energy_range_is": "a profile range: the first rung at its best value for each rest energy; not a joint coverage region",
+ "verdict_of_the_frozen_scorer": "PASS",
+ "what_this_draw_did_not_test": [
+  "the bridge holding",
+  "the ledger forecast as a positive (0 of 80 trips eligible)",
+  "a neutral store",
+  "reduced inertia",
+  "a pause at the turn",
+  "missing reunion records",
+  "a species stretch",
+  "a count rapidity within a few percent of the ledger's"
+ ]
+}

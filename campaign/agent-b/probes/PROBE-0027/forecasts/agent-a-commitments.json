@@ -1,0 +1,11 @@
+{
+ "commitments": {
+  "alt-count.json": "2686952d359a5bcfbfbb5cec382bda53ea8a0e4983b9a608234331a67ff6305c",
+  "alt-energy.json": "9a67eb37c96324af849f0193cd9882e0407ffb92d56ba9ed1301169e331f136f",
+  "calls.json": "375c9ae5c9eedb5d8be834de5fe34b49bd254d924621ff09aa0e85563d71f618",
+  "count.json": "6885819eec24d34dd5a5ed8cfde98d9337e51ff07d87b0cfc2a50d63a0677312",
+  "energy.json": "4b6823e688e07327b2f0237351775a399494fef2323ad8cdf8ce80d38c269c4d"
+ },
+ "convention": "SHA-256 over a 64-character lowercase hex salt in ASCII followed by the JSON file's bytes",
+ "posted": "issue 139, comment 7601856463, 2026-12-10T21:58:38Z"
+}

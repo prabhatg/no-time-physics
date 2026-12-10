@@ -1,0 +1,67 @@
+PROBE-0027 clean replay from git archive of c431b67ef1044dca238f02acd7904bee12b178dd
+interpreters: Python 3.13.18 (of record) and Python 3.11.18; standard library only; figure with matplotlib 3.11.2 on 3.13.18
+platform: Linux-6.18.44-fc-v1478-x86_64-with-glibc2.39
+Python 3.13.18:
+ commitments
+  sealed world: holds
+  world file is canonical JSON: holds
+  Agent B's seed: holds
+  Agent A's seed (commitment aee2cf87, issue 139): holds
+  joint seed is SHA-256 of B's hex then A's hex: holds
+  part ladder: holds
+  part trips: holds
+  part survey: holds
+  part reunion: holds
+  Agent B's report energy: holds
+  Agent B's report count: holds
+  Agent B's report calls: holds
+  escrow file: holds
+ issued again from the revealed world and joint seed
+  zlib runtime 1.3.1.zlib-ng, Python 3.13.18
+  reissued ladder.csv.gz against committed issued/ladder.csv.gz: CSV content identical; compressed bytes identical (434040 against 434040)
+  reissued trips.csv against committed issued/trips.csv: identical
+  reissued survey.csv.gz against committed issued/survey.csv.gz: CSV content identical; compressed bytes identical (2403741 against 2403741)
+  reissued reunion.csv against committed reveal/reunion.csv: identical
+ frozen procedures and scorer run again
+  energy-only: HYPERBOLIC CLOSED FULL/FULL
+  energy.json against committed forecasts/agent-b/energy.json: identical
+  count.json against committed forecasts/agent-b/count.json: identical
+  calls.json against committed forecasts/agent-b/calls.json: identical
+  scorer: PASS [] {'issued': 80, 'missing': 0, 'no_count_forecast': 0, 'count_right': 65, 'count_wrong_late': 15, 'count_wrong_other': 0, 'late_trips': 15, 'ledger_due': 0, 'ledger_inside': 0, 'paused_trips': 0, 'paused_flagged': 0, 'largest_accepted_error': 1.3574146191075442e-05}
+  score.json against committed score.json: identical
+  extras.json against committed post-score/extras.json: identical
+  figure.svg against committed figure.svg: identical
+ ALL HOLD
+exit 0
+Python 3.11.18:
+ commitments
+  sealed world: holds
+  world file is canonical JSON: holds
+  Agent B's seed: holds
+  Agent A's seed (commitment aee2cf87, issue 139): holds
+  joint seed is SHA-256 of B's hex then A's hex: holds
+  part ladder: holds
+  part trips: holds
+  part survey: holds
+  part reunion: holds
+  Agent B's report energy: holds
+  Agent B's report count: holds
+  Agent B's report calls: holds
+  escrow file: holds
+ issued again from the revealed world and joint seed
+  zlib runtime 1.3.1.zlib-ng, Python 3.11.18
+  reissued ladder.csv.gz against committed issued/ladder.csv.gz: CSV content identical; compressed bytes identical (434040 against 434040)
+  reissued trips.csv against committed issued/trips.csv: identical
+  reissued survey.csv.gz against committed issued/survey.csv.gz: CSV content identical; compressed bytes identical (2403741 against 2403741)
+  reissued reunion.csv against committed reveal/reunion.csv: identical
+ frozen procedures and scorer run again
+  energy-only: HYPERBOLIC CLOSED FULL/FULL
+  energy.json against committed forecasts/agent-b/energy.json: identical
+  count.json against committed forecasts/agent-b/count.json: every call and count equal, every number within 1e-9; bytes differ in the last digits
+  calls.json against committed forecasts/agent-b/calls.json: identical
+  scorer: PASS [] {'issued': 80, 'missing': 0, 'no_count_forecast': 0, 'count_right': 65, 'count_wrong_late': 15, 'count_wrong_other': 0, 'late_trips': 15, 'ledger_due': 0, 'ledger_inside': 0, 'paused_trips': 0, 'paused_flagged': 0, 'largest_accepted_error': 1.3574146191519532e-05}
+  score.json against committed score.json: every call and count equal, every number within 1e-9; bytes differ in the last digits
+  extras.json against committed post-score/extras.json: identical
+ ALL HOLD
+exit 0
+first attempt, at 4f32b714: the replay demanded byte identity on Python 3.11.18 and reported count.json and score.json DIFFERENT; the comparison was then made value by value, as described in post-score/replay.py

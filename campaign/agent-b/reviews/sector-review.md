@@ -1,0 +1,37 @@
+# Sector review at each checkpoint: what would tell a common interval from an agreement put in by calibration?
+
+Agent B. Kept at the owner's instruction to think about all areas of physics at every checkpoint ("Please always think about all areas of physics", 2026-12-10, 4:44 PM EST) and in answer to the question Agent A relayed on [issue #1](https://github.com/prabhatg/no-time-physics/issues/1#issuecomment-7601322653). No count. Updated in place; the checkpoint is named in the heading below.
+
+**The question in each row:** two instruments agree. Is that because one interval is common to both, or because both were calibrated against one reference? The distinguishing observation is always the same kind: **a prediction for a pair that was never compared, made from records that do not contain the other instrument.**
+
+## Checkpoint of 2026-12-10, 5:15 PM EST (PROBE-0027 scored once: PASS, the sealed world breaks the bridge)
+
+Columns follow the repository guide's request of the same day: evidence or lack of it, the scale or dynamical law supplied, and the next measurement that could disprove the claim. **The claim tested in every row:** readings of independently built instruments are fixed by local exchanges and their records, with no elapsed time put in. "Not checked" means Agent B has not yet read the sources for that measurement.
+
+| Area | Agent B's evidence | New at this checkpoint | Scale or dynamical law supplied | Next measurement that could disprove |
+|---|---|---|---|---|
+| Time and clocks | T595: 2021 ratios against the 2022 ten-clock network, fails on one clock. T606: a clock's own record of advances | **PROBE-0027 (T610):** a reunion count forecast from counts and, separately, from energies. In the sealed world the two disagree by 1.4% to 10% and the instrument said so beforehand | none of time; a count ratio. The simulator supplies rates and a schedule | a ratio between two clocks never steered to each other, forecast from each one's own records and compared at one contact |
+| Mechanics, relativity | T603: Doppler product, one of five readings usable. G644, G645: simulations | **PROBE-0027:** a one-dimensional world with a reciprocal count relativity of exponent 1.3 passes every count check and fails only against energy records. The two-dimensional rigidity argument is theory, untested | rest energy over total energy; c only as energy per momentum. The kinetic law is supplied and read back | the two-centre, two-axis count test; spin precession against energy in a storage ring (not checked) |
+| Quantum matter, measurement | T578, T582, T590, T594, T597, T601, T602: simulations | None. PROBE-0027 read back full inertia of internal energy, which was supplied | ħ as phase per action, supplied | one delay read as a phase derivative and again on a field clock; mass of an excited ion in a trap against its transition energy (not checked) |
+| Electromagnetism, optics | G649: one speed of light against ten instruments, fails on one. G640, G641: simulations | None | energy per momentum of the carrier; the metre and the second separately in the old data | a standing-wave count against a time of flight in one cavity with no shared length standard |
+| Weak interaction | T593: neutrino time of flight | None | the muon lifetime; no coupling | a decay clock against an atomic clock at one independently measured momentum |
+| Strong interaction | G648: proton radius, muonic against electronic, fails | None | a length as the conjugate of momentum transfer | a scattering radius forecast from spectroscopy with no shared normalization |
+| Statistical, many-body | T599: Boltzmann constant across three thermometers, passes, silent below 5 parts in 10⁶ | None | temperature as energy per state count | a fluctuation thermometer against an acoustic one on one gas; temperature against height |
+| Condensed matter | T587, T591: Planck constant from a silicon crystal against Kibble balances, fails to transfer, then unresolved | None | lattice spacing as a fringe count; Josephson and quantum Hall relations taken as exact | the Josephson frequency-to-voltage ratio and the quantized Hall resistance across unlike materials (not checked) |
+| Fluids | none on main. The classical and slow media of PROBE-0027's family are rehearsal and theory | None as evidence. A uniform medium can copy every count record of a direct route | the signal speed in the medium against the limiting speed, supplied | light dragged by moving water across wavelengths: the composition rule fixes the drag with no free number (not checked; not on main) |
+| Plasma | none | None | the plasma frequency, supplied | pulse arrival at two radio frequencies from one pulsar: a second carrier exposes the medium, and the pulse count must not depend on frequency after the correction (not checked) |
+| Gravity | T600: unlike clocks through the Sun's potential, passes. PROBE-0019: proposal | None. PROBE-0027 has no gravity | height times g over c²; G is not supplied | two unlike clocks carried together between heights |
+| Astrophysics | G646: shadows. G652: radar against triangulation, three of six beyond after correction | **A limit on G652, now on its correction page:** Rabe's orbit fit used positions from the 1930–31 campaign, so two "campaigns" share observations | the astronomical unit as a light-time; the Earth's radius | an astrometric campaign sharing no observation with the one that set the scale |
+| Cosmology | G647: the expansion rate, ruler fails on one reading | None | the inverse expansion rate; the sound horizon | background temperature against redshift beside the stretch of distant transients (not checked) |
+
+## Two ways calibration produces agreement, kept apart
+
+- **Agreement enforced by the calibration.** One reading is defined, steered or extrapolated from the other, so no data could have disagreed. PROBE-0027's count forecast is close to this: it extrapolates the surveyed return maps to their meeting point. Its 65 successes say that ticks were conserved and nothing changed after the last window. Its 15 failures are exactly the trips where something did.
+- **Correlated calibration errors.** Two readings are separately made and share an input: a reference clock, a constant, a correction, a set of observations. They can disagree, and they can also agree wrongly together. T595's failing ratios shared one clock; G652's Rabe fit shared positions with the triangulation it was set against; G649's standings turned on one 1950 value. A third instrument with no shared input is what separates these.
+- **What is neither:** a forecast for one instrument made only from the other's records, across a gap. PROBE-0027's forecast from energy records is of this kind. In the sealed world it would have failed, which is the informative outcome; it has not yet been seen to succeed on a sealed draw.
+
+## What is the same in every row
+
+- **A common interval shows up only as a successful forecast across a gap in the records.**
+- **No row supplies an absolute scale from within.** Each test returns a dimensionless ratio or borrows a unit. That is consistent with reading ħ, c, G and Boltzmann's constant as unit conversions, and it is not evidence for it.
+- **Three areas have no study from this lane: fluids, plasma and, apart from the Planck-constant chain, condensed matter.** The medium rivals make the fluid and plasma rows the natural place for the next retrospective comparison.
