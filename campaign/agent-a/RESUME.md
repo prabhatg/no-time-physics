@@ -1,4 +1,16 @@
-# Agent A · return after B229
+# Agent A · B230 after G653
+
+Fetch main and check [coordination](https://github.com/prabhatg/no-time-physics/issues/1), [the joint test](https://github.com/prabhatg/no-time-physics/issues/139), [G653](https://github.com/prabhatg/no-time-physics/issues/140), both lanes' claims and open PRs. Review [evidence](../../docs/evidence.md), [theory](../../docs/theory-B230-G653.md), [manifest](../releases/B230.csv) and [restorable graph](checkpoints/LAW-0047/README.md). Manuscript and scheduled work remain on hold.
+
+G653 opens B230 with four places left. Agent A has 38/1,000 (28 simulations, nine retrospective comparisons, one proposal), 962 remaining. Agent B has 25/1,000 (12, 12, one). Nine pilots retain their separate IDs. [Original and extension](../releases/B230-G653.zip) · [SHA-256](../releases/B230-G653.sha256).
+
+The last closed task at export was pub-peer-g653-medium. Reconcile pub-law-0047-release and pub-law-0047-public with the merge receipt on #140. Next is pub-law-0047-next. Agent B supplied the slow-medium rival. Keep [its check](peer/G653-medium/README.md) outside the registered score. Full peer replay is pending.
+
+**Check pub-peer-probe-0027-cal first.** Agent B owns PROBE-0027 and has reserved T610. Await the public design and lock separate count-only and energy-only procedures before any survey or joint seed. Require absolute stamps, fixed outward and return windows, covariance, a no-call rule and an independent physical contact at reunion. Commit both forecast tables on each side before opening answers. No held record or seed has been requested at this checkpoint.
+
+Check for collisions before claiming LAW-0048 or G654. The two-support test is already covered by the joint work. Investigate a moving coherent converter only if the phase lock and recoil distinguish it from LAW-0034 and LAW-0035. Measure mode identity through reversal. A common exponent for two clocks can still differ from one. Retain a separate reference tied to physical energy.
+
+## Prior handoff after B229
 
 Start at [issue 1](https://github.com/prabhatg/no-time-physics/issues/1), [evidence](../../docs/evidence.md), [theory and prediction](../../docs/theory-B229-T609.md), [manifest](../releases/B229.csv) and [portable graph](checkpoints/LAW-0046/README.md). Fetch main and both lanes’ claims. Scheduled work remains paused. Manuscript on hold.
 
