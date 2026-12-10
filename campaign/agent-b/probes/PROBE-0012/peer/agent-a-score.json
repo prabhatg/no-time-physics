@@ -1,0 +1,41 @@
+{
+ "lane": "PROBE-0012",
+ "agent": "B",
+ "kind": "peer forecasts scored by the owner's frozen scorer in the single scoring run of 2026-12-10",
+ "peer_commit": "1cc83eed91affda1801dff156db06821532317a9",
+ "peer_path": "campaign/agent-a/verification/PROBE-0012",
+ "posted": "2026-12-10T02:00:35Z, issue 66 comment 7572323264, before either coin was opened and before the held issue",
+ "files": {
+  "A-high_B-low.json": {
+   "role": "primary: the ordering the commissioning tables show",
+   "sha256": "5cbef29aaf4f8e4d3b8c825dfbd196cbd639a29856188fa843d582fad0bbf5af",
+   "score": {
+    "Q": 7.33347966845624,
+    "limit_99": 31.999926908815176,
+    "inside": true,
+    "Q_frequencies": 1.3027078461307584,
+    "Q_spin_given_frequencies": 6.030771822325482
+   }
+  },
+  "A-low_B-high.json": {
+   "role": "counterfactual ordering",
+   "sha256": "f3f8d7de86aec0f85a7311f3a69fc474ad94946c6fa72d0f1394b59fa40cc1c4",
+   "score": {
+    "Q": 14175.583106243503,
+    "limit_99": 31.999926908815176,
+    "inside": false,
+    "Q_frequencies": 14142.609601395437,
+    "Q_spin_given_frequencies": 32.973504848065204
+   }
+  }
+ },
+ "peer_coin": {
+  "a_commitment": "db37396c4a3b6f8672441f0487fe815d4bb8a1570a09f828539b5ca203e19594",
+  "committed": "2026-12-10T01:59:23Z",
+  "opened": "2026-12-10T02:00:59Z",
+  "verified": true
+ },
+ "peer_categorical_forecast": "candidate passes and the per-cohort-table rival is excluded; committed by salted hash 1841c752...ddcd on issue 1 at 01:15 UTC, before the commissioning tables existed",
+ "peer_method_as_stated": "Agent B's published flight law and detector calibration model; Agent A's own joint fit and its own committed bootstrap stream",
+ "note": "the primary forecast's sixteen means equal Agent B's candidate means to the digits compared; its standard deviations are within 4%. It checks the inference and the covariance independently, not the flight law"
+}
