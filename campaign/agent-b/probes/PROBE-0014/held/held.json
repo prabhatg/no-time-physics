@@ -1,0 +1,124 @@
+{
+ "controls": {
+  "coil_off_x_pair_25": {
+   "issued": 30000,
+   "minus": 1609,
+   "missing": 608,
+   "plus": 27783
+  },
+  "coil_off_x_pair_26": {
+   "issued": 30000,
+   "minus": 1602,
+   "missing": 600,
+   "plus": 27798
+  }
+ },
+ "forecast_commit": "496c297fff0109af1b5128f1bcaa39f913b86ee2",
+ "primary": {
+  "25": {
+   "cells": {
+    "early_early": 173968,
+    "early_late": 29275,
+    "early_missing": 6871,
+    "late_early": 349234,
+    "late_late": 197644,
+    "late_missing": 18448,
+    "missing_early": 16545,
+    "missing_late": 7160,
+    "missing_missing": 855
+   },
+   "issued": 800000,
+   "pointers": [
+    "second",
+    "fifth"
+   ],
+   "spin_minus": {
+    "early_early": 95666,
+    "early_late": 14530,
+    "early_missing": 3745,
+    "late_early": 191803,
+    "late_late": 104570,
+    "late_missing": 9890,
+    "missing_early": 9099,
+    "missing_late": 3698,
+    "missing_missing": 432
+   },
+   "spin_missing": {
+    "early_early": 3692,
+    "early_late": 601,
+    "early_missing": 134,
+    "late_early": 7339,
+    "late_late": 4175,
+    "late_missing": 415,
+    "missing_early": 372,
+    "missing_late": 147,
+    "missing_missing": 16
+   },
+   "spin_plus": {
+    "early_early": 74610,
+    "early_late": 14144,
+    "early_missing": 2992,
+    "late_early": 150092,
+    "late_late": 88899,
+    "late_missing": 8143,
+    "missing_early": 7074,
+    "missing_late": 3315,
+    "missing_missing": 407
+   }
+  },
+  "26": {
+   "cells": {
+    "early_early": 75304,
+    "early_late": 128177,
+    "early_missing": 6026,
+    "late_early": 139632,
+    "late_late": 410177,
+    "late_missing": 16438,
+    "missing_early": 6649,
+    "missing_late": 16895,
+    "missing_missing": 702
+   },
+   "issued": 800000,
+   "pointers": [
+    "second",
+    "sixth"
+   ],
+   "spin_minus": {
+    "early_early": 41475,
+    "early_late": 68888,
+    "early_missing": 3285,
+    "late_early": 72641,
+    "late_late": 225696,
+    "late_missing": 8980,
+    "missing_early": 3496,
+    "missing_late": 9315,
+    "missing_missing": 393
+   },
+   "spin_missing": {
+    "early_early": 1603,
+    "early_late": 2611,
+    "early_missing": 120,
+    "late_early": 2960,
+    "late_late": 8585,
+    "late_missing": 330,
+    "missing_early": 138,
+    "missing_late": 352,
+    "missing_missing": 18
+   },
+   "spin_plus": {
+    "early_early": 32226,
+    "early_late": 56678,
+    "early_missing": 2621,
+    "late_early": 64031,
+    "late_late": 175896,
+    "late_missing": 7128,
+    "missing_early": 3015,
+    "missing_late": 7228,
+    "missing_missing": 291
+   }
+  }
+ },
+ "status": "held; one issue only",
+ "study": "PROBE-0014",
+ "total_issued": 1660000
+}
