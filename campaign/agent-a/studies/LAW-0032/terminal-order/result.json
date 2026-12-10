@@ -1,0 +1,67 @@
+{
+  "prefix_checks": [
+    {
+      "arrivals": 0,
+      "joint_terminal_bins": 1
+    },
+    {
+      "arrivals": 1,
+      "joint_terminal_bins": 2
+    },
+    {
+      "arrivals": 2,
+      "joint_terminal_bins": 3
+    },
+    {
+      "arrivals": 3,
+      "joint_terminal_bins": 4
+    },
+    {
+      "arrivals": 4,
+      "joint_terminal_bins": 5
+    },
+    {
+      "arrivals": 5,
+      "joint_terminal_bins": 6
+    },
+    {
+      "arrivals": 6,
+      "joint_terminal_bins": 7
+    },
+    {
+      "arrivals": 7,
+      "joint_terminal_bins": 8
+    },
+    {
+      "arrivals": 8,
+      "joint_terminal_bins": 9
+    },
+    {
+      "arrivals": 9,
+      "joint_terminal_bins": 10
+    },
+    {
+      "arrivals": 10,
+      "joint_terminal_bins": 11
+    },
+    {
+      "arrivals": 11,
+      "joint_terminal_bins": 12
+    },
+    {
+      "arrivals": 12,
+      "joint_terminal_bins": 13
+    }
+  ],
+  "issued_quartet_W": {
+    "independent": {
+      "-1": "1/8",
+      "0": "3/4",
+      "1": "1/8"
+    },
+    "persistent": {
+      "0": "3/4",
+      "1": "1/4"
+    }
+  }
+}
