@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 410" width="880" height="410">
+<title>Two runs with the same fuel and final carrier inventories disagree on B</title>
+<rect width="880" height="410" fill="#f6fafc"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#18364e">
+<text x="32" y="45" font-size="24" font-weight="bold">Same final inventories, different signed readings</text>
+<text x="32" y="78" font-size="16">Both runs use 2 A, 3 B, 2 R and 4 bypass fuel tokens. All transfers succeed.</text>
+<text x="292" y="118" font-size="14">−4</text><text x="481" y="118" font-size="14">0</text><text x="756" y="118" font-size="14">+6</text>
+<path d="M300 130H763 M300 128V339 M486 128V339 M762 128V339" fill="none" stroke="#b6c9d5"/>
+
+<text x="34" y="170" font-size="17" font-weight="bold">Clock A</text>
+<path d="M486 155H578" stroke="#007369" stroke-width="12"/><circle cx="578" cy="155" r="6" fill="#007369"/><text x="592" y="160" font-size="15" fill="#007369">2</text>
+<path d="M486 176H578" stroke="#974102" stroke-width="12"/><circle cx="578" cy="176" r="6" fill="#974102"/><text x="592" y="181" font-size="15" fill="#974102">2</text>
+<text x="34" y="239" font-size="17" font-weight="bold">Clock B</text>
+<path d="M486 224H578" stroke="#007369" stroke-width="12"/><circle cx="578" cy="224" r="6" fill="#007369"/><text x="592" y="229" font-size="15" fill="#007369">2</text>
+<path d="M486 245H762" stroke="#974102" stroke-width="12"/><circle cx="762" cy="245" r="6" fill="#974102"/><text x="776" y="250" font-size="15" fill="#974102">6</text>
+<text x="34" y="308" font-size="17" font-weight="bold">Bypass S</text>
+<path d="M486 293H486" stroke="#007369" stroke-width="12"/><circle cx="486" cy="293" r="6" fill="#007369"/><text x="500" y="298" font-size="15" fill="#007369">0</text>
+<path d="M486 314H302" stroke="#974102" stroke-width="12"/><circle cx="302" cy="314" r="6" fill="#974102"/><text x="269" y="319" font-size="15" fill="#974102">-4</text>
+<text x="32" y="379" fill="#007369" font-size="17">Run 1</text><text x="116" y="379" fill="#974102" font-size="17">Run 2</text><text x="282" y="379" font-size="17">Both satisfy A = B + S, in carrier units.</text></g></svg>

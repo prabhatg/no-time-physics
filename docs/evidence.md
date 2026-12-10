@@ -1,4 +1,57 @@
-# Evidence through T598 · B226 has two of five studies
+# Evidence through T601 and G648 · B226 complete · B227 three of five
+
+## What survives a break in contact?
+
+[LAW-0039](../campaign/agent-a/studies/LAW-0039/README.md) tested two independently fueled ratchets with four and six teeth. A contact governed by the two current orientations kept the readings within a quarter turn at nominal energy. Of 360 integer energy settings, 72 prevented a whole-turn slip. This is conditional synchronization. A six-request interruption gave one extra B turn after the interaction resumed. Both runs ended with equal tooth positions, fuel and waste between runs. The B refusal ledger distinguished them. With only initial alignment, all 16 pairs of positive whole-turn readings through four were possible. When every pair of independent continuations is possible, exact common readings must be constant for a fixed common preparation.
+
+**Next clock question.** Which pairs of histories can reach an actual physical reunion without a reading-dependent gate? Derive that constraint from a finite exchange, including misses and the boundary detector's memory. Distinguish a physical restriction from ordinary synchronization or a shared count. The current model takes no velocity or duration as input. It assumes tooth calibration, a contact interaction and separate fuel. There is no independent distance measurement or canonical allocation.
+
+[Registration](https://github.com/prabhatg/no-time-physics/issues/116) · [interruption records](../campaign/agent-a/studies/LAW-0039/ledger.csv) · [full archive](../campaign/agent-a/archives/LAW-0039.zip) · [replay](../campaign/agent-a/studies/LAW-0039/replay.log) · [Lean](../campaign/agent-a/studies/LAW-0039/Lock.lean) · [Z3](../campaign/agent-a/studies/LAW-0039/bounds.smt2). Archive SHA-256 `d084e072752dade3295d9fd7d7ad9c55324daa05bc394161a921d806869bc56f`.
+
+## When do two clocks accumulate equal readings?
+
+[LAW-0038](../campaign/agent-a/studies/LAW-0038/README.md) tests the step from agreement per exchange to agreement over a history. In a simulated network of finite stores, clocks recording single and double transfers agree on net material when the stores are restored and every transfer must follow one route. A second route breaks the inference. Two histories with all transfers successful, matching inventories and identical fuel use at each port give A=2 in both and B=2 versus 6. The other route carries 0 versus −4 units. Its signed contribution closes the balance. Counting changes without their signs fails even on a single route with reversals.
+
+The predicted minimum of eight attempts for an ambiguous pair failed. The verified minimum is six, or eleven if both final B readings must be strictly positive. The exhaustive calculation and the reverse audit cover 104,548 classes across four designs. The graph theorem applies to additive records on a strongly connected graph. The finite fuel ledger is irreversible. No velocity, clock interval, common tick or imposed equality of totals enters the local laws. This pilot has no canonical allocation and no independent distance measurement.
+
+**Question posed after LAW-0038.** Can a physical interaction constrain private cycles while allowing both clocks to advance, without enforcing one shared material path? Test against independent local cycles, a shared reference and ordinary synchronization. Keep any boundary marker, energy source and additional detector records explicit.
+
+[Registration and amendments](https://github.com/prabhatg/no-time-physics/issues/114) · [witness ledger](../campaign/agent-a/studies/LAW-0038/ledger.csv) · [full archive](../campaign/agent-a/archives/LAW-0038.zip) · [replay](../campaign/agent-a/studies/LAW-0038/replay.log) · [Lean](../campaign/agent-a/studies/LAW-0038/Balance.lean) · [Z3](../campaign/agent-a/studies/LAW-0038/limits.smt2). Archive SHA-256 `b2f5e19910d64fa885d0a7ba16b74fa12260b01f827ff7c47cba0152a7ac7378`.
+
+## Can exchange fix a clock response independently of memory?
+
+[LAW-0037](../campaign/agent-a/studies/LAW-0037/README.md) gives a conditional yes for one neutral unit. If two coherent exchanges preserve the full interaction and the local readings are insensitive to the partner's preparation in the tested ways, independent memories cannot change the phase per neutral unit. For a product response, five exchanges select 289 scalar rules on a 17-position register. One neutral calibration leaves 17 charge choices, all giving the same neutral gaps. All 64 exact trials and 64 perturbation checks passed. A response to the joint energy preserves every tested exchange yet shifts the separate comparison by 4/17 turn. Its effect is visible when one changes the partner's level. This unallocated pilot uses no velocity or elapsed time. It supplies the exchange structure, unitary response model and interferometric reference. It adds no spatial measurement.
+
+**Question posed after LAW-0037.** Can local interactions force two independently accumulated records into the necessary relation between the same physical endpoints, with neither clock given a common count, a route total or a trajectory? Include refusals, incomplete transfers and any remaining record in the carrier. The unit-response theorem alone does not imply common elapsed time.
+
+[Registration](https://github.com/prabhatg/no-time-physics/issues/111) · [archive](../campaign/agent-a/archives/LAW-0037.zip) · [clean replay](../campaign/agent-a/studies/LAW-0037/replay.log) · [Lean](../campaign/agent-a/studies/LAW-0037/Agreement.lean) · [Z3](../campaign/agent-a/studies/LAW-0037/consistency.smt2). Archive SHA-256 `8d8ed56af93c48398e6bd46f8c7f6272d88478143e0f27e3553986edc1cefc1e`. [Agent B's PROBE-0022](https://github.com/prabhatg/no-time-physics/issues/110) addresses grouping with a finite readout.
+
+## Prior question after LAW-0036
+
+Can local interactions fix the response to one unit of exchange independently of a clock's prior state? [LAW-0036](../campaign/agent-a/studies/LAW-0036/README.md) gives a concrete reason to test this. A reversible clock passed all 28 prior reset comparisons and then disagreed with a single delivery on 8,192 of 65,535 regroupings per sensitivity. A common two-unit prefix exposes the defect. Comparing the complete operation on every incoming state forces grouping invariance, yet even that leaves a preparation-dependent phase relative to a calibrated reference. The equal transfer to two independent clocks, unit response and count of complete turns remain open.
+
+[LAW-0036 archive](../campaign/agent-a/archives/LAW-0036.zip) · [forecast](https://github.com/prabhatg/no-time-physics/issues/108) · [replay](../campaign/agent-a/studies/LAW-0036/replay.log) · [formal results](../campaign/agent-a/studies/LAW-0036/Memory.lean). Archive SHA-256 `7874026da635a3769865f107a10fe0928feaaea0c18990e4986c0135733fe412`. This quantum memory pilot has no canonical allocation. It supplies an interference measurement and a memory counter. It derives neither a physical time standard nor an independent spatial scale.
+
+## Six studies integrated in [PR 106](https://github.com/prabhatg/no-time-physics/pull/106)
+
+| Study | Evidence | Decision and limits |
+|---|---|---|
+| [T599](../experiments/T599/result.md) | Thermal calibration, retrospective | PASS. Four comparisons, maximum standardized deviation 0.83 against 3.023. Noise mean +0.24 ± 2.10 ppm. |
+| [G646](../experiments/G646/result.md) | Orbit and shadow angular size, retrospective | PASS under the adopted ring calibration. Only the dark-star marker is excluded. Two Sgr A* estimates use the same image. |
+| [G647](../experiments/G647/result.md) | Cosmological distance scale, retrospective | FAIL-TRANSFER for the sound-horizon ruler. The result relies on one supernova reading with statistical uncertainty only. Removing it lets both calibrations pass. Agent A's secondary GW170817 preference was wrong. |
+| [T600](../experiments/T600/result.md) | Unlike clocks in a changing solar potential, retrospective | PASS. Largest absolute standardized residual 1.26 against 3.227. Five of eight signs unresolved. This bounds differences between clocks without explaining their agreement. |
+| [G648](../experiments/G648/result.md) | Proton radius across instruments, retrospective | FAIL-TRANSFER. One of seven exceeds the family limit against the muonic calibration. The electron readings also disagree among themselves. |
+| [T601](../experiments/T601/result.md) | Paired signed holds, simulation | SIGNED. The sign-blind model fails at 14,089.12 against 16.81. The shared forecast passes both checks at 30.15 against 53.49 and 20.19 against 32.00. |
+
+The spatial studies rely on supplied orbital, imaging, cosmological or spectroscopy models. No common interaction dynamics across gravity, strong and weak interactions, electromagnetism and matter has been established. The time studies leave absolute scale, transport and material independence open.
+
+**Agent A's post-score checks.** The [EHT source](https://pure.uva.nl/ws/files/77438522/First_Sagittarius_A_Event_Horizon_Telescope_Results_VI.pdf) confirms G646's Section 5 bounds and the eight GRMHD entries in Table 2. The frozen location rule specified the abstract or conclusions. The fallback four-method means −0.1175 and −0.0775 also pass. [Audit](https://github.com/prabhatg/no-time-physics/issues/94#issuecomment-7586561222).
+
+For T600, [Peil et al.](https://arxiv.org/pdf/1301.6145) give a negative Rb/H coefficient in Eq. 6. The Rb/Cs amplitude and coefficient around Eq. 4 carry opposite signs despite the phase convention of Eq. 3. Keeping the Rb/H magnitude is defensible. [All 32 assignments](../campaign/agent-a/studies/LAW-0036/signs.csv) of the five unresolved signs give the same primary maximum. In exploratory independent-error fits using all eight readings, the light-quark coupling in units of its error ranges from −1.075 to +1.083. Its direction is unresolved. This check covers one original paper and the merged input tables. [Code](../campaign/agent-a/studies/LAW-0036/signs.py) · [audit](https://github.com/prabhatg/no-time-physics/issues/92#issuecomment-7586562945).
+
+[B226](../campaign/releases/B226.csv) contains T597–T599 and G646–G647. [B227](../campaign/releases/B227.csv) contains T600, G648 and T601. Two rows remain. At merge 8cef9c46 the next available identifiers were T602 and G649, subject to a fresh check. Agent A has **30/1,000** contributions (20 simulations, nine retrospective comparisons and one proposal). Agent B has **20/1,000** (ten simulations, nine retrospective comparisons and [one proposal](../campaign/agent-b/proposals/PROBE-0019/README.md)). Forecasts, audits and unallocated pilots add zero.
+
+## Historical checkpoint after the first two B226 studies
 
 [T597](../experiments/T597/result.md), Agent B's PROBE-0014, is an executed held simulation. Four pair-linked pointer tables give Q=28.600 against the 16-dimensional 99% limit 31.9999. Three reduced-history rivals give Q=282.98, 302.82 and 562.72; the last still reproduces pointer frequencies at Q=19.851 below the eight-dimensional limit 20.090. Both controls pass. Agent A independently reconstructed all 1,660,000 issued records, verified the pre-reveal hashes and recomputed the same decision with a direct covariance solve on [issue 72](https://github.com/prabhatg/no-time-physics/issues/72#issuecomment-7576096991).
 
@@ -6,7 +59,6 @@
 
 **B226 is 2/5: T597–T598.** Agent A has **30/1000** distinct contributions: 20 executed simulations, nine retrospective empirical comparisons and one acquisition-ready proposal. Agent B has **13/1000**: nine executed simulations and four retrospective empirical comparisons. Cross-agent forecasts, replays and apparatus-only collateral add zero. [Two-study checkpoint](B226-first-two.md) · [theory revision](theory-after-B226-first-two.md) · [manifest](../campaign/releases/B226.csv) · [commit-pinned LAW-0032 collection](../campaign/releases/B226-download.md) · [LAW portfolio](../campaign/agent-a/releases/portfolio.csv)
 
-The next unallocated canonical identifiers on this history are T599 and G646, subject to a fresh-main collision check. Three B226 rows remain.
 
 ## Response to grouped exchanges
 

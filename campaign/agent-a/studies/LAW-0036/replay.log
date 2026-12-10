@@ -1,0 +1,48 @@
+audit.py: OK
+device.py: OK
+figure.py: OK
+instrument.py: OK
+reference.py: OK
+run.py: OK
+signs.py: OK
+solver.py: OK
+Memory.lean: OK
+links.csv: OK
+reference.csv: OK
+signs.csv: OK
+streams.csv: OK
+prefix.svg: OK
+README.md: OK
+protocol.md: OK
+result.json: OK
+replay.sh: OK
+Python 3.12.16
+{'linear': {'legacy_reset_fail': 0, 'ordered_reset_fail': 0, 'every_input_empty_first_fail': 0, 'ABC': [4, 8, 12], 'initial15_minus_initial0': [0, 0, 0], 'misses': [0, 0, 0]}, 'kick': {'legacy_reset_fail': 0, 'ordered_reset_fail': 6, 'every_input_empty_first_fail': 6, 'ABC': [4, 16, 12], 'initial15_minus_initial0': [0, 0, 0], 'misses': [8192, 8192, 8192]}, 'power': {'legacy_reset_fail': 0, 'ordered_reset_fail': 0, 'every_input_empty_first_fail': 0, 'ABC': [4, 8, 12], 'initial15_minus_initial0': [4, 8, 12], 'misses': [0, 0, 0]}}
+65535 streams per rule and clock, 20655 link measurements verified
+ranks, empty / original union / ordered / each deletion: 15 28 120 119
+27 matched-translation reference tests
+4.13.3.0 original with kick, all with any defect, satisfiable deletions sat unsat 120
+Lean (version 4.14.0, x86_64-unknown-linux-gnu, commit 410fab728470, Release)
+32 assignments, limit 3.227218425963163
+max_abs_z 1.2597402597402596 1.2597402597402596
+z_alpha 1.2294785326629123 1.3305342928836743
+z_q -1.0754474172408275 1.082792852016102
+z_mu 0.2977097862523882 0.48894773078823
+audit.py: OK
+device.py: OK
+figure.py: OK
+instrument.py: OK
+reference.py: OK
+run.py: OK
+signs.py: OK
+solver.py: OK
+Memory.lean: OK
+links.csv: OK
+reference.csv: OK
+signs.csv: OK
+streams.csv: OK
+prefix.svg: OK
+README.md: OK
+protocol.md: OK
+result.json: OK
+replay.sh: OK

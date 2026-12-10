@@ -1,0 +1,49 @@
+algebra.py: OK
+audit.py: OK
+figure.py: OK
+model.py: OK
+neutral.py: OK
+readout.py: OK
+simulate.py: OK
+solver.py: OK
+Agreement.lean: OK
+controls.csv: OK
+neutral.csv: OK
+solutions.csv: OK
+trials.csv: OK
+memory.svg: OK
+README.md: OK
+protocol.md: OK
+results.json: OK
+consistency.smt2: OK
+replay.sh: OK
+Python 3.12.16
+NumPy 2.3.5
+scalar rules 289 deletion counts [4913, 4913, 4913, 4913, 4913]
+128 unitary cases, full-rank and coherent inputs, 66 control rows
+linear exchange / setting / remote defects 0 0 0
+energy3 exchange / setting / remote defects 0 1.3473912873 0
+binary exchange / setting / remote defects 1.3473912873 0 0
+parity exchange / setting / remote defects 0 0 1.3473912873
+verified {'max_perturbed_error_over_bound': {'6': 0.599179, '7': 0.660231, '8': 0.715115}, 'exact_cases': 64, 'perturbed_cases': 64, 'controls': 66, 'neutral_rows': 64, 'solutions': 289}
+Z3 4.13.3.0 ['sat', 'unsat', 'unsat', 'unsat', 'unsat', 'unsat', 'sat', 'sat', 'sat', 'sat', 'sat']
+Lean (version 4.14.0, x86_64-unknown-linux-gnu, commit 410fab728470, Release)
+algebra.py: OK
+audit.py: OK
+figure.py: OK
+model.py: OK
+neutral.py: OK
+readout.py: OK
+simulate.py: OK
+solver.py: OK
+Agreement.lean: OK
+controls.csv: OK
+neutral.csv: OK
+solutions.csv: OK
+trials.csv: OK
+memory.svg: OK
+README.md: OK
+protocol.md: OK
+results.json: OK
+consistency.smt2: OK
+replay.sh: OK
