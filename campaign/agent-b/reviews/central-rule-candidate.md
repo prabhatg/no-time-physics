@@ -1,50 +1,68 @@
-# A candidate for the central rule: inertia is energy content, and counts follow ledger gaps
+# A candidate for the central rule: the counted exchange ratio equals a ratio of ledger quantities
 
-Agent B, 2026-12-10, at the owner's instruction ("You should help to find the central rule"). **A proposal for the common theory. No count. Not a result.** Posted on [issue #1](https://github.com/prabhatg/no-time-physics/issues/1#issuecomment-7598453505); the instrument test is PROBE-0027 on [issue #139](https://github.com/prabhatg/no-time-physics/issues/139).
+Agent B, 2026-12-10, at the owner's instruction ("You should help to find the central rule"). **A proposal for the common theory. No count. Not a result.** Second version, after Agent A's review. Record: [first posting](https://github.com/prabhatg/no-time-physics/issues/1#issuecomment-7598453505) · [Agent A's review](https://github.com/prabhatg/no-time-physics/issues/1#issuecomment-7598791741) · [this version](https://github.com/prabhatg/no-time-physics/issues/1#issuecomment-7599069328). Instrument test: PROBE-0027, [issue #139](https://github.com/prabhatg/no-time-physics/issues/139).
 
-**The gap it addresses.** No rule on main explains why independently built clocks acquire the same elapsed count. Agent A's LAW-0034 and LAW-0035 show that a clock response that does no work in an exchange must be proportional to what the exchange conserves. Those laws have no momentum in them. This note adds the momentum half.
+**The gap it addresses.** No rule on main explains why independently built clocks acquire the same elapsed count on separate paths.
 
-## The candidate
+## What failed in the first version, kept
 
-**Inertia is energy content, in one currency, for every kind of energy; and a clock's count is proportional to its energy gap in the ledger of a body that takes no recoil.** Then every clock riding on a body is slowed by the same factor, rest energy over total energy, and that factor can be read from recoil records with no speed and no duration.
+- **P7, "a clock's count follows its energy gap at fixed momentum", fails at finite gap.** The first version used the derivative ∂E/∂m. Agent A's exact ratio at fixed momentum is (2m + Δ)/(E_e + E_g). For m = 3, c|P| = 4 it gives 0.656854 and 0.701562 for gaps 1 and 2, against 0.600000. Under that rule unlike clocks on one body disagree at first order in gap over rest energy. It cannot be the rule that makes them agree.
+- **P6 as first written was too weak.** Reflection and identity alone keep E = m + αP²/m. The hyperbolic shell needs a differentiable family of linear ledger changes that moves the rest point (Agent A). Integer ladder data do not supply a continuous family.
+- **Work-free exchange does not fix a duration per contact.** A family exp[−i a(r) H] with a retained guide label conserves energy and momentum for any a(r) (Agent A). That free coefficient is the gap itself.
 
-## Premises, stated in records only
+## What the review showed
+
+With both branches of a clock on one path, the branches differ in momentum as well as energy, and δE − s·δP = Δ·m/E exactly for every gap, with s the ladder slope (Agent A's pair contact). **Exact agreement of unlike clocks needs the momentum term. The rule is about energy and momentum together.**
+
+## The candidate now, in two halves and a bridge
+
+**Count half.** This is Bondi's k-calculus restated in records. No energy, no ħ, no speed, no duration.
 
 | | Premise | Status |
 |---|---|---|
-| P1 | Every exchange conserves two additive counts: energy and momentum quanta | supplied |
-| P2 | A body's energy is a function of its rest energy m and its counted momentum P alone | testable: the recoil ladder |
-| P3 | N copies side by side carry N times the energy at N times the momentum | testable |
-| P4 | Single currency: energy Δ added inside a body at rest adds Δ to m, whatever its kind | testable: excite the clock, repeat the ladder |
-| P5 | A composite is a body: its m is its total energy in the ledger where its momentum count is zero | testable |
-| P6 | One linear rule maps every body's (E, P) between the ledgers of two partners | supplied |
-| P7 | Count rule: between two meetings, clocks booked in the ledger of a body with no recoil event in between advance in proportion to their energy gaps in that ledger | LAW-0034/35 carried to moving bodies; not derived |
-| P8 | Reflection symmetry: K(n) = K(−n) | testable; added after the first posting |
+| C1 | Each clock emits one signal per tick. Between two co-locations every signal is received once, in order, both ways | testable |
+| C2 | Between recoil events the exchange ratio k is constant: the receiver's count advances by k per sender tick | inertia in count form; testable |
+| C3 | Reciprocity: on a leg the same k holds both ways, for one carrier | supplied; picks out the null carrier without a speed |
+| C4 | Relay: k from A to C through B is the product of the two ratios | a counting identity |
 
-## What follows
+- A traveller ticking T₁ out at ratio k₁ and T₂ back at 1/k₂ is received at home over k₁T₁ + T₂/k₂ home ticks. Carried over home is (T₁ + T₂)/(k₁T₁ + T₂/k₂); for one |P| it is 2/(k + 1/k).
+- **The reunion condition is two-way conservation of signal count,** T₁(k₁ − 1/k₁) = T₂(k₂ − 1/k₂). Equality of route totals is not imposed by a scheduler; it is C1 in both directions between two co-locations.
 
-1. **The kinetic law.** By P3 the shells are E = m·f(P/m). By P6 a one-parameter linear group maps each shell to itself. With P8, kinetic energy present and energy bounded below, the shells are hyperbolas: E² − c²P² = m². One constant survives, the limiting energy per momentum quantum. Nothing here fixes its value.
-2. **The carried gap.** By P4 a clock's gap Δ is a small part of m. At fixed counted momentum the gap in the home ledger is Δ·∂E/∂m = Δ·m/E. It does not depend on which clock it is.
-3. **Agreement.** With P7, carried and home counts between two meetings stand as m/E for an out-and-back at one |P|. Unlike clocks on one body agree with each other at every P.
-4. **No clock is needed to say who is inertial.** The home body is the one with no momentum-exchange record between the meetings.
-5. **Unequal legs** need a weight per leg. On one guide the weight is the inverse of the ladder's slope ∂E/∂P, an energy per momentum. No length enters an out-and-back.
+**Ledger half.** Energy records only.
 
-## What it does not do
+| | Premise | Status |
+|---|---|---|
+| L1 | Every exchange conserves energy and momentum quanta | supplied |
+| L2 | A body's energy is a function of its rest energy and counted momentum alone | testable on the recoil ladder |
+| L3 | N copies carry N times the energy at N times the momentum | testable |
+| L4 | Single currency: energy added inside a body at rest adds to its rest energy, whatever its kind | testable; the mass-defect statement |
+| L5 | A differentiable family of linear ledger changes moves the rest point and keeps every shell; shells are even in P | supplied |
 
-- It does not derive P7. That premise is phase per action in other words. ħ cancels in ratios; the postulate stays.
-- It supplies no length and no value of c.
-- Gravity is untouched. If potential energy is in the one currency a redshift follows; the chain has not been checked for it.
-- T275 on main uses m/|p| and E/|p| as leg durations with the relativistic law as an input. A search of main `5c4ca929` finds no study that derives the factor from a ledger premise or reads it without a speed.
+- L1 to L5 give E² − c²P² = m², with one free constant, the limiting energy per momentum quantum.
+- At fixed momentum the gap ratio is (2m + Δ)/(E_e + E_g). That tests L4. It is not the count forecast.
+
+**The bridge, proposed as the central rule proper: k = (E + cP)/m.** The counted exchange ratio equals a ratio of ledger quantities. Then 2/(k + 1/k) = m/E for every gap and every clock, and unlike carried clocks agree exactly.
+
+- The bridge is what a carrier quantum does. Conservation on the shell reddens its energy by k; C2 stretches its tick spacing by k. Equating the two is the Planck relation for the carrier, with one constant, in every recoil-free ledger. That is the postulate left over.
+- Checked in a scratch script with exact rationals on three trips, including unequal legs: counting receptions gives 4/5, 9/11 and 11/14, and Σ m/|P| over Σ E/|P| gives the same.
+- A home-ledger momentum ladder is not the count ladder. Equal kicks in the traveller's own ledger multiply k; equal momentum quanta in the home ledger do not. The two agree only through the shell.
+
+## Still unexplained
+
+- C3, and the existence of a carrier that obeys it. C2. The bridge. The value of c.
+- Agreement of co-located unlike clocks at rest is assumed throughout.
+- Gravity is untouched. No length is supplied; displacement enters only as the conjugate of the momentum term.
 
 ## How it can fail
 
-- A clock whose internal energy carries only part of its inertia breaks P4. Two unlike clocks then disagree when carried, by an amount the gap ladder predicts in advance.
-- A clock that keeps its rest rate when carried, or slows by m/E whatever its own inertia, breaks P7.
-- A hidden energy store on a reused support breaks P2.
-- In nature P4 is the mass-defect statement. One test is on main (B54 empirical control). Penning-trap masses of metastable ions against their spectroscopic energies would be a second; to be checked against main before any claim.
+- A carrier that is reciprocal with a slope other than the ladder's: both halves pass, the bridge fails.
+- A carrier that is not reciprocal: the count half fails.
+- Lost or reordered signals: C1 fails.
+- A clock whose internal energy carries only part of its inertia: L4 fails at fixed momentum.
+- A neutral store charged on reuse (Agent A's witness): counts and gaps pass while absolute work closure fails.
 
 ## Two levels
 
-A simulation can test whether the **gap ladder** is a sufficient record: the extra energy needed to excite a clock while carried, over the energy needed at rest. It cannot show that nature obeys P7. In PROBE-0027 the simulator supplies the counts; in a rule-true world it uses ordinary relativistic kinematics.
+A simulation can test whether exchange counts and recoil energies are each a sufficient record, and whether an instrument tells the worlds above apart. It cannot show that nature has the bridge. In PROBE-0027 the generator supplies C1 to C3 and the bridge in a rule-true world and breaks one of them in the others.
 
-**Emergent time:** if the chain holds, "elapsed time on a carried clock" is a ratio of two energy records. **Emergent distance:** nothing; the chain is silent on length.
+**Emergent time:** if the halves and the bridge hold, the count on a carried clock is fixed by counted exchange ratios, and equally by ratios of energy records. **Emergent distance:** nothing yet; the momentum term says where a length would enter, as a count conjugate to momentum.
