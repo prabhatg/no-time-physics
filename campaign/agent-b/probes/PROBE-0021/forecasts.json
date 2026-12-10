@@ -1,0 +1,23 @@
+{
+ "study": "PROBE-0021",
+ "agent": "B",
+ "made": "before the pairs are issued",
+ "forecast_rule": "the frozen predictor run on the public file of the held issue: kappa = exp(i rho_hat phi_R) with the sign the Ramsey clock reads, rho_hat from the reference holds; models candidate, R1, R2, R3 as in T582",
+ "frozen_files_sha256": {
+  "predictor/predict_base.py": "a6afe8ecd7336ba98952a0d699d82807061ba6a85c2e018954e3dcf8a4feb9b6",
+  "predictor/predict_hold.py": "4274db493be5c6ce4568c757c8b79d7d6c06c2ba69f40dc3f89c9dd22b7ed50a",
+  "evaluator/derive_inputs.py": "14bc7ab6060da27a08dc98d1df34a7bf70d2ae0e0ca2b256826538a71010f342",
+  "evaluator/derive_hold.py": "7eb22dde8fa46f9d71328c33806626fd7deaac404af3813623a895b359e31caf",
+  "evaluator/instrument.py": "491650ab49ea05c7005ffb5c0a198dc6d5456e2b5752d0b9130d796d66ff1bc4",
+  "evaluator/score_base.py": "7f7c3b28d7ab32d1c20af8f4b058ec15dacd61cd66d19f698be8595bcbbf99fd",
+  "evaluator/score_pair.py": "a39e1aaed6b36e2c073cfdd33b37b94cbaac8419a9d1be2400c45e69ccdd3c56",
+  "design.json": "07cbcb5426a8f07a253cba3561245e1311c715f3f4405f20b9f79fa262622e7c"
+ },
+ "what_agent_b_expects": {
+  "class_call": "right, with probability about 0.96 (46 of 48 coverage worlds; the other two were no-calls)",
+  "which_law": "unknown to Agent B: drawn with equal probability and not opened",
+  "if_signed": "K1 between about 6,000 and 17,000; forecast inside both regions about nine times in ten",
+  "if_rectified": "K1 below 16.81; candidate quadrature chi2 of order 10,000"
+ },
+ "commissioning_sha256": "4ff91f61e281a09a28e3e0e7733ea09bc4bb2a5730524a7a1af12cecc7d9ec45"
+}
