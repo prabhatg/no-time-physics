@@ -1,0 +1,282 @@
+{
+ "lane": "PROBE-0014",
+ "agent": "B",
+ "kind": "simulation score",
+ "labels": [
+  "p25_early_early",
+  "p25_early_late",
+  "p25_late_early",
+  "p25_late_late",
+  "p26_early_early",
+  "p26_early_late",
+  "p26_late_early",
+  "p26_late_late",
+  "spin25_early_early",
+  "spin25_early_late",
+  "spin25_late_early",
+  "spin25_late_late",
+  "spin26_early_early",
+  "spin26_early_late",
+  "spin26_late_early",
+  "spin26_late_late"
+ ],
+ "observed": [
+  0.21746,
+  0.03659375,
+  0.4365425,
+  0.247055,
+  0.09413,
+  0.16022125,
+  0.17454,
+  0.51272125,
+  -0.02632,
+  -0.0004825,
+  -0.05213875,
+  -0.01958875,
+  -0.01156125,
+  -0.0152625,
+  -0.0107625,
+  -0.06225
+ ],
+ "issued_per_pair_cohort": 800000,
+ "models": {
+  "four_pairs": {
+   "Q": 28.600263237808534,
+   "limit_99": 31.999926908815176,
+   "inside": true,
+   "Q_frequencies": 20.255524250755254,
+   "limit_99_frequencies": 20.090235029663233,
+   "frequencies_inside": false,
+   "Q_spin_given_frequencies": 8.34473898705328,
+   "marginal_z": {
+    "p25_early_early": -0.18330701279925704,
+    "p25_early_late": -3.1507366361946847,
+    "p25_late_early": 0.02939301818955606,
+    "p25_late_late": 0.8583386321291002,
+    "p26_early_early": -0.8305035572646762,
+    "p26_early_late": -1.7780953692657566,
+    "p26_late_early": -1.2425983576900885,
+    "p26_late_late": 3.0054803039968183,
+    "spin25_early_early": 1.3151609357883967,
+    "spin25_early_late": 0.44421087462402964,
+    "spin25_late_early": 1.1950399639006524,
+    "spin25_late_late": 0.0690406279187532,
+    "spin26_early_early": 0.8395482864976155,
+    "spin26_early_late": 1.5697567827713181,
+    "spin26_late_early": 1.6715865284761342,
+    "spin26_late_late": 0.023501595640893096
+   }
+  },
+  "three_pairs": {
+   "Q": 282.97754588739156,
+   "limit_99": 31.999926908815176,
+   "inside": false,
+   "Q_frequencies": 20.051757426814284,
+   "limit_99_frequencies": 20.090235029663233,
+   "frequencies_inside": true,
+   "Q_spin_given_frequencies": 262.9257884605773,
+   "marginal_z": {
+    "p25_early_early": -0.2061802521422829,
+    "p25_early_late": -3.154055234550752,
+    "p25_late_early": 0.04108098790958459,
+    "p25_late_late": 0.8673477323769105,
+    "p26_early_early": -0.9796885141176316,
+    "p26_early_late": -1.5702094340974955,
+    "p26_late_early": -1.3467836639197965,
+    "p26_late_late": 2.9574354812239716,
+    "spin25_early_early": 1.3349679279658988,
+    "spin25_early_late": 0.4447275167363429,
+    "spin25_late_early": 2.6700235407000297,
+    "spin25_late_late": 0.08407757931368037,
+    "spin26_early_early": 0.9664236623906495,
+    "spin26_early_late": 1.5059959102547107,
+    "spin26_late_early": 10.3076531414683,
+    "spin26_late_late": -2.234979747205611
+   }
+  },
+  "third_alone": {
+   "Q": 302.81578616719406,
+   "limit_99": 31.999926908815176,
+   "inside": false,
+   "Q_frequencies": 19.850815144263734,
+   "limit_99_frequencies": 20.090235029663233,
+   "frequencies_inside": true,
+   "Q_spin_given_frequencies": 282.96497102293034,
+   "marginal_z": {
+    "p25_early_early": -0.27340648532375705,
+    "p25_early_late": -3.007006431052822,
+    "p25_late_early": -0.12090738343404614,
+    "p25_late_late": 0.9013408562611197,
+    "p26_early_early": -0.9927511590750115,
+    "p26_early_late": -1.5828640801588278,
+    "p26_late_early": -1.3395515910091318,
+    "p26_late_late": 2.971093804592603,
+    "spin25_early_early": 1.3488736043872847,
+    "spin25_early_late": 0.439231391952346,
+    "spin25_late_early": 3.061483060844524,
+    "spin25_late_late": -0.09216980994192396,
+    "spin26_early_early": 0.9733106462645182,
+    "spin26_early_late": 1.5164969076677044,
+    "spin26_late_early": 10.705788748703462,
+    "spin26_late_late": -2.150188836519497
+   }
+  },
+  "three_route": {
+   "Q": 562.716582322587,
+   "limit_99": 31.999926908815176,
+   "inside": false,
+   "Q_frequencies": 19.8508151442643,
+   "limit_99_frequencies": 20.090235029663233,
+   "frequencies_inside": true,
+   "Q_spin_given_frequencies": 542.8657671783227,
+   "marginal_z": {
+    "p25_early_early": -0.273406485323757,
+    "p25_early_late": -3.007006431052822,
+    "p25_late_early": -0.12090738343404603,
+    "p25_late_late": 0.9013408562610983,
+    "p26_early_early": -0.9927511590750117,
+    "p26_early_late": -1.5828640801588272,
+    "p26_late_early": -1.3395515910091318,
+    "p26_late_late": 2.9710938045926807,
+    "spin25_early_early": 1.4040926172062103,
+    "spin25_early_late": 0.49026199005176757,
+    "spin25_late_early": 8.051451721207773,
+    "spin25_late_late": 2.034520367185871,
+    "spin26_early_early": 1.025991865036755,
+    "spin26_early_late": 1.5693620258532335,
+    "spin26_late_early": 16.074009054089988,
+    "spin26_late_late": 1.123064131139708
+   }
+  }
+ },
+ "peers": {
+  "agent-a-forecast.json": {
+   "Q": 28.600263237808534,
+   "limit_99": 31.999926908815176,
+   "inside": true,
+   "Q_frequencies": 20.255524250755254,
+   "limit_99_frequencies": 20.090235029663233,
+   "frequencies_inside": false,
+   "Q_spin_given_frequencies": 8.34473898705328,
+   "marginal_z": {
+    "p25_early_early": -0.18330701279925704,
+    "p25_early_late": -3.1507366361946847,
+    "p25_late_early": 0.02939301818955606,
+    "p25_late_late": 0.8583386321291002,
+    "p26_early_early": -0.8305035572646762,
+    "p26_early_late": -1.7780953692657566,
+    "p26_late_early": -1.2425983576900885,
+    "p26_late_late": 3.0054803039968183,
+    "spin25_early_early": 1.3151609357883967,
+    "spin25_early_late": 0.44421087462402964,
+    "spin25_late_early": 1.1950399639006524,
+    "spin25_late_late": 0.0690406279187532,
+    "spin26_early_early": 0.8395482864976155,
+    "spin26_early_late": 1.5697567827713181,
+    "spin26_late_early": 1.6715865284761342,
+    "spin26_late_late": 0.023501595640893096
+   }
+  }
+ },
+ "controls": {
+  "coil_off_x_pair_25": {
+   "observed": 0.8724666666666666,
+   "forecast": 0.8662333333333333,
+   "z": 1.6017813923463085
+  },
+  "coil_off_x_pair_26": {
+   "observed": 0.8732,
+   "forecast": 0.8715666666666667,
+   "z": 0.4289772678731389
+  }
+ },
+ "conditional_spin": {
+  "25_early_early": {
+   "observed": -0.12103375333394648,
+   "particles": 173968,
+   "four_pairs": -0.12605785424977645,
+   "three_pairs": -0.1261224892451193,
+   "third_alone": -0.1261392630201328,
+   "three_route": -0.12635505963267757
+  },
+  "25_early_late": {
+   "observed": -0.01318531169940222,
+   "particles": 29275,
+   "four_pairs": -0.015458293649498566,
+   "three_pairs": -0.01546043950886003,
+   "third_alone": -0.015440813202976258,
+   "three_route": -0.01577211071984662
+  },
+  "25_late_early": {
+   "observed": -0.1194356792293992,
+   "particles": 349234,
+   "four_pairs": -0.12358043860501416,
+   "three_pairs": -0.12870996614134758,
+   "third_alone": -0.1300298579308875,
+   "three_route": -0.1471543479301958
+  },
+  "25_late_late": {
+   "observed": -0.07928902471109672,
+   "particles": 197644,
+   "four_pairs": -0.07984103608318899,
+   "three_pairs": -0.07990305584764228,
+   "third_alone": -0.07930342296523755,
+   "three_route": -0.0875191367384485
+  },
+  "26_early_early": {
+   "observed": -0.12282216084138957,
+   "particles": 75304,
+   "four_pairs": -0.12601792323473165,
+   "three_pairs": -0.1264288517504064,
+   "third_alone": -0.12644867142629346,
+   "three_route": -0.12670359032975767
+  },
+  "26_early_late": {
+   "observed": -0.09525889980261669,
+   "particles": 128177,
+   "four_pairs": -0.10084467336692012,
+   "three_pairs": -0.10066762218765479,
+   "third_alone": -0.10070848508757953,
+   "three_route": -0.10093104565003676
+  },
+  "26_late_early": {
+   "observed": -0.06166208319009969,
+   "particles": 139632,
+   "four_pairs": -0.06814989204153321,
+   "three_pairs": -0.10339136419792051,
+   "third_alone": -0.10506014489546205,
+   "three_route": -0.12694226646095677
+  },
+  "26_late_late": {
+   "observed": -0.12141100061680689,
+   "particles": 410177,
+   "four_pairs": -0.12238520893797947,
+   "three_pairs": -0.11468657644735249,
+   "third_alone": -0.11498243019862239,
+   "three_route": -0.1262500546389369
+  }
+ },
+ "counts": {
+  "25": {
+   "issued": 800000,
+   "both_pointers_read": 750121,
+   "a_pointer_missing": 49879,
+   "spin_missing": 16891
+  },
+  "26": {
+   "issued": 800000,
+   "both_pointers_read": 753290,
+   "a_pointer_missing": 46710,
+   "spin_missing": 16717
+  }
+ },
+ "checks": {
+  "K1_candidate_four_pairs_inside": true,
+  "K2_three_route_rule_outside": true,
+  "K3_third_alone_rival_outside": true,
+  "K4_three_pairs_rival_outside": true,
+  "K5_three_route_rule_frequencies_inside": true,
+  "K6_both_coil_off_controls_inside": true
+ },
+ "verdict": "PASS: an exchange no registered pointer sees breaks the three-route spin forecast, and four pair-linked tables restore it"
+}

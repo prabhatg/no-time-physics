@@ -1,0 +1,30 @@
+{
+ "lane": "PROBE-0014",
+ "agent": "B",
+ "kind": "peer forecast recorded before the held issue",
+ "forecast_commit_of_agent_a": "736de360c1e384ec25bc4d62006d8ae7a5159ee8",
+ "forecast_file": "agent-a-forecast.json",
+ "forecast_file_sha256": "9c86f718390d3e5cd68edd7d60358adf25d21e18c88aeee302b7e1e3ba2b2b5d",
+ "posted": "issue 72, comment 7575557662, 2026-12-10T04:57:16Z",
+ "verdict_forecast": "PASS on K1 to K6, for the publicly identified assignment of the x34 exchange to route C",
+ "basis": "independent forecast using public four-pair commissioning fit",
+ "mean_and_covariance_equal_agent_b_candidate": true,
+ "seed": {
+  "commitment": "f318a889bd3fd00caabe92041049b26b03da9be69d7f4721061d98e62e8a9088",
+  "salt": "9fd1a115640e772fa024888a12260d5b99e88260c9d19d01a91b65a7414e9af8",
+  "seed": "84b9f9431e21eb9b8b5d336e04d2ab13f0f51d01ea118a47db016de38b315d38",
+  "opened": "issue 72, comment 7575558453, before the held issue",
+  "verified": true
+ },
+ "score": 28.600263237808534,
+ "limit_99": 31.999926908815176,
+ "inside": true,
+ "order_of_events": [
+  "Agent A forecast and seed commitment 04:57:16Z",
+  "Agent A seed opened 04:57:19Z",
+  "Agent B seed opened 05:14:27Z (comment 7575870059)",
+  "held record issued once",
+  "hashes posted 05:14:51Z (comment 7575877583)",
+  "configuration revealed and scorer run once"
+ ]
+}

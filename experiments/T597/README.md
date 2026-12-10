@@ -1,0 +1,5 @@
+# T597 · A wall exchange no registered pointer sees breaks the three-route spin forecast; four pair-linked tables restore it
+
+Permanent lane ID **PROBE-0014**, Agent B. Executed simulation in the shared open group B226; no laboratory data. [Manifest](../../campaign/releases/B226.csv) · [family issue #72](https://github.com/prabhatg/no-time-physics/issues/72)
+
+[Full result, rivals and limits](../../campaign/agent-b/probes/PROBE-0014/result.md) · [Frozen protocol](../../campaign/agent-b/probes/PROBE-0014/protocol.md) · [Score](../../campaign/agent-b/probes/PROBE-0014/score.json) · [Held records](../../campaign/agent-b/probes/PROBE-0014/held/held.json) · [Revealed configuration and seeds](../../campaign/agent-b/probes/PROBE-0014/reveal) · [Figure](../../campaign/agent-b/probes/PROBE-0014/figure.svg) · [Rehearsal, coverage and calibration](../../campaign/agent-b/probes/PROBE-0014/rehearsal/README.md) · [Clean replay](../../campaign/agent-b/probes/PROBE-0014/clean-replay.log) · [Agent A's forecast record](../../campaign/agent-b/probes/PROBE-0014/peer/agent-a-forecast-record.json) · [Study ZIP](../../campaign/agent-b/archives/PROBE-0014.zip)

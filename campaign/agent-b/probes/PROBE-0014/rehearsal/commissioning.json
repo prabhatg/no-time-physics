@@ -1,0 +1,380 @@
+{
+ "analyzer_coil_off_x_no_pointers": {
+  "issued": 30000,
+  "minus": 1596,
+  "missing": 558,
+  "plus": 27846
+ },
+ "analyzer_coil_off_x_pair_25": {
+  "issued": 30000,
+  "minus": 1774,
+  "missing": 602,
+  "plus": 27624
+ },
+ "analyzer_coil_off_x_pair_26": {
+  "issued": 30000,
+  "minus": 1664,
+  "missing": 622,
+  "plus": 27714
+ },
+ "pointer_calibration": {
+  "fifth": {
+   "A": {
+    "early": 60,
+    "ideal": "late",
+    "issued": 10000,
+    "late": 9627,
+    "missing": 313
+   },
+   "A-x23": {
+    "early": 74,
+    "ideal": "late",
+    "issued": 10000,
+    "late": 9631,
+    "missing": 295
+   },
+   "A-x34": {
+    "early": 69,
+    "ideal": "late",
+    "issued": 10000,
+    "late": 9610,
+    "missing": 321
+   },
+   "B": {
+    "early": 9631,
+    "ideal": "early",
+    "issued": 10000,
+    "late": 70,
+    "missing": 299
+   },
+   "B-x23": {
+    "early": 9616,
+    "ideal": "early",
+    "issued": 10000,
+    "late": 67,
+    "missing": 317
+   },
+   "B-x34": {
+    "early": 9626,
+    "ideal": "early",
+    "issued": 10000,
+    "late": 65,
+    "missing": 309
+   },
+   "C": {
+    "early": 9627,
+    "ideal": "early",
+    "issued": 10000,
+    "late": 65,
+    "missing": 308
+   },
+   "C-x23": {
+    "early": 9671,
+    "ideal": "early",
+    "issued": 10000,
+    "late": 70,
+    "missing": 259
+   },
+   "C-x34": {
+    "early": 9672,
+    "ideal": "early",
+    "issued": 10000,
+    "late": 57,
+    "missing": 271
+   }
+  },
+  "second": {
+   "A": {
+    "early": 57,
+    "ideal": "late",
+    "issued": 10000,
+    "late": 9639,
+    "missing": 304
+   },
+   "A-x23": {
+    "early": 9657,
+    "ideal": "early",
+    "issued": 10000,
+    "late": 73,
+    "missing": 270
+   },
+   "A-x34": {
+    "early": 68,
+    "ideal": "late",
+    "issued": 10000,
+    "late": 9678,
+    "missing": 254
+   },
+   "B": {
+    "early": 47,
+    "ideal": "late",
+    "issued": 10000,
+    "late": 9619,
+    "missing": 334
+   },
+   "B-x23": {
+    "early": 9631,
+    "ideal": "early",
+    "issued": 10000,
+    "late": 80,
+    "missing": 289
+   },
+   "B-x34": {
+    "early": 57,
+    "ideal": "late",
+    "issued": 10000,
+    "late": 9682,
+    "missing": 261
+   },
+   "C": {
+    "early": 60,
+    "ideal": "late",
+    "issued": 10000,
+    "late": 9623,
+    "missing": 317
+   },
+   "C-x23": {
+    "early": 9601,
+    "ideal": "early",
+    "issued": 10000,
+    "late": 67,
+    "missing": 332
+   },
+   "C-x34": {
+    "early": 63,
+    "ideal": "late",
+    "issued": 10000,
+    "late": 9664,
+    "missing": 273
+   }
+  },
+  "sixth": {
+   "A": {
+    "early": 58,
+    "ideal": "late",
+    "issued": 10000,
+    "late": 9651,
+    "missing": 291
+   },
+   "A-x23": {
+    "early": 64,
+    "ideal": "late",
+    "issued": 10000,
+    "late": 9639,
+    "missing": 297
+   },
+   "A-x34": {
+    "early": 58,
+    "ideal": "late",
+    "issued": 10000,
+    "late": 9657,
+    "missing": 285
+   },
+   "B": {
+    "early": 53,
+    "ideal": "late",
+    "issued": 10000,
+    "late": 9640,
+    "missing": 307
+   },
+   "B-x23": {
+    "early": 61,
+    "ideal": "late",
+    "issued": 10000,
+    "late": 9625,
+    "missing": 314
+   },
+   "B-x34": {
+    "early": 51,
+    "ideal": "late",
+    "issued": 10000,
+    "late": 9630,
+    "missing": 319
+   },
+   "C": {
+    "early": 9646,
+    "ideal": "early",
+    "issued": 10000,
+    "late": 62,
+    "missing": 292
+   },
+   "C-x23": {
+    "early": 9641,
+    "ideal": "early",
+    "issued": 10000,
+    "late": 60,
+    "missing": 299
+   },
+   "C-x34": {
+    "early": 9672,
+    "ideal": "early",
+    "issued": 10000,
+    "late": 41,
+    "missing": 287
+   }
+  },
+  "third": {
+   "A": {
+    "early": 9686,
+    "ideal": "early",
+    "issued": 10000,
+    "late": 27,
+    "missing": 287
+   },
+   "A-x23": {
+    "early": 9710,
+    "ideal": "early",
+    "issued": 10000,
+    "late": 33,
+    "missing": 257
+   },
+   "A-x34": {
+    "early": 42,
+    "ideal": "late",
+    "issued": 10000,
+    "late": 9683,
+    "missing": 275
+   },
+   "B": {
+    "early": 9667,
+    "ideal": "early",
+    "issued": 10000,
+    "late": 45,
+    "missing": 288
+   },
+   "B-x23": {
+    "early": 9681,
+    "ideal": "early",
+    "issued": 10000,
+    "late": 48,
+    "missing": 271
+   },
+   "B-x34": {
+    "early": 46,
+    "ideal": "late",
+    "issued": 10000,
+    "late": 9683,
+    "missing": 271
+   },
+   "C": {
+    "early": 9644,
+    "ideal": "early",
+    "issued": 10000,
+    "late": 37,
+    "missing": 319
+   },
+   "C-x23": {
+    "early": 9643,
+    "ideal": "early",
+    "issued": 10000,
+    "late": 49,
+    "missing": 308
+   },
+   "C-x34": {
+    "early": 42,
+    "ideal": "late",
+    "issued": 10000,
+    "late": 9697,
+    "missing": 261
+   }
+  }
+ },
+ "source_fifth_only": {
+  "early": 14630,
+  "issued": 20000,
+  "late": 4729,
+  "missing": 641
+ },
+ "source_pair_25": {
+  "cells": {
+   "early_early": 20237,
+   "early_late": 4953,
+   "early_missing": 824,
+   "late_early": 64886,
+   "late_late": 22804,
+   "late_missing": 2784,
+   "missing_early": 2555,
+   "missing_late": 863,
+   "missing_missing": 94
+  },
+  "issued": 120000,
+  "pointers": [
+   "second",
+   "fifth"
+  ]
+ },
+ "source_pair_26": {
+  "cells": {
+   "early_early": 12491,
+   "early_late": 12520,
+   "early_missing": 747,
+   "late_early": 34855,
+   "late_late": 53020,
+   "late_missing": 2779,
+   "missing_early": 1479,
+   "missing_late": 1990,
+   "missing_missing": 119
+  },
+  "issued": 120000,
+  "pointers": [
+   "second",
+   "sixth"
+  ]
+ },
+ "source_pair_35": {
+  "cells": {
+   "early_early": 71492,
+   "early_late": 23048,
+   "early_missing": 3020,
+   "late_early": 13799,
+   "late_late": 4628,
+   "late_missing": 538,
+   "missing_early": 2546,
+   "missing_late": 812,
+   "missing_missing": 117
+  },
+  "issued": 120000,
+  "pointers": [
+   "third",
+   "fifth"
+  ]
+ },
+ "source_pair_36": {
+  "cells": {
+   "early_early": 47150,
+   "early_late": 47912,
+   "early_missing": 2837,
+   "late_early": 253,
+   "late_late": 17867,
+   "late_missing": 542,
+   "missing_early": 1394,
+   "missing_late": 1947,
+   "missing_missing": 98
+  },
+  "issued": 120000,
+  "pointers": [
+   "third",
+   "sixth"
+  ]
+ },
+ "source_second_only": {
+  "early": 4289,
+  "issued": 20000,
+  "late": 15083,
+  "missing": 628
+ },
+ "source_sixth_only": {
+  "early": 8154,
+  "issued": 20000,
+  "late": 11257,
+  "missing": 589
+ },
+ "source_third_only": {
+  "early": 16317,
+  "issued": 20000,
+  "late": 3130,
+  "missing": 553
+ },
+ "status": "public commissioning; not held",
+ "study": "PROBE-0014"
+}

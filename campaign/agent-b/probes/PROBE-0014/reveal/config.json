@@ -1,0 +1,45 @@
+{
+ "commissioning_seed": "e2cd21b56f6405385b31e2934046e4bb82b1e177f73b544bddd7713652fe12d0",
+ "rehearsal": null,
+ "salt": "6f346d4885f31283c250bef80a4c765ff609eba08776f7b636ed99f70b438f56",
+ "schema": "PROBE-0014-sealed-instrument",
+ "standards_z": {
+  "analyzer_zero_rad": 0.9606005123844455,
+  "apex_scale": -1.658053266994587,
+  "drive_frequency_scale": 1.010851123668305,
+  "fifth_coherence": -0.32705689043782726,
+  "fifth_efficiency": -2.084690325142316,
+  "fifth_timing_sd_s": -1.2404752193395745,
+  "fifth_zero_s": 1.0491951210085193,
+  "gradient_scale": -1.408526956550444,
+  "second_coherence": -1.8682216694577753,
+  "second_efficiency": -0.42197658123609566,
+  "second_timing_sd_s": 0.30550472922805283,
+  "second_zero_s": 1.1487014797722528,
+  "sixth_coherence": -0.4962179748060451,
+  "sixth_efficiency": 1.0461431718289256,
+  "sixth_timing_sd_s": -0.2827345121709473,
+  "sixth_zero_s": 0.27161309119500326,
+  "spin_efficiency": -1.0137346038438064,
+  "third_coherence": -0.3678847389162568,
+  "third_efficiency": 0.7041592674259437,
+  "third_timing_sd_s": -1.9713739618383372,
+  "third_zero_s": -0.3516027218600572,
+  "visibility": 0.2901221654367028
+ },
+ "weights": {
+  "A": 0.3008071610892223,
+  "B": 0.4157577092948112,
+  "C": 0.28343512961596645
+ },
+ "x23_probability": {
+  "A": 0.12194898670000001,
+  "B": 0.31744965820000004,
+  "C": 0.35030698810000005
+ },
+ "x34_probability": {
+  "A": 0.1549033426,
+  "B": 0.0,
+  "C": 0.33193063635
+ }
+}
