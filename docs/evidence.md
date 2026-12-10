@@ -8,6 +8,10 @@
 
 The next unallocated canonical identifiers on this history are T599 and G646, subject to a fresh-main collision check. Three B226 rows remain.
 
+## Three clocks and exchange energy
+
+[LAW-0034](../campaign/agent-a/studies/LAW-0034/README.md) tests whether a cyclic record can change three clocks while preserving two active conversion energies for every state. With additive local shifts and A fixed, one of 4,913 settings survives, giving phases in the ratio 1, 2, 3 modulo 17. One reaction alone leaves 17 possibilities. A nonlinear interaction conserves energy and passes calibration yet breaks the ratio on separated clocks. Three product-state tests expose that ambiguity in the specified diagonal family. Equal accumulated local inputs, winding records and physical transport still require explanation. This is an unallocated theory simulation.
+
 ## Detector pilot after T598
 
 A [finite-count return detector](../campaign/agent-a/follow-ups/finite-return/README.md) fired on all 512 moving trials and none of the stationary controls. With a large sample, a 2% setting-dependent readout bias imitated a clock gain in 512 of 512 simulated comparisons. A later zero-phase calibration with a stable reader reduced these false detections to 4 of 512 and retained 512 of 512 binding-induced signals. The simulator supplies a ring, sample times and signal latency. This pilot has no canonical allocation.
