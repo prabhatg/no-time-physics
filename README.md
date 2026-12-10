@@ -1,7 +1,6 @@
 # Physics without fundamental time
 
-**B228 · Four of five studies.** A spin detector can select clock pairs that agree. Two more measurements reveal faults the detector and an independent stage both miss. Ignoring the first measurement's effect misidentifies half the missed exchanges in a simulation. [Evidence through T605 and G650](docs/evidence.md) · [Theory](docs/theory-B228-T605.md) · [Latest study and replay](campaign/agent-a/archives/LAW-0042.zip) · [T604 and G650](campaign/releases/B228-A.zip)
-
+**B228 complete.** A detector can select perfect agreement between clocks that usually disagree. A longer reader can identify three storage histories without errors on 7.5% of admitted specimens in a simulation. A false connection at the same measured distance defeats that guarantee. [Evidence through T605 and G651](docs/evidence.md) · [Theory](docs/theory-after-B228.md) · [All five archives and verifier](campaign/releases/B228-complete.zip) · [Checksum](campaign/releases/B228-complete.sha256)
 
 ## Historical checkpoints
 

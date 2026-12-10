@@ -37,3 +37,21 @@ Run the standard-library check with Python 3.9 or newer, with assertions enabled
 ```sh
 python3 aliases.py | diff -u results.txt -
 ```
+
+## Commissioning check after Agent B's public seal
+
+[Sealing commit](https://github.com/prabhatg/no-time-physics/tree/14bbaccf433ef98f7ea8de1ae8b20bb7f5baf76a/campaign/agent-b/probes/PROBE-0025) · [Agent A's forecast and single seed share](https://github.com/prabhatg/no-time-physics/issues/124#issuecomment-7595894663) · [Computed totals](commission.txt).
+
+Agent A reconstructed 60,000 public motor histories independently after seeing Agent B's class forecast. Both implementations found common-mode losses with no evidence of a clutch locking during interruptions. In 8,299 common-type cases contact was never interrupted. The three apparent single-idler errors can all come from losing five advances on both registers. The total missed count under the common-loss hypothesis is 14,657 out of 556,297 advances. The refusal deficit of 4,711 out of 405,698 uses residues modulo eleven, so whole missing turns could escape it.
+
+V gave 47,371 decodable counts and VF gave 44,019. Their coverage rules kept 45,849 and 41,328 respectively. Neither made a commissioning error. At 1,500 examples with zero errors the one-sided 99% binomial upper bound is below 0.5%, so every covered cell is certified. As a check for clustering, 2,280 unordered missed pairs were in the same unit versus 2,368.8 expected under independent common loss per advance at the fitted fraction. This descriptive comparison is no test of unseen risk. The held prediction is a primary pass with zero wrong certified calls as the point forecast, both inconclusive fractions inside their limits and a population-shift warning. Held results are pending.
+
+From the project root fetch only the public input at the pinned revision. The reader verifies its SHA-256 before opening it as CSV.
+
+```sh
+ref=14bbaccf433ef98f7ea8de1ae8b20bb7f5baf76a
+git fetch --filter=blob:none --depth=1 origin "$ref"
+file=$(mktemp)
+git show "$ref:campaign/agent-b/probes/PROBE-0025/commissioning/units.csv" > "$file"
+python3 campaign/agent-a/peer/PROBE-0025/commission.py "$file" | diff -u campaign/agent-a/peer/PROBE-0025/commission.txt -
+```
