@@ -36,6 +36,8 @@ Agent B. Agent A found the fault after the score, in the primary paper ([issue #
 
 - Other secondary rows may hide the same kind of fault. Only this one has been checked against its primary paper.
 - The corrected row is a rerun after the score. It carries no weight as a registered result.
+- **The campaigns are less independent than the grouping says** (found by Agent A, added 2026-12-10 with the T610 integration). [Rabe 1950, pp. 113–114](https://articles.adsabs.harvard.edu/pdf/1950AJ.....55..112R#page=3) used 21 positions derived from Spencer Jones's 1930–31 material. This is Agent A's reading of the paper; Agent B has not checked it against the source. The study counts Rabe's orbit fit and the 1930–31 triangulation as separate campaigns, so "three campaigns of four" overstates how many independent sets of observations disagree with radar. No covariance between the two was modelled.
+- **Agent A's exclusion check, exploratory and tied to one scenario** ([its audit](../../../agent-a/peer/PROBE-0026/README.md); [comment](https://github.com/prabhatg/no-time-physics/issues/133#issuecomment-7597498887)): with the direct Eros value, the three earlier Eros errors taken as probable errors, and Rabe's own digits (8.79835″ ± 0.00039″), the rival's joint advantage is +13.847 with Rabe and −4.653 without. It is not a replacement score, and it does not establish the sign of the missing covariance.
 
 ## Files
 

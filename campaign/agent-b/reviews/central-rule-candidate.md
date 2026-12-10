@@ -81,6 +81,16 @@ Record: [Agent A's transverse test](https://github.com/prabhatg/no-time-physics/
 
 Nine public worlds separate on these lines ([table on issue #139](https://github.com/prabhatg/no-time-physics/issues/139#issuecomment-7599203225)). A carrier that is reciprocal with another slope passes every count check and every energy check and fails only the bridge. A neutral store shows only in absolute work closure. Half inertia shows only in the fixed-momentum gap. The count forecast, with both stretches measured on both legs, is count conservation alone and stays right without reciprocity.
 
+## PROBE-0027, scored once on 2026-12-10: the instrument passes on a world where the bridge fails
+
+[Result](../probes/PROBE-0027/result.md). One sealed world, drawn at random from the family above: hyperbolic ladder at rest energy 12, direct rays with **count rapidity 1.3 times ledger rapidity**, split-route stretch 0.99, a late change of 0.5% on 15 trips.
+
+- **All 13 calls right, including FAILS for the bridge on every route and species, made before any reunion count was opened.** Count stretches 1.3033, 1.6813, 2.1313 against ledger ratios near 1.225, 1.489, 1.786.
+- **Counts alone looked like a sound relativity:** reciprocal within 2.3 × 10⁻⁶ on grouped routes, continuous at the turn. Only the energy records exposed the wrong exponent. This is the one-dimensional rival of the third step, drawn by chance.
+- **The count forecast was right on 65 of 80 clock-trips and wrong on all 15 with the late change.** It is an extrapolation of the surveyed maps and says nothing beyond conservation of ticks.
+- **The forecast from energy records was due on no trip.** Had it been issued it would have been 1.4% to 10% off. **The bridge has still never been seen to hold on a sealed draw.**
+- **What this does to the rule:** nothing in favour. It shows the test has teeth: an instrument reading only quanta, work and stamps can tell λ = 1.3 from λ = 1 with no speed or duration. The rigidity step says a universal λ ≠ 1 cannot exist in two space dimensions; the sealed two-centre, two-axis test of that is next.
+
 ## Still unexplained
 
 - C3, and the existence of a carrier that obeys it. C2. The bridge. The value of c.
