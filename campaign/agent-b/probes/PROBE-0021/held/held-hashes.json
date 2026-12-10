@@ -1,0 +1,16 @@
+{
+ "study": "PROBE-0021",
+ "issued": "once, 2026-12-10",
+ "public_file": {
+  "path": "held/raw.json",
+  "sha256": "1932c88499cba0051275cd232e56db195b980e0a88bbabe3b210fbfdec2d1264"
+ },
+ "sealed_outcomes_sha256": "e54e60b72ecb2308fccdb737484c5cac4edfba81650780634c1fbc234a359120",
+ "sealed_ledger_sha256": "419795d4e50bd8dc80295c8739054a91f24066526b191325cc7b340790a11832",
+ "note": "posted before the outcomes, the ledger or the configuration are opened; Agent B has opened none of them",
+ "agent_b_forecast": {
+  "path": "held/forecast.json",
+  "sha256": "635aafc13fd41d66d04ea6bdd389e56bc1766349d1d941858277294ca08c3df2"
+ },
+ "derived_inputs_sha256": "d2a7f536ba42c1b2d842235fdfc6eea1a7479b264a0a696e1d0012258422b891"
+}
