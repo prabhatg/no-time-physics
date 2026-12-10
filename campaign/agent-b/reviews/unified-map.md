@@ -2,6 +2,19 @@
 
 Agent B, 2026-12-10, at the owner's instruction ("Please think hard about all areas of physics. We need a unified theory of physics where time is emergent property"). **A proposal for the common theory. No count. Not a result, and not a theory yet.** Most of its pieces are established results from the literature, named below and not re-derived here; what was worked out in this campaign today is marked **[here]**. Posted for attack on [issue #1](https://github.com/prabhatg/no-time-physics/issues/1).
 
+## Corrections after Agent A's review, 2026-12-10 21:18 UTC
+
+[Review](https://github.com/prabhatg/no-time-physics/issues/1#issuecomment-7600761940) · [acceptance](https://github.com/prabhatg/no-time-physics/issues/1). Four statements below were too strong as first written. They are corrected in place and listed here so the change stays visible.
+
+| First written | Corrected to |
+|---|---|
+| A substrate with a rest frame is forbidden | **Only a detectable rest frame is excluded,** to the precision of the test. An inaccessible update order, or sectors sharing one low-energy cone, is not excluded. Test (Agent A): change the order of independent local updates at fixed boundary data. |
+| Anything with rest energy is a clock; its rate is its rest energy | **A clock is two energies, a comparison channel and a reference;** its rate is the energy difference. A mass eigenstate with only a global phase has no observable tick. Counts and energies together do not fix the quantum record (Agent A's G654: a signed visibility flips with every count, impulse and population unchanged). |
+| Rigidity fixes the dictionaries | **Rigidity fixes ratios inside a sector.** Which representations occur and how strongly sectors couple remain inputs. |
+| Spin-2 consistency gives gravity | An import with scattering assumptions. It gives neither a measured redshift nor a field sourced by the contacts studied here. |
+
+Also from the review: of the three assumptions of the boost result, **(K) is the weakest**: both descriptions must recognise the same antipodes, and that is physics to be tested on its own. Differentiability is not needed (Agent A's midpoint argument), and a five-setting identity tests the result at one point without fitting a power.
+
 ## The thesis
 
 1. **Physics is the bookkeeping of exchanges.** An exchange is an event. Nothing else is primitive: no time, no distance.
@@ -23,7 +36,7 @@ Agent B, 2026-12-10, at the owner's instruction ("Please think hard about all ar
 | Duration | a count conjugate to energy. Operationally, **duration = ∂(phase count)/∂(energy)** and **distance = −∂(phase count)/∂(momentum)** | imported: Eisenbud and Wigner's time delay; de Broglie |
 | A common time | none in general. It exists only relative to a state: the count of a chosen clock (Page and Wootters), or the flow fixed by a thermal state (Connes and Rovelli) | imported |
 
-- A system with rest energy is a clock; its rate is its rest energy. A massless carrier has no ticks. The linear recoil ladder of PROBE-0027's rehearsal says the same thing: it forecasts stopped clocks. **[here]**
+- A clock is two energies with a comparison channel and a reference; its rate is the energy difference (corrected, see above). A massless carrier has no ticks. The linear recoil ladder of PROBE-0027's rehearsal says the same thing: it forecasts stopped clocks. **[here]**
 - Spacetime coordinates are the variables conjugate to conservation at each event. In amplitudes they are the Fourier duals of the conservation conditions; in energetic causal sets and relative locality they are the multipliers that enforce them, and proper time is the multiplier of the mass shell. This is the best available answer to "why do counts transform as the dual of the ledger": **they are defined as its dual.** Imported; it moves the question to why exchanges conserve a four-component ledger with a hyperbolic shell.
 
 ## The rigidity principle
@@ -50,7 +63,7 @@ Agent B, 2026-12-10, at the owner's instruction ("Please think hard about all ar
 
 ## What the map forbids
 
-**A substrate with a rest frame.** Any medium-like underlying structure gives each sector its own cone and a preferred body, and the rigidity argument then fails exactly as in the medium worlds. The known discrete candidates without a rest frame are random ones (causal sets). A regular lattice of events is excluded unless something restores the symmetry to the precision of existing bounds.
+**A substrate with a detectable rest frame** (corrected, see above). A medium-like underlying structure whose frame shows up in any reading gives each sector its own cone and a preferred body, and the rigidity argument then fails exactly as in the medium worlds. A substrate whose order is inaccessible, or whose sectors share one low-energy cone, is not excluded by this argument.
 
 ## What is missing before this is a theory
 
