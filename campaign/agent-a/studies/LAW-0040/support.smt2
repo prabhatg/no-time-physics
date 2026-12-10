@@ -1,0 +1,45 @@
+; SU(2) supplies triangle/parity and reachable doubled spins. No Born weights in these checks.
+(set-logic QF_LIA)
+(declare-const n Int)
+(declare-const k Int)
+(declare-const b Int)
+(assert (and (>= n 1) (>= k 1) (>= b 0)))
+(define-fun allowed ((j Int)) Bool
+ (and (<= (* 2 n) (+ b j)) (<= b (+ (* 2 n) j)) (<= j (+ (* 2 n) b))
+      (= (mod (+ (* 2 n) b j) 2) 0)))
+(define-fun stored () Bool (or (= b k) (= (+ b 2) k)))
+; An ideal hit with unequal counts?
+(push)
+(assert (and (= b k) (allowed 0) (distinct (* 2 n) k)))
+(check-sat)
+(pop)
+; A stored hit with any other gap?
+(push)
+(assert (and stored (allowed 0) (distinct (* 2 n) k) (distinct (+ (* 2 n) 2) k)))
+(check-sat)
+(pop)
+; The claimed first mismatch.
+(push)
+(assert (and (= n 1) (= k 4) stored (allowed 0)))
+(check-sat)
+(pop)
+; Odd k and a wide gate for a sorted carrier.
+(push)
+(assert (and (= b k) (= (mod k 2) 1) (or (allowed 0) (allowed 2))))
+(check-sat)
+(pop)
+; A case on the opposite side in the wide control.
+(push)
+(assert (and (= n 2) (= k 2) (= b k) (allowed 2)))
+(check-sat)
+(pop)
+; Can any relabeling vary on the seven observed pairs at capacity four?
+(declare-const a1 Int)(declare-const a2 Int)(declare-const a3 Int)(declare-const a4 Int)
+(declare-const b2 Int)(declare-const b4 Int)(declare-const b6 Int)(declare-const b8 Int)
+(assert (and (= a1 b2) (= a2 b4) (= a3 b6) (= a4 b8)))
+(assert (not (= a1 a2 a3 a4)))
+(push)
+(check-sat)
+(pop)
+(assert (and (= a1 b4) (= a2 b6) (= a3 b8)))
+(check-sat)
