@@ -1,0 +1,13 @@
+{
+  "method": "independent WLS of shift_Hz = intercept + slope*drive_MHz",
+  "rows": [
+    {"chi2": 0.503375, "dof": 3, "measurement_id": 1, "points": 5, "root_mhz": 14.355523866, "root_stat_mhz": 0.002467132},
+    {"chi2": 1.528036, "dof": 2, "measurement_id": 2, "points": 4, "root_mhz": 14.357187776, "root_stat_mhz": 0.005924999},
+    {"chi2": 0.881834, "dof": 1, "measurement_id": 3, "points": 3, "root_mhz": 14.356596765, "root_stat_mhz": 0.003905341},
+    {"chi2": 1.021248, "dof": 1, "measurement_id": 4, "points": 3, "root_mhz": 14.335071977, "root_stat_mhz": 0.004340946},
+    {"chi2": 0.878565, "dof": 1, "measurement_id": 5, "points": 3, "root_mhz": 14.368773077, "root_stat_mhz": 0.006275245},
+    {"chi2": 0.731660, "dof": 1, "measurement_id": 6, "points": 3, "root_mhz": 14.298442276, "root_stat_mhz": 0.003502822},
+    {"chi2": 0.287464, "dof": 1, "measurement_id": 7, "points": 3, "root_mhz": 14.257222023, "root_stat_mhz": 0.004794908}
+  ],
+  "source_sha256": "82d64470a9f633d5545a62836aab9fda1f158c108c6c9fc793da48068a92404b"
+}

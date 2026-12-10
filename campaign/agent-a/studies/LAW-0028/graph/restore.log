@@ -1,0 +1,7 @@
+bd version 0.49.6 (c064f2aa: HEAD@c064f2aa9981)
+Verified 249 public steps, 254 blocking edges, every status and receipt, and 12 next investigations.
+No dependency cycles detected.
+Status: 249 total, 21 open, 1 in progress, 2 blocked, 225 closed.
+Last closed bead: pub-peer-probe-0010-synthetic-tests.
+Next active LAW-0028 bead: pub-law-0028-release.
+Unresolved peer dependencies: Agent B held releases for PROBE-0009 and PROBE-0010; Agent A's independent scores wait behind them. Canonical B224 allocation also remains open.

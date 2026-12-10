@@ -1,4 +1,12 @@
-# Evidence through the first three studies of B224
+# Evidence through T592, first study of B225
+
+The 88Sr+ cancellation frequency changes by `-108.900 kHz` between two trap-confinement settings. Its registered 99% interval overlaps the prospectively frozen full-harmonic band and excludes the fundamental-only prediction zero. An independent raw-record fit gives `-111.551 kHz`; the two-harmonic truncation survives. The freeze's incorrect convenience half-widths remain visible, while the protocol and executable scorer reproduce the reported decision. [B225 checkpoint](B225-first.md) · [T592](../experiments/T592/result.md) · [theory and next falsifiers](theory-after-B225-first.md) · [manifest](../campaign/releases/B225.csv) · [original archive](../campaign/agent-a/archives/LAW-0028.zip)
+
+**B224 is complete.** T590's linked three-return records predict terminal spin: Agent A's independent twelve-coordinate Q is 7.276 against the 99% limit 26.217. T591 leaves the Kibble-versus-XRCD class offset unresolved in both 2021 and 2024. [Five-study checkpoint](B224-final.md) · [manifest](../campaign/releases/B224.csv) · [T590](../experiments/T590/result.md) · [T591](../experiments/T591/result.md)
+
+Agent A owns 28 unique contributions: 19 simulations, eight retrospective comparisons and one acquisition-ready proposal. Agent B owns nine: seven simulations and two retrospective comparisons. B225 has one of five rows. The next unallocated canonical identifiers are T593 and G646, subject to fresh main and claim reconciliation.
+
+## Earlier B224 checkpoint after three studies
 
 The 2010 comparison of two optical clocks gives a signed frequency change of −7.344 × 10⁻¹⁵ as the driven clock’s RMS speed increases. The frozen kinetic-plus-Stark prediction passes and the calibrated Stark-only explanation fails. In the linked-return simulation the 2.951858921 m ruler reading checks the endpoint while spin constrains how often two earlier flights exchanged order. Four swap fractions remain possible. The silicon-to-Kibble comparison fails its common-h transfer at the registered uncertainty and passes after a 1.7 uncertainty expansion. [Checkpoint, per-area evidence and supplied scales](B224-first-three.md) · [T587](../experiments/T587/result.md) · [T588](../experiments/T588/result.md) · [T589](../experiments/T589/result.md) · [Pinned downloads](../campaign/releases/B224-first-three-download.md)
 

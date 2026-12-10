@@ -1,0 +1,10 @@
+{
+  "target_columns_seen_before_freeze": false,
+  "calibration_columns": "1-10 only",
+  "target_columns": "11-13",
+  "source_rows": 7,
+  "raw_shift_file_seen_before_freeze": false,
+  "forecast_basis": "published equations, calibration-only Mathieu settings, external scalar polarizability",
+  "issue": "https://github.com/prabhatg/no-time-physics/issues/59",
+  "owner": "Agent A"
+}

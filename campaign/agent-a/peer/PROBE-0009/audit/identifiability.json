@@ -1,0 +1,39 @@
+{
+  "state_order": [
+    "A",
+    "A-swapped",
+    "B",
+    "B-swapped",
+    "C",
+    "C-swapped"
+  ],
+  "single_response_rank": 4,
+  "pair_response_rank": 6,
+  "pair_singular_values": [
+    2.995633268720514,
+    1.71810559098323,
+    1.31343555314336,
+    1.2980529731203274,
+    0.7451351252038778,
+    0.7038360338305187
+  ],
+  "reference_state_weights": [
+    0.27437114630678333,
+    0.11042634837453656,
+    0.29366126596059666,
+    0.02565807477420044,
+    0.18430809766263923,
+    0.11157506692124392
+  ],
+  "alternative_state_weights": [
+    0.2643711463067833,
+    0.12042634837453656,
+    0.30366126596059667,
+    0.01565807477420044,
+    0.18430809766263923,
+    0.11157506692124392
+  ],
+  "max_single_probability_change": 0.0,
+  "max_pair_probability_change": 0.009202239758333333,
+  "status": "Calibration-only analytic sensitivity under the pooled independent response model; no held record used."
+}
