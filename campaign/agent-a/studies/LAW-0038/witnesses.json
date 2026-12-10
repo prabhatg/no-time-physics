@@ -1,0 +1,30 @@
+{
+  "forward_serial": {},
+  "forward_bypass": {
+    "extreme-4": "B+S-S-B+S-S-"
+  },
+  "reverse_serial": {
+    "gross": "A+A+B+B-B+R+R+"
+  },
+  "reverse_bypass": {
+    "extreme4": "S+S+B-S+S+B-",
+    "extreme-4": "B+S-S-B+S-S-",
+    "signed": [
+      "A+S+S+B-S+R+",
+      "A+B+S-S+S-R+"
+    ],
+    "nonnegative": [
+      "A+B+B-S+S+S-R+",
+      "A+B+S-S-B+S-R+"
+    ],
+    "gross": "A+A+B+B-B+R+R+",
+    "registered": [
+      "A+A+B+B-S+S+R+R+",
+      "A+A+B+S-S-B+R+R+"
+    ],
+    "positive": [
+      "A+A+B+B-B+S-S+S-S+R+R+",
+      "A+A+B+S-S-B+S-S-B+R+R+"
+    ]
+  }
+}
