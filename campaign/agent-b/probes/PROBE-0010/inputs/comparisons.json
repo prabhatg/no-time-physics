@@ -1,0 +1,166 @@
+{
+ "lane": "PROBE-0010",
+ "agent": "B",
+ "transcription": "central values read on 2026-12-10, after the freeze 940a7d2a and after Agent A's forecast was opened on issue 58; deviations from the reports' Table 7, each participant's own uncertainty from Table 6",
+ "held_out": [
+  "CCM.M-K8.2021",
+  "CCM.M-K8.2024"
+ ],
+ "comparisons": {
+  "CCM.M-K8.2019": {
+   "comparison": "CCM.M-K8.2019",
+   "source": "https://www.bipm.org/utils/common/pdf/final_reports/M/M-K8/CCM.M-K8.2019.pdf, Table 8, final report of 16 October 2020",
+   "sign": "participant's assigned mass minus the key comparison reference value; positive means the participant assigns a higher mass",
+   "u_kcrv_mg": 0.0075,
+   "participants": {
+    "BIPM": {
+     "method": "Kibble balance",
+     "deviation_mg": 0.0252,
+     "u_deviation_mg": 0.0485
+    },
+    "KRISS": {
+     "method": "Kibble balance",
+     "deviation_mg": 0.0724,
+     "u_deviation_mg": 0.107
+    },
+    "NIM": {
+     "method": "joule balance",
+     "deviation_mg": -0.0117,
+     "u_deviation_mg": 0.0449
+    },
+    "NIST": {
+     "method": "Kibble balance",
+     "deviation_mg": 0.0003,
+     "u_deviation_mg": 0.0259
+    },
+    "NMIJ": {
+     "method": "XRCD",
+     "deviation_mg": 0.0022,
+     "u_deviation_mg": 0.0201
+    },
+    "NRC": {
+     "method": "Kibble balance",
+     "deviation_mg": 0.0154,
+     "u_deviation_mg": 0.0091
+    },
+    "PTB": {
+     "method": "XRCD",
+     "deviation_mg": -0.021,
+     "u_deviation_mg": 0.0104
+    }
+   },
+   "note": "seen before the freeze; context only"
+  },
+  "CCM.M-K8.2021": {
+   "source": "https://www.bipm.org/documents/20126/48150799/CCM.M-K8.2021.pdf/9a71fc63-fb10-614e-27df-727d3722ff52",
+   "table": "Tables 6 and 7, final report of 17 January 2023",
+   "u_kcrv_mg": 0.0074,
+   "participants": {
+    "BIPM": {
+     "method": "Kibble balance",
+     "deviation_mg": -0.0239,
+     "u_result_mg": 0.0412
+    },
+    "LNE": {
+     "method": "Kibble balance",
+     "deviation_mg": 0.0629,
+     "u_result_mg": 0.1081
+    },
+    "METAS": {
+     "method": "Kibble balance",
+     "deviation_mg": -0.0264,
+     "u_result_mg": 0.0481
+    },
+    "NIM": {
+     "method": "joule balance",
+     "deviation_mg": 0.0172,
+     "u_result_mg": 0.0406
+    },
+    "NIST": {
+     "method": "Kibble balance",
+     "deviation_mg": -0.0006,
+     "u_result_mg": 0.0266
+    },
+    "NMIJ": {
+     "method": "XRCD",
+     "deviation_mg": 0.0066,
+     "u_result_mg": 0.0234
+    },
+    "NRC": {
+     "method": "Kibble balance",
+     "deviation_mg": 0.019,
+     "u_result_mg": 0.0112
+    },
+    "PTB": {
+     "method": "XRCD",
+     "deviation_mg": -0.0311,
+     "u_result_mg": 0.0142
+    },
+    "UME": {
+     "method": "Kibble balance",
+     "deviation_mg": 0.0,
+     "u_result_mg": 0.0585
+    }
+   },
+   "report_remarks": "experimental chi-squared 8.9 on 8 degrees of freedom; the report gives the NRC minus PTB difference as 0.050 mg, nearly three times its combined uncertainty of 0.018 mg"
+  },
+  "CCM.M-K8.2024": {
+   "source": "https://www.bipm.org/documents/d/guest/ccm-m-k8-2024",
+   "table": "Tables 6 and 7, final report of 8 December 2025",
+   "u_kcrv_mg": 0.0064,
+   "participants": {
+    "BIPM": {
+     "method": "Kibble balance",
+     "deviation_mg": -0.007,
+     "u_result_mg": 0.0361
+    },
+    "CMS/ITRI": {
+     "method": "XRCD",
+     "deviation_mg": 0.0147,
+     "u_result_mg": 0.0371
+    },
+    "LNE": {
+     "method": "Kibble balance",
+     "deviation_mg": 0.0099,
+     "u_result_mg": 0.0368
+    },
+    "METAS": {
+     "method": "Kibble balance",
+     "deviation_mg": -0.0404,
+     "u_result_mg": 0.0541
+    },
+    "NIM": {
+     "method": "joule balance",
+     "deviation_mg": -0.0215,
+     "u_result_mg": 0.0293
+    },
+    "NIST": {
+     "method": "Kibble balance",
+     "deviation_mg": -0.0043,
+     "u_result_mg": 0.0135
+    },
+    "NMIJ": {
+     "method": "XRCD",
+     "deviation_mg": -0.0107,
+     "u_result_mg": 0.021
+    },
+    "NRC": {
+     "method": "Kibble balance",
+     "deviation_mg": 0.0202,
+     "u_result_mg": 0.0118
+    },
+    "PTB": {
+     "method": "XRCD",
+     "deviation_mg": -0.0078,
+     "u_result_mg": 0.0137
+    },
+    "UME": {
+     "method": "Kibble balance",
+     "deviation_mg": -0.0252,
+     "u_result_mg": 0.0367
+    }
+   },
+   "report_remarks": "experimental chi-squared 5.5 on 9 degrees of freedom; CMS/ITRI took part and was excluded from the reference value under the CIPM MRA rules, so its deviation is its result minus that reference value; the report gives the NRC minus PTB difference as 0.028 mg with combined uncertainty 0.018 mg"
+  }
+ }
+}

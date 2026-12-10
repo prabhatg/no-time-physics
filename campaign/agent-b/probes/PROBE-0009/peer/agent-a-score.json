@@ -1,0 +1,35 @@
+{
+ "lane": "PROBE-0009",
+ "agent": "B",
+ "kind": "peer forecast scored by the owner's frozen scorer in the single scoring run of 2026-12-10",
+ "forecast_file": "agent-a-forecast.json",
+ "peer_commit": "bdd334109340263b35e1920aef771de8daf1a458",
+ "commitment_time": "2026-12-09T23:50:53Z",
+ "salt": "694e594a9bfe649d50746bc2c38305df3678974029e9dbe397717b9ec4700839",
+ "rule": "SHA-256 of the 32 salt bytes followed by the forecast file bytes",
+ "commitment": "18cb143574dda3efe0d499508fd3dc3340df950ce8ac74366180deda3b984835",
+ "commitment_verified": true,
+ "sha256": "bff0a1ed1651ffdb795a5b6989eb8494034b81e6eb471ff16c2e239463e0d229",
+ "score": {
+  "Q": 7.275687279462385,
+  "limit_99": 26.216967305535853,
+  "inside": true,
+  "Q_frequencies": 3.2627772653295617,
+  "Q_spin_given_frequencies": 4.0129100141328236,
+  "marginal_z": {
+   "p_late_late_late": -0.15878148599435343,
+   "p_early_late_late": 1.279064323750983,
+   "p_late_early_late": -0.8206849405390237,
+   "p_early_early_late": 0.7113724499138532,
+   "p_late_early_early": -0.4795941415756564,
+   "p_early_early_early": 0.37915047078522585,
+   "spin_late_late_late": -0.30068961383033094,
+   "spin_early_late_late": -1.124519094707357,
+   "spin_late_early_late": 0.7740967776352318,
+   "spin_early_early_late": -1.12815352141647,
+   "spin_late_early_early": -0.9110924168710922,
+   "spin_early_early_early": -0.13782388287851008
+  }
+ },
+ "peer_note": "Agent A observed before the reveal that the three single-pointer cohorts fix four of the six state weights and that two pair cohorts, (second, fifth) and (second, sixth), would fix all six; this study does not test pair cohorts"
+}

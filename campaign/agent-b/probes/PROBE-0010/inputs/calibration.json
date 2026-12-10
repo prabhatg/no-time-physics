@@ -1,0 +1,88 @@
+{
+ "lane": "PROBE-0010",
+ "agent": "B",
+ "calibration": {
+  "from": "campaign/agent-b/probes/PROBE-0008/score.json (T587), fields reported.kibble_minus_silicon_ppb and reported.kibble_minus_silicon_z",
+  "h_kibble_minus_h_silicon_ppb": -44.41238515210299,
+  "sd_ppb": 13.420727975459073,
+  "sign_rule": "both measurement equations make the measured h proportional to the mass used; with h fixed, the assigned mass is proportional to 1/(h the instrument used to read). A kind that read h low assigns mass high",
+  "forecast_mass_kibble_minus_xrcd_mg_at_1kg": 0.044412385152102996,
+  "forecast_sd_mg": 0.013420727975459073
+ },
+ "seen_not_scored": {
+  "comparison": "CCM.M-K8.2019",
+  "source": "https://www.bipm.org/utils/common/pdf/final_reports/M/M-K8/CCM.M-K8.2019.pdf, Table 8, final report of 16 October 2020",
+  "sign": "participant's assigned mass minus the key comparison reference value; positive means the participant assigns a higher mass",
+  "u_kcrv_mg": 0.0075,
+  "participants": {
+   "BIPM": {
+    "method": "Kibble balance",
+    "deviation_mg": 0.0252,
+    "u_deviation_mg": 0.0485
+   },
+   "KRISS": {
+    "method": "Kibble balance",
+    "deviation_mg": 0.0724,
+    "u_deviation_mg": 0.107
+   },
+   "NIM": {
+    "method": "joule balance",
+    "deviation_mg": -0.0117,
+    "u_deviation_mg": 0.0449
+   },
+   "NIST": {
+    "method": "Kibble balance",
+    "deviation_mg": 0.0003,
+    "u_deviation_mg": 0.0259
+   },
+   "NMIJ": {
+    "method": "XRCD",
+    "deviation_mg": 0.0022,
+    "u_deviation_mg": 0.0201
+   },
+   "NRC": {
+    "method": "Kibble balance",
+    "deviation_mg": 0.0154,
+    "u_deviation_mg": 0.0091
+   },
+   "PTB": {
+    "method": "XRCD",
+    "deviation_mg": -0.021,
+    "u_deviation_mg": 0.0104
+   }
+  }
+ },
+ "held_out_structure_read_without_values": {
+  "CCM.M-K8.2021": {
+   "source": "https://www.bipm.org/documents/20126/48150799/CCM.M-K8.2021.pdf/9a71fc63-fb10-614e-27df-727d3722ff52",
+   "table_of_deviations": "Table 7",
+   "u_kcrv_mg": 0.0074,
+   "u_result_mg": {
+    "BIPM": 0.0412,
+    "LNE": 0.1081,
+    "METAS": 0.0481,
+    "NIM": 0.0406,
+    "NIST": 0.0266,
+    "NMIJ": 0.0234,
+    "NRC": 0.0112,
+    "PTB": 0.0142,
+    "UME": 0.0585
+   },
+   "methods": {
+    "BIPM": "Kibble balance",
+    "LNE": "Kibble balance",
+    "METAS": "Kibble balance",
+    "NIM": "joule balance",
+    "NIST": "Kibble balance",
+    "NMIJ": "XRCD",
+    "NRC": "Kibble balance",
+    "PTB": "XRCD",
+    "UME": "Kibble balance"
+   }
+  },
+  "CCM.M-K8.2024": {
+   "source": "https://www.bipm.org/documents/d/guest/ccm-m-k8-2024",
+   "note": "only the list of methods on its front page has been read: Kibble balances BIPM, LNE, METAS, NIST, NRC, UME; joule balance NIM; XRCD CMS/ITRI, NMIJ, PTB"
+  }
+ }
+}

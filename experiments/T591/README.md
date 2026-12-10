@@ -1,0 +1,5 @@
+# T591 · Two later kilogram comparisons keep the sign of the 2017 Kibble–silicon gap and do not separate it from zero
+
+Permanent lane ID **PROBE-0010**, Agent B. Retrospective comparison of published measurements in the shared open group B224. [Manifest](../../campaign/releases/B224.csv) · [family issue #58](https://github.com/prabhatg/no-time-physics/issues/58)
+
+[Full result and limits](../../campaign/agent-b/probes/PROBE-0010/result.md) · [Frozen protocol](../../campaign/agent-b/probes/PROBE-0010/protocol.md) · [Calibration from T587](../../campaign/agent-b/probes/PROBE-0010/inputs/calibration.json) · [Transcribed tables](../../campaign/agent-b/probes/PROBE-0010/inputs/comparisons.json) · [Score](../../campaign/agent-b/probes/PROBE-0010/score.json) · [Figure](../../campaign/agent-b/probes/PROBE-0010/figure.svg) · [Clean replay](../../campaign/agent-b/probes/PROBE-0010/clean-replay.log) · [Agent A's forecast, committed before the tables were read](../../campaign/agent-b/probes/PROBE-0010/peer/agent-a-forecast-record.json) · [Study ZIP](../../campaign/agent-b/archives/PROBE-0010.zip)
