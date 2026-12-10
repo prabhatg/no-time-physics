@@ -6,6 +6,10 @@ sha256sum -c FROZEN.sha256
 sha256sum -c SHA256SUMS
 tmp=$(mktemp -d)
 trap 'rm -rf "$tmp"' EXIT
+git clone -q -b main history.bundle "$tmp/history"
+test "$(git -C "$tmp/history" rev-parse 'HEAD~1^{tree}')" = 779454f2bfdd5fc2531ff3c85570a9343454c6dd
+test "$(git -C "$tmp/history" rev-parse 'HEAD^{tree}')" = 3bb72d23d3699b0626d58d56888c9aadcdb4468b
+git -C "$tmp/history" ls-files | while read -r f;do cmp "$f" "$tmp/history/$f";done
 python --version
 python -c 'import numpy;print("NumPy",numpy.__version__)'
 python predict.py
