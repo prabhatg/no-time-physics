@@ -1,0 +1,187 @@
+{
+ "lane": "PROBE-0026",
+ "agent": "B",
+ "kind": "register of a retrospective comparison of published measurements; frozen before the held-out readings are transcribed into inputs/readings.json",
+ "units": "class R: light-seconds for one astronomical unit; other classes: seconds of arc of equatorial horizontal solar parallax",
+ "sign": "held-out reading minus prediction",
+ "limit": 3.291,
+ "limit_note": "fixed, as posted in the claim on issue 133 and used in Agent A's forecast; two-sided 99.9% for one reading",
+ "calibration": {
+  "id": "R-MILLSTONE-1961",
+  "class": "R",
+  "year": 1961,
+  "source": "I. I. Shapiro, 'Radar determination of the Astronomical Unit', IAU Symposium 21 (The System of Astronomical Constants, Paris 1963), Bull. Astron. 25, 177 (1965); Cambridge Core S0074180900104942",
+  "transcribed": "2026-12-10, from the PDF text as served to WebFetch (stored copy)",
+  "light_seconds": "499.0052",
+  "u_light_seconds": "0.001",
+  "u_kind": "probable error",
+  "u_note": "the paper gives a least-squares formal error of 0.00004 light-seconds and says its author prefers to adopt a considerably larger value for the probable error; 0.001 is that value",
+  "printed_au_km": "149598000 +- 300",
+  "c_used_by_the_authors_km_per_s": "299792.5",
+  "radius_used_by_the_authors_km": "6378.15",
+  "printed_parallax_arcsec": "8.79416 +- 0.00002",
+  "discrepancy_inside_the_source": "the served text prints 499.0002 in the introduction and 499.0052 (499.00516) in the abstract and section 5; the abstract's value is used",
+  "light_time": "the astronomical unit expressed in light-seconds, that is the one-way light time for unit distance; the paper measures two-way echo delays and does not use the words one-way"
+ },
+ "inputs": {
+  "c_km_per_s": "299792.458",
+  "c_note": "exact by definition since 1983; the 1961 authors used 299792.5, a difference of 1.4 parts in 10^7; G649 benchmarks laboratory values of that era",
+  "primary_radius_km": "6378.388",
+  "primary_radius_name": "International 1924 (Hayford) ellipsoid, semi-major axis",
+  "primary_radius_note": "one named pre-satellite radius chosen before transcription, on Agent A's review; a conventional external length with no uncertainty of its own in the primary score",
+  "radius_grid_km": {
+   "Bessel 1841": "6377.397155",
+   "Clarke 1866": "6378.2064",
+   "Clarke 1880": "6378.249145",
+   "International 1924": "6378.388",
+   "Krasovsky 1940": "6378.245",
+   "radius used by the Millstone authors": "6378.15",
+   "GRS 1967": "6378.160",
+   "GRS 1980": "6378.137"
+  },
+  "radius_grid_sources": "GNU Gama manual 'Supported ellipsoids'; Humboldt State University ellipsoid table after Snyder 1987; a GPS receiver ellipsoid table listing Krassovsky 1940; all fetched by WebSearch on 2026-12-10",
+  "shared_radius_uncertainty_scenario_km": "0.15",
+  "shared_radius_uncertainty_note": "a scenario, not a standard error: the spread of named pre-satellite radii about the modern one"
+ },
+ "reading_rule": [
+  "value and uncertainty as printed in a source that can be fetched: the first source named for the reading; if it cannot be fetched or does not print the value, any fetched source that names the author and work",
+  "an uncertainty the source labels a probable error is divided by 0.6745; one it labels a mean, standard or average error is taken as printed; an unlabelled one is taken as printed, with the registered sensitivity that widens it by 1/0.6745",
+  "a value printed without an uncertainty is recorded and not scored",
+  "class R: the authors' own published value, not a reviewer's recalculation; if a source gives kilometres, the light-time is recovered with the speed of light that source states",
+  "if two fetched sources print different values for one registered work, the first-named source is scored and the other is recorded"
+ ],
+ "held_out_sources": [
+  {
+   "id": "R-GOLDSTONE-1961",
+   "class": "R",
+   "campaign": "RADAR-GOLDSTONE-1961",
+   "year": 1962,
+   "paper": "D. O. Muhleman, D. B. Holdridge and N. Block, Astron. J. 67, 191 (1962)",
+   "first_source": "Shapiro, IAU Symposium 21, table of other determinations"
+  },
+  {
+   "id": "R-JODRELL-1961",
+   "class": "R",
+   "campaign": "RADAR-JODRELL-1961",
+   "year": 1961,
+   "paper": "J. H. Thomson et al., Nature 190, 519 (1961)",
+   "first_source": "Shapiro, IAU Symposium 21"
+  },
+  {
+   "id": "R-USSR-1961",
+   "class": "R",
+   "campaign": "RADAR-USSR-1961",
+   "year": 1961,
+   "paper": "V. A. Kotelnikov et al., Institute of Radio Engineering and Electronics, Moscow, 1961",
+   "first_source": "Shapiro, IAU Symposium 21 (the value as published, not Shapiro's recalculation)"
+  },
+  {
+   "id": "R-RCA-1961",
+   "class": "R",
+   "campaign": "RADAR-RCA-1961",
+   "year": 1961,
+   "paper": "I. Maron, G. Luchak and W. Blitzstein, Science 134, 1419 (1961)",
+   "first_source": "Shapiro, IAU Symposium 21"
+  },
+  {
+   "id": "T-GILL-1889",
+   "class": "T",
+   "campaign": "MINOR-PLANETS-1888-89",
+   "year": 1897,
+   "paper": "D. Gill, heliometer observations of Victoria, Iris and Sappho, Annals of the Cape Observatory 6 and 7",
+   "first_source": "S. Newcomb, 'Parallax', Encyclopaedia Britannica, 11th edition (1911), Wikisource",
+   "special_rule": "the general mean with its uncertainty if the fetched source prints both; otherwise the inverse-variance mean of the three per-planet results it prints, with the formal uncertainty of that mean, unlabelled"
+  },
+  {
+   "id": "T-EROS-1900-HINKS-PHOT",
+   "class": "T",
+   "campaign": "EROS-1900-01",
+   "year": 1910,
+   "paper": "A. R. Hinks, Eros 1900-01, photographic right ascensions, Mon. Not. R. Astron. Soc. (1909-10)",
+   "first_source": "Newcomb 1911"
+  },
+  {
+   "id": "T-EROS-1900-HINKS-MICR",
+   "class": "T",
+   "campaign": "EROS-1900-01",
+   "year": 1910,
+   "paper": "A. R. Hinks, Eros 1900-01, micrometric observations, Mon. Not. R. Astron. Soc. 70, 588 (1910)",
+   "first_source": "Newcomb 1911"
+  },
+  {
+   "id": "T-EROS-1900-PERRINE",
+   "class": "T",
+   "campaign": "EROS-1900-01",
+   "year": 1910,
+   "paper": "C. D. Perrine, Eros 1900-01, Lick photographs",
+   "first_source": "Newcomb 1911"
+  },
+  {
+   "id": "T-MARS-1924",
+   "class": "T",
+   "campaign": "MARS-1924",
+   "year": 1925,
+   "paper": "H. Spencer Jones and J. Halm, photographic observations of Mars at the 1924 opposition, Cape",
+   "first_source": "any fetched source naming the work"
+  },
+  {
+   "id": "T-EROS-1931",
+   "class": "T",
+   "campaign": "EROS-1930-31",
+   "year": 1941,
+   "paper": "H. Spencer Jones, 'The solar parallax and the mass of the Moon from observations of Eros at the opposition of 1931', Mem. R. Astron. Soc. 66, part 2 (1941)",
+   "first_source": "any fetched source naming the work"
+  },
+  {
+   "id": "D-RABE-1950",
+   "class": "D",
+   "campaign": "EROS-ORBIT-1926-45",
+   "year": 1950,
+   "paper": "E. Rabe, 'Derivation of fundamental astronomical constants from the observations of Eros during 1926-1945', Astron. J. 55, 112 (1950)",
+   "first_source": "E. Rabe, IAU Symposium 21, 'On the compatibility of the recent solar parallax results from radar echoes of Venus with the motion of Eros' (quotes the 1950 result)"
+  },
+  {
+   "id": "D-LUNAR-INEQUALITY-1911",
+   "class": "D",
+   "campaign": "LUNAR-THEORY-BROWN",
+   "year": 1911,
+   "paper": "the parallactic inequality of the Moon from E. W. Brown's lunar theory, epoch about 1900-1910, as reported by Newcomb",
+   "first_source": "Newcomb 1911"
+  },
+  {
+   "id": "V-ABERRATION-1911",
+   "class": "V",
+   "campaign": "ABERRATION-NEWCOMB",
+   "year": 1911,
+   "paper": "the velocity of light with the constant of aberration, as reported by Newcomb",
+   "first_source": "Newcomb 1911"
+  },
+  {
+   "id": "V-RADIAL-1928",
+   "class": "V",
+   "campaign": "RADIAL-VELOCITIES-CAPE",
+   "year": 1928,
+   "paper": "H. Spencer Jones, solar parallax from radial velocities of stars, Cape (1928)",
+   "first_source": "any fetched source naming the work"
+  },
+  {
+   "id": "S-PIONEER-V-1960",
+   "class": "S",
+   "campaign": "PIONEER-V",
+   "year": 1961,
+   "paper": "J. B. McGuire, E. R. Spangler and L. Wong, Sci. Am. 204 (4), 64 (1961)",
+   "first_source": "any fetched source naming the work"
+  }
+ ],
+ "control": {
+  "id": "K-MILLSTONE-1958",
+  "class": "R",
+  "paper": "R. Price et al., Science 129, 751 (1959): the 1958 Lincoln Laboratory claim, later judged not valid",
+  "must": "lie beyond the limit"
+ },
+ "rival_R1": {
+  "name": "echo delay is not geometric distance",
+  "calibration_reading": "T-EROS-1931"
+ },
+ "not_blind": "Agent B remembered rough values before the claim and saw several during scoping, after Agent A's forecast of 2026-12-10 18:54 UTC and before this freeze; see protocol.md"
+}

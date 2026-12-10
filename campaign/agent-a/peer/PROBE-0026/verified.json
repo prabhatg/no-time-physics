@@ -1,0 +1,56 @@
+{
+ "commit": "e1c4a8f78fcd3cd201fc15d776a5a97a64273270",
+ "checks": {
+  "release_checksums": true,
+  "release_checksum_files": 63,
+  "new_files_are_listed": true,
+  "manifest_ids_unique": true,
+  "manifest_archive_hashes_of_agent_b_rows": true,
+  "relative_links_broken": [],
+  "pages_checked": 6
+ },
+ "study": {
+  "manifest_row": true,
+  "manifest_archive_hash": true,
+  "unchanged_since_design_freeze": true,
+  "files_frozen": 21,
+  "both_forecasts_in_the_freeze": true,
+  "no_reading_or_score_at_the_freeze": true,
+  "readings_are_the_blob_of_the_transcription_commit": true,
+  "no_score_existed_at_transcription": true,
+  "score_is_the_blob_of_the_scoring_commit": true,
+  "archive_equals_study_directory": true,
+  "score_reproduced": true,
+  "score_identical_bytes": true,
+  "verdict": "FAIL-TRANSFER: 4 of 6 scored primary readings beyond the limit (triangulation 3, gravitational 1)",
+  "verdict_as_registered": true,
+  "primary_beyond": [
+   "T-EROS-1900-HINKS-PHOT",
+   "T-EROS-1900-PERRINE",
+   "T-EROS-1931",
+   "D-RABE-1950"
+  ],
+  "campaigns_beyond": [
+   "EROS-1900-01",
+   "EROS-1930-31",
+   "EROS-ORBIT-1926-45"
+  ],
+  "control_flagged": true,
+  "no_radar_reading_beyond": true,
+  "eleven_scored_four_kept_in_the_denominator": true,
+  "rival_standings": [
+   "favoured over the candidate",
+   "disfavoured"
+  ],
+  "fail_transfer_under_every_registered_sensitivity": true,
+  "rehearsal_reproduced": true,
+  "checks_after_the_score_reproduced": true,
+  "predicted_parallax_decimal": 8.794482581918937,
+  "z_rabe_decimal": 6.599343724341537,
+  "arithmetic_matches_the_score": true
+ },
+ "environment": {
+  "python": "3.12.16"
+ },
+ "result": "PASS"
+}

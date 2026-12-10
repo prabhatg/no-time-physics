@@ -1,0 +1,476 @@
+{
+ "agent": "B",
+ "by_class": {
+  "D": {
+   "chi_square_about_the_mean": 0.0,
+   "inverse_variance_mean": 8.79473,
+   "its_sigma": 0.0006,
+   "note": "readings of one campaign are not independent; this mean treats them as if they were",
+   "registered": 2,
+   "scored": 1,
+   "z_of_the_mean": 0.41197300799280556
+  },
+  "R": {
+   "chi_square_about_the_mean": 2.2262024723356224,
+   "inverse_variance_mean": 499.0049047939706,
+   "its_sigma": 0.0008560554186285666,
+   "note": "readings of one campaign are not independent; this mean treats them as if they were",
+   "registered": 4,
+   "scored": 4,
+   "z_of_the_mean": -0.17243550482657063
+  },
+  "S": {
+   "chi_square_about_the_mean": 0.0,
+   "inverse_variance_mean": 8.79599,
+   "its_sigma": 0.0008,
+   "note": "readings of one campaign are not independent; this mean treats them as if they were",
+   "registered": 1,
+   "scored": 1,
+   "z_of_the_mean": 1.8832683717619394
+  },
+  "T": {
+   "chi_square_about_the_mean": 0.0,
+   "inverse_variance_mean": 8.79452,
+   "its_sigma": 0.0015,
+   "note": "readings of one campaign are not independent; this mean treats them as if they were",
+   "registered": 6,
+   "scored": 1,
+   "z_of_the_mean": 0.024941603598399743
+  },
+  "V": {
+   "chi_square_about_the_mean": 0.0,
+   "inverse_variance_mean": 8.80461,
+   "its_sigma": 0.006,
+   "note": "readings of one campaign are not independent; this mean treats them as if they were",
+   "registered": 2,
+   "scored": 1,
+   "z_of_the_mean": 1.687887008522417
+  }
+ },
+ "campaigns_with_a_primary_reading_beyond": [],
+ "control": {
+  "flagged": true,
+  "prediction": 499.0052,
+  "sigma": 0.01,
+  "sigma_prediction": 0.0014825796886582655,
+  "value": 498.5552,
+  "z": -44.51344688063855
+ },
+ "held_out": {
+  "D-RABE-1950": {
+   "beyond": false,
+   "campaign": "EROS-ORBIT-1926-45",
+   "class": "D",
+   "prediction": 8.794482581918938,
+   "secondary": false,
+   "sigma": 0.0006,
+   "sigma_prediction": 2.6129028812148488e-05,
+   "u_kind": "standard",
+   "value": 8.79473,
+   "z": 0.41197300799280556
+  },
+  "R-GOLDSTONE-1961": {
+   "beyond": false,
+   "campaign": "RADAR-GOLDSTONE-1961",
+   "class": "R",
+   "prediction": 499.0052,
+   "secondary": false,
+   "sigma": 0.001,
+   "sigma_prediction": 0.0014825796886582655,
+   "u_kind": "standard",
+   "value": 499.00456,
+   "z": -0.3578803523339742
+  },
+  "R-JODRELL-1961": {
+   "beyond": false,
+   "campaign": "RADAR-JODRELL-1961",
+   "class": "R",
+   "prediction": 499.0052,
+   "secondary": false,
+   "sigma": 0.017,
+   "sigma_prediction": 0.0014825796886582655,
+   "u_kind": "standard",
+   "value": 498.98351,
+   "z": -1.2710578769578975
+  },
+  "R-RCA-1961": {
+   "beyond": false,
+   "campaign": "RADAR-RCA-1961",
+   "class": "R",
+   "prediction": 499.0052,
+   "secondary": false,
+   "sigma": 0.003,
+   "sigma_prediction": 0.0014825796886582655,
+   "u_kind": "standard",
+   "value": 499.00558,
+   "z": 0.11355664168645851
+  },
+  "R-USSR-1961": {
+   "beyond": false,
+   "campaign": "RADAR-USSR-1961",
+   "class": "R",
+   "prediction": 499.0052,
+   "secondary": false,
+   "sigma": 0.002,
+   "sigma_prediction": 0.0014825796886582655,
+   "u_kind": "standard",
+   "value": 499.00628,
+   "z": 0.43380692387229375
+  },
+  "S-PIONEER-V-1960": {
+   "beyond": false,
+   "campaign": "PIONEER-V",
+   "class": "S",
+   "prediction": 8.794482581918938,
+   "secondary": false,
+   "sigma": 0.0008,
+   "sigma_prediction": 2.6129028812148488e-05,
+   "u_kind": "standard",
+   "value": 8.79599,
+   "z": 1.8832683717619394
+  },
+  "T-EROS-1931": {
+   "beyond": false,
+   "campaign": "EROS-1930-31",
+   "class": "T",
+   "implied_earth_radius_km": 6378.415138269577,
+   "implied_radius_minus_primary_km": 0.02713826957733545,
+   "prediction": 8.794482581918938,
+   "secondary": false,
+   "sigma": 0.0015,
+   "sigma_prediction": 2.6129028812148488e-05,
+   "u_kind": "standard",
+   "value": 8.79452,
+   "z": 0.024941603598399743
+  },
+  "V-ABERRATION-1911": {
+   "beyond": false,
+   "campaign": "ABERRATION-NEWCOMB",
+   "class": "V",
+   "prediction": 8.794482581918938,
+   "secondary": false,
+   "sigma": 0.006,
+   "sigma_prediction": 2.6129028812148488e-05,
+   "u_kind": "standard",
+   "value": 8.80461,
+   "z": 1.687887008522417
+  }
+ },
+ "lane": "PROBE-0026",
+ "limit": 3.291,
+ "not_read": [
+  {
+   "class": "T",
+   "id": "T-GILL-1889",
+   "note": null,
+   "value_printed_without_uncertainty": null
+  },
+  {
+   "class": "T",
+   "id": "T-EROS-1900-HINKS-PHOT",
+   "note": null,
+   "value_printed_without_uncertainty": null
+  },
+  {
+   "class": "T",
+   "id": "T-EROS-1900-HINKS-MICR",
+   "note": null,
+   "value_printed_without_uncertainty": null
+  },
+  {
+   "class": "T",
+   "id": "T-EROS-1900-PERRINE",
+   "note": null,
+   "value_printed_without_uncertainty": null
+  },
+  {
+   "class": "T",
+   "id": "T-MARS-1924",
+   "note": null,
+   "value_printed_without_uncertainty": null
+  },
+  {
+   "class": "D",
+   "id": "D-LUNAR-INEQUALITY-1911",
+   "note": null,
+   "value_printed_without_uncertainty": null
+  },
+  {
+   "class": "V",
+   "id": "V-RADIAL-1928",
+   "note": null,
+   "value_printed_without_uncertainty": null
+  }
+ ],
+ "prediction": {
+  "au_km": 149597995.46278158,
+  "earth_radius_km": 6378.388,
+  "light_seconds": 499.0052,
+  "parallax_arcsec": 8.794482581918938,
+  "sigma_light_seconds": 0.0014825796886582655,
+  "sigma_parallax_arcsec": 2.6129028812148488e-05,
+  "small_angle_value_minus_arcsin_arcsec": -2.664584997091879e-09
+ },
+ "primary_beyond": [],
+ "primary_beyond_gravitational": 0,
+ "primary_beyond_triangulation": 0,
+ "primary_campaigns_scored": 2,
+ "primary_scored": 2,
+ "registered": 15,
+ "reported_apart_from_the_verdict": {
+  "R": {
+   "beyond": [],
+   "registered": 4,
+   "scored": 4
+  },
+  "S": {
+   "beyond": [],
+   "registered": 1,
+   "scored": 1
+  },
+  "V": {
+   "beyond": [],
+   "registered": 2,
+   "scored": 1
+  }
+ },
+ "rival_R1": {
+  "beyond": [],
+  "calibration_reading": "T-EROS-1931",
+  "held_out": [
+   "D-RABE-1950"
+  ],
+  "implied_echo_distance_over_triangulated_minus_one": 4.254722289154245e-06,
+  "joint_log_density": {
+   "candidate": 6.413834157133272,
+   "candidate_minus_rival": 0.9131407978851103,
+   "rival": 5.500693359248162
+  },
+  "marginal_sum_log_density": {
+   "candidate": 6.413834157133272,
+   "candidate_minus_rival": 0.9131407978851103,
+   "rival": 5.500693359248162
+  },
+  "parallax": 8.79452,
+  "read": true,
+  "sigma": 0.0015,
+  "standing": "not separated",
+  "standing_from_marginal_sum": "not separated",
+  "z": {
+   "D-RABE-1950": 0.12998673672341346
+  }
+ },
+ "scored": 8,
+ "sensitivity": {
+  "leave_one_campaign_out": {
+   "EROS-1900-01": {
+    "apart_beyond": {
+     "R": [],
+     "S": [],
+     "V": []
+    },
+    "control_flagged": true,
+    "parallax_arcsec": 8.794482581918938,
+    "primary_beyond": [],
+    "rival_standing": "not separated",
+    "verdict": "UNRESOLVED-INCOMPLETE: none beyond the limit, 2 primary readings scored, three needed"
+   },
+   "EROS-1930-31": {
+    "apart_beyond": {
+     "R": [],
+     "S": [],
+     "V": []
+    },
+    "control_flagged": true,
+    "parallax_arcsec": 8.794482581918938,
+    "primary_beyond": [],
+    "rival_standing": null,
+    "verdict": "UNRESOLVED-INCOMPLETE: none beyond the limit, 1 primary readings scored, three needed"
+   },
+   "EROS-ORBIT-1926-45": {
+    "apart_beyond": {
+     "R": [],
+     "S": [],
+     "V": []
+    },
+    "control_flagged": true,
+    "parallax_arcsec": 8.794482581918938,
+    "primary_beyond": [],
+    "rival_standing": "not separated",
+    "verdict": "UNRESOLVED-INCOMPLETE: none beyond the limit, 1 primary readings scored, three needed"
+   },
+   "LUNAR-THEORY-BROWN": {
+    "apart_beyond": {
+     "R": [],
+     "S": [],
+     "V": []
+    },
+    "control_flagged": true,
+    "parallax_arcsec": 8.794482581918938,
+    "primary_beyond": [],
+    "rival_standing": "not separated",
+    "verdict": "UNRESOLVED-INCOMPLETE: none beyond the limit, 2 primary readings scored, three needed"
+   },
+   "MARS-1924": {
+    "apart_beyond": {
+     "R": [],
+     "S": [],
+     "V": []
+    },
+    "control_flagged": true,
+    "parallax_arcsec": 8.794482581918938,
+    "primary_beyond": [],
+    "rival_standing": "not separated",
+    "verdict": "UNRESOLVED-INCOMPLETE: none beyond the limit, 2 primary readings scored, three needed"
+   },
+   "MINOR-PLANETS-1888-89": {
+    "apart_beyond": {
+     "R": [],
+     "S": [],
+     "V": []
+    },
+    "control_flagged": true,
+    "parallax_arcsec": 8.794482581918938,
+    "primary_beyond": [],
+    "rival_standing": "not separated",
+    "verdict": "UNRESOLVED-INCOMPLETE: none beyond the limit, 2 primary readings scored, three needed"
+   }
+  },
+  "radius_grid": {
+   "Bessel 1841": {
+    "apart_beyond": {
+     "R": [],
+     "S": [
+      "S-PIONEER-V-1960"
+     ],
+     "V": []
+    },
+    "control_flagged": true,
+    "parallax_arcsec": 8.793116410858293,
+    "primary_beyond": [],
+    "radius_km": 6377.397155,
+    "rival_standing": "not separated",
+    "verdict": "UNRESOLVED-INCOMPLETE: none beyond the limit, 2 primary readings scored, three needed"
+   },
+   "Clarke 1866": {
+    "apart_beyond": {
+     "R": [],
+     "S": [],
+     "V": []
+    },
+    "control_flagged": true,
+    "parallax_arcsec": 8.794232192943253,
+    "primary_beyond": [],
+    "radius_km": 6378.2064,
+    "rival_standing": "not separated",
+    "verdict": "UNRESOLVED-INCOMPLETE: none beyond the limit, 2 primary readings scored, three needed"
+   },
+   "Clarke 1880": {
+    "apart_beyond": {
+     "R": [],
+     "S": [],
+     "V": []
+    },
+    "control_flagged": true,
+    "parallax_arcsec": 8.794291129489318,
+    "primary_beyond": [],
+    "radius_km": 6378.249145,
+    "rival_standing": "not separated",
+    "verdict": "UNRESOLVED-INCOMPLETE: none beyond the limit, 2 primary readings scored, three needed"
+   },
+   "GRS 1967": {
+    "apart_beyond": {
+     "R": [],
+     "S": [],
+     "V": []
+    },
+    "control_flagged": true,
+    "parallax_arcsec": 8.794168216905412,
+    "primary_beyond": [],
+    "radius_km": 6378.16,
+    "rival_standing": "not separated",
+    "verdict": "UNRESOLVED-INCOMPLETE: none beyond the limit, 2 primary readings scored, three needed"
+   },
+   "GRS 1980": {
+    "apart_beyond": {
+     "R": [],
+     "S": [],
+     "V": []
+    },
+    "control_flagged": true,
+    "parallax_arcsec": 8.794136504645277,
+    "primary_beyond": [],
+    "radius_km": 6378.137,
+    "rival_standing": "not separated",
+    "verdict": "UNRESOLVED-INCOMPLETE: none beyond the limit, 2 primary readings scored, three needed"
+   },
+   "International 1924": {
+    "apart_beyond": {
+     "R": [],
+     "S": [],
+     "V": []
+    },
+    "control_flagged": true,
+    "parallax_arcsec": 8.794482581918938,
+    "primary_beyond": [],
+    "radius_km": 6378.388,
+    "rival_standing": "not separated",
+    "verdict": "UNRESOLVED-INCOMPLETE: none beyond the limit, 2 primary readings scored, three needed"
+   },
+   "Krasovsky 1940": {
+    "apart_beyond": {
+     "R": [],
+     "S": [],
+     "V": []
+    },
+    "control_flagged": true,
+    "parallax_arcsec": 8.794285414388524,
+    "primary_beyond": [],
+    "radius_km": 6378.245,
+    "rival_standing": "not separated",
+    "verdict": "UNRESOLVED-INCOMPLETE: none beyond the limit, 2 primary readings scored, three needed"
+   },
+   "radius used by the Millstone authors": {
+    "apart_beyond": {
+     "R": [],
+     "S": [],
+     "V": []
+    },
+    "control_flagged": true,
+    "parallax_arcsec": 8.794154428966221,
+    "primary_beyond": [],
+    "radius_km": 6378.15,
+    "rival_standing": "not separated",
+    "verdict": "UNRESOLVED-INCOMPLETE: none beyond the limit, 2 primary readings scored, three needed"
+   }
+  },
+  "shared_radius_uncertainty": {
+   "apart_beyond": {
+    "R": [],
+    "S": [],
+    "V": []
+   },
+   "control_flagged": true,
+   "parallax_arcsec": 8.794482581918938,
+   "primary_beyond": [],
+   "rival_standing": "not separated",
+   "u_radius_km": 0.15,
+   "verdict": "UNRESOLVED-INCOMPLETE: none beyond the limit, 2 primary readings scored, three needed"
+  },
+  "unlabelled_uncertainties_widened_as_probable_errors": {
+   "apart_beyond": {
+    "R": [],
+    "S": [],
+    "V": []
+   },
+   "control_flagged": true,
+   "parallax_arcsec": 8.794482581918938,
+   "primary_beyond": [],
+   "rival_standing": "not separated",
+   "verdict": "UNRESOLVED-INCOMPLETE: none beyond the limit, 2 primary readings scored, three needed"
+  }
+ },
+ "sign": "reading minus prediction",
+ "units": "class R in light-seconds for one astronomical unit; other classes in seconds of arc",
+ "verdict": "UNRESOLVED-INCOMPLETE: none beyond the limit, 2 primary readings scored, three needed"
+}

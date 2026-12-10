@@ -1,0 +1,17 @@
+PROBE-0026 clean replay from git archive of 64ec4295e211d5fc2e4f24f28e7b58a9eb876b32
+interpreters: Python 3.13.18 (of record) and Python 3.11.18; standard library only; figure with matplotlib 3.11.2
+Python 3.13.18:
+FAIL-TRANSFER: 4 of 6 scored primary readings beyond the limit (triangulation 3, gravitational 1) | predicted parallax 8.79448 +- 0.00003 | control flagged: True | rival: favoured over the candidate | apart beyond: {'R': 0, 'V': 0, 'S': 0}
+  score.json: identical
+  rehearsal: 13 files regenerated, 0 different
+  post-score/extras.json: identical
+Python 3.11.18:
+FAIL-TRANSFER: 4 of 6 scored primary readings beyond the limit (triangulation 3, gravitational 1) | predicted parallax 8.79448 +- 0.00003 | control flagged: True | rival: favoured over the candidate | apart beyond: {'R': 0, 'V': 0, 'S': 0}
+  score.json: DIFFERENT
+  rehearsal: 13 files regenerated, 6 different
+  post-score/extras.json: DIFFERENT
+  figure.svg regenerated: identical
+Itemised comparison of Python 3.13.18 against Python 3.11.18 (the two differ in how sum() adds floating-point numbers):
+  score.json: every verdict, list of readings beyond, standing and flag identical: True; largest relative difference of any number: 2.1e-12
+  post-score/extras.json: non-numeric fields identical: True; largest relative difference: 1.7e-16
+  rehearsal, 13 files: non-numeric fields (verdicts, counts, lists) identical: True; largest relative difference: 6.6e-11

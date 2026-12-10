@@ -1,0 +1,175 @@
+{
+ "lane": "PROBE-0026",
+ "agent": "B",
+ "transcribed": "2026-12-10, after the freeze bec99ca6 and after Agent A's forecast; every value from text returned by WebFetch or WebSearch in this session; nothing from memory",
+ "held_out": [
+  {
+   "id": "R-GOLDSTONE-1961",
+   "value_km": "149598800",
+   "u_km": "200",
+   "c_used_km_per_s": "299792.5",
+   "u_kind": "unlabelled",
+   "secondary": true,
+   "source": "I. I. Shapiro, 'Radar determination of the Astronomical Unit', IAU Symposium 21, Cambridge Core S0074180900104942, PDF text as served to WebFetch on 2026-12-10 (stored copy)",
+   "note": "the authors' value as Shapiro quotes it; Shapiro's own recalculation (499.0058 +- 0.001 light-seconds, 149598200 +- 300 km) is recorded, not scored (rule 4)",
+   "other_values_seen_for_this_apparatus": [
+    "149598640 +- 250 km (text elsewhere +-200) in D. O. Muhleman's NASA report 19650010360, Table II and Table V",
+    "499.007 +- 0.001 light-seconds, 149598600 +- 250 km in Shapiro's IAU Joint Discussion table"
+   ]
+  },
+  {
+   "id": "R-JODRELL-1961",
+   "value": "499.011",
+   "u": "0.017",
+   "u_kind": "unlabelled",
+   "secondary": true,
+   "source": "I. I. Shapiro, 'Radar determination of the Astronomical Unit', IAU Symposium 21, Cambridge Core S0074180900104942, PDF text as served to WebFetch on 2026-12-10 (stored copy)",
+   "note": "Thomson et al. 1961; also printed there as 149600000 +- 5000 km",
+   "other_values_seen_for_this_apparatus": [
+    "149601000 +- 5000 km in Muhleman's report",
+    "1962 conjunction: 499.000 +- 0.003 light-seconds in Shapiro's Joint Discussion table (a later work, not registered)"
+   ]
+  },
+  {
+   "id": "R-USSR-1961",
+   "value": "499.0095",
+   "u": "0.002",
+   "u_kind": "unlabelled",
+   "secondary": true,
+   "source": "I. I. Shapiro, 'Radar determination of the Astronomical Unit', IAU Symposium 21, Cambridge Core S0074180900104942, PDF text as served to WebFetch on 2026-12-10 (stored copy)",
+   "note": "Kotelnikov et al. 1961, the value as published according to Shapiro; his recalculation (499.0141 +- 0.002) is recorded, not scored",
+   "other_values_seen_for_this_apparatus": [
+    "149599500 +- 800 km in Muhleman's report",
+    "1962 conjunction: 499.005 +- 0.001 light-seconds in Shapiro's Joint Discussion table (a later work, not registered)"
+   ]
+  },
+  {
+   "id": "R-RCA-1961",
+   "value": "498.998",
+   "u": "0.003",
+   "u_kind": "unlabelled",
+   "secondary": true,
+   "source": "I. I. Shapiro, 'Radar determination of the Astronomical Unit', IAU Symposium 21, Cambridge Core S0074180900104942, PDF text as served to WebFetch on 2026-12-10 (stored copy)",
+   "note": "Maron et al. 1961; also 149596000 +- 900 km",
+   "other_values_seen_for_this_apparatus": [
+    "149596000 km with no uncertainty in Muhleman's report"
+   ]
+  },
+  {
+   "id": "T-GILL-1889",
+   "value": "8.80329",
+   "u": "0.00455",
+   "u_kind": "unlabelled",
+   "secondary": true,
+   "source": "S. Newcomb, 'Parallax', Encyclopaedia Britannica 11th edition (1911), Wikisource, as served to WebFetch on 2026-12-10 (stored copy)",
+   "note": "rule 6: the source prints the general mean 8.802 without an uncertainty, so the reading is the inverse-variance mean of the three per-planet results it prints: Victoria 8.801 +- 0.006, Sappho 8.798 +- 0.011, Iris 8.812 +- 0.009",
+   "other_values_seen_for_this_work": [
+    "general mean 8.802 (Newcomb, no uncertainty)",
+    "8.804 with an average error of 0.005 in a search excerpt of a MNASSA article that could not be fetched"
+   ]
+  },
+  {
+   "id": "T-EROS-1900-HINKS-PHOT",
+   "value": "8.807",
+   "u": "0.0027",
+   "u_kind": "unlabelled",
+   "secondary": true,
+   "source": "S. Newcomb, 'Parallax', Encyclopaedia Britannica 11th edition (1911), Wikisource, as served to WebFetch on 2026-12-10 (stored copy)",
+   "note": "printed as 8.80 + 0.007 +- 0.0027"
+  },
+  {
+   "id": "T-EROS-1900-HINKS-MICR",
+   "value": "8.806",
+   "u": "0.004",
+   "u_kind": "unlabelled",
+   "secondary": true,
+   "source": "S. Newcomb, 'Parallax', Encyclopaedia Britannica 11th edition (1911), Wikisource, as served to WebFetch on 2026-12-10 (stored copy)",
+   "note": "printed as 8.806 +- 0.004; also 8.806 +- 0.004 in F. Mignard's Gaia note"
+  },
+  {
+   "id": "T-EROS-1900-PERRINE",
+   "value": "8.8067",
+   "u": "0.0025",
+   "u_kind": "unlabelled",
+   "secondary": true,
+   "source": "S. Newcomb, 'Parallax', Encyclopaedia Britannica 11th edition (1911), Wikisource, as served to WebFetch on 2026-12-10 (stored copy)",
+   "note": "printed as 8.80 + 0.0067 +- 0.0025"
+  },
+  {
+   "id": "T-MARS-1924",
+   "value": "8.809",
+   "note": "printed without an uncertainty in a WebSearch excerpt of 'Parallax and proper motion' (MNASSA, journals.co.za), whose page could not be fetched; the obituary in J. Brit. astron. Ass. names the work and gives no value; not scored (rule 3)",
+   "source": "WebSearch excerpt, 2026-12-10",
+   "secondary": true
+  },
+  {
+   "id": "T-EROS-1931",
+   "value": "8.7904",
+   "u": "0.0010",
+   "u_kind": "unlabelled",
+   "secondary": true,
+   "source": "Dictionary of Scientific Biography entry 'Spencer Jones, Harold' on encyclopedia.com, WebSearch excerpt of 2026-12-10: 'the value of the solar parallax was equal to 8.7904 +- 0.0010'",
+   "note": "no fetched source labels the uncertainty; taken as printed (rule 2). The same result is printed as 8.790 +- 0.001 in the Nature obituary (188, 895, 1960) and in the J. Brit. astron. Ass. obituary",
+   "other_values_seen_for_this_work": [
+    "8.790 +- 0.001 (two obituaries; a NASA archive table lists 'Eros opposition 8.790 +- 0.001' without attribution)"
+   ]
+  },
+  {
+   "id": "D-RABE-1950",
+   "value": "8.7984",
+   "u": "0.0004",
+   "u_kind": "probable error",
+   "secondary": false,
+   "source": "E. Rabe, IAU Symposium 21, Cambridge Core S0074180900104966, PDF text as served to WebFetch on 2026-12-10: the 1950 result quoted by its author",
+   "note": "labelled a probable error: Rabe's text speaks of the formal probable error of the solution and gives the mean error (64) beside the probable error (43) of the mass; Shapiro's Symposium paper says the radar value differs by about ten times Rabe's quoted probable error. Recorded conflict: Shapiro's Joint Discussion paper calls it the standard error quoted by Rabe. The 1950 paper's own digits (8.79835 +- 0.00039, remembered) were not fetched and are not used",
+   "other_values_seen_for_this_work": [
+    "8.7984 +- 0.0004 in the J. Brit. astron. Ass. obituary of Spencer Jones",
+    "'Earth mass 8.798 +- 0.0004' in a NASA archive table without attribution"
+   ]
+  },
+  {
+   "id": "D-LUNAR-INEQUALITY-1911",
+   "value": "8.773",
+   "note": "printed as 'about 8.773' from E. W. Brown's researches, without an uncertainty; not scored (rule 3)",
+   "source": "S. Newcomb, 'Parallax', Encyclopaedia Britannica 11th edition (1911), Wikisource, as served to WebFetch on 2026-12-10 (stored copy)",
+   "secondary": true
+  },
+  {
+   "id": "V-ABERRATION-1911",
+   "value": "8.782",
+   "note": "printed as 8.782 in the text and 8.781 in the article's final table, for a constant of aberration of 20.52; no uncertainty; not scored (rule 3)",
+   "source": "S. Newcomb, 'Parallax', Encyclopaedia Britannica 11th edition (1911), Wikisource, as served to WebFetch on 2026-12-10 (stored copy)",
+   "secondary": true
+  },
+  {
+   "id": "V-RADIAL-1928",
+   "value": "8.803",
+   "u": "0.004",
+   "u_kind": "unlabelled",
+   "secondary": true,
+   "source": "obituary of Sir Harold Spencer Jones, J. Brit. astron. Ass., britastro.org PDF, as served to WebFetch on 2026-12-10",
+   "note": "stellar radial velocities, work of 1927 published 1928; the same obituary prints 8.796 +- 0.004 for a different work (a revision of Newcomb's occultation memoir, 1929)"
+  }
+ ],
+ "not_found": {
+  "S-PIONEER-V-1960": "no fetched source prints the value; the Scientific American page gives only a summary"
+ },
+ "control": {
+  "id": "K-MILLSTONE-1958",
+  "value": "498.5677",
+  "u": "0.0057",
+  "u_kind": "unlabelled",
+  "source": "J. V. Evans and G. N. Taylor, Nature 184, 1358-1359 (31 October 1959), PDF text as served to WebFetch on 2026-12-10: it attributes to Price et al. (Millstone Hill) a solar parallax of 8.8022 +- 0.0001 seconds of arc",
+  "printed": "solar parallax 8.8022 +- 0.0001 seconds of arc",
+  "transcription_choice": "the source prints a parallax and no radius or light-time; the frozen scorer takes the control in light-seconds. The light-time entered is the one that parallax implies at the primary registered radius and speed of light: a / (sin(pi) c) = 498.5677 light-seconds, with u = tau * 0.0001 / 8.8022. This is the same as scoring it as an angle against the prediction; decided at transcription, before the scorer was run. No radius in the registered grid changes it by more than 0.02 percent"
+ },
+ "seen_and_not_registered": [
+  "Jodrell Bank 1959 (Evans and Taylor, Nature 184, 1358): solar parallax 8.8020 +- 0.0005 'if the echo is planetary'; later not confirmed",
+  "Jicamarca 1962 (Klemperer, private communication in Shapiro): 499.0017 +- 0.001 light-seconds",
+  "USSR, Mercury 1962: 499.01 +- 0.03 light-seconds",
+  "Spencer Jones, Moon's orbit from Cape occultations, by 1925: 8.805 +- 0.005 (J. Brit. astron. Ass. obituary); a gravitational reading that is not the registered lunar one",
+  "Spencer Jones, revision of Newcomb's occultation memoir, 1929: 8.796 +- 0.004 (same obituary)",
+  "Pettengill et al. 1962 (the calibration apparatus, its own paper): 149597850 +- 400 km, reduced with 6378.388 km for the Earth's radius (ADS abstract)",
+  "Newcomb 1911: mass of the Earth 8.762, lunar equation 8.818, transits of Venus 8.794 from all contacts"
+ ]
+}
