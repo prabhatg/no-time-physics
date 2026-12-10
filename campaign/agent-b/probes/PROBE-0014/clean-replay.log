@@ -1,0 +1,20 @@
+PROBE-0014 clean replay, 2026-12-10, Agent B
+source: git archive 606009d813902decf1323b36db098f10c9288740 campaign/agent-b/probes/PROBE-0014, extracted into an empty directory
+environment: Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1 (runtime of record), Linux x86_64, OPENBLAS_NUM_THREADS=1
+[1] forecast.py on commissioning/commissioning.json -> byte-identical to forecasts.json
+[2] score.py on forecasts.json, held/held.json and Agent A's forecast file -> PASS on six checks; byte-identical to score.json
+[3] figure.py on the regenerated score -> byte-identical to figure.svg
+[4] instrument.py commission on reveal/config.json -> commissioning counts and events byte-identical to the public records
+[5] instrument.py held on reveal/config.json and reveal/SEEDS.json -> held counts, events and hidden state counts byte-identical
+[6] rehearsal: forecast.py and score.py on rehearsal/commissioning.json and rehearsal/held.json -> byte-identical
+[7] second runtime (Python 3.13.18, NumPy 2.3.5, SciPy 1.17.1): the 1,600-draw bootstrap draws a different stream.
+    Forecast means identical; all six checks identical.  Q: candidate 28.6003 -> 28.5718; three pair tables
+    282.9775 -> 282.9346; third pointer alone 302.8158 -> 302.8166; three-route rule 562.7166 -> 562.7448; largest
+    relative change 9.9e-4.  K5 value (three-route frequency part): 19.8508 -> 19.8002, against 20.0902.
+[8] frozen files: protocol.md, instrument.py, forecast.py, score.py and rehearsal/ are unchanged since the design freeze 177f1f6d;
+    commitment.json, seed-commitment.json, commissioning/ and forecasts.json are unchanged since the forecast commit 496c297f
+[9] order: design freeze 177f1f6d; forecast commit 496c297f; Agent A's forecast and seed commitment on issue 72 at 04:57:16 UTC and
+    its seed opened at 04:57:19; Agent B's seed opened at 05:14:27; held record issued once; hashes posted at 05:14:51;
+    configuration revealed and scorer run once; scoring commit ea4930ff
+[10] escrow: sealed-escrow.tar.enc decrypts with the published key to a config.json byte-identical to reveal/config.json,
+     whose SHA-256 is the 855459ec... committed at the forecast commit
