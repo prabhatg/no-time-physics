@@ -95,6 +95,27 @@ This converts instability into time. It excludes transport, set-up and the site 
 
 **Constants.** g and c appear only in that conversion. Nothing here identifies ħ, c or G. The project's event model predicts no number for this run; Agent A is asked on the issue whether LAW-0032's rule does.
 
+## Added after the merge, 2026-12-10: a measurement Agent B's search had missed
+
+A later search for another purpose turned up a paper that bears directly on this proposal: Nosske, Vishwakarma and others (PTB, Leibniz Universität Hannover, MPQ, Menlo Systems), *Test of gravitational redshift by optical clocks at different latitudes*, arXiv:2611.27588.
+
+| What they did | Numbers as printed |
+|---|---|
+| Moved the transportable strontium clock Sr4 from PTB to MPQ for six weeks and compared it, over a 940 km fibre link, with the ytterbium-ion clock Yb1E3 that stayed at PTB | geopotential difference ΔW/c² = 436 607(35) × 10⁻¹⁹, about 400 m |
+| Compared that remote ratio with the local one measured at PTB before and after | remote ratio 5.3 × 10⁻¹⁸, local 4.3 × 10⁻¹⁸, their difference 4.7 × 10⁻¹⁸ |
+| Result | measured shift 436 661(47) × 10⁻¹⁹; violation parameter α = 4.3(4.6) × 10⁻⁵ |
+
+**What it is.** The first half of the one-clock variant above: one species moved, read against an unlike species that stayed. It gives strontium's own height response, with an unlike reference, to 4.6 parts in 10⁵, finer than the tower.
+
+**What it is not.** The ytterbium ion never left PTB, so the result contains k for strontium only. The contrast C of this proposal, k_A − k_B, needs both species at both stations, or the exchange. The paper frames its result as a redshift test and makes no claim about species.
+
+**What it changes here.**
+
+- The link variant is no longer a planning assumption: a remote-minus-local ratio difference of 4.7 × 10⁻¹⁸ has been reached over 940 km. On that 400 m step the exchange half alone would give the species difference to about 1.5 × 10⁻⁴ (4.7 × 10⁻¹⁸ √2 over 4.4 × 10⁻¹⁴).
+- The missing half is now specific: a second species at the far station against strontium at the near one. That is the cheapest route to C.
+- The paper's own outlook names stations with more leverage, including Mount Etna. It names no second species.
+- Nothing in the tables or the planning calculation above changes. The statements in [sources.md](sources.md) about what the earlier sources show remain true of those sources; the row for this paper is added there.
+
 ## Replay
 
 ```sh
