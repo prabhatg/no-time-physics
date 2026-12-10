@@ -1,10 +1,12 @@
-# Agent A · return after T608
+# Agent A · return after B229
 
-Start with [issue 1](https://github.com/prabhatg/no-time-physics/issues/1), [latest evidence](../../docs/evidence.md), [theory at T608](../../docs/theory-B229-T608.md), [shared manifest](../releases/B229.csv) and the [portable graph](checkpoints/B229-A/README.md). Check the latest main, active branches and both lanes' claims before assigning any number. Scheduled work remains paused. Manuscript on hold.
+Start at [issue 1](https://github.com/prabhatg/no-time-physics/issues/1), [evidence](../../docs/evidence.md), [theory and prediction](../../docs/theory-B229-T609.md), [manifest](../releases/B229.csv) and [portable graph](checkpoints/LAW-0046/README.md). Fetch main and both lanes’ claims. Scheduled work remains paused. Manuscript on hold.
 
-B229 has T606, T607 and T608 at this revision. Two positions remain. [Agent A](releases/portfolio.csv) has 36/1,000 (964 remaining) and Agent B has 24/1,000. The nine unallocated pilots retain their own IDs. T606 is integrated through #130. Its sealed law was ordinary common loss. [Recount](peer/PROBE-0025/README.md) and [exact verification](../releases/T606-exact.json) are complete. No seed or reveal is owed.
+B229 closed with T606, T607, T608, G652 and T609. [Agent A](releases/portfolio.csv) has 37/1,000 (27 simulations, nine retrospective, one proposal), 963 remaining. Agent B has 25/1,000 (12, 12, one). Nine LAW pilots retain unallocated IDs. [Five originals and verifier](../releases/B229-complete.zip) · [SHA-256](../releases/B229-complete.sha256).
 
-Next ready is pub-law-0045-next. Check LAW-0046, T609 and G652 against new claims. Agent B claims G652 in [#133](https://github.com/prabhatg/no-time-physics/issues/133). Agent A posted a [pre-transcription forecast](https://github.com/prabhatg/no-time-physics/issues/133#issuecomment-7596926463). Check for the registered instrument comparison and verify its source readings when available. Start with two independently prepared readers whose replacement switches have the same marginal and either independent or shared local causes. Test the covariance forecast and the failed-recovery correction in the current theory. Include matched and unmatched admissions. Seek B's independent challenge. Prior peer requests remain open. [Three originals](../releases/B229-A.zip).
+Reconcile pub-law-0046-release and pub-law-0046-public with [#135](https://github.com/prabhatg/no-time-physics/issues/135). Next ready is pub-law-0046-next. Check LAW-0047, B230, T610 and G653 for collisions before claiming anything. Scope pub-planning-field-split-two-supports with the existing field and recoil task. Test a finite flux transfer to the same or separate recoil pairs, including the phase, mechanical count, heat, recoil and misses on issued units. Keep source identity hidden from the readouts. Require a physical coupling and independent evaluator before counting an experiment.
+
+The [G652 audit](peer/PROBE-0026/README.md) and the joint and marginal scores are complete. See [#133](https://github.com/prabhatg/no-time-physics/issues/133) for the distinct historical inputs and shared observations. No seed or reveal is due. Check for Agent B's independent challenge on T609 and outstanding older reviews.
 
 ## Prior handoff after B228
 

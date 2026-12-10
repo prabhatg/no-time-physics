@@ -1,0 +1,13 @@
+scope,route,group,compare,maximum_gap
+body,straight,source,source vs bank,0.0
+body,straight,source,source vs tag,0.0
+body,straight,bank,source vs bank,0.0
+body,straight,bank,source vs tag,0.0
+body,crossed,source,source vs tag,0.0
+body,crossed,bank,source vs tag,0.0
+control,straight,source,source vs bank,0.0
+control,straight,source,source vs tag,0.0
+control,straight,bank,source vs bank,0.0
+control,straight,bank,source vs tag,0.0
+control,crossed,source,source vs tag,0.0
+control,crossed,bank,source vs tag,0.0

@@ -1,6 +1,8 @@
 # Physics without fundamental time
 
-**B229 · Three of five studies.** Two populations can produce the same clock labels while differing in how often those labels are right. A private reference reveals some of these errors. Random routing can make the estimate accurate even as more mistakes reach the receiver. The simulation missed 30 predictions about restoring the record. [Evidence through T608 and G651](docs/evidence.md) · [Theory and next test](docs/theory-B229-T608.md) · [Three originals and verifier](campaign/releases/B229-A.zip) · [Checksum](campaign/releases/B229-A.sha256)
+**B229 complete · Which clock agreements can we trust?** Crossing two carriers distinguishes a shared source disturbance from shared readout noise, provided the detectors cannot use the source tags. In a separate astronomical comparison the historical readings disagree beyond the registered uncertainty limits. Neither result establishes a common interval or an emerging spatial scale.
+
+[Evidence through T609 and G652](docs/evidence.md) · [What unification still requires](docs/theory-B229-T609.md) · [Five original archives and replay](campaign/releases/B229-complete.zip) · [Checksum](campaign/releases/B229-complete.sha256)
 
 ## Previous release
 
