@@ -1,0 +1,37 @@
+{
+  "study": "LAW-0033",
+  "kind": "retrospective empirical comparison; source-aware",
+  "source": {
+    "citation": "M. Takamoto et al., Nature Photonics 14, 411-415 (2020)",
+    "doi": "10.1038/s41566-020-0619-8",
+    "supplement": "41566_2020_619_MOESM1_ESM.pdf"
+  },
+  "denominators": {
+    "skytree_frequency_aggregates": 11,
+    "measurement_dates_mjd": "58571-58577",
+    "same_height_aggregate": 1
+  },
+  "constants_and_geometry": {
+    "c_m_per_s_exact": 299792458.0,
+    "mean_g_m_per_s2": 9.797248,
+    "mean_g_standard_uncertainty_m_per_s2": 0.000024,
+    "laser_stage_height_m": 452.596,
+    "laser_stage_height_standard_uncertainty_m": 0.013,
+    "gnss_height_m": 452.650,
+    "gnss_height_standard_uncertainty_m": 0.039
+  },
+  "observations_in_1e_minus_18": {
+    "clock_redshift": 49337.8,
+    "clock_redshift_standard_uncertainty": 4.3,
+    "independent_stage_prediction": 49337.1,
+    "independent_stage_standard_uncertainty": 1.4,
+    "same_height_beat": -0.3,
+    "same_height_systematic_uncertainty": 3.5,
+    "same_height_statistical_uncertainty": 3.1
+  },
+  "covariance": {
+    "primary_clock_stage_rho": 0.0,
+    "sensitivity_rho": [-0.5, 0.0, 0.5],
+    "justification": "The optical-frequency comparison and geodetic stage are distinct instruments; no cross-covariance is reported."
+  }
+}

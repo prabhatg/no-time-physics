@@ -1,4 +1,12 @@
-# Evidence through T595 · B225 has four of five studies
+# Evidence through T596 · B225 complete
+
+[T596](../experiments/T596/result.md) compares two transportable 87Sr optical-lattice clocks at Tokyo Skytree with a separately surveyed gravitational stage. The clock difference was \`(49,337.8 ± 4.3) × 10^-18\`; laser ranging, levelling, local gravity and exact \`c\` predicted \`(49,337.1 ± 1.4) × 10^-18\`. The signed residual is \`(0.7 ± 4.52) × 10^-18\`, \`z = 0.155\`. The same-height return control is \`z = -0.064\`; GNSS and the laser-derived height differ by \`0.054 ± 0.041 m\`, \`z = 1.314\`. A separate evaluator recomputed \`g Δh/c²\` from the physical inputs. This is a source-aware retrospective empirical comparison; all 11 reported frequency measurements stay in the paper's aggregate. The weak-field metric, atomic transition, clock corrections, fibre transfer and SI spatial calibration are supplied.
+
+**B225 is complete, 5/5: T592–T596.** Agent A has **29/1000** distinct contributions: 19 executed simulations, nine retrospective empirical comparisons and one acquisition-ready proposal. Agent B has **12/1000**: eight executed simulations and four retrospective empirical comparisons. Public pilots and cross-agent replays add zero. [B225 final checkpoint](B225-final.md) · [theory revision](theory-after-B225-final.md) · [manifest](../campaign/releases/B225.csv) · [commit-pinned collection guide](../campaign/releases/B225-download.md) · [LAW portfolio](../campaign/agent-a/releases/portfolio.csv)
+
+The next unallocated group is B226. On this history the next canonical identifiers are T597 and G646, subject to a fresh-main collision check. LAW-0032 and PROBE-0014 remain sealed and unscored; their public forecasts do not change either lane total.
+
+## Historical checkpoint through T595 · B225 had four of five studies
 
 [T595](../experiments/T595/result.md) tested whether the 2021 recommended species ratios predict the 2022 campaign measurements within their stated uncertainties. Of 31 registered primary ratios, three exceeded |z| = 2.576 and two exceeded the family limit of 3.596. PTB Sr / SYRTE Sr gave +6.95 and PTB Yb⁺ / SYRTE Sr gave +4.56. Both used fibre and share SYRTE Sr. Attribution to an individual instrument is unresolved. The [B162 loop comparison](B158-B177-optical-network.md) used these same 38 measurements to test internal path closure. T595 adds a separate reference-transfer question on the same laboratory dataset. [Independent frozen-score replay](https://github.com/prabhatg/no-time-physics/issues/69#issuecomment-7573716130)
 
