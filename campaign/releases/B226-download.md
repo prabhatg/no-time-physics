@@ -1,13 +1,13 @@
 # B226 commit-pinned LAW-0032 collection
 
-LAW-0032/T598 is pinned at commit 194b931938f6294ca6bfb02cc9555afd71f25084.
+LAW-0032/T598 science files were first pinned at commit 194b931938f6294ca6bfb02cc9555afd71f25084. The archive transfer repair is recorded in the later B226 repair commit.
 
-- Portable archive: https://github.com/prabhatg/no-time-physics/blob/194b931938f6294ca6bfb02cc9555afd71f25084/campaign/agent-a/archives/LAW-0032.zip
-- Archive SHA-256: 865f0b598ffae97a4f7e03d12ee12d5823dd845f57beb97a62c033a8882ddd5a
+- Agent A archive: campaign/agent-a/archives/LAW-0032.zip
+- Archive SHA-256: 3a868baf47b58313a273ad597183bc4ba1c8a4f3ad113b532f53f9886f9f8cb3
 - Pinned scored study: https://github.com/prabhatg/no-time-physics/tree/194b931938f6294ca6bfb02cc9555afd71f25084/campaign/agent-a/studies/LAW-0032
 - Pinned independent apparatus: https://github.com/prabhatg/no-time-physics/tree/d35d18bd45f79dd4edf99a4683fd777996164bf9/campaign/agent-b/instruments/LAW-0032
 
-The archive contains the frozen Agent A forecast and scorer, exact issued event record, revealed configuration and truth ledger, score, independent post-reveal auditor, result, environment and SHA-256 manifest. It replays without network access.
+The archive contains the frozen Agent A forecast and scorer, exact small issued/reveal records, score, independent post-reveal auditor, result, environment and SHA-256 manifest. The two already-compressed apparatus streams remain at the pinned Agent B commit and are checksum-identified in PUBLIC-INPUTS.sha256. Copying those two files completes an offline replay.
 
 PROBE-0014/T597 remains Agent B's independently published contribution and archive. Agent A's verification is recorded on issue 72 and adds no count.
 
