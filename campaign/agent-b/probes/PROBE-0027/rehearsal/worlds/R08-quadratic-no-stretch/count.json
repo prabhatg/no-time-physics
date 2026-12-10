@@ -1,0 +1,1452 @@
+{
+ "calls": {
+  "mutual_predicted": "AGREE",
+  "reciprocity_grouped_X": "RECIPROCAL",
+  "reciprocity_grouped_Y": "RECIPROCAL",
+  "reciprocity_split_X": "RECIPROCAL",
+  "reciprocity_split_Y": "RECIPROCAL",
+  "turn": "CONTINUOUS"
+ },
+ "trips": [
+  {
+   "X": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     969,
+     984,
+     979,
+     987,
+     985
+    ]
+   },
+   "Y": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     986,
+     981,
+     976,
+     983,
+     974
+    ]
+   },
+   "n_back": 2,
+   "n_out": 3,
+   "split": false,
+   "trip": 0
+  },
+  {
+   "X": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     984,
+     982,
+     978,
+     983,
+     982
+    ]
+   },
+   "Y": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     972,
+     980,
+     979,
+     979,
+     987
+    ]
+   },
+   "n_back": 1,
+   "n_out": 3,
+   "split": false,
+   "trip": 1
+  },
+  {
+   "X": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     964,
+     979,
+     972,
+     975,
+     979
+    ]
+   },
+   "Y": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     975,
+     979,
+     981,
+     980,
+     984
+    ]
+   },
+   "n_back": 2,
+   "n_out": 1,
+   "split": false,
+   "trip": 2
+  },
+  {
+   "X": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     978,
+     981,
+     984,
+     983,
+     986
+    ]
+   },
+   "Y": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     979,
+     980,
+     982,
+     980,
+     980
+    ]
+   },
+   "n_back": 3,
+   "n_out": 2,
+   "split": false,
+   "trip": 3
+  },
+  {
+   "X": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     974,
+     985,
+     976,
+     975,
+     982
+    ]
+   },
+   "Y": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     986,
+     992,
+     986,
+     974,
+     970
+    ]
+   },
+   "n_back": 3,
+   "n_out": 1,
+   "split": false,
+   "trip": 4
+  },
+  {
+   "X": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     979,
+     985,
+     983,
+     985,
+     964
+    ]
+   },
+   "Y": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     982,
+     982,
+     978,
+     973,
+     977
+    ]
+   },
+   "n_back": 1,
+   "n_out": 2,
+   "split": false,
+   "trip": 5
+  },
+  {
+   "X": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     987,
+     978,
+     986,
+     977,
+     979
+    ]
+   },
+   "Y": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     972,
+     979,
+     977,
+     986,
+     990
+    ]
+   },
+   "n_back": 2,
+   "n_out": 3,
+   "split": false,
+   "trip": 6
+  },
+  {
+   "X": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     984,
+     981,
+     973,
+     976,
+     974
+    ]
+   },
+   "Y": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     981,
+     981,
+     983,
+     985,
+     975
+    ]
+   },
+   "n_back": 1,
+   "n_out": 2,
+   "split": true,
+   "trip": 7
+  },
+  {
+   "X": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     980,
+     982,
+     984,
+     988,
+     978
+    ]
+   },
+   "Y": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     982,
+     980,
+     976,
+     974,
+     971
+    ]
+   },
+   "n_back": 3,
+   "n_out": 3,
+   "split": false,
+   "trip": 8
+  },
+  {
+   "X": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     980,
+     971,
+     977,
+     988,
+     983
+    ]
+   },
+   "Y": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     978,
+     978,
+     975,
+     977,
+     981
+    ]
+   },
+   "n_back": 1,
+   "n_out": 3,
+   "split": true,
+   "trip": 9
+  },
+  {
+   "X": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     977,
+     985,
+     978,
+     979,
+     976
+    ]
+   },
+   "Y": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     974,
+     982,
+     972,
+     984,
+     975
+    ]
+   },
+   "n_back": 1,
+   "n_out": 1,
+   "split": false,
+   "trip": 10
+  },
+  {
+   "X": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     985,
+     986,
+     975,
+     985,
+     982
+    ]
+   },
+   "Y": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     985,
+     983,
+     984,
+     977,
+     981
+    ]
+   },
+   "n_back": 3,
+   "n_out": 2,
+   "split": false,
+   "trip": 11
+  },
+  {
+   "X": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     975,
+     982,
+     983,
+     981,
+     984
+    ]
+   },
+   "Y": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     975,
+     983,
+     979,
+     980,
+     985
+    ]
+   },
+   "n_back": 2,
+   "n_out": 2,
+   "split": false,
+   "trip": 12
+  },
+  {
+   "X": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     981,
+     987,
+     984,
+     970,
+     974
+    ]
+   },
+   "Y": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     970,
+     977,
+     986,
+     983,
+     988
+    ]
+   },
+   "n_back": 1,
+   "n_out": 3,
+   "split": false,
+   "trip": 13
+  },
+  {
+   "X": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     983,
+     982,
+     974,
+     981,
+     982
+    ]
+   },
+   "Y": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     984,
+     972,
+     981,
+     985,
+     982
+    ]
+   },
+   "n_back": 3,
+   "n_out": 1,
+   "split": false,
+   "trip": 14
+  },
+  {
+   "X": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     979,
+     982,
+     983,
+     969,
+     976
+    ]
+   },
+   "Y": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     981,
+     987,
+     984,
+     983,
+     984
+    ]
+   },
+   "n_back": 3,
+   "n_out": 3,
+   "split": true,
+   "trip": 15
+  },
+  {
+   "X": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     985,
+     984,
+     983,
+     975,
+     982
+    ]
+   },
+   "Y": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     983,
+     979,
+     978,
+     988,
+     979
+    ]
+   },
+   "n_back": 2,
+   "n_out": 2,
+   "split": false,
+   "trip": 16
+  },
+  {
+   "X": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     982,
+     980,
+     982,
+     978,
+     974
+    ]
+   },
+   "Y": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     986,
+     985,
+     976,
+     980,
+     976
+    ]
+   },
+   "n_back": 3,
+   "n_out": 1,
+   "split": false,
+   "trip": 17
+  },
+  {
+   "X": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     974,
+     976,
+     982,
+     973,
+     979
+    ]
+   },
+   "Y": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     978,
+     984,
+     984,
+     986,
+     979
+    ]
+   },
+   "n_back": 2,
+   "n_out": 1,
+   "split": false,
+   "trip": 18
+  },
+  {
+   "X": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     979,
+     974,
+     977,
+     979,
+     978
+    ]
+   },
+   "Y": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     980,
+     981,
+     984,
+     978,
+     980
+    ]
+   },
+   "n_back": 3,
+   "n_out": 2,
+   "split": true,
+   "trip": 19
+  },
+  {
+   "X": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     977,
+     980,
+     983,
+     978,
+     975
+    ]
+   },
+   "Y": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     979,
+     982,
+     982,
+     983,
+     977
+    ]
+   },
+   "n_back": 1,
+   "n_out": 3,
+   "split": false,
+   "trip": 20
+  },
+  {
+   "X": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     980,
+     982,
+     975,
+     975,
+     981
+    ]
+   },
+   "Y": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     978,
+     980,
+     982,
+     980,
+     982
+    ]
+   },
+   "n_back": 3,
+   "n_out": 1,
+   "split": false,
+   "trip": 21
+  },
+  {
+   "X": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     983,
+     974,
+     984,
+     974,
+     976
+    ]
+   },
+   "Y": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     977,
+     985,
+     978,
+     979,
+     978
+    ]
+   },
+   "n_back": 2,
+   "n_out": 2,
+   "split": true,
+   "trip": 22
+  },
+  {
+   "X": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     974,
+     982,
+     980,
+     978,
+     985
+    ]
+   },
+   "Y": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     977,
+     978,
+     985,
+     984,
+     974
+    ]
+   },
+   "n_back": 1,
+   "n_out": 3,
+   "split": true,
+   "trip": 23
+  },
+  {
+   "X": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     978,
+     983,
+     975,
+     985,
+     985
+    ]
+   },
+   "Y": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     984,
+     984,
+     984,
+     983,
+     983
+    ]
+   },
+   "n_back": 1,
+   "n_out": 2,
+   "split": false,
+   "trip": 24
+  },
+  {
+   "X": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     979,
+     978,
+     979,
+     980,
+     983
+    ]
+   },
+   "Y": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     981,
+     977,
+     976,
+     989,
+     976
+    ]
+   },
+   "n_back": 1,
+   "n_out": 2,
+   "split": true,
+   "trip": 25
+  },
+  {
+   "X": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     983,
+     973,
+     982,
+     973,
+     984
+    ]
+   },
+   "Y": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     981,
+     982,
+     980,
+     977,
+     984
+    ]
+   },
+   "n_back": 1,
+   "n_out": 3,
+   "split": true,
+   "trip": 26
+  },
+  {
+   "X": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     983,
+     969,
+     973,
+     981,
+     971
+    ]
+   },
+   "Y": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     975,
+     971,
+     982,
+     988,
+     975
+    ]
+   },
+   "n_back": 1,
+   "n_out": 2,
+   "split": true,
+   "trip": 27
+  },
+  {
+   "X": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     979,
+     983,
+     972,
+     979,
+     979
+    ]
+   },
+   "Y": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     972,
+     982,
+     976,
+     973,
+     970
+    ]
+   },
+   "n_back": 1,
+   "n_out": 3,
+   "split": false,
+   "trip": 28
+  },
+  {
+   "X": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     985,
+     969,
+     983,
+     971,
+     975
+    ]
+   },
+   "Y": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     983,
+     981,
+     982,
+     984,
+     973
+    ]
+   },
+   "n_back": 2,
+   "n_out": 1,
+   "split": false,
+   "trip": 29
+  },
+  {
+   "X": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     980,
+     979,
+     980,
+     975,
+     982
+    ]
+   },
+   "Y": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     982,
+     972,
+     982,
+     977,
+     989
+    ]
+   },
+   "n_back": 2,
+   "n_out": 2,
+   "split": true,
+   "trip": 30
+  },
+  {
+   "X": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     978,
+     985,
+     976,
+     978,
+     984
+    ]
+   },
+   "Y": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     985,
+     977,
+     985,
+     981,
+     982
+    ]
+   },
+   "n_back": 2,
+   "n_out": 1,
+   "split": false,
+   "trip": 31
+  },
+  {
+   "X": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     979,
+     975,
+     983,
+     978,
+     985
+    ]
+   },
+   "Y": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     973,
+     975,
+     979,
+     974,
+     980
+    ]
+   },
+   "n_back": 2,
+   "n_out": 3,
+   "split": true,
+   "trip": 32
+  },
+  {
+   "X": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     984,
+     980,
+     981,
+     987,
+     977
+    ]
+   },
+   "Y": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     983,
+     988,
+     980,
+     986,
+     974
+    ]
+   },
+   "n_back": 2,
+   "n_out": 3,
+   "split": true,
+   "trip": 33
+  },
+  {
+   "X": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     986,
+     985,
+     980,
+     983,
+     975
+    ]
+   },
+   "Y": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     986,
+     983,
+     974,
+     986,
+     981
+    ]
+   },
+   "n_back": 2,
+   "n_out": 2,
+   "split": true,
+   "trip": 34
+  },
+  {
+   "X": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     979,
+     985,
+     978,
+     977,
+     984
+    ]
+   },
+   "Y": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     977,
+     982,
+     984,
+     984,
+     979
+    ]
+   },
+   "n_back": 2,
+   "n_out": 2,
+   "split": false,
+   "trip": 35
+  },
+  {
+   "X": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     980,
+     977,
+     984,
+     977,
+     977
+    ]
+   },
+   "Y": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     972,
+     981,
+     982,
+     976,
+     982
+    ]
+   },
+   "n_back": 2,
+   "n_out": 2,
+   "split": false,
+   "trip": 36
+  },
+  {
+   "X": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     978,
+     978,
+     982,
+     976,
+     978
+    ]
+   },
+   "Y": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     984,
+     982,
+     974,
+     983,
+     974
+    ]
+   },
+   "n_back": 3,
+   "n_out": 2,
+   "split": true,
+   "trip": 37
+  },
+  {
+   "X": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     987,
+     979,
+     978,
+     981,
+     986
+    ]
+   },
+   "Y": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     981,
+     979,
+     979,
+     977,
+     976
+    ]
+   },
+   "n_back": 2,
+   "n_out": 2,
+   "split": false,
+   "trip": 38
+  },
+  {
+   "X": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     987,
+     983,
+     979,
+     973,
+     976
+    ]
+   },
+   "Y": {
+    "a_back": 1.0,
+    "a_out": 1.0,
+    "b_back": 1.0,
+    "b_out": 1.0,
+    "forecast": 1.0,
+    "jump": 0.0,
+    "receptions": [
+     983,
+     975,
+     977,
+     976,
+     977
+    ]
+   },
+   "n_back": 3,
+   "n_out": 1,
+   "split": false,
+   "trip": 39
+  }
+ ]
+}

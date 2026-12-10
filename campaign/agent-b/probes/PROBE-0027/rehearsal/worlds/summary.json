@@ -1,0 +1,492 @@
+{
+ "R01-rule-true": {
+  "bridge": [
+   "HOLDS",
+   "HOLDS",
+   "HOLDS",
+   "HOLDS"
+  ],
+  "count": [
+   74,
+   0,
+   0,
+   0,
+   6
+  ],
+  "inertia": "FULL/FULL",
+  "late_trips": 0,
+  "law": "HYPERBOLIC",
+  "ledger": [
+   74,
+   74
+  ],
+  "mutual": "AGREE",
+  "paused": [
+   0,
+   0
+  ],
+  "reciprocity": [
+   "RECIPROCAL",
+   "RECIPROCAL"
+  ],
+  "turn": "CONTINUOUS",
+  "verdict": "PASS",
+  "work_closure": "CLOSED",
+  "wrong_calls": []
+ },
+ "R02-count-rapidity-1.1": {
+  "bridge": [
+   "FAILS",
+   "FAILS",
+   "FAILS",
+   "FAILS"
+  ],
+  "count": [
+   76,
+   0,
+   0,
+   0,
+   4
+  ],
+  "inertia": "FULL/FULL",
+  "late_trips": 0,
+  "law": "HYPERBOLIC",
+  "ledger": [
+   0,
+   0
+  ],
+  "mutual": "AGREE",
+  "paused": [
+   0,
+   0
+  ],
+  "reciprocity": [
+   "RECIPROCAL",
+   "RECIPROCAL"
+  ],
+  "turn": "CONTINUOUS",
+  "verdict": "PASS",
+  "work_closure": "CLOSED",
+  "wrong_calls": []
+ },
+ "R03-slow-medium": {
+  "bridge": [
+   "FAILS",
+   "FAILS",
+   "FAILS",
+   "FAILS"
+  ],
+  "count": [
+   76,
+   0,
+   0,
+   0,
+   4
+  ],
+  "inertia": "FULL/FULL",
+  "late_trips": 0,
+  "law": "HYPERBOLIC",
+  "ledger": [
+   0,
+   0
+  ],
+  "mutual": "AGREE",
+  "paused": [
+   0,
+   0
+  ],
+  "reciprocity": [
+   "NOT-RECIPROCAL",
+   "NOT-RECIPROCAL"
+  ],
+  "turn": "CONTINUOUS",
+  "verdict": "PASS",
+  "work_closure": "CLOSED",
+  "wrong_calls": []
+ },
+ "R04-classical-medium": {
+  "bridge": [
+   "FAILS",
+   "FAILS",
+   "FAILS",
+   "FAILS"
+  ],
+  "count": [
+   76,
+   0,
+   0,
+   0,
+   4
+  ],
+  "inertia": "FULL/FULL",
+  "late_trips": 0,
+  "law": "HYPERBOLIC",
+  "ledger": [
+   0,
+   0
+  ],
+  "mutual": "AGREE",
+  "paused": [
+   0,
+   0
+  ],
+  "reciprocity": [
+   "NOT-RECIPROCAL",
+   "NOT-RECIPROCAL"
+  ],
+  "turn": "CONTINUOUS",
+  "verdict": "PASS",
+  "work_closure": "CLOSED",
+  "wrong_calls": []
+ },
+ "R05-neutral-store": {
+  "bridge": [
+   "HOLDS",
+   "HOLDS",
+   "HOLDS",
+   "HOLDS"
+  ],
+  "count": [
+   78,
+   0,
+   0,
+   0,
+   2
+  ],
+  "inertia": "FULL/FULL",
+  "late_trips": 0,
+  "law": "HYPERBOLIC",
+  "ledger": [
+   78,
+   78
+  ],
+  "mutual": "AGREE",
+  "paused": [
+   0,
+   0
+  ],
+  "reciprocity": [
+   "RECIPROCAL",
+   "RECIPROCAL"
+  ],
+  "turn": "CONTINUOUS",
+  "verdict": "PASS",
+  "work_closure": "NOT-CLOSED",
+  "wrong_calls": []
+ },
+ "R06-pause-at-turn": {
+  "bridge": [
+   "HOLDS",
+   "HOLDS",
+   "HOLDS",
+   "HOLDS"
+  ],
+  "count": [
+   78,
+   0,
+   0,
+   0,
+   2
+  ],
+  "inertia": "FULL/FULL",
+  "late_trips": 0,
+  "law": "HYPERBOLIC",
+  "ledger": [
+   51,
+   51
+  ],
+  "mutual": "AGREE",
+  "paused": [
+   14,
+   14
+  ],
+  "reciprocity": [
+   "RECIPROCAL",
+   "RECIPROCAL"
+  ],
+  "turn": "JUMP",
+  "verdict": "PASS",
+  "work_closure": "CLOSED",
+  "wrong_calls": []
+ },
+ "R07-reduced-inertia-Y": {
+  "bridge": [
+   "HOLDS",
+   "HOLDS",
+   "HOLDS",
+   "HOLDS"
+  ],
+  "count": [
+   75,
+   0,
+   0,
+   0,
+   5
+  ],
+  "inertia": "FULL/NOT-FULL",
+  "late_trips": 0,
+  "law": "HYPERBOLIC",
+  "ledger": [
+   75,
+   75
+  ],
+  "mutual": "AGREE",
+  "paused": [
+   0,
+   0
+  ],
+  "reciprocity": [
+   "RECIPROCAL",
+   "RECIPROCAL"
+  ],
+  "turn": "CONTINUOUS",
+  "verdict": "PASS",
+  "work_closure": "CLOSED",
+  "wrong_calls": []
+ },
+ "R08-quadratic-no-stretch": {
+  "bridge": [
+   "UNRESOLVED",
+   "UNRESOLVED",
+   "UNRESOLVED",
+   "UNRESOLVED"
+  ],
+  "count": [
+   78,
+   0,
+   0,
+   0,
+   2
+  ],
+  "inertia": "EQUAL",
+  "late_trips": 0,
+  "law": "QUADRATIC-LIMIT",
+  "ledger": [
+   78,
+   78
+  ],
+  "mutual": "AGREE",
+  "paused": [
+   0,
+   0
+  ],
+  "reciprocity": [
+   "RECIPROCAL",
+   "RECIPROCAL"
+  ],
+  "turn": "CONTINUOUS",
+  "verdict": "PASS",
+  "work_closure": "CLOSED",
+  "wrong_calls": []
+ },
+ "R09-late-change": {
+  "bridge": [
+   "HOLDS",
+   "HOLDS",
+   "HOLDS",
+   "HOLDS"
+  ],
+  "count": [
+   63,
+   3,
+   0,
+   0,
+   14
+  ],
+  "inertia": "FULL/FULL",
+  "late_trips": 3,
+  "law": "HYPERBOLIC",
+  "ledger": [
+   63,
+   63
+  ],
+  "mutual": "AGREE",
+  "paused": [
+   0,
+   0
+  ],
+  "reciprocity": [
+   "RECIPROCAL",
+   "RECIPROCAL"
+  ],
+  "turn": "CONTINUOUS",
+  "verdict": "PASS",
+  "work_closure": "CLOSED",
+  "wrong_calls": []
+ },
+ "R10-species-and-split-stretch": {
+  "bridge": [
+   "HOLDS",
+   "FAILS",
+   "FAILS",
+   "FAILS"
+  ],
+  "count": [
+   77,
+   0,
+   0,
+   0,
+   3
+  ],
+  "inertia": "FULL/FULL",
+  "late_trips": 0,
+  "law": "HYPERBOLIC",
+  "ledger": [
+   19,
+   19
+  ],
+  "mutual": "DISAGREE",
+  "paused": [
+   0,
+   0
+  ],
+  "reciprocity": [
+   "RECIPROCAL",
+   "NOT-RECIPROCAL"
+  ],
+  "turn": "CONTINUOUS",
+  "verdict": "PASS",
+  "work_closure": "CLOSED",
+  "wrong_calls": []
+ },
+ "R11-linear-ladder": {
+  "bridge": [
+   "FAILS",
+   "FAILS",
+   "FAILS",
+   "FAILS"
+  ],
+  "count": [
+   79,
+   0,
+   0,
+   0,
+   1
+  ],
+  "inertia": "NOT-FULL/NOT-FULL",
+  "late_trips": 0,
+  "law": "LINEAR-LIMIT",
+  "ledger": [
+   0,
+   0
+  ],
+  "mutual": "AGREE",
+  "paused": [
+   0,
+   0
+  ],
+  "reciprocity": [
+   "RECIPROCAL",
+   "RECIPROCAL"
+  ],
+  "turn": "CONTINUOUS",
+  "verdict": "PASS",
+  "work_closure": "CLOSED",
+  "wrong_calls": []
+ },
+ "R12-late-change-below-resolution": {
+  "bridge": [
+   "HOLDS",
+   "HOLDS",
+   "HOLDS",
+   "HOLDS"
+  ],
+  "count": [
+   75,
+   0,
+   0,
+   0,
+   5
+  ],
+  "inertia": "FULL/FULL",
+  "late_trips": 12,
+  "law": "HYPERBOLIC",
+  "ledger": [
+   63,
+   63
+  ],
+  "mutual": "AGREE",
+  "paused": [
+   0,
+   0
+  ],
+  "reciprocity": [
+   "RECIPROCAL",
+   "RECIPROCAL"
+  ],
+  "turn": "CONTINUOUS",
+  "verdict": "PASS",
+  "work_closure": "CLOSED",
+  "wrong_calls": []
+ },
+ "R13-small-store": {
+  "bridge": [
+   "HOLDS",
+   "HOLDS",
+   "HOLDS",
+   "HOLDS"
+  ],
+  "count": [
+   77,
+   0,
+   0,
+   0,
+   3
+  ],
+  "inertia": "FULL/FULL",
+  "late_trips": 0,
+  "law": "HYPERBOLIC",
+  "ledger": [
+   77,
+   77
+  ],
+  "mutual": "AGREE",
+  "paused": [
+   0,
+   0
+  ],
+  "reciprocity": [
+   "RECIPROCAL",
+   "RECIPROCAL"
+  ],
+  "turn": "CONTINUOUS",
+  "verdict": "PASS",
+  "work_closure": "NOT-CLOSED",
+  "wrong_calls": []
+ },
+ "R14-count-rapidity-1.01": {
+  "bridge": [
+   "FAILS",
+   "FAILS",
+   "FAILS",
+   "FAILS"
+  ],
+  "count": [
+   77,
+   0,
+   0,
+   0,
+   3
+  ],
+  "inertia": "FULL/FULL",
+  "late_trips": 0,
+  "law": "HYPERBOLIC",
+  "ledger": [
+   0,
+   0
+  ],
+  "mutual": "AGREE",
+  "paused": [
+   0,
+   0
+  ],
+  "reciprocity": [
+   "RECIPROCAL",
+   "RECIPROCAL"
+  ],
+  "turn": "CONTINUOUS",
+  "verdict": "PASS",
+  "work_closure": "CLOSED",
+  "wrong_calls": []
+ }
+}

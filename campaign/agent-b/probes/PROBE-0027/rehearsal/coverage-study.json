@@ -1,0 +1,134 @@
+{
+ "all_calls_right": 998,
+ "draws": 1000,
+ "failures": [
+  {
+   "called": {
+    "work_closure": "NOT-CLOSED"
+   },
+   "checks": {
+    "count_right": 80,
+    "count_wrong_late": 0,
+    "count_wrong_other": 0,
+    "issued": 80,
+    "largest_accepted_error": 1.3150897363090053e-05,
+    "late_trips": 0,
+    "ledger_due": 0,
+    "ledger_inside": 0,
+    "missing": 0,
+    "no_count_forecast": 0,
+    "paused_flagged": 0,
+    "paused_trips": 0
+   },
+   "hidden": {
+    "carrier": "direct",
+    "eta": {
+     "X": 0.8,
+     "Y": 1.0
+    },
+    "g": {
+     "X": 1.0,
+     "Y": 1.0
+    },
+    "g_split": 0.99,
+    "lam": 1.3,
+    "late": 0.0,
+    "late_frac": 0.0,
+    "law": "quad",
+    "loss": 0.0,
+    "m0": 12.0,
+    "miss": 0.0,
+    "pause": 0.0,
+    "pause_frac": 0.0,
+    "store": 0.0
+   },
+   "seed": 20049,
+   "verdict": "FAIL",
+   "wrong_calls": [
+    "work_closure"
+   ]
+  },
+  {
+   "called": {
+    "work_closure": "NOT-CLOSED"
+   },
+   "checks": {
+    "count_right": 76,
+    "count_wrong_late": 0,
+    "count_wrong_other": 0,
+    "issued": 80,
+    "largest_accepted_error": 1.5397592060706344e-05,
+    "late_trips": 0,
+    "ledger_due": 0,
+    "ledger_inside": 0,
+    "missing": 4,
+    "no_count_forecast": 0,
+    "paused_flagged": 0,
+    "paused_trips": 0
+   },
+   "hidden": {
+    "carrier": "direct",
+    "eta": {
+     "X": 1.0,
+     "Y": 0.5
+    },
+    "g": {
+     "X": 1.0,
+     "Y": 1.0
+    },
+    "g_split": 1.0,
+    "lam": 1.0,
+    "late": 0.0,
+    "late_frac": 0.0,
+    "law": "quad",
+    "loss": 0.0,
+    "m0": 6.0,
+    "miss": 0.05,
+    "pause": 0.0,
+    "pause_frac": 0.0,
+    "store": 0.0
+   },
+   "seed": 20608,
+   "verdict": "FAIL",
+   "wrong_calls": [
+    "work_closure"
+   ]
+  }
+ ],
+ "first_seed": 20000,
+ "forecast_checks": {
+  "count_right": 73189,
+  "count_wrong_late": 2417,
+  "count_wrong_other": 0,
+  "issued": 80000,
+  "largest_accepted_error": 5.568841909364686e-05,
+  "late_trips": 2417,
+  "ledger_due": 17397,
+  "ledger_inside": 17397,
+  "missing": 2268,
+  "no_count_forecast": 2126,
+  "paused_flagged": 3149,
+  "paused_trips": 3149
+ },
+ "passed": 998,
+ "worlds": {
+  "carrier": {
+   "direct 0.90": 87,
+   "direct 1.00": 397,
+   "direct 1.10": 73,
+   "direct 1.30": 89,
+   "medium 1.00": 89,
+   "none 1.00": 167,
+   "slow 1.00": 98
+  },
+  "law": {
+   "hyp": 697,
+   "lin": 114,
+   "quad": 189
+  },
+  "with_no_fault": 32
+ },
+ "wrong_by_call": {
+  "work_closure": 2
+ }
+}
