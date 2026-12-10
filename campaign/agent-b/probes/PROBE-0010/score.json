@@ -1,0 +1,106 @@
+{
+ "lane": "PROBE-0010",
+ "agent": "B",
+ "kind": "retrospective measurement comparison score",
+ "unit": "mg at 1 kg; Kibble balances minus XRCD",
+ "forecast_gap_mg": 0.044412385152102996,
+ "forecast_sd_mg": 0.013420727975459073,
+ "comparisons": {
+  "CCM.M-K8.2019": {
+   "kibble": {
+    "mean_mg": 0.01410483647914446,
+    "sd_mg": 0.010500948768703748,
+    "members": 4
+   },
+   "xrcd": {
+    "mean_mg": -0.01489387676693294,
+    "sd_mg": 0.011006276186111998,
+    "members": 2
+   },
+   "joule_balance": {
+    "mean_mg": -0.0117,
+    "sd_mg": 0.04552208255341577,
+    "members": 1
+   },
+   "D_mg": 0.028998713246077397,
+   "sd_mg": 0.015212101778778526,
+   "z_candidate_gap_persists": -0.7598161789665456,
+   "z_rival_one_kilogram": 1.906292349853439,
+   "with_correlation_0.5_between_xrcd_results": {
+    "sd_mg": 0.016874635040961494,
+    "z_rival_one_kilogram": 1.7184794323365165
+   },
+   "held_out": false,
+   "candidate_inside": true,
+   "rival_inside": true,
+   "rival_z_squared_minus_candidate_z_squared": 3.0566298972904247
+  },
+  "CCM.M-K8.2021": {
+   "kibble": {
+    "mean_mg": 0.012101839891463921,
+    "sd_mg": 0.009629472930813902,
+    "members": 6
+   },
+   "xrcd": {
+    "mean_mg": -0.02095340630005339,
+    "sd_mg": 0.012139626288654445,
+    "members": 2
+   },
+   "joule_balance": {
+    "mean_mg": 0.0172,
+    "sd_mg": 0.0406,
+    "members": 1
+   },
+   "D_mg": 0.03305524619151731,
+   "sd_mg": 0.015495072615301541,
+   "z_candidate_gap_persists": -0.5540310267730567,
+   "z_rival_one_kilogram": 2.1332746875206587,
+   "with_correlation_0.5_between_xrcd_results": {
+    "sd_mg": 0.01747735768135808,
+    "z_rival_one_kilogram": 1.8913182870185874
+   },
+   "held_out": true,
+   "candidate_inside": true,
+   "rival_inside": true,
+   "rival_z_squared_minus_candidate_z_squared": 4.243910513789157
+  },
+  "CCM.M-K8.2024": {
+   "kibble": {
+    "mean_mg": 0.005957596401790215,
+    "sd_mg": 0.008095456987438182,
+    "members": 6
+   },
+   "xrcd": {
+    "mean_mg": -0.006625899101075546,
+    "sd_mg": 0.010961884230288585,
+    "members": 3
+   },
+   "joule_balance": {
+    "mean_mg": -0.0215,
+    "sd_mg": 0.0293,
+    "members": 1
+   },
+   "D_mg": 0.01258349550286576,
+   "sd_mg": 0.013627154131135057,
+   "z_candidate_gap_persists": -1.6641427375927187,
+   "z_rival_one_kilogram": 0.9234133100553427,
+   "with_correlation_0.5_between_xrcd_results": {
+    "sd_mg": 0.016817517984390844,
+    "z_rival_one_kilogram": 0.7482373745367844
+   },
+   "held_out": true,
+   "candidate_inside": true,
+   "rival_inside": true,
+   "rival_z_squared_minus_candidate_z_squared": -1.9166789098952237
+  }
+ },
+ "checks": {
+  "held_out_comparisons": 2,
+  "candidate_inside_in_all": true,
+  "rival_inside_in_all": true,
+  "candidate_outside_in_all": false,
+  "rival_outside_in_all": false,
+  "sign_of_D_positive_in_all": true
+ },
+ "verdict": "UNRESOLVED: the later kilogram comparisons do not separate the 2017 gap from none"
+}

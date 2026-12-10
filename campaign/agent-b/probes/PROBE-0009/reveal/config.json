@@ -1,0 +1,36 @@
+{
+ "commissioning_seed": "e680ae5324f7417dea8cd30e82d90f1254ebc804753224b3119bc7f665b0c85d",
+ "rehearsal": null,
+ "salt": "cb04ec7dda80796ede5e58ab98f135f0754447e2f0d793ceda114f4bd07b6df2",
+ "schema": "PROBE-0009-sealed-instrument",
+ "standards_z": {
+  "analyzer_zero_rad": 0.7263139729921775,
+  "apex_scale": -0.6010508152912961,
+  "drive_frequency_scale": -0.2794422262683979,
+  "fifth_coherence": -2.0218014953252395,
+  "fifth_efficiency": 2.7516898463363524,
+  "fifth_timing_sd_s": 1.5971263343734876,
+  "fifth_zero_s": -0.8464307977848777,
+  "gradient_scale": 0.31755883251873557,
+  "second_coherence": -0.6453814391599658,
+  "second_efficiency": 0.32513457792842515,
+  "second_timing_sd_s": -0.2576810456615772,
+  "second_zero_s": 0.07298374707801893,
+  "sixth_coherence": 2.1303049777506984,
+  "sixth_efficiency": -3.4820701967510383,
+  "sixth_timing_sd_s": 0.11479662158654177,
+  "sixth_zero_s": 0.6250387667684016,
+  "spin_efficiency": 0.8471194354105922,
+  "visibility": 0.22320863500922483
+ },
+ "swap_probability": {
+  "A": 0.29125412759999997,
+  "B": 0.0815693268,
+  "C": 0.3807648642
+ },
+ "weights": {
+  "A": 0.3860286858665381,
+  "B": 0.31914658081835406,
+  "C": 0.2948247333151078
+ }
+}

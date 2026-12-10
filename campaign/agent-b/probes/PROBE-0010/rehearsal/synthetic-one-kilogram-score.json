@@ -1,0 +1,77 @@
+{
+ "lane": "PROBE-0010",
+ "agent": "B",
+ "kind": "retrospective measurement comparison score",
+ "unit": "mg at 1 kg; Kibble balances minus XRCD",
+ "forecast_gap_mg": 0.044412385152102996,
+ "forecast_sd_mg": 0.013420727975459073,
+ "comparisons": {
+  "synthetic-1": {
+   "kibble": {
+    "mean_mg": -0.0032940102164888243,
+    "sd_mg": 0.009629472930813902,
+    "members": 6
+   },
+   "xrcd": {
+    "mean_mg": 0.019113715963694607,
+    "sd_mg": 0.012139626288654445,
+    "members": 2
+   },
+   "joule_balance": {
+    "mean_mg": -0.0195,
+    "sd_mg": 0.0406,
+    "members": 1
+   },
+   "D_mg": -0.02240772618018343,
+   "sd_mg": 0.015495072615301541,
+   "z_candidate_gap_persists": -3.259660291116794,
+   "z_rival_one_kilogram": -1.4461194688468626,
+   "with_correlation_0.5_between_xrcd_results": {
+    "sd_mg": 0.01747735768135808,
+    "z_rival_one_kilogram": -1.2821003374030757
+   },
+   "held_out": true,
+   "candidate_inside": false,
+   "rival_inside": true,
+   "rival_z_squared_minus_candidate_z_squared": -8.53412369530569
+  },
+  "synthetic-2": {
+   "kibble": {
+    "mean_mg": 0.014302201196949494,
+    "sd_mg": 0.009629472930813902,
+    "members": 6
+   },
+   "xrcd": {
+    "mean_mg": 0.025065194874532834,
+    "sd_mg": 0.012139626288654445,
+    "members": 2
+   },
+   "joule_balance": {
+    "mean_mg": 0.026700000000000005,
+    "sd_mg": 0.0406,
+    "members": 1
+   },
+   "D_mg": -0.01076299367758334,
+   "sd_mg": 0.015495072615301541,
+   "z_candidate_gap_persists": -2.691599697044393,
+   "z_rival_one_kilogram": -0.6946075016747437,
+   "with_correlation_0.5_between_xrcd_results": {
+    "sd_mg": 0.01747735768135808,
+    "z_rival_one_kilogram": -0.6158249933320012
+   },
+   "held_out": true,
+   "candidate_inside": false,
+   "rival_inside": true,
+   "rival_z_squared_minus_candidate_z_squared": -6.762229347746638
+  }
+ },
+ "checks": {
+  "held_out_comparisons": 2,
+  "candidate_inside_in_all": false,
+  "rival_inside_in_all": true,
+  "candidate_outside_in_all": true,
+  "rival_outside_in_all": false,
+  "sign_of_D_positive_in_all": false
+ },
+ "verdict": "FAIL-TRANSFER: the later kilogram comparisons show one kilogram and exclude the 2017 gap"
+}

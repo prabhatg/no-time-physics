@@ -1,0 +1,164 @@
+{
+ "lane": "PROBE-0009",
+ "agent": "B",
+ "kind": "simulation score",
+ "labels": [
+  "p_late_late_late",
+  "p_early_late_late",
+  "p_late_early_late",
+  "p_early_early_late",
+  "p_late_early_early",
+  "p_early_early_early",
+  "spin_late_late_late",
+  "spin_early_late_late",
+  "spin_late_early_late",
+  "spin_early_early_late",
+  "spin_late_early_early",
+  "spin_early_early_early"
+ ],
+ "observed": [
+  0.122305,
+  0.020105,
+  0.25131,
+  0.063815,
+  0.301935,
+  0.14882,
+  -0.00978,
+  -0.000135,
+  -0.040305,
+  -0.00714,
+  -0.03802,
+  -0.02085
+ ],
+ "issued": 200000,
+ "models": {
+  "candidate": {
+   "Q": 22.386492037209752,
+   "limit_99": 26.216967305535853,
+   "inside": true,
+   "Q_frequencies": 11.45438630234044,
+   "Q_spin_given_frequencies": 10.932105734869312,
+   "marginal_z": {
+    "p_late_late_late": 2.1434803002156224,
+    "p_early_late_late": -0.0349852676170895,
+    "p_late_early_late": -0.6915048793706209,
+    "p_early_early_late": -0.6688336548083305,
+    "p_late_early_early": 0.9592687529760179,
+    "p_early_early_early": -2.333558683739132,
+    "spin_late_late_late": 0.7887129248272723,
+    "spin_early_late_late": 0.5633893378146041,
+    "spin_late_early_late": 0.17454419065413626,
+    "spin_early_early_late": 1.6908432836760545,
+    "spin_late_early_early": -0.18904982531673362,
+    "spin_early_early_early": -1.542515434739831
+   }
+  },
+  "separate_second": {
+   "Q": 5512.447128463145,
+   "limit_99": 26.216967305535853,
+   "inside": false,
+   "Q_frequencies": 5500.3368106173975,
+   "Q_spin_given_frequencies": 12.110317845747886,
+   "marginal_z": {
+    "p_late_late_late": 9.699977373840182,
+    "p_early_late_late": -17.88310746897275,
+    "p_late_early_late": 4.317375339775174,
+    "p_early_early_late": -12.039499559865583,
+    "p_late_early_early": -9.984988187718988,
+    "p_early_early_early": 16.60286512337392,
+    "spin_late_late_late": -0.8233873305733483,
+    "spin_early_late_late": 0.8021328534274246,
+    "spin_late_early_late": -1.6986779646758379,
+    "spin_early_early_late": 4.678216837860907,
+    "spin_late_early_early": 2.33103226929651,
+    "spin_early_early_early": -7.128228911628348
+   }
+  },
+  "last_two_records": {
+   "Q": 63.94590990644997,
+   "limit_99": 26.216967305535853,
+   "inside": false,
+   "Q_frequencies": 11.45438630234044,
+   "Q_spin_given_frequencies": 52.49152360410953,
+   "marginal_z": {
+    "p_late_late_late": 2.1434803002156224,
+    "p_early_late_late": -0.0349852676170895,
+    "p_late_early_late": -0.6915048793706209,
+    "p_early_early_late": -0.6688336548083305,
+    "p_late_early_early": 0.9592687529760179,
+    "p_early_early_early": -2.333558683739132,
+    "spin_late_late_late": -0.6750502623987125,
+    "spin_early_late_late": 4.452210952583702,
+    "spin_late_early_late": -1.069566333320409,
+    "spin_early_early_late": 4.463229926953915,
+    "spin_late_early_early": -0.19394240454499637,
+    "spin_early_early_early": -1.535189456680084
+   }
+  }
+ },
+ "peers": {},
+ "controls": {
+  "coil_off_x": {
+   "observed": 0.8656333333333334,
+   "forecast": 0.8638,
+   "z": 0.47720159735431983
+  },
+  "second_harmonic_x": {
+   "observed": 0.8143333333333334,
+   "forecast": 0.8101210594014902,
+   "z": 1.022462071497928
+  }
+ },
+ "conditional_spin": {
+  "late_late_late": {
+   "observed": -0.07996402436531622,
+   "particles": 24461,
+   "candidate": -0.08807253265067705,
+   "last_two_records": -0.0774822941506777
+  },
+  "early_late_late": {
+   "observed": -0.0067147475752300425,
+   "particles": 4021,
+   "candidate": -0.015679889359001862,
+   "last_two_records": -0.07814873723640609
+  },
+  "late_early_late": {
+   "observed": -0.16037961083920257,
+   "particles": 50262,
+   "candidate": -0.16030537025600242,
+   "last_two_records": -0.15343582729368122
+  },
+  "early_early_late": {
+   "observed": -0.11188592023818851,
+   "particles": 12763,
+   "candidate": -0.12643270932064582,
+   "last_two_records": -0.15328159962164098
+  },
+  "late_early_early": {
+   "observed": -0.12592114196764204,
+   "particles": 60387,
+   "candidate": -0.12594855300104696,
+   "last_two_records": -0.12592342746082832
+  },
+  "early_early_early": {
+   "observed": -0.1401021368095686,
+   "particles": 29764,
+   "candidate": -0.12582354752140532,
+   "last_two_records": -0.12587268097898976
+  }
+ },
+ "counts": {
+  "issued": 200000,
+  "all_three_read_in_a_reachable_cell": 181658,
+  "all_three_read_in_an_unreachable_cell": 841,
+  "at_least_one_pointer_missing": 17501,
+  "spin_missing": 4262
+ },
+ "checks": {
+  "K1_candidate_inside": true,
+  "K2_separate_second_return_outside": true,
+  "K3_last_two_records_outside": true,
+  "K4_coil_off_control_inside": true
+ },
+ "verdict": "PASS: three linked records predict the terminal spin; a separately read second return and the last two records alone do not"
+}
