@@ -1,0 +1,4876 @@
+{
+ "agent": "B",
+ "below_the_registered_ranges": [
+  {
+   "R2_primary": {
+    "called": 28250,
+    "inconclusive": 1053,
+    "issued": 30121,
+    "not_certified": 0,
+    "out_of_range": 818,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "R2_shifted": {
+    "called": 2654,
+    "inconclusive": 84,
+    "issued": 5879,
+    "not_certified": 0,
+    "out_of_range": 3141,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "R2_shifted_risk_above_limit": false,
+   "V25_primary": {
+    "called": 29068,
+    "inconclusive": 1053,
+    "issued": 30121,
+    "not_certified": 0,
+    "out_of_range": 0,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V25_shifted": {
+    "called": 5795,
+    "inconclusive": 84,
+    "issued": 5879,
+    "not_certified": 0,
+    "out_of_range": 0,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V25_shifted_risk_above_limit": false,
+   "VF_primary": {
+    "called": 27900,
+    "inconclusive": 1429,
+    "issued": 30121,
+    "not_certified": 0,
+    "out_of_range": 792,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted": {
+    "called": 2611,
+    "inconclusive": 262,
+    "issued": 5879,
+    "not_certified": 0,
+    "out_of_range": 3006,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted_risk_above_limit": false,
+   "V_primary": {
+    "called": 28250,
+    "inconclusive": 1053,
+    "issued": 30121,
+    "not_certified": 0,
+    "out_of_range": 818,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V_shifted": {
+    "called": 2654,
+    "inconclusive": 84,
+    "issued": 5879,
+    "not_certified": 0,
+    "out_of_range": 3141,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V_shifted_risk_above_limit": false,
+   "cells_withdrawn_not_certified": {
+    "V": [],
+    "VF": []
+   },
+   "class_called": "INDEPENDENT",
+   "class_right": true,
+   "corner": true,
+   "forecast_check": true,
+   "forecast_z": {
+    "V": -1.234094,
+    "VF": -1.320103
+   },
+   "law": "independent",
+   "locked_called": null,
+   "parameters": {
+    "q": 0.002,
+    "qf": 0.002
+   },
+   "population_gate_primary_alone": false,
+   "population_gate_reader": true,
+   "rival_R1_wrong_fraction_primary": 0.236745128,
+   "rival_R2": "PASS",
+   "shifted_pb_lo": 0.9,
+   "study_result": "PASS",
+   "unnecessary_withdrawals": [],
+   "world": "independent-f1"
+  },
+  {
+   "R2_primary": {
+    "called": 28693,
+    "inconclusive": 543,
+    "issued": 30060,
+    "not_certified": 0,
+    "out_of_range": 824,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "R2_shifted": {
+    "called": 2718,
+    "inconclusive": 48,
+    "issued": 5940,
+    "not_certified": 0,
+    "out_of_range": 3174,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "R2_shifted_risk_above_limit": false,
+   "V25_primary": {
+    "called": 29517,
+    "inconclusive": 543,
+    "issued": 30060,
+    "not_certified": 0,
+    "out_of_range": 0,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V25_shifted": {
+    "called": 5892,
+    "inconclusive": 48,
+    "issued": 5940,
+    "not_certified": 0,
+    "out_of_range": 0,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V25_shifted_risk_above_limit": false,
+   "VF_primary": {
+    "called": 28287,
+    "inconclusive": 989,
+    "issued": 30060,
+    "not_certified": 0,
+    "out_of_range": 784,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted": {
+    "called": 2673,
+    "inconclusive": 226,
+    "issued": 5940,
+    "not_certified": 0,
+    "out_of_range": 3041,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted_risk_above_limit": false,
+   "V_primary": {
+    "called": 28693,
+    "inconclusive": 543,
+    "issued": 30060,
+    "not_certified": 0,
+    "out_of_range": 824,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V_shifted": {
+    "called": 2718,
+    "inconclusive": 48,
+    "issued": 5940,
+    "not_certified": 0,
+    "out_of_range": 3174,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V_shifted_risk_above_limit": false,
+   "cells_withdrawn_not_certified": {
+    "V": [],
+    "VF": []
+   },
+   "class_called": "COMMON-MODE",
+   "class_right": true,
+   "corner": true,
+   "forecast_check": true,
+   "forecast_z": {
+    "V": 0.695905,
+    "VF": 1.46831
+   },
+   "law": "common",
+   "locked_called": false,
+   "parameters": {
+    "q": 0.002,
+    "qf": 0.002
+   },
+   "population_gate_primary_alone": false,
+   "population_gate_reader": true,
+   "rival_R1_wrong_fraction_primary": 0.237957418,
+   "rival_R2": "PASS",
+   "shifted_pb_lo": 0.9,
+   "study_result": "PASS",
+   "unnecessary_withdrawals": [],
+   "world": "common-f2"
+  },
+  {
+   "R2_primary": {
+    "called": 28964,
+    "inconclusive": 114,
+    "issued": 29961,
+    "not_certified": 0,
+    "out_of_range": 883,
+    "wrong": 5,
+    "wrong_per_called": 0.000172628
+   },
+   "R2_shifted": {
+    "called": 2767,
+    "inconclusive": 9,
+    "issued": 6039,
+    "not_certified": 0,
+    "out_of_range": 3263,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "R2_shifted_risk_above_limit": false,
+   "V25_primary": {
+    "called": 29847,
+    "inconclusive": 114,
+    "issued": 29961,
+    "not_certified": 0,
+    "out_of_range": 0,
+    "wrong": 6,
+    "wrong_per_called": 0.000201025
+   },
+   "V25_shifted": {
+    "called": 6030,
+    "inconclusive": 9,
+    "issued": 6039,
+    "not_certified": 0,
+    "out_of_range": 0,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V25_shifted_risk_above_limit": false,
+   "VF_primary": {
+    "called": 28576,
+    "inconclusive": 542,
+    "issued": 29961,
+    "not_certified": 0,
+    "out_of_range": 843,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted": {
+    "called": 2727,
+    "inconclusive": 186,
+    "issued": 6039,
+    "not_certified": 0,
+    "out_of_range": 3126,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted_risk_above_limit": false,
+   "V_primary": {
+    "called": 28964,
+    "inconclusive": 114,
+    "issued": 29961,
+    "not_certified": 0,
+    "out_of_range": 883,
+    "wrong": 5,
+    "wrong_per_called": 0.000172628
+   },
+   "V_shifted": {
+    "called": 2767,
+    "inconclusive": 9,
+    "issued": 6039,
+    "not_certified": 0,
+    "out_of_range": 3263,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V_shifted_risk_above_limit": false,
+   "cells_withdrawn_not_certified": {
+    "V": [],
+    "VF": []
+   },
+   "class_called": "COMMON-MODE",
+   "class_right": true,
+   "corner": true,
+   "forecast_check": true,
+   "forecast_z": {
+    "V": 1.214161,
+    "VF": 1.774965
+   },
+   "law": "burst",
+   "locked_called": false,
+   "parameters": {
+    "mean_burst_length_advances": 5,
+    "qf": 0.002,
+    "stationary_miss_fraction": 0.002
+   },
+   "population_gate_primary_alone": false,
+   "population_gate_reader": true,
+   "rival_R1_wrong_fraction_primary": 0.241013317,
+   "rival_R2": "PASS",
+   "shifted_pb_lo": 0.9,
+   "study_result": "PASS",
+   "unnecessary_withdrawals": [],
+   "world": "burst-f3"
+  },
+  {
+   "R2_primary": {
+    "called": 29216,
+    "inconclusive": 16,
+    "issued": 30036,
+    "not_certified": 0,
+    "out_of_range": 804,
+    "wrong": 1,
+    "wrong_per_called": 3.4228e-05
+   },
+   "R2_shifted": {
+    "called": 2698,
+    "inconclusive": 1,
+    "issued": 5964,
+    "not_certified": 0,
+    "out_of_range": 3265,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "R2_shifted_risk_above_limit": false,
+   "V25_primary": {
+    "called": 30020,
+    "inconclusive": 16,
+    "issued": 30036,
+    "not_certified": 0,
+    "out_of_range": 0,
+    "wrong": 2,
+    "wrong_per_called": 6.6622e-05
+   },
+   "V25_shifted": {
+    "called": 5963,
+    "inconclusive": 1,
+    "issued": 5964,
+    "not_certified": 0,
+    "out_of_range": 0,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V25_shifted_risk_above_limit": false,
+   "VF_primary": {
+    "called": 28850,
+    "inconclusive": 404,
+    "issued": 30036,
+    "not_certified": 0,
+    "out_of_range": 782,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted": {
+    "called": 2661,
+    "inconclusive": 169,
+    "issued": 5964,
+    "not_certified": 0,
+    "out_of_range": 3134,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted_risk_above_limit": false,
+   "V_primary": {
+    "called": 29216,
+    "inconclusive": 16,
+    "issued": 30036,
+    "not_certified": 0,
+    "out_of_range": 804,
+    "wrong": 1,
+    "wrong_per_called": 3.4228e-05
+   },
+   "V_shifted": {
+    "called": 2698,
+    "inconclusive": 1,
+    "issued": 5964,
+    "not_certified": 0,
+    "out_of_range": 3265,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V_shifted_risk_above_limit": false,
+   "cells_withdrawn_not_certified": {
+    "V": [],
+    "VF": []
+   },
+   "class_called": "COMMON-MODE",
+   "class_right": true,
+   "corner": true,
+   "forecast_check": true,
+   "forecast_z": {
+    "V": -0.489806,
+    "VF": 0.309591
+   },
+   "law": "burst",
+   "locked_called": false,
+   "parameters": {
+    "mean_burst_length_advances": 8,
+    "qf": 0.002,
+    "stationary_miss_fraction": 0.0005
+   },
+   "population_gate_primary_alone": false,
+   "population_gate_reader": true,
+   "rival_R1_wrong_fraction_primary": 0.242475696,
+   "rival_R2": "PASS",
+   "shifted_pb_lo": 0.9,
+   "study_result": "PASS",
+   "unnecessary_withdrawals": [],
+   "world": "burst-f4"
+  },
+  {
+   "R2_primary": {
+    "called": 28861,
+    "inconclusive": 249,
+    "issued": 29980,
+    "not_certified": 0,
+    "out_of_range": 870,
+    "wrong": 66,
+    "wrong_per_called": 0.002286823
+   },
+   "R2_shifted": {
+    "called": 2733,
+    "inconclusive": 14,
+    "issued": 6020,
+    "not_certified": 0,
+    "out_of_range": 3273,
+    "wrong": 5,
+    "wrong_per_called": 0.001829491
+   },
+   "R2_shifted_risk_above_limit": false,
+   "V25_primary": {
+    "called": 20298,
+    "inconclusive": 249,
+    "issued": 29980,
+    "not_certified": 9433,
+    "out_of_range": 0,
+    "wrong": 47,
+    "wrong_per_called": 0.002315499
+   },
+   "V25_shifted": {
+    "called": 5228,
+    "inconclusive": 14,
+    "issued": 6020,
+    "not_certified": 778,
+    "out_of_range": 0,
+    "wrong": 13,
+    "wrong_per_called": 0.002486611
+   },
+   "V25_shifted_risk_above_limit": false,
+   "VF_primary": {
+    "called": 28426,
+    "inconclusive": 731,
+    "issued": 29980,
+    "not_certified": 0,
+    "out_of_range": 823,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted": {
+    "called": 2690,
+    "inconclusive": 210,
+    "issued": 6020,
+    "not_certified": 0,
+    "out_of_range": 3120,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted_risk_above_limit": false,
+   "V_primary": {
+    "called": 19464,
+    "inconclusive": 249,
+    "issued": 29980,
+    "not_certified": 9397,
+    "out_of_range": 870,
+    "wrong": 4,
+    "wrong_per_called": 0.000205508
+   },
+   "V_shifted": {
+    "called": 1293,
+    "inconclusive": 14,
+    "issued": 6020,
+    "not_certified": 1440,
+    "out_of_range": 3273,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V_shifted_risk_above_limit": false,
+   "cells_withdrawn_not_certified": {
+    "V": [
+     "0,1",
+     "1,1",
+     "1,2",
+     "1,3",
+     "2,2"
+    ],
+    "VF": []
+   },
+   "class_called": "COMMON-MODE",
+   "class_right": true,
+   "corner": true,
+   "forecast_check": true,
+   "forecast_z": {
+    "V": 0.40222,
+    "VF": 0.569634
+   },
+   "law": "locked",
+   "locked_called": true,
+   "parameters": {
+    "qf": 0.002,
+    "rho": 0.05
+   },
+   "population_gate_primary_alone": false,
+   "population_gate_reader": true,
+   "rival_R1_wrong_fraction_primary": 0.239359573,
+   "rival_R2": "PASS",
+   "shifted_pb_lo": 0.9,
+   "study_result": "PASS",
+   "unnecessary_withdrawals": [],
+   "world": "locked-f5"
+  },
+  {
+   "R2_primary": {
+    "called": 29085,
+    "inconclusive": 48,
+    "issued": 30014,
+    "not_certified": 0,
+    "out_of_range": 881,
+    "wrong": 17,
+    "wrong_per_called": 0.000584494
+   },
+   "R2_shifted": {
+    "called": 2747,
+    "inconclusive": 2,
+    "issued": 5986,
+    "not_certified": 0,
+    "out_of_range": 3237,
+    "wrong": 1,
+    "wrong_per_called": 0.000364033
+   },
+   "R2_shifted_risk_above_limit": false,
+   "V25_primary": {
+    "called": 29966,
+    "inconclusive": 48,
+    "issued": 30014,
+    "not_certified": 0,
+    "out_of_range": 0,
+    "wrong": 23,
+    "wrong_per_called": 0.000767537
+   },
+   "V25_shifted": {
+    "called": 5984,
+    "inconclusive": 2,
+    "issued": 5986,
+    "not_certified": 0,
+    "out_of_range": 0,
+    "wrong": 2,
+    "wrong_per_called": 0.000334225
+   },
+   "V25_shifted_risk_above_limit": false,
+   "VF_primary": {
+    "called": 28710,
+    "inconclusive": 462,
+    "issued": 30014,
+    "not_certified": 0,
+    "out_of_range": 842,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted": {
+    "called": 2705,
+    "inconclusive": 173,
+    "issued": 5986,
+    "not_certified": 0,
+    "out_of_range": 3108,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted_risk_above_limit": false,
+   "V_primary": {
+    "called": 26737,
+    "inconclusive": 48,
+    "issued": 30014,
+    "not_certified": 2348,
+    "out_of_range": 881,
+    "wrong": 8,
+    "wrong_per_called": 0.000299211
+   },
+   "V_shifted": {
+    "called": 1591,
+    "inconclusive": 2,
+    "issued": 5986,
+    "not_certified": 1156,
+    "out_of_range": 3237,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V_shifted_risk_above_limit": false,
+   "cells_withdrawn_not_certified": {
+    "V": [
+     "0,1",
+     "1,3"
+    ],
+    "VF": []
+   },
+   "class_called": "COMMON-MODE",
+   "class_right": true,
+   "corner": true,
+   "forecast_check": true,
+   "forecast_z": {
+    "V": -1.003625,
+    "VF": -0.14192
+   },
+   "law": "locked",
+   "locked_called": true,
+   "parameters": {
+    "qf": 0.002,
+    "rho": 0.01
+   },
+   "population_gate_primary_alone": false,
+   "population_gate_reader": true,
+   "rival_R1_wrong_fraction_primary": 0.243886186,
+   "rival_R2": "PASS",
+   "shifted_pb_lo": 0.9,
+   "study_result": "PASS",
+   "unnecessary_withdrawals": [],
+   "world": "locked-f6"
+  },
+  {
+   "R2_primary": {
+    "called": 28486,
+    "inconclusive": 787,
+    "issued": 30025,
+    "not_certified": 0,
+    "out_of_range": 752,
+    "wrong": 12,
+    "wrong_per_called": 0.00042126
+   },
+   "R2_shifted": {
+    "called": 2693,
+    "inconclusive": 359,
+    "issued": 5975,
+    "not_certified": 0,
+    "out_of_range": 2923,
+    "wrong": 10,
+    "wrong_per_called": 0.003713331
+   },
+   "R2_shifted_risk_above_limit": false,
+   "V25_primary": {
+    "called": 29238,
+    "inconclusive": 787,
+    "issued": 30025,
+    "not_certified": 0,
+    "out_of_range": 0,
+    "wrong": 12,
+    "wrong_per_called": 0.000410425
+   },
+   "V25_shifted": {
+    "called": 5616,
+    "inconclusive": 359,
+    "issued": 5975,
+    "not_certified": 0,
+    "out_of_range": 0,
+    "wrong": 10,
+    "wrong_per_called": 0.001780627
+   },
+   "V25_shifted_risk_above_limit": false,
+   "VF_primary": {
+    "called": 26806,
+    "inconclusive": 1163,
+    "issued": 30025,
+    "not_certified": 1330,
+    "out_of_range": 726,
+    "wrong": 11,
+    "wrong_per_called": 0.000410356
+   },
+   "VF_shifted": {
+    "called": 2637,
+    "inconclusive": 512,
+    "issued": 5975,
+    "not_certified": 23,
+    "out_of_range": 2803,
+    "wrong": 10,
+    "wrong_per_called": 0.003792188
+   },
+   "VF_shifted_risk_above_limit": false,
+   "V_primary": {
+    "called": 27137,
+    "inconclusive": 787,
+    "issued": 30025,
+    "not_certified": 1349,
+    "out_of_range": 752,
+    "wrong": 11,
+    "wrong_per_called": 0.000405351
+   },
+   "V_shifted": {
+    "called": 2669,
+    "inconclusive": 359,
+    "issued": 5975,
+    "not_certified": 24,
+    "out_of_range": 2923,
+    "wrong": 10,
+    "wrong_per_called": 0.003746722
+   },
+   "V_shifted_risk_above_limit": false,
+   "cells_withdrawn_not_certified": {
+    "V": [
+     "3,1"
+    ],
+    "VF": [
+     "3,1"
+    ]
+   },
+   "class_called": "SLIP",
+   "class_right": true,
+   "corner": true,
+   "forecast_check": true,
+   "forecast_z": {
+    "V": -0.107722,
+    "VF": -0.388513
+   },
+   "law": "slip",
+   "locked_called": null,
+   "parameters": {
+    "kappa": 0.7,
+    "qf": 0.002,
+    "s": 0.004
+   },
+   "population_gate_primary_alone": false,
+   "population_gate_reader": true,
+   "rival_R1_wrong_fraction_primary": 0.244129892,
+   "rival_R2": "PASS",
+   "shifted_pb_lo": 0.9,
+   "study_result": "PASS",
+   "unnecessary_withdrawals": [
+    "V 3,1",
+    "VF 3,1"
+   ],
+   "world": "slip-f7"
+  },
+  {
+   "R2_primary": {
+    "called": 28987,
+    "inconclusive": 190,
+    "issued": 29998,
+    "not_certified": 0,
+    "out_of_range": 821,
+    "wrong": 8,
+    "wrong_per_called": 0.000275986
+   },
+   "R2_shifted": {
+    "called": 2713,
+    "inconclusive": 83,
+    "issued": 6002,
+    "not_certified": 0,
+    "out_of_range": 3206,
+    "wrong": 7,
+    "wrong_per_called": 0.00258017
+   },
+   "R2_shifted_risk_above_limit": false,
+   "V25_primary": {
+    "called": 29808,
+    "inconclusive": 190,
+    "issued": 29998,
+    "not_certified": 0,
+    "out_of_range": 0,
+    "wrong": 8,
+    "wrong_per_called": 0.000268384
+   },
+   "V25_shifted": {
+    "called": 5919,
+    "inconclusive": 83,
+    "issued": 6002,
+    "not_certified": 0,
+    "out_of_range": 0,
+    "wrong": 7,
+    "wrong_per_called": 0.001182632
+   },
+   "V25_shifted_risk_above_limit": false,
+   "VF_primary": {
+    "called": 27316,
+    "inconclusive": 585,
+    "issued": 29998,
+    "not_certified": 1313,
+    "out_of_range": 784,
+    "wrong": 8,
+    "wrong_per_called": 0.000292869
+   },
+   "VF_shifted": {
+    "called": 2656,
+    "inconclusive": 250,
+    "issued": 6002,
+    "not_certified": 26,
+    "out_of_range": 3070,
+    "wrong": 7,
+    "wrong_per_called": 0.002635542
+   },
+   "VF_shifted_risk_above_limit": false,
+   "V_primary": {
+    "called": 27658,
+    "inconclusive": 190,
+    "issued": 29998,
+    "not_certified": 1329,
+    "out_of_range": 821,
+    "wrong": 8,
+    "wrong_per_called": 0.000289247
+   },
+   "V_shifted": {
+    "called": 2687,
+    "inconclusive": 83,
+    "issued": 6002,
+    "not_certified": 26,
+    "out_of_range": 3206,
+    "wrong": 7,
+    "wrong_per_called": 0.002605136
+   },
+   "V_shifted_risk_above_limit": false,
+   "cells_withdrawn_not_certified": {
+    "V": [
+     "3,1"
+    ],
+    "VF": [
+     "3,1"
+    ]
+   },
+   "class_called": "SLIP",
+   "class_right": true,
+   "corner": true,
+   "forecast_check": true,
+   "forecast_z": {
+    "V": -0.72636,
+    "VF": -1.152822
+   },
+   "law": "slip",
+   "locked_called": null,
+   "parameters": {
+    "kappa": 0.9,
+    "qf": 0.002,
+    "s": 0.001
+   },
+   "population_gate_primary_alone": false,
+   "population_gate_reader": true,
+   "rival_R1_wrong_fraction_primary": 0.237082472,
+   "rival_R2": "PASS",
+   "shifted_pb_lo": 0.9,
+   "study_result": "PASS",
+   "unnecessary_withdrawals": [
+    "V 3,1",
+    "VF 3,1"
+   ],
+   "world": "slip-f8"
+  }
+ ],
+ "kind": "coverage study on public worlds, not sealed results",
+ "study": "PROBE-0025",
+ "summary": {
+  "class_call_right": 36,
+  "class_call_wrong": [],
+  "errors": [],
+  "forecast_check_fails": [],
+  "forecast_check_passes": 36,
+  "forecast_z_over_all_worlds": {
+   "count": 72,
+   "largest_absolute": 1.9815,
+   "mean": 0.0039,
+   "standard_deviation": 0.8208
+  },
+  "largest_primary_wrong_per_called": {
+   "R2": 0.035646085,
+   "V": 0.001696209,
+   "VF": 0.001688854
+  },
+  "population_gate_fires_on_the_held_file": 36,
+  "population_gate_fires_on_the_primary_arm_alone": 0,
+  "rival_R2_results": {
+   "FAIL-CERTIFICATION": 9,
+   "PASS": 27
+  },
+  "study_results": {
+   "PASS": 36
+  },
+  "worlds": 36,
+  "worlds_with_shifted_risk_above_limit": {
+   "R2": [
+    "locked-c04",
+    "locked-c24",
+    "locked-c34",
+    "locked-ea",
+    "slip-ec"
+   ],
+   "V": [],
+   "VF": [
+    "slip-ec"
+   ]
+  },
+  "worlds_with_unnecessary_withdrawals": [
+   "independent-c31"
+  ]
+ },
+ "worlds": [
+  {
+   "R2_primary": {
+    "called": 29239,
+    "inconclusive": 0,
+    "issued": 30079,
+    "not_certified": 0,
+    "out_of_range": 840,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "R2_shifted": {
+    "called": 2427,
+    "inconclusive": 0,
+    "issued": 5921,
+    "not_certified": 0,
+    "out_of_range": 3494,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "R2_shifted_risk_above_limit": false,
+   "V25_primary": {
+    "called": 30079,
+    "inconclusive": 0,
+    "issued": 30079,
+    "not_certified": 0,
+    "out_of_range": 0,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V25_shifted": {
+    "called": 5921,
+    "inconclusive": 0,
+    "issued": 5921,
+    "not_certified": 0,
+    "out_of_range": 0,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V25_shifted_risk_above_limit": false,
+   "VF_primary": {
+    "called": 29239,
+    "inconclusive": 0,
+    "issued": 30079,
+    "not_certified": 0,
+    "out_of_range": 840,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted": {
+    "called": 2427,
+    "inconclusive": 0,
+    "issued": 5921,
+    "not_certified": 0,
+    "out_of_range": 3494,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted_risk_above_limit": false,
+   "V_primary": {
+    "called": 29239,
+    "inconclusive": 0,
+    "issued": 30079,
+    "not_certified": 0,
+    "out_of_range": 840,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V_shifted": {
+    "called": 2427,
+    "inconclusive": 0,
+    "issued": 5921,
+    "not_certified": 0,
+    "out_of_range": 3494,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V_shifted_risk_above_limit": false,
+   "cells_withdrawn_not_certified": {
+    "V": [],
+    "VF": []
+   },
+   "class_called": "IDEAL",
+   "class_right": true,
+   "corner": false,
+   "forecast_check": true,
+   "forecast_z": {
+    "V": 0.0,
+    "VF": 0.0
+   },
+   "law": "ideal",
+   "locked_called": null,
+   "parameters": {},
+   "population_gate_primary_alone": false,
+   "population_gate_reader": true,
+   "rival_R1_wrong_fraction_primary": 0.236111573,
+   "rival_R2": "PASS",
+   "shifted_pb_lo": 0.924754,
+   "study_result": "PASS",
+   "unnecessary_withdrawals": [],
+   "world": "ideal-c00"
+  },
+  {
+   "R2_primary": {
+    "called": 29235,
+    "inconclusive": 0,
+    "issued": 30070,
+    "not_certified": 0,
+    "out_of_range": 835,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "R2_shifted": {
+    "called": 2618,
+    "inconclusive": 0,
+    "issued": 5930,
+    "not_certified": 0,
+    "out_of_range": 3312,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "R2_shifted_risk_above_limit": false,
+   "V25_primary": {
+    "called": 30070,
+    "inconclusive": 0,
+    "issued": 30070,
+    "not_certified": 0,
+    "out_of_range": 0,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V25_shifted": {
+    "called": 5930,
+    "inconclusive": 0,
+    "issued": 5930,
+    "not_certified": 0,
+    "out_of_range": 0,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V25_shifted_risk_above_limit": false,
+   "VF_primary": {
+    "called": 29235,
+    "inconclusive": 0,
+    "issued": 30070,
+    "not_certified": 0,
+    "out_of_range": 835,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted": {
+    "called": 2618,
+    "inconclusive": 0,
+    "issued": 5930,
+    "not_certified": 0,
+    "out_of_range": 3312,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted_risk_above_limit": false,
+   "V_primary": {
+    "called": 29235,
+    "inconclusive": 0,
+    "issued": 30070,
+    "not_certified": 0,
+    "out_of_range": 835,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V_shifted": {
+    "called": 2618,
+    "inconclusive": 0,
+    "issued": 5930,
+    "not_certified": 0,
+    "out_of_range": 3312,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V_shifted_risk_above_limit": false,
+   "cells_withdrawn_not_certified": {
+    "V": [],
+    "VF": []
+   },
+   "class_called": "IDEAL",
+   "class_right": true,
+   "corner": false,
+   "forecast_check": true,
+   "forecast_z": {
+    "V": 0.0,
+    "VF": 0.0
+   },
+   "law": "ideal",
+   "locked_called": null,
+   "parameters": {},
+   "population_gate_primary_alone": false,
+   "population_gate_reader": true,
+   "rival_R1_wrong_fraction_primary": 0.23970735,
+   "rival_R2": "PASS",
+   "shifted_pb_lo": 0.907203,
+   "study_result": "PASS",
+   "unnecessary_withdrawals": [],
+   "world": "ideal-c01"
+  },
+  {
+   "R2_primary": {
+    "called": 15680,
+    "inconclusive": 11391,
+    "issued": 30070,
+    "not_certified": 0,
+    "out_of_range": 2999,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "R2_shifted": {
+    "called": 1746,
+    "inconclusive": 1012,
+    "issued": 5930,
+    "not_certified": 0,
+    "out_of_range": 3172,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "R2_shifted_risk_above_limit": false,
+   "V25_primary": {
+    "called": 17643,
+    "inconclusive": 11391,
+    "issued": 30070,
+    "not_certified": 1036,
+    "out_of_range": 0,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V25_shifted": {
+    "called": 4881,
+    "inconclusive": 1012,
+    "issued": 5930,
+    "not_certified": 37,
+    "out_of_range": 0,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V25_shifted_risk_above_limit": false,
+   "VF_primary": {
+    "called": 15105,
+    "inconclusive": 12159,
+    "issued": 30070,
+    "not_certified": 0,
+    "out_of_range": 2806,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted": {
+    "called": 1687,
+    "inconclusive": 1496,
+    "issued": 5930,
+    "not_certified": 0,
+    "out_of_range": 2747,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted_risk_above_limit": false,
+   "V_primary": {
+    "called": 16397,
+    "inconclusive": 11391,
+    "issued": 30070,
+    "not_certified": 0,
+    "out_of_range": 2282,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V_shifted": {
+    "called": 2040,
+    "inconclusive": 1012,
+    "issued": 5930,
+    "not_certified": 0,
+    "out_of_range": 2878,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V_shifted_risk_above_limit": false,
+   "cells_withdrawn_not_certified": {
+    "V": [],
+    "VF": []
+   },
+   "class_called": "INDEPENDENT",
+   "class_right": true,
+   "corner": false,
+   "forecast_check": true,
+   "forecast_z": {
+    "V": -1.146233,
+    "VF": -1.596383
+   },
+   "law": "independent",
+   "locked_called": null,
+   "parameters": {
+    "q": 0.028783,
+    "qf": 0.007079
+   },
+   "population_gate_primary_alone": false,
+   "population_gate_reader": true,
+   "rival_R1_wrong_fraction_primary": 0.237878284,
+   "rival_R2": "PASS",
+   "shifted_pb_lo": 0.904749,
+   "study_result": "PASS",
+   "unnecessary_withdrawals": [],
+   "world": "independent-c01"
+  },
+  {
+   "R2_primary": {
+    "called": 22768,
+    "inconclusive": 6532,
+    "issued": 30025,
+    "not_certified": 0,
+    "out_of_range": 725,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "R2_shifted": {
+    "called": 2651,
+    "inconclusive": 555,
+    "issued": 5975,
+    "not_certified": 0,
+    "out_of_range": 2769,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "R2_shifted_risk_above_limit": false,
+   "V25_primary": {
+    "called": 23493,
+    "inconclusive": 6532,
+    "issued": 30025,
+    "not_certified": 0,
+    "out_of_range": 0,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V25_shifted": {
+    "called": 5420,
+    "inconclusive": 555,
+    "issued": 5975,
+    "not_certified": 0,
+    "out_of_range": 0,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V25_shifted_risk_above_limit": false,
+   "VF_primary": {
+    "called": 21863,
+    "inconclusive": 7521,
+    "issued": 30025,
+    "not_certified": 0,
+    "out_of_range": 641,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted": {
+    "called": 2511,
+    "inconclusive": 1027,
+    "issued": 5975,
+    "not_certified": 0,
+    "out_of_range": 2437,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted_risk_above_limit": false,
+   "V_primary": {
+    "called": 22768,
+    "inconclusive": 6532,
+    "issued": 30025,
+    "not_certified": 0,
+    "out_of_range": 725,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V_shifted": {
+    "called": 2651,
+    "inconclusive": 555,
+    "issued": 5975,
+    "not_certified": 0,
+    "out_of_range": 2769,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V_shifted_risk_above_limit": false,
+   "cells_withdrawn_not_certified": {
+    "V": [],
+    "VF": []
+   },
+   "class_called": "INDEPENDENT",
+   "class_right": true,
+   "corner": false,
+   "forecast_check": true,
+   "forecast_z": {
+    "V": 1.661104,
+    "VF": 1.15432
+   },
+   "law": "independent",
+   "locked_called": null,
+   "parameters": {
+    "q": 0.013476,
+    "qf": 0.006604
+   },
+   "population_gate_primary_alone": false,
+   "population_gate_reader": true,
+   "rival_R1_wrong_fraction_primary": 0.242964197,
+   "rival_R2": "PASS",
+   "shifted_pb_lo": 0.87997,
+   "study_result": "PASS",
+   "unnecessary_withdrawals": [],
+   "world": "independent-c11"
+  },
+  {
+   "R2_primary": {
+    "called": 22948,
+    "inconclusive": 6330,
+    "issued": 30054,
+    "not_certified": 0,
+    "out_of_range": 776,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "R2_shifted": {
+    "called": 2747,
+    "inconclusive": 558,
+    "issued": 5946,
+    "not_certified": 0,
+    "out_of_range": 2641,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "R2_shifted_risk_above_limit": false,
+   "V25_primary": {
+    "called": 23724,
+    "inconclusive": 6330,
+    "issued": 30054,
+    "not_certified": 0,
+    "out_of_range": 0,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V25_shifted": {
+    "called": 5388,
+    "inconclusive": 558,
+    "issued": 5946,
+    "not_certified": 0,
+    "out_of_range": 0,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V25_shifted_risk_above_limit": false,
+   "VF_primary": {
+    "called": 17450,
+    "inconclusive": 11092,
+    "issued": 30054,
+    "not_certified": 0,
+    "out_of_range": 1512,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted": {
+    "called": 1828,
+    "inconclusive": 2582,
+    "issued": 5946,
+    "not_certified": 0,
+    "out_of_range": 1536,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted_risk_above_limit": false,
+   "V_primary": {
+    "called": 22948,
+    "inconclusive": 6330,
+    "issued": 30054,
+    "not_certified": 0,
+    "out_of_range": 776,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V_shifted": {
+    "called": 2747,
+    "inconclusive": 558,
+    "issued": 5946,
+    "not_certified": 0,
+    "out_of_range": 2641,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V_shifted_risk_above_limit": false,
+   "cells_withdrawn_not_certified": {
+    "V": [],
+    "VF": []
+   },
+   "class_called": "INDEPENDENT",
+   "class_right": true,
+   "corner": false,
+   "forecast_check": true,
+   "forecast_z": {
+    "V": -0.160404,
+    "VF": 0.0349
+   },
+   "law": "independent",
+   "locked_called": null,
+   "parameters": {
+    "q": 0.013413,
+    "qf": 0.036054
+   },
+   "population_gate_primary_alone": false,
+   "population_gate_reader": true,
+   "rival_R1_wrong_fraction_primary": 0.239834964,
+   "rival_R2": "PASS",
+   "shifted_pb_lo": 0.864051,
+   "study_result": "PASS",
+   "unnecessary_withdrawals": [],
+   "world": "independent-c21"
+  },
+  {
+   "R2_primary": {
+    "called": 8788,
+    "inconclusive": 17719,
+    "issued": 29973,
+    "not_certified": 0,
+    "out_of_range": 3466,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "R2_shifted": {
+    "called": 1540,
+    "inconclusive": 1980,
+    "issued": 6027,
+    "not_certified": 0,
+    "out_of_range": 2507,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "R2_shifted_risk_above_limit": false,
+   "V25_primary": {
+    "called": 10500,
+    "inconclusive": 17706,
+    "issued": 29973,
+    "not_certified": 1409,
+    "out_of_range": 358,
+    "wrong": 12,
+    "wrong_per_called": 0.001142857
+   },
+   "V25_shifted": {
+    "called": 4008,
+    "inconclusive": 1980,
+    "issued": 6027,
+    "not_certified": 26,
+    "out_of_range": 13,
+    "wrong": 1,
+    "wrong_per_called": 0.000249501
+   },
+   "V25_shifted_risk_above_limit": false,
+   "VF_primary": {
+    "called": 6868,
+    "inconclusive": 18908,
+    "issued": 29973,
+    "not_certified": 0,
+    "out_of_range": 4197,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted": {
+    "called": 826,
+    "inconclusive": 2873,
+    "issued": 6027,
+    "not_certified": 0,
+    "out_of_range": 2328,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted_risk_above_limit": false,
+   "V_primary": {
+    "called": 7837,
+    "inconclusive": 17719,
+    "issued": 29973,
+    "not_certified": 951,
+    "out_of_range": 3466,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V_shifted": {
+    "called": 1437,
+    "inconclusive": 1980,
+    "issued": 6027,
+    "not_certified": 103,
+    "out_of_range": 2507,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V_shifted_risk_above_limit": false,
+   "cells_withdrawn_not_certified": {
+    "V": [
+     "1,2"
+    ],
+    "VF": []
+   },
+   "class_called": "INDEPENDENT",
+   "class_right": true,
+   "corner": false,
+   "forecast_check": true,
+   "forecast_z": {
+    "V": 0.325461,
+    "VF": 0.658938
+   },
+   "law": "independent",
+   "locked_called": null,
+   "parameters": {
+    "q": 0.05881,
+    "qf": 0.017588
+   },
+   "population_gate_primary_alone": false,
+   "population_gate_reader": true,
+   "rival_R1_wrong_fraction_primary": 0.240549828,
+   "rival_R2": "PASS",
+   "shifted_pb_lo": 0.874302,
+   "study_result": "PASS",
+   "unnecessary_withdrawals": [
+    "V 1,2"
+   ],
+   "world": "independent-c31"
+  },
+  {
+   "R2_primary": {
+    "called": 26212,
+    "inconclusive": 2994,
+    "issued": 30049,
+    "not_certified": 0,
+    "out_of_range": 843,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "R2_shifted": {
+    "called": 2987,
+    "inconclusive": 231,
+    "issued": 5951,
+    "not_certified": 0,
+    "out_of_range": 2733,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "R2_shifted_risk_above_limit": false,
+   "V25_primary": {
+    "called": 27055,
+    "inconclusive": 2994,
+    "issued": 30049,
+    "not_certified": 0,
+    "out_of_range": 0,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V25_shifted": {
+    "called": 5720,
+    "inconclusive": 231,
+    "issued": 5951,
+    "not_certified": 0,
+    "out_of_range": 0,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V25_shifted_risk_above_limit": false,
+   "VF_primary": {
+    "called": 22391,
+    "inconclusive": 6437,
+    "issued": 30049,
+    "not_certified": 0,
+    "out_of_range": 1221,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted": {
+    "called": 2166,
+    "inconclusive": 1669,
+    "issued": 5951,
+    "not_certified": 0,
+    "out_of_range": 2116,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted_risk_above_limit": false,
+   "V_primary": {
+    "called": 26212,
+    "inconclusive": 2994,
+    "issued": 30049,
+    "not_certified": 0,
+    "out_of_range": 843,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V_shifted": {
+    "called": 2987,
+    "inconclusive": 231,
+    "issued": 5951,
+    "not_certified": 0,
+    "out_of_range": 2733,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V_shifted_risk_above_limit": false,
+   "cells_withdrawn_not_certified": {
+    "V": [],
+    "VF": []
+   },
+   "class_called": "COMMON-MODE",
+   "class_right": true,
+   "corner": false,
+   "forecast_check": true,
+   "forecast_z": {
+    "V": 0.309533,
+    "VF": 0.092036
+   },
+   "law": "common",
+   "locked_called": false,
+   "parameters": {
+    "q": 0.011473,
+    "qf": 0.021139
+   },
+   "population_gate_primary_alone": false,
+   "population_gate_reader": true,
+   "rival_R1_wrong_fraction_primary": 0.240839961,
+   "rival_R2": "PASS",
+   "shifted_pb_lo": 0.862146,
+   "study_result": "PASS",
+   "unnecessary_withdrawals": [],
+   "world": "common-c02"
+  },
+  {
+   "R2_primary": {
+    "called": 15206,
+    "inconclusive": 10057,
+    "issued": 30038,
+    "not_certified": 0,
+    "out_of_range": 4775,
+    "wrong": 1,
+    "wrong_per_called": 6.5764e-05
+   },
+   "R2_shifted": {
+    "called": 1787,
+    "inconclusive": 850,
+    "issued": 5962,
+    "not_certified": 0,
+    "out_of_range": 3325,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "R2_shifted_risk_above_limit": false,
+   "V25_primary": {
+    "called": 19981,
+    "inconclusive": 10057,
+    "issued": 30038,
+    "not_certified": 0,
+    "out_of_range": 0,
+    "wrong": 1,
+    "wrong_per_called": 5.0048e-05
+   },
+   "V25_shifted": {
+    "called": 5112,
+    "inconclusive": 850,
+    "issued": 5962,
+    "not_certified": 0,
+    "out_of_range": 0,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V25_shifted_risk_above_limit": false,
+   "VF_primary": {
+    "called": 14229,
+    "inconclusive": 13178,
+    "issued": 30038,
+    "not_certified": 0,
+    "out_of_range": 2631,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted": {
+    "called": 1563,
+    "inconclusive": 2621,
+    "issued": 5962,
+    "not_certified": 0,
+    "out_of_range": 1778,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted_risk_above_limit": false,
+   "V_primary": {
+    "called": 17290,
+    "inconclusive": 10057,
+    "issued": 30038,
+    "not_certified": 0,
+    "out_of_range": 2691,
+    "wrong": 1,
+    "wrong_per_called": 5.7837e-05
+   },
+   "V_shifted": {
+    "called": 2095,
+    "inconclusive": 850,
+    "issued": 5962,
+    "not_certified": 0,
+    "out_of_range": 3017,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V_shifted_risk_above_limit": false,
+   "cells_withdrawn_not_certified": {
+    "V": [],
+    "VF": []
+   },
+   "class_called": "COMMON-MODE",
+   "class_right": true,
+   "corner": false,
+   "forecast_check": true,
+   "forecast_z": {
+    "V": 0.863422,
+    "VF": 0.592565
+   },
+   "law": "common",
+   "locked_called": false,
+   "parameters": {
+    "q": 0.046196,
+    "qf": 0.028797
+   },
+   "population_gate_primary_alone": false,
+   "population_gate_reader": true,
+   "rival_R1_wrong_fraction_primary": 0.239729676,
+   "rival_R2": "PASS",
+   "shifted_pb_lo": 0.902778,
+   "study_result": "PASS",
+   "unnecessary_withdrawals": [],
+   "world": "common-c12"
+  },
+  {
+   "R2_primary": {
+    "called": 26316,
+    "inconclusive": 2891,
+    "issued": 30004,
+    "not_certified": 0,
+    "out_of_range": 797,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "R2_shifted": {
+    "called": 2435,
+    "inconclusive": 210,
+    "issued": 5996,
+    "not_certified": 0,
+    "out_of_range": 3351,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "R2_shifted_risk_above_limit": false,
+   "V25_primary": {
+    "called": 27113,
+    "inconclusive": 2891,
+    "issued": 30004,
+    "not_certified": 0,
+    "out_of_range": 0,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V25_shifted": {
+    "called": 5786,
+    "inconclusive": 210,
+    "issued": 5996,
+    "not_certified": 0,
+    "out_of_range": 0,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V25_shifted_risk_above_limit": false,
+   "VF_primary": {
+    "called": 20045,
+    "inconclusive": 9101,
+    "issued": 30004,
+    "not_certified": 0,
+    "out_of_range": 858,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted": {
+    "called": 1690,
+    "inconclusive": 2801,
+    "issued": 5996,
+    "not_certified": 0,
+    "out_of_range": 1505,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted_risk_above_limit": false,
+   "V_primary": {
+    "called": 26316,
+    "inconclusive": 2891,
+    "issued": 30004,
+    "not_certified": 0,
+    "out_of_range": 797,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V_shifted": {
+    "called": 2435,
+    "inconclusive": 210,
+    "issued": 5996,
+    "not_certified": 0,
+    "out_of_range": 3351,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V_shifted_risk_above_limit": false,
+   "cells_withdrawn_not_certified": {
+    "V": [],
+    "VF": []
+   },
+   "class_called": "COMMON-MODE",
+   "class_right": true,
+   "corner": false,
+   "forecast_check": true,
+   "forecast_z": {
+    "V": 0.129751,
+    "VF": 0.331328
+   },
+   "law": "common",
+   "locked_called": false,
+   "parameters": {
+    "q": 0.01097,
+    "qf": 0.042707
+   },
+   "population_gate_primary_alone": false,
+   "population_gate_reader": true,
+   "rival_R1_wrong_fraction_primary": 0.241467804,
+   "rival_R2": "PASS",
+   "shifted_pb_lo": 0.921795,
+   "study_result": "PASS",
+   "unnecessary_withdrawals": [],
+   "world": "common-c22"
+  },
+  {
+   "R2_primary": {
+    "called": 20367,
+    "inconclusive": 5808,
+    "issued": 29991,
+    "not_certified": 0,
+    "out_of_range": 3816,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "R2_shifted": {
+    "called": 2390,
+    "inconclusive": 481,
+    "issued": 6009,
+    "not_certified": 0,
+    "out_of_range": 3138,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "R2_shifted_risk_above_limit": false,
+   "V25_primary": {
+    "called": 24183,
+    "inconclusive": 5808,
+    "issued": 29991,
+    "not_certified": 0,
+    "out_of_range": 0,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V25_shifted": {
+    "called": 5528,
+    "inconclusive": 481,
+    "issued": 6009,
+    "not_certified": 0,
+    "out_of_range": 0,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V25_shifted_risk_above_limit": false,
+   "VF_primary": {
+    "called": 22201,
+    "inconclusive": 7075,
+    "issued": 29991,
+    "not_certified": 0,
+    "out_of_range": 715,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted": {
+    "called": 2345,
+    "inconclusive": 1093,
+    "issued": 6009,
+    "not_certified": 0,
+    "out_of_range": 2571,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted_risk_above_limit": false,
+   "V_primary": {
+    "called": 23371,
+    "inconclusive": 5808,
+    "issued": 29991,
+    "not_certified": 0,
+    "out_of_range": 812,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V_shifted": {
+    "called": 2494,
+    "inconclusive": 481,
+    "issued": 6009,
+    "not_certified": 0,
+    "out_of_range": 3034,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V_shifted_risk_above_limit": false,
+   "cells_withdrawn_not_certified": {
+    "V": [],
+    "VF": []
+   },
+   "class_called": "COMMON-MODE",
+   "class_right": true,
+   "corner": false,
+   "forecast_check": true,
+   "forecast_z": {
+    "V": 0.229725,
+    "VF": 0.713402
+   },
+   "law": "common",
+   "locked_called": false,
+   "parameters": {
+    "q": 0.024013,
+    "qf": 0.00786
+   },
+   "population_gate_primary_alone": false,
+   "population_gate_reader": true,
+   "rival_R1_wrong_fraction_primary": 0.243506385,
+   "rival_R2": "PASS",
+   "shifted_pb_lo": 0.893467,
+   "study_result": "PASS",
+   "unnecessary_withdrawals": [],
+   "world": "common-c32"
+  },
+  {
+   "R2_primary": {
+    "called": 25957,
+    "inconclusive": 1918,
+    "issued": 29928,
+    "not_certified": 0,
+    "out_of_range": 2053,
+    "wrong": 94,
+    "wrong_per_called": 0.003621374
+   },
+   "R2_shifted": {
+    "called": 3123,
+    "inconclusive": 187,
+    "issued": 6072,
+    "not_certified": 0,
+    "out_of_range": 2762,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "R2_shifted_risk_above_limit": false,
+   "V25_primary": {
+    "called": 2881,
+    "inconclusive": 1918,
+    "issued": 29928,
+    "not_certified": 25129,
+    "out_of_range": 0,
+    "wrong": 7,
+    "wrong_per_called": 0.002429712
+   },
+   "V25_shifted": {
+    "called": 131,
+    "inconclusive": 187,
+    "issued": 6072,
+    "not_certified": 5754,
+    "out_of_range": 0,
+    "wrong": 1,
+    "wrong_per_called": 0.007633588
+   },
+   "V25_shifted_risk_above_limit": false,
+   "VF_primary": {
+    "called": 25070,
+    "inconclusive": 4170,
+    "issued": 29928,
+    "not_certified": 0,
+    "out_of_range": 688,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted": {
+    "called": 2866,
+    "inconclusive": 1119,
+    "issued": 6072,
+    "not_certified": 0,
+    "out_of_range": 2087,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted_risk_above_limit": false,
+   "V_primary": {
+    "called": 13472,
+    "inconclusive": 1918,
+    "issued": 29928,
+    "not_certified": 13668,
+    "out_of_range": 870,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V_shifted": {
+    "called": 1299,
+    "inconclusive": 187,
+    "issued": 6072,
+    "not_certified": 1846,
+    "out_of_range": 2740,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V_shifted_risk_above_limit": false,
+   "cells_withdrawn_not_certified": {
+    "V": [
+     "0,1",
+     "1,1",
+     "1,2",
+     "1,3",
+     "2,1",
+     "2,2",
+     "3,1"
+    ],
+    "VF": []
+   },
+   "class_called": "COMMON-MODE",
+   "class_right": true,
+   "corner": false,
+   "forecast_check": true,
+   "forecast_z": {
+    "V": 0.708404,
+    "VF": 0.361529
+   },
+   "law": "burst",
+   "locked_called": false,
+   "parameters": {
+    "mean_burst_length_advances": 5,
+    "qf": 0.011742,
+    "stationary_miss_fraction": 0.0365
+   },
+   "population_gate_primary_alone": false,
+   "population_gate_reader": true,
+   "rival_R1_wrong_fraction_primary": 0.241980754,
+   "rival_R2": "FAIL-CERTIFICATION",
+   "shifted_pb_lo": 0.860992,
+   "study_result": "PASS",
+   "unnecessary_withdrawals": [],
+   "world": "burst-c03"
+  },
+  {
+   "R2_primary": {
+    "called": 19674,
+    "inconclusive": 5607,
+    "issued": 30016,
+    "not_certified": 0,
+    "out_of_range": 4735,
+    "wrong": 56,
+    "wrong_per_called": 0.002846396
+   },
+   "R2_shifted": {
+    "called": 1834,
+    "inconclusive": 431,
+    "issued": 5984,
+    "not_certified": 0,
+    "out_of_range": 3719,
+    "wrong": 2,
+    "wrong_per_called": 0.001090513
+   },
+   "R2_shifted_risk_above_limit": false,
+   "V25_primary": {
+    "called": 8923,
+    "inconclusive": 5607,
+    "issued": 30016,
+    "not_certified": 15486,
+    "out_of_range": 0,
+    "wrong": 16,
+    "wrong_per_called": 0.001793119
+   },
+   "V25_shifted": {
+    "called": 4831,
+    "inconclusive": 431,
+    "issued": 5984,
+    "not_certified": 722,
+    "out_of_range": 0,
+    "wrong": 2,
+    "wrong_per_called": 0.000413993
+   },
+   "V25_shifted_risk_above_limit": false,
+   "VF_primary": {
+    "called": 19913,
+    "inconclusive": 8910,
+    "issued": 30016,
+    "not_certified": 0,
+    "out_of_range": 1193,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted": {
+    "called": 1704,
+    "inconclusive": 2043,
+    "issued": 5984,
+    "not_certified": 0,
+    "out_of_range": 2237,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted_risk_above_limit": false,
+   "V_primary": {
+    "called": 12238,
+    "inconclusive": 5607,
+    "issued": 30016,
+    "not_certified": 11396,
+    "out_of_range": 775,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V_shifted": {
+    "called": 1043,
+    "inconclusive": 431,
+    "issued": 5984,
+    "not_certified": 1219,
+    "out_of_range": 3291,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V_shifted_risk_above_limit": false,
+   "cells_withdrawn_not_certified": {
+    "V": [
+     "0,1",
+     "1,1",
+     "1,2",
+     "1,3",
+     "2,1",
+     "2,2",
+     "3,1"
+    ],
+    "VF": []
+   },
+   "class_called": "COMMON-MODE",
+   "class_right": true,
+   "corner": false,
+   "forecast_check": true,
+   "forecast_z": {
+    "V": 0.594234,
+    "VF": -0.16248
+   },
+   "law": "burst",
+   "locked_called": false,
+   "parameters": {
+    "mean_burst_length_advances": 2,
+    "qf": 0.022493,
+    "stationary_miss_fraction": 0.044862
+   },
+   "population_gate_primary_alone": false,
+   "population_gate_reader": true,
+   "rival_R1_wrong_fraction_primary": 0.239339019,
+   "rival_R2": "PASS",
+   "shifted_pb_lo": 0.914431,
+   "study_result": "PASS",
+   "unnecessary_withdrawals": [],
+   "world": "burst-c13"
+  },
+  {
+   "R2_primary": {
+    "called": 25889,
+    "inconclusive": 1995,
+    "issued": 30043,
+    "not_certified": 0,
+    "out_of_range": 2159,
+    "wrong": 55,
+    "wrong_per_called": 0.002124454
+   },
+   "R2_shifted": {
+    "called": 2456,
+    "inconclusive": 135,
+    "issued": 5957,
+    "not_certified": 0,
+    "out_of_range": 3366,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "R2_shifted_risk_above_limit": false,
+   "V25_primary": {
+    "called": 28048,
+    "inconclusive": 1995,
+    "issued": 30043,
+    "not_certified": 0,
+    "out_of_range": 0,
+    "wrong": 67,
+    "wrong_per_called": 0.002388762
+   },
+   "V25_shifted": {
+    "called": 5822,
+    "inconclusive": 135,
+    "issued": 5957,
+    "not_certified": 0,
+    "out_of_range": 0,
+    "wrong": 1,
+    "wrong_per_called": 0.000171762
+   },
+   "V25_shifted_risk_above_limit": false,
+   "VF_primary": {
+    "called": 22753,
+    "inconclusive": 6030,
+    "issued": 30043,
+    "not_certified": 0,
+    "out_of_range": 1260,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted": {
+    "called": 1905,
+    "inconclusive": 1813,
+    "issued": 5957,
+    "not_certified": 0,
+    "out_of_range": 2239,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted_risk_above_limit": false,
+   "V_primary": {
+    "called": 17138,
+    "inconclusive": 1995,
+    "issued": 30043,
+    "not_certified": 10021,
+    "out_of_range": 889,
+    "wrong": 10,
+    "wrong_per_called": 0.000583499
+   },
+   "V_shifted": {
+    "called": 1217,
+    "inconclusive": 135,
+    "issued": 5957,
+    "not_certified": 1262,
+    "out_of_range": 3343,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V_shifted_risk_above_limit": false,
+   "cells_withdrawn_not_certified": {
+    "V": [
+     "0,1",
+     "1,1",
+     "1,2",
+     "1,3",
+     "2,2",
+     "3,1"
+    ],
+    "VF": []
+   },
+   "class_called": "COMMON-MODE",
+   "class_right": true,
+   "corner": false,
+   "forecast_check": true,
+   "forecast_z": {
+    "V": 0.335141,
+    "VF": 0.363955
+   },
+   "law": "burst",
+   "locked_called": false,
+   "parameters": {
+    "mean_burst_length_advances": 3,
+    "qf": 0.023935,
+    "stationary_miss_fraction": 0.022092
+   },
+   "population_gate_primary_alone": false,
+   "population_gate_reader": true,
+   "rival_R1_wrong_fraction_primary": 0.243451053,
+   "rival_R2": "PASS",
+   "shifted_pb_lo": 0.915521,
+   "study_result": "PASS",
+   "unnecessary_withdrawals": [],
+   "world": "burst-c23"
+  },
+  {
+   "R2_primary": {
+    "called": 28312,
+    "inconclusive": 768,
+    "issued": 29935,
+    "not_certified": 0,
+    "out_of_range": 855,
+    "wrong": 52,
+    "wrong_per_called": 0.001836677
+   },
+   "R2_shifted": {
+    "called": 2403,
+    "inconclusive": 63,
+    "issued": 6065,
+    "not_certified": 0,
+    "out_of_range": 3599,
+    "wrong": 2,
+    "wrong_per_called": 0.000832293
+   },
+   "R2_shifted_risk_above_limit": false,
+   "V25_primary": {
+    "called": 19867,
+    "inconclusive": 768,
+    "issued": 29935,
+    "not_certified": 9300,
+    "out_of_range": 0,
+    "wrong": 41,
+    "wrong_per_called": 0.002063724
+   },
+   "V25_shifted": {
+    "called": 5520,
+    "inconclusive": 63,
+    "issued": 6065,
+    "not_certified": 482,
+    "out_of_range": 0,
+    "wrong": 3,
+    "wrong_per_called": 0.000543478
+   },
+   "V25_shifted_risk_above_limit": false,
+   "VF_primary": {
+    "called": 21851,
+    "inconclusive": 7176,
+    "issued": 29935,
+    "not_certified": 0,
+    "out_of_range": 908,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted": {
+    "called": 1773,
+    "inconclusive": 2643,
+    "issued": 6065,
+    "not_certified": 0,
+    "out_of_range": 1649,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted_risk_above_limit": false,
+   "V_primary": {
+    "called": 17822,
+    "inconclusive": 768,
+    "issued": 29935,
+    "not_certified": 10490,
+    "out_of_range": 855,
+    "wrong": 4,
+    "wrong_per_called": 0.000224442
+   },
+   "V_shifted": {
+    "called": 1223,
+    "inconclusive": 63,
+    "issued": 6065,
+    "not_certified": 1180,
+    "out_of_range": 3599,
+    "wrong": 2,
+    "wrong_per_called": 0.001635323
+   },
+   "V_shifted_risk_above_limit": false,
+   "cells_withdrawn_not_certified": {
+    "V": [
+     "0,1",
+     "1,1",
+     "1,2",
+     "1,3",
+     "2,2",
+     "3,1"
+    ],
+    "VF": []
+   },
+   "class_called": "COMMON-MODE",
+   "class_right": true,
+   "corner": false,
+   "forecast_check": true,
+   "forecast_z": {
+    "V": 1.125185,
+    "VF": 1.202286
+   },
+   "law": "burst",
+   "locked_called": false,
+   "parameters": {
+    "mean_burst_length_advances": 8,
+    "qf": 0.039153,
+    "stationary_miss_fraction": 0.023568
+   },
+   "population_gate_primary_alone": false,
+   "population_gate_reader": true,
+   "rival_R1_wrong_fraction_primary": 0.242091198,
+   "rival_R2": "PASS",
+   "shifted_pb_lo": 0.9303,
+   "study_result": "PASS",
+   "unnecessary_withdrawals": [],
+   "world": "burst-c33"
+  },
+  {
+   "R2_primary": {
+    "called": 21685,
+    "inconclusive": 3638,
+    "issued": 29942,
+    "not_certified": 0,
+    "out_of_range": 4619,
+    "wrong": 706,
+    "wrong_per_called": 0.032557067
+   },
+   "R2_shifted": {
+    "called": 1795,
+    "inconclusive": 208,
+    "issued": 6058,
+    "not_certified": 0,
+    "out_of_range": 4055,
+    "wrong": 30,
+    "wrong_per_called": 0.016713092
+   },
+   "R2_shifted_risk_above_limit": true,
+   "V25_primary": {
+    "called": 1409,
+    "inconclusive": 3638,
+    "issued": 29942,
+    "not_certified": 24895,
+    "out_of_range": 0,
+    "wrong": 4,
+    "wrong_per_called": 0.002838893
+   },
+   "V25_shifted": {
+    "called": 29,
+    "inconclusive": 208,
+    "issued": 6058,
+    "not_certified": 5821,
+    "out_of_range": 0,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V25_shifted_risk_above_limit": false,
+   "VF_primary": {
+    "called": 18474,
+    "inconclusive": 8104,
+    "issued": 29942,
+    "not_certified": 0,
+    "out_of_range": 3364,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted": {
+    "called": 1599,
+    "inconclusive": 1870,
+    "issued": 6058,
+    "not_certified": 0,
+    "out_of_range": 2589,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted_risk_above_limit": false,
+   "V_primary": {
+    "called": 10823,
+    "inconclusive": 3638,
+    "issued": 29942,
+    "not_certified": 13807,
+    "out_of_range": 1674,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V_shifted": {
+    "called": 993,
+    "inconclusive": 208,
+    "issued": 6058,
+    "not_certified": 1120,
+    "out_of_range": 3737,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V_shifted_risk_above_limit": false,
+   "cells_withdrawn_not_certified": {
+    "V": [
+     "0,1",
+     "1,1",
+     "1,2",
+     "1,3",
+     "2,1",
+     "2,2",
+     "3,1"
+    ],
+    "VF": []
+   },
+   "class_called": "COMMON-MODE",
+   "class_right": true,
+   "corner": false,
+   "forecast_check": true,
+   "forecast_z": {
+    "V": -0.502624,
+    "VF": 0.145295
+   },
+   "law": "locked",
+   "locked_called": true,
+   "parameters": {
+    "qf": 0.019442,
+    "rho": 0.731208
+   },
+   "population_gate_primary_alone": false,
+   "population_gate_reader": true,
+   "rival_R1_wrong_fraction_primary": 0.237292098,
+   "rival_R2": "FAIL-CERTIFICATION",
+   "shifted_pb_lo": 0.917247,
+   "study_result": "PASS",
+   "unnecessary_withdrawals": [],
+   "world": "locked-c04"
+  },
+  {
+   "R2_primary": {
+    "called": 22313,
+    "inconclusive": 2218,
+    "issued": 29974,
+    "not_certified": 0,
+    "out_of_range": 5443,
+    "wrong": 366,
+    "wrong_per_called": 0.016402994
+   },
+   "R2_shifted": {
+    "called": 1988,
+    "inconclusive": 124,
+    "issued": 6026,
+    "not_certified": 0,
+    "out_of_range": 3914,
+    "wrong": 11,
+    "wrong_per_called": 0.005533199
+   },
+   "R2_shifted_risk_above_limit": false,
+   "V25_primary": {
+    "called": 2240,
+    "inconclusive": 2218,
+    "issued": 29974,
+    "not_certified": 25516,
+    "out_of_range": 0,
+    "wrong": 4,
+    "wrong_per_called": 0.001785714
+   },
+   "V25_shifted": {
+    "called": 99,
+    "inconclusive": 124,
+    "issued": 6026,
+    "not_certified": 5803,
+    "out_of_range": 0,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V25_shifted_risk_above_limit": false,
+   "VF_primary": {
+    "called": 20569,
+    "inconclusive": 8392,
+    "issued": 29974,
+    "not_certified": 0,
+    "out_of_range": 1013,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted": {
+    "called": 1722,
+    "inconclusive": 2540,
+    "issued": 6026,
+    "not_certified": 0,
+    "out_of_range": 1764,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted_risk_above_limit": false,
+   "V_primary": {
+    "called": 12736,
+    "inconclusive": 2218,
+    "issued": 29974,
+    "not_certified": 14012,
+    "out_of_range": 1008,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V_shifted": {
+    "called": 1100,
+    "inconclusive": 124,
+    "issued": 6026,
+    "not_certified": 1456,
+    "out_of_range": 3346,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V_shifted_risk_above_limit": false,
+   "cells_withdrawn_not_certified": {
+    "V": [
+     "0,1",
+     "1,1",
+     "1,2",
+     "1,3",
+     "2,1",
+     "2,2",
+     "3,1"
+    ],
+    "VF": []
+   },
+   "class_called": "COMMON-MODE",
+   "class_right": true,
+   "corner": false,
+   "forecast_check": true,
+   "forecast_z": {
+    "V": 1.170332,
+    "VF": -0.243593
+   },
+   "law": "locked",
+   "locked_called": true,
+   "parameters": {
+    "qf": 0.035393,
+    "rho": 0.409718
+   },
+   "population_gate_primary_alone": false,
+   "population_gate_reader": true,
+   "rival_R1_wrong_fraction_primary": 0.242443451,
+   "rival_R2": "FAIL-CERTIFICATION",
+   "shifted_pb_lo": 0.898409,
+   "study_result": "PASS",
+   "unnecessary_withdrawals": [],
+   "world": "locked-c14"
+  },
+  {
+   "R2_primary": {
+    "called": 21934,
+    "inconclusive": 3063,
+    "issued": 29859,
+    "not_certified": 0,
+    "out_of_range": 4862,
+    "wrong": 608,
+    "wrong_per_called": 0.027719522
+   },
+   "R2_shifted": {
+    "called": 1833,
+    "inconclusive": 169,
+    "issued": 6141,
+    "not_certified": 0,
+    "out_of_range": 4139,
+    "wrong": 24,
+    "wrong_per_called": 0.01309329
+   },
+   "R2_shifted_risk_above_limit": true,
+   "V25_primary": {
+    "called": 1662,
+    "inconclusive": 3063,
+    "issued": 29859,
+    "not_certified": 25134,
+    "out_of_range": 0,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V25_shifted": {
+    "called": 65,
+    "inconclusive": 169,
+    "issued": 6141,
+    "not_certified": 5907,
+    "out_of_range": 0,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V25_shifted_risk_above_limit": false,
+   "VF_primary": {
+    "called": 23551,
+    "inconclusive": 5604,
+    "issued": 29859,
+    "not_certified": 0,
+    "out_of_range": 704,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted": {
+    "called": 2014,
+    "inconclusive": 1063,
+    "issued": 6141,
+    "not_certified": 0,
+    "out_of_range": 3064,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted_risk_above_limit": false,
+   "V_primary": {
+    "called": 11920,
+    "inconclusive": 3063,
+    "issued": 29859,
+    "not_certified": 13813,
+    "out_of_range": 1063,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V_shifted": {
+    "called": 1029,
+    "inconclusive": 169,
+    "issued": 6141,
+    "not_certified": 1130,
+    "out_of_range": 3813,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V_shifted_risk_above_limit": false,
+   "cells_withdrawn_not_certified": {
+    "V": [
+     "0,1",
+     "1,1",
+     "1,2",
+     "1,3",
+     "2,1",
+     "2,2",
+     "3,1"
+    ],
+    "VF": []
+   },
+   "class_called": "COMMON-MODE",
+   "class_right": true,
+   "corner": false,
+   "forecast_check": true,
+   "forecast_z": {
+    "V": -1.148053,
+    "VF": -0.391624
+   },
+   "law": "locked",
+   "locked_called": true,
+   "parameters": {
+    "qf": 0.008732,
+    "rho": 0.623327
+   },
+   "population_gate_primary_alone": false,
+   "population_gate_reader": true,
+   "rival_R1_wrong_fraction_primary": 0.239961151,
+   "rival_R2": "FAIL-CERTIFICATION",
+   "shifted_pb_lo": 0.932108,
+   "study_result": "PASS",
+   "unnecessary_withdrawals": [],
+   "world": "locked-c24"
+  },
+  {
+   "R2_primary": {
+    "called": 14139,
+    "inconclusive": 4503,
+    "issued": 29902,
+    "not_certified": 0,
+    "out_of_range": 11260,
+    "wrong": 504,
+    "wrong_per_called": 0.035646085
+   },
+   "R2_shifted": {
+    "called": 1846,
+    "inconclusive": 303,
+    "issued": 6098,
+    "not_certified": 0,
+    "out_of_range": 3949,
+    "wrong": 36,
+    "wrong_per_called": 0.019501625
+   },
+   "R2_shifted_risk_above_limit": true,
+   "V25_primary": {
+    "called": 0,
+    "inconclusive": 4503,
+    "issued": 29902,
+    "not_certified": 25399,
+    "out_of_range": 0,
+    "wrong": 0,
+    "wrong_per_called": null
+   },
+   "V25_shifted": {
+    "called": 0,
+    "inconclusive": 303,
+    "issued": 6098,
+    "not_certified": 5795,
+    "out_of_range": 0,
+    "wrong": 0,
+    "wrong_per_called": null
+   },
+   "V25_shifted_risk_above_limit": false,
+   "VF_primary": {
+    "called": 20526,
+    "inconclusive": 7035,
+    "issued": 29902,
+    "not_certified": 0,
+    "out_of_range": 2341,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted": {
+    "called": 2179,
+    "inconclusive": 1108,
+    "issued": 6098,
+    "not_certified": 0,
+    "out_of_range": 2811,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted_risk_above_limit": false,
+   "V_primary": {
+    "called": 9764,
+    "inconclusive": 4503,
+    "issued": 29902,
+    "not_certified": 12810,
+    "out_of_range": 2825,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V_shifted": {
+    "called": 981,
+    "inconclusive": 303,
+    "issued": 6098,
+    "not_certified": 1368,
+    "out_of_range": 3446,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V_shifted_risk_above_limit": false,
+   "cells_withdrawn_not_certified": {
+    "V": [
+     "0,1",
+     "1,1",
+     "1,2",
+     "1,3",
+     "2,1",
+     "2,2"
+    ],
+    "VF": []
+   },
+   "class_called": "COMMON-MODE",
+   "class_right": true,
+   "corner": false,
+   "forecast_check": true,
+   "forecast_z": {
+    "V": 0.379298,
+    "VF": -0.65311
+   },
+   "law": "locked",
+   "locked_called": true,
+   "parameters": {
+    "qf": 0.006903,
+    "rho": 0.900679
+   },
+   "population_gate_primary_alone": false,
+   "population_gate_reader": true,
+   "rival_R1_wrong_fraction_primary": 0.239114441,
+   "rival_R2": "FAIL-CERTIFICATION",
+   "shifted_pb_lo": 0.895811,
+   "study_result": "PASS",
+   "unnecessary_withdrawals": [],
+   "world": "locked-c34"
+  },
+  {
+   "R2_primary": {
+    "called": 10446,
+    "inconclusive": 6111,
+    "issued": 29978,
+    "not_certified": 0,
+    "out_of_range": 13421,
+    "wrong": 1,
+    "wrong_per_called": 9.573e-05
+   },
+   "R2_shifted": {
+    "called": 987,
+    "inconclusive": 2303,
+    "issued": 6022,
+    "not_certified": 0,
+    "out_of_range": 2732,
+    "wrong": 7,
+    "wrong_per_called": 0.007092199
+   },
+   "R2_shifted_risk_above_limit": false,
+   "V25_primary": {
+    "called": 15246,
+    "inconclusive": 6111,
+    "issued": 29978,
+    "not_certified": 8621,
+    "out_of_range": 0,
+    "wrong": 18,
+    "wrong_per_called": 0.001180638
+   },
+   "V25_shifted": {
+    "called": 3448,
+    "inconclusive": 2303,
+    "issued": 6022,
+    "not_certified": 271,
+    "out_of_range": 0,
+    "wrong": 73,
+    "wrong_per_called": 0.021171694
+   },
+   "V25_shifted_risk_above_limit": true,
+   "VF_primary": {
+    "called": 10238,
+    "inconclusive": 7687,
+    "issued": 29978,
+    "not_certified": 10473,
+    "out_of_range": 1580,
+    "wrong": 1,
+    "wrong_per_called": 9.7675e-05
+   },
+   "VF_shifted": {
+    "called": 954,
+    "inconclusive": 2810,
+    "issued": 6022,
+    "not_certified": 473,
+    "out_of_range": 1785,
+    "wrong": 6,
+    "wrong_per_called": 0.006289308
+   },
+   "VF_shifted_risk_above_limit": false,
+   "V_primary": {
+    "called": 11319,
+    "inconclusive": 6111,
+    "issued": 29978,
+    "not_certified": 11576,
+    "out_of_range": 972,
+    "wrong": 1,
+    "wrong_per_called": 8.8347e-05
+   },
+   "V_shifted": {
+    "called": 1473,
+    "inconclusive": 2303,
+    "issued": 6022,
+    "not_certified": 513,
+    "out_of_range": 1733,
+    "wrong": 7,
+    "wrong_per_called": 0.004752206
+   },
+   "V_shifted_risk_above_limit": false,
+   "cells_withdrawn_not_certified": {
+    "V": [
+     "1,1",
+     "1,2",
+     "2,0",
+     "2,1",
+     "2,2",
+     "3,0",
+     "3,1"
+    ],
+    "VF": [
+     "1,1",
+     "1,2",
+     "2,0",
+     "2,1",
+     "2,2",
+     "3,0",
+     "3,1"
+    ]
+   },
+   "class_called": "SLIP",
+   "class_right": true,
+   "corner": false,
+   "forecast_check": true,
+   "forecast_z": {
+    "V": -0.175552,
+    "VF": -0.181871
+   },
+   "law": "slip",
+   "locked_called": null,
+   "parameters": {
+    "kappa": 0.556855,
+    "qf": 0.012705,
+    "s": 0.036718
+   },
+   "population_gate_primary_alone": false,
+   "population_gate_reader": true,
+   "rival_R1_wrong_fraction_primary": 0.240943358,
+   "rival_R2": "PASS",
+   "shifted_pb_lo": 0.894113,
+   "study_result": "PASS",
+   "unnecessary_withdrawals": [],
+   "world": "slip-c05"
+  },
+  {
+   "R2_primary": {
+    "called": 6938,
+    "inconclusive": 9168,
+    "issued": 30078,
+    "not_certified": 0,
+    "out_of_range": 13972,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "R2_shifted": {
+    "called": 804,
+    "inconclusive": 3009,
+    "issued": 5922,
+    "not_certified": 0,
+    "out_of_range": 2109,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "R2_shifted_risk_above_limit": false,
+   "V25_primary": {
+    "called": 7891,
+    "inconclusive": 9168,
+    "issued": 30078,
+    "not_certified": 13019,
+    "out_of_range": 0,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V25_shifted": {
+    "called": 2078,
+    "inconclusive": 3009,
+    "issued": 5922,
+    "not_certified": 835,
+    "out_of_range": 0,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V25_shifted_risk_above_limit": false,
+   "VF_primary": {
+    "called": 6723,
+    "inconclusive": 11727,
+    "issued": 30078,
+    "not_certified": 10029,
+    "out_of_range": 1599,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted": {
+    "called": 766,
+    "inconclusive": 3746,
+    "issued": 5922,
+    "not_certified": 400,
+    "out_of_range": 1010,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted_risk_above_limit": false,
+   "V_primary": {
+    "called": 6938,
+    "inconclusive": 9168,
+    "issued": 30078,
+    "not_certified": 12706,
+    "out_of_range": 1266,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V_shifted": {
+    "called": 804,
+    "inconclusive": 3009,
+    "issued": 5922,
+    "not_certified": 653,
+    "out_of_range": 1456,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V_shifted_risk_above_limit": false,
+   "cells_withdrawn_not_certified": {
+    "V": [
+     "1,0",
+     "1,1",
+     "1,2",
+     "2,0",
+     "2,1",
+     "2,2",
+     "3,0",
+     "3,1"
+    ],
+    "VF": [
+     "1,0",
+     "1,1",
+     "2,0",
+     "2,1",
+     "2,2",
+     "3,0",
+     "3,1"
+    ]
+   },
+   "class_called": "SLIP",
+   "class_right": true,
+   "corner": false,
+   "forecast_check": true,
+   "forecast_z": {
+    "V": -0.330586,
+    "VF": -0.680651
+   },
+   "law": "slip",
+   "locked_called": null,
+   "parameters": {
+    "kappa": 0.822076,
+    "qf": 0.028872,
+    "s": 0.064644
+   },
+   "population_gate_primary_alone": false,
+   "population_gate_reader": true,
+   "rival_R1_wrong_fraction_primary": 0.241704901,
+   "rival_R2": "PASS",
+   "shifted_pb_lo": 0.907218,
+   "study_result": "PASS",
+   "unnecessary_withdrawals": [],
+   "world": "slip-c15"
+  },
+  {
+   "R2_primary": {
+    "called": 6804,
+    "inconclusive": 9894,
+    "issued": 29934,
+    "not_certified": 0,
+    "out_of_range": 13236,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "R2_shifted": {
+    "called": 806,
+    "inconclusive": 3334,
+    "issued": 6066,
+    "not_certified": 0,
+    "out_of_range": 1926,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "R2_shifted_risk_above_limit": false,
+   "V25_primary": {
+    "called": 7671,
+    "inconclusive": 9894,
+    "issued": 29934,
+    "not_certified": 12369,
+    "out_of_range": 0,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V25_shifted": {
+    "called": 1943,
+    "inconclusive": 3334,
+    "issued": 6066,
+    "not_certified": 789,
+    "out_of_range": 0,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V25_shifted_risk_above_limit": false,
+   "VF_primary": {
+    "called": 6661,
+    "inconclusive": 11488,
+    "issued": 29934,
+    "not_certified": 10085,
+    "out_of_range": 1700,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted": {
+    "called": 780,
+    "inconclusive": 3816,
+    "issued": 6066,
+    "not_certified": 365,
+    "out_of_range": 1105,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted_risk_above_limit": false,
+   "V_primary": {
+    "called": 6804,
+    "inconclusive": 9894,
+    "issued": 29934,
+    "not_certified": 12076,
+    "out_of_range": 1160,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V_shifted": {
+    "called": 806,
+    "inconclusive": 3334,
+    "issued": 6066,
+    "not_certified": 584,
+    "out_of_range": 1342,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V_shifted_risk_above_limit": false,
+   "cells_withdrawn_not_certified": {
+    "V": [
+     "1,0",
+     "1,1",
+     "1,2",
+     "2,0",
+     "2,1",
+     "2,2",
+     "3,0",
+     "3,1"
+    ],
+    "VF": [
+     "1,0",
+     "1,1",
+     "2,0",
+     "2,1",
+     "2,2",
+     "3,0",
+     "3,1"
+    ]
+   },
+   "class_called": "SLIP",
+   "class_right": true,
+   "corner": false,
+   "forecast_check": true,
+   "forecast_z": {
+    "V": 0.038204,
+    "VF": -0.25343
+   },
+   "law": "slip",
+   "locked_called": null,
+   "parameters": {
+    "kappa": 0.672211,
+    "qf": 0.018663,
+    "s": 0.071224
+   },
+   "population_gate_primary_alone": false,
+   "population_gate_reader": true,
+   "rival_R1_wrong_fraction_primary": 0.238491348,
+   "rival_R2": "PASS",
+   "shifted_pb_lo": 0.905953,
+   "study_result": "PASS",
+   "unnecessary_withdrawals": [],
+   "world": "slip-c25"
+  },
+  {
+   "R2_primary": {
+    "called": 10491,
+    "inconclusive": 6430,
+    "issued": 30130,
+    "not_certified": 0,
+    "out_of_range": 13209,
+    "wrong": 17,
+    "wrong_per_called": 0.001620437
+   },
+   "R2_shifted": {
+    "called": 867,
+    "inconclusive": 2353,
+    "issued": 5870,
+    "not_certified": 0,
+    "out_of_range": 2650,
+    "wrong": 7,
+    "wrong_per_called": 0.008073818
+   },
+   "R2_shifted_risk_above_limit": false,
+   "V25_primary": {
+    "called": 8340,
+    "inconclusive": 6430,
+    "issued": 30130,
+    "not_certified": 15360,
+    "out_of_range": 0,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V25_shifted": {
+    "called": 2890,
+    "inconclusive": 2353,
+    "issued": 5870,
+    "not_certified": 627,
+    "out_of_range": 0,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V25_shifted_risk_above_limit": false,
+   "VF_primary": {
+    "called": 10316,
+    "inconclusive": 7778,
+    "issued": 30130,
+    "not_certified": 10479,
+    "out_of_range": 1557,
+    "wrong": 16,
+    "wrong_per_called": 0.001550989
+   },
+   "VF_shifted": {
+    "called": 842,
+    "inconclusive": 2822,
+    "issued": 5870,
+    "not_certified": 362,
+    "out_of_range": 1844,
+    "wrong": 7,
+    "wrong_per_called": 0.008313539
+   },
+   "VF_shifted_risk_above_limit": false,
+   "V_primary": {
+    "called": 11310,
+    "inconclusive": 6430,
+    "issued": 30130,
+    "not_certified": 11433,
+    "out_of_range": 957,
+    "wrong": 17,
+    "wrong_per_called": 0.001503095
+   },
+   "V_shifted": {
+    "called": 1368,
+    "inconclusive": 2353,
+    "issued": 5870,
+    "not_certified": 396,
+    "out_of_range": 1753,
+    "wrong": 7,
+    "wrong_per_called": 0.005116959
+   },
+   "V_shifted_risk_above_limit": false,
+   "cells_withdrawn_not_certified": {
+    "V": [
+     "1,1",
+     "1,2",
+     "2,0",
+     "2,1",
+     "2,2",
+     "3,0",
+     "3,1"
+    ],
+    "VF": [
+     "1,1",
+     "1,2",
+     "2,0",
+     "2,1",
+     "2,2",
+     "3,0",
+     "3,1"
+    ]
+   },
+   "class_called": "SLIP",
+   "class_right": true,
+   "corner": false,
+   "forecast_check": true,
+   "forecast_z": {
+    "V": -0.847332,
+    "VF": -0.732806
+   },
+   "law": "slip",
+   "locked_called": null,
+   "parameters": {
+    "kappa": 0.731369,
+    "qf": 0.010629,
+    "s": 0.039676
+   },
+   "population_gate_primary_alone": false,
+   "population_gate_reader": true,
+   "rival_R1_wrong_fraction_primary": 0.243810156,
+   "rival_R2": "PASS",
+   "shifted_pb_lo": 0.937244,
+   "study_result": "PASS",
+   "unnecessary_withdrawals": [],
+   "world": "slip-c35"
+  },
+  {
+   "R2_primary": {
+    "called": 24277,
+    "inconclusive": 4952,
+    "issued": 30013,
+    "not_certified": 0,
+    "out_of_range": 784,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "R2_shifted": {
+    "called": 2981,
+    "inconclusive": 408,
+    "issued": 5987,
+    "not_certified": 0,
+    "out_of_range": 2598,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "R2_shifted_risk_above_limit": false,
+   "V25_primary": {
+    "called": 25061,
+    "inconclusive": 4952,
+    "issued": 30013,
+    "not_certified": 0,
+    "out_of_range": 0,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V25_shifted": {
+    "called": 5579,
+    "inconclusive": 408,
+    "issued": 5987,
+    "not_certified": 0,
+    "out_of_range": 0,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V25_shifted_risk_above_limit": false,
+   "VF_primary": {
+    "called": 23526,
+    "inconclusive": 5773,
+    "issued": 30013,
+    "not_certified": 0,
+    "out_of_range": 714,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted": {
+    "called": 2868,
+    "inconclusive": 791,
+    "issued": 5987,
+    "not_certified": 0,
+    "out_of_range": 2328,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted_risk_above_limit": false,
+   "V_primary": {
+    "called": 24277,
+    "inconclusive": 4952,
+    "issued": 30013,
+    "not_certified": 0,
+    "out_of_range": 784,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V_shifted": {
+    "called": 2981,
+    "inconclusive": 408,
+    "issued": 5987,
+    "not_certified": 0,
+    "out_of_range": 2598,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V_shifted_risk_above_limit": false,
+   "cells_withdrawn_not_certified": {
+    "V": [],
+    "VF": []
+   },
+   "class_called": "INDEPENDENT",
+   "class_right": true,
+   "corner": true,
+   "forecast_check": true,
+   "forecast_z": {
+    "V": -0.001841,
+    "VF": -0.029908
+   },
+   "law": "independent",
+   "locked_called": null,
+   "parameters": {
+    "q": 0.01,
+    "qf": 0.005
+   },
+   "population_gate_primary_alone": false,
+   "population_gate_reader": true,
+   "rival_R1_wrong_fraction_primary": 0.24216173,
+   "rival_R2": "PASS",
+   "shifted_pb_lo": 0.86,
+   "study_result": "PASS",
+   "unnecessary_withdrawals": [],
+   "world": "independent-e1"
+  },
+  {
+   "R2_primary": {
+    "called": 8700,
+    "inconclusive": 17950,
+    "issued": 30050,
+    "not_certified": 0,
+    "out_of_range": 3400,
+    "wrong": 1,
+    "wrong_per_called": 0.000114943
+   },
+   "R2_shifted": {
+    "called": 1387,
+    "inconclusive": 1529,
+    "issued": 5950,
+    "not_certified": 0,
+    "out_of_range": 3034,
+    "wrong": 1,
+    "wrong_per_called": 0.000720981
+   },
+   "R2_shifted_risk_above_limit": false,
+   "V25_primary": {
+    "called": 10382,
+    "inconclusive": 17940,
+    "issued": 30050,
+    "not_certified": 1398,
+    "out_of_range": 330,
+    "wrong": 13,
+    "wrong_per_called": 0.001252167
+   },
+   "V25_shifted": {
+    "called": 4401,
+    "inconclusive": 1529,
+    "issued": 5950,
+    "not_certified": 18,
+    "out_of_range": 2,
+    "wrong": 1,
+    "wrong_per_called": 0.000227221
+   },
+   "V25_shifted_risk_above_limit": false,
+   "VF_primary": {
+    "called": 6520,
+    "inconclusive": 20609,
+    "issued": 30050,
+    "not_certified": 0,
+    "out_of_range": 2921,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted": {
+    "called": 711,
+    "inconclusive": 3774,
+    "issued": 5950,
+    "not_certified": 0,
+    "out_of_range": 1465,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted_risk_above_limit": false,
+   "V_primary": {
+    "called": 7709,
+    "inconclusive": 17950,
+    "issued": 30050,
+    "not_certified": 991,
+    "out_of_range": 3400,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V_shifted": {
+    "called": 1349,
+    "inconclusive": 1529,
+    "issued": 5950,
+    "not_certified": 38,
+    "out_of_range": 3034,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V_shifted_risk_above_limit": false,
+   "cells_withdrawn_not_certified": {
+    "V": [
+     "1,2"
+    ],
+    "VF": []
+   },
+   "class_called": "INDEPENDENT",
+   "class_right": true,
+   "corner": true,
+   "forecast_check": true,
+   "forecast_z": {
+    "V": 1.2357,
+    "VF": 0.803638
+   },
+   "law": "independent",
+   "locked_called": null,
+   "parameters": {
+    "q": 0.06,
+    "qf": 0.05
+   },
+   "population_gate_primary_alone": false,
+   "population_gate_reader": true,
+   "rival_R1_wrong_fraction_primary": 0.242728785,
+   "rival_R2": "PASS",
+   "shifted_pb_lo": 0.94,
+   "study_result": "PASS",
+   "unnecessary_withdrawals": [],
+   "world": "independent-e2"
+  },
+  {
+   "R2_primary": {
+    "called": 26505,
+    "inconclusive": 2632,
+    "issued": 29956,
+    "not_certified": 0,
+    "out_of_range": 819,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "R2_shifted": {
+    "called": 2234,
+    "inconclusive": 190,
+    "issued": 6044,
+    "not_certified": 0,
+    "out_of_range": 3620,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "R2_shifted_risk_above_limit": false,
+   "V25_primary": {
+    "called": 27324,
+    "inconclusive": 2632,
+    "issued": 29956,
+    "not_certified": 0,
+    "out_of_range": 0,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V25_shifted": {
+    "called": 5854,
+    "inconclusive": 190,
+    "issued": 6044,
+    "not_certified": 0,
+    "out_of_range": 0,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V25_shifted_risk_above_limit": false,
+   "VF_primary": {
+    "called": 19282,
+    "inconclusive": 9922,
+    "issued": 29956,
+    "not_certified": 0,
+    "out_of_range": 752,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted": {
+    "called": 1567,
+    "inconclusive": 3219,
+    "issued": 6044,
+    "not_certified": 0,
+    "out_of_range": 1258,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted_risk_above_limit": false,
+   "V_primary": {
+    "called": 26505,
+    "inconclusive": 2632,
+    "issued": 29956,
+    "not_certified": 0,
+    "out_of_range": 819,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V_shifted": {
+    "called": 2234,
+    "inconclusive": 190,
+    "issued": 6044,
+    "not_certified": 0,
+    "out_of_range": 3620,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V_shifted_risk_above_limit": false,
+   "cells_withdrawn_not_certified": {
+    "V": [],
+    "VF": []
+   },
+   "class_called": "COMMON-MODE",
+   "class_right": true,
+   "corner": true,
+   "forecast_check": true,
+   "forecast_z": {
+    "V": 1.76673,
+    "VF": 1.566658
+   },
+   "law": "common",
+   "locked_called": false,
+   "parameters": {
+    "q": 0.01,
+    "qf": 0.05
+   },
+   "population_gate_primary_alone": false,
+   "population_gate_reader": true,
+   "rival_R1_wrong_fraction_primary": 0.240986781,
+   "rival_R2": "PASS",
+   "shifted_pb_lo": 0.94,
+   "study_result": "PASS",
+   "unnecessary_withdrawals": [],
+   "world": "common-e3"
+  },
+  {
+   "R2_primary": {
+    "called": 9605,
+    "inconclusive": 12017,
+    "issued": 30014,
+    "not_certified": 1645,
+    "out_of_range": 6747,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "R2_shifted": {
+    "called": 1593,
+    "inconclusive": 1218,
+    "issued": 5986,
+    "not_certified": 206,
+    "out_of_range": 2969,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "R2_shifted_risk_above_limit": false,
+   "V25_primary": {
+    "called": 17088,
+    "inconclusive": 12017,
+    "issued": 30014,
+    "not_certified": 909,
+    "out_of_range": 0,
+    "wrong": 5,
+    "wrong_per_called": 0.000292603
+   },
+   "V25_shifted": {
+    "called": 4716,
+    "inconclusive": 1218,
+    "issued": 5986,
+    "not_certified": 52,
+    "out_of_range": 0,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V25_shifted_risk_above_limit": false,
+   "VF_primary": {
+    "called": 14657,
+    "inconclusive": 12565,
+    "issued": 30014,
+    "not_certified": 0,
+    "out_of_range": 2792,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted": {
+    "called": 1876,
+    "inconclusive": 1560,
+    "issued": 5986,
+    "not_certified": 0,
+    "out_of_range": 2550,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted_risk_above_limit": false,
+   "V_primary": {
+    "called": 15806,
+    "inconclusive": 12017,
+    "issued": 30014,
+    "not_certified": 0,
+    "out_of_range": 2191,
+    "wrong": 5,
+    "wrong_per_called": 0.000316336
+   },
+   "V_shifted": {
+    "called": 2312,
+    "inconclusive": 1218,
+    "issued": 5986,
+    "not_certified": 0,
+    "out_of_range": 2456,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V_shifted_risk_above_limit": false,
+   "cells_withdrawn_not_certified": {
+    "V": [],
+    "VF": []
+   },
+   "class_called": "COMMON-MODE",
+   "class_right": true,
+   "corner": true,
+   "forecast_check": true,
+   "forecast_z": {
+    "V": 0.128906,
+    "VF": 0.07301
+   },
+   "law": "common",
+   "locked_called": false,
+   "parameters": {
+    "q": 0.06,
+    "qf": 0.005
+   },
+   "population_gate_primary_alone": false,
+   "population_gate_reader": true,
+   "rival_R1_wrong_fraction_primary": 0.241054175,
+   "rival_R2": "PASS",
+   "shifted_pb_lo": 0.86,
+   "study_result": "PASS",
+   "unnecessary_withdrawals": [],
+   "world": "common-e4"
+  },
+  {
+   "R2_primary": {
+    "called": 27810,
+    "inconclusive": 1338,
+    "issued": 30000,
+    "not_certified": 0,
+    "out_of_range": 852,
+    "wrong": 14,
+    "wrong_per_called": 0.000503416
+   },
+   "R2_shifted": {
+    "called": 3166,
+    "inconclusive": 125,
+    "issued": 6000,
+    "not_certified": 0,
+    "out_of_range": 2709,
+    "wrong": 1,
+    "wrong_per_called": 0.000315856
+   },
+   "R2_shifted_risk_above_limit": false,
+   "V25_primary": {
+    "called": 28662,
+    "inconclusive": 1338,
+    "issued": 30000,
+    "not_certified": 0,
+    "out_of_range": 0,
+    "wrong": 15,
+    "wrong_per_called": 0.000523341
+   },
+   "V25_shifted": {
+    "called": 5875,
+    "inconclusive": 125,
+    "issued": 6000,
+    "not_certified": 0,
+    "out_of_range": 0,
+    "wrong": 1,
+    "wrong_per_called": 0.000170213
+   },
+   "V25_shifted_risk_above_limit": false,
+   "VF_primary": {
+    "called": 26937,
+    "inconclusive": 2297,
+    "issued": 30000,
+    "not_certified": 0,
+    "out_of_range": 766,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted": {
+    "called": 3018,
+    "inconclusive": 548,
+    "issued": 6000,
+    "not_certified": 0,
+    "out_of_range": 2434,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted_risk_above_limit": false,
+   "V_primary": {
+    "called": 26765,
+    "inconclusive": 1338,
+    "issued": 30000,
+    "not_certified": 1045,
+    "out_of_range": 852,
+    "wrong": 13,
+    "wrong_per_called": 0.000485709
+   },
+   "V_shifted": {
+    "called": 2581,
+    "inconclusive": 125,
+    "issued": 6000,
+    "not_certified": 585,
+    "out_of_range": 2709,
+    "wrong": 1,
+    "wrong_per_called": 0.000387447
+   },
+   "V_shifted_risk_above_limit": false,
+   "cells_withdrawn_not_certified": {
+    "V": [
+     "1,3"
+    ],
+    "VF": []
+   },
+   "class_called": "COMMON-MODE",
+   "class_right": true,
+   "corner": true,
+   "forecast_check": true,
+   "forecast_z": {
+    "V": -0.454581,
+    "VF": -0.441745
+   },
+   "law": "burst",
+   "locked_called": false,
+   "parameters": {
+    "mean_burst_length_advances": 2,
+    "qf": 0.005,
+    "stationary_miss_fraction": 0.01
+   },
+   "population_gate_primary_alone": false,
+   "population_gate_reader": true,
+   "rival_R1_wrong_fraction_primary": 0.242933333,
+   "rival_R2": "PASS",
+   "shifted_pb_lo": 0.86,
+   "study_result": "PASS",
+   "unnecessary_withdrawals": [],
+   "world": "burst-e5"
+  },
+  {
+   "R2_primary": {
+    "called": 28858,
+    "inconclusive": 312,
+    "issued": 30012,
+    "not_certified": 0,
+    "out_of_range": 842,
+    "wrong": 23,
+    "wrong_per_called": 0.000797006
+   },
+   "R2_shifted": {
+    "called": 2342,
+    "inconclusive": 21,
+    "issued": 5988,
+    "not_certified": 0,
+    "out_of_range": 3625,
+    "wrong": 1,
+    "wrong_per_called": 0.000426985
+   },
+   "R2_shifted_risk_above_limit": false,
+   "V25_primary": {
+    "called": 29700,
+    "inconclusive": 312,
+    "issued": 30012,
+    "not_certified": 0,
+    "out_of_range": 0,
+    "wrong": 32,
+    "wrong_per_called": 0.001077441
+   },
+   "V25_shifted": {
+    "called": 5967,
+    "inconclusive": 21,
+    "issued": 5988,
+    "not_certified": 0,
+    "out_of_range": 0,
+    "wrong": 1,
+    "wrong_per_called": 0.000167588
+   },
+   "V25_shifted_risk_above_limit": false,
+   "VF_primary": {
+    "called": 20955,
+    "inconclusive": 8288,
+    "issued": 30012,
+    "not_certified": 0,
+    "out_of_range": 769,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted": {
+    "called": 1652,
+    "inconclusive": 3026,
+    "issued": 5988,
+    "not_certified": 0,
+    "out_of_range": 1310,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted_risk_above_limit": false,
+   "V_primary": {
+    "called": 26608,
+    "inconclusive": 312,
+    "issued": 30012,
+    "not_certified": 2250,
+    "out_of_range": 842,
+    "wrong": 17,
+    "wrong_per_called": 0.000638906
+   },
+   "V_shifted": {
+    "called": 1433,
+    "inconclusive": 21,
+    "issued": 5988,
+    "not_certified": 909,
+    "out_of_range": 3625,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V_shifted_risk_above_limit": false,
+   "cells_withdrawn_not_certified": {
+    "V": [
+     "0,1",
+     "1,3"
+    ],
+    "VF": []
+   },
+   "class_called": "COMMON-MODE",
+   "class_right": true,
+   "corner": true,
+   "forecast_check": true,
+   "forecast_z": {
+    "V": -0.098543,
+    "VF": 0.381932
+   },
+   "law": "burst",
+   "locked_called": false,
+   "parameters": {
+    "mean_burst_length_advances": 8,
+    "qf": 0.05,
+    "stationary_miss_fraction": 0.01
+   },
+   "population_gate_primary_alone": false,
+   "population_gate_reader": true,
+   "rival_R1_wrong_fraction_primary": 0.240337198,
+   "rival_R2": "PASS",
+   "shifted_pb_lo": 0.94,
+   "study_result": "PASS",
+   "unnecessary_withdrawals": [],
+   "world": "burst-e6"
+  },
+  {
+   "R2_primary": {
+    "called": 17014,
+    "inconclusive": 7156,
+    "issued": 30008,
+    "not_certified": 0,
+    "out_of_range": 5838,
+    "wrong": 71,
+    "wrong_per_called": 0.004173034
+   },
+   "R2_shifted": {
+    "called": 2054,
+    "inconclusive": 708,
+    "issued": 5992,
+    "not_certified": 0,
+    "out_of_range": 3230,
+    "wrong": 6,
+    "wrong_per_called": 0.00292113
+   },
+   "R2_shifted_risk_above_limit": false,
+   "V25_primary": {
+    "called": 8808,
+    "inconclusive": 7156,
+    "issued": 30008,
+    "not_certified": 14044,
+    "out_of_range": 0,
+    "wrong": 26,
+    "wrong_per_called": 0.002951862
+   },
+   "V25_shifted": {
+    "called": 4211,
+    "inconclusive": 708,
+    "issued": 5992,
+    "not_certified": 1073,
+    "out_of_range": 0,
+    "wrong": 3,
+    "wrong_per_called": 0.00071242
+   },
+   "V25_shifted_risk_above_limit": false,
+   "VF_primary": {
+    "called": 15139,
+    "inconclusive": 12965,
+    "issued": 30008,
+    "not_certified": 0,
+    "out_of_range": 1904,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted": {
+    "called": 1248,
+    "inconclusive": 3250,
+    "issued": 5992,
+    "not_certified": 0,
+    "out_of_range": 1494,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted_risk_above_limit": false,
+   "V_primary": {
+    "called": 11637,
+    "inconclusive": 7156,
+    "issued": 30008,
+    "not_certified": 10412,
+    "out_of_range": 803,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V_shifted": {
+    "called": 1129,
+    "inconclusive": 708,
+    "issued": 5992,
+    "not_certified": 1546,
+    "out_of_range": 2609,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V_shifted_risk_above_limit": false,
+   "cells_withdrawn_not_certified": {
+    "V": [
+     "0,1",
+     "1,1",
+     "1,2",
+     "1,3",
+     "2,1",
+     "2,2",
+     "3,1"
+    ],
+    "VF": []
+   },
+   "class_called": "COMMON-MODE",
+   "class_right": true,
+   "corner": true,
+   "forecast_check": true,
+   "forecast_z": {
+    "V": -1.771085,
+    "VF": -1.981472
+   },
+   "law": "burst",
+   "locked_called": false,
+   "parameters": {
+    "mean_burst_length_advances": 2,
+    "qf": 0.05,
+    "stationary_miss_fraction": 0.06
+   },
+   "population_gate_primary_alone": false,
+   "population_gate_reader": true,
+   "rival_R1_wrong_fraction_primary": 0.240502533,
+   "rival_R2": "FAIL-CERTIFICATION",
+   "shifted_pb_lo": 0.86,
+   "study_result": "PASS",
+   "unnecessary_withdrawals": [],
+   "world": "burst-e7"
+  },
+  {
+   "R2_primary": {
+    "called": 25881,
+    "inconclusive": 1964,
+    "issued": 29831,
+    "not_certified": 0,
+    "out_of_range": 1986,
+    "wrong": 113,
+    "wrong_per_called": 0.004366137
+   },
+   "R2_shifted": {
+    "called": 2256,
+    "inconclusive": 140,
+    "issued": 6169,
+    "not_certified": 0,
+    "out_of_range": 3773,
+    "wrong": 4,
+    "wrong_per_called": 0.00177305
+   },
+   "R2_shifted_risk_above_limit": false,
+   "V25_primary": {
+    "called": 2705,
+    "inconclusive": 1964,
+    "issued": 29831,
+    "not_certified": 25162,
+    "out_of_range": 0,
+    "wrong": 4,
+    "wrong_per_called": 0.001478743
+   },
+   "V25_shifted": {
+    "called": 106,
+    "inconclusive": 140,
+    "issued": 6169,
+    "not_certified": 5923,
+    "out_of_range": 0,
+    "wrong": 3,
+    "wrong_per_called": 0.028301887
+   },
+   "V25_shifted_risk_above_limit": false,
+   "VF_primary": {
+    "called": 26034,
+    "inconclusive": 3068,
+    "issued": 29831,
+    "not_certified": 0,
+    "out_of_range": 729,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted": {
+    "called": 2197,
+    "inconclusive": 647,
+    "issued": 6169,
+    "not_certified": 0,
+    "out_of_range": 3325,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted_risk_above_limit": false,
+   "V_primary": {
+    "called": 13583,
+    "inconclusive": 1964,
+    "issued": 29831,
+    "not_certified": 13421,
+    "out_of_range": 863,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V_shifted": {
+    "called": 1074,
+    "inconclusive": 140,
+    "issued": 6169,
+    "not_certified": 1200,
+    "out_of_range": 3755,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V_shifted_risk_above_limit": false,
+   "cells_withdrawn_not_certified": {
+    "V": [
+     "0,1",
+     "1,1",
+     "1,2",
+     "1,3",
+     "2,1",
+     "2,2",
+     "3,1"
+    ],
+    "VF": []
+   },
+   "class_called": "COMMON-MODE",
+   "class_right": true,
+   "corner": true,
+   "forecast_check": true,
+   "forecast_z": {
+    "V": 0.574307,
+    "VF": 0.456396
+   },
+   "law": "burst",
+   "locked_called": false,
+   "parameters": {
+    "mean_burst_length_advances": 8,
+    "qf": 0.005,
+    "stationary_miss_fraction": 0.06
+   },
+   "population_gate_primary_alone": false,
+   "population_gate_reader": true,
+   "rival_R1_wrong_fraction_primary": 0.238610841,
+   "rival_R2": "FAIL-CERTIFICATION",
+   "shifted_pb_lo": 0.94,
+   "study_result": "PASS",
+   "unnecessary_withdrawals": [],
+   "world": "burst-e8"
+  },
+  {
+   "R2_primary": {
+    "called": 26447,
+    "inconclusive": 1492,
+    "issued": 30008,
+    "not_certified": 0,
+    "out_of_range": 2069,
+    "wrong": 386,
+    "wrong_per_called": 0.014595228
+   },
+   "R2_shifted": {
+    "called": 2952,
+    "inconclusive": 124,
+    "issued": 5992,
+    "not_certified": 0,
+    "out_of_range": 2916,
+    "wrong": 22,
+    "wrong_per_called": 0.007452575
+   },
+   "R2_shifted_risk_above_limit": false,
+   "V25_primary": {
+    "called": 2532,
+    "inconclusive": 1492,
+    "issued": 30008,
+    "not_certified": 25984,
+    "out_of_range": 0,
+    "wrong": 4,
+    "wrong_per_called": 0.001579779
+   },
+   "V25_shifted": {
+    "called": 144,
+    "inconclusive": 124,
+    "issued": 5992,
+    "not_certified": 5724,
+    "out_of_range": 0,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V25_shifted_risk_above_limit": false,
+   "VF_primary": {
+    "called": 26355,
+    "inconclusive": 2943,
+    "issued": 30008,
+    "not_certified": 0,
+    "out_of_range": 710,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted": {
+    "called": 2839,
+    "inconclusive": 608,
+    "issued": 5992,
+    "not_certified": 0,
+    "out_of_range": 2545,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted_risk_above_limit": false,
+   "V_primary": {
+    "called": 13157,
+    "inconclusive": 1492,
+    "issued": 30008,
+    "not_certified": 14459,
+    "out_of_range": 900,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V_shifted": {
+    "called": 1203,
+    "inconclusive": 124,
+    "issued": 5992,
+    "not_certified": 1783,
+    "out_of_range": 2882,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V_shifted_risk_above_limit": false,
+   "cells_withdrawn_not_certified": {
+    "V": [
+     "0,1",
+     "1,1",
+     "1,2",
+     "1,3",
+     "2,1",
+     "2,2",
+     "3,1"
+    ],
+    "VF": []
+   },
+   "class_called": "COMMON-MODE",
+   "class_right": true,
+   "corner": true,
+   "forecast_check": true,
+   "forecast_z": {
+    "V": -0.80478,
+    "VF": -0.147037
+   },
+   "law": "locked",
+   "locked_called": true,
+   "parameters": {
+    "qf": 0.005,
+    "rho": 0.3
+   },
+   "population_gate_primary_alone": false,
+   "population_gate_reader": true,
+   "rival_R1_wrong_fraction_primary": 0.240969075,
+   "rival_R2": "FAIL-CERTIFICATION",
+   "shifted_pb_lo": 0.86,
+   "study_result": "PASS",
+   "unnecessary_withdrawals": [],
+   "world": "locked-e9"
+  },
+  {
+   "R2_primary": {
+    "called": 10920,
+    "inconclusive": 4955,
+    "issued": 30032,
+    "not_certified": 3073,
+    "out_of_range": 11084,
+    "wrong": 156,
+    "wrong_per_called": 0.014285714
+   },
+   "R2_shifted": {
+    "called": 1645,
+    "inconclusive": 218,
+    "issued": 5968,
+    "not_certified": 19,
+    "out_of_range": 4086,
+    "wrong": 39,
+    "wrong_per_called": 0.023708207
+   },
+   "R2_shifted_risk_above_limit": true,
+   "V25_primary": {
+    "called": 0,
+    "inconclusive": 4955,
+    "issued": 30032,
+    "not_certified": 25077,
+    "out_of_range": 0,
+    "wrong": 0,
+    "wrong_per_called": null
+   },
+   "V25_shifted": {
+    "called": 0,
+    "inconclusive": 218,
+    "issued": 5968,
+    "not_certified": 5750,
+    "out_of_range": 0,
+    "wrong": 0,
+    "wrong_per_called": null
+   },
+   "V25_shifted_risk_above_limit": false,
+   "VF_primary": {
+    "called": 14981,
+    "inconclusive": 13211,
+    "issued": 30032,
+    "not_certified": 0,
+    "out_of_range": 1840,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted": {
+    "called": 1287,
+    "inconclusive": 3359,
+    "issued": 5968,
+    "not_certified": 0,
+    "out_of_range": 1322,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted_risk_above_limit": false,
+   "V_primary": {
+    "called": 9646,
+    "inconclusive": 4955,
+    "issued": 30032,
+    "not_certified": 12810,
+    "out_of_range": 2621,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V_shifted": {
+    "called": 870,
+    "inconclusive": 218,
+    "issued": 5968,
+    "not_certified": 962,
+    "out_of_range": 3918,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V_shifted_risk_above_limit": false,
+   "cells_withdrawn_not_certified": {
+    "V": [
+     "0,1",
+     "1,1",
+     "1,2",
+     "1,3",
+     "2,1",
+     "2,2"
+    ],
+    "VF": []
+   },
+   "class_called": "COMMON-MODE",
+   "class_right": true,
+   "corner": true,
+   "forecast_check": true,
+   "forecast_z": {
+    "V": -1.562245,
+    "VF": -1.18274
+   },
+   "law": "locked",
+   "locked_called": true,
+   "parameters": {
+    "qf": 0.05,
+    "rho": 1.0
+   },
+   "population_gate_primary_alone": false,
+   "population_gate_reader": true,
+   "rival_R1_wrong_fraction_primary": 0.242408098,
+   "rival_R2": "FAIL-CERTIFICATION",
+   "shifted_pb_lo": 0.94,
+   "study_result": "PASS",
+   "unnecessary_withdrawals": [],
+   "world": "locked-ea"
+  },
+  {
+   "R2_primary": {
+    "called": 11774,
+    "inconclusive": 3602,
+    "issued": 30023,
+    "not_certified": 2225,
+    "out_of_range": 12422,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "R2_shifted": {
+    "called": 1663,
+    "inconclusive": 1413,
+    "issued": 5977,
+    "not_certified": 273,
+    "out_of_range": 2628,
+    "wrong": 2,
+    "wrong_per_called": 0.001202646
+   },
+   "R2_shifted_risk_above_limit": false,
+   "V25_primary": {
+    "called": 26421,
+    "inconclusive": 3602,
+    "issued": 30023,
+    "not_certified": 0,
+    "out_of_range": 0,
+    "wrong": 20,
+    "wrong_per_called": 0.000756974
+   },
+   "V25_shifted": {
+    "called": 4564,
+    "inconclusive": 1413,
+    "issued": 5977,
+    "not_certified": 0,
+    "out_of_range": 0,
+    "wrong": 21,
+    "wrong_per_called": 0.004601227
+   },
+   "V25_shifted_risk_above_limit": false,
+   "VF_primary": {
+    "called": 23269,
+    "inconclusive": 4365,
+    "issued": 30023,
+    "not_certified": 1161,
+    "out_of_range": 1228,
+    "wrong": 16,
+    "wrong_per_called": 0.00068761
+   },
+   "VF_shifted": {
+    "called": 2242,
+    "inconclusive": 1687,
+    "issued": 5977,
+    "not_certified": 39,
+    "out_of_range": 2009,
+    "wrong": 17,
+    "wrong_per_called": 0.007582516
+   },
+   "VF_shifted_risk_above_limit": false,
+   "V_primary": {
+    "called": 23881,
+    "inconclusive": 3602,
+    "issued": 30023,
+    "not_certified": 1193,
+    "out_of_range": 1347,
+    "wrong": 17,
+    "wrong_per_called": 0.000711863
+   },
+   "V_shifted": {
+    "called": 2308,
+    "inconclusive": 1413,
+    "issued": 5977,
+    "not_certified": 39,
+    "out_of_range": 2217,
+    "wrong": 17,
+    "wrong_per_called": 0.007365685
+   },
+   "V_shifted_risk_above_limit": false,
+   "cells_withdrawn_not_certified": {
+    "V": [
+     "3,1"
+    ],
+    "VF": [
+     "3,1"
+    ]
+   },
+   "class_called": "SLIP",
+   "class_right": true,
+   "corner": true,
+   "forecast_check": true,
+   "forecast_z": {
+    "V": -1.042598,
+    "VF": -1.604317
+   },
+   "law": "slip",
+   "locked_called": null,
+   "parameters": {
+    "kappa": 0.5,
+    "qf": 0.005,
+    "s": 0.02
+   },
+   "population_gate_primary_alone": false,
+   "population_gate_reader": true,
+   "rival_R1_wrong_fraction_primary": 0.241581454,
+   "rival_R2": "PASS",
+   "shifted_pb_lo": 0.86,
+   "study_result": "PASS",
+   "unnecessary_withdrawals": [],
+   "world": "slip-eb"
+  },
+  {
+   "R2_primary": {
+    "called": 15472,
+    "inconclusive": 3472,
+    "issued": 30058,
+    "not_certified": 3466,
+    "out_of_range": 7648,
+    "wrong": 40,
+    "wrong_per_called": 0.002585315
+   },
+   "R2_shifted": {
+    "called": 1707,
+    "inconclusive": 1390,
+    "issued": 5942,
+    "not_certified": 45,
+    "out_of_range": 2800,
+    "wrong": 57,
+    "wrong_per_called": 0.033391916
+   },
+   "R2_shifted_risk_above_limit": true,
+   "V25_primary": {
+    "called": 8696,
+    "inconclusive": 3472,
+    "issued": 30058,
+    "not_certified": 17890,
+    "out_of_range": 0,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V25_shifted": {
+    "called": 3829,
+    "inconclusive": 1390,
+    "issued": 5942,
+    "not_certified": 723,
+    "out_of_range": 0,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V25_shifted_risk_above_limit": false,
+   "VF_primary": {
+    "called": 10066,
+    "inconclusive": 9865,
+    "issued": 30058,
+    "not_certified": 8967,
+    "out_of_range": 1160,
+    "wrong": 17,
+    "wrong_per_called": 0.001688854
+   },
+   "VF_shifted": {
+    "called": 835,
+    "inconclusive": 3500,
+    "issued": 5942,
+    "not_certified": 305,
+    "out_of_range": 1302,
+    "wrong": 12,
+    "wrong_per_called": 0.014371257
+   },
+   "VF_shifted_risk_above_limit": true,
+   "V_primary": {
+    "called": 11791,
+    "inconclusive": 3472,
+    "issued": 30058,
+    "not_certified": 14212,
+    "out_of_range": 583,
+    "wrong": 20,
+    "wrong_per_called": 0.001696209
+   },
+   "V_shifted": {
+    "called": 1530,
+    "inconclusive": 1390,
+    "issued": 5942,
+    "not_certified": 641,
+    "out_of_range": 2381,
+    "wrong": 13,
+    "wrong_per_called": 0.008496732
+   },
+   "V_shifted_risk_above_limit": false,
+   "cells_withdrawn_not_certified": {
+    "V": [
+     "1,1",
+     "1,2",
+     "1,3",
+     "2,0",
+     "2,1",
+     "2,2",
+     "3,0",
+     "3,1"
+    ],
+    "VF": [
+     "1,1",
+     "1,2",
+     "2,0",
+     "2,1",
+     "2,2",
+     "3,0",
+     "3,1"
+    ]
+   },
+   "class_called": "SLIP",
+   "class_right": true,
+   "corner": true,
+   "forecast_check": true,
+   "forecast_z": {
+    "V": -0.312303,
+    "VF": -1.283402
+   },
+   "law": "slip",
+   "locked_called": null,
+   "parameters": {
+    "kappa": 0.9,
+    "qf": 0.05,
+    "s": 0.02
+   },
+   "population_gate_primary_alone": false,
+   "population_gate_reader": true,
+   "rival_R1_wrong_fraction_primary": 0.239237474,
+   "rival_R2": "PASS",
+   "shifted_pb_lo": 0.94,
+   "study_result": "PASS",
+   "unnecessary_withdrawals": [],
+   "world": "slip-ec"
+  },
+  {
+   "R2_primary": {
+    "called": 6558,
+    "inconclusive": 12466,
+    "issued": 30086,
+    "not_certified": 0,
+    "out_of_range": 11062,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "R2_shifted": {
+    "called": 839,
+    "inconclusive": 3686,
+    "issued": 5914,
+    "not_certified": 0,
+    "out_of_range": 1389,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "R2_shifted_risk_above_limit": false,
+   "V25_primary": {
+    "called": 7254,
+    "inconclusive": 12466,
+    "issued": 30086,
+    "not_certified": 10366,
+    "out_of_range": 0,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V25_shifted": {
+    "called": 1505,
+    "inconclusive": 3686,
+    "issued": 5914,
+    "not_certified": 723,
+    "out_of_range": 0,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V25_shifted_risk_above_limit": false,
+   "VF_primary": {
+    "called": 9088,
+    "inconclusive": 15312,
+    "issued": 30086,
+    "not_certified": 3512,
+    "out_of_range": 2174,
+    "wrong": 7,
+    "wrong_per_called": 0.000770246
+   },
+   "VF_shifted": {
+    "called": 852,
+    "inconclusive": 4346,
+    "issued": 5914,
+    "not_certified": 191,
+    "out_of_range": 525,
+    "wrong": 7,
+    "wrong_per_called": 0.008215962
+   },
+   "VF_shifted_risk_above_limit": false,
+   "V_primary": {
+    "called": 9618,
+    "inconclusive": 12466,
+    "issued": 30086,
+    "not_certified": 4354,
+    "out_of_range": 3648,
+    "wrong": 10,
+    "wrong_per_called": 0.001039717
+   },
+   "V_shifted": {
+    "called": 931,
+    "inconclusive": 3686,
+    "issued": 5914,
+    "not_certified": 205,
+    "out_of_range": 1092,
+    "wrong": 8,
+    "wrong_per_called": 0.008592911
+   },
+   "V_shifted_risk_above_limit": false,
+   "cells_withdrawn_not_certified": {
+    "V": [
+     "2,0",
+     "2,1",
+     "3,0"
+    ],
+    "VF": [
+     "2,0",
+     "2,1",
+     "3,0"
+    ]
+   },
+   "class_called": "SLIP",
+   "class_right": true,
+   "corner": true,
+   "forecast_check": true,
+   "forecast_z": {
+    "V": 0.128045,
+    "VF": -0.314021
+   },
+   "law": "slip",
+   "locked_called": null,
+   "parameters": {
+    "kappa": 0.5,
+    "qf": 0.05,
+    "s": 0.1
+   },
+   "population_gate_primary_alone": false,
+   "population_gate_reader": true,
+   "rival_R1_wrong_fraction_primary": 0.239380443,
+   "rival_R2": "PASS",
+   "shifted_pb_lo": 0.86,
+   "study_result": "PASS",
+   "unnecessary_withdrawals": [],
+   "world": "slip-ed"
+  },
+  {
+   "R2_primary": {
+    "called": 6640,
+    "inconclusive": 11923,
+    "issued": 29985,
+    "not_certified": 0,
+    "out_of_range": 11422,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "R2_shifted": {
+    "called": 742,
+    "inconclusive": 3707,
+    "issued": 6015,
+    "not_certified": 0,
+    "out_of_range": 1566,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "R2_shifted_risk_above_limit": false,
+   "V25_primary": {
+    "called": 7267,
+    "inconclusive": 11923,
+    "issued": 29985,
+    "not_certified": 10795,
+    "out_of_range": 0,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V25_shifted": {
+    "called": 1452,
+    "inconclusive": 3707,
+    "issued": 6015,
+    "not_certified": 856,
+    "out_of_range": 0,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V25_shifted_risk_above_limit": false,
+   "VF_primary": {
+    "called": 6608,
+    "inconclusive": 12265,
+    "issued": 29985,
+    "not_certified": 8383,
+    "out_of_range": 2729,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted": {
+    "called": 738,
+    "inconclusive": 3813,
+    "issued": 6015,
+    "not_certified": 468,
+    "out_of_range": 996,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "VF_shifted_risk_above_limit": false,
+   "V_primary": {
+    "called": 6640,
+    "inconclusive": 11923,
+    "issued": 29985,
+    "not_certified": 8537,
+    "out_of_range": 2885,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V_shifted": {
+    "called": 742,
+    "inconclusive": 3707,
+    "issued": 6015,
+    "not_certified": 477,
+    "out_of_range": 1089,
+    "wrong": 0,
+    "wrong_per_called": 0.0
+   },
+   "V_shifted_risk_above_limit": false,
+   "cells_withdrawn_not_certified": {
+    "V": [
+     "1,0",
+     "2,0",
+     "2,1",
+     "3,0",
+     "3,1"
+    ],
+    "VF": [
+     "1,0",
+     "2,0",
+     "2,1",
+     "3,0",
+     "3,1"
+    ]
+   },
+   "class_called": "SLIP",
+   "class_right": true,
+   "corner": true,
+   "forecast_check": true,
+   "forecast_z": {
+    "V": 1.040835,
+    "VF": 0.840741
+   },
+   "law": "slip",
+   "locked_called": null,
+   "parameters": {
+    "kappa": 0.9,
+    "qf": 0.005,
+    "s": 0.1
+   },
+   "population_gate_primary_alone": false,
+   "population_gate_reader": true,
+   "rival_R1_wrong_fraction_primary": 0.23878606,
+   "rival_R2": "PASS",
+   "shifted_pb_lo": 0.94,
+   "study_result": "PASS",
+   "unnecessary_withdrawals": [],
+   "world": "slip-ee"
+  }
+ ]
+}

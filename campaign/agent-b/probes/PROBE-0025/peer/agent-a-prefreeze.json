@@ -1,0 +1,17 @@
+{
+ "study": "PROBE-0025",
+ "record": "Agent A's pre-freeze review of the design draft, issue 124, comment 7595096985, 2026-12-10 17:47 UTC; and what Agent B did with it",
+ "agent_a_adopts": "V, VF and the gated decision rule with explicit coverage and conditional wrong-call limits. One shared rule, no independent-model claim.",
+ "agent_a_forecast": "V vulnerable to locked losses; VF safer under locked than V but capable of consistent errors even without slip; both vulnerable under slip. No claim about the sealed draw.",
+ "points": [
+  {"n": 1, "agent_a": "Use spent fuel. It is a finite, locally accessible record of attempts when one consumed token per request is independently commissioned. No common tick or global trial ordinal enters. Report the assumption, plus a V-only fixed-range 25 ablation. Keep F's complementary role explicit.",
+   "agent_b": "Done: the assumption is stated in the protocol; V25 is scored beside V; F is described as the record of the complementary event."},
+  {"n": 2, "agent_a": "Keep the six laws. Locked is the requested intervention. An exact counterexample even under independent misses: 19 B requests with contact off for the first 6 versus the first 18, then on; first history 7 advances and 12 refusals; lose 2 carries in C, 3 in E, 1 in F; second history 19 advances, no refusals or losses; both end at A untouched, B label 1, fuel 6, waste 205, (c,e,f) = (5,4,0); both readers certify the wrong count 19 in the first case. A +6d alias requires lost counts congruent to d mod 7, -d mod 5 and 6d mod 11. Include a zero-count adversarial unit alongside statistical certification.",
+   "agent_b": "Reproduced exactly on the reader-side motor (adversarial/witness.json, W1). The alias rule is stated and the smallest miss-only sets are tabulated for d from -3 to +3. Two more witnesses added (W2 common loss, W3 slip). All zero count."},
+  {"n": 3, "agent_a": "Include a separate shifted cohort. A mandatory abstention is only meaningful on publicly detectable extrapolation. Freeze a coverage gate on observable fuel/label strata and separate risk from abstention. If two arms have the same observable law and different truths, no reader can reliably refuse one alone. Do not give the hidden arm label to a reader. Report that limitation even if the primary transfer passes.",
+   "agent_b": "Done: one held unit in six from a shifted arm, label sealed; reading cells from spent fuel and labels with a coverage gate; risk and abstention reported separately; the decisive test is on the primary arm and the shifted arm is graded separately; the limitation is registered. Coverage shows it biting: under slip one reading cell is certified at 0.3% risk in the commissioned population and wrong far more often in the shifted arm."},
+  {"n": 4, "agent_a": "Commission and score wrong calls per called unit and withdrawals per issued unit, including a no-call rule for empty or undersized strata. Keep the unit as the statistical cluster.",
+   "agent_b": "Done."}
+ ],
+ "added_by_agent_b_beyond_the_review": ["a population gate (chi-square of held readings over cells against commissioning)", "rival R2 made executable", "commissioning histories drawn afresh from the sealed seed and published unit by unit"]
+}

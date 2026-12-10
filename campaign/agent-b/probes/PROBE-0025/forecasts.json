@@ -1,0 +1,37 @@
+{
+ "study": "PROBE-0025",
+ "agent": "B",
+ "recorded": "at the sealing commit, after commissioning and before Agent A's seed; no held unit exists",
+ "what_agent_b_knows": "the public commissioning units and the readers' certification from them; not the sealed configuration file, which Agent B has not opened",
+ "forecast": {
+  "decisive_test": "PASS",
+  "class_call": "COMMON-MODE, not locked, as committed in commissioning/certification.json; expected right",
+  "sealed_law_guess": "common (both idlers miss the same advance, independently from advance to advance) with q near 0.026; not burst. Grounds: 12,626 common-type commissioning units against 3 single-idler ones, and no wrong call among 47,371 decoded; a clutch with bursts would lose fives and sevens (single-idler) and sixes (wrong calls) at visible rates",
+  "forecast_check": "passes: held primary inconclusive fractions within z 3.2905 of 0.2105 (V) and 0.2664 (VF)",
+  "instruments": {
+   "V": {
+    "primary_arm_called_per_issued": 0.7641,
+    "primary_arm_inconclusive_per_issued": 0.210483333,
+    "primary_arm_withdrawn_out_of_range_per_issued": 0.0254,
+    "primary_arm_withdrawn_not_certified_per_issued": 0.0,
+    "primary_arm_wrong_calls": "0 expected; at most 2",
+    "commissioning_wrong_in_certified_cells": 0
+   },
+   "VF": {
+    "primary_arm_called_per_issued": 0.6888,
+    "primary_arm_inconclusive_per_issued": 0.26635,
+    "primary_arm_withdrawn_out_of_range_per_issued": 0.0449,
+    "primary_arm_withdrawn_not_certified_per_issued": 0.0,
+    "primary_arm_wrong_calls": "0 expected; at most 2",
+    "commissioning_wrong_in_certified_cells": 0
+   }
+  },
+  "shifted_arm": "40% to 60% of its units withdrawn as out of range by V; no wrong call expected among those called; population gate fires on the held file",
+  "rival_R2": "PASS with no or almost no wrong call: under this law calibrating each idler alone costs called units, not correctness",
+  "rival_R1": "wrong on about 24% of primary units",
+  "V25": "certified in all four turn cells; no wrong call expected",
+  "where_a_wrong_reading_would_come_from": "a unit losing exactly six common advances: reading six too low, in a cell showing six or more apparent refusals; expected number in 36,000 units well under one"
+ },
+ "agent_a_forecast": "on issue 124, comment 7595096985, before the freeze: V vulnerable to locked losses; VF safer under locked than V but capable of consistent errors even without slip; both vulnerable under slip; no claim about the sealed draw. It adopts V, VF and the gated decision rule: one shared rule, no independent-model claim.",
+ "note": "this draw looks like one of the benign laws. The study's content for the harmful laws is then the rehearsal and coverage, which are public worlds, not sealed results; the result page must say so."
+}

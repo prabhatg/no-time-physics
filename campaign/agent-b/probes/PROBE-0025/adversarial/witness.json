@@ -1,0 +1,234 @@
+{
+ "agent": "B",
+ "kind": "adversarial units, zero count",
+ "rules": {
+  "common_loss": "a common loss of 6, 12, 18 or 24 aliases V by that many advances; VF then needs F to lose 5 modulo 11 per lost turn",
+  "idlers_alias_by_d_turns_when": "losses are congruent to d modulo 7 in C and to -d modulo 5 in E",
+  "refusal_register_agrees_when": "its losses are congruent to 6 d modulo 11",
+  "slip": "6, 12, ... refusals recorded as advances alias both instruments with no further fault"
+ },
+ "smallest_miss_only_alias_of_both_instruments": {
+  "+1 turns": {
+   "faults_in_all": 11,
+   "lost_in_C": 1,
+   "lost_in_E": 4,
+   "lost_in_F": 6,
+   "needs_at_least_advances": 4,
+   "needs_at_least_refusals": 6
+  },
+  "+2 turns": {
+   "faults_in_all": 6,
+   "lost_in_C": 2,
+   "lost_in_E": 3,
+   "lost_in_F": 1,
+   "needs_at_least_advances": 3,
+   "needs_at_least_refusals": 12
+  },
+  "+3 turns": {
+   "faults_in_all": 12,
+   "lost_in_C": 3,
+   "lost_in_E": 2,
+   "lost_in_F": 7,
+   "needs_at_least_advances": 3,
+   "needs_at_least_refusals": 18
+  },
+  "-1 turns": {
+   "faults_in_all": 12,
+   "lost_in_C": 6,
+   "lost_in_E": 1,
+   "lost_in_F": 5,
+   "needs_at_least_advances": 6,
+   "needs_at_least_refusals": 5
+  },
+  "-2 turns": {
+   "faults_in_all": 17,
+   "lost_in_C": 5,
+   "lost_in_E": 2,
+   "lost_in_F": 10,
+   "needs_at_least_advances": 12,
+   "needs_at_least_refusals": 10
+  },
+  "-3 turns": {
+   "faults_in_all": 11,
+   "lost_in_C": 4,
+   "lost_in_E": 3,
+   "lost_in_F": 4,
+   "needs_at_least_advances": 18,
+   "needs_at_least_refusals": 4
+  }
+ },
+ "study": "PROBE-0025",
+ "witnesses": [
+  {
+   "VF_wrong_in_first": true,
+   "V_wrong_in_first": true,
+   "every_final_label_identical": true,
+   "every_label_V_holds_identical": true,
+   "first": {
+    "V": 19,
+    "VF": 19,
+    "V_fixed_range_25": 19,
+    "labels_c_e_f": [
+     5,
+     4,
+     0
+    ],
+    "public_record": {
+     "A_label": 0,
+     "B_label": 1,
+     "fuel": [
+      17,
+      6
+     ],
+     "waste": [
+      0,
+      205
+     ]
+    },
+    "true_advances": 7,
+    "true_refusals": 12
+   },
+   "note": "Agent A's witness: independent misses, 2 in C, 3 in E, 1 in F, in the first history",
+   "second": {
+    "V": 19,
+    "VF": 19,
+    "V_fixed_range_25": 19,
+    "labels_c_e_f": [
+     5,
+     4,
+     0
+    ],
+    "public_record": {
+     "A_label": 0,
+     "B_label": 1,
+     "fuel": [
+      17,
+      6
+     ],
+     "waste": [
+      0,
+      205
+     ]
+    },
+    "true_advances": 19,
+    "true_refusals": 0
+   },
+   "true_advances_differ": true,
+   "witness": "W1"
+  },
+  {
+   "VF_wrong_in_first": false,
+   "V_wrong_in_first": true,
+   "every_final_label_identical": false,
+   "every_label_V_holds_identical": true,
+   "first": {
+    "V": 12,
+    "VF": null,
+    "V_fixed_range_25": 12,
+    "labels_c_e_f": [
+     5,
+     2,
+     0
+    ],
+    "public_record": {
+     "A_label": 0,
+     "B_label": 0,
+     "fuel": [
+      9,
+      7
+     ],
+     "waste": [
+      88,
+      222
+     ]
+    },
+    "true_advances": 18,
+    "true_refusals": 0
+   },
+   "note": "LAW-0039's pair; in the interrupted history both idlers are disengaged while the contact is off (six common losses)",
+   "second": {
+    "V": 12,
+    "VF": 12,
+    "V_fixed_range_25": 12,
+    "labels_c_e_f": [
+     5,
+     2,
+     6
+    ],
+    "public_record": {
+     "A_label": 0,
+     "B_label": 0,
+     "fuel": [
+      9,
+      7
+     ],
+     "waste": [
+      88,
+      222
+     ]
+    },
+    "true_advances": 12,
+    "true_refusals": 6
+   },
+   "true_advances_differ": true,
+   "witness": "W2"
+  },
+  {
+   "VF_wrong_in_first": true,
+   "V_wrong_in_first": true,
+   "every_final_label_identical": true,
+   "every_label_V_holds_identical": true,
+   "first": {
+    "V": 18,
+    "VF": 18,
+    "V_fixed_range_25": 18,
+    "labels_c_e_f": [
+     4,
+     3,
+     0
+    ],
+    "public_record": {
+     "A_label": 0,
+     "B_label": 0,
+     "fuel": [
+      9,
+      7
+     ],
+     "waste": [
+      88,
+      222
+     ]
+    },
+    "true_advances": 12,
+    "true_refusals": 6
+   },
+   "note": "LAW-0039's pair; in the continuous history all six refusals reach the registers as advances (slip)",
+   "second": {
+    "V": 18,
+    "VF": 18,
+    "V_fixed_range_25": 18,
+    "labels_c_e_f": [
+     4,
+     3,
+     0
+    ],
+    "public_record": {
+     "A_label": 0,
+     "B_label": 0,
+     "fuel": [
+      9,
+      7
+     ],
+     "waste": [
+      88,
+      222
+     ]
+    },
+    "true_advances": 18,
+    "true_refusals": 0
+   },
+   "true_advances_differ": true,
+   "witness": "W3"
+  }
+ ]
+}

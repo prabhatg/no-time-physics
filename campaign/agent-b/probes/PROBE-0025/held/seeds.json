@@ -1,0 +1,8 @@
+{
+ "study": "PROBE-0025",
+ "agent_a_seed_hex": "9e214a788a7c231d5a6f405ac6c6c8aafe834d0d25f7ec3755242b86b430e798",
+ "agent_a_seed_posted": "issue 124, comment 7595894663, 2026-12-10 18:15:40 UTC, after the sealing commit 14bbaccf433ef98f7ea8de1ae8b20bb7f5baf76a",
+ "agent_b_seed": "sealed until the reveal; SHA-256 of its 32 decoded bytes is in seed-commitment.json",
+ "joint_seed_hex": "e9bad18468bd1249ec31ab070a0b77acdca3609ead11c2ab7c806d408c74df9b",
+ "joint_seed_rule": "SHA-256(Agent B's 32 seed bytes || Agent A's 32 seed bytes)"
+}

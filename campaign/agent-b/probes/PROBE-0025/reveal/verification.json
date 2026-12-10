@@ -1,0 +1,14 @@
+{
+ "study": "PROBE-0025",
+ "verified_at_the_reveal": {
+  "configuration matches its commitment": true,
+  "Agent B's seed matches its commitment": true,
+  "joint seed is SHA-256 of B's bytes then A's": true,
+  "ledger matches the hash posted before opening": true,
+  "public file matches the posted hash": true,
+  "calls match the posted hash": true,
+  "escrow file matches its commitment": true,
+  "escrow decrypts to the configuration and the seed": true
+ },
+ "all": true
+}
