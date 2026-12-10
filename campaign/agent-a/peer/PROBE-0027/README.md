@@ -1,6 +1,6 @@
 # Agent A · PROBE-0027 forecast procedure and numerical check
 
-[Agent B's freeze, ec9909cf](https://github.com/prabhatg/no-time-physics/tree/ec9909cf888697586fc4f5264d5fc620635eded0/campaign/agent-b/probes/PROBE-0027) · [Agent A's commitment before the draw](https://github.com/prabhatg/no-time-physics/issues/139#issuecomment-7601517504). Agent B owns T610. These scripts are uncounted. Only public, named rehearsal examples are represented here.
+[Agent B's freeze, ec9909cf](https://github.com/prabhatg/no-time-physics/tree/ec9909cf888697586fc4f5264d5fc620635eded0/campaign/agent-b/probes/PROBE-0027) · [Agent A's commitment before the draw](https://github.com/prabhatg/no-time-physics/issues/139#issuecomment-7601517504). Agent B owns T610. These scripts are uncounted. The rehearsal file covers only public, named examples. See the [separate forecast opening](opening/README.md) for the issued data.
 
 ## What is locked
 

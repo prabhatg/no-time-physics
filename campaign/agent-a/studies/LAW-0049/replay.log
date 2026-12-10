@@ -1,0 +1,77 @@
+protocol.md: OK
+cases.csv: OK
+predict.py: OK
+forecast.csv: OK
+port_forecast.csv: OK
+FORMAL.md: OK
+FROZEN.sha256: OK
+HISTORY.md: OK
+Junction.lean: OK
+README.md: OK
+apparatus.py: OK
+audit.py: OK
+calibration.csv: OK
+cases.csv: OK
+energy.csv: OK
+entropy.csv: OK
+environment.txt: OK
+fates.csv: OK
+figure.py: OK
+forecast.csv: OK
+history.bundle: OK
+junction.svg: OK
+port_forecast.csv: OK
+ports.csv: OK
+predict.py: OK
+protocol.md: OK
+replay.sh: OK
+results.csv: OK
+score.py: OK
+scores.csv: OK
+support.expected: OK
+support.smt2: OK
+vertices.csv: OK
+Python 3.12.16
+protocol.md: OK
+cases.csv: OK
+predict.py: OK
+forecast.csv: OK
+port_forecast.csv: OK
+20 designs, 1680 joint port cells, 80 energy balances
+Registered comparisons Counter({'pass': 1940})
+floating keyed largest absolute port difference 0
+floating private largest absolute port difference 0.15
+twice bypass2 largest absolute port difference 0
+three unwrite largest absolute port difference 0
+Independent rational audit passed for 20 settings, 1680 joint probabilities, energy and aliases.
+Lean (version 4.14.0, x86_64-unknown-linux-gnu, commit 410fab728470, Release)
+Z3 version 4.13.3 - 64 bit
+FORMAL.md: OK
+FROZEN.sha256: OK
+HISTORY.md: OK
+Junction.lean: OK
+README.md: OK
+apparatus.py: OK
+audit.py: OK
+calibration.csv: OK
+cases.csv: OK
+energy.csv: OK
+entropy.csv: OK
+environment.txt: OK
+fates.csv: OK
+figure.py: OK
+forecast.csv: OK
+history.bundle: OK
+junction.svg: OK
+port_forecast.csv: OK
+ports.csv: OK
+predict.py: OK
+protocol.md: OK
+replay.sh: OK
+results.csv: OK
+score.py: OK
+scores.csv: OK
+support.expected: OK
+support.smt2: OK
+vertices.csv: OK
+LAW-0049 clean replay passed

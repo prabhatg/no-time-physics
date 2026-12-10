@@ -14,6 +14,8 @@ Develop the T and G tracks together where a shared physical rule can be tested. 
 
 ### Breadth across the B, T and G records
 
+At every theory checkpoint give a compact table across these areas, including condensed matter, fluids and plasma. For each, name the evidence or lack of new evidence, the scale or dynamical law supplied, and the next measurement that could disprove the claim. Distinguish correlated calibration errors from agreement enforced by the calibration itself.
+
 Keep the broader physics program active at each continuation. B numbers group five T/G experiments in publication order. Preserve earlier D-series controls on the identifiability of distance and other established project identifiers. At each handoff, identify the strongest transfer or counterexample for emergent time, and state independently which spatial reading was tested. Record which physical domains advanced and which lack dynamics or measurements. Carry a shared calibration across actual instruments when the models permit it.
 
 Across batches, revisit mechanics and relativity, quantum matter and measurement, electromagnetic, strong and weak interactions, statistical and many-body physics, gravity, astrophysics and cosmology. A targeted batch may go deep into one domain. Use extra sectors when they add a falsifiable observable. For a comparison with laboratory or astronomical data, supply the measurement and source, calibration, uncertainty and all assumptions connecting the event rule to that observation.
