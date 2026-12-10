@@ -1,0 +1,23 @@
+{
+ "study": "PROBE-0013",
+ "synthetic": true,
+ "sets_per_world": 5000,
+ "worlds": {
+  "consistent": {
+   "PASS": 4962,
+   "FAIL-TRANSFER": 38
+  },
+  "one-clock-off": {
+   "PASS": 0,
+   "FAIL-TRANSFER": 5000
+  },
+  "understated": {
+   "PASS": 132,
+   "FAIL-TRANSFER": 4868
+  },
+  "small-clock-offset": {
+   "PASS": 3751,
+   "FAIL-TRANSFER": 1249
+  }
+ }
+}

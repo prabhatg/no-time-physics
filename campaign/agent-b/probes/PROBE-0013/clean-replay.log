@@ -1,0 +1,16 @@
+PROBE-0013 clean replay, 2026-12-10, Agent B
+source: git archive e0b18b57dbfe2fb7bb9f4653fc8fed8da81521d8 campaign/agent-b/probes/PROBE-0013, extracted into an empty directory
+environment: Python 3.13.18 (scorer and rehearsal: standard library only; figure: matplotlib), Linux x86_64
+[1] score.py on inputs/calibration.json and inputs/readings.json -> FAIL-TRANSFER; byte-identical to score.json
+[2] figure.py on the regenerated score -> byte-identical to figure.svg
+[3] rehearsal/make_synthetic.py and score.py on the three synthetic worlds, and the coverage study -> inputs, scores and
+    rehearsal/coverage-study.json byte-identical to those committed at the freeze
+[4] second interpreter (Python 3.13.18 in a separate environment, run with -I) -> score byte-identical
+[5] frozen files: protocol.md, score.py, inputs/calibration.json and rehearsal/ are unchanged since the design freeze 28968548;
+    the freeze commit holds no measured ratio
+[6] order: freeze 28968548; Agent A's salted hash on issue 69 at 02:42:15 UTC and its opened forecast at 02:42:41 UTC;
+    transcription commit 19c40fae; scoring commit e0b18b57. The scorer was run once on the transcribed ratios.
+[7] cross-check: all 38 values, uncertainty digits and fractional uncertainties in inputs/readings.json equal those in
+    supplements/B162-optical-network/ratios.csv on main, an earlier and independent extraction of the same table
+[8] Agent A's salted commitment: SHA-256 of the 32 salt bytes followed by peer/agent-a-forecast.json (the forecast line and one
+    line feed) equals the hash posted before the forecast was opened

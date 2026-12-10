@@ -1,0 +1,429 @@
+{
+ "study": "PROBE-0013",
+ "agent": "B",
+ "source": "Coordinated international comparisons between optical clocks connected via fiber and satellite links, arXiv:2505.06763v1 (10 May 2025); campaign 20 February to 6 April 2022; EMPIR project ROCIT",
+ "units": "frequency ratios are dimensionless; uncertainties are fractional",
+ "direction": "a campaign ratio is clock_1 / clock_2; every row of Table 2 has the orientation of its reference ratio",
+ "reference_ratios": [
+  {
+   "numerator": "In+",
+   "denominator": "Yb+E3",
+   "value": "1.97377359155721949529833",
+   "fractional_uncertainty": 4.3e-15
+  },
+  {
+   "numerator": "In+",
+   "denominator": "Yb",
+   "value": "2.44532632412695457751580",
+   "fractional_uncertainty": 4.3e-15
+  },
+  {
+   "numerator": "In+",
+   "denominator": "Sr",
+   "value": "2.95274874987486625259606",
+   "fractional_uncertainty": 4.3e-15
+  },
+  {
+   "numerator": "Yb+E2",
+   "denominator": "Yb+E3",
+   "value": "1.07200737363420547263955",
+   "fractional_uncertainty": 6.9e-17
+  },
+  {
+   "numerator": "Yb+E3",
+   "denominator": "Yb",
+   "value": "1.23890923183225942789189",
+   "fractional_uncertainty": 4.7e-17
+  },
+  {
+   "numerator": "Yb+E3",
+   "denominator": "Sr+",
+   "value": "1.44368648949835140334278",
+   "fractional_uncertainty": 1.3e-15
+  },
+  {
+   "numerator": "Yb+E3",
+   "denominator": "Sr",
+   "value": "1.49599161854490055234503",
+   "fractional_uncertainty": 4.6e-17
+  },
+  {
+   "numerator": "Yb",
+   "denominator": "Sr+",
+   "value": "1.16528834591315527234457",
+   "fractional_uncertainty": 1.3e-15
+  },
+  {
+   "numerator": "Yb",
+   "denominator": "Sr",
+   "value": "1.20750703934333784506745",
+   "fractional_uncertainty": 1.3e-17
+  },
+  {
+   "numerator": "Sr+",
+   "denominator": "Sr",
+   "value": "1.03623025457883449845696",
+   "fractional_uncertainty": 1.3e-15
+  }
+ ],
+ "reference_note": "Table S1 of the campaign paper: ratios consistent with the CIPM 2021 recommended frequencies, from the least-squares adjustment of Margolis et al., Metrologia 61 (2024) 035005, on the literature available in 2021. A ratio between two clocks of one species has reference exactly 1",
+ "species": {
+  "LUH In+": "In+",
+  "PTB Yb+(E3)": "Yb+E3",
+  "NPL Yb+(E3)": "Yb+E3",
+  "PTB Yb+(E2)": "Yb+E2",
+  "INRIM Yb": "Yb",
+  "NMIJ Yb": "Yb",
+  "PTB Sr": "Sr",
+  "NPL Sr": "Sr",
+  "SYRTE Sr": "Sr",
+  "VTT Sr+": "Sr+"
+ },
+ "table_2_rows": [
+  {
+   "id": 1,
+   "clock_1": "LUH In+",
+   "clock_2": "PTB Yb+(E3)",
+   "link": "local"
+  },
+  {
+   "id": 2,
+   "clock_1": "LUH In+",
+   "clock_2": "INRIM Yb",
+   "link": "fiber"
+  },
+  {
+   "id": 3,
+   "clock_1": "LUH In+",
+   "clock_2": "PTB Sr",
+   "link": "local"
+  },
+  {
+   "id": 4,
+   "clock_1": "LUH In+",
+   "clock_2": "SYRTE Sr",
+   "link": "fiber"
+  },
+  {
+   "id": 5,
+   "clock_1": "PTB Yb+(E2)",
+   "clock_2": "PTB Yb+(E3)",
+   "link": "local"
+  },
+  {
+   "id": 6,
+   "clock_1": "PTB Yb+(E3)",
+   "clock_2": "INRIM Yb",
+   "link": "fiber"
+  },
+  {
+   "id": 7,
+   "clock_1": "NPL Yb+(E3)",
+   "clock_2": "NPL Sr",
+   "link": "local"
+  },
+  {
+   "id": 8,
+   "clock_1": "PTB Yb+(E3)",
+   "clock_2": "PTB Sr",
+   "link": "local"
+  },
+  {
+   "id": 9,
+   "clock_1": "PTB Yb+(E3)",
+   "clock_2": "SYRTE Sr",
+   "link": "fiber"
+  },
+  {
+   "id": 10,
+   "clock_1": "INRIM Yb",
+   "clock_2": "PTB Sr",
+   "link": "fiber"
+  },
+  {
+   "id": 11,
+   "clock_1": "INRIM Yb",
+   "clock_2": "SYRTE Sr",
+   "link": "fiber"
+  },
+  {
+   "id": 12,
+   "clock_1": "PTB Sr",
+   "clock_2": "SYRTE Sr",
+   "link": "fiber"
+  },
+  {
+   "id": 13,
+   "clock_1": "NPL Yb+(E3)",
+   "clock_2": "PTB Yb+(E3)",
+   "link": "GNSS"
+  },
+  {
+   "id": 14,
+   "clock_1": "NPL Yb+(E3)",
+   "clock_2": "INRIM Yb",
+   "link": "GNSS"
+  },
+  {
+   "id": 15,
+   "clock_1": "NPL Yb+(E3)",
+   "clock_2": "NMIJ Yb",
+   "link": "GNSS"
+  },
+  {
+   "id": 16,
+   "clock_1": "PTB Yb+(E3)",
+   "clock_2": "INRIM Yb",
+   "link": "GNSS"
+  },
+  {
+   "id": 17,
+   "clock_1": "PTB Yb+(E3)",
+   "clock_2": "NMIJ Yb",
+   "link": "GNSS"
+  },
+  {
+   "id": 18,
+   "clock_1": "NPL Yb+(E3)",
+   "clock_2": "VTT Sr+",
+   "link": "GNSS"
+  },
+  {
+   "id": 19,
+   "clock_1": "PTB Yb+(E3)",
+   "clock_2": "VTT Sr+",
+   "link": "GNSS"
+  },
+  {
+   "id": 20,
+   "clock_1": "NPL Yb+(E3)",
+   "clock_2": "PTB Sr",
+   "link": "GNSS"
+  },
+  {
+   "id": 21,
+   "clock_1": "NPL Yb+(E3)",
+   "clock_2": "SYRTE Sr",
+   "link": "GNSS"
+  },
+  {
+   "id": 22,
+   "clock_1": "PTB Yb+(E3)",
+   "clock_2": "NPL Sr",
+   "link": "GNSS"
+  },
+  {
+   "id": 23,
+   "clock_1": "PTB Yb+(E3)",
+   "clock_2": "SYRTE Sr",
+   "link": "GNSS"
+  },
+  {
+   "id": 24,
+   "clock_1": "INRIM Yb",
+   "clock_2": "NMIJ Yb",
+   "link": "GNSS"
+  },
+  {
+   "id": 25,
+   "clock_1": "INRIM Yb",
+   "clock_2": "VTT Sr+",
+   "link": "GNSS"
+  },
+  {
+   "id": 26,
+   "clock_1": "NMIJ Yb",
+   "clock_2": "VTT Sr+",
+   "link": "GNSS"
+  },
+  {
+   "id": 27,
+   "clock_1": "INRIM Yb",
+   "clock_2": "NPL Sr",
+   "link": "GNSS"
+  },
+  {
+   "id": 28,
+   "clock_1": "INRIM Yb",
+   "clock_2": "PTB Sr",
+   "link": "GNSS"
+  },
+  {
+   "id": 29,
+   "clock_1": "INRIM Yb",
+   "clock_2": "SYRTE Sr",
+   "link": "GNSS"
+  },
+  {
+   "id": 30,
+   "clock_1": "NMIJ Yb",
+   "clock_2": "NPL Sr",
+   "link": "GNSS"
+  },
+  {
+   "id": 31,
+   "clock_1": "NMIJ Yb",
+   "clock_2": "PTB Sr",
+   "link": "GNSS"
+  },
+  {
+   "id": 32,
+   "clock_1": "NMIJ Yb",
+   "clock_2": "SYRTE Sr",
+   "link": "GNSS"
+  },
+  {
+   "id": 33,
+   "clock_1": "VTT Sr+",
+   "clock_2": "NPL Sr",
+   "link": "GNSS"
+  },
+  {
+   "id": 34,
+   "clock_1": "VTT Sr+",
+   "clock_2": "PTB Sr",
+   "link": "GNSS"
+  },
+  {
+   "id": 35,
+   "clock_1": "VTT Sr+",
+   "clock_2": "SYRTE Sr",
+   "link": "GNSS"
+  },
+  {
+   "id": 36,
+   "clock_1": "NPL Sr",
+   "clock_2": "PTB Sr",
+   "link": "GNSS"
+  },
+  {
+   "id": 37,
+   "clock_1": "NPL Sr",
+   "clock_2": "SYRTE Sr",
+   "link": "GNSS"
+  },
+  {
+   "id": 38,
+   "clock_1": "PTB Sr",
+   "clock_2": "SYRTE Sr",
+   "link": "GNSS"
+  }
+ ],
+ "flagged_unreliable_by_the_authors": {
+  "ids": [
+   14,
+   16,
+   24,
+   25,
+   27,
+   28,
+   29
+  ],
+  "quote": "we therefore consider the results of all the frequency ratios via GNSS to INRIM to be unreliable",
+  "where": "section 5.1"
+ },
+ "other_author_remarks_seen": [
+  "the PTB Sr clock may also have had issues during this campaign (section 5.1)",
+  "larger-than-expected scatter and an uncontrolled shift are described for the SYRTE Sr clock",
+  "Table 2 caption: some ratios may have significantly larger uncertainties than shown",
+  "242 non-zero correlation coefficients between ratios are listed in Table S3; not used by the registered rule"
+ ],
+ "sets": {
+  "primary_31": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   15,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   26,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38
+  ],
+  "all_38": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38
+  ],
+  "fiber_and_local_12": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "same_species_6": [
+   12,
+   13,
+   24,
+   36,
+   37,
+   38
+  ]
+ },
+ "where_read": "the paper was read on 2026-12-10 through an extraction model instructed to withhold every measured value, uncertainty, deviation and consistency statement of Table 2 and the result figures. No held-out value had been seen when this file was frozen"
+}
