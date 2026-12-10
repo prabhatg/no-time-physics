@@ -1,0 +1,34 @@
+{
+  "kind": "calibration-free design check, three nonempty arms",
+  "histories_checked_through_14": 32767,
+  "arm_sensitivity": [
+    {
+      "N": 1024,
+      "reject_at_or_below": 464,
+      "reject_at_or_above": 560,
+      "false_rejection": 0.002971765450284213,
+      "power_for_55_percent": 0.5922698170362158
+    },
+    {
+      "N": 2048,
+      "reject_at_or_below": 957,
+      "reject_at_or_above": 1091,
+      "false_rejection": 0.003283953191695282,
+      "power_for_55_percent": 0.9444788437697417
+    }
+  ],
+  "two_to_one_flux_example": {
+    "input": [
+      1024,
+      2048
+    ],
+    "mean_corrected_rotor_ticks": [
+      170.66666666666666,
+      341.3333333333333
+    ],
+    "mean_corrected_storage_ticks": [
+      102.4,
+      204.8
+    ]
+  }
+}
