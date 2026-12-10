@@ -1,0 +1,206 @@
+{
+ "K0_statistic_not_silent": {
+  "outside": true,
+  "reading": "OPERA-2011-first-version",
+  "z_against_candidate": 6.043390217474384
+ },
+ "agent": "B",
+ "calibration": {
+  "consistency_chi2_1dof": 0.8669691153376374,
+  "readings": [
+   "MINOS-2007",
+   "OPERA-2011"
+  ],
+  "rival_eps": 2.4292270109928464e-05,
+  "rival_sd": 4.271462345137552e-06
+ },
+ "candidate_one_speed": {
+  "each": {
+   "all_inside": true,
+   "family_limit_99": 3.143980287069073,
+   "largest": 0.909090909090909,
+   "z": {
+    "Borexino-2012-bunched": -0.2681606092615964,
+    "ICARUS-2011-short-bunch": 0.02927560814506838,
+    "ICARUS-2012-bunched": 0.039245875413911155,
+    "LVD-2012-bunched": 0.09214426752509265,
+    "MINOS-2015": 0.909090909090909,
+    "OPERA-2012-bunched-neutrino": 0.19824558013652693
+   }
+  },
+  "forecast": 0.0,
+  "forecast_sd": 0.0,
+  "independent": {
+   "inside": true,
+   "sd": 5.182147382182456e-07,
+   "z": 0.45691856346244225
+  },
+  "pooled_residual": 2.3678193375174635e-07,
+  "scatter_independent": {
+   "Q": 0.9485455694019576,
+   "dof": 6,
+   "note": "reported; not in the verdict"
+  },
+  "shared": {
+   "inside": true,
+   "sd": 9.720226753187603e-07,
+   "z": 0.2435971297419551
+  },
+  "z_limit": 2.5758293035489004
+ },
+ "checks": {
+  "K0_statistic_not_silent_on_seen_2011_reading": true,
+  "K1_candidate_pooled_inside_and_no_single_reading_outside": true,
+  "K2_rival_pooled_outside": true,
+  "complete_at_least_five_readings_with_one_outside_gran_sasso": true
+ },
+ "held_out": [
+  {
+   "eps": 1.2299643678810123e-07,
+   "group": "LNGS",
+   "id": "ICARUS-2011-short-bunch",
+   "stat": 2.0089418008723202e-06,
+   "sys_minus": 3.689893103643037e-06,
+   "sys_plus": 3.689893103643037e-06
+  },
+  {
+   "eps": 4e-08,
+   "group": "LNGS",
+   "id": "ICARUS-2012-bunched",
+   "stat": 2.8e-07,
+   "sys_minus": 9.8e-07,
+   "sys_plus": 9.8e-07
+  },
+  {
+   "eps": -3.283273547475563e-07,
+   "group": "LNGS",
+   "id": "Borexino-2012-bunched",
+   "stat": 2.872864354041117e-07,
+   "sys_minus": 1.1901866609598914e-06,
+   "sys_plus": 1.1901866609598914e-06
+  },
+  {
+   "eps": 1.2298473576630902e-07,
+   "group": "LNGS",
+   "id": "LVD-2012-bunched",
+   "stat": 2.4596947153261803e-07,
+   "sys_minus": 1.3118371815072965e-06,
+   "sys_plus": 1.3118371815072965e-06
+  },
+  {
+   "eps": 2.4597413678518974e-07,
+   "group": "LNGS",
+   "id": "OPERA-2012-bunched-neutrino",
+   "stat": 1.639827578567932e-07,
+   "sys_minus": 1.2298706839259488e-06,
+   "sys_plus": 1.2298706839259488e-06
+  },
+  {
+   "eps": 1e-06,
+   "group": "",
+   "id": "MINOS-2015",
+   "stat": 1.1e-06,
+   "sys_minus": 0.0,
+   "sys_plus": 0.0
+  }
+ ],
+ "kind": "retrospective comparison of published measurements",
+ "lane": "PROBE-0011",
+ "n_held_out": 6,
+ "pooled_held_out": {
+  "eps": 2.3678193375174635e-07,
+  "sd_independent_reported": 5.182147382182456e-07,
+  "sd_shared_used_for_decisions": 9.720226753187603e-07
+ },
+ "reported_not_scored": [
+  {
+   "eps": 6.96926720891371e-07,
+   "group": "LNGS",
+   "id": "OPERA-2012-bunched-antineutrino",
+   "stat": 5.739396524987761e-07,
+   "sys_minus": 1.2708663733901473e-06,
+   "sys_plus": 1.2708663733901473e-06,
+   "z_against_candidate": 0.49978387723217654
+  },
+  {
+   "eps": -3.689542072989271e-07,
+   "group": "LNGS",
+   "id": "LVD-2012-bunched-main-text-value",
+   "stat": 2.4596947153261803e-07,
+   "sys_minus": 1.3118371815072965e-06,
+   "sys_plus": 1.3118371815072965e-06,
+   "z_against_candidate": -0.27643280257527797
+  }
+ ],
+ "reported_rival_MINOS_2007_alone": {
+  "each": {
+   "all_inside": true,
+   "family_limit_99": 3.143980287069073,
+   "largest": 1.7683669721725812,
+   "z": {
+    "Borexino-2012-bunched": -1.7683669721725812,
+    "ICARUS-2011-short-bunch": -1.7362535441924525,
+    "ICARUS-2012-bunched": -1.7561571147339103,
+    "LVD-2012-bunched": -1.7525247075933201,
+    "MINOS-2015": -1.7228989545638045,
+    "OPERA-2012-bunched-neutrino": -1.748539181490901
+   }
+  },
+  "forecast": 5.1e-05,
+  "forecast_sd": 2.9e-05,
+  "independent": {
+   "inside": true,
+   "sd": 2.900462974276532e-05,
+   "z": -1.7501763861995248
+  },
+  "pooled_residual": -5.0763218066248254e-05,
+  "scatter_independent": {
+   "Q": 18.32289885719318,
+   "dof": 6,
+   "note": "reported; not in the verdict"
+  },
+  "shared": {
+   "inside": true,
+   "sd": 2.9016285566580258e-05,
+   "z": -1.7494733414367551
+  },
+  "z_limit": 2.5758293035489004
+ },
+ "rival_carrier_offset": {
+  "each": {
+   "all_inside": false,
+   "family_limit_99": 3.143980287069073,
+   "largest": 5.540843268091113,
+   "z": {
+    "Borexino-2012-bunched": -5.540843268091113,
+    "ICARUS-2011-short-bunch": -4.034012605501428,
+    "ICARUS-2012-bunched": -5.522703011857979,
+    "LVD-2012-bunched": -5.400798058126473,
+    "MINOS-2015": -5.28070419873597,
+    "OPERA-2012-bunched-neutrino": -5.4060700236131405
+   }
+  },
+  "forecast": 2.4292270109928464e-05,
+  "forecast_sd": 4.271462345137552e-06,
+  "independent": {
+   "inside": false,
+   "sd": 4.302782481236368e-06,
+   "z": -5.590681908992197
+  },
+  "pooled_residual": -2.4055488176176718e-05,
+  "scatter_independent": {
+   "Q": 163.7544999794992,
+   "dof": 6,
+   "note": "reported; not in the verdict"
+  },
+  "shared": {
+   "inside": false,
+   "sd": 4.380664178781779e-06,
+   "z": -5.4912878948110375
+  },
+  "z_limit": 2.5758293035489004
+ },
+ "synthetic": false,
+ "units": "eps = (v - c)/c, dimensionless; positive = neutrinos early",
+ "verdict": "PASS: the later readings keep the speed of light and exclude the offset calibrated in 2011"
+}
