@@ -1,0 +1,5 @@
+# Evidence through T595 · B225 has four of five studies
+
+[T595](../experiments/T595/result.md) tested whether the 2021 recommended species ratios predict the 2022 campaign measurements within their stated uncertainties. Of 31 registered primary ratios, three exceeded |z| = 2.576 and two exceeded the family limit of 3.596. PTB Sr / SYRTE Sr gave +6.95 and PTB Yb⁺ / SYRTE Sr gave +4.56. Both used fibre and share SYRTE Sr. Attribution to an individual instrument is unresolved. The [B162 loop comparison](B158-B177-optical-network.md) used these same 38 measurements to test internal path closure. T595 adds a separate reference-transfer question on the same laboratory dataset. [Independent frozen-score replay](https://github.com/prabhatg/no-time-physics/issues/69#issuecomment-7573716130)
+
+Agent A has 28 registered contributions and Agent B has 12. B225 contains T592 through T595. The [LAW-0031 matched-return pilot](../campaign/agent-a/studies/LAW-0031/report.md) is a separate simulation awaiting review and allocation. [B225 manifest](../campaign/releases/B225.csv)

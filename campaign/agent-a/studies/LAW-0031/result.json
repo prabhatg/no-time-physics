@@ -1,0 +1,86 @@
+{
+  "short calibration": {
+    "returns": 1,
+    "predicted_XY": [
+      0.8660254037844387,
+      0.49999999999999994
+    ],
+    "measured_XY": [
+      0.8660254037844384,
+      0.4999999999999998
+    ],
+    "visibility": 0.9999999999999997
+  },
+  "three positive": {
+    "returns": 3,
+    "predicted_XY": [
+      0.0,
+      1.0
+    ],
+    "measured_XY": [
+      1.942890293094024e-16,
+      0.9999999999999993
+    ],
+    "visibility": 0.9999999999999993
+  },
+  "middle negative": {
+    "returns": 3,
+    "predicted_XY": [
+      0.8660254037844387,
+      0.49999999999999994
+    ],
+    "measured_XY": [
+      0.866025403784438,
+      0.4999999999999996
+    ],
+    "visibility": 0.9999999999999993
+  },
+  "middle travelling": {
+    "returns": 3,
+    "predicted_XY": [
+      0.43301270189221946,
+      0.75
+    ],
+    "measured_XY": [
+      0.43301270189221924,
+      0.7499999999999997
+    ],
+    "visibility": 0.8660254037844383
+  },
+  "unequal area": {
+    "returns": 3,
+    "predicted_XY": [
+      0.0,
+      1.0
+    ],
+    "measured_XY": [
+      -5.551115123125783e-17,
+      0.9999999999999992
+    ],
+    "visibility": 0.9999999999999992
+  },
+  "reversed area": {
+    "returns": 3,
+    "predicted_XY": [
+      0.0,
+      1.0
+    ],
+    "measured_XY": [
+      5.551115123125783e-17,
+      0.9999999999999991
+    ],
+    "visibility": 0.9999999999999991
+  },
+  "zero drive": {
+    "returns": 3,
+    "predicted_XY": [
+      1.0,
+      0.0
+    ],
+    "measured_XY": [
+      0.9999999999999991,
+      0.0
+    ],
+    "visibility": 0.9999999999999991
+  }
+}
