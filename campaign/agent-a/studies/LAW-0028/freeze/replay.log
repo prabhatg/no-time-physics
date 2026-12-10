@@ -1,0 +1,6 @@
+LAW-0028 prospective freeze replay
+Python 3.12.16
+python predict.py: FORECAST_FROZEN; seven rows; q7-q5 = 0.37283; primary = [-130.005, -32.757] kHz
+python -m unittest -v test_score_roots.py: 3 tests, OK
+project_inputs.py source projection versus calibration.csv: exact match
+No target central value or raw EMM-shift record was inspected.

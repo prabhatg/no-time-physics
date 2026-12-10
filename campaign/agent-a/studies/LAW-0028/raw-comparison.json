@@ -1,0 +1,15 @@
+{
+  "description": "Raw WLS minus published root. Combined sigma is descriptive because both readers use the same measurements.",
+  "rows": [
+    {"measurement_id": 1, "delta_khz": 1.523866, "combined_stat_khz": 3.441909, "descriptive_z": 0.442739},
+    {"measurement_id": 2, "delta_khz": 1.887776, "combined_stat_khz": 8.361556, "descriptive_z": 0.225769},
+    {"measurement_id": 3, "delta_khz": 2.396765, "combined_stat_khz": 5.519211, "descriptive_z": 0.434259},
+    {"measurement_id": 4, "delta_khz": 1.371977, "combined_stat_khz": 6.110140, "descriptive_z": 0.224541},
+    {"measurement_id": 5, "delta_khz": 2.573077, "combined_stat_khz": 9.778993, "descriptive_z": 0.263123},
+    {"measurement_id": 6, "delta_khz": 1.242276, "combined_stat_khz": 4.881574, "descriptive_z": 0.254483},
+    {"measurement_id": 7, "delta_khz": -0.077977, "combined_stat_khz": 6.644633, "descriptive_z": -0.011735}
+  ],
+  "published_primary_khz": -108.900000,
+  "raw_fit_primary_khz": -111.551054,
+  "primary_difference_khz": -2.651054
+}

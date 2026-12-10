@@ -1,0 +1,25 @@
+{
+  "calibration_mg": 0.044412385152102996,
+  "calibration_sd_mg": 0.013420727975459073,
+  "threshold": 2.576,
+  "2021": {
+    "D_mg": 0.03305524619151731,
+    "u_D_mg": 0.015495072615301541,
+    "z_gap": -0.5540310267730567,
+    "z_zero": 2.1332746875206587,
+    "gap_inside": true,
+    "zero_inside": true
+  },
+  "2024": {
+    "D_mg": 0.01258349550286576,
+    "u_D_mg": 0.013627154131135057,
+    "z_gap": -1.6641427375927187,
+    "z_zero": 0.9234133100553427,
+    "gap_inside": true,
+    "zero_inside": true
+  },
+  "xrcd_rho_05_outcome": "UNRESOLVED",
+  "outcome": "UNRESOLVED",
+  "b_score_commit": "4073ce52837e1deda164b72c99fdf28c803bb408",
+  "public_main": "972ec737584536a50641be5278bff64de0fd269c"
+}
