@@ -43,15 +43,25 @@ canonical, lists = set(), {}
 for n in range(221, 227):
     lines = [l.split(None, 1) for l in (checkout / ("campaign/agent-b/releases/B%d.sha256" % n)).read_text().splitlines() if l.strip()]
     lists[n] = [(h, name.strip()) for h, name in lines]
-    canonical |= {"/".join(name.split("/")[:2]) for _, name in lists[n] if name.startswith(("experiments/", "docs/", "supplements/"))}
+    canonical |= {"/".join(name.split("/")[:2]) for _, name in lists[n] if name.startswith("experiments/")}
 if canonical:
     run(["git", "sparse-checkout", "add"] + sorted(canonical), checkout)
+
+
+def listed(name):
+    """Hash of a listed file: from the checkout, or straight from the commit for single files outside it (docs pages)."""
+    f = checkout / name
+    if f.exists():
+        return digest(f)
+    r = subprocess.run(["git", "cat-file", "blob", "HEAD:" + name], cwd=checkout, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL)
+    return hashlib.sha256(r.stdout).hexdigest() if r.returncode == 0 else None
+
+
 # Two entries of the B221 list were already stale on main before this revision: the shared B221 manifest and the
 # task-graph snapshot were both revised after B221 closed.  They are reported, not required, and not touched here.
 KNOWN_STALE = {221: {"campaign/releases/B221.csv", "campaign/agent-b/beads/beads.jsonl"}}
-c["lane_checksum_lists"] = {"B%d" % n: all((checkout / name).exists() and digest(checkout / name) == h for h, name in rows if name not in KNOWN_STALE.get(n, ()))
-                            for n, rows in lists.items()}
-c["stale_before_this_revision_not_required"] = {"B%d" % n: sorted(name for h, name in lists[n] if name in v and digest(checkout / name) != h) for n, v in KNOWN_STALE.items()}
+c["lane_checksum_lists"] = {"B%d" % n: all(listed(name) == h for h, name in rows if name not in KNOWN_STALE.get(n, ())) for n, rows in lists.items()}
+c["stale_before_this_revision_not_required"] = {"B%d" % n: sorted(name for h, name in lists[n] if name in v and listed(name) != h) for n, v in KNOWN_STALE.items()}
 c["lane_checksum_files"] = sum(len(v) for v in lists.values())
 c["ledger_named_in_every_list"] = all(any(name.endswith("releases/proposals.csv") for _, name in rows) for rows in lists.values())
 c["proposal_files_in_B226_list"] = {name for _, name in lists[226]} >= {"campaign/agent-b/archives/PROBE-0019.zip", "campaign/agent-b/releases/verify_p19.py"}
