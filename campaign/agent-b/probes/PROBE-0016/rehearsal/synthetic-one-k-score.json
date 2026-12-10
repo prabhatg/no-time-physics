@@ -1,0 +1,111 @@
+{
+ "lane": "PROBE-0016",
+ "agent": "B",
+ "kind": "retrospective comparison of published measurements",
+ "synthetic": true,
+ "units": "parts per million of 1.380649e-23 J/K",
+ "family_limit_99": 3.0233414397391534,
+ "missing_ids": [],
+ "held_out": {
+  "PTB-17": {
+   "class": "dielectric",
+   "difference_ppm": 1.4775659852721437,
+   "u_ppm": 1.8976582752024589,
+   "combined_u_ppm": 1.9906049717830647,
+   "z": 0.7422698155669875
+  },
+  "NIM/NIST-17": {
+   "class": "noise",
+   "difference_ppm": 3.157935144993405,
+   "u_ppm": 2.3974232408092138,
+   "combined_u_ppm": 2.471647106650793,
+   "z": 1.2776642492756853
+  },
+  "NIM/NIST-15": {
+   "class": "noise",
+   "difference_ppm": -3.0203187051886466,
+   "u_ppm": 3.9981197248540354,
+   "combined_u_ppm": 4.043063511560262,
+   "z": -0.7470371653951765
+  },
+  "NIST-17": {
+   "class": "noise",
+   "difference_ppm": -4.280595574979593,
+   "u_ppm": 4.997649656067545,
+   "combined_u_ppm": 5.033676917426776,
+   "z": -0.850391402785509
+  }
+ },
+ "decision": {
+  "largest_abs_z": 1.2776642492756853,
+  "largest_id": "NIM/NIST-17",
+  "beyond_family_limit": [],
+  "beyond_2.576": []
+ },
+ "class_means_not_in_the_decision": {
+  "dielectric": {
+   "determinations": 1,
+   "mean_difference_ppm": 1.4775659852721437,
+   "sd_ppm": 1.9906049717830647,
+   "z": 0.7422698155669875
+  },
+  "noise": {
+   "determinations": 3,
+   "mean_difference_ppm": 0.6837035349370306,
+   "sd_ppm": 1.9942365379022557,
+   "z": 0.3428397393903036
+  }
+ },
+ "acoustic_controls_read_before_the_freeze": {
+  "family_limit_99": 3.260767488420533,
+  "rows": {
+   "NPL-17": {
+    "difference_ppm": -0.13037346928871857,
+    "combined_u_ppm": 0.9026526833169582,
+    "z": -0.1444337026835593
+   },
+   "LNE-15": {
+    "difference_ppm": -0.07242970516039919,
+    "combined_u_ppm": 1.142053621205366,
+    "z": -0.06342058184969825
+   },
+   "INRIM-15": {
+    "difference_ppm": 1.5210238083683831,
+    "combined_u_ppm": 1.231643656537479,
+    "z": 1.234954445057947
+   },
+   "LNE-11": {
+    "difference_ppm": -0.7967267567643912,
+    "combined_u_ppm": 1.475062198687101,
+    "z": -0.5401309568325516
+   },
+   "NIST-88": {
+    "difference_ppm": 1.0140158722455888,
+    "combined_u_ppm": 1.907928220022194,
+    "z": 0.5314748540350187
+   },
+   "NIM-17": {
+    "difference_ppm": -0.28971882064159676,
+    "combined_u_ppm": 2.1152574266284976,
+    "z": -0.13696622311515944
+   },
+   "LNE-09": {
+    "difference_ppm": 0.6518673464435928,
+    "combined_u_ppm": 2.8019056745897446,
+    "z": 0.23265142447703535
+   },
+   "NPL-10": {
+    "difference_ppm": 0.7242970516039919,
+    "combined_u_ppm": 3.2383829039762375,
+    "z": 0.22366010230435268
+   },
+   "UVa/CEM-17": {
+    "difference_ppm": -1.5210238083683831,
+    "combined_u_ppm": 6.762735622681613,
+    "z": -0.22491250482526698
+   }
+  },
+  "beyond_family_limit": []
+ },
+ "verdict": "PASS: the acoustic value predicts every dielectric and noise reading at the stated uncertainties"
+}
