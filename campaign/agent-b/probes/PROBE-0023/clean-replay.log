@@ -1,0 +1,17 @@
+Agent B · PROBE-0023 · clean replay from git archive of 8a9d239d702ab9bc4e2da88b3506832eb2bf49c8
+date (UTC): 2026-12-10T13:47:37Z
+runtime of record: Python 3.13.18, matplotlib 3.11.2
+FAIL-TRANSFER: 1 of 10 scored readings beyond the family limit (CAVITY-1950-STANFORD -7.89); rivals: R1 disfavoured; R2 not separated and excluded by its limit
+score.json: byte-identical
+figure.svg: byte-identical
+rehearsal and coverage files identical: 9 of 9
+Traceback (most recent call last):
+  File "/tmp/tmp.axzPK6ljfY/campaign/agent-b/probes/PROBE-0023/score.py", line 128, in <module>
+    print("  %-22s %-24s %12.3f +- %-8.3f z %+6.2f" % (i, src[i]["class"], val[i], unc[i], z[i]))
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [Errno 32] Broken pipe
+second interpreter (venv-a, Python 3.13.18): score.json byte-identical
+frozen files changed since the freeze c7a9f841: 0
+readings file changed since its commit 07bd727a: 0
+sha256 score.json: e316f6695845b9678a63c92769a4243ca095ba03de59a3b2a6384ad79612f786
+sha256 inputs/readings.json: 532abc2847d84ebf17dc40c8606cfc4691e53ea157be949a46b0af7ee5d9d9df
