@@ -1,0 +1,222 @@
+{
+  "fixture": {
+    "mode": "synthetic",
+    "calibration": {
+      "F_A_Hz": 14350000,
+      "q_A": 0.34,
+      "q_C": 0.8,
+      "a_A": 0.0011,
+      "a_C": 0.0011
+    },
+    "covariance_order": [
+      "F_A_Hz",
+      "F_C_Hz",
+      "q_A",
+      "q_C",
+      "a_A",
+      "a_C"
+    ],
+    "covariance": [
+      [
+        5625.0,
+        625.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        625.0,
+        5625.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1e-08,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1e-08,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        4e-08,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        4e-08
+      ]
+    ],
+    "qualification_points": [
+      {
+        "setting": "A",
+        "offset_khz": -20,
+        "bounded_motion": true,
+        "three_modes_identified": true,
+        "record": "synthetic:A/-20"
+      },
+      {
+        "setting": "A",
+        "offset_khz": -10,
+        "bounded_motion": true,
+        "three_modes_identified": true,
+        "record": "synthetic:A/-10"
+      },
+      {
+        "setting": "A",
+        "offset_khz": 0,
+        "bounded_motion": true,
+        "three_modes_identified": true,
+        "record": "synthetic:A/0"
+      },
+      {
+        "setting": "A",
+        "offset_khz": 10,
+        "bounded_motion": true,
+        "three_modes_identified": true,
+        "record": "synthetic:A/10"
+      },
+      {
+        "setting": "A",
+        "offset_khz": 20,
+        "bounded_motion": true,
+        "three_modes_identified": true,
+        "record": "synthetic:A/20"
+      },
+      {
+        "setting": "B",
+        "offset_khz": -20,
+        "bounded_motion": true,
+        "three_modes_identified": true,
+        "record": "synthetic:B/-20"
+      },
+      {
+        "setting": "B",
+        "offset_khz": -10,
+        "bounded_motion": true,
+        "three_modes_identified": true,
+        "record": "synthetic:B/-10"
+      },
+      {
+        "setting": "B",
+        "offset_khz": 0,
+        "bounded_motion": true,
+        "three_modes_identified": true,
+        "record": "synthetic:B/0"
+      },
+      {
+        "setting": "B",
+        "offset_khz": 10,
+        "bounded_motion": true,
+        "three_modes_identified": true,
+        "record": "synthetic:B/10"
+      },
+      {
+        "setting": "B",
+        "offset_khz": 20,
+        "bounded_motion": true,
+        "three_modes_identified": true,
+        "record": "synthetic:B/20"
+      },
+      {
+        "setting": "C",
+        "offset_khz": -20,
+        "bounded_motion": true,
+        "three_modes_identified": true,
+        "record": "synthetic:C/-20"
+      },
+      {
+        "setting": "C",
+        "offset_khz": -10,
+        "bounded_motion": true,
+        "three_modes_identified": true,
+        "record": "synthetic:C/-10"
+      },
+      {
+        "setting": "C",
+        "offset_khz": 0,
+        "bounded_motion": true,
+        "three_modes_identified": true,
+        "record": "synthetic:C/0"
+      },
+      {
+        "setting": "C",
+        "offset_khz": 10,
+        "bounded_motion": true,
+        "three_modes_identified": true,
+        "record": "synthetic:C/10"
+      },
+      {
+        "setting": "C",
+        "offset_khz": 20,
+        "bounded_motion": true,
+        "three_modes_identified": true,
+        "record": "synthetic:C/20"
+      }
+    ],
+    "bias_hz": {
+      "transverse": 35,
+      "curvature": 15,
+      "rf_drift": 20,
+      "reference": 15,
+      "polarizability": 15
+    },
+    "evidence": {
+      "axis_survey": "synthetic:fixture",
+      "rf_dc_calibration": "synthetic:fixture",
+      "covariance_basis": "synthetic:fixture",
+      "bias_basis": "synthetic:fixture",
+      "escrow_receipt": "synthetic:fixture"
+    }
+  },
+  "nominal_result": {
+    "status": "REHEARSAL_PASS",
+    "gates": {
+      "all_15_scan_points": true,
+      "evidence_references_present": true,
+      "sigma_at_most_150_hz": true,
+      "bias_at_most_100_hz": true,
+      "transverse_target_at_most_40_hz": true,
+      "intervals_disjoint": true
+    },
+    "models": {
+      "full": {
+        "contrast_hz": -171335.1945627524,
+        "sigma_hz": 114.1378598232238,
+        "margin_hz": 394.01912690462456
+      },
+      "two_harmonic": {
+        "contrast_hz": -170314.2611511285,
+        "sigma_hz": 113.90208183962214,
+        "margin_hz": 393.41176281886663
+      }
+    },
+    "separation_hz": 1020.9334116239042,
+    "bias_total_hz": 100
+  },
+  "negative_controls": [
+    "missing scan point",
+    "excess variance",
+    "overlap within the individual uncertainty limits",
+    "indefinite covariance"
+  ]
+}
