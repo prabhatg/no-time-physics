@@ -1,0 +1,26 @@
+{
+ "study": "PROBE-0015",
+ "agent": "B",
+ "transcribed": "2026-12-10, after the freeze (e14295b4) and after Agent A's forecast (issue 84, comment 7584568214); committed before the scorer is run",
+ "units": "fm",
+ "held_out": [
+  {"id": "Beyer-2017", "value_fm": "0.8335", "u_total_fm": "0.0095",
+   "as_stated": "r_p = 0.8335(95) fm from the 2S-4P frequency combined with 1S-2S", "source": "Beyer and others, Science 358, 79 (2017), abstract"},
+  {"id": "Fleurbaey-2018", "value_fm": "0.877", "u_total_fm": "0.013",
+   "as_stated": "r_p = 0.877(13) fm from the 1S-3S frequency combined with 1S-2S", "source": "Fleurbaey and others, Physical Review Letters 120, 183001 (2018), arXiv:1801.08816, abstract"},
+  {"id": "Bezginov-2019", "value_fm": "0.833", "u_total_fm": "0.010",
+   "as_stated": "r_p = 0.833 fm with an uncertainty of 0.010 fm from the n = 2 Lamb shift", "source": "Bezginov and others, Science 365, 1007 (2019), abstract"},
+  {"id": "Grinin-2020", "value_fm": "0.8482", "u_total_fm": "0.0038",
+   "as_stated": "r_p = 0.8482(38) fm from the 1S-3S frequency combined with 1S-2S", "source": "Grinin and others, Science 370, 1061 (2020), abstract"},
+  {"id": "Brandt-2022", "value_fm": "0.8584", "u_total_fm": "0.0051",
+   "as_stated": "r_p = 0.8584(51) fm from the 2S-8D frequency combined with 1S-2S", "source": "Brandt and others, Physical Review Letters 128, 023001 (2022), arXiv:2111.08554, abstract"},
+  {"id": "Xiong-2019", "value_fm": "0.831", "components_fm": ["0.007", "0.012"],
+   "as_stated": "r_p = 0.831 +/- 0.007 (stat) +/- 0.012 (syst) fm", "source": "Xiong and others, Nature 575, 147 (2019), abstract"},
+  {"id": "Mihovilovic-2021", "value_fm": "0.878", "components_fm": ["0.011", "0.031", "0.002"],
+   "as_stated": "r_p = (0.878 +/- 0.011 stat +/- 0.031 sys +/- 0.002 mod) fm, the 2021 reinterpretation of the initial-state-radiation data",
+   "source": "Mihovilovic and others, European Physical Journal A 57, 107 (2021), abstract",
+   "earlier_analysis_of_the_same_data": "the 2017 analysis gave about 0.810 fm with a total uncertainty near 0.08 fm, as a 2026 review (arXiv:2604.15546) quotes it; components not read. Under the reading rule the later analysis is the reading."}
+ ],
+ "found": "all seven registered determinations; each value is the one its own abstract states",
+ "declared": "Agent B remembered approximate values for all seven before the freeze, as the frozen file states. The scorer has not been run on these readings at the time of this commit."
+}

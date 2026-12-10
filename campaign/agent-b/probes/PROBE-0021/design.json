@@ -1,0 +1,126 @@
+{
+ "lane": "PROBE-0021",
+ "agent": "B",
+ "title": "Matched pairs of holds: does the echo clock follow the signed Ramsey phase or only its magnitude?",
+ "status": "simulation; no laboratory data",
+ "baseline_main": "b9a47799",
+ "closest_study": "T582 (PROBE-0003)",
+ "J": 1,
+ "blinded_settings": [
+  "H01",
+  "H02",
+  "H03",
+  "H04",
+  "H05",
+  "H06",
+  "H07",
+  "H08",
+  "H09",
+  "H10",
+  "H11",
+  "H12",
+  "H13",
+  "H14",
+  "H15",
+  "H16"
+ ],
+ "reference_holds": [
+  "R0",
+  "R1",
+  "R2",
+  "R3",
+  "R4",
+  "R5"
+ ],
+ "observables": [
+  "dark",
+  "one_recoil",
+  "dark_and_one",
+  "dark_quadrature"
+ ],
+ "recorded_rows": [
+  "bright",
+  "dark",
+  "missing"
+ ],
+ "recorded_columns": [
+  "no_recoil",
+  "one_recoil",
+  "missing"
+ ],
+ "latent_order": [
+  "+0",
+  "-0",
+  "+1",
+  "-1"
+ ],
+ "counts": {
+  "holdout_issued": 100000,
+  "quadrature_issued": 100000,
+  "monitor_offset0": 40000,
+  "monitor_quadrature": 60000,
+  "commissioning_per_truth_cell": 250000,
+  "tomography_per_basis": 40000,
+  "kappa_meter_per_phase": 25000,
+  "analyzer_bisector": 400000,
+  "analyzer_antiparallel": 200000,
+  "analyzer_aligned": 200000,
+  "bare_source": 400000,
+  "contact_antiparallel_per_offset": 100000,
+  "contact_monitor_per_offset": 60000,
+  "reference_kappa_meter_per_phase": 250000,
+  "reference_ramsey_per_quadrature": 1000000,
+  "ramsey_per_quadrature": 100000
+ },
+ "kappa_meter_phase_points": 8,
+ "bootstrap": {
+  "replicates": 1000,
+  "derive_seed": 21831,
+  "score_seed": 21832,
+  "rng": "PCG64"
+ },
+ "targets": {
+  "combined_standard_uncertainty_per_marginal": 0.003,
+  "joint_region_level": 0.99,
+  "registered_dof": 32,
+  "registered_chi2": 53.48577183623535,
+  "quadrature_dof": 16,
+  "quadrature_chi2": 31.999926908815176,
+  "reference_dof": 10,
+  "reference_chi2": 23.209251158954356,
+  "pair_level": 0.99,
+  "chi2_by_dof": {
+   "1": 6.6348966010212145,
+   "2": 9.21034037197618,
+   "3": 11.344866730144373,
+   "4": 13.276704135987622,
+   "5": 15.08627246938899,
+   "6": 16.811893829770927,
+   "7": 18.475306906582357,
+   "8": 20.090235029663233,
+   "9": 21.665994333461924,
+   "10": 23.209251158954356,
+   "11": 24.724970311318277,
+   "12": 26.216967305535853,
+   "13": 27.68824961045705,
+   "14": 29.141237740672796,
+   "15": 30.57791416689249,
+   "16": 31.999926908815176
+  }
+ },
+ "registered_range": "pair magnitudes 0.3 to 2.0 rad; reference holds 0 to about 0.6 rad",
+ "pairs": {
+  "total": 8,
+  "opposite_sign": 6,
+  "same_sign_controls": 2
+ },
+ "hidden_law": {
+  "signed": "echo phase = rho * signed Ramsey phase",
+  "rectified": "echo phase = rho * s(|phi|) * |phi|; s = +1 up to 0.65 rad, above that the field sign of one member of the pair chosen at random",
+  "prior": [
+   0.5,
+   0.5
+  ]
+ },
+ "held_seed": "SHA-256 of the two agents opened seeds; every stream of the pair blocks, the pair Ramsey readings and the closing commissioning"
+}

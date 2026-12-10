@@ -1,0 +1,147 @@
+{
+ "lane": "PROBE-0020",
+ "agent": "B",
+ "kind": "retrospective comparison of published measurements",
+ "synthetic": true,
+ "units": "km/s/Mpc",
+ "family_limit_99": 3.0233414397391534,
+ "pooled_limit_99": 2.5758293035489004,
+ "missing_ids": [],
+ "held_out": {
+  "MASER-2020": {
+   "H0": 67.54,
+   "u_plus": 3.0,
+   "u_minus": 3.0,
+   "statistical_only": false
+  },
+  "LENS-latest": {
+   "H0": 71.29,
+   "u_plus": 3.3,
+   "u_minus": 3.3,
+   "statistical_only": false
+  },
+  "SIREN-GW170817": {
+   "H0": 72.47,
+   "u_plus": 5.2,
+   "u_minus": 5.2,
+   "statistical_only": false
+  },
+  "SNII-2024": {
+   "H0": 70.4,
+   "u_plus": 1.9,
+   "u_minus": 1.9,
+   "statistical_only": false
+  }
+ },
+ "calibrations": {
+  "ruler": {
+   "z": {
+    "MASER-2020": 0.04603171644550023,
+    "LENS-latest": 1.1654858519498008,
+    "SIREN-GW170817": 0.9705238033727727,
+    "SNII-2024": 1.5269597956778629
+   },
+   "largest_abs_z": 1.5269597956778629,
+   "K1_family": true,
+   "pooled_mean": 70.09145055073105,
+   "pooled_sd": 1.3908635858668184,
+   "pooled_z": 1.821001191612571,
+   "K2_pooled": true,
+   "transfers": true
+  },
+  "ladder": {
+   "z": {
+    "MASER-2020": -1.7321996972474805,
+    "LENS-latest": -0.5057803468208093,
+    "SIREN-GW170817": -0.10748672791227533,
+    "SNII-2024": -1.21883084967635
+   },
+   "largest_abs_z": 1.7321996972474805,
+   "K1_family": true,
+   "pooled_mean": 70.09145055073105,
+   "pooled_sd": 1.3908635858668184,
+   "pooled_z": -1.6977957349157695,
+   "K2_pooled": true,
+   "transfers": true
+  }
+ },
+ "leave_one_out_not_in_the_decision": {
+  "MASER-2020": {
+   "ruler": {
+    "largest_abs_z": 1.5269597956778629,
+    "pooled_mean": 70.79002616640192,
+    "pooled_sd": 1.5697640828117476,
+    "pooled_z": 2.0577157675610063,
+    "transfers": true
+   },
+   "ladder": {
+    "largest_abs_z": 1.21883084967635,
+    "pooled_mean": 70.79002616640192,
+    "pooled_sd": 1.5697640828117476,
+    "pooled_z": -1.1948760152138354,
+    "transfers": true
+   }
+  },
+  "LENS-latest": {
+   "ruler": {
+    "largest_abs_z": 1.5269597956778629,
+    "pooled_mean": 69.83254863381892,
+    "pooled_sd": 1.5337465347498986,
+    "pooled_z": 1.507913072746944,
+    "transfers": true
+   },
+   "ladder": {
+    "largest_abs_z": 1.7321996972474805,
+    "pooled_mean": 69.83254863381892,
+    "pooled_sd": 1.5337465347498986,
+    "pooled_z": -1.7308574366879668,
+    "transfers": true
+   }
+  },
+  "SIREN-GW170817": {
+   "ruler": {
+    "largest_abs_z": 1.5269597956778629,
+    "pooled_mean": 69.90817167600342,
+    "pooled_sd": 1.4434556878726126,
+    "pooled_z": 1.641902525985416,
+    "transfers": true
+   },
+   "ladder": {
+    "largest_abs_z": 1.7321996972474805,
+    "pooled_mean": 69.90817167600342,
+    "pooled_sd": 1.4434556878726126,
+    "pooled_z": -1.7603532103027475,
+    "transfers": true
+   }
+  },
+  "SNII-2024": {
+   "ruler": {
+    "largest_abs_z": 1.1654858519498008,
+    "pooled_mean": 69.73520470385742,
+    "pooled_sd": 2.0415786631044406,
+    "pooled_z": 1.1109895297252483,
+    "transfers": true
+   },
+   "ladder": {
+    "largest_abs_z": 1.7321996972474805,
+    "pooled_mean": 69.73520470385742,
+    "pooled_sd": 2.0415786631044406,
+    "pooled_z": -1.4423798960014294,
+    "transfers": true
+   }
+  }
+ },
+ "distances_read_from_clocks_not_in_the_decision": {
+  "ruler": {
+   "pooled_mean": 71.628787239652,
+   "pooled_sd": 2.786287086603681,
+   "pooled_z": 1.493851887614855
+  },
+  "ladder": {
+   "pooled_mean": 71.628787239652,
+   "pooled_sd": 2.786287086603681,
+   "pooled_z": -0.47450815529676627
+  }
+ },
+ "verdict": "UNRESOLVED: both calibrations predict the one-step readings"
+}

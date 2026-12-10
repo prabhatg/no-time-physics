@@ -1,0 +1,81 @@
+{
+ "lane": "PROBE-0018",
+ "agent": "B",
+ "kind": "retrospective comparison of published measurements",
+ "synthetic": true,
+ "units": "dimensionless fractional deviation of the shadow diameter",
+ "family_limit_99": 2.9351994688666982,
+ "candidate_band": [
+  -0.0762,
+  0.0
+ ],
+ "missing_ids": [],
+ "held_out": {
+  "EHT-SgrA-VLTI-2022": {
+   "delta": -0.4687,
+   "u_plus": 0.09,
+   "u_minus": 0.09,
+   "z_candidate": -4.361111111111112
+  },
+  "EHT-SgrA-Keck-2022": {
+   "delta": -0.4762,
+   "u_plus": 0.1,
+   "u_minus": 0.1,
+   "z_candidate": -4.0
+  },
+  "EHT-M87-stars-2019": {
+   "delta": -0.4746,
+   "u_plus": 0.17,
+   "u_minus": 0.17,
+   "z_candidate": -2.343529411764706
+  }
+ },
+ "decision": {
+  "largest_abs_z": 4.361111111111112,
+  "largest_id": "EHT-SgrA-VLTI-2022",
+  "beyond_family_limit": [
+   "EHT-SgrA-VLTI-2022",
+   "EHT-SgrA-Keck-2022"
+  ]
+ },
+ "not_in_the_decision": {
+  "rivals": {
+   "X": {
+    "rule": "exponential metric, g_tt = -exp(-2GM/rc^2) with the matching spatial factor: same first post-Newtonian limit, no horizon, critical impact parameter 2e GM/c^2 against sqrt(27)",
+    "delta": 0.0463,
+    "z": {
+     "EHT-SgrA-VLTI-2022": -5.722222222222222,
+     "EHT-SgrA-Keck-2022": -5.225,
+     "EHT-M87-stars-2019": -3.0641176470588234
+    },
+    "largest_abs_z": 5.722222222222222,
+    "excluded": true
+   },
+   "Q": {
+    "rule": "a non-rotating central object with the largest charge-like hair (Reissner-Nordstrom, Q = M): critical impact parameter 4 GM/c^2. It changes the precession of S2 by one sixth, inside the 19% uncertainty used in G430",
+    "delta": -0.2302,
+    "z": {
+     "EHT-SgrA-VLTI-2022": -2.6500000000000004,
+     "EHT-SgrA-Keck-2022": -2.46,
+     "EHT-M87-stars-2019": -1.4376470588235295
+    },
+    "largest_abs_z": 2.6500000000000004,
+    "excluded": false
+   },
+   "D": {
+    "rule": "a Newtonian dark star: light as particles captured by a surface at 2GM/c^2, critical impact parameter 2*sqrt(2) GM/c^2",
+    "delta": -0.4557,
+    "z": {
+     "EHT-SgrA-VLTI-2022": -0.14444444444444457,
+     "EHT-SgrA-Keck-2022": -0.20500000000000018,
+     "EHT-M87-stars-2019": -0.11117647058823545
+    },
+    "largest_abs_z": 0.20500000000000018,
+    "excluded": false
+   }
+  },
+  "gas_dynamics_mass_of_M87": null,
+  "secondary": {}
+ },
+ "verdict": "FAIL-TRANSFER: the orbital mass-to-distance ratio does not predict every shadow within the family-wise limit"
+}

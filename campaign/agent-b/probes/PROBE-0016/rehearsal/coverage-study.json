@@ -1,0 +1,20 @@
+{
+ "study": "PROBE-0016 coverage of the decision rule",
+ "synthetic": true,
+ "sets_per_offset": 20000,
+ "family_limit_99": 3.0233414397391534,
+ "uncertainty_sizes_ppm": {
+  "PTB-17": 1.9,
+  "NIM/NIST-17": 2.4,
+  "NIM/NIST-15": 4.0,
+  "NIST-17": 5.0
+ },
+ "share_FAIL_TRANSFER_by_common_offset_ppm": {
+  "0": 0.00735,
+  "3": 0.10175,
+  "5": 0.4361,
+  "8": 0.9519,
+  "10": 0.9985,
+  "15": 1.0
+ }
+}

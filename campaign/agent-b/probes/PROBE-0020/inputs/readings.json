@@ -1,0 +1,35 @@
+{
+ "study": "PROBE-0020",
+ "agent": "B",
+ "transcribed": "2026-12-10, after the freeze (7f1ec2b8) and after Agent A's forecast (issue 97, comment 7584566923); committed before the scorer is run",
+ "units": "km/s/Mpc",
+ "held_out": [
+  {"id": "MASER-2020", "H0": "73.9", "u_plus": "3.0", "u_minus": "3.0", "statistical_only": false,
+   "source": "Pesce and others, The Megamaser Cosmology Project. XIII. Combined Hubble constant constraints, Astrophysical Journal Letters 891, L1 (2020), arXiv:2001.09213, abstract",
+   "as_stated": "H0 = 73.9 +/- 3.0, six maser galaxies, fixed 250 km/s peculiar-velocity uncertainty, no peculiar-velocity correction",
+   "rule_step": "1 (headline value of the abstract)",
+   "note": "the abstract also gives the range of best values under different peculiar-velocity treatments, 71.8 to 76.9; not a reading under the rule, listed under not_scored"},
+  {"id": "LENS-latest", "H0": "71.1", "u_plus": "2.4", "u_minus": "2.3", "statistical_only": false,
+   "source": "TDCOSMO Collaboration (Birrer, Cappellari, Courbin and others), TDCOSMO 2026: A 3% measurement of the Hubble constant from strong lensing and stellar kinematics, arXiv:2610.14781; companion letter arXiv:2610.14881",
+   "as_stated": "flat LambdaCDM, 11 time-delay lenses (TDCOSMO-2026 sample), Omega_m prior from the DES-Dovekie supernova sample, blind analysis, uncertainty includes the mass-sheet degeneracy: H0 = 71.1 +2.4 -2.3",
+   "rule_step": "1; identified by search on 2026-12-10 as the most recent TDCOSMO collaboration result for flat LambdaCDM, as the frozen source entry requires",
+   "selection_check": "no Cepheid or tip-of-the-red-giant-branch rung and no sound-horizon prior in the baseline; the supernova sample enters only as a prior on Omega_m (relative distances, no absolute calibration)",
+   "note": "Agent B did not know this paper before the search; the value remembered at the freeze was the 2025 one. Preprint, not yet a journal reference in the copy read."},
+  {"id": "SIREN-GW170817", "H0": "70.3", "u_plus": "5.3", "u_minus": "5.0", "statistical_only": false,
+   "source": "Hotokezaka and others, A Hubble constant measurement from superluminal motion of the jet in GW170817, Nature Astronomy 3, 940 (2019), abstract of the published version",
+   "as_stated": "H0 = 70.3 +5.3 -5.0 from the gravitational-wave signal, the host redshift and the radio constraint on the viewing angle",
+   "rule_step": "1; the published version is the reading. The first preprint (arXiv:1806.10596v1) stated 68.9 +4.7 -4.6 and is listed under not_scored"},
+  {"id": "SNII-2024", "H0": "74.9", "u_plus": "1.9", "u_minus": "1.9", "statistical_only": true,
+   "source": "Vogl and others, No rungs attached: A distance-ladder-free determination of the Hubble constant through type II supernova spectral modelling, Astronomy and Astrophysics 702, A41 (2025), arXiv:2411.04968, abstract",
+   "as_stated": "H0 = 74.9 +/- 1.9 (stat), ten type II supernovae at redshift 0.01 to 0.04; the abstract says the systematic uncertainty is comparable to or less than the statistical one and gives no number for it",
+   "rule_step": "3 (statistical uncertainty only: recorded with the flag and used; the result page must say so)"}
+ ],
+ "not_scored": [
+  {"what": "TDCOSMO 2026 with the SLACS and SL2S non-time-delay lenses added", "H0": "71.3", "u_plus": "2.2", "u_minus": "2.1", "source": "arXiv:2610.14781, summary"},
+  {"what": "TDCOSMO 2025 (the previous collaboration result; eight lenses, Pantheon+ Omega_m)", "H0": "71.6", "u_plus": "3.9", "u_minus": "3.3", "source": "Astronomy and Astrophysics 704, A63 (2025), arXiv:2506.03023; the second arXiv version stated 72.1 +4.0 -3.7"},
+  {"what": "megamaser range over peculiar-velocity treatments", "range": ["71.8", "76.9"], "source": "arXiv:2001.09213, abstract"},
+  {"what": "GW170817 jet, first preprint value", "H0": "68.9", "u_plus": "4.7", "u_minus": "4.6", "source": "arXiv:1806.10596v1"}
+ ],
+ "admission": "all four registered methods found; each uncertainty is below 10% on both sides (4.1%, 3.4%, 7.5%, 2.5%); none breaches the selection rule on the evidence of the abstracts read",
+ "declared": "Agent B remembered approximate values for the maser, siren and supernova readings before the freeze and the general position of the lens reading; the lens reading scored here is a 2026 result that Agent B first saw at transcription. The scorer has not been run on these readings at the time of this commit."
+}

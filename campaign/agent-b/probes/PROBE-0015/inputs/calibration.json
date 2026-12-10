@@ -1,0 +1,34 @@
+{
+ "study": "PROBE-0015",
+ "agent": "B",
+ "units": "femtometres; root-mean-square electric charge radius of the proton",
+ "sign": "difference = held-out reading minus calibration; positive means larger than the calibration",
+ "candidate": {
+  "what": "muonic-hydrogen Lamb shift, CREMA 2013",
+  "document": "Antognini et al., Science 339, 417 (2013), doi 10.1126/science.1230016",
+  "value_fm": "0.84087",
+  "components_fm": ["0.00026", "0.00029"],
+  "u_fm": "0.00039",
+  "read_from": "PDG listing S016CR (row ANTOGNINI 2013) and the paper's abstract, 2026-12-10"
+ },
+ "rival": {
+  "what": "CODATA 2010 recommended value, from electron-proton scattering and hydrogen spectroscopy available then",
+  "document": "Mohr, Taylor and Newell, Rev. Mod. Phys. 84, 1527 (2012), doi 10.1103/RevModPhys.84.1527",
+  "value_fm": "0.8775",
+  "u_fm": "0.0051",
+  "read_from": "PDG listing S016CR (row MOHR 2012), 2026-12-10"
+ },
+ "register_rule": "Held out: every primary determination with electrons published from 2014 to 2022. Listed in PDG S016CR as a laser or scattering measurement (BEYER 2017, FLEURBAEY 2018, BEZGINOV 2019, XIONG 2019, MIHOVILOVIC 2021), plus the two hydrogen-transition measurements that report a radius and are not in that listing (Grinin 2020, Brandt 2022). Excluded before any value was transcribed: adjustments and reviews (MOHR 2016, MOHR 2025), fits and reanalyses of scattering data taken before 2013 (LEE 2015, CUI 2021), muonic atoms, lattice calculations.",
+ "held_out_sources": [
+  {"id": "Beyer-2017", "class": "spectroscopy", "what": "2S-4P transition in hydrogen, Garching", "document": "Beyer et al., Science 358, 79 (2017)"},
+  {"id": "Fleurbaey-2018", "class": "spectroscopy", "what": "1S-3S transition in hydrogen, Paris", "document": "Fleurbaey et al., Phys. Rev. Lett. 120, 183001 (2018)"},
+  {"id": "Bezginov-2019", "class": "spectroscopy", "what": "2S-2P Lamb shift in hydrogen by separated oscillatory fields, York", "document": "Bezginov et al., Science 365, 1007 (2019)"},
+  {"id": "Grinin-2020", "class": "spectroscopy", "what": "1S-3S transition in hydrogen, Garching", "document": "Grinin et al., Science 370, 1061 (2020)"},
+  {"id": "Brandt-2022", "class": "spectroscopy", "what": "2S-8D transition in hydrogen, Colorado State", "document": "Brandt et al., Phys. Rev. Lett. 128, 023001 (2022)"},
+  {"id": "Xiong-2019", "class": "scattering", "what": "elastic electron-proton scattering at very low momentum transfer, PRad at Jefferson Lab", "document": "Xiong et al., Nature 575, 147 (2019)"},
+  {"id": "Mihovilovic-2021", "class": "scattering", "what": "elastic scattering reached through initial-state radiation, Mainz; the 2021 analysis of the data first published in 2017", "document": "Mihovilovic et al., Eur. Phys. J. A 57, 107 (2021)"}
+ ],
+ "document_identifiers": "journal references as remembered by Agent B and as listed by PDG; each is checked against the paper at transcription",
+ "reading_rule": "The radius and uncertainties as the paper states them for its own measurement. Components (statistical, systematic, model) are combined in quadrature unless the paper gives a total. Where a first result and a later analysis of the same data exist, the later one is the reading and the earlier one is recorded beside it.",
+ "seen_before_the_freeze": "Agent B remembers the approximate values of all seven and expects them between 0.83 and 0.88 fm. The PDG page, read for document identifiers with values withheld, returned footnotes saying that BEZGINOV 2019 and XIONG 2019 agree with or support the muonic value and that BEYER 2017 lies well below the 2014 recommended value."
+}

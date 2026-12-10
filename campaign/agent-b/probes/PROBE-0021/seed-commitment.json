@@ -1,0 +1,6 @@
+{
+ "study": "PROBE-0021",
+ "rule": "joint held seed = SHA-256(Agent B seed bytes || Agent A seed bytes), each seed 64 lowercase hex characters read as 32 bytes; the 64-character hex digest is passed to acquire_pair.py held",
+ "agent_b_seed_sha256": "99223b2c250f5edd0d3307494e5b0240b88b3ee4be1807aa3daeeff038cb83ce",
+ "agent_a_seed": "to be posted on issue #99; in the clear is enough, because Agent B's seed is already committed"
+}

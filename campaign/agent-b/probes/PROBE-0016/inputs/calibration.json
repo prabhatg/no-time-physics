@@ -1,0 +1,33 @@
+{
+ "study": "PROBE-0016",
+ "agent": "B",
+ "source": {
+  "paper": "P. J. Mohr, D. B. Newell, B. N. Taylor and E. Tiesinga, Data and analysis for the CODATA 2017 special fundamental constants adjustment, Metrologia 55, 125 (2018)",
+  "copy_read": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=923939",
+  "table": "Table 11, inferred values of the Boltzmann constant k in order of increasing standard uncertainty; correlation coefficients from Table 5",
+  "read": "2026-12-10, through an extraction model asked for the acoustic rows in full and for identifiers only on every other row"
+ },
+ "units": "k in 1e-23 J/K; uncertainties in the same unit; differences reported in parts per million of 1.380649e-23 J/K",
+ "sign": "held-out k minus the calibration; positive means larger than the acoustic value",
+ "calibration": {"id": "LNE-17", "item": "B55.9", "method": "acoustic gas thermometry", "reference": "Pitre et al. 2017", "k": "1.38064880", "u": "0.00000083"},
+ "acoustic_controls": [
+  {"id": "NPL-17", "item": "B55.8", "k": "1.38064862", "u": "0.00000096", "r_with_calibration": "0.036"},
+  {"id": "LNE-15", "item": "B55.5", "k": "1.3806487", "u": "0.0000014", "r_with_calibration": "0.070"},
+  {"id": "INRIM-15", "item": "B55.6", "k": "1.3806509", "u": "0.0000015", "r_with_calibration": "0.019"},
+  {"id": "LNE-11", "item": "B55.4", "k": "1.3806477", "u": "0.0000019", "r_with_calibration": "0.048"},
+  {"id": "NIST-88", "item": "B55.1", "k": "1.3806502", "u": "0.0000025", "r_with_calibration": "0"},
+  {"id": "NIM-17", "item": "B55.7", "k": "1.3806484", "u": "0.0000028", "r_with_calibration": "0"},
+  {"id": "LNE-09", "item": "B55.2", "k": "1.3806497", "u": "0.0000038", "r_with_calibration": "0.026"},
+  {"id": "NPL-10", "item": "B55.3", "k": "1.3806498", "u": "0.0000044", "r_with_calibration": "0.008"},
+  {"id": "UVa/CEM-17", "item": "B55.10", "k": "1.3806467", "u": "0.0000093", "r_with_calibration": "0"}
+ ],
+ "correlation_note": "Coefficients below 0.001 are not printed in Table 5 and are entered as 0; item B55.10 does not appear in Table 5.",
+ "held_out_sources": [
+  {"id": "PTB-17", "item": "B57", "class": "dielectric", "method": "dielectric-constant gas thermometry, from the measured A(4He)/R and the calculated polarisability", "reference": "Gaiser et al. 2017"},
+  {"id": "NIM/NIST-17", "item": "B56.2", "class": "noise", "method": "Johnson noise thermometry, k/h", "reference": "Qu et al. 2017"},
+  {"id": "NIM/NIST-15", "item": "B56.1", "class": "noise", "method": "Johnson noise thermometry, k/h", "reference": "Qu et al. 2015"},
+  {"id": "NIST-17", "item": "B56.3", "class": "noise", "method": "Johnson noise thermometry, k/h", "reference": "Flowers-Jacobs et al. 2017"}
+ ],
+ "reading_rule": "The inferred value of k and its standard uncertainty as printed in Table 11 for each held-out identifier.",
+ "seen_before_the_freeze": "Every acoustic row. For the four held-out rows only the identifier, item, method and position in a table ordered by uncertainty: PTB-17 lies between rows of 1.8 and 2.0 parts per million, NIM/NIST-17 between 2.0 and 2.7, NIM/NIST-15 and NIST-17 between 3.2 and 6.7. Agent B remembers that the 2017 values of k were reported as mutually consistent and does not remember the held-out values."
+}

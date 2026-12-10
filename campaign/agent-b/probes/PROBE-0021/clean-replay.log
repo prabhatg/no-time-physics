@@ -1,0 +1,28 @@
+PROBE-0021 clean replay of the held issue, 2026-12-10, Agent B
+source: git archive a46bdb9b5c2015261f7f353e780969868de21873 campaign/agent-b/probes/PROBE-0021, extracted into an empty directory
+
+runtime of record: Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1, matplotlib 3.11.2, Linux x86_64, one BLAS thread
+[1] evaluator/derive_hold.py held/raw.json design.json -> derived.json byte-identical to held/derived.json; draws array-identical to held/derived-draws.npz
+[2] predictor/predict_hold.py on those -> byte-identical to held/forecast.json (SHA-256 635aafc1..., the file both agents committed to before the reveal)
+[3] evaluator/score_pair.py with reveal/outcomes.json and reveal/hidden.json -> SIGNED; byte-identical to score.json
+[4] figure.py -> byte-identical to figure.svg
+[5] post-score/construction_check.py -> PASS; byte-identical to post-score/construction-check.json
+[6] the held issue itself, re-run from the revealed configuration and the joint seed
+    (apparatus/acquire_pair.py held reveal/hidden.json design.json commissioning/commissioning.json JOINT ...):
+    public file byte-identical to held/raw.json; outcomes byte-identical to reveal/outcomes.json;
+    ledger SHA-256 419795d4e50bd8dc80295c8739054a91f24066526b191325cc7b340790a11832, as posted before the reveal
+
+second runtime: Python 3.13.18, NumPy 2.3.5, SciPy 1.17.1 (no matplotlib)
+[7] same chain [1] to [3]: call SIGNED, study PASS, all gates met
+    identical, being functions of recorded counts only: K1 14089.12, G4 5.86, reported registered differences 4.55
+    differ through the bootstrap of the derived inputs: G2 8.57 against 8.47; candidate registered 29.90 against 30.15;
+    candidate quadrature 19.84 against 20.19; sign-blind 79.84 and 15532.03 against 81.62 and 15288.53
+[8] post-score/construction_check.py -> byte-identical on the second runtime
+
+[9] frozen files: protocol.md, design.json, apparatus/, hidden/, predictor/, evaluator/ and schema/ are unchanged since the design freeze 621feae2
+[10] order: freeze 621feae2; sealing 99ef36c3; Agent A's seed and rule on issue 99 at 11:33:28 UTC; held issue, public file and
+     outcome hashes ae62fb96 (posted 11:50:54 UTC); Agent A's numerical commitment 11:52:47 UTC and verification 12:00:08 UTC,
+     recorded at b00c8fe1; reveal and single scorer run 55ec6af2
+[11] commitments checked at the reveal: configuration SHA-256 ca9d13ab... equals commitment.json; outcomes e54e60b7... and ledger
+     419795d4... equal held/held-hashes.json; escrow file ff76f398... equals commitment.json
+The rehearsal worlds have their own log: rehearsal/clean-replay.log.

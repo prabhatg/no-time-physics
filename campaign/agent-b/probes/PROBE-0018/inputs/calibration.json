@@ -1,0 +1,35 @@
+{
+ "study": "PROBE-0018",
+ "agent": "B",
+ "question": "Does the mass-to-distance ratio read from orbits predict the angular size of a black hole's shadow?",
+ "observable": "delta = (shadow diameter inferred from the image) / (2*sqrt(27) * theta_dyn) - 1, where theta_dyn = GM/(c^2 D) from orbital dynamics. Dimensionless. Positive means the shadow is larger than a non-rotating point mass of the orbital mass would cast.",
+ "predictors_read_before_the_freeze": {
+  "M87-stars": {"theta_dyn_microarcsec": "3.62", "u_plus": "0.60", "u_minus": "0.34", "source": "Gebhardt and others 2011, as printed in Tables 7 and 9 of Event Horizon Telescope Collaboration, Astrophysical Journal Letters 875, L6 (2019), arXiv:1906.11243"},
+  "M87-gas": {"theta_dyn_microarcsec": "2.05", "u_plus": "0.48", "u_minus": "0.16", "source": "Walsh and others 2013, same tables"},
+  "SgrA-VLTI": {"source": "the GRAVITY collaboration's orbit of S2, as adopted in Event Horizon Telescope Collaboration, Astrophysical Journal Letters 930, L17 (2022); value to be recorded with the reading"},
+  "SgrA-Keck": {"source": "the Keck orbit of S0-2 (Do and others 2019), as adopted in the same paper; value to be recorded with the reading"}
+ },
+ "candidate": {
+  "rule": "null paths around a point mass in general relativity, with the orbital theta_dyn",
+  "band": [-0.0762, 0.0],
+  "band_source": "shadow diameter 9.6 to 10.4 GM/c^2 over all spins and inclinations (Takahashi 2004; Johannsen and Psaltis 2010, as quoted in the 2019 paper), against 2*sqrt(27) = 10.392 for no spin"
+ },
+ "rivals": {
+  "X": {"delta": 0.0463, "rule": "exponential metric, g_tt = -exp(-2GM/rc^2) with the matching spatial factor: same first post-Newtonian limit, no horizon, critical impact parameter 2e GM/c^2 against sqrt(27)", "passes_orbit_calibration": true},
+  "Q": {"delta": -0.2302, "rule": "a non-rotating central object with the largest charge-like hair (Reissner-Nordstrom, Q = M): critical impact parameter 4 GM/c^2. It changes the precession of S2 by one sixth, inside the 19% uncertainty used in G430", "passes_orbit_calibration": true},
+  "D": {"delta": -0.4557, "rule": "a Newtonian dark star: light as particles captured by a surface at 2GM/c^2, critical impact parameter 2*sqrt(2) GM/c^2", "passes_orbit_calibration": true, "note": "fails the deflection of light by the Sun by a factor of two; kept as a marker of the rule's reach"}
+ },
+ "held_out_sources": [
+  {"id": "EHT-SgrA-VLTI-2022", "object": "Sgr A*", "prior": "VLTI stellar orbit", "source": "Event Horizon Telescope Collaboration, First Sagittarius A* Event Horizon Telescope Results. VI, Astrophysical Journal Letters 930, L17 (2022)", "seen": "remembered roughly, not checked"},
+  {"id": "EHT-SgrA-Keck-2022", "object": "Sgr A*", "prior": "Keck stellar orbit", "source": "same paper", "seen": "remembered roughly, not checked; shares the image with the VLTI row"},
+  {"id": "EHT-M87-stars-2019", "object": "M87*", "prior": "stellar dynamics", "source": "Event Horizon Telescope Collaboration, Astrophysical Journal Letters 875, L6 (2019); the same number is used by Psaltis and others, Physical Review Letters 125, 141104 (2020)", "seen": "remembered roughly; the telescope's own theta_g, 3.8 +/- 0.4 microarcseconds, was seen in a search result before the freeze"}
+ ],
+ "rival_G_source": {"id": "EHT-M87-gas-2019", "object": "M87*", "prior": "gas dynamics", "source": "same 2019 paper", "rule": "the gas-dynamics mass with the candidate's light rule: delta against that prior should fall in the candidate band", "seen": "remembered only as disfavoured"},
+ "reading_rule": [
+  "1. Sgr A*: the delta the 2022 paper states in its abstract or conclusions for each orbit prior. If it gives only per-method values, the unweighted mean of the central values with the largest of the uncertainties. Every per-method value is also transcribed and scored outside the family.",
+  "2. M87*: the deviation the 2019 paper prints between its theta_g and each prior theta_dyn (as delta, or as a ratio minus one), with its uncertainty. If it prints none for a prior, delta = theta_g/theta_dyn - 1 with the relative uncertainties of the two added in quadrature, upper and lower sides kept separate.",
+  "3. Uncertainties are kept two-sided. Against any target value the scorer uses the side that faces the target.",
+  "4. All three held-out readings must be found; otherwise UNRESOLVED-INCOMPLETE."
+ ],
+ "seen_before_the_freeze": "Agent B remembers approximate values for all three held-out readings from the published papers and has seen the M87* theta_g in a search result. No held-out value is written in the frozen study."
+}

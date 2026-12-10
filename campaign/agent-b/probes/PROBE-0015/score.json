@@ -1,0 +1,142 @@
+{
+ "lane": "PROBE-0015",
+ "agent": "B",
+ "kind": "retrospective comparison of published measurements",
+ "synthetic": false,
+ "units": "femtometres",
+ "family_limit_99": 3.1888152586384755,
+ "registered_sources": 7,
+ "missing_ids": [],
+ "sources": {
+  "Beyer-2017": {
+   "class": "spectroscopy",
+   "value_fm": 0.8335,
+   "u_fm": 0.0095,
+   "z_candidate": -0.7751365726289497,
+   "z_rival": -4.080726771333881
+  },
+  "Fleurbaey-2018": {
+   "class": "spectroscopy",
+   "value_fm": 0.877,
+   "u_fm": 0.013,
+   "z_candidate": 2.7779809589433158,
+   "z_rival": -0.03580482564128522
+  },
+  "Bezginov-2019": {
+   "class": "spectroscopy",
+   "value_fm": 0.833,
+   "u_fm": 0.01,
+   "z_candidate": -0.7864021683900385,
+   "z_rival": -3.9642177812593222
+  },
+  "Grinin-2020": {
+   "class": "spectroscopy",
+   "value_fm": 0.8482,
+   "u_fm": 0.0038,
+   "z_candidate": 1.9188678923044193,
+   "z_rival": -4.60689546060247
+  },
+  "Brandt-2022": {
+   "class": "spectroscopy",
+   "value_fm": 0.8584,
+   "u_fm": 0.0051,
+   "z_candidate": 3.4272486609772406,
+   "z_rival": -2.6481842197378396
+  },
+  "Xiong-2019": {
+   "class": "scattering",
+   "value_fm": 0.831,
+   "u_fm": 0.013892443989449804,
+   "z_candidate": -0.7101783613896407,
+   "z_rival": -3.142107072772111
+  },
+  "Mihovilovic-2021": {
+   "class": "scattering",
+   "value_fm": 0.878,
+   "u_fm": 0.03295451410656816,
+   "z_candidate": 1.1266256278983824,
+   "z_rival": 0.014993936178977147
+  }
+ },
+ "decision": {
+  "candidate": {
+   "largest_abs_z": 3.4272486609772406,
+   "largest_id": "Brandt-2022",
+   "beyond_family_limit": [
+    "Brandt-2022"
+   ],
+   "beyond_2.576": [
+    "Fleurbaey-2018",
+    "Brandt-2022"
+   ],
+   "chi2_about_calibration": 26.13816926763773,
+   "all_inside": false
+  },
+  "rival": {
+   "largest_abs_z": 4.60689546060247,
+   "largest_id": "Grinin-2020",
+   "beyond_family_limit": [
+    "Beyer-2017",
+    "Bezginov-2019",
+    "Grinin-2020"
+   ],
+   "beyond_2.576": [
+    "Beyer-2017",
+    "Bezginov-2019",
+    "Grinin-2020",
+    "Brandt-2022",
+    "Xiong-2019"
+   ],
+   "chi2_about_calibration": 70.47806270654763,
+   "all_inside": false
+  }
+ },
+ "rival_fails_the_same_rule": true,
+ "pooled_not_in_the_decision": {
+  "all": {
+   "sources": 7,
+   "mean_fm": 0.849521116221545,
+   "sd_fm": 0.00266502335423677,
+   "chi2_about_mean": 15.717501803174269,
+   "degrees_of_freedom": 6,
+   "birge_ratio": 1.618512784584162,
+   "sd_scaled_fm": 0.0043133743700475785,
+   "z_candidate": 3.2119584324400066,
+   "z_candidate_scaled": 1.9975009849199048,
+   "z_rival": -4.862228736135805,
+   "z_rival_scaled": -4.188793680736463
+  },
+  "spectroscopy": {
+   "sources": 5,
+   "mean_fm": 0.8500388785654308,
+   "sd_fm": 0.002724721590570874,
+   "chi2_about_mean": 13.15720586627776,
+   "degrees_of_freedom": 4,
+   "birge_ratio": 1.8136431475263926,
+   "sd_scaled_fm": 0.004941672641656079,
+   "z_candidate": 3.3311200419858897,
+   "z_candidate_scaled": 1.8496687033223858,
+   "z_rival": -4.74923215729353,
+   "z_rival_scaled": -3.8669916227820984
+  },
+  "scattering": {
+   "sources": 2,
+   "mean_fm": 0.8380922595777952,
+   "sd_fm": 0.012801424373445868,
+   "chi2_about_mean": 1.7271305707584084,
+   "degrees_of_freedom": 1,
+   "birge_ratio": 1.3142033977883365,
+   "sd_scaled_fm": 0.016823675408112988,
+   "z_candidate": -0.2168861975362446,
+   "z_candidate_scaled": -0.16506466596703098,
+   "z_rival": -2.859792533193466,
+   "z_rival_scaled": -2.2416609802139895
+  },
+  "spectroscopy_minus_scattering": {
+   "difference_fm": 0.011946618987635604,
+   "z": 0.9127789251171946,
+   "z_scaled": 0.6813235452368164
+  }
+ },
+ "verdict": "FAIL-TRANSFER: the muonic radius does not predict every electron reading at the stated uncertainties"
+}

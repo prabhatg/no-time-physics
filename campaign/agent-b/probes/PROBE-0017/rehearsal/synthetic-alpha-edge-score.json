@@ -1,0 +1,223 @@
+{
+ "lane": "PROBE-0017",
+ "agent": "B",
+ "kind": "retrospective comparison of published measurements",
+ "synthetic": true,
+ "units": "dimensionless coefficient of dU/c^2 in the fractional frequency ratio",
+ "family_limit_99": 3.227218425963163,
+ "missing_ids": [],
+ "calibration": {
+  "id": "SYRTE-RbCs-2012",
+  "d": 1.1e-07,
+  "u": 1.04e-06,
+  "z": 0.10576923076923078
+ },
+ "held_out": {
+  "NIST-HCs-2018": {
+   "pair": [
+    "H1-hfs",
+    "Cs133-hfs"
+   ],
+   "d": -3.1133e-06,
+   "u": 2.5e-07,
+   "z": -12.4532,
+   "sign_known": true
+  },
+  "USNO-RbH-2013": {
+   "pair": [
+    "Rb87-hfs",
+    "H1-hfs"
+   ],
+   "d": 1.4969e-06,
+   "u": 4.9e-07,
+   "z": 3.054897959183674,
+   "sign_known": true
+  },
+  "SYRTE-CsH-2013": {
+   "pair": [
+    "Cs133-hfs",
+    "H1-hfs"
+   ],
+   "d": -1.101e-07,
+   "u": 4.8e-06,
+   "z": -0.0229375,
+   "sign_known": true
+  },
+  "NIST-HgCs-2007": {
+   "pair": [
+    "Hg199+",
+    "Cs133-hfs"
+   ],
+   "d": -1.5608e-05,
+   "u": 3.5e-06,
+   "z": -4.459428571428572,
+   "sign_known": true
+  },
+  "JILA-SrCs-2008": {
+   "pair": [
+    "Sr87",
+    "Cs133-hfs"
+   ],
+   "d": -4.2815e-05,
+   "u": 2e-05,
+   "z": -2.14075,
+   "sign_known": true
+  },
+  "NIST-YbCs-2019": {
+   "pair": [
+    "Yb171",
+    "Cs133-hfs"
+   ],
+   "d": -9.8799e-06,
+   "u": 1e-06,
+   "z": -9.879900000000001,
+   "sign_known": true
+  },
+  "PTB-SrCs-2020": {
+   "pair": [
+    "Sr87",
+    "Cs133-hfs"
+   ],
+   "d": -9.9376e-06,
+   "u": 1e-06,
+   "z": -9.9376,
+   "sign_known": true
+  },
+  "PTB-YbE3E2-2021": {
+   "pair": [
+    "Yb171+E3",
+    "Yb171+E2"
+   ],
+   "d": -2.7282e-05,
+   "u": 1e-07,
+   "z": -272.82,
+   "sign_known": true
+  }
+ },
+ "decision": {
+  "largest_abs_z": 272.82,
+  "largest_id": "PTB-YbE3E2-2021",
+  "beyond_family_limit": [
+   "NIST-HCs-2018",
+   "NIST-HgCs-2007",
+   "NIST-YbCs-2019",
+   "PTB-SrCs-2020",
+   "PTB-YbE3E2-2021"
+  ],
+  "beyond_2.576": [
+   "NIST-HCs-2018",
+   "USNO-RbH-2013",
+   "NIST-HgCs-2007",
+   "NIST-YbCs-2019",
+   "PTB-SrCs-2020",
+   "PTB-YbE3E2-2021"
+  ]
+ },
+ "not_in_the_decision": {
+  "sum_z_squared": 74816.0051494261,
+  "pairs": 8,
+  "limit_99_if_independent": 20.09,
+  "rivals": {
+   "E": {
+    "rule": "beta(i) = k_E * K_alpha(i): the anomaly follows a transition's sensitivity to the fine-structure constant",
+    "held_out_pairs_used": [
+     "NIST-HCs-2018",
+     "USNO-RbH-2013",
+     "SYRTE-CsH-2013",
+     "NIST-HgCs-2007",
+     "JILA-SrCs-2008",
+     "NIST-YbCs-2019",
+     "PTB-SrCs-2020",
+     "PTB-YbE3E2-2021"
+    ],
+    "k_held_out": 3.923916902072483e-06,
+    "u_held_out": 1.4346531899045373e-08,
+    "z_held_out_against_zero": 273.50978826691784,
+    "abs_k_below_at_95": 3.952036104594611e-06,
+    "weight_share": {
+     "NIST-HCs-2018": 0.0022686631875302706,
+     "USNO-RbH-2013": 9.909677718661274e-05,
+     "SYRTE-CsH-2013": 6.154142761312583e-06,
+     "NIST-HgCs-2007": 0.0005593831680505637,
+     "JILA-SrCs-2008": 3.948147810731104e-06,
+     "NIST-YbCs-2019": 0.0013070582365085853,
+     "PTB-SrCs-2020": 0.0015792591242924417,
+     "PTB-YbE3E2-2021": 0.9941764372158596
+    },
+    "k_calibration": -2.2448979591836725e-07,
+    "u_calibration": 2.122448979591836e-06,
+    "times_narrower": 147.9416066912356,
+    "z_transfer": 1.9544931214705241,
+    "calibration_95_edges": [
+     -4.3844897959183655e-06,
+     3.935510204081631e-06
+    ],
+    "edge_z": [
+     -579.1230073202357,
+     0.8080909094078608
+    ],
+    "both_edges_excluded": false
+   },
+   "N": {
+    "rule": "beta(i) = k_N * K_q(i): the anomaly follows a transition's sensitivity to the light-quark mass, through the nuclear magnetic moment",
+    "held_out_pairs_used": [
+     "NIST-HCs-2018",
+     "USNO-RbH-2013",
+     "SYRTE-CsH-2013",
+     "NIST-HgCs-2007",
+     "JILA-SrCs-2008",
+     "NIST-YbCs-2019",
+     "PTB-SrCs-2020"
+    ],
+    "k_held_out": 2.897198688885008e-05,
+    "u_held_out": 2.268921505806583e-06,
+    "z_held_out_against_zero": 12.769056494332437,
+    "abs_k_below_at_95": 3.341907304023098e-05,
+    "weight_share": {
+     "NIST-HCs-2018": 0.8569574709459009,
+     "USNO-RbH-2013": 0.14067496663721651,
+     "SYRTE-CsH-2013": 0.002324645917279462,
+     "NIST-HgCs-2007": 1.6809811590241993e-06,
+     "JILA-SrCs-2008": 5.14800479951161e-08,
+     "NIST-YbCs-2019": 2.0592019198046444e-05,
+     "PTB-SrCs-2020": 2.0592019198046444e-05
+    },
+    "k_calibration": -5.238095238095239e-06,
+    "u_calibration": 4.952380952380953e-05,
+    "times_narrower": 21.82702636343703,
+    "z_transfer": 0.6900566722816875,
+    "calibration_95_edges": [
+     -0.00010230476190476191,
+     9.182857142857144e-05
+    ],
+    "edge_z": [
+     -57.85865595510947,
+     27.70328738956369
+    ],
+    "both_edges_excluded": true
+   },
+   "M": {
+    "rule": "beta(i) = k_M * K_mu(i): the anomaly is carried by hyperfine transitions only. The calibration pair has equal K_mu, so every k_M passes the calibration",
+    "held_out_pairs_used": [
+     "NIST-HgCs-2007",
+     "JILA-SrCs-2008",
+     "NIST-YbCs-2019",
+     "PTB-SrCs-2020"
+    ],
+    "k_held_out": 1.0171454258366177e-05,
+    "u_held_out": 6.926874528718948e-07,
+    "z_held_out_against_zero": 14.68404576435612,
+    "abs_k_below_at_95": 1.1529121665995091e-05,
+    "weight_share": {
+     "NIST-HgCs-2007": 0.03916864549927783,
+     "JILA-SrCs-2008": 0.0011995397684153833,
+     "NIST-YbCs-2019": 0.4798159073661534,
+     "PTB-SrCs-2020": 0.4798159073661534
+    },
+    "calibration": "blind: the calibration pair has equal sensitivity, so every coupling passes it"
+   }
+  },
+  "secondary": {}
+ },
+ "verdict": "FAIL-TRANSFER: at least one unlike pair changes its rate ratio with the solar potential beyond the family-wise limit"
+}
