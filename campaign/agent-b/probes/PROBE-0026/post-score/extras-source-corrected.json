@@ -1,0 +1,68 @@
+{
+ "calibration_against_the_defined_astronomical_unit": {
+  "calibration_minus_defined_light_seconds": 0.0004161638435675741,
+  "defined_au_m": 149597870700.0,
+  "light_seconds": 499.00478383615643,
+  "note": "the astronomical unit was fixed at 149 597 870 700 m in 2012; the 1961 calibration is within its own uncertainty of it",
+  "z": 0.28070251248632866
+ },
+ "joint_score_anatomy": {
+  "candidate_prediction_sigma": 2.6129028812148488e-05,
+  "held_out": [
+   "T-GILL-1889",
+   "T-EROS-1900-HINKS-PHOT",
+   "T-EROS-1900-HINKS-MICR",
+   "T-EROS-1900-PERRINE",
+   "D-RABE-1950"
+  ],
+  "note": "the rival's calibration uncertainty is forty times the candidate's; the joint score lets one shared shift of that calibration absorb tension common to all readings, the marginal sum does not",
+  "rival_calibration_sigma": 0.0014825796886582655,
+  "rival_parallax": 8.79,
+  "shift_of_rival_calibration_needed_in_its_sigmas": 6.333554817706915,
+  "weighted_mean_of_the_held_out_readings": 8.799389999729735
+ },
+ "kind": "exploratory, after the single score; not part of the verdict",
+ "lane": "PROBE-0026",
+ "not_registered_or_alternative": {
+  "Jodrell Bank 1959 radar claim, later not confirmed (unlabelled)": {
+   "beyond": true,
+   "u_as_printed": 0.0005,
+   "value": 8.802,
+   "z": 15.014
+  },
+  "Rabe 1950 with the uncertainty as printed, not as a probable error": {
+   "beyond": true,
+   "u_as_printed": 0.0004,
+   "value": 8.7984,
+   "z": 9.773
+  },
+  "Spencer Jones, Moon's orbit from Cape occultations, by 1925 (gravitational, unlabelled)": {
+   "beyond": false,
+   "u_as_printed": 0.005,
+   "value": 8.805,
+   "z": 2.103
+  },
+  "Spencer Jones, revision of Newcomb's occultation memoir, 1929 (unlabelled)": {
+   "beyond": false,
+   "u_as_printed": 0.004,
+   "value": 8.796,
+   "z": 0.379
+  }
+ },
+ "primary_readings_among_themselves": {
+  "chi_square_about_it": 57.936128756890334,
+  "chi_square_about_the_radar_prediction": 110.19074091487083,
+  "degrees_of_freedom": 5,
+  "factor_on_stated_uncertainties_for_chi_square_equal_to_dof": 3.404001432340778,
+  "inverse_variance_mean": 8.798237393181106,
+  "note": "treats readings of one campaign as independent, which they are not",
+  "readings": 6
+ },
+ "triangulation_fractional_distance_differences_from_radar": {
+  "T-EROS-1900-HINKS-MICR": -0.0013079057552873863,
+  "T-EROS-1900-HINKS-PHOT": -0.0014213032906849055,
+  "T-EROS-1900-PERRINE": -0.001387286734084392,
+  "T-EROS-1931": 0.0005099638133037043,
+  "T-GILL-1889": -0.0010004689248067633
+ }
+}
