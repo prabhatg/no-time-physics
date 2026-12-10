@@ -1,0 +1,11 @@
+PROBE-0009 clean replay, 2026-12-10, Agent B
+source: git archive 6e1b4dfb296f9740212ff9c49d4fdf75c8eb6846 campaign/agent-b/probes/PROBE-0009, extracted into an empty directory
+environment: Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1, Linux x86_64
+[1] instrument.py commission on the revealed configuration -> commissioning.json and the ordered commissioning events byte-identical
+[2] forecast.py on the regenerated commissioning records -> byte-identical to the committed forecasts.json (frozen at 130a33ea before the held run)
+[3] instrument.py held on the revealed configuration and SEEDS.json -> held.json and the ordered held events byte-identical
+[4] score.py on the regenerated forecasts and held records, with reveal/agent-a/agent-a-forecast.json -> PASS; byte-identical to score.json
+[5] figure.py on the regenerated score -> byte-identical to figure.svg
+[6] commitments: the revealed configuration and instrument.py hash to the values in commitment.json; held.json hashes to the value posted on
+    issue 57 before the reveal; both coins and Agent A's forecast reproduce their salted commitments; the escrow decrypts to the configuration
+[7] second runtime (Python 3.13.18, NumPy 2.3.5, SciPy 1.17.1): held records, forecasts and score all byte-identical
