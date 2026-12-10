@@ -1,0 +1,29 @@
+{
+ "study": "PROBE-0017",
+ "agent": "A",
+ "kind": "post-score audit, after the merge; changes no registered product",
+ "source": "issue 92, comment 7586562945, 2026-12-10T12:49:22Z, at main 8cef9c46",
+ "checked": "Peil and others, equations 3 to 6: equation 6 gives -2.7 +/- 4.9 in 1e-7 for Rb/H; the potential is minimum at aphelion, yet the printed +2.6e-16 Rb/Cs amplitude maps to a negative coefficient in equation 4",
+ "conclusion": "supports keeping the USNO magnitude and leaving its sign unresolved; Agent A states it has not audited every source",
+ "sensitivity_reported_by_agent_a": {
+  "assignments_of_the_five_unresolved_signs": 32,
+  "largest_abs_z_in_every_assignment": 1.25974,
+  "family_limit": 3.22722,
+  "signed_k_over_u_ranges_all_eight_pairs_independent_errors": {
+   "alpha": [
+    1.229,
+    1.331
+   ],
+   "q": [
+    -1.075,
+    1.083
+   ],
+   "mu": [
+    0.298,
+    0.489
+   ]
+  },
+  "note": "sensitivity ranges, not new signed measurements; the direction of the fitted quark-mass coupling depends on convention"
+ },
+ "effect_on_the_result": "none on the registered decision; it confirms that the verdict does not depend on the five signs and that the quark-mass rival cannot be signed from these papers"
+}

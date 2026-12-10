@@ -1,0 +1,41 @@
+{
+ "lane": "PROBE-0023",
+ "agent": "B",
+ "kind": "Agent A's second forecast and its post-score audit, recorded by Agent B; paraphrased except for numbers",
+ "second_forecast": {
+  "comment_id": 7588031927,
+  "created_at": "2026-12-10T13:45:03Z",
+  "timing": "posted four seconds before the readings commit 07bd727a (committer time 13:45:07Z) and before any reading was public; Agent B had begun reading sources about five minutes earlier and did not see the comment before the single score (06fdbfcd, 13:46:36Z). Agent A asks that only its first comment receive formal credit unless the timing is established; both are recorded.",
+  "forecast": {
+   "readings_beyond_the_limit": [
+    "CAVITY-1950-STANFORD (largest)",
+    "SHUTTER-1941"
+   ],
+   "verdict": "FAIL-TRANSFER",
+   "R1_standing": "not separated",
+   "R2_standing": "disfavoured"
+  },
+  "grade": {
+   "verdict": "right",
+   "CAVITY-1950-STANFORD": "right",
+   "SHUTTER-1941": "wrong (z = -1.18)",
+   "R1_standing": "wrong (disfavoured, +9.6 nats)",
+   "R2_standing": "wrong (not separated, +3.6 nats)"
+  },
+  "remarks": "a pass would support compatibility of the unit conversions within quoted uncertainties and leave the origin of both units unresolved; the registered rival score is a sum of marginal log scores, because one calibration is shared by all of a model's predictions"
+ },
+ "audit": {
+  "comment_id": 7588194797,
+  "created_at": "2026-12-10T13:51:00Z",
+  "UNITS-1907": "p. 439 confirms the vacuum value 299710, distinct from the air value; the 1 in 10,000 limit excludes the international ohm; 29.97 is adequate and is not a measured Gaussian standard deviation",
+  "SHUTTER-1950": {
+   "confirmed": "Aslakson's Table VII gives 299792.7 +- 0.25 for 1950 and 299793.1 +- 0.2 for 1951; an abstract in Wireless Engineer, July 1950 (A.134) supports the earlier number",
+   "found": "an abstract in Proc. IRE, March 1951 (p. 327), citing Ark. Fys. 2, 119-150 (October 1950), gives 299793.1 +- 0.25",
+   "advice": "treat the Nature and Arkiv references as potentially distinct; keep the early estimate as a secondary source and flag the third combination; z = +2.568 leaves the one-miss verdict unchanged",
+   "not_verified_by_either_agent": "the text of Nature 165, 405"
+  },
+  "rival_scores": "Agent A recovers the registered marginal differences +9.644796 and +3.602891, and gives joint-covariance values +4.744436 and +4.079592 (same two calls), and +1.969062 and +7.456132 with the Arkiv value (both calls switch)",
+  "agent_b_check": "post-score/sensitivity.py reproduces all six numbers to the last printed digit"
+ },
+ "consequence": "the registered score is unchanged; result.md gains a labelled post-score section: the register's assumption that the two 1950 Bergstrand references carry one result is unverified and probably wrong, and the standing of both rivals depends on that choice and on joint against marginal scoring"
+}

@@ -1,0 +1,285 @@
+{
+ "lane": "PROBE-0023",
+ "agent": "B",
+ "kind": "retrospective comparison of published measurements",
+ "synthetic": false,
+ "units": "km/s in vacuum",
+ "calibration": {
+  "value": 299792.458,
+  "u": 0.0012
+ },
+ "registered": 10,
+ "scored": 10,
+ "not_read": [],
+ "family_limit_99_for_ten": 3.2905267314919255,
+ "candidate": {
+  "z": {
+   "UNITS-1907": -2.751351349145333,
+   "MIRROR-1927": 0.8854999601564609,
+   "MIRROR-1935": -1.6779999900137674,
+   "SHUTTER-1941": -1.175571424251872,
+   "SHUTTER-1950": 0.9679888489425865,
+   "RADIO-1949": -0.02416666362953576,
+   "CAVITY-1950-NPL": 0.041999969775865134,
+   "CAVITY-1950-STANFORD": -7.894964472729331,
+   "BANDS-1955": -0.07633333180402797,
+   "INTERFEROMETER-1958": 0.4199697634238415
+  },
+  "largest_abs_z": 7.894964472729331,
+  "beyond_limit": [
+   "CAVITY-1950-STANFORD"
+  ],
+  "classes_beyond_limit": [
+   "cavity resonator"
+  ],
+  "K1_family": false,
+  "transfers": false
+ },
+ "held_out": {
+  "UNITS-1907": {
+   "value": 299710.0,
+   "u": 29.97,
+   "class": "ratio of units",
+   "year": 1907,
+   "u_kind": "stated limit: 'correct to within 1 part in 10,000, barring any uncertainty in the value of the international ohm'; used as printed (1e-4 of the value)",
+   "secondary": false
+  },
+  "MIRROR-1927": {
+   "value": 299796.0,
+   "u": 4.0,
+   "class": "rotating mirror",
+   "year": 1927,
+   "u_kind": "unstated kind, as printed in secondary sources",
+   "secondary": true
+  },
+  "MIRROR-1935": {
+   "value": 299774.0,
+   "u": 11.0,
+   "class": "rotating mirror",
+   "year": 1935,
+   "u_kind": "unstated kind, as printed in a secondary source",
+   "secondary": true
+  },
+  "SHUTTER-1941": {
+   "value": 299776.0,
+   "u": 14.0,
+   "class": "electro-optic shutter",
+   "year": 1941,
+   "u_kind": "unstated kind, as printed in the abstract",
+   "secondary": false
+  },
+  "SHUTTER-1950": {
+   "value": 299792.7,
+   "u": 0.25,
+   "class": "electro-optic shutter",
+   "year": 1950,
+   "u_kind": "unstated kind, as printed in a secondary source",
+   "secondary": true
+  },
+  "RADIO-1949": {
+   "value": 299792.4,
+   "u": 2.4,
+   "class": "radio time of flight",
+   "year": 1949,
+   "u_kind": "unstated kind, as printed by the author in a later review",
+   "secondary": true
+  },
+  "CAVITY-1950-NPL": {
+   "value": 299792.5,
+   "u": 1.0,
+   "class": "cavity resonator",
+   "year": 1950,
+   "u_kind": "stated limit: the review says the quoted error 'was the limiting error rather than the mean square error'; used as printed",
+   "secondary": true
+  },
+  "CAVITY-1950-STANFORD": {
+   "value": 299789.3,
+   "u": 0.4,
+   "class": "cavity resonator",
+   "year": 1950,
+   "u_kind": "standard-deviation type: the review says the error was the mean square of estimated individual errors",
+   "secondary": true
+  },
+  "BANDS-1955": {
+   "value": 299792.0,
+   "u": 6.0,
+   "class": "molecular band spectra",
+   "year": 1955,
+   "u_kind": "estimated standard deviation, stated in the abstract",
+   "secondary": false
+  },
+  "INTERFEROMETER-1958": {
+   "value": 299792.5,
+   "u": 0.1,
+   "class": "microwave interferometer",
+   "year": 1958,
+   "u_kind": "unstated kind, as printed in the author's letter",
+   "secondary": true
+  }
+ },
+ "rivals": {
+  "R1_slow_pulse": {
+   "pulse_speed": 299774.0,
+   "u": 11.0,
+   "pulse_minus_calibration": -18.457999999984168,
+   "z": {
+    "MIRROR-1927": 1.879586846976874,
+    "SHUTTER-1941": 0.11233119126034607,
+    "SHUTTER-1950": 1.6995611204274608,
+    "RADIO-1949": 1.6342809099969642
+   },
+   "limit": 3.0233414397391534,
+   "beyond_limit": [],
+   "survives": true,
+   "log_predictive_density": {
+    "rival": -18.386920274020156,
+    "candidate_same_readings": -8.742124289460016,
+    "candidate_minus_rival": 9.64479598456014
+   },
+   "standing": "disfavoured"
+  },
+  "R2_secular_decline": {
+   "slope_km_per_s_per_year": -2.75,
+   "slope_u": 1.4630874888399532,
+   "z": {
+    "UNITS-1907": -3.2777839902089743,
+    "SHUTTER-1941": 0.7711262428970538,
+    "RADIO-1949": 1.8271160752001552,
+    "SHUTTER-1950": 1.8444380433294978,
+    "CAVITY-1950-NPL": 1.8374696812595233,
+    "CAVITY-1950-STANFORD": 1.7397524374588542,
+    "BANDS-1955": 1.8146799978276282,
+    "INTERFEROMETER-1958": 1.8516762684759416,
+    "LASER-1972": 1.861339006934281
+   },
+   "limit": 3.260767488420533,
+   "beyond_limit": [
+    "UNITS-1907"
+   ],
+   "survives": false,
+   "log_predictive_density": {
+    "rival": -51.25775930101945,
+    "candidate_same_readings": -47.65486851237499,
+    "candidate_minus_rival": 3.6028907886444586
+   },
+   "standing": "not separated"
+  }
+ },
+ "not_in_the_decision": {
+  "all_scored": {
+   "n": 10,
+   "mean": 299792.36285396066,
+   "sd": 0.08997392093788402,
+   "z_against_target": -1.0573905986765537,
+   "chi2_against_target": 76.00371240804697
+  },
+  "by_class": {
+   "cavity resonator": {
+    "n": 2,
+    "mean": 299789.7413793104,
+    "sd": 0.3713906763541037,
+    "z_against_target": -7.314686883437274,
+    "chi2_against_target": 62.3322280231195
+   },
+   "electro-optic shutter": {
+    "n": 2,
+    "mean": 299792.6946764425,
+    "sd": 0.2499601498363612,
+    "z_against_target": 0.946845788479181,
+    "chi2_against_target": 2.318970585194769
+   },
+   "microwave interferometer": {
+    "n": 1,
+    "mean": 299792.5,
+    "sd": 0.1,
+    "z_against_target": 0.4199697634238415,
+    "chi2_against_target": 0.17637460219027742
+   },
+   "molecular band spectra": {
+    "n": 1,
+    "mean": 299792.0,
+    "sd": 6.0,
+    "z_against_target": -0.07633333180402797,
+    "chi2_against_target": 0.005826777544303828
+   },
+   "radio time of flight": {
+    "n": 1,
+    "mean": 299792.4,
+    "sd": 2.4,
+    "z_against_target": -0.02416666362953576,
+    "chi2_against_target": 0.0005840276309831263
+   },
+   "ratio of units": {
+    "n": 1,
+    "mean": 299710.0,
+    "sd": 29.97,
+    "z_against_target": -2.751351349145333,
+    "chi2_against_target": 7.569934246443846
+   },
+   "rotating mirror": {
+    "n": 2,
+    "mean": 299793.43065693433,
+    "sd": 3.7591736939537483,
+    "z_against_target": 0.25874220346737925,
+    "chi2_against_target": 3.599794145923297
+   }
+  },
+  "timed_pulses": {
+   "n": 5,
+   "mean": 299792.69473319256,
+   "sd": 0.24807345659254826,
+   "z_against_target": 0.9542755044771726,
+   "chi2_against_target": 5.919348758749049
+  },
+  "everything_else": {
+   "n": 5,
+   "mean": 299792.3125843868,
+   "sd": 0.09654790670588122,
+   "z_against_target": -1.5060335064595374,
+   "chi2_against_target": 70.08436364929793
+  },
+  "leave_one_out": {
+   "UNITS-1907": {
+    "largest_abs_z": 7.894964472729331,
+    "K1_family": false
+   },
+   "MIRROR-1927": {
+    "largest_abs_z": 7.894964472729331,
+    "K1_family": false
+   },
+   "MIRROR-1935": {
+    "largest_abs_z": 7.894964472729331,
+    "K1_family": false
+   },
+   "SHUTTER-1941": {
+    "largest_abs_z": 7.894964472729331,
+    "K1_family": false
+   },
+   "SHUTTER-1950": {
+    "largest_abs_z": 7.894964472729331,
+    "K1_family": false
+   },
+   "RADIO-1949": {
+    "largest_abs_z": 7.894964472729331,
+    "K1_family": false
+   },
+   "CAVITY-1950-NPL": {
+    "largest_abs_z": 7.894964472729331,
+    "K1_family": false
+   },
+   "CAVITY-1950-STANFORD": {
+    "largest_abs_z": 2.751351349145333,
+    "K1_family": true
+   },
+   "BANDS-1955": {
+    "largest_abs_z": 7.894964472729331,
+    "K1_family": false
+   },
+   "INTERFEROMETER-1958": {
+    "largest_abs_z": 7.894964472729331,
+    "K1_family": false
+   }
+  }
+ },
+ "verdict": "FAIL-TRANSFER: 1 of 10 scored readings beyond the family limit (CAVITY-1950-STANFORD -7.89); rivals: R1 disfavoured; R2 not separated and excluded by its limit"
+}

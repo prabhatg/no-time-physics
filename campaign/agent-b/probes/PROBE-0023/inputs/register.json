@@ -1,0 +1,136 @@
+{
+ "lane": "PROBE-0023",
+ "agent": "B",
+ "kind": "register of a retrospective comparison of published measurements; frozen before any held-out value is transcribed",
+ "units": "km/s, in vacuum",
+ "sign": "held-out reading minus prediction",
+ "calibration": {
+  "id": "LASER-1972",
+  "class": "laser frequency times wavelength",
+  "year": 1972,
+  "source": "K. M. Evenson, F. R. Petersen and J. S. Wells, 'Speed of light from direct laser frequency and wavelength measurements: emergence of a laser standard of length', in Laser Spectroscopy (Plenum Press, 1975); NIST Time and Frequency Division reprint 314, https://tf.boulder.nist.gov/general/pdf/314.pdf; the review by the group of the measurement of Evenson et al., Phys. Rev. Lett. 29, 1346 (1972)",
+  "transcribed": "2026-12-10, from the reprint's text as served to WebFetch (stored copy); the 1972 letter's own text was not reachable",
+  "frequency_THz": "88.376181627",
+  "frequency_uncertainty_last_digits": "50",
+  "wavelength_pm": "3392231.40",
+  "printed_value_m_per_s": "299792458",
+  "fractional_uncertainty": "4e-9",
+  "uncertainty_note": "the reprint says the uncertainty arises from the interferometric comparison with the krypton radiation that defined the metre, and that parenthetical errors are of one-standard-deviation type",
+  "value_used_km_per_s": "299792.458",
+  "u_km_per_s": "0.0012",
+  "check": "frequency times wavelength as printed = 299792.458327 km/s"
+ },
+ "held_out_sources": [
+  {
+   "id": "UNITS-1907",
+   "class": "ratio of units",
+   "pulse": false,
+   "year": 1907,
+   "paper": "E. B. Rosa and N. E. Dorsey, 'A new determination of the ratio of the electromagnetic to the electrostatic unit of electricity', Bull. Bur. Stand. 3, 433 (1907)"
+  },
+  {
+   "id": "MIRROR-1927",
+   "class": "rotating mirror",
+   "pulse": true,
+   "year": 1927,
+   "paper": "A. A. Michelson, 'Measurement of the velocity of light between Mount Wilson and Mount San Antonio', Astrophys. J. 65, 1 (1927)"
+  },
+  {
+   "id": "MIRROR-1935",
+   "class": "rotating mirror",
+   "pulse": true,
+   "year": 1935,
+   "paper": "A. A. Michelson, F. G. Pease and F. Pearson, 'Measurement of the velocity of light in a partial vacuum', Astrophys. J. 82, 26 (1935)"
+  },
+  {
+   "id": "SHUTTER-1941",
+   "class": "electro-optic shutter",
+   "pulse": true,
+   "year": 1941,
+   "paper": "W. C. Anderson, 'Final measurements of the velocity of light', J. Opt. Soc. Am. 31, 187 (1941)"
+  },
+  {
+   "id": "SHUTTER-1950",
+   "class": "electro-optic shutter",
+   "pulse": true,
+   "year": 1950,
+   "paper": "E. Bergstrand, 'Velocity of light', Nature 165, 405 (1950); or the same result in Ark. Fys. 2, 119 (1950)"
+  },
+  {
+   "id": "RADIO-1949",
+   "class": "radio time of flight",
+   "pulse": true,
+   "year": 1949,
+   "paper": "C. I. Aslakson, 'Velocity of electromagnetic waves', Nature 164, 711 (1949)"
+  },
+  {
+   "id": "CAVITY-1950-NPL",
+   "class": "cavity resonator",
+   "pulse": false,
+   "year": 1950,
+   "paper": "L. Essen, 'The velocity of propagation of electromagnetic waves derived from the resonant frequencies of a cylindrical cavity resonator', Proc. R. Soc. Lond. A 204, 260 (1950)"
+  },
+  {
+   "id": "CAVITY-1950-STANFORD",
+   "class": "cavity resonator",
+   "pulse": false,
+   "year": 1950,
+   "paper": "K. Bol, 'A determination of the speed of light by the resonant cavity method', Phys. Rev. 80, 298 (1950)"
+  },
+  {
+   "id": "BANDS-1955",
+   "class": "molecular band spectra",
+   "pulse": false,
+   "year": 1955,
+   "paper": "E. K. Plyler, L. R. Blaine and W. S. Connor, 'Velocity of light from the molecular constants of carbon monoxide', J. Opt. Soc. Am. 45, 102 (1955)"
+  },
+  {
+   "id": "INTERFEROMETER-1958",
+   "class": "microwave interferometer",
+   "pulse": false,
+   "year": 1958,
+   "paper": "K. D. Froome, 'A new determination of the free-space velocity of electromagnetic waves', Proc. R. Soc. Lond. A 247, 109 (1958)"
+  }
+ ],
+ "selection": "by method: for each way of measuring c used between 1900 and 1960, the last determination before 1960 by each of at most two independent groups, as far as Agent B could name them from memory; Agent B remembers roughly where several values lie, so a leave-one-out table is registered",
+ "reading_rule": [
+  "the reading is the paper's own final value for the speed in vacuum and its own stated uncertainty, from the paper's abstract or conclusion, in the first accessible of: the publisher's page, NASA ADS, a NIST or national-laboratory copy",
+  "fallback, marked secondary: the value and uncertainty that a later review or reference table attributes to that paper; the source is named in the readings file",
+  "an uncertainty stated as a probable error is multiplied by 1.4826 to give a standard deviation; a stated limit or maximum error is used as printed and marked; an uncertainty of unstated kind is used as printed and marked",
+  "a value with no uncertainty in any accessible source is listed as not read; it stays in the denominator of ten",
+  "re-evaluations by other authors, and later corrections by the same authors, are recorded beside the reading and are not scored",
+  "the metre and the second of each paper's epoch are taken as the metre and the second of the calibration; their realisations differed by less than 1 part in 10^7 (0.03 km/s), which is not added"
+ ],
+ "minimum_scored_readings": 8,
+ "rivals": {
+  "R1_slow_pulse": {
+   "statement": "a timed pulse travels at a speed of its own; waves, resonators and the ratio of units read the calibration",
+   "calibration": "MIRROR-1935",
+   "held_out": [
+    "MIRROR-1927",
+    "SHUTTER-1941",
+    "SHUTTER-1950",
+    "RADIO-1949"
+   ]
+  },
+  "R2_secular_decline": {
+   "statement": "the speed falls linearly with the year of publication",
+   "calibration": [
+    "MIRROR-1927",
+    "MIRROR-1935"
+   ],
+   "held_out": [
+    "UNITS-1907",
+    "SHUTTER-1941",
+    "RADIO-1949",
+    "SHUTTER-1950",
+    "CAVITY-1950-NPL",
+    "CAVITY-1950-STANFORD",
+    "BANDS-1955",
+    "INTERFEROMETER-1958",
+    "LASER-1972"
+   ],
+   "note": "a historical rival; it is not required to pass the laser calibration, which it receives as a held-out reading"
+  }
+ }
+}
