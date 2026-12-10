@@ -1,0 +1,24 @@
+1. Conservation or either signed residual fails
+unsat
+2. Drift alone causes more than three ticks of error
+unsat
+3. Twelve-tick prediction fails or the gap between point estimates falls below six ticks
+unsat
+4. Gross work and heat match one full shunt despite a different signed advance
+sat
+((n 3000)
+ (r 5))
+5. Rerouting the shunt can erase the outlet distinction
+sat
+((m 1))
+6. Same energy, work and both baths can hide ten signed ticks
+sat
+((r 5)
+ (p 5))
+7. A common estimate fits both extreme directions at four or more friction events
+unsat
+8. Midpoint error exceeds three ticks when the friction count is at most three
+unsat
+9. Three friction events give touching endpoint bands
+sat
+((est20 59940))
