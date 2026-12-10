@@ -1,0 +1,77 @@
+protocol.md: OK
+predict.py: OK
+forecast.csv: OK
+transfer.csv: OK
+cohorts.csv: OK
+FROZEN.sha256: OK
+HISTORY.md: OK
+README.md: OK
+Transfer.lean: OK
+apparatus.py: OK
+audit.py: OK
+branches.csv: OK
+cohorts.csv: OK
+environment.txt: OK
+exact.csv: OK
+figure.py: OK
+forecast.csv: OK
+graded_transfer.csv: OK
+inference.csv: OK
+issued.csv: OK
+observed.csv: OK
+predict.py: OK
+protocol.md: OK
+reference.svg: OK
+replay.sh: OK
+score.py: OK
+spin_ops.py: OK
+stage.csv: OK
+support.expected: OK
+support.smt2: OK
+transfer.csv: OK
+Python 3.12.16
+NumPy 2.3.5
+protocol.md: OK
+predict.py: OK
+forecast.csv: OK
+transfer.csv: OK
+cohorts.csv: OK
+132 branches, 24 policies by path, 48 ledgers, 6 stage controls.
+Spin commutators, completeness, mass, common reach and coherent unwrite passed.
+Matched 105 nonblank single-path forecasts.
+Naive transfer failures: ['damage_only', 'matched', 'protected', 'crossing']
+clear W 5/8 risk 0 inferred 0
+masked W 17/32 risk 3/140 inferred 3/140
+flat_clear W 1/4 risk 0 inferred unidentified
+flat_masked W 1/4 risk 3/140 inferred unidentified
+All six policy forecasts, five blind cohort tests and 48 resource balances passed.
+Exact permutation audit passed all 132 branch masses and joint recoveries.
+Lean (version 4.14.0, x86_64-unknown-linux-gnu, commit 410fab728470, Release)
+Z3 version 4.13.3 - 64 bit
+FROZEN.sha256: OK
+HISTORY.md: OK
+README.md: OK
+Transfer.lean: OK
+apparatus.py: OK
+audit.py: OK
+branches.csv: OK
+cohorts.csv: OK
+environment.txt: OK
+exact.csv: OK
+figure.py: OK
+forecast.csv: OK
+graded_transfer.csv: OK
+inference.csv: OK
+issued.csv: OK
+observed.csv: OK
+predict.py: OK
+protocol.md: OK
+reference.svg: OK
+replay.sh: OK
+score.py: OK
+spin_ops.py: OK
+stage.csv: OK
+support.expected: OK
+support.smt2: OK
+transfer.csv: OK
+LAW-0044 clean replay passed

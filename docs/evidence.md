@@ -1,4 +1,20 @@
-# Evidence through T605 and G651 · B228 complete
+# Evidence through T608 and G651 · B229 three of five
+
+**The same reported counts can hide different histories.** T606 certifies a mechanical counter on a specific population. T607 distinguishes simulated populations with zero versus two in seven reported labels wrong. T608 recovers the wrong-label probability under unequal wire losses, provided the routing key stays private. No common physical interval follows from successful diagnosis.
+
+| B229 study | Findings and limits | Verification |
+|---|---|---|
+| [T606](../experiments/T606/README.md) · PROBE-0025 | One sealed common-miss law passed. V reported 23,000/30,014 primary and 2,195/5,986 shifted units without errors. Recording requests instead of advances can fool every register in constructed cases. Burst, locked and slip results are rehearsals. | [Agent A recount](../campaign/agent-a/peer/PROBE-0025/README.md) · [Exact release replay](../campaign/releases/T606-exact.json) |
+| [T607](../experiments/T607/result.md) · LAW-0044 | Four of six attempts to transfer calibration to damage failed. The same visible label rates hid an error probability of zero or 3/140 per admitted specimen. | [Report](../campaign/agent-a/studies/LAW-0044/README.md) · [Replay](../campaign/agent-a/studies/LAW-0044/replay.log) |
+| [T608](../experiments/T608/result.md) · LAW-0045 | Private routing removed bias for physical-wire losses. The code-dependent rival survived. Thirty of 64 recovery predictions failed. | [All forecast comparisons](../campaign/agent-a/studies/LAW-0045/scores.csv) · [Replay](../campaign/agent-a/studies/LAW-0045/replay.log) |
+
+The last independent spatial test [G651](../experiments/G651/result.md) distinguished physical reach and left the identity of the delivered spin unresolved. T607 and T608 retain that calibration. These are simulations with supplied contacts, quantum rules, record units and geometric standards.
+
+[Theory and paired test](theory-B229-T608.md) · [Original archives and verifier](../campaign/releases/B229-A.zip) · [Checksum](../campaign/releases/B229-A.sha256) · [Manifest](../campaign/releases/B229.csv) · [Task graph](../campaign/agent-a/checkpoints/B229-A/README.md)
+
+[Agent A](../campaign/agent-a/releases/portfolio.csv) has 36 unique contributions, 26 simulations, nine retrospective comparisons and one proposal. [Agent B](../campaign/agent-b/releases/B229-open-group.md) has 24, comprising 12 simulations, 11 retrospective comparisons and one proposal. B218 through this checkpoint contain 58 T/G studies plus two proposals counted separately. Audits, nine unallocated LAW pilots and duplicate PROBE-0006 add no counts. Two positions remain in B229. External review of the latest Agent A studies is pending.
+
+## Earlier record through T605 and G651 · B228 complete
 
 **Clock agreement can be selected by a detector.** In T604 every recorded pair agrees although 83.22% disagree on arrival. In T605 the order of measurement changes the inferred mixture of storage faults. In G651 a separate stage predicts access to the sixth spin. A correct connection permits error-free labels on 3/40 of admitted specimens. The same displacement with an unrelated spin gives wrong labels on 9/80 of admitted damaged specimens. These are simulations. No universal clock or metric has been derived.
 
