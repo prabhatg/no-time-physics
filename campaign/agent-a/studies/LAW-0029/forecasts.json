@@ -1,0 +1,38 @@
+{
+  "A": {
+    "q": 0.34,
+    "full_hz": 0.0,
+    "two_hz": 0.0,
+    "separation_hz": 0.0,
+    "signed_one_sigma_calibration_terms_hz": [
+      -22.711,
+      22.711,
+      -0.965,
+      0.965
+    ]
+  },
+  "B": {
+    "q": 0.6,
+    "full_hz": -80788.191,
+    "two_hz": -80481.341,
+    "separation_hz": 306.85,
+    "signed_one_sigma_calibration_terms_hz": [
+      -39.26,
+      22.583,
+      -2.941,
+      0.959
+    ]
+  },
+  "C": {
+    "q": 0.8,
+    "full_hz": -171335.195,
+    "two_hz": -170314.261,
+    "separation_hz": 1020.933,
+    "signed_one_sigma_calibration_terms_hz": [
+      -51.143,
+      22.44,
+      -5.103,
+      0.953
+    ]
+  }
+}
