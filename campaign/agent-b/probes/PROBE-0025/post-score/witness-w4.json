@@ -1,0 +1,58 @@
+{
+ "VF_wrong_in_first": true,
+ "V_wrong_in_first": true,
+ "every_final_label_identical": true,
+ "every_label_V_holds_identical": true,
+ "first": {
+  "V": 1,
+  "VF": 1,
+  "V_fixed_range_25": 1,
+  "labels_c_e_f": [
+   1,
+   1,
+   0
+  ],
+  "public_record": {
+   "A_label": 0,
+   "B_label": 1,
+   "fuel": [
+    17,
+    13
+   ],
+   "waste": [
+    0,
+    128
+   ]
+  },
+  "true_advances": 7,
+  "true_refusals": 5
+ },
+ "kind": "adversarial unit, zero count, added after the score",
+ "note": "Agent A's second witness: six common losses and five lost refusal marks in the first history; the second is clean with the contact always on",
+ "second": {
+  "V": 1,
+  "VF": 1,
+  "V_fixed_range_25": 1,
+  "labels_c_e_f": [
+   1,
+   1,
+   0
+  ],
+  "public_record": {
+   "A_label": 0,
+   "B_label": 1,
+   "fuel": [
+    17,
+    13
+   ],
+   "waste": [
+    0,
+    128
+   ]
+  },
+  "true_advances": 1,
+  "true_refusals": 11
+ },
+ "true_advances_differ": true,
+ "witness": "W4"
+}
