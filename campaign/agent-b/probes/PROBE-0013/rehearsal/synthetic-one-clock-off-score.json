@@ -1,0 +1,583 @@
+{
+ "agent": "B",
+ "kind": "retrospective comparison of published measurements",
+ "lane": "PROBE-0013",
+ "missing_ids": [],
+ "per_clock_signed_z_primary_set": {
+  "INRIM Yb": {
+   "mean_signed_z": -0.5072234925249892,
+   "ratios": 4
+  },
+  "LUH In+": {
+   "mean_signed_z": -1.0450437878885548,
+   "ratios": 4
+  },
+  "NMIJ Yb": {
+   "mean_signed_z": 0.5024457686903246,
+   "ratios": 6
+  },
+  "NPL Sr": {
+   "mean_signed_z": 0.3261822234905745,
+   "ratios": 6
+  },
+  "NPL Yb+(E3)": {
+   "mean_signed_z": -0.718786171015771,
+   "ratios": 6
+  },
+  "PTB Sr": {
+   "mean_signed_z": -1.2156216608601824,
+   "ratios": 9
+  },
+  "PTB Yb+(E2)": {
+   "mean_signed_z": 0.14493503875850153,
+   "ratios": 1
+  },
+  "PTB Yb+(E3)": {
+   "mean_signed_z": -0.42996052699348414,
+   "ratios": 10
+  },
+  "SYRTE Sr": {
+   "mean_signed_z": 2.345587372360791,
+   "ratios": 10
+  },
+  "VTT Sr+": {
+   "mean_signed_z": -0.4684317250044205,
+   "ratios": 6
+  }
+ },
+ "ratios": {
+  "1": {
+   "clock_1": "LUH In+",
+   "clock_2": "PTB Yb+(E3)",
+   "flagged_unreliable_by_the_authors": false,
+   "inverted_on_entry": false,
+   "link": "local",
+   "u": 4.3000465113763595e-15,
+   "u_measured": 2e-17,
+   "u_reference": 4.3e-15,
+   "y": -7.795460794319694e-15,
+   "z": -1.812878249966771
+  },
+  "10": {
+   "clock_1": "INRIM Yb",
+   "clock_2": "PTB Sr",
+   "flagged_unreliable_by_the_authors": false,
+   "inverted_on_entry": false,
+   "link": "fiber",
+   "u": 4.2059481689626186e-17,
+   "u_measured": 4e-17,
+   "u_reference": 1.3e-17,
+   "y": 6.212809997669256e-17,
+   "z": 1.477148492583926
+  },
+  "11": {
+   "clock_1": "INRIM Yb",
+   "clock_2": "SYRTE Sr",
+   "flagged_unreliable_by_the_authors": false,
+   "inverted_on_entry": false,
+   "link": "fiber",
+   "u": 4.2059481689626186e-17,
+   "u_measured": 4e-17,
+   "u_reference": 1.3e-17,
+   "y": -2.2740388095318877e-16,
+   "z": -5.4067209537029814
+  },
+  "12": {
+   "clock_1": "PTB Sr",
+   "clock_2": "SYRTE Sr",
+   "flagged_unreliable_by_the_authors": false,
+   "inverted_on_entry": false,
+   "link": "fiber",
+   "u": 4e-17,
+   "u_measured": 4e-17,
+   "u_reference": 0.0,
+   "y": -3.2381665454155113e-16,
+   "z": -8.095416363538778
+  },
+  "13": {
+   "clock_1": "NPL Yb+(E3)",
+   "clock_2": "PTB Yb+(E3)",
+   "flagged_unreliable_by_the_authors": false,
+   "inverted_on_entry": false,
+   "link": "GNSS",
+   "u": 2e-16,
+   "u_measured": 2e-16,
+   "u_reference": 0.0,
+   "y": -1.340310995163432e-16,
+   "z": -0.670155497581716
+  },
+  "14": {
+   "clock_1": "NPL Yb+(E3)",
+   "clock_2": "INRIM Yb",
+   "flagged_unreliable_by_the_authors": true,
+   "inverted_on_entry": false,
+   "link": "GNSS",
+   "u": 2.0544829033116825e-16,
+   "u_measured": 2e-16,
+   "u_reference": 4.7e-17,
+   "y": -1.8743423146619933e-16,
+   "z": -0.9123182829317708
+  },
+  "15": {
+   "clock_1": "NPL Yb+(E3)",
+   "clock_2": "NMIJ Yb",
+   "flagged_unreliable_by_the_authors": false,
+   "inverted_on_entry": false,
+   "link": "GNSS",
+   "u": 2.0544829033116825e-16,
+   "u_measured": 2e-16,
+   "u_reference": 4.7e-17,
+   "y": -4.266282364675569e-16,
+   "z": -2.076572337398681
+  },
+  "16": {
+   "clock_1": "PTB Yb+(E3)",
+   "clock_2": "INRIM Yb",
+   "flagged_unreliable_by_the_authors": true,
+   "inverted_on_entry": false,
+   "link": "GNSS",
+   "u": 2.0544829033116825e-16,
+   "u_measured": 2e-16,
+   "u_reference": 4.7e-17,
+   "y": -1.4008772322559714e-16,
+   "z": -0.6818636601929641
+  },
+  "17": {
+   "clock_1": "PTB Yb+(E3)",
+   "clock_2": "NMIJ Yb",
+   "flagged_unreliable_by_the_authors": false,
+   "inverted_on_entry": false,
+   "link": "GNSS",
+   "u": 2.0544829033116825e-16,
+   "u_measured": 2e-16,
+   "u_reference": 4.7e-17,
+   "y": 4.457573222196185e-17,
+   "z": 0.21696813417190716
+  },
+  "18": {
+   "clock_1": "NPL Yb+(E3)",
+   "clock_2": "VTT Sr+",
+   "flagged_unreliable_by_the_authors": false,
+   "inverted_on_entry": false,
+   "link": "GNSS",
+   "u": 1.3152946437965906e-15,
+   "u_measured": 2e-16,
+   "u_reference": 1.3e-15,
+   "y": -6.103847294480848e-17,
+   "z": -0.04640669163573971
+  },
+  "19": {
+   "clock_1": "PTB Yb+(E3)",
+   "clock_2": "VTT Sr+",
+   "flagged_unreliable_by_the_authors": false,
+   "inverted_on_entry": false,
+   "link": "GNSS",
+   "u": 1.3152946437965906e-15,
+   "u_measured": 2e-16,
+   "u_reference": 1.3e-15,
+   "y": 8.596496640970288e-17,
+   "z": 0.06535795368372024
+  },
+  "2": {
+   "clock_1": "LUH In+",
+   "clock_2": "INRIM Yb",
+   "flagged_unreliable_by_the_authors": false,
+   "inverted_on_entry": false,
+   "link": "fiber",
+   "u": 4.3001860424869985e-15,
+   "u_measured": 4e-17,
+   "u_reference": 4.3e-15,
+   "y": -2.3327542992633446e-15,
+   "z": -0.5424775291615531
+  },
+  "20": {
+   "clock_1": "NPL Yb+(E3)",
+   "clock_2": "PTB Sr",
+   "flagged_unreliable_by_the_authors": false,
+   "inverted_on_entry": false,
+   "link": "GNSS",
+   "u": 2.0522183119736555e-16,
+   "u_measured": 2e-16,
+   "u_reference": 4.6e-17,
+   "y": 1.4427021707098207e-16,
+   "z": 0.7029964416029151
+  },
+  "21": {
+   "clock_1": "NPL Yb+(E3)",
+   "clock_2": "SYRTE Sr",
+   "flagged_unreliable_by_the_authors": false,
+   "inverted_on_entry": false,
+   "link": "GNSS",
+   "u": 2.0522183119736555e-16,
+   "u_measured": 2e-16,
+   "u_reference": 4.6e-17,
+   "y": -3.6478009833610314e-16,
+   "z": -1.777491684036712
+  },
+  "22": {
+   "clock_1": "PTB Yb+(E3)",
+   "clock_2": "NPL Sr",
+   "flagged_unreliable_by_the_authors": false,
+   "inverted_on_entry": false,
+   "link": "GNSS",
+   "u": 2.0522183119736555e-16,
+   "u_measured": 2e-16,
+   "u_reference": 4.6e-17,
+   "y": -5.3893293504851426e-17,
+   "z": -0.2626099435445602
+  },
+  "23": {
+   "clock_1": "PTB Yb+(E3)",
+   "clock_2": "SYRTE Sr",
+   "flagged_unreliable_by_the_authors": false,
+   "inverted_on_entry": false,
+   "link": "GNSS",
+   "u": 2.0522183119736555e-16,
+   "u_measured": 2e-16,
+   "u_reference": 4.6e-17,
+   "y": -6.902232085537121e-17,
+   "z": -0.3363303039089988
+  },
+  "24": {
+   "clock_1": "INRIM Yb",
+   "clock_2": "NMIJ Yb",
+   "flagged_unreliable_by_the_authors": true,
+   "inverted_on_entry": false,
+   "link": "GNSS",
+   "u": 2e-16,
+   "u_measured": 2e-16,
+   "u_reference": 0.0,
+   "y": 7.164772134264845e-17,
+   "z": 0.35823860671324226
+  },
+  "25": {
+   "clock_1": "INRIM Yb",
+   "clock_2": "VTT Sr+",
+   "flagged_unreliable_by_the_authors": true,
+   "inverted_on_entry": false,
+   "link": "GNSS",
+   "u": 1.3152946437965906e-15,
+   "u_measured": 2e-16,
+   "u_reference": 1.3e-15,
+   "y": 1.450155263725433e-15,
+   "z": 1.1025326306656036
+  },
+  "26": {
+   "clock_1": "NMIJ Yb",
+   "clock_2": "VTT Sr+",
+   "flagged_unreliable_by_the_authors": false,
+   "inverted_on_entry": false,
+   "link": "GNSS",
+   "u": 1.3152946437965906e-15,
+   "u_measured": 2e-16,
+   "u_reference": 1.3e-15,
+   "y": 1.575730933966911e-15,
+   "z": 1.1980060448042065
+  },
+  "27": {
+   "clock_1": "INRIM Yb",
+   "clock_2": "NPL Sr",
+   "flagged_unreliable_by_the_authors": true,
+   "inverted_on_entry": false,
+   "link": "GNSS",
+   "u": 2.0042205467462905e-16,
+   "u_measured": 2e-16,
+   "u_reference": 1.3e-17,
+   "y": -1.760726199706896e-16,
+   "z": -0.8785092052695047
+  },
+  "28": {
+   "clock_1": "INRIM Yb",
+   "clock_2": "PTB Sr",
+   "flagged_unreliable_by_the_authors": true,
+   "inverted_on_entry": false,
+   "link": "GNSS",
+   "u": 2.0042205467462905e-16,
+   "u_measured": 2e-16,
+   "u_reference": 1.3e-17,
+   "y": 3.9665350260387504e-16,
+   "z": 1.9790910897895633
+  },
+  "29": {
+   "clock_1": "INRIM Yb",
+   "clock_2": "SYRTE Sr",
+   "flagged_unreliable_by_the_authors": true,
+   "inverted_on_entry": false,
+   "link": "GNSS",
+   "u": 2.0042205467462905e-16,
+   "u_measured": 2e-16,
+   "u_reference": 1.3e-17,
+   "y": 1.5320016863632465e-16,
+   "z": 0.7643877760111492
+  },
+  "3": {
+   "clock_1": "LUH In+",
+   "clock_2": "PTB Sr",
+   "flagged_unreliable_by_the_authors": false,
+   "inverted_on_entry": false,
+   "link": "local",
+   "u": 4.3000465113763595e-15,
+   "u_measured": 2e-17,
+   "u_reference": 4.3e-15,
+   "y": -3.772398661276487e-15,
+   "z": -0.8772925249287634
+  },
+  "30": {
+   "clock_1": "NMIJ Yb",
+   "clock_2": "NPL Sr",
+   "flagged_unreliable_by_the_authors": false,
+   "inverted_on_entry": false,
+   "link": "GNSS",
+   "u": 2.0042205467462905e-16,
+   "u_measured": 2e-16,
+   "u_reference": 1.3e-17,
+   "y": 1.0077291706824363e-16,
+   "z": 0.5028035324347976
+  },
+  "31": {
+   "clock_1": "NMIJ Yb",
+   "clock_2": "PTB Sr",
+   "flagged_unreliable_by_the_authors": false,
+   "inverted_on_entry": false,
+   "link": "GNSS",
+   "u": 2.0042205467462905e-16,
+   "u_measured": 2e-16,
+   "u_reference": 1.3e-17,
+   "y": -6.821879304520933e-17,
+   "z": -0.3403756794927469
+  },
+  "32": {
+   "clock_1": "NMIJ Yb",
+   "clock_2": "SYRTE Sr",
+   "flagged_unreliable_by_the_authors": false,
+   "inverted_on_entry": false,
+   "link": "GNSS",
+   "u": 2.0042205467462905e-16,
+   "u_measured": 2e-16,
+   "u_reference": 1.3e-17,
+   "y": -4.1159372386675886e-17,
+   "z": -0.205363488831083
+  },
+  "33": {
+   "clock_1": "VTT Sr+",
+   "clock_2": "NPL Sr",
+   "flagged_unreliable_by_the_authors": false,
+   "inverted_on_entry": false,
+   "link": "GNSS",
+   "u": 1.3152946437965906e-15,
+   "u_measured": 2e-16,
+   "u_reference": 1.3e-15,
+   "y": -8.547302045703093e-16,
+   "z": -0.6498393410187814
+  },
+  "34": {
+   "clock_1": "VTT Sr+",
+   "clock_2": "PTB Sr",
+   "flagged_unreliable_by_the_authors": false,
+   "inverted_on_entry": false,
+   "link": "GNSS",
+   "u": 1.3152946437965906e-15,
+   "u_measured": 2e-16,
+   "u_reference": 1.3e-15,
+   "y": -4.870167597681103e-16,
+   "z": -0.37027198587408455
+  },
+  "35": {
+   "clock_1": "VTT Sr+",
+   "clock_2": "SYRTE Sr",
+   "flagged_unreliable_by_the_authors": false,
+   "inverted_on_entry": false,
+   "link": "GNSS",
+   "u": 1.3152946437965906e-15,
+   "u_measured": 2e-16,
+   "u_reference": 1.3e-15,
+   "y": -7.54350041526045e-16,
+   "z": -0.5735217162814698
+  },
+  "36": {
+   "clock_1": "NPL Sr",
+   "clock_2": "PTB Sr",
+   "flagged_unreliable_by_the_authors": false,
+   "inverted_on_entry": false,
+   "link": "GNSS",
+   "u": 2e-16,
+   "u_measured": 2e-16,
+   "u_reference": 0.0,
+   "y": 2.4300131840557136e-16,
+   "z": 1.2150065920278568
+  },
+  "37": {
+   "clock_1": "NPL Sr",
+   "clock_2": "SYRTE Sr",
+   "flagged_unreliable_by_the_authors": false,
+   "inverted_on_entry": false,
+   "link": "GNSS",
+   "u": 2e-16,
+   "u_measured": 2e-16,
+   "u_reference": 0.0,
+   "y": -2.2529252051529252e-17,
+   "z": -0.11264626025764626
+  },
+  "38": {
+   "clock_1": "PTB Sr",
+   "clock_2": "SYRTE Sr",
+   "flagged_unreliable_by_the_authors": false,
+   "inverted_on_entry": false,
+   "link": "GNSS",
+   "u": 2e-16,
+   "u_measured": 2e-16,
+   "u_reference": 0.0,
+   "y": -6.786743471717702e-17,
+   "z": -0.3393371735858851
+  },
+  "4": {
+   "clock_1": "LUH In+",
+   "clock_2": "SYRTE Sr",
+   "flagged_unreliable_by_the_authors": false,
+   "inverted_on_entry": false,
+   "link": "fiber",
+   "u": 4.3001860424869985e-15,
+   "u_measured": 4e-17,
+   "u_reference": 4.3e-15,
+   "y": -4.074541724488872e-15,
+   "z": -0.9475268474971317
+  },
+  "5": {
+   "clock_1": "PTB Yb+(E2)",
+   "clock_2": "PTB Yb+(E3)",
+   "flagged_unreliable_by_the_authors": false,
+   "inverted_on_entry": false,
+   "link": "local",
+   "u": 7.184010022264725e-17,
+   "u_measured": 2e-17,
+   "u_reference": 6.9e-17,
+   "y": 1.0412147710184013e-17,
+   "z": 0.14493503875850153
+  },
+  "6": {
+   "clock_1": "PTB Yb+(E3)",
+   "clock_2": "INRIM Yb",
+   "flagged_unreliable_by_the_authors": false,
+   "inverted_on_entry": false,
+   "link": "fiber",
+   "u": 6.171709649683789e-17,
+   "u_measured": 4e-17,
+   "u_reference": 4.7e-17,
+   "y": -8.382421982506016e-17,
+   "z": -1.3582009618575452
+  },
+  "7": {
+   "clock_1": "NPL Yb+(E3)",
+   "clock_2": "NPL Sr",
+   "flagged_unreliable_by_the_authors": false,
+   "inverted_on_entry": false,
+   "link": "local",
+   "u": 5.015974481593781e-17,
+   "u_measured": 2e-17,
+   "u_reference": 4.6e-17,
+   "y": -2.2325463234187508e-17,
+   "z": -0.44508725704469276
+  },
+  "8": {
+   "clock_1": "PTB Yb+(E3)",
+   "clock_2": "PTB Sr",
+   "flagged_unreliable_by_the_authors": false,
+   "inverted_on_entry": false,
+   "link": "local",
+   "u": 5.015974481593781e-17,
+   "u_measured": 2e-17,
+   "u_reference": 4.6e-17,
+   "y": 3.504310626758509e-17,
+   "z": 0.6986300746978772
+  },
+  "9": {
+   "clock_1": "PTB Yb+(E3)",
+   "clock_2": "SYRTE Sr",
+   "flagged_unreliable_by_the_authors": false,
+   "inverted_on_entry": false,
+   "link": "fiber",
+   "u": 6.095900261651269e-17,
+   "u_measured": 4e-17,
+   "u_reference": 4.6e-17,
+   "y": -3.451205473872263e-16,
+   "z": -5.661518931967227
+  }
+ },
+ "sets": {
+  "all_38": {
+   "all_inside": false,
+   "beyond_2.576": [
+    9,
+    11,
+    12
+   ],
+   "beyond_family_limit": [
+    9,
+    11,
+    12
+   ],
+   "family_limit_99": 3.649102696300977,
+   "largest_abs_z": 8.095416363538778,
+   "largest_id": 12,
+   "mean_z_squared": 4.150167134935925,
+   "n": 38,
+   "registered_n": 38
+  },
+  "fiber_and_local_12": {
+   "all_inside": false,
+   "beyond_2.576": [
+    9,
+    11,
+    12
+   ],
+   "beyond_family_limit": [
+    9,
+    11,
+    12
+   ],
+   "family_limit_99": 3.3414789560386255,
+   "largest_abs_z": 8.095416363538778,
+   "largest_id": 12,
+   "mean_z_squared": 11.400276936850561,
+   "n": 12,
+   "registered_n": 12
+  },
+  "primary_31": {
+   "all_inside": false,
+   "beyond_2.576": [
+    9,
+    11,
+    12
+   ],
+   "beyond_family_limit": [
+    9,
+    11,
+    12
+   ],
+   "family_limit_99": 3.596457187992991,
+   "largest_abs_z": 8.095416363538778,
+   "largest_id": 12,
+   "mean_z_squared": 4.832009893178601,
+   "n": 31,
+   "registered_n": 31
+  },
+  "same_species_6": {
+   "all_inside": false,
+   "beyond_2.576": [
+    12
+   ],
+   "beyond_family_limit": [
+    12
+   ],
+   "family_limit_99": 3.143980287069073,
+   "largest_abs_z": 8.095416363538778,
+   "largest_id": 12,
+   "mean_z_squared": 11.28621488422145,
+   "n": 6,
+   "registered_n": 6
+  }
+ },
+ "synthetic": true,
+ "units": "y = measured / reference - 1, fractional",
+ "verdict": "FAIL-TRANSFER: at the stated uncertainties the 2021 ratios do not predict every primary 2022 ratio"
+}
