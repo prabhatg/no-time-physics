@@ -21,7 +21,7 @@ One executed simulation (PROBE-0021; needs NumPy and SciPy):
   the post-reveal construction check is rerun.
 --mode exact    regenerated derived inputs, forecast and score must equal the committed ones (runtime in environment.txt)
 --mode bounded  (default) issued counts, the call, every gate, every decision and the count-only statistics identical;
-                bootstrap-dependent statistics within 5e-2 relative.  Agent B measured 2.2e-2 on NumPy 2.3.5, SciPy 1.17.1
+                bootstrap-dependent statistics within 5e-2 relative.  Agent B measured 2.4e-2 on NumPy 2.3.5, SciPy 1.17.1
 """
 import csv, hashlib, io, json, os, pathlib, re, shutil, subprocess, sys, tarfile, tempfile, zipfile
 
