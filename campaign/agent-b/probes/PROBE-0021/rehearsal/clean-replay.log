@@ -1,0 +1,16 @@
+PROBE-0021 clean replay of the two public rehearsal worlds, 2026-12-10, Agent B
+source: git archive 99ef36c34ced0fb4e46581d6a7882329df808e19 campaign/agent-b/probes/PROBE-0021, extracted to an empty directory
+chain: make_hidden_pair.py --rehearsal LAW; acquire_pair.py commission; acquire_pair.py held (public rehearsal joint seed);
+       derive_hold.py; predict_hold.py; score_pair.py
+
+runtime of record (Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1), signed world
+  hidden.json, commissioning.json, raw.json, outcomes.json, derived.json, forecast.json, score.json: all byte-identical
+
+second runtime (Python of /home/claude/venv-a, NumPy 2.3.5, SciPy 1.17.1), rectified world
+  hidden.json, commissioning.json, raw.json, outcomes.json: byte-identical (the apparatus and the issued counts)
+  derived.json, forecast.json, score.json: differ numerically (the bootstrap of the derived inputs)
+  call SIGN-BLIND on both; study PASS on both; all gates met on both
+  K1 11.4503 on both (recorded counts only); G4 2.0147 on both
+  G2 13.16 against 12.95; candidate registered chi2 96.61 against 94.06; candidate quadrature chi2 13601.30 against 13825.30
+
+Nothing sealed was touched by this replay; the vault configuration was not opened.
