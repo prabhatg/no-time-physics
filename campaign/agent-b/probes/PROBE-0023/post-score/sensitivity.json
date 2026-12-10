@@ -1,0 +1,77 @@
+{
+ "lane": "PROBE-0023",
+ "agent": "B",
+ "kind": "post-score sensitivity; the registered score is unchanged",
+ "threshold_nats": 4.605170185988092,
+ "cases": {
+  "registered readings": {
+   "SHUTTER-1950": [
+    299792.7,
+    0.25
+   ],
+   "candidate_z_of_SHUTTER-1950": 0.9679888489425867,
+   "candidate_minus_rival_marginal_sum": {
+    "R1_slow_pulse": 9.644795984560139,
+    "R2_secular_decline": 3.602890788644454
+   },
+   "standing_marginal": {
+    "R1_slow_pulse": "disfavoured",
+    "R2_secular_decline": "not separated"
+   },
+   "candidate_minus_rival_joint": {
+    "R1_slow_pulse": 4.744435952457724,
+    "R2_secular_decline": 4.079591556970264
+   },
+   "standing_joint": {
+    "R1_slow_pulse": "disfavoured",
+    "R2_secular_decline": "not separated"
+   }
+  },
+  "SHUTTER-1950 as in the abstract of Ark. Fys. 2, 119": {
+   "SHUTTER-1950": [
+    299793.1,
+    0.25
+   ],
+   "candidate_z_of_SHUTTER-1950": 2.567970417121389,
+   "candidate_minus_rival_marginal_sum": {
+    "R1_slow_pulse": 6.878508241906188,
+    "R2_secular_decline": 0.7969302814239709
+   },
+   "standing_marginal": {
+    "R1_slow_pulse": "disfavoured",
+    "R2_secular_decline": "not separated"
+   },
+   "candidate_minus_rival_joint": {
+    "R1_slow_pulse": 1.9690616592953099,
+    "R2_secular_decline": 7.4561316191668325
+   },
+   "standing_joint": {
+    "R1_slow_pulse": "not separated",
+    "R2_secular_decline": "disfavoured"
+   }
+  },
+  "SHUTTER-1950, the later value": {
+   "SHUTTER-1950": [
+    299793.1,
+    0.2
+   ],
+   "candidate_z_of_SHUTTER-1950": 3.209942221522761,
+   "candidate_minus_rival_marginal_sum": {
+    "R1_slow_pulse": 5.247203955517254,
+    "R2_secular_decline": -0.8345350845152213
+   },
+   "standing_marginal": {
+    "R1_slow_pulse": "disfavoured",
+    "R2_secular_decline": "not separated"
+   },
+   "candidate_minus_rival_joint": {
+    "R1_slow_pulse": 0.33517698336969026,
+    "R2_secular_decline": 9.313396072894278
+   },
+   "standing_joint": {
+    "R1_slow_pulse": "not separated",
+    "R2_secular_decline": "disfavoured"
+   }
+  }
+ }
+}

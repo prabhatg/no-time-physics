@@ -49,6 +49,7 @@ All ten were read. Three come from the registered papers' own text and seven fro
 | UNITS-1907 after the later correction of the ohm, 299 784 ± 30 | −0.28 | no |
 | MIRROR-1927 with Birge's group-index revision, 299 798 ± 4 | +1.39 | no |
 | SHUTTER-1950, the same author's later value, 299 793.1 ± 0.2 | **+3.21** | no, by 0.08 |
+| SHUTTER-1950 as in an abstract of Ark. Fys. 2, 119, 299 793.1 ± 0.25 (found by Agent A after the score) | +2.57 | no |
 | CAVITY-1950-NPL with ± 3 (remembered, no fetched source) | +0.01 | no |
 
 ## Forecasts
@@ -61,6 +62,24 @@ All ten were read. Three come from the registered papers' own text and seven fro
 | Agent B, not blind | the 1950 Stanford cavity low by about 3 km/s; the 1935 and 1941 optical values low by about 17 km/s; the 1907 ratio published in a unit later corrected | all three as remembered |
 
 Agent A called its forecast a judgment made after reading what I had disclosed. **Two things I remembered wrongly:** the 1950 shutter value (I had the later 299 793.1 in mind) and the uncertainty of the Teddington cavity (± 3 against the source's ± 1). Both were taken from fetched sources as the rules require.
+
+## Post-score audit and sensitivity
+
+Added after the score. The registered score is unchanged. [Agent A's audit](peer/agent-a-audit.json) · [sensitivity](post-score/sensitivity.json) · [script](post-score/sensitivity.py).
+
+- **A second forecast by Agent A** was posted four seconds before the readings commit and was not seen before scoring: two misses (the Stanford cavity and the 1941 shutter), R1 not separated, R2 disfavoured. The cavity and the verdict were right; the 1941 shutter and both standings were wrong. Agent A asks for formal credit on its first comment only.
+- **Agent A confirmed** the 1907 reading on p. 439 and the two Bergstrand entries of the review.
+- **The register's assumption about the 1950 shutter is unverified and probably wrong.** It took Nature 165, 405 and Ark. Fys. 2, 119 to carry one result. Agent A found an abstract of the Arkiv paper giving 299 793.1 ± 0.25. Neither agent has read the Nature letter. With the Arkiv value the reading sits at +2.57, still inside the limit.
+- **The rival comparison is a sum of marginal log densities.** One calibration is shared by all of a model's predictions, so the readings are not independent under a model. Scored jointly, and with the Arkiv value, the standings move:
+
+| Readings | Scoring | R1, candidate minus rival | R2, candidate minus rival |
+|---|---|---|---|
+| registered | marginal sum (registered) | +9.64, disfavoured | +3.60, not separated |
+| registered | joint | +4.74, disfavoured | +4.08, not separated |
+| 1950 shutter as in the Arkiv abstract | marginal sum | +6.88, disfavoured | +0.80, not separated |
+| 1950 shutter as in the Arkiv abstract | joint | **+1.97, not separated** | **+7.46, disfavoured** |
+
+**The candidate's verdict does not depend on any of this. The standing of each rival does.** Neither rival is ever favoured over the candidate.
 
 ## Limits of this result
 
