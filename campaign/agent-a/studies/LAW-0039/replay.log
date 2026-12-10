@@ -1,0 +1,65 @@
+audit.py: OK
+figure.py: OK
+histories.py: OK
+motor.py: OK
+scan.py: OK
+solver.py: OK
+traces.py: OK
+Lock.lean: OK
+grid.csv: OK
+ledger.csv: OK
+potentials.csv: OK
+release.csv: OK
+contact.svg: OK
+README.md: OK
+protocol.md: OK
+totals.json: OK
+bounds.smt2: OK
+replay.sh: OK
+CLASS_SHA256: OK
+Python 3.12.16
+[12, 14, 11, 14, 0, 1, 3, '', '']
+[12, 14, 16, 20, 0, 0, '', 'ABBABABBBBBBBBAB', 'ABBABABBBBBBBBAB']
+[12, 15, 11, 22, 0, 0, '', 'ABAAAAAABBBABB', 'ABAAAAAABBBABB']
+[6, 14, 11, 24, 0, 0, '', 'AAAA', 'AAAAAAAABBBBBB']
+[0, 14, 11, 24, 0, 0, '', 'AAAA', 'AAAAAAAABBBBBB']
+protected 72 prediction misses 0 []
+nominal {'classes': 8548, 'words': 1029530696963, 'with_refusal': 1029530128988, 'max_gap_twelfths': 3, 'outside_quarter': 0, 'both_exhausted': 254661927156, 'returns': 62562005468, 'unequal': 0, 'positive_returns': 62562005467, 'positive_unequal': 0}
+hotA {'classes': 26694, 'words': 1029530696963, 'with_refusal': 1029468930536, 'max_gap_twelfths': 49, 'outside_quarter': 538205492241, 'both_exhausted': 254661927156, 'returns': 67196510923, 'unequal': 26505780628, 'positive_returns': 67196510922, 'positive_unequal': 26505780628}
+hotB {'classes': 22972, 'words': 1029530696963, 'with_refusal': 1029239985224, 'max_gap_twelfths': 47, 'outside_quarter': 669181463906, 'both_exhausted': 254661927156, 'returns': 55104724641, 'unequal': 29707524726, 'positive_returns': 55104724640, 'positive_unequal': 29707524726}
+alias {'classes': 468, 'words': 1029530696963, 'with_refusal': 0, 'max_gap_twelfths': 51, 'outside_quarter': 354165898746, 'both_exhausted': 254661927156, 'returns': 66439692470, 'unequal': 3500971414, 'positive_returns': 66439692461, 'positive_unequal': 3500971406}
+apart {'classes': 468, 'words': 1029530696963, 'with_refusal': 0, 'max_gap_twelfths': 51, 'outside_quarter': 354165898746, 'both_exhausted': 254661927156, 'returns': 66439692470, 'unequal': 3500971414, 'positive_returns': 66439692461, 'positive_unequal': 3500971406}
+classes/alias.csv: OK
+classes/apart.csv: OK
+classes/hotA.csv: OK
+classes/hotB.csv: OK
+classes/nominal.csv: OK
+continuous (8, 12, 0, 0, 9, 7, 0, 6, 88, 222) interrupted (8, 18, 0, 0, 9, 7, 0, 0, 88, 222)
+separated support: 16 pairs, one component on 8 local readings
+alias inverse classes and 468 binomial checks verified 468
+apart inverse classes and 468 binomial checks verified 468
+hotA inverse classes and 468 binomial checks verified 26694
+hotB inverse classes and 468 binomial checks verified 22972
+nominal inverse classes and 468 binomial checks verified 8548
+verified 72 potentials, 290 pairs of shortest witnesses
+Z3 4.13.3.0 ['unsat', 'unsat', 'unsat', 'sat', 'sat', 'unsat', 'unsat', 'unsat']
+Lean (version 4.14.0, x86_64-unknown-linux-gnu, commit 410fab728470, Release)
+audit.py: OK
+figure.py: OK
+histories.py: OK
+motor.py: OK
+scan.py: OK
+solver.py: OK
+traces.py: OK
+Lock.lean: OK
+grid.csv: OK
+ledger.csv: OK
+potentials.csv: OK
+release.csv: OK
+contact.svg: OK
+README.md: OK
+protocol.md: OK
+totals.json: OK
+bounds.smt2: OK
+replay.sh: OK
+CLASS_SHA256: OK
