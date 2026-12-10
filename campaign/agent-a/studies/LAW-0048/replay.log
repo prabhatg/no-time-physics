@@ -1,0 +1,77 @@
+protocol.md: OK
+cases.csv: OK
+predict.py: OK
+forecast.csv: OK
+FORMAL.md: OK
+FROZEN.sha256: OK
+HISTORY.md: OK
+README.md: OK
+Transverse.lean: OK
+apparatus.py: OK
+audit.py: OK
+cases.csv: OK
+contacts.csv: OK
+counts.csv: OK
+environment.txt: OK
+figure.py: OK
+first_bands.csv: OK
+forecast.csv: OK
+history.bundle: OK
+material.csv: OK
+predict.py: OK
+protocol.md: OK
+pulses.csv: OK
+rail.csv: OK
+reader.py: OK
+records.svg: OK
+replay.sh: OK
+reported_bands.csv: OK
+results.csv: OK
+score.py: OK
+scores.csv: OK
+support.expected: OK
+support.smt2: OK
+transfers.csv: OK
+Python 3.12.16
+protocol.md: OK
+cases.csv: OK
+predict.py: OK
+forecast.csv: OK
+576 signals, 108 private contacts, 1728 quantized readings
+Registered comparisons Counter({'pass': 612})
+Distinct cases, offset zero Counter({'compatible': 8, 'negative': 2, 'asymmetric': 1, 'missing': 1})
+Independent audit passed for 576 rays, 1728 displayed records and 12 material distributions.
+Integer difference bounds enclose all available slopes.
+Lean (version 4.14.0, x86_64-unknown-linux-gnu, commit 410fab728470, Release)
+Z3 version 4.13.3 - 64 bit
+FORMAL.md: OK
+FROZEN.sha256: OK
+HISTORY.md: OK
+README.md: OK
+Transverse.lean: OK
+apparatus.py: OK
+audit.py: OK
+cases.csv: OK
+contacts.csv: OK
+counts.csv: OK
+environment.txt: OK
+figure.py: OK
+first_bands.csv: OK
+forecast.csv: OK
+history.bundle: OK
+material.csv: OK
+predict.py: OK
+protocol.md: OK
+pulses.csv: OK
+rail.csv: OK
+reader.py: OK
+records.svg: OK
+replay.sh: OK
+reported_bands.csv: OK
+results.csv: OK
+score.py: OK
+scores.csv: OK
+support.expected: OK
+support.smt2: OK
+transfers.csv: OK
+LAW-0048 clean replay passed

@@ -1,0 +1,13 @@
+case,geometry,register,dials,oscillator
+prompt,right,direct,nominal,linear
+large,large,direct,nominal,linear
+square,right,square,nominal,linear
+square2,large,square,nominal,linear
+line,line,direct,nominal,linear
+line2,line,square,nominal,linear
+mimic,right,substitute,slow,linear
+free,right,direct,slow,linear
+erased,right,omit,nominal,linear
+phase,right,direct,nominal,phase
+tag,right,direct,nominal,tag
+stacked,right,substitute,slow,phase

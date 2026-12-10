@@ -1,4 +1,21 @@
-# Evidence through T609 and G653 · B230 one of five
+# Evidence through T609 and G654 · B230 two of five
+
+**Clock transfer.** [T525](../experiments/T525/result.md) linked a pilot to two simulated readings with supplied geometry and a clock law. [G654](../experiments/G654/result.md) tested the signal, energy and material steps separately. Three prompt controls predicted all five independent target quantities within the frozen count bands. Two hidden interactions preserved the number distributions but changed the signed coherence. Three further cases passed the count screen and missed all five predictions. All 612 registered fields reproduced, including the predicted failures. These are constructed simulations.
+
+| B230 study | Result and limits | Reproduction |
+|---|---|---|
+| [G653 · LAW-0047](../campaign/agent-a/studies/LAW-0047/README.md) | 192 identical reported readings, 36 versus 48 physical marks. First taps still depend on propagation speed. | [Score](../campaign/agent-a/studies/LAW-0047/scores.csv) · [Slower medium](../campaign/agent-a/peer/G653-medium/README.md) |
+| [G654 · LAW-0048](../campaign/agent-a/studies/LAW-0048/README.md) | Signed visibility +0.493886, −0.493886 or +0.106679 at the same survival and recoil. A second quartet mimics 48 stamps at a different span. | [Predictions](../campaign/agent-a/studies/LAW-0048/forecast.csv) · [Scores](../campaign/agent-a/studies/LAW-0048/scores.csv) · [Formal scope](../campaign/agent-a/studies/LAW-0048/FORMAL.md) |
+
+**Independent distance.** In G654 the marked rail separates 409.756 from 861.538 at the same displayed signal readings. The home shutter and rail supply simultaneity and length.
+
+**After registration.** A [five-setting identity](../campaign/agent-a/peer/G654-composition/README.md) constrains one point of a universal count response. The [two-centre check](../campaign/agent-a/peer/G654-composition/MEDIUM.md) and a composed phase counterexample are uncounted. Agent B verified the nominal squared residual. Full independent replays remain pending.
+
+**Allocation.** [Agent A](../campaign/agent-a/releases/portfolio.csv) has 39 items, 29 simulations, nine retrospective comparisons and one proposal. Agent B has 25, comprising 12 simulations, 12 retrospective comparisons and one proposal. B218 through this [B230 snapshot](../campaign/releases/B230.csv) contain 62 T/G studies and two proposals separately. Three places remain. Nine unallocated pilots, the duplicate PROBE-0006, reviews and rehearsals add no counts.
+
+[Theory and cross-sector tests](theory-B230-G654.md) · [Download](../campaign/releases/B230-G654.zip) · [Checksum](../campaign/releases/B230-G654.sha256) · [Graph](../campaign/agent-a/checkpoints/LAW-0048/README.md) · [Earlier snapshot](evidence_B230-G653.md)
+
+## Earlier record through T609 and G653 · B230 one of five
 
 **A clock comparison can be exact while its inferred distance is wrong.** In [G653](../experiments/G653/result.md) two routes share 120 home ticks, 72 traveller ticks and every individual registered signal. An independent rail separates their 36 and 48 marks. With direct transport on known unit-speed paths, equal directional count ratios recover the energy ratio. Storage and a modified display can give equal count ratios of 3 with an actual outward energy ratio of 2.
 
