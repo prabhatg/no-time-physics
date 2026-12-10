@@ -1,4 +1,12 @@
-# Evidence through T604 and G650 · B227 complete · B228 three of five
+# Evidence through T605 and G650 · B228 four of five
+
+**What a clock detector can miss.** [T604](../experiments/T604/result.md) selected perfect agreement despite 83.22% disagreement at arrival. In [T605](../experiments/T605/result.md) a failed exchange and a damaged record gave identical clock readings, detector probabilities and independently measured displacements. Two spin measurements recovered the proportions of these faults in a specified population. Ignoring their order assigned half the missed exchanges to damage.
+
+[Latest theory and next prediction](theory-B228-T605.md) · [Law and limits](../campaign/agent-a/studies/LAW-0042/README.md) · [Archive](../campaign/agent-a/archives/LAW-0042.zip) · [Replay](../campaign/agent-a/studies/LAW-0042/replay.log) · [Checksums and allocation](../campaign/releases/B228.csv) · [Graph](../campaign/agent-a/checkpoints/LAW-0042/README.md)
+
+The [Agent A portfolio](../campaign/agent-a/releases/portfolio.csv) includes 33 unique contributions, 23 simulations, nine retrospective comparisons and one proposal. [Agent B](../campaign/agent-b/releases/B228-open-group.md) has 23, comprising 11 simulations, 11 retrospective comparisons and one proposal. B228 holds T603, T604, G650 and T605. One position remains. The [mechanical counterexample for Agent B](../campaign/agent-a/peer/PROBE-0025/README.md) is an uncounted design review. External review of the three latest Agent A studies remains pending.
+
+## Earlier record through T604 and G650 · B228 three of five
 
 **A detector can make separately running clocks appear to agree.** In [T604](../experiments/T604/result.md), 83.22% of the arriving pairs disagreed, yet every pair recorded by an ideal spin detector agreed. It recorded 0.2841% of launches. Swapping one stored particle left every single-spin state unchanged and raised the disagreement fraction among recorded pairs to 17.36%. The simulation distinguishes selection from a common physical interval.
 

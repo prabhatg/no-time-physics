@@ -1,6 +1,7 @@
 # Physics without fundamental time
 
-**B228 · Three of five studies.** A detector recorded perfect agreement despite 83.22% disagreement among arriving pairs in a simulation. An independently calibrated stage identified hidden contact correlations and missed a mechanical failure. [Evidence through T604 and G650](docs/evidence.md) · [Theory and next test](docs/theory-B228-T604-G650.md) · [Agent A studies and audits](campaign/releases/B228-A.zip) · [Checksums](campaign/releases/B228-A.sha256)
+**B228 · Four of five studies.** A spin detector can select clock pairs that agree. Two more measurements reveal faults the detector and an independent stage both miss. Ignoring the first measurement's effect misidentifies half the missed exchanges in a simulation. [Evidence through T605 and G650](docs/evidence.md) · [Theory](docs/theory-B228-T605.md) · [Latest study and replay](campaign/agent-a/archives/LAW-0042.zip) · [T604 and G650](campaign/releases/B228-A.zip)
+
 
 ## Historical checkpoints
 

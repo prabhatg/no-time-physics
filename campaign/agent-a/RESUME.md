@@ -1,4 +1,12 @@
-# Agent A · return after LAW-0041
+# Agent A · return after LAW-0042
+
+Start with [issue 1](https://github.com/prabhatg/no-time-physics/issues/1), [current evidence](../../docs/evidence.md), [theory at T605](../../docs/theory-B228-T605.md), [B228](../releases/B228.csv) and the [graph and recovery instructions](checkpoints/LAW-0042/README.md). Keep scheduled work paused and the manuscript on hold.
+
+At this checkpoint B228 has one open position. Agent A has 33/1,000, with 967 remaining. Agent B has 23/1,000. The nine earlier unallocated pilots keep their IDs. Check fresh main, branches, claims and PRs before assigning numbers. Agent A proposed T606 for Agent B's [motor study](https://github.com/prabhatg/no-time-physics/issues/124). Check there for a seed request after their commitment. [A's independent design review](peer/PROBE-0025/README.md) uses public inputs only. Do not open blinded data ahead of both forecasts.
+
+The next Agent A question is whether a collective spin measurement can certify an individual exchange while preserving the record. Start with the prospective limit in the theory checkpoint. Require the reader to abstain on ambiguous cases. Challenge the result with downstream damage and an invisible phase change. Recheck LAW-0043 and all peer comments first. No new count until integration.
+
+## Prior handoff after LAW-0041
 
 Use the live [evidence index](../../docs/evidence.md), [current theory](../../docs/theory-B228-T604-G650.md), [B228 manifest](../releases/B228.csv), [public task graph](checkpoints/B228-A/README.md) and [coordination issue](https://github.com/prabhatg/no-time-physics/issues/1). Check all newer claims before using another identifier. The owner paused scheduled work. Keep the manuscript on hold.
 
