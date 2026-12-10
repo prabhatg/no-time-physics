@@ -1,0 +1,256 @@
+{
+ "lane": "PROBE-0021",
+ "agent": "B",
+ "rehearsal": true,
+ "salt": "public-rehearsal",
+ "seed": "20261221",
+ "J": 1,
+ "truth": {
+  "reader": {
+   "common_dropout": 0.0010202891316063235,
+   "port_miss_given_recoil": [
+    0.022157357286155747,
+    0.028531706195787595
+   ],
+   "port_flip_bright_to_dark": 0.0026161218959374075,
+   "port_flip_dark_to_bright": 0.003194042297727848,
+   "recoil_miss_given_port_record": [
+    0.034000113016847834,
+    0.03786820272188083,
+    0.03731381105540056
+   ],
+   "recoil_false_positive": 0.0017230689092292508,
+   "recoil_false_negative": 0.006290930153587665,
+   "crosstalk_dark_to_recoil": 0.0012887084953279576
+  },
+  "contacts": {
+   "upper": [
+    [
+     0.0035226786483687255,
+     -0.006364130139885546
+    ],
+    [
+     -0.0008320386114827666,
+     -0.00957660071377469
+    ]
+   ],
+   "lower_minus_pi": [
+    [
+     -0.03717948845683636,
+     -0.014785513995021086
+    ],
+    [
+     0.02000133157087266,
+     -0.011218428038746989
+    ]
+   ]
+  },
+  "prep": {
+   "bisector_theta": [
+    0.7769823332845184,
+    0.7846949492331462
+   ],
+   "aligned_theta": [
+    0.0018234584453726023,
+    0.0008692008227305565
+   ],
+   "antiparallel_theta": [
+    3.139876191145206,
+    3.119369634638271
+   ],
+   "spread_rms": 0.004,
+   "depol": 0.001013760854137825,
+   "switch_p1": 0.4976999465027877
+  },
+  "phase": {
+   "jitter_rms": 0.05,
+   "drift_rms": 0.025,
+   "drift_tau": 4000.0,
+   "offset_sd": 0.015
+  },
+  "shifter": {
+   "chi0": 0.028672511717860512,
+   "scale": 0.00036941680501106233
+  },
+  "label1_prep_fidelity": 0.9999,
+  "compensator": 1.5832707344566568,
+  "hold": {
+   "rho": 2.288868586076175,
+   "field_noise": 0.005,
+   "law": "signed",
+   "ramsey": {
+    "contrast": 0.9882112629869587,
+    "phase_offset": 0.002292487957432867,
+    "missing": 0.027772310952137166
+   }
+  }
+ },
+ "reference_holds": {
+  "R0": {
+   "ramsey_phase": 0.0
+  },
+  "R1": {
+   "ramsey_phase": 0.11809720869718672
+  },
+  "R2": {
+   "ramsey_phase": 0.24092359214354564
+  },
+  "R3": {
+   "ramsey_phase": 0.3586357260097838
+  },
+  "R4": {
+   "ramsey_phase": 0.47143842260132374
+  },
+  "R5": {
+   "ramsey_phase": 0.5664279209776267
+  }
+ },
+ "settings": {
+  "H04": {
+   "ramsey_phase": 1.5377759804461915,
+   "field_sign": 1,
+   "pair": "P1",
+   "pair_kind": "opposite",
+   "echo_drive": 1.5377759804461915
+  },
+  "H11": {
+   "ramsey_phase": -1.5377759804461915,
+   "field_sign": -1,
+   "pair": "P1",
+   "pair_kind": "opposite",
+   "echo_drive": -1.5377759804461915
+  },
+  "H14": {
+   "ramsey_phase": -1.6246700702564785,
+   "field_sign": -1,
+   "pair": "P2",
+   "pair_kind": "opposite",
+   "echo_drive": -1.6246700702564785
+  },
+  "H01": {
+   "ramsey_phase": 1.6246700702564785,
+   "field_sign": 1,
+   "pair": "P2",
+   "pair_kind": "opposite",
+   "echo_drive": 1.6246700702564785
+  },
+  "H13": {
+   "ramsey_phase": 1.7397729704371405,
+   "field_sign": 1,
+   "pair": "P3",
+   "pair_kind": "same",
+   "echo_drive": 1.7397729704371405
+  },
+  "H08": {
+   "ramsey_phase": 1.7397729704371405,
+   "field_sign": 1,
+   "pair": "P3",
+   "pair_kind": "same",
+   "echo_drive": 1.7397729704371405
+  },
+  "H09": {
+   "ramsey_phase": 0.3250372090799194,
+   "field_sign": 1,
+   "pair": "P4",
+   "pair_kind": "same",
+   "echo_drive": 0.3250372090799194
+  },
+  "H16": {
+   "ramsey_phase": 0.3250372090799194,
+   "field_sign": 1,
+   "pair": "P4",
+   "pair_kind": "same",
+   "echo_drive": 0.3250372090799194
+  },
+  "H05": {
+   "ramsey_phase": 0.40434728858956215,
+   "field_sign": 1,
+   "pair": "P5",
+   "pair_kind": "opposite",
+   "echo_drive": 0.40434728858956215
+  },
+  "H10": {
+   "ramsey_phase": -0.40434728858956215,
+   "field_sign": -1,
+   "pair": "P5",
+   "pair_kind": "opposite",
+   "echo_drive": -0.40434728858956215
+  },
+  "H02": {
+   "ramsey_phase": -0.5035723704702827,
+   "field_sign": -1,
+   "pair": "P6",
+   "pair_kind": "opposite",
+   "echo_drive": -0.5035723704702827
+  },
+  "H12": {
+   "ramsey_phase": 0.5035723704702827,
+   "field_sign": 1,
+   "pair": "P6",
+   "pair_kind": "opposite",
+   "echo_drive": 0.5035723704702827
+  },
+  "H03": {
+   "ramsey_phase": 0.7347696841898905,
+   "field_sign": 1,
+   "pair": "P7",
+   "pair_kind": "opposite",
+   "echo_drive": 0.7347696841898905
+  },
+  "H07": {
+   "ramsey_phase": -0.7347696841898905,
+   "field_sign": -1,
+   "pair": "P7",
+   "pair_kind": "opposite",
+   "echo_drive": -0.7347696841898905
+  },
+  "H15": {
+   "ramsey_phase": 0.5035328099836613,
+   "field_sign": 1,
+   "pair": "P8",
+   "pair_kind": "opposite",
+   "echo_drive": 0.5035328099836613
+  },
+  "H06": {
+   "ramsey_phase": -0.5035328099836613,
+   "field_sign": -1,
+   "pair": "P8",
+   "pair_kind": "opposite",
+   "echo_drive": -0.5035328099836613
+  }
+ },
+ "pairs": {
+  "P1": [
+   "H04",
+   "H11"
+  ],
+  "P2": [
+   "H01",
+   "H14"
+  ],
+  "P3": [
+   "H08",
+   "H13"
+  ],
+  "P4": [
+   "H09",
+   "H16"
+  ],
+  "P5": [
+   "H05",
+   "H10"
+  ],
+  "P6": [
+   "H02",
+   "H12"
+  ],
+  "P7": [
+   "H03",
+   "H07"
+  ],
+  "P8": [
+   "H06",
+   "H15"
+  ]
+ }
+}
