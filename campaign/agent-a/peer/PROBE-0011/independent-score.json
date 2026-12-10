@@ -1,0 +1,28 @@
+{
+  "K0_K1_K2": [
+    true,
+    true,
+    true
+  ],
+  "candidate_z": 0.2435971297419551,
+  "ci99_ppm": [
+    -2.266982557048314,
+    2.7405464245518067
+  ],
+  "historical_rival_ppm": 24.292270109928463,
+  "historical_rival_sd_ppm": 4.271462345137553,
+  "historical_rival_z": -5.491287894811036,
+  "individual_z": {
+    "Borexino-2012-bunched": -0.2681606092615964,
+    "ICARUS-2011-short-bunch": 0.029275608145068376,
+    "ICARUS-2012-bunched": 0.03924587541391115,
+    "LVD-2012-bunched": 0.09214426752509268,
+    "MINOS-2015": 0.9090909090909091,
+    "OPERA-2012-bunched-neutrino": 0.19824558013652696
+  },
+  "pooled_ppm": 0.23678193375174633,
+  "positive_control_z": 6.043390217474385,
+  "sd_independent_ppm": 0.5182147382182456,
+  "sd_shared_ppm": 0.9720226753187602,
+  "verdict": "PASS"
+}

@@ -2,7 +2,7 @@
 
 [T592](../experiments/T592/result.md) measured a −108.900 kHz shift in the strontium cancellation frequency across two confinement settings. The fundamental-only rival failed and the two-harmonic rival survived.
 
-[T593](../experiments/T593/result.md) pooled six published accelerator-neutrino flight measurements. The relative speed difference was (+0.24 ± 0.97) × 10⁻⁶ with shared Gran Sasso systematics. The common-speed forecast passed and the historical offset failed. The survey and synchronization enter as experimental inputs. [Six-paper source audit](https://github.com/prabhatg/no-time-physics/issues/61#issuecomment-7571397583)
+[T593](../experiments/T593/result.md) pooled six published accelerator-neutrino flight measurements. The relative speed difference was (+0.24 ± 0.97) × 10⁻⁶ with shared Gran Sasso systematics. The common-speed forecast passed and the historical offset failed. The survey and synchronization enter as experimental inputs. [Six-paper source audit](https://github.com/prabhatg/no-time-physics/issues/61#issuecomment-7571397583) [Independent numerical replay with six-paper transcription](../campaign/agent-a/peer/PROBE-0011/README.md)
 
 [T594](../experiments/T594/result.md) tested signed spin in two simulated cohorts, each carrying two wall-return records. Fitting both commissioning tables together gave Q=7.42 against the limit of 32. Agent A's registered primary forecast gave 7.33. Each cohort's own table fit the pointer frequencies, yet failed on spin (total Q=86.36). The route-only spin model gave 352.10. Both coil-off controls passed. All 860,000 held preparations were retained. The three-route dynamics and the one permitted exchange remain supplied. No independent distance outcome was measured in T594.
 

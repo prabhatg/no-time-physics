@@ -1,0 +1,446 @@
+{
+  "bounded_perturbation_checks": 256,
+  "calibration": {
+    "contrast_channel_error": 2e-05,
+    "injection_between_ion_and_reader": true,
+    "material_impulse_l1_error": 5e-05,
+    "mean_error": 2e-05,
+    "monitor_gain": 0.5,
+    "phase_observation_error": 0.0005,
+    "reader_step_error": 5e-05,
+    "relative_gain_tolerance": 0.01,
+    "sensitivity_asymmetry": 0.5,
+    "unmodeled_increment_bound": 2e-05
+  },
+  "flat_fixture_gain_threshold_bracket": [
+    0.007710861447639763,
+    0.007710861476737773
+  ],
+  "kind": "synthetic identifiability and uncertainty rehearsal",
+  "rejected": {
+    "missing residual bound": "local drive has an unbounded sensitivity projection",
+    "wrong injection plane": "injection misses the suspected phase-reader response",
+    "zero contrast gain": "local drive has an unbounded sensitivity projection"
+  },
+  "runs": {
+    "imprecise_reader": {
+      "result": "unqualified",
+      "windows": [
+        {
+          "m": 7,
+          "material": [
+            -1.720747238757946,
+            3.3195954054422083
+          ],
+          "material_compatible": true,
+          "ordinary": [
+            -2.8009271111111107,
+            2.8009271111111107
+          ],
+          "ordinary_compatible": true,
+          "separated": false,
+          "synthetic_observation": 0.7994240833421322,
+          "tail": 0
+        },
+        {
+          "m": 7,
+          "material": [
+            -2.453988767696552,
+            2.72223097813321
+          ],
+          "material_compatible": true,
+          "ordinary": [
+            -2.8014568888888887,
+            2.8014568888888887
+          ],
+          "ordinary_compatible": true,
+          "separated": false,
+          "synthetic_observation": 0.13412110521833032,
+          "tail": 8
+        },
+        {
+          "m": 32,
+          "material": [
+            -11.149669057274227,
+            13.705614182291544
+          ],
+          "material_compatible": true,
+          "ordinary": [
+            -12.80423822222222,
+            12.80423822222222
+          ],
+          "ordinary_compatible": true,
+          "separated": false,
+          "synthetic_observation": 1.2779725625086553,
+          "tail": 0
+        },
+        {
+          "m": 32,
+          "material": [
+            -12.320999641322185,
+            12.749816075787809
+          ],
+          "material_compatible": true,
+          "ordinary": [
+            -12.804768,
+            12.804768
+          ],
+          "ordinary_compatible": true,
+          "separated": false,
+          "synthetic_observation": 0.21440821723280995,
+          "tail": 8
+        }
+      ]
+    },
+    "material": {
+      "result": "material model only within the two registered classes",
+      "windows": [
+        {
+          "m": 7,
+          "material": [
+            0.7959590650313783,
+            0.802889101652884
+          ],
+          "material_compatible": true,
+          "ordinary": [
+            -0.0022428704242424243,
+            0.0022428704242424243
+          ],
+          "ordinary_compatible": false,
+          "separated": true,
+          "synthetic_observation": 0.7994240833421322,
+          "tail": 0
+        },
+        {
+          "m": 7,
+          "material": [
+            0.1293425277449669,
+            0.13889968269169162
+          ],
+          "material_compatible": true,
+          "ordinary": [
+            -0.0027245106666666666,
+            0.0027245106666666666
+          ],
+          "ordinary_compatible": false,
+          "separated": true,
+          "synthetic_observation": 0.13412110521833032,
+          "tail": 8
+        },
+        {
+          "m": 32,
+          "material": [
+            1.2615492563244515,
+            1.2943958686928636
+          ],
+          "material_compatible": true,
+          "ordinary": [
+            -0.01025312193939394,
+            0.01025312193939394
+          ],
+          "ordinary_compatible": false,
+          "separated": true,
+          "synthetic_observation": 1.2779725625086553,
+          "tail": 0
+        },
+        {
+          "m": 32,
+          "material": [
+            0.1966500285270352,
+            0.23216640593859025
+          ],
+          "material_compatible": true,
+          "ordinary": [
+            -0.010734762181818182,
+            0.010734762181818182
+          ],
+          "ordinary_compatible": false,
+          "separated": true,
+          "synthetic_observation": 0.21440821723280995,
+          "tail": 8
+        }
+      ]
+    },
+    "material_and_reader": {
+      "result": "material model only within the two registered classes",
+      "windows": [
+        {
+          "m": 7,
+          "material": [
+            1.5004414846952328,
+            1.5071769959238415
+          ],
+          "material_compatible": true,
+          "ordinary": [
+            0.7972180476745948,
+            0.8016301190096679
+          ],
+          "ordinary_compatible": false,
+          "separated": true,
+          "synthetic_observation": 1.5038092403095384,
+          "tail": 0
+        },
+        {
+          "m": 7,
+          "material": [
+            0.28195532446536403,
+            0.29130933035580325
+          ],
+          "material_compatible": true,
+          "ordinary": [
+            0.13143483954858998,
+            0.13680737088806955
+          ],
+          "ordinary_compatible": false,
+          "separated": true,
+          "synthetic_observation": 0.2866323274105835,
+          "tail": 8
+        },
+        {
+          "m": 32,
+          "material": [
+            2.537549076699753,
+            2.5701906268571597
+          ],
+          "material_compatible": true,
+          "ordinary": [
+            1.2677579698380075,
+            1.2881871551793072
+          ],
+          "ordinary_compatible": false,
+          "separated": true,
+          "synthetic_observation": 2.5538698517784564,
+          "tail": 0
+        },
+        {
+          "m": 32,
+          "material": [
+            0.4657011074968204,
+            0.5010124225098807
+          ],
+          "material_compatible": true,
+          "ordinary": [
+            0.2037119843398654,
+            0.2251044501257584
+          ],
+          "ordinary_compatible": false,
+          "separated": true,
+          "synthetic_observation": 0.48335676500334934,
+          "tail": 8
+        }
+      ]
+    },
+    "ordinary_reader": {
+      "result": "ordinary model only within the two registered classes",
+      "windows": [
+        {
+          "m": 7,
+          "material": [
+            1.5004414846952328,
+            1.5071769959238415
+          ],
+          "material_compatible": false,
+          "ordinary": [
+            0.7972180476745948,
+            0.8016301190096679
+          ],
+          "ordinary_compatible": true,
+          "separated": true,
+          "synthetic_observation": 0.7994240833421316,
+          "tail": 0
+        },
+        {
+          "m": 7,
+          "material": [
+            0.28195532446536403,
+            0.29130933035580325
+          ],
+          "material_compatible": false,
+          "ordinary": [
+            0.13143483954858998,
+            0.13680737088806955
+          ],
+          "ordinary_compatible": true,
+          "separated": true,
+          "synthetic_observation": 0.13412110521832948,
+          "tail": 8
+        },
+        {
+          "m": 32,
+          "material": [
+            2.537549076699753,
+            2.5701906268571597
+          ],
+          "material_compatible": false,
+          "ordinary": [
+            1.2677579698380075,
+            1.2881871551793072
+          ],
+          "ordinary_compatible": true,
+          "separated": true,
+          "synthetic_observation": 1.2779725625086575,
+          "tail": 0
+        },
+        {
+          "m": 32,
+          "material": [
+            0.4657011074968204,
+            0.5010124225098807
+          ],
+          "material_compatible": false,
+          "ordinary": [
+            0.2037119843398654,
+            0.2251044501257584
+          ],
+          "ordinary_compatible": true,
+          "separated": true,
+          "synthetic_observation": 0.21440821723281261,
+          "tail": 8
+        }
+      ]
+    },
+    "ordinary_trap": {
+      "result": "ordinary model only within the two registered classes",
+      "windows": [
+        {
+          "m": 7,
+          "material": [
+            1.4732506419433562,
+            1.5343678386757167
+          ],
+          "material_compatible": false,
+          "ordinary": [
+            0.7688102769501861,
+            0.8300378897340761
+          ],
+          "ordinary_compatible": true,
+          "separated": true,
+          "synthetic_observation": 0.7994240833421322,
+          "tail": 0
+        },
+        {
+          "m": 7,
+          "material": [
+            0.2473744278346515,
+            0.3258902269865119
+          ],
+          "material_compatible": false,
+          "ordinary": [
+            0.09627182532118808,
+            0.17197038511547044
+          ],
+          "ordinary_compatible": true,
+          "separated": true,
+          "synthetic_observation": 0.1341211052183304,
+          "tail": 8
+        },
+        {
+          "m": 32,
+          "material": [
+            2.4989739736198904,
+            2.6087657299370295
+          ],
+          "material_compatible": false,
+          "ordinary": [
+            1.2291623881008524,
+            1.3267827369164626
+          ],
+          "ordinary_compatible": true,
+          "separated": true,
+          "synthetic_observation": 1.2779725625086553,
+          "tail": 0
+        },
+        {
+          "m": 32,
+          "material": [
+            0.41686914281945203,
+            0.5498443871872549
+          ],
+          "material_compatible": false,
+          "ordinary": [
+            0.15431961301690433,
+            0.2744968214487211
+          ],
+          "ordinary_compatible": true,
+          "separated": true,
+          "synthetic_observation": 0.21440821723281056,
+          "tail": 8
+        }
+      ]
+    },
+    "weak_bandwidth": {
+      "result": "unqualified",
+      "windows": [
+        {
+          "m": 7,
+          "material": [
+            -0.5562468982674038,
+            2.155095064951666
+          ],
+          "material_compatible": true,
+          "ordinary": [
+            -1.4161721492121213,
+            1.4161721492121213
+          ],
+          "ordinary_compatible": true,
+          "separated": false,
+          "synthetic_observation": 0.7994240833421322,
+          "tail": 0
+        },
+        {
+          "m": 7,
+          "material": [
+            -2.0284976014943945,
+            2.2967398119310527
+          ],
+          "material_compatible": true,
+          "ordinary": [
+            -2.2246133773333336,
+            2.2246133773333336
+          ],
+          "ordinary_compatible": true,
+          "separated": false,
+          "synthetic_observation": 0.13412110521833032,
+          "tail": 8
+        },
+        {
+          "m": 32,
+          "material": [
+            -5.137813904083857,
+            7.693759029101172
+          ],
+          "material_compatible": true,
+          "ordinary": [
+            -6.473929824969698,
+            6.473929824969698
+          ],
+          "ordinary_compatible": true,
+          "separated": false,
+          "synthetic_observation": 1.2779725625086553,
+          "tail": 0
+        },
+        {
+          "m": 32,
+          "material": [
+            -7.010713083973346,
+            7.439529518438971
+          ],
+          "material_compatible": true,
+          "ordinary": [
+            -7.28237105309091,
+            7.28237105309091
+          ],
+          "ordinary_compatible": true,
+          "separated": false,
+          "synthetic_observation": 0.21440821723280995,
+          "tail": 8
+        }
+      ]
+    }
+  },
+  "zero_bandwidth_witness": {
+    "max_abs_hidden_v": 0.9166258176,
+    "max_abs_increment_disagreement": 0.0,
+    "monitor_outputs_identical": true
+  }
+}
