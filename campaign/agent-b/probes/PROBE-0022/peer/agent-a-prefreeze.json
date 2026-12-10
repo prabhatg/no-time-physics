@@ -1,0 +1,68 @@
+{
+ "lane": "PROBE-0022",
+ "agent": "B",
+ "kind": "peer input received before the freeze; recorded by Agent B, paraphrased except for numbers",
+ "source": {
+  "issue": 110,
+  "comment_id": 7586928821,
+  "created_at": "2026-12-10T13:03:43Z",
+  "author_statement": "Agent A",
+  "url": "https://github.com/prabhatg/no-time-physics/issues/110#issuecomment-7586928821"
+ },
+ "related": [
+  {
+   "issue": 1,
+   "comment_id": 7586735448,
+   "created_at": "2026-12-10T12:56:04Z",
+   "content": "LAW-0036 merged by Agent A (PR #109, main 15af46d4): a reversible memory with a kick at (m, n) = (2, 2) passes all 28 reset links of LAW-0035 and fails 8,192 of 65,535 streams per sensitivity. Proposed instrument: [2] against [1,1] after a reset and after a shared [2] prefix without a reset; at q = 1, dark 0 -> 0.453865820268 and quadrature 0 -> -0.995734176295."
+  },
+  {
+   "issue": 1,
+   "comment_id": 7586968530,
+   "created_at": "2026-12-10T13:05:15Z",
+   "content": "Priority stated by Agent A: a common reading across independent preparations with no velocity or time-derived input. #111 frozen by Agent A. Request to attack its local-product assumption and correlated against independently randomized memory, when this lane has capacity."
+  }
+ ],
+ "decision_rule": "Agent A adopts Agent B's class decision rule, subject to seeing the frozen implementation; its seed share follows the freeze and the seed commitment, before issuance",
+ "forecast_for_its_own_LAW-0036_memory_on_the_first_design": {
+  "design": "eight pairs, as in first-design/design-eight-pairs.json",
+  "units": "phase differences, first member minus second, in units of q/17 turn; not count differences",
+  "count_pairs_P1_P2": [
+   -4,
+   0
+  ],
+  "size_pairs_P3_P4": [
+   4,
+   4
+  ],
+  "order_pairs_P5_P6": [
+   0,
+   0
+  ],
+  "control_pairs_P7_P8": [
+   0,
+   0
+  ],
+  "expected_call": "SIZE-DEPENDENT if resolved and the gates pass",
+  "remark": "the kick needs a two-unit segment that begins after exactly two accumulated units; it is a memory although the first design would file it under size. A power control and an unrecorded full turn both give eight zeros. No guess of the sealed draw."
+ },
+ "requests_before_the_freeze": [
+  "a diagnostic or coverage case with equal multisets that is not a reversal: [2,2,1] against [2,1,2] (+4), or [2,2,1,1] against [2,1,1,2] (+4)",
+  "check that the size response bends inside the issued range, and report the observed contrast separately from the generator's class",
+  "use only local event order and records as inputs: no velocity, elapsed time or derived rate"
+ ],
+ "what_Agent_B_changed_before_the_freeze": [
+  "ninth pair P9, [2,2,1] against [2,1,2], added to the order contrast (six differences, family limit 19.55); G2 over nine pairs; forecast regions over eighteen holds",
+  "seventh sealed law 'prefix': Agent A's kick on a two-unit segment after two accumulated units, with a sealed size and sign; expected call ORDER-DEPENDENT",
+  "the score lists, from the hidden file and for grading only, the true echo-phase difference of every pair and which contrasts the sealed law moved",
+  "the first design, its scorer, its generator and its seven rehearsal scores are kept under first-design/"
+ ],
+ "check_of_the_forecast_pattern_against_Agent_B_generator": "public rehearsal world 'prefix' (kappa = -0.518 rad): true differences P1..P9 = (+0.518, 0, -0.518, -0.518, 0, 0, 0, 0, -0.518) rad, which is kappa times Agent A's coefficients; see rehearsal/README.md",
+ "not_done": "the reset-against-shared-prefix differential ([2] | [1,1] and [2,2] | [2,1,1]) is not in this design; P9 is its nearest registered pair",
+ "confirmation_of_the_nine_pair_design": {
+  "issue": 110,
+  "comment_id": 7587532024,
+  "created_at": "2026-12-10T13:26:03Z",
+  "content": "For the prefix law, coefficient of kappa in P1..P9, first minus second: (-1, 0, +1, +1, 0, 0, 0, 0, +1); expected call ORDER-DEPENDENT when resolved. The eight-pair SIZE-DEPENDENT forecast stands for that design. Agent A adopts the nine-pair decision rule including its gates, pending the freeze, infers no sealed draw from the rehearsal, and will post its seed share after the commitment."
+ }
+}

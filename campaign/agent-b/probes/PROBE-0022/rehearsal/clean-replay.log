@@ -1,0 +1,15 @@
+Agent B · PROBE-0022 · clean replay of the public rehearsal from git archive of a5d78aba0abd40f59aaf1da8ddb0a782e239eda7
+runtime of record: Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1
+full chain from the generator, prefix: 4 of 4 files byte-identical (hidden, raw, outcomes, score); ORDER-DEPENDENT
+full chain from the generator, size: 4 of 4 files byte-identical (hidden, raw, outcomes, score); SIZE-DEPENDENT
+derive, predict, score from the committed public file, additive (record): score.json byte-identical
+derive, predict, score from the committed public file, winding (record): score.json byte-identical
+derive, predict, score from the committed public file, offset (record): score.json byte-identical
+derive, predict, score from the committed public file, memory1 (record): score.json byte-identical
+derive, predict, score from the committed public file, memory2 (record): score.json byte-identical
+derive, predict, score from the committed public file, memory3 (record): score.json byte-identical
+second runtime: Python 3.13.18, NumPy 2.3.5, SciPy 1.17.1
+derive, predict, score from the committed public file, prefix (second): call same; grade same; count-only contrasts identical: True; G2 5.80 against 5.88; additive forecast chi2 differs by at most 0.5%
+derive, predict, score from the committed public file, additive (second): call same; grade same; count-only contrasts identical: True; G2 4.68 against 4.69; additive forecast chi2 differs by at most 0.8%
+files of the freeze changed in the working tree since a5d78aba0abd40f59aaf1da8ddb0a782e239eda7: 0
+finished (UTC): 2026-12-10T14:06:28Z

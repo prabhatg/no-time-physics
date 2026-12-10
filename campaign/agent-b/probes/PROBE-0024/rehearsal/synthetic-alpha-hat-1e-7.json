@@ -1,0 +1,51 @@
+{
+ "synthetic": true,
+ "world": "alpha-hat-1e-7",
+ "held_out": [
+  {
+   "id": "TSR-2003",
+   "epsilon": "-1.8721562779657443e-09",
+   "u": "2e-09",
+   "beta": "0.064",
+   "u_kind": "synthetic",
+   "source": "synthetic",
+   "secondary": false
+  },
+  {
+   "id": "TSR-2007-SLOW",
+   "epsilon": "-3.4116710653227143e-10",
+   "u": "1e-09",
+   "beta": "0.03",
+   "u_kind": "synthetic",
+   "source": "synthetic",
+   "secondary": false
+  },
+  {
+   "id": "TSR-2007-FAST",
+   "epsilon": "2.0308664478131364e-09",
+   "u": "7e-10",
+   "beta": "0.064",
+   "u_kind": "synthetic",
+   "source": "synthetic",
+   "secondary": false
+  },
+  {
+   "id": "ESR-2009",
+   "epsilon": "3.332785266500407e-08",
+   "u": "2e-08",
+   "beta": "0.338",
+   "u_kind": "synthetic",
+   "source": "synthetic",
+   "secondary": false
+  },
+  {
+   "id": "ESR-2014",
+   "epsilon": "1.636268344346666e-08",
+   "u": "2.3e-09",
+   "beta": "0.338",
+   "u_kind": "synthetic",
+   "source": "synthetic",
+   "secondary": false
+  }
+ ]
+}

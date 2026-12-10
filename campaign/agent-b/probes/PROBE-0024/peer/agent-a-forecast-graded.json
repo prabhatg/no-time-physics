@@ -1,0 +1,24 @@
+{
+ "lane": "PROBE-0024",
+ "agent": "B",
+ "kind": "grading of Agent A's forecast (peer/agent-a-forecast.json) against the single score",
+ "forecast": {
+  "readings_beyond_3.090": 0,
+  "R0_no_dilation": "excluded",
+  "R1_alpha_hat": "not separated",
+  "scoreable": "at least four"
+ },
+ "observed": {
+  "scored": 1,
+  "beyond": [],
+  "R0_excluded": true,
+  "R1": "not scored: its calibration reading is a bound",
+  "verdict": "UNRESOLVED-INCOMPLETE: 1 of 5 registered readings scored, none beyond the limit; no-dilation control excluded, smallest |z| 2.48e+07"
+ },
+ "grade": {
+  "beyond": "right (none)",
+  "R0": "right",
+  "R1": "not gradable",
+  "scoreable": "wrong: one of five; Agent B expected at least four as well"
+ }
+}

@@ -1,0 +1,135 @@
+{
+ "lane": "PROBE-0024",
+ "agent": "B",
+ "kind": "retrospective comparison of published measurements",
+ "synthetic": true,
+ "observable": "epsilon = nu_a nu_p / (nu_1 nu_2) - 1",
+ "registered": 5,
+ "scored": 3,
+ "not_read": [
+  "TSR-2003",
+  "ESR-2009"
+ ],
+ "family_limit_99_for_five": 3.090232306167813,
+ "held_out": {
+  "TSR-2007-SLOW": {
+   "epsilon": -5.5547794730481303e-11,
+   "u": 1e-09,
+   "beta": 0.03,
+   "ring": "TSR Heidelberg",
+   "u_kind": "synthetic",
+   "secondary": false
+  },
+  "TSR-2007-FAST": {
+   "epsilon": 4.525548901415949e-10,
+   "u": 7e-10,
+   "beta": 0.064,
+   "ring": "TSR Heidelberg",
+   "u_kind": "synthetic",
+   "secondary": false
+  },
+  "ESR-2014": {
+   "epsilon": 1.029341702598425e-09,
+   "u": 2.3e-09,
+   "beta": 0.338,
+   "ring": "ESR Darmstadt",
+   "u_kind": "synthetic",
+   "secondary": false
+  }
+ },
+ "candidate": {
+  "z": {
+   "TSR-2007-SLOW": -0.0555477947304813,
+   "TSR-2007-FAST": 0.6465069859165642,
+   "ESR-2014": 0.44753987069496737
+  },
+  "largest_abs_z": 0.6465069859165642,
+  "beyond_limit": [],
+  "K1_family": true,
+  "transfers": false
+ },
+ "rivals": {
+  "R0_no_dilation": {
+   "z": {
+    "TSR-2007-SLOW": -900000.0555477947,
+    "TSR-2007-FAST": -5851427.924921585,
+    "ESR-2014": -49671303.90028622
+   },
+   "smallest_abs_z": 900000.0555477947,
+   "excluded": true
+  },
+  "R1_alpha_hat": {
+   "alpha_hat": 5.524351686298766e-08,
+   "u": 8.544921875e-08,
+   "predicted_epsilon": {
+    "TSR-2007-SLOW": 9.943833035337779e-11,
+    "ESR-2014": 1.2622480680990326e-08
+   },
+   "z_marginal": {
+    "TSR-2007-SLOW": -0.15318476416638038,
+    "ESR-2014": -0.5897076979676269
+   },
+   "log_predictive_density_joint": {
+    "candidate": 38.67405673786782,
+    "rival": 36.45396762619402,
+    "candidate_minus_rival": 2.2200891116738006
+   },
+   "candidate_minus_rival_marginal_sum": 2.2412450442334233,
+   "standing": "not separated"
+  }
+ },
+ "not_in_the_decision": {
+  "all_scored": {
+   "n": 3,
+   "mean": 3.2899838324929053e-10,
+   "sd": 5.564276111361708e-10,
+   "z": 0.5912689749121327,
+   "chi2_against_zero": 0.6213487762000083
+  },
+  "by_ring": {
+   "ESR Darmstadt": {
+    "n": 1,
+    "mean": 1.029341702598425e-09,
+    "sd": 2.3e-09,
+    "z": 0.44753987069496737,
+    "chi2_against_zero": 0.2002919358616681
+   },
+   "TSR Heidelberg": {
+    "n": 2,
+    "mean": 2.8546071860648265e-10,
+    "sd": 5.734623443633283e-10,
+    "z": 0.4977845911110485,
+    "chi2_against_zero": 0.42105684033834023
+   }
+  },
+  "alpha_hat_implied_by_each_reading": {
+   "TSR-2007-SLOW": {
+    "alpha_hat": -3.0859885961378504e-08,
+    "u": 5.555555555555556e-07
+   },
+   "TSR-2007-FAST": {
+    "alpha_hat": 5.524351686298766e-08,
+    "u": 8.544921875e-08
+   },
+   "ESR-2014": {
+    "alpha_hat": 4.505014279079973e-09,
+    "u": 1.006617415356605e-08
+   }
+  },
+  "leave_one_out": {
+   "TSR-2007-SLOW": {
+    "largest_abs_z": 0.6465069859165642,
+    "K1_family": true
+   },
+   "TSR-2007-FAST": {
+    "largest_abs_z": 0.44753987069496737,
+    "K1_family": true
+   },
+   "ESR-2014": {
+    "largest_abs_z": 0.6465069859165642,
+    "K1_family": true
+   }
+  }
+ },
+ "verdict": "UNRESOLVED-INCOMPLETE: 3 of 5 registered readings scored, none beyond the limit; no-dilation control excluded, smallest |z| 9e+05; alpha-hat rival not separated (+2.2 nats)"
+}
