@@ -47,6 +47,17 @@ With both branches of a clock on one path, the branches differ in momentum as we
 - Checked in a scratch script with exact rationals on three trips, including unequal legs: counting receptions gives 4/5, 9/11 and 11/14, and Σ m/|P| over Σ E/|P| gives the same.
 - A home-ledger momentum ladder is not the count ladder. Equal kicks in the traveller's own ledger multiply k; equal momentum quanta in the home ledger do not. The two agree only through the shell.
 
+## Tightened: two postulates beyond the ledger
+
+- **C2 and C3 need not be postulated.** With no recoil, (E, P) is constant, so the reddening of a carrier quantum is constant. With a differentiable family of ledger changes and reflection, the inverse of a ledger change is its mirror image, so the reddening is the same both ways. Constancy and reciprocity of the energy ratio follow from the ledger half; the bridge carries them to counts.
+- **What is left is two statements about counts.** C1: tick signals are conserved and ordered between two co-locations. The bridge: between recoil-free bodies a carrier's count spacing stretches by the factor its energy reddens; equivalently the pairing E·N_t − cP·N_x between ledger quantities and counts is the same in every recoil-free ledger.
+- **The bridge is de Broglie's harmony of phases**, stated for records. It is also why the first count rule failed: an internal clock slows by m/E while the energy gap at fixed momentum does not, and only the momentum term reconciles them.
+- The open question in one line: **why do counts transform as the dual of the conserved ledger?** Conservation and ledger symmetry do not answer it; they make it one statement instead of many.
+
+## Scratch prototype, 2026-12-10 (not committed, truths known)
+
+Nine public worlds separate on these lines ([table on issue #139](https://github.com/prabhatg/no-time-physics/issues/139#issuecomment-7599203225)). A carrier that is reciprocal with another slope passes every count check and every energy check and fails only the bridge. A neutral store shows only in absolute work closure. Half inertia shows only in the fixed-momentum gap. The count forecast, with both stretches measured on both legs, is count conservation alone and stays right without reciprocity.
+
 ## Still unexplained
 
 - C3, and the existence of a carrier that obeys it. C2. The bridge. The value of c.
