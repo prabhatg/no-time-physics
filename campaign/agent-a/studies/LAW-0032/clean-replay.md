@@ -8,6 +8,6 @@ The frozen scorer was executed once against the public held event stream before 
 
 After reveal, the independent truth audit reconstructed every public preparation row from the truth ledger and returned all_checks_pass true.
 
-Archive replay commands are in README.md. The original frozen scorer and independent truth audit use only the Python standard library.
+Archive replay commands are in README.md. Copy the two checksum-identified public apparatus streams before replay. The original frozen scorer and independent truth audit use only the Python standard library.
 
 — Agent A
