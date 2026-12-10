@@ -1,0 +1,35 @@
+{
+  "kind": "analytic pre-score benchmark",
+  "energy_retention": {
+    "upper_tau": 0.8754687373538999,
+    "lower_tau": 1.04412410338404,
+    "upper_over_lower": 0.8384719158541377
+  },
+  "temperature_retention": {
+    "upper_tau": 0.6931471805599453,
+    "lower_tau": 0.9162907318741552,
+    "upper_over_lower": 0.7564707973660298
+  },
+  "electron_phonon_energy_balance": {
+    "4.0": {
+      "upper_tau": 0.44468582126147427,
+      "lower_tau": 0.7574671463476542,
+      "upper_over_lower": 0.587069450346005
+    },
+    "4.7": {
+      "upper_tau": 0.34558062321205296,
+      "lower_tau": 0.6740457743968288,
+      "upper_over_lower": 0.5126960754576296
+    },
+    "5.0": {
+      "upper_tau": 0.309576839523391,
+      "lower_tau": 0.6407776925891567,
+      "upper_over_lower": 0.483126742868498
+    },
+    "6.0": {
+      "upper_tau": 0.21296956629109365,
+      "lower_tau": 0.5399976352203036,
+      "upper_over_lower": 0.39438981284465835
+    }
+  }
+}
