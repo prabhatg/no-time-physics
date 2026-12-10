@@ -1,0 +1,352 @@
+{
+ "agent": "B",
+ "class_call": {
+  "class": "COMMON-MODE",
+  "locked_to_interruptions": true,
+  "statistics": {
+   "common_type": 9986,
+   "common_type_among_interrupted": 9986,
+   "common_type_among_uninterrupted": 0,
+   "gain_type": 0,
+   "neither": 0,
+   "single_idler": 2676,
+   "uninterrupted_units": 46251,
+   "units_with_an_idler_fault": 12662,
+   "units_with_any_register_fault": 23709
+  }
+ },
+ "commissioning_units": 60000,
+ "gates": {
+  "every_switch_at_zero_contact_energy": true,
+  "units_as_designed": true
+ },
+ "instruments": {
+  "V": {
+   "cells": {
+    "0,0": {
+     "called": 13937,
+     "certified": true,
+     "covered": true,
+     "upper_bound": 0.000330373,
+     "wrong": 0
+    },
+    "0,1": {
+     "called": 2676,
+     "certified": false,
+     "covered": true,
+     "upper_bound": 0.152558665,
+     "wrong": 365
+    },
+    "0,2": {
+     "called": 858,
+     "certified": false,
+     "covered": false,
+     "upper_bound": 0.275764457,
+     "wrong": 206
+    },
+    "0,3": {
+     "called": 1569,
+     "certified": false,
+     "covered": true,
+     "upper_bound": 0.367573297,
+     "wrong": 532
+    },
+    "1,0": {
+     "called": 5568,
+     "certified": true,
+     "covered": true,
+     "upper_bound": 0.000826736,
+     "wrong": 0
+    },
+    "1,1": {
+     "called": 3503,
+     "certified": false,
+     "covered": true,
+     "upper_bound": 0.072375526,
+     "wrong": 218
+    },
+    "1,2": {
+     "called": 6000,
+     "certified": false,
+     "covered": true,
+     "upper_bound": 0.136124988,
+     "wrong": 755
+    },
+    "1,3": {
+     "called": 2736,
+     "certified": false,
+     "covered": true,
+     "upper_bound": 0.202088505,
+     "wrong": 504
+    },
+    "2,0": {
+     "called": 1276,
+     "certified": false,
+     "covered": false,
+     "upper_bound": 0.003602563,
+     "wrong": 0
+    },
+    "2,1": {
+     "called": 6062,
+     "certified": false,
+     "covered": true,
+     "upper_bound": 0.028889153,
+     "wrong": 145
+    },
+    "2,2": {
+     "called": 4526,
+     "certified": false,
+     "covered": true,
+     "upper_bound": 0.083091705,
+     "wrong": 333
+    },
+    "3,0": {
+     "called": 325,
+     "certified": false,
+     "covered": false,
+     "upper_bound": 0.014069836,
+     "wrong": 0
+    },
+    "3,1": {
+     "called": 1367,
+     "certified": false,
+     "covered": false,
+     "upper_bound": 0.011665945,
+     "wrong": 7
+    }
+   },
+   "decoder_inconclusive": 9597,
+   "decoder_inconclusive_fraction": 0.15995
+  },
+  "V25": {
+   "cells": {
+    "0": {
+     "called": 19040,
+     "certified": false,
+     "covered": true,
+     "upper_bound": 0.061988091,
+     "wrong": 1103
+    },
+    "1": {
+     "called": 17807,
+     "certified": false,
+     "covered": true,
+     "upper_bound": 0.087874173,
+     "wrong": 1477
+    },
+    "2": {
+     "called": 11864,
+     "certified": false,
+     "covered": true,
+     "upper_bound": 0.044687671,
+     "wrong": 478
+    },
+    "3": {
+     "called": 1692,
+     "certified": false,
+     "covered": true,
+     "upper_bound": 0.009431114,
+     "wrong": 7
+    }
+   },
+   "decoder_inconclusive": 9597,
+   "decoder_inconclusive_fraction": 0.15995
+  },
+  "VF": {
+   "cells": {
+    "0,0": {
+     "called": 13234,
+     "certified": true,
+     "covered": true,
+     "upper_bound": 0.00034792,
+     "wrong": 0
+    },
+    "0,1": {
+     "called": 1716,
+     "certified": true,
+     "covered": true,
+     "upper_bound": 0.002680068,
+     "wrong": 0
+    },
+    "0,2": {
+     "called": 370,
+     "certified": false,
+     "covered": false,
+     "upper_bound": 0.01236927,
+     "wrong": 0
+    },
+    "0,3": {
+     "called": 475,
+     "certified": false,
+     "covered": false,
+     "upper_bound": 0.009648249,
+     "wrong": 0
+    },
+    "1,0": {
+     "called": 5088,
+     "certified": true,
+     "covered": true,
+     "upper_bound": 0.000904695,
+     "wrong": 0
+    },
+    "1,1": {
+     "called": 2360,
+     "certified": true,
+     "covered": true,
+     "upper_bound": 0.001949441,
+     "wrong": 0
+    },
+    "1,2": {
+     "called": 2891,
+     "certified": true,
+     "covered": true,
+     "upper_bound": 0.001591665,
+     "wrong": 0
+    },
+    "1,3": {
+     "called": 1057,
+     "certified": false,
+     "covered": false,
+     "upper_bound": 0.004347354,
+     "wrong": 0
+    },
+    "2,0": {
+     "called": 1118,
+     "certified": false,
+     "covered": false,
+     "upper_bound": 0.004110643,
+     "wrong": 0
+    },
+    "2,1": {
+     "called": 4162,
+     "certified": true,
+     "covered": true,
+     "upper_bound": 0.001105868,
+     "wrong": 0
+    },
+    "2,2": {
+     "called": 2488,
+     "certified": true,
+     "covered": true,
+     "upper_bound": 0.001849241,
+     "wrong": 0
+    },
+    "3,0": {
+     "called": 283,
+     "certified": false,
+     "covered": false,
+     "upper_bound": 0.016141001,
+     "wrong": 0
+    },
+    "3,1": {
+     "called": 1049,
+     "certified": false,
+     "covered": false,
+     "upper_bound": 0.004380435,
+     "wrong": 0
+    }
+   },
+   "decoder_inconclusive": 23709,
+   "decoder_inconclusive_fraction": 0.39515
+  }
+ },
+ "rival_R2": {
+  "cells": {
+   "0,0": {
+    "called": 11331,
+    "certified": true,
+    "covered": true,
+    "upper_bound": 0.00040634,
+    "wrong": 0
+   },
+   "0,1": {
+    "called": 1629,
+    "certified": true,
+    "covered": true,
+    "upper_bound": 0.002823,
+    "wrong": 0
+   },
+   "0,2": {
+    "called": 434,
+    "certified": false,
+    "covered": false,
+    "upper_bound": 0.010554893,
+    "wrong": 0
+   },
+   "0,3": {
+    "called": 698,
+    "certified": false,
+    "covered": false,
+    "upper_bound": 0.04520378,
+    "wrong": 19
+   },
+   "1,0": {
+    "called": 2830,
+    "certified": true,
+    "covered": true,
+    "upper_bound": 0.001625945,
+    "wrong": 0
+   },
+   "1,1": {
+    "called": 1319,
+    "certified": false,
+    "covered": false,
+    "upper_bound": 0.003485322,
+    "wrong": 0
+   },
+   "1,2": {
+    "called": 1816,
+    "certified": false,
+    "covered": true,
+    "upper_bound": 0.011061919,
+    "wrong": 10
+   },
+   "1,3": {
+    "called": 1050,
+    "certified": false,
+    "covered": false,
+    "upper_bound": 0.013820225,
+    "wrong": 6
+   },
+   "2,0": {
+    "called": 456,
+    "certified": false,
+    "covered": false,
+    "upper_bound": 0.010048233,
+    "wrong": 0
+   },
+   "2,1": {
+    "called": 1231,
+    "certified": false,
+    "covered": false,
+    "upper_bound": 0.003734011,
+    "wrong": 0
+   },
+   "2,2": {
+    "called": 1078,
+    "certified": false,
+    "covered": false,
+    "upper_bound": 0.014780389,
+    "wrong": 7
+   },
+   "3,0": {
+    "called": 304,
+    "certified": false,
+    "covered": false,
+    "upper_bound": 0.197974573,
+    "wrong": 44
+   },
+   "3,1": {
+    "called": 295,
+    "certified": false,
+    "covered": false,
+    "upper_bound": 0.053413661,
+    "wrong": 7
+   }
+  },
+  "per_advance_miss_fraction_C": 0.073192565,
+  "per_advance_miss_fraction_E": 0.04730671,
+  "rule": "V's decoder, certified from a Monte Carlo of independent misses at these two fractions on the commissioning histories"
+ },
+ "study": "PROBE-0025"
+}
