@@ -1,0 +1,30 @@
+Units, advances, refusals: 60000 556297 405698
+Common, uninterrupted common, single, gain: 12626 8299 3 0
+Losses 0 to 5: 47371 10829 1593 189 15 3
+Total lost advances and refusal residues: 14657 4711
+V then VF: cells, covered cells, decoded, covered
+13 11 47371 45849
+13 10 44019 41328
+q 0.026347436710965545 qF 0.011612085837248397 pairs obs / expected common 2280.0 2368.804199175841
+V {'C': 25195, 'I': 6803, 'O': 4002}
+VF {'C': 22508, 'I': 9353, 'O': 4139}
+Fixed commissioning frequencies, pooled two-sample, df: 13888.429202271327 3468.7563699891907 13
+Verified config, seed B, joint seed in B then A order, ledger, public, calls, summary, escrow hash and escrow contents.
+Reconstructed {'units': 36000, 'loss': 7897, 'accepted': 298725, 'f': 3378, 'refused': 295206}
+primary 30014 R1 errors 7160
+V called, wrong, inconclusive, uncovered, uncertified, wrong before coverage 23000 0 6312 702 0 0
+One-sided pooled 99% upper bound on risk among calls 0.00020020
+Inconclusive z -0.062973
+VF called, wrong, inconclusive, uncovered, uncertified, wrong before coverage 20684 0 7987 1343 0 0
+One-sided pooled 99% upper bound on risk among calls 0.00022262
+Inconclusive z -0.077073
+V25 called, wrong, inconclusive, uncovered, uncertified, wrong before coverage 23702 0 6312 0 0 0
+R2 called, wrong, inconclusive, uncovered, uncertified, wrong before coverage 20150 0 6312 3552 0 0
+shifted 5986 R1 errors 2937
+V called, wrong, inconclusive, uncovered, uncertified, wrong before coverage 2195 0 491 3300 0 0
+One-sided pooled 99% upper bound on risk among calls 0.00209583
+VF called, wrong, inconclusive, uncovered, uncertified, wrong before coverage 1824 0 1366 2796 0 0
+One-sided pooled 99% upper bound on risk among calls 0.00252158
+V25 called, wrong, inconclusive, uncovered, uncertified, wrong before coverage 5495 0 491 0 0 0
+R2 called, wrong, inconclusive, uncovered, uncertified, wrong before coverage 2076 0 491 3419 0 0
+PASS for both primary instruments. Zero decoded errors implies zero in every certified cell.
