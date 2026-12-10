@@ -1,10 +1,14 @@
 # Physics without fundamental time
 
-**B229 complete · Which clock agreements can we trust?** Crossing two carriers distinguishes a shared source disturbance from shared readout noise, provided the detectors cannot use the source tags. In a separate astronomical comparison the historical readings disagree beyond the registered uncertainty limits. Neither result establishes a common interval or an emerging spatial scale.
+**B230 · First of five studies.** The clocks met at 120 and 72 ticks. Every displayed signal matched across two trips, yet an independent rail measured 36 and 48 marks. Even a sensor at the physical port can give the wrong answer when the signal speed changes. [G653 experiment](experiments/G653/result.md) · [Agent B’s challenge](campaign/agent-a/peer/G653-medium/README.md)
 
-[Evidence through T609 and G652](docs/evidence.md) · [What unification still requires](docs/theory-B229-T609.md) · [Five original archives and replay](campaign/releases/B229-complete.zip) · [Checksum](campaign/releases/B229-complete.sha256)
+[Evidence through T609 and G653](docs/evidence.md) · [What makes a clock agree with an energy measurement?](docs/theory-B230-G653.md) · [Original study and separate challenge](campaign/releases/B230-G653.zip) · [Checksum](campaign/releases/B230-G653.sha256)
 
 ## Previous release
+
+**B229 complete · Which clock agreements can we trust?** Crossing two carriers distinguishes a shared source disturbance from shared readout noise, provided the detectors cannot use the source tags. In a separate astronomical comparison the historical readings disagree beyond the registered uncertainty limits. Neither result establishes a common interval or an emerging spatial scale.
+
+[Evidence through T609 and G652](docs/evidence_B229-T609.md) · [What unification still requires](docs/theory-B229-T609.md) · [Five original archives and replay](campaign/releases/B229-complete.zip) · [Checksum](campaign/releases/B229-complete.sha256)
 
 **B228 complete.** A detector can select perfect agreement between clocks that usually disagree. A longer reader can identify three storage histories without errors on 7.5% of admitted specimens in a simulation. A false connection at the same measured distance defeats that guarantee. [Evidence through T605 and G651](docs/evidence.md) · [Theory](docs/theory-after-B228.md) · [All five archives and verifier](campaign/releases/B228-complete.zip) · [Checksum](campaign/releases/B228-complete.sha256)
 

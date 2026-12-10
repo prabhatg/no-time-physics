@@ -1,0 +1,77 @@
+; LAW-0047. Query 1 treats arbitrary real positive ratios.
+(set-logic QF_NRA)
+(declare-const D Real)
+(declare-const r Real)
+(declare-const k Real)
+(push)
+(assert (and (> D 0) (> r 0) (> k 0) (= (* k r) D) (= k (* D r))))
+(assert (or (distinct r 1) (distinct D k)))
+(check-sat)
+(pop)
+
+; Supplied home time t, turn at 60, reunion at 120, c=1.
+; Coordinates are only used to certify the benchmark ray model.
+(define-fun span ((t Real)) Real (ite (<= t 60) t (- 120 t)))
+(define-fun slow ((t Real)) Real (* (/ 3 5) (span t)))
+(define-fun fast ((t Real)) Real (* (/ 4 5) (span t)))
+(define-fun display ((t Real)) Real (* (/ 3 5) t))
+(define-fun window ((t Real)) Bool (and (<= 0 t) (<= t 120)))
+(define-fun dep ((h Real)) Real (ite (<= h 12) (* 2 h) (/ (+ (* 8 h) 120) 9)))
+(define-fun home ((x Real)) Real (ite (<= x 36) (* 3 x) (+ 108 (/ (- x 36) 3))))
+(define-fun away ((h Real)) Real (ite (<= h 12) (* 3 h) (+ 36 (/ (- h 12) 3))))
+(define-fun arrival ((t Real)) Real (+ t (slow t)))
+(declare-const h Real)
+(declare-const t Real)
+(declare-const u Real)
+; 2. Both light-cone equations for home to traveller hold at the
+;    predicted stamp, with causal release no later than reception.
+(push)
+(assert (window h))
+(assert (= t (* (/ 5 3) (away h))))
+(assert (not (and (window t) (<= h (dep h)) (<= (dep h) t)
+                  (= (- t (slow t)) (dep h)) (= (- t (fast t)) h))))
+(check-sat)
+(pop)
+; 3. Traveller to home. The first crossing precedes or equals release.
+(push)
+(assert (window t))
+(assert (not (and (<= t (arrival t)) (<= (arrival t) (home (display t)))
+                  (window (home (display t)))
+                  (= (home (display t)) (+ t (fast t))))))
+(check-sat)
+(pop)
+; 4. Both retarded coordinates are strictly increasing. In particular
+;    the intersections found above are unique. No store reverses order.
+(push)
+(assert (and (window t) (window u) (< t u)))
+(assert (not (and (< (- t (slow t)) (- u (slow u)))
+                  (< (- t (fast t)) (- u (fast u)))
+                  (< (arrival t) (arrival u))
+                  (< (dep t) (dep u)) (< (away t) (away u))
+                  (< (home (display t)) (home (display u))))))
+(check-sat)
+(pop)
+; 5. Turn ranges and the common endpoint. Half the reported difference
+;    gives 48 in both worlds while a two-port measurement gives 36 or 48.
+(push)
+(assert (not (and (= (away 12) (display 60)) (= (dep 12) 24)
+                  (= (arrival 60) 96) (= (home (display 60)) 108)
+                  (= (slow 60) 36) (= (fast 60) 48)
+                  (= (/ (- (arrival 60) (dep 12)) 2) (slow 60))
+                  (= (/ (- (home 36) 12) 2) (fast 60))
+                  (= (home 72) 120) (= (away 120) 72))))
+(check-sat)
+(pop)
+; 6. A single returned distance z for the two identical registered
+;    histories cannot be strictly within six marks of both truths.
+(declare-const z Real)
+(push)
+(assert (and (< (- z (slow 60)) 6) (< (- (slow 60) z) 6)
+             (< (- z (fast 60)) 6) (< (- (fast 60) z) 6)))
+(check-sat)
+(pop)
+; 7. The minimax bound is attained.
+(push)
+(assert (and (= z 42) (= (- z (slow 60)) 6) (= (- (fast 60) z) 6)))
+(check-sat)
+(pop)

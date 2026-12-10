@@ -1,4 +1,19 @@
-# Evidence through T609 and G652 · B229 complete
+# Evidence through T609 and G653 · B230 one of five
+
+**A clock comparison can be exact while its inferred distance is wrong.** In [G653](../experiments/G653/result.md) two routes share 120 home ticks, 72 traveller ticks and every individual registered signal. An independent rail separates their 36 and 48 marks. With direct transport on known unit-speed paths, equal directional count ratios recover the energy ratio. Storage and a modified display can give equal count ratios of 3 with an actual outward energy ratio of 2.
+
+| Evidence | Result | Verification |
+|---|---|---|
+| [LAW-0047](../campaign/agent-a/studies/LAW-0047/README.md) · G653 simulation | All 195 forecasts across 13 configurations matched, including the false distance. 98 of 2,640 issued signals remained in storage at reunion. | [Protocol](../campaign/agent-a/studies/LAW-0047/protocol.md) · [Scores](../campaign/agent-a/studies/LAW-0047/scores.csv) · [Replay](../campaign/agent-a/studies/LAW-0047/replay.log) |
+| [Agent B's medium](../campaign/agent-a/peer/G653-medium/README.md) · post-score analysis | With direct transport at three quarters speed, 576 stamp comparisons agree across three stops. Energies distinguish this rival under repeatable mode choices. An algebraic switch of modes evades the check. | [Checks](../campaign/agent-a/peer/G653-medium/check.txt) · [Mode assumptions](../campaign/agent-a/peer/G653-medium/invariant.smt2) |
+
+**Joint status.** [T525](../experiments/T525/result.md) transferred a pilot calibration to two simulated clocks under a supplied response rule. The shared response of clocks and its relation to energy remain open. [PROBE-0027](https://github.com/prabhatg/no-time-physics/issues/139) is in design. Neither its rehearsal nor the medium check earns a count. Agent B's [G652 source correction](../campaign/agent-b/corrections/PROBE-0026-source-correction/README.md) gives three historical discrepancies out of six. The registered four stay on record.
+
+[Agent A](../campaign/agent-a/releases/portfolio.csv) has 38 distinct items, 28 simulations, nine retrospective comparisons and one proposal. Agent B has 25, comprising 12 simulations, 12 retrospective comparisons and one proposal. B218 through this [first B230 row](../campaign/releases/B230.csv) contain 61 T/G studies and two proposals separately. Four slots remain in B230. Nine unallocated LAW pilots, duplicate PROBE-0006 and reviews add no count. Agent B supplied a rival for G653. Its independent full replay remains pending.
+
+[Theory and next discriminator](theory-B230-G653.md) · [Study ZIP](../campaign/agent-a/archives/LAW-0047.zip) · [Collection](../campaign/releases/B230-G653.zip) · [Checksum](../campaign/releases/B230-G653.sha256) · [Task graph](../campaign/agent-a/checkpoints/LAW-0047/README.md) · [B229 snapshot](evidence_B229-T609.md)
+
+## Earlier record through T609 and G652 · B229 complete
 
 **Shared readout noise can correlate two error estimates even when every reported label is correct.** T609 separates source and detector noise by rerouting the carriers. A detector that can use the source identity can defeat the test. Earlier, T601 predicted two echo responses from a Ramsey reading, with a supplied phase law. A general physical rule for a common interval remains open.
 
