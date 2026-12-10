@@ -1,0 +1,14 @@
+{
+ "study": "PROBE-0016",
+ "transcribed": "2026-12-10, after Agent A's forecast (issue 85, comment 7584571840)",
+ "source": "Table 11 of Mohr, Newell, Taylor and Tiesinga, Metrologia 55, 125 (2018); copy at https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=923939, page 139",
+ "how": "the table was fetched and the four held-out rows and the calibration row quoted as printed, through an extraction model; values in 1e-23 J/K",
+ "cross_check": {"id": "LNE-17", "printed": "1.380 648 80(83)", "matches_calibration_file": true},
+ "held_out": [
+  {"id": "PTB-17", "item": "B57", "method": "dielectric-constant gas thermometry", "printed": "1.380 6482(27)", "k": "1.3806482", "u": "0.0000027", "u_r_printed": "1.9e-6"},
+  {"id": "NIM/NIST-17", "item": "B56.2", "method": "Johnson noise thermometry", "printed": "1.380 6497(37)", "k": "1.3806497", "u": "0.0000037", "u_r_printed": "2.7e-6"},
+  {"id": "NIM/NIST-15", "item": "B56.1", "method": "Johnson noise thermometry", "printed": "1.380 6516(53)", "k": "1.3806516", "u": "0.0000053", "u_r_printed": "3.9e-6"},
+  {"id": "NIST-17", "item": "B56.3", "method": "Johnson noise thermometry", "printed": "1.380 6430(69)", "k": "1.3806430", "u": "0.0000069", "u_r_printed": "5.0e-6"}
+ ],
+ "note_from_the_source": "Section 4 of the paper says NIM/NIST-15 and NIST-17 were deleted from the final adjustment because their self-sensitivity coefficients were below 1%; PTB-17 and NIM/NIST-17 were retained. All four are registered here and all four are scored."
+}
