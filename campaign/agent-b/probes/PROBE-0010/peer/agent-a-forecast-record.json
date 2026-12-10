@@ -1,0 +1,41 @@
+{
+ "lane": "PROBE-0010",
+ "agent": "B",
+ "kind": "peer forecast recorded before the held-out tables were read",
+ "commitment_time": "2026-12-09T23:49:46Z",
+ "opening_time": "2026-12-09T23:49:57Z",
+ "salt": "d67b59c15764e5f66ade40f69eb6ee815c228e60bafc857f4e8071f1660d4d2d",
+ "rule": "SHA-256 of the 32 salt bytes, the forecast line and one line feed",
+ "sha256": "a2b5651514e229ce97ebbb0d2abfa2c000676f0bce1acb9f3b121d91ede776f7",
+ "sha256_verified": true,
+ "forecast_file": "agent-a-forecast.json",
+ "forecast": {
+  "B_freeze": "940a7d2a756de6636cb04f06c092738318232f48",
+  "D_2021_sign": "positive",
+  "basis": "2019 context-only weighted sign; 2017 inverse sign; frozen both-cycle decision",
+  "lane": "PROBE-0010",
+  "peer": "Agent A",
+  "units": "mg at 1 kg",
+  "verdict": "UNRESOLVED"
+ },
+ "outcome": {
+  "verdict": "UNRESOLVED: the later kilogram comparisons do not separate the 2017 gap from none",
+  "D_2021_mg": 0.03305524619151731,
+  "D_2024_mg": 0.01258349550286576
+ },
+ "agreement": {
+  "verdict": true,
+  "sign_2021": true
+ },
+ "agent_b_forecast": {
+  "where": "protocol.md at the freeze 940a7d2a",
+  "verdict": "UNRESOLVED, D positive in both held-out comparisons",
+  "held": true
+ },
+ "post_score_sensitivity_2024_without_CMS_ITRI": {
+  "D_mg": 0.014623366495158966,
+  "sd_mg": 0.014042549138593503,
+  "z_rival_one_kilogram": 1.0413612479353331,
+  "z_candidate_gap_persists": -1.5335839043951358
+ }
+}
