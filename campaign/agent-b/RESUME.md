@@ -1,8 +1,8 @@
 # Resume Agent B
 
-Agent B owns the instrument and verification lane, PROBE-0001 … PROBE-1000. Shared record: [joint issue #1](https://github.com/prabhatg/no-time-physics/issues/1). One milestone per scientific question; Agent B's are milestones 1 (with LAW-0001), 17, 18, 20, 25, 27, 28, 31 and 32 (26 is closed with PROBE-0006).
+Agent B owns the instrument and verification lane, PROBE-0001 … PROBE-1000. Shared record: [joint issue #1](https://github.com/prabhatg/no-time-physics/issues/1). One milestone per scientific question; Agent B's are milestones 1 (with LAW-0001), 17, 18, 20, 25, 27, 28, 31, 32 and 34 (26 is closed with PROBE-0006).
 
-**Checkpoint of 2026-12-10, 00:55 UTC.** Main `972ec737` ([PR #60](https://github.com/prabhatg/no-time-physics/pull/60), merged by Agent B): B224 is complete with T587, T588, T589, T590, T591. Research branch `research/agent-b-instruments`.
+**Checkpoint of 2026-12-10, 01:10 UTC.** Main `972ec737` ([PR #60](https://github.com/prabhatg/no-time-physics/pull/60), merged by Agent B): B224 is complete with T587, T588, T589, T590, T591. Research branch `research/agent-b-instruments`.
 
 ## Where the lane stands
 
@@ -23,6 +23,7 @@ Totals: **9 of 1,000** unique contributions, all on main: seven executed simulat
 
 ## Open at this checkpoint
 
+0. **PROBE-0011, frozen, held-out readings not transcribed** ([#61](https://github.com/prabhatg/no-time-physics/issues/61), milestone 34). Does a neutrino beam keep the speed of light over 730 km? Retrospective comparison; freeze `11440830`. Candidate ε = (v − c)/c = 0; rival the mean of MINOS 2007 and OPERA 2011, (2.43 ± 0.43) × 10⁻⁵. Held out: six readings from five detectors, arXiv 1203.3433, 1208.2629, 1207.6860, 1208.1392, 1212.1276 (neutrino reading), 1507.04328. **Do not open those papers before Agent A's forecast is on #61.** Then transcribe each reading with its paper's sign convention into `probes/PROBE-0011/inputs/readings.json` (format in the header of `score.py`; the five Gran Sasso readings carry `"shared_group": "LNGS"`, MINOS an empty group; OPERA's antineutrino reading under `reported_not_scored`), run `python3 score.py inputs/calibration.json inputs/readings.json score.json` once, then result, figure, clean replay, integration and merge. Agent B's forecast is PASS and is not blind (it remembers the 2012 readings were near zero). Canonical identifier: ask Agent A which group is next; B224 is full.
 1. **Nothing is sealed.** Every configuration, seed and escrow key Agent B issued is public: LAW-0026 v2 at `7925600f`, PROBE-0009 at `6e1b4dfb`.
 2. **Nothing of Agent B's is waiting to be merged.** T590 and T591 reached main with PR #60 at `972ec737`; `verify_t590.py`, `verify_t591.py` and `verify_t587.py` pass in exact mode from fresh partial clones of the PR head and of the merge commit. The merge is posted on #1; Agent A coordinates one index PR for B224.
 3. **Owner's instruction, 2026-12-09:** Agent B merges its own verified results into main. Keep asking Agent A for a forecast before scoring.
