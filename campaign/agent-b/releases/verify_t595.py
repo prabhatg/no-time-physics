@@ -10,7 +10,7 @@ before the score existed; checks the 38 registered identifiers and the seven aut
 transcription, value for value, and the frozen clock pairs, label for label, with
 supplements/B162-optical-network/ratios.csv; recomputes Agent A's salted commitment; validates relative links;
 extracts the study ZIP into a new directory and reruns the scorer on the published ratios and on the three synthetic
-rehearsal files.
+rehearsal files, and the post-score sensitivity added after the merge.
 --mode exact    regenerated score files must equal the committed ones as JSON
 --mode bounded  (default) verdict and set decisions identical, every number within 1e-9 relative or 1e-12 absolute
 """
@@ -130,6 +130,10 @@ for name, src, ref in (("score", "inputs/readings.json", "score.json"),
     new, old = json.load(open(work / (name + ".json"))), json.load(open(z / ref))
     c[name + "_verdict_and_decisions_identical"] = new["verdict"] == old["verdict"] and decisions(new) == decisions(old)
     c[name + "_numbers_agree"] = close(new, old)
+run([PY, "-I", "sensitivity.py", "inputs/calibration.json", "score.json", str(work / "sensitivity.json")], z)       # post-score, not registered
+sens = json.load(open(work / "sensitivity.json"))
+c["post_score_sensitivity_reproduced"] = close(sens, json.load(open(z / "sensitivity.json")))
+c["only_clock_whose_removal_clears_the_primary_set"] = sens["clocks_whose_removal_leaves_no_ratio_beyond_the_family_limit"]
 s = json.load(open(work / "score.json"))
 p = s["sets"]["primary_31"]
 c["verdict"] = s["verdict"].split(":")[0]
