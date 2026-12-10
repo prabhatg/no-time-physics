@@ -1,0 +1,129 @@
+{
+ "lane": "PROBE-0023",
+ "agent": "B",
+ "kind": "readings transcribed on 2026-12-10 after Agent A's forecast (issue 113, comment 7587573932) was recorded at 0b40d083; committed before the scorer runs",
+ "how": "each paper was looked for with WebSearch and read with WebFetch from a result; values come from the fetched text, never from memory",
+ "units": "km/s in vacuum",
+ "primary_readings": 3,
+ "secondary_readings": 7,
+ "not_read": [],
+ "choices_made_at_transcription": [
+  "UNITS-1907: the paper's own value in the international ohm is the reading; the later correction of the ohm is recorded and not scored (reading rule 5). The stated accuracy 'within 1 part in 10,000' is a limit and is used as printed (rule 3).",
+  "SHUTTER-1950: the review's 1950 entry is the reading; the same author's later value is recorded and not scored.",
+  "RADIO-1949 and INTERFEROMETER-1958: the author's own later text is used for a registered paper whose own text could not be reached; both are marked secondary.",
+  "CAVITY-1950-NPL: the review's +- 1 (a limit) is used as printed; a remembered +- 3 is noted and unsourced.",
+  "No uncertainty was called a probable error by a fetched source, so the factor 1.4826 is applied nowhere. Several of these uncertainties were historically probable errors; where the fetched source does not say so, rule 3 uses them as printed."
+ ],
+ "historical_units": "Every value is in the metre and the second of its epoch (rule 6). The 1907 reading is also in the international ohm.",
+ "held_out": [
+  {
+   "id": "UNITS-1907",
+   "value": "299710",
+   "u": "29.97",
+   "u_kind": "stated limit: 'correct to within 1 part in 10,000, barring any uncertainty in the value of the international ohm'; used as printed (1e-4 of the value)",
+   "secondary": false,
+   "source": "the registered paper, first part, p. 439, NIST copy https://nvlpubs.nist.gov/nistpubs/bulletin/03/nbsbulletinv3n3p433_A2b.pdf: v = 2.9971 x 10^10 cm/s referred to vacuum (2.9963 x 10^10 taking the dielectric constant of air as unity)",
+   "notes": "The copy ends at p. 540 and says the concluding portion follows in the next number; the value is the paper's own summary on p. 439. The authors' accuracy statement excludes the unit of resistance. Historical unit: the international ohm, not the absolute ohm.",
+   "not_scored": {
+    "re-evaluations": [
+     "299784 +- 30: Aslakson's review prints this as the published value; it is the value after the later correction of the ohm",
+     "299784 +- 10: 'the best value' of the ratio quoted in H. Gruenberg's 1949 Caltech thesis (Birge's re-evaluation)",
+     "2.9979 x 10^5 km/s: Dorsey's corrected figure after the national ohm intercomparisons, as quoted by Aslakson",
+     "299788 +- 30: table after Froome and Essen in the Usenet Physics FAQ (math.ucr.edu/home/baez)"
+    ]
+   }
+  },
+  {
+   "id": "MIRROR-1927",
+   "value": "299796",
+   "u": "4",
+   "u_kind": "unstated kind, as printed in secondary sources",
+   "secondary": true,
+   "source": "table after Froome and Essen in the Usenet Physics FAQ, https://math.ucr.edu/home/baez/physics/Relativity/SpeedOfLight/measure_c.html (1926, Michelson, rotating mirror, 299,796 +- 4); Aslakson's text gives Michelson's original value as 299 796",
+   "notes": "NASA ADS could not be reached (its rules for automated access could not be read). Measured in 1926, published 1927.",
+   "not_scored": {
+    "re-evaluations": [
+     "299798 +- 4: Birge's revision by +2 km/s for the group index, as tabulated by Aslakson"
+    ]
+   }
+  },
+  {
+   "id": "MIRROR-1935",
+   "value": "299774",
+   "u": "11",
+   "u_kind": "unstated kind, as printed in a secondary source",
+   "secondary": true,
+   "source": "C. I. Aslakson, 'The velocity of light', International Hydrographic Review (undated in the copy; latest material 1958), https://journals.lib.unb.ca/index.php/ihr/article/download/24143/27928/0, Table III; a 1934 Nature news note (133, 169) gives the same value without an uncertainty",
+   "notes": "NASA ADS not reachable; Scilit shows no abstract."
+  },
+  {
+   "id": "SHUTTER-1941",
+   "value": "299776",
+   "u": "14",
+   "u_kind": "unstated kind, as printed in the abstract",
+   "secondary": false,
+   "source": "the registered paper's abstract as indexed by Scilit, https://scilit.com/publications/4c7cf6a21f1d4e9daa06357c47facfda: 'The final result of 2895 observations is given as 299,776 +- 14 km/sec.'",
+   "notes": "The abstract says the value includes a group-velocity correction."
+  },
+  {
+   "id": "SHUTTER-1950",
+   "value": "299792.7",
+   "u": "0.25",
+   "u_kind": "unstated kind, as printed in a secondary source",
+   "secondary": true,
+   "source": "C. I. Aslakson, 'The velocity of light', International Hydrographic Review (undated in the copy; latest material 1958), https://journals.lib.unb.ca/index.php/ihr/article/download/24143/27928/0, Table VII, entry 'Bergstrand 1950'",
+   "notes": "The review attaches no journal reference to the entry; it is identified with the registered 1950 paper by its year. The Nature page of the registered letter was not reachable in text.",
+   "not_scored": {
+    "later_result_by_the_same_author": "299793.1 +- 0.2 (Oland base; Aslakson's entry 'Bergstrand 1951'; quoted by R. C. A. Edge, Nature 177, 618 (1956), with reference Ark. Fysik 3, 26). Agent B had remembered this later value as the 1950 one."
+   }
+  },
+  {
+   "id": "RADIO-1949",
+   "value": "299792.4",
+   "u": "2.4",
+   "u_kind": "unstated kind, as printed by the author in a later review",
+   "secondary": true,
+   "source": "C. I. Aslakson, 'The velocity of light', International Hydrographic Review (undated in the copy; latest material 1958), https://journals.lib.unb.ca/index.php/ihr/article/download/24143/27928/0, Table VI: Shoran, 1949, with reference Trans. Am. Geophys. Union 30, 475 (1949)",
+   "notes": "The source is the author's own later review; it cites the Transactions paper of the same 1949 Shoran measurement, not the registered Nature letter, whose text was not reachable.",
+   "not_scored": {
+    "later_result_by_the_same_author": "299794.2 +- 1 (Hiran, 1951; the review says it deviated from the converging values)"
+   }
+  },
+  {
+   "id": "CAVITY-1950-NPL",
+   "value": "299792.5",
+   "u": "1",
+   "u_kind": "stated limit: the review says the quoted error 'was the limiting error rather than the mean square error'; used as printed",
+   "secondary": true,
+   "source": "C. I. Aslakson, 'The velocity of light', International Hydrographic Review (undated in the copy; latest material 1958), https://journals.lib.unb.ca/index.php/ihr/article/download/24143/27928/0, Table VII, with reference Proc. Roy. Soc. A 204, 260 (1950)",
+   "notes": "The registered paper's abstract was not reachable. Agent B remembers +- 3 for this paper in another reference table and found no fetched source for it; with +- 3 the reading's z changes from +0.04 to +0.01 and no decision changes."
+  },
+  {
+   "id": "CAVITY-1950-STANFORD",
+   "value": "299789.3",
+   "u": "0.4",
+   "u_kind": "standard-deviation type: the review says the error was the mean square of estimated individual errors",
+   "secondary": true,
+   "source": "C. I. Aslakson, 'The velocity of light', International Hydrographic Review (undated in the copy; latest material 1958), https://journals.lib.unb.ca/index.php/ihr/article/download/24143/27928/0, with reference Thesis, Stanford 1950, and Phys. Rev. 80, 298 (1950)",
+   "notes": "The APS abstract was not found by search. The review reports that the gap from Essen 'has generally been attributed to an uncertainty in the effective cavity diameter', and that Cohen, Crowe and DuMond attribute it to surface films of unknown thickness. That attribution is by other authors and changes nothing scored."
+  },
+  {
+   "id": "BANDS-1955",
+   "value": "299792",
+   "u": "6",
+   "u_kind": "estimated standard deviation, stated in the abstract",
+   "secondary": false,
+   "source": "the registered paper's abstract as indexed by Scilit, https://scilit.com/publications/1df8ff314877f55ad54da0eba65d71ff",
+   "notes": "Ratio of an infrared rotational constant (a wavelength) to the microwave value of the same constant (a frequency)."
+  },
+  {
+   "id": "INTERFEROMETER-1958",
+   "value": "299792.50",
+   "u": "0.10",
+   "u_kind": "unstated kind, as printed in the author's letter",
+   "secondary": true,
+   "source": "K. D. Froome, 'Precision determination of the velocity of electromagnetic waves', Nature 181, 258 (1958), abstract, https://www.nature.com/articles/181258a0: 'c0 = 299 792.50 +- 0.10 km./s.'; Aslakson's review prints the same",
+   "notes": "The author's own letter announcing the result of the registered paper, whose abstract is not indexed. Marked secondary because it is not the registered paper."
+  }
+ ]
+}
