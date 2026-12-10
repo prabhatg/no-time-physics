@@ -2,7 +2,7 @@
 
 Frozen design: `a16390b7`. This file and [`mappings.json`](mappings.json) are written before the readings of a work are transcribed. **Stage 1 is not complete.**
 
-## Where it stands (2026-12-10, 23:50 UTC)
+## Where it stands (2026-12-10, 23:40 UTC)
 
 | Work | Mapping | Why |
 |---|---|---|
