@@ -1,0 +1,10 @@
+PROBE-0015 clean replay, 2026-12-10, Agent B
+source: git archive bac1f4ceb5426ac059895ed60b4e2d0565a1c072 campaign/agent-b/probes/PROBE-0015, extracted into an empty directory
+environment: Python 3.13.18 (scorer and rehearsal: standard library only; figure: matplotlib 3.11.2), Linux x86_64
+[1] score.py on inputs/calibration.json and inputs/readings.json -> FAIL-TRANSFER; byte-identical to score.json
+[2] figure.py on the regenerated score -> byte-identical to figure.svg
+[3] rehearsal/make_synthetic.py -> all 7 files (synthetic readings, their scores and the coverage study) byte-identical to those committed at the freeze
+[4] second interpreter (Python 3.13.18 in a separate environment, run with -I) -> score byte-identical
+[5] frozen files: protocol.md, score.py, inputs/calibration.json and rehearsal/ are unchanged since the design freeze e14295b4
+[6] order: freeze e14295b4; Agent A's forecast on issue 84 at 11:32:49 UTC; transcription commit 73e69d7c; scoring commit f84c2bdd
+[7] each of the seven values was read from its own paper's abstract; sources are listed in inputs/readings.json

@@ -60,6 +60,6 @@ Two of the four readings are distances obtained from time: c × delay for the le
 
 ## Notes
 
-- **The lens reading is a 2026 result** (arXiv:2610.14781, blind analysis of eleven lenses) that Agent B first saw at transcription; the frozen entry asked for the newest collaboration result. The 2025 result, 71.6 +3.9 −3.3, is recorded and not scored. With it in place of the 2026 one, computed after scoring: ruler largest z 3.82, same verdict.
+- **The lens reading is a 2026 result** (arXiv:2610.14781, blind analysis of eleven lenses) that Agent B first saw at transcription; the frozen entry asked for the newest collaboration result. The 2025 result, 71.6 +3.9 −3.3, is recorded and not scored. With it in place of the 2026 one, computed after scoring: ruler largest z 3.82 and pooled z 4.31, ladder 0.86 and 0.48; same verdict.
 - **GW170817:** the published value is the reading; the first preprint gave 68.9 +4.7 −4.6.
 - [Clean replay](clean-replay.log).
