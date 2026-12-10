@@ -45,7 +45,7 @@ for _ in range(reps):
     for _ in range(F.DRAWS):
         kb = {"cal": {p: {b: multi(k["cal"][p][b]) for b in ("early", "late")} for p in F.POINTERS}, "single": {p: multi(k["single"][p]) for p in F.POINTERS},
               "pair": {key: multi(k["pair"][key]) for key in F.PAIRS}, "analyzer": {key: multi(k["analyzer"][key]) for key in F.PAIRS}}
-        boot.append(F.model_vectors(kb, 1 + F.GRADIENT_SD * brng.standard_normal())[0]["candidate"])
+        boot.append(F.model_vectors(kb, 1 + F.GRADIENT_SD * brng.standard_normal(), info["start"])[0]["candidate"])
     v = vecs["candidate"]
     cov = np.cov(np.array(boot).T, ddof=1) + F.sampling_cov(v, info["spin_detected"], F.N_HELD)
     d = y - v

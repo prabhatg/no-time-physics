@@ -10,7 +10,7 @@ Three rules:
   own_pair         rival: each held cohort is forecast from its own commissioning pair table; the two routes its pair
                    cannot tell apart are split by the single-pointer cohorts, the same way for both orders
   ignores_second   rival: the candidate's weights, spin set by the route alone (both orders of a route share one value)
-Each rule carries its own covariance: a 400-draw parametric bootstrap of every commissioning count and of the gradient
+Each rule carries its own covariance: a 1,600-draw parametric bootstrap of every commissioning count and of the gradient
 standard, plus the multinomial sampling covariance of each held cohort at its issued size.
 """
 import json, math, sys
@@ -25,7 +25,7 @@ ROUTE = {"A": (1, L, S, L, L, S, S, 1), "B": (1, L, S, L, S, L, S, 1), "C": (1, 
 STATES = [k + s for k in "ABC" for s in ("", "-swapped")]
 POINTERS, T = ("second", "fifth", "sixth"), ("early", "late", "missing")
 PAIRS = {"25": ("second", "fifth"), "26": ("second", "sixth")}
-N_HELD, N_CONTROL, DRAWS, GRADIENT_SD, SEED = 400_000, 30_000, 400, 0.003, 90012
+N_HELD, N_CONTROL, DRAWS, GRADIENT_SD, SEED = 400_000, 30_000, 1600, 0.003, 90012
 IDEAL = {s: {"second": "early" if s.endswith("swapped") else "late", "fifth": "late" if s[0] == "A" else "early", "sixth": "early" if s[0] == "C" else "late"} for s in STATES}
 CELLS = ["%s_%s" % (a, b) for a in T for b in T]
 MAIN = ["%s_%s" % (a, b) for a in T[:2] for b in T[:2]]                       # both pointers of the pair read
@@ -67,10 +67,10 @@ def counts(com):
             "analyzer": {k: np.array([com["analyzer_coil_off_x_pair_" + k][x] for x in ("plus", "minus", "missing")], float) for k in PAIRS}}
 
 
-def em(cell_given, table, start):
+def em(cell_given, table, start, iterations=400):
     """Maximum-likelihood weights of the rows of cell_given (states x cells) for one or more count tables."""
     pi = np.array(start, float)
-    for _ in range(400):
+    for _ in range(iterations):
         acc = np.zeros(len(pi))
         for g, n in zip(cell_given, table):
             post = pi[:, None] * g
@@ -80,22 +80,25 @@ def em(cell_given, table, start):
     return pi
 
 
-def model_vectors(k, gradient_scale=1.0):
-    """All three rules' 16-vectors and the two control forecasts from one set of commissioning counts."""
+def model_vectors(k, gradient_scale=1.0, start=None):
+    """All three rules' 16-vectors and the two control forecasts from one set of commissioning counts.
+    start = (six weights, four (second, fifth) weights, four (second, sixth) weights) warm-starts the three fits, as
+    the bootstrap does from the point estimate; 150 iterations from there move a weight by less than 1e-6."""
+    s6, s25, s26, its = (np.full(6, 1 / 6), np.full(4, 1 / 4), np.full(4, 1 / 4), 400) if start is None else (*start, 150)
     R = {p: {b: k["cal"][p][b] / k["cal"][p][b].sum() for b in ("early", "late")} for p in POINTERS}
     given = {key: np.array([[R[pair[0]][IDEAL[s][pair[0]]][a] * R[pair[1]][IDEAL[s][pair[1]]][b] for a in range(3) for b in range(3)] for s in STATES])
              for key, pair in PAIRS.items()}                                                                    # 6 states x 9 cells, per pair
-    pi = em([given["25"], given["26"]], [k["pair"]["25"], k["pair"]["26"]], np.full(6, 1 / 6))                  # candidate: both tables jointly
+    pi = em([given["25"], given["26"]], [k["pair"]["25"], k["pair"]["26"]], s6, its)                            # candidate: both tables jointly
     frac = lambda p, i: k["single"][p][i] / k["single"][p].sum()
     solve = lambda p, target: (target - R[p]["early"][1]) / (R[p]["late"][1] - R[p]["early"][1])                # fraction whose ideal bin is late
     wa, wab = solve("fifth", frac("fifth", 1)), solve("sixth", frac("sixth", 1))                                # P(A), P(A or B) from the single-pointer cohorts
     # own-pair rival.  The (second, fifth) table fixes (A, not A) x (order); the (second, sixth) table fixes (C, not C) x (order).
     merged25 = np.array([given["25"][0], given["25"][1], given["25"][2], given["25"][3]])                        # A, A-swapped, not-A, not-A-swapped (B rows equal C rows)
-    q25 = em([merged25], [k["pair"]["25"]], np.full(4, 1 / 4))
+    q25 = em([merged25], [k["pair"]["25"]], s25, its)
     fc = (1 - wab) / (1 - wa)                                                                                   # share of C among not-A, taken as the same for both orders
     own25 = np.array([q25[0], q25[1], q25[2] * (1 - fc), q25[3] * (1 - fc), q25[2] * fc, q25[3] * fc])
     merged26 = np.array([given["26"][0], given["26"][1], given["26"][4], given["26"][5]])                        # not-C, not-C-swapped, C, C-swapped (A rows equal B rows)
-    q26 = em([merged26], [k["pair"]["26"]], np.full(4, 1 / 4))
+    q26 = em([merged26], [k["pair"]["26"]], s26, its)
     fa = wa / wab                                                                                               # share of A among not-C, taken as the same for both orders
     own26 = np.array([q26[0] * fa, q26[1] * fa, q26[0] * (1 - fa), q26[1] * (1 - fa), q26[2], q26[3]])
     scale = {key: (k["analyzer"][key][0] - k["analyzer"][key][1]) / k["analyzer"][key].sum() for key in PAIRS}
@@ -111,7 +114,7 @@ def model_vectors(k, gradient_scale=1.0):
 
     return {"candidate": vec(pi, pi, lambda w: bess), "own_pair": vec(own25, own26, lambda w: bess), "ignores_second": vec(pi, pi, lambda w: route_only(bess, w))}, \
            {"coil_off_x_pair_" + key: scale[key] for key in PAIRS}, \
-           {"state_weights": pi, "own_pair_weights_25": own25, "own_pair_weights_26": own26, "spin_scale": scale, "spin_detected": eta}
+           {"state_weights": pi, "own_pair_weights_25": own25, "own_pair_weights_26": own26, "spin_scale": scale, "spin_detected": eta, "start": (pi, q25, q26)}
 
 
 def sampling_cov(v, eta, n):
@@ -137,7 +140,7 @@ def main(com_path, out_path):
     for _ in range(DRAWS):
         kb = {"cal": {p: {b: multi(k["cal"][p][b]) for b in ("early", "late")} for p in POINTERS}, "single": {p: multi(k["single"][p]) for p in POINTERS},
               "pair": {key: multi(k["pair"][key]) for key in PAIRS}, "analyzer": {key: multi(k["analyzer"][key]) for key in PAIRS}}
-        v, c, _i = model_vectors(kb, 1 + GRADIENT_SD * rng.standard_normal())
+        v, c, _i = model_vectors(kb, 1 + GRADIENT_SD * rng.standard_normal(), info["start"])
         for m in vecs:
             boot[m].append(v[m])
         for c_ in ctl:
