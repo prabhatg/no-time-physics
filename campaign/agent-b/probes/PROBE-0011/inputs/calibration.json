@@ -1,0 +1,66 @@
+{
+ "study": "PROBE-0011",
+ "agent": "B",
+ "units": "eps = (v - c)/c, dimensionless; times in ns; baselines in m",
+ "sign": "positive = neutrinos arrive earlier than light would over the surveyed baseline",
+ "c_m_per_s": 299792458,
+ "calibration": [
+  {
+   "id": "MINOS-2007",
+   "source": "MINOS Collaboration, Phys. Rev. D 76, 072005 (2007), arXiv:0706.0437",
+   "baseline": "734 km, near to far detector",
+   "energy": "about 3 GeV",
+   "eps": 5.1e-05,
+   "eps_total": 2.9e-05,
+   "note": "68% C.L.; statistical and systematic combined by the authors; 473 far-detector events"
+  },
+  {
+   "id": "OPERA-2011",
+   "source": "OPERA Collaboration, arXiv:1109.4897v2 (17 November 2011)",
+   "baseline": "about 730 km, CERN to Gran Sasso",
+   "energy": "about 17 GeV",
+   "dt_ns": 57.8,
+   "stat_ns": 7.8,
+   "sys_plus_ns": 8.3,
+   "sys_minus_ns": 5.9,
+   "eps": 2.37e-05,
+   "eps_stat": 3.2e-06,
+   "eps_sys_plus": 3.4e-06,
+   "eps_sys_minus": 2.4e-06,
+   "note": "main analysis of the 2009-2011 data as revised in November 2011. Its authors corrected it in 2012 after finding a loose optical-fibre connector and a clock-oscillator offset; it is used here as the calibration a 2011 rival would have had"
+  }
+ ],
+ "seen_not_scored": [
+  {
+   "id": "OPERA-2011-first-version",
+   "source": "OPERA Collaboration, arXiv:1109.4897v1 (22 September 2011)",
+   "eps": 2.48e-05,
+   "eps_stat": 2.8e-06,
+   "eps_sys_plus": 3.0e-06,
+   "eps_sys_minus": 3.0e-06,
+   "note": "the reading as first published; used only for the registered check K0 that the statistic is not silent"
+  },
+  {
+   "id": "OPERA-2012-corrected",
+   "source": "OPERA Collaboration, arXiv:1109.4897v4, JHEP 10 (2012) 093",
+   "dt_ns": 6.5,
+   "stat_ns": 7.4,
+   "sys_plus_ns": 8.3,
+   "sys_minus_ns": 8.0,
+   "eps": 2.7e-06,
+   "eps_stat": 3.1e-06,
+   "eps_sys_plus": 3.4e-06,
+   "eps_sys_minus": 3.3e-06,
+   "note": "the same 2009-2011 events with the two timing faults corrected; context, enters no decision"
+  }
+ ],
+ "held_out_sources": [
+  {"id": "ICARUS-2011-short-bunch", "arxiv": "1203.3433", "shared_group": "LNGS"},
+  {"id": "ICARUS-2012-bunched", "arxiv": "1208.2629", "shared_group": "LNGS"},
+  {"id": "Borexino-2012-bunched", "arxiv": "1207.6860", "shared_group": "LNGS"},
+  {"id": "LVD-2012-bunched", "arxiv": "1208.1392", "shared_group": "LNGS"},
+  {"id": "OPERA-2012-bunched-neutrino", "arxiv": "1212.1276", "shared_group": "LNGS"},
+  {"id": "MINOS-2015", "arxiv": "1507.04328", "shared_group": ""}
+ ],
+ "where_read": "values above were read on 2026-12-10 from the arXiv abstract of 1109.4897v1, the arXiv PDF of 1109.4897v2 and v4, the Fermilab and arXiv copies of 0706.0437, and the introduction of arXiv:1203.3433, which restates the OPERA 2011 reading. No held-out value had been transcribed when this file was frozen"
+}
