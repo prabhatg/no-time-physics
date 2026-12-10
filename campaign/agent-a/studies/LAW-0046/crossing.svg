@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="622" viewBox="0 0 1080 622" role="img" aria-labelledby="heading">
+<title id="heading">Shared source noise and a detector that reads source tags have the same signature</title>
+<rect width="1080" height="622" fill="#fbfbf8"/>
+<text x="36" y="38" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700" fill="#00746d" text-anchor="start">LAW-0046     /     SIMULATED CLOCK READOUT</text>
+<text x="36" y="84" font-family="DejaVu Sans,sans-serif" font-size="32" font-weight="700" fill="#102d41" text-anchor="start">A detector that reads the tag can mimic the source</text>
+<text x="36" y="119" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="400" fill="#426177" text-anchor="start">Each reader passes 62.5% of the singlet controls. Crossing the right carriers changes which pairs agree.</text>
+<line x1="36" y1="147" x2="1040" y2="147" stroke="#102d41" stroke-width="1"/>
+<text x="36" y="180" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#102d41" text-anchor="start">Origin of noise</text>
+<text x="259" y="180" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#102d41" text-anchor="start">Both controls pass (%)</text>
+<text x="660" y="180" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#102d41" text-anchor="start">Signed error contrast after crossing</text>
+<text x="260" y="211" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="400" fill="#426177" text-anchor="start">Straight</text>
+<text x="393" y="211" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="400" fill="#00746d" text-anchor="start">By source</text>
+<text x="530" y="211" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="400" fill="#af4924" text-anchor="start">By bank</text>
+<line x1="705.0" y1="222" x2="705.0" y2="488" stroke="#d0dce2" stroke-width="1.2"/>
+<text x="705.0" y="211" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="400" fill="#426177" text-anchor="middle">-0.25</text>
+<line x1="850" y1="222" x2="850" y2="488" stroke="#102d41" stroke-width="1.2"/>
+<text x="850" y="211" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="400" fill="#426177" text-anchor="middle">0</text>
+<line x1="995.0" y1="222" x2="995.0" y2="488" stroke="#d0dce2" stroke-width="1.2"/>
+<text x="995.0" y="211" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="400" fill="#426177" text-anchor="middle">+0.25</text>
+<text x="36" y="253" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#102d41" text-anchor="start">Independent</text>
+<text x="262" y="253" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="700" fill="#426177" text-anchor="start">39.06</text>
+<line x1="262" y1="262" x2="333.02272727272725" y2="262" stroke="#426177" stroke-width="3"/>
+<text x="400" y="253" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="700" fill="#00746d" text-anchor="start">39.06</text>
+<line x1="400" y1="262" x2="471.02272727272725" y2="262" stroke="#00746d" stroke-width="3"/>
+<text x="530" y="253" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="700" fill="#af4924" text-anchor="start">39.06</text>
+<line x1="530" y1="262" x2="601.0227272727273" y2="262" stroke="#af4924" stroke-width="3"/>
+<circle cx="850.0" cy="244" r="6" fill="#102d41"/>
+<line x1="829.9323483358847" y1="258" x2="883.0841508641151" y2="258" stroke="#00746d" stroke-width="3"/>
+<circle cx="856.5082496" cy="258" r="5" fill="#00746d"/>
+<line x1="34" y1="279" x2="1041" y2="279" stroke="#d0dce2" stroke-width="1"/>
+<text x="36" y="305" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#102d41" text-anchor="start">Shared at source</text>
+<text x="262" y="305" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="700" fill="#426177" text-anchor="start">53.12</text>
+<line x1="262" y1="314" x2="358.590909090909" y2="314" stroke="#426177" stroke-width="3"/>
+<text x="400" y="305" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="700" fill="#00746d" text-anchor="start">53.12</text>
+<line x1="400" y1="314" x2="496.590909090909" y2="314" stroke="#00746d" stroke-width="3"/>
+<text x="530" y="305" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="700" fill="#af4924" text-anchor="start">39.06</text>
+<line x1="530" y1="314" x2="601.0227272727273" y2="314" stroke="#af4924" stroke-width="3"/>
+<circle cx="967.45" cy="296" r="6" fill="#102d41"/>
+<line x1="932.9087022299841" y1="310" x2="989.1468497700158" y2="310" stroke="#00746d" stroke-width="3"/>
+<circle cx="961.027776" cy="310" r="5" fill="#00746d"/>
+<line x1="34" y1="331" x2="1041" y2="331" stroke="#d0dce2" stroke-width="1"/>
+<text x="36" y="357" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#102d41" text-anchor="start">Shared at bank</text>
+<text x="262" y="357" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="700" fill="#426177" text-anchor="start">53.12</text>
+<line x1="262" y1="366" x2="358.590909090909" y2="366" stroke="#426177" stroke-width="3"/>
+<text x="400" y="357" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="700" fill="#00746d" text-anchor="start">39.06</text>
+<line x1="400" y1="366" x2="471.0227272727272" y2="366" stroke="#00746d" stroke-width="3"/>
+<text x="530" y="357" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="700" fill="#af4924" text-anchor="start">53.12</text>
+<line x1="530" y1="366" x2="626.590909090909" y2="366" stroke="#af4924" stroke-width="3"/>
+<circle cx="732.55" cy="348" r="6" fill="#102d41"/>
+<line x1="715.1835694299841" y1="362" x2="771.4217169700158" y2="362" stroke="#00746d" stroke-width="3"/>
+<circle cx="743.3026432" cy="362" r="5" fill="#00746d"/>
+<line x1="34" y1="383" x2="1041" y2="383" stroke="#d0dce2" stroke-width="1"/>
+<text x="36" y="409" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#102d41" text-anchor="start">Mixture</text>
+<text x="262" y="409" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="700" fill="#426177" text-anchor="start">49.61</text>
+<line x1="262" y1="418" x2="352.19886363636357" y2="418" stroke="#426177" stroke-width="3"/>
+<text x="400" y="409" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="700" fill="#00746d" text-anchor="start">42.58</text>
+<line x1="400" y1="418" x2="477.41477272727263" y2="418" stroke="#00746d" stroke-width="3"/>
+<text x="530" y="409" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="700" fill="#af4924" text-anchor="start">46.09</text>
+<line x1="530" y1="418" x2="613.8068181818181" y2="418" stroke="#af4924" stroke-width="3"/>
+<circle cx="820.6375" cy="400" r="6" fill="#102d41"/>
+<line x1="792.240458183723" y1="414" x2="847.723138616277" y2="414" stroke="#00746d" stroke-width="3"/>
+<circle cx="819.9817984" cy="414" r="5" fill="#00746d"/>
+<line x1="34" y1="435" x2="1041" y2="435" stroke="#d0dce2" stroke-width="1"/>
+<text x="36" y="461" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#102d41" text-anchor="start">Bank reads tag</text>
+<text x="262" y="461" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="700" fill="#426177" text-anchor="start">53.12</text>
+<line x1="262" y1="470" x2="358.590909090909" y2="470" stroke="#426177" stroke-width="3"/>
+<text x="400" y="461" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="700" fill="#00746d" text-anchor="start">53.12</text>
+<line x1="400" y1="470" x2="496.590909090909" y2="470" stroke="#00746d" stroke-width="3"/>
+<text x="530" y="461" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="700" fill="#af4924" text-anchor="start">39.06</text>
+<line x1="530" y1="470" x2="601.0227272727273" y2="470" stroke="#af4924" stroke-width="3"/>
+<circle cx="967.45" cy="452" r="6" fill="#102d41"/>
+<line x1="950.6724782299841" y1="466" x2="1006.9106257700158" y2="466" stroke="#00746d" stroke-width="3"/>
+<circle cx="978.791552" cy="466" r="5" fill="#00746d"/>
+<line x1="36" y1="499" x2="1040" y2="499" stroke="#102d41" stroke-width="1"/>
+<circle cx="45" cy="530" r="6" fill="#102d41"/>
+<text x="63" y="536" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#102d41" text-anchor="start">Model prediction</text>
+<line x1="237" y1="530" x2="277" y2="530" stroke="#00746d" stroke-width="3"/>
+<circle cx="257" cy="530" r="5" fill="#00746d"/>
+<text x="290" y="536" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#102d41" text-anchor="start">Sample estimate ± 2 standard errors, 64 million blocks per case</text>
+<text x="36" y="581" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400" fill="#426177" text-anchor="start">Contrast = score covariance by source minus covariance by detector bank. Every reported label is correct.</text>
+</svg>

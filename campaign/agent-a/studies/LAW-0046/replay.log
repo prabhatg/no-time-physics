@@ -1,0 +1,81 @@
+predict.py: OK
+protocol.md: OK
+forecast.csv: OK
+Crossing.lean: OK
+FORMAL.md: OK
+FROZEN.sha256: OK
+HISTORY.md: OK
+README.md: OK
+admissions.csv: OK
+aliases.csv: OK
+apparatus.py: OK
+audit.py: OK
+blocks.csv: OK
+clean44.csv: OK
+contrasts.csv: OK
+controls.csv: OK
+covariance.csv: OK
+crossing.svg: OK
+environment.txt: OK
+figure.py: OK
+forecast.csv: OK
+history.bundle: OK
+ledger.csv: OK
+local.csv: OK
+pairs.csv: OK
+physics.py: OK
+predict.py: OK
+protocol.md: OK
+replay.sh: OK
+score.py: OK
+scores.csv: OK
+spin_ops.py: OK
+support.expected: OK
+support.smt2: OK
+Python 3.12.16
+NumPy 2.3.5
+predict.py: OK
+protocol.md: OK
+forecast.csv: OK
+Local admission 0.3125000000. 1620 body pairs, 80 control pairs and 3685 block categories.
+Total crossed draws 321000000
+320 population checks. 0 failed. 12 full pair aliases verified.
+Maximum abs z 3.3605. Warnings 0.
+All local outcomes, control pairs and crossed block probabilities agree.
+Exact audit passed 20 pair distributions and 1620 positive issued masses.
+Both marginals, rejection, score covariance and joint recovery agree.
+Exact shared-left calculation verified all 15 contrast means and variances.
+Lean (version 4.14.0, x86_64-unknown-linux-gnu, commit 410fab728470, Release)
+Z3 version 4.13.3 - 64 bit
+Crossing.lean: OK
+FORMAL.md: OK
+FROZEN.sha256: OK
+HISTORY.md: OK
+README.md: OK
+admissions.csv: OK
+aliases.csv: OK
+apparatus.py: OK
+audit.py: OK
+blocks.csv: OK
+clean44.csv: OK
+contrasts.csv: OK
+controls.csv: OK
+covariance.csv: OK
+crossing.svg: OK
+environment.txt: OK
+figure.py: OK
+forecast.csv: OK
+history.bundle: OK
+ledger.csv: OK
+local.csv: OK
+pairs.csv: OK
+physics.py: OK
+predict.py: OK
+protocol.md: OK
+replay.sh: OK
+score.py: OK
+scores.csv: OK
+spin_ops.py: OK
+support.expected: OK
+support.smt2: OK
+LAW-0046 clean replay passed
