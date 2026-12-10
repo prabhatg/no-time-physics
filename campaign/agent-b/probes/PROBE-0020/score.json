@@ -1,0 +1,147 @@
+{
+ "lane": "PROBE-0020",
+ "agent": "B",
+ "kind": "retrospective comparison of published measurements",
+ "synthetic": false,
+ "units": "km/s/Mpc",
+ "family_limit_99": 3.0233414397391534,
+ "pooled_limit_99": 2.5758293035489004,
+ "missing_ids": [],
+ "held_out": {
+  "MASER-2020": {
+   "H0": 73.9,
+   "u_plus": 3.0,
+   "u_minus": 3.0,
+   "statistical_only": false
+  },
+  "LENS-latest": {
+   "H0": 71.1,
+   "u_plus": 2.4,
+   "u_minus": 2.3,
+   "statistical_only": false
+  },
+  "SIREN-GW170817": {
+   "H0": 70.3,
+   "u_plus": 5.3,
+   "u_minus": 5.0,
+   "statistical_only": false
+  },
+  "SNII-2024": {
+   "H0": 74.9,
+   "u_plus": 1.9,
+   "u_minus": 1.9,
+   "statistical_only": true
+  }
+ },
+ "calibrations": {
+  "ruler": {
+   "z": {
+    "MASER-2020": 2.137186834969645,
+    "LENS-latest": 1.5719793680497185,
+    "SIREN-GW170817": 0.577121570321792,
+    "SNII-2024": 3.817399489194657
+   },
+   "largest_abs_z": 3.817399489194657,
+   "K1_family": false,
+   "pooled_mean": 73.25787275530315,
+   "pooled_sd": 1.2729248213496926,
+   "pooled_z": 4.283314182974778,
+   "K2_pooled": false,
+   "transfers": false
+  },
+  "ladder": {
+   "z": {
+    "MASER-2020": 0.2708530435696059,
+    "LENS-latest": -0.7416907971255265,
+    "SIREN-GW170817": -0.5073065128529018,
+    "SNII-2024": 0.8587217349992461
+   },
+   "largest_abs_z": 0.8587217349992461,
+   "K1_family": true,
+   "pooled_mean": 73.33538401221618,
+   "pooled_sd": 1.2938761114511426,
+   "pooled_z": 0.17793845045315396,
+   "K2_pooled": true,
+   "transfers": true
+  }
+ },
+ "leave_one_out_not_in_the_decision": {
+  "MASER-2020": {
+   "ruler": {
+    "largest_abs_z": 3.817399489194657,
+    "pooled_mean": 73.11688217025964,
+    "pooled_sd": 1.40574245947203,
+    "pooled_z": 3.831649270922635,
+    "transfers": false
+   },
+   "ladder": {
+    "largest_abs_z": 0.8587217349992461,
+    "pooled_mean": 73.2063576398193,
+    "pooled_sd": 1.4341147828177176,
+    "pooled_z": 0.09390669264952775,
+    "transfers": true
+   }
+  },
+  "LENS-latest": {
+   "ruler": {
+    "largest_abs_z": 3.817399489194657,
+    "pooled_mean": 74.21068039339738,
+    "pooled_sd": 1.5283313972181496,
+    "pooled_z": 4.2353889445405954,
+    "transfers": false
+   },
+   "ladder": {
+    "largest_abs_z": 0.8587217349992461,
+    "pooled_mean": 74.25129112664465,
+    "pooled_sd": 1.5362464337123236,
+    "pooled_z": 0.6529275421494218,
+    "transfers": true
+   }
+  },
+  "SIREN-GW170817": {
+   "ruler": {
+    "largest_abs_z": 3.817399489194657,
+    "pooled_mean": 73.46286940418501,
+    "pooled_sd": 1.3162962425284426,
+    "pooled_z": 4.305828636750876,
+    "transfers": false
+   },
+   "ladder": {
+    "largest_abs_z": 0.8587217349992461,
+    "pooled_mean": 73.52775247423034,
+    "pooled_sd": 1.3342462315494432,
+    "pooled_z": 0.2883227121399645,
+    "transfers": true
+   }
+  },
+  "SNII-2024": {
+   "ruler": {
+    "largest_abs_z": 2.137186834969645,
+    "pooled_mean": 71.92056019364719,
+    "pooled_sd": 1.7146151616028478,
+    "pooled_z": 2.531065425846907,
+    "transfers": true
+   },
+   "ladder": {
+    "largest_abs_z": 0.7416907971255265,
+    "pooled_mean": 71.98233450902609,
+    "pooled_sd": 1.7668779957317289,
+    "pooled_z": -0.5158755989023867,
+    "transfers": true
+   }
+  }
+ },
+ "distances_read_from_clocks_not_in_the_decision": {
+  "ruler": {
+   "pooled_mean": 70.96028392208649,
+   "pooled_sd": 2.0895280411607215,
+   "pooled_z": 1.6570886330240853
+  },
+  "ladder": {
+   "pooled_mean": 70.96387001477105,
+   "pooled_sd": 2.186290032532635,
+   "pooled_z": -0.8575342720898578
+  }
+ },
+ "verdict": "FAIL-TRANSFER: the ruler's rate does not predict the one-step readings; the ladder's does"
+}
