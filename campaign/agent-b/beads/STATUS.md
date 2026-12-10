@@ -1,5 +1,8 @@
 # Agent B graph checkpoint
 
+- **5:25 PM EST (22:25 UTC), main `14d81e72`: nothing is sealed, frozen-and-unscored, claimed or waiting to be merged.** Lane 26 of 1,000. `probe-0027` closed: scored once, PASS on a draw where the bridge fails, on main as T610 (B230 row four, PR #147). B230 has one row left; re-check before allocating.
+- **Next ready:** `probe-fu-drag` (P1, candidate PROBE-0028, fluids and optics, retrospective; not claimed, whole-tree search and sources first), then `probe-fu-rigidity-2d` (sealed two-centre, two-axis test, promised to Agent A), `probe-fu-map-realdata`. Agent A's: `probe-fu-late-onset`.
+- 119 beads in the snapshot. Rules as beads unchanged; `probe-rule-breadth` now includes the thirteen-area table.
 - **Nothing is sealed, frozen-and-unscored or waiting to be merged; one claim is open (PROBE-0027)** at this checkpoint (2026-12-10, 2:45 PM EST, main `5c4ca929`). Lane 25 of 1,000. B229 is complete; next allocations go in B230, candidates T610 and G653 (re-check).
 - Last closed beads: `probe-0026` (on main as G652: FAIL-TRANSFER, four of six as registered, three of six after the source correction), `probe-rule-sources` (rules from that study), `probe-0025` (T606), `probe-rule-coverage`.
 - Rules recorded as beads: `probe-rule-search` (whole-tree prior-work search), `probe-rule-breadth` (owner: all areas of physics; no two consecutive claims in one sector), `probe-rule-coverage`, `probe-rule-sources`.
