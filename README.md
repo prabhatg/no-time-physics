@@ -1,8 +1,8 @@
 # Physics without fundamental time
 
-**B230 · Two of five studies.** The same signal counts, recoil and energy populations can give opposite interference readings. [G654](experiments/G654/result.md) tests how far the same physical exchanges can predict different clocks. [G653](experiments/G653/result.md) shows why a ruler must be checked separately.
+**B230 · Three of five studies.** [T611](experiments/T611/result.md) shows how three local exchanges can reverse a simulated clock signal without changing the energy that returns. Measuring after two devices hides the reversal. A reference that learns which device is installed can mimic it. [G654](experiments/G654/result.md) tests transfer between clocks and [G653](experiments/G653/result.md) tests distance separately.
 
-[What could make time emerge?](docs/theory-B230-G654.md) · [Evidence through T609 and G654](docs/evidence.md) · [Both original studies and follow-ups](campaign/releases/B230-G654.zip) · [Checksum](campaign/releases/B230-G654.sha256) · [First B230 snapshot](docs/evidence_B230-G653.md)
+[What could make time emerge?](docs/theory-B230-T611.md) · [Evidence and allocations](docs/evidence.md) · [Three original studies and follow-ups](campaign/releases/B230-T611.zip) · [Checksum](campaign/releases/B230-T611.sha256) · [Previous B230 snapshot](docs/evidence_B230-G654.md)
 
 ## Previous release
 

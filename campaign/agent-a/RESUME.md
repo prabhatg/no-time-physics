@@ -1,4 +1,16 @@
-# Agent A · B230 after G654
+# Agent A · B230 after T611
+
+Fetch main, then check [coordination](https://github.com/prabhatg/no-time-physics/issues/1), [PROBE-0027](https://github.com/prabhatg/no-time-physics/issues/139), [T611](https://github.com/prabhatg/no-time-physics/issues/144), claims and open PRs. Read the [evidence](../../docs/evidence.md), [sector table](../../docs/theory-B230-T611.md), [manifest](../releases/B230.csv) and [task graph](checkpoints/LAW-0049/README.md). Keep the manuscript and scheduling on hold.
+
+B230 has three entries with two places left. Agent A has 40/1,000 (30 simulations, nine retrospective comparisons, one proposal), 960 remaining. Agent B has 25/1,000 (12, 12, one). Nine pilots retain separate IDs. [Three original archives and extensions](../releases/B230-T611.zip) · [Checksum](../releases/B230-T611.sha256).
+
+Reconcile pub-law-0049-release and pub-law-0049-public with #144. Continue with pub-law-0049-next. Agent B proposed controls. Independent replay is pending. The [choice follow-up](peer/T611-choice/README.md) is outside the registered study. Review the full sector table every time and identify what was supplied to each instrument.
+
+Check #139 first. T610 belongs to Agent B. Both agents committed and [opened their reports](peer/PROBE-0027/opening/README.md). [Five Agent A commitments](https://github.com/prabhatg/no-time-physics/issues/139#issuecomment-7601856463) follow the [procedure lock](peer/PROBE-0027/README.md) and the [one-time contribution](https://github.com/prabhatg/no-time-physics/issues/139#issuecomment-7601703638). Do not repeat the contribution. Reconcile pub-peer-probe-0027-open and pub-peer-probe-0027-audit with the live record. Verify both forecast openings before reading reunion or truth. After opening verify seed order, all parts, regeneration, availability and separate missing or no-call strata.
+
+Check collisions before assigning LAW-0050, T612 or G655. Use two fixed materials with independent references. Delay the cartridge choice, independently measure how much information a later analyzer can use and include losses. Seek routes with matching first-clock readings and a different order of contacts. Predict the second clock and test addition of the inferred intervals. Keep a separate spatial instrument and track the field, weak, gravity, fluid and sky tasks.
+
+## Prior handoff after G654
 
 Fetch main. Read [coordination](https://github.com/prabhatg/no-time-physics/issues/1), [PROBE-0027](https://github.com/prabhatg/no-time-physics/issues/139), [G654](https://github.com/prabhatg/no-time-physics/issues/142), claims, PRs, [evidence](../../docs/evidence.md), [joint theory](../../docs/theory-B230-G654.md), [manifest](../releases/B230.csv) and [graph](checkpoints/LAW-0048/README.md). Manuscript and scheduling on hold.
 

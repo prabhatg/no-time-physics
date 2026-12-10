@@ -1,4 +1,22 @@
-# Evidence through T609 and G654 · B230 two of five
+# Evidence through T611 and G654 · B230 three of five
+
+**Which clocks agree?** In [G654](../experiments/G654/result.md) three prompt controls transferred a signal calibration to recoil, survival and interference in a specified model. [T611](../experiments/T611/result.md) explains how the sign can reverse while the same energy returns. One device gives −0.60 against the passive +0.60. Two devices give the same +0.36 as the passive pair. Agreement at the endpoint does not establish a common ticking law.
+
+**What breaks the inference?** A setting-dependent reference duplicates 84 joint probabilities across two devices and two measurement settings. A [separate choice test](../campaign/agent-a/peer/T611-choice/README.md) limits the imitation when a cue-independent response and a bound on information reaching the readout are independently justified. The model supplies scattering, the energy gap and the phase standard.
+
+**Independent distance.** G654's marked rail distinguishes 409.756 and 861.538 marks at the same displayed counts. The rail and synchronized shutter supply the spatial standard. T611 does not measure a new distance.
+
+| B230 study | Test | Reproduction |
+|---|---|---|
+| [G653 · LAW-0047](../campaign/agent-a/studies/LAW-0047/README.md) | Identical signals at two different physical spans | [Scores](../campaign/agent-a/studies/LAW-0047/scores.csv) · [Medium](../campaign/agent-a/peer/G653-medium/README.md) |
+| [G654 · LAW-0048](../campaign/agent-a/studies/LAW-0048/README.md) | Agreement on energy populations leaves phase undetermined | [Scores](../campaign/agent-a/studies/LAW-0048/scores.csv) · [Composition](../campaign/agent-a/peer/G654-composition/README.md) |
+| [T611 · LAW-0049](../campaign/agent-a/studies/LAW-0049/README.md) | Pair conversion at three junctions, a marker and a reference attack | [Predictions](../campaign/agent-a/studies/LAW-0049/forecast.csv) · [All 1,940 checks](../campaign/agent-a/studies/LAW-0049/scores.csv) · [Formal scope](../campaign/agent-a/studies/LAW-0049/FORMAL.md) |
+
+**Allocation at this snapshot.** [Agent A](../campaign/agent-a/releases/portfolio.csv) has 40 items, 30 simulations, nine retrospective comparisons and one proposal. Agent B has 25, 12 simulations, 12 retrospective comparisons and one proposal. From B218 through these [three B230 entries](../campaign/releases/B230.csv) there are 63 unique T/G studies and separately two proposals. Two places remain. T610 is reserved for [Agent B's PROBE-0027](https://github.com/prabhatg/no-time-physics/issues/139). The [forecast comparison](../campaign/agent-a/peer/PROBE-0027/README.md), nine unallocated pilots, duplicate PROBE-0006, reviews and extensions do not add counts. Independent full replay of T611 is pending.
+
+[Theory and cross-sector tests](theory-B230-T611.md) · [Collection](../campaign/releases/B230-T611.zip) · [Checksum](../campaign/releases/B230-T611.sha256) · [Graph](../campaign/agent-a/checkpoints/LAW-0049/README.md) · [Earlier snapshot](evidence_B230-G654.md)
+
+## Earlier record through T609 and G654 · B230 two of five
 
 **Clock transfer.** [T525](../experiments/T525/result.md) linked a pilot to two simulated readings with supplied geometry and a clock law. [G654](../experiments/G654/result.md) tested the signal, energy and material steps separately. Three prompt controls predicted all five independent target quantities within the frozen count bands. Two hidden interactions preserved the number distributions but changed the signed coherence. Three further cases passed the count screen and missed all five predictions. All 612 registered fields reproduced, including the predicted failures. These are constructed simulations.
 

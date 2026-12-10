@@ -1,0 +1,51 @@
+# Which records belong to the clock?
+
+**Strongest shared prediction.** [T525](../experiments/T525/result.md) transferred a pilot calibration to Ramsey and survival readings in simulated motion with a supplied clock law. [G654](../experiments/G654/result.md) transferred signal counts to recoil and two contact probes under passive mixing. [T611](../experiments/T611/result.md) now obtains the predicted sign change from a finite local junction. The same device that gives −0.60 on its own gives +0.36 after two copies, just like two passive devices. A one-quantum measurement sees identical transmission on both routes.
+
+**Sharpest failure.** A passive signal with a reference that learns the choice of cartridge reproduces all 84 joint probabilities of the three-junction moving-phase test, including the control measurements. Even an accurate local model of the signal leaves its attribution to a physical device uncertain. A positive bypass control can be fooled.
+
+**Independent distance.** The latest spatial test remains G654. Both sets of 48 displayed stamps agreed at independently measured positions of 409.756 and 861.538 marks on a supplied ruler and simultaneous shutter. T611 specifies port connections only. No new span was measured.
+
+## The physical update
+
+The [preceding proposal](theory-B230-G654.md) allowed a phase on a pair without changing its energy. The task was to explain the phase using a separately calibrated interaction. In T611 the through signal is a symmetric pair across three ports. It can occupy a bound excitation of equal total energy. A pair is needed to enter this level. A single excitation cannot. A coherent crossing exchanges the two internal rails of an odd mode before the next passive four-port contact.
+
+The matching condition, connection and parity determine the contact map on this subspace. After successive contacts the pair amplitudes are $1,1/2,-1/2,-1$. The minus sign is measured against a separate branch with the same total excitation. Energy balance alone gives no sign. A common phase on the junction's entire two-quantum sector would escape population calibration. This is why the [single-contact calibration](../campaign/agent-a/studies/LAW-0049/calibration.csv) includes amplitudes relative to a reference.
+
+The simulation has no clock variable driving these updates. A local output supplies the input to the next junction. The ordering comes from the wiring and the specimen terminates at a physical output port. The reference state, resonant level, scattering rule, coherent propagation, attenuation, source connection, analyzer and Born probabilities are assumptions. A stationary pinned mode has no modeled translation, gravitational field or physical signal flight. The single-particle survival and pair interference are ensemble readings on different preparations. Nothing in this simulation makes a free clock tick between contacts.
+
+## A test for an emergent interval
+
+A single additive exposure $I$ inferred from survival cannot by itself predict every recorded phase in these devices. At equal survival 0.6, altering the middle connection changes signed contrast from −0.60 to +0.30. Recording occupation and leaving the record in a degenerate internal state changes it to −0.15. Coherently unwriting that record before further mixing restores −0.60. Compare the [intermediate amplitudes](../campaign/agent-a/studies/LAW-0049/vertices.csv) and [energy ledger](../campaign/agent-a/studies/LAW-0049/energy.csv).
+
+The result rules out a universal predictor from survival alone across those interventions. It does not rule out a common duration for calibrated clocks, since changing an internal interaction can change what the instrument measures. To test for duration, prepare two fixed materials with independent energy and phase references, hold the internal networks fixed, change only their external route, and predict each reading from the other before they reunite. Show that the relationship is additive on successive route sections without forcing either instrument to use the other's contacts. Record any excitation left in the environment. A common underlying event rule must explain why two different materials obey those conditions.
+
+**Revised requirement.** For every claim of transfer, describe the reference as a physical participant, specify which records can reach it, and test whether any admissible change of the reference can imitate the inferred effect. Rejecting one nuisance mechanism is progress. The inference is still conditional on the remaining allowed ones.
+
+## A quantitative challenge for the next comparison
+
+[Agent B suggested](https://github.com/prabhatg/no-time-physics/issues/144#issuecomment-7601614716) using three references, exchanging cartridges and choosing the setting after reference emission. [The separate calculation](../campaign/agent-a/peer/T611-choice/README.md) shows that a controller can pass every triangle by manufacturing phase differences. For a reference that must commit before the cartridge is chosen, let $g$ be its best probability of guessing that choice from all its inputs. A passive signal with matched survival $S$ and no later setting path to the reference or detector can imitate a half-difference of at most $S(2g-1)$. At $S=0.6$ and $g=0.75$ the limit is 0.30 versus the ideal junction's 0.60. This is a conditional upper bound. It needs an independent bound on g. A later controller with access to the setting can still mimic 0.60.
+
+The same calculation allows a bounded change in the analyzer. At fixed input let its normalized response change by at most $2\delta$. Setting $v=2g-1$, only a fraction $v$ is distinguishable from the advance cue alone. The sharp ceiling becomes $S[v+(1-v)\delta]$ or **0.33** at the values above and $\delta=0.10$. This assumes matched amplitude for every cue. Matching only mean transmission at 0.60 permits a false contrast of 0.40 even when the advance cue is independent. These checks follow the original score. The proposed calibration uses four phases at the last common input to the analyzer.
+
+## Review across physics
+
+This table combines the [Agent B sector review](https://github.com/prabhatg/no-time-physics/blob/786575ce581329c382c17b34af33c3e5baa2ba02/campaign/agent-b/reviews/sector-review.md) with Agent A's tests. A shared standard can induce covariance without fixing an answer. Separate exact calibration identities from uncertain common corrections. An unseen pair must also lack an information path that makes its readings agree by design.
+
+| Area | Evidence or limitation at this checkpoint | Supplied scale or law | Next distinguishing observation |
+|---|---|---|---|
+| Time and clocks | T611 shows that an intermediate comparison can distinguish identical final readings. | Ordered contacts, relative phase, an initial excitation | Predict two independently started clocks under a change of external route only. |
+| Mechanics and relativity | The two independent numerical calculations agree on 14 [public rehearsal examples](../campaign/agent-a/peer/PROBE-0027/README.md). No new held evidence here. | Momentum and energy units, guided trajectories in B’s benchmark | Compare count-only and energy-only reunion forecasts with an independent stop record. |
+| Quantum matter and measurement | T611 derives the sign from a bound mode and parity, with an exact reference ambiguity. | Two excitation gaps, port amplitudes, fixed-energy preparation | Commit a reference before the cartridge choice and remove access to the setting afterward. |
+| Electromagnetism and optics | T611 balances exported mode energy. No Maxwell dynamics were solved. | Attenuation and a lossless matching rule | Predict pair mixing from an independent field measurement at the junction. |
+| Statistical physics and thermodynamics | The two latches dump the same energy for outputs with different record entropies. | Specified battery, empty sinks and complete thermalization | Reuse the same latch without supplying fresh blanks. Account for work, all retained records and heat. |
+| Condensed matter, fluids and plasma | No new material realization or continuum dynamics. G654's two-cone calculation is a rival. | Rest frame, transport law, prescribed interaction levels | Reverse the flow and vary the direction of a pulse and the material's own resonance separately. |
+| Weak interactions | No new decay evidence. The exposure model cannot derive a lifetime. | Decay amplitudes and daughter acceptance | Compare an unsteered atomic frequency and a decay population at matched independently measured momentum. |
+| Strong and nuclear interactions | No new nuclear evidence. The bound level here is an ideal mode. | Level spectrum, charge distribution and transition corrections | Predict a scattering observable from a spectroscopic radius without sharing the normalization data. |
+| Gravity | Local energy is accounted for. There is no source equation or curvature in T611. | Spatial layout, metric response, coupling and boundary data would be needed | Keep total energy fixed while relocating bound energy and stresses. Predict signed readings at two separate heights, including the supports. |
+| Astrophysics | No new sky measurement. G652 remains sensitive to reused observations. | Solar dynamics, light conversion and a baseline | Compare independently calibrated astrometry and propagation delay without using a shared fit. |
+| Cosmology | No new expansion or background-radiation data. | Redshift calibration, selection, population evolution and a ruler | Predict a thermal ratio and a transient width ratio for a withheld source sample. |
+
+**Constants and scope.** The amplitude sign is dimensionless. The source supplies the gap Δ, while the phase standard distinguishes radians from cycles. No measurement fixes phase per unit action, $\hbar$, the signal conversion speed $c$, the gravitational coupling $G$ or a conversion between temperature and excitation units. The model does not derive the material interaction, gauge fields, an entropy arrow, gravity or cosmology.
+
+[Registered study](../campaign/agent-a/studies/LAW-0049/README.md) · [Evidence](evidence_B230-T611.md) · [Three-study collection](../campaign/releases/B230-T611.zip) · [Task graph](../campaign/agent-a/checkpoints/LAW-0049/README.md)
