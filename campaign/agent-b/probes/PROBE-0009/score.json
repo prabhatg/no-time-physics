@@ -1,0 +1,186 @@
+{
+ "lane": "PROBE-0009",
+ "agent": "B",
+ "kind": "simulation score",
+ "labels": [
+  "p_late_late_late",
+  "p_early_late_late",
+  "p_late_early_late",
+  "p_early_early_late",
+  "p_late_early_early",
+  "p_early_early_early",
+  "spin_late_late_late",
+  "spin_early_late_late",
+  "spin_late_early_late",
+  "spin_early_early_late",
+  "spin_late_early_early",
+  "spin_early_early_early"
+ ],
+ "observed": [
+  0.248605,
+  0.10285,
+  0.26429,
+  0.026435,
+  0.16523,
+  0.10109,
+  -0.022255,
+  -0.00203,
+  -0.041695,
+  -0.003645,
+  -0.021985,
+  -0.012815
+ ],
+ "issued": 200000,
+ "models": {
+  "candidate": {
+   "Q": 9.404834268570562,
+   "limit_99": 26.216967305535853,
+   "inside": true,
+   "Q_frequencies": 5.223771811961342,
+   "Q_spin_given_frequencies": 4.1810624566092205,
+   "marginal_z": {
+    "p_late_late_late": 0.3960739491052989,
+    "p_early_late_late": 1.7699895795242335,
+    "p_late_early_late": -0.8633952406622861,
+    "p_early_early_late": 0.7755943375009483,
+    "p_late_early_early": -1.0545776004609053,
+    "p_early_early_early": 0.14552079495770048,
+    "spin_late_late_late": -0.4030216157181063,
+    "spin_early_late_late": -1.203032940749777,
+    "spin_late_early_late": 0.8313418309679732,
+    "spin_early_early_late": -1.1847904011637833,
+    "spin_late_early_early": -0.7281330998515362,
+    "spin_early_early_early": -0.08358503580176299
+   }
+  },
+  "separate_second": {
+   "Q": 13245.563538555507,
+   "limit_99": 26.216967305535853,
+   "inside": false,
+   "Q_frequencies": 13242.456909610783,
+   "Q_spin_given_frequencies": 3.1066289447244344,
+   "marginal_z": {
+    "p_late_late_late": -5.367437616218029,
+    "p_early_late_late": 9.248802624921272,
+    "p_late_early_late": 12.0592301359155,
+    "p_early_early_late": -29.13192889826971,
+    "p_late_early_early": -11.910471621687456,
+    "p_early_early_early": 28.01742610507507,
+    "spin_late_late_late": 0.6350228050621265,
+    "spin_early_late_late": -1.3850925408227868,
+    "spin_late_early_late": -4.931019190634816,
+    "spin_early_early_late": 8.40477841866821,
+    "spin_late_early_early": 2.484948702187214,
+    "spin_early_early_early": -7.201890843339042
+   }
+  },
+  "last_two_records": {
+   "Q": 81.56707944041713,
+   "limit_99": 26.216967305535853,
+   "inside": false,
+   "Q_frequencies": 5.223771811961342,
+   "Q_spin_given_frequencies": 76.34330762845579,
+   "marginal_z": {
+    "p_late_late_late": 0.3960739491052989,
+    "p_early_late_late": 1.7699895795242335,
+    "p_late_early_late": -0.8633952406622861,
+    "p_early_early_late": 0.7755943375009483,
+    "p_late_early_early": -1.0545776004609053,
+    "p_early_early_early": 0.14552079495770048,
+    "spin_late_late_late": -4.47399965414714,
+    "spin_early_late_late": 5.873015757331318,
+    "spin_late_early_late": 0.26777351855068976,
+    "spin_early_early_late": 0.900518492086221,
+    "spin_late_early_early": -0.7325274486526909,
+    "spin_early_early_early": -0.07758662162671544
+   }
+  }
+ },
+ "peers": {
+  "agent-a-forecast.json": {
+   "Q": 7.275687279462385,
+   "limit_99": 26.216967305535853,
+   "inside": true,
+   "Q_frequencies": 3.2627772653295617,
+   "Q_spin_given_frequencies": 4.0129100141328236,
+   "marginal_z": {
+    "p_late_late_late": -0.15878148599435343,
+    "p_early_late_late": 1.279064323750983,
+    "p_late_early_late": -0.8206849405390237,
+    "p_early_early_late": 0.7113724499138532,
+    "p_late_early_early": -0.4795941415756564,
+    "p_early_early_early": 0.37915047078522585,
+    "spin_late_late_late": -0.30068961383033094,
+    "spin_early_late_late": -1.124519094707357,
+    "spin_late_early_late": 0.7740967776352318,
+    "spin_early_early_late": -1.12815352141647,
+    "spin_late_early_early": -0.9110924168710922,
+    "spin_early_early_early": -0.13782388287851008
+   }
+  }
+ },
+ "controls": {
+  "coil_off_x": {
+   "observed": 0.8667666666666667,
+   "forecast": 0.8679333333333333,
+   "z": -0.29688428790316224
+  },
+  "second_harmonic_x": {
+   "observed": 0.8211333333333334,
+   "forecast": 0.8186473264539218,
+   "z": 0.5956713670016577
+  }
+ },
+ "conditional_spin": {
+  "late_late_late": {
+   "observed": -0.08951951891554877,
+   "particles": 49721,
+   "candidate": -0.0876808567755387,
+   "last_two_records": -0.0658058217528252
+  },
+  "early_late_late": {
+   "observed": -0.01973748176956733,
+   "particles": 20570,
+   "candidate": -0.011120343480339651,
+   "last_two_records": -0.06528818945990264
+  },
+  "late_early_late": {
+   "observed": -0.15776230655719095,
+   "particles": 52858,
+   "candidate": -0.1609014838649095,
+   "last_two_records": -0.15794587074717165
+  },
+  "early_early_late": {
+   "observed": -0.1378853792320787,
+   "particles": 5287,
+   "candidate": -0.12431423198947154,
+   "last_two_records": -0.1548834009637494
+  },
+  "late_early_early": {
+   "observed": -0.1330569509169037,
+   "particles": 33046,
+   "candidate": -0.12675122508523043,
+   "last_two_records": -0.12672321574106368
+  },
+  "early_early_early": {
+   "observed": -0.1267682263329706,
+   "particles": 20218,
+   "candidate": -0.12642129054978307,
+   "last_two_records": -0.1264677588693937
+  }
+ },
+ "counts": {
+  "issued": 200000,
+  "all_three_read_in_a_reachable_cell": 181700,
+  "all_three_read_in_an_unreachable_cell": 830,
+  "at_least_one_pointer_missing": 17470,
+  "spin_missing": 3780
+ },
+ "checks": {
+  "K1_candidate_inside": true,
+  "K2_separate_second_return_outside": true,
+  "K3_last_two_records_outside": true,
+  "K4_coil_off_control_inside": true
+ },
+ "verdict": "PASS: three linked records predict the terminal spin; a separately read second return and the last two records alone do not"
+}
