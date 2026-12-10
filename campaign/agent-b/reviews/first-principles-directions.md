@@ -76,4 +76,4 @@ The bridge of the central-rule note belongs to Universality alone, and within it
 3. **Before each design the question is asked from another road:** what would the thermal road, the relational road and the emergent road each expect here, and does the design tell them apart?
 4. **The sector review gains a column** for which of the four facts a row bears on.
 
-**Emergent time:** stated as four facts that need four explanations, of which the lane had been working on part of one. **Emergent distance:** none of the six roads derives a length. Order and number comes closest, by counting.
+**Emergent time:** stated as four facts that need four explanations, of which the lane had been working on part of one. **Emergent distance:** none of the seven roads derives a length. Order and number comes closest, by counting.
