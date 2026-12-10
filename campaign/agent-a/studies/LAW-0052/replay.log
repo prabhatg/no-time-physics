@@ -1,0 +1,90 @@
+protocol.md: OK
+cases.csv: OK
+predict.py: OK
+infer.py: OK
+forecast.csv: OK
+FORMAL.md: OK
+FROZEN.sha256: OK
+HISTORY.md: OK
+Pull.lean: OK
+README.md: OK
+apparatus.py: OK
+audit.py: OK
+cases.csv: OK
+comparison.svg: OK
+environment.txt: OK
+figure.py: OK
+forecast.csv: OK
+infer.py: OK
+predict.py: OK
+protocol.md: OK
+pull.expected: OK
+pull.smt2: OK
+records.csv: OK
+replay.sh: OK
+results.csv: OK
+revisions.csv: OK
+score.py: OK
+scores.csv: OK
+truth.csv: OK
+verify_history.py: OK
+freeze 6 files verified against study tree ab940e4a736a4554d700fe99a1e7c797a676850a
+score 17 files verified against study tree a129f0dfd23ca3e94b839f68576c0411700aa28c
+Python 3.12.16
+protocol.md: OK
+cases.csv: OK
+predict.py: OK
+infer.py: OK
+forecast.csv: OK
+2016 balanced preparations. Prompt and delayed schedules agree.
+Compared 46368 fields. 0 differences.
+follow lost 0 issued 378 remaining models [('F', 252), ('FSD', 126)]
+follow lost 1 issued 42 remaining models [('F', 28), ('FSD', 14)]
+follow lost 2 issued 42 remaining models [('FD', 28), ('FSD', 14)]
+follow lost 3 issued 42 remaining models [('abstain', 42)]
+share lost 0 issued 378 remaining models [('FSD', 126), ('S', 252)]
+share lost 1 issued 42 remaining models [('FSD', 14), ('S', 28)]
+share lost 2 issued 42 remaining models [('FSD', 14), ('S', 28)]
+share lost 3 issued 42 remaining models [('abstain', 42)]
+drag lost 0 issued 378 remaining models [('D', 252), ('FSD', 126)]
+drag lost 1 issued 42 remaining models [('D', 28), ('FSD', 14)]
+drag lost 2 issued 42 remaining models [('FD', 28), ('FSD', 14)]
+drag lost 3 issued 42 remaining models [('abstain', 42)]
+mask lost 0 issued 378 remaining models [('F', 252), ('FSD', 126)]
+mask lost 1 issued 42 remaining models [('F', 28), ('FSD', 14)]
+mask lost 2 issued 42 remaining models [('FD', 28), ('FSD', 14)]
+mask lost 3 issued 42 remaining models [('abstain', 42)]
+complete fitR [('FD', 756), ('FSD', 504), ('S', 252)]
+complete fitL [('D', 252), ('F', 504), ('FSD', 504), ('S', 252)]
+complete fit [('D', 252), ('F', 504), ('FSD', 504), ('S', 252)]
+2400 decimal trims verified. Minimum distance to half-integer 0.00134745492.
+2016 ledgers and 504 matched groups verified. Half-turn at 50, whole-turn at 100 isolated feeds.
+868 correct unique, 280 false unique, 700 ambiguous, 168 absent. All false unique results came from mask.
+Lean (version 4.14.0, x86_64-unknown-linux-gnu, commit 410fab728470, Release)
+Z3 version 4.13.3 - 64 bit
+FORMAL.md: OK
+FROZEN.sha256: OK
+HISTORY.md: OK
+Pull.lean: OK
+README.md: OK
+apparatus.py: OK
+audit.py: OK
+cases.csv: OK
+comparison.svg: OK
+environment.txt: OK
+figure.py: OK
+forecast.csv: OK
+infer.py: OK
+predict.py: OK
+protocol.md: OK
+pull.expected: OK
+pull.smt2: OK
+records.csv: OK
+replay.sh: OK
+results.csv: OK
+revisions.csv: OK
+score.py: OK
+scores.csv: OK
+truth.csv: OK
+verify_history.py: OK
+LAW-0052 clean replay passed

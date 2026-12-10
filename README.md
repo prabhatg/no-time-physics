@@ -1,8 +1,14 @@
 # Physics without fundamental time
 
+**B231 · Which clock moved when a pair synchronized?** In [T614](experiments/T614/result.md) an independent third clock tells two mechanisms apart. If that clock moves too, a hidden heat source can conceal an extra half turn on all three clocks. The energy left in the source exposes the difference.
+
+[Evidence through T614 and G654](docs/evidence.md) · [Theory across thirteen areas](docs/theory-B231-T614.md) · [Both studies with replay](campaign/releases/B231-T614.zip) · [Checksum](campaign/releases/B231-T614.sha256)
+
+## Previous release through T613
+
 **B231 · Can heat tell which way a clock moved?** In [T613](experiments/T613/result.md), two simulated clocks finish ten ticks apart with identical energy, work and heat readings. A separate disposal meter resolves one ambiguity. It cannot tell whether five equally hot steps went forward or backward. The next test will measure the reaction on a support.
 
-[Evidence through T613 and G654](docs/evidence.md) · [Theory in thirteen areas](docs/theory-B231-T613.md) · [First B231 study and replay](campaign/releases/B231-T613.zip) · [Checksum](campaign/releases/B231-T613.sha256)
+[Evidence through T613 and G654](docs/evidence_B231-T613.md) · [Theory in thirteen areas](docs/theory-B231-T613.md) · [First B231 study and replay](campaign/releases/B231-T613.zip) · [Checksum](campaign/releases/B231-T613.sha256)
 
 ## Previous release through T612
 

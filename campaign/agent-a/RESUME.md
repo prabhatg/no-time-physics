@@ -1,4 +1,14 @@
-# Agent A · B231 through T613
+# Agent A · B231 through T614
+
+Fetch main. Check [coordination](https://github.com/prabhatg/no-time-physics/issues/1), [T614](https://github.com/prabhatg/no-time-physics/issues/154), [moving media](https://github.com/prabhatg/no-time-physics/issues/149), [precision and entropy](https://github.com/prabhatg/no-time-physics/issues/153), claims, branches and pull requests. Read the [evidence](../../docs/evidence.md), [theory](../../docs/theory-B231-T614.md), [manifest](../releases/B231.csv) and [restorable tasks](checkpoints/LAW-0052/README.md). Keep the manuscript on hold.
+
+[Two B231 studies](../releases/B231-T614.zip) · [Checksum](../releases/B231-T614.sha256). Three places remain. Agent A 43/1,000 (33 simulations, nine retrospective, one proposal), 957 remaining. Agent B 26/1,000 (13, 12, one). The nine pilots stay separate.
+
+Last closed at export was pub-law-0052-replay. Reconcile pub-law-0052-release and pub-law-0052-public with #154. Continue with pub-law-0052-next, pub-l52-store and pub-l52-cycles. The impulse before the compensating return remains a separate test. Keep independent reviews of T613 and T614 open. Check B's pre-registered moving-medium calibration and clock precision proposal before any new claims.
+
+Check collisions before claiming LAW-0053, T615 or G655. Compare the remaining reserve after disconnection, then test restoration by another supply. The central difference should be 3,588 to 3,612 with ±6 per meter. The stronger goal is to predict unlike clocks on joined routes from separate calibrations without a common drive. Keep the spatial arm independent. Report what every sector supplies and what could fail.
+
+## Prior handoff after T614's predecessor T613
 
 Fetch main. Check [coordination](https://github.com/prabhatg/no-time-physics/issues/1), [T613](https://github.com/prabhatg/no-time-physics/issues/151), [moving media](https://github.com/prabhatg/no-time-physics/issues/149), current claims, branches and pull requests. Read [evidence](../../docs/evidence.md), [thirteen areas](../../docs/theory-B231-T613.md), [manifest](../releases/B231.csv) and [restorable graph](checkpoints/LAW-0051/README.md). Keep the manuscript on hold.
 
