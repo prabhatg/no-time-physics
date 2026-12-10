@@ -1,0 +1,46 @@
+{
+  "forward_serial": {
+    "classes": 404,
+    "prefixes": 34023,
+    "refused_prefixes": 32817,
+    "refusal_marks": 100320,
+    "return_classes": 17,
+    "returns": 924,
+    "signed_fail": 0,
+    "gross_fail": 0,
+    "return_refused": 891
+  },
+  "forward_bypass": {
+    "classes": 16772,
+    "prefixes": 336354417,
+    "refused_prefixes": 331179250,
+    "refusal_marks": 1340851264,
+    "return_classes": 961,
+    "returns": 11143031,
+    "signed_fail": 9085875,
+    "gross_fail": 9085875,
+    "return_refused": 10896656
+  },
+  "reverse_serial": {
+    "classes": 2637,
+    "prefixes": 1465507,
+    "refused_prefixes": 1385090,
+    "refusal_marks": 3764404,
+    "return_classes": 129,
+    "returns": 44757,
+    "signed_fail": 0,
+    "gross_fail": 36344,
+    "return_refused": 43766
+  },
+  "reverse_bypass": {
+    "classes": 84735,
+    "prefixes": 16636205113,
+    "refused_prefixes": 16213736030,
+    "refusal_marks": 57552252524,
+    "return_classes": 4921,
+    "returns": 848727135,
+    "signed_fail": 716077488,
+    "gross_fail": 766732658,
+    "return_refused": 827349882
+  }
+}

@@ -1,0 +1,66 @@
+audit.py: OK
+cycles.py: OK
+device.py: OK
+figure.py: OK
+solver.py: OK
+sweep.py: OK
+witness.py: OK
+Balance.lean: OK
+cycles.csv: OK
+depth.csv: OK
+distribution.csv: OK
+ledger.csv: OK
+return.svg: OK
+README.md: OK
+protocol.md: OK
+totals.json: OK
+witnesses.json: OK
+limits.smt2: OK
+replay.sh: OK
+CLASS_SHA256: OK
+Python 3.12.16
+forward_serial {'classes': 404, 'prefixes': 34023, 'refused_prefixes': 32817, 'refusal_marks': 100320, 'return_classes': 17, 'returns': 924, 'signed_fail': 0, 'gross_fail': 0, 'return_refused': 891} {}
+forward_bypass {'classes': 16772, 'prefixes': 336354417, 'refused_prefixes': 331179250, 'refusal_marks': 1340851264, 'return_classes': 961, 'returns': 11143031, 'signed_fail': 9085875, 'gross_fail': 9085875, 'return_refused': 10896656} {'extreme-4': 'B+S-S-B+S-S-'}
+reverse_serial {'classes': 2637, 'prefixes': 1465507, 'refused_prefixes': 1385090, 'refusal_marks': 3764404, 'return_classes': 129, 'returns': 44757, 'signed_fail': 0, 'gross_fail': 36344, 'return_refused': 43766} {'gross': 'A+A+B+B-B+R+R+'}
+reverse_bypass {'classes': 84735, 'prefixes': 16636205113, 'refused_prefixes': 16213736030, 'refusal_marks': 57552252524, 'return_classes': 4921, 'returns': 848727135, 'signed_fail': 716077488, 'gross_fail': 766732658, 'return_refused': 827349882} {'extreme4': 'S+S+B-S+S+B-', 'extreme-4': 'B+S-S-B+S-S-', 'signed': ['A+S+S+B-S+R+', 'A+B+S-S+S-R+'], 'nonnegative': ['A+B+B-S+S+S-R+', 'A+B+S-S-B+S-R+'], 'gross': 'A+A+B+B-B+R+R+', 'registered': ['A+A+B+B-S+S+R+R+', 'A+A+B+S-S-B+R+R+'], 'positive': ['A+A+B+B-B+S-S+S-S+R+R+', 'A+A+B+S-S-B+S-S-B+R+R+']}
+classes/forward_bypass.csv: OK
+classes/forward_serial.csv: OK
+classes/reverse_bypass.csv: OK
+classes/reverse_serial.csv: OK
+forward_serial inverse recurrence and multinomial totals verified 404
+forward_bypass inverse recurrence and multinomial totals verified 16772
+reverse_serial inverse recurrence and multinomial totals verified 2637
+reverse_bypass inverse recurrence and multinomial totals verified 84735
+signed_min length 6 [(([1, 1, 1, 3], 1, (1, 2)), -2), (([1, 1, 1, 3], 1, (1, 2)), 2)]
+positive_min length 11 [(([2, 3, 2, 4], 2, (2, 6)), 2), (([2, 3, 2, 4], 2, (2, 6)), 6)]
+nonnegative_min length 7 [(([1, 2, 1, 3], 1, (1, 4)), 0), (([1, 2, 1, 3], 1, (1, 4)), 4)]
+registered A B S dark quadrature 2 0 2 0.13049554139 0.673695643647
+registered A B S dark quadrature 2 4 -2 0.13049554139 -0.673695643647
+registered length 8 [(([2, 2, 2, 2], 2, (2, 4)), 0), (([2, 2, 2, 2], 2, (2, 4)), 4)]
+hand_six length 6 [(([1, 1, 1, 3], 1, (1, 2)), -2), (([1, 1, 1, 3], 1, (1, 2)), 2)]
+projected graph, bypass / gross / vertices / directed edges / k: 0 0 19 74 any
+projected graph, bypass / gross / vertices / directed edges / k: 0 1 19 74 none
+projected graph, bypass / gross / vertices / directed edges / k: 1 0 19 102 1
+projected graph, bypass / gross / vertices / directed edges / k: 1 1 19 102 none
+Z3 4.13.3.0 ['unsat', 'sat', 'unsat', 'sat', 'unsat', 'sat', 'unsat', 'sat']
+Lean (version 4.14.0, x86_64-unknown-linux-gnu, commit 410fab728470, Release)
+audit.py: OK
+cycles.py: OK
+device.py: OK
+figure.py: OK
+solver.py: OK
+sweep.py: OK
+witness.py: OK
+Balance.lean: OK
+cycles.csv: OK
+depth.csv: OK
+distribution.csv: OK
+ledger.csv: OK
+return.svg: OK
+README.md: OK
+protocol.md: OK
+totals.json: OK
+witnesses.json: OK
+limits.smt2: OK
+replay.sh: OK
+CLASS_SHA256: OK
