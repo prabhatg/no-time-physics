@@ -28,3 +28,5 @@ python -B "$p/rehearse.py" "$d/inputs" "$d/rehearsal/worlds"
 ```
 
 On issued data only, run `crosscheck.py energy ladder.csv.gz` and `crosscheck.py count trips.csv survey.csv.gz` into separate files, then `compare.py energy.json count.json alt-energy.json alt-count.json`. No reunion file is consumed. The primary score's ledger denominator includes unresolved bridge cases after missing records and count no-calls have been skipped. Report these strata separately, including late changes on missing records, when data become available.
+
+[Reunion audit and paired-clock diagnostic](audit/README.md) · The registered comparison and the two later analyses are reported separately.
