@@ -1,0 +1,420 @@
+{
+ "lane": "PROBE-0021",
+ "agent": "B",
+ "kind": "simulation score",
+ "labels": [
+  "H01",
+  "H02",
+  "H03",
+  "H04",
+  "H05",
+  "H06",
+  "H07",
+  "H08",
+  "H09",
+  "H10",
+  "H11",
+  "H12",
+  "H13",
+  "H14",
+  "H15",
+  "H16"
+ ],
+ "pairs": {
+  "P1": {
+   "members": [
+    "H02",
+    "H15"
+   ],
+   "kind_read_from_ramsey": "opposite",
+   "ramsey_phase": [
+    0.6068242597475504,
+    -0.6012124302482729
+   ],
+   "magnitude_difference": 0.005611829499277521,
+   "magnitude_difference_se": 0.004081571034252825,
+   "registered": {
+    "dark_fraction": [
+     0.06384919740052071,
+     0.06399383983572896
+    ],
+    "difference": -0.00014464243520824482,
+    "se": 0.0011079992013047874,
+    "z": -0.13054380818859157
+   },
+   "quadrature": {
+    "dark_fraction": [
+     0.5690517002473647,
+     0.44293137798591
+    ],
+    "difference": 0.12612032226145475,
+    "se": 0.0022474556847515395,
+    "z": 56.116933969889416
+   }
+  },
+  "P2": {
+   "members": [
+    "H10",
+    "H16"
+   ],
+   "kind_read_from_ramsey": "same",
+   "ramsey_phase": [
+    0.4396704032610823,
+    0.44185715734788733
+   ],
+   "magnitude_difference": -0.0021867540868050206,
+   "magnitude_difference_se": 0.003979092600996802,
+   "registered": {
+    "dark_fraction": [
+     0.03700319311683111,
+     0.038509265811361
+    ],
+    "difference": -0.0015060726945298891,
+    "se": 0.0008634725685014769,
+    "z": -1.7442044477957415
+   },
+   "quadrature": {
+    "dark_fraction": [
+     0.5648183281886147,
+     0.5621278692563545
+    ],
+    "difference": 0.0026904589322601646,
+    "se": 0.0022466689693384292,
+    "z": 1.1975324219893495
+   }
+  },
+  "P3": {
+   "members": [
+    "H14",
+    "H05"
+   ],
+   "kind_read_from_ramsey": "opposite",
+   "ramsey_phase": [
+    1.565691502694353,
+    -1.5706376805602613
+   ],
+   "magnitude_difference": -0.004946177865908341,
+   "magnitude_difference_se": 0.00500811802384214,
+   "registered": {
+    "dark_fraction": [
+     0.11577153650324382,
+     0.11548443350259015
+    ],
+    "difference": 0.00028710300065366845,
+    "se": 0.001448678460047376,
+    "z": 0.19818269448437809
+   },
+   "quadrature": {
+    "dark_fraction": [
+     0.4632598667350077,
+     0.5497396715856927
+    ],
+    "difference": -0.08647980485068502,
+    "se": 0.002256299075664268,
+    "z": -38.32816570437358
+   }
+  },
+  "P4": {
+   "members": [
+    "H11",
+    "H13"
+   ],
+   "kind_read_from_ramsey": "opposite",
+   "ramsey_phase": [
+    0.43260243393129244,
+    -0.43305962159841543
+   ],
+   "magnitude_difference": -0.0004571876671229935,
+   "magnitude_difference_se": 0.004746007886345914,
+   "registered": {
+    "dark_fraction": [
+     0.03773120364386175,
+     0.037239060000820244
+    ],
+    "difference": 0.0004921436430415094,
+    "se": 0.0008602678834358591,
+    "z": 0.5720818509182474
+   },
+   "quadrature": {
+    "dark_fraction": [
+     0.5643859252716554,
+     0.45235140263603263
+    ],
+    "difference": 0.1120345226356228,
+    "se": 0.0022507779300819774,
+    "z": 49.77591131415719
+   }
+  },
+  "P5": {
+   "members": [
+    "H01",
+    "H03"
+   ],
+   "kind_read_from_ramsey": "same",
+   "ramsey_phase": [
+    0.5260927588684468,
+    0.5299569917211917
+   ],
+   "magnitude_difference": -0.003864232852744953,
+   "magnitude_difference_se": 0.0037510399632560815,
+   "registered": {
+    "dark_fraction": [
+     0.04909240077940724,
+     0.049438156167979
+    ],
+    "difference": -0.00034575538857176125,
+    "se": 0.0009800796889174014,
+    "z": -0.35278293436902414
+   },
+   "quadrature": {
+    "dark_fraction": [
+     0.5601854225850452,
+     0.557660178551295
+    ],
+    "difference": 0.002525244033750207,
+    "se": 0.0022483636079211875,
+    "z": 1.1231475304321528
+   }
+  },
+  "P6": {
+   "members": [
+    "H07",
+    "H09"
+   ],
+   "kind_read_from_ramsey": "opposite",
+   "ramsey_phase": [
+    1.7766854574784543,
+    -1.772584744834325
+   ],
+   "magnitude_difference": 0.004100712644129256,
+   "magnitude_difference_se": 0.005225858434374259,
+   "registered": {
+    "dark_fraction": [
+     0.08572425399170874,
+     0.08696321695120574
+    ],
+    "difference": -0.001238962959496992,
+    "se": 0.0012725464175088418,
+    "z": -0.9736092471364672
+   },
+   "quadrature": {
+    "dark_fraction": [
+     0.4448046951150693,
+     0.5651643336922525
+    ],
+    "difference": -0.12035963857718318,
+    "se": 0.0022481058391855854,
+    "z": -53.538243831431664
+   }
+  },
+  "P7": {
+   "members": [
+    "H08",
+    "H12"
+   ],
+   "kind_read_from_ramsey": "opposite",
+   "ramsey_phase": [
+    0.8513011275008321,
+    -0.8438008434962913
+   ],
+   "magnitude_difference": 0.007500284004540836,
+   "magnitude_difference_se": 0.003993175450474346,
+   "registered": {
+    "dark_fraction": [
+     0.10103041996797898,
+     0.09964733863692282
+    ],
+    "difference": 0.001383081331056163,
+    "se": 0.0013608451653329872,
+    "z": 1.0163399674625988
+   },
+   "quadrature": {
+    "dark_fraction": [
+     0.5611733793160077,
+     0.4519140032002626
+    ],
+    "difference": 0.10925937611574515,
+    "se": 0.002251262587414872,
+    "z": 48.53248871390336
+   }
+  },
+  "P8": {
+   "members": [
+    "H04",
+    "H06"
+   ],
+   "kind_read_from_ramsey": "opposite",
+   "ramsey_phase": [
+    0.34712873150494333,
+    -0.3485163870562481
+   ],
+   "magnitude_difference": -0.0013876555513047673,
+   "magnitude_difference_se": 0.0046891419549201984,
+   "registered": {
+    "dark_fraction": [
+     0.024808729719196766,
+     0.025860476571639677
+    ],
+    "difference": -0.0010517468524429106,
+    "se": 0.0007117867752791334,
+    "z": -1.4776150512637145
+   },
+   "quadrature": {
+    "dark_fraction": [
+     0.5508706761207967,
+     0.4559784225045893
+    ],
+    "difference": 0.09489225361620734,
+    "se": 0.002254501370705009,
+    "z": 42.090129041054176
+   }
+  }
+ },
+ "typing_reliable": true,
+ "opposite_pairs": [
+  "P1",
+  "P3",
+  "P4",
+  "P6",
+  "P7",
+  "P8"
+ ],
+ "same_pairs": [
+  "P2",
+  "P5"
+ ],
+ "forecasts": {
+  "B:candidate": {
+   "registered": {
+    "chi2": 30.15360239145683,
+    "limit": 53.48577183623535,
+    "inside": true,
+    "max_combined_se": 0.0014234727462791397,
+    "max_abs_residual": 0.001974521601837427
+   },
+   "quadrature": {
+    "chi2": 20.187737133412078,
+    "limit": 31.999926908815176,
+    "inside": true,
+    "max_combined_se": 0.0022045423433209154,
+    "max_abs_residual": 0.00731490423976322
+   }
+  },
+  "B:R1_contact_only": {
+   "registered": {
+    "chi2": 76781.40397217352,
+    "limit": 53.48577183623535,
+    "inside": false,
+    "max_combined_se": 0.0011189773620776651,
+    "max_abs_residual": 0.11258479665611151
+   },
+   "quadrature": {
+    "chi2": 9813.847968417074,
+    "limit": 31.999926908815176,
+    "inside": false,
+    "max_combined_se": 0.002256049122975742,
+    "max_abs_residual": 0.06413807598409127
+   }
+  },
+  "B:R2_real_part_dephasing": {
+   "registered": {
+    "chi2": 5953.781774344484,
+    "limit": 53.48577183623535,
+    "inside": false,
+    "max_combined_se": 0.0011325251554655544,
+    "max_abs_residual": 0.04865440183888492
+   },
+   "quadrature": {
+    "chi2": 10758.060149273393,
+    "limit": 31.999926908815176,
+    "inside": false,
+    "max_combined_se": 0.002151284971362344,
+    "max_abs_residual": 0.06430635998797218
+   }
+  },
+  "B:R3_sign_blind": {
+   "registered": {
+    "chi2": 81.62221890962269,
+    "limit": 53.48577183623535,
+    "inside": false,
+    "max_combined_se": 0.0014371817027560188,
+    "max_abs_residual": 0.0018972378873454154
+   },
+   "quadrature": {
+    "chi2": 15288.534319826991,
+    "limit": 31.999926908815176,
+    "inside": false,
+    "max_combined_se": 0.002176824038702996,
+    "max_abs_residual": 0.12643395105584915
+   }
+  }
+ },
+ "targets": {
+  "combined_standard_uncertainty_per_marginal": 0.003,
+  "joint_region_level": 0.99,
+  "registered_dof": 32,
+  "registered_chi2": 53.48577183623535,
+  "quadrature_dof": 16,
+  "quadrature_chi2": 31.999926908815176,
+  "reference_dof": 10,
+  "reference_chi2": 23.209251158954356,
+  "pair_level": 0.99,
+  "chi2_by_dof": {
+   "1": 6.6348966010212145,
+   "2": 9.21034037197618,
+   "3": 11.344866730144373,
+   "4": 13.276704135987622,
+   "5": 15.08627246938899,
+   "6": 16.811893829770927,
+   "7": 18.475306906582357,
+   "8": 20.090235029663233,
+   "9": 21.665994333461924,
+   "10": 23.209251158954356,
+   "11": 24.724970311318277,
+   "12": 26.216967305535853,
+   "13": 27.68824961045705,
+   "14": 29.141237740672796,
+   "15": 30.57791416689249,
+   "16": 31.999926908815176
+  }
+ },
+ "statistics": {
+  "K1_quadrature_differences_of_opposite_pairs": {
+   "chi2": 14089.124887609269,
+   "dof": 6,
+   "limit": 16.811893829770927
+  },
+  "G2_ramsey_magnitudes": {
+   "chi2": 8.469621689965292,
+   "dof": 8,
+   "limit": 20.090235029663233
+  },
+  "G4_same_sign_controls_both_ports": {
+   "chi2": 5.862249231323988,
+   "dof": 4,
+   "limit": 13.276704135987622
+  },
+  "reported_registered_differences_of_opposite_pairs": {
+   "chi2": 4.5478038456921,
+   "dof": 6
+  }
+ },
+ "gates": {
+  "G0_uncertainty_target": true,
+  "G1_pair_typing": true,
+  "G2_ramsey_magnitudes_match": true,
+  "G4_same_sign_controls_quiet": true
+ },
+ "decision": {
+  "K1_differences_beyond_zero": true,
+  "K2_candidate_inside_both_regions": true
+ },
+ "call": "SIGNED",
+ "verdict": "SIGNED: matched pairs of opposite field sign differ in the quadrature port, and the signed Ramsey forecast holds",
+ "graded_against_hidden_law": {
+  "hidden_law": "signed",
+  "class_call": "right",
+  "forecast_check": "right",
+  "study": "PASS"
+ }
+}
