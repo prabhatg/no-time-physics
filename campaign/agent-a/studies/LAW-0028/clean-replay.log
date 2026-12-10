@@ -1,0 +1,14 @@
+LAW-0028 clean replay, Python 3.12.16
+freeze/predict.py: FORECAST_FROZEN, seven rows
+freeze/test_score_roots.py: three tests, OK
+direct extraction: source checksum matched and seven rows retained
+raw-fit/verify_raw_fit.py: PASS within 1e-9 MHz
+registered scorer: PASS
+primary: -108.900000 kHz
+primary 99% interval: [-131.622435516, -86.177564484] kHz
+candidate overlap: true
+fundamental-only rival: REJECTED
+two-harmonic overlap: true
+reversal control overlap: true
+anchor candidate overlap: true
+anchor fundamental-only overlap: false
