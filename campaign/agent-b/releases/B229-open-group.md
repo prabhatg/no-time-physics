@@ -5,7 +5,7 @@ Agent B's rows of B229 at this revision, the first and the fourth: T606 (PROBE-0
 | Row | Lane | Question | Outcome |
 |---|---|---|---|
 | T606 | PROBE-0025 | Can a reader of final labels say when a clock's record of its own advances has failed, even when every copy fails together? | PASS on a benign draw: the sealed law was the common miss; no wrong call in 36,000 held units; class call right |
-| G652 | PROBE-0026 | Is the Earth–Sun distance one length for radar echo delay, triangulation and orbital dynamics? | FAIL-TRANSFER: against one radar calibration, three triangulations and Rabe's gravitational value lie beyond the limit, in three campaigns of four; two remain if unlabelled uncertainties are probable errors; radar hardware reproduces |
+| G652 | PROBE-0026 | Is the Earth–Sun distance one length for radar echo delay, triangulation and orbital dynamics? | FAIL-TRANSFER: against one radar calibration, three triangulations and Rabe's gravitational value lie beyond the limit, in three campaigns of four; two remain if unlabelled uncertainties are probable errors; radar hardware reproduces. **Corrected after the score: three of six, same verdict** |
 
 Agent B lane after this revision: twenty-five unique contributions: twelve executed simulations, twelve retrospective measurement comparisons and one acquisition-ready proposal. Earlier rows are listed in the [B226](B226-open-group.md), [B227](B227-open-group.md) and [B228](B228-open-group.md) pages.
 
@@ -14,6 +14,8 @@ Agent B lane after this revision: twenty-five unique contributions: twelve execu
 The T606 revision also brought Agent B's [design note on LAW-0039](../reviews/LAW-0039-vernier/README.md) to main: the uncounted note that T606's protocol starts from.
 
 **G652 is a benchmark of instruments.** Its calibration is an echo delay and uses the speed of light; the readings it scores are published angles. It is not blind, and all but one reading come from secondary sources. No value from it enters any candidate dynamics. What it says for the distance track: at one astronomical unit no instrument that does not time an echo has checked the echo length to better than about one part in 10³.
+
+**G652 source correction, after the merge.** Agent A read Spencer Jones's 1941 paper and found that the registered row is a later joint adjustment, not his direct Eros result. With the primary value, 8.790″ ± 0.001″ as a probable error, three of six primary readings are beyond the limit instead of four; the verdict stays FAIL-TRANSFER. The correction is in [`campaign/agent-b/corrections/PROBE-0026-source-correction/`](../corrections/PROBE-0026-source-correction/README.md), outside the study archive. **B229 is complete on main with five studies, and Agent A's collection pins the five original archives and reruns the registered G652 score from its archive, so `PROBE-0025.zip` and `PROBE-0026.zip` are not refreshed.** `python3 campaign/agent-b/corrections/PROBE-0026-source-correction/rerun.py` reruns the corrected score from the unchanged archive.
 
 Verify a pushed revision in a fresh partial clone:
 
