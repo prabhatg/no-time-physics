@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1020 570" width="1020" height="570">
+<title>Where the two missing-count histories separate</title>
+<desc>Both Y counters finish thirty ticks short. Their first contacts differ by fifteen ticks and three hundred storage units. A separate graph compares the balance prediction to the quiet prediction.</desc>
+<rect width="1020" height="570" fill="#f6f8fa"/><g font-family="DejaVu Sans,sans-serif">
+<text x="38" y="48" fill="#122d46" font-weight="700" font-size="27" text-anchor="start">The intermediate record separates two identical endings</text>
+<text x="38" y="82" fill="#50677b" font-weight="400" font-size="16" text-anchor="start">Simulated Y counter   /   3,000 nominal advances per cell   /   zero meter offset</text>
+<rect x="34" y="110" width="952" height="198" fill="#ffffff" rx="3"/>
+<text x="55" y="144" fill="#122d46" font-weight="700" font-size="16" text-anchor="start">Where packets stop</text>
+<text x="320" y="144" fill="#122d46" font-weight="700" font-size="16" text-anchor="start">Y shortfall at M</text>
+<text x="559" y="144" fill="#122d46" font-weight="700" font-size="16" text-anchor="start">Y shortfall at F</text>
+<text x="812" y="144" fill="#122d46" font-weight="700" font-size="16" text-anchor="start">Stored at M</text>
+<text x="55" y="198" fill="#09776c" font-weight="700" font-size="18" text-anchor="start">Across both cells</text>
+<rect x="320" y="179" width="140" height="20" fill="#eef2f6" rx="3"/>
+<rect x="320" y="179" width="70.0" height="20" fill="#09776c" rx="3"/>
+<text x="472" y="198" fill="#122d46" font-weight="700" font-size="18" text-anchor="start">15</text>
+<rect x="559" y="179" width="140" height="20" fill="#eef2f6" rx="3"/>
+<rect x="559" y="179" width="140.0" height="20" fill="#09776c" rx="3"/>
+<text x="711" y="198" fill="#122d46" font-weight="700" font-size="18" text-anchor="start">30</text>
+<text x="813" y="198" fill="#09776c" font-weight="700" font-size="18" text-anchor="start">300 units</text>
+<text x="55" y="264" fill="#b74d23" font-weight="700" font-size="18" text-anchor="start">Second cell only</text>
+<rect x="320" y="245" width="140" height="20" fill="#eef2f6" rx="3"/>
+<rect x="320" y="245" width="0.0" height="20" fill="#b74d23" rx="3"/>
+<text x="472" y="264" fill="#122d46" font-weight="700" font-size="18" text-anchor="start">0</text>
+<rect x="559" y="245" width="140" height="20" fill="#eef2f6" rx="3"/>
+<rect x="559" y="245" width="140.0" height="20" fill="#b74d23" rx="3"/>
+<text x="711" y="264" fill="#122d46" font-weight="700" font-size="18" text-anchor="start">30</text>
+<text x="813" y="264" fill="#b74d23" font-weight="700" font-size="18" text-anchor="start">0 units</text>
+<text x="38" y="353" fill="#122d46" font-weight="700" font-size="22" text-anchor="start">Exact Y predictions on the 84 complete records</text>
+<text x="38" y="402" fill="#122d46" font-weight="400" font-size="17" text-anchor="start">Energy balance</text>
+<rect x="248" y="382" width="588" height="24" fill="#dee6ec" rx="3"/>
+<rect x="248" y="382" width="525" height="24" fill="#09776c" rx="3"/>
+<text x="860" y="402" fill="#122d46" font-weight="700" font-size="18" text-anchor="start">75 / 84</text>
+<text x="38" y="450" fill="#122d46" font-weight="400" font-size="17" text-anchor="start">Quiet calibration</text>
+<rect x="248" y="430" width="588" height="24" fill="#dee6ec" rx="3"/>
+<rect x="248" y="430" width="252" height="24" fill="#50677b" rx="3"/>
+<text x="860" y="450" fill="#122d46" font-weight="700" font-size="18" text-anchor="start">36 / 84</text>
+<text x="38" y="506" fill="#b74d23" font-weight="700" font-size="17" text-anchor="start">Nine balance errors. In each, 300 units returned from outside the meter, adding 15 Y ticks.</text>
+<text x="38" y="539" fill="#50677b" font-weight="400" font-size="16" text-anchor="start">The other 84 issued preparations lost their intermediate copy. Neither rule gave a prediction.</text>
+</g></svg>

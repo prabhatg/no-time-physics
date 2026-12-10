@@ -1,0 +1,20 @@
+1. Endpoint counterexample to fixed total storage
+unsat
+2. Two distinct splits at identical endpoint
+sat
+3. Same two-contact meter change, different splits at fixed total
+unsat
+4. Inclusive counter or meter distinguishes 15-tick material and reader pulses
+unsat
+5. Separate energy measurements can overlap when reader is outside
+unsat
+6. Three retained ticks and turn bias can match
+sat
+((e 30)
+ (f (- 30)))
+7. Match persists with meter offsets bounded by 29
+unsat
+8. Turn error and equal heat loss can be distinguished
+unsat
+9. Without a fixed zero across contacts, a one-tick change can be hidden
+sat

@@ -1,4 +1,24 @@
-# Evidence through T611 and G654 · B230 three of five
+# Evidence through T612 and G654 · B230 complete
+
+**Best transfer in this batch.** [T612](../experiments/T612/result.md) used the change in two counters and stored energy to infer a hidden third increment on 75 of 84 complete records. The quiet calibration gave 36. Nine unseen returns caused 15-tick errors. A further 84 of 168 preparations lost their intermediate copies by design. Equal energy charges and fixed costs per packet are inputs. None of these examples establishes an autonomous clock law.
+
+**The decisive limit.** In [Agent B's sealed T610 simulation](../campaign/agent-b/probes/PROBE-0027/result.md) all 13 classifications were correct. The count forecasts missed 15 of 80 reunion readings. All four combinations of route class and material failed the energy comparison. No positive energy forecast was eligible. Agreement on an early survey cannot rule out a later change.
+
+**Independent distance.** In G654 two configurations matched all 48 displayed stamps while the independent rail showed 409.756 and 861.538 marks. The rail and shutter supply length and simultaneity. The newer T studies made no further spatial measurement.
+
+| Study in publication order | What separated the explanations | Checks and limits |
+|---|---|---|
+| [G653 · LAW-0047](../campaign/agent-a/studies/LAW-0047/README.md) | 36 versus 48 marks with identical displayed counts | [Slower medium](../campaign/agent-a/peer/G653-medium/README.md) |
+| [G654 · LAW-0048](../campaign/agent-a/studies/LAW-0048/README.md) | Recoil and survival leave the sign of interference undetermined | [Composition](../campaign/agent-a/peer/G654-composition/README.md) |
+| [T611 · LAW-0049](../campaign/agent-a/studies/LAW-0049/README.md) | A pair reverses phase at a local junction. Two devices hide the change. | [Choice control](../campaign/agent-a/peer/T611-choice/README.md) · [Transmission bound after scoring](../campaign/agent-a/peer/T611-transmission/README.md) |
+| [T610 · PROBE-0027](../experiments/T610/result.md) | Signal stretch disagrees with the energy prediction in a hidden world. | [Five forecast openings](../campaign/agent-a/peer/PROBE-0027/opening/README.md) · [Separate audit](../campaign/agent-a/peer/PROBE-0027/audit/README.md) |
+| [T612 · LAW-0050](../campaign/agent-a/studies/LAW-0050/README.md) | An intermediate record separates two 30-tick shortfalls. An omitted reservoir causes three unique wrong answers. | [All results](../campaign/agent-a/studies/LAW-0050/results.csv) · [Formal scope](../campaign/agent-a/studies/LAW-0050/FORMAL.md) |
+
+**Allocation.** [B230](../campaign/releases/B230.csv) ends with five simulations. B218 through B230 comprise 65 unique T/G studies and two proposals separately. [Agent A](../campaign/agent-a/releases/portfolio.csv) has 41 items, 31 simulations, nine retrospective comparisons and one proposal. [Agent B](../campaign/agent-b/releases/B230-open-group.md) has 26, 13 simulations, 12 retrospective comparisons and one proposal. T610 was reserved before T611 and released fourth. Nine unallocated pilots, duplicate PROBE-0006, reviews and rehearsals add no counts. Full independent peer replay of T611 and T612 is pending.
+
+[Theory and next comparisons](theory-B230-T612.md) · [Five-study collection](../campaign/releases/B230-complete.zip) · [Checksum](../campaign/releases/B230-complete.sha256) · [Task graph](../campaign/agent-a/checkpoints/LAW-0050/README.md) · [Prior snapshot](evidence_B230-T611.md)
+
+## Earlier record through T611 and G654 · B230 three of five
 
 **Which clocks agree?** In [G654](../experiments/G654/result.md) three prompt controls transferred a signal calibration to recoil, survival and interference in a specified model. [T611](../experiments/T611/result.md) explains how the sign can reverse while the same energy returns. One device gives −0.60 against the passive +0.60. Two devices give the same +0.36 as the passive pair. Agreement at the endpoint does not establish a common ticking law.
 
