@@ -1,0 +1,130 @@
+{
+ "study": "PROBE-0019",
+ "kind": "planning calculation, no observation",
+ "fractional_shift_per_metre": 1.0903970549325462e-16,
+ "sigma_C_over_u": 1.224744871391589,
+ "stations": {
+  "tower, 452.6 m": {
+   "height_difference_m": 452.596,
+   "g_dh_over_c2": 4.9350934547425066e-14,
+   "half_response_contrast": 2.4675467273712533e-14,
+   "cases": {
+    "3.0e-18": {
+     "sigma_C": 3.6742346141747664e-18,
+     "sigma_species_difference": 7.445116587698891e-05,
+     "bound_99": 0.000191773494749328,
+     "half_response_in_sigma": 6715.811553926762,
+     "improvement_on_B180_aluminium": 5973.042796062462
+    },
+    "4.3e-18": {
+     "sigma_C": 5.2664029469838325e-18,
+     "sigma_species_difference": 0.00010671333775701746,
+     "bound_99": 0.00027487534247403687,
+     "half_response_in_sigma": 4685.449921344251,
+     "improvement_on_B180_aluminium": 4167.239160043578
+    },
+    "1.5e-17": {
+     "sigma_C": 1.8371173070873836e-17,
+     "sigma_species_difference": 0.00037225582938494467,
+     "bound_99": 0.0009588674737466403,
+     "half_response_in_sigma": 1343.162310785352,
+     "improvement_on_B180_aluminium": 1194.608559212492
+    }
+   },
+   "contrast_from_a_potential_coupled_difference_of_1e-6": 4.9350934547425065e-20,
+   "u_needed": {
+    "0.0001": 4.0294869323560566e-18,
+    "2e-05": 8.058973864712114e-19
+   }
+  },
+  "underground or hill site, 1000 m": {
+   "height_difference_m": 1000.0,
+   "g_dh_over_c2": 1.0903970549325462e-13,
+   "half_response_contrast": 5.451985274662731e-14,
+   "cases": {
+    "3.0e-18": {
+     "sigma_C": 3.6742346141747664e-18,
+     "sigma_species_difference": 3.369629987126167e-05,
+     "bound_99": 8.679591662956684e-05,
+     "half_response_in_sigma": 14838.424453434769,
+     "improvement_on_B180_aluminium": 13197.294708884883
+    },
+    "4.3e-18": {
+     "sigma_C": 5.2664029469838325e-18,
+     "sigma_species_difference": 4.829802981547507e-05,
+     "bound_99": 0.00012440748050237917,
+     "half_response_in_sigma": 10352.38915355914,
+     "improvement_on_B180_aluminium": 9207.414913175497
+    },
+    "1.5e-17": {
+     "sigma_C": 1.8371173070873836e-17,
+     "sigma_species_difference": 0.0001684814993563084,
+     "bound_99": 0.00043397958314783436,
+     "half_response_in_sigma": 2967.6848906869527,
+     "improvement_on_B180_aluminium": 2639.4589417769757
+    }
+   },
+   "contrast_from_a_potential_coupled_difference_of_1e-6": 1.0903970549325462e-19,
+   "u_needed": {
+    "0.0001": 8.90305467206086e-18,
+    "2e-05": 1.780610934412172e-18
+   }
+  },
+  "mountain summit, 2650 m": {
+   "height_difference_m": 2650.0,
+   "g_dh_over_c2": 2.8895521955712474e-13,
+   "half_response_contrast": 1.4447760977856237e-13,
+   "cases": {
+    "3.0e-18": {
+     "sigma_C": 3.6742346141747664e-18,
+     "sigma_species_difference": 1.2715584857079876e-05,
+     "bound_99": 3.2753176086629005e-05,
+     "half_response_in_sigma": 39321.82480160213,
+     "improvement_on_B180_aluminium": 34972.83097854494
+    },
+    "4.3e-18": {
+     "sigma_C": 5.2664029469838325e-18,
+     "sigma_species_difference": 1.822567162848116e-05,
+     "bound_99": 4.694621905750158e-05,
+     "half_response_in_sigma": 27433.831256931717,
+     "improvement_on_B180_aluminium": 24399.649519915067
+    },
+    "1.5e-17": {
+     "sigma_C": 1.8371173070873836e-17,
+     "sigma_species_difference": 6.35779242853994e-05,
+     "bound_99": 0.00016376588043314505,
+     "half_response_in_sigma": 7864.364960320424,
+     "improvement_on_B180_aluminium": 6994.566195708985
+    }
+   },
+   "contrast_from_a_potential_coupled_difference_of_1e-6": 2.889552195571247e-19,
+   "u_needed": {
+    "0.0001": 2.3593094880961277e-17,
+    "2e-05": 4.718618976192256e-18
+   }
+  }
+ },
+ "smallest_lift_excluding_half_response_at_5_sigma_m": {
+  "3.0e-18": 0.3369629987126168,
+  "4.3e-18": 0.48298029815475074,
+  "1.5e-17": 1.6848149935630838
+ },
+ "reproducibility_gate_bottom_minus_bottom": {
+  "3.0e-18": 1.0928318206310697e-17,
+  "4.3e-18": 1.5663922762378666e-17,
+  "1.5e-17": 5.464159103155349e-17
+ },
+ "local_height_offset_change_for_1e-18_m": 0.00917097121160018,
+ "averaging": {
+  "ion against lattice": {
+   "common_up_time_h_per_visit": 136.11111111111111,
+   "wall_clock_days_per_visit": 11.342592592592593,
+   "wall_clock_days_three_visits": 34.02777777777778
+  },
+  "lattice against lattice": {
+   "common_up_time_h_per_visit": 35.00694444444444,
+   "wall_clock_days_per_visit": 2.9172453703703702,
+   "wall_clock_days_three_visits": 8.75173611111111
+  }
+ }
+}
