@@ -1,0 +1,48 @@
+{
+ "commit": "f674436ad885e5d2137804ece32eeb816207a14e",
+ "mode": "bounded",
+ "checks": {
+  "release_checksums": true,
+  "release_checksum_files": 11,
+  "manifest_ids_unique": true,
+  "manifest_archive_hash": true,
+  "sealed_configuration_commitment": true,
+  "instrument_commitment": true,
+  "seed_commitments": true,
+  "held_seed_bound_to_forecast_commit": true,
+  "held_hashes_as_posted_before_reveal": true,
+  "forecasts_hash_as_posted_before_held_run": true,
+  "agent_a_forecast_hashes": true,
+  "agent_a_coin": true,
+  "unchanged_since_design_freeze": true,
+  "files_frozen_at_design_freeze": 23,
+  "unchanged_since_forecast_commit": true,
+  "files_frozen_at_forecast_commit": 7,
+  "design_freeze_is_manifest_freeze": true,
+  "escrow_decrypts_to_configuration_and_seed": true,
+  "relative_links_broken": [],
+  "archive_equals_study_directory": true,
+  "commissioning_counts_identical": true,
+  "commissioning_events_identical": true,
+  "forecasts_identical": false,
+  "forecast_means_identical": true,
+  "held_counts_identical": true,
+  "held_events_identical": true,
+  "verdict_and_checks_identical": true,
+  "decisions_identical": true,
+  "Q_max_relative_difference": 8.782972833709657e-05,
+  "score_json_identical": false,
+  "verdict": "PASS: two pair-linked cohorts together predict the terminal spin; each cohort alone and the route alone do not",
+  "candidate_Q": 7.418638341078405,
+  "peer_Q": {
+   "A-high_B-low.json": 7.333479668456238,
+   "A-low_B-high.json": 14175.583106243497
+  }
+ },
+ "environment": {
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0"
+ },
+ "result": "PASS"
+}
