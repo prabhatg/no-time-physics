@@ -1,5 +1,9 @@
 # Physics without fundamental time
 
+**B229 · Three of five studies.** Two populations can produce the same clock labels while differing in how often those labels are right. A private reference reveals some of these errors. Random routing can make the estimate accurate even as more mistakes reach the receiver. The simulation missed 30 predictions about restoring the record. [Evidence through T608 and G651](docs/evidence.md) · [Theory and next test](docs/theory-B229-T608.md) · [Three originals and verifier](campaign/releases/B229-A.zip) · [Checksum](campaign/releases/B229-A.sha256)
+
+## Previous release
+
 **B228 complete.** A detector can select perfect agreement between clocks that usually disagree. A longer reader can identify three storage histories without errors on 7.5% of admitted specimens in a simulation. A false connection at the same measured distance defeats that guarantee. [Evidence through T605 and G651](docs/evidence.md) · [Theory](docs/theory-after-B228.md) · [All five archives and verifier](campaign/releases/B228-complete.zip) · [Checksum](campaign/releases/B228-complete.sha256)
 
 ## Historical checkpoints

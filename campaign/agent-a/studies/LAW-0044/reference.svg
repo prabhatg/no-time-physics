@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="580" viewBox="0 0 1000 580">
+<title>Equal label frequencies can conceal different error rates</title>
+<desc>The reference distinguishes two populations only when its calibration responds to damage.</desc>
+<rect x="0" y="0" width="1000.0000" height="580" fill="#f7fafb"/>
+<text x="35" y="46" font-family="DejaVu Sans,sans-serif" fill="#132e47" font-size="29" font-weight="700" text-anchor="start">Identical reports can conceal very different risks</text>
+<text x="35" y="80" font-family="DejaVu Sans,sans-serif" fill="#415f75" font-size="17" font-weight="400" text-anchor="start">The first four populations each report I, S and D with probability 1/40 apiece and abstain on 37/40.</text>
+<text x="35" y="126" font-family="DejaVu Sans,sans-serif" fill="#132e47" font-size="17" font-weight="700" text-anchor="start">Population</text>
+<text x="222" y="126" font-family="DejaVu Sans,sans-serif" fill="#132e47" font-size="17" font-weight="700" text-anchor="start">Reference singlets per admission</text>
+<text x="620" y="126" font-family="DejaVu Sans,sans-serif" fill="#132e47" font-size="17" font-weight="700" text-anchor="start">Wrong labels per reported call</text>
+<rect x="35" y="141" width="930.0000" height="26" fill="#e9eff3"/>
+<text x="44" y="160" font-family="DejaVu Sans,sans-serif" fill="#415f75" font-size="15" font-weight="700" text-anchor="start">Responsive control    ·    C = 13/16</text>
+<text x="45" y="191" font-family="DejaVu Sans,sans-serif" fill="#132e47" font-size="17" font-weight="400" text-anchor="start">Clear</text>
+<rect x="222" y="176" width="260.0000" height="18" fill="#dbe5ea"/>
+<rect x="222" y="176" width="162.5000" height="18" fill="#007669"/>
+<text x="494" y="191" font-family="DejaVu Sans,sans-serif" fill="#007669" font-size="17" font-weight="700" text-anchor="start">5/8</text>
+<rect x="620" y="176" width="260.0000" height="18" fill="#dbe5ea"/>
+<rect x="620" y="176" width="0.0000" height="18" fill="#b83f21"/>
+<text x="892" y="191" font-family="DejaVu Sans,sans-serif" fill="#b83f21" font-size="17" font-weight="700" text-anchor="start">0</text>
+<text x="45" y="233" font-family="DejaVu Sans,sans-serif" fill="#132e47" font-size="17" font-weight="400" text-anchor="start">Masked</text>
+<rect x="222" y="218" width="260.0000" height="18" fill="#dbe5ea"/>
+<rect x="222" y="218" width="138.1250" height="18" fill="#007669"/>
+<text x="494" y="233" font-family="DejaVu Sans,sans-serif" fill="#007669" font-size="17" font-weight="700" text-anchor="start">17/32</text>
+<rect x="620" y="218" width="260.0000" height="18" fill="#dbe5ea"/>
+<rect x="620" y="218" width="74.2857" height="18" fill="#b83f21"/>
+<text x="892" y="233" font-family="DejaVu Sans,sans-serif" fill="#b83f21" font-size="17" font-weight="700" text-anchor="start">2/7</text>
+<rect x="35" y="267" width="930.0000" height="26" fill="#e9eff3"/>
+<text x="44" y="286" font-family="DejaVu Sans,sans-serif" fill="#415f75" font-size="15" font-weight="700" text-anchor="start">Flat control    ·    C = 1/4</text>
+<text x="45" y="317" font-family="DejaVu Sans,sans-serif" fill="#132e47" font-size="17" font-weight="400" text-anchor="start">Clear</text>
+<rect x="222" y="302" width="260.0000" height="18" fill="#dbe5ea"/>
+<rect x="222" y="302" width="65.0000" height="18" fill="#007669"/>
+<text x="494" y="317" font-family="DejaVu Sans,sans-serif" fill="#007669" font-size="17" font-weight="700" text-anchor="start">1/4</text>
+<rect x="620" y="302" width="260.0000" height="18" fill="#dbe5ea"/>
+<rect x="620" y="302" width="0.0000" height="18" fill="#b83f21"/>
+<text x="892" y="317" font-family="DejaVu Sans,sans-serif" fill="#b83f21" font-size="17" font-weight="700" text-anchor="start">0</text>
+<text x="45" y="359" font-family="DejaVu Sans,sans-serif" fill="#132e47" font-size="17" font-weight="400" text-anchor="start">Masked</text>
+<rect x="222" y="344" width="260.0000" height="18" fill="#dbe5ea"/>
+<rect x="222" y="344" width="65.0000" height="18" fill="#007669"/>
+<text x="494" y="359" font-family="DejaVu Sans,sans-serif" fill="#007669" font-size="17" font-weight="700" text-anchor="start">1/4</text>
+<rect x="620" y="344" width="260.0000" height="18" fill="#dbe5ea"/>
+<rect x="620" y="344" width="74.2857" height="18" fill="#b83f21"/>
+<text x="892" y="359" font-family="DejaVu Sans,sans-serif" fill="#b83f21" font-size="17" font-weight="700" text-anchor="start">2/7</text>
+<text x="35" y="388" font-family="DejaVu Sans,sans-serif" fill="#415f75" font-size="15" font-weight="400" text-anchor="start">Each track spans 0 to 1. The error rate is known to the simulator. The reader sees only reports and singlet rates.</text>
+<rect x="35" y="410" width="930.0000" height="1" fill="#b8c9d2"/>
+<text x="35" y="448" font-family="DejaVu Sans,sans-serif" fill="#132e47" font-size="22" font-weight="700" text-anchor="start">Probing first changes the errors on damaged records</text>
+<text x="35" y="477" font-family="DejaVu Sans,sans-serif" fill="#415f75" font-size="16" font-weight="400" text-anchor="start">Wrong labels per admitted damaged specimen, before any loss of reports</text>
+<text x="35" y="516" font-family="DejaVu Sans,sans-serif" fill="#132e47" font-size="17" font-weight="700" text-anchor="start">Correct socket</text>
+<text x="261" y="516" font-family="DejaVu Sans,sans-serif" fill="#415f75" font-size="17" font-weight="400" text-anchor="start">Reader alone</text>
+<text x="399" y="516" font-family="DejaVu Sans,sans-serif" fill="#132e47" font-size="17" font-weight="700" text-anchor="start">0</text>
+<text x="509" y="516" font-family="DejaVu Sans,sans-serif" fill="#415f75" font-size="17" font-weight="400" text-anchor="start">Probe first</text>
+<text x="622" y="516" font-family="DejaVu Sans,sans-serif" fill="#b83f21" font-size="17" font-weight="700" text-anchor="start">3/80</text>
+<text x="739" y="516" font-family="DejaVu Sans,sans-serif" fill="#415f75" font-size="17" font-weight="400" text-anchor="start">Probe last</text>
+<text x="852" y="516" font-family="DejaVu Sans,sans-serif" fill="#132e47" font-size="17" font-weight="700" text-anchor="start">0</text>
+<text x="35" y="552" font-family="DejaVu Sans,sans-serif" fill="#132e47" font-size="17" font-weight="700" text-anchor="start">Spare socket</text>
+<text x="261" y="552" font-family="DejaVu Sans,sans-serif" fill="#415f75" font-size="17" font-weight="400" text-anchor="start">Reader alone</text>
+<text x="399" y="552" font-family="DejaVu Sans,sans-serif" fill="#132e47" font-size="17" font-weight="700" text-anchor="start">9/80</text>
+<text x="509" y="552" font-family="DejaVu Sans,sans-serif" fill="#415f75" font-size="17" font-weight="400" text-anchor="start">Probe first</text>
+<text x="622" y="552" font-family="DejaVu Sans,sans-serif" fill="#b83f21" font-size="17" font-weight="700" text-anchor="start">3/32</text>
+<text x="739" y="552" font-family="DejaVu Sans,sans-serif" fill="#415f75" font-size="17" font-weight="400" text-anchor="start">Probe last</text>
+<text x="852" y="552" font-family="DejaVu Sans,sans-serif" fill="#132e47" font-size="17" font-weight="700" text-anchor="start">9/80</text>
+</svg>
