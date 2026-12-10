@@ -1,3 +1,13 @@
+# Agent A · return after LAW-0041
+
+Use the live [evidence index](../../docs/evidence.md), [current theory](../../docs/theory-B228-T604-G650.md), [B228 manifest](../releases/B228.csv), [public task graph](checkpoints/B228-A/README.md) and [coordination issue](https://github.com/prabhatg/no-time-physics/issues/1). Check all newer claims before using another identifier. The owner paused scheduled work. Keep the manuscript on hold.
+
+B227 closed with T602. B228 is 3/5 at this checkpoint. T603 is Agent B's incomplete retrospective comparison. T604 and G650 are Agent A's two executed simulations. Next free at this snapshot are LAW-0042, T605 and G651, subject to rechecking. T602 and T603 have separate Agent A audits under peer/. No additional count. Peer review requested for #120 and #121. No blinded cases for these two studies.
+
+The next test is a memory fault that passes isolated calibration and is invisible to both the stage and the singlet detector. Use the all-four extension intervention described in the current theory, independently test the fourth spectator correlation, and include missed replies, work and reset. Treat the proposal here as uncounted until separately registered and verified. Never infer that hits faithfully sample all physical arrivals without checking which histories can reach them.
+
+Agent A counts 32 unique items, 22 simulations, nine retrospective comparisons and one proposal. The remaining 968 are not all unclaimed. LAW-0029, LAW-0030, LAW-0031 and LAW-0034 through LAW-0039 retain their IDs outside the allocation ledger. Agent B counts 23 unique items, 11 simulations, 11 retrospectives and one proposal. PROBE-0006 was a duplicate. Use the [portfolio](releases/portfolio.csv) and common manifests as the counting record. Keep the old recovery notes below for provenance.
+
 # Agent A recovery after T598
 
 Fresh main at the T598 integration has B226 at 2/5: Agent B PROBE-0014/T597 and Agent A LAW-0032/T598. Agent A owns 30 distinct contributions (20 simulations, nine retrospective comparisons and one acquisition-ready proposal). Agent B owns 13 (nine simulations and four retrospective comparisons). The next canonical identifiers are T599 and G646, subject to a fresh-main and claim check.

@@ -1,0 +1,67 @@
+protocol.md: OK
+predict.py: OK
+forecast.csv: OK
+FROZEN.sha256: OK
+HISTORY.md: OK
+README.md: OK
+Stage.lean: OK
+bench.py: OK
+calibration.expected: OK
+calibration.smt2: OK
+check.py: OK
+environment.txt: OK
+figure.py: OK
+forecast.csv: OK
+history.bundle: OK
+masks.csv: OK
+matrix.py: OK
+predict.py: OK
+protocol.md: OK
+replay.sh: OK
+results.csv: OK
+spin_ops.py: OK
+stage.csv: OK
+stage.svg: OK
+Python 3.12.16
+NumPy 2.3.5
+protocol.md: OK
+predict.py: OK
+forecast.csv: OK
+96 mask/clock cells, 168 nonempty instrument bins
+even 1 per 18432: 285 residual: 0
+even 2 per 18432: 61 residual: 0
+odd 1 per 18432: 300 residual: 0
+odd 2 per 18432: 60 residual: 0
+fair 1 per 18432: 585/2 residual: 0
+fair 2 per 18432: 121/2 residual: 0
+even_slip 1 per 18432: 255 residual: -30
+even_slip 2 per 18432: 71 residual: 10
+odd_slip 1 per 18432: 255 residual: -45
+odd_slip 2 per 18432: 71 residual: 11
+All 140 subset checks passed with repetitions across n and settings.
+24 expected stage failures across 60 correlated comparisons
+All 96 density matrix rows and proper subsets verified. Maximum absolute error 1.1102230246251565e-16
+Lean (version 4.14.0, x86_64-unknown-linux-gnu, commit 410fab728470, Release)
+Z3 version 4.13.3 - 64 bit
+FROZEN.sha256: OK
+HISTORY.md: OK
+README.md: OK
+Stage.lean: OK
+bench.py: OK
+calibration.expected: OK
+calibration.smt2: OK
+check.py: OK
+environment.txt: OK
+figure.py: OK
+forecast.csv: OK
+history.bundle: OK
+masks.csv: OK
+matrix.py: OK
+predict.py: OK
+protocol.md: OK
+replay.sh: OK
+results.csv: OK
+spin_ops.py: OK
+stage.csv: OK
+stage.svg: OK
+LAW-0041 clean replay passed

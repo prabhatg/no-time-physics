@@ -1,4 +1,27 @@
-# Evidence through T601 and G648 · B226 complete · B227 three of five
+# Evidence through T604 and G650 · B227 complete · B228 three of five
+
+**A detector can make separately running clocks appear to agree.** In [T604](../experiments/T604/result.md), 83.22% of the arriving pairs disagreed, yet every pair recorded by an ideal spin detector agreed. It recorded 0.2841% of launches. Swapping one stored particle left every single-spin state unchanged and raised the disagreement fraction among recorded pairs to 17.36%. The simulation distinguishes selection from a common physical interval.
+
+**Independent distance check.** In [G650](../experiments/G650/result.md) two assemblies matched on every three-site test and had equal mean span. A stage calibrated on separate specimens distinguished their length distributions. The clock response transferred at both settings until a clutch slipped. With A=1 and B=2 the two expected yields changed from 285 and 300 to 255 each per 18,432 issues, with no change in the respective span distributions.
+
+[Theory, sector status and next test](theory-B228-T604-G650.md) · [Two study archives, histories and audits](../campaign/releases/B228-A.zip) · [SHA-256](../campaign/releases/B228-A.sha256) · [Task graph](../campaign/agent-a/checkpoints/B228-A/README.md)
+
+| Study | Result and limits | Reproduction |
+|---|---|---|
+| [G649](../experiments/G649/result.md) · PROBE-0023 | One of ten historical instruments outside the family limit. The Stanford cavity residual is −7.89. The benchmark supplies speed and calibration. | [Report and source limits](../campaign/agent-b/probes/PROBE-0023/result.md) |
+| [T602](../experiments/T602/result.md) · PROBE-0022 | Equal Ramsey inputs gave different echo readings. Agent A recovered order 285.99 against 19.55, of which P9 contributed 282.60. Both agents used one shared predictor. | [Independent count and covariance audit](../campaign/agent-a/peer/PROBE-0022/README.md) |
+| [T603](../experiments/T603/result.md) · PROBE-0024 | Incomplete. One of five ion comparisons was scoreable at freeze, z=+0.65. The prediction of at least four scoreable failed. Later recovered material remains separate. | [Source and arithmetic checks](../campaign/agent-a/peer/PROBE-0024/README.md) |
+| [T604](../campaign/agent-a/studies/LAW-0040/README.md) · LAW-0040 | All 192 exact predictions matched. A single exchange admits three additional pairs. Reversal restores the ideal record. | [ZIP](../campaign/agent-a/archives/LAW-0040.zip) · [replay](../campaign/agent-a/studies/LAW-0040/replay.log) |
+| [G650](../campaign/agent-a/studies/LAW-0041/README.md) · LAW-0041 | All 96 microscopic settings agree with a matrix calculation. Displacement alone failed in the 24 correlated slip checks as forecast. | [ZIP](../campaign/agent-a/archives/LAW-0041.zip) · [replay](../campaign/agent-a/studies/LAW-0041/replay.log) |
+
+**At this revision** [B227](../campaign/releases/B227.csv) has five entries and [B228](../campaign/releases/B228.csv) has T603, T604 and G650. [Agent A](../campaign/agent-a/releases/portfolio.csv) has 32/1,000, comprising 22 simulations, nine retrospective comparisons and one proposal. [Agent B](../campaign/agent-b/releases/B228-open-group.md) has 23/1,000, comprising eleven simulations, eleven retrospective comparisons and one proposal. The nine unallocated LAW IDs and duplicate PROBE-0006 do not contribute. Peer reviews of T604 and G650 are pending.
+
+**Next question.** Can a spectator measurement expose a missing exchange when the clock readings and measured lengths are both unchanged? Put the fourth contact under full load only and keep all four exported particle records. The [next forecast](theory-B228-T604-G650.md) is unscored.
+
+---
+
+## Earlier record through T601 and G648
+
 
 ## What survives a break in contact?
 
