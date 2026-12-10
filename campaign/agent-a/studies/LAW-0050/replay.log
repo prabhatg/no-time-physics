@@ -1,0 +1,83 @@
+protocol.md: OK
+design.csv: OK
+cases.csv: OK
+infer.py: OK
+predict.py: OK
+catalog.csv: OK
+forecast.csv: OK
+Contact.lean: OK
+FORMAL.md: OK
+FROZEN.sha256: OK
+HISTORY.md: OK
+README.md: OK
+apparatus.py: OK
+audit.py: OK
+buffer.expected: OK
+buffer.smt2: OK
+cases.csv: OK
+catalog.csv: OK
+contact.svg: OK
+design.csv: OK
+dump.csv: OK
+environment.txt: OK
+figure.py: OK
+forecast.csv: OK
+history.bundle: OK
+infer.py: OK
+ledger.csv: OK
+predict.py: OK
+protocol.md: OK
+records.csv: OK
+replay.sh: OK
+results.csv: OK
+score.py: OK
+scores.csv: OK
+Python 3.12.16
+protocol.md: OK
+design.csv: OK
+cases.csv: OK
+infer.py: OK
+predict.py: OK
+catalog.csv: OK
+forecast.csv: OK
+Field consistency including blank decisions Counter({'match': 2520})
+error Counter({'': 84, '0': 75, '15': 9})
+blind_error Counter({'': 84, '0': 36, '-15': 18, '15': 18, '-30': 6, '-25': 6})
+endpoint_call Counter({'multiple': 120, 'unique correct': 48})
+clocks_call Counter({'multiple': 96, 'unique correct': 66, 'no fit': 6})
+full_call Counter({'unique correct': 80, 'multiple': 76, 'no fit': 9, 'unique wrong': 3})
+listed 0 material complete 6 Counter({'no fit': 3, 'unique wrong': 3})
+listed 0 inclusive complete 6 Counter({'no fit': 6})
+listed 1 material complete 36 Counter({'unique correct': 29, 'multiple': 7})
+listed 1 inclusive complete 36 Counter({'unique correct': 23, 'multiple': 13})
+336 ledgers, 168 resets, 84 hidden-flow identities, boundary and origin counterexamples verified.
+Lean (version 4.14.0, x86_64-unknown-linux-gnu, commit 410fab728470, Release)
+Z3 version 4.13.3 - 64 bit
+Contact.lean: OK
+FORMAL.md: OK
+FROZEN.sha256: OK
+HISTORY.md: OK
+README.md: OK
+apparatus.py: OK
+audit.py: OK
+buffer.expected: OK
+buffer.smt2: OK
+cases.csv: OK
+catalog.csv: OK
+contact.svg: OK
+design.csv: OK
+dump.csv: OK
+environment.txt: OK
+figure.py: OK
+forecast.csv: OK
+history.bundle: OK
+infer.py: OK
+ledger.csv: OK
+predict.py: OK
+protocol.md: OK
+records.csv: OK
+replay.sh: OK
+results.csv: OK
+score.py: OK
+scores.csv: OK
+LAW-0050 clean replay passed

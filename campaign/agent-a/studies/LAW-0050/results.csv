@@ -1,0 +1,169 @@
+id,kind,boundary,zero,lost,listed,actual_dy,predict_dy,error,blind_error,endpoint,clocks,full,endpoint_call,clocks_call,full_call
+r001,quiet,material,-30,0,1,3000,3000,0,0,quiet|reader_Y|return_Y,quiet,quiet,multiple,unique correct,unique correct
+r002,quiet,material,-30,1,1,,,,,quiet|reader_Y|return_Y,quiet|reader_Y|return_Y,quiet|reader_Y|return_Y,multiple,multiple,multiple
+r003,quiet,material,0,0,1,3000,3000,0,0,quiet|reader_Y|return_Y,quiet,quiet,multiple,unique correct,unique correct
+r004,quiet,material,0,1,1,,,,,quiet|reader_Y|return_Y,quiet|reader_Y|return_Y,quiet|reader_Y|return_Y,multiple,multiple,multiple
+r005,quiet,material,30,0,1,3000,3000,0,0,quiet|reader_Y|return_Y,quiet,quiet,multiple,unique correct,unique correct
+r006,quiet,material,30,1,1,,,,,quiet|reader_Y|return_Y,quiet|reader_Y|return_Y,quiet|reader_Y|return_Y,multiple,multiple,multiple
+r007,quiet,inclusive,-30,0,1,3000,3000,0,0,quiet|reader_Y|return_Y,quiet,quiet,multiple,unique correct,unique correct
+r008,quiet,inclusive,-30,1,1,,,,,quiet|reader_Y|return_Y,quiet|reader_Y|return_Y,quiet|reader_Y|return_Y,multiple,multiple,multiple
+r009,quiet,inclusive,0,0,1,3000,3000,0,0,quiet|reader_Y|return_Y,quiet,quiet,multiple,unique correct,unique correct
+r010,quiet,inclusive,0,1,1,,,,,quiet|reader_Y|return_Y,quiet|reader_Y|return_Y,quiet|reader_Y|return_Y,multiple,multiple,multiple
+r011,quiet,inclusive,30,0,1,3000,3000,0,0,quiet|reader_Y|return_Y,quiet,quiet,multiple,unique correct,unique correct
+r012,quiet,inclusive,30,1,1,,,,,quiet|reader_Y|return_Y,quiet|reader_Y|return_Y,quiet|reader_Y|return_Y,multiple,multiple,multiple
+r013,steady_Y,material,-30,0,1,2985,2985,0,-15,late_Y|steady_Y,steady_Y,steady_Y,multiple,unique correct,unique correct
+r014,steady_Y,material,-30,1,1,,,,,late_Y|steady_Y,late_Y|steady_Y,late_Y|steady_Y,multiple,multiple,multiple
+r015,steady_Y,material,0,0,1,2985,2985,0,-15,late_Y|steady_Y,steady_Y,steady_Y,multiple,unique correct,unique correct
+r016,steady_Y,material,0,1,1,,,,,late_Y|steady_Y,late_Y|steady_Y,late_Y|steady_Y,multiple,multiple,multiple
+r017,steady_Y,material,30,0,1,2985,2985,0,-15,late_Y|steady_Y,steady_Y,steady_Y,multiple,unique correct,unique correct
+r018,steady_Y,material,30,1,1,,,,,late_Y|steady_Y,late_Y|steady_Y,late_Y|steady_Y,multiple,multiple,multiple
+r019,steady_Y,inclusive,-30,0,1,2985,2985,0,-15,late_Y|steady_Y,steady_Y,steady_Y,multiple,unique correct,unique correct
+r020,steady_Y,inclusive,-30,1,1,,,,,late_Y|steady_Y,late_Y|steady_Y,late_Y|steady_Y,multiple,multiple,multiple
+r021,steady_Y,inclusive,0,0,1,2985,2985,0,-15,late_Y|steady_Y,steady_Y,steady_Y,multiple,unique correct,unique correct
+r022,steady_Y,inclusive,0,1,1,,,,,late_Y|steady_Y,late_Y|steady_Y,late_Y|steady_Y,multiple,multiple,multiple
+r023,steady_Y,inclusive,30,0,1,2985,2985,0,-15,late_Y|steady_Y,steady_Y,steady_Y,multiple,unique correct,unique correct
+r024,steady_Y,inclusive,30,1,1,,,,,late_Y|steady_Y,late_Y|steady_Y,late_Y|steady_Y,multiple,multiple,multiple
+r025,late_Y,material,-30,0,1,2970,2970,0,-30,late_Y|steady_Y,late_Y,late_Y,multiple,unique correct,unique correct
+r026,late_Y,material,-30,1,1,,,,,late_Y|steady_Y,late_Y|steady_Y,late_Y|steady_Y,multiple,multiple,multiple
+r027,late_Y,material,0,0,1,2970,2970,0,-30,late_Y|steady_Y,late_Y,late_Y,multiple,unique correct,unique correct
+r028,late_Y,material,0,1,1,,,,,late_Y|steady_Y,late_Y|steady_Y,late_Y|steady_Y,multiple,multiple,multiple
+r029,late_Y,material,30,0,1,2970,2970,0,-30,late_Y|steady_Y,late_Y,late_Y,multiple,unique correct,unique correct
+r030,late_Y,material,30,1,1,,,,,late_Y|steady_Y,late_Y|steady_Y,late_Y|steady_Y,multiple,multiple,multiple
+r031,late_Y,inclusive,-30,0,1,2970,2970,0,-30,late_Y|steady_Y,late_Y,late_Y,multiple,unique correct,unique correct
+r032,late_Y,inclusive,-30,1,1,,,,,late_Y|steady_Y,late_Y|steady_Y,late_Y|steady_Y,multiple,multiple,multiple
+r033,late_Y,inclusive,0,0,1,2970,2970,0,-30,late_Y|steady_Y,late_Y,late_Y,multiple,unique correct,unique correct
+r034,late_Y,inclusive,0,1,1,,,,,late_Y|steady_Y,late_Y|steady_Y,late_Y|steady_Y,multiple,multiple,multiple
+r035,late_Y,inclusive,30,0,1,2970,2970,0,-30,late_Y|steady_Y,late_Y,late_Y,multiple,unique correct,unique correct
+r036,late_Y,inclusive,30,1,1,,,,,late_Y|steady_Y,late_Y|steady_Y,late_Y|steady_Y,multiple,multiple,multiple
+r037,return_Y,material,-30,0,1,3015,3015,0,15,quiet|reader_Y|return_Y,reader_Y|return_Y,return_Y,multiple,multiple,unique correct
+r038,return_Y,material,-30,1,1,,,,,quiet|reader_Y|return_Y,quiet|reader_Y|return_Y,quiet|reader_Y|return_Y,multiple,multiple,multiple
+r039,return_Y,material,0,0,1,3015,3015,0,15,quiet|reader_Y|return_Y,reader_Y|return_Y,return_Y,multiple,multiple,unique correct
+r040,return_Y,material,0,1,1,,,,,quiet|reader_Y|return_Y,quiet|reader_Y|return_Y,quiet|reader_Y|return_Y,multiple,multiple,multiple
+r041,return_Y,material,30,0,1,3015,3015,0,15,quiet|reader_Y|return_Y,reader_Y|return_Y,return_Y,multiple,multiple,unique correct
+r042,return_Y,material,30,1,1,,,,,quiet|reader_Y|return_Y,quiet|reader_Y|return_Y,quiet|reader_Y|return_Y,multiple,multiple,multiple
+r043,return_Y,inclusive,-30,0,1,3015,3015,0,15,quiet|reader_Y|return_Y,reader_Y|return_Y,reader_Y|return_Y,multiple,multiple,multiple
+r044,return_Y,inclusive,-30,1,1,,,,,quiet|reader_Y|return_Y,quiet|reader_Y|return_Y,quiet|reader_Y|return_Y,multiple,multiple,multiple
+r045,return_Y,inclusive,0,0,1,3015,3015,0,15,quiet|reader_Y|return_Y,reader_Y|return_Y,reader_Y|return_Y,multiple,multiple,multiple
+r046,return_Y,inclusive,0,1,1,,,,,quiet|reader_Y|return_Y,quiet|reader_Y|return_Y,quiet|reader_Y|return_Y,multiple,multiple,multiple
+r047,return_Y,inclusive,30,0,1,3015,3015,0,15,quiet|reader_Y|return_Y,reader_Y|return_Y,reader_Y|return_Y,multiple,multiple,multiple
+r048,return_Y,inclusive,30,1,1,,,,,quiet|reader_Y|return_Y,quiet|reader_Y|return_Y,quiet|reader_Y|return_Y,multiple,multiple,multiple
+r049,reader_Y,material,-30,0,1,3015,3000,15,15,quiet|reader_Y|return_Y,reader_Y|return_Y,reader_Y,multiple,multiple,unique correct
+r050,reader_Y,material,-30,1,1,,,,,quiet|reader_Y|return_Y,quiet|reader_Y|return_Y,quiet|reader_Y|return_Y,multiple,multiple,multiple
+r051,reader_Y,material,0,0,1,3015,3000,15,15,quiet|reader_Y|return_Y,reader_Y|return_Y,reader_Y,multiple,multiple,unique correct
+r052,reader_Y,material,0,1,1,,,,,quiet|reader_Y|return_Y,quiet|reader_Y|return_Y,quiet|reader_Y|return_Y,multiple,multiple,multiple
+r053,reader_Y,material,30,0,1,3015,3000,15,15,quiet|reader_Y|return_Y,reader_Y|return_Y,reader_Y,multiple,multiple,unique correct
+r054,reader_Y,material,30,1,1,,,,,quiet|reader_Y|return_Y,quiet|reader_Y|return_Y,quiet|reader_Y|return_Y,multiple,multiple,multiple
+r055,reader_Y,inclusive,-30,0,1,3015,3015,0,15,quiet|reader_Y|return_Y,reader_Y|return_Y,reader_Y|return_Y,multiple,multiple,multiple
+r056,reader_Y,inclusive,-30,1,1,,,,,quiet|reader_Y|return_Y,quiet|reader_Y|return_Y,quiet|reader_Y|return_Y,multiple,multiple,multiple
+r057,reader_Y,inclusive,0,0,1,3015,3015,0,15,quiet|reader_Y|return_Y,reader_Y|return_Y,reader_Y|return_Y,multiple,multiple,multiple
+r058,reader_Y,inclusive,0,1,1,,,,,quiet|reader_Y|return_Y,quiet|reader_Y|return_Y,quiet|reader_Y|return_Y,multiple,multiple,multiple
+r059,reader_Y,inclusive,30,0,1,3015,3015,0,15,quiet|reader_Y|return_Y,reader_Y|return_Y,reader_Y|return_Y,multiple,multiple,multiple
+r060,reader_Y,inclusive,30,1,1,,,,,quiet|reader_Y|return_Y,quiet|reader_Y|return_Y,quiet|reader_Y|return_Y,multiple,multiple,multiple
+r061,steady_X,material,-30,0,1,3000,3000,0,0,steady_X,steady_X,steady_X,unique correct,unique correct,unique correct
+r062,steady_X,material,-30,1,1,,,,,steady_X,steady_X,steady_X,unique correct,unique correct,unique correct
+r063,steady_X,material,0,0,1,3000,3000,0,0,steady_X,steady_X,steady_X,unique correct,unique correct,unique correct
+r064,steady_X,material,0,1,1,,,,,steady_X,steady_X,steady_X,unique correct,unique correct,unique correct
+r065,steady_X,material,30,0,1,3000,3000,0,0,steady_X,steady_X,steady_X,unique correct,unique correct,unique correct
+r066,steady_X,material,30,1,1,,,,,steady_X,steady_X,steady_X,unique correct,unique correct,unique correct
+r067,steady_X,inclusive,-30,0,1,3000,3000,0,0,steady_X,steady_X,steady_X,unique correct,unique correct,unique correct
+r068,steady_X,inclusive,-30,1,1,,,,,steady_X,steady_X,steady_X,unique correct,unique correct,unique correct
+r069,steady_X,inclusive,0,0,1,3000,3000,0,0,steady_X,steady_X,steady_X,unique correct,unique correct,unique correct
+r070,steady_X,inclusive,0,1,1,,,,,steady_X,steady_X,steady_X,unique correct,unique correct,unique correct
+r071,steady_X,inclusive,30,0,1,3000,3000,0,0,steady_X,steady_X,steady_X,unique correct,unique correct,unique correct
+r072,steady_X,inclusive,30,1,1,,,,,steady_X,steady_X,steady_X,unique correct,unique correct,unique correct
+r073,common_XY,material,-30,0,1,2985,2985,0,-15,common_XY,common_XY,common_XY,unique correct,unique correct,unique correct
+r074,common_XY,material,-30,1,1,,,,,common_XY,common_XY,common_XY,unique correct,unique correct,unique correct
+r075,common_XY,material,0,0,1,2985,2985,0,-15,common_XY,common_XY,common_XY,unique correct,unique correct,unique correct
+r076,common_XY,material,0,1,1,,,,,common_XY,common_XY,common_XY,unique correct,unique correct,unique correct
+r077,common_XY,material,30,0,1,2985,2985,0,-15,common_XY,common_XY,common_XY,unique correct,unique correct,unique correct
+r078,common_XY,material,30,1,1,,,,,common_XY,common_XY,common_XY,unique correct,unique correct,unique correct
+r079,common_XY,inclusive,-30,0,1,2985,2985,0,-15,common_XY,common_XY,common_XY,unique correct,unique correct,unique correct
+r080,common_XY,inclusive,-30,1,1,,,,,common_XY,common_XY,common_XY,unique correct,unique correct,unique correct
+r081,common_XY,inclusive,0,0,1,2985,2985,0,-15,common_XY,common_XY,common_XY,unique correct,unique correct,unique correct
+r082,common_XY,inclusive,0,1,1,,,,,common_XY,common_XY,common_XY,unique correct,unique correct,unique correct
+r083,common_XY,inclusive,30,0,1,2985,2985,0,-15,common_XY,common_XY,common_XY,unique correct,unique correct,unique correct
+r084,common_XY,inclusive,30,1,1,,,,,common_XY,common_XY,common_XY,unique correct,unique correct,unique correct
+r085,home_H,material,-30,0,1,3000,3000,0,0,home_H,home_H,home_H,unique correct,unique correct,unique correct
+r086,home_H,material,-30,1,1,,,,,home_H,home_H,home_H,unique correct,unique correct,unique correct
+r087,home_H,material,0,0,1,3000,3000,0,0,home_H,home_H,home_H,unique correct,unique correct,unique correct
+r088,home_H,material,0,1,1,,,,,home_H,home_H,home_H,unique correct,unique correct,unique correct
+r089,home_H,material,30,0,1,3000,3000,0,0,home_H,home_H,home_H,unique correct,unique correct,unique correct
+r090,home_H,material,30,1,1,,,,,home_H,home_H,home_H,unique correct,unique correct,unique correct
+r091,home_H,inclusive,-30,0,1,3000,3000,0,0,home_H,home_H,home_H,unique correct,unique correct,unique correct
+r092,home_H,inclusive,-30,1,1,,,,,home_H,home_H,home_H,unique correct,unique correct,unique correct
+r093,home_H,inclusive,0,0,1,3000,3000,0,0,home_H,home_H,home_H,unique correct,unique correct,unique correct
+r094,home_H,inclusive,0,1,1,,,,,home_H,home_H,home_H,unique correct,unique correct,unique correct
+r095,home_H,inclusive,30,0,1,3000,3000,0,0,home_H,home_H,home_H,unique correct,unique correct,unique correct
+r096,home_H,inclusive,30,1,1,,,,,home_H,home_H,home_H,unique correct,unique correct,unique correct
+r097,global_XYH,material,-30,0,1,2985,2985,0,-15,global_XYH,global_XYH,global_XYH,unique correct,unique correct,unique correct
+r098,global_XYH,material,-30,1,1,,,,,global_XYH,global_XYH,global_XYH,unique correct,unique correct,unique correct
+r099,global_XYH,material,0,0,1,2985,2985,0,-15,global_XYH,global_XYH,global_XYH,unique correct,unique correct,unique correct
+r100,global_XYH,material,0,1,1,,,,,global_XYH,global_XYH,global_XYH,unique correct,unique correct,unique correct
+r101,global_XYH,material,30,0,1,2985,2985,0,-15,global_XYH,global_XYH,global_XYH,unique correct,unique correct,unique correct
+r102,global_XYH,material,30,1,1,,,,,global_XYH,global_XYH,global_XYH,unique correct,unique correct,unique correct
+r103,global_XYH,inclusive,-30,0,1,2985,2985,0,-15,global_XYH,global_XYH,global_XYH,unique correct,unique correct,unique correct
+r104,global_XYH,inclusive,-30,1,1,,,,,global_XYH,global_XYH,global_XYH,unique correct,unique correct,unique correct
+r105,global_XYH,inclusive,0,0,1,2985,2985,0,-15,global_XYH,global_XYH,global_XYH,unique correct,unique correct,unique correct
+r106,global_XYH,inclusive,0,1,1,,,,,global_XYH,global_XYH,global_XYH,unique correct,unique correct,unique correct
+r107,global_XYH,inclusive,30,0,1,2985,2985,0,-15,global_XYH,global_XYH,global_XYH,unique correct,unique correct,unique correct
+r108,global_XYH,inclusive,30,1,1,,,,,global_XYH,global_XYH,global_XYH,unique correct,unique correct,unique correct
+r109,turn_Y,material,-30,0,1,3000,3000,0,0,heat_Y|retain_Y|turn_Y,heat_Y|retain_Y|turn_Y,heat_Y|turn_Y,multiple,multiple,multiple
+r110,turn_Y,material,-30,1,1,,,,,heat_Y|retain_Y|turn_Y,heat_Y|retain_Y|turn_Y,heat_Y|turn_Y,multiple,multiple,multiple
+r111,turn_Y,material,0,0,1,3000,3000,0,0,heat_Y|retain_Y|turn_Y,heat_Y|retain_Y|turn_Y,heat_Y|turn_Y,multiple,multiple,multiple
+r112,turn_Y,material,0,1,1,,,,,heat_Y|retain_Y|turn_Y,heat_Y|retain_Y|turn_Y,heat_Y|turn_Y,multiple,multiple,multiple
+r113,turn_Y,material,30,0,1,3000,3000,0,0,heat_Y|retain_Y|turn_Y,heat_Y|retain_Y|turn_Y,heat_Y|retain_Y|turn_Y,multiple,multiple,multiple
+r114,turn_Y,material,30,1,1,,,,,heat_Y|retain_Y|turn_Y,heat_Y|retain_Y|turn_Y,heat_Y|retain_Y|turn_Y,multiple,multiple,multiple
+r115,turn_Y,inclusive,-30,0,1,3000,3000,0,0,heat_Y|retain_Y|turn_Y,heat_Y|retain_Y|turn_Y,heat_Y|turn_Y,multiple,multiple,multiple
+r116,turn_Y,inclusive,-30,1,1,,,,,heat_Y|retain_Y|turn_Y,heat_Y|retain_Y|turn_Y,heat_Y|turn_Y,multiple,multiple,multiple
+r117,turn_Y,inclusive,0,0,1,3000,3000,0,0,heat_Y|retain_Y|turn_Y,heat_Y|retain_Y|turn_Y,heat_Y|turn_Y,multiple,multiple,multiple
+r118,turn_Y,inclusive,0,1,1,,,,,heat_Y|retain_Y|turn_Y,heat_Y|retain_Y|turn_Y,heat_Y|turn_Y,multiple,multiple,multiple
+r119,turn_Y,inclusive,30,0,1,3000,3000,0,0,heat_Y|retain_Y|turn_Y,heat_Y|retain_Y|turn_Y,heat_Y|retain_Y|turn_Y,multiple,multiple,multiple
+r120,turn_Y,inclusive,30,1,1,,,,,heat_Y|retain_Y|turn_Y,heat_Y|retain_Y|turn_Y,heat_Y|retain_Y|turn_Y,multiple,multiple,multiple
+r121,retain_Y,material,-30,0,1,3000,3000,0,0,heat_Y|retain_Y|turn_Y,heat_Y|retain_Y|turn_Y,heat_Y|retain_Y|turn_Y,multiple,multiple,multiple
+r122,retain_Y,material,-30,1,1,,,,,heat_Y|retain_Y|turn_Y,heat_Y|retain_Y|turn_Y,heat_Y|retain_Y|turn_Y,multiple,multiple,multiple
+r123,retain_Y,material,0,0,1,3000,3000,0,0,heat_Y|retain_Y|turn_Y,heat_Y|retain_Y|turn_Y,retain_Y,multiple,multiple,unique correct
+r124,retain_Y,material,0,1,1,,,,,heat_Y|retain_Y|turn_Y,heat_Y|retain_Y|turn_Y,retain_Y,multiple,multiple,unique correct
+r125,retain_Y,material,30,0,1,3000,3000,0,0,heat_Y|retain_Y|turn_Y,heat_Y|retain_Y|turn_Y,retain_Y,multiple,multiple,unique correct
+r126,retain_Y,material,30,1,1,,,,,heat_Y|retain_Y|turn_Y,heat_Y|retain_Y|turn_Y,retain_Y,multiple,multiple,unique correct
+r127,retain_Y,inclusive,-30,0,1,3000,3000,0,0,heat_Y|retain_Y|turn_Y,heat_Y|retain_Y|turn_Y,heat_Y|retain_Y|turn_Y,multiple,multiple,multiple
+r128,retain_Y,inclusive,-30,1,1,,,,,heat_Y|retain_Y|turn_Y,heat_Y|retain_Y|turn_Y,heat_Y|retain_Y|turn_Y,multiple,multiple,multiple
+r129,retain_Y,inclusive,0,0,1,3000,3000,0,0,heat_Y|retain_Y|turn_Y,heat_Y|retain_Y|turn_Y,retain_Y,multiple,multiple,unique correct
+r130,retain_Y,inclusive,0,1,1,,,,,heat_Y|retain_Y|turn_Y,heat_Y|retain_Y|turn_Y,retain_Y,multiple,multiple,unique correct
+r131,retain_Y,inclusive,30,0,1,3000,3000,0,0,heat_Y|retain_Y|turn_Y,heat_Y|retain_Y|turn_Y,retain_Y,multiple,multiple,unique correct
+r132,retain_Y,inclusive,30,1,1,,,,,heat_Y|retain_Y|turn_Y,heat_Y|retain_Y|turn_Y,retain_Y,multiple,multiple,unique correct
+r133,heat_Y,material,-30,0,1,3000,3000,0,0,heat_Y|retain_Y|turn_Y,heat_Y|retain_Y|turn_Y,heat_Y|turn_Y,multiple,multiple,multiple
+r134,heat_Y,material,-30,1,1,,,,,heat_Y|retain_Y|turn_Y,heat_Y|retain_Y|turn_Y,heat_Y|turn_Y,multiple,multiple,multiple
+r135,heat_Y,material,0,0,1,3000,3000,0,0,heat_Y|retain_Y|turn_Y,heat_Y|retain_Y|turn_Y,heat_Y|turn_Y,multiple,multiple,multiple
+r136,heat_Y,material,0,1,1,,,,,heat_Y|retain_Y|turn_Y,heat_Y|retain_Y|turn_Y,heat_Y|turn_Y,multiple,multiple,multiple
+r137,heat_Y,material,30,0,1,3000,3000,0,0,heat_Y|retain_Y|turn_Y,heat_Y|retain_Y|turn_Y,heat_Y|retain_Y|turn_Y,multiple,multiple,multiple
+r138,heat_Y,material,30,1,1,,,,,heat_Y|retain_Y|turn_Y,heat_Y|retain_Y|turn_Y,heat_Y|retain_Y|turn_Y,multiple,multiple,multiple
+r139,heat_Y,inclusive,-30,0,1,3000,3000,0,0,heat_Y|retain_Y|turn_Y,heat_Y|retain_Y|turn_Y,heat_Y|turn_Y,multiple,multiple,multiple
+r140,heat_Y,inclusive,-30,1,1,,,,,heat_Y|retain_Y|turn_Y,heat_Y|retain_Y|turn_Y,heat_Y|turn_Y,multiple,multiple,multiple
+r141,heat_Y,inclusive,0,0,1,3000,3000,0,0,heat_Y|retain_Y|turn_Y,heat_Y|retain_Y|turn_Y,heat_Y|turn_Y,multiple,multiple,multiple
+r142,heat_Y,inclusive,0,1,1,,,,,heat_Y|retain_Y|turn_Y,heat_Y|retain_Y|turn_Y,heat_Y|turn_Y,multiple,multiple,multiple
+r143,heat_Y,inclusive,30,0,1,3000,3000,0,0,heat_Y|retain_Y|turn_Y,heat_Y|retain_Y|turn_Y,heat_Y|retain_Y|turn_Y,multiple,multiple,multiple
+r144,heat_Y,inclusive,30,1,1,,,,,heat_Y|retain_Y|turn_Y,heat_Y|retain_Y|turn_Y,heat_Y|retain_Y|turn_Y,multiple,multiple,multiple
+r145,odd_Y,material,-30,0,0,2975,2975,0,-25,late_Y|steady_Y,NONE,NONE,multiple,no fit,no fit
+r146,odd_Y,material,-30,1,0,,,,,late_Y|steady_Y,late_Y|steady_Y,late_Y|steady_Y,multiple,multiple,multiple
+r147,odd_Y,material,0,0,0,2975,2975,0,-25,late_Y|steady_Y,NONE,NONE,multiple,no fit,no fit
+r148,odd_Y,material,0,1,0,,,,,late_Y|steady_Y,late_Y|steady_Y,late_Y|steady_Y,multiple,multiple,multiple
+r149,odd_Y,material,30,0,0,2975,2975,0,-25,late_Y|steady_Y,NONE,NONE,multiple,no fit,no fit
+r150,odd_Y,material,30,1,0,,,,,late_Y|steady_Y,late_Y|steady_Y,late_Y|steady_Y,multiple,multiple,multiple
+r151,odd_Y,inclusive,-30,0,0,2975,2975,0,-25,late_Y|steady_Y,NONE,NONE,multiple,no fit,no fit
+r152,odd_Y,inclusive,-30,1,0,,,,,late_Y|steady_Y,late_Y|steady_Y,late_Y|steady_Y,multiple,multiple,multiple
+r153,odd_Y,inclusive,0,0,0,2975,2975,0,-25,late_Y|steady_Y,NONE,NONE,multiple,no fit,no fit
+r154,odd_Y,inclusive,0,1,0,,,,,late_Y|steady_Y,late_Y|steady_Y,late_Y|steady_Y,multiple,multiple,multiple
+r155,odd_Y,inclusive,30,0,0,2975,2975,0,-25,late_Y|steady_Y,NONE,NONE,multiple,no fit,no fit
+r156,odd_Y,inclusive,30,1,0,,,,,late_Y|steady_Y,late_Y|steady_Y,late_Y|steady_Y,multiple,multiple,multiple
+r157,remote_Y,material,-30,0,0,3015,3000,15,15,quiet|reader_Y|return_Y,reader_Y|return_Y,reader_Y,multiple,multiple,unique wrong
+r158,remote_Y,material,-30,1,0,,,,,quiet|reader_Y|return_Y,quiet|reader_Y|return_Y,quiet|reader_Y|return_Y,multiple,multiple,multiple
+r159,remote_Y,material,0,0,0,3015,3000,15,15,quiet|reader_Y|return_Y,reader_Y|return_Y,reader_Y,multiple,multiple,unique wrong
+r160,remote_Y,material,0,1,0,,,,,quiet|reader_Y|return_Y,quiet|reader_Y|return_Y,quiet|reader_Y|return_Y,multiple,multiple,multiple
+r161,remote_Y,material,30,0,0,3015,3000,15,15,quiet|reader_Y|return_Y,reader_Y|return_Y,reader_Y,multiple,multiple,unique wrong
+r162,remote_Y,material,30,1,0,,,,,quiet|reader_Y|return_Y,quiet|reader_Y|return_Y,quiet|reader_Y|return_Y,multiple,multiple,multiple
+r163,remote_Y,inclusive,-30,0,0,3015,3000,15,15,quiet|reader_Y|return_Y,reader_Y|return_Y,NONE,multiple,multiple,no fit
+r164,remote_Y,inclusive,-30,1,0,,,,,quiet|reader_Y|return_Y,quiet|reader_Y|return_Y,quiet|reader_Y|return_Y,multiple,multiple,multiple
+r165,remote_Y,inclusive,0,0,0,3015,3000,15,15,quiet|reader_Y|return_Y,reader_Y|return_Y,NONE,multiple,multiple,no fit
+r166,remote_Y,inclusive,0,1,0,,,,,quiet|reader_Y|return_Y,quiet|reader_Y|return_Y,quiet|reader_Y|return_Y,multiple,multiple,multiple
+r167,remote_Y,inclusive,30,0,0,3015,3000,15,15,quiet|reader_Y|return_Y,reader_Y|return_Y,NONE,multiple,multiple,no fit
+r168,remote_Y,inclusive,30,1,0,,,,,quiet|reader_Y|return_Y,quiet|reader_Y|return_Y,quiet|reader_Y|return_Y,multiple,multiple,multiple
