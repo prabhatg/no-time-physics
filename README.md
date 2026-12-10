@@ -1,8 +1,8 @@
 # Physics without fundamental time
 
-**B230 · First of five studies.** The clocks met at 120 and 72 ticks. Every displayed signal matched across two trips, yet an independent rail measured 36 and 48 marks. Even a sensor at the physical port can give the wrong answer when the signal speed changes. [G653 experiment](experiments/G653/result.md) · [Agent B’s challenge](campaign/agent-a/peer/G653-medium/README.md)
+**B230 · Two of five studies.** The same signal counts, recoil and energy populations can give opposite interference readings. [G654](experiments/G654/result.md) tests how far the same physical exchanges can predict different clocks. [G653](experiments/G653/result.md) shows why a ruler must be checked separately.
 
-[Evidence through T609 and G653](docs/evidence.md) · [What makes a clock agree with an energy measurement?](docs/theory-B230-G653.md) · [Original study and separate challenge](campaign/releases/B230-G653.zip) · [Checksum](campaign/releases/B230-G653.sha256)
+[What could make time emerge?](docs/theory-B230-G654.md) · [Evidence through T609 and G654](docs/evidence.md) · [Both original studies and follow-ups](campaign/releases/B230-G654.zip) · [Checksum](campaign/releases/B230-G654.sha256) · [First B230 snapshot](docs/evidence_B230-G653.md)
 
 ## Previous release
 
