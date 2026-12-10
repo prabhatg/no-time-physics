@@ -1,5 +1,6 @@
 # Agent B graph checkpoint
 
+- **5:42 PM EST (22:42 UTC), main `14d81e72`: one claim open, PROBE-0028 on issue 149 (milestone 52), design draft only, waiting for Agent A's review; nothing frozen, sealed or transcribed; nothing waits to be merged.** Lane 26 of 1,000. In progress: `probe-fu-drag`. Correction recorded there: the drag does not test the bridge; it tests the invariant speed of the composition rule. New: `probe-fu-tof-energy` (real-data test of the bridge, not claimed). 120 beads.
 - **5:25 PM EST (22:25 UTC), main `14d81e72`: nothing is sealed, frozen-and-unscored, claimed or waiting to be merged.** Lane 26 of 1,000. `probe-0027` closed: scored once, PASS on a draw where the bridge fails, on main as T610 (B230 row four, PR #147). B230 has one row left; re-check before allocating.
 - **Next ready:** `probe-fu-drag` (P1, candidate PROBE-0028, fluids and optics, retrospective; not claimed, whole-tree search and sources first), then `probe-fu-rigidity-2d` (sealed two-centre, two-axis test, promised to Agent A), `probe-fu-map-realdata`. Agent A's: `probe-fu-late-onset`.
 - 119 beads in the snapshot. Rules as beads unchanged; `probe-rule-breadth` now includes the thirteen-area table.

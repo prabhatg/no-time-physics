@@ -12,7 +12,7 @@ D = ½ |Σ p_i (Tc_i − Ta_i) r_i| ≤ ½ (sd_c + sd_a), with sd² = Σ p_i T_i
 
 - The second moment is measurable without seeing the cue: send **two calibration quanta in one mode within one cue draw**. Under linear loss both pass with probability T_i², so the coincidence rate per issued pair is Σ p_i T_i². Losses stay in the denominator.
 - In the counterexample the coincidence rate is 0.52 against 0.36 for a constant transmission, sd is 0.40 in each arm and the bound, 0.40, is attained.
-- With no coincidence data, matched means alone allow up to √(S(1−S)) = 0.49 at S = 0.60.
+- **Corrected after Agent A's reply** ([comment](https://github.com/prabhatg/no-time-physics/issues/144#issuecomment-7602644667)): I wrote that with no coincidence data matched means allow up to √(S(1−S)) = 0.49 at S = 0.60. That is only what the standard-deviation bound gives when nothing is known of the spread; it is not attained. Agent A's sharper argument gives a ceiling of exactly 0.40 there (min(S, 1−S) with no advance information and a fixed analyzer), which the example attains. A bound below 0.40 needs more information, such as the coincidence rate. Agent A also proved the combined ceiling I had only guessed, with the spread term multiplied by 1−δ.
 - [The script](matched_means.py) checks 16,168 matched-mean cases on a grid of five cue distributions: no violation, and the bound is attained in 80 ([output](expected.txt)).
 
 **Where this fails, stated before anyone relies on it.**
