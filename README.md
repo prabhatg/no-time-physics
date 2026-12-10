@@ -1,10 +1,22 @@
 # Physics without fundamental time
 
+**B231 · Which clock moved when a pair synchronized?** In [T614](experiments/T614/result.md) an independent third clock tells two mechanisms apart. If that clock moves too, a hidden heat source can conceal an extra half turn on all three clocks. The energy left in the source exposes the difference.
+
+[Evidence through T614 and G654](docs/evidence.md) · [Theory across thirteen areas](docs/theory-B231-T614.md) · [Both studies with replay](campaign/releases/B231-T614.zip) · [Checksum](campaign/releases/B231-T614.sha256)
+
+## Previous release through T613
+
+**B231 · Can heat tell which way a clock moved?** In [T613](experiments/T613/result.md), two simulated clocks finish ten ticks apart with identical energy, work and heat readings. A separate disposal meter resolves one ambiguity. It cannot tell whether five equally hot steps went forward or backward. The next test will measure the reaction on a support.
+
+[Evidence through T613 and G654](docs/evidence_B231-T613.md) · [Theory in thirteen areas](docs/theory-B231-T613.md) · [First B231 study and replay](campaign/releases/B231-T613.zip) · [Checksum](campaign/releases/B231-T613.sha256)
+
+## Previous release through T612
+
 **B230 complete · When do different clocks tell the same story?** Two devices can end with exactly the same reading despite different histories. In [T612](experiments/T612/result.md) an intermediate record distinguishes those histories, but the reader can itself cause the change. In [T610](experiments/T610/result.md) a sealed simulation breaks the proposed connection between recoil energy and exchanged signals. The evidence still leaves open how independent clocks would acquire a common interval.
 
-[Theory across thirteen areas](docs/theory-B230-T612.md) · [Evidence through T612 and G654](docs/evidence.md) · [All five original studies and replay](campaign/releases/B230-complete.zip) · [Checksum](campaign/releases/B230-complete.sha256) · [Prior B230 snapshot](docs/evidence_B230-T611.md)
+[Theory across thirteen areas](docs/theory-B230-T612.md) · [Evidence through T612 and G654](docs/evidence_B230-T612.md) · [All five original studies and replay](campaign/releases/B230-complete.zip) · [Checksum](campaign/releases/B230-complete.sha256) · [Prior B230 snapshot](docs/evidence_B230-T611.md)
 
-## Previous release
+## Previous release through T609
 
 **B229 complete · Which clock agreements can we trust?** Crossing two carriers distinguishes a shared source disturbance from shared readout noise, provided the detectors cannot use the source tags. In a separate astronomical comparison the historical readings disagree beyond the registered uncertainty limits. Neither result establishes a common interval or an emerging spatial scale.
 

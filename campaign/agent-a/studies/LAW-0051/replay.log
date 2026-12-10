@@ -1,0 +1,100 @@
+protocol.md: OK
+settings.csv: OK
+cases.csv: OK
+infer.py: OK
+predict.py: OK
+forecast.csv: OK
+FORMAL.md: OK
+FROZEN.sha256: OK
+HISTORY.md: OK
+Heat.lean: OK
+README.md: OK
+apparatus.py: OK
+audit.py: OK
+cases.csv: OK
+environment.txt: OK
+figure.py: OK
+forecast.csv: OK
+heat.expected: OK
+heat.smt2: OK
+heat.svg: OK
+infer.py: OK
+predict.py: OK
+protocol.md: OK
+records.csv: OK
+replay.sh: OK
+results.csv: OK
+revisions.csv: OK
+score.py: OK
+scores.csv: OK
+settings.csv: OK
+truth.csv: OK
+verify_history.py: OK
+freeze 7 files verified against study tree 48d0731f3867715b4ba7af1725fea5457820f98e
+score 18 files verified against study tree 57986c4bfde30672a5dad6eb181620ea57aa46fc
+Python 3.12.16
+protocol.md: OK
+settings.csv: OK
+cases.csv: OK
+infer.py: OK
+predict.py: OK
+forecast.csv: OK
+compared 6615 fields, differences 0
+all old exact 36 within 135 available 315 issued 315
+all gross exact 96 within 192 available 270 issued 315
+all split exact 90 within 150 available 225 issued 315
+all interval hits 210 of 225
+matched old exact 24 within 93 available 225 issued 225
+matched gross exact 72 within 159 available 225 issued 225
+matched split exact 90 within 150 available 225 issued 225
+matched interval hits 210 of 225
+conditional old exact 15 within 51 available 150 issued 150
+conditional gross exact 63 within 117 available 150 issued 150
+conditional split exact 90 within 150 available 150 issued 150
+conditional interval hits 150 of 150
+quiet 15 15 15 15 of 15
+inlet 0 15 15 15 of 15
+shunt 12 15 15 15 of 15
+combined 0 15 15 15 of 15
+store_release 12 15 15 15 of 15
+export 0 15 15 15 of 15
+one_dump 12 15 15 15 of 15
+five_back 0 0 15 15 of 15
+five_warm 15 12 0 15 of 15
+wrong_bath 12 15 0 15 of 15
+mixed_back 0 0 15 15 of 15
+mixed_warm 3 3 0 15 of 15
+hidden_inlet 0 0 0 0 of 15
+cancel 12 12 0 15 of 15
+weak_back 0 12 15 15 of 15
+315 balanced ledgers and residual checks. All 21 matched groups reproduce the signed gaps.
+Quiet versus combined minimum point gap 6. Opposite extreme drifts let the bands touch.
+Lean (version 4.14.0, x86_64-unknown-linux-gnu, commit 410fab728470, Release)
+Z3 version 4.13.3 - 64 bit
+FORMAL.md: OK
+FROZEN.sha256: OK
+HISTORY.md: OK
+Heat.lean: OK
+README.md: OK
+apparatus.py: OK
+audit.py: OK
+cases.csv: OK
+environment.txt: OK
+figure.py: OK
+forecast.csv: OK
+heat.expected: OK
+heat.smt2: OK
+heat.svg: OK
+infer.py: OK
+predict.py: OK
+protocol.md: OK
+records.csv: OK
+replay.sh: OK
+results.csv: OK
+revisions.csv: OK
+score.py: OK
+scores.csv: OK
+settings.csv: OK
+truth.csv: OK
+verify_history.py: OK
+LAW-0051 clean replay passed

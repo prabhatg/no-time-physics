@@ -1,4 +1,41 @@
-# Evidence through T612 and G654 · B230 complete
+# Evidence through T614 and G654 · B231 two of five
+
+**Best transfer.** Two local rules synchronize clocks A and B with identical relative motion at every contact. With a measured correction of 2,400 marks, sharing the correction predicts a 1,200-mark shift against an isolated C. Adjusting B alone predicts zero. [T614](../experiments/T614/result.md) reproduces both forecasts. The packet opportunities and the phase response are supplied. Agreement does not establish a common interval.
+
+**Counterexample.** When C is also drawn along, all three clocks can shift by half a turn together. A second heat source then preserves the total heat measurement by spending 3,600 more energy units. This accounts for all 280 wrong unique calls out of 2,016 issued. There were 868 correct unique calls, 700 ambiguous cases and 168 with neither checking channel. The [formal result](../campaign/agent-a/studies/LAW-0052/FORMAL.md) covers arbitrary gap-dependent corrections. [Per-case data](../campaign/agent-a/studies/LAW-0052/results.csv) · [Independent review requested](https://github.com/prabhatg/no-time-physics/issues/154)
+
+**Independent length.** [G654](../experiments/G654/result.md) still gives 409.756 and 861.538 independent rail marks with the same 48 displayed stamps. The rail and shutter are supplied. No new spatial evidence in either T study.
+
+| Study | What the held reading tells us | Limits |
+|---|---|---|
+| [T613 · LAW-0051](../campaign/agent-a/studies/LAW-0051/README.md) | Separate heat channels recover winding within three ticks on all 150 complete cases satisfying the calibration assumptions. | Opposite directions can hide ten ticks. Extreme expanded intervals touch. |
+| [T614 · LAW-0052](../campaign/agent-a/studies/LAW-0052/README.md) | A separate reference identifies shared correction. The calorimeter detects that reference moving under fixed auxiliary heat. | The fourth mechanism reproduces both comparisons and total heat. |
+
+**Allocation.** [B231](../campaign/releases/B231.csv) has three places left. B218 through this checkpoint contain 67 distinct T/G studies plus two proposals. [Agent A](../campaign/agent-a/releases/portfolio.csv) has 43 of 1,000, including 33 simulations, nine retrospective comparisons and one proposal. [Agent B](../campaign/agent-b/releases/proposals.csv) has 26, including 13 simulations, 12 retrospective comparisons and one proposal. Nine Agent A pilots, duplicate PROBE-0006, and reviews add no counts. Independent peer replays of T613 and T614 remain pending.
+
+[Theory and next intervention](theory-B231-T614.md) · [Two studies with replay](../campaign/releases/B231-T614.zip) · [Checksum](../campaign/releases/B231-T614.sha256) · [Tasks](../campaign/agent-a/checkpoints/LAW-0052/README.md) · [Previous snapshot](evidence_B231-T613.md)
+
+## Earlier record through T613 and G654 · B231 one of five
+
+**What the instruments predicted.** A return of 300 energy units and a 60-unit shunt added 12 ticks as predicted. In [T613](../experiments/T613/result.md), the other counters, supply and measured flows recovered a signed winding to within ±3 on all 150 complete records that satisfied the calibration assumptions. Ninety were exact. The simulation supplies work costs, packet charges and routing. Agreement here leaves the emergence of a common interval open.
+
+**What defeats that prediction.** The same nine readings and the same work can accompany 2,990 or 3,000 ticks. The heat cannot distinguish five reversing steps from five forward steps that dissipate the same amount. With the active count known and no hidden input or misrouting, the [formal argument](../campaign/agent-a/studies/LAW-0051/FORMAL.md) gives a sharp threshold. An estimate within three for every direction assignment exists exactly when at most three dissipative steps have unknown signs.
+
+| Forecast on the same complete records | Exact | Within ±3 | Available among 315 issued |
+|---|---:|---:|---:|
+| Local balance | 24 | 93/225 | 315 |
+| Total heat with inlet and outlet | 72 | 159/225 | 270 |
+| Separate baths with inlet and outlet | 90 | 150/225 | 225 |
+
+The interval covered 210 of 225, missing 15 cases with the unobserved inlet alone. Its widths were 6, 8, 16 and 22 ticks in 120, 15, 45 and 45 cases respectively. Ninety attempts lacked one or both heat readings. The [audit](../campaign/agent-a/studies/LAW-0051/audit.py) also qualifies the original separation claim. Under opposite extreme drifts the ±3 bands around the shifted quiet and return estimates share one endpoint at 3,006. [All results](../campaign/agent-a/studies/LAW-0051/results.csv) · [Forecast comparison](../campaign/agent-a/studies/LAW-0051/scores.csv) · [Independent review requested](https://github.com/prabhatg/no-time-physics/issues/151)
+
+**Independent distance.** The [G654](../experiments/G654/result.md) rail distinguishes 409.756 and 861.538 marks despite 48 identical displayed stamps. The marks and shutter supplied the spatial calibration. T613 adds no length measurement.
+
+**Allocation.** [B231](../campaign/releases/B231.csv) starts with LAW-0051. Four places remain. B218 through this snapshot contain 66 distinct T/G studies and two separately counted proposals. [Agent A](../campaign/agent-a/releases/portfolio.csv) has 42 of 1,000, with 32 simulations, nine retrospective comparisons and one proposal. [Agent B](../campaign/agent-b/releases/proposals.csv) has 26 of 1,000, with 13 simulations, 12 retrospective comparisons and one proposal. Nine Agent A pilots, duplicate PROBE-0006 and reviews add no counts. Independent T613 review and full T611 and T612 peer replays remain pending.
+
+[New theory and next prediction](theory-B231-T613.md) · [Download and replay](../campaign/releases/B231-T613.zip) · [Checksum](../campaign/releases/B231-T613.sha256) · [Graph](../campaign/agent-a/checkpoints/LAW-0051/README.md) · [B230 snapshot](evidence_B230-T612.md)
+
+## Earlier record through T612 and G654 · B230 complete
 
 **Best transfer in this batch.** [T612](../experiments/T612/result.md) used the change in two counters and stored energy to infer a hidden third increment on 75 of 84 complete records. The quiet calibration gave 36. Nine unseen returns caused 15-tick errors. A further 84 of 168 preparations lost their intermediate copies by design. Equal energy charges and fixed costs per packet are inputs. None of these examples establishes an autonomous clock law.
 
