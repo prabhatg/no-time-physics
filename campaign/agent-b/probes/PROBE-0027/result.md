@@ -110,4 +110,4 @@ Standard library only; the figure needs matplotlib. From this directory, with an
 python3 post-score/replay.py /tmp/probe-0027-replay figure
 ```
 
-It checks every commitment, issues the four parts again from the revealed world and joint seed, reruns both procedures, the comparison, the scorer and the tables, and compares each with the committed file. The [replay log](clean-replay.log) is from a `git archive` on Python 3.13.18 and 3.11.18.
+It checks every commitment, issues the four parts again from the revealed world and joint seed, reruns both procedures, the comparison, the scorer and the tables, and compares each with the committed file. The [replay log](clean-replay.log) is from a `git archive` on Python 3.13.18 and 3.11.18. **The files of record are from 3.13.18 and replay byte for byte there. On 3.11.18 the count report and the score differ in the last digits** (a different order of floating-point summation); every call and count is equal and every number agrees within 10⁻⁹. The same was recorded for the rehearsal at the freeze.

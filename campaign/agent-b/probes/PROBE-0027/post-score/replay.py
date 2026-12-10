@@ -9,6 +9,9 @@ Usage: python3 post-score/replay.py <empty work dir> [figure]      (from the stu
    The commitments in step 1 are always checked on the original compressed bytes.
 3. The frozen procedures are run again on the opened parts and compared with the committed reports.
 4. The frozen scorer is run again and compared with score.json.  This is a replay; the score of record was run once.
+   The files of record were written by Python 3.13.18.  Another interpreter can sum floating-point numbers in a
+   different order, so a report that is not byte-identical is compared value by value: every string, integer, boolean
+   and key must be equal and every number equal within 1e-9.  The line printed says which of the two was found.
 5. The tables made after the score, and the figure, are made again and compared."""
 import gzip, hashlib, json, pathlib, subprocess, sys, zlib
 
@@ -28,6 +31,26 @@ def say(label, good):
 def same(label, a, b):
     global ok
     good = pathlib.Path(a).read_bytes() == rb(b); ok = ok and good; print("  %s against committed %s: %s" % (label, b, "identical" if good else "DIFFERENT"))
+
+
+def close(x, y):
+    if isinstance(x, bool) or isinstance(y, bool) or isinstance(x, (str, type(None))) or isinstance(y, (str, type(None))):
+        return x == y and type(x) is type(y)
+    if isinstance(x, (int, float)) and isinstance(y, (int, float)):
+        return (x == y) if isinstance(x, int) and isinstance(y, int) else abs(x - y) <= 1e-9 * max(1.0, abs(x), abs(y))
+    if isinstance(x, dict) and isinstance(y, dict):
+        return x.keys() == y.keys() and all(close(x[k], y[k]) for k in x)
+    if isinstance(x, list) and isinstance(y, list):
+        return len(x) == len(y) and all(close(p, q) for p, q in zip(x, y))
+    return False
+
+
+def same_report(label, a, b):
+    global ok
+    if pathlib.Path(a).read_bytes() == rb(b):
+        print("  %s against committed %s: identical" % (label, b)); return
+    good = close(json.load(open(a)), json.loads(rb(b))); ok = ok and good
+    print("  %s against committed %s: %s" % (label, b, "every call and count equal, every number within 1e-9; bytes differ in the last digits" if good else "DIFFERENT"))
 
 
 def run(*args):
@@ -69,9 +92,9 @@ print("  energy-only:", run("procedures/energy_only.py", "issued/ladder.csv.gz",
 run("procedures/count_only.py", "issued/trips.csv", "issued/survey.csv.gz", work / "count.json")
 run("procedures/combine.py", work / "energy.json", work / "count.json", work / "calls.json")
 for name in ("energy", "count", "calls"):
-    same("%s.json" % name, work / ("%s.json" % name), "forecasts/agent-b/%s.json" % name)
+    same_report("%s.json" % name, work / ("%s.json" % name), "forecasts/agent-b/%s.json" % name)
 print("  scorer:", run("evaluator/score.py", work / "calls.json", work / "energy.json", work / "count.json", "reveal/reunion.csv", "reveal/hidden.json", work / "score.json"))
-same("score.json", work / "score.json", "score.json")
+same_report("score.json", work / "score.json", "score.json")
 run("post-score/extras.py", work / "extras.json"); same("extras.json", work / "extras.json", "post-score/extras.json")
 if len(sys.argv) > 2:
     run("figure.py", work / "figure.svg"); same("figure.svg", work / "figure.svg", "figure.svg")
