@@ -1,0 +1,291 @@
+{
+  "sixteen": {
+    "rank": 8,
+    "choices": 410338673,
+    "answer": null
+  },
+  "adjacent": {
+    "solution": {
+      "rank": 15,
+      "choices": 1,
+      "answer": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ]
+    },
+    "omissions": [
+      17,
+      17,
+      17,
+      17,
+      17,
+      17,
+      17,
+      17,
+      17,
+      17,
+      17,
+      17,
+      17,
+      17,
+      17
+    ],
+    "precision": {
+      "distances": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        13,
+        11,
+        9,
+        7,
+        5,
+        3,
+        1,
+        1
+      ],
+      "multiplier": 106,
+      "forecast": 120,
+      "forecast_pass": false,
+      "max_error_rad": 0.106,
+      "allowed_link_rad_for_001": 9.433962264150943e-05
+    }
+  },
+  "vacuum": {
+    "solution": {
+      "rank": 15,
+      "choices": 1,
+      "answer": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ]
+    },
+    "omissions": [
+      17,
+      17,
+      17,
+      17,
+      17,
+      17,
+      17,
+      17,
+      17,
+      17,
+      17,
+      17,
+      17,
+      17,
+      17
+    ],
+    "precision": {
+      "distances": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "multiplier": 15,
+      "forecast": 15,
+      "forecast_pass": true,
+      "max_error_rad": 0.015,
+      "allowed_link_rad_for_001": 0.0006666666666666666
+    }
+  },
+  "violations": {
+    "linear": [
+      0,
+      0,
+      0
+    ],
+    "square": [
+      8,
+      15,
+      15
+    ],
+    "reflected": [
+      0,
+      3,
+      4
+    ],
+    "winding": [
+      0,
+      0,
+      0
+    ]
+  },
+  "reflected_test": [
+    0.9914865498419504,
+    0.4957432749209758,
+    0.18374951781657073,
+    0.4978670881475173
+  ],
+  "failures": {
+    "1": {
+      "linear": 0,
+      "square": 0,
+      "reflected": 0,
+      "winding": 0
+    },
+    "2": {
+      "linear": 0,
+      "square": 1,
+      "reflected": 1,
+      "winding": 0
+    },
+    "3": {
+      "linear": 0,
+      "square": 3,
+      "reflected": 2,
+      "winding": 0
+    },
+    "4": {
+      "linear": 0,
+      "square": 7,
+      "reflected": 4,
+      "winding": 0
+    },
+    "5": {
+      "linear": 0,
+      "square": 15,
+      "reflected": 9,
+      "winding": 0
+    },
+    "6": {
+      "linear": 0,
+      "square": 31,
+      "reflected": 20,
+      "winding": 0
+    },
+    "7": {
+      "linear": 0,
+      "square": 51,
+      "reflected": 43,
+      "winding": 0
+    },
+    "8": {
+      "linear": 0,
+      "square": 121,
+      "reflected": 91,
+      "winding": 0
+    },
+    "9": {
+      "linear": 0,
+      "square": 234,
+      "reflected": 191,
+      "winding": 0
+    },
+    "10": {
+      "linear": 0,
+      "square": 488,
+      "reflected": 398,
+      "winding": 0
+    },
+    "11": {
+      "linear": 0,
+      "square": 921,
+      "reflected": 824,
+      "winding": 0
+    },
+    "12": {
+      "linear": 0,
+      "square": 2016,
+      "reflected": 1697,
+      "winding": 0
+    },
+    "13": {
+      "linear": 0,
+      "square": 3771,
+      "reflected": 3480,
+      "winding": 0
+    },
+    "14": {
+      "linear": 0,
+      "square": 7513,
+      "reflected": 8191,
+      "winding": 0
+    },
+    "15": {
+      "linear": 0,
+      "square": 15787,
+      "reflected": 14489,
+      "winding": 0
+    },
+    "16": {
+      "linear": 0,
+      "square": 31583,
+      "reflected": 29440,
+      "winding": 0
+    }
+  },
+  "mismatches": {
+    "linear": 0,
+    "square": 62542,
+    "reflected": 58880,
+    "winding": 0
+  },
+  "three_clocks": {
+    "linear": [
+      4,
+      8,
+      12
+    ],
+    "square": [
+      16,
+      16,
+      12
+    ],
+    "reflected": [
+      4,
+      7,
+      12
+    ],
+    "winding": [
+      4,
+      8,
+      12
+    ]
+  }
+}

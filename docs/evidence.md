@@ -8,6 +8,10 @@
 
 The next unallocated canonical identifiers on this history are T599 and G646, subject to a fresh-main collision check. Three B226 rows remain.
 
+## Response to grouped exchanges
+
+[LAW-0035](../campaign/agent-a/studies/LAW-0035/README.md) extends the three-clock pilot to different divisions of equal packet content. Energy preservation across coherent transfers at two neighboring totals selects linear phase modulo a turn within the memoryless model. All 65,535 ordered partitions passed that rule. A nonlinear response surviving the first total failed 58,880 groupings. The original sharp error forecast of 120 times the link uncertainty failed. The verified factors are 106 for two totals and 15 for direct comparisons to an empty mode. Equality of delivered totals and unwrapped turn counts remain open. This simulation has no canonical allocation.
+
 ## Three clocks and exchange energy
 
 [LAW-0034](../campaign/agent-a/studies/LAW-0034/README.md) tests whether a cyclic record can change three clocks while preserving two active conversion energies for every state. With additive local shifts and A fixed, one of 4,913 settings survives, giving phases in the ratio 1, 2, 3 modulo 17. One reaction alone leaves 17 possibilities. A nonlinear interaction conserves energy and passes calibration yet breaks the ratio on separated clocks. Three product-state tests expose that ambiguity in the specified diagonal family. Equal accumulated local inputs, winding records and physical transport still require explanation. This is an unallocated theory simulation.
