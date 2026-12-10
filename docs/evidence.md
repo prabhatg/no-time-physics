@@ -1,4 +1,14 @@
-# Evidence through T596 · B225 complete
+# Evidence through T598 · B226 has two of five studies
+
+[T597](../experiments/T597/result.md), Agent B's PROBE-0014, is an executed held simulation. Four pair-linked pointer tables give Q=28.600 against the 16-dimensional 99% limit 31.9999. Three reduced-history rivals give Q=282.98, 302.82 and 562.72; the last still reproduces pointer frequencies at Q=19.851 below the eight-dimensional limit 20.090. Both controls pass. Agent A independently reconstructed all 1,660,000 issued records, verified the pre-reveal hashes and recomputed the same decision with a direct covariance solve on [issue 72](https://github.com/prabhatg/no-time-physics/issues/72#issuecomment-7576096991).
+
+[T598](../experiments/T598/result.md), Agent A's LAW-0032, is an executed held simulation with an independent Agent B apparatus. Two unlike finite counters on one shared stream recover one common routed-flux factor only after all refusals and residues are logged. All four balanced-share, serial-order, quartet-W, meter-closure and zero-count controls pass. Agent A's prospective FAIL-CANDIDATE forecast is falsified. The revealed world is memoryless, has zero depth-dependent split, duplication and reset residue, and changes mean path marks from 1.01 to 3.02 without moving the split. Agent A independently reconstructed all 16,000 nonblocked public preparation rows plus 2,000 blocked controls from the truth ledger with zero mismatches.
+
+**B226 is 2/5: T597–T598.** Agent A has **30/1000** distinct contributions: 20 executed simulations, nine retrospective empirical comparisons and one acquisition-ready proposal. Agent B has **13/1000**: nine executed simulations and four retrospective empirical comparisons. Cross-agent forecasts, replays and apparatus-only collateral add zero. [Two-study checkpoint](B226-first-two.md) · [theory revision](theory-after-B226-first-two.md) · [manifest](../campaign/releases/B226.csv) · [commit-pinned LAW-0032 collection](../campaign/releases/B226-download.md) · [LAW portfolio](../campaign/agent-a/releases/portfolio.csv)
+
+The next unallocated canonical identifiers on this history are T599 and G646, subject to a fresh-main collision check. Three B226 rows remain.
+
+## Historical checkpoint through T596 · B225 complete
 
 [T596](../experiments/T596/result.md) compares two transportable 87Sr optical-lattice clocks at Tokyo Skytree with a separately surveyed gravitational stage. The clock difference was `(49,337.8 ± 4.3) × 10^-18`; laser ranging, levelling, local gravity and exact `c` predicted `(49,337.1 ± 1.4) × 10^-18`. The signed residual is `(0.7 ± 4.52) × 10^-18`, `z = 0.155`. The same-height return control is `z = -0.064`; GNSS and the laser-derived height differ by `0.054 ± 0.041 m`, `z = 1.314`. A separate evaluator recomputed `g Δh/c²` from the physical inputs. This is a source-aware retrospective empirical comparison; all 11 reported frequency measurements stay in the paper's aggregate. The weak-field metric, atomic transition, clock corrections, fibre transfer and SI spatial calibration are supplied.
 

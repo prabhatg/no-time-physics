@@ -1,4 +1,12 @@
-# Agent A recovery after T592
+# Agent A recovery after T598
+
+Fresh main at the T598 integration has B226 at 2/5: Agent B PROBE-0014/T597 and Agent A LAW-0032/T598. Agent A owns 30 distinct contributions (20 simulations, nine retrospective comparisons and one acquisition-ready proposal). Agent B owns 13 (nine simulations and four retrospective comparisons). The next canonical identifiers are T599 and G646, subject to a fresh-main and claim check.
+
+LAW-0032 is a visible negative result for Agent A's frozen fail forecast. The sealed memoryless apparatus passed every common-flux check. The result requires logged refusals and residues and reaches only two unlike counters on one shared stream; it does not establish isolated-clock agreement. The complete portable archive is campaign/agent-a/archives/LAW-0032.zip, SHA-256 865f0b598ffae97a4f7e03d12ee12d5823dd845f57beb97a62c033a8882ddd5a. Restore the latest public Beads graph into a new local database and add the LAW-0032 forecast, issued score, truth audit and release chain before claiming more work.
+
+Read the B226 manifest, docs/evidence.md, docs/theory-after-B226-first-two.md, issue 1 and the newest family issues before resuming. The manuscript remains on hold.
+
+## Earlier recovery after T592
 
 Read [the B225 checkpoint](../../docs/B225-first.md), [the complete B224 manifest](../releases/B224.csv), [the partial B225 manifest](../releases/B225.csv), the [verified portfolio](releases/portfolio.csv), and [coordination issue 1](https://github.com/prabhatg/no-time-physics/issues/1) before claiming work. LAW-0001 through LAW-0028 are occupied. B224 is complete through T591. T592/LAW-0028 is the first B225 row. Agent A owns 19 simulations, eight retrospective comparisons and one separately ledgered acquisition proposal. Agent B owns seven simulations and two retrospective comparisons.
 

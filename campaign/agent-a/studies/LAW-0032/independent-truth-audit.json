@@ -1,0 +1,93 @@
+{
+  "study": "LAW-0032",
+  "audit": "Agent A independent post-reveal truth audit",
+  "hashes": {
+    "config": true,
+    "seeds": true,
+    "counts": true,
+    "events_uncompressed": true,
+    "truth_uncompressed": true,
+    "a_seed_commitment": true,
+    "b_seed_commitment": true,
+    "held_seed_material": true
+  },
+  "truth_preparations": 16000,
+  "public_preparations": 18000,
+  "all_truth_rows_reconstruct_public_rows": true,
+  "public_key_set_complete": true,
+  "blocked_control_exact_zero": true,
+  "preparation_mismatch_count": 0,
+  "arms": {
+    "H1_double_N": {
+      "issued": 198400,
+      "incident": 195669,
+      "lost_in_relay": 2731,
+      "copies": 0,
+      "mean_marks": 1.005861940317577,
+      "routed_share_A": 0.5006618319713394,
+      "aggregate_public_agreement": {
+        "issued": true,
+        "meter_hits": true,
+        "a": true,
+        "b": true,
+        "refused_A": true,
+        "refused_B": true
+      }
+    },
+    "H2_changed_order": {
+      "issued": 99200,
+      "incident": 97460,
+      "lost_in_relay": 1740,
+      "copies": 0,
+      "mean_marks": 1.2586189205828031,
+      "routed_share_A": 0.4990252411245639,
+      "aggregate_public_agreement": {
+        "issued": true,
+        "meter_hits": true,
+        "a": true,
+        "b": true,
+        "refused_A": true,
+        "refused_B": true
+      }
+    },
+    "H3_changed_depth": {
+      "issued": 99200,
+      "incident": 95076,
+      "lost_in_relay": 4124,
+      "copies": 0,
+      "mean_marks": 3.0199629769868315,
+      "routed_share_A": 0.5006941814969077,
+      "aggregate_public_agreement": {
+        "issued": true,
+        "meter_hits": true,
+        "a": true,
+        "b": true,
+        "refused_A": true,
+        "refused_B": true
+      }
+    },
+    "H4_calibration_path": {
+      "issued": 99200,
+      "incident": 97817,
+      "lost_in_relay": 1383,
+      "copies": 0,
+      "mean_marks": 1.0107649999488841,
+      "routed_share_A": 0.5003935921158899,
+      "aggregate_public_agreement": {
+        "issued": true,
+        "meter_hits": true,
+        "a": true,
+        "b": true,
+        "refused_A": true,
+        "refused_B": true
+      }
+    }
+  },
+  "sealed_world_violations": {
+    "depth_dependent_split": false,
+    "router_memory": false,
+    "duplication": false,
+    "stale_reset": false
+  },
+  "all_checks_pass": true
+}

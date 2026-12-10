@@ -1,0 +1,59 @@
+{
+ "study": "LAW-0032",
+ "agent": "A",
+ "kind": "prospective forecast from public commissioning",
+ "apparatus_freeze": "1af7d7d3a0a600b375a24e3ce4023b11bce4a2e3",
+ "verdict_forecast": "FAIL-CANDIDATE",
+ "arms": [
+  "H1_double_N",
+  "H2_changed_order",
+  "H3_changed_depth",
+  "H4_calibration_path"
+ ],
+ "family_alpha": 0.01,
+ "per_arm_alpha": 0.0025,
+ "routed_share": {
+  "candidate_q": 0.5,
+  "decision": "exact two-sided binomial for each arm"
+ },
+ "expected_design_intervals": {
+  "H1_double_N": [
+   0.4965828939326275,
+   0.5034171060673724
+  ],
+  "H2_changed_order": [
+   0.49515850108550025,
+   0.5048414989144998
+  ],
+  "H3_changed_depth": [
+   0.49509583970145943,
+   0.5049041602985406
+  ],
+  "H4_calibration_path": [
+   0.4951674822554544,
+   0.5048325177445455
+  ]
+ },
+ "serial_same_branch": {
+  "candidate_p": 0.5,
+  "decision": "exact two-sided binomial for each arm"
+ },
+ "quartet_W": {
+  "candidate_probabilities": {
+   "0": 0.75,
+   "1": 0.125,
+   "-1": 0.125
+  },
+  "decision": "conditional exact sign test for nonzero W in each arm"
+ },
+ "closure": {
+  "meter_efficiency": 0.9855224876551448,
+  "meter_efficiency_sd": 0.0002759830249990031,
+  "z_limit": 3.023341439739154
+ },
+ "zero_counts": {
+  "double_tapped_labels": 0,
+  "blocked_arm_any_reading": 0
+ },
+ "note": "Expected intervals use public mean transmission and a normal design approximation. The frozen score uses actual routed denominators and exact binomial tails."
+}
