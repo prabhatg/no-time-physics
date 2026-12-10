@@ -1,0 +1,132 @@
+{
+ "synthetic": true,
+ "held_out": [
+  {
+   "id": "R-GOLDSTONE-1961",
+   "value": "499.00259",
+   "u": "0.001",
+   "u_kind": "standard",
+   "source": "synthetic",
+   "secondary": false
+  },
+  {
+   "id": "R-JODRELL-1961",
+   "value": "499.00926",
+   "u": "0.017",
+   "u_kind": "standard",
+   "source": "synthetic",
+   "secondary": false
+  },
+  {
+   "id": "R-USSR-1961",
+   "value": "499.00509",
+   "u": "0.002",
+   "u_kind": "standard",
+   "source": "synthetic",
+   "secondary": false
+  },
+  {
+   "id": "R-RCA-1961",
+   "value": "499.00739",
+   "u": "0.003",
+   "u_kind": "standard",
+   "source": "synthetic",
+   "secondary": false
+  },
+  {
+   "id": "T-GILL-1889",
+   "value": "8.78799",
+   "u": "0.0045",
+   "u_kind": "standard",
+   "source": "synthetic",
+   "secondary": false
+  },
+  {
+   "id": "T-EROS-1900-HINKS-PHOT",
+   "value": "8.79199",
+   "u": "0.003",
+   "u_kind": "standard",
+   "source": "synthetic",
+   "secondary": false
+  },
+  {
+   "id": "T-EROS-1900-HINKS-MICR",
+   "value": "8.79313",
+   "u": "0.004",
+   "u_kind": "standard",
+   "source": "synthetic",
+   "secondary": false
+  },
+  {
+   "id": "T-EROS-1900-PERRINE",
+   "value": "8.79319",
+   "u": "0.003",
+   "u_kind": "standard",
+   "source": "synthetic",
+   "secondary": false
+  },
+  {
+   "id": "T-MARS-1924",
+   "value": "8.77858",
+   "u": "0.005",
+   "u_kind": "standard",
+   "source": "synthetic",
+   "secondary": false
+  },
+  {
+   "id": "T-EROS-1931",
+   "value": "8.78736",
+   "u": "0.0015",
+   "u_kind": "standard",
+   "source": "synthetic",
+   "secondary": false
+  },
+  {
+   "id": "D-RABE-1950",
+   "value": "8.79005",
+   "u": "0.0006",
+   "u_kind": "standard",
+   "source": "synthetic",
+   "secondary": false
+  },
+  {
+   "id": "D-LUNAR-INEQUALITY-1911",
+   "value": "8.80469",
+   "u": "0.006",
+   "u_kind": "standard",
+   "source": "synthetic",
+   "secondary": false
+  },
+  {
+   "id": "V-ABERRATION-1911",
+   "value": "8.79224",
+   "u": "0.006",
+   "u_kind": "standard",
+   "source": "synthetic",
+   "secondary": false
+  },
+  {
+   "id": "V-RADIAL-1928",
+   "value": "8.78785",
+   "u": "0.004",
+   "u_kind": "standard",
+   "source": "synthetic",
+   "secondary": false
+  },
+  {
+   "id": "S-PIONEER-V-1960",
+   "value": "8.79017",
+   "u": "0.0008",
+   "u_kind": "standard",
+   "source": "synthetic",
+   "secondary": false
+  }
+ ],
+ "control": {
+  "id": "K-MILLSTONE-1958",
+  "value": "498.5552",
+  "u": "0.01",
+  "u_kind": "standard",
+  "source": "synthetic"
+ }
+}

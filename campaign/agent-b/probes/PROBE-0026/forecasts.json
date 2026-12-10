@@ -1,0 +1,13 @@
+{
+ "study": "PROBE-0026",
+ "agent_b_forecast": {
+  "recorded": "at the freeze, before inputs/readings.json exists; not blind (see protocol.md)",
+  "verdict": "FAIL-TRANSFER",
+  "primary": "D-RABE-1950 beyond; T-EROS-1900-HINKS-PHOT and T-EROS-1900-PERRINE beyond if their uncertainties are unlabelled in the source, one campaign; T-EROS-1900-HINKS-MICR and T-GILL-1889 within; T-EROS-1931 within if its uncertainty is labelled a probable error, beyond if not; T-MARS-1924 probably not read",
+  "apart": "class R: none beyond; classes V and S: probably not scoreable",
+  "control": "flagged if a source with its value can be fetched",
+  "rival": "not favoured: disfavoured or not separated",
+  "sensitivity": "with unlabelled uncertainties widened, fewer triangulation readings beyond; no named radius brings Rabe inside"
+ },
+ "agent_a_forecast": "peer/agent-a-review-and-forecast.json"
+}
