@@ -1,0 +1,35 @@
+{
+ "agent": "B",
+ "every_switch_at_zero_contact_energy": true,
+ "frequency_z": {
+  "F_miss_per_unslipped_refusal": -0.6493,
+  "common_miss_per_advance": 0.0957,
+  "shifted_arm_share": -0.198
+ },
+ "held_units": 36000,
+ "histories_replay_to_the_ledger_and_public_record": true,
+ "label_mismatches": 0,
+ "labels_equal_counts_minus_recorded_faults": true,
+ "largest_abs_z": 0.6493,
+ "law": "common",
+ "notes": {},
+ "only_the_sealed_law's_faults_occur": true,
+ "replay_mismatches": 0,
+ "result": "PASS",
+ "study": "PROBE-0025",
+ "totals": {
+  "b": 298725,
+  "drop": 0,
+  "f_chances": 295206,
+  "inter": 7957,
+  "mc": 7897,
+  "me": 7897,
+  "mf": 3378,
+  "miss_in_undropped": 7897,
+  "ref": 295206,
+  "shifted": 5986,
+  "slips": 0,
+  "unequal": 0
+ },
+ "z_limit": 3.89
+}

@@ -1,0 +1,26 @@
+{
+ "study": "PROBE-0025",
+ "agent": "B",
+ "motor": {"teeth_a": 4, "teeth_b": 6, "contact_period": 12, "token_a": 14, "token_b": 11, "fuel_a": 17, "fuel_b": 25, "source": "LAW-0039, campaign/agent-a/studies/LAW-0039/README.md on main"},
+ "registers": {"C": {"teeth": 7, "meant_to_follow": "accepted advances of B"}, "E": {"teeth": 5, "meant_to_follow": "accepted advances of B"}, "F": {"teeth": 11, "meant_to_follow": "refused requests of B"}},
+ "finite_range": {"advances_of_B": 25, "idler_pair_period": 35, "with_B_label": 210, "refusal_register_with_B_label": 66},
+ "generator": {"pb_lo": 0.45, "pb_hi": 0.85, "stop": 0.025, "remove": 0.08, "restore": 0.5},
+ "shifted_arm": {"probability_per_held_unit": 0.16666666666666666, "pb_hi": 0.99, "pb_lo_sealed_range": [0.86, 0.94], "everything_else": "as the generator"},
+ "commissioning": {"units": 60000, "histories": "request order and contact schedule published per unit; drawn from Agent B's sealed seed with the public generator", "faults": "from the sealed coupling law and Agent B's sealed seed"},
+ "held": {"units": 36000, "histories_and_faults": "from the joint seed SHA-256(Agent B seed bytes || Agent A seed bytes); order, schedule, counts and arm sealed"},
+ "laws": ["ideal", "independent", "common", "burst", "locked", "slip"],
+ "law_parameter_ranges": {
+  "independent": {"q": ["log-uniform", 0.01, 0.06]},
+  "common": {"q": ["log-uniform", 0.01, 0.06]},
+  "burst": {"stationary_miss_fraction": ["log-uniform", 0.01, 0.06], "mean_burst_length_advances": ["uniform integer", 2, 8]},
+  "locked": {"rho": ["uniform", 0.3, 1.0]},
+  "slip": {"s": ["log-uniform", 0.02, 0.10], "kappa": ["uniform", 0.5, 0.9]},
+  "every law but ideal": {"qf": ["log-uniform", 0.005, 0.05]}
+ },
+ "reading_cells": {"definition": "(min(t // 6, 3), min((spent_fuel_B - t) // 6, 3)) for a decoded count t: whole turns of B by whole sixes of apparent refusals", "V25": "min(t // 6, 3) only"},
+ "certification": {"wrong_call_limit": 0.005, "confidence": 0.99, "bound": "one-sided Clopper-Pearson upper bound on wrong calls among called commissioning units of the cell", "minimum_called_units_per_cell": 1500},
+ "held_test": {"family_wise_level": 0.001, "tests": "every certified cell of V and of VF on the primary arm, and the two pooled totals", "limit": "upper binomial quantile at the wrong-call limit"},
+ "forecast_check": {"quantity": "fraction of primary-arm held units a decoder leaves inconclusive, against the commissioning fraction", "two_sided_z_limit": 3.2905},
+ "class_call": {"single_or_common_threshold": 0.5, "gain_threshold": 0.5, "locked_rule": "no common-type unit among uninterrupted commissioning units"},
+ "reader_monte_carlo_seed_hex": "50524f42452d303032352d52322d6d617267696e616c2d6d6f6e74652d636172"
+}

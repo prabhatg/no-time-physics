@@ -1,0 +1,7 @@
+{
+ "study": "PROBE-0025",
+ "agent": "B",
+ "agent_b_seed_sha256_of_the_32_decoded_bytes": "92a25c4b37ec0428d4e13c9d134cb7c91fb10d52dd4dfe74d36851f9ec4af756",
+ "used_for": "commissioning histories and commissioning faults (streams 'commissioning-history' and 'commissioning-fault'), and as the first half of the joint seed",
+ "joint_seed": "SHA-256(Agent B's 32 seed bytes || Agent A's 32 seed bytes); streams 'held-history', 'held-fault', 'held-arm'"
+}

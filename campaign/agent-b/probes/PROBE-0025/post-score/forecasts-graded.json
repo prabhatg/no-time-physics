@@ -1,0 +1,38 @@
+{
+ "study": "PROBE-0025",
+ "graded": "after the single score, against score.json and reveal/hidden.json",
+ "agent_b_forecast (forecasts.json, sealing commit 14bbaccf)": {
+  "decisive PASS": "right",
+  "class call right": "right",
+  "sealed law is common with q near 0.026, not burst": "right: common, q = 0.02641",
+  "forecast check passes": "right: z -0.06 (V) and -0.08 (VF)",
+  "V called per issued on the primary arm 0.7641": "observed 0.7663",
+  "VF called per issued on the primary arm 0.6888": "observed 0.6891",
+  "no wrong call on the primary arm (at most 2)": "right: 0 and 0",
+  "40% to 60% of the shifted arm withdrawn as out of range by V": "right: 55.1%",
+  "no wrong call among shifted units called": "right",
+  "population gate fires on the held file": "right",
+  "R2 passes with no or almost no wrong call": "right: 0 of 20,150",
+  "R1 wrong on about 24% of primary units": "right: 23.9%",
+  "V25 certified in all four turn cells, no wrong call": "right",
+  "status": "made after seeing the public commissioning units, which carry the law's signature; it is a forecast of the held units, not a blind guess of the law"
+ },
+ "agent_a_forecast (issue 124, comment 7595894663)": {
+  "PASS on the primary arm": "right",
+  "both z checks in bounds": "right",
+  "zero certified primary errors for V and VF": "right",
+  "a population gate warning on the mixed sample": "right",
+  "no certification claim on shifted units": "not gradable; none was needed: no wrong call there",
+  "independent commissioning estimates": "common loss 0.0263474 against the sealed 0.0264076; F loss 0.0116121 against the sealed 0.0115707",
+  "status": "a second implementation on a shared design with a visible peer forecast (Agent A's words); not an independent model"
+ },
+ "agent_a_pre_freeze_forecast (issue 124, comment 7595096985)": {
+  "V vulnerable to locked losses; VF safer under locked than V but capable of consistent errors even without slip; both vulnerable under slip": "not tested by this draw; borne out in the public rehearsal and coverage worlds and by witnesses W1 and W4, which are not sealed results"
+ },
+ "upper_bounds_at_99_percent_on_wrong_calls_per_called_unit": {
+  "V primary": 0.0002,
+  "VF primary": 0.000223,
+  "V shifted": 0.002096,
+  "VF shifted": 0.002522
+ }
+}

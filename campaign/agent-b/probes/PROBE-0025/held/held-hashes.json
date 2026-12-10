@@ -1,0 +1,12 @@
+{
+ "study": "PROBE-0025",
+ "issued": "once, at the sealing commit's code, from the joint seed",
+ "sha256": {
+  "held/public.csv": "4209fd6af5628a67126cc3b2de734de9ed7befc3ee8695c19a06a653b013878c",
+  "held/calls.csv": "13775118c9cd698190c06fce9e7d6bc363b5be6ff4bab848a91d2e5da33c7ad8",
+  "held/calls-summary.json": "b6352749fd7813b8671ae93d46915315c55ad6e7b10783b3c951fa08c6f16810",
+  "sealed ledger (ledger.csv, outside the repository until the reveal)": "9507fd7d41e56a9dbe70fb6e9d99ffd3fb3406ed982c54f6e9dbb060b7b8d0c6",
+  "sealed configuration (commitment.json)": "1c366012df3b3f73bfbc2dec6a7c520bc6b2c775676f6152601ed31fcd3ea6dc"
+ },
+ "order": "these hashes are committed and posted on issue 124 before the configuration or the ledger is opened"
+}

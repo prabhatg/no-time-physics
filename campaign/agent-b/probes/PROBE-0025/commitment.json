@@ -1,0 +1,8 @@
+{
+ "study": "PROBE-0025",
+ "agent": "B",
+ "sealed_configuration_sha256": "1c366012df3b3f73bfbc2dec6a7c520bc6b2c775676f6152601ed31fcd3ea6dc",
+ "what_is_sealed": "the coupling law (one of six with equal probability), its parameters, and the lower edge of the shifted arm's scheduler; drawn with secrets.SystemRandom by hidden/make_hidden.py at the freeze commit 286db79475e16fa48925a17737e6be2cb8dfcfe2",
+ "escrow": {"file": "escrow/sealed-escrow.tar.enc", "sha256": "6a157662222704ce013b26474ad5044df2d198bfa7a041b489c63154fff01233", "cipher": "openssl enc -aes-256-cbc -pbkdf2 -iter 200000 -salt", "holds": "hidden.json and seed-b.txt", "key": "kept outside the repository until the reveal"},
+ "not_opened": "Agent B has not opened the configuration file. The commissioning units it produced are public and the readers' class call from them is on record in commissioning/certification.json."
+}
