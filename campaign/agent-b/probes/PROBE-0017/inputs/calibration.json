@@ -1,0 +1,55 @@
+{
+ "study": "PROBE-0017",
+ "agent": "B",
+ "question": "Do unlike atomic clocks keep one rate ratio while the Sun's potential changes over the year?",
+ "observable": "d = beta(a) - beta(b) for the clock pair (a, b), defined by d(nu_a/nu_b)/(nu_a/nu_b) = [beta(a) - beta(b)] dU/c^2. Dimensionless.",
+ "sign": "As the calibration paper uses it: d nu/nu = (1 + beta) dU/c^2. A reading whose sign convention cannot be reduced to this one enters the candidate test, which does not use the sign, and is left out of the rival fits.",
+ "annual_amplitude_dU_over_c2": "1.65e-10",
+ "calibration": {
+  "id": "SYRTE-RbCs-2012",
+  "pair": ["Rb87-hfs", "Cs133-hfs"],
+  "d": "0.11e-6",
+  "u": "1.04e-6",
+  "source": "J. Guena, M. Abgrall, D. Rovera, P. Rosenbusch, M. E. Tobar, Ph. Laurent, A. Clairon and S. Bize, Improved tests of local position invariance using 87Rb and 133Cs fountains, arXiv:1205.4235v2 (2012), equation 5",
+  "read": "2026-12-10, before the freeze"
+ },
+ "sensitivities": {
+  "source": "Table I of the calibration paper for Rb87-hfs, Cs133-hfs, H1-hfs, Hg199+, Sr87 and Yb171+ (taken as the quadrupole transition); it attributes K_alpha to Dzuba and Flambaum 2008 and Flambaum and Dzuba 2009, K_mu and K_q to Flambaum and Tedesco 2006 and Dinh and others 2009. Yb171 (neutral) and the Yb171+ octupole transition are not in that table: 0.31 and -5.95 are Agent B's memory of Flambaum and Dzuba 2009 and are to be checked against the held-out papers at transcription; the frozen values are the ones scored.",
+  "Rb87-hfs": {"alpha": 2.34, "mu": 1, "q": -0.019},
+  "Cs133-hfs": {"alpha": 2.83, "mu": 1, "q": 0.002},
+  "H1-hfs": {"alpha": 2.0, "mu": 1, "q": -0.100},
+  "Hg199+": {"alpha": -2.94, "mu": 0, "q": 0},
+  "Sr87": {"alpha": 0.06, "mu": 0, "q": 0},
+  "Yb171": {"alpha": 0.31, "mu": 0, "q": 0},
+  "Yb171+E2": {"alpha": 1.0, "mu": 0, "q": 0},
+  "Yb171+E3": {"alpha": -5.95, "mu": 0, "q": 0}
+ },
+ "rivals": {
+  "E": {"coupling": "alpha", "rule": "beta(i) = k_E * K_alpha(i): the anomaly follows a transition's sensitivity to the fine-structure constant"},
+  "N": {"coupling": "q", "rule": "beta(i) = k_N * K_q(i): the anomaly follows a transition's sensitivity to the light-quark mass, through the nuclear magnetic moment"},
+  "M": {"coupling": "mu", "rule": "beta(i) = k_M * K_mu(i): the anomaly is carried by hyperfine transitions only. The calibration pair has equal K_mu, so every k_M passes the calibration"}
+ },
+ "held_out_sources": [
+  {"id": "NIST-HCs-2018", "pair": ["H1-hfs", "Cs133-hfs"], "laboratory": "NIST Boulder", "source": "N. Ashby, T. E. Parker and B. R. Patla, Nature Physics 14, 822 (2018); arXiv:1706.10244", "seen": "value and uncertainty seen: quoted in docs/theory-after-B38.md and in search results"},
+  {"id": "USNO-RbH-2013", "pair": ["Rb87-hfs", "H1-hfs"], "laboratory": "US Naval Observatory", "source": "S. Peil, S. Crane, J. L. Hanssen, T. B. Swanson and C. R. Ekstrom, Physical Review A 87, 010102(R) (2013); arXiv:1301.6145", "seen": "value and uncertainty seen in a search result"},
+  {"id": "SYRTE-CsH-2013", "pair": ["Cs133-hfs", "H1-hfs"], "laboratory": "SYRTE Paris", "source": "M. E. Tobar and others, Physical Review D 87, 122004 (2013); arXiv:1306.1571", "seen": "magnitude and uncertainty seen in a search result; shares the caesium fountains with the calibration"},
+  {"id": "NIST-HgCs-2007", "pair": ["Hg199+", "Cs133-hfs"], "laboratory": "NIST Boulder", "source": "T. M. Fortier and others, Physical Review Letters 98, 070801 (2007)", "seen": "remembered, not checked"},
+  {"id": "JILA-SrCs-2008", "pair": ["Sr87", "Cs133-hfs"], "laboratory": "JILA, SYRTE and Tokyo combined", "source": "S. Blatt and others, Physical Review Letters 100, 140801 (2008)", "seen": "not seen; remembered only as consistent with zero"},
+  {"id": "NIST-YbCs-2019", "pair": ["Yb171", "Cs133-hfs"], "laboratory": "NIST Boulder", "source": "W. F. McGrew and others, Optica 6, 448 (2019)", "seen": "not seen"},
+  {"id": "PTB-SrCs-2020", "pair": ["Sr87", "Cs133-hfs"], "laboratory": "PTB Braunschweig", "source": "R. Schwarz and others, Physical Review Research 2, 033242 (2020)", "seen": "not seen"},
+  {"id": "PTB-YbE3E2-2021", "pair": ["Yb171+E3", "Yb171+E2"], "laboratory": "PTB Braunschweig", "source": "R. Lange and others, Physical Review Letters 126, 011102 (2021)", "seen": "remembered roughly, as a coupling per unit sensitivity near 1e-8 and within about one and a half uncertainties of zero"}
+ ],
+ "secondary_sources_reported_outside_the_family": [
+  {"id": "NIST-HCs-2007", "pair": ["H1-hfs", "Cs133-hfs"], "why": "superseded by NIST-HCs-2018, which extends the same record", "source": "N. Ashby and others, Physical Review Letters 98, 070802 (2007)"},
+  {"id": "SYRTE-RbH-2013", "pair": ["Rb87-hfs", "H1-hfs"], "why": "the sum of the calibration pair and SYRTE-CsH-2013 on shared fountains and masers", "source": "Tobar and others 2013, as above"}
+ ],
+ "reading_rule": [
+  "1. If the source prints beta(a) - beta(b) with a standard uncertainty for the registered pair, that is the reading; the sign is flipped if the source orders the pair the other way.",
+  "2. If the source prints only a magnitude, the reading is that magnitude with sign_known false.",
+  "3. If the source prints only the annual amplitude of the fractional ratio in phase with the potential, the reading is that amplitude divided by 1.65e-10, with the source's own conversion preferred where it gives one.",
+  "4. If the source prints only a coupling per unit sensitivity, the reading is that coupling times the source's own sensitivity difference for the pair; both numbers are recorded.",
+  "5. Asymmetric or separate statistical and systematic uncertainties: the larger side; components added in quadrature.",
+  "6. A source with none of these for the registered pair is recorded as missing with the reason. Fewer than six of the eight found: UNRESOLVED-INCOMPLETE."
+ ],
+ "seen_before_the_freeze": "Agent B has seen or remembers the values flagged above, and from the same search results the secondary SYRTE rubidium-hydrogen magnitude. No held-out value is written in this file or anywhere in the frozen study."
+}
