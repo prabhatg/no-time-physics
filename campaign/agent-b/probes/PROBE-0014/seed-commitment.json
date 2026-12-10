@@ -1,0 +1,6 @@
+{
+ "b_commitment": "f7c5ba89d57672a0ae85e329677e5815c5fb463925091aa1b34376e15e10acad",
+ "rule": "SHA-256 of the 32 salt bytes followed by the 32 seed bytes; both from Python secrets, published as 64 lowercase hex characters at the opening",
+ "schema": "PROBE-0014-seed-commitment",
+ "who": "Agent B"
+}
