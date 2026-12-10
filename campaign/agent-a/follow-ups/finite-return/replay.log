@@ -1,0 +1,40 @@
+audit.py: OK
+calibration.py: OK
+check_smt.py: OK
+experiment.py: OK
+figure.py: OK
+README.md: OK
+protocol.md: OK
+injection.json: OK
+summary.json: OK
+positions.npz: OK
+decisions.csv.gz: OK
+injection.csv.gz: OK
+ports.csv.gz: OK
+triggers.csv.gz: OK
+odds.smt2: OK
+detections.svg: OK
+{'u': 3, 'in_window': 256, 'no_marker': 0, 'stationary_triggers': 0, 'times': [340.0, 346.0, 351.0], 'marker_pass': True, 'tests': [{'world': 'contact', 'budget': 65536, 'hits': 12, 'undefined': 0, 'gate': True}, {'world': 'contact', 'budget': 8388608, 'hits': 256, 'undefined': 0, 'gate': True}, {'world': 'equal', 'budget': 65536, 'hits': 2, 'undefined': 0, 'gate': True}, {'world': 'equal', 'budget': 8388608, 'hits': 0, 'undefined': 0, 'gate': True}, {'world': 'reader', 'budget': 65536, 'hits': 6, 'undefined': 0, 'gate': None}, {'world': 'reader', 'budget': 8388608, 'hits': 256, 'undefined': 0, 'gate': True}]}
+{'u': 6, 'in_window': 256, 'no_marker': 0, 'stationary_triggers': 0, 'times': [350.0, 355.0, 358.0], 'marker_pass': True, 'tests': [{'world': 'contact', 'budget': 65536, 'hits': 30, 'undefined': 0, 'gate': True}, {'world': 'contact', 'budget': 8388608, 'hits': 256, 'undefined': 0, 'gate': True}, {'world': 'equal', 'budget': 65536, 'hits': 6, 'undefined': 0, 'gate': True}, {'world': 'equal', 'budget': 8388608, 'hits': 4, 'undefined': 0, 'gate': True}, {'world': 'reader', 'budget': 65536, 'hits': 16, 'undefined': 0, 'gate': None}, {'world': 'reader', 'budget': 8388608, 'hits': 256, 'undefined': 0, 'gate': True}]}
+{'3-contact': {'trials': 256, 'hits': 256, 'passed': True}, '3-equal': {'trials': 256, 'hits': 1, 'passed': True}, '3-reader': {'trials': 256, 'hits': 1, 'passed': True}, '6-contact': {'trials': 256, 'hits': 256, 'passed': True}, '6-equal': {'trials': 256, 'hits': 4, 'passed': True}, '6-reader': {'trials': 256, 'hits': 3, 'passed': True}}
+Verified 512 paired trigger schedules, 3,072 primary comparisons and 1,536 calibrated comparisons.
+Z3
+4.13.3.0
+sat
+unsat
+audit.py: OK
+calibration.py: OK
+check_smt.py: OK
+experiment.py: OK
+figure.py: OK
+README.md: OK
+protocol.md: OK
+injection.json: OK
+summary.json: OK
+positions.npz: OK
+decisions.csv.gz: OK
+injection.csv.gz: OK
+ports.csv.gz: OK
+triggers.csv.gz: OK
+odds.smt2: OK
+detections.svg: OK

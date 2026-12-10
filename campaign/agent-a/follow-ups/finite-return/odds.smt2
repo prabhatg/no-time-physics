@@ -1,0 +1,15 @@
+(set-logic QF_NRA)
+; p is the true logical plus probability; g and h are averaged acceptance
+; factors for plus and minus, held fixed across signal and reference.
+(declare-const p Real)
+(declare-const g Real)
+(declare-const h Real)
+(assert (and (> p 0) (< p 1) (> g 0) (<= g 1) (> h 0) (<= h 1)))
+(define-fun xp () Real (* p g))
+(define-fun xm () Real (* (- 1 p) h))
+(define-fun zp () Real (* 0.5 g))
+(define-fun zm () Real (* 0.5 h))
+(check-sat)
+; Clearing denominators: (xp/xm)/(zp/zm) = p/(1-p)
+(assert (not (= (* xp zm (- 1 p)) (* xm zp p))))
+(check-sat)
