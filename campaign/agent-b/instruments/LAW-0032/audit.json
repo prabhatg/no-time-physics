@@ -1,0 +1,109 @@
+{
+ "study": "LAW-0032",
+ "agent": "B",
+ "kind": "post-reveal audit; no registered number depends on it",
+ "hashes": {
+  "configuration_as_committed_at_the_freeze": true,
+  "truth_ledger_as_posted_before_scoring": true,
+  "public_counts": true,
+  "public_events": true,
+  "seeds": true,
+  "both_seed_commitments": true,
+  "held_seed_material": true
+ },
+ "arms": {
+  "H1_double_N": {
+   "issued": 198400,
+   "lost_in_relay": 2731,
+   "incident": 195669,
+   "copies": 0,
+   "true_routed_share_to_A": 0.5006618319713394,
+   "mean_mark_delivered": 1.005861940317577,
+   "public_record_agrees": {
+    "issued": true,
+    "meter_hits": true,
+    "a_equals_captures_of_A": true,
+    "b_equals_captures_of_B": true,
+    "routed_to_A": true,
+    "routed_to_B": true
+   }
+  },
+  "H2_changed_order": {
+   "issued": 99200,
+   "lost_in_relay": 1740,
+   "incident": 97460,
+   "copies": 0,
+   "true_routed_share_to_A": 0.4990252411245639,
+   "mean_mark_delivered": 1.2586189205828031,
+   "public_record_agrees": {
+    "issued": true,
+    "meter_hits": true,
+    "a_equals_captures_of_A": true,
+    "b_equals_captures_of_B": true,
+    "routed_to_A": true,
+    "routed_to_B": true
+   }
+  },
+  "H3_changed_depth": {
+   "issued": 99200,
+   "lost_in_relay": 4124,
+   "incident": 95076,
+   "copies": 0,
+   "true_routed_share_to_A": 0.5006941814969077,
+   "mean_mark_delivered": 3.0199629769868315,
+   "public_record_agrees": {
+    "issued": true,
+    "meter_hits": true,
+    "a_equals_captures_of_A": true,
+    "b_equals_captures_of_B": true,
+    "routed_to_A": true,
+    "routed_to_B": true
+   }
+  },
+  "H4_calibration_path": {
+   "issued": 99200,
+   "lost_in_relay": 1383,
+   "incident": 97817,
+   "copies": 0,
+   "true_routed_share_to_A": 0.5003935921158899,
+   "mean_mark_delivered": 1.0107649999488841,
+   "public_record_agrees": {
+    "issued": true,
+    "meter_hits": true,
+    "a_equals_captures_of_A": true,
+    "b_equals_captures_of_B": true,
+    "routed_to_A": true,
+    "routed_to_B": true
+   }
+  }
+ },
+ "sealed_configuration": {
+  "router": "memoryless",
+  "trim_on_the_calibration_path": -0.0005019689400000001,
+  "change_of_split_from_depth_2_to_depth_6": -0.0,
+  "duplication": 0.0,
+  "stale_quantum_at_reset": {
+   "A": 0.0,
+   "B": 0.0
+  },
+  "capture_efficiency": {
+   "A": 0.996490466944,
+   "B": 0.994297522672
+  },
+  "dead_after_tick": {
+   "A": 0.0,
+   "B": 0.0584778304
+  },
+  "relay_loss_per_exchange": 0.0069884814200000004,
+  "mark_probability_per_exchange": 0.5029016688,
+  "meter_efficiency": 0.98574632512,
+  "tap_efficiency": 0.98913356625
+ },
+ "violations_present": {
+  "split_changes_with_depth": false,
+  "router_has_memory": false,
+  "duplication": false,
+  "stale_start": false
+ },
+ "all_checks_pass": true
+}
