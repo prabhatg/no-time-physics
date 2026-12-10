@@ -1,0 +1,18 @@
+{
+ "_note": "SHA-256 of a fresh salt (hex text) followed by the file's bytes, one salt per part; the reunion part's byte length is withheld until the reveal",
+ "ladder": {
+  "bytes": 434040,
+  "sha256": "c7502282f3f298811c6ebaa5a10df120056b3ce14168ead2d52aa73224add347"
+ },
+ "reunion": {
+  "sha256": "db711b10f7e01b3378ced33c3595e6e21575214b1ecd266d5713f7736ece6c7f"
+ },
+ "survey": {
+  "bytes": 2403741,
+  "sha256": "fa427dd344631611f0342a1985c9e19c43f480c1c1f0469bbda2cbc3baec61bd"
+ },
+ "trips": {
+  "bytes": 859,
+  "sha256": "15ba85e5c28dc67d09c66c83ce851f9f5710c1c4189ea07cec46d5f2d6bc101e"
+ }
+}
