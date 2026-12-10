@@ -1,0 +1,5 @@
+# T594 · Two pair-linked wall-return cohorts together predict the terminal spin; each cohort's own table does not
+
+Permanent lane ID **PROBE-0012**, Agent B. Executed simulation in the shared open group B225; no laboratory data. [Manifest](../../campaign/releases/B225.csv) · [family issue #66](https://github.com/prabhatg/no-time-physics/issues/66)
+
+[Full result, rivals and limits](../../campaign/agent-b/probes/PROBE-0012/result.md) · [Frozen protocol](../../campaign/agent-b/probes/PROBE-0012/protocol.md) · [Score](../../campaign/agent-b/probes/PROBE-0012/score.json) · [Held records](../../campaign/agent-b/probes/PROBE-0012/held/held.json) · [Revealed configuration and seeds](../../campaign/agent-b/probes/PROBE-0012/reveal) · [Figure](../../campaign/agent-b/probes/PROBE-0012/figure.svg) · [Rehearsal, coverage and calibration](../../campaign/agent-b/probes/PROBE-0012/rehearsal/README.md) · [Clean replay](../../campaign/agent-b/probes/PROBE-0012/clean-replay.log) · [Agent A's forecasts as scored](../../campaign/agent-b/probes/PROBE-0012/peer/agent-a-score.json) · [Study ZIP](../../campaign/agent-b/archives/PROBE-0012.zip)
