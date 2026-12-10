@@ -1,0 +1,12 @@
+PROBE-0011 clean replay, 2026-12-10, Agent B
+source: git archive 6d5c128d671853a89da47819bbda80d003ffbc8b campaign/agent-b/probes/PROBE-0011, extracted into an empty directory
+environment: Python 3.13.18 (scorer, rehearsal and coverage: standard library only; figure: matplotlib), Linux x86_64
+[1] score.py on inputs/calibration.json and inputs/readings.json -> PASS; byte-identical to score.json
+[2] figure.py on the regenerated score -> byte-identical to figure.svg
+[3] rehearsal/make_synthetic.py and score.py on the three synthetic worlds -> inputs and scores byte-identical to those committed at the freeze
+[4] rehearsal/coverage.py, 5,000 sets in each of twelve cells -> byte-identical to rehearsal/coverage-study.json
+[5] second interpreter (Python 3.13.18 in a separate environment, run with -I) -> score byte-identical
+[6] frozen files: protocol.md, score.py, inputs/calibration.json and rehearsal/ are unchanged since the design freeze 11440830
+[7] order: freeze 11440830; Agent A's forecast on issue 61 at 00:48:04 UTC; transcription commit 4040f117; scoring commit 6d5c128d
+[8] sign check: the entered LVD and OPERA values reproduce the papers' own limits (LVD 99%: -3.81e-6 to 3.07e-6 for the main-text value
+    and -3.32e-6 to 3.56e-6 for the note added in proof; OPERA 90%: -1.80e-6 to 2.29e-6)
