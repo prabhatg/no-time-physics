@@ -40,7 +40,7 @@ If species i responds to height with k_i times the surveyed gΔh/c², then C = (
 
 | Stations | gΔh/c² | σ of k_A − k_B at 3.0 × 10⁻¹⁸ per visit | at 4.3 × 10⁻¹⁸ | at 1.5 × 10⁻¹⁷ |
 |---|---:|---:|---:|---:|
-| Tower, 452.6 m | 4.9 × 10⁻¹⁴ | 7.5 × 10⁻⁵ | 1.1 × 10⁻⁴ | 3.7 × 10⁻⁴ |
+| Tower, 452.6 m | 4.9 × 10⁻¹⁴ | 7.4 × 10⁻⁵ | 1.1 × 10⁻⁴ | 3.7 × 10⁻⁴ |
 | Hill or underground site, 1000 m | 1.1 × 10⁻¹³ | 3.4 × 10⁻⁵ | 4.8 × 10⁻⁵ | 1.7 × 10⁻⁴ |
 | Mountain summit, 2650 m | 2.9 × 10⁻¹³ | 1.3 × 10⁻⁵ | 1.8 × 10⁻⁵ | 6.4 × 10⁻⁵ |
 
