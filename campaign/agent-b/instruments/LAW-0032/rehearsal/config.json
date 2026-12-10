@@ -1,0 +1,29 @@
+{
+ "capture": {
+  "A": 0.9948628891744037,
+  "B": 0.9964362597661823
+ },
+ "commissioning_seed": "dc3ddcfc2dd654737b503bb106cd5d01fc7c7961cf8111b5ad326f1ff81e989f",
+ "dead_after_tick": {
+  "A": 0.08993330236103952,
+  "B": 0.06100000780671708
+ },
+ "duplication": 0.0,
+ "mark_probability": 0.32119682230692087,
+ "meter_efficiency": 0.9719053614164249,
+ "rehearsal": "public-1",
+ "relay_loss": 0.009977857085100315,
+ "reset_residue": {
+  "A": 0.0,
+  "B": 0.0
+ },
+ "router": {
+  "kind": "memoryless",
+  "rho": 0.0
+ },
+ "salt": "1ef2f88f326a5236dd5a2b744bab6086f885ef371d041af653f98627a88393d8",
+ "scatter_offset": -0.0004662527111811759,
+ "scatter_slope_per_mark": -0.0,
+ "schema": "LAW-0032-sealed-apparatus",
+ "tap_efficiency": 0.9914035342150044
+}
