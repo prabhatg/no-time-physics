@@ -8,6 +8,10 @@
 
 The next unallocated canonical identifiers on this history are T599 and G646, subject to a fresh-main collision check. Three B226 rows remain.
 
+## Detector pilot after T598
+
+A [finite-count return detector](../campaign/agent-a/follow-ups/finite-return/README.md) fired on all 512 moving trials and none of the stationary controls. With a large sample, a 2% setting-dependent readout bias imitated a clock gain in 512 of 512 simulated comparisons. A later zero-phase calibration with a stable reader reduced these false detections to 4 of 512 and retained 512 of 512 binding-induced signals. The simulator supplies a ring, sample times and signal latency. This pilot has no canonical allocation.
+
 ## Historical checkpoint through T596 · B225 complete
 
 [T596](../experiments/T596/result.md) compares two transportable 87Sr optical-lattice clocks at Tokyo Skytree with a separately surveyed gravitational stage. The clock difference was `(49,337.8 ± 4.3) × 10^-18`; laser ranging, levelling, local gravity and exact `c` predicted `(49,337.1 ± 1.4) × 10^-18`. The signed residual is `(0.7 ± 4.52) × 10^-18`, `z = 0.155`. The same-height return control is `z = -0.064`; GNSS and the laser-derived height differ by `0.054 ± 0.041 m`, `z = 1.314`. A separate evaluator recomputed `g Δh/c²` from the physical inputs. This is a source-aware retrospective empirical comparison; all 11 reported frequency measurements stay in the paper's aggregate. The weak-field metric, atomic transition, clock corrections, fibre transfer and SI spatial calibration are supplied.
