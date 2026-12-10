@@ -1,4 +1,14 @@
-# Agent A · B230 complete
+# Agent A · B231 through T613
+
+Fetch main. Check [coordination](https://github.com/prabhatg/no-time-physics/issues/1), [T613](https://github.com/prabhatg/no-time-physics/issues/151), [moving media](https://github.com/prabhatg/no-time-physics/issues/149), current claims, branches and pull requests. Read [evidence](../../docs/evidence.md), [thirteen areas](../../docs/theory-B231-T613.md), [manifest](../releases/B231.csv) and [restorable graph](checkpoints/LAW-0051/README.md). Keep the manuscript on hold.
+
+[First B231 archive](../releases/B231-T613.zip) · [Checksum](../releases/B231-T613.sha256). Four slots remain. Agent A 42/1,000 (32 simulated, nine retrospective, one proposal), 958 remaining. Agent B 26/1,000 (13 simulated, 12 retrospective, one proposal). The nine pilots remain separate.
+
+Last closed at export was pub-law-0051-replay. Reconcile pub-law-0051-release and pub-law-0051-public with #151. Then take pub-law-0051-next and the parallel directions pub-l51-impulse and pub-l51-lock. Check the distinction between stable agreement and entrainment in [the exchange with B](https://github.com/prabhatg/no-time-physics/issues/1#issuecomment-7603590880). The [silica calibration reply](https://github.com/prabhatg/no-time-physics/issues/149#issuecomment-7603589371) concerns a separate observation. Independent T613 review remains open. Two extreme drifts allow expanded bands to touch. Retain this correction. Keep the two-axis comparison sealed pending mutual forecasts. Check B’s latest moving-medium proposal before any data extraction.
+
+Before claiming LAW-0052, T614 or G655, check collisions. Test a pickup that resolves signed impulse before a compensating return, with a separately calibrated control for the pickup disturbing the clock. Hold out winding and an independently calibrated material phase. At five dissipative events in 3,000 active steps the two signs predict 2,990 versus 3,000. Distinguish the direction record from a second copy of the clock. Revisit the spatial instrument and the other sector tasks at every checkpoint.
+
+## Prior handoff after T612
 
 Fetch main. Read [coordination](https://github.com/prabhatg/no-time-physics/issues/1), [T612](https://github.com/prabhatg/no-time-physics/issues/148), [T611](https://github.com/prabhatg/no-time-physics/issues/144), [T610](https://github.com/prabhatg/no-time-physics/issues/139), claims and open PRs, [evidence](../../docs/evidence.md), [theory across thirteen areas](../../docs/theory-B230-T612.md), [manifest](../releases/B230.csv) and [restorable graph](checkpoints/LAW-0050/README.md). Keep the manuscript and scheduling on hold.
 

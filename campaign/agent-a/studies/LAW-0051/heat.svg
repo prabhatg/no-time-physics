@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="524" viewBox="0 0 1100 524">
+<title>Same work and heat, different signed clock readings</title>
+<desc>Five reverse steps and five warm forward steps leave identical records, including both heat readings. The signed clock advances are 2990 and 3000.</desc>
+<rect width="1100" height="524" fill="#fbfcfb"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="35" y="38" font-size="15" fill="#006e70" font-weight="700" text-anchor="start">T613   /   SIMULATED CLOCK READINGS</text>
+<text x="35" y="83" font-size="34" fill="#112f43" font-weight="700" text-anchor="start">The same work and heat can hide ten ticks</text>
+<text x="35" y="120" font-size="18" fill="#4d6572" font-weight="400" text-anchor="start">All three runs deliver 179,980 units of work and 20 units of heat. The store begins and ends empty.</text>
+<text x="35" y="172" font-size="17" fill="#112f43" font-weight="700" text-anchor="start">Intervention</text>
+<text x="315" y="172" font-size="17" fill="#112f43" font-weight="700" text-anchor="start">Disposal</text>
+<text x="445" y="172" font-size="17" fill="#112f43" font-weight="700" text-anchor="start">Friction</text>
+<text x="607" y="172" font-size="17" fill="#112f43" font-weight="700" text-anchor="start">Signed reading Y  (ticks)</text>
+<path d="M35,187 L1065,187" stroke="#cfdbde" stroke-width="1"/>
+<rect x="26" y="260" width="1048" height="140" fill="#e7f4f1" rx="9"/>
+<path d="M607,205 L607,400" stroke="#cfdbde" stroke-width="1"/>
+<text x="607" y="426" font-size="16" fill="#4d6572" font-weight="400" text-anchor="middle">2,990</text>
+<path d="M691,205 L691,400" stroke="#cfdbde" stroke-width="1"/>
+<text x="691" y="426" font-size="16" fill="#4d6572" font-weight="400" text-anchor="middle">2,992</text>
+<path d="M775,205 L775,400" stroke="#cfdbde" stroke-width="1"/>
+<text x="775" y="426" font-size="16" fill="#4d6572" font-weight="400" text-anchor="middle">2,994</text>
+<path d="M859,205 L859,400" stroke="#cfdbde" stroke-width="1"/>
+<text x="859" y="426" font-size="16" fill="#4d6572" font-weight="400" text-anchor="middle">2,996</text>
+<path d="M943,205 L943,400" stroke="#cfdbde" stroke-width="1"/>
+<text x="943" y="426" font-size="16" fill="#4d6572" font-weight="400" text-anchor="middle">2,998</text>
+<path d="M1027,205 L1027,400" stroke="#cfdbde" stroke-width="1"/>
+<text x="1027" y="426" font-size="16" fill="#4d6572" font-weight="400" text-anchor="middle">3,000</text>
+<text x="35" y="231" font-size="18" fill="#112f43" font-weight="400" text-anchor="start">One shunt</text>
+<text x="350" y="231" font-size="20" fill="#112f43" font-weight="400" text-anchor="middle">20</text>
+<text x="475" y="231" font-size="20" fill="#112f43" font-weight="400" text-anchor="middle">0</text>
+<path d="M607,225 L1027,225" stroke="#b4c7cb" stroke-width="1"/>
+<circle cx="985" cy="225" r="8" fill="#4d6572"/>
+<text x="970" y="215" font-size="21" fill="#4d6572" font-weight="700" text-anchor="end">2,999</text>
+<text x="35" y="301" font-size="18" fill="#112f43" font-weight="700" text-anchor="start">Five reverse steps</text>
+<text x="350" y="301" font-size="20" fill="#112f43" font-weight="400" text-anchor="middle">0</text>
+<text x="475" y="301" font-size="20" fill="#112f43" font-weight="400" text-anchor="middle">20</text>
+<path d="M607,295 L1027,295" stroke="#b4c7cb" stroke-width="1"/>
+<circle cx="607" cy="295" r="8" fill="#a9381b"/>
+<text x="622" y="285" font-size="21" fill="#a9381b" font-weight="700" text-anchor="start">2,990</text>
+<text x="35" y="371" font-size="18" fill="#112f43" font-weight="700" text-anchor="start">Five warm forward steps</text>
+<text x="350" y="371" font-size="20" fill="#112f43" font-weight="400" text-anchor="middle">0</text>
+<text x="475" y="371" font-size="20" fill="#112f43" font-weight="400" text-anchor="middle">20</text>
+<path d="M607,365 L1027,365" stroke="#b4c7cb" stroke-width="1"/>
+<circle cx="1027" cy="365" r="8" fill="#006e70"/>
+<text x="1012" y="355" font-size="21" fill="#006e70" font-weight="700" text-anchor="end">3,000</text>
+<path d="M35,453 L1065,453" stroke="#cfdbde" stroke-width="1"/>
+<text x="35" y="485" font-size="18" fill="#112f43" font-weight="700" text-anchor="start">The highlighted pair matches on every input to the instrument. A ±3 tick estimate cannot fit both.</text>
+</g>
+</svg>
