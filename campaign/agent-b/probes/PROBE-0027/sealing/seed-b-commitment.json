@@ -1,0 +1,5 @@
+{
+ "what": "SHA-256 of Agent B's seed contribution: 32 random bytes written as 64 lowercase hex characters, hashed as ASCII",
+ "sha256": "d6c64c712f49e2f6d7b5462f818e417c6ee4d9f08d41583310822456913385f0",
+ "joint_seed": "SHA-256, as lowercase hex, of Agent B's 64 hex characters followed by Agent A's 64 hex characters, as ASCII; that hex string is the seed argument of apparatus/issue.py"
+}

@@ -1,0 +1,7 @@
+{
+ "what": "the fourteen rehearsal worlds issued and analysed on two interpreters",
+ "interpreters": ["Python 3.13.18", "Python 3.11.18"],
+ "issued_records": {"files": 56, "byte_identical": 56},
+ "reports": {"files": 71, "byte_identical": 47, "identical_calls_and_numbers_to_1e-9": 71},
+ "note": "reports differ in the last digits where a sum of floats is taken; every call, verdict and count is identical"
+}

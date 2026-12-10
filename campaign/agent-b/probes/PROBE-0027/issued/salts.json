@@ -1,0 +1,13 @@
+{
+ "files": {
+  "ladder": "issued/ladder.csv.gz",
+  "survey": "issued/survey.csv.gz",
+  "trips": "issued/trips.csv"
+ },
+ "salts": {
+  "ladder": "cc594796223d8554e793725a2e2c0bc492e8e18ede9cfe9f136348f93757dbbb",
+  "survey": "d8a00615f506058659f83b3d71a241d14f802d1f6d42f84bb83196027d347477",
+  "trips": "bf63246118296b1afdc8fd5f00c61048fecc8065c0c36648c1288d9480f483cb"
+ },
+ "what": "salts of the three opened parts; each commitment in sealing/part-commitments.json is SHA-256 of the salt (hex text) followed by the file's bytes"
+}
