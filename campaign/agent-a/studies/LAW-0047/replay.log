@@ -1,0 +1,76 @@
+protocol.md: OK
+cases.csv: OK
+predict.py: OK
+forecast.csv: OK
+FORMAL.md: OK
+FROZEN.sha256: OK
+HISTORY.md: OK
+Ports.lean: OK
+README.md: OK
+apparatus.py: OK
+audit.py: OK
+balance.py: OK
+cases.csv: OK
+dial.csv: OK
+energy.csv: OK
+environment.txt: OK
+figure.py: OK
+forecast.csv: OK
+history.bundle: OK
+ledger.csv: OK
+ports.svg: OK
+predict.py: OK
+protocol.md: OK
+pulses.csv: OK
+rail.csv: OK
+replay.sh: OK
+results.csv: OK
+routes.csv: OK
+score.py: OK
+scores.csv: OK
+support.expected: OK
+support.smt2: OK
+Python 3.12.16
+protocol.md: OK
+cases.csv: OK
+predict.py: OK
+forecast.csv: OK
+2640 issued signals and 11298 balanced local vertices.
+98 signals in storage at reunion.
+195 exact comparisons and 0 failures.
+Reference train matches: ['d2m12s1g1', 'd3m12s0g0']
+Affine audit verified 2640 issued signals in 13 cases, including 98 missed by reunion.
+Only the nominal slow gated and the direct D=3 routes match both public records.
+Physical slopes recovered the squared energy factor and the surveyed reach in every case.
+Independent energy ratios, pulse balances and counterweight impulses agree.
+Lean (version 4.14.0, x86_64-unknown-linux-gnu, commit 410fab728470, Release)
+Z3 version 4.13.3 - 64 bit
+FORMAL.md: OK
+FROZEN.sha256: OK
+HISTORY.md: OK
+Ports.lean: OK
+README.md: OK
+apparatus.py: OK
+audit.py: OK
+balance.py: OK
+cases.csv: OK
+dial.csv: OK
+energy.csv: OK
+environment.txt: OK
+figure.py: OK
+forecast.csv: OK
+history.bundle: OK
+ledger.csv: OK
+ports.svg: OK
+predict.py: OK
+protocol.md: OK
+pulses.csv: OK
+rail.csv: OK
+replay.sh: OK
+results.csv: OK
+routes.csv: OK
+score.py: OK
+scores.csv: OK
+support.expected: OK
+support.smt2: OK
+LAW-0047 clean replay passed
