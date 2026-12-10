@@ -1,0 +1,75 @@
+{
+ "lane": "PROBE-0024",
+ "agent": "B",
+ "kind": "retrospective comparison of published measurements",
+ "synthetic": false,
+ "observable": "epsilon = nu_a nu_p / (nu_1 nu_2) - 1",
+ "registered": 5,
+ "scored": 1,
+ "not_read": [
+  "TSR-2003",
+  "TSR-2007-SLOW",
+  "TSR-2007-FAST",
+  "ESR-2009"
+ ],
+ "family_limit_99_for_five": 3.090232306167813,
+ "held_out": {
+  "ESR-2014": {
+   "epsilon": 3e-09,
+   "u": 4.6e-09,
+   "beta": 0.338,
+   "ring": "ESR Darmstadt",
+   "u_kind": "combined; the paper's uncertainty table is labelled a 1-sigma budget",
+   "secondary": false
+  }
+ },
+ "candidate": {
+  "z": {
+   "ESR-2014": 0.6521739130434783
+  },
+  "largest_abs_z": 0.6521739130434783,
+  "beyond_limit": [],
+  "K1_family": true,
+  "transfers": false
+ },
+ "rivals": {
+  "R0_no_dilation": {
+   "z": {
+    "ESR-2014": -24835651.521739133
+   },
+   "smallest_abs_z": 24835651.521739133,
+   "excluded": true
+  }
+ },
+ "not_in_the_decision": {
+  "all_scored": {
+   "n": 1,
+   "mean": 3e-09,
+   "sd": 4.6e-09,
+   "z": 0.6521739130434783,
+   "chi2_against_zero": 0.42533081285444235
+  },
+  "by_ring": {
+   "ESR Darmstadt": {
+    "n": 1,
+    "mean": 3e-09,
+    "sd": 4.6e-09,
+    "z": 0.6521739130434783,
+    "chi2_against_zero": 0.42533081285444235
+   }
+  },
+  "alpha_hat_implied_by_each_reading": {
+   "ESR-2014": {
+    "alpha_hat": 1.3129792374216588e-08,
+    "u": 2.01323483071321e-08
+   }
+  },
+  "leave_one_out": {
+   "ESR-2014": {
+    "largest_abs_z": null,
+    "K1_family": true
+   }
+  }
+ },
+ "verdict": "UNRESOLVED-INCOMPLETE: 1 of 5 registered readings scored, none beyond the limit; no-dilation control excluded, smallest |z| 2.48e+07"
+}
