@@ -1,0 +1,989 @@
+{
+ "W0-claim-true": {
+  "draws": 400,
+  "first_draw": {
+   "family_limit": 3.9346058615604633,
+   "free_speed_scale": {
+    "kappa": 0.7394619146721667,
+    "sigma": 0.3088547234865012,
+    "without_leverage": [
+     "ring-1972",
+     "ring-1977",
+     "rods-1919",
+     "tube-1886"
+    ]
+   },
+   "insensitive": [],
+   "model_scores": {
+    "claim": {
+     "beyond": 0,
+     "joint": 35.46,
+     "marginal": 34.75
+    },
+    "kappa_0": {
+     "beyond": 12,
+     "joint": -2780537.36,
+     "marginal": -2790322.47
+    },
+    "kappa_n2": {
+     "beyond": 12,
+     "joint": -3508559.47,
+     "marginal": -3515229.53
+    },
+    "no_dispersion": {
+     "beyond": 4,
+     "joint": -1908.1,
+     "marginal": -1922.55
+    },
+    "swapped_frequency": {
+     "beyond": 2,
+     "joint": -147.47,
+     "marginal": -150.4
+    }
+   },
+   "one_g": {
+    "chi2": 12.488435386440223,
+    "dof": 11,
+    "g": 0.9838399702835081,
+    "sigma": 0.01577799101137431
+   },
+   "one_kappa": {
+    "C_over_c_interval": [
+     0.9990982347650516,
+     1.000493501566757
+    ],
+    "chi2": 12.60406894763842,
+    "dof": 11,
+    "kappa": 1.000409849982715,
+    "sigma": 0.00042422454126420946,
+    "supported_interval": [
+     0.9990137270174144,
+     1.0018059729480155
+    ]
+   },
+   "rejecting_no_dispersion": [
+    "F-water-4580",
+    "R-flint-4750",
+    "D-silica-1972",
+    "D-silica-1977"
+   ],
+   "verdict": "PASS: none of 12 scoreable primary readings beyond the limit"
+  },
+  "mean_pooled_kappa": 1.0000151653783471,
+  "verdicts": {
+   "FAIL-TRANSFER": 4,
+   "PASS": 396
+  },
+  "world": {}
+ },
+ "W1-kappa-1.002": {
+  "draws": 400,
+  "first_draw": {
+   "family_limit": 3.9346058615604633,
+   "free_speed_scale": {
+    "kappa": 1.169112090425264,
+    "sigma": 0.11447077186097478,
+    "without_leverage": [
+     "ring-1972",
+     "ring-1977",
+     "rods-1919",
+     "tube-1886"
+    ]
+   },
+   "insensitive": [],
+   "model_scores": {
+    "claim": {
+     "beyond": 1,
+     "joint": 29.07,
+     "marginal": 29.03
+    },
+    "kappa_0": {
+     "beyond": 12,
+     "joint": -2788933.85,
+     "marginal": -2798909.89
+    },
+    "kappa_n2": {
+     "beyond": 12,
+     "joint": -3499196.23,
+     "marginal": -3505716.25
+    },
+    "no_dispersion": {
+     "beyond": 4,
+     "joint": -1695.91,
+     "marginal": -1702.43
+    },
+    "swapped_frequency": {
+     "beyond": 1,
+     "joint": -82.87,
+     "marginal": -83.12
+    }
+   },
+   "one_g": {
+    "chi2": 6.297775817255183,
+    "dof": 11,
+    "g": 0.9294256926402689,
+    "sigma": 0.01577799101137431
+   },
+   "one_kappa": {
+    "C_over_c_interval": [
+     0.9983461563765778,
+     0.9997382702674092
+    ],
+    "chi2": 5.825844693801622,
+    "dof": 11,
+    "kappa": 1.001919788009581,
+    "sigma": 0.00042422454126420946,
+    "supported_interval": [
+     1.0005236650442804,
+     1.0033159109748815
+    ]
+   },
+   "rejecting_no_dispersion": [
+    "F-water-4580",
+    "R-flint-4750",
+    "D-silica-1972",
+    "D-silica-1977"
+   ],
+   "verdict": "FAIL-TRANSFER: 1 of 12 scoreable primary readings beyond the limit"
+  },
+  "mean_pooled_kappa": 1.0020311384293157,
+  "verdicts": {
+   "FAIL-TRANSFER": 368,
+   "PASS": 32
+  },
+  "world": {
+   "kappa": 1.002
+  }
+ },
+ "W10-only-water": {
+  "draws": 400,
+  "first_draw": {
+   "family_limit": 3.764823649533927,
+   "free_speed_scale": {
+    "kappa": 0.8657009624759906,
+    "sigma": 0.27054302575130335,
+    "without_leverage": [
+     "tube-1886"
+    ]
+   },
+   "insensitive": [],
+   "model_scores": {
+    "claim": {
+     "beyond": 0,
+     "joint": 18.81,
+     "marginal": 18.71
+    },
+    "kappa_0": {
+     "beyond": 6,
+     "joint": -6156.81,
+     "marginal": -15752.69
+    },
+    "kappa_n2": {
+     "beyond": 6,
+     "joint": -3796.21,
+     "marginal": -9741.22
+    },
+    "no_dispersion": {
+     "beyond": 0,
+     "joint": 12.29,
+     "marginal": 2.9
+    },
+    "swapped_frequency": {
+     "beyond": 0,
+     "joint": 18.44,
+     "marginal": 17.45
+    }
+   },
+   "one_g": {
+    "chi2": 2.573062619669193,
+    "dof": 5,
+    "g": 0.985888668912923,
+    "sigma": 0.27283836377082155
+   },
+   "one_kappa": {
+    "C_over_c_interval": [
+     0.9865660943124915,
+     1.016226189647581
+    ],
+    "chi2": 2.519456824529885,
+    "dof": 5,
+    "kappa": 0.9978699118340347,
+    "sigma": 0.008978782187508316,
+    "supported_interval": [
+     0.9683207396549449,
+     1.0274190840131245
+    ]
+   },
+   "rejecting_no_dispersion": [],
+   "verdict": "UNRESOLVED-INCOMPLETE: 6 scoreable primary readings in 1 classes"
+  },
+  "mean_pooled_kappa": 0.9997979129540921,
+  "verdicts": {
+   "UNRESOLVED-INCOMPLETE": 400
+  },
+  "world": {
+   "only": "F"
+  }
+ },
+ "W11-kappa-1.01-without-the-rings": {
+  "draws": 400,
+  "first_draw": {
+   "family_limit": 3.89059188641312,
+   "free_speed_scale": {
+    "kappa": 1.1808683580173165,
+    "sigma": 0.10817634835562294,
+    "without_leverage": [
+     "rods-1919",
+     "tube-1886"
+    ]
+   },
+   "insensitive": [],
+   "model_scores": {
+    "claim": {
+     "beyond": 0,
+     "joint": 27.49,
+     "marginal": 26.67
+    },
+    "kappa_0": {
+     "beyond": 10,
+     "joint": -9904.0,
+     "marginal": -19901.8
+    },
+    "kappa_n2": {
+     "beyond": 10,
+     "joint": -13003.1,
+     "marginal": -19246.11
+    },
+    "no_dispersion": {
+     "beyond": 1,
+     "joint": 11.5,
+     "marginal": 8.07
+    },
+    "swapped_frequency": {
+     "beyond": 0,
+     "joint": 21.57,
+     "marginal": 21.31
+    }
+   },
+   "one_g": {
+    "chi2": 7.187989415312999,
+    "dof": 9,
+    "g": 0.9082791823475962,
+    "sigma": 0.1597855033380844
+   },
+   "one_kappa": {
+    "C_over_c_interval": [
+     0.9848922590856184,
+     1.0081647550899957
+    ],
+    "chi2": 6.448161271120284,
+    "dof": 9,
+    "kappa": 1.0073912979795847,
+    "sigma": 0.007147667467001942,
+    "supported_interval": [
+     0.9838683243456813,
+     1.030914271613488
+    ]
+   },
+   "rejecting_no_dispersion": [
+    "R-flint-4750"
+   ],
+   "verdict": "PASS: none of 10 scoreable primary readings beyond the limit"
+  },
+  "mean_pooled_kappa": 1.00997107069306,
+  "verdicts": {
+   "FAIL-TRANSFER": 4,
+   "PASS": 396
+  },
+  "world": {
+   "drop_rings": true,
+   "kappa": 1.01
+  }
+ },
+ "W12-kappa-1.05-without-the-rings": {
+  "draws": 400,
+  "first_draw": {
+   "family_limit": 3.89059188641312,
+   "free_speed_scale": {
+    "kappa": 1.2273103610985683,
+    "sigma": 0.09374903234182722,
+    "without_leverage": [
+     "rods-1919",
+     "tube-1886"
+    ]
+   },
+   "insensitive": [],
+   "model_scores": {
+    "claim": {
+     "beyond": 5,
+     "joint": -3.85,
+     "marginal": -25.28
+    },
+    "kappa_0": {
+     "beyond": 10,
+     "joint": -10869.19,
+     "marginal": -21639.94
+    },
+    "kappa_n2": {
+     "beyond": 10,
+     "joint": -11958.46,
+     "marginal": -17613.81
+    },
+    "no_dispersion": {
+     "beyond": 0,
+     "joint": 18.07,
+     "marginal": 17.44
+    },
+    "swapped_frequency": {
+     "beyond": 7,
+     "joint": -21.62,
+     "marginal": -37.74
+    }
+   },
+   "one_g": {
+    "chi2": 26.21000956139544,
+    "dof": 9,
+    "g": -0.059821372283507146,
+    "sigma": 0.1597855033380844
+   },
+   "one_kappa": {
+    "C_over_c_interval": [
+     0.9628641365739881,
+     0.9845754579568903
+    ],
+    "chi2": 10.776320561108083,
+    "dof": 9,
+    "kappa": 1.0551007745797272,
+    "sigma": 0.007147667467001942,
+    "supported_interval": [
+     1.0315778009458239,
+     1.0786237482136305
+    ]
+   },
+   "rejecting_no_dispersion": [],
+   "verdict": "FAIL-TRANSFER: 5 of 10 scoreable primary readings beyond the limit"
+  },
+  "mean_pooled_kappa": 1.04969031677375,
+  "verdicts": {
+   "FAIL-TRANSFER": 400
+  },
+  "world": {
+   "drop_rings": true,
+   "kappa": 1.05
+  }
+ },
+ "W2-kappa-1.01": {
+  "draws": 400,
+  "first_draw": {
+   "family_limit": 3.9346058615604633,
+   "free_speed_scale": {
+    "kappa": 1.1051032080192833,
+    "sigma": 0.13298210574921426,
+    "without_leverage": [
+     "ring-1972",
+     "ring-1977",
+     "rods-1919",
+     "tube-1886"
+    ]
+   },
+   "insensitive": [],
+   "model_scores": {
+    "claim": {
+     "beyond": 1,
+     "joint": -245.31,
+     "marginal": -247.88
+    },
+    "kappa_0": {
+     "beyond": 12,
+     "joint": -2834870.62,
+     "marginal": -2845120.7
+    },
+    "kappa_n2": {
+     "beyond": 12,
+     "joint": -3448189.56,
+     "marginal": -3454498.04
+    },
+    "no_dispersion": {
+     "beyond": 2,
+     "joint": -744.4,
+     "marginal": -746.07
+    },
+    "swapped_frequency": {
+     "beyond": 1,
+     "joint": 26.37,
+     "marginal": 25.35
+    }
+   },
+   "one_g": {
+    "chi2": 7.917357649066983,
+    "dof": 11,
+    "g": 0.6242459069596096,
+    "sigma": 0.01577799101137431
+   },
+   "one_kappa": {
+    "C_over_c_interval": [
+     0.9942826046781492,
+     0.9956577653935111
+    ],
+    "chi2": 4.0320742667036535,
+    "dof": 11,
+    "kappa": 1.0101374864606345,
+    "sigma": 0.00042422454126420946,
+    "supported_interval": [
+     1.008741363495334,
+     1.011533609425935
+    ]
+   },
+   "rejecting_no_dispersion": [
+    "R-flint-4750",
+    "D-silica-1977"
+   ],
+   "verdict": "FAIL-TRANSFER: 1 of 12 scoreable primary readings beyond the limit"
+  },
+  "mean_pooled_kappa": 1.009985590580778,
+  "verdicts": {
+   "FAIL-TRANSFER": 400
+  },
+  "world": {
+   "kappa": 1.01
+  }
+ },
+ "W3-kappa-1.05": {
+  "draws": 400,
+  "first_draw": {
+   "family_limit": 3.9346058615604633,
+   "free_speed_scale": {
+    "kappa": 0.9953158468452588,
+    "sigma": 0.192283662476893,
+    "without_leverage": [
+     "ring-1972",
+     "ring-1977",
+     "rods-1919",
+     "tube-1886"
+    ]
+   },
+   "insensitive": [],
+   "model_scores": {
+    "claim": {
+     "beyond": 7,
+     "joint": -6804.41,
+     "marginal": -6833.63
+    },
+    "kappa_0": {
+     "beyond": 12,
+     "joint": -3060899.86,
+     "marginal": -3071939.54
+    },
+    "kappa_n2": {
+     "beyond": 12,
+     "joint": -3208047.31,
+     "marginal": -3213767.48
+    },
+    "no_dispersion": {
+     "beyond": 1,
+     "joint": -1407.75,
+     "marginal": -1413.45
+    },
+    "swapped_frequency": {
+     "beyond": 10,
+     "joint": -4703.66,
+     "marginal": -4726.52
+    }
+   },
+   "one_g": {
+    "chi2": 42.10619049353537,
+    "dof": 11,
+    "g": -0.8434719516533186,
+    "sigma": 0.01577799101137431
+   },
+   "one_kappa": {
+    "C_over_c_interval": [
+     0.9754213637627734,
+     0.9767196392295484
+    ],
+    "chi2": 4.005131613997634,
+    "dof": 11,
+    "kappa": 1.0496347504717705,
+    "sigma": 0.00042422454126420946,
+    "supported_interval": [
+     1.04823862750647,
+     1.051030873437071
+    ]
+   },
+   "rejecting_no_dispersion": [
+    "D-silica-1977"
+   ],
+   "verdict": "FAIL-TRANSFER: 7 of 12 scoreable primary readings beyond the limit"
+  },
+  "mean_pooled_kappa": 1.0500101339378631,
+  "verdicts": {
+   "FAIL-TRANSFER": 400
+  },
+  "world": {
+   "kappa": 1.05
+  }
+ },
+ "W4-no-dispersion": {
+  "draws": 400,
+  "first_draw": {
+   "family_limit": 3.9346058615604633,
+   "free_speed_scale": {
+    "kappa": 1.0763913620175802,
+    "sigma": 0.1519092104697732,
+    "without_leverage": [
+     "ring-1972",
+     "ring-1977",
+     "rods-1919",
+     "tube-1886"
+    ]
+   },
+   "insensitive": [],
+   "model_scores": {
+    "claim": {
+     "beyond": 5,
+     "joint": -2019.69,
+     "marginal": -2029.02
+    },
+    "kappa_0": {
+     "beyond": 12,
+     "joint": -2931338.43,
+     "marginal": -2941869.1
+    },
+    "kappa_n2": {
+     "beyond": 12,
+     "joint": -3343312.84,
+     "marginal": -3349388.74
+    },
+    "no_dispersion": {
+     "beyond": 0,
+     "joint": 37.09,
+     "marginal": 37.62
+    },
+    "swapped_frequency": {
+     "beyond": 4,
+     "joint": -976.36,
+     "marginal": -983.31
+    }
+   },
+   "one_g": {
+    "chi2": 9.688359688879032,
+    "dof": 11,
+    "g": -0.012025244908700255,
+    "sigma": 0.01577799101137431
+   },
+   "one_kappa": {
+    "C_over_c_interval": [
+     0.9860114649665674,
+     0.9873525456071262
+    ],
+    "chi2": 19.14888705206817,
+    "dof": 11,
+    "kappa": 1.0271791282138125,
+    "sigma": 0.00042422454126420946,
+    "supported_interval": [
+     1.025783005248512,
+     1.028575251179113
+    ]
+   },
+   "rejecting_no_dispersion": [],
+   "verdict": "FAIL-TRANSFER: 5 of 12 scoreable primary readings beyond the limit"
+  },
+  "mean_pooled_kappa": 1.0268765967376188,
+  "verdicts": {
+   "FAIL-TRANSFER": 400
+  },
+  "world": {
+   "g": 0.0
+  }
+ },
+ "W5-frequency-swapped": {
+  "draws": 400,
+  "first_draw": {
+   "family_limit": 3.9346058615604633,
+   "free_speed_scale": {
+    "kappa": 1.1875754043261457,
+    "sigma": 0.10463142647689051,
+    "without_leverage": [
+     "ring-1972",
+     "ring-1977",
+     "rods-1919",
+     "tube-1886"
+    ]
+   },
+   "insensitive": [],
+   "model_scores": {
+    "claim": {
+     "beyond": 1,
+     "joint": -141.28,
+     "marginal": -145.41
+    },
+    "kappa_0": {
+     "beyond": 12,
+     "joint": -2822140.21,
+     "marginal": -2832447.44
+    },
+    "kappa_n2": {
+     "beyond": 12,
+     "joint": -3462419.86,
+     "marginal": -3468697.5
+    },
+    "no_dispersion": {
+     "beyond": 4,
+     "joint": -987.85,
+     "marginal": -989.84
+    },
+    "swapped_frequency": {
+     "beyond": 0,
+     "joint": 36.51,
+     "marginal": 34.94
+    }
+   },
+   "one_g": {
+    "chi2": 30.93253675919626,
+    "dof": 11,
+    "g": 0.7107478167813716,
+    "sigma": 0.01577799101137431
+   },
+   "one_kappa": {
+    "C_over_c_interval": [
+     0.9954012759161556,
+     0.9967810898997784
+    ],
+    "chi2": 23.283174746314586,
+    "dof": 11,
+    "kappa": 1.0078651612607479,
+    "sigma": 0.00042422454126420946,
+    "supported_interval": [
+     1.0064690382954473,
+     1.0092612842260484
+    ]
+   },
+   "rejecting_no_dispersion": [
+    "R-flint-4750",
+    "R-flint-5380",
+    "R-flint-6510",
+    "D-silica-1977"
+   ],
+   "verdict": "FAIL-TRANSFER: 1 of 12 scoreable primary readings beyond the limit"
+  },
+  "mean_pooled_kappa": 1.008364577255295,
+  "verdicts": {
+   "FAIL-TRANSFER": 400
+  },
+  "world": {
+   "swap": true
+  }
+ },
+ "W6-tube-speeds-3-percent-high": {
+  "draws": 400,
+  "first_draw": {
+   "family_limit": 3.9346058615604633,
+   "free_speed_scale": {
+    "kappa": 1.1424076567809978,
+    "sigma": 0.13262903749896418,
+    "without_leverage": [
+     "ring-1972",
+     "ring-1977",
+     "rods-1919",
+     "tube-1886"
+    ]
+   },
+   "insensitive": [],
+   "model_scores": {
+    "claim": {
+     "beyond": 0,
+     "joint": 33.19,
+     "marginal": 28.38
+    },
+    "kappa_0": {
+     "beyond": 12,
+     "joint": -2777031.22,
+     "marginal": -2786569.7
+    },
+    "kappa_n2": {
+     "beyond": 12,
+     "joint": -3512380.77,
+     "marginal": -3519244.58
+    },
+    "no_dispersion": {
+     "beyond": 5,
+     "joint": -2002.94,
+     "marginal": -2027.25
+    },
+    "swapped_frequency": {
+     "beyond": 2,
+     "joint": -186.48,
+     "marginal": -195.18
+    }
+   },
+   "one_g": {
+    "chi2": 17.874009187058213,
+    "dof": 11,
+    "g": 1.0068856949529836,
+    "sigma": 0.01577799101137431
+   },
+   "one_kappa": {
+    "C_over_c_interval": [
+     0.9994132270478101,
+     1.0008098157963665
+    ],
+    "chi2": 17.791738528501096,
+    "dof": 11,
+    "kappa": 0.9997784566552741,
+    "sigma": 0.00042422454126420946,
+    "supported_interval": [
+     0.9983823336899735,
+     1.0011745796205747
+    ]
+   },
+   "rejecting_no_dispersion": [
+    "F-water-4500",
+    "F-water-4580",
+    "F-water-5461",
+    "D-silica-1972",
+    "D-silica-1977"
+   ],
+   "verdict": "PASS: none of 12 scoreable primary readings beyond the limit"
+  },
+  "mean_pooled_kappa": 0.9999540588951251,
+  "verdicts": {
+   "FAIL-TRANSFER": 70,
+   "PASS": 330
+  },
+  "world": {
+   "scale": {
+    "tube-1886": 1.03,
+    "tube-1915": 1.03
+   }
+  }
+ },
+ "W7-every-speed-scale-hides-kappa-1.01": {
+  "draws": 400,
+  "first_draw": {
+   "family_limit": 3.9346058615604633,
+   "free_speed_scale": {
+    "kappa": 1.1698208400643657,
+    "sigma": 0.13209209557529852,
+    "without_leverage": [
+     "ring-1972",
+     "ring-1977",
+     "rods-1919",
+     "tube-1886"
+    ]
+   },
+   "insensitive": [],
+   "model_scores": {
+    "claim": {
+     "beyond": 0,
+     "joint": 34.11,
+     "marginal": 34.09
+    },
+    "kappa_0": {
+     "beyond": 12,
+     "joint": -2782154.94,
+     "marginal": -2792166.33
+    },
+    "kappa_n2": {
+     "beyond": 12,
+     "joint": -3506854.66,
+     "marginal": -3513351.92
+    },
+    "no_dispersion": {
+     "beyond": 3,
+     "joint": -1872.1,
+     "marginal": -1879.21
+    },
+    "swapped_frequency": {
+     "beyond": 1,
+     "joint": -129.82,
+     "marginal": -130.07
+    }
+   },
+   "one_g": {
+    "chi2": 13.632124431865158,
+    "dof": 11,
+    "g": 0.9745412732149382,
+    "sigma": 0.01577799101137431
+   },
+   "one_kappa": {
+    "C_over_c_interval": [
+     0.9989532257358612,
+     1.000347884250649
+    ],
+    "chi2": 13.507385640217727,
+    "dof": 11,
+    "kappa": 1.0007007173660225,
+    "sigma": 0.00042422454126420946,
+    "supported_interval": [
+     0.999304594400722,
+     1.002096840331323
+    ]
+   },
+   "rejecting_no_dispersion": [
+    "R-flint-4750",
+    "D-silica-1972",
+    "D-silica-1977"
+   ],
+   "verdict": "PASS: none of 12 scoreable primary readings beyond the limit"
+  },
+  "mean_pooled_kappa": 0.9999866729602394,
+  "verdicts": {
+   "FAIL-TRANSFER": 1,
+   "PASS": 399
+  },
+  "world": {
+   "absorb": true,
+   "kappa": 1.01
+  }
+ },
+ "W8-glass-has-its-own-cone": {
+  "draws": 400,
+  "first_draw": {
+   "family_limit": 3.9346058615604633,
+   "free_speed_scale": {
+    "kappa": 1.1396949181658225,
+    "sigma": 0.1191825975625664,
+    "without_leverage": [
+     "ring-1972",
+     "ring-1977",
+     "rods-1919",
+     "tube-1886"
+    ]
+   },
+   "insensitive": [],
+   "model_scores": {
+    "claim": {
+     "beyond": 1,
+     "joint": -224.07,
+     "marginal": -224.08
+    },
+    "kappa_0": {
+     "beyond": 12,
+     "joint": -2832488.7,
+     "marginal": -2842331.34
+    },
+    "kappa_n2": {
+     "beyond": 12,
+     "joint": -3450715.43,
+     "marginal": -3457335.39
+    },
+    "no_dispersion": {
+     "beyond": 4,
+     "joint": -786.0,
+     "marginal": -796.49
+    },
+    "swapped_frequency": {
+     "beyond": 0,
+     "joint": 25.75,
+     "marginal": 24.31
+    }
+   },
+   "one_g": {
+    "chi2": 11.67478276426509,
+    "dof": 11,
+    "g": 0.6398892244444424,
+    "sigma": 0.01577799101137431
+   },
+   "one_kappa": {
+    "C_over_c_interval": [
+     0.9944914690584907,
+     0.9958674977770315
+    ],
+    "chi2": 8.40862611431192,
+    "dof": 11,
+    "kappa": 1.0097126438930504,
+    "sigma": 0.00042422454126420946,
+    "supported_interval": [
+     1.0083165209277498,
+     1.011108766858351
+    ]
+   },
+   "rejecting_no_dispersion": [
+    "F-water-4500",
+    "F-water-4580",
+    "R-flint-4750",
+    "D-silica-1977"
+   ],
+   "verdict": "FAIL-TRANSFER: 1 of 12 scoreable primary readings beyond the limit"
+  },
+  "mean_pooled_kappa": 1.0099859368035606,
+  "verdicts": {
+   "FAIL-TRANSFER": 400
+  },
+  "world": {
+   "kappa_by": {
+    "glass": 1.01
+   }
+  }
+ },
+ "W9-uncertainties-missing": {
+  "draws": 400,
+  "first_draw": {
+   "family_limit": 3.7190164854557084,
+   "free_speed_scale": {
+    "kappa": 0.6811645770874234,
+    "sigma": 0.3892188025495013,
+    "without_leverage": []
+   },
+   "insensitive": [],
+   "model_scores": {
+    "claim": {
+     "beyond": 0,
+     "joint": 13.63,
+     "marginal": 14.59
+    },
+    "kappa_0": {
+     "beyond": 5,
+     "joint": -5920.86,
+     "marginal": -15634.75
+    },
+    "kappa_n2": {
+     "beyond": 5,
+     "joint": -3560.29,
+     "marginal": -9411.49
+    },
+    "no_dispersion": {
+     "beyond": 1,
+     "joint": 10.34,
+     "marginal": 5.06
+    },
+    "swapped_frequency": {
+     "beyond": 0,
+     "joint": 14.03,
+     "marginal": 14.87
+    }
+   },
+   "one_g": {
+    "chi2": 7.561124611847346,
+    "dof": 4,
+    "g": 0.752752309224191,
+    "sigma": 0.277076008093317
+   },
+   "one_kappa": {
+    "C_over_c_interval": [
+     0.983539924387738,
+     1.0137130829029228
+    ],
+    "chi2": 8.217953249541354,
+    "dof": 4,
+    "kappa": 1.003439502727848,
+    "sigma": 0.009210472064527738,
+    "supported_interval": [
+     0.9731278391634872,
+     1.0337511662922088
+    ]
+   },
+   "rejecting_no_dispersion": [
+    "F-water-4500"
+   ],
+   "verdict": "UNRESOLVED-INCOMPLETE: 5 scoreable primary readings in 1 classes"
+  },
+  "mean_pooled_kappa": 0.9997050867025653,
+  "verdicts": {
+   "UNRESOLVED-INCOMPLETE": 400
+  },
+  "world": {
+   "strip": true
+  }
+ }
+}

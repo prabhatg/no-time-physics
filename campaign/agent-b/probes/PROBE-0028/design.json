@@ -1,0 +1,11 @@
+{
+ "study": "PROBE-0028",
+ "limit": 3.291,
+ "limit_is": "two-sided 0.1% for one reading; fixed; the family-wise limit for the number of scoreable primary readings is reported beside it and does not change the verdict",
+ "minimum_scoreable_primary_readings": 4,
+ "minimum_classes": 2,
+ "probable_error_to_standard": 0.6745,
+ "claim": {"kappa": 1.0, "g": 1.0},
+ "controls": {"kappa_0": "Galilean composition: the bulk rule carries the light fully", "kappa_n2": "the invariant speed is the light's own phase speed in the medium"},
+ "primary_calibration": {"water": "IAPWS R9-97, vacuum-referenced, at the stated temperature or 18 C", "fused_silica": "Malitson 1965 taken as relative to air and multiplied by Edlen air at 20 C", "glasses_and_quartz": "indices the paper states for its own specimen, Cauchy form", "exterior": "air at 20 C unless the paper states vacuum"}
+}
