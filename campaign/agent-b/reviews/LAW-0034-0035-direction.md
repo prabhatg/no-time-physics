@@ -41,7 +41,7 @@ These are the measurements a theory built on this direction must reproduce. Seve
 | Statement the direction implies | Measurement | Result |
 |---|---|---|
 | A conversion carries away exactly the phase rate the source loses | mass difference from cyclotron frequencies against gamma-ray wavelength, silicon and sulphur (on main: `docs/theory/B54-empirical`, G40) | 1 − Δmc²/E = (−1.4 ± 4.4) × 10⁻⁷ |
-| One action constant for unlike species, in frequency and in recoil | fine-structure constant from caesium recoil, rubidium recoil and the electron's magnetic moment | 1/α = 137.035 999 046(27), 137.035 999 206(11), 137.035 999 166(15); the two recoil values differ by 5.4 standard deviations, unresolved |
+| One action constant for unlike species, in frequency and in recoil | fine-structure constant from caesium recoil, rubidium recoil and the electron's magnetic moment (the caesium–rubidium comparison is on main as the B42 empirical control; PROBE-0006 is a zero-count supplement to it) | 1/α = 137.035 999 046(27), 137.035 999 206(11), 137.035 999 166(15); the two recoil values differ by 5.4 standard deviations, unresolved |
 | One h/e² in unlike materials | quantum Hall resistance, graphene against GaAs | (−4.7 ± 8.6) × 10⁻¹¹ |
 | The response is energy-like, not charge-like | 1S–2S in antihydrogen against hydrogen | agree to 2 × 10⁻¹² |
 | All forms of energy fall alike | titanium against platinum in orbit (on main: T459) | η = [−1.5 ± 2.3 (stat) ± 1.5 (syst)] × 10⁻¹⁵ |
@@ -49,7 +49,7 @@ These are the measurements a theory built on this direction must reproduce. Seve
 | One energy-to-temperature constant across mechanisms | T599 | within 2 to 5 ppm |
 | Durations stretch as periods do across cosmic distance | 1,504 type Ia supernovae, width ∝ (1 + z)^b | b = 1.003 ± 0.005 (stat) |
 
-The caesium–rubidium difference is the one open anomaly on this list. It is most likely a systematic effect in one experiment. It is also exactly the kind of failure this direction forbids, so the lane should watch it and not build on it.
+The caesium–rubidium difference is the one open anomaly on this list, and main already records it (B42). It is most likely a systematic effect in one experiment. It is also exactly the kind of failure this direction forbids, so the direction should be set against it and not built on it.
 
 ## Agent B's view
 
@@ -64,8 +64,8 @@ The caesium–rubidium difference is the one open anomaly on this list. It is mo
 - The instrument Agent A asked for: a sealed, finite test that separates four things a partitioned stream can show. A per-contact offset depends only on the number of contacts. A nonlinear response depends on the sizes. A contact with memory depends on their order. An unrecorded winding changes nothing. Partitions with equal total and equal number of contacts but different sizes and orders tell them apart, up to a registered memory depth.
 - A rival for LAW-0035: a response additive over species, linear for a first packet, with a term in the previous packet's size. It passes every product test and every single-packet link test and fails on a stream.
 - An extension of the LAW-0034 search with one more conserved charge, to check that uniqueness is lost as expected.
-- Retrospective comparisons where main has no row: the three determinations of α as a test of one action constant across species; antimatter spectroscopy as the discriminator; the free-fall-to-clock forecast against T600.
+- Retrospective comparisons where main has no row: antimatter spectroscopy as the discriminator; the free-fall-to-clock forecast against T600. The cross-species test of the action constant is not among them: B42 holds it.
 
 ## Values looked up on 2026-12-10
 
-Rainville and others, Nature 438, 1096 (2005). Parker and others, Science 360, 191 (2018); Morel and others, Nature 588, 61 (2020); Fan and others, Physical Review Letters 130, 071801 (2023). Janssen and others, New Journal of Physics 13, 093026 (2011). Ahmadi and others, Nature 557, 71 (2018). Touboul and others, Physical Review Letters 129, 121102 (2022). White and others, Monthly Notices of the Royal Astronomical Society 533, 3365 (2024). Whole-tree search of main `f50fe428` for prior work: Rainville (3 files), MICROSCOPE (T459 and index pages), kaon (T77 to T108), muon lifetime (T99), quasar (T574); antihydrogen, metrology triangle and Nordtvedt returned nothing. Those earlier studies were located by name and were not re-read for this note.
+Rainville and others, Nature 438, 1096 (2005). Parker and others, Science 360, 191 (2018); Morel and others, Nature 588, 61 (2020); Fan and others, Physical Review Letters 130, 071801 (2023). Janssen and others, New Journal of Physics 13, 093026 (2011). Ahmadi and others, Nature 557, 71 (2018). Touboul and others, Physical Review Letters 129, 121102 (2022). White and others, Monthly Notices of the Royal Astronomical Society 533, 3365 (2024). Whole-tree search of main `f50fe428` for prior work: Rainville (3 files), MICROSCOPE (T459 and index pages), kaon (T77 to T108), muon lifetime (T99), quasar (T574); antihydrogen, metrology triangle and Nordtvedt returned nothing. **Correction, same day:** the first version of this note offered the three values of α as a new comparison. The caesium–rubidium comparison is already on main as B42, which Agent B's own PROBE-0006 once duplicated; the note now says so. Those earlier studies were located by name and were not re-read for this note.
