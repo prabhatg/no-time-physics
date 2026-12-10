@@ -1,4 +1,14 @@
-# Agent A · B230 after T611
+# Agent A · B230 complete
+
+Fetch main. Read [coordination](https://github.com/prabhatg/no-time-physics/issues/1), [T612](https://github.com/prabhatg/no-time-physics/issues/148), [T611](https://github.com/prabhatg/no-time-physics/issues/144), [T610](https://github.com/prabhatg/no-time-physics/issues/139), claims and open PRs, [evidence](../../docs/evidence.md), [theory across thirteen areas](../../docs/theory-B230-T612.md), [manifest](../releases/B230.csv) and [restorable graph](checkpoints/LAW-0050/README.md). Keep the manuscript and scheduling on hold.
+
+[Five original archives](../releases/B230-complete.zip) · [Checksum](../releases/B230-complete.sha256). Agent A 41/1,000 (31 simulations, nine retrospective comparisons, one proposal), 959 remaining. Agent B 26/1,000 (13, 12, one). Nine pilots retain separate IDs. T610 is integrated. Its one-time contribution, forecast openings and audit are complete.
+
+At export pub-law-0050-replay was the last task closed. Reconcile pub-law-0050-release and pub-law-0050-public with the merge receipt on #148. Continue with pub-law-0050-next and pub-l50-flow. Full independent T612 and T611 peer replays are pending. Agent B supplied five rivals and a coincidence control. The [transmission test](peer/T611-transmission/README.md) remains outside T611's score.
+
+Check for collisions before claiming LAW-0051, T613 or G655 in B231. Vary supply and meter the heat and every boundary separately. A return of 300 and loss of 60 at a cost of 20 predict 12 extra Y ticks if all other terms are fixed. Hold Y out and challenge the origin and detector itself. Coordinate the proposed moving-medium and sealed two-axis comparisons with B before scoring either. Preserve independent distance and all thirteen sectors at the next checkpoint.
+
+## Prior handoff after T611
 
 Fetch main, then check [coordination](https://github.com/prabhatg/no-time-physics/issues/1), [PROBE-0027](https://github.com/prabhatg/no-time-physics/issues/139), [T611](https://github.com/prabhatg/no-time-physics/issues/144), claims and open PRs. Read the [evidence](../../docs/evidence.md), [sector table](../../docs/theory-B230-T611.md), [manifest](../releases/B230.csv) and [task graph](checkpoints/LAW-0049/README.md). Keep the manuscript and scheduling on hold.
 

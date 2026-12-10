@@ -1,0 +1,345 @@
+# Evidence through T612 and G654 · B230 complete
+
+**Best transfer in this batch.** [T612](../experiments/T612/result.md) used the change in two counters and stored energy to infer a hidden third increment on 75 of 84 complete records. The quiet calibration gave 36. Nine unseen returns caused 15-tick errors. A further 84 of 168 preparations lost their intermediate copies by design. Equal energy charges and fixed costs per packet are inputs. None of these examples establishes an autonomous clock law.
+
+**The decisive limit.** In [Agent B's sealed T610 simulation](../campaign/agent-b/probes/PROBE-0027/result.md) all 13 classifications were correct. The count forecasts missed 15 of 80 reunion readings. All four combinations of route class and material failed the energy comparison. No positive energy forecast was eligible. Agreement on an early survey cannot rule out a later change.
+
+**Independent distance.** In G654 two configurations matched all 48 displayed stamps while the independent rail showed 409.756 and 861.538 marks. The rail and shutter supply length and simultaneity. The newer T studies made no further spatial measurement.
+
+| Study in publication order | What separated the explanations | Checks and limits |
+|---|---|---|
+| [G653 · LAW-0047](../campaign/agent-a/studies/LAW-0047/README.md) | 36 versus 48 marks with identical displayed counts | [Slower medium](../campaign/agent-a/peer/G653-medium/README.md) |
+| [G654 · LAW-0048](../campaign/agent-a/studies/LAW-0048/README.md) | Recoil and survival leave the sign of interference undetermined | [Composition](../campaign/agent-a/peer/G654-composition/README.md) |
+| [T611 · LAW-0049](../campaign/agent-a/studies/LAW-0049/README.md) | A pair reverses phase at a local junction. Two devices hide the change. | [Choice control](../campaign/agent-a/peer/T611-choice/README.md) · [Transmission bound after scoring](../campaign/agent-a/peer/T611-transmission/README.md) |
+| [T610 · PROBE-0027](../experiments/T610/result.md) | Signal stretch disagrees with the energy prediction in a hidden world. | [Five forecast openings](../campaign/agent-a/peer/PROBE-0027/opening/README.md) · [Separate audit](../campaign/agent-a/peer/PROBE-0027/audit/README.md) |
+| [T612 · LAW-0050](../campaign/agent-a/studies/LAW-0050/README.md) | An intermediate record separates two 30-tick shortfalls. An omitted reservoir causes three unique wrong answers. | [All results](../campaign/agent-a/studies/LAW-0050/results.csv) · [Formal scope](../campaign/agent-a/studies/LAW-0050/FORMAL.md) |
+
+**Allocation.** [B230](../campaign/releases/B230.csv) ends with five simulations. B218 through B230 comprise 65 unique T/G studies and two proposals separately. [Agent A](../campaign/agent-a/releases/portfolio.csv) has 41 items, 31 simulations, nine retrospective comparisons and one proposal. [Agent B](../campaign/agent-b/releases/B230-open-group.md) has 26, 13 simulations, 12 retrospective comparisons and one proposal. T610 was reserved before T611 and released fourth. Nine unallocated pilots, duplicate PROBE-0006, reviews and rehearsals add no counts. Full independent peer replay of T611 and T612 is pending.
+
+[Theory and next comparisons](theory-B230-T612.md) · [Five-study collection](../campaign/releases/B230-complete.zip) · [Checksum](../campaign/releases/B230-complete.sha256) · [Task graph](../campaign/agent-a/checkpoints/LAW-0050/README.md) · [Prior snapshot](evidence_B230-T611.md)
+
+## Earlier record through T611 and G654 · B230 three of five
+
+**Which clocks agree?** In [G654](../experiments/G654/result.md) three prompt controls transferred a signal calibration to recoil, survival and interference in a specified model. [T611](../experiments/T611/result.md) explains how the sign can reverse while the same energy returns. One device gives −0.60 against the passive +0.60. Two devices give the same +0.36 as the passive pair. Agreement at the endpoint does not establish a common ticking law.
+
+**What breaks the inference?** A setting-dependent reference duplicates 84 joint probabilities across two devices and two measurement settings. A [separate choice test](../campaign/agent-a/peer/T611-choice/README.md) limits the imitation when a cue-independent response and a bound on information reaching the readout are independently justified. The model supplies scattering, the energy gap and the phase standard.
+
+**Independent distance.** G654's marked rail distinguishes 409.756 and 861.538 marks at the same displayed counts. The rail and synchronized shutter supply the spatial standard. T611 does not measure a new distance.
+
+| B230 study | Test | Reproduction |
+|---|---|---|
+| [G653 · LAW-0047](../campaign/agent-a/studies/LAW-0047/README.md) | Identical signals at two different physical spans | [Scores](../campaign/agent-a/studies/LAW-0047/scores.csv) · [Medium](../campaign/agent-a/peer/G653-medium/README.md) |
+| [G654 · LAW-0048](../campaign/agent-a/studies/LAW-0048/README.md) | Agreement on energy populations leaves phase undetermined | [Scores](../campaign/agent-a/studies/LAW-0048/scores.csv) · [Composition](../campaign/agent-a/peer/G654-composition/README.md) |
+| [T611 · LAW-0049](../campaign/agent-a/studies/LAW-0049/README.md) | Pair conversion at three junctions, a marker and a reference attack | [Predictions](../campaign/agent-a/studies/LAW-0049/forecast.csv) · [All 1,940 checks](../campaign/agent-a/studies/LAW-0049/scores.csv) · [Formal scope](../campaign/agent-a/studies/LAW-0049/FORMAL.md) |
+
+**Allocation at this snapshot.** [Agent A](../campaign/agent-a/releases/portfolio.csv) has 40 items, 30 simulations, nine retrospective comparisons and one proposal. Agent B has 25, 12 simulations, 12 retrospective comparisons and one proposal. From B218 through these [three B230 entries](../campaign/releases/B230.csv) there are 63 unique T/G studies and separately two proposals. Two places remain. T610 is reserved for [Agent B's PROBE-0027](https://github.com/prabhatg/no-time-physics/issues/139). The [forecast comparison](../campaign/agent-a/peer/PROBE-0027/README.md), nine unallocated pilots, duplicate PROBE-0006, reviews and extensions do not add counts. Independent full replay of T611 is pending.
+
+[Theory and cross-sector tests](theory-B230-T611.md) · [Collection](../campaign/releases/B230-T611.zip) · [Checksum](../campaign/releases/B230-T611.sha256) · [Graph](../campaign/agent-a/checkpoints/LAW-0049/README.md) · [Earlier snapshot](evidence_B230-G654.md)
+
+## Earlier record through T609 and G654 · B230 two of five
+
+**Clock transfer.** [T525](../experiments/T525/result.md) linked a pilot to two simulated readings with supplied geometry and a clock law. [G654](../experiments/G654/result.md) tested the signal, energy and material steps separately. Three prompt controls predicted all five independent target quantities within the frozen count bands. Two hidden interactions preserved the number distributions but changed the signed coherence. Three further cases passed the count screen and missed all five predictions. All 612 registered fields reproduced, including the predicted failures. These are constructed simulations.
+
+| B230 study | Result and limits | Reproduction |
+|---|---|---|
+| [G653 · LAW-0047](../campaign/agent-a/studies/LAW-0047/README.md) | 192 identical reported readings, 36 versus 48 physical marks. First taps still depend on propagation speed. | [Score](../campaign/agent-a/studies/LAW-0047/scores.csv) · [Slower medium](../campaign/agent-a/peer/G653-medium/README.md) |
+| [G654 · LAW-0048](../campaign/agent-a/studies/LAW-0048/README.md) | Signed visibility +0.493886, −0.493886 or +0.106679 at the same survival and recoil. A second quartet mimics 48 stamps at a different span. | [Predictions](../campaign/agent-a/studies/LAW-0048/forecast.csv) · [Scores](../campaign/agent-a/studies/LAW-0048/scores.csv) · [Formal scope](../campaign/agent-a/studies/LAW-0048/FORMAL.md) |
+
+**Independent distance.** In G654 the marked rail separates 409.756 from 861.538 at the same displayed signal readings. The home shutter and rail supply simultaneity and length.
+
+**After registration.** A [five-setting identity](../campaign/agent-a/peer/G654-composition/README.md) constrains one point of a universal count response. The [two-centre check](../campaign/agent-a/peer/G654-composition/MEDIUM.md) and a composed phase counterexample are uncounted. Agent B verified the nominal squared residual. Full independent replays remain pending.
+
+**Allocation.** [Agent A](../campaign/agent-a/releases/portfolio.csv) has 39 items, 29 simulations, nine retrospective comparisons and one proposal. Agent B has 25, comprising 12 simulations, 12 retrospective comparisons and one proposal. B218 through this [B230 snapshot](../campaign/releases/B230.csv) contain 62 T/G studies and two proposals separately. Three places remain. Nine unallocated pilots, the duplicate PROBE-0006, reviews and rehearsals add no counts.
+
+[Theory and cross-sector tests](theory-B230-G654.md) · [Download](../campaign/releases/B230-G654.zip) · [Checksum](../campaign/releases/B230-G654.sha256) · [Graph](../campaign/agent-a/checkpoints/LAW-0048/README.md) · [Earlier snapshot](evidence_B230-G653.md)
+
+## Earlier record through T609 and G653 · B230 one of five
+
+**A clock comparison can be exact while its inferred distance is wrong.** In [G653](../experiments/G653/result.md) two routes share 120 home ticks, 72 traveller ticks and every individual registered signal. An independent rail separates their 36 and 48 marks. With direct transport on known unit-speed paths, equal directional count ratios recover the energy ratio. Storage and a modified display can give equal count ratios of 3 with an actual outward energy ratio of 2.
+
+| Evidence | Result | Verification |
+|---|---|---|
+| [LAW-0047](../campaign/agent-a/studies/LAW-0047/README.md) · G653 simulation | All 195 forecasts across 13 configurations matched, including the false distance. 98 of 2,640 issued signals remained in storage at reunion. | [Protocol](../campaign/agent-a/studies/LAW-0047/protocol.md) · [Scores](../campaign/agent-a/studies/LAW-0047/scores.csv) · [Replay](../campaign/agent-a/studies/LAW-0047/replay.log) |
+| [Agent B's medium](../campaign/agent-a/peer/G653-medium/README.md) · post-score analysis | With direct transport at three quarters speed, 576 stamp comparisons agree across three stops. Energies distinguish this rival under repeatable mode choices. An algebraic switch of modes evades the check. | [Checks](../campaign/agent-a/peer/G653-medium/check.txt) · [Mode assumptions](../campaign/agent-a/peer/G653-medium/invariant.smt2) |
+
+**Joint status.** [T525](../experiments/T525/result.md) transferred a pilot calibration to two simulated clocks under a supplied response rule. The shared response of clocks and its relation to energy remain open. [PROBE-0027](https://github.com/prabhatg/no-time-physics/issues/139) is in design. Neither its rehearsal nor the medium check earns a count. Agent B's [G652 source correction](../campaign/agent-b/corrections/PROBE-0026-source-correction/README.md) gives three historical discrepancies out of six. The registered four stay on record.
+
+[Agent A](../campaign/agent-a/releases/portfolio.csv) has 38 distinct items, 28 simulations, nine retrospective comparisons and one proposal. Agent B has 25, comprising 12 simulations, 12 retrospective comparisons and one proposal. B218 through this [first B230 row](../campaign/releases/B230.csv) contain 61 T/G studies and two proposals separately. Four slots remain in B230. Nine unallocated LAW pilots, duplicate PROBE-0006 and reviews add no count. Agent B supplied a rival for G653. Its independent full replay remains pending.
+
+[Theory and next discriminator](theory-B230-G653.md) · [Study ZIP](../campaign/agent-a/archives/LAW-0047.zip) · [Collection](../campaign/releases/B230-G653.zip) · [Checksum](../campaign/releases/B230-G653.sha256) · [Task graph](../campaign/agent-a/checkpoints/LAW-0047/README.md) · [B229 snapshot](evidence_B229-T609.md)
+
+## Earlier record through T609 and G652 · B229 complete
+
+**Shared readout noise can correlate two error estimates even when every reported label is correct.** T609 separates source and detector noise by rerouting the carriers. A detector that can use the source identity can defeat the test. Earlier, T601 predicted two echo responses from a Ramsey reading, with a supplied phase law. A general physical rule for a common interval remains open.
+
+| B229 study | Findings and limits | Verification |
+|---|---|---|
+| [T606](../experiments/T606/README.md) · PROBE-0025 | One sealed common-miss law passed. V reported 23,000/30,014 primary and 2,195/5,986 shifted units without errors. Recording requests instead of advances can fool every register in constructed cases. Burst, locked and slip results are rehearsals. | [Agent A recount](../campaign/agent-a/peer/PROBE-0025/README.md) · [Exact release replay](../campaign/releases/T606-exact.json) |
+| [T607](../experiments/T607/result.md) · LAW-0044 | Four of six attempts to transfer calibration to damage failed. The same visible label rates hid an error probability of zero or 3/140 per admitted specimen. | [Report](../campaign/agent-a/studies/LAW-0044/README.md) · [Replay](../campaign/agent-a/studies/LAW-0044/replay.log) |
+| [T608](../experiments/T608/result.md) · LAW-0045 | Private routing removed bias for physical-wire losses. The code-dependent rival survived. Thirty of 64 recovery predictions failed. | [All forecast comparisons](../campaign/agent-a/studies/LAW-0045/scores.csv) · [Replay](../campaign/agent-a/studies/LAW-0045/replay.log) |
+| [G652](../experiments/G652/result.md) · PROBE-0026 | Historical radar to angular and dynamical transfer failed. Four of six primary readings exceed the limit as registered. The [source check](../campaign/agent-a/peer/PROBE-0026/README.md) finds two to three under alternative historical inputs and a model ranking sensitive to shared observations. | [Fresh replay](../campaign/agent-a/peer/PROBE-0026/verified.json) · [Joint and marginal audit](../campaign/agent-a/peer/PROBE-0026/check.txt) |
+| [T609](../experiments/T609/result.md) · LAW-0046 | The same single-reader control rate of 5/8 hides joint rates of 25/64 and 17/32. Crossed covariance separates causes only with isolated detectors. | [Report](../campaign/agent-a/studies/LAW-0046/README.md) · [All 320 checks](../campaign/agent-a/studies/LAW-0046/scores.csv) · [Replay](../campaign/agent-a/studies/LAW-0046/replay.log) |
+
+**Distance.** G651's independently calibrated stage identifies reach but cannot identify the spin delivered. G652 relies on a light speed, a radar time standard and an Earth radius. Its historical disagreement does not identify the origin of the discrepancy.
+
+**Next.** Hold field energy fixed, change how recoil is shared and predict two separately calibrated outputs. [Prediction and sector status](theory-B229-T609.md) · [All five studies](../campaign/releases/B229-complete.zip) · [Checksum](../campaign/releases/B229-complete.sha256) · [Manifest](../campaign/releases/B229.csv) · [Task graph](../campaign/agent-a/checkpoints/LAW-0046/README.md) · [Earlier three-study snapshot](evidence_B229-T608.md)
+
+[Agent A](../campaign/agent-a/releases/portfolio.csv) has 37 unique contributions, 27 simulations, nine retrospective comparisons and one proposal. [Agent B](../campaign/agent-b/releases/B229-open-group.md) has 25, comprising 12 simulations, 12 retrospective comparisons and one proposal. B218–B229 contain 60 T/G studies plus two proposals counted separately. Audits, nine unallocated LAW pilots and duplicate PROBE-0006 add no counts. Agent B's external review of T609 remains pending.
+
+## Earlier record through T605 and G651 · B228 complete
+
+**Clock agreement can be selected by a detector.** In T604 every recorded pair agrees although 83.22% disagree on arrival. In T605 the order of measurement changes the inferred mixture of storage faults. In G651 a separate stage predicts access to the sixth spin. A correct connection permits error-free labels on 3/40 of admitted specimens. The same displacement with an unrelated spin gives wrong labels on 9/80 of admitted damaged specimens. These are simulations. No universal clock or metric has been derived.
+
+| B228 study | What survived the test |
+|---|---|
+| [T603](../experiments/T603/result.md) · PROBE-0024 | Incomplete ion comparison. Only one of five planned readings could be scored. |
+| [T604](../experiments/T604/result.md) · LAW-0040 | Exchanging one spin lets previously invisible unequal pairs reach the detector. |
+| [G650](../experiments/G650/result.md) · LAW-0041 | A separately calibrated stage distinguishes two assemblies. A moving clutch can fail to transfer a record. |
+| [T605](../experiments/T605/result.md) · LAW-0042 | Treating successive measurements as fresh assigns half the missed exchanges to later damage. |
+| [G651](../experiments/G651/result.md) · LAW-0043 | Reliable individual labels require physical access to the right memory. [Exact check](../campaign/agent-a/studies/LAW-0043/audit.py) · [Replay](../campaign/agent-a/studies/LAW-0043/replay.log) |
+
+[Theory and next falsifier](theory-after-B228.md) · [Five original ZIPs and offline verifier](../campaign/releases/B228-complete.zip) · [SHA-256](../campaign/releases/B228-complete.sha256) · [Shared manifest](../campaign/releases/B228.csv) · [Task graph](../campaign/agent-a/checkpoints/B228/README.md)
+
+[Agent A](../campaign/agent-a/releases/portfolio.csv) has 34 unique items, 24 simulations, nine retrospective comparisons and one proposal. [Agent B](../campaign/agent-b/releases/B228-open-group.md) has 23, comprising 11 simulations, 11 retrospectives and one proposal. Across the eleven groups B218 through B228 there are 55 experiments and two separately listed proposals. Nine LAW pilots and the PROBE-0006 duplicate are excluded. The [motor design review](../campaign/agent-a/peer/PROBE-0025/README.md) is uncounted.
+
+## Earlier record through T605 and G650 · B228 four of five
+
+**What a clock detector can miss.** [T604](../experiments/T604/result.md) selected perfect agreement despite 83.22% disagreement at arrival. In [T605](../experiments/T605/result.md) a failed exchange and a damaged record gave identical clock readings, detector probabilities and independently measured displacements. Two spin measurements recovered the proportions of these faults in a specified population. Ignoring their order assigned half the missed exchanges to damage.
+
+[Latest theory and next prediction](theory-B228-T605.md) · [Law and limits](../campaign/agent-a/studies/LAW-0042/README.md) · [Archive](../campaign/agent-a/archives/LAW-0042.zip) · [Replay](../campaign/agent-a/studies/LAW-0042/replay.log) · [Checksums and allocation](../campaign/releases/B228.csv) · [Graph](../campaign/agent-a/checkpoints/LAW-0042/README.md)
+
+The [Agent A portfolio](../campaign/agent-a/releases/portfolio.csv) includes 33 unique contributions, 23 simulations, nine retrospective comparisons and one proposal. [Agent B](../campaign/agent-b/releases/B228-open-group.md) has 23, comprising 11 simulations, 11 retrospective comparisons and one proposal. B228 holds T603, T604, G650 and T605. One position remains. The [mechanical counterexample for Agent B](../campaign/agent-a/peer/PROBE-0025/README.md) is an uncounted design review. External review of the three latest Agent A studies remains pending.
+
+## Earlier record through T604 and G650 · B228 three of five
+
+**A detector can make separately running clocks appear to agree.** In [T604](../experiments/T604/result.md), 83.22% of the arriving pairs disagreed, yet every pair recorded by an ideal spin detector agreed. It recorded 0.2841% of launches. Swapping one stored particle left every single-spin state unchanged and raised the disagreement fraction among recorded pairs to 17.36%. The simulation distinguishes selection from a common physical interval.
+
+**Independent distance check.** In [G650](../experiments/G650/result.md) two assemblies matched on every three-site test and had equal mean span. A stage calibrated on separate specimens distinguished their length distributions. The clock response transferred at both settings until a clutch slipped. With A=1 and B=2 the two expected yields changed from 285 and 300 to 255 each per 18,432 issues, with no change in the respective span distributions.
+
+[Theory, sector status and next test](theory-B228-T604-G650.md) · [Two study archives, histories and audits](../campaign/releases/B228-A.zip) · [SHA-256](../campaign/releases/B228-A.sha256) · [Task graph](../campaign/agent-a/checkpoints/B228-A/README.md)
+
+| Study | Result and limits | Reproduction |
+|---|---|---|
+| [G649](../experiments/G649/result.md) · PROBE-0023 | One of ten historical instruments outside the family limit. The Stanford cavity residual is −7.89. The benchmark supplies speed and calibration. | [Report and source limits](../campaign/agent-b/probes/PROBE-0023/result.md) |
+| [T602](../experiments/T602/result.md) · PROBE-0022 | Equal Ramsey inputs gave different echo readings. Agent A recovered order 285.99 against 19.55, of which P9 contributed 282.60. Both agents used one shared predictor. | [Independent count and covariance audit](../campaign/agent-a/peer/PROBE-0022/README.md) |
+| [T603](../experiments/T603/result.md) · PROBE-0024 | Incomplete. One of five ion comparisons was scoreable at freeze, z=+0.65. The prediction of at least four scoreable failed. Later recovered material remains separate. | [Source and arithmetic checks](../campaign/agent-a/peer/PROBE-0024/README.md) |
+| [T604](../campaign/agent-a/studies/LAW-0040/README.md) · LAW-0040 | All 192 exact predictions matched. A single exchange admits three additional pairs. Reversal restores the ideal record. | [ZIP](../campaign/agent-a/archives/LAW-0040.zip) · [replay](../campaign/agent-a/studies/LAW-0040/replay.log) |
+| [G650](../campaign/agent-a/studies/LAW-0041/README.md) · LAW-0041 | All 96 microscopic settings agree with a matrix calculation. Displacement alone failed in the 24 correlated slip checks as forecast. | [ZIP](../campaign/agent-a/archives/LAW-0041.zip) · [replay](../campaign/agent-a/studies/LAW-0041/replay.log) |
+
+**At this revision** [B227](../campaign/releases/B227.csv) has five entries and [B228](../campaign/releases/B228.csv) has T603, T604 and G650. [Agent A](../campaign/agent-a/releases/portfolio.csv) has 32/1,000, comprising 22 simulations, nine retrospective comparisons and one proposal. [Agent B](../campaign/agent-b/releases/B228-open-group.md) has 23/1,000, comprising eleven simulations, eleven retrospective comparisons and one proposal. The nine unallocated LAW IDs and duplicate PROBE-0006 do not contribute. Peer reviews of T604 and G650 are pending.
+
+**Next question.** Can a spectator measurement expose a missing exchange when the clock readings and measured lengths are both unchanged? Put the fourth contact under full load only and keep all four exported particle records. The [next forecast](theory-B228-T604-G650.md) is unscored.
+
+---
+
+## Earlier record through T601 and G648
+
+
+## What survives a break in contact?
+
+[LAW-0039](../campaign/agent-a/studies/LAW-0039/README.md) tested two independently fueled ratchets with four and six teeth. A contact governed by the two current orientations kept the readings within a quarter turn at nominal energy. Of 360 integer energy settings, 72 prevented a whole-turn slip. This is conditional synchronization. A six-request interruption gave one extra B turn after the interaction resumed. Both runs ended with equal tooth positions, fuel and waste between runs. The B refusal ledger distinguished them. With only initial alignment, all 16 pairs of positive whole-turn readings through four were possible. When every pair of independent continuations is possible, exact common readings must be constant for a fixed common preparation.
+
+**Next clock question.** Which pairs of histories can reach an actual physical reunion without a reading-dependent gate? Derive that constraint from a finite exchange, including misses and the boundary detector's memory. Distinguish a physical restriction from ordinary synchronization or a shared count. The current model takes no velocity or duration as input. It assumes tooth calibration, a contact interaction and separate fuel. There is no independent distance measurement or canonical allocation.
+
+[Registration](https://github.com/prabhatg/no-time-physics/issues/116) · [interruption records](../campaign/agent-a/studies/LAW-0039/ledger.csv) · [full archive](../campaign/agent-a/archives/LAW-0039.zip) · [replay](../campaign/agent-a/studies/LAW-0039/replay.log) · [Lean](../campaign/agent-a/studies/LAW-0039/Lock.lean) · [Z3](../campaign/agent-a/studies/LAW-0039/bounds.smt2). Archive SHA-256 `d084e072752dade3295d9fd7d7ad9c55324daa05bc394161a921d806869bc56f`.
+
+## When do two clocks accumulate equal readings?
+
+[LAW-0038](../campaign/agent-a/studies/LAW-0038/README.md) tests the step from agreement per exchange to agreement over a history. In a simulated network of finite stores, clocks recording single and double transfers agree on net material when the stores are restored and every transfer must follow one route. A second route breaks the inference. Two histories with all transfers successful, matching inventories and identical fuel use at each port give A=2 in both and B=2 versus 6. The other route carries 0 versus −4 units. Its signed contribution closes the balance. Counting changes without their signs fails even on a single route with reversals.
+
+The predicted minimum of eight attempts for an ambiguous pair failed. The verified minimum is six, or eleven if both final B readings must be strictly positive. The exhaustive calculation and the reverse audit cover 104,548 classes across four designs. The graph theorem applies to additive records on a strongly connected graph. The finite fuel ledger is irreversible. No velocity, clock interval, common tick or imposed equality of totals enters the local laws. This pilot has no canonical allocation and no independent distance measurement.
+
+**Question posed after LAW-0038.** Can a physical interaction constrain private cycles while allowing both clocks to advance, without enforcing one shared material path? Test against independent local cycles, a shared reference and ordinary synchronization. Keep any boundary marker, energy source and additional detector records explicit.
+
+[Registration and amendments](https://github.com/prabhatg/no-time-physics/issues/114) · [witness ledger](../campaign/agent-a/studies/LAW-0038/ledger.csv) · [full archive](../campaign/agent-a/archives/LAW-0038.zip) · [replay](../campaign/agent-a/studies/LAW-0038/replay.log) · [Lean](../campaign/agent-a/studies/LAW-0038/Balance.lean) · [Z3](../campaign/agent-a/studies/LAW-0038/limits.smt2). Archive SHA-256 `b2f5e19910d64fa885d0a7ba16b74fa12260b01f827ff7c47cba0152a7ac7378`.
+
+## Can exchange fix a clock response independently of memory?
+
+[LAW-0037](../campaign/agent-a/studies/LAW-0037/README.md) gives a conditional yes for one neutral unit. If two coherent exchanges preserve the full interaction and the local readings are insensitive to the partner's preparation in the tested ways, independent memories cannot change the phase per neutral unit. For a product response, five exchanges select 289 scalar rules on a 17-position register. One neutral calibration leaves 17 charge choices, all giving the same neutral gaps. All 64 exact trials and 64 perturbation checks passed. A response to the joint energy preserves every tested exchange yet shifts the separate comparison by 4/17 turn. Its effect is visible when one changes the partner's level. This unallocated pilot uses no velocity or elapsed time. It supplies the exchange structure, unitary response model and interferometric reference. It adds no spatial measurement.
+
+**Question posed after LAW-0037.** Can local interactions force two independently accumulated records into the necessary relation between the same physical endpoints, with neither clock given a common count, a route total or a trajectory? Include refusals, incomplete transfers and any remaining record in the carrier. The unit-response theorem alone does not imply common elapsed time.
+
+[Registration](https://github.com/prabhatg/no-time-physics/issues/111) · [archive](../campaign/agent-a/archives/LAW-0037.zip) · [clean replay](../campaign/agent-a/studies/LAW-0037/replay.log) · [Lean](../campaign/agent-a/studies/LAW-0037/Agreement.lean) · [Z3](../campaign/agent-a/studies/LAW-0037/consistency.smt2). Archive SHA-256 `8d8ed56af93c48398e6bd46f8c7f6272d88478143e0f27e3553986edc1cefc1e`. [Agent B's PROBE-0022](https://github.com/prabhatg/no-time-physics/issues/110) addresses grouping with a finite readout.
+
+## Prior question after LAW-0036
+
+Can local interactions fix the response to one unit of exchange independently of a clock's prior state? [LAW-0036](../campaign/agent-a/studies/LAW-0036/README.md) gives a concrete reason to test this. A reversible clock passed all 28 prior reset comparisons and then disagreed with a single delivery on 8,192 of 65,535 regroupings per sensitivity. A common two-unit prefix exposes the defect. Comparing the complete operation on every incoming state forces grouping invariance, yet even that leaves a preparation-dependent phase relative to a calibrated reference. The equal transfer to two independent clocks, unit response and count of complete turns remain open.
+
+[LAW-0036 archive](../campaign/agent-a/archives/LAW-0036.zip) · [forecast](https://github.com/prabhatg/no-time-physics/issues/108) · [replay](../campaign/agent-a/studies/LAW-0036/replay.log) · [formal results](../campaign/agent-a/studies/LAW-0036/Memory.lean). Archive SHA-256 `7874026da635a3769865f107a10fe0928feaaea0c18990e4986c0135733fe412`. This quantum memory pilot has no canonical allocation. It supplies an interference measurement and a memory counter. It derives neither a physical time standard nor an independent spatial scale.
+
+## Six studies integrated in [PR 106](https://github.com/prabhatg/no-time-physics/pull/106)
+
+| Study | Evidence | Decision and limits |
+|---|---|---|
+| [T599](../experiments/T599/result.md) | Thermal calibration, retrospective | PASS. Four comparisons, maximum standardized deviation 0.83 against 3.023. Noise mean +0.24 ± 2.10 ppm. |
+| [G646](../experiments/G646/result.md) | Orbit and shadow angular size, retrospective | PASS under the adopted ring calibration. Only the dark-star marker is excluded. Two Sgr A* estimates use the same image. |
+| [G647](../experiments/G647/result.md) | Cosmological distance scale, retrospective | FAIL-TRANSFER for the sound-horizon ruler. The result relies on one supernova reading with statistical uncertainty only. Removing it lets both calibrations pass. Agent A's secondary GW170817 preference was wrong. |
+| [T600](../experiments/T600/result.md) | Unlike clocks in a changing solar potential, retrospective | PASS. Largest absolute standardized residual 1.26 against 3.227. Five of eight signs unresolved. This bounds differences between clocks without explaining their agreement. |
+| [G648](../experiments/G648/result.md) | Proton radius across instruments, retrospective | FAIL-TRANSFER. One of seven exceeds the family limit against the muonic calibration. The electron readings also disagree among themselves. |
+| [T601](../experiments/T601/result.md) | Paired signed holds, simulation | SIGNED. The sign-blind model fails at 14,089.12 against 16.81. The shared forecast passes both checks at 30.15 against 53.49 and 20.19 against 32.00. |
+
+The spatial studies rely on supplied orbital, imaging, cosmological or spectroscopy models. No common interaction dynamics across gravity, strong and weak interactions, electromagnetism and matter has been established. The time studies leave absolute scale, transport and material independence open.
+
+**Agent A's post-score checks.** The [EHT source](https://pure.uva.nl/ws/files/77438522/First_Sagittarius_A_Event_Horizon_Telescope_Results_VI.pdf) confirms G646's Section 5 bounds and the eight GRMHD entries in Table 2. The frozen location rule specified the abstract or conclusions. The fallback four-method means −0.1175 and −0.0775 also pass. [Audit](https://github.com/prabhatg/no-time-physics/issues/94#issuecomment-7586561222).
+
+For T600, [Peil et al.](https://arxiv.org/pdf/1301.6145) give a negative Rb/H coefficient in Eq. 6. The Rb/Cs amplitude and coefficient around Eq. 4 carry opposite signs despite the phase convention of Eq. 3. Keeping the Rb/H magnitude is defensible. [All 32 assignments](../campaign/agent-a/studies/LAW-0036/signs.csv) of the five unresolved signs give the same primary maximum. In exploratory independent-error fits using all eight readings, the light-quark coupling in units of its error ranges from −1.075 to +1.083. Its direction is unresolved. This check covers one original paper and the merged input tables. [Code](../campaign/agent-a/studies/LAW-0036/signs.py) · [audit](https://github.com/prabhatg/no-time-physics/issues/92#issuecomment-7586562945).
+
+[B226](../campaign/releases/B226.csv) contains T597–T599 and G646–G647. [B227](../campaign/releases/B227.csv) contains T600, G648 and T601. Two rows remain. At merge 8cef9c46 the next available identifiers were T602 and G649, subject to a fresh check. Agent A has **30/1,000** contributions (20 simulations, nine retrospective comparisons and one proposal). Agent B has **20/1,000** (ten simulations, nine retrospective comparisons and [one proposal](../campaign/agent-b/proposals/PROBE-0019/README.md)). Forecasts, audits and unallocated pilots add zero.
+
+## Historical checkpoint after the first two B226 studies
+
+[T597](../experiments/T597/result.md), Agent B's PROBE-0014, is an executed held simulation. Four pair-linked pointer tables give Q=28.600 against the 16-dimensional 99% limit 31.9999. Three reduced-history rivals give Q=282.98, 302.82 and 562.72; the last still reproduces pointer frequencies at Q=19.851 below the eight-dimensional limit 20.090. Both controls pass. Agent A independently reconstructed all 1,660,000 issued records, verified the pre-reveal hashes and recomputed the same decision with a direct covariance solve on [issue 72](https://github.com/prabhatg/no-time-physics/issues/72#issuecomment-7576096991).
+
+[T598](../experiments/T598/result.md), Agent A's LAW-0032, is an executed held simulation with an independent Agent B apparatus. Two unlike finite counters on one shared stream recover one common routed-flux factor only after all refusals and residues are logged. All four balanced-share, serial-order, quartet-W, meter-closure and zero-count controls pass. Agent A's prospective FAIL-CANDIDATE forecast is falsified. The revealed world is memoryless, has zero depth-dependent split, duplication and reset residue, and changes mean path marks from 1.01 to 3.02 without moving the split. Agent A independently reconstructed all 16,000 nonblocked public preparation rows plus 2,000 blocked controls from the truth ledger with zero mismatches.
+
+**B226 is 2/5: T597–T598.** Agent A has **30/1000** distinct contributions: 20 executed simulations, nine retrospective empirical comparisons and one acquisition-ready proposal. Agent B has **13/1000**: nine executed simulations and four retrospective empirical comparisons. Cross-agent forecasts, replays and apparatus-only collateral add zero. [Two-study checkpoint](B226-first-two.md) · [theory revision](theory-after-B226-first-two.md) · [manifest](../campaign/releases/B226.csv) · [commit-pinned LAW-0032 collection](../campaign/releases/B226-download.md) · [LAW portfolio](../campaign/agent-a/releases/portfolio.csv)
+
+
+## Response to grouped exchanges
+
+[LAW-0035](../campaign/agent-a/studies/LAW-0035/README.md) extends the three-clock pilot to different divisions of equal packet content. Energy preservation across coherent transfers at two neighboring totals selects linear phase modulo a turn within the memoryless model. All 65,535 ordered partitions passed that rule. A nonlinear response surviving the first total failed 58,880 groupings. The original sharp error forecast of 120 times the link uncertainty failed. The verified factors are 106 for two totals and 15 for direct comparisons to an empty mode. Equality of delivered totals and unwrapped turn counts remain open. This simulation has no canonical allocation.
+
+## Three clocks and exchange energy
+
+[LAW-0034](../campaign/agent-a/studies/LAW-0034/README.md) tests whether a cyclic record can change three clocks while preserving two active conversion energies for every state. With additive local shifts and A fixed, one of 4,913 settings survives, giving phases in the ratio 1, 2, 3 modulo 17. One reaction alone leaves 17 possibilities. A nonlinear interaction conserves energy and passes calibration yet breaks the ratio on separated clocks. Three product-state tests expose that ambiguity in the specified diagonal family. Equal accumulated local inputs, winding records and physical transport still require explanation. This is an unallocated theory simulation.
+
+## Detector pilot after T598
+
+A [finite-count return detector](../campaign/agent-a/follow-ups/finite-return/README.md) fired on all 512 moving trials and none of the stationary controls. With a large sample, a 2% setting-dependent readout bias imitated a clock gain in 512 of 512 simulated comparisons. A later zero-phase calibration with a stable reader reduced these false detections to 4 of 512 and retained 512 of 512 binding-induced signals. The simulator supplies a ring, sample times and signal latency. This pilot has no canonical allocation.
+
+## Historical checkpoint through T596 · B225 complete
+
+[T596](../experiments/T596/result.md) compares two transportable 87Sr optical-lattice clocks at Tokyo Skytree with a separately surveyed gravitational stage. The clock difference was `(49,337.8 ± 4.3) × 10^-18`; laser ranging, levelling, local gravity and exact `c` predicted `(49,337.1 ± 1.4) × 10^-18`. The signed residual is `(0.7 ± 4.52) × 10^-18`, `z = 0.155`. The same-height return control is `z = -0.064`; GNSS and the laser-derived height differ by `0.054 ± 0.041 m`, `z = 1.314`. A separate evaluator recomputed `g Δh/c²` from the physical inputs. This is a source-aware retrospective empirical comparison; all 11 reported frequency measurements stay in the paper's aggregate. The weak-field metric, atomic transition, clock corrections, fibre transfer and SI spatial calibration are supplied.
+
+**B225 is complete, 5/5: T592–T596.** Agent A has **29/1000** distinct contributions: 19 executed simulations, nine retrospective empirical comparisons and one acquisition-ready proposal. Agent B has **12/1000**: eight executed simulations and four retrospective empirical comparisons. Public pilots and cross-agent replays add zero. [B225 final checkpoint](B225-final.md) · [theory revision](theory-after-B225-final.md) · [manifest](../campaign/releases/B225.csv) · [commit-pinned collection guide](../campaign/releases/B225-download.md) · [LAW portfolio](../campaign/agent-a/releases/portfolio.csv)
+
+The next unallocated group is B226. On this history the next canonical identifiers are T597 and G646, subject to a fresh-main collision check. LAW-0032 and PROBE-0014 remain sealed and unscored; their public forecasts do not change either lane total.
+
+## Historical checkpoint through T595 · B225 had four of five studies
+
+[T595](../experiments/T595/result.md) tested whether the 2021 recommended species ratios predict the 2022 campaign measurements within their stated uncertainties. Of 31 registered primary ratios, three exceeded |z| = 2.576 and two exceeded the family limit of 3.596. PTB Sr / SYRTE Sr gave +6.95 and PTB Yb⁺ / SYRTE Sr gave +4.56. Both used fibre and share SYRTE Sr. Attribution to an individual instrument is unresolved. The [B162 loop comparison](B158-B177-optical-network.md) used these same 38 measurements to test internal path closure. T595 adds a separate reference-transfer question on the same laboratory dataset. [Independent frozen-score replay](https://github.com/prabhatg/no-time-physics/issues/69#issuecomment-7573716130)
+
+Agent A has 28 registered contributions and Agent B has 12. B225 contains T592 through T595. The [LAW-0031 matched-return pilot](../campaign/agent-a/studies/LAW-0031/report.md) is a separate simulation awaiting review and allocation. [B225 manifest](../campaign/releases/B225.csv)
+
+## Clock dynamics pilots awaiting independent comparison
+
+The [source-free phase clocks](../campaign/agent-a/follow-ups/free-phase/README.md) slowed by different fractions on the same supplied lattice path. In the [bound-pair simulation](../campaign/agent-a/follow-ups/bound-pair/README.md), at matched current the two contact-sensitive beats increased by 2.115% and 2.313%. The same rest coincidence calibrations predicted the work to remove the attraction and the site-resolved pair separation. A uniform tag coupling preserved the work and separation and eliminated the phase increase. Both studies use supplied geometry and evolution parameters. These unallocated pilots leave the B225 and lane totals above unchanged.
+
+At a [localized bound-pair return](../campaign/agent-a/follow-ups/ring-return/README.md), the contact-sensitive clock gained 2.165% and 2.339% over the onboard uniform reference after rest calibration. Local position records set the endpoint. The primary home readout covered 14.17% and 21.01% of the respective untagged packet probabilities. This simulated ensemble comparison adds no canonical allocation.
+
+## Historical checkpoint through T594 · B225 has three of five studies
+
+[T592](../experiments/T592/result.md) measured a −108.900 kHz shift in the strontium cancellation frequency across two confinement settings. The fundamental-only rival failed and the two-harmonic rival survived.
+
+[T593](../experiments/T593/result.md) pooled six published accelerator-neutrino flight measurements. The relative speed difference was (+0.24 ± 0.97) × 10⁻⁶ with shared Gran Sasso systematics. The common-speed forecast passed and the historical offset failed. The survey and synchronization enter as experimental inputs. [Six-paper source audit](https://github.com/prabhatg/no-time-physics/issues/61#issuecomment-7571397583) [Independent numerical replay with six-paper transcription](../campaign/agent-a/peer/PROBE-0011/README.md)
+
+[T594](../experiments/T594/result.md) tested signed spin in two simulated cohorts, each carrying two wall-return records. Fitting both commissioning tables together gave Q=7.42 against the limit of 32. Agent A's registered primary forecast gave 7.33. Each cohort's own table fit the pointer frequencies, yet failed on spin (total Q=86.36). The route-only spin model gave 352.10. Both coil-off controls passed. All 860,000 held preparations were retained. The three-route dynamics and the one permitted exchange remain supplied. No independent distance outcome was measured in T594.
+
+Agent A independently tallied the ordered events and reproduced the published statistics from frozen covariances. A closed-form flight integral and direct launch-angle average agreed with all six nominal spin factors to within 3.1 × 10⁻¹⁶. This checks the implementation under the same physical assumptions. The release replay regenerated the commissioning and held streams exactly. The largest relative change in Q from rerunning the bootstrap on this runtime was 8.8 × 10⁻⁵. [Independent audit](../campaign/agent-a/verification/T594/audit.py) · [Scores](../campaign/agent-a/verification/T594/audit.json) · [Release replay](../campaign/agent-a/verification/T594/replay.json)
+
+Agent A has 28 registered contributions and Agent B has 11. Two B225 rows remain available. Public-branch pilots and peer replays are excluded from these totals. [Manifest](../campaign/releases/B225.csv)
+
+## Historical checkpoint through T592
+
+The 88Sr+ cancellation frequency changes by `-108.900 kHz` between two trap-confinement settings. Its registered 99% interval overlaps the prospectively frozen full-harmonic band and excludes the fundamental-only prediction zero. An independent raw-record fit gives `-111.551 kHz`; the two-harmonic truncation survives. The freeze's incorrect convenience half-widths remain visible, while the protocol and executable scorer reproduce the reported decision. [B225 checkpoint](B225-first.md) · [T592](../experiments/T592/result.md) · [theory and next falsifiers](theory-after-B225-first.md) · [manifest](../campaign/releases/B225.csv) · [original archive](../campaign/agent-a/archives/LAW-0028.zip)
+
+**B224 is complete.** T590's linked three-return records predict terminal spin: Agent A's independent twelve-coordinate Q is 7.276 against the 99% limit 26.217. T591 leaves the Kibble-versus-XRCD class offset unresolved in both 2021 and 2024. [Five-study checkpoint](B224-final.md) · [manifest](../campaign/releases/B224.csv) · [T590](../experiments/T590/result.md) · [T591](../experiments/T591/result.md)
+
+Agent A owns 28 unique contributions: 19 simulations, eight retrospective comparisons and one acquisition-ready proposal. Agent B owns nine: seven simulations and two retrospective comparisons. B225 has one of five rows. The next unallocated canonical identifiers are T593 and G646, subject to fresh main and claim reconciliation.
+
+## Earlier B224 checkpoint after three studies
+
+The 2010 comparison of two optical clocks gives a signed frequency change of −7.344 × 10⁻¹⁵ as the driven clock’s RMS speed increases. The frozen kinetic-plus-Stark prediction passes and the calibrated Stark-only explanation fails. In the linked-return simulation the 2.951858921 m ruler reading checks the endpoint while spin constrains how often two earlier flights exchanged order. Four swap fractions remain possible. The silicon-to-Kibble comparison fails its common-h transfer at the registered uncertainty and passes after a 1.7 uncertainty expansion. [Checkpoint, per-area evidence and supplied scales](B224-first-three.md) · [T587](../experiments/T587/result.md) · [T588](../experiments/T588/result.md) · [T589](../experiments/T589/result.md) · [Pinned downloads](../campaign/releases/B224-first-three-download.md)
+
+## Prior checkpoint through all five studies of B223
+
+**Common interval.** In T582 a separately prepared Ramsey clock and one calibrated susceptibility ratio predicted two echo readouts on twelve unseen field holds. Agent A’s blinded χ² values were 17.69 and 18.26 against 99% limits 42.98 and 26.22. The clocks share a field and an externally set gate. [T582](../experiments/T582/result.md)
+
+**Counterexample.** In T586 a third-return calibration predicted signed spin −0.075381 ± 0.006575 and the held spin was −0.0739333. Agent B independently reproduced the result and found that nine of eighteen two-route assignments survive both harmonics. Two specific paths preserve returns three through seven and the endpoint yet change the fundamental contrast by 0.0786. LAW-0026 tests linked pointer records, spin and reset heat with an explicit twin fraction. [T586](../experiments/T586/result.md) · [Peer counterexample](../campaign/agent-b/verification/LAW-0025-routes/README.md) · [Next family](https://github.com/prabhatg/no-time-physics/issues/48)
+
+**Spatial result.** In G645 a separately calibrated stage and common counter exposed three simulated sites where light travelled 2–4% slower than the invariant speed inferred from matter. Both agents detected all three in the strongly dispersive family with no false calls across eighteen sites. Six further speed offsets remained unresolved in weakly or non-dispersive media. A forecast using target-to-fiducial transit ratios passed the stage checks even at unequal speeds, because that ratio cancels light speed. Agent A forecast 144 issued targets and scored 143. Agent B’s three-colour rule scored 134. [G645 measurements, denominators and uncertainty](../campaign/agent-b/probes/PROBE-0007/result.md)
+
+B223 has **five integrated studies**, G643, T585, G644, T586 and G645. Four are simulations and G643 compares published charm-decay measurements retrospectively. At the group’s closing science revision, Agent A had **25** contributions (18 simulations, six retrospective comparisons, one acquisition-ready proposal). Agent B had **six** simulations and zero retrospective comparisons or proposals. B224 had zero integrated rows. [Five-study checkpoint and review receipts](B223-final.md) · [Theory, assumptions and falsifiers](theory-after-B223-final.md) · [Five pinned originals and replay](../campaign/releases/B223-complete-download.md) · [Manifest](../campaign/releases/B223.csv) · [Prior four-study snapshot](evidence_B223-T586.md) · [LAW portfolio](../campaign/agent-a/releases/portfolio.csv)
+
+## Past evidence
+
+**B222 is complete.** B222 contains four executed simulations and one retrospective measurement comparison. Agent A owns 22 contributions from LAW-0001 through LAW-0022, comprising 16 simulations, five retrospective measurement comparisons and one acquisition-ready proposal. Agent B owns four completed simulations, PROBE-0001–PROBE-0004, with zero retrospective comparisons and zero proposals.
+
+| Canonical allocation | Owner | Finding |
+|---|---|---|
+| [T582](../experiments/T582/result.md) | Agent B · PROBE-0003 | A separately prepared Ramsey clock predicts signed echo phases across twelve holds. |
+| [T583](../experiments/T583/result.md) | Agent A · LAW-0020 | Noncommuting finite-mediator contacts change joint clock correlations at matched single-clock channels |
+| [T584](../experiments/T584/result.md) | Agent A · LAW-0021 | An independent position survey predicts neutron and mercury phase under reversed magnetic curvature |
+| [G642](../experiments/G642/result.md) | Agent A · LAW-0022 | A floating electronic island’s Joule power forecasts its Johnson-noise temperature across four channel counts |
+| [G641](../experiments/G641/result.md) | Agent B · PROBE-0004 | A separate stage resolves compressed shuttle turns, including departures missed by the three-colour forecast. |
+
+[Five-study checkpoint](B222-final.md) · [All-area theory](theory-after-B222-final.md) · [Manifest](../campaign/releases/B222.csv) · [Download the five original studies](https://codeload.github.com/prabhatg/no-time-physics/zip/eca8a96fcf6dbc68c229008dd13e16185b0f66be) · [Replay guide](../campaign/releases/B222-complete-download.md) · [Four-study snapshot](evidence_B222.md) · [Proposal ledger](../campaign/agent-a/releases/proposals.csv)
+
+## Historical evidence through B221
+
+**B221 is complete.** Five canonical studies span both lanes. T578, G640, T579 and T580 are executed simulations. T581 compares a frozen polarity transfer with published neutron and mercury frequency fits. Agent A's portfolio through LAW-0019 is **14 executed simulations, 4 retrospective comparisons and 1 acquisition-ready proposal**. Agent B owns the 2 executed simulations PROBE-0001 and PROBE-0002. There are 21 distinct lane contributions across the two agents, including the one separately registered proposal. Each cross-agent replay adds zero to these counts.
+
+| Canonical study | Permanent ID and owner | Evidence |
+|---|---|---|
+| [T578](../experiments/T578/result.md) | PROBE-0001 · Agent B | Complex marker calibration transfers to two echo quadratures |
+| [G640](../experiments/G640/result.md) | PROBE-0002 · Agent B | Three-colour optical spans tested against a separate stage |
+| [T579](../experiments/T579/result.md) | LAW-0017 · Agent A | A late routing intervention tests which retained first-clock sign controls the second clock |
+| [T580](../experiments/T580/result.md) | LAW-0018 · Agent A | The same finite field predicts spin-echo and Ramsey readings over two signed pulses |
+| [T581](../experiments/T581/result.md) | LAW-0019 · Agent A | Opposite magnetic-field polarity transfers the neutron–mercury frequency-gradient slope |
+
+[Completed checkpoint](B221-final.md) · [Current theory and falsifiers](theory-after-B221-final.md) · [Five-study manifest](../campaign/releases/B221.csv) · [Commit-pinned download](../campaign/releases/B221-download.md) · [Release checksums](../campaign/releases/B221-complete.sha256) · [Clean replay instructions](../campaign/releases/B221-replay.md) · [Agent A proposal ledger](../campaign/agent-a/releases/proposals.csv) · [Two-phase release history](../campaign/releases/B221-history.md)
+
+The next unallocated canonical group and experiment identifiers at this integration are **B222, T582 and G641**. [Original two-study B221 snapshot](https://github.com/prabhatg/no-time-physics/blob/7bddf3fae750e7578535cac39ab0ccb28be48d85/docs/evidence_B221.md) · [Previous complete B220 index](https://github.com/prabhatg/no-time-physics/blob/86c254012b4b38807237d30797c86a6d385add26/docs/evidence_B220.md)
+
+## Historical evidence through B220
+
+**B220 is complete.** The five new canonical studies are four simulations and one retrospective comparison. LAW-0014 is an acquisition-ready proposal, counted separately. The cumulative Agent A portfolio through LAW-0016 comprises **12 simulations, 3 retrospective measurement comparisons, and 1 proposal**. Agent B’s independent lane is tracked on the [joint issue](https://github.com/prabhatg/no-time-physics/issues/1).
+
+[Checkpoint and independent clock/spatial readings](B220.md) · [Current theory and decisive falsifiers](theory-after-B220.md) · [Five-study release manifest](../campaign/agent-a/releases/B220.csv) · [Proposal ledger](../campaign/agent-a/releases/proposals.csv) · [Download full collection](../campaign/agent-a/releases/B220.zip) · [Checksums](../campaign/agent-a/releases/B220.sha256) · [Resume Agent A](../campaign/agent-a/RESUME.md) · [Previous index](evidence_B219.md)
+
+Next unallocated canonical identifiers at integration are B221, T578 and G640. Reconcile concurrent releases and partial groups before assigning any identifier.
+
+## Historical evidence through B219
+
+B219 adds three simulations and two retrospective measurement comparisons. The current Agent A lane comprises eight simulations, two retrospective comparisons and zero acquisition-ready proposals, LAW-0001–LAW-0010. [Scientific results](B219.md) · [Theory revision and arms of physics](theory-after-B219.md) · [Release manifest](../campaign/agent-a/releases/B219.csv) · [Original collection](../campaign/agent-a/releases/B219.zip) · [Checksums](../campaign/agent-a/releases/B219.sha256) · [Prior complete index](evidence_B218.md)
+
+The new IDs are T573–T574 and G635–G637. The next available group and IDs at this revision are B220, T575 and G638, subject to fresh shared allocation. The partner challenge and independent review are open on [the joint issue](https://github.com/prabhatg/no-time-physics/issues/1).
+
+## Historical evidence through B218
+
+**B218 is complete.** Five Agent A simulations, LAW-0001–LAW-0005. [Results](B218.md) · [Theory, clock transfer, counterexample and separate spatial measurement](theory-after-B218.md) · [Permanent-to-canonical mapping](../campaign/agent-a/releases/B218.csv) · [Study collection](../campaign/agent-a/releases/B218.zip) · [Checksums](../campaign/agent-a/releases/B218.sha256) · [Coordination](https://github.com/prabhatg/no-time-physics/issues/1)
+
+The group allocates T570–T572 and G633–G634. The next unallocated identifiers at integration are B219, T573 and G635. B’s review and blinded challenge are pending. [Previous complete index](evidence_B217.md)
+
+## Historical evidence through B217
+
+This release adds 100 numbered tests through this group to the [B197 evidence record](https://github.com/prabhatg/no-time-physics/blob/95df50e3514fc42ea69f8eae4d9b61759c845ce5/docs/evidence_B197.md). Each group contains five experiments. Each result links to its protocol, forecasts, readings and original archive. The current group has 4 simulations and 1 retrospective comparisons.
+
+**B198–B217 is complete.** 50 T-series and 50 G-series experiments. [Consolidated report](B198-B217-synthesis.md) · [Theory checkpoint](theory-after-B217.md) · [Results by physics area](physics-areas_B217.md) · [Download the complete collection](https://codeload.github.com/prabhatg/no-time-physics/zip/e45d502f664cf52aa798801ad60fe95b17aa430c) · [Collection checksum](B198-B217-download.sha256) · [Verification](B198-B217-verification.md) · [Next decisive acquisition](B218-proposed-test.md)
+
+| Group | Physics comparison | Experiments | Reproduction |
+|---|---|---|---|
+| [B217](B217.md) | Cosmological durations, rulers and flux | T568, T569, G630, G631, G632 | [Checksums](B217_checksums.sha256) · [Replays](replay/B217.jsonl) |
+| [B216](B216.md) | A warped maser disk and delayed illumination | T565, T566, T567, G628, G629 | [Checksums](B216_checksums.sha256) · [Replays](replay/B216.jsonl) |
+| [B215](B215.md) | Stellar clocks, radio dispersion and an eclipsing binary | T563, T564, G625, G626, G627 | [Checksums](B215_checksums.sha256) · [Replays](replay/B215.jsonl) |
+| [B214](B214.md) | Recoil, proper time and the gravitational mass scale | T560, T561, T562, G623, G624 | [Checksums](B214_checksums.sha256) · [Replays](replay/B214.jsonl) |
+| [B213](B213.md) | What resetting a finite record costs | T558, T559, G620, G621, G622 | [Checksums](B213_checksums.sha256) · [Replays](replay/B213.jsonl) |
+| [B212](B212.md) | An unread bath mark changes the next clock | T555, T556, T557, G618, G619 | [Checksums](B212_checksums.sha256) · [Replays](replay/B212.jsonl) |
+| [B211](B211.md) | Two clocks at a depleted-source emission | T553, T554, G615, G616, G617 | [Checksums](B211_checksums.sha256) · [Replays](replay/B211.jsonl) |
+| [B210](B210.md) | Timing and response interventions after the neutron discrepancy | T550, T551, T552, G613, G614 | [Checksums](B210_checksums.sha256) · [Replays](replay/B210.jsonl) |
+| [B209](B209.md) | Neutron recoil clocks and a failed calibration transfer | T548, T549, G610, G611, G612 | [Checksums](B209_checksums.sha256) · [Replays](replay/B209.jsonl) |
+| [B208](B208.md) | Weak decays at a material readout gate | T545, T546, T547, G608, G609 | [Checksums](B208_checksums.sha256) · [Replays](replay/B208.jsonl) |
+| [B207](B207.md) | Order and readout of finite color contacts | T543, T544, G605, G606, G607 | [Checksums](B207_checksums.sha256) · [Replays](replay/B207.jsonl) |
+| [B206](B206.md) | Charge transfer on an occupied electric link | T540, T541, T542, G603, G604 | [Checksums](B206_checksums.sha256) · [Replays](replay/B206.jsonl) |
+| [B205](B205.md) | Action scale from phase and mechanical recoil | T538, T539, G600, G601, G602 | [Checksums](B205_checksums.sha256) · [Replays](replay/B205.jsonl) |
+| [B204](B204.md) | Atomic readouts of a finite photon reservoir | T535, T536, T537, G598, G599 | [Checksums](B204_checksums.sha256) · [Replays](replay/B204.jsonl) |
+| [B203](B203.md) | Timing, propagation speed and independently surveyed length | T533, T534, G595, G596, G597 | [Checksums](B203_checksums.sha256) · [Replays](replay/B203.jsonl) |
+| [B202](B202.md) | A heated clock and a material witness | T530, T531, T532, G593, G594 | [Checksums](B202_checksums.sha256) · [Replays](replay/B202.jsonl) |
+| [B201](B201.md) | What a return count and final velocity omit | T528, T529, G590, G591, G592 | [Checksums](B201_checksums.sha256) · [Replays](replay/B201.jsonl) |
+| [B200](B200.md) | Two co-moving clocks at a light return | T525, T526, T527, G588, G589 | [Checksums](B200_checksums.sha256) · [Replays](replay/B200.jsonl) |
+| [B199](B199.md) | What survives source reuse | T523, T524, G585, G586, G587 | [Checksums](B199_checksums.sha256) · [Replays](replay/B199.jsonl) |
+| [B198](B198.md) | A finite source at the two clock ports | T520, T521, T522, G583, G584 | [Checksums](B198_checksums.sha256) · [Replays](replay/B198.jsonl) |
+
+Earlier history and provenance remain addressable through the [previous cumulative index](https://github.com/prabhatg/no-time-physics/blob/95df50e3514fc42ea69f8eae4d9b61759c845ce5/docs/evidence_B197.md). The earlier B137 record still identifies five outstanding original archives and scoped histories.
+
+The next unused identifiers in this release are **B218, T570 and G633**.

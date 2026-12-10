@@ -1,8 +1,8 @@
 # Physics without fundamental time
 
-**B230 · Three of five studies.** [T611](experiments/T611/result.md) shows how three local exchanges can reverse a simulated clock signal without changing the energy that returns. Measuring after two devices hides the reversal. A reference that learns which device is installed can mimic it. [G654](experiments/G654/result.md) tests transfer between clocks and [G653](experiments/G653/result.md) tests distance separately.
+**B230 complete · When do different clocks tell the same story?** Two devices can end with exactly the same reading despite different histories. In [T612](experiments/T612/result.md) an intermediate record distinguishes those histories, but the reader can itself cause the change. In [T610](experiments/T610/result.md) a sealed simulation breaks the proposed connection between recoil energy and exchanged signals. The evidence still leaves open how independent clocks would acquire a common interval.
 
-[What could make time emerge?](docs/theory-B230-T611.md) · [Evidence and allocations](docs/evidence.md) · [Three original studies and follow-ups](campaign/releases/B230-T611.zip) · [Checksum](campaign/releases/B230-T611.sha256) · [Previous B230 snapshot](docs/evidence_B230-G654.md)
+[Theory across thirteen areas](docs/theory-B230-T612.md) · [Evidence through T612 and G654](docs/evidence.md) · [All five original studies and replay](campaign/releases/B230-complete.zip) · [Checksum](campaign/releases/B230-complete.sha256) · [Prior B230 snapshot](docs/evidence_B230-T611.md)
 
 ## Previous release
 
