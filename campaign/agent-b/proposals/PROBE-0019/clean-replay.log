@@ -1,0 +1,20 @@
+PROBE-0019 clean replay, 2026-12-10, Agent B
+source: git archive d0936b69e68db5616bfafd2d0feaab9856ba03cd campaign/agent-b/proposals/PROBE-0019, extracted to an empty directory
+
+runtime of record: Python 3.13.18, matplotlib 3.11.2
+  python3 -I plan.py settings.json OUT     -> byte-identical to planning.json
+  python3 figure.py settings.json planning.json OUT -> byte-identical to figure.svg
+second runtime: Python of /home/claude/venv-a (NumPy 2.3.5, SciPy 1.17.1; no matplotlib)
+  python -I plan.py settings.json OUT      -> byte-identical to planning.json
+  figure.py not run: matplotlib is not installed there
+
+sha256
+93ec51a82b1865f61cdb0b9c1432c5a5b1bc7250efa7c82d99f1c08b50f6c981  planning.json
+ec7bd83de7d4833ba3b0f540013bcf36db28ae0d99b3350b658a8038e955dafd  figure.svg
+
+Every number in README.md's tables was checked against planning.json. No observation is involved; nothing was scored.
+
+Correction, same day. The tower cell at 3.0e-18 per visit was first written 7.5e-5 in README.md; the value in
+planning.json is 7.446e-5, so the cell is 7.4e-5. The fresh-clone verifier (verify_p19.py) caught it on its first
+complete run at 1726c2ec, which checks 30 quoted numbers against planning.json. The sentence above was therefore
+wrong for that one cell when written. planning.json and figure.svg are unchanged.
