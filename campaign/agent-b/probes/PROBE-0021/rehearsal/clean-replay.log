@@ -10,7 +10,7 @@ second runtime (Python of /home/claude/venv-a, NumPy 2.3.5, SciPy 1.17.1), recti
   hidden.json, commissioning.json, raw.json, outcomes.json: byte-identical (the apparatus and the issued counts)
   derived.json, forecast.json, score.json: differ numerically (the bootstrap of the derived inputs)
   call SIGN-BLIND on both; study PASS on both; all gates met on both
-  K1 11.4503 on both (recorded counts only); G4 2.0147 on both
+  K1 11.4546 on both (recorded counts only); G4 2.0107 on both
   G2 13.16 against 12.95; candidate registered chi2 96.61 against 94.06; candidate quadrature chi2 13601.30 against 13825.30
 
 Nothing sealed was touched by this replay; the vault configuration was not opened.
