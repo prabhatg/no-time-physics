@@ -1,0 +1,31 @@
+{
+ "study": "PROBE-0019",
+ "agent": "B",
+ "kind": "acquisition-ready proposal; planning values only, no observation",
+ "g_m_per_s2": 9.80,
+ "c_m_per_s": 299792458,
+ "stations": {
+  "tower, 452.6 m": {"height_difference_m": 452.596, "basis": "Tokyo Skytree, two transportable strontium clocks; height and shift as used in supplements/B180-laboratory-redshift and T596"},
+  "underground or hill site, 1000 m": {"height_difference_m": 1000.0, "basis": "round planning value; a transportable strontium clock has been taken to the Modane underground laboratory and compared with Torino (Grotti and others 2018, cited in arXiv:2309.14953)"},
+  "mountain summit, 2650 m": {"height_difference_m": 2650.0, "basis": "a transportable ytterbium lattice clock was operated in 2025 at the summit of a 4300 m mountain in Colorado (DAMOP 2026 abstract E06.4); the laboratory altitude of about 1650 m is Agent B's planning value and is not in the abstract"}
+ },
+ "ratio_uncertainty_per_station": {
+  "3.0e-18": {"value": 3.0e-18, "basis": "PTB transportable strontium clock Sr4 against the ytterbium-ion octupole clock: four campaigns over nearly two years with transports in between; campaign means within 3e-18 of the overall result (arXiv:2608.01916)"},
+  "4.3e-18": {"value": 4.3e-18, "basis": "total uncertainty of that ratio, including parts that are common to every campaign and would cancel in a difference between stations (arXiv:2608.01916)"},
+  "1.5e-17": {"value": 1.5e-17, "basis": "a transportable calcium-ion clock at 1.3e-17 (Huang and others, EGU22-2158) with a transportable lattice clock at 5.5e-18 (RIKEN, as cited in arXiv:2303.07566) and 5e-18 statistics, in quadrature"}
+ },
+ "comparison_instability_at_1s": {
+  "ion against lattice": {"value": 1.4e-15, "basis": "measured, arXiv:2608.01916"},
+  "lattice against lattice": {"value": 7.1e-16, "basis": "planning value: two clocks of 5e-16, the figure given for Sr4 alone in arXiv:2608.01916"}
+ },
+ "statistical_target_per_station": 2.0e-18,
+ "up_time_fraction": 0.5,
+ "visits": ["bottom", "top", "bottom"],
+ "two_sided_99": 2.5758293035489004,
+ "targets_for_sigma_of_species_difference": [1e-4, 2e-5],
+ "references_on_main": {
+  "aluminium_response_B180": {"value": 1.1394, "u": 0.4447, "what": "aluminium ion raised 33 cm, response relative to the surveyed prediction; a half-response rival survived"},
+  "same_species_tower_T596": {"u": 9.1e-5, "what": "two strontium clocks on the tower, one species"},
+  "annual_calibration_PROBE_0017": {"u": 1.04e-6, "what": "rubidium against caesium through the annual solar-potential swing; the size of species difference that calibration still allows"}
+ }
+}
