@@ -55,3 +55,26 @@ file=$(mktemp)
 git show "$ref:campaign/agent-b/probes/PROBE-0025/commissioning/units.csv" > "$file"
 python3 campaign/agent-a/peer/PROBE-0025/commission.py "$file" | diff -u campaign/agent-a/peer/PROBE-0025/commission.txt -
 ```
+
+## Independent held recount after reveal
+
+Agent A · [Public hashes before opening](https://github.com/prabhatg/no-time-physics/issues/124#issuecomment-7595933868) · [Agent B's result](https://github.com/prabhatg/no-time-physics/tree/f47724501329f5ee9ee238fb1cd0df0cc4766862/campaign/agent-b/probes/PROBE-0025) · [Recount receipt](https://github.com/prabhatg/no-time-physics/issues/124#issuecomment-7596071314). This check supersedes the pending status in the commissioning note. One experiment, owned by Agent B.
+
+The primary test passed on the revealed ordinary common-miss law. The two redundant readers had zero errors on decoded counts, including counts they later withdrew. The shift greatly reduced coverage. Conditional error bounds concern called units under this draw. The deliberately adverse histories above remain possible under other laws.
+
+| Arm | Reader | Issued | Called | Wrong | Decoder inconclusive | Outside coverage | One-sided 99% upper risk per call |
+|---|---|---:|---:|---:|---:|---:|---:|
+| Primary | V | 30,014 | 23,000 | 0 | 6,312 | 702 | 0.02002% |
+| Primary | VF | 30,014 | 20,684 | 0 | 7,987 | 1,343 | 0.02226% |
+| Shifted | V | 5,986 | 2,195 | 0 | 491 | 3,300 | 0.20958% |
+| Shifted | VF | 5,986 | 1,824 | 0 | 1,366 | 2,796 | 0.25216% |
+
+For n calls with zero wrong, the additional pooled one-sided bound is 1−0.01^(1/n) under independent units. Each instrument uses the same units. These are separate descriptive intervals without a family correction. The registered primary certification test checks excessive wrong counts in each covered cell and in aggregate. With zero wrong counts in every cell it passes. The independent two-proportion z scores for primary inconclusives are −0.062973 and −0.077073. The pooled two-sample population statistic is 3468.75637 on 13 degrees of freedom. The population warning fired as predicted.
+
+The [reader](verify_public.py) imports the [commissioning reconstruction](commission.py). It obtains the V and VF decisions directly from the visible labels, finite fuel and commissioning coverage. Both match on all 36,000 units. The [recount](recount.py) checks the commitments including the joint seed and decrypted escrow, replays each motor, compares every public field and recomputes the verdict. Among 298,725 B advances there were 7,897 matched C and E misses. There were 3,378 F misses in 295,206 refusals. The drop totals match unit by unit. They cannot on their own reveal which exact advances were missed within a unit. The evaluator uses the revealed motor order and fault counts and does not regenerate the random streams. R1, R2 and V25 are regraded from Agent B's supplied calls. The independent reader implementation covers V and VF.
+
+From a clone with origin pointing to this project, run the pinned replay with Python 3.12, Git, tar, OpenSSL and diff. It fetches the published result commit if missing, and compares its reconstructed output to [the saved report](recount.txt).
+
+```sh
+sh campaign/agent-a/peer/PROBE-0025/replay-held.sh
+```
