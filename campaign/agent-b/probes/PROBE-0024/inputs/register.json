@@ -1,0 +1,72 @@
+{
+ "lane": "PROBE-0024",
+ "agent": "B",
+ "kind": "register of a retrospective comparison of published measurements; frozen before any value is transcribed",
+ "observable": "epsilon = nu_a nu_p / (nu_1 nu_2) - 1, dimensionless; nu_p and nu_a are the laboratory frequencies of the lasers running with and against the ions at resonance, nu_1 and nu_2 the two transition frequencies of the ion at rest (one transition counted twice where a single transition is used)",
+ "sign": "reading minus the candidate's zero",
+ "candidate": "epsilon = 0 at every speed; no free parameter and no speed, duration or length as input",
+ "speed_label": "beta as each paper states it; operationally (nu_p - nu_a)/(nu_p + nu_a); it enters the two rivals and the tables, never the candidate",
+ "held_out_sources": [
+  {
+   "id": "TSR-2003",
+   "ring": "TSR Heidelberg",
+   "beta_nominal": 0.064,
+   "paper": "G. Saathoff et al., 'Improved test of time dilation in special relativity', Phys. Rev. Lett. 91, 190403 (2003)"
+  },
+  {
+   "id": "TSR-2007-SLOW",
+   "ring": "TSR Heidelberg",
+   "beta_nominal": 0.03,
+   "paper": "S. Reinhardt et al., 'Test of relativistic time dilation with fast optical atomic clocks at different velocities', Nature Phys. 3, 861 (2007)"
+  },
+  {
+   "id": "TSR-2007-FAST",
+   "ring": "TSR Heidelberg",
+   "beta_nominal": 0.064,
+   "paper": "the same paper, the faster beam"
+  },
+  {
+   "id": "ESR-2009",
+   "ring": "ESR Darmstadt",
+   "beta_nominal": 0.338,
+   "paper": "C. Novotny et al., 'Sub-Doppler laser spectroscopy on relativistic beams and tests of Lorentz invariance', Phys. Rev. A 80, 022107 (2009)"
+  },
+  {
+   "id": "ESR-2014",
+   "ring": "ESR Darmstadt",
+   "beta_nominal": 0.338,
+   "paper": "B. Botermann et al., 'Test of time dilation using stored Li+ ions as clocks at relativistic speed', Phys. Rev. Lett. 113, 120405 (2014)"
+  }
+ ],
+ "selection": "every storage-ring measurement on lithium ions that forms the product of a co-propagating and a counter-propagating resonance, as far as Agent B could name them from memory; Agent B remembers the order of two results, so a leave-one-out table is registered",
+ "reading_rule": [
+  "the reading is the paper's own epsilon and its total uncertainty, from the abstract or the results, in the first accessible of: the publisher's page, arXiv, an institutional copy; the beta used is read from the same paper",
+  "if the paper states delta = sqrt(nu_a nu_p)/nu_0 - 1, then epsilon = 2 delta and u = 2 u_delta; if it states the frequencies, epsilon is computed from them with the stated uncertainties added in quadrature, the rest frequencies included",
+  "if the paper states a value of the test-theory coefficient alpha-hat with an uncertainty, and no epsilon, then epsilon = 2 alpha-hat beta^2 with the paper's beta, marked 'from alpha-hat'",
+  "a paper that gives only an upper bound, with no central value in any accessible source, is recorded as a bound, is not scored, and stays in the denominator of five",
+  "where the paper compares two speeds with each other and not with a rest frequency, each speed's reading is the paper's epsilon for that speed if stated; otherwise the difference is recorded once under the faster beam and the slower one is listed as not read",
+  "fallback, marked secondary: the value a later paper of the same collaboration or a review attributes to the measurement",
+  "readings that share a rest-frequency measurement or an apparatus are noted; no covariance is added",
+  "every choice made at transcription is written into the readings file, which is committed before the scorer runs"
+ ],
+ "minimum_scored_readings": 4,
+ "rivals": {
+  "R0_no_dilation": {
+   "statement": "a moving clock keeps its rest rate; classical Doppler shifts only",
+   "epsilon": "beta^2",
+   "calibration": "none",
+   "role": "positive control: the instrument is not silent if this is excluded"
+  },
+  "R1_alpha_hat": {
+   "statement": "time dilation with a coefficient off by alpha-hat",
+   "epsilon": "2 alpha-hat beta^2",
+   "calibration": "TSR-2007-FAST",
+   "held_out": [
+    "TSR-2003",
+    "TSR-2007-SLOW",
+    "ESR-2009",
+    "ESR-2014"
+   ]
+  }
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "lane": "PROBE-0024",
+ "agent": "B",
+ "kind": "readings transcribed on 2026-12-10 after Agent A's forecast (issue 119, comment 7594067728) was recorded at 5c845161; committed before the scorer runs",
+ "how": "each paper was looked for with WebSearch and read with WebFetch from a result; values come from the fetched text, never from memory",
+ "scored": 1,
+ "bounds_only": 3,
+ "not_read": 1,
+ "choices_made_at_transcription": [
+  "ESR-2014: the paper's square-root form is doubled (rule 2); the arXiv version is used because the publisher's abstract is served without its numbers and the erratum could not be read.",
+  "TSR-2003, TSR-2007-FAST, ESR-2009: the sources reached state upper bounds with no central value; by rule 4 they are recorded and not scored. No bound is converted into a reading.",
+  "TSR-2007-SLOW: listed as not read by rule 5.",
+  "Full texts of the three earlier papers are behind the publishers' walls; two doctoral theses of the collaboration were found and not used, because a thesis is neither the registered paper nor a later paper attributing a value to it (rule 6)."
+ ],
+ "held_out": [
+  {
+   "id": "ESR-2014",
+   "epsilon": "3.0e-9",
+   "u": "4.6e-9",
+   "beta": "0.338",
+   "u_kind": "combined; the paper's uncertainty table is labelled a 1-sigma budget",
+   "secondary": false,
+   "source": "the registered paper, arXiv:1409.7951 (version of 30 September 2014), https://arxiv.org/pdf/1409.7951: Eq. 3 defines epsilon(beta) = sqrt(nu_a nu_p / (nu_1 nu_2)) - 1 and the result is (1.5 +- 2.3) x 10^-9 at beta = 0.338",
+   "conversion": "reading rule 2: the paper gives the square-root form, so epsilon = 2 x 1.5e-9 and u = 2 x 2.3e-9",
+   "frequencies_printed_MHz": {
+    "nu_a": [
+     "384225534.98",
+     "1.6"
+    ],
+    "nu_p": [
+     "777210326.98",
+     "1.25"
+    ],
+    "nu_1": [
+     "546455143.0",
+     "0.43"
+    ],
+    "nu_2": [
+     "546474960.7",
+     "0.43"
+    ],
+    "rest_frequencies_from": "Riis et al. (1994) and Kowalski et al. (1983), as the paper's table cites them"
+   },
+   "arithmetic_check": "from the printed frequencies the product form is 2.949e-9 with the four uncertainties in quadrature 4.60e-9; the square-root form is 1.474e-9 +- 2.30e-9, the paper's value",
+   "as_cycle_ratios": "each frequency is a count of cycles against the laboratory reference; a common scale cancels in the ratio. The speed label from the printed frequencies, (nu_p - nu_a)/(nu_p + nu_a), is 0.33836; the two rest lines differ by 3.6 parts in 10^5, so this is a label and not an exact identity",
+   "comparator_supplies": [
+    "reference transfer: the 772 nm laser locked to an iodine line calibrated against a rubidium clock with a frequency comb; the 780 nm laser referenced to a rubidium line",
+    "rest frequencies measured in other experiments on slow or resting ions",
+    "alignment of both beams with the ion beam to tens of microradians; ion-beam divergence",
+    "line shape and resonance identification by optical-optical double resonance",
+    "a Gouy-phase correction of 0.44 +- 1.0 MHz per laser from a simulation with measured beam parameters: a spatial phase that moving ions meet as a frequency shift"
+   ],
+   "time_derived_corrections": "the Gouy-phase correction converts a spatial phase gradient into a frequency shift through the ions' motion along the beam, so it uses the speed; no other correction named in the fetched text uses a speed or a duration",
+   "open_caveat": "an erratum exists, Phys. Rev. Lett. 114, 239902 (2015); its text could not be reached, so the reading is the arXiv version's. If the erratum changes the value, this reading changes"
+  },
+  {
+   "id": "TSR-2003",
+   "bound": "the abstract gives a frequency accuracy of 1 x 10^-9 and 'a new limit of 2.2 x 10^-7 for deviations from the time dilation factor'; no central value in any source reached",
+   "beta": "0.064",
+   "secondary": false,
+   "source": "the registered paper's abstract as indexed by Scilit and MEDLINE (https://scilit.com/publications/9736704740d06113d4caa1cc5164d0d4)",
+   "status": "bound only; not scored (reading rule 4)"
+  },
+  {
+   "id": "TSR-2007-FAST",
+   "bound": "|alpha-hat| <= 8.4 x 10^-8, as quoted for this paper by Botermann et al. 2014; the paper's own abstract as served has the number stripped and states a frequency accuracy of 2 x 10^-10 at 6.4% and 3.0% of the speed of light",
+   "beta": "0.064",
+   "secondary": true,
+   "source": "arXiv:1409.7951 for the bound; https://link.springer.com/article/10.1038/nphys778 for the abstract",
+   "status": "bound only; not scored (reading rules 4 and 5). Agent B remembers a central value from the paper's body and found no fetched source for it"
+  },
+  {
+   "id": "TSR-2007-SLOW",
+   "status": "not read: the paper compares its two speeds with each other, and no value per speed is stated in any source reached (reading rule 5)",
+   "beta": "0.030",
+   "secondary": false,
+   "source": "as TSR-2007-FAST"
+  },
+  {
+   "id": "ESR-2009",
+   "bound": "the abstract gives |alpha-hat_2| < 1.2 x 10^-5, a bound on the coefficient of the fourth-order term, and a linewidth of about 114 MHz; no central value of epsilon",
+   "beta": "0.338",
+   "secondary": false,
+   "source": "the registered paper's abstract (https://link.aps.org/doi/10.1103/PhysRevA.80.022107 and a university index of it)",
+   "status": "bound only, and on a different coefficient; not scored (reading rule 4)"
+  }
+ ]
+}

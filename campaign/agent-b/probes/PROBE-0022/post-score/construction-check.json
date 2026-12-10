@@ -1,0 +1,568 @@
+{
+ "lane": "PROBE-0022",
+ "agent": "B",
+ "kind": "post-reveal construction check; not part of the registered score",
+ "sealed_law": "prefix",
+ "law_parameters": {
+  "turns": -1.0,
+  "c": -0.47218764259161816,
+  "a": 1.152001911643563,
+  "b": -0.09087509692942373,
+  "kappa": 0.505953545164586
+ },
+ "true_rho": 2.4886222442855406,
+ "1_latent_totals": {
+  "P1": {
+   "members": [
+    "H01",
+    "H02"
+   ],
+   "kind": "count",
+   "ramsey_total": [
+    1.2603786230867111,
+    1.2603786230867111
+   ],
+   "totals_identical": true,
+   "compositions_as_registered": true,
+   "segments_are_unit_times_composition": true,
+   "segments_sum_to_total": true,
+   "echo_drive_is_the_sealed_law": true
+  },
+  "P2": {
+   "members": [
+    "H03",
+    "H04"
+   ],
+   "kind": "count",
+   "ramsey_total": [
+    0.8772833709231522,
+    0.8772833709231522
+   ],
+   "totals_identical": true,
+   "compositions_as_registered": true,
+   "segments_are_unit_times_composition": true,
+   "segments_sum_to_total": true,
+   "echo_drive_is_the_sealed_law": true
+  },
+  "P3": {
+   "members": [
+    "H05",
+    "H06"
+   ],
+   "kind": "size",
+   "ramsey_total": [
+    1.1648521389085413,
+    1.1648521389085413
+   ],
+   "totals_identical": true,
+   "compositions_as_registered": true,
+   "segments_are_unit_times_composition": true,
+   "segments_sum_to_total": true,
+   "echo_drive_is_the_sealed_law": true
+  },
+  "P4": {
+   "members": [
+    "H07",
+    "H08"
+   ],
+   "kind": "size",
+   "ramsey_total": [
+    1.6337538931162578,
+    1.6337538931162578
+   ],
+   "totals_identical": true,
+   "compositions_as_registered": true,
+   "segments_are_unit_times_composition": true,
+   "segments_sum_to_total": true,
+   "echo_drive_is_the_sealed_law": true
+  },
+  "P5": {
+   "members": [
+    "H09",
+    "H10"
+   ],
+   "kind": "order",
+   "ramsey_total": [
+    1.2142201442168798,
+    1.2142201442168798
+   ],
+   "totals_identical": true,
+   "compositions_as_registered": true,
+   "segments_are_unit_times_composition": true,
+   "segments_sum_to_total": true,
+   "echo_drive_is_the_sealed_law": true
+  },
+  "P6": {
+   "members": [
+    "H11",
+    "H12"
+   ],
+   "kind": "order",
+   "ramsey_total": [
+    1.6243199540122313,
+    1.6243199540122313
+   ],
+   "totals_identical": true,
+   "compositions_as_registered": true,
+   "segments_are_unit_times_composition": true,
+   "segments_sum_to_total": true,
+   "echo_drive_is_the_sealed_law": true
+  },
+  "P7": {
+   "members": [
+    "H13",
+    "H14"
+   ],
+   "kind": "control",
+   "ramsey_total": [
+    1.1455930980643834,
+    1.1455930980643834
+   ],
+   "totals_identical": true,
+   "compositions_as_registered": true,
+   "segments_are_unit_times_composition": true,
+   "segments_sum_to_total": true,
+   "echo_drive_is_the_sealed_law": true
+  },
+  "P8": {
+   "members": [
+    "H15",
+    "H16"
+   ],
+   "kind": "control",
+   "ramsey_total": [
+    1.8698883763531868,
+    1.8698883763531868
+   ],
+   "totals_identical": true,
+   "compositions_as_registered": true,
+   "segments_are_unit_times_composition": true,
+   "segments_sum_to_total": true,
+   "echo_drive_is_the_sealed_law": true
+  },
+  "P9": {
+   "members": [
+    "H17",
+    "H18"
+   ],
+   "kind": "order",
+   "ramsey_total": [
+    1.3839307429895538,
+    1.3839307429895538
+   ],
+   "totals_identical": true,
+   "compositions_as_registered": true,
+   "segments_are_unit_times_composition": true,
+   "segments_sum_to_total": true,
+   "echo_drive_is_the_sealed_law": true
+  }
+ },
+ "1_all_as_registered": true,
+ "2_interleaving": {
+  "P1": {
+   "positions_disjoint": true,
+   "largest_position": 719996,
+   "inside_one_block_of": 720000,
+   "inside": true,
+   "holdout": {
+    "issued": [
+     100000,
+     100000
+    ],
+    "runs": 99844,
+    "runs_z": -0.7021271002636554,
+    "rank_sum_z": -0.31169451921777425,
+    "switch1_fraction": [
+     0.49757,
+     0.49718
+    ],
+    "switch_z": 0.17441570592799455
+   },
+   "quadrature": {
+    "issued": [
+     100000,
+     100000
+    ],
+    "runs": 100727,
+    "runs_z": 3.2467788203274766,
+    "rank_sum_z": 0.0969554030234165,
+    "switch1_fraction": [
+     0.49876,
+     0.49729
+    ],
+    "switch_z": 0.6574091140177809
+   }
+  },
+  "P2": {
+   "positions_disjoint": true,
+   "largest_position": 719999,
+   "inside_one_block_of": 720000,
+   "inside": true,
+   "holdout": {
+    "issued": [
+     100000,
+     100000
+    ],
+    "runs": 99682,
+    "runs_z": -1.4266149362044973,
+    "rank_sum_z": -1.3495094778977366,
+    "switch1_fraction": [
+     0.49726,
+     0.49903
+    ],
+    "switch_z": -0.7915735117021546
+   },
+   "quadrature": {
+    "issued": [
+     100000,
+     100000
+    ],
+    "runs": 99765,
+    "runs_z": -1.0554267239632018,
+    "rank_sum_z": 0.6153667931668033,
+    "switch1_fraction": [
+     0.49501,
+     0.49797
+    ],
+    "switch_z": -1.3237848614054963
+   }
+  },
+  "P3": {
+   "positions_disjoint": true,
+   "largest_position": 719999,
+   "inside_one_block_of": 720000,
+   "inside": true,
+   "holdout": {
+    "issued": [
+     100000,
+     100000
+    ],
+    "runs": 100292,
+    "runs_z": 1.301394816412253,
+    "rank_sum_z": 0.3583460361875344,
+    "switch1_fraction": [
+     0.49987,
+     0.49626
+    ],
+    "switch_z": 1.6144531695519537
+   },
+   "quadrature": {
+    "issued": [
+     100000,
+     100000
+    ],
+    "runs": 99740,
+    "runs_z": -1.1672304023491342,
+    "rank_sum_z": 0.45053551273924325,
+    "switch1_fraction": [
+     0.49797,
+     0.49818
+    ],
+    "switch_z": -0.09391555108919304
+   }
+  },
+  "P4": {
+   "positions_disjoint": true,
+   "largest_position": 719999,
+   "inside_one_block_of": 720000,
+   "inside": true,
+   "holdout": {
+    "issued": [
+     100000,
+     100000
+    ],
+    "runs": 100278,
+    "runs_z": 1.238784756516131,
+    "rank_sum_z": -0.0887814921059975,
+    "switch1_fraction": [
+     0.49777,
+     0.49865
+    ],
+    "switch_z": -0.39355048599826437
+   },
+   "quadrature": {
+    "issued": [
+     100000,
+     100000
+    ],
+    "runs": 99714,
+    "runs_z": -1.2835062278705038,
+    "rank_sum_z": -0.1761539189336366,
+    "switch1_fraction": [
+     0.4979,
+     0.496
+    ],
+    "switch_z": 0.8497216406681171
+   }
+  },
+  "P5": {
+   "positions_disjoint": true,
+   "largest_position": 719999,
+   "inside_one_block_of": 720000,
+   "inside": true,
+   "holdout": {
+    "issued": [
+     100000,
+     100000
+    ],
+    "runs": 100086,
+    "runs_z": 0.3801325065121701,
+    "rank_sum_z": 1.1981380203034029,
+    "switch1_fraction": [
+     0.49853,
+     0.49618
+    ],
+    "switch_z": 1.050966654705745
+   },
+   "quadrature": {
+    "issued": [
+     100000,
+     100000
+    ],
+    "runs": 99714,
+    "runs_z": -1.2835062278705038,
+    "rank_sum_z": 0.9000645170827419,
+    "switch1_fraction": [
+     0.4981,
+     0.49906
+    ],
+    "switch_z": -0.429326783072509
+   }
+  },
+  "P6": {
+   "positions_disjoint": true,
+   "largest_position": 719997,
+   "inside_one_block_of": 720000,
+   "inside": true,
+   "holdout": {
+    "issued": [
+     100000,
+     100000
+    ],
+    "runs": 99752,
+    "runs_z": -1.1135646367238867,
+    "rank_sum_z": -0.34440704905262437,
+    "switch1_fraction": [
+     0.50025,
+     0.49849
+    ],
+    "switch_z": 0.7870965528774104
+   },
+   "quadrature": {
+    "issued": [
+     100000,
+     100000
+    ],
+    "runs": 99804,
+    "runs_z": -0.8810129856811473,
+    "rank_sum_z": -0.25887924212157293,
+    "switch1_fraction": [
+     0.49731,
+     0.49786
+    ],
+    "switch_z": -0.24597034665054288
+   }
+  },
+  "P7": {
+   "positions_disjoint": true,
+   "largest_position": 719997,
+   "inside_one_block_of": 720000,
+   "inside": true,
+   "holdout": {
+    "issued": [
+     100000,
+     100000
+    ],
+    "runs": 100219,
+    "runs_z": 0.9749280755253305,
+    "rank_sum_z": -1.2426004550989183,
+    "switch1_fraction": [
+     0.49595,
+     0.49729
+    ],
+    "switch_z": -0.5992799109532124
+   },
+   "quadrature": {
+    "issued": [
+     100000,
+     100000
+    ],
+    "runs": 100014,
+    "runs_z": 0.05813791276068485,
+    "rank_sum_z": -0.47106219569783236,
+    "switch1_fraction": [
+     0.49552,
+     0.4976
+    ],
+    "switch_z": -0.9302262947521955
+   }
+  },
+  "P8": {
+   "positions_disjoint": true,
+   "largest_position": 719999,
+   "inside_one_block_of": 720000,
+   "inside": true,
+   "holdout": {
+    "issued": [
+     100000,
+     100000
+    ],
+    "runs": 100079,
+    "runs_z": 0.34882747656410906,
+    "rank_sum_z": 0.4579190271913569,
+    "switch1_fraction": [
+     0.49459,
+     0.49284
+    ],
+    "switch_z": 0.7826856286498728
+   },
+   "quadrature": {
+    "issued": [
+     100000,
+     100000
+    ],
+    "runs": 100137,
+    "runs_z": 0.6082120104194723,
+    "rank_sum_z": -0.6062685583547853,
+    "switch1_fraction": [
+     0.50063,
+     0.49285
+    ],
+    "switch_z": 3.4793957290277597
+   }
+  },
+  "P9": {
+   "positions_disjoint": true,
+   "largest_position": 719999,
+   "inside_one_block_of": 720000,
+   "inside": true,
+   "holdout": {
+    "issued": [
+     100000,
+     100000
+    ],
+    "runs": 99969,
+    "runs_z": -0.14310870833399347,
+    "rank_sum_z": -0.3334712431560867,
+    "switch1_fraction": [
+     0.49499,
+     0.49719
+    ],
+    "switch_z": -0.9838999944828747
+   },
+   "quadrature": {
+    "issued": [
+     100000,
+     100000
+    ],
+    "runs": 100060,
+    "runs_z": 0.26385668099080045,
+    "rank_sum_z": 1.7038185587165608,
+    "switch1_fraction": [
+     0.49914,
+     0.49684
+    ],
+    "switch_z": 1.0285995809738022
+   }
+  }
+ },
+ "2_tests": 54,
+ "2_family_limit_99": 3.738413501356096,
+ "2_largest_abs_z": 3.4793957290277597,
+ "2_all_inside": true,
+ "3_control_outcome_tables": {
+  "P7": {
+   "holdout": {
+    "chi2": 20.317557851002043,
+    "dof": 16,
+    "limit_99": 31.999926908815176,
+    "inside": true
+   },
+   "quadrature": {
+    "chi2": 13.059057875190916,
+    "dof": 16,
+    "limit_99": 31.999926908815176,
+    "inside": true
+   }
+  },
+  "P8": {
+   "holdout": {
+    "chi2": 13.542887652383417,
+    "dof": 16,
+    "limit_99": 31.999926908815176,
+    "inside": true
+   },
+   "quadrature": {
+    "chi2": 14.052564378430533,
+    "dof": 16,
+    "limit_99": 31.999926908815176,
+    "inside": true
+   }
+  }
+ },
+ "3_all_inside": true,
+ "4_truth_by_pair": {
+  "P1": {
+   "contrast": "count",
+   "true_echo_phase_difference_rad": -0.5059535451645858,
+   "modulo_a_turn_rad": -0.5059535451645858,
+   "moved": true
+  },
+  "P2": {
+   "contrast": "count",
+   "true_echo_phase_difference_rad": 0.0,
+   "modulo_a_turn_rad": 0.0,
+   "moved": false
+  },
+  "P3": {
+   "contrast": "size",
+   "true_echo_phase_difference_rad": 0.5059535451645858,
+   "modulo_a_turn_rad": 0.5059535451645858,
+   "moved": true
+  },
+  "P4": {
+   "contrast": "size",
+   "true_echo_phase_difference_rad": 0.5059535451645858,
+   "modulo_a_turn_rad": 0.5059535451645858,
+   "moved": true
+  },
+  "P5": {
+   "contrast": "order",
+   "true_echo_phase_difference_rad": 0.0,
+   "modulo_a_turn_rad": 0.0,
+   "moved": false
+  },
+  "P6": {
+   "contrast": "order",
+   "true_echo_phase_difference_rad": 0.0,
+   "modulo_a_turn_rad": 0.0,
+   "moved": false
+  },
+  "P7": {
+   "contrast": "control",
+   "true_echo_phase_difference_rad": 0.0,
+   "modulo_a_turn_rad": 0.0,
+   "moved": false
+  },
+  "P8": {
+   "contrast": "control",
+   "true_echo_phase_difference_rad": 0.0,
+   "modulo_a_turn_rad": 0.0,
+   "moved": false
+  },
+  "P9": {
+   "contrast": "order",
+   "true_echo_phase_difference_rad": 0.5059535451645858,
+   "modulo_a_turn_rad": 0.5059535451645858,
+   "moved": true
+  }
+ },
+ "4_contrasts_the_law_moved": [
+  "count",
+  "order",
+  "size"
+ ],
+ "imposed_by_the_simulator": "the two members of a pair receive one total because the generator gives them one unit and compositions of equal sum; nothing in the candidate rule derives that equality",
+ "by_inspection_of_the_frozen_code": "apparatus/acquire_pair.py pair_block draws one arm-phase path (offset, drift, jitter) and one reader for the whole block, so both members share every block-level nuisance; the ledger does not record the arm phase",
+ "passes": true
+}

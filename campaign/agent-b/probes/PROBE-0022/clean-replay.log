@@ -1,0 +1,22 @@
+Agent B · PROBE-0022 · clean replay from git archive of 87196fbe60035cd1e9c9dce18e55383a30fca672
+runtime of record: Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1, matplotlib 3.11.2
+held issue rerun from the revealed configuration and the joint seed: public file byte-identical (530d932454761dd429d977ad8a472261ab1d0a9fbcf4788ef20928519bf61470)
+outcomes byte-identical (2d8625b1af304b214f74b7347e92c69522cb2e76ea78e2c1bfd6e614a0864614)
+ledger hash identical (10b378cbca4571ed4916a82731a96c7101a33431c5eda7ab2a03897f07fc21d7)
+ORDER-DEPENDENT: streams made of the same segments read differently in a different order; the additive forecast is outside both regions
+derived inputs byte-identical
+forecast byte-identical (6692d4ba418f894fae1faef1e6807761a5e13989893b617263ff80d4e2fcd5e8)
+score.json byte-identical (680a93c415ebf3631cbb0d41a6127dd5bc13c598a7bfa7d6e0786245aaab7833)
+construction check: PASS | totals and drives as registered: True | interleaving largest |z| 3.48 (limit 3.74, 54 tests) | control tables inside: True | law prefix moved ['count', 'order', 'size']
+construction check byte-identical
+figure.svg byte-identical
+second runtime: Python 3.13.18, NumPy 2.3.5, SciPy 1.17.1
+second runtime: held issue public file and outcomes byte-identical
+second runtime: call, gates, decision, pairs, contrasts and grading identical: False; G2 11.11 against 11.12; additive forecast chi2 differs by at most 4.40%
+files frozen at a5d78aba changed since: 0
+files of the sealing commit 4bd50320 changed since: 0
+construction check and figure script changed since their pre-issue commits: 0, 0
+files of the held-issue commit 5b932754 changed since: 0
+finished (UTC): 2026-12-10T17:22:11Z
+added after the run, because the line above compared the whole 'pairs' block, which holds bootstrap-dependent Ramsey totals:
+second runtime, itemised: call identical True, gates identical True, decision identical True, contrasts identical True, graded_against_hidden_law identical True; count-only port statistics of all nine pairs identical True; Ramsey totals differ by at most 0.0e+00 rad and their bootstrap standard errors by at most 0.9%, which is why the whole 'pairs' block is not identical; G2 11.11 against 11.12; additive forecast chi2 differs by at most 4.40%

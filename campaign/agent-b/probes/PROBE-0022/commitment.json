@@ -1,0 +1,15 @@
+{
+ "study": "PROBE-0022",
+ "agent": "B",
+ "sealed": "2026-12-10, after the freeze a5d78aba0abd40f59aaf1da8ddb0a782e239eda7",
+ "hidden_configuration_sha256": "6bad773b730266cab53c3ed85a0715a6e81c4a9bb8a6f07a0080986396a8623b",
+ "how": "python3 hidden/make_hidden_group.py design.json VAULT/hidden.json with no flags: seed and salt from the operating system; the law is drawn from that seed with equal probability among seven; Agent B has not opened the file",
+ "escrow": {
+  "file": "escrow/sealed-escrow.tar.enc",
+  "sha256": "817f3c5598f77bbae6f6cd3ea4191d6bbc155523d0bc5a27e61c012a3c62cfb5",
+  "contains": "hidden.json and Agent B's held seed",
+  "cipher": "openssl enc -aes-256-cbc -pbkdf2 -iter 200000 -salt",
+  "plain_tar_sha256": "b9257eaa8858f18786c6a075c1606da84d027628410d80c80da0777284dfa14a",
+  "key": "kept outside the repository until the reveal"
+ }
+}
