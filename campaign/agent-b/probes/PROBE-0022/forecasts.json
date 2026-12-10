@@ -1,0 +1,37 @@
+{
+ "study": "PROBE-0022",
+ "agent": "B",
+ "made": "before the pairs are issued",
+ "forecast_rule": "the frozen predictor run on the public file of the held issue: echo phase = one calibrated ratio times the Ramsey total, with the sign the Ramsey clock reads; models candidate, R1, R2, R3 as in T582 and T601. The class call needs no forecast: it is read from counts.",
+ "frozen_files_sha256": {
+  "predictor/predict_base.py": "a6afe8ecd7336ba98952a0d699d82807061ba6a85c2e018954e3dcf8a4feb9b6",
+  "predictor/predict_hold.py": "4274db493be5c6ce4568c757c8b79d7d6c06c2ba69f40dc3f89c9dd22b7ed50a",
+  "evaluator/derive_inputs.py": "14bc7ab6060da27a08dc98d1df34a7bf70d2ae0e0ca2b256826538a71010f342",
+  "evaluator/derive_hold.py": "7eb22dde8fa46f9d71328c33806626fd7deaac404af3813623a895b359e31caf",
+  "evaluator/instrument.py": "491650ab49ea05c7005ffb5c0a198dc6d5456e2b5752d0b9130d796d66ff1bc4",
+  "evaluator/score_base.py": "7f7c3b28d7ab32d1c20af8f4b058ec15dacd61cd66d19f698be8595bcbbf99fd",
+  "evaluator/score_group.py": "22e550f1330d8a93c8f31e662b55bd89e10647306ee9bfb7ad29f7538e7ce610",
+  "apparatus/acquire.py": "f10a136a96379866b6bb55cd5cac9891581d121cccf24de80c306a50dede4ae2",
+  "apparatus/acquire_pair.py": "122e69a6a621103fa3201ea5b81f0b98c30bd3087e5958bf1a23a41b41a5ccdc",
+  "apparatus/readers.py": "ba49cf91cad47990afdca672488831605085f1d807547165b1900ae85ba24383",
+  "apparatus/spinmodel.py": "f64c533c1edde4ccbd0c96f252bbc70eced570b396c2d4ad14cc7f71330ac788",
+  "hidden/make_hidden.py": "f0bdbc3adf7977fba6fa4745366ae0a9eb114db048cb549d1398b09486a26993",
+  "hidden/make_hidden_group.py": "f4009cc066edc97bad10c38d300d65cc25bdf8127f1cbbaa68c00bede65b3966",
+  "design.json": "428eafb7812d699ada9896ddc954cadeb6df69a36faf3a7de16327c8b9b9f3db"
+ },
+ "what_agent_b_expects": {
+  "class_call": "right, with probability about 0.98 (46 of 47 coverage worlds; the other was a no call)",
+  "which_law": "unknown to Agent B: drawn with equal probability among seven and not opened",
+  "by_law": {
+   "additive or winding (2 in 7)": "GROUPING-INVARIANT, all three contrasts within their limits, additive forecast inside both regions",
+   "offset (1 in 7)": "COUNT-DEPENDENT, K_count above 1,000",
+   "size (1 in 7)": "SIZE-DEPENDENT, K_size above 300 and K_count above 2,000, K_order within",
+   "memory1, memory2 or prefix (3 in 7)": "ORDER-DEPENDENT, K_order above 100"
+  }
+ },
+ "agent_a": {
+  "decision_rule": "adopts Agent B's nine-pair class rule and gates, pending the frozen implementation (issue 110, comments 7586928821 and 7587532024)",
+  "forecast_for_the_prefix_law": "kappa times (-1, 0, +1, +1, 0, 0, 0, 0, +1) for P1..P9, call ORDER-DEPENDENT; no guess of the sealed draw"
+ },
+ "commissioning_sha256": "0ba91256d0d1917ff1ace0f1f76519f7cf92dfe828a169c9f8b7c402fc863fc4"
+}
