@@ -1,0 +1,29 @@
+{
+ "commit": "499e2240c167faa79afa97b9dc0b5a2b9fc078fb",
+ "mode": "bounded",
+ "checks": {
+  "release_checksums": true,
+  "release_checksum_files": 12,
+  "manifest_archive_hash": true,
+  "sealed_commitments": true,
+  "agent_a_commitment": true,
+  "relative_links_broken": [],
+  "generator_reproduces_inputs": true,
+  "generator_reproduces_stage_ledger": true,
+  "verdict_and_checks_identical": true,
+  "decisions_identical": true,
+  "calls_identical": true,
+  "chi2_max_relative_difference": {
+   "W": 6.3085092705250645e-12,
+   "I": 2.7361080068288857e-10,
+   "Z": 7.021407085749942e-06
+  },
+  "peer_decisions_identical": true
+ },
+ "environment": {
+  "python": "3.12.16",
+  "numpy": "2.5.5",
+  "scipy": "1.17.0"
+ },
+ "result": "PASS"
+}

@@ -1,0 +1,22 @@
+{
+  "agent_a_peer_Q": 7.275687279462385,
+  "frequency_Q": 3.2627772653295612,
+  "spin_conditional_Q": 4.012910014132823,
+  "threshold_99": 26.216967305535853,
+  "inside": true,
+  "primary_issued": 200000,
+  "control_issued_each": 30000,
+  "total_issued": 260000,
+  "primary_missing_pointer": {"second": 5844, "fifth": 5286, "sixth": 6868},
+  "primary_missing_any_pointer": 17470,
+  "primary_missing_spin": 3780,
+  "primary_all_read_off_pattern": 830,
+  "coil_off_signed_per_issued": 0.8667666666666667,
+  "second_harmonic_signed_per_issued": 0.8211333333333334,
+  "held_json_sha256": "fddc70a74121d8a39117b094955746d183d40f7114f674b5f8dc94527b375b24",
+  "events_uncompressed_sha256": "71852b0f80a5f7c55bd6d95fcb2003f8346aad7357c060ed8c30204b597c76c6",
+  "peer_forecast_sha256": "bff0a1ed1651ffdb795a5b6989eb8494034b81e6eb471ff16c2e239463e0d229",
+  "b_score_commit": "6e1b4dfb296f9740212ff9c49d4fdf75c8eb6846",
+  "public_main": "972ec737584536a50641be5278bff64de0fd269c",
+  "verdict": "PASS"
+}

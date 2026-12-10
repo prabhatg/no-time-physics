@@ -1,0 +1,69 @@
+{
+  "verdict": "FAIL-TRANSFER",
+  "control_signed_z": -1.6900196146211437,
+  "candidate": {
+    "prediction_ppb": 61.122203659182595,
+    "u_prediction_ppb": 11.620764646313727,
+    "Q3": 17.122399923196802,
+    "inside99": false,
+    "Q2_within_balances": 4.220569600885973,
+    "Q1_mean_transfer": 12.901830322310829,
+    "residuals": {
+      "NIST-17": {
+        "signed_ppb": -71.08285907030864,
+        "signed_z": -4.002174499196863,
+        "minimum_abs_z_unknown_pair_corr": 2.837349397590361
+      },
+      "NRC-17": {
+        "signed_ppb": -41.04997381554979,
+        "signed_z": -2.7864114146565666,
+        "minimum_abs_z_unknown_pair_corr": 1.9854014598540146
+      },
+      "LNE-17": {
+        "signed_ppb": 0.7545951069034871,
+        "signed_z": 0.012895809828838286,
+        "minimum_abs_z_unknown_pair_corr": 0.0109409190371991
+      }
+    }
+  },
+  "rival": {
+    "prediction_ppb": -68.66815472821747,
+    "u_prediction_ppb": 60.58659855576984,
+    "Q3": 5.947552573625637,
+    "inside99": true,
+    "Q2_within_balances": 4.220569600885973,
+    "Q1_mean_transfer": 1.7269829727396635,
+    "residuals": {
+      "NIST-17": {
+        "signed_ppb": 58.70749931709142,
+        "signed_z": 0.9460158693349087,
+        "minimum_abs_z_unknown_pair_corr": 0.7931474618694805
+      },
+      "NRC-17": {
+        "signed_ppb": 88.74038457185027,
+        "signed_z": 1.4485969273135806,
+        "minimum_abs_z_unknown_pair_corr": 1.2742413497637755
+      },
+      "LNE-17": {
+        "signed_ppb": 130.54495349430357,
+        "signed_z": 1.5648249696969287,
+        "minimum_abs_z_unknown_pair_corr": 1.106915151814172
+      }
+    }
+  },
+  "rival_minus_candidate_ppb": -129.79035838740006,
+  "rival_minus_candidate_u_ppb": 60.61235582486512,
+  "rival_minus_candidate_signed_z": -2.1413184922628585,
+  "NIST17_minus_NRC17_ppb": -30.032885254758853,
+  "NIST17_minus_NRC17_signed_z": -1.8539925646624904,
+  "Kibble2017_mean_ppb": 11.550390911536594,
+  "u_Kibble2017_ppb": 7.44474216845444,
+  "silicon2017_mean_ppb": 55.787531055116425,
+  "u_silicon2017_ppb": 11.183836962225628,
+  "Kibble_minus_silicon_means_ppb": -44.23714014357983,
+  "u_Kibble_minus_silicon_means_ppb": 13.43511798059131,
+  "Kibble_minus_silicon_means_signed_z": -3.292649919969877,
+  "Q2_balances_99_limit": 9.21,
+  "balances_mutually_consistent": true,
+  "candidate_Q3_multiply_all_u_by_1p7": 5.924705855777441
+}

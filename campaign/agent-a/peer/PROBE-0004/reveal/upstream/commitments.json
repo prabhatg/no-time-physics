@@ -1,0 +1,23 @@
+{
+ "lane": "PROBE-0004",
+ "agent": "B",
+ "algorithm": "SHA-256 of the exact file bytes; each sealed file carries its own random salt",
+ "stage_1_design_freeze": {
+  "sealed_source_tar_gz": {
+   "sha256": "3b2d9e60d59cb040d0d9747132cef651f54e5ea420e7203b16f990b967753699",
+   "bytes": 3805,
+   "contents": "launch generator and apparatus (make_launches.py), coverage study, salt"
+  }
+ },
+ "stage_2_after_acquisition": {
+  "sealed_truth_and_stage_json": {
+   "sha256": "7b59eda5ce4a7e90784152d7c7f8a29c48c70c5991df6a958e9c8a7a5fd3cf3d",
+   "contents": "stage counts of the 144 scored launches (the stage dataset), true turns, fractions, double-pulse gains, calibration errors, stage pitch, sign and zero, seed, salt"
+  },
+  "public_inputs": {
+   "inputs/optical-and-launch-records.json": "efc9d86b412b0e1838f4d4faae5a461de6110130ebeb52b7240c829ef8057434",
+   "forecasts.json": "a0f946dee6e7cda8b238e7317fef2efcd060531d4fda6582e4b2b5c9c49104f3"
+  }
+ },
+ "design_freeze_commit": "9070f751"
+}

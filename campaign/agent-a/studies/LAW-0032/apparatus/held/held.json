@@ -1,0 +1,359 @@
+{
+ "arms": {
+  "H0_blocked": {
+   "a": 0,
+   "b": 0,
+   "by_length": {
+    "0": {
+     "a": 0,
+     "b": 0,
+     "meter_hits": 0,
+     "preparations": 2000,
+     "refused_A": 0,
+     "refused_B": 0,
+     "sum_squared_a_minus_b": 0,
+     "ticks_A": 0,
+     "ticks_B": 0
+    }
+   },
+   "issued": 0,
+   "lengths": [
+    0
+   ],
+   "meter_hits": 0,
+   "path": {
+    "depth": 2,
+    "order": "fifo"
+   },
+   "preparations": 2000,
+   "refused_A": 0,
+   "refused_B": 0,
+   "tap": false,
+   "ticks_A": 0,
+   "ticks_B": 0
+  },
+  "H1_double_N": {
+   "a": 97625,
+   "b": 96205,
+   "by_length": {
+    "128": {
+     "a": 50349,
+     "b": 49620,
+     "meter_hits": 99543,
+     "preparations": 800,
+     "refused_A": 168,
+     "refused_B": 835,
+     "sum_squared_a_minus_b": 100998,
+     "ticks_A": 16525,
+     "ticks_B": 9608
+    },
+    "16": {
+     "a": 6293,
+     "b": 6243,
+     "meter_hits": 12465,
+     "preparations": 800,
+     "refused_A": 30,
+     "refused_B": 78,
+     "sum_squared_a_minus_b": 12922,
+     "ticks_A": 1834,
+     "ticks_B": 928
+    },
+    "32": {
+     "a": 12620,
+     "b": 12407,
+     "meter_hits": 24890,
+     "preparations": 800,
+     "refused_A": 42,
+     "refused_B": 181,
+     "sum_squared_a_minus_b": 24634,
+     "ticks_A": 3944,
+     "ticks_B": 2159
+    },
+    "64": {
+     "a": 25205,
+     "b": 24828,
+     "meter_hits": 49797,
+     "preparations": 800,
+     "refused_A": 82,
+     "refused_B": 388,
+     "sum_squared_a_minus_b": 51905,
+     "ticks_A": 8134,
+     "ticks_B": 4656
+    },
+    "8": {
+     "a": 3158,
+     "b": 3107,
+     "meter_hits": 6220,
+     "preparations": 800,
+     "refused_A": 17,
+     "refused_B": 18,
+     "sum_squared_a_minus_b": 6376,
+     "ticks_A": 788,
+     "ticks_B": 270
+    }
+   },
+   "issued": 198400,
+   "lengths": [
+    8,
+    16,
+    32,
+    64,
+    128
+   ],
+   "meter_hits": 192915,
+   "path": {
+    "depth": 2,
+    "order": "fifo"
+   },
+   "preparations": 4000,
+   "refused_A": 339,
+   "refused_B": 1500,
+   "tap": true,
+   "ticks_A": 31225,
+   "ticks_B": 17621
+  },
+  "H2_changed_order": {
+   "a": 48476,
+   "b": 48086,
+   "by_length": {
+    "16": {
+     "a": 6139,
+     "b": 6308,
+     "meter_hits": 12388,
+     "preparations": 800,
+     "refused_A": 27,
+     "refused_B": 91,
+     "sum_squared_a_minus_b": 12699,
+     "ticks_A": 1796,
+     "ticks_B": 940
+    },
+    "32": {
+     "a": 12586,
+     "b": 12339,
+     "meter_hits": 24789,
+     "preparations": 800,
+     "refused_A": 36,
+     "refused_B": 189,
+     "sum_squared_a_minus_b": 25168,
+     "ticks_A": 3934,
+     "ticks_B": 2151
+    },
+    "4": {
+     "a": 1568,
+     "b": 1568,
+     "meter_hits": 3107,
+     "preparations": 800,
+     "refused_A": 3,
+     "refused_B": 13,
+     "sum_squared_a_minus_b": 3238,
+     "ticks_A": 242,
+     "ticks_B": 0
+    },
+    "64": {
+     "a": 25057,
+     "b": 24738,
+     "meter_hits": 49528,
+     "preparations": 800,
+     "refused_A": 86,
+     "refused_B": 415,
+     "sum_squared_a_minus_b": 51876,
+     "ticks_A": 8086,
+     "ticks_B": 4642
+    },
+    "8": {
+     "a": 3126,
+     "b": 3133,
+     "meter_hits": 6205,
+     "preparations": 800,
+     "refused_A": 7,
+     "refused_B": 31,
+     "sum_squared_a_minus_b": 6447,
+     "ticks_A": 792,
+     "ticks_B": 287
+    }
+   },
+   "issued": 99200,
+   "lengths": [
+    4,
+    8,
+    16,
+    32,
+    64
+   ],
+   "meter_hits": 96017,
+   "path": {
+    "depth": 2,
+    "order": "swapped"
+   },
+   "preparations": 4000,
+   "refused_A": 159,
+   "refused_B": 739,
+   "tap": true,
+   "ticks_A": 14850,
+   "ticks_B": 8020
+  },
+  "H3_changed_depth": {
+   "a": 47432,
+   "b": 46771,
+   "by_length": {
+    "16": {
+     "a": 6043,
+     "b": 6097,
+     "meter_hits": 12071,
+     "preparations": 800,
+     "refused_A": 19,
+     "refused_B": 83,
+     "sum_squared_a_minus_b": 12298,
+     "ticks_A": 1769,
+     "ticks_B": 908
+    },
+    "32": {
+     "a": 12357,
+     "b": 11980,
+     "meter_hits": 24199,
+     "preparations": 800,
+     "refused_A": 50,
+     "refused_B": 171,
+     "sum_squared_a_minus_b": 24356,
+     "ticks_A": 3848,
+     "ticks_B": 2082
+    },
+    "4": {
+     "a": 1517,
+     "b": 1536,
+     "meter_hits": 3021,
+     "preparations": 800,
+     "refused_A": 4,
+     "refused_B": 6,
+     "sum_squared_a_minus_b": 2975,
+     "ticks_A": 210,
+     "ticks_B": 0
+    },
+    "64": {
+     "a": 24506,
+     "b": 24092,
+     "meter_hits": 48378,
+     "preparations": 800,
+     "refused_A": 88,
+     "refused_B": 414,
+     "sum_squared_a_minus_b": 46326,
+     "ticks_A": 7908,
+     "ticks_B": 4487
+    },
+    "8": {
+     "a": 3009,
+     "b": 3066,
+     "meter_hits": 6018,
+     "preparations": 800,
+     "refused_A": 11,
+     "refused_B": 27,
+     "sum_squared_a_minus_b": 6185,
+     "ticks_A": 724,
+     "ticks_B": 256
+    }
+   },
+   "issued": 99200,
+   "lengths": [
+    4,
+    8,
+    16,
+    32,
+    64
+   ],
+   "meter_hits": 93687,
+   "path": {
+    "depth": 6,
+    "order": "fifo"
+   },
+   "preparations": 4000,
+   "refused_A": 172,
+   "refused_B": 701,
+   "tap": true,
+   "ticks_A": 14459,
+   "ticks_B": 7733
+  },
+  "H4_calibration_path": {
+   "a": 48770,
+   "b": 48156,
+   "by_length": {
+    "16": {
+     "a": 6320,
+     "b": 6191,
+     "meter_hits": 12425,
+     "preparations": 800,
+     "refused_A": 20,
+     "refused_B": 86,
+     "sum_squared_a_minus_b": 12749,
+     "ticks_A": 1838,
+     "ticks_B": 928
+    },
+    "32": {
+     "a": 12546,
+     "b": 12502,
+     "meter_hits": 24905,
+     "preparations": 800,
+     "refused_A": 44,
+     "refused_B": 178,
+     "sum_squared_a_minus_b": 26040,
+     "ticks_A": 3936,
+     "ticks_B": 2174
+    },
+    "4": {
+     "a": 1605,
+     "b": 1533,
+     "meter_hits": 3120,
+     "preparations": 800,
+     "refused_A": 8,
+     "refused_B": 15,
+     "sum_squared_a_minus_b": 3259,
+     "ticks_A": 247,
+     "ticks_B": 0
+    },
+    "64": {
+     "a": 25101,
+     "b": 24847,
+     "meter_hits": 49695,
+     "preparations": 800,
+     "refused_A": 94,
+     "refused_B": 413,
+     "sum_squared_a_minus_b": 49661,
+     "ticks_A": 8096,
+     "ticks_B": 4652
+    },
+    "8": {
+     "a": 3198,
+     "b": 3083,
+     "meter_hits": 6233,
+     "preparations": 800,
+     "refused_A": 11,
+     "refused_B": 22,
+     "sum_squared_a_minus_b": 6172,
+     "ticks_A": 800,
+     "ticks_B": 258
+    }
+   },
+   "issued": 99200,
+   "lengths": [
+    4,
+    8,
+    16,
+    32,
+    64
+   ],
+   "meter_hits": 96378,
+   "path": {
+    "depth": 2,
+    "order": "fifo"
+   },
+   "preparations": 4000,
+   "refused_A": 177,
+   "refused_B": 714,
+   "tap": true,
+   "ticks_A": 14917,
+   "ticks_B": 8012
+  }
+ },
+ "forecast_commit": "1af7d7d3a0a600b375a24e3ce4023b11bce4a2e3",
+ "status": "held; one issue only",
+ "study": "LAW-0032"
+}

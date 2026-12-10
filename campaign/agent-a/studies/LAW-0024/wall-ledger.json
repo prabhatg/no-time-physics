@@ -1,0 +1,150 @@
+{
+  "I": {
+    "contacts": [
+      {
+        "internal_wall": 1,
+        "time_s": 0.22123828380942698,
+        "x_m": 0.37173312052030316,
+        "neutron_dpx_per_mass_m_s": -0.0915837113609188,
+        "neutron_dpz_per_mass_m_s": 2.2997828008749,
+        "neutron_dKx_per_mass_J_kg": -0.14968870560000003,
+        "neutron_dKz_per_mass_J_kg": 0.14968870560000014
+      },
+      {
+        "internal_wall": 2,
+        "time_s": 0.4690251616759852,
+        "x_m": 0.7653809736014886,
+        "neutron_dpx_per_mass_m_s": 0.0,
+        "neutron_dpz_per_mass_m_s": 2.429959185830083,
+        "neutron_dKx_per_mass_J_kg": 0.0,
+        "neutron_dKz_per_mass_J_kg": 0.0
+      },
+      {
+        "internal_wall": 3,
+        "time_s": 0.7168120395425435,
+        "x_m": 1.159028826682674,
+        "neutron_dpx_per_mass_m_s": 0.0,
+        "neutron_dpz_per_mass_m_s": 2.429959185830083,
+        "neutron_dKx_per_mass_J_kg": 0.0,
+        "neutron_dKz_per_mass_J_kg": 0.0
+      },
+      {
+        "internal_wall": 4,
+        "time_s": 0.9645989174091016,
+        "x_m": 1.5526766797638594,
+        "neutron_dpx_per_mass_m_s": 0.1688112903737784,
+        "neutron_dpz_per_mass_m_s": 2.169606415919717,
+        "neutron_dKx_per_mass_J_kg": 0.28243152000000005,
+        "neutron_dKz_per_mass_J_kg": -0.2824315200000001
+      },
+      {
+        "internal_wall": 5,
+        "time_s": 1.1592886071613973,
+        "x_m": 1.8948372392200605,
+        "neutron_dpx_per_mass_m_s": 0.0,
+        "neutron_dpz_per_mass_m_s": 1.9092536460093508,
+        "neutron_dKx_per_mass_J_kg": 0.0,
+        "neutron_dKz_per_mass_J_kg": 0.0
+      },
+      {
+        "internal_wall": 6,
+        "time_s": 1.3539782969136929,
+        "x_m": 2.2369977986762617,
+        "neutron_dpx_per_mass_m_s": 0.0,
+        "neutron_dpz_per_mass_m_s": 1.9092536460093508,
+        "neutron_dKx_per_mass_J_kg": 0.0,
+        "neutron_dKz_per_mass_J_kg": 0.0
+      },
+      {
+        "internal_wall": 7,
+        "time_s": 1.5486679866659885,
+        "x_m": 2.579158358132463,
+        "neutron_dpx_per_mass_m_s": -0.07722757901285959,
+        "neutron_dpz_per_mass_m_s": 2.039430030964534,
+        "neutron_dKx_per_mass_J_kg": -0.13274281440000002,
+        "neutron_dKz_per_mass_J_kg": 0.13274281439999996
+      }
+    ],
+    "total_internal_wall_impulse_per_mass_m_s": [
+      0.0,
+      15.187244911438018
+    ],
+    "gravity_vertical_impulse_per_mass_m_s": -17.35685132735773,
+    "final_incoming_minus_initial_outgoing_vz_m_s": -2.169606415919717,
+    "total_internal_wall_specific_work_J_kg": 0.0
+  },
+  "II": {
+    "contacts": [
+      {
+        "internal_wall": 1,
+        "time_s": 0.22123828380942698,
+        "x_m": 0.37173312052030316,
+        "neutron_dpx_per_mass_m_s": -0.0915837113609188,
+        "neutron_dpz_per_mass_m_s": 2.2997828008749,
+        "neutron_dKx_per_mass_J_kg": -0.14968870560000003,
+        "neutron_dKz_per_mass_J_kg": 0.14968870560000014
+      },
+      {
+        "internal_wall": 2,
+        "time_s": 0.4690251616759852,
+        "x_m": 0.7653809736014886,
+        "neutron_dpx_per_mass_m_s": 0.1688112903737784,
+        "neutron_dpz_per_mass_m_s": 2.169606415919717,
+        "neutron_dKx_per_mass_J_kg": 0.28243152000000005,
+        "neutron_dKz_per_mass_J_kg": -0.2824315200000001
+      },
+      {
+        "internal_wall": 3,
+        "time_s": 0.6637148514282809,
+        "x_m": 1.1075415330576899,
+        "neutron_dpx_per_mass_m_s": -0.1688112903737784,
+        "neutron_dpz_per_mass_m_s": 2.169606415919717,
+        "neutron_dKx_per_mass_J_kg": -0.28243152000000005,
+        "neutron_dKz_per_mass_J_kg": 0.2824315200000001
+      },
+      {
+        "internal_wall": 4,
+        "time_s": 0.9115017292948391,
+        "x_m": 1.5011893861388752,
+        "neutron_dpx_per_mass_m_s": 0.1688112903737784,
+        "neutron_dpz_per_mass_m_s": 2.169606415919717,
+        "neutron_dKx_per_mass_J_kg": 0.28243152000000005,
+        "neutron_dKz_per_mass_J_kg": -0.2824315200000001
+      },
+      {
+        "internal_wall": 5,
+        "time_s": 1.1061914190471347,
+        "x_m": 1.8433499455950764,
+        "neutron_dpx_per_mass_m_s": -0.1688112903737784,
+        "neutron_dpz_per_mass_m_s": 2.169606415919717,
+        "neutron_dKx_per_mass_J_kg": -0.28243152000000005,
+        "neutron_dKz_per_mass_J_kg": 0.2824315200000001
+      },
+      {
+        "internal_wall": 6,
+        "time_s": 1.3539782969136929,
+        "x_m": 2.2369977986762617,
+        "neutron_dpx_per_mass_m_s": 0.1688112903737784,
+        "neutron_dpz_per_mass_m_s": 2.169606415919717,
+        "neutron_dKx_per_mass_J_kg": 0.28243152000000005,
+        "neutron_dKz_per_mass_J_kg": -0.2824315200000001
+      },
+      {
+        "internal_wall": 7,
+        "time_s": 1.5486679866659885,
+        "x_m": 2.579158358132463,
+        "neutron_dpx_per_mass_m_s": -0.07722757901285959,
+        "neutron_dpz_per_mass_m_s": 2.039430030964534,
+        "neutron_dKx_per_mass_J_kg": -0.13274281440000002,
+        "neutron_dKz_per_mass_J_kg": 0.13274281439999996
+      }
+    ],
+    "total_internal_wall_impulse_per_mass_m_s": [
+      0.0,
+      15.187244911438018
+    ],
+    "gravity_vertical_impulse_per_mass_m_s": -17.35685132735773,
+    "final_incoming_minus_initial_outgoing_vz_m_s": -2.169606415919717,
+    "total_internal_wall_specific_work_J_kg": 0.0
+  }
+}

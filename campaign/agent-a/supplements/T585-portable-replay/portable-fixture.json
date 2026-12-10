@@ -1,0 +1,70 @@
+{
+  "schema": "law-0024-portability-fixture-v1",
+  "study": "LAW-0024",
+  "source_main": "c49ffec645000e31d7606da6270d554c3e4581b6",
+  "agent_b_replay": "https://github.com/prabhatg/no-time-physics/issues/39#issuecomment-7564893460",
+  "original_archive": {
+    "path": "campaign/agent-a/archives/LAW-0024.zip",
+    "bytes": 258162,
+    "sha256": "9134c04c8c824de315bd312a8b4fc7557089f6cc60d5a8c77f89b87c7818497b"
+  },
+  "original_replay_sha256": "6c379ab7436a5aa5f55ff5c82e722a85eda9f55605dba6a586684ecec521aa26",
+  "tolerances": {
+    "rtol": 1e-09,
+    "atol": 1e-12
+  },
+  "gzip_payloads": {
+    "calibrate-issued.tsv.gz": {
+      "bytes": 20014,
+      "sha256": "13f0dc9844d2f470f2c1e78fe8b8f4054b866dfb96d7e218ca5759e5cf227cb5"
+    },
+    "held-issued.tsv.gz": {
+      "bytes": 420302,
+      "sha256": "b0affd8de2bf0be5250e4515ddb1e85868718566d476e4d5d217565e6a8f32e4"
+    }
+  },
+  "registered_decisions": {
+    "recurrent": {
+      "primary": {
+        "q": 0.7333993623497798,
+        "dimensions": 2,
+        "cutoff_99": 9.21034037197618,
+        "inside": true
+      },
+      "complete": {
+        "q": 54.76617525619105,
+        "dimensions": 51,
+        "cutoff_99": 77.38596201613736,
+        "inside": true
+      }
+    },
+    "gaussian": {
+      "primary": {
+        "q": 931.3633428985428,
+        "dimensions": 2,
+        "cutoff_99": 9.21034037197618,
+        "inside": false
+      },
+      "complete": {
+        "q": 2791.0295514623945,
+        "dimensions": 51,
+        "cutoff_99": 77.38596201613736,
+        "inside": false
+      }
+    },
+    "conditional_gaussian": {
+      "primary": {
+        "q": 1072.6452547897286,
+        "dimensions": 2,
+        "cutoff_99": 9.21034037197618,
+        "inside": false
+      },
+      "complete": {
+        "q": 2922.659817503399,
+        "dimensions": 51,
+        "cutoff_99": 77.38596201613736,
+        "inside": false
+      }
+    }
+  }
+}

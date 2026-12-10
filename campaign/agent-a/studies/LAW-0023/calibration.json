@@ -1,0 +1,13 @@
+{
+  "threshold_source": {"arxiv":"2103.05988","tables":[21,22],"dataset":"BESIII and CLEO-c threshold-only fit","pdf_sha256":"7e9f6d5ce94969dda83bb0ef0ae9a04359688ee9f5d6b141ec00adfdef04cb53"},
+  "mixing_source":{"arxiv":"2106.03744","table":1,"pdf_sha256":"9c1e97a22f86c7cd5249788cd78b3a75b2cdbeef8f4951a9ee347f05fe35621d","doi":"10.1103/PhysRevLett.127.111801","erratum":"10.1103/PhysRevLett.131.079901"},
+  "target_source":{"arxiv":"2510.04963v1","doi":"10.1007/JHEP12(2025)153","pdf_sha256":"c952e64bcb052d6658958e0d353f779239106ea9f8f2fb51510de01573dc1a6d","tables":[3,6,10,11]},
+  "threshold_order":["k1","d1_deg","k2","d2_deg","k3","d3_deg","k4","d4_deg"],
+  "threshold_centers":[0.66,117,0.85,145,0.78,160,0.25,288],
+  "threshold_error_low":[0.21,9,0.21,14,0.12,20,0.25,29],
+  "threshold_error_high":[0.18,14,0.14,23,0.12,19,0.16,15],
+  "threshold_corr_upper":[[-0.40,-0.53,0.51,-0.04,0.17,-0.02,-0.04],[0.12,-0.04,0.02,0.10,0.01,0.03],[-0.80,-0.22,-0.02,-0.11,-0.12],[0.21,0.14,0.10,0.15],[-0.34,0.11,0.23],[-0.03,-0.17],[-0.63]],
+  "mixing_xy_in_per_mille":[3.97,4.59],
+  "mixing_stat_sd":[0.46,1.20],"mixing_syst_sd":[0.29,0.85],
+  "mixing_stat_corr":0.11,"mixing_syst_corr":0.13
+}

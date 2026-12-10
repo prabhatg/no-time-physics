@@ -1,0 +1,73 @@
+{
+ "agent": "A",
+ "blocked": {
+  "preparations": 2000,
+  "with_any": 0
+ },
+ "failures": [],
+ "kind": "prospective simulation score",
+ "results": {
+  "H1_double_N": {
+   "W_minus": 537,
+   "W_plus": 497,
+   "W_sign_p_exact": 0.2251725486233019,
+   "W_zero": 2966,
+   "closure_z": 1.0430109062799013,
+   "double_tapped_labels": 0,
+   "q": 0.5006618319713394,
+   "q_p_exact": 0.5597215600630735,
+   "routed_A": 97964,
+   "routed_B": 97705,
+   "serial_p_exact": 0.11938433700266207,
+   "serial_same": 94426,
+   "serial_transitions": 189531
+  },
+  "H2_changed_order": {
+   "W_minus": 493,
+   "W_plus": 493,
+   "W_sign_p_exact": 1.0,
+   "W_zero": 2938,
+   "closure_z": -0.6964493452809176,
+   "double_tapped_labels": 0,
+   "q": 0.4990252411245639,
+   "q_p_exact": 0.5449077423926161,
+   "routed_A": 48635,
+   "routed_B": 48825,
+   "serial_p_exact": 0.6356979306609937,
+   "serial_same": 46128,
+   "serial_transitions": 92401
+  },
+  "H3_changed_depth": {
+   "W_minus": 473,
+   "W_plus": 472,
+   "W_sign_p_exact": 1.0,
+   "W_zero": 2901,
+   "closure_z": -0.2772102626808731,
+   "double_tapped_labels": 0,
+   "q": 0.5006941814969077,
+   "q_p_exact": 0.6709460898778693,
+   "routed_A": 47604,
+   "routed_B": 47472,
+   "serial_p_exact": 0.41427463934889247,
+   "serial_same": 44907,
+   "serial_transitions": 90060
+  },
+  "H4_calibration_path": {
+   "W_minus": 445,
+   "W_plus": 497,
+   "W_sign_p_exact": 0.09652705518553256,
+   "W_zero": 2989,
+   "closure_z": -0.4958227031942556,
+   "double_tapped_labels": 0,
+   "q": 0.5003935921158899,
+   "q_p_exact": 0.8080054836682372,
+   "routed_A": 48947,
+   "routed_B": 48870,
+   "serial_p_exact": 0.03229407279746006,
+   "serial_same": 46054,
+   "serial_transitions": 92761
+  }
+ },
+ "study": "LAW-0032",
+ "verdict": "PASS"
+}

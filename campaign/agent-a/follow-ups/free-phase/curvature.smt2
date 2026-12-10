@@ -1,0 +1,17 @@
+(set-logic QF_NRA)
+; p stands for a positive common angular scale; r = sqrt(3).
+; a = tan(pi/6)/(2*(pi/6)), b = tan(pi/3)/(2*(pi/3)).
+(declare-const p Real)
+(declare-const r Real)
+(declare-const a Real)
+(declare-const b Real)
+(assert (> p 0))
+(assert (> r 0))
+(assert (= (* r r) 3))
+(assert (= (* a p r) 3))
+(assert (= (* 2 b p) (* 3 r)))
+(push)
+(check-sat)
+(pop)
+(assert (<= b a))
+(check-sat)

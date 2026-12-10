@@ -1,0 +1,29 @@
+# Lindvall et al., Phys. Rev. Lett. (2025), DOI: https://doi.org/10.1103/52by-28mr
+# Zero crossing (Fig. 3) and individual DSSP (Fig. 4) data, 2025-07-03
+# Columns (tab separated):
+#   1. measurement ID
+#   2. q_z parameter
+#   3. uncertainty of q_z parameter
+#   4. a_x parameter
+#   5. uncertainty of a_x parameter
+#   6. a_y parameter
+#   7. uncertainty of a_y parameter
+#   8. a_z parameter
+#   9. uncertainty of a_z parameter
+#  10. voltage vector prefactor
+#  11. zero crossing frequency (MHz)
+#  12. statistical uncertainty of zero crossing frequency (MHz)
+#  13. systematic uncertainty from thermal motion (MHz), other contributions negligible
+#  14. E_rms (V/m)
+#  15. uncertainty of E_rms (V/m)
+#  16. individual DSSP values (J m^2/V^2)
+#  17. uncertainty of individual DSSP values (J m^2/V^2)
+#
+1	0.372428	0.000164	 -0.001408	0.000027	 0.0004004	0.0000072	 0.001008	0.000020	 +35	 14.3540	0.0024	0.00023	 6197	53	 -4.8317e-40	1.9909e-43 
+2	0.372488	0.000229	 -0.001415	0.000029	 0.0003961	0.0000081	 0.001019	0.000022	 +25	 14.3553	0.0059	0.00054	 4257	79	 -4.8308e-40	4.1107e-43 
+3	0.372436	0.000092	 -0.001418	0.000034	 0.0003950	0.0000083	 0.001023	0.000027	 -32	 14.3542	0.0039	0.00036	 5640	67	 -4.8316e-40	2.8339e-43 
+4	0.456468	0.000285	 -0.001455	0.000029	 0.0004243	0.0000084	 0.001031	0.000021	 +35	 14.3337	0.0043	0.00042	 5172	74	 -4.8329e-40	3.3345e-43 
+5	0.339417	0.000213	 -0.001447	0.000037	 0.0003593	0.0000073	 0.001087	0.000032	 +25	 14.3662	0.0075	0.00054	 4604	108	 -4.8277e-40	5.1177e-43 
+6	0.596681	0.000347	 0.004797	0.000112	 0.0068846	0.0001500	 -0.011681	0.000262	 +60	 14.2972	0.0034	0.00024	 6832	63	 -4.8313e-40	3.6632e-43 
+7	0.712247	0.000188	 0.004681	0.000123	 0.0069897	0.0001586	 -0.011670	0.000282	 +60	 14.2573	0.0046	0.00034	 5724	67	 -4.8315e-40	5.1028e-43 
+# End of file

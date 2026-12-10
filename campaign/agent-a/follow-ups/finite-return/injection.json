@@ -1,0 +1,32 @@
+{
+  "3-contact": {
+    "trials": 256,
+    "hits": 256,
+    "passed": true
+  },
+  "3-equal": {
+    "trials": 256,
+    "hits": 1,
+    "passed": true
+  },
+  "3-reader": {
+    "trials": 256,
+    "hits": 1,
+    "passed": true
+  },
+  "6-contact": {
+    "trials": 256,
+    "hits": 256,
+    "passed": true
+  },
+  "6-equal": {
+    "trials": 256,
+    "hits": 4,
+    "passed": true
+  },
+  "6-reader": {
+    "trials": 256,
+    "hits": 3,
+    "passed": true
+  }
+}

@@ -1,0 +1,48 @@
+# Lindvall et al., Phys. Rev. Lett. (2025), DOI: https://doi.org/10.1103/52by-28mr
+# EMM shift data, 2025-07-03
+# Columns (tab separated):
+#   1. measurement ID
+#   2. trap drive frequency (MHz)
+#   3. total measurement time, valid data (s)
+#   4. EMM shift as in Fig. 2, including differential thermal-motion shift correction (Hz)
+#   5. statistical uncertainty of EMM shift (Hz)
+# Measurements separated by commented header rows
+#
+# Measurement 1, qz = 0.37, voltage vector prefactor = 35
+1	 14.22	73147	-0.262457	0.010360
+1	 14.61	64744	0.485414	0.010318
+1	 14.32	79568	-0.068913	0.008734
+1	 14.51	72842	0.302552	0.009847
+1	 14.41	97857	0.106061	0.010359
+#
+# Measurement 2, qz = 0.37, voltage vector prefactor = 25
+2	 14.61	78264	0.226157	0.009964
+2	 14.22	80330	-0.131159	0.009838
+2	 14.48	85362	0.112306	0.010498
+2	 14.35	93486	0.003339	0.010080
+#
+# Measurement 3, qz = 0.37, voltage vector prefactor = -32
+3	 14.22	85540	-0.222595	0.010313
+3	 14.61	83118	0.400641	0.010990
+3	 14.35	83677	-0.002532	0.010553
+#
+# Measurement 4, qz = 0.46, voltage vector prefactor = 35
+4	 14.61	89601	0.363061	0.010867
+4	 14.22	83706	-0.160708	0.011030
+4	 14.35	127255	0.025274	0.007739
+#
+# Measurement 5, qz = 0.34, voltage vector prefactor = 25
+5	 14.61	81922	0.259954	0.012201
+5	 14.22	76131	-0.153147	0.010888
+5	 14.35	78708	-0.028870	0.011656
+#
+# Measurement 6, qz = 0.60, voltage vector prefactor = 60
+6	 14.61	67908	0.719194	0.012537
+6	 14.22	67241	-0.186304	0.011449
+6	 14.40	70694	0.244049	0.011820
+#
+# Measurement 7, qz = 0.71, voltage vector prefactor = 60
+7	 14.61	80345	0.569151	0.011520
+7	 14.22	131860	-0.062613	0.009756
+7	 14.40	91363	0.235448	0.009492
+# End of file

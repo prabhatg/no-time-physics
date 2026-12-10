@@ -1,0 +1,103 @@
+{
+  "commit": "a8caf7b0e4b9b562fb8d652c3f0774e021faa3c4",
+  "tree": "6426df7b2e9810912c41a23d8310b1359e08b5c6",
+  "portfolio": {
+    "unique_lane_ids": 24,
+    "categories": {
+      "executed simulation": 17,
+      "retrospective measurement comparison": 6,
+      "acquisition-ready proposal": 1
+    },
+    "verified_original_hashes": 24,
+    "unique_canonical_ids": 23
+  },
+  "manifest_rows": {
+    "LAW-0023": "G643",
+    "LAW-0024": "T585"
+  },
+  "released_study": {
+    "batch": "B223",
+    "owner": "Agent A",
+    "lane_id": "LAW-0024",
+    "canonical_id": "T585",
+    "kind": "executed simulation",
+    "issue": "https://github.com/prabhatg/no-time-physics/issues/39",
+    "public_forecast": "d934444874304c4f1a3262ed95c02ad3d78be80f",
+    "scoped_freeze": "7093e588f15fff05756c5e814a28b2ecf9f26b0f",
+    "scoped_score": "680bc1c688707f377d5bfe80f5bcf6ba3e2f3196",
+    "archive": "campaign/agent-a/archives/LAW-0024.zip",
+    "archive_sha256": "9134c04c8c824de315bd312a8b4fc7557089f6cc60d5a8c77f89b87c7818497b",
+    "clean_replay": "campaign/agent-a/studies/LAW-0024/replay.log",
+    "peer_review": "Independent Agent B replay pending"
+  },
+  "original_zip_bytes": 258162,
+  "archive_members": 31,
+  "verified_source_checksums": 30,
+  "scoped_freeze_precedes_score": true,
+  "replay_output": [
+    "PASS commitment to seed, salt and route mixture",
+    "PASS calibrate.json",
+    "PASS calibrate-provenance.json",
+    "PASS calibrate-issued.tsv.gz",
+    "PASS measurement.json",
+    "PASS held-provenance.json",
+    "PASS held-issued.tsv.gz",
+    "PASS calibration-reveal-audit.json",
+    "PASS held-audit.json",
+    "PASS wall-ledger.json",
+    "PASS forecast.json",
+    "PASS score.json",
+    "PASS figure.svg"
+  ],
+  "local_links": {
+    "README.md": 271,
+    "campaign/agent-a/B223-G643-handoff.md": 0,
+    "campaign/agent-a/checkpoints/B223-G643-main-beads/README.md": 0,
+    "campaign/agent-a/checkpoints/B223-G643-main-beads/STATUS.md": 0,
+    "campaign/agent-a/studies/LAW-0024/result.md": 8,
+    "campaign/releases/B223-download.md": 6,
+    "docs/B223-T585.md": 8,
+    "docs/B223.md": 6,
+    "docs/evidence.md": 119,
+    "docs/evidence_B223-T585.md": 119,
+    "docs/evidence_B223-partial.md": 116,
+    "docs/theory-after-B223-T585.md": 7,
+    "docs/theory-after-B223.md": 5,
+    "experiments/T585/README.md": 6,
+    "experiments/T585/result.md": 5
+  },
+  "broken_links": [],
+  "local_link_count": 676,
+  "status": "PASS",
+  "historical_comparison": {
+    "previous_commit": "d3daa97540157ad096e60e1056b5c2b9d868c90a",
+    "checked_immutable_release_files": 541,
+    "differences": []
+  },
+  "independent_raw_ledger_check": {
+    "issued_held": 420000,
+    "missed_held": 8839,
+    "all_51_observations_max_abs_disagreement": 1.1102230246251565e-16,
+    "model_chi2": {
+      "recurrent": {
+        "primary": 0.7333993623497767,
+        "complete": 54.7661752561911
+      },
+      "gaussian": {
+        "primary": 931.3633428985426,
+        "complete": 2791.029551462394
+      },
+      "conditional_gaussian": {
+        "primary": 1072.6452547897281,
+        "complete": 2922.6598175034005
+      }
+    },
+    "mixed_signed_fundamental": -0.03955,
+    "mixed_signed_harmonic": 0.84575
+  },
+  "pinned_public_pair": {
+    "bytes": 313513,
+    "sha256": "3ea938cb867753d406891b6b4c8c08810424bebf972cd4846544e4984b400790",
+    "both_inner_originals_equal_public": true
+  }
+}

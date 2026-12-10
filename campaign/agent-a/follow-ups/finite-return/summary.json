@@ -1,0 +1,114 @@
+[
+  {
+    "u": 3,
+    "in_window": 256,
+    "no_marker": 0,
+    "stationary_triggers": 0,
+    "times": [
+      340.0,
+      346.0,
+      351.0
+    ],
+    "marker_pass": true,
+    "tests": [
+      {
+        "world": "contact",
+        "budget": 65536,
+        "hits": 12,
+        "undefined": 0,
+        "gate": true
+      },
+      {
+        "world": "contact",
+        "budget": 8388608,
+        "hits": 256,
+        "undefined": 0,
+        "gate": true
+      },
+      {
+        "world": "equal",
+        "budget": 65536,
+        "hits": 2,
+        "undefined": 0,
+        "gate": true
+      },
+      {
+        "world": "equal",
+        "budget": 8388608,
+        "hits": 0,
+        "undefined": 0,
+        "gate": true
+      },
+      {
+        "world": "reader",
+        "budget": 65536,
+        "hits": 6,
+        "undefined": 0,
+        "gate": null
+      },
+      {
+        "world": "reader",
+        "budget": 8388608,
+        "hits": 256,
+        "undefined": 0,
+        "gate": true
+      }
+    ]
+  },
+  {
+    "u": 6,
+    "in_window": 256,
+    "no_marker": 0,
+    "stationary_triggers": 0,
+    "times": [
+      350.0,
+      355.0,
+      358.0
+    ],
+    "marker_pass": true,
+    "tests": [
+      {
+        "world": "contact",
+        "budget": 65536,
+        "hits": 30,
+        "undefined": 0,
+        "gate": true
+      },
+      {
+        "world": "contact",
+        "budget": 8388608,
+        "hits": 256,
+        "undefined": 0,
+        "gate": true
+      },
+      {
+        "world": "equal",
+        "budget": 65536,
+        "hits": 6,
+        "undefined": 0,
+        "gate": true
+      },
+      {
+        "world": "equal",
+        "budget": 8388608,
+        "hits": 4,
+        "undefined": 0,
+        "gate": true
+      },
+      {
+        "world": "reader",
+        "budget": 65536,
+        "hits": 16,
+        "undefined": 0,
+        "gate": null
+      },
+      {
+        "world": "reader",
+        "budget": 8388608,
+        "hits": 256,
+        "undefined": 0,
+        "gate": true
+      }
+    ]
+  }
+]

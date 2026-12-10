@@ -1,0 +1,19 @@
+{
+  "owner": "Agent A, LAW-0021",
+  "public_freeze": "a37b985f8af395d3504ddcc96ac9f5bca0a01202",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "checks": {
+    "clean_rerun": "issued.npz and held.json byte-for-byte identical",
+    "issued": 15000000,
+    "incomplete": 375550,
+    "verified_three_cell_tables": 30
+  },
+  "sha256": {
+    "held.json": "626480acc01c0e7107b04be81621e894a0c2a2944630156a7e600635315e74bb",
+    "issued.npz": "6cce3a3d326d6832a06275e98756f45190d31fbf77185f01e440ed4c1a508a9e",
+    "held-seed.hex": "3ffacebcff20a6efd388aed57dd9a058fb37108f9700a4b02174aa14c14feef8",
+    "audit.log": "10fbdf0a7e5d5c2cfffcb8b0c87a5641342dff41bfffcc4a87fc8815df2d3511"
+  },
+  "seed_commitment_sha256": "8f1d0c387fd589373a5ff3c1f9343bbdf6edb88efa5bba660f4c38169f9b705f"
+}

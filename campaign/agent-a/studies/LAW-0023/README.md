@@ -1,0 +1,5 @@
+# LAW-0023 reconstruction
+
+Use Python 3 with NumPy, SciPy and Matplotlib. Run `python replay.py` inside the extracted directory to verify the forecast, target score and original scientific figure. To repeat both independent PDF extractions first obtain https://arxiv.org/pdf/2510.04963v1 and run `python replay.py --target-pdf /absolute/path/to/target.pdf`. This also requires PyMuPDF and the Poppler pdftotext executable. The extractor verifies the source's SHA-256 before reading its four tables. calibration.json gives all numerical calibration inputs and primary document hashes. check_external.py is the independent calibration-only central and extrema calculation; its JSON output is external-range.json. The original data collection, trigger, fit, and production-tag procedures were performed by LHCb. No primary event samples are included.
+
+The scoped freeze is 5c793b07878d47a2bba877ea2291e2a19c4da7f1. Validate individual source files using `sha256sum -c SHA256SUMS`. Restore scoped history with `git clone history.bundle recovered`.

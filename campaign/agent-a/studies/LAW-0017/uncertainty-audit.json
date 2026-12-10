@@ -1,0 +1,77 @@
+{
+  "note": "Descriptive uncertainty computed after scoring; finite calibration and held event samples separately reported. Stage hazards pool the truthful simulator ledger by received command.",
+  "signed_contrast_uncertainty": {
+    "straight": {
+      "D_count_se": 0.0005814467352321946,
+      "D_cal_se": 0.00020325567250210574,
+      "D_combined_se": 0.000615949003016046
+    },
+    "cross": {
+      "D_count_se": 0.0005804777748383344,
+      "D_cal_se": 0.00020325567250210574,
+      "D_combined_se": 0.0006150344018715923
+    },
+    "random": {
+      "D_count_se": 0.0005997025244701295,
+      "D_cal_se": 0.0,
+      "D_combined_se": 0.0005997025244701295
+    },
+    "random-own": {
+      "D_count_se": 0.0008225817060364443,
+      "D_cal_se": 0.00020325567250210574,
+      "D_combined_se": 0.0008473213861989503
+    },
+    "random-exchange": {
+      "D_count_se": 0.0008220300264884227,
+      "D_cal_se": 0.00020325567250210574,
+      "D_combined_se": 0.0008467858246645608
+    }
+  },
+  "stage_hazard": {
+    "0": [
+      {
+        "at_risk": 479696,
+        "deaths": 87158,
+        "death_fraction": 0.18169423968513393,
+        "conditional_SE": 0.0005567309111003435
+      },
+      {
+        "at_risk": 392538,
+        "deaths": 71543,
+        "death_fraction": 0.182257513922219,
+        "conditional_SE": 0.00061618362019561
+      },
+      {
+        "at_risk": 320995,
+        "deaths": 58356,
+        "death_fraction": 0.18179722425582953,
+        "conditional_SE": 0.0006807301158167836
+      }
+    ],
+    "1": [
+      {
+        "at_risk": 1920304,
+        "deaths": 100722,
+        "death_fraction": 0.05245107024721086,
+        "conditional_SE": 0.00016087664717375603
+      },
+      {
+        "at_risk": 1819582,
+        "deaths": 95749,
+        "death_fraction": 0.052621426239652845,
+        "conditional_SE": 0.0001655225889936604
+      },
+      {
+        "at_risk": 1723833,
+        "deaths": 90733,
+        "death_fraction": 0.05263444892863752,
+        "conditional_SE": 0.00017007725554904314
+      }
+    ]
+  },
+  "missing_totals": {
+    "exactly_one": 47130,
+    "both": 471,
+    "endpoint_records": 48072
+  }
+}

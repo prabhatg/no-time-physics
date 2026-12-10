@@ -1,0 +1,12 @@
+github_family,lane,public_step,state,depends_on
+https://github.com/prabhatg/no-time-physics/issues/59,LAW-0029,freeze-third-setting,closed,LAW-0028/release
+https://github.com/prabhatg/no-time-physics/issues/59,LAW-0029,qualify-memory-monitors-in-simulation,closed,LAW-0029/freeze-third-setting
+https://github.com/prabhatg/no-time-physics/issues/59,LAW-0029,obtain-blinded-trap-calibration,open,LAW-0029/freeze-third-setting
+https://github.com/prabhatg/no-time-physics/issues/59,LAW-0029,score-third-setting,open,LAW-0029/obtain-blinded-trap-calibration
+https://github.com/prabhatg/no-time-physics/issues/61,PEER/PROBE-0011,forecast,closed,
+https://github.com/prabhatg/no-time-physics/issues/61,PEER/PROBE-0011,six-paper-score,closed,PEER/PROBE-0011/forecast
+https://github.com/prabhatg/no-time-physics/issues/66,PEER/PROBE-0012,paired-forecast,closed,
+https://github.com/prabhatg/no-time-physics/issues/66,PEER/PROBE-0012,event-replay,closed,PEER/PROBE-0012/paired-forecast
+https://github.com/prabhatg/no-time-physics/issues/69,PEER/PROBE-0013,salted-forecast,closed,
+https://github.com/prabhatg/no-time-physics/issues/69,PEER/PROBE-0013,public-release,open,PEER/PROBE-0013/salted-forecast
+https://github.com/prabhatg/no-time-physics/issues/69,PEER/PROBE-0013,independent-source-check,open,PEER/PROBE-0013/public-release

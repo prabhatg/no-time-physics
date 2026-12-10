@@ -1,0 +1,40 @@
+README.md: OK
+protocol.md: OK
+experiment.py: OK
+figure.py: OK
+formal.py: OK
+separability.py: OK
+enumeration.csv: OK
+paths.csv: OK
+solutions.csv: OK
+result.json: OK
+separability.json: OK
+selection.smt2: OK
+Exchange.lean: OK
+phase.svg: OK
+{'both': [17, 1], 'first': [289, 17], 'second': [289, 17], 'hop': [4913, 289], 'bare': [83521, 4913]} {'dark': 0.4538658202683487, 'work': 0.30257721351223266, 'bare_work': 4.440892098500626e-16} {'rest': [1, 2, 3], 'held': [4, 15, 16], 'joint_energy_error': 1.890380836129736e-15}
+{'test_bits': ['AB', 'AC', 'BB'], 'counts': [4913, 289, 289, 17, 289, 17, 17, 1], 'solutions': [[2, 3, 3, 4, 4]], 'nonlinear_AB_concurrence': 0.5264321628773555, 'additive_AB_concurrence': 9.714451465470073e-17}
+Lean (version 4.14.0, x86_64-unknown-linux-gnu, commit 410fab728470, Release)
+4.13.3.0
+sat
+unsat
+sat
+((a 1)
+ (b 3)
+ (l 4)
+ (r 4))
+
+README.md: OK
+protocol.md: OK
+experiment.py: OK
+figure.py: OK
+formal.py: OK
+separability.py: OK
+enumeration.csv: OK
+paths.csv: OK
+solutions.csv: OK
+result.json: OK
+separability.json: OK
+selection.smt2: OK
+Exchange.lean: OK
+phase.svg: OK

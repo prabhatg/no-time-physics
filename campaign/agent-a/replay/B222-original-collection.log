@@ -1,0 +1,40 @@
+PASS calibration.json
+PASS forecasts.json
+PASS contacts.json
+PASS raw.json
+PASS controls.json
+PASS score.json
+PASS figure.svg
+PASS T583 / LAW-0020 original bf7261e4d9e96c996fb2b36c8ad9748416cfa44b0caeec7348d1821fe57b5848, scoped forecast precedes score
+PASS 30 count triples reconstructed across 15000000 issues including 375550 misses.
+standards.json 35ca3aa1d40973270ba73819719c562b80fb2b2e882ee1f540703d3293c2a212 reproduced
+position-counts.npz d9ea82af5dda0de8649748bc7e508aa239d14db9f6bff22059f17e6770c7a47a reproduced
+frozen-forecast.json 04d8e1a80720452d985b7b89336c755df88c6ca463db38eba489c7dce8baf087 reproduced
+held.json 626480acc01c0e7107b04be81621e894a0c2a2944630156a7e600635315e74bb reproduced
+issued.npz 6cce3a3d326d6832a06275e98756f45190d31fbf77185f01e440ed4c1a508a9e reproduced
+score.json ffde278a71de621dd4ca24b70b2fe739f148aa3bf6f87e7e07c7b6ff9128e78c reproduced
+odd-phases.png b9a7722a61218d57e7f17af0b8464f0a359112037311d6f8ae2d28c4d6d43ac6 reproduced
+PASS T584 / LAW-0021 original 1a0e4109fd2ac8fab5425f48dca7e9e985f5c3eaf8c2abe1af3b84fef2dddb42, scoped forecast precedes score
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: will change to "main" in Git 3.0. To configure the initial branch name
+hint: to use in all of your new repositories, which will suppress this warning,
+hint: call:
+hint:
+hint: 	git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+hint:
+hint: Disable this message with "git config set advice.defaultBranchName false"
+protocol.md: OK
+predict.py: OK
+forecast.json: OK
+score.py: OK
+environment.txt: OK
+extract.py: OK
+audit_extraction.py: OK
+source-provenance.json: OK
+PASS: frozen predictions, released selection, score and figure
+PASS G642 / LAW-0022 original 5999f4a73e0e8a8f7f27bcefd1d5f1c11dd9c03de8707b5b7f57cc048380ef77, scoped forecast precedes score

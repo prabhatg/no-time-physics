@@ -1,0 +1,29 @@
+{
+  "candidate": "all populated RF harmonics from the forced Mathieu recurrence, one common allowed injection direction",
+  "candidate_independent_direction_sensitivity_khz": [-159.021, -3.630],
+  "candidate_primary_f7_minus_f5_khz": [-130.005, -32.757],
+  "candidate_reversal_f3_minus_f1_khz": [-0.264, 0.264],
+  "candidate_anchor_f5_khz": [14368.277, 14479.389],
+  "rival_fundamental_only_primary_khz": [0.0, 0.0],
+  "rival_fundamental_only_anchor_f5_khz": [14407.178, 14489.109],
+  "rival_two_harmonic_primary_khz": [-129.363, -32.715],
+  "observed_99_halfwidths_khz": {
+    "f7_minus_f5": 40.111,
+    "f3_minus_f1": 21.292,
+    "f5": 24.845
+  },
+  "decision_rule": {
+    "interval_level": 0.99,
+    "candidate_pass": "the observed 99% interval overlaps the frozen common-direction candidate band",
+    "rival_rejected": "the observed 99% interval does not contain zero",
+    "joint_claim": "primary and reversal decisions are both reported; the anchor is a calibration-transfer diagnostic",
+    "multiple_testing": "no multiplicity adjustment; only F7-F5 is the registered primary discriminator"
+  },
+  "units": "kHz",
+  "issued_denominator": "seven published cancellation-frequency determinations; no rows may be dropped",
+  "missing_record_policy": "a missing or unparsable row makes the registered score INVALID",
+  "source_sha256": "771244b3ea98819588149f3ba559158e07f8afac9fd1c398041a15fe267ffec7",
+  "source_doi": "10.5281/zenodo.15793152",
+  "law_id": "LAW-0028",
+  "status": "prospective freeze before target extraction"
+}

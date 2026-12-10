@@ -1,0 +1,553 @@
+{
+  "forecast_commit": "896143f6fbfee6456243b44df4ae40dfd75ae01a",
+  "issued_ledger": {
+    "total_issued": 330000,
+    "primary_joint_counts": {
+      "early_early": 31847,
+      "early_late": 32423,
+      "early_missing": 1945,
+      "late_early": 294,
+      "late_late": 29423,
+      "late_missing": 966,
+      "missing_early": 1016,
+      "missing_late": 1999,
+      "missing_missing": 87
+    },
+    "primary_spin_missing_by_cell": {
+      "early_early": 630,
+      "early_late": 676,
+      "early_missing": 40,
+      "late_early": 2,
+      "late_late": 593,
+      "late_missing": 21,
+      "missing_early": 15,
+      "missing_late": 46,
+      "missing_missing": 3
+    },
+    "primary_ruler": {
+      "above": 0,
+      "below": 0,
+      "in_gate": 99624,
+      "issued": 100000,
+      "mean_m": 2.951854041470893,
+      "missing": 376,
+      "sample_sd_m": 0.001556118833061472
+    },
+    "spin_controls": {
+      "coil_off_x": {
+        "issued": 30000,
+        "minus": 1703,
+        "missing": 665,
+        "plus": 27632
+      },
+      "coil_off_y": {
+        "issued": 30000,
+        "minus": 14649,
+        "missing": 614,
+        "plus": 14737
+      },
+      "fundamental_y": {
+        "issued": 30000,
+        "minus": 14830,
+        "missing": 620,
+        "plus": 14550
+      },
+      "second_harmonic_x": {
+        "issued": 30000,
+        "minus": 2465,
+        "missing": 575,
+        "plus": 26960
+      },
+      "second_harmonic_y": {
+        "issued": 30000,
+        "minus": 14662,
+        "missing": 589,
+        "plus": 14749
+      }
+    },
+    "separate_reset_joint_counts": {
+      "early_early": 12624,
+      "early_late": 12823,
+      "early_missing": 842,
+      "late_early": 126,
+      "late_late": 12048,
+      "late_missing": 352,
+      "missing_early": 343,
+      "missing_late": 803,
+      "missing_missing": 39
+    },
+    "ruler_control": {
+      "above": 0,
+      "below": 0,
+      "in_gate": 39847,
+      "issued": 40000,
+      "mean_m": 2.9518589210489576,
+      "missing": 153,
+      "sample_sd_m": 0.0015514161617133351
+    },
+    "joint_code_bits": 196102,
+    "separate_code_bits": 86635
+  },
+  "observations": {
+    "p_early_early": 0.31847,
+    "p_early_late": 0.32423,
+    "p_early_missing": 0.01945,
+    "p_late_early": 0.00294,
+    "p_late_late": 0.29423,
+    "p_late_missing": 0.00966,
+    "p_missing_early": 0.01016,
+    "p_missing_late": 0.01999,
+    "spin_early_early": -0.03883,
+    "spin_early_late": -0.05143,
+    "spin_late_early": -0.00024,
+    "spin_late_late": -0.02226,
+    "heat_kBT_per_issue": 1.3601959079400716
+  },
+  "heat_given_actual_codelength": {
+    "joint": {
+      "conditioned_on_exact_bits": 196102,
+      "predicted_kBT_per_issue": 1.3617195190511917,
+      "observed_minus_predicted_kBT_per_issue": -0.0015236111111200934,
+      "sd": 0.002630397661325383,
+      "z": -0.5792322330276057
+    },
+    "separate": {
+      "conditioned_on_exact_bits": 86635,
+      "predicted_kBT_per_issue": 1.5039694971621909,
+      "observed_minus_predicted_kBT_per_issue": 0.00015264499649569885,
+      "sd": 0.002658206682058251,
+      "z": 0.05742405115673915
+    }
+  },
+  "model_scores": {
+    "q0": {
+      "primary_Q": 12.770392943993457,
+      "primary_threshold": 27.68824961045705,
+      "primary_in_region": true,
+      "Q_records": 9.103903416926999,
+      "Q_spin_given_records": 3.3337062613250006,
+      "signed_z_heat_given_records_and_spin": -0.5768736999911308,
+      "signed_z_heat_given_records": -0.5768736993917047,
+      "control_abs_z_threshold": 3.2607674884205213,
+      "controls": {
+        "coil_off_x": {
+          "observed": 0.8643,
+          "z": -0.6466830988861882,
+          "in_band": true
+        },
+        "coil_off_y": {
+          "observed": 0.0029333333333333334,
+          "z": 0.4673364543985795,
+          "in_band": true
+        },
+        "fundamental_y": {
+          "observed": -0.009333333333333334,
+          "z": -1.630100538039563,
+          "in_band": true
+        },
+        "second_harmonic_x": {
+          "observed": 0.8165,
+          "z": 0.7231289873935292,
+          "in_band": true
+        },
+        "second_harmonic_y": {
+          "observed": 0.0029,
+          "z": 0.4667646386978979,
+          "in_band": true
+        },
+        "separate_heat": {
+          "observed": 1.5041221421586866,
+          "z": -0.1684663770105693,
+          "in_band": true
+        },
+        "ruler_mean": {
+          "observed": 2.9518589210489576,
+          "z": 0.05006102029597616,
+          "in_band": true
+        },
+        "ruler_missing": {
+          "observed": 0.003825,
+          "z": -0.29597316490406556,
+          "in_band": true
+        },
+        "spin_missing": {
+          "observed": 0.02026,
+          "z": -0.779627975209965,
+          "in_band": true
+        }
+      },
+      "controls_in_bands": true
+    },
+    "q10": {
+      "primary_Q": 10.63205248333631,
+      "primary_threshold": 27.68824961045705,
+      "primary_in_region": true,
+      "Q_records": 9.103903413574258,
+      "Q_spin_given_records": 1.1953658021087257,
+      "signed_z_heat_given_records_and_spin": -0.5768737016482235,
+      "signed_z_heat_given_records": -0.5768737016003432,
+      "control_abs_z_threshold": 3.2607674884205213,
+      "controls": {
+        "coil_off_x": {
+          "observed": 0.8643,
+          "z": -0.6466830988861882,
+          "in_band": true
+        },
+        "coil_off_y": {
+          "observed": 0.0029333333333333334,
+          "z": 0.4673364543985795,
+          "in_band": true
+        },
+        "fundamental_y": {
+          "observed": -0.009333333333333334,
+          "z": -1.630307857394647,
+          "in_band": true
+        },
+        "second_harmonic_x": {
+          "observed": 0.8165,
+          "z": 0.44667226089210077,
+          "in_band": true
+        },
+        "second_harmonic_y": {
+          "observed": 0.0029,
+          "z": 0.4666736372822217,
+          "in_band": true
+        },
+        "separate_heat": {
+          "observed": 1.5041221421586866,
+          "z": -0.16846637702246597,
+          "in_band": true
+        },
+        "ruler_mean": {
+          "observed": 2.9518589210489576,
+          "z": 0.05006101929904477,
+          "in_band": true
+        },
+        "ruler_missing": {
+          "observed": 0.003825,
+          "z": -0.29597316490406556,
+          "in_band": true
+        },
+        "spin_missing": {
+          "observed": 0.02026,
+          "z": -0.779627975209965,
+          "in_band": true
+        }
+      },
+      "controls_in_bands": true
+    },
+    "q20": {
+      "primary_Q": 11.681280606377197,
+      "primary_threshold": 27.68824961045705,
+      "primary_in_region": true,
+      "Q_records": 9.103903407997533,
+      "Q_spin_given_records": 2.2445939298236763,
+      "signed_z_heat_given_records_and_spin": -0.5768737024306008,
+      "signed_z_heat_given_records": -0.5768737025041626,
+      "control_abs_z_threshold": 3.2607674884205213,
+      "controls": {
+        "coil_off_x": {
+          "observed": 0.8643,
+          "z": -0.6466830988861882,
+          "in_band": true
+        },
+        "coil_off_y": {
+          "observed": 0.0029333333333333334,
+          "z": 0.4673364543985795,
+          "in_band": true
+        },
+        "fundamental_y": {
+          "observed": -0.009333333333333334,
+          "z": -1.6305089950757465,
+          "in_band": true
+        },
+        "second_harmonic_x": {
+          "observed": 0.8165,
+          "z": 0.16915752840755513,
+          "in_band": true
+        },
+        "second_harmonic_y": {
+          "observed": 0.0029,
+          "z": 0.4665825743892099,
+          "in_band": true
+        },
+        "separate_heat": {
+          "observed": 1.5041221421586866,
+          "z": -0.16846637699519657,
+          "in_band": true
+        },
+        "ruler_mean": {
+          "observed": 2.9518589210489576,
+          "z": 0.05006101963622435,
+          "in_band": true
+        },
+        "ruler_missing": {
+          "observed": 0.003825,
+          "z": -0.29597316490406556,
+          "in_band": true
+        },
+        "spin_missing": {
+          "observed": 0.02026,
+          "z": -0.779627975209965,
+          "in_band": true
+        }
+      },
+      "controls_in_bands": true
+    },
+    "q35": {
+      "primary_Q": 19.172445305804224,
+      "primary_threshold": 27.68824961045705,
+      "primary_in_region": true,
+      "Q_records": 9.103903409451407,
+      "Q_spin_given_records": 9.735758629291881,
+      "signed_z_heat_given_records_and_spin": -0.576873701134776,
+      "signed_z_heat_given_records": -0.5768737019431278,
+      "control_abs_z_threshold": 3.2607674884205213,
+      "controls": {
+        "coil_off_x": {
+          "observed": 0.8643,
+          "z": -0.6466830988861882,
+          "in_band": true
+        },
+        "coil_off_y": {
+          "observed": 0.0029333333333333334,
+          "z": 0.4673364543985795,
+          "in_band": true
+        },
+        "fundamental_y": {
+          "observed": -0.009333333333333334,
+          "z": -1.6307990959129663,
+          "in_band": true
+        },
+        "second_harmonic_x": {
+          "observed": 0.8165,
+          "z": -0.24909873486166034,
+          "in_band": true
+        },
+        "second_harmonic_y": {
+          "observed": 0.0029,
+          "z": 0.4664458651066155,
+          "in_band": true
+        },
+        "separate_heat": {
+          "observed": 1.5041221421586866,
+          "z": -0.16846637700868564,
+          "in_band": true
+        },
+        "ruler_mean": {
+          "observed": 2.9518589210489576,
+          "z": 0.050061019953370686,
+          "in_band": true
+        },
+        "ruler_missing": {
+          "observed": 0.003825,
+          "z": -0.29597316490406556,
+          "in_band": true
+        },
+        "spin_missing": {
+          "observed": 0.02026,
+          "z": -0.779627975209965,
+          "in_band": true
+        }
+      },
+      "controls_in_bands": true
+    },
+    "q50": {
+      "primary_Q": 33.683581036975,
+      "primary_threshold": 27.68824961045705,
+      "primary_in_region": false,
+      "Q_records": 9.103903409315993,
+      "Q_spin_given_records": 24.246894362127364,
+      "signed_z_heat_given_records_and_spin": -0.576873699809271,
+      "signed_z_heat_given_records": -0.5768737015619132,
+      "control_abs_z_threshold": 3.2607674884205213,
+      "controls": {
+        "coil_off_x": {
+          "observed": 0.8643,
+          "z": -0.6466830988861882,
+          "in_band": true
+        },
+        "coil_off_y": {
+          "observed": 0.0029333333333333334,
+          "z": 0.4673364543985795,
+          "in_band": true
+        },
+        "fundamental_y": {
+          "observed": -0.009333333333333334,
+          "z": -1.6310752500757717,
+          "in_band": true
+        },
+        "second_harmonic_x": {
+          "observed": 0.8165,
+          "z": -0.6697362156484582,
+          "in_band": true
+        },
+        "second_harmonic_y": {
+          "observed": 0.0029,
+          "z": 0.46630901834042954,
+          "in_band": true
+        },
+        "separate_heat": {
+          "observed": 1.5041221421586866,
+          "z": -0.16846637701524972,
+          "in_band": true
+        },
+        "ruler_mean": {
+          "observed": 2.9518589210489576,
+          "z": 0.05006101963622435,
+          "in_band": true
+        },
+        "ruler_missing": {
+          "observed": 0.003825,
+          "z": -0.29597316490406556,
+          "in_band": true
+        },
+        "spin_missing": {
+          "observed": 0.02026,
+          "z": -0.779627975209965,
+          "in_band": true
+        }
+      },
+      "controls_in_bands": true
+    },
+    "factorized": {
+      "primary_Q": 21245.53867478687,
+      "primary_threshold": 27.68824961045705,
+      "primary_in_region": false,
+      "Q_records": 21105.265286278103,
+      "Q_spin_given_records": 139.96453440871403,
+      "signed_z_heat_given_records_and_spin": -0.5557464350326052,
+      "signed_z_heat_given_records": -0.555746434509346,
+      "control_abs_z_threshold": 3.2607674884205213,
+      "controls": {
+        "coil_off_x": {
+          "observed": 0.8643,
+          "z": -0.6466830988861882,
+          "in_band": true
+        },
+        "coil_off_y": {
+          "observed": 0.0029333333333333334,
+          "z": 0.4673364543985795,
+          "in_band": true
+        },
+        "fundamental_y": {
+          "observed": -0.009333333333333334,
+          "z": -1.630100538039563,
+          "in_band": true
+        },
+        "second_harmonic_x": {
+          "observed": 0.8165,
+          "z": 0.7231289873935292,
+          "in_band": true
+        },
+        "second_harmonic_y": {
+          "observed": 0.0029,
+          "z": 0.4667646386978979,
+          "in_band": true
+        },
+        "separate_heat": {
+          "observed": 1.5041221421586866,
+          "z": -0.16307111610544883,
+          "in_band": true
+        },
+        "ruler_mean": {
+          "observed": 2.9518589210489576,
+          "z": 0.05006102029597616,
+          "in_band": true
+        },
+        "ruler_missing": {
+          "observed": 0.003825,
+          "z": -0.29597316490406556,
+          "in_band": true
+        },
+        "spin_missing": {
+          "observed": 0.02026,
+          "z": -0.779627975209965,
+          "in_band": true
+        }
+      },
+      "controls_in_bands": true
+    },
+    "last_record": {
+      "primary_Q": 121.44263534736794,
+      "primary_threshold": 27.68824961045705,
+      "primary_in_region": false,
+      "Q_records": 9.103903416926986,
+      "Q_spin_given_records": 112.00594866484109,
+      "signed_z_heat_given_records_and_spin": -0.5768736998683989,
+      "signed_z_heat_given_records": -0.5768736993729054,
+      "control_abs_z_threshold": 3.2607674884205213,
+      "controls": {
+        "coil_off_x": {
+          "observed": 0.8643,
+          "z": -0.6466830988861882,
+          "in_band": true
+        },
+        "coil_off_y": {
+          "observed": 0.0029333333333333334,
+          "z": 0.4673364543985795,
+          "in_band": true
+        },
+        "fundamental_y": {
+          "observed": -0.009333333333333334,
+          "z": -1.630100538039563,
+          "in_band": true
+        },
+        "second_harmonic_x": {
+          "observed": 0.8165,
+          "z": 0.7231289873935292,
+          "in_band": true
+        },
+        "second_harmonic_y": {
+          "observed": 0.0029,
+          "z": 0.4667646386978979,
+          "in_band": true
+        },
+        "separate_heat": {
+          "observed": 1.5041221421586866,
+          "z": -0.1684663770105693,
+          "in_band": true
+        },
+        "ruler_mean": {
+          "observed": 2.9518589210489576,
+          "z": 0.05006102029597616,
+          "in_band": true
+        },
+        "ruler_missing": {
+          "observed": 0.003825,
+          "z": -0.29597316490406556,
+          "in_band": true
+        },
+        "spin_missing": {
+          "observed": 0.02026,
+          "z": -0.779627975209965,
+          "in_band": true
+        }
+      },
+      "controls_in_bands": true
+    }
+  },
+  "primary_survivors": [
+    "q0",
+    "q10",
+    "q20",
+    "q35"
+  ],
+  "survivors_with_passing_controls": [
+    "q0",
+    "q10",
+    "q20",
+    "q35"
+  ],
+  "canonical_seed_material_sha256": "c093e125f841766ebe0b8b9151eca2e63f14d35bb921d348ff5241a7cf7fce86",
+  "verified_hashes": {
+    "instrument_sha256": "b50f4daa18a879f331c65cf423612672f6aa25ad2fe6afc53291c754ce8f93d7",
+    "codes_sha256": "0233f4a72dd90d228f4a8c4dd1575ffbdd127ec90dbf793dddf1b01fe530ed94",
+    "code_tables_sha256": "e0fed9fd01c84d4ef86a9a9840e777900240e273237dfffd99bdb7a723d13168",
+    "config_sha256": "d70c3ac926ecdd749719f24cb8a6507ca5c203ef76f24efd70b90cb58b8b4ca5",
+    "counts_sha256": "3dd321751a32d1af6db1faad53346d844f8e971e546ba26015e374c42ab97f0d",
+    "events_uncompressed_sha256": "0f4e3f3c2e3e42a444184e590fb360f1e03b77170958547aa678df754bfdeb2a",
+    "seeds_sha256": "1779b8b6a29983a43029595d115decdcfbfd1364d47afd5126dc047b01ee8883",
+    "forecast_sha256": "870371fe8e526c1671a70f2d1750680d847dba89a481ed6c27ebe15ff1b611df"
+  }
+}

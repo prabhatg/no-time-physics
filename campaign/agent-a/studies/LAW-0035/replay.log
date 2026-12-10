@@ -1,0 +1,30 @@
+README.md: OK
+protocol.md: OK
+audit.py: OK
+bounds.py: OK
+figure.py: OK
+packet.py: OK
+Partitions.lean: OK
+bounds.smt2: OK
+result.json: OK
+links.csv: OK
+totals-1-15.csv: OK
+total-16.csv: OK
+error.svg: OK
+{'linear': 0, 'square': 62542, 'reflected': 58880, 'winding': 0} {'linear': [0, 0, 0], 'square': [8, 15, 15], 'reflected': [0, 3, 4], 'winding': [0, 0, 0]} [0.9914865498419504, 0.4957432749209758, 0.18374951781657073, 0.4978670881475173]
+All 65,535 rows, four phase laws, and last-packet recurrence verified.
+Lean (version 4.14.0, x86_64-unknown-linux-gnu, commit 410fab728470, Release)
+4.13.3.0 ['unsat', 'unsat', 'unsat', 'sat', 'sat', 'unsat', 'sat', 'sat', 'unsat']
+README.md: OK
+protocol.md: OK
+audit.py: OK
+bounds.py: OK
+figure.py: OK
+packet.py: OK
+Partitions.lean: OK
+bounds.smt2: OK
+result.json: OK
+links.csv: OK
+totals-1-15.csv: OK
+total-16.csv: OK
+error.svg: OK

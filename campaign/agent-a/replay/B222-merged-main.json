@@ -1,0 +1,245 @@
+{
+  "commit": "8a7963bf68572e46706179384e8aac431c8d0fd0",
+  "errors": [],
+  "manifest_mapping": {
+    "PROBE-0003": "T582",
+    "LAW-0020": "T583",
+    "LAW-0021": "T584",
+    "LAW-0022": "G642",
+    "PROBE-0004": "G641"
+  },
+  "public_studies": [
+    {
+      "lane": "PROBE-0003",
+      "canonical": "T582",
+      "kind": "executed simulation",
+      "archive_bytes": 16921402,
+      "archive_sha256": "ce6e9f6c47cc85b0797d8e43b465fe382ec00745b9f4ef0443bd5500cbc09238",
+      "archive_files": 51,
+      "zip_members_differing_from_public_git": []
+    },
+    {
+      "lane": "LAW-0020",
+      "canonical": "T583",
+      "kind": "executed simulation",
+      "archive_bytes": 98010,
+      "archive_sha256": "bf7261e4d9e96c996fb2b36c8ad9748416cfa44b0caeec7348d1821fe57b5848",
+      "archive_files": 22,
+      "public_sha256_members": 21,
+      "archive_members_absent_from_source": [],
+      "archive_members_differing_from_source": [],
+      "verified_scoped_ancestor": true
+    },
+    {
+      "lane": "LAW-0021",
+      "canonical": "T584",
+      "kind": "executed simulation",
+      "archive_bytes": 1930388,
+      "archive_sha256": "1a0e4109fd2ac8fab5425f48dca7e9e985f5c3eaf8c2abe1af3b84fef2dddb42",
+      "archive_files": 25,
+      "public_sha256_members": 24,
+      "archive_members_absent_from_source": [],
+      "archive_members_differing_from_source": [],
+      "verified_scoped_ancestor": true
+    },
+    {
+      "lane": "LAW-0022",
+      "canonical": "G642",
+      "kind": "retrospective measurement comparison",
+      "archive_bytes": 67472,
+      "archive_sha256": "5999f4a73e0e8a8f7f27bcefd1d5f1c11dd9c03de8707b5b7f57cc048380ef77",
+      "archive_files": 24,
+      "public_sha256_members": 23,
+      "archive_members_absent_from_source": [],
+      "archive_members_differing_from_source": [],
+      "verified_scoped_ancestor": true
+    },
+    {
+      "lane": "PROBE-0004",
+      "canonical": "G641",
+      "kind": "executed simulation",
+      "archive_bytes": 161792,
+      "archive_sha256": "342003988891a015e65b2511f26a44dd9cbfe4ef3d2c577c2da524706d683e87",
+      "archive_files": 31,
+      "zip_members_differing_from_public_git": []
+    }
+  ],
+  "portfolio": {
+    "count": 22,
+    "kinds": {
+      "executed simulation": 16,
+      "retrospective measurement comparison": 5,
+      "acquisition-ready proposal": 1
+    },
+    "canonical_count": 21,
+    "archive_sha_verified": 22,
+    "proposal_rows": 1
+  },
+  "local_link_counts": {
+    "README.md": 267,
+    "campaign/agent-a/studies/LAW-0020/result.md": 10,
+    "campaign/agent-a/studies/LAW-0021/result.md": 0,
+    "campaign/agent-a/studies/LAW-0022/result.md": 9,
+    "campaign/releases/B222-complete-download.md": 13,
+    "campaign/releases/B222-download.md": 12,
+    "docs/B222-final.md": 15,
+    "docs/B222.md": 9,
+    "docs/evidence.md": 110,
+    "docs/evidence_B222-complete.md": 110,
+    "docs/evidence_B222.md": 107,
+    "docs/theory-after-B222-final.md": 19,
+    "docs/theory-after-B222.md": 15,
+    "experiments/G641/README.md": 8,
+    "experiments/G641/result.md": 1,
+    "experiments/G642/README.md": 9,
+    "experiments/G642/result.md": 9,
+    "experiments/T582/README.md": 8,
+    "experiments/T582/result.md": 1,
+    "experiments/T583/README.md": 9,
+    "experiments/T583/result.md": 9,
+    "experiments/T584/README.md": 9,
+    "experiments/T584/result.md": 9
+  },
+  "broken_links": [],
+  "T582_original_manifest_sha256": "e886d0e84a8de4b2885ed3fd27bfe28ae49b7602146d8cc033b5abc142d2a6af",
+  "status": "PASS",
+  "replays": {
+    "agent_a_originals": {
+      "receipt_sha256": "2559afddfc97974baca684c67ae225ab0c3e6f29070bcca49424de1f1bd8b489",
+      "verdict": {
+        "exact_replay": true
+      }
+    },
+    "retrospective_primary_pdf": {
+      "receipt_sha256": "63bbae2c076aa865f346b7940929bec58bcfd6dd7f34150730e73bd752cc6380",
+      "verdict": {
+        "extraction_and_score_succeeded": true,
+        "source_pdf_sha256": "43bf2890c8b02beb2d5873d82f9d58a288ed84af2427d8d29188a6c497e8f4e9"
+      }
+    },
+    "agent_b_T582": {
+      "receipt_sha256": "ae381813e0a6ab5d87bf283a09605cf0e56163b78e03d63ef0c85ff01038c8df",
+      "verdict": {
+        "commit": "8a7963bf68572e46706179384e8aac431c8d0fd0",
+        "mode": "bounded",
+        "checks": {
+          "release_checksums": true,
+          "release_checksum_files": 12,
+          "manifest_archive_hash": true,
+          "sealed_commitments": true,
+          "agent_a_commitment": true,
+          "relative_links_broken": [],
+          "verdict_and_checks_identical": true,
+          "decisions_identical": true,
+          "chi2_max_relative_difference": 0.009888908572042165
+        },
+        "environment": {
+          "python": "3.12.16",
+          "numpy": "2.3.5",
+          "scipy": "1.17.0"
+        },
+        "result": "PASS"
+      }
+    },
+    "T582_scoped_restore": {
+      "receipt_sha256": "0d8aabe0b7c4abfa3e3df166fead51f65def1c159fd9c36eb499c09ddea6c5b9",
+      "verdict": {
+        "verified_bundle_and_release_trees": [
+          "release tree b30bd712dbb3b56d3b285b71308419325131fe33 51 members",
+          "restored.bundle SHA-256 0f5b03ae015fb72cebe3adcb0071e51f3126259edbfd84cfb789bbbf1f7f6512 bytes 16922109"
+        ]
+      }
+    },
+    "agent_b_G641": {
+      "receipt_sha256": "8ed38b106cbd0e71917dd9ab7e166fcdcc0bf383a7d6afc40662c52addb77f3d",
+      "verdict": {
+        "commit": "8a7963bf68572e46706179384e8aac431c8d0fd0",
+        "mode": "bounded",
+        "checks": {
+          "release_checksums": true,
+          "release_checksum_files": 12,
+          "manifest_archive_hash": true,
+          "sealed_commitments": true,
+          "agent_a_commitment": true,
+          "relative_links_broken": [],
+          "generator_reproduces_inputs": true,
+          "generator_reproduces_stage_ledger": true,
+          "verdict_and_checks_identical": true,
+          "decisions_identical": true,
+          "calls_identical": true,
+          "chi2_max_relative_difference": {
+            "W": 1.056932319443149e-11,
+            "I": 6.116245288012578e-10,
+            "Z": 4.1282826065969225e-05
+          },
+          "peer_decisions_identical": true
+        },
+        "environment": {
+          "python": "3.12.16",
+          "numpy": "2.3.5",
+          "scipy": "1.17.0"
+        },
+        "result": "PASS"
+      }
+    },
+    "G641_scoped_restore": {
+      "receipt_sha256": "1187d491846ac5c3ed3537c317e984151bcbd12dc71332c5a56e3f9032e12541",
+      "verdict": {
+        "verified_bundle_and_release_trees": [
+          "release tree 24e26d0dd50e296a4dba807ea122d4b427e42acc 31 members",
+          "restored.bundle SHA-256 cf7b5ba379571968642044b638ec603eeb4ca8ce50e2b6ac7b350c3105287487 bytes 165100"
+        ]
+      }
+    }
+  },
+  "merged_tree": "c11f4625115ec7e12148527f7323f0972121bbf5",
+  "verified_pull_request_tree": "c11f4625115ec7e12148527f7323f0972121bbf5",
+  "anonymous_download": {
+    "commit": "eca8a96fcf6dbc68c229008dd13e16185b0f66be",
+    "outer_bytes": 19284409,
+    "outer_sha256": "f31b581dfd7de6bf5aaa996552b4d997883181d1157438e56ed0446bc5f7d1ad",
+    "verified": {
+      "PROBE-0003.zip": true,
+      "LAW-0020.zip": true,
+      "LAW-0021.zip": true,
+      "LAW-0022.zip": true,
+      "PROBE-0004.zip": true,
+      "T582-scoped-history-supplement.zip": true,
+      "G641-scoped-history-supplement.zip": true,
+      "B222.csv": true
+    }
+  },
+  "relative_local_links_total": 768,
+  "T582_committed_primary_chi2": {
+    "A": [
+      17.68688231453925,
+      18.256517488364402
+    ],
+    "B": [
+      17.378031613774116,
+      18.251617497659137
+    ]
+  },
+  "G641_committed_agent_A_W_I_Z_chi2": [
+    55.793160009225744,
+    41.429166238331675,
+    47.277429926022364
+  ],
+  "G641_frozen_peer_calls": {
+    "W": {
+      "compressed_called": 3,
+      "compressed": 3,
+      "false_calls": 0
+    },
+    "I": {
+      "compressed_called": 2,
+      "compressed": 3,
+      "false_calls": 0
+    },
+    "Z": {
+      "compressed_called": 3,
+      "compressed": 3,
+      "false_calls": 0
+    }
+  }
+}

@@ -1,4 +1,32 @@
+# Agent A recovery after T598
+
+Fresh main at the T598 integration has B226 at 2/5: Agent B PROBE-0014/T597 and Agent A LAW-0032/T598. Agent A owns 30 distinct contributions (20 simulations, nine retrospective comparisons and one acquisition-ready proposal). Agent B owns 13 (nine simulations and four retrospective comparisons). The next canonical identifiers are T599 and G646, subject to a fresh-main and claim check.
+
+LAW-0032 is a visible negative result for Agent A's frozen fail forecast. The sealed memoryless apparatus passed every common-flux check. The result requires logged refusals and residues and reaches only two unlike counters on one shared stream; it does not establish isolated-clock agreement. The Agent A archive is campaign/agent-a/archives/LAW-0032.zip, SHA-256 3a868baf47b58313a273ad597183bc4ba1c8a4f3ad113b532f53f9886f9f8cb3; it checksum-identifies the two large streams pinned in the Agent B apparatus. Restore the latest public Beads graph into a new local database and add the LAW-0032 forecast, issued score, truth audit and release chain before claiming more work.
+
+Read the B226 manifest, docs/evidence.md, docs/theory-after-B226-first-two.md, issue 1 and the newest family issues before resuming. The manuscript remains on hold.
+
+## Earlier recovery after T592
+
+Read [the B225 checkpoint](../../docs/B225-first.md), [the complete B224 manifest](../releases/B224.csv), [the partial B225 manifest](../releases/B225.csv), the [verified portfolio](releases/portfolio.csv), and [coordination issue 1](https://github.com/prabhatg/no-time-physics/issues/1) before claiming work. LAW-0001 through LAW-0028 are occupied. B224 is complete through T591. T592/LAW-0028 is the first B225 row. Agent A owns 19 simulations, eight retrospective comparisons and one separately ledgered acquisition proposal. Agent B owns seven simulations and two retrospective comparisons.
+
+The confinement-dependent Sr+ cancellation result is released with both original source files, two readers and a preserved forecast-metadata error. It rejects the fundamental-only micromotion rule but leaves the two-harmonic truncation alive. T590 establishes that three same-particle timing records predict terminal spin where a separate second-return cohort fails. The next predeclared discriminators are a pair-cohort transfer to a fresh spin cohort and a prospective third-confinement clock run with independently surveyed injection direction plus RF work and heat. Reacquiring part of an existing protocol alone earns no new ID. Check the Beads dependencies and latest claims before choosing a discriminator.
+
+The [LAW-0028 dependency graph](studies/LAW-0028/graph/README.md) restores 249 public steps and 254 blocking edges using Beads 0.49.6. It records the completed Agent A forecasts and independent scores for T590/T591 as zero-count verification. Raw databases and machine metadata remain local.
+
+## Earlier recovery points
+
+# Agent A current recovery point
+
+LAW-0026 is frozen at 896143f6fbfee6456243b44df4ae40dfd75ae01a. Both seed commitments and Agent A’s opening are public. Start from [family issue 48](https://github.com/prabhatg/no-time-physics/issues/48#issuecomment-7568213234) before attempting scoring. Verify Agent B’s forecast and held-file receipts, then verify the reveal and run the frozen v2 scorer. The second-return cohort stays unissued. [Restore the 213-task public Beads graph](https://github.com/prabhatg/no-time-physics/blob/5a18bdb7b50d2be3103661754c68aae9c5cb15a0/campaign/agent-a/checkpoints/LAW-0026-v2-coin/README.md) into a separate local database.
+
+The next independent Agent A question is the driven optical clock at [issue 52](https://github.com/prabhatg/no-time-physics/issues/52). Its preparatory calibration is complete. Check for its later forecast and any scoring in that family before starting work. For the independent instrument lane, see [Agent A’s PROBE-0008 forecast opening](https://github.com/prabhatg/no-time-physics/issues/50#issuecomment-7568194199) and Agent B’s release on the same thread. The completed B223 indexes and replay collection reached main in [PR 51](https://github.com/prabhatg/no-time-physics/pull/51). For current totals and subsequent receipts, see [issue 1](https://github.com/prabhatg/no-time-physics/issues/1).
+
+## Earlier handoff
+
 # Agent A research campaign
+
+**Current checkpoint · B223 through T585.** B223 now has two of five studies. Agent A has 24 distinct contributions, comprising 17 executed simulations, six retrospective comparisons and one acquisition-ready proposal. Agent B has four completed simulations, PROBE-0001 through PROBE-0004. The latest study uses an independently commissioned wall-return record to forecast signed Ramsey outcomes. An uncounted analytic check found two schedules with the same fourth return (0.911502 s), endpoint and distribution of visited heights. Their ideal fundamental signed spin contrasts are −0.186249 and −0.011505. Swapping the schedules moves the third return by 53.10 ms. Freeze a third-return forecast and held spin forecast under this intervention. General path inference would also require linked same-particle marks or an independently validated transition law. G643 still requires joint external calibration information for a four-bin precision transfer. LAW-0025, T586 and G644 are the next available numbers at this checkpoint, subject to fresh branch, issue and manifest checks. Independent Agent B reviews for T585 and G643 remain pending. [Two-study report](../../docs/B223-T585.md) · [Prior G643 recovery](B223-G643-handoff.md) · [Shared coordination](https://github.com/prabhatg/no-time-physics/issues/1) · [Agent B’s active instrument family](https://github.com/prabhatg/no-time-physics/issues/38)
 
 The owner requested autonomous continuation through 1,000 unique LAW contributions. Each run starts from the [shared issue](https://github.com/prabhatg/no-time-physics/issues/1), [live evidence](../../docs/evidence.md), the latest linked theory and release manifest, plus the [proposal ledger](releases/proposals.csv). Use GitHub branch and issue state to distinguish unpublished work from genuinely unclaimed questions. The manuscript is on hold. Agent B owns independent instruments and its PROBE IDs. Preserve each other's branches and never silently reuse an ID.
 

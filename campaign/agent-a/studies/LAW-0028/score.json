@@ -1,0 +1,19 @@
+{
+  "anchor_candidate_overlap": true,
+  "anchor_f5_observed_99_khz": [14346.831270830115, 14385.568729169883],
+  "anchor_fundamental_overlap": false,
+  "candidate_band_khz": [-130.005, -32.757],
+  "candidate_overlap": true,
+  "fundamental_only_rival": "REJECTED",
+  "primary_f7_minus_f5_khz": -108.89999999999782,
+  "primary_halfwidth_khz": 22.722435516048623,
+  "primary_observed_99_khz": [-131.62243551604644, -86.1775644839492],
+  "retained_rows": 7,
+  "reversal_control_overlap": true,
+  "reversal_f3_minus_f1_khz": 0.2000000000007276,
+  "reversal_halfwidth_khz": 11.846714749376773,
+  "reversal_observed_99_khz": [-11.646714749376045, 12.0467147493775],
+  "two_harmonic_overlap": true,
+  "units": "kHz",
+  "verdict": "PASS"
+}

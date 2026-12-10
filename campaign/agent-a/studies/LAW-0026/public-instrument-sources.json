@@ -1,0 +1,104 @@
+{
+  "instrument/README.md": {
+    "git_blob": "16601f83193b0ac6dfd8bf589137bb01746767a6",
+    "public_commit": "84623ad38c5e31bbe557cf7e297745e1fc365f7a",
+    "sha256": "17e08c75fb19fc253ca9cddb6c180341f8b016f4a94a51c9c443655810316503",
+    "source_path": "campaign/agent-b/instruments/LAW-0026-v2/README.md"
+  },
+  "instrument/codes.json": {
+    "git_blob": "4a388e50128d0037f4bcedd6dfbe445ce59fbe8f",
+    "public_commit": "84623ad38c5e31bbe557cf7e297745e1fc365f7a",
+    "sha256": "e0fed9fd01c84d4ef86a9a9840e777900240e273237dfffd99bdb7a723d13168",
+    "source_path": "campaign/agent-b/instruments/LAW-0026-v2/codes.json"
+  },
+  "instrument/codes.py": {
+    "git_blob": "8f39b092efbaf6311ff4e5a592c451a9a99768fd",
+    "public_commit": "84623ad38c5e31bbe557cf7e297745e1fc365f7a",
+    "sha256": "0233f4a72dd90d228f4a8c4dd1575ffbdd127ec90dbf793dddf1b01fe530ed94",
+    "source_path": "campaign/agent-b/instruments/LAW-0026-v2/codes.py"
+  },
+  "instrument/commissioning/commissioning-events.tsv.gz": {
+    "git_blob": "a802dffeb87f17c33063764fe94dd980364f3625",
+    "public_commit": "84623ad38c5e31bbe557cf7e297745e1fc365f7a",
+    "sha256": "14436c1d7be9fb5990d6f8d159e6c7208ad7374c733030e015b4e59845c950ad",
+    "source_path": "campaign/agent-b/instruments/LAW-0026-v2/commissioning/commissioning-events.tsv.gz"
+  },
+  "instrument/commissioning/commissioning-provenance.json": {
+    "git_blob": "d867e7793bade4ed2c630ec0d00b5a7328733011",
+    "public_commit": "84623ad38c5e31bbe557cf7e297745e1fc365f7a",
+    "sha256": "20a1e8f71b0d6fa7c4f458c0998ef31fc75d68ed53afc42e058fdaceb346e652",
+    "source_path": "campaign/agent-b/instruments/LAW-0026-v2/commissioning/commissioning-provenance.json"
+  },
+  "instrument/commissioning/commissioning.json": {
+    "git_blob": "3c81c4619e32f04cece13c989d1cd5a4528c61fd",
+    "public_commit": "84623ad38c5e31bbe557cf7e297745e1fc365f7a",
+    "sha256": "13562e48d6bcd9b247e176b2e406bdfcc59431df5a45b27b8597ce814c13f07a",
+    "source_path": "campaign/agent-b/instruments/LAW-0026-v2/commissioning/commissioning.json"
+  },
+  "instrument/commitment.json": {
+    "git_blob": "bf99419aa4a205dbd992dc2e4e4808b81cafec0e",
+    "public_commit": "84623ad38c5e31bbe557cf7e297745e1fc365f7a",
+    "sha256": "55c5c1140ef9ce422119533fe968627b625a195f42cc269068d8e8416c83ea80",
+    "source_path": "campaign/agent-b/instruments/LAW-0026-v2/commitment.json"
+  },
+  "instrument/forecast-agent-b/b-forecast-salt.txt": {
+    "git_blob": "2f755f1292bbeca51bbba391d560b506ce81347a",
+    "public_commit": "7925600ff59570b7431a3525021e858edd37817e",
+    "sha256": "ed58949fe713a7210d94d3d5612047b2dd376a591d3c74b37410be6e697a2f05",
+    "source_path": "campaign/agent-b/instruments/LAW-0026-v2/forecast-agent-b/b-forecast-salt.txt"
+  },
+  "instrument/forecast-agent-b/b-forecast.json": {
+    "git_blob": "b1495ec077c83298fc125b7b4941c9919c23303e",
+    "public_commit": "7925600ff59570b7431a3525021e858edd37817e",
+    "sha256": "ba81234bdab3832c87fd28de61d362a26aa11c6bae369702ac3131c5282b455a",
+    "source_path": "campaign/agent-b/instruments/LAW-0026-v2/forecast-agent-b/b-forecast.json"
+  },
+  "instrument/forecast-agent-b/b_forecast.py": {
+    "git_blob": "3b62259c20b796a63ade82369f7dcbd835193284",
+    "public_commit": "7925600ff59570b7431a3525021e858edd37817e",
+    "sha256": "49e7599dbb3f09b6bf22e2e7651b8467a81d810f0967b9852c3d4452feccbecb",
+    "source_path": "campaign/agent-b/instruments/LAW-0026-v2/forecast-agent-b/b_forecast.py"
+  },
+  "instrument/held/held-events.tsv.gz": {
+    "git_blob": "f0d642c346a253191152e4bf624715469d6f4f2e",
+    "public_commit": "7925600ff59570b7431a3525021e858edd37817e",
+    "sha256": "5878bd02846adf8b177ce3be83da77d800e338e268f5cdaf7378b01a99efcc56",
+    "source_path": "campaign/agent-b/instruments/LAW-0026-v2/held/held-events.tsv.gz"
+  },
+  "instrument/held/held-provenance.json": {
+    "git_blob": "a068188182d8809c9375c55746eddfde05f364d6",
+    "public_commit": "7925600ff59570b7431a3525021e858edd37817e",
+    "sha256": "e9c5380afcb0575cf05b54ffb8b293ca5b6f2d23b0d43e15f6c0252560723103",
+    "source_path": "campaign/agent-b/instruments/LAW-0026-v2/held/held-provenance.json"
+  },
+  "instrument/held/held.json": {
+    "git_blob": "6866fb983c70b0d93e6d61980593f51de3eb80c3",
+    "public_commit": "7925600ff59570b7431a3525021e858edd37817e",
+    "sha256": "3dd321751a32d1af6db1faad53346d844f8e971e546ba26015e374c42ab97f0d",
+    "source_path": "campaign/agent-b/instruments/LAW-0026-v2/held/held.json"
+  },
+  "instrument/instrument.py": {
+    "git_blob": "f4cc528e887e5854d51602f151ffbe2e685afe8c",
+    "public_commit": "84623ad38c5e31bbe557cf7e297745e1fc365f7a",
+    "sha256": "b50f4daa18a879f331c65cf423612672f6aa25ad2fe6afc53291c754ce8f93d7",
+    "source_path": "campaign/agent-b/instruments/LAW-0026-v2/instrument.py"
+  },
+  "instrument/reveal/SEEDS.json": {
+    "git_blob": "7420016b3b07ff454865d4d8e43ce9bb87908488",
+    "public_commit": "7925600ff59570b7431a3525021e858edd37817e",
+    "sha256": "1779b8b6a29983a43029595d115decdcfbfd1364d47afd5126dc047b01ee8883",
+    "source_path": "campaign/agent-b/instruments/LAW-0026-v2/reveal/SEEDS.json"
+  },
+  "instrument/reveal/config.json": {
+    "git_blob": "295b7c49b4fd18fcf1b0e5d19b4572121517e237",
+    "public_commit": "7925600ff59570b7431a3525021e858edd37817e",
+    "sha256": "d70c3ac926ecdd749719f24cb8a6507ca5c203ef76f24efd70b90cb58b8b4ca5",
+    "source_path": "campaign/agent-b/instruments/LAW-0026-v2/reveal/config.json"
+  },
+  "instrument/seed-commitment.json": {
+    "git_blob": "fce09afc92abca0be2b5b07251464cd4903d14da",
+    "public_commit": "84623ad38c5e31bbe557cf7e297745e1fc365f7a",
+    "sha256": "65edcb1277aefb0f01bfaefcff3bc2a66b80a6af8a374ff3130a8e74b913c093",
+    "source_path": "campaign/agent-b/instruments/LAW-0026-v2/seed-commitment.json"
+  }
+}
