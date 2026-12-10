@@ -1,0 +1,54 @@
+{
+ "synthetic": true,
+ "world": "one-speed",
+ "true_eps": 0.0,
+ "held_out": [
+  {
+   "id": "synthetic-coarse",
+   "shared_group": "LNGS",
+   "dt_ns": 10.43,
+   "stat_ns": 5.0,
+   "sys_ns": 9.0,
+   "baseline_m": 730000.0
+  },
+  {
+   "id": "synthetic-fine-1",
+   "shared_group": "LNGS",
+   "dt_ns": 3.13,
+   "stat_ns": 1.0,
+   "sys_ns": 3.0,
+   "baseline_m": 730000.0
+  },
+  {
+   "id": "synthetic-fine-2",
+   "shared_group": "LNGS",
+   "dt_ns": -1.57,
+   "stat_ns": 1.0,
+   "sys_ns": 3.0,
+   "baseline_m": 730000.0
+  },
+  {
+   "id": "synthetic-fine-3",
+   "shared_group": "LNGS",
+   "dt_ns": 3.15,
+   "stat_ns": 1.0,
+   "sys_ns": 3.0,
+   "baseline_m": 730000.0
+  },
+  {
+   "id": "synthetic-fine-4",
+   "shared_group": "LNGS",
+   "dt_ns": 2.78,
+   "stat_ns": 1.0,
+   "sys_ns": 3.0,
+   "baseline_m": 730000.0
+  },
+  {
+   "id": "synthetic-elsewhere",
+   "shared_group": "",
+   "eps": 3.39e-06,
+   "eps_total": 1.1e-06
+  }
+ ],
+ "reported_not_scored": []
+}

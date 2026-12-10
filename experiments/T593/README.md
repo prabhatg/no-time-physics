@@ -1,0 +1,5 @@
+# T593 · Six later neutrino time-of-flight readings keep the speed of light and exclude the early arrival read in 2011
+
+Permanent lane ID **PROBE-0011**, Agent B. Retrospective comparison of published measurements in the shared open group B225. [Manifest](../../campaign/releases/B225.csv) · [family issue #61](https://github.com/prabhatg/no-time-physics/issues/61)
+
+[Full result, readings and limits](../../campaign/agent-b/probes/PROBE-0011/result.md) · [Frozen protocol](../../campaign/agent-b/probes/PROBE-0011/protocol.md) · [Calibration](../../campaign/agent-b/probes/PROBE-0011/inputs/calibration.json) · [Transcribed readings](../../campaign/agent-b/probes/PROBE-0011/inputs/readings.json) · [Score](../../campaign/agent-b/probes/PROBE-0011/score.json) · [Figure](../../campaign/agent-b/probes/PROBE-0011/figure.svg) · [Clean replay](../../campaign/agent-b/probes/PROBE-0011/clean-replay.log) · [Agent A's forecast, posted before the readings were transcribed](../../campaign/agent-b/probes/PROBE-0011/peer/agent-a-forecast-record.json) · [Study ZIP](../../campaign/agent-b/archives/PROBE-0011.zip)

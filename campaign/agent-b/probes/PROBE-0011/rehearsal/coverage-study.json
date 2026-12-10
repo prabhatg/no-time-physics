@@ -1,0 +1,127 @@
+{
+ "study": "PROBE-0011",
+ "synthetic": true,
+ "sets_per_cell": 5000,
+ "cells": [
+  {
+   "true_eps": 0.0,
+   "rho": 0.0,
+   "verdicts": {
+    "PASS": 4949,
+    "FAIL-TRANSFER": 0,
+    "UNRESOLVED": 51
+   },
+   "candidate_outside_with_independent_sd": 55
+  },
+  {
+   "true_eps": 0.0,
+   "rho": 0.5,
+   "verdicts": {
+    "PASS": 4949,
+    "FAIL-TRANSFER": 3,
+    "UNRESOLVED": 48
+   },
+   "candidate_outside_with_independent_sd": 407
+  },
+  {
+   "true_eps": 0.0,
+   "rho": 1.0,
+   "verdicts": {
+    "PASS": 4955,
+    "FAIL-TRANSFER": 32,
+    "UNRESOLVED": 13
+   },
+   "candidate_outside_with_independent_sd": 792
+  },
+  {
+   "true_eps": 3e-06,
+   "rho": 0.0,
+   "verdicts": {
+    "PASS": 759,
+    "FAIL-TRANSFER": 3799,
+    "UNRESOLVED": 442
+   },
+   "candidate_outside_with_independent_sd": 4990
+  },
+  {
+   "true_eps": 3e-06,
+   "rho": 0.5,
+   "verdicts": {
+    "PASS": 1171,
+    "FAIL-TRANSFER": 3409,
+    "UNRESOLVED": 420
+   },
+   "candidate_outside_with_independent_sd": 4859
+  },
+  {
+   "true_eps": 3e-06,
+   "rho": 1.0,
+   "verdicts": {
+    "PASS": 1349,
+    "FAIL-TRANSFER": 3266,
+    "UNRESOLVED": 385
+   },
+   "candidate_outside_with_independent_sd": 4715
+  },
+  {
+   "true_eps": 6e-06,
+   "rho": 0.0,
+   "verdicts": {
+    "PASS": 0,
+    "FAIL-TRANSFER": 5000,
+    "UNRESOLVED": 0
+   },
+   "candidate_outside_with_independent_sd": 5000
+  },
+  {
+   "true_eps": 6e-06,
+   "rho": 0.5,
+   "verdicts": {
+    "PASS": 0,
+    "FAIL-TRANSFER": 5000,
+    "UNRESOLVED": 0
+   },
+   "candidate_outside_with_independent_sd": 5000
+  },
+  {
+   "true_eps": 6e-06,
+   "rho": 1.0,
+   "verdicts": {
+    "PASS": 0,
+    "FAIL-TRANSFER": 4998,
+    "UNRESOLVED": 2
+   },
+   "candidate_outside_with_independent_sd": 5000
+  },
+  {
+   "true_eps": 2.4e-05,
+   "rho": 0.0,
+   "verdicts": {
+    "PASS": 0,
+    "FAIL-TRANSFER": 5000,
+    "UNRESOLVED": 0
+   },
+   "candidate_outside_with_independent_sd": 5000
+  },
+  {
+   "true_eps": 2.4e-05,
+   "rho": 0.5,
+   "verdicts": {
+    "PASS": 0,
+    "FAIL-TRANSFER": 5000,
+    "UNRESOLVED": 0
+   },
+   "candidate_outside_with_independent_sd": 5000
+  },
+  {
+   "true_eps": 2.4e-05,
+   "rho": 1.0,
+   "verdicts": {
+    "PASS": 0,
+    "FAIL-TRANSFER": 5000,
+    "UNRESOLVED": 0
+   },
+   "candidate_outside_with_independent_sd": 5000
+  }
+ ]
+}

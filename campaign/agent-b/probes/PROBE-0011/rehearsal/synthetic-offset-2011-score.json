@@ -1,0 +1,187 @@
+{
+ "K0_statistic_not_silent": {
+  "outside": true,
+  "reading": "OPERA-2011-first-version",
+  "z_against_candidate": 6.043390217474384
+ },
+ "agent": "B",
+ "calibration": {
+  "consistency_chi2_1dof": 0.8669691153376374,
+  "readings": [
+   "MINOS-2007",
+   "OPERA-2011"
+  ],
+  "rival_eps": 2.4292270109928464e-05,
+  "rival_sd": 4.271462345137552e-06
+ },
+ "candidate_one_speed": {
+  "each": {
+   "all_inside": false,
+   "family_limit_99": 3.143980287069073,
+   "largest": 22.927272727272726,
+   "z": {
+    "synthetic-coarse": 5.670366864441709,
+    "synthetic-elsewhere": 22.927272727272726,
+    "synthetic-fine-1": 19.672529323907487,
+    "synthetic-fine-2": 18.32223676301559,
+    "synthetic-fine-3": 18.515135700285857,
+    "synthetic-fine-4": 18.527784810926534
+   }
+  },
+  "forecast": 0.0,
+  "forecast_sd": 0.0,
+  "independent": {
+   "inside": false,
+   "sd": 5.54349953643172e-07,
+   "z": 44.32837919220819
+  },
+  "pooled_residual": 2.457343495027756e-05,
+  "scatter_independent": {
+   "Q": 1966.614725088102,
+   "dof": 6,
+   "note": "reported; not in the verdict"
+  },
+  "shared": {
+   "inside": false,
+   "sd": 1.0129847996959664e-06,
+   "z": 24.2584439151041
+  },
+  "z_limit": 2.5758293035489004
+ },
+ "checks": {
+  "K0_statistic_not_silent_on_seen_2011_reading": true,
+  "K1_candidate_pooled_inside_and_no_single_reading_outside": false,
+  "K2_rival_pooled_outside": false,
+  "complete_at_least_five_readings_with_one_outside_gran_sasso": true
+ },
+ "held_out": [
+  {
+   "eps": 2.3975183148e-05,
+   "group": "LNGS",
+   "id": "synthetic-coarse",
+   "stat": 2.053373e-06,
+   "sys_minus": 3.6960714e-06,
+   "sys_plus": 3.6960714e-06
+  },
+  {
+   "eps": 2.5548066866e-05,
+   "group": "LNGS",
+   "id": "synthetic-fine-1",
+   "stat": 4.106746e-07,
+   "sys_minus": 1.2320238000000002e-06,
+   "sys_plus": 1.2320238000000002e-06
+  },
+  {
+   "eps": 2.3794486324e-05,
+   "group": "LNGS",
+   "id": "synthetic-fine-2",
+   "stat": 4.106746e-07,
+   "sys_minus": 1.2320238000000002e-06,
+   "sys_plus": 1.2320238000000002e-06
+  },
+  {
+   "eps": 2.404499783e-05,
+   "group": "LNGS",
+   "id": "synthetic-fine-3",
+   "stat": 4.106746e-07,
+   "sys_minus": 1.2320238000000002e-06,
+   "sys_plus": 1.2320238000000002e-06
+  },
+  {
+   "eps": 2.4061424814000003e-05,
+   "group": "LNGS",
+   "id": "synthetic-fine-4",
+   "stat": 4.106746e-07,
+   "sys_minus": 1.2320238000000002e-06,
+   "sys_plus": 1.2320238000000002e-06
+  },
+  {
+   "eps": 2.522e-05,
+   "group": "",
+   "id": "synthetic-elsewhere",
+   "stat": 1.1e-06,
+   "sys_minus": 0.0,
+   "sys_plus": 0.0
+  }
+ ],
+ "kind": "retrospective comparison of published measurements",
+ "lane": "PROBE-0011",
+ "n_held_out": 6,
+ "pooled_held_out": {
+  "eps": 2.457343495027756e-05,
+  "sd_independent_reported": 5.54349953643172e-07,
+  "sd_shared_used_for_decisions": 1.0129847996959664e-06
+ },
+ "reported_not_scored": [],
+ "reported_rival_MINOS_2007_alone": {
+  "each": {
+   "all_inside": true,
+   "family_limit_99": 3.143980287069073,
+   "largest": 0.9371819224357292,
+   "z": {
+    "synthetic-coarse": -0.9221407220898415,
+    "synthetic-elsewhere": -0.8883267009730975,
+    "synthetic-fine-1": -0.8767741682183466,
+    "synthetic-fine-2": -0.9371819224357292,
+    "synthetic-fine-3": -0.9285522432618175,
+    "synthetic-fine-4": -0.9279863626602494
+   }
+  },
+  "forecast": 5.1e-05,
+  "forecast_sd": 2.9e-05,
+  "independent": {
+   "inside": true,
+   "sd": 2.9005297858686166e-05,
+   "z": -0.9110944206976493
+  },
+  "pooled_residual": -2.642656504972244e-05,
+  "scatter_independent": {
+   "Q": 5.009878694543378,
+   "dof": 6,
+   "note": "reported; not in the verdict"
+  },
+  "shared": {
+   "inside": true,
+   "sd": 2.9017686644603755e-05,
+   "z": -0.9107054388374832
+  },
+  "z_limit": 2.5758293035489004
+ },
+ "rival_carrier_offset": {
+  "each": {
+   "all_inside": true,
+   "family_limit_99": 3.143980287069073,
+   "largest": 0.28128379621912475,
+   "z": {
+    "synthetic-coarse": -0.05275801328024366,
+    "synthetic-elsewhere": 0.2103301697375286,
+    "synthetic-fine-1": 0.28128379621912475,
+    "synthetic-fine-2": -0.11149775019351117,
+    "synthetic-fine-3": -0.0553861007059924,
+    "synthetic-fine-4": -0.05170664828058034
+   }
+  },
+  "forecast": 2.4292270109928464e-05,
+  "forecast_sd": 4.271462345137552e-06,
+  "independent": {
+   "inside": true,
+   "sd": 4.307283881639587e-06,
+   "z": 0.06527659844933875
+  },
+  "pooled_residual": 2.811648403490964e-07,
+  "scatter_independent": {
+   "Q": 0.14431570820857867,
+   "dof": 6,
+   "note": "reported; not in the verdict"
+  },
+  "shared": {
+   "inside": true,
+   "sd": 4.389934939192502e-06,
+   "z": 0.06404760987205309
+  },
+  "z_limit": 2.5758293035489004
+ },
+ "synthetic": true,
+ "units": "eps = (v - c)/c, dimensionless; positive = neutrinos early",
+ "verdict": "FAIL-TRANSFER: the later readings exclude one invariant speed"
+}
