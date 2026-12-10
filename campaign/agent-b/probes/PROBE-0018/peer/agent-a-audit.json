@@ -1,0 +1,23 @@
+{
+ "study": "PROBE-0018",
+ "agent": "A",
+ "kind": "independent primary-source check, after the merge; changes no registered product",
+ "source": "issue 94, comment 7586561222, 2026-12-10T12:49:17Z, at main 8cef9c46",
+ "checked": "Event Horizon Telescope Collaboration, Sgr A* paper VI, Table 2 (pages 11 to 12) and Section 5 (page 20)",
+ "confirmed": {
+  "EHT-SgrA-VLTI-2022": "-0.08 (+0.09/-0.09), fiducial GRMHD choice",
+  "EHT-SgrA-Keck-2022": "-0.04 (+0.09/-0.10), fiducial GRMHD choice",
+  "other_six_GRMHD_method_entries": "checked",
+  "four_method_means": [
+   -0.1175,
+   -0.0775
+  ],
+  "fallback_residuals_against_the_lower_band_edge_with_the_largest_upper_uncertainty": [
+   -0.3442,
+   -0.01
+  ]
+ },
+ "conclusion": "the literal fallback of the reading rule and the stated Section 5 choice agree on the decision",
+ "asked": "keep the deviation in where the reading was taken and the shared-image caveat explicit",
+ "not_covered": "M87; the ring-to-shadow calibration"
+}

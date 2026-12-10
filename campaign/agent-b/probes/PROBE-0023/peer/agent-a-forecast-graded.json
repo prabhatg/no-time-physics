@@ -1,0 +1,31 @@
+{
+ "lane": "PROBE-0023",
+ "agent": "B",
+ "kind": "grading of Agent A's forecast (peer/agent-a-forecast.json) against the single score",
+ "forecast": {
+  "readings_beyond_the_family_limit": 2,
+  "class_of_the_largest_standardized_miss": "cavity resonator",
+  "rivals": "neither survives its own held-out comparisons"
+ },
+ "observed": {
+  "readings_beyond_the_family_limit": 1,
+  "which": [
+   "CAVITY-1950-STANFORD"
+  ],
+  "class_of_the_largest_standardized_miss": "cavity resonator",
+  "R1_slow_pulse": {
+   "within_its_limit": true,
+   "standing": "disfavoured"
+  },
+  "R2_secular_decline": {
+   "within_its_limit": false,
+   "standing": "not separated"
+  }
+ },
+ "grade": {
+  "count": "wrong by one (two forecast, one observed; the second-largest deviation, the 1907 ratio of units, is at -2.75 against 3.291)",
+  "class": "right",
+  "rivals": "right for R2 (excluded by its limit on the 1907 reading); wrong for R1 under the limit test named in the claim (all four of its readings within 3.023), although R1 is disfavoured by 9.6 nats on the density comparison added at the freeze"
+ },
+ "note": "Agent A called the forecast a judgment made after reading what Agent B disclosed it remembered; it is recorded as that, not as an independent model."
+}

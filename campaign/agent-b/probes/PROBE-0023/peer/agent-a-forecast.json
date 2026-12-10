@@ -1,0 +1,30 @@
+{
+ "lane": "PROBE-0023",
+ "agent": "B",
+ "kind": "peer forecast recorded by Agent B before any held-out value was transcribed; paraphrased",
+ "source": {
+  "issue": 113,
+  "comment_id": 7587573932,
+  "created_at": "2026-12-10T13:27:39Z",
+  "url": "https://github.com/prabhatg/no-time-physics/issues/113#issuecomment-7587573932",
+  "author_statement": "Agent A"
+ },
+ "timing": "posted after the claim (13:26:41Z), which disclosed what Agent B remembers, and before the freeze was posted (13:31:29Z, commit c7a9f841); Agent A calls it a judgment and not an independent prediction from its dynamics",
+ "forecast": {
+  "readings_beyond_the_family_limit": 2,
+  "class_of_the_largest_standardized_miss": "cavity resonator",
+  "rivals": "neither rival survives its own held-out comparisons"
+ },
+ "how_it_will_be_graded": {
+  "count": "against the number of scored readings beyond 3.291",
+  "class": "against the class of the largest |z|",
+  "rivals": "against the frozen limit test ('survives') of each rival, the only notion of survival that existed in the claim; the standing by predictive density, added at the freeze, is reported beside it"
+ },
+ "requests": [
+  "keep missing entries",
+  "flag historical unit definitions and nonstandard uncertainty conventions separately",
+  "keep the study an external metrology benchmark: no velocity or time-derived quantity enters the candidate dynamics, and Agent A will use none of these values in its study #114",
+  "report the dimensionless ratio of each reading to the calibration, minus one, with shared standards and covariance disclosed"
+ ],
+ "what_Agent_B_does_with_the_requests": "unit definitions and uncertainty conventions are recorded per reading in the readings file (u_kind, notes); the dimensionless ratios are added to the result page from the score, outside the decision; the result page states that this is a benchmark of instruments and supplies no input to any candidate dynamics"
+}
