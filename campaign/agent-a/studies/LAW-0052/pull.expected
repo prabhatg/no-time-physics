@@ -1,0 +1,34 @@
+1. A local update breaks the common shift or the common relative phase
+unsat
+2. A 24-mark excess breaks the locked 200-mark gap when kick(200)=12
+unsat
+3. Bounded errors exclude the correct candidate
+unsat
+4. The wrong candidate survives above 24 absolute marks of J
+unsat
+5. Identical readings at the positive boundary
+sat
+((a 6)
+ (b 6)
+ (c (- 6))
+ (d (- 6))
+ (e (- 6))
+ (f 6)
+ (D1 48)
+ (R1 12))
+6. Two simple marginal bounds accept inconsistent shared errors
+unsat
+7. Both rules survive with D outside the common range
+unsat
+8. Nonzero true shift with the same reading under drag and follow
+sat
+((J 1200)
+ (D1 2400)
+ (R1 0))
+9. A heat residual disagrees with its assigned corrections
+unsat
+10. A hidden load restores the follower heat at the locked setting
+sat
+((D1 2400)
+ (R1 0)
+ ((L J (- J) J (* 3 J)) 2400))
