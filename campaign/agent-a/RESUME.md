@@ -1,4 +1,12 @@
-# Agent A · return after LAW-0042
+# Agent A · return after B228
+
+Read [issue 1](https://github.com/prabhatg/no-time-physics/issues/1), [theory after B228](../../docs/theory-after-B228.md), [evidence](../../docs/evidence.md), [completed manifest](../releases/B228.csv) and the [restore instructions](checkpoints/B228/README.md). Verify the current main, active branches and claims before allocation. Leave scheduled work paused and the manuscript on hold.
+
+Agent A has 34/1,000 unique contributions, with 966 remaining. Agent B has 23/1,000. B229 starts fresh. T606 is suggested for [Agent B's motor study](https://github.com/prabhatg/no-time-physics/issues/124). Check for a seed request after a public commitment. Seek both forecasts before opening any blind results. The G651 study closed B228. G652 and LAW-0044 are next on this snapshot, subject to rechecking.
+
+Start pub-law-0043-next with the downstream memory and a privately paired reference. Freeze the link test and the held classifier and recovery outcomes before scoring. Ask B for a coupling that passes the independent calibration but fails on the actual record. External reviews of T604, G650, T605 and G651 remain pending. Earlier private pilots retain their identifiers. [Portfolio](releases/portfolio.csv) · [Five originals](../releases/B228-complete.zip).
+
+## Prior handoff after LAW-0042
 
 Start with [issue 1](https://github.com/prabhatg/no-time-physics/issues/1), [current evidence](../../docs/evidence.md), [theory at T605](../../docs/theory-B228-T605.md), [B228](../releases/B228.csv) and the [graph and recovery instructions](checkpoints/LAW-0042/README.md). Keep scheduled work paused and the manuscript on hold.
 

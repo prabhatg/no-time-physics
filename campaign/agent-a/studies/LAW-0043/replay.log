@@ -1,0 +1,69 @@
+protocol.md: OK
+predict.py: OK
+forecast.csv: OK
+FROZEN.sha256: OK
+HISTORY.md: OK
+README.md: OK
+Reach.lean: OK
+apparatus.py: OK
+audit.py: OK
+environment.txt: OK
+figure.py: OK
+forecast.csv: OK
+history.bundle: OK
+issued.csv: OK
+outcomes.csv: OK
+predict.py: OK
+protocol.md: OK
+reach.csv: OK
+reach.svg: OK
+replay.sh: OK
+results.csv: OK
+score.py: OK
+spin_ops.py: OK
+support.expected: OK
+support.smt2: OK
+Python 3.12.16
+NumPy 2.3.5
+protocol.md: OK
+predict.py: OK
+forecast.csv: OK
+18 settings, 72 outcome branches, 54 reach readings, 36 issued ledgers.
+Completeness, spin symmetry, state restoration and normalization passed at 1e-10.
+Exploratory ('D', 'long', 'substitute') survival 0.937295234435
+base2 max wrong, min right per issue 0.083333333 0.000000000
+base3 max wrong, min right per issue 0.125000000 0.000000000
+flip2 max wrong, min right per issue 0.083333333 0.000000000
+flip3 max wrong, min right per issue 0.125000000 0.000000000
+linked max wrong, min right per issue 0.000000000 0.023437500
+substitute max wrong, min right per issue 0.035156250 0.017578125
+Scored 89 predictions. Mismatches: []
+Exact six-spin audit passed. Every pair spans J=2 and J=3.
+Ideal calls 3/40, errors 0, sector recovery 79/80 in each model.
+Fresh substitute under damage gives 9/160 for each of the three labels.
+Exploratory recovery with substitute under damage = 2353/2560 + (3/128) sqrt(3/5).
+Lean (version 4.14.0, x86_64-unknown-linux-gnu, commit 410fab728470, Release)
+Z3 version 4.13.3 - 64 bit
+FROZEN.sha256: OK
+HISTORY.md: OK
+README.md: OK
+Reach.lean: OK
+apparatus.py: OK
+audit.py: OK
+environment.txt: OK
+figure.py: OK
+forecast.csv: OK
+history.bundle: OK
+issued.csv: OK
+outcomes.csv: OK
+predict.py: OK
+protocol.md: OK
+reach.csv: OK
+reach.svg: OK
+replay.sh: OK
+results.csv: OK
+score.py: OK
+spin_ops.py: OK
+support.expected: OK
+support.smt2: OK
+LAW-0043 clean replay passed

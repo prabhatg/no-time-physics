@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 445" width="980" height="445">
+<title>Labels on damaged records when the reader reaches the right or wrong memory</title>
+<rect width="980" height="445" fill="#f6f8fa"/>
+<text x="32" y="43" font-family="DejaVu Sans,sans-serif" font-size="27" font-weight="700" fill="#162f48" text-anchor="start">The same reach can deliver a different record</text>
+<text x="32" y="75" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="400" fill="#162f48" text-anchor="start">Outcome on damaged records per 100 admitted full-load specimens</text>
+<rect x="34" y="100" width="20.0000" height="15" fill="#006b61"/>
+<text x="64" y="114" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#162f48" text-anchor="start">Correct</text>
+<rect x="190" y="100" width="20.0000" height="15" fill="#b74427"/>
+<text x="220" y="114" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#162f48" text-anchor="start">Wrong</text>
+<rect x="334" y="100" width="20.0000" height="15" fill="#d4dfe9"/>
+<text x="364" y="114" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#162f48" text-anchor="start">Abstain</text>
+<text x="706" y="150" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700" fill="#162f48" text-anchor="end">Correct</text>
+<text x="812" y="150" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700" fill="#162f48" text-anchor="end">Wrong</text>
+<text x="944" y="150" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700" fill="#162f48" text-anchor="end">Abstain</text>
+<text x="32" y="189" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#162f48" text-anchor="start">10 marks · two labels</text>
+<rect x="244" y="167" width="0.0000" height="31" fill="#006b61"/>
+<text x="706" y="189" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#006b61" text-anchor="end">0%</text>
+<rect x="244.0" y="167" width="144.0000" height="31" fill="#b74427"/>
+<text x="812" y="189" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#b74427" text-anchor="end">40%</text>
+<rect x="388.0" y="167" width="216.0000" height="31" fill="#d4dfe9"/>
+<text x="944" y="189" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#162f48" text-anchor="end">60%</text>
+<text x="32" y="252" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#162f48" text-anchor="start">13 marks · linked</text>
+<rect x="244" y="230" width="27.0000" height="31" fill="#006b61"/>
+<text x="706" y="252" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#006b61" text-anchor="end">7.5%</text>
+<rect x="271.0" y="230" width="0.0000" height="31" fill="#b74427"/>
+<text x="812" y="252" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#b74427" text-anchor="end">0%</text>
+<rect x="271.0" y="230" width="333.0000" height="31" fill="#d4dfe9"/>
+<text x="944" y="252" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#162f48" text-anchor="end">92.5%</text>
+<text x="32" y="315" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#162f48" text-anchor="start">13 marks · substitute</text>
+<rect x="244" y="293" width="20.2500" height="31" fill="#006b61"/>
+<text x="706" y="315" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#006b61" text-anchor="end">5.625%</text>
+<rect x="264.25" y="293" width="40.5000" height="31" fill="#b74427"/>
+<text x="812" y="315" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#b74427" text-anchor="end">11.25%</text>
+<rect x="304.75" y="293" width="299.2500" height="31" fill="#d4dfe9"/>
+<text x="944" y="315" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#162f48" text-anchor="end">83.125%</text>
+<rect x="32" y="357" width="913.0000" height="1" fill="#afc0cf"/>
+<text x="32" y="392" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#162f48" text-anchor="start">The substitute passes the intact and slip controls. On damage, two of every three calls fail.</text>
+<text x="32" y="420" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="400" fill="#162f48" text-anchor="start">The short reader has no damage label. Its 40% wrong-call rate uses the strongest two-history setting.</text>
+</svg>

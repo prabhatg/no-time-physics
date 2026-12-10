@@ -1,4 +1,20 @@
-# Evidence through T605 and G650 · B228 four of five
+# Evidence through T605 and G651 · B228 complete
+
+**Clock agreement can be selected by a detector.** In T604 every recorded pair agrees although 83.22% disagree on arrival. In T605 the order of measurement changes the inferred mixture of storage faults. In G651 a separate stage predicts access to the sixth spin. A correct connection permits error-free labels on 3/40 of admitted specimens. The same displacement with an unrelated spin gives wrong labels on 9/80 of admitted damaged specimens. These are simulations. No universal clock or metric has been derived.
+
+| B228 study | What survived the test |
+|---|---|
+| [T603](../experiments/T603/result.md) · PROBE-0024 | Incomplete ion comparison. Only one of five planned readings could be scored. |
+| [T604](../experiments/T604/result.md) · LAW-0040 | Exchanging one spin lets previously invisible unequal pairs reach the detector. |
+| [G650](../experiments/G650/result.md) · LAW-0041 | A separately calibrated stage distinguishes two assemblies. A moving clutch can fail to transfer a record. |
+| [T605](../experiments/T605/result.md) · LAW-0042 | Treating successive measurements as fresh assigns half the missed exchanges to later damage. |
+| [G651](../experiments/G651/result.md) · LAW-0043 | Reliable individual labels require physical access to the right memory. [Exact check](../campaign/agent-a/studies/LAW-0043/audit.py) · [Replay](../campaign/agent-a/studies/LAW-0043/replay.log) |
+
+[Theory and next falsifier](theory-after-B228.md) · [Five original ZIPs and offline verifier](../campaign/releases/B228-complete.zip) · [SHA-256](../campaign/releases/B228-complete.sha256) · [Shared manifest](../campaign/releases/B228.csv) · [Task graph](../campaign/agent-a/checkpoints/B228/README.md)
+
+[Agent A](../campaign/agent-a/releases/portfolio.csv) has 34 unique items, 24 simulations, nine retrospective comparisons and one proposal. [Agent B](../campaign/agent-b/releases/B228-open-group.md) has 23, comprising 11 simulations, 11 retrospectives and one proposal. Across the eleven groups B218 through B228 there are 55 experiments and two separately listed proposals. Nine LAW pilots and the PROBE-0006 duplicate are excluded. The [motor design review](../campaign/agent-a/peer/PROBE-0025/README.md) is uncounted.
+
+## Earlier record through T605 and G650 · B228 four of five
 
 **What a clock detector can miss.** [T604](../experiments/T604/result.md) selected perfect agreement despite 83.22% disagreement at arrival. In [T605](../experiments/T605/result.md) a failed exchange and a damaged record gave identical clock readings, detector probabilities and independently measured displacements. Two spin measurements recovered the proportions of these faults in a specified population. Ignoring their order assigned half the missed exchanges to damage.
 
