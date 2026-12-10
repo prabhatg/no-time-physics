@@ -15,6 +15,3 @@ Itemised comparison of Python 3.13.18 against Python 3.11.18 (the two differ in 
   score.json: every verdict, list of readings beyond, standing and flag identical: True; largest relative difference of any number: 2.1e-12
   post-score/extras.json: non-numeric fields identical: True; largest relative difference: 1.7e-16
   rehearsal, 13 files: non-numeric fields (verdicts, counts, lists) identical: True; largest relative difference: 6.6e-11
-Added with the source correction (after the score): post-score/score-source-corrected.json is the frozen scorer run on
-post-score/readings-source-corrected.json; post-score/extras-source-corrected.json is extras.py run on that score.
-The fresh-clone verifier verify_g652.py reruns both.
