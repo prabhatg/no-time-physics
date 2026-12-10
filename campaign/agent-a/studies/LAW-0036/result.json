@@ -1,0 +1,62 @@
+{
+  "linear": {
+    "legacy_reset_fail": 0,
+    "ordered_reset_fail": 0,
+    "every_input_empty_first_fail": 0,
+    "ABC": [
+      4,
+      8,
+      12
+    ],
+    "initial15_minus_initial0": [
+      0,
+      0,
+      0
+    ],
+    "misses": [
+      0,
+      0,
+      0
+    ]
+  },
+  "kick": {
+    "legacy_reset_fail": 0,
+    "ordered_reset_fail": 6,
+    "every_input_empty_first_fail": 6,
+    "ABC": [
+      4,
+      16,
+      12
+    ],
+    "initial15_minus_initial0": [
+      0,
+      0,
+      0
+    ],
+    "misses": [
+      8192,
+      8192,
+      8192
+    ]
+  },
+  "power": {
+    "legacy_reset_fail": 0,
+    "ordered_reset_fail": 0,
+    "every_input_empty_first_fail": 0,
+    "ABC": [
+      4,
+      8,
+      12
+    ],
+    "initial15_minus_initial0": [
+      4,
+      8,
+      12
+    ],
+    "misses": [
+      0,
+      0,
+      0
+    ]
+  }
+}
