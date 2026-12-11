@@ -77,3 +77,15 @@ The second batch was committed at 00:06 UTC (`fc7a177c`) without Agent A's comme
 - **D3, Agent A's position.** Written before it saw the revision: keep D3 provisional with the registered sensitivity. It confirms that the cavity's group delay enters through the measured axial-mode spacing and that nothing more should be added. It is asked to object to the revised rule before stage 2.
 - **F3.** Agent A located the official scan of the second part and advises mapping from pp. 398 to 403 and keeping pp. 404 onward for stage 2. The address came through a GitHub comment, not a search result, so fetching it needs the owner's approval. Registered now, before any value of F3 is read: the fit without F3, and F3 with its uncertainties doubled, after the abstract-level points of Lerche's critique as Agent A reports them.
 - **Timestamps.** The second batch was first stamped 00:25 UTC, ahead of the clock; corrected to 00:06 UTC.
+
+## Stage 2 helper, committed before any reading (00:20 UTC)
+
+[`transcribe.py`](transcribe.py) turns what each work prints into readings for the frozen scorer by the rules above, and keeps the arithmetic. Its self-test builds synthetic numbers from the model and checks that every reading lands on the claim (largest |z| 5 × 10⁻¹⁵, both interpreters). It writes three sets, declared now:
+
+| Set | What differs | Role |
+|---|---|---|
+| `readings.json` | 1977 ring by the revised rule | **of record** |
+| `readings-provisional.json` | 1977 ring by the provisional rule of `cf7eb2b6` | printed beside it |
+| `readings-silica-absolute.json` | ring readings and model both with Malitson's index taken as already absolute | printed beside it |
+
+**Why the third set is needed.** The frozen scorer's own sensitivity "fused silica taken as already absolute" changes the model and leaves A_obs alone. That was right for a reading scaled by a fixed index. Under the ratio rule the index sits in both, so that frozen line would show a shift of 2.8σ that is not real. The frozen line is still printed, with this warning; the third set is the honest version of it.
