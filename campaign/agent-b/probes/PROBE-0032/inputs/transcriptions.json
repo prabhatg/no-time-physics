@@ -1,0 +1,30 @@
+{
+ "what": "PROBE-0032 stage 2: numbers as printed, with where each was read. Written after the corrected stage 1 graph (320b5733). transcribe.py turns this file into the reading file and does nothing else.",
+ "rules_applied": ["an uncertainty stated as two standard deviations is halved; one whose coverage is not stated is taken as a standard uncertainty (halving those is a sensitivity)", "an asymmetric uncertainty is replaced by the mean of its two sides", "a value that cannot be attributed to a named row is not transcribed into a row"],
+ "uranium": {"half_life_238_y": [4.4683e9, 0.0024e9], "half_life_235_y": [7.0381e8, 0.0048e8], "from": "Jaffey and others 1971 as quoted in an evaluation's comment file (238) and in the paper's own abstract record (235); search text"},
+ "laboratory": {
+  "Rb87": [
+   {"label": "Kossert 2003, liquid scintillation, final value", "half_life_Gy": [49.67, 0.32], "coverage": "combined standard uncertainty", "from": "the 2015 task-group review"},
+   {"label": "Rotenberg and others 2012, accumulation", "half_life_Gy": [49.62, 0.08], "printed": "+0.07 / -0.09", "coverage": "not stated", "from": "same"},
+   {"label": "Davis and others 1977, accumulation, as reanalysed in 2001", "lambda_per_y": [1.397e-11, 0.008e-11], "coverage": "not stated", "from": "same"}],
+  "Rb87_not_transcribed": ["Kossert's three per-salt figures (49.75, 49.57, 49.84, each with 0.01): Type A only by the review's own table, so not complete determinations", "the 1977 experiment as first published and as reanalysed in 2012: not printed in the source reached", "the eight earlier counting experiments: not listed individually in the source reached"],
+  "Lu176": [
+   {"label": "Hayakawa and others 2023", "half_life_Gy": [37.19, 0.07], "coverage": "not stated", "from": "the paper"},
+   {"label": "Grinyer and others 2003", "half_life_Gy": [40.8, 0.3], "coverage": "not stated", "from": "the 2023 paper's text"},
+   {"label": "Nir-El and Lavi 1998", "half_life_Gy": [37.3, 0.2], "coverage": "not stated", "from": "a 2004 report's text (search)"}],
+  "Lu176_not_transcribed": "twelve other determinations appear in the 2023 paper only as points in a figure",
+  "K40": [{"label": "Kossert, Amelin and others 2022", "half_life_Gy": [1.2536, 0.0027], "beta_minus_probability": [0.8954, 0.0014], "coverage": "standard uncertainties", "from": "the abstract"}]
+ },
+ "rows": {
+  "Rb/Klokken": {"measurements": [], "why_none": "the per-intrusion values of the 2011 study are not printed in any source reached; the review gives the two extreme values of the three without names"},
+  "Rb/Bolgokhtokh": {"measurements": [], "why_none": "same"},
+  "Rb/Phalaborwa": {"epoch": "middle", "measurements": [{"label": "Naumenko-Dèzes and others 2018", "kind": "age_and_constant", "age_My": [2058.9, 5.2], "age_coverage": "two standard deviations", "constant_used_per_y": 1.3972e-11, "uranium_lead_age_My": [2060.3, 0.4], "uranium_lead_coverage": "not stated", "from": "the paper (accepted manuscript)"}], "not_transcribed": "the 2011 study's value for this intrusion (not attributable)"},
+  "Rb/Kovdor": {"epoch": "young", "measurements": [{"label": "Amelin and Zaitsev 2002, as reported by the 2015 review", "kind": "half_life_from_own_age_comparison", "half_life_Gy": [49.65, 0.21], "coverage": "not stated", "from": "the 2015 task-group review", "cross_check": "abstract: phlogopite isochron 372.2 ± 1.5 My; baddeleyite 378.64 My after the thorium correction; with the 1977 constant these give 49.66 Gy"}]},
+  "Lu/Karlshamn": {"epoch": "young", "measurements": [], "why_none": "the abstract gives the baddeleyite date and a mean constant for the two intrusions; this intrusion's own isochron is not reached"},
+  "Lu/Sorkka": {"epoch": "middle", "measurements": [], "why_none": "same"},
+  "K/Phalaborwa": {"epoch": "middle", "measurements": [{"label": "Naumenko-Dèzes and others 2018", "kind": "branched_slope", "slope": [1.878, 0.012], "slope_coverage": "two standard deviations", "slope_is": "beta-minus fraction x (exp(L) - 1), L the total decay logarithm of potassium-40", "uranium_lead_age_My": [2060.3, 0.4], "from": "the paper (accepted manuscript)"}],
+   "declared": "for a branched decay the rock gives L only through the beta-minus probability, which is the laboratory's (2022). Its uncertainty is carried in the row. The paper prints the branching once as beta over total and once inverted; the first reading is the only one that gives a positive age near the others and is used"}
+ },
+ "unattributed": {"Rb87_two_of_three_intrusions_2011": [[49.86, 0.12], [49.60, 0.19]], "Rb87_mean_2011": [49.76, 0.14], "note": "half-lives in Gy; used only in the sensitivity"},
+ "for_sensitivities": {"Lu176_phosphates_2005_lambda": {"Richardton": [1.864e-11, 0.016e-11], "Acapulco": [1.832e-11, 0.029e-11]}, "Lu176_dolerite_mean_2004_lambda": [1.867e-11, 0.008e-11], "from": "abstracts (search text)"}
+}

@@ -1,0 +1,91 @@
+{
+ "study": "PROBE-0032",
+ "status": "FROZEN 2026-12-11 in the scoped commit that carries this line. Candidate 2 after Agent A's pre-freeze review (issue 173, comment 7612837493), plus laboratory reporting proposed on the issue at 07:16 UTC and not objected to by 07:48 UTC. No value transcribed",
+ "question": "in one object with one closure, do decay clocks driven by different interactions accumulate in the ratio of their laboratory half-lives, for objects of different ages and environments?",
+ "quantities": {
+  "L": "accumulated decay logarithm of a chronometer in an object: ln(1 + isochron slope); a pure number read from isotope ratios",
+  "lnR": "ln(L_i / L_U) for chronometer i and the uranium reference in the same object",
+  "ln_rho": "ln(lambda_i / lambda_238) from laboratory determinations only (direct counting or laboratory ingrowth); the second cancels"
+ },
+ "claims": {
+  "transfer": "lnR of one nuclide is the same number in every admitted object. Needs no laboratory half-life and cannot be enforced by one",
+  "identity": "that number equals ln_rho"
+ },
+ "bounded_sets": "every admitted measurement of an object, every admitted laboratory determination, both ends of a registered closure bound and both ends of a registered correlation bound are variants of one hypothesis",
+ "uranium_common_term": "the two uranium constants enter every row; their uncertainty is carried once as s_ln_U in identity comparisons and cancels in transfer comparisons",
+ "minimum": {
+  "identity_rows": 6,
+  "interaction_classes": 2,
+  "epoch_classes": 2,
+  "cross_epoch_pairs": 1
+ },
+ "verdict_order": [
+  "UNRESOLVED-INCOMPLETE",
+  "FAIL-TRANSFER",
+  "FAIL-IDENTITY",
+  "UNRESOLVED-SUGGESTIVE",
+  "UNRESOLVED-MODEL",
+  "PASS"
+ ],
+ "verdicts": {
+  "UNRESOLVED-INCOMPLETE": "fewer scoreable primary identity rows, interaction classes or epoch classes than the minimum, or no scoreable pair of objects that spans two epoch classes",
+  "FAIL-TRANSFER": "a transfer contrast is outside. Cause not identified: a drifting ratio, an environment-dependent rate and an open system all do this; the labels of the pair (spans epochs, spans environments) are reported",
+  "FAIL-IDENTITY": "an identity row is outside against every laboratory variant, with no transfer contrast outside. A biased laboratory half-life and a universal offset of one decay mode are not distinguishable here",
+  "UNRESOLVED-MODEL": "no failure, nothing suggestive, and some comparison is model-unresolved",
+  "PASS": "none of the above",
+  "UNRESOLVED-SUGGESTIVE": "no failure, and some comparison is suggestive"
+ },
+ "roles": {
+  "primary": "counts",
+  "apart": "reported, never counted",
+  "composite": "a jointly fitted age-comparison constant; reported apart as one constraint"
+ },
+ "classes": {
+  "interaction": [
+   "beta/alpha",
+   "capture/alpha",
+   "alpha/alpha"
+  ],
+  "epoch": [
+   "old",
+   "middle",
+   "young"
+  ],
+  "environment": [
+   "meteoritic",
+   "terrestrial"
+  ]
+ },
+ "local_limit": 3.291,
+ "family_wise_alpha": 0.001,
+ "limits": {
+  "local": "3.291 on |z|, per comparison: classifies a comparison as inside or model-unresolved. Model ambiguity is a caution and gets no family-wise protection",
+  "family": "the two-sided normal quantile at family_wise_alpha / K: used only for the two failure verdicts",
+  "K": "the number of primary identity hypotheses (primary rows whose nuclide has at least one admitted laboratory determination) plus primary transfer contrasts (pairs of primary rows of one nuclide in different objects, not set apart), fixed by the stage 1 admissions, which are by method only, before any value-derived z. Variants inside one hypothesis do not add to K; a row or pair that later proves unscoreable stays in K"
+ },
+ "comparison_states": {
+  "inside": "every variant within the local limit",
+  "outside": "every variant beyond the family limit on one side",
+  "suggestive": "every variant beyond the local limit on one side, not every one beyond the family limit; printed, and never evidence for PASS",
+  "model-unresolved": "anything else",
+  "unscoreable": "no variant with all its uncertainties"
+ },
+ "covariance": {
+  "transfer": "the denominator of a contrast is sqrt(s_a^2 + s_b^2 - 2 r s_a s_b). r is 0 only where stage 1 records different laboratories, spikes and standards; otherwise a registered interval for r, both ends scored; with no bound the contrast is apart and outside K",
+  "identity": "a row's s(lnR) must already contain the covariance between its two isotope systems; the common uranium term is added once"
+ },
+ "closure": "a C1 correction is registered in lnR units. Where a source bounds an offset in years, each end is converted as ln[(T - d_i)/(T - d_U)] with the object's own published age T; a time is never added to lnR",
+ "composites": "a decay constant fitted jointly so that several objects agree with uranium-lead is one correlated constraint on that named set: role 'composite', reported apart, never split into one row per object and never used in a contrast among those objects. Rock-side rows come only from an object's own slopes or isotope ratios",
+ "slopes": "slopes are preferred. L = constant x age is used only to recover a published slope from an age and the constant its authors used; that constant is not counted on the identity side unless it is an independent laboratory determination",
+ "changed_after_agent_a_review": [
+  "two thresholds in place of one",
+  "K fixed structurally at admission",
+  "suggestive state and verdict",
+  "composites never split into rows",
+  "closure corrections in lnR units",
+  "covariance in transfer contrasts, with registered bounds",
+  "slopes preferred; a recovered slope does not reuse its constant on the identity side",
+  "laboratory reporting for outside contrasts (reporting only); no common uranium term for rows whose reference is one of their own two systems"
+ ],
+ "reporting_only": "laboratories of both objects are printed for every contrast; a FAIL-TRANSFER line says when one laboratory touches every outside contrast. No verdict depends on it"
+}
