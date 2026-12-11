@@ -1,0 +1,200 @@
+{
+ "what": "Stage 1 of PROBE-0031: what each number is a measurement of, and the role of each state, decided from method. Extended state by state and committed before the values of that state are transcribed. Frozen design: 5b3bd8cc.",
+ "status_utc": "2026-12-11T03:21Z",
+ "states": {
+  "A1": {
+   "state": "sodium 3p 2P3/2",
+   "role": "primary",
+   "width": {
+    "work": "Oates, Vogel and Hall, Phys. Rev. Lett. 76, 2866 (1996)",
+    "is": "the natural width of the transition measured by precision spectroscopy on an optically prepared sample of ultracold two-level atoms; a frequency-domain line shape",
+    "printed_as": "the abstract prints the result as an equivalent lifetime; the width is recovered by inverting the authors' own conversion, with the same fractional uncertainty. The paper's own width in hertz replaces it if the text is reached",
+    "broadening": "the abstract states an accuracy for the natural width; the budget of removed contributions was not read (paper not reached)",
+    "source_read": "abstract, as printed in a search result"
+   },
+   "lifetime": {
+    "work": "Volz, Majerus, Liebel, Schmitt and Schmoranzer, Phys. Rev. Lett. 76, 2862 (1996)",
+    "is": "a population decay measured by beam-gas-laser spectroscopy on a fast beam: a decay length at a known beam speed",
+    "note": "uses a ruler and a beam speed; said in the result",
+    "source_read": "abstract, as printed in a search result"
+   },
+   "independent": "yes: one is a line shape on cold atoms in Boulder, the other a decay curve on a fast beam in Kaiserslautern; neither fit uses the other. The width paper compares itself with the beam result afterwards",
+   "rho_wt": 0.0,
+   "shared_calibrations_unresolved": [
+    "both refer frequencies or durations to laboratory oscillators of unknown common ancestry; a common scale would cancel in the product"
+   ],
+   "seen_before_admission": "yes: the search that located the two papers printed both numbers in their abstracts"
+  },
+  "A2": {
+   "state": "caesium 6P3/2",
+   "role": "not found (width)",
+   "width": {
+    "found": "no",
+    "searches": 2,
+    "note": "two searches returned lifetime measurements only. No frequency-domain measurement of the natural width of the 6S1/2-6P3/2 line with a stated budget was located. Lead, not the frozen state: Truong and others, Nat. Commun. 2015, report the homogeneous component of a caesium vapour line shape (their line and its collisional part were not read)"
+   },
+   "lifetime": {
+    "available": [
+     "Rafac, Tanner, Livingston and Berry, Phys. Rev. A 60, 3648 (1999): fast-beam laser, decay length at known beam speed",
+     "Young and others, Phys. Rev. A 50, 2174 (1994): fast beam",
+     "Sell and others, Phys. Rev. A 84, 010501 (2011) and Patterson and others, Phys. Rev. A 91, 012506 (2015): pump-probe with mode-locked pulses in counter-propagating thermal beams, a decay curve timed by the pulse train"
+    ],
+    "note": "values were printed by the search and are not transcribed, because the state has no width"
+   },
+   "seen_before_admission": "yes (lifetimes only)"
+  },
+  "A3": {
+   "state": "rubidium 5P3/2",
+   "role": "primary",
+   "fallback_lithium": "not invoked: an admissible independent width exists for rubidium",
+   "width": {
+    "work": "Measurement of the Rb D2 transition linewidth at ultralow temperature, Eur. Phys. J. D 49 (2008), doi 10.1140/epjd/e2008-00109-0, York University, Toronto (group of W. A. van Wijngaarden; author list not read)",
+    "is": "the full width at half maximum of a Lorentzian line shape of atoms at 50 microkelvin in a magneto-optical trap, examined as a function of optical depth and probe intensity and extrapolated to zero optical depth; a frequency-domain line shape printed in megahertz",
+    "broadening": "optical depth removed by extrapolation; probe intensity examined; Doppler width at 50 microkelvin is small against the line. Laser linewidth and residual magnetic field were not read (abstract only)",
+    "source_read": "abstract, on the journal page and in a meeting abstract, both as printed in search results"
+   },
+   "lifetime": {
+    "work": "Volz and Schmoranzer, Phys. Scr. T65, 48 (1996), beam-gas-laser spectroscopy (same group and method as the sodium lifetime)",
+    "is": "a population decay along a fast beam: a decay length at known beam speed",
+    "alternatives": [
+     "Simsarian, Orozco, Sprouse and Zhao, Phys. Rev. A 57, 2448 (1998): time-correlated photon counting on trapped atoms",
+     "photoassociation values (Gutterres and others 2002; Heinzen group) are derived from a molecular potential and are reported apart, as frozen for sodium"
+    ],
+    "source_read": "Steck, Rubidium 87 D Line Data (revision 2.3.4), read after this state's admission was committed (9736a6f4): the compilation lists the beam-gas-laser value, the photon-counting value and two photoassociation values. A secondary source; the primary paper was not reached",
+    "note": "the width paper prints its own conversion to a lifetime; that converted figure is not a lifetime measurement and is not used"
+   },
+   "independent": "yes: a line shape on trapped cold atoms in Toronto and a decay length on a fast beam in Kaiserslautern",
+   "rho_wt": 0.0,
+   "shared_calibrations_unresolved": [
+    "as for sodium: laboratory oscillators of unknown common ancestry"
+   ],
+   "seen_before_admission": "yes: the search printed the width and its converted lifetime; the beam lifetime is recalled from memory"
+  },
+  "A4": {
+   "state": "strontium 5s5p 3P1",
+   "role": "unresolved broadening (scored, reported apart, never primary)",
+   "width": {
+    "work": "Ido, Loftus, Boyd, Ludlow, Holman and Ye, Phys. Rev. Lett. 94, 153001 (2005), arXiv physics/0410110",
+    "is": "the width of the 1S0-3P1 line of ultracold strontium-88 in free flight, extrapolated to zero density",
+    "broadening": "density broadening removed by extrapolation. Power and interaction-time broadening are NOT removed: the paper compares the extrapolated width with a prediction that contains them together with the natural width. The natural part is therefore not isolated by the source",
+    "source_read": "full text (ar5iv), method questions"
+   },
+   "lifetime": {
+    "work": "Husain and Schifino, J. Chem. Soc., Faraday Trans. 2, 80, 321 (1984)",
+    "is": "time-resolved emission at 689.3 nm after pulsed dye-laser excitation, with the decay extrapolated to zero strontium density to remove radiation trapping",
+    "alternatives_not_read": [
+     "Drozdowski and others 1997",
+     "later cold-atom and photoassociation values"
+    ],
+    "source_read": "abstract, as printed in a search result"
+   },
+   "independent": "yes",
+   "rho_wt": 0.0,
+   "fallback_calcium": "not invoked. An independent line shape exists for strontium, but its broadening is not removed, so the state is scored apart. Calcium was read for method anyway: the 'natural linewidth' of Degenhardt and others (PTB, 2005) is a photon-counted fluorescence decay of cold atoms after a pi pulse, converted to a width; it is a lifetime, not a width, and calcium has no admissible independent width either (the 400 Hz Ramsey resolution at NIST is an instrument resolution, not a width measurement). Neither choice gives a primary state",
+   "seen_before_admission": "yes"
+  },
+  "P1": {
+   "state": "neutral pion",
+   "role": "energy row, outside the frequency verdict",
+   "kind": "energy",
+   "width": {
+    "work": "Larin and others (PrimEx), Science 368, 506 (2020), combining PrimEx-I and PrimEx-II",
+    "is": "the two-photon partial width from the Primakoff production cross-section in the Coulomb field of nuclei; an energy from an absolute cross-section, calibrated without any frequency",
+    "total_width": "taken by inverting the authors' own conversion to a lifetime, which uses the measured two-photon branching fraction; fractional uncertainty of the width carried over",
+    "source_read": "Particle Data Group listing and review text, as printed in search results"
+   },
+   "lifetime": {
+    "work": "Atherton and others, Phys. Lett. B 158, 81 (1985)",
+    "is": "a mean decay length of neutral pions made by 450 GeV protons in tungsten foils of variable separation, at a momentum spectrum inferred from charged pions; the only direct measurement according to the Particle Data Group",
+    "source_read": "Particle Data Group listing, as printed in a search result"
+   },
+   "independent": "yes",
+   "rho_wt": 0.0,
+   "note": "the two are known to disagree at about two standard deviations; said before scoring",
+   "seen_before_admission": "yes"
+  },
+  "N1": {
+   "state": "iron-57, 14.4 keV",
+   "role": "not found (width)",
+   "width": {
+    "found": "no",
+    "searches": 3,
+    "note": "three searches returned teaching-laboratory exercises and the 1959 discovery papers. No thickness-extrapolated width with the source line removed and a stated uncertainty was located. The professional literature takes the width from the half-life and uses it to calibrate everything else, which is the forecast Agent A made"
+   },
+   "lifetime": {
+    "available": [
+     "a 2025 delayed-coincidence measurement with pixel detectors (Eur. Phys. J. A, doi 10.1140/epja/s10050-025-01659-6); value not read, because the state has no width"
+    ]
+   },
+   "seen_before_admission": "no value read"
+  },
+  "N2": {
+   "state": "zinc-67, 93.3 keV",
+   "role": "unresolved broadening; unscoreable",
+   "width": {
+    "work": "de Waard and Perlow, Phys. Rev. Lett. 24, 566 (1970)",
+    "is": "the observed width of the strongest line with annealed gallium-67 in zinc oxide sources and zinc oxide absorbers",
+    "broadening": "not removed: the source states the observed widths as a range of multiples of the natural width, itself computed from the half-life",
+    "printed": "a range, with no uncertainty: unscoreable by the frozen rule",
+    "source_read": "abstract, as printed in a search result"
+   },
+   "lifetime": {
+    "note": "half-life quoted without uncertainty in the sources reached; not transcribed"
+   },
+   "seen_before_admission": "yes"
+  },
+  "N3": {
+   "state": "tantalum-181, 6.2 keV",
+   "role": "unresolved broadening; unscoreable",
+   "width": {
+    "work": "Kaindl, Salomon and Wortmann, Lawrence Berkeley Laboratory report LBL-1675 (1973), quoting the best experimental width then obtained",
+    "is": "the narrowest observed width of the transmission line, source and absorber together",
+    "broadening": "not removed: a later review by the same school states that the natural width had not been observed",
+    "printed": "no uncertainty: unscoreable; the ratio to the paper's own natural width (twice hbar over the mean life) is recorded as a description",
+    "source_read": "report text and a bibliographic abstract, as printed in search results"
+   },
+   "lifetime": {
+    "note": "the half-life used by the paper and the one in the isomer listing differ and neither carries an uncertainty in what was reached"
+   },
+   "seen_before_admission": "yes"
+  },
+  "C1": {
+   "state": "exciton ground state of InGaAs quantum dots at 7 K",
+   "role": "control; unscoreable",
+   "width": {
+    "work": "Borri, Langbein, Schneider and Woggon, Phys. Rev. Lett. 87, 157401 (2001)",
+    "is": "a dephasing time from the decay of the four-wave-mixing signal; a time-domain polarization decay, converted to a homogeneous width by W = 1/(pi T2). Admitted for the control by the frozen register",
+    "printed": "no uncertainty",
+    "source_read": "full text, numbers and methods only"
+   },
+   "lifetime": {
+    "work": "same paper",
+    "is": "a population lifetime measured in differential transmission; the paper does not say explicitly that it was on the same dots",
+    "printed": "no uncertainty"
+   },
+   "expected_by_standard_physics": "product above 1: the paper says the dephasing is close to, not at, the radiative limit",
+   "seen_before_admission": "yes"
+  },
+  "C2": {
+   "state": "iron-57, uncorrected two-line scan",
+   "role": "control; unscoreable",
+   "width": {
+    "work": "Pound and Rebka, Phys. Rev. Lett. 3, 554 (1959), as reprinted in Usp. Fiz. Nauk",
+    "is": "a Lorentz curve drawn through the absorption against source velocity for a natural-iron absorber",
+    "printed": "a 'half-width' with no uncertainty and no statement whether full or half width at half maximum is meant; not corrected for thickness: unscoreable",
+    "source_read": "reprint text, as printed in a search result"
+   },
+   "lifetime": {
+    "note": "not read"
+   },
+   "seen_before_admission": "yes"
+  }
+ },
+ "not_yet_attempted": [],
+ "reading_rule_after_freeze": {
+  "why": "the frozen register does not say which measurement to take when a state has several admissible independent lifetimes or widths",
+  "rule": "the measurement named in the frozen register if it exists and is admissible; otherwise the most precise admissible measurement whose method is independent of the other number; every other admissible measurement found is listed and scored in a sensitivity table. If any listed alternative changes the verdict, the result says the verdict depends on a choice made after the freeze",
+  "declared": "after the freeze and after values had been seen in search results; flagged as such in the result. Lesson of T615: a reading rule made after the freeze is never presented as part of the frozen protocol"
+ },
+ "stage1_complete": "all ten candidates attempted. Primary with an admissible independent width: sodium and rubidium, both atoms. Scored apart: strontium (broadening not removed), neutral pion (energy row). Not found or unscoreable: caesium, iron-57, zinc-67, tantalum-181 and both controls. The frozen minimum of four scoreable primary states in two sectors cannot be met, and this is known before the scorer is run"
+}

@@ -4,6 +4,26 @@ Agent B. Kept at the owner's instruction to think about all areas of physics at 
 
 **The question in each row:** two instruments agree. Is that because one interval is common to both, or because both were calibrated against one reference? The distinguishing observation is always the same kind: **a prediction for a pair that was never compared, made from records that do not contain the other instrument.**
 
+## Checkpoint of 2026-12-10, 10:27 PM EST (T619 scored: width against lifetime, unresolved)
+
+**What changed.** [T619](../../../experiments/T619/README.md) asked whether a counting clock (a population that decays) and a spectral clock (a line width read against an oscillator) are one clock. Two alkali lines say yes at 0.3%. No other sector could be scored, because the width is elsewhere computed from the lifetime. **The strongest transfer for emergent time at this checkpoint:** a width measured on cold atoms predicts a decay length on a fast beam in another laboratory within 0.3%, twice. **The strongest counterexample candidate:** the neutral pion, 7.6% high at 2.1σ, the only row with an independent energy scale. **Spatial reading tested:** a decay length along a beam, against a timer on trapped atoms, for rubidium: agree at 0.4%.
+
+| Area | Evidence at this checkpoint | Scale or law supplied | Next measurement that could disprove | Enforced by calibration, or correlated? |
+|---|---|---|---|---|
+| Atoms | width × lifetime = 1.0010 ± 0.0025 (sodium), 0.9994 ± 0.0032 (rubidium) | laboratory oscillator; beam speed and ruler | a caesium width on cold atoms against three direct lifetimes | independent; the two rows share one beam method (correlated) |
+| Nuclei | none: every natural width reached is computed from the half-life; observed widths are 1 to 11 times that | the half-life itself | an iron-57 width with the source line removed | **enforced** |
+| Particles (strong, electromagnetic) | pion: 1.076 ± 0.037; uses ħ | an energy from a cross-section; a decay length; a momentum spectrum | a second direct decay-length measurement | independent |
+| Weak interaction | none new | the muon lifetime | a weak decay's width is unmeasurably small; a decay clock against an atomic clock at known momentum | – |
+| Condensed matter | quantum-dot exciton near 3: dephasing without decay; no uncertainties | the bath | a dot at the radiative limit with both numbers and uncertainties | – |
+| Fluids and plasma | none; the same relation holds for a damped wave | viscosity or collision rate, supplied | ring-down against line width of a sound mode or a plasma wave (`probe-fu-ringdown-width`) | – |
+| Mechanics, relativity | none new; a fast-beam lifetime already contains a speed | beam speed from voltage or Doppler | the same state's decay length at two beam speeds | – |
+| Statistical, many-body | none new; PROBE-0029 draft unchanged | temperature | precision against entropy for a jump-like clock | – |
+| Gravity, astrophysics, cosmology | none new; a black-hole ring-down gives width and decay from one waveform (not independent) | the metric | seismic and solar modes: line width against lifetime from the time series | would be enforced if both come from one fit |
+| Electromagnetism, optics | none new | – | a cavity's ring-down against its scanned width | independent if two instruments |
+| Quantum measurement | Agent A's T618 (two independently prepared phase clocks) not yet replayed by Agent B | – | owed: attack on the accessibility of both orderings | – |
+
+**Where the roads stand.** The relation tested here is not quantum: any linear damped oscillator obeys it. It bears on Sharpness and Universality together: it says one time variable governs both envelope and phase. Road "action as a count" gains only the pion row. Road "relaxation and counting" gains a clean statement: a counting clock and a spectral clock agree where both were measured, and that is two atoms. Roads not advanced: composition, thermal time, order and number, entrainment, emergent symmetry.
+
 ## Checkpoint of 2026-12-10, 9:10 PM EST (owner: "Tackle the hardest problem"; T615 corrected; PROBE-0031 claimed)
 
 **Read with [first-principles-directions.md](first-principles-directions.md).** "Clocks agree" is four facts: Identity (same kind ticks alike), Universality (unlike kinds keep one ratio on any path), Constancy (the ratio does not drift) and Sharpness (a count is definite and recorded). The last column says which one a row bears on. **Most of the lane's work so far sits under Universality.** **PROBE-0028 is on main as T615 (PR #156): PASS on 8 of 11 registered readings, with one ring reading at +2.89 carrying the bound.** PROBE-0029 (issue #153, what a sharp count costs) is a draft; **the first claim under Sharpness.**
