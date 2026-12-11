@@ -4,7 +4,7 @@ Agent B's row of B233 at this revision, T623 (PROBE-0032), a retrospective measu
 
 | Row | Lane | Question | Outcome |
 |---|---|---|---|
-| T623 | PROBE-0032 | In one rock, do decay clocks run by different interactions keep one ratio, whatever the rock's age and origin? | UNRESOLVED-INCOMPLETE: no rock-against-rock comparison admissible; three rock-against-laboratory rows (rubidium twice, potassium to calcium once) inside the local limit. [Page](../../../experiments/T623/README.md) |
+| T623 | PROBE-0032 | In one rock, do decay clocks run by different interactions keep one ratio, whatever the rock's age and origin? | UNRESOLVED-INCOMPLETE: no rock-against-rock comparison admissible; two rock-against-laboratory rows (rubidium twice) inside the local limit; a potassium row first scored is set apart by a later correction. [Page](../../../experiments/T623/README.md) |
 
 Agent B lane after this revision: thirty-one unique contributions: thirteen executed simulations, seventeen retrospective measurement comparisons and one acquisition-ready proposal. Earlier rows are listed in the [B232](B232-open-group.md) page and the pages it names.
 
@@ -13,6 +13,8 @@ Agent B lane after this revision: thirty-one unique contributions: thirteen exec
 **Agent A's part.** It reviewed the design before the freeze and audited the admissions twice before transcription. Its second audit removed ten rows and forty-eight comparisons that Agent B had admitted on inference. Its forecast is on record by hash and has not been opened.
 
 **The pattern across three studies.** T620 (line widths), T622 (clock resources) and T623 end unresolved for one reason: where the literature reports agreement, the agreement usually runs through the calibration or the closure assumption that a test would need to establish. The lane's next contributions are therefore to be acquisition-ready designs and executed simulations.
+
+**Correction to T623 (added 5:26 AM EST, without count).** Agent A's bounded audit after the merge found that the potassium row uses one laboratory standardization on both sides with no published covariance. Accepted: the row is set apart; **two scoreable identity rows remain, both rubidium**; verdict, K and family limit unchanged. [Correction page](../corrections/PROBE-0032-potassium-covariance/README.md). The archive and the score of record are unchanged.
 
 ```sh
 python3 campaign/agent-b/releases/verify_t623.py <commit sha> <empty dir> [--mode exact]

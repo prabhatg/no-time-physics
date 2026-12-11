@@ -1,0 +1,132 @@
+{
+ "K": 7,
+ "composites": [],
+ "cross_environment_pairs_scoreable": 0,
+ "cross_epoch_pairs_scoreable": 0,
+ "dropped": [
+  "row Rb/Klokken not reached",
+  "row Rb/Bolgokhtokh not reached",
+  "row Lu/Karlshamn not reached",
+  "row Lu/Sorkka not reached",
+  "row K/Phalaborwa withdrawn: the rock-side logarithm uses the laboratory beta-minus probability and the laboratory side uses the total half-life from the same standardization; their covariance is not published"
+ ],
+ "epoch_classes": [
+  "middle",
+  "young"
+ ],
+ "family_limit": 3.803168454083769,
+ "identity_model-unresolved": [],
+ "identity_outside": [],
+ "identity_rows_scoreable": [
+  "Rb/Kovdor",
+  "Rb/Phalaborwa"
+ ],
+ "identity_suggestive": [],
+ "interaction_classes": [
+  "beta/alpha"
+ ],
+ "local_limit": 3.291,
+ "pairs": [],
+ "rows": {
+  "K/Phalaborwa": {
+   "environment": "terrestrial",
+   "epoch": "middle",
+   "f_range": null,
+   "identity": "unscoreable",
+   "interaction": "beta/alpha",
+   "n_variants": 0,
+   "nuclide": "K40",
+   "object": "Phalaborwa",
+   "role": "primary",
+   "z_range": null
+  },
+  "Lu/Karlshamn": {
+   "environment": "terrestrial",
+   "epoch": "young",
+   "f_range": null,
+   "identity": "unscoreable",
+   "interaction": "beta/alpha",
+   "n_variants": 0,
+   "nuclide": "Lu176",
+   "object": "Karlshamn",
+   "role": "primary",
+   "z_range": null
+  },
+  "Lu/Sorkka": {
+   "environment": "terrestrial",
+   "epoch": "middle",
+   "f_range": null,
+   "identity": "unscoreable",
+   "interaction": "beta/alpha",
+   "n_variants": 0,
+   "nuclide": "Lu176",
+   "object": "Sorkka",
+   "role": "primary",
+   "z_range": null
+  },
+  "Rb/Bolgokhtokh": {
+   "environment": "terrestrial",
+   "epoch": "not assigned",
+   "f_range": null,
+   "identity": "unscoreable",
+   "interaction": "beta/alpha",
+   "n_variants": 0,
+   "nuclide": "Rb87",
+   "object": "Bolgokhtokh",
+   "role": "primary",
+   "z_range": null
+  },
+  "Rb/Klokken": {
+   "environment": "terrestrial",
+   "epoch": "not assigned",
+   "f_range": null,
+   "identity": "unscoreable",
+   "interaction": "beta/alpha",
+   "n_variants": 0,
+   "nuclide": "Rb87",
+   "object": "Klokken",
+   "role": "primary",
+   "z_range": null
+  },
+  "Rb/Kovdor": {
+   "environment": "terrestrial",
+   "epoch": "young",
+   "f_range": [
+    -0.0006682053595792325,
+    0.0004027386280776035
+   ],
+   "identity": "inside",
+   "interaction": "beta/alpha",
+   "n_variants": 3,
+   "nuclide": "Rb87",
+   "object": "Kovdor",
+   "role": "primary",
+   "z_range": [
+    -0.13259810072464964,
+    0.052130729256464885
+   ]
+  },
+  "Rb/Phalaborwa": {
+   "environment": "terrestrial",
+   "epoch": "middle",
+   "f_range": [
+    -0.000536589989999392,
+    0.0005343539976574441
+   ],
+   "identity": "inside",
+   "interaction": "beta/alpha",
+   "n_variants": 3,
+   "nuclide": "Rb87",
+   "object": "Phalaborwa",
+   "role": "primary",
+   "z_range": [
+    -0.22237909584059307,
+    0.08108665803887084
+   ]
+  }
+ },
+ "transfer_model-unresolved": [],
+ "transfer_outside": [],
+ "transfer_suggestive": [],
+ "verdict": "UNRESOLVED-INCOMPLETE: 2 identity rows in 1 interaction and 2 epoch classes; 0 cross-epoch pairs"
+}
