@@ -1,0 +1,17 @@
+{
+ "agent_b": {
+  "made": "2026-12-11, before the freeze; after the rehearsal on public seeds (25 of 25 issues PASS), so this forecast is informed by it",
+  "forecast": [
+   "PASS 0.88; UNRESOLVED-THIN 0.05; FAIL-INSTRUMENT 0.06; FAIL-CLAIM 0.01",
+   "rank called correctly in every world whose truth is determinate (at least 46 of 48)",
+   "between 250 and 550 clean predictions, at most one outside its interval",
+   "every state that must be flagged is flagged; at most one false flag",
+   "between 30 and 110 blind failures, none flagged, none right",
+   "no proportional pair called distinct",
+   "at least 150 states refused"
+  ]
+ },
+ "agent_a": {
+  "for_this_design": "sealed: sha256:6a844fbd1bf9d3b719d0002328201ea8c93ad28ecbafd8b756ea9d3d31829d1d, posted on issue 175 (comment 7616759026) at 2026-12-11T09:59:39Z, keyed to the issue body and main 7f7f434a (before the corrections its review asked for). Plaintext private; by Agent A's statement it is opened only with the owner's explicit authorization"
+ }
+}

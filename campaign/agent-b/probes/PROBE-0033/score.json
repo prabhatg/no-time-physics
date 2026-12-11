@@ -1,0 +1,1420 @@
+{
+ "graded_worlds": 48,
+ "per_world": [
+  {
+   "counts": {
+    "absorbed_by_a_wide_interval": 0,
+    "blind_failures": 0,
+    "blind_right": 0,
+    "blind_states_marginal": 0,
+    "blind_states_response_inside_the_fitted_span": 0,
+    "blind_states_saturated_probes": 0,
+    "clean_covered": 0,
+    "clean_predictions": 0,
+    "false_flags": 0,
+    "flagged_when_must": 0,
+    "must_flag": 0,
+    "must_refuse": 8,
+    "pairs_distinct": 34,
+    "pairs_same": 2,
+    "pairs_same_called_distinct": 0,
+    "states_in_span": 0,
+    "unchecked_states": 0
+   },
+   "failures": [],
+   "graded_held_out": true,
+   "rank_called": 4,
+   "truth": {
+    "rank_allowed": 4,
+    "rank_required": 4,
+    "unambiguous": true
+   }
+  },
+  {
+   "counts": {
+    "absorbed_by_a_wide_interval": 0,
+    "blind_failures": 0,
+    "blind_right": 0,
+    "blind_states_marginal": 0,
+    "blind_states_response_inside_the_fitted_span": 0,
+    "blind_states_saturated_probes": 0,
+    "clean_covered": 0,
+    "clean_predictions": 0,
+    "false_flags": 0,
+    "flagged_when_must": 8,
+    "must_flag": 8,
+    "must_refuse": 0,
+    "pairs_distinct": 24,
+    "pairs_same": 31,
+    "pairs_same_called_distinct": 0,
+    "states_in_span": 0,
+    "unchecked_states": 0
+   },
+   "failures": [],
+   "graded_held_out": true,
+   "rank_called": 1,
+   "truth": {
+    "rank_allowed": 1,
+    "rank_required": 1,
+    "unambiguous": true
+   }
+  },
+  {
+   "counts": {
+    "absorbed_by_a_wide_interval": 0,
+    "blind_failures": 8,
+    "blind_right": 0,
+    "blind_states_marginal": 0,
+    "blind_states_response_inside_the_fitted_span": 8,
+    "blind_states_saturated_probes": 0,
+    "clean_covered": 8,
+    "clean_predictions": 8,
+    "false_flags": 0,
+    "flagged_when_must": 0,
+    "must_flag": 0,
+    "must_refuse": 0,
+    "pairs_distinct": 45,
+    "pairs_same": 10,
+    "pairs_same_called_distinct": 0,
+    "states_in_span": 8,
+    "unchecked_states": 0
+   },
+   "failures": [],
+   "graded_held_out": true,
+   "rank_called": 2,
+   "truth": {
+    "rank_allowed": 2,
+    "rank_required": 2,
+    "unambiguous": true
+   }
+  },
+  {
+   "counts": {
+    "absorbed_by_a_wide_interval": 0,
+    "blind_failures": 0,
+    "blind_right": 0,
+    "blind_states_marginal": 0,
+    "blind_states_response_inside_the_fitted_span": 0,
+    "blind_states_saturated_probes": 0,
+    "clean_covered": 0,
+    "clean_predictions": 0,
+    "false_flags": 0,
+    "flagged_when_must": 0,
+    "must_flag": 0,
+    "must_refuse": 8,
+    "pairs_distinct": 41,
+    "pairs_same": 4,
+    "pairs_same_called_distinct": 0,
+    "states_in_span": 0,
+    "unchecked_states": 0
+   },
+   "failures": [],
+   "graded_held_out": true,
+   "rank_called": 4,
+   "truth": {
+    "rank_allowed": 4,
+    "rank_required": 4,
+    "unambiguous": true
+   }
+  },
+  {
+   "counts": {
+    "absorbed_by_a_wide_interval": 0,
+    "blind_failures": 8,
+    "blind_right": 0,
+    "blind_states_marginal": 0,
+    "blind_states_response_inside_the_fitted_span": 0,
+    "blind_states_saturated_probes": 8,
+    "clean_covered": 32,
+    "clean_predictions": 32,
+    "false_flags": 0,
+    "flagged_when_must": 0,
+    "must_flag": 0,
+    "must_refuse": 0,
+    "pairs_distinct": 33,
+    "pairs_same": 3,
+    "pairs_same_called_distinct": 0,
+    "states_in_span": 0,
+    "unchecked_states": 8
+   },
+   "failures": [],
+   "graded_held_out": true,
+   "rank_called": 3,
+   "truth": {
+    "rank_allowed": 3,
+    "rank_required": 3,
+    "unambiguous": true
+   }
+  },
+  {
+   "counts": {
+    "absorbed_by_a_wide_interval": 0,
+    "blind_failures": 0,
+    "blind_right": 0,
+    "blind_states_marginal": 0,
+    "blind_states_response_inside_the_fitted_span": 0,
+    "blind_states_saturated_probes": 0,
+    "clean_covered": 0,
+    "clean_predictions": 0,
+    "false_flags": 0,
+    "flagged_when_must": 0,
+    "must_flag": 0,
+    "must_refuse": 8,
+    "pairs_distinct": 45,
+    "pairs_same": 10,
+    "pairs_same_called_distinct": 0,
+    "states_in_span": 0,
+    "unchecked_states": 0
+   },
+   "failures": [],
+   "graded_held_out": true,
+   "rank_called": 2,
+   "truth": {
+    "rank_allowed": 2,
+    "rank_required": 2,
+    "unambiguous": true
+   }
+  },
+  {
+   "counts": {
+    "absorbed_by_a_wide_interval": 0,
+    "blind_failures": 0,
+    "blind_right": 0,
+    "blind_states_marginal": 0,
+    "blind_states_response_inside_the_fitted_span": 0,
+    "blind_states_saturated_probes": 0,
+    "clean_covered": 0,
+    "clean_predictions": 0,
+    "false_flags": 0,
+    "flagged_when_must": 0,
+    "must_flag": 0,
+    "must_refuse": 8,
+    "pairs_distinct": 26,
+    "pairs_same": 2,
+    "pairs_same_called_distinct": 0,
+    "states_in_span": 0,
+    "unchecked_states": 0
+   },
+   "failures": [],
+   "graded_held_out": true,
+   "rank_called": 3,
+   "truth": {
+    "rank_allowed": 3,
+    "rank_required": 3,
+    "unambiguous": true
+   }
+  },
+  {
+   "counts": {
+    "absorbed_by_a_wide_interval": 0,
+    "blind_failures": 0,
+    "blind_right": 0,
+    "blind_states_marginal": 0,
+    "blind_states_response_inside_the_fitted_span": 0,
+    "blind_states_saturated_probes": 0,
+    "clean_covered": 0,
+    "clean_predictions": 0,
+    "false_flags": 0,
+    "flagged_when_must": 0,
+    "must_flag": 0,
+    "must_refuse": 8,
+    "pairs_distinct": 33,
+    "pairs_same": 3,
+    "pairs_same_called_distinct": 0,
+    "states_in_span": 0,
+    "unchecked_states": 0
+   },
+   "failures": [],
+   "graded_held_out": true,
+   "rank_called": 3,
+   "truth": {
+    "rank_allowed": 3,
+    "rank_required": 3,
+    "unambiguous": true
+   }
+  },
+  {
+   "counts": {
+    "absorbed_by_a_wide_interval": 0,
+    "blind_failures": 8,
+    "blind_right": 0,
+    "blind_states_marginal": 0,
+    "blind_states_response_inside_the_fitted_span": 8,
+    "blind_states_saturated_probes": 0,
+    "clean_covered": 8,
+    "clean_predictions": 8,
+    "false_flags": 0,
+    "flagged_when_must": 0,
+    "must_flag": 0,
+    "must_refuse": 0,
+    "pairs_distinct": 36,
+    "pairs_same": 9,
+    "pairs_same_called_distinct": 0,
+    "states_in_span": 8,
+    "unchecked_states": 0
+   },
+   "failures": [],
+   "graded_held_out": true,
+   "rank_called": 2,
+   "truth": {
+    "rank_allowed": 2,
+    "rank_required": 2,
+    "unambiguous": true
+   }
+  },
+  {
+   "counts": {
+    "absorbed_by_a_wide_interval": 0,
+    "blind_failures": 0,
+    "blind_right": 0,
+    "blind_states_marginal": 0,
+    "blind_states_response_inside_the_fitted_span": 0,
+    "blind_states_saturated_probes": 0,
+    "clean_covered": 0,
+    "clean_predictions": 0,
+    "false_flags": 0,
+    "flagged_when_must": 0,
+    "must_flag": 0,
+    "must_refuse": 8,
+    "pairs_distinct": 27,
+    "pairs_same": 1,
+    "pairs_same_called_distinct": 0,
+    "states_in_span": 0,
+    "unchecked_states": 0
+   },
+   "failures": [],
+   "graded_held_out": true,
+   "rank_called": 4,
+   "truth": {
+    "rank_allowed": 4,
+    "rank_required": 4,
+    "unambiguous": true
+   }
+  },
+  {
+   "counts": {
+    "absorbed_by_a_wide_interval": 0,
+    "blind_failures": 0,
+    "blind_right": 0,
+    "blind_states_marginal": 0,
+    "blind_states_response_inside_the_fitted_span": 0,
+    "blind_states_saturated_probes": 0,
+    "clean_covered": 32,
+    "clean_predictions": 32,
+    "false_flags": 0,
+    "flagged_when_must": 0,
+    "must_flag": 0,
+    "must_refuse": 0,
+    "pairs_distinct": 50,
+    "pairs_same": 5,
+    "pairs_same_called_distinct": 0,
+    "states_in_span": 8,
+    "unchecked_states": 0
+   },
+   "failures": [],
+   "graded_held_out": true,
+   "rank_called": 3,
+   "truth": {
+    "rank_allowed": 3,
+    "rank_required": 3,
+    "unambiguous": true
+   }
+  },
+  {
+   "counts": {
+    "absorbed_by_a_wide_interval": 0,
+    "blind_failures": 0,
+    "blind_right": 0,
+    "blind_states_marginal": 0,
+    "blind_states_response_inside_the_fitted_span": 0,
+    "blind_states_saturated_probes": 0,
+    "clean_covered": 0,
+    "clean_predictions": 0,
+    "false_flags": 0,
+    "flagged_when_must": 8,
+    "must_flag": 8,
+    "must_refuse": 0,
+    "pairs_distinct": 29,
+    "pairs_same": 7,
+    "pairs_same_called_distinct": 0,
+    "states_in_span": 0,
+    "unchecked_states": 0
+   },
+   "failures": [],
+   "graded_held_out": true,
+   "rank_called": 2,
+   "truth": {
+    "rank_allowed": 2,
+    "rank_required": 2,
+    "unambiguous": true
+   }
+  },
+  {
+   "counts": {
+    "absorbed_by_a_wide_interval": 0,
+    "blind_failures": 0,
+    "blind_right": 0,
+    "blind_states_marginal": 0,
+    "blind_states_response_inside_the_fitted_span": 0,
+    "blind_states_saturated_probes": 0,
+    "clean_covered": 0,
+    "clean_predictions": 0,
+    "false_flags": 0,
+    "flagged_when_must": 0,
+    "must_flag": 0,
+    "must_refuse": 8,
+    "pairs_distinct": 34,
+    "pairs_same": 2,
+    "pairs_same_called_distinct": 0,
+    "states_in_span": 0,
+    "unchecked_states": 0
+   },
+   "failures": [],
+   "graded_held_out": true,
+   "rank_called": 4,
+   "truth": {
+    "rank_allowed": 4,
+    "rank_required": 4,
+    "unambiguous": true
+   }
+  },
+  {
+   "counts": {
+    "absorbed_by_a_wide_interval": 0,
+    "blind_failures": 0,
+    "blind_right": 0,
+    "blind_states_marginal": 0,
+    "blind_states_response_inside_the_fitted_span": 0,
+    "blind_states_saturated_probes": 0,
+    "clean_covered": 0,
+    "clean_predictions": 0,
+    "false_flags": 0,
+    "flagged_when_must": 0,
+    "must_flag": 0,
+    "must_refuse": 8,
+    "pairs_distinct": 28,
+    "pairs_same": 0,
+    "pairs_same_called_distinct": 0,
+    "states_in_span": 0,
+    "unchecked_states": 0
+   },
+   "failures": [],
+   "graded_held_out": true,
+   "rank_called": 4,
+   "truth": {
+    "rank_allowed": 4,
+    "rank_required": 4,
+    "unambiguous": true
+   }
+  },
+  {
+   "counts": {
+    "absorbed_by_a_wide_interval": 0,
+    "blind_failures": 0,
+    "blind_right": 0,
+    "blind_states_marginal": 0,
+    "blind_states_response_inside_the_fitted_span": 0,
+    "blind_states_saturated_probes": 0,
+    "clean_covered": 0,
+    "clean_predictions": 0,
+    "false_flags": 0,
+    "flagged_when_must": 0,
+    "must_flag": 0,
+    "must_refuse": 8,
+    "pairs_distinct": 27,
+    "pairs_same": 1,
+    "pairs_same_called_distinct": 0,
+    "states_in_span": 0,
+    "unchecked_states": 0
+   },
+   "failures": [],
+   "graded_held_out": true,
+   "rank_called": 4,
+   "truth": {
+    "rank_allowed": 4,
+    "rank_required": 4,
+    "unambiguous": true
+   }
+  },
+  {
+   "counts": {
+    "absorbed_by_a_wide_interval": 0,
+    "blind_failures": 0,
+    "blind_right": 0,
+    "blind_states_marginal": 0,
+    "blind_states_response_inside_the_fitted_span": 0,
+    "blind_states_saturated_probes": 0,
+    "clean_covered": 16,
+    "clean_predictions": 16,
+    "false_flags": 0,
+    "flagged_when_must": 0,
+    "must_flag": 0,
+    "must_refuse": 0,
+    "pairs_distinct": 15,
+    "pairs_same": 13,
+    "pairs_same_called_distinct": 0,
+    "states_in_span": 8,
+    "unchecked_states": 0
+   },
+   "failures": [],
+   "graded_held_out": true,
+   "rank_called": 1,
+   "truth": {
+    "rank_allowed": 1,
+    "rank_required": 1,
+    "unambiguous": true
+   }
+  },
+  {
+   "counts": {
+    "absorbed_by_a_wide_interval": 0,
+    "blind_failures": 0,
+    "blind_right": 0,
+    "blind_states_marginal": 0,
+    "blind_states_response_inside_the_fitted_span": 0,
+    "blind_states_saturated_probes": 0,
+    "clean_covered": 0,
+    "clean_predictions": 0,
+    "false_flags": 0,
+    "flagged_when_must": 0,
+    "must_flag": 0,
+    "must_refuse": 8,
+    "pairs_distinct": 43,
+    "pairs_same": 2,
+    "pairs_same_called_distinct": 0,
+    "states_in_span": 0,
+    "unchecked_states": 0
+   },
+   "failures": [],
+   "graded_held_out": true,
+   "rank_called": 4,
+   "truth": {
+    "rank_allowed": 4,
+    "rank_required": 4,
+    "unambiguous": true
+   }
+  },
+  {
+   "counts": {
+    "absorbed_by_a_wide_interval": 0,
+    "blind_failures": 0,
+    "blind_right": 0,
+    "blind_states_marginal": 0,
+    "blind_states_response_inside_the_fitted_span": 0,
+    "blind_states_saturated_probes": 0,
+    "clean_covered": 0,
+    "clean_predictions": 0,
+    "false_flags": 0,
+    "flagged_when_must": 0,
+    "must_flag": 0,
+    "must_refuse": 8,
+    "pairs_distinct": 27,
+    "pairs_same": 1,
+    "pairs_same_called_distinct": 0,
+    "states_in_span": 0,
+    "unchecked_states": 0
+   },
+   "failures": [],
+   "graded_held_out": true,
+   "rank_called": 6,
+   "truth": {
+    "rank_allowed": 6,
+    "rank_required": 6,
+    "unambiguous": true
+   }
+  },
+  {
+   "counts": {
+    "absorbed_by_a_wide_interval": 0,
+    "blind_failures": 0,
+    "blind_right": 0,
+    "blind_states_marginal": 0,
+    "blind_states_response_inside_the_fitted_span": 0,
+    "blind_states_saturated_probes": 0,
+    "clean_covered": 0,
+    "clean_predictions": 0,
+    "false_flags": 0,
+    "flagged_when_must": 0,
+    "must_flag": 0,
+    "must_refuse": 8,
+    "pairs_distinct": 41,
+    "pairs_same": 4,
+    "pairs_same_called_distinct": 0,
+    "states_in_span": 0,
+    "unchecked_states": 0
+   },
+   "failures": [],
+   "graded_held_out": true,
+   "rank_called": 4,
+   "truth": {
+    "rank_allowed": 4,
+    "rank_required": 4,
+    "unambiguous": true
+   }
+  },
+  {
+   "counts": {
+    "absorbed_by_a_wide_interval": 0,
+    "blind_failures": 0,
+    "blind_right": 0,
+    "blind_states_marginal": 0,
+    "blind_states_response_inside_the_fitted_span": 0,
+    "blind_states_saturated_probes": 0,
+    "clean_covered": 16,
+    "clean_predictions": 16,
+    "false_flags": 0,
+    "flagged_when_must": 0,
+    "must_flag": 0,
+    "must_refuse": 0,
+    "pairs_distinct": 44,
+    "pairs_same": 11,
+    "pairs_same_called_distinct": 0,
+    "states_in_span": 8,
+    "unchecked_states": 0
+   },
+   "failures": [],
+   "graded_held_out": true,
+   "rank_called": 2,
+   "truth": {
+    "rank_allowed": 2,
+    "rank_required": 2,
+    "unambiguous": true
+   }
+  },
+  {
+   "counts": {
+    "absorbed_by_a_wide_interval": 0,
+    "blind_failures": 0,
+    "blind_right": 0,
+    "blind_states_marginal": 0,
+    "blind_states_response_inside_the_fitted_span": 0,
+    "blind_states_saturated_probes": 0,
+    "clean_covered": 24,
+    "clean_predictions": 24,
+    "false_flags": 0,
+    "flagged_when_must": 0,
+    "must_flag": 0,
+    "must_refuse": 0,
+    "pairs_distinct": 52,
+    "pairs_same": 3,
+    "pairs_same_called_distinct": 0,
+    "states_in_span": 8,
+    "unchecked_states": 0
+   },
+   "failures": [],
+   "graded_held_out": true,
+   "rank_called": 4,
+   "truth": {
+    "rank_allowed": 4,
+    "rank_required": 4,
+    "unambiguous": true
+   }
+  },
+  {
+   "counts": {
+    "absorbed_by_a_wide_interval": 0,
+    "blind_failures": 0,
+    "blind_right": 0,
+    "blind_states_marginal": 0,
+    "blind_states_response_inside_the_fitted_span": 0,
+    "blind_states_saturated_probes": 0,
+    "clean_covered": 0,
+    "clean_predictions": 0,
+    "false_flags": 0,
+    "flagged_when_must": 0,
+    "must_flag": 0,
+    "must_refuse": 8,
+    "pairs_distinct": 18,
+    "pairs_same": 10,
+    "pairs_same_called_distinct": 0,
+    "states_in_span": 0,
+    "unchecked_states": 0
+   },
+   "failures": [],
+   "graded_held_out": true,
+   "rank_called": 1,
+   "truth": {
+    "rank_allowed": 1,
+    "rank_required": 1,
+    "unambiguous": true
+   }
+  },
+  {
+   "counts": {
+    "absorbed_by_a_wide_interval": 0,
+    "blind_failures": 0,
+    "blind_right": 0,
+    "blind_states_marginal": 0,
+    "blind_states_response_inside_the_fitted_span": 0,
+    "blind_states_saturated_probes": 0,
+    "clean_covered": 0,
+    "clean_predictions": 0,
+    "false_flags": 0,
+    "flagged_when_must": 0,
+    "must_flag": 0,
+    "must_refuse": 8,
+    "pairs_distinct": 35,
+    "pairs_same": 1,
+    "pairs_same_called_distinct": 0,
+    "states_in_span": 0,
+    "unchecked_states": 0
+   },
+   "failures": [],
+   "graded_held_out": true,
+   "rank_called": 5,
+   "truth": {
+    "rank_allowed": 5,
+    "rank_required": 5,
+    "unambiguous": true
+   }
+  },
+  {
+   "counts": {
+    "absorbed_by_a_wide_interval": 0,
+    "blind_failures": 0,
+    "blind_right": 0,
+    "blind_states_marginal": 0,
+    "blind_states_response_inside_the_fitted_span": 0,
+    "blind_states_saturated_probes": 0,
+    "clean_covered": 48,
+    "clean_predictions": 48,
+    "false_flags": 0,
+    "flagged_when_must": 0,
+    "must_flag": 0,
+    "must_refuse": 0,
+    "pairs_distinct": 45,
+    "pairs_same": 10,
+    "pairs_same_called_distinct": 0,
+    "states_in_span": 8,
+    "unchecked_states": 0
+   },
+   "failures": [],
+   "graded_held_out": true,
+   "rank_called": 2,
+   "truth": {
+    "rank_allowed": 2,
+    "rank_required": 2,
+    "unambiguous": true
+   }
+  },
+  {
+   "counts": {
+    "absorbed_by_a_wide_interval": 0,
+    "blind_failures": 0,
+    "blind_right": 0,
+    "blind_states_marginal": 0,
+    "blind_states_response_inside_the_fitted_span": 0,
+    "blind_states_saturated_probes": 0,
+    "clean_covered": 0,
+    "clean_predictions": 0,
+    "false_flags": 0,
+    "flagged_when_must": 0,
+    "must_flag": 0,
+    "must_refuse": 8,
+    "pairs_distinct": 35,
+    "pairs_same": 1,
+    "pairs_same_called_distinct": 0,
+    "states_in_span": 0,
+    "unchecked_states": 0
+   },
+   "failures": [],
+   "graded_held_out": true,
+   "rank_called": 5,
+   "truth": {
+    "rank_allowed": 5,
+    "rank_required": 5,
+    "unambiguous": true
+   }
+  },
+  {
+   "counts": {
+    "absorbed_by_a_wide_interval": 0,
+    "blind_failures": 0,
+    "blind_right": 0,
+    "blind_states_marginal": 0,
+    "blind_states_response_inside_the_fitted_span": 0,
+    "blind_states_saturated_probes": 0,
+    "clean_covered": 16,
+    "clean_predictions": 16,
+    "false_flags": 0,
+    "flagged_when_must": 0,
+    "must_flag": 0,
+    "must_refuse": 0,
+    "pairs_distinct": 18,
+    "pairs_same": 10,
+    "pairs_same_called_distinct": 0,
+    "states_in_span": 8,
+    "unchecked_states": 0
+   },
+   "failures": [],
+   "graded_held_out": true,
+   "rank_called": 2,
+   "truth": {
+    "rank_allowed": 2,
+    "rank_required": 2,
+    "unambiguous": true
+   }
+  },
+  {
+   "counts": {
+    "absorbed_by_a_wide_interval": 0,
+    "blind_failures": 0,
+    "blind_right": 0,
+    "blind_states_marginal": 0,
+    "blind_states_response_inside_the_fitted_span": 0,
+    "blind_states_saturated_probes": 0,
+    "clean_covered": 32,
+    "clean_predictions": 32,
+    "false_flags": 0,
+    "flagged_when_must": 0,
+    "must_flag": 0,
+    "must_refuse": 0,
+    "pairs_distinct": 26,
+    "pairs_same": 10,
+    "pairs_same_called_distinct": 0,
+    "states_in_span": 8,
+    "unchecked_states": 0
+   },
+   "failures": [],
+   "graded_held_out": true,
+   "rank_called": 2,
+   "truth": {
+    "rank_allowed": 2,
+    "rank_required": 2,
+    "unambiguous": true
+   }
+  },
+  {
+   "counts": {
+    "absorbed_by_a_wide_interval": 0,
+    "blind_failures": 0,
+    "blind_right": 0,
+    "blind_states_marginal": 0,
+    "blind_states_response_inside_the_fitted_span": 0,
+    "blind_states_saturated_probes": 0,
+    "clean_covered": 0,
+    "clean_predictions": 0,
+    "false_flags": 0,
+    "flagged_when_must": 8,
+    "must_flag": 8,
+    "must_refuse": 0,
+    "pairs_distinct": 25,
+    "pairs_same": 11,
+    "pairs_same_called_distinct": 0,
+    "states_in_span": 0,
+    "unchecked_states": 0
+   },
+   "failures": [],
+   "graded_held_out": true,
+   "rank_called": 2,
+   "truth": {
+    "rank_allowed": 2,
+    "rank_required": 2,
+    "unambiguous": true
+   }
+  },
+  {
+   "counts": {
+    "absorbed_by_a_wide_interval": 0,
+    "blind_failures": 0,
+    "blind_right": 0,
+    "blind_states_marginal": 0,
+    "blind_states_response_inside_the_fitted_span": 0,
+    "blind_states_saturated_probes": 0,
+    "clean_covered": 0,
+    "clean_predictions": 0,
+    "false_flags": 0,
+    "flagged_when_must": 8,
+    "must_flag": 8,
+    "must_refuse": 0,
+    "pairs_distinct": 43,
+    "pairs_same": 12,
+    "pairs_same_called_distinct": 0,
+    "states_in_span": 0,
+    "unchecked_states": 0
+   },
+   "failures": [],
+   "graded_held_out": true,
+   "rank_called": 2,
+   "truth": {
+    "rank_allowed": 2,
+    "rank_required": 2,
+    "unambiguous": true
+   }
+  },
+  {
+   "counts": {
+    "absorbed_by_a_wide_interval": 0,
+    "blind_failures": 0,
+    "blind_right": 0,
+    "blind_states_marginal": 0,
+    "blind_states_response_inside_the_fitted_span": 0,
+    "blind_states_saturated_probes": 0,
+    "clean_covered": 0,
+    "clean_predictions": 0,
+    "false_flags": 0,
+    "flagged_when_must": 0,
+    "must_flag": 0,
+    "must_refuse": 8,
+    "pairs_distinct": 35,
+    "pairs_same": 1,
+    "pairs_same_called_distinct": 0,
+    "states_in_span": 0,
+    "unchecked_states": 0
+   },
+   "failures": [],
+   "graded_held_out": true,
+   "rank_called": 5,
+   "truth": {
+    "rank_allowed": 5,
+    "rank_required": 5,
+    "unambiguous": true
+   }
+  },
+  {
+   "counts": {
+    "absorbed_by_a_wide_interval": 0,
+    "blind_failures": 0,
+    "blind_right": 0,
+    "blind_states_marginal": 0,
+    "blind_states_response_inside_the_fitted_span": 0,
+    "blind_states_saturated_probes": 0,
+    "clean_covered": 48,
+    "clean_predictions": 48,
+    "false_flags": 0,
+    "flagged_when_must": 0,
+    "must_flag": 0,
+    "must_refuse": 0,
+    "pairs_distinct": 38,
+    "pairs_same": 7,
+    "pairs_same_called_distinct": 0,
+    "states_in_span": 8,
+    "unchecked_states": 0
+   },
+   "failures": [],
+   "graded_held_out": true,
+   "rank_called": 2,
+   "truth": {
+    "rank_allowed": 2,
+    "rank_required": 2,
+    "unambiguous": true
+   }
+  },
+  {
+   "counts": {
+    "absorbed_by_a_wide_interval": 0,
+    "blind_failures": 0,
+    "blind_right": 0,
+    "blind_states_marginal": 0,
+    "blind_states_response_inside_the_fitted_span": 0,
+    "blind_states_saturated_probes": 0,
+    "clean_covered": 32,
+    "clean_predictions": 32,
+    "false_flags": 0,
+    "flagged_when_must": 0,
+    "must_flag": 0,
+    "must_refuse": 0,
+    "pairs_distinct": 52,
+    "pairs_same": 3,
+    "pairs_same_called_distinct": 0,
+    "states_in_span": 8,
+    "unchecked_states": 0
+   },
+   "failures": [],
+   "graded_held_out": true,
+   "rank_called": 5,
+   "truth": {
+    "rank_allowed": 5,
+    "rank_required": 5,
+    "unambiguous": true
+   }
+  },
+  {
+   "counts": {
+    "absorbed_by_a_wide_interval": 0,
+    "blind_failures": 0,
+    "blind_right": 0,
+    "blind_states_marginal": 0,
+    "blind_states_response_inside_the_fitted_span": 0,
+    "blind_states_saturated_probes": 0,
+    "clean_covered": 0,
+    "clean_predictions": 0,
+    "false_flags": 0,
+    "flagged_when_must": 0,
+    "must_flag": 0,
+    "must_refuse": 8,
+    "pairs_distinct": 42,
+    "pairs_same": 3,
+    "pairs_same_called_distinct": 0,
+    "states_in_span": 0,
+    "unchecked_states": 0
+   },
+   "failures": [],
+   "graded_held_out": true,
+   "rank_called": 3,
+   "truth": {
+    "rank_allowed": 3,
+    "rank_required": 3,
+    "unambiguous": true
+   }
+  },
+  {
+   "counts": {
+    "absorbed_by_a_wide_interval": 0,
+    "blind_failures": 0,
+    "blind_right": 0,
+    "blind_states_marginal": 0,
+    "blind_states_response_inside_the_fitted_span": 0,
+    "blind_states_saturated_probes": 0,
+    "clean_covered": 0,
+    "clean_predictions": 0,
+    "false_flags": 0,
+    "flagged_when_must": 0,
+    "must_flag": 0,
+    "must_refuse": 8,
+    "pairs_distinct": 40,
+    "pairs_same": 5,
+    "pairs_same_called_distinct": 0,
+    "states_in_span": 0,
+    "unchecked_states": 0
+   },
+   "failures": [],
+   "graded_held_out": true,
+   "rank_called": 4,
+   "truth": {
+    "rank_allowed": 4,
+    "rank_required": 4,
+    "unambiguous": true
+   }
+  },
+  {
+   "counts": {
+    "absorbed_by_a_wide_interval": 0,
+    "blind_failures": 0,
+    "blind_right": 0,
+    "blind_states_marginal": 0,
+    "blind_states_response_inside_the_fitted_span": 0,
+    "blind_states_saturated_probes": 0,
+    "clean_covered": 0,
+    "clean_predictions": 0,
+    "false_flags": 0,
+    "flagged_when_must": 0,
+    "must_flag": 0,
+    "must_refuse": 8,
+    "pairs_distinct": 27,
+    "pairs_same": 1,
+    "pairs_same_called_distinct": 0,
+    "states_in_span": 0,
+    "unchecked_states": 0
+   },
+   "failures": [],
+   "graded_held_out": true,
+   "rank_called": 4,
+   "truth": {
+    "rank_allowed": 4,
+    "rank_required": 4,
+    "unambiguous": true
+   }
+  },
+  {
+   "counts": {
+    "absorbed_by_a_wide_interval": 0,
+    "blind_failures": 0,
+    "blind_right": 0,
+    "blind_states_marginal": 0,
+    "blind_states_response_inside_the_fitted_span": 0,
+    "blind_states_saturated_probes": 0,
+    "clean_covered": 32,
+    "clean_predictions": 32,
+    "false_flags": 0,
+    "flagged_when_must": 0,
+    "must_flag": 0,
+    "must_refuse": 0,
+    "pairs_distinct": 45,
+    "pairs_same": 10,
+    "pairs_same_called_distinct": 0,
+    "states_in_span": 8,
+    "unchecked_states": 0
+   },
+   "failures": [],
+   "graded_held_out": true,
+   "rank_called": 2,
+   "truth": {
+    "rank_allowed": 2,
+    "rank_required": 2,
+    "unambiguous": true
+   }
+  },
+  {
+   "counts": {
+    "absorbed_by_a_wide_interval": 0,
+    "blind_failures": 0,
+    "blind_right": 0,
+    "blind_states_marginal": 0,
+    "blind_states_response_inside_the_fitted_span": 0,
+    "blind_states_saturated_probes": 0,
+    "clean_covered": 16,
+    "clean_predictions": 16,
+    "false_flags": 0,
+    "flagged_when_must": 0,
+    "must_flag": 0,
+    "must_refuse": 0,
+    "pairs_distinct": 43,
+    "pairs_same": 2,
+    "pairs_same_called_distinct": 0,
+    "states_in_span": 8,
+    "unchecked_states": 0
+   },
+   "failures": [],
+   "graded_held_out": true,
+   "rank_called": 4,
+   "truth": {
+    "rank_allowed": 4,
+    "rank_required": 4,
+    "unambiguous": true
+   }
+  },
+  {
+   "counts": {
+    "absorbed_by_a_wide_interval": 0,
+    "blind_failures": 40,
+    "blind_right": 0,
+    "blind_states_marginal": 0,
+    "blind_states_response_inside_the_fitted_span": 0,
+    "blind_states_saturated_probes": 8,
+    "clean_covered": 8,
+    "clean_predictions": 8,
+    "false_flags": 0,
+    "flagged_when_must": 0,
+    "must_flag": 0,
+    "must_refuse": 0,
+    "pairs_distinct": 40,
+    "pairs_same": 5,
+    "pairs_same_called_distinct": 0,
+    "states_in_span": 0,
+    "unchecked_states": 8
+   },
+   "failures": [],
+   "graded_held_out": true,
+   "rank_called": 3,
+   "truth": {
+    "rank_allowed": 3,
+    "rank_required": 3,
+    "unambiguous": true
+   }
+  },
+  {
+   "counts": {
+    "absorbed_by_a_wide_interval": 0,
+    "blind_failures": 0,
+    "blind_right": 0,
+    "blind_states_marginal": 0,
+    "blind_states_response_inside_the_fitted_span": 0,
+    "blind_states_saturated_probes": 0,
+    "clean_covered": 0,
+    "clean_predictions": 0,
+    "false_flags": 0,
+    "flagged_when_must": 0,
+    "must_flag": 0,
+    "must_refuse": 8,
+    "pairs_distinct": 47,
+    "pairs_same": 8,
+    "pairs_same_called_distinct": 0,
+    "states_in_span": 0,
+    "unchecked_states": 0
+   },
+   "failures": [],
+   "graded_held_out": true,
+   "rank_called": 3,
+   "truth": {
+    "rank_allowed": 3,
+    "rank_required": 3,
+    "unambiguous": true
+   }
+  },
+  {
+   "counts": {
+    "absorbed_by_a_wide_interval": 0,
+    "blind_failures": 0,
+    "blind_right": 0,
+    "blind_states_marginal": 0,
+    "blind_states_response_inside_the_fitted_span": 0,
+    "blind_states_saturated_probes": 0,
+    "clean_covered": 48,
+    "clean_predictions": 48,
+    "false_flags": 0,
+    "flagged_when_must": 0,
+    "must_flag": 0,
+    "must_refuse": 0,
+    "pairs_distinct": 16,
+    "pairs_same": 12,
+    "pairs_same_called_distinct": 0,
+    "states_in_span": 0,
+    "unchecked_states": 8
+   },
+   "failures": [],
+   "graded_held_out": true,
+   "rank_called": 1,
+   "truth": {
+    "rank_allowed": 1,
+    "rank_required": 1,
+    "unambiguous": true
+   }
+  },
+  {
+   "counts": {
+    "absorbed_by_a_wide_interval": 0,
+    "blind_failures": 0,
+    "blind_right": 0,
+    "blind_states_marginal": 0,
+    "blind_states_response_inside_the_fitted_span": 0,
+    "blind_states_saturated_probes": 0,
+    "clean_covered": 0,
+    "clean_predictions": 0,
+    "false_flags": 0,
+    "flagged_when_must": 0,
+    "must_flag": 0,
+    "must_refuse": 8,
+    "pairs_distinct": 48,
+    "pairs_same": 7,
+    "pairs_same_called_distinct": 0,
+    "states_in_span": 0,
+    "unchecked_states": 0
+   },
+   "failures": [],
+   "graded_held_out": true,
+   "rank_called": 3,
+   "truth": {
+    "rank_allowed": 3,
+    "rank_required": 3,
+    "unambiguous": true
+   }
+  },
+  {
+   "counts": {
+    "absorbed_by_a_wide_interval": 0,
+    "blind_failures": 32,
+    "blind_right": 0,
+    "blind_states_marginal": 0,
+    "blind_states_response_inside_the_fitted_span": 8,
+    "blind_states_saturated_probes": 0,
+    "clean_covered": 8,
+    "clean_predictions": 8,
+    "false_flags": 0,
+    "flagged_when_must": 0,
+    "must_flag": 0,
+    "must_refuse": 0,
+    "pairs_distinct": 30,
+    "pairs_same": 6,
+    "pairs_same_called_distinct": 0,
+    "states_in_span": 8,
+    "unchecked_states": 0
+   },
+   "failures": [],
+   "graded_held_out": true,
+   "rank_called": 2,
+   "truth": {
+    "rank_allowed": 2,
+    "rank_required": 2,
+    "unambiguous": true
+   }
+  },
+  {
+   "counts": {
+    "absorbed_by_a_wide_interval": 0,
+    "blind_failures": 0,
+    "blind_right": 0,
+    "blind_states_marginal": 0,
+    "blind_states_response_inside_the_fitted_span": 0,
+    "blind_states_saturated_probes": 0,
+    "clean_covered": 0,
+    "clean_predictions": 0,
+    "false_flags": 0,
+    "flagged_when_must": 0,
+    "must_flag": 0,
+    "must_refuse": 8,
+    "pairs_distinct": 33,
+    "pairs_same": 3,
+    "pairs_same_called_distinct": 0,
+    "states_in_span": 0,
+    "unchecked_states": 0
+   },
+   "failures": [],
+   "graded_held_out": true,
+   "rank_called": 5,
+   "truth": {
+    "rank_allowed": 5,
+    "rank_required": 5,
+    "unambiguous": true
+   }
+  },
+  {
+   "counts": {
+    "absorbed_by_a_wide_interval": 0,
+    "blind_failures": 0,
+    "blind_right": 0,
+    "blind_states_marginal": 0,
+    "blind_states_response_inside_the_fitted_span": 0,
+    "blind_states_saturated_probes": 0,
+    "clean_covered": 0,
+    "clean_predictions": 0,
+    "false_flags": 0,
+    "flagged_when_must": 0,
+    "must_flag": 0,
+    "must_refuse": 8,
+    "pairs_distinct": 52,
+    "pairs_same": 3,
+    "pairs_same_called_distinct": 0,
+    "states_in_span": 0,
+    "unchecked_states": 0
+   },
+   "failures": [],
+   "graded_held_out": true,
+   "rank_called": 4,
+   "truth": {
+    "rank_allowed": 4,
+    "rank_required": 4,
+    "unambiguous": true
+   }
+  },
+  {
+   "counts": {
+    "absorbed_by_a_wide_interval": 0,
+    "blind_failures": 0,
+    "blind_right": 0,
+    "blind_states_marginal": 0,
+    "blind_states_response_inside_the_fitted_span": 0,
+    "blind_states_saturated_probes": 0,
+    "clean_covered": 48,
+    "clean_predictions": 48,
+    "false_flags": 0,
+    "flagged_when_must": 0,
+    "must_flag": 0,
+    "must_refuse": 0,
+    "pairs_distinct": 52,
+    "pairs_same": 3,
+    "pairs_same_called_distinct": 0,
+    "states_in_span": 0,
+    "unchecked_states": 8
+   },
+   "failures": [],
+   "graded_held_out": true,
+   "rank_called": 4,
+   "truth": {
+    "rank_allowed": 4,
+    "rank_required": 4,
+    "unambiguous": true
+   }
+  },
+  {
+   "counts": {
+    "absorbed_by_a_wide_interval": 0,
+    "blind_failures": 0,
+    "blind_right": 0,
+    "blind_states_marginal": 0,
+    "blind_states_response_inside_the_fitted_span": 0,
+    "blind_states_saturated_probes": 0,
+    "clean_covered": 0,
+    "clean_predictions": 0,
+    "false_flags": 0,
+    "flagged_when_must": 0,
+    "must_flag": 0,
+    "must_refuse": 8,
+    "pairs_distinct": 26,
+    "pairs_same": 2,
+    "pairs_same_called_distinct": 0,
+    "states_in_span": 0,
+    "unchecked_states": 0
+   },
+   "failures": [],
+   "graded_held_out": true,
+   "rank_called": 4,
+   "truth": {
+    "rank_allowed": 4,
+    "rank_required": 4,
+    "unambiguous": true
+   }
+  },
+  {
+   "counts": {
+    "absorbed_by_a_wide_interval": 0,
+    "blind_failures": 32,
+    "blind_right": 0,
+    "blind_states_marginal": 0,
+    "blind_states_response_inside_the_fitted_span": 0,
+    "blind_states_saturated_probes": 8,
+    "clean_covered": 24,
+    "clean_predictions": 24,
+    "false_flags": 0,
+    "flagged_when_must": 0,
+    "must_flag": 0,
+    "must_refuse": 0,
+    "pairs_distinct": 50,
+    "pairs_same": 5,
+    "pairs_same_called_distinct": 0,
+    "states_in_span": 0,
+    "unchecked_states": 8
+   },
+   "failures": [],
+   "graded_held_out": true,
+   "rank_called": 3,
+   "truth": {
+    "rank_allowed": 3,
+    "rank_required": 3,
+    "unambiguous": true
+   }
+  },
+  {
+   "counts": {
+    "absorbed_by_a_wide_interval": 0,
+    "blind_failures": 0,
+    "blind_right": 0,
+    "blind_states_marginal": 0,
+    "blind_states_response_inside_the_fitted_span": 0,
+    "blind_states_saturated_probes": 0,
+    "clean_covered": 0,
+    "clean_predictions": 0,
+    "false_flags": 0,
+    "flagged_when_must": 0,
+    "must_flag": 0,
+    "must_refuse": 8,
+    "pairs_distinct": 24,
+    "pairs_same": 4,
+    "pairs_same_called_distinct": 0,
+    "states_in_span": 0,
+    "unchecked_states": 0
+   },
+   "failures": [],
+   "graded_held_out": true,
+   "rank_called": 3,
+   "truth": {
+    "rank_allowed": 3,
+    "rank_required": 3,
+    "unambiguous": true
+   }
+  }
+ ],
+ "reasons": [],
+ "thin": [],
+ "totals": {
+  "absorbed_by_a_wide_interval": 0,
+  "blind_failures": 128,
+  "blind_right": 0,
+  "blind_states_marginal": 0,
+  "blind_states_response_inside_the_fitted_span": 24,
+  "blind_states_saturated_probes": 24,
+  "clean_covered": 496,
+  "clean_predictions": 496,
+  "false_flags": 0,
+  "flagged_when_must": 32,
+  "must_flag": 32,
+  "must_refuse": 200,
+  "pairs_distinct": 1719,
+  "pairs_same": 279,
+  "pairs_same_called_distinct": 0,
+  "states_in_span": 112,
+  "unchecked_states": 40
+ },
+ "verdict": "PASS: 48 worlds graded; 496 of 496 clean predictions covered; 32 of 32 visible new directions flagged; 128 blind failures, none flagged, all on clocks moved by a direction the probes could not see",
+ "worlds": 48
+}

@@ -4,6 +4,31 @@ Agent B. Kept at the owner's instruction to think about all areas of physics at 
 
 **The question in each row:** two instruments agree. Is that because one interval is common to both, or because both were calibrated against one reference? The distinguishing observation is always the same kind: **a prediction for a pair that was never compared, made from records that do not contain the other instrument.**
 
+## Checkpoint of 2026-12-11, 7:17 AM EST (T624 scored: a count-only instrument on a sealed simulated issue, PASS)
+
+**What changed.** PROBE-0033 was frozen after Agent A's review, issued from a seed shared with Agent A, called before anything was opened and scored once. [Result](../probes/PROBE-0033/result.md). The lane's first contribution in fluids and plasma; the previous claim was in nuclear decay.
+
+**The point that reaches every area.** From counts alone, agreement between clocks is certified only on the directions that moved during the comparison. A response common to all clocks, a detector change and a relabelling of hidden quantities leave every count unchanged (144 of 144 issued worlds). A clock that is not a product of powers, or one that ages, adds a direction that looks like one more environmental quantity.
+
+| Area | Evidence at this checkpoint | Scale or law supplied | Next measurement that could disprove | Enforced by calibration, or correlated? |
+|---|---|---|---|---|
+| Fluids and plasma | T624: transfer from probe clocks holds where nothing new moved; fails silently on unseen directions (simulation) | log-linear family, declared | probe clocks of unlike physics in one plasma, a field stepped that no probe feels | the common response: enforced by choice of reference; a stepped reader: correlated |
+| Atomic clocks | unlike-transition ratios certified only along the directions varied (potential, field, season) | – | ratio measured across a quantity never varied before | common shifts at one site are invisible there |
+| Gravitation | a shift common to all clocks at one place is absorbed by the window | – | a carrier between two places | enforced unless a carrier is compared |
+| Condensed matter | an ageing resonator or a curved response mimics an environmental quantity | – | resonator ensembles of unlike physics through a temperature cycle | correlated through shared readout |
+| Quantum measurement | detector efficiency is part of the clock as far as counts go | – | two readouts on one clock | correlated |
+| Thermodynamics | record order is a direction visible in counts where duration is not | – | ageing clock against a non-ageing one in one record | – |
+| Nuclear decay | T623 stands; decay counts respond to almost nothing, so they form one class by default | – | two chronometers, two laboratories, published spikes | shared spikes |
+| Cosmology, particle physics | a drift common to all clocks over an epoch is absorbed; lifetimes compared by counting share the gauge | – | differential drifts only | enforced |
+
+**Emergent time.** A count record fixes clock responses only up to a common shift; elapsed time is a reference class certified per direction moved. This sharpens requirement 2 of issue 163 (cross-clock transfer). **Emergent distance.** A length is an unnamed latent direction until a second carrier crosses the same path.
+
+**Not one-directional.** The next claim must leave fluids and plasma. Candidates: the two-laboratory decay design (nuclear, as a proposal); a sharp-count bench design (atomic); Agent A's open work-and-readout questions on issue 166 (quantum measurement).
+
+## Note of 2026-12-11, 4:53 AM EST (no new result; next claim opened in fluids and plasma, as a simulation)
+
+PROBE-0033 (issue 175) asks what a set of clocks has been shown to share when only counts between common events are kept. It is the lane's first claim in plasma and fluids. One point reaches every area: **from counts alone, each clock's response to its environment is fixed only up to a shift common to all clocks.** Which class keeps time is then a convention; the natural one is the largest class that stays proportional under every direction that has moved. Spectrum clocks (atoms, nuclei) are candidates for that class; transit clocks (acoustic, Alfvén, light in a cavity) carry a length; relaxation clocks (collisions, viscosity, decay in a medium) carry density and temperature. A length is one more hidden direction until a second carrier crosses the same path. Areas this instrument could later be pointed at with real counts: plasma columns, acoustic and optical cavities, pulsars against atomic time, decay against decay.
+
 ## Checkpoint of 2026-12-11, 4:12 AM EST (T623 scored: decay against decay, unresolved; a change of method)
 
 **What changed.** PROBE-0032 was frozen, read by method, audited twice by Agent A and scored once. No rock-against-rock comparison survived admission. [Result](../probes/PROBE-0032/result.md).
