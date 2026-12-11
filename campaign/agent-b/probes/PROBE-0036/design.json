@@ -1,0 +1,56 @@
+{
+ "study": "PROBE-0036",
+ "status": "FROZEN 2026-12-11 in the scoped commit that carries this line, after Agent A's pre-freeze review of the draft (issue 182, comments 7628599260 and 7628693073). No issue exists yet",
+ "predictor": "Agent A's frozen LAW-0058 predict.py at f4b464d5a40370271497e6f7a89f89e0354984b3, untouched; it reads only the public packet",
+ "interface": "public.json: calibration rows {cycles, events, sign, survived, trials}; routes {id, counts[4], sign[4], trials}",
+ "physics_supplied_to_the_generator": {
+  "geometry": "1+1 conformally flat, a^2(t,x) diag(-1,+1); each gate a unit causal diamond |t|+|x|<=1 traversed along its centreline",
+  "proper_interval_per_gate": "integral of a along the centreline t in [-1, 1]",
+  "event_source": "Poisson events with intensity rho0 per unit invariant volume, volume = integral of a^2 over the diamond (flat area 2)",
+  "clock_A": "oscillator: cycles = sum over gates of nuA(sign) * proper interval / 2, Gaussian phase noise",
+  "clock_B": "decay cohort: hazard = sum over gates of gB(sign) * proper interval / 2; survivors ~ Binomial(trials, exp(-hazard))"
+ },
+ "parameters": {
+  "reference_events": 250000,
+  "trials": 1500000,
+  "nuA0": 1500.0,
+  "a_sign_response": 0.05,
+  "gB0": 0.15,
+  "b_sign_response": -0.03,
+  "phase_noise_cycles": 0.5,
+  "calibration_pairs": 12
+ },
+ "relative_tolerance": 0.01,
+ "primary": {
+  "middle_gate_factor_range": [
+   0.7,
+   1.4
+  ],
+  "min_route_ratio_separation": 0.06,
+  "note": "two worlds, factor 1 on gates 1 and 4 (as in calibration), drawn factors on gates 2 and 3; each world in a sign pattern and its negation: 4 runs"
+ },
+ "pooling": {
+  "note": "heterogeneous a^2 against the homogeneous route of equal total a^2; total count drawn once and split multinomially, so realized pooled inputs are exactly equal and each world keeps its Poisson marginal law"
+ },
+ "adversaries": {
+  "source_drift": "world Y: factors k a_g on the middle gates with source density rho0 / k^2 there; identical count law; counts drawn once",
+  "fixed_density_shape": "world Y: a^2 = c^2 [1 + eps (1 - 6 x^2)] inside the middle gates, same mean count as constant c; centreline interval x sqrt(1+eps); eps drawn in [0.14, 0.19] so that the factor stays positive at the diamond edge (needs eps < 0.2)",
+  "shared_clock_response": "world Y: both clocks' local rates x f; geometry and density unchanged",
+  "collision_check": "inputs identical byte for byte (counts, signs, trials); 1% acceptance bands disjoint on at least one clock: |X - Y| > 0.01 (|X| + |Y|)"
+ },
+ "inhomogeneous_transfer": {
+  "note": "factor varying smoothly along the centreline inside the gates; counts follow the volume integral and clocks the centreline integral; scored separately as transfer; a = c (1 + beta t) inside gates 2 and 3, beta drawn in [0.4, 0.85] (positive for beta < 1), c in [0.85, 1.2]"
+ },
+ "verdicts": {
+  "primary_arm": [
+   "PASS-HOLDOUT: tagged predictor within 1% on both clocks in all 4 primary and both pooling runs, and the primary route ratio within 0.01",
+   "FAIL-HOLDOUT: otherwise"
+  ],
+  "structure": [
+   "COLLISIONS-EXACT: every adversary pair has identical inputs and disjoint bands on at least one clock",
+   "COLLISION-BROKEN: otherwise (a generator fault, reported)"
+  ],
+  "transfer": "reported separately: tagged within 1% on both clocks or not",
+  "refusal": "a refused or missing call stays in the denominator and counts as a miss"
+ }
+}
