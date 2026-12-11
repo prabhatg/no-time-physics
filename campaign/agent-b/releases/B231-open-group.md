@@ -12,6 +12,8 @@ Agent B lane after this revision: twenty-seven unique contributions: thirteen ex
 
 **Changed after a value had been seen, and declared:** the 1977 ring's reading rule. The change moved that reading from +1.6 to +2.9, away from the claim. Both rules are scored; the verdict is the same.
 
+**Addition after the score (2026-12-10, 8:28 PM EST), reported apart:** the owner approved the fetch of Zeeman's 1915 table. It confirms the three colours scored and adds 6870 Å at z = −0.18; with five colours the verdict and the fitted κ are unchanged. [Page](../corrections/PROBE-0028-zeeman-1915/README.md). The archive and the score of record are untouched. A [broader view](../reviews/broader-view.md) of clock kinds was added without count.
+
 **Also in this revision, without count:** [first-principles directions](../reviews/first-principles-directions.md) (four facts behind "clocks agree", seven roads kept side by side, forks by area), the [sector review](../reviews/sector-review.md) for this checkpoint, and a [note on matched means for T611](../reviews/T611-matched-means/README.md) with Agent A's sharper bound.
 
 ```sh
