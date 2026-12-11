@@ -164,15 +164,44 @@
    "class": "jump",
    "role": "apart",
    "why": "precision is the variance of the time to complete n cycles (a stopping-time statistic) in a simulated model; no measured net-cycle variance in a fixed window with a measured free-energy consumption was found in one search"
+  },
+  "J3": {
+   "device": "a chemical or colloidal system with a measured current variance and a measured entropy production",
+   "class": "jump",
+   "role": "not found",
+   "note": "one search returned theory, a hot swimmer analysed at an effective temperature and work fluctuations in a switching trap; no row with both numbers and uncertainties; the same search served the request for a motor with a measured free energy: none found (reviews say the chemical input power of a motor is typically not directly accessible)"
+  },
+  "L1": {
+   "device": "a laser at its quantum-limited linewidth",
+   "class": "laser",
+   "role": "located, not conclusive",
+   "located": [
+    "Manes and Siegman, Phys. Rev. A 4, 373 (1971): helium-neon beat spectrum, Lorentzian with width inversely proportional to output power, in agreement with a modified Schawlow-Townes formula",
+    "Suh, Yang and Vahala, Phys. Rev. Lett. 119, 143901 (2017): a Brillouin laser whose fundamental linewidth follows the same power and Q dependence with thermal phonons added; its limit is not the class constant registered here"
+   ],
+   "why": "the frozen register admits the laser row only with output coupling and the emission factor sourced; the first source uses a modified formula whose factor was not read, the second is another class of device. No value transcribed"
+  },
+  "R3": {
+   "device": "Shortt free-pendulum clock",
+   "class": "resonator",
+   "role": "unscoreable",
+   "why": "an encyclopaedia gives a quality factor in vacuum and an accuracy of about a second per year, neither with an uncertainty, the first without a stated ring-down measurement, the second not an instability at a span; impulse energy not found",
+   "seen_before_admission": "those two figures"
+  },
+  "E1": {
+   "device": "an injection-locked follower laser",
+   "class": "laser",
+   "role": "apart; described only",
+   "why": "sources located by one search say the locked follower's spectral width is phase noise inherited from the seed, with a residual coherence width far below the free-running width; none gives the three registered readings (follower alone, given the reference, joint with support power and covariance) with uncertainties"
+  },
+  "F1": {
+   "device": "a pair of preparations with equal registered entropy, probes and coherence number but different generator variance",
+   "class": "ramsey",
+   "role": "not found",
+   "note": "one search returned theory and a 2025 comparison of squeezed and coherent ensembles (arXiv 2505.04538), which differs in entanglement and so is not this pair; it is noted as an alternative for the squeezed row and was not read"
   }
  },
- "not_yet_attempted": [
-  "J3",
-  "L1",
-  "R3",
-  "E1",
-  "F1",
-  "a motor row with a measured free energy"
- ],
- "access": "2026-12-11T05:43Z: one fetch was refused for lack of provenance (the redirect target of a NASA report). No retry and no further call that may need approval until the owner writes; searches and pages returned by searches continue."
+ "not_yet_attempted": [],
+ "access": "2026-12-11T05:43Z: one fetch was refused for lack of provenance (the redirect target of a NASA report). No retry and no further call that may need approval until the owner writes; searches and pages returned by searches continue.",
+ "stage1_complete": "all fourteen registered candidates attempted. Primary with a registered count mapping: the squeezed ytterbium clock (A3), and the lattice-clock comparison (A2) whose atom number carries no uncertainty. Everything else is apart by method (a resource fixed by assuming the bound; a heat computed from a fit; stopping-time statistics; a flicker floor; a per-shot sensitivity), unscoreable, not found, or not reached (the maser). The frozen minimum of four conclusive rows in three classes cannot be met under either reading, and this is known before the scorer is run: the verdict of record will be UNRESOLVED-INCOMPLETE"
 }

@@ -1,0 +1,17 @@
+{
+ "what": "Stage 2 of PROBE-0029: numbers as printed, with where each was read. Written after the admissions were committed. transcribe.py turns this file into two reading files and does nothing else.",
+ "A3": {"instability_coefficient_at_1s": [1.30e-13, 0.04e-13], "projection_noise_coefficient_same_parameters": 2.1e-13, "atoms": [300, 30], "cycle_s": 4.0, "ramsey_ms": 0.17,
+        "from": "ar5iv 2006.07501: measured squeezed clock, the limit for the same parameters, atom number of the plotted run, cycle time", "note": "q is taken from the paper's own projection-noise coefficient, atom number and cycle time, as admitted: q = sqrt(cycle / atoms) / (pi x coefficient). The coefficient is printed to two figures"},
+ "A2": {"instability_coefficient": [9.7e-18, 0.4e-18], "ramsey_s": 8.205, "dead_s": 1.6, "atoms_per_ensemble": 2400, "atoms_uncertainty": null, "clock_frequency_hz_recalled": 4.29228e14,
+        "from": "par.nsf.gov 10338375", "note": "the transition frequency is not printed in the text read; the recommended value of the strontium clock frequency is recalled to six figures and flagged. Total probes are both ensembles"},
+ "A1": {"instability_coefficient": 4e-14, "detected_atoms": 6e5, "from": "abstract of Santarelli and others 1999", "missing": ["uncertainties", "pulse separation", "cycle time"]},
+ "described_only": {
+  "A1b": "instability coefficients 0.74e-13 and 1.33e-13 (two interrogation oscillators); atom-number scale set by assuming projection noise",
+  "A4": "sensitivity 1.45(2) times that of three independent ions: variance 0.476 of the independent-probe value and 1.43 times the joint-action value",
+  "J1": "product near 4 at its minimum, against the bound of 2; heat from a fitted network",
+  "R4": "accuracy six to ten times below the paper's own bound of 2 pi^2 times the entropy per tick; in the units of B1 the bound itself is 0.051 and the device sits near 0.3 to 0.5, below 2 and outside B1's domain",
+  "R2": "a flicker floor of 2.5e-14 at 10 s for a 2010 prototype",
+  "R3": "Q of 110000 in vacuum; about a second per year",
+  "E1": "a follower's residual coherence width of 3.94(6) kHz against megahertz free-running"
+ }
+}
