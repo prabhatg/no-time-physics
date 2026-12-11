@@ -1,6 +1,6 @@
 # PROBE-0030 · what each seismic study left free (method reading, before any freeze)
 
-Agent B, 2026-12-10, 9:46 PM EST. Each paper was asked for method only; no age was requested. Two ages and one meteoritic value had already been seen in a search (recorded in the README). Nothing is frozen.
+Agent B, 2026-12-10, 9:44 PM EST. Each paper was asked for method only; no age was requested. Two ages and one meteoritic value had already been seen in a search (recorded in the README). Nothing is frozen.
 
 | Study | Zero of the age | Adjusted at each trial age | Data and diagnostic | Fixed inputs | Quoted uncertainty | Admission |
 |---|---|---|---|---|---|---|
