@@ -1,0 +1,275 @@
+{
+  "calibrated_reference_count": 250019.83333333334,
+  "calls": {
+    "3cbd4fa7450e1fac7783": {
+      "order": {
+        "cycles": 6149.033410951562,
+        "expected_survivors": 830273.974852754,
+        "hazard": 0.5914646505833958,
+        "route_interval_units": 4.0
+      },
+      "pooled": {
+        "cycles": 6248.879590330366,
+        "expected_survivors": 822338.1696603302,
+        "hazard": 0.6010686780217883,
+        "route_interval_units": 4.06495081272512
+      },
+      "tagged": {
+        "cycles": 6242.853497197794,
+        "expected_survivors": 823061.7554461944,
+        "hazard": 0.6001891522342051,
+        "route_interval_units": 4.059783014518546
+      }
+    },
+    "3d66d5eac6b1fe00186d": {
+      "order": {
+        "cycles": 6149.033410951562,
+        "expected_survivors": 830273.974852754,
+        "hazard": 0.5914646505833958,
+        "route_interval_units": 4.0
+      },
+      "pooled": {
+        "cycles": 6697.643597015397,
+        "expected_survivors": 787596.4920698324,
+        "hazard": 0.6442344942841676,
+        "route_interval_units": 4.356875722995259
+      },
+      "tagged": {
+        "cycles": 6688.574859890377,
+        "expected_survivors": 789853.2300191701,
+        "hazard": 0.6413732436752261,
+        "route_interval_units": 4.342700802084304
+      }
+    },
+    "401d8aab37a84806fe21": {
+      "order": {
+        "cycles": 5999.479972603554,
+        "expected_survivors": 822838.1924496891,
+        "hazard": 0.6004608127299308,
+        "route_interval_units": 4.0
+      },
+      "pooled": {
+        "cycles": 5733.179006448592,
+        "expected_survivors": 845064.058611259,
+        "hazard": 0.5738079535990781,
+        "route_interval_units": 3.8224506341409477
+      },
+      "tagged": {
+        "cycles": 5695.163403769566,
+        "expected_survivors": 846316.7624707312,
+        "hazard": 0.5723266738388799,
+        "route_interval_units": 3.8067724766549844
+      }
+    },
+    "40a018274e5b3ff61cd9": {
+      "order": {
+        "cycles": 6149.033410951562,
+        "expected_survivors": 830273.974852754,
+        "hazard": 0.5914646505833958,
+        "route_interval_units": 4.0
+      },
+      "pooled": {
+        "cycles": 6689.939505390319,
+        "expected_survivors": 788180.351203686,
+        "hazard": 0.6434934513337466,
+        "route_interval_units": 4.351864144029786
+      },
+      "tagged": {
+        "cycles": 6680.77776060444,
+        "expected_survivors": 790457.8596185995,
+        "hazard": 0.6406080403770948,
+        "route_interval_units": 4.337565417770225
+      }
+    },
+    "64bb4bd3982e97782021": {
+      "order": {
+        "cycles": 5999.479972603554,
+        "expected_survivors": 822838.1924496891,
+        "hazard": 0.6004608127299308,
+        "route_interval_units": 4.0
+      },
+      "pooled": {
+        "cycles": 5740.904729933114,
+        "expected_survivors": 844410.8799948903,
+        "hazard": 0.5745811863165182,
+        "route_interval_units": 3.827601562901308
+      },
+      "tagged": {
+        "cycles": 5732.374358938423,
+        "expected_survivors": 847110.8972106954,
+        "hazard": 0.5713887715982519,
+        "route_interval_units": 3.812183476246566
+      }
+    },
+    "6a037a4c5df5818b1e8b": {
+      "order": {
+        "cycles": 6149.033410951562,
+        "expected_survivors": 830273.974852754,
+        "hazard": 0.5914646505833958,
+        "route_interval_units": 4.0
+      },
+      "pooled": {
+        "cycles": 6697.643597015397,
+        "expected_survivors": 787596.4920698324,
+        "hazard": 0.6442344942841676,
+        "route_interval_units": 4.356875722995259
+      },
+      "tagged": {
+        "cycles": 6688.574859890377,
+        "expected_survivors": 789853.2300191701,
+        "hazard": 0.6413732436752261,
+        "route_interval_units": 4.342700802084304
+      }
+    },
+    "7b545b2408df1100ccce": {
+      "order": {
+        "cycles": 6149.033410951562,
+        "expected_survivors": 830273.974852754,
+        "hazard": 0.5914646505833958,
+        "route_interval_units": 4.0
+      },
+      "pooled": {
+        "cycles": 6689.939505390319,
+        "expected_survivors": 788180.351203686,
+        "hazard": 0.6434934513337466,
+        "route_interval_units": 4.351864144029786
+      },
+      "tagged": {
+        "cycles": 6680.77776060444,
+        "expected_survivors": 790457.8596185995,
+        "hazard": 0.6406080403770948,
+        "route_interval_units": 4.337565417770225
+      }
+    },
+    "91103c8fa6dbac605623": {
+      "order": {
+        "cycles": 5999.479972603554,
+        "expected_survivors": 822838.1924496891,
+        "hazard": 0.6004608127299308,
+        "route_interval_units": 4.0
+      },
+      "pooled": {
+        "cycles": 6166.432895067663,
+        "expected_survivors": 809203.1609382513,
+        "hazard": 0.6171703755534119,
+        "route_interval_units": 4.1113115958226345
+      },
+      "tagged": {
+        "cycles": 6119.671064041197,
+        "expected_survivors": 812166.3890617229,
+        "hazard": 0.6135151552827607,
+        "route_interval_units": 4.084399006347725
+      }
+    },
+    "9a8a97b93512ab87b76d": {
+      "order": {
+        "cycles": 6149.033410951562,
+        "expected_survivors": 830273.974852754,
+        "hazard": 0.5914646505833958,
+        "route_interval_units": 4.0
+      },
+      "pooled": {
+        "cycles": 6697.643597015397,
+        "expected_survivors": 787596.4920698324,
+        "hazard": 0.6442344942841676,
+        "route_interval_units": 4.356875722995259
+      },
+      "tagged": {
+        "cycles": 6688.574859890377,
+        "expected_survivors": 789853.2300191701,
+        "hazard": 0.6413732436752261,
+        "route_interval_units": 4.342700802084304
+      }
+    },
+    "9d51ba9b24f9f68a3433": {
+      "order": {
+        "cycles": 6149.033410951562,
+        "expected_survivors": 830273.974852754,
+        "hazard": 0.5914646505833958,
+        "route_interval_units": 4.0
+      },
+      "pooled": {
+        "cycles": 6684.483666947348,
+        "expected_survivors": 788594.0869143669,
+        "hazard": 0.6429686638813701,
+        "route_interval_units": 4.348315073417645
+      },
+      "tagged": {
+        "cycles": 6684.327848319041,
+        "expected_survivors": 788587.0304295511,
+        "hazard": 0.6429776121051831,
+        "route_interval_units": 4.348313305856659
+      }
+    },
+    "a620381a23843bebba6c": {
+      "order": {
+        "cycles": 6149.033410951562,
+        "expected_survivors": 830273.974852754,
+        "hazard": 0.5914646505833958,
+        "route_interval_units": 4.0
+      },
+      "pooled": {
+        "cycles": 6684.483666947348,
+        "expected_survivors": 788594.0869143669,
+        "hazard": 0.6429686638813701,
+        "route_interval_units": 4.348315073417645
+      },
+      "tagged": {
+        "cycles": 6686.289418299427,
+        "expected_survivors": 789842.3840496384,
+        "hazard": 0.6413869753959894,
+        "route_interval_units": 4.342185919823106
+      }
+    },
+    "e48e417d1228213333e9": {
+      "order": {
+        "cycles": 5999.479972603554,
+        "expected_survivors": 822838.1924496891,
+        "hazard": 0.6004608127299308,
+        "route_interval_units": 4.0
+      },
+      "pooled": {
+        "cycles": 6166.905640264655,
+        "expected_survivors": 809164.8744544178,
+        "hazard": 0.6172176904817884,
+        "route_interval_units": 4.111626786605269
+      },
+      "tagged": {
+        "cycles": 6133.379632869333,
+        "expected_survivors": 812713.0879135894,
+        "hazard": 0.6128422452235932,
+        "route_interval_units": 4.085030236181565
+      }
+    },
+    "e8b78b84f53f762d46a6": {
+      "order": {
+        "cycles": 6149.033410951562,
+        "expected_survivors": 830273.974852754,
+        "hazard": 0.5914646505833958,
+        "route_interval_units": 4.0
+      },
+      "pooled": {
+        "cycles": 6697.643597015397,
+        "expected_survivors": 787596.4920698324,
+        "hazard": 0.6442344942841676,
+        "route_interval_units": 4.356875722995259
+      },
+      "tagged": {
+        "cycles": 6688.574859890377,
+        "expected_survivors": 789853.2300191701,
+        "hazard": 0.6413732436752261,
+        "route_interval_units": 4.342700802084304
+      }
+    }
+  },
+  "nominal": {
+    "-1": {
+      "cycles": 1425.0932739768846,
+      "hazard": 0.15461328425575022
+    },
+    "1": {
+      "cycles": 1574.6467123248924,
+      "hazard": 0.14561712210921518
+    }
+  }
+}

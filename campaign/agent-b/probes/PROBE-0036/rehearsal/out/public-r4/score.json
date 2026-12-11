@@ -1,0 +1,396 @@
+{
+ "no_go_ledger": [
+  {
+   "adversary": "source drift",
+   "missing_datum": "an independent source-density calibration on the held route, or a second channel with a different exponent and a common gain (registered extension)",
+   "record_blind_because": "the count law depends on density x volume only"
+  },
+  {
+   "adversary": "fixed-density shape",
+   "missing_datum": "a resolved spatial point pattern inside the cell, or a centreline-only channel",
+   "record_blind_because": "cell-tagged totals average the factor over the diamond"
+  },
+  {
+   "adversary": "shared clock response",
+   "missing_datum": "a witness clock with a known different response to the shared cause",
+   "record_blind_because": "the event source does not see the clocks"
+  },
+  {
+   "adversary": "inhomogeneous factor",
+   "missing_datum": "the within-cell profile, or a centreline channel",
+   "record_blind_because": "sqrt of the mean of a^2 differs from the mean of a"
+  }
+ ],
+ "primary_arm": "PASS-HOLDOUT",
+ "primary_detail": {
+  "order_passes_primary": "0 of 4",
+  "pooled_passes_pooling": "1 of 2",
+  "route_ratios": [
+   {
+    "predicted": 0.8608162756215464,
+    "rel_error": 0.0008290252534291479,
+    "signs": "plus",
+    "truth": 0.8615305061677591
+   },
+   {
+    "predicted": 0.8607210997562085,
+    "rel_error": 0.0009394982600801539,
+    "signs": "minus",
+    "truth": 0.8615305061677591
+   }
+  ],
+  "tagged_passes": "6 of 6"
+ },
+ "runs": {
+  "drift-X": {
+   "order": {
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.03693109244150304,
+     "hazard": 0.03533790143041848
+    }
+   },
+   "pooled": {
+    "passed": true,
+    "rel_error": {
+     "cycles": 0.004350762932897253,
+     "hazard": 0.006012245922247506
+    }
+   },
+   "tagged": {
+    "passed": true,
+    "rel_error": {
+     "cycles": 0.00013962634349551082,
+     "hazard": 0.0015144282596041263
+    }
+   }
+  },
+  "drift-Y": {
+   "order": {
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.14704992326830435,
+     "hazard": 0.1439456088982081
+    }
+   },
+   "pooled": {
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.11048830090372526,
+     "hazard": 0.10725092039904904
+    }
+   },
+   "tagged": {
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.114465251927473,
+     "hazard": 0.11124234554801102
+    }
+   }
+  },
+  "inhomogeneous": {
+   "order": {
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.022437963435010047,
+     "hazard": 0.021595137517906447
+    }
+   },
+   "pooled": {
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.017813707640652005,
+     "hazard": 0.0186912373927249
+    }
+   },
+   "tagged": {
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.01664454286089374,
+     "hazard": 0.017521064592666287
+    }
+   }
+  },
+  "pool-heterogeneous": {
+   "order": {
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.019011231473779894,
+     "hazard": 0.024279863782433134
+    }
+   },
+   "pooled": {
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.013850180751865247,
+     "hazard": 0.008405058452995075
+    }
+   },
+   "tagged": {
+    "passed": true,
+    "rel_error": {
+     "cycles": 0.0012032406733868664,
+     "hazard": 0.0002153538124070725
+    }
+   }
+  },
+  "pool-homogeneous": {
+   "order": {
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.03131753284844009,
+     "hazard": 0.032897336210458525
+    }
+   },
+   "pooled": {
+    "passed": true,
+    "rel_error": {
+     "cycles": 0.001131639751818432,
+     "hazard": 0.000501084266562713
+    }
+   },
+   "tagged": {
+    "passed": true,
+    "rel_error": {
+     "cycles": 0.001162494580570847,
+     "hazard": 0.0005201549204899107
+    }
+   }
+  },
+  "primary-P1-minus": {
+   "order": {
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.07180324962004717,
+     "hazard": 0.07449472391074108
+    }
+   },
+   "pooled": {
+    "passed": true,
+    "rel_error": {
+     "cycles": 0.004694181017436545,
+     "hazard": 0.007217133396221126
+    }
+   },
+   "tagged": {
+    "passed": true,
+    "rel_error": {
+     "cycles": 0.0007307337915355936,
+     "hazard": 0.0011553814575135577
+    }
+   }
+  },
+  "primary-P1-plus": {
+   "order": {
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.07534627113619131,
+     "hazard": 0.07339668173670277
+    }
+   },
+   "pooled": {
+    "passed": true,
+    "rel_error": {
+     "cycles": 0.008774645233628838,
+     "hazard": 0.006945749362959829
+    }
+   },
+   "tagged": {
+    "passed": true,
+    "rel_error": {
+     "cycles": 0.0003258083803843992,
+     "hazard": 0.0007865595226373064
+    }
+   }
+  },
+  "primary-P2-minus": {
+   "order": {
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.07330205914888567,
+     "hazard": 0.07539140943511617
+    }
+   },
+   "pooled": {
+    "passed": true,
+    "rel_error": {
+     "cycles": 0.004747566003279565,
+     "hazard": 0.002482243591221095
+    }
+   },
+   "tagged": {
+    "passed": true,
+    "rel_error": {
+     "cycles": 6.104317213168401e-06,
+     "hazard": 0.0007865689141903413
+    }
+   }
+  },
+  "primary-P2-plus": {
+   "order": {
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.07676454804960792,
+     "hazard": 0.07210985646355188
+    }
+   },
+   "pooled": {
+    "passed": true,
+    "rel_error": {
+     "cycles": 0.0016481776110061162,
+     "hazard": 0.006698203944662216
+    }
+   },
+   "tagged": {
+    "passed": true,
+    "rel_error": {
+     "cycles": 0.0006666235668985284,
+     "hazard": 0.002717173994274999
+    }
+   }
+  },
+  "shape-X": {
+   "order": {
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.03704130139712407,
+     "hazard": 0.038645783494934506
+    }
+   },
+   "pooled": {
+    "passed": true,
+    "rel_error": {
+     "cycles": 0.004235829881075833,
+     "hazard": 0.0025625718136615384
+    }
+   },
+   "tagged": {
+    "passed": true,
+    "rel_error": {
+     "cycles": 0.00025404553684989966,
+     "hazard": 0.001919822572377751
+    }
+   }
+  },
+  "shape-Y": {
+   "order": {
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.07397600608229395,
+     "hazard": 0.07259407637924596
+    }
+   },
+   "pooled": {
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.03428207734042632,
+     "hazard": 0.03284091135460455
+    }
+   },
+   "tagged": {
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.03859974161069339,
+     "hazard": 0.03716501898761595
+    }
+   }
+  },
+  "shared-X": {
+   "order": {
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.0370237278448623,
+     "hazard": 0.03595466734329062
+    }
+   },
+   "pooled": {
+    "passed": true,
+    "rel_error": {
+     "cycles": 0.004619359958733373,
+     "hazard": 0.005734651070156659
+    }
+   },
+   "tagged": {
+    "passed": true,
+    "rel_error": {
+     "cycles": 0.00014818542162654965,
+     "hazard": 0.0012585128010955719
+    }
+   }
+  },
+  "shared-Y": {
+   "order": {
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.0871317682245849,
+     "hazard": 0.08779438045709852
+    }
+   },
+   "pooled": {
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.047655559902379754,
+     "hazard": 0.04834682623590928
+    }
+   },
+   "tagged": {
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.05189407886870213,
+     "hazard": 0.052582268641544104
+    }
+   }
+  }
+ },
+ "structure": "COLLISIONS-EXACT",
+ "structure_detail": {
+  "fixed_density_shape": {
+   "bands_disjoint": {
+    "cycles": true,
+    "hazard": true
+   },
+   "collision": true,
+   "inputs_identical": true,
+   "tagged_passes": [
+    true,
+    false
+   ]
+  },
+  "pooling_inputs_equal_in_total": true,
+  "shared_clock_response": {
+   "bands_disjoint": {
+    "cycles": true,
+    "hazard": true
+   },
+   "collision": true,
+   "inputs_identical": true,
+   "tagged_passes": [
+    true,
+    false
+   ]
+  },
+  "source_drift": {
+   "bands_disjoint": {
+    "cycles": true,
+    "hazard": true
+   },
+   "collision": true,
+   "inputs_identical": true,
+   "tagged_passes": [
+    true,
+    false
+   ]
+  }
+ },
+ "transfer": {
+  "note": "inhomogeneous generator: counts follow the volume integral, clocks the centreline integral",
+  "tagged": {
+   "passed": false,
+   "rel_error": {
+    "cycles": 0.01664454286089374,
+    "hazard": 0.017521064592666287
+   }
+  }
+ },
+ "verdict": "PASS-HOLDOUT; COLLISIONS-EXACT; transfer outside 1%"
+}

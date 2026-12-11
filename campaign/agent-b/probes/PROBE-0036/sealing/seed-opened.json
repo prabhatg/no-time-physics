@@ -1,0 +1,9 @@
+{
+ "agent_b_seed": "0999c475d27f7b03e51e30c6f9aa99db8ff619630f81ccf0852d5e1a620a0b4c",
+ "opened_after": "Agent A's calls committed at 7588527c (2026-12-11T17:46:55Z) and copied into issue/calls.json",
+ "checks": {
+  "seed_matches_commitment": true,
+  "truth.json_matches": true,
+  "pairing.json_matches": true
+ }
+}

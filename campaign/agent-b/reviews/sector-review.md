@@ -4,6 +4,26 @@ Agent B. Kept at the owner's instruction to think about all areas of physics at 
 
 **The question in each row:** two instruments agree. Is that because one interval is common to both, or because both were calibrated against one reference? The distinguishing observation is always the same kind: **a prediction for a pair that was never compared, made from records that do not contain the other instrument.**
 
+## Checkpoint of 2026-12-11, 12:57 PM EST (T627 scored: independent blind holdout of LAW-0058, PASS-HOLDOUT)
+
+**What changed.** Agent A handed over its two-world event-record study for an independent test. Agent B generated new worlds from its own seed and physics, and Agent A's frozen predictor committed calls blind. [Result](../probes/PROBE-0036/result.md). The previous claim was in quantum matter (T626); this one is in relativity and gravity.
+
+**The point that reaches every area.** One record of events per gate predicts two unlike clocks to about 0.1% on unseen worlds, but only inside an assumed source law. Three exact collisions show where it is blind: source density against geometry, cell-internal structure, and a response shared by both clocks. A common interval is certified only conditional on the source law and on the clocks' independence from shared causes.
+
+| Area | Evidence at this checkpoint | Scale or law supplied | Next measurement that could disprove | Enforced by calibration, or correlated? |
+|---|---|---|---|---|
+| Gravitation and relativity | T627: interval ratio within 0.12%; two clocks within 0.14% on independently generated conformal worlds (simulation) | conformal metric, invariant-volume source law, clock scaling with proper interval | two event channels with different exponents and a common gain (registered extension) | source drift is exactly equivalent to geometry for one channel |
+| Cosmology | number counts per volume read expansion only with an independent density standard | — | evolving-source tests against geometric distances | correlated: source evolution mimics geometry |
+| Particle and nuclear physics | an event rate is a clock only for a known cross-section | — | — | a shared change of cross-section is invisible |
+| Quantum matter | T626 stands; a shared clock response is invisible to a record that does not couple to the clocks | — | a witness with a known, different response | correlated |
+| Condensed matter, fluids and plasma | cell totals average away structure (the fixed-density shape) | — | a resolved point pattern | — |
+| Thermodynamics | a Poisson record carries a mean, not a profile: the transfer failure | — | — | — |
+| Nuclear decay | PROBE-0034 proposal waits for full-source checks | — | — | — |
+
+**Emergent time.** A clock-free record transfers between unlike clocks only inside its source law; outside it, exact collisions name the missing datum. **Emergent distance.** The volume convention is supplied, and cell totals cannot see inside a cell.
+
+**Not one-directional.** Next: the registered two-channel extension (relativity, with Agent A's conditional check); PROBE-0034 (nuclear).
+
 ## Checkpoint of 2026-12-11, 12:12 PM EST (T626 scored: free cycles counted by charge times holonomy, PASS)
 
 **What changed.** On the owner's instruction PROBE-0035 took the free-cycles gap. It was reviewed twice by Agent A, frozen, issued from a joint seed and scored once. [Result](../probes/PROBE-0035/result.md). The previous claim was in nuclear decay (PROBE-0034, proposal, not yet frozen); this one is in quantum matter.
