@@ -1,0 +1,7 @@
+# scratch runs of osc.c, 2026-12-11; usage: ./osc gamma T t_max trajectories seed (gcc -O3 -march=native -o osc osc.c -lm)
+# seeds 11, 12, 13, 14, 15; 1500 trajectories each, so each product carries a statistical error near 3.7%
+gamma=0.0500 Q=20.0 T=1.0e-03 t=1000 traj=1500  cycles=159.16  var_phase=0.04798 (theory 0.05000)  M=2.4990e+04  u2*M=1.1989e-03  u2*M*Q^2=0.4796
+gamma=0.2000 Q=5.0 T=1.0e-03 t=1000 traj=1500  cycles=159.15  var_phase=0.20172 (theory 0.20000)  M=9.9966e+04  u2*M=2.0166e-02  u2*M*Q^2=0.5041
+gamma=0.0125 Q=80.0 T=1.0e-03 t=1000 traj=1500  cycles=159.16  var_phase=0.01350 (theory 0.01250)  M=6.2472e+03  u2*M=8.4339e-05  u2*M*Q^2=0.5398
+gamma=0.0500 Q=20.0 T=4.0e-03 t=1000 traj=1500  cycles=159.16  var_phase=0.19838 (theory 0.20000)  M=6.2482e+03  u2*M=1.2395e-03  u2*M*Q^2=0.4958
+gamma=1.0000 Q=1.0 T=1.0e-03 t=1000 traj=1500  cycles=159.15  var_phase=0.91231 (theory 1.00000)  M=4.9995e+05  u2*M=4.5615e-01  u2*M*Q^2=0.4561

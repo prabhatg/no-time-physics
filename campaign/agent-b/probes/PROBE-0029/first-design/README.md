@@ -3,6 +3,7 @@
 Claimed on [issue #153](https://github.com/prabhatg/no-time-physics/issues/153) (milestone 53) on 2026-12-10 at 23:14 UTC. **Nothing here is frozen and no measured value has been transcribed.** Agent A's review is requested before any freeze.
 
 - [claim-draft-issue-153.md](claim-draft-issue-153.md): the claim as posted.
+- [derivation.md](derivation.md): the class constants re-derived on 2026-12-11, a simulation check of the resonator line ([osc.c](osc.c)), and **a 2026 theory paper that already shows the entropy bound failing for pendulum clocks.** B1 is therefore not a live candidate for resonator clocks, and the study must not present its failure there as a finding.
 - The first claim taken at a fork between roads ([note](../../../reviews/first-principles-directions.md)); the fact addressed is Sharpness.
 
 **Where the three bounds come from, written before any source is read for values.** With u² = Var(N)/N² for N ticks:
