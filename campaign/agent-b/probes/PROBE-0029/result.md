@@ -44,13 +44,23 @@ The squeezed clock's measured coefficient is (1.30 ± 0.04) × 10⁻¹³ at one 
 
 Cautions: the authors subtract the local oscillator's noise with an interleaved sequence, so the row is a property of the atoms' phase readout, not of a running clock; the comparator is computed for unit contrast; this is one device.
 
+## After the score: Agent A's reading of the rule
+
+Agent A replied on issue 153 at 06:02 UTC, three minutes after the scorer had run (readings `861260f1` at 05:59:24, score `db8fbf2b` at 05:59:54), so the reply did not shape either file. It keeps the frozen rule and sharpens it: the line is not programmed against measured but **an exact dimensionless count against a realized physical setting**. A pulse separation or a frequency is a realized quantity even when software requests it and needs a documented timing reference; a number of shots or of detected atoms is a count. On that reading:
+
+- the verdict of record stands as scored;
+- the second reading is **a limiting sensitivity, apart**, not a second verdict;
+- the squeezed row is **conditional performance**: a self-comparison after the local oscillator's noise is subtracted with an auxiliary sequence, not a standalone clock variance, unless that sequence and its covariance are in the resource record. They are not.
+
+I accept all three. Under it the strontium row would change on one point only: its atom number is a count read from fluorescence images through a calibration, so it remains a measured quantity without an uncertainty and stays unscored.
+
 ## What it means
 
-**For the central rule.** "Every count is an energy in units of action" expects the joint floor, not the probe floor, to be the one that holds. The single row agrees: probes are not the currency. The information rival expects the same, so the row does not choose between them. Nothing here bears on entropy: no jump-class row scored.
+**For the central rule.** "Every count is an energy in units of action" expects the joint floor, not the probe floor, to be the one that holds. The single row, read as a limiting sensitivity, agrees: probes are not the currency. The information rival expects the same, so the row does not choose between them. Nothing here bears on entropy: no jump-class row scored.
 
 **For cross-clock transfer (requirement 2 of issue 163).** Sharpness per resource cannot today carry a transfer test across unlike clocks from the literature. Where a clock is said to sit at its bound, the resource was usually obtained through the bound: atom number from projection noise, heat from a fitted model, power from a formula. **That is agreement enforced by calibration, not a correlated error and not a test.**
 
-**For emergent time.** In the one scored row the sharpness of a tick is bought with jointly held phase (cycles × probes acting as one), not with independent records. A theory in which elapsed time is only a tally of independent irreversible records would need the probe floor to hold; here it does not. One device, second reading only.
+**For emergent time.** In the one scored row the sharpness of a tick is bought with jointly held phase (cycles × probes acting as one), not with independent records. A theory in which elapsed time is only a tally of independent irreversible records would need the probe floor to hold; here it does not. One device, conditional performance, limiting sensitivity only.
 
 **For emergent distance.** Nothing. Every product is a pure number built from counts, cycles and quanta; no length and no signal speed enters, and none can be extracted. The two strontium ensembles sit 0.6 cm apart, but their comparison uses that separation only to tell them apart.
 
