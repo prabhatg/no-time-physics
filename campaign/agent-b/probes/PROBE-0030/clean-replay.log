@@ -1,0 +1,41 @@
+clean replay of 88942302cfa90a0113c84009dfdd2eff07daf3e4 from git archive, 2026-12-11T05:25Z
+transcriptions convert: readings.json                              HOLDS 
+readings.json                                                      HOLDS (byte-identical)
+frozen scorer runs on readings.json                                HOLDS 
+score.json                                                         HOLDS (byte-identical)
+transcriptions convert: readings-s3-main-only.json                 HOLDS 
+readings-s3-main-only.json                                         HOLDS (byte-identical)
+frozen scorer runs on readings-s3-main-only.json                   HOLDS 
+score-s3-main-only.json                                            HOLDS (byte-identical)
+verdict of record: UNRESOLVED-MODEL, 2 of 6                        HOLDS 
+no study robustly outside; four groups                             HOLDS 
+variant extremes -5.15 and +23.86                                  HOLDS 
+other reading of S3: still UNRESOLVED-MODEL, 1 of 6                HOLDS 
+checks after the score run                                         HOLDS 
+post-score/extras.json                                             HOLDS (byte-identical)
+figure renders                                                     HOLDS 
+figure.svg                                                         HOLDS (byte-identical)
+rehearsal reruns                                                   HOLDS 
+rehearsal/out/summary.json                                         HOLDS (byte-identical)
+python 3.13.18
+ALL HOLD
+
+transcriptions convert: readings.json                              HOLDS 
+readings.json                                                      HOLDS (byte-identical)
+frozen scorer runs on readings.json                                HOLDS 
+score.json                                                         HOLDS (value-identical within 1e-9)
+transcriptions convert: readings-s3-main-only.json                 HOLDS 
+readings-s3-main-only.json                                         HOLDS (byte-identical)
+frozen scorer runs on readings-s3-main-only.json                   HOLDS 
+score-s3-main-only.json                                            HOLDS (value-identical within 1e-9)
+verdict of record: UNRESOLVED-MODEL, 2 of 6                        HOLDS 
+no study robustly outside; four groups                             HOLDS 
+variant extremes -5.15 and +23.86                                  HOLDS 
+other reading of S3: still UNRESOLVED-MODEL, 1 of 6                HOLDS 
+checks after the score run                                         HOLDS 
+post-score/extras.json                                             HOLDS (value-identical within 1e-9)
+figure renders                                                     HOLDS 
+rehearsal reruns                                                   HOLDS 
+rehearsal/out/summary.json                                         HOLDS (byte-identical)
+python 3.11.18
+ALL HOLD

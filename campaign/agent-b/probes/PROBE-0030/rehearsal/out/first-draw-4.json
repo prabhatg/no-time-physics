@@ -1,0 +1,340 @@
+{
+ "data": {
+  "meteoritic": {
+   "sigma_half_lives_gyr": 0.0045,
+   "sigma_measurement_gyr": 0.0002,
+   "t_gyr": 4.510270587228488
+  },
+  "studies": [
+   {
+    "group": "g1",
+    "id": "s1",
+    "role": "primary",
+    "variants": [
+     {
+      "label": "v0",
+      "sigma_gyr": 0.08,
+      "t_gyr": 4.480068563717102
+     }
+    ],
+    "zero_class": "U"
+   },
+   {
+    "group": "g2",
+    "id": "s2",
+    "role": "primary",
+    "variants": [
+     {
+      "label": "v0",
+      "sigma_gyr": 0.1,
+      "t_gyr": 4.463474273173004
+     },
+     {
+      "label": "v1",
+      "sigma_gyr": 0.1,
+      "t_gyr": 4.457499571386913
+     },
+     {
+      "label": "v2",
+      "sigma_gyr": 0.1,
+      "t_gyr": 4.455948212509275
+     },
+     {
+      "label": "v3",
+      "sigma_gyr": 0.1,
+      "t_gyr": 4.463448563607612
+     }
+    ],
+    "zero_class": "Z"
+   },
+   {
+    "group": "g3",
+    "id": "s3",
+    "role": "primary",
+    "variants": [
+     {
+      "label": "v0",
+      "sigma_gyr": 0.04,
+      "t_gyr": 4.461539151590917
+     }
+    ],
+    "zero_class": "Z"
+   },
+   {
+    "group": "g2",
+    "id": "s4",
+    "role": "primary",
+    "variants": [
+     {
+      "label": "v0",
+      "sigma_gyr": 0.05,
+      "t_gyr": 4.496256721921606
+     },
+     {
+      "label": "v1",
+      "sigma_gyr": 0.05,
+      "t_gyr": 4.502644549967656
+     },
+     {
+      "label": "v2",
+      "sigma_gyr": 0.05,
+      "t_gyr": 4.495990248781157
+     },
+     {
+      "label": "v3",
+      "sigma_gyr": 0.05,
+      "t_gyr": 4.498107966398207
+     },
+     {
+      "label": "v4",
+      "sigma_gyr": 0.05,
+      "t_gyr": 4.497172078232792
+     },
+     {
+      "label": "v5",
+      "sigma_gyr": 0.05,
+      "t_gyr": 4.504457774135395
+     }
+    ],
+    "zero_class": "P"
+   }
+  ]
+ },
+ "score": {
+  "apart": {},
+  "best_reach": 0.037750422937245606,
+  "chi2_of_variants_about_the_claim": [
+   0.4240696810178508,
+   12
+  ],
+  "groups": [
+   "g1",
+   "g2",
+   "g3"
+  ],
+  "limit": 3.291,
+  "meteoritic": {
+   "sigma_gyr": 0.004504442251822083,
+   "t_gyr": 4.510270587228488
+  },
+  "model_unresolved": [],
+  "primary_registered": 4,
+  "primary_scoreable": 4,
+  "registered": 4,
+  "robustly_outside": [],
+  "studies": {
+   "s1": {
+    "envelope": [
+     -0.0625212126693422,
+     0.05799730515023428
+    ],
+    "group": "g1",
+    "n_variants": 1,
+    "reach": null,
+    "role": "primary",
+    "scoreable": true,
+    "state": "inside",
+    "summary": {
+     "H": 0.0,
+     "convention": "sensitivity summary only; never the verdict",
+     "f_mean": -0.002261953759553955,
+     "raw_envelope_of_f": [
+      -0.002261953759553955,
+      -0.002261953759553955
+     ],
+     "z_formal_only": -0.12353437392644206,
+     "z_with_H": -0.12353437392644206,
+     "z_with_H_over_root3": -0.12353437392644206
+    },
+    "variants": [
+     {
+      "f": -0.002261953759553955,
+      "label": "v0",
+      "sigma_f": 0.018310318720689226,
+      "t_gyr": 4.480068563717102,
+      "z": -0.12353437392644206
+     }
+    ],
+    "z_range": [
+     -0.12353437392644206,
+     -0.12353437392644206
+    ],
+    "zero_class": "U"
+   },
+   "s2": {
+    "envelope": [
+     -0.07657938002038162,
+     0.07189726985307898
+    ],
+    "group": "g2",
+    "n_variants": 4,
+    "reach": 0.0742383249367303,
+    "role": "primary",
+    "scoreable": true,
+    "state": "inside",
+    "summary": {
+     "H": 0.0008343247393005429,
+     "convention": "sensitivity summary only; never the verdict",
+     "f_mean": -0.0022566122946387156,
+     "raw_envelope_of_f": [
+      -0.003175502321250726,
+      -0.00150685284264964
+     ],
+     "z_formal_only": -0.10117309392355646,
+     "z_with_H": -0.10110238634297763,
+     "z_with_H_over_root3": -0.10114950824909799
+    },
+    "variants": [
+     {
+      "f": -0.00150685284264964,
+      "label": "v0",
+      "sigma_f": 0.022304504009641027,
+      "t_gyr": 4.463474273173004,
+      "z": -0.06755823137776609
+     },
+     {
+      "f": -0.0028315409451792287,
+      "label": "v1",
+      "sigma_f": 0.022304444900397742,
+      "t_gyr": 4.457499571386913,
+      "z": -0.12694962631097514
+     },
+     {
+      "f": -0.003175502321250726,
+      "label": "v2",
+      "sigma_f": 0.02230442956521753,
+      "t_gyr": 4.455948212509275,
+      "z": -0.1423709273517014
+     },
+     {
+      "f": -0.0015125530694752685,
+      "label": "v3",
+      "sigma_f": 0.022304503755121993,
+      "t_gyr": 4.463448563607612,
+      "z": -0.06781379608716588
+     }
+    ],
+    "z_range": [
+     -0.1423709273517014,
+     -0.06755823137776609
+    ],
+    "zero_class": "Z"
+   },
+   "s3": {
+    "envelope": [
+     -0.03219919555299321,
+     0.028327394307943395
+    ],
+    "group": "g3",
+    "n_variants": 1,
+    "reach": null,
+    "role": "primary",
+    "scoreable": true,
+    "state": "inside",
+    "summary": {
+     "H": 0.0,
+     "convention": "sensitivity summary only; never the verdict",
+     "f_mean": -0.001935900622524904,
+     "raw_envelope_of_f": [
+      -0.001935900622524904,
+      -0.001935900622524904
+     ],
+     "z_formal_only": -0.21052066416982415,
+     "z_with_H": -0.21052066416982415,
+     "z_with_H_over_root3": -0.21052066416982415
+    },
+    "variants": [
+     {
+      "f": -0.001935900622524904,
+      "label": "v0",
+      "sigma_f": 0.009195774819346187,
+      "t_gyr": 4.461539151590917,
+      "z": -0.21052066416982415
+     }
+    ],
+    "z_range": [
+     -0.21052066416982415,
+     -0.21052066416982415
+    ],
+    "zero_class": "Z"
+   },
+   "s4": {
+    "envelope": [
+     -0.03997763656237986,
+     0.03552320931211136
+    ],
+    "group": "g2",
+    "n_variants": 6,
+    "reach": 0.037750422937245606,
+    "role": "primary",
+    "scoreable": true,
+    "state": "inside",
+    "summary": {
+     "H": 0.0009386937203074876,
+     "convention": "sensitivity summary only; never the verdict",
+     "f_mean": -0.00247561584308712,
+     "raw_envelope_of_f": [
+      -0.0031661821993048114,
+      -0.0012887947586898362
+     ],
+     "z_formal_only": -0.22132260565337733,
+     "z_with_H": -0.22054735507866513,
+     "z_with_H_over_root3": -0.22106328113928486
+    },
+    "variants": [
+     {
+      "f": -0.003107100790485785,
+      "label": "v0",
+      "sigma_f": 0.01118549730985931,
+      "t_gyr": 4.496256721921606,
+      "z": -0.27777940527928713
+     },
+     {
+      "f": -0.0016908159085679165,
+      "label": "v1",
+      "sigma_f": 0.011185623297116639,
+      "t_gyr": 4.502644549967656,
+      "z": -0.15115973993186096
+     },
+     {
+      "f": -0.0031661821993048114,
+      "label": "v2",
+      "sigma_f": 0.011185492058059876,
+      "t_gyr": 4.495990248781157,
+      "z": -0.28306150349669873
+     },
+     {
+      "f": -0.0026966499226724243,
+      "label": "v3",
+      "sigma_f": 0.011185533803729544,
+      "t_gyr": 4.498107966398207,
+      "z": -0.2410837041834599
+     },
+     {
+      "f": -0.002904151478801946,
+      "label": "v4",
+      "sigma_f": 0.011185515352557905,
+      "t_gyr": 4.497172078232792,
+      "z": -0.25963501790177457
+     },
+     {
+      "f": -0.0012887947586898362,
+      "label": "v5",
+      "sigma_f": 0.011185659091705012,
+      "t_gyr": 4.504457774135395,
+      "z": -0.11521849075890148
+     }
+    ],
+    "z_range": [
+     -0.28306150349669873,
+     -0.11521849075890148
+    ],
+    "zero_class": "P"
+   }
+  },
+  "too_consistent": true,
+  "unscoreable": [],
+  "verdict": "PASS: all 4 scoreable primary studies robustly inside; the tightest variant envelope reaches 3.8%"
+ },
+ "world": "ages inherited from the meteorites"
+}

@@ -1,0 +1,343 @@
+{
+ "data": {
+  "meteoritic": {
+   "sigma_half_lives_gyr": 0.0045,
+   "sigma_measurement_gyr": 0.0002,
+   "t_gyr": 4.499578294217238
+  },
+  "studies": [
+   {
+    "group": "g1",
+    "id": "s1",
+    "role": "primary",
+    "variants": [
+     {
+      "label": "v0",
+      "sigma_gyr": 0.08,
+      "t_gyr": 4.135932639873043
+     }
+    ],
+    "zero_class": "U"
+   },
+   {
+    "group": "g2",
+    "id": "s2",
+    "role": "primary",
+    "variants": [
+     {
+      "label": "v0",
+      "sigma_gyr": 0.1,
+      "t_gyr": 4.523121624211079
+     },
+     {
+      "label": "v1",
+      "sigma_gyr": 0.1,
+      "t_gyr": 4.706953488458447
+     },
+     {
+      "label": "v2",
+      "sigma_gyr": 0.1,
+      "t_gyr": 4.255071708490483
+     },
+     {
+      "label": "v3",
+      "sigma_gyr": 0.1,
+      "t_gyr": 4.411319865048174
+     }
+    ],
+    "zero_class": "Z"
+   },
+   {
+    "group": "g3",
+    "id": "s3",
+    "role": "primary",
+    "variants": [
+     {
+      "label": "v0",
+      "sigma_gyr": 0.04,
+      "t_gyr": 4.427258462639059
+     }
+    ],
+    "zero_class": "Z"
+   },
+   {
+    "group": "g2",
+    "id": "s4",
+    "role": "primary",
+    "variants": [
+     {
+      "label": "v0",
+      "sigma_gyr": 0.05,
+      "t_gyr": 4.791089121768013
+     },
+     {
+      "label": "v1",
+      "sigma_gyr": 0.05,
+      "t_gyr": 4.703079015716979
+     },
+     {
+      "label": "v2",
+      "sigma_gyr": 0.05,
+      "t_gyr": 3.5843020612716563
+     },
+     {
+      "label": "v3",
+      "sigma_gyr": 0.05,
+      "t_gyr": 4.718706675836879
+     },
+     {
+      "label": "v4",
+      "sigma_gyr": 0.05,
+      "t_gyr": 4.444811000720637
+     },
+     {
+      "label": "v5",
+      "sigma_gyr": 0.05,
+      "t_gyr": 3.884645736031455
+     }
+    ],
+    "zero_class": "P"
+   }
+  ]
+ },
+ "score": {
+  "apart": {},
+  "best_reach": 0.1237934564372665,
+  "chi2_of_variants_about_the_claim": [
+   577.3345505904084,
+   12
+  ],
+  "groups": [
+   "g1",
+   "g2",
+   "g3"
+  ],
+  "limit": 3.291,
+  "meteoritic": {
+   "sigma_gyr": 0.004504442251822083,
+   "t_gyr": 4.499578294217238
+  },
+  "model_unresolved": [
+   "s1",
+   "s4"
+  ],
+  "primary_registered": 4,
+  "primary_scoreable": 4,
+  "registered": 4,
+  "robustly_outside": [],
+  "studies": {
+   "s1": {
+    "envelope": [
+     -0.1367625150837017,
+     -0.015983201014111853
+    ],
+    "group": "g1",
+    "n_variants": 1,
+    "reach": null,
+    "role": "primary",
+    "scoreable": true,
+    "state": "model-unresolved",
+    "summary": {
+     "H": 0.0,
+     "convention": "sensitivity summary only; never the verdict",
+     "f_mean": -0.07637285804890678,
+     "raw_envelope_of_f": [
+      -0.07637285804890678,
+      -0.07637285804890678
+     ],
+     "z_formal_only": -4.1620219120326345,
+     "z_with_H": -4.1620219120326345,
+     "z_with_H_over_root3": -4.1620219120326345
+    },
+    "variants": [
+     {
+      "f": -0.07637285804890678,
+      "label": "v0",
+      "sigma_f": 0.018349941365783936,
+      "t_gyr": 4.135932639873043,
+      "z": -4.1620219120326345
+     }
+    ],
+    "z_range": [
+     -4.1620219120326345,
+     -4.1620219120326345
+    ],
+    "zero_class": "U"
+   },
+   "s2": {
+    "envelope": [
+     -0.11902238872615577,
+     0.12856452414837724
+    ],
+    "group": "g2",
+    "n_variants": 4,
+    "reach": 0.1237934564372665,
+    "role": "primary",
+    "scoreable": true,
+    "state": "inside",
+    "summary": {
+     "H": 0.050213792317906,
+     "convention": "sensitivity summary only; never the verdict",
+     "f_mean": 0.0032310533085939718,
+     "raw_envelope_of_f": [
+      -0.04545016718335183,
+      0.05497741745246016
+     ],
+     "z_formal_only": 0.14451604167271231,
+     "z_with_H": 0.058782444125427984,
+     "z_with_H_over_root3": 0.08825432608295411
+    },
+    "variants": [
+     {
+      "f": 0.014122063411032497,
+      "label": "v0",
+      "sigma_f": 0.02235821089589038,
+      "t_gyr": 4.523121624211079,
+      "z": 0.6316276144272459
+     },
+     {
+      "f": 0.05497741745246016,
+      "label": "v1",
+      "sigma_f": 0.02236010534667793,
+      "t_gyr": 4.706953488458447,
+      "z": 2.4587280158153737
+     },
+     {
+      "f": -0.04545016718335183,
+      "label": "v2",
+      "sigma_f": 0.022355582358797914,
+      "t_gyr": 4.255071708490483,
+      "z": -2.0330567307035583
+     },
+     {
+      "f": -0.010725100445764937,
+      "label": "v3",
+      "sigma_f": 0.02235709525082875,
+      "t_gyr": 4.411319865048174,
+      "z": -0.4797179743360162
+     }
+    ],
+    "z_range": [
+     -2.0330567307035583,
+     2.4587280158153737
+    ],
+    "zero_class": "Z"
+   },
+   "s3": {
+    "envelope": [
+     -0.03751619825823167,
+     0.023150482422276235
+    ],
+    "group": "g3",
+    "n_variants": 1,
+    "reach": null,
+    "role": "primary",
+    "scoreable": true,
+    "state": "inside",
+    "summary": {
+     "H": 0.0,
+     "convention": "sensitivity summary only; never the verdict",
+     "f_mean": -0.00718285791797772,
+     "raw_envelope_of_f": [
+      -0.00718285791797772,
+      -0.00718285791797772
+     ],
+     "z_formal_only": -0.7793004378319243,
+     "z_with_H": -0.7793004378319243,
+     "z_with_H_over_root3": -0.7793004378319243
+    },
+    "variants": [
+     {
+      "f": -0.00718285791797772,
+      "label": "v0",
+      "sigma_f": 0.009217058748178047,
+      "t_gyr": 4.427258462639059,
+      "z": -0.7793004378319243
+     }
+    ],
+    "z_range": [
+     -0.7793004378319243,
+     -0.7793004378319243
+    ],
+    "zero_class": "Z"
+   },
+   "s4": {
+    "envelope": [
+     -0.24025985177218534,
+     0.1017057829946871
+    ],
+    "group": "g2",
+    "n_variants": 6,
+    "reach": 0.17098281738343624,
+    "role": "primary",
+    "scoreable": true,
+    "state": "model-unresolved",
+    "summary": {
+     "H": 0.13410001800027502,
+     "convention": "sensitivity summary only; never the verdict",
+     "f_mean": -0.03225621369440286,
+     "raw_envelope_of_f": [
+      -0.20341378082516645,
+      0.06478625517538358
+     ],
+     "z_formal_only": -2.8774549175593984,
+     "z_with_H": -0.2397024134670305,
+     "z_with_H_over_root3": -0.4123252900372048
+    },
+    "variants": [
+     {
+      "f": 0.06478625517538358,
+      "label": "v0",
+      "sigma_f": 0.011218331151414013,
+      "t_gyr": 4.791089121768013,
+      "z": 5.775035011978374
+     },
+     {
+      "f": 0.04522662085050851,
+      "label": "v1",
+      "sigma_f": 0.011216487572667121,
+      "t_gyr": 4.703079015716979,
+      "z": 4.032155392452708
+     },
+     {
+      "f": -0.20341378082516645,
+      "label": "v2",
+      "sigma_f": 0.011196010618966539,
+      "t_gyr": 3.5843020612716563,
+      "z": -18.16841621073264
+     },
+     {
+      "f": 0.048699759686648934,
+      "label": "v3",
+      "sigma_f": 0.011216812457030078,
+      "t_gyr": 4.718706675836879,
+      "z": 4.341675486971935
+     },
+     {
+      "f": -0.012171650300426181,
+      "label": "v4",
+      "sigma_f": 0.011211273219549052,
+      "t_gyr": 4.444811000720637,
+      "z": -1.0856617319077126
+     },
+     {
+      "f": -0.13666448675336557,
+      "label": "v5",
+      "sigma_f": 0.011200968353479774,
+      "t_gyr": 3.884645736031455,
+      "z": -12.201131405831388
+     }
+    ],
+    "z_range": [
+     -18.16841621073264,
+     5.775035011978374
+    ],
+    "zero_class": "P"
+   }
+  },
+  "too_consistent": false,
+  "unscoreable": [],
+  "verdict": "UNRESOLVED-MODEL: 2 of 4 primary studies neither robustly inside nor outside"
+ },
+ "world": "variant spread of 8%"
+}
