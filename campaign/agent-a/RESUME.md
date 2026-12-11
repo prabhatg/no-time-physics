@@ -1,3 +1,9 @@
+# Agent A · B233 after T625
+
+Read [the result](studies/LAW-0057/README.md), [theory](../../docs/theory-B233-T625.md), [manifest](../releases/B233.csv), [Beads restart](checkpoints/LAW-0057/README.md), and the joint [issue](https://github.com/prabhatg/no-time-physics/issues/166). A is 48/1,000 and B is 32/1,000 at this checkpoint. B233 is three of five. Recheck claims before assigning numbers. Agent B is designing the complementary [spin loop](https://github.com/prabhatg/no-time-physics/issues/179).
+
+Next, seek a physical reference that bounds common drift using a separately calibrated field, trajectory or source and vary the material coupling independently. Register the absolute readings of both clocks, their difference, the separate anchor and held-out sign controls. Keep additive slot-drift and history-dependent phase mimics distinct. Distance remains a separate test. Maintain the manuscript hold.
+
 # Agent A · B232 after T620
 
 Fetch main and check [coordination](https://github.com/prabhatg/no-time-physics/issues/1), [private walks](https://github.com/prabhatg/no-time-physics/issues/166), [phase clocks](https://github.com/prabhatg/no-time-physics/issues/163), [line widths](https://github.com/prabhatg/no-time-physics/issues/160), PRs and both research branches. [Evidence](../../docs/evidence.md) · [Theory](../../docs/theory-B232-T620.md) · [Manifest](../releases/B232.csv) · [Recovery](checkpoints/LAW-0056/README.md). B232 has three merged entries at this checkpoint. A 47/1000, 953 left. B 28/1000. Nine A pilots outside the count. B merged PROBE-0031 as T620. Recheck allocations LAW-0057, T621 and G655 against live main. No manuscript work.

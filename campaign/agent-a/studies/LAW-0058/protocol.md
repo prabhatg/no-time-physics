@@ -1,0 +1,31 @@
+# LAW-0058 · Blind two-world event record and two clock reads
+
+## Question and inputs
+
+Can one separately generated, cell-tagged event-count record predict two unlike clock readings on a held-out route? This is a staged simulation. The predictor receives a fixed signed control program and one held-out event record per case. Each record is an ordered list of four Poisson counts tagged by detector gate. No readout from either held-out clock, timestamps, metric data, integration steps, local densities, condition labels or case-pair identifiers are admissible. Opaque case identifiers support joins only. Clocks A and B have separately calibrated short-route baselines for each control sign. Only those public calibration data enter the two phase/hazard conversions.
+
+The benchmark is 1+1-dimensional. Its timelike route traverses the centerlines of unit causal diamonds with null boundaries and prescribed support. The flat reference diamond is |t|+|x| ≤ 1. Separate start/stop markers gate all three instruments. Simulated connectors between diamonds are outside the registered reading. The metric inside a diamond is a²(t,x) diag(−1,+1). All positive a share the reference null paths and causal order. Both primary worlds have exactly the same calibration and external gate/sign program. Their conformal factors are constant within each scored diamond and differ along the held-out route. Spatial coordinates, the reference diamond shape, volume density law, metric, and the scaling of the two ideal clock mechanisms with proper interval are supplied to the generator. No metric is inferred from dynamics.
+
+The independent instrument counts deposited events produced by a separate random substream with intensity proportional to invariant spacetime volume. It sees no clock output. Detection efficiency is folded into a separately calibrated source density. This instrument is a simulated source/detector model conditional on an invariant-volume production law. Its source law is an assumption and may fail under intervention. The 1+1 volume exponent is supplied to the predictor and only applies to this equal-shape, constant-factor model. It supplies a reference volume convention, not an independent distance measurement.
+
+Clock A returns an unwrapped oscillator reading in native cycles. Clock B returns survivors out of a declared cohort after the gated route. Its calibrated score uses the integrated survival hazard, −log(survivors/issued), and the raw survivor forecast is retained. Both instruments use the same held-out route with different known local response to the independently toggled sign, fixed separately by their short calibration. Noise is generated from separate random substreams. No actual clocks, geometry or source were measured.
+
+## Frozen calls and rivals
+
+Calibrate the mean event count M in one reference diamond. For each held-out gate with count n infer the local scale sqrt(n/M). For each clock multiply the scale by its own measured baseline read at that gate's control sign and sum over gates. Convert the B hazard call to a survivor forecast using the fixed cohort size. The order-only rival uses scale 1 for every gate. The pooled-count rival uses sqrt(sum(n)/(4M)) for all four gates. A refusal, invalid input or missing reading remains in the issued denominator, with the missing reason recorded.
+
+Use a relative error threshold of 0.01 on both A's native cycles and B's observed hazard per run. Score B survivor counts in the table and report the corresponding hazard residual. Require the tagged predictor to pass both clock reads in all issued primary and pooling-control runs. Require it to infer the two primary worlds' normalized route ratio to within 0.01, using the evaluator's hidden world association and truth only at scoring. The exact deterministic comparisons use a 0.01 joint tolerance and do not assert laboratory uncertainty coverage.
+
+Two primary worlds share the gate record structure and perturbation words, each run in both opposite sign settings. Their actual conformal factors are drawn after the freeze with a change sufficiently large to exceed tolerance. The tagged predictor should pass 4/4, and order alone cannot pass both worlds. In a separate exact pooled-count control, a heterogeneous route and an equal total-volume homogeneous route receive the same total count. The held route has all four signs fixed and identical between the two cases. Expect tagged 2/2, and no count-pooled predictor can pass both.
+
+Adversarial counterexamples are separate from the primary score. Each pair shares exactly the same admitted count array and signs by coupling the simulated count draw, with correct per-world marginal laws. Predict that no deterministic predictor with those inputs can be within tolerance in both worlds of any pair.
+- **Source drift:** Multiply route proper scales by a while lowering sampling density by 1/a². The full count vector then has unchanged law.
+- **Within-diamond structure:** Keep source density fixed. Change the squared conformal factor in each diamond from k² to k²[1+epsilon(1−6x²)]. The flat diamond average of x² is 1/6, so this leaves mean counts unchanged. The centerline proper interval grows by sqrt(1+epsilon). All registered perturbed factors stay positive. This shows a limitation of the cell-tagged count, not of a resolved spatial point pattern.
+- **Shared clock response:** Keep geometry and event density fixed. Multiply both local clock responses by an unannounced factor. This tests whether a source sees a common clock bias rather than measuring geometry.
+
+## Staging and independence
+
+1. Publish this protocol, design and code at a fixed commit before generating the local scored issue.
+2. Create a fresh 256-bit random seed. Generate public calibration and masked count records, and isolate the truth, pairing map and seed. Publish public input and a SHA-256 commitment to the two vault files without their contents.
+3. Run the predictor with the public input, and freeze the resulting calls by hash and commit.
+4. Open and score. Check against a clean replay and retain every control. A and B have independent synthetic noise. Agent A wrote both generator and predictor. A separately generated Agent B holdout is a separate stage and is not implied by this local procedure.

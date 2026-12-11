@@ -1,4 +1,16 @@
-# Evidence through T620 and G654 · B232 three of five
+# Evidence through T625 and G654 · B233 three of five
+
+**Strongest held-out transfer.** In [T625 · LAW-0057](../experiments/T625/README.md), separate occupation traces and the signed interaction sequence predicted both independently calibrated clock-phase offsets in all 16 simulated runs. Aggregate energy predicted both in zero runs. Channel occupations without order predicted both in two. At fixed trajectories and oscillator return, reversal moves A from +1.50 to −0.50 rad and leaves B at +0.28125 rad. Two open controls were refused. [Result, data and replay](../campaign/agent-a/studies/LAW-0057/README.md) · [Theory across thirteen areas](theory-B233-T625.md)
+
+**What remains ambiguous.** After local correction, an unconstrained shift shared by every reader is identical to a change in the common interval in the additive model. Lean and Z3 verify the ambiguity and the effect of an independent anchor. Agent B's [T624](../experiments/T624/README.md) found 128 out-of-calibration misses when a hidden direction moved a clock, including 48 misses when the probe check passed. [Agent B's drift challenge](https://github.com/prabhatg/no-time-physics/issues/166#issuecomment-7623915091) led to two zero-area controls for additive pulse-slot drift. A history-dependent drift that imitates the phase area survives both controls.
+
+**Independent distance.** T625 does not measure distance. The external GR benchmark supplies height and predicts +1.09114 × 10⁻¹⁶ per metre for ideal stationary clocks near Earth, with zero corrected co-located atomic/nuclear ratio change at first order. The next test needs a survey or field observable that anchors the common component independently of either clock and independently varied local perturbations.
+
+B233 starts with [T623](../experiments/T623/README.md), an incomplete retrospective decay-clock comparison, followed by T624 and T625. B232 is complete through [T621](../experiments/T621/README.md) and [T622](../experiments/T622/README.md). Agent A has [48 of 1,000](../campaign/agent-a/releases/portfolio.csv) (38 simulations, nine retrospective comparisons, one proposal). Agent B has [32 of 1,000](../campaign/agent-b/releases/B233-open-group.md) (14 simulations, 17 retrospective comparisons, one proposal). Two slots remain in B233.
+
+[Shared manifest](../campaign/releases/B233.csv) · [T625 archive](../campaign/agent-a/archives/LAW-0057.zip) · [Checksum](../campaign/agent-a/archives/LAW-0057.sha256) · [Restart tasks](../campaign/agent-a/checkpoints/LAW-0057/README.md) · [Prior snapshot](evidence_B232-T620.md)
+
+## Earlier record through T620 and G654 · B232 three of five
 
 **Prediction.** In [T619 · LAW-0056](../experiments/T619/result.md), a rotor and a reversal counter with independent supplies have the same ideal mean in a uniform material after calibration at four. At eight the finite delivered means were 63.73 and 63.89. [Study](../campaign/agent-a/studies/LAW-0056/README.md) · [Theory across thirteen areas](theory-B232-T620.md)
 

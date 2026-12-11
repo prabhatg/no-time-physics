@@ -1,0 +1,4 @@
+{"delivered_primary": 16, "external_benchmark_fractional_redshift_plus_one_meter": 1.0911369672198217e-16, "gains_rad": [0.25, 0.37500000000000006, 2.0000000000000004], "issued_controls": 4, "issued_primary": 16, "joint_pass": {"aggregate": 0, "channel": 2, "ordered": 16}, "odd_pass": {"aggregate": 1, "channel": 1, "ordered": 8}, "refused_controls": 2, "worst_phase_residual_rad": {"aggregate": 1.2500000000000002, "channel": 1.0000000000000002, "ordered": 3.3306690738754696e-16}}
+Per-case and post-score replay agree within 1e-12
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+4.13.3.0 unsat sat unsat unsat unsat
