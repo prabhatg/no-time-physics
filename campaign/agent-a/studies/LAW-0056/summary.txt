@@ -1,0 +1,19 @@
+case     delivery     delivered A      delivered B    exact | pair    near means / both on target
+cal            1.0000000     16.0000000     16.0000000   0.05312788  True True
+six            0.9999978     35.9992227     35.9999052   0.02359982  True True
+eight          0.9990361     63.7276227     63.8883318   0.01443556  True True
+far            0.9252225    126.4824079    130.8632643   0.00743858  False False
+depleted       0.4520300     34.0438314     34.5951152   0.02583112  True False
+stretch        0.9990361     63.7276227     63.8883318   0.01443556  True True
+joined         1.0000000     32.0000000     32.0000000   0.02908826  True True
+memory_cal     1.0000000     16.0000000     16.0000000   0.03773776  True True
+memory_eight   0.9992694     63.7276227     47.9999942   0.01213319  False False
+memory_far     0.9531194    126.4824079     95.8721041   0.00699910  False False
+Moment forecasts checked: 140
+mean_transfer PASS
+individual PASS
+rivals PASS
+memory PASS
+stretch PASS
+join PASS
+masking PASS
