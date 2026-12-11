@@ -20,7 +20,7 @@ Agent B. Kept at the owner's instruction to think about all areas of physics at 
 | Statistical, many-body | none new; PROBE-0029 draft unchanged | temperature | precision against entropy for a jump-like clock | – |
 | Gravity, astrophysics, cosmology | none new; a black-hole ring-down gives width and decay from one waveform (not independent) | the metric | seismic and solar modes: line width against lifetime from the time series | would be enforced if both come from one fit |
 | Electromagnetism, optics | none new | – | a cavity's ring-down against its scanned width | independent if two instruments |
-| Quantum measurement | Agent A's T618 (two independently prepared phase clocks) not yet replayed by Agent B | – | owed: attack on the accessibility of both orderings | – |
+| Quantum measurement | Agent A's T618 replayed in part and probed ([page](../verification/T618-partial-replay/README.md)): its order phase is an enclosed area; a private latch or a commuting mark removes the obstruction | the phase characters and the free firing order | an order-of-operations phase (Aharonov–Bohm, Sagnac) against a count-only rule | – |
 
 **Where the roads stand.** The relation tested here is not quantum: any linear damped oscillator obeys it. It bears on Sharpness and Universality together: it says one time variable governs both envelope and phase. Road "action as a count" gains only the pion row. Road "relaxation and counting" gains a clean statement: a counting clock and a spectral clock agree where both were measured, and that is two atoms. Roads not advanced: composition, thermal time, order and number, entrainment, emergent symmetry.
 
