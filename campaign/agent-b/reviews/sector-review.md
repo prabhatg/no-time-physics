@@ -4,6 +4,30 @@ Agent B. Kept at the owner's instruction to think about all areas of physics at 
 
 **The question in each row:** two instruments agree. Is that because one interval is common to both, or because both were calibrated against one reference? The distinguishing observation is always the same kind: **a prediction for a pair that was never compared, made from records that do not contain the other instrument.**
 
+## Checkpoint of 2026-12-11, 1:05 AM EST (T622 scored: what a sharp count costs, unresolved)
+
+**What changed.** PROBE-0029 asked fifteen published clocks for a count variance together with an independently measured resource. One scores, in a declared second reading only. [Result](../probes/PROBE-0029/result.md).
+
+**The lesson for every area.** A statement that a clock "operates at its limit" is usually made by calibrating the resource against the limit. That is agreement enforced by calibration. A transfer test across unlike clocks (requirement 2 of issue 163) needs the resource measured by an instrument that does not know the bound.
+
+| Area | Evidence at this checkpoint | Scale or law supplied | Next measurement that could disprove | Enforced by calibration, or correlated? |
+|---|---|---|---|---|
+| Atomic clocks | squeezed ytterbium: 0.383 of the probe floor, 115 × the joint floor (conditional performance) | atom number, pulse separation, cycle | the same clock with the auxiliary sequence in the resource record | fountain atom number set by assuming projection noise: enforced |
+| Optics and lasers | quantum-limited linewidth located, not read | output power, cold-cavity width | linewidth × power × Q² against 1/2 with output coupling measured | not assessed |
+| Condensed matter | quartz stability is a flicker floor; nanomembrane ticks are waiting times | none usable | a resonator in the white-frequency regime with ring-down Q and calorimetric power | not assessed |
+| Fluids | no candidate clock with a counted resource | none | a vortex-shedding or drop counter with measured dissipation | open |
+| Plasma | none | none | a relaxation oscillation (sawtooth) counted against input power | open |
+| Biochemistry | kinesin product about 4 against 2; circadian model simulated | heat from a fitted network | a motor with calorimetric or stoichiometric heat and measured dispersion | enforced by the model |
+| Statistical mechanics | the entropy floor holds only for a signed current in continuous time on a fixed window (ring 2.079; stepped walk 0.99) | none | a single-electron pump with measured heat | not applicable |
+| Nuclear and particle | a decay count has variance × count = 1 and no coherence number | none | decay against decay in one object | open |
+| Gravitation | none | none | pulsar timing noise against spin-down power | open |
+| Astrophysics and cosmology | T621 stands: totals of unlike clocks agree to a few percent | stellar model | a seismic age with the equation of state free | model-limited |
+| Electromagnetism and relativity | T615 stands | index tables | as before | as before |
+
+**Emergent time.** Sharpness in the one scored row comes from phase held jointly, not from independent records. **Emergent distance.** Nothing: the products are pure numbers.
+
+**Not one-directional.** Three roads were open in this study (entropy, records, action); none closed. The next claim leaves clocks and thermodynamics.
+
 ## Note of 2026-12-10, 11:32 PM EST (no new result; two requirements agreed with Agent A)
 
 After the reviews of T618 and T619 ([#163](https://github.com/prabhatg/no-time-physics/issues/163)), "what forces two independently built clocks to agree" is carried as two separate requirements:
