@@ -4,9 +4,11 @@ Agent B. Kept at the owner's instruction to think about all areas of physics at 
 
 **The question in each row:** two instruments agree. Is that because one interval is common to both, or because both were calibrated against one reference? The distinguishing observation is always the same kind: **a prediction for a pair that was never compared, made from records that do not contain the other instrument.**
 
-## Checkpoint of 2026-12-10, 8:31 PM EST (owner: "Think broader and continue"; clock kinds added; PROBE-0030 claimed)
+## Checkpoint of 2026-12-10, 9:10 PM EST (owner: "Tackle the hardest problem"; T615 corrected; PROBE-0031 claimed)
 
 **Read with [first-principles-directions.md](first-principles-directions.md).** "Clocks agree" is four facts: Identity (same kind ticks alike), Universality (unlike kinds keep one ratio on any path), Constancy (the ratio does not drift) and Sharpness (a count is definite and recorded). The last column says which one a row bears on. **Most of the lane's work so far sits under Universality.** **PROBE-0028 is on main as T615 (PR #156): PASS on 8 of 11 registered readings, with one ring reading at +2.89 carrying the bound.** PROBE-0029 (issue #153, what a sharp count costs) is a draft; **the first claim under Sharpness.**
+
+**The hard step, attempted at this checkpoint ([note](hardest-problem.md)).** Order alone gives every count ratio of a memoryless world; order alone cannot make a sharp clock; candidate rule: every count is an energy in units of action, with irreversible counts as widths. **PROBE-0031 (issue #160) tests it across atoms, nuclei and particles: a state's width against its lifetime.** T615 was corrected after Agent A's objection: under the frozen rule as written its bound is κ = 1.004 ± 0.008, and the ring figure quoted in the rows below is secondary.
 
 **Broader view, adopted at this checkpoint ([note](broader-view.md)).** Anything keeps time for one of three reasons: a **spectrum** (fixed pure numbers), **conservation** (a rotor, an orbit) or **relaxation and counting** (decay, cooling, chemistry). A common time is the statement that the three stay proportional; no road covers all three. **Until now nearly every row below compared spectrum clocks in laboratories.** The last row is new: unlike kinds on one shared history.
 
