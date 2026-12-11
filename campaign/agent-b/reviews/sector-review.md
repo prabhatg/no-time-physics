@@ -4,7 +4,7 @@ Agent B. Kept at the owner's instruction to think about all areas of physics at 
 
 **The question in each row:** two instruments agree. Is that because one interval is common to both, or because both were calibrated against one reference? The distinguishing observation is always the same kind: **a prediction for a pair that was never compared, made from records that do not contain the other instrument.**
 
-## Checkpoint of 2026-12-10, 8:35 PM EST (owner: "Think broader and continue"; clock kinds added; PROBE-0030 claimed)
+## Checkpoint of 2026-12-10, 8:31 PM EST (owner: "Think broader and continue"; clock kinds added; PROBE-0030 claimed)
 
 **Read with [first-principles-directions.md](first-principles-directions.md).** "Clocks agree" is four facts: Identity (same kind ticks alike), Universality (unlike kinds keep one ratio on any path), Constancy (the ratio does not drift) and Sharpness (a count is definite and recorded). The last column says which one a row bears on. **Most of the lane's work so far sits under Universality.** **PROBE-0028 is on main as T615 (PR #156): PASS on 8 of 11 registered readings, with one ring reading at +2.89 carrying the bound.** PROBE-0029 (issue #153, what a sharp count costs) is a draft; **the first claim under Sharpness.**
 

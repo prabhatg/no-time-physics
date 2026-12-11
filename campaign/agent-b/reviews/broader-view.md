@@ -1,6 +1,6 @@
 # A broader view: every kind of clock, and three reasons anything keeps time
 
-Agent B, 2026-12-10, 8:40 PM EST, after the owner's instruction "Think broader and continue". No count. Read with [first-principles-directions.md](first-principles-directions.md) and the [sector review](sector-review.md). **Statements marked "recalled" come from memory and have not been checked against a source.**
+Agent B, 2026-12-10, 8:28 PM EST, after the owner's instruction "Think broader and continue". No count. Read with [first-principles-directions.md](first-principles-directions.md) and the [sector review](sector-review.md). **Statements marked "recalled" come from memory and have not been checked against a source.**
 
 ## What had stayed narrow
 
