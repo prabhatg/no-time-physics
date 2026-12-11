@@ -1,0 +1,109 @@
+{
+ "A2": {
+  "B2_ratio_to_floor_unscored": 22.554339056621032,
+  "contrast_from_26s_coherence_alone": 0.7293679636544074,
+  "contrast_that_would_close_it": 0.4211288004238989,
+  "factors": "4 (a difference of two ensembles, all probes counted) x 5.64 (variance over the unit-contrast projection-noise value for these numbers)",
+  "ideal_difference_coefficient_unit_contrast": 4.084949364111819e-18,
+  "largest_log_uncertainty_still_conclusive": 0.9432037047680399,
+  "note": "unscored under both readings because the atom number is a measured quantity printed without an uncertainty. The paper is said to describe its instability as in agreement with projection noise; the equation was garbled in the text read and the contrast is not printed, so the factor above is not interpreted",
+  "z_if_30_percent": 10.01486682858318,
+  "z_if_atom_number_had_10_percent": 24.038472867997285
+ },
+ "A3": {
+  "B2_ratio_to_floor": 0.3832199546485261,
+  "B3_ratio_to_floor": 114.96598639455783,
+  "caution": "the measured coefficient has the local oscillator's noise subtracted by the authors with a second interleaved sequence; the comparator coefficient is computed for unit contrast",
+  "in_decibels": -4.16551884854165,
+  "is_the_square_of": "measured coefficient over the paper's own projection-noise coefficient: the atom number cancels in u2 x M x q^2 when q is taken from that coefficient",
+  "paper_states_decibels": -4.4,
+  "q_agreement": "the two agree to 0.7%; the ytterbium frequency is recalled and flagged",
+  "q_from_coefficient": 175025046165.64832,
+  "q_from_programmed_ramsey_time": 176220584440.8938,
+  "with_350_atoms_B3_ratio": 134.12698412698413,
+  "z_B2_programmed_exact": -8.168648045453018,
+  "z_B3_programmed_exact": 22.674118965338298
+ },
+ "controls_no_data": {
+  "ring_signed_current": 2.0794415416798357,
+  "stepped_walk_p_0_9": 0.9887510598012985
+ },
+ "dispositions": {
+  "apart": [
+   "A1b",
+   "A4",
+   "E1",
+   "F1",
+   "J1",
+   "J2",
+   "R2",
+   "R4"
+  ],
+  "devices_in_admissions": 15,
+  "primary": [
+   "A1",
+   "A2",
+   "A3",
+   "J3",
+   "L1",
+   "R1",
+   "R3"
+  ],
+  "registered": 15
+ },
+ "forecast_agent_b": {
+  "agent_a": "sealed, unopened",
+  "brier": 0.61,
+  "items": {
+   "B1 from B2 shown by a quartz or maser row": false,
+   "at least two coherent rows apart because q came from the record": false,
+   "every jump-class row at least ten times above 2": false,
+   "no row below a floor in its own domain": true,
+   "squeezed row below the class constant by less than a factor of five": true,
+   "the laser row not conclusive": true
+  },
+  "outcome": "INCOMPLETE",
+  "probabilities": {
+   "FAIL": 0.05,
+   "INCOMPLETE": 0.35,
+   "NO_SEPARATION": 0.35,
+   "PASS": 0.25
+  }
+ },
+ "verdicts": {
+  "of_record": "UNRESOLVED-INCOMPLETE: 0 conclusive primary rows in 0 classes",
+  "programmed_quantities_exact": "UNRESOLVED-INCOMPLETE: 1 conclusive primary rows in 1 classes"
+ },
+ "why_rows_did_not_score": {
+  "a measured number without an uncertainty": [
+   "A1",
+   "A2",
+   "R3"
+  ],
+  "a per-shot sensitivity, not an instability at a span": [
+   "A4"
+  ],
+  "instability on a flicker floor": [
+   "R2"
+  ],
+  "located, registered sourcing not met": [
+   "L1",
+   "E1"
+  ],
+  "not found": [
+   "J3",
+   "F1"
+  ],
+  "not reached (a fetch needs the owner's approval)": [
+   "R1"
+  ],
+  "resource fixed by assuming the bound, or computed from a fit": [
+   "A1b",
+   "J1"
+  ],
+  "stopping-time statistic, outside B1": [
+   "R4",
+   "J2"
+  ]
+ }
+}
