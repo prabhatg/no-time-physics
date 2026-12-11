@@ -1,0 +1,412 @@
+{
+ "covariance_condition": 25.086400026755506,
+ "held_out": [
+  {
+   "dof": 3,
+   "limit": 27.529720683847604,
+   "mode": "flagged",
+   "statistic": 29387.795230452604
+  },
+  {
+   "dof": 3,
+   "limit": 27.529720683847604,
+   "mode": "flagged",
+   "statistic": 1537743.3824861574
+  },
+  {
+   "dof": 3,
+   "limit": 27.529720683847604,
+   "mode": "flagged",
+   "statistic": 28909568.160831027
+  },
+  {
+   "dof": 3,
+   "limit": 27.529720683847604,
+   "mode": "flagged",
+   "statistic": 15722043.840149466
+  },
+  {
+   "dof": 3,
+   "limit": 27.529720683847604,
+   "mode": "flagged",
+   "statistic": 45486648.37025193
+  },
+  {
+   "dof": 3,
+   "limit": 27.529720683847604,
+   "mode": "flagged",
+   "statistic": 52558286.87725436
+  },
+  {
+   "dof": 3,
+   "limit": 27.529720683847604,
+   "mode": "flagged",
+   "statistic": 224332.92819634956
+  },
+  {
+   "dof": 3,
+   "limit": 27.529720683847604,
+   "mode": "flagged",
+   "statistic": 6532214.006030101
+  }
+ ],
+ "pair_limit": 55.40980249874385,
+ "pairs": [
+  {
+   "a": "clock-00",
+   "b": "clock-01",
+   "call": "indistinguishable on the tested subspace",
+   "statistic": 12.359687609297856
+  },
+  {
+   "a": "clock-00",
+   "b": "clock-02",
+   "call": "indistinguishable on the tested subspace",
+   "statistic": 12.695207211581563
+  },
+  {
+   "a": "clock-00",
+   "b": "clock-03",
+   "call": "distinct",
+   "statistic": 26749694.996008422
+  },
+  {
+   "a": "clock-00",
+   "b": "clock-04",
+   "call": "distinct",
+   "statistic": 112227697.62227012
+  },
+  {
+   "a": "clock-00",
+   "b": "clock-05",
+   "call": "indistinguishable on the tested subspace",
+   "statistic": 9.620188074318488
+  },
+  {
+   "a": "clock-00",
+   "b": "clock-06",
+   "call": "indistinguishable on the tested subspace",
+   "statistic": 7.429196413766157
+  },
+  {
+   "a": "clock-00",
+   "b": "clock-07",
+   "call": "indistinguishable on the tested subspace",
+   "statistic": 4.5388946828064745
+  },
+  {
+   "a": "clock-00",
+   "b": "clock-08",
+   "call": "indistinguishable on the tested subspace",
+   "statistic": 6.492768233572895
+  },
+  {
+   "a": "clock-00",
+   "b": "clock-09",
+   "call": "indistinguishable on the tested subspace",
+   "statistic": 12.225907432796156
+  },
+  {
+   "a": "clock-00",
+   "b": "clock-10",
+   "call": "distinct",
+   "statistic": 17006017.103370048
+  },
+  {
+   "a": "clock-01",
+   "b": "clock-02",
+   "call": "indistinguishable on the tested subspace",
+   "statistic": 10.816157768705336
+  },
+  {
+   "a": "clock-01",
+   "b": "clock-03",
+   "call": "distinct",
+   "statistic": 29525225.1116756
+  },
+  {
+   "a": "clock-01",
+   "b": "clock-04",
+   "call": "distinct",
+   "statistic": 121795579.03927809
+  },
+  {
+   "a": "clock-01",
+   "b": "clock-05",
+   "call": "indistinguishable on the tested subspace",
+   "statistic": 6.713809768179059
+  },
+  {
+   "a": "clock-01",
+   "b": "clock-06",
+   "call": "indistinguishable on the tested subspace",
+   "statistic": 5.179890384529868
+  },
+  {
+   "a": "clock-01",
+   "b": "clock-07",
+   "call": "indistinguishable on the tested subspace",
+   "statistic": 5.759302405860156
+  },
+  {
+   "a": "clock-01",
+   "b": "clock-08",
+   "call": "indistinguishable on the tested subspace",
+   "statistic": 8.157968011737566
+  },
+  {
+   "a": "clock-01",
+   "b": "clock-09",
+   "call": "indistinguishable on the tested subspace",
+   "statistic": 15.102808595461045
+  },
+  {
+   "a": "clock-01",
+   "b": "clock-10",
+   "call": "distinct",
+   "statistic": 17007555.535382252
+  },
+  {
+   "a": "clock-02",
+   "b": "clock-03",
+   "call": "distinct",
+   "statistic": 22556484.878458798
+  },
+  {
+   "a": "clock-02",
+   "b": "clock-04",
+   "call": "distinct",
+   "statistic": 79740509.11682153
+  },
+  {
+   "a": "clock-02",
+   "b": "clock-05",
+   "call": "indistinguishable on the tested subspace",
+   "statistic": 21.204168558654953
+  },
+  {
+   "a": "clock-02",
+   "b": "clock-06",
+   "call": "indistinguishable on the tested subspace",
+   "statistic": 7.276404069908178
+  },
+  {
+   "a": "clock-02",
+   "b": "clock-07",
+   "call": "indistinguishable on the tested subspace",
+   "statistic": 4.500490344707721
+  },
+  {
+   "a": "clock-02",
+   "b": "clock-08",
+   "call": "indistinguishable on the tested subspace",
+   "statistic": 4.444126377671787
+  },
+  {
+   "a": "clock-02",
+   "b": "clock-09",
+   "call": "indistinguishable on the tested subspace",
+   "statistic": 24.165673094305657
+  },
+  {
+   "a": "clock-02",
+   "b": "clock-10",
+   "call": "distinct",
+   "statistic": 16081696.093932528
+  },
+  {
+   "a": "clock-03",
+   "b": "clock-04",
+   "call": "indistinguishable on the tested subspace",
+   "statistic": 17.105837439277007
+  },
+  {
+   "a": "clock-03",
+   "b": "clock-05",
+   "call": "distinct",
+   "statistic": 23301609.050040662
+  },
+  {
+   "a": "clock-03",
+   "b": "clock-06",
+   "call": "distinct",
+   "statistic": 17257617.718649864
+  },
+  {
+   "a": "clock-03",
+   "b": "clock-07",
+   "call": "distinct",
+   "statistic": 13249739.95695198
+  },
+  {
+   "a": "clock-03",
+   "b": "clock-08",
+   "call": "distinct",
+   "statistic": 19409440.09308646
+  },
+  {
+   "a": "clock-03",
+   "b": "clock-09",
+   "call": "distinct",
+   "statistic": 21442546.810476076
+  },
+  {
+   "a": "clock-03",
+   "b": "clock-10",
+   "call": "indistinguishable on the tested subspace",
+   "statistic": 16.601320622749213
+  },
+  {
+   "a": "clock-04",
+   "b": "clock-05",
+   "call": "distinct",
+   "statistic": 91304754.77336168
+  },
+  {
+   "a": "clock-04",
+   "b": "clock-06",
+   "call": "distinct",
+   "statistic": 35185802.60094946
+  },
+  {
+   "a": "clock-04",
+   "b": "clock-07",
+   "call": "distinct",
+   "statistic": 26712434.473775037
+  },
+  {
+   "a": "clock-04",
+   "b": "clock-08",
+   "call": "distinct",
+   "statistic": 39794534.788284995
+  },
+  {
+   "a": "clock-04",
+   "b": "clock-09",
+   "call": "distinct",
+   "statistic": 80217360.46519247
+  },
+  {
+   "a": "clock-04",
+   "b": "clock-10",
+   "call": "indistinguishable on the tested subspace",
+   "statistic": 10.479092464033622
+  },
+  {
+   "a": "clock-05",
+   "b": "clock-06",
+   "call": "indistinguishable on the tested subspace",
+   "statistic": 4.27656850987024
+  },
+  {
+   "a": "clock-05",
+   "b": "clock-07",
+   "call": "indistinguishable on the tested subspace",
+   "statistic": 5.359896879311717
+  },
+  {
+   "a": "clock-05",
+   "b": "clock-08",
+   "call": "indistinguishable on the tested subspace",
+   "statistic": 8.701580299401074
+  },
+  {
+   "a": "clock-05",
+   "b": "clock-09",
+   "call": "indistinguishable on the tested subspace",
+   "statistic": 13.30365552583654
+  },
+  {
+   "a": "clock-05",
+   "b": "clock-10",
+   "call": "distinct",
+   "statistic": 15841396.175226169
+  },
+  {
+   "a": "clock-06",
+   "b": "clock-07",
+   "call": "indistinguishable on the tested subspace",
+   "statistic": 4.591352036730029
+  },
+  {
+   "a": "clock-06",
+   "b": "clock-08",
+   "call": "indistinguishable on the tested subspace",
+   "statistic": 7.640458217619798
+  },
+  {
+   "a": "clock-06",
+   "b": "clock-09",
+   "call": "indistinguishable on the tested subspace",
+   "statistic": 12.10675285915618
+  },
+  {
+   "a": "clock-06",
+   "b": "clock-10",
+   "call": "distinct",
+   "statistic": 13554931.985869503
+  },
+  {
+   "a": "clock-07",
+   "b": "clock-08",
+   "call": "indistinguishable on the tested subspace",
+   "statistic": 3.8090937294661322
+  },
+  {
+   "a": "clock-07",
+   "b": "clock-09",
+   "call": "indistinguishable on the tested subspace",
+   "statistic": 8.121962961181026
+  },
+  {
+   "a": "clock-07",
+   "b": "clock-10",
+   "call": "distinct",
+   "statistic": 12219297.60774533
+  },
+  {
+   "a": "clock-08",
+   "b": "clock-09",
+   "call": "indistinguishable on the tested subspace",
+   "statistic": 6.797516271693731
+  },
+  {
+   "a": "clock-08",
+   "b": "clock-10",
+   "call": "distinct",
+   "statistic": 13614646.617538234
+  },
+  {
+   "a": "clock-09",
+   "b": "clock-10",
+   "call": "distinct",
+   "statistic": 16156223.23632524
+  }
+ ],
+ "predicted_quantity": "logarithm of a clock's count over the geometric mean of the probes' counts in the same window, averaged over the windows of the state",
+ "prediction_limit": 4.255767264261582,
+ "probe_information": [
+  16559237.205625096
+ ],
+ "rank": 1,
+ "rank_trail": [
+  [
+   0,
+   233262351.93673775,
+   298.4427364615568
+  ],
+  [
+   1,
+   99.8284959489712,
+   248.74623556535514
+  ]
+ ],
+ "statements": [
+  "Counts fix each clock's response only relative to the other clocks: a response common to all clocks is absorbed by the window, so which class keeps time is a convention of this record.",
+  "The directions found are latent: any invertible recombination of them fits equally. None is labelled density, temperature, field or length.",
+  "The rank is the dimension of the environment subspace visible through relative counts. A direction common to all clocks, or one to which no clock contrast responds, is not counted.",
+  "A class call holds on the tested subspace only. Two clocks called indistinguishable have not been shown to agree on any direction that did not move.",
+  "A new direction is detected only if its response on the probes leaves the span fitted in training, and only with at least rank + 2 probes. Otherwise predictions for clocks that feel it are wrong without a flag.",
+  "A change in a reader's efficiency cannot be told from a change in its clock's rate without an independent calibration of the reader."
+ ]
+}
