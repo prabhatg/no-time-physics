@@ -1,0 +1,27 @@
+1. the two variances of T619, by an independent exact solve (A: moves to exit at +-L plus an independent motor of variance 4 per move; B: reversal reward on a rail of half-length L/2)
+   L= 2  mean A=4 B=4  varA=24  varB=16  relative rms difference=1.58113883
+   L= 4  mean A=16 B=16  varA=224  varB=320  relative rms difference=1.45773797
+   L= 6  mean A=36 B=36  varA=984  varB=1296  relative rms difference=1.32637071
+   L= 8  mean A=64 B=64  varA=2944  varB=3584  relative rms difference=1.26243812
+   L=10  mean A=100 B=100  varA=7000  varB=8080  relative rms difference=1.22800651
+   L=12  mean A=144 B=144  varA=14304  varB=15936  relative rms difference=1.20761473
+   both closed forms hold exactly at every size: True ; limit 2/sqrt(3) = 1.15470054
+   convention: the closed form for B needs a heading already present at the start (first reward 0 or 8).  With no heading at the start (first reward 4) the variance is smaller by ['16'] at every size
+   of the limit 4/3: 2/3 is the first-exit time of an unbiased walk for each device; neither the motor noise nor the reversal rule contributes at large L
+2. the same counter with a drift: probability p of a step to the right, exits at +-m
+   p=1/2    m=4: rel var 0.6250  m=8: rel var 0.6562  m=16: rel var 0.6641  m=32: rel var 0.6660
+   p=11/20  m=4: rel var 0.6090 (x entropy = 0.489)  m=8: rel var 0.6017 (x entropy = 0.966)  m=16: rel var 0.4956 (x entropy = 1.591)  m=32: rel var 0.3039 (x entropy = 1.951)
+   p=3/5    m=4: rel var 0.5638 (x entropy = 0.914)  m=8: rel var 0.4797 (x entropy = 1.556)  m=16: rel var 0.2948 (x entropy = 1.913)  m=32: rel var 0.1500 (x entropy = 1.946)
+   p=7/10   m=4: rel var 0.4171 (x entropy = 1.414)  m=8: rel var 0.2585 (x entropy = 1.752)  m=16: rel var 0.1312 (x entropy = 1.779)  m=32: rel var 0.0656 (x entropy = 1.779)
+   p=9/10   m=4: rel var 0.1119 (x entropy = 0.984)  m=8: rel var 0.0562 (x entropy = 0.989)  m=16: rel var 0.0281 (x entropy = 0.989)  m=32: rel var 0.0141 (x entropy = 0.989)
+   large-size value of (relative variance) x (entropy of m net steps), 4pq ln(p/q)/(p-q): p=11/20: 1.987, p=3/5: 1.946, p=7/10: 1.779, p=9/10: 0.989
+   unbiased: relative variance stays near 2/3 at every size.  With a drift it falls as 1/m.  The product with the entropy produced is 2 for a weak drift and LESS than 2 for a strong one:
+   a walk in discrete steps is sharper than the bound of 2 that holds for continuous-time jump processes, so that bound cannot be carried over to a stepped device without change
+3. do readings add along a joined route?  mean count to exit for half-length m, and the ratio mean(2m)/mean(m)
+   p=1/2   means ['16', '64', '256', '1024']  ratios ['4.000', '4.000', '4.000']
+   p=7/10  means ['9.347', '19.955', '40.000', '80.000']  ratios ['2.135', '2.005', '2.000']
+   unbiased: the reading quadruples when the route doubles (it is not additive).  With a drift the ratio tends to 2: readings add
+4. a changed outer layer: at the two outermost interior sites the outward step has probability 3/4
+   p=1/2    m=4: -25.00%  m=8: -14.58%  m=16: -7.81%  m=32: -4.04%
+   p=7/10   m=4: -7.89%  m=8: -1.85%  m=16: -0.83%  m=32: -0.42%
+   the relative effect of one boundary layer falls with size in both cases, and is several times smaller with a drift
