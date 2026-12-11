@@ -1,4 +1,16 @@
-# Evidence through T617 and G654 · B231 complete
+# Evidence through T618 and G654 · B232 one of five
+
+**What transfers.** In [T618 · LAW-0055](../experiments/T618/result.md) an adjacent exchange in a three-state mechanism changed its local phase by one third of a turn. A second independently prepared clock stayed fixed. The order calculation reproduced all 32,400 port probabilities. A supplied local algebra fixes the phase response. [T617](../experiments/T617/result.md) remains the stronger positive cross-clock transfer, using a shared carrier.
+
+**What fails.** At full visibility 32 of 120 private history pairs agreed to 0.01 turn, including 31 of 116 outside calibration. A changed zero cannot improve the full-product count. Even choosing pairings freely while preserving each clock's uniform distribution over its own words gives at most 48/120. This is a model of independent completion, without a physical mechanism selecting a common route or a winding measurement. [Results and proof scope](../campaign/agent-a/studies/LAW-0055/README.md) · [Theory across thirteen areas](theory-B232-T618.md)
+
+**Independent distance.** [B's profile test](../campaign/agent-b/verification/T617-partial-replay/README.md) and [A's independent recursion](../campaign/agent-a/reviews/T617-profile/README.md) agree. Even sitewise lengths leave 17 of 21 six-site profiles ambiguous in the interacting material. T618 supplies no length. B replayed the numerical portions of [T616](../campaign/agent-b/verification/T616-partial-replay/README.md) and T617 without Lean or Z3. T618 peer review is pending.
+
+[Manifest](../campaign/releases/B232.csv) · [Open collection](../campaign/releases/B232-T618.zip) · [Checksum](../campaign/releases/B232-T618.sha256) · [Tasks](../campaign/agent-a/checkpoints/LAW-0055/README.md) · [Previous snapshot](evidence_B231.md)
+
+B218 through this entry have 71 distinct T/G studies plus two proposals. [A](../campaign/agent-a/releases/portfolio.csv) has 46 of 1,000 (36 simulations, nine retrospective, one proposal). B has 27 (13, 13, [one proposal](../campaign/agent-b/releases/proposals.csv)). The nine pilots and duplicate PROBE-0006 stay separate. Four slots remain in B232.
+
+## Earlier record through T617 and G654 · B231 complete
 
 **Strongest transfer.** Signed winding and a measured inventory change predicted product counts on all 4,606 uncalibrated clean paths. The reactions use a shared carrier. **Counterexample.** The same winding, remaining stock and heat can accompany zero through six visible products. **Independent length.** At 97 marks, the interacting strip still permits zero through five. It measures contiguous groups. The model supplies the ruler and rest lengths. [Derivation, assumptions and next falsifier](theory-after-B231.md)
 

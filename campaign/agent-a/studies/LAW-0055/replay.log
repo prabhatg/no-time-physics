@@ -1,0 +1,78 @@
+Check.lean: OK
+FORMAL.md: OK
+FROZEN.sha256: OK
+HISTORY.md: OK
+README.md: OK
+apparatus.py: OK
+audit.py: OK
+audit.txt: OK
+check.smt2: OK
+comparison.svg: OK
+environment.txt: OK
+expected.txt: OK
+figure.py: OK
+forecast.csv: OK
+observations.csv: OK
+predict.py: OK
+protocol.md: OK
+replay.sh: OK
+revisions.csv: OK
+score.py: OK
+scores.csv: OK
+summary.txt: OK
+verify_history.py: OK
+freeze 4 files verified against study tree 98016f8f339edd1118e4e128f34c7f71145c157f
+score 14 files verified against study tree 9cebc40a24498ec4f09926e9bc729dfdf3788a08
+Python 3.12.16
+protocol.md: OK
+predict.py: OK
+forecast.csv: OK
+3600 settings, 32400 port masses verified at 1e-11 absolute tolerance
+all sign swaps and equivalent dephasing records verified
+0 silent all 120
+0 silent held 116
+0 silent selected 32
+0.6 different all 88
+0.6 different held 85
+0.6 match all 32
+0.6 match held 31
+0.6 match selected 32
+1 different all 88
+1 different held 85
+1 match all 32
+1 match held 31
+1 match selected 32
+shared ideal valid fails 540
+shared zero contrast fails 120
+private phase multiplicity [(0, 4), (1, 2)] [(0, 8), (1, 6), (2, 6)]
+B minus A in sixths [(0, 32), (1, 12), (2, 24), (3, 16), (4, 24), (5, 12)]
+best matches with a fixed zero 32 of 120
+best matches under arbitrary pairing with fixed uniform word marginals 48 of 120
+3600 settings survive independent basis changes and port-independent efficiency changes
+boundary and sign controls passed
+Lean (version 4.14.0, x86_64-unknown-linux-gnu, commit 410fab728470, Release)
+Z3 version 4.13.3 - 64 bit
+Check.lean: OK
+FORMAL.md: OK
+FROZEN.sha256: OK
+HISTORY.md: OK
+README.md: OK
+apparatus.py: OK
+audit.py: OK
+audit.txt: OK
+check.smt2: OK
+comparison.svg: OK
+environment.txt: OK
+expected.txt: OK
+figure.py: OK
+forecast.csv: OK
+observations.csv: OK
+predict.py: OK
+protocol.md: OK
+replay.sh: OK
+revisions.csv: OK
+score.py: OK
+scores.csv: OK
+summary.txt: OK
+verify_history.py: OK
+LAW-0055 clean replay passed

@@ -1,8 +1,14 @@
 # Physics without fundamental time
 
+**B232 · What must independent clocks share?** [T618](experiments/T618/result.md) lets two clocks complete their own cycles on separate supplies. Changing the order of the last two operations at one site moves its phase by a third of a turn. Even the best pairing preserving the two distributions yields at most 40% agreement in this model.
+
+[Evidence through T618 and G654](docs/evidence.md) · [Theory and next test](docs/theory-B232-T618.md) · [First B232 study with replay](campaign/releases/B232-T618.zip) · [Checksum](campaign/releases/B232-T618.sha256)
+
+## Previous release through T617
+
 **B231 · Can a winding register predict a reaction count?** [T617](experiments/T617/result.md) predicts every clean sequence by measuring what remains between exchanges. A second reaction can leave the same heat, winding and even the same length while changing the count by five. [T616](experiments/T616/result.md) tests why a complete energy account can also miss a half turn.
 
-[Evidence through T617 and G654](docs/evidence.md) · [Theory across thirteen areas](docs/theory-after-B231.md) · [Five original studies and replay](campaign/releases/B231.zip) · [Checksum](campaign/releases/B231.sha256)
+[Evidence through T617 and G654](docs/evidence_B231.md) · [Theory across thirteen areas](docs/theory-after-B231.md) · [Five original studies and replay](campaign/releases/B231.zip) · [Checksum](campaign/releases/B231.sha256)
 
 ## Previous release through T614
 
