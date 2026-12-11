@@ -1,0 +1,108 @@
+{
+ "what": "Candidate devices and the rules for admitting a number. To be frozen before any measured value is transcribed. Nothing below has been read for values; several rough figures are remembered and are listed in forecasts.json.",
+ "rules": [
+  "Stage 1, admission, method only, committed before stage 2. For each device: the observable (signed current in a fixed window, count of all events, stopping-time count, or phase); the process (continuous-time jumps, discrete steps, inertial, or interrogated); the window; what each resource number counts and whether it is exact, a lower bound or an upper bound; how q was counted.",
+  "B1 is in domain only for a signed, time-integrated current of a continuous-time jump process in a stationary state on a fixed window (Agent A, point 2). A period statistic is a stopping-time count and is outside it unless the source also gives the phase diffusion or the variance of net cycles in a fixed window. A device that moves in discrete steps is outside it: a stepped walk reaches 0.99 at a forward probability of 0.9.",
+  "Resources are counted separately and never merged (point 1): probes, stored outcomes, heat over a full reusable cycle over kT, coherent resources of source and reference. Wall-plug power over kT is an upper bound. An upper bound cannot establish that a row is not below a floor.",
+  "q is admitted for B2 and B3 only if it was counted independently of the record that gives u2 (point 3): a ring-down count, a cold-cavity width measured separately, or pulse separation times frequency. If q comes from the same linewidth or Allan record as u2, the row is a consistency relation and is placed apart. Where spans vary from shot to shot the registered mean of M x C^2 x q^2 is used if the source gives it; otherwise the row is not conclusive.",
+  "No single B2 constant across classes (point 4): 1/2 for a resonator or laser in units of Q, 1/pi^2 for sharp-edged Ramsey in units of q = 2 x cycles between pulses.",
+  "B3 (point 5) is scored for Ramsey rows only, on probes per span and number of spans; stored outcomes are not probes.",
+  "Entrainment (point 6): a locked follower is three rows placed apart: alone, given its reference, and the joint mode with support power and covariance. Sharpness is redistributed, not created.",
+  "The laser row (point 7) is admitted only with output coupling and the spontaneous-emission factor sourced; otherwise its floor is a class floor and the row can only be 'not below'.",
+  "u2 comes from a published instability at one averaging span stated by the source, converted with the device's own frequency; flicker floors and drift are not white noise, and a row whose instability is not in its white-frequency regime at that span is placed apart.",
+  "Uncertainty: a stated standard uncertainty is used; an unlabelled plus-or-minus is taken as printed; a number given without any is unscoreable for the floors that need it.",
+  "Each device gets two searches for each missing number. A source that cannot be reached is recorded as not found; the device stays in the register.",
+  "Where several admissible sources give one number, the one named in this register is used if it exists; otherwise the most precise independent one; alternatives go to a sensitivity table. Frozen here.",
+  "Count mapping (Agent A, pre-freeze review): for every row stage 1 records the noise regime at the chosen averaging span, how adjacent covariance was handled, reference noise, servo correlations, dead time and any three-cornered-hat subtraction. Without that record the row is placed apart.",
+  "q carries a kind as resources do: exact, lower bound or upper bound.",
+  "For an entangled row the B2 product is an independent-probe comparator outside that row's B2 domain; it is never reported as a floor the device obeyed or broke."
+ ],
+ "candidates": [
+  {
+   "id": "J1",
+   "class": "jump",
+   "sector": "biochemistry",
+   "what": "a molecular motor's net steps in a fixed window against its chemical free energy (a rotary or linear motor; kinesin first, F1-ATPase as fallback)"
+  },
+  {
+   "id": "J2",
+   "class": "jump",
+   "sector": "biochemistry",
+   "what": "the in-vitro cyanobacterial oscillator: phase diffusion against ATP consumed"
+  },
+  {
+   "id": "J3",
+   "class": "jump",
+   "sector": "statistical",
+   "what": "a chemical or colloidal oscillator with a measured net current and heat"
+  },
+  {
+   "id": "R1",
+   "class": "resonator",
+   "sector": "atoms",
+   "what": "an active hydrogen maser: instability at a span in its white-frequency regime, line quality, power delivered by the atoms"
+  },
+  {
+   "id": "R2",
+   "class": "resonator",
+   "sector": "condensed matter",
+   "what": "a quartz resonator oscillator: instability, ring-down Q, power dissipated in the crystal"
+  },
+  {
+   "id": "R3",
+   "class": "resonator",
+   "sector": "mechanics",
+   "what": "a free-pendulum clock: daily rate scatter, ring-down Q, impulse energy per swing"
+  },
+  {
+   "id": "R4",
+   "class": "resonator",
+   "sector": "condensed matter",
+   "what": "the nanomembrane clock whose accuracy was measured against entropy per tick; class decided at stage 1 from its dynamics"
+  },
+  {
+   "id": "L1",
+   "class": "laser",
+   "sector": "optics",
+   "what": "a laser shown at its quantum-limited linewidth with the cold-cavity width measured separately"
+  },
+  {
+   "id": "A1",
+   "class": "ramsey",
+   "sector": "atoms",
+   "what": "a caesium fountain shown at the projection-noise limit: atoms per shot, shots, pulse separation"
+  },
+  {
+   "id": "A2",
+   "class": "ramsey",
+   "sector": "atoms",
+   "what": "an optical lattice clock comparison limited by projection noise"
+  },
+  {
+   "id": "A3",
+   "class": "ramsey",
+   "sector": "atoms",
+   "entangled": true,
+   "what": "an optical or microwave clock run with spin-squeezed atoms below the projection-noise limit"
+  },
+  {
+   "id": "A4",
+   "class": "ramsey",
+   "sector": "atoms",
+   "entangled": true,
+   "what": "a clock interrogation with a maximally entangled state of a few ions"
+  },
+  {
+   "id": "E1",
+   "class": "laser",
+   "role": "apart",
+   "what": "an injection-locked or phase-locked follower: alone, given the reference, joint"
+  },
+  {
+   "id": "F1",
+   "class": "ramsey",
+   "role": "apart",
+   "what": "a pair of preparations with equal registered entropy, probes and coherence number but different generator variance or reference information (discriminator for the common-information rival); two searches"
+  }
+ ]
+}

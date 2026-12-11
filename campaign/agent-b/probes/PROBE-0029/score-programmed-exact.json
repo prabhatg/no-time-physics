@@ -1,0 +1,466 @@
+{
+ "apart": {
+  "A1b": {
+   "B1": null,
+   "B2": null,
+   "B3": null
+  },
+  "A4": {
+   "B1": null,
+   "B2": null,
+   "B3": null
+  },
+  "E1": {
+   "B1": null,
+   "B2": null,
+   "B3": null
+  },
+  "F1": {
+   "B1": null,
+   "B2": null,
+   "B3": null
+  },
+  "J1": {
+   "B1": null,
+   "B2": null,
+   "B3": null
+  },
+  "J2": {
+   "B1": null,
+   "B2": null,
+   "B3": null
+  },
+  "R2": {
+   "B1": null,
+   "B2": null,
+   "B3": null
+  },
+  "R4": {
+   "B1": null,
+   "B2": null,
+   "B3": null
+  }
+ },
+ "classes": [
+  "ramsey"
+ ],
+ "conclusive": [
+  "A3"
+ ],
+ "fails": [],
+ "limit": 3.291,
+ "not_conclusive": [
+  "A2",
+  "A1",
+  "R1",
+  "R3",
+  "L1",
+  "J3"
+ ],
+ "primary_registered": 7,
+ "registered": 15,
+ "rows": {
+  "A1": {
+   "below_in_domain": [],
+   "cls": "ramsey",
+   "conclusive": false,
+   "count_mapping_registered": false,
+   "entangled": false,
+   "floors": {
+    "B1": {
+     "in_domain": false,
+     "product": null,
+     "status": "unscored"
+    },
+    "B2": {
+     "in_domain": false,
+     "product": null,
+     "q_independent": false,
+     "status": "unscored"
+    },
+    "B3": {
+     "in_domain": false,
+     "product": null,
+     "status": "unscored"
+    }
+   },
+   "role": "primary"
+  },
+  "A1b": {
+   "below_in_domain": [],
+   "cls": "ramsey",
+   "conclusive": false,
+   "count_mapping_registered": false,
+   "entangled": false,
+   "floors": {
+    "B1": {
+     "in_domain": false,
+     "product": null,
+     "status": "unscored"
+    },
+    "B2": {
+     "in_domain": false,
+     "product": null,
+     "q_independent": false,
+     "status": "unscored"
+    },
+    "B3": {
+     "in_domain": false,
+     "product": null,
+     "status": "unscored"
+    }
+   },
+   "role": "apart"
+  },
+  "A2": {
+   "below_in_domain": [],
+   "cls": "ramsey",
+   "conclusive": false,
+   "count_mapping_registered": true,
+   "entangled": false,
+   "floors": {
+    "B1": {
+     "in_domain": false,
+     "product": null,
+     "status": "unscored"
+    },
+    "B2": {
+     "in_domain": true,
+     "product": 2.285232329487451,
+     "q_independent": true,
+     "status": "unscored"
+    },
+    "B3": {
+     "in_domain": true,
+     "product": 10969.115181539762,
+     "status": "unscored"
+    }
+   },
+   "role": "primary"
+  },
+  "A3": {
+   "below_in_domain": [],
+   "cls": "ramsey",
+   "conclusive": true,
+   "count_mapping_registered": true,
+   "entangled": true,
+   "floors": {
+    "B1": {
+     "in_domain": false,
+     "product": null,
+     "status": "unscored"
+    },
+    "B2": {
+     "in_domain": false,
+     "note": "independent-probe comparator, outside this row's B2 domain; not a floor the entangled device is held to",
+     "product": 0.038828299400351686,
+     "q_independent": true,
+     "ratio_to_floor": 0.38321995464852626,
+     "status": "below",
+     "z": -8.168648045453018
+    },
+    "B3": {
+     "in_domain": true,
+     "product": 11.648489820105507,
+     "ratio_to_floor": 114.9659863945579,
+     "status": "not below",
+     "z": 22.674118965338298
+    }
+   },
+   "role": "primary"
+  },
+  "A4": {
+   "below_in_domain": [],
+   "cls": "ramsey",
+   "conclusive": false,
+   "count_mapping_registered": false,
+   "entangled": true,
+   "floors": {
+    "B1": {
+     "in_domain": false,
+     "product": null,
+     "status": "unscored"
+    },
+    "B2": {
+     "in_domain": false,
+     "note": "independent-probe comparator, outside this row's B2 domain; not a floor the entangled device is held to",
+     "product": null,
+     "q_independent": false,
+     "status": "unscored"
+    },
+    "B3": {
+     "in_domain": false,
+     "product": null,
+     "status": "unscored"
+    }
+   },
+   "role": "apart"
+  },
+  "E1": {
+   "below_in_domain": [],
+   "cls": "laser",
+   "conclusive": false,
+   "count_mapping_registered": false,
+   "entangled": false,
+   "floors": {
+    "B1": {
+     "in_domain": false,
+     "product": null,
+     "status": "unscored"
+    },
+    "B2": {
+     "in_domain": false,
+     "product": null,
+     "q_independent": false,
+     "status": "unscored"
+    },
+    "B3": {
+     "in_domain": false,
+     "product": null,
+     "status": "unscored"
+    }
+   },
+   "role": "apart"
+  },
+  "F1": {
+   "below_in_domain": [],
+   "cls": "ramsey",
+   "conclusive": false,
+   "count_mapping_registered": false,
+   "entangled": false,
+   "floors": {
+    "B1": {
+     "in_domain": false,
+     "product": null,
+     "status": "unscored"
+    },
+    "B2": {
+     "in_domain": false,
+     "product": null,
+     "q_independent": false,
+     "status": "unscored"
+    },
+    "B3": {
+     "in_domain": false,
+     "product": null,
+     "status": "unscored"
+    }
+   },
+   "role": "apart"
+  },
+  "J1": {
+   "below_in_domain": [],
+   "cls": "jump",
+   "conclusive": false,
+   "count_mapping_registered": false,
+   "entangled": false,
+   "floors": {
+    "B1": {
+     "in_domain": true,
+     "product": null,
+     "status": "unscored"
+    },
+    "B2": {
+     "in_domain": false,
+     "product": null,
+     "q_independent": false,
+     "status": "unscored"
+    },
+    "B3": {
+     "in_domain": false,
+     "product": null,
+     "status": "unscored"
+    }
+   },
+   "role": "apart"
+  },
+  "J2": {
+   "below_in_domain": [],
+   "cls": "jump",
+   "conclusive": false,
+   "count_mapping_registered": false,
+   "entangled": false,
+   "floors": {
+    "B1": {
+     "in_domain": true,
+     "product": null,
+     "status": "unscored"
+    },
+    "B2": {
+     "in_domain": false,
+     "product": null,
+     "q_independent": false,
+     "status": "unscored"
+    },
+    "B3": {
+     "in_domain": false,
+     "product": null,
+     "status": "unscored"
+    }
+   },
+   "role": "apart"
+  },
+  "J3": {
+   "below_in_domain": [],
+   "cls": "jump",
+   "conclusive": false,
+   "count_mapping_registered": false,
+   "entangled": false,
+   "floors": {
+    "B1": {
+     "in_domain": true,
+     "product": null,
+     "status": "unscored"
+    },
+    "B2": {
+     "in_domain": false,
+     "product": null,
+     "q_independent": false,
+     "status": "unscored"
+    },
+    "B3": {
+     "in_domain": false,
+     "product": null,
+     "status": "unscored"
+    }
+   },
+   "role": "primary"
+  },
+  "L1": {
+   "below_in_domain": [],
+   "cls": "laser",
+   "conclusive": false,
+   "count_mapping_registered": false,
+   "entangled": false,
+   "floors": {
+    "B1": {
+     "in_domain": false,
+     "product": null,
+     "status": "unscored"
+    },
+    "B2": {
+     "in_domain": false,
+     "product": null,
+     "q_independent": false,
+     "status": "unscored"
+    },
+    "B3": {
+     "in_domain": false,
+     "product": null,
+     "status": "unscored"
+    }
+   },
+   "role": "primary"
+  },
+  "R1": {
+   "below_in_domain": [],
+   "cls": "resonator",
+   "conclusive": false,
+   "count_mapping_registered": false,
+   "entangled": false,
+   "floors": {
+    "B1": {
+     "in_domain": false,
+     "product": null,
+     "status": "unscored"
+    },
+    "B2": {
+     "in_domain": false,
+     "product": null,
+     "q_independent": false,
+     "status": "unscored"
+    },
+    "B3": {
+     "in_domain": false,
+     "product": null,
+     "status": "unscored"
+    }
+   },
+   "role": "primary"
+  },
+  "R2": {
+   "below_in_domain": [],
+   "cls": "resonator",
+   "conclusive": false,
+   "count_mapping_registered": false,
+   "entangled": false,
+   "floors": {
+    "B1": {
+     "in_domain": false,
+     "product": null,
+     "status": "unscored"
+    },
+    "B2": {
+     "in_domain": false,
+     "product": null,
+     "q_independent": false,
+     "status": "unscored"
+    },
+    "B3": {
+     "in_domain": false,
+     "product": null,
+     "status": "unscored"
+    }
+   },
+   "role": "apart"
+  },
+  "R3": {
+   "below_in_domain": [],
+   "cls": "resonator",
+   "conclusive": false,
+   "count_mapping_registered": false,
+   "entangled": false,
+   "floors": {
+    "B1": {
+     "in_domain": false,
+     "product": null,
+     "status": "unscored"
+    },
+    "B2": {
+     "in_domain": false,
+     "product": null,
+     "q_independent": false,
+     "status": "unscored"
+    },
+    "B3": {
+     "in_domain": false,
+     "product": null,
+     "status": "unscored"
+    }
+   },
+   "role": "primary"
+  },
+  "R4": {
+   "below_in_domain": [],
+   "cls": "resonator",
+   "conclusive": false,
+   "count_mapping_registered": false,
+   "entangled": false,
+   "floors": {
+    "B1": {
+     "in_domain": false,
+     "product": null,
+     "status": "unscored"
+    },
+    "B2": {
+     "in_domain": false,
+     "product": null,
+     "q_independent": false,
+     "status": "unscored"
+    },
+    "B3": {
+     "in_domain": false,
+     "product": null,
+     "status": "unscored"
+    }
+   },
+   "role": "apart"
+  }
+ },
+ "separation_B1_from_B2": [],
+ "separation_B1_from_B2_with_inconclusive_comparator": [],
+ "separation_B2_from_B3": [
+  "A3"
+ ],
+ "verdict": "UNRESOLVED-INCOMPLETE: 1 conclusive primary rows in 1 classes"
+}
