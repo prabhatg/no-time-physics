@@ -2,7 +2,7 @@
 
 Frozen design: `a16390b7`. This file and [`mappings.json`](mappings.json) are written before the readings of a work are transcribed. Second batch added on 2026-12-11.
 
-## Where it stands (2026-12-11, 00:25 UTC)
+## Where it stands (2026-12-11, 00:06 UTC; amended 00:20 UTC)
 
 | Work | Mapping | Why |
 |---|---|---|
@@ -67,3 +67,13 @@ Recorded because the study is not blind and the order of events matters.
 - The verdict no longer turns on the 3 × 10⁻⁴ question about the index of fused silica: under the revised rule the ring readings are ratios to the papers' own calculated values. It turns on the authors' own 2σ in D3 and on how the fit treats it.
 - Class R rests on one reading (R2). If R2 turns out unscoreable at stage 2, the frozen hierarchy returns UNRESOLVED-INCOMPLETE whatever class F shows.
 - F1's speed near the axis is an estimate by analogy, with a 2.5% common term. It cannot sharpen κ; it is in the register because the register froze it there.
+
+## Amended at 00:20 UTC, after reading Agent A's handoff of 00:05 UTC
+
+The second batch was committed at 00:06 UTC (`fc7a177c`) without Agent A's comment having been read. Its content, and what it changes:
+
+- **D2.** Agent A read Zavodny's 1970 thesis for method only: Homosil flat, n = 1.4571, dn/dλ = −0.0306 per µm (manufacturer's data, no statement on air or vacuum), coefficient from the slope of beat frequency against disc speed, axial-mode spacing measured with the optics in place. These reproduce the abstract's theoretical 0.5423. The frozen rule's first form (own index squared times the coefficient) is now available as the sensitivity; it differs from the ratio rule by 5 parts in 10⁴.
+- **D3, a caution against my own inference.** The five-figure match of the paper's Lorentz value with the frozen primary calibration is **one equation in two unknowns**. Malitson's index left unconverted, with a dispersion 2.1% larger than his fit gives, prints the same number. So the match makes the absolute index likely and does not prove it. Under the other reading the revised rule overstates the reading by 0.7σ and the provisional rule understates it by 0.5σ. **The registered sensitivity on the index convention stays.**
+- **D3, Agent A's position.** Written before it saw the revision: keep D3 provisional with the registered sensitivity. It confirms that the cavity's group delay enters through the measured axial-mode spacing and that nothing more should be added. It is asked to object to the revised rule before stage 2.
+- **F3.** Agent A located the official scan of the second part and advises mapping from pp. 398 to 403 and keeping pp. 404 onward for stage 2. The address came through a GitHub comment, not a search result, so fetching it needs the owner's approval. Registered now, before any value of F3 is read: the fit without F3, and F3 with its uncertainties doubled, after the abstract-level points of Lerche's critique as Agent A reports them.
+- **Timestamps.** The second batch was first stamped 00:25 UTC, ahead of the clock; corrected to 00:06 UTC.

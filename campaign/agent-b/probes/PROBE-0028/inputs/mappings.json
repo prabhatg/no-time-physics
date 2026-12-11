@@ -1,6 +1,6 @@
 {
- "what": "Stage 1 of the frozen register: the mapping of each instrument, written from method sections with the question to each source restricted to geometry, formula, index data, wavelength labelling and speed calibration. PARTIAL (second batch added 2026-12-11 00:25 UTC): this file is extended work by work and committed before any reading of that work is transcribed.",
- "status_utc": "2026-12-11T00:25Z",
+ "what": "Stage 1 of the frozen register: the mapping of each instrument, written from method sections with the question to each source restricted to geometry, formula, index data, wavelength labelling and speed calibration. PARTIAL (second batch added 2026-12-11 00:06 UTC): this file is extended work by work and committed before any reading of that work is transcribed.",
+ "status_utc": "2026-12-11T00:06Z (second batch); amended 00:20Z after Agent A's method handoff of 00:05Z, which was read only after the second batch had been committed",
  "works": {
   "F2": {
    "status": "mapped",
@@ -92,9 +92,10 @@
    "one_colour": true,
    "reading_rule_provisional": "the work prints a drag coefficient alpha, so A_obs = n_red^2 alpha with n_red the index used in the reduction; provisionally 1.45707 (the review's value from Rodney and Spindler 1954); to be replaced by the 1977 paper's own value if it can be read",
    "reading_rule_revised": "A_obs = A_cal x alpha_e / alpha_Lo, where alpha_Lo is the Lorentz value the paper itself prints for comparison (abstract) and A_cal = n^2 - 1 - n lambda dn/dlambda from the frozen calibration. This is the frozen rule for observed and calculated values, and it replaces the provisional index 1.45707, as the provisional mapping said it would be replaced by the paper's own. Both are scored at stage 2; the revised rule is primary, the provisional one is reported beside it",
-   "why_revised": "the paper's printed alpha_Lo is reproduced to five figures by the frozen primary calibration (Malitson's index taken as relative to air and multiplied by the index of air: n = 1.457414, alpha_Lo = 0.541821), and not by the review's 1.45707 (0.54156). So the 1977 reduction used the absolute index, and squaring 1.45707 would mis-scale the reading by 4.7 parts in 10^4, more than its one sigma",
+   "why_revised": "the paper's printed alpha_Lo is reproduced to five figures by the frozen primary calibration (Malitson's index taken as relative to air and multiplied by the index of air: n = 1.457414, alpha_Lo = 0.541821), and not by the review's 1.45707 (0.54156). So the 1977 reduction used the absolute index, and squaring 1.45707 would mis-scale the reading by 4.7 parts in 10^4, more than its one sigma. CAUTION, added on reflection: this is one equation in two unknowns. Malitson's printed index left unconverted (1.45702) with a dispersion 2.1% larger than his fit gives would print the same 0.54182. Under that reading the revised rule would overstate A_obs by 2.7 parts in 10^4 (0.7 of its sigma) and the provisional rule would understate it by 2.0. The registered sensitivity on the index convention is therefore kept",
    "revision_moves_reading": "away from the claim: from about +1.6 sigma (provisional arithmetic already on record) to about +2 sigma by the abstract's own account. Made after that arithmetic was seen; declared here and on issue #149",
-   "cavity_group_delay": "addressed by derivation, not verified against the paper: the shift of a cavity mode is the round-trip phase change divided by the round-trip group delay, and the spacing of axial modes measures that same group delay, so with the cavity length taken from mode beats (as the review says) no further factor enters at first order; pulling by the gain medium is not covered"
+   "cavity_group_delay": "addressed by derivation, not verified against the paper: the shift of a cavity mode is the round-trip phase change divided by the round-trip group delay, and the spacing of axial modes measures that same group delay, so with the cavity length taken from mode beats (as the review says) no further factor enters at first order; pulling by the gain medium is not covered",
+   "agent_a_position": "Agent A, writing before it had seen this revision, advised keeping D3 provisional with the registered conversion sensitivity, because the 1970 thesis does not settle air against vacuum. It also confirms from the thesis that the cavity's group delay enters through the measured axial-mode spacing and that no further correction should be added. Agent A is asked to object to the revised rule before stage 2"
   },
   "X1": {
    "status": "mapped; apart from the verdict",
@@ -115,14 +116,15 @@
    "observable": "beat frequency of a triangular ring laser against the rotation of a fused-silica flat crossed at Brewster's angle, the flat moving in its own plane (review: speed perpendicular to the surface normal)",
    "why_class_F": "as D3; inputs/plate_check.py shows that a plate moving in its own plane reads n n_g - kappa at any incidence and in any exterior",
    "own_formula": "alpha_theor = 1 - 1/n^2 - beta (lambda/n) dn/dlambda, printed with beta = 1 (abstract)",
-   "reading_rule": "frozen rule for observed and calculated: A_obs = A_cal x alpha / alpha_theor, where alpha and alpha_theor (beta = 1) are the paper's own pair and A_cal = n^2 - 1 - n lambda dn/dlambda from the frozen calibration stands for 'the coefficient its stated formula gives with its own index values', which the abstract does not print. Registered sensitivity: A_obs = n_cal^2 alpha",
+   "reading_rule": "frozen rule for observed and calculated: A_obs = A_cal x alpha / alpha_theor, where alpha and alpha_theor (beta = 1) are the paper's own pair and A_cal = n^2 - 1 - n lambda dn/dlambda from the frozen calibration stands for 'the coefficient its stated formula gives with its own index values', which the abstract does not print. Registered sensitivity: A_obs = n_own^2 alpha with n_own = 1.4571 from the thesis (the frozen rule's first form); the two differ by 5 parts in 10^4, a tenth of the stated uncertainty",
    "not_a_second_reading": "the paper's beta is computed from the same alpha; it is reported apart and never enters a fit",
    "uncertainty_label": "plus-or-minus without a label in the abstract: taken as printed, with the widened case as the registered sensitivity",
    "speed": "rotation frequency times offset; geometric",
    "scale_sigma": 0.0,
    "shares_speed_scale_with": [],
    "one_colour": true,
-   "seen_before_mapping": "yes: a search result printed the abstract with its numbers while the method was being looked for; see mapping-notes.md"
+   "seen_before_mapping": "yes: a search result printed the abstract with its numbers while the method was being looked for; see mapping-notes.md",
+   "from_agent_a_handoff": "Agent A read Zavodny's 1970 thesis for method only (issue #149, comment 7604841475): Homosil fused-silica flat, 6328.1 Angstrom, n = 1.4571 and dn/dlambda = -0.0306 per um (called manufacturer's data, no statement on air or vacuum), the coefficient taken from the least-squares slope of beat frequency against disc speed, the axial-mode spacing measured with the optics in place and used as the scale. These reproduce the abstract's theoretical value: 1 - 1/1.4571^2 + (0.63281/1.4571)(0.0306) = 0.54229"
   },
   "D4": {
    "status": "not mapped: neither the journal paper nor the thesis could be opened (publisher pages and the thesis file refused the request)",
@@ -131,7 +133,7 @@
    "seen_before_mapping": "yes: the pooled agreement and its uncertainty (abstract), a spread quoted in the thesis abstract, and a third party's figure for the mean difference; see mapping-notes.md"
   },
   "F3": {
-   "status": "mapped as far as the method goes; the final per-colour values have not been located (the second part, KNAW Proc. 18, 398, is not among the scans found; the author's 1916 letter in Nature is the latest statement reached)",
+   "status": "mapped as far as the method goes; the final per-colour values not yet read. Agent A has located the official scan of the second part (KNAW PU00012515) and advises reading pp. 398-403 for apparatus and keeping pp. 404 onward for stage 2; that address did not come from a search result here, so fetching it needs the owner's approval",
    "class": "F",
    "apparatus": "tube-1914",
    "material_class": "liquid",
@@ -149,7 +151,12 @@
    "shares_speed_scale_with": [],
    "one_colour": false,
    "open": "a published critique (Lerche 1977) holds that systematic effects make these measurements inconclusive; unread; to be cited with the result whatever it shows",
-   "from_first_part": "KNAW Proc. 17, 445 (PU00012688): tubes of 40 mm bore and 6 m in all, a greatest axial speed near 5.5 m/s, and l as the sum of the paths in moving water of each beam"
+   "from_first_part": "KNAW Proc. 17, 445 (PU00012688): tubes of 40 mm bore and 6 m in all, a greatest axial speed near 5.5 m/s, and l as the sum of the paths in moving water of each beam",
+   "registered_before_reading": [
+    "sensitivity: the verdict and the fit without F3 (the strongest form of Lerche's critique, that the measurements are inconclusive)",
+    "sensitivity: F3's uncertainties doubled (the critique's point that the quoted minimum errors cannot separate Fresnel from Lorentz)",
+    "note: the flow was turbulent while the reduction assumes one speed along the ray; the common 1% term stands for that and is not claimed to cover it"
+   ]
   },
   "F1": {
    "status": "mapped",
@@ -198,10 +205,11 @@
   }
  },
  "access": [
-  "A thesis that would settle the D2 and D3 mapping (Zavodny 1970, shareok.org record 11244/26730) is open access, but its file address was not among search results and fetching it needs the owner's approval; asked, not answered, not fetched.",
+  "A thesis that bears on the D2 and D3 mapping (Zavodny 1970, shareok.org record 11244/26730) is open access, but its file address was not among search results and fetching it needs the owner's approval; asked, not answered, not fetched. Agent A has since read it for method and reported on issue #149.",
   "The publisher's page of the 1972 paper (by its DOI) also needed approval and was not fetched; its abstract then appeared in a search result.",
   "The 1983 MIT thesis behind D4 and the ResearchGate copy of the 1988 paper refused the request (client error).",
-  "KNAW scans come back partial and garbled; formulas in them are often not legible."
+  "KNAW scans come back partial and garbled; formulas in them are often not legible.",
+  "The scan of Zeeman's second part (dwc.knaw.nl PU00012515) was located by Agent A; the address reached Agent B through a GitHub comment, not a search result, so it has not been fetched."
  ],
  "agent_a_diagnostic": "issue 149, comment 7603999648: two colours cancel one unknown speed multiplier only if their calibration is truly shared, and fix kappa only when B/a1 differs between them. Every reading mapped so far is one colour in its own apparatus: under free speed scales none has leverage."
 }
