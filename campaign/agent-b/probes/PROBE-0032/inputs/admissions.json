@@ -1,8 +1,8 @@
 {
- "what": "PROBE-0032 stage 1: admissions BY METHOD. Written after the freeze (d924fc1d) and before any transcription. No decay constant, slope or age is recorded here. PARTIAL (second pass, after Agent A's stage 1 audit, issue 173 comment 7613976213): stage 1 is not complete; the contrast graph and K are fixed only when it is.",
- "stage1_complete": false,
- "sources_read": "seven fetches of search-returned pages on 2026-12-11 between 07:50 and 07:53 UTC, each asked for methods only and told to report no age or decay constant: the 2015 task-group review of rubidium-87; Selby and others 2007 (twice); Hayakawa and others 2023; Naumenko-Dèzes and others 2018; a 2006 conference abstract of Nebel and others; the abstract page of Söderlund and others 2004. One fetch failed (Amelin 2005 abstract page). Second pass, 08:25 to 08:27 UTC: Selby and others 2007 again (per-system relations); Wilsenach and others 2017 (samarium list); the abstract page of the 2022 potassium-40 standardization; two searches (uranium constants from zircon; lutetium in meteorite phosphates and angrites).",
- "values_seen_in_those_fetches": "a life-span of 100 to 400 thousand years for magmatic-hydrothermal systems (a closure bound); calibration uncertainties of an osmium standard (about 1%) and a rhenium spike (0.1%); a combined systematic of about 0.15% for one lutetium counting experiment; that one lutetium determination is about 10% longer than most. No age, slope or decay constant. Second pass: search snippets showed two per-meteorite lutetium constants, one combined isochron slope and an age for Richardton, lead ages of two angrites, and the size and sign of the offset between the two uranium chains. One fetch reported goodness-of-fit figures for the samarium list and an uncertainty component of about 2.2%. None is transcribed.",
+ "what": "PROBE-0032 stage 1: admissions BY METHOD, complete. Written after the freeze (d924fc1d) and before any transcription. No decay constant, slope or age is recorded here. The contrast graph and K below are fixed by this file.",
+ "stage1_complete": true,
+ "sources_read": "seven fetches of search-returned pages on 2026-12-11 between 07:50 and 07:53 UTC, each asked for methods only and told to report no age or decay constant: the 2015 task-group review of rubidium-87; Selby and others 2007 (twice); Hayakawa and others 2023; Naumenko-Dèzes and others 2018; a 2006 conference abstract of Nebel and others; the abstract page of Söderlund and others 2004. One fetch failed (Amelin 2005 abstract page). Second pass, 08:25 to 08:27 UTC: Selby and others 2007 again (per-system relations); Wilsenach and others 2017 (samarium list); the abstract page of the 2022 potassium-40 standardization; two searches (uranium constants from zircon; lutetium in meteorite phosphates and angrites). Third pass, 08:28 to 08:32 UTC: repository pages of the 2011 rubidium paper and of the Kovdor paper (full texts restricted until 2037); Schoene and others 2006 in full; the abstract of Mattinson 2010; the abstract of Debaille and others 2017; three searches (angrites; the 1.1-Gy rhyolite; the 2001 lutetium calibration).",
+ "values_seen_in_those_fetches": "a life-span of 100 to 400 thousand years for magmatic-hydrothermal systems (a closure bound); calibration uncertainties of an osmium standard (about 1%) and a rhenium spike (0.1%); a combined systematic of about 0.15% for one lutetium counting experiment; that one lutetium determination is about 10% longer than most. No age, slope or decay constant. Second pass: search snippets showed two per-meteorite lutetium constants, one combined isochron slope and an age for Richardton, lead ages of two angrites, and the size and sign of the offset between the two uranium chains. One fetch reported goodness-of-fit figures for the samarium list and an uncertainty component of about 2.2%. None is transcribed. Third pass: snippets showed lead ages of angrites, an age and a constant for an argon monitor, two baddeleyite dates and a mean constant for the dolerites, one preliminary constant and one date for Phalaborwa, the mean constant of the 2001 calibration, and the size of the offset between the two uranium chains. The fetches themselves returned no age, slope or constant. None is transcribed. This study is not blind and never was.",
  "laboratory_side": {
   "Rb87": {
    "admitted": [
@@ -202,39 +202,57 @@
   "Rb87": {
    "rows": [
     {
+     "id": "Rb/Klokken",
      "object": "Klokken intrusion",
-     "source": "Nebel, Scherer, Mezger 2011",
-     "laboratory": "Münster",
+     "epoch": "middle (to be confirmed from the named era at transcription; assigned mechanically from the published uranium-lead date if the era name does not decide)",
      "environment": "terrestrial",
-     "epoch": "to be read from the named era",
-     "role": "primary"
-    },
-    {
-     "object": "Bolgokhtokh intrusion",
-     "source": "same",
-     "laboratory": "Münster",
-     "environment": "terrestrial",
-     "epoch": "to be read",
-     "role": "primary"
-    },
-    {
-     "object": "Phalaborwa",
-     "source": "same, and Naumenko-Dèzes and others 2018 (measured in Bern with a rubidium-strontium spike calibrated in Münster)",
-     "laboratory": "Münster; Bern with the Münster spike",
-     "environment": "terrestrial",
-     "epoch": "to be read",
      "role": "primary",
-     "note": "two studies of one object are two measurements of one row"
+     "lineage": "Münster spike",
+     "measurements": [
+      "Nebel, Scherer, Mezger 2011"
+     ]
     },
     {
-     "object": "Rubikon pegmatite",
-     "source": "Naumenko-Dèzes and others 2018",
-     "laboratory": "Bern with the Münster spike",
+     "id": "Rb/Bolgokhtokh",
+     "object": "Bolgokhtokh intrusion",
+     "epoch": "young (same rule)",
      "environment": "terrestrial",
-     "epoch": "young (named as Cambrian-age by its source; to be confirmed)",
+     "role": "primary",
+     "lineage": "Münster spike",
+     "measurements": [
+      "Nebel, Scherer, Mezger 2011"
+     ]
+    },
+    {
+     "id": "Rb/Phalaborwa",
+     "object": "Phalaborwa",
+     "epoch": "middle (same rule)",
+     "environment": "terrestrial",
+     "role": "primary",
+     "lineage": "Münster spike",
+     "measurements": [
+      "Nebel, Scherer, Mezger 2011",
+      "Naumenko-Dèzes and others 2018 (Bern, Münster spike)"
+     ]
+    },
+    {
+     "id": "Rb/Kovdor",
+     "object": "Kovdor phoscorite-carbonatite",
+     "epoch": "young (same rule)",
+     "environment": "terrestrial",
+     "role": "primary",
+     "lineage": "not Münster: the 2002 work predates the Münster calibration; its laboratory is not named in the page read",
+     "measurements": [
+      "Amelin and Zaitsev 2002: phlogopite rubidium-strontium against baddeleyite uranium-lead of the same body"
+     ],
+     "closure": "C0: the authors take the baddeleyite date as the age of the body and judge disturbance or late closure of the phlogopite unlikely",
+     "note": "full text restricted; if the slope or the age with its constant is not reached at transcription the row is unscoreable and stays in K"
+    },
+    {
+     "id": "Rb/Rubikon",
+     "object": "Rubikon pegmatite",
      "role": "apart",
-     "reference": "columbite uranium-lead from another paper",
-     "why": "its authors treat only Phalaborwa as a point-like event; for Rubikon the single-event reading rests on the ages agreeing"
+     "why": "single-event reading rests on the ages agreeing"
     }
    ],
    "what_is_measured": "mineral isochrons; rubidium by isotope dilution on a multicollector plasma instrument, the spike calibrated against two standard solutions made from different salts",
@@ -242,35 +260,38 @@
     "cls": "C0",
     "statement": "Klokken, Bolgokhtokh, Phalaborwa: rapidly cooled intrusions with uranium-lead ages from the same intrusion (2011); Phalaborwa treated as a point-like event on geological grounds (2018)"
    },
-   "correlation": "Klokken, Bolgokhtokh and both Phalaborwa measurements share the Münster rubidium-strontium spike: an exactly common multiplicative factor on the parent-daughter ratio. Rule: if the source says its quoted uncertainties exclude the spike calibration, the contrasts are primary with the remainders (correlation 0) and the identity rows carry the calibration once; if they include it and the component is printed, the exact implied correlation is used; if neither is stated, the three contrasts are apart. To be settled by reading the 2011 method section before the graph is fixed",
+   "correlation": "Kovdor against each Münster object: no shared spike calibration (dates exclude it); a common reference material is an exactly common factor and cancels: correlation 0, primary. Flagged for audit: the Kovdor laboratory is inferred to be independent, not read. The three contrasts among the Münster objects are APART: the full text is restricted and no source read says whether the quoted uncertainties contain the spike calibration",
    "weaknesses_named_by_reviewers": "alteration; discordant uranium-lead data at Phalaborwa; cogeneticity hard to assess afterwards",
-   "pending": [
-    "Kovdor (Amelin and Zaitsev 2002): method not yet read; it would be the only rubidium row outside the Münster spike",
-    "angrites (Sanborn and others 2015): not yet read; without them rubidium has no old object and no meteoritic one"
-   ],
+   "pending": [],
    "apart": [
     "Siilinjärvi (its authors exclude it: later metamorphism)",
     "the chondrite whole-rock array (composite)",
-    "the 2011 mean constant (composite)"
+    "the 2011 mean constant (composite)",
+    "angrites: rubidium-poor; no chronological rubidium row"
    ],
-   "anti_aliasing": "one calibration lineage (Münster) in both the young and the middle class unless Kovdor is admitted"
+   "anti_aliasing": {
+    "young": "two lineages (Bolgokhtokh: Münster; Kovdor: other)",
+    "middle": "one lineage (Münster)"
+   }
   },
   "Lu176": {
    "rows": [
     {
+     "id": "Lu/Karlshamn",
      "object": "Karlshamn dolerite",
-     "source": "Söderlund and others 2004",
-     "epoch": "middle",
+     "epoch": "young or middle, assigned mechanically from its published baddeleyite date",
      "environment": "terrestrial",
      "role": "primary",
-     "note": "needs this intrusion's own isochron; if only the two-intrusion mean is printed the row is unscoreable and stays in K"
+     "lineage": "one study (2004)",
+     "note": "needs this intrusion's own isochron; if only the two-intrusion mean is reached the row is unscoreable and stays in K"
     },
     {
+     "id": "Lu/Sorkka",
      "object": "Sorkka dolerite",
-     "source": "same",
-     "epoch": "middle",
+     "epoch": "same rule",
      "environment": "terrestrial",
      "role": "primary",
+     "lineage": "same study",
      "note": "same"
     }
    ],
@@ -279,30 +300,16 @@
     "statement": "shallow, rapidly crystallized, unaltered; both systems on mineral fractions of the same rocks, baddeleyite for uranium-lead"
    },
    "shared_components": "one study, one plasma instrument, one lutetium-hafnium spike: an exactly common factor; same rule as for rubidium, to be settled by reading the method section",
-   "pending": [
-    {
-     "object": "Richardton phosphates",
-     "sources": "Amelin 2005; Debaille and others 2017 (a second measurement of the same row)",
-     "note": "a value per meteorite from its own slope against the lead age of the same phosphates; the closure assertion is unread. A 2017 study argues that lutetium diffuses out of small phosphates during metamorphism: if the authors do not assert one closure event the row is apart"
-    },
-    {
-     "object": "Acapulco phosphates",
-     "sources": "Amelin 2005",
-     "note": "same"
-    },
-    {
-     "object": "terrestrial samples of Scherer and others 2001",
-     "note": "not reached"
-    },
-    {
-     "object": "angrites (Bizzarro and others 2012)",
-     "note": "not reached; lead ages of individual angrites exist, and one angrite's isotopic systems are described as disturbed by a later study"
-    }
-   ],
+   "pending": [],
    "apart": [
     "eucrite and chondrite whole-rock arrays of 1980, 1981 and 2003 (composites)",
-    "the mean constants of 2001 and 2004 (composites)"
-   ]
+    "the mean constants of 2001 and 2004 (composites)",
+    "Richardton and Acapulco phosphates (2005; 2017): no source reached asserts one closure event for the lutetium and lead systems of the phosphates; the abstract reached bases the comparison on agreement with the accepted constant, and argues that lutetium diffuses out of small phosphates. Reported as a sensitivity",
+    "the four terrestrial determinations of 2001: full text restricted; not reached",
+    "angrite isochrons (2012; 2015): closure assertions not reached; two angrites are described as isotopically disturbed"
+   ],
+   "correlation": "Karlshamn against Sorkka: one study and one spike, an exactly common factor; the abstract does not say whether quoted uncertainties contain it: APART",
+   "anti_aliasing": "one lineage; no contrast"
   },
   "K40": {
    "rows": [
@@ -316,16 +323,16 @@
      },
      "interaction": "beta/alpha",
      "role": "primary",
-     "note": "one object: no potassium contrast unless a second is admitted"
+     "note": "one object: no potassium contrast unless a second is admitted",
+     "id": "K/Phalaborwa"
     }
    ],
    "apart": [
     "Rubikon potassium-calcium (its authors: the data scatter too much)",
-    "Siilinjärvi"
+    "Siilinjärvi",
+    "the 1.1-Gy rhyolite (argon-argon, 2000): its monitor does trace to a primary potassium-argon standard calibrated from first principles in one laboratory, but the closure statement was not reached (abstract truncated; full text not reached)"
    ],
-   "pending": [
-    "the 1.1-Gy rhyolite (argon-argon): monitor traceability not yet read"
-   ],
+   "pending": [],
    "note": "laboratory side now admitted (2022). One object: an identity row, no contrast"
   },
   "Sm147": {
@@ -333,44 +340,135 @@
     {
      "object": "lunar anorthosite 60025",
      "why": "its era lies in the gap between the frozen epoch classes"
+    },
+    {
+     "object": "plutonic angrites NWA 4590 and NWA 4801; D'Orbigny; NWA 2999 (2015)",
+     "why": "closure assertion against the lead ages not reached; two are described by their authors as disturbed"
+    },
+    {
+     "object": "Angra dos Reis (1977)",
+     "why": "not reached"
     }
    ],
-   "pending": [
-    "Angra dos Reis (1977)",
-    "angrites (Sanborn and others 2015)",
-    "a terrestrial intrusion"
-   ],
-   "note": "no row admitted"
+   "note": "no samarium row is primary; its laboratory list is used only in a sensitivity if a row is reached later, which would be reported as post-score"
   },
   "U235": {
-   "pending": [
+   "source": "Schoene and others 2006 (MIT; one mixed 233U-235U-205Pb tracer calibrated against three gravimetric solutions made in three laboratories)",
+   "rows": [
     {
-     "source": "Schoene and others 2006",
-     "method": "single-grain and sub-grain isotope dilution on zircon and xenotime from eleven rock samples, young to middle; the authors use a subset they regard as closed systems to derive a ratio of the two constants (that ratio is a composite, apart)",
-     "rows": "each closed-system sample, from its own two parent-daughter ratios; number to be read"
+     "id": "U/Narryer gneiss granite",
+     "object": "Narryer gneiss granite (JCA-62-02)",
+     "epoch": "young for the Mesozoic basalt and the latest-Proterozoic megacryst; the others middle, assigned mechanically from the published lead-lead date (the abstract gives 0.1 to 3.3 x 10^9 years, so none is in the gap)",
+     "environment": "terrestrial",
+     "role": "primary",
+     "lineage": "MIT tracer",
+     "no_common_uranium_term": true
+    },
+    {
+     "id": "U/Kaap Valley pluton",
+     "object": "Kaap Valley pluton (EKC02-51)",
+     "epoch": "young for the Mesozoic basalt and the latest-Proterozoic megacryst; the others middle, assigned mechanically from the published lead-lead date (the abstract gives 0.1 to 3.3 x 10^9 years, so none is in the gap)",
+     "environment": "terrestrial",
+     "role": "primary",
+     "lineage": "MIT tracer",
+     "no_common_uranium_term": true
+    },
+    {
+     "id": "U/Eglab porphyry",
+     "object": "Eglab porphyry (EGB-032)",
+     "epoch": "young for the Mesozoic basalt and the latest-Proterozoic megacryst; the others middle, assigned mechanically from the published lead-lead date (the abstract gives 0.1 to 3.3 x 10^9 years, so none is in the gap)",
+     "environment": "terrestrial",
+     "role": "primary",
+     "lineage": "MIT tracer",
+     "no_common_uranium_term": true
+    },
+    {
+     "id": "U/QGNG",
+     "object": "QGNG",
+     "epoch": "young for the Mesozoic basalt and the latest-Proterozoic megacryst; the others middle, assigned mechanically from the published lead-lead date (the abstract gives 0.1 to 3.3 x 10^9 years, so none is in the gap)",
+     "environment": "terrestrial",
+     "role": "primary",
+     "lineage": "MIT tracer",
+     "no_common_uranium_term": true
+    },
+    {
+     "id": "U/Duluth anorthositic series",
+     "object": "Duluth anorthositic series (AS3)",
+     "epoch": "young for the Mesozoic basalt and the latest-Proterozoic megacryst; the others middle, assigned mechanically from the published lead-lead date (the abstract gives 0.1 to 3.3 x 10^9 years, so none is in the gap)",
+     "environment": "terrestrial",
+     "role": "primary",
+     "lineage": "MIT tracer",
+     "no_common_uranium_term": true
+    },
+    {
+     "id": "U/Palisade rhyolite",
+     "object": "Palisade rhyolite (MS99-30)",
+     "epoch": "young for the Mesozoic basalt and the latest-Proterozoic megacryst; the others middle, assigned mechanically from the published lead-lead date (the abstract gives 0.1 to 3.3 x 10^9 years, so none is in the gap)",
+     "environment": "terrestrial",
+     "role": "primary",
+     "lineage": "MIT tracer",
+     "no_common_uranium_term": true
+    },
+    {
+     "id": "U/zircon 91500",
+     "object": "zircon 91500",
+     "epoch": "young for the Mesozoic basalt and the latest-Proterozoic megacryst; the others middle, assigned mechanically from the published lead-lead date (the abstract gives 0.1 to 3.3 x 10^9 years, so none is in the gap)",
+     "environment": "terrestrial",
+     "role": "primary",
+     "lineage": "MIT tracer",
+     "no_common_uranium_term": true
+    },
+    {
+     "id": "U/Purdy xenotime",
+     "object": "Purdy xenotime (z6413)",
+     "epoch": "young for the Mesozoic basalt and the latest-Proterozoic megacryst; the others middle, assigned mechanically from the published lead-lead date (the abstract gives 0.1 to 3.3 x 10^9 years, so none is in the gap)",
+     "environment": "terrestrial",
+     "role": "primary",
+     "lineage": "MIT tracer",
+     "no_common_uranium_term": true
+    },
+    {
+     "id": "U/Sri Lankan megacryst",
+     "object": "Sri Lankan megacryst (z6266)",
+     "epoch": "young for the Mesozoic basalt and the latest-Proterozoic megacryst; the others middle, assigned mechanically from the published lead-lead date (the abstract gives 0.1 to 3.3 x 10^9 years, so none is in the gap)",
+     "environment": "terrestrial",
+     "role": "primary",
+     "lineage": "MIT tracer",
+     "no_common_uranium_term": true
+    },
+    {
+     "id": "U/North Mountain basalt",
+     "object": "North Mountain basalt (NMB-03-1)",
+     "epoch": "young for the Mesozoic basalt and the latest-Proterozoic megacryst; the others middle, assigned mechanically from the published lead-lead date (the abstract gives 0.1 to 3.3 x 10^9 years, so none is in the gap)",
+     "environment": "terrestrial",
+     "role": "primary",
+     "lineage": "MIT tracer",
+     "no_common_uranium_term": true
+    }
+   ],
+   "what_is_measured": "both parent-daughter ratios on the same single grains or fragments; lnR = ln(L_235/L_238) from the weighted-mean ratios of each statistically equivalent cluster",
+   "apart": [
+    {
+     "object": "GA-1550 monzonite (RSES01-98)",
+     "why": "its mean uses the subset of analyses closest to concordia: selected on the outcome"
     },
     {
      "source": "Mattinson 2010",
-     "method": "multi-step chemical-abrasion measurements on closed-system zircons in another laboratory",
-     "rows": "to be read"
-    }
+     "why": "samples chosen for apparent perfect concordance: selected on the outcome; the abstract gives only a combined value"
+    },
+    "the ratio of constants derived in 2006 and the revised constants of 2010 (composites)"
    ],
-   "shared_components": "the assumed natural ratio of the two uranium isotopes enters every row as an exactly common factor (cancels in contrasts; on the identity side it is a bounded calibration, since later work measured that ratio in zircon); the lead-uranium tracer is common inside a laboratory",
-   "closure": "C0 by construction: two chains in one crystal"
+   "closure": "C0: two chains in one crystal. The bounded correction for initial thorium-230 deficiency that the paper tabulates per sample is scored at both ends (none; maximum), in lnR units, through the row's closure field",
+   "shared_components": "the tracer is an exactly common factor on both ratios of every sample; the paper prints uncertainties without it (internal) and with it: contrasts use the internal ones (correlation 0 after cancellation), identity uses the ones with the tracer. The natural ratio of the two uranium isotopes is not an input here (double spike), by the account read",
+   "declared_unbounded": "excess protactinium-231 is discussed only qualitatively by the authors; it is named on the result page and not scored",
+   "weakness": "clusters are chosen by statistical equivalence after abrasion; some samples use subsets of grains. One calibration lineage in both epoch classes",
+   "anti_aliasing": {
+    "young": "one lineage",
+    "middle": "one lineage"
+   }
   }
  },
- "not_yet_attempted": [
-  "the 2011 rubidium method section (spike in or out of the quoted uncertainties)",
-  "Kovdor",
-  "Sanborn 2015 angrites (rubidium, samarium, lutetium)",
-  "Angra dos Reis",
-  "Amelin 2005 closure statement",
-  "Scherer 2001",
-  "Bizzarro 2012",
-  "Schoene 2006 and Mattinson 2010 sample lists",
-  "the lutetium dolerite method section",
-  "argon monitor traceability (the 1.1-Gy rhyolite)"
- ],
+ "not_yet_attempted": [],
  "first_conventions_replaced": {
   "when": "fixed at d591ba87, replaced here before any value was transcribed, on Agent A's audit",
   "were": {
@@ -397,21 +495,265 @@
   "epoch_classes": "young: less than 10^9 years; middle: 10^9 to 3.5 x 10^9; old: more than 4.4 x 10^9; between 3.5 and 4.4 x 10^9 the frozen classes are silent: such objects are set apart (the frozen scorer cannot hold a class that does not count), named, and reported",
   "anti_aliasing": "for each nuclide and each compared epoch class the table prints whether at least two independent calibration lineages are present"
  },
- "primary_rows_so_far": {
-  "Rb87": [
-   "Klokken",
-   "Bolgokhtokh",
-   "Phalaborwa"
+ "primary_graph": {
+  "identity_rows": [
+   "Rb/Klokken",
+   "Rb/Bolgokhtokh",
+   "Rb/Phalaborwa",
+   "Rb/Kovdor",
+   "Lu/Karlshamn",
+   "Lu/Sorkka",
+   "K/Phalaborwa",
+   "U/Narryer gneiss granite",
+   "U/Kaap Valley pluton",
+   "U/Eglab porphyry",
+   "U/QGNG",
+   "U/Duluth anorthositic series",
+   "U/Palisade rhyolite",
+   "U/zircon 91500",
+   "U/Purdy xenotime",
+   "U/Sri Lankan megacryst",
+   "U/North Mountain basalt"
   ],
-  "Lu176": [
-   "Karlshamn",
-   "Sorkka"
+  "transfer_contrasts": [
+   [
+    "Rb/Kovdor",
+    "Rb/Klokken"
+   ],
+   [
+    "Rb/Kovdor",
+    "Rb/Bolgokhtokh"
+   ],
+   [
+    "Rb/Kovdor",
+    "Rb/Phalaborwa"
+   ],
+   [
+    "U/Narryer gneiss granite",
+    "U/Kaap Valley pluton"
+   ],
+   [
+    "U/Narryer gneiss granite",
+    "U/Eglab porphyry"
+   ],
+   [
+    "U/Narryer gneiss granite",
+    "U/QGNG"
+   ],
+   [
+    "U/Narryer gneiss granite",
+    "U/Duluth anorthositic series"
+   ],
+   [
+    "U/Narryer gneiss granite",
+    "U/Palisade rhyolite"
+   ],
+   [
+    "U/Narryer gneiss granite",
+    "U/zircon 91500"
+   ],
+   [
+    "U/Narryer gneiss granite",
+    "U/Purdy xenotime"
+   ],
+   [
+    "U/Narryer gneiss granite",
+    "U/Sri Lankan megacryst"
+   ],
+   [
+    "U/Narryer gneiss granite",
+    "U/North Mountain basalt"
+   ],
+   [
+    "U/Kaap Valley pluton",
+    "U/Eglab porphyry"
+   ],
+   [
+    "U/Kaap Valley pluton",
+    "U/QGNG"
+   ],
+   [
+    "U/Kaap Valley pluton",
+    "U/Duluth anorthositic series"
+   ],
+   [
+    "U/Kaap Valley pluton",
+    "U/Palisade rhyolite"
+   ],
+   [
+    "U/Kaap Valley pluton",
+    "U/zircon 91500"
+   ],
+   [
+    "U/Kaap Valley pluton",
+    "U/Purdy xenotime"
+   ],
+   [
+    "U/Kaap Valley pluton",
+    "U/Sri Lankan megacryst"
+   ],
+   [
+    "U/Kaap Valley pluton",
+    "U/North Mountain basalt"
+   ],
+   [
+    "U/Eglab porphyry",
+    "U/QGNG"
+   ],
+   [
+    "U/Eglab porphyry",
+    "U/Duluth anorthositic series"
+   ],
+   [
+    "U/Eglab porphyry",
+    "U/Palisade rhyolite"
+   ],
+   [
+    "U/Eglab porphyry",
+    "U/zircon 91500"
+   ],
+   [
+    "U/Eglab porphyry",
+    "U/Purdy xenotime"
+   ],
+   [
+    "U/Eglab porphyry",
+    "U/Sri Lankan megacryst"
+   ],
+   [
+    "U/Eglab porphyry",
+    "U/North Mountain basalt"
+   ],
+   [
+    "U/QGNG",
+    "U/Duluth anorthositic series"
+   ],
+   [
+    "U/QGNG",
+    "U/Palisade rhyolite"
+   ],
+   [
+    "U/QGNG",
+    "U/zircon 91500"
+   ],
+   [
+    "U/QGNG",
+    "U/Purdy xenotime"
+   ],
+   [
+    "U/QGNG",
+    "U/Sri Lankan megacryst"
+   ],
+   [
+    "U/QGNG",
+    "U/North Mountain basalt"
+   ],
+   [
+    "U/Duluth anorthositic series",
+    "U/Palisade rhyolite"
+   ],
+   [
+    "U/Duluth anorthositic series",
+    "U/zircon 91500"
+   ],
+   [
+    "U/Duluth anorthositic series",
+    "U/Purdy xenotime"
+   ],
+   [
+    "U/Duluth anorthositic series",
+    "U/Sri Lankan megacryst"
+   ],
+   [
+    "U/Duluth anorthositic series",
+    "U/North Mountain basalt"
+   ],
+   [
+    "U/Palisade rhyolite",
+    "U/zircon 91500"
+   ],
+   [
+    "U/Palisade rhyolite",
+    "U/Purdy xenotime"
+   ],
+   [
+    "U/Palisade rhyolite",
+    "U/Sri Lankan megacryst"
+   ],
+   [
+    "U/Palisade rhyolite",
+    "U/North Mountain basalt"
+   ],
+   [
+    "U/zircon 91500",
+    "U/Purdy xenotime"
+   ],
+   [
+    "U/zircon 91500",
+    "U/Sri Lankan megacryst"
+   ],
+   [
+    "U/zircon 91500",
+    "U/North Mountain basalt"
+   ],
+   [
+    "U/Purdy xenotime",
+    "U/Sri Lankan megacryst"
+   ],
+   [
+    "U/Purdy xenotime",
+    "U/North Mountain basalt"
+   ],
+   [
+    "U/Sri Lankan megacryst",
+    "U/North Mountain basalt"
+   ]
   ],
-  "K40 to calcium": [
-   "Phalaborwa"
+  "pairs_apart": [
+   [
+    "Rb/Klokken",
+    "Rb/Bolgokhtokh"
+   ],
+   [
+    "Rb/Klokken",
+    "Rb/Phalaborwa"
+   ],
+   [
+    "Rb/Bolgokhtokh",
+    "Rb/Phalaborwa"
+   ],
+   [
+    "Lu/Karlshamn",
+    "Lu/Sorkka"
+   ]
   ],
-  "Re187": [],
-  "Sm147": [],
-  "U235": "pending"
- }
+  "K": 65,
+  "family_limit": 4.323108314447838,
+  "local_limit": 3.291,
+  "interaction_classes": {
+   "beta/alpha": [
+    "Rb87 (4 rows)",
+    "Lu176 (2)",
+    "K40 to calcium (1)"
+   ],
+   "alpha/alpha": [
+    "U235 (10)"
+   ],
+   "capture/alpha": []
+  },
+  "epoch_classes_expected": [
+   "young",
+   "middle"
+  ],
+  "old_objects": "none admitted",
+  "environments": "terrestrial only: the environment rival is not tested by the primary graph",
+  "cross_epoch_contrasts": "Kovdor against Klokken and against Phalaborwa; the uranium contrasts between the two young samples and the eight others",
+  "anti_aliasing_summary": "only the young rubidium class holds two independent calibration lineages. Every uranium contrast and every other class rests on one lineage: a transfer failure there cannot exclude a calibration error, and the frozen flag will say so"
+ },
+ "sensitivities_after_the_score": [
+  "rhenium: eleven ore systems with the generic 0 to 400 thousand year bound",
+  "lutetium: Richardton and Acapulco phosphates, if their values are reached",
+  "laboratory lists cut at 1985 and at 2000",
+  "correlation interval 0 to 0.9 on the pairs set apart"
+ ]
 }
