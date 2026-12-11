@@ -1,0 +1,17 @@
+mechanism meters pass fail lost
+bare 1 240 0 0
+bare 2 240 0 0
+bare 3 120 0 120
+bias 1 48 192 0
+bias 2 48 192 0
+bias 3 24 96 120
+inside 1 48 192 0
+inside 2 240 0 0
+inside 3 120 0 120
+outside 1 48 192 0
+outside 2 48 192 0
+outside 3 120 0 120
+split 1 48 192 0
+split 2 240 0 0
+split 3 120 0 120
+contrast 3588 3612
