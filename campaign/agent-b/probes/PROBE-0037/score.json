@@ -1,0 +1,533 @@
+{
+ "baseline": "BASELINE-BIASED",
+ "baseline_detail": {
+  "primary-P1-minus": {
+   "passed": false,
+   "rel_error": {
+    "cycles": 0.05490708986233014,
+    "hazard": 0.05545126341369983
+   }
+  },
+  "primary-P1-plus": {
+   "passed": false,
+   "rel_error": {
+    "cycles": 0.08968223462682907,
+    "hazard": 0.09057193261768492
+   }
+  },
+  "primary-P2-minus": {
+   "passed": false,
+   "rel_error": {
+    "cycles": 0.05541566639681496,
+    "hazard": 0.05427392926346412
+   }
+  },
+  "primary-P2-plus": {
+   "passed": false,
+   "rel_error": {
+    "cycles": 0.09055458175630363,
+    "hazard": 0.09199077648559922
+   }
+  }
+ },
+ "consistency_arm": "CONSISTENCY-AS-REGISTERED",
+ "consistency_detail": {
+  "gain_law_pair_not_flagged": true,
+  "primary_not_flagged": true,
+  "shared_clock_pair_not_flagged": true,
+  "transfer_flagged": true,
+  "volume_efficiency_E1_outside": true,
+  "volume_efficiency_E2_within": true,
+  "volume_efficiency_flagged": true
+ },
+ "consistency_test": {
+  "exposure_centre": {
+   "L": 199915.70833333334,
+   "V": 300097.5,
+   "Z": 249892.375
+  },
+  "route_level": 0.001,
+  "routes": {
+   "gainlaw-X": {
+    "flagged": false,
+    "gate_p": [
+     0.9976219089186871,
+     0.6709549037928376,
+     0.6950269745347687,
+     0.9833578451769023
+    ]
+   },
+   "gainlaw-Y": {
+    "flagged": false,
+    "gate_p": [
+     0.9976219089186871,
+     0.6709549037928376,
+     0.6950269745347687,
+     0.9833578451769023
+    ]
+   },
+   "inhomogeneous": {
+    "flagged": true,
+    "gate_p": [
+     1.0,
+     1.3657629898819223e-60,
+     3.91593235667238e-55,
+     0.7760605563112452
+    ]
+   },
+   "primary-P1-minus": {
+    "flagged": false,
+    "gate_p": [
+     0.9096012080295919,
+     0.8533816644302122,
+     0.3855659041341154,
+     0.9911745757754145
+    ]
+   },
+   "primary-P1-plus": {
+    "flagged": false,
+    "gate_p": [
+     0.13569649830691388,
+     0.8144915535685362,
+     0.45189028729745856,
+     0.8744398708227127
+    ]
+   },
+   "primary-P2-minus": {
+    "flagged": false,
+    "gate_p": [
+     0.19084004564643986,
+     0.5774144997168451,
+     0.16270518320963845,
+     0.9955822254910913
+    ]
+   },
+   "primary-P2-plus": {
+    "flagged": false,
+    "gate_p": [
+     0.4704855026118137,
+     0.08663076918187862,
+     0.9903594062658048,
+     1.0
+    ]
+   },
+   "shared-X": {
+    "flagged": false,
+    "gate_p": [
+     1.0,
+     0.9706119785651808,
+     0.30948432764534395,
+     0.9911117654291193
+    ]
+   },
+   "shared-Y": {
+    "flagged": false,
+    "gate_p": [
+     1.0,
+     0.9706119785651808,
+     0.30948432764534395,
+     0.9911117654291193
+    ]
+   },
+   "volume-gain-minus": {
+    "flagged": true,
+    "gate_p": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "volume-gain-plus": {
+    "flagged": true,
+    "gate_p": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  }
+ },
+ "no_go_ledger": [
+  {
+   "adversary": "gains (1, r, r^2) on (Z, L, V)",
+   "missing_datum": "an efficiency measured from the records themselves (paired births seen in two channels: coincidence counting), detectors exchanged between channels so that a gain attaches to a detector, or a channel whose count depends on size through an internal length (interference zeros, a normalized pair correlation)",
+   "record_blind_because": "a gain that follows each channel's exponent multiplies every mean exactly as a scale change by r does; the conditional test is free of scale by construction"
+  },
+  {
+   "adversary": "shared clock response",
+   "missing_datum": "a witness clock with a known different response to the shared cause",
+   "record_blind_because": "no count channel sees the target clocks' response"
+  },
+  {
+   "adversary": "inhomogeneous gate (transfer)",
+   "missing_datum": "a clock-free datum for the within-gate profile",
+   "record_blind_because": "the volume channel averages a^2 over the diamond and the worldline channel a along the centreline; E2 succeeds only because the worldline channel is interval-sensitive"
+  }
+ ],
+ "primary_arm": "PASS-HOLDOUT",
+ "primary_detail": {
+  "E1": {
+   "passes": "4 of 4",
+   "route_ratios": [
+    {
+     "predicted": 1.1098004024762673,
+     "rel_error": 0.0008518588208007781,
+     "signs": "plus",
+     "truth": 1.1107466017666567
+    },
+    {
+     "predicted": 1.1114062905076412,
+     "rel_error": 0.0005939147055999889,
+     "signs": "minus",
+     "truth": 1.1107466017666567
+    }
+   ],
+   "verdict": "PASS"
+  },
+  "E2": {
+   "passes": "4 of 4",
+   "route_ratios": [
+    {
+     "predicted": 1.1159438914204773,
+     "rel_error": 0.0046790957051358485,
+     "signs": "plus",
+     "truth": 1.1107466017666567
+    },
+    {
+     "predicted": 1.1098737898837645,
+     "rel_error": 0.0007857884791220736,
+     "signs": "minus",
+     "truth": 1.1107466017666567
+    }
+   ],
+   "verdict": "PASS"
+  }
+ },
+ "runs": {
+  "gainlaw-X": {
+   "E1": {
+    "passed": true,
+    "rel_error": {
+     "cycles": 0.00027430182182610935,
+     "hazard": 0.002607475365864262
+    }
+   },
+   "E2": {
+    "passed": true,
+    "rel_error": {
+     "cycles": 0.00031055393668680996,
+     "hazard": 0.002411594700379425
+    }
+   },
+   "volume_only": {
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.12292126848858595,
+     "hazard": 0.1248561654409459
+    }
+   }
+  },
+  "gainlaw-Y": {
+   "E1": {
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.12926908140031426,
+     "hazard": 0.13552715515312933
+    }
+   },
+   "E2": {
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.12922813177530995,
+     "hazard": 0.13575016445922886
+    }
+   },
+   "volume_only": {
+    "passed": true,
+    "rel_error": {
+     "cycles": 0.009270347601762608,
+     "hazard": 0.0036524595257303107
+    }
+   }
+  },
+  "inhomogeneous": {
+   "E1": {
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.0461180697570613,
+     "hazard": 0.04510024110457565
+    }
+   },
+   "E2": {
+    "passed": true,
+    "rel_error": {
+     "cycles": 0.001767660978955221,
+     "hazard": 0.0027749218462365093
+    }
+   },
+   "volume_only": {
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.02213900864661763,
+     "hazard": 0.023099121841840653
+    }
+   }
+  },
+  "primary-P1-minus": {
+   "E1": {
+    "passed": true,
+    "rel_error": {
+     "cycles": 0.0006814538202829422,
+     "hazard": 0.00121401941897492
+    }
+   },
+   "E2": {
+    "passed": true,
+    "rel_error": {
+     "cycles": 0.001880867434025736,
+     "hazard": 0.0011726601498898105
+    }
+   },
+   "volume_only": {
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.05490708986233014,
+     "hazard": 0.05545126341369983
+    }
+   }
+  },
+  "primary-P1-plus": {
+   "E1": {
+    "passed": true,
+    "rel_error": {
+     "cycles": 9.84068577737961e-05,
+     "hazard": 0.0009211059752614093
+    }
+   },
+   "E2": {
+    "passed": true,
+    "rel_error": {
+     "cycles": 0.0005925294247699399,
+     "hazard": 0.00047995657031010835
+    }
+   },
+   "volume_only": {
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.08968223462682907,
+     "hazard": 0.09057193261768492
+    }
+   }
+  },
+  "primary-P2-minus": {
+   "E1": {
+    "passed": true,
+    "rel_error": {
+     "cycles": 0.0014171157314776244,
+     "hazard": 0.0001442090483861308
+    }
+   },
+   "E2": {
+    "passed": true,
+    "rel_error": {
+     "cycles": 0.0024895033366525918,
+     "hazard": 0.003650706421443518
+    }
+   },
+   "volume_only": {
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.05541566639681496,
+     "hazard": 0.05427392926346412
+    }
+   }
+  },
+  "primary-P2-plus": {
+   "E1": {
+    "passed": true,
+    "rel_error": {
+     "cycles": 0.0009726377777334137,
+     "hazard": 0.0008195533948048327
+    }
+   },
+   "E2": {
+    "passed": true,
+    "rel_error": {
+     "cycles": 0.0042817218980232006,
+     "hazard": 0.0056299674321185055
+    }
+   },
+   "volume_only": {
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.09055458175630363,
+     "hazard": 0.09199077648559922
+    }
+   }
+  },
+  "shared-X": {
+   "E1": {
+    "passed": true,
+    "rel_error": {
+     "cycles": 0.0021278426457961718,
+     "hazard": 0.0044868385564939784
+    }
+   },
+   "E2": {
+    "passed": true,
+    "rel_error": {
+     "cycles": 9.662413452854449e-05,
+     "hazard": 0.0023085674205275664
+    }
+   },
+   "volume_only": {
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.06175506230113009,
+     "hazard": 0.06390444723871816
+    }
+   }
+  },
+  "shared-Y": {
+   "E1": {
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.06562730483230204,
+     "hazard": 0.06828985562824141
+    }
+   },
+   "E2": {
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.06372534264119345,
+     "hazard": 0.0662511911553084
+    }
+   },
+   "volume_only": {
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.12146015428511475,
+     "hazard": 0.12389935523874089
+    }
+   }
+  },
+  "volume-gain-minus": {
+   "E1": {
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.1873050951544332,
+     "hazard": 0.18653180366513689
+    }
+   },
+   "E2": {
+    "passed": true,
+    "rel_error": {
+     "cycles": 0.0018772606770432222,
+     "hazard": 0.0008140240090995147
+    }
+   },
+   "volume_only": {
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.15206093434353565,
+     "hazard": 0.15121041829937404
+    }
+   }
+  },
+  "volume-gain-plus": {
+   "E1": {
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.15542497360675325,
+     "hazard": 0.1560264410025055
+    }
+   },
+   "E2": {
+    "passed": true,
+    "rel_error": {
+     "cycles": 0.0027254013106312596,
+     "hazard": 0.003658130165492542
+    }
+   },
+   "volume_only": {
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.162846643798025,
+     "hazard": 0.16353419417645948
+    }
+   }
+  }
+ },
+ "structure": "COLLISIONS-EXACT",
+ "structure_detail": {
+  "gain_law": {
+   "E1_passes": [
+    true,
+    false
+   ],
+   "E2_passes": [
+    true,
+    false
+   ],
+   "bands_disjoint": {
+    "cycles": true,
+    "hazard": true
+   },
+   "collision": true,
+   "consistency_flags": [
+    false,
+    false
+   ],
+   "inputs_identical": true
+  },
+  "shared_clock": {
+   "E1_passes": [
+    true,
+    false
+   ],
+   "E2_passes": [
+    true,
+    false
+   ],
+   "bands_disjoint": {
+    "cycles": true,
+    "hazard": true
+   },
+   "collision": true,
+   "consistency_flags": [
+    false,
+    false
+   ],
+   "inputs_identical": true
+  }
+ },
+ "transfer": {
+  "E1": {
+   "passed": false,
+   "rel_error": {
+    "cycles": 0.0461180697570613,
+    "hazard": 0.04510024110457565
+   }
+  },
+  "E2": {
+   "passed": true,
+   "rel_error": {
+    "cycles": 0.001767660978955221,
+    "hazard": 0.0027749218462365093
+   }
+  },
+  "flagged": true,
+  "registered": "E1 biased, the consistency test flags the gate mismatch, E2 recovers the centreline interval under the supplied worldline law",
+  "volume_only": {
+   "passed": false,
+   "rel_error": {
+    "cycles": 0.02213900864661763,
+    "hazard": 0.023099121841840653
+   }
+  }
+ },
+ "transfer_verdict": "E2 within 1%; E1 outside 1%; flagged",
+ "verdict": "PASS-HOLDOUT; BASELINE-BIASED; CONSISTENCY-AS-REGISTERED; COLLISIONS-EXACT; transfer: E2 within 1%; E1 outside 1%; flagged"
+}
