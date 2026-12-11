@@ -1,0 +1,636 @@
+{
+ "beyond_family_limit": [],
+ "classes": [
+  "F",
+  "R"
+ ],
+ "classes_sensitive_to_both_controls": [
+  "F",
+  "R"
+ ],
+ "family_limit": 3.836106931176034,
+ "fits": {
+  "free_speed_scale_per_apparatus": {
+   "apparatus_without_leverage": [
+    "ring-1972",
+    "ring-1977",
+    "rods-1920",
+    "tube-1851",
+    "tube-1886"
+   ],
+   "by_apparatus": [
+    {
+     "apparatus": "tube-1914",
+     "kappa": 1.134601867434182,
+     "readings": 3,
+     "sigma": 0.2748863019853144,
+     "speed_scale": 1.1930284289737756
+    }
+   ],
+   "kappa": 1.134601867434182,
+   "sigma": 0.2748863019853144
+  },
+  "kappa_and_g": {
+   "chi2": 2.7283993709545378,
+   "correlation": 0.9979414239856076,
+   "dof": 6,
+   "g": 1.0092082516130176,
+   "kappa": 0.9990493129584763,
+   "sigma_g": 0.24578972127527243,
+   "sigma_kappa": 0.006609578200234401
+  },
+  "kappa_per_material_class": {
+   "chi2": 2.143104864938149,
+   "classes": {
+    "glass": {
+     "kappa": 0.9987869685039966,
+     "sigma": 0.00042435180705919855
+    },
+    "liquid": {
+     "kappa": 1.005722364238895,
+     "sigma": 0.00904453914455202
+    }
+   },
+   "dof": 6,
+   "homogeneity_chi2": 0.5866980528913728,
+   "homogeneity_dof": 1
+  },
+  "one_g_at_kappa_1": {
+   "chi2": 2.7490878068454587,
+   "dof": 7,
+   "g": 1.0444885781748208,
+   "sigma": 0.01576298807118019
+  },
+  "one_kappa": {
+   "C_over_c_interval": [
+    0.9999014100400888,
+    1.0012989291339012
+   ],
+   "chi2": 2.7298029178295216,
+   "dof": 7,
+   "kappa": 0.9988022018571949,
+   "sigma": 0.0004238855139476866,
+   "supported_interval": [
+    0.9974071946307931,
+    1.0001972090835967
+   ]
+  }
+ },
+ "insensitive": [],
+ "limit": 3.291,
+ "model_scores": {
+  "claim": {
+   "beyond": 0,
+   "joint_log_density": 24.535015082278328,
+   "marginal_sum": 24.2790573818781
+  },
+  "kappa_0": {
+   "beyond": 8,
+   "joint_log_density": -2776050.571924632,
+   "marginal_sum": -2780955.8961130856
+  },
+  "kappa_n2": {
+   "beyond": 8,
+   "joint_log_density": -3516073.8757430306,
+   "marginal_sum": -3519200.9941365602
+  },
+  "no_dispersion": {
+   "beyond": 4,
+   "joint_log_density": -2166.814641751655,
+   "marginal_sum": -2172.1978150189166
+  },
+  "swapped_frequency": {
+   "beyond": 2,
+   "joint_log_density": -233.66707604023742,
+   "marginal_sum": -234.137541511692
+  }
+ },
+ "primary_beyond": [],
+ "primary_registered": 11,
+ "primary_scoreable": 8,
+ "readings": {
+  "D1": {
+   "A_claim": 0.0,
+   "A_obs": null,
+   "a0": 1.0,
+   "a1": 1.0,
+   "a2": 0.0,
+   "cls": "F",
+   "lam_dn_dlam": 0.0,
+   "n": 1.0,
+   "n_ext": 1.0002722461034153,
+   "n_g": 1.0,
+   "primary": true,
+   "scoreable": false,
+   "work": "Macek et al. 1964"
+  },
+  "D2": {
+   "A_claim": 1.1496729587882242,
+   "A_obs": 1.1469169660786083,
+   "a0": 2.12290124727108,
+   "a1": 1.0,
+   "a2": -0.026771711517144053,
+   "beyond": false,
+   "cls": "F",
+   "flags_both_controls": true,
+   "kappa_hat": 1.002755992709616,
+   "lam_dn_dlam": -0.01837431851225979,
+   "n": 1.4570179296326728,
+   "n_ext": 1.0002718036036624,
+   "n_g": 1.4753922481449326,
+   "primary": true,
+   "rejects_no_dispersion": true,
+   "scoreable": true,
+   "sigma_kappa": 0.006360056776391169,
+   "sigma_total": 0.006360056776391169,
+   "work": "Bilger and Zavodny 1972",
+   "z": -0.4333283186788963,
+   "z_control_kappa_0": -157.66462910077996,
+   "z_control_kappa_n2": 176.12189543959678,
+   "z_no_dispersion": 3.776022707324807,
+   "z_swap": 0.8862194611539219
+  },
+  "D3": {
+   "A_claim": 1.1496729587882242,
+   "A_obs": 1.1509036448391214,
+   "a0": 2.12290124727108,
+   "a1": 1.0,
+   "a2": -0.026771711517144053,
+   "beyond": false,
+   "cls": "F",
+   "flags_both_controls": true,
+   "kappa_hat": 0.9987693139491027,
+   "lam_dn_dlam": -0.01837431851225979,
+   "n": 1.4570179296326728,
+   "n_ext": 1.0002718036036624,
+   "n_g": 1.4753922481449326,
+   "primary": true,
+   "rejects_no_dispersion": true,
+   "scoreable": true,
+   "sigma_kappa": 0.0004254761050434072,
+   "sigma_total": 0.0004254761050434072,
+   "work": "Bilger and Stowell 1977",
+   "z": 2.8924915789847057,
+   "z_control_kappa_0": -2347.4157587468,
+   "z_control_kappa_n2": 2642.0565573413182,
+   "z_no_dispersion": 65.81426603307,
+   "z_swap": 22.617215716058027
+  },
+  "D4": {
+   "A_claim": 0.0,
+   "A_obs": null,
+   "a0": 1.0,
+   "a1": 1.0,
+   "a2": 0.0,
+   "cls": "F",
+   "lam_dn_dlam": 0.0,
+   "n": 1.0,
+   "n_ext": 1.0002722461034153,
+   "n_g": 1.0,
+   "primary": true,
+   "scoreable": false,
+   "work": "Sanders and Ezekiel 1988"
+  },
+  "F1": {
+   "A_claim": 0.8137768231345996,
+   "A_obs": 0.7772295414060892,
+   "a0": 1.784367537541893,
+   "a1": 1.0,
+   "a2": -0.02940928559270656,
+   "beyond": false,
+   "cls": "F",
+   "flags_both_controls": true,
+   "kappa_hat": 1.0365472817285104,
+   "lam_dn_dlam": -0.0220161977781963,
+   "n": 1.3358022074925213,
+   "n_ext": 1.0002735797591935,
+   "n_g": 1.3578184052707176,
+   "primary": true,
+   "rejects_no_dispersion": false,
+   "scoreable": true,
+   "sigma_kappa": 0.0348543606625703,
+   "sigma_total": 0.0348543606625703,
+   "work": "Fizeau 1851/1859",
+   "z": -1.0485712844464283,
+   "z_control_kappa_0": -29.73938589100694,
+   "z_control_kappa_n2": 21.455572318572415,
+   "z_no_dispersion": -0.20479492379469194,
+   "z_swap": -0.8366303827056416
+  },
+  "F2": {
+   "A_claim": 0.805675068621898,
+   "A_obs": 0.7724986043464113,
+   "a0": 1.7799507012590121,
+   "a1": 1.0,
+   "a2": -0.025724367362885907,
+   "beyond": false,
+   "cls": "F",
+   "flags_both_controls": true,
+   "kappa_hat": 1.0331764642754868,
+   "lam_dn_dlam": -0.019281495529099857,
+   "n": 1.3341479308004087,
+   "n_ext": 1.000272722095868,
+   "n_g": 1.3534294263295086,
+   "primary": true,
+   "rejects_no_dispersion": false,
+   "scoreable": true,
+   "sigma_kappa": 0.035599036525173135,
+   "sigma_total": 0.035599036525173135,
+   "work": "Michelson and Morley 1886",
+   "z": -0.9319483759631148,
+   "z_control_kappa_0": -29.02259625888743,
+   "z_control_kappa_n2": 20.977372139143686,
+   "z_no_dispersion": -0.2093342303612978,
+   "z_swap": -0.7511116463128173
+  },
+  "F3-1": {
+   "A_claim": 0.8346780094419766,
+   "A_obs": 0.8354840000428573,
+   "a0": 1.7950247264330337,
+   "a1": 1.0,
+   "a2": -0.039653283008942865,
+   "beyond": false,
+   "cls": "F",
+   "flags_both_controls": true,
+   "kappa_hat": 0.9991940093991193,
+   "lam_dn_dlam": -0.02959674372138288,
+   "n": 1.3397853284884984,
+   "n_ext": 1.0002757344318152,
+   "n_g": 1.3693820722098813,
+   "primary": true,
+   "rejects_no_dispersion": false,
+   "scoreable": true,
+   "sigma_kappa": 0.013411260890969733,
+   "sigma_total": 0.013411260890969733,
+   "work": "Zeeman 1914-1916, water",
+   "z": 0.06009804800855184,
+   "z_control_kappa_0": -74.50410647606678,
+   "z_control_kappa_n2": 59.340484351458315,
+   "z_no_dispersion": 3.0168135523384105,
+   "z_swap": 0.8093473936097786
+  },
+  "F3-2": {
+   "A_claim": 0.831904362896375,
+   "A_obs": 0.8317391806177079,
+   "a0": 1.7936521141785307,
+   "a1": 1.0,
+   "a2": -0.03825224871784437,
+   "beyond": false,
+   "cls": "F",
+   "flags_both_controls": true,
+   "kappa_hat": 1.000165182278667,
+   "lam_dn_dlam": -0.02856195062350686,
+   "n": 1.3392729797089653,
+   "n_ext": 1.0002754530047466,
+   "n_g": 1.3678349303324722,
+   "primary": true,
+   "rejects_no_dispersion": true,
+   "scoreable": true,
+   "sigma_kappa": 0.011288735163356151,
+   "sigma_total": 0.011288735163356151,
+   "work": "Zeeman 1914-1916, water",
+   "z": -0.014632487721327855,
+   "z_control_kappa_0": -88.59851593695436,
+   "z_control_kappa_n2": 70.29015389390703,
+   "z_no_dispersion": 3.3739002543712733,
+   "z_swap": 0.8430748177566593
+  },
+  "F3-3": {
+   "A_claim": 0.8098062301848631,
+   "A_obs": 0.805563792532465,
+   "a0": 1.7822319143950918,
+   "a1": 1.0,
+   "a2": -0.027574315789771334,
+   "beyond": false,
+   "cls": "F",
+   "flags_both_controls": true,
+   "kappa_hat": 1.0042424376523982,
+   "lam_dn_dlam": -0.020654878127857042,
+   "n": 1.3350025896585713,
+   "n_ext": 1.0002731611380486,
+   "n_g": 1.3556574677864284,
+   "primary": true,
+   "rejects_no_dispersion": false,
+   "scoreable": true,
+   "sigma_kappa": 0.01218378741331251,
+   "sigma_total": 0.01218378741331251,
+   "work": "Zeeman 1914-1916, water",
+   "z": -0.34820351902747454,
+   "z_control_kappa_0": -82.42448785302355,
+   "z_control_kappa_n2": 63.85448550199014,
+   "z_no_dispersion": 1.9149938640491935,
+   "z_swap": 0.2192551305172753
+  },
+  "R1": {
+   "A_claim": 0.00027224610341525235,
+   "A_obs": null,
+   "a0": 1.0002722461034153,
+   "a1": 1.0,
+   "a2": 0.0,
+   "cls": "R",
+   "lam_dn_dlam": 0.0,
+   "n": 1.0,
+   "n_ext": 1.0002722461034153,
+   "n_g": 1.0,
+   "primary": true,
+   "scoreable": false,
+   "work": "Zeeman and Snethlage 1920, quartz"
+  },
+  "R2": {
+   "A_claim": 0.7167677822227217,
+   "A_obs": 0.718,
+   "a0": 1.6347118364144058,
+   "a1": 1.0,
+   "a2": -0.08205594580831603,
+   "beyond": false,
+   "cls": "R",
+   "flags_both_controls": true,
+   "kappa_hat": 0.9987677822227219,
+   "lam_dn_dlam": -0.08203339448398238,
+   "n": 1.6342625707767742,
+   "n_ext": 1.0002749041957304,
+   "n_g": 1.7162959652607566,
+   "primary": true,
+   "rejects_no_dispersion": true,
+   "scoreable": true,
+   "sigma_kappa": 0.014369602079011752,
+   "sigma_total": 0.014369602079011752,
+   "work": "Zeeman et al. 1920-1922, flint glass",
+   "z": 0.08575169795954193,
+   "z_control_kappa_0": -69.50559777027665,
+   "z_control_kappa_n2": 116.35996312391843,
+   "z_no_dispersion": 5.7961356986527095,
+   "z_swap": -3.5335663642006776
+  }
+ },
+ "registered": 11,
+ "rejecting_no_dispersion": [
+  "F3-2",
+  "R2",
+  "D2",
+  "D3"
+ ],
+ "secondary": {},
+ "sensitivity": {
+  "exterior_taken_as_vacuum": {
+   "one_kappa": {
+    "C_over_c_interval": [
+     0.9999016154806014,
+     1.0012991351820808
+    ],
+    "chi2": 2.7310378915551046,
+    "dof": 7,
+    "kappa": 0.9988017911086987,
+    "sigma": 0.00042388543678188154,
+    "supported_interval": [
+     0.9974067841362495,
+     1.000196798081148
+    ]
+   },
+   "primary_beyond": [],
+   "verdict": "PASS: none of 8 scoreable primary readings beyond the limit"
+  },
+  "fused_silica_index_taken_as_already_absolute": {
+   "one_kappa": {
+    "C_over_c_interval": [
+     0.9999014100400888,
+     1.0012989291339012
+    ],
+    "chi2": 2.7298029178295216,
+    "dof": 7,
+    "kappa": 0.9988022018571949,
+    "sigma": 0.0004238855139476866,
+    "supported_interval": [
+     0.9974071946307931,
+     1.0001972090835967
+    ]
+   },
+   "primary_beyond": [],
+   "verdict": "PASS: none of 8 scoreable primary readings beyond the limit"
+  },
+  "leave_one_apparatus_out": {
+   "d1": {
+    "one_kappa": {
+     "C_over_c_interval": [
+      0.9999014100400888,
+      1.0012989291339012
+     ],
+     "chi2": 2.7298029178295216,
+     "dof": 7,
+     "kappa": 0.9988022018571949,
+     "sigma": 0.0004238855139476866,
+     "supported_interval": [
+      0.9974071946307931,
+      1.0001972090835967
+     ]
+    },
+    "primary_beyond": [],
+    "verdict": "PASS: none of 8 scoreable primary readings beyond the limit"
+   },
+   "d4": {
+    "one_kappa": {
+     "C_over_c_interval": [
+      0.9999014100400888,
+      1.0012989291339012
+     ],
+     "chi2": 2.7298029178295216,
+     "dof": 7,
+     "kappa": 0.9988022018571949,
+     "sigma": 0.0004238855139476866,
+     "supported_interval": [
+      0.9974071946307931,
+      1.0001972090835967
+     ]
+    },
+    "primary_beyond": [],
+    "verdict": "PASS: none of 8 scoreable primary readings beyond the limit"
+   },
+   "ring-1972": {
+    "one_kappa": {
+     "C_over_c_interval": [
+      0.9999086445832253,
+      1.0013092826109364
+     ],
+     "chi2": 2.341602281040956,
+     "dof": 6,
+     "kappa": 0.99878465217605,
+     "sigma": 0.0004248203275557652,
+     "supported_interval": [
+      0.997386568478064,
+      1.000182735874036
+     ]
+    },
+    "primary_beyond": [],
+    "verdict": "PASS: none of 7 scoreable primary readings beyond the limit"
+   },
+   "ring-1977": {
+    "one_kappa": {
+     "C_over_c_interval": [
+      0.9905066867672079,
+      1.0065321416564355
+     ],
+     "chi2": 1.9296440222980018,
+     "dof": 6,
+     "kappa": 1.003161538131356,
+     "sigma": 0.004891802085856131,
+     "supported_interval": [
+      0.9870626174668033,
+      1.0192604587959084
+     ]
+    },
+    "primary_beyond": [],
+    "verdict": "PASS: none of 7 scoreable primary readings beyond the limit"
+   },
+   "rods-1919": {
+    "one_kappa": {
+     "C_over_c_interval": [
+      0.9999014100400888,
+      1.0012989291339012
+     ],
+     "chi2": 2.7298029178295216,
+     "dof": 7,
+     "kappa": 0.9988022018571949,
+     "sigma": 0.0004238855139476866,
+     "supported_interval": [
+      0.9974071946307931,
+      1.0001972090835967
+     ]
+    },
+    "primary_beyond": [],
+    "verdict": "PASS: none of 8 scoreable primary readings beyond the limit"
+   },
+   "rods-1920": {
+    "one_kappa": {
+     "C_over_c_interval": [
+      0.9999010914718011,
+      1.0012992189458514
+     ],
+     "chi2": 2.729797175328227,
+     "dof": 6,
+     "kappa": 0.9988022318344594,
+     "sigma": 0.00042407006213920255,
+     "supported_interval": [
+      0.9974066172599593,
+      1.0001978464089596
+     ]
+    },
+    "primary_beyond": [],
+    "verdict": "UNRESOLVED-INCOMPLETE: 7 scoreable primary readings in 1 classes"
+   },
+   "tube-1851": {
+    "one_kappa": {
+     "C_over_c_interval": [
+      0.9999041493537338,
+      1.0013017835248774
+     ],
+     "chi2": 1.5568820348251795,
+     "dof": 6,
+     "kappa": 0.9987966184597468,
+     "sigma": 0.0004239168636729092,
+     "supported_interval": [
+      0.9974015080613993,
+      1.0001917288580944
+     ]
+    },
+    "primary_beyond": [],
+    "verdict": "PASS: none of 7 scoreable primary readings beyond the limit"
+   },
+   "tube-1886": {
+    "one_kappa": {
+     "C_over_c_interval": [
+      0.9999037970100113,
+      1.0013014254132004
+     ],
+     "chi2": 1.7973014175739808,
+     "dof": 6,
+     "kappa": 0.9987973276219421,
+     "sigma": 0.0004239155656769991,
+     "supported_interval": [
+      0.9974022214952991,
+      1.000192433748585
+     ]
+    },
+    "primary_beyond": [],
+    "verdict": "PASS: none of 7 scoreable primary readings beyond the limit"
+   },
+   "tube-1914": {
+    "one_kappa": {
+     "C_over_c_interval": [
+      0.9999031199116852,
+      1.0013019832811991
+     ],
+     "chi2": 2.4974734236941405,
+     "dof": 4,
+     "kappa": 0.99879744922129,
+     "sigma": 0.00042429022067199247,
+     "supported_interval": [
+      0.9974011101050585,
+      1.0001937883375216
+     ]
+    },
+    "primary_beyond": [],
+    "verdict": "PASS: none of 5 scoreable primary readings beyond the limit"
+   }
+  },
+  "unlabelled_uncertainties_widened_as_probable_errors": {
+   "one_kappa": {
+    "C_over_c_interval": [
+     0.9999066492473084,
+     1.0013059255040704
+    ],
+    "chi2": 2.010131631715237,
+    "dof": 7,
+    "kappa": 0.9987899920368272,
+    "sigma": 0.0004244107003644552,
+    "supported_interval": [
+     0.9973932564219278,
+     1.0001867276517267
+    ]
+   },
+   "primary_beyond": [],
+   "verdict": "PASS: none of 8 scoreable primary readings beyond the limit"
+  },
+  "water_5_C_colder": {
+   "one_kappa": {
+    "C_over_c_interval": [
+     0.9999002491982432,
+     1.0012977660014613
+    ],
+    "chi2": 2.918133369515803,
+    "dof": 7,
+    "kappa": 0.9988045216582006,
+    "sigma": 0.00042388629594382885,
+    "supported_interval": [
+     0.9974095118582494,
+     1.0001995314581518
+    ]
+   },
+   "primary_beyond": [],
+   "verdict": "PASS: none of 8 scoreable primary readings beyond the limit"
+  },
+  "water_5_C_warmer": {
+   "one_kappa": {
+    "C_over_c_interval": [
+     0.9999028567250158,
+     1.001300378676755
+    ],
+    "chi2": 2.534284865919899,
+    "dof": 7,
+    "kappa": 0.9987993108416378,
+    "sigma": 0.0004238845403967488,
+    "supported_interval": [
+     0.997404306819192,
+     1.0001943148640835
+    ]
+   },
+   "primary_beyond": [],
+   "verdict": "PASS: none of 8 scoreable primary readings beyond the limit"
+  }
+ },
+ "unscoreable": [
+  "R1",
+  "D1",
+  "D4"
+ ],
+ "verdict": "PASS: none of 8 scoreable primary readings beyond the limit"
+}
