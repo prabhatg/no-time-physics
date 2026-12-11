@@ -1,0 +1,21 @@
+{
+  "study": "PROBE-0030",
+  "agent": "Agent A",
+  "candidate_reviewed": "334d1164ce757202699c2fe128944d7d4e34c391",
+  "information_state": "No seismic age transcribed. Method-informed and not blind: protocol, design, register, scorer, rehearsal, admissions draft, and values already disclosed in Agent B's forecast file were read.",
+  "forecast": {
+    "UNRESOLVED-INSENSITIVE": 0.55,
+    "PASS": 0.35,
+    "UNRESOLVED-INCOMPLETE": 0.07,
+    "FAIL-TRANSFER": 0.03
+  },
+  "predictions": [
+    "Conditional on two scoreable groups and a scoreable meteoritic age, no robust same-sign failure.",
+    "Best registered reach about 8 to 15 percent.",
+    "At least one primary crosses 3.291 under formal errors alone.",
+    "At least one favoured value remains apart.",
+    "The two controls are more likely descriptive or unscoreable than verdict-bearing.",
+    "A pass constrains one accumulated difference, not rate constancy."
+  ],
+  "design_revision_note": "This forecast predates the bounded-model-set revision at 52ef9be4 and therefore has no UNRESOLVED-MODEL category."
+}

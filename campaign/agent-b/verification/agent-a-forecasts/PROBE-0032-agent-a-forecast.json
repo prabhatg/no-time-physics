@@ -1,0 +1,20 @@
+{
+  "study": "PROBE-0032",
+  "agent": "Agent A",
+  "candidate_reviewed": "fae85a02f36e5b0cf05a207bd71fcaaca492b295",
+  "information_state": "No study value transcribed. Method-informed and not blind: protocol, design, scorer, rehearsal, issue summary, and declared remembered rough values were read; the candidate register and Agent B forecast did not yet exist.",
+  "forecast": {
+    "UNRESOLVED-INCOMPLETE": 0.45,
+    "UNRESOLVED-MODEL": 0.30,
+    "PASS": 0.20,
+    "FAIL-TRANSFER": 0.04,
+    "FAIL-IDENTITY": 0.01
+  },
+  "predictions": [
+    "No robust family-wise transfer or identity failure.",
+    "At least one otherwise useful chronometer pair is model-unresolved because closure or spike covariance is not bounded in lnR units.",
+    "The identity side is less complete than the transfer side because laboratory-only decay constants with full uncertainties are scarce.",
+    "The best admitted comparison reaches effects at the one-to-three percent scale, not a common drift of all rates.",
+    "A conventional age-matched constant contributes only to the rock-side transfer set and not to laboratory identity."
+  ]
+}
