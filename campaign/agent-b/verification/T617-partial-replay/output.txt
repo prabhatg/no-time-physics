@@ -1,0 +1,5 @@
+P = 6: 21 distinct site-by-site profiles, 17 of them compatible with more than one bright count
+strips enumerated: 1022
+end reading only: bright count ranges over r-1 .. P-r for r > 0 dark groups, exactly: True
+every site read: bright count ranges over m0+r-1 .. P-r, m0 the number of sites before the first long one: True
+widest ambiguity left by a site-by-site ruler: 8, e.g. P=9 profile (12, 11, 11, 11, 11, 11, 11, 11, 11) admits bright counts [0, 1, 2, 3, 4, 5, 6, 7, 8]
