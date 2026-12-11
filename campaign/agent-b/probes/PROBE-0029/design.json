@@ -1,0 +1,60 @@
+{
+ "study": "PROBE-0029",
+ "question": "what does the sharpness of a count cost: entropy produced, independent coherent records, or jointly carried action?",
+ "u2": "Var(N)/N^2 for N cycles counted in a registered window; from a published instability at a stated averaging span",
+ "floors": {
+  "B1": {
+   "product": "u2 x S, S the entropy produced in the window in units of k",
+   "floor": 2.0,
+   "domain": "only a time-integrated signed current of a continuous-time jump process in a stationary state, on a fixed window. A count of all jumps, an activity, a stopping-time count, a device with inertia and a device that moves in discrete steps are outside it"
+  },
+  "B2": {
+   "product": "u2 x M x q^2, M the independent quanta or probes paid for in the window, q the independently counted coherence number",
+   "floor_by_class": {
+    "resonator": 0.5,
+    "laser": 0.5,
+    "ramsey": 0.10132118364233778
+   },
+   "units": "resonator and laser: q is the quality factor Q (own radians per energy decay); ramsey: q = 2 x (own cycles between the pulses); the two constants are not one number and cross-class data test the scaling only",
+   "domain": "independent probes or quanta; q counted independently of the record that gives u2"
+  },
+  "B3": {
+   "product": "u2 x m x M_shot^2 x q^2 for m spans of M_shot probes each",
+   "floor": 0.10132118364233778,
+   "domain": "ramsey class, entangled or not; one span gives u x M x q = 1/pi and m spans give sqrt(m)/pi"
+  }
+ },
+ "limit": 3.291,
+ "limit_is": "decision threshold on z = ln(product/floor) / standard uncertainty of ln(product); fixed",
+ "resource_kinds": "every resource number and every q is exact, a lower bound or an upper bound. A product built with upper bounds can establish that a row is below a floor and can never establish that it is not; with lower bounds the reverse; with bounds of opposite direction nothing can be established",
+ "resources_counted_separately": [
+  "probes (shots x atoms)",
+  "stored outcomes",
+  "heat over a full reusable cycle, over kT",
+  "coherent resources of source and reference"
+ ],
+ "conclusive_row": "a primary row with at least one floor in whose domain it lies and whose status is 'below' or 'not below'",
+ "minimum_conclusive_rows": 4,
+ "minimum_classes": 3,
+ "classes": [
+  "jump",
+  "resonator",
+  "laser",
+  "ramsey"
+ ],
+ "separation": {
+  "B1_from_B2": "a resonator or laser row whose u2 x S lies below 2 beyond the limit with S an exact or upper-bound entropy, and whose B2 status is 'not below' in its own domain. A row whose B2 comparator is inconclusive is printed separately and does not count",
+  "B2_from_B3": "an entangled ramsey row whose independent-probe comparator (the B2 product, outside that row's B2 domain) lies below the class constant beyond the limit, while its B3 status is 'not below'"
+ },
+ "verdict_order": [
+  "UNRESOLVED-INCOMPLETE: fewer than four conclusive primary rows or fewer than three classes among them",
+  "FAIL-TRANSFER: a primary row below a floor in whose domain it lies (entangled rows are in B3's domain, not B2's)",
+  "UNRESOLVED-NO-SEPARATION: neither or only one of the two separations is shown by data; the three floors are then not shown to be different things",
+  "PASS: no row below an applicable floor and both separations shown"
+ ],
+ "claim": "each floor holds in its own domain and only there: B1 for signed currents of continuous-time jump processes; B2 for clocks made of independent coherent records; B3 for all. No universal ranking of the three is claimed (Agent A's forecast for that is UNRESOLVED)",
+ "entrainment": "a locked follower is scored three ways, apart from the verdict: alone, given its reference, and as a joint mode with support power and covariance",
+ "count_mapping": "a published Allan variance equals the variance of a contiguous averaged-frequency count only in a registered noise regime and with adjacent covariance handled. Stage 1 records per row: the noise regime at the chosen span, reference noise, servo correlations, dead time and any three-cornered-hat subtraction. A row without that record is placed apart even if its source calls the number an instability",
+ "rival_common_information_account": "Agent A's: B1, B2 and B3 may be Cramer-Rao projections for different generators, response kernels, correlation classes and estimator records, not three currencies. It predicts apparent separation when the admissible state or kernel changes and no cross-class constant. Discriminator, registered as an optional pair placed apart: two preparations with equal registered S, M and q but different generator variance or reference information; the three-floor account predicts equal sharpness, the information account need not",
+ "changed_after_agent_a_review": "2026-12-11T04:55Z, issue 153 comment 7610320307: the B1/B2 separation requires 'not below'; the entangled B2 number is a comparator; count mapping registered per row; a kind for q; the information rival named"
+}

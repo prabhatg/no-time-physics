@@ -1,0 +1,207 @@
+{
+ "what": "Stage 1 of PROBE-0029: for each device, what each number counts and of which kind it is. Extended device by device and committed before that device's values are transcribed into a reading file. Frozen design: 1f8f168d. Agent A's forecast on record by hash (forecasts.json).",
+ "declared_before_any_reading_file": {
+  "problem": "the frozen register says a number given without any uncertainty is unscoreable for the floors that need it. Read literally this covers programmed or defined quantities: a pulse separation set by a timing system, a cycle time, a defined transition frequency. No source states an uncertainty for those.",
+  "verdict_of_record": "the frozen rule as written: such a number has no uncertainty and the floors that need it stay unscored for that row (inputs/readings.json)",
+  "secondary_reading": "programmed or defined quantities taken as exact, with zero uncertainty (inputs/readings-programmed-exact.json). Declared here, after the freeze and after the first two sources were read, before any reading file exists; scored with the frozen scorer and reported apart from the verdict of record. Lesson of T615: a rule made after the freeze is never the primary reading",
+  "posted": "issue 153, before stage 2"
+ },
+ "devices": {
+  "A1": {
+   "device": "caesium fountain, Santarelli and others, Phys. Rev. Lett. 82, 4619 (1999)",
+   "class": "ramsey",
+   "entangled": false,
+   "status": "pulse separation and cycle time not found in two searches: q missing, so the floors that need it stay unscored for this fountain",
+   "observable": "phase (transition probability on the side of a Ramsey fringe), averaged frequency",
+   "process": "interrogated",
+   "u2_from": "Allan deviation against a cryogenic sapphire oscillator, printed as a coefficient times tau^-1/2 at the largest atom number",
+   "count_mapping": {
+    "noise_regime": "white frequency: the source prints the tau^-1/2 law; agreement with the atom-number^-1/2 law of projection noise over a factor of fifteen in atom number",
+    "reference_noise": "the sapphire oscillator is described as ultrastable; its contribution was not read",
+    "servo_and_dead_time": "not read (abstract only): the interrogation is pulsed, so the local-oscillator sampling effect exists and its size was not read",
+    "three_cornered_hat": "none",
+    "registered": "partly; the row is placed apart unless the full text is reached"
+   },
+   "M": {
+    "counts": "detected atoms per shot times shots",
+    "kind": "lower",
+    "why": "atoms launched and interrogated are at least the atoms detected"
+   },
+   "q": {
+    "counts": "twice the caesium cycles between the two microwave interactions",
+    "kind": "exact",
+    "independent": true,
+    "status": "pulse separation and cycle time not in the abstract; one more search allowed"
+   },
+   "seen_before_admission": "atom-number range and the instability coefficient, in the search text"
+  },
+  "A3": {
+   "device": "ytterbium-171 optical lattice clock with a spin-squeezed state, Pedrozo-Penafiel and others, Nature 588, 414 (2020), arXiv 2006.07501",
+   "class": "ramsey",
+   "entangled": true,
+   "observable": "phase after a Ramsey sequence, averaged frequency",
+   "process": "interrogated",
+   "u2_from": "self-comparison Allan deviation of the squeezed sequence with the short Ramsey time, printed as a coefficient times T^-1/2",
+   "count_mapping": {
+    "noise_regime": "printed in the white-frequency form; the source does not show a check of the slope in the text read",
+    "reference_noise": "the local-oscillator phase noise is estimated from a second, longer Ramsey sequence and SUBTRACTED from the plotted data",
+    "servo_and_dead_time": "cycle of 4 s against a Ramsey time of a fraction of a millisecond: almost all dead time; the sampling (Dick) noise of the laser is not removed by the apparatus and the text read does not say how it enters the plotted data",
+    "three_cornered_hat": "no, but a noise subtraction of the same kind",
+    "registered": "yes, with the subtraction stated: the printed instability is not a raw count variance"
+   },
+   "M": {
+    "counts": "atoms per shot times shots",
+    "kind": "exact",
+    "why": "atom number measured for the plotted run with a stated uncertainty"
+   },
+   "q": {
+    "counts": "twice the optical cycles in the Ramsey time; taken from the paper's own projection-noise coefficient together with its atom number and cycle time, which is its pulse time and frequency by another route",
+    "kind": "exact",
+    "independent": true,
+    "uncertainty": "none stated: programmed"
+   },
+   "note": "the paper's headline gain is a squeezing parameter with contrast, referred to the ideal limit; it is not a ratio of measured instabilities. The row uses the measured instability. For this entangled row the B2 product is an independent-probe comparator, not a floor",
+   "seen_before_admission": "all values, in the fetch that gave the method"
+  },
+  "J1": {
+   "device": "kinesin-1, as analysed by Hwang and Hyeon (J. Phys. Chem. Lett. 2018; arXiv 1710.03499) from the motility data of Visscher and others 1999",
+   "class": "jump",
+   "entangled": false,
+   "observable": "net displacement in a fixed time (velocity and diffusion constant of the displacement): a signed, time-integrated current",
+   "process": "continuous-time jumps, by the model the analysis uses; the source does not say so in the text read",
+   "u2_from": "2D/(V^2 t), from measured velocity and dispersion",
+   "count_mapping": {
+    "noise_regime": "diffusive displacement: variance linear in the window; no oscillator reference is involved",
+    "registered": "yes"
+   },
+   "S": {
+    "counts": "heat dissipated, COMPUTED from a six-state, two-cycle kinetic network fitted to velocity and dispersion against load and ATP; not measured",
+    "kind": "neither exact nor a bound: model-derived",
+    "consequence": "the row is placed apart. The same fitted network gives both the dispersion and the heat, so the product is partly a property of the fit"
+   },
+   "uncertainty": "none printed for the product in the text read",
+   "role": "apart",
+   "seen_before_admission": "the product near its minimum (about 4 at 4.1 pN and about 210 micromolar ATP) and the bound, in the fetch that gave the method",
+   "still_wanted": "a motor row with a measured chemical free energy per step (an upper bound on the heat) and a measured dispersion: one more search allowed"
+  },
+  "R1": {
+   "device": "an active hydrogen maser checked against the thermal-noise theory (proceedings paper around page 667 of NASA report 19820012653, located by search)",
+   "class": "resonator",
+   "status": "not reached: the report's download redirects to an address the fetch tool will not open without the owner's approval; no value read",
+   "what_the_search_text_says": "the white-frequency term is thermal noise within the atomic line and is written with the line Q and the power delivered by the atoms; receiver noise gives a tau^-1 term that dominates at short spans",
+   "risk_recorded_before_reading": "if the line Q is inferred from the stability itself the row is a consistency relation"
+  },
+  "A1b": {
+   "device": "PTB fountain CSF1 interrogated by a femtosecond-laser microwave oscillator (arXiv 0901.2788)",
+   "class": "ramsey",
+   "entangled": false,
+   "role": "apart: consistency relation",
+   "why": "the number of detected atoms is in arbitrary units and its scale is FIXED BY ASSUMING projection noise; the resource is therefore read off the instability record. Agreement enforced by calibration",
+   "count_mapping": {
+    "noise_regime": "tau^-1/2 stated, span not given",
+    "reference_noise": "hydrogen maser removed with a three-cornered hat using a second maser",
+    "servo_and_dead_time": "sampling noise of the interrogation oscillator computed by the authors to be below the result",
+    "registered": "yes"
+   },
+   "q": "fringe width and pulse separation not printed",
+   "seen_before_admission": "the instability coefficients, in the fetch that gave the method"
+  },
+  "A2": {
+   "device": "two strontium ensembles in one lattice, synchronous Ramsey comparison (Zheng and others 2022; par.nsf.gov 10338375)",
+   "class": "ramsey",
+   "entangled": false,
+   "role": "primary, but unscoreable for B2 and B3",
+   "observable": "differential phase of two ensembles from an ellipse fit; overlapping Allan deviation of the frequency difference",
+   "process": "interrogated",
+   "count_mapping": {
+    "noise_regime": "tau^-1/2 shown from about 10 s to 10^4 s",
+    "reference_noise": "the shared laser is common to both ensembles and cancels in the difference",
+    "servo_and_dead_time": "1.6 s dead time in a cycle of about 9.8 s; no servo in the differential quantity",
+    "three_cornered_hat": "none",
+    "registered": "yes"
+   },
+   "M": {
+    "counts": "atoms per ensemble per shot, from fluorescence images",
+    "kind": "exact",
+    "uncertainty": "NONE printed in the main text: a measured number without an uncertainty, unscoreable by the frozen rule in both readings (it is not a programmed quantity)"
+   },
+   "q": {
+    "counts": "twice the optical cycles in the Ramsey time",
+    "kind": "exact",
+    "independent": true,
+    "uncertainty": "programmed"
+   },
+   "note": "a difference of two ensembles: with the total probes counted, an ideal difference sits at four times the single-clock constant; the contrast is not printed",
+   "seen_before_admission": "all values, in the fetch that gave the method"
+  },
+  "A4": {
+   "device": "three beryllium ions in a maximally entangled state (Leibfried and others 2004), as described in two reviews returned by search",
+   "class": "ramsey",
+   "entangled": true,
+   "role": "apart",
+   "why": "the published number is a phase sensitivity per shot relative to a perfect experiment with independent ions. It is not an instability at an averaging span, which the frozen register requires for u2",
+   "seen_before_admission": "the sensitivity ratio and its uncertainty, in the search text"
+  },
+  "R2": {
+   "device": "oven-controlled quartz oscillators of the highest stability (reviews and a 2010 prototype, search text)",
+   "class": "resonator",
+   "role": "apart",
+   "why": "the stability of such oscillators at every span where it is quoted is a flicker floor or amplifier-limited; the white-frequency term of the resonator's own thermal noise is hidden. The frozen register places a row apart when its instability is not in the white-frequency regime",
+   "seen_before_admission": "one floor value, in the search text"
+  },
+  "R4": {
+   "device": "stochastically driven nanomembrane read by a radio-frequency cavity (Pearson and others, Phys. Rev. X 11, 021029 (2021); arXiv 2006.08670)",
+   "class": "resonator",
+   "role": "apart; unscoreable",
+   "observable": "waiting times between upward zero crossings: a stopping-time statistic, outside B1's domain; the device is inertial",
+   "S": "sideband power in a 10 kHz window over frequency and a circuit temperature of 300 K; readout and carrier excluded: a lower bound on the entropy per tick",
+   "q": "no quality factor printed",
+   "numbers": "none with an uncertainty; the paper says its accuracy is six to ten times below its own bound of 2 pi^2 times the entropy per tick",
+   "seen_before_admission": "those ratios, in the fetch that gave the method"
+  },
+  "J2": {
+   "device": "the in-vitro cyanobacterial oscillator, as treated by Marsland, Cui and Horowitz 2019",
+   "class": "jump",
+   "role": "apart",
+   "why": "precision is the variance of the time to complete n cycles (a stopping-time statistic) in a simulated model; no measured net-cycle variance in a fixed window with a measured free-energy consumption was found in one search"
+  },
+  "J3": {
+   "device": "a chemical or colloidal system with a measured current variance and a measured entropy production",
+   "class": "jump",
+   "role": "not found",
+   "note": "one search returned theory, a hot swimmer analysed at an effective temperature and work fluctuations in a switching trap; no row with both numbers and uncertainties; the same search served the request for a motor with a measured free energy: none found (reviews say the chemical input power of a motor is typically not directly accessible)"
+  },
+  "L1": {
+   "device": "a laser at its quantum-limited linewidth",
+   "class": "laser",
+   "role": "located, not conclusive",
+   "located": [
+    "Manes and Siegman, Phys. Rev. A 4, 373 (1971): helium-neon beat spectrum, Lorentzian with width inversely proportional to output power, in agreement with a modified Schawlow-Townes formula",
+    "Suh, Yang and Vahala, Phys. Rev. Lett. 119, 143901 (2017): a Brillouin laser whose fundamental linewidth follows the same power and Q dependence with thermal phonons added; its limit is not the class constant registered here"
+   ],
+   "why": "the frozen register admits the laser row only with output coupling and the emission factor sourced; the first source uses a modified formula whose factor was not read, the second is another class of device. No value transcribed"
+  },
+  "R3": {
+   "device": "Shortt free-pendulum clock",
+   "class": "resonator",
+   "role": "unscoreable",
+   "why": "an encyclopaedia gives a quality factor in vacuum and an accuracy of about a second per year, neither with an uncertainty, the first without a stated ring-down measurement, the second not an instability at a span; impulse energy not found",
+   "seen_before_admission": "those two figures"
+  },
+  "E1": {
+   "device": "an injection-locked follower laser",
+   "class": "laser",
+   "role": "apart; described only",
+   "why": "sources located by one search say the locked follower's spectral width is phase noise inherited from the seed, with a residual coherence width far below the free-running width; none gives the three registered readings (follower alone, given the reference, joint with support power and covariance) with uncertainties"
+  },
+  "F1": {
+   "device": "a pair of preparations with equal registered entropy, probes and coherence number but different generator variance",
+   "class": "ramsey",
+   "role": "not found",
+   "note": "one search returned theory and a 2025 comparison of squeezed and coherent ensembles (arXiv 2505.04538), which differs in entanglement and so is not this pair; it is noted as an alternative for the squeezed row and was not read"
+  }
+ },
+ "not_yet_attempted": [],
+ "access": "2026-12-11T05:43Z: one fetch was refused for lack of provenance (the redirect target of a NASA report). No retry and no further call that may need approval until the owner writes; searches and pages returned by searches continue.",
+ "stage1_complete": "all fourteen registered candidates attempted. Primary with a registered count mapping: the squeezed ytterbium clock (A3), and the lattice-clock comparison (A2) whose atom number carries no uncertainty. Everything else is apart by method (a resource fixed by assuming the bound; a heat computed from a fit; stopping-time statistics; a flicker floor; a per-shot sensitivity), unscoreable, not found, or not reached (the maser). The frozen minimum of four conclusive rows in three classes cannot be met under either reading, and this is known before the scorer is run: the verdict of record will be UNRESOLVED-INCOMPLETE"
+}

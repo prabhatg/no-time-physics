@@ -1,0 +1,445 @@
+{
+ "rows": [
+  {
+   "M_kind": "exact",
+   "S": 14110.940934771954,
+   "S_kind": "exact",
+   "class": "jump",
+   "count_mapping_registered": true,
+   "entangled": false,
+   "id": "j1",
+   "observable": "signed_current",
+   "process": "continuous_jump",
+   "q_independent": true,
+   "q_kind": "exact",
+   "role": "primary",
+   "s_ln_M": 0.15,
+   "s_ln_S": 0.15,
+   "s_ln_q": 0.075,
+   "s_ln_u2": 0.15,
+   "sector": "x",
+   "u2": 0.006242064504393018
+  },
+  {
+   "M_kind": "exact",
+   "S": 9973.992284230944,
+   "S_kind": "exact",
+   "class": "jump",
+   "count_mapping_registered": true,
+   "entangled": false,
+   "id": "j2",
+   "observable": "signed_current",
+   "process": "continuous_jump",
+   "q_independent": true,
+   "q_kind": "exact",
+   "role": "primary",
+   "s_ln_M": 0.15,
+   "s_ln_S": 0.15,
+   "s_ln_q": 0.075,
+   "s_ln_u2": 0.15,
+   "sector": "x",
+   "u2": 0.0005907037015983048
+  },
+  {
+   "M": 1221249484739.1663,
+   "M_kind": "exact",
+   "S": 1086487337419.5376,
+   "S_kind": "exact",
+   "class": "resonator",
+   "count_mapping_registered": false,
+   "entangled": false,
+   "id": "r1",
+   "observable": "phase",
+   "process": "inertial",
+   "q": 907952.6252945862,
+   "q_independent": true,
+   "q_kind": "exact",
+   "role": "primary",
+   "s_ln_M": 0.15,
+   "s_ln_S": 0.15,
+   "s_ln_q": 0.075,
+   "s_ln_u2": 0.15,
+   "sector": "x",
+   "u2": 2.7281204365992784e-24
+  },
+  {
+   "M": 1238876231918.7053,
+   "M_kind": "exact",
+   "S": 717103148229.4167,
+   "S_kind": "exact",
+   "class": "resonator",
+   "count_mapping_registered": false,
+   "entangled": false,
+   "id": "r2",
+   "observable": "phase",
+   "process": "inertial",
+   "q": 997731.1544334486,
+   "q_independent": true,
+   "q_kind": "exact",
+   "role": "primary",
+   "s_ln_M": 0.15,
+   "s_ln_S": 0.15,
+   "s_ln_q": 0.075,
+   "s_ln_u2": 0.15,
+   "sector": "x",
+   "u2": 3.8296382740460204e-23
+  },
+  {
+   "M": 863272934816.2345,
+   "M_kind": "exact",
+   "S": 1073237233297.6885,
+   "S_kind": "exact",
+   "class": "laser",
+   "count_mapping_registered": false,
+   "entangled": false,
+   "id": "l1",
+   "observable": "phase",
+   "process": "inertial",
+   "q": 973501.4582380252,
+   "q_independent": true,
+   "q_kind": "exact",
+   "role": "primary",
+   "s_ln_M": 0.15,
+   "s_ln_S": 0.15,
+   "s_ln_q": 0.075,
+   "s_ln_u2": 0.15,
+   "sector": "x",
+   "u2": 1.1792413500551442e-23
+  },
+  {
+   "M": 1013065840.2999508,
+   "M_kind": "exact",
+   "M_shot": 100000.0,
+   "S_kind": "exact",
+   "class": "ramsey",
+   "count_mapping_registered": false,
+   "entangled": false,
+   "id": "a1",
+   "m": 10000.0,
+   "observable": "phase",
+   "process": "interrogated",
+   "q": 9045545999.221638,
+   "q_independent": true,
+   "q_kind": "exact",
+   "role": "primary",
+   "s_ln_M": 0.15,
+   "s_ln_S": 0.15,
+   "s_ln_q": 0.075,
+   "s_ln_u2": 0.15,
+   "sector": "x",
+   "u2": 1.549401962837674e-30
+  },
+  {
+   "M": 1162813032.2843816,
+   "M_kind": "exact",
+   "M_shot": 100000.0,
+   "S_kind": "exact",
+   "class": "ramsey",
+   "count_mapping_registered": false,
+   "entangled": false,
+   "id": "a2",
+   "m": 10000.0,
+   "observable": "phase",
+   "process": "interrogated",
+   "q": 9631631083.50443,
+   "q_independent": true,
+   "q_kind": "exact",
+   "role": "primary",
+   "s_ln_M": 0.15,
+   "s_ln_S": 0.15,
+   "s_ln_q": 0.075,
+   "s_ln_u2": 0.15,
+   "sector": "x",
+   "u2": 2.9451582235295855e-30
+  },
+  {
+   "M": 919580479.112302,
+   "M_kind": "exact",
+   "M_shot": 100000.0,
+   "S_kind": "exact",
+   "class": "ramsey",
+   "count_mapping_registered": false,
+   "entangled": true,
+   "id": "a3",
+   "m": 10000.0,
+   "observable": "phase",
+   "process": "interrogated",
+   "q": 11046677512.817654,
+   "q_independent": true,
+   "q_kind": "exact",
+   "role": "primary",
+   "s_ln_M": 0.15,
+   "s_ln_S": 0.15,
+   "s_ln_q": 0.075,
+   "s_ln_u2": 0.15,
+   "sector": "x",
+   "u2": 3.8671509426698194e-31
+  }
+ ],
+ "score": {
+  "apart": {},
+  "classes": [
+   "jump"
+  ],
+  "conclusive": [
+   "j1",
+   "j2"
+  ],
+  "fails": [],
+  "limit": 3.291,
+  "not_conclusive": [
+   "r1",
+   "r2",
+   "l1",
+   "a1",
+   "a2",
+   "a3"
+  ],
+  "primary_registered": 8,
+  "registered": 8,
+  "rows": {
+   "a1": {
+    "below_in_domain": [],
+    "cls": "ramsey",
+    "conclusive": false,
+    "count_mapping_registered": false,
+    "entangled": false,
+    "floors": {
+     "B1": {
+      "in_domain": false,
+      "product": null,
+      "status": "unscored"
+     },
+     "B2": {
+      "in_domain": true,
+      "product": 0.12843143833485177,
+      "q_independent": true,
+      "ratio_to_floor": 1.2675674890278894,
+      "status": "not below",
+      "z": 0.9125971740588931
+     },
+     "B3": {
+      "in_domain": true,
+      "product": 12677.501621891182,
+      "ratio_to_floor": 125121.92580223469,
+      "status": "not below",
+      "z": 31.944187510570085
+     }
+    },
+    "role": "primary"
+   },
+   "a2": {
+    "below_in_domain": [],
+    "cls": "ramsey",
+    "conclusive": false,
+    "count_mapping_registered": false,
+    "entangled": false,
+    "floors": {
+     "B1": {
+      "in_domain": false,
+      "product": null,
+      "status": "unscored"
+     },
+     "B2": {
+      "in_domain": true,
+      "product": 0.31770072157985774,
+      "q_independent": true,
+      "ratio_to_floor": 3.135580439933829,
+      "status": "not below",
+      "z": 4.398694311803969
+     },
+     "B3": {
+      "in_domain": true,
+      "product": 27321.73726637076,
+      "ratio_to_floor": 269654.73836958,
+      "status": "not below",
+      "z": 34.03402064926506
+     }
+    },
+    "role": "primary"
+   },
+   "a3": {
+    "below_in_domain": [],
+    "cls": "ramsey",
+    "conclusive": false,
+    "count_mapping_registered": false,
+    "entangled": true,
+    "floors": {
+     "B1": {
+      "in_domain": false,
+      "product": null,
+      "status": "unscored"
+     },
+     "B2": {
+      "in_domain": false,
+      "note": "independent-probe comparator, outside this row's B2 domain; not a floor the entangled device is held to",
+      "product": 0.0433954522545362,
+      "q_independent": true,
+      "ratio_to_floor": 0.42829594655863357,
+      "status": "not below",
+      "z": -3.26372588580705
+     },
+     "B3": {
+      "in_domain": true,
+      "product": 4719.04887502909,
+      "ratio_to_floor": 46575.14554594289,
+      "status": "not below",
+      "z": 29.254588912142935
+     }
+    },
+    "role": "primary"
+   },
+   "j1": {
+    "below_in_domain": [],
+    "cls": "jump",
+    "conclusive": true,
+    "count_mapping_registered": true,
+    "entangled": false,
+    "floors": {
+     "B1": {
+      "in_domain": true,
+      "product": 88.08140353252645,
+      "ratio_to_floor": 44.040701766263226,
+      "status": "not below",
+      "z": 17.843199674986867
+     },
+     "B2": {
+      "in_domain": false,
+      "product": null,
+      "q_independent": true,
+      "status": "unscored"
+     },
+     "B3": {
+      "in_domain": false,
+      "product": null,
+      "status": "unscored"
+     }
+    },
+    "role": "primary"
+   },
+   "j2": {
+    "below_in_domain": [],
+    "cls": "jump",
+    "conclusive": true,
+    "count_mapping_registered": true,
+    "entangled": false,
+    "floors": {
+     "B1": {
+      "in_domain": true,
+      "product": 5.89167416200815,
+      "ratio_to_floor": 2.945837081004075,
+      "status": "not below",
+      "z": 5.093021513830315
+     },
+     "B2": {
+      "in_domain": false,
+      "product": null,
+      "q_independent": true,
+      "status": "unscored"
+     },
+     "B3": {
+      "in_domain": false,
+      "product": null,
+      "status": "unscored"
+     }
+    },
+    "role": "primary"
+   },
+   "l1": {
+    "below_in_domain": [],
+    "cls": "laser",
+    "conclusive": false,
+    "count_mapping_registered": false,
+    "entangled": false,
+    "floors": {
+     "B1": {
+      "in_domain": false,
+      "product": 1.265605723923414e-11,
+      "ratio_to_floor": 6.32802861961707e-12,
+      "status": "below",
+      "z": -121.55652229077366
+     },
+     "B2": {
+      "in_domain": true,
+      "product": 9.647705484716038,
+      "q_independent": true,
+      "ratio_to_floor": 19.295410969432076,
+      "status": "not below",
+      "z": 11.392534526506013
+     },
+     "B3": {
+      "in_domain": false,
+      "product": null,
+      "status": "unscored"
+     }
+    },
+    "role": "primary"
+   },
+   "r1": {
+    "below_in_domain": [],
+    "cls": "resonator",
+    "conclusive": false,
+    "count_mapping_registered": false,
+    "entangled": false,
+    "floors": {
+     "B1": {
+      "in_domain": false,
+      "product": 2.9640683093205764e-12,
+      "ratio_to_floor": 1.4820341546602882e-12,
+      "status": "below",
+      "z": -128.39930388488696
+     },
+     "B2": {
+      "in_domain": true,
+      "product": 2.746593006102105,
+      "q_independent": true,
+      "ratio_to_floor": 5.49318601220421,
+      "status": "not below",
+      "z": 6.556806955249206
+     },
+     "B3": {
+      "in_domain": false,
+      "product": null,
+      "status": "unscored"
+     }
+    },
+    "role": "primary"
+   },
+   "r2": {
+    "below_in_domain": [],
+    "cls": "resonator",
+    "conclusive": false,
+    "count_mapping_registered": false,
+    "entangled": false,
+    "floors": {
+     "B1": {
+      "in_domain": false,
+      "product": 2.746245662898271e-11,
+      "ratio_to_floor": 1.3731228314491355e-11,
+      "status": "below",
+      "z": -117.90462724781419
+     },
+     "B2": {
+      "in_domain": true,
+      "product": 47.229434184967396,
+      "q_independent": true,
+      "ratio_to_floor": 94.45886836993479,
+      "status": "not below",
+      "z": 17.50589326259559
+     },
+     "B3": {
+      "in_domain": false,
+      "product": null,
+      "status": "unscored"
+     }
+    },
+    "role": "primary"
+   }
+  },
+  "separation_B1_from_B2": [],
+  "separation_B1_from_B2_with_inconclusive_comparator": [],
+  "separation_B2_from_B3": [],
+  "verdict": "UNRESOLVED-INCOMPLETE: 2 conclusive primary rows in 1 classes"
+ },
+ "world": "no count mapping registered for the coherent rows"
+}

@@ -1,0 +1,188 @@
+{
+ "rows": [
+  {
+   "M": 998430426860.035,
+   "M_kind": "exact",
+   "S": 1158236922758.856,
+   "S_kind": "exact",
+   "class": "resonator",
+   "count_mapping_registered": true,
+   "entangled": false,
+   "id": "r1",
+   "observable": "phase",
+   "process": "inertial",
+   "q": 1048491.8075693508,
+   "q_independent": true,
+   "q_kind": "exact",
+   "role": "primary",
+   "s_ln_M": 0.15,
+   "s_ln_S": 0.15,
+   "s_ln_q": 0.075,
+   "s_ln_u2": 0.15,
+   "sector": "x",
+   "u2": 2.651542870413439e-24
+  },
+  {
+   "M": 1060545793933.4766,
+   "M_kind": "exact",
+   "S": 1237180609489.809,
+   "S_kind": "exact",
+   "class": "resonator",
+   "count_mapping_registered": true,
+   "entangled": false,
+   "id": "r2",
+   "observable": "phase",
+   "process": "inertial",
+   "q": 933804.2781743607,
+   "q_independent": true,
+   "q_kind": "exact",
+   "role": "primary",
+   "s_ln_M": 0.15,
+   "s_ln_S": 0.15,
+   "s_ln_q": 0.075,
+   "s_ln_u2": 0.15,
+   "sector": "x",
+   "u2": 2.528117001268468e-23
+  },
+  {
+   "M": 996650413464.826,
+   "M_kind": "exact",
+   "S": 917347083833.8821,
+   "S_kind": "exact",
+   "class": "laser",
+   "count_mapping_registered": true,
+   "entangled": false,
+   "id": "l1",
+   "observable": "phase",
+   "process": "inertial",
+   "q": 1118083.116925649,
+   "q_independent": true,
+   "q_kind": "exact",
+   "role": "primary",
+   "s_ln_M": 0.15,
+   "s_ln_S": 0.15,
+   "s_ln_q": 0.075,
+   "s_ln_u2": 0.15,
+   "sector": "x",
+   "u2": 9.466345449180509e-24
+  }
+ ],
+ "score": {
+  "apart": {},
+  "classes": [
+   "laser",
+   "resonator"
+  ],
+  "conclusive": [
+   "r1",
+   "r2",
+   "l1"
+  ],
+  "fails": [],
+  "limit": 3.291,
+  "not_conclusive": [],
+  "primary_registered": 3,
+  "registered": 3,
+  "rows": {
+   "l1": {
+    "below_in_domain": [],
+    "cls": "laser",
+    "conclusive": true,
+    "count_mapping_registered": true,
+    "entangled": false,
+    "floors": {
+     "B1": {
+      "in_domain": false,
+      "product": 8.68392439236988e-12,
+      "ratio_to_floor": 4.34196219618494e-12,
+      "status": "below",
+      "z": -123.33212581722927
+     },
+     "B2": {
+      "in_domain": true,
+      "product": 11.794332837243706,
+      "q_independent": true,
+      "ratio_to_floor": 23.588665674487412,
+      "status": "not below",
+      "z": 12.165795271222331
+     },
+     "B3": {
+      "in_domain": false,
+      "product": null,
+      "status": "unscored"
+     }
+    },
+    "role": "primary"
+   },
+   "r1": {
+    "below_in_domain": [],
+    "cls": "resonator",
+    "conclusive": true,
+    "count_mapping_registered": true,
+    "entangled": false,
+    "floors": {
+     "B1": {
+      "in_domain": false,
+      "product": 3.0711148547908457e-12,
+      "ratio_to_floor": 1.5355574273954229e-12,
+      "status": "below",
+      "z": -128.23205952138983
+     },
+     "B2": {
+      "in_domain": true,
+      "product": 2.910358866267246,
+      "q_independent": true,
+      "ratio_to_floor": 5.820717732534492,
+      "status": "not below",
+      "z": 6.779722504612966
+     },
+     "B3": {
+      "in_domain": false,
+      "product": null,
+      "status": "unscored"
+     }
+    },
+    "role": "primary"
+   },
+   "r2": {
+    "below_in_domain": [],
+    "cls": "resonator",
+    "conclusive": true,
+    "count_mapping_registered": true,
+    "entangled": false,
+    "floors": {
+     "B1": {
+      "in_domain": false,
+      "product": 3.1277373324908715e-11,
+      "ratio_to_floor": 1.5638686662454358e-11,
+      "status": "below",
+      "z": -117.29144743681005
+     },
+     "B2": {
+      "in_domain": true,
+      "product": 23.379666600777323,
+      "q_independent": true,
+      "ratio_to_floor": 46.75933320155465,
+      "status": "not below",
+      "z": 14.799465310839663
+     },
+     "B3": {
+      "in_domain": false,
+      "product": null,
+      "status": "unscored"
+     }
+    },
+    "role": "primary"
+   }
+  },
+  "separation_B1_from_B2": [
+   "r1",
+   "r2",
+   "l1"
+  ],
+  "separation_B1_from_B2_with_inconclusive_comparator": [],
+  "separation_B2_from_B3": [],
+  "verdict": "UNRESOLVED-INCOMPLETE: 3 conclusive primary rows in 2 classes"
+ },
+ "world": "only two classes"
+}
