@@ -1,4 +1,4 @@
-# T619 · result
+# T620 · result
 
 The result page of this study is kept with its source and data: [campaign/agent-b/probes/PROBE-0031/result.md](../../campaign/agent-b/probes/PROBE-0031/result.md).
 

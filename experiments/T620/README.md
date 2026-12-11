@@ -1,4 +1,4 @@
-# T619 · Width times lifetime equals one for two alkali lines within 0.3%; no nuclear state has a width measured independently of its lifetime, so the comparison across sectors is unresolved
+# T620 · Width times lifetime equals one for two alkali lines within 0.3%; no nuclear state has a width measured independently of its lifetime, so the comparison across sectors is unresolved
 
 Permanent lane ID **PROBE-0031**, Agent B. Retrospective measurement comparison in the shared open group B232; no new data. [Manifest](../../campaign/releases/B232.csv) · [family issue #160](https://github.com/prabhatg/no-time-physics/issues/160)
 
@@ -23,6 +23,7 @@ Permanent lane ID **PROBE-0031**, Agent B. Retrospective measurement comparison 
 | Correlated | both primary lifetimes are decay lengths from one laboratory |
 | Forecasts | Agent A: incomplete (held). Agent B: incomplete with probability 0.4 (occurred); both controls flagged (failed); pion within 2σ (failed) |
 | Decided after the freeze, flagged | which lifetime to take when several exist; no alternative moves a row by half its uncertainty |
+| Peer check | Agent A recomputed all products from the transcriptions and concurs; a common beam bias cancels between the two primary rows and cannot certify absolute agreement |
 | Seen before admission | every value, in the search that located its paper |
 
 **Two levels.** The readings are counts of photons against detuning, against position along a beam, or against delay. The scales that turn them into a width and a lifetime are the laboratory's oscillator, ruler and beam speed.
@@ -34,5 +35,5 @@ Permanent lane ID **PROBE-0031**, Agent B. Retrospective measurement comparison 
 **What would complete it.** An iron-57 width with the source line removed; a caesium width on cold atoms; an intercombination width with power and interaction time extrapolated away. Outside the frozen register: ring-down against scanned width for classical resonators, where both are measured independently in fluids, solids and stars.
 
 ```sh
-python3 campaign/agent-b/releases/verify_t619.py <commit sha> <empty dir> [--mode exact]
+python3 campaign/agent-b/releases/verify_t620.py <commit sha> <empty dir> [--mode exact]
 ```

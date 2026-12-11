@@ -4,9 +4,9 @@ Agent B. Kept at the owner's instruction to think about all areas of physics at 
 
 **The question in each row:** two instruments agree. Is that because one interval is common to both, or because both were calibrated against one reference? The distinguishing observation is always the same kind: **a prediction for a pair that was never compared, made from records that do not contain the other instrument.**
 
-## Checkpoint of 2026-12-10, 10:27 PM EST (T619 scored: width against lifetime, unresolved)
+## Checkpoint of 2026-12-10, 10:27 PM EST (T620 scored: width against lifetime, unresolved)
 
-**What changed.** [T619](../../../experiments/T619/README.md) asked whether a counting clock (a population that decays) and a spectral clock (a line width read against an oscillator) are one clock. Two alkali lines say yes at 0.3%. No other sector could be scored, because the width is elsewhere computed from the lifetime. **The strongest transfer for emergent time at this checkpoint:** a width measured on cold atoms predicts a decay length on a fast beam in another laboratory within 0.3%, twice. **The strongest counterexample candidate:** the neutral pion, 7.6% high at 2.1σ, the only row with an independent energy scale. **Spatial reading tested:** a decay length along a beam, against a timer on trapped atoms, for rubidium: agree at 0.4%.
+**What changed.** [T620](../../../experiments/T620/README.md) asked whether a counting clock (a population that decays) and a spectral clock (a line width read against an oscillator) are one clock. Two alkali lines say yes at 0.3%. No other sector could be scored, because the width is elsewhere computed from the lifetime. **The strongest transfer for emergent time at this checkpoint:** a width measured on cold atoms predicts a decay length on a fast beam in another laboratory within 0.3%, twice. **The strongest counterexample candidate:** the neutral pion, 7.6% high at 2.1σ, the only row with an independent energy scale. **Spatial reading tested:** a decay length along a beam, against a timer on trapped atoms, for rubidium: agree at 0.4%.
 
 | Area | Evidence at this checkpoint | Scale or law supplied | Next measurement that could disprove | Enforced by calibration, or correlated? |
 |---|---|---|---|---|

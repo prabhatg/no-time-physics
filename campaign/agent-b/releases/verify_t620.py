@@ -1,6 +1,6 @@
-"""Agent B · verify a pushed revision of T619 (PROBE-0031, B232) in a fresh partial clone.
+"""Agent B · verify a pushed revision of T620 (PROBE-0031, B232) in a fresh partial clone.
 
-Usage: python3 verify_t619.py <commit sha> <empty checkout dir> [--mode exact] > replay.json
+Usage: python3 verify_t620.py <commit sha> <empty checkout dir> [--mode exact] > replay.json
 
 Fetches the single commit from GitHub with a blob filter and checks out Agent B's lane, the shared manifests and the
 canonical folders named in the B226 to B232 lane checksum lists.  Standard library only.  Checks:
@@ -22,7 +22,7 @@ sha, checkout = sys.argv[1], pathlib.Path(sys.argv[2]).resolve()
 exact = "--mode" in sys.argv and sys.argv[sys.argv.index("--mode") + 1] == "exact"
 checkout.mkdir(parents=True, exist_ok=False)
 os.environ.update(OPENBLAS_NUM_THREADS="1", PYTHONDONTWRITEBYTECODE="1")
-PY, LANE, CID, BATCH = sys.executable, "PROBE-0031", "T619", "B232"
+PY, LANE, CID, BATCH = sys.executable, "PROBE-0031", "T620", "B232"
 BASE = "campaign/agent-b/probes/" + LANE
 FREEZE, STAGE1, READINGS, SCORED = ("5b3bd8cc59c8715bbbb44d4a93449a331eb106ab", "3d9df57aa8df75d4faf257ef441e578a4961c3ff",
                                     "c4a352537909c87dfc78f19f2205b301832b7136", "7c2f7c493ae80c0c1443dd6085dcf48fe917fe36")
@@ -78,7 +78,7 @@ run(["git", "sparse-checkout", "add"] + canonical, checkout)
 c["release_checksums"] = all(digest(checkout / name.strip()) == h for h, name in lines)
 c["release_checksum_files"] = len(lines)
 c["new_files_are_listed"] = all(any(name.strip() == n for _, name in lines) for n in ("campaign/agent-b/archives/%s.zip" % LANE, "experiments/%s/README.md" % CID,
-                                                                                         "experiments/%s/result.md" % CID, "campaign/agent-b/releases/verify_t619.py"))
+                                                                                         "experiments/%s/result.md" % CID, "campaign/agent-b/releases/verify_t620.py"))
 rows = []
 for g in GROUPS:
     rows += list(csv.DictReader(open(checkout / ("campaign/releases/%s.csv" % g))))
