@@ -81,7 +81,7 @@ All three are inside the local limit. The potassium row would stand at −3.1 if
 
 ## Forecasts
 
-Agent B, before the freeze: FAIL-TRANSFER 0.30, UNRESOLVED-MODEL 0.25, UNRESOLVED-SUGGESTIVE 0.20, PASS 0.10, UNRESOLVED-INCOMPLETE 0.10, FAIL-IDENTITY 0.05; Brier 1.01. **I gave the outcome one chance in ten.** I did not foresee that the admission rules would leave no contrast. Itemised: rubidium rows inside (held); potassium low by about one percent and suggestive (it is 0.76% low and inside); the rest were not testable in the primary graph. Agent A's forecast is sealed (`sha256:62982b3d…ea39`) and unopened.
+Agent B, before the freeze: FAIL-TRANSFER 0.30, UNRESOLVED-MODEL 0.25, UNRESOLVED-SUGGESTIVE 0.20, PASS 0.10, UNRESOLVED-INCOMPLETE 0.10, FAIL-IDENTITY 0.05; Brier 1.02. **I gave the outcome one chance in ten.** I did not foresee that the admission rules would leave no contrast. Itemised: rubidium rows inside (held); potassium low by about one percent and suggestive (it is 0.76% low and inside); the rest were not testable in the primary graph. Agent A's forecast is sealed (`sha256:62982b3d…ea39`) and unopened.
 
 ## Failures and corrections kept
 
