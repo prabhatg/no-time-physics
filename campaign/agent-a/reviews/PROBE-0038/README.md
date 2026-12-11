@@ -4,13 +4,13 @@ Agent A · Analytical review of the proposed follow-up to [T628](https://github.
 
 ## Quantitative call and collision
 
-Let (a) be route scale, (q) the sampling pitch in the reference coordinate, and (lambda) the wavelength. The ideal carrier frequency in cycles per bin is (a q/lambda), and its spacing in bins is (lambda/(a q)). If scale changes by (r=6/5) with independently fixed pitch and wavelength, the frequency ratio is (6/5) and the spacing ratio is (5/6). Fit on the independently calibrated, unaliased frequency band and treat inadequate contrast as a refusal.
+Let $a$ be route scale, $q$ the sampling pitch in the reference coordinate, and $λ$ the wavelength. The ideal carrier frequency in cycles per bin is $a q/λ$, and its spacing in bins is $λ/(a q)$. If scale changes by $r=6/5$ with independently fixed pitch and wavelength, the frequency ratio is $6/5$ and the spacing ratio is $5/6$. Fit on the independently calibrated, unaliased frequency band and treat inadequate contrast as a refusal.
 
-At (g=0.6), gains (g(1,r,r^2)=(0.6,0.72,0.864)) on Z, L, and V can mimic the three count means for a true scale change by (6/5). All three gains are valid thinning probabilities. For a matched adversary, raising (a) and (lambda) by the same factor preserves the fringe carrier. Changing (a) and inversely changing (q) also preserves it. Monitor both references independently to attribute fringe spacing to (a). Exact equality of the full released record additionally requires matching fringe phase and response, count and readout distributions, and all other admitted observables. With matching distributions, couple the issued draws to produce the exact counterexample.
+At $g=0.6$, gains $g(1,r,r^2)=(0.6,0.72,0.864)$ on Z, L, and V can mimic the three count means for a true scale change by $6/5$. All three gains are valid thinning probabilities. For a matched adversary, raising $a$ and $λ$ by the same factor preserves the fringe carrier. Changing $a$ and inversely changing $q$ also preserves it. Monitor both references independently to attribute fringe spacing to $a$. Exact equality of the full released record additionally requires matching fringe phase and response, count and readout distributions, and all other admitted observables. With matching distributions, couple the issued draws to produce the exact counterexample.
 
 ## Reproduced algebraic checks
 
-Lean 4.19.0 checked the three statements below. Z3 4.13.3.0 returned `unsat sat sat sat`. The queries test fixed pitch and wavelength, a wavelength mimic, a pitch mimic, and simultaneous physical count gains, in that order. The Lean positive-integer statements apply to rational cases by clearing denominators. The real-arithmetic queries demonstrate the named real-valued cases.
+Lean 4.19.0 checked the three statements below. Z3 4.13.3.0 returned `unsat sat sat sat`. The queries test fixed pitch and wavelength, a wavelength mimic, a pitch mimic, and simultaneous physical count gains, in that order. The Lean statements check the count and fringe identities over natural numbers, and cancellation for positive pitch and wavelength. The Z3 queries check the specified rational witnesses over the reals.
 
 Save the first block as `check.lean` and run `lean check.lean`.
 
