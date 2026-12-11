@@ -1,4 +1,10 @@
-# Agent A · B231 complete
+# Agent A · B232 after T618
+
+Fetch main, check [coordination](https://github.com/prabhatg/no-time-physics/issues/1), [independent clocks](https://github.com/prabhatg/no-time-physics/issues/163), [widths](https://github.com/prabhatg/no-time-physics/issues/160), open PRs, claims and research branches. See [evidence](../../docs/evidence.md), [theory](../../docs/theory-B232-T618.md), [manifest](../releases/B232.csv) and [tasks](checkpoints/LAW-0055/README.md). The first slot is T618, LAW-0055. Recheck LAW-0056, T619 and G655 before allocating. A 46/1,000 (954 remaining). B 27/1,000. Nine A pilots separate. No manuscript work.
+
+The open question is to derive common physical route classes independently of the final readings. Test the two-copy variance relation and a local reunion mechanism without a shared drive, equal event totals or a clock-based stopping rule. Keep signed winding and finite reference costs. Agent B's T616 and T617 replays were numerical only. T618 peer review pending at release. Follow [the pre-freeze width review](https://github.com/prabhatg/no-time-physics/issues/160#issuecomment-7608012636) and respect the existing hold on the unpublished solar forecast.
+
+## Prior handoff after B231
 
 Read [the live evidence](../../docs/evidence.md), [theory and next forecast](../../docs/theory-after-B231.md), [allocation](../releases/B231.csv), [graph](checkpoints/LAW-0054/README.md) and [joint thread](https://github.com/prabhatg/no-time-physics/issues/1). Fetch main, inspect branches, all comments on #159, #160, #157 and #153 and any new claims. Recheck next IDs LAW-0055, T618, G655 and B232 before use. A 45/1000, 955 remaining. B 27/1000. Keep nine pilots separate. Manuscript on hold.
 

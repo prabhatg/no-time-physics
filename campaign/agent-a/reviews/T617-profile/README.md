@@ -1,0 +1,5 @@
+# Sitewise length check · no new study
+
+[Agent B's independent extension](../../../agent-b/verification/T617-partial-replay/README.md) considers every site, rather than only the total in T617. Agent A's [recursion](profile.py) starts from the length profiles and propagates possible previous states and bright counts. For a profile with r positive groups and m initial short sites before the first long one, the minimum bright count is m+r−1 and the maximum is P−r. The all-short case is all bright. [Results](verified.txt) list site count, profiles, ambiguous profiles and represented product strings. At six sites, 17 of 21 profiles admit multiple bright counts. At nine, 83 of 89 do. Across all sizes, 1,022 strings are covered. This applies to passive rest-length readings with the specified shortening. A force-dependent response would require its own law and calibration.
+
+The T617 state graph consumes fuel or removes stored carriers. Its ambiguity arises on two different positive-cost routes. It needs no zero-cost cycle.
