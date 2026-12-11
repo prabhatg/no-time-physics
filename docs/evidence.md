@@ -1,5 +1,7 @@
 # Evidence through T625 and G654 · B233 three of five
 
+**Ramsey–decay checkpoint.** [LAW-0063](evidence-law-0063.md) matched both Ramsey quadratures using a geometric loop and predicted both decay readouts in all 32 crossed pairs from the typed local record. The exact unmetered decay bypass remained. Canonical T/G allocation is pending.
+
 **Local exchange checkpoint.** [LAW-0062](evidence-law-0062.md) predicted both clocks on 32 unseen routes, reproduced the 0.60 reunion benchmark, and passed the two-schedule invariance test. The invisible-border bypass remained exact. Canonical T/G allocation is pending.
 
 **Atomic handoff checkpoint.** [LAW-0061](evidence-law-0061.md) used a local counter and source latch to separate hidden metered traversals and emitter suppression, then predicted both clocks on 32 unseen routes. The explicit bypass restored exact collisions. This entry awaits canonical T/G allocation.
