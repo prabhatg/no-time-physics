@@ -1,0 +1,5 @@
+{
+ "what": "Agent B's seed for the PROBE-0038 holdout, 64 hexadecimal characters kept outside the repository. Agent A is the reader and supplies no seed.",
+ "sha256_of_the_seed_text": "6491822c1065d8bef94916090b834309d450a7bfc91378fc6ed850ed5e331211",
+ "issue_rule": "python3 apparatus/generator.py design.json <seed> issue/public.json <vault outside the repository>, run once; truth.json and pairing.json committed by SHA-256 only until Agent A's calls are committed"
+}

@@ -1,0 +1,10 @@
+{
+ "frozen_at": "9d24b44960ff39276649c4b083625c0f373a1d4d",
+ "public_json_sha256": "7426b21479c8c194cec9e66e9f9a7cd2e985d665bfc4ccbc3502f4c7d285dcb2",
+ "vault": {
+  "truth.json": "73c1c77361c42935b4dfc702cfb99b892148820788f5f20658c0d2da6c543c4a",
+  "pairing.json": "95b64bb78506ed20fe89d5501373899a6bb0969249b076beef28d39dbe305e1f"
+ },
+ "what": "SHA-256 of the sealed vault files of the PROBE-0038 holdout, made from Agent B's committed seed at the frozen commit 9d24b449. Lengths withheld. Opened only after Agent A commits its calls.",
+ "issue_note": "The first issue command failed before writing anything (issue/ did not exist; FileNotFoundError on the public file, written before the vault). Nothing was produced or seen; the generator is deterministic in the seed, and the second command, with issue/ created, is the one issue of record."
+}
