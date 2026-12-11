@@ -1,0 +1,41 @@
+{
+ "what": "Planning inputs for PROBE-0034. Not measurements. Each input names its source in sources.md; the per-object Rb-Sr precision is the decisive and least certain input, so three cases are carried.",
+ "per_object_rb_sr_relative_sigma_cases": {
+  "best_in_situ_high_Rb_mica": 0.0005,
+  "rock_to_rock_scatter_of_a_published_age_comparison": 0.0015,
+  "a_published_pegmatite_lepidolite_isochron": 0.0042
+ },
+ "per_object_rb_sr_relative_sigma_note": "1 sigma, relative, of ln(1+Sr*/Rb). Case 1: half of the 0.1% (taken as 2 sigma) claimed for in-situ Rb-Sr in minerals above 5,000 ug/g Rb. Case 2: half of the +-0.3% quoted for an unweighted mean of three rocks over about 2.5 Gyr, read as the rock-to-rock scatter a single object must at least match. Case 3: half of 504.7 +- 4.2 Ma (0.83%, taken as 2 sigma) for a pegmatite lepidolite.",
+ "per_object_u_pb_relative_sigma": 0.00025,
+ "per_object_u_pb_note": "1 sigma, relative, of ln(1+Pb*/U) for a CA-ID-TIMS weighted mean: half of the better-than-0.1% (2 sigma) stated for 206Pb/238U dates with EARTHTIME solutions. Single-crystal precision of 0.02% is reported for high-Pb zircons, so this is conservative.",
+ "same_age_pair_Gyr": 1.1,
+ "zircon_residence_kyr_cases": [
+  0,
+  13,
+  100
+ ],
+ "zircon_residence_note": "13 kyr: pre-eruptive residence reported for one rhyolite's zircons. 100 kyr: a planning upper case for protracted zircon growth in a magma body; to be bounded per object.",
+ "lab_ratio": {
+  "lambda87_per_yr": 1.3972e-11,
+  "lambda87_rel_sigma_1s": 0.0016,
+  "lambda238_per_yr": 1.55125e-10,
+  "lambda238_rel_sigma_1s": 0.00055,
+  "note": "Only for the secondary identity readout. lambda87 from the IUPAC-IUGS recommended half-life 49.61 +- 0.16 Gyr (taken as 1 sigma, 0.32%; the 1-sigma figure in the line is a planning choice to be checked before the freeze). lambda238 from Jaffey et al. (1971), +-0.11% at 2 sigma."
+ },
+ "z99": 2.5758293035489004,
+ "object_sets_Gyr": {
+  "with_a_young_volcanic_object": [
+   0.03,
+   0.3,
+   1.1,
+   2.5
+  ],
+  "without_it": [
+   0.3,
+   0.7,
+   1.1,
+   2.5
+  ]
+ },
+ "object_sets_note": "Planning ages only; candidate objects are chosen after Agent A's review. The second set drops the youngest object, whose residence bias is largest."
+}

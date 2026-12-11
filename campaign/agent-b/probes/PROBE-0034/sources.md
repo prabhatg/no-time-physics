@@ -1,0 +1,16 @@
+# PROBE-0034 · sources of the planning inputs
+
+Read through search-result summaries on 2026-12-11 between 13:03 and 13:50 UTC; no full text was fetched. A source marked restricted was not requested. Every number in `settings.json` traces to a line below or is marked as a planning choice. **Before the freeze every input is to be checked against the full source**, or replaced by a reference the reviewer prefers.
+
+| Input | Source | What was taken |
+|---|---|---|
+| Rb–Sr precision, case 1 | T. Zack, "High-precision in-situ Rb-Sr dating", EGU General Assembly 2018, abstract EGU2018-4121 | in-situ Rb–Sr precision of 0.1% or better in minerals with more than 5,000 µg/g Rb (read as 2σ) |
+| Rb–Sr precision, case 2 | O. Nebel, E. E. Scherer, K. Mezger, Earth Planet. Sci. Lett. 301 (2011) 1–8, doi:10.1016/j.epsl.2010.11.004 (full text restricted to 2037; abstract only) | λ87Rb from Rb–Sr mineral ages against U–Pb emplacement ages in three rapidly cooled igneous rocks spanning about 2.5 Gyr; unweighted mean ±0.3%, read here as the rock-to-rock scatter one object must at least match |
+| Rb–Sr precision, case 3 | M. O. Naumenko-Dèzes, T. F. Nägler, K. Mezger, I. M. Villa, Geochim. Cosmochim. Acta 220 (2018) 235–247, doi:10.1016/j.gca.2017.09.041 (accepted manuscript) | Rubikon pegmatite lepidolite, Rb–Sr 504.7 ± 4.2 Ma |
+| Closure of Rb–Sr | O. Nebel, K. Mezger, Great Dyke Rb–Sr chronology (abstract); Geochronology 8, 313 (2026), biotite inclusions in a contact aureole | Rb–Sr closes below about 400 °C in most minerals; there is no universal biotite closure temperature. Closure must be argued per object |
+| U–Pb precision | University of Geneva PaleoC4 project page on Triassic ash-bed zircon; EGU2016-15635 (ID-TIMS with 10¹³ Ω resistors) | better than 0.1% for a ²⁰⁶Pb/²³⁸U date with EARTHTIME solutions; single-crystal dates to about 0.02% for high-Pb zircons |
+| Tracers and interlaboratory bias | D. J. Condon et al., Geochim. Cosmochim. Acta 164 (2015) 464–480 (EARTHTIME tracer calibration I); N. M. McLean et al. (calibration II); D. Szymanowski et al., Geochronology 7, 409 (2025) | common tracer and standard solutions traceable to SI; tracer contribution below 300 ppm; interlaboratory reproducibility tested with a pre-spiked zircon solution, aiming at 0.01% |
+| Zircon residence | Alder Creek sanidine intercalibration (eScholarship qt1413n3wc, 2016); EGU2014-1752 | about 13 kyr of pre-eruptive residence in one rhyolite's zircons; protracted zircon growth produces excess dispersion of dates in ash beds |
+| Laboratory λ87Rb (identity only) | I. M. Villa et al., IUPAC-IUGS Task Group "Isotopes in Geosciences", Geochim. Cosmochim. Acta 2015 (accepted manuscript) | recommended half-life 49.61 ± 0.16 Gyr; λ87 = 1.3972 × 10⁻¹¹ per year |
+| Laboratory λ238U (identity only) | Condon et al. 2015, citing the uranium decay constants | ±0.11% (²³⁸U) at 2σ; λ238 = 1.55125 × 10⁻¹⁰ per year (Jaffey et al. 1971) |
+| Earlier calibrations that average the transfer test away | J. N. Carter et al., Geochim. Cosmochim. Acta (2025), doi:10.1016/j.gca.2025.03.024 | Bayesian ⁴⁰K calibration from ⁴⁰Ar/³⁹Ar and U–Pb pairs between 1.9 ka and 2000 Ma, with age-offset parameters per sample |

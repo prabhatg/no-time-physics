@@ -1,0 +1,184 @@
+{
+ "identity_readout": {
+  "lab_ratio": 0.0900692989524577,
+  "lab_ratio_rel_sigma": 0.001691892431568863,
+  "note": "identity compares each rho with the laboratory ratio; it is limited by the laboratory half-lives, not by the objects"
+ },
+ "note": "planning values, not measurements",
+ "object_sets": {
+  "with_a_young_volcanic_object": {
+   "cases": {
+    "a_published_pegmatite_lepidolite_isochron": {
+     "kappa_bound_99_per_Gyr": 0.011284188178540334,
+     "oldest_minus_youngest_contrast_sigma": 0.005950210080324895,
+     "per_object_sigma": 0.004207433897282285,
+     "residence": {
+      "0": {
+       "apparent_kappa_per_Gyr": 0.0,
+       "bias_of_youngest_object": -0.0,
+       "in_sigma": 0.0
+      },
+      "100": {
+       "apparent_kappa_per_Gyr": 0.001805643142996704,
+       "bias_of_youngest_object": -0.003333333333333333,
+       "in_sigma": 0.41217218694811597
+      },
+      "13": {
+       "apparent_kappa_per_Gyr": 0.00023473360858957147,
+       "bias_of_youngest_object": -0.0004333333333333333,
+       "in_sigma": 0.05358238430325507
+      }
+     },
+     "same_age_pair_contrast_limit_99": 0.015326725487172921,
+     "sigma_kappa_per_Gyr": 0.004380798123149433
+    },
+    "best_in_situ_high_Rb_mica": {
+     "kappa_bound_99_per_Gyr": 0.0014992637112144532,
+     "oldest_minus_youngest_contrast_sigma": 0.0007905694150420948,
+     "per_object_sigma": 0.0005590169943749474,
+     "residence": {
+      "0": {
+       "apparent_kappa_per_Gyr": 0.0,
+       "bias_of_youngest_object": -0.0,
+       "in_sigma": 0.0
+      },
+      "100": {
+       "apparent_kappa_per_Gyr": 0.0018056431429967037,
+       "bias_of_youngest_object": -0.003333333333333333,
+       "in_sigma": 3.1022084271722683
+      },
+      "13": {
+       "apparent_kappa_per_Gyr": 0.0002347336085895715,
+       "bias_of_youngest_object": -0.0004333333333333333,
+       "in_sigma": 0.4032870955323949
+      }
+     },
+     "same_age_pair_contrast_limit_99": 0.0020363718657549408,
+     "sigma_kappa_per_Gyr": 0.0005820508793609936
+    },
+    "rock_to_rock_scatter_of_a_published_age_comparison": {
+     "kappa_bound_99_per_Gyr": 0.004078438230580129,
+     "oldest_minus_youngest_contrast_sigma": 0.0021505813167606567,
+     "per_object_sigma": 0.001520690632574555,
+     "residence": {
+      "0": {
+       "apparent_kappa_per_Gyr": 0.0,
+       "bias_of_youngest_object": -0.0,
+       "in_sigma": 0.0
+      },
+      "100": {
+       "apparent_kappa_per_Gyr": 0.0018056431429967037,
+       "bias_of_youngest_object": -0.003333333333333333,
+       "in_sigma": 1.1403944982198422
+      },
+      "13": {
+       "apparent_kappa_per_Gyr": 0.0002347336085895715,
+       "bias_of_youngest_object": -0.0004333333333333333,
+       "in_sigma": 0.1482512847685795
+      }
+     },
+     "same_age_pair_contrast_limit_99": 0.00553953037537688,
+     "sigma_kappa_per_Gyr": 0.0015833495740424177
+    }
+   },
+   "objects_Gyr": [
+    0.03,
+    0.3,
+    1.1,
+    2.5
+   ],
+   "objects_for_a_bound_of_0p001_per_Gyr": {
+    "a_published_pegmatite_lepidolite_isochron": 510,
+    "best_in_situ_high_Rb_mica": 9,
+    "rock_to_rock_scatter_of_a_published_age_comparison": 67
+   }
+  },
+  "without_it": {
+   "cases": {
+    "a_published_pegmatite_lepidolite_isochron": {
+     "kappa_bound_99_per_Gyr": 0.013070675413004237,
+     "oldest_minus_youngest_contrast_sigma": 0.005950210080324895,
+     "per_object_sigma": 0.004207433897282285,
+     "residence": {
+      "0": {
+       "apparent_kappa_per_Gyr": 0.0,
+       "bias_of_youngest_object": -0.0,
+       "in_sigma": 0.0
+      },
+      "100": {
+       "apparent_kappa_per_Gyr": 0.00021684691066509252,
+       "bias_of_youngest_object": -0.0003333333333333333,
+       "in_sigma": 0.042733876347313654
+      },
+      "13": {
+       "apparent_kappa_per_Gyr": 2.8190098386462022e-05,
+       "bias_of_youngest_object": -4.3333333333333334e-05,
+       "in_sigma": 0.005555403925150773
+      }
+     },
+     "same_age_pair_contrast_limit_99": 0.015326725487172921,
+     "sigma_kappa_per_Gyr": 0.005074356206366568
+    },
+    "best_in_situ_high_Rb_mica": {
+     "kappa_bound_99_per_Gyr": 0.0017366237621814573,
+     "oldest_minus_youngest_contrast_sigma": 0.0007905694150420948,
+     "per_object_sigma": 0.0005590169943749474,
+     "residence": {
+      "0": {
+       "apparent_kappa_per_Gyr": 0.0,
+       "bias_of_youngest_object": -0.0,
+       "in_sigma": 0.0
+      },
+      "100": {
+       "apparent_kappa_per_Gyr": 0.0002168469106650925,
+       "bias_of_youngest_object": -0.0003333333333333333,
+       "in_sigma": 0.3216359461611655
+      },
+      "13": {
+       "apparent_kappa_per_Gyr": 2.819009838646203e-05,
+       "bias_of_youngest_object": -4.3333333333333334e-05,
+       "in_sigma": 0.04181267300095152
+      }
+     },
+     "same_age_pair_contrast_limit_99": 0.0020363718657549408,
+     "sigma_kappa_per_Gyr": 0.0006741998624632421
+    },
+    "rock_to_rock_scatter_of_a_published_age_comparison": {
+     "kappa_bound_99_per_Gyr": 0.004724127377216057,
+     "oldest_minus_youngest_contrast_sigma": 0.0021505813167606567,
+     "per_object_sigma": 0.001520690632574555,
+     "residence": {
+      "0": {
+       "apparent_kappa_per_Gyr": 0.0,
+       "bias_of_youngest_object": -0.0,
+       "in_sigma": 0.0
+      },
+      "100": {
+       "apparent_kappa_per_Gyr": 0.00021684691066509244,
+       "bias_of_youngest_object": -0.0003333333333333333,
+       "in_sigma": 0.11823572530433275
+      },
+      "13": {
+       "apparent_kappa_per_Gyr": 2.8190098386462026e-05,
+       "bias_of_youngest_object": -4.3333333333333334e-05,
+       "in_sigma": 0.015370644289563262
+      }
+     },
+     "same_age_pair_contrast_limit_99": 0.00553953037537688,
+     "sigma_kappa_per_Gyr": 0.001834021909257456
+    }
+   },
+   "objects_Gyr": [
+    0.3,
+    0.7,
+    1.1,
+    2.5
+   ],
+   "objects_for_a_bound_of_0p001_per_Gyr": {
+    "a_published_pegmatite_lepidolite_isochron": 684,
+    "best_in_situ_high_Rb_mica": 13,
+    "rock_to_rock_scatter_of_a_published_age_comparison": 90
+   }
+  }
+ }
+}
