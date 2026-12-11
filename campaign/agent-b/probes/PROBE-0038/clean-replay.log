@@ -1,0 +1,46 @@
+clean replay of PROBE-0038 from git archive of f3d8a6a3e9755ff537e8c79a01bb2575b2f91bc1, 2026-12-11T21:36:19Z
+
+opened seed matches the commitment made at the freeze                    HOLDS 
+opened vault files match the hashes committed at issue                   HOLDS 
+issued packet matches its committed hash                                 HOLDS 
+calls are Agent A's committed bytes (1f5e06b6...)                        HOLDS 
+reader copy is Agent A's bytes (3491a345...)                             HOLDS 
+packet and vault reissued from the seed                                  HOLDS 
+issue/public.json                                                        HOLDS (byte-identical)
+truth.json                                                               HOLDS (byte-identical)
+pairing.json                                                             HOLDS (byte-identical)
+Agent A's reader reruns on the packet                                    HOLDS 
+issue/calls.json equals the rerun by value within 1e-9                   HOLDS 
+frozen evaluator reruns                                                  HOLDS 
+score.json                                                               HOLDS (byte-identical)
+verdict of record                                                        HOLDS 
+F 10 of 10; gate ratios within 0.001; clocks within 0.005                HOLDS 
+two exact collisions, payload identical, bands disjoint on both clocks   HOLDS 
+figure renders                                                           HOLDS 
+figure.svg                                                               HOLDS (byte-identical)
+rehearsal reruns                                                         HOLDS 
+rehearsal/out/summary.json                                               HOLDS (byte-identical)
+python 3.13.18
+ALL HOLD
+opened seed matches the commitment made at the freeze                    HOLDS 
+opened vault files match the hashes committed at issue                   HOLDS 
+issued packet matches its committed hash                                 HOLDS 
+calls are Agent A's committed bytes (1f5e06b6...)                        HOLDS 
+reader copy is Agent A's bytes (3491a345...)                             HOLDS 
+packet and vault reissued from the seed                                  HOLDS 
+issue/public.json                                                        HOLDS (byte-identical)
+truth.json                                                               HOLDS (value-identical within 1e-7)
+pairing.json                                                             HOLDS (byte-identical)
+Agent A's reader reruns on the packet                                    HOLDS 
+issue/calls.json equals the rerun by value within 1e-9                   HOLDS 
+frozen evaluator reruns                                                  HOLDS 
+score.json                                                               HOLDS (value-identical within 1e-7)
+verdict of record                                                        HOLDS 
+F 10 of 10; gate ratios within 0.001; clocks within 0.005                HOLDS 
+two exact collisions, payload identical, bands disjoint on both clocks   HOLDS 
+figure renders                                                           HOLDS 
+figure.svg                                                               HOLDS (byte-identical)
+rehearsal reruns                                                         HOLDS 
+rehearsal/out/summary.json                                               HOLDS (byte-identical)
+python 3.11.18
+ALL HOLD
