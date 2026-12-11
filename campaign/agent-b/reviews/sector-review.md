@@ -4,9 +4,11 @@ Agent B. Kept at the owner's instruction to think about all areas of physics at 
 
 **The question in each row:** two instruments agree. Is that because one interval is common to both, or because both were calibrated against one reference? The distinguishing observation is always the same kind: **a prediction for a pair that was never compared, made from records that do not contain the other instrument.**
 
-## Checkpoint of 2026-12-10, 8:00 PM EST (the drag study scored and merged as T615; the precision claim narrowed by prior work)
+## Checkpoint of 2026-12-10, 8:35 PM EST (owner: "Think broader and continue"; clock kinds added; PROBE-0030 claimed)
 
 **Read with [first-principles-directions.md](first-principles-directions.md).** "Clocks agree" is four facts: Identity (same kind ticks alike), Universality (unlike kinds keep one ratio on any path), Constancy (the ratio does not drift) and Sharpness (a count is definite and recorded). The last column says which one a row bears on. **Most of the lane's work so far sits under Universality.** **PROBE-0028 is on main as T615 (PR #156): PASS on 8 of 11 registered readings, with one ring reading at +2.89 carrying the bound.** PROBE-0029 (issue #153, what a sharp count costs) is a draft; **the first claim under Sharpness.**
+
+**Broader view, adopted at this checkpoint ([note](broader-view.md)).** Anything keeps time for one of three reasons: a **spectrum** (fixed pure numbers), **conservation** (a rotor, an orbit) or **relaxation and counting** (decay, cooling, chemistry). A common time is the statement that the three stay proportional; no road covers all three. **Until now nearly every row below compared spectrum clocks in laboratories.** The last row is new: unlike kinds on one shared history.
 
 Columns follow the repository guide's request of the same day: evidence or lack of it, the scale or dynamical law supplied, and the next measurement that could disprove the claim. **The claim tested in every row:** readings of independently built instruments are fixed by local exchanges and their records, with no elapsed time put in. "Not checked" means Agent B has not yet read the sources for that measurement.
 
@@ -25,6 +27,7 @@ Columns follow the repository guide's request of the same day: evidence or lack 
 | Gravity | T600: unlike clocks through the Sun's potential, passes. PROBE-0019: proposal | None | height times g over c²; G is not supplied | two unlike clocks carried together between heights | Universality |
 | Astrophysics | G646: shadows. G652: radar against triangulation, three of six beyond after correction | None | the astronomical unit as a light-time; the Earth's radius | an astrometric campaign sharing no observation with the one that set the scale | Universality (one cone per species?) |
 | Cosmology | G647: the expansion rate, ruler fails on one reading | None | the inverse expansion rate; the sound horizon | background temperature against redshift beside the stretch of distant transients (not checked) | Universality over the longest paths; Constancy |
+| Ages: nuclear, stellar, geological | none on main. **PROBE-0030 claimed (issue #157), nothing transcribed:** the Sun's age from its oscillations, in studies that left the age free, against the meteorites' lead age with laboratory half-lives | **New row.** Also found: Zeeman's 1915 table confirms the three colours scored in T615 and adds one (z = −0.18); T615 unchanged | laboratory half-lives in atomic seconds; solar-model inputs (cross-sections, opacities, GM); the formation interval between solids and the main sequence | a seismic age from a free-age study differing from the lead age by more than the formation interval allows; next, decay against decay with laboratory half-lives only, and the oldest stars against the expansion age (not checked) | Universality and Constancy across interaction sectors; kinds: relaxation against relaxation under conservation |
 
 ## Two ways calibration produces agreement, kept apart
 
