@@ -1,8 +1,14 @@
 # Physics without fundamental time
 
+**B232 · Can two clocks agree without a shared drive?** In [T619](experiments/T619/result.md) two independent devices average close to 64 turns. Just 1.44% of the delivered pairs match to 0.01 turn. Changing a single outer layer defeats the prediction from two shorter routes.
+
+[Evidence through T619 and G654](docs/evidence.md) · [Theory and next test](docs/theory-B232-T619.md) · [First two B232 studies with replay](campaign/releases/B232-T619.zip) · [Checksum](campaign/releases/B232-T619.sha256)
+
+## Previous release through T618
+
 **B232 · What must independent clocks share?** [T618](experiments/T618/result.md) lets two clocks complete their own cycles on separate supplies. Changing the order of the last two operations at one site moves its phase by a third of a turn. Even the best pairing preserving the two distributions yields at most 40% agreement in this model.
 
-[Evidence through T618 and G654](docs/evidence.md) · [Theory and next test](docs/theory-B232-T618.md) · [First B232 study with replay](campaign/releases/B232-T618.zip) · [Checksum](campaign/releases/B232-T618.sha256)
+[Evidence through T618 and G654](docs/evidence_B232-T618.md) · [Theory and next test](docs/theory-B232-T618.md) · [First B232 study with replay](campaign/releases/B232-T618.zip) · [Checksum](campaign/releases/B232-T618.sha256)
 
 ## Previous release through T617
 
