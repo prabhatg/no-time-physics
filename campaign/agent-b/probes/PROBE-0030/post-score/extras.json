@@ -1,0 +1,310 @@
+{
+ "all_primary_variants_f_percent": {
+  "highest": 4.766492238302712,
+  "inside_the_limit": 26,
+  "lowest": -5.76489391982134,
+  "n": 32
+ },
+ "apart": {
+  "S1-single-degree": {
+   "state": "inside",
+   "z_range": [
+    -0.08839423871572191,
+    1.1498377970465214
+   ]
+  },
+  "S2-favoured": {
+   "state": "inside",
+   "z_range": [
+    0.3862607742645224,
+    0.3862607742645224
+   ]
+  },
+  "S4-error-integrated": {
+   "state": "model-unresolved",
+   "z_range": [
+    0.1410360118359758,
+    8.132056873870777
+   ]
+  },
+  "S4-median": {
+   "state": "model-unresolved",
+   "z_range": [
+    -0.2615746762752867,
+    5.244946795595059
+   ]
+  },
+  "S8-pms": {
+   "state": "inside",
+   "z_range": [
+    1.1479396878799784,
+    1.7670471875704736
+   ]
+  },
+  "S8-ratios": {
+   "state": "inside",
+   "z_range": [
+    0.2480966369781533,
+    0.5472696199050275
+   ]
+  }
+ },
+ "controls_unscoreable_description": {
+  "C1 a solar age without oscillations": "one study states that fitting non-seismic quantities alone leaves the age uncertain by a factor of two; no number with an uncertainty; second search not used",
+  "C2 a weak-interaction chronometer in meteorites": {
+   "age_gyr": 4.498,
+   "constant_needed_for_agreement": "1.402 +/- 0.008 e-11 per year, 1.3% +/- 0.6% lower",
+   "constant_used": "1.42e-11 per year (the 1977 convention, not a counting value alone)",
+   "f_percent": -1.5173078186236975,
+   "note": "later work puts counting and age-comparison values near 1.39 to 1.40; no laboratory-only value with its uncertainty was read, so the row is unscoreable under the frozen rule; second search not used",
+   "sigma_gyr": 0.015,
+   "source": "Minster, Birck and Allegre, Nature 300, 414 (1982): joint rubidium-strontium isochron of chondrites"
+  }
+ },
+ "f_percent_by_variant": {
+  "S1": [
+   [
+    "Z/X 0.0245, degrees 0 and 1",
+    2.47,
+    1.01
+   ],
+   [
+    "Z/X 0.0270, degrees 0 and 1",
+    0.5,
+    0.2
+   ]
+  ],
+  "S2": [
+   [
+    "OPAL96, S 3.89",
+    3.08,
+    1.13
+   ],
+   [
+    "OPAL01, S 3.89",
+    1.68,
+    0.67
+   ],
+   [
+    "MHD, S 3.89",
+    3.17,
+    1.16
+   ],
+   [
+    "MHD-R, S 3.89",
+    2.12,
+    0.99
+   ],
+   [
+    "OPAL01, S 4.00",
+    0.89,
+    0.36
+   ]
+  ],
+  "S3": [
+   [
+    "abundance free, reference model 0",
+    1.68,
+    1.89
+   ],
+   [
+    "abundance free, reference model 2",
+    1.66,
+    1.87
+   ],
+   [
+    "Z0 0.019628 fixed, model 0",
+    -5.59,
+    -4.99
+   ],
+   [
+    "Z0 0.019628 fixed, model 2",
+    -5.76,
+    -5.15
+   ],
+   [
+    "Z0 0.014864 fixed, model 0",
+    -2.48,
+    -2.06
+   ],
+   [
+    "Z0 0.014864 fixed, model 2",
+    -2.61,
+    -2.17
+   ]
+  ],
+  "S4": [
+   [
+    "Irwin + NACRE",
+    0.43,
+    2.03
+   ],
+   [
+    "Irwin + Adelberger",
+    0.04,
+    0.19
+   ],
+   [
+    "OPAL + NACRE + old constants",
+    2.82,
+    14.18
+   ],
+   [
+    "OPAL + NACRE",
+    2.95,
+    14.83
+   ],
+   [
+    "OPAL + Adelberger",
+    2.53,
+    11.02
+   ],
+   [
+    "Irwin + Adelberger + Asplund",
+    4.77,
+    23.86
+   ]
+  ],
+  "S5": [
+   [
+    "as printed",
+    -0.6,
+    -0.27
+   ]
+  ],
+  "S8": [
+   [
+    "ASTEC, NACRE, col 1",
+    1.15,
+    1.03
+   ],
+   [
+    "ASTEC, NACRE, col 2",
+    0.72,
+    0.64
+   ],
+   [
+    "ASTEC, NACRE, col 3",
+    1.59,
+    1.19
+   ],
+   [
+    "ASTEC, NACRE, col 4",
+    0.93,
+    0.7
+   ],
+   [
+    "ASTEC, Adelberger, col 1",
+    0.93,
+    0.83
+   ],
+   [
+    "ASTEC, Adelberger, col 2",
+    0.5,
+    0.44
+   ],
+   [
+    "ASTEC, Adelberger, col 3",
+    1.37,
+    1.22
+   ],
+   [
+    "ASTEC, Adelberger, col 4",
+    0.72,
+    0.54
+   ],
+   [
+    "third row, col 1",
+    1.59,
+    0.9
+   ],
+   [
+    "third row, col 2",
+    0.72,
+    0.4
+   ],
+   [
+    "third row, col 3",
+    1.81,
+    1.02
+   ],
+   [
+    "third row, col 4",
+    0.72,
+    0.4
+   ]
+  ]
+ },
+ "forecasts": {
+  "agent_a": "sealed (sha256:7d9015174450de9ec15517a6ceb19e2970f3453da3e7af267bdc7058e40d8d68), made for the first candidate; not opened",
+  "agent_b": {
+   "a value apart because selected for agreement": true,
+   "a variant beyond the limit on its formal uncertainty": true,
+   "both controls unscoreable": true,
+   "every study's mean f within 3% of zero": true,
+   "no study robustly outside": true,
+   "seismic older more often than younger": true,
+   "verdict": "UNRESOLVED-MODEL had been given 0.30 (PASS 0.35)"
+  }
+ },
+ "half_range_H_percent": {
+  "S1": 0.9852648172881118,
+  "S2": 1.1385282333107098,
+  "S3": 3.722111531977315,
+  "S4": 2.364635561491474,
+  "S5": 0.0,
+  "S8": 0.6568432115254143
+ },
+ "states": {
+  "S1": "inside",
+  "S2": "inside",
+  "S3": "model-unresolved",
+  "S4": "model-unresolved",
+  "S5": "inside",
+  "S8": "inside"
+ },
+ "summary_z_of_the_mean": {
+  "S1": {
+   "formal_only": 0.6050220297766818,
+   "with_H": 0.5613304765423268,
+   "with_H_over_root3": 0.5893447768637715
+  },
+  "S2": {
+   "formal_only": 0.8689765985773225,
+   "with_H": 0.7917495403791895,
+   "with_H_over_root3": 0.8407797309809584
+  },
+  "S3": {
+   "formal_only": -2.0397733830919935,
+   "with_H": -0.5641583640316277,
+   "with_H_over_root3": -0.9100149877088438
+  },
+  "S4": {
+   "formal_only": 10.936958469440711,
+   "with_H": 0.9504034932233932,
+   "with_H_over_root3": 1.6338556048494046
+  },
+  "S5": {
+   "formal_only": -0.2713761410633052,
+   "with_H": -0.2713761410633052,
+   "with_H_over_root3": -0.2713761410633052
+  },
+  "S8": {
+   "formal_only": 0.7643446877587614,
+   "with_H": 0.6910926358324941,
+   "with_H_over_root3": 0.7374025562737341
+  }
+ },
+ "verdicts_under_changes": {
+  "S2 without the variant its authors favour": "UNRESOLVED-MODEL: 2 of 6 primary studies neither robustly inside nor outside",
+  "S3 read as its main calibration only": "UNRESOLVED-MODEL: 1 of 6 primary studies neither robustly inside nor outside",
+  "S4 with one equation of state only (Irwin)": "UNRESOLVED-MODEL: 1 of 6 primary studies neither robustly inside nor outside",
+  "S4 without the low-metal composition": "UNRESOLVED-MODEL: 2 of 6 primary studies neither robustly inside nor outside",
+  "as registered": "UNRESOLVED-MODEL: 2 of 6 primary studies neither robustly inside nor outside",
+  "no offset between the zeros (Delta = 0)": "UNRESOLVED-MODEL: 2 of 6 primary studies neither robustly inside nor outside",
+  "second meteoritic age (one inclusion)": "UNRESOLVED-MODEL: 2 of 6 primary studies neither robustly inside nor outside",
+  "without S3": "UNRESOLVED-MODEL: 1 of 5 primary studies neither robustly inside nor outside",
+  "without S3 and S4": "PASS: all 4 scoreable primary studies robustly inside; the tightest variant envelope reaches 6.4%",
+  "without S4": "UNRESOLVED-MODEL: 1 of 5 primary studies neither robustly inside nor outside"
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "Delta wrong by 40 My in every study": {
+  "draws": 300,
+  "summary_mean_beyond_limit_formal_only": 31,
+  "summary_mean_beyond_limit_with_H": 27,
+  "too_consistent_flag": 0,
+  "verdicts": {
+   "PASS": 193,
+   "UNRESOLVED-MODEL": 107
+  }
+ },
+ "ages inherited from the meteorites": {
+  "draws": 300,
+  "summary_mean_beyond_limit_formal_only": 0,
+  "summary_mean_beyond_limit_with_H": 0,
+  "too_consistent_flag": 300,
+  "verdicts": {
+   "PASS": 300
+  }
+ },
+ "claim true": {
+  "draws": 300,
+  "summary_mean_beyond_limit_formal_only": 11,
+  "summary_mean_beyond_limit_with_H": 11,
+  "too_consistent_flag": 0,
+  "verdicts": {
+   "PASS": 240,
+   "UNRESOLVED-MODEL": 60
+  }
+ },
+ "drift of 10% between kinds": {
+  "draws": 300,
+  "summary_mean_beyond_limit_formal_only": 300,
+  "summary_mean_beyond_limit_with_H": 300,
+  "too_consistent_flag": 0,
+  "verdicts": {
+   "FAIL-TRANSFER": 300
+  }
+ },
+ "drift of 3% between kinds": {
+  "draws": 300,
+  "summary_mean_beyond_limit_formal_only": 204,
+  "summary_mean_beyond_limit_with_H": 158,
+  "too_consistent_flag": 0,
+  "verdicts": {
+   "FAIL-TRANSFER": 12,
+   "PASS": 27,
+   "UNRESOLVED-MODEL": 261
+  }
+ },
+ "formal uncertainties only, no spread between variants reported": {
+  "draws": 300,
+  "summary_mean_beyond_limit_formal_only": 20,
+  "summary_mean_beyond_limit_with_H": 20,
+  "too_consistent_flag": 0,
+  "verdicts": {
+   "UNRESOLVED-INSENSITIVE": 280,
+   "UNRESOLVED-MODEL": 20
+  }
+ },
+ "one model family biased by 4%": {
+  "draws": 300,
+  "summary_mean_beyond_limit_formal_only": 278,
+  "summary_mean_beyond_limit_with_H": 252,
+  "too_consistent_flag": 0,
+  "verdicts": {
+   "FAIL-TRANSFER": 56,
+   "PASS": 4,
+   "UNRESOLVED-MODEL": 240
+  }
+ },
+ "only one group": {
+  "draws": 300,
+  "summary_mean_beyond_limit_formal_only": 0,
+  "summary_mean_beyond_limit_with_H": 0,
+  "too_consistent_flag": 0,
+  "verdicts": {
+   "UNRESOLVED-INCOMPLETE": 300
+  }
+ },
+ "ratio high early and low late, cancelling in the total": {
+  "draws": 300,
+  "summary_mean_beyond_limit_formal_only": 14,
+  "summary_mean_beyond_limit_with_H": 13,
+  "too_consistent_flag": 0,
+  "verdicts": {
+   "PASS": 233,
+   "UNRESOLVED-MODEL": 67
+  }
+ },
+ "variant spread of 8%": {
+  "draws": 300,
+  "summary_mean_beyond_limit_formal_only": 275,
+  "summary_mean_beyond_limit_with_H": 263,
+  "too_consistent_flag": 0,
+  "verdicts": {
+   "FAIL-TRANSFER": 1,
+   "UNRESOLVED-MODEL": 299
+  }
+ }
+}

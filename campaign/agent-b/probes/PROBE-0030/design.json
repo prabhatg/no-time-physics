@@ -1,0 +1,34 @@
+{
+ "study": "PROBE-0030",
+ "claim": "t(seismic, from the study's own zero) + Delta(zero class) = t(lead-lead age of the first solids); no fitted number",
+ "quantity": "f = (t_seismic + Delta - t_meteoritic) / t_meteoritic, per study",
+ "limit": 3.291,
+ "limit_is": "a decision threshold per variant on its formal uncertainty; under the summary convention (half the variant range read as one standard deviation) it is a threshold, not a literal two-sided 0.1% error rate",
+ "insensitive_if_best_reach_exceeds": 0.1,
+ "reach_is": "for a study with two or more variants, half the width of the union of its variants' intervals f_v +/- limit x sigma_v (the raw variant envelope). Studies are never combined for the verdict because they share one model family",
+ "minimum_scoreable_primary_studies": 2,
+ "minimum_groups": 2,
+ "group_rule": "studies that share an author are one group",
+ "delta_myr": {
+  "Z": [
+   40.0,
+   10.0
+  ],
+  "P": [
+   0.0,
+   5.0
+  ],
+  "U": [
+   20.0,
+   20.0
+  ]
+ },
+ "delta_is": "Z: age counted from a zero-age main sequence or a homogeneous start; the last high-temperature event in the nebula is taken 40 +/- 10 My earlier (Guenther 1989 as used by Morel, Provost and Berthomieu 1999; Boothroyd and Sackmann find 40 My of contraction after about 3 My; Bonanno and Froehlich give 40 to 50 My). P: age counted from a pre-main-sequence start near the birth line, within a few My of the meteoritic zero. U: zero not defined by the study; the interval from 0 to 40 My is covered. Fixed here from stellar-evolution sources, before any seismic age is transcribed, and never adjusted to the difference between the clocks",
+ "model_term": "a bounded model set, not a random error: the variants are kept as they are for the verdict. As a declared sensitivity summary only, a study's mean is also reported with four uncertainties: formal only; formal with H/sqrt(3); formal with H; and the raw envelope, where H is half the range of its variants. H is exact for two equally weighted end models, conservative for a uniform nuisance over the same envelope, and too tight if the authors' menu omits opacity, abundance, diffusion or surface-term errors. Nothing is borrowed from another study",
+ "meteoritic_uncertainty": "the measurement uncertainty of the isochron and the uncertainty from the two uranium half-lives are added in quadrature; a stated 2-sigma is halved",
+ "too_consistent_chi2_per_dof": 0.05,
+ "too_consistent_is": "primary variants agreeing with the meteoritic age far better than their formal uncertainties allow; descriptive only, because the studies share solar data and model physics; reported; the register is re-audited; the verdict does not change",
+ "common_estimate": "descriptive only: diagonal weighted mean of f; does not model the shared model family",
+ "verdict_rule": "each admitted variant of a primary study is scored on its own formal uncertainty (with Delta and the meteoritic term): z_v = f_v / sigma_v. A study is ROBUSTLY OUTSIDE only if it has two or more variants and every one lies beyond the limit on the same side; ROBUSTLY INSIDE only if every variant lies inside; otherwise MODEL-UNRESOLVED. A study with one variant can be inside or model-unresolved, never robustly outside, because one model does not bracket input physics. Order: UNRESOLVED-INCOMPLETE -> FAIL-TRANSFER (a study robustly outside) -> UNRESOLVED-MODEL (a study neither robustly inside nor outside) -> UNRESOLVED-INSENSITIVE (no multi-variant study whose envelope reaches within the bound) -> PASS",
+ "changed_after_agent_a_review": "2026-12-11T03:55Z, issue 157 comment 7609244886: verdict by bounded model set instead of mean with half-range; no borrowing for one-variant studies; summary reports four uncertainty conventions; threshold wording"
+}

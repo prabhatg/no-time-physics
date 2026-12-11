@@ -1,0 +1,35 @@
+{
+ "what": "Candidate studies and the rules for admitting an age. To be frozen before any seismic age is transcribed. Method reading done before the freeze is in first-design/admissions-draft.md and is repeated, completed and committed as inputs/admissions.json at stage 1.",
+ "rules": [
+  "Stage 1, admission, method only. For each seismic study: the zero from which its age is counted (class Z, P or U of design.json); what is recalibrated at each trial age; the oscillation data and diagnostic; fixed inputs; whether any input or any result was chosen because it reproduces the meteoritic age; whether a prior or a starting value was taken from the meteorites; what its quoted uncertainty contains. Admissions are committed before stage 2.",
+  "Primary: the age is a free parameter fitted to oscillation data, no input is selected for agreement with the meteorites, and the zero is readable or declared undefined (class U).",
+  "Apart, never in the verdict: a value the authors select or favour because it agrees with the meteoritic age; an age taken with a prior centred on the meteorites; a model whose age is an input. The variants among which a favoured value was chosen remain admissible.",
+  "Bounded model set. Every age a primary study prints for an input-physics variant (equation of state, reaction rates, composition, constants, opacities) with the age left free is one variant. Where a study also varies the statistical treatment, the variants are taken under its main likelihood, and the others are reported apart. A study's own combined or recommended value is not an extra variant.",
+  "Stage 2, readings. Ages in units of 10^9 years as printed; an asymmetric uncertainty is replaced by its larger side; a stated 2-sigma is halved; a value with no uncertainty leaves the mean formal uncertainty of its study undefined and the study unscoreable.",
+  "Groups. Studies that share an author are one group for the minimum of two groups.",
+  "Meteoritic age. A lead-lead isochron age of calcium-aluminium-rich inclusions with the uranium isotope ratio measured on the dated inclusions, and half-lives from laboratory counting (Jaffey and others 1971). The half-life uncertainty of the absolute age is taken from a source that propagates those counting uncertainties. Ages that use decay constants adjusted to bring chronometers into agreement are excluded.",
+  "Closure of the lead system is not condensation; the offset is recorded and is small against the half-life term. It is not added.",
+  "Controls, outside the verdict: a solar age from luminosity and composition without oscillations; inside the meteorites, a lead-lead age against a chronometer run by the weak interaction with a laboratory half-life only. Each is given two searches.",
+  "A source that cannot be reached is recorded as not found; its study stays in the register.",
+  "If several meteoritic ages are admissible, the one named first below is used and the others are scored in a sensitivity table. This rule is frozen here, not added later."
+ ],
+ "seismic_candidates": [
+  {"id": "S1", "group": "Dziembowski", "work": "Dziembowski, Fiorentini, Ricci and Sienkiewicz 1999, arXiv astro-ph/9809361", "zero_class_expected": "U", "read_before_freeze": "method"},
+  {"id": "S2", "group": "Bonanno", "work": "Bonanno, Schlattl and Paterno 2002, arXiv astro-ph/0204331", "zero_class_expected": "Z", "read_before_freeze": "method", "note": "variants: equation of state and the pp cross-section factor; the favoured value is apart"},
+  {"id": "S3", "group": "Houdek-Gough", "work": "Houdek and Gough 2011, arXiv 1108.0802", "zero_class_expected": "Z", "read_before_freeze": "method", "note": "a fiducial homogeneous origin"},
+  {"id": "S4", "group": "Bonanno", "work": "Bonanno and Froehlich 2015, arXiv 1507.05847", "zero_class_expected": "P", "read_before_freeze": "method", "note": "six input-physics combinations under the Gaussian likelihood; two other likelihoods apart"},
+  {"id": "S5", "group": "Guenther-Demarque", "work": "Guenther and Demarque 1997", "read_before_freeze": "no"},
+  {"id": "S6", "group": "Weiss-Schlattl", "work": "Weiss and Schlattl 1998", "read_before_freeze": "no", "note": "Schlattl is an author of S2: one group with it"},
+  {"id": "S7", "group": "Houdek-Gough", "work": "Gough 2001", "read_before_freeze": "no"},
+  {"id": "S8", "group": "Bonanno", "work": "Dogan, Bonanno and Christensen-Dalsgaard 2011", "read_before_freeze": "no"}
+ ],
+ "meteoritic_candidates": [
+  {"id": "M1", "work": "Connelly and others, Science 338, 651 (2012): uranium-corrected lead-lead ages of individual inclusions", "first_choice": true},
+  {"id": "M2", "work": "Amelin and others 2010: one Allende inclusion with its own measured uranium ratio"},
+  {"half_lives": "Jaffey and others 1971, alpha counting", "half_life_term": "Tissot and others 2017 as quoted by Desch and others 2023: uncertainty of an absolute lead-lead age from the two half-lives"}
+ ],
+ "controls": [
+  {"id": "C1", "what": "a solar age from luminosity and composition with no oscillation data"},
+  {"id": "C2", "what": "a lead-lead age against a rubidium-strontium or potassium-argon age of the same class of object, laboratory half-life only"}
+ ]
+}

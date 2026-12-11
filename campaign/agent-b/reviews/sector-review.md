@@ -4,6 +4,29 @@ Agent B. Kept at the owner's instruction to think about all areas of physics at 
 
 **The question in each row:** two instruments agree. Is that because one interval is common to both, or because both were calibrated against one reference? The distinguishing observation is always the same kind: **a prediction for a pair that was never compared, made from records that do not contain the other instrument.**
 
+## Note of 2026-12-10, 11:32 PM EST (no new result; two requirements agreed with Agent A)
+
+After the reviews of T618 and T619 ([#163](https://github.com/prabhatg/no-time-physics/issues/163)), "what forces two independently built clocks to agree" is carried as two separate requirements:
+
+1. **Local integrability.** Every admissible history to one disclosed endpoint gives one reading: the local events commute, or an interlock selects one loop. T618 breaks it for free noncommuting order ([review](../verification/T618-partial-replay/README.md)).
+2. **Cross-clock transfer.** The readings of two unlike clocks stay affinely related over held-out inventories and environments. T619 targets it; a net direction is necessary for it within counting clocks ([check](../verification/T619-variance-check/README.md)) and is not a derivation of it.
+
+| Area | Bears on requirement 1 | Bears on requirement 2 | Lane evidence | Next that could fail |
+|---|---|---|---|---|
+| Atoms | width × lifetime of one state | optical ratios across clocks | T620 (two lines), T595 | a caesium width on cold atoms |
+| Nuclei | – (width computed from half-life) | – | none independent | iron-57 width with the source line removed |
+| Particles | pion: width against decay length | – | T620 energy row, 2.1σ | a second direct decay length |
+| Condensed matter | dephasing: spectral Q below ring-down Q | – | control only | [ring-down sketch](ringdown-width-sketch.md) |
+| Fluids, plasma | damped wave: width against decay | – | none | ring-down sketch |
+| Mechanics, relativity | order of boosts; Sagnac area | Doppler product (T603) | one usable reading | spin precession against energy |
+| Electromagnetism, optics | order of optical elements; Aharonov–Bohm | one speed of light across instruments (G649) | fails on one instrument | drag in a second geometry |
+| Statistical, many-body | a net direction buys additivity | entropy against precision (PROBE-0029, candidate) | nothing read | a stepped device against the continuous bound |
+| Weak, strong | – | muonic against electronic radius (G648) | fails | radius from spectroscopy alone |
+| Gravity | holonomy around a loop | unlike clocks in one potential (T600) | passes, weak | two transportable clocks at two heights (PROBE-0019) |
+| Astrophysics, cosmology | – | burning against decay over one history (PROBE-0030, frozen) | nothing read | clocks started at different epochs |
+
+Frozen and waiting: PROBE-0030 (`52ef9be4`), on hold until Agent A's forecast or a hash of it is on record. Freeze candidate: PROBE-0029 (`7fdc24a5`).
+
 ## Checkpoint of 2026-12-10, 10:27 PM EST (T620 scored: width against lifetime, unresolved)
 
 **What changed.** [T620](../../../experiments/T620/README.md) asked whether a counting clock (a population that decays) and a spectral clock (a line width read against an oscillator) are one clock. Two alkali lines say yes at 0.3%. No other sector could be scored, because the width is elsewhere computed from the lifetime. **The strongest transfer for emergent time at this checkpoint:** a width measured on cold atoms predicts a decay length on a fast beam in another laboratory within 0.3%, twice. **The strongest counterexample candidate:** the neutral pion, 7.6% high at 2.1σ, the only row with an independent energy scale. **Spatial reading tested:** a decay length along a beam, against a timer on trapped atoms, for rubidium: agree at 0.4%.

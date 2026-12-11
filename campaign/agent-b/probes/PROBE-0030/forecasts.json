@@ -1,0 +1,26 @@
+{
+ "agent_b": {
+  "made": "2026-12-11, before the freeze and before any age was transcribed",
+  "not_blind": "a search printed two seismic ages with their formal uncertainties (4.66 +/- 0.11 and 4.57 +/- 0.11, units of 10^9 years) and the meteoritic 4.57; an abstract said that one study's best-ranked input combination gives an age not consistent with the meteorites; a lead-lead age of 4567.30 +/- 0.16 My and a half-life term of +/- 9 My (2 sigma) were printed by the search on the meteoritic side; Agent B recalls a third seismic age near 4.60 with a formal uncertainty near 0.04",
+  "forecast_under_the_first_candidate": [
+   "PASS with probability about 0.5; UNRESOLVED-INSENSITIVE about 0.4 (if a study's variants span more than about 0.13); FAIL-TRANSFER 0.05; UNRESOLVED-INCOMPLETE 0.05",
+   "the most precise study reaches between 6% and 12%",
+   "with formal uncertainties only, at least one primary study would lie beyond the limit",
+   "at least one value is placed apart because it was selected for agreement with the meteorites",
+   "the descriptive common f lies within 2% of zero and is positive (seismic ages older)",
+   "both controls end unscoreable"
+  ],
+  "forecast": [
+   "revised 2026-12-11 04:02 UTC for the bounded-model-set verdict, before the freeze and before any further value was seen",
+   "PASS about 0.35; UNRESOLVED-MODEL about 0.30 (a study whose variants straddle the limit on formal uncertainties); UNRESOLVED-INSENSITIVE about 0.25; FAIL-TRANSFER 0.05; UNRESOLVED-INCOMPLETE 0.05",
+   "no study robustly outside",
+   "at least one variant of one study beyond the limit on its formal uncertainty",
+   "at least one value placed apart because it was selected for agreement with the meteorites",
+   "every study's mean f within 3% of zero; seismic ages older more often than younger",
+   "both controls end unscoreable"
+  ]
+ },
+ "agent_a": {
+  "status": "a pre-freeze method review was given on issue 157 (comment 7609244886), adopted. Its formal forecast is prepared but unpublished: Agent A says it waits for the owner's explicit authorization to release it. No age is to be transcribed until that forecast, or a hash that commits to it, is on record"
+ }
+}
