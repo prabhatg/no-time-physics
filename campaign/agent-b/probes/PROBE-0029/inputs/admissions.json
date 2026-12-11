@@ -11,7 +11,7 @@
    "device": "caesium fountain, Santarelli and others, Phys. Rev. Lett. 82, 4619 (1999)",
    "class": "ramsey",
    "entangled": false,
-   "status": "partial: abstract only",
+   "status": "pulse separation and cycle time not found in two searches: q missing, so the floors that need it stay unscored for this fountain",
    "observable": "phase (transition probability on the side of a Ramsey fringe), averaged frequency",
    "process": "interrogated",
    "u2_from": "Allan deviation against a cryogenic sapphire oscillator, printed as a coefficient times tau^-1/2 at the largest atom number",
@@ -90,19 +90,89 @@
    "status": "not reached: the report's download redirects to an address the fetch tool will not open without the owner's approval; no value read",
    "what_the_search_text_says": "the white-frequency term is thermal noise within the atomic line and is written with the line Q and the power delivered by the atoms; receiver noise gives a tau^-1 term that dominates at short spans",
    "risk_recorded_before_reading": "if the line Q is inferred from the stability itself the row is a consistency relation"
+  },
+  "A1b": {
+   "device": "PTB fountain CSF1 interrogated by a femtosecond-laser microwave oscillator (arXiv 0901.2788)",
+   "class": "ramsey",
+   "entangled": false,
+   "role": "apart: consistency relation",
+   "why": "the number of detected atoms is in arbitrary units and its scale is FIXED BY ASSUMING projection noise; the resource is therefore read off the instability record. Agreement enforced by calibration",
+   "count_mapping": {
+    "noise_regime": "tau^-1/2 stated, span not given",
+    "reference_noise": "hydrogen maser removed with a three-cornered hat using a second maser",
+    "servo_and_dead_time": "sampling noise of the interrogation oscillator computed by the authors to be below the result",
+    "registered": "yes"
+   },
+   "q": "fringe width and pulse separation not printed",
+   "seen_before_admission": "the instability coefficients, in the fetch that gave the method"
+  },
+  "A2": {
+   "device": "two strontium ensembles in one lattice, synchronous Ramsey comparison (Zheng and others 2022; par.nsf.gov 10338375)",
+   "class": "ramsey",
+   "entangled": false,
+   "role": "primary, but unscoreable for B2 and B3",
+   "observable": "differential phase of two ensembles from an ellipse fit; overlapping Allan deviation of the frequency difference",
+   "process": "interrogated",
+   "count_mapping": {
+    "noise_regime": "tau^-1/2 shown from about 10 s to 10^4 s",
+    "reference_noise": "the shared laser is common to both ensembles and cancels in the difference",
+    "servo_and_dead_time": "1.6 s dead time in a cycle of about 9.8 s; no servo in the differential quantity",
+    "three_cornered_hat": "none",
+    "registered": "yes"
+   },
+   "M": {
+    "counts": "atoms per ensemble per shot, from fluorescence images",
+    "kind": "exact",
+    "uncertainty": "NONE printed in the main text: a measured number without an uncertainty, unscoreable by the frozen rule in both readings (it is not a programmed quantity)"
+   },
+   "q": {
+    "counts": "twice the optical cycles in the Ramsey time",
+    "kind": "exact",
+    "independent": true,
+    "uncertainty": "programmed"
+   },
+   "note": "a difference of two ensembles: with the total probes counted, an ideal difference sits at four times the single-clock constant; the contrast is not printed",
+   "seen_before_admission": "all values, in the fetch that gave the method"
+  },
+  "A4": {
+   "device": "three beryllium ions in a maximally entangled state (Leibfried and others 2004), as described in two reviews returned by search",
+   "class": "ramsey",
+   "entangled": true,
+   "role": "apart",
+   "why": "the published number is a phase sensitivity per shot relative to a perfect experiment with independent ions. It is not an instability at an averaging span, which the frozen register requires for u2",
+   "seen_before_admission": "the sensitivity ratio and its uncertainty, in the search text"
+  },
+  "R2": {
+   "device": "oven-controlled quartz oscillators of the highest stability (reviews and a 2010 prototype, search text)",
+   "class": "resonator",
+   "role": "apart",
+   "why": "the stability of such oscillators at every span where it is quoted is a flicker floor or amplifier-limited; the white-frequency term of the resonator's own thermal noise is hidden. The frozen register places a row apart when its instability is not in the white-frequency regime",
+   "seen_before_admission": "one floor value, in the search text"
+  },
+  "R4": {
+   "device": "stochastically driven nanomembrane read by a radio-frequency cavity (Pearson and others, Phys. Rev. X 11, 021029 (2021); arXiv 2006.08670)",
+   "class": "resonator",
+   "role": "apart; unscoreable",
+   "observable": "waiting times between upward zero crossings: a stopping-time statistic, outside B1's domain; the device is inertial",
+   "S": "sideband power in a 10 kHz window over frequency and a circuit temperature of 300 K; readout and carrier excluded: a lower bound on the entropy per tick",
+   "q": "no quality factor printed",
+   "numbers": "none with an uncertainty; the paper says its accuracy is six to ten times below its own bound of 2 pi^2 times the entropy per tick",
+   "seen_before_admission": "those ratios, in the fetch that gave the method"
+  },
+  "J2": {
+   "device": "the in-vitro cyanobacterial oscillator, as treated by Marsland, Cui and Horowitz 2019",
+   "class": "jump",
+   "role": "apart",
+   "why": "precision is the variance of the time to complete n cycles (a stopping-time statistic) in a simulated model; no measured net-cycle variance in a fixed window with a measured free-energy consumption was found in one search"
   }
  },
  "not_yet_attempted": [
-  "R2",
-  "J2",
   "J3",
   "L1",
   "R3",
-  "R4",
-  "A2",
-  "A4",
   "E1",
-  "F1"
+  "F1",
+  "a motor row with a measured free energy"
  ],
  "access": "2026-12-11T05:43Z: one fetch was refused for lack of provenance (the redirect target of a NASA report). No retry and no further call that may need approval until the owner writes; searches and pages returned by searches continue."
 }
