@@ -1,0 +1,59 @@
+{
+ "forecasts": {
+  "agent_a": {
+   "UNRESOLVED-INCOMPLETE": true,
+   "a primary candidate excluded for lack of an independent number": true,
+   "no informative lower-side discrepancy": true,
+   "uncorrected two-line control above 1": "not testable: unscoreable"
+  },
+  "agent_b": {
+   "UNRESOLVED-INCOMPLETE near 0.4": "occurred",
+   "a candidate's tabulated width computed from a lifetime": true,
+   "both controls flagged": false,
+   "pion above 1": true,
+   "pion within 2 sigma": false
+  }
+ },
+ "pion_action_from_width_times_lifetime_ev_s": {
+  "defined": 6.582119569e-16,
+  "implied_branching_fraction_in_authors_conversion": 0.9885672740807665,
+  "ratio": 1.0755395683453237,
+  "sigma": 2.4382685060204042e-17,
+  "value": 7.079330040039569e-16,
+  "z": 2.114345591025798
+ },
+ "rubidium_any_alternative_changes_verdict": false,
+ "rubidium_by_lifetime": {
+  "beam_gas_laser_of_record": {
+   "p": 0.9994466832748985,
+   "sigma_log": 0.0031918916918463407,
+   "z": -0.17339869730092225
+  },
+  "photoassociation_1997": {
+   "p": 0.9990657965815772,
+   "sigma_log": 0.003618959379114673,
+   "z": -0.2582621025789073
+  },
+  "photoassociation_2002": {
+   "p": 0.9998275699682198,
+   "sigma_log": 0.004141544255007206,
+   "z": -0.04163782611735013
+  },
+  "photon_counting_no_ruler": {
+   "p": 0.9979231365016136,
+   "sigma_log": 0.0044344580966680985,
+   "z": -0.46883364884900797
+  }
+ },
+ "shared_method_between_primary_rows": "both lifetimes of record are beam-gas-laser decay lengths from one laboratory; the diagonal mean does not model this. The rubidium row with the photon-counting lifetime is free of it",
+ "smallest_departure_a_row_could_flag": {
+  "A1": 0.00841171836831367,
+  "A3": 0.010559881676346583
+ },
+ "strontium_excess_width_khz": {
+  "excess": 6.5818436272688885,
+  "natural_from_lifetime": 7.9181563727311115,
+  "note": "the source attributes the excess to power and interaction-time broadening and does not print them separately",
+  "sigma": 0.5242422720368046
+ }
+}

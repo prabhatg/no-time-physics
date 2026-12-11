@@ -1,0 +1,14 @@
+{
+ "what": "Stage 2 of PROBE-0031: numbers as printed, with where each was read. Written after the admissions were committed (3d9df57a). transcribe.py turns this file into readings.json and does nothing else.",
+ "A1": {"width_printed_as_lifetime_ns": [16.237, 0.035], "width_from": "Oates, Vogel and Hall 1996, abstract: natural width printed as an equivalent lifetime", "lifetime_ns": [16.254, 0.022], "lifetime_from": "Volz and others 1996, abstract"},
+ "A2": {"width": null, "lifetime": null, "why": "no independent width found"},
+ "A3": {"width_mhz": [6.062, 0.017], "width_from": "Eur. Phys. J. D 49 (2008) abstract: value extrapolated to zero optical depth", "lifetime_ns": [26.24, 0.04], "lifetime_from": "Volz and Schmoranzer 1996, as listed by Steck's compilation",
+        "alternatives": {"photon_counting_ns": [26.20, 0.09], "photoassociation_ns": [[26.23, 0.06], [26.25, 0.08]], "from": "Steck's compilation; Simsarian and others 1998; Boesten and others 1997; Gutterres and others 2002"}},
+ "A4": {"width_khz": [14.5, 0.5], "width_from": "Ido and others 2005, zero-density width; includes power and interaction-time broadening", "lifetime_us": [20.1, 0.4], "lifetime_from": "Husain and Schifino 1984, abstract"},
+ "N1": {"width": null, "lifetime": null, "why": "no independent width found"},
+ "N2": {"width": null, "lifetime": null, "why": "width printed as a range of 2.7 to 5 natural widths with no uncertainty"},
+ "N3": {"observed_width_mm_s": 0.069, "paper_natural_width_mm_s": 0.0064, "half_life_used_by_paper_us": 6.8, "why": "no uncertainties; entered so that the description (observed over natural) is reproducible; the natural width is the paper's own 2 hbar / mean life, so energy and the speed of light cancel", "from": "Kaindl, Salomon and Wortmann 1973"},
+ "P1": {"partial_width_ev": [7.802, 0.052, 0.105], "authors_lifetime_1e-17_s": [8.34, 0.06, 0.11], "width_from": "Larin and others 2020, as listed by the Particle Data Group and a 2025 review", "lifetime_1e-17_s": [8.97, 0.22, 0.17], "lifetime_from": "Atherton and others 1985, as listed by the Particle Data Group"},
+ "C1": {"T2_ps": 630, "T1_ps": 1000, "why": "no uncertainties", "from": "Borri and others 2001"},
+ "C2": {"width": null, "lifetime": null, "why": "a 'half-width' of 0.017 cm/s with no uncertainty and an ambiguous definition"}
+}
