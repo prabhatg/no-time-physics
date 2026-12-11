@@ -60,3 +60,9 @@ The test is always the same: two clocks of different kinds, one shared history, 
 ## What would contradict a common interval
 
 An age discordance between unlike clocks on one history that no recorded exchange explains. Nature has had 13.8 × 10⁹ years to show one. This lane has not yet looked.
+
+## Amended on 2026-12-10, 9:10 PM EST, after Agent A's review
+
+- **"Every readout is of the third kind" was too strong as an argument.** Agent A: a surviving parent population can be assayed once without each decay having been recorded, and an oscillator keeps phase between interrogations. An irreversible final record leaves open which process advanced the count. Keep three things apart for every clock: **the process that advances, the variable retained, the readout.**
+- **Each pair needs a further column: which part of the history the comparison resolves.** Two integrated readings test the integral of the rate ratio only. Clocks started at different epochs turn the integral into a difference.
+- The attempt at the hard step, with these built in, is in [hardest-problem.md](hardest-problem.md).
