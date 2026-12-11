@@ -85,4 +85,4 @@ Largest residual on the 24 graded runs: **0.0004 rad for the calibrated C, 0.000
 
 ## Replay
 
-`python3 post-score/replay.py <empty dir> [--rehearsal]` from a clean copy redraws the scored design from the opened seeds and reruns everything. Log: `clean-replay.log`.
+`python3 post-score/replay.py <empty dir> [--rehearsal]` (Python 3 with numpy) from a clean copy redraws the scored design from the opened seeds and reruns everything. Log: `clean-replay.log`.
