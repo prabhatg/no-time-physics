@@ -1,0 +1,81 @@
+{
+ "study": "PROBE-0037",
+ "status": "FROZEN 2026-12-11 in the scoped commit that carries this line; case list frozen by Agent A on issue 187 (comment 7631197487 and the issue body). No packet issued yet",
+ "family_issue": 187,
+ "roles": {
+  "generator_vault_evaluator": "Agent B (apparatus/generator.py, sealing/, evaluator/score.py and evaluator/consistency.py)",
+  "forecasts": "Agent A, for both target clocks, from the public packet only, committed before any sealed record is opened",
+  "rehearsal_predictor": "rehearsal/predict_b_standin.py is Agent B's stand-in for the rehearsal only; it is not scored"
+ },
+ "physics_supplied_to_the_generator": {
+  "geometry": "1+1 conformally flat, a^2(t,x) diag(-1,+1); each gate a unit causal diamond |t|+|x|<=1 traversed along its centreline",
+  "proper_interval_per_gate": "tau = integral of a along the centreline t in [-1, 1]",
+  "channel_V": "volume-born events: n_V ~ Poisson(g_V * b_V * V / 2), V = integral of a^2 over the diamond (exponent 2)",
+  "channel_L": "worldline-born events: n_L ~ Poisson(g_L * b_L * tau / 2) (exponent 1). Interval-sensitive: effectively a clock whose production law the benchmark supplies",
+  "channel_Z": "order-only marker crossings: n_Z ~ Poisson(g_Z * b_Z) (exponent 0). Sampling law, explicit: markers are emitted by a Poisson source with a fixed expected number per diamond, independent of a, and thinned by the detection gain, so n_Z is Poisson (not a fixed number of Bernoulli opportunities)",
+  "gain": "detection gain g_j per channel and gate; calibration has g = 1. Shared-gain law: g_V = g_L = g_Z = g within a gate, with g drawn per route (drift on the held route). Cases 2 and 3 depart from it as stated below",
+  "clock_A": "oscillator: cycles = sum over gates of f * nuA(sign) * tau / 2, Gaussian phase noise",
+  "clock_B": "decay cohort: hazard = sum over gates of f * gB(sign) * tau / 2; survivors ~ Binomial(trials, exp(-hazard)); f = 1 except in case 4"
+ },
+ "parameters": {
+  "reference_counts": {"V": 300000, "L": 200000, "Z": 250000},
+  "trials": 1500000,
+  "nuA0": 1500.0,
+  "a_sign_response": 0.05,
+  "gB0": 0.15,
+  "b_sign_response": -0.03,
+  "phase_noise_cycles": 0.5,
+  "calibration_pairs": 12,
+  "gain_drift_range": [0.75, 0.92]
+ },
+ "relative_tolerance": 0.01,
+ "primary": {
+  "middle_gate_factor_range": [0.7, 1.4],
+  "min_route_ratio_separation": 0.06,
+  "note": "case 1: two homogeneous worlds, factor 1 on gates 1 and 4 (as in calibration), drawn factors on gates 2 and 3; each world in a sign pattern and its negation (4 runs); shared gain drawn per run"
+ },
+ "volume_efficiency": {
+  "extra_factor_range": [0.8, 0.9],
+  "note": "case 2: the V channel's gain alone multiplied by h on every gate, on top of the shared gain; one world in a sign pattern and its negation (2 runs)"
+ },
+ "gain_law_collision": {
+  "r_range": [1.15, 1.3],
+  "note": "case 3: world X has scale r times the base factor on the middle gates and a shared gain g; world Y has the base factor and gains g (r^2, r, 1) on (V, L, Z) in the middle gates. Counts drawn once from X's law and issued for both"
+ },
+ "shared_clock_response": {
+  "f_range": [1.04, 1.08],
+  "note": "case 4: both target clocks' local rates times f in world Y; geometry, gains and counts unchanged; counts drawn once"
+ },
+ "inhomogeneous_transfer": {
+  "beta_range": [0.55, 0.85],
+  "note": "case 5: a = c (1 + beta t) inside gates 2 and 3, c in [0.85, 1.2], shared gain; volume and worldline integrals computed by quadrature (4000 x 40 cells). A2 / A1^2 = 1 + beta^2 / 6, so the gate mismatch is 5.0% to 12.0%"
+ },
+ "consistency_test": {
+  "statistic": "per gate, the exact conditional test given N = n_Z + n_L + n_V and S = n_L + 2 n_V, weights proportional to product(b_j^n_j / n_j!); two-sided p = probability of a split no more probable than the observed",
+  "exposure_uncertainty_method": "b_j = calibration mean; the gate p-value is the largest over the 27 points b_j (1 + s_j * 2 / sqrt(total_j)), s_j in {-1, 0, +1}, so a gate is flagged only if every calibration point flags it",
+  "calibration_k_sigma": 2.0,
+  "route_level": 0.001,
+  "route_rule": "Bonferroni over the four gates: a route is flagged if its smallest gate p-value is below 0.001 / 4"
+ },
+ "public_schema": {
+  "calibration_row": "{counts: {V, L, Z}, cycles, sign, survived, trials} for one reference diamond (a = 1, gain 1)",
+  "route": "{id (opaque), counts: {V: [4], L: [4], Z: [4]}, sign: [4], trials}",
+  "order": "routes shuffled; ids are hashes; nothing names a case, world or gain"
+ },
+ "calls_schema": {
+  "rivals": ["E1", "E2", "volume_only"],
+  "file": "{calls: {route id: {E1: {cycles, hazard, route_interval_units}, E2: {...}, volume_only: {...}}}}; a refusal is {refused: reason} for the route or in place of one rival",
+  "volume_only": "the T627 baseline: per-gate scale sqrt(n_V / b_V)"
+ },
+ "verdicts": {
+  "primary_arm": ["PASS-HOLDOUT: E1 and E2 each within 1% on both clocks in all 4 primary runs, and each one's route ratio (sum of per-gate scales, world 1 over world 2) within 1% of the true ratio of proper intervals for both sign patterns",
+                  "FAIL-HOLDOUT (naming the estimator that failed): otherwise"],
+  "baseline": ["BASELINE-BIASED: the volume-only call outside 1% on at least one clock in every primary run (registered expectation)", "BASELINE-NOT-BIASED: otherwise"],
+  "consistency_arm": ["CONSISTENCY-AS-REGISTERED: no primary route flagged; both volume-efficiency routes flagged, with E2 within 1% and E1 outside 1% in both; neither side of either collision pair flagged; the transfer route flagged",
+                      "CONSISTENCY-NOT-AS-REGISTERED: otherwise, with the failing items listed"],
+  "structure": ["COLLISIONS-EXACT: both pairs have identical counts in all three channels, identical signs and trials, and 1% bands disjoint on at least one clock: |X - Y| > 0.01 (|X| + |Y|)",
+                "COLLISION-BROKEN: otherwise (a generator fault, reported)"],
+  "transfer": "reported on its own: E2 and E1 within 1% on both clocks or not, and whether the route is flagged",
+  "refusal": "a refused or missing call stays in the denominator and counts as a miss"
+ }
+}

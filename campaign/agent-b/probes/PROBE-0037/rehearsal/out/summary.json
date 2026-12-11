@@ -1,0 +1,10 @@
+{
+ "collision-broken": "PASS-HOLDOUT; BASELINE-BIASED; CONSISTENCY-AS-REGISTERED; COLLISION-BROKEN; transfer: E2 within 1%; E1 outside 1%; flagged",
+ "public-r1": "PASS-HOLDOUT; BASELINE-BIASED; CONSISTENCY-AS-REGISTERED; COLLISIONS-EXACT; transfer: E2 within 1%; E1 outside 1%; flagged",
+ "public-r2": "PASS-HOLDOUT; BASELINE-BIASED; CONSISTENCY-AS-REGISTERED; COLLISIONS-EXACT; transfer: E2 within 1%; E1 outside 1%; flagged",
+ "public-r3": "PASS-HOLDOUT; BASELINE-BIASED; CONSISTENCY-AS-REGISTERED; COLLISIONS-EXACT; transfer: E2 within 1%; E1 outside 1%; flagged",
+ "public-r4": "PASS-HOLDOUT; BASELINE-BIASED; CONSISTENCY-AS-REGISTERED; COLLISIONS-EXACT; transfer: E2 within 1%; E1 outside 1%; flagged",
+ "public-r5": "PASS-HOLDOUT; BASELINE-BIASED; CONSISTENCY-AS-REGISTERED; COLLISIONS-EXACT; transfer: E2 within 1%; E1 outside 1%; flagged",
+ "unregistered-V-gain-on-a-primary-route": "FAIL-HOLDOUT (E1 FAIL, E2 PASS); BASELINE-BIASED; CONSISTENCY-NOT-AS-REGISTERED; COLLISIONS-EXACT; transfer: E2 within 1%; E1 outside 1%; flagged",
+ "volume-only-as-E1-E2": "FAIL-HOLDOUT (E1 FAIL, E2 FAIL); BASELINE-BIASED; CONSISTENCY-NOT-AS-REGISTERED; COLLISIONS-EXACT; transfer: E2 outside 1%; E1 outside 1%; flagged"
+}
