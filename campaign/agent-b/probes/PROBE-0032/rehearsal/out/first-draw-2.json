@@ -1,0 +1,1444 @@
+{
+ "readings": {
+  "lab": {
+   "K": [
+    {
+     "label": "K lab 0",
+     "ln_rho": 1.2660277148518932,
+     "s": 0.004
+    },
+    {
+     "label": "K lab 1",
+     "ln_rho": 1.2645876341462419,
+     "s": 0.004
+    }
+   ],
+   "Lu": [
+    {
+     "label": "Lu lab 0",
+     "ln_rho": -2.1024558237299535,
+     "s": 0.004
+    },
+    {
+     "label": "Lu lab 1",
+     "ln_rho": -2.1007126808818137,
+     "s": 0.004
+    }
+   ],
+   "Rb": [
+    {
+     "label": "Rb lab 0",
+     "ln_rho": -2.2934866724018392,
+     "s": 0.004
+    },
+    {
+     "label": "Rb lab 1",
+     "ln_rho": -2.297901483153627,
+     "s": 0.004
+    },
+    {
+     "label": "Rb lab 2",
+     "ln_rho": -2.292818422453241,
+     "s": 0.004
+    }
+   ],
+   "Re": [
+    {
+     "label": "Re lab 0",
+     "ln_rho": -2.222422928251578,
+     "s": 0.004
+    },
+    {
+     "label": "Re lab 1",
+     "ln_rho": -2.2192503853889516,
+     "s": 0.004
+    }
+   ],
+   "Sm": [
+    {
+     "label": "Sm lab 0",
+     "ln_rho": -3.401190431947074,
+     "s": 0.004
+    },
+    {
+     "label": "Sm lab 1",
+     "ln_rho": -3.40233395518224,
+     "s": 0.004
+    }
+   ]
+  },
+  "rows": [
+   {
+    "closure": {
+     "cls": "C0"
+    },
+    "environment": "meteoritic",
+    "epoch": "old",
+    "id": "chondrites/Rb",
+    "interaction": "beta/alpha",
+    "measurements": [
+     {
+      "label": "isochron 0",
+      "lnR": -2.296510168315114,
+      "s": 0.004
+     }
+    ],
+    "nuclide": "Rb",
+    "object": "chondrites",
+    "role": "primary"
+   },
+   {
+    "closure": {
+     "cls": "C0"
+    },
+    "environment": "meteoritic",
+    "epoch": "old",
+    "id": "chondrites/Lu",
+    "interaction": "beta/alpha",
+    "measurements": [
+     {
+      "label": "isochron 0",
+      "lnR": -2.060980433522653,
+      "s": 0.004
+     }
+    ],
+    "nuclide": "Lu",
+    "object": "chondrites",
+    "role": "primary"
+   },
+   {
+    "closure": {
+     "cls": "C0"
+    },
+    "environment": "meteoritic",
+    "epoch": "old",
+    "id": "chondrites/Re",
+    "interaction": "beta/alpha",
+    "measurements": [
+     {
+      "label": "isochron 0",
+      "lnR": -2.228681715755621,
+      "s": 0.004
+     }
+    ],
+    "nuclide": "Re",
+    "object": "chondrites",
+    "role": "primary"
+   },
+   {
+    "closure": {
+     "cls": "C0"
+    },
+    "environment": "meteoritic",
+    "epoch": "old",
+    "id": "chondrites/Sm",
+    "interaction": "alpha/alpha",
+    "measurements": [
+     {
+      "label": "isochron 0",
+      "lnR": -3.404093576153416,
+      "s": 0.004
+     },
+     {
+      "label": "isochron 1",
+      "lnR": -3.4046876852066994,
+      "s": 0.004
+     }
+    ],
+    "nuclide": "Sm",
+    "object": "chondrites",
+    "role": "primary"
+   },
+   {
+    "closure": {
+     "cls": "C0"
+    },
+    "environment": "meteoritic",
+    "epoch": "old",
+    "id": "angrite/Lu",
+    "interaction": "beta/alpha",
+    "measurements": [
+     {
+      "label": "isochron 0",
+      "lnR": -2.053977765814512,
+      "s": 0.004
+     }
+    ],
+    "nuclide": "Lu",
+    "object": "angrite",
+    "role": "primary"
+   },
+   {
+    "closure": {
+     "cls": "C0"
+    },
+    "environment": "meteoritic",
+    "epoch": "old",
+    "id": "angrite/Sm",
+    "interaction": "alpha/alpha",
+    "measurements": [
+     {
+      "label": "isochron 0",
+      "lnR": -3.4016495340692967,
+      "s": 0.004
+     }
+    ],
+    "nuclide": "Sm",
+    "object": "angrite",
+    "role": "primary"
+   },
+   {
+    "closure": {
+     "cls": "C0"
+    },
+    "environment": "meteoritic",
+    "epoch": "old",
+    "id": "angrite/Rb",
+    "interaction": "beta/alpha",
+    "measurements": [
+     {
+      "label": "isochron 0",
+      "lnR": -2.289682585033781,
+      "s": 0.004
+     },
+     {
+      "label": "isochron 1",
+      "lnR": -2.3039860802125744,
+      "s": 0.004
+     }
+    ],
+    "nuclide": "Rb",
+    "object": "angrite",
+    "role": "primary"
+   },
+   {
+    "closure": {
+     "cls": "C0"
+    },
+    "environment": "meteoritic",
+    "epoch": "old",
+    "id": "eucrite/Lu",
+    "interaction": "beta/alpha",
+    "measurements": [
+     {
+      "label": "isochron 0",
+      "lnR": -2.056122188695978,
+      "s": 0.004
+     },
+     {
+      "label": "isochron 1",
+      "lnR": -2.0635932305711067,
+      "s": 0.004
+     }
+    ],
+    "nuclide": "Lu",
+    "object": "eucrite",
+    "role": "primary"
+   },
+   {
+    "closure": {
+     "cls": "C0"
+    },
+    "environment": "meteoritic",
+    "epoch": "old",
+    "id": "eucrite/Sm",
+    "interaction": "alpha/alpha",
+    "measurements": [
+     {
+      "label": "isochron 0",
+      "lnR": -3.3996066527854754,
+      "s": 0.004
+     },
+     {
+      "label": "isochron 1",
+      "lnR": -3.397992177402505,
+      "s": 0.004
+     }
+    ],
+    "nuclide": "Sm",
+    "object": "eucrite",
+    "role": "primary"
+   },
+   {
+    "closure": {
+     "cls": "C0"
+    },
+    "environment": "meteoritic",
+    "epoch": "old",
+    "id": "iron group/Re",
+    "interaction": "beta/alpha",
+    "measurements": [
+     {
+      "label": "isochron 0",
+      "lnR": -2.223172170233597,
+      "s": 0.004
+     }
+    ],
+    "nuclide": "Re",
+    "object": "iron group",
+    "role": "primary"
+   },
+   {
+    "closure": {
+     "cls": "C0"
+    },
+    "environment": "terrestrial",
+    "epoch": "middle",
+    "id": "layered intrusion/Rb",
+    "interaction": "beta/alpha",
+    "measurements": [
+     {
+      "label": "isochron 0",
+      "lnR": -2.298213453174373,
+      "s": 0.004
+     }
+    ],
+    "nuclide": "Rb",
+    "object": "layered intrusion",
+    "role": "primary"
+   },
+   {
+    "closure": {
+     "cls": "C0"
+    },
+    "environment": "terrestrial",
+    "epoch": "middle",
+    "id": "layered intrusion/Lu",
+    "interaction": "beta/alpha",
+    "measurements": [
+     {
+      "label": "isochron 0",
+      "lnR": -2.1043357816533472,
+      "s": 0.004
+     }
+    ],
+    "nuclide": "Lu",
+    "object": "layered intrusion",
+    "role": "primary"
+   },
+   {
+    "closure": {
+     "cls": "C0"
+    },
+    "environment": "terrestrial",
+    "epoch": "middle",
+    "id": "layered intrusion/Sm",
+    "interaction": "alpha/alpha",
+    "measurements": [
+     {
+      "label": "isochron 0",
+      "lnR": -3.396552406053152,
+      "s": 0.004
+     }
+    ],
+    "nuclide": "Sm",
+    "object": "layered intrusion",
+    "role": "primary"
+   },
+   {
+    "closure": {
+     "cls": "C0"
+    },
+    "environment": "terrestrial",
+    "epoch": "middle",
+    "id": "layered intrusion/K",
+    "interaction": "capture/alpha",
+    "measurements": [
+     {
+      "label": "isochron 0",
+      "lnR": 1.268815980616266,
+      "s": 0.004
+     }
+    ],
+    "nuclide": "K",
+    "object": "layered intrusion",
+    "role": "primary"
+   },
+   {
+    "closure": {
+     "cls": "C0"
+    },
+    "environment": "terrestrial",
+    "epoch": "middle",
+    "id": "layered intrusion/Re",
+    "interaction": "beta/alpha",
+    "measurements": [
+     {
+      "label": "isochron 0",
+      "lnR": -2.2143851623264905,
+      "s": 0.004
+     }
+    ],
+    "nuclide": "Re",
+    "object": "layered intrusion",
+    "role": "primary"
+   },
+   {
+    "closure": {
+     "cls": "C0"
+    },
+    "environment": "terrestrial",
+    "epoch": "middle",
+    "id": "pegmatite/Rb",
+    "interaction": "beta/alpha",
+    "measurements": [
+     {
+      "label": "isochron 0",
+      "lnR": -2.310103148103283,
+      "s": 0.004
+     },
+     {
+      "label": "isochron 1",
+      "lnR": -2.3074446989144284,
+      "s": 0.004
+     }
+    ],
+    "nuclide": "Rb",
+    "object": "pegmatite",
+    "role": "primary"
+   },
+   {
+    "closure": {
+     "cls": "C0"
+    },
+    "environment": "terrestrial",
+    "epoch": "middle",
+    "id": "pegmatite/Lu",
+    "interaction": "beta/alpha",
+    "measurements": [
+     {
+      "label": "isochron 0",
+      "lnR": -2.096257583034761,
+      "s": 0.004
+     }
+    ],
+    "nuclide": "Lu",
+    "object": "pegmatite",
+    "role": "primary"
+   },
+   {
+    "closure": {
+     "cls": "C0"
+    },
+    "environment": "terrestrial",
+    "epoch": "young",
+    "id": "porphyry/Re",
+    "interaction": "beta/alpha",
+    "measurements": [
+     {
+      "label": "isochron 0",
+      "lnR": -2.216978693654184,
+      "s": 0.004
+     }
+    ],
+    "nuclide": "Re",
+    "object": "porphyry",
+    "role": "primary"
+   },
+   {
+    "closure": {
+     "cls": "C0"
+    },
+    "environment": "terrestrial",
+    "epoch": "young",
+    "id": "porphyry/K",
+    "interaction": "capture/alpha",
+    "measurements": [
+     {
+      "label": "isochron 0",
+      "lnR": 1.2702046087133225,
+      "s": 0.004
+     }
+    ],
+    "nuclide": "K",
+    "object": "porphyry",
+    "role": "primary"
+   },
+   {
+    "closure": {
+     "cls": "C0"
+    },
+    "environment": "terrestrial",
+    "epoch": "young",
+    "id": "tuff/K",
+    "interaction": "capture/alpha",
+    "measurements": [
+     {
+      "label": "isochron 0",
+      "lnR": 1.2705843777652106,
+      "s": 0.004
+     }
+    ],
+    "nuclide": "K",
+    "object": "tuff",
+    "role": "primary"
+   },
+   {
+    "closure": {
+     "cls": "C0"
+    },
+    "environment": "terrestrial",
+    "epoch": "young",
+    "id": "tuff/Rb",
+    "interaction": "beta/alpha",
+    "measurements": [
+     {
+      "label": "isochron 0",
+      "lnR": -2.294241536338476,
+      "s": 0.004
+     }
+    ],
+    "nuclide": "Rb",
+    "object": "tuff",
+    "role": "primary"
+   }
+  ],
+  "s_ln_U": 0.001
+ },
+ "score": {
+  "comparisons": 56,
+  "cross_environment_pairs_scoreable": 19,
+  "cross_epoch_pairs_scoreable": 24,
+  "dropped": [],
+  "epoch_classes": [
+   "middle",
+   "old",
+   "young"
+  ],
+  "identity_outside": [
+   "angrite/Lu",
+   "chondrites/Lu",
+   "eucrite/Lu"
+  ],
+  "identity_rows_scoreable": [
+   "angrite/Lu",
+   "angrite/Rb",
+   "angrite/Sm",
+   "chondrites/Lu",
+   "chondrites/Rb",
+   "chondrites/Re",
+   "chondrites/Sm",
+   "eucrite/Lu",
+   "eucrite/Sm",
+   "iron group/Re",
+   "layered intrusion/K",
+   "layered intrusion/Lu",
+   "layered intrusion/Rb",
+   "layered intrusion/Re",
+   "layered intrusion/Sm",
+   "pegmatite/Lu",
+   "pegmatite/Rb",
+   "porphyry/K",
+   "porphyry/Re",
+   "tuff/K",
+   "tuff/Rb"
+  ],
+  "identity_unresolved": [],
+  "interaction_classes": [
+   "alpha/alpha",
+   "beta/alpha",
+   "capture/alpha"
+  ],
+  "limit": 4.290126431169618,
+  "pairs": [
+   {
+    "a": "chondrites/Rb",
+    "b": "angrite/Rb",
+    "nuclide": "Rb",
+    "spans_environments": false,
+    "spans_epochs": false,
+    "state": "inside",
+    "z_range": [
+     -1.2069576093366032,
+     1.3215669995618864
+    ]
+   },
+   {
+    "a": "chondrites/Rb",
+    "b": "layered intrusion/Rb",
+    "nuclide": "Rb",
+    "spans_environments": true,
+    "spans_epochs": true,
+    "state": "inside",
+    "z_range": [
+     0.30110106856865665,
+     0.30110106856865665
+    ]
+   },
+   {
+    "a": "chondrites/Rb",
+    "b": "pegmatite/Rb",
+    "nuclide": "Rb",
+    "spans_environments": true,
+    "spans_epochs": true,
+    "state": "inside",
+    "z_range": [
+     1.932970183966769,
+     2.4029220461865504
+    ]
+   },
+   {
+    "a": "chondrites/Rb",
+    "b": "tuff/Rb",
+    "nuclide": "Rb",
+    "spans_environments": true,
+    "spans_epochs": true,
+    "state": "inside",
+    "z_range": [
+     -0.401041263674355,
+     -0.401041263674355
+    ]
+   },
+   {
+    "a": "chondrites/Lu",
+    "b": "angrite/Lu",
+    "nuclide": "Lu",
+    "spans_environments": false,
+    "spans_epochs": false,
+    "state": "inside",
+    "z_range": [
+     -1.237908455705671,
+     -1.237908455705671
+    ]
+   },
+   {
+    "a": "chondrites/Lu",
+    "b": "eucrite/Lu",
+    "nuclide": "Lu",
+    "spans_environments": false,
+    "spans_epochs": false,
+    "state": "inside",
+    "z_range": [
+     -0.8588244654015823,
+     0.46188162770641994
+    ]
+   },
+   {
+    "a": "chondrites/Lu",
+    "b": "layered intrusion/Lu",
+    "nuclide": "Lu",
+    "spans_environments": true,
+    "spans_epochs": true,
+    "state": "outside",
+    "z_range": [
+     7.664215165979323,
+     7.664215165979323
+    ]
+   },
+   {
+    "a": "chondrites/Lu",
+    "b": "pegmatite/Lu",
+    "nuclide": "Lu",
+    "spans_environments": true,
+    "spans_epochs": true,
+    "state": "outside",
+    "z_range": [
+     6.236177910235784,
+     6.236177910235784
+    ]
+   },
+   {
+    "a": "chondrites/Re",
+    "b": "iron group/Re",
+    "nuclide": "Re",
+    "spans_environments": false,
+    "spans_epochs": false,
+    "state": "inside",
+    "z_range": [
+     -0.973959249969784,
+     -0.973959249969784
+    ]
+   },
+   {
+    "a": "chondrites/Re",
+    "b": "layered intrusion/Re",
+    "nuclide": "Re",
+    "spans_environments": true,
+    "spans_epochs": true,
+    "state": "inside",
+    "z_range": [
+     -2.5272974693334715,
+     -2.5272974693334715
+    ]
+   },
+   {
+    "a": "chondrites/Re",
+    "b": "porphyry/Re",
+    "nuclide": "Re",
+    "spans_environments": true,
+    "spans_epochs": true,
+    "state": "inside",
+    "z_range": [
+     -2.068821572075522,
+     -2.068821572075522
+    ]
+   },
+   {
+    "a": "chondrites/Sm",
+    "b": "angrite/Sm",
+    "nuclide": "Sm",
+    "spans_environments": false,
+    "spans_epochs": false,
+    "state": "inside",
+    "z_range": [
+     -0.537074317881766,
+     -0.4320496827965349
+    ]
+   },
+   {
+    "a": "chondrites/Sm",
+    "b": "eucrite/Sm",
+    "nuclide": "Sm",
+    "spans_environments": false,
+    "spans_epochs": false,
+    "state": "inside",
+    "z_range": [
+     -1.1836097429583219,
+     -0.7931834850338243
+    ]
+   },
+   {
+    "a": "chondrites/Sm",
+    "b": "layered intrusion/Sm",
+    "nuclide": "Sm",
+    "spans_environments": true,
+    "spans_epochs": true,
+    "state": "inside",
+    "z_range": [
+     -1.4381277640797687,
+     -1.3331031289945376
+    ]
+   },
+   {
+    "a": "angrite/Lu",
+    "b": "eucrite/Lu",
+    "nuclide": "Lu",
+    "spans_environments": false,
+    "spans_epochs": false,
+    "state": "inside",
+    "z_range": [
+     0.37908399030408874,
+     1.699790083412091
+    ]
+   },
+   {
+    "a": "angrite/Lu",
+    "b": "layered intrusion/Lu",
+    "nuclide": "Lu",
+    "spans_environments": true,
+    "spans_epochs": true,
+    "state": "outside",
+    "z_range": [
+     8.902123621684995,
+     8.902123621684995
+    ]
+   },
+   {
+    "a": "angrite/Lu",
+    "b": "pegmatite/Lu",
+    "nuclide": "Lu",
+    "spans_environments": true,
+    "spans_epochs": true,
+    "state": "outside",
+    "z_range": [
+     7.474086365941456,
+     7.474086365941456
+    ]
+   },
+   {
+    "a": "angrite/Sm",
+    "b": "eucrite/Sm",
+    "nuclide": "Sm",
+    "spans_environments": false,
+    "spans_epochs": false,
+    "state": "inside",
+    "z_range": [
+     -0.6465354250765559,
+     -0.36113380223728947
+    ]
+   },
+   {
+    "a": "angrite/Sm",
+    "b": "layered intrusion/Sm",
+    "nuclide": "Sm",
+    "spans_environments": true,
+    "spans_epochs": true,
+    "state": "inside",
+    "z_range": [
+     -0.9010534461980026,
+     -0.9010534461980026
+    ]
+   },
+   {
+    "a": "angrite/Rb",
+    "b": "layered intrusion/Rb",
+    "nuclide": "Rb",
+    "spans_environments": true,
+    "spans_epochs": true,
+    "state": "inside",
+    "z_range": [
+     -1.0204659309932298,
+     1.5080586779052598
+    ]
+   },
+   {
+    "a": "angrite/Rb",
+    "b": "pegmatite/Rb",
+    "nuclide": "Rb",
+    "spans_environments": true,
+    "spans_epochs": true,
+    "state": "inside",
+    "z_range": [
+     0.6114031844048825,
+     3.6098796555231534
+    ]
+   },
+   {
+    "a": "angrite/Rb",
+    "b": "tuff/Rb",
+    "nuclide": "Rb",
+    "spans_environments": true,
+    "spans_epochs": true,
+    "state": "inside",
+    "z_range": [
+     -1.7226082632362414,
+     0.8059163456622481
+    ]
+   },
+   {
+    "a": "eucrite/Lu",
+    "b": "layered intrusion/Lu",
+    "nuclide": "Lu",
+    "spans_environments": true,
+    "spans_epochs": true,
+    "state": "outside",
+    "z_range": [
+     7.202333538272903,
+     8.523039631380906
+    ]
+   },
+   {
+    "a": "eucrite/Lu",
+    "b": "pegmatite/Lu",
+    "nuclide": "Lu",
+    "spans_environments": true,
+    "spans_epochs": true,
+    "state": "outside",
+    "z_range": [
+     5.774296282529365,
+     7.095002375637367
+    ]
+   },
+   {
+    "a": "eucrite/Sm",
+    "b": "layered intrusion/Sm",
+    "nuclide": "Sm",
+    "spans_environments": true,
+    "spans_epochs": true,
+    "state": "inside",
+    "z_range": [
+     -0.5399196439607132,
+     -0.2545180211214467
+    ]
+   },
+   {
+    "a": "iron group/Re",
+    "b": "layered intrusion/Re",
+    "nuclide": "Re",
+    "spans_environments": true,
+    "spans_epochs": true,
+    "state": "inside",
+    "z_range": [
+     -1.5533382193636875,
+     -1.5533382193636875
+    ]
+   },
+   {
+    "a": "iron group/Re",
+    "b": "porphyry/Re",
+    "nuclide": "Re",
+    "spans_environments": true,
+    "spans_epochs": true,
+    "state": "inside",
+    "z_range": [
+     -1.0948623221057376,
+     -1.0948623221057376
+    ]
+   },
+   {
+    "a": "layered intrusion/Rb",
+    "b": "pegmatite/Rb",
+    "nuclide": "Rb",
+    "spans_environments": false,
+    "spans_epochs": false,
+    "state": "inside",
+    "z_range": [
+     1.6318691153981124,
+     2.1018209776178938
+    ]
+   },
+   {
+    "a": "layered intrusion/Rb",
+    "b": "tuff/Rb",
+    "nuclide": "Rb",
+    "spans_environments": false,
+    "spans_epochs": true,
+    "state": "inside",
+    "z_range": [
+     -0.7021423322430117,
+     -0.7021423322430117
+    ]
+   },
+   {
+    "a": "layered intrusion/Lu",
+    "b": "pegmatite/Lu",
+    "nuclide": "Lu",
+    "spans_environments": false,
+    "spans_epochs": false,
+    "state": "inside",
+    "z_range": [
+     -1.4280372557435388,
+     -1.4280372557435388
+    ]
+   },
+   {
+    "a": "layered intrusion/K",
+    "b": "porphyry/K",
+    "nuclide": "K",
+    "spans_environments": false,
+    "spans_epochs": true,
+    "state": "inside",
+    "z_range": [
+     -0.24547708599371132,
+     -0.24547708599371132
+    ]
+   },
+   {
+    "a": "layered intrusion/K",
+    "b": "tuff/K",
+    "nuclide": "K",
+    "spans_environments": false,
+    "spans_epochs": true,
+    "state": "inside",
+    "z_range": [
+     -0.312611403962423,
+     -0.312611403962423
+    ]
+   },
+   {
+    "a": "layered intrusion/Re",
+    "b": "porphyry/Re",
+    "nuclide": "Re",
+    "spans_environments": false,
+    "spans_epochs": true,
+    "state": "inside",
+    "z_range": [
+     0.4584758972579499,
+     0.4584758972579499
+    ]
+   },
+   {
+    "a": "pegmatite/Rb",
+    "b": "tuff/Rb",
+    "nuclide": "Rb",
+    "spans_environments": false,
+    "spans_epochs": true,
+    "state": "inside",
+    "z_range": [
+     -2.8039633098609054,
+     -2.334011447641124
+    ]
+   },
+   {
+    "a": "porphyry/K",
+    "b": "tuff/K",
+    "nuclide": "K",
+    "spans_environments": false,
+    "spans_epochs": false,
+    "state": "inside",
+    "z_range": [
+     -0.06713431796871165,
+     -0.06713431796871165
+    ]
+   }
+  ],
+  "rows": {
+   "angrite/Lu": {
+    "environment": "meteoritic",
+    "epoch": "old",
+    "f_range": [
+     0.04673491506730176,
+     0.048478057915441575
+    ],
+    "identity": "outside",
+    "interaction": "beta/alpha",
+    "n_variants": 2,
+    "nuclide": "Lu",
+    "object": "angrite",
+    "role": "primary",
+    "transfer_scoreable": true,
+    "z_range": [
+     8.135504466204516,
+     8.438946687204634
+    ]
+   },
+   "angrite/Rb": {
+    "environment": "meteoritic",
+    "epoch": "old",
+    "f_range": [
+     -0.011167657759333594,
+     0.008218898119845885
+    ],
+    "identity": "inside",
+    "interaction": "beta/alpha",
+    "n_variants": 6,
+    "nuclide": "Rb",
+    "object": "angrite",
+    "role": "primary",
+    "transfer_scoreable": true,
+    "z_range": [
+     -1.944039685260253,
+     1.430726519241464
+    ]
+   },
+   "angrite/Sm": {
+    "environment": "meteoritic",
+    "epoch": "old",
+    "f_range": [
+     -0.0004591021222228875,
+     0.000684421112943312
+    ],
+    "identity": "inside",
+    "interaction": "alpha/alpha",
+    "n_variants": 2,
+    "nuclide": "Sm",
+    "object": "angrite",
+    "role": "primary",
+    "transfer_scoreable": true,
+    "z_range": [
+     -0.07991942128084656,
+     0.11914242302776169
+    ]
+   },
+   "chondrites/Lu": {
+    "environment": "meteoritic",
+    "epoch": "old",
+    "f_range": [
+     0.03973224735916059,
+     0.0414753902073004
+    ],
+    "identity": "outside",
+    "interaction": "beta/alpha",
+    "n_variants": 2,
+    "nuclide": "Lu",
+    "object": "chondrites",
+    "role": "primary",
+    "transfer_scoreable": true,
+    "z_range": [
+     6.916496486134641,
+     7.21993870713476
+    ]
+   },
+   "chondrites/Rb": {
+    "environment": "meteoritic",
+    "epoch": "old",
+    "f_range": [
+     -0.0036917458618730414,
+     0.0013913148385129581
+    ],
+    "identity": "inside",
+    "interaction": "beta/alpha",
+    "n_variants": 3,
+    "nuclide": "Rb",
+    "object": "chondrites",
+    "role": "primary",
+    "transfer_scoreable": true,
+    "z_range": [
+     -0.6426504660190065,
+     0.24219682578471605
+    ]
+   },
+   "chondrites/Re": {
+    "environment": "meteoritic",
+    "epoch": "old",
+    "f_range": [
+     -0.009431330366669322,
+     -0.00625878750404274
+    ],
+    "identity": "inside",
+    "interaction": "beta/alpha",
+    "n_variants": 2,
+    "nuclide": "Re",
+    "object": "chondrites",
+    "role": "primary",
+    "transfer_scoreable": true,
+    "z_range": [
+     -1.641783882773588,
+     -1.089515057828573
+    ]
+   },
+   "chondrites/Sm": {
+    "environment": "meteoritic",
+    "epoch": "old",
+    "f_range": [
+     -0.0034972532596255768,
+     -0.0017596209711761013
+    ],
+    "identity": "inside",
+    "interaction": "alpha/alpha",
+    "n_variants": 4,
+    "nuclide": "Sm",
+    "object": "chondrites",
+    "role": "primary",
+    "transfer_scoreable": true,
+    "z_range": [
+     -0.608793649719044,
+     -0.3063106940328243
+    ]
+   },
+   "eucrite/Lu": {
+    "environment": "meteoritic",
+    "epoch": "old",
+    "f_range": [
+     0.03711945031070707,
+     0.04633363503397536
+    ],
+    "identity": "outside",
+    "interaction": "beta/alpha",
+    "n_variants": 4,
+    "nuclide": "Lu",
+    "object": "eucrite",
+    "role": "primary",
+    "transfer_scoreable": true,
+    "z_range": [
+     6.461666900451887,
+     8.065650578621232
+    ]
+   },
+   "eucrite/Sm": {
+    "environment": "meteoritic",
+    "epoch": "old",
+    "f_range": [
+     0.0015837791615984642,
+     0.00434177777973499
+    ],
+    "identity": "inside",
+    "interaction": "alpha/alpha",
+    "n_variants": 4,
+    "nuclide": "Sm",
+    "object": "eucrite",
+    "role": "primary",
+    "transfer_scoreable": true,
+    "z_range": [
+     0.27570056400254106,
+     0.7558064985768013
+    ]
+   },
+   "iron group/Re": {
+    "environment": "meteoritic",
+    "epoch": "old",
+    "f_range": [
+     -0.003921784844645337,
+     -0.0007492419820187557
+    ],
+    "identity": "inside",
+    "interaction": "beta/alpha",
+    "n_variants": 2,
+    "nuclide": "Re",
+    "object": "iron group",
+    "role": "primary",
+    "transfer_scoreable": true,
+    "z_range": [
+     -0.682695112918441,
+     -0.13042628797342612
+    ]
+   },
+   "layered intrusion/K": {
+    "environment": "terrestrial",
+    "epoch": "middle",
+    "f_range": [
+     0.0027882657643727438,
+     0.004228346470024125
+    ],
+    "identity": "inside",
+    "interaction": "capture/alpha",
+    "n_variants": 2,
+    "nuclide": "K",
+    "object": "layered intrusion",
+    "role": "primary",
+    "transfer_scoreable": true,
+    "z_range": [
+     0.4853747684435294,
+     0.736060642070349
+    ]
+   },
+   "layered intrusion/Lu": {
+    "environment": "terrestrial",
+    "epoch": "middle",
+    "f_range": [
+     -0.003623100771533494,
+     -0.0018799579233936825
+    ],
+    "identity": "inside",
+    "interaction": "beta/alpha",
+    "n_variants": 2,
+    "nuclide": "Lu",
+    "object": "layered intrusion",
+    "role": "primary",
+    "transfer_scoreable": true,
+    "z_range": [
+     -0.6307008895998311,
+     -0.32725866859971364
+    ]
+   },
+   "layered intrusion/Rb": {
+    "environment": "terrestrial",
+    "epoch": "middle",
+    "f_range": [
+     -0.005395030721132343,
+     -0.00031197002074634383
+    ],
+    "identity": "inside",
+    "interaction": "beta/alpha",
+    "n_variants": 3,
+    "nuclide": "Rb",
+    "object": "layered intrusion",
+    "role": "primary",
+    "transfer_scoreable": true,
+    "z_range": [
+     -0.9391543017436966,
+     -0.05430700993997396
+    ]
+   },
+   "layered intrusion/Re": {
+    "environment": "terrestrial",
+    "epoch": "middle",
+    "f_range": [
+     0.004865223062461066,
+     0.008037765925087648
+    ],
+    "identity": "inside",
+    "interaction": "beta/alpha",
+    "n_variants": 2,
+    "nuclide": "Re",
+    "object": "layered intrusion",
+    "role": "primary",
+    "transfer_scoreable": true,
+    "z_range": [
+     0.8469266264148242,
+     1.399195451359839
+    ]
+   },
+   "layered intrusion/Sm": {
+    "environment": "terrestrial",
+    "epoch": "middle",
+    "f_range": [
+     0.004638025893922038,
+     0.005781549129088237
+    ],
+    "identity": "inside",
+    "interaction": "alpha/alpha",
+    "n_variants": 2,
+    "nuclide": "Sm",
+    "object": "layered intrusion",
+    "role": "primary",
+    "transfer_scoreable": true,
+    "z_range": [
+     0.8073766758757784,
+     1.0064385201843866
+    ]
+   },
+   "pegmatite/Lu": {
+    "environment": "terrestrial",
+    "epoch": "middle",
+    "f_range": [
+     0.00445509784705278,
+     0.006198240695192592
+    ],
+    "identity": "inside",
+    "interaction": "beta/alpha",
+    "n_variants": 2,
+    "nuclide": "Lu",
+    "object": "pegmatite",
+    "role": "primary",
+    "transfer_scoreable": true,
+    "z_range": [
+     0.7755329902682241,
+     1.0789752112683415
+    ]
+   },
+   "pegmatite/Rb": {
+    "environment": "terrestrial",
+    "epoch": "middle",
+    "f_range": [
+     -0.017284725650042354,
+     -0.009543215760801527
+    ],
+    "identity": "inside",
+    "interaction": "beta/alpha",
+    "n_variants": 6,
+    "nuclide": "Rb",
+    "object": "pegmatite",
+    "role": "primary",
+    "transfer_scoreable": true,
+    "z_range": [
+     -3.008884524996699,
+     -1.6612606299198016
+    ]
+   },
+   "porphyry/K": {
+    "environment": "terrestrial",
+    "epoch": "young",
+    "f_range": [
+     0.004176893861429276,
+     0.005616974567080657
+    ],
+    "identity": "inside",
+    "interaction": "capture/alpha",
+    "n_variants": 2,
+    "nuclide": "K",
+    "object": "porphyry",
+    "role": "primary",
+    "transfer_scoreable": true,
+    "z_range": [
+     0.7271038925733518,
+     0.9777897662001716
+    ]
+   },
+   "porphyry/Re": {
+    "environment": "terrestrial",
+    "epoch": "young",
+    "f_range": [
+     0.0022716917347676002,
+     0.005444234597394182
+    ],
+    "identity": "inside",
+    "interaction": "beta/alpha",
+    "n_variants": 2,
+    "nuclide": "Re",
+    "object": "porphyry",
+    "role": "primary",
+    "transfer_scoreable": true,
+    "z_range": [
+     0.39545077224227676,
+     0.9477195971872917
+    ]
+   },
+   "tuff/K": {
+    "environment": "terrestrial",
+    "epoch": "young",
+    "f_range": [
+     0.004556662913317355,
+     0.005996743618968736
+    ],
+    "identity": "inside",
+    "interaction": "capture/alpha",
+    "n_variants": 2,
+    "nuclide": "K",
+    "object": "tuff",
+    "role": "primary",
+    "transfer_scoreable": true,
+    "z_range": [
+     0.7932131989305464,
+     1.0438990725573662
+    ]
+   },
+   "tuff/Rb": {
+    "environment": "terrestrial",
+    "epoch": "young",
+    "f_range": [
+     -0.0014231138852349723,
+     0.0036599468151510273
+    ],
+    "identity": "inside",
+    "interaction": "beta/alpha",
+    "n_variants": 3,
+    "nuclide": "Rb",
+    "object": "tuff",
+    "role": "primary",
+    "transfer_scoreable": true,
+    "z_range": [
+     -0.24773232929971,
+     0.6371149625040127
+    ]
+   }
+  },
+  "transfer_outside": [
+   {
+    "a": "chondrites/Lu",
+    "b": "layered intrusion/Lu",
+    "nuclide": "Lu",
+    "spans_environments": true,
+    "spans_epochs": true,
+    "state": "outside",
+    "z_range": [
+     7.664215165979323,
+     7.664215165979323
+    ]
+   },
+   {
+    "a": "chondrites/Lu",
+    "b": "pegmatite/Lu",
+    "nuclide": "Lu",
+    "spans_environments": true,
+    "spans_epochs": true,
+    "state": "outside",
+    "z_range": [
+     6.236177910235784,
+     6.236177910235784
+    ]
+   },
+   {
+    "a": "angrite/Lu",
+    "b": "layered intrusion/Lu",
+    "nuclide": "Lu",
+    "spans_environments": true,
+    "spans_epochs": true,
+    "state": "outside",
+    "z_range": [
+     8.902123621684995,
+     8.902123621684995
+    ]
+   },
+   {
+    "a": "angrite/Lu",
+    "b": "pegmatite/Lu",
+    "nuclide": "Lu",
+    "spans_environments": true,
+    "spans_epochs": true,
+    "state": "outside",
+    "z_range": [
+     7.474086365941456,
+     7.474086365941456
+    ]
+   },
+   {
+    "a": "eucrite/Lu",
+    "b": "layered intrusion/Lu",
+    "nuclide": "Lu",
+    "spans_environments": true,
+    "spans_epochs": true,
+    "state": "outside",
+    "z_range": [
+     7.202333538272903,
+     8.523039631380906
+    ]
+   },
+   {
+    "a": "eucrite/Lu",
+    "b": "pegmatite/Lu",
+    "nuclide": "Lu",
+    "spans_environments": true,
+    "spans_epochs": true,
+    "state": "outside",
+    "z_range": [
+     5.774296282529365,
+     7.095002375637367
+    ]
+   }
+  ],
+  "transfer_unresolved": [],
+  "verdict": "FAIL-TRANSFER: 6 pairs of objects robustly apart (6 span epochs, 6 span environments)"
+ },
+ "world": "one rate depends on environment: meteoritic rows 4% off for one nuclide"
+}

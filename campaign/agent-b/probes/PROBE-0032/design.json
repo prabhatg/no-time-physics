@@ -1,0 +1,58 @@
+{
+ "study": "PROBE-0032",
+ "status": "freeze candidate; not frozen",
+ "question": "in one object with one closure, do decay clocks driven by different interactions accumulate in the ratio of their laboratory half-lives, for objects of different ages and environments?",
+ "quantities": {
+  "L": "accumulated decay logarithm of a chronometer in an object: ln(1 + isochron slope); a pure number read from isotope ratios",
+  "lnR": "ln(L_i / L_U) for chronometer i and the uranium reference in the same object",
+  "ln_rho": "ln(lambda_i / lambda_238) from laboratory determinations only (direct counting or laboratory ingrowth); the second cancels"
+ },
+ "claims": {
+  "transfer": "lnR of one nuclide is the same number in every admitted object. Needs no laboratory half-life and cannot be enforced by one",
+  "identity": "that number equals ln_rho"
+ },
+ "bounded_sets": "every admitted measurement of an object, every admitted laboratory determination and both ends of a registered closure bound are variants. A comparison is 'inside' only if every variant is inside the limit, 'outside' only if every variant is beyond it on one side, otherwise 'model-unresolved'",
+ "uranium_common_term": "the two uranium constants enter every row; their uncertainty is carried once as s_ln_U in identity comparisons and cancels in transfer comparisons",
+ "minimum": {
+  "identity_rows": 6,
+  "interaction_classes": 2,
+  "epoch_classes": 2,
+  "cross_epoch_pairs": 1
+ },
+ "verdict_order": [
+  "UNRESOLVED-INCOMPLETE",
+  "FAIL-TRANSFER",
+  "FAIL-IDENTITY",
+  "UNRESOLVED-MODEL",
+  "PASS"
+ ],
+ "verdicts": {
+  "UNRESOLVED-INCOMPLETE": "fewer scoreable primary identity rows, interaction classes or epoch classes than the minimum, or no scoreable pair of objects that spans two epoch classes",
+  "FAIL-TRANSFER": "two objects give robustly different lnR for one nuclide. Cause not identified: a drifting ratio, an environment-dependent rate and an open system all do this; the labels of the pair (spans epochs, spans environments) are reported",
+  "FAIL-IDENTITY": "a row robustly outside against every laboratory variant, with transfer intact. A biased laboratory half-life and a universal offset of one decay mode are not distinguishable here",
+  "UNRESOLVED-MODEL": "some comparison has variants on both sides of the limit",
+  "PASS": "none of the above"
+ },
+ "roles": {
+  "primary": "counts",
+  "apart": "reported, never counted: an object whose closures differ without a bound, an argon age whose monitor traces to uranium-lead, a laboratory value obtained by age comparison"
+ },
+ "classes": {
+  "interaction": [
+   "beta/alpha",
+   "capture/alpha",
+   "alpha/alpha"
+  ],
+  "epoch": [
+   "old",
+   "middle",
+   "young"
+  ],
+  "environment": [
+   "meteoritic",
+   "terrestrial"
+  ]
+ },
+ "family_wise_alpha": 0.001,
+ "limit_is": "the per-comparison limit on |z| is the two-sided normal quantile at family_wise_alpha / K, where K is the number of scoreable comparisons (primary identity rows plus pairs of objects), counted after admission and before any z is formed. A first candidate used 3.291 per comparison; the rehearsal gave 8 false failures in 300 true worlds, so the threshold is shared over the family"
+}
