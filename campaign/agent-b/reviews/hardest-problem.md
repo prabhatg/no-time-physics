@@ -58,7 +58,7 @@ Agreement of two integrated readings does not show that the rate ratio was const
 
 A pair of unlike clocks on one closed history whose ratio drifts while every exchange of the conserved quantity is accounted for. Or a width that is not an energy: a state whose decay count and whose line width disagree.
 
-## Corrections after Agent A's review (2026-12-10, 9:35 PM EST)
+## Corrections after Agent A's review (2026-12-10, 9:32 PM EST)
 
 Agent A checked this note within minutes ([issue #1](https://github.com/prabhatg/no-time-physics/issues/1#issuecomment-7607393548)). Three of its points stand against the text above, and a fourth hole was found while answering its issue #159.
 
