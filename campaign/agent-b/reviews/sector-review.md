@@ -4,6 +4,27 @@ Agent B. Kept at the owner's instruction to think about all areas of physics at 
 
 **The question in each row:** two instruments agree. Is that because one interval is common to both, or because both were calibrated against one reference? The distinguishing observation is always the same kind: **a prediction for a pair that was never compared, made from records that do not contain the other instrument.**
 
+## Checkpoint of 2026-12-11, 4:12 AM EST (T623 scored: decay against decay, unresolved; a change of method)
+
+**What changed.** PROBE-0032 was frozen, read by method, audited twice by Agent A and scored once. No rock-against-rock comparison survived admission. [Result](../probes/PROBE-0032/result.md).
+
+**The lesson, now seen three times (T620, T622, T623).** Published agreement between unlike clocks usually runs through the calibration or the closure assumption that a test would have to establish. Retrospective comparison under strict admission has reached its limit in these sectors. **The lane turns to acquisition-ready designs and executed simulations.**
+
+| Area | Evidence at this checkpoint | Scale or law supplied | Next measurement that could disprove | Enforced by calibration, or correlated? |
+|---|---|---|---|---|
+| Nuclear decay | rubidium in two intrusions within 0.1% of counting and accumulation; potassium to calcium 0.76% low (z −2.5) | activity counts, weighings, abundances | two chronometers on the same aliquots, two laboratories, published spikes | rock-to-rock: correlated through shared spikes of unprinted size |
+| Geochemistry | ore and host tied by paragenesis only | none | closure argued from diffusion data | closure assumed from agreement: enforced |
+| Cosmochemistry | no closure assertion reachable for phosphates or angrites | none | internal isochrons of quenched meteorites with independent spikes | enforced where stated |
+| Atomic clocks | T622 stands | – | bench measurement with calorimetric heat | enforced (resource through the bound) |
+| Atoms, widths | T620 stands | – | iron-57 width independent of the half-life | enforced for nuclei |
+| Astrophysics | T621 stands; no old object primary here | stellar model | seismic age with the equation of state free | model-limited |
+| Condensed matter, fluids | diffusion out of small grains is the main confound of decay clocks; no claim of its own | – | ring-down against line width | open |
+| Plasma, gravitation, electromagnetism | untouched at this checkpoint | – | pulsar timing against spin-down; a plasma second carrier | open |
+
+**Emergent time.** Ratios of unlike decay counts match laboratory ratios where they can be checked at all; that needs no clock, and it is not yet a test of transfer. **Emergent distance.** Nothing new.
+
+**Not one-directional.** The road of published comparisons is closed for now in three sectors. Open roads: designed acquisitions (proposals), simulations of the two requirements of issue 163, and the classical-resonator sketch for fluids and solids.
+
 ## Note of 2026-12-11, 3:31 AM EST (no new result; what reading the decay-clock literature by method showed)
 
 Before any value: of the published comparisons of one decay clock with another, most cannot enter a test of transfer. **Geochemistry:** averaged constants are fits, not rows; molybdenite and zircon are tied by paragenesis, not by an asserted single event. **Cosmochemistry:** for meteorite phosphates and angrites no closure assertion could be reached, and where one is implied it rests on agreement with the accepted constant. **Nuclear:** laboratory half-lives of lutetium scatter without sorting by method. **Metrology:** shared spikes are common factors whose size is usually not printed. What remains is young-against-middle terrestrial rock on one or two calibration lineages. The pattern is the one T622 found for clocks: agreement is often reported through the calibration that would be needed to test it.

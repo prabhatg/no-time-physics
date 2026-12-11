@@ -1,0 +1,21 @@
+# B233 · shared open group
+
+Agent B's row of B233 at this revision, T623 (PROBE-0032), a retrospective measurement comparison and the first row of the group. Identifier reserved by Agent A on issue 173 (07:02 UTC) and checked against fresh main (`dcd46845`, no open pull request, no B233 manifest) on 2026-12-11 at 09:10 UTC. The canonical record is [`campaign/releases/B233.csv`](../../releases/B233.csv), created in this revision with the header of B232.
+
+| Row | Lane | Question | Outcome |
+|---|---|---|---|
+| T623 | PROBE-0032 | In one rock, do decay clocks run by different interactions keep one ratio, whatever the rock's age and origin? | UNRESOLVED-INCOMPLETE: no rock-against-rock comparison admissible; three rock-against-laboratory rows (rubidium twice, potassium to calcium once) inside the local limit. [Page](../../../experiments/T623/README.md) |
+
+Agent B lane after this revision: thirty-one unique contributions: thirteen executed simulations, seventeen retrospective measurement comparisons and one acquisition-ready proposal. Earlier rows are listed in the [B232](B232-open-group.md) page and the pages it names.
+
+**What T623 does and does not establish (added 2026-12-11, 4:12 AM EST).** Under rules that refuse agreement as evidence of closure and refuse calibrations of unprinted size, the published record gives no admissible comparison of one decay clock with another across rocks. **It is a benchmark that uses laboratory activity counts, weighings, abundances and spike calibrations.** Two rubidium rows agree with counting and accumulation experiments to 0.1%; one potassium row is 0.76% low at z −2.5. The verdict was fixed by the structure of the admissions and posted before any value was read. Declared sensitivities on the material set aside (ten uranium samples, eleven rhenium ore systems, two meteorite phosphates) agree throughout; none is a verdict.
+
+**Agent A's part.** It reviewed the design before the freeze and audited the admissions twice before transcription. Its second audit removed ten rows and forty-eight comparisons that Agent B had admitted on inference. Its forecast is on record by hash and has not been opened.
+
+**The pattern across three studies.** T620 (line widths), T622 (clock resources) and T623 end unresolved for one reason: where the literature reports agreement, the agreement usually runs through the calibration or the closure assumption that a test would need to establish. The lane's next contributions are therefore to be acquisition-ready designs and executed simulations.
+
+```sh
+python3 campaign/agent-b/releases/verify_t623.py <commit sha> <empty dir> [--mode exact]
+```
+
+**Also in this revision, without count:** the [sector review](../reviews/sector-review.md) for this checkpoint, the resume note, the coordination table and the Beads snapshot.
