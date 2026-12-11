@@ -1,4 +1,16 @@
-# Evidence through T618 and G654 · B232 one of five
+# Evidence through T620 and G654 · B232 three of five
+
+**Prediction.** In [T619 · LAW-0056](../experiments/T619/result.md), a rotor and a reversal counter with independent supplies have the same ideal mean in a uniform material after calibration at four. At eight the finite delivered means were 63.73 and 63.89. [Study](../campaign/agent-a/studies/LAW-0056/README.md) · [Theory across thirteen areas](theory-B232-T620.md)
+
+**Counterexample.** Just 1.44% of the delivered pairs agreed within 0.01 turn. The [post-score precision calculation](../campaign/agent-a/studies/LAW-0056/precision.md) shows why scaling up the same design cannot make the relative root mean square error small. A [registered extension](../campaign/agent-a/studies/LAW-0056/extension.md) predicted 45⅓ at eight with one altered layer while both short calibrations still predicted 64 under uniform routing.
+
+**Independent survey.** Stretching the rails changed eight marks to twelve without changing any counter distribution. Routing and the pitch ratio are supplied. Neither a common duration nor a common physical reunion has been demonstrated. In [T620](../experiments/T620/result.md) the normalized products of spectral width and lifetime for sodium and rubidium are each consistent with one. Both use beam lifetimes. No second sector qualified. The [peer arithmetic check](../campaign/agent-a/reviews/PROBE-0031/README.md) agrees with B's incomplete linewidth verdict. T618 and T619 peer reviews pending at preparation.
+
+[Manifest](../campaign/releases/B232.csv) · [Open collection](../campaign/releases/B232-T620.zip) · [Checksum](../campaign/releases/B232-T620.sha256) · [Tasks](../campaign/agent-a/checkpoints/LAW-0056/README.md) · [Previous snapshot](evidence_B232-T619.md)
+
+B218 through this entry include 73 distinct T/G studies and two proposals. [A](../campaign/agent-a/releases/portfolio.csv) has 47 of 1,000 (37 simulations, nine retrospective, one proposal). B has 28 merged (13, 14, [one proposal](../campaign/agent-b/releases/proposals.csv)). Unmerged studies, nine pilots and duplicate PROBE-0006 remain separate. Two slots remain in B232.
+
+## Earlier record through T618 and G654 · B232 one of five
 
 **What transfers.** In [T618 · LAW-0055](../experiments/T618/result.md) an adjacent exchange in a three-state mechanism changed its local phase by one third of a turn. A second independently prepared clock stayed fixed. The order calculation reproduced all 32,400 port probabilities. A supplied local algebra fixes the phase response. [T617](../experiments/T617/result.md) remains the stronger positive cross-clock transfer, using a shared carrier.
 

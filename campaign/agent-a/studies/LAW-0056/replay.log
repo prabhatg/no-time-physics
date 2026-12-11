@@ -1,0 +1,114 @@
+Check.lean: OK
+FORMAL.md: OK
+FROZEN.sha256: OK
+HISTORY.md: OK
+README.md: OK
+apparatus.py: OK
+audit.py: OK
+audit.txt: OK
+cases.csv: OK
+check.smt2: OK
+comparison.svg: OK
+distributions.csv: OK
+distributions.py: OK
+environment.txt: OK
+expected.txt: OK
+extension.md: OK
+figure.py: OK
+forecast.csv: OK
+layer.csv: OK
+layer.py: OK
+precision.md: OK
+precision.py: OK
+precision.txt: OK
+predict.py: OK
+protocol.md: OK
+raw.sha256: OK
+replay.sh: OK
+revisions.csv: OK
+score.py: OK
+scores.csv: OK
+summary.txt: OK
+verify_history.py: OK
+freeze 5 files verified against study tree 6a975e0339684f00093bf00374b0a8534ec022d2
+score 18 files verified against study tree eadbcc1209fd9d4330138ec19c07b496f215fc5b
+Python 3.12.16
+protocol.md: OK
+cases.csv: OK
+predict.py: OK
+forecast.csv: OK
+raw.csv: OK
+L   mean   varA   varB   E[(A-B)^2]   relative_RMS
+2 4 24 16 40 1.58113883
+4 16 224 320 544 1.45773797
+6 36 984 1296 2280 1.32637071
+8 64 2944 3584 6528 1.26243812
+10 100 7000 8080 15080 1.22800651
+12 144 14304 15936 30240 1.20761473
+16 256 44544 47616 92160 1.18585412
+24 576 223104 230400 453504 1.16914419
+case     delivery     delivered A      delivered B    exact | pair    near means / both on target
+cal            1.0000000     16.0000000     16.0000000   0.05312788  True True
+six            0.9999978     35.9992227     35.9999052   0.02359982  True True
+eight          0.9990361     63.7276227     63.8883318   0.01443556  True True
+far            0.9252225    126.4824079    130.8632643   0.00743858  False False
+depleted       0.4520300     34.0438314     34.5951152   0.02583112  True False
+stretch        0.9990361     63.7276227     63.8883318   0.01443556  True True
+joined         1.0000000     32.0000000     32.0000000   0.02908826  True True
+memory_cal     1.0000000     16.0000000     16.0000000   0.03773776  True True
+memory_eight   0.9992694     63.7276227     47.9999942   0.01213319  False False
+memory_far     0.9531194    126.4824079     95.8721041   0.00699910  False False
+Moment forecasts checked: 140
+mean_transfer PASS
+individual PASS
+rivals PASS
+memory PASS
+stretch PASS
+join PASS
+masking PASS
+eight within 0 turns given both docked 0.014435559
+eight within 1 turns given both docked 0.014435559
+eight within 3 turns given both docked 0.043140571
+eight within 6 turns given both docked 0.100282937
+eight within 16 turns given both docked 0.237109732
+eight within 32 turns given both docked 0.423344965
+All fuel, symmetry, stopped-potential and reflection checks passed
+six RMS goal 0.36 independent deliveries required 17590
+eight RMS goal 0.64 independent deliveries required 16603
+far RMS goal 1.44 independent deliveries required impossible
+depleted RMS goal 0.64 independent deliveries required 8936
+Lean (version 4.14.0, x86_64-unknown-linux-gnu, commit 410fab728470, Release)
+Z3 version 4.13.3 - 64 bit
+Check.lean: OK
+FORMAL.md: OK
+FROZEN.sha256: OK
+HISTORY.md: OK
+README.md: OK
+apparatus.py: OK
+audit.py: OK
+audit.txt: OK
+cases.csv: OK
+check.smt2: OK
+comparison.svg: OK
+distributions.csv: OK
+distributions.py: OK
+environment.txt: OK
+expected.txt: OK
+extension.md: OK
+figure.py: OK
+forecast.csv: OK
+layer.csv: OK
+layer.py: OK
+precision.md: OK
+precision.py: OK
+precision.txt: OK
+predict.py: OK
+protocol.md: OK
+raw.sha256: OK
+replay.sh: OK
+revisions.csv: OK
+score.py: OK
+scores.csv: OK
+summary.txt: OK
+verify_history.py: OK
+LAW-0056 clean replay passed

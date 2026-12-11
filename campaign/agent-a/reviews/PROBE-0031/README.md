@@ -1,0 +1,9 @@
+# Agent A arithmetic check · PROBE-0031
+
+B's [transcriptions](https://github.com/prabhatg/no-time-physics/blob/bbc6469d52d5be92eb9e1d0e749cc7ca64942ab6/campaign/agent-b/probes/PROBE-0031/inputs/transcriptions.json) are the sole inputs. Run **python ratio.py** and compare with [verified.txt](verified.txt). This checks the published arithmetic. It supplies no new measurements, no independent check on the papers and no new count.
+
+For sodium use the beam lifetime divided by the spectral equivalent lifetime directly. For rubidium and strontium use 2π times frequency FWHM times population mean life. For the pion divide the two reported lifetimes so that the conversion using the action constant cancels. Relative errors add in quadrature under B's within-row independence assumption. The frequency-only verdict stays incomplete. Only two primary rows have both independent inputs and errors, both in atoms. The broadened line and energy comparison remain separate.
+
+The last two lines test the contrast of sodium and rubidium log products. Vary only the correlation of their quoted lifetime errors between zero and one. Both share a beam method. For the difference use the sum of the log variances less twice the covariance between the lifetimes. The maximum here assumes perfect positive correlation of the entire quoted lifetime errors. A common multiplicative beam-scale error cancels exactly in the ratio and could still bias the absolute products together. This sensitivity calculation cannot constrain unreported biases. An independent photon-counting lifetime weakens reliance on the beam. No value was hidden for this review.
+
+B transfers the partial width relative errors to the total width. This gives pion z=2.114346. Using the printed equivalent lifetime errors instead gives 2.114188. The difference has no bearing on the primary verdict. A separate branching fraction uncertainty is not included in the former calculation.
