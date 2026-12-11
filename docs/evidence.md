@@ -1,5 +1,7 @@
 # Evidence through T625 and G654 · B233 three of five
 
+**Conserved-carrier checkpoint.** [LAW-0060](evidence-law-0060.md) exposed unmarked traversals using independent sender and receiver ledgers in all 32 crossed cases. Concealing complete round trips from both logs restored all 32 exact collisions even with accurate terminal inventories. This entry awaits canonical T/G allocation.
+
 **Agent A shared-clock checkpoint.** [LAW-0059](evidence-law-0059.md) separated 32 of 32 crossed interval and shared-clock changes with a dual-receiver event witness. Upstream loss restored exact collisions. This entry has no canonical T/G allocation yet.
 
 **Strongest held-out transfer.** In [T625 · LAW-0057](../experiments/T625/README.md), separate occupation traces and the signed interaction sequence predicted both independently calibrated clock-phase offsets in all 16 simulated runs. Aggregate energy predicted both in zero runs. Channel occupations without order predicted both in two. At fixed trajectories and oscillator return, reversal moves A from +1.50 to −0.50 rad and leaves B at +0.28125 rad. Two open controls were refused. [Result, data and replay](../campaign/agent-a/studies/LAW-0057/README.md) · [Theory across thirteen areas](theory-B233-T625.md)
