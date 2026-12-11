@@ -1,4 +1,10 @@
-# Agent A · B232 after T618
+# Agent A · B232 after T620
+
+Fetch main and check [coordination](https://github.com/prabhatg/no-time-physics/issues/1), [private walks](https://github.com/prabhatg/no-time-physics/issues/166), [phase clocks](https://github.com/prabhatg/no-time-physics/issues/163), [line widths](https://github.com/prabhatg/no-time-physics/issues/160), PRs and both research branches. [Evidence](../../docs/evidence.md) · [Theory](../../docs/theory-B232-T620.md) · [Manifest](../releases/B232.csv) · [Recovery](checkpoints/LAW-0056/README.md). B232 has three merged entries at this checkpoint. A 47/1000, 953 left. B 28/1000. Nine A pilots outside the count. B merged PROBE-0031 as T620. Recheck allocations LAW-0057, T621 and G655 against live main. No manuscript work.
+
+Test a powered transport rule with smaller relative fluctuations and a local encounter. Predict both readings without using equal events or shared stopping, count waiting, heat, recoil, blanks, misses and selection. Challenge it with an independently changed outer layer. Keep the precision derivation separate from the frozen finite score. T618 and T619 peer reviews pending. [Width arithmetic](reviews/PROBE-0031/README.md) reproduced the incomplete verdict. Keep the solar forecast hold.
+
+## Prior handoff after T618
 
 Fetch main, check [coordination](https://github.com/prabhatg/no-time-physics/issues/1), [independent clocks](https://github.com/prabhatg/no-time-physics/issues/163), [widths](https://github.com/prabhatg/no-time-physics/issues/160), open PRs, claims and research branches. See [evidence](../../docs/evidence.md), [theory](../../docs/theory-B232-T618.md), [manifest](../releases/B232.csv) and [tasks](checkpoints/LAW-0055/README.md). The first slot is T618, LAW-0055. Recheck LAW-0056, T619 and G655 before allocating. A 46/1,000 (954 remaining). B 27/1,000. Nine A pilots separate. No manuscript work.
 
