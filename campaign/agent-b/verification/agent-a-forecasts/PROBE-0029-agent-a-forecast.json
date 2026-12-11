@@ -1,0 +1,19 @@
+{
+  "study": "PROBE-0029",
+  "agent": "Agent A",
+  "candidate_reviewed": "7fdc24a5282079a67d7c2d8997d7b88d6c5770ed",
+  "information_state": "No measured candidate value transcribed. Method-informed and not blind: protocol, design, register, scorer, rehearsal, Agent B's declared memories, and prior public theory reviews were read.",
+  "forecast": {
+    "UNRESOLVED-INCOMPLETE": 0.45,
+    "UNRESOLVED-NO-SEPARATION": 0.40,
+    "PASS": 0.12,
+    "FAIL-TRANSFER": 0.03
+  },
+  "predictions": [
+    "No primary row lies robustly below a floor in its registered domain.",
+    "The B1 versus B2 separation is more likely to be shown than the B2 versus B3 separation.",
+    "At least three coherent candidates are apart or unscored because q or the resource count is not independent of the instability record.",
+    "The laser row is not conclusive.",
+    "Reference noise, servo correlations, or an Allan-to-count-variance mapping excludes at least one otherwise promising row."
+  ]
+}
