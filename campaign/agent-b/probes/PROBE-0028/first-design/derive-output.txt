@@ -1,0 +1,15 @@
+toy medium: n = 1.33, lambda dn/dlambda = -0.06; standard library decimal arithmetic, 60 digits
+kappa 1      fluid: exact 0.848700000 first-order n^2 - kappa - n*l*dn/dl = 0.848700000 | rod: exact -0.390000000 first-order -(n - kappa - l*dn/dl) = -0.390000000
+kappa 0.9    fluid: exact 0.948700000 first-order n^2 - kappa - n*l*dn/dl = 0.948700000 | rod: exact -0.490000000 first-order -(n - kappa - l*dn/dl) = -0.490000000
+kappa 1.2    fluid: exact 0.648700000 first-order n^2 - kappa - n*l*dn/dl = 0.648700000 | rod: exact -0.190000000 first-order -(n - kappa - l*dn/dl) = -0.190000000
+kappa 0      fluid: exact 1.848700000 first-order n^2 - kappa - n*l*dn/dl = 1.848700000 | rod: exact -1.390000000 first-order -(n - kappa - l*dn/dl) = -1.390000000
+kappa 1.7689 fluid: exact 0.079800000 first-order n^2 - kappa - n*l*dn/dl = 0.079800000 | rod: exact 0.378900000 first-order -(n - kappa - l*dn/dl) = 0.378900000
+
+Illustrative media (round textbook numbers, NOT the calibration to be frozen): what would imitate kappa = 1.01?
+medium, class          n       l dn/dl   A(k=1)    dlnA/dk     flow scale    index shift  
+water, fluid           1.333   -0.019    0.8022    -1.247      -1.25%        -0.0037      
+fused silica, disc     1.457   -0.019    1.1505    -0.869      -0.87%        -0.0034      
+flint glass, rod       1.620   -0.050    0.6700    -1.493      -1.49%        -0.0100      
+quartz, rod            1.544   -0.020    0.5640    -1.773      -1.77%        -0.0100      
+
+the count-rapidity exponent of PROBE-0027 does not appear: with the medium's speed measured by rulers and a clock, the drag depends on kappa only

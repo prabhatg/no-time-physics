@@ -1,0 +1,44 @@
+# PROBE-0028 clean replay from git archive of 2cc8e0fb, 2026-12-11T00:50Z
+## Python 3.13.18
+plate formulas against the exact transformation            HOLDS 
+transcription helper self-test                             HOLDS 
+transcriptions convert                                     HOLDS 
+readings: readings.json                                    HOLDS (byte-identical)
+readings: readings-provisional.json                        HOLDS (byte-identical)
+readings: readings-silica-absolute.json                    HOLDS (byte-identical)
+frozen scorer runs on readings.json                        HOLDS 
+score: score.json                                          HOLDS (byte-identical)
+frozen scorer runs on readings-provisional.json            HOLDS 
+score: score-provisional.json                              HOLDS (byte-identical)
+frozen scorer runs on readings-silica-absolute.json        HOLDS 
+score: score-silica-absolute.json                          HOLDS (byte-identical)
+verdict of record is PASS with 8 scoreable of 11           HOLDS 
+closest reading is the 1977 ring at +2.89                  HOLDS 
+post-score checks run                                      HOLDS 
+post-score: extras.json                                    HOLDS (byte-identical)
+figure renders                                             HOLDS 
+figure.svg                                                 HOLDS (byte-identical)
+python 3.13.18
+ALL HOLD
+
+## Python 3.11
+plate formulas against the exact transformation            HOLDS 
+transcription helper self-test                             HOLDS 
+transcriptions convert                                     HOLDS 
+readings: readings.json                                    HOLDS (byte-identical)
+readings: readings-provisional.json                        HOLDS (byte-identical)
+readings: readings-silica-absolute.json                    HOLDS (byte-identical)
+frozen scorer runs on readings.json                        HOLDS 
+score: score.json                                          HOLDS (value-identical within 1e-9)
+frozen scorer runs on readings-provisional.json            HOLDS 
+score: score-provisional.json                              HOLDS (value-identical within 1e-9)
+frozen scorer runs on readings-silica-absolute.json        HOLDS 
+score: score-silica-absolute.json                          HOLDS (value-identical within 1e-9)
+verdict of record is PASS with 8 scoreable of 11           HOLDS 
+closest reading is the 1977 ring at +2.89                  HOLDS 
+post-score checks run                                      HOLDS 
+post-score: extras.json                                    HOLDS (value-identical within 1e-9)
+figure renders                                             HOLDS 
+figure.svg                                                 not compared (score not byte-identical on this interpreter)
+python 3.11.18
+ALL HOLD

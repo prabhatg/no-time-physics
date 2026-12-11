@@ -1,0 +1,27 @@
+{
+ "what": "Works to be read and the rules for turning what they print into readings. Frozen before any drag reading is transcribed. One reading is one medium, one colour or band, one apparatus configuration, as given in the work's final table or statement.",
+ "works": [
+  {"id": "F1", "work": "Fizeau 1851, 'Sur les hypotheses relatives a l'ether lumineux' (and the 1859 memoir)", "class": "F", "medium": "water", "primary": true, "expected": "probably unscoreable: no uncertainty printed; the speed on the axis was assumed"},
+  {"id": "F2", "work": "Michelson and Morley 1886, 'Influence of motion of the medium on the velocity of light'", "class": "F", "medium": "water", "primary": true},
+  {"id": "F3", "work": "Zeeman 1914-1916, 'Fresnel's coefficient for light of different colours', first and second parts, with the 1916 paper on the ratio of mean to axial speed if it revises the same runs", "class": "F", "medium": "water", "primary": true, "rule": "one reading per colour from the values that carry the author's final speed calibration; earlier values of the same runs are reported apart"},
+  {"id": "R1", "work": "Zeeman and Snethlage 1920, 'The propagation of light in moving transparent solid substances II: quartz'", "class": "R", "medium": "quartz", "primary": true},
+  {"id": "R2", "work": "Zeeman, de Groot, Snethlage, Dibbetz 1920-1922, the same, 'III: flint glass'", "class": "R", "medium": "flint glass", "primary": true},
+  {"id": "D1", "work": "Macek, Schneider, Salamon 1964, 'Measurement of Fresnel drag with the ring laser'", "class": "D", "medium": "as stated", "primary": true},
+  {"id": "D2", "work": "Bilger and Zavodny 1972, 'Fresnel drag in a ring laser: measurement of the dispersive term'", "class": "D", "medium": "fused silica", "primary": true},
+  {"id": "D3", "work": "Bilger and Stowell 1977, 'Light drag in a ring laser: an improved determination of the drag coefficient'", "class": "D", "medium": "fused silica", "primary": true},
+  {"id": "D4", "work": "Sanders and Ezekiel 1988, 'Measurement of Fresnel drag in moving media using a ring-resonator technique'", "class": "D", "medium": "several glasses", "primary": true, "rule": "one reading per sample if the paper tabulates them with uncertainties; otherwise the pooled statement is one reading"},
+  {"id": "X1", "work": "Grote 1988, laboratory report 'Precision measurement of the Fresnel drag coefficient using a ring laser'", "class": "D", "medium": "fused silica", "primary": false, "why_apart": "a report, not a journal paper"},
+  {"id": "T1", "work": "Jones 1972 and 1975, 'Fresnel aether drag in a transversely moving medium'", "class": "T", "medium": "glass", "primary": false, "why_apart": "another observable; Agent A's coefficient n_g - kappa/n; never pooled"},
+  {"id": "S1", "work": "slow-light vapours (rubidium and others, 2011 onwards)", "class": "apart", "medium": "atomic vapour", "primary": false, "why_apart": "the dispersion term dominates; they do not bound kappa; listed, not scored"}
+ ],
+ "rules": [
+  "Stage 1, mapping. For each work the method section is read first, with the question put to the source restricted to geometry, formula, index values and speed calibration. From it are written: the class or an explicit class-D mapping (a0, a1, a2 as expressions in n, d, n_g, n_ext and stated geometry), the signed observable, single or double reversal, path factors, how the wavelength is labelled (vacuum or air), the medium's index data, and how the speed was measured with its stated uncertainty. The mappings are committed before stage 2.",
+  "Stage 2, readings. Then the result is read. If the work prints a drag coefficient f defined by u = c/n + f v, A_obs = (the work's own index)^2 f. If it prints observed and calculated shifts, A_obs = (the coefficient its stated formula gives with its own index values) x observed/calculated. If it prints a splitting, the mapping converts it. The arithmetic is kept with the reading.",
+  "Uncertainty. A stated standard error, mean error or rms is one sigma. A probable error is divided by 0.6745. An unlabelled plus-or-minus is taken as printed, with the widened case as a registered sensitivity. With no stated uncertainty but individual observations printed, the standard error of their mean is used. With neither, the reading is unscoreable and stays in the denominator.",
+  "A speed-calibration uncertainty the work states separately is a common fractional term for every reading of that apparatus. If the stated uncertainty already includes it, the common term is zero and that is noted.",
+  "Reused runs. When a later value revises the same observations, the later one is primary and the earlier is reported apart. Never both in a fit.",
+  "A reading whose shift does not reverse with the motion is not a drag and is excluded, with the reason kept.",
+  "Material classes for the fit of one kappa per class: liquid, crystal, glass.",
+  "A source that cannot be reached is recorded as not found; its work stays in the register."
+ ]
+}

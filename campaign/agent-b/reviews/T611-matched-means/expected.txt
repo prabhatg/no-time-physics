@@ -1,0 +1,5 @@
+cases 16168 violations of D <= (sd_c + sd_a)/2: 0 cases where the bound is attained with D > 0: 80
+largest false half-difference found: 2/5 = 0.4 at ([Fraction(1, 2), Fraction(1, 2)], (Fraction(1, 5), Fraction(1, 1)), (Fraction(1, 1), Fraction(1, 5)), Fraction(13, 25), Fraction(13, 25))
+Agent A's example: D = 2/5 coincidence rate per arm = 13/25 against S^2 = 9/25 sd = 0.4
+ceiling from matched means alone, sqrt(S(1-S)) = 0.4898979485566356
+attack: loss by cue on one distinguishable quantum, constant 3/5 on the other: coincidence = 9/25 = S^2, false D still 2/5

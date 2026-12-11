@@ -1,0 +1,110 @@
+{
+ "_what": "Stage 2 of PROBE-0028: the numbers each work prints, with where each was read. Written on 2026-12-11 after the mappings (cbd91eb1) and the helper were committed. Converted by inputs/transcribe.py; nothing here is a prediction of the claim.",
+ "_read_utc": "2026-12-11, 00:43 to 00:50",
+ "F1": {
+  "source": "NASA technical translation of Fizeau's 1859 memoir on Wikisource (en.wikisource.org/wiki/Hypotheses_on_luminous_ether), table headed as fringe displacements for an average water speed of 7.059 m per second",
+  "observations": [
+   0.2,
+   0.22,
+   0.24,
+   0.167,
+   0.171,
+   0.225,
+   0.247,
+   0.225,
+   0.214,
+   0.23,
+   0.224,
+   0.247,
+   0.224,
+   0.307,
+   0.307,
+   0.256,
+   0.24,
+   0.24,
+   0.189
+  ],
+  "printed_sum": 4.373,
+  "printed_mean": 0.23016,
+  "calculated": 0.2022,
+  "calculated_uses": "mean speed",
+  "note": "single displacements; Fizeau prints 0.2022 for Fresnel's hypothesis at the mean speed and 0.4597 for full carrying against the doubled observation 0.46. He then tries factors 1.1, 1.15 and 1.2 for the faster water at the centre, getting 0.22, 0.23 and 0.24 to two figures, and cites 1.11 to 1.23 for canals. He prints no single corrected value, so the mapping's second branch applies: the mean-speed value times 1.15. The table is flattened on the page; the pairing of values and differences was checked against the printed sum and mean"
+ },
+ "F2": {
+  "source": "Michelson and Morley, Am. J. Sci. 31, 377 (1886): Wikisource transcription and the journal's own scan (ajsonline.org), both as returned in a search result; the fetched Wikisource text had the formula values stripped",
+  "x": 0.434,
+  "pm": 0.02,
+  "printed_also": {
+   "final_weighted_double_displacement_reduced_to_10_m_and_1_m_per_s": 0.184,
+   "series": [
+    0.1858,
+    0.1838,
+    0.18
+   ],
+   "authors_comparison_(n2-1)/n2": 0.437
+  },
+  "note": "'possible error', taken as unlabelled per the mapping"
+ },
+ "R2": {
+  "source": "Zeeman, de Groot, Snethlage, Dibbetz, KNAW Proceedings 23, 1402 (dwc.knaw.nl PU00014798): all 83 observations combined, reduced to 1000 cm/s",
+  "observed": 0.242,
+  "calculated": 0.242,
+  "mean_error": 0.004,
+  "own_coefficient": 0.718,
+  "printed_also": {
+   "each_plate_then_averaged": "0.243 +- 0.006 (24 plates)",
+   "series_A": "0.247 +- 0.006",
+   "series_B": "0.238 +- 0.006",
+   "calculated_without_dispersion": 0.214,
+   "formula_as_printed": "4 x 120 x 1000 / (4750e-8 x 3e10) x (1.634 - 1 + 0.084) = 0.242"
+  },
+  "note": "own_coefficient is the paper's own bracket, 1.634 - 1 + 0.084. The scan is garbled in places; the figures were read by the fetch tool's summary and the formula re-evaluates to 0.2418"
+ },
+ "D2": {
+  "source": "abstract of Bilger and Zavodny, Phys. Rev. A 5, 591 (1972), as printed by the publisher's and the ADS pages in a search result",
+  "alpha": 0.541,
+  "pm": 0.003,
+  "alpha_theor": 0.5423,
+  "printed_also": {
+   "beta": "0.87 +- 0.22"
+  },
+  "note": "plus-or-minus without a label"
+ },
+ "D3": {
+  "source": "abstract of Bilger and Stowell, Phys. Rev. A 16, 313 (1977), ADS page 1977PhRvA..16..313B",
+  "alpha_e": 0.5424,
+  "rms": 0.0002,
+  "alpha_Lo": 0.54182,
+  "note": "rms error, one sigma, 'including the known error sources'. The abstract calls the difference from the Lorentz value two sigma; the printed figures differ by 0.00058, which is 2.9 times the printed rms. The printed figures are transcribed; the authors' own count is kept as a remark"
+ },
+ "F3": {
+  "source": "Zeeman, KNAW Proceedings 18, 1240 (1916) (dwc.knaw.nl PU00012592): table of shifts for three wavelengths, calculated with the ratio of mean to axial speed 0.840. The second part of 1915, which holds more colours, was not reached (its address needs the owner's approval)",
+  "colours": [
+   {
+    "lam_um": 0.45,
+    "observed": 0.826,
+    "calculated": 0.786,
+    "pe": 0.007,
+    "own_coefficient": 0.7950247264330337,
+    "printed_lorentz": 0.825
+   },
+   {
+    "lam_um": 0.458,
+    "observed": 0.808,
+    "calculated": 0.771,
+    "pe": 0.005,
+    "own_coefficient": 0.7936521141785307,
+    "printed_lorentz": 0.808
+   },
+   {
+    "lam_um": 0.5461,
+    "observed": 0.656,
+    "calculated": 0.637,
+    "pe": 0.005,
+    "own_coefficient": 0.7822319143950918,
+    "printed_lorentz": 0.66
+   }
+  ],
+  "note": "'calculated' is the paper's shift WITHOUT the dispersion term, whose coefficient is n^2 - 1; own_coefficient is n^2 - 1 from the frozen water calibration at 18 C, standing for Zeeman's own index, which is not printed in what was reached. This route needs only the index and leaves his dispersion data out. It was chosen after the table had been seen; the other route (the frozen calibration's full coefficient times observed over his Lorentz value) is computed after the score and printed beside it. The scan is garbled; the table was reconstructed by the fetch tool from the layout and is internally consistent (ratios of the columns and of the rows follow the index and 1/lambda to a few parts in a thousand)"
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "agent_b": {
+  "recorded": "at the freeze, before any drag reading is transcribed; NOT blind (textbook outcome known; three values seen in search snippets, listed in first-design/README.md)",
+  "verdict": "PASS if at least four primary readings in two classes are scoreable; otherwise UNRESOLVED-INCOMPLETE",
+  "one_kappa": "|kappa_hat - 1| < 0.003, uncertainty set by the ring measurements",
+  "dispersion": "at least one primary reading rejects g = 0; the fitted g is within 0.1 of 1",
+  "free_speed_scales": "with a free speed scale per apparatus the interval for kappa is wider than +-0.1: the bound rests on the experimenters' own speed calibrations",
+  "controls": "every scoreable primary reading flags kappa = 0 and kappa = n^2",
+  "unscoreable": "Fizeau 1851",
+  "what_would_surprise_me": "a ring reading beyond the limit under either index convention for fused silica"
+ },
+ "agent_a": {
+  "recorded": "issue 149, comment 7603010107, 2026-12-10T22:44:43Z, before any drag reading is transcribed; prospective calls for a retrospective study, not blinded evidence",
+  "conditional_on": "four usable readings across two classes",
+  "verdict": "PASS at the marginal 3.291 cut",
+  "one_kappa": "|kappa_hat - 1| < 0.005 in a common fit",
+  "dispersion": "at least one primary reading rejects omission of dispersion at that cut",
+  "free_speed_scales": "one unconstrained speed scale per one-colour apparatus removes its leverage on kappa",
+  "controls": "no forecast that every control will be sensitive"
+ }
+}
