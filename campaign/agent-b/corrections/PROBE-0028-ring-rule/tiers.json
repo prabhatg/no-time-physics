@@ -1,0 +1,106 @@
+{
+ "1_frozen_rule_as_written_no_own_index_for_either_ring": {
+  "interval_at_the_limit": [
+   0.9785579905069164,
+   1.0289399334842377
+  ],
+  "kappa": 1.003748961995577,
+  "registered": 11,
+  "scoreable": 6,
+  "sigma": 0.007654503642862551,
+  "unscoreable": [
+   "R1",
+   "D1",
+   "D4",
+   "D2",
+   "D3"
+  ],
+  "verdict": "PASS: none of 6 scoreable primary readings beyond the limit",
+  "z": {
+   "F1": -1.05,
+   "F2": -0.93,
+   "F3-1": 0.06,
+   "F3-2": -0.01,
+   "F3-3": -0.35,
+   "R2": 0.09
+  }
+ },
+ "2_plus_1972_ring_with_the_thesis_index_(sensitivity)": {
+  "interval_at_the_limit": [
+   0.9867439842187056,
+   1.018970065633862
+  ],
+  "kappa": 1.0028570249262838,
+  "registered": 11,
+  "scoreable": 7,
+  "sigma": 0.004896092588142902,
+  "unscoreable": [
+   "R1",
+   "D1",
+   "D4",
+   "D3"
+  ],
+  "verdict": "PASS: none of 7 scoreable primary readings beyond the limit",
+  "z": {
+   "D2": -0.35,
+   "F1": -1.05,
+   "F2": -0.93,
+   "F3-1": 0.06,
+   "F3-2": -0.01,
+   "F3-3": -0.35,
+   "R2": 0.09
+  }
+ },
+ "3_plus_1977_ring_with_the_review_index_(provisional_rule_of_cf7eb2b6)": {
+  "interval_at_the_limit": [
+   0.9979451749615413,
+   1.000736744099318
+  ],
+  "kappa": 0.9993409595304297,
+  "registered": 11,
+  "scoreable": 8,
+  "sigma": 0.0004241217164656176,
+  "unscoreable": [
+   "R1",
+   "D1",
+   "D4"
+  ],
+  "verdict": "PASS: none of 8 scoreable primary readings beyond the limit",
+  "z": {
+   "D2": -0.35,
+   "D3": 1.61,
+   "F1": -1.05,
+   "F2": -0.93,
+   "F3-1": 0.06,
+   "F3-2": -0.01,
+   "F3-3": -0.35,
+   "R2": 0.09
+  }
+ },
+ "4_as_published_(both_rings_by_ratio_to_the_papers_own_theory,_post-freeze)": {
+  "interval_at_the_limit": [
+   0.9974045504319153,
+   1.0001974218575276
+  ],
+  "kappa": 0.9988009861447215,
+  "registered": 11,
+  "scoreable": 8,
+  "sigma": 0.0004243195724114485,
+  "unscoreable": [
+   "R1",
+   "D1",
+   "D4"
+  ],
+  "verdict": "PASS: none of 8 scoreable primary readings beyond the limit",
+  "z": {
+   "D2": -0.43,
+   "D3": 2.89,
+   "F1": -1.05,
+   "F2": -0.93,
+   "F3-1": 0.06,
+   "F3-2": -0.01,
+   "F3-3": -0.35,
+   "R2": 0.09
+  }
+ }
+}
