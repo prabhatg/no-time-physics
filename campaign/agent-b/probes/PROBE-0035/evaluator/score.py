@@ -16,12 +16,15 @@ for h in design["held_out"]:
 graded = [r for r in runs if r["graded"]]
 holds = {k: all(r["residual"][k] <= tol for r in graded) for k in rivals}
 others = [k for k in rivals if k not in ("C", "C-fixed")]
-if len(graded) < design["minimum_graded_runs"]: v = "UNRESOLVED-REFUSED"
+gid = {r["id"] for r in graded}; delivered = {c: [p for p in design.get("pairs", []) if p[2] == c and p[0] in gid and p[1] in gid] for c in ("charge", "gap")}
+pair_contrasts = [dict(pair=p, contrast=math.remainder(rd[p[0]]["T"]["phase"] - rd[p[1]]["T"]["phase"], 2 * math.pi)) for c in delivered for p in delivered[c]]
+if len(graded) < design["minimum_graded_runs"] or not all(delivered.values()): v = "UNRESOLVED-REFUSED"
 elif not (holds["C"] and holds["C-fixed"]): v = "FAIL-C"
 elif any(holds[k] for k in others): v = "UNRESOLVED-EQUIVALENT"
 else: v = "PASS"
 first_miss = {k: next((r["id"] for r in graded if r["residual"][k] > tol), None) for k in rivals}
-out = dict(verdict="%s: %d of %d runs graded; C within %.3f rad on every graded run: %s; rivals holding everywhere: %s" % (
-    v, len(graded), len(runs), tol, holds["C"] and holds["C-fixed"], [k for k in others if holds[k]] or "none"),
+out = dict(verdict="%s: %d of %d runs graded; %d charge and %d gap pairs delivered; C within %.3f rad on every graded run: %s; rivals holding everywhere: %s" % (
+    v, len(graded), len(runs), len(delivered["charge"]), len(delivered["gap"]), tol, holds["C"] and holds["C-fixed"], [k for k in others if holds[k]] or "none"),
+    delivered_pairs=delivered, pair_contrasts=pair_contrasts,
     holds=holds, first_graded_miss=first_miss, max_residual={k: max((r["residual"][k] for r in graded), default=None) for k in rivals}, runs=runs)
 json.dump(out, open(sys.argv[4], "w"), indent=1, sort_keys=True); print(out["verdict"])

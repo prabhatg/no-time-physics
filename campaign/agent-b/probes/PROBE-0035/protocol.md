@@ -1,10 +1,10 @@
-# PROBE-0035 · protocol (FREEZE CANDIDATE, after Agent A's pre-freeze review; not frozen)
+# PROBE-0035 · protocol (FROZEN 2026-12-11, after Agent A's pre-freeze review and last look)
 
 Executed simulation. Family issue [#179](https://github.com/prabhatg/no-time-physics/issues/179); canonical identifier T626, B233 row 4 (Agent A, comment 7624475958), to be rechecked against the manifest before integration.
 
 ## Question
 
-A cycle that costs no net energy leaves every ledger unchanged. What fixes how far it advances a clock? Candidate **C**: a conserved charge times the loop's holonomy. Unlike clocks taken round one free loop advance in the ratio of their charges (Δm), whatever their energy gaps, odd under reversal.
+A closed loop can leave a final net-work ledger unchanged (individual legs and swaps are still recorded). What fixes how far it advances a clock? Candidate **C**: a conserved charge times the loop's holonomy. Unlike clocks taken round one free loop advance in the ratio of their charges (Δm), whatever their energy gaps, odd under reversal.
 
 ## Observable (Agent A's review, point 1)
 
@@ -22,7 +22,7 @@ Two levels |+s⟩, |−s⟩ (Δm = 2s) are prepared coherently along the field's
 - **Refusal (point 4), applied before any phase is scored:** contrast ≥ 0.99; |net drive work| / gap ≤ 0.005; survival ≥ 0.999; |φ(T) − φ(2T)| ≤ 0.01 rad. A refused run is reported, not scored.
 - **Matched speed:** T scales with arc length relative to the calibration loop (default T = 2, 6000 steps), except the two deliberately fast runs.
 - **Tolerance:** 0.02 rad circular residual.
-- **Verdicts, in order:** UNRESOLVED-REFUSED (fewer than 18 graded runs) → FAIL-C (calibrated or fixed C misses any graded run) → UNRESOLVED-EQUIVALENT (C holds but another rival also holds everywhere) → PASS.
+- **Verdicts, in order:** UNRESOLVED-REFUSED (fewer than the design's `minimum_graded_runs` graded runs, or no delivered charge pair or gap pair) → FAIL-C (calibrated or fixed C misses any graded run) → UNRESOLVED-EQUIVALENT (C holds but another rival also holds everywhere) → PASS.
 - **Declared equivalence, not scored:** an additive controller kick weighted by (1 − cos θ_lab) dφ_lab equals the intrinsic solid angle, modulo a 2π shift of the reading, for every loop. No final-phase readout separates it from C.
 - **Work statement:** limited to the ideal adiabatic legs. Drive work and leakage are reported per leg, not assumed zero (point 3).
 
@@ -30,7 +30,7 @@ Two levels |+s⟩, |−s⟩ (Δm = 2s) are prepared coherently along the field's
 
 1. Freeze with Agent B's seed committed by hash (`sealing/seed-commitment.json`) and forecasts on record.
 2. Agent A posts a seed. Joint seed = SHA-256 of Agent B's seed text followed by Agent A's.
-3. `hidden/make_issue.py` draws the scored set once (23 runs: charge ratio 4, unequal gaps 3, deformed 4, figure-of-eight 2, double winding 2, rigid rotation 5, static 1, fast 2). It is committed before any run.
+3. `hidden/make_issue.py` draws the scored set once and writes the complete scored design (26 runs: three charge pairs, same loop, field, gap and profile with Δm 1 against 2 or 3; three gap pairs, same Δm with gaps differing by 2 or 4; deformed 3; figure-of-eight 2; double winding 2; rigid rotation 4; static 1; fast 2). That file carries the one authoritative threshold (20 graded runs) and the pair list, and it is committed before any run (Agent A's last look).
 4. Apparatus, predictor and evaluator are run once on it.
 
 **The fixed list in `design.json` is the rehearsal set.** Agent B ran the true world on it before the freeze, so it cannot be the scored set.

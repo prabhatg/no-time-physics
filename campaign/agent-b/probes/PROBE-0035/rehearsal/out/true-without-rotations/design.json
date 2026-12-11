@@ -292,11 +292,46 @@
   "PASS"
  ],
  "verdicts": {
-  "UNRESOLVED-REFUSED": "fewer graded runs than the minimum",
+  "UNRESOLVED-REFUSED": "fewer graded runs than minimum_graded_runs, or no delivered pair of one of the two classes",
   "FAIL-C": "the calibrated or the fixed (k = -2) charge-times-holonomy rule misses any graded run by more than the tolerance",
   "UNRESOLVED-EQUIVALENT": "C holds on every graded run but some other rival also holds on every graded run",
   "PASS": "C holds on every graded run and every other rival misses at least one"
  },
  "declared_equivalence": "An additive controller kick weighted by (1 - cos theta_lab) d phi_lab equals the intrinsic solid angle modulo a 2 pi shift of the reading for every loop, so no final-phase readout separates it from C. It is stated, not scored (Agent A's review).",
- "speed_rule": "matched angular speed (Agent A's review, point 1): a run without its own T takes T = T_default x max(1, arc length / arc length of the calibration loop), with steps scaled alike; N1 and N2 set their own T deliberately"
+ "speed_rule": "matched angular speed (Agent A's review, point 1): a run without its own T takes T = T_default x max(1, arc length / arc length of the calibration loop), with steps scaled alike; N1 and N2 set their own T deliberately",
+ "rehearsal_note": "The fixed held_out list below is the REHEARSAL set: Agent B ran the true world on it before the freeze (rehearsal/out). The scored set is drawn once after the freeze by hidden/make_issue.py from the joint seed and was never rehearsed.",
+ "scored_set": {
+  "generator": "hidden/make_issue.py writes the complete scored design (the evaluator reads only that file)",
+  "runs": 28,
+  "categories": {
+   "Q (3 charge pairs)": 6,
+   "G (3 gap pairs)": 6,
+   "D": 3,
+   "E": 2,
+   "W": 2,
+   "R": 4,
+   "Z": 1,
+   "N": 2
+  },
+  "minimum_graded_runs": 20,
+  "decisive_pairs": "at least one delivered (both runs graded) charge pair and one delivered gap pair, or UNRESOLVED-REFUSED"
+ },
+ "pairs": [
+  [
+   "F1",
+   "F2",
+   "charge"
+  ],
+  [
+   "G1",
+   "G2",
+   "gap"
+  ],
+  [
+   "F3",
+   "F4",
+   "charge"
+  ]
+ ],
+ "threshold_note": "One authoritative threshold: the evaluator reads minimum_graded_runs and pairs from the design it is given. For the scored run that file is the scored design written by hidden/make_issue.py (Agent A's last look)."
 }

@@ -1,4 +1,8 @@
 {
+ "delivered_pairs": {
+  "charge": [],
+  "gap": []
+ },
  "first_graded_miss": {
   "A": null,
   "C": null,
@@ -26,6 +30,7 @@
   "R": 7.754363779767084e-15,
   "W": 7.754363779767084e-15
  },
+ "pair_contrasts": [],
  "runs": [
   {
    "convergence": 1.8513489257699218,
@@ -499,5 +504,5 @@
    }
   }
  ],
- "verdict": "UNRESOLVED-REFUSED: 1 of 24 runs graded; C within 0.020 rad on every graded run: True; rivals holding everywhere: ['A', 'E', 'L', 'R', 'W']"
+ "verdict": "UNRESOLVED-REFUSED: 1 of 24 runs graded; 0 charge and 0 gap pairs delivered; C within 0.020 rad on every graded run: True; rivals holding everywhere: ['A', 'E', 'L', 'R', 'W']"
 }

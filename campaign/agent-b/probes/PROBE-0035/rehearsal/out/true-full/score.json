@@ -1,4 +1,25 @@
 {
+ "delivered_pairs": {
+  "charge": [
+   [
+    "F1",
+    "F2",
+    "charge"
+   ],
+   [
+    "F3",
+    "F4",
+    "charge"
+   ]
+  ],
+  "gap": [
+   [
+    "G1",
+    "G2",
+    "gap"
+   ]
+  ]
+ },
  "first_graded_miss": {
   "A": "F2",
   "C": null,
@@ -26,6 +47,32 @@
   "R": 3.1410415464697214,
   "W": 3.0429520666183114
  },
+ "pair_contrasts": [
+  {
+   "contrast": 0.7856961369214315,
+   "pair": [
+    "F1",
+    "F2",
+    "charge"
+   ]
+  },
+  {
+   "contrast": -0.7856857106666035,
+   "pair": [
+    "F3",
+    "F4",
+    "charge"
+   ]
+  },
+  {
+   "contrast": -0.00015213907069788757,
+   "pair": [
+    "G1",
+    "G2",
+    "gap"
+   ]
+  }
+ ],
  "runs": [
   {
    "convergence": 3.014973707604618e-05,
@@ -419,5 +466,5 @@
    }
   }
  ],
- "verdict": "PASS: 22 of 24 runs graded; C within 0.020 rad on every graded run: True; rivals holding everywhere: none"
+ "verdict": "PASS: 22 of 24 runs graded; 2 charge and 1 gap pairs delivered; C within 0.020 rad on every graded run: True; rivals holding everywhere: none"
 }
