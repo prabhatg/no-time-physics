@@ -1,0 +1,78 @@
+{
+ "atoms narrower by 3%": {
+  "control_flagged": 300,
+  "draws": 300,
+  "too_consistent": 0,
+  "verdicts": {
+   "FAIL-BELOW": 300
+  }
+ },
+ "broadening of 3% left in every width": {
+  "control_flagged": 300,
+  "draws": 300,
+  "too_consistent": 0,
+  "verdicts": {
+   "FAIL-ABOVE": 300
+  }
+ },
+ "claim true": {
+  "control_flagged": 300,
+  "draws": 300,
+  "too_consistent": 0,
+  "verdicts": {
+   "FAIL-ABOVE": 1,
+   "FAIL-BELOW": 3,
+   "PASS": 296
+  }
+ },
+ "every uncertainty near 40%": {
+  "control_flagged": 300,
+  "draws": 300,
+  "too_consistent": 300,
+  "verdicts": {
+   "UNRESOLVED-INSENSITIVE": 300
+  }
+ },
+ "nuclei wider by 5%": {
+  "control_flagged": 300,
+  "draws": 300,
+  "too_consistent": 0,
+  "verdicts": {
+   "FAIL-ABOVE": 42,
+   "PASS": 258
+  }
+ },
+ "one state with pure dephasing as a primary": {
+  "control_flagged": 300,
+  "draws": 300,
+  "too_consistent": 0,
+  "verdicts": {
+   "FAIL-ABOVE": 297,
+   "FAIL-BELOW": 3
+  }
+ },
+ "only atoms reached": {
+  "control_flagged": 300,
+  "draws": 300,
+  "too_consistent": 1,
+  "verdicts": {
+   "UNRESOLVED-INCOMPLETE": 300
+  }
+ },
+ "uncertainties missing on the widths": {
+  "control_flagged": 300,
+  "draws": 300,
+  "too_consistent": 0,
+  "verdicts": {
+   "UNRESOLVED-INCOMPLETE": 300
+  }
+ },
+ "widths computed from the lifetimes": {
+  "control_flagged": 300,
+  "draws": 300,
+  "too_consistent": 300,
+  "verdicts": {
+   "PASS": 300
+  }
+ }
+}

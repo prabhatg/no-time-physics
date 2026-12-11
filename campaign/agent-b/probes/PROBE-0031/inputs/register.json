@@ -1,0 +1,23 @@
+{
+ "what": "Candidate states and the rules for admitting a number. To be frozen before any reading is transcribed. One reading is one unstable state with a width and a lifetime measured separately.",
+ "rules": [
+  "Stage 1, admission. For each number the method is read first, with the question to the source restricted to what was measured and how. Recorded: whether the width is a resolved line shape of the single state (and how instrument, Doppler, power, transit, thickness and source-line contributions were removed), or was derived from a lifetime (then excluded); whether the lifetime is a population survival curve, a decay length at known momentum, or was derived from a width (then excluded); shared standards and samples. Admissions are committed before stage 2.",
+  "Stage 2, readings. Width as the total full width at half maximum of the single state in cycles per second. Lifetime as the population mean lifetime; a printed half-life is divided by ln 2. A partial width is admitted only with an independently measured branching fraction, whose uncertainty is added.",
+  "A width printed as an energy is a frequency row if it came from a frequency or velocity scan (the conversion cancels) and an energy row only if its energy scale was calibrated independently of any frequency. Energy rows are scored apart.",
+  "Uncertainty. A stated standard error or standard deviation is one sigma; statistical and systematic parts are added in quadrature; a probable error is divided by 0.6745; an unlabelled plus-or-minus is taken as printed. With no uncertainty on either number the state is unscoreable and stays in the denominator.",
+  "A value fitted with the other observable as a constraint is excluded. A later value that revises the same data replaces the earlier one; never both.",
+  "Controls are states for which standard physics expects a product different from 1: pure dephasing, or a Mossbauer scan in which the source line was not removed. They are scored and reported; they do not enter the verdict.",
+  "A source that cannot be reached is recorded as not found; its state stays in the register."
+ ],
+ "candidates": [
+  {"id": "A1", "sector": "atoms", "state": "sodium 3p 2P3/2", "width_from": "saturation-free line shape on an atomic beam (recalled: Oates, Vogel and Hall 1996)", "lifetime_from": "beam-gas-laser decay curve (recalled: Volz and others 1996); photoassociation values are derived from a potential and are reported apart"},
+  {"id": "A2", "sector": "atoms", "state": "caesium 6P3/2", "width_from": "to be located", "lifetime_from": "fast-beam or pulsed-fluorescence decay"},
+  {"id": "A3", "sector": "atoms", "state": "rubidium 5P3/2 or lithium 2p", "width_from": "cold-atom line shape, to be located", "lifetime_from": "decay curve"},
+  {"id": "A4", "sector": "atoms", "state": "a narrow intercombination line (calcium or strontium 3P1)", "width_from": "resolved optical line in a cold sample", "lifetime_from": "fluorescence decay"},
+  {"id": "N1", "sector": "nuclei", "state": "iron-57, 14.4 keV", "width_from": "Mossbauer line width extrapolated to zero absorber thickness with the source line removed", "lifetime_from": "delayed coincidence"},
+  {"id": "N2", "sector": "nuclei", "state": "zinc-67, 93 keV, or tantalum-181, 6.2 keV", "width_from": "Mossbauer line width", "lifetime_from": "delayed coincidence", "note": "recalled to be broader than natural; a candidate failure or a control"},
+  {"id": "P1", "sector": "particles", "state": "neutral pion", "kind": "energy", "width_from": "two-photon partial width from the Primakoff cross-section, with the measured branching fraction", "lifetime_from": "decay length at known momentum"},
+  {"id": "C1", "sector": "atoms", "role": "control", "state": "a quantum-dot exciton at finite temperature", "width_from": "homogeneous width from four-wave mixing or a single-dot line", "lifetime_from": "time-resolved luminescence"},
+  {"id": "C2", "sector": "nuclei", "role": "control", "state": "iron-57 with identical source and absorber lines, uncorrected", "width_from": "observed minimum line width", "lifetime_from": "delayed coincidence"}
+ ]
+}

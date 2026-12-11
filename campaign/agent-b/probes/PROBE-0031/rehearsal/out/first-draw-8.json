@@ -1,0 +1,154 @@
+{
+ "beyond_above": [],
+ "beyond_below": [],
+ "by_sector": {
+  "atoms": {
+   "chi2": 0.0019139078501728066,
+   "dof": 3,
+   "p": 1.0073786911270035,
+   "sigma": 0.20768488425419693
+  },
+  "nuclei": {
+   "chi2": 0.027841841321413215,
+   "dof": 1,
+   "p": 0.9812596896036274,
+   "sigma": 0.2864230212093879
+  },
+  "particles": {
+   "chi2": 0.0,
+   "dof": 0,
+   "p": 0.9628573261854414,
+   "sigma": 0.39699624582623727
+  }
+ },
+ "common": {
+  "chi2": 0.04199398029515234,
+  "dof": 6,
+  "p": 0.9929759277026959,
+  "sigma": 0.1548230904851203
+ },
+ "controls": {
+  "c1": {
+   "flagged": true,
+   "p": 1.9569401603987768,
+   "z": 17.099546308334222
+  }
+ },
+ "energy_rows": {},
+ "leave_one_sector_out": {
+  "atoms": "UNRESOLVED-INCOMPLETE: 3 scoreable primary states in 2 sectors",
+  "nuclei": "UNRESOLVED-INSENSITIVE: states able to flag a product of 2 come from 0 sectors",
+  "particles": "UNRESOLVED-INSENSITIVE: states able to flag a product of 2 come from 0 sectors"
+ },
+ "limit": 3.291,
+ "primary_registered": 7,
+ "primary_scoreable": 7,
+ "readings": {
+  "a1": {
+   "beyond_above": false,
+   "beyond_below": false,
+   "could_flag_p_equal_2": false,
+   "kind": "frequency",
+   "p": 1.0003776083114135,
+   "role": "primary",
+   "scoreable": true,
+   "sector": "atoms",
+   "sigma": 0.412466254457073,
+   "z": 0.0009154889820273394
+  },
+  "a2": {
+   "beyond_above": false,
+   "beyond_below": false,
+   "could_flag_p_equal_2": false,
+   "kind": "frequency",
+   "p": 1.0021913063856749,
+   "role": "primary",
+   "scoreable": true,
+   "sector": "atoms",
+   "sigma": 0.4132140613303889,
+   "z": 0.005303077970337526
+  },
+  "a3": {
+   "beyond_above": false,
+   "beyond_below": false,
+   "could_flag_p_equal_2": false,
+   "kind": "frequency",
+   "p": 1.0043561403764247,
+   "role": "primary",
+   "scoreable": true,
+   "sector": "atoms",
+   "sigma": 0.41410664525096785,
+   "z": 0.010519368443809227
+  },
+  "a4": {
+   "beyond_above": false,
+   "beyond_below": false,
+   "could_flag_p_equal_2": false,
+   "kind": "frequency",
+   "p": 1.023248547681252,
+   "role": "primary",
+   "scoreable": true,
+   "sector": "atoms",
+   "sigma": 0.42189618433496723,
+   "z": 0.05510490150058747
+  },
+  "c1": {
+   "beyond_above": true,
+   "beyond_below": false,
+   "could_flag_p_equal_2": true,
+   "kind": "frequency",
+   "p": 1.9569401603987768,
+   "role": "control",
+   "scoreable": true,
+   "sector": "atoms",
+   "sigma": 0.0559628976783068,
+   "z": 17.099546308334222
+  },
+  "n1": {
+   "beyond_above": false,
+   "beyond_below": false,
+   "could_flag_p_equal_2": false,
+   "kind": "frequency",
+   "p": 1.0339456575825392,
+   "role": "primary",
+   "scoreable": true,
+   "sector": "nuclei",
+   "sigma": 0.4263067157361519,
+   "z": 0.07962731134535707
+  },
+  "n2": {
+   "beyond_above": false,
+   "beyond_below": false,
+   "could_flag_p_equal_2": false,
+   "kind": "frequency",
+   "p": 0.9379067218042594,
+   "role": "primary",
+   "scoreable": true,
+   "sector": "nuclei",
+   "sigma": 0.38670884809757605,
+   "z": -0.1605685478912884
+  },
+  "p1": {
+   "beyond_above": false,
+   "beyond_below": false,
+   "could_flag_p_equal_2": false,
+   "kind": "frequency",
+   "p": 0.9628573261854414,
+   "role": "primary",
+   "scoreable": true,
+   "sector": "particles",
+   "sigma": 0.39699624582623727,
+   "z": -0.09355925705860632
+  }
+ },
+ "registered": 8,
+ "sectors": [
+  "atoms",
+  "nuclei",
+  "particles"
+ ],
+ "sectors_able_to_flag_2": [],
+ "too_consistent": true,
+ "unscoreable": [],
+ "verdict": "UNRESOLVED-INSENSITIVE: states able to flag a product of 2 come from 0 sectors"
+}
