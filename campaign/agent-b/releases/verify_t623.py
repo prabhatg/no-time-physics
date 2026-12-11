@@ -137,7 +137,7 @@ if exact:
     s["rehearsal_reproduced"] = close(made, old, 1e-9)
 bad = []
 pages = ["campaign/agent-b/releases/%s-open-group.md" % BATCH, "experiments/%s/README.md" % CID, "experiments/%s/result.md" % CID, BASE + "/result.md", BASE + "/protocol.md",
-         BASE + "/first-design/README.md", BASE + "/rehearsal/README.md", "campaign/agent-b/reviews/sector-review.md"]
+         BASE + "/first-design/claim-draft-issue-173.md", BASE + "/rehearsal/README.md", "campaign/agent-b/reviews/sector-review.md"]
 for page in pages:
     for target in re.findall(r"\]\(([^)#]+)(?:#[^)]*)?\)", (checkout / page).read_text()):
         if target.startswith("http"):
