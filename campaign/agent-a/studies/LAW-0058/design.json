@@ -1,0 +1,16 @@
+{
+  "study": "LAW-0058",
+  "cells_per_route": 4,
+  "calibration_pairs": 12,
+  "poisson_reference_mean": 200000,
+  "decay_trials": 2000000,
+  "nominal_cycles": 1000.0,
+  "nominal_hazard": 0.19,
+  "a_sign_response": 0.04,
+  "b_sign_response": -0.06,
+  "phase_noise_cycles": 0.4,
+  "relative_tolerance": 0.01,
+  "primary_expected_joint_pass": 4,
+  "pool_expected_tagged_pass": 2,
+  "adversarial_pairs": 3
+}
