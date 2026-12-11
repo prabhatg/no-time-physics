@@ -1,0 +1,42 @@
+{
+ "aligned": {
+  "0": 12,
+  "2": 60,
+  "6": 100
+ },
+ "aligned_if_waits_were_shared": {
+  "0": 0,
+  "2": 100,
+  "6": 100
+ },
+ "bookkeeping_forecast_right": {
+  "0.75": "1 of 16",
+  "1.0": "16 of 16"
+ },
+ "cases_per_contact_condition": 100,
+ "local_rival_reproduces_every_raw_gap": true,
+ "mean_abs_raw_gap_ticks": 2.32,
+ "raw_aligned_by_order": {
+  "SX": 6,
+  "XS": 6
+ },
+ "records_identical_across_eta": true,
+ "route_length_enters_the_gap": false,
+ "tokens_spent_by_budget": {
+  "2": {
+   "0": 12,
+   "1": 24,
+   "2": 24,
+   "unaligned": 40
+  },
+  "6": {
+   "0": 12,
+   "1": 24,
+   "2": 24,
+   "3": 16,
+   "4": 12,
+   "5": 8,
+   "6": 4
+  }
+ }
+}
