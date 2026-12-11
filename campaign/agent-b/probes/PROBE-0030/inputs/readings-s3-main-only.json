@@ -1,0 +1,368 @@
+{
+ "what": "readings for the frozen scorer; built by transcribe.py",
+ "meteoritic": {
+  "t_gyr": 4.5673,
+  "sigma_measurement_gyr": 0.00016,
+  "sigma_half_lives_gyr": 0.0045
+ },
+ "studies": [
+  {
+   "id": "S1",
+   "group": "Dziembowski",
+   "role": "primary",
+   "zero_class": "U",
+   "variants": [
+    {
+     "label": "Z/X 0.0245, degrees 0 and 1",
+     "t_gyr": 4.66,
+     "sigma_gyr": 0.11
+    },
+    {
+     "label": "Z/X 0.0270, degrees 0 and 1",
+     "t_gyr": 4.57,
+     "sigma_gyr": 0.11
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "group": "Bonanno",
+   "role": "primary",
+   "zero_class": "Z",
+   "variants": [
+    {
+     "label": "OPAL96, S 3.89",
+     "t_gyr": 4.667999999999999,
+     "sigma_gyr": 0.12445079348883235
+    },
+    {
+     "label": "OPAL01, S 3.89",
+     "t_gyr": 4.603999999999999,
+     "sigma_gyr": 0.11370136322841516
+    },
+    {
+     "label": "MHD, S 3.89",
+     "t_gyr": 4.672,
+     "sigma_gyr": 0.12419742348374221
+    },
+    {
+     "label": "MHD-R, S 3.89",
+     "t_gyr": 4.624,
+     "sigma_gyr": 0.09666436778875657
+    },
+    {
+     "label": "OPAL01, S 4.00",
+     "t_gyr": 4.568,
+     "sigma_gyr": 0.1131370849898476
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "group": "Houdek-Gough",
+   "role": "primary",
+   "zero_class": "Z",
+   "variants": [
+    {
+     "label": "abundance free, reference model 0",
+     "t_gyr": 4.604,
+     "sigma_gyr": 0.039
+    },
+    {
+     "label": "abundance free, reference model 2",
+     "t_gyr": 4.603,
+     "sigma_gyr": 0.039
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "group": "Bonanno",
+   "role": "primary",
+   "zero_class": "P",
+   "variants": [
+    {
+     "label": "Irwin + NACRE",
+     "t_gyr": 4.587,
+     "sigma_gyr": 0.007
+    },
+    {
+     "label": "Irwin + Adelberger",
+     "t_gyr": 4.569,
+     "sigma_gyr": 0.006
+    },
+    {
+     "label": "OPAL + NACRE + old constants",
+     "t_gyr": 4.696,
+     "sigma_gyr": 0.006
+    },
+    {
+     "label": "OPAL + NACRE",
+     "t_gyr": 4.702,
+     "sigma_gyr": 0.006
+    },
+    {
+     "label": "OPAL + Adelberger",
+     "t_gyr": 4.683,
+     "sigma_gyr": 0.008
+    },
+    {
+     "label": "Irwin + Adelberger + Asplund",
+     "t_gyr": 4.785,
+     "sigma_gyr": 0.006
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "group": "Guenther-Demarque",
+   "role": "primary",
+   "zero_class": "Z",
+   "variants": [
+    {
+     "label": "as printed",
+     "t_gyr": 4.5,
+     "sigma_gyr": 0.1
+    }
+   ]
+  },
+  {
+   "id": "S6",
+   "group": "Bonanno",
+   "role": "primary",
+   "zero_class": "P",
+   "variants": []
+  },
+  {
+   "id": "S8",
+   "group": "Bonanno",
+   "role": "primary",
+   "zero_class": "Z",
+   "variants": [
+    {
+     "label": "ASTEC, NACRE, col 1",
+     "t_gyr": 4.58,
+     "sigma_gyr": 0.05
+    },
+    {
+     "label": "ASTEC, NACRE, col 2",
+     "t_gyr": 4.56,
+     "sigma_gyr": 0.05
+    },
+    {
+     "label": "ASTEC, NACRE, col 3",
+     "t_gyr": 4.6,
+     "sigma_gyr": 0.06
+    },
+    {
+     "label": "ASTEC, NACRE, col 4",
+     "t_gyr": 4.57,
+     "sigma_gyr": 0.06
+    },
+    {
+     "label": "ASTEC, Adelberger, col 1",
+     "t_gyr": 4.57,
+     "sigma_gyr": 0.05
+    },
+    {
+     "label": "ASTEC, Adelberger, col 2",
+     "t_gyr": 4.55,
+     "sigma_gyr": 0.05
+    },
+    {
+     "label": "ASTEC, Adelberger, col 3",
+     "t_gyr": 4.59,
+     "sigma_gyr": 0.05
+    },
+    {
+     "label": "ASTEC, Adelberger, col 4",
+     "t_gyr": 4.56,
+     "sigma_gyr": 0.06
+    },
+    {
+     "label": "third row, col 1",
+     "t_gyr": 4.6,
+     "sigma_gyr": 0.08
+    },
+    {
+     "label": "third row, col 2",
+     "t_gyr": 4.56,
+     "sigma_gyr": 0.08
+    },
+    {
+     "label": "third row, col 3",
+     "t_gyr": 4.61,
+     "sigma_gyr": 0.08
+    },
+    {
+     "label": "third row, col 4",
+     "t_gyr": 4.56,
+     "sigma_gyr": 0.08
+    }
+   ]
+  },
+  {
+   "id": "S2-favoured",
+   "group": "Bonanno",
+   "role": "apart",
+   "zero_class": "Z",
+   "variants": [
+    {
+     "label": "favoured headline",
+     "t_gyr": 4.57,
+     "sigma_gyr": 0.11
+    }
+   ]
+  },
+  {
+   "id": "S4-error-integrated",
+   "group": "Bonanno",
+   "role": "apart",
+   "zero_class": "P",
+   "variants": [
+    {
+     "label": "v0",
+     "t_gyr": 4.587,
+     "sigma_gyr": 0.01
+    },
+    {
+     "label": "v1",
+     "t_gyr": 4.569,
+     "sigma_gyr": 0.01
+    },
+    {
+     "label": "v2",
+     "t_gyr": 4.697,
+     "sigma_gyr": 0.017
+    },
+    {
+     "label": "v3",
+     "t_gyr": 4.703,
+     "sigma_gyr": 0.018
+    },
+    {
+     "label": "v4",
+     "t_gyr": 4.683,
+     "sigma_gyr": 0.018
+    },
+    {
+     "label": "v5",
+     "t_gyr": 4.786,
+     "sigma_gyr": 0.026
+    }
+   ]
+  },
+  {
+   "id": "S4-median",
+   "group": "Bonanno",
+   "role": "apart",
+   "zero_class": "P",
+   "variants": [
+    {
+     "label": "v0",
+     "t_gyr": 4.582,
+     "sigma_gyr": 0.014
+    },
+    {
+     "label": "v1",
+     "t_gyr": 4.563,
+     "sigma_gyr": 0.015
+    },
+    {
+     "label": "v2",
+     "t_gyr": 4.692,
+     "sigma_gyr": 0.026
+    },
+    {
+     "label": "v3",
+     "t_gyr": 4.698,
+     "sigma_gyr": 0.028
+    },
+    {
+     "label": "v4",
+     "t_gyr": 4.676,
+     "sigma_gyr": 0.029
+    },
+    {
+     "label": "v5",
+     "t_gyr": 4.775,
+     "sigma_gyr": 0.039
+    }
+   ]
+  },
+  {
+   "id": "S8-ratios",
+   "group": "Bonanno",
+   "role": "apart",
+   "zero_class": "Z",
+   "variants": [
+    {
+     "label": "v0",
+     "t_gyr": 4.55,
+     "sigma_gyr": 0.04
+    },
+    {
+     "label": "v1",
+     "t_gyr": 4.55,
+     "sigma_gyr": 0.05
+    },
+    {
+     "label": "v2",
+     "t_gyr": 4.54,
+     "sigma_gyr": 0.05
+    },
+    {
+     "label": "v3",
+     "t_gyr": 4.57,
+     "sigma_gyr": 0.08
+    }
+   ]
+  },
+  {
+   "id": "S8-pms",
+   "group": "Bonanno",
+   "role": "apart",
+   "zero_class": "Z",
+   "variants": [
+    {
+     "label": "v0",
+     "t_gyr": 4.67,
+     "sigma_gyr": 0.08
+    },
+    {
+     "label": "v1",
+     "t_gyr": 4.62,
+     "sigma_gyr": 0.08
+    }
+   ]
+  },
+  {
+   "id": "S1-single-degree",
+   "group": "Dziembowski",
+   "role": "apart",
+   "zero_class": "U",
+   "variants": [
+    {
+     "label": "v0",
+     "t_gyr": 4.71,
+     "sigma_gyr": 0.14
+    },
+    {
+     "label": "v1",
+     "t_gyr": 4.64,
+     "sigma_gyr": 0.08
+    },
+    {
+     "label": "v2",
+     "t_gyr": 4.63,
+     "sigma_gyr": 0.14
+    },
+    {
+     "label": "v3",
+     "t_gyr": 4.54,
+     "sigma_gyr": 0.08
+    }
+   ]
+  }
+ ]
+}
