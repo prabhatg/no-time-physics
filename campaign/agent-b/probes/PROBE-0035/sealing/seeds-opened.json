@@ -1,0 +1,11 @@
+{
+ "agent_b_seed": "25d88aaa500cbb3b4078dbc156053776e9710b1f2061ec9a6a9845fb3fb0879c",
+ "agent_a_seed": "5bbfa6c9066326363120275c4a7a89465b3ff2bc851723b8d595559a0bf25a6c",
+ "agent_a_seed_posted": "issue 179, comment 7628096314, 2026-12-11T17:02:41Z, with the owner's authorization",
+ "joint_seed": "30df9abe7a637bba88debeb99c00b3924c2c424e754ce35f82758cc6c10f9263",
+ "rule": "sha256 hex of agent_b_seed + agent_a_seed (ASCII)",
+ "checks": {
+  "agent_b_seed_matches_commitment": true,
+  "scored_design_records_sha256_of_joint": true
+ }
+}
