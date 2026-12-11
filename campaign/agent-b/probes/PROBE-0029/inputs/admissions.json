@@ -1,0 +1,27 @@
+{
+ "what": "Stage 1 of PROBE-0029: for each device, what each number counts and of which kind it is. Extended device by device and committed before that device's values are transcribed into a reading file. Frozen design: 1f8f168d. Agent A's forecast on record by hash (forecasts.json).",
+ "declared_before_any_reading_file": {
+  "problem": "the frozen register says a number given without any uncertainty is unscoreable for the floors that need it. Read literally this covers programmed or defined quantities: a pulse separation set by a timing system, a cycle time, a defined transition frequency. No source states an uncertainty for those.",
+  "verdict_of_record": "the frozen rule as written: such a number has no uncertainty and the floors that need it stay unscored for that row (inputs/readings.json)",
+  "secondary_reading": "programmed or defined quantities taken as exact, with zero uncertainty (inputs/readings-programmed-exact.json). Declared here, after the freeze and after the first two sources were read, before any reading file exists; scored with the frozen scorer and reported apart from the verdict of record. Lesson of T615: a rule made after the freeze is never the primary reading",
+  "posted": "issue 153, before stage 2"
+ },
+ "devices": {
+  "A1": {"device": "caesium fountain, Santarelli and others, Phys. Rev. Lett. 82, 4619 (1999)", "class": "ramsey", "entangled": false, "status": "partial: abstract only",
+         "observable": "phase (transition probability on the side of a Ramsey fringe), averaged frequency", "process": "interrogated",
+         "u2_from": "Allan deviation against a cryogenic sapphire oscillator, printed as a coefficient times tau^-1/2 at the largest atom number",
+         "count_mapping": {"noise_regime": "white frequency: the source prints the tau^-1/2 law; agreement with the atom-number^-1/2 law of projection noise over a factor of fifteen in atom number", "reference_noise": "the sapphire oscillator is described as ultrastable; its contribution was not read", "servo_and_dead_time": "not read (abstract only): the interrogation is pulsed, so the local-oscillator sampling effect exists and its size was not read", "three_cornered_hat": "none", "registered": "partly; the row is placed apart unless the full text is reached"},
+         "M": {"counts": "detected atoms per shot times shots", "kind": "lower", "why": "atoms launched and interrogated are at least the atoms detected"},
+         "q": {"counts": "twice the caesium cycles between the two microwave interactions", "kind": "exact", "independent": true, "status": "pulse separation and cycle time not in the abstract; one more search allowed"},
+         "seen_before_admission": "atom-number range and the instability coefficient, in the search text"},
+  "A3": {"device": "ytterbium-171 optical lattice clock with a spin-squeezed state, Pedrozo-Penafiel and others, Nature 588, 414 (2020), arXiv 2006.07501", "class": "ramsey", "entangled": true,
+         "observable": "phase after a Ramsey sequence, averaged frequency", "process": "interrogated",
+         "u2_from": "self-comparison Allan deviation of the squeezed sequence with the short Ramsey time, printed as a coefficient times T^-1/2",
+         "count_mapping": {"noise_regime": "printed in the white-frequency form; the source does not show a check of the slope in the text read", "reference_noise": "the local-oscillator phase noise is estimated from a second, longer Ramsey sequence and SUBTRACTED from the plotted data", "servo_and_dead_time": "cycle of 4 s against a Ramsey time of a fraction of a millisecond: almost all dead time; the sampling (Dick) noise of the laser is not removed by the apparatus and the text read does not say how it enters the plotted data", "three_cornered_hat": "no, but a noise subtraction of the same kind", "registered": "yes, with the subtraction stated: the printed instability is not a raw count variance"},
+         "M": {"counts": "atoms per shot times shots", "kind": "exact", "why": "atom number measured for the plotted run with a stated uncertainty"},
+         "q": {"counts": "twice the optical cycles in the Ramsey time; taken from the paper's own projection-noise coefficient together with its atom number and cycle time, which is its pulse time and frequency by another route", "kind": "exact", "independent": true, "uncertainty": "none stated: programmed"},
+         "note": "the paper's headline gain is a squeezing parameter with contrast, referred to the ideal limit; it is not a ratio of measured instabilities. The row uses the measured instability. For this entangled row the B2 product is an independent-probe comparator, not a floor",
+         "seen_before_admission": "all values, in the fetch that gave the method"}
+ },
+ "not_yet_attempted": ["R1", "R2", "J1", "J2", "J3", "L1", "R3", "R4", "A2", "A4", "E1", "F1"]
+}
