@@ -1,0 +1,9 @@
+{
+ "lab-mimic-full": "FAIL-C: 22 of 24 runs graded; 2 charge and 1 gap pairs delivered; C within 0.020 rad on every graded run: False; rivals holding everywhere: ['L']",
+ "public-seed-public-a": "PASS: 24 of 26 runs graded; 3 charge and 3 gap pairs delivered; C within 0.020 rad on every graded run: True; rivals holding everywhere: none",
+ "public-seed-public-b": "PASS: 24 of 26 runs graded; 3 charge and 3 gap pairs delivered; C within 0.020 rad on every graded run: True; rivals holding everywhere: none",
+ "true-fast": "UNRESOLVED-REFUSED: 1 of 24 runs graded; 0 charge and 0 gap pairs delivered; C within 0.020 rad on every graded run: True; rivals holding everywhere: ['A', 'E', 'L', 'R', 'W']",
+ "true-full": "PASS: 22 of 24 runs graded; 2 charge and 1 gap pairs delivered; C within 0.020 rad on every graded run: True; rivals holding everywhere: none",
+ "true-no-gap-pair": "UNRESOLVED-REFUSED: 22 of 24 runs graded; 2 charge and 0 gap pairs delivered; C within 0.020 rad on every graded run: True; rivals holding everywhere: none",
+ "true-without-rotations": "UNRESOLVED-EQUIVALENT: 17 of 19 runs graded; 2 charge and 1 gap pairs delivered; C within 0.020 rad on every graded run: True; rivals holding everywhere: ['L']"
+}

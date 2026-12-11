@@ -1,0 +1,407 @@
+{
+ "study": "PROBE-0035",
+ "status": "freeze candidate; not frozen",
+ "calibration_run": {
+  "clock": {
+   "s": 0.5,
+   "g": 2.0
+  },
+  "B": 200.0,
+  "loop": {
+   "kind": "circle",
+   "omega": 0.9
+  },
+  "T": 2.0,
+  "steps": 6000
+ },
+ "refusal": {
+  "min_contrast": 0.99,
+  "max_abs_net_work_over_gap": 0.005,
+  "min_survival": 0.999,
+  "max_convergence_rad": 0.01,
+  "note": "frozen before any held-out phase is read (Agent A's review, point 4); a refused run is reported, not scored"
+ },
+ "tolerance_rad": 0.02,
+ "minimum_graded_runs": 20,
+ "held_out": [
+  {
+   "id": "F1",
+   "why": "Agent A forecast: dm 1, Omega pi/8",
+   "clock": {
+    "s": 0.5,
+    "g": 2.0
+   },
+   "B": 200.0,
+   "loop": {
+    "kind": "circle",
+    "omega": 0.39269908169872414
+   }
+  },
+  {
+   "id": "F2",
+   "why": "Agent A forecast: dm 2, equal gap",
+   "clock": {
+    "s": 1.0,
+    "g": 1.0
+   },
+   "B": 200.0,
+   "loop": {
+    "kind": "circle",
+    "omega": 0.39269908169872414
+   }
+  },
+  {
+   "id": "F3",
+   "why": "F1 reversed",
+   "clock": {
+    "s": 0.5,
+    "g": 2.0
+   },
+   "B": 200.0,
+   "loop": {
+    "kind": "circle",
+    "omega": 0.39269908169872414,
+    "reverse": true
+   }
+  },
+  {
+   "id": "F4",
+   "why": "F2 reversed",
+   "clock": {
+    "s": 1.0,
+    "g": 1.0
+   },
+   "B": 200.0,
+   "loop": {
+    "kind": "circle",
+    "omega": 0.39269908169872414,
+    "reverse": true
+   }
+  },
+  {
+   "id": "G1",
+   "why": "equal dm, gap halved",
+   "clock": {
+    "s": 0.5,
+    "g": 1.0
+   },
+   "B": 200.0,
+   "loop": {
+    "kind": "circle",
+    "omega": 0.39269908169872414
+   }
+  },
+  {
+   "id": "G2",
+   "why": "equal dm, gap doubled",
+   "clock": {
+    "s": 0.5,
+    "g": 4.0
+   },
+   "B": 200.0,
+   "loop": {
+    "kind": "circle",
+    "omega": 0.39269908169872414
+   }
+  },
+  {
+   "id": "G3",
+   "why": "dm 3, equal gap",
+   "clock": {
+    "s": 1.5,
+    "g": 0.6666666666666666
+   },
+   "B": 200.0,
+   "loop": {
+    "kind": "circle",
+    "omega": 0.39269908169872414
+   }
+  },
+  {
+   "id": "S1",
+   "why": "larger circle, winding 1",
+   "clock": {
+    "s": 0.5,
+    "g": 2.0
+   },
+   "B": 200.0,
+   "loop": {
+    "kind": "circle",
+    "omega": 0.7853981633974483
+   }
+  },
+  {
+   "id": "S2",
+   "why": "larger circle, winding 1",
+   "clock": {
+    "s": 0.5,
+    "g": 2.0
+   },
+   "B": 200.0,
+   "loop": {
+    "kind": "circle",
+    "omega": 1.1780972450961724
+   }
+  },
+  {
+   "id": "S3",
+   "why": "larger circle, dm 2",
+   "clock": {
+    "s": 1.0,
+    "g": 1.0
+   },
+   "B": 200.0,
+   "loop": {
+    "kind": "circle",
+    "omega": 0.7853981633974483
+   }
+  },
+  {
+   "id": "D1",
+   "why": "deformed at fixed Omega pi/4",
+   "clock": {
+    "s": 0.5,
+    "g": 2.0
+   },
+   "B": 200.0,
+   "loop": {
+    "kind": "deformed",
+    "omega": 0.7853981633974483,
+    "amp": 0.2
+   }
+  },
+  {
+   "id": "D2",
+   "why": "deformed at fixed Omega pi/4, stronger",
+   "clock": {
+    "s": 0.5,
+    "g": 2.0
+   },
+   "B": 200.0,
+   "loop": {
+    "kind": "deformed",
+    "omega": 0.7853981633974483,
+    "amp": 0.4
+   }
+  },
+  {
+   "id": "D3",
+   "why": "deformed, dm 2",
+   "clock": {
+    "s": 1.0,
+    "g": 1.0
+   },
+   "B": 200.0,
+   "loop": {
+    "kind": "deformed",
+    "omega": 0.7853981633974483,
+    "amp": 0.3
+   }
+  },
+  {
+   "id": "E1",
+   "why": "figure-of-eight, zero net Omega",
+   "clock": {
+    "s": 0.5,
+    "g": 2.0
+   },
+   "B": 200.0,
+   "loop": {
+    "kind": "eight",
+    "theta": 0.9
+   }
+  },
+  {
+   "id": "E2",
+   "why": "figure-of-eight, dm 2",
+   "clock": {
+    "s": 1.0,
+    "g": 1.0
+   },
+   "B": 200.0,
+   "loop": {
+    "kind": "eight",
+    "theta": 0.9
+   }
+  },
+  {
+   "id": "W1",
+   "why": "double winding",
+   "clock": {
+    "s": 0.5,
+    "g": 2.0
+   },
+   "B": 200.0,
+   "loop": {
+    "kind": "circle",
+    "omega": 0.39269908169872414,
+    "winding": 2
+   }
+  },
+  {
+   "id": "R1",
+   "why": "rigid rotation 0.6 rad, field 200",
+   "clock": {
+    "s": 0.5,
+    "g": 2.0
+   },
+   "B": 200.0,
+   "loop": {
+    "kind": "circle",
+    "omega": 0.7853981633974483,
+    "tilt": 0.6
+   }
+  },
+  {
+   "id": "R2",
+   "why": "rigid rotation 1.2 rad, field 200",
+   "clock": {
+    "s": 0.5,
+    "g": 2.0
+   },
+   "B": 200.0,
+   "loop": {
+    "kind": "circle",
+    "omega": 0.7853981633974483,
+    "tilt": 1.2
+   }
+  },
+  {
+   "id": "R3",
+   "why": "rigid rotation 0.6 rad, field 400",
+   "clock": {
+    "s": 0.5,
+    "g": 2.0
+   },
+   "B": 400.0,
+   "loop": {
+    "kind": "circle",
+    "omega": 0.7853981633974483,
+    "tilt": 0.6
+   }
+  },
+  {
+   "id": "R4",
+   "why": "rigid rotation 1.2 rad, field 400",
+   "clock": {
+    "s": 0.5,
+    "g": 2.0
+   },
+   "B": 400.0,
+   "loop": {
+    "kind": "circle",
+    "omega": 0.7853981633974483,
+    "tilt": 1.2
+   }
+  },
+  {
+   "id": "R5",
+   "why": "rigid rotation 1.2 rad, dm 2",
+   "clock": {
+    "s": 1.0,
+    "g": 1.0
+   },
+   "B": 200.0,
+   "loop": {
+    "kind": "circle",
+    "omega": 0.7853981633974483,
+    "tilt": 1.2
+   }
+  },
+  {
+   "id": "Z1",
+   "why": "static path: pulse-phase control",
+   "clock": {
+    "s": 0.5,
+    "g": 2.0
+   },
+   "B": 200.0,
+   "loop": {
+    "kind": "static"
+   }
+  },
+  {
+   "id": "N1",
+   "why": "fast traversal: expected refusal",
+   "clock": {
+    "s": 0.5,
+    "g": 2.0
+   },
+   "B": 200.0,
+   "loop": {
+    "kind": "circle",
+    "omega": 1.1780972450961724
+   },
+   "T": 0.01,
+   "steps": 400
+  },
+  {
+   "id": "N2",
+   "why": "fast traversal, dm 2: expected refusal",
+   "clock": {
+    "s": 1.0,
+    "g": 1.0
+   },
+   "B": 200.0,
+   "loop": {
+    "kind": "circle",
+    "omega": 1.1780972450961724
+   },
+   "T": 0.01,
+   "steps": 400
+  }
+ ],
+ "defaults": {
+  "T": 2.0,
+  "steps": 6000
+ },
+ "verdict_order": [
+  "UNRESOLVED-REFUSED",
+  "FAIL-C",
+  "UNRESOLVED-EQUIVALENT",
+  "PASS"
+ ],
+ "verdicts": {
+  "UNRESOLVED-REFUSED": "fewer graded runs than minimum_graded_runs, or no delivered pair of one of the two classes",
+  "FAIL-C": "the calibrated or the fixed (k = -2) charge-times-holonomy rule misses any graded run by more than the tolerance",
+  "UNRESOLVED-EQUIVALENT": "C holds on every graded run but some other rival also holds on every graded run",
+  "PASS": "C holds on every graded run and every other rival misses at least one"
+ },
+ "declared_equivalence": "An additive controller kick weighted by (1 - cos theta_lab) d phi_lab equals the intrinsic solid angle modulo a 2 pi shift of the reading for every loop, so no final-phase readout separates it from C. It is stated, not scored (Agent A's review).",
+ "speed_rule": "matched angular speed (Agent A's review, point 1): a run without its own T takes T = T_default x max(1, arc length / arc length of the calibration loop), with steps scaled alike; N1 and N2 set their own T deliberately",
+ "rehearsal_note": "The fixed held_out list below is the REHEARSAL set: Agent B ran the true world on it before the freeze (rehearsal/out). The scored set is drawn once after the freeze by hidden/make_issue.py from the joint seed and was never rehearsed.",
+ "scored_set": {
+  "generator": "hidden/make_issue.py writes the complete scored design (the evaluator reads only that file)",
+  "runs": 28,
+  "categories": {
+   "Q (3 charge pairs)": 6,
+   "G (3 gap pairs)": 6,
+   "D": 3,
+   "E": 2,
+   "W": 2,
+   "R": 4,
+   "Z": 1,
+   "N": 2
+  },
+  "minimum_graded_runs": 20,
+  "decisive_pairs": "at least one delivered (both runs graded) charge pair and one delivered gap pair, or UNRESOLVED-REFUSED"
+ },
+ "pairs": [
+  [
+   "F1",
+   "F2",
+   "charge"
+  ],
+  [
+   "G1",
+   "G2",
+   "gap"
+  ],
+  [
+   "F3",
+   "F4",
+   "charge"
+  ]
+ ],
+ "threshold_note": "One authoritative threshold: the evaluator reads minimum_graded_runs and pairs from the design it is given. For the scored run that file is the scored design written by hidden/make_issue.py (Agent A's last look)."
+}

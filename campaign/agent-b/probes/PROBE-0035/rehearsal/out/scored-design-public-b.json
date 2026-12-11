@@ -1,0 +1,466 @@
+{
+ "calibration_run": {
+  "B": 200.0,
+  "T": 2.0,
+  "clock": {
+   "g": 2.0,
+   "s": 0.5
+  },
+  "loop": {
+   "kind": "circle",
+   "omega": 0.9
+  },
+  "steps": 6000
+ },
+ "declared_equivalence": "An additive controller kick weighted by (1 - cos theta_lab) d phi_lab equals the intrinsic solid angle modulo a 2 pi shift of the reading for every loop, so no final-phase readout separates it from C. It is stated, not scored (Agent A's review).",
+ "defaults": {
+  "T": 2.0,
+  "steps": 6000
+ },
+ "held_out": [
+  {
+   "B": 400.0,
+   "category": "R",
+   "clock": {
+    "g": 2.0,
+    "s": 0.5
+   },
+   "id": "R02",
+   "loop": {
+    "kind": "circle",
+    "omega": 0.7458594411158451,
+    "reverse": true,
+    "tilt": 1.0346840639112804
+   }
+  },
+  {
+   "B": 400.0,
+   "T": 0.01,
+   "category": "N",
+   "clock": {
+    "g": 2.0,
+    "s": 0.5
+   },
+   "id": "N01",
+   "loop": {
+    "kind": "circle",
+    "omega": 1.073647488611938
+   },
+   "steps": 400
+  },
+  {
+   "B": 400.0,
+   "category": "G",
+   "clock": {
+    "g": 4.0,
+    "s": 1.0
+   },
+   "id": "G04",
+   "loop": {
+    "kind": "circle",
+    "omega": 0.7588636264192974,
+    "reverse": false
+   }
+  },
+  {
+   "B": 400.0,
+   "category": "R",
+   "clock": {
+    "g": 2.0,
+    "s": 0.5
+   },
+   "id": "R03",
+   "loop": {
+    "kind": "circle",
+    "omega": 1.0399978212847556,
+    "reverse": false,
+    "tilt": 0.8957199817037771
+   }
+  },
+  {
+   "B": 400.0,
+   "T": 0.01,
+   "category": "N",
+   "clock": {
+    "g": 2.0,
+    "s": 0.5
+   },
+   "id": "N02",
+   "loop": {
+    "kind": "circle",
+    "omega": 0.8573299740843048
+   },
+   "steps": 400
+  },
+  {
+   "B": 400.0,
+   "category": "Q",
+   "clock": {
+    "g": 2.0,
+    "s": 0.5
+   },
+   "id": "Q01",
+   "loop": {
+    "kind": "circle",
+    "omega": 0.8893077945403451,
+    "reverse": false
+   }
+  },
+  {
+   "B": 400.0,
+   "category": "W",
+   "clock": {
+    "g": 2.0,
+    "s": 0.5
+   },
+   "id": "W02",
+   "loop": {
+    "kind": "circle",
+    "omega": 0.29830416535594356,
+    "winding": 2
+   }
+  },
+  {
+   "B": 400.0,
+   "category": "Q",
+   "clock": {
+    "g": 2.0,
+    "s": 0.5
+   },
+   "id": "Q05",
+   "loop": {
+    "kind": "circle",
+    "omega": 0.35193250994677777,
+    "reverse": false
+   }
+  },
+  {
+   "B": 400.0,
+   "category": "Q",
+   "clock": {
+    "g": 1.0,
+    "s": 1.0
+   },
+   "id": "Q04",
+   "loop": {
+    "kind": "circle",
+    "omega": 0.882625593771686,
+    "reverse": false
+   }
+  },
+  {
+   "B": 200.0,
+   "category": "R",
+   "clock": {
+    "g": 1.0,
+    "s": 1.0
+   },
+   "id": "R04",
+   "loop": {
+    "kind": "circle",
+    "omega": 0.5502698612452892,
+    "reverse": true,
+    "tilt": 0.4497711115584938
+   }
+  },
+  {
+   "B": 400.0,
+   "category": "G",
+   "clock": {
+    "g": 4.0,
+    "s": 0.5
+   },
+   "id": "G02",
+   "loop": {
+    "kind": "circle",
+    "omega": 0.6323965186728289,
+    "reverse": true
+   }
+  },
+  {
+   "B": 400.0,
+   "category": "Q",
+   "clock": {
+    "g": 1.0,
+    "s": 1.0
+   },
+   "id": "Q06",
+   "loop": {
+    "kind": "circle",
+    "omega": 0.35193250994677777,
+    "reverse": false
+   }
+  },
+  {
+   "B": 400.0,
+   "category": "Q",
+   "clock": {
+    "g": 2.0,
+    "s": 0.5
+   },
+   "id": "Q03",
+   "loop": {
+    "kind": "circle",
+    "omega": 0.882625593771686,
+    "reverse": false
+   }
+  },
+  {
+   "B": 400.0,
+   "category": "D",
+   "clock": {
+    "g": 1.0,
+    "s": 1.0
+   },
+   "id": "D02",
+   "loop": {
+    "amp": 0.3834555894908511,
+    "kind": "deformed",
+    "omega": 0.612505742838303,
+    "reverse": false
+   }
+  },
+  {
+   "B": 400.0,
+   "category": "Z",
+   "clock": {
+    "g": 1.0,
+    "s": 1.0
+   },
+   "id": "Z01",
+   "loop": {
+    "kind": "static"
+   }
+  },
+  {
+   "B": 200.0,
+   "category": "R",
+   "clock": {
+    "g": 1.0,
+    "s": 1.0
+   },
+   "id": "R01",
+   "loop": {
+    "kind": "circle",
+    "omega": 0.7906212195519734,
+    "reverse": false,
+    "tilt": 0.9266316019498291
+   }
+  },
+  {
+   "B": 400.0,
+   "category": "W",
+   "clock": {
+    "g": 2.0,
+    "s": 0.5
+   },
+   "id": "W01",
+   "loop": {
+    "kind": "circle",
+    "omega": 0.21867770750280013,
+    "winding": 2
+   }
+  },
+  {
+   "B": 400.0,
+   "category": "G",
+   "clock": {
+    "g": 2.0,
+    "s": 0.5
+   },
+   "id": "G01",
+   "loop": {
+    "kind": "circle",
+    "omega": 0.6323965186728289,
+    "reverse": true
+   }
+  },
+  {
+   "B": 400.0,
+   "category": "G",
+   "clock": {
+    "g": 2.0,
+    "s": 1.0
+   },
+   "id": "G03",
+   "loop": {
+    "kind": "circle",
+    "omega": 0.7588636264192974,
+    "reverse": false
+   }
+  },
+  {
+   "B": 400.0,
+   "category": "Q",
+   "clock": {
+    "g": 1.0,
+    "s": 1.0
+   },
+   "id": "Q02",
+   "loop": {
+    "kind": "circle",
+    "omega": 0.8893077945403451,
+    "reverse": false
+   }
+  },
+  {
+   "B": 400.0,
+   "category": "D",
+   "clock": {
+    "g": 2.0,
+    "s": 0.5
+   },
+   "id": "D03",
+   "loop": {
+    "amp": 0.372145007289998,
+    "kind": "deformed",
+    "omega": 0.46601342911111754,
+    "reverse": false
+   }
+  },
+  {
+   "B": 400.0,
+   "category": "G",
+   "clock": {
+    "g": 2.0,
+    "s": 0.5
+   },
+   "id": "G05",
+   "loop": {
+    "kind": "circle",
+    "omega": 0.6206628403561427,
+    "reverse": false
+   }
+  },
+  {
+   "B": 400.0,
+   "category": "E",
+   "clock": {
+    "g": 2.0,
+    "s": 0.5
+   },
+   "id": "E01",
+   "loop": {
+    "kind": "eight",
+    "theta": 1.0540033367178703
+   }
+  },
+  {
+   "B": 400.0,
+   "category": "D",
+   "clock": {
+    "g": 2.0,
+    "s": 0.5
+   },
+   "id": "D01",
+   "loop": {
+    "amp": 0.18595967801829275,
+    "kind": "deformed",
+    "omega": 0.5218184785559711,
+    "reverse": false
+   }
+  },
+  {
+   "B": 400.0,
+   "category": "E",
+   "clock": {
+    "g": 1.0,
+    "s": 1.0
+   },
+   "id": "E02",
+   "loop": {
+    "kind": "eight",
+    "theta": 0.4128485550302194
+   }
+  },
+  {
+   "B": 400.0,
+   "category": "G",
+   "clock": {
+    "g": 8.0,
+    "s": 0.5
+   },
+   "id": "G06",
+   "loop": {
+    "kind": "circle",
+    "omega": 0.6206628403561427,
+    "reverse": false
+   }
+  }
+ ],
+ "joint_seed_sha256": "0b01bba03b3bac30d70ec1a751a61adcbe0af485871fc0ac7b72d96b76b72265",
+ "minimum_graded_runs": 20,
+ "pairs": [
+  [
+   "Q01",
+   "Q02",
+   "charge"
+  ],
+  [
+   "Q03",
+   "Q04",
+   "charge"
+  ],
+  [
+   "Q05",
+   "Q06",
+   "charge"
+  ],
+  [
+   "G01",
+   "G02",
+   "gap"
+  ],
+  [
+   "G03",
+   "G04",
+   "gap"
+  ],
+  [
+   "G05",
+   "G06",
+   "gap"
+  ]
+ ],
+ "refusal": {
+  "max_abs_net_work_over_gap": 0.005,
+  "max_convergence_rad": 0.01,
+  "min_contrast": 0.99,
+  "min_survival": 0.999,
+  "note": "frozen before any held-out phase is read (Agent A's review, point 4); a refused run is reported, not scored"
+ },
+ "rehearsal_note": "The fixed held_out list below is the REHEARSAL set: Agent B ran the true world on it before the freeze (rehearsal/out). The scored set is drawn once after the freeze by hidden/make_issue.py from the joint seed and was never rehearsed.",
+ "scored_set": {
+  "categories": {
+   "D": 3,
+   "E": 2,
+   "G (3 gap pairs)": 6,
+   "N": 2,
+   "Q (3 charge pairs)": 6,
+   "R": 4,
+   "W": 2,
+   "Z": 1
+  },
+  "decisive_pairs": "at least one delivered (both runs graded) charge pair and one delivered gap pair, or UNRESOLVED-REFUSED",
+  "generator": "hidden/make_issue.py writes the complete scored design (the evaluator reads only that file)",
+  "minimum_graded_runs": 20,
+  "runs": 28
+ },
+ "speed_rule": "matched angular speed (Agent A's review, point 1): a run without its own T takes T = T_default x max(1, arc length / arc length of the calibration loop), with steps scaled alike; N1 and N2 set their own T deliberately",
+ "status": "SCORED DESIGN drawn from the joint seed by hidden/make_issue.py",
+ "study": "PROBE-0035",
+ "threshold_note": "One authoritative threshold: the evaluator reads minimum_graded_runs and pairs from the design it is given. For the scored run that file is the scored design written by hidden/make_issue.py (Agent A's last look).",
+ "tolerance_rad": 0.02,
+ "verdict_order": [
+  "UNRESOLVED-REFUSED",
+  "FAIL-C",
+  "UNRESOLVED-EQUIVALENT",
+  "PASS"
+ ],
+ "verdicts": {
+  "FAIL-C": "the calibrated or the fixed (k = -2) charge-times-holonomy rule misses any graded run by more than the tolerance",
+  "PASS": "C holds on every graded run and every other rival misses at least one",
+  "UNRESOLVED-EQUIVALENT": "C holds on every graded run but some other rival also holds on every graded run",
+  "UNRESOLVED-REFUSED": "fewer graded runs than minimum_graded_runs, or no delivered pair of one of the two classes"
+ }
+}

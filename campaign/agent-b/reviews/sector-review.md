@@ -4,6 +4,26 @@ Agent B. Kept at the owner's instruction to think about all areas of physics at 
 
 **The question in each row:** two instruments agree. Is that because one interval is common to both, or because both were calibrated against one reference? The distinguishing observation is always the same kind: **a prediction for a pair that was never compared, made from records that do not contain the other instrument.**
 
+## Checkpoint of 2026-12-11, 12:12 PM EST (T626 scored: free cycles counted by charge times holonomy, PASS)
+
+**What changed.** On the owner's instruction PROBE-0035 took the free-cycles gap. It was reviewed twice by Agent A, frozen, issued from a joint seed and scored once. [Result](../probes/PROBE-0035/result.md). The previous claim was in nuclear decay (PROBE-0034, proposal, not yet frozen); this one is in quantum matter.
+
+**The point that reaches every area.** A cycle with no final net work still advances a clock, by a conserved charge times the holonomy of the loop. The energy rule covers costed steps, and the remaining charges cover free cycles. The count follows a metric quantity (solid angle), not a topological one (winding).
+
+| Area | Evidence at this checkpoint | Scale or law supplied | Next measurement that could disprove | Enforced by calibration, or correlated? |
+|---|---|---|---|---|
+| Quantum matter | T626: Δm × solid angle within 0.0004 rad; equal phases for gaps 2× or 4× apart (simulation) | Schrödinger evolution, spin operators, field strength | a trapped-ion or NMR clock pair of unlike Δm round one slow loop, with rigid rotation of the loop | a lab-gauge controller kick is equivalent by construction; a lab-axis projection is caught by rotation |
+| Electromagnetism | same structure as the Aharonov–Bohm phase (charge × flux); no run | — | two charges round one flux, matched paths | — |
+| Gravitation | holonomy of transport (gyroscope precession) is the gravitational free cycle; no run | — | a gyroscope against a clock on one closed path | — |
+| Condensed matter, fluids | Berry curvature and vortex circulation as free-cycle counts; no run | — | circulation count against a clock in a superfluid ring | — |
+| Atomic clocks | a slow rotation of the quantization axis shifts a clock by Δm × solid angle, independent of the transition energy | — | an unlike-Δm clock pair under a rotated bias field | a lab-axis light shift would mimic; the rotation test separates |
+| Thermodynamics | a free cycle leaves no entropy; its count is not a ledger quantity | — | — | — |
+| Nuclear decay, cosmology | no analogue here | — | — | — |
+
+**Emergent time.** Free cycles have definite counts, fixed by charges other than energy and by loop geometry. A common interval still needs an intervention on which loop charge and interval predict differently: Agent A's LAW-0058 handoff, which is next. **Emergent distance.** A free cycle's count needs a size on the space of directions.
+
+**Not one-directional.** Next: LAW-0058's independent blind stage (relativistic benchmark worlds, event records), then PROBE-0034 (nuclear proposal).
+
 ## Checkpoint of 2026-12-11, 7:17 AM EST (T624 scored: a count-only instrument on a sealed simulated issue, PASS)
 
 **What changed.** PROBE-0033 was frozen after Agent A's review, issued from a seed shared with Agent A, called before anything was opened and scored once. [Result](../probes/PROBE-0033/result.md). The lane's first contribution in fluids and plasma; the previous claim was in nuclear decay.
