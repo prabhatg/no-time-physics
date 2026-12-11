@@ -1,0 +1,71 @@
+{
+ "claim true": {
+  "PASS": 268,
+  "UNRESOLVED-MODEL": 24,
+  "UNRESOLVED-SUGGESTIVE": 8
+ },
+ "one ratio drifted: old objects 4% off for one nuclide": {
+  "FAIL-TRANSFER": 300
+ },
+ "one rate depends on environment: meteoritic rows 4% off for one nuclide": {
+  "FAIL-TRANSFER": 300
+ },
+ "one object an open system (4%)": {
+  "FAIL-TRANSFER": 300
+ },
+ "a biased laboratory half-life (4%), every determination": {
+  "FAIL-IDENTITY": 300
+ },
+ "a universal offset of one decay mode (4%): the same data as the line above": {
+  "FAIL-IDENTITY": 300
+ },
+ "two laboratory determinations 4% apart": {
+  "UNRESOLVED-MODEL": 297,
+  "UNRESOLVED-SUGGESTIVE": 3
+ },
+ "all decay rates drifted together": {
+  "PASS": 274,
+  "UNRESOLVED-MODEL": 21,
+  "UNRESOLVED-SUGGESTIVE": 5
+ },
+ "closure offsets known only to 3%": {
+  "UNRESOLVED-MODEL": 300
+ },
+ "three objects only": {
+  "UNRESOLVED-INCOMPLETE": 300
+ },
+ "no laboratory uncertainty for two nuclides": {
+  "PASS": 272,
+  "UNRESOLVED-MODEL": 19,
+  "UNRESOLVED-SUGGESTIVE": 9
+ },
+ "one laboratory's spike 3% off on all its objects": {
+  "FAIL-TRANSFER": 300
+ },
+ "below reach: one ratio drifted by 1.5%": {
+  "FAIL-IDENTITY": 3,
+  "FAIL-TRANSFER": 34,
+  "PASS": 35,
+  "UNRESOLVED-MODEL": 93,
+  "UNRESOLVED-SUGGESTIVE": 135
+ },
+ "below reach: a laboratory half-life biased by 1.5%": {
+  "FAIL-IDENTITY": 17,
+  "PASS": 60,
+  "UNRESOLVED-MODEL": 138,
+  "UNRESOLVED-SUGGESTIVE": 85
+ },
+ "between the limits: one ratio drifted by 2.2%": {
+  "FAIL-IDENTITY": 20,
+  "FAIL-TRANSFER": 189,
+  "PASS": 1,
+  "UNRESOLVED-MODEL": 9,
+  "UNRESOLVED-SUGGESTIVE": 81
+ },
+ "one laboratory's spike 3% off, its correlation registered as 0.9 to 1 and its error common": {
+  "FAIL-TRANSFER": 300
+ },
+ "the same spike error with the contrasts inside that laboratory set apart": {
+  "FAIL-TRANSFER": 300
+ }
+}

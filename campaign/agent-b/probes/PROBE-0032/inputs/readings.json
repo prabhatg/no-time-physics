@@ -1,0 +1,220 @@
+{
+ "what": "readings for the frozen scorer; built by transcribe.py from the transcriptions and the stage 1 graph",
+ "s_ln_U": 0.0005371170243716849,
+ "lab": {
+  "Rb87": [
+   {
+    "label": "Kossert 2003, liquid scintillation, final value",
+    "ln_rho": -2.4083931060302928,
+    "s": 0.006442520636198912
+   },
+   {
+    "label": "Rotenberg and others 2012, accumulation",
+    "ln_rho": -2.4073859551746883,
+    "s": 0.0016122531237404273
+   },
+   {
+    "label": "Davis and others 1977, accumulation, as reanalysed in 2001",
+    "ln_rho": -2.407322162042636,
+    "s": 0.00572655690765927
+   }
+  ],
+  "Lu176": [
+   {
+    "label": "Hayakawa and others 2023",
+    "ln_rho": -2.1190318848480123,
+    "s": 0.0018822264049475669
+   },
+   {
+    "label": "Grinyer and others 2003",
+    "ln_rho": -2.2116740583211496,
+    "s": 0.007352941176470588
+   },
+   {
+    "label": "Nir-El and Lavi 1998",
+    "ln_rho": -2.1219853035608036,
+    "s": 0.005361930294906167
+   }
+  ],
+  "K40": [
+   {
+    "label": "Kossert, Amelin and others 2022",
+    "ln_rho": 1.2709886110292925,
+    "s": 0.0021537970644543714
+   }
+  ]
+ },
+ "rows": [
+  {
+   "id": "Rb/Klokken",
+   "nuclide": "Rb87",
+   "interaction": "beta/alpha",
+   "object": "Klokken",
+   "epoch": "not assigned",
+   "environment": "terrestrial",
+   "role": "primary",
+   "laboratory": "not reached",
+   "closure": {
+    "cls": "C0"
+   },
+   "measurements": [
+    {
+     "label": "not reached",
+     "lnR": null,
+     "s": null
+    }
+   ]
+  },
+  {
+   "id": "Rb/Bolgokhtokh",
+   "nuclide": "Rb87",
+   "interaction": "beta/alpha",
+   "object": "Bolgokhtokh",
+   "epoch": "not assigned",
+   "environment": "terrestrial",
+   "role": "primary",
+   "laboratory": "not reached",
+   "closure": {
+    "cls": "C0"
+   },
+   "measurements": [
+    {
+     "label": "not reached",
+     "lnR": null,
+     "s": null
+    }
+   ]
+  },
+  {
+   "id": "Rb/Phalaborwa",
+   "nuclide": "Rb87",
+   "interaction": "beta/alpha",
+   "object": "Phalaborwa",
+   "epoch": "middle",
+   "environment": "terrestrial",
+   "role": "primary",
+   "laboratory": "Bern, Münster spike",
+   "closure": {
+    "cls": "C0"
+   },
+   "measurements": [
+    {
+     "label": "Naumenko-Dèzes and others 2018",
+     "lnR": -2.4078587520326353,
+     "s": 0.001277647273493691
+    }
+   ]
+  },
+  {
+   "id": "Rb/Kovdor",
+   "nuclide": "Rb87",
+   "interaction": "beta/alpha",
+   "object": "Kovdor",
+   "epoch": "young",
+   "environment": "terrestrial",
+   "role": "primary",
+   "laboratory": "not read",
+   "closure": {
+    "cls": "C0"
+   },
+   "measurements": [
+    {
+     "label": "Amelin and Zaitsev 2002, as reported by the 2015 review",
+     "lnR": -2.407990367402215,
+     "s": 0.004229607250755287
+    }
+   ]
+  },
+  {
+   "id": "Lu/Karlshamn",
+   "nuclide": "Lu176",
+   "interaction": "beta/alpha",
+   "object": "Karlshamn",
+   "epoch": "young",
+   "environment": "terrestrial",
+   "role": "primary",
+   "laboratory": "not reached",
+   "closure": {
+    "cls": "C0"
+   },
+   "measurements": [
+    {
+     "label": "not reached",
+     "lnR": null,
+     "s": null
+    }
+   ]
+  },
+  {
+   "id": "Lu/Sorkka",
+   "nuclide": "Lu176",
+   "interaction": "beta/alpha",
+   "object": "Sorkka",
+   "epoch": "middle",
+   "environment": "terrestrial",
+   "role": "primary",
+   "laboratory": "not reached",
+   "closure": {
+    "cls": "C0"
+   },
+   "measurements": [
+    {
+     "label": "not reached",
+     "lnR": null,
+     "s": null
+    }
+   ]
+  },
+  {
+   "id": "K/Phalaborwa",
+   "nuclide": "K40",
+   "interaction": "beta/alpha",
+   "object": "Phalaborwa",
+   "epoch": "middle",
+   "environment": "terrestrial",
+   "role": "primary",
+   "laboratory": "Bern",
+   "closure": {
+    "cls": "C0"
+   },
+   "measurements": [
+    {
+     "label": "Naumenko-Dèzes and others 2018",
+     "lnR": 1.2633813089005566,
+     "s": 0.0021392682350654625
+    }
+   ]
+  }
+ ],
+ "pairs_apart": [
+  [
+   "Rb/Klokken",
+   "Rb/Bolgokhtokh"
+  ],
+  [
+   "Rb/Klokken",
+   "Rb/Phalaborwa"
+  ],
+  [
+   "Rb/Bolgokhtokh",
+   "Rb/Phalaborwa"
+  ],
+  [
+   "Rb/Kovdor",
+   "Rb/Klokken"
+  ],
+  [
+   "Rb/Kovdor",
+   "Rb/Bolgokhtokh"
+  ],
+  [
+   "Rb/Kovdor",
+   "Rb/Phalaborwa"
+  ],
+  [
+   "Lu/Karlshamn",
+   "Lu/Sorkka"
+  ]
+ ],
+ "pair_correlation": {}
+}
