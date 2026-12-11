@@ -1,0 +1,43 @@
+clean replay of PROBE-0035 from git archive of ee70e5db9f86274a3f690c0a6a4f5d3d08de45fb, 2026-12-11T17:06:40Z
+Agent B's opened seed matches the commitment made at the freeze          HOLDS 
+joint seed = SHA-256 of Agent B's seed followed by Agent A's             HOLDS 
+scored design redrawn from the joint seed                                HOLDS 
+issue/scored-design.json                                                 HOLDS (byte-identical)
+apparatus reruns                                                         HOLDS 
+issue/readings.json                                                      HOLDS (byte-identical)
+predictor reruns from the calibration reading alone                      HOLDS 
+issue/predictions.json                                                   HOLDS (byte-identical)
+frozen evaluator reruns                                                  HOLDS 
+score.json                                                               HOLDS (byte-identical)
+verdict of record: PASS, 24 of 26, 3 charge and 3 gap pairs              HOLDS 
+C and fixed C within 0.001 rad on every graded run                       HOLDS 
+every gap pair reads equal phases within 0.001 rad                       HOLDS 
+only the two deliberately fast runs refused                              HOLDS 
+figure renders                                                           HOLDS 
+figure.svg                                                               HOLDS (byte-identical)
+rehearsal reruns                                                         HOLDS 
+rehearsal/out/summary.json                                               HOLDS (byte-identical)
+python 3.13.18
+ALL HOLD
+exit 0
+
+Python 3.11.18 with numpy 2.4.6 (installed for this replay; the first 3.11 attempt failed only because numpy was absent):
+Agent B's opened seed matches the commitment made at the freeze          HOLDS 
+joint seed = SHA-256 of Agent B's seed followed by Agent A's             HOLDS 
+scored design redrawn from the joint seed                                HOLDS 
+issue/scored-design.json                                                 HOLDS (byte-identical)
+apparatus reruns                                                         HOLDS 
+issue/readings.json                                                      HOLDS (value-identical within 1e-7)
+predictor reruns from the calibration reading alone                      HOLDS 
+issue/predictions.json                                                   HOLDS (value-identical within 1e-7)
+frozen evaluator reruns                                                  HOLDS 
+score.json                                                               HOLDS (value-identical within 1e-7)
+verdict of record: PASS, 24 of 26, 3 charge and 3 gap pairs              HOLDS 
+C and fixed C within 0.001 rad on every graded run                       HOLDS 
+every gap pair reads equal phases within 0.001 rad                       HOLDS 
+only the two deliberately fast runs refused                              HOLDS 
+figure renders                                                           HOLDS 
+figure.svg                                                               HOLDS (byte-identical)
+python 3.11.18
+ALL HOLD
+Dependencies: Python 3.13.18 with numpy 2.5.3 (of record); Python 3.11.18 with numpy 2.4.6. Standard library otherwise.
