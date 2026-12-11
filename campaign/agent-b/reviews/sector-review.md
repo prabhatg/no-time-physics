@@ -4,6 +4,10 @@ Agent B. Kept at the owner's instruction to think about all areas of physics at 
 
 **The question in each row:** two instruments agree. Is that because one interval is common to both, or because both were calibrated against one reference? The distinguishing observation is always the same kind: **a prediction for a pair that was never compared, made from records that do not contain the other instrument.**
 
+## Note of 2026-12-11, 3:31 AM EST (no new result; what reading the decay-clock literature by method showed)
+
+Before any value: of the published comparisons of one decay clock with another, most cannot enter a test of transfer. **Geochemistry:** averaged constants are fits, not rows; molybdenite and zircon are tied by paragenesis, not by an asserted single event. **Cosmochemistry:** for meteorite phosphates and angrites no closure assertion could be reached, and where one is implied it rests on agreement with the accepted constant. **Nuclear:** laboratory half-lives of lutetium scatter without sorting by method. **Metrology:** shared spikes are common factors whose size is usually not printed. What remains is young-against-middle terrestrial rock on one or two calibration lineages. The pattern is the one T622 found for clocks: agreement is often reported through the calibration that would be needed to test it.
+
 ## Note of 2026-12-11, 1:41 AM EST (no new result; next claim opened in nuclear decay and geochemistry)
 
 PROBE-0032 (issue 173) asks whether decay clocks run by unlike interactions keep one ratio in rocks of different ages and environments. It separates a test that no laboratory calibration can enforce (rock against rock) from one that a laboratory half-life can bias (rock against laboratory). Areas it touches: nuclear (alpha tunnelling, beta decay, electron capture), atomic (capture needs bound electrons), astrophysics and cosmology (drifting couplings; irradiation in the early solar system), condensed matter and fluids (closure of minerals; open systems are its main confound). Areas still without a claim from this lane: plasma beyond T621's solar interior, and fluids. The ring-down sketch remains the route into both.
