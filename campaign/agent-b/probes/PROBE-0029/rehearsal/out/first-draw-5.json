@@ -5,11 +5,13 @@
    "S": 8670.174134703026,
    "S_kind": "exact",
    "class": "jump",
+   "count_mapping_registered": true,
    "entangled": false,
    "id": "j1",
    "observable": "signed_current",
    "process": "continuous_jump",
    "q_independent": true,
+   "q_kind": "exact",
    "role": "primary",
    "s_ln_M": 0.15,
    "s_ln_S": 0.15,
@@ -23,11 +25,13 @@
    "S": 10929.747931747595,
    "S_kind": "exact",
    "class": "jump",
+   "count_mapping_registered": true,
    "entangled": false,
    "id": "j2",
    "observable": "signed_current",
    "process": "continuous_jump",
    "q_independent": true,
+   "q_kind": "exact",
    "role": "primary",
    "s_ln_M": 0.15,
    "s_ln_S": 0.15,
@@ -42,12 +46,14 @@
    "S": 867094071766.2383,
    "S_kind": "exact",
    "class": "resonator",
+   "count_mapping_registered": true,
    "entangled": false,
    "id": "r1",
    "observable": "phase",
    "process": "inertial",
    "q": 1035787.3263821685,
    "q_independent": true,
+   "q_kind": "exact",
    "role": "primary",
    "s_ln_M": 0.15,
    "s_ln_S": 0.15,
@@ -62,12 +68,14 @@
    "S": 739742952965.5753,
    "S_kind": "exact",
    "class": "resonator",
+   "count_mapping_registered": true,
    "entangled": false,
    "id": "r2",
    "observable": "phase",
    "process": "inertial",
    "q": 997087.9888053993,
    "q_independent": true,
+   "q_kind": "exact",
    "role": "primary",
    "s_ln_M": 0.15,
    "s_ln_S": 0.15,
@@ -82,12 +90,14 @@
    "S": 885563356559.0145,
    "S_kind": "exact",
    "class": "laser",
+   "count_mapping_registered": true,
    "entangled": false,
    "id": "l1",
    "observable": "phase",
    "process": "inertial",
    "q": 822410.3330868247,
    "q_independent": true,
+   "q_kind": "exact",
    "role": "primary",
    "s_ln_M": 0.15,
    "s_ln_S": 0.15,
@@ -102,6 +112,7 @@
    "M_shot": 100000.0,
    "S_kind": "exact",
    "class": "ramsey",
+   "count_mapping_registered": true,
    "entangled": false,
    "id": "a1",
    "m": 10000.0,
@@ -109,6 +120,7 @@
    "process": "interrogated",
    "q": 9265595120.81934,
    "q_independent": true,
+   "q_kind": "exact",
    "role": "primary",
    "s_ln_M": 0.15,
    "s_ln_S": 0.15,
@@ -123,6 +135,7 @@
    "M_shot": 100000.0,
    "S_kind": "exact",
    "class": "ramsey",
+   "count_mapping_registered": true,
    "entangled": false,
    "id": "a2",
    "m": 10000.0,
@@ -130,6 +143,7 @@
    "process": "interrogated",
    "q": 9931806950.974825,
    "q_independent": true,
+   "q_kind": "exact",
    "role": "primary",
    "s_ln_M": 0.15,
    "s_ln_S": 0.15,
@@ -166,6 +180,7 @@
     "below_in_domain": [],
     "cls": "ramsey",
     "conclusive": true,
+    "count_mapping_registered": true,
     "entangled": false,
     "floors": {
      "B1": {
@@ -195,6 +210,7 @@
     "below_in_domain": [],
     "cls": "ramsey",
     "conclusive": true,
+    "count_mapping_registered": true,
     "entangled": false,
     "floors": {
      "B1": {
@@ -224,6 +240,7 @@
     "below_in_domain": [],
     "cls": "jump",
     "conclusive": true,
+    "count_mapping_registered": true,
     "entangled": false,
     "floors": {
      "B1": {
@@ -251,6 +268,7 @@
     "below_in_domain": [],
     "cls": "jump",
     "conclusive": true,
+    "count_mapping_registered": true,
     "entangled": false,
     "floors": {
      "B1": {
@@ -278,6 +296,7 @@
     "below_in_domain": [],
     "cls": "laser",
     "conclusive": true,
+    "count_mapping_registered": true,
     "entangled": false,
     "floors": {
      "B1": {
@@ -307,6 +326,7 @@
     "below_in_domain": [],
     "cls": "resonator",
     "conclusive": true,
+    "count_mapping_registered": true,
     "entangled": false,
     "floors": {
      "B1": {
@@ -336,6 +356,7 @@
     "below_in_domain": [],
     "cls": "resonator",
     "conclusive": true,
+    "count_mapping_registered": true,
     "entangled": false,
     "floors": {
      "B1": {
@@ -367,6 +388,7 @@
    "r2",
    "l1"
   ],
+  "separation_B1_from_B2_with_inconclusive_comparator": [],
   "separation_B2_from_B3": [],
   "verdict": "UNRESOLVED-NO-SEPARATION: B1 from B2 shown, B2 from B3 not shown"
  },

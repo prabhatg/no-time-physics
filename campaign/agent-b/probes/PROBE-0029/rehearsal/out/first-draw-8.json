@@ -6,12 +6,14 @@
    "S": 1158236922758.856,
    "S_kind": "exact",
    "class": "resonator",
+   "count_mapping_registered": true,
    "entangled": false,
    "id": "r1",
    "observable": "phase",
    "process": "inertial",
    "q": 1048491.8075693508,
    "q_independent": true,
+   "q_kind": "exact",
    "role": "primary",
    "s_ln_M": 0.15,
    "s_ln_S": 0.15,
@@ -26,12 +28,14 @@
    "S": 1237180609489.809,
    "S_kind": "exact",
    "class": "resonator",
+   "count_mapping_registered": true,
    "entangled": false,
    "id": "r2",
    "observable": "phase",
    "process": "inertial",
    "q": 933804.2781743607,
    "q_independent": true,
+   "q_kind": "exact",
    "role": "primary",
    "s_ln_M": 0.15,
    "s_ln_S": 0.15,
@@ -46,12 +50,14 @@
    "S": 917347083833.8821,
    "S_kind": "exact",
    "class": "laser",
+   "count_mapping_registered": true,
    "entangled": false,
    "id": "l1",
    "observable": "phase",
    "process": "inertial",
    "q": 1118083.116925649,
    "q_independent": true,
+   "q_kind": "exact",
    "role": "primary",
    "s_ln_M": 0.15,
    "s_ln_S": 0.15,
@@ -82,6 +88,7 @@
     "below_in_domain": [],
     "cls": "laser",
     "conclusive": true,
+    "count_mapping_registered": true,
     "entangled": false,
     "floors": {
      "B1": {
@@ -111,6 +118,7 @@
     "below_in_domain": [],
     "cls": "resonator",
     "conclusive": true,
+    "count_mapping_registered": true,
     "entangled": false,
     "floors": {
      "B1": {
@@ -140,6 +148,7 @@
     "below_in_domain": [],
     "cls": "resonator",
     "conclusive": true,
+    "count_mapping_registered": true,
     "entangled": false,
     "floors": {
      "B1": {
@@ -171,6 +180,7 @@
    "r2",
    "l1"
   ],
+  "separation_B1_from_B2_with_inconclusive_comparator": [],
   "separation_B2_from_B3": [],
   "verdict": "UNRESOLVED-INCOMPLETE: 3 conclusive primary rows in 2 classes"
  },

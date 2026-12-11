@@ -12,21 +12,97 @@
   "u2 comes from a published instability at one averaging span stated by the source, converted with the device's own frequency; flicker floors and drift are not white noise, and a row whose instability is not in its white-frequency regime at that span is placed apart.",
   "Uncertainty: a stated standard uncertainty is used; an unlabelled plus-or-minus is taken as printed; a number given without any is unscoreable for the floors that need it.",
   "Each device gets two searches for each missing number. A source that cannot be reached is recorded as not found; the device stays in the register.",
-  "Where several admissible sources give one number, the one named in this register is used if it exists; otherwise the most precise independent one; alternatives go to a sensitivity table. Frozen here."
+  "Where several admissible sources give one number, the one named in this register is used if it exists; otherwise the most precise independent one; alternatives go to a sensitivity table. Frozen here.",
+  "Count mapping (Agent A, pre-freeze review): for every row stage 1 records the noise regime at the chosen averaging span, how adjacent covariance was handled, reference noise, servo correlations, dead time and any three-cornered-hat subtraction. Without that record the row is placed apart.",
+  "q carries a kind as resources do: exact, lower bound or upper bound.",
+  "For an entangled row the B2 product is an independent-probe comparator outside that row's B2 domain; it is never reported as a floor the device obeyed or broke."
  ],
  "candidates": [
-  {"id": "J1", "class": "jump", "sector": "biochemistry", "what": "a molecular motor's net steps in a fixed window against its chemical free energy (a rotary or linear motor; kinesin first, F1-ATPase as fallback)"},
-  {"id": "J2", "class": "jump", "sector": "biochemistry", "what": "the in-vitro cyanobacterial oscillator: phase diffusion against ATP consumed"},
-  {"id": "J3", "class": "jump", "sector": "statistical", "what": "a chemical or colloidal oscillator with a measured net current and heat"},
-  {"id": "R1", "class": "resonator", "sector": "atoms", "what": "an active hydrogen maser: instability at a span in its white-frequency regime, line quality, power delivered by the atoms"},
-  {"id": "R2", "class": "resonator", "sector": "condensed matter", "what": "a quartz resonator oscillator: instability, ring-down Q, power dissipated in the crystal"},
-  {"id": "R3", "class": "resonator", "sector": "mechanics", "what": "a free-pendulum clock: daily rate scatter, ring-down Q, impulse energy per swing"},
-  {"id": "R4", "class": "resonator", "sector": "condensed matter", "what": "the nanomembrane clock whose accuracy was measured against entropy per tick; class decided at stage 1 from its dynamics"},
-  {"id": "L1", "class": "laser", "sector": "optics", "what": "a laser shown at its quantum-limited linewidth with the cold-cavity width measured separately"},
-  {"id": "A1", "class": "ramsey", "sector": "atoms", "what": "a caesium fountain shown at the projection-noise limit: atoms per shot, shots, pulse separation"},
-  {"id": "A2", "class": "ramsey", "sector": "atoms", "what": "an optical lattice clock comparison limited by projection noise"},
-  {"id": "A3", "class": "ramsey", "sector": "atoms", "entangled": true, "what": "an optical or microwave clock run with spin-squeezed atoms below the projection-noise limit"},
-  {"id": "A4", "class": "ramsey", "sector": "atoms", "entangled": true, "what": "a clock interrogation with a maximally entangled state of a few ions"},
-  {"id": "E1", "class": "laser", "role": "apart", "what": "an injection-locked or phase-locked follower: alone, given the reference, joint"}
+  {
+   "id": "J1",
+   "class": "jump",
+   "sector": "biochemistry",
+   "what": "a molecular motor's net steps in a fixed window against its chemical free energy (a rotary or linear motor; kinesin first, F1-ATPase as fallback)"
+  },
+  {
+   "id": "J2",
+   "class": "jump",
+   "sector": "biochemistry",
+   "what": "the in-vitro cyanobacterial oscillator: phase diffusion against ATP consumed"
+  },
+  {
+   "id": "J3",
+   "class": "jump",
+   "sector": "statistical",
+   "what": "a chemical or colloidal oscillator with a measured net current and heat"
+  },
+  {
+   "id": "R1",
+   "class": "resonator",
+   "sector": "atoms",
+   "what": "an active hydrogen maser: instability at a span in its white-frequency regime, line quality, power delivered by the atoms"
+  },
+  {
+   "id": "R2",
+   "class": "resonator",
+   "sector": "condensed matter",
+   "what": "a quartz resonator oscillator: instability, ring-down Q, power dissipated in the crystal"
+  },
+  {
+   "id": "R3",
+   "class": "resonator",
+   "sector": "mechanics",
+   "what": "a free-pendulum clock: daily rate scatter, ring-down Q, impulse energy per swing"
+  },
+  {
+   "id": "R4",
+   "class": "resonator",
+   "sector": "condensed matter",
+   "what": "the nanomembrane clock whose accuracy was measured against entropy per tick; class decided at stage 1 from its dynamics"
+  },
+  {
+   "id": "L1",
+   "class": "laser",
+   "sector": "optics",
+   "what": "a laser shown at its quantum-limited linewidth with the cold-cavity width measured separately"
+  },
+  {
+   "id": "A1",
+   "class": "ramsey",
+   "sector": "atoms",
+   "what": "a caesium fountain shown at the projection-noise limit: atoms per shot, shots, pulse separation"
+  },
+  {
+   "id": "A2",
+   "class": "ramsey",
+   "sector": "atoms",
+   "what": "an optical lattice clock comparison limited by projection noise"
+  },
+  {
+   "id": "A3",
+   "class": "ramsey",
+   "sector": "atoms",
+   "entangled": true,
+   "what": "an optical or microwave clock run with spin-squeezed atoms below the projection-noise limit"
+  },
+  {
+   "id": "A4",
+   "class": "ramsey",
+   "sector": "atoms",
+   "entangled": true,
+   "what": "a clock interrogation with a maximally entangled state of a few ions"
+  },
+  {
+   "id": "E1",
+   "class": "laser",
+   "role": "apart",
+   "what": "an injection-locked or phase-locked follower: alone, given the reference, joint"
+  },
+  {
+   "id": "F1",
+   "class": "ramsey",
+   "role": "apart",
+   "what": "a pair of preparations with equal registered entropy, probes and coherence number but different generator variance or reference information (discriminator for the common-information rival); two searches"
+  }
  ]
 }

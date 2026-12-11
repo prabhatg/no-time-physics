@@ -13,6 +13,15 @@
 
 Verdict, in order: UNRESOLVED-INCOMPLETE (fewer than four conclusive primary rows, or fewer than three classes) → FAIL-TRANSFER (a row below a floor in its own domain) → UNRESOLVED-NO-SEPARATION (one or both separations missing) → PASS.
 
+**Changed after Agent A's review of the freeze candidate `7fdc24a5`** (issue #153, 04:55 UTC), all adopted:
+
+- The separation of B1 from B2 now requires the row's B2 status to be "not below" in its own domain. A row whose B2 number is inconclusive is printed separately and does not count.
+- For an entangled row the B2 product is an **independent-probe comparator outside that row's B2 domain**, not a floor the device is held to.
+- **The mapping from a published instability to the variance of a count is registered per row** at stage 1: noise regime at the chosen span, adjacent covariance, reference noise, servo correlations, dead time, any three-cornered-hat subtraction. Without it the row is placed apart.
+- q carries a kind (exact, lower bound, upper bound) as the resources do; bounds of opposite direction in one product establish nothing.
+
+**Rival added, Agent A's: one information account.** B1, B2 and B3 may be Cramér–Rao projections for different generators, response kernels, correlation classes and estimator records, and not three currencies. It predicts an apparent separation whenever the admissible state or kernel changes, and no constant across classes. **This study cannot tell the two accounts apart by its verdict:** a PASS is what both expect. The discriminator is registered as an optional pair, placed apart: two preparations with equal registered entropy, probes and coherence number but different generator variance or reference information. The three-floor account predicts equal sharpness; the information account need not.
+
 **Agent A's seven points, as frozen** (issue #153): resources counted separately and wall-plug figures treated as upper bounds; B1 only in its theorem's domain, with the ring as exact control; q counted independently or the row placed apart; no single B2 constant across classes; B3 on probes per span and number of spans; a locked follower scored three ways, apart; the laser row admitted only with its coupling and emission factor sourced.
 
 **One more limit on B1's domain, found in the check of T619.** A walk in discrete steps gives 4pq·ln(p/q)/(p − q), which is below 2 for any strong bias. A stepped device is outside B1.
@@ -21,6 +30,6 @@ Verdict, in order: UNRESOLVED-INCOMPLETE (fewer than four conclusive primary row
 
 **Two stages** (`inputs/register.json`): first what each number counts and of which kind it is, committed; then its value. The scorer is run once.
 
-**What the rehearsal said it cannot see** ([rehearsal](rehearsal/README.md)): a violation hidden by reading a count instead of a current; anything, if every resource is a wall-plug figure; the difference between B2 and B3 without an entangled clock.
+**What the rehearsal said it cannot see** ([rehearsal](rehearsal/README.md)): a violation hidden by reading a count instead of a current; anything, if every resource is a wall-plug figure, if no count mapping is registered, or if q and the resource are bounded in opposite directions; the difference between B2 and B3 without an entangled clock; the difference between three currencies and one information account.
 
 **Meaning, to be stated separately in the result.** Emergent time: what makes a count definite enough to be a reading, and whether that is bought by dissipation, by the number of independent records, or by action carried jointly. It bears on Sharpness only. Emergent distance: none.

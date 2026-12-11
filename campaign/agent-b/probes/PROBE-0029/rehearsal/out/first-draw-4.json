@@ -5,11 +5,13 @@
    "S": 9526.178212844992,
    "S_kind": "upper",
    "class": "jump",
+   "count_mapping_registered": true,
    "entangled": false,
    "id": "j1",
    "observable": "signed_current",
    "process": "continuous_jump",
    "q_independent": true,
+   "q_kind": "exact",
    "role": "primary",
    "s_ln_M": 0.15,
    "s_ln_S": 0.15,
@@ -23,11 +25,13 @@
    "S": 11146.916059607562,
    "S_kind": "upper",
    "class": "jump",
+   "count_mapping_registered": true,
    "entangled": false,
    "id": "j2",
    "observable": "signed_current",
    "process": "continuous_jump",
    "q_independent": true,
+   "q_kind": "exact",
    "role": "primary",
    "s_ln_M": 0.15,
    "s_ln_S": 0.15,
@@ -42,12 +46,14 @@
    "S": 1473009768750.271,
    "S_kind": "upper",
    "class": "resonator",
+   "count_mapping_registered": true,
    "entangled": false,
    "id": "r1",
    "observable": "phase",
    "process": "inertial",
    "q": 925093.5720011137,
    "q_independent": true,
+   "q_kind": "exact",
    "role": "primary",
    "s_ln_M": 0.15,
    "s_ln_S": 0.15,
@@ -62,12 +68,14 @@
    "S": 820099765791.827,
    "S_kind": "upper",
    "class": "resonator",
+   "count_mapping_registered": true,
    "entangled": false,
    "id": "r2",
    "observable": "phase",
    "process": "inertial",
    "q": 1030393.7459089883,
    "q_independent": true,
+   "q_kind": "exact",
    "role": "primary",
    "s_ln_M": 0.15,
    "s_ln_S": 0.15,
@@ -82,12 +90,14 @@
    "S": 676314513127.8711,
    "S_kind": "upper",
    "class": "laser",
+   "count_mapping_registered": true,
    "entangled": false,
    "id": "l1",
    "observable": "phase",
    "process": "inertial",
    "q": 934372.6433527683,
    "q_independent": true,
+   "q_kind": "exact",
    "role": "primary",
    "s_ln_M": 0.15,
    "s_ln_S": 0.15,
@@ -102,6 +112,7 @@
    "M_shot": 100000.0,
    "S_kind": "upper",
    "class": "ramsey",
+   "count_mapping_registered": true,
    "entangled": false,
    "id": "a1",
    "m": 10000.0,
@@ -109,6 +120,7 @@
    "process": "interrogated",
    "q": 9339165337.413502,
    "q_independent": true,
+   "q_kind": "exact",
    "role": "primary",
    "s_ln_M": 0.15,
    "s_ln_S": 0.15,
@@ -123,6 +135,7 @@
    "M_shot": 100000.0,
    "S_kind": "upper",
    "class": "ramsey",
+   "count_mapping_registered": true,
    "entangled": false,
    "id": "a2",
    "m": 10000.0,
@@ -130,6 +143,7 @@
    "process": "interrogated",
    "q": 10583509916.219337,
    "q_independent": true,
+   "q_kind": "exact",
    "role": "primary",
    "s_ln_M": 0.15,
    "s_ln_S": 0.15,
@@ -144,6 +158,7 @@
    "M_shot": 100000.0,
    "S_kind": "exact",
    "class": "ramsey",
+   "count_mapping_registered": true,
    "entangled": true,
    "id": "a3",
    "m": 10000.0,
@@ -151,6 +166,7 @@
    "process": "interrogated",
    "q": 9507608163.617313,
    "q_independent": true,
+   "q_kind": "exact",
    "role": "primary",
    "s_ln_M": 0.15,
    "s_ln_S": 0.15,
@@ -183,6 +199,7 @@
     "below_in_domain": [],
     "cls": "ramsey",
     "conclusive": false,
+    "count_mapping_registered": true,
     "entangled": false,
     "floors": {
      "B1": {
@@ -212,6 +229,7 @@
     "below_in_domain": [],
     "cls": "ramsey",
     "conclusive": false,
+    "count_mapping_registered": true,
     "entangled": false,
     "floors": {
      "B1": {
@@ -241,6 +259,7 @@
     "below_in_domain": [],
     "cls": "ramsey",
     "conclusive": false,
+    "count_mapping_registered": true,
     "entangled": true,
     "floors": {
      "B1": {
@@ -250,6 +269,7 @@
      },
      "B2": {
       "in_domain": false,
+      "note": "independent-probe comparator, outside this row's B2 domain; not a floor the entangled device is held to",
       "product": 0.039731934578262844,
       "q_independent": true,
       "ratio_to_floor": 0.39213847637741744,
@@ -270,6 +290,7 @@
     "below_in_domain": [],
     "cls": "jump",
     "conclusive": false,
+    "count_mapping_registered": true,
     "entangled": false,
     "floors": {
      "B1": {
@@ -297,6 +318,7 @@
     "below_in_domain": [],
     "cls": "jump",
     "conclusive": false,
+    "count_mapping_registered": true,
     "entangled": false,
     "floors": {
      "B1": {
@@ -324,6 +346,7 @@
     "below_in_domain": [],
     "cls": "laser",
     "conclusive": false,
+    "count_mapping_registered": true,
     "entangled": false,
     "floors": {
      "B1": {
@@ -353,6 +376,7 @@
     "below_in_domain": [],
     "cls": "resonator",
     "conclusive": false,
+    "count_mapping_registered": true,
     "entangled": false,
     "floors": {
      "B1": {
@@ -382,6 +406,7 @@
     "below_in_domain": [],
     "cls": "resonator",
     "conclusive": false,
+    "count_mapping_registered": true,
     "entangled": false,
     "floors": {
      "B1": {
@@ -408,7 +433,8 @@
     "role": "primary"
    }
   },
-  "separation_B1_from_B2": [
+  "separation_B1_from_B2": [],
+  "separation_B1_from_B2_with_inconclusive_comparator": [
    "r1",
    "r2",
    "l1"

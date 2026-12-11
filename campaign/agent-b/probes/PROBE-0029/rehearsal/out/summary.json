@@ -42,6 +42,12 @@
    "0.9": 0.9887510598012985
   }
  },
+ "no count mapping registered for the coherent rows": {
+  "draws": 300,
+  "verdicts": {
+   "UNRESOLVED-INCOMPLETE": 300
+  }
+ },
  "no entangled row": {
   "draws": 300,
   "verdicts": {
@@ -49,6 +55,12 @@
   }
  },
  "only two classes": {
+  "draws": 300,
+  "verdicts": {
+   "UNRESOLVED-INCOMPLETE": 300
+  }
+ },
+ "q only an upper bound where the resource is a lower bound": {
   "draws": 300,
   "verdicts": {
    "UNRESOLVED-INCOMPLETE": 300
@@ -65,6 +77,12 @@
   "verdicts": {
    "PASS": 273,
    "UNRESOLVED-NO-SEPARATION": 27
+  }
+ },
+ "wall-plug resource on every resonator and laser row": {
+  "draws": 300,
+  "verdicts": {
+   "UNRESOLVED-INCOMPLETE": 300
   }
  }
 }
