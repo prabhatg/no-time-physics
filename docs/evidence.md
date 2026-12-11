@@ -1,5 +1,7 @@
 # Evidence through T625 and G654 · B233 three of five
 
+**Local exchange checkpoint.** [LAW-0062](evidence-law-0062.md) predicted both clocks on 32 unseen routes, reproduced the 0.60 reunion benchmark, and passed the two-schedule invariance test. The invisible-border bypass remained exact. Canonical T/G allocation is pending.
+
 **Atomic handoff checkpoint.** [LAW-0061](evidence-law-0061.md) used a local counter and source latch to separate hidden metered traversals and emitter suppression, then predicted both clocks on 32 unseen routes. The explicit bypass restored exact collisions. This entry awaits canonical T/G allocation.
 
 **Conserved-carrier checkpoint.** [LAW-0060](evidence-law-0060.md) exposed unmarked traversals using independent sender and receiver ledgers in all 32 crossed cases. Concealing complete round trips from both logs restored all 32 exact collisions even with accurate terminal inventories. This entry awaits canonical T/G allocation.
