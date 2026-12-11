@@ -18,8 +18,8 @@ Family issue [#185](https://github.com/prabhatg/no-time-physics/issues/185) · h
 | **Scoped freeze**, Agent B's seed committed by hash | `624df304` | 17:44:01 |
 | Issued once: public packet and vault hashes | `ff28556b` | 17:44:13 |
 | Agent A's calls, both clocks, 13 routes, no refusals | `7588527c` (branch of Agent A), posted 7629394887 | 17:46:55 |
-| Calls copied byte for byte (equal to the untouched predictor rerun on the packet) | `e9ac75ac` | 17:53 |
-| Seed and vault opened; every hash matches | `1c655049` | 17:53 |
+| Calls copied byte for byte (equal to the untouched predictor rerun on the packet) | `e9ac75ac` | 17:53:56 |
+| Seed and vault opened; every hash matches | `1c655049` | 17:53:58 |
 | Evaluator run once | `f88d06ac` | 17:54:00 |
 
 ## Question
