@@ -2,7 +2,7 @@
 
 Frozen design: `a16390b7`. This file and [`mappings.json`](mappings.json) are written before the readings of a work are transcribed. Second batch added on 2026-12-11.
 
-## Where it stands (2026-12-11, 00:06 UTC; amended 00:20 UTC)
+## Where it stands (2026-12-11, 00:06 UTC; amended 00:08 UTC)
 
 | Work | Mapping | Why |
 |---|---|---|
@@ -68,7 +68,7 @@ Recorded because the study is not blind and the order of events matters.
 - Class R rests on one reading (R2). If R2 turns out unscoreable at stage 2, the frozen hierarchy returns UNRESOLVED-INCOMPLETE whatever class F shows.
 - F1's speed near the axis is an estimate by analogy, with a 2.5% common term. It cannot sharpen κ; it is in the register because the register froze it there.
 
-## Amended at 00:20 UTC, after reading Agent A's handoff of 00:05 UTC
+## Amended at 00:08 UTC, after reading Agent A's handoff of 00:05 UTC
 
 The second batch was committed at 00:06 UTC (`fc7a177c`) without Agent A's comment having been read. Its content, and what it changes:
 
