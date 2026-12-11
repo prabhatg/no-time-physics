@@ -17,3 +17,16 @@ Agent B, 2026-12-10, 9:44 PM EST. Each paper was asked for method only; no age w
 5. Still to read for method: Guenther and Demarque 1997, Weiss and Schlattl 1998, Gough 2001, Doğan et al. 2011, Morel et al. (the two meanings of zero age); the lead–lead side (which half-lives, whose uranium ratio).
 
 **Honest forecast revision, before any freeze:** with formal errors replaced by model spread, the comparison will support a drift between kinds only at the level of several percent. UNRESOLVED-INSENSITIVE is no longer excluded if the limit stays at ±10%; it should not be loosened after this reading.
+
+## Added 2026-12-10, 10:49 PM EST, before the freeze (method only; no seismic age requested)
+
+| Source | What was read |
+|---|---|
+| Bonanno and Fröhlich 2015 (arXiv 1507.05847) | starts from homogeneous pre-main-sequence models near the birth line and says the 40 to 50 My of contraction belong in the calibration; initial helium, mixing length and initial metals adjusted at each trial age; BiSON, the ratio r₀₂ for 17 orders; six input-physics combinations (two equations of state, two rate compilations, two compositions, old and new constants), each under three likelihoods; flat prior in log age; the comparison with meteorites is reported after the ranking and is not a selection criterion; uncertainty is a posterior width from frequency errors. **Free age, zero of class P, shares an author with the 2002 study.** Its abstract, printed by the search, says the best-ranked combination gives an age not consistent with the meteorites |
+| Morel, Provost and Berthomieu 1999 (arXiv astro-ph/9910388) | a model started on the pre-main sequence reaches the zero-age main sequence about 25 ± 2 My after its clock starts; a model started as a homogeneous main-sequence star has no such phase and its clock runs 25 ± 4 My behind; the last high-temperature event in the nebula is taken 40 ± 10 My before the zero-age main sequence (Guenther 1989). At equal calibrated age the two kinds of model differ by about 10⁻⁴ in global quantities |
+| Boothroyd and Sackmann (arXiv astro-ph/0210127), search text | from a start on the Hayashi track, about 3 My and then a further 40 My to the zero-age main sequence; the start is within a few My of the meteoritic formation age |
+| Lead–lead side, search text | uranium-corrected ages measure the uranium isotope ratio on the dated inclusion (Amelin and others 2010; Connelly and others 2012, four inclusions); half-lives from Jaffey and others 1971; the half-lives leave an absolute age uncertain by 9 My at two standard deviations (Tissot and others 2017, as quoted by Desch and others 2023); closure of the lead system may not coincide with the zero defined by aluminium-26 |
+
+**Values seen in this round, recorded:** the lead–lead age of four inclusions and its measurement uncertainty; one inclusion's age; the two half-lives with their uncertainties; a meteoritic main-sequence age of 4530 ± 40 My used by Morel and others. No seismic age beyond the two already listed in the README.
+
+**Consequences taken into `design.json`:** Δ by class of zero (Z: 40 ± 10 My; P: 0 ± 5 My; U: 20 ± 20 My); the model term as half the range of a study's variants; studies never combined.
