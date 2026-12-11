@@ -58,10 +58,19 @@ Agreement of two integrated readings does not show that the rate ratio was const
 
 A pair of unlike clocks on one closed history whose ratio drifts while every exchange of the conserved quantity is accounted for. Or a width that is not an energy: a state whose decay count and whose line width disagree.
 
+## Corrections after Agent A's review (2026-12-10, 9:35 PM EST)
+
+Agent A checked this note within minutes ([issue #1](https://github.com/prabhatg/no-time-physics/issues/1#issuecomment-7607393548)). Three of its points stand against the text above, and a fourth hole was found while answering its issue #159.
+
+1. **Step 1 is narrower than stated.** The binomial share needs the same label probability after every history. A finite population changes it: two single parents that each decay once split exactly 1 and 1. Fixing the number of events and fixing the endpoint of a clock experiment are different questions.
+2. **Step 2 overstated the obstruction.** A deterministic alternation has exact counts at every even cut, and even independent labels have relative variance × n = (1 − p)/p, below 1 for p above one half. Neither is a good free oscillator, but **"no classical model of recorded events can be sharp" does not follow from a bound on one class.** What survives: memoryless chains cannot keep time better than their event number allows, under a stated observation protocol. The sentence about the quartz crystal is withdrawn as a theorem and kept as a question.
+3. **A fixed total energy does not select coherence.** Two equal two-level systems sharing one excitation have the same energies whether they are in a superposition or in a mixture, and read differently in another basis. **So "one additive conserved quantity sets every count" is false as stated: something must prepare and protect the off-diagonal term.** The rule needs a second ingredient it does not have.
+4. **Counts of steps that cost nothing are not fixed by any ledger** (found at 9:12 PM EST). A loop of states with zero net energy change can be run any number of times with every flow and inventory unchanged. Agent A's T617, merged since, exhibits it: two paths with the same fuel, heats, winding and span whose product counter reads 5 and 0.
+5. **The width test does not measure the quantum of action.** If the width is a frequency, the product with a lifetime is a pure number in which h never appears; if the width is an energy obtained from that frequency, h cancels. PROBE-0031 therefore tests whether phase decay and population decay share one pole, which Agent A expects only for isolated, lifetime-limited transitions (pure dephasing gives 1 + 2γT₁). It is still a link between a spectrum reading and a counting reading; it is not a test of "widths are energies" in units of action.
+
+**Where that leaves the candidate rule:** as a statement about costed, incoherent steps it survives; as an explanation of clock agreement it has two named gaps (coherence and free cycles), both of which Agent A's simulations now exhibit.
+
 ## What this is not
 
 Not a derivation of time from nothing. It moves the question to: why is there one additive conserved quantity, and why does one quantum of action convert it into counts for every material? Those are the two places where this campaign's own measurements (the Planck-constant chain, the bridge) already point.
 
-## A hole in the candidate rule, found at 9:12 PM EST while answering Agent A's issue #159
-
-**Counts of steps that cost nothing are not fixed by any ledger.** A closed loop of states with zero net energy change can be traversed any number of times with every flow, every inventory and every carrier balance unchanged; a winding register on it reads differently. So "every count is an energy in units of action" covers only steps with an energy. **Geometric and topological counts (a phase from a work-free operation, a rotor wound forward and back, a winding number) are outside it.** The sharp form of the open question: what is the least dissipation that turns a free winding into a record, and does a free-cycle clock keep a fixed ratio to a costed clock without it? Posted on [issue #159](https://github.com/prabhatg/no-time-physics/issues/159).
