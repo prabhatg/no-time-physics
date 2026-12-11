@@ -1,0 +1,73 @@
+{
+ "1_coincidence": {
+  "X_true_scale": 1.2,
+  "Y_true_scale": 1.0,
+  "X": {
+   "gL_hat": 0.8478650562755297,
+   "a_hat": 1.202539239532788
+  },
+  "Y": {
+   "gL_hat": 1.018491240295639,
+   "a_hat": 1.0005456695967259
+  },
+  "reading": "the measured L efficiency differs by r between worlds, so the scale read from L separates X (about 1.203) from Y (about 1.001)",
+  "remaining_mimic": "the pair-production rate per unit interval (a source law): a world where L-births make fewer pairs per event cannot be told from a lower witness gain unless the witness is itself calibrated by a second coincidence"
+ },
+ "2_detector_exchange": {
+  "gains_attached_to_detectors": {
+   "X": [
+    1.2,
+    1.2,
+    1.2
+   ],
+   "Y_with_detector_gains_r_pattern": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "reading": "with gains attached to detectors, every detector reads the scale of its world (X gives r, Y gives 1): the (1, r, r^2) pattern cannot follow a channel when detectors are exchanged"
+  },
+  "gains_attached_to_channels": {
+   "X": [
+    1.2,
+    1.2,
+    1.2
+   ],
+   "Y": [
+    1.2,
+    1.2,
+    1.2
+   ],
+   "reading": "if the factor follows the channel whatever the detector, it is no longer a gain: it is a channel-specific production change, the source-law question"
+  }
+ },
+ "3_internal_length": {
+  "X_common_gain": {
+   "zeros": 12,
+   "spacing": 0.8331628361635862,
+   "scale_over_lam": 1.2002455661664395
+  },
+  "Y_gain_pattern_does_not_reach_zero_positions": {
+   "zeros": 10,
+   "spacing": 0.9999722152760412,
+   "scale_over_lam": 1.0000277854959712
+  },
+  "X_with_strong_dead_time": {
+   "zeros": 12,
+   "spacing": 0.8333901657232489,
+   "scale_over_lam": 1.1999181669394436
+  },
+  "global_rescaling_a_and_lambda_by_r": {
+   "zeros": 10,
+   "spacing": 0.9999722152760412,
+   "scale_over_lam": 1.0000277854959712
+  },
+  "reading": "zero spacing gives lam/a: X reads 1/r of Y's spacing whatever the gain, and a strong dead time leaves the zeros in place; scaling a and lam together leaves the record unchanged (the declared no-go)"
+ },
+ "3b_pair_correlation": {
+  "linear_gain_1": 1.9965460620400912,
+  "linear_gain_0p5": 2.0012696451892666,
+  "dead_time": 1.2185680581547793,
+  "reading": "g2 stays near 2 under any linear gain; dead time pulls it down, so a correlation-width channel needs a dead-time witness"
+ }
+}
