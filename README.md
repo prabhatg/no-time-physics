@@ -1,8 +1,8 @@
 # Physics without fundamental time
 
-**B232 · Can two clocks agree without a shared drive?** In [T619](experiments/T619/result.md) two independent devices average close to 64 turns. Just 1.44% of the delivered pairs match to 0.01 turn. Changing a single outer layer defeats the prediction from two shorter routes.
+**B232 · Can two clocks agree without a shared drive?** In [T619](experiments/T619/result.md) two independent devices average close to 64 turns. Just 1.44% of the delivered pairs match to 0.01 turn. Changing a single outer layer defeats the prediction from two shorter routes. [T620](experiments/T620/result.md) compares measured spectral widths and lifetimes. Two atoms qualify. A test across sectors remains open.
 
-[Evidence through T619 and G654](docs/evidence.md) · [Theory and next test](docs/theory-B232-T619.md) · [First two B232 studies with replay](campaign/releases/B232-T619.zip) · [Checksum](campaign/releases/B232-T619.sha256)
+[Evidence through T620 and G654](docs/evidence.md) · [Theory and next test](docs/theory-B232-T620.md) · [First three B232 studies with replay](campaign/releases/B232-T620.zip) · [Checksum](campaign/releases/B232-T620.sha256)
 
 ## Previous release through T618
 
