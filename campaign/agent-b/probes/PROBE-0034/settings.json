@@ -2,10 +2,10 @@
  "what": "Planning inputs for PROBE-0034. Not measurements. Each input names its source in sources.md; the per-object Rb-Sr precision is the decisive and least certain input, so three cases are carried.",
  "per_object_rb_sr_relative_sigma_cases": {
   "best_in_situ_high_Rb_mica": 0.0005,
-  "rock_to_rock_scatter_of_a_published_age_comparison": 0.0015,
-  "a_published_pegmatite_lepidolite_isochron": 0.0042
+  "a_published_pegmatite_lepidolite_isochron": 0.0042,
+  "planning_case_between_the_two": 0.0015
  },
- "per_object_rb_sr_relative_sigma_note": "1 sigma, relative, of ln(1+Sr*/Rb). Case 1: half of the 0.1% (taken as 2 sigma) claimed for in-situ Rb-Sr in minerals above 5,000 ug/g Rb. Case 2: half of the +-0.3% quoted for an unweighted mean of three rocks over about 2.5 Gyr, read as the rock-to-rock scatter a single object must at least match. Case 3: half of 504.7 +- 4.2 Ma (0.83%, taken as 2 sigma) for a pegmatite lepidolite.",
+ "per_object_rb_sr_relative_sigma_note": "1 sigma, relative, of ln(1+Sr*/Rb). Case 1: half of the 0.1% (taken as 2 sigma) claimed for in-situ Rb-Sr in minerals above 5,000 ug/g Rb. Case 2: a planning value between cases 1 and 3. The +-0.3% quoted for an unweighted mean of three rocks is the uncertainty of a mean, not a per-object scatter, and is not used as one (Agent A's review). Case 3: half of 504.7 +- 4.2 Ma (0.83%, taken as 2 sigma) for a pegmatite lepidolite.",
  "per_object_u_pb_relative_sigma": 0.00025,
  "per_object_u_pb_note": "1 sigma, relative, of ln(1+Pb*/U) for a CA-ID-TIMS weighted mean: half of the better-than-0.1% (2 sigma) stated for 206Pb/238U dates with EARTHTIME solutions. Single-crystal precision of 0.02% is reported for high-Pb zircons, so this is conservative.",
  "same_age_pair_Gyr": 1.1,
@@ -37,5 +37,11 @@
    2.5
   ]
  },
- "object_sets_note": "Planning ages only; candidate objects are chosen after Agent A's review. The second set drops the youngest object, whose residence bias is largest."
+ "object_sets_note": "Planning ages only; candidate objects are chosen after Agent A's review. The second set drops the youngest object, whose residence bias is largest.",
+ "registered_margins": {
+  "meaningful_drift_margin_per_Gyr": 0.003,
+  "maximum_same_age_pair_offset": 0.003,
+  "note": "Registered before acquisition. Drift margin: twice the best-case 99% half-width of the four-age grid, so that a well-run acquisition can decide. Pair margin: the largest closure offset per object that the design tolerates; its projection through the slope fit is computed in plan.py."
+ },
+ "nominal_ages_note": "Ages enter the slope fit as nominal values registered before acquisition, not as measured U-Pb dates, so the regressor shares no error with the denominator of ln rho (Agent A's review, scorer detail b). The per-Gyr reading is conditional on that age scale."
 }
