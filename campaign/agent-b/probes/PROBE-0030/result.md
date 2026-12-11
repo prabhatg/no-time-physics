@@ -23,7 +23,7 @@ The Sun's core and the uranium in the first solids have shared one history of 4.
 | Houdek and Gough 2011 | homogeneous start | 6 (abundance free or fixed at two values; two reference models) | −5.8% to +1.7% | −5.2 to +1.9 | **variants disagree** |
 | Bonanno and Fröhlich 2015 | pre-main sequence | 6 (equation of state, rates, composition, constants) | +0.04% to +4.8% | +0.2 to +23.9 | **variants disagree** |
 | Guenther and Demarque 1997 | main sequence | 1 | −0.6% | −0.3 | inside |
-| Doğan, Bonanno, Christensen-Dalsgaard 2011 | main sequence | 12 (codes, rates, radii; columns not assignable) | +0.6% to +1.8% | +0.4 to +1.2 | inside |
+| Doğan, Bonanno, Christensen-Dalsgaard 2011 | main sequence | 12 (codes, rates, radii; columns not assignable) | +0.5% to +1.8% | +0.4 to +1.2 | inside |
 | Weiss and Schlattl 1998 | pre-main sequence | – | – | – | unscoreable: no formal uncertainty |
 | Gough 2001 | – | – | – | – | not found |
 
