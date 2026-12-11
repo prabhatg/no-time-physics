@@ -5,7 +5,7 @@
   "c1": {
    "flagged": true,
    "p": 1.9932804508255857,
-   "z": 17.588405239275964
+   "z": 24.34639601844202
   }
  },
  "energy_rows": {},
@@ -20,7 +20,7 @@
    "role": "primary",
    "scoreable": false,
    "sector": "atoms",
-   "sigma": null
+   "sigma_log": null
   },
   "a2": {
    "kind": "frequency",
@@ -28,7 +28,7 @@
    "role": "primary",
    "scoreable": false,
    "sector": "atoms",
-   "sigma": null
+   "sigma_log": null
   },
   "a3": {
    "kind": "frequency",
@@ -36,7 +36,7 @@
    "role": "primary",
    "scoreable": false,
    "sector": "atoms",
-   "sigma": null
+   "sigma_log": null
   },
   "a4": {
    "kind": "frequency",
@@ -44,7 +44,7 @@
    "role": "primary",
    "scoreable": false,
    "sector": "atoms",
-   "sigma": null
+   "sigma_log": null
   },
   "c1": {
    "beyond_above": true,
@@ -55,8 +55,8 @@
    "role": "control",
    "scoreable": true,
    "sector": "atoms",
-   "sigma": 0.05647359367224101,
-   "z": 17.588405239275964
+   "sigma_log": 0.028331985922427787,
+   "z": 24.34639601844202
   },
   "n1": {
    "kind": "frequency",
@@ -64,7 +64,7 @@
    "role": "primary",
    "scoreable": false,
    "sector": "nuclei",
-   "sigma": null
+   "sigma_log": null
   },
   "n2": {
    "kind": "frequency",
@@ -72,7 +72,7 @@
    "role": "primary",
    "scoreable": false,
    "sector": "nuclei",
-   "sigma": null
+   "sigma_log": null
   },
   "p1": {
    "kind": "frequency",
@@ -80,7 +80,7 @@
    "role": "primary",
    "scoreable": false,
    "sector": "particles",
-   "sigma": null
+   "sigma_log": null
   }
  },
  "registered": 8,

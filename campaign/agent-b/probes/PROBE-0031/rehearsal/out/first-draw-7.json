@@ -3,23 +3,25 @@
  "beyond_below": [],
  "by_sector": {
   "atoms": {
-   "chi2": 5.120240662833402,
+   "chi2": 4.97009599838464,
+   "descriptive_only": true,
    "dof": 3,
-   "p": 1.001434589676351,
-   "sigma": 0.0027064024833605683
+   "p": 1.0014903955253995,
+   "sigma_log": 0.0027024749372597063
   }
  },
  "common": {
-  "chi2": 5.120240662833402,
+  "chi2": 4.97009599838464,
+  "descriptive_only": true,
   "dof": 3,
-  "p": 1.001434589676351,
-  "sigma": 0.0027064024833605683
+  "p": 1.0014903955253995,
+  "sigma_log": 0.0027024749372597063
  },
  "controls": {
   "c1": {
    "flagged": true,
    "p": 1.941378550908471,
-   "z": 16.887024014479433
+   "z": 23.103267823730512
   }
  },
  "energy_rows": {},
@@ -39,8 +41,8 @@
    "role": "primary",
    "scoreable": true,
    "sector": "atoms",
-   "sigma": 0.003615343306089179,
-   "z": 0.7511930194966306
+   "sigma_log": 0.0036055512754639895,
+   "z": 0.7522121500807148
   },
   "a2": {
    "beyond_above": false,
@@ -51,8 +53,8 @@
    "role": "primary",
    "scoreable": true,
    "sector": "atoms",
-   "sigma": 0.004982048601342613,
-   "z": -0.7206432571753442
+   "sigma_log": 0.005,
+   "z": -0.7193480507552166
   },
   "a3": {
    "beyond_above": false,
@@ -63,8 +65,8 @@
    "role": "primary",
    "scoreable": true,
    "sector": "atoms",
-   "sigma": 0.0072799100194110376,
-   "z": 1.3107138744690787
+   "sigma_log": 0.007211102550927979,
+   "z": 1.316947415934671
   },
   "a4": {
    "beyond_above": false,
@@ -75,8 +77,8 @@
    "role": "primary",
    "scoreable": true,
    "sector": "atoms",
-   "sigma": 0.03407463109844076,
-   "z": -1.6123365212938399
+   "sigma_log": 0.03605551275463989,
+   "z": -1.5672116702365853
   },
   "c1": {
    "beyond_above": true,
@@ -87,8 +89,8 @@
    "role": "control",
    "scoreable": true,
    "sector": "atoms",
-   "sigma": 0.05574567490999629,
-   "z": 16.887024014479433
+   "sigma_log": 0.028714479658750746,
+   "z": 23.103267823730512
   },
   "n1": {
    "kind": "frequency",
@@ -96,7 +98,7 @@
    "role": "primary",
    "scoreable": false,
    "sector": "nuclei",
-   "sigma": null
+   "sigma_log": null
   },
   "n2": {
    "kind": "frequency",
@@ -104,7 +106,7 @@
    "role": "primary",
    "scoreable": false,
    "sector": "nuclei",
-   "sigma": null
+   "sigma_log": null
   },
   "p1": {
    "kind": "frequency",
@@ -112,7 +114,7 @@
    "role": "primary",
    "scoreable": false,
    "sector": "particles",
-   "sigma": null
+   "sigma_log": null
   }
  },
  "registered": 8,

@@ -1,5 +1,23 @@
 {
- "agent_b": {"made": "2026-12-11, before any source was read for a value", "not_blind": "recalls that the relation is used routinely; approximate remembered values for sodium, caesium and iron-57; a remembered mild tension for the neutral pion",
-  "forecast": ["UNRESOLVED-INCOMPLETE with probability near 0.4: independent width measurements are rare and may not reach four states in two sectors", "if complete: PASS, common product within 2% of 1", "one or more candidates excluded at stage 1 because the tabulated width was computed from a lifetime", "both controls flagged", "the neutral pion's energy row within 2 sigma of 1 and above it"]},
- "agent_a": {"status": "no formal forecast on record", "stated_expectation": "issue 160, comment 7607360018: unity expected only for isolated, lifetime-limited transitions; a cross-sector verdict to be kept conditional on the admissibility checks; rows whose energy came from the same spectral width carry no measurement of the action scale"}
+ "agent_b": {
+  "made": "2026-12-11, before any source was read for a value",
+  "not_blind": "recalls that the relation is used routinely; approximate remembered values for sodium, caesium and iron-57; a remembered mild tension for the neutral pion",
+  "forecast": [
+   "UNRESOLVED-INCOMPLETE with probability near 0.4: independent width measurements are rare and may not reach four states in two sectors",
+   "if complete: PASS, descriptive common product within 2% of 1",
+   "one or more candidates excluded at stage 1 because the tabulated width was computed from a lifetime",
+   "both controls flagged",
+   "the neutral pion's energy row within 2 sigma of 1 and above it"
+  ]
+ },
+ "agent_a": {
+  "made": "2026-12-11T02:48:01Z, issue 160 comment 7608012636, before any candidate measurement was transcribed; a methods forecast, not blind",
+  "forecast": [
+   "UNRESOLVED-INCOMPLETE under the frequency-only admission rule",
+   "conditional on four or more admitted states in two or more sectors: PASS",
+   "at least one primary candidate excluded for lack of an independent number or a complete width correction",
+   "the uncorrected two-line control above 1",
+   "no informative lower-side discrepancy in the admitted set"
+  ]
+ }
 }

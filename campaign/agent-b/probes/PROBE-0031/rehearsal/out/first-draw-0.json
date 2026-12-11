@@ -3,35 +3,39 @@
  "beyond_below": [],
  "by_sector": {
   "atoms": {
-   "chi2": 2.9584630538034906,
+   "chi2": 3.04029974588451,
+   "descriptive_only": true,
    "dof": 3,
-   "p": 1.0003152930873065,
-   "sigma": 0.002703356214458316
+   "p": 1.0003479120189287,
+   "sigma_log": 0.0027024749372597063
   },
   "nuclei": {
-   "chi2": 0.25494119825987543,
+   "chi2": 0.2601675039604082,
+   "descriptive_only": true,
    "dof": 1,
-   "p": 0.9942110523546124,
-   "sigma": 0.01900278521130894
+   "p": 0.994350580959607,
+   "sigma_log": 0.01911254185602604
   },
   "particles": {
-   "chi2": 8.026457436188641e-30,
+   "chi2": 0.0,
+   "descriptive_only": true,
    "dof": 0,
-   "p": 0.9236597602562339,
-   "sigma": 0.03918756479917943
+   "p": 0.923659760256234,
+   "sigma_log": 0.04242640687119285
   }
  },
  "common": {
-  "chi2": 7.111157492400619,
+  "chi2": 6.9073130785648065,
+  "descriptive_only": true,
   "dof": 6,
-  "p": 0.999838864663249,
-  "sigma": 0.0026701886628523424
+  "p": 0.9999144353963937,
+  "sigma_log": 0.002670551271973384
  },
  "controls": {
   "c1": {
    "flagged": true,
    "p": 1.9953628047716747,
-   "z": 17.616105203093454
+   "z": 24.396019147000178
   }
  },
  "energy_rows": {},
@@ -53,8 +57,8 @@
    "role": "primary",
    "scoreable": true,
    "sector": "atoms",
-   "sigma": 0.0035961704350662886,
-   "z": -0.7234854553363673
+   "sigma_log": 0.0036055512754639895,
+   "z": -0.722543464120864
   },
   "a2": {
    "beyond_above": false,
@@ -65,8 +69,8 @@
    "role": "primary",
    "scoreable": true,
    "sector": "atoms",
-   "sigma": 0.005017749426500945,
-   "z": 0.7074656381684689
+   "sigma_log": 0.005,
+   "z": 0.708719865858276
   },
   "a3": {
    "beyond_above": false,
@@ -77,8 +81,8 @@
    "role": "primary",
    "scoreable": true,
    "sector": "atoms",
-   "sigma": 0.0072371151702902104,
-   "z": 0.4984446400617337
+   "sigma_log": 0.007211102550927978,
+   "z": 0.4993425809859061
   },
   "a4": {
    "beyond_above": false,
@@ -89,8 +93,8 @@
    "role": "primary",
    "scoreable": true,
    "sector": "atoms",
-   "sigma": 0.037833942995338196,
-   "z": 1.303717674377459
+   "sigma_log": 0.03605551275463989,
+   "z": 1.3353544890781657
   },
   "c1": {
    "beyond_above": true,
@@ -101,8 +105,8 @@
    "role": "control",
    "scoreable": true,
    "sector": "atoms",
-   "sigma": 0.05650300070851559,
-   "z": 17.616105203093454
+   "sigma_log": 0.02831715644563251,
+   "z": 24.396019147000178
   },
   "n1": {
    "beyond_above": false,
@@ -113,8 +117,8 @@
    "role": "primary",
    "scoreable": true,
    "sector": "nuclei",
-   "sigma": 0.0204184259626744,
-   "z": -0.4682466412647518
+   "sigma_log": 0.020615528128088305,
+   "z": -0.46600105308001855
   },
   "n2": {
    "beyond_above": false,
@@ -125,8 +129,8 @@
    "role": "primary",
    "scoreable": true,
    "sector": "nuclei",
-   "sigma": 0.0519395293029462,
-   "z": 0.35845482292367276
+   "sigma_log": 0.050990195135927854,
+   "z": 0.3617711565259154
   },
   "p1": {
    "beyond_above": false,
@@ -137,8 +141,8 @@
    "role": "primary",
    "scoreable": true,
    "sector": "particles",
-   "sigma": 0.03918756479917943,
-   "z": -1.9480730720313744
+   "sigma_log": 0.042426406871192854,
+   "z": -1.871747004733939
   }
  },
  "registered": 8,

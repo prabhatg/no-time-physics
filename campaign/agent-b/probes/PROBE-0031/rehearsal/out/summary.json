@@ -4,7 +4,7 @@
   "draws": 300,
   "too_consistent": 0,
   "verdicts": {
-   "FAIL-BELOW": 300
+   "FAIL-TRANSFER": 300
   }
  },
  "broadening of 3% left in every width": {
@@ -12,7 +12,7 @@
   "draws": 300,
   "too_consistent": 0,
   "verdicts": {
-   "FAIL-ABOVE": 300
+   "FAIL-TRANSFER": 300
   }
  },
  "claim true": {
@@ -20,8 +20,7 @@
   "draws": 300,
   "too_consistent": 0,
   "verdicts": {
-   "FAIL-ABOVE": 1,
-   "FAIL-BELOW": 3,
+   "FAIL-TRANSFER": 4,
    "PASS": 296
   }
  },
@@ -38,8 +37,8 @@
   "draws": 300,
   "too_consistent": 0,
   "verdicts": {
-   "FAIL-ABOVE": 42,
-   "PASS": 258
+   "FAIL-TRANSFER": 46,
+   "PASS": 254
   }
  },
  "one state with pure dephasing as a primary": {
@@ -47,8 +46,7 @@
   "draws": 300,
   "too_consistent": 0,
   "verdicts": {
-   "FAIL-ABOVE": 297,
-   "FAIL-BELOW": 3
+   "FAIL-TRANSFER": 300
   }
  },
  "only atoms reached": {

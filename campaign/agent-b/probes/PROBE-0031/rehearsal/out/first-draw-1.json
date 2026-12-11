@@ -7,42 +7,46 @@
  "beyond_below": [],
  "by_sector": {
   "atoms": {
-   "chi2": 1.86576853504339,
+   "chi2": 1.8664800125125176,
+   "descriptive_only": true,
    "dof": 3,
-   "p": 1.0293889363901438,
-   "sigma": 0.002781916755105778
+   "p": 1.0294099787644932,
+   "sigma_log": 0.0027024749372597063
   },
   "nuclei": {
-   "chi2": 0.06187760942674968,
+   "chi2": 0.06249420930193101,
+   "descriptive_only": true,
    "dof": 1,
-   "p": 1.0388178630559028,
-   "sigma": 0.019854674279555645
+   "p": 1.0388531628417772,
+   "sigma_log": 0.01911254185602604
   },
   "particles": {
    "chi2": 0.0,
+   "descriptive_only": true,
    "dof": 0,
    "p": 1.030617079989635,
-   "sigma": 0.04372537956404097
+   "sigma_log": 0.04242640687119285
   }
  },
  "common": {
-  "chi2": 2.1494017427910106,
+  "chi2": 2.153318246498484,
+  "descriptive_only": true,
   "dof": 6,
-  "p": 1.0295746186981678,
-  "sigma": 0.002749552881857115
+  "p": 1.0295983024741533,
+  "sigma_log": 0.002670551271973384
  },
  "controls": {
   "c1": {
    "flagged": true,
    "p": 2.009414249726076,
-   "z": 17.802143878678894
+   "z": 24.730348837762605
   }
  },
  "energy_rows": {},
  "leave_one_sector_out": {
   "atoms": "UNRESOLVED-INCOMPLETE: 3 scoreable primary states in 2 sectors",
-  "nuclei": "FAIL-ABOVE: 3 of 5 admitted primary states wider than their lifetime allows",
-  "particles": "FAIL-ABOVE: 3 of 6 admitted primary states wider than their lifetime allows"
+  "nuclei": "FAIL-TRANSFER: 3 of 5 primary states beyond the limit (0 below, 3 above)",
+  "particles": "FAIL-TRANSFER: 3 of 6 primary states beyond the limit (0 below, 3 above)"
  },
  "limit": 3.291,
  "primary_registered": 7,
@@ -57,8 +61,8 @@
    "role": "primary",
    "scoreable": true,
    "sector": "atoms",
-   "sigma": 0.0037191624395380794,
-   "z": 8.472355809914756
+   "sigma_log": 0.0036055512754639895,
+   "z": 8.604457729774586
   },
   "a2": {
    "beyond_above": true,
@@ -69,8 +73,8 @@
    "role": "primary",
    "scoreable": true,
    "sector": "atoms",
-   "sigma": 0.005119532072466966,
-   "z": 4.669648349692491
+   "sigma_log": 0.005,
+   "z": 4.725026068901637
   },
   "a3": {
    "beyond_above": true,
@@ -81,8 +85,8 @@
    "role": "primary",
    "scoreable": true,
    "sector": "atoms",
-   "sigma": 0.007439549981221525,
-   "z": 4.258316522196832
+   "sigma_log": 0.00721110255092798,
+   "z": 4.3250669519241605
   },
   "a4": {
    "beyond_above": false,
@@ -93,8 +97,8 @@
    "role": "primary",
    "scoreable": true,
    "sector": "atoms",
-   "sigma": 0.03786138982617703,
-   "z": 1.3228784924948955
+   "sigma_log": 0.03605551275463989,
+   "z": 1.355467701546877
   },
   "c1": {
    "beyond_above": true,
@@ -105,8 +109,8 @@
    "role": "control",
    "scoreable": true,
    "sector": "atoms",
-   "sigma": 0.05670183639707697,
-   "z": 17.802143878678894
+   "sigma_log": 0.028218092115553865,
+   "z": 24.730348837762605
   },
   "n1": {
    "beyond_above": false,
@@ -117,8 +121,8 @@
    "role": "primary",
    "scoreable": true,
    "sector": "nuclei",
-   "sigma": 0.02137517565228226,
-   "z": 1.7238837246047305
+   "sigma_log": 0.020615528128088305,
+   "z": 1.7552617499126957
   },
   "n2": {
    "beyond_above": false,
@@ -129,8 +133,8 @@
    "role": "primary",
    "scoreable": true,
    "sector": "nuclei",
-   "sigma": 0.053601034753376714,
-   "z": 0.9552572587369105
+   "sigma_log": 0.050990195135927854,
+   "z": 0.9793061362645361
   },
   "p1": {
    "beyond_above": false,
@@ -141,8 +145,8 @@
    "role": "primary",
    "scoreable": true,
    "sector": "particles",
-   "sigma": 0.04372537956404097,
-   "z": 0.7002130180435074
+   "sigma_log": 0.042426406871192854,
+   "z": 0.7108245043313068
   }
  },
  "registered": 8,
@@ -158,5 +162,5 @@
  ],
  "too_consistent": false,
  "unscoreable": [],
- "verdict": "FAIL-ABOVE: 3 of 7 admitted primary states wider than their lifetime allows"
+ "verdict": "FAIL-TRANSFER: 3 of 7 primary states beyond the limit (0 below, 3 above)"
 }

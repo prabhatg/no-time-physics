@@ -5,8 +5,17 @@
  "minimum_scoreable_primary_states": 4,
  "minimum_sectors": 2,
  "too_consistent_chi2_per_dof": 0.05,
- "too_consistent_is": "a set of products agreeing far better than their stated uncertainties allow is the signature of widths computed from lifetimes; reported, and the register is re-audited, but it does not change the verdict",
+ "too_consistent_is": "a set of products agreeing far better than their stated uncertainties allow is the signature of widths computed from lifetimes; descriptive; reported, and the register is re-audited; it does not change the verdict",
  "claim": "2 pi x (total single-state FWHM in cycles per second) x (population mean lifetime) = 1 for an isolated, lifetime-limited transition; no fitted number",
- "controls": {"pure_dephasing": "product 1 + 2 gamma T1", "two_identical_lines_in_a_Mossbauer_scan": "product 2 if the instrument line is not removed"},
- "sectors": ["atoms", "nuclei", "particles"]
+ "controls": {
+  "pure_dephasing": "product 1 + 2 gamma T1",
+  "two_identical_lines_in_a_Mossbauer_scan": "product 2 if the instrument line is not removed"
+ },
+ "sectors": [
+  "atoms",
+  "nuclei",
+  "particles"
+ ],
+ "distance": "z = ln(product) / standard uncertainty of ln(product), with a signed covariance between width and lifetime when one standard enters both",
+ "common_fit_and_too_consistent_flag": "descriptive only: the weighted mean is diagonal and does not model covariance between rows from shared standards"
 }
