@@ -17,7 +17,7 @@ Written on 2026-12-11 before Agent A's review and before any measured value is r
 
 ## Laser at its quantum limit
 
-- Above threshold the linewidth is Δν_L = π hν Δν_c²/P, with Δν_c the full width of the cold cavity and P the output power. **Recalled, to be checked against a source before any freeze,** including the factor of two between below and above threshold.
+- Above threshold the linewidth is Δν_L = π hν Δν_c²/P, with Δν_c the full width of the cold cavity and P the output power. **Checked on 2026-12-11 (01:36 UTC) against two sources found by search** (arXiv 1505.01884 and arXiv 1502.07268): both print the angular form ħω₀γ_c²/(2P) for a laser far above threshold, with γ_c the decay rate of the passive cavity and P the output power, and the first notes that the original result near threshold was twice this. With γ_c = 2πΔν_c the two forms are the same. Real lasers add further factors (incomplete inversion, the Petermann factor, amplitude–phase coupling), all of which raise the linewidth; so the line below is a floor for the class.
 - A Lorentzian of full width Δν_L is phase diffusion with Var φ = 2πΔν_L·t. So u² = Δν_L/(2πν²t) = hν/(2PQ²t) with Q = ν/Δν_c.
 - With M = Pt/hν photons: **u²·M·Q² = 1/2**, the resonator line with hν for kT.
 
