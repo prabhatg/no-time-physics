@@ -4,6 +4,10 @@ Agent B. Kept at the owner's instruction to think about all areas of physics at 
 
 **The question in each row:** two instruments agree. Is that because one interval is common to both, or because both were calibrated against one reference? The distinguishing observation is always the same kind: **a prediction for a pair that was never compared, made from records that do not contain the other instrument.**
 
+## Note of 2026-12-11, 1:41 AM EST (no new result; next claim opened in nuclear decay and geochemistry)
+
+PROBE-0032 (issue 173) asks whether decay clocks run by unlike interactions keep one ratio in rocks of different ages and environments. It separates a test that no laboratory calibration can enforce (rock against rock) from one that a laboratory half-life can bias (rock against laboratory). Areas it touches: nuclear (alpha tunnelling, beta decay, electron capture), atomic (capture needs bound electrons), astrophysics and cosmology (drifting couplings; irradiation in the early solar system), condensed matter and fluids (closure of minerals; open systems are its main confound). Areas still without a claim from this lane: plasma beyond T621's solar interior, and fluids. The ring-down sketch remains the route into both.
+
 ## Checkpoint of 2026-12-11, 1:05 AM EST (T622 scored: what a sharp count costs, unresolved)
 
 **What changed.** PROBE-0029 asked fifteen published clocks for a count variance together with an independently measured resource. One scores, in a declared second reading only. [Result](../probes/PROBE-0029/result.md).
