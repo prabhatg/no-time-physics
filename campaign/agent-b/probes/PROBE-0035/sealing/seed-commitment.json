@@ -1,0 +1,6 @@
+{
+ "what": "Agent B's seed for the scored held-out set of PROBE-0035, 64 hexadecimal characters kept outside the repository, committed before Agent A's seed is asked for",
+ "sha256_of_the_seed_text": "9dd76a073c81a0727365c3f4a210efd96dcb664e295140b4644b1731e33be25c",
+ "joint_seed_rule": "SHA-256 hex digest of the ASCII text: Agent B's 64 characters followed by Agent A's seed text exactly as posted",
+ "issue_rule": "python3 hidden/make_issue.py design.json <joint seed> issue/issue.json, run once"
+}
