@@ -1,0 +1,71 @@
+Check.lean: OK
+FROZEN.sha256: OK
+HISTORY.md: OK
+README.md: OK
+apparatus.py: OK
+audit.py: OK
+audit.txt: OK
+check.smt2: OK
+comparison.svg: OK
+environment.txt: OK
+expected.txt: OK
+figure.py: OK
+forecast.csv: OK
+observations.csv: OK
+predict.py: OK
+protocol.md: OK
+replay.sh: OK
+revisions.csv: OK
+score.py: OK
+scores.csv: OK
+summary.txt: OK
+verify_history.py: OK
+freeze 4 files verified against study tree c6d0723b853c834c170d9e7277c2ff6389d212cd
+score 14 files verified against study tree 5dd4f5bc46f13f22804495f3013ab777378debc1
+Python 3.12.16
+protocol.md: OK
+predict.py: OK
+forecast.csv: OK
+mechanism meters pass fail lost
+bare 1 240 0 0
+bare 2 240 0 0
+bare 3 120 0 120
+bias 1 48 192 0
+bias 2 48 192 0
+bias 3 24 96 120
+inside 1 48 192 0
+inside 2 240 0 0
+inside 3 120 0 120
+outside 1 48 192 0
+outside 2 48 192 0
+outside 3 120 0 120
+split 1 48 192 0
+split 2 240 0 0
+split 3 120 0 120
+contrast 3588 3612
+1200 unique tuples, work, offsets and independent feasibility audit passed
+Lean (version 4.14.0, x86_64-unknown-linux-gnu, commit 410fab728470, Release)
+Z3 version 4.13.3 - 64 bit
+Check.lean: OK
+FROZEN.sha256: OK
+HISTORY.md: OK
+README.md: OK
+apparatus.py: OK
+audit.py: OK
+audit.txt: OK
+check.smt2: OK
+comparison.svg: OK
+environment.txt: OK
+expected.txt: OK
+figure.py: OK
+forecast.csv: OK
+observations.csv: OK
+predict.py: OK
+protocol.md: OK
+replay.sh: OK
+revisions.csv: OK
+score.py: OK
+scores.csv: OK
+summary.txt: OK
+verify_history.py: OK
+LAW-0053 clean replay passed

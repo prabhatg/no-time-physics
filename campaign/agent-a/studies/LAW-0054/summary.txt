@@ -1,0 +1,10 @@
+clean {'issued': 4607, 'naive': 2985, 'corrected': 4607, 'length': 4607, 'pair': 4607, 'naive_total': 2985, 'calibration': 1, 'cuts': 69847, 'carry': 61166}
+ambiguous records 0
+bypass {'issued': 27868, 'naive': 2985, 'corrected': 4607, 'length': 27868, 'pair': 27868, 'naive_total': 18108, 'calibration': 1, 'cuts': 416775, 'carry': 371604}
+W=9 range [0, 1, 2, 3, 4, 5, 6]
+ambiguous records 0
+neighbour {'issued': 27868, 'naive': 2985, 'corrected': 4607, 'length': 17565, 'pair': 27868, 'naive_total': 18108, 'calibration': 1, 'cuts': 416775, 'carry': 371604}
+W=9 range [0, 1, 2, 3, 4, 5, 6]
+ambiguous records 16
+example (('neighbour', 3, 3, 0, 0, 6, 93), {1: 'FFLFD', 0: 'FFDFD'}) widest (('neighbour', 9, 9, 0, 0, 18, 97), {5: 'FFLFFLFLFFLFLFD', 4: 'FFLFFLFLFFLFDFD', 3: 'FFLFFLFLFFDFDFD', 2: 'FFLFFLFDFFDFDFD', 1: 'FFLFFDFDFFDFDFD', 0: 'FFDFFDFDFFDFDFD'})
+first overlap at +/- 1/2 ruler mark
