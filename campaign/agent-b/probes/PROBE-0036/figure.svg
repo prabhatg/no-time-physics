@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 556" font-family="Helvetica, Arial, sans-serif" role="img" aria-label="Errors of the LAW-0058 predictor on Agent B's independent holdout">
+<rect width="940" height="556" fill="#ffffff"/>
+<text x="20" y="28" font-size="16" font-weight="bold" fill="#1f2328">One event record per gate predicts two unlike clocks on worlds it never saw, except where it cannot</text>
+<text x="20" y="50" font-size="12.5" fill="#59636e">Relative error of Agent A's committed tagged call. Circle: oscillator cycles. Square: survival hazard. Simulation.</text>
+<line x1="300.0" y1="86" x2="300.0" y2="482" stroke="#d8dee4"/>
+<text x="300.0" y="500" font-size="12" text-anchor="middle" fill="#59636e">0.001%</text>
+<line x1="434.0" y1="86" x2="434.0" y2="482" stroke="#d8dee4"/>
+<text x="434.0" y="500" font-size="12" text-anchor="middle" fill="#59636e">0.01%</text>
+<line x1="568.0" y1="86" x2="568.0" y2="482" stroke="#d8dee4"/>
+<text x="568.0" y="500" font-size="12" text-anchor="middle" fill="#59636e">0.1%</text>
+<line x1="702.0" y1="86" x2="702.0" y2="482" stroke="#d8dee4"/>
+<text x="702.0" y="500" font-size="12" text-anchor="middle" fill="#59636e">1%</text>
+<line x1="836.1" y1="86" x2="836.1" y2="482" stroke="#d8dee4"/>
+<text x="836.1" y="500" font-size="12" text-anchor="middle" fill="#59636e">10%</text>
+<line x1="702.0" y1="82" x2="702.0" y2="482" stroke="#1f2328" stroke-width="1.4"/>
+<text x="702.0" y="78" font-size="12" text-anchor="middle" fill="#1f2328">tolerance 1%</text>
+<text x="288" y="111.0" font-size="12" text-anchor="end" fill="#1f2328">Primary world 1, signs +</text>
+<circle cx="359.1" cy="103.0" r="4.5" fill="#1f6feb"/>
+<rect x="550.0" y="107.0" width="8" height="8" fill="#1f6feb"/>
+<text x="288" y="141.0" font-size="12" text-anchor="end" fill="#1f2328">Primary world 1, signs −</text>
+<circle cx="478.5" cy="133.0" r="4.5" fill="#1f6feb"/>
+<rect x="509.6" y="137.0" width="8" height="8" fill="#1f6feb"/>
+<text x="288" y="171.0" font-size="12" text-anchor="end" fill="#1f2328">Primary world 2, signs +</text>
+<circle cx="503.6" cy="163.0" r="4.5" fill="#1f6feb"/>
+<rect x="539.5" y="167.0" width="8" height="8" fill="#1f6feb"/>
+<text x="288" y="201.0" font-size="12" text-anchor="end" fill="#1f2328">Primary world 2, signs −</text>
+<circle cx="586.4" cy="193.0" r="4.5" fill="#1f6feb"/>
+<rect x="575.7" y="197.0" width="8" height="8" fill="#1f6feb"/>
+<text x="288" y="231.0" font-size="12" text-anchor="end" fill="#1f2328">Pooling: heterogeneous</text>
+<circle cx="469.2" cy="223.0" r="4.5" fill="#1f6feb"/>
+<rect x="518.7" y="227.0" width="8" height="8" fill="#1f6feb"/>
+<text x="288" y="261.0" font-size="12" text-anchor="end" fill="#1f2328">Pooling: homogeneous</text>
+<circle cx="369.0" cy="253.0" r="4.5" fill="#1f6feb"/>
+<rect x="474.9" y="257.0" width="8" height="8" fill="#1f6feb"/>
+<text x="288" y="291.0" font-size="12" text-anchor="end" fill="#1f2328">Source drift, world X</text>
+<circle cx="513.6" cy="283.0" r="4.5" fill="#1f6feb"/>
+<rect x="497.9" y="287.0" width="8" height="8" fill="#1f6feb"/>
+<text x="288" y="321.0" font-size="12" text-anchor="end" fill="#1f2328">Source drift, world Y (same counts)</text>
+<circle cx="841.2" cy="313.0" r="4.5" fill="#b35900"/>
+<rect x="835.7" y="317.0" width="8" height="8" fill="#b35900"/>
+<text x="288" y="351.0" font-size="12" text-anchor="end" fill="#1f2328">Shape, world X</text>
+<circle cx="501.8" cy="343.0" r="4.5" fill="#1f6feb"/>
+<rect x="358.6" y="347.0" width="8" height="8" fill="#1f6feb"/>
+<text x="288" y="381.0" font-size="12" text-anchor="end" fill="#1f2328">Shape, world Y (same counts)</text>
+<circle cx="780.3" cy="373.0" r="4.5" fill="#b35900"/>
+<rect x="774.0" y="377.0" width="8" height="8" fill="#b35900"/>
+<text x="288" y="411.0" font-size="12" text-anchor="end" fill="#1f2328">Shared response, world X</text>
+<circle cx="565.2" cy="403.0" r="4.5" fill="#1f6feb"/>
+<rect x="489.0" y="407.0" width="8" height="8" fill="#1f6feb"/>
+<text x="288" y="441.0" font-size="12" text-anchor="end" fill="#1f2328">Shared response, world Y (same counts)</text>
+<circle cx="815.4" cy="433.0" r="4.5" fill="#b35900"/>
+<rect x="811.7" y="437.0" width="8" height="8" fill="#b35900"/>
+<text x="288" y="471.0" font-size="12" text-anchor="end" fill="#1f2328">Inhomogeneous transfer</text>
+<circle cx="745.0" cy="463.0" r="4.5" fill="#b35900"/>
+<rect x="735.7" y="467.0" width="8" height="8" fill="#b35900"/>
+<text x="20" y="526" font-size="12" fill="#59636e">The three "world Y" rows have exactly the same input as their "world X" rows, so no predictor can be right on both: the record is blind there.</text>
+<text x="20" y="544" font-size="12" fill="#59636e">Blue: within 1% on that clock-run. Orange: outside.</text>
+</svg>
