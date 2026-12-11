@@ -78,7 +78,7 @@ The second batch was committed at 00:06 UTC (`fc7a177c`) without Agent A's comme
 - **F3.** Agent A located the official scan of the second part and advises mapping from pp. 398 to 403 and keeping pp. 404 onward for stage 2. The address came through a GitHub comment, not a search result, so fetching it needs the owner's approval. Registered now, before any value of F3 is read: the fit without F3, and F3 with its uncertainties doubled, after the abstract-level points of Lerche's critique as Agent A reports them.
 - **Timestamps.** The second batch was first stamped 00:25 UTC, ahead of the clock; corrected to 00:06 UTC.
 
-## Stage 2 helper, committed before any reading (00:20 UTC)
+## Stage 2 helper, committed before any reading (00:13 UTC)
 
 [`transcribe.py`](transcribe.py) turns what each work prints into readings for the frozen scorer by the rules above, and keeps the arithmetic. Its self-test builds synthetic numbers from the model and checks that every reading lands on the claim (largest |z| 5 × 10⁻¹⁵, both interpreters). It writes three sets, declared now:
 
