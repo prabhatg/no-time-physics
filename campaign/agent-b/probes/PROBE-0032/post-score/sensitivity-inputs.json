@@ -1,0 +1,13 @@
+{
+ "what": "numbers read AFTER the score for the sensitivities declared in the stage 1 admissions. None enters the verdict of record.",
+ "uranium_2006": {"from": "Schoene and others 2006, weighted-mean cluster dates in My with internal uncertainties at 95% confidence (first figure of X/Y/Z)", "note": "dates were computed by the authors with the 1971 constants, so ln(date75/date68) is ln(L_235/L_238) minus the laboratory ratio's logarithm, exactly",
+  "samples": {"Narryer": {"epoch": "middle", "d68": [3309.7, 0.7], "d75": [3312.2, 0.3]}, "Kaap Valley": {"epoch": "middle", "d68": [3221.4, 0.8], "d75": [3224.9, 0.4]}, "Eglab": {"epoch": "middle", "d68": [2067.5, 0.7], "d75": [2069.5, 0.4]}, "QGNG": {"epoch": "middle", "d68": [1848.7, 0.7], "d75": [1850.0, 0.5]},
+   "AS3": {"epoch": "middle", "d68": [1095.9, 0.2], "d75": [1096.8, 0.2]}, "Palisade": {"epoch": "middle", "d68": [1094.2, 0.2], "d75": [1094.8, 0.2]}, "91500": {"epoch": "middle", "d68": [1063.6, 0.2], "d75": [1064.5, 0.2]}, "z6413 xenotime": {"epoch": "young", "d68": [997.9, 0.2], "d75": [998.5, 0.2]},
+   "z6266": {"epoch": "young", "d68": [559.27, 0.11], "d75": [559.80, 0.13]}, "North Mountain": {"epoch": "young", "d68": [201.27, 0.03], "d75": [201.48, 0.05]}},
+  "apart_even_here": {"GA-1550": {"d68": [99.12, 0.02], "d75": [99.24, 0.03]}},
+  "epoch_note": "assigned mechanically from the printed dates; the xenotime falls just below 10^9 years"},
+ "rhenium_2007": {"from": "Selby and others 2007, Table 2, per-system constants in 1e-11 per year with the 1971 uranium constants, uncertainties at two standard deviations; zircon ages in My",
+  "systems": {"Fort Knox": [1.674, 0.011, 92.5, "Alberta"], "Endako": [1.673, 0.022, 145.1, "Alberta"], "Costelloe Murvey": [1.679, 0.035, 380.1, "Alberta"], "Connell Mountain": [1.667, 0.031, 474.0, "Alberta"], "Aplite": [1.666, 0.010, 2611, "Alberta"], "Ryan Lake": [1.669, 0.019, 2671, "Alberta"],
+   "Tepasto": [1.665, 0.016, 1802, "AIRIE"], "Øvre Myssa": [1.664, 0.009, 919, "AIRIE"], "Antoinette": [1.670, 0.015, 1739, "AIRIE"], "Ragunda": [1.664, 0.010, 1515, "AIRIE"], "Salobo": [1.666, 0.006, 2573, "AIRIE"]},
+  "generic_bound_My": [0.0, 0.4]}
+}

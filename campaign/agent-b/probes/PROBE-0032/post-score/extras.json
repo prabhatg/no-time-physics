@@ -1,0 +1,241 @@
+{
+ "K": 7,
+ "S1_rubidium": {
+  "Kovdor_minus_Phalaborwa_percent": -0.013161536957984055,
+  "largest_z_of_those": 1.6656355440332309,
+  "spans_epochs": true,
+  "unattributed_2011_values_percent_from_each_laboratory_value": [
+   {
+    "Davis and others 1977, accumulation, as reanalysed in 2001": -0.489,
+    "Kossert 2003, liquid scintillation, final value": -0.382,
+    "Rotenberg and others 2012, accumulation": -0.483
+   },
+   {
+    "Davis and others 1977, accumulation, as reanalysed in 2001": 0.034,
+    "Kossert 2003, liquid scintillation, final value": 0.141,
+    "Rotenberg and others 2012, accumulation": 0.04
+   }
+  ],
+  "z_at_correlation_0": -0.029788243671145,
+  "z_at_correlation_0.9": -0.042054024072480024
+ },
+ "S2_uranium": {
+  "all_ten_positive": true,
+  "contrasts": 45,
+  "contrasts_beyond_local_limit": [],
+  "counting_ratio_standard_uncertainty_percent": 0.08681139095483642,
+  "cross_epoch_largest_z": 2.54932694073045,
+  "excess_of_L235_over_L238_against_the_counting_ratio_percent": {
+   "91500": 0.0846,
+   "AS3": 0.0821,
+   "Eglab": 0.0967,
+   "Kaap Valley": 0.1086,
+   "Narryer": 0.0755,
+   "North Mountain": 0.1043,
+   "Palisade": 0.0548,
+   "QGNG": 0.0703,
+   "z6266": 0.0947,
+   "z6413 xenotime": 0.0601
+  },
+  "family_limit_if_these_were_primary": 4.2861231989835975,
+  "identity_z": {
+   "91500": 0.96,
+   "AS3": 0.94,
+   "Eglab": 1.09,
+   "Kaap Valley": 1.24,
+   "Narryer": 0.86,
+   "North Mountain": 1.18,
+   "Palisade": 0.62,
+   "QGNG": 0.78,
+   "z6266": 1.07,
+   "z6413 xenotime": 0.68
+  },
+  "internal_standard_uncertainty_percent": {
+   "91500": 0.0133,
+   "AS3": 0.0129,
+   "Eglab": 0.0195,
+   "Kaap Valley": 0.0139,
+   "Narryer": 0.0115,
+   "North Mountain": 0.0145,
+   "Palisade": 0.0129,
+   "QGNG": 0.0233,
+   "z6266": 0.0152,
+   "z6413 xenotime": 0.0142
+  },
+  "largest_contrast_z": [
+   "Kaap Valley",
+   "Palisade",
+   2.8355082263634066
+  ],
+  "mean_percent": 0.08316852727881015,
+  "spread_percent": [
+   0.05481955367983677,
+   0.10858943406058981
+  ],
+  "thorium_end_not_applied": "the paper prints the thorium shift for three samples only, as discordance; not applied here",
+  "why_only_a_sensitivity": "excess protactinium-231 is object-dependent and unbounded in the source"
+ },
+ "S3_rhenium": {
+  "all_variants_inside_local_limit": 55,
+  "closure_end_percent_largest": 0.43243243243243246,
+  "contrasts": 55,
+  "identity": "not computed: no laboratory rhenium value was reached",
+  "largest_abs_z": 2.4327736256864596,
+  "model_unresolved": [],
+  "spread_of_constants_percent_no_bound": 0.8974035696386995,
+  "systems": 11,
+  "wholly_beyond_local_limit": [],
+  "why_only_a_sensitivity": "no system-specific closure assertion; the bound is generic"
+ },
+ "S4_lutetium": {
+  "laboratory_values_spread_percent": 9.26421734731373,
+  "phosphates_against_dolerite_mean_percent_and_z": {
+   "Acapulco": [
+    -1.89,
+    -1.15
+   ],
+   "Richardton": [
+    -0.16,
+    -0.17
+   ]
+  },
+  "rock_values_against_each_laboratory_value_percent": {
+   "Acapulco": {
+    "Grinyer and others 2003": 7.54,
+    "Hayakawa and others 2023": -1.72,
+    "Nir-El and Lavi 1998": -1.43
+   },
+   "Richardton": {
+    "Grinyer and others 2003": 9.27,
+    "Hayakawa and others 2023": 0.01,
+    "Nir-El and Lavi 1998": 0.31
+   },
+   "dolerite mean": {
+    "Grinyer and others 2003": 9.44,
+    "Hayakawa and others 2023": 0.17,
+    "Nir-El and Lavi 1998": 0.47
+   }
+  },
+  "why_only_a_sensitivity": "no closure assertion reached for the phosphates; the dolerite mean is a composite"
+ },
+ "S5_unstated_coverages_halved": {
+  "rows": {
+   "K/Phalaborwa": [
+    "inside",
+    [
+     -3.1,
+     -3.1
+    ]
+   ],
+   "Rb/Kovdor": [
+    "inside",
+    [
+     -0.26,
+     0.1
+    ]
+   ],
+   "Rb/Phalaborwa": [
+    "inside",
+    [
+     -0.29,
+     0.15
+    ]
+   ]
+  },
+  "verdict": "UNRESOLVED-INCOMPLETE: 3 identity rows in 1 interaction and 2 epoch classes; 0 cross-epoch pairs"
+ },
+ "S6_laboratory_cut_1985_and_2000": {
+  "note": "the cut removes only the 1977 accumulation experiment from the values reached; rubidium rows",
+  "rows": {
+   "Rb/Kovdor": [
+    "inside",
+    [
+     -0.13,
+     0.05
+    ]
+   ],
+   "Rb/Phalaborwa": [
+    "inside",
+    [
+     -0.22,
+     0.08
+    ]
+   ]
+  },
+  "verdict": "UNRESOLVED-INCOMPLETE: 3 identity rows in 1 interaction and 2 epoch classes; 0 cross-epoch pairs"
+ },
+ "family_limit": 3.803168454083769,
+ "forecast_agent_b": {
+  "agent_a": "sealed, unopened",
+  "brier": 1.0150000000000001,
+  "items": {
+   "a lutetium meteoritic-terrestrial contrast suggestive or outside": "not testable: none admitted; in the sensitivity the phosphates agree with the dolerite mean",
+   "every rhenium contrast inside": "not testable in the primary graph; true in the sensitivity",
+   "lutetium identity model-unresolved": "not testable: no lutetium row has a value; the laboratory values reached differ by nine percent",
+   "potassium row suggestive or outside, low by about one percent": false,
+   "rubidium identity rows inside for counting and ingrowth": true,
+   "samarium has no cross-epoch contrast": true,
+   "uranium-235 rows within 0.2 percent": "true in the sensitivity"
+  },
+  "outcome": "UNRESOLVED-INCOMPLETE",
+  "probabilities": {
+   "FAIL-IDENTITY": 0.05,
+   "FAIL-TRANSFER": 0.3,
+   "PASS": 0.1,
+   "UNRESOLVED-INCOMPLETE": 0.1,
+   "UNRESOLVED-MODEL": 0.25,
+   "UNRESOLVED-SUGGESTIVE": 0.2
+  }
+ },
+ "primary_rows": {
+  "K/Phalaborwa": {
+   "f_percent": [
+    -0.761,
+    -0.761
+   ],
+   "state": "inside",
+   "z": [
+    -2.47,
+    -2.47
+   ]
+  },
+  "Rb/Kovdor": {
+   "f_percent": [
+    -0.067,
+    0.04
+   ],
+   "state": "inside",
+   "z": [
+    -0.13,
+    0.05
+   ]
+  },
+  "Rb/Phalaborwa": {
+   "f_percent": [
+    -0.054,
+    0.053
+   ],
+   "state": "inside",
+   "z": [
+    -0.22,
+    0.08
+   ]
+  }
+ },
+ "primary_rows_by_laboratory_value": {
+  "K/Phalaborwa": {
+   "Kossert, Amelin and others 2022": -0.761
+  },
+  "Rb/Kovdor": {
+   "Davis and others 1977, accumulation, as reanalysed in 2001": -0.067,
+   "Kossert 2003, liquid scintillation, final value": 0.04,
+   "Rotenberg and others 2012, accumulation": -0.06
+  },
+  "Rb/Phalaborwa": {
+   "Davis and others 1977, accumulation, as reanalysed in 2001": -0.054,
+   "Kossert 2003, liquid scintillation, final value": 0.053,
+   "Rotenberg and others 2012, accumulation": -0.047
+  }
+ },
+ "verdict_of_record": "UNRESOLVED-INCOMPLETE: 3 identity rows in 1 interaction and 2 epoch classes; 0 cross-epoch pairs"
+}
