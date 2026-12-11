@@ -521,7 +521,8 @@
   "s_ln_U": 0.001
  },
  "score": {
-  "comparisons": 56,
+  "K": 56,
+  "composites": [],
   "cross_environment_pairs_scoreable": 19,
   "cross_epoch_pairs_scoreable": 24,
   "dropped": [],
@@ -530,6 +531,8 @@
    "old",
    "young"
   ],
+  "family_limit": 4.290126431169618,
+  "identity_model-unresolved": [],
   "identity_outside": [
    "pegmatite/Rb"
   ],
@@ -556,13 +559,13 @@
    "tuff/K",
    "tuff/Rb"
   ],
-  "identity_unresolved": [],
+  "identity_suggestive": [],
   "interaction_classes": [
    "alpha/alpha",
    "beta/alpha",
    "capture/alpha"
   ],
-  "limit": 4.290126431169618,
+  "local_limit": 3.291,
   "pairs": [
    {
     "a": "chondrites/Rb",
@@ -999,7 +1002,6 @@
     "nuclide": "Lu",
     "object": "angrite",
     "role": "primary",
-    "transfer_scoreable": true,
     "z_range": [
      0.1589241865080245,
      0.3051408841220145
@@ -1018,7 +1020,6 @@
     "nuclide": "Rb",
     "object": "angrite",
     "role": "primary",
-    "transfer_scoreable": true,
     "z_range": [
      -1.2924443884249248,
      0.3748183838484602
@@ -1037,7 +1038,6 @@
     "nuclide": "Sm",
     "object": "angrite",
     "role": "primary",
-    "transfer_scoreable": true,
     "z_range": [
      -2.197184213640567,
      0.27916084351298825
@@ -1056,7 +1056,6 @@
     "nuclide": "Lu",
     "object": "chondrites",
     "role": "primary",
-    "transfer_scoreable": true,
     "z_range": [
      -1.1671501994638198,
      -0.31336885067011383
@@ -1075,7 +1074,6 @@
     "nuclide": "Rb",
     "object": "chondrites",
     "role": "primary",
-    "transfer_scoreable": true,
     "z_range": [
      -0.974019561217674,
      0.7295689961344878
@@ -1094,7 +1092,6 @@
     "nuclide": "Re",
     "object": "chondrites",
     "role": "primary",
-    "transfer_scoreable": true,
     "z_range": [
      -0.5904070942082473,
      0.2988752939345339
@@ -1113,7 +1110,6 @@
     "nuclide": "Sm",
     "object": "chondrites",
     "role": "primary",
-    "transfer_scoreable": true,
     "z_range": [
      -1.7476147654587513,
      0.0050177191314507725
@@ -1132,7 +1128,6 @@
     "nuclide": "Lu",
     "object": "eucrite",
     "role": "primary",
-    "transfer_scoreable": true,
     "z_range": [
      -1.305981027394926,
      -0.21523662247415787
@@ -1151,7 +1146,6 @@
     "nuclide": "Sm",
     "object": "eucrite",
     "role": "primary",
-    "transfer_scoreable": true,
     "z_range": [
      -1.8216320678493374,
      -0.06899958325913542
@@ -1170,7 +1164,6 @@
     "nuclide": "Re",
     "object": "iron group",
     "role": "primary",
-    "transfer_scoreable": true,
     "z_range": [
      -1.0856085763014718,
      -0.1963261881586906
@@ -1189,7 +1182,6 @@
     "nuclide": "K",
     "object": "layered intrusion",
     "role": "primary",
-    "transfer_scoreable": true,
     "z_range": [
      -0.7284307498209301,
      -0.5412085525930306
@@ -1208,7 +1200,6 @@
     "nuclide": "Lu",
     "object": "layered intrusion",
     "role": "primary",
-    "transfer_scoreable": true,
     "z_range": [
      -1.229262611521939,
      0.7298203893155234
@@ -1227,7 +1218,6 @@
     "nuclide": "Rb",
     "object": "layered intrusion",
     "role": "primary",
-    "transfer_scoreable": true,
     "z_range": [
      -1.7531844042350402,
      -1.015275169535714
@@ -1246,7 +1236,6 @@
     "nuclide": "Re",
     "object": "layered intrusion",
     "role": "primary",
-    "transfer_scoreable": true,
     "z_range": [
      -0.6041079768002545,
      0.2851744113425267
@@ -1265,7 +1254,6 @@
     "nuclide": "Sm",
     "object": "layered intrusion",
     "role": "primary",
-    "transfer_scoreable": true,
     "z_range": [
      -0.8680396594341755,
      0.9640972180112471
@@ -1284,7 +1272,6 @@
     "nuclide": "Lu",
     "object": "pegmatite",
     "role": "primary",
-    "transfer_scoreable": true,
     "z_range": [
      -0.42713334650897433,
      -0.2809166488949843
@@ -1303,7 +1290,6 @@
     "nuclide": "Rb",
     "object": "pegmatite",
     "role": "primary",
-    "transfer_scoreable": true,
     "z_range": [
      -7.964049725362364,
      -6.92137376785645
@@ -1322,7 +1308,6 @@
     "nuclide": "K",
     "object": "porphyry",
     "role": "primary",
-    "transfer_scoreable": true,
     "z_range": [
      0.9672278706379523,
      1.1544500678658518
@@ -1341,7 +1326,6 @@
     "nuclide": "Re",
     "object": "porphyry",
     "role": "primary",
-    "transfer_scoreable": true,
     "z_range": [
      0.5427365017263737,
      1.650547881602737
@@ -1360,7 +1344,6 @@
     "nuclide": "K",
     "object": "tuff",
     "role": "primary",
-    "transfer_scoreable": true,
     "z_range": [
      0.38050610069516216,
      0.5677282979230617
@@ -1379,65 +1362,41 @@
     "nuclide": "Rb",
     "object": "tuff",
     "role": "primary",
-    "transfer_scoreable": true,
     "z_range": [
      -1.3625611718193793,
      -0.6246519371200532
     ]
    }
   },
+  "transfer_model-unresolved": [],
   "transfer_outside": [
-   {
-    "a": "chondrites/Rb",
-    "b": "pegmatite/Rb",
-    "nuclide": "Rb",
-    "spans_environments": true,
-    "spans_epochs": true,
-    "state": "outside",
-    "z_range": [
-     6.788917117817438,
-     8.079061175858717
-    ]
-   },
-   {
-    "a": "angrite/Rb",
-    "b": "pegmatite/Rb",
-    "nuclide": "Rb",
-    "spans_environments": true,
-    "spans_epochs": true,
-    "state": "outside",
-    "z_range": [
-     6.465555177164778,
-     7.7188102260737415
-    ]
-   },
-   {
-    "a": "layered intrusion/Rb",
-    "b": "pegmatite/Rb",
-    "nuclide": "Rb",
-    "spans_environments": false,
-    "spans_epochs": false,
-    "state": "outside",
-    "z_range": [
-     5.997671479290534,
-     6.3071635493575045
-    ]
-   },
-   {
-    "a": "pegmatite/Rb",
-    "b": "tuff/Rb",
-    "nuclide": "Rb",
-    "spans_environments": false,
-    "spans_epochs": true,
-    "state": "outside",
-    "z_range": [
-     -6.7038433170934875,
-     -6.394351247026518
-    ]
-   }
+   [
+    "chondrites/Rb",
+    "pegmatite/Rb",
+    true,
+    true
+   ],
+   [
+    "angrite/Rb",
+    "pegmatite/Rb",
+    true,
+    true
+   ],
+   [
+    "layered intrusion/Rb",
+    "pegmatite/Rb",
+    false,
+    false
+   ],
+   [
+    "pegmatite/Rb",
+    "tuff/Rb",
+    true,
+    false
+   ]
   ],
-  "transfer_unresolved": [],
-  "verdict": "FAIL-TRANSFER: 4 pairs of objects robustly apart (3 span epochs, 2 span environments)"
+  "transfer_suggestive": [],
+  "verdict": "FAIL-TRANSFER: 4 contrasts outside (3 span epochs, 2 span environments)"
  },
  "world": "one object an open system (4%)"
 }

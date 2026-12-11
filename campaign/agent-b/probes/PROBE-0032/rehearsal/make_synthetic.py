@@ -10,7 +10,8 @@ OBJ = [("chondrites", "old", "meteoritic", ["Rb", "Lu", "Re", "Sm"]), ("angrite"
 WORLDS = ["claim true", "one ratio drifted: old objects 4% off for one nuclide", "one rate depends on environment: meteoritic rows 4% off for one nuclide", "one object an open system (4%)",
           "a biased laboratory half-life (4%), every determination", "a universal offset of one decay mode (4%): the same data as the line above", "two laboratory determinations 4% apart",
           "all decay rates drifted together", "closure offsets known only to 3%", "three objects only", "no laboratory uncertainty for two nuclides", "one laboratory's spike 3% off on all its objects",
-          "below reach: one ratio drifted by 1.5%", "below reach: a laboratory half-life biased by 1.5%"]
+          "below reach: one ratio drifted by 1.5%", "below reach: a laboratory half-life biased by 1.5%",
+          "between the limits: one ratio drifted by 2.2%", "one laboratory's spike 3% off, its correlation registered as 0.9 to 1 and its error common", "the same spike error with the contrasts inside that laboratory set apart"]
 
 
 def world(w, rng):
@@ -29,14 +30,18 @@ def world(w, rng):
     for o, ep, env, nucs in objs:
         for n in nucs:
             y = NUC[n][1]
-            if w in (1, 12) and n == "Lu" and ep == "old": y += 0.04 if w == 1 else 0.015
+            if w in (1, 12, 14) and n == "Lu" and ep == "old": y += {1: 0.04, 12: 0.015, 14: 0.022}[w]
             if w == 2 and n == "Lu" and env == "meteoritic": y += 0.04
             if w == 3 and o == "pegmatite" and n == "Rb": y -= 0.04
-            if w == 11 and o in ("layered intrusion", "pegmatite"): y += 0.03
+            if w in (11, 15, 16) and o in ("layered intrusion", "pegmatite"): y += 0.03
             m = [dict(label="isochron %d" % j, lnR=y + rng.gauss(0, 0.004), s=0.004) for j in range(rng.choice([1, 1, 2]))]
             clo = dict(cls="C0") if w != 8 else dict(cls="C1", lo=-0.03, hi=0.03)
             rows.append(dict(id="%s/%s" % (o, n), nuclide=n, interaction=NUC[n][0], object=o, epoch=ep, environment=env, role="primary", closure=clo, measurements=m))
-    return dict(s_ln_U=0.001, lab=lab, rows=rows)
+    data = dict(s_ln_U=0.001, lab=lab, rows=rows)
+    same = [(a["id"], b["id"]) for a in rows for b in rows if a["id"] < b["id"] and a["nuclide"] == b["nuclide"] and {a["object"], b["object"]} == {"layered intrusion", "pegmatite"}]
+    if w == 15: data["pair_correlation"] = {"%s|%s" % p: dict(lo=0.9, hi=1.0) for p in same}
+    if w == 16: data["pairs_apart"] = [list(p) for p in same]
+    return data
 
 
 out = pathlib.Path(sys.argv[1]); out.mkdir(parents=True, exist_ok=True); n = int(sys.argv[2]) if len(sys.argv) > 2 else 300; summary = {}

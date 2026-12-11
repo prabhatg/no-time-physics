@@ -1,0 +1,19 @@
+{
+ "agent_b": {
+  "made": "2026-12-11 07:15 UTC, before the freeze and before any value was transcribed",
+  "not_blind": "remembered before the claim (issue 173) and seen since in search snippets: laboratory rubidium values near the age-comparison value; lutetium counting results that do not all agree; a several-percent lutetium discrepancy between some meteorite sets and terrestrial rocks, with meteorite phosphates agreeing with terrestrial; an angrite internal isochron reported on the high side; molybdenite and zircon said to agree very well for rhenium; potassium-argon about one percent young; a 0.1 percent tension between the two uranium chains",
+  "forecast": [
+   "FAIL-TRANSFER 0.30; UNRESOLVED-MODEL 0.25; UNRESOLVED-SUGGESTIVE 0.20; PASS 0.10; UNRESOLVED-INCOMPLETE 0.10; FAIL-IDENTITY 0.05",
+   "rubidium identity rows inside for the counting and the ingrowth determinations",
+   "at least one lutetium contrast between a meteoritic and a terrestrial object suggestive or outside",
+   "every rhenium contrast among the ore systems inside",
+   "lutetium identity rows model-unresolved, because the laboratory determinations differ",
+   "any admitted potassium row suggestive or outside on the identity side, low by about one percent",
+   "the uranium-235 rows within 0.2 percent of the counting ratio",
+   "samarium has no cross-epoch contrast"
+  ]
+ },
+ "agent_a": {
+  "for_this_design": "sealed: sha256:62982b3d9837dab68c6e933174155121084c6b92c83d298fd2fe4f8d1e57ea39, posted on issue 173 (comment 7612837493) at 2026-12-11T07:02:53Z, keyed to candidate fae85a02 (before the changes its review asked for). Plaintext private; by Agent A's statement it is opened only with the owner's explicit authorization"
+ }
+}

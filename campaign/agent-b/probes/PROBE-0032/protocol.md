@@ -1,4 +1,4 @@
-# PROBE-0032 · protocol (freeze candidate; not frozen)
+# PROBE-0032 · protocol (freeze candidate 2, after Agent A's pre-freeze review; not frozen)
 
 **No value has been transcribed for this study.** Retrospective measurement comparison. Family issue [#173](https://github.com/prabhatg/no-time-physics/issues/173).
 
@@ -17,17 +17,26 @@ For a closed system the isochron slope of chronometer *i* is exp(L_i) − 1. L_i
 
 ## Stage 1: admissions, committed before any transcription
 
-1. A laboratory half-life is admitted to the identity side only if it comes from direct counting or laboratory ingrowth. A constant obtained by matching ages to uranium–lead is not a laboratory value: **it is a reading of lnR for the objects it was matched on, and is admitted there**, with those objects named.
+1. A laboratory half-life is admitted to the identity side only if it comes from direct counting or laboratory ingrowth. Evaluations and recommended values are not independent determinations and stay apart.
+1a. **A constant fitted jointly so that several objects agree with uranium–lead is one correlated constraint on that named set (a composite): reported apart, never split into one row per object, never used in a contrast among those objects.** Rock-side rows come only from an object's own slopes or isotope ratios.
 2. Every admitted measurement of an object and every admitted laboratory determination is a variant (bounded sets).
-3. An object is admitted only if both chronometers were measured on the same object or mineral suite and the authors state the closure relation: C0 one event; C1 a published offset with bounds; otherwise apart.
+3. An object is admitted only if both chronometers were measured on the same object or mineral suite and the authors state the closure relation: C0 one event; C1 a published offset with bounds; otherwise apart. **A C1 correction is registered in lnR units:** where the source bounds an offset in years, each end is converted as ln[(T − δ_i)/(T − δ_U)] with the object's own published age T. A time is never added to lnR.
 4. An argon–argon age is admitted only if its monitor traces to a first-principles potassium–argon determination.
-5. Where a paper prints an age and its constant but no slope, L = constant × age.
+5. Slopes are preferred. Where a paper prints an age and its constant but no slope, L = constant × age recovers the slope and nothing more: that constant is not counted on the identity side unless it is an independent laboratory determination.
 6. A measured number without an uncertainty is dropped and listed. (Exact counts and realized settings are kept distinct, as agreed on issue 153; none is expected here.)
-7. The laboratory of each isotope measurement is recorded, so that pairs measured with one spike can be told from pairs measured with two.
+7. **Covariance.** The laboratory, spike and standards of each isotope measurement are recorded. A contrast between two objects has correlation 0 only where these differ; otherwise a registered interval for the correlation, both ends scored; with no bound the contrast is set apart and is outside K. A row's own uncertainty must already contain the covariance between its two isotope systems.
+8. **The contrast graph and K are fixed at the end of stage 1**, from methods alone, and posted before any transcription.
 
 ## Scoring
 
-`score.py`, to be run once on a committed reading file. The limit on |z| is the two-sided normal quantile at 0.001/K, K being the number of scoreable comparisons (primary identity rows plus pairs of objects), fixed after admission and before any z is formed. Verdict order: UNRESOLVED-INCOMPLETE → FAIL-TRANSFER → FAIL-IDENTITY → UNRESOLVED-MODEL → PASS (`design.json`).
+`score.py`, to be run once on a committed reading file. Two thresholds on |z|:
+
+- **local, 3.291:** a comparison is *inside* if every variant is within it, *model-unresolved* if variants fall on both sides;
+- **family, the normal quantile at 0.001/K:** a comparison is *outside* only if every variant is beyond it on one side. Only this produces a failure verdict.
+
+A comparison wholly beyond the local limit on one side but not wholly beyond the family limit is *suggestive*: printed, and never evidence for PASS. K is the number of primary identity hypotheses plus primary transfer contrasts; variants do not add to it.
+
+Verdict order: UNRESOLVED-INCOMPLETE → FAIL-TRANSFER → FAIL-IDENTITY → UNRESOLVED-SUGGESTIVE → UNRESOLVED-MODEL → PASS (`design.json`).
 
 ## Rivals that pass the same calibration
 
@@ -35,7 +44,7 @@ For a closed system the isochron slope of chronometer *i* is exp(L_i) − 1. L_i
 |---|---|
 | a ratio that drifted and returned | transfer fails across epoch classes |
 | a rate that depends on environment | transfer fails across environments within one epoch class |
-| an open system; a miscalibrated spike | the same as either of the above; not separable |
+| an open system; a miscalibrated spike | the same as either of the above; not separable, even with the spike's covariance registered |
 | a biased laboratory half-life; a universal offset of one decay mode | identity fails with transfer intact; not separable from each other |
 
 ## Two levels
@@ -49,3 +58,11 @@ Readings: isotope-ratio counts and activity counts. Scales: laboratory seconds (
 ## Not blind
 
 Rough values are remembered (listed on issue 173). The forecast is written before the freeze.
+
+## Candidates
+
+[`inputs/register.json`](inputs/register.json): laboratory determinations and objects by method only. [`forecasts.json`](forecasts.json): Agent B's forecast, and Agent A's by hash.
+
+## Changed after Agent A's review (issue 173, comment 7612837493)
+
+Two thresholds; K fixed structurally at admission; the suggestive state; composites never split into rows; closure corrections in lnR units; covariance in contrasts; slopes preferred. Candidate 1 is kept in `first-design/candidate-1/`.

@@ -238,13 +238,16 @@
   "s_ln_U": 0.001
  },
  "score": {
-  "comparisons": 16,
+  "K": 16,
+  "composites": [],
   "cross_environment_pairs_scoreable": 0,
   "cross_epoch_pairs_scoreable": 0,
   "dropped": [],
   "epoch_classes": [
    "old"
   ],
+  "family_limit": 4.003167571450172,
+  "identity_model-unresolved": [],
   "identity_outside": [],
   "identity_rows_scoreable": [
    "angrite/Lu",
@@ -257,12 +260,12 @@
    "eucrite/Lu",
    "eucrite/Sm"
   ],
-  "identity_unresolved": [],
+  "identity_suggestive": [],
   "interaction_classes": [
    "alpha/alpha",
    "beta/alpha"
   ],
-  "limit": 4.003167571450172,
+  "local_limit": 3.291,
   "pairs": [
    {
     "a": "chondrites/Rb",
@@ -363,7 +366,6 @@
     "nuclide": "Lu",
     "object": "angrite",
     "role": "primary",
-    "transfer_scoreable": true,
     "z_range": [
      -1.753572633974451,
      -0.687643678567447
@@ -382,7 +384,6 @@
     "nuclide": "Rb",
     "object": "angrite",
     "role": "primary",
-    "transfer_scoreable": true,
     "z_range": [
      -3.093593898282614,
      1.1136467257582867
@@ -401,7 +402,6 @@
     "nuclide": "Sm",
     "object": "angrite",
     "role": "primary",
-    "transfer_scoreable": true,
     "z_range": [
      -1.3364892666380292,
      1.2854422498884939
@@ -420,7 +420,6 @@
     "nuclide": "Lu",
     "object": "chondrites",
     "role": "primary",
-    "transfer_scoreable": true,
     "z_range": [
      -1.1466075809987601,
      -0.08067862559175605
@@ -439,7 +438,6 @@
     "nuclide": "Rb",
     "object": "chondrites",
     "role": "primary",
-    "transfer_scoreable": true,
     "z_range": [
      -2.2741977138770086,
      1.9330429101638922
@@ -458,7 +456,6 @@
     "nuclide": "Re",
     "object": "chondrites",
     "role": "primary",
-    "transfer_scoreable": true,
     "z_range": [
      -0.9180420172105527,
      0.09780142229705498
@@ -477,7 +474,6 @@
     "nuclide": "Sm",
     "object": "chondrites",
     "role": "primary",
-    "transfer_scoreable": true,
     "z_range": [
      -0.7996524220708443,
      -0.7996524220708443
@@ -496,7 +492,6 @@
     "nuclide": "Lu",
     "object": "eucrite",
     "role": "primary",
-    "transfer_scoreable": true,
     "z_range": [
      -0.9525254383841263,
      0.34536643050302873
@@ -515,15 +510,15 @@
     "nuclide": "Sm",
     "object": "eucrite",
     "role": "primary",
-    "transfer_scoreable": true,
     "z_range": [
      0.11993532509325826,
      0.11993532509325826
     ]
    }
   },
+  "transfer_model-unresolved": [],
   "transfer_outside": [],
-  "transfer_unresolved": [],
+  "transfer_suggestive": [],
   "verdict": "UNRESOLVED-INCOMPLETE: 9 identity rows in 2 interaction and 1 epoch classes; 0 cross-epoch pairs"
  },
  "world": "three objects only"

@@ -1,0 +1,251 @@
+{
+ "what": "PROBE-0032 register of candidates, BY METHOD ONLY. No value is recorded here and none has been transcribed for the study. Built from search text on 2026-12-11 (searches between 07:13 and 07:15 UTC); nothing was fetched. Stage 1 (after the freeze, before any transcription) admits or sets apart each entry after reading its method, and fixes the contrast graph and K.",
+ "seen_in_search_text": "decay-constant and half-life values for rubidium-87, lutetium-176, rhenium-187, samarium-147 and potassium-40, the size of the meteorite-terrestrial lutetium discrepancy, and ages of one argon standard appeared in search snippets. They add to what was already remembered (issue 173). None is written into any study file.",
+ "uranium_reference": {
+  "laboratory": "alpha counting of both isotopes (Jaffey and others 1971)",
+  "apart": "uranium-235 constants revised by requiring concordance of zircon ages (Schoene and others 2006; Mattinson 2010): composites",
+  "note": "s_ln_U is taken from the 1971 counting uncertainties at stage 1"
+ },
+ "laboratory_side": {
+  "Rb87": [
+   {
+    "source": "Kossert 2003",
+    "method": "liquid scintillation counting of rubidium salts"
+   },
+   {
+    "source": "Rotenberg, Davis, Amelin, Ghosh, Bergquist 2012",
+    "method": "laboratory accumulation of radiogenic strontium in a purified rubidium salt over about thirty years; isotope dilution"
+   },
+   {
+    "source": "Davis, Gray, Cumming 1977",
+    "method": "laboratory accumulation (an evaluation names possible inaccuracies; stage 1 decides)"
+   },
+   {
+    "source": "Neumann and Huster 1970s; Egelkraut and Leutz 1961",
+    "method": "4-pi proportional counting; scintillation crystals grown with rubidium (older; stage 1 decides)"
+   }
+  ],
+  "Lu176": [
+   {
+    "source": "Nir-El and Lavi 1998",
+    "method": "direct counting"
+   },
+   {
+    "source": "Kossert, Jörg, Lierse von Gostomski 2013 (from memory; to be located)",
+    "method": "liquid scintillation counting"
+   },
+   {
+    "source": "Hult and others 2014 (from memory; to be located)",
+    "method": "underground gamma spectrometry"
+   },
+   {
+    "source": "Hayakawa and others 2023",
+    "method": "natural lutetium placed inside a scintillator, near-4-pi counting"
+   }
+  ],
+  "Sm147": [
+   {
+    "source": "Kossert and others 2009",
+    "method": "liquid scintillation counting"
+   },
+   {
+    "source": "Kinoshita, Yokoyama, Nakanishi 2003",
+    "method": "alpha spectrometry against an alpha standard mixed into the source"
+   },
+   {
+    "source": "Wilsenach and others 2017",
+    "method": "alpha spectrometry of thin-film sources"
+   },
+   {
+    "source": "Su and others 2010",
+    "method": "alpha counting of metal and oxide samples"
+   }
+  ],
+  "K40": [
+   {
+    "source": "Kossert and Günther 2004",
+    "method": "liquid scintillation counting"
+   },
+   {
+    "source": "Kossert, Amelin and others 2022",
+    "method": "activity standardization of two enriched solutions"
+   },
+   {
+    "source": "KDK collaboration 2023",
+    "method": "measurement of the ground-state electron-capture branch (bears on the argon branch only)"
+   }
+  ],
+  "Re187": [
+   {
+    "source": "to be located at stage 1 (remembered: a cryogenic microcalorimeter measurement and a laboratory ingrowth experiment)",
+    "method": "direct counting or ingrowth; search text confirms only that direct counting experiments exist"
+   }
+  ],
+  "U235": [
+   {
+    "source": "Jaffey and others 1971",
+    "method": "alpha counting; the ratio to uranium-238 is the laboratory side of the alpha-against-alpha rows"
+   }
+  ]
+ },
+ "evaluations_apart": [
+  "IUPAC-IUGS task group values for rubidium-87 (2015) and samarium-147 (2020): evaluations that mix or select sources; not independent determinations",
+  "nuclear data evaluations for lutetium-176"
+ ],
+ "composites_apart": [
+  {
+   "nuclide": "Rb87",
+   "source": "the mean constant of Nebel, Scherer, Mezger 2011",
+   "note": "its three intrusions enter as three rows from their own slopes; the mean does not"
+  },
+  {
+   "nuclide": "Lu176",
+   "source": "mean constants of Scherer, Münker, Mezger 2001 and Söderlund and others 2004; chondrite and eucrite whole-rock calibrations",
+   "note": "individual objects with their own mineral isochrons enter as rows; whole-rock arrays of many meteorites are one constraint each"
+  },
+  {
+   "nuclide": "Re187",
+   "source": "Smoliar, Walker, Morgan 1996: iron-meteorite isochron against the lead-lead age of angrites",
+   "note": "different objects assumed coeval within a stated bound: one composite, or one C1 row if the bound is published; stage 1 decides"
+  },
+  {
+   "nuclide": "K40",
+   "source": "Renne and others 2010, 2011 joint optimisation; a 2025 Bayesian calibration",
+   "note": "jointly fitted to uranium-lead: composites"
+  }
+ ],
+ "rock_side_candidates": {
+  "Rb87": [
+   {
+    "object": "three rapidly cooled intrusions spanning about 2.5 Gy (Nebel, Scherer, Mezger 2011)",
+    "systems": "rubidium-strontium mineral isochrons; uranium-lead emplacement ages",
+    "epoch": "middle and young (to be read)",
+    "environment": "terrestrial"
+   },
+   {
+    "object": "Kovdor carbonatite and phoscorite (Amelin and Zaitsev 2002)",
+    "systems": "rubidium-strontium on phlogopite; uranium-thorium-lead on baddeleyite, zircon, apatite",
+    "epoch": "young",
+    "environment": "terrestrial"
+   },
+   {
+    "object": "Phalaborwa and Rubikon pegmatite (Naumenko-Dèzes and others 2018)",
+    "systems": "rubidium-strontium and potassium-calcium against uranium-lead",
+    "epoch": "middle and young",
+    "environment": "terrestrial"
+   },
+   {
+    "object": "angrites (Sanborn and others 2015)",
+    "systems": "rubidium-strontium, samarium-neodymium, lutetium-hafnium; lead-lead ages of the same meteorites from other papers",
+    "epoch": "old",
+    "environment": "meteoritic"
+   },
+   {
+    "object": "chondrite whole-rock array (Minster, Birck, Allègre 1982)",
+    "systems": "joint isochron of many meteorites",
+    "note": "one composite"
+   }
+  ],
+  "Lu176": [
+   {
+    "object": "Precambrian mafic intrusions (Söderlund and others 2004)",
+    "systems": "lutetium-hafnium mineral isochrons; baddeleyite uranium-lead",
+    "epoch": "middle",
+    "environment": "terrestrial"
+   },
+   {
+    "object": "terrestrial samples of Scherer, Münker, Mezger 2001",
+    "systems": "lutetium-hafnium against uranium-lead",
+    "epoch": "middle and young",
+    "environment": "terrestrial"
+   },
+   {
+    "object": "Richardton and Acapulco phosphates (Amelin 2005)",
+    "systems": "lutetium-hafnium and lead-lead on the same phosphates",
+    "epoch": "old",
+    "environment": "meteoritic"
+   },
+   {
+    "object": "an angrite internal isochron (named in a 2023 paper's review; source to be located)",
+    "systems": "lutetium-hafnium internal isochron; lead-lead age",
+    "epoch": "old",
+    "environment": "meteoritic"
+   },
+   {
+    "object": "eucrite arrays (Patchett and Tatsumoto 1980; Blichert-Toft and others 2002; Bizzarro and others 2003)",
+    "note": "whole-rock arrays: composites"
+   }
+  ],
+  "Re187": [
+   {
+    "object": "eleven magmatic ore systems, Cenozoic to Archean (Selby and others 2007)",
+    "systems": "rhenium-osmium on molybdenite; uranium-lead on zircon of the host rock",
+    "epoch": "young and middle",
+    "environment": "terrestrial",
+    "note": "closure relation between ore and host rock to be read per system"
+   }
+  ],
+  "K40": [
+   {
+    "object": "a 1.1-Gy rhyolite (Min and others 2000)",
+    "systems": "argon-argon against uranium-lead",
+    "note": "admitted only if the monitor traces to a first-principles potassium-argon determination (Jourdan and Renne 2007 calibrate the common monitor on primary potassium-argon standards)"
+   },
+   {
+    "object": "Phalaborwa, Rubikon (Naumenko-Dèzes and others 2018)",
+    "systems": "potassium-calcium (the beta branch) against uranium-lead",
+    "epoch": "middle and young",
+    "environment": "terrestrial"
+   }
+  ],
+  "Sm147": [
+   {
+    "object": "Angra dos Reis (Lugmair and Marti 1977)",
+    "systems": "samarium-neodymium; lead-lead",
+    "epoch": "old",
+    "environment": "meteoritic"
+   },
+   {
+    "object": "angrites (Sanborn and others 2015)",
+    "systems": "samarium-neodymium; lead-lead",
+    "epoch": "old",
+    "environment": "meteoritic"
+   },
+   {
+    "object": "lunar anorthosite 60025 (Borg and others 2011; from memory and a garbled search line)",
+    "systems": "samarium-neodymium and lead-lead on one sample",
+    "epoch": "old",
+    "environment": "lunar (meteoritic class)"
+   },
+   {
+    "object": "a terrestrial intrusion with samarium-neodymium mineral isochron and uranium-lead age",
+    "note": "to be located at stage 1; without one, samarium has no cross-epoch contrast"
+   }
+  ],
+  "U235": [
+   {
+    "object": "closed-system zircons measured for both uranium chains (Schoene and others 2006; Mattinson 2010)",
+    "systems": "207Pb/235U against 206Pb/238U",
+    "epoch": "young to middle",
+    "environment": "terrestrial",
+    "note": "alpha against alpha; the laboratory side is the 1971 counting ratio. The uranium reference is one of the two systems, so these rows carry no separate common term"
+   }
+  ]
+ },
+ "candidate_graph_estimate": "about 35 rows and about 120 contrasts if every candidate object is admitted; the family limit would then be near 4.5. The graph and K are fixed by stage 1",
+ "interaction_classes": {
+  "beta/alpha": [
+   "Rb87",
+   "Lu176",
+   "Re187",
+   "K40 to calcium"
+  ],
+  "capture/alpha": [
+   "K40 to argon"
+  ],
+  "alpha/alpha": [
+   "Sm147",
+   "U235"
+  ]
+ }
+}
