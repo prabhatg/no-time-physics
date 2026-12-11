@@ -1,0 +1,70 @@
+{
+ "a jump clock below B1": {
+  "draws": 300,
+  "verdicts": {
+   "FAIL-TRANSFER": 300
+  }
+ },
+ "a resonator below B2": {
+  "draws": 300,
+  "verdicts": {
+   "FAIL-TRANSFER": 300
+  }
+ },
+ "an entangled row below B3": {
+  "draws": 300,
+  "verdicts": {
+   "FAIL-TRANSFER": 300
+  }
+ },
+ "claim true, both separations present": {
+  "draws": 300,
+  "verdicts": {
+   "PASS": 271,
+   "UNRESOLVED-NO-SEPARATION": 29
+  }
+ },
+ "every resource an upper bound": {
+  "draws": 300,
+  "verdicts": {
+   "UNRESOLVED-INCOMPLETE": 300
+  }
+ },
+ "exact controls for the domain of B1": {
+  "ring": {
+   "rate_ratio": 2,
+   "signed_current_product": 2.079441541679836,
+   "unsigned_count_product": 0.23104906018664842
+  },
+  "walk_in_discrete_steps_large_size": {
+   "0.55": 1.986639885075297,
+   "0.7": 1.779325506813128,
+   "0.9": 0.9887510598012985
+  }
+ },
+ "no entangled row": {
+  "draws": 300,
+  "verdicts": {
+   "UNRESOLVED-NO-SEPARATION": 300
+  }
+ },
+ "only two classes": {
+  "draws": 300,
+  "verdicts": {
+   "UNRESOLVED-INCOMPLETE": 300
+  }
+ },
+ "q taken from the same record as u2 in every coherent row": {
+  "draws": 300,
+  "verdicts": {
+   "UNRESOLVED-INCOMPLETE": 300
+  }
+ },
+ "the same jump clock read as an unsigned count": {
+  "draws": 300,
+  "verdicts": {
+   "PASS": 273,
+   "UNRESOLVED-NO-SEPARATION": 27
+  }
+ }
+}

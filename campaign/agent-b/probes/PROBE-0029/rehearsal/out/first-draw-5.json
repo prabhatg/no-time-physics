@@ -1,0 +1,374 @@
+{
+ "rows": [
+  {
+   "M_kind": "exact",
+   "S": 8670.174134703026,
+   "S_kind": "exact",
+   "class": "jump",
+   "entangled": false,
+   "id": "j1",
+   "observable": "signed_current",
+   "process": "continuous_jump",
+   "q_independent": true,
+   "role": "primary",
+   "s_ln_M": 0.15,
+   "s_ln_S": 0.15,
+   "s_ln_q": 0.075,
+   "s_ln_u2": 0.15,
+   "sector": "x",
+   "u2": 0.0047089400024289295
+  },
+  {
+   "M_kind": "exact",
+   "S": 10929.747931747595,
+   "S_kind": "exact",
+   "class": "jump",
+   "entangled": false,
+   "id": "j2",
+   "observable": "signed_current",
+   "process": "continuous_jump",
+   "q_independent": true,
+   "role": "primary",
+   "s_ln_M": 0.15,
+   "s_ln_S": 0.15,
+   "s_ln_q": 0.075,
+   "s_ln_u2": 0.15,
+   "sector": "x",
+   "u2": 0.00047747622217257955
+  },
+  {
+   "M": 1129778921898.3838,
+   "M_kind": "exact",
+   "S": 867094071766.2383,
+   "S_kind": "exact",
+   "class": "resonator",
+   "entangled": false,
+   "id": "r1",
+   "observable": "phase",
+   "process": "inertial",
+   "q": 1035787.3263821685,
+   "q_independent": true,
+   "role": "primary",
+   "s_ln_M": 0.15,
+   "s_ln_S": 0.15,
+   "s_ln_q": 0.075,
+   "s_ln_u2": 0.15,
+   "sector": "x",
+   "u2": 2.7407366097037272e-24
+  },
+  {
+   "M": 1278176335242.0723,
+   "M_kind": "exact",
+   "S": 739742952965.5753,
+   "S_kind": "exact",
+   "class": "resonator",
+   "entangled": false,
+   "id": "r2",
+   "observable": "phase",
+   "process": "inertial",
+   "q": 997087.9888053993,
+   "q_independent": true,
+   "role": "primary",
+   "s_ln_M": 0.15,
+   "s_ln_S": 0.15,
+   "s_ln_q": 0.075,
+   "s_ln_u2": 0.15,
+   "sector": "x",
+   "u2": 2.2676755069850755e-23
+  },
+  {
+   "M": 731365410101.6705,
+   "M_kind": "exact",
+   "S": 885563356559.0145,
+   "S_kind": "exact",
+   "class": "laser",
+   "entangled": false,
+   "id": "l1",
+   "observable": "phase",
+   "process": "inertial",
+   "q": 822410.3330868247,
+   "q_independent": true,
+   "role": "primary",
+   "s_ln_M": 0.15,
+   "s_ln_S": 0.15,
+   "s_ln_q": 0.075,
+   "s_ln_u2": 0.15,
+   "sector": "x",
+   "u2": 9.252717060478876e-24
+  },
+  {
+   "M": 1085044348.7373908,
+   "M_kind": "exact",
+   "M_shot": 100000.0,
+   "S_kind": "exact",
+   "class": "ramsey",
+   "entangled": false,
+   "id": "a1",
+   "m": 10000.0,
+   "observable": "phase",
+   "process": "interrogated",
+   "q": 9265595120.81934,
+   "q_independent": true,
+   "role": "primary",
+   "s_ln_M": 0.15,
+   "s_ln_S": 0.15,
+   "s_ln_q": 0.075,
+   "s_ln_u2": 0.15,
+   "sector": "x",
+   "u2": 1.5032656607584397e-30
+  },
+  {
+   "M": 1126807419.4631746,
+   "M_kind": "exact",
+   "M_shot": 100000.0,
+   "S_kind": "exact",
+   "class": "ramsey",
+   "entangled": false,
+   "id": "a2",
+   "m": 10000.0,
+   "observable": "phase",
+   "process": "interrogated",
+   "q": 9931806950.974825,
+   "q_independent": true,
+   "role": "primary",
+   "s_ln_M": 0.15,
+   "s_ln_S": 0.15,
+   "s_ln_q": 0.075,
+   "s_ln_u2": 0.15,
+   "sector": "x",
+   "u2": 4.391936765142428e-30
+  }
+ ],
+ "score": {
+  "apart": {},
+  "classes": [
+   "jump",
+   "laser",
+   "ramsey",
+   "resonator"
+  ],
+  "conclusive": [
+   "j1",
+   "j2",
+   "r1",
+   "r2",
+   "l1",
+   "a1",
+   "a2"
+  ],
+  "fails": [],
+  "limit": 3.291,
+  "not_conclusive": [],
+  "primary_registered": 7,
+  "registered": 7,
+  "rows": {
+   "a1": {
+    "below_in_domain": [],
+    "cls": "ramsey",
+    "conclusive": true,
+    "entangled": false,
+    "floors": {
+     "B1": {
+      "in_domain": false,
+      "product": null,
+      "status": "unscored"
+     },
+     "B2": {
+      "in_domain": true,
+      "product": 0.1400328294488811,
+      "q_independent": true,
+      "ratio_to_floor": 1.3820686298256724,
+      "status": "not below",
+      "z": 1.2454653273275178
+     },
+     "B3": {
+      "in_domain": true,
+      "product": 12905.72404822254,
+      "ratio_to_floor": 127374.39086558195,
+      "status": "not below",
+      "z": 31.992747395474762
+     }
+    },
+    "role": "primary"
+   },
+   "a2": {
+    "below_in_domain": [],
+    "cls": "ramsey",
+    "conclusive": true,
+    "entangled": false,
+    "floors": {
+     "B1": {
+      "in_domain": false,
+      "product": null,
+      "status": "unscored"
+     },
+     "B2": {
+      "in_domain": true,
+      "product": 0.4881601404462282,
+      "q_independent": true,
+      "ratio_to_floor": 4.817947470584493,
+      "status": "not below",
+      "z": 6.051970279083063
+     },
+     "B3": {
+      "in_domain": true,
+      "product": 43322.41091195458,
+      "ratio_to_floor": 427575.0574024286,
+      "status": "not below",
+      "z": 35.288669577054634
+     }
+    },
+    "role": "primary"
+   },
+   "j1": {
+    "below_in_domain": [],
+    "cls": "jump",
+    "conclusive": true,
+    "entangled": false,
+    "floors": {
+     "B1": {
+      "in_domain": true,
+      "product": 40.82732981092771,
+      "ratio_to_floor": 20.413664905463854,
+      "status": "not below",
+      "z": 14.218524486724597
+     },
+     "B2": {
+      "in_domain": false,
+      "product": null,
+      "q_independent": true,
+      "status": "unscored"
+     },
+     "B3": {
+      "in_domain": false,
+      "product": null,
+      "status": "unscored"
+     }
+    },
+    "role": "primary"
+   },
+   "j2": {
+    "below_in_domain": [],
+    "cls": "jump",
+    "conclusive": true,
+    "entangled": false,
+    "floors": {
+     "B1": {
+      "in_domain": true,
+      "product": 5.218694751749407,
+      "ratio_to_floor": 2.6093473758747034,
+      "status": "not below",
+      "z": 4.521241430704964
+     },
+     "B2": {
+      "in_domain": false,
+      "product": null,
+      "q_independent": true,
+      "status": "unscored"
+     },
+     "B3": {
+      "in_domain": false,
+      "product": null,
+      "status": "unscored"
+     }
+    },
+    "role": "primary"
+   },
+   "l1": {
+    "below_in_domain": [],
+    "cls": "laser",
+    "conclusive": true,
+    "entangled": false,
+    "floors": {
+     "B1": {
+      "in_domain": false,
+      "product": 8.193867177368532e-12,
+      "ratio_to_floor": 4.096933588684266e-12,
+      "status": "below",
+      "z": -123.60595327737519
+     },
+     "B2": {
+      "in_domain": true,
+      "product": 4.576998975948717,
+      "q_independent": true,
+      "ratio_to_floor": 9.153997951897434,
+      "status": "not below",
+      "z": 8.522424049060266
+     },
+     "B3": {
+      "in_domain": false,
+      "product": null,
+      "status": "unscored"
+     }
+    },
+    "role": "primary"
+   },
+   "r1": {
+    "below_in_domain": [],
+    "cls": "resonator",
+    "conclusive": true,
+    "entangled": false,
+    "floors": {
+     "B1": {
+      "in_domain": false,
+      "product": 2.3764764665468e-12,
+      "ratio_to_floor": 1.1882382332734e-12,
+      "status": "below",
+      "z": -129.44084313054498
+     },
+     "B2": {
+      "in_domain": true,
+      "product": 3.3220177949411758,
+      "q_independent": true,
+      "ratio_to_floor": 6.6440355898823515,
+      "status": "not below",
+      "z": 7.288929940378441
+     },
+     "B3": {
+      "in_domain": false,
+      "product": null,
+      "status": "unscored"
+     }
+    },
+    "role": "primary"
+   },
+   "r2": {
+    "below_in_domain": [],
+    "cls": "resonator",
+    "conclusive": true,
+    "entangled": false,
+    "floors": {
+     "B1": {
+      "in_domain": false,
+      "product": 1.677496975904848e-11,
+      "ratio_to_floor": 8.38748487952424e-12,
+      "status": "below",
+      "z": -120.22833087799776
+     },
+     "B2": {
+      "in_domain": true,
+      "product": 28.816328818561807,
+      "q_independent": true,
+      "ratio_to_floor": 57.632657637123614,
+      "status": "not below",
+      "z": 15.604197298694501
+     },
+     "B3": {
+      "in_domain": false,
+      "product": null,
+      "status": "unscored"
+     }
+    },
+    "role": "primary"
+   }
+  },
+  "separation_B1_from_B2": [
+   "r1",
+   "r2",
+   "l1"
+  ],
+  "separation_B2_from_B3": [],
+  "verdict": "UNRESOLVED-NO-SEPARATION: B1 from B2 shown, B2 from B3 not shown"
+ },
+ "world": "no entangled row"
+}

@@ -1,0 +1,19 @@
+{
+ "agent_b": {
+  "made": "2026-12-11, before the freeze and before any measured value was read for this study",
+  "not_blind": "remembers: maser instability is routinely written as (1/Q) sqrt(kT/(2 P tau)), which is the B2 floor itself, so a maser row risks being a consistency relation; fountains have been shown at the projection-noise limit; spin-squeezed clocks have been reported a few decibels below it; a 2026 theory paper derives u2 x S -> 1/(2Q^2) for pendulum clocks; a 2021 nanomembrane experiment; rough orders of magnitude for a cyanobacterial clock (far above B1) and for quartz and optical clocks (far below the value 2)",
+  "forecast": [
+   "PASS 0.30; UNRESOLVED-NO-SEPARATION 0.35; UNRESOLVED-INCOMPLETE 0.30; FAIL-TRANSFER 0.05",
+   "no row below a floor in its own domain",
+   "B1 from B2 shown by a quartz or maser row (u2 x S below 2 by many orders even with wall-plug entropy)",
+   "B2 from B3: the squeezed row is below the class constant by less than a factor of five and may not clear the limit",
+   "at least two coherent rows placed apart because q was taken from the same record as u2",
+   "every jump-class row at least ten times above 2",
+   "the laser row not conclusive"
+  ]
+ },
+ "agent_a": {
+  "for_a_universal_three_way_ranking": "UNRESOLVED (issue 153, comments 7603778570 and 7605908867); the design no longer claims such a ranking",
+  "for_this_design": "pending"
+ }
+}

@@ -1,0 +1,433 @@
+{
+ "rows": [
+  {
+   "M_kind": "exact",
+   "S": 12982.948159136831,
+   "S_kind": "exact",
+   "class": "jump",
+   "entangled": false,
+   "id": "j1",
+   "observable": "signed_current",
+   "process": "continuous_jump",
+   "q_independent": true,
+   "role": "primary",
+   "s_ln_M": 0.15,
+   "s_ln_S": 0.15,
+   "s_ln_q": 0.075,
+   "s_ln_u2": 0.15,
+   "sector": "x",
+   "u2": 0.007323898031612976
+  },
+  {
+   "M_kind": "exact",
+   "S": 10125.024210370218,
+   "S_kind": "exact",
+   "class": "jump",
+   "entangled": false,
+   "id": "j2",
+   "observable": "signed_current",
+   "process": "continuous_jump",
+   "q_independent": true,
+   "role": "primary",
+   "s_ln_M": 0.15,
+   "s_ln_S": 0.15,
+   "s_ln_q": 0.075,
+   "s_ln_u2": 0.15,
+   "sector": "x",
+   "u2": 0.0006330775429535815
+  },
+  {
+   "M": 1222080107065.4656,
+   "M_kind": "exact",
+   "S": 1068493144180.0742,
+   "S_kind": "exact",
+   "class": "resonator",
+   "entangled": false,
+   "id": "r1",
+   "observable": "phase",
+   "process": "inertial",
+   "q": 1010216.4348864091,
+   "q_independent": true,
+   "role": "primary",
+   "s_ln_M": 0.15,
+   "s_ln_S": 0.15,
+   "s_ln_q": 0.075,
+   "s_ln_u2": 0.15,
+   "sector": "x",
+   "u2": 2.4507850292716118e-26
+  },
+  {
+   "M": 881542858504.6213,
+   "M_kind": "exact",
+   "S": 1001925465497.6333,
+   "S_kind": "exact",
+   "class": "resonator",
+   "entangled": false,
+   "id": "r2",
+   "observable": "phase",
+   "process": "inertial",
+   "q": 992802.6903256772,
+   "q_independent": true,
+   "role": "primary",
+   "s_ln_M": 0.15,
+   "s_ln_S": 0.15,
+   "s_ln_q": 0.075,
+   "s_ln_u2": 0.15,
+   "sector": "x",
+   "u2": 2.776307792495877e-23
+  },
+  {
+   "M": 907263618973.1355,
+   "M_kind": "exact",
+   "S": 1026880111062.1464,
+   "S_kind": "exact",
+   "class": "laser",
+   "entangled": false,
+   "id": "l1",
+   "observable": "phase",
+   "process": "inertial",
+   "q": 956405.6087475376,
+   "q_independent": true,
+   "role": "primary",
+   "s_ln_M": 0.15,
+   "s_ln_S": 0.15,
+   "s_ln_q": 0.075,
+   "s_ln_u2": 0.15,
+   "sector": "x",
+   "u2": 9.604834816709528e-24
+  },
+  {
+   "M": 1042901661.4737803,
+   "M_kind": "exact",
+   "M_shot": 100000.0,
+   "S_kind": "exact",
+   "class": "ramsey",
+   "entangled": false,
+   "id": "a1",
+   "m": 10000.0,
+   "observable": "phase",
+   "process": "interrogated",
+   "q": 10784800232.39057,
+   "q_independent": true,
+   "role": "primary",
+   "s_ln_M": 0.15,
+   "s_ln_S": 0.15,
+   "s_ln_q": 0.075,
+   "s_ln_u2": 0.15,
+   "sector": "x",
+   "u2": 1.4260634074805007e-30
+  },
+  {
+   "M": 1096622259.1598468,
+   "M_kind": "exact",
+   "M_shot": 100000.0,
+   "S_kind": "exact",
+   "class": "ramsey",
+   "entangled": false,
+   "id": "a2",
+   "m": 10000.0,
+   "observable": "phase",
+   "process": "interrogated",
+   "q": 11437370417.641384,
+   "q_independent": true,
+   "role": "primary",
+   "s_ln_M": 0.15,
+   "s_ln_S": 0.15,
+   "s_ln_q": 0.075,
+   "s_ln_u2": 0.15,
+   "sector": "x",
+   "u2": 4.33638266087593e-30
+  },
+  {
+   "M": 1018689427.1434587,
+   "M_kind": "exact",
+   "M_shot": 100000.0,
+   "S_kind": "exact",
+   "class": "ramsey",
+   "entangled": true,
+   "id": "a3",
+   "m": 10000.0,
+   "observable": "phase",
+   "process": "interrogated",
+   "q": 9642778599.709549,
+   "q_independent": true,
+   "role": "primary",
+   "s_ln_M": 0.15,
+   "s_ln_S": 0.15,
+   "s_ln_q": 0.075,
+   "s_ln_u2": 0.15,
+   "sector": "x",
+   "u2": 3.455451187363747e-31
+  }
+ ],
+ "score": {
+  "apart": {},
+  "classes": [
+   "jump",
+   "laser",
+   "ramsey",
+   "resonator"
+  ],
+  "conclusive": [
+   "j1",
+   "j2",
+   "r1",
+   "r2",
+   "l1",
+   "a1",
+   "a2",
+   "a3"
+  ],
+  "fails": [
+   [
+    "r1",
+    "B2"
+   ]
+  ],
+  "limit": 3.291,
+  "not_conclusive": [],
+  "primary_registered": 8,
+  "registered": 8,
+  "rows": {
+   "a1": {
+    "below_in_domain": [],
+    "cls": "ramsey",
+    "conclusive": true,
+    "entangled": false,
+    "floors": {
+     "B1": {
+      "in_domain": false,
+      "product": null,
+      "status": "unscored"
+     },
+     "B2": {
+      "in_domain": true,
+      "product": 0.17298418730086387,
+      "q_independent": true,
+      "ratio_to_floor": 1.707285496303472,
+      "status": "not below",
+      "z": 2.0588490738427443
+     },
+     "B3": {
+      "in_domain": true,
+      "product": 16586.81673365163,
+      "ratio_to_floor": 163705.31943451075,
+      "status": "not below",
+      "z": 32.67571213752275
+     }
+    },
+    "role": "primary"
+   },
+   "a2": {
+    "below_in_domain": [],
+    "cls": "ramsey",
+    "conclusive": true,
+    "entangled": false,
+    "floors": {
+     "B1": {
+      "in_domain": false,
+      "product": null,
+      "status": "unscored"
+     },
+     "B2": {
+      "in_domain": true,
+      "product": 0.6220668085882308,
+      "q_independent": true,
+      "ratio_to_floor": 6.139553311814014,
+      "status": "not below",
+      "z": 6.9849836623861945
+     },
+     "B3": {
+      "in_domain": true,
+      "product": 56725.71420033128,
+      "ratio_to_floor": 559860.3585265267,
+      "status": "not below",
+      "z": 36.022312295412945
+     }
+    },
+    "role": "primary"
+   },
+   "a3": {
+    "below_in_domain": [],
+    "cls": "ramsey",
+    "conclusive": true,
+    "entangled": true,
+    "floors": {
+     "B1": {
+      "in_domain": false,
+      "product": null,
+      "status": "unscored"
+     },
+     "B2": {
+      "in_domain": false,
+      "product": 0.03273037279053683,
+      "q_independent": true,
+      "ratio_to_floor": 0.3230358313427777,
+      "status": "below",
+      "z": -4.349341347356803
+     },
+     "B3": {
+      "in_domain": true,
+      "product": 3212.988367054832,
+      "ratio_to_floor": 31710.92412813328,
+      "status": "not below",
+      "z": 28.208368813022084
+     }
+    },
+    "role": "primary"
+   },
+   "j1": {
+    "below_in_domain": [],
+    "cls": "jump",
+    "conclusive": true,
+    "entangled": false,
+    "floors": {
+     "B1": {
+      "in_domain": true,
+      "product": 95.08578846723555,
+      "ratio_to_floor": 47.54289423361777,
+      "status": "not below",
+      "z": 18.203909427303728
+     },
+     "B2": {
+      "in_domain": false,
+      "product": null,
+      "q_independent": true,
+      "status": "unscored"
+     },
+     "B3": {
+      "in_domain": false,
+      "product": null,
+      "status": "unscored"
+     }
+    },
+    "role": "primary"
+   },
+   "j2": {
+    "below_in_domain": [],
+    "cls": "jump",
+    "conclusive": true,
+    "entangled": false,
+    "floors": {
+     "B1": {
+      "in_domain": true,
+      "product": 6.409925449446705,
+      "ratio_to_floor": 3.2049627247233525,
+      "status": "not below",
+      "z": 5.490450621894608
+     },
+     "B2": {
+      "in_domain": false,
+      "product": null,
+      "q_independent": true,
+      "status": "unscored"
+     },
+     "B3": {
+      "in_domain": false,
+      "product": null,
+      "status": "unscored"
+     }
+    },
+    "role": "primary"
+   },
+   "l1": {
+    "below_in_domain": [],
+    "cls": "laser",
+    "conclusive": true,
+    "entangled": false,
+    "floors": {
+     "B1": {
+      "in_domain": false,
+      "product": 9.86301384331625e-12,
+      "ratio_to_floor": 4.931506921658125e-12,
+      "status": "below",
+      "z": -122.73194187761871
+     },
+     "B2": {
+      "in_domain": true,
+      "product": 7.970904853144076,
+      "q_independent": true,
+      "ratio_to_floor": 15.941809706288153,
+      "status": "not below",
+      "z": 10.657675041275654
+     },
+     "B3": {
+      "in_domain": false,
+      "product": null,
+      "status": "unscored"
+     }
+    },
+    "role": "primary"
+   },
+   "r1": {
+    "below_in_domain": [
+     "B2"
+    ],
+    "cls": "resonator",
+    "conclusive": true,
+    "entangled": false,
+    "floors": {
+     "B1": {
+      "in_domain": false,
+      "product": 2.6186470016358796e-14,
+      "ratio_to_floor": 1.3093235008179398e-14,
+      "status": "below",
+      "z": -150.692378012263
+     },
+     "B2": {
+      "in_domain": true,
+      "product": 0.03056565823190748,
+      "q_independent": true,
+      "ratio_to_floor": 0.06113131646381496,
+      "status": "below",
+      "z": -10.756924633242006
+     },
+     "B3": {
+      "in_domain": false,
+      "product": null,
+      "status": "unscored"
+     }
+    },
+    "role": "primary"
+   },
+   "r2": {
+    "below_in_domain": [],
+    "cls": "resonator",
+    "conclusive": true,
+    "entangled": false,
+    "floors": {
+     "B1": {
+      "in_domain": false,
+      "product": 2.7816534773611385e-11,
+      "ratio_to_floor": 1.3908267386805692e-11,
+      "status": "below",
+      "z": -117.84423673900915
+     },
+     "B2": {
+      "in_domain": true,
+      "product": 24.123312024453224,
+      "q_independent": true,
+      "ratio_to_floor": 48.24662404890645,
+      "status": "not below",
+      "z": 14.919985181726712
+     },
+     "B3": {
+      "in_domain": false,
+      "product": null,
+      "status": "unscored"
+     }
+    },
+    "role": "primary"
+   }
+  },
+  "separation_B1_from_B2": [
+   "r2",
+   "l1"
+  ],
+  "separation_B2_from_B3": [
+   "a3"
+  ],
+  "verdict": "FAIL-TRANSFER: 1 row-floor pairs below a floor in its own domain"
+ },
+ "world": "a resonator below B2"
+}
