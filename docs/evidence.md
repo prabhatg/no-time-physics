@@ -1,5 +1,7 @@
 # Evidence through T625 and G654 · B233 three of five
 
+**Coherent sink memory checkpoint.** [LAW-0065](evidence-law-0065.md) predicted Ramsey and survival on 32 unseen routes from physical mode identity and signed order. A matched identity alias preserved the exact record collision. Canonical T/G allocation is pending.
+
 **Sink-side witness checkpoint.** [LAW-0064](evidence-law-0064.md) recovered hidden typed decay contacts through independent sink closes. All 32 unseen decay forecasts passed, and the auxiliary-bank bypass remained exact. Canonical T/G allocation is pending.
 
 **Ramsey–decay checkpoint.** [LAW-0063](evidence-law-0063.md) matched both Ramsey quadratures using a geometric loop and predicted both decay readouts in all 32 crossed pairs from the typed local record. The exact unmetered decay bypass remained. Canonical T/G allocation is pending.
