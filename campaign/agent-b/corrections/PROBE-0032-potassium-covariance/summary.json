@@ -1,0 +1,21 @@
+{
+ "K": 7,
+ "family_limit": 3.803168454083769,
+ "potassium_row_as_sensitivity": {
+  "f_percent": -0.7607302128735949,
+  "terms": {
+   "beta_probability_through_the_rock_logarithm": 0.0009364851424018134,
+   "everything_else": 0.0019969874455015102,
+   "total_half_life": 0.0021537970644543714
+  },
+  "what_it_is": "the total potassium-40 logarithm against uranium, inferred through the beta branch; not a direct comparison of a beta-decay clock",
+  "z_as_first_scored": -2.4676405869200835,
+  "z_at_correlation_minus_1": -2.0675526149075196,
+  "z_at_correlation_plus_1": -3.252704845575687
+ },
+ "rows_with_a_value": [
+  "Rb/Kovdor",
+  "Rb/Phalaborwa"
+ ],
+ "verdict_corrected": "UNRESOLVED-INCOMPLETE: 2 identity rows in 1 interaction and 2 epoch classes; 0 cross-epoch pairs"
+}
