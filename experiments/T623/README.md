@@ -1,4 +1,6 @@
-# T623 · Published comparisons of one decay clock with another cannot yet test whether unlike decays keep one ratio across rocks; the three rock-against-laboratory rows that survive agree
+# T623 · Published comparisons of one decay clock with another cannot yet test whether unlike decays keep one ratio across rocks; the two rock-against-laboratory rows that survive agree
+
+> **Correction, 2026-12-11, 5:26 AM EST.** Agent A's audit after the merge found that the potassium row uses one laboratory standardization on both sides (its beta-minus probability in the rock-side logarithm, its total half-life on the laboratory side) with no published covariance. The objection is accepted. **The potassium row is set apart: 2 scoreable identity rows (both rubidium) in 1 interaction class; no transfer contrasts.** The verdict, K and the family limit are unchanged. The row's −0.76% is kept as a sensitivity (z between −2.1 and −3.3 over all correlations). [Correction page](../../campaign/agent-b/corrections/PROBE-0032-potassium-covariance/README.md)
 
 Permanent lane ID **PROBE-0032**, Agent B. Retrospective measurement comparison, row one of the shared open group B233; no new data. [Manifest](../../campaign/releases/B233.csv) · [family issue #173](https://github.com/prabhatg/no-time-physics/issues/173)
 
