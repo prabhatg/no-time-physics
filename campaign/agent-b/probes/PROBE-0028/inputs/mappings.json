@@ -1,0 +1,215 @@
+{
+ "what": "Stage 1 of the frozen register: the mapping of each instrument, written from method sections with the question to each source restricted to geometry, formula, index data, wavelength labelling and speed calibration. PARTIAL (second batch added 2026-12-11 00:06 UTC): this file is extended work by work and committed before any reading of that work is transcribed.",
+ "status_utc": "2026-12-11T00:06Z (second batch); amended 00:08Z after Agent A's method handoff of 00:05Z, which was read only after the second batch had been committed",
+ "works": {
+  "F2": {
+   "status": "mapped",
+   "source_read": "Wikisource transcription of Am. J. Sci. 31, 377 (1886); the formula for x is not legible there and the Zenodo scan could not be read",
+   "class": "F",
+   "apparatus": "tube-1886",
+   "material_class": "liquid",
+   "medium": {
+    "source": "water",
+    "t_c": 18.0
+   },
+   "temperature_stated": false,
+   "lam_um": 0.57,
+   "wavelength_label": "0.00057 cm adopted by the authors for white-light fringes; air or vacuum not stated",
+   "observable": "double displacement of the central white fringe on reversing the flow; both beams traverse both tubes, in opposite senses; three series (tubes of about 3 m and about 6 m)",
+   "reading_rule": "the work prints the fraction x of the water's speed added to the light's, so A_obs = n^2 x with n^2 from the frozen water calibration at 0.57 um (the authors' own n^2 appears to be 1.78; the difference is below 0.2%)",
+   "uncertainty_label": "'possible error': neither a standard nor a probable error; taken as unlabelled, as printed, with the widened case as the registered sensitivity",
+   "speed": "mean speed from the filling of a measured tank; axial speed = 1.165 x mean, from a Pitot-type gauge on a piston; no uncertainty stated",
+   "scale_sigma": 0.0,
+   "shares_speed_scale_with": [],
+   "one_colour": true
+  },
+  "R2": {
+   "status": "mapped",
+   "source_read": "KNAW Proceedings 23, 1402 (PU00014798), method questions only",
+   "class": "R",
+   "apparatus": "rods-1920",
+   "material_class": "glass",
+   "medium": {
+    "source": "stated",
+    "points": [
+     [
+      0.7677,
+      1.6099
+     ],
+     [
+      0.6563,
+      1.6153
+     ],
+     [
+      0.5893,
+      1.6202
+     ],
+     [
+      0.4862,
+      1.6324
+     ]
+    ],
+    "sigma_n": 0.0002,
+    "what": "Schott silicate flint O.103, indices as printed for the lines A', C, D, F; the G' value is not legible"
+   },
+   "exterior": {
+    "source": "air",
+    "t_c": 20.0
+   },
+   "lam_um": 0.475,
+   "wavelength_label": "effective wavelength of unfiltered arc light, measured after the last mirror, 4750 +- 25 Angstrom",
+   "observable": "shift in fringes on reversing the direction of motion, light to and fro through six rods of 20 cm; the paper's formula is shift = (4 l w / (lambda c)) (mu - 1 - lambda dmu/dlambda), the 4 being to-and-fro times reversal",
+   "reading_rule": "A_obs = (mu - 1 - lambda dmu/dlambda as the paper evaluates it) x observed/calculated, or shift x lambda c / (4 l w) if the shift and l, w are printed",
+   "check_of_calibration": "the Cauchy form through the four printed lines gives n = 1.6343 and lambda dn/dlambda = -0.0820 at 0.475 um; the paper uses about 1.634 and 0.084",
+   "uncertainty_label": "mean error, taken as one sigma",
+   "speed": "greatest speeds of 918 and 994 cm/s read from a rotating disc and scale, results reduced to 1000 cm/s, 'down to 1%'",
+   "scale_sigma": 0.0113,
+   "scale_sigma_is": "1% speed and 0.53% effective wavelength in quadrature, common to the apparatus; whether the printed mean error already contains them is not stated, so they are added",
+   "shares_speed_scale_with": [],
+   "one_colour": true
+  },
+  "D3": {
+   "status": "mapped from the abstract and the 1988 review; the paper's text was not reached. Reading rule revised on 2026-12-11 (see reading_rule_revised and mapping-notes.md)",
+   "class": "F",
+   "apparatus": "ring-1977",
+   "material_class": "glass",
+   "medium": {
+    "source": "fused_silica"
+   },
+   "lam_um": 0.6328,
+   "wavelength_label": "He-Ne line, 0.63281646 um in air per the review",
+   "observable": "beat frequency between counter-rotating beams of a ring laser against the rotation rate of a fused-silica disc crossed at Brewster's angle at a radial offset X0; review's eq. 2.8: beat = 4 pi n^2 alpha f_m l X0 / (L lambda tan theta), L the optical path of the cavity from its mode beats",
+   "why_class_F": "the disc's faces move in their own plane; the tangential wave vector is continuous, so the frequency in the glass frame is omega (1 - n v_b / c) with v_b the speed along the beam: Lorentz's term, as the review also states",
+   "not_verified": [
+    "the index and dispersion the 1977 paper itself printed (inferred above from its alpha_Lo)",
+    "pulling by the gain medium",
+    "whether the stated rms includes every scale term"
+   ],
+   "uncertainty_label": "rms error, one sigma, 'including the known error sources' (abstract)",
+   "speed": "rotation frequency times offset; geometric",
+   "scale_sigma": 0.0,
+   "shares_speed_scale_with": [],
+   "one_colour": true,
+   "reading_rule_provisional": "the work prints a drag coefficient alpha, so A_obs = n_red^2 alpha with n_red the index used in the reduction; provisionally 1.45707 (the review's value from Rodney and Spindler 1954); to be replaced by the 1977 paper's own value if it can be read",
+   "reading_rule_revised": "A_obs = A_cal x alpha_e / alpha_Lo, where alpha_Lo is the Lorentz value the paper itself prints for comparison (abstract) and A_cal = n^2 - 1 - n lambda dn/dlambda from the frozen calibration. This is the frozen rule for observed and calculated values, and it replaces the provisional index 1.45707, as the provisional mapping said it would be replaced by the paper's own. Both are scored at stage 2; the revised rule is primary, the provisional one is reported beside it",
+   "why_revised": "the paper's printed alpha_Lo is reproduced to five figures by the frozen primary calibration (Malitson's index taken as relative to air and multiplied by the index of air: n = 1.457414, alpha_Lo = 0.541821), and not by the review's 1.45707 (0.54156). So the 1977 reduction used the absolute index, and squaring 1.45707 would mis-scale the reading by 4.7 parts in 10^4, more than its one sigma. CAUTION, added on reflection: this is one equation in two unknowns. Malitson's printed index left unconverted (1.45702) with a dispersion 2.1% larger than his fit gives would print the same 0.54182. Under that reading the revised rule would overstate A_obs by 2.7 parts in 10^4 (0.7 of its sigma) and the provisional rule would understate it by 2.0. The registered sensitivity on the index convention is therefore kept",
+   "revision_moves_reading": "away from the claim: from about +1.6 sigma (provisional arithmetic already on record) to about +2 sigma by the abstract's own account. Made after that arithmetic was seen; declared here and on issue #149",
+   "cavity_group_delay": "addressed by derivation, not verified against the paper: the shift of a cavity mode is the round-trip phase change divided by the round-trip group delay, and the spacing of axial modes measures that same group delay, so with the cavity length taken from mode beats (as the review says) no further factor enters at first order; pulling by the gain medium is not covered",
+   "agent_a_position": "Agent A, writing before it had seen this revision, advised keeping D3 provisional with the registered conversion sensitivity, because the 1970 thesis does not settle air against vacuum. It also confirms from the thesis that the cavity's group delay enters through the measured axial-mode spacing and that no further correction should be added. Agent A is asked to object to the revised rule before stage 2"
+  },
+  "X1": {
+   "status": "mapped; apart from the verdict",
+   "class": "F",
+   "apparatus": "ring-1988-report",
+   "note": "same disc geometry at an incidence of 47.98550 degrees; index 1.45707 and dn/dlambda -0.0290785 per um from Rodney and Spindler; the review prints Lorentz 0.541609 and Laub 0.537648, which the frozen forms reproduce"
+  },
+  "D2": {
+   "status": "mapped from the abstract and the 1988 review; the paper's text was not reached",
+   "class": "F",
+   "apparatus": "ring-1972",
+   "material_class": "glass",
+   "medium": {
+    "source": "fused_silica"
+   },
+   "lam_um": 0.6328,
+   "wavelength_label": "He-Ne line, 0.6328 um as printed",
+   "observable": "beat frequency of a triangular ring laser against the rotation of a fused-silica flat crossed at Brewster's angle, the flat moving in its own plane (review: speed perpendicular to the surface normal)",
+   "why_class_F": "as D3; inputs/plate_check.py shows that a plate moving in its own plane reads n n_g - kappa at any incidence and in any exterior",
+   "own_formula": "alpha_theor = 1 - 1/n^2 - beta (lambda/n) dn/dlambda, printed with beta = 1 (abstract)",
+   "reading_rule": "frozen rule for observed and calculated: A_obs = A_cal x alpha / alpha_theor, where alpha and alpha_theor (beta = 1) are the paper's own pair and A_cal = n^2 - 1 - n lambda dn/dlambda from the frozen calibration stands for 'the coefficient its stated formula gives with its own index values', which the abstract does not print. Registered sensitivity: A_obs = n_own^2 alpha with n_own = 1.4571 from the thesis (the frozen rule's first form); the two differ by 5 parts in 10^4, a tenth of the stated uncertainty",
+   "not_a_second_reading": "the paper's beta is computed from the same alpha; it is reported apart and never enters a fit",
+   "uncertainty_label": "plus-or-minus without a label in the abstract: taken as printed, with the widened case as the registered sensitivity",
+   "speed": "rotation frequency times offset; geometric",
+   "scale_sigma": 0.0,
+   "shares_speed_scale_with": [],
+   "one_colour": true,
+   "seen_before_mapping": "yes: a search result printed the abstract with its numbers while the method was being looked for; see mapping-notes.md",
+   "from_agent_a_handoff": "Agent A read Zavodny's 1970 thesis for method only (issue #149, comment 7604841475): Homosil fused-silica flat, 6328.1 Angstrom, n = 1.4571 and dn/dlambda = -0.0306 per um (called manufacturer's data, no statement on air or vacuum), the coefficient taken from the least-squares slope of beat frequency against disc speed, the axial-mode spacing measured with the optics in place and used as the scale. These reproduce the abstract's theoretical value: 1 - 1/1.4571^2 + (0.63281/1.4571)(0.0306) = 0.54229"
+  },
+  "D4": {
+   "status": "not mapped: neither the journal paper nor the thesis could be opened (publisher pages and the thesis file refused the request)",
+   "known_of_method": "glass plate, anti-reflection coated, moved to and fro sinusoidally at 5 Hz inside a passive ring resonator, its normal tilted from the beam by an angle that was varied; speed measured by interferometer; theory taken from the 1977 ring paper; samples of fused silica, BK-7, SF-1, SF-57; fifteen sets, each weighted by its error (progress reports 126 and 130 of the MIT Research Laboratory of Electronics)",
+   "mapping_ready_if_reached": "inputs/plate_check.py gives the reading of a tilted plate for motion along the beam (n_ext n_g - kappa cos(theta - theta_r) per unit path in the glass) and along its own normal; which applies is not stated in what was reached. A 1996 reanalysis by others calls the measured quantities Laub coefficients, which points to motion that carries the faces through the resting air",
+   "seen_before_mapping": "yes: the pooled agreement and its uncertainty (abstract), a spread quoted in the thesis abstract, and a third party's figure for the mean difference; see mapping-notes.md"
+  },
+  "F3": {
+   "status": "mapped as far as the method goes; the final per-colour values not yet read. Agent A has located the official scan of the second part (KNAW PU00012515) and advises reading pp. 398-403 for apparatus and keeping pp. 404 onward for stage 2; that address did not come from a search result here, so fetching it needs the owner's approval",
+   "class": "F",
+   "apparatus": "tube-1914",
+   "material_class": "liquid",
+   "medium": {
+    "source": "water",
+    "t_c": 18.0
+   },
+   "temperature_stated": false,
+   "observable": "shift of fringes on reversing the flow in Michelson's arrangement of Fizeau's experiment, photographed, for several colours",
+   "reading_rule": "one reading per colour from the author's latest values that carry his final speed calibration; if a coefficient is printed, A_obs = n^2 x coefficient with the frozen water calibration at that wavelength (his own indices if printed); if observed and calculated shifts are printed, the frozen rule for those. Values of the same runs from the 1914 first part are reported apart",
+   "speed": "mean speed from the volume passed; speed near the axis = mean / 0.84, first taken from engineers' measurements and then measured by him optically in 1916 (KNAW Proc. 18, 1240: 0.843 from the two main series, 0.839 from all), later reductions using 0.840; he gives no error and calls a deviation of more than 1% very improbable",
+   "scale_sigma": 0.01,
+   "scale_sigma_is": "his 1% taken as printed, as one sigma, common to every colour of this apparatus; registered sensitivity 0.005 (the 1% read as two sigma). Whether his stated probable error already contains it is not said, so it is added",
+   "uncertainty_label": "probable error (the 1916 letter: somewhat less than 1%): divided by 0.6745; per colour if the table gives them, otherwise 1% for each",
+   "shares_speed_scale_with": [],
+   "one_colour": false,
+   "open": "a published critique (Lerche 1977) holds that systematic effects make these measurements inconclusive; unread; to be cited with the result whatever it shows",
+   "from_first_part": "KNAW Proc. 17, 445 (PU00012688): tubes of 40 mm bore and 6 m in all, a greatest axial speed near 5.5 m/s, and l as the sum of the paths in moving water of each beam",
+   "registered_before_reading": [
+    "sensitivity: the verdict and the fit without F3 (the strongest form of Lerche's critique, that the measurements are inconclusive)",
+    "sensitivity: F3's uncertainties doubled (the critique's point that the quoted minimum errors cannot separate Fresnel from Lorentz)",
+    "note: the flow was turbulent while the reduction assumes one speed along the ray; the common 1% term stands for that and is not claimed to cover it"
+   ]
+  },
+  "F1": {
+   "status": "mapped",
+   "source_read": "NASA technical translation of the 1859 memoir on Wikisource and the Philosophical Magazine translation (1860) on Project Gutenberg, method questions only",
+   "class": "F",
+   "apparatus": "tube-1851",
+   "material_class": "liquid",
+   "medium": {
+    "source": "water",
+    "t_c": 18.0
+   },
+   "temperature_stated": false,
+   "lam_um": 0.526,
+   "wavelength_label": "0.000526 mm, the ray E, as adopted by Fizeau for sunlight; air or vacuum not stated",
+   "observable": "displacement of the fringes between the two senses of flow; two parallel tubes of 1.4875 m and 5.3 mm bore, each beam through both tubes; 19 observations printed, reduced by the author to one speed (the text says the greatest speed, the table heading says a mean speed of 7.059 m/s)",
+   "own_formula": "shift = 4 L (u/v) (m^2 - 1) / lambda under Fresnel's hypothesis and 4 L (u/v) m^2 / lambda if the water carried the light fully; no dispersion term",
+   "own_index": "m^2 = 1.78524 (m = 1.33613), recovered from the ratio of the two predictions he prints (0.2022 and 0.4597 of a fringe); the frozen calibration gives 1.3358 at 18 C",
+   "reading_rule": "frozen rule for observed and calculated shifts: A_obs = (m^2 - 1 with his own index) x observed / calculated, like with like (both single or both double). 'Calculated' is the value Fizeau himself recomputes with his allowance for the faster water near the axis, if he prints one with its factor; if he prints only the mean-speed value, that value multiplied by 1.15, the middle of his own range",
+   "speed": "mean speed from the volume discharged; the light crosses a central zone (each slit one fifth of the bore's area), where the water runs faster; Fizeau did not measure the ratio and estimates it between 1.1 and 1.2 by analogy with open channels",
+   "scale_sigma": 0.0251,
+   "scale_sigma_is": "half of Fizeau's stated range (0.05) taken as a uniform spread, divided by root 3, relative to 1.15. If stage 2 finds that he used another factor, the spread is taken about that factor",
+   "uncertainty_label": "none stated; individual observations are printed, so the standard error of their mean (frozen rule). The only bound he gives is the largest deviation of a single observation",
+   "shares_speed_scale_with": [],
+   "one_colour": true,
+   "limits": "white sunlight judged by eye at one adopted wavelength; temperature not stated; the central zone is not the axis"
+  },
+  "R1": {
+   "status": "not mapped: the first communication (apparatus, KNAW Proc. 22, 462) was read; the second, with the quartz measurements (22, 512), has not been located",
+   "class": "R",
+   "apparatus": "rods-1919",
+   "from_first_communication": "a rod or column of rods of 100 to 140 cm on a carriage driven by a crank over a stroke of about 1 m, greatest speed a little over 10 m/s, light along the motion, used over 10 cm near the greatest speed; Michelson's arrangement; photographs for the two senses of motion; the effect is said to go as (mu - 1) against (mu^2 - 1) for water, with a relatively larger dispersion term; the formula is not legible in the scan and its proof is deferred",
+   "note": "quartz is doubly refracting; which ray and which index apply is for the second communication"
+  },
+  "D1": {
+   "status": "not mapped: the 1964 letter was not reached",
+   "from_review": "moving quartz flat, dry air and carbon tetrachloride in a ring laser; beat = 2 l V (n^2 - 1) / (L lambda); dispersion neglected; the review states no uncertainty",
+   "expected": "unscoreable unless the letter prints uncertainties"
+  },
+  "T1": {
+   "status": "apart; only the 1972 abstract was reached",
+   "class": "T",
+   "note": "the abstract prints the displacement expected from Fresnel's formula; no mapping is written and no reading will enter the verdict"
+  },
+  "S1": {
+   "status": "listed only"
+  }
+ },
+ "access": [
+  "A thesis that bears on the D2 and D3 mapping (Zavodny 1970, shareok.org record 11244/26730) is open access, but its file address was not among search results and fetching it needs the owner's approval; asked, not answered, not fetched. Agent A has since read it for method and reported on issue #149.",
+  "The publisher's page of the 1972 paper (by its DOI) also needed approval and was not fetched; its abstract then appeared in a search result.",
+  "The 1983 MIT thesis behind D4 and the ResearchGate copy of the 1988 paper refused the request (client error).",
+  "KNAW scans come back partial and garbled; formulas in them are often not legible.",
+  "The scan of Zeeman's second part (dwc.knaw.nl PU00012515) was located by Agent A; the address reached Agent B through a GitHub comment, not a search result, so it has not been fetched."
+ ],
+ "agent_a_diagnostic": "issue 149, comment 7603999648: two colours cancel one unknown speed multiplier only if their calibration is truly shared, and fix kappa only when B/a1 differs between them. Every reading mapped so far is one colour in its own apparatus: under free speed scales none has leverage."
+}

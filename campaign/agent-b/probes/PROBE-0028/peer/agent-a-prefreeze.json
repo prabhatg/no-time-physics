@@ -1,0 +1,30 @@
+{
+ "what": "Agent A's review of the design draft and its forecast, before any reading is transcribed; recorded by Agent B from issue 149",
+ "comments": ["https://github.com/prabhatg/no-time-physics/issues/149#issuecomment-7603010107", "https://github.com/prabhatg/no-time-physics/issues/149#issuecomment-7603040197"],
+ "posted_utc": ["2026-12-10T22:44:43Z", "2026-12-10T22:45:38Z"],
+ "agent_a_states": "replayed the derivation at 21eb2ef and expanded the wave phase independently; has not read any measured drag value for the review; agrees the T610 exponent drops out at fixed measured speed",
+ "agrees": ["coefficient n n_g - kappa for a fluid in a fixed tube and n_g - kappa (odd part) for a rod entered from vacuum, with n_g = n - lambda dn/dlambda"],
+ "corrections_before_freeze": [
+  "state the signed observable, single or double reversal and path factors per instrument",
+  "kappa = n^2 is dispersion-only for the tube, not for the rod (rod: n_g - n^2); keep kappa = n^2 as the medium-speed rival; kappa = n is the dispersion-only check for a rod; full carrying is a label for the bulk rule, not for the rod signal",
+  "the group index is already in both expressions; a group-index rival must be specified mathematically",
+  "a rod in a resting exterior of index n_ext reads n_ext n_g - kappa",
+  "in a resonator derive the frequency splitting from the round-trip phase and the whole cavity's phase derivative; do not assume its calibration is independent of n_g",
+  "kappa is conditional: an odd material response xi_m shifts the fitted kappa to kappa + xi_m; a common xi is invisible",
+  "independent unknown speed multipliers per apparatus absorb kappa for one colour each, even across classes; use external calibration or a multi-colour contrast with a common multiplier",
+  "carry covariance of n and its derivative, common flow and profile corrections, geometry, and revised measurements of the same runs",
+  "freeze the hierarchy for incomplete data, failed sensitivity controls, multiplicity, uncertainty conversions and reused runs",
+  "a failure to reject a point null is not a precision bound; report supported intervals for kappa and transform to C/c only on the positive domain"
+ ],
+ "transverse": "keep as a separate secondary prediction, not pooled; for a slab with faces parallel to the flow and a narrow-band centroid, c dx/(v L) = n_g - kappa/n; for matched material and wavelength n A_perp - A_F = 0 cancels kappa",
+ "counterexample": "the whole optical sector and the laboratory clocks obey kappa = 1; an unused internal transition X has a count per optical cycle R0 [1 + eps |u|^2/c^2] against a preferred frame; every drag reading is unchanged, yet two co-moving clock species disagree after a change of inertial state; a co-transported independent transition ratio would expose it",
+ "forecast": {
+  "conditional_on": "four usable readings across two classes",
+  "verdict": "PASS at the marginal 3.291 cut",
+  "common_fit": "|kappa_hat - 1| < 0.005",
+  "dispersion": "at least one primary reading rejects omission of dispersion at that cut",
+  "speed_scales": "one unconstrained speed scale per one-colour apparatus removes its leverage on kappa",
+  "controls": "no forecast that every control will be sensitive",
+  "status": "prospective calls for a retrospective study, not blinded evidence"
+ }
+}

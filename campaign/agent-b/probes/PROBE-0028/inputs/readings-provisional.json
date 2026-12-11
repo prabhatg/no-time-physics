@@ -1,0 +1,272 @@
+{
+ "readings": [
+  {
+   "id": "F1",
+   "work": "Fizeau 1851/1859",
+   "primary": true,
+   "A_obs": 0.7772295414060892,
+   "sigma_A": 0.028242018636772573,
+   "arithmetic": [
+    "calculated 0.2022 at the mean speed, times 1.15 (middle of his range) = 0.23253",
+    "mean of 19 observations 0.230158, standard error 0.008363; A_obs = (m^2 - 1 = 0.78524) x 0.230158 / 0.23253 = 0.777230"
+   ],
+   "class": "F",
+   "apparatus": "tube-1851",
+   "material_class": "liquid",
+   "medium": {
+    "source": "water",
+    "t_c": 18.0
+   },
+   "lam_um": 0.526,
+   "scale_sigma": 0.0251,
+   "sigma_label": "standard error of the mean of 19 printed observations"
+  },
+  {
+   "id": "F2",
+   "work": "Michelson and Morley 1886",
+   "primary": true,
+   "A_obs": 0.7724986043464113,
+   "sigma_A": 0.035599014025180245,
+   "arithmetic": [
+    "A_obs = n^2 x = 1.779951 x 0.434 = 0.772499; uncertainty n^2 x 0.02"
+   ],
+   "class": "F",
+   "apparatus": "tube-1886",
+   "material_class": "liquid",
+   "medium": {
+    "source": "water",
+    "t_c": 18.0
+   },
+   "lam_um": 0.57,
+   "scale_sigma": 0.0,
+   "sigma_label": "unlabelled"
+  },
+  {
+   "id": "F3-1",
+   "work": "Zeeman 1914-1916, water",
+   "primary": true,
+   "A_obs": 0.8354840000428573,
+   "sigma_A": 0.00708037288171913,
+   "arithmetic": [
+    "A_obs = own coefficient 0.795025 x 0.826 / 0.786 = 0.835484"
+   ],
+   "class": "F",
+   "apparatus": "tube-1914",
+   "material_class": "liquid",
+   "medium": {
+    "source": "water",
+    "t_c": 18.0
+   },
+   "lam_um": 0.45,
+   "scale_sigma": 0.01,
+   "sigma_label": "probable"
+  },
+  {
+   "id": "F3-2",
+   "work": "Zeeman 1914-1916, water",
+   "primary": true,
+   "A_obs": 0.8317391806177079,
+   "sigma_A": 0.005146900870159083,
+   "arithmetic": [
+    "A_obs = own coefficient 0.793652 x 0.808 / 0.771 = 0.831739"
+   ],
+   "class": "F",
+   "apparatus": "tube-1914",
+   "material_class": "liquid",
+   "medium": {
+    "source": "water",
+    "t_c": 18.0
+   },
+   "lam_um": 0.458,
+   "scale_sigma": 0.01,
+   "sigma_label": "probable"
+  },
+  {
+   "id": "F3-3",
+   "work": "Zeeman 1914-1916, water",
+   "primary": true,
+   "A_obs": 0.805563792532465,
+   "sigma_A": 0.006139967930887691,
+   "arithmetic": [
+    "A_obs = own coefficient 0.782232 x 0.656 / 0.637 = 0.805564"
+   ],
+   "class": "F",
+   "apparatus": "tube-1914",
+   "material_class": "liquid",
+   "medium": {
+    "source": "water",
+    "t_c": 18.0
+   },
+   "lam_um": 0.5461,
+   "scale_sigma": 0.01,
+   "sigma_label": "probable"
+  },
+  {
+   "id": "R1",
+   "work": "Zeeman and Snethlage 1920, quartz",
+   "primary": true,
+   "A_obs": null,
+   "sigma_A": null,
+   "arithmetic": [],
+   "class": "R",
+   "apparatus": "rods-1919",
+   "material_class": "unclassed",
+   "medium": {
+    "source": "vacuum"
+   },
+   "lam_um": 0.6,
+   "scale_sigma": 0.0
+  },
+  {
+   "id": "R2",
+   "work": "Zeeman et al. 1920-1922, flint glass",
+   "primary": true,
+   "A_obs": 0.718,
+   "sigma_A": 0.011867768595041323,
+   "arithmetic": [
+    "A_obs = own coefficient 0.718 x observed 0.242 / calculated 0.242 = 0.718000"
+   ],
+   "class": "R",
+   "apparatus": "rods-1920",
+   "material_class": "glass",
+   "medium": {
+    "source": "stated",
+    "points": [
+     [
+      0.7677,
+      1.6099
+     ],
+     [
+      0.6563,
+      1.6153
+     ],
+     [
+      0.5893,
+      1.6202
+     ],
+     [
+      0.4862,
+      1.6324
+     ]
+    ],
+    "sigma_n": 0.0002,
+    "what": "Schott silicate flint O.103, indices as printed for the lines A', C, D, F; the G' value is not legible"
+   },
+   "lam_um": 0.475,
+   "exterior": {
+    "source": "air",
+    "t_c": 20.0
+   },
+   "scale_sigma": 0.0113,
+   "sigma_label": "mean error"
+  },
+  {
+   "id": "D1",
+   "work": "Macek et al. 1964",
+   "primary": true,
+   "A_obs": null,
+   "sigma_A": null,
+   "arithmetic": [],
+   "class": "F",
+   "apparatus": "d1",
+   "material_class": "unclassed",
+   "medium": {
+    "source": "vacuum"
+   },
+   "lam_um": 0.6,
+   "scale_sigma": 0.0
+  },
+  {
+   "id": "D4",
+   "work": "Sanders and Ezekiel 1988",
+   "primary": true,
+   "A_obs": null,
+   "sigma_A": null,
+   "arithmetic": [],
+   "class": "F",
+   "apparatus": "d4",
+   "material_class": "unclassed",
+   "medium": {
+    "source": "vacuum"
+   },
+   "lam_um": 0.6,
+   "scale_sigma": 0.0
+  },
+  {
+   "id": "D2",
+   "work": "Bilger and Zavodny 1972",
+   "primary": true,
+   "A_obs": 1.1480995483104828,
+   "sigma_A": 0.006366540933329849,
+   "arithmetic": [
+    "A_obs = A_cal 1.150858 x alpha 0.541 / alpha_theor 0.5423 = 1.148100"
+   ],
+   "class": "F",
+   "apparatus": "ring-1972",
+   "material_class": "glass",
+   "medium": {
+    "source": "fused_silica"
+   },
+   "lam_um": 0.6328,
+   "scale_sigma": 0.0,
+   "sigma_label": "unlabelled"
+  },
+  {
+   "id": "D3",
+   "work": "Bilger and Stowell 1977",
+   "primary": true,
+   "A_obs": 1.1515439390097602,
+   "sigma_A": 0.00042461059698000006,
+   "arithmetic": [
+    "provisional rule (cf7eb2b6): A_obs = 1.45707^2 x alpha_e = 1.151544"
+   ],
+   "class": "F",
+   "apparatus": "ring-1977",
+   "material_class": "glass",
+   "medium": {
+    "source": "fused_silica"
+   },
+   "lam_um": 0.6328,
+   "scale_sigma": 0.0,
+   "sigma_label": "rms"
+  },
+  {
+   "id": "D2-own-index",
+   "work": "Bilger and Zavodny 1972",
+   "primary": false,
+   "A_obs": 1.14861896181,
+   "sigma_A": 0.00636942123,
+   "arithmetic": [
+    "A_obs = 1.4571^2 x alpha = 1.148619 (the thesis index; the frozen rule's first form)"
+   ],
+   "class": "F",
+   "apparatus": "ring-1972",
+   "material_class": "glass",
+   "medium": {
+    "source": "fused_silica"
+   },
+   "lam_um": 0.6328,
+   "scale_sigma": 0.0,
+   "sigma_label": "unlabelled"
+  },
+  {
+   "id": "D3-revised-rule",
+   "work": "Bilger and Stowell 1977",
+   "primary": false,
+   "A_obs": 1.152090337722077,
+   "sigma_A": 0.0004248120714314443,
+   "arithmetic": [
+    "revised rule: A_obs = A_cal 1.150858 x alpha_e 0.5424 / alpha_Lo 0.54182 = 1.152090"
+   ],
+   "class": "F",
+   "apparatus": "ring-1977",
+   "material_class": "glass",
+   "medium": {
+    "source": "fused_silica"
+   },
+   "lam_um": 0.6328,
+   "scale_sigma": 0.0,
+   "sigma_label": "rms"
+  }
+ ]
+}
