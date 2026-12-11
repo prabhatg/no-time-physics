@@ -1,0 +1,643 @@
+{
+ "gain_law": "GAIN-LAW-NOT-BROKEN",
+ "gain_law_detail": {
+  "X": {
+   "E1": true,
+   "E2": true,
+   "F": false,
+   "volume_only": false
+  },
+  "Y": {
+   "E1": false,
+   "E2": false,
+   "F": false,
+   "volume_only": false
+  }
+ },
+ "no_go_ledger": [
+  {
+   "adversary": "gates, reference arm and wavelength co-scaled",
+   "missing_datum": "a length standard independent of this light and this reference arm; a common rescaling of every length remains unobservable",
+   "record_blind_because": "every carrier and every count mean is unchanged; the same-grid ratio a_gate/a_ref still agrees, but the gate scale in the original units and the clocks do not"
+  },
+  {
+   "adversary": "shared clock response",
+   "missing_datum": "a witness clock with a known different response",
+   "record_blind_because": "no optical or count channel sees the clocks"
+  }
+ ],
+ "primary_arm": "FAIL-HOLDOUT",
+ "primary_detail": {
+  "F_max_clock_error": 0.12174850952699286,
+  "F_max_gate_error": Infinity,
+  "F_passes": "0 of 10",
+  "count_estimators_on_primary": {
+   "E1": "4 of 4",
+   "E2": "4 of 4",
+   "volume_only": "0 of 4"
+  }
+ },
+ "reference_free_sensitivity": {
+  "coscaled-X": {
+   "reference_free_max_error": 9.818845294096157e-05,
+   "same_grid_reference_max_error": Infinity
+  },
+  "coscaled-Y": {
+   "reference_free_max_error": 0.16679799006563073,
+   "same_grid_reference_max_error": Infinity
+  },
+  "drift-pitch": {
+   "reference_free_max_error": 0.12104471288691987,
+   "same_grid_reference_max_error": Infinity
+  },
+  "drift-wavelength": {
+   "reference_free_max_error": 0.1649849021719899,
+   "same_grid_reference_max_error": Infinity
+  }
+ },
+ "refusal": "REFUSAL-NOT-AS-REGISTERED",
+ "runs": {
+  "coscaled-X": {
+   "E1": {
+    "clocks_passed": true,
+    "passed": true,
+    "rel_error": {
+     "cycles": 0.0018497580757405327,
+     "hazard": 8.671073247876985e-05
+    }
+   },
+   "E2": {
+    "clocks_passed": true,
+    "passed": true,
+    "rel_error": {
+     "cycles": 0.0017424179841534979,
+     "hazard": 0.003434154603814431
+    }
+   },
+   "F": {
+    "clocks_passed": true,
+    "gate_rel_error": [],
+    "gates_passed": false,
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.0018497580757405327,
+     "hazard": 8.671073247876985e-05
+    }
+   },
+   "volume_only": {
+    "clocks_passed": false,
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.06694069142612429,
+     "hazard": 0.06523964935498958
+    }
+   }
+  },
+  "coscaled-Y": {
+   "E1": {
+    "clocks_passed": false,
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.16817011071541088,
+     "hazard": 0.168006186243856
+    }
+   },
+   "E2": {
+    "clocks_passed": false,
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.16517649383421681,
+     "hazard": 0.16522137512402083
+    }
+   },
+   "F": {
+    "clocks_passed": false,
+    "gate_rel_error": [],
+    "gates_passed": false,
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.16817011071541088,
+     "hazard": 0.168006186243856
+    }
+   },
+   "volume_only": {
+    "clocks_passed": false,
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.22241503458368442,
+     "hazard": 0.2223526012943793
+    }
+   }
+  },
+  "drift-pitch": {
+   "E1": {
+    "clocks_passed": true,
+    "passed": true,
+    "rel_error": {
+     "cycles": 0.0029370507726846876,
+     "hazard": 0.003800932221734472
+    }
+   },
+   "E2": {
+    "clocks_passed": true,
+    "passed": true,
+    "rel_error": {
+     "cycles": 0.0026070784712401915,
+     "hazard": 0.0018089240405665347
+    }
+   },
+   "F": {
+    "clocks_passed": true,
+    "gate_rel_error": [],
+    "gates_passed": false,
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.0029370507726846876,
+     "hazard": 0.003800932221734472
+    }
+   },
+   "volume_only": {
+    "clocks_passed": false,
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.07111346530933896,
+     "hazard": 0.07035712453648586
+    }
+   }
+  },
+  "drift-wavelength": {
+   "E1": {
+    "clocks_passed": true,
+    "passed": true,
+    "rel_error": {
+     "cycles": 0.0005633922990354109,
+     "hazard": 0.0014731278220523518
+    }
+   },
+   "E2": {
+    "clocks_passed": true,
+    "passed": true,
+    "rel_error": {
+     "cycles": 0.00038582442522549153,
+     "hazard": 0.0012759958707122005
+    }
+   },
+   "F": {
+    "clocks_passed": true,
+    "gate_rel_error": [],
+    "gates_passed": false,
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.0005633922990354109,
+     "hazard": 0.0014731278220523518
+    }
+   },
+   "volume_only": {
+    "clocks_passed": false,
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.051071748672074584,
+     "hazard": 0.05283059651285482
+    }
+   }
+  },
+  "gainlaw-X": {
+   "E1": {
+    "clocks_passed": true,
+    "passed": true,
+    "rel_error": {
+     "cycles": 4.4395634644611696e-05,
+     "hazard": 1.4105509424547374e-05
+    }
+   },
+   "E2": {
+    "clocks_passed": true,
+    "passed": true,
+    "rel_error": {
+     "cycles": 0.0010837037340864942,
+     "hazard": 0.0011140280310946557
+    }
+   },
+   "F": {
+    "clocks_passed": true,
+    "gate_rel_error": [],
+    "gates_passed": false,
+    "passed": false,
+    "rel_error": {
+     "cycles": 4.4395634644611696e-05,
+     "hazard": 1.4105509424547374e-05
+    }
+   },
+   "volume_only": {
+    "clocks_passed": false,
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.22524611396420924,
+     "hazard": 0.22522264553009053
+    }
+   }
+  },
+  "gainlaw-Y": {
+   "E1": {
+    "clocks_passed": false,
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.12174850952699286,
+     "hazard": 0.12134590673027948
+    }
+   },
+   "E2": {
+    "clocks_passed": false,
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.12301400949513955,
+     "hazard": 0.12261095250230088
+    }
+   },
+   "F": {
+    "clocks_passed": false,
+    "gate_rel_error": [],
+    "gates_passed": false,
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.12174850952699286,
+     "hazard": 0.12134590673027948
+    }
+   },
+   "volume_only": {
+    "clocks_passed": false,
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.1308823980615872,
+     "hazard": 0.1311943299912858
+    }
+   }
+  },
+  "low-contrast": {
+   "E1": {
+    "clocks_passed": true,
+    "passed": true,
+    "rel_error": {
+     "cycles": 0.0017260256278018896,
+     "hazard": 0.0027692886900856626
+    }
+   },
+   "E2": {
+    "clocks_passed": true,
+    "passed": true,
+    "rel_error": {
+     "cycles": 0.0004246111904147646,
+     "hazard": 0.0006945165161013558
+    }
+   },
+   "F": {
+    "clocks_passed": true,
+    "gate_rel_error": [],
+    "gates_passed": false,
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.0017260256278018896,
+     "hazard": 0.0027692886900856626
+    }
+   },
+   "volume_only": {
+    "clocks_passed": false,
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.06643381387203713,
+     "hazard": 0.06740754601999951
+    }
+   }
+  },
+  "primary-P1-minus": {
+   "E1": {
+    "clocks_passed": true,
+    "passed": true,
+    "rel_error": {
+     "cycles": 0.0014208512470069256,
+     "hazard": 0.00027145969514464133
+    }
+   },
+   "E2": {
+    "clocks_passed": true,
+    "passed": true,
+    "rel_error": {
+     "cycles": 0.0006076268795669542,
+     "hazard": 0.0006465032904234625
+    }
+   },
+   "F": {
+    "clocks_passed": true,
+    "gate_rel_error": [],
+    "gates_passed": false,
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.0014208512470069256,
+     "hazard": 0.00027145969514464133
+    }
+   },
+   "volume_only": {
+    "clocks_passed": false,
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.11585996147127366,
+     "hazard": 0.11690714215972343
+    }
+   }
+  },
+  "primary-P1-plus": {
+   "E1": {
+    "clocks_passed": true,
+    "passed": true,
+    "rel_error": {
+     "cycles": 0.0030142643120352627,
+     "hazard": 0.00422035325028712
+    }
+   },
+   "E2": {
+    "clocks_passed": true,
+    "passed": true,
+    "rel_error": {
+     "cycles": 0.002416635636852157,
+     "hazard": 0.0013765008847154373
+    }
+   },
+   "F": {
+    "clocks_passed": true,
+    "gate_rel_error": [],
+    "gates_passed": false,
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.0030142643120352627,
+     "hazard": 0.00422035325028712
+    }
+   },
+   "volume_only": {
+    "clocks_passed": false,
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.10791519791360879,
+     "hazard": 0.1068689646646799
+    }
+   }
+  },
+  "primary-P2-minus": {
+   "E1": {
+    "clocks_passed": true,
+    "passed": true,
+    "rel_error": {
+     "cycles": 0.002390423090070727,
+     "hazard": 0.00343368197238517
+    }
+   },
+   "E2": {
+    "clocks_passed": true,
+    "passed": true,
+    "rel_error": {
+     "cycles": 0.000477011403527586,
+     "hazard": 0.0009243870938216645
+    }
+   },
+   "F": {
+    "clocks_passed": true,
+    "gate_rel_error": [],
+    "gates_passed": false,
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.002390423090070727,
+     "hazard": 0.00343368197238517
+    }
+   },
+   "volume_only": {
+    "clocks_passed": false,
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.08906133504389582,
+     "hazard": 0.08980192443942421
+    }
+   }
+  },
+  "primary-P2-plus": {
+   "E1": {
+    "clocks_passed": true,
+    "passed": true,
+    "rel_error": {
+     "cycles": 0.0009623186854293898,
+     "hazard": 0.0006620084919717622
+    }
+   },
+   "E2": {
+    "clocks_passed": true,
+    "passed": true,
+    "rel_error": {
+     "cycles": 0.0008449696181570548,
+     "hazard": 0.0005075188963220088
+    }
+   },
+   "F": {
+    "clocks_passed": true,
+    "gate_rel_error": [],
+    "gates_passed": false,
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.0009623186854293898,
+     "hazard": 0.0006620084919717622
+    }
+   },
+   "volume_only": {
+    "clocks_passed": false,
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.08013614676301631,
+     "hazard": 0.07979995682245371
+    }
+   }
+  },
+  "shared-X": {
+   "E1": {
+    "clocks_passed": true,
+    "passed": true,
+    "rel_error": {
+     "cycles": 0.002208017818536635,
+     "hazard": 0.0007445205345791025
+    }
+   },
+   "E2": {
+    "clocks_passed": true,
+    "passed": true,
+    "rel_error": {
+     "cycles": 0.0007278304646503062,
+     "hazard": 0.0020507572488183056
+    }
+   },
+   "F": {
+    "clocks_passed": true,
+    "gate_rel_error": [],
+    "gates_passed": false,
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.002208017818536635,
+     "hazard": 0.0007445205345791025
+    }
+   },
+   "volume_only": {
+    "clocks_passed": false,
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.04477964764260603,
+     "hazard": 0.04614462703620458
+    }
+   }
+  },
+  "shared-Y": {
+   "E1": {
+    "clocks_passed": false,
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.04009898924237581,
+     "hazard": 0.0413681132606007
+    }
+   },
+   "E2": {
+    "clocks_passed": false,
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.04291090421846657,
+     "hazard": 0.04404576211150579
+    }
+   },
+   "F": {
+    "clocks_passed": false,
+    "gate_rel_error": [],
+    "gates_passed": false,
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.04009898924237581,
+     "hazard": 0.0413681132606007
+    }
+   },
+   "volume_only": {
+    "clocks_passed": false,
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.08510312687386955,
+     "hazard": 0.08628410438625915
+    }
+   }
+  },
+  "stress-1": {
+   "E1": {
+    "clocks_passed": true,
+    "passed": true,
+    "rel_error": {
+     "cycles": 0.0011994152617465722,
+     "hazard": 0.0024839027904953116
+    }
+   },
+   "E2": {
+    "clocks_passed": true,
+    "passed": true,
+    "rel_error": {
+     "cycles": 3.420665605541768e-05,
+     "hazard": 0.0012740748470186172
+    }
+   },
+   "F": {
+    "clocks_passed": true,
+    "gate_rel_error": [],
+    "gates_passed": false,
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.0011994152617465722,
+     "hazard": 0.0024839027904953116
+    }
+   },
+   "volume_only": {
+    "clocks_passed": false,
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.05345562744070636,
+     "hazard": 0.052199885692793296
+    }
+   }
+  },
+  "stress-2": {
+   "E1": {
+    "clocks_passed": true,
+    "passed": true,
+    "rel_error": {
+     "cycles": 0.00023404726859921736,
+     "hazard": 0.000778016810119183
+    }
+   },
+   "E2": {
+    "clocks_passed": true,
+    "passed": true,
+    "rel_error": {
+     "cycles": 0.0004247153133744792,
+     "hazard": 0.000501648295472959
+    }
+   },
+   "F": {
+    "clocks_passed": true,
+    "gate_rel_error": [],
+    "gates_passed": false,
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.00023404726859921736,
+     "hazard": 0.000778016810119183
+    }
+   },
+   "volume_only": {
+    "clocks_passed": false,
+    "passed": false,
+    "rel_error": {
+     "cycles": 0.06561310158481973,
+     "hazard": 0.06651721919689588
+    }
+   }
+  }
+ },
+ "structure": "COLLISIONS-EXACT",
+ "structure_detail": {
+  "coscaled_reference": {
+   "F_clocks_pass": [
+    true,
+    false
+   ],
+   "F_gate_ratios_pass": [
+    false,
+    false
+   ],
+   "clock_bands_disjoint": {
+    "cycles": true,
+    "hazard": true
+   },
+   "collision": true,
+   "payload_identical_apart_from_id": true
+  },
+  "shared_clock": {
+   "F_clocks_pass": [
+    true,
+    false
+   ],
+   "F_gate_ratios_pass": [
+    false,
+    false
+   ],
+   "clock_bands_disjoint": {
+    "cycles": true,
+    "hazard": true
+   },
+   "collision": true,
+   "payload_identical_apart_from_id": true
+  }
+ },
+ "verdict": "FAIL-HOLDOUT; GAIN-LAW-NOT-BROKEN; REFUSAL-NOT-AS-REGISTERED; COLLISIONS-EXACT; WITNESS-OK",
+ "witness": "WITNESS-OK",
+ "witness_detail": {
+  "max_wrapped_error_rad": 0.008965785928299885,
+  "pairs": 24,
+  "tolerance_rad": 0.1
+ }
+}

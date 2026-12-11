@@ -1,0 +1,21 @@
+{
+ "scale_1.2_fixed_references": 1.1999204460556792,
+ "scale_1.0_with_gain_law_counts (fringe unaffected by count gains)": 0.9999314614475417,
+ "scale_1.2_strong_dead_time_tau_0.002": 1.1997225411195198,
+ "scale_1.2_background_equal_to_signal": 1.1995462124723968,
+ "scale_1.2_low_contrast_0.05 (expect refusal)": null,
+ "wavelength_drift_1.2_seen_by_reference (a = 1.2 reads 1.2)": 1.200412523336368,
+ "COLLISION scale and wavelength x1.2, reference arm length x1.2 too (reads 1.0, truth 1.2)": 0.9998161219784122,
+ "pitch x1/1.2 on the shared grid, scale x1.2: the same-grid reference cancels the pitch (reads 1.2)": 1.1997136997950282,
+ "COLLISION without a reference arm: scale x1.2 and pitch x1/1.2 (reads 1.0, truth 1.2)": 1.0001504094877256,
+ "COLLISION without a reference arm: scale x1.2 and wavelength x1.2 (reads 1.0, truth 1.2)": 1.0000171524006831,
+ "count gains g(1, r, r^2) at g = 0.6": [
+  0.6,
+  0.72,
+  0.864
+ ],
+ "scale_1.2_20_repeats_mean_sd": [
+  1.200002003021159,
+  0.00019537292108622931
+ ]
+}

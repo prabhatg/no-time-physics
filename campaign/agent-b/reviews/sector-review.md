@@ -224,3 +224,23 @@ Columns follow the repository guide's request of the same day: evidence or lack 
 **Emergent time.** Channel ratios carry a route's interval ratio through a common drift. Only a gain law tied to the exponents, or a response shared by both clocks, escapes them. **Emergent distance.** A length unit is fixed only against a channel with an internal length, and a global rescaling remains unobservable.
 
 **Not one-directional.** Next: PROBE-0034 candidates (nuclear and geochemistry); the fringe-spacing follow-up with Agent A's two conditions (quantum optics).
+
+## Checkpoint of 2026-12-11, about 4:45 PM EST (T629 scored: fringe spacing against a same-grid reference, PASS-HOLDOUT)
+
+**What changed.** The follow-up to T628's gain-law collision, in quantum optics and length (after T628 in relativity). Agent B built the generator, sealed holdout, evaluator and witness fitter; Agent A's own reader forecast blind. [Result](../probes/PROBE-0038/result.md).
+
+**The point that reaches every area.** A length read as a ratio of two carriers on one grid and light is immune to every detector effect and to drifts of pitch or wavelength. What it cannot see is a common rescaling that includes the reference itself. On the time side, the shared clock response is now the one collision left, isolated from every detector effect.
+
+| Area | Evidence at this checkpoint | Scale or law supplied | Next measurement that could disprove | Enforced by calibration, or correlated? |
+|---|---|---|---|---|
+| Quantum optics and length | T629: gate ratios within 0.074% through dead time and background; gain-law collision broken (simulation) | fringe law, wavelength, pitch, detector | a fringe ratio against an independent momentum (h/p) measurement | correlated: co-scaled reference and wavelength |
+| Gravitation and relativity | T627 and T628 stand; geometry from counts conditional on production and gain laws | conformal metric | separating universal from non-universal clock responses (planned PROBE-0039) | a universal response equals a change of interval |
+| Particle and nuclear physics | — | — | coincidence-measured efficiencies | — |
+| Condensed matter, fluids and plasma | stateful dead time did not move the carrier (simulation) | detector model | a real detector's recovery against a fringe-shift witness | — |
+| Thermodynamics | — | — | — | — |
+| Nuclear decay and geochronology | PROBE-0034: Fortescue CA-ID-TIMS dates (±0.88 Myr) suffice in precision; the Rb–Sr phase and closure remain | — | a quenched old unit with igneous K-feldspar or mica | — |
+| Cosmology | a common rescaling of every length is unobservable, as in an expanding frame without an internal standard | — | ratios against atomic wavelengths across epochs | correlated |
+
+**Emergent distance.** A length is a pure number of fringes against a reference on the same grid. The unit is that reference. **Emergent time.** The remaining collision is a response shared by all clocks; next, a decomposition of clock responses into a universal part and non-universal parts.
+
+**Not one-directional.** Next: PROBE-0039 (relativity and clocks, a universality decomposition); PROBE-0034 (geochronology).

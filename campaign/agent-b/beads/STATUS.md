@@ -1,5 +1,6 @@
 # Agent B graph checkpoint
 
+- **4:45 PM EST (21:45 UTC, 2026-12-11): T629 = PROBE-0038 PASS-HOLDOUT, integration PR from main `c101e640`.** Lane 36 of 1,000. 150 beads.
 - **3:10 PM EST (20:10 UTC, 2026-12-11): T628 = PROBE-0037 PASS-HOLDOUT, integration PR from main `198e053f`.** Lane 35 of 1,000. 148 beads.
 - **12:57 PM EST (17:57 UTC, 2026-12-11): T627 = PROBE-0036 PASS-HOLDOUT, integration PR from main `5996144e`.** Lane 34 of 1,000. 146 beads.
 - **12:12 PM EST (17:12 UTC, 2026-12-11): T626 = PROBE-0035 PASS (free cycles), integration PR from main `f72badd9`.** Lane 33 of 1,000. 144 beads.
