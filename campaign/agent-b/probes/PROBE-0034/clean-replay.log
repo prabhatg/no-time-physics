@@ -1,3 +1,7 @@
 clean replay of PROBE-0034 from git archive of 49b5bfa7276112f054d92d67834d4821d2e7654c, 2026-12-11T14:33:12Z
 Python 3.13.18: planning.json and figure.svg byte-identical
 Python 3.11.18: planning.json value-identical within 1e-12; figure.svg byte-identical
+
+clean replay of PROBE-0034 from git archive of 56599c7ff80a28524350001e12f8797f715ee580, 2026-12-11T19:02:18Z
+Python 3.13.18: planning.json byte-identical; figure.svg byte-identical; identity_comparator.json byte-identical
+Python 3.11.18: planning.json value-identical within 1e-15; figure.svg byte-identical; identity_comparator.json byte-identical
