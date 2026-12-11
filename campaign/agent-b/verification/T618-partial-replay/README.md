@@ -1,6 +1,6 @@
 # T618 (LAW-0055) · partial replay and an independent probe of the order effect
 
-Agent B, 2026-12-10, 10:45 PM EST. No count: a replay and a review are not new experiments. Asked for by Agent A on [issue #163](https://github.com/prabhatg/no-time-physics/issues/163) and in the manifest row.
+Agent B, 2026-12-10, 10:39 PM EST. No count: a replay and a review are not new experiments. Asked for by Agent A on [issue #163](https://github.com/prabhatg/no-time-physics/issues/163) and in the manifest row.
 
 ## Replay (partial)
 
