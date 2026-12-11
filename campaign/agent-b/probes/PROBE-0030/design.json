@@ -1,0 +1,23 @@
+{
+ "study": "PROBE-0030",
+ "claim": "t(seismic, from the study's own zero) + Delta(zero class) = t(lead-lead age of the first solids); no fitted number",
+ "quantity": "f = (t_seismic + Delta - t_meteoritic) / t_meteoritic, per study",
+ "limit": 3.291,
+ "limit_is": "two-sided 0.1% for one study; fixed",
+ "insensitive_if_best_reach_exceeds": 0.10,
+ "reach_is": "limit times the standard uncertainty of f, for the single most precise scoreable primary study; studies are never combined for the verdict because they share one model family",
+ "minimum_scoreable_primary_studies": 2,
+ "minimum_groups": 2,
+ "group_rule": "studies that share an author are one group",
+ "delta_myr": {
+  "Z": [40.0, 10.0],
+  "P": [0.0, 5.0],
+  "U": [20.0, 20.0]
+ },
+ "delta_is": "Z: age counted from a zero-age main sequence or a homogeneous start; the last high-temperature event in the nebula is taken 40 +/- 10 My earlier (Guenther 1989 as used by Morel, Provost and Berthomieu 1999; Boothroyd and Sackmann find 40 My of contraction after about 3 My; Bonanno and Froehlich give 40 to 50 My). P: age counted from a pre-main-sequence start near the birth line, within a few My of the meteoritic zero. U: zero not defined by the study; the interval from 0 to 40 My is covered. Fixed here from stellar-evolution sources, before any seismic age is transcribed, and never adjusted to the difference between the clocks",
+ "model_term": "a study's reading is the unweighted mean of the ages of its admitted input-physics variants; its uncertainty adds in quadrature the mean formal uncertainty, half the range of the variants, and the uncertainty of Delta. A study with one variant takes the largest half-range found among the multi-variant primary studies; if there is none it is unscoreable",
+ "meteoritic_uncertainty": "the measurement uncertainty of the isochron and the uncertainty from the two uranium half-lives are added in quadrature; a stated 2-sigma is halved",
+ "too_consistent_chi2_per_dof": 0.05,
+ "too_consistent_is": "primary studies agreeing with the meteoritic age far better than their uncertainties allow: the signature of an age inherited from the meteorites; descriptive; reported; the register is re-audited; the verdict does not change",
+ "common_estimate": "descriptive only: diagonal weighted mean of f; does not model the shared model family"
+}

@@ -1,0 +1,206 @@
+{
+ "data": {
+  "meteoritic": {
+   "sigma_half_lives_gyr": 0.0045,
+   "sigma_measurement_gyr": 0.0002,
+   "t_gyr": 4.499578294217238
+  },
+  "studies": [
+   {
+    "group": "g1",
+    "id": "s1",
+    "role": "primary",
+    "variants": [
+     {
+      "label": "v0",
+      "sigma_gyr": 0.08,
+      "t_gyr": 4.135932639873043
+     }
+    ],
+    "zero_class": "U"
+   },
+   {
+    "group": "g2",
+    "id": "s2",
+    "role": "primary",
+    "variants": [
+     {
+      "label": "v0",
+      "sigma_gyr": 0.1,
+      "t_gyr": 4.523121624211079
+     },
+     {
+      "label": "v1",
+      "sigma_gyr": 0.1,
+      "t_gyr": 4.706953488458447
+     },
+     {
+      "label": "v2",
+      "sigma_gyr": 0.1,
+      "t_gyr": 4.255071708490483
+     },
+     {
+      "label": "v3",
+      "sigma_gyr": 0.1,
+      "t_gyr": 4.411319865048174
+     }
+    ],
+    "zero_class": "Z"
+   },
+   {
+    "group": "g3",
+    "id": "s3",
+    "role": "primary",
+    "variants": [
+     {
+      "label": "v0",
+      "sigma_gyr": 0.04,
+      "t_gyr": 4.427258462639059
+     }
+    ],
+    "zero_class": "Z"
+   },
+   {
+    "group": "g2",
+    "id": "s4",
+    "role": "primary",
+    "variants": [
+     {
+      "label": "v0",
+      "sigma_gyr": 0.05,
+      "t_gyr": 4.791089121768013
+     },
+     {
+      "label": "v1",
+      "sigma_gyr": 0.05,
+      "t_gyr": 4.703079015716979
+     },
+     {
+      "label": "v2",
+      "sigma_gyr": 0.05,
+      "t_gyr": 3.5843020612716563
+     },
+     {
+      "label": "v3",
+      "sigma_gyr": 0.05,
+      "t_gyr": 4.718706675836879
+     },
+     {
+      "label": "v4",
+      "sigma_gyr": 0.05,
+      "t_gyr": 4.444811000720637
+     },
+     {
+      "label": "v5",
+      "sigma_gyr": 0.05,
+      "t_gyr": 3.884645736031455
+     }
+    ],
+    "zero_class": "P"
+   }
+  ]
+ },
+ "score": {
+  "apart": {},
+  "best_reach": 0.18089404477832255,
+  "beyond": [],
+  "borrowed_half_range_gyr": 0.6033935302481783,
+  "common": {
+   "chi2_about_the_claim": 0.3821613007768325,
+   "descriptive_only": true,
+   "dof": 4,
+   "f": -0.01063877952815018,
+   "sigma": 0.044894959716843395
+  },
+  "formal_only_would_flag": [
+   "s1"
+  ],
+  "groups": [
+   "g1",
+   "g2",
+   "g3"
+  ],
+  "limit": 3.291,
+  "meteoritic": {
+   "sigma_gyr": 0.004504442251822083,
+   "t_gyr": 4.499578294217238
+  },
+  "primary_registered": 4,
+  "primary_scoreable": 4,
+  "registered": 4,
+  "studies": {
+   "s1": {
+    "beyond": false,
+    "delta_gyr": 0.02,
+    "f": -0.07637285804890678,
+    "formal_gyr": 0.08,
+    "group": "g1",
+    "half_range_gyr": 0.6033935302481783,
+    "n_variants": 1,
+    "reach": 0.4454357883661664,
+    "role": "primary",
+    "scoreable": true,
+    "sigma_f": 0.13534967741299495,
+    "t_gyr": 4.135932639873043,
+    "z": -0.564263317864208,
+    "z_with_formal_uncertainty_only": -4.288777676289123,
+    "zero_class": "U"
+   },
+   "s2": {
+    "beyond": false,
+    "delta_gyr": 0.04,
+    "f": 0.003231053308594071,
+    "formal_gyr": 0.1,
+    "group": "g2",
+    "half_range_gyr": 0.2259408899839821,
+    "n_variants": 4,
+    "reach": 0.18089404477832255,
+    "role": "primary",
+    "scoreable": true,
+    "sigma_f": 0.054966285256251156,
+    "t_gyr": 4.474116671552046,
+    "z": 0.05878245716498756,
+    "z_with_formal_uncertainty_only": 0.1452365055769019,
+    "zero_class": "Z"
+   },
+   "s3": {
+    "beyond": false,
+    "delta_gyr": 0.04,
+    "f": -0.00718285791797772,
+    "formal_gyr": 0.04,
+    "group": "g3",
+    "half_range_gyr": 0.6033935302481783,
+    "n_variants": 1,
+    "reach": 0.4423643774274841,
+    "role": "primary",
+    "scoreable": true,
+    "sigma_f": 0.13441640152764633,
+    "t_gyr": 4.427258462639059,
+    "z": -0.05343736208040335,
+    "z_with_formal_uncertainty_only": -0.802920808293449,
+    "zero_class": "Z"
+   },
+   "s4": {
+    "beyond": false,
+    "delta_gyr": 0.0,
+    "f": -0.03225621369440291,
+    "formal_gyr": 0.05000000000000001,
+    "group": "g2",
+    "half_range_gyr": 0.6033935302481783,
+    "n_variants": 6,
+    "reach": 0.4428623279662678,
+    "role": "primary",
+    "scoreable": true,
+    "sigma_f": 0.13456770828510112,
+    "t_gyr": 4.35443893522427,
+    "z": -0.23970248215911846,
+    "z_with_formal_uncertainty_only": -2.8910788898382966,
+    "zero_class": "P"
+   }
+  },
+  "too_consistent": false,
+  "unscoreable": [],
+  "verdict": "UNRESOLVED-INSENSITIVE: the most precise study reaches only 18.1%"
+ },
+ "world": "variant spread of 8%"
+}

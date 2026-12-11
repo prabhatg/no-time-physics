@@ -1,0 +1,136 @@
+{
+ "data": {
+  "meteoritic": {
+   "sigma_half_lives_gyr": 0.0045,
+   "sigma_measurement_gyr": 0.0002,
+   "t_gyr": 4.508893764007149
+  },
+  "studies": [
+   {
+    "group": "g1",
+    "id": "s1",
+    "role": "primary",
+    "variants": [
+     {
+      "label": "v0",
+      "sigma_gyr": 0.08,
+      "t_gyr": 4.369678629713023
+     }
+    ],
+    "zero_class": "U"
+   },
+   {
+    "group": "g2",
+    "id": "s2",
+    "role": "primary",
+    "variants": [
+     {
+      "label": "v0",
+      "sigma_gyr": 0.1,
+      "t_gyr": 4.460697084847923
+     }
+    ],
+    "zero_class": "Z"
+   },
+   {
+    "group": "g3",
+    "id": "s3",
+    "role": "primary",
+    "variants": [
+     {
+      "label": "v0",
+      "sigma_gyr": 0.04,
+      "t_gyr": 4.5556399066486515
+     }
+    ],
+    "zero_class": "Z"
+   },
+   {
+    "group": "g2",
+    "id": "s4",
+    "role": "primary",
+    "variants": [
+     {
+      "label": "v0",
+      "sigma_gyr": 0.05,
+      "t_gyr": 4.433687580316064
+     }
+    ],
+    "zero_class": "P"
+   }
+  ]
+ },
+ "score": {
+  "apart": {},
+  "best_reach": null,
+  "beyond": [],
+  "borrowed_half_range_gyr": null,
+  "groups": [],
+  "limit": 3.291,
+  "meteoritic": {
+   "sigma_gyr": 0.004504442251822083,
+   "t_gyr": 4.508893764007149
+  },
+  "primary_registered": 4,
+  "primary_scoreable": 0,
+  "registered": 4,
+  "studies": {
+   "s1": {
+    "delta_gyr": 0.02,
+    "f": -0.026439996268214926,
+    "formal_gyr": 0.08,
+    "group": "g1",
+    "half_range_gyr": null,
+    "n_variants": 1,
+    "role": "primary",
+    "scoreable": false,
+    "t_gyr": 4.369678629713023,
+    "zero_class": "U"
+   },
+   "s2": {
+    "delta_gyr": 0.04,
+    "f": -0.0018178913915995786,
+    "formal_gyr": 0.1,
+    "group": "g2",
+    "half_range_gyr": null,
+    "n_variants": 1,
+    "role": "primary",
+    "scoreable": false,
+    "t_gyr": 4.460697084847923,
+    "zero_class": "Z"
+   },
+   "s3": {
+    "delta_gyr": 0.04,
+    "f": 0.01923889698488032,
+    "formal_gyr": 0.04,
+    "group": "g3",
+    "half_range_gyr": null,
+    "n_variants": 1,
+    "role": "primary",
+    "scoreable": false,
+    "t_gyr": 4.5556399066486515,
+    "zero_class": "Z"
+   },
+   "s4": {
+    "delta_gyr": 0.0,
+    "f": -0.016679519994777566,
+    "formal_gyr": 0.05,
+    "group": "g2",
+    "half_range_gyr": null,
+    "n_variants": 1,
+    "role": "primary",
+    "scoreable": false,
+    "t_gyr": 4.433687580316064,
+    "zero_class": "P"
+   }
+  },
+  "unscoreable": [
+   "s1",
+   "s2",
+   "s3",
+   "s4"
+  ],
+  "verdict": "UNRESOLVED-INCOMPLETE: 0 scoreable primary studies from 0 groups"
+ },
+ "world": "formal uncertainties only, no spread between variants reported"
+}

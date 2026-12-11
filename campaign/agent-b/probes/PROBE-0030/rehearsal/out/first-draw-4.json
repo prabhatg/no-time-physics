@@ -1,0 +1,204 @@
+{
+ "data": {
+  "meteoritic": {
+   "sigma_half_lives_gyr": 0.0045,
+   "sigma_measurement_gyr": 0.0002,
+   "t_gyr": 4.510270587228488
+  },
+  "studies": [
+   {
+    "group": "g1",
+    "id": "s1",
+    "role": "primary",
+    "variants": [
+     {
+      "label": "v0",
+      "sigma_gyr": 0.08,
+      "t_gyr": 4.480068563717102
+     }
+    ],
+    "zero_class": "U"
+   },
+   {
+    "group": "g2",
+    "id": "s2",
+    "role": "primary",
+    "variants": [
+     {
+      "label": "v0",
+      "sigma_gyr": 0.1,
+      "t_gyr": 4.463474273173004
+     },
+     {
+      "label": "v1",
+      "sigma_gyr": 0.1,
+      "t_gyr": 4.457499571386913
+     },
+     {
+      "label": "v2",
+      "sigma_gyr": 0.1,
+      "t_gyr": 4.455948212509275
+     },
+     {
+      "label": "v3",
+      "sigma_gyr": 0.1,
+      "t_gyr": 4.463448563607612
+     }
+    ],
+    "zero_class": "Z"
+   },
+   {
+    "group": "g3",
+    "id": "s3",
+    "role": "primary",
+    "variants": [
+     {
+      "label": "v0",
+      "sigma_gyr": 0.04,
+      "t_gyr": 4.461539151590917
+     }
+    ],
+    "zero_class": "Z"
+   },
+   {
+    "group": "g2",
+    "id": "s4",
+    "role": "primary",
+    "variants": [
+     {
+      "label": "v0",
+      "sigma_gyr": 0.05,
+      "t_gyr": 4.496256721921606
+     },
+     {
+      "label": "v1",
+      "sigma_gyr": 0.05,
+      "t_gyr": 4.502644549967656
+     },
+     {
+      "label": "v2",
+      "sigma_gyr": 0.05,
+      "t_gyr": 4.495990248781157
+     },
+     {
+      "label": "v3",
+      "sigma_gyr": 0.05,
+      "t_gyr": 4.498107966398207
+     },
+     {
+      "label": "v4",
+      "sigma_gyr": 0.05,
+      "t_gyr": 4.497172078232792
+     },
+     {
+      "label": "v5",
+      "sigma_gyr": 0.05,
+      "t_gyr": 4.504457774135395
+     }
+    ],
+    "zero_class": "P"
+   }
+  ]
+ },
+ "score": {
+  "apart": {},
+  "best_reach": 0.030420559334301624,
+  "beyond": [],
+  "borrowed_half_range_gyr": 0.004233762677118946,
+  "common": {
+   "chi2_about_the_claim": 0.11794547254208076,
+   "descriptive_only": true,
+   "dof": 4,
+   "f": -0.002175407848649917,
+   "sigma": 0.006372858913909314
+  },
+  "formal_only_would_flag": [],
+  "groups": [
+   "g1",
+   "g2",
+   "g3"
+  ],
+  "limit": 3.291,
+  "meteoritic": {
+   "sigma_gyr": 0.004504442251822083,
+   "t_gyr": 4.510270587228488
+  },
+  "primary_registered": 4,
+  "primary_scoreable": 4,
+  "registered": 4,
+  "studies": {
+   "s1": {
+    "beyond": false,
+    "delta_gyr": 0.02,
+    "f": -0.002261953759553955,
+    "formal_gyr": 0.08,
+    "group": "g1",
+    "half_range_gyr": 0.004233762677118946,
+    "n_variants": 1,
+    "reach": 0.06033839320465993,
+    "role": "primary",
+    "scoreable": true,
+    "sigma_f": 0.01833436438914006,
+    "t_gyr": 4.480068563717102,
+    "z": -0.12337235758736045,
+    "z_with_formal_uncertainty_only": -0.12732362576245354,
+    "zero_class": "U"
+   },
+   "s2": {
+    "beyond": false,
+    "delta_gyr": 0.04,
+    "f": -0.0022566122946387156,
+    "formal_gyr": 0.1,
+    "group": "g2",
+    "half_range_gyr": 0.0037630303318643143,
+    "n_variants": 4,
+    "reach": 0.0734553488402696,
+    "role": "primary",
+    "scoreable": true,
+    "sigma_f": 0.022320069535177636,
+    "t_gyr": 4.460092655169201,
+    "z": -0.10110238640082068,
+    "z_with_formal_uncertainty_only": -0.10167622233540312,
+    "zero_class": "Z"
+   },
+   "s3": {
+    "beyond": false,
+    "delta_gyr": 0.04,
+    "f": -0.001935900622524904,
+    "formal_gyr": 0.04,
+    "group": "g3",
+    "half_range_gyr": 0.004233762677118946,
+    "n_variants": 1,
+    "reach": 0.030420559334301624,
+    "role": "primary",
+    "scoreable": true,
+    "sigma_f": 0.00924356102531195,
+    "t_gyr": 4.461539151590917,
+    "z": -0.2094323407638856,
+    "z_with_formal_uncertainty_only": -0.21691484817063084,
+    "zero_class": "Z"
+   },
+   "s4": {
+    "beyond": false,
+    "delta_gyr": 0.0,
+    "f": -0.0024756158430871526,
+    "formal_gyr": 0.05000000000000001,
+    "group": "g2",
+    "half_range_gyr": 0.004233762677118946,
+    "n_variants": 6,
+    "reach": 0.036941053861157945,
+    "role": "primary",
+    "scoreable": true,
+    "sigma_f": 0.011224872033168626,
+    "t_gyr": 4.499104889906135,
+    "z": -0.22054735553081584,
+    "z_with_formal_uncertainty_only": -0.2224132174963117,
+    "zero_class": "P"
+   }
+  },
+  "too_consistent": true,
+  "unscoreable": [],
+  "verdict": "PASS: none of 4 scoreable primary studies beyond the limit; the most precise reaches 3.0%"
+ },
+ "world": "ages inherited from the meteorites"
+}

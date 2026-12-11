@@ -1,0 +1,204 @@
+{
+ "data": {
+  "meteoritic": {
+   "sigma_half_lives_gyr": 0.0045,
+   "sigma_measurement_gyr": 0.0002,
+   "t_gyr": 4.498392285302975
+  },
+  "studies": [
+   {
+    "group": "g1",
+    "id": "s1",
+    "role": "primary",
+    "variants": [
+     {
+      "label": "v0",
+      "sigma_gyr": 0.08,
+      "t_gyr": 4.449582348362065
+     }
+    ],
+    "zero_class": "U"
+   },
+   {
+    "group": "g2",
+    "id": "s2",
+    "role": "primary",
+    "variants": [
+     {
+      "label": "v0",
+      "sigma_gyr": 0.1,
+      "t_gyr": 4.398047169721934
+     },
+     {
+      "label": "v1",
+      "sigma_gyr": 0.1,
+      "t_gyr": 4.384897239501111
+     },
+     {
+      "label": "v2",
+      "sigma_gyr": 0.1,
+      "t_gyr": 4.362032545890895
+     },
+     {
+      "label": "v3",
+      "sigma_gyr": 0.1,
+      "t_gyr": 4.513919207825277
+     }
+    ],
+    "zero_class": "Z"
+   },
+   {
+    "group": "g3",
+    "id": "s3",
+    "role": "primary",
+    "variants": [
+     {
+      "label": "v0",
+      "sigma_gyr": 0.04,
+      "t_gyr": 4.417006343577305
+     }
+    ],
+    "zero_class": "Z"
+   },
+   {
+    "group": "g2",
+    "id": "s4",
+    "role": "primary",
+    "variants": [
+     {
+      "label": "v0",
+      "sigma_gyr": 0.05,
+      "t_gyr": 4.432041348100179
+     },
+     {
+      "label": "v1",
+      "sigma_gyr": 0.05,
+      "t_gyr": 4.333094025011218
+     },
+     {
+      "label": "v2",
+      "sigma_gyr": 0.05,
+      "t_gyr": 4.288213407828215
+     },
+     {
+      "label": "v3",
+      "sigma_gyr": 0.05,
+      "t_gyr": 4.456157247138617
+     },
+     {
+      "label": "v4",
+      "sigma_gyr": 0.05,
+      "t_gyr": 4.564696439000738
+     },
+     {
+      "label": "v5",
+      "sigma_gyr": 0.05,
+      "t_gyr": 4.343378619343641
+     }
+    ],
+    "zero_class": "P"
+   }
+  ]
+ },
+ "score": {
+  "apart": {},
+  "best_reach": 0.09221369699738607,
+  "beyond": [],
+  "borrowed_half_range_gyr": 0.13824151558626152,
+  "common": {
+   "chi2_about_the_claim": 0.655085653681283,
+   "descriptive_only": true,
+   "dof": 4,
+   "f": -0.011649123395708219,
+   "sigma": 0.01589116901042472
+  },
+  "formal_only_would_flag": [],
+  "groups": [
+   "g1",
+   "g2",
+   "g3"
+  ],
+  "limit": 3.291,
+  "meteoritic": {
+   "sigma_gyr": 0.004504442251822083,
+   "t_gyr": 4.498392285302975
+  },
+  "primary_registered": 4,
+  "primary_scoreable": 4,
+  "registered": 4,
+  "studies": {
+   "s1": {
+    "beyond": false,
+    "delta_gyr": 0.02,
+    "f": -0.006404496343068509,
+    "formal_gyr": 0.08,
+    "group": "g1",
+    "half_range_gyr": 0.13824151558626152,
+    "n_variants": 1,
+    "reach": 0.11780889305046097,
+    "role": "primary",
+    "scoreable": true,
+    "sigma_f": 0.03579729354313612,
+    "t_gyr": 4.449582348362065,
+    "z": -0.17891007138154238,
+    "z_with_formal_uncertainty_only": -0.35955471237741093,
+    "zero_class": "U"
+   },
+   "s2": {
+    "beyond": false,
+    "delta_gyr": 0.04,
+    "f": -0.009707522554411745,
+    "formal_gyr": 0.1,
+    "group": "g2",
+    "half_range_gyr": 0.07594333096719064,
+    "n_variants": 4,
+    "reach": 0.09221369699738607,
+    "role": "primary",
+    "scoreable": true,
+    "sigma_f": 0.028019962624547576,
+    "t_gyr": 4.4147240407348045,
+    "z": -0.346450232089433,
+    "z_with_formal_uncertainty_only": -0.4362401043597665,
+    "zero_class": "Z"
+   },
+   "s3": {
+    "beyond": false,
+    "delta_gyr": 0.04,
+    "f": -0.009200162880610683,
+    "formal_gyr": 0.04,
+    "group": "g3",
+    "half_range_gyr": 0.13824151558626152,
+    "n_variants": 1,
+    "reach": 0.10558976206613534,
+    "role": "primary",
+    "scoreable": true,
+    "sigma_f": 0.03208440050627023,
+    "t_gyr": 4.417006343577305,
+    "z": -0.28674878556053124,
+    "z_with_formal_uncertainty_only": -1.0281499673654162,
+    "zero_class": "Z"
+   },
+   "s4": {
+    "beyond": false,
+    "delta_gyr": 0.0,
+    "f": -0.02122138270253386,
+    "formal_gyr": 0.05000000000000001,
+    "group": "g2",
+    "half_range_gyr": 0.13824151558626152,
+    "n_variants": 6,
+    "reach": 0.10765921304833036,
+    "role": "primary",
+    "scoreable": true,
+    "sigma_f": 0.03271322183176249,
+    "t_gyr": 4.402930181070435,
+    "z": -0.6487096505404193,
+    "z_with_formal_uncertainty_only": -1.9015412238358567,
+    "zero_class": "P"
+   }
+  },
+  "too_consistent": false,
+  "unscoreable": [],
+  "verdict": "PASS: none of 4 scoreable primary studies beyond the limit; the most precise reaches 9.2%"
+ },
+ "world": "Delta wrong by 40 My in every study"
+}

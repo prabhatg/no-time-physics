@@ -1,0 +1,92 @@
+{
+ "Delta wrong by 40 My in every study": {
+  "draws": 300,
+  "formal_only_would_have_flagged": 32,
+  "too_consistent_flag": 2,
+  "verdicts": {
+   "PASS": 299,
+   "UNRESOLVED-INSENSITIVE": 1
+  }
+ },
+ "ages inherited from the meteorites": {
+  "draws": 300,
+  "formal_only_would_have_flagged": 0,
+  "too_consistent_flag": 300,
+  "verdicts": {
+   "PASS": 300
+  }
+ },
+ "claim true": {
+  "draws": 300,
+  "formal_only_would_have_flagged": 14,
+  "too_consistent_flag": 7,
+  "verdicts": {
+   "PASS": 298,
+   "UNRESOLVED-INSENSITIVE": 2
+  }
+ },
+ "drift of 10% between kinds": {
+  "draws": 300,
+  "formal_only_would_have_flagged": 300,
+  "too_consistent_flag": 0,
+  "verdicts": {
+   "FAIL-TRANSFER": 297,
+   "PASS": 1,
+   "UNRESOLVED-INSENSITIVE": 2
+  }
+ },
+ "drift of 3% between kinds": {
+  "draws": 300,
+  "formal_only_would_have_flagged": 212,
+  "too_consistent_flag": 0,
+  "verdicts": {
+   "FAIL-TRANSFER": 16,
+   "PASS": 283,
+   "UNRESOLVED-INSENSITIVE": 1
+  }
+ },
+ "formal uncertainties only, no spread between variants reported": {
+  "draws": 300,
+  "formal_only_would_have_flagged": 0,
+  "too_consistent_flag": 0,
+  "verdicts": {
+   "UNRESOLVED-INCOMPLETE": 300
+  }
+ },
+ "one model family biased by 4%": {
+  "draws": 300,
+  "formal_only_would_have_flagged": 279,
+  "too_consistent_flag": 0,
+  "verdicts": {
+   "FAIL-TRANSFER": 57,
+   "PASS": 241,
+   "UNRESOLVED-INSENSITIVE": 2
+  }
+ },
+ "only one group": {
+  "draws": 300,
+  "formal_only_would_have_flagged": 0,
+  "too_consistent_flag": 0,
+  "verdicts": {
+   "UNRESOLVED-INCOMPLETE": 300
+  }
+ },
+ "ratio high early and low late, cancelling in the total": {
+  "draws": 300,
+  "formal_only_would_have_flagged": 17,
+  "too_consistent_flag": 2,
+  "verdicts": {
+   "PASS": 299,
+   "UNRESOLVED-INSENSITIVE": 1
+  }
+ },
+ "variant spread of 8%": {
+  "draws": 300,
+  "formal_only_would_have_flagged": 277,
+  "too_consistent_flag": 21,
+  "verdicts": {
+   "PASS": 7,
+   "UNRESOLVED-INSENSITIVE": 293
+  }
+ }
+}

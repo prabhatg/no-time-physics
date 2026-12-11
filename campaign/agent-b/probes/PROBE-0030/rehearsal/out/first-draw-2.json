@@ -1,0 +1,214 @@
+{
+ "data": {
+  "meteoritic": {
+   "sigma_half_lives_gyr": 0.0045,
+   "sigma_measurement_gyr": 0.0002,
+   "t_gyr": 4.503884110241416
+  },
+  "studies": [
+   {
+    "group": "g1",
+    "id": "s1",
+    "role": "primary",
+    "variants": [
+     {
+      "label": "v0",
+      "sigma_gyr": 0.08,
+      "t_gyr": 5.034298999368485
+     }
+    ],
+    "zero_class": "U"
+   },
+   {
+    "group": "g2",
+    "id": "s2",
+    "role": "primary",
+    "variants": [
+     {
+      "label": "v0",
+      "sigma_gyr": 0.1,
+      "t_gyr": 4.893981170717075
+     },
+     {
+      "label": "v1",
+      "sigma_gyr": 0.1,
+      "t_gyr": 4.821517169944206
+     },
+     {
+      "label": "v2",
+      "sigma_gyr": 0.1,
+      "t_gyr": 4.933091086097701
+     },
+     {
+      "label": "v3",
+      "sigma_gyr": 0.1,
+      "t_gyr": 4.862127322605345
+     }
+    ],
+    "zero_class": "Z"
+   },
+   {
+    "group": "g3",
+    "id": "s3",
+    "role": "primary",
+    "variants": [
+     {
+      "label": "v0",
+      "sigma_gyr": 0.04,
+      "t_gyr": 4.847200525663845
+     }
+    ],
+    "zero_class": "Z"
+   },
+   {
+    "group": "g2",
+    "id": "s4",
+    "role": "primary",
+    "variants": [
+     {
+      "label": "v0",
+      "sigma_gyr": 0.05,
+      "t_gyr": 4.977217886152001
+     },
+     {
+      "label": "v1",
+      "sigma_gyr": 0.05,
+      "t_gyr": 4.90536198019003
+     },
+     {
+      "label": "v2",
+      "sigma_gyr": 0.05,
+      "t_gyr": 5.009702899711989
+     },
+     {
+      "label": "v3",
+      "sigma_gyr": 0.05,
+      "t_gyr": 5.008410312595948
+     },
+     {
+      "label": "v4",
+      "sigma_gyr": 0.05,
+      "t_gyr": 4.858588577630713
+     },
+     {
+      "label": "v5",
+      "sigma_gyr": 0.05,
+      "t_gyr": 4.996054139608312
+     }
+    ],
+    "zero_class": "P"
+   }
+  ]
+ },
+ "score": {
+  "apart": {},
+  "best_reach": 0.06299646429454385,
+  "beyond": [
+   "s1",
+   "s2",
+   "s3",
+   "s4"
+  ],
+  "borrowed_half_range_gyr": 0.07555716104063803,
+  "common": {
+   "chi2_about_the_claim": 81.97950885992822,
+   "descriptive_only": true,
+   "dof": 4,
+   "f": 0.09826630870036941,
+   "sigma": 0.010952541256775316
+  },
+  "formal_only_would_flag": [
+   "s1",
+   "s2",
+   "s3",
+   "s4"
+  ],
+  "groups": [
+   "g1",
+   "g2",
+   "g3"
+  ],
+  "limit": 3.291,
+  "meteoritic": {
+   "sigma_gyr": 0.004504442251822083,
+   "t_gyr": 4.503884110241416
+  },
+  "primary_registered": 4,
+  "primary_scoreable": 4,
+  "registered": 4,
+  "studies": {
+   "s1": {
+    "beyond": true,
+    "delta_gyr": 0.02,
+    "f": 0.12220893692079585,
+    "formal_gyr": 0.08,
+    "group": "g1",
+    "half_range_gyr": 0.07555716104063803,
+    "n_variants": 1,
+    "reach": 0.08180749388869198,
+    "role": "primary",
+    "scoreable": true,
+    "sigma_f": 0.024857944056120324,
+    "t_gyr": 5.034298999368485,
+    "z": 4.91629302266076,
+    "z_with_formal_uncertainty_only": 6.869305807722916,
+    "zero_class": "U"
+   },
+   "s2": {
+    "beyond": true,
+    "delta_gyr": 0.04,
+    "f": 0.09187516085476842,
+    "formal_gyr": 0.1,
+    "group": "g2",
+    "half_range_gyr": 0.05578695807674716,
+    "n_variants": 4,
+    "reach": 0.08406693123014987,
+    "role": "primary",
+    "scoreable": true,
+    "sigma_f": 0.025544494448541438,
+    "t_gyr": 4.877679187341082,
+    "z": 3.5966717227404117,
+    "z_with_formal_uncertainty_only": 4.133759197389208,
+    "zero_class": "Z"
+   },
+   "s3": {
+    "beyond": true,
+    "delta_gyr": 0.04,
+    "f": 0.08510796593340458,
+    "formal_gyr": 0.04,
+    "group": "g3",
+    "half_range_gyr": 0.07555716104063803,
+    "n_variants": 1,
+    "reach": 0.06299646429454385,
+    "role": "primary",
+    "scoreable": true,
+    "sigma_f": 0.01914204323747914,
+    "t_gyr": 4.847200525663845,
+    "z": 4.446127556893589,
+    "z_with_formal_uncertainty_only": 9.522720604488532,
+    "zero_class": "Z"
+   },
+   "s4": {
+    "beyond": true,
+    "delta_gyr": 0.0,
+    "f": 0.10109907609997147,
+    "formal_gyr": 0.05000000000000001,
+    "group": "g2",
+    "half_range_gyr": 0.07555716104063803,
+    "n_variants": 6,
+    "reach": 0.06640348244904563,
+    "role": "primary",
+    "scoreable": true,
+    "sigma_f": 0.020177296398980745,
+    "t_gyr": 4.959222632648165,
+    "z": 5.010536302825907,
+    "z_with_formal_uncertainty_only": 9.070038609748124,
+    "zero_class": "P"
+   }
+  },
+  "too_consistent": false,
+  "unscoreable": [],
+  "verdict": "FAIL-TRANSFER: 4 of 4 primary studies beyond the limit"
+ },
+ "world": "drift of 10% between kinds"
+}
