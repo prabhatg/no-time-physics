@@ -102,19 +102,10 @@
  },
  "score": {
   "apart": {},
-  "best_reach": 0.08953187231939716,
-  "beyond": [],
-  "borrowed_half_range_gyr": 0.11526255439493038,
-  "common": {
-   "chi2_about_the_claim": 6.753801295473638,
-   "descriptive_only": true,
-   "dof": 4,
-   "f": 0.034282966916412506,
-   "sigma": 0.014777759859973443
-  },
-  "formal_only_would_flag": [
-   "s3",
-   "s4"
+  "best_reach": 0.06247913424303915,
+  "chi2_of_variants_about_the_claim": [
+   129.87202417524085,
+   12
   ],
   "groups": [
    "g1",
@@ -126,82 +117,227 @@
    "sigma_gyr": 0.004504442251822083,
    "t_gyr": 4.503098035085159
   },
+  "model_unresolved": [
+   "s3",
+   "s4"
+  ],
   "primary_registered": 4,
   "primary_scoreable": 4,
   "registered": 4,
+  "robustly_outside": [],
   "studies": {
    "s1": {
-    "beyond": false,
-    "delta_gyr": 0.02,
-    "f": 0.005986970556870995,
-    "formal_gyr": 0.08,
+    "envelope": [
+     -0.05436975342054548,
+     0.06634369453428747
+    ],
     "group": "g1",
-    "half_range_gyr": 0.11526255439493038,
     "n_variants": 1,
-    "reach": 0.10362850022681472,
+    "reach": null,
     "role": "primary",
     "scoreable": true,
-    "sigma_f": 0.03148845342656175,
-    "t_gyr": 4.510057950435918,
-    "z": 0.19013225183745447,
-    "z_with_formal_uncertainty_only": 0.3364660127352212,
+    "state": "inside",
+    "summary": {
+     "H": 0.0,
+     "convention": "sensitivity summary only; never the verdict",
+     "f_mean": 0.005986970556870995,
+     "raw_envelope_of_f": [
+      0.005986970556870995,
+      0.005986970556870995
+     ],
+     "z_formal_only": 0.32644449208400894,
+     "z_with_H": 0.32644449208400894,
+     "z_with_H_over_root3": 0.32644449208400894
+    },
+    "variants": [
+     {
+      "f": 0.005986970556870995,
+      "label": "v0",
+      "sigma_f": 0.018339934359591758,
+      "t_gyr": 4.510057950435918,
+      "z": 0.32644449208400894
+     }
+    ],
+    "z_range": [
+     0.32644449208400894,
+     0.32644449208400894
+    ],
     "zero_class": "U"
    },
    "s2": {
-    "beyond": false,
-    "delta_gyr": 0.04,
-    "f": 0.029656422969543576,
-    "formal_gyr": 0.1,
+    "envelope": [
+     -0.06678680102655207,
+     0.12785559382567147
+    ],
     "group": "g2",
-    "half_range_gyr": 0.1071526764383055,
     "n_variants": 4,
-    "reach": 0.10741763779106174,
+    "reach": 0.09732119742611177,
     "role": "primary",
     "scoreable": true,
-    "sigma_f": 0.032639817013388556,
-    "t_gyr": 4.596643815086965,
-    "z": 0.9085964837786554,
-    "z_with_formal_uncertainty_only": 1.3341050363004126,
+    "state": "inside",
+    "summary": {
+     "H": 0.023795323931089834,
+     "convention": "sensitivity summary only; never the verdict",
+     "f_mean": 0.029656422969543475,
+     "raw_envelope_of_f": [
+      0.006735458141776646,
+      0.05432610600395631
+     ],
+     "z_formal_only": 1.327416729015332,
+     "z_with_H": 0.9085962875467217,
+     "z_with_H_over_root3": 1.1307392885213754
+    },
+    "variants": [
+     {
+      "f": 0.009966724440250697,
+      "label": "v0",
+      "sigma_f": 0.022340546773468164,
+      "t_gyr": 4.507979172328287,
+      "z": 0.44612714904933615
+     },
+     {
+      "f": 0.04759740329219025,
+      "label": "v1",
+      "sigma_f": 0.022342280633476253,
+      "t_gyr": 4.677433808325377,
+      "z": 2.1303735313785883
+     },
+     {
+      "f": 0.006735458141776646,
+      "label": "v2",
+      "sigma_f": 0.02234040084118162,
+      "t_gyr": 4.493428463408792,
+      "z": 0.3014922690805397
+     },
+     {
+      "f": 0.05432610600395631,
+      "label": "v3",
+      "sigma_f": 0.022342597332639064,
+      "t_gyr": 4.707733816285403,
+      "z": 2.4315036069953386
+     }
+    ],
+    "z_range": [
+     0.3014922690805397,
+     2.4315036069953386
+    ],
     "zero_class": "Z"
    },
    "s3": {
-    "beyond": false,
-    "delta_gyr": 0.04,
-    "f": 0.05370941113769775,
-    "formal_gyr": 0.04,
+    "envelope": [
+     0.02337750992719105,
+     0.08404131234820444
+    ],
     "group": "g3",
-    "half_range_gyr": 0.11526255439493038,
     "n_variants": 1,
-    "reach": 0.08953187231939716,
+    "reach": null,
     "role": "primary",
     "scoreable": true,
-    "sigma_f": 0.02720506603445675,
-    "t_gyr": 4.704956778844907,
-    "z": 1.9742429983324337,
-    "z_with_formal_uncertainty_only": 6.008491027023986,
+    "state": "model-unresolved",
+    "summary": {
+     "H": 0.0,
+     "convention": "sensitivity summary only; never the verdict",
+     "f_mean": 0.05370941113769775,
+     "raw_envelope_of_f": [
+      0.05370941113769775,
+      0.05370941113769775
+     ],
+     "z_formal_only": 5.827451132306075,
+     "z_with_H": 5.827451132306075,
+     "z_with_H_over_root3": 5.827451132306075
+    },
+    "variants": [
+     {
+      "f": 0.05370941113769775,
+      "label": "v0",
+      "sigma_f": 0.00921662145563862,
+      "t_gyr": 4.704956778844907,
+      "z": 5.827451132306075
+     }
+    ],
+    "z_range": [
+     5.827451132306075,
+     5.827451132306075
+    ],
     "zero_class": "Z"
    },
    "s4": {
-    "beyond": false,
-    "delta_gyr": 0.0,
-    "f": 0.0394616492899979,
-    "formal_gyr": 0.05000000000000001,
+    "envelope": [
+     -0.023280871069206947,
+     0.10167739741687135
+    ],
     "group": "g2",
-    "half_range_gyr": 0.11526255439493038,
     "n_variants": 6,
-    "reach": 0.09195801215319346,
+    "reach": 0.06247913424303915,
     "role": "primary",
     "scoreable": true,
-    "sigma_f": 0.027942270481067597,
-    "t_gyr": 4.6807977104641685,
-    "z": 1.4122563632305867,
-    "z_with_formal_uncertainty_only": 3.5396585997342185,
+    "state": "model-unresolved",
+    "summary": {
+     "H": 0.025596279160897868,
+     "convention": "sensitivity summary only; never the verdict",
+     "f_mean": 0.03946164928999784,
+     "raw_envelope_of_f": [
+      0.013594168410497091,
+      0.06478672673229283
+     ],
+     "z_formal_only": 3.5210999022822675,
+     "z_with_H": 1.412256162453801,
+     "z_with_H_over_root3": 2.1276572780098104
+    },
+    "variants": [
+     {
+      "f": 0.013594168410497091,
+      "label": "v0",
+      "sigma_f": 0.011204812968612593,
+      "t_gyr": 4.5643139081430855,
+      "z": 1.213243670249353
+     },
+     {
+      "f": 0.036265133448652474,
+      "label": "v1",
+      "sigma_f": 0.011206887779357756,
+      "t_gyr": 4.666403486259887,
+      "z": 3.235968286882476
+     },
+     {
+      "f": 0.06478672673229283,
+      "label": "v2",
+      "sigma_f": 0.01120956265104179,
+      "t_gyr": 4.794839016932946,
+      "z": 5.779594507754654
+     },
+     {
+      "f": 0.043522965229900144,
+      "label": "v3",
+      "sigma_f": 0.011207561619927529,
+      "t_gyr": 4.699086214293002,
+      "z": 3.8833572105920373
+     },
+     {
+      "f": 0.040959804717018204,
+      "label": "v4",
+      "sigma_f": 0.011207323115279643,
+      "t_gyr": 4.687544051223836,
+      "z": 3.654735773717021
+     },
+     {
+      "f": 0.03764109720162627,
+      "label": "v5",
+      "sigma_f": 0.011207015170099359,
+      "t_gyr": 4.672599585932252,
+      "z": 3.358708508047157
+     }
+    ],
+    "z_range": [
+     1.213243670249353,
+     5.779594507754654
+    ],
     "zero_class": "P"
    }
   },
   "too_consistent": false,
   "unscoreable": [],
-  "verdict": "PASS: none of 4 scoreable primary studies beyond the limit; the most precise reaches 9.0%"
+  "verdict": "UNRESOLVED-MODEL: 2 of 4 primary studies neither robustly inside nor outside"
  },
  "world": "one model family biased by 4%"
 }

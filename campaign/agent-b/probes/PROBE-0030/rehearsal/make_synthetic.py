@@ -23,11 +23,11 @@ def world(name, rng):
     return dict(meteoritic=dict(t_gyr=TM + rng.gauss(0, 0.0045), sigma_measurement_gyr=0.0002, sigma_half_lives_gyr=0.0045), studies=out)
 out = pathlib.Path(sys.argv[1]); out.mkdir(parents=True, exist_ok=True); n = int(sys.argv[2]) if len(sys.argv) > 2 else 300; summary = {}
 for wi, name in enumerate(WORLDS):
-    rng = random.Random(3000 + wi); tally = {}; flags = 0; formal = 0
+    rng = random.Random(3000 + wi); tally = {}; flags = 0; formal = 0; withH = 0
     for k in range(n):
         d = world(name, rng); o = S.score(design, d); key = o["verdict"].split(":")[0]; tally[key] = tally.get(key, 0) + 1
-        flags += bool(o.get("too_consistent")); formal += bool(o.get("formal_only_would_flag"))
+        flags += bool(o.get("too_consistent")); S_ = [e["summary"] for e in o["studies"].values() if e.get("summary")]; formal += any(abs(x["z_formal_only"]) > design["limit"] for x in S_); withH += any(abs(x["z_with_H"]) > design["limit"] for x in S_)
         if k == 0: json.dump(dict(world=name, data=d, score=o), open(out / ("first-draw-%d.json" % wi), "w"), indent=1, sort_keys=True)
-    summary[name] = dict(verdicts=tally, too_consistent_flag=flags, formal_only_would_have_flagged=formal, draws=n)
+    summary[name] = dict(verdicts=tally, too_consistent_flag=flags, summary_mean_beyond_limit_formal_only=formal, summary_mean_beyond_limit_with_H=withH, draws=n)
 json.dump(summary, open(out / "summary.json", "w"), indent=1, sort_keys=True)
-for k, v in summary.items(): print("%-62s %s  too-consistent %d  formal-only flags %d" % (k, v["verdicts"], v["too_consistent_flag"], v["formal_only_would_have_flagged"]))
+for k, v in summary.items(): print("%-62s %s  too-consistent %d  mean beyond: formal %d, with H %d" % (k, v["verdicts"], v["too_consistent_flag"], v["summary_mean_beyond_limit_formal_only"], v["summary_mean_beyond_limit_with_H"]))

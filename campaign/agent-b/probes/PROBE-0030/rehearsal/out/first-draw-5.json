@@ -63,74 +63,182 @@
  "score": {
   "apart": {},
   "best_reach": null,
-  "beyond": [],
-  "borrowed_half_range_gyr": null,
-  "groups": [],
+  "chi2_of_variants_about_the_claim": [
+   8.685696192888361,
+   4
+  ],
+  "groups": [
+   "g1",
+   "g2",
+   "g3"
+  ],
   "limit": 3.291,
   "meteoritic": {
    "sigma_gyr": 0.004504442251822083,
    "t_gyr": 4.508893764007149
   },
+  "model_unresolved": [],
   "primary_registered": 4,
-  "primary_scoreable": 0,
+  "primary_scoreable": 4,
   "registered": 4,
+  "robustly_outside": [],
   "studies": {
    "s1": {
-    "delta_gyr": 0.02,
-    "f": -0.026439996268214926,
-    "formal_gyr": 0.08,
+    "envelope": [
+     -0.08671338211438084,
+     0.033833389577951
+    ],
     "group": "g1",
-    "half_range_gyr": null,
     "n_variants": 1,
+    "reach": null,
     "role": "primary",
-    "scoreable": false,
-    "t_gyr": 4.369678629713023,
+    "scoreable": true,
+    "state": "inside",
+    "summary": {
+     "H": 0.0,
+     "convention": "sensitivity summary only; never the verdict",
+     "f_mean": -0.026439996268214926,
+     "raw_envelope_of_f": [
+      -0.026439996268214926,
+      -0.026439996268214926
+     ],
+     "z_formal_only": -1.4436558772520063,
+     "z_with_H": -1.4436558772520063,
+     "z_with_H_over_root3": -1.4436558772520063
+    },
+    "variants": [
+     {
+      "f": -0.026439996268214926,
+      "label": "v0",
+      "sigma_f": 0.018314611317583083,
+      "t_gyr": 4.369678629713023,
+      "z": -1.4436558772520063
+     }
+    ],
+    "z_range": [
+     -1.4436558772520063,
+     -1.4436558772520063
+    ],
     "zero_class": "U"
    },
    "s2": {
-    "delta_gyr": 0.04,
-    "f": -0.0018178913915995786,
-    "formal_gyr": 0.1,
+    "envelope": [
+     -0.07524438285279336,
+     0.07160860006959421
+    ],
     "group": "g2",
-    "half_range_gyr": null,
     "n_variants": 1,
+    "reach": null,
     "role": "primary",
-    "scoreable": false,
-    "t_gyr": 4.460697084847923,
+    "scoreable": true,
+    "state": "inside",
+    "summary": {
+     "H": 0.0,
+     "convention": "sensitivity summary only; never the verdict",
+     "f_mean": -0.0018178913915995786,
+     "raw_envelope_of_f": [
+      -0.0018178913915995786,
+      -0.0018178913915995786
+     ],
+     "z_formal_only": -0.08147850252270443,
+     "z_with_H": -0.08147850252270443,
+     "z_with_H_over_root3": -0.08147850252270443
+    },
+    "variants": [
+     {
+      "f": -0.0018178913915995786,
+      "label": "v0",
+      "sigma_f": 0.022311300960557213,
+      "t_gyr": 4.460697084847923,
+      "z": -0.08147850252270443
+     }
+    ],
+    "z_range": [
+     -0.08147850252270443,
+     -0.08147850252270443
+    ],
     "zero_class": "Z"
    },
    "s3": {
-    "delta_gyr": 0.04,
-    "f": 0.01923889698488032,
-    "formal_gyr": 0.04,
+    "envelope": [
+     -0.01104126432190743,
+     0.04951905829166807
+    ],
     "group": "g3",
-    "half_range_gyr": null,
     "n_variants": 1,
+    "reach": null,
     "role": "primary",
-    "scoreable": false,
-    "t_gyr": 4.5556399066486515,
+    "scoreable": true,
+    "state": "inside",
+    "summary": {
+     "H": 0.0,
+     "convention": "sensitivity summary only; never the verdict",
+     "f_mean": 0.01923889698488032,
+     "raw_envelope_of_f": [
+      0.01923889698488032,
+      0.01923889698488032
+     ],
+     "z_formal_only": 2.0909799434604754,
+     "z_with_H": 2.0909799434604754,
+     "z_with_H_over_root3": 2.0909799434604754
+    },
+    "variants": [
+     {
+      "f": 0.01923889698488032,
+      "label": "v0",
+      "sigma_f": 0.009200899819747114,
+      "t_gyr": 4.5556399066486515,
+      "z": 2.0909799434604754
+     }
+    ],
+    "z_range": [
+     2.0909799434604754,
+     2.0909799434604754
+    ],
     "zero_class": "Z"
    },
    "s4": {
-    "delta_gyr": 0.0,
-    "f": -0.016679519994777566,
-    "formal_gyr": 0.05,
+    "envelope": [
+     -0.053498287312086126,
+     0.02013924732253099
+    ],
     "group": "g2",
-    "half_range_gyr": null,
     "n_variants": 1,
+    "reach": null,
     "role": "primary",
-    "scoreable": false,
-    "t_gyr": 4.433687580316064,
+    "scoreable": true,
+    "state": "inside",
+    "summary": {
+     "H": 0.0,
+     "convention": "sensitivity summary only; never the verdict",
+     "f_mean": -0.016679519994777566,
+     "raw_envelope_of_f": [
+      -0.016679519994777566,
+      -0.016679519994777566
+     ],
+     "z_formal_only": -1.4908782749228005,
+     "z_with_H": -1.4908782749228005,
+     "z_with_H_over_root3": -1.4908782749228005
+    },
+    "variants": [
+     {
+      "f": -0.016679519994777566,
+      "label": "v0",
+      "sigma_f": 0.0111877141650892,
+      "t_gyr": 4.433687580316064,
+      "z": -1.4908782749228005
+     }
+    ],
+    "z_range": [
+     -1.4908782749228005,
+     -1.4908782749228005
+    ],
     "zero_class": "P"
    }
   },
-  "unscoreable": [
-   "s1",
-   "s2",
-   "s3",
-   "s4"
-  ],
-  "verdict": "UNRESOLVED-INCOMPLETE: 0 scoreable primary studies from 0 groups"
+  "too_consistent": false,
+  "unscoreable": [],
+  "verdict": "UNRESOLVED-INSENSITIVE: no study with two or more variants"
  },
  "world": "formal uncertainties only, no spread between variants reported"
 }
