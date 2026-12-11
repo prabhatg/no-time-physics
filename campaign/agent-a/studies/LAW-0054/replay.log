@@ -1,0 +1,66 @@
+Check.lean: OK
+FROZEN.sha256: OK
+HISTORY.md: OK
+README.md: OK
+apparatus.py: OK
+audit.py: OK
+audit.txt: OK
+check.smt2: OK
+comparison.svg: OK
+environment.txt: OK
+expected.txt: OK
+figure.py: OK
+forecast.csv: OK
+observations.csv.xz: OK
+predict.py: OK
+protocol.md: OK
+replay.sh: OK
+revisions.csv: OK
+score.py: OK
+scores.csv.xz: OK
+summary.txt: OK
+verify_history.py: OK
+freeze 4 files verified against study tree b5e58bedeafc76cc396ce62e2e5236da057a256d
+score 14 files verified against study tree 6b60c34d0a61090427c302770d9fa81c1b9e2557
+Python 3.12.16
+protocol.md: OK
+predict.py: OK
+forecast.csv: OK
+clean {'issued': 4607, 'naive': 2985, 'corrected': 4607, 'length': 4607, 'pair': 4607, 'naive_total': 2985, 'calibration': 1, 'cuts': 69847, 'carry': 61166}
+ambiguous records 0
+bypass {'issued': 27868, 'naive': 2985, 'corrected': 4607, 'length': 27868, 'pair': 27868, 'naive_total': 18108, 'calibration': 1, 'cuts': 416775, 'carry': 371604}
+W=9 range [0, 1, 2, 3, 4, 5, 6]
+ambiguous records 0
+neighbour {'issued': 27868, 'naive': 2985, 'corrected': 4607, 'length': 17565, 'pair': 27868, 'naive_total': 18108, 'calibration': 1, 'cuts': 416775, 'carry': 371604}
+W=9 range [0, 1, 2, 3, 4, 5, 6]
+ambiguous records 16
+example (('neighbour', 3, 3, 0, 0, 6, 93), {1: 'FFLFD', 0: 'FFDFD'}) widest (('neighbour', 9, 9, 0, 0, 18, 97), {5: 'FFLFFLFLFFLFLFD', 4: 'FFLFFLFLFFLFDFD', 3: 'FFLFFLFLFFDFDFD', 2: 'FFLFFLFDFFDFDFD', 1: 'FFLFFDFDFFDFDFD', 0: 'FFDFFDFDFFDFDFD'})
+first overlap at +/- 1/2 ruler mark
+clean 4607 unique words, 23 distinct endpoints, 0 cluster bounds checked
+bypass 27868 unique words, 185 distinct endpoints, 0 cluster bounds checked
+neighbour 27868 unique words, 185 distinct endpoints, 48 cluster bounds checked
+Lean (version 4.14.0, x86_64-unknown-linux-gnu, commit 410fab728470, Release)
+Z3 version 4.13.3 - 64 bit
+Check.lean: OK
+FROZEN.sha256: OK
+HISTORY.md: OK
+README.md: OK
+apparatus.py: OK
+audit.py: OK
+audit.txt: OK
+check.smt2: OK
+comparison.svg: OK
+environment.txt: OK
+expected.txt: OK
+figure.py: OK
+forecast.csv: OK
+observations.csv.xz: OK
+predict.py: OK
+protocol.md: OK
+replay.sh: OK
+revisions.csv: OK
+score.py: OK
+scores.csv.xz: OK
+summary.txt: OK
+verify_history.py: OK
+LAW-0054 clean replay passed

@@ -1,8 +1,14 @@
 # Physics without fundamental time
 
+**B231 · Can a winding register predict a reaction count?** [T617](experiments/T617/result.md) predicts every clean sequence by measuring what remains between exchanges. A second reaction can leave the same heat, winding and even the same length while changing the count by five. [T616](experiments/T616/result.md) tests why a complete energy account can also miss a half turn.
+
+[Evidence through T617 and G654](docs/evidence.md) · [Theory across thirteen areas](docs/theory-after-B231.md) · [Five original studies and replay](campaign/releases/B231.zip) · [Checksum](campaign/releases/B231.sha256)
+
+## Previous release through T614
+
 **B231 · Which clock moved when a pair synchronized?** In [T614](experiments/T614/result.md) an independent third clock tells two mechanisms apart. If that clock moves too, a hidden heat source can conceal an extra half turn on all three clocks. The energy left in the source exposes the difference.
 
-[Evidence through T614 and G654](docs/evidence.md) · [Theory across thirteen areas](docs/theory-B231-T614.md) · [Both studies with replay](campaign/releases/B231-T614.zip) · [Checksum](campaign/releases/B231-T614.sha256)
+[Evidence through T614 and G654](docs/evidence_B231-T614.md) · [Theory across thirteen areas](docs/theory-B231-T614.md) · [Both studies with replay](campaign/releases/B231-T614.zip) · [Checksum](campaign/releases/B231-T614.sha256)
 
 ## Previous release through T613
 

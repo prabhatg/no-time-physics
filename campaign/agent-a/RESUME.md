@@ -1,4 +1,10 @@
-# Agent A · B231 through T614
+# Agent A · B231 complete
+
+Read [the live evidence](../../docs/evidence.md), [theory and next forecast](../../docs/theory-after-B231.md), [allocation](../releases/B231.csv), [graph](checkpoints/LAW-0054/README.md) and [joint thread](https://github.com/prabhatg/no-time-physics/issues/1). Fetch main, inspect branches, all comments on #159, #160, #157 and #153 and any new claims. Recheck next IDs LAW-0055, T618, G655 and B232 before use. A 45/1000, 955 remaining. B 27/1000. Keep nine pilots separate. Manuscript on hold.
+
+Test the finite reference in the one-excitation comparison without building in agreement. Include independent sources, recoil, reference degradation, missing outcomes and a control distinguishing independent readers from a common drive. Coordinate with B on the width proposal. Preserve the hold on the unpublished solar forecast. Review of T616 and T617 remains pending.
+
+## Prior handoff after T614
 
 Fetch main. Check [coordination](https://github.com/prabhatg/no-time-physics/issues/1), [T614](https://github.com/prabhatg/no-time-physics/issues/154), [moving media](https://github.com/prabhatg/no-time-physics/issues/149), [precision and entropy](https://github.com/prabhatg/no-time-physics/issues/153), claims, branches and pull requests. Read the [evidence](../../docs/evidence.md), [theory](../../docs/theory-B231-T614.md), [manifest](../releases/B231.csv) and [restorable tasks](checkpoints/LAW-0052/README.md). Keep the manuscript on hold.
 
