@@ -1,0 +1,75 @@
+{
+ "of_record": {
+  "kappa": 0.9988009861447215,
+  "sigma": 0.0004243195724114485,
+  "verdict": "PASS: none of 8 scoreable primary readings beyond the limit"
+ },
+ "three_colours_of_record_reproduced_from_the_1915_table": true,
+ "with_five_colours": {
+  "free_speed_scale": [
+   {
+    "apparatus": "tube-1914",
+    "kappa": 1.0959466052525058,
+    "readings": 4,
+    "sigma": 0.22059352830819345,
+    "speed_scale": 1.1301200023372076
+   }
+  ],
+  "kappa": 0.9988015573762824,
+  "liquid": {
+   "kappa": 1.0057857257138512,
+   "sigma": 0.008920129851525021
+  },
+  "rejects_no_dispersion": [
+   "R2",
+   "D2",
+   "D3",
+   "F3-2"
+  ],
+  "sigma": 0.00042430645688082647,
+  "unscoreable": [
+   "R1",
+   "D1",
+   "D4",
+   "F3-4"
+  ],
+  "verdict": "PASS: none of 9 scoreable primary readings beyond the limit",
+  "z": {
+   "F3-1": 0.06,
+   "F3-2": -0.015,
+   "F3-3": -0.348,
+   "F3-5": -0.184
+  }
+ },
+ "zeeman_alone": {
+  "kappa_and_g": {
+   "chi2": 0.03145111587986362,
+   "correlation": 0.9329667079727532,
+   "dof": 2,
+   "g": 1.2863746681994144,
+   "kappa": 1.0110996160622205,
+   "sigma_g": 0.7388326801929942,
+   "sigma_kappa": 0.0265414810169628
+  },
+  "one_g_at_kappa_1": {
+   "chi2": 0.20634136955558724,
+   "dof": 3,
+   "g": 0.9981075891722124,
+   "sigma": 0.26595218221450523
+  },
+  "one_kappa": {
+   "C_over_c_interval": [
+    0.9839242911888679,
+    1.015314966754024
+   ],
+   "chi2": 0.18168815089590132,
+   "dof": 3,
+   "kappa": 1.0015016369261631,
+   "sigma": 0.00955394229965879,
+   "supported_interval": [
+    0.970059612817986,
+    1.03294366103434
+   ]
+  }
+ }
+}
