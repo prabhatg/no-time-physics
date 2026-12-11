@@ -1,0 +1,39 @@
+{
+ "combination": "inverse-variance weighted mean; the two measurements are independent (different methods, laboratories and materials), so no shared covariance",
+ "consistency_chi2_1dof": 0.022624434389144132,
+ "covariance_87_238": "zero for the laboratory-only comparator: the eligible lambda87 measurements do not use the U decay constants",
+ "eligible_lambda87_measurements": [
+  {
+   "coverage_note": "coverage not stated in the summary read; the larger side is taken as one standard uncertainty (conservative)",
+   "minus": 0.09,
+   "plus": 0.07,
+   "ref": "Rotenberg et al. 2012, 87Sr ingrowth in RbClO4 over about 30 years",
+   "sigma_Ga": 0.09,
+   "t_half_Ga": 49.62
+  },
+  {
+   "coverage_note": "combined standard uncertainty (k = 1) as kept by Villa et al. 2015; internal spread between RbCl and RbNO3 sources unexplained",
+   "ref": "Kossert 2003, liquid scintillation counting, corrected value",
+   "sigma_Ga": 0.32,
+   "t_half_Ga": 49.67
+  }
+ ],
+ "lab_ratio": 0.09004401026791675,
+ "lab_ratio_rel_halfwidth_99": 0.005280255162634219,
+ "lab_ratio_rel_sigma_1s": 0.0020499243313053554,
+ "lambda238_note": "TGIG 2022: 4.4683 +- 0.0096 Ga, k = 2 (0.215%); Jaffey's own 0.107% (2 sigma) is shown for comparison",
+ "lambda238_per_yr": 1.55125e-10,
+ "lambda238_rel_sigma_1s": 0.0010742340487433699,
+ "lambda87_per_yr": 1.3968077092810587e-11,
+ "lambda87_rel_sigma_1s": 0.001745912647470696,
+ "recommended_value_for_comparison": {
+  "k2_Ga": 0.16,
+  "note": "Villa et al. 2015; it also weighs geological intercomparisons, so it is not used as the comparator",
+  "t_half_87_Ga": 49.61
+ },
+ "t_half_87_Ga": 49.62366515837103,
+ "t_half_87_sigma_Ga": 0.0866385846138509,
+ "with_jaffey_uncertainty_instead": {
+  "lab_ratio_rel_sigma_1s": 0.0018260438035814298
+ }
+}

@@ -68,7 +68,7 @@ For each object j:
 
 ## Identity (secondary benchmark sensitivity)
 
-Each ρ against the laboratory ratio λ87/λ238 is reported separately, under T623's direct-counting and ingrowth provenance rule. The recommended λ87 also weighs geological intercomparisons, so it cannot serve as an independent comparator as it stands. Before the freeze, the comparator is rebuilt from eligible laboratory measurements with explicit coverage and shared covariance, and the 0.17% floor is recomputed from it.
+Each ρ against the laboratory ratio λ87/λ238 is reported separately, under T623's direct-counting and ingrowth provenance rule. **The comparator is rebuilt from eligible laboratory measurements only** ([identity_comparator.py](identity_comparator.py), [numbers](identity_comparator.json)): λ87 from Rotenberg et al. 2012 (ingrowth) and Kossert 2003 (counting), 49.624 ± 0.087 Ga (1σ); λ238 from the TGIG 2022 value, 0.107% (1σ, k = 2 halved). There is no shared covariance, because neither λ87 measurement uses the U constants. **The floor is 0.205% (1σ), 0.53% at 99%**, up from the 0.17% planning figure, mainly because the TGIG doubled Jaffey's uncertainty.
 
 ## What a result would mean
 
@@ -76,8 +76,10 @@ Each ρ against the laboratory ratio λ87/λ238 is reported separately, under T6
 
 ## Before the freeze
 
-- Check every planning input against its full source ([sources](sources.md)), keeping the uncertainty of a multi-rock mean separate from per-object scatter.
-- Name candidate objects with independent cooling evidence and a residence bound within item 2.
-- Rebuild the identity comparator from eligible laboratory measurements.
+- ~~Check every planning input against its full source.~~ **Done 2026-12-11** ([sources](sources.md), full-source section). Two inputs changed (the λ238 uncertainty and the identity comparator). Two findings bear on candidates:
+  - **Slowly cooled intrusions fail the closure bound by an order of magnitude.** The Great Dyke's Rb–Sr cooling age is 33 Myr younger than its U–Pb age; the bound at 2.5 Gyr is 2.1 Myr. Candidate objects must be quenched: volcanic or shallow hypabyssal rocks with high-Rb phases and coeval zircon or baddeleyite.
+  - **The nearest published analogue already shows a 0.52% spread** between three rocks (Nebel et al. 2011), with closure argued from agreement. So the planning case 2 is realistic, and the proposal's per-object closure bounds are what would make such a spread interpretable.
+- ~~Rebuild the identity comparator from eligible laboratory measurements.~~ **Done** (above).
+- **Open:** name candidate objects meeting item 2. This is the hardest remaining step. Old, quenched, unaltered rocks with high-Rb minerals are rare, and alteration resets Rb–Sr.
 
 `python3 plan.py settings.json planning.json` and `python3 figure.py . figure.svg` reproduce the numbers and the figure (standard library only).

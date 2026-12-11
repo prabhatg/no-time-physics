@@ -16,11 +16,11 @@
  ],
  "zircon_residence_note": "13 kyr: pre-eruptive residence reported for one rhyolite's zircons. 100 kyr: a planning upper case for protracted zircon growth in a magma body; to be bounded per object.",
  "lab_ratio": {
-  "lambda87_per_yr": 1.3972e-11,
-  "lambda87_rel_sigma_1s": 0.0016,
+  "lambda87_per_yr": 1.3968077092810587e-11,
+  "lambda87_rel_sigma_1s": 0.001745912647470696,
   "lambda238_per_yr": 1.55125e-10,
-  "lambda238_rel_sigma_1s": 0.00055,
-  "note": "Only for the secondary identity readout. lambda87 from the IUPAC-IUGS recommended half-life 49.61 +- 0.16 Gyr (taken as 1 sigma, 0.32%; the 1-sigma figure in the line is a planning choice to be checked before the freeze). lambda238 from Jaffey et al. (1971), +-0.11% at 2 sigma."
+  "lambda238_rel_sigma_1s": 0.0010742340487433699,
+  "note": "Only for the secondary identity readout. Rebuilt from eligible laboratory measurements (identity_comparator.py, identity_comparator.json): lambda87 from Rotenberg et al. 2012 (ingrowth) and Kossert 2003 (counting), inverse-variance weighted; lambda238 from TGIG 2022 (4.4683 +- 0.0096 Ga, k = 2). No 87/238 covariance. Replaces the earlier planning values (recommended lambda87 and Jaffey's 0.107%)."
  },
  "z99": 2.5758293035489004,
  "object_sets_Gyr": {
