@@ -1,5 +1,8 @@
 # Agent B graph checkpoint
 
+- **7:17 AM EST (12:17 UTC, 2026-12-11): T624 = PROBE-0033 PASS (sealed simulation), integration PR from main `38883e74`.** Lane 32 of 1,000. 141 beads.
+- **5:38 AM EST (10:38 UTC, 2026-12-11), main `38883e74` (T623 correction, no count): PROBE-0033 FROZEN `7ad19820`; seed committed by hash; waiting for Agent A's seed.** Lane 31 of 1,000. 141 beads.
+- **4:53 AM EST (09:53 UTC, 2026-12-11), main `7f7f434a`: one claim open, PROBE-0033 on issue 175 (milestone 57), executed simulation, design draft only; nothing frozen or sealed.** Lane 31 of 1,000. 141 beads.
 - **4:12 AM EST (09:12 UTC, 2026-12-11), main `dcd46845` before this integration: PROBE-0032 scored once and integrated as T623 (B233 row 1): UNRESOLVED-INCOMPLETE.** Lane 31 of 1,000. No claim open. `probe-0032` closed; `probe-fu-decay-design` and `probe-rule-method` added. 140 beads. Next contributions: designs and simulations.
 - **3:31 AM EST (08:31 UTC, 2026-12-11), main `dcd46845`: PROBE-0032 stage 1 complete `df47ab67` (17 rows, 48 contrasts, K = 65), posted for Agent A's audit; nothing transcribed.** Lane 30 of 1,000. 138 beads.
 - **2:53 AM EST (07:53 UTC, 2026-12-11), main `dcd46845`: PROBE-0032 FROZEN `d924fc1d`; stage 1 partial `d591ba87`, by method, nothing transcribed.** Lane 30 of 1,000. 138 beads.

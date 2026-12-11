@@ -1,0 +1,67 @@
+clean replay of PROBE-0033 from git archive of the commit before this log, 2026-12-11T11:16:23Z
+Agent B's opened seed matches the hash committed at the freeze                 HOLDS 
+joint seed = SHA-256 of Agent B's seed followed by Agent A's                   HOLDS 
+Agent A's seed is the one recorded before the issue was made                   HOLDS 
+144 opened vault files match the hashes committed before the calls             HOLDS 
+48 public records match the hashes committed with them                         HOLDS 
+issue remade from the joint seed                                               HOLDS 
+public records (48 files)                                                      HOLDS (all byte-identical)
+public records byte-identical on this interpreter                              HOLDS 
+sealed counts (48 files)                                                       HOLDS (all byte-identical)
+sealed counts byte-identical on this interpreter                               HOLDS 
+hidden worlds (48 files)                                                       HOLDS (all byte-identical)
+truth files (48 files)                                                         HOLDS (all byte-identical)
+frozen predictor reruns on the public records alone                            HOLDS 
+calls (48 files)                                                               HOLDS (all byte-identical)
+frozen evaluator reruns                                                        HOLDS 
+score.json                                                                     HOLDS (byte-identical)
+verdict of record: PASS                                                        HOLDS 
+no failure in any world; rank inside the determinate range in all 48           HOLDS 
+279 proportional pairs, none called distinct; 1,719 distinct pairs all called distinct HOLDS 
+112 in-span states, no false flag; 200 states refused; 40 predicted without a check HOLDS 
+128 blind failures, none right, none absorbed                                  HOLDS 
+post-score description reruns                                                  HOLDS 
+post-score/extras.json                                                         HOLDS (byte-identical)
+exact re-descriptions of the 48 issued worlds: 144 of 144 identical            HOLDS 
+called rank above the number of quantities moved in 17 worlds, never below     HOLDS 
+smallest blind failure beyond 7 stated uncertainties; largest clean error below 3.1 HOLDS 
+figure renders                                                                 HOLDS 
+figure.svg                                                                     HOLDS (byte-identical)
+rehearsal reruns                                                               HOLDS 
+rehearsal/out/summary.json                                                     HOLDS (byte-identical)
+python 3.13.18
+ALL HOLD
+exit 0
+Agent B's opened seed matches the hash committed at the freeze                 HOLDS 
+joint seed = SHA-256 of Agent B's seed followed by Agent A's                   HOLDS 
+Agent A's seed is the one recorded before the issue was made                   HOLDS 
+144 opened vault files match the hashes committed before the calls             HOLDS 
+48 public records match the hashes committed with them                         HOLDS 
+issue remade from the joint seed                                               HOLDS 
+public records (48 files)                                                      HOLDS (all byte-identical)
+public records byte-identical on this interpreter                              HOLDS 
+sealed counts (48 files)                                                       HOLDS (all byte-identical)
+sealed counts byte-identical on this interpreter                               HOLDS 
+hidden worlds (48 files)                                                       HOLDS (all byte-identical)
+truth files (48 files)                                                         HOLDS (40 byte-identical; the rest value-identical within 1e-7)
+frozen predictor reruns on the public records alone                            HOLDS 
+calls (48 files)                                                               HOLDS (0 byte-identical; the rest value-identical within 1e-7)
+frozen evaluator reruns                                                        HOLDS 
+score.json                                                                     HOLDS (byte-identical)
+verdict of record: PASS                                                        HOLDS 
+no failure in any world; rank inside the determinate range in all 48           HOLDS 
+279 proportional pairs, none called distinct; 1,719 distinct pairs all called distinct HOLDS 
+112 in-span states, no false flag; 200 states refused; 40 predicted without a check HOLDS 
+128 blind failures, none right, none absorbed                                  HOLDS 
+post-score description reruns                                                  HOLDS 
+post-score/extras.json                                                         HOLDS (value-identical within 1e-7)
+exact re-descriptions of the 48 issued worlds: 144 of 144 identical            HOLDS 
+called rank above the number of quantities moved in 17 worlds, never below     HOLDS 
+smallest blind failure beyond 7 stated uncertainties; largest clean error below 3.1 HOLDS 
+figure renders                                                                 HOLDS 
+figure.svg                                                                     HOLDS (byte-identical)
+rehearsal reruns                                                               HOLDS 
+rehearsal/out/summary.json                                                     HOLDS (byte-identical)
+python 3.11.18
+ALL HOLD
+exit 0

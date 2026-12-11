@@ -1,0 +1,12 @@
+{
+ "agent_b_seed": "23deae85449738369553c788bb5f0afab4c413b1e161b6205fb1a689993d1267",
+ "agent_a_seed": "890eb92b7046304ed822fa46e7dcfd3075995a319f18d48cb3294c152085429d",
+ "joint_seed": "dc11ded807e82f5f05ce69cc2b8337ea9ab73f159b816eb97d1280a346cfbafb",
+ "rule": "sha256 hex of the ASCII text agent_b_seed + agent_a_seed",
+ "checks": {
+  "agent_b_seed_matches_its_commitment": true,
+  "joint_seed_matches_its_commitment": true,
+  "joint_equals_vault_copy": true,
+  "vault_files_matching_their_hashes": "144 of 144"
+ }
+}

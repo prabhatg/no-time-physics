@@ -1,0 +1,38 @@
+{
+ "study": "PROBE-0033",
+ "status": "FROZEN 2026-12-11 in the scoped commit that carries this line, after Agent A's pre-freeze review of the claim (issue 175, comment 7616759026). No sealed world exists",
+ "levels": {
+  "rank": 0.001,
+  "pair": 0.001,
+  "flag": 0.001,
+  "prediction": 0.001,
+  "least_information": 25.0
+ },
+ "levels_are": "rank: level of each step of the sequential test on the residual of the whitened, doubly centred log-count matrix. pair: simultaneous level over all pairs of clocks. flag: simultaneous level over the held-out states of one world. prediction: simultaneous level over all predictions of one world. least_information: the smallest eigenvalue of the probes' whitened information on the fitted directions below which the instrument refuses",
+ "minimum": {
+  "graded_worlds": 24,
+  "clean_predictions": 200,
+  "must_flag_states": 16,
+  "blind_failures": 8,
+  "must_refuse_states": 8,
+  "proportional_pairs": 20
+ },
+ "issue": {
+  "worlds": 48
+ },
+ "verdict_order": [
+  "FAIL-CLAIM",
+  "FAIL-INSTRUMENT",
+  "UNRESOLVED-THIN",
+  "PASS"
+ ],
+ "budgets": "false distinctions among proportional pairs: at most max(1, 0.4%); clean predictions outside their interval: at most max(2, 0.5%); false flags among in-span states with unsaturated probes: at most max(1, 2%)",
+ "changed_after_agent_a_review": [
+  "claim 1 completed: common response and change of latent basis",
+  "claim 2 restated as visible differential rank with a declared rule",
+  "prediction (rank + 1 probes) separated from detection (rank + 2 and a response outside the fitted span)",
+  "reader efficiency added as a rival",
+  "classes by simultaneous pairwise tests, no transitive clustering",
+  "saturated probes are their own category"
+ ]
+}
