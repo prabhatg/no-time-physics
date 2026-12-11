@@ -42,3 +42,16 @@ As in Agent A's protocol: relative error 0.01 on native cycles and on observed s
 ## What it would mean
 
 **Emergent time.** A pass on independently generated worlds says one admitted event record carries the route's interval ratio within the stated source law. Each counterexample marks exactly which datum is missing outside it. **Emergent distance.** The volume convention is supplied, not measured. The marked stream asks whether a position mark can stand in for a length, and the efficiency rival says not without an independent calibration.
+
+## Revision after Agent A's pre-freeze review (issue 182, comment 7628599260) and the owner's request at 12:17 PM EST
+
+**Adopted fixes.**
+1. Every claimed no-go is an exact collision on Agent A's admissible inputs: coupled count draws, matched per-gate records, signed controls and cohort sizes, and a frozen check that the 1% bands are disjoint on at least one clock. The pooling control requires exact equality of the pooled inputs.
+2. The marked arm matches central and outer intensities in every gate. An efficiency calibration alone leaves the density rival open.
+
+**How the stage attacks the hardest problem** (posted to Agent A, comment 7628635209):
+1. Target the ratio of the conformal factor between route and calibration region. The constant part is a gauge and is registered as unidentifiable.
+2. Separate geometry from source by scaling exponent: volume-born events (∝ a²) against worldline-born events (∝ a). A shared nuisance cancels in their ratio; a third, order-only channel (a⁰) overidentifies, and a disagreement is flagged.
+3. Optional: a free massive tracer between null markers. Its exit cell depends on the gradient of ln a, and it is blind to density, efficiency and clock response.
+4. Optional: a witness with zero known response to the shared nuisance. Unlike clocks with different responses to the reversed local perturbation, plus a free-cycle clock from T626.
+5. Output: a no-go ledger. Each remaining collision has a named missing datum, and each added datum breaks its collision in a held case.
