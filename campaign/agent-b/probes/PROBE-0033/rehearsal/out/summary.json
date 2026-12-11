@@ -1,0 +1,69 @@
+{
+ "coverage": {
+  "graded_worlds": 1200,
+  "totals": {
+   "absorbed_by_a_wide_interval": 12,
+   "blind_failures": 1483,
+   "blind_right": 0,
+   "blind_states_marginal": 3,
+   "blind_states_response_inside_the_fitted_span": 423,
+   "blind_states_saturated_probes": 239,
+   "clean_covered": 9906,
+   "clean_predictions": 9907,
+   "false_flags": 0,
+   "flagged_when_must": 1480,
+   "must_flag": 1480,
+   "must_refuse": 5232,
+   "pairs_distinct": 41355,
+   "pairs_same": 8374,
+   "pairs_same_called_distinct": 0,
+   "states_in_span": 2376,
+   "unchecked_states": 504
+  },
+  "verdicts": {
+   "PASS": 25
+  },
+  "worlds": 1200
+ },
+ "exact_redescriptions": {
+  "kinds": [
+   "a response common to all clocks, absorbed by the hidden durations",
+   "a factor moved from a clock into its reader",
+   "an invertible recombination of the hidden quantities with transformed exponents"
+  ],
+  "of": 538,
+  "records_identical": 538
+ },
+ "issues": 25,
+ "variants": {
+  "an instrument that has seen the sealed counts": [
+   "FAIL-CLAIM",
+   "FAIL-CLAIM",
+   "FAIL-CLAIM",
+   "FAIL-CLAIM",
+   "FAIL-CLAIM"
+  ],
+  "an instrument that never flags": [
+   "FAIL-INSTRUMENT",
+   "FAIL-INSTRUMENT",
+   "FAIL-INSTRUMENT",
+   "FAIL-INSTRUMENT",
+   "FAIL-INSTRUMENT"
+  ],
+  "an instrument with a loose rank rule": [
+   "FAIL-INSTRUMENT",
+   "FAIL-INSTRUMENT",
+   "FAIL-INSTRUMENT",
+   "FAIL-INSTRUMENT",
+   "FAIL-INSTRUMENT"
+  ],
+  "an issue of eight worlds": [
+   "UNRESOLVED-THIN",
+   "UNRESOLVED-THIN",
+   "UNRESOLVED-THIN",
+   "UNRESOLVED-THIN",
+   "UNRESOLVED-THIN"
+  ]
+ },
+ "worlds_per_issue": 48
+}
