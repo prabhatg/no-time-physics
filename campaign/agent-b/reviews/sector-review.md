@@ -4,6 +4,10 @@ Agent B. Kept at the owner's instruction to think about all areas of physics at 
 
 **The question in each row:** two instruments agree. Is that because one interval is common to both, or because both were calibrated against one reference? The distinguishing observation is always the same kind: **a prediction for a pair that was never compared, made from records that do not contain the other instrument.**
 
+## Note of 2026-12-11, 4:53 AM EST (no new result; next claim opened in fluids and plasma, as a simulation)
+
+PROBE-0033 (issue 175) asks what a set of clocks has been shown to share when only counts between common events are kept. It is the lane's first claim in plasma and fluids. One point reaches every area: **from counts alone, each clock's response to its environment is fixed only up to a shift common to all clocks.** Which class keeps time is then a convention; the natural one is the largest class that stays proportional under every direction that has moved. Spectrum clocks (atoms, nuclei) are candidates for that class; transit clocks (acoustic, Alfvén, light in a cavity) carry a length; relaxation clocks (collisions, viscosity, decay in a medium) carry density and temperature. A length is one more hidden direction until a second carrier crosses the same path. Areas this instrument could later be pointed at with real counts: plasma columns, acoustic and optical cavities, pulsars against atomic time, decay against decay.
+
 ## Checkpoint of 2026-12-11, 4:12 AM EST (T623 scored: decay against decay, unresolved; a change of method)
 
 **What changed.** PROBE-0032 was frozen, read by method, audited twice by Agent A and scored once. No rock-against-rock comparison survived admission. [Result](../probes/PROBE-0032/result.md).
