@@ -1,0 +1,60 @@
+{
+ "study": "PROBE-0038",
+ "status": "FROZEN 2026-12-11 in the scoped commit that carries this line; case list and scoring agreed by Agent A on issue 189 (7634661624). No packet issued yet",
+ "family_issue": 189,
+ "roles": {
+  "generator_vault_evaluator": "Agent B (apparatus/generator.py, sealing/, evaluator/score.py, evaluator/fringe_fit.py)",
+  "reader_and_forecasts": "Agent A's independent reader (predict.py at 94d33b5c or a later frozen version), run on the public packet only; per-gate fringe scales and both clocks committed before any sealed record is opened",
+  "rehearsal_reader": "rehearsal/predict_agent_a_94d33b5c.py, Agent A's draft reader copied untouched by hash, used only to rehearse"
+ },
+ "physics_supplied_to_the_generator": {
+  "geometry": "homogeneous gates of scale a (1+1 conformal, as T627 and T628); proper interval per gate 2a",
+  "count_channels": "V, L, Z with means g_j b_j a^j (j = 2, 1, 0), Poisson; shared gain per route except where stated",
+  "fringe_channel": "per gate and for the route's reference arm: intensity rate [1 + V cos(2 pi f x + phi)] + background on 256 bins, x = bin - 127.5; carrier f = F_CAL * a * pitch / wavelength (relative to calibration); reference arm of length a_ref on the same grid and with the same light",
+  "detector": "bins visited in scan order (direction drawn per record), unit dwell, Poisson arrivals uniform in each dwell, non-paralysable dead time carried across bins; counts reported in increasing physical bin order",
+  "clocks": "oscillator cycles = sum f nuA(sign) a, Gaussian phase noise; decay cohort hazard = sum f gB(sign) a, survivors Binomial; f = 1 except in the shared-clock pair"
+ },
+ "parameters": {
+  "reference_counts": {"V": 300000, "L": 200000, "Z": 250000},
+  "trials": 1500000, "nuA0": 1500.0, "a_sign_response": 0.05, "gB0": 0.15, "b_sign_response": -0.03, "phase_noise_cycles": 0.5,
+  "calibration_pairs": 12,
+  "gain_drift_range": [0.75, 0.92],
+  "fringe": {
+   "bins": 256,
+   "reference_carrier_cycles_per_bin": 0.1,
+   "reference_band": [0.05, 0.25],
+   "reference_band_note": "frozen from the calibration carrier: [0.5, 2.5] x 0.1 cycles per bin",
+   "detector_standard": {"rate": 400.0, "contrast": 0.8, "background": 40.0, "tau": 0.0008},
+   "detector_stress": {"rate": 400.0, "contrast": 0.8, "background": 400.0, "tau": 0.002},
+   "low_contrast": 0.05,
+   "phase_step_rad": 1.5707963267948966,
+   "phase_step_note": "commanded signed increment +pi/2 between each calibration fringe and its partner; same scan direction and baseline phase",
+   "phase_step_tolerance_rad": 0.1
+  },
+  "gain_law": {"g": 0.6, "r_range": [1.15, 1.25], "note": "g r^2 <= 0.94: physical thinning (Agent A's witness g = 0.6)"},
+  "coscaled_reference": {"r_range": [1.15, 1.25]},
+  "shared_clock_response": {"f_range": [1.04, 1.08]},
+  "drift": {"factor_range": [1.1, 1.2]}
+ },
+ "relative_tolerance": 0.01,
+ "primary": {"middle_gate_factor_range": [0.7, 1.4], "min_route_ratio_separation": 0.06},
+ "cases": {
+  "primary": "two worlds x sign pattern and negation (4 runs), standard detector, shared gain",
+  "gain_law": "X: scale r on the middle gates, gain g; Y: no change, gains g (r^2, r, 1) on (V, L, Z); count records drawn once and issued for both; each world's own fringes",
+  "stress": "two runs with strong dead time (tau 0.002) and background equal to the signal (400) together",
+  "low_contrast": "one run with fringe contrast 0.05: F refusal registered; count estimators remain scoreable",
+  "coscaled_reference": "Y: gates, reference arm and wavelength all x rc; count gains (1, 1/rc, 1/rc^2) so every count mean matches; the whole payload (counts, gate and reference fringes, signs, trials) drawn once and issued for both; clocks x rc in Y",
+  "shared_clock": "Y: both clocks x f; payload drawn once and issued for both",
+  "drift": "wavelength x d (gates and reference) and pitch x 1/d (shared grid): seen by the same-grid reference; reference-free reading reported as a sensitivity"
+ },
+ "reader_rules_frozen_for_the_rehearsal_reader": "Agent A's draft (94d33b5c): carrier fitted inside the public band; refusal at a band-edge peak, at fitted contrast below 0.15, or when a separate in-band peak at least one Fourier bin (1/256) away reaches 95% of the best peak's power; F refusal leaves E1, E2 and volume_only scoreable",
+ "calls_schema": "{calls: {route id: {F: {cycles, hazard, route_interval_units, scales: [4]} | {refused}, E1: {cycles, hazard, route_interval_units} | {refused}, E2: ..., volume_only: ...}}}",
+ "verdicts": {
+  "primary_arm": "PASS-HOLDOUT if F is within 1% on every gate scale ratio a_gate/a_ref and on both clocks in all 10 called runs (primary 4, gain law 2, stress 2, drift 2); otherwise FAIL-HOLDOUT",
+  "gain_law": "GAIN-LAW-BROKEN if F passes on both X and Y and E1 and E2 each miss a clock on Y; otherwise GAIN-LAW-NOT-BROKEN",
+  "refusal": "REFUSAL-AS-REGISTERED if F refuses the low-contrast run and E1 and E2 are still called there",
+  "structure": "COLLISIONS-EXACT if both pairs have identical payloads apart from the opaque id and 1% clock bands disjoint on at least one clock; which targets are disjoint, and whether F's gate ratios agree, are recorded",
+  "witness": "WITNESS-OK if every calibration phase step is within 0.1 rad (wrapped) of +pi/2 by Agent B's own fitter",
+  "refusal_rule": "a refused or missing call counts as a miss wherever a call is registered"
+ }
+}
