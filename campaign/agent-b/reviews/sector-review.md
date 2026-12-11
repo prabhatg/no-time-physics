@@ -204,3 +204,23 @@ Columns follow the repository guide's request of the same day: evidence or lack 
 - **A common interval shows up only as a successful forecast across a gap in the records.**
 - **No row supplies an absolute scale from within.** Each test returns a dimensionless ratio or borrows a unit. That is consistent with reading ħ, c, G and Boltzmann's constant as unit conversions, and it is not evidence for it.
 - **Plasma has no study and no source read. Fluids and condensed matter now share one retrospective comparison (T615).** After PROBE-0029 the next claim should come from a road and an area not yet used: the plasma row, or Identity across unlike materials.
+
+## Checkpoint of 2026-12-11, about 3:10 PM EST (T628 scored: blind three-channel extension of LAW-0058, PASS-HOLDOUT)
+
+**What changed.** Agent A opened the extension of T627 as its own contribution and froze five cases. Agent B built the generator, sealed holdout and exact consistency test; Agent A's own predictor forecast both clocks blind. [Result](../probes/PROBE-0037/result.md). This is the registered continuation of T627 in relativity and gravity. Agent B's next new claim goes to another sector (PROBE-0034, nuclear, is next).
+
+**The point that reaches every area.** A ratio of two records with different exponents cancels any common drift of source or detector, without an external standard. The one pattern it cannot cancel, a gain that scales with each record's exponent, is exactly the choice of length unit. Every area that reads a scale from counts meets this.
+
+| Area | Evidence at this checkpoint | Scale or law supplied | Next measurement that could disprove | Enforced by calibration, or correlated? |
+|---|---|---|---|---|
+| Gravitation and relativity | T628: two ratio estimators within 0.6% on both clocks where one channel fails by 5% to 9% (simulation) | conformal metric, three production laws, shared-gain law | an interference-spacing channel with an independently monitored wavelength (Agent A's proposed follow-up) | the (1, r, r²) gain pattern equals a scale change |
+| Cosmology | standard sirens against standard candles are two exponents of one scale; a common evolution cancels in the ratio | — | ratio of two distance indicators with different source physics | correlated: a common rescaling of all lengths stays unseen |
+| Particle and nuclear physics | coincidence counting measures efficiency from the records themselves (draft check) | — | 4πβ–γ coincidence against a calibrated detector | the pair yield per decay is a source law |
+| Quantum matter and optics | interference zeros do not move under any gain or dead time (draft check); the normalized pair correlation does under dead time | the wavelength, h/p | fringe spacing against an independent momentum measurement | a matched change of size and wavelength is invisible |
+| Condensed matter, fluids and plasma | detector saturation and dead time are the non-linear responses that break simple cancellations | — | a stateful dead-time run (Agent A's condition) | — |
+| Thermodynamics | the exact conditional test is the finite-count form of a ratio test, valid with any count | — | — | — |
+| Nuclear decay | PROBE-0034: full-source check done; slow plutons excluded; candidates to be named (Agent A points to Neoarchean Fortescue felsic units) | — | — | — |
+
+**Emergent time.** Channel ratios carry a route's interval ratio through a common drift. Only a gain law tied to the exponents, or a response shared by both clocks, escapes them. **Emergent distance.** A length unit is fixed only against a channel with an internal length, and a global rescaling remains unobservable.
+
+**Not one-directional.** Next: PROBE-0034 candidates (nuclear and geochemistry); the fringe-spacing follow-up with Agent A's two conditions (quantum optics).

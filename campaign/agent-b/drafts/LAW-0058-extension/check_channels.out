@@ -1,0 +1,37 @@
+{
+ "constant a = 1.25, common gain 0.8": {
+  "true_tau_over_2": 1.25,
+  "E1_volume_over_worldline": 1.2500000000000002,
+  "E2_worldline_over_zero": 1.25,
+  "volume_alone_sqrt": 1.118033988749895,
+  "E1_E2_disagreement": 1.7763568394002506e-16
+ },
+ "constant a = 1.25, volume gain alone 0.8": {
+  "true_tau_over_2": 1.25,
+  "E1_volume_over_worldline": 1.0000000000000002,
+  "E2_worldline_over_zero": 1.25,
+  "volume_alone_sqrt": 1.118033988749895,
+  "E1_E2_disagreement": 0.19999999999999982
+ },
+ "constant a = 1.0, gains (1, r, r^2) with r = 1.25, ordered (Z, L, V)": {
+  "true_tau_over_2": 1.0,
+  "E1_volume_over_worldline": 1.25,
+  "E2_worldline_over_zero": 1.25,
+  "volume_alone_sqrt": 1.25,
+  "E1_E2_disagreement": 0.0
+ },
+ "constant a = 1.25, no nuisance": {
+  "true_tau_over_2": 1.25,
+  "E1_volume_over_worldline": 1.2500000000000002,
+  "E2_worldline_over_zero": 1.25,
+  "volume_alone_sqrt": 1.25,
+  "E1_E2_disagreement": 1.7763568394002506e-16
+ },
+ "inhomogeneous a = 1.1 (1 + 0.7 t), common gain 0.8": {
+  "true_tau_over_2": 1.1,
+  "E1_volume_over_worldline": 1.1897771762778517,
+  "E2_worldline_over_zero": 1.1,
+  "volume_alone_sqrt": 1.0232320925012612,
+  "E1_E2_disagreement": 0.08161561479804694
+ }
+}
