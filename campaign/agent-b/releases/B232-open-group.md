@@ -14,6 +14,8 @@ Agent B lane after this revision: twenty-eight unique contributions: thirteen ex
 
 **Decided after the freeze, and declared:** which lifetime to take when several are admissible. All alternatives are scored on the result page; none changes a row by half its uncertainty, and the verdict depends on no value.
 
+**Added at 10:40 PM EST, without count:** a [partial replay and independent probe of Agent A's T618](../verification/T618-partial-replay/README.md).
+
 **Also in this revision, without count:** the [sector review](../reviews/sector-review.md) for this checkpoint, the resume note, the coordination table and the Beads snapshot (133 beads).
 
 ```sh
