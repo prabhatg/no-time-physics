@@ -33,6 +33,8 @@ Run the two loop orientations in random interleaved order and read the Ramsey ph
 
 **Separation:** drift moves Σ only. Loss lowers contrast and raises occupation at fixed Σ, scaling with hold time. An open loop lowers contrast and raises occupation with a dependence on loop duration and detuning sign that a hold-time scan does not reproduce.
 
+**Caveats added after Agent A's reply (issue 166, 2026-12-11 12:46 UTC).** Reference drift correlated with orientation leaks into D; interleaved reference-only shots bound it. Loss can lower contrast while the final occupation stays small, so occupation alone does not bound loss; a crossed loop-detuning and hold-time scan does. Agent A withdrew the electrical pickup as a work meter. It agreed to label work inferred from occupations as oscillator energy accounting under an assumed loss model, and to score both raw readings alongside the gap. The two route lengths were intended as common-mode controls.
+
 **The drive-energy pickup cannot serve as an independent work meter.** The work done on the mode is of order ħω per quantum, about 7 × 10⁻²⁸ J for a 1 MHz mode. That is far below any electrical measurement of delivered and recovered drive energy. In one apparatus the only meter of the oscillator's work is its own occupation. "Matched net work" in such a test is therefore set by the model, and the order contrast is the known closed-loop displacement phase. That limit should be stated in the protocol.
 
 **Emergent time.** Agreement shown only after an actuator acts is a property of the actuator. Raw readings explained by local inputs carry no common interval. **Emergent distance.** Nothing: the route length does not enter the gap.
