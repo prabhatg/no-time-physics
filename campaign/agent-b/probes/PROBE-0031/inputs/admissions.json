@@ -1,0 +1,17 @@
+{
+ "what": "Stage 1 of PROBE-0031: what each number is a measurement of, and the role of each state, decided from method. PARTIAL: extended state by state and committed before the values of that state are transcribed. Frozen design: 5b3bd8cc.",
+ "status_utc": "2026-12-11T03:13Z",
+ "states": {
+  "A1": {
+   "state": "sodium 3p 2P3/2",
+   "role": "primary",
+   "width": {"work": "Oates, Vogel and Hall, Phys. Rev. Lett. 76, 2866 (1996)", "is": "the natural width of the transition measured by precision spectroscopy on an optically prepared sample of ultracold two-level atoms; a frequency-domain line shape", "printed_as": "the abstract prints the result as an equivalent lifetime; the width is recovered by inverting the authors' own conversion, with the same fractional uncertainty. The paper's own width in hertz replaces it if the text is reached", "broadening": "the abstract states an accuracy for the natural width; the budget of removed contributions was not read (paper not reached)", "source_read": "abstract, as printed in a search result"},
+   "lifetime": {"work": "Volz, Majerus, Liebel, Schmitt and Schmoranzer, Phys. Rev. Lett. 76, 2862 (1996)", "is": "a population decay measured by beam-gas-laser spectroscopy on a fast beam: a decay length at a known beam speed", "note": "uses a ruler and a beam speed; said in the result", "source_read": "abstract, as printed in a search result"},
+   "independent": "yes: one is a line shape on cold atoms in Boulder, the other a decay curve on a fast beam in Kaiserslautern; neither fit uses the other. The width paper compares itself with the beam result afterwards",
+   "rho_wt": 0.0,
+   "shared_calibrations_unresolved": ["both refer frequencies or durations to laboratory oscillators of unknown common ancestry; a common scale would cancel in the product"],
+   "seen_before_admission": "yes: the search that located the two papers printed both numbers in their abstracts"
+  }
+ },
+ "not_yet_attempted": ["A2", "A3", "A4", "N1", "N2", "N3", "P1", "C1", "C2"]
+}
