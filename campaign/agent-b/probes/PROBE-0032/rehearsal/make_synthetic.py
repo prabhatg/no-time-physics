@@ -36,7 +36,7 @@ def world(w, rng):
             if w in (11, 15, 16) and o in ("layered intrusion", "pegmatite"): y += 0.03
             m = [dict(label="isochron %d" % j, lnR=y + rng.gauss(0, 0.004), s=0.004) for j in range(rng.choice([1, 1, 2]))]
             clo = dict(cls="C0") if w != 8 else dict(cls="C1", lo=-0.03, hi=0.03)
-            rows.append(dict(id="%s/%s" % (o, n), nuclide=n, interaction=NUC[n][0], object=o, epoch=ep, environment=env, role="primary", closure=clo, measurements=m))
+            rows.append(dict(laboratory="laboratory P" if o in ("layered intrusion", "pegmatite") else "laboratory of %s" % o, id="%s/%s" % (o, n), nuclide=n, interaction=NUC[n][0], object=o, epoch=ep, environment=env, role="primary", closure=clo, measurements=m))
     data = dict(s_ln_U=0.001, lab=lab, rows=rows)
     same = [(a["id"], b["id"]) for a in rows for b in rows if a["id"] < b["id"] and a["nuclide"] == b["nuclide"] and {a["object"], b["object"]} == {"layered intrusion", "pegmatite"}]
     if w == 15: data["pair_correlation"] = {"%s|%s" % p: dict(lo=0.9, hi=1.0) for p in same}

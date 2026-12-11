@@ -76,6 +76,7 @@
     "epoch": "old",
     "id": "chondrites/Rb",
     "interaction": "beta/alpha",
+    "laboratory": "laboratory of chondrites",
     "measurements": [
      {
       "label": "isochron 0",
@@ -95,6 +96,7 @@
     "epoch": "old",
     "id": "chondrites/Lu",
     "interaction": "beta/alpha",
+    "laboratory": "laboratory of chondrites",
     "measurements": [
      {
       "label": "isochron 0",
@@ -114,6 +116,7 @@
     "epoch": "old",
     "id": "chondrites/Re",
     "interaction": "beta/alpha",
+    "laboratory": "laboratory of chondrites",
     "measurements": [
      {
       "label": "isochron 0",
@@ -133,6 +136,7 @@
     "epoch": "old",
     "id": "chondrites/Sm",
     "interaction": "alpha/alpha",
+    "laboratory": "laboratory of chondrites",
     "measurements": [
      {
       "label": "isochron 0",
@@ -157,6 +161,7 @@
     "epoch": "old",
     "id": "angrite/Lu",
     "interaction": "beta/alpha",
+    "laboratory": "laboratory of angrite",
     "measurements": [
      {
       "label": "isochron 0",
@@ -176,6 +181,7 @@
     "epoch": "old",
     "id": "angrite/Sm",
     "interaction": "alpha/alpha",
+    "laboratory": "laboratory of angrite",
     "measurements": [
      {
       "label": "isochron 0",
@@ -200,6 +206,7 @@
     "epoch": "old",
     "id": "angrite/Rb",
     "interaction": "beta/alpha",
+    "laboratory": "laboratory of angrite",
     "measurements": [
      {
       "label": "isochron 0",
@@ -219,6 +226,7 @@
     "epoch": "old",
     "id": "eucrite/Lu",
     "interaction": "beta/alpha",
+    "laboratory": "laboratory of eucrite",
     "measurements": [
      {
       "label": "isochron 0",
@@ -238,6 +246,7 @@
     "epoch": "old",
     "id": "eucrite/Sm",
     "interaction": "alpha/alpha",
+    "laboratory": "laboratory of eucrite",
     "measurements": [
      {
       "label": "isochron 0",
@@ -257,6 +266,7 @@
     "epoch": "old",
     "id": "iron group/Re",
     "interaction": "beta/alpha",
+    "laboratory": "laboratory of iron group",
     "measurements": [
      {
       "label": "isochron 0",
@@ -276,6 +286,7 @@
     "epoch": "middle",
     "id": "layered intrusion/Rb",
     "interaction": "beta/alpha",
+    "laboratory": "laboratory P",
     "measurements": [
      {
       "label": "isochron 0",
@@ -295,6 +306,7 @@
     "epoch": "middle",
     "id": "layered intrusion/Lu",
     "interaction": "beta/alpha",
+    "laboratory": "laboratory P",
     "measurements": [
      {
       "label": "isochron 0",
@@ -314,6 +326,7 @@
     "epoch": "middle",
     "id": "layered intrusion/Sm",
     "interaction": "alpha/alpha",
+    "laboratory": "laboratory P",
     "measurements": [
      {
       "label": "isochron 0",
@@ -338,6 +351,7 @@
     "epoch": "middle",
     "id": "layered intrusion/K",
     "interaction": "capture/alpha",
+    "laboratory": "laboratory P",
     "measurements": [
      {
       "label": "isochron 0",
@@ -357,6 +371,7 @@
     "epoch": "middle",
     "id": "layered intrusion/Re",
     "interaction": "beta/alpha",
+    "laboratory": "laboratory P",
     "measurements": [
      {
       "label": "isochron 0",
@@ -376,6 +391,7 @@
     "epoch": "middle",
     "id": "pegmatite/Rb",
     "interaction": "beta/alpha",
+    "laboratory": "laboratory P",
     "measurements": [
      {
       "label": "isochron 0",
@@ -395,6 +411,7 @@
     "epoch": "middle",
     "id": "pegmatite/Lu",
     "interaction": "beta/alpha",
+    "laboratory": "laboratory P",
     "measurements": [
      {
       "label": "isochron 0",
@@ -419,6 +436,7 @@
     "epoch": "young",
     "id": "porphyry/Re",
     "interaction": "beta/alpha",
+    "laboratory": "laboratory of porphyry",
     "measurements": [
      {
       "label": "isochron 0",
@@ -438,6 +456,7 @@
     "epoch": "young",
     "id": "porphyry/K",
     "interaction": "capture/alpha",
+    "laboratory": "laboratory of porphyry",
     "measurements": [
      {
       "label": "isochron 0",
@@ -457,6 +476,7 @@
     "epoch": "young",
     "id": "tuff/K",
     "interaction": "capture/alpha",
+    "laboratory": "laboratory of tuff",
     "measurements": [
      {
       "label": "isochron 0",
@@ -476,6 +496,7 @@
     "epoch": "young",
     "id": "tuff/Rb",
     "interaction": "beta/alpha",
+    "laboratory": "laboratory of tuff",
     "measurements": [
      {
       "label": "isochron 0",
@@ -544,6 +565,10 @@
    {
     "a": "chondrites/Rb",
     "b": "angrite/Rb",
+    "laboratories": [
+     "laboratory of chondrites",
+     "laboratory of angrite"
+    ],
     "nuclide": "Rb",
     "spans_environments": false,
     "spans_epochs": false,
@@ -556,6 +581,10 @@
    {
     "a": "chondrites/Rb",
     "b": "layered intrusion/Rb",
+    "laboratories": [
+     "laboratory of chondrites",
+     "laboratory P"
+    ],
     "nuclide": "Rb",
     "spans_environments": true,
     "spans_epochs": true,
@@ -568,6 +597,10 @@
    {
     "a": "chondrites/Rb",
     "b": "pegmatite/Rb",
+    "laboratories": [
+     "laboratory of chondrites",
+     "laboratory P"
+    ],
     "nuclide": "Rb",
     "spans_environments": true,
     "spans_epochs": true,
@@ -580,6 +613,10 @@
    {
     "a": "chondrites/Rb",
     "b": "tuff/Rb",
+    "laboratories": [
+     "laboratory of chondrites",
+     "laboratory of tuff"
+    ],
     "nuclide": "Rb",
     "spans_environments": true,
     "spans_epochs": true,
@@ -592,6 +629,10 @@
    {
     "a": "chondrites/Lu",
     "b": "angrite/Lu",
+    "laboratories": [
+     "laboratory of chondrites",
+     "laboratory of angrite"
+    ],
     "nuclide": "Lu",
     "spans_environments": false,
     "spans_epochs": false,
@@ -604,6 +645,10 @@
    {
     "a": "chondrites/Lu",
     "b": "eucrite/Lu",
+    "laboratories": [
+     "laboratory of chondrites",
+     "laboratory of eucrite"
+    ],
     "nuclide": "Lu",
     "spans_environments": false,
     "spans_epochs": false,
@@ -616,6 +661,10 @@
    {
     "a": "chondrites/Lu",
     "b": "layered intrusion/Lu",
+    "laboratories": [
+     "laboratory of chondrites",
+     "laboratory P"
+    ],
     "nuclide": "Lu",
     "spans_environments": true,
     "spans_epochs": true,
@@ -628,6 +677,10 @@
    {
     "a": "chondrites/Lu",
     "b": "pegmatite/Lu",
+    "laboratories": [
+     "laboratory of chondrites",
+     "laboratory P"
+    ],
     "nuclide": "Lu",
     "spans_environments": true,
     "spans_epochs": true,
@@ -640,6 +693,10 @@
    {
     "a": "chondrites/Re",
     "b": "iron group/Re",
+    "laboratories": [
+     "laboratory of chondrites",
+     "laboratory of iron group"
+    ],
     "nuclide": "Re",
     "spans_environments": false,
     "spans_epochs": false,
@@ -652,6 +709,10 @@
    {
     "a": "chondrites/Re",
     "b": "layered intrusion/Re",
+    "laboratories": [
+     "laboratory of chondrites",
+     "laboratory P"
+    ],
     "nuclide": "Re",
     "spans_environments": true,
     "spans_epochs": true,
@@ -664,6 +725,10 @@
    {
     "a": "chondrites/Re",
     "b": "porphyry/Re",
+    "laboratories": [
+     "laboratory of chondrites",
+     "laboratory of porphyry"
+    ],
     "nuclide": "Re",
     "spans_environments": true,
     "spans_epochs": true,
@@ -676,6 +741,10 @@
    {
     "a": "chondrites/Sm",
     "b": "angrite/Sm",
+    "laboratories": [
+     "laboratory of chondrites",
+     "laboratory of angrite"
+    ],
     "nuclide": "Sm",
     "spans_environments": false,
     "spans_epochs": false,
@@ -688,6 +757,10 @@
    {
     "a": "chondrites/Sm",
     "b": "eucrite/Sm",
+    "laboratories": [
+     "laboratory of chondrites",
+     "laboratory of eucrite"
+    ],
     "nuclide": "Sm",
     "spans_environments": false,
     "spans_epochs": false,
@@ -700,6 +773,10 @@
    {
     "a": "chondrites/Sm",
     "b": "layered intrusion/Sm",
+    "laboratories": [
+     "laboratory of chondrites",
+     "laboratory P"
+    ],
     "nuclide": "Sm",
     "spans_environments": true,
     "spans_epochs": true,
@@ -712,6 +789,10 @@
    {
     "a": "angrite/Lu",
     "b": "eucrite/Lu",
+    "laboratories": [
+     "laboratory of angrite",
+     "laboratory of eucrite"
+    ],
     "nuclide": "Lu",
     "spans_environments": false,
     "spans_epochs": false,
@@ -724,6 +805,10 @@
    {
     "a": "angrite/Lu",
     "b": "layered intrusion/Lu",
+    "laboratories": [
+     "laboratory of angrite",
+     "laboratory P"
+    ],
     "nuclide": "Lu",
     "spans_environments": true,
     "spans_epochs": true,
@@ -736,6 +821,10 @@
    {
     "a": "angrite/Lu",
     "b": "pegmatite/Lu",
+    "laboratories": [
+     "laboratory of angrite",
+     "laboratory P"
+    ],
     "nuclide": "Lu",
     "spans_environments": true,
     "spans_epochs": true,
@@ -748,6 +837,10 @@
    {
     "a": "angrite/Sm",
     "b": "eucrite/Sm",
+    "laboratories": [
+     "laboratory of angrite",
+     "laboratory of eucrite"
+    ],
     "nuclide": "Sm",
     "spans_environments": false,
     "spans_epochs": false,
@@ -760,6 +853,10 @@
    {
     "a": "angrite/Sm",
     "b": "layered intrusion/Sm",
+    "laboratories": [
+     "laboratory of angrite",
+     "laboratory P"
+    ],
     "nuclide": "Sm",
     "spans_environments": true,
     "spans_epochs": true,
@@ -772,6 +869,10 @@
    {
     "a": "angrite/Rb",
     "b": "layered intrusion/Rb",
+    "laboratories": [
+     "laboratory of angrite",
+     "laboratory P"
+    ],
     "nuclide": "Rb",
     "spans_environments": true,
     "spans_epochs": true,
@@ -784,6 +885,10 @@
    {
     "a": "angrite/Rb",
     "b": "pegmatite/Rb",
+    "laboratories": [
+     "laboratory of angrite",
+     "laboratory P"
+    ],
     "nuclide": "Rb",
     "spans_environments": true,
     "spans_epochs": true,
@@ -796,6 +901,10 @@
    {
     "a": "angrite/Rb",
     "b": "tuff/Rb",
+    "laboratories": [
+     "laboratory of angrite",
+     "laboratory of tuff"
+    ],
     "nuclide": "Rb",
     "spans_environments": true,
     "spans_epochs": true,
@@ -808,6 +917,10 @@
    {
     "a": "eucrite/Lu",
     "b": "layered intrusion/Lu",
+    "laboratories": [
+     "laboratory of eucrite",
+     "laboratory P"
+    ],
     "nuclide": "Lu",
     "spans_environments": true,
     "spans_epochs": true,
@@ -820,6 +933,10 @@
    {
     "a": "eucrite/Lu",
     "b": "pegmatite/Lu",
+    "laboratories": [
+     "laboratory of eucrite",
+     "laboratory P"
+    ],
     "nuclide": "Lu",
     "spans_environments": true,
     "spans_epochs": true,
@@ -832,6 +949,10 @@
    {
     "a": "eucrite/Sm",
     "b": "layered intrusion/Sm",
+    "laboratories": [
+     "laboratory of eucrite",
+     "laboratory P"
+    ],
     "nuclide": "Sm",
     "spans_environments": true,
     "spans_epochs": true,
@@ -844,6 +965,10 @@
    {
     "a": "iron group/Re",
     "b": "layered intrusion/Re",
+    "laboratories": [
+     "laboratory of iron group",
+     "laboratory P"
+    ],
     "nuclide": "Re",
     "spans_environments": true,
     "spans_epochs": true,
@@ -856,6 +981,10 @@
    {
     "a": "iron group/Re",
     "b": "porphyry/Re",
+    "laboratories": [
+     "laboratory of iron group",
+     "laboratory of porphyry"
+    ],
     "nuclide": "Re",
     "spans_environments": true,
     "spans_epochs": true,
@@ -868,6 +997,10 @@
    {
     "a": "layered intrusion/Rb",
     "b": "pegmatite/Rb",
+    "laboratories": [
+     "laboratory P",
+     "laboratory P"
+    ],
     "nuclide": "Rb",
     "spans_environments": false,
     "spans_epochs": false,
@@ -880,6 +1013,10 @@
    {
     "a": "layered intrusion/Rb",
     "b": "tuff/Rb",
+    "laboratories": [
+     "laboratory P",
+     "laboratory of tuff"
+    ],
     "nuclide": "Rb",
     "spans_environments": false,
     "spans_epochs": true,
@@ -892,6 +1029,10 @@
    {
     "a": "layered intrusion/Lu",
     "b": "pegmatite/Lu",
+    "laboratories": [
+     "laboratory P",
+     "laboratory P"
+    ],
     "nuclide": "Lu",
     "spans_environments": false,
     "spans_epochs": false,
@@ -904,6 +1045,10 @@
    {
     "a": "layered intrusion/K",
     "b": "porphyry/K",
+    "laboratories": [
+     "laboratory P",
+     "laboratory of porphyry"
+    ],
     "nuclide": "K",
     "spans_environments": false,
     "spans_epochs": true,
@@ -916,6 +1061,10 @@
    {
     "a": "layered intrusion/K",
     "b": "tuff/K",
+    "laboratories": [
+     "laboratory P",
+     "laboratory of tuff"
+    ],
     "nuclide": "K",
     "spans_environments": false,
     "spans_epochs": true,
@@ -928,6 +1077,10 @@
    {
     "a": "layered intrusion/Re",
     "b": "porphyry/Re",
+    "laboratories": [
+     "laboratory P",
+     "laboratory of porphyry"
+    ],
     "nuclide": "Re",
     "spans_environments": false,
     "spans_epochs": true,
@@ -940,6 +1093,10 @@
    {
     "a": "pegmatite/Rb",
     "b": "tuff/Rb",
+    "laboratories": [
+     "laboratory P",
+     "laboratory of tuff"
+    ],
     "nuclide": "Rb",
     "spans_environments": false,
     "spans_epochs": true,
@@ -952,6 +1109,10 @@
    {
     "a": "porphyry/K",
     "b": "tuff/K",
+    "laboratories": [
+     "laboratory of porphyry",
+     "laboratory of tuff"
+    ],
     "nuclide": "K",
     "spans_environments": false,
     "spans_epochs": false,

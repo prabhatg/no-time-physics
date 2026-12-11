@@ -61,6 +61,7 @@
     "epoch": "old",
     "id": "chondrites/Rb",
     "interaction": "beta/alpha",
+    "laboratory": "laboratory of chondrites",
     "measurements": [
      {
       "label": "isochron 0",
@@ -80,6 +81,7 @@
     "epoch": "old",
     "id": "chondrites/Lu",
     "interaction": "beta/alpha",
+    "laboratory": "laboratory of chondrites",
     "measurements": [
      {
       "label": "isochron 0",
@@ -99,6 +101,7 @@
     "epoch": "old",
     "id": "chondrites/Re",
     "interaction": "beta/alpha",
+    "laboratory": "laboratory of chondrites",
     "measurements": [
      {
       "label": "isochron 0",
@@ -118,6 +121,7 @@
     "epoch": "old",
     "id": "chondrites/Sm",
     "interaction": "alpha/alpha",
+    "laboratory": "laboratory of chondrites",
     "measurements": [
      {
       "label": "isochron 0",
@@ -137,6 +141,7 @@
     "epoch": "old",
     "id": "angrite/Lu",
     "interaction": "beta/alpha",
+    "laboratory": "laboratory of angrite",
     "measurements": [
      {
       "label": "isochron 0",
@@ -156,6 +161,7 @@
     "epoch": "old",
     "id": "angrite/Sm",
     "interaction": "alpha/alpha",
+    "laboratory": "laboratory of angrite",
     "measurements": [
      {
       "label": "isochron 0",
@@ -180,6 +186,7 @@
     "epoch": "old",
     "id": "angrite/Rb",
     "interaction": "beta/alpha",
+    "laboratory": "laboratory of angrite",
     "measurements": [
      {
       "label": "isochron 0",
@@ -199,6 +206,7 @@
     "epoch": "old",
     "id": "eucrite/Lu",
     "interaction": "beta/alpha",
+    "laboratory": "laboratory of eucrite",
     "measurements": [
      {
       "label": "isochron 0",
@@ -223,6 +231,7 @@
     "epoch": "old",
     "id": "eucrite/Sm",
     "interaction": "alpha/alpha",
+    "laboratory": "laboratory of eucrite",
     "measurements": [
      {
       "label": "isochron 0",
@@ -270,6 +279,10 @@
    {
     "a": "chondrites/Rb",
     "b": "angrite/Rb",
+    "laboratories": [
+     "laboratory of chondrites",
+     "laboratory of angrite"
+    ],
     "nuclide": "Rb",
     "spans_environments": false,
     "spans_epochs": false,
@@ -282,6 +295,10 @@
    {
     "a": "chondrites/Lu",
     "b": "angrite/Lu",
+    "laboratories": [
+     "laboratory of chondrites",
+     "laboratory of angrite"
+    ],
     "nuclide": "Lu",
     "spans_environments": false,
     "spans_epochs": false,
@@ -294,6 +311,10 @@
    {
     "a": "chondrites/Lu",
     "b": "eucrite/Lu",
+    "laboratories": [
+     "laboratory of chondrites",
+     "laboratory of eucrite"
+    ],
     "nuclide": "Lu",
     "spans_environments": false,
     "spans_epochs": false,
@@ -306,6 +327,10 @@
    {
     "a": "chondrites/Sm",
     "b": "angrite/Sm",
+    "laboratories": [
+     "laboratory of chondrites",
+     "laboratory of angrite"
+    ],
     "nuclide": "Sm",
     "spans_environments": false,
     "spans_epochs": false,
@@ -318,6 +343,10 @@
    {
     "a": "chondrites/Sm",
     "b": "eucrite/Sm",
+    "laboratories": [
+     "laboratory of chondrites",
+     "laboratory of eucrite"
+    ],
     "nuclide": "Sm",
     "spans_environments": false,
     "spans_epochs": false,
@@ -330,6 +359,10 @@
    {
     "a": "angrite/Lu",
     "b": "eucrite/Lu",
+    "laboratories": [
+     "laboratory of angrite",
+     "laboratory of eucrite"
+    ],
     "nuclide": "Lu",
     "spans_environments": false,
     "spans_epochs": false,
@@ -342,6 +375,10 @@
    {
     "a": "angrite/Sm",
     "b": "eucrite/Sm",
+    "laboratories": [
+     "laboratory of angrite",
+     "laboratory of eucrite"
+    ],
     "nuclide": "Sm",
     "spans_environments": false,
     "spans_epochs": false,

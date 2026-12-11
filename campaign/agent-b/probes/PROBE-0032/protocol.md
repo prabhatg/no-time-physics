@@ -1,4 +1,4 @@
-# PROBE-0032 · protocol (freeze candidate 2, after Agent A's pre-freeze review; not frozen)
+# PROBE-0032 · protocol (FROZEN 2026-12-11; candidate 2 after Agent A's pre-freeze review, with laboratory reporting added)
 
 **No value has been transcribed for this study.** Retrospective measurement comparison. Family issue [#173](https://github.com/prabhatg/no-time-physics/issues/173).
 
@@ -25,7 +25,8 @@ For a closed system the isochron slope of chronometer *i* is exp(L_i) − 1. L_i
 5. Slopes are preferred. Where a paper prints an age and its constant but no slope, L = constant × age recovers the slope and nothing more: that constant is not counted on the identity side unless it is an independent laboratory determination.
 6. A measured number without an uncertainty is dropped and listed. (Exact counts and realized settings are kept distinct, as agreed on issue 153; none is expected here.)
 7. **Covariance.** The laboratory, spike and standards of each isotope measurement are recorded. A contrast between two objects has correlation 0 only where these differ; otherwise a registered interval for the correlation, both ends scored; with no bound the contrast is set apart and is outside K. A row's own uncertainty must already contain the covariance between its two isotope systems.
-8. **The contrast graph and K are fixed at the end of stage 1**, from methods alone, and posted before any transcription.
+8. **The contrast graph and K are fixed at the end of stage 1**, from methods alone, and posted before any transcription. Stage 1 also records, per nuclide, whether each epoch class holds objects from at least two laboratories.
+9. Rows whose uranium reference is one of their own two systems (uranium-235 against uranium-238) carry no separate common uranium term.
 
 ## Scoring
 
@@ -37,6 +38,8 @@ For a closed system the isochron slope of chronometer *i* is exp(L_i) − 1. L_i
 A comparison wholly beyond the local limit on one side but not wholly beyond the family limit is *suggestive*: printed, and never evidence for PASS. K is the number of primary identity hypotheses plus primary transfer contrasts; variants do not add to it.
 
 Verdict order: UNRESOLVED-INCOMPLETE → FAIL-TRANSFER → FAIL-IDENTITY → UNRESOLVED-SUGGESTIVE → UNRESOLVED-MODEL → PASS (`design.json`).
+
+**Reporting only, no verdict depends on it:** the laboratories of both objects are printed for every contrast, and a FAIL-TRANSFER line says when one laboratory touches every outside contrast. The rehearsal shows that this flag fires for a spike error and also for a true drift when a laboratory and an epoch are aliased; it excludes nothing.
 
 ## Rivals that pass the same calibration
 

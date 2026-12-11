@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """PROBE-0032 · scorer (freeze candidate 2).  Usage: python3 score.py design.json readings.json score.json
 readings: {"s_ln_U": x, "lab": {nuclide: [{"label", "ln_rho", "s"}]},
-           "rows": [{"id", "nuclide", "interaction", "object", "epoch", "environment", "role",
+           "rows": [{"id", "nuclide", "interaction", "object", "epoch", "environment", "role", "laboratory" (label, reporting only),
+                     "no_common_uranium_term": true for rows whose reference is one of their own two systems,
                      "closure": {"cls": "C0"} | {"cls": "C1", "lo": a, "hi": b}   (lnR units),
                      "measurements": [{"label", "lnR", "s"}]}],
            "pairs_apart": [[row id, row id], ...], "pair_correlation": {"idA|idB": {"lo": r, "hi": r}}}   (r is clipped to +-0.99)
@@ -37,14 +38,15 @@ def score(design, data):
     for r in data["rows"]:
         out["dropped"] += ["row %s %s" % (r["id"], m["label"]) for m in r["measurements"] if m.get("s") is None or m.get("lnR") is None]
         V = variants(r); L = lab.get(r["nuclide"], [])
-        zs = [(y - l["ln_rho"]) / math.sqrt(s * s + l["s"] ** 2 + sU * sU) for y, s in V for l in L]; ys = [y - l["ln_rho"] for y, s in V for l in L]
+        su = 0.0 if r.get("no_common_uranium_term") else sU
+        zs = [(y - l["ln_rho"]) / math.sqrt(s * s + l["s"] ** 2 + su * su) for y, s in V for l in L]; ys = [y - l["ln_rho"] for y, s in V for l in L]
         out["rows"][r["id"]] = dict(nuclide=r["nuclide"], interaction=r["interaction"], object=r["object"], epoch=r["epoch"], environment=r["environment"], role=r["role"],
                                     identity=state(zs, L0, LF), n_variants=len(zs), z_range=[min(zs), max(zs)] if zs else None, f_range=[min(ys), max(ys)] if ys else None)
     for a, b in pairs:
         c = corr.get("%s|%s" % (a["id"], b["id"])) or corr.get("%s|%s" % (b["id"], a["id"])) or {"lo": 0.0, "hi": 0.0}
         zs = [(ya - yb) / math.sqrt(max(sa * sa + sb * sb - 2 * r * sa * sb, 1e-300)) for ya, sa in variants(a) for yb, sb in variants(b) for r in sorted({max(-0.99, min(0.99, c["lo"])), max(-0.99, min(0.99, c["hi"]))})]
         out["pairs"].append(dict(nuclide=a["nuclide"], a=a["id"], b=b["id"], state=state(zs, L0, LF), z_range=[min(zs), max(zs)] if zs else None,
-                                 spans_epochs=a["epoch"] != b["epoch"], spans_environments=a["environment"] != b["environment"]))
+                                 spans_epochs=a["epoch"] != b["epoch"], spans_environments=a["environment"] != b["environment"], laboratories=[a.get("laboratory"), b.get("laboratory")]))
     R = out["rows"]; scored = sorted(k for k, v in R.items() if v["role"] == "primary" and v["identity"] != "unscoreable"); P = [p for p in out["pairs"] if p["state"] != "unscoreable"]
     out["identity_rows_scoreable"] = scored; out["interaction_classes"] = sorted({R[k]["interaction"] for k in scored}); out["epoch_classes"] = sorted({R[k]["epoch"] for k in scored})
     out["cross_epoch_pairs_scoreable"] = sum(p["spans_epochs"] for p in P); out["cross_environment_pairs_scoreable"] = sum(p["spans_environments"] for p in P)
@@ -53,7 +55,10 @@ def score(design, data):
     t = out["transfer_outside"]
     if len(scored) < mn["identity_rows"] or len(out["interaction_classes"]) < mn["interaction_classes"] or len(out["epoch_classes"]) < mn["epoch_classes"] or out["cross_epoch_pairs_scoreable"] < mn["cross_epoch_pairs"]:
         v = "UNRESOLVED-INCOMPLETE: %d identity rows in %d interaction and %d epoch classes; %d cross-epoch pairs" % (len(scored), len(out["interaction_classes"]), len(out["epoch_classes"]), out["cross_epoch_pairs_scoreable"])
-    elif t: v = "FAIL-TRANSFER: %d contrasts outside (%d span epochs, %d span environments)" % (len(t), sum(p[2] for p in t), sum(p[3] for p in t))
+    elif t:
+        labs = [set(x for x in p["laboratories"] if x) for p in out["pairs"] if p["state"] == "outside"]; common = sorted(set.intersection(*labs)) if labs and all(labs) else []
+        out["laboratory_in_every_outside_contrast"] = common
+        v = "FAIL-TRANSFER: %d contrasts outside (%d span epochs, %d span environments)%s" % (len(t), sum(p[2] for p in t), sum(p[3] for p in t), "; every one touches an object measured by %s, so a calibration error of that laboratory is not excluded" % " or ".join(common) if common else "")
     elif out["identity_outside"]: v = "FAIL-IDENTITY: %d rows outside against every laboratory variant; no transfer contrast outside" % len(out["identity_outside"])
     elif out["transfer_suggestive"] or out["identity_suggestive"]: v = "UNRESOLVED-SUGGESTIVE: %d transfer contrasts and %d identity rows beyond the local limit, short of the family limit" % (len(out["transfer_suggestive"]), len(out["identity_suggestive"]))
     elif out["transfer_model-unresolved"] or out["identity_model-unresolved"]: v = "UNRESOLVED-MODEL: %d transfer contrasts and %d identity rows with variants on both sides of the local limit" % (len(out["transfer_model-unresolved"]), len(out["identity_model-unresolved"]))

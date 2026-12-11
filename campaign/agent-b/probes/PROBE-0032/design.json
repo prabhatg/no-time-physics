@@ -1,6 +1,6 @@
 {
  "study": "PROBE-0032",
- "status": "freeze candidate 2, after Agent A's pre-freeze review (issue 173, comment 7612837493); not frozen",
+ "status": "FROZEN 2026-12-11 in the scoped commit that carries this line. Candidate 2 after Agent A's pre-freeze review (issue 173, comment 7612837493), plus laboratory reporting proposed on the issue at 07:16 UTC and not objected to by 07:48 UTC. No value transcribed",
  "question": "in one object with one closure, do decay clocks driven by different interactions accumulate in the ratio of their laboratory half-lives, for objects of different ages and environments?",
  "quantities": {
   "L": "accumulated decay logarithm of a chronometer in an object: ln(1 + isochron slope); a pure number read from isotope ratios",
@@ -84,6 +84,8 @@
   "composites never split into rows",
   "closure corrections in lnR units",
   "covariance in transfer contrasts, with registered bounds",
-  "slopes preferred; a recovered slope does not reuse its constant on the identity side"
- ]
+  "slopes preferred; a recovered slope does not reuse its constant on the identity side",
+  "laboratory reporting for outside contrasts (reporting only); no common uranium term for rows whose reference is one of their own two systems"
+ ],
+ "reporting_only": "laboratories of both objects are printed for every contrast; a FAIL-TRANSFER line says when one laboratory touches every outside contrast. No verdict depends on it"
 }
