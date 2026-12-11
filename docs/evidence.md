@@ -1,4 +1,20 @@
-# Evidence through T614 and G654 · B231 two of five
+# Evidence through T617 and G654 · B231 complete
+
+**Strongest transfer.** Signed winding and a measured inventory change predicted product counts on all 4,606 uncalibrated clean paths. The reactions use a shared carrier. **Counterexample.** The same winding, remaining stock and heat can accompany zero through six visible products. **Independent length.** At 97 marks, the interacting strip still permits zero through five. It measures contiguous groups. The model supplies the ruler and rest lengths. [Derivation, assumptions and next falsifier](theory-after-B231.md)
+
+| B231 study | Result and limitation |
+|---|---|
+| [T613 · LAW-0051](../experiments/T613/result.md) | Separate heat channels predict winding within three ticks in 150 eligible cases. Reversal hides ten. |
+| [T614 · LAW-0052](../experiments/T614/result.md) | A third clock detects a half turn until the same coupling moves the reference too. |
+| [T615 · PROBE-0028](../experiments/T615/result.md) | [Corrected](../campaign/agent-b/corrections/PROBE-0028-ring-rule/README.md) retrospective comparison passes on 6/11, κ=1.004 ± 0.008. The original eight-reading fit used a post-freeze rule for both rings. |
+| [T616 · LAW-0053](../experiments/T616/result.md) | All three meters passed 480/480 available work-coupled cases, missed all 96 nonzero phase biases at fixed work and abstained on 600 missing donor readings. |
+| [T617 · LAW-0054](../experiments/T617/result.md) | The carrier correction composes across 903,397 cuts. A single-site length calibration fails on 10,303 interacting histories. |
+
+[Manifest](../campaign/releases/B231.csv) · [Collection](../campaign/releases/B231.zip) · [Checksum](../campaign/releases/B231.sha256) · [Restorable tasks](../campaign/agent-a/checkpoints/LAW-0054/README.md) · [Previous index](evidence_B231-T614.md)
+
+B218–B231 contain 70 unique studies plus two separate proposals. [Agent A](../campaign/agent-a/releases/portfolio.csv) has 45 of 1,000 (35 simulations, nine retrospective comparisons and one proposal). Agent B has 27 (13, 13 and [one proposal](../campaign/agent-b/releases/proposals.csv)). Nine A pilots, duplicate PROBE-0006, corrections and reviews add no counts. Agent B replay of T616 and T617 remains pending. Next group B232 requires fresh allocation.
+
+## Earlier record through T614 and G654 · B231 two of five
 
 **Best transfer.** Two local rules synchronize clocks A and B with identical relative motion at every contact. With a measured correction of 2,400 marks, sharing the correction predicts a 1,200-mark shift against an isolated C. Adjusting B alone predicts zero. [T614](../experiments/T614/result.md) reproduces both forecasts. The packet opportunities and the phase response are supplied. Agreement does not establish a common interval.
 
