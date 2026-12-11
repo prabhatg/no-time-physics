@@ -1,0 +1,397 @@
+{
+ "15ef1cedb0c974c23a05": {
+  "clock_factor": 1.0,
+  "cls": "adversary",
+  "cycles": 6015.458678119785,
+  "density_factors": null,
+  "label": "drift-X",
+  "pair": "source_drift",
+  "signs": [
+   1,
+   -1,
+   -1,
+   -1
+  ],
+  "survivors": 800883,
+  "taus": [
+   2.0,
+   2.093636968586759,
+   2.1385719176731275,
+   2.0
+  ],
+  "true_cycles": 6015.4488314601695,
+  "true_hazard": 0.6269381364635762,
+  "volumes": [
+   2.0,
+   2.191657878116576,
+   2.286744923530058,
+   2.0
+  ],
+  "world": "X"
+ },
+ "1d4fe8bc78e337c0cb47": {
+  "clock_factor": 1.0,
+  "cls": "pooling",
+  "cycles": 5560.512667514149,
+  "density_factors": null,
+  "label": "pool-heterogeneous",
+  "pair": "pooling",
+  "signs": [
+   1,
+   -1,
+   1,
+   -1
+  ],
+  "survivors": 854803,
+  "taus": [
+   1.6062286000661603,
+   1.8791316949550445,
+   1.6100399753388486,
+   2.369871739835715
+  ],
+  "true_cycles": 5560.226450419861,
+  "true_hazard": 0.5622190541983005,
+  "volumes": [
+   1.2899851578352484,
+   1.7655679634923094,
+   1.2961143610945607,
+   2.808146031635981
+  ],
+  "world": "pool-heterogeneous"
+ },
+ "25cbded131724a4aab93": {
+  "clock_factor": 1.0,
+  "cls": "adversary",
+  "cycles": 6015.647846923371,
+  "density_factors": null,
+  "label": "shape-X",
+  "pair": "fixed_density_shape",
+  "signs": [
+   1,
+   -1,
+   -1,
+   -1
+  ],
+  "survivors": 802482,
+  "taus": [
+   2.0,
+   2.093636968586759,
+   2.1385719176731275,
+   2.0
+  ],
+  "true_cycles": 6015.4488314601695,
+  "true_hazard": 0.6269381364635762,
+  "volumes": [
+   2.0,
+   2.191657878116576,
+   2.286744923530058,
+   2.0
+  ],
+  "world": "X"
+ },
+ "34a87238b33c37cbb34a": {
+  "clock_factor": 1.0,
+  "cls": "pooling",
+  "cycles": 5675.705111460242,
+  "density_factors": null,
+  "label": "pool-homogeneous",
+  "pair": "pooling",
+  "signs": [
+   1,
+   -1,
+   1,
+   -1
+  ],
+  "survivors": 850841,
+  "taus": [
+   1.8920641524612873,
+   1.8920641524612873,
+   1.8920641524612873,
+   1.8920641524612873
+  ],
+  "true_cycles": 5676.192457383862,
+  "true_hazard": 0.5676192457383862,
+  "volumes": [
+   1.789953378514524,
+   1.789953378514524,
+   1.789953378514524,
+   1.789953378514524
+  ],
+  "world": "pool-homogeneous"
+ },
+ "35079b7f16a7a6846fd8": {
+  "clock_factor": 1.074589413844903,
+  "cls": "adversary",
+  "cycles": 6463.470323370386,
+  "density_factors": null,
+  "label": "shared-Y",
+  "pair": "shared_clock_response",
+  "signs": [
+   1,
+   -1,
+   -1,
+   -1
+  ],
+  "survivors": 764916,
+  "taus": [
+   2.0,
+   2.093636968586759,
+   2.1385719176731275,
+   2.0
+  ],
+  "true_cycles": 6464.13763381279,
+  "true_hazard": 0.6737010845794102,
+  "volumes": [
+   2.0,
+   2.191657878116576,
+   2.286744923530058,
+   2.0
+  ],
+  "world": "Y"
+ },
+ "596f59c479dffe753b61": {
+  "clock_factor": 1.0,
+  "cls": "adversary",
+  "cycles": 6258.151681172196,
+  "density_factors": null,
+  "label": "shape-Y",
+  "pair": "fixed_density_shape",
+  "signs": [
+   1,
+   -1,
+   -1,
+   -1
+  ],
+  "survivors": 780251,
+  "taus": [
+   2.0,
+   2.2626882875647065,
+   2.3112515220344694,
+   2.0
+  ],
+  "true_cycles": 6258.932114339413,
+  "true_hazard": 0.6533368502915363,
+  "volumes": [
+   2.0,
+   2.1916578320889095,
+   2.2867448755054527,
+   2.0
+  ],
+  "world": "Y"
+ },
+ "79f5b064d5dbeec649c3": {
+  "clock_factor": 1.0,
+  "cls": "primary",
+  "cycles": 5769.821417467078,
+  "density_factors": null,
+  "label": "primary-P2-minus",
+  "pair": "primary",
+  "signs": [
+   1,
+   -1,
+   -1,
+   1
+  ],
+  "survivors": 844648,
+  "taus": [
+   2.0,
+   1.4250264763856677,
+   2.2517348019048584,
+   2.0
+  ],
+  "true_cycles": 5769.692410782,
+  "true_hazard": 0.5750298087479431,
+  "volumes": [
+   2.0,
+   1.0153502292000767,
+   2.535154809054756,
+   2.0
+  ],
+  "world": "P2"
+ },
+ "921efce2ff7267112de4": {
+  "clock_factor": 1.0,
+  "cls": "primary",
+  "cycles": 6395.6313858746935,
+  "density_factors": null,
+  "label": "primary-P1-minus",
+  "pair": "primary",
+  "signs": [
+   1,
+   -1,
+   -1,
+   1
+  ],
+  "survivors": 789152,
+  "taus": [
+   2.0,
+   2.716296843869813,
+   1.8396194264400763,
+   2.0
+  ],
+  "true_cycles": 6396.090342595796,
+  "true_hazard": 0.642944531881439,
+  "volumes": [
+   2.0,
+   3.6891342720085523,
+   1.692099817067857,
+   2.0
+  ],
+  "world": "P1"
+ },
+ "a107d41edb0b82bc62eb": {
+  "clock_factor": 1.0,
+  "cls": "adversary",
+  "cycles": 6015.587621366503,
+  "density_factors": null,
+  "label": "shared-X",
+  "pair": "shared_clock_response",
+  "signs": [
+   1,
+   -1,
+   -1,
+   -1
+  ],
+  "survivors": 801736,
+  "taus": [
+   2.0,
+   2.093636968586759,
+   2.1385719176731275,
+   2.0
+  ],
+  "true_cycles": 6015.4488314601695,
+  "true_hazard": 0.6269381364635762,
+  "volumes": [
+   2.0,
+   2.191657878116576,
+   2.286744923530058,
+   2.0
+  ],
+  "world": "X"
+ },
+ "acea54ef8dc171d4e8e8": {
+  "clock_factor": 1.0,
+  "cls": "primary",
+  "cycles": 5745.316268331626,
+  "density_factors": null,
+  "label": "primary-P2-plus",
+  "pair": "primary",
+  "signs": [
+   -1,
+   1,
+   1,
+   -1
+  ],
+  "survivors": 842598,
+  "taus": [
+   2.0,
+   1.4250264763856677,
+   2.2517348019048584,
+   2.0
+  ],
+  "true_cycles": 5745.449506653789,
+  "true_hazard": 0.5764843829956358,
+  "volumes": [
+   2.0,
+   1.0153502292000767,
+   2.535154809054756,
+   2.0
+  ],
+  "world": "P2"
+ },
+ "c9880cdccdbe3492d438": {
+  "clock_factor": 1.0,
+  "cls": "transfer",
+  "cycles": 5483.488957369991,
+  "density_factors": null,
+  "label": "inhomogeneous",
+  "pair": "transfer",
+  "signs": [
+   1,
+   -1,
+   -1,
+   -1
+  ],
+  "survivors": 848865,
+  "taus": [
+   2.0,
+   1.7430836192450054,
+   1.7422578367555666,
+   2.0
+  ],
+  "true_cycles": 5483.305787400408,
+  "true_hazard": 0.5692426274760441,
+  "volumes": [
+   2.0,
+   1.5938774643946705,
+   1.5923676293951312,
+   2.0
+  ],
+  "world": "I"
+ },
+ "e6e9b4384b55aecbb216": {
+  "clock_factor": 1.0,
+  "cls": "adversary",
+  "cycles": 6835.227833520309,
+  "density_factors": [
+   1,
+   0.618502782815524,
+   0.618502782815524,
+   1
+  ],
+  "label": "drift-Y",
+  "pair": "source_drift",
+  "signs": [
+   1,
+   -1,
+   -1,
+   -1
+  ],
+  "survivors": 733866,
+  "taus": [
+   2.0,
+   2.6621379056591272,
+   2.7192743782408235,
+   2.0
+  ],
+  "true_cycles": 6834.256252278715,
+  "true_hazard": 0.7157140989312711,
+  "volumes": [
+   2.0,
+   3.5434891143735823,
+   3.69722657207851,
+   2.0
+  ],
+  "world": "Y"
+ },
+ "fec4c026626479224db8": {
+  "clock_factor": 1.0,
+  "cls": "primary",
+  "cycles": 6437.721450672446,
+  "density_factors": null,
+  "label": "primary-P1-plus",
+  "pair": "primary",
+  "signs": [
+   -1,
+   1,
+   1,
+   -1
+  ],
+  "survivors": 790082,
+  "taus": [
+   2.0,
+   2.716296843869813,
+   1.8396194264400763,
+   2.0
+  ],
+  "true_cycles": 6437.784062869037,
+  "true_hazard": 0.6404429086650445,
+  "volumes": [
+   2.0,
+   3.6891342720085523,
+   1.692099817067857,
+   2.0
+  ],
+  "world": "P1"
+ }
+}
