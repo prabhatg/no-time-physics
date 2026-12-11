@@ -1,6 +1,6 @@
 {
- "what": "Stage 1 of PROBE-0031: what each number is a measurement of, and the role of each state, decided from method. PARTIAL: extended state by state and committed before the values of that state are transcribed. Frozen design: 5b3bd8cc.",
- "status_utc": "2026-12-11T03:20Z",
+ "what": "Stage 1 of PROBE-0031: what each number is a measurement of, and the role of each state, decided from method. Extended state by state and committed before the values of that state are transcribed. Frozen design: 5b3bd8cc.",
+ "status_utc": "2026-12-11T03:21Z",
  "states": {
   "A1": {
    "state": "sodium 3p 2P3/2",
@@ -60,7 +60,7 @@
      "Simsarian, Orozco, Sprouse and Zhao, Phys. Rev. A 57, 2448 (1998): time-correlated photon counting on trapped atoms",
      "photoassociation values (Gutterres and others 2002; Heinzen group) are derived from a molecular potential and are reported apart, as frozen for sodium"
     ],
-    "source_read": "not yet: recalled from the standard data compilation (Steck, Rubidium 87 D Line Data); to be transcribed from that compilation, which is a secondary source, and said so",
+    "source_read": "Steck, Rubidium 87 D Line Data (revision 2.3.4), read after this state's admission was committed (9736a6f4): the compilation lists the beam-gas-laser value, the photon-counting value and two photoassociation values. A secondary source; the primary paper was not reached",
     "note": "the width paper prints its own conversion to a lifetime; that converted figure is not a lifetime measurement and is not used"
    },
    "independent": "yes: a line shape on trapped cold atoms in Toronto and a decay length on a fast beam in Kaiserslautern",
@@ -112,18 +112,89 @@
    "rho_wt": 0.0,
    "note": "the two are known to disagree at about two standard deviations; said before scoring",
    "seen_before_admission": "yes"
+  },
+  "N1": {
+   "state": "iron-57, 14.4 keV",
+   "role": "not found (width)",
+   "width": {
+    "found": "no",
+    "searches": 3,
+    "note": "three searches returned teaching-laboratory exercises and the 1959 discovery papers. No thickness-extrapolated width with the source line removed and a stated uncertainty was located. The professional literature takes the width from the half-life and uses it to calibrate everything else, which is the forecast Agent A made"
+   },
+   "lifetime": {
+    "available": [
+     "a 2025 delayed-coincidence measurement with pixel detectors (Eur. Phys. J. A, doi 10.1140/epja/s10050-025-01659-6); value not read, because the state has no width"
+    ]
+   },
+   "seen_before_admission": "no value read"
+  },
+  "N2": {
+   "state": "zinc-67, 93.3 keV",
+   "role": "unresolved broadening; unscoreable",
+   "width": {
+    "work": "de Waard and Perlow, Phys. Rev. Lett. 24, 566 (1970)",
+    "is": "the observed width of the strongest line with annealed gallium-67 in zinc oxide sources and zinc oxide absorbers",
+    "broadening": "not removed: the source states the observed widths as a range of multiples of the natural width, itself computed from the half-life",
+    "printed": "a range, with no uncertainty: unscoreable by the frozen rule",
+    "source_read": "abstract, as printed in a search result"
+   },
+   "lifetime": {
+    "note": "half-life quoted without uncertainty in the sources reached; not transcribed"
+   },
+   "seen_before_admission": "yes"
+  },
+  "N3": {
+   "state": "tantalum-181, 6.2 keV",
+   "role": "unresolved broadening; unscoreable",
+   "width": {
+    "work": "Kaindl, Salomon and Wortmann, Lawrence Berkeley Laboratory report LBL-1675 (1973), quoting the best experimental width then obtained",
+    "is": "the narrowest observed width of the transmission line, source and absorber together",
+    "broadening": "not removed: a later review by the same school states that the natural width had not been observed",
+    "printed": "no uncertainty: unscoreable; the ratio to the paper's own natural width (twice hbar over the mean life) is recorded as a description",
+    "source_read": "report text and a bibliographic abstract, as printed in search results"
+   },
+   "lifetime": {
+    "note": "the half-life used by the paper and the one in the isomer listing differ and neither carries an uncertainty in what was reached"
+   },
+   "seen_before_admission": "yes"
+  },
+  "C1": {
+   "state": "exciton ground state of InGaAs quantum dots at 7 K",
+   "role": "control; unscoreable",
+   "width": {
+    "work": "Borri, Langbein, Schneider and Woggon, Phys. Rev. Lett. 87, 157401 (2001)",
+    "is": "a dephasing time from the decay of the four-wave-mixing signal; a time-domain polarization decay, converted to a homogeneous width by W = 1/(pi T2). Admitted for the control by the frozen register",
+    "printed": "no uncertainty",
+    "source_read": "full text, numbers and methods only"
+   },
+   "lifetime": {
+    "work": "same paper",
+    "is": "a population lifetime measured in differential transmission; the paper does not say explicitly that it was on the same dots",
+    "printed": "no uncertainty"
+   },
+   "expected_by_standard_physics": "product above 1: the paper says the dephasing is close to, not at, the radiative limit",
+   "seen_before_admission": "yes"
+  },
+  "C2": {
+   "state": "iron-57, uncorrected two-line scan",
+   "role": "control; unscoreable",
+   "width": {
+    "work": "Pound and Rebka, Phys. Rev. Lett. 3, 554 (1959), as reprinted in Usp. Fiz. Nauk",
+    "is": "a Lorentz curve drawn through the absorption against source velocity for a natural-iron absorber",
+    "printed": "a 'half-width' with no uncertainty and no statement whether full or half width at half maximum is meant; not corrected for thickness: unscoreable",
+    "source_read": "reprint text, as printed in a search result"
+   },
+   "lifetime": {
+    "note": "not read"
+   },
+   "seen_before_admission": "yes"
   }
  },
- "not_yet_attempted": [
-  "N1",
-  "N2",
-  "N3",
-  "C1",
-  "C2"
- ],
+ "not_yet_attempted": [],
  "reading_rule_after_freeze": {
   "why": "the frozen register does not say which measurement to take when a state has several admissible independent lifetimes or widths",
   "rule": "the measurement named in the frozen register if it exists and is admissible; otherwise the most precise admissible measurement whose method is independent of the other number; every other admissible measurement found is listed and scored in a sensitivity table. If any listed alternative changes the verdict, the result says the verdict depends on a choice made after the freeze",
   "declared": "after the freeze and after values had been seen in search results; flagged as such in the result. Lesson of T615: a reading rule made after the freeze is never presented as part of the frozen protocol"
- }
+ },
+ "stage1_complete": "all ten candidates attempted. Primary with an admissible independent width: sodium and rubidium, both atoms. Scored apart: strontium (broadening not removed), neutral pion (energy row). Not found or unscoreable: caesium, iron-57, zinc-67, tantalum-181 and both controls. The frozen minimum of four scoreable primary states in two sectors cannot be met, and this is known before the scorer is run"
 }
