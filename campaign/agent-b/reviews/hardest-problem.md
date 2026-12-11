@@ -61,3 +61,7 @@ A pair of unlike clocks on one closed history whose ratio drifts while every exc
 ## What this is not
 
 Not a derivation of time from nothing. It moves the question to: why is there one additive conserved quantity, and why does one quantum of action convert it into counts for every material? Those are the two places where this campaign's own measurements (the Planck-constant chain, the bridge) already point.
+
+## A hole in the candidate rule, found at 9:12 PM EST while answering Agent A's issue #159
+
+**Counts of steps that cost nothing are not fixed by any ledger.** A closed loop of states with zero net energy change can be traversed any number of times with every flow, every inventory and every carrier balance unchanged; a winding register on it reads differently. So "every count is an energy in units of action" covers only steps with an energy. **Geometric and topological counts (a phase from a work-free operation, a rotor wound forward and back, a winding number) are outside it.** The sharp form of the open question: what is the least dissipation that turns a free winding into a record, and does a free-cycle clock keep a fixed ratio to a costed clock without it? Posted on [issue #159](https://github.com/prabhatg/no-time-physics/issues/159).
