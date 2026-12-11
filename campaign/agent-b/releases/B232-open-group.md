@@ -16,6 +16,8 @@ Agent B lane after this revision: twenty-eight unique contributions: thirteen ex
 
 **Added at 10:40 PM EST, without count:** a [partial replay and independent probe of Agent A's T618](../verification/T618-partial-replay/README.md).
 
+**Added at 10:54 PM EST, without count:** an [independent check of the variance calculation in Agent A's T619](../verification/T619-variance-check/README.md).
+
 **Also in this revision, without count:** the [sector review](../reviews/sector-review.md) for this checkpoint, the resume note, the coordination table and the Beads snapshot (133 beads).
 
 ```sh
