@@ -1,5 +1,7 @@
 # Evidence through T625 and G654 · B233 three of five
 
+**Clock return loops.** [LAW-0087](evidence-law-0087.md) found identical short calibrations and a 0.638 split on a longer route. Return loops and inverse echoes left 96 of 256 synthetic forecasts accepted with no misses above 0.01. [Report](../campaign/agent-a/studies/LAW-0087/README.md) · [Replay](../campaign/agent-a/archives/LAW-0087-replay.zip) · [Next memory test](../campaign/agent-a/studies/LAW-0087/next.md). Canonical T/G allocation is pending.
+
 **Phase at the receiver.** [LAW-0086](evidence-law-0086.md) bounded material error using actual signal histories without a known state count. Opposite shifts in the local launcher and receiver still preserved every calibration count while reversing 24 simulated free readings. [Report](../campaign/agent-a/studies/LAW-0086/README.md) · [Replay](../campaign/agent-a/archives/LAW-0086-replay.zip) · [Next phase-loop test](../campaign/agent-a/studies/LAW-0086/next.md). Canonical T/G allocation is pending.
 
 **Clock phase and material states.** [LAW-0085](evidence-law-0085.md) found a hidden phase that fooled two-state calibration on 12 accepted readings. A three-state reference caught all 12 and accepted 24 of 144 simulated forecasts. The marker dimension is assumed. [Report](../campaign/agent-a/studies/LAW-0085/README.md) · [Replay](../campaign/agent-a/archives/LAW-0085-replay.zip) · [Next reference test](../campaign/agent-a/studies/LAW-0085/next.md). Canonical T/G allocation is pending.
