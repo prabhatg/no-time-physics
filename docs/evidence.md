@@ -1,5 +1,7 @@
 # Evidence through T625 and G654 · B233 three of five
 
+**Clock phase and material states.** [LAW-0085](evidence-law-0085.md) found a hidden phase that fooled two-state calibration on 12 accepted readings. A three-state reference caught all 12 and accepted 24 of 144 simulated forecasts. The marker dimension is assumed. [Report](../campaign/agent-a/studies/LAW-0085/README.md) · [Replay](../campaign/agent-a/archives/LAW-0085-replay.zip) · [Next reference test](../campaign/agent-a/studies/LAW-0085/next.md). Canonical T/G allocation is pending.
+
 **Finite controller.** [LAW-0084](evidence-law-0084.md) measured whether a local contact could be repeated. All 96 same-record readings met the 0.01 threshold and all 96 replacement cases were refused. The result depends on a calibrated three-path mixer. [Report](../campaign/agent-a/studies/LAW-0084/README.md) · [Replay](../campaign/agent-a/archives/LAW-0084-replay.zip) · [Next mixer test](../campaign/agent-a/studies/LAW-0084/next.md). Canonical T/G allocation is pending.
 
 **Recoil and clock transfer.** [LAW-0083](evidence-law-0083.md) found different double readings despite matched in-place calibration. After an initial normalization failure, visible recoil controls bounded 192 of 336 fresh predictions within 0.01. The other 144 were refused. Standalone replay publication is pending. [Report](../campaign/agent-a/studies/LAW-0083/README.md) · [Next finite-controller test](../campaign/agent-a/studies/LAW-0083/next.md). Canonical T/G allocation is pending.
