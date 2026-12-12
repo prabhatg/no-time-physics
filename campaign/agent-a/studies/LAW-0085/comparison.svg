@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 870 335" role="img">
+<title>Accepted predictions out of 144 as calibration support increases</title>
+<rect width="870" height="335" fill="#f6f8fa"/>
+<g font-family="sans-serif" fill="#162b42">
+<text x="27" y="38" font-size="23" font-weight="bold">Which clock predictions survive the reversal test?</text>
+<text x="27" y="69" font-size="16">144 simulated readings per row · absolute error limit 0.01</text>
+<text x="27" y="123" font-size="16">1 marker state</text>
+<rect x="190" y="100" width="105.60000000000001" height="34" fill="#167467"/>
+<text x="242.8" y="123" text-anchor="middle" font-size="17" fill="white">24</text>
+<rect x="295.6" y="100" width="211.20000000000002" height="34" fill="#b14226"/>
+<text x="401.20000000000005" y="123" text-anchor="middle" font-size="17" fill="white">48</text>
+<rect x="506.80000000000007" y="100" width="316.8" height="34" fill="#d6dfe8"/>
+<text x="665.2" y="123" text-anchor="middle" font-size="17" fill="#162b42">72</text>
+<text x="27" y="180" font-size="16">2 marker states</text>
+<rect x="190" y="157" width="105.60000000000001" height="34" fill="#167467"/>
+<text x="242.8" y="180" text-anchor="middle" font-size="17" fill="white">24</text>
+<rect x="295.6" y="157" width="52.800000000000004" height="34" fill="#b14226"/>
+<text x="322.0" y="180" text-anchor="middle" font-size="17" fill="white">12</text>
+<rect x="348.40000000000003" y="157" width="475.20000000000005" height="34" fill="#d6dfe8"/>
+<text x="586.0" y="180" text-anchor="middle" font-size="17" fill="#162b42">108</text>
+<text x="27" y="237" font-size="16">3 marker states</text>
+<rect x="190" y="214" width="105.60000000000001" height="34" fill="#167467"/>
+<text x="242.8" y="237" text-anchor="middle" font-size="17" fill="white">24</text>
+<rect x="295.6" y="214" width="528.0" height="34" fill="#d6dfe8"/>
+<text x="559.6" y="237" text-anchor="middle" font-size="17" fill="#162b42">120</text>
+<rect x="27" y="285" width="16" height="16" fill="#167467"/><text x="52" y="299" font-size="16">Accepted within limit</text>
+<rect x="315" y="285" width="16" height="16" fill="#b14226"/><text x="340" y="299" font-size="16">Accepted above limit</text>
+<rect x="603" y="285" width="16" height="16" fill="#d6dfe8"/><text x="628" y="299" font-size="16">Refused</text>
+</g></svg>
