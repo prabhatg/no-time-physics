@@ -71,7 +71,7 @@ def test(L,K,p,mode,tilt):
             w=(f*h)%p
             W.append((B,w))
             for i,t in B.items():
-                c=prod((read(j,r) for j,r in B.items() if j!=i),w)
+                c=prod((read(j,r) for j,r in B.items() if j!=i),np.full(N,w))
                 read(i,t)
                 left[i]=(left[i]+c[:,None]*lv[i,t])%p
                 right[i]=(right[i]+c[:,None]*rv[i,t])%p
