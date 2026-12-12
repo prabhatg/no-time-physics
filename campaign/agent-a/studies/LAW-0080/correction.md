@@ -1,0 +1,5 @@
+# Diagnostic amendment after the stopped first run
+
+The first attempt (first.py) stopped at the branch inequality on the first nontrivial product bath. The registered H2 order forecast is wrong. The relative exponent between double and pair is 2−1=1, not 3. Cubing the trit cancels it in the *sum* of exponents, not their difference. A conditional branch distance cannot in general be bounded by a mean square root across branches.
+
+Retain the original forecasts without edits. Report all flag residuals, all violations of the attempted branch substitution, and equality failures across vertices. Check the original ensemble bound. In a diagnostic calculation only, compare H2 X with (1−Re[exp(i(T−c))v])/2 where v=E ω^(i+j), and use the actual conditional flag for the single-branch inequality. H1 X remains as registered. At T=c=0, vertices 1 and 2 have equal real parts. Check whether even adding both actual flags fails to distinguish those two cases. This is a post-failure diagnostic, not a new holdout.
