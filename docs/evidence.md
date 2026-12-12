@@ -1,5 +1,7 @@
 # Evidence through T625 and G654 · B233 three of five
 
+**Clock-blind route checkpoint.** [LAW-0067](evidence-law-0067.md) distinguished equal-total routes and transferred both clocks across source-density changes and straight-segment refinements using a stable sidecar. The co-response counterexample stayed exact. Canonical T/G allocation is pending.
+
 **Finite escape checkpoint.** [LAW-0066](evidence-law-0066.md) transferred both clock ratios on 32 unseen routes and verified composition at all 32 fresh junctions. Phase randomization retained memory, and hidden coherent return preserved the exact collision. Canonical T/G allocation is pending.
 
 **Coherent sink memory checkpoint.** [LAW-0065](evidence-law-0065.md) predicted Ramsey and survival on 32 unseen routes from physical mode identity and signed order. A matched identity alias preserved the exact record collision. Canonical T/G allocation is pending.
