@@ -1,0 +1,3 @@
+# Final challenge to attribution
+
+After seeing the response sizes, challenge a single trajectory. Use the full plus-i state from ideal preparation and the same initial geometry and matter, allowing a membrane-free rival to fit *any one constant* d from −4 to 4 at θ=1/8. Use the two-volume system only. Fit to all 17 clock A, clock B and optical site readings jointly in max absolute norm. For a conservative continuous exclusion, subtract the maximum time times the maximum distance to the grid, using a centered volume operator. With 4001 nodes predict a remaining lower bound above .001. Cross-check the d=0 configuration against the locked run. This comparison assumes common apparatus parameters. No bound for more general fields or unbounded d.
