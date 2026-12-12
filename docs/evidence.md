@@ -1,5 +1,7 @@
 # Evidence through T625 and G654 · B233 three of five
 
+**Stationary auxiliary preparation checkpoint.** [LAW-0076](evidence-law-0076.md) passed the spring response, relative and full ground covariance, and separately frozen eight-lag fluctuation and commutator tests. The preparation is a ground state of a local Hamiltonian and exactly stationary at complete microsteps. Hidden-mean counterexamples still delimit the prepared sector. Canonical T/G allocation is pending.
+
 **Canonical auxiliary checkpoint.** [LAW-0075](evidence-law-0075.md) passed all frozen boundary and dispersion tolerances with zero auxiliary means, exact augmented energy and exact canonical commutators. All 12 hidden-preparation pairs defeated a closed measured evolution. Canonical T/G allocation is pending.
 
 **Local spectrum checkpoint.** [LAW-0074](evidence-law-0074.md) preserved canonical commutators, local reach, static compliance and a positive shadow energy. The original exact boundary target had a first-block tail outside the candidate cone on all 16 fixtures, and exact modal branches have analytic obstructions to finite-range realization. Refined local forecasts approached the physical reference in both boundary and spectral tests. Canonical T/G allocation is pending.

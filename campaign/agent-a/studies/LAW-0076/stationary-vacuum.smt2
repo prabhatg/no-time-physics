@@ -8,6 +8,15 @@
 (declare-const s2 Real)
 (declare-const leftInverse Real)
 (declare-const rightInverse Real)
+(declare-const a Real)
+(declare-const b Real)
+(declare-const k Real)
+(declare-const h Real)
+(declare-const p Real)
+(declare-const q Real)
+(declare-const x Real)
+(declare-const u Real)
+(declare-const d Real)
 
 ; The preparation mode saturates canonical uncertainty.
 (push)
@@ -49,5 +58,15 @@
 (push)
 (assert (= (* 64 pin) 1))
 (assert (distinct (/ pin 4) (/ 1 256)))
+(check-sat)
+(pop)
+
+; The lift inherits full energy conservation from two copies of the local midpoint work identity.
+(push)
+(assert (= d (* h k u)))
+(assert (= (* 2 (- u x)) (* h (- (* b (- q (/ d 2))) (* a (+ p (/ d 2)))))))
+(assert (distinct (+ (* a (- (* (+ p d) (+ p d)) (* p p)))
+                     (* b (- (* (- q d) (- q d)) (* q q)))
+                     (* k (- (* (- (* 2 u) x) (- (* 2 u) x)) (* x x)))) 0))
 (check-sat)
 (pop)

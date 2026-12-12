@@ -28,4 +28,4 @@ def verify(filename, expected):
 
 
 if __name__ == "__main__":
-    verify("stationary-vacuum.smt2", ["unsat"] * 5)
+    verify("stationary-vacuum.smt2", ["unsat"] * 6)
