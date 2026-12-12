@@ -1,0 +1,17 @@
+'Source.subdivision' depends on axioms: [propext, Quot.sound]
+'Source.step' depends on axioms: [propext, Quot.sound]
+'Source.unique' depends on axioms: [propext, Quot.sound]
+'Source.junction' depends on axioms: [propext, Quot.sound]
+'Source.cross' depends on axioms: [propext, Quot.sound]
+'Source.propagate' depends on axioms: [Quot.sound]
+'Source.cascade' depends on axioms: [propext, Quot.sound]
+'Source.attenuate' does not depend on any axioms
+'Source.cycle' depends on axioms: [propext, Quot.sound]
+'Source.flight' depends on axioms: [propext, Quot.sound]
+'Source.boundedPacket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Source.duration' depends on axioms: [propext, Quot.sound]
+'Source.stressLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Source.splitLoss' depends on axioms: [propext, Quot.sound]
+'Source.coherenceTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Source.localReference' depends on axioms: [propext, Quot.sound]
+'Source.constantReadout' does not depend on any axioms

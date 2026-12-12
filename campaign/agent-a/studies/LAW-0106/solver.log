@@ -1,0 +1,42 @@
+static layer. compactness m=M_in/R, n=M_out/R, h=proper/R
+unsat
+transport tangent multiplier is lapse jump
+unsat
+same-radius subdivision eliminates an arbitrary quadratic coefficient
+unsat
+mechanical pressure equals redshifted radius derivative after clearing denominators
+unsat
+outward mass transfer increases squared central rate
+unsat
+instantaneous shell power balance for a decreasing mass
+unsat
+fast outer support violates the energy condition already at midpoint
+unsat
+universal and acceleration-only models can share one calibration
+sat
+((u (/ 3.0 4.0))
+ (v (/ 3.0 4.0))
+ (q (/ 1.0 10.0)))
+single states cannot determine the joint energy
+sat
+((a 1.0)
+ (b 2.0)
+ (m 3.0)
+ (n 4.0)
+ (k (/ 401.0 100.0)))
+common energy cost at co-location has no mixed contrast
+unsat
+a scalar self-binding flow differs from a constant second marginal cost
+sat
+((u (- (/ 16.0 25.0)))
+ (v (- 1.0)))
+positive packet step
+unsat
+proper-time energy transfer cancels from the linear source
+unsat
+the same nonzero angular momentum can be exchanged at fixed total
+sat
+((a 1.0)
+ (b (- (/ 1.0 2.0)))
+ (s 0.0)
+ (t (/ 1.0 2.0)))
