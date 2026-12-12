@@ -1,5 +1,7 @@
 # Evidence through T625 and G654 · B233 three of five
 
+**Can quantum vacuum stress support particle families?** [LAW-0098](evidence-law-0098.md) found ten local solutions in a six-dimensional model with flux, winding and massive quantum fields. The selected geometry is sensitive to omitted stresses and the initial hidden temperature. [Report](../campaign/agent-a/studies/LAW-0098/README.md) · [Replay](../campaign/agent-a/archives/LAW-0098-replay.zip) · [Next symmetry test](../campaign/agent-a/studies/LAW-0098/next.md). No T/G allocation.
+
 **Can the same geometry set gravity, electric response and mass?** [LAW-0097](evidence-law-0097.md) simulated nonlinear feedback and ruled out the simplest visible charge identification. A flux-based family model needs unequal overlaps and an explanation for its weak long-range response. [Report](../campaign/agent-a/studies/LAW-0097/README.md) · [Replay](../campaign/agent-a/archives/LAW-0097-replay.zip) · [Next stabilization test](../campaign/agent-a/studies/LAW-0097/next.md). No T/G allocation.
 
 **Which visit does a finite clock select?** [LAW-0096](evidence-law-0096.md) passed all 154 first-transit checks in a closed model. The same reference window selected 22.01% joint return on one visit and 6.06% on another. Recoil supplied an energy distribution for a matched-mass gravity test. [Report](../campaign/agent-a/studies/LAW-0096/README.md) · [Replay](../campaign/agent-a/archives/LAW-0096-replay.zip) · [Next record test](../campaign/agent-a/studies/LAW-0096/next.md). No T/G allocation.

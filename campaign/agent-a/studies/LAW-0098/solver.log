@@ -1,0 +1,22 @@
+unsat
+sat
+((a (- (/ 1.0 3.0)))
+ (b 1.0)
+ (c 1.0)
+ (d (- (/ 11.0 3.0)))
+ (e 2.0))
+unsat
+sat
+((a 4.0)
+ (b 1.0)
+ (c 4.0)
+ (d (- 2.0)))
+unsat
+unsat
+unsat
+unsat
+unsat
+sat
+((a 2.0)
+ (b 2.0)
+ (c 3.0))
