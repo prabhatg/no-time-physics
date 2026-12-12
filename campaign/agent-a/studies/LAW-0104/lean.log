@@ -1,0 +1,18 @@
+'Gauge.transport' does not depend on any axioms
+'Gauge.closedLoop' does not depend on any axioms
+'Gauge.uniqueMatter' does not depend on any axioms
+'Gauge.singleton' does not depend on any axioms
+'Gauge.pair' does not depend on any axioms
+'Gauge.zeroRow' depends on axioms: [propext]
+'Gauge.sameRatio' depends on axioms: [propext, Quot.sound]
+'Gauge.collar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge.padded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge.inductionOnColumns' depends on axioms: [propext, Quot.sound]
+'Gauge.rankOne' depends on axioms: [propext, Quot.sound]
+'Gauge.affine' depends on axioms: [propext, Quot.sound]
+'Gauge.shift' depends on axioms: [propext, Quot.sound]
+'Gauge.chargeLabels' does not depend on any axioms
+'Gauge.hiddenFlow' depends on axioms: [propext, Quot.sound]
+'Gauge.energySplit' depends on axioms: [propext, Quot.sound]
+'Gauge.nullRedshift' depends on axioms: [propext, Quot.sound]
+'Gauge.twoFlows' depends on axioms: [propext, Quot.sound]

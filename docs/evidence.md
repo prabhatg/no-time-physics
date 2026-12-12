@@ -1,5 +1,7 @@
 # Evidence through T625 and G654 · B233 three of five
 
+**Can finite precision hide different clock rates?** [LAW-0104](evidence-law-0104.md) finds a unique energy-to-phase scale in each sector of a discrete gauge ladder under exact local constraints. An approximate rival keeps a 10% endpoint difference as its normalized conservation error falls. [Report](../campaign/agent-a/studies/LAW-0104/README.md) · [Replay](../campaign/agent-a/archives/LAW-0104-replay.zip) · [Next local measurement](../campaign/agent-a/studies/LAW-0104/next.md). No T/G allocation.
+
 **What forces a common Planck scale?** [LAW-0103](evidence-law-0103.md) gives a sufficient interaction condition in a spin model. A four-body rival conserves energy and matches one clock but changes a second clock and a wave detector. [Study](../campaign/agent-a/studies/LAW-0103/README.md) · [Replay](../campaign/agent-a/archives/LAW-0103-replay.zip) · [Next gauge test](../campaign/agent-a/studies/LAW-0103/next.md). No T/G allocation.
 
 **Can a closed apparatus read the phase between flux states?** [LAW-0102](evidence-law-0102.md) finds a clock and optical signal at identical energy distributions in a one-lapse model. An orthogonal record erases it. A separate density-matched cosmology comparison gives distinct small-scale responses. [Report](../campaign/agent-a/studies/LAW-0102/README.md) · [Replay](../campaign/agent-a/archives/LAW-0102-replay.zip) · [Next local constraint test](../campaign/agent-a/studies/LAW-0102/next.md). No T/G allocation.
