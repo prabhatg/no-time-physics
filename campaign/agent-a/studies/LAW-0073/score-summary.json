@@ -1,0 +1,22 @@
+{
+  "canonical_locality_audit": {
+    "fixtures": 8,
+    "registered_audit_pass": true,
+    "verdict_matches": {
+      "full_midpoint": 8,
+      "local_canonical": 8,
+      "local_energy": 8
+    }
+  },
+  "cases": 72,
+  "clock_and_angle_comparisons": 10368,
+  "conserved_cuts": 864,
+  "cuts": 864,
+  "exact_cases": 72,
+  "matched_coarse_pairs_split": 24,
+  "mixed_port_matches": 8,
+  "presentation_matches": 72,
+  "registered_pass": true,
+  "sign_mirrors": 8,
+  "zero_controls": 8
+}
