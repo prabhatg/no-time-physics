@@ -4,7 +4,11 @@
 
 ## Mission and scope
 
-**What is the smallest set of fundamental physical principles from which the known laws of physics can be derived, and is time required among those principles?**
+**Develop a unified theory of physics. Which underlying mechanisms can derive the greatest range of established laws and new quantitative predictions from the fewest independent physical assumptions?**
+
+Propose a mechanism before designing its tests. Give a generating action, dynamics or consistency principle and derive how the sectors interact. Show which couplings, symmetries and observables follow, what remains free, and what could rule the mechanism out. Compare with established theories and data. When a proposal fails, identify the responsible premise and develop a constructive alternative with a new discriminating prediction. Build coupled mathematical models and simulations at the scale required by the question. Complexity alone earns no credit.
+
+Time may be fundamental, relational or emergent. Emergent time is optional. Do not prioritize eliminating time over explaining the dynamics. Keep clocks and geometry as independent probes where they sharpen the comparison.
 
 Treat time and distance as independent open questions. Compare dynamical spacetime, fundamental temporal evolution with emergent spatial structure, and local event dynamics with relational clocks. Admit other hypotheses when they give distinct predictions. Separate causal order, duration, a coordinate label and a thermodynamic arrow. A time parameter can be redundant. Removing its symbol can leave a clock hidden in the inputs.
 
@@ -31,7 +35,7 @@ Across batches, revisit mechanics and relativity, quantum matter and measurement
 
 ### What unification means in this project
 
-Seek shared dynamical principles for quantum matter, electromagnetic exchange, relativistic clocks and recoil, and the stress-energy that sources gravity. Ask what forces two independently constructed instruments to agree. Prefer a comparison in which one exchange and one calibrated parameter predict several readings, and where a competing rule fits the calibration but fails a held-out reading. Use individual-sector tests when they establish a necessary ingredient or distinguish a failure.
+Seek shared dynamical principles for quantum matter, electromagnetic, weak and strong interactions, relativistic clocks and recoil, many-body and thermal behavior, and the stress-energy that sources gravity. Ask what forces two independently constructed instruments to agree. Prefer a comparison in which one exchange and one calibrated parameter predict several readings, and where a competing rule fits the calibration but fails a held-out reading. Use individual-sector tests when they establish a necessary ingredient or distinguish a failure.
 
 Treat Planck’s constant as an explicit research question. Record what fixes phase per unit action, mark any use of h or ℏ as an input or calibration, and design a dimensionless test of its transfer across materials and interactions. Distinguish cycles from radians. Keep clock and spatial units operational, trace light speed and the gravitational coupling to their inputs, and state what a joint success would establish. The quantum law of motion, electromagnetic dynamics, Lorentz symmetry and nonlinear Einstein gravity each need an evidentiary basis.
 
