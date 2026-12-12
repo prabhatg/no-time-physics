@@ -1,0 +1,14 @@
+witness (Fraction(38023, 39000), Fraction(1, 80), Fraction(979, 78000)) (Fraction(35489, 36400), Fraction(57, 4550), Fraction(1, 80)) third contrast 0.4166226124659868 0.41662979175148596
+witness (Fraction(1, 10), Fraction(1, 10), Fraction(4, 5)) (Fraction(17, 40), Fraction(19, 40), Fraction(1, 10)) third contrast 0.07443850914966714 0.4250568243688845
+complement tape check passed for 1
+complement tape check passed for 0.25
+tag 1 0 C3 0.0
+tag 1 0.5 C3 0.1934987427520752
+tag 1 0.95 C3 0.3676476112289429
+tag 1 0.98 C3 0.3792575357940674
+tag 1 1 C3 0.3869974855041504
+tag 0.25 0 C3 0.0
+tag 0.25 0.5 C3 0.03637194412632993
+tag 0.25 0.95 C3 0.06910669384002688
+tag 0.25 0.98 C3 0.07128901048760665
+tag 0.25 1 C3 0.07274388825265986
