@@ -1,0 +1,4 @@
+Linux x86_64, Python 3.12.16, numpy==2.3.5, scipy==1.17.0
+Lean 4.19.0 (6caaee842e94), Std only, z3-solver==5.5.0.0 (z3 5.5.0)
+OPENBLAS_NUM_THREADS=1. No random seed. SHA-256 and bash required.
+Ancestor LAW-0092 replay zip 5d08de803bd4f8ba215465e998f8543ba16c61bab341f72d83b820a6f71d97fb replayed cleanly with its system libz3 and Lean 4.19.0.
