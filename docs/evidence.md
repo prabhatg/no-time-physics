@@ -1,5 +1,7 @@
 # Evidence through T625 and G654 · B233 three of five
 
+**Finite escape checkpoint.** [LAW-0066](evidence-law-0066.md) transferred both clock ratios on 32 unseen routes and verified composition at all 32 fresh junctions. Phase randomization retained memory, and hidden coherent return preserved the exact collision. Canonical T/G allocation is pending.
+
 **Coherent sink memory checkpoint.** [LAW-0065](evidence-law-0065.md) predicted Ramsey and survival on 32 unseen routes from physical mode identity and signed order. A matched identity alias preserved the exact record collision. Canonical T/G allocation is pending.
 
 **Sink-side witness checkpoint.** [LAW-0064](evidence-law-0064.md) recovered hidden typed decay contacts through independent sink closes. All 32 unseen decay forecasts passed, and the auxiliary-bank bypass remained exact. Canonical T/G allocation is pending.
