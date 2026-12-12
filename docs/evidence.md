@@ -1,5 +1,7 @@
 # Evidence through T625 and G654 · B233 three of five
 
+**Recoil and clock transfer.** [LAW-0083](evidence-law-0083.md) found different double readings despite matched in-place calibration. After an initial normalization failure, visible recoil controls bounded 192 of 336 fresh predictions within 0.01. The other 144 were refused. Standalone replay publication is pending. [Report](../campaign/agent-a/studies/LAW-0083/README.md) · [Next finite-controller test](../campaign/agent-a/studies/LAW-0083/next.md). Canonical T/G allocation is pending.
+
 **Finite references.** [LAW-0082](evidence-law-0082.md) prepared a conditional phase from two sharp charges. All 24 parity and exact-copy pairs agreed on the single probe and split the double. Averaging without the writer record erased the signal. A separate phase witness failed 32 contextual controls. [Report](../campaign/agent-a/studies/LAW-0082/README.md) · [Replay](../campaign/agent-a/archives/LAW-0082-replay.zip) · [Next in-place comparison](../campaign/agent-a/studies/LAW-0082/next.md). Canonical T/G allocation is pending.
 
 **Local interventions.** [LAW-0081](evidence-law-0081.md) found double-clock disagreement even at identical energy and flag coincidences. Four coherent preparations recovered 126 held-out signals within a known sector and a shared phase convention. [Report](../campaign/agent-a/studies/LAW-0081/README.md) · [Replay](../campaign/agent-a/archives/LAW-0081-replay.zip) · [Next independent reference test](../campaign/agent-a/studies/LAW-0081/next.md). Canonical T/G allocation is pending.
