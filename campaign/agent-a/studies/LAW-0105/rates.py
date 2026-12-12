@@ -33,7 +33,7 @@ def evolve(row,n):
         c=4*pi*pi*t**4/15+2/pi**2*(D@(E**2*f*(1-f)/t))
         return rho,(rho+press)/t,c/(3*(rho+press))
     s2=bath_em(2)[1]
-    x,t,_,A,frac,hub,du,S,delta,J=population(float(row['visible']))
+    x,t,_,A,frac,hub,du,S,delta,J=population(row['case'])
     dt=CubicSpline(x,du/hub*6.58212e-25)
     q,dec,c=np.loadtxt('distribution.csv',delimiter=',',skiprows=1).T
     w0=(dec+c)*(float(row['lambda'])/L)**2/float(row['D'])
