@@ -1,5 +1,7 @@
 # Evidence through T625 and G654 · B233 three of five
 
+**Detector and clock checkpoint.** [LAW-0078](evidence-law-0078.md) passed 216 switched detector runs and transferred both clock readings on 36 histories using calibrated local records. Closed absorption required 23–65 distinct energy levels across four arrays, including one corrected dark-mode miss. [Report](../campaign/agent-a/studies/LAW-0078/README.md) · [Replay](../campaign/agent-a/archives/LAW-0078-replay.zip) · [Next finite battery experiment](../campaign/agent-a/studies/LAW-0078/next.md). Canonical T/G allocation is pending.
+
 **Local gauge field checkpoint.** [LAW-0077](evidence-law-0077.md) found an exact vacuum obstruction for the original readout. A local repair passed on nine fresh polarizable lattices with Gauss balance, autonomous measured evolution and a corrected conserved energy. The bare measured energy failed. [Report](../campaign/agent-a/studies/LAW-0077/README.md) · [Replay](../campaign/agent-a/archives/LAW-0077-replay.zip). Next, couple a finite detector and track the energy it draws. Canonical T/G allocation is pending.
 
 **Stationary auxiliary preparation checkpoint.** [LAW-0076](evidence-law-0076.md) passed the spring response, relative and full ground covariance, and separately frozen eight-lag fluctuation and commutator tests. The preparation is a ground state of a local Hamiltonian and exactly stationary at complete microsteps. Hidden-mean counterexamples still delimit the prepared sector. Canonical T/G allocation is pending.
