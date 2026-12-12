@@ -1,5 +1,7 @@
 # Evidence through T625 and G654 · B233 three of five
 
+**Finite source and detector memory.** [LAW-0090](evidence-law-0090.md) generated releases without a launch schedule. Four initial phase forecasts failed the unconditional bound. Two longer detectors cleared it only in the stationary comparison among the tested averages. [Report](../campaign/agent-a/studies/LAW-0090/README.md) · [Replay](../campaign/agent-a/archives/LAW-0090-replay.zip) · [Next readout test](../campaign/agent-a/studies/LAW-0090/next.md). No T/G allocation.
+
 **Independent clock arrivals.** [LAW-0089](evidence-law-0089.md) removed the common flight window. Matched source order hid an 8.02 percentage point change in first arrival. A local comparison resolved constant launches but failed on all six fluctuating controls. [Report](../campaign/agent-a/studies/LAW-0089/README.md) · [Replay](../campaign/agent-a/archives/LAW-0089-replay.zip) · [Next finite source test](../campaign/agent-a/studies/LAW-0089/next.md). No T/G allocation.
 
 **What makes time necessary?** [LAW-0088](evidence-law-0088.md) found a minimum of three restricted probes for a ninth phase moment. Two suffice for the first. Both accounts assume a shared window. [Report](../campaign/agent-a/studies/LAW-0088/README.md) · [Replay](../campaign/agent-a/archives/LAW-0088-replay.zip) · [Next independent launch test](../campaign/agent-a/studies/LAW-0088/next.md). Canonical T/G allocation pending.
