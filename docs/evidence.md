@@ -1,5 +1,7 @@
 # Evidence through T625 and G654 · B233 three of five
 
+**Torque handoff checkpoint.** [LAW-0070](evidence-law-0070.md) forecast both clocks and both signed optical directions exactly on 72 histories. The primary single-ray criterion failed in two of 32 pairs through exact cancellation. Reciprocal angles recovered all 24 new pairs in a separately frozen replication. The optical current coefficient follows under the supplied local null-covariance condition. Canonical T/G allocation is pending.
+
 **Circulation reversal checkpoint.** [LAW-0069](evidence-law-0069.md) held the source energy map fixed over 48 opposite-current pairs and matched both clocks and both reciprocal light angles on all 96 circulating cases. The signed optical half-difference flipped in every pair, and the energy-only rival missed all 96. Canonical T/G allocation is pending.
 
 **Weak-field checkpoint.** [LAW-0068](evidence-law-0068.md) transferred both clock calibrations on 48 positive cases. The conformal and lapse-only models each missed every optical angle. The conditional spin-two control passed all 48. The exact shared-reference bypass survived all 16 cases when the angular witness could co-respond. Canonical T/G allocation is pending.
