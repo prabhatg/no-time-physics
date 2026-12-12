@@ -29,3 +29,4 @@ def verify(filename, expected):
 
 if __name__ == "__main__":
     verify("recoil.smt2", ["unsat", "unsat", "sat", "unsat"])
+    verify("fork.smt2", ["unsat", "unsat", "sat"])
