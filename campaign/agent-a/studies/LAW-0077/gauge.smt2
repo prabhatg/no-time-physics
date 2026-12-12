@@ -56,3 +56,20 @@
 (assert (distinct p e))
 (check-sat)
 (pop)
+; Two paired midpoint equations in one star coordinate.
+; g is the diagonal Gram entry, e is projected V-W, j is d.
+(push)
+(assert (> h 0))
+(assert (< (* h h g) 4))
+(assert (= (* 2 j) (- (* h (- e (* (/ h 2) g j))))))
+(assert (distinct (* (- 4 (* h h g)) j) (- (* 2 h e))))
+(check-sat)
+(pop)
+; The same star has a unique midpoint difference
+(push)
+(assert (< (* h h g) 4))
+(assert (= (* (- 4 (* h h g)) j) (- (* 2 h e))))
+(assert (= (* (- 4 (* h h g)) p) (- (* 2 h e))))
+(assert (distinct j p))
+(check-sat)
+(pop)

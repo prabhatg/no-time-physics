@@ -56,3 +56,26 @@ theorem residue_certificate (num modulus : Int) (h : num % modulus ≠ 0) :
   subst num
   simp at h
 end Law0077
+
+namespace Law0077
+-- Factorization of dynamics through the measured map.  The hypotheses
+-- state linearity on differences, F/2 commuting with S, and R L = id.
+theorem autonomous {V : Type} [Sub V] (S F L R : V → V)
+    (lin : ∀ x y, S (x-y) = S x - S y)
+    (skew : ∀ x, S (F x) = F (S x)) (inv : ∀ x, R (L x) = x)
+    (z w : V) :
+    L (S z - F (S w)) = L (S (R (L (z-F w)))) := by
+  rw [inv, lin, skew]
+
+theorem hidden_pair {V : Type} [Sub V] (S F L R : V → V)
+    (lin : ∀ x y, S (x-y) = S x - S y)
+    (skew : ∀ x, S (F x) = F (S x)) (inv : ∀ x, R (L x) = x)
+    (z w u v : V) (same : L (z-F w) = L (u-F v)) :
+    L (S z - F (S w)) = L (S u - F (S v)) := by
+  rw [autonomous S F L R lin skew inv z w, autonomous S F L R lin skew inv u v, same]
+
+theorem measured_energy {V E : Type} (S L R : V → V) (energy : V → E)
+    (inv : ∀ x, R (L x) = x) (orth : ∀ x, energy (S x) = energy x)
+    (u : V) : energy (R (L (S (R u)))) = energy (R u) := by
+  rw [inv, orth]
+end Law0077

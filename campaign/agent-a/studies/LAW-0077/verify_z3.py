@@ -28,4 +28,4 @@ def verify(filename, expected):
 
 
 if __name__ == "__main__":
-    verify("gauge.smt2", ["unsat"] * 6)
+    verify("gauge.smt2", ["unsat"] * 8)
