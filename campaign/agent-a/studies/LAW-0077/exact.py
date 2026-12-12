@@ -25,7 +25,7 @@ def reduce(M):
             break
     return pivot,a
 
-def verify(M,x,y,den,witness):
+def product(M,x,y,den):
     n=x*y
     N=len(M)
     m=(N-n)//3
@@ -44,6 +44,11 @@ def verify(M,x,y,den,witness):
         rank,R=reduce(np.hstack((scale*I-K,((scale*I+K)@S)%p)))
         assert rank==N and np.array_equal(R[:,:N],I)
         S=R[:,N:]
+    return A,S,m,n
+
+def verify(M,x,y,den,witness):
+    A,S,m,n=product(M,x,y,den)
+    I=np.eye(len(A),dtype=np.int64)
     i,j,w=witness
     assert (S@A-A@S)[i,j]%p==w and w!=0
     assert not ((S.T@S-I)%p).any()
@@ -51,9 +56,10 @@ def verify(M,x,y,den,witness):
     assert rank==2*(n+m)
     return rank
 
-root=Path(sys.argv[1])
-r=np.load(root/'benchmark.npz')
-for case in json.loads((root/'scores.json').read_text())['cases']:
-    tag=case['case']
-    rank=verify(r[tag+'_A'],int(tag[0]),int(tag[1]),case['den'],case['witness'])
-    print(tag,case['den'],rank,*case['witness'])
+if __name__=="__main__":
+    root=Path(sys.argv[1])
+    r=np.load(root/'benchmark.npz')
+    for case in json.loads((root/'scores.json').read_text())['cases']:
+        tag=case['case']
+        rank=verify(r[tag+'_A'],int(tag[0]),int(tag[1]),case['den'],case['witness'])
+        print(tag,case['den'],rank,*case['witness'])
