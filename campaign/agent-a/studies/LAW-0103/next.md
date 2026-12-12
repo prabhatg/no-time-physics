@@ -1,0 +1,10 @@
+# LAW-0104 · Does one quantum of action survive gauge constraints?
+
+The largest open loophole is the assumption on body order. Real gauge theories have constraints, redundant descriptions, multiparticle vertices and conserved charges. A generator different from energy on a redundant Hilbert space may act identically on every physical record.
+
+1. Start with a compact gauge field, charged matter, independent material clock gaps and dynamical mechanical links. Impose Gauss law exactly. Before diagonalizing, classify gauge-invariant operations supported inside a fixed spatial radius, including electric energy, matter transport and magnetic plaquettes. Compute the commutant on the physical space modulo constraint operators, identity, central charges and superselection labels. Compare gauge sectors and increasing volumes. Test approximate null directions as well as exact ones.
+2. Determine which locality requirement forbids a nonlinear function of total energy. Include genuine local four-body terms. Check cluster separability by placing an independent energy source far away and testing whether its preparation immediately changes clock A. If a nontrivial local conserved generator survives, build the strongest equal-calibration rival for clock B, light and recoil.
+3. Replace the finite trigger readout with a returning material reference. Test the consistency of the generator with local lapse and shift constraints at a radiating interface. Do not count a phase response as winding without a winding-specific observable. Derive a nonzero heat source from coupling to a dynamical field or retain the zero-source result.
+4. In the same action conventions, test whether a protected charged zero mode permits the observed flavor hierarchy after neutral feedback. Propagate any emitted spectrum through the nuclear and perturbation solvers. Keep early and late baryon calibrations separate.
+
+A universal phase scale may be enforced by compatibility of independent local dynamics. That is still a hypothesis. A single free scale would remain even if universality were proved. No demand that time be emergent.
