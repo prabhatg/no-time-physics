@@ -1,0 +1,10 @@
+# LAW-0099 · Protect the vacuum with the same symmetry that protects matter
+
+The leading candidate is locally stable only in an incomplete field spectrum. The measured family hierarchy is sensitive to the geometry. Equal reflected couplings cancel linear matter charges by assumption. Neither the stress nor the reheating history respects that assumption automatically.
+
+1. Build a compact model with a specified action of reflection on the geometry and the full species list. Check whether the proposed transformation is an actual symmetry of the kinetic terms, flux quantization, interactions, charge assignments and boundary phases. At the inherited non-square aspect, exchange of the two cycles alone is insufficient. Derive an obstruction or exhibit an invariant background.
+2. Compute the missing stress first. Include the charged Landau tower, gauge and gravitational degrees with gauge fixing and ghosts, the winding fields and the profile mediator. Pair bosons and fermions at high energy and use controlled mass splittings or twists. Test whether the pairing cancels the needed finite stiffness as well as the destabilizing vacuum terms. Use one renormalization prescription. Track every counterterm adjustment.
+3. Solve the internal field equations with backreaction from the same sources that produce charged and neutral overlaps. Verify chirality, anomaly cancellation and the mass of every extra light state. Carry the derived gauge response through nuclear and atomic scales and confront a short-distance force geometry.
+4. Evolve the heating and decay channels of the protected sector. Compute whether the light modes really stay colder than the .366 benchmark, how much entropy reaches visible matter and whether the compact state survives perturbations and tunneling. Include an independent observable that remains sensitive if all linear fifth forces cancel.
+
+Do not impose emergent time. The next result must distinguish a physically protected vacuum from a refit of its stresses.
