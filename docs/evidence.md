@@ -1,5 +1,7 @@
 # Evidence through T625 and G654 · B233 three of five
 
+**Finite controller.** [LAW-0084](evidence-law-0084.md) measured whether a local contact could be repeated. All 96 same-record readings met the 0.01 threshold and all 96 replacement cases were refused. The result depends on a calibrated three-path mixer. [Report](../campaign/agent-a/studies/LAW-0084/README.md) · [Replay](../campaign/agent-a/archives/LAW-0084-replay.zip) · [Next mixer test](../campaign/agent-a/studies/LAW-0084/next.md). Canonical T/G allocation is pending.
+
 **Recoil and clock transfer.** [LAW-0083](evidence-law-0083.md) found different double readings despite matched in-place calibration. After an initial normalization failure, visible recoil controls bounded 192 of 336 fresh predictions within 0.01. The other 144 were refused. Standalone replay publication is pending. [Report](../campaign/agent-a/studies/LAW-0083/README.md) · [Next finite-controller test](../campaign/agent-a/studies/LAW-0083/next.md). Canonical T/G allocation is pending.
 
 **Finite references.** [LAW-0082](evidence-law-0082.md) prepared a conditional phase from two sharp charges. All 24 parity and exact-copy pairs agreed on the single probe and split the double. Averaging without the writer record erased the signal. A separate phase witness failed 32 contextual controls. [Report](../campaign/agent-a/studies/LAW-0082/README.md) · [Replay](../campaign/agent-a/archives/LAW-0082-replay.zip) · [Next in-place comparison](../campaign/agent-a/studies/LAW-0082/next.md). Canonical T/G allocation is pending.
