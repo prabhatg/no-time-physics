@@ -1,5 +1,7 @@
 # Evidence through T625 and G654 · B233 three of five
 
+**Local interventions.** [LAW-0081](evidence-law-0081.md) found double-clock disagreement even at identical energy and flag coincidences. Four coherent preparations recovered 126 held-out signals within a known sector and a shared phase convention. [Report](../campaign/agent-a/studies/LAW-0081/README.md) · [Replay](../campaign/agent-a/archives/LAW-0081-replay.zip) · [Next independent reference test](../campaign/agent-a/studies/LAW-0081/next.md). Canonical T/G allocation is pending.
+
 **Separated clocks.** [LAW-0080](evidence-law-0080.md) found six pairs with equal unit-clock data and converter flags but different double readings. A directed port resolved two registered laws. A site-dependent counterexample defeated even that repair. The primary flag prediction failed on 60 of 68 rows. [Report](../campaign/agent-a/studies/LAW-0080/README.md) · [Replay](../campaign/agent-a/archives/LAW-0080-replay.zip) · [Next site intervention](../campaign/agent-a/studies/LAW-0080/next.md). Canonical T/G allocation is pending.
 
 **Finite battery checkpoint.** [LAW-0079](evidence-law-0079.md) split all 24 matched clock pairs despite identical charge and recoil. Coherent order tests constrained the joint clock sector, while a pair-only phase defeated isolated-clock inference. [Report](../campaign/agent-a/studies/LAW-0079/README.md) · [Replay](../campaign/agent-a/archives/LAW-0079-replay.zip) · [Next separated-clock test](../campaign/agent-a/studies/LAW-0079/next.md). Canonical T/G allocation is pending.
