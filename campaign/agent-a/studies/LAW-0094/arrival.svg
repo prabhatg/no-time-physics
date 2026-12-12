@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" role="img">
+<title>Equal launch centers do not guarantee a zero reading</title>
+<desc>All three overlapping widths miss the joint target. The bounded model gives a growing residual and weight on the backward side.</desc>
+<rect width="900" height="440" fill="#f8f9f6"/>
+<g fill="#152c45" font-family="DejaVu Sans, sans-serif">
+<text x="36" y="42" font-size="24" font-weight="bold">When the two packets overlap</text>
+<text x="36" y="72" font-size="16">Equal launch centers  ·  opposite exchange signs  ·  per injected pair</text>
+<text x="36" y="116" font-weight="bold" fill="#006c65">Signed contrast</text>
+<text x="484" y="116" font-weight="bold" fill="#984523">Weight on the backward side</text>
+<path d="M85 340 h324" stroke="#c8d0da"/><text x="37" y="345" font-size="14">0.00</text>
+<path d="M85 304 h324" stroke="#c8d0da"/><text x="37" y="309" font-size="14">0.01</text>
+<path d="M85 268 h324" stroke="#c8d0da"/><text x="37" y="273" font-size="14">0.02</text>
+<path d="M85 232 h324" stroke="#c8d0da"/><text x="37" y="237" font-size="14">0.03</text>
+<path d="M85 196 h324" stroke="#c8d0da"/><text x="37" y="201" font-size="14">0.04</text>
+<path d="M85 160 h324" stroke="#c8d0da"/><text x="37" y="165" font-size="14">0.05</text>
+<rect x="112" y="306.017" width="54" height="33.983" fill="#006c65"/><text text-anchor="middle" x="139" y="299.017">0.0094</text><text text-anchor="middle" x="139" y="366">0.6×</text>
+<rect x="220" y="223.502" width="54" height="116.498" fill="#006c65"/><text text-anchor="middle" x="247" y="216.502">0.0324</text><text text-anchor="middle" x="247" y="366">1.0×</text>
+<rect x="328" y="161.953" width="54" height="178.047" fill="#006c65"/><text text-anchor="middle" x="355" y="154.953">0.0495</text><text text-anchor="middle" x="355" y="366">1.5×</text>
+<path d="M529 340 h324" stroke="#c8d0da"/><text x="481" y="345" font-size="14">0.00</text>
+<path d="M529 304 h324" stroke="#c8d0da"/><text x="481" y="309" font-size="14">0.01</text>
+<path d="M529 268 h324" stroke="#c8d0da"/><text x="481" y="273" font-size="14">0.02</text>
+<path d="M529 232 h324" stroke="#c8d0da"/><text x="481" y="237" font-size="14">0.03</text>
+<path d="M529 196 h324" stroke="#c8d0da"/><text x="481" y="201" font-size="14">0.04</text>
+<path d="M529 160 h324" stroke="#c8d0da"/><text x="481" y="165" font-size="14">0.05</text>
+<rect x="556" y="236.079" width="54" height="103.921" fill="#984523"/><text text-anchor="middle" x="583" y="229.079">0.0289</text><text text-anchor="middle" x="583" y="366">0.6×</text>
+<rect x="664" y="188.740" width="54" height="151.260" fill="#984523"/><text text-anchor="middle" x="691" y="181.740">0.0420</text><text text-anchor="middle" x="691" y="366">1.0×</text>
+<rect x="772" y="184.123" width="54" height="155.877" fill="#984523"/><text text-anchor="middle" x="799" y="177.123">0.0433</text><text text-anchor="middle" x="799" y="366">1.5×</text>
+<text x="450" y="409" text-anchor="middle">Input bandwidth factor   ·   point model predicts zero in both panels</text></g></svg>
