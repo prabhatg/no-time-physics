@@ -1,5 +1,7 @@
 # Evidence through T625 and G654 · B233 three of five
 
+**What changes when a clock keeps a history?** [LAW-0092](evidence-law-0092.md) compared a finite phase reference with and without surviving copies. A relative return phase preserved the first reading and shifted later parity by up to 0.18329. The short battery missed its threshold. [Report](../campaign/agent-a/studies/LAW-0092/README.md) · [Replay](../campaign/agent-a/archives/LAW-0092-replay.zip) · [Next guide test](../campaign/agent-a/studies/LAW-0092/next.md). No T/G allocation.
+
 **What survives a clock reset?** [LAW-0091](evidence-law-0091.md) found equal reset heat and different source information. A joint thermal spin measurement recovered a phase signal hidden from the energy profile. All full-reader scores stayed below 2. [Report](../campaign/agent-a/studies/LAW-0091/README.md) · [Replay](../campaign/agent-a/archives/LAW-0091-replay.zip) · [Next reference test](../campaign/agent-a/studies/LAW-0091/next.md). No T/G allocation.
 
 **Finite source and detector memory.** [LAW-0090](evidence-law-0090.md) generated releases without a launch schedule. Four initial phase forecasts failed the unconditional bound. Two longer detectors cleared it only in the stationary comparison among the tested averages. [Report](../campaign/agent-a/studies/LAW-0090/README.md) · [Replay](../campaign/agent-a/archives/LAW-0090-replay.zip) · [Next readout test](../campaign/agent-a/studies/LAW-0090/next.md). No T/G allocation.
