@@ -87,7 +87,8 @@ def normal_record(rng, path, signs, strengths):
 
 def split(path, signs, strengths, pieces):
     out, controls, intensity = [], [], []
-    for (t, x), s, density, k in zip(path, signs, strengths, pieces):
+    for (t, x), s, density, piece_count in zip(path, signs, strengths, pieces):
+        k = int(piece_count)
         assert t % k == 0 and x % k == 0
         out.extend([(t//k, x//k)]*k)
         controls.extend([s]*k)
