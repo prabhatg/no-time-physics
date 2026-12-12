@@ -1,5 +1,7 @@
 # Evidence through T625 and G654 · B233 three of five
 
+**Canonical auxiliary checkpoint.** [LAW-0075](evidence-law-0075.md) passed all frozen boundary and dispersion tolerances with zero auxiliary means, exact augmented energy and exact canonical commutators. All 12 hidden-preparation pairs defeated a closed measured evolution. Canonical T/G allocation is pending.
+
 **Local spectrum checkpoint.** [LAW-0074](evidence-law-0074.md) preserved canonical commutators, local reach, static compliance and a positive shadow energy. The original exact boundary target had a first-block tail outside the candidate cone on all 16 fixtures, and exact modal branches have analytic obstructions to finite-range realization. Refined local forecasts approached the physical reference in both boundary and spectral tests. Canonical T/G allocation is pending.
 
 **Matched inertia checkpoint.** [LAW-0073](evidence-law-0073.md) matched 10,368 held-out readings and split 24 matched static and leading-dynamic fixture pairs. The spring-chain audit exposed a tradeoff among exact energy, commutators and strict locality. A constructive wave control obtained all three with a distinct Hamiltonian. Canonical T/G allocation is pending.

@@ -29,3 +29,4 @@ def verify(filename, expected):
 
 if __name__ == "__main__":
     verify("canonical-aux.smt2", ["unsat"] * 4)
+    verify("projection-audit.smt2", ["unsat"] * 2)
