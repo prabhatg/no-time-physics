@@ -4,7 +4,7 @@ import ctypes.util
 from pathlib import Path
 
 
-def main():
+def verify(filename, expected):
     lib = C.CDLL(ctypes.util.find_library("z3"))
 
     def bind(name, args, result):
@@ -19,13 +19,14 @@ def main():
     bind("Z3_del_config", [p], None)(config)
     try:
         evaluate = bind("Z3_eval_smtlib2_string", [p, C.c_char_p], C.c_char_p)
-        source = Path(__file__).with_name("torque.smt2").read_bytes()
+        source = Path(__file__).with_name(filename).read_bytes()
         answers = evaluate(ctx, source).decode().split()
-        assert answers == ["unsat", "unsat", "unsat", "sat", "sat"], answers
-        print(bind("Z3_get_full_version", [], C.c_char_p)().decode(), *answers)
+        assert answers == expected, (filename, answers)
+        print(filename, bind("Z3_get_full_version", [], C.c_char_p)().decode(), *answers)
     finally:
         bind("Z3_del_context", [p], None)(ctx)
 
 
 if __name__ == "__main__":
-    main()
+    verify("torque.smt2", ["unsat", "unsat", "unsat", "sat", "sat"])
+    verify("optical-null.smt2", ["unsat", "unsat", "sat"])
