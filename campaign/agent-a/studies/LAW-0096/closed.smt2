@@ -1,0 +1,72 @@
+(set-logic QF_NRA)
+; 1,2. Equal isolated calibrations. Same predictor for two active models.
+(declare-const y Real)
+(push)
+(assert (and (<= (- y 0.066664) 0.01) (<= (- 0.220138 y) 0.01)))
+(check-sat)
+(pop)
+(push)
+(assert (and (<= (- y 0.146511) 0.01) (<= (- 0.220138 y) 0.01)))
+(check-sat)
+(pop)
+; 3. Gated ground outputs, two priors and one Boolean gate.
+(push)
+(assert (and (<= (- y 0.140365) 0.01) (<= (- 0.220136 y) 0.01)))
+(check-sat)
+(pop)
+; 4. A reversible permutation of two memory states can write then undo.
+(declare-const a Real)
+(declare-const b Real)
+(push)
+(assert (and (or (= a 0) (= a 1)) (or (= b 0) (= b 1)) (distinct a b) (> a 0)))
+(check-sat)
+(get-value (a b))
+(pop)
+; 5. Any sum of a nonnegative prefix and a weighted squared complex overlap.
+(declare-const w Real)
+(declare-const d Real)
+(push)
+(assert (and (>= w 0) (>= d 0) (< (+ d (* w (+ (* a a) (* b b)))) 0)))
+(check-sat)
+(pop)
+; 6. Rank one sign table ++ / +- is impossible.
+(push)
+(assert (and (= (* a w) 1) (= (* b w) 1) (= (* a d) 1) (= (* b d) (- 1))))
+(check-sat)
+(pop)
+; 7. For inner proper masses 0 < b < a < radius, mass lost is strictly
+; positive and smaller than the proper loss. Compare after multiplying by 2R.
+(declare-const R Real)
+(define-fun delta () Real (- (* 2 R (- a b)) (- (* a a) (* b b))))
+(push)
+(assert (and (> R a) (> a b) (> b 0)))
+(assert (or (<= delta 0) (>= delta (* 2 R (- a b)))))
+(check-sat)
+(pop)
+; 8. Outer ADM mass recovered by the inverse jump.
+; a and b are positive metric roots inside and outside. y is outer proper mass.
+(push)
+(assert (and (> a b) (> b 0) (> R 0) (= y (* R (- a b)))))
+(assert (distinct (* R R (- (* a a) (* b b))) (- (* 2 R y a) (* y y))))
+(check-sat)
+(pop)
+; 9. Lapse ratio squared increases when enclosed mass drops a -> b, A < B.
+(declare-const A Real)
+(declare-const B Real)
+(push)
+(assert (and (> B A) (> A (* 2 a)) (> a b) (>= b 0)))
+(assert (<= (* (- A (* 2 b)) (- B (* 2 a))) (* (- A (* 2 a)) (- B (* 2 b)))))
+(check-sat)
+(pop)
+; 10. Different positive pulse luminosities can give the same integrated step
+; for smoothstep profiles of specified durations. Use sign step to 1e-6.
+(push)
+(assert (and (= (* 16 a) (* 3 0.130711)) (= (* 48 b) (* 3 0.130711)) (> a b) (> b 0)))
+(check-sat)
+(get-value (a b))
+(pop)
+; 11. Lower bound on uniform fit to both snapshots.
+(push)
+(assert (and (<= (- y 0.014620) 0.46168) (<= (- 0.937997 y) 0.46168)))
+(check-sat)
+(pop)

@@ -1,0 +1,13 @@
+'Closed.words' depends on axioms: [propext]
+'Closed.retain' does not depend on any axioms
+'Closed.conserved' depends on axioms: [propext]
+'Closed.noPermanent' depends on axioms: [propext, Quot.sound]
+'Closed.sumNonnegative' depends on axioms: [propext, Quot.sound]
+'Closed.witness' depends on axioms: [propext, Quot.sound]
+'Closed.kinetic' depends on axioms: [propext, Quot.sound]
+'Closed.minimax' depends on axioms: [propext, Quot.sound]
+'Closed.visit' depends on axioms: [propext, Quot.sound]
+'Closed.binding' depends on axioms: [propext, Quot.sound]
+'Closed.mass_step' depends on axioms: [propext, Quot.sound]
+'Closed.bit' does not depend on any axioms
+'Closed.trit' does not depend on any axioms
