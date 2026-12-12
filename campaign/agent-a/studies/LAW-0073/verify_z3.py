@@ -29,3 +29,4 @@ def verify(filename, expected):
 
 if __name__ == "__main__":
     verify("canonical-locality.smt2", ["unsat"] * 5)
+    verify("walk.smt2", ["unsat"] * 3)

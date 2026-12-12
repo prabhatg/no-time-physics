@@ -1,5 +1,7 @@
 # Evidence through T625 and G654 · B233 three of five
 
+**Matched inertia checkpoint.** [LAW-0073](evidence-law-0073.md) matched 10,368 held-out readings and split 24 matched static and leading-dynamic fixture pairs. The spring-chain audit exposed a tradeoff among exact energy, commutators and strict locality. A constructive wave control obtained all three with a distinct Hamiltonian. Canonical T/G allocation is pending.
+
 **Compliant junction checkpoint.** [LAW-0072](evidence-law-0072.md) derived a finite arm-mode update from a calibrated spring and two hubs. It matched 9,600 held-out readings and all 800 joint ledgers. Quiet-event echoes falsified the memoryless rival in all 48 driven stiffness cases. The constitutive law and hardware architecture are supplied. Canonical T/G allocation is pending.
 
 **Field recoil checkpoint.** [LAW-0071](evidence-law-0071.md) conserved the joint rotor and field ledger across 1,264 cuts and matched 20,224 held-out clock and optical readings. Equal-energy echoes produced opposite source recoil in 24 matched pairs. Two reversible three-port rules still gave different branch outputs at identical recoil, preserving the next identifiability problem. Canonical T/G allocation is pending.
