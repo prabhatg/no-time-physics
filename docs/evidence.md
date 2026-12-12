@@ -1,5 +1,7 @@
 # Evidence through T625 and G654 · B233 three of five
 
+**Can empty space stay stable when particle masses change?** [LAW-0099](evidence-law-0099.md) found an instability in the earlier compact vacuum. A replacement matches free particle spectra after supersymmetry breaks, at the cost of extra light fields and selected couplings. [Report](../campaign/agent-a/studies/LAW-0099/README.md) · [Replay](../campaign/agent-a/archives/LAW-0099-replay.zip) · [Next interaction test](../campaign/agent-a/studies/LAW-0099/next.md). No T/G allocation.
+
 **Can quantum vacuum stress support particle families?** [LAW-0098](evidence-law-0098.md) found ten local solutions in a six-dimensional model with flux, winding and massive quantum fields. The selected geometry is sensitive to omitted stresses and the initial hidden temperature. [Report](../campaign/agent-a/studies/LAW-0098/README.md) · [Replay](../campaign/agent-a/archives/LAW-0098-replay.zip) · [Next symmetry test](../campaign/agent-a/studies/LAW-0098/next.md). No T/G allocation.
 
 **Can the same geometry set gravity, electric response and mass?** [LAW-0097](evidence-law-0097.md) simulated nonlinear feedback and ruled out the simplest visible charge identification. A flux-based family model needs unequal overlaps and an explanation for its weak long-range response. [Report](../campaign/agent-a/studies/LAW-0097/README.md) · [Replay](../campaign/agent-a/archives/LAW-0097-replay.zip) · [Next stabilization test](../campaign/agent-a/studies/LAW-0097/next.md). No T/G allocation.
