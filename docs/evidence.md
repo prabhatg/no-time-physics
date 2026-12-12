@@ -1,5 +1,7 @@
 # Evidence through T625 and G654 · B233 three of five
 
+**Which vacuum changes can an internal observer detect?** [LAW-0101](evidence-law-0101.md) distinguishes an unobservable common phase from a physical change of history weights. Quantum clocks retain a local signal. The inherited portal overproduces cold matter after a hot crossover. [Report](../campaign/agent-a/studies/LAW-0101/README.md) · [Replay](../campaign/agent-a/archives/LAW-0101-replay.zip) · [Next boundary test](../campaign/agent-a/studies/LAW-0101/next.md). No T/G allocation.
+
 **Can gravity ignore an additive constant while responding to particles?** [LAW-0100](evidence-law-0100.md) found a conditional identity at fixed spacetime volume, tested it in a finite quantum sum and transferred a Higgs decay spectrum into the expansion equations. The boundary conditions remain unexplained. [Report](../campaign/agent-a/studies/LAW-0100/README.md) · [Replay](../campaign/agent-a/archives/LAW-0100-replay.zip) · [Next quantum boundary test](../campaign/agent-a/studies/LAW-0100/next.md). No T/G allocation.
 
 **Can empty space stay stable when particle masses change?** [LAW-0099](evidence-law-0099.md) found an instability in the earlier compact vacuum. A replacement matches free particle spectra after supersymmetry breaks, at the cost of extra light fields and selected couplings. [Report](../campaign/agent-a/studies/LAW-0099/README.md) · [Replay](../campaign/agent-a/archives/LAW-0099-replay.zip) · [Next interaction test](../campaign/agent-a/studies/LAW-0099/next.md). No T/G allocation.
