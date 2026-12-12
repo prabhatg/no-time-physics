@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 335" role="img">
+<title>Held double-clock forecasts after each calibration</title>
+<rect width="780" height="335" fill="#f8fafc"/>
+<g font-family="sans-serif" fill="#142d43">
+<text x="24" y="36" font-size="21" font-weight="bold">Which clock forecasts survive each check?</text>
+<rect x="24" y="58" width="14" height="14" fill="#127369"/><text x="46" y="71">Within 0.01</text>
+<rect x="207" y="58" width="14" height="14" fill="#c64427"/><text x="229" y="71">Missed</text>
+<rect x="390" y="58" width="14" height="14" fill="#c8d4df"/><text x="412" y="71">Refused</text>
+<text x="24" y="114">Empty route</text>
+<rect x="180" y="93" width="387.20000000000005" height="31" fill="#127369"/><text x="373.6" y="114" fill="white" text-anchor="middle">176</text>
+<rect x="567.2" y="93" width="176.0" height="31" fill="#c64427"/><text x="655.2" y="114" fill="white" text-anchor="middle">80</text>
+<text x="24" y="157">+ Singles, pairs</text>
+<rect x="180" y="136" width="387.20000000000005" height="31" fill="#127369"/><text x="373.6" y="157" fill="white" text-anchor="middle">176</text>
+<rect x="567.2" y="136" width="176.0" height="31" fill="#c64427"/><text x="655.2" y="157" fill="white" text-anchor="middle">80</text>
+<text x="24" y="200">+ ABC</text>
+<rect x="180" y="179" width="321.20000000000005" height="31" fill="#127369"/><text x="340.6" y="200" fill="white" text-anchor="middle">146</text>
+<rect x="501.20000000000005" y="179" width="101.2" height="31" fill="#c64427"/><text x="551.8000000000001" y="200" fill="white" text-anchor="middle">46</text>
+<rect x="602.4000000000001" y="179" width="140.8" height="31" fill="#c8d4df"/><text x="672.8000000000001" y="200" fill="#142d43" text-anchor="middle">64</text>
+<text x="24" y="243">+ ABab</text>
+<rect x="180" y="222" width="290.40000000000003" height="31" fill="#127369"/><text x="325.20000000000005" y="243" fill="white" text-anchor="middle">132</text>
+<rect x="470.40000000000003" y="222" width="61.60000000000001" height="31" fill="#c64427"/><text x="501.20000000000005" y="243" fill="white" text-anchor="middle">28</text>
+<rect x="532.0" y="222" width="211.20000000000002" height="31" fill="#c8d4df"/><text x="637.6" y="243" fill="#142d43" text-anchor="middle">96</text>
+<text x="24" y="286">+ Inverse echoes</text>
+<rect x="180" y="265" width="211.20000000000002" height="31" fill="#127369"/><text x="285.6" y="286" fill="white" text-anchor="middle">96</text>
+<rect x="391.20000000000005" y="265" width="352.0" height="31" fill="#c8d4df"/><text x="567.2" y="286" fill="#142d43" text-anchor="middle">160</text>
+</g></svg>
