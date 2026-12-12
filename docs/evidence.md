@@ -1,5 +1,7 @@
 # Evidence through T625 and G654 · B233 three of five
 
+**Can gravity ignore an additive constant while responding to particles?** [LAW-0100](evidence-law-0100.md) found a conditional identity at fixed spacetime volume, tested it in a finite quantum sum and transferred a Higgs decay spectrum into the expansion equations. The boundary conditions remain unexplained. [Report](../campaign/agent-a/studies/LAW-0100/README.md) · [Replay](../campaign/agent-a/archives/LAW-0100-replay.zip) · [Next quantum boundary test](../campaign/agent-a/studies/LAW-0100/next.md). No T/G allocation.
+
 **Can empty space stay stable when particle masses change?** [LAW-0099](evidence-law-0099.md) found an instability in the earlier compact vacuum. A replacement matches free particle spectra after supersymmetry breaks, at the cost of extra light fields and selected couplings. [Report](../campaign/agent-a/studies/LAW-0099/README.md) · [Replay](../campaign/agent-a/archives/LAW-0099-replay.zip) · [Next interaction test](../campaign/agent-a/studies/LAW-0099/next.md). No T/G allocation.
 
 **Can quantum vacuum stress support particle families?** [LAW-0098](evidence-law-0098.md) found ten local solutions in a six-dimensional model with flux, winding and massive quantum fields. The selected geometry is sensitive to omitted stresses and the initial hidden temperature. [Report](../campaign/agent-a/studies/LAW-0098/README.md) · [Replay](../campaign/agent-a/archives/LAW-0098-replay.zip) · [Next symmetry test](../campaign/agent-a/studies/LAW-0098/next.md). No T/G allocation.
