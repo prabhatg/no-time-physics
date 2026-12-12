@@ -1,5 +1,7 @@
 # Evidence through T625 and G654 · B233 three of five
 
+**Weak-field checkpoint.** [LAW-0068](evidence-law-0068.md) transferred both clock calibrations on 48 positive cases. The conformal and lapse-only models each missed every optical angle. The conditional spin-two control passed all 48. The exact shared-reference bypass survived all 16 cases when the angular witness could co-respond. Canonical T/G allocation is pending.
+
 **Clock-blind route checkpoint.** [LAW-0067](evidence-law-0067.md) distinguished equal-total routes and transferred both clocks across source-density changes and straight-segment refinements using a stable sidecar. The co-response counterexample stayed exact. Canonical T/G allocation is pending.
 
 **Finite escape checkpoint.** [LAW-0066](evidence-law-0066.md) transferred both clock ratios on 32 unseen routes and verified composition at all 32 fresh junctions. Phase randomization retained memory, and hidden coherent return preserved the exact collision. Canonical T/G allocation is pending.
