@@ -2,15 +2,17 @@
 
 ## Time in physics
 
-Study which clock readings, intervals, interactions and geometric responses can be predicted from physical events. A model may compute a reading without taking elapsed time as input while its simulator still uses a clock, metric or scale. Identify both levels explicitly.
+Follow the [root mission and research methodology](../AGENTS.md).
 
-## Mission and scope
+**What is the smallest set of fundamental physical principles from which the known laws of physics can be derived, and is time required among those principles?**
 
-Develop and test a candidate unified theory of physics in which time emerges from local physical events and their dependencies. The primary test is whether one dynamics predicts compatible readings from independently constructed clocks across held-out interactions and paths, without a fundamental elapsed-time input. Distance may also emerge. Test that hypothesis independently and identify any spatial geometry assumed in a time experiment. Keep the manuscript on hold. Publish each experiment’s source, protocol, data, figure, report and verified replay in the project’s public GitHub repository.
+Treat time and distance as independent open questions. Compare dynamical spacetime, fundamental temporal evolution with emergent spatial structure, and local event dynamics with relational clocks. Admit other hypotheses when they give distinct predictions. Separate causal order, duration, a coordinate label and a thermodynamic arrow. A time parameter can be redundant. Removing its symbol can leave a clock hidden in the inputs.
+
+Keep the manuscript on hold. Preserve earlier negative results and identifiers. Publish reproducible research collateral in the project repository. Research is user-directed in this session. Do not restart scheduled research without an explicit request.
 
 ### What unification means in this project
 
-Seek a common dynamics of local events for quantum matter, electromagnetic exchange, relativistic clocks and recoil, and the stress-energy that sources gravity. Ask what forces two independently constructed instruments to agree. Prefer a comparison in which one exchange and one calibrated parameter predict several readings, and where a competing rule fits the calibration but fails a held-out reading. Use individual-sector tests when they establish a necessary ingredient or distinguish a failure.
+Seek shared dynamical principles for quantum matter, electromagnetic exchange, relativistic clocks and recoil, and the stress-energy that sources gravity. Ask what forces two independently constructed instruments to agree. Prefer a comparison in which one exchange and one calibrated parameter predict several readings, and where a competing rule fits the calibration but fails a held-out reading. Use individual-sector tests when they establish a necessary ingredient or distinguish a failure.
 
 Treat Planck’s constant as an explicit research question. Record what fixes phase per unit action, mark any use of h or ℏ as an input or calibration, and design a dimensionless test of its transfer across materials and interactions. Distinguish cycles from radians. Keep clock and spatial units operational, trace light speed and the gravitational coupling to their inputs, and state what a joint success would establish. The quantum law of motion, electromagnetic dynamics, Lorentz symmetry and nonlinear Einstein gravity each need an evidentiary basis.
 
