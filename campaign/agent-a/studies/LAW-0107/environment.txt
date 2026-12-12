@@ -1,0 +1,4 @@
+Linux x86_64. Python 3.12.16, numpy 2.3.5, scipy 1.17.0, matplotlib 3.10.8 (DejaVu Sans),
+z3-solver 5.5.0.0, Lean 4.19.0 (Std).
+GNU bash and coreutils. Set OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1.
+Allow 6 GiB RAM. No network. See replay.md for stage hashes and seed conventions.
