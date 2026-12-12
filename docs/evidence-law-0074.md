@@ -1,0 +1,7 @@
+# LAW-0074 · Local canonical update and the exact spectrum obstruction
+
+A nearest-neighbor drift-kick-drift update preserved the canonical form, angular momentum, the original static compliance, and a positive quadratic shadow energy on all 64 fixture/refinement combinations. The original physical energy and exact sampled dynamics differed. Eight substeps reduced the certified boundary and spectral discrepancies by at least 63.60× and 64.52×, respectively, compared with one substep.
+
+Both exact Hamiltonian evolution and LAW-0073 midpoint had nonzero first far-end response on all 16 fixtures. Every tested finite-reach candidate gave exact zero there. The original-flow spectral branch grows faster than a Laurent-polynomial matrix on continuation to positive spatial multipliers. The midpoint branch has a finite pole. Both rule out exact fixed-pitch branch reproduction by a finite-range symbol with a fixed finite channel count. Exact physical energy and the canonical form also obstruct nontrivial reflection-symmetric same-state stencils.
+
+[Report and proof](../campaign/agent-a/studies/LAW-0074/README.md) · [Frozen forecasts](https://github.com/prabhatg/no-time-physics/commit/551abf0d064a3932122862c13a7beda98832625a) · [Replay package](../campaign/agent-a/archives/LAW-0074-replay.zip) · [Checksum](../campaign/agent-a/archives/LAW-0074-replay.sha256) · [Prior checkpoint](evidence-law-0073.md)
