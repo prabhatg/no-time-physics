@@ -1,5 +1,7 @@
 # Evidence through T625 and G654 · B233 three of five
 
+**What survives a clock reset?** [LAW-0091](evidence-law-0091.md) found equal reset heat and different source information. A joint thermal spin measurement recovered a phase signal hidden from the energy profile. All full-reader scores stayed below 2. [Report](../campaign/agent-a/studies/LAW-0091/README.md) · [Replay](../campaign/agent-a/archives/LAW-0091-replay.zip) · [Next reference test](../campaign/agent-a/studies/LAW-0091/next.md). No T/G allocation.
+
 **Finite source and detector memory.** [LAW-0090](evidence-law-0090.md) generated releases without a launch schedule. Four initial phase forecasts failed the unconditional bound. Two longer detectors cleared it only in the stationary comparison among the tested averages. [Report](../campaign/agent-a/studies/LAW-0090/README.md) · [Replay](../campaign/agent-a/archives/LAW-0090-replay.zip) · [Next readout test](../campaign/agent-a/studies/LAW-0090/next.md). No T/G allocation.
 
 **Independent clock arrivals.** [LAW-0089](evidence-law-0089.md) removed the common flight window. Matched source order hid an 8.02 percentage point change in first arrival. A local comparison resolved constant launches but failed on all six fluctuating controls. [Report](../campaign/agent-a/studies/LAW-0089/README.md) · [Replay](../campaign/agent-a/archives/LAW-0089-replay.zip) · [Next finite source test](../campaign/agent-a/studies/LAW-0089/next.md). No T/G allocation.
