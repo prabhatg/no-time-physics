@@ -1,5 +1,7 @@
 # Evidence through T625 and G654 · B233 three of five
 
+**Circulation reversal checkpoint.** [LAW-0069](evidence-law-0069.md) held the source energy map fixed over 48 opposite-current pairs and matched both clocks and both reciprocal light angles on all 96 circulating cases. The signed optical half-difference flipped in every pair, and the energy-only rival missed all 96. Canonical T/G allocation is pending.
+
 **Weak-field checkpoint.** [LAW-0068](evidence-law-0068.md) transferred both clock calibrations on 48 positive cases. The conformal and lapse-only models each missed every optical angle. The conditional spin-two control passed all 48. The exact shared-reference bypass survived all 16 cases when the angular witness could co-respond. Canonical T/G allocation is pending.
 
 **Clock-blind route checkpoint.** [LAW-0067](evidence-law-0067.md) distinguished equal-total routes and transferred both clocks across source-density changes and straight-segment refinements using a stable sidecar. The co-response counterexample stayed exact. Canonical T/G allocation is pending.

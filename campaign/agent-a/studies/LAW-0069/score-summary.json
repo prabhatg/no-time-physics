@@ -1,0 +1,49 @@
+{
+  "bypass_passes": 16,
+  "circulating": 96,
+  "circulating_passes": {
+    "hazard_delta": 96,
+    "minus_x": 96,
+    "odd": 96,
+    "phase_delta": 96,
+    "plus_x": 96
+  },
+  "counterstream_joint_passes": 8,
+  "counterstreams": 8,
+  "counterstreams_match_even": 8,
+  "energy_only_odd_rejections": 96,
+  "exact_reversal_pairs": 48,
+  "kernel_audits": {
+    "0.5": {
+      "max_site_residual": 1.4135798584282297e-16,
+      "outward_flux": 0.9999999999999986
+    },
+    "1": {
+      "max_site_residual": 1.7669748230352872e-16,
+      "outward_flux": 1.0000000000000004
+    }
+  },
+  "ledger_passes": 104,
+  "max_absolute_parity_residual": 0.0,
+  "max_circulating_error": {
+    "hazard_delta": 0.009739971776935506,
+    "minus_x": 0.006690943787036558,
+    "odd": 0.014478864945672843,
+    "phase_delta": 0.009739971776912874,
+    "plus_x": 0.006690943787036558
+  },
+  "max_quadrature_change": 1.3877787807814457e-17,
+  "max_refinement": {
+    "hazard_delta": 0.005992652357008337,
+    "minus_x": 0.02511420194772389,
+    "odd": 0.05578696885359664,
+    "phase_delta": 0.005992652357008199,
+    "plus_x": 0.02511420194772389
+  },
+  "max_survival_error": 5.758914009008378e-05,
+  "record_order_matches": {
+    "0.5": 104,
+    "1": 104
+  },
+  "registered_pass": true
+}
