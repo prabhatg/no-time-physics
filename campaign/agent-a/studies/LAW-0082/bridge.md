@@ -1,0 +1,19 @@
+# Second registration after the primary failure
+
+The first pass used a product of single-fringe gains. It missed the two different charges entering the first bra and ket. repair.py on the original data is diagnostic only. Freeze a new evaluation with complex contacts, an additional independently carried converter, different ladders and fresh preparations. Include both joint initial states and separately prepared references. The second predictions are computed from calibration and unit trials only and committed before generating any distant gap-two reading.
+
+## Physics and prediction
+
+Use seven levels 0..6 per site. In an active block the lower-left amplitude is s exp(iλ), upper-right −s exp(−iλ), diagonal c positive. Lossless propagation adds βg on the excited channel. Define ΔX(n)=λX₂(n)−λX₁(n)−λX₁(n−1), likewise Y. For H summed at fixed n,m over both count bits the revised real gain is
+
+~~~
+8 sX(n)sX(n−1)cX(n−2)² sY(m+1)sY(m+2) [cY(m+1)²+cY(m+2)²].
+~~~
+
+All s,c here refer to gap one. Replace this gain by the direct two gain. The additional phase must be ΔX(n)−ΔY(m+2)+β₂−2β₁. No occupation, initial phase or Hamiltonian time enters the operational estimator. A local three-mode converter at X fuses two unit excitations to a double with phase αX. On separate local trials interfere direct double launch against two consecutive successful launches and fusion. Use both quadratures, retaining failed arms. Their normalized phase is AX=exp(i(ΔX−αX)). A distinct transported witness compares fusion at X followed by double transport with unit pair transport followed by fusion at Y. Its complex reading should be L=exp(i(αX−αY+β₂−2β₁)). Use AX conjugate(AY) L in repair.py. The loop uses a real gap-two carrier but neither distant ladder on that trial. It is a supplied coherent source/transport standard. Compare against ignoring all phase information, or using only the two local comparisons and assuming L=1. Never use a distant double ladder reading during forecasting.
+
+## Fresh cases
+
+Hardware, seeds, preparation and evaluator are in network.py. Two hardware families, each in both directions. Three product profiles, three pure states strictly at total energy five and two mixtures within that sector. For each of 32 routes score four modes. In base and slip, rotate both source double emission and its converter by 0 or π. All local calibration, unit records and initial charges must coincide. Forecast opposite distant double readings. Require at least 16 of 32 matched pairs to split by >0.1 and at least 16 failures of the local-only forecast >0.05. In gauge, add 0.67 rad to both sites' double phases and converters. Require invariant loop and direct reading. In context, add π only on the distant double channel when both ladder stations are attached. This local switch at launch is a different apparatus setting, deliberately absent on witness trials. Require identical allowed records to base, and the same split criterion as slip. The full loop forecast applies unchanged in context and must fail by >0.1 on at least 16 routes. Keep both the miss and the sign-reversed alternative. No adaptation of the predictor by mode.
+
+Require absolute error <1e−10 on the full loop transfer in all 96 noncontext trials. Check normalized preparation, shell energy conservation, all ground outcomes and the three-mode success probability. Test four settings per phase and compare an eight-setting replay on the base for each route. Compare a complex64 evaluation there to 1e−5. Perturb H cells by at most 10⁻⁷ in complex norm with exact gains and loop phases, bound error by the sum of coefficient magnitudes times 10⁻⁷ and require <0.001. Separately perturb each of the three normalized phase angles by ±10⁻⁴ rad on all corners and require error <0.001. These bounds exclude detector shot noise and weak launch calibration uncertainty.
