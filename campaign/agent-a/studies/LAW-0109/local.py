@@ -24,6 +24,7 @@ def waves(L,E,M,p):
     center=fraction@(L*np.arcsin(-V/L))
     target=(np.arange(-2*M,2*M)+np.rint(center/pi)+.5)*pi
     z=(target-center)/(fraction@(1/np.sqrt(1-(V/L)**2)))
+    if L<=1024:z=L*np.sin(z/L)
     for j in range(10):
         val=product(z,V,L)
         if abs(val).max()<1e-9:break

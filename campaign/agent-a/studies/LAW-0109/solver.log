@@ -1,0 +1,38 @@
+mixed shell finite difference
+unsat
+kinetic anticommutator on a scalar sector
+unsat
+mean slope
+unsat
+positive root monotonically increasing below zero
+unsat
+kinetic binding can flip the sign of a clock increment
+sat
+((b 10.0)
+ (k (- 3.0))
+ (x 1.0)
+ (p 3.0))
+forbid reversal on the positive junction branch
+unsat
+bare versus bound level slope
+sat
+((x 1.0)
+ (d 1.0)
+ (k (- 5.0))
+ (p 1.0))
+Cayley unit modulus
+unsat
+reciprocal twists
+unsat
+integer reference cycles allow fractional mixed phase
+sat
+((x (/ 141.0 5.0))
+ (y (/ 141.0 5.0))
+ (t (/ 5.0 141.0)))
+disjoint exact closure and retained work record
+unsat
+same dwell sum does not imply same contrast
+sat
+((x 1.0)
+ (y 3.0)
+ (b 2.0))
