@@ -1,0 +1,5 @@
+4 {(2, 0): a, (0, 2): b}
+6 {(3, 0): 6*a*kappa + c, (1, 2): 4*a*kappa + 2*b*kappa + d}
+8 {(4, 0): 2*kappa*(12*a*kappa + 5*c), (2, 2): kappa*(25*a*kappa + 4*b*kappa + 6*c + 6*d), (0, 4): kappa*(4*a*kappa + b*kappa + 2*d)}
+G gap X coeff -2*(a - b)  X^2 coeff 9*a*kappa - b*kappa + 3*c - d
+equal A,C: G X^2 -> 2*(4*A*kappa + C)
