@@ -1,0 +1,18 @@
+port -1 output [0. 1. 0.]
+port 0 output [1. 0. 0.]
+port 1 output [0. 0. 1.]
+final outputs Counter({0: 3, 1: 3, 2: 3}) retained calibration log states 3
+phase visibility high -1.065 0.0 0.5
+phase visibility high -1.065 0.5 0.28130276796283626
+phase visibility high -1.065 1.0 0.06260553592567258
+phase visibility high -0.795 0.0 0.5
+phase visibility high -0.795 0.5 0.3215340987662408
+phase visibility high -0.795 1.0 0.14306819753248157
+phase visibility high 0.855 0.0 0.5
+phase visibility high 0.855 0.5 0.6886427290336465
+phase visibility high 0.855 1.0 0.8772854580672931
+pilot target packet residual 0.09 0.09 0.2 1.1199999999999999
+pilot target packet residual 0.09 0.64 0.2 0.5699999999999998
+stability 0.3 0.91 coherence for 75% at worst locked error 0.7145755508794415
+stability 0.8 0.3599999999999999 coherence for 75% at worst locked error 0.6744939333854539
+refocused positive width 1.0 K 39.47841760435743

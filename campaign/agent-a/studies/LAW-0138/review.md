@@ -1,0 +1,32 @@
+# Challenge ledger and verification
+
+[The design lock](protocol.md) was committed at [c011263c](https://github.com/prabhatg/no-time-physics/commit/c011263cd909b23b4837b8986f4683a2f3261d4a) after analytic reviewer input and before scoring this implementation. The first target was the reduced two-channel forecast. Finite profiles, rotating polarization, the mass sweep, extra channels and alternative sources are exploratory. The [LAW-0137 parent](../LAW-0137/README.md) at 33c5dc97 passed its complete verification again.
+
+## Independent attacks
+
+Three reasoning agents separately reviewed the compact action, the field equations and the observer. Each received the objective, preceding effective theory and the relevant proposed comparison. The field and observer reviewers subsequently received the implementation, protocol and precision targets. They rederived the wave equations and visibility attack, the hidden channel, the endpoint ambiguity and the expected record weights. The compact reviewer supplied the field-redefinition and massive-tensor attacks and a second lens construction. These are independent arguments with shared premises, not blind experiments, external peer review or Agent B certification. The code, proofs, table generation and final audit are Agent A's work. The parent Agent B handoff remains [on main](https://github.com/prabhatg/no-time-physics/pull/310).
+
+| Objection | Disposition and test |
+|---|---|
+| The 4D Planck volume should also normalize brane motion | **Resolved at fixed moduli.** [Determinant expansion](matching.md) separates bulk and localized measures. **Open** for a fully backreacted compact solution, kinetic mixing and a stabilized gap. |
+| A free graviton measurement could uniquely fix a Ricci coefficient | **Resolved against.** Leading equation-of-motion reduction trades it into physical contacts. A redundant coefficient cannot be separately measured. Spinor counting excludes a new analytic four-derivative two-graviton two-photon polynomial. |
+| All gravitational shifts must spoil the phase | **Resolved in part.** Universal heavy tensor exchange cancels from the chosen combination. Unequal overlaps and independent scalar terms evade it. [Checks](field.log). |
+| A uniform static field ignores its source, pin and stresses | **Scope-limiting change of background.** The null wave solves its own local field equations and avoids the static force. It does not model walls or a finite current supply. The finite static supported problem, aperture and recoil remain open. |
+| Maxwell conversion and nonlinear optical delay commute | **Resolved against.** [Sign order](slabs.csv) changes conversion. Unitary determinant phases add even when conversion changes. Independent Rosen tensor differentiation tests all component constraints. |
+| The axiodilaton can be dropped because the static profile is constant | **Resolved against.** [Light-channel attack](moduli.csv) exceeds the phase budget at unit coupling, and at stronger coupling reverses the preferred port. A fixed-direction reconstruction and enlarged six-mode determinant work under stated extra assumptions. **Open** for the actual compact light spectrum. |
+| Equal rail energy guarantees interference | **Resolved against.** [Unequal histories](transfer.log) reduce return. [Which-path record](router.log) eliminates all phase information. Equal frequencies, matched channels and coherent mode conversion are indispensable. The proposed transducer is unbuilt. |
+| The endpoint memory is sufficient for every threshold | **Resolved against.** [Two rational lenses and a smooth family](memory.md) leave the full transfer unchanged. Tagged spatial convergence readings give a shrinking bound. Prior caustics and unknown shear invalidate the simple bound. |
+| A hidden time gate can be discarded for free | **Scope-limiting.** Survey completion and readiness flags, a calibrated carrier and spatial frame, protected storage, and an ordered analyzer are supplied. Different spacing labels are not independent physical recovery tests. No prior traversal can be controlled from its own later exit memory. |
+| The apparatus can route without work or erase reversibly in place | **Resolved against.** [Scattering and reset audit](router.py) conserves packet energy and transfers the calibration into spare memory. Physical gate, source and eventual reset costs are open. |
+| The forecast survives any allowed future | **Resolved against.** A changed target at the same scout record and total energy defeats it. [Every case](records.csv) includes unactivated, missing and unresolved trials. |
+
+## Evidence map
+
+- [Channels.lean](Channels.lean) and [axioms](Channels.log) contain 19 statements on reduced shifts, concatenation, permutations, phase units, energy conservation, routing and reversible records.
+- [Memory.lean](Memory.lean) and [axioms](Memory.log) contain 19 statements on finite tagged partitions by induction, two rational transfer columns, threshold separation, causal ordering and conservative arithmetic guards. The small-angle inequality itself is analytical.
+- [Solver](solver.py), [SMT-LIB](queries.smt2), [models](solver.log) and [standalone results](standalone.log) cover 51 unsatisfiable negations and 13 satisfiable witnesses. Each witness is substituted back in exact rational arithmetic. Query hypotheses specify real algebra and resolution. The 15 s Python timeout was not reached. Counts include elementary identities. No unknowns or proof gaps were accepted.
+- [Field](field.py), [memory](memory.py), [slabs](transfer.py), [rotating modes](rotation.py), [moduli](moduli.py), [observer](observer.py) and [router](router.py) separate symbolic equations, numerical diagnostics and ideal instrument logic. The smooth proof, compact matching, spinor counting, operator reduction, causality and physical interpretation extend beyond the proof kernel.
+
+## Clean replay
+
+Use [the recorded environment](environment.txt) with Lean and Z3 on PATH. Check **sha256sum -c LAW-0138-replay.sha256** beside the archive, then unzip and run **bash LAW-0138/verify.sh**. The [verification script](verify.sh) checks the [manifest](MANIFEST.sha256), copies inputs to a fresh directory, runs [the entire calculation](simulate.sh), compares the two solver interfaces and checks every regenerated file hash. Historical links require the parent checkout. Platform fonts, numerical kernels and solver versions can affect exact hashes.
