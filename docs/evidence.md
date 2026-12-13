@@ -1,5 +1,7 @@
 # Evidence through T625 and G654 · B233 three of five
 
+**Can a forecast energize a separate motor before erasure?** [LAW-0125](evidence-law-0125.md) derives a reversible mechanical action with no clock input. Forecasting raises the ideal dephased motor occupation from 15.63% to 27.76%. The energy comes from a prepared stake. [Report](../campaign/agent-a/studies/LAW-0125/README.md) · [Replay](../campaign/agent-a/archives/LAW-0125-replay.zip) · [LAW-0126 independent load](../campaign/agent-a/studies/LAW-0125/next.md) No T/G allocation.
+
 **Can a closed observer act on a forecast?** [LAW-0124](evidence-law-0124.md) links an autonomous selector to a signed energy transfer. Resonance can suppress access exponentially, and increased energy can reduce recoverable work. [Report](../campaign/agent-a/studies/LAW-0124/README.md) · [Replay](../campaign/agent-a/archives/LAW-0124-replay.zip) · [LAW-0125 receiver](../campaign/agent-a/studies/LAW-0124/next.md) No T/G allocation.
 
 **Can memory bias a clock-free forecast?** [LAW-0123](evidence-law-0123.md) finds 31.20% or 68.80% agreement at identical completion rates. A finite memory retains the sign across three more exchanges, subject to reversal. [Report](../campaign/agent-a/studies/LAW-0123/README.md) · [Replay](../campaign/agent-a/archives/LAW-0123-replay.zip) · [LAW-0124 finite return](../campaign/agent-a/studies/LAW-0123/next.md) No T/G allocation.
