@@ -1,0 +1,12 @@
+'Memory.retained' depends on axioms: [propext, Quot.sound]
+'Memory.before' depends on axioms: [propext, Quot.sound]
+'Memory.crossing' does not depend on any axioms
+'Memory.recross' does not depend on any axioms
+'Memory.transport' does not depend on any axioms
+'Memory.postSign' does not depend on any axioms
+'Memory.cannotLog' does not depend on any axioms
+'Memory.cuts' depends on axioms: [propext, Quot.sound]
+'Memory.battery' depends on axioms: [propext, Quot.sound]
+'Memory.impulses' depends on axioms: [propext, Quot.sound]
+'Memory.ratio' depends on axioms: [propext, Quot.sound]
+'Memory.ledger' depends on axioms: [propext, Quot.sound]

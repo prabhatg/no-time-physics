@@ -1,5 +1,7 @@
 # Evidence through T625 and G654 · B233 three of five
 
+**Can memory bias a clock-free forecast?** [LAW-0123](evidence-law-0123.md) finds 31.20% or 68.80% agreement at identical completion rates. A finite memory retains the sign across three more exchanges, subject to reversal. [Report](../campaign/agent-a/studies/LAW-0123/README.md) · [Replay](../campaign/agent-a/archives/LAW-0123-replay.zip) · [LAW-0124 finite return](../campaign/agent-a/studies/LAW-0123/next.md) No T/G allocation.
+
 **Can a finite conductor supply its own forecast events?** [LAW-0122](evidence-law-0122.md) derives a sharp pair-calibration bound and a signed rotor response. A detector that leaks just one occupation bit changes the unresolved fraction tenfold. [Report](../campaign/agent-a/studies/LAW-0122/README.md) · [Replay](../campaign/agent-a/archives/LAW-0122-replay.zip) · [LAW-0123 finite memory](../campaign/agent-a/studies/LAW-0122/next.md) No T/G allocation.
 
 **Can a thermal environment drive a forecast?** [LAW-0121](evidence-law-0121.md) replaces one-way progress with reversible energy exchange. A momentum measurement predicts loss of interference for a common phase. A phase rival defeats the transfer at matched direction counts. [Report](../campaign/agent-a/studies/LAW-0121/README.md) · [Replay](../campaign/agent-a/archives/LAW-0121-replay.zip) · [LAW-0122 correlated lead](../campaign/agent-a/studies/LAW-0121/next.md) No T/G allocation.
