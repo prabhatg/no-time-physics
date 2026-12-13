@@ -1,0 +1,346 @@
+B.sha256: OK
+Band.lean: OK
+Band.log: OK
+Matching.lean: OK
+Matching.log: OK
+README.md: OK
+attempts.csv: OK
+b1_metric.log: OK
+b1_metric.py: OK
+b1_metric.txt: OK
+b2_disp.log: OK
+b2_disp.py: OK
+b2_disp.txt: OK
+b3_clock.log: OK
+b3_clock.py: OK
+b3_clock.txt: OK
+b4_qed.log: OK
+b4_qed.py: OK
+b4_qed.txt: OK
+b5_sextic.log: OK
+b5_sextic.py: OK
+b5_sextic.txt: OK
+b6_var.log: OK
+b6_var.py: OK
+b6_var.txt: OK
+b7_kappa.log: OK
+b7_kappa.py: OK
+b7_kappa.txt: OK
+b8_profile.log: OK
+b8_profile.py: OK
+b8_profile.txt: OK
+chart.py: OK
+clocks.md: OK
+closure.csv: OK
+closure.log: OK
+closure.py: OK
+coefficients.csv: OK
+comparison.png: OK
+drift.csv: OK
+environment.txt: OK
+expected.log: OK
+freeze.sha256: OK
+geometry.log: OK
+geometry.py: OK
+indices.csv: OK
+kappa.csv: OK
+loops.log: OK
+loops.py: OK
+matching.md: OK
+next.md: OK
+observer.log: OK
+observer.py: OK
+profiles.csv: OK
+profiles.log: OK
+profiles.py: OK
+protocol.md: OK
+queries.smt2: OK
+review.md: OK
+rigidity.md: OK
+signature.md: OK
+simulate.sh: OK
+solver.log: OK
+solver.py: OK
+standalone.log: OK
+verify.sh: OK
+protocol.md: OK
+b1_metric.py: OK
+b2_disp.py: OK
+b3_clock.py: OK
+b4_qed.py: OK
+b5_sextic.py: OK
+b6_var.py: OK
+b7_kappa.py: OK
+b8_profile.py: OK
+b1_metric.txt: OK
+b2_disp.txt: OK
+b3_clock.txt: OK
+b4_qed.txt: OK
+b5_sextic.txt: OK
+b6_var.txt: OK
+b7_kappa.txt: OK
+b8_profile.txt: OK
+b7_kappa.txt max |det O| on open-cone null k (normalized): 3.8638152478086735e-25 |det O|/(k S k)^2 spread: 0.9999999999963577 1.0000000000009077
+b7_kappa.log max |det O| on open-cone null k (normalized): 9.041973216653178e-25 |det O|/(k S k)^2 spread: 0.9999999999963579 1.0000000000013127
+{'G': '1.78e-15', 'S': '1.08e-14', 'sym': '2.27e-12', 'dirac': '2.87e-12', 'dirac_g': '0.00e+00'}
+G diag [-1.      1.5625  1.5625  1.    ] open-cone speed^2 along x 0.64 g-cone 1
+Pfaffian witness e=3/5,b=3/4 par z: [0.36518611 0.40959998] expected 0.4096 0.36518611197998124
+BI same background: [0.40959997 0.4096    ]
+3P^2/8 rival u=0.01: n^2= [np.float64(1.0100000105930287), np.float64(1.01753741992732)] expected 1.01 1.0175374067158407
+3P^2/8 rival u=0.5625: n^2= [np.float64(1.5624999884803523), np.float64(2.089843770491422)] expected 1.5625 2.08984375
+3P^2/8 rival u=1: n^2= [np.float64(2.00000003140185), np.float64(3.0606602323648926)] expected 2 3.0606601717798214
+omega_z/omega_y at u=9/16 0.8646754023342339
+B=0.3: scalar a,b=1.044031,0.957826 (exp 1.044031,0.957826); Ay 0.957826,0.878740 (exp 0.957826,0.878740); Az 1.044031,0.957826
+B=0.75: scalar a,b=1.250000,0.800000 (exp 1.250000,0.800000); Ay 0.800000,0.512000 (exp 0.800000,0.512000); Az 1.250000,0.800000
+B=1.2: scalar a,b=1.562050,0.640184 (exp 1.562050,0.640184); Ay 0.640184,0.262371 (exp 0.640184,0.262371); Az 1.562050,0.640184
+h=+0.09669 n=1: ell=0.762542 excess y=0.5000000 z=0.00e+00  analytic y=0.5000000
+h=+0.09669 n=2: ell=0.762542 excess y=0.2500444 z=0.00e+00  analytic y=0.2500444
+h=-0.09669 n=1: ell=0.839952 excess y=0.5000000 z=0.00e+00  analytic y=0.5000000
+h=-0.09669 n=2: ell=0.839952 excess y=0.2500444 z=0.00e+00  analytic y=0.2500444
+h=+0.00000 n=1: ell=0.800000 excess y=0.0000000 z=0.00e+00  analytic y=0.0000000
+h=+0.00000 n=2: ell=0.800000 excess y=0.0000000 z=0.00e+00  analytic y=0.0000000
+spinor quartic -(x**4 + 5*x**2*y**2 + y**4)/45  scalar quartic (7*x**4 - 10*x**2*y**2 + 7*y**4)/360
+Dirac  c1,c2 = (8*alpha**2/(45*m**4), 14*alpha**2/(45*m**4)) ratio 7/4
+cplx scalar c1,c2 = (7*alpha**2/(90*m**4), alpha**2/(90*m**4)) ratio 1/7
+1 Dirac + 2 complex scalars (SQED / hypermultiplet): (alpha**2/(3*m**4), alpha**2/(3*m**4)) split c2-c1 = 0
+QED split at 2.5 T: 2.483753716476661e-23
+BI shift B^2/(2T) at 2.5T, M=100 GeV: 1.1925845233335278e-39  M^2 in tesla: 5.118944563724385e+19
+SQED F^4: alpha**2/(3*m**4) alpha**2/(3*m**4)   F^6: 8*pi*alpha**3/(5*m**8) 8*pi*alpha**3/(5*m**8)
+Dirac only F^6: (256*pi*alpha**3/(315*m**8), 416*pi*alpha**3/(315*m**8))  scalar F^6: (124*pi*alpha**3/(315*m**8), 44*pi*alpha**3/(315*m**8))
+SQED n_z-n_y to B^6: 2*alpha**3*b**4*(alpha**2*b**2*(-5*alpha + 72*pi) + m**4*(-5*alpha + 36*pi))/(45*m**12)
+64 0.64339 0.42138 0.22201
+256 0.78386 0.56184 0.22201
+1024 0.92432 0.7023 0.22201
+4096 1.06478 0.84277 0.22201
+16384 1.20524 0.98323 0.22201
+sum_h K_h^2 over Z: 0.6249994933940826 alpha 0.625
+max |det O| on open-cone null k (normalized): 9.041973216653178e-25
+|det O|/(k S k)^2 spread: 0.9999999999963579 1.0000000000013127
+sine diff of squared freqs n=1..12: [-0.1311 -0.2882  0.5656  0.5511  0.4979  0.4901  0.4874  0.4848  0.483
+  0.4818  0.4809  0.4802]  predicted large-n limit 0.4765
+gauss diff of squared freqs n=1..12: [ 1.9931 -0.7248  0.2683  1.0326  1.1603  0.6378  0.7374  0.7222  0.7241
+  0.7165  0.7122  0.7103]  predicted large-n limit 0.6982
+Dirac 4 (8/45, 14/45)
+Dirac 6 (64/315, 104/315)
+Dirac 8 (256/315, 1408/945, 304/945)
+complex 4 (7/90, 1/90)
+complex 6 (31/315, 11/315)
+complex 8 (127/315, 226/945, 13/945)
+vector 4 (29/10, 27/10)
+vector 6 (-137/105, -157/105)
+vector 8 (41/15, 398/45, 299/45)
+hyper 4 (1/3, 1/3)
+hyper 6 (2/5, 2/5)
+hyper 8 (34/21, 124/63, 22/63)
+W 4 (4, 4)
+W 6 (0, 0)
+W 8 (8, 16, 8)
+ms/mf 1/2 quartics 8/3 2/3 gap -2
+ms/mf 1 quartics 1/3 1/3 gap 0
+ms/mf 2 quartics 3/16 5/16 gap 1/8
+ms/mf oo quartics 8/45 14/45 gap 2/15
+pullback in S,P P**4*l + P**2*S**2*j + S**4*i + a*(4*P**4*k**2 + 25*P**2*S**2*k**2 + 4*P**2*S*k + 24*S**4*k**2 + 6*S**3*k + S**2) + b*(P**4*k**2 + 4*P**2*S**2*k**2 + 2*P**2*S*k + P**2) + c*(6*P**2*S**2*k + 10*S**4*k + S**3) + d*(2*P**4*k + 6*P**2*S**2*k + P**2*S)
+g index2 gap X**3*(-19*a*k**2/4 - b*k**2/4 + 15*c*k/2 - d*k/2 - 3*i + j/2) + X**2*(-5*a*k + b*k + 3*c - d) + X*(-2*a + 2*b)
+G index2 gap X**3*(-85*a*k**2/4 + 3*b*k**2/4 - 39*c*k/2 + 5*d*k/2 - 3*i + j/2) + X**2*(9*a*k - b*k + 3*c - d) + X*(-2*a + 2*b)
+mixed-background block, Ward identity, inverse Hessian and mechanical derivative verified
+16 rational cases, both index conventions and chiral toy
+Euclidean extension X 0 eigenvalues 1 1
+Euclidean extension X 1/5 eigenvalues 16/25 0
+Euclidean extension X 1/4 eigenvalues 9/16 -3/16
+Euclidean extension X 1 eigenvalues 0 0
+Euclidean extension X 2 eigenvalues 1 9
+flat mean 0.000000000000 n=256 0.000000000000 max refinement difference 0
+affine mean 0.000000000000 n=256 0.000000000000 max refinement difference 0
+sec mean -0.250000000000 n=256 -0.250000000000 max refinement difference 0
+sine mean 0.476552237017 n=256 0.476560089970 max refinement difference 1.22e-09
+gauss mean 0.698217647698 n=256 0.698242691578 max refinement difference 1.28e-09
+ripple1 mean 0.197392088022 n=256 0.197395108407 max refinement difference 1.63e-09
+ripple 1 32 guarded 0.09376436623339383 0.15648001424338592
+ripple 1 64 guarded 0.09375416977078929 0.15630688036489163
+ripple2 mean 0.789568352087 n=256 0.789616666152 max refinement difference 1.4e-09
+ripple 2 32 guarded 0.4635339838619286 0.5403876650425429
+ripple 2 64 guarded 0.4675214049468826 0.5334561169872216
+profile 1 mode 32 drift 0.1251218827 test pickup 0.707148
+profile 1 mode 64 drift 0.1250304487 test pickup 0.999974
+profile 2 mode 32 drift 0.5019557861 test pickup 0.707274
+profile 2 mode 64 drift 0.5004875307 test pickup 0.999898
+Counter({'hit': 72, 'miss': 8, 'abstain': 4, 'revoke': 4, 'unresolved': 4, 'missing': 4})
+0.0 1.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0
+0.025 1.00000625 -2.060574090473867e-10 -6.18010294033443e-10 -0.173637511964754 -0.1737718353710332 0.0001343234062792029 -0.1738396391745075 0.0001347257203602433
+0.05 1.000025 -3.293046581223786e-9 -9.868852985466267e-9 -0.6921487372009404 -0.6942786056435357 0.00212986844259529 -0.6953585566980302 0.002155611525763894
+0.1 1.0001 -5.244555459050029e-8 -1.566979940863123e-7 -2.731625518207275 -2.764469029275591 0.03284351106831671 -2.781434226792121 0.0344897844122223
+mass_gap unsat
+zero_gap_iff unsat
+supertrace_F4 unsat
+supertrace_F6 unsat
+mass_order unsat
+sextic_shift unsat
+open_positive unsat
+both_zero unsat
+scalar_photon unsat
+normal_necessary unsat
+normal_sign unsat
+pure_magnetic_ray unsat
+chiral_square unsat
+positive_euclidean unsat
+branch_saddle unsat
+stability_veto unsat
+pressure_residual unsat
+rotation_diagonal unsat
+rotation_cross unsat
+rotation_second unsat
+ray_determinant unsat
+wave_ward unsat
+pulse unsat
+histogram_blind unsat
+two_modes unsat
+end_budget unsat
+isolation unsat
+j1-n32-enclosure unsat
+j1-n32-score unsat
+j1-n32-loss unsat
+j1-n32-register unsat
+j1-n64-enclosure unsat
+j1-n64-score unsat
+j1-n64-loss unsat
+j1-n64-register unsat
+j2-n32-enclosure unsat
+j2-n32-score unsat
+j2-n32-loss unsat
+j2-n32-register unsat
+j2-n64-enclosure unsat
+j2-n64-score unsat
+j2-n64-loss unsat
+j2-n64-register unsat
+first_integral unsat
+G_determinant unsat
+G_numerator unsat
+BI_mixed unsat
+nondegenerate unsat
+EoS_velocity unsat
+maxwell_G_shift unsat
+spectral_width unsat
+joint_fit unsat
+leading_gap_fit unsat
+neutral_limit unsat
+BI_split_at_sextic unsat
+tuned_g sat
+a=1 c=2 k=1
+two_sectors sat
+u=5 v=3 x=2 y=4
+counterterm sat
+a=1 b=2 t=-1
+saddle sat
+x=1/4 y=-3/16
+endpoint sat
+k=1 x=1 y=1/2
+photon_match_scalar_miss sat
+a=1 b=1 x=0 y=2
+sixth_blind sat
+a=1 b=1 c=0 k=0
+extra_p4 sat
+m=1 p=0
+one_bias sat
+a=1 b=-1 x=1
+gradient_blind sat
+r=0 x=0 y=1
+rechecked witnesses 10
+Counter({'unsat': 55, 'sat': 10})
+'Matching.split' depends on axioms: [propext, Quot.sound]
+'Matching.equalMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Matching.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Matching.commonShift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Matching.sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Matching.heavyPartner' depends on axioms: [propext, Quot.sound]
+'Matching.vectorQuartic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Matching.hyperSextic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Matching.vectorSextic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Matching.pullback' depends on axioms: [propext, Quot.sound]
+'Matching.hyperOnG' depends on axioms: [propext, Quot.sound]
+'Matching.noCancel' depends on axioms: [propext, Quot.sound]
+'Matching.tensionTune' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Matching.bothPrescriptions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Matching.magneticConstraint' depends on axioms: [propext, Quot.sound]
+'Matching.eos' depends on axioms: [propext, Quot.sound]
+'Matching.ward' depends on axioms: [propext, Quot.sound]
+'Matching.branch' depends on axioms: [propext, Quot.sound]
+'Matching.saddle' does not depend on any axioms
+'Matching.sameChirality' does not depend on any axioms
+'Matching.accidental' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Band.low32' depends on axioms: [propext]
+'Band.low64' depends on axioms: [propext]
+'Band.high32' depends on axioms: [propext]
+'Band.high64' depends on axioms: [propext]
+'Band.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Band.register' does not depend on any axioms
+'Band.boundary' depends on axioms: [propext, Quot.sound]
+'Band.wraps' depends on axioms: [propext, Quot.sound]
+'Band.offset' depends on axioms: [propext, Quot.sound]
+'Band.harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Band.twoBias' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Band.ends' depends on axioms: [propext, Quot.sound]
+B.sha256: OK
+Band.lean: OK
+Band.log: OK
+Matching.lean: OK
+Matching.log: OK
+README.md: OK
+attempts.csv: OK
+b1_metric.log: OK
+b1_metric.py: OK
+b1_metric.txt: OK
+b2_disp.log: OK
+b2_disp.py: OK
+b2_disp.txt: OK
+b3_clock.log: OK
+b3_clock.py: OK
+b3_clock.txt: OK
+b4_qed.log: OK
+b4_qed.py: OK
+b4_qed.txt: OK
+b5_sextic.log: OK
+b5_sextic.py: OK
+b5_sextic.txt: OK
+b6_var.log: OK
+b6_var.py: OK
+b6_var.txt: OK
+b7_kappa.log: OK
+b7_kappa.py: OK
+b7_kappa.txt: OK
+b8_profile.log: OK
+b8_profile.py: OK
+b8_profile.txt: OK
+chart.py: OK
+clocks.md: OK
+closure.csv: OK
+closure.log: OK
+closure.py: OK
+coefficients.csv: OK
+comparison.png: OK
+drift.csv: OK
+environment.txt: OK
+expected.log: OK
+freeze.sha256: OK
+geometry.log: OK
+geometry.py: OK
+indices.csv: OK
+kappa.csv: OK
+loops.log: OK
+loops.py: OK
+matching.md: OK
+next.md: OK
+observer.log: OK
+observer.py: OK
+profiles.csv: OK
+profiles.log: OK
+profiles.py: OK
+protocol.md: OK
+queries.smt2: OK
+review.md: OK
+rigidity.md: OK
+signature.md: OK
+simulate.sh: OK
+solver.log: OK
+solver.py: OK
+standalone.log: OK
+verify.sh: OK

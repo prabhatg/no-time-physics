@@ -1,0 +1,97 @@
+j,mode,offset,direction,error_sign,case,disposition
+1,32,0,-1,-1,valid,hit
+1,32,0,-1,0,valid,hit
+1,32,0,-1,1,valid,hit
+1,32,0,1,-1,valid,hit
+1,32,0,1,0,valid,hit
+1,32,0,1,1,valid,hit
+1,32,1/4,-1,-1,valid,hit
+1,32,1/4,-1,0,valid,hit
+1,32,1/4,-1,1,valid,hit
+1,32,1/4,1,-1,valid,hit
+1,32,1/4,1,0,valid,hit
+1,32,1/4,1,1,valid,hit
+1,32,127/128,-1,-1,valid,hit
+1,32,127/128,-1,0,valid,hit
+1,32,127/128,-1,1,valid,hit
+1,32,127/128,1,-1,valid,hit
+1,32,127/128,1,0,valid,hit
+1,32,127/128,1,1,valid,hit
+1,32,0,1,0,no profile,abstain
+1,32,0,1,0,wrong spatial order,miss
+1,32,0,1,0,lost gauge cycle,miss
+1,32,0,1,0,flagged loss,revoke
+1,32,0,1,0,stopped,unresolved
+1,32,0,1,0,lost terminal,missing
+1,64,0,-1,-1,valid,hit
+1,64,0,-1,0,valid,hit
+1,64,0,-1,1,valid,hit
+1,64,0,1,-1,valid,hit
+1,64,0,1,0,valid,hit
+1,64,0,1,1,valid,hit
+1,64,1/4,-1,-1,valid,hit
+1,64,1/4,-1,0,valid,hit
+1,64,1/4,-1,1,valid,hit
+1,64,1/4,1,-1,valid,hit
+1,64,1/4,1,0,valid,hit
+1,64,1/4,1,1,valid,hit
+1,64,127/128,-1,-1,valid,hit
+1,64,127/128,-1,0,valid,hit
+1,64,127/128,-1,1,valid,hit
+1,64,127/128,1,-1,valid,hit
+1,64,127/128,1,0,valid,hit
+1,64,127/128,1,1,valid,hit
+1,64,0,1,0,no profile,abstain
+1,64,0,1,0,wrong spatial order,miss
+1,64,0,1,0,lost gauge cycle,miss
+1,64,0,1,0,flagged loss,revoke
+1,64,0,1,0,stopped,unresolved
+1,64,0,1,0,lost terminal,missing
+2,32,0,-1,-1,valid,hit
+2,32,0,-1,0,valid,hit
+2,32,0,-1,1,valid,hit
+2,32,0,1,-1,valid,hit
+2,32,0,1,0,valid,hit
+2,32,0,1,1,valid,hit
+2,32,1/4,-1,-1,valid,hit
+2,32,1/4,-1,0,valid,hit
+2,32,1/4,-1,1,valid,hit
+2,32,1/4,1,-1,valid,hit
+2,32,1/4,1,0,valid,hit
+2,32,1/4,1,1,valid,hit
+2,32,127/128,-1,-1,valid,hit
+2,32,127/128,-1,0,valid,hit
+2,32,127/128,-1,1,valid,hit
+2,32,127/128,1,-1,valid,hit
+2,32,127/128,1,0,valid,hit
+2,32,127/128,1,1,valid,hit
+2,32,0,1,0,no profile,abstain
+2,32,0,1,0,wrong spatial order,miss
+2,32,0,1,0,lost gauge cycle,miss
+2,32,0,1,0,flagged loss,revoke
+2,32,0,1,0,stopped,unresolved
+2,32,0,1,0,lost terminal,missing
+2,64,0,-1,-1,valid,hit
+2,64,0,-1,0,valid,hit
+2,64,0,-1,1,valid,hit
+2,64,0,1,-1,valid,hit
+2,64,0,1,0,valid,hit
+2,64,0,1,1,valid,hit
+2,64,1/4,-1,-1,valid,hit
+2,64,1/4,-1,0,valid,hit
+2,64,1/4,-1,1,valid,hit
+2,64,1/4,1,-1,valid,hit
+2,64,1/4,1,0,valid,hit
+2,64,1/4,1,1,valid,hit
+2,64,127/128,-1,-1,valid,hit
+2,64,127/128,-1,0,valid,hit
+2,64,127/128,-1,1,valid,hit
+2,64,127/128,1,-1,valid,hit
+2,64,127/128,1,0,valid,hit
+2,64,127/128,1,1,valid,hit
+2,64,0,1,0,no profile,abstain
+2,64,0,1,0,wrong spatial order,miss
+2,64,0,1,0,lost gauge cycle,miss
+2,64,0,1,0,flagged loss,revoke
+2,64,0,1,0,stopped,unresolved
+2,64,0,1,0,lost terminal,missing
