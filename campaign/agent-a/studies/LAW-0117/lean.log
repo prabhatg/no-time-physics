@@ -1,0 +1,14 @@
+'Receiver.collision' does not depend on any axioms
+'Receiver.postprocess' does not depend on any axioms
+'Receiver.randomTape' depends on axioms: [propext, Quot.sound]
+'Receiver.overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Receiver.disjoint' depends on axioms: [propext, Quot.sound]
+'Receiver.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Receiver.subdivide' depends on axioms: [propext, Quot.sound]
+'Receiver.flip' depends on axioms: [propext, Quot.sound]
+'Receiver.reverseArms' depends on axioms: [propext, Quot.sound]
+'Receiver.quietPair' depends on axioms: [propext, Quot.sound]
+'Receiver.quadratic' depends on axioms: [propext, Quot.sound]
+'Receiver.recoilWork' depends on axioms: [propext, Quot.sound]
+'Receiver.stepLedger' depends on axioms: [propext, Quot.sound]
+'Receiver.complete' depends on axioms: [propext, Quot.sound]
