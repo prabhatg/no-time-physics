@@ -1,5 +1,7 @@
 # Evidence through T625 and G654 · B233 three of five
 
+**Can a closed observer act on a forecast?** [LAW-0124](evidence-law-0124.md) links an autonomous selector to a signed energy transfer. Resonance can suppress access exponentially, and increased energy can reduce recoverable work. [Report](../campaign/agent-a/studies/LAW-0124/README.md) · [Replay](../campaign/agent-a/archives/LAW-0124-replay.zip) · [LAW-0125 receiver](../campaign/agent-a/studies/LAW-0124/next.md) No T/G allocation.
+
 **Can memory bias a clock-free forecast?** [LAW-0123](evidence-law-0123.md) finds 31.20% or 68.80% agreement at identical completion rates. A finite memory retains the sign across three more exchanges, subject to reversal. [Report](../campaign/agent-a/studies/LAW-0123/README.md) · [Replay](../campaign/agent-a/archives/LAW-0123-replay.zip) · [LAW-0124 finite return](../campaign/agent-a/studies/LAW-0123/next.md) No T/G allocation.
 
 **Can a finite conductor supply its own forecast events?** [LAW-0122](evidence-law-0122.md) derives a sharp pair-calibration bound and a signed rotor response. A detector that leaks just one occupation bit changes the unresolved fraction tenfold. [Report](../campaign/agent-a/studies/LAW-0122/README.md) · [Replay](../campaign/agent-a/archives/LAW-0122-replay.zip) · [LAW-0123 finite memory](../campaign/agent-a/studies/LAW-0122/next.md) No T/G allocation.

@@ -1,0 +1,63 @@
+shell_4_3_1_1 unsat
+shell_4_3_2_1 sat
+[('h', '1'), ('j', '2'), ('k', '0'), ('l', '0')]
+shell_4_3_3_2 sat
+[('h', '2'), ('j', '3'), ('k', '0'), ('l', '0')]
+shell_4_3_5_3 unsat
+shell_4_3_201_100 unsat
+shell_17_11_1_1 unsat
+shell_17_11_2_1 sat
+[('h', '1'), ('j', '2'), ('k', '0'), ('l', '0')]
+shell_17_11_3_2 sat
+[('h', '2'), ('j', '3'), ('k', '0'), ('l', '0')]
+shell_17_11_5_3 unsat
+shell_17_11_201_100 unsat
+shell_80_63_1_1 unsat
+shell_80_63_2_1 sat
+[('h', '1'), ('j', '2'), ('k', '0'), ('l', '0')]
+shell_80_63_3_2 sat
+[('h', '2'), ('j', '3'), ('k', '0'), ('l', '0')]
+shell_80_63_5_3 unsat
+shell_80_63_201_100 unsat
+parity_exclude1 unsat
+support1 sat
+[('p0', '1/8'), ('p1', '0'), ('p10', '1/8'), ('p11', '0'), ('p12', '1/8'), ('p13', '0'), ('p14', '0'), ('p15', '1/8'), ('p2', '0'), ('p3', '1/8'), ('p4', '0'), ('p5', '1/8'), ('p6', '1/8'), ('p7', '0'), ('p8', '0'), ('p9', '1/8')]
+parity_exclude-1 unsat
+support-1 sat
+[('p0', '0'), ('p1', '1/8'), ('p10', '0'), ('p11', '1/8'), ('p12', '0'), ('p13', '1/8'), ('p14', '1/8'), ('p15', '0'), ('p2', '1/8'), ('p3', '0'), ('p4', '1/8'), ('p5', '0'), ('p6', '0'), ('p7', '1/8'), ('p8', '1/8'), ('p9', '0')]
+passive_steering sat
+[('mm', '1'), ('mp', '-1'), ('pm', '-1'), ('pp', '1')]
+intervention_excludes unsat
+illegal_before_arm unsat
+gate_energy unsat
+gate_range unsat
+charge_and_deposit unsat
+rank_one_gap unsat
+square_merge unsat
+signed_loss unsat
+factorized_score unsat
+score_shift unsat
+mirror_pool unsat
+fair_cancel unsat
+postselection unsat
+phase_shift_identity unsat
+sign_noise unsat
+clock_norm unsat
+chiral_edge unsat
+equal_gaps unsat
+force_readout unsat
+load_threshold unsat
+agreement_enclosure unsat
+fourth_phase_rival unsat
+offset_reversal unsat
+action_pool_positive unsat
+variance unsat
+field_exchange unsat
+spin_transfer unsat
+all_120_permutations unsat
+one_copy_loses unsat
+two_moment_floor unsat
+ordering unsat
+nonnegative_extremum unsat
+sharp_certificate unsat
+total 53 sat 9 unsat 44
