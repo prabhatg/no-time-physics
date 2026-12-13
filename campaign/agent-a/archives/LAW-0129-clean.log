@@ -1,0 +1,199 @@
+Cone.lean: OK
+Cone.log: OK
+Flux.lean: OK
+Flux.log: OK
+README.md: OK
+bridge.log: OK
+bridge.py: OK
+chart.py: OK
+closed.csv: OK
+comparison.png: OK
+cone.csv: OK
+convergence.csv: OK
+covariance.csv: OK
+drift.csv: OK
+electric.md: OK
+environment.txt: OK
+expected.log: OK
+freeze.sha256: OK
+instrument.log: OK
+instrument.py: OK
+law.log: OK
+law.py: OK
+laws.csv: OK
+ledger.csv: OK
+loop.log: OK
+loop.py: OK
+mesh.csv: OK
+next.md: OK
+phase.csv: OK
+physics.md: OK
+positivity.csv: OK
+protocol.md: OK
+pulse.csv: OK
+queries.smt2: OK
+readout.csv: OK
+recoil.csv: OK
+reference.csv: OK
+relativity.md: OK
+replay.md: OK
+response.csv: OK
+review.md: OK
+simulate.sh: OK
+solver.log: OK
+solver.py: OK
+spin.csv: OK
+standalone.log: OK
+transfer.md: OK
+verify.sh: OK
+work.csv: OK
+wrap.csv: OK
+protocol.md: OK
+laws 13 transfers 156 fourth-energy witnesses 1/2 7/2
+character checks 40 finite positivity tests 39
+phase convergence [{'cut': 8, 'phaseMax': np.float64(2.681188604469753e-13)}, {'cut': 16, 'phaseMax': np.float64(3.1086244689504383e-15)}, {'cut': 32, 'phaseMax': np.float64(2.7755575615628914e-15)}]
+paid convergence 8 2.999822612537173e-12
+paid convergence 16 2.8705926524708048e-12
+paid convergence 32 3.704592188569222e-12
+343 oblique BI cases max error 3.552713678800501e-15
+{'shape': '32x33x34', 'sites': 35904, 'links': 104446, 'cycleRank': 68543, 'plaquettes': 101279, 'pairs': np.int64(3074), 'shift': 104446, 'defectWorkRange': 4}
+observation partitions, reference bias and signed work pass
+P3 unsat
+P4 unsat
+chordLower unsat
+variance unsat
+pairMixture unsat
+saturate unsat
+cyclic128 unsat
+nonlinear128 unsat
+tight2 unsat
+lo4 unsat
+hi4 unsat
+upperFactor unsat
+momentLow sat
+a=1/5 r=2 u=2 w=1/2 x=0 y=5/2
+momentHigh sat
+a=4/5 r=2 u=2 w=7/2 x=3/2 y=4
+chordAverage unsat
+secondDifference unsat
+loopEnvelope unsat
+loopError unsat
+short unsat
+long unsat
+final unsat
+total unsat
+uniform unsat
+mixed unsat
+mixedGap unsat
+covariance unsat
+odd unsat
+detBound unsat
+attain unsat
+calibrated unsat
+joint sat
+b=1/4 c=0 d=1/4 g=15/2
+gated sat
+a=1/2 n=0 r=7
+chordSum unsat
+orthogonal unsat
+force unsat
+trap unsat
+sourcePhase unsat
+balance unsat
+detStress unsat
+BIstress unsat
+reciprocal unsat
+speed unsat
+causal unsat
+mixedRival unsat
+secondMode sat
+g=1/40 u=4/5 x=2
+inverse unsat
+basis1 unsat
+basis2 unsat
+fullCone unsat
+spinStep unsat
+convexWork unsat
+twoRef unsat
+signWrap sat
+i=3 l=4 o=-2
+contact sat
+a=1/8 x=49/8
+Counter({'unsat': 47, 'sat': 7})
+'Cone.cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cone.square' depends on axioms: [propext, Quot.sound]
+'Cone.det' depends on axioms: [propext, Quot.sound]
+'Cone.eliminate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cone.invert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cone.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cone.parity' depends on axioms: [propext, Quot.sound]
+'Cone.transverse' depends on axioms: [propext]
+'Cone.speed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cone.reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cone.affine' depends on axioms: [propext, Quot.sound]
+'Flux.quadratic' depends on axioms: [propext, Quot.sound]
+'Flux.p2' depends on axioms: [propext, Quot.sound]
+'Flux.p3' depends on axioms: [propext, Quot.sound]
+'Flux.rectangle' depends on axioms: [propext, Quot.sound]
+'Flux.aggregate' depends on axioms: [propext]
+'Flux.saturation' depends on axioms: [propext, Quot.sound]
+'Flux.shift' depends on axioms: [propext, Quot.sound]
+'Flux.steps' depends on axioms: [propext, Quot.sound]
+'Flux.holdout' depends on axioms: [propext, Quot.sound]
+'Flux.curvature' depends on axioms: [propext, Quot.sound]
+'Flux.reverse' depends on axioms: [propext, Quot.sound]
+'Flux.calibrate' depends on axioms: [propext, Quot.sound]
+'Flux.capacity' depends on axioms: [propext, Quot.sound]
+'Flux.translation' depends on axioms: [propext, Quot.sound]
+'Flux.orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Flux.loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cone.lean: OK
+Cone.log: OK
+Flux.lean: OK
+Flux.log: OK
+README.md: OK
+bridge.log: OK
+bridge.py: OK
+chart.py: OK
+closed.csv: OK
+comparison.png: OK
+cone.csv: OK
+convergence.csv: OK
+covariance.csv: OK
+drift.csv: OK
+electric.md: OK
+environment.txt: OK
+expected.log: OK
+freeze.sha256: OK
+instrument.log: OK
+instrument.py: OK
+law.log: OK
+law.py: OK
+laws.csv: OK
+ledger.csv: OK
+loop.log: OK
+loop.py: OK
+mesh.csv: OK
+next.md: OK
+phase.csv: OK
+physics.md: OK
+positivity.csv: OK
+protocol.md: OK
+pulse.csv: OK
+queries.smt2: OK
+readout.csv: OK
+recoil.csv: OK
+reference.csv: OK
+relativity.md: OK
+replay.md: OK
+response.csv: OK
+review.md: OK
+simulate.sh: OK
+solver.log: OK
+solver.py: OK
+spin.csv: OK
+standalone.log: OK
+transfer.md: OK
+verify.sh: OK
+work.csv: OK
+wrap.csv: OK
