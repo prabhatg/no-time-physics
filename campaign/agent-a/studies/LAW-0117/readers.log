@@ -1,0 +1,20 @@
+calibration signs (1, 1, 0, 1)
+V 11
+correct wrong abstain 11 0 0
+correct wrong abstain 11 0 0
+correct wrong abstain 0 0 11
+correct wrong abstain 11 0 0
+H 8
+correct wrong abstain 4 4 0
+correct wrong abstain 4 4 0
+correct wrong abstain 0 0 8
+correct wrong abstain 4 4 0
+threshold calibration 732 1129 1
+paired results at nominal bias
+H0+1+1 H0-1+1 16 0.25 0 732 1129 1 -1 1 -1
+H0+1-1 H0-1-1 16 0.25 0 924 1375 1 -1 1 -1
+H1+1+1 H1-1+1 16 0.25 0 546 1323 1 -1 -1 1
+H1+1-1 H1-1-1 16 0.25 0 699 1576 1 -1 -1 1
+gauge+1 gauge-1 16 0.25 0 732 1129 1 -1 1 -1
+reverse+1 reverse-1 16 0.25 0 732 1129 1 -1 1 -1
+free+1 free-1 16 0.25 0 732 1129 1 -1 1 -1
