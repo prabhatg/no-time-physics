@@ -1,0 +1,13 @@
+'Response.closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Response.twoHelicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Response.positivity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Response.staticAmbiguity' does not depend on any axioms
+'Response.transverse' depends on axioms: [propext, Quot.sound]
+'Response.conserved' depends on axioms: [propext, Quot.sound]
+'Response.normalize' depends on axioms: [propext, Quot.sound]
+'Response.recover' depends on axioms: [propext, Quot.sound]
+'Response.stock' depends on axioms: [propext, Quot.sound]
+'Response.bothOver' does not depend on any axioms
+'Response.undo' depends on axioms: [propext, Quot.sound]
+'Response.path' does not depend on any axioms
+'Response.integrated' depends on axioms: [propext, Quot.sound]

@@ -45,14 +45,14 @@ def current(L,rate):
     err=max(abs(integral-P))
     assert err<1e-6
     return t,J,P,integral,err
-def evaluate(route,L,times):
+def evaluate(route,L,times,afterBoth=False):
     pair=0;w0=0;ledger=np.zeros((len(times),2,4))
     for row in data('inputs'):
         if row['route']!=route:continue
         r={k:float(v) for k,v in row.items() if k!='route'}
         w=r['weight'];w0+=w
         lag=0 if route=='base' else r['lag']
-        A,B=[stock(L,np.maximum(times-d,0),delta[j]*128/L*r['N'+s]/h) for j,(d,s) in enumerate(zip([max(0,-lag),max(0,lag)],'AB'))]
+        A,B=[stock(L,np.maximum(times+(abs(lag) if afterBoth else 0)-d,0),delta[j]*128/L*r['N'+s]/h) for j,(d,s) in enumerate(zip([max(0,-lag),max(0,lag)],'AB'))]
         pair+=w*A[:,0]*B[:,0]
         ledger[:,0]+=w*A
         ledger[:,1]+=w/r['ack']*B

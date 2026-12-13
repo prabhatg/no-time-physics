@@ -74,7 +74,7 @@ def spectrum(n,T):
     return energy.sum(),y.sum(),y@(1/np.tanh(freq/.5))
 def waves():
     matrices={'sphere':np.eye(3),'plus':np.diag([1.,-1,0]),'shear':np.array([[0.,1,0],[1,0,0],[0,0,0]]),'arm':np.diag([1.,0,0]),'paid':np.zeros((3,3))}
-    f,w=table('radiation','source q amplitude grid span energy photons minusLogV visibility warmMinusLogV reversedMinusLogV')
+    f,w=table('radiation','source q amplitude grid span energy modeQuanta minusLogV visibility warmMinusLogV reversedMinusLogV')
     g,v=table('strain','source q retarded hplus hcross breathing xArm yArm diagonal')
     for name,M in matrices.items():
         t,b,err=flux(M[None],16)
