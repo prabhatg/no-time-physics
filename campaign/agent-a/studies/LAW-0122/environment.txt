@@ -1,0 +1,11 @@
+Original platform Linux x86-64
+Python 3.12.16
+numpy 2.3.5
+scipy 1.17.0
+sympy 1.14.0, mpmath 1.3.0
+matplotlib 3.10.8 (DejaVu Sans)
+z3-solver 5.5.0.0, Z3 CLI 5.5.0
+Lean 4.19.0, Std only
+bash, GNU coreutils, diffutils
+No network, random inputs or user data required for replay.
+Run bash verify.sh in the extracted LAW-0122 directory.
