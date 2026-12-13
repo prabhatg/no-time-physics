@@ -98,7 +98,7 @@ class Lines:
             waveError=max(abs(self.work-escaped-self.inside),abs(self.impulse-P-self.inmom)))
 
 def simulate(load=0.,targets=(1,0),poles=(.75,.75),active=False,first=1,gauge=.45,
-             n=4,N=64,reverse=False,feedback=True,light=True):
+             n=4,N=64,reverse=False,feedback=True,light=True,extra=False):
     M,X,D,k,r,C=device(load,targets,poles,active,gauge)
     H=D.T@(k[:,None]*D)
     # Exact affine drift between packet events and radiation kicks.
@@ -130,30 +130,35 @@ def simulate(load=0.,targets=(1,0),poles=(.75,.75),active=False,first=1,gauge=.4
     packets={}
     launches={1:0,-1:0}
     records=[]
-    def launch(side,t):
+    def launch(code,t):
+        side=1 if code>0 else -1
         nonlocal stock,low
         before=z[10]
         z[10]-=side*EP/M[0]
         stock-=EP-side*EP*before+EP**2/(2*M[0])
         low=min(low,stock)
-        launches[side]+=1
-        packets[side]=(side,EP,z[0]-side*t,clocks.copy())
-    def contact(side,t):
+        if abs(code)==1:launches[side]+=1
+        packets[code]=(side,EP,z[0]-side*t,clocks.copy())
+    def contact(code,t):
+        side=1 if code>0 else -1
+        inner=abs(code)>1
         nonlocal stock
-        u,E,offset,entry=packets.pop(side)
+        u,E,offset,entry=packets.pop(code)
         if u==side:
-            j=2 if side==1 else 4
+            j=(5 if side==1 else 7) if inner else (2 if side==1 else 4)
             a=1+u*z[10+j]
             q=4*E/(a+np.sqrt(a*a+4*E/M[j]))
             assert q>E
             z[10+j]+=u*q/M[j]
-            packets[side]=(-u,q-E,X[j]+z[j]+u*t,entry)
+            packets[code]=(-u,q-E,X[j]+z[j]+u*t,entry)
         else:
             before=z[10]
             stock+=E-u*E*before-E**2/(2*M[0])
             z[10]+=u*E/M[0]
-            records.append([side,launches[side],*entry,*clocks,E,z[5]-z[0],t])
-            if launches[side]<22:launch(side,t)
+            records.append([code,1 if inner else launches[side],*entry,*clocks,E,z[5]-z[0],t])
+            if not inner:
+                if extra and launches[side]==1:launch(2*side,t)
+                if launches[side]<22:launch(side,t)
     if light:launch(first,0.)
     second=light
     trigger=(12000-.25)/40000
@@ -167,12 +172,13 @@ def simulate(load=0.,targets=(1,0),poles=(.75,.75),active=False,first=1,gauge=.4
                 def gap(a):
                     return clocks[0]+a/6*(rates(z)+4*rates(advance_trial(a/2))+rates(advance_trial(a)))[0]-trigger
                 if gap(h)>=0:hits.append((brentq(gap,0,h,xtol=1e-15),0))
-            for side,(u,E,offset,entry) in packets.items():
-                j=(2 if side==1 else 4) if u==side else 0
+            for code,(u,E,offset,entry) in packets.items():
+                side=1 if code>0 else -1
+                j=((5 if side==1 else 7) if abs(code)>1 else (2 if side==1 else 4)) if u==side else 0
                 if u*(X[j]+trial[j]-offset)-end<=0:
                     def residual(a):
                         return u*(X[j]+advance_trial(a)[j]-offset)-(t+a)
-                    hits.append((brentq(residual,0,h,xtol=1e-15),side))
+                    hits.append((brentq(residual,0,h,xtol=1e-15),code))
             if not hits:
                 advance(h)
                 break

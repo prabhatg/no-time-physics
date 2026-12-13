@@ -17,7 +17,7 @@ def encode(events,bias=.25):
         t=[math.floor(float(v[f])*scale+bias) for f,scale in zip(
             ('launchA','launchB','receiveA','receiveB'),rates*2)]
         # The second launch is issued at a known comparator crossing, exact in A counts.
-        if j==1 and float(v['launchA'])>0 and bias==.25:t[0]=12000
+        if abs(s)==1 and j==1 and float(v['launchA'])>0 and bias==.25:t[0]=12000
         records.append((s,j,*t,1000,-s*1000,math.floor(float(v['energy'])*1e11+bias)))
     return records
 def digest(r):return hashlib.sha256(json.dumps(r,separators=(',',':')).encode()).hexdigest()
