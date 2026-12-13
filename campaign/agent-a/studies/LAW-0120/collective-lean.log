@@ -1,0 +1,6 @@
+'Collective.square' depends on axioms: [propext, Quot.sound]
+'Collective.scale' depends on axioms: [propext, Quot.sound]
+'Collective.sumSquares' depends on axioms: [propext, Quot.sound]
+'Collective.cauchy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Collective.evenOdd' depends on axioms: [propext, Quot.sound]

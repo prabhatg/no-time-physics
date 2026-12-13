@@ -1,0 +1,178 @@
+LAW-0120-replay.zip: OK
+Collective.lean: OK
+README.md: OK
+Record.lean: OK
+Storage.lean: OK
+adversary.py: OK
+attacks.csv: OK
+bell.csv: OK
+cascade.csv: OK
+cascade.log: OK
+cascade.md: OK
+cascade.py: OK
+cascade.sha256: OK
+collective-lean.log: OK
+collective.csv: OK
+collective.log: OK
+collective.md: OK
+collective.py: OK
+cursor.csv: OK
+environment.txt: OK
+expected.log: OK
+extension.md: OK
+extension.sha256: OK
+figure.py: OK
+freeze.sha256: OK
+gate.csv: OK
+gravity.csv: OK
+history.csv: OK
+history.log: OK
+history.py: OK
+lean.log: OK
+lifetime.csv: OK
+model.md: OK
+next.md: OK
+phase.csv: OK
+prediction.png: OK
+protocol.md: OK
+queries.smt2: OK
+record.log: OK
+replay.md: OK
+reuse.csv: OK
+review.md: OK
+rivals.csv: OK
+simulate.sh: OK
+solver.log: OK
+standalone.log: OK
+stations.log: OK
+stations.py: OK
+theory.md: OK
+transfer.log: OK
+transfer.md: OK
+transfer.py: OK
+verify.sh: OK
+witnesses.log: OK
+witnesses.py: OK
+model.md: OK
+protocol.md: OK
+extension.md: OK
+cascade.md: OK
+120 energy and visibility rows, max closure 4.6629367034256575e-15
+D, ideal S, assigned S 1 2.7755575615628914e-17 0.13800000000000004
+D, ideal S, assigned S 2 1.4142135623730947 1.105322076663197
+D, ideal S, assigned S 3 1.9999999999999987 1.5059999999999993
+D, ideal S, assigned S 4 2.2882456112707357 1.7031599981091836
+D, ideal S, assigned S 6 2.5483247845270682 1.881054152616515
+D, ideal S, assigned S 8 2.6578520975546973 1.9559708347274132
+stationary residual 4.577566798522237e-16
+D=3 prior=1 {'D': 3, 'm': 1, 'branches': 4, 'fixed': np.float64(0.3535533905932734), 'Aonly': np.float64(0.3535533905932734), 'bothBest': np.float64(0.37499999999999967), 'oldParity': np.float64(0.37499999999999967), 'cutoffError': 0.0}
+1 levels at 256, error 0.5 asymptotic ratio 2
+2 levels at 256, error 0.00097562195822641863294945184612321112533342400168695305 asymptotic ratio 0.9990368852238526801402386904301681923414261777274399232
+3 levels at 256, error 0.0000075416387231701662234822293374448555165774412282039 asymptotic ratio 0.988497670723360027244262763717572102268838376663141581
+4 levels at 256, error 8.734581302958003878668648983511461630164244627905E-8 asymptotic ratio 0.9769463812619191333417447761636815349665176506613454165
+5 levels at 256, error 1.3437722324615797870542483336790709402728421382E-9 asymptotic ratio 0.9619096319492324603154401285023508413559710500899520512
+6 levels at 256, error 2.57427449495888061371140032244173786329055878E-11 asymptotic ratio 0.9434815800981597099228905444054288203296314799501362242
+7 levels at 256, error 5.895284561878089511112337384066723591351399E-13 asymptotic ratio 0.9218750470874028364845735989406294673808835342371354488
+147 cases
+mu polarity early and late differences 0.0 1 0.0 0.0
+mu polarity early and late differences 0.0 -1 0.0 0.0
+mu polarity early and late differences 0.6 1 1.456230589874905 -0.023361988072859385
+mu polarity early and late differences 0.6 -1 -1.456230589874905 0.023361988072859385
+mu polarity early and late differences -0.6 1 -1.456230589874905 0.023361988072859385
+mu polarity early and late differences -0.6 -1 1.456230589874905 -0.023361988072859385
+mean signed momentum given + 1.3483616572915786 internal gain 1.358898943540674
+checked 16 bath and rate choices
+survival_after_fill unsat
+same_overflow_different_final unsat
+before_fill_distinct sat
+witness [('d', '3'), ('i', '2'), ('j', '3'), ('m', '2'), ('x', '3'), ('y', '2')]
+spill_exceeds_input unsat
+matched_paths unsat
+capacity_budget unsat
+actuation_before_readiness unsat
+order_without_guard sat
+witness [('i', '1'), ('j', '1'), ('x', '1'), ('y', '1')]
+classical_CHSH unsat
+D4_ideal_gt2 unsat
+D4_loss_below2 unsat
+loss_ledger unsat
+flat_D4_baseline_or_marker sat
+witness [('a', '3/4'), ('b', '0'), ('g', '3/4'), ('p', '7/8'), ('q', '1/2')]
+phase_kick_same_energy sat
+witness [('a', '3/4'), ('b', '-3/4'), ('g', '3/4'), ('p', '7/8'), ('q', '1/8')]
+discharge_rival sat
+witness [('a', '3/4'), ('g', '3/4'), ('h', '-3/4')]
+history_improves unsat
+one_arm_detuning unsat
+energy_bound unsat
+visibility_is_not_energy sat
+witness [('X', '0'), ('Y', '0'), ('p', '1'), ('q', '1')]
+residual_capacity unsat
+polarization unsat
+deficit_sandwich unsat
+even_odd_cell unsat
+parity_cap unsat
+minor unsat
+finite_binomial_bound unsat
+photon_energy unsat
+receiver_mass unsat
+retarded_order unsat
+actuator_swap sat
+witness [('X', '5/4'), ('Y', '-5/4'), ('a', '3/4'), ('p', '5/3')]
+tidal_divergence unsat
+tidal_freedom sat
+witness [('a', '1'), ('k', '0'), ('t', '1')]
+Collective.lean: OK
+README.md: OK
+Record.lean: OK
+Storage.lean: OK
+adversary.py: OK
+attacks.csv: OK
+bell.csv: OK
+cascade.csv: OK
+cascade.log: OK
+cascade.md: OK
+cascade.py: OK
+cascade.sha256: OK
+collective-lean.log: OK
+collective.csv: OK
+collective.log: OK
+collective.md: OK
+collective.py: OK
+cursor.csv: OK
+environment.txt: OK
+expected.log: OK
+extension.md: OK
+extension.sha256: OK
+figure.py: OK
+freeze.sha256: OK
+gate.csv: OK
+gravity.csv: OK
+history.csv: OK
+history.log: OK
+history.py: OK
+lean.log: OK
+lifetime.csv: OK
+model.md: OK
+next.md: OK
+phase.csv: OK
+prediction.png: OK
+protocol.md: OK
+queries.smt2: OK
+record.log: OK
+replay.md: OK
+reuse.csv: OK
+review.md: OK
+rivals.csv: OK
+simulate.sh: OK
+solver.log: OK
+standalone.log: OK
+stations.log: OK
+stations.py: OK
+theory.md: OK
+transfer.log: OK
+transfer.md: OK
+transfer.py: OK
+verify.sh: OK
+witnesses.log: OK
+witnesses.py: OK

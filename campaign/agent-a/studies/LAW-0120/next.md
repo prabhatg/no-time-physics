@@ -1,0 +1,7 @@
+# LAW-0121 proposal • Where does the lost phase go?
+
+Can one local, reversible emitter and receiver law determine the path information leaked into the bath, the energy it delivers, the sign of recoil and the lifetime of a usable record? LAW-0120 supplies a one-way generator. Its perfect directionality and its choice of environmental tags are the largest independent inputs.
+
+Replace the classical jump rule by a finite thermal lead with a microscopically reversible source, working store and memory. Prepare the lead with a measured spectrum and initial entropy. Demand a conserved current across the source, lead and detector. Obtain the record-retention window, reverse probability, joint recoil and phase contrast from that interaction. Allow thermal and coherent rival leads with the same energy flux. Require predictions to be committed on a physical arrival and record any recrossing that erases them. Account for preparation and reset, and derive the controller's contribution to stress before transferring a response to gravity.
+
+Predeclare a test where two calorimeters agree on the energy carried away. Predict the overlap of the two possible outgoing bath states independently and compare it with interference in the retained records. If an energy-matched rival also matches the measured bath overlap but reverses the signed recoil or erases the record earlier, the proposed common dynamics fails. Keep fundamental, relational and emergent time open. This is a proposal only.

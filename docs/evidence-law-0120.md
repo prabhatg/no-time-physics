@@ -1,0 +1,7 @@
+# LAW-0120 • Finite reference and a committed forecast
+
+[Report](../campaign/agent-a/studies/LAW-0120/README.md) · [Analytic bounds](../campaign/agent-a/studies/LAW-0120/theory.md) · [Collective sign theorem](../campaign/agent-a/studies/LAW-0120/collective.md) · [Review](../campaign/agent-a/studies/LAW-0120/review.md) · [Verification](../campaign/agent-a/studies/LAW-0120/replay.md) · [ZIP](../campaign/agent-a/archives/LAW-0120-replay.zip) · [SHA-256](../campaign/agent-a/archives/LAW-0120-replay.sha256) · [Clean replay](../campaign/agent-a/archives/LAW-0120-clean.log) · [Previous](evidence-law-0119.md)
+
+In the absorbing model, the correlation of two local sign readings is bounded by the mean energy gain divided by the gap. For four levels the ideal probability of agreement falls from 90.45% to 50% after three uses without reset. After the specified independent erasures and common availability loss, correct first-pair forecasts account for 61.87% of opportunities. A one-way model can commit A before B without an elapsed-time input. A bath recording which input path occurred eliminates the advantage at unchanged heat. The theory assumes shared relative coherence, an irreversible channel and a signed actuator calibration. No T/G numbers assigned.
+
+The [next proposal](../campaign/agent-a/studies/LAW-0120/next.md) asks whether a microscopic thermal lead can predict path leakage, recoil and record survival together. The [recovered LAW-0119 archive](../campaign/agent-a/archives/LAW-0119-clean.log) also passed clean replay.
