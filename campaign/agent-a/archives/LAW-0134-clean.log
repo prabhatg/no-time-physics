@@ -1,0 +1,275 @@
+B.sha256: OK
+B_cones.log: OK
+B_cones.py: OK
+B_cones.txt: OK
+B_law132.log: OK
+B_law132.py: OK
+B_law132.txt: OK
+Metric.lean: OK
+Metric.log: OK
+README.md: OK
+Readout.lean: OK
+Readout.log: OK
+Transfer.lean: OK
+Transfer.log: OK
+attempts.csv: OK
+audit.log: OK
+audit.py: OK
+challenge.md: OK
+chart.py: OK
+clocks.log: OK
+clocks.md: OK
+clocks.py: OK
+comparison.png: OK
+environment.txt: OK
+exchange.csv: OK
+exchange.log: OK
+exchange.md: OK
+exchange.py: OK
+expected.log: OK
+extension.md: OK
+extension.sha256: OK
+freeze.sha256: OK
+gradient.csv: OK
+metric.md: OK
+next.md: OK
+pressure.csv: OK
+protocol.md: OK
+queries.smt2: OK
+reply.md: OK
+response.log: OK
+response.py: OK
+review.md: OK
+simulate.sh: OK
+solver.log: OK
+solver.py: OK
+standalone.log: OK
+symbol.log: OK
+symbol.py: OK
+symbols.csv: OK
+uniform.csv: OK
+verify.sh: OK
+protocol.md: OK
+extension.md: OK
+B_cones.py: OK
+B_law132.py: OK
+B_cones.txt: OK
+B_law132.txt: OK
+legal edges 24 counts [39, 40, 41]
+determinantal counterexample N, variance, residual vs log 8 0.4323882194 0.2216967411
+determinantal counterexample N, variance, residual vs log 64 0.6433916655 0.2220087088
+determinantal counterexample N, variance, residual vs log 256 0.7838575070 0.2220135648
+determinantal counterexample N, variance, residual vs log 1024 0.9243187962 0.2220138685
+B diagnostics L_BI {'rejected': 8, 'positive_2': 192}
+B diagnostics L_EH {'positive_2': 177, 'rejected': 22, 'positive_3': 1}
+K range over all S0, N=64: 39 41
+residues S mod 8 advance by 5 each step (period 8): True
+random-supply Var(K-5N/8), N= 64 0.79
+random-supply Var(K-5N/8), N= 256 2.68
+random-supply Var(K-5N/8), N= 1024 10.6
+Born-Infeld: max polarization speed split 1.35e-07, max speed 0.9998
+Euler-Heisenberg-like: max polarization speed split 5.41e-01, max speed 0.9998
+60 exact systems, gradient ranks 0 through 4, 4 field cases, 3 covectors
+critical failure, Euclidean controls and open vs induced spinor cones verified
+parallel E,B 0 symbol determinant (25*w - 16)**2*(25*w + 16)**2/160000
+parallel E,B 10/243 symbol determinant (25*w - 16)*(25*w + 16)*(6394*w**2 - 2335)/1600000
+quartic magnetic indices recovered by Hessian
+exact breather equation and three optical Sturm-Liouville residuals zero
+u 0 parallel/perpendicular 1.0 z drift 0.0
+u 0.01 parallel/perpendicular 0.9962893663973384 z drift -3.918429084410634
+u 0.5625 parallel/perpendicular 0.8646754023342338 z drift -142.9027751350491
+u 1 parallel/perpendicular 0.8083648888617517 z drift -202.3666773619902
+y 1 drift 0.5
+z 1 drift 0.0
+y 2 drift 0.2500443839502971
+z 2 drift 0.0
+bounded readout checks 324
+Schur determinant, inverse currents, Gauss constraint and normal metric
+graph root, two component currents and energy pullback identities
+scalar-gauge 1 1/2 mutual phase -1/4 raw phase -1/8
+scalar-gauge 1/2 1 mutual phase 1/4 raw phase 1/8
+scalar-gauge 1 1 mutual phase 0 raw phase 0
+scalar-scalar 1 1/2 mutual phase -1/4 raw phase -1/8
+scalar-scalar 1/2 1 mutual phase 1/4 raw phase 1/8
+scalar-scalar 1 1 mutual phase 0 raw phase 0
+six two-pass records, reflected energy and optical pressure
+single residual 0
+masked residual 0
+flat_EH residual -8*m**4
+open_EH residual sqrt(3)*m**4*(10*m**2 - 13)/(3*(2*m**2 + 1)**4)
+induced_EH residual -13*sqrt(3)*m**4/3
+spinor fourth order polynomial x**4 + 5*x**2*y**2 + y**4
+tesla eV^2, BI tesla, BI V/m, critical tesla 195.3527712285779 5.118944531531229e+19 1.5346209634734056e+28 4414005218.76114
+tesla 1 BI common shift 1.9081352613342545e-40 QED leading split 3.974005991475927e-24
+tesla 2.5 BI common shift 1.1925845383339092e-39 QED leading split 2.483753744672455e-23
+tesla 10 BI common shift 1.9081352613342547e-38 QED leading split 3.974005991475928e-22
+electric squared fraction 1e20 V/m 4.246173610962888e-17
+rank-update unsat
+sqrt-symbol unsat
+gauge-ray unsat
+only-gauge unsat
+null-constraint unsat
+euclidean unsat
+magnetic-causality unsat
+different-spinor unsat
+singular unsat
+quartic-match unsat
+loop-cannot-cancel unsat
+parallel-slower unsat
+rank-two-blind unsat
+hidden-rank-rival sat
+w=1/16 x=354925/1034992
+fixed-witness unsat
+mixed-causal unsat
+coefficient-rival sat
+a=1/2 b=7/8
+minimal-g sat
+b=3/4 x=16/25
+fixed-rod-slows unsat
+fixed-mass-shifts unsat
+common-cone-shift sat
+d=25/16 x=4/5
+constant-ratio-wrong-reason sat
+d=25/16 x=4/5 y=4/5
+positive-drift-1 unsat
+ratio-symmetry-1 unsat
+drift-bound-1 unsat
+guard-1 unsat
+positive-drift-2 unsat
+ratio-symmetry-2 unsat
+drift-bound-2 unsat
+guard-2 unsat
+positive-drift-3 unsat
+ratio-symmetry-3 unsat
+drift-bound-3 unsat
+positive-drift-4 unsat
+ratio-symmetry-4 unsat
+drift-bound-4 unsat
+positive-drift-8 unsat
+ratio-symmetry-8 unsat
+drift-bound-8 unsat
+positive-drift-16 unsat
+ratio-symmetry-16 unsat
+drift-bound-16 unsat
+count-guard unsat
+separation unsat
+hidden-loss sat
+x=1/2 y=-1/2
+regular-branch unsat
+optical-identity unsat
+trace-area unsat
+second-pass unsat
+absolute-meter unsat
+equal-delay sat
+a=1/4 b=1/4
+tiny sat
+a=1/1024
+packet-1-1 unsat
+packet-1-2 unsat
+packet-1-4 unsat
+packet-2-1 unsat
+packet-2-2 unsat
+packet-2-4 unsat
+packet-4-1 unsat
+packet-4-2 unsat
+packet-4-4 unsat
+one-invariant unsat
+flat-residual unsat
+induced-residual unsat
+pure-B-misses-P sat
+p=0 t=0 w=1
+replayed 9 witnesses
+Counter({'unsat': 56, 'sat': 9})
+'Metric.factor' does not depend on any axioms
+'Metric.reverseFactor' does not depend on any axioms
+'Metric.productRight' does not depend on any axioms
+'Metric.productLeft' does not depend on any axioms
+'Metric.inverseRight' does not depend on any axioms
+'Metric.inverseLeft' does not depend on any axioms
+'Metric.unique' does not depend on any axioms
+'Metric.pullback' does not depend on any axioms
+'Metric.kernel' does not depend on any axioms
+'Metric.nilpotentMode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Metric.modeChange' does not depend on any axioms
+'Readout.separated' depends on axioms: [propext, Quot.sound]
+'Readout.halfGuard' depends on axioms: [propext, Quot.sound]
+'Readout.missingCycle' depends on axioms: [propext, Quot.sound]
+'Readout.offset' depends on axioms: [propext, Quot.sound]
+'Readout.alias' depends on axioms: [propext, Quot.sound]
+'Readout.capacity' depends on axioms: [propext, Quot.sound]
+'Readout.guardSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Readout.pythagoras' depends on axioms: [propext, Quot.sound]
+'Readout.chosenRatio' does not depend on any axioms
+'Readout.chosenDrift' does not depend on any axioms
+'Readout.exactHalf' depends on axioms: [propext, Quot.sound]
+'Readout.fastMode' does not depend on any axioms
+'Readout.identicalLaunch' depends on axioms: [propext, Quot.sound]
+'Readout.opposedPorts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Readout.eighth' depends on axioms: [propext, Quot.sound]
+'Readout.sumShift' depends on axioms: [propext, Quot.sound]
+'Readout.block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transfer.compose' depends on axioms: [propext, Quot.sound]
+'Transfer.ledger' depends on axioms: [propext, Quot.sound]
+'Transfer.singlePass' depends on axioms: [propext, Quot.sound]
+'Transfer.doublePass' depends on axioms: [propext, Quot.sound]
+'Transfer.observable' depends on axioms: [propext, Quot.sound]
+'Transfer.blind' depends on axioms: [propext, Quot.sound]
+'Transfer.direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transfer.phaseGuard' depends on axioms: [propext, Quot.sound]
+'Transfer.noOverlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transfer.commonTerm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transfer.birefringent' depends on axioms: [propext, Quot.sound]
+'Transfer.singleInvariant' depends on axioms: [propext, Quot.sound]
+'Transfer.pureQuartic' depends on axioms: [propext, Quot.sound]
+'Transfer.volumeQuartic' depends on axioms: [propext, Quot.sound]
+B.sha256: OK
+B_cones.log: OK
+B_cones.py: OK
+B_cones.txt: OK
+B_law132.log: OK
+B_law132.py: OK
+B_law132.txt: OK
+Metric.lean: OK
+Metric.log: OK
+README.md: OK
+Readout.lean: OK
+Readout.log: OK
+Transfer.lean: OK
+Transfer.log: OK
+attempts.csv: OK
+audit.log: OK
+audit.py: OK
+challenge.md: OK
+chart.py: OK
+clocks.log: OK
+clocks.md: OK
+clocks.py: OK
+comparison.png: OK
+environment.txt: OK
+exchange.csv: OK
+exchange.log: OK
+exchange.md: OK
+exchange.py: OK
+expected.log: OK
+extension.md: OK
+extension.sha256: OK
+freeze.sha256: OK
+gradient.csv: OK
+metric.md: OK
+next.md: OK
+pressure.csv: OK
+protocol.md: OK
+queries.smt2: OK
+reply.md: OK
+response.log: OK
+response.py: OK
+review.md: OK
+simulate.sh: OK
+solver.log: OK
+solver.py: OK
+standalone.log: OK
+symbol.log: OK
+symbol.py: OK
+symbols.csv: OK
+uniform.csv: OK
+verify.sh: OK
