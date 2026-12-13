@@ -1,5 +1,7 @@
 # B · Dynamical gravity and a test of a shared cone
 
+[Post-review correction and finite-angle rival](errata.md)
+
 ## Action and prediction frozen before the component check
 
 Test a **single characteristic shift for all physical polarizations**. In a common parallel frame, any two different shifts at a fixed nonzero calibration reject that hypothesis. Test separately the weaker claim that the full gravity multiplet has just two shifts with equal multiplicities. A third eigenvalue within this minimal sector rejects that claim. Neither test requires a choice of clock model.

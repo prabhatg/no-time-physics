@@ -1,6 +1,8 @@
 # LAW-0142 · Can one corrected geometry carry gravity, light and matter?
 
-[One-page status before this study](../../../../STATUS.md) · [Revised plan](plan.md) · [Challenge ledger](review.md)
+[Current one-page status](../../../../STATUS.md) · [Revised plan](plan.md) · [Challenge ledger](review.md)
+
+**[Post-review corrections on conversion, causality and scope](errata.md)**
 
 **A single corrected cone fails in the five-dimensional model. A more restrictive pattern survives.** When the graviton and its gauge partner propagate across a vacuum gravitational wave, the eight physical bosonic modes split into two groups of four. A scalar creates a structural obstacle to keeping just those two branches. This is a conditional analytical prediction, with no claim of experimental discovery or priority.
 
@@ -10,7 +12,7 @@ In the rigid D3/D7/O7 model the relative scalar gap is $G(0)=-2+\delta_N/2$ unde
 
 $$\delta_N=-\frac{32(1+2\ln2)}{3\pi^2}(N+1)g^2+O(g^4).$$
 
-Only the sum in fixed physical canonical variables is coordinate independent. **87.14%** comes from converting the kinetic normalization. The remaining **12.86%** vertex passes a new [SU(n) benchmark](benchmark-results.md) at six ranks including the different large-n power laws. The finite values reconstruct regulator factors omitted in the published comparison. They do not independently verify the whole USp vertex, which still lacks a second-gauge on-shell calculation.
+Only the sum in fixed physical canonical variables is coordinate independent. **87.14%** comes from converting the kinetic normalization. The remaining **12.86%** vertex passes a reconstructed [SU(n) benchmark](benchmark-results.md) at six ranks including the different large-n power laws. Only poles and rank scaling are published comparisons. The finite values reconstruct regulator factors omitted in the published comparison. They do not independently verify the whole USp vertex, which still lacks a second-gauge on-shell calculation.
 
 At sufficiently weak coupling either sign of a small correction leaves the gap negative. The sign determines which way it moves. At finite string scale the classical brane term selects a more probe-localized mode. The example with one spectator and string coupling .01 crosses at roughly **0.061–0.064** in normalized separation, from disk plus loop to a conditional insertion of the rigid correction. This is truncation sensitivity. The sign is regime dependent. [Roots](roots.log) · [Nonforward obstruction and angular prediction](scattering.md)
 
@@ -18,7 +20,7 @@ At sufficiently weak coupling either sign of a small correction leaves the gap n
 
 Use a separate known action, minimal ungauged five-dimensional supergravity with its supersymmetric curvature-squared invariant. The Einstein and gauge fields are dynamical and mix in a freely specified incoming gravitational wave that solves the background equations. There is no identification between its graviphoton, the rigid probe photon and measured electromagnetism. No compactification relating their couplings has been established.
 
-For the real traceless three-axis tidal tensor T, the first-order correction to the physical wave operator is $4\alpha M(T)\partial_v^2$ where $\alpha$ is an unknown length squared. Both the direct variation and a separate spin-3/2 construction give
+For the real traceless three-axis tidal tensor T, the first-order correction to the physical wave operator is $4\alpha M(T)\partial_v^2$ where $\alpha$ is an unknown length squared. One branch is locally superluminal relative to the background for either nonzero sign of the coupling. Both the direct variation and a separate spin-3/2 construction give
 
 $$M(T)^2=\frac23\mathrm{tr}(T^2)I_8,\qquad \mathrm{tr}M(T)=0.$$
 
@@ -28,9 +30,9 @@ Thus the characteristic shifts are $\pm\sqrt{2\mathrm{tr}(T^2)/3}$ in units of t
 
 [Field equations and inverse test](gravity.md) · [Tensor checks](gravity.log) · [Independent spin construction](multiplet.log) · [Figure data](branches.csv)
 
-**Cross-field prediction.** For a weak pulse with fixed axes and tides proportional to $(1,-1,0)$, three orthogonal graviphoton inputs give graviton conversion weights in the ratio **1 : 1 : 4**. For any fixed tidal shape the small-angle average conversion is half the squared pulse angle, where the eigenphase split is twice that angle. Reversing the species gives three tenths instead, consistent with counting all incoming modes. These are flux predictions in the stated low-energy geometric-optics window. No detector, universal front speed or UV causality result follows.
+**Conversion and phase.** For a weak pulse with fixed axes and tides proportional to $(1,-1,0)$, three orthogonal graviphoton inputs give graviton conversion weights in the ratio **1 : 1 : 4**. At small angle this follows from covariance whenever mixing is present. Even the finite-angle law admits a rival with different phases. For any fixed tidal shape the small-angle average conversion is half the squared pulse angle, where the eigenphase split is twice that angle. Reversing the species gives three tenths instead, consistent with counting all incoming modes. These are flux predictions in the stated low-energy geometric-optics window. No detector, universal front speed or UV causality result follows.
 
-## The matter obstruction
+## Limits of the two-branch ansatz
 
 A freely propagating scalar adds an unshifted branch. In a bosonic rival with a scalar coupling to Gauss–Bonnet, a generic tide gives **five distinct shifts**. The [matter calculation](matter.md) gives the cubic that predicts the extra three and a counterexample to testing only axially symmetric waves.
 
