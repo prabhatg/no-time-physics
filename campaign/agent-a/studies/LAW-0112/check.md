@@ -1,0 +1,3 @@
+# Validation after distributed capture
+
+Repeat the four-site detector with eight orbitals per rail at 128 steps. Resolve which site latched, including misses. Compare to the four-band score within .001, the miss probability within .0001 and the orbital loss within .00001. Compute pair-completion probability without independence of meter clicks. Re-evaluate the same receiver using direct and phase-randomized loading at the remote contact with the sender's original finite splitter. Expect the local advantage over randomized loading and independent lines to exceed .2. Include the discrete reset record of site and sign given setting, separate from all transport records. The reservoir of click times remains implicit. This is a validation chosen after examining four bands.
