@@ -1,0 +1,14 @@
+F(0.01), F(1), F(10): ['5.999272754', '4.02676828', '2.002084273']
+(6-F(r))/r^2 for r=.02,.01,.005: ['7.1539771', '7.2724635', '7.3326847']
+gap N=1 gs=.01 at r=.01,1,10 (Agent A table -1.938142, +3.975841, +2.001575): ['-1.9381421', '3.9758408', '2.001575']
+N=1 gs=0.01 root r*=0.0613963259837  scaling sqrt(gs(3+4N)/(6pi))=0.06093944
+N=1 gs=0.001 root r*=0.0192860204191  scaling sqrt(gs(3+4N)/(6pi))=0.019270743
+N=2 gs=0.01 root r*=0.0773158351637  scaling sqrt(gs(3+4N)/(6pi))=0.076391631
+N=2 gs=0.001 root r*=0.0241883431664  scaling sqrt(gs(3+4N)/(6pi))=0.024157155
+N=4 gs=0.01 root r*=0.102513891338  scaling sqrt(gs(3+4N)/(6pi))=0.10039827
+N=4 gs=0.001 root r*=0.0318209420136  scaling sqrt(gs(3+4N)/(6pi))=0.031748721
+N=16 gs=0.01 root r*=0.202212032427  scaling sqrt(gs(3+4N)/(6pi))=0.18853277
+N=16 gs=0.001 root r*=0.0600950075077  scaling sqrt(gs(3+4N)/(6pi))=0.059619295
+N=1 gs=.01: g^2=0.0628319 delta=-0.324088 delta/2=-0.162044  D at root=4.7369
+root without / with delta/2 added to the gap: 0.06139632598 0.06435464477  relative move 0.04818
+6-F at root (string correction to F): 0.0252175
