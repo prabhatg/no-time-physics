@@ -1,0 +1,10 @@
+'Records.robust' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Records.rescale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Records.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Records.measured' does not depend on any axioms
+'Records.confluent' depends on axioms: [propext, Quot.sound]
+'Records.absent' depends on axioms: [propext, Quot.sound]
+'Records.missing' does not depend on any axioms
+'Records.samePrefix' depends on axioms: [propext]
+'Records.relativeOnly' depends on axioms: [propext, Quot.sound]
+'Records.highAcceptance' depends on axioms: [propext, Quot.sound]
