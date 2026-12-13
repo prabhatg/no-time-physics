@@ -1,0 +1,16 @@
+scalar K (1, -(a**2 + b**2)/6, (7*a**4 + 10*a**2*b**2 + 7*b**4)/360)
+Dirac D (-2, -2*(a**2 + b**2)/3, 2*(a**4 - 5*a**2*b**2 + b**4)/45)
+vector V (3, 7*(a**2 + b**2)/2, (29*a**4 - 50*a**2*b**2 + 29*b**4)/40)
+hyper H (0, -a**2 - b**2, (a - b)**2*(a + b)**2/12)
+W pair (0, 2*(a**2 + b**2), 5*(a - b)**2*(a + b)**2/6)
+N=4 pair W+2H (0, 0, (a - b)**2*(a + b)**2)
+W-2H (0, 4*(a**2 + b**2), 2*(a - b)**2*(a + b)**2/3)
+W quartic is pure (a^2-b^2)^2: True
+('8 x 37 hyper', 8/3, 8)
+('image annulus (W+2H)/2', 2, 0)
+('Mobius (W-2H)/2', 4/3, -8)
+total quartic 6  total Maxwell log 0
+Delta a 3/4  8 Delta a 6
+per-multiplet: 8a(H)= 1/3  quartic H 1/3 ; 8a(W pair = 2 vectors)= 10/3  quartic W 10/3
+N=4 pair: 8*(2*(5+1)/24)= 4  quartic 4  (LAW-0136 parallel D3: one-loop = kappa/2 = 4N)
+AFM probe: dn_v 4*N + 2  dn_h 4*N + 8  8 Delta a = 8*N + 6

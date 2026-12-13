@@ -1,0 +1,8 @@
+0 4*T*(2*eps + n)*(2*eps + n + 1)*(3*eps**2 + 2*eps*n + 3*eps + n)/((eps - 1)*(2*eps + 1))
+4 4*(32*L*P*eps**5 + 104*L*P*eps**4*n + 64*L*P*eps**4 + 120*L*P*eps**3*n**2 + 156*L*P*eps**3*n + 40*L*P*eps**3 + 56*L*P*eps**2*n**3 + 124*L*P*eps**2*n**2 + 68*L*P*eps**2*n + 8*L*P*eps**2 + 8*L*P*eps*n**4 + 36*L*P*eps*n**3 + 32*L*P*eps*n**2 + 8*L*P*eps*n + 4*L*P*n**4 + 4*L*P*n**3 - 8*T*eps**5 - 16*T*eps**4*n - 16*T*eps**4 - 10*T*eps**3*n**2 - 26*T*eps**3*n - 10*T*eps**3 - 2*T*eps**2*n**3 - 13*T*eps**2*n**2 - 7*T*eps**2*n - 2*T*eps**2 - 2*T*eps*n**3 + T*eps*n**2 + T*eps*n + T*n**3 + T*n**2)/((eps - 1)*(2*eps + 1)*(2*eps + 2*n + 1))
+1 -2*P*(eps + n)*(3*eps + n)*(eps + n + 1)/(eps - 1)
+all n, stripped times (-1)^n n! 8*(eps + n)*(eps + n + 1)*(8*L*P*eps**2 + 10*L*P*eps*n + 4*L*P*eps + 2*L*P*n**2 - 12*P*eps**2 - 16*P*eps*n - 6*P*eps - 4*P*n**2 - 2*P*n + 4*T*eps**2 + 4*T*eps*n + 2*T*eps + T*n**2 + T*n)/((eps - 1)*(2*eps + 2*n + 1))
+finite times (-1)^n 16*(n + 1)*(-H*n**2 - H*n + 2*l*n**2 - n - 1)/(2*n + 1)
+u*, packet, A2/N, mean/N 0.1547005383793 0.4631775935633 -0.249283296878 -0.1458852146064
+N, G2, shift/g² 1 -1.5860347181058 0.07630813095354
+N, G2, shift/g² 2 -2.5036937255977 0.16061202738247

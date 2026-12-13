@@ -1,0 +1,35 @@
+1) one-loop Hessians in Cartan coordinates from the charged spectrum (units 1/(16 pi^2 f^4))
+ N 0: DD 6  ND 0  gap +6 (free hyper)  DD diagonal True
+ N 1: DD diag True, DD00 14, ND00 8, B_C 0, B_R 16, C-R mix 0, ND eigenvalues [0, 16]; gaps probe 6 relative -2
+ N 2: DD diag True, DD00 22, ND00 16, B_C 0, B_R 24, C-R mix 0, ND eigenvalues [0, 8, 24]; gaps probe 6 relative -2
+ N 3: DD diag True, DD00 30, ND00 24, B_C 0, B_R 32, C-R mix 0, ND eigenvalues [0, 8, 32]; gaps probe 6 relative -2
+ N 4: DD diag True, DD00 38, ND00 32, B_C 0, B_R 40, C-R mix 0, ND eigenvalues [0, 8, 40]; gaps probe 6 relative -2
+ N 8: DD diag True, DD00 70, ND00 64, B_C 0, B_R 72, C-R mix 0, ND eigenvalues [0, 8, 72]; gaps probe 6 relative -2
+ N 16: DD diag True, DD00 134, ND00 128, B_C 0, B_R 136, C-R mix 0, ND eigenvalues [0, 8, 136]; gaps probe 6 relative -2
+ U(N+1) N=4 control: DD and ND matrices identical, every frame gives gap 0: True
+2) recoil factor is fixed by translation invariance alone
+  B_R / B_00 with B.C=0: (N + 1)/N  C-R mixing: 0
+3) coherent transfer from a probe-localized ND wave, N=1,2,4 at several xi (expm vs closed form)
+  max error 5.48e-15 ; initial phase slope of probe component = ND00 = 8N (fixed-stack +6)
+4) anomaly law from Aharony-Tachikawa with the free hyper restored
+  8 Delta a = 4*N*d + 6*d - 6  equals 4dN+6(d-1): True
+  relative gap with ND00=4dN+s: -(-2*N*d + N*s + 6*N + s)/N  -> recoil 4d vs anomaly residual 6(d-1)
+   H0 d 6/5: residual 6/5, recoil 24/5, gap(s=0) -18/5, s needed to erase = -18*N/(5*N + 5)
+   H1 d 4/3: residual 2, recoil 16/3, gap(s=0) -10/3, s needed to erase = -10*N/(3*N + 3)
+   H2 d 3/2: residual 3, recoil 6, gap(s=0) -3, s needed to erase = -3*N/(N + 1)
+   D4 d 2: residual 6, recoil 8, gap(s=0) -2, s needed to erase = -2*N/(N + 1)
+   E6 d 3: residual 12, recoil 12, gap(s=0) 0, s needed to erase = 0
+   E7 d 4: residual 18, recoil 16, gap(s=0) 2, s needed to erase = 2*N/(N + 1)
+   E8 d 6: residual 30, recoil 24, gap(s=0) 6, s needed to erase = 6*N/(N + 1)
+5) classical throat DBI: 16 pi^2 f^4/(2K) with K=T3/h, T3 L^4 = dN/(2 pi^2), f^2=T3 rho^2
+  barred A=B_D=B_Y = 4*N*d
+6) one open-string loop at separation r (my inference): probe-D7, probe-image and Mobius strings have no ND
+   dependence and the D3-D3 annulus gives 8N to all orders in alpha prime, so gap_R(r)=F(r)-8 with LAW-0137 F:
+   r 0.01: F 5.99927275365  relative gap -2.000727  probe gap 5.999273
+   r 0.1: F 5.937076  relative gap -2.062924  probe gap 5.937076
+   r 1: F 4.026768  relative gap -3.973232  probe gap 4.026768
+   r 4: F 2.141943  relative gap -5.858057  probe gap 2.141943
+   r 10: F 2.002084  relative gap -5.997916  probe gap 2.002084
+7) gravity: weak and throat rows have h_i = -Bbar_i, so Ricci terms rescale every gap by 1 - f^2/(2M^2)
+   relative: Ricci only x - 2; with improvement -4*N*x/3 - 2; zero at x = []
+   probe: Ricci only -3*(x - 2); with improvement -4*N*x/3 - 4*x + 6; zero at x = [9/(2*(N + 3))]
