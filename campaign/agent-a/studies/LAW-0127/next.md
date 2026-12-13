@@ -1,0 +1,7 @@
+# LAW-0128 proposal · Can a local record certify a current remote action?
+
+LAW-0127 can predict a returning meter but loses to a constant guess about present charge. Give the worker a finite lock and a physical release token. Allow release only after a return comparison at home and a new locally generated release signal reaches the worker. All reverse paths, reflections, marker recoil, charge and stored information must remain in the Hamiltonian. No external simultaneity convention may enter the observer's rule.
+
+Seek a projector implication on all reachable states that a valid local record certifies both the displaced worker and a particular occupied store. Compare it with a freely reversing device and a false acknowledgment. Replace the four-body exchange by resolved local pairwise routes with distinct intermediate occupations. Test whether a second independently calibrated port or a path witness can defeat hidden-feed permutations without destroying interference. Charge the instruments for work, blank records and lost task weight.
+
+Freeze strength, geometry, sign controls, resource limits and failure thresholds before scoring. Test detuning, finite windows, alternative preparations, two arrivals, reversal and a full second use. A design that simply forbids every release without a physical cause has supplied the answer. Keep a permanently locked device as a control. No new T/G numbers or manuscript work.
