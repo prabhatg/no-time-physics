@@ -8,6 +8,8 @@
 
 Propose a mechanism before designing its tests. Give a generating action, dynamics or consistency principle and derive how the sectors interact. Show which couplings, symmetries and observables follow, what remains free, and what could rule the mechanism out. Compare with established theories and data. When a proposal fails, identify the responsible premise and develop a constructive alternative with a new discriminating prediction. Build coupled mathematical models and simulations at the scale required by the question. Complexity alone earns no credit.
 
+At each checkpoint identify the shared mechanism that advanced unification, a coupling still supplied independently, and a competing mechanism that the same evidence permits or excludes. Separate what an observer must read from what the equations use to evolve the apparatus.
+
 Time may be fundamental, relational or emergent. Emergent time is optional. Do not prioritize eliminating time over explaining the dynamics. Keep clocks and geometry as independent probes where they sharpen the comparison.
 
 Treat time and distance as independent open questions. Compare dynamical spacetime, fundamental temporal evolution with emergent spatial structure, and local event dynamics with relational clocks. Admit other hypotheses when they give distinct predictions. Separate causal order, duration, a coordinate label and a thermodynamic arrow. A time parameter can be redundant. Removing its symbol can leave a clock hidden in the inputs.
