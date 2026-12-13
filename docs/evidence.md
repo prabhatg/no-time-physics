@@ -1,5 +1,7 @@
 # Evidence through T625 and G654 · B233 three of five
 
+**Can an independent load remain displaced when the predictor is blank?** [LAW-0126](evidence-law-0126.md) gives 17.90% joint occupation per preparation versus 10.08% blind under matched transport. A hidden feed can reproduce both. The nominal reversible model has a size-independent lower bound and requires no clock input to the observer. [Report](../campaign/agent-a/studies/LAW-0126/README.md) · [Replay](../campaign/agent-a/archives/LAW-0126-replay.zip) · [LAW-0127 source test](../campaign/agent-a/studies/LAW-0126/next.md) No T/G allocation.
+
 **Can a forecast energize a separate motor before erasure?** [LAW-0125](evidence-law-0125.md) derives a reversible mechanical action with no clock input. Forecasting raises the ideal dephased motor occupation from 15.63% to 27.76%. The energy comes from a prepared stake. [Report](../campaign/agent-a/studies/LAW-0125/README.md) · [Replay](../campaign/agent-a/archives/LAW-0125-replay.zip) · [LAW-0126 independent load](../campaign/agent-a/studies/LAW-0125/next.md) No T/G allocation.
 
 **Can a closed observer act on a forecast?** [LAW-0124](evidence-law-0124.md) links an autonomous selector to a signed energy transfer. Resonance can suppress access exponentially, and increased energy can reduce recoverable work. [Report](../campaign/agent-a/studies/LAW-0124/README.md) · [Replay](../campaign/agent-a/archives/LAW-0124-replay.zip) · [LAW-0125 receiver](../campaign/agent-a/studies/LAW-0124/next.md) No T/G allocation.

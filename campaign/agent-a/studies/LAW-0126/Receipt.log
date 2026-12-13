@@ -1,0 +1,13 @@
+'Receipt.cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Receipt.step' depends on axioms: [propext, Quot.sound]
+'Receipt.receipt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Receipt.crossed' depends on axioms: [propext, Quot.sound]
+'Receipt.reexcited' depends on axioms: [propext]
+'Receipt.inverse' does not depend on any axioms
+'Receipt.blank' does not depend on any axioms
+'Receipt.commute' does not depend on any axioms
+'Receipt.cost' does not depend on any axioms
+'Receipt.noPrivateUndo' does not depend on any axioms
+'Receipt.energy' depends on axioms: [propext, Quot.sound]
+'Receipt.paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Receipt.loss' depends on axioms: [propext, Quot.sound]

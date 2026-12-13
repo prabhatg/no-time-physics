@@ -1,0 +1,178 @@
+README.md: OK
+Receipt.lean: OK
+Receipt.log: OK
+Spectrum.lean: OK
+Spectrum.log: OK
+audit.log: OK
+audit.py: OK
+challenge.csv: OK
+coherence.csv: OK
+controls.csv: OK
+energy.csv: OK
+environment.txt: OK
+exact.log: OK
+exact.py: OK
+expected.log: OK
+field.csv: OK
+figure.py: OK
+forecast.log: OK
+forecast.py: OK
+freeze.sha256: OK
+graph.log: OK
+graph.py: OK
+hidden.csv: OK
+history.csv: OK
+ledger.csv: OK
+motion.csv: OK
+next.md: OK
+occupation.csv: OK
+physics.md: OK
+protocol.md: OK
+queries.smt2: OK
+replay.md: OK
+review.md: OK
+scale.csv: OK
+simulate.sh: OK
+solver.log: OK
+solver.py: OK
+standalone.log: OK
+theory.md: OK
+transfer.png: OK
+transport.md: OK
+verify.sh: OK
+window.csv: OK
+protocol.md: OK
+rows 23 grid 84 largest residual 2.1791898704721926e-14
+nominal {'r': 4, 'd': 3, 'g': 0.5, 'shift': 0, 'kind': 'real', 'size': 235, 'minGap': np.float64(0.002669468783247364), 'prefix': np.float64(0.2955295765441629), 'rotor': np.float64(0.35855824655513013), 'latch': np.float64(0.3459121769007071), 'receipt': np.float64(0.643053982778752), 'blankLatch': np.float64(0.322423380133559), 'blankRotor': np.float64(0.32063060264519305), 'err': np.float64(1.3322676295501878e-15)}
+{'policy': 'copy', 'noisy': 0, 'p': 0.6456230589874905, 'Q': 0.5552184214433353, 'failed': 0, 'prefix': np.float64(0.5455452170832417), 'blockedEnd': 0.03032601671977259, 'eligibleEnd': np.float64(0.006487532951781932), 'flight': np.float64(0.026506276780535958), 'rotorBefore': np.float64(0.021058126580740213), 'latchBefore': np.float64(0.0130414126626593), 'rotorAfter': np.float64(0.1780200170670894), 'latchAfter': np.float64(0.17901540015417908), 'correctRead': np.float64(0.17901540015417908), 'wrongRead': np.float64(0.0), 'missing': np.float64(0.0)}
+{'policy': 'copy', 'noisy': 1, 'p': 0.6310607530887415, 'Q': 0.5294689308841933, 'failed': 0.1, 'prefix': np.float64(0.5071135373180109), 'blockedEnd': 0.028873497423015412, 'eligibleEnd': np.float64(0.005567993249240321), 'flight': np.float64(0.022749290257706056), 'rotorBefore': np.float64(0.01807335816475571), 'latchBefore': np.float64(0.01119292930085221), 'rotorAfter': np.float64(0.15278754815217443), 'latchAfter': np.float64(0.153641846134245), 'correctRead': np.float64(0.11676780306202621), 'wrongRead': np.float64(0.006145673845369801), 'missing': np.float64(0.030728369226849003)}
+{'policy': 'blind', 'noisy': 0, 'p': 0.5, 'Q': 0.3125, 'failed': 0, 'prefix': np.float64(0.7144077054765061), 'blockedEnd': 0.046875, 'eligibleEnd': np.float64(0.003651453138319118), 'flight': np.float64(0.014918834055225703), 'rotorBefore': np.float64(0.011852388721855348), 'latchBefore': np.float64(0.007340248989733789), 'rotorAfter': np.float64(0.10019706332662283), 'latchAfter': np.float64(0.10075730629173717), 'correctRead': np.float64(0.10075730629173717), 'wrongRead': np.float64(0.0), 'missing': np.float64(0.0)}
+outside B inference, bits 0.8282334125129479 0.3382699280391552
+Bell transfer, charge, inverse and basis checks pass
+hidden supply intertwining and full evolution pass
+window and relaxation checks 8.40552130169117
+tail-band--1 unsat
+tail-band-1 unsat
+stem-band unsat
+slope-gap unsat
+flux-cancellation unsat
+cross-terms unsat
+endpoint-sine unsat
+pair-average unsat
+map-norm unsat
+homogeneous-tail unsat
+homogeneous-total unsat
+eigenvector-ratio unsat
+moment-mass unsat
+dephased unsat
+ghost-impulses unsat
+prefix-amplitude unsat
+prefix-forcing unsat
+combined-error unsat
+combined-signal unsat
+quasimode unsat
+sine-window unsat
+parseval unsat
+ordinary-average unsat
+detuning unsat
+equal-transport unsat
+flat-advantage unsat
+positive-ratio unsat
+failure-budget unsat
+noise-contraction unsat
+markov-product unsat
+majority4 unsat
+calibration unsat
+pair4 unsat
+pair6 unsat
+guard unsat
+stores unsat
+local-reset unsat
+ordered-cut unsat
+minorant unsat
+cleared-channels unsat
+sign-inversion unsat
+no-fake unsat
+fake sat
+hand__0=0 hand__1=0 hand__2=0 pos__0=0 pos__1=1 pos__2=2
+restore sat
+hand__0=0 hand__1=1 hand__2=1 hand__3=0 hand__4=0 hand__5=1 pos__0=0 pos__1=0 pos__2=1 pos__3=1 pos__4=2 pos__5=2
+feed sat
+i=0 j=1 k=1 l=0
+readout sat
+a=19/25 u=1 x=1/5 y=1/20
+mixed sat
+u=1/2 v=1/4 x=3/10 y=2/5
+erased-collision sat
+i=0 j=1 k=0 l=0
+Counter({'unsat': 42, 'sat': 6})
+'Receipt.cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Receipt.step' depends on axioms: [propext, Quot.sound]
+'Receipt.receipt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Receipt.crossed' depends on axioms: [propext, Quot.sound]
+'Receipt.reexcited' depends on axioms: [propext]
+'Receipt.inverse' does not depend on any axioms
+'Receipt.blank' does not depend on any axioms
+'Receipt.commute' does not depend on any axioms
+'Receipt.cost' does not depend on any axioms
+'Receipt.noPrivateUndo' does not depend on any axioms
+'Receipt.energy' depends on axioms: [propext, Quot.sound]
+'Receipt.paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Receipt.loss' depends on axioms: [propext, Quot.sound]
+'Spectrum.flux' depends on axioms: [propext, Quot.sound]
+'Spectrum.telescope' depends on axioms: [propext, Quot.sound]
+'Spectrum.endpoint' depends on axioms: [propext, Quot.sound]
+'Spectrum.sumBound' depends on axioms: [propext]
+'Spectrum.tail' depends on axioms: [propext, Quot.sound]
+'Spectrum.whole' depends on axioms: [propext, Quot.sound]
+'Spectrum.project' depends on axioms: [propext, Quot.sound]
+'Spectrum.moment' depends on axioms: [propext, Quot.sound]
+'Spectrum.pinched' depends on axioms: [propext, Quot.sound]
+'Spectrum.residual' depends on axioms: [propext, Quot.sound]
+'Spectrum.window' depends on axioms: [propext, Quot.sound]
+'Spectrum.ordinary' depends on axioms: [propext, Quot.sound]
+2g 1 probability 0.3224233801335591 exact (hex) 0x6e9b44
+2g 16 probability 2.904421900022361e-16 exact (hex) 0x52
+README.md: OK
+Receipt.lean: OK
+Receipt.log: OK
+Spectrum.lean: OK
+Spectrum.log: OK
+audit.log: OK
+audit.py: OK
+challenge.csv: OK
+coherence.csv: OK
+controls.csv: OK
+energy.csv: OK
+environment.txt: OK
+exact.log: OK
+exact.py: OK
+expected.log: OK
+field.csv: OK
+figure.py: OK
+forecast.log: OK
+forecast.py: OK
+freeze.sha256: OK
+graph.log: OK
+graph.py: OK
+hidden.csv: OK
+history.csv: OK
+ledger.csv: OK
+motion.csv: OK
+next.md: OK
+occupation.csv: OK
+physics.md: OK
+protocol.md: OK
+queries.smt2: OK
+replay.md: OK
+review.md: OK
+scale.csv: OK
+simulate.sh: OK
+solver.log: OK
+solver.py: OK
+standalone.log: OK
+theory.md: OK
+transfer.png: OK
+transport.md: OK
+verify.sh: OK
+window.csv: OK
