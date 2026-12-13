@@ -1,0 +1,406 @@
+Crossed.lean: OK
+Crossed.log: OK
+Gravity.lean: OK
+Gravity.log: OK
+README.md: OK
+Vertex.lean: OK
+Vertex.log: OK
+attacks.log: OK
+attacks.py: OK
+benchmark-results.md: OK
+benchmark.md: OK
+branches.csv: OK
+branches.png: OK
+branches.py: OK
+bridge.log: OK
+bridge.py: OK
+chart.py: OK
+comparison.png: OK
+cross.log: OK
+cross.py: OK
+crossed.md: OK
+environment.txt: OK
+expected.log: OK
+freeze.sha256: OK
+gravity.log: OK
+gravity.md: OK
+gravity.py: OK
+heat141.py: OK
+matter.log: OK
+matter.md: OK
+matter.py: OK
+modes141.py: OK
+moments.py: OK
+multiplet.log: OK
+multiplet.py: OK
+next.md: OK
+ordered.log: OK
+ordered.py: OK
+photon141.txt: OK
+pivot.sha256: OK
+plan.md: OK
+prior.sha256: OK
+protocol.md: OK
+queries.smt2: OK
+review.md: OK
+roots.log: OK
+roots.py: OK
+scan.csv: OK
+scattering.md: OK
+simulate.sh: OK
+solver.log: OK
+solver.py: OK
+standalone.log: OK
+su.log: OK
+su.py: OK
+verify.sh: OK
+ward.log: OK
+ward.py: OK
+protocol.md: OK
+heat141.py: OK
+modes141.py: OK
+photon141.txt: OK
+benchmark.md: OK
+plan.md: OK
+arbitrary STF tensor via direct 5D contractions, reduced matrix and exact square: pass
+15 Clifford anticommutators passed
+tides [0, 0, 0] spectrum {0: 8}
+tides [1, 1, -2] spectrum {-2: 4, 2: 4}
+tides [1, 2, -3] spectrum {-2*sqrt(21)/3: 4, 2*sqrt(21)/3: 4}
+tides [1, -1, 0] spectrum {-2*sqrt(3)/3: 4, 2*sqrt(3)/3: 4}
+without mixed term {1: 1, 2: 1, -3: 1, -1: 1, -2: 1, 3: 1, -2*sqrt(21)/3: 1, 2*sqrt(21)/3: 1}
+photon analyzer difference -2*cx*cy*sx*sy
+axis fractions at diag(1,-1,0) [1/4, 1/4, 1]
+all mixed probabilities sum per sin² 3/2
+quadrupole 0 exact projection passed
+quadrupole 1 exact projection passed
+quadrupole 2 exact projection passed
+quadrupole 3 exact projection passed
+quadrupole 4 exact projection passed
+two spectators times spin 3/2, all five symmetric traceless components
+generic scalar Schur identities and contraction passed
+(0, 0, 0, 1, 0) -l*(3*l**2 - 4)**3*(12*g**2 - 3*l**2 + 4)/81
+(0, 0, 0, 0, sqrt(3)) -(l - 2)**4*(l + 2)**3*(12*g**2 - l**2 - 2*l)
+(0, 0, 0, 1, sqrt(3)) -l*(3*l**2 - 16)**3*(48*g**2 - 3*l**2 + 16)/81
+(2, -1, 3, 4, 0) -(l**2 - 40)**3*(120*g**2*l - 288*g**2 - l**3 + 40*l)
+twice spectator spin, output spins 1 [1, 2]
+twice spectator spin, output spins 3 [0, 1, 2, 3]
+twice spectator spin, output spins 5 [1, 2, 3, 4]
+twice spectator spin, output spins 7 [2, 3, 4, 5]
+twice spectator spin, output spins 9 [3, 4, 5, 6]
+twice spectator spin, output spins 11 [4, 5, 6, 7]
+twice spectator spin, output spins 13 [5, 6, 7, 8]
+twice spectator spin, output spins 15 [6, 7, 8, 9]
+twice spectator spin, output spins 17 [7, 8, 9, 10]
+generic strict interlacing discriminant 16*(x - y)**2*(x + 2*y)**2*(2*x + y)**2/3
+axial-only rival [-1, -1, 2] {4: 3, -2: 6}
+axial-only rival [1, -1, 0] {-2: 3, 0: 3, 2: 3}
+P 0
+0 30*eps**2*(eps + 1)/((eps - 3)*(eps - 2)*(eps - 1)*(2*eps + 3))
+1 2*eps*(156*eps**4 - 433*eps**3 - 696*eps**2 + 1223*eps + 1116)/(3*(eps - 3)*(eps - 2)*(eps - 1)*(2*eps + 3))
+2 -2*eps*(144*eps**5 - 108*eps**4 - 1441*eps**3 + 117*eps**2 + 3356*eps + 1548)/(3*(eps - 3)*(eps - 2)*(eps - 1)*(2*eps + 3))
+pinch 16*eps*(3*eps**2 + 5*eps + 1)/(eps - 1)
+total 0
+P 4
+0 30*eps*(eps + 1)*(4*L*eps**3 + 30*L*eps**2 + 62*L*eps + 12*L - 4*eps**3 + 24*eps**2 - 35*eps - 12)/((eps - 3)*(eps - 2)*(eps - 1)*(2*eps + 3)*(2*eps + 5)*(2*eps + 7))
+1 2*eps*(620*L*eps**6 + 1498*L*eps**5 - 10552*L*eps**4 - 27804*L*eps**3 + 26516*L*eps**2 + 95822*L*eps + 47892*L - 128*eps**6 - 1052*eps**5 + 1856*eps**4 + 13279*eps**3 - 5310*eps**2 - 33311*eps - 8832)/(3*(eps - 3)*(eps - 2)*(eps - 1)*(2*eps + 3)*(2*eps + 5)*(2*eps + 7))
+2 -2*eps*(1488*L*eps**7 + 7844*L*eps**6 - 8282*L*eps**5 - 99322*L*eps**4 - 99162*L*eps**3 + 232262*L*eps**2 + 453572*L*eps + 199632*L + 288*eps**7 + 1456*eps**6 - 2276*eps**5 - 17584*eps**4 - 8429*eps**3 + 34551*eps**2 + 56158*eps + 35988)/(3*(eps - 3)*(eps - 2)*(eps - 1)*(2*eps + 3)*(2*eps + 5)*(2*eps + 7))
+pinch 4*eps*(31*L*eps**2 + 73*L*eps + 40*L + 6*eps**2 + 18*eps + 12)/(eps - 1)
+total 0
+T 0
+0 6*eps**2*(eps + 1)/((eps - 3)*(eps - 2)*(eps - 1)*(2*eps + 3))
+1 2*eps*(92*eps**4 - 201*eps**3 - 410*eps**2 + 405*eps + 396)/(3*(eps - 3)*(eps - 2)*(eps - 1)*(2*eps + 3))
+2 2*eps*(136*eps**5 - 256*eps**4 - 967*eps**3 + 709*eps**2 + 2202*eps + 756)/(3*(eps - 3)*(eps - 2)*(eps - 1)*(2*eps + 3))
+pinch 8*eps*(7*eps + 4)/3
+total 32*eps*(eps + 1)*(2*eps + 1)/(eps - 1)
+T 4
+0 6*eps*(eps + 1)*(4*L*eps**3 + 30*L*eps**2 + 62*L*eps + 12*L - 4*eps**3 + 24*eps**2 - 35*eps - 12)/((eps - 3)*(eps - 2)*(eps - 1)*(2*eps + 3)*(2*eps + 5)*(2*eps + 7))
+1 2*eps*(364*L*eps**6 + 1194*L*eps**5 - 4424*L*eps**4 - 15696*L*eps**3 + 4852*L*eps**2 + 36138*L*eps + 15804*L - 348*eps**5 - 216*eps**4 + 4839*eps**3 + 1656*eps**2 - 13545*eps - 1944)/(3*(eps - 3)*(eps - 2)*(eps - 1)*(2*eps + 3)*(2*eps + 5)*(2*eps + 7))
+2 2*eps*(240*L*eps**7 + 380*L*eps**6 - 3750*L*eps**5 - 4174*L*eps**4 + 15318*L*eps**3 + 10274*L*eps**2 - 8280*L*eps + 4248*L - 320*eps**7 - 608*eps**6 + 4588*eps**5 + 6580*eps**4 - 14411*eps**3 - 11021*eps**2 - 3024*eps - 8028)/(3*(eps - 3)*(eps - 2)*(eps - 1)*(2*eps + 3)*(2*eps + 5)*(2*eps + 7))
+pinch 4*eps*(33*L*eps**2 + 39*L*eps - 28*eps**2 + 12*eps + 16)/(3*(eps - 1))
+total 32*eps*(eps + 1)*(2*eps + 1)*(2*L*eps + 2*L - 2*eps + 1)/((eps - 1)*(2*eps + 3))
+Q 1
+0 2*eps**2*(eps + 1)/((eps - 3)*(eps - 2)*(eps - 1)*(2*eps + 3))
+1 4*eps*(eps + 1)*(2*eps - 9)*(eps**2 - eps - 4)/(3*(eps - 3)*(eps - 2)*(eps - 1)*(2*eps + 3))
+2 -2*eps*(eps + 1)*(36*eps**4 - 74*eps**3 - 244*eps**2 + 257*eps + 504)/(3*(eps - 3)*(eps - 2)*(eps - 1)*(2*eps + 3))
+pinch 4*eps*(eps + 1)*(eps + 2)/(eps - 1)
+total -8*eps*(eps + 1)**2/(eps - 1)
+packet 64*eps*(eps + 1)*(2*L*eps**2 + 3*L*eps + L - 2*eps**2 - eps - 1)/((eps - 1)*(2*eps + 3))
+residues [-32, -32, 8]
+sector mixed + twice magnetic [96, 64, -20]
+anisotropy 128*(-1 + log(2))/3
+N vertex, residue, total, residual 1 0.33163403594299 2.2473757687259 2.5790098046688 0
+N vertex, residue, total, residual 2 0.49745105391448 3.3710636530888 3.8685147070033 0
+one loop anisotropy / magnetic 4
+P missed derivative change -8*eps*(eps + 5)/(3*(eps - 1))
+P missing seagull change -16*eps*(3*eps**2 + 5*eps + 1)/(eps - 1)
+Q missed derivative change 0
+Q missing seagull change -4*eps*(eps + 1)*(eps + 2)/(eps - 1)
+axis spin reversed step residual 0 False False 0.004 3.271e-08
+axis spin reversed step residual 0 False False 0.002 4.089e-09
+axis spin reversed step residual 0 False False 0.001 5.111e-10
+axis spin reversed step residual 0 True False 0.004 3.556e-10
+axis spin reversed step residual 0 True False 0.002 4.444e-11
+axis spin reversed step residual 0 True False 0.001 5.556e-12
+axis spin reversed step residual 0 True True 0.004 3.556e-10
+axis spin reversed step residual 0 True True 0.002 4.444e-11
+axis spin reversed step residual 0 True True 0.001 5.556e-12
+axis spin reversed step residual 2 False False 0.004 2.220e-16
+axis spin reversed step residual 2 False False 0.002 2.220e-16
+axis spin reversed step residual 2 False False 0.001 2.220e-16
+axis spin reversed step residual 2 True False 0.004 5.333e-09
+axis spin reversed step residual 2 True False 0.002 6.667e-10
+axis spin reversed step residual 2 True False 0.001 8.333e-11
+axis spin reversed step residual 2 True True 0.004 5.333e-09
+axis spin reversed step residual 2 True True 0.002 6.667e-10
+axis spin reversed step residual 2 True True 0.001 8.333e-11
+bridge with vertex factors removed 8*w**4*(L**2 - Q**2/4)*(-M**2*Q**2/(2*M**2 + 2*a**2*(Q**2 + 4*w**2)) + M**2 + Q**2*(2*a**2 + 1/4) + 4*a**2*w**2)/Q**2
+Q=w^ 1 limit 0 w=.001 3.199999300000e-5
+Q=w^ 2 limit 32 w=.001 32.00000199999
+Q=w^ 3 limit oo w=.001 32000002.00000
+homogeneous degree six, pole order two at forward transfer
+rational True swap False D P rival ratio 3 0 -24 0
+rational False swap False D P rival ratio 2 0 12*(1972 - 2131*sqrt(2))/(sqrt(2) + 16)**2 0
+rational True swap True D P rival ratio 9 10 -364 100/81
+rational False swap True D P rival ratio 6 10 16*(-8261 + 1476*sqrt(2))/(sqrt(2) + 16)**2 25/9
+32 exact generic tests, one-index Ward rank 18 of 20
+kinetic fraction 0.871410323705
+N gs, base D F, overlap, scalar, projector, linear, asymptotic 1 0.01 0.0613963259837 4.73690451715 5.97478249188 0.979430355209 0.0643546447697 0.0642834131155 0.0643100588006 0.0643175880459
+N gs, base D F, overlap, scalar, projector, linear, asymptotic 1 0.001 0.0192860204191 4.67406888383 5.99733595918 0.97994027233 0.0193790201041 0.0193771242366 0.0193772156306 0.0193775693742
+N gs, base D F, overlap, scalar, projector, linear, asymptotic 2 0.01 0.0773158351637 7.51184757561 5.96101296215 0.98305153102 0.0831863010487 0.0830606698098 0.0831048690371 0.0830890164332
+N gs, base D F, overlap, scalar, projector, linear, asymptotic 2 0.001 0.0241883431664 7.35228116411 5.99584296955 0.983667206887 0.0243710421596 0.0243679854089 0.0243681626305 0.0243689446621
+N gs, base D F, overlap, scalar, projector, linear, asymptotic 4 0.01 0.102513891338 13.2061219252 5.93413278849 0.988275815496 0.116071113439 0.115838200961 0.115871218222 0.115673481516
+N gs, base D F, overlap, scalar, projector, linear, asymptotic 4 0.001 0.0318209420136 12.7243594319 5.99289457917 0.988959868095 0.032234295953 0.0322295457851 0.0322299255458 0.032231765864
+N gs, base D F, overlap, scalar, projector, linear, asymptotic 16 0.01 0.202212032427 51.3835200642 5.77997187125 0.995613224663 0.310002682696 0.30836199558 0.298724916463 0.290150539355
+N gs, base D F, overlap, scalar, projector, linear, asymptotic 16 0.001 0.0600950075077 45.3823155875 5.97578969668 0.996360889313 0.062844276629 0.0628328255592 0.0628326737014 0.0628327316354
+heavy cycle unsat
+two cuts unsat
+two loop bridge unsat
+homogeneous subtraction unsat
+unique analytic part unsat
+set transfer to zero sat
+k=0 x=0 y=1
+path one unsat
+path two unsat
+path three unsat
+residue weight unsat
+finite weight unsat
+summed Ward relation unsat
+leg conversion unsat
+hard sign unsat
+slope sign unsat
+threshold unsat
+trace identity unsat
+second pole origin unsat
+missing leg sat
+a=-248/25 b=952/25 x=69/100
+weight budget unsat
+saturated unsat
+three-form kernel unsat
+diagonal terms absent unsat
+off diagonal sum unsat
+momentum identity unsat
+complex real unsat
+complex imag unsat
+soft limit unsat
+origin normalization unsat
+two branches unsat
+swap contrast unsat
+higher derivative sat
+a=-3/2500 b=3 x=1/20000
+lost phase sign sat
+x=3 y=-3
+unseen tensor sat
+u=15/2 v=1/2
+hidden assignment sat
+a=3 b=4 c=-6 d=-1
+error node unsat
+error control unsat
+robust reference unsat
+robust swapped unsat
+efficiency reversal sat
+x=81/200
+insufficient bound sat
+x=17997/40000
+branching ratio unsat
+common efficiency unsat
+photon-only rescaling unsat
+tide identity unsat
+nonzero split unsat
+mix block trace unsat
+mix block determinant unsat
+symmetric block unsat
+spectrum sign unsat
+equal multiplicity unsat
+trace free disjoint unsat
+conversion unsat
+flux ratio unsat
+spin ceiling unsat
+scalar needs tensor unsat
+scalar minimal unsat
+scalar schur at zero trace unsat
+photon order unsat
+SU difference unsat
+coupling cancellation unsat
+projector correction unsat
+CS sign invisible sat
+a=-1 b=1
+unchanged GB different photon sat
+a=1 b=0 c=0 s=1 x=2 y=-3
+singlet obstruction sat
+d=4 s=0 x=1 y=-1
+tidal order sat
+x=3/5 y=4/5
+one biaxial sample unsat
+cubic interlacing unsat
+minimal extra matter unsat
+axial gap unsat
+Counter({'unsat': 58, 'sat': 12})
+'Gravity.tide' depends on axioms: [propext, Quot.sound]
+'Gravity.spread' depends on axioms: [propext, Quot.sound]
+'Gravity.block' depends on axioms: [propext, Quot.sound]
+'Gravity.traceFix' depends on axioms: [propext, Quot.sound]
+'Gravity.squareFix' depends on axioms: [propext, Quot.sound]
+'Gravity.twoValues' depends on axioms: [propext, Quot.sound]
+'Gravity.multiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gravity.scalarCounts' depends on axioms: [propext, Quot.sound]
+'Gravity.opposite' depends on axioms: [propext, Quot.sound]
+'Gravity.unpolarized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gravity.leakage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gravity.spinorWeights' depends on axioms: [propext, Quot.sound]
+'Gravity.scalarForcesThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gravity.maxSpinTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gravity.balanced' depends on axioms: [propext, Quot.sound]
+'Gravity.scalarControl' depends on axioms: [propext, Quot.sound]
+'Gravity.centralSquare' depends on axioms: [propext, Quot.sound]
+'Gravity.twoPeaks' depends on axioms: [propext, Quot.sound]
+'Gravity.equalSquare' depends on axioms: [propext, Quot.sound]
+'Gravity.scalarPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gravity.axialRival' does not depend on any axioms
+'Vertex.littleWeight' depends on axioms: [propext, Quot.sound]
+'Vertex.saturated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vertex.kernelDim' depends on axioms: [propext, Quot.sound]
+'Vertex.offdiag' depends on axioms: [propext]
+'Vertex.epsilon' depends on axioms: [propext, Quot.sound]
+'Vertex.minors' depends on axioms: [propext, Quot.sound]
+'Vertex.soft' depends on axioms: [propext]
+'Vertex.relation' depends on axioms: [propext, Quot.sound]
+'Vertex.traceOnly' depends on axioms: [propext, Quot.sound]
+'Vertex.factor' depends on axioms: [propext, Quot.sound]
+'Vertex.twoZeros' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vertex.node' does not depend on any axioms
+'Vertex.control' does not depend on any axioms
+'Vertex.odds' does not depend on any axioms
+'Vertex.records' depends on axioms: [propext, Quot.sound]
+'Vertex.countGap' depends on axioms: [propext, Quot.sound]
+'Crossed.noOpenHeavyTree' depends on axioms: [propext, Quot.sound]
+'Crossed.twoCuts' depends on axioms: [propext, Quot.sound]
+'Crossed.oneBridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Crossed.degreeSix' depends on axioms: [propext, Quot.sound]
+'Crossed.factorPole' depends on axioms: [propext, Quot.sound]
+'Crossed.subtraction' depends on axioms: [propext, Quot.sound]
+'Crossed.noAtPole' depends on axioms: [propext]
+'Crossed.putBack' depends on axioms: [propext, Quot.sound]
+'Crossed.poleWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Crossed.finiteWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Crossed.sectorSum' depends on axioms: [propext, Quot.sound]
+'Crossed.conversion' depends on axioms: [propext, Quot.sound]
+'Crossed.positive' depends on axioms: [propext, Quot.sound]
+'Crossed.rank' depends on axioms: [propext]
+'Crossed.shift' depends on axioms: [propext, Quot.sound]
+'Crossed.zeroCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Crossed.residue' depends on axioms: [propext, Quot.sound]
+'Crossed.highPower' depends on axioms: [propext, Quot.sound]
+neutral, adjoint other eps**2*(eps + 1)/(eps - 1) -3*eps**2*(eps + 1)/(eps - 1)
+SQED 0 0
+SQED 1 0
+SQED 2 eps**2*(eps + 1)/(eps - 1)
+0 True 0 0 0
+0 True 0 1 0
+0 True 1 0 0
+0 True 1 1 0
+0 True 2 0 0
+0 True 2 1 0
+hat -eps*(eps + 1)*(2*eps + 1)/((eps - 2)*(eps - 1))
+n 2 Qdifferent -eps**2*(eps + 1)*(2*W*Z - W + 2*Z)/(eps - 1)
+pole I,III 0 1
+restored pole before exponential substitution, finite per n-1 0 -12
+KM restored F,adj and component F,adj; difference -10 -10 -10 -10 0
+n 3 Qdifferent -eps**2*(eps + 1)*(7*W*Z - 3*W + 5*Z)/(3*(eps - 1))
+pole I,III -1/18 4/3
+restored pole before exponential substitution, finite per n-1 0 -18
+KM restored F,adj and component F,adj; difference -24 -30 -24 -30 6
+n 4 Qdifferent -eps**2*(eps + 1)*(5*W*Z - 2*W + 3*Z)/(2*(eps - 1))
+pole I,III -1/8 3/2
+restored pole before exponential substitution, finite per n-1 0 -24
+KM restored F,adj and component F,adj; difference -36 -60 -36 -60 24
+n 6 Qdifferent -eps**2*(eps + 1)*(8*W*Z - 3*W + 4*Z)/(3*(eps - 1))
+pole I,III -2/9 5/3
+restored pole before exponential substitution, finite per n-1 0 -36
+KM restored F,adj and component F,adj; difference -30 -150 -30 -150 120
+n 10 Qdifferent -eps**2*(eps + 1)*(14*W*Z - 5*W + 6*Z)/(5*(eps - 1))
+pole I,III -8/25 9/5
+restored pole before exponential substitution, finite per n-1 0 -60
+KM restored F,adj and component F,adj; difference 270 -450 270 -450 720
+n 30 Qdifferent -eps**2*(eps + 1)*(44*W*Z - 15*W + 16*Z)/(15*(eps - 1))
+pole I,III -98/225 29/15
+restored pole before exponential substitution, finite per n-1 0 -180
+KM restored F,adj and component F,adj; difference 20010 -4350 20010 -4350 24360
+Crossed.lean: OK
+Crossed.log: OK
+Gravity.lean: OK
+Gravity.log: OK
+README.md: OK
+Vertex.lean: OK
+Vertex.log: OK
+attacks.log: OK
+attacks.py: OK
+benchmark-results.md: OK
+benchmark.md: OK
+branches.csv: OK
+branches.png: OK
+branches.py: OK
+bridge.log: OK
+bridge.py: OK
+chart.py: OK
+comparison.png: OK
+cross.log: OK
+cross.py: OK
+crossed.md: OK
+environment.txt: OK
+expected.log: OK
+freeze.sha256: OK
+gravity.log: OK
+gravity.md: OK
+gravity.py: OK
+heat141.py: OK
+matter.log: OK
+matter.md: OK
+matter.py: OK
+modes141.py: OK
+moments.py: OK
+multiplet.log: OK
+multiplet.py: OK
+next.md: OK
+ordered.log: OK
+ordered.py: OK
+photon141.txt: OK
+pivot.sha256: OK
+plan.md: OK
+prior.sha256: OK
+protocol.md: OK
+queries.smt2: OK
+review.md: OK
+roots.log: OK
+roots.py: OK
+scan.csv: OK
+scattering.md: OK
+simulate.sh: OK
+solver.log: OK
+solver.py: OK
+standalone.log: OK
+su.log: OK
+su.py: OK
+verify.sh: OK
+ward.log: OK
+ward.py: OK
