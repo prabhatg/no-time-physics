@@ -1,0 +1,13 @@
+'Spectral.cancel' depends on axioms: [propext]
+'Spectral.mixed' depends on axioms: [propext]
+'Spectral.sameRoot' depends on axioms: [propext]
+'Spectral.axis' depends on axioms: [propext, Quot.sound]
+'Spectral.curvature' depends on axioms: [propext, Quot.sound]
+'Spectral.absorb' depends on axioms: [propext, Quot.sound]
+'Spectral.contract' depends on axioms: [propext, Quot.sound]
+'Spectral.residual' depends on axioms: [propext, Quot.sound]
+'Spectral.allSlices' does not depend on any axioms
+'Spectral.prefactor' depends on axioms: [propext, Quot.sound]
+'Spectral.squareDiff' depends on axioms: [propext, Quot.sound]
+'Spectral.nonzeroBranch' depends on axioms: [propext, Quot.sound]
+'Spectral.twoSpeeds' depends on axioms: [propext, Quot.sound]

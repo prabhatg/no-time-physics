@@ -1,0 +1,78 @@
+speedProduct unsat
+symbolOff unsat
+axisProduct unsat
+axisODE unsat
+inverseSlope unsat
+ODEconstant unsat
+mixedBound unsat
+contract unsat
+symmetricRoot unsat
+sliceScale unsat
+sliceExtension unsat
+freeLimit unsat
+polarization unsat
+characteristic unsat
+determinantSplit unsat
+rank4Split unsat
+spectator unsat
+mixedRival sat
+x=4/25
+rankFour sat
+k=2 x=4/25 y=64/9
+negativeBranch sat
+a=1/4 k=-1 t=5/4
+strictJac unsat
+traceFlow unsat
+area unsat
+traceNonnegative unsat
+sameFlux unsat
+traceMargin unsat
+freeMargin unsat
+areaLow unsat
+areaHigh unsat
+compose unsat
+reciprocal unsat
+budget unsat
+overlap sat
+x=1 y=-1
+high unsat
+low unsat
+tapLatency unsat
+reference unsat
+thresholdFits unsat
+halfRead unsat
+wholeRead unsat
+lagCommon unsat
+flip unsat
+freedom unsat
+tie sat
+j=1/2 x=1/4 y=0
+separate sat
+t=1
+upperThreshold sat
+t=1 x=1/4 y=0
+evenCorrect unsat
+wrongIff unsat
+noParityTie unsat
+oneCompletion unsat
+hiddenFailure sat
+d=1 h=1 x=1 y=0
+relay unsat
+reachable unsat
+limited unsat
+positiveSlope unsat
+probeRange unsat
+lowProbe unsat
+highProbe unsat
+firstAbsent unsat
+lowThreshold unsat
+highThreshold unsat
+midpointBlind sat
+d=1/4 g=3 x=25/3
+terminalClone sat
+t=1 x=9/4 y=3
+traceClone sat
+x=1/5 y=2/15
+separateCouplings sat
+g=0 k=2
+Counter({'unsat': 53, 'sat': 12})

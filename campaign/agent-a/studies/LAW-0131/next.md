@@ -1,0 +1,7 @@
+# LAW-0132 proposal · What can a returning observer learn?
+
+Investigate the mean ergodic theorem on a **physical return map**. The index should count actual recorded encounters, with the apparatus part of the model. Ask when averaging estimates a common invariant across interacting matter, field and detector preparations. Compare with an independent clock average, including state-dependent intervals, missing records, bias and finite resources. Separate convergence in a Hilbert-space norm from the accuracy of a forecast for a single subsequent encounter.
+
+Use the high/low source choice and the local stress test from LAW-0131 as a physical target. Calibrate the detector independently. Give the observer a finite past, a physical write before the next target and a paid readout. Seek two conserving dynamics with identical accessible records and different next outcomes. Try a constructive predictor with a justified error bound. Challenge it with hidden invariant components, slow modes, reversible memories and measurement backreaction. Retain silence as unresolved. Do not assume independent repetitions for free.
+
+Keep the broader open test of the scalar plus gauge determinant. Introduce two independent scalar gradients and a longitudinal magnetic flux. Test a coupling invisible to all transverse-guide calibrations and include the energy of repeated preparation. A convergence theorem by itself would not select a microscopic action or solve the problem of time. Maintain the manuscript hold and T/G numbering.
