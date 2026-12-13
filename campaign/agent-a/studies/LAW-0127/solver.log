@@ -1,0 +1,58 @@
+rotation unsat
+Lagrange unsat
+idealContrast unsat
+binaryVisibility unsat
+sqrtDisk unsat
+realOverlap unsat
+bound80 unsat
+matchedGap unsat
+feedbackGain unsat
+feedbackInterval unsat
+angleIdentity unsat
+unitGap unsat
+weightedMin unsat
+varianceCert unsat
+meanEquality unsat
+ladder unsat
+score unsat
+port unsat
+detection unsat
+signalLimit unsat
+reversal unsat
+readout unsat
+partition unsat
+pooled unsat
+constantBeatsCopy unsat
+pooledBayes unsat
+minimumTail unsat
+positiveTask unsat
+Frechet unsat
+lower sat
+a=791/2000 b=1/4 c=291/1000 d=709/2000 l=0 x=-209/1000
+upper sat
+a=1291/2000 b=0 c=291/1000 d=209/2000 l=1/4 x=791/1000
+phase sat
+x=113/129
+tag sat
+u=43/68
+reversalByTag unsat
+tagMarginal unsat
+rivalLeak unsat
+reuse unsat
+reuseBias unsat
+recoil unsat
+ports unsat
+twoRoutes sat
+a=0 b=1 c=1 d=0
+directRoute sat
+a=1 b=0 c=0 d=1
+falseReceipt sat
+f=0 g=1
+capacity unsat
+cut unsat
+swap sat
+i=0 j=1 o=1
+collision unsat
+radiusNull unsat
+feedbackPop unsat
+Counter({'unsat': 41, 'sat': 8})

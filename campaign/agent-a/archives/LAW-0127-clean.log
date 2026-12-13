@@ -1,0 +1,185 @@
+Bounds.lean: OK
+Bounds.log: OK
+Port.lean: OK
+Port.log: OK
+README.md: OK
+chart.py: OK
+curve.csv: OK
+defect.csv: OK
+disturbance.md: OK
+environment.txt: OK
+expected.log: OK
+fields.csv: OK
+freeze.sha256: OK
+ledger.csv: OK
+lifted.csv: OK
+limits.md: OK
+meter.png: OK
+meters.csv: OK
+model.log: OK
+model.py: OK
+next.md: OK
+physics.md: OK
+protocol.md: OK
+queries.smt2: OK
+readings.log: OK
+readings.py: OK
+replay.md: OK
+reuse.csv: OK
+review.md: OK
+rivals.csv: OK
+scalar.csv: OK
+simulate.sh: OK
+solver.log: OK
+solver.py: OK
+split.log: OK
+split.py: OK
+splitting.csv: OK
+standalone.log: OK
+theory.md: OK
+verify.sh: OK
+protocol.md: OK
+nominal {'r': 4, 'd': 3, 'dimension': 280, 'gap': np.float64(0.0013298840082205388), 'F': np.float64(0.3192482334171764), 'G': np.float64(0.31697924783025555), 'Searly': np.float64(0.01822124334810752), 'Rearly': np.float64(0.02108961832082195), 'other': np.float64(0.32446165708363855), 'cross': np.float64(-0.13596085552010628), 'admit': 0.5552184214433353}
+largest lifted residual 4.4974111513555146e-13
+defects [{'q': 0.25, 'leg': 'S', 'weight': np.float64(0.31531695301950163), 'dump': np.float64(0.240649217335046), 'pointer': np.float64(0.2925193738680428), 'minGap': np.float64(0.0), 'nearDegenerate': np.int64(562)}, {'q': 0.25, 'leg': 'R', 'weight': np.float64(0.31305025074483306), 'dump': np.float64(0.3702934907301886), 'pointer': np.float64(0.29246958516836696), 'minGap': np.float64(0.0), 'nearDegenerate': np.int64(562)}, {'q': 0.75, 'leg': 'S', 'weight': np.float64(0.307454392224159), 'dump': np.float64(0.7404100888690419), 'pointer': np.float64(0.6923280710952674), 'minGap': np.float64(0.0), 'nearDegenerate': np.int64(562)}, {'q': 0.75, 'leg': 'R', 'weight': np.float64(0.3051922565739946), 'dump': np.float64(0.37982769098914526), 'pointer': np.float64(0.6922756944173359), 'minGap': np.float64(0.0), 'nearDegenerate': np.int64(562)}]
+Krylov Gram lower bound 278 det mod 1000003 663045
+{'delta': 1e-07, 'q': 0.75, 'minComputedGap': np.float64(1.7674750552032492e-13), 'meanS': np.float64(0.3192482334171767), 'meanR': np.float64(0.3169792478302559), 'dumpS': np.float64(0.7499999999999974), 'pinchedDumpR': np.float64(0.37500000000000133), 'tau': 96, 'finiteDumpR': np.float64(0.15000000000000127)}
+{'case': 'nominal', 'leg': 'S', 'dump': np.float64(0.5000000000000001), 'meter': np.float64(0.5000000000000001), 'DM': np.float64(0.9), 'AD': np.float64(0.5728115294937455), 'AM': np.float64(0.5582492235949963), 'BD': np.float64(0.7500000000000002), 'BM': np.float64(0.7), 'BDandZplus': np.float64(0.51)}
+{'case': 'nominal', 'leg': 'R', 'dump': np.float64(0.15000000000000002), 'meter': np.float64(0.5), 'DM': np.float64(0.5000000000000001), 'AD': np.float64(0.49999999999999994), 'AM': np.float64(0.5582492235949962), 'BD': np.float64(0.4999999999999999), 'BM': np.float64(0.7), 'BDandZplus': np.float64(0.3400000000000001)}
+{'case': 'matchedLeak', 'leg': 'S', 'dump': np.float64(0.5000000000000001), 'meter': np.float64(0.5), 'DM': np.float64(0.9000000000000002), 'AD': np.float64(0.44336881039375375), 'AM': np.float64(0.45469504831500296), 'BD': np.float64(0.7500000000000001), 'BM': np.float64(0.6999999999999998), 'BDandZplus': np.float64(0.43000000000000005)}
+{'case': 'matchedLeak', 'leg': 'R', 'dump': np.float64(0.1500000000000001), 'meter': np.float64(0.5000000000000001), 'DM': np.float64(0.4999999999999999), 'AD': np.float64(0.5000000000000001), 'AM': np.float64(0.454695048315003), 'BD': np.float64(0.5000000000000001), 'BM': np.float64(0.7), 'BDandZplus': np.float64(0.34)}
+{'case': 'feedback', 'leg': 'S', 'dump': np.float64(0.5000000000000001), 'meter': np.float64(0.5000000000000001), 'DM': np.float64(0.6015346165133622), 'AD': np.float64(0.5517502350742917), 'AM': np.float64(0.5582492235949963), 'BD': np.float64(0.6776855788983834), 'BM': np.float64(0.7), 'BDandZplus': np.float64(0.46082619365090066)}
+ideal {'policy': 1, 'noisy': 0, 'failed': 0, 'blocked': 0.44478157855666467, 'unreturned': 0.2019732036262669, 'Scorrect': 0.09895107062052716, 'Swrong': 0.07830142958593098, 'SfalseMatch': 0.0, 'SfalseMiss': 0.0, 'Smissing': 0.0, 'Rcorrect': 0.09824779796449658, 'Rwrong': 0.07774491964611367, 'RfalseMatch': 0.0, 'RfalseMiss': 0.0, 'Rmissing': 0.0}
+losses {'policy': 1, 'noisy': 1, 'failed': 0.1, 'blocked': 0.423477962204226, 'unreturned': 0.1733456219300751, 'Scorrect': 0.0638701388610447, 'Swrong': 0.0517477633894522, 'SfalseMatch': 0.0027235664941816953, 'SfalseMiss': 0.003361586255844458, 'Smissing': 0.030425763750130765, 'Rcorrect': 0.06341619610008048, 'Rwrong': 0.05137997770735377, 'RfalseMatch': 0.00270420935301862, 'RfalseMiss': 0.0033376945315831833, 'Rmissing': 0.030209519423009014}
+fake receipt 0.753205128205127 task 3.553935913986334e-34
+verdict and validity cuts pass
+two-mode bright/dark eigenvalues [-1.41421356e+00  1.55431223e-15  1.41421356e+00]
+hidden source swaps pass
+rotation unsat
+Lagrange unsat
+idealContrast unsat
+binaryVisibility unsat
+sqrtDisk unsat
+realOverlap unsat
+bound80 unsat
+matchedGap unsat
+feedbackGain unsat
+feedbackInterval unsat
+angleIdentity unsat
+unitGap unsat
+weightedMin unsat
+varianceCert unsat
+meanEquality unsat
+ladder unsat
+score unsat
+port unsat
+detection unsat
+signalLimit unsat
+reversal unsat
+readout unsat
+partition unsat
+pooled unsat
+constantBeatsCopy unsat
+pooledBayes unsat
+minimumTail unsat
+positiveTask unsat
+Frechet unsat
+lower sat
+a=791/2000 b=1/4 c=291/1000 d=709/2000 l=0 x=-209/1000
+upper sat
+a=1291/2000 b=0 c=291/1000 d=209/2000 l=1/4 x=791/1000
+phase sat
+x=113/129
+tag sat
+u=43/68
+reversalByTag unsat
+tagMarginal unsat
+rivalLeak unsat
+reuse unsat
+reuseBias unsat
+recoil unsat
+ports unsat
+twoRoutes sat
+a=0 b=1 c=1 d=0
+directRoute sat
+a=1 b=0 c=0 d=1
+falseReceipt sat
+f=0 g=1
+capacity unsat
+cut unsat
+swap sat
+i=0 j=1 o=1
+collision unsat
+radiusNull unsat
+feedbackPop unsat
+Counter({'unsat': 41, 'sat': 8})
+'Port.intertwine' does not depend on any axioms
+'Port.adaptive' does not depend on any axioms
+'Port.unidentifiable' does not depend on any axioms
+'Port.involution' does not depend on any axioms
+'Port.sameDump' does not depend on any axioms
+'Port.sameLaunch' does not depend on any axioms
+'Port.namedFeed' does not depend on any axioms
+'Port.undo' does not depend on any axioms
+'Port.signed' does not depend on any axioms
+'Port.blindSpot' does not depend on any axioms
+'Port.oneSector' depends on axioms: [propext, Quot.sound]
+'Port.twoFeeds' depends on axioms: [propext, Quot.sound]
+'Port.routes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Port.collision' depends on axioms: [propext, Quot.sound]
+'Port.bank' does not depend on any axioms
+'Bounds.lagrange' depends on axioms: [propext, Quot.sound]
+'Bounds.contrast' depends on axioms: [propext, Quot.sound]
+'Bounds.square' depends on axioms: [propext, Quot.sound]
+'Bounds.order' depends on axioms: [propext, Quot.sound]
+'Bounds.overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bounds.disturbance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bounds.frontier' depends on axioms: [propext, Quot.sound]
+'Bounds.scoreCap' depends on axioms: [propext]
+'Bounds.pairInterval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bounds.bias' depends on axioms: [propext, Quot.sound]
+'Bounds.half' depends on axioms: [propext, Quot.sound]
+'Bounds.partitions' depends on axioms: [propext, Quot.sound]
+'Bounds.rankOne' depends on axioms: [propext, Quot.sound]
+'Bounds.pooled' depends on axioms: [propext, Quot.sound]
+'Bounds.jump' depends on axioms: [propext, Quot.sound]
+Bounds.lean: OK
+Bounds.log: OK
+Port.lean: OK
+Port.log: OK
+README.md: OK
+chart.py: OK
+curve.csv: OK
+defect.csv: OK
+disturbance.md: OK
+environment.txt: OK
+expected.log: OK
+fields.csv: OK
+freeze.sha256: OK
+ledger.csv: OK
+lifted.csv: OK
+limits.md: OK
+meter.png: OK
+meters.csv: OK
+model.log: OK
+model.py: OK
+next.md: OK
+physics.md: OK
+protocol.md: OK
+queries.smt2: OK
+readings.log: OK
+readings.py: OK
+replay.md: OK
+reuse.csv: OK
+review.md: OK
+rivals.csv: OK
+scalar.csv: OK
+simulate.sh: OK
+solver.log: OK
+solver.py: OK
+split.log: OK
+split.py: OK
+splitting.csv: OK
+standalone.log: OK
+theory.md: OK
+verify.sh: OK
