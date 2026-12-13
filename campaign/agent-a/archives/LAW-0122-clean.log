@@ -1,0 +1,182 @@
+LAW-0122-replay.zip: OK
+Gate.lean: OK
+README.md: OK
+Tags.lean: OK
+adversary.py: OK
+attacks.csv: OK
+attacks.log: OK
+attacks.py: OK
+calibration.csv: OK
+calibration.log: OK
+calibration.py: OK
+closed.csv: OK
+dark.log: OK
+dark.py: OK
+direct.csv: OK
+direct.log: OK
+direct.py: OK
+environment.txt: OK
+expected.log: OK
+figure.py: OK
+forecast.png: OK
+freeze.sha256: OK
+gate.log: OK
+lead.log: OK
+lead.py: OK
+model.md: OK
+monitor.csv: OK
+monitor.log: OK
+monitor.py: OK
+next.md: OK
+physics.md: OK
+protocol.md: OK
+queries.smt2: OK
+replay.md: OK
+review.md: OK
+simulate.sh: OK
+solver.log: OK
+source.csv: OK
+standalone.log: OK
+tags.log: OK
+theory.md: OK
+verify.sh: OK
+witnesses.csv: OK
+model.md: OK
+protocol.md: OK
+N currents 2 -0.606339093725425 0.9581480335587574
+N currents 3 -0.5143163700256236 0.7791766158662596
+N currents 4 -0.7695278115196031 0.7791720014612648
+N currents 5 -0.19829595648509324 0.7791720175648026
+max check error 1.1368683772161603e-13
+2 0.5 5 0.4685292037219268 0.5314707962780719 9.319945860256213e-18 0.39472606999991966 2.553852336504085e-15
+2 1.0 5 0.40570544222661 0.5942945577733915 3.2228809486949335e-18 0.441385597957661 1.8041125911323203e-15
+2 2.0 5 0.3305462653288749 0.6694537346711266 2.381051956349005e-18 0.49720670182457877 1.9428937194987712e-15
+3 0.5 14 0.4627700982240285 0.5372299017759586 7.056739642708154e-18 0.2686149508879793 3.605929803775331e-14
+3 1.0 14 0.40547141858301294 0.5945285814170022 3.2712012556004507e-18 0.2972642907085011 2.6931611592399425e-14
+3 2.0 14 0.36593991435521533 0.6340600856447665 -5.810475143606397e-18 0.31703004282238323 1.0463861957927597e-14
+4 0.5 41 0.47488388248001945 0.509232373456198 0.01588374406050002 0.3287721626862507 2.4753286443149623e-12
+4 1.0 41 0.4419415190688746 0.5459139409362999 0.01214453999442655 0.3524546284912101 2.788478540961779e-13
+4 2.0 41 0.4110888711774937 0.583088740750511 0.00582238807208133 0.3764555364645087 5.2376614335645905e-14
+{'n': 2, 'tags': '(1, 1)', 'dimension': 3072, 'snapshot': np.float64(0.7700134803461522), 'contrast': np.float64(0.8090169943749477), 'error': 7.494005416219807e-16, 'hazards': [np.float64(0.12373626143028509), np.float64(0.00456189791337586), np.float64(0.011140450656295937)]}
+{'n': 2, 'tags': '(1, -1)', 'dimension': 3072, 'snapshot': np.float64(0.7700134803461522), 'contrast': np.float64(-0.8090169943749477), 'error': 7.494005416219807e-16, 'hazards': [np.float64(0.12373626143028509), np.float64(0.004561897913375864), np.float64(0.011140450656295937)]}
+{'n': 3, 'tags': '(-1, 1, 1)', 'dimension': 10240, 'snapshot': np.float64(0.012629080904704779), 'contrast': np.float64(-0.8090169943749468), 'error': 7.112366251504909e-17, 'hazards': [np.float64(0.12183912749905125), np.float64(0.018206854816528784), np.float64(0.003221926237064263)]}
+{'n': 3, 'tags': '(1, -1, -1)', 'dimension': 10240, 'snapshot': np.float64(0.012629080904704779), 'contrast': np.float64(0.8090169943749468), 'error': 7.112366251504909e-17, 'hazards': [np.float64(0.12183912749905125), np.float64(0.01820685481652878), np.float64(0.003221926237064263)]}
+chain0.0 0.5 0.0 0.0
+chain0.6 0.6456230589874906 0.25484035322810855 0.0
+chainShift-1 0.6197345151674922 0.20953540154311143 0.011755217051913576
+chainShift1 0.6715116028074889 0.30014530491310554 0.007025237956562017
+chain-0.6 0.6456230589874906 0.25484035322810855 0.0
+parity-1.0 0.09549150281252627 -0.707889870078079 0.6931471805599453
+parity-0.6 0.25729490168751573 -0.42473392204684746 0.19274475702175753
+parity0.6 0.7427050983124843 0.42473392204684746 0.19274475702175753
+parity1.0 0.9045084971874737 0.707889870078079 0.6931471805599453
+N, bright rank, issuance rank, excess 2 5 3 0
+N, bright rank, issuance rank, excess 3 14 5 0
+N, bright rank, issuance rank, excess 4 41 9 1
+zero mode [0, 0, 0, 0, 1, 0, 0, -1, 0, 1, 0, -1, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, -1, 0, 1, -1, 0, -1, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, -1, 0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, -1, 0, 0, 0, -1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0] norm squared 18 overlap coefficients [0, 0, 0, -2]
+edge shift 0 /8, det modulo 1009 0
+edge shift 1 /8, det modulo 1009 387
+edge shift 2 /8, det modulo 1009 69
+edge shift 8 /8, det modulo 1009 760
+opposed detuning, null dimension and scaled overlap 5 [0, 0, 0, -8192]
+single site leak N=2 4*(g**4 + 6*g**2 + 12)/((g**2 + 8)*(g**4 + 24*g**2 + 72))
+2 0 0 none 0.5942945577733915 0.40570544222661 1.1102230246251565e-16
+2 0 0 site 0.5038263751797432 0.4091174965270177 0.08705612829324161
+2 0 0 whole 0.4568862567327154 0.4560576149740457 0.08705612829324172
+3 0 0 none 0.5945285814170022 0.40547141858301294 8.881784197001252e-16
+3 0 0 site 0.49073281120581813 0.39389688357930597 0.1153703052149081
+3 0 0 whole 0.42234157997379645 0.4183536834872253 0.1593047365390563
+4 0 0 none 0.5459139409362999 0.4419415190688746 0.012144539994427772
+4 0 0 site 0.46896110125726936 0.4093961595650188 0.12164273917706747
+4 0 0 whole 0.3996623527875442 0.4023862909591789 0.19795135624810167
+3 1 1 none 0.14299749335628834 0.843541121057896 0.013461385585855967
+3 1 -1 none 0.17828606115646367 0.8171744132864986 0.00453952555707271
+bias, opposite accuracies -0.10983620949317746 0.4555703199611463 0.5444296800388537
+4 1 1 none 0.1372610696037535 0.8271278212916424 0.03561110910460541
+4 1 -1 none 0.14396205248327024 0.82926811245367 0.02676983506306463
+bias, opposite accuracies -0.023827994048949967 0.49036137393626716 0.5096386260637328
+pair_floor unsat
+pair_min sat
+witness [('p0', '1/5'), ('p1', '1/10'), ('p10', '0'), ('p11', '0'), ('p12', '1/10'), ('p13', '0'), ('p14', '1/10'), ('p15', '1/5'), ('p2', '0'), ('p3', '1/10'), ('p4', '0'), ('p5', '0'), ('p6', '0'), ('p7', '1/10'), ('p8', '1/10'), ('p9', '0')]
+pair_max sat
+witness [('p0', '3/10'), ('p1', '0'), ('p10', '0'), ('p11', '0'), ('p12', '1/10'), ('p13', '0'), ('p14', '0'), ('p15', '3/10'), ('p2', '0'), ('p3', '1/10'), ('p4', '0'), ('p5', '0'), ('p6', '1/10'), ('p7', '0'), ('p8', '0'), ('p9', '1/10')]
+pair_not_markov sat
+witness [('p0', '3/10'), ('p1', '3/50'), ('p10', '0'), ('p11', '3/50'), ('p12', '1/10'), ('p13', '0'), ('p14', '1/10'), ('p15', '1/5'), ('p2', '0'), ('p3', '1/25'), ('p4', '0'), ('p5', '0'), ('p6', '0'), ('p7', '1/10'), ('p8', '0'), ('p9', '1/25')]
+fairlowerExclusion unsat
+fairlowerWitness sat
+witness [('p0', '0'), ('p1', '1/8'), ('p10', '0'), ('p11', '1/8'), ('p12', '0'), ('p13', '1/8'), ('p14', '1/8'), ('p15', '0'), ('p2', '1/8'), ('p3', '0'), ('p4', '1/8'), ('p5', '0'), ('p6', '0'), ('p7', '1/8'), ('p8', '1/8'), ('p9', '0')]
+fairupperExclusion unsat
+fairupperWitness sat
+witness [('p0', '1/8'), ('p1', '0'), ('p10', '1/8'), ('p11', '0'), ('p12', '1/8'), ('p13', '0'), ('p14', '0'), ('p15', '1/8'), ('p2', '0'), ('p3', '1/8'), ('p4', '0'), ('p5', '1/8'), ('p6', '1/8'), ('p7', '0'), ('p8', '0'), ('p9', '1/8')]
+biasedlowerExclusion unsat
+biasedlowerWitness sat
+witness [('p0', '63/250'), ('p1', '17/250'), ('p10', '0'), ('p11', '1/50'), ('p12', '3/50'), ('p13', '1/50'), ('p14', '17/250'), ('p15', '63/250'), ('p2', '1/50'), ('p3', '3/50'), ('p4', '1/50'), ('p5', '0'), ('p6', '3/250'), ('p7', '17/250'), ('p8', '17/250'), ('p9', '3/250')]
+biasedupperExclusion unsat
+biasedupperWitness sat
+witness [('p0', '34/125'), ('p1', '6/125'), ('p10', '1/50'), ('p11', '0'), ('p12', '2/25'), ('p13', '0'), ('p14', '6/125'), ('p15', '34/125'), ('p2', '0'), ('p3', '2/25'), ('p4', '0'), ('p5', '1/50'), ('p6', '4/125'), ('p7', '6/125'), ('p8', '6/125'), ('p9', '4/125')]
+bond_bound unsat
+independent_bonds unsat
+fair_transition unsat
+eigen_visibility unsat
+uniform_accuracy unsat
+markov_accuracy unsat
+selection unsat
+unbiased_iff unsat
+secret_phase unsat
+log_cost_proxy unsat
+ledger unsat
+common_hazard unsat
+dephase_preserves_rate unsat
+dark_coherence unsat
+leak_mixture unsat
+detuning_bound unsat
+stored_energy unsat
+sharp_stationary unsat
+ring_energy unsat
+ring_cancellation unsat
+counter_rotation unsat
+spin_reversal unsat
+magnetic_ratio unsat
+length_rescaling unsat
+Gate.lean: OK
+README.md: OK
+Tags.lean: OK
+adversary.py: OK
+attacks.csv: OK
+attacks.log: OK
+attacks.py: OK
+calibration.csv: OK
+calibration.log: OK
+calibration.py: OK
+closed.csv: OK
+dark.log: OK
+dark.py: OK
+direct.csv: OK
+direct.log: OK
+direct.py: OK
+environment.txt: OK
+expected.log: OK
+figure.py: OK
+forecast.png: OK
+freeze.sha256: OK
+gate.log: OK
+lead.log: OK
+lead.py: OK
+model.md: OK
+monitor.csv: OK
+monitor.log: OK
+monitor.py: OK
+next.md: OK
+physics.md: OK
+protocol.md: OK
+queries.smt2: OK
+replay.md: OK
+review.md: OK
+simulate.sh: OK
+solver.log: OK
+source.csv: OK
+standalone.log: OK
+tags.log: OK
+theory.md: OK
+verify.sh: OK
+witnesses.csv: OK

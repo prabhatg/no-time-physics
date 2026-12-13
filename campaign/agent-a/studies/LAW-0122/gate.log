@@ -1,0 +1,12 @@
+'Gate.telescope' does not depend on any axioms
+'Gate.inverse' does not depend on any axioms
+'Gate.stable' does not depend on any axioms
+'Gate.energy' depends on axioms: [propext, Quot.sound]
+'Gate.counter' does not depend on any axioms
+'Gate.recoil' depends on axioms: [propext, Quot.sound]
+'Gate.rotorEnergy' depends on axioms: [propext]
+'Gate.axial' depends on axioms: [propext, Quot.sound]
+'Gate.cyclic' does not depend on any axioms
+'Gate.darkEigen' does not depend on any axioms
+'Gate.brokenDark' does not depend on any axioms
+'Gate.ledger' depends on axioms: [propext, Quot.sound]
