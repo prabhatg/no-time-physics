@@ -1,0 +1,16 @@
+'Vertex.littleWeight' depends on axioms: [propext, Quot.sound]
+'Vertex.saturated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vertex.kernelDim' depends on axioms: [propext, Quot.sound]
+'Vertex.offdiag' depends on axioms: [propext]
+'Vertex.epsilon' depends on axioms: [propext, Quot.sound]
+'Vertex.minors' depends on axioms: [propext, Quot.sound]
+'Vertex.soft' depends on axioms: [propext]
+'Vertex.relation' depends on axioms: [propext, Quot.sound]
+'Vertex.traceOnly' depends on axioms: [propext, Quot.sound]
+'Vertex.factor' depends on axioms: [propext, Quot.sound]
+'Vertex.twoZeros' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vertex.node' does not depend on any axioms
+'Vertex.control' does not depend on any axioms
+'Vertex.odds' does not depend on any axioms
+'Vertex.records' depends on axioms: [propext, Quot.sound]
+'Vertex.countGap' depends on axioms: [propext, Quot.sound]

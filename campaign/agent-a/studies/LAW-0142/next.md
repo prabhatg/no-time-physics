@@ -1,0 +1,7 @@
+# LAW-0143 proposal · A common action with matter
+
+Use a consistent five-dimensional supergravity with a dynamical vector multiplet and a neutral hypermultiplet, fixing the supersymmetric curvature corrections and the very-special scalar manifold before extracting any speeds. Derive the entire bosonic principal matrix on the same exact plane wave and one sourced background with nonzero flux. Include vector–tensor, scalar–tensor and scalar–vector terms. Check all constraint modes and the kinetic metric.
+
+At zero flux the new obstruction predicts at least three shifts for a generic nonaxial tide if all scalar modes are retained and the response is nonzero, self-adjoint and linear in the tide. Test that prediction and identify the assumption responsible if it fails. Compare the generic and axial shapes at equal tidal norm. Separate higher-derivative mixing from ordinary parallel transport. A finite-frequency calculation should establish whether a normalized conversion survives wave-packet and focusing corrections.
+
+Only then try a controlled reduction to four dimensions. Determine which vector, if any, can be identified with an independently charged matter current and whether the scalar polarizations remain accessible. Do not identify the probe gauge field with the graviphoton by naming convention. Keep the apparatus and manuscript on hold. No further weak-probe loop order is proposed.
