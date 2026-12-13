@@ -1,0 +1,5 @@
+threshold microcases 1728
+energy 1 width 5 threshold 1/8 delay 5/8 remaining 7/8
+energy 1 width 8 threshold 1/8 delay 1 remaining 7/8
+energy 1/4 width 2 threshold 1/8 delay 1 remaining 1/8
+local tail intervention, exact 5/4 energy ledger

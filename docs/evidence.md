@@ -1,5 +1,7 @@
 # Evidence through T625 and G654 · B233 three of five
 
+**Can recoil enforce a common speed?** [LAW-0130](evidence-law-0130.md) derives equal vacuum speeds from inertial motion of the energy center for quadratic charged fields. An observer predicts all four ideal return orders from a route bit. In a nonlinear collision test the choice of detector reverses all four winners. [Report](../campaign/agent-a/studies/LAW-0130/README.md) · [Replay](../campaign/agent-a/archives/LAW-0130-replay.zip) · [LAW-0131 nonlinear interactions](../campaign/agent-a/studies/LAW-0130/next.md) No T/G allocation.
+
 **What fixes field energy?** [LAW-0129](evidence-law-0129.md) derives quadratic electric energy in two conditional models. Matching every isolated link and the neutral loop still permits 6J or 7.5J for a charged transfer. [Report](../campaign/agent-a/studies/LAW-0129/README.md) · [Replay](../campaign/agent-a/archives/LAW-0129-replay.zip) · [LAW-0130 common propagation speed](../campaign/agent-a/studies/LAW-0129/next.md) No T/G allocation.
 
 **What can a local charge certify?** [LAW-0128](evidence-law-0128.md) proves a conditional remote occupation guarantee. Two field laws agreeing at unit flux predict 28.23% versus 1.74 × 10⁻¹⁰ availability at eight links. [Unification assessment](../campaign/agent-a/studies/LAW-0128/assessment.md) · [Report](../campaign/agent-a/studies/LAW-0128/README.md) · [Replay](../campaign/agent-a/archives/LAW-0128-replay.zip) · [LAW-0129 field work](../campaign/agent-a/studies/LAW-0128/next.md) No T/G allocation.

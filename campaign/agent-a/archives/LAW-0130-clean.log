@@ -1,0 +1,246 @@
+Inertia.lean: OK
+Inertia.log: OK
+Order.lean: OK
+Order.log: OK
+README.md: OK
+audit.log: OK
+audit.py: OK
+background.md: OK
+bias.csv: OK
+centroid.log: OK
+centroid.py: OK
+chart.py: OK
+collision-plan.md: OK
+collision.csv: OK
+collision.log: OK
+collision.md: OK
+collision.py: OK
+comparison.png: OK
+environment.txt: OK
+expected.log: OK
+flavor.csv: OK
+force.csv: OK
+freeze.sha256: OK
+inertia.md: OK
+intervention.csv: OK
+loop.csv: OK
+meter.csv: OK
+meter.log: OK
+meter.py: OK
+next.md: OK
+observer.md: OK
+observer.py: OK
+orders.csv: OK
+physics.md: OK
+protocol.md: OK
+quadrature.csv: OK
+queries.smt2: OK
+replay.md: OK
+review.md: OK
+rolling.csv: OK
+scores.csv: OK
+simulate.sh: OK
+solver.log: OK
+solver.py: OK
+standalone.log: OK
+verify.sh: OK
+protocol.md: OK
+collision-plan.md: OK
+Gram Matrix([[524288/969969, 0, -1310720/415701], [0, 1310720/415701, 0], [-1310720/415701, 0, 2621440/51051]]) I 900719925474099200/167617744732006569 L 167353762153087631360/8213269491868321881
+order 6 error 14.7989
+order 8 error 0.358062
+order 10 error 0.000775919
+order 11 error 1.13687e-13
+order 16 error 1.13687e-13
+order 24 error 1.7053e-13
+order 36 error 3.83693e-13
+K,S Matrix([[5, 3], [3, 2]]) Matrix([[2, -3], [-3, 5]]) spectrum {1: 2}
+K,S Matrix([[5, 3], [3, 2]]) Matrix([[32/25, -48/25], [-48/25, 89/25]]) spectrum {34/25: 1, 16/25: 1}
+exact matrix, mixed invariants, flux checks passed
+P(X) [-(3*d**2 - 6*d + 32)/(4*(3*d - 16)), -16/(3*d - 16), -9/(3*d - 16), (3*d**2 - 6*d - 32)/(4*(3*d - 16)), 16/25] [1/2, 1, 9/16, 1/2, 16/25]
+inverse map, weak scalar, energy and momentum currents verified
+32 two-packet cases passed
+vacuum 4 first 1 tie 0 min 1 verified 0.7390278
+slow 4 first 3/4 tie 0 min -7/4 verified 0.55427085
+fast 4 first 3/4 tie 0 min -7/5 verified 0.55427085
+pump 4 first 3/4 tie 0 min -1 verified 0.55427085
+B-lag 4 first 3/4 tie 0 min -1 verified 0.55427085
+tie 4 first 3/4 tie 1/4 min 0 verified 0.55427085
+long-lag 4 first 1/2 tie 0 min -3 verified 0.3695139
+common 4 first 1 tie 0 min 1 verified 0.7390278
+common-bit 8 first 1 tie 0 min 1 verified 0.7390278
+opposite 8 first 3/4 tie 0 min -1 verified 0.55427085
+even 8 first 1 tie 0 min 1 verified 0.7390278
+odd 8 first 3/4 tie 0 min -1 verified 0.55427085
+guard 16 first 1 tie 0 min 622/4795 verified 0.7390278
+reverse 8 first 1 tie 0 min 1 verified 0.7390278
+two-0 4 first 1/2 tie 0 min -1 verified 0.3695139
+two-0-hidden 4 first 1/2 tie 0 min -3 verified 0.3695139
+two-1 4 first 1/2 tie 0 min -1/4 verified 0.3695139
+two-1-hidden 4 first 1/2 tie 0 min -9/4 verified 0.3695139
+two-4/3 4 first 1/2 tie 1/2 min 0 verified 0.3695139
+two-4/3-hidden 4 first 1/2 tie 1/4 min -2 verified 0.3695139
+two-2 4 first 1 tie 0 min 1/2 verified 0.7390278
+two-2-hidden 4 first 3/4 tie 0 min -3/2 verified 0.55427085
+histories 3840
+threshold microcases 1728
+energy 1 width 5 threshold 1/8 delay 5/8 remaining 7/8
+energy 1 width 8 threshold 1/8 delay 1 remaining 7/8
+energy 1/4 width 2 threshold 1/8 delay 1 remaining 1/8
+local tail intervention, exact 5/4 energy ledger
+force unsat
+centroid unsat
+twoSigns unsat
+bounded unsat
+connected unsat
+zeroMode unsat
+gauss unsat
+matchedEnergy unsat
+amplitudeOpt unsat
+diag unsat
+inverse11 unsat
+inverse12 unsat
+inverse22 unsat
+collective unsat
+pairTest unsat
+boundSpectrum unsat
+decoupled sat
+c=1 u=0 v=0 x=16/25
+split sat
+c=1 u=1 v=-1 x=16/25
+hiddenMix sat
+c=16/25 d=1 x=1 y=9/25
+large sat
+c=16/25 g=1/11375 n=4096
+closure unsat
+speed unsat
+positiveBias unsat
+stressBound unsat
+unresolvedBias sat
+d=1/1000000000 e=11999999997/63999999988000000000 s=16/25 v=16000000000/15999999997 w=9000000000/15999999997
+stressMatch sat
+p=1/2 s=16/25 v=1 w=9/16
+slopeGuard unsat
+stressFlux unsat
+oblique unsat
+charged unsat
+mixed unsat
+lowerGuard unsat
+upperGuard unsat
+BshortGuard unsat
+AshortGuard unsat
+both unsat
+commonLatency unsat
+half unsat
+samePort sat
+r=4/5 x=55/4 y=12
+switch sat
+d=0 x=2 y=0
+tie sat
+x=1 y=0
+parity unsat
+parityFail sat
+d=0 x=1 y=0
+jacobian unsat
+inverse unsat
+energyShell unsat
+reciprocal unsat
+collisionGuard unsat
+critical unsat
+coherentBias unsat
+counterPulse sat
+d=1 k=1
+threshold sat
+k=4/3
+reversalGuard unsat
+noPureContact unsat
+adaptiveContact sat
+k=0 x=2 y=-2
+qGuard unsat
+lateAbsorption unsat
+thresholdMimic unsat
+weakGuard unsat
+clip unsat
+energySplit unsat
+delayGuide unsat
+adaptiveRival unsat
+model margin check samePort -7/4
+model margin check switch -1
+model margin check tie 0
+model margin check parityFail -1
+Counter({'unsat': 50, 'sat': 13})
+'Order.bShort' depends on axioms: [propext, Quot.sound]
+'Order.aShort' depends on axioms: [propext, Quot.sound]
+'Order.bothOrders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Order.vacuum' depends on axioms: [propext, Quot.sound]
+'Order.commonOffset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Order.bothDelay' depends on axioms: [propext, Quot.sound]
+'Order.worstCollision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Order.critical' depends on axioms: [propext, Quot.sound]
+'Order.wrongIff' does not depend on any axioms
+'Order.parityProtects' does not depend on any axioms
+'Order.samePairs' does not depend on any axioms
+'Order.noCertainForecast' does not depend on any axioms
+'Order.minimax' depends on axioms: [propext, Quot.sound]
+'Order.firstPersists' does not depend on any axioms
+'Order.writeCausal' does not depend on any axioms
+'Order.ledger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inertia.stiff' depends on axioms: [propext, Quot.sound]
+'Inertia.pairReversal' depends on axioms: [propext, Quot.sound]
+'Inertia.measured' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inertia.connected' depends on axioms: [propext, Quot.sound]
+'Inertia.component' depends on axioms: [propext, Quot.sound]
+'Inertia.fluxSum' depends on axioms: [propext]
+'Inertia.commonFlux' depends on axioms: [propext]
+'Inertia.polarization' depends on axioms: [propext, Quot.sound]
+'Inertia.collective' depends on axioms: [propext, Quot.sound]
+'Inertia.blind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inertia.reciprocal' depends on axioms: [propext]
+'Inertia.bilinear' depends on axioms: [propext]
+'Inertia.fluxLoop' depends on axioms: [propext, Quot.sound]
+Inertia.lean: OK
+Inertia.log: OK
+Order.lean: OK
+Order.log: OK
+README.md: OK
+audit.log: OK
+audit.py: OK
+background.md: OK
+bias.csv: OK
+centroid.log: OK
+centroid.py: OK
+chart.py: OK
+collision-plan.md: OK
+collision.csv: OK
+collision.log: OK
+collision.md: OK
+collision.py: OK
+comparison.png: OK
+environment.txt: OK
+expected.log: OK
+flavor.csv: OK
+force.csv: OK
+freeze.sha256: OK
+inertia.md: OK
+intervention.csv: OK
+loop.csv: OK
+meter.csv: OK
+meter.log: OK
+meter.py: OK
+next.md: OK
+observer.md: OK
+observer.py: OK
+orders.csv: OK
+physics.md: OK
+protocol.md: OK
+quadrature.csv: OK
+queries.smt2: OK
+replay.md: OK
+review.md: OK
+rolling.csv: OK
+scores.csv: OK
+simulate.sh: OK
+solver.log: OK
+solver.py: OK
+standalone.log: OK
+verify.sh: OK
