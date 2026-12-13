@@ -3,6 +3,7 @@ from pointer import *
 from scipy.sparse.linalg import expm_multiply
 from scipy.integrate import simpson
 def simulate(job):
+    np.random.seed(112)
     width,t0,site,setting,factor=job
     L=128
     bands=4;duration=t0*lapse[site];gamma=pi*sqrt(L);deadline=7.65/t0
