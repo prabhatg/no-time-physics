@@ -1,0 +1,20 @@
+# LAW-0115 • Does the complete stress of a finite instrument imitate a new polarization?
+
+Keep the LAW-0114 positive massless pole with scalar fraction q, static G fixed, propagation speed c=1, and total conserved stress as charge. Replace the assigned pulse by a dynamical source. Treat linear displacements about a supported background in flat 3+1 dimensions, signature −+++. All quantities below use G=c=R=1, exterior inertial time and a stress-free outer surface. At a finite central mass join opposite identical elastic half rods along axes e. A pair has density ρw per unit length on each half and modulus K w=ρ w c_s². Its quadratic action on each half is the integral of ρw(u_t²−c_s² u_x²)/2. Stored strain is the finite work source. In the rest frame a bonded root has displacement zero for the paired mode. Opposite tractions cancel. The central mass stays at rest by symmetry.
+
+The same displacement gives δT00=−∂x(ρw u), T0x=ρw u_t and δTxx=−Kw u_x in upper indices, including the displaced surface. These equations hold to linear order. The mechanical energy density at second order is ρw(u_t²+c_s²u_x²)/2 with current −Kw u_x u_t. Momentum and mechanical energy conservation follow from the wave equation and the boundary tractions. Check them separately. A model of moving point masses without stresses has no linear spatial source. The terms needed for a fully relativistic second-order stress are open.
+
+Launch u_e=d_e A sin(κx) cos(ωt), κ=π/2, ω=c_s κ. The exact retarded far-field spatial stress amplitude in direction n is
+
+    S(n)=−2 K A sum_e w_e d_e e e^T F(χ n·e)
+    F(z)=integral_0^1 κ cos(κx)cos(zx) dx = cos(z)/(1−z²/κ²), χ=ωR.
+
+Use the transverse plus, cross and trace contractions of S as in LAW-0114. With the same static calibration, power is G ω²/2 times the sky mean of (1−q)(plus²+cross²)+q trace². Equal loading on three perpendicular axes cancels only the zero-frequency tensor term. Since F=1−(.5−4/π²)z²+O(z⁴), the tensor power relative to an opposing x,y shear should begin at χ⁴. An isotropic fourth direction moment removes the χ² amplitude and should push the power to χ⁸. Add isotropic sixth moment and predict χ¹². Weights on unoriented axes sum to 3. Compare three coordinate axes, seven axes adding four body diagonals, and thirteen adding six face diagonals. Use moment conditions, no fitting to radiation.
+
+## Backreaction proposal
+
+Replace independent power subtraction by a passive system of propagating channels with finite flight times. For a selected collective displacement Q use the modal mass from the rods. Couple one outgoing line per direction and polarization, with local port weights equal to the projected stress profile at the corresponding signed plane positions. At each port add b times the midpoint velocity of Q to both incident traveling amplitudes. Normalize line energy per cell to dt times amplitude squared. Supply exactly the negative sum of the two wave energy increments as work on Q. Then shift the outgoing fields by one cell. The oscillator midpoint force and field update must be solved together. Include energy still between the ports and the cumulative outward flux. This gives a passive realization of the same harmonic spectral weights, with a definite reactive response. It is a reduced radiation model, not the nonlinear Einstein equations. Test the frequency response independently on the continuum stress transform.
+
+## Quantum and record transfers
+
+For two periodic alternatives with equal frequency and coherent vacuum output, the negative log overlap rate of their radiative records is P_difference/(2 ℏω). This is conditional on matching other records. Compare the common optical mode with the polarization-insensitive visibility. For a real memory of the source, preserve the old 128-step clock spectrum and use a separate, locally triggered recording path. Coupling that copies a clock reading can destroy coherence even when the energy histogram is preserved. Derive a bound from the complex overlap of the record states. Include a classical phase-noise rival and test a noncommuting sequence if possible.
