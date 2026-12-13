@@ -4,7 +4,19 @@
 
 ## Mission and scope
 
-**What is the smallest set of fundamental physical principles from which the known laws of physics can be derived, and is time required among those principles?**
+**The primary goal is to develop a unified theory of physics.** Seek a common mathematical mechanism that derives established laws and makes new quantitative predictions with as few independent assumptions as possible.
+
+**The secondary focus is emergent time.** Investigate which aspects of time can arise from the common dynamics. Allow fundamental, relational and emergent descriptions to compete on their predictions. Preserve unification as the priority when the goals diverge.
+
+### Research priorities
+
+- Tackle the hardest unresolved obstruction first. Explain why resolving it would change what the theory can predict. Evolve all areas of physics together by tracking the consequences of each proposed rule across sectors, including genuine incompatibilities and areas with no new prediction.
+- Propose new mathematical models and lead with analytical derivations, symmetry arguments, bounds, identifiability tests and counterexamples. Use Lean and Z3 wherever the statements admit a precise formalization. Use simulations to test or extend the mathematics and to quantify errors. A numerical fit alone cannot establish a law.
+- Use adversarial review before publishing a checkpoint. Ask an independent reviewer to construct a rival that survives the same calibration, challenge hidden assumptions and try to invalidate the strongest claim. Record the objections, checks, revisions and unresolved failures, distinguishing independent review from self-review.
+
+Propose a mechanism before designing its tests. Give a generating action, dynamics or consistency principle and derive how the sectors interact. Show which couplings, symmetries and observables follow, what remains free, and what could rule the mechanism out. Compare with established theories and data. When a proposal fails, identify the responsible premise and develop a constructive alternative with a new discriminating prediction. Build coupled mathematical models and simulations at the scale required by the question. Complexity alone earns no credit.
+
+At each checkpoint identify the shared mechanism that advanced unification, a coupling still supplied independently, and a competing mechanism that the same evidence permits or excludes. Separate what an observer must read from what the equations use to evolve the apparatus.
 
 Treat time and distance as independent open questions. Compare dynamical spacetime, fundamental temporal evolution with emergent spatial structure, and local event dynamics with relational clocks. Admit other hypotheses when they give distinct predictions. Separate causal order, duration, a coordinate label and a thermodynamic arrow. A time parameter can be redundant. Removing its symbol can leave a clock hidden in the inputs.
 
@@ -31,7 +43,7 @@ Across batches, revisit mechanics and relativity, quantum matter and measurement
 
 ### What unification means in this project
 
-Seek shared dynamical principles for quantum matter, electromagnetic exchange, relativistic clocks and recoil, and the stress-energy that sources gravity. Ask what forces two independently constructed instruments to agree. Prefer a comparison in which one exchange and one calibrated parameter predict several readings, and where a competing rule fits the calibration but fails a held-out reading. Use individual-sector tests when they establish a necessary ingredient or distinguish a failure.
+Seek shared dynamical principles for quantum matter, electromagnetic, weak and strong interactions, relativistic clocks and recoil, many-body and thermal behavior, and the stress-energy that sources gravity. Ask what forces two independently constructed instruments to agree. Prefer a comparison in which one exchange and one calibrated parameter predict several readings, and where a competing rule fits the calibration but fails a held-out reading. Use individual-sector tests when they establish a necessary ingredient or distinguish a failure.
 
 Treat Planck’s constant as an explicit research question. Record what fixes phase per unit action, mark any use of h or ℏ as an input or calibration, and design a dimensionless test of its transfer across materials and interactions. Distinguish cycles from radians. Keep clock and spatial units operational, trace light speed and the gravitational coupling to their inputs, and state what a joint success would establish. The quantum law of motion, electromagnetic dynamics, Lorentz symmetry and nonlinear Einstein gravity each need an evidentiary basis.
 
