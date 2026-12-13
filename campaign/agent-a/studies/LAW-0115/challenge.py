@@ -47,7 +47,7 @@ def record():
     spacing=pi*h/(9.5*N)
     print('max rail and memory charge',.0001+2*pi*h/.5*255/256,'margin',.006-.0001-2*pi*h/.5*255/256-64*spacing)
     times=np.linspace(5,6,97)*leg
-    f,w=table('signs','route returnLink betaGap armed absentA absentB bothPresent bothCorrect first last resetKT')
+    f,w=table('signs','route returnLink betaGap armed absentA absentB bothPresent bothCorrect first last resetIfErasedKT')
     for route in ('base','asym','swap'):
         for stop in [192,8]:
             a=0.;b=0.;pair=np.zeros(len(times));armed=0.

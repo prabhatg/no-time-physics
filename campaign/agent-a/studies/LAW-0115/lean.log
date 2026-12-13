@@ -1,0 +1,13 @@
+'Balance.port' depends on axioms: [propext, Quot.sound]
+'Balance.midpoint' depends on axioms: [propext, Quot.sound]
+'Balance.ledger' depends on axioms: [propext, Quot.sound]
+'Balance.noFeedback' depends on axioms: [propext, Quot.sound]
+'Balance.thirteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balance.seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balance.missingFace' depends on axioms: [propext, Quot.sound]
+'Balance.opposite' depends on axioms: [propext, Quot.sound]
+'Balance.quiet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balance.thresholds' does not depend on any axioms
+'Balance.complementary' depends on axioms: [propext, Quot.sound]
+'Balance.scaled' does not depend on any axioms
+'Balance.diagonal' depends on axioms: [propext]
