@@ -1,0 +1,9 @@
+# LAW-0118 proposal • Can an observer know when to stop?
+
+A fixed number of internal echoes worked on the original grid. The two .948 devices broke the rule. More precision moved the ambiguity to another pair. The next candidate should make a signed prediction or declare that the record does not yet justify one.
+
+Construct a set of all hidden-mode frequencies and load amplitudes consistent with the local record and its quantization intervals. Propagate the set through the delayed force law. Emit a sign only if the entire predicted impulse interval lies on one side of zero with a margin for discretization and unobserved work. Otherwise launch a new packet on the side and local event selected to separate the remaining alternatives. Charge the packet and recording costs. Allow an explicit unknown at budget exhaustion.
+
+Compare this policy to periodic probing with the same energy, memory and missed-return budget. Freeze a blind continuous family with variable amplitudes, binding losses and a finite response time for the release. Include a true loss before any return can schedule the next launch. Test independent clocks against the same causal contacts. Give a competing observer only event order and locally generated threshold crossings. Distinguish extra information in the threshold device from the mere ordering of older contacts.
+
+The sharpest challenge is an inaccessible interior mode that changes the sign while no permitted probe can distinguish the histories. Use interval enclosures with replayable bounds for the continuous dynamics, Lean to certify the stop condition and Z3 to seek observation-equivalent histories. Compare the field with a conserved source containing the latch, light, battery and pressure reference. Replace the external 48-unit boundary by a physically signaled end of observation. Retain energy and momentum in transit, detector misses, thermal noise and the cost of a reusable memory. No results yet.
