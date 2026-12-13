@@ -1,0 +1,126 @@
+README.md: OK
+Readout.lean: OK
+audit.log: OK
+audit.py: OK
+blocks.csv: OK
+checks.smt2: OK
+controls.csv: OK
+controls.log: OK
+controls.py: OK
+envelope.csv: OK
+envelope.log: OK
+envelope.md: OK
+envelope.py: OK
+envelope.sha256: OK
+environment.txt: OK
+field.py: OK
+flips.csv: OK
+flips.log: OK
+flips.py: OK
+freeze.sha256: OK
+gravity.py: OK
+lapse.md: OK
+lapse.sha256: OK
+lean.log: OK
+line.csv: OK
+measure.csv: OK
+mechanism.md: OK
+mobile.py: OK
+model.log: OK
+model.py: OK
+next.md: OK
+plot.py: OK
+protocol.md: OK
+pulse.csv: OK
+pulse.log: OK
+pulse.md: OK
+pulse.py: OK
+pulse.sha256: OK
+radial.csv: OK
+radial.log: OK
+radial.py: OK
+rails.csv: OK
+replay.md: OK
+simulate.sh: OK
+solver.log: OK
+strip.log: OK
+strip.py: OK
+summary.png: OK
+validation.md: OK
+validation.sha256: OK
+verify.sh: OK
+window.csv: OK
+window.log: OK
+window.py: OK
+protocol.md: OK
+pulse.md: OK
+envelope.md: OK
+lapse.md: OK
+validation.md: OK
+Expected failures and sensitivity checks preserved
+Uniform-strip witnesses, detuning and minimum lapses verified
+theta 0 fixed bridge False unit-lapse norm, flip, S error 0.00014179082631595493 2.01046384273613e-08 0.0011343266105276395
+window conservative S, leakage 2.2083062399618316 1.9430029058052516e-05
+theta 80 fixed bridge False unit-lapse norm, flip, S error 0.0003737819632350088 1.3971295603981746e-07 0.0029902557058800704
+theta 0 fixed bridge True unit-lapse norm, flip, S error 0.010092719724723014 0.000101862991441813 0.08074175779778411
+memory costs in kBT, local/joint 1.1054650586173305 0.9726180598941091
+ladder stock and source deposit [0.00062499 0.00170414] 0.0002840228545044274
+radial shifts -1 -0.013737913135928537 -0.006626395467959512
+radial shifts 1 -0.02068194878302121 -0.006626395467932866
+largest ADM drift 9.1292529091902e-11
+site A overlap spread 1.3007631698425115e-06
+site B overlap spread 2.0762029756871136e-05
+README.md: OK
+Readout.lean: OK
+audit.log: OK
+audit.py: OK
+blocks.csv: OK
+checks.smt2: OK
+controls.csv: OK
+controls.log: OK
+controls.py: OK
+envelope.csv: OK
+envelope.log: OK
+envelope.md: OK
+envelope.py: OK
+envelope.sha256: OK
+environment.txt: OK
+field.py: OK
+flips.csv: OK
+flips.log: OK
+flips.py: OK
+freeze.sha256: OK
+gravity.py: OK
+lapse.md: OK
+lapse.sha256: OK
+lean.log: OK
+line.csv: OK
+measure.csv: OK
+mechanism.md: OK
+mobile.py: OK
+model.log: OK
+model.py: OK
+next.md: OK
+plot.py: OK
+protocol.md: OK
+pulse.csv: OK
+pulse.log: OK
+pulse.md: OK
+pulse.py: OK
+pulse.sha256: OK
+radial.csv: OK
+radial.log: OK
+radial.py: OK
+rails.csv: OK
+replay.md: OK
+simulate.sh: OK
+solver.log: OK
+strip.log: OK
+strip.py: OK
+summary.png: OK
+validation.md: OK
+validation.sha256: OK
+verify.sh: OK
+window.csv: OK
+window.log: OK
+window.py: OK
