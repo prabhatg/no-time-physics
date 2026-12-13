@@ -1,0 +1,16 @@
+'Selection.unavoidable' depends on axioms: [propext, Quot.sound]
+'Selection.threeByThree' depends on axioms: [propext, Quot.sound]
+'Selection.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Selection.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Selection.reversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Selection.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Selection.budget' depends on axioms: [propext, Quot.sound]
+'Selection.threshold' depends on axioms: [propext, Quot.sound]
+'Selection.selectionWitness' does not depend on any axioms
+'Selection.equalCoverage' does not depend on any axioms
+'Selection.lowerWhenFull' depends on axioms: [propext, Quot.sound]
+'Selection.separate' depends on axioms: [propext, Quot.sound]
+'Selection.noTag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Selection.conditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Selection.binaryWeights' depends on axioms: [propext]
+'Selection.matchedOdds' depends on axioms: [propext]

@@ -1,0 +1,7 @@
+missed forecast 16_small decision ? post-freeze -
+missed forecast 64_small decision ? post-freeze -
+missed forecast 64_large decision ? post-freeze +
+missed forecast 64_bound decision ? post-freeze NA
+Counter({('local', '?'): 8, ('orientation reversed', '+'): 7, ('exploratory', '-'): 5, ('exploratory', '+'): 5, ('exploratory', '?'): 5, ('local', '+'): 4, ('orientation reversed', '-'): 4, ('origin', '-'): 4, ('local', '-'): 3, ('origin', '?'): 1})
+exploratory N=64 double h 1/1024 origin G upper -0.2044011855241156
+Co-moving or zero pump gives zero phase. Opposite convention reverses the signed phase.
