@@ -1,0 +1,15 @@
+'Contacts.sameFuture' does not depend on any axioms
+'Contacts.obstruction' does not depend on any axioms
+'Contacts.ledger' depends on axioms: [propext, Quot.sound]
+'Contacts.guardRight' depends on axioms: [propext, Quot.sound]
+'Contacts.guardLeft' depends on axioms: [propext, Quot.sound]
+'Contacts.neutral' does not depend on any axioms
+'Contacts.sensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Contacts.twoTotals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Contacts.probe' depends on axioms: [propext, Quot.sound]
+'Contacts.telescope' depends on axioms: [propext, Quot.sound]
+'Contacts.nullRatio' depends on axioms: [propext, Quot.sound]
+'Contacts.split' depends on axioms: [propext]
+'Contacts.jump' depends on axioms: [propext, Quot.sound]
+'Contacts.boost' depends on axioms: [propext, Quot.sound]
+'Contacts.charge' depends on axioms: [propext, Quot.sound]
