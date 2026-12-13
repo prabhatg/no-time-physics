@@ -1,0 +1,23 @@
+J-1/2 vs closed odd-divisor sum, and vs large-tau tau^2/12-1/6:
+  tau=  0.3: J-1/2=3.20787644604137e-9  closed=3.20787644604137e-9  tau^2/12-1/6=-0.1591666667
+  tau=  0.5: J-1/2=1.39494180717414e-5  closed=1.39494180717414e-5  tau^2/12-1/6=-0.1458333333
+  tau=  1.0: J-1/2=0.00748382454404294  closed=0.00748382454404294  tau^2/12-1/6=-0.08333333333
+  tau=  2.0: J-1/2=0.181634315754753  closed=0.181634315754753  tau^2/12-1/6=0.1666666667
+  tau=  5.0: J-1/2=1.91667420175418  closed=1.91667420175418  tau^2/12-1/6=1.916666667
+  tau= 10.0: J-1/2=8.16666666667121  closed=8.16666666667121  tau^2/12-1/6=8.166666667
+  tau=0.7 ratio (1,2): quartic coeff -0.250252852217  vs -J/2 -0.250252852217
+  tau=0.7 ratio (3,1): quartic coeff -0.250252852217  vs -J/2 -0.250252852217
+  tau=0.7 ratio (2,-1): quartic coeff -0.250252852217  vs -J/2 -0.250252852217
+  tau=2.0 ratio (1,2): quartic coeff -0.340817157877  vs -J/2 -0.340817157877
+  tau=2.0 ratio (3,1): quartic coeff -0.340817157877  vs -J/2 -0.340817157877
+  tau=2.0 ratio (2,-1): quartic coeff -0.340817157877  vs -J/2 -0.340817157877
+  R(0.01) integral 0.999187813  Bessel 0.999187813
+  R(0.1) integral 0.9628469441  Bessel 0.9628469441
+  R(1.0) integral 0.4194092253  Bessel 0.4194092253
+  R(4.0) integral 0.02696740245  Bessel 0.02696740245
+  doubling-mass ratio R(4)/(16 R(1)) = 0.00401866
+  h increasing on tau=0.1..19.9 grid: True  h(0.1),h(19.9)= 2.4757e-24 0.99494962
+  derivative bound value: 3.7508958   e^-pi < 1/23: True
+  true max 24 pi sum n so(n) e^{-pi n}: 3.6142772
+  light-sector quartic: (x - y)**2*(x + y)**2/24   (x^2-y^2)^2/24 -> True
+  q^4/(48 pi^2) == alpha^2/3 : True

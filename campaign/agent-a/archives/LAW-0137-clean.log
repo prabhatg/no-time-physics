@@ -1,0 +1,331 @@
+B.sha256: OK
+Projection.lean: OK
+Projection.log: OK
+README.md: OK
+Records.lean: OK
+Records.log: OK
+action.log: OK
+action.py: OK
+chart.py: OK
+comparison.png: OK
+d1_annulus.log: OK
+d1_annulus.py: OK
+d1_annulus.txt: OK
+d2_parallel_transfer.log: OK
+d2_parallel_transfer.py: OK
+d2_parallel_transfer.txt: OK
+environment.txt: OK
+expected.log: OK
+freeze.sha256: OK
+gravity.md: OK
+lattice.csv: OK
+lattice.log: OK
+lattice.py: OK
+multiplets.md: OK
+next.md: OK
+observer.log: OK
+observer.md: OK
+observer.py: OK
+protocol.md: OK
+queries.smt2: OK
+records.csv: OK
+review.md: OK
+simulate.sh: OK
+solver.log: OK
+solver.py: OK
+standalone.log: OK
+surface.log: OK
+surface.py: OK
+surfaces.md: OK
+threshold.csv: OK
+verify.sh: OK
+protocol.md: OK
+d1_annulus.txt: OK
+d2_parallel_transfer.txt: OK
+d1_annulus.py: OK
+d2_parallel_transfer.py: OK
+J-1/2 vs closed odd-divisor sum, and vs large-tau tau^2/12-1/6:
+  tau=  0.3: J-1/2=3.20787644604137e-9  closed=3.20787644604137e-9  tau^2/12-1/6=-0.1591666667
+  tau=  0.5: J-1/2=1.39494180717414e-5  closed=1.39494180717414e-5  tau^2/12-1/6=-0.1458333333
+  tau=  1.0: J-1/2=0.00748382454404294  closed=0.00748382454404294  tau^2/12-1/6=-0.08333333333
+  tau=  2.0: J-1/2=0.181634315754753  closed=0.181634315754753  tau^2/12-1/6=0.1666666667
+  tau=  5.0: J-1/2=1.91667420175418  closed=1.91667420175418  tau^2/12-1/6=1.916666667
+  tau= 10.0: J-1/2=8.16666666667121  closed=8.16666666667121  tau^2/12-1/6=8.166666667
+  tau=0.7 ratio (1,2): quartic coeff -0.250252852217  vs -J/2 -0.250252852217
+  tau=0.7 ratio (3,1): quartic coeff -0.250252852217  vs -J/2 -0.250252852217
+  tau=0.7 ratio (2,-1): quartic coeff -0.250252852217  vs -J/2 -0.250252852217
+  tau=2.0 ratio (1,2): quartic coeff -0.340817157877  vs -J/2 -0.340817157877
+  tau=2.0 ratio (3,1): quartic coeff -0.340817157877  vs -J/2 -0.340817157877
+  tau=2.0 ratio (2,-1): quartic coeff -0.340817157877  vs -J/2 -0.340817157877
+  R(0.01) integral 0.999187813  Bessel 0.999187813
+  R(0.1) integral 0.9628469441  Bessel 0.9628469441
+  R(1.0) integral 0.4194092253  Bessel 0.4194092253
+  R(4.0) integral 0.02696740245  Bessel 0.02696740245
+  doubling-mass ratio R(4)/(16 R(1)) = 0.00401866
+  h increasing on tau=0.1..19.9 grid: True  h(0.1),h(19.9)= 2.4757e-24 0.99494962
+  derivative bound value: 3.7508958   e^-pi < 1/23: True
+  true max 24 pi sum n so(n) e^{-pi n}: 3.6142772
+  light-sector quartic: (x - y)**2*(x + y)**2/24   (x^2-y^2)^2/24 -> True
+  q^4/(48 pi^2) == alpha^2/3 : True
+kappa = 8*N*alpha**2/m**4  one-loop N vector multiplets quartic 4N alpha^2/m^4 == kappa/2: True
+octic prefactor ratio pi**2/(4*N**2*alpha**2)  in lambda_q: 4*pi**4/lambda_q**2
+-p/rho 0.25  1/D 0.25  with offset 0.5
+momentum conservation residual 2.220446049250313e-16
+[13]^2<34>^2 / [12]^2<24>^2 = (0.9999999999999991+2.7205999414408683e-16j)
+mixing b= 5/16  roots [3/4, 9/4]
+mixing b= 3  roots [3/2 - sqrt(13)/2, 3/2 + sqrt(13)/2]
+(0, 0, 1) -0.0
+(0.05, 0, 1) -0.695359
+(0.1, 0, 1) -2.781434
+(0.05, 0, 2) -0.04346
+(0.05, 0.05, 1) -0.0
+(0.05, -0.05, 1) -2.781434
+0.5 (1, 1) J37, JM, diff, max residual 0.5000139494181 0.1249965126698 2.789873885103e-5 1.079717965714e-36
+0.5 (1, 2) J37, JM, diff, max residual 0.5000139494181 0.1249965126698 2.789873885103e-5 8.437970797238e-20
+0.5 (2, -1) J37, JM, diff, max residual 0.5000139494181 0.1249965126698 2.789873885103e-5 8.437970797238e-20
+1.0 (1, 1) J37, JM, diff, max residual 0.507483824544 0.123136018573 0.01493975025194 1.924098417152e-37
+1.0 (1, 2) J37, JM, diff, max residual 0.507483824544 0.123136018573 0.01493975025194 8.691341594541e-20
+1.0 (2, -1) J37, JM, diff, max residual 0.507483824544 0.123136018573 0.01493975025194 8.691341594541e-20
+2.0 (1, 1) J37, JM, diff, max residual 0.6816343157548 0.08333333333333 0.3483009824214 4.299805051769e-38
+2.0 (1, 2) J37, JM, diff, max residual 0.6816343157548 0.08333333333333 0.3483009824214 1.533928306979e-19
+2.0 (2, -1) J37, JM, diff, max residual 0.6816343157548 0.08333333333333 0.3483009824214 1.533928306979e-19
+4.0 (1, 1) J37, JM, diff, max residual 1.666778262011 -0.07587740762543 1.970287892513 2.397279468131e-38
+4.0 (1, 2) J37, JM, diff, max residual 1.666778262011 -0.07587740762543 1.970287892513 8.250251103535e-19
+4.0 (2, -1) J37, JM, diff, max residual 1.666778262011 -0.07587740762543 1.970287892513 8.250251103535e-19
+r H err winding refinement R37 M total via ratio 0.01 0.9998181884125543 1.36948443309361e-14 0.9998181884125543 0.0 0.9991878129780484 1.3347719190420881 5.999272753650217 5.9992727536502155 0.062392152653517656
+r H err winding refinement R37 M total via ratio 0.1 0.9842689519347345 2.8079164412350057e-14 0.9842689519347348 0.0 0.962846944149637 1.3694839566732395 5.937075807738938 5.937075807738941 0.056323941436937974
+r H err winding refinement R37 M total via ratio 1 0.5066920700064562 6.05270136072903e-15 0.5066920700064566 0.0 0.4194092253381254 0.9083436791241575 4.026768280025825 4.026768280025825 0.033245381298327915
+r H err winding refinement R37 M total via ratio 4 0.03548578747788256 1.5517681249801686e-14 0.03548578747788258 0.0 0.026967402453316275 0.07003007670268684 2.1419431499115302 2.1419431499115302 0.058360304522961974
+r H err winding refinement R37 M total via ratio 10 0.0005210681430302704 2.166864354992657e-14 0.0005210681430302705 0.0 0.0003912643525071011 0.00104090096543569 2.0020842725721213 2.0020842725721213 0.06243493438574825
+0.5 (1, 1) J37, JM, diff, max residual 0.5000139494181 0.1249965126698 2.789873885103e-5 1.079717965714e-36
+0.5 (1, 2) J37, JM, diff, max residual 0.5000139494181 0.1249965126698 2.789873885103e-5 8.437970797238e-20
+0.5 (2, -1) J37, JM, diff, max residual 0.5000139494181 0.1249965126698 2.789873885103e-5 8.437970797238e-20
+1.0 (1, 1) J37, JM, diff, max residual 0.507483824544 0.123136018573 0.01493975025194 1.924098417152e-37
+1.0 (1, 2) J37, JM, diff, max residual 0.507483824544 0.123136018573 0.01493975025194 8.691341594541e-20
+1.0 (2, -1) J37, JM, diff, max residual 0.507483824544 0.123136018573 0.01493975025194 8.691341594541e-20
+2.0 (1, 1) J37, JM, diff, max residual 0.6816343157548 0.08333333333333 0.3483009824214 4.299805051769e-38
+2.0 (1, 2) J37, JM, diff, max residual 0.6816343157548 0.08333333333333 0.3483009824214 1.533928306979e-19
+2.0 (2, -1) J37, JM, diff, max residual 0.6816343157548 0.08333333333333 0.3483009824214 1.533928306979e-19
+4.0 (1, 1) J37, JM, diff, max residual 1.666778262011 -0.07587740762543 1.970287892513 2.397279468131e-38
+4.0 (1, 2) J37, JM, diff, max residual 1.666778262011 -0.07587740762543 1.970287892513 8.250251103535e-19
+4.0 (2, -1) J37, JM, diff, max residual 1.666778262011 -0.07587740762543 1.970287892513 8.250251103535e-19
+r H err winding refinement R37 M total via ratio 0.01 0.9998181884125543 1.36948443309361e-14 0.9998181884125543 0.0 0.9991878129780484 1.3347719190420881 5.999272753650217 5.9992727536502155 0.062392152653517656
+r H err winding refinement R37 M total via ratio 0.1 0.9842689519347345 2.8079164412350057e-14 0.9842689519347348 0.0 0.962846944149637 1.3694839566732395 5.937075807738938 5.937075807738941 0.056323941436937974
+r H err winding refinement R37 M total via ratio 1 0.5066920700064562 6.05270136072903e-15 0.5066920700064566 0.0 0.4194092253381254 0.9083436791241575 4.026768280025825 4.026768280025825 0.033245381298327915
+r H err winding refinement R37 M total via ratio 4 0.03548578747788256 1.5517681249801686e-14 0.03548578747788258 0.0 0.026967402453316275 0.07003007670268684 2.1419431499115302 2.1419431499115302 0.058360304522961974
+r H err winding refinement R37 M total via ratio 10 0.0005210681430302704 2.166864354992657e-14 0.0005210681430302705 0.0 0.0003912643525071011 0.00104090096543569 2.0020842725721213 2.0020842725721213 0.06243493438574825
+lattice 0.1 59992.72753650216 60014.81979983539 60014.827125996264 0.006234258762560783 60014.82805042723 0.0015111593584151706
+lattice 0.2 3743.075414558335 3769.01731207089 3769.024638941081 0.006234258762560783 3769.0255633863867 0.0015111593584151706
+lattice 0.25 1529.321953215127 1558.8448234868677 1558.8521508891895 0.006234258762560783 1558.853075345096 0.0015111593584151706
+lattice 0.3 734.3484423345653 769.2188563897288 769.226184442542 0.006234258762560783 769.2271089114184 0.0015111593584151706
+lattice 0.4 228.64035423656068 283.6374655697545 283.64479527879826 0.006234258762560783 283.6457197806582 0.0015111593584151706
+lattice 0.49 98.9920475353632 195.56242797545107 195.56975958058567 0.006234258762560783 195.57068412020467 0.0015111593584151706
+lattice 0.5 90.98521906669696 194.79160326750008 194.7989351070443 0.006234258762560783 194.79985965132997 0.0015111593584151706
+lattice 0.51 83.74751287445842 195.56242749181007 195.5697595705178 0.006234258762560783 195.57068411956703 0.0015111593584151706
+lattice 0.6 42.007132519699994 283.6374607330476 283.6447951781204 0.006234258762560783 283.6457197742662 0.0015111593584151706
+lattice 0.8 11.670342648707392 3769.0172975538208 3769.0246386390622 0.006234258762560783 3769.025563367284 0.0015111593584151706
+compact doubling, .2 to .4 0.07525704323581418
+H Maxwell -1
+H quartic (x - y)**2*(x + y)**2/3
+W Maxwell 2
+W quartic 10*(x - y)**2*(x + y)**2/3
+full Maxwell 0
+full quartic 4*(x - y)**2*(x + y)**2
+beta zero 0
+anomaly 6
+image trace 2
+crosscap 4/3
+vacuum hyper hAA 0
+mass derivative 1 0
+mass derivative 2 0
+moment 0 6
+moment 1 0
+moment 2 6*c**2
+moment 3 0
+moment 4 6*c**4 + 1
+plus -B*(2*A*B**2 - 1)
+cross -B*(A*B**2 - 1)
+y speed -2*A*X + 1
+z speed -2*A*X + 1
+radial derivative -24/v**5
+radial curvature 120/v**6
+coupled inverse propagator a*c + a*k**2*v - a*x - b**2*k**2 + c*k**2*u - c*x + k**4*u*v - k**2*u*x - k**2*v*x + x**2
+field reversal a*c + a*k**2*v - b**2*k**2 + c*k**2*u + k**4*u*v
+stress square (x**2 + y**2)**2
+silent on n=1,2 40
+1152 Counter({'success': 352, 'error': 224, 'missing': 192, 'unresolved': 192, 'revoked': 192})
+blind_loss 192 Counter({'error': 192})
+clean 192 Counter({'success': 192})
+dispersion 192 Counter({'success': 160, 'error': 32})
+pileup 192 Counter({'unresolved': 192})
+silent 192 Counter({'missing': 192})
+unarmed 192 Counter({'revoked': 192})
+n 1 trace A B 2.0 2.0 difference 0.0
+n 2 trace A B 1.999925 2.0 difference -7.500000000004725e-05
+n 3 trace A B 1.9999111111111112 2.0 difference -8.888888888880508e-05
+27 rational finite-stream controls, gate tie included
+weight count unsat
+conformal unsat
+no simultaneous zero unsat
+orientifold projection unsat
+normalization unsat
+angle duplication unsat
+Wick unsat
+regulator unsat
+combined log unsat
+odd projection unsat
+closed odd denominator unsat
+duplication unsat
+theta shift unsat
+jacobi reduction unsat
+product monotone unsat
+normalized unsat
+R combination unsat
+mass scan upper unsat
+mass scan lower unsat
+lattice reversal unsat
+DD matching unsat
+anomaly unsat
+hyper all plus unsat
+same moment unsat
+mixed cubic signs unsat
+mixed square unsat
+complex phases real unsat
+complex phases squared unsat
+Ricci ambiguity unsat
+bias hierarchy unsat
+stability unsat
+magnetic reversal unsat
+DD leading force unsat
+TT lower root unsat
+mixing polynomial unsat
+slope unsat
+intercept unsat
+extrapolate unsat
+det leading unsat
+unordered roots unsat
+calibration unsat
+second unsat
+third unsat
+quadratic rival unsat
+fixture positive unsat
+trace error unsat
+edge separation unsat
+phase separation unsat
+dispersion test unsat
+gate quantization unsat
+invert counter unsat
+schedule invariance unsat
+count blind unsat
+log only sat
+x=8 y=1
+other multiplet equal moment sat
+c=1 v=2
+other charge sat
+a=6 b=48 c=2
+hidden hyper self sat
+a=6 b=12 c=12
+invisible Ricci sat
+a=1 b=2 c=1
+mixed equal cones sat
+r=1 u=1 v=1 w=1/10000 x=99/100
+infrared breakdown sat
+r=1/20000 u=1 v=1 w=1/10000
+one mode blind sat
+a=1/10000 d=1/10000 u=9999/10000
+two modes blind sat
+d=-1/20000 p=1/100000 t=1/25000
+count sum loss sat
+u=11 v=11 x=10 y=12
+constant contact sat
+a=2 b=3 x=1 y=1
+dilation sat
+u=4 v=3/2 x=2 y=3
+Counter({'unsat': 53, 'sat': 12})
+'Projection.finiteSpectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Projection.residual' depends on axioms: [propext, Quot.sound]
+'Projection.bothNull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Projection.localSign' depends on axioms: [propext, Quot.sound]
+'Projection.rootProjector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Projection.anomaly' depends on axioms: [propext, Quot.sound]
+'Projection.betaWeight' does not depend on any axioms
+'Projection.matchShift' depends on axioms: [propext, Quot.sound]
+'Projection.oddProjection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Projection.strictOdd' depends on axioms: [propext, Quot.sound]
+'Projection.evenSector' depends on axioms: [propext]
+'Projection.oddSector' depends on axioms: [propext, Quot.sound]
+'Projection.leading' depends on axioms: [propext, Quot.sound]
+'Projection.windingAppend' depends on axioms: [propext]
+'Projection.between' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Projection.doubleBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Projection.reduction' depends on axioms: [propext, Quot.sound]
+'Projection.latticeNumerics' depends on axioms: [propext]
+'Projection.overlap' depends on axioms: [propext, Quot.sound]
+'Projection.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Projection.twoCharges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Projection.alternative' depends on axioms: [propext, Quot.sound]
+'Projection.contactShift' depends on axioms: [propext, Quot.sound]
+'Records.slope' depends on axioms: [propext, Quot.sound]
+'Records.intercept' depends on axioms: [propext, Quot.sound]
+'Records.identify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Records.blind' depends on axioms: [propext, Quot.sound]
+'Records.second' depends on axioms: [propext, Quot.sound]
+'Records.third' depends on axioms: [propext, Quot.sound]
+'Records.predictThird' depends on axioms: [propext, Quot.sound]
+'Records.product' depends on axioms: [propext, Quot.sound]
+'Records.productUnique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Records.dispersion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Records.gap' depends on axioms: [propext, Quot.sound]
+'Records.extrapolateError' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Records.crossings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Records.noAlias' depends on axioms: [propext]
+'Records.sumLoss' depends on axioms: [propext, Quot.sound]
+'Records.gateBound' depends on axioms: [propext, Quot.sound]
+'Records.gateBits' does not depend on any axioms
+'Records.inverse' depends on axioms: [propext, Quot.sound]
+'Records.commute' does not depend on any axioms
+'Records.analog' depends on axioms: [propext]
+'Records.countOnly' depends on axioms: [propext]
+'Records.disjoint' depends on axioms: [propext]
+'Records.higher' depends on axioms: [propext]
+B.sha256: OK
+Projection.lean: OK
+Projection.log: OK
+README.md: OK
+Records.lean: OK
+Records.log: OK
+action.log: OK
+action.py: OK
+chart.py: OK
+comparison.png: OK
+d1_annulus.log: OK
+d1_annulus.py: OK
+d1_annulus.txt: OK
+d2_parallel_transfer.log: OK
+d2_parallel_transfer.py: OK
+d2_parallel_transfer.txt: OK
+environment.txt: OK
+expected.log: OK
+freeze.sha256: OK
+gravity.md: OK
+lattice.csv: OK
+lattice.log: OK
+lattice.py: OK
+multiplets.md: OK
+next.md: OK
+observer.log: OK
+observer.md: OK
+observer.py: OK
+protocol.md: OK
+queries.smt2: OK
+records.csv: OK
+review.md: OK
+simulate.sh: OK
+solver.log: OK
+solver.py: OK
+standalone.log: OK
+surface.log: OK
+surface.py: OK
+surfaces.md: OK
+threshold.csv: OK
+verify.sh: OK
