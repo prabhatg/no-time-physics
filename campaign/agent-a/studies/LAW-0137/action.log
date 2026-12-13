@@ -1,0 +1,28 @@
+H Maxwell -1
+H quartic (x - y)**2*(x + y)**2/3
+W Maxwell 2
+W quartic 10*(x - y)**2*(x + y)**2/3
+full Maxwell 0
+full quartic 4*(x - y)**2*(x + y)**2
+beta zero 0
+anomaly 6
+image trace 2
+crosscap 4/3
+vacuum hyper hAA 0
+mass derivative 1 0
+mass derivative 2 0
+moment 0 6
+moment 1 0
+moment 2 6*c**2
+moment 3 0
+moment 4 6*c**4 + 1
+plus -B*(2*A*B**2 - 1)
+cross -B*(A*B**2 - 1)
+y speed -2*A*X + 1
+z speed -2*A*X + 1
+radial derivative -24/v**5
+radial curvature 120/v**6
+coupled inverse propagator a*c + a*k**2*v - a*x - b**2*k**2 + c*k**2*u - c*x + k**4*u*v - k**2*u*x - k**2*v*x + x**2
+field reversal a*c + a*k**2*v - b**2*k**2 + c*k**2*u + k**4*u*v
+stress square (x**2 + y**2)**2
+silent on n=1,2 40
