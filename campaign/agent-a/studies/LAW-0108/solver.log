@@ -1,0 +1,35 @@
+target
+unsat
+passive rank one subtraction
+unsat
+gapped equal endpoint amplitudes
+sat
+((a 1.0)
+ (b 0.0)
+ (c 1.0))
+ideal versus autonomous echo
+unsat
+zero net work but nonzero phase in external description
+sat
+((a 1.0)
+ (b 3.0)
+ (u 0.0)
+ (w 2.0))
+monotone radius binding
+unsat
+Gram overlap determinant eigenvalues
+unsat
+exact passive failure using parity, N=3, middle occupancy zero
+sat
+((a (/ 1.0 2.0))
+ (b 0.0)
+ (c (/ 1.0 2.0))
+ (n (/ 1.0 2.0)))
+incompatible exact transfer with distinct endpoint energies
+unsat
+same energy, orthogonal phase record
+sat
+((a 1.0)
+ (b 1.0)
+ (c 1.0)
+ (d (- 1.0)))
