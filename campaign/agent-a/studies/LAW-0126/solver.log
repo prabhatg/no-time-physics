@@ -1,0 +1,55 @@
+tail-band--1 unsat
+tail-band-1 unsat
+stem-band unsat
+slope-gap unsat
+flux-cancellation unsat
+cross-terms unsat
+endpoint-sine unsat
+pair-average unsat
+map-norm unsat
+homogeneous-tail unsat
+homogeneous-total unsat
+eigenvector-ratio unsat
+moment-mass unsat
+dephased unsat
+ghost-impulses unsat
+prefix-amplitude unsat
+prefix-forcing unsat
+combined-error unsat
+combined-signal unsat
+quasimode unsat
+sine-window unsat
+parseval unsat
+ordinary-average unsat
+detuning unsat
+equal-transport unsat
+flat-advantage unsat
+positive-ratio unsat
+failure-budget unsat
+noise-contraction unsat
+markov-product unsat
+majority4 unsat
+calibration unsat
+pair4 unsat
+pair6 unsat
+guard unsat
+stores unsat
+local-reset unsat
+ordered-cut unsat
+minorant unsat
+cleared-channels unsat
+sign-inversion unsat
+no-fake unsat
+fake sat
+hand__0=0 hand__1=0 hand__2=0 pos__0=0 pos__1=1 pos__2=2
+restore sat
+hand__0=0 hand__1=1 hand__2=1 hand__3=0 hand__4=0 hand__5=1 pos__0=0 pos__1=0 pos__2=1 pos__3=1 pos__4=2 pos__5=2
+feed sat
+i=0 j=1 k=1 l=0
+readout sat
+a=19/25 u=1 x=1/5 y=1/20
+mixed sat
+u=1/2 v=1/4 x=3/10 y=2/5
+erased-collision sat
+i=0 j=1 k=0 l=0
+Counter({'unsat': 42, 'sat': 6})
