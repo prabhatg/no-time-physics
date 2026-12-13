@@ -1,0 +1,241 @@
+Cycle.lean: OK
+Cycle.log: OK
+Exchange.lean: OK
+Exchange.log: OK
+README.md: OK
+Records.lean: OK
+Records.log: OK
+bias.csv: OK
+chart.py: OK
+comparison.png: OK
+counts.log: OK
+counts.py: OK
+cycles.log: OK
+cycles.py: OK
+environment.txt: OK
+expected.log: OK
+freeze.sha256: OK
+laws.csv: OK
+next.md: OK
+noise.md: OK
+observer.log: OK
+observer.py: OK
+physics.md: OK
+poisson.csv: OK
+protocol.md: OK
+queries.smt2: OK
+review.md: OK
+simulate.sh: OK
+solver.log: OK
+solver.py: OK
+standalone.log: OK
+support64.csv: OK
+theory.md: OK
+transfer.csv: OK
+transfer.log: OK
+transfer.py: OK
+verify.sh: OK
+words.csv: OK
+protocol.md: OK
+permutation verified 1 32
+permutation verified 2 128
+permutation verified 3 512
+permutation verified 4 2048
+permutation verified 5 8192
+best 3-bit policy accuracy 27/32
+swap False P(high after low) 1 skip one 5/8 accuracy 3/4
+swap True P(high after low) 1/8 skip one 1/4 accuracy 3/32
+noise start-report 45619/50000 correct reported 7401/10000 correct/all 337626219/500000000 wrong/all 118563781/500000000 missing/all 4381/50000
+apparent P(high after low) 7401/7550
+forecast vs true label 149/200
+constant held high fraction 0.625000000000
+lattice held high fraction 0.611574074074
+irrational held high fraction 0.606412099566
+6400 spectator interleavings
+30 exact latent-bit enumerations incl covariance
+64 iid 0 - - 40 40 40 0 1 1 1
+64 iid 1/16 - - 32 48 40 0.1933399236571 0.8066939549646 0.9999887071271 0.9999999999997
+64 iid 1/4 - - 32 48 40 0.4132411135024 0.6117328838499 0.991688072787 0.9999961786007
+64 iid 1/2 - - 32 48 40 0.6640582644971 0.4864888513863 0.9513271059734 0.9995488923175
+64 iid 3/4 - - 32 48 40 0.914062486387 0.4152624538222 0.9000535209099 0.9971174969057
+64 iid 1 - - 32 48 40 1.156249999971 0.369331107198 0.8518896360251 0.992317398044
+64 after_low 1/2 - - 32 48 40.30207427753 0.5962696309029 0.4768918745579 0.9469694699213 0.9989812338137
+64 memory 1/2 8 1/128 32 48 40 0.2068791363345 0.7931283580682 0.9999975018657 1
+64 memory 1/2 8 127/128 32 48 40 1.094726562366 0.3795192382066 0.8637312170509 0.9937516323032
+64 memory 1/2 32 1/128 32 48 40 0.4173440292495 0.6079464606384 0.9915783767128 0.9999974380118
+64 memory 1/2 32 127/128 32 48 40 0.9101562386252 0.4159711698533 0.9008403111375 0.9971962029544
+64 memory 1/2 64 1/128 32 48 40 0.6640582644971 0.4864888513863 0.9513271059734 0.9995488923175
+64 memory 1/2 64 127/128 32 48 40 0.6640582644971 0.4864888513863 0.9513271059734 0.9995488923175
+eps 1/16 swap False rate 1/1024 single-cycle lower bound 1/8192
+eps 1/16 swap True rate 1281783535/60980224 single-cycle lower bound 375/8192
+eps 1/4 swap False rate 1/256 single-cycle lower bound 1/2048
+eps 1/4 swap True rate 885835/173824 single-cycle lower bound 75/2048
+eps 1/2 swap False rate 1/128 single-cycle lower bound 1/1024
+eps 1/2 swap True rate 16097/6528 single-cycle lower bound 25/1024
+eps 3/4 swap False rate 3/256 single-cycle lower bound 3/2048
+eps 3/4 swap True rate 256057/157440 single-cycle lower bound 25/2048
+24 edges, energy, impulse, timing, local trace, reflection, terminal margin
+guide 2 delta energy 0 delta stress 0 delta intensity 0
+guide 4 delta energy 0 delta stress 0 delta intensity 0
+mixed 2 delta energy 1/64 delta stress 1/32 delta intensity -1/16
+mixed 4 delta energy 1/256 delta stress 1/128 delta intensity -1/32
+mask 2 delta energy 0 delta stress 0 delta intensity 0
+mask 4 delta energy -3/409600 delta stress -3/204800 delta intensity -3/51200
+coherent d=4 Hadamard-swap-Hadamard vs dephasing verified
+capacity unsat
+inverse unsat
+recovery unsat
+no-double-low unsat
+no-four-high unsat
+energy-stock unsat
+donor unsat
+minimal-margin unsat
+paid-empty unsat
+paid-cut unsat
+count-band unsat
+phase unsat
+free-flight unsat
+failed-start unsat
+conditional-swap unsat
+past-digit-0 unsat
+swap-flag-0 unsat
+past-digit-1 unsat
+swap-flag-1 unsat
+past-digit-2 unsat
+swap-flag-2 unsat
+past-digit-3 unsat
+swap-flag-3 unsat
+past-digit-4 unsat
+swap-flag-4 unsat
+past-digit-5 unsat
+swap-flag-5 unsat
+past-digit-6 unsat
+swap-flag-6 unsat
+past-digit-7 unsat
+swap-flag-7 unsat
+baker-square-0 unsat
+baker-decode-0 unsat
+baker-inverse-0 unsat
+baker-square-1 unsat
+baker-decode-1 unsat
+baker-inverse-1 unsat
+baker-square-3 unsat
+baker-decode-3 unsat
+baker-inverse-3 unsat
+delay-0 unsat
+stress-0 unsat
+cost-0 unsat
+closed-paid-0 unsat
+longitudinal-0-2 unsat
+mask-0-2 unsat
+longitudinal-0-4 unsat
+mask-0-4 unsat
+delay-1 unsat
+stress-1 unsat
+cost-1 unsat
+closed-paid-1 unsat
+longitudinal-1-2 unsat
+mask-1-2 unsat
+longitudinal-1-4 unsat
+mask-1-4 unsat
+conjugate-transfer unsat
+boundary unsat
+cycle-gap unsat
+edge-square unsat
+variance-mini unsat
+probabilities unsat
+parity unsat
+swap sat
+D=4 L=4 P=0 T=0 f=4 i=3 l=7
+miss sat
+D=4 L=4 P=0 T=1 U=4 X=0 f=0 i=0 l=4 o=4
+smaller sat
+D=3 L=4 P=0 T=0 f=7 i=0 l=3
+short-work sat
+D=344 K=43 N=64
+same-stock-ambiguity sat
+D=4 L=6 P=0 T=1 f=0 i=2 l=6
+three-high sat
+D=6 L=6 P=1 T=1 U=5 X=1 f=3 i=7 l=5 o=0
+hidden-feed sat
+D=4 L=4 P=0 T=0 f=7 i=0 l=4
+energy-scale sat
+D=4 P=1 i=4 l=0
+replayed 8 witnesses
+Counter({'unsat': 63, 'sat': 8})
+'Exchange.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exchange.inverse' depends on axioms: [propext, Quot.sound]
+'Exchange.onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exchange.recover' depends on axioms: [propext, Quot.sound]
+'Exchange.twoStocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exchange.donor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exchange.raceMargin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exchange.capacity' depends on axioms: [propext, Quot.sound]
+'Exchange.predict' depends on axioms: [propext, Quot.sound]
+'Exchange.triple' depends on axioms: [propext, Quot.sound]
+'Exchange.ambiguity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exchange.preLow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exchange.fork' depends on axioms: [propext, Quot.sound]
+'Exchange.swapBreaks' does not depend on any axioms
+'Exchange.relaxationBreaks' does not depend on any axioms
+'Exchange.gapBreaks' does not depend on any axioms
+'Exchange.balance' depends on axioms: [propext, Quot.sound]
+'Exchange.confined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exchange.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exchange.phase' depends on axioms: [propext, Quot.sound]
+'Exchange.error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Records.nonneg' depends on axioms: [propext, Quot.sound]
+'Records.allPrefixes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Records.total' depends on axioms: [propext, Quot.sound]
+'Records.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Records.exhaust' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Records.memoryRoundTrip' does not depend on any axioms
+'Records.constantErase' does not depend on any axioms
+'Records.noTrap' does not depend on any axioms
+'Records.pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Records.cycleSum' depends on axioms: [propext, Quot.sound]
+'Records.cycleObstruction' depends on axioms: [propext, Quot.sound]
+'Records.boundedDiscrepancy' depends on axioms: [propext, Quot.sound]
+'Records.gapVariance' depends on axioms: [propext, Quot.sound]
+'Cycle.square' depends on axioms: [propext, Quot.sound]
+'Cycle.dual' depends on axioms: [propext, Quot.sound]
+'Cycle.dualSum' depends on axioms: [propext, Quot.sound]
+'Cycle.sharpBound' depends on axioms: [propext, Quot.sound]
+Cycle.lean: OK
+Cycle.log: OK
+Exchange.lean: OK
+Exchange.log: OK
+README.md: OK
+Records.lean: OK
+Records.log: OK
+bias.csv: OK
+chart.py: OK
+comparison.png: OK
+counts.log: OK
+counts.py: OK
+cycles.log: OK
+cycles.py: OK
+environment.txt: OK
+expected.log: OK
+freeze.sha256: OK
+laws.csv: OK
+next.md: OK
+noise.md: OK
+observer.log: OK
+observer.py: OK
+physics.md: OK
+poisson.csv: OK
+protocol.md: OK
+queries.smt2: OK
+review.md: OK
+simulate.sh: OK
+solver.log: OK
+solver.py: OK
+standalone.log: OK
+support64.csv: OK
+theory.md: OK
+transfer.csv: OK
+transfer.log: OK
+transfer.py: OK
+verify.sh: OK
+words.csv: OK
