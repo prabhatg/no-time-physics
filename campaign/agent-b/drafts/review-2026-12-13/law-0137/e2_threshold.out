@@ -18,6 +18,11 @@
  Mobius 2.5 (2, -1) rel err 1.6e-15  Im J 3.9e-42
  Mobius 2.5 (1, 3) rel err 4.12e-15  Im J 3.9e-42
 2) J37(tau)-4 JM(tau/4) vs closed forms
+ tau 0.4  diff 1.20561382031216e-6  |f1-d| 4.01e-42  |f2-d| 4.01e-42  |f3-d| 4.01e-42
+ tau 1.0  diff 0.0149397502519424  |f1-d| 2.5e-43  |f2-d| 1.74e-43  |f3-d| 3.99e-43
+ tau 2.0  diff 0.348300982421419  |f1-d| 5.81e-42  |f2-d| 5.81e-42  |f3-d| 5.81e-42
+ tau 5.0  diff 3.11530621668281  |f1-d| 2.42e-43  |f2-d| 4.59e-41  |f3-d| 1.38e-40
+ tau 12.0  diff 17.9999990622127  |f1-d| 3.85e-41  |f2-d| 3.69e-40  |f3-d| -
 3) F(r)=2+4H, H by integral, and 3H = 4R(r)-R(2r) with LAW-0136 R
  r 0.01  H 0.9998181884126  F 5.99927275365  decreasing True  |3H-(4R(r)-R(2r))| -
  r 0.1  H 0.9842689519347  F 5.937075807739  decreasing True  |3H-(4R(r)-R(2r))| 0.0

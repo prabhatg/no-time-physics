@@ -19,7 +19,7 @@ def spinsum(M,t,b1,b2):
         num=th(2,0,q)**2*th(3,z[0],q)*th(3,z[1],q)-th(3,0,q)**2*th(2,z[0],q)*th(2,z[1],q)
         den=th(4,0,q)**2*th(1,z[0],q)*th(1,z[1],q)
     return p*p*b1*b2*num/den, J(j,p,U), p
-PART1=False
+PART1=True
 if PART1: print('1) quartic of the unreduced spin sums vs -(p^4 J/2)(b1^2-b2^2)^2 (Richardson in eps)')
 for M in ((False,True) if PART1 else ()):
     for t in ('0.3','1','2.5'):
