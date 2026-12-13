@@ -1,4 +1,6 @@
-# LAW-0142 · Gravity, the graviphoton and an obstruction from scalar matter
+# LAW-0142 · Gravity, the graviphoton and limits of the two-branch ansatz
+
+[Post-review corrections](../campaign/agent-a/studies/LAW-0142/errata.md) · Small-angle ratios are kinematic, finite weights admit a phase rival and one local branch advances. The SO(3) restriction applies to the two-branch demand. Multiple cones are allowed in the [compactified successor](evidence-law-0143.md). The original archive remains the pre-review snapshot.
 
 [One-page status](../STATUS.md) · [Study](../campaign/agent-a/studies/LAW-0142/README.md) · [Plan](../campaign/agent-a/studies/LAW-0142/plan.md) · [Previous](evidence-law-0141.md) · [Live evidence](evidence.md)
 

@@ -1,0 +1,10 @@
+1) Gamma^2 * stripped, finite part: 64/3 - 64*log(2)/3  target 64(1-ln2)/3: True
+2) c_n at n=1 minus 64(1-ln2)/3: 0
+3) b_long, b_fund (short sector cancels vector vs antisymmetric hyper): 16 -16 sum 0
+   Z_D = 1 + g^2 * 2*log(2)/pi**2  (Agent A: 2 ln2/pi^2)
+   conversion per g^2: -32*(N + 1)*log(2)/pi**2  vertex per g^2: -32*(1 - log(2))*(N + 1)/(3*pi**2)
+   K = 32*(-2*log(2) - 1)/(3*pi**2)  equals -32(1+2ln2)/(3pi^2): True  K = -2.57900980467
+   USp(4): vertex -0.663268 conversion -4.494752 total -5.158020  conversion share 0.871
+   USp(6): vertex -0.994902 conversion -6.742127 total -7.737029  conversion share 0.871
+4) delta/(-16(N+1)) at g^2=lambda/N: 2*lambda*(1 + log(4))/(3*pi**2*N)  -> O(lambda/N)
+   erase needs delta>=+4; delta(N=1)/g^2 = -5.1580196  so no erasure at any g at this order

@@ -1,0 +1,9 @@
+tensor to gravity and matter scalar pairs Matrix([[2*sqrt(3)*p/3, 2*sqrt(3)*q/3], [2*sqrt(3)*q/3, -2*sqrt(3)*p/3]]) Matrix([[-2*p*r, 2*q*r], [-2*q*r, -2*p*r]])
+vector outputs zero, arbitrary p and q, power ratio 3*rho^2
+lines in each ruling 189
+flux and signed mass slope (x - y)**2/(2*(x**2 + x*y + y**2)) -3*(x - y)*(x + y)/(2*(x**2 + x*y + y**2))
+shape 1 1 F, S 0 0
+shape 2 1 F, S 1/14 -9/14
+shape 1 2 F, S 1/14 9/14
+shape 3 1 F, S 2/13 -12/13
+undressed d log(mi/mKK)/d sigma [9/7, 9/14] equal KK and rest terms in first probe give zero numerator

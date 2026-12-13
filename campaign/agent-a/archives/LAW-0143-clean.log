@@ -1,0 +1,259 @@
+AgentB.sha256: OK
+Compact.lean: OK
+Compact.log: OK
+README.md: OK
+Transfer.lean: OK
+Transfer.log: OK
+branches.md: OK
+causality.md: OK
+chart.py: OK
+circle.log: OK
+circle.md: OK
+circle.py: OK
+compactification.md: OK
+comparison.png: OK
+controls.log: OK
+controls.py: OK
+curve.csv: OK
+environment.txt: OK
+expected.log: OK
+freeze.sha256: OK
+geometry.log: OK
+geometry.py: OK
+gravity.log: OK
+gravity.py: OK
+i1_two_loop.diff: OK
+i1_two_loop.log: OK
+i1_two_loop.out: OK
+i1_two_loop.py: OK
+i2_disk_crossing.diff: OK
+i2_disk_crossing.log: OK
+i2_disk_crossing.out: OK
+i2_disk_crossing.py: OK
+j1_branches.diff: OK
+j1_branches.log: OK
+j1_branches.out: OK
+j1_branches.py: OK
+next.md: OK
+prior.sha256: OK
+protocol.md: OK
+queries.smt2: OK
+review.md: OK
+simulate.sh: OK
+solver.log: OK
+solver.py: OK
+spectrum.log: OK
+spectrum.py: OK
+standalone.log: OK
+vacua.csv: OK
+verify.sh: OK
+protocol.md: OK
+gravity.py: OK
+i1_two_loop.py: OK
+i2_disk_crossing.py: OK
+j1_branches.py: OK
+i1_two_loop.out: OK
+i2_disk_crossing.out: OK
+j1_branches.out: OK
+MATCH
+MATCH
+--- j1_branches.out
++++ j1_branches.log
+@@ -12,7 +12,7 @@
+    spin 3/2 x 1.5 -> [0.0, 1.0, 2.0, 3.0]
+    spin 3/2 x 2.5 -> [1.0, 2.0, 3.0, 4.0]
+ 6) 4D photon+graviton : equivariant maps 2
+-   max |photon-graviton block| over all solutions: 5.551115123125783e-17
++   max |photon-graviton block| over all solutions: 1.8565840302850903e-16
+    random equivariant M: distinct shifts 3
+ 6) 4D graviton+one scalar : equivariant maps 2
+    random equivariant M: distinct shifts 3
+arbitrary STF tensor via direct 5D contractions, reduced matrix and exact square: pass
+15 Clifford anticommutators passed
+tides [0, 0, 0] spectrum {0: 8}
+tides [1, 1, -2] spectrum {-2: 4, 2: 4}
+tides [1, 2, -3] spectrum {-2*sqrt(21)/3: 4, 2*sqrt(21)/3: 4}
+tides [1, -1, 0] spectrum {-2*sqrt(3)/3: 4, 2*sqrt(3)/3: 4}
+without mixed term {1: 1, 2: 1, -3: 1, -1: 1, -2: 1, 3: 1, -2*sqrt(21)/3: 1, 2*sqrt(21)/3: 1}
+photon analyzer difference -2*cx*cy*sx*sy
+axis fractions at diag(1,-1,0) [1/4, 1/4, 1]
+all mixed probabilities sum per sin² 3/2
+ambient [4] C {'111': 5} c2 [50] volume 5*t1**3/6
+Euler -200 Hodge 1 101 vectors and hypers 0 102 bosons 416
+(1,) b 0 unshifted (generic) 408 4D power 0 5D invariant 0
+ambient [2, 2] C {'112': 3, '122': 3} c2 [36, 36] volume 3*t1*t2*(t1 + t2)/2
+Euler -162 Hodge 2 83 vectors and hypers 1 84 bosons 348
+b(r) (r - 1)**2/(6*r**2 + 6*r + 6)
+(1, 1) b 0 unshifted (generic) 340 4D power 0 5D invariant 0
+(2, 1) b 1/42 unshifted (generic) 336 4D power 1/14 5D invariant 14/30375
+(1, 2) b 1/42 unshifted (generic) 336 4D power 1/14 5D invariant 14/30375
+(3, 1) b 2/39 unshifted (generic) 336 4D power 2/13 5D invariant 52/30375
+ambient [1, 1, 1, 1] C {'123': 2, '124': 2, '134': 2, '234': 2} c2 [24, 24, 24, 24] volume 2*(t1*t2*t3 + t1*t2*t4 + t1*t3*t4 + t2*t3*t4)
+Euler -128 Hodge 4 68 vectors and hypers 3 69 bosons 296
+(1, 1, 1, 1) b 0 unshifted (generic) 288 4D power 0 5D invariant 0
+(1, 2, 3, 4) b 13/303 unshifted (generic) 284 4D power 13/101 5D invariant 17069/13333896
+two on-shell CFF coefficients agree
+all STF Schur identities pass
+independent Pauli projection, five basis tensors, all entries pass
+[1, 2, -3] P (-84*r**2*z + 216*r**2 + 3*z**3 - 28*z)/3
+[1, -1, 0] P z*(-12*r**2 + 3*z**2 - 4)/3
+[-1, -1, 2] P (z + 2)*(-12*r**2 + z**2 - 2*z)
+[0, 0, 0] P z**3
+wrong CFF sign (z**3 - 10*z + 2)*(3*z**3 - 30*z - 4)*(3*z**3 - 30*z - 2)*(7*z**3 - 70*z + 12)/63
+added hyper GB column norm squared 28
+discriminant identity, coalescence b=2/3 on nonzero axial tides
+scale-free inverse injective up to 2/3
+cyclic determinant fixes relative sign at fixed norms
+c2 -1/2 finite weights [1/4, 1/4, 1] traces [0, 0, 0]
+c2 3/2 finite weights [1/4, 1/4, 1] traces [-4, 4, 0]
+minimal delay / Einstein (L**2 + 4*d)/L**2
+minimal delay / Einstein -(-L**2 + 4*d)/L**2
+tensor to gravity and matter scalar pairs Matrix([[2*sqrt(3)*p/3, 2*sqrt(3)*q/3], [2*sqrt(3)*q/3, -2*sqrt(3)*p/3]]) Matrix([[-2*p*r, 2*q*r], [-2*q*r, -2*p*r]])
+vector outputs zero, arbitrary p and q, power ratio 3*rho^2
+lines in each ruling 189
+flux and signed mass slope (x - y)**2/(2*(x**2 + x*y + y**2)) -3*(x - y)*(x + y)/(2*(x**2 + x*y + y**2))
+shape 1 1 F, S 0 0
+shape 2 1 F, S 1/14 -9/14
+shape 1 2 F, S 1/14 9/14
+shape 3 1 F, S 2/13 -12/13
+undressed d log(mi/mKK)/d sigma [9/7, 9/14] equal KK and rest terms in first probe give zero numerator
+no hyper unsat
+no VV unsat
+one partner unsat
+drop spin cap sat
+h=0 j=4
+Hodge count unsat
+quintic unsat
+bicubic unsat
+tetra unsat
+active boundary unsat
+no primitive unsat
+mixed CFF unsat
+cubic tide unsat
+tidal discriminant unsat
+Schur unsat
+factorization unsat
+axial collision unsat
+generic nonzero unsat
+circle central unsat
+root discriminant unsat
+positive for generic tide unsat
+cyclic sign unsat
+wrong relative sign sat
+u=1 v=-1
+axial double root sat
+a=1 b=2/3 j=-2
+unshifted plus three sat
+b=1/42 x=1 y=2
+shape blindness sat
+b=1 x=1 y=-1
+small angle unsat
+finite mimic unsat
+same frequency wrong trace sat
+c=3/2 d=-1
+advance unsat
+positive delay unsat
+extrapolation sat
+a=1 x=1
+axis orthogonality unsat
+equal tensor powers unsat
+blind direction unsat
+holomorphic unsat
+unequal gradients sat
+u=0 v=2 x=1 y=0
+shape symmetry unsat
+positive denominator unsat
+bounded split unsat
+silent iff equal unsat
+2 to 1 unsat
+mass curve unsat
+dual shapes unsat
+no continuous degeneracy unsat
+dressed null unsat
+signed ambiguity sat
+x=9/14 y=-9/14
+phase silent sat
+b=1/42 u=0 x=0 y=0
+second shape sat
+v=9/14 x=1 y=2
+Counter({'unsat': 37, 'sat': 11})
+'Compact.zeroModes' depends on axioms: [propext, Quot.sound]
+'Compact.projected' depends on axioms: [propext, Quot.sound]
+'Compact.quintic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Compact.bicubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Compact.tetra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Compact.hyper' depends on axioms: [propext, Quot.sound]
+'Compact.vv' depends on axioms: [propext, Quot.sound]
+'Compact.active' depends on axioms: [propext, Quot.sound]
+'Compact.genericCount' depends on axioms: [propext, Quot.sound]
+'Compact.twoOrThree' depends on axioms: [propext, Quot.sound]
+'Compact.bothSigns' depends on axioms: [propext, Quot.sound]
+'Compact.invisible' depends on axioms: [propext]
+'Compact.axial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Compact.localized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Compact.relativeAdvance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transfer.shape' depends on axioms: [propext, Quot.sound]
+'Transfer.bound' depends on axioms: [propext, Quot.sound]
+'Transfer.swapped' depends on axioms: [propext, Quot.sound]
+'Transfer.gram' depends on axioms: [propext, Quot.sound]
+'Transfer.flux' depends on axioms: [propext]
+'Transfer.noSignal' depends on axioms: [propext]
+'Transfer.phase' depends on axioms: [propext, Quot.sound]
+'Transfer.rival' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transfer.shortAngle' depends on axioms: [propext, Quot.sound]
+'Transfer.schur' depends on axioms: [propext]
+'Transfer.aligned' depends on axioms: [propext, Quot.sound]
+'Transfer.reference' depends on axioms: [propext, Quot.sound]
+'Transfer.ratio' depends on axioms: [propext, Quot.sound]
+'Transfer.mass' depends on axioms: [propext, Quot.sound]
+'Transfer.lineCount' does not depend on any axioms
+'Transfer.linked' depends on axioms: [propext, Quot.sound]
+AgentB.sha256: OK
+Compact.lean: OK
+Compact.log: OK
+README.md: OK
+Transfer.lean: OK
+Transfer.log: OK
+branches.md: OK
+causality.md: OK
+chart.py: OK
+circle.log: OK
+circle.md: OK
+circle.py: OK
+compactification.md: OK
+comparison.png: OK
+controls.log: OK
+controls.py: OK
+curve.csv: OK
+environment.txt: OK
+expected.log: OK
+freeze.sha256: OK
+geometry.log: OK
+geometry.py: OK
+gravity.log: OK
+gravity.py: OK
+i1_two_loop.diff: OK
+i1_two_loop.log: OK
+i1_two_loop.out: OK
+i1_two_loop.py: OK
+i2_disk_crossing.diff: OK
+i2_disk_crossing.log: OK
+i2_disk_crossing.out: OK
+i2_disk_crossing.py: OK
+j1_branches.diff: OK
+j1_branches.log: OK
+j1_branches.out: OK
+j1_branches.py: OK
+next.md: OK
+prior.sha256: OK
+protocol.md: OK
+queries.smt2: OK
+review.md: OK
+simulate.sh: OK
+solver.log: OK
+solver.py: OK
+spectrum.log: OK
+spectrum.py: OK
+standalone.log: OK
+vacua.csv: OK
+verify.sh: OK
