@@ -1,0 +1,17 @@
+mode,A,B,ready,committed,actuated
+forward,0,0,1,1,1
+forward,0,1,1,1,1
+forward,1,0,1,1,1
+forward,1,1,1,1,1
+suppressed,0,0,0,1,0
+suppressed,0,1,0,1,0
+suppressed,1,0,0,1,0
+suppressed,1,1,0,1,0
+backwards,0,0,1,1,0
+backwards,0,1,1,1,0
+backwards,1,0,1,1,0
+backwards,1,1,1,1,0
+unguardedBackwards,0,0,1,1,1
+unguardedBackwards,0,1,1,1,1
+unguardedBackwards,1,0,1,1,1
+unguardedBackwards,1,1,1,1,1

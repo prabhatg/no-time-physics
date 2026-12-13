@@ -1,0 +1,40 @@
+survival_after_fill unsat
+same_overflow_different_final unsat
+before_fill_distinct sat
+witness [('d', '3'), ('i', '2'), ('j', '3'), ('m', '2'), ('x', '3'), ('y', '2')]
+spill_exceeds_input unsat
+matched_paths unsat
+capacity_budget unsat
+actuation_before_readiness unsat
+order_without_guard sat
+witness [('i', '1'), ('j', '1'), ('x', '1'), ('y', '1')]
+classical_CHSH unsat
+D4_ideal_gt2 unsat
+D4_loss_below2 unsat
+loss_ledger unsat
+flat_D4_baseline_or_marker sat
+witness [('a', '3/4'), ('b', '0'), ('g', '3/4'), ('p', '7/8'), ('q', '1/2')]
+phase_kick_same_energy sat
+witness [('a', '3/4'), ('b', '-3/4'), ('g', '3/4'), ('p', '7/8'), ('q', '1/8')]
+discharge_rival sat
+witness [('a', '3/4'), ('g', '3/4'), ('h', '-3/4')]
+history_improves unsat
+one_arm_detuning unsat
+energy_bound unsat
+visibility_is_not_energy sat
+witness [('X', '0'), ('Y', '0'), ('p', '1'), ('q', '1')]
+residual_capacity unsat
+polarization unsat
+deficit_sandwich unsat
+even_odd_cell unsat
+parity_cap unsat
+minor unsat
+finite_binomial_bound unsat
+photon_energy unsat
+receiver_mass unsat
+retarded_order unsat
+actuator_swap sat
+witness [('X', '5/4'), ('Y', '-5/4'), ('a', '3/4'), ('p', '5/3')]
+tidal_divergence unsat
+tidal_freedom sat
+witness [('a', '1'), ('k', '0'), ('t', '1')]
