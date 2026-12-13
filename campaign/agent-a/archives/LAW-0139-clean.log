@@ -1,0 +1,258 @@
+B.sha256: OK
+Contacts.lean: OK
+Contacts.log: OK
+README.md: OK
+Recoil.lean: OK
+Recoil.log: OK
+chart.py: OK
+comparison.png: OK
+deficits.csv: OK
+e1_kernels.diff: OK
+e1_kernels.log: OK
+e1_kernels.out: OK
+e1_kernels.py: OK
+e2_threshold.diff: OK
+e2_threshold.log: OK
+e2_threshold.out: OK
+e2_threshold.py: OK
+e3_rules.diff: OK
+e3_rules.log: OK
+e3_rules.out: OK
+e3_rules.py: OK
+environment.txt: OK
+expected.log: OK
+extra.log: OK
+f1_phase_memory_moduli.diff: OK
+f1_phase_memory_moduli.log: OK
+f1_phase_memory_moduli.out: OK
+f1_phase_memory_moduli.py: OK
+freeze.sha256: OK
+gravity.md: OK
+matching.log: OK
+matching.py: OK
+modes.md: OK
+next.md: OK
+protocol.md: OK
+queries.smt2: OK
+review.log: OK
+review.md: OK
+reviews.sh: OK
+simulate.sh: OK
+solver.log: OK
+solver.py: OK
+spectrum.csv: OK
+spectrum.log: OK
+spectrum.py: OK
+standalone.log: OK
+transfer.csv: OK
+verify.sh: OK
+protocol.md: OK
+e1_kernels.py: OK
+e2_threshold.py: OK
+e3_rules.py: OK
+f1_phase_memory_moduli.py: OK
+e1_kernels.out: OK
+e2_threshold.out: OK
+e3_rules.out: OK
+f1_phase_memory_moduli.out: OK
+e2 matched all stored rows across raw and enabled runs. Extra rows follow.
+ tau 0.4  diff 1.20561382031216e-6  |f1-d| 4.01e-42  |f2-d| 4.01e-42  |f3-d| 4.01e-42
+ tau 1.0  diff 0.0149397502519424  |f1-d| 2.5e-43  |f2-d| 1.74e-43  |f3-d| 3.99e-43
+ tau 2.0  diff 0.348300982421419  |f1-d| 5.81e-42  |f2-d| 5.81e-42  |f3-d| 5.81e-42
+ tau 5.0  diff 3.11530621668281  |f1-d| 2.42e-43  |f2-d| 4.59e-41  |f3-d| 1.38e-40
+ tau 12.0  diff 17.9999990622127  |f1-d| 3.85e-41  |f2-d| 3.69e-40  |f3-d| -
+f1 differing lines within displayed roundoff diagnostics 3
+Buchbinder-Pletnev two-hyper coefficient 1/2
+N 1 DD 14 ND00 8 NDrel 16 kernel 16 leak cap 1
+N 2 DD 22 ND00 16 NDrel 24 kernel 24 leak cap 8/9
+N 4 DD 38 ND00 32 NDrel 40 kernel 40 leak cap 16/25
+N 16 DD 134 ND00 128 NDrel 136 kernel 136 leak cap 64/289
+N 64 DD 518 ND00 512 NDrel 520 kernel 520 leak cap 256/4225
+maximum absolute transfer error 1.279e-14
+H0 6/5 1/3 6/5 if s=0 and N>=1 -18/5
+H1 4/3 1/2 2 if s=0 and N>=1 -10/3
+H2 3/2 2/3 3 if s=0 and N>=1 -3
+D4 2 1 6 if s=0 and N>=1 -2
+E6 3 4/3 12 if s=0 and N>=1 0
+E7 4 3/2 18 if s=0 and N>=1 2
+E8 6 5/3 30 if s=0 and N>=1 6
+Liouville phase OK
+old reduced OK
+new reduced OK
+countermode OK
+null mixed mass OK
+indirect photon mixing OK
+allowed mixed stress OK
+null DBI OK
+DBI fourth OK
+DBI units OK
+FG units OK
+bulk lambda OK
+UV norm OK
+forward Weyl photon OK
+forward Weyl hyper OK
+hyper c in 32 pi^2 f^2 OK
+spin trace ((0, 1), (0, 1)) OK
+spin trace ((0, 1), (0, 4)) OK
+spin trace ((0, 1), (1, 2)) OK
+spin trace ((0, 1), (4, 8)) OK
+vector curvature insertion (0, 1) OK
+spin trace ((0, 4), (0, 1)) OK
+spin trace ((0, 4), (0, 4)) OK
+spin trace ((0, 4), (1, 2)) OK
+spin trace ((0, 4), (4, 8)) OK
+vector curvature insertion (0, 4) OK
+supertrace identity OK
+triangle radial integral OK
+bubble moment OK
+radial WZ OK
+relative curvature OK
+eta difference OK
+source units c=etaD -8*N - 6 etaR -8*N - 8 difference 2
+Dirichlet profile OK
+small k FG OK
+timelike regular branch OK
+Jordan improvement OK
+scalar invariant unsat
+only differential eta unsat
+field redefinition unsat
+old phase unsat
+M and L elimination unsat
+common tensor unsat
+eta flips sat
+h=3 j=0 x=14 y=16
+indirect mixing sat
+d=-1 g=-1 p=1
+mixed principal symbol sat
+s=1 x=14 y=16
+offdiag shifts eigenvalue unsat
+center constraint unsat
+relative identity unsat
+local and mobile disagree unsat
+mobile unique unsat
+star mass norm unsat
+probe purity impossible unsat
+loss identity unsat
+leak ceiling unsat
+leak complete unsat
+projected zero unsat
+small error preserves sign unsat
+conditional E6 zero unsat
+contact flips sat
+n=4 s=-3 x=38 y=37
+E6 rival sat
+d=3 n=2 s=1/2 x=36 y=147/4
+positive anomaly zero split sat
+x=4 y=4
+normalization risk sat
+n=64 u=1/128 x=518 y=520
+per species unsat
+vary one multiplicity unsat
+correlated weights sat
+k=1 u=2 v=1 w=4 x=1 y=2
+offdiagonal charge sat
+x=1 y=1
+rank one no pair unsat
+anomaly unsat
+deficit unsat
+positive flow unsat
+short hyper factor unsat
+leading equality unsat
+Weyl source unsat
+rank one source unsat
+relative source unsat
+zero mode divergence unsat
+unequal profiles sat
+x=1 y=1/2
+finite contact ambiguity sat
+b=1/2 x=14 y=16
+H0 residual unsat
+H1 residual unsat
+H2 residual unsat
+D4 residual unsat
+E6 residual unsat
+E7 residual unsat
+E8 residual unsat
+Counter({'unsat': 38, 'sat': 11})
+'Contacts.inhabitedSum' does not depend on any axioms
+'Contacts.stable' depends on axioms: [propext, Quot.sound]
+'Contacts.charged' depends on axioms: [propext]
+'Contacts.cancel' depends on axioms: [propext, Quot.sound]
+'Contacts.same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Contacts.redefine' depends on axioms: [propext, Quot.sound]
+'Contacts.liouville' depends on axioms: [propext, Quot.sound]
+'Contacts.source' depends on axioms: [propext, Quot.sound]
+'Contacts.common' depends on axioms: [propext, Quot.sound]
+'Contacts.alias' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Contacts.forward' depends on axioms: [propext, Quot.sound]
+'Contacts.heat' depends on axioms: [propext, Quot.sound]
+'Contacts.concatenate' depends on axioms: [propext]
+'Contacts.order' depends on axioms: [propext, Quot.sound]
+'Contacts.integrate' depends on axioms: [propext, Quot.sound]
+'Recoil.center' depends on axioms: [propext]
+'Recoil.shift' depends on axioms: [propext, Quot.sound]
+'Recoil.relative' depends on axioms: [propext, Quot.sound]
+'Recoil.conserved' depends on axioms: [propext, Quot.sound]
+'Recoil.noPureProbe' does not depend on any axioms
+'Recoil.projection' depends on axioms: [propext]
+'Recoil.decompose' depends on axioms: [propext, Quot.sound]
+'Recoil.relativeNorm' depends on axioms: [propext]
+'Recoil.spectralWeight' depends on axioms: [propext]
+'Recoil.pinned' depends on axioms: [propext, Quot.sound]
+'Recoil.mobile' depends on axioms: [propext, Quot.sound]
+'Recoil.excess' depends on axioms: [propext, Quot.sound]
+'Recoil.notSmallEnough' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recoil.robustness' depends on axioms: [propext, Quot.sound]
+'Recoil.arbitraryN' depends on axioms: [propext, Quot.sound]
+'Recoil.anomaly' depends on axioms: [propext, Quot.sound]
+'Recoil.zeroRelative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recoil.positiveDoesNotOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recoil.D4' depends on axioms: [propext]
+B.sha256: OK
+Contacts.lean: OK
+Contacts.log: OK
+README.md: OK
+Recoil.lean: OK
+Recoil.log: OK
+chart.py: OK
+comparison.png: OK
+deficits.csv: OK
+e1_kernels.diff: OK
+e1_kernels.log: OK
+e1_kernels.out: OK
+e1_kernels.py: OK
+e2_threshold.diff: OK
+e2_threshold.log: OK
+e2_threshold.out: OK
+e2_threshold.py: OK
+e3_rules.diff: OK
+e3_rules.log: OK
+e3_rules.out: OK
+e3_rules.py: OK
+environment.txt: OK
+expected.log: OK
+extra.log: OK
+f1_phase_memory_moduli.diff: OK
+f1_phase_memory_moduli.log: OK
+f1_phase_memory_moduli.out: OK
+f1_phase_memory_moduli.py: OK
+freeze.sha256: OK
+gravity.md: OK
+matching.log: OK
+matching.py: OK
+modes.md: OK
+next.md: OK
+protocol.md: OK
+queries.smt2: OK
+review.log: OK
+review.md: OK
+reviews.sh: OK
+simulate.sh: OK
+solver.log: OK
+solver.py: OK
+spectrum.csv: OK
+spectrum.log: OK
+spectrum.py: OK
+standalone.log: OK
+transfer.csv: OK
+verify.sh: OK
