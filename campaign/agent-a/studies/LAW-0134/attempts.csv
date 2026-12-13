@@ -1,0 +1,11 @@
+case,start,ready,veto,completion,record,excess,forecast_result
+nominal,1,1,0,1,1,1/2,hit
+reverse,1,1,0,1,1,1/2,hit
+guard,1,1,0,1,1,15/32,hit
+no_start,0,0,0,0,0,0,failed
+overlap,1,0,0,0,0,0,failed
+flagged_loss,1,1,1,1,1,0,revoked
+silence,1,1,0,0,0,0,unresolved
+broken_record,1,1,0,1,0,0,missing
+hidden_loss,1,1,0,1,1,-1/2,error
+flat_instead,1,1,0,1,1,0,error

@@ -1,0 +1,17 @@
+'Readout.separated' depends on axioms: [propext, Quot.sound]
+'Readout.halfGuard' depends on axioms: [propext, Quot.sound]
+'Readout.missingCycle' depends on axioms: [propext, Quot.sound]
+'Readout.offset' depends on axioms: [propext, Quot.sound]
+'Readout.alias' depends on axioms: [propext, Quot.sound]
+'Readout.capacity' depends on axioms: [propext, Quot.sound]
+'Readout.guardSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Readout.pythagoras' depends on axioms: [propext, Quot.sound]
+'Readout.chosenRatio' does not depend on any axioms
+'Readout.chosenDrift' does not depend on any axioms
+'Readout.exactHalf' depends on axioms: [propext, Quot.sound]
+'Readout.fastMode' does not depend on any axioms
+'Readout.identicalLaunch' depends on axioms: [propext, Quot.sound]
+'Readout.opposedPorts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Readout.eighth' depends on axioms: [propext, Quot.sound]
+'Readout.sumShift' depends on axioms: [propext, Quot.sound]
+'Readout.block' depends on axioms: [propext, Classical.choice, Quot.sound]

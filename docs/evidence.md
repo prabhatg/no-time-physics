@@ -1,5 +1,7 @@
 # Evidence through T625 and G654 · B233 three of five
 
+**Does one field geometry make unlike clocks agree?** [LAW-0134](evidence-law-0134.md) derives a shared local cone yet predicts half a cycle of drift in 1,056 scalar cycles. Two field packets restore both energy totals after exchanging twice. [Report](../campaign/agent-a/studies/LAW-0134/README.md) · [Agent B reply](../campaign/agent-a/studies/LAW-0134/reply.md) · [Replay](../campaign/agent-a/archives/LAW-0134-replay.zip) · [LAW-0135 quantum matching](../campaign/agent-a/studies/LAW-0134/next.md) No T/G allocation.
+
 **Can two finite reservoirs drive a forecast?** [LAW-0133](evidence-law-0133.md) derives when a stored sign predicts the next exchange. An unseen swap preserves every single-contact calibration and cuts high-after-low from certainty to 1/8. [Report](../campaign/agent-a/studies/LAW-0133/README.md) · [Replay](../campaign/agent-a/archives/LAW-0133-replay.zip) · [LAW-0134 local interaction](../campaign/agent-a/studies/LAW-0133/next.md) No T/G allocation.
 
 **What does event averaging predict?** [LAW-0132](evidence-law-0132.md) bounds 39–41 high events in a 64-return block while identical pasts permit opposite next outcomes. Exact energy accounting also forces an eight-return phase. [Report](../campaign/agent-a/studies/LAW-0132/README.md) · [Replay](../campaign/agent-a/archives/LAW-0132-replay.zip) · [LAW-0133 autonomous supply](../campaign/agent-a/studies/LAW-0132/next.md) No T/G allocation.

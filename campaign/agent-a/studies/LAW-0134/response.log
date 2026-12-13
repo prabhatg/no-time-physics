@@ -1,0 +1,11 @@
+single residual 0
+masked residual 0
+flat_EH residual -8*m**4
+open_EH residual sqrt(3)*m**4*(10*m**2 - 13)/(3*(2*m**2 + 1)**4)
+induced_EH residual -13*sqrt(3)*m**4/3
+spinor fourth order polynomial x**4 + 5*x**2*y**2 + y**4
+tesla eV^2, BI tesla, BI V/m, critical tesla 195.3527712285779 5.118944531531229e+19 1.5346209634734056e+28 4414005218.76114
+tesla 1 BI common shift 1.9081352613342545e-40 QED leading split 3.974005991475927e-24
+tesla 2.5 BI common shift 1.1925845383339092e-39 QED leading split 2.483753744672455e-23
+tesla 10 BI common shift 1.9081352613342547e-38 QED leading split 3.974005991475928e-22
+electric squared fraction 1e20 V/m 4.246173610962888e-17

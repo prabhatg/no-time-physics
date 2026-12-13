@@ -1,0 +1,5 @@
+K range over all S0, N=64: 39 41
+residues S mod 8 advance by 5 each step (period 8): True
+random-supply Var(K-5N/8), N= 64 0.79
+random-supply Var(K-5N/8), N= 256 2.68
+random-supply Var(K-5N/8), N= 1024 10.6
