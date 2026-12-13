@@ -1,0 +1,7 @@
+# LAW-0136 proposal · Which scalar and which metric does charged matter actually see?
+
+The no-go argument in [LAW-0135](rigidity.md) assumes bending enters only through the induced metric and that a common absolute tension is measured. The light charged threshold alone leaves the full two-brane matching undetermined.
+
+Compute amplitudes for a co-moving normal deformation and a relative-separation mode in independently biased D3/D7 and parallel D3 setups. Start with the boundary twist and a low-energy matching of two photon and two scalar external legs. Retain the full normalization of the brane kinetic term, the charge and all independent mixed operators. Require one calibrated coefficient set to predict a second endpoint bias, pressure response, null-pulse delay and two clock ratios. A new free coefficient for every readout would fail the test. Compare against a model which preserves a total shared metric by renormalizing the tension and against a compensating scalar operator tuned at one bias.
+
+Work at fixed loop order and below explicit string, pair-production and derivative cutoffs. Identify any symmetry enforcing the needed coefficient relations. Track whether the curvature terms of a dynamical extension would use g, G or both, and whether any timelike branch selection is stable. Keep clocks as autonomous instruments, charge preparation, readout and mirror work, keep the manuscript on hold and retain the existing identifiers.

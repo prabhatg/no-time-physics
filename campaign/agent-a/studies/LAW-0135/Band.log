@@ -1,0 +1,12 @@
+'Band.low32' depends on axioms: [propext]
+'Band.low64' depends on axioms: [propext]
+'Band.high32' depends on axioms: [propext]
+'Band.high64' depends on axioms: [propext]
+'Band.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Band.register' does not depend on any axioms
+'Band.boundary' depends on axioms: [propext, Quot.sound]
+'Band.wraps' depends on axioms: [propext, Quot.sound]
+'Band.offset' depends on axioms: [propext, Quot.sound]
+'Band.harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Band.twoBias' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Band.ends' depends on axioms: [propext, Quot.sound]
