@@ -1,0 +1,15 @@
+e1_kernels.py: OK
+e2_threshold.py: OK
+e3_rules.py: OK
+f1_phase_memory_moduli.py: OK
+e1_kernels.out: OK
+e2_threshold.out: OK
+e3_rules.out: OK
+f1_phase_memory_moduli.out: OK
+e2 matched all stored rows across raw and enabled runs. Extra rows follow.
+ tau 0.4  diff 1.20561382031216e-6  |f1-d| 4.01e-42  |f2-d| 4.01e-42  |f3-d| 4.01e-42
+ tau 1.0  diff 0.0149397502519424  |f1-d| 2.5e-43  |f2-d| 1.74e-43  |f3-d| 3.99e-43
+ tau 2.0  diff 0.348300982421419  |f1-d| 5.81e-42  |f2-d| 5.81e-42  |f3-d| 5.81e-42
+ tau 5.0  diff 3.11530621668281  |f1-d| 2.42e-43  |f2-d| 4.59e-41  |f3-d| 1.38e-40
+ tau 12.0  diff 17.9999990622127  |f1-d| 3.85e-41  |f2-d| 3.69e-40  |f3-d| -
+f1 differing lines within displayed roundoff diagnostics 3
