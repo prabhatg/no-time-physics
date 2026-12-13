@@ -1,0 +1,31 @@
+1. normalized transition strength
+unsat
+2. one port normalized exchange
+unsat
+3. full quadrature and slightly relaxed calibration
+unsat
+4. same gap permits large transition if the force constraint goes
+sat
+((c (/ 3.0 5.0))
+ (s (/ 4.0 5.0))
+ (r 1.0)
+ (v (/ 4.0 5.0)))
+5. independent X port at zero tunneling
+sat
+((c 1.0)
+ (s 0.0)
+ (r 1.0)
+ (v 0.0))
+6. resonance protects every number block
+unsat
+7. detuning breaks degeneracy
+sat
+((gap (/ 101.0 100.0))
+ (step 1.0)
+ (x 0.0)
+ (n 4.0)
+ (de (/ 1.0 100.0)))
+8. common predictor for inward and outward intervals
+unsat
+9. corrected windows fit even at rounded minimum lapse
+unsat
