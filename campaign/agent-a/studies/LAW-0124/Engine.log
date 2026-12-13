@@ -1,0 +1,19 @@
+'Engine.order' does not depend on any axioms
+'Engine.echo' does not depend on any axioms
+'Engine.hold' does not depend on any axioms
+'Engine.policy' does not depend on any axioms
+'Engine.honestFlip' does not depend on any axioms
+'Engine.steer' does not depend on any axioms
+'Engine.passive' does not depend on any axioms
+'Engine.forced' does not depend on any axioms
+'Engine.reverse' depends on axioms: [propext]
+'Engine.cost' depends on axioms: [propext, Quot.sound]
+'Engine.rotor' depends on axioms: [propext, Quot.sound]
+'Engine.pool' depends on axioms: [propext, Quot.sound]
+'Engine.gear' depends on axioms: [propext, Quot.sound]
+'Engine.aggregate' depends on axioms: [propext]
+'Engine.recurrent' depends on axioms: [propext]
+'Work.certificate' depends on axioms: [propext, Quot.sound]
+'Work.workGain' depends on axioms: [propext, Quot.sound]
+'Work.single' depends on axioms: [propext, Quot.sound]
+'Work.ladder' depends on axioms: [propext, Quot.sound]
