@@ -1,0 +1,223 @@
+Balance.lean: OK
+Balance.log: OK
+Phase.lean: OK
+Phase.log: OK
+README.md: OK
+account.csv: OK
+bounds.md: OK
+bulk.csv: OK
+certificate.csv: OK
+chart.py: OK
+clocks.csv: OK
+comparison.png: OK
+cycles.csv: OK
+environment.txt: OK
+ergodic.md: OK
+expected.log: OK
+filter.csv: OK
+freeze.sha256: OK
+histories.csv: OK
+loss.csv: OK
+next.md: OK
+observer.md: OK
+observer.py: OK
+phase.csv: OK
+physics.md: OK
+protocol.md: OK
+quantum.csv: OK
+quantum.log: OK
+quantum.md: OK
+quantum.py: OK
+queries.smt2: OK
+reach.csv: OK
+returns.log: OK
+returns.py: OK
+review.md: OK
+sharp.csv: OK
+simulate.sh: OK
+slow.csv: OK
+solver.log: OK
+solver.py: OK
+spectrum.log: OK
+spectrum.py: OK
+standalone.log: OK
+transfer.csv: OK
+transfer.log: OK
+transfer.py: OK
+unitary.csv: OK
+verify.sh: OK
+protocol.md: OK
+cycle 144 contexts 136 Bayes next accuracy 71/72 matched context [(0, 39, 3, 64), (1, 41, 11, 136)]
+cycle 272 contexts 136 Bayes next accuracy 135/136 matched context [(1, 40, 3, 64), (1, 39, 3, 72), (1, 39, 3, 80), (1, 39, 3, 88), (1, 39, 3, 96), (1, 39, 3, 104), (1, 39, 3, 112), (1, 39, 3, 120), (0, 39, 3, 128), (1, 40, 11, 200), (1, 41, 11, 208), (1, 41, 11, 216), (1, 41, 11, 224), (1, 41, 11, 232), (1, 41, 11, 240), (1, 41, 11, 248), (1, 41, 11, 256), (1, 41, 11, 264)]
+verified every allowed start through 10^12 selected lengths
+all_labels verified 0.25204649657540396
+end_bits_with_perfect_stock_reader verified 0.4795437232885726
+imperfect endpoint check 0.47000080319513
+edges 24 cycles 37
+extreme [0, 5, 2, 7, 4, 1, 6, 3] (7, Fraction(21, 4), np.float64(0.08203124999999999))
+extreme [0, 5, 10, 15, 12, 9, 6, 3] (15, Fraction(85, 4), np.float64(0.3320312499999999))
+reachable intervals 115 horizons through 128
+start 0 counts {39: 0.688735926128773, 40: 0.31126407387122695} survive 1.5358963775077183e-12
+start 15 counts {40: 0.18672651265682494, 41: 0.8132734873431751} survive 5.396607378574231e-13
+interference +,- 49/50 1/50
+eigenmode error 1.1264502202586718e-15
+stationary law Matrix([[5907149312/151823478721, 6321869312/151823478721, 9134369312/151823478721, 9229920800/151823478721, 9877920800/151823478721, 14272452050/151823478721, 14421751250/151823478721, 15434251250/151823478721, 104566284225/1214587829768, 101248524225/1214587829768, 78748524225/1214587829768, 77984112321/1214587829768, 72800112321/1214587829768, 37643862321/1214587829768, 36449468721/1214587829768, 28349468721/1214587829768]])
+weak balance interval coverage 0.3011033591543569 all-high probability 542101086242752217003726400434970855712890625/6277101735386680763835789423207666416102355444464034512896
+paired channels, cycle reversal, held averages, off-guide derivatives OK
+sharp bound attained in nine examples
+ledger unsat
+next64 unsat
+allMultiples unsat
+tag unsat
+conditionalMinimax unsat
+midpoint unsat
+halfStock unsat
+learn unsat
+twoPrefixes unsat
+forcedLow unsat
+forcedHigh unsat
+twoFeeds16 sat
+K=9 P=4 T=5 f=0 i=8 l=0 o=8
+lowCount sat
+K=39 N=64 i=3 l=11
+highCount sat
+K=41 N=64 i=11 l=3
+switchSupply sat
+K=32 i=0 l=0
+phaseStep unsat
+period unsat
+noSwitch unsat
+onlyPred unsat
+seven unsat
+cannotLeave unsat
+sharpGap unsat
+telescoped unsat
+potentialUnique unsat
+capacity14 unsat
+capacity15 sat
+potential__0=0 potential__10=10 potential__11=11 potential__12=12 potential__13=13 potential__14=14 potential__15=15 potential__1=1 potential__2=2 potential__3=3 potential__4=4 potential__5=5 potential__6=6 potential__7=7 potential__8=8 potential__9=9
+dual_00_05 unsat
+dual_01_06 unsat
+dual_02_07 unsat
+dual_03_08 unsat
+dual_03_00 unsat
+dual_04_09 unsat
+dual_04_01 unsat
+dual_05_10 unsat
+dual_05_02 unsat
+dual_06_11 unsat
+dual_06_03 unsat
+dual_07_12 unsat
+dual_07_04 unsat
+dual_08_13 unsat
+dual_08_05 unsat
+dual_09_14 unsat
+dual_09_06 unsat
+dual_10_15 unsat
+dual_10_07 unsat
+dual_11_08 unsat
+dual_12_09 unsat
+dual_13_10 unsat
+dual_14_11 unsat
+dual_15_12 unsat
+varMin unsat
+stationary unsat
+meanOnly unsat
+workShift unsat
+phaseInvisible unsat
+signChange unsat
+survival unsat
+weakBalance sat
+K=64 u=0 x=5/8
+fixDouble sat
+x=81/64 y=513/64
+visibleFlip sat
+x=5/11
+phasePair unsat
+stressRange unsat
+lagBoundary unsat
+bulkResponse unsat
+bulkOther unsat
+negativeSlope unsat
+Counter({'unsat': 58, 'sat': 8})
+'Phase.residue' depends on axioms: [propext, Quot.sound]
+'Phase.predecessor' depends on axioms: [propext, Quot.sound]
+'Phase.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Phase.seven' depends on axioms: [propext, Quot.sound]
+'Phase.switch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Phase.forcedStay' depends on axioms: [propext, Quot.sound]
+'Phase.sharpGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Phase.sumGaps' depends on axioms: [propext, Quot.sound]
+'Phase.closed' depends on axioms: [propext, Quot.sound]
+'Phase.nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Phase.reflect' depends on axioms: [propext, Quot.sound]
+'Phase.noClip' depends on axioms: [propext, Quot.sound]
+'Phase.shift' depends on axioms: [propext, Quot.sound]
+'Phase.majorityFlip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Phase.pressure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Phase.stockPhase' depends on axioms: [propext, Quot.sound]
+'Balance.telescope' depends on axioms: [propext, Quot.sound]
+'Balance.supply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balance.identify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balance.forecast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balance.predicted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balance.tagged' depends on axioms: [propext, Quot.sound]
+'Balance.phase' depends on axioms: [propext, Quot.sound]
+'Balance.period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balance.cost' depends on axioms: [propext, Quot.sound]
+'Balance.majority' depends on axioms: [propext, Quot.sound]
+'Balance.oneBit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balance.sharp' depends on axioms: [propext, Quot.sound]
+'Balance.half' depends on axioms: [propext, Quot.sound]
+'Balance.branchSupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balance.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balance.indistinguishable' does not depend on any axioms
+'Balance.reverse' depends on axioms: [propext, Quot.sound]
+Balance.lean: OK
+Balance.log: OK
+Phase.lean: OK
+Phase.log: OK
+README.md: OK
+account.csv: OK
+bounds.md: OK
+bulk.csv: OK
+certificate.csv: OK
+chart.py: OK
+clocks.csv: OK
+comparison.png: OK
+cycles.csv: OK
+environment.txt: OK
+ergodic.md: OK
+expected.log: OK
+filter.csv: OK
+freeze.sha256: OK
+histories.csv: OK
+loss.csv: OK
+next.md: OK
+observer.md: OK
+observer.py: OK
+phase.csv: OK
+physics.md: OK
+protocol.md: OK
+quantum.csv: OK
+quantum.log: OK
+quantum.md: OK
+quantum.py: OK
+queries.smt2: OK
+reach.csv: OK
+returns.log: OK
+returns.py: OK
+review.md: OK
+sharp.csv: OK
+simulate.sh: OK
+slow.csv: OK
+solver.log: OK
+solver.py: OK
+spectrum.log: OK
+spectrum.py: OK
+standalone.log: OK
+transfer.csv: OK
+transfer.log: OK
+transfer.py: OK
+unitary.csv: OK
+verify.sh: OK

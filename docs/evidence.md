@@ -1,5 +1,7 @@
 # Evidence through T625 and G654 · B233 three of five
 
+**What does event averaging predict?** [LAW-0132](evidence-law-0132.md) bounds 39–41 high events in a 64-return block while identical pasts permit opposite next outcomes. Exact energy accounting also forces an eight-return phase. [Report](../campaign/agent-a/studies/LAW-0132/README.md) · [Replay](../campaign/agent-a/archives/LAW-0132-replay.zip) · [LAW-0133 autonomous supply](../campaign/agent-a/studies/LAW-0132/next.md) No T/G allocation.
+
 **Which interaction links pulse delay and pressure?** [LAW-0131](evidence-law-0131.md) selects a determinant action under a shared polarization-cone assumption. A late energy bit predicts all 24 ideal orders. Adaptive delays imitate them. [Report](../campaign/agent-a/studies/LAW-0131/README.md) · [Replay](../campaign/agent-a/archives/LAW-0131-replay.zip) · [LAW-0132 event averages](../campaign/agent-a/studies/LAW-0131/next.md) No T/G allocation.
 
 **Can recoil enforce a common speed?** [LAW-0130](evidence-law-0130.md) derives equal vacuum speeds from inertial motion of the energy center for quadratic charged fields. An observer predicts all four ideal return orders from a route bit. In a nonlinear collision test the choice of detector reverses all four winners. [Report](../campaign/agent-a/studies/LAW-0130/README.md) · [Replay](../campaign/agent-a/archives/LAW-0130-replay.zip) · [LAW-0131 nonlinear interactions](../campaign/agent-a/studies/LAW-0130/next.md) No T/G allocation.
