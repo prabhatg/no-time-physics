@@ -1,0 +1,13 @@
+G, readings, worst conditional 0.0 [[999, 1000, 1001], [-1, 0, 1]] 0.932462268976439
+G, readings, worst conditional 0.3 [[955, 956], [88, 89]] 0.8498580376733018
+G, readings, worst conditional 0.8 [[696, 697], [573, 574]] 0.8706482558637512
+ambiguous lens blank holds source (1, 0, 0)
+denominators 1632 Counter({'delivered': 544, 'revoked': 272, 'missing': 272, 'unresolved': 272, 'no_work': 272})
+clean n E[ok] E[error] held L R 272 245.95271329258563 26.04728670741423 0 208 64
+late n E[ok] E[error] held L R 272 0.0 0.0 272 0 0
+missing n E[ok] E[error] held L R 272 0.0 0.0 0 208 64
+overlap n E[ok] E[error] held L R 272 0.0 0.0 0 208 64
+changed n E[ok] E[error] held L R 272 34.70125249075815 237.29874750924228 0 208 64
+withheld n E[ok] E[error] held L R 272 0.0 0.0 272 0 0
+equal non-null prior ['clean'] 128 forecast 0.86703521098875 best constant 0.51017479250225
+equal non-null prior ['clean', 'changed'] 256 forecast 0.5 best constant 0.51017479250225
