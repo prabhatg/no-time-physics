@@ -1,0 +1,18 @@
+Z3^1 R=False visible SU3,SU2 test=False sat
+Z3^1 R=False visible SU3,SU2 test=True unsat
+Z3^1 R=True visible SU3,SU2 test=False sat
+Z3^1 R=True visible SU3,SU2 test=True sat
+Z3^2 R=False visible SU3,SU2 test=False sat
+Z3^2 R=False visible SU3,SU2 test=True unsat
+Z3^2 R=True visible SU3,SU2 test=False sat
+Z3^2 R=True visible SU3,SU2 test=True sat
+nontrivial deck R lift preserving volume unsat
+relax SO10 charges, non-Abelian tests only sat
+projector triangle, no two small projected tensors unsat
+one orientation can be silent sat
+singular-value product lower bound unsat
+positive rescaling past target 1 sat
+positive rescaling past target 2 sat
+positive rescaling past target 10 sat
+positive rescaling past target 100 sat
+positive rescaling past target 1000 sat

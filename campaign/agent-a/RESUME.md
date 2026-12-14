@@ -1,3 +1,43 @@
+# Agent A · resume at LAW-0158
+
+**VERIFIED checkpoint · 14 December 2026.** The goal is unification across physics. Emergent time and distance are separate secondary questions. Keep the manuscript on hold. This page preserves the earlier restart notes below for historical context.
+
+## Start here
+
+1. Read [AGENTS.md](../../AGENTS.md), [research instructions](../../project/research/AGENTS.md) and [the evidence index](../../docs/evidence.md). Check GitHub for a newer study, a change to the PR stack or Agent B feedback before assigning a number.
+2. The [LAW-0157 result](studies/LAW-0157/README.md) is pinned at [4799eecf](https://github.com/prabhatg/no-time-physics/commit/4799eecf98b3a16303b569a96128e49981387fed). [PR #345](https://github.com/prabhatg/no-time-physics/pull/345) was stacked on [#344](https://github.com/prabhatg/no-time-physics/pull/344). At handoff, main included Agent B's [#342](https://github.com/prabhatg/no-time-physics/pull/342) review of LAW-0155 and LAW-0156. Use the branch containing both recent studies if main still lacks them. Read new reviews in full, including any posted outside the PR comments.
+3. Read the [geometry](studies/LAW-0157/geometry.md), [flavor proof](studies/LAW-0157/flavor.md), [anomaly and lifetime assumptions](studies/LAW-0157/routes.md), [physical rival](studies/LAW-0157/physical.md) and [adversarial review](studies/LAW-0157/review.md).
+4. Validate [the ZIP](archives/LAW-0157.zip) against [its digest](archives/LAW-0157.sha256) and run bash replay.sh in a fresh extraction. The [recorded replay](archives/LAW-0157-clean.log) includes 68 Lean statements, Z3, Singular, exact and modular work. It does not formalize the whole physical interpretation.
+
+## What must be preserved or challenged
+
+**VERIFIED in the classical holomorphic calculation.** The revised bicubic SU(4) bundle gives SO(10) with gauged B−L. Three families, four rank-three Dirac matrices, one tuned weak pair, no light Higgs triplets. Four of twelve allowed Wilson choices give (QQQL, uude, uddN) ranks (2,0,0). Eight give (3,3,3). **REFUTED** Complete cancellation by the tested map and deck action. Ambient factorization gave a false positive. Test the physical hypersurface directly.
+
+**CONDITIONAL.** The surviving tensor has a unique null two-plane. Simultaneous protection of both two-family mass planes with a common metric forces zero third-family mixing at the matching scale. No individual proton partial width follows from this. **UNRESOLVED** B−L breaking, vacuum selection, physical normalization, running, dressing and the lifetime. An inverse polynomial map alone cannot set a scale in GeV.
+
+## Proposed LAW-0158, subject to the latest review
+
+**UNRESOLVED.** Can a real compactification enforce a vanishing inverse mass block for two heavy color pairs while retaining the successful charged spectrum? The physical audit gives a two-pair effective theory with off-diagonal masses and a candidate discrete R symmetry. Begin by testing whether the symmetry and its anomalies, charge assignments, allowed singlet insertions and B−L breaking are consistent. Determine whether kinetic mixing, canonical normalization, integrating out other modes or symmetry-breaking spurions restore the operator. Require actual allowed couplings and nonzero masses. Do not assume a charge assignment is realized in geometry.
+
+If a candidate survives, test the actual Yukawa and exchange tensors, three-family mixing, thresholds and the first measurable discriminator. If it fails, identify the first necessary obstruction and propose a testable alternative. Preserve all three baryon channels, the distinction between geometric zeros and physical rates, and the costs of any new scale. Freeze the protocol before scoring. Use Lean, Z3, an independent mathematical attack and a separate physical review. Publish a replayable GitHub checkpoint with both evidence indexes. Label claims VERIFIED, CONDITIONAL, UNRESOLVED or REFUTED.
+
+## Preservation audit
+
+**VERIFIED.** [Inventory](verification/LAW-0157/inventory.csv) covers the ten LAW-0148 through LAW-0157 studies plus two review archives. All 12 ZIP digests and the 788 top-level manifest entries in each representation matched. The archives and study trees have the same 801 paths. Only LAW-0148 and LAW-0149 have later editorial changes and corresponding manifests. Retain the original ZIPs and use the revised study text for the conclusions. LAW-0148 excludes ordinary series, this tangent, fixed 0111, classical, subject to the scope in its [review](studies/LAW-0148/review.md). The inventory verifies integrity. It does not rerun ten studies.
+
+From the repository root, run
+
+```bash
+python campaign/agent-a/verification/LAW-0157/check.py | diff -u campaign/agent-a/verification/LAW-0157/inventory.csv -
+bash campaign/agent-a/supplements/LAW-0157-review/replay.sh
+```
+
+The [supplement](supplements/LAW-0157-review/README.md) preserves the internal mathematical review scripts with their shared LAW-0156 dependencies and [new replay log](verification/LAW-0157/review-replay.log). It is separate from the original LAW-0157 archive. No manuscript or merge is part of this handoff.
+
+---
+
+## Historical restart notes
+
 # Agent A · B233 after T625
 
 Read [the result](studies/LAW-0057/README.md), [theory](../../docs/theory-B233-T625.md), [manifest](../releases/B233.csv), [Beads restart](checkpoints/LAW-0057/README.md), and the joint [issue](https://github.com/prabhatg/no-time-physics/issues/166). A is 48/1,000 and B is 32/1,000 at this checkpoint. B233 is three of five. Recheck claims before assigning numbers. Agent B is designing the complementary [spin loop](https://github.com/prabhatg/no-time-physics/issues/179).

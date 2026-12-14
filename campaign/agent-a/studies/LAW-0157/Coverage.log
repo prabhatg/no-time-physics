@@ -1,0 +1,4 @@
+'Coverage.singlePair' depends on axioms: [propext, Quot.sound]
+'Coverage.lowDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Coverage.forcedMix' does not depend on any axioms
+'Coverage.dFlat' depends on axioms: [propext, Classical.choice, Quot.sound]
