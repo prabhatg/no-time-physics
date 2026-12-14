@@ -1,0 +1,9 @@
+# LAW-0167 · Vacuum energy, causal counts, time and distance
+
+**VERIFIED.** [The earlier tuning costs](../campaign/agent-a/studies/LAW-0167/micro/README.md) measure distinct sensitivities. Pure translations leave 191 lower projected bidegrees and the four tree determinant windings vanish. A four-form has a local HT canonical patch. **REFUTED** A time-dependent cosmological constant follows from HT conjugacy alone.
+
+**CONDITIONAL.** [A centered unit action per element](../campaign/agent-a/studies/LAW-0167/mechanism.md) gives rms vacuum density about 3.31×10⁻¹¹ eV⁴ on the supplied present geometry. With that volume clock and today's density, the [analytical positive peak probability](../campaign/agent-a/studies/LAW-0167/risk/README.md) is about 11.32% before expansion filtering. On the [frozen fine grid](../campaign/agent-a/studies/LAW-0167/data.md) no unit-strength launch out of 32,768 matched flat Λ's six-bin score. [Dark matter exchange](../campaign/agent-a/studies/LAW-0167/exchange.md) changes the expansion response and introduces a finite-reservoir limit. The numerical rates are mesh dependent.
+
+**VERIFIED conditional tests.** [Cone overlap](../campaign/agent-a/studies/LAW-0167/local/README.md) relates spatial correlations to temporal increments. [An ideal distance ratio](../campaign/agent-a/studies/LAW-0167/inversion.md) can identify the stochastic amplitude through quadratic variation in the specified model. **UNRESOLVED** Conserved microscopic source, early universe and perturbations, absolute scale, time and distance emergence, external review.
+
+[Study](../campaign/agent-a/studies/LAW-0167/README.md) · [Challenges](../campaign/agent-a/studies/LAW-0167/review.md) · [Archive](../campaign/agent-a/archives/LAW-0167.zip) · [Digest](../campaign/agent-a/archives/LAW-0167.sha256) · [Clean replay](../campaign/agent-a/archives/LAW-0167-clean.log)

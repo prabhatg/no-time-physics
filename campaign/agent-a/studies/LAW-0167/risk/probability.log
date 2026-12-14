@@ -1,0 +1,30 @@
+pi 314159265358 314159265359 x10^-11
+endpoints pass given initial positive 62499999999 62500000001 x10^-11
+endpoints rejected given initial positive 37499999999 37500000001 x10^-11
+endpoints ++ joint 25000000000 25000000001 x10^-11
+endpoints ++ given pass 39999999999 40000000001 x10^-11
+endpoints +- joint 19591327601 19591327602 x10^-11
+endpoints +- given pass 31346124162 31346124163 x10^-11
+endpoints -+ joint 12499999999 12500000001 x10^-11
+endpoints -+ given pass 19999999999 20000000001 x10^-11
+endpoints -- joint 5408672398 5408672399 x10^-11
+endpoints -- given pass 8653875837 8653875838 x10^-11
+endpoints any crossing given pass 51346124162 51346124163 x10^-11
+whole pass given initial positive 39182655203 39182655204 x10^-11
+whole rejected given initial positive 60817344796 60817344797 x10^-11
+whole ++ joint 17221109962 17221109963 x10^-11
+whole ++ given pass 43950849867 43950849868 x10^-11
+whole +- joint 13348161999 13348162000 x10^-11
+whole +- given pass 34066507056 34066507057 x10^-11
+whole -+ joint 6006842757 6006842758 x10^-11
+whole -+ given pass 15330361677 15330361678 x10^-11
+whole -- joint 2606540483 2606540484 x10^-11
+whole -- given pass 6652281398 6652281399 x10^-11
+whole any crossing given pass 49396868734 49396868735 x10^-11
+shift lower bound conditional on initial positivity 1/576000
+time inversion covariance unsat
+increment covariance unsat
+peak excludes canonical monotonicity unsat
+bridge density exponent unsat
+bridge signed volume unsat
+square completion unsat

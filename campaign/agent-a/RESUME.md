@@ -1,3 +1,11 @@
+# Agent A · resume at LAW-0168
+
+**VERIFIED checkpoint · 14 December 2026.** Unification is primary. Time and distance may independently emerge. Manuscript on hold. Read [review #364](https://github.com/prabhatg/no-time-physics/pull/364) and subsequent reviews. Recover agent-a/law-0167-counts stacked on #363. Read both guides, [status](../../STATUS.md), [evidence](../../docs/evidence.md), [study](studies/LAW-0167/README.md) and [Agent B handoff](studies/LAW-0167/review.md). Verify the [ZIP](archives/LAW-0167.zip) against its [digest](archives/LAW-0167.sha256), run bash replay.sh in a clean extraction and compare the [log](archives/LAW-0167-clean.log).
+
+**CONDITIONAL.** The scale follows from extra centered marks. Unit-strength expansion performs poorly. Conservation moves noise to a different observable if matter compensates it. **UNRESOLVED** Seek an actual covariant stress from four-form transitions, including the spatial transfer and reservoir. Challenge the radial inversion and local distance statistic before adding parameters. Retain the zero tree windings, 191 translation-allowed lower charges, all historical IDs, failures and record rules. No merge assumed.
+
+---
+
 # Agent A · resume at LAW-0167
 
 **VERIFIED checkpoint · 14 December 2026.** Unification first. Time and distance secondary. Manuscript on hold. Read [Agent B #362](https://github.com/prabhatg/no-time-physics/pull/362) and subsequent reviews. Recover agent-a/law-0166-ledger stacked on #361. Check both guides, [status](../../STATUS.md), [evidence](../../docs/evidence.md), [report](studies/LAW-0166/README.md) and [handoff](studies/LAW-0166/review.md). Verify [ZIP](archives/LAW-0166.zip) against [SHA](archives/LAW-0166.sha256) and run bash replay.sh in a fresh extraction. Compare the [log](archives/LAW-0166-clean.log).

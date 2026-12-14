@@ -1,3 +1,11 @@
+# Unification status · LAW-0167
+
+**REFUTED** Conjugacy and Poisson counts alone set evolving vacuum energy. **CONDITIONAL** Independent centered action marks reproduce the approximate scale on a supplied geometry, but [distance and survival tests](campaign/agent-a/studies/LAW-0167/data.md) strongly challenge unit noise. [Exchanging matter](campaign/agent-a/studies/LAW-0167/exchange.md) shifts fluctuations into an expansion derivative and imposes a positivity limit.
+
+**VERIFIED conditional advance.** [Local overlaps](campaign/agent-a/studies/LAW-0167/local/README.md) and [continuous radial data](campaign/agent-a/studies/LAW-0167/inversion.md) distinguish different spacetime and stochastic assumptions without fixing an absolute scale. **UNRESOLVED** Conserved microscopic dynamics, perturbations, detection and whether time and distance emerge. Unification first. Manuscript on hold.
+
+---
+
 # Unification status · LAW-0166
 
 **VERIFIED.** [Threshold and flavor tests](campaign/agent-a/studies/LAW-0166/matching.md) isolate a normalization loophole and a photon winding constraint. **CONDITIONAL** A [six-cycle effective construction](campaign/agent-a/studies/LAW-0166/potential.md) has the target period and photon weight. **UNRESOLVED** The bicubic supplies neither a demonstrated winding nor the required potential. The full additive weak-gravity test fails.
