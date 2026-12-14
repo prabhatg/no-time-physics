@@ -1,0 +1,8 @@
+'Kinetic.active' depends on axioms: [propext, Quot.sound]
+'Kinetic.fluxSeparator' depends on axioms: [propext, Quot.sound]
+'Kinetic.bounded' depends on axioms: [propext, Quot.sound]
+'Kinetic.hidden' depends on axioms: [propext, Quot.sound]
+'Kinetic.mixed' depends on axioms: [propext, Quot.sound]
+'Kinetic.rankBound' depends on axioms: [propext, Quot.sound]
+'Kinetic.stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kinetic.areaFactors' does not depend on any axioms

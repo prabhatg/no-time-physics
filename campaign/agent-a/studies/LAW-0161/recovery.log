@@ -1,0 +1,40 @@
+protocol.md: OK
+requirements.txt: OK
+recovery.log: OK
+double.md: OK
+correction.md: OK
+full-design.md: OK
+bench.py: OK
+geometry.py: OK
+screen.py: OK
+lines.json: OK
+hidden.csv: OK
+tuning.log: OK
+forecast.md: OK
+boundary-design.md: OK
+design.md: OK
+deck-design.md: OK
+deck-extra.md: OK
+VERIFIED ward
+VERIFIED audit
+VERIFIED tetra
+VERIFIED deck
+10009 unit B, leading coefficient, discriminant and remaining cubic for 189 x 9 flags
+primitive and square-free 10009 x
+VERIFIED x10009
+10009 unit B, leading coefficient, discriminant and remaining cubic for 189 x 9 flags
+primitive and square-free 10009 y
+VERIFIED y10009
+10039 unit B, leading coefficient, discriminant and remaining cubic for 189 x 9 flags
+primitive and square-free 10039 x
+VERIFIED x10039
+10039 unit B, leading coefficient, discriminant and remaining cubic for 189 x 9 flags
+primitive and square-free 10039 y
+VERIFIED y10039
+VERIFIED score
+VERIFIED full
+VERIFIED Ward.lean
+VERIFIED geometry/Pair.lean
+VERIFIED Residue.lean
+VERIFIED Separable.lean
+VERIFIED LAW-0160 · 85 Lean statements, 39 Z3 queries, both primes and orientations. Physical scope in README.md.
