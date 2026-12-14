@@ -4,13 +4,15 @@
 
 [Unification status](../../../../STATUS.md) · [Frozen protocol](protocol.md) · [Adversarial ledger and 0142 corrections](review.md) · [Next comparison](next.md)
 
-## A prediction with a sign
+## Internal consistency at an independently fixed mass ratio
+
+[Post-review correction and explicit rival](errata.md) · The squared equation below simply eliminates the mass ratio. The two signed-input formulas carry the prediction. The massless sector has no direct laboratory identification.
 
 In the bicubic model, let x/y be the independently measured mass ratio of two specified wrapped M2 states with zero circle momentum. Let F compare matter-scalar to gravitational-scalar converted power in a four-dimensional gravitational wave. Let S compare the logarithmic change of that mass ratio to a dimensionless circle-mass reference in the induced scalar wave. In the weak conversion limit, with $D=x^2+xy+y^2$,
 
 $$F=\frac{(x-y)^2}{2D},\qquad S=-\frac{3(x^2-y^2)}{2D},\qquad S^2=3F(2-F).$$
 
-At **2:1**, either tensor polarization predicts **F = 1/14**. For plus input aligned with the tide, the exploratory signed prediction is **S = −9/14**. A rival preserves the entire wave spectrum and F while reversing S at fixed charge couplings. A probe with extra circle momentum can erase S. A vanishing reference signal makes the test undefined.
+At **2:1**, either tensor polarization predicts **F = 1/14**. For plus input aligned with the tide, the exploratory signed prediction is **S = −9/14**. The effective Chern rival (24,60) preserves the spectrum and F at that shape while reversing S at fixed charge couplings. A probe with extra circle momentum can erase S. A vanishing reference signal makes the test undefined.
 
 ![Power and signed responses as functions of the labeled mass ratio](comparison.png)
 
@@ -20,7 +22,7 @@ At **2:1**, either tensor polarization predicts **F = 1/14**. For plus input ali
 
 Start with a fluxless smooth Calabi–Yau threefold in M-theory. Adjunction and the zero modes give a dynamical five-dimensional gravity multiplet, matter vector multiplets and neutral hypers including the universal hypermultiplet. The standard supersymmetric mixed curvature invariant fixes the relative couplings. All hypers have zero **linear** shift in a Ricci-flat tide at constant moduli. Only one combination of matter vectors and its scalar can couple in this channel.
 
-| Geometry and shape | Matter vectors | Hypers | Physical bosons | Generic unshifted | Distinct branches including zero |
+| Geometry and shape | Matter vectors | Hypers | Physical bosons | Generic unshifted | Distinct 5D branches including zero |
 |---|---:|---:|---:|---:|---:|
 | Quintic | 0 | 102 | 416 | 408 | 3 |
 | Bicubic 1:1 | 1 | 84 | 348 | 340 | 3 |
@@ -32,7 +34,7 @@ At a generic five-dimensional tide T the coupled twelve-mode sector has three ro
 $$z^3-(1+3b)\tau^2z-4b\,\mathrm{tr}(T^3)=0,\qquad
 \tau^2=2\,\mathrm{tr}(T^2)/3.$$
 
-Here b is the squared normalized shape gradient of the curvature coefficient. Zero gradient restores the minimal shifted pair with the extra quartet unshifted. No extra quartet is included when there is no matter vector. Circle kinematics forces the cubic trace to zero, so the 4D comparison needs overlaps. One branch is locally faster than the background for either nonzero coupling sign. Both minimal delays remain positive for a weak localized source at large impact. High-energy causality remains open.
+Here b is the squared normalized shape gradient of the curvature coefficient. Zero gradient restores the minimal shifted pair with the extra quartet unshifted. No extra quartet is included when there is no matter vector. Circle kinematics forces the cubic trace to zero, so only three shifts including zero remain in 4D at nonzero tide. One branch is locally faster than the background for either nonzero coupling sign. Both minimal delays remain positive for a weak localized source at large impact. High-energy causality remains open.
 
 [Reduction and hyper test](compactification.md) · [Shape data](vacua.csv) · [Spectrum and inverse](branches.md) · [Causality and scales](causality.md)
 
