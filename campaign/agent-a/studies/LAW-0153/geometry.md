@@ -1,0 +1,34 @@
+# Which singlets and symmetries exist?
+
+## Resolving the symbolic pairs
+
+**VERIFIED linear algebra.** [Raw extraction](raw.py) uses the [Oxford model file](https://www-thphys.physics.ox.ac.uk/projects/CalabiYau/linebundlemodels/) with the conventions of [1202.1757, §4 and Table 4](https://arxiv.org/pdf/1202.1757). It retains the actual symmetry number, signed coordinate and equation matrices for the symbolic cases, and the character difference of the two equivariant lifts. Downstairs singlets have trivial combined deck character. The model file gives numerical multiplicities for all but one opposite pair in each of 288 records. For the remaining 17 records all listed multiplicities are numerical. [Input](inputs.csv) · [Actions](actions.json)
+
+**VERIFIED computation.** For $v=L_i-L_j$, [koszul.py](koszul.py) uses
+$$
+ E_1^{-m,q}=\bigoplus_{|J|=m} H^q(A,\mathcal O(v-\sum_{j\in J}Q_j)).
+$$
+Each positive or zero factor contributes weakly nonnegative powers. Each negative top factor contributes strictly negative powers. Sign changes and coordinate permutations include the orientation of the top Čech simplex. Equation permutations include the exterior ordering of $J$. The character projector multiplies $(1+\chi(g)g)/2$ over the order-two generators. The program checks the involutions, projectors, invariant equations and commutation with the differential. The differential removes one equation at a time and multiplies by it with alternating sign. Terms outside the target basis project to zero. No higher differential has a target by bidegree. The reverse arrow is the Serre-dual second cohomology, for the volume-preserving lifts.
+
+| Pattern | Rows | First formal arrow and reverse, generic multiplicities | Consequence |
+|---|---:|---|---|
+| P02, P05–P08 | 272 | 2, 1 | Both directions available |
+| P11, P12, P14 | 8 | 0, 2 | Required forward arrow absent |
+| P13 | 8 | 2, 0 | Required reverse arrow absent |
+
+**CONDITIONAL generic interpretation.** Exact rational ranks reach the dimension bound for each projected block at two independently seeded integer choices. One maximal minor at one specialization proves the generic rank in the invariant coefficient space. All finitely many open rank conditions intersect there. The seeds need not be smooth. Interpreting the result on smooth free members uses existence of the nonempty smooth free open of the published family and its ordinary descent convention. We did not test smoothness of the seeds. Numerical database multiplicities and the charged field content remain inputs. In [singlets.csv](singlets.csv), E1 keys give $m,q$ and d1 gives source dimension, target dimension and rank. The 16 absent arrows can return at rank drops. Even granting them never repairs the inherited symmetry test with the same external fields.
+
+## Special-locus challenge for row 243
+
+**VERIFIED exploratory result under the following hypotheses.** Let $X$ be a smooth tetraquadric with the free diagonal Klein group of model 7862.4.5.14, generated projectively on every factor by $Z=\mathrm{diag}(1,-1)$ and the swap $X_s$. Consider a holomorphic automorphism of the quotient preserving the **descended split bundle** and the Wilson line up to isomorphism. The only such base automorphism is the identity. Vertical gauge transformations are tested separately. [Calculation](tetra.py) · [Output](tetra.log)
+
+1. The defining divisor is very ample. [Lefschetz, Theorem 3](https://link.springer.com/article/10.1007/s13373-015-0070-1) gives simple connectivity and the ambient degree-two lattice. The hypersurface sequence gives $H^1(\mathcal O)=H^2(\mathcal O)=0$, hence the Picard basis is the four restrictions. An automorphism downstairs lifts to the universal cover and normalizes the deck group.
+2. Each basis class is nef. For each factor, write the equation as a binary quadratic in that factor. Its three coefficient sections on the other factors have a common zero because the top Chern number of $\mathcal O(2,2,2)^{\oplus3}$ is 48. This holds even for improper intersections. The whole coordinate line over such a zero lies on the cover, testing the corresponding coefficient of any nef divisor. Thus the nef cone is the orthant. A lift permutes primitive rays. The sections of each ruling come from the ambient pair by the hypersurface sequence, so every lift extends to a product of projective maps and a factor permutation.
+3. The unordered five degree columns in [actions.json](actions.json) admit only the identity factor permutation. Uniqueness of decomposition into line summands forces their preservation. The repeated pair has identical lifts. Mixing those copies cannot exchange an inequivalent character. The ambient extension normalizes the same diagonal group since every factor projection is surjective.
+4. First take a lift commuting projectively with the deck group. On each factor commuting with $Z$ forces a diagonal or anti-diagonal matrix, and commuting also with the swap leaves just the four projective Pauli elements. Each commutator sign bit vector $b$ must annihilate every degree column modulo two, since the descended line lifts must be preserved. This constraint is independent of their reference phases. The only solutions for each bit are 0000 and 1111. These four elements are precisely the deck group.
+5. The Wilson kernel is generated by $Z$. The only nontrivial compatible conjugation fixes $Z$ and swaps the other two involutions. It is implemented by $J=\mathrm{diag}(1,i)$ times a Pauli element on each factor. The square centralizes and must be deck. A factor with a swap squares projectively to identity, one without to $Z$. Thus all four swap bits agree. Multiply by the global deck swap if needed to make every factor diagonal.
+6. A free member misses all 16 coordinate vertices fixed by $Z$. Its equation therefore has a nonzero pure vertex coefficient at every vertex. Under these diagonal maps the vertex monomials acquire both signs, according to parity of the number of second coordinates squared. They cannot belong to one eigenpolynomial. Of 256 tuples, 224 fail the square test and the other 32 fail the vertex test.
+
+**VERIFIED distinction.** The equivariant spaces for $S_{12},S_{21},S_{51}$ have dimensions 2, 2, 3 for each character, as recomputed on the cover and projected. Existence of the three types does not give them the required odd parity. The proof excludes that geometric source of the hypothetical assignment. It also challenges the possibility that a special smooth member alone would help.
+
+**UNRESOLVED.** A symmetry of a genuinely different nonsplit bundle, a duality outside the holomorphic automorphism group, selection by actual tensor zeros, or extra light fields can change the result. The special-member argument here is specific to 243. The other 304 have a family-wide catalogue check and the charge obstruction, without a general classification of special members.
