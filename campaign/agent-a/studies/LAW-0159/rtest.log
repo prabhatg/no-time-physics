@@ -1,0 +1,15 @@
+violates tadpole unsat
+wrong h unsat
+Delta signed square unsat
+off diagonal identity unsat
+missing neutral or charge-four coupling unsat
+divisor 2 unsat
+divisor -2 unsat
+divisor 4 unsat
+divisor -4 unsat
+divisor 6 unsat
+divisor -6 unsat
+identity check by substitution 4*q
+class representative 4 Delta*(C + U) + h*(B + V) [{Delta: 0, U: -C, V: -B, h: 0}] det=1
+class representative 6 Delta*(C + U) + V*h + h**2 [{Delta: 0, U: -C, V: 0, h: 0}] det=1
+class representative 8 Delta*(C + U) + V*h [{Delta: 0, U: -C, V: 0, h: 0}] det=1

@@ -1,0 +1,35 @@
+vertex 0 -1288180
+vertex 1 -1288180
+vertex 2 -1288180
+(1, 0) (0, 1) {'color_changed': 42, 'relative_twist': 384, 'deck': 1, 'exchange': 1, 'weak_changed': 4}
+(1, 0) (0, 2) {'color_changed': 42, 'relative_twist': 384, 'deck': 1, 'exchange': 1, 'weak_changed': 4}
+(1, 0) (1, 1) {'color_changed': 42, 'relative_twist': 384, 'deck': 1, 'weak_changed': 4, 'exchange': 1}
+(1, 0) (1, 2) {'color_changed': 42, 'relative_twist': 384, 'deck': 1, 'weak_changed': 4, 'exchange': 1}
+(1, 0) (2, 1) {'color_changed': 42, 'relative_twist': 384, 'deck': 1, 'weak_changed': 4, 'exchange': 1}
+(1, 0) (2, 2) {'color_changed': 42, 'relative_twist': 384, 'deck': 1, 'weak_changed': 4, 'exchange': 1}
+(2, 0) (0, 1) {'color_changed': 42, 'relative_twist': 384, 'deck': 1, 'exchange': 1, 'weak_changed': 4}
+(2, 0) (0, 2) {'color_changed': 42, 'relative_twist': 384, 'deck': 1, 'exchange': 1, 'weak_changed': 4}
+(2, 0) (1, 1) {'color_changed': 42, 'relative_twist': 384, 'deck': 1, 'weak_changed': 4, 'exchange': 1}
+(2, 0) (1, 2) {'color_changed': 42, 'relative_twist': 384, 'deck': 1, 'weak_changed': 4, 'exchange': 1}
+(2, 0) (2, 1) {'color_changed': 42, 'relative_twist': 384, 'deck': 1, 'weak_changed': 4, 'exchange': 1}
+(2, 0) (2, 2) {'color_changed': 42, 'relative_twist': 384, 'deck': 1, 'weak_changed': 4, 'exchange': 1}
+parity 1 P eigendim 8 f eigendim 6 defect image rank 0
+parity -1 P eigendim 4 f eigendim 6 defect image rank 1
+fixed degree 1 [(0,)]
+fixed degree 2 [(0, 0), (0, 1)]
+exchange Yukawa rank witness 3
+rho exponent 1 instanton phase exponents SU3 SU2 4 0
+rho exponent 3 instanton phase exponents SU3 SU2 4 0
+rho exponent 5 instanton phase exponents SU3 SU2 4 0
+rho exponent 7 instanton phase exponents SU3 SU2 4 0
+order 4 allowed [1, 3]
+order 6 allowed [3]
+order 8 allowed []
+order 10 allowed [5]
+order 12 allowed [3, 9]
+order 14 allowed [7]
+order 16 allowed []
+order 18 allowed [9]
+order 20 allowed [5, 15]
+order 22 allowed [11]
+order 24 allowed []

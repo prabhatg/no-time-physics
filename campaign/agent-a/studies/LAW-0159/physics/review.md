@@ -1,0 +1,44 @@
+# Physical review · the mixed boundary and the meaning of a residue
+
+**VERIFIED scope.** Independent internal review using LAW-0157 geometry, LAW-0158 summary and the LAW-0159 protocol. [Forecast](forecast.md) before the review calculations, [symbolic check](check.py) and [log](check.log). The exploratory [boundary test](boundary.py) shares the primary study's axis.py chart equations, Singular interface and line-chart coverage. It uses its own elimination and finite-field incidence check. No independent full instanton evaluation.
+
+## Which weights would be physical?
+
+**VERIFIED.** For a regular zero scheme of a rank-d bundle E on a smooth compact d-fold M, the coordinate Jacobian at a zero takes values in $K_M\otimes\det E$. A *global holomorphic* numerator in that line gives zero total residue for isolated simple zeros, by [Beasley–Witten, eqs. (2.11)–(2.14)](https://arxiv.org/pdf/hep-th/0304115). In the actual heterotic expression, their eqs. (1.2)–(1.3) involve fluctuation determinants and a B field whose transformation compensates the chiral determinant. The visible monad gives a determinant of cohomology, detecting zero modes in this sector. It does not fix a common normalization or relative phases across different curves. An affine visible determinant divided by a Jacobian alone has different numerator and denominator lines here.
+
+**VERIFIED.** With $x,y$ the ambient hyperplanes, the ambient virtual classes from the tangent and monad sequences are
+$$
+c_2(TX)=3(x^2+y^2)+9xy,\qquad c_2(V)=x^2+y^2+5xy.
+$$
+The gap is $2(x+y)^2$, equal on X in rational cohomology to $6xy$ since $x^2-xy+y^2$ pairs to zero with both divisors. These lifts differ on the ambient space. On the x-line family, pushforward on the universal curve takes $(x^2,xy,y^2)$ to $(a,b,0)$, the dual line and spectator point hyperplanes. Thus the actual virtual ambient gap gives $2a+4b$, precisely the missing degree between the visible determinant and the residue line. Using $6xy$ instead would give $6b$. A topological budget on X alone cannot choose this extension.
+
+**CONDITIONAL no-go at all degrees.** The given off-X defects invalidate treating this particular kernel as an everywhere locally free ambient bundle. They do not preclude another extension, and do not by themselves invalidate a *linear* sigma model argument. In [Bertolini–Plesser, §§2–4, eq. (4.3)](https://arxiv.org/pdf/1410.4541), the compactness test instead examines the half-twisted model with couplings off. Here the two visible target charge vectors are (1,1),(2,2) in the geometric cone, and their sum m equals the hypersurface charge d, so the spectator has no bosonic zero modes. The visible anomaly still fails. If an anomaly-free completion is a GLSM of their class with further nonnegative target charges inside the cone, then for a nonzero added sum, d−m lies outside the positive quadrant, satisfying the spectator branch of their criterion. Subject to their remaining hypotheses, the singlet superpotential from worldsheet instantons vanishes in **every** positive degree. This would rule out selection this way even if an individual mixed determinant varies. A hidden sigma model, five-brane or extra constraints need a fresh check. **UNRESOLVED** Which completion, if any, applies.
+
+**VERIFIED topological constraint.** A sphere in the smooth free quotient lifts to the cover. By integral weak Lefschetz in degree two homology the upstairs class is fixed by bidegree. Pushing down fixes a single integral downstairs class for that bidegree. Thus even a torsion-sensitive *flat* B-field holonomy cannot arbitrarily reweight two such spheres. The Wilson bundle also pulls back trivially on the sphere. This argument does not identify a chiral determinant trivialization. If a consistent descended integrand lifts equivariantly, its genus-zero sum for isolated embedded lines is the upstairs sum divided by nine since a nonidentity stabilizer of a line would have a fixed point. A single orbit is not the physical class sum.
+
+## What survives at higher degree?
+
+**VERIFIED determinant identity.** For a positive x-degree map constant in y, the y summands tensored with the worldsheet spin line have zero cohomology. The partial shear on the x columns is a unit determinant shear on the target after taking sections. For pure y degree it acts on an acyclic summand. This holds also for multiple covers of smooth rational curves. On a genus-zero tree with a spin compactification inserting exceptional components at every node, the inactive spin line remains acyclic. Its restrictions have degree −1 on original components and +1 on the inserted bridges. Each bridge maps its two sections isomorphically onto its two node fibers, so the normalization sequence gives both cohomologies zero. The same determinant argument applies for that extension. **CONDITIONAL** Neither the identity nor this choice of compactification fixes other weights, boundary terms or the physical measure.
+
+**VERIFIED mixed geometry.** For degree (1,1), take the rank-two tautological subspaces S,T on the two dual planes, $a=c_1(S^*)$, $b=c_1(T^*)$. Compactify graphs by
+$$
+M=\mathbb P(S^*\otimes T^*),\quad c=c_1(\mathcal O_M(1))
+$$
+using lines of bilinear equations q. The reducible divisor $D=\{\det q=0\}$ has class $a+b+2c$. Restriction of the bicubic gives a section of the rank-seven quotient
+$$
+E=(\mathrm{Sym}^3 S^*\otimes\mathrm{Sym}^3 T^*)/
+(\mathcal O_M(-1)\otimes\mathrm{Sym}^2 S^*\otimes\mathrm{Sym}^2 T^*).
+$$
+Multiplication by q is injective even on D. The canonical class is $-5(a+b)-4c$, and $c_1(E)=15(a+b)+9c$. The [top Chern calculation](check.py) sums the products of the seven quotient weights divided by tangent weights at 36 torus fixed points, choosing which coordinate is omitted in each plane and which of the four monomials spans q. It yields **8262** with either choice of generic weights. This is an intersection number. It does not prove 8262 simple curves at the witness.
+
+**VERIFIED boundary exclusion at this witness.** A rank-one q cuts out a pair of meeting axis lines. [Elimination](boundary.log) checks all 189² candidate pairs at both primes. In the x-axis chart write the line as $(u,t,A(z)u+B(z)t)$ with spectator point $(1,C(z),z)$, and analogously D(w),E(w),F(w) for the y-axis chart. FGLM gives square-free degree-189 equations U(z),V(w). Over each factor field of U, the gcd of V with $w-A(z)-B(z)F(w)$ already has degree zero. No point of the second list lies on a line of the first. Properness of the projective incidence problem lifts emptiness to characteristic zero. The initial FLINT field constructor needed an explicit fmpz_mod_poly modulus. No failed incidence checks were dropped.
+
+**VERIFIED obstruction to a naive transfer.** Extend the spin twist as $\mathcal O(-1,0)$ on the graph. Push the monad terms down using the equation q. The source gives three trivial summands and three copies of $\det S\otimes\mathcal O_M(-1)$ from the first higher direct image of $\mathcal O(-2,0)$ in the restriction sequence. The target gives $T^*$ and $(S^*\otimes\mathrm{Sym}^2 T^*)/(\mathcal O_M(-1)\otimes T^*)$. Hence the visible determinant has class $6(a+b)+5c$. The polynomial residue complement is $4(a+b)$. But pushing $(x^2,xy,y^2)$ through the universal equation of class $x+y+c$ gives $(a,a+b+c,b)$. Thus the ambient anomaly complement becomes
+$$
+6(a+b)+4c=4(a+b)+2[D].
+$$
+The spin twist here agrees fiberwise with the usual twist on smooth graphs, without claiming a physical prescription at the nodes.
+
+**CONDITIONAL rival.** A global polynomial complement of class $4(a+b)$ cancels by the residue theorem if the entire zero set is finite and simple. A putative determinant of the ambient anomaly class instead gives a candidate complement $H/(\det q)^2$. This is regular near all graph solutions since none lies on D. Globally the pole can be real. For instance take H equal to $q(v,w)^4$ times a nonzero generic base polynomial of degree (2,2), where v,w are sections of S(1),T(1) obtained by crossing the respective line covector with fixed covectors using volume forms. This class is correct and H need not vanish at rank-one q. Consequently the degree argument alone fails to establish global holomorphicity. It does **not** establish a nonzero sum, or identify H with an actual hidden sector. A supersymmetric compactification could supply compensating terms or a different extension.
+
+**UNRESOLVED decisive test.** Derive the relative determinant measure in a specified anomaly-free compactification, including its behavior along D or the corresponding boundary in the physical compactification. Compute the mixed trace or prove it vanishes there. Classical F-flatness along a shear in a fixed-weight approximation cannot establish a supergravity vacuum without the full covariant derivatives and Kähler potential.
