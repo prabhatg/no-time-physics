@@ -1,0 +1,116 @@
+MC 1 verified 1580 weights 2
+MC 2 verified 7723 weights 5
+MC 3 verified 30008 weights 7
+MC 4 verified 104434 weights 8
+MC 5 verified 351036 weights 9
+controls b00 rev 0 a16+a23 -4,0,0 drop -X a23 at t^3 0,-12,0
+controls b00 rev 1 a16+a23 -4,0,0 drop -X a23 at t^3 0,-12,0
+H2 0 possible orders 4
+H2 1 possible orders 5
+H2 2 possible orders
+H2 3 possible orders 4
+H2 4 possible orders 4
+H2 5 possible orders 3
+H2 6 possible orders 1 4
+H2 7 possible orders 3
+H2 8 possible orders 2 5
+H2 9 possible orders 2 5
+H2 10 possible orders 1 4
+H2 11 possible orders 3
+H2 12 possible orders 1 4
+H2 13 possible orders 2 5
+H2 14 possible orders 4
+H2 15 possible orders 2 5
+H2 16 possible orders 1 4
+H2 17 possible orders 2 5
+H2 18 possible orders 1 4
+H2 19 possible orders 2 5
+H2 20 possible orders 4
+H2 21 possible orders 2 5
+H2 22 possible orders 3
+H2 23 possible orders 4
+H2 24 possible orders 3
+H2 25 possible orders 4
+All 26 H2 classes lift through t^5.
+X0 possible 3
+X0 rev 0 n 1 size 5589 bare 0,0,0 corrected 0,0,0
+X0 rev 0 n 2 size 3676 bare 0,0,0 corrected 0,0,0
+X0 rev 0 n 3 size 15931 bare 0,0,0 corrected 0,0,0
+X0 rev 1 n 1 size 2758 bare 0,0,0 corrected 0,0,0
+X0 rev 1 n 2 size 2611 bare 0,0,0 corrected 0,0,0
+X0 rev 1 n 3 size 9596 bare 0,0,0 corrected 0,0,0
+X1 possible 5
+X1 rev 0 n 1 size 6501 bare 0,0,0 corrected 0,0,0
+X1 rev 0 n 2 size 58843 bare 0,0,0 corrected 0,0,0
+X1 rev 0 n 3 size 216400 bare 0,0,0 corrected 0,0,0
+X1 rev 0 n 4 size 99129 bare 0,0,0 corrected 0,0,0
+X1 rev 0 n 5 size 369384 bare 0,-28366848,0 corrected 0,-26873856,0
+X1 rev 1 n 1 size 4294 bare 0,0,0 corrected 0,0,0
+X1 rev 1 n 2 size 41559 bare 0,0,0 corrected 0,0,0
+X1 rev 1 n 3 size 139738 bare 0,0,0 corrected 0,0,0
+X1 rev 1 n 4 size 71673 bare 0,0,0 corrected 0,0,0
+X1 rev 1 n 5 size 256800 bare 0,-34338816,0 corrected 0,-26873856,0
+Y0 possible 4
+Y0 rev 0 n 1 size 3717 bare 0,0,0 corrected 0,0,0
+Y0 rev 0 n 2 size 8151 bare 0,0,0 corrected 0,0,0
+Y0 rev 0 n 3 size 10241 bare 0,0,0 corrected 0,0,0
+Y0 rev 0 n 4 size 18453 bare 0,0,0 corrected 0,0,0
+Y0 rev 1 n 1 size 1664 bare 0,0,0 corrected 0,0,0
+Y0 rev 1 n 2 size 7272 bare 0,0,0 corrected 0,0,0
+Y0 rev 1 n 3 size 7626 bare 0,0,0 corrected 0,0,0
+Y0 rev 1 n 4 size 21732 bare 0,0,0 corrected 0,0,0
+Y1 possible 3
+Y1 rev 0 n 1 size 6634 bare 0,0,0 corrected 0,0,0
+Y1 rev 0 n 2 size 40990 bare 0,0,0 corrected 0,0,0
+Y1 rev 0 n 3 size 90574 bare 0,0,0 corrected 0,0,0
+Y1 rev 1 n 1 size 5329 bare 0,0,0 corrected 0,0,0
+Y1 rev 1 n 2 size 36993 bare 0,0,0 corrected 0,0,0
+Y1 rev 1 n 3 size 94625 bare 0,0,0 corrected 0,0,0
+b00 possible 3
+b00 rev 0 n 1 size 5141 bare 0,0,0 corrected 0,0,0
+b00 rev 0 n 2 size 36 bare 0,0,0 corrected 0,0,0
+b00 rev 0 n 3 size 10154 bare 0,0,0 corrected 0,0,0
+b00 rev 1 n 1 size 3530 bare 0,0,0 corrected 0,0,0
+b00 rev 1 n 2 size 120 bare 0,0,0 corrected 0,0,0
+b00 rev 1 n 3 size 9670 bare 0,0,0 corrected 0,0,0
+b01 possible 2 5
+b01 rev 0 n 1 size 5843 bare 0,0,0 corrected 0,0,0
+b01 rev 0 n 2 size 46803 bare -24192,0,0 corrected 0,0,0
+b01 rev 0 n 3 size 248460 bare 0,0,0 corrected 0,0,0
+b01 rev 0 n 4 size 335370 bare 0,0,0 corrected 0,0,0
+b01 rev 0 n 5 size 389126 bare -985374720,0,0 corrected 0,0,0
+b01 rev 1 n 1 size 6173 bare 0,0,0 corrected 0,0,0
+b01 rev 1 n 2 size 45107 bare -6912,0,0 corrected 0,0,0
+b01 rev 1 n 3 size 247293 bare 0,0,0 corrected 0,0,0
+b01 rev 1 n 4 size 341468 bare 0,0,0 corrected 0,0,0
+b01 rev 1 n 5 size 368191 bare 125411328,0,0 corrected 0,0,0
+b10 possible 2 5
+b10 rev 0 n 1 size 5101 bare 0,0,0 corrected 0,0,0
+b10 rev 0 n 2 size 40957 bare 0,0,0 corrected 0,0,0
+b10 rev 0 n 3 size 218022 bare 0,0,0 corrected 0,0,0
+b10 rev 0 n 4 size 704534 bare 0,0,0 corrected 0,0,0
+b10 rev 0 n 5 size 1384701 bare 11943936,0,0 corrected 0,0,0
+b10 rev 1 n 1 size 4430 bare 0,0,0 corrected 0,0,0
+b10 rev 1 n 2 size 42423 bare 0,0,0 corrected 0,0,0
+b10 rev 1 n 3 size 228365 bare 0,0,0 corrected 0,0,0
+b10 rev 1 n 4 size 748676 bare 0,0,0 corrected 0,0,0
+b10 rev 1 n 5 size 1434860 bare -244850688,0,0 corrected 0,0,0
+b22 possible 4
+b22 rev 0 n 1 size 5100 bare 0,0,0 corrected 0,0,0
+b22 rev 0 n 2 size 43196 bare 0,0,0 corrected 0,0,0
+b22 rev 0 n 3 size 28314 bare 0,0,0 corrected 0,0,0
+b22 rev 0 n 4 size 119594 bare 0,0,2239488 corrected 0,0,0
+b22 rev 1 n 1 size 4118 bare 0,0,0 corrected 0,0,0
+b22 rev 1 n 2 size 40039 bare 0,0,0 corrected 0,0,0
+b22 rev 1 n 3 size 26579 bare 0,0,0 corrected 0,0,0
+b22 rev 1 n 4 size 110284 bare 0,0,1492992 corrected 0,0,0
+b33 possible 4
+b33 rev 0 n 1 size 5100 bare 0,0,0 corrected 0,0,0
+b33 rev 0 n 2 size 42392 bare 0,0,0 corrected 0,0,0
+b33 rev 0 n 3 size 27562 bare 0,0,0 corrected 0,0,0
+b33 rev 0 n 4 size 116335 bare 0,0,-2239488 corrected 0,0,0
+b33 rev 1 n 1 size 4070 bare 0,0,0 corrected 0,0,0
+b33 rev 1 n 2 size 38963 bare 0,0,0 corrected 0,0,0
+b33 rev 1 n 3 size 25959 bare 0,0,0 corrected 0,0,0
+b33 rev 1 n 4 size 104503 bare 0,0,-1492992 corrected 0,0,0
+All nine t^4 residues vanish. Only X1 has a nonzero t^5 residue, -9 theta in both orders (unscaled).
