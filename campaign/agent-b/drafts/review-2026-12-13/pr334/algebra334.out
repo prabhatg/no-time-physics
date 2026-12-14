@@ -1,0 +1,10 @@
+vM_v - W M_W = -8*x12*x16**4*x18**3/27  expected -8*x12*x16**4*x18**3/27
+all eight nonzero printed rows = dP/dcoord at fixed z (mod cubic); row u0 absent=0, dP/du0= 0
+(v dv - W dW)P = -8*x12*x16**4*x18**3/27
+M_W at r=0: -16*x16**3*x18*x24**3/3
+x M_r + y M_u8 at v=0: -2*x16**2*x24**6
+M_u6: -36*x16**2*x24**4*x6/5
+disc matches A: True
+param on double locus: True  F(w)= 0  F_z(w)= 0
+control solve: {Wv: -261/23, v3: 1022949/736}
+control: v*M_v - W*M_W = -(8/27) r x^4 v^3 = -37887/92  (A: -37887/92 = -37887/92 )
