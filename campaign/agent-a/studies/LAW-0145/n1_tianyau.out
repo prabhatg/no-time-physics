@@ -1,0 +1,14 @@
+1) c(A) = 12*d1/m  n + chi/2 = 0  144n - m c(A)c(B) = 0
+   Tian-Yau d1=d2=3, m=3: n = 3  c(A) = 12  chi = -6
+   quintic check (not in this family): c.H = 50, n = 100 -> 144*100 vs c^2 = 14400 2500  (no such relation outside the family)
+   independent symmetric components 56  nonzero 18
+   C(A,A,B) = 3  c(A) from c=12 per basis: 12  -> c(D) = 4 C(A,B,D) for all D: True
+2) rival: sum D_i = [0, 0, 0, 0, 0, 0]   c2(V).J - c2(TY).J = 0   c3 ~ sum C(D,D,D) = 0
+   all triples C(D_i,D_j,D_k) zero: True   c(D_i): [0, 0, 0]
+   slopes C(D_i,X,X) at X = xA+yB: [0, 0, 0]
+   slopes at a nearby Kahler class X = 2A+B + (-2,2,0)/20 on S: [-4/5, 2/5, 2/5]  -> polystable only on the A,B locus
+   one-loop FI-type pairing D_i.B1 = c2(V).D_i - c(D_i)/2: [0, 0, 0]
+3) r=1: I0 = 37/3   dI/ddelta = d/dt I0(X - t v) = 0
+3) r=2: I0 = 4248/343   dI/ddelta = d/dt I0(X - t v) = -297/16807
+3) r=3: I0 = 27237/2197   dI/ddelta = d/dt I0(X - t v) = 3312/371293
+   Agent A closed form at 2, 3: -297/16807 3312/371293 ; zeros for r>1: [1 + sqrt(3)]

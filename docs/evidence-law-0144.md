@@ -1,5 +1,7 @@
 # LAW-0144 · Gravity, gauge thresholds and chiral matter
 
+[Post-review clarification](../campaign/agent-a/studies/LAW-0144/errata.md) · The index identity and shifted metric are conditional. The rival requires a four-dimensional zero-slope locus. [Wilson line follow-up](evidence-law-0145.md)
+
 [Live evidence](evidence.md) · [Status](../STATUS.md) · [Previous](evidence-law-0143.md) · [Study](../campaign/agent-a/studies/LAW-0144/README.md) · [Protocol](../campaign/agent-a/studies/LAW-0144/protocol.md)
 
 A selected Tian–Yau quotient with the tangent bundle gives three net families. A split bundle with the same bulk and cohomological boundary inputs has zero net chirality. Independent stable quintic examples also vary the index under identical anomaly data. A normalized six-flavor Yukawa test uses the boundary gauge split as a calibration and distinguishes two responses at the stationary shape. The complex-structure sector and low-energy spectrum remain open.

@@ -1,0 +1,12 @@
+L sector Matrix([[0, 0, 0, 0, 0, a, b, 0, 0], [0, 0, 0, 0, 0, 0, 0, c, d], [0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0]])
+two color blocks Matrix([[0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0]])
+formal real two-row Gram determinant (a**2 + b**2)*(c**2 + d**2)
+mixed minors [a*c, a*d, b*c, b*d]
+mixed F derivatives vanish at charged origin; pure singlet F-flatness separately by holomorphic construction
+VEV (0, 0, 0, 0) rank 0 families [9, 7, 7] partners [6, 4, 4] b CLR [24, 30, 30]
+VEV (1, 0, 0, 0) rank 1 families [8, 7, 7] partners [5, 4, 4] b CLR [24, 27, 27]
+VEV (0, 0, 0, 1) rank 1 families [8, 7, 7] partners [5, 4, 4] b CLR [24, 27, 27]
+VEV (1, I, 0, 1) rank 2 families [7, 7, 7] partners [4, 4, 4] b CLR [24, 24, 24]
+VEV (1, 2, 3, 4) rank 2 families [7, 7, 7] partners [4, 4, 4] b CLR [24, 24, 24]
+kinematic rank triples 175 local 3
+equal running cases [([2, 0, 0], 24), ([3, 1, 1], 18), ([4, 2, 2], 12), ([5, 3, 3], 6), ([6, 4, 4], 0)]
