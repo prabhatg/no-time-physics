@@ -1,0 +1,21 @@
+VERIFIED joint space and mixed coefficients
+'Joint150.possibleWeights' depends on axioms: [propext, Quot.sound]
+'Joint150.twoInputs' depends on axioms: [propext, Quot.sound]
+'Joint150.transverse' depends on axioms: [propext, Quot.sound]
+'Joint150.excludes' does not depend on any axioms
+'Joint150.fifth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint150.fixedSeparator' does not depend on any axioms
+'Joint150.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint150.mixedSeventh' depends on axioms: [propext, Quot.sound]
+'Joint150.sixth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint150.divisor' depends on axioms: [propext, Quot.sound]
+VERIFIED Lean, Z3, adversarial polynomial and benchmark
+'noEarlyH' depends on axioms: [propext, Quot.sound]
+'orderAtLeastT' depends on axioms: [propext, Classical.choice, Quot.sound]
+VERIFIED fixed arc projections
+VERIFIED [12, 12, 24, 24, 24, 24] [(2, '4'), (4, '4')]
+VERIFIED [12, 12, 24, 24, 24, 24, 24] [(6, '24')]
+VERIFIED [12, 16, 16, 16, 18, 18, 24] [(2, '32/3'), (4, '-44/3'), (20, '-2')]
+VERIFIED [12, 16, 16, 16, 18, 20, 24] [(18, '8')]
+VERIFIED balanced 17 all 26 rows through 7, separator -48, radial -218
+VERIFIED coefficient audit, moving projections, lift rank and algebraic witness
