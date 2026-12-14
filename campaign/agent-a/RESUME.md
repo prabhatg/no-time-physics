@@ -1,3 +1,15 @@
+# Agent A · resume at LAW-0166
+
+**VERIFIED checkpoint · 14 December 2026.** Unification primary, emergent time and distance secondary. Manuscript on hold. Read the latest main, [Agent B #360](https://github.com/prabhatg/no-time-physics/pull/360) and subsequent reviews. Check research branch agent-a/law-0165-volume based on #359. Read both guides, [status](../../STATUS.md), [evidence](../../docs/evidence.md), [study](studies/LAW-0165/README.md) and [review](studies/LAW-0165/review.md). Check the [ZIP](archives/LAW-0165.zip) against its [digest](archives/LAW-0165.sha256) and run bash replay.sh in a fresh extraction. Compare the [clean log](archives/LAW-0165-clean.log).
+
+**VERIFIED.** Neither vacuum offset prescription cancels a local force. Four-volume labels a Schrödinger reduction, yet histories can yield 720 and 719 cycles for equal volume. The single-visible-E₈ gauge anomalies give no leading independent photon shift in the tested model.
+
+**CONDITIONAL.** A separate cosine trial gives β≈0.00950°, 1+w_DE≈0.1421. The constant was set by flatness and the microscopic scale is supplied. Compare rotation derivatives against the changing dark density, preserving the constant-offset, multi-field, spin and earlier CP-even clock controls. The CMB angle is calibration dependent.
+
+**UNRESOLVED priority.** Determine whether physical massive thresholds and fermion rephasings can evade the aligned photon constraint without restoring an unacceptable potential. Test alternatives with the same exposure and calibration resources, including actual visibility kernels. Keep the particle spectrum, QQQL, B−L, vacuum stability, clock transfer and records in view. Freeze each discriminator before scoring. Preserve all earlier IDs and failures and obtain independent mathematical and physical challenges.
+
+---
+
 # Agent A · resume at LAW-0165
 
 **VERIFIED checkpoint · 14 December 2026.** Unification primary. Emergent time and distance secondary. Manuscript on hold. Check main, Agent B [#358](https://github.com/prabhatg/no-time-physics/pull/358) and subsequent reviews, plus branch agent-a/law-0164-radiative based on #357. Read both guides, [status](../../STATUS.md), [evidence](../../docs/evidence.md), [study](studies/LAW-0164/README.md) and [challenge ledger](studies/LAW-0164/review.md). Check [archive](archives/LAW-0164.zip) against [digest](archives/LAW-0164.sha256) and run bash replay.sh in a fresh extraction. Compare [clean log](archives/LAW-0164-clean.log).
