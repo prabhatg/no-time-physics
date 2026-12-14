@@ -1,0 +1,8 @@
+'Law152.chargeLink' depends on axioms: [propext, Quot.sound]
+'Law152.cut' depends on axioms: [propext, Quot.sound]
+'Law152.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Law152.minDegree' depends on axioms: [propext, Quot.sound]
+'Law152.noProtection' does not depend on any axioms
+'Law152.protectedPairing' does not depend on any axioms
+'Law152.light' does not depend on any axioms
+'Law152.casesCovered' depends on axioms: [propext, Quot.sound]
