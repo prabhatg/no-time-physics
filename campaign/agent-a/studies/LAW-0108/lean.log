@@ -1,0 +1,17 @@
+'Clock.deposit' depends on axioms: [propext, Quot.sound]
+'Clock.noTop' depends on axioms: [propext, Quot.sound]
+'Clock.finiteShift' depends on axioms: [propext, Quot.sound]
+'Clock.blind' does not depend on any axioms
+'Clock.cross' depends on axioms: [propext]
+'Clock.diagonal' depends on axioms: [propext, Quot.sound]
+'Clock.sq' depends on axioms: [propext, Quot.sound]
+'Clock.chord' depends on axioms: [propext, Quot.sound]
+'Clock.hole' depends on axioms: [propext, Quot.sound]
+'Clock.combine' depends on axioms: [propext, Quot.sound]
+'Clock.reject' depends on axioms: [propext, Quot.sound]
+'Clock.echo' depends on axioms: [propext, Quot.sound]
+'Clock.cancel' depends on axioms: [propext, Quot.sound]
+'Clock.zeroWork' depends on axioms: [propext, Quot.sound]
+'Clock.linearRival' depends on axioms: [propext, Quot.sound]
+'Clock.undo' does not depend on any axioms
+'Clock.compatible' depends on axioms: [propext]

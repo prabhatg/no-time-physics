@@ -1,0 +1,15 @@
+'Port.intertwine' does not depend on any axioms
+'Port.adaptive' does not depend on any axioms
+'Port.unidentifiable' does not depend on any axioms
+'Port.involution' does not depend on any axioms
+'Port.sameDump' does not depend on any axioms
+'Port.sameLaunch' does not depend on any axioms
+'Port.namedFeed' does not depend on any axioms
+'Port.undo' does not depend on any axioms
+'Port.signed' does not depend on any axioms
+'Port.blindSpot' does not depend on any axioms
+'Port.oneSector' depends on axioms: [propext, Quot.sound]
+'Port.twoFeeds' depends on axioms: [propext, Quot.sound]
+'Port.routes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Port.collision' depends on axioms: [propext, Quot.sound]
+'Port.bank' does not depend on any axioms

@@ -1,0 +1,34 @@
+one_token_odd unsat
+floor_guard unsat
+no_positive_from_tie unsat
+false_trigger unsat
+two_token_floor unsat
+inverse_guard unsat
+rotor_pair unsat
+no_crossing unsat
+short_path unsat
+even_auxiliary_3 sat
+[('auxiliary', '1'), ('carrier', '0'), ('k', '3'), ('load', '4'), ('motor', '1'), ('stake', '2')]
+even_auxiliary_4 sat
+[('auxiliary', '1'), ('carrier', '0'), ('k', '4'), ('load', '6'), ('motor', '1'), ('stake', '0')]
+wrong_battery sat
+[('k', '3'), ('load', '6'), ('stake', '1')]
+hidden_block_3 sat
+[('k', '3'), ('motor', '0'), ('threshold', '1')]
+hidden_block_4 sat
+[('k', '4'), ('motor', '0'), ('threshold', '1')]
+pointwise_2 unsat
+pointwise_4 unsat
+pointwise_6 unsat
+pointwise_8 unsat
+pointwise_10 unsat
+pointwise_12 unsat
+pointwise_64 unsat
+pointwise_1024 unsat
+threshold_margin unsat
+variance_small unsat
+cantelli_6 unsat
+cantelli_8 unsat
+cantelli_10 unsat
+timeout
+four_lower unknown

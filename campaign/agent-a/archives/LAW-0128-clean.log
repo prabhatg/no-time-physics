@@ -1,0 +1,187 @@
+Gauss.lean: OK
+Gauss.log: OK
+README.md: OK
+Work.lean: OK
+Work.log: OK
+alphabet.csv: OK
+assessment.md: OK
+audit.log: OK
+audit.py: OK
+chart.py: OK
+comparison.png: OK
+contacts.csv: OK
+environment.txt: OK
+exact.log: OK
+exact.py: OK
+expected.log: OK
+field.log: OK
+field.py: OK
+freeze.sha256: OK
+ledger.csv: OK
+motion.csv: OK
+next.md: OK
+paths.csv: OK
+physics.md: OK
+protocol.md: OK
+queries.smt2: OK
+replay.md: OK
+reversal.csv: OK
+review.md: OK
+screen.csv: OK
+selector.csv: OK
+signs.csv: OK
+simulate.sh: OK
+solver.log: OK
+solver.py: OK
+spectra.csv: OK
+standalone.log: OK
+theory.md: OK
+transfer.csv: OK
+transfer.log: OK
+transfer.py: OK
+transport.md: OK
+verify.sh: OK
+protocol.md: OK
+spectra 28 diagnostics 140 min folded gap 0.00026581819342785806
+contact sensitivity 5.551115123125783e-16
+local verdict and inverse pass
+[{'case': 'ideal', 'validFactor': np.float64(1.0000000000000002), 'copy': np.float64(0.6456230589874904), 'reverse': np.float64(0.3543769410125096), 'blind': np.float64(0.5000000000000001), 'plusTag': np.float64(0.6799999999999999)}, {'case': 'half', 'validFactor': np.float64(0.5000000000000001), 'copy': np.float64(0.6456230589874904), 'reverse': np.float64(0.3543769410125096), 'blind': np.float64(0.5000000000000001), 'plusTag': np.float64(0.6799999999999999)}, {'case': 'tag', 'validFactor': np.float64(0.5), 'copy': np.float64(0.38673762078750745), 'reverse': np.float64(0.6132623792124925), 'blind': np.float64(0.5000000000000001), 'plusTag': np.float64(0.36)}, {'case': 'sign', 'validFactor': np.float64(0.5), 'copy': np.float64(0.6456230589874906), 'reverse': np.float64(0.3543769410125094), 'blind': np.float64(1.0), 'plusTag': np.float64(0.6800000000000002)}]
+hidden swap, fields, charge routes and two incident modes pass
+alphabet cases 28 field laws 12
+two-copy valid at 48 0.04553687656600043 pinned overlap 0
+neutral unsat
+neutralMatter unsat
+sameSignCollision unsat
+oppositeKeys sat
+d=0 s=1 w=0
+spare sat
+d=0 h=-1 s=1 w=-1
+lostBoundary sat
+d=0 h=1 s=1 w=-1
+alias2 sat
+d=0 n=1 s=1 w=0
+alias3 sat
+d=1 n=1 s=1 w=0
+alias4 sat
+d=1 n=1 s=1 w=1
+noAlias5 unsat
+noAlias6 unsat
+noAlias7 unsat
+noAlias8 unsat
+noAlias9 unsat
+chain1 unsat
+chain2 unsat
+chain8 unsat
+chain32 unsat
+chain128 unsat
+layer1 unsat
+layer2 unsat
+layer3 unsat
+layer4 unsat
+layer8 unsat
+integerCost unsat
+linkHop unsat
+mirror unsat
+capacity unsat
+stale sat
+d=0 h=1 w=0 x=0
+energy unsat
+gap unsat
+increment unsat
+quadratic unsat
+unit unsat
+double unsat
+positive unsat
+rival sat
+e=1/4 k=1/4
+bareScreen unsat
+singleScreen unsat
+doubleScreen unsat
+zeroPhase unsat
+route unsat
+blindBias unsat
+beatsCopy unsat
+signOdds unsat
+halfRate unsat
+tagAttack sat
+a=9/34 b=1
+ideal unsat
+attackLoss unsat
+ledger unsat
+exactH unsat
+scale unsat
+Counter({'unsat': 43, 'sat': 9})
+'Gauss.telescope' depends on axioms: [propext, Quot.sound]
+'Gauss.closedSector' depends on axioms: [propext, Quot.sound]
+'Gauss.uniform' depends on axioms: [propext, Quot.sound]
+'Gauss.saturate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauss.token' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauss.neutralPairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauss.noTwo' depends on axioms: [propext, Quot.sound]
+'Gauss.moduloFive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauss.noAlias' depends on axioms: [propext, Quot.sound]
+'Gauss.edgePreserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauss.validBeforeRelease' depends on axioms: [propext, Quot.sound]
+'Gauss.hidden' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauss.routes' depends on axioms: [propext, Quot.sound]
+'Work.intFlux' depends on axioms: [propext, Quot.sound]
+'Work.layer' depends on axioms: [propext, Quot.sound]
+'Work.layers' depends on axioms: [propext, Quot.sound]
+'Work.line' depends on axioms: [propext, Quot.sound]
+'Work.secondDifference' depends on axioms: [propext, Quot.sound]
+'Work.uniqueQuadratic' depends on axioms: [propext, Quot.sound]
+'Work.twoUnits' depends on axioms: [propext, Quot.sound]
+'Work.threshold0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Work.threshold1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Work.threshold2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Work.bound' depends on axioms: [propext, Quot.sound]
+'Work.score' depends on axioms: [propext]
+'Work.denominator' depends on axioms: [propext, Quot.sound]
+k 0 floor(10^26 F) 49484536082474226804123711 F 0.4948453608247423 48F 23.75257731958763 fraction (hex) 0x30 0x6
+k 1/64 floor(10^26 F) 46657979186714031601426172 F 0.4665797918671403 48F 22.395830009622735 fraction (hex) 0x90
+k 1/16 floor(10^26 F) 28234353330263456297355122 F 0.28234353330263456 48F 13.552489598526458 fraction (hex) 0x5
+k 1/4 floor(10^26 F) 17416905407085016 F 1.7416905407085015e-10 48F 8.360114595400808e-09 fraction (hex) 0x1225a
+k 1/2 floor(10^26 F) 4971752316 F 4.971752316629192e-17 48F 2.3864411119820122e-15 fraction (hex) 0x493288d25455
+Gauss.lean: OK
+Gauss.log: OK
+README.md: OK
+Work.lean: OK
+Work.log: OK
+alphabet.csv: OK
+assessment.md: OK
+audit.log: OK
+audit.py: OK
+chart.py: OK
+comparison.png: OK
+contacts.csv: OK
+environment.txt: OK
+exact.log: OK
+exact.py: OK
+expected.log: OK
+field.log: OK
+field.py: OK
+freeze.sha256: OK
+ledger.csv: OK
+motion.csv: OK
+next.md: OK
+paths.csv: OK
+physics.md: OK
+protocol.md: OK
+queries.smt2: OK
+replay.md: OK
+reversal.csv: OK
+review.md: OK
+screen.csv: OK
+selector.csv: OK
+signs.csv: OK
+simulate.sh: OK
+solver.log: OK
+solver.py: OK
+spectra.csv: OK
+standalone.log: OK
+theory.md: OK
+transfer.csv: OK
+transfer.log: OK
+transfer.py: OK
+transport.md: OK
+verify.sh: OK

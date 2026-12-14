@@ -1,0 +1,43 @@
+weighted cycle cannot make a gain
+unsat
+hidden work reproduces one percent apparent gain
+sat
+((x (/ 10.0 11.0))
+ (y (/ 22.0 21.0))
+ (z (/ 2121.0 2000.0))
+ (h (/ 21.0 2000.0)))
+clock-only transfer incompatible with single weight
+unsat
+two conversion fields can have identical total lapse
+sat
+((a (/ 11.0 10.0))
+ (x 1.0)
+ (b 1.0)
+ (y (/ 11.0 10.0)))
+an independently known mechanical lapse fixes quantum conversion
+unsat
+constant density compactness from endpoint
+unsat
+radial photon emitted by a free mass
+unsat
+fixed off-diagonal gate cannot cancel detuning for all states
+unsat
+work at a boundary can alter the apparent balance
+sat
+((h (/ 1.0 11.0)))
+equal-rate pressureless partitions have identical combined source
+unsat
+packet heat and reabsorption cancel from energy
+unsat
+a mismatch of 95310 millionths spread across 128 links
+sat
+((x (/ 47655.0 64.0)))
+64 edges, one exact null
+unsat
+64 edges, both models can shift within tolerance
+sat
+((x (/ 47655.0 32.0))
+ (y (/ 47655.0 64.0))
+ (z (/ 47655.0 64.0)))
+gain over a triangle has a sharp third bound in log units
+unsat

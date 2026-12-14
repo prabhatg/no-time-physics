@@ -1,0 +1,39 @@
+1 cubic array unique
+unsat
+2 isotropic through fourth with no face
+sat
+((a (/ 2.0 5.0))
+ (b (/ 9.0 20.0)))
+3 eighth moment impossible using three orbit groups
+unsat
+4 waves gain equals negative work of midpoint force
+unsat
+5 neglecting feedback violates closure with nonzero waves and no input
+unsat
+6 quiet pole direction under bounded error
+unsat
+7 additive common bias admits false scalar fraction
+sat
+((x 0.0)
+ (b (/ 1.0 100000.0))
+ (y (/ 1.0 100000.0)))
+8 hemisphere at thermal occupation at least one half
+unsat
+9 strict threshold monotonically improves with transmission
+unsat
+10 untreated 15 degree cap with captured fraction under 5 percent
+unsat
+11 vacuum half transfer permits a sufficiently small coupling
+sat
+((x (/ 1.0 2.0))
+ (t 1.0)
+ ((net x t) (/ 17.0 8.0)))
+12 two different sign alternatives with identical energy histogram
+sat
+((x (/ 1.0 2.0))
+ (y (/ 1.0 2.0))
+ (z 0.0))
+13 even sector stays positive
+unsat
+14 parity blocks give same odd eigenvalue crossing
+unsat

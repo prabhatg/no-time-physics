@@ -1,0 +1,9 @@
+c2 c3 residual [24, 8, 20, 12] -24 [0, 16, 4, 12]
+indices fundamental / wedge / quotient -12 -12 -3
+parameter 0 degrees 98 -53 98 -143 0 flows 21 41 43 25 53 45 98 0
+parameter 1/2 degrees 91 -139/2 99 -257/2 8 flows 21 41 43 25 123/2 59/2 99 8
+parameter 1 degrees 84 -86 100 -114 16 flows 21 41 43 25 70 14 100 16
+rank 4 nonempty proper subsets 14 closed 2 4 24 34 124 234 violations UNSAT
+rank 5 nonempty proper subsets 30 closed 2 4 24 25 34 124 234 245 1234 1245 2345 violations UNSAT
+nonzero divisor penalty >=300, possible degree <=200
+deleted 43, unbroken wall, opposite chamber controls SAT

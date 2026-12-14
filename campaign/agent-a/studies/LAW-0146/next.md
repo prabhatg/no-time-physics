@@ -1,0 +1,5 @@
+# LAW-0147 target · simultaneous flatness and colored masses
+
+The failed vectors are not a no-go theorem. On 0111 start with the strict index-16 representative, which has linear ranks (0,1,1), and the compatible 12,13,17. Determine the exact massless cohomology on its finite deformed bundle. Check descent, stability and Hermitian Yang–Mills assumptions. Look for additional directions with opposite-row entries.
+
+Before assigning a spectrum, compute the entire homogeneous cubic obstruction on invariant tangent coordinates, polarize it and saturate the obstruction ideal against simultaneous nonzero mass minors. A witness that reaches (5,2,2) must solve the next equations too. If none exists at fixed X, test whether moving the complex structure cancels an obstruction without losing the cup ranks. Then compare a charged N and conjugate condensate with explicit D equations, residual symmetry and changed thresholds in that same vacuum. Separately ask what selects a vacuum. Keep the manuscript and apparatus on hold.

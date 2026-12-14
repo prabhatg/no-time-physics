@@ -1,0 +1,198 @@
+AgentB.sha256: OK
+Gauge.lean: OK
+Gauge.log: OK
+Index.lean: OK
+Index.log: OK
+README.md: OK
+chart.py: OK
+environment.txt: OK
+expected.log: OK
+freeze.sha256: OK
+geometry.log: OK
+geometry.md: OK
+geometry.py: OK
+k1_bicubic.log: OK
+k1_bicubic.out: OK
+k1_bicubic.py: OK
+monads.log: OK
+monads.py: OK
+next.md: OK
+prior.log: OK
+prior.py: OK
+protocol.md: OK
+queries.smt2: OK
+review.md: OK
+rivals.md: OK
+simulate.sh: OK
+slopes.csv: OK
+slopes.png: OK
+solver.log: OK
+solver.py: OK
+standalone.log: OK
+tensor.csv: OK
+threshold.md: OK
+transfer.log: OK
+transfer.py: OK
+verify.sh: OK
+protocol.md: OK
+k1_bicubic.py: OK
+k1_bicubic.out: OK
+Agent B isolated replay identical
+rival gap -9*r*(r - 2)*(4*r + 5)/(2*(2*r + 5)**2*(r**2 + r + 1))
+36 36 1/14 -9/14 elimination residual 0
+12 12 1/14 -9/14 elimination residual 0
+24 60 1/14 9/14 elimination residual 0
+36 24 7/32 -9/8 elimination residual 99/1024
+20 non-collinear triples, conic determinant -945
+ambient C2 [12, 12] Euler -6 h11 h21 6 9
+C_AB* [3, 3, 3, 3, 3, 3] c [12, 12, 12, 12, 12, 12]
+del Pezzo degrees, quotient, c(A), c(B), net 3 3 3 12 12 3
+del Pezzo degrees, quotient, c(A), c(B), net 3 3 1 36 36 9
+del Pezzo degrees, quotient, c(A), c(B), net 9 9 1 108 108 81
+del Pezzo degrees, quotient, c(A), c(B), net 8 9 1 96 108 72
+visible split rival c2 [12, 12, 12, 12, 12, 12] all slopes zero on positive ray plane, indices 0 0 0
+r,1 norm 3*(8*r**6 + 26*r**5 + 49*r**4 + 56*r**3 + 49*r**2 + 26*r + 8)/(2*(r**2 + r + 1)**3) slope 3*r*(r - 1)**2*(r + 1)**2*(r**2 - 2*r - 2)*(2*r**2 + 2*r - 1)/(4*(r**2 + r + 1)**5) ratio r**2*(r**2 + 2*r + 2)/(2*r**2 + 2*r + 1) fractional slope -(r - 1)*(r + 1)**3*(2*r**2 + r + 2)/((r**2 + r + 1)*(r**2 + 2*r + 2)*(2*r**2 + 2*r + 1))
+X [3, -1, -1, 3, -1, -1] norm 37/3 slope 0 ratio 1 fractional slope 0
+X [6, -2, -2, 3, -1, -1] norm 4248/343 slope -297/16807 ratio 40/13 fractional slope -162/455
+X [3/2, -1/2, -1/2, 3, -1, -1] norm 4248/343 slope -297/16807 ratio 13/40 fractional slope 162/455
+X [9, -3, -3, 3, -1, -1] norm 27237/2197 slope 3312/371293 ratio 153/25 fractional slope -2944/5525
+X [59/10, -19/10, -2, 3, -1, -1] norm 2859993742799/230864129800 slope -4677571295987011951/228638807366444820000 ratio 898201/292800 fractional slope -1954983553507/5517598443744
+[1, 1, 1, 3, 3] -> [4, 5] shape 195 85 full column rank, pivot product mod 1009 405 net 110
+[1, 1, 2, 2, 2] -> [3, 5] shape 160 55 full column rank, pivot product mod 1009 946 net 105
+[1, 1, 2, 2, 3, 3] -> [4, 4, 4] shape 210 110 full column rank, pivot product mod 1009 538 net 100
+[1, 2, 2, 2, 2, 2] -> [3, 4, 4] shape 175 80 full column rank, pivot product mod 1009 927 net 95
+[2, 2, 2, 2, 2, 2, 2, 2] -> [3, 3, 3, 3, 4] shape 210 120 full column rank, pivot product mod 1009 92 net 90
+surface traces unsat
+Hodge pairs unsat
+adjunction unsat
+Noether unsat
+index product unsat
+degree equality unsat
+full covector unsat
+aligned unsat
+net unsat
+source balance unsat
+standard wall unsat
+brane location sat
+c=12 h=6 p=1/2 v=0 w=6
+other degrees sat
+m=1 n=81 x=108
+zero index sat
+c=12 h=0 n=0 v=12 w=0
+Gram unsat
+split c2 unsat
+line RR unsat
+hidden remains trivial unsat
+quintic 0 unsat
+quintic 1 unsat
+quintic 2 unsat
+quintic 3 unsat
+quintic 4 unsat
+identical class distinct spectra sat
+c=50 u=105 v=90
+orbifold parity unsat
+split readout unsat
+G derivative unsat
+radial norm unsat
+inverse product unsat
+shape shift unsat
+differentiate norm unsat
+dual factor unsat
+positive factor unsat
+negative slope unsat
+positive slope unsat
+coincident unsat
+threshold independent ratio unsat
+r=2 norm unsat
+r=2 slope unsat
+r=3 slope unsat
+stationary away from alignment sat
+r=2.7320508075?
+different threshold sat
+d=1/100 r=2 x=0
+gauge silent sat
+j=0 x=6 y=6
+signed Chern alternative unsat
+interior mimic unsat
+wrong cubic fails integral RR unsat
+scale freedom unsat
+closed channel unsat
+signal inaccessible sat
+m=2 t=1 w=0
+massless but common coupling sat
+m=0 x=1 y=1
+scale indistinguishable sat
+a=12 b=12 k=3
+Counter({'unsat': 41, 'sat': 10})
+'Index.indexProduct' depends on axioms: [propext]
+'Index.slopeWall' depends on axioms: [propext]
+'Index.noether' depends on axioms: [propext]
+'Index.adjunction' depends on axioms: [propext, Quot.sound]
+'Index.descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Index.fixedRank' depends on axioms: [propext, Quot.sound]
+'Index.quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Index.splitIndex' depends on axioms: [propext, Quot.sound]
+'Index.source' depends on axioms: [propext, Quot.sound]
+'Index.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Index.visibility' depends on axioms: [propext, Quot.sound]
+'Index.primitive' depends on axioms: [propext, Quot.sound]
+'Index.tensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Index.squareSum' depends on axioms: [propext, Quot.sound]
+'Index.pairings' depends on axioms: [propext, Quot.sound]
+'Index.chernEquality' depends on axioms: [propext, Quot.sound]
+'Index.monad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Index.noUniversal' depends on axioms: [propext, Quot.sound]
+'Index.blind' depends on axioms: [propext, Quot.sound]
+'Index.netDoesNotCountPairs' depends on axioms: [propext, Quot.sound]
+'Gauge.oddProjection' depends on axioms: [propext, Quot.sound]
+'Gauge.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge.metric' depends on axioms: [propext, Quot.sound]
+'Gauge.radial' depends on axioms: [propext, Quot.sound]
+'Gauge.sixLegs' depends on axioms: [propext, Quot.sound]
+'Gauge.logSlope' depends on axioms: [propext, Quot.sound]
+'Gauge.inverse' depends on axioms: [propext, Quot.sound]
+'Gauge.shapeCancellation' depends on axioms: [propext, Quot.sound]
+'Gauge.stationary' depends on axioms: [propext]
+'Gauge.signChange' depends on axioms: [propext]
+'Gauge.crossing' depends on axioms: [propext, Quot.sound]
+'Gauge.thresholdTest' depends on axioms: [propext, Quot.sound]
+'Gauge.ratioTest' depends on axioms: [propext, Quot.sound]
+'Gauge.chargeCalibration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauge.mimic' depends on axioms: [propext]
+'Gauge.lostSign' depends on axioms: [propext, Quot.sound]
+AgentB.sha256: OK
+Gauge.lean: OK
+Gauge.log: OK
+Index.lean: OK
+Index.log: OK
+README.md: OK
+chart.py: OK
+environment.txt: OK
+expected.log: OK
+freeze.sha256: OK
+geometry.log: OK
+geometry.md: OK
+geometry.py: OK
+k1_bicubic.log: OK
+k1_bicubic.out: OK
+k1_bicubic.py: OK
+monads.log: OK
+monads.py: OK
+next.md: OK
+prior.log: OK
+prior.py: OK
+protocol.md: OK
+queries.smt2: OK
+review.md: OK
+rivals.md: OK
+simulate.sh: OK
+slopes.csv: OK
+slopes.png: OK
+solver.log: OK
+solver.py: OK
+standalone.log: OK
+tensor.csv: OK
+threshold.md: OK
+transfer.log: OK
+transfer.py: OK
+verify.sh: OK

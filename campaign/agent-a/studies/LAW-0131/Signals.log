@@ -1,0 +1,19 @@
+'Signals.front' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Signals.tap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Signals.common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Signals.interference' depends on axioms: [propext, Quot.sound]
+'Signals.composed' depends on axioms: [propext]
+'Signals.symmetric' depends on axioms: [propext]
+'Signals.traceBudget' depends on axioms: [propext]
+'Signals.low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Signals.high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Signals.resolved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Signals.spare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Signals.reachable' depends on axioms: [propext, Quot.sound]
+'Signals.tracking' depends on axioms: [propext, Quot.sound]
+'Signals.failureIff' does not depend on any axioms
+'Signals.even' does not depend on any axioms
+'Signals.hidden' does not depend on any axioms
+'Signals.latch' does not depend on any axioms
+'Signals.commit' does not depend on any axioms
+'Signals.indistinguishable' does not depend on any axioms

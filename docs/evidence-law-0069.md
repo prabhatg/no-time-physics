@@ -1,0 +1,7 @@
+# LAW-0069 · Equal-energy circulation reversal
+
+The exact same source energy map supported opposite link currents and angular momentum in 48 pairs. Both clock forecasts were unchanged by reversal, and all 96 circulating clock predictions matched the synthetic held-out references within 0.974%. Full reciprocal angles matched within 0.670% and the signed half-difference within 1.448%. The energy-only rival missed all 96 nonzero angular contrasts. Eight balanced counterstreams returned identical clocks and no direction-dependent angle. A shared angular offset hid the contrast for one travel direction in all 16 matched cases, and a direction-dependent offset restored the full collision.
+
+Local field balance and ray-bond variations produced the signed predictions with no fitted optical parameter. The stationary support law, input geometry, and relative linearized energy/current coupling are supplied. The next constraint is to obtain that coupling from autonomous local source and field dynamics and forecast the result when the support can recoil.
+
+[Report and formal checks](../campaign/agent-a/studies/LAW-0069/README.md) · [Frozen forecasts](https://github.com/prabhatg/no-time-physics/commit/bee2059f13c8d921789106943706f462c386cdfa) · [Replay archive](../campaign/agent-a/archives/LAW-0069.zip) · [Checksum](../campaign/agent-a/archives/LAW-0069.sha256) · [Prior checkpoint](evidence-law-0068.md)

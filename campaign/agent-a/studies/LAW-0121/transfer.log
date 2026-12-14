@@ -1,0 +1,12 @@
+'Transfer.localLaw' depends on axioms: [propext, Quot.sound]
+'Transfer.geometric' depends on axioms: [propext, Quot.sound]
+'Transfer.cannotArrive' depends on axioms: [propext, Quot.sound]
+'Transfer.justEnough' depends on axioms: [propext, Quot.sound]
+'Transfer.holdFormula' depends on axioms: [propext]
+'Transfer.identifiable' depends on axioms: [propext, Quot.sound]
+'Transfer.flips' depends on axioms: [propext, Quot.sound]
+'Transfer.balanced' depends on axioms: [propext]
+'Transfer.oddSwap' depends on axioms: [propext, Quot.sound]
+'Transfer.ambiguity' depends on axioms: [propext]
+'Transfer.records' depends on axioms: [propext, Quot.sound]
+'Transfer.noUncopy' does not depend on any axioms

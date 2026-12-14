@@ -1,0 +1,13 @@
+'Records.nonneg' depends on axioms: [propext, Quot.sound]
+'Records.allPrefixes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Records.total' depends on axioms: [propext, Quot.sound]
+'Records.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Records.exhaust' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Records.memoryRoundTrip' does not depend on any axioms
+'Records.constantErase' does not depend on any axioms
+'Records.noTrap' does not depend on any axioms
+'Records.pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Records.cycleSum' depends on axioms: [propext, Quot.sound]
+'Records.cycleObstruction' depends on axioms: [propext, Quot.sound]
+'Records.boundedDiscrepancy' depends on axioms: [propext, Quot.sound]
+'Records.gapVariance' depends on axioms: [propext, Quot.sound]

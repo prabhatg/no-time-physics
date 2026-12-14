@@ -1,0 +1,142 @@
+LAW-0116-replay.zip: OK
+Echo.lean: OK
+README.md: OK
+Response.lean: OK
+audit.log: OK
+audit.py: OK
+bounds.py: OK
+capacity.csv: OK
+check.smt2: OK
+controls.md: OK
+controls.sha256: OK
+correction.log: OK
+correction.py: OK
+cross.csv: OK
+directions.csv: OK
+driven.csv: OK
+echo-lean.log: OK
+echo-loop.png: OK
+echo-plan.md: OK
+echo-solver.log: OK
+echo.sha256: OK
+echo.smt2: OK
+echo_plot.py: OK
+echoes.csv: OK
+echoes.log: OK
+echoes.py: OK
+environment.txt: OK
+freeze.sha256: OK
+history.csv: OK
+instruments.py: OK
+kernel.log: OK
+kernel.py: OK
+lean.log: OK
+motion.log: OK
+motion.py: OK
+next.md: OK
+optics115-corrected.csv: OK
+optics115.input: OK
+pairs.csv: OK
+phase.csv: OK
+plot.py: OK
+principle.md: OK
+protocol.md: OK
+quantum.log: OK
+quantum.md: OK
+quantum.py: OK
+records.csv: OK
+release.csv: OK
+replay.md: OK
+self.csv: OK
+shear.csv: OK
+simulate.sh: OK
+solver.log: OK
+summary.png: OK
+theory.md: OK
+threshold.csv: OK
+verify.sh: OK
+principle.md: OK
+protocol.md: OK
+controls.md: OK
+echo-plan.md: OK
+self algebra 3.5799141429038173e-13
+self 192 288 15 real imag 4.742872761198669e-13
+cross 4.1638859028250136e-11
+cross static 4.1617653767644924e-11
+cross inertia 2.0766721675613553e-13
+cross 192 288 10 real imag 4.0017683611281996e-11
+interference 1.2878587085651816e-14
+shear 24 64 9 tensor trace 1.5987211554602254e-14
+Z3 pole replay 36 6.0
+Z3 pole replay 225 5.1796875
+Z3 pole replay 10 30.375
+Z3 sign replay, isolated norms unchanged and pair difference reverses
+energy 7.599293595254588e-15
+peak spread 0.0030487340256708517
+pulse phase 2.4717481202763e-14
+prefront 2.4717481202763e-14
+phase 1 3 10 theta noise crossNoise 7.383232480256963e-14
+records 1 3 180 minPT 1.4432899320127035e-15
+phase 2 3 10 theta noise crossNoise 8.881784197001252e-16
+records 2 3 180 minPT 7.216449660063518e-16
+capacity upper bound 3.776133538872578e-10
+all numerical gates passed
+optical normalization checked against endpoint quadrupole
+H budget, U, response infimum 96 4.4981315517682234e-05 1151521.6772526652 0.05062500879271486
+H budget, U, response infimum 144 4.4981315517669786e-05 1151521.6772523464 0.05062500879271485
+Echo.lean: OK
+README.md: OK
+Response.lean: OK
+audit.log: OK
+audit.py: OK
+bounds.py: OK
+capacity.csv: OK
+check.smt2: OK
+controls.md: OK
+controls.sha256: OK
+correction.log: OK
+correction.py: OK
+cross.csv: OK
+directions.csv: OK
+driven.csv: OK
+echo-lean.log: OK
+echo-loop.png: OK
+echo-plan.md: OK
+echo-solver.log: OK
+echo.sha256: OK
+echo.smt2: OK
+echo_plot.py: OK
+echoes.csv: OK
+echoes.log: OK
+echoes.py: OK
+environment.txt: OK
+freeze.sha256: OK
+history.csv: OK
+instruments.py: OK
+kernel.log: OK
+kernel.py: OK
+lean.log: OK
+motion.log: OK
+motion.py: OK
+next.md: OK
+optics115-corrected.csv: OK
+optics115.input: OK
+pairs.csv: OK
+phase.csv: OK
+plot.py: OK
+principle.md: OK
+protocol.md: OK
+quantum.log: OK
+quantum.md: OK
+quantum.py: OK
+records.csv: OK
+release.csv: OK
+replay.md: OK
+self.csv: OK
+shear.csv: OK
+simulate.sh: OK
+solver.log: OK
+summary.png: OK
+theory.md: OK
+threshold.csv: OK
+verify.sh: OK

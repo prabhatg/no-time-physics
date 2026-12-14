@@ -1,0 +1,36 @@
+01 collinear residue
+unsat
+02 self subtraction
+unsat
+03 signed polarization
+unsat
+04 positive poles and sharp bounds, p=25 Lambda squared
+unsat
+05 endpoint witness
+sat
+((p 36.0)
+ (a 6.0))
+06 interior rival
+sat
+((p 225.0)
+ (a (/ 663.0 128.0)))
+07 remove gap
+sat
+((p 10.0)
+ (a (/ 243.0 8.0)))
+08 PSD phase noise alone
+unsat
+09 even Bell block, t^4=ab and sine squared plus cosine squared is one
+unsat
+10 local overlap threshold polynomial, x=tag squared
+unsat
+11 lower support bound
+unsat
+12 individual power ambiguity
+sat
+((x 1.0)
+ (y (- 1.0)))
+13 midpoint mixed kinetic energy
+unsat
+14 simultaneous clock ordering and velocity phase
+unsat

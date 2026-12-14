@@ -1,0 +1,77 @@
+mass_gap unsat
+zero_gap_iff unsat
+supertrace_F4 unsat
+supertrace_F6 unsat
+mass_order unsat
+sextic_shift unsat
+open_positive unsat
+both_zero unsat
+scalar_photon unsat
+normal_necessary unsat
+normal_sign unsat
+pure_magnetic_ray unsat
+chiral_square unsat
+positive_euclidean unsat
+branch_saddle unsat
+stability_veto unsat
+pressure_residual unsat
+rotation_diagonal unsat
+rotation_cross unsat
+rotation_second unsat
+ray_determinant unsat
+wave_ward unsat
+pulse unsat
+histogram_blind unsat
+two_modes unsat
+end_budget unsat
+isolation unsat
+j1-n32-enclosure unsat
+j1-n32-score unsat
+j1-n32-loss unsat
+j1-n32-register unsat
+j1-n64-enclosure unsat
+j1-n64-score unsat
+j1-n64-loss unsat
+j1-n64-register unsat
+j2-n32-enclosure unsat
+j2-n32-score unsat
+j2-n32-loss unsat
+j2-n32-register unsat
+j2-n64-enclosure unsat
+j2-n64-score unsat
+j2-n64-loss unsat
+j2-n64-register unsat
+first_integral unsat
+G_determinant unsat
+G_numerator unsat
+BI_mixed unsat
+nondegenerate unsat
+EoS_velocity unsat
+maxwell_G_shift unsat
+spectral_width unsat
+joint_fit unsat
+leading_gap_fit unsat
+neutral_limit unsat
+BI_split_at_sextic unsat
+tuned_g sat
+a=1 c=2 k=1
+two_sectors sat
+u=5 v=3 x=2 y=4
+counterterm sat
+a=1 b=2 t=-1
+saddle sat
+x=1/4 y=-3/16
+endpoint sat
+k=1 x=1 y=1/2
+photon_match_scalar_miss sat
+a=1 b=1 x=0 y=2
+sixth_blind sat
+a=1 b=1 c=0 k=0
+extra_p4 sat
+m=1 p=0
+one_bias sat
+a=1 b=-1 x=1
+gradient_blind sat
+r=0 x=0 y=1
+rechecked witnesses 10
+Counter({'unsat': 55, 'sat': 10})

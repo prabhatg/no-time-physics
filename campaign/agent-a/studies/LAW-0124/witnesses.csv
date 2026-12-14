@@ -1,0 +1,10 @@
+kind,case,values,consequence,result
+collision,4_3_2_1,2 0 0 1,shell signed/total,3/9
+collision,4_3_3_2,3 0 0 2,shell signed/total,-1/7
+collision,17_11_2_1,2 0 0 1,shell signed/total,125/147
+collision,17_11_3_2,3 0 0 2,shell signed/total,-625/735
+collision,80_63_2_1,2 0 0 1,shell signed/total,3097/3223
+collision,80_63_3_2,3 0 0 2,shell signed/total,-80207/84113
+support,1,1/8 0 0 1/8 0 1/8 1/8 0 0 1/8 1/8 0 1/8 0 0 1/8,gain_even_parity,0.8090169943749475
+support,-1,0 1/8 1/8 0 1/8 0 0 1/8 1/8 0 0 1/8 0 1/8 1/8 0,gain_even_parity,-0.8090169943749475
+steer,reverse,"[1, -1, -1, 1]",gain_even_parity,0.8090169943749475

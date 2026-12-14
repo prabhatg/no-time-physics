@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "assess.py", line 21, in <module>
+    measured=[calibration(s) for s in factors]
+              ^^^^^^^^^^^^^^
+  File "assess.py", line 6, in calibration
+    _,flux,_,_,_=device(0,(0,1,0,s),True,straight=True)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "timed.py", line 83, in device
+    assert abs(h+loss.sum()+residual-1)<1e-7 and abs(residual)<1e-7
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

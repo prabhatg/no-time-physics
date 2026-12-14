@@ -1,0 +1,81 @@
+capacity unsat
+inverse unsat
+recovery unsat
+no-double-low unsat
+no-four-high unsat
+energy-stock unsat
+donor unsat
+minimal-margin unsat
+paid-empty unsat
+paid-cut unsat
+count-band unsat
+phase unsat
+free-flight unsat
+failed-start unsat
+conditional-swap unsat
+past-digit-0 unsat
+swap-flag-0 unsat
+past-digit-1 unsat
+swap-flag-1 unsat
+past-digit-2 unsat
+swap-flag-2 unsat
+past-digit-3 unsat
+swap-flag-3 unsat
+past-digit-4 unsat
+swap-flag-4 unsat
+past-digit-5 unsat
+swap-flag-5 unsat
+past-digit-6 unsat
+swap-flag-6 unsat
+past-digit-7 unsat
+swap-flag-7 unsat
+baker-square-0 unsat
+baker-decode-0 unsat
+baker-inverse-0 unsat
+baker-square-1 unsat
+baker-decode-1 unsat
+baker-inverse-1 unsat
+baker-square-3 unsat
+baker-decode-3 unsat
+baker-inverse-3 unsat
+delay-0 unsat
+stress-0 unsat
+cost-0 unsat
+closed-paid-0 unsat
+longitudinal-0-2 unsat
+mask-0-2 unsat
+longitudinal-0-4 unsat
+mask-0-4 unsat
+delay-1 unsat
+stress-1 unsat
+cost-1 unsat
+closed-paid-1 unsat
+longitudinal-1-2 unsat
+mask-1-2 unsat
+longitudinal-1-4 unsat
+mask-1-4 unsat
+conjugate-transfer unsat
+boundary unsat
+cycle-gap unsat
+edge-square unsat
+variance-mini unsat
+probabilities unsat
+parity unsat
+swap sat
+D=4 L=4 P=0 T=0 f=4 i=3 l=7
+miss sat
+D=4 L=4 P=0 T=1 U=4 X=0 f=0 i=0 l=4 o=4
+smaller sat
+D=3 L=4 P=0 T=0 f=7 i=0 l=3
+short-work sat
+D=344 K=43 N=64
+same-stock-ambiguity sat
+D=4 L=6 P=0 T=1 f=0 i=2 l=6
+three-high sat
+D=6 L=6 P=1 T=1 U=5 X=1 f=3 i=7 l=5 o=0
+hidden-feed sat
+D=4 L=4 P=0 T=0 f=7 i=0 l=4
+energy-scale sat
+D=4 P=1 i=4 l=0
+replayed 8 witnesses
+Counter({'unsat': 63, 'sat': 8})

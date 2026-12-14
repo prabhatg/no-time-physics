@@ -1,0 +1,169 @@
+Memory.lean: OK
+Memory.log: OK
+README.md: OK
+Selection.lean: OK
+Selection.log: OK
+circuit.log: OK
+circuit.py: OK
+environment.txt: OK
+exact.log: OK
+exact.py: OK
+expected.log: OK
+flux.csv: OK
+flux.log: OK
+flux.py: OK
+freeze.sha256: OK
+markov.csv: OK
+next.md: OK
+overlap.csv: OK
+packet.csv: OK
+physics.md: OK
+protocol.md: OK
+queries.smt2: OK
+records.csv: OK
+records.log: OK
+records.py: OK
+replay.md: OK
+review.md: OK
+search.py: OK
+selection.png: OK
+simulate.sh: OK
+solver.log: OK
+standalone.log: OK
+switch.csv: OK
+switch.log: OK
+switch.py: OK
+theory.md: OK
+verify.sh: OK
+witnesses.csv: OK
+protocol.md: OK
+max matrix / current error 1.998401445218822e-14
+max quadrature change 1.9262369477246466e-14
+n=4 E=.6 [[0.31903724 0.14747566 0.53348711]
+ [0.23121066 0.57384163 0.19494771]]
+N, cases, worst residual, revoked fidelity to original input incl sign 2 8 3.065703529144609e-16 0.24999999999999994
+N, cases, worst residual, revoked fidelity to original input incl sign 4 32 6.644874068596626e-16 0.24999999999999994
+Markov 2 0.0 0.7427050983124843
+null 2 0.0 0.5000000000000001
+Markov 4 0.0 0.6456230589874906
+null 4 0.0 0.5
+rival1 4 0.0 0.6879949408258521
+rival-1 4 0.0 0.3120050591741479
+rival1 4 0.5999999999999999 0.6503959526606818
+rival-1 4 0.5999999999999999 0.34960404733931827
+rival1 4 0.9600000000000004 0.5526385834312387
+rival-1 4 0.9600000000000004 0.44736141656876127
+rival1 4 1.0 0.5
+rival-1 4 1.0 0.5
+Markov attack 0 0.0 1.0000000000000004 0.6456230589874906
+Markov attack 0 -0.32000000000000006 0.9380365948853527 0.5854646779232178
+Markov attack 0 -0.5000000000000001 0.8321263137048771 0.5516255885745645
+Markov attack 0 -0.6400000000000001 0.6000000000000001 0.5253062968589451
+Markov attack 1 0.0 1.0000000000000004 0.6456230589874905
+Markov attack 1 -0.32000000000000006 0.9380365948853527 0.5220098159923047
+Markov attack 1 -0.5000000000000001 0.8321263137048771 0.45247736680751277
+Markov attack 1 -0.6400000000000001 0.6000000000000001 0.39839657299711895
+Markov attack 2 0.0 1.0000000000000004 0.6456230589874905
+Markov attack 2 -0.32000000000000006 0.9380365948853527 0.5780694174406994
+Markov attack 2 -0.5000000000000001 0.8321263137048771 0.5400704940706295
+Markov attack 2 -0.6400000000000001 0.6000000000000001 0.5105157758939084
+balanced switch cases 27
+uniform1 beyond unsat
+uniform1 attained sat
+uniform-1 beyond unsat
+uniform-1 attained sat
+uniform non-parity difference unsat
+markovProper1 beyond unsat
+markovProper1 attained sat
+markovProper-1 beyond unsat
+markovProper-1 attained sat
+markovProper non-parity difference unsat
+markovOnly1 beyond unsat
+markovOnly1 attained sat
+markovOnly-1 beyond unsat
+markovOnly-1 attained sat
+variance disk unsat
+pure excludes hidden unsat
+qubit joint determinant unsat
+two involutions cross terms unsat
+proper data ambiguity suppressed by readability unsat
+parity conditioned norm unsat
+biased accessible bound unsat
+sector selection identity unsat
+flip separates unsat
+echo unsat
+last-only rival unsat
+agreement interval unsat
+robust clean Markov unsat
+shift defeats Markov unsat
+robust full proper Markov unsat
+battery and store unsat
+signed rings unsat
+error attenuation unsat
+port conservation unsat
+two exchanges after issue impossible for four unsat
+three nested cuts unsat
+no monotone inverse unsat
+ledger unsat
+queries 37 witnesses 6
+'Memory.retained' depends on axioms: [propext, Quot.sound]
+'Memory.before' depends on axioms: [propext, Quot.sound]
+'Memory.crossing' does not depend on any axioms
+'Memory.recross' does not depend on any axioms
+'Memory.transport' does not depend on any axioms
+'Memory.postSign' does not depend on any axioms
+'Memory.cannotLog' does not depend on any axioms
+'Memory.cuts' depends on axioms: [propext, Quot.sound]
+'Memory.battery' depends on axioms: [propext, Quot.sound]
+'Memory.impulses' depends on axioms: [propext, Quot.sound]
+'Memory.ratio' depends on axioms: [propext, Quot.sound]
+'Memory.ledger' depends on axioms: [propext, Quot.sound]
+'Selection.sq' depends on axioms: [propext, Quot.sound]
+'Selection.tangent' depends on axioms: [propext, Quot.sound]
+'Selection.support' depends on axioms: [propext, Quot.sound]
+'Selection.disk' depends on axioms: [propext, Quot.sound]
+'Selection.varianceDisk' depends on axioms: [propext, Quot.sound]
+'Selection.fairTable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Selection.selected' depends on axioms: [propext, Quot.sound]
+'Selection.hiddenBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Selection.flip' depends on axioms: [propext, Quot.sound]
+'Selection.readout' depends on axioms: [propext, Quot.sound]
+'Selection.pure' depends on axioms: [propext, Quot.sound]
+Memory.lean: OK
+Memory.log: OK
+README.md: OK
+Selection.lean: OK
+Selection.log: OK
+circuit.log: OK
+circuit.py: OK
+environment.txt: OK
+exact.log: OK
+exact.py: OK
+expected.log: OK
+flux.csv: OK
+flux.log: OK
+flux.py: OK
+freeze.sha256: OK
+markov.csv: OK
+next.md: OK
+overlap.csv: OK
+packet.csv: OK
+physics.md: OK
+protocol.md: OK
+queries.smt2: OK
+records.csv: OK
+records.log: OK
+records.py: OK
+replay.md: OK
+review.md: OK
+search.py: OK
+selection.png: OK
+simulate.sh: OK
+solver.log: OK
+standalone.log: OK
+switch.csv: OK
+switch.log: OK
+switch.py: OK
+theory.md: OK
+verify.sh: OK
+witnesses.csv: OK

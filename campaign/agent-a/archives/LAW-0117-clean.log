@@ -1,0 +1,199 @@
+LAW-0117-replay.zip: OK
+Counts.lean: OK
+README.md: OK
+Receiver.lean: OK
+audit.log: OK
+audit.py: OK
+balance.csv: OK
+certificates.py: OK
+challenge.csv: OK
+close.md: OK
+close.py: OK
+close.sha256: OK
+counts.csv: OK
+counts.log: OK
+environment.txt: OK
+events.csv: OK
+extension.md: OK
+extension.sha256: OK
+extra.csv: OK
+freeze.sha256: OK
+lean.log: OK
+near.csv: OK
+nearRaw.csv: OK
+nearRecords.csv: OK
+next.md: OK
+pairs.csv: OK
+physics.py: OK
+plot.py: OK
+predictions.csv: OK
+protocol.md: OK
+readers.log: OK
+readers.py: OK
+records.csv: OK
+replay.md: OK
+rest.csv: OK
+run.py: OK
+scores.csv: OK
+simulate.sh: OK
+sky.csv: OK
+solver.log: OK
+solver.py: OK
+summary.png: OK
+survey.csv: OK
+sweep.py: OK
+theory.md: OK
+trace.csv: OK
+transfer.log: OK
+transfer.py: OK
+verify.sh: OK
+protocol.md: OK
+extension.md: OK
+close.md: OK
+calibration signs (1, 1, 0, 1)
+V 11
+correct wrong abstain 11 0 0
+correct wrong abstain 11 0 0
+correct wrong abstain 0 0 11
+correct wrong abstain 11 0 0
+H 8
+correct wrong abstain 4 4 0
+correct wrong abstain 4 4 0
+correct wrong abstain 0 0 8
+correct wrong abstain 4 4 0
+threshold calibration 732 1129 1
+paired results at nominal bias
+H0+1+1 H0-1+1 16 0.25 0 732 1129 1 -1 1 -1
+H0+1-1 H0-1-1 16 0.25 0 924 1375 1 -1 1 -1
+H1+1+1 H1-1+1 16 0.25 0 546 1323 1 -1 -1 1
+H1+1-1 H1-1-1 16 0.25 0 699 1576 1 -1 -1 1
+gauge+1 gauge-1 16 0.25 0 732 1129 1 -1 1 -1
+reverse+1 reverse-1 16 0.25 0 732 1129 1 -1 1 -1
+free+1 free-1 16 0.25 0 732 1129 1 -1 1 -1
+frequency error 0.00044904740986773106
+eligible, correct, total 40 40 40
+max errors predictor and ideal 3.098833553120931e-13 1.4971345812384374e-14
+quadrature 1.7771458472818954e-26 1.1260642323231646e-24
+distributed reversals 0
+one extra digest collisions 14 32 [('P5565+1', 'P5595+1'), ('P5565-1', 'P5595-1'), ('P5575+1', 'P5595+1')]
+one extra digest collisions 15 32 [('P5565+1', 'P7565+1'), ('P5565+1', 'P8565+1'), ('P5565+1', 'P9565+1')]
+01 line feedback work unsat
+02 projected recoil unsat
+03 emission unsat
+04 reflection unsat
+05 absorption unsat
+06 hidden force unsat
+07 midpoint denominator unsat
+08 edge subdivision unsat
+09 common random guess unsat
+10 remove hidden symmetry sat
+witness 1 1 2
+11 primary collision sat
+witness 7 5
+replayed H1-1-1 H1+1-1
+12 reception order sat
+witness 33 25
+replayed P9555-1 P8555-1
+13 omit -2 sat
+witness 2 6
+replayed P5575+1 P5595+1
+14 omit 2 sat
+witness 2 36
+replayed P5575+1 P9575+1
+15 all fields unsat
+16 duration radius 76 unsat
+17 duration radius 77 sat
+witness 33 25 21334 20542
+replayed P9555-1 P8555-1
+threshold budget 0 unsat
+threshold budget 1 unsat
+threshold budget 2 unsat
+threshold budget 3 unsat
+threshold budget 4 sat
+thresholds [20541, 20719, 21077, 21258]
+feedback runs 183
+errorE 5.599955145228066e-16
+errorP 5.412872830645655e-16
+waveError 7.961613395822891e-24
+portResidual 1.4457848240438094e-26
+finalE 5.599955085322096e-16
+finalP 4.666673719690968e-16
+min battery 0.0008182191932325163 peak speed 0.00950001554637092
+fixed-angle shift +1 -1.4664604523559651e-19
+gauge peak .45 and 2 6.220569164078551e-09 3.3383083092363836e-09
+fixed-angle shift -1 1.2886409029316866e-19
+gauge peak .45 and 2 6.388009114876035e-09 3.675225263411484e-09
+H 8 max fractional step 0.0037770953981980204
+P 40 max fractional step 0.00031153252083952906
+C 10 max fractional step 0.0002243289538412878
+H0+1+1 receiveA 7.57976792442605e-09
+H0+1+1 receiveB 7.580355898539892e-09
+H0+1+1 energy 3.868202270252357e-17
+H0+1-1 receiveA 7.57976792442605e-09
+H0+1-1 receiveB 7.580355898539892e-09
+H0+1-1 energy 3.868202270252357e-17
+H1+1+1 receiveA 9.834955960741354e-09
+H1+1+1 receiveB 9.836320202794013e-09
+H1+1+1 energy 8.085069109629696e-17
+H1+1-1 receiveA 9.834970171596069e-09
+H1+1-1 receiveB 9.836341519076086e-09
+H1+1-1 energy 8.085069109629696e-17
+worst relative prediction 0.09188968387623331
+close successes 7
+close digest overlaps 1
+Z3 close alias factor 1 sat
+replayed C948+1 C948-1
+Z3 close alias factor 2 sat
+replayed C942+1 C942-1
+Z3 close alias factor 4 unsat
+five sigma hbar sufficient (effective frequency <=1) 3.230435541925622e-18
+photon hbar for 1/10 energy bin rms 2.4999999999999998e-23
+finite replay and witness checks passed
+Counts.lean: OK
+README.md: OK
+Receiver.lean: OK
+audit.log: OK
+audit.py: OK
+balance.csv: OK
+certificates.py: OK
+challenge.csv: OK
+close.md: OK
+close.py: OK
+close.sha256: OK
+counts.csv: OK
+counts.log: OK
+environment.txt: OK
+events.csv: OK
+extension.md: OK
+extension.sha256: OK
+extra.csv: OK
+freeze.sha256: OK
+lean.log: OK
+near.csv: OK
+nearRaw.csv: OK
+nearRecords.csv: OK
+next.md: OK
+pairs.csv: OK
+physics.py: OK
+plot.py: OK
+predictions.csv: OK
+protocol.md: OK
+readers.log: OK
+readers.py: OK
+records.csv: OK
+replay.md: OK
+rest.csv: OK
+run.py: OK
+scores.csv: OK
+simulate.sh: OK
+sky.csv: OK
+solver.log: OK
+solver.py: OK
+summary.png: OK
+survey.csv: OK
+sweep.py: OK
+theory.md: OK
+trace.csv: OK
+transfer.log: OK
+transfer.py: OK
+verify.sh: OK

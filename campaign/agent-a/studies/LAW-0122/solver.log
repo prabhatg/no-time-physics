@@ -1,0 +1,43 @@
+pair_floor unsat
+pair_min sat
+witness [('p0', '1/5'), ('p1', '1/10'), ('p10', '0'), ('p11', '0'), ('p12', '1/10'), ('p13', '0'), ('p14', '1/10'), ('p15', '1/5'), ('p2', '0'), ('p3', '1/10'), ('p4', '0'), ('p5', '0'), ('p6', '0'), ('p7', '1/10'), ('p8', '1/10'), ('p9', '0')]
+pair_max sat
+witness [('p0', '3/10'), ('p1', '0'), ('p10', '0'), ('p11', '0'), ('p12', '1/10'), ('p13', '0'), ('p14', '0'), ('p15', '3/10'), ('p2', '0'), ('p3', '1/10'), ('p4', '0'), ('p5', '0'), ('p6', '1/10'), ('p7', '0'), ('p8', '0'), ('p9', '1/10')]
+pair_not_markov sat
+witness [('p0', '3/10'), ('p1', '3/50'), ('p10', '0'), ('p11', '3/50'), ('p12', '1/10'), ('p13', '0'), ('p14', '1/10'), ('p15', '1/5'), ('p2', '0'), ('p3', '1/25'), ('p4', '0'), ('p5', '0'), ('p6', '0'), ('p7', '1/10'), ('p8', '0'), ('p9', '1/25')]
+fairlowerExclusion unsat
+fairlowerWitness sat
+witness [('p0', '0'), ('p1', '1/8'), ('p10', '0'), ('p11', '1/8'), ('p12', '0'), ('p13', '1/8'), ('p14', '1/8'), ('p15', '0'), ('p2', '1/8'), ('p3', '0'), ('p4', '1/8'), ('p5', '0'), ('p6', '0'), ('p7', '1/8'), ('p8', '1/8'), ('p9', '0')]
+fairupperExclusion unsat
+fairupperWitness sat
+witness [('p0', '1/8'), ('p1', '0'), ('p10', '1/8'), ('p11', '0'), ('p12', '1/8'), ('p13', '0'), ('p14', '0'), ('p15', '1/8'), ('p2', '0'), ('p3', '1/8'), ('p4', '0'), ('p5', '1/8'), ('p6', '1/8'), ('p7', '0'), ('p8', '0'), ('p9', '1/8')]
+biasedlowerExclusion unsat
+biasedlowerWitness sat
+witness [('p0', '63/250'), ('p1', '17/250'), ('p10', '0'), ('p11', '1/50'), ('p12', '3/50'), ('p13', '1/50'), ('p14', '17/250'), ('p15', '63/250'), ('p2', '1/50'), ('p3', '3/50'), ('p4', '1/50'), ('p5', '0'), ('p6', '3/250'), ('p7', '17/250'), ('p8', '17/250'), ('p9', '3/250')]
+biasedupperExclusion unsat
+biasedupperWitness sat
+witness [('p0', '34/125'), ('p1', '6/125'), ('p10', '1/50'), ('p11', '0'), ('p12', '2/25'), ('p13', '0'), ('p14', '6/125'), ('p15', '34/125'), ('p2', '0'), ('p3', '2/25'), ('p4', '0'), ('p5', '1/50'), ('p6', '4/125'), ('p7', '6/125'), ('p8', '6/125'), ('p9', '4/125')]
+bond_bound unsat
+independent_bonds unsat
+fair_transition unsat
+eigen_visibility unsat
+uniform_accuracy unsat
+markov_accuracy unsat
+selection unsat
+unbiased_iff unsat
+secret_phase unsat
+log_cost_proxy unsat
+ledger unsat
+common_hazard unsat
+dephase_preserves_rate unsat
+dark_coherence unsat
+leak_mixture unsat
+detuning_bound unsat
+stored_energy unsat
+sharp_stationary unsat
+ring_energy unsat
+ring_cancellation unsat
+counter_rotation unsat
+spin_reversal unsat
+magnetic_ratio unsat
+length_rescaling unsat

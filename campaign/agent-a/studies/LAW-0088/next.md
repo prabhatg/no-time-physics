@@ -1,0 +1,9 @@
+# Next falsifier · What creates the shared phase?
+
+The first and ninth moment tests assume that different materials sample the same latent phase. Remove the shared switch. Can the phase correspondence survive a dynamical guide, finite recoil and separate capture events?
+
+Launch independent W and V probes and a material target on separate links of a finite quantum network. Prepare a localized excitation and keep source, guide, receiver and detector in the state. Compare a continuous Hamiltonian with a local scattering description using the same junction amplitudes, energy spectrum and apparatus resources. Give each reader only emissions, local coincidences, failures and signed ports. Do not set equal arrival times, copy a phase across arms or select just complete trips. A coordinate time used by a solver is an input to record. If one model needs the full spectrum or an extra oscillator, charge it explicitly.
+
+Calibrate on straight single traversals. Before scoring, predict on bent paths, unequal loads, reversed links and a detector with an extra degenerate memory. Freeze complex clock readings, triple correlations, torque or recoil, deposited energy and missed detections. Measure span separately with a mechanical standard. Calibrate a common phase per unit action and compare against species-dependent offsets. Reject a transfer with error above 0.01 or an incomplete energy account after including control work. Require a nonzero response. Seek an exact translation between the two accounts or an observable that fails after matching accessible inputs. An arbitrary path-dependent phase is a rival to confront.
+
+Relativistic extension requires independent frame and light-propagation checks. Gravitational extension requires the source stress and a signed observable from both radiation and matter. Neither follows from a contact phase. Keep the manuscript on hold.

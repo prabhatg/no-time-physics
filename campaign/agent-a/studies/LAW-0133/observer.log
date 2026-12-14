@@ -1,0 +1,15 @@
+permutation verified 1 32
+permutation verified 2 128
+permutation verified 3 512
+permutation verified 4 2048
+permutation verified 5 8192
+best 3-bit policy accuracy 27/32
+swap False P(high after low) 1 skip one 5/8 accuracy 3/4
+swap True P(high after low) 1/8 skip one 1/4 accuracy 3/32
+noise start-report 45619/50000 correct reported 7401/10000 correct/all 337626219/500000000 wrong/all 118563781/500000000 missing/all 4381/50000
+apparent P(high after low) 7401/7550
+forecast vs true label 149/200
+constant held high fraction 0.625000000000
+lattice held high fraction 0.611574074074
+irrational held high fraction 0.606412099566
+6400 spectator interleavings

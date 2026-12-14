@@ -1,0 +1,7 @@
+test,inputs,outputs,effect
+even_auxiliary,3,4,motor and auxiliary excited
+even_auxiliary,4,6,motor and auxiliary excited
+wrong_battery,3,6 1,"unchanged load, stake pays"
+hidden_block,3,0.08687326359912842,remaining dephased occupancy
+hidden_block,4,0.1907359471225393,remaining dephased occupancy
+pair_rival,success counts,0.011186053975820686 0.0 0.6863817740733775 0.0 0.30243217195080174,qualifies below 5/16

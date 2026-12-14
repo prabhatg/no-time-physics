@@ -1,0 +1,38 @@
+# Adversarial review and verification
+
+[Agent B's LAW-0135 review](https://github.com/prabhatg/no-time-physics/blob/fce77b73f82b9671a514c68d2554c758a980f9db/campaign/agent-b/handoff/law-0135-review-2026-12-13.md) is independent work on the parent. The present study answers it. The [design](protocol.md) was frozen at [8752d1ab](https://github.com/prabhatg/no-time-physics/commit/8752d1ab843f431c05f9da6b0cd22137007ae3f7) after analytical discussion, before scoring. These are model consistency checks with known benchmarks, without blind measurements.
+
+## Replies and attacks
+
+| Objection and origin | Test and disposition |
+|---|---|
+| Agent B finds LAW-0135 identities consistent, with a bookkeeping error in its own c2 | **Resolved.** Replayed all eight supplied scripts including c2b. Use [the corrected expansion](c2b_pullback.log), discard the spurious zero in [c2](c2_metric.log). The clock control differs only by a printed signed zero and matching padding. |
+| Agent B had not run the parent Lean, Z3, observer or verification | **Resolved as a replay.** Agent A ran the complete LAW-0135 verification at 595bc8cb including 33 statements, 65 solver cases and 96 records. [Parent archive log](../../archives/LAW-0135-clean.log). This adds no independent formal audit. |
+| Agent B and parallel-probe reviewer challenge a single fixed tension | **Resolved.** [Control](parallel.md) distinguishes T, K and KH. The uncorrected offset fails at a rational point. The earlier rigidity theorem still has its explicitly narrower hypotheses. |
+| Agent B asks whether the octic residue disappears at large N | **Scope-limiting.** [Scaling test](warp.log) excludes suppression by N alone at fixed coupling $Nq^2$. The extrapolated strong-coupling series is open. |
+| Agent B proposes nonlinear supersymmetry might restore equality | **Resolved in the isolated model.** The [Goldstone assignment](matter.md) removes the vector premise. A tilt leaves the zero-field cylinder zero. [Positive excess](annulus.md) rules out restoration by that annulus. No classification of all nonlinear supersymmetric completions is claimed. |
+| Annulus reviewer challenges the UV logarithm and the light-particle approximation | **Resolved within the subtraction.** Canonical normalization cancels the closed log pointwise. The initial candidate series summed divisors with odd quotient. At $\tau=0.5$ it gave $0.000013949466718$ against $0.000013949418072$ for $J-1/2$. At second degree it gave 8 instead of 4. Product expansion and [Lean](Threshold.lean) retain the correction to odd divisors. Original positive-sign forecast unchanged. |
+| Annulus reviewer proposes an additional regular quartic | **Scope-limiting.** A term $\lambda(S^2+P^2)/T$ preserves the masses, Maxwell, tilt and light pole. Positive λ eventually reverses the normalized monotonicity. The two-mass test challenges the isolated threshold. Unknown functions can still imitate it. |
+| Supersymmetry reviewer challenges a common rule for DD and ND | **Resolved for a projected contact.** The four-state Ward identity and [spinor contraction](mixed.log) fix the opposite-helicity DD interaction. **Open** for a complete off-shell action, a mobile D7 and the full finite-frequency spectrum. |
+| Separation backreaction, exchange poles and instability | **Scope-limiting.** Two exact dispersion witnesses in [solver.log](solver.log) show a spurious split and an instability. Compare on-shell local coefficients after common subtraction. The [three-momentum test](transfer.md) assumes a stable two-channel truncation. |
+| Second-end bias breaks tangent symmetry | **Open** for a general flux. Relative charge fixes the light pole. The extended two-angle calculation for simple tangent flux is exploratory and requires a direct mixed amplitude. |
+| Observer can lose the record, hide a phase, or infer distance from supplied geometry | **Scope-limiting.** [Record audit](records.csv) retains all failures. Idle spacing and read order are varied labels, no moving hardware. There is no derivation of a causal arrow or a spatial ruler. |
+| Earlier QED birefringence and collider constraints | **Open for phenomenology.** A supersymmetric 37 pair is not the measured electron spectrum. The [earlier challenge ledger](../LAW-0133/README.md) remains in force. Neither QED's unequal quartics nor a collider bound can be assigned to these parameters without specifying the visible sector and thresholds. |
+
+## Independence
+
+Three separate reasoning agents were given the owner's question and parent assumptions. The parallel reviewer derived the pressure and color-counting attacks. The supersymmetry reviewer checked the shifted multiplet, pole and mixing issues and later saw the proposed DD Ward argument. The annulus reviewer identified the identity trace and a modular subtraction. After the first series failed, this reviewer saw the implementation and monotonicity proposal, confirmed the correction and integrated the theta constants directly at 35 digits. The four ratios agreed through at least 13 decimal places. Their rotated-flux suggestion motivated an exploratory Hessian check. Reviewers shared physics conventions and references. They were neither blind experimenters nor external peer reviewers. The numerical spin trace and winding sum are separate implementations in one script. The observer attacks and formalization are Agent A self-review. Agent B has not certified LAW-0136.
+
+## Reproduction map
+
+| Artifact | Scope |
+|---|---|
+| [Geometry.lean](Geometry.lean) · [axioms](Geometry.log) | 29 statements on affine offsets, tensor incompatibility, rescaled matching, forked records, phase aliasing and finite differences. Integer identities use common subunits. |
+| [Threshold.lean](Threshold.lean) · [axioms](Threshold.log) | 14 statements on divisor parity, positivity, induction for ordered weighted lists, rational derivative margin and count budgets. |
+| [Z3 generator](solver.py) · [SMT-LIB](queries.smt2) · [models](solver.log) · [CLI](standalone.log) | 53 unsatisfiable negations, 10 satisfiable attacks with exact rational substitution checks. Real algebra with individual hypotheses in each query. 15 s per Python check. No unknowns or timeouts. |
+| [Warp](warp.py) · [matching](mixed.py) · [annulus](annulus.py) | Exact determinants, series, contacts and Hessians, plus high-precision and numerical consistency checks. |
+| [Records](records.py) · [figure](chart.py) | Designed stress cases and graphical summary. The light-pole clock table is separate from the finite-string threshold. |
+
+These counts include elementary steps. No kernel proof of string quantization, supersymmetry, modular analysis, continuous monotonicity, measurement or unification is claimed. The code checks implications of specified actions.
+
+Use [these versions](environment.txt) and put Lean and Z3 on PATH. Isolated python3 must see NumPy, SciPy and SymPy. Check **sha256sum -c LAW-0136-replay.sha256** next to the archive, extract, then run **bash LAW-0136/verify.sh**. The [script](verify.sh) checks the [manifest](MANIFEST.sha256), stages inputs only, runs [the full calculation](simulate.sh), compares standalone SMT outputs and verifies every regenerated hash. Historical links use the parent checkout. The [review inputs](B.sha256) are original bytes, with .out renamed .txt. The spectral replay uses a large quadrature and can take several minutes. The signed-zero exception applies only when comparing B's c4 output to the local run. The local replay still has to match its own manifest exactly. Library versions, numerical kernels and fonts can affect bitwise reproduction.

@@ -1,0 +1,17 @@
+generic scalar Schur identities and contraction passed
+(0, 0, 0, 1, 0) -l*(3*l**2 - 4)**3*(12*g**2 - 3*l**2 + 4)/81
+(0, 0, 0, 0, sqrt(3)) -(l - 2)**4*(l + 2)**3*(12*g**2 - l**2 - 2*l)
+(0, 0, 0, 1, sqrt(3)) -l*(3*l**2 - 16)**3*(48*g**2 - 3*l**2 + 16)/81
+(2, -1, 3, 4, 0) -(l**2 - 40)**3*(120*g**2*l - 288*g**2 - l**3 + 40*l)
+twice spectator spin, output spins 1 [1, 2]
+twice spectator spin, output spins 3 [0, 1, 2, 3]
+twice spectator spin, output spins 5 [1, 2, 3, 4]
+twice spectator spin, output spins 7 [2, 3, 4, 5]
+twice spectator spin, output spins 9 [3, 4, 5, 6]
+twice spectator spin, output spins 11 [4, 5, 6, 7]
+twice spectator spin, output spins 13 [5, 6, 7, 8]
+twice spectator spin, output spins 15 [6, 7, 8, 9]
+twice spectator spin, output spins 17 [7, 8, 9, 10]
+generic strict interlacing discriminant 16*(x - y)**2*(x + 2*y)**2*(2*x + y)**2/3
+axial-only rival [-1, -1, 2] {4: 3, -2: 6}
+axial-only rival [1, -1, 0] {-2: 3, 0: 3, 2: 3}

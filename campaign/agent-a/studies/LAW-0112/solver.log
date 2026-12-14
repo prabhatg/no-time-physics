@@ -1,0 +1,31 @@
+1 density determinant
+unsat
+2 matched stock incomplete coherence
+sat
+((m 4.0)
+ (n 1.0)
+ (v 1.0)
+ (x (/ 1.0 2.0)))
+3 matched opposite plate scores with a common policy
+unsat
+4 either sign of CHSH, baseline coefficients rounded outward
+unsat
+5 opposite propagation records
+sat
+((a 9.0)
+ (b (/ 49.0 5.0)))
+6 no shared hold within .34 for the two swapped times
+unsat
+7 matched integrated sink rates
+unsat
+8 assigned plus on misses
+unsat
+9 common phase neutral
+unsat
+10 unrestricted sign correction can recover both
+sat
+((C (/ 81.0 100.0))
+ (a (/ 153.0 100.0))
+ (b (- (/ 153.0 100.0)))
+ (x (/ 117.0 50.0))
+ (y (/ 117.0 50.0)))

@@ -1,0 +1,7 @@
+# Next proposed comparison · charged propagation with backreaction
+
+Keep the bicubic action and the two labeled charges. Test a self-consistent null gauge wave with $F^I_{ui}=a^I_i(u)$ and $R_{uu}=G_{IJ}a^I_i a^J_i/2$ at leading order in the conventions of this study. The rank-two tidal part and this trace must be kept separate. Derive the corrected background and transport, retaining terms discarded at zero field. Account for all constraints, the KK vector, both Wilson lines, the neutral sector, finite wavelength, and every independent four-derivative operator that can now contribute.
+
+Use zero-flux signed mass and power ratios as controls. At fixed stress profile reverse the gauge pulse, then change its direction in charge space from graviphoton to a primitive tangent. Compare the odd conversion amplitude with the even focusing and charged response. A theory that fits only the zero-flux spectrum cannot set the answer by rotating the scalar labels. If extra unknown coefficients enter, count them and identify the minimum scattering data needed before claiming a prediction.
+
+Require a hierarchy controlling KK corrections, mode preparation, absorption, focusing and probe backreaction. Treat the wrapped probes as external heavy states until their readout dynamics is solved. A verified independent current would advance unification more than an additional weak-probe loop. Time, observer equipment and the manuscript stay secondary or on hold.

@@ -1,0 +1,10 @@
+# LAW-0137 proposal · Can gravity and charged thresholds select one operational geometry?
+
+The hardest remaining ambiguity is the use of an isolated two-boundary amplitude and a rigid support. A compact, charge-balanced model might change the finite terms or stabilize the separation in a way that defeats the signal. A new fitted term for each measurement would explain too little.
+
+1. Construct a supersymmetric D3 probe in an explicit charge-balanced D7 and orientifold configuration. Include images, Möbius contributions, the axion–dilaton and the modulus kinetic metric. Check global consistency and avoid counting both sides of the same open/closed diagram.
+2. Calibrate one mass map, Maxwell logarithm, warp profile and mixed ND vertex. Freeze a displacement in the DD plane. Predict the second derivative of the photon amplitude, both projected scalar amplitudes and graviton response after one common pole subtraction. Seek a symmetry or sign constraint on the full residual. If one charged threshold becomes light while all others remain gapped, test whether its singular coefficient survives. Distinct light states or projection of the mode can evade this test.
+3. Derive the energy and force on the supports, the kinetic and gradient matrices including both DD modes, the bias source, wall recoil and readout work. Test hyperbolicity and stability at finite wavelength. Fit neither photon phase. Predict both at a second field and separation with a bound on omitted terms.
+4. Require the same mass map to predict a separately observed spacing ratio. Build a local phase latch and autonomous comparison with no external stop. Charge the initial correlation and test adversarial memory loss. Separate a dynamical Lorentzian branch from a supplied one.
+
+A cancellation in the full analytic, projected amplitude despite a single isolated light hyper and measured tilt is the strongest challenge. A successful extension would still need a visible spectrum, quantum gravity, dynamic clocks and empirical discrimination. No allocation or scheduled run is made here.

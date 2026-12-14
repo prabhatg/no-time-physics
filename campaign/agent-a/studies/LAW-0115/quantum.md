@@ -1,0 +1,68 @@
+# Quantum information, optical collection and local records
+
+[Report](README.md) · [Stress dynamics](theory.md) · [Proofs and replay](replay.md)
+
+## What radiation can reveal
+
+For linear vacuum modes driven into coherent states by two histories, the overlap magnitude is $\exp(-\sum|\Delta\alpha|^2/2)$. For a steady narrow line at angular frequency $\omega$ the negative log visibility rate is $P_{\rm difference}/(2\hbar\omega)$. This uses difference sources, here the launched mode versus a quiet reference. The phase of the drive and the actuator state must be controlled. A finite release has a spectrum, so this formula applies to the steady comparison only. Vacuum quantization is an assumption. A Gaussian random phase with variance equal to the squared displacement distance reproduces the magnitude. See [Danielson, Satishchandran and Wald](https://arxiv.org/abs/2112.10798) for related physical issues.
+
+At the original model action scale $\hbar=10^{-4}$ a .4 shear cycle gives about $8.42\times10^{-18}$ mean emitted quanta. Even the original elastic stock is far below one quantum at that scale. A classical source cannot be justified from these numbers. We therefore also scale every source length, time and mass by $10^{10}$ at fixed compactness, strain and speeds. Action scales as the square of that factor and dimensionless $\hbar$ becomes $10^{-24}$. The corresponding steady radiation per cycle is 841.81 quanta. The ratio between two matched exposures cancels this scale. There is no claim of a feasible emitter. The recording circuit below uses the earlier clock units and is a separate test.
+
+## A conditional test stronger than a single visibility
+
+Consider an ideal bosonic mode. Two initially independent qubits in equal superposition control in order
+
+$$
+D(\alpha Z_1),\ D(i\alpha Z_2),\ D(-\alpha Z_1),\ D(-i\alpha Z_2).
+$$
+
+Take $\alpha$ real and $u=\alpha^2$. Between successive visits an intensity fraction $\eta=r^2$ survives a passive splitter. All other outputs are retained when computing the global overlap and then traced out. Each input oscillator has mean thermal occupation $n$. This is a controlled displacement gate of the kind studied in [lossy qubit–bus interactions](https://arxiv.org/abs/0804.3240). It requires noncommuting quadratures and coherent access to a mode three times after its initial preparation. Gravitational mirrors or an efficient conversion mechanism are not part of the model.
+
+For signs $x,y=\pm1$ the first kick leaves amplitude $\alpha x$. Just before the second, third and fourth kicks the surviving amplitudes are $\alpha r x$, $\alpha(r^2 x+i r y)$ and $\alpha[(r^3-r)x+i r^2 y]$. The displacement product law adds the imaginary part of each kick times the conjugate incoming amplitude. The net phase is $\phi xy$, where $\phi=u(3r-r^3)$. The vector of all final and lost amplitudes has form $xU+iyV$, with real U,V. Summing the squares at the three splitters and the final port gives
+
+$$
+\|U\|^2=\|V\|^2=2u(1-\eta),\qquad U\cdot V=u(r-r^3).
+$$
+
+Write $Y_i$ for this vector on branch i. The two-qubit density matrix is
+
+$$
+4\rho_{ij}=\exp[i\phi(x_i y_i-x_j y_j)+i\,\mathrm{Im}(Y_i\cdot Y_j^*)-(n+1/2)\|Y_i-Y_j\|^2].
+$$
+
+Let $t=\exp[-4u(1-\eta)(2n+1)]$. Single flips have magnitude $t/4$ and double flips $t^2/4$. Partial transpose on the second sign and decomposition into states even and odd under simultaneous flips give the four eigenvalues
+
+$$
+\frac{1+t^2\pm 2t\cos(2\phi)}4,\qquad
+\frac{1-t^2\pm 2t\sin(2\phi)}4 .
+$$
+
+In the even block the two single-flip terms add and in the odd block they subtract. Their relative phase is $4\phi$, eliminating $U\cdot V$ from the magnitudes. The even pair is nonnegative. A negative eigenvalue certifies entanglement. For two qubits positivity under partial transpose also suffices for separability [Horodecki et al.](https://arxiv.org/abs/quant-ph/9605038).
+
+The criterion is therefore
+
+$$
+|\sin(2u(3r-r^3))|>\sinh(4u(1-\eta)(2n+1)).
+$$
+
+**Existence at any selectable strength.** Since $|\sin z|\le z$ and $\sinh z\ge z$ for nonnegative z, the slope at zero on the left must strictly exceed that on the right. Conversely strict slope advantage gives a sufficiently small positive u. Squaring the nonnegative slopes yields
+
+$$
+\boxed{\eta(3-\eta)^2>4(1-\eta)^2(2n+1)^2}.
+$$
+
+The left increases up to unity transmission and the right decreases. In loss coordinate $v=1-\eta$ the left is $4-v^2(3+v)$. The exact rational brackets and monotonicity reductions are checked separately in Lean and Z3. At the threshold the strict inequality fails. Infinitesimal entanglement near it need not be detectable. In the numerical sign test an eigenvalue must fall below $-10^{-6}$.
+
+At $u=\pi/8$ and no loss the mode returns exactly, leaving a phase $\pi xy/4$ and minimum partial-transpose eigenvalue −.5. One contact each gives no negative eigenvalue here. A Gaussian rival drops both phase terms in the density matrix. The remaining kernel can be generated by correlated local random phases, a mixture of product operations. It matches single-sign fringe magnitudes before the loop but cannot entangle. A direct interaction or initially shared quantum resource could imitate the gate. Neither a simulated negative eigenvalue nor a single radiation record establishes quantum gravity.
+
+## How much of an emitted mode is accessible?
+
+Normalize the far intensity of the actual rod pattern by its sky integral. Orthogonal projection onto an angular cap has squared mode norm equal to the integrated fraction there. A passive receiver confined to the cap cannot extract more of the matched mode. Grant perfect conversion and the same outgoing profile at every step. The cap fraction then bounds $\eta$ for this geometry. At .4 in the tensor-only shear model a 15-degree cone around z contains 4.1324% and a 45-degree cone 27.3803%. Both fail even with adjustable strength. The ideal vacuum threshold occurs at half-angle 45.7827 degrees around z and 71.8803 around x. At $\pi/8$ they increase to 74.0745 and 86.1745 degrees. For any of these inversion-symmetric sources one full hemisphere gets exactly half. At $n=.5$ even that is insufficient. This restriction concerns propagating modes under a repeated identical transfer. It says nothing about static exchange, a cavity, another coupling sequence or general quantum mediation.
+
+## Local memory and its costs
+
+Leave the LAW-0114 128-step clock in its original binomial energy distribution. Give it a separate 256-cell cyclic rail, one excitation, advancing one cell per .5 local units after a recorded local arrival. Crossing cell 4 writes a degenerate sign bit by controlled XOR. A second identical operation at cell 192 reverses it. The adverse control uses cell 8. The two operations have identity product, so the dressed shift is unitarily equivalent to a bare cycle. Choosing the positive logarithm branch bounds its spectral width by $2\pi\hbar(255/256)/.5$. Adding the .0001 tag and the former half spans leaves margins .001592 and .002188 under .006. This charges the spectral cost of the model. Its one-step routing is local, but the logarithm is generally nonlocal. No continuous autonomous hardware, trigger fabrication or complete support stress is derived.
+
+The launch probabilities, arrival differences, clock factors and missing replies are inherited from the material ensemble. The earlier local trigger defines the evaluator's origin, with no correction to the later start. Once written, a tag prepared with a thermal error $e=1/(1+\exp g)$ is correct with probability $1-e$ for dimensionless gap g. Both signs correct requires two successful preparations. Quenching to degeneracy extracts mean work $e g k_BT$ from an equilibrated bit. A reversible return from an unbiased degenerate record to the thermal preparation costs $k_BT[\ln 2-\ln(1+\exp(-g))]$ before that quench. The net ideal reset cost per active bit is $k_BT[\ln 2-H(e)]$, with binary entropy in nats. The table gives the optional local erasure cost weighted by activations. Unwriting by reversal can avoid that cost if no retained copy survives. Actual reset heat, preparation of the pure rail and launch flags are not simulated.
+
+A copy controlled on B energy labels k with Gram matrix $G_{ij}$ multiplies its density entries by that matrix. Since $G_{ii}=1$, the Ramsey expectation $\sum_k p_k e^{i\theta m_k}$ remains unchanged. The ideal endpoint focus becomes $p^t G p$. For a perfect label copy it drops to .049819, and for parity to .5. An independent sign leaves focus unchanged. If the environment instead distinguishes the branches of the probe, its overlap multiplies the fringe directly. A .99 overlap costs about .009997, far beyond the allowed .000034652. A pre-existing degenerate sign is an essential assumption. This circuit does not measure the clock's noncommuting time observable for free.

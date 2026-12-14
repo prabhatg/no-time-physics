@@ -1,0 +1,96 @@
+Inference.lean: OK
+README.md: OK
+checks.csv: OK
+clock.csv: OK
+completion.md: OK
+controls.csv: OK
+derivation.md: OK
+direction.svg: OK
+elastic.csv: OK
+escape.csv: OK
+extension.md: OK
+extension.sha256: OK
+formal.py: OK
+freeze.sha256: OK
+gravity.csv: OK
+harmonic.csv: OK
+intervention.md: OK
+means.csv: OK
+model.md: OK
+next.md: OK
+pilot.csv: OK
+protocol.md: OK
+replay.js: OK
+review.md: OK
+ring.csv: OK
+rivals.csv: OK
+rotation.csv: OK
+sites.csv: OK
+support.csv: OK
+verify.sh: OK
+model.md: OK
+protocol.md: OK
+extension.md: OK
+checks.csv OK
+clock.csv OK
+controls.csv OK
+elastic.csv OK
+escape.csv OK
+gravity.csv OK
+harmonic.csv OK
+means.csv OK
+pilot.csv OK
+ring.csv OK
+rivals.csv OK
+rotation.csv OK
+sites.csv OK
+support.csv OK
+'Inference.intertwine' does not depend on any axioms
+'Inference.sameReadout' does not depend on any axioms
+'Inference.eliminate' depends on axioms: [propext, Quot.sound]
+'Inference.recoverFirst' depends on axioms: [propext, Quot.sound]
+'Inference.twoAxes' depends on axioms: [propext, Quot.sound]
+'Inference.kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inference.shell' depends on axioms: [propext, Quot.sound]
+'Inference.signed' depends on axioms: [propext, Quot.sound]
+'Inference.center' does not depend on any axioms
+'Inference.fit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inference.moment' depends on axioms: [propext, Quot.sound]
+'Inference.pulse' depends on axioms: [propext, Quot.sound]
+'Inference.loss' depends on axioms: [propext, Quot.sound]
+'Inference.errorBudget' depends on axioms: [propext, Quot.sound]
+'Inference.calorimeter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pulse.recover' depends on axioms: [propext, Quot.sound]
+'Pulse.fourCenters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pulse.noSplit' depends on axioms: [propext, Quot.sound]
+'Pulse.hiddenReadout' depends on axioms: [propext, Classical.choice, Quot.sound]
+two_axes unsat
+singular_kernel unsat
+orthogonal_fourth_harmonic_null sat
+witness [('a', '1'), ('b', '0'), ('c', '-1'), ('d', '0'), ('u', '0'), ('w', '-1/2'), ('x', '0'), ('y', '1/2')]
+shell_even unsat
+paired_direction unsat
+two_center_fit unsat
+linked_sign unsat
+third_moment unsat
+conditional_transfer unsat
+matched_sign_rival sat
+witness [('R', '3/2'), ('a', '2/5'), ('b', '3/10'), ('x', '1/400'), ('y', '289/400')]
+four_centers unsat
+three_site_impostor sat
+witness [('a', '9'), ('b', '-3'), ('c', '-9'), ('d', '-6')]
+flux unsat
+inversion unsat
+spectral_loss unsat
+pulse_difference unsat
+finite_prior_bound unsat
+pulse_unpolarized unsat
+two_body unsat
+absorption unsat
+detector_more_massive unsat
+retarded_sign unsat
+transverse unsat
+conserved_energy unsat
+conserved_momentum unsat
+tidal_ambiguity sat
+witness [('a', '1'), ('j', '0'), ('l', '1'), ('t', '1')]

@@ -1,0 +1,326 @@
+AgentB.sha256: OK
+Matching.lean: OK
+Matching.log: OK
+Modes.lean: OK
+Modes.log: OK
+README.md: OK
+chart.py: OK
+color.log: OK
+color.py: OK
+comparison.png: OK
+e1_kernels.diff: OK
+e1_kernels.log: OK
+e1_kernels.out: OK
+e1_kernels.py: OK
+e2_threshold.diff: OK
+e2_threshold.log: OK
+e2_threshold.out: OK
+e2_threshold.py: OK
+e3_rules.diff: OK
+e3_rules.log: OK
+e3_rules.out: OK
+e3_rules.py: OK
+environment.txt: OK
+expected.log: OK
+f1_phase_memory_moduli.diff: OK
+f1_phase_memory_moduli.log: OK
+f1_phase_memory_moduli.out: OK
+f1_phase_memory_moduli.py: OK
+freeze.sha256: OK
+g1_recoil.diff: OK
+g1_recoil.log: OK
+g1_recoil.out: OK
+g1_recoil.py: OK
+h1_transfer.diff: OK
+h1_transfer.log: OK
+h1_transfer.out: OK
+h1_transfer.py: OK
+heat.log: OK
+heat.py: OK
+masters.log: OK
+masters.py: OK
+modes.csv: OK
+modes.log: OK
+modes.py: OK
+next.md: OK
+profile.log: OK
+profile.py: OK
+protocol.md: OK
+queries.smt2: OK
+review.md: OK
+simulate.sh: OK
+solver.log: OK
+solver.py: OK
+standalone.log: OK
+strings.md: OK
+tensor.log: OK
+tensor.py: OK
+two-loop.md: OK
+verify.sh: OK
+protocol.md: OK
+e1_kernels.py: OK
+e2_threshold.py: OK
+e3_rules.py: OK
+f1_phase_memory_moduli.py: OK
+g1_recoil.py: OK
+h1_transfer.py: OK
+e1_kernels.out: OK
+e2_threshold.out: OK
+e3_rules.out: OK
+f1_phase_memory_moduli.out: OK
+g1_recoil.out: OK
+h1_transfer.out: OK
+MATCH
+MATCH
+MATCH
+--- f1_phase_memory_moduli.out
++++ f1_phase_memory_moduli.log
+@@ -1,12 +1,12 @@
+ 1) two-mode slabs, |g|=.8, K=.64
+-  ++--  P(photon->tensor)=0.236715  unitarity err 2.3e-16  arg Z=1.920000  (a-2b)K=1.920000  width cos(.8)=0.696707
++  ++--  P(photon->tensor)=0.236715  unitarity err 4.4e-16  arg Z=1.920000  (a-2b)K=1.920000  width cos(.8)=0.696707
+   +-+-  P(photon->tensor)=0.043970  unitarity err 2.2e-16  arg Z=1.920000  (a-2b)K=1.920000  width cos(.8)=0.696707
+   +--+  P(photon->tensor)=0.043563  unitarity err 3.3e-16  arg Z=1.920000  (a-2b)K=1.920000  width cos(.8)=0.696707
+-  ++++  P(photon->tensor)=0.190640  unitarity err 5.6e-16  arg Z=1.920000  (a-2b)K=1.920000  width cos(.8)=0.696707
++  ++++  P(photon->tensor)=0.190640  unitarity err 3.3e-16  arg Z=1.920000  (a-2b)K=1.920000  width cos(.8)=0.696707
+ 2) phase (a-2b)K = 2*I*omega*(A - 2*B)   -> M and L drop out; gravity only calibrates the pump fluence
+ 3) lens transfers [[1/2, 5/2], [-3/10, 1/2]] [[1/2, 5/2], [-3/10, 1/2]]  equal: True  K: 7/20 217/600  K*= 71/200
+ 4) axiodilaton channel (r=d=0), ++-- at .8
+    lambda 1.0  phase error -0.05849  high 0.75652 low 0.12887 missing 0.11461  |detU3-[(1+l^2)detV-l^2 V11]| 1.2e-16  |V11|^2+(1+l^2)|V21|^2 = 1.000000000000  arg detU3-aK 6.3e+00
+-   lambda 3.0  phase error -1.18256  high 0.22663 low 0.36235 missing 0.41103  |detU3-[(1+l^2)detV-l^2 V11]| 1.6e-15  |V11|^2+(1+l^2)|V21|^2 = 1.000000000000  arg detU3-aK 6.3e+00
++   lambda 3.0  phase error -1.18256  high 0.22663 low 0.36235 missing 0.41103  |detU3-[(1+l^2)detV-l^2 V11]| 1.5e-15  |V11|^2+(1+l^2)|V21|^2 = 1.000000000000  arg detU3-aK 6.3e+00
+ 5) expected accuracy 0.86704, best constant 0.51017, matched+flipped mix 0.50000
+    worst at fixtures: |g|=.3 0.84986, |g|=.8 0.87065; sin-lobe floor (1+sin .55)/2 = 0.76134
+MATCH
+MATCH
+N, stack/probe long tests with nonzero bracket, distinct tests, flavor weight, Jacobi checks 1 8 8 0 16 25
+N, stack/probe long tests with nonzero bracket, distinct tests, flavor weight, Jacobi checks 2 16 16 64 32 81
+N, stack/probe long tests with nonzero bracket, distinct tests, flavor weight, Jacobi checks 3 24 24 192 48 169
+N, stack/probe long tests with nonzero bracket, distinct tests, flavor weight, Jacobi checks 4 32 32 384 64 289
+N, stack/probe long tests with nonzero bracket, distinct tests, flavor weight, Jacobi checks 8 64 64 1792 128 1089
+parent [1, 1, -2] absolute errors 2.74e-08 4.27e-10 6.68e-12
+twist [1, 1, -2] absolute errors 5.40e-08 8.43e-10 1.32e-11
+twist [1, -1, 0] absolute errors 1.78e-08 2.78e-10 4.35e-12
+37 [1, 0, -1] absolute errors 1.15e-09 1.80e-11 2.70e-13
+4 (0, 0, 0) 2.36859709421 2.36859709421
+4 (3, 0, 0) 0.764253922096 0.764253922096
+4 (0, 0, 3) 0.0243710010022 0.0243710010022
+4 (2, 1, 1) 0.0203903825657 0.0203903825657
+4 (1, 1, 1) 0.0184301643794 0.0184301643794
+0 (0, 0, 0) 8.91265597148 8.91265597148
+0 (3, 0, 0) 6.90852941176 6.90852941176
+SQED 0 0
+SQED 1 0
+SQED 2 eps**2*(eps + 1)/(eps - 1)
+0 True 0 0 0
+0 True 0 1 0
+0 True 1 0 0
+0 True 1 1 0
+0 True 2 0 0
+0 True 2 1 0
+4 True 0 0 0
+4 True 0 1 0
+4 True 1 0 0
+4 True 1 1 0
+4 True 2 0 0
+4 True 2 1 0
+0 False 0 0 0
+0 False 0 1 0
+0 False 1 0 0
+0 False 1 1 0
+4 False 0 0 0
+4 False 0 1 0
+4 False 1 0 0
+4 False 1 1 0
+1 False 0 0 0
+1 False 0 1 0
+1 False 1 0 0
+1 False 1 1 0
+0 False 2 0 24*eps**2*(eps + 1)/(eps - 1)
+0 False 2 1 -16*eps*(eps + 1)*(3*eps**2 + 5*eps + 1)/(eps - 1)
+0 False 2 2 8*eps*(eps + 1)*(eps + 2)*(2*eps + 3)*(3*eps + 1)/(eps - 1)
+0 False 2 3 -16*eps*(eps + 1)*(eps + 2)*(2*eps + 3)*(eps**2 + 3*eps + 1)/(eps - 1)
+0 False 2 4 4*eps*(eps + 1)*(eps + 2)*(2*eps + 3)*(2*eps + 5)*(3*eps**2 + 11*eps + 4)/(3*(eps - 1))
+4 False 2 0 8*eps**2*(4*L - 1)*(eps + 1)/(eps - 1)
+4 False 2 1 -16*eps*(eps + 1)*(4*L*eps**3 + 15*L*eps**2 + 15*L*eps + 2*L - 2*eps**3 - 5*eps**2 - 3*eps + 1)/((eps - 1)*(2*eps + 3))
+4 False 2 2 8*eps*(eps + 1)*(eps + 2)*(4*L*eps**3 + 24*L*eps**2 + 40*L*eps + 12*L - 4*eps**3 - 12*eps**2 - 7*eps + 3)/((eps - 1)*(2*eps + 5))
+4 False 2 3 -8*eps*(eps + 1)*(eps + 2)*(4*L*eps**4 + 45*L*eps**3 + 176*L*eps**2 + 267*L*eps + 108*L - 8*eps**4 - 48*eps**3 - 82*eps**2 - 30*eps + 18)/(3*(eps - 1)*(2*eps + 7))
+4 False 2 4 4*eps*(eps + 1)*(eps + 2)*(2*L*eps**5 + 35*L*eps**4 + 234*L*eps**3 + 733*L*eps**2 + 1036*L*eps + 480*L - 8*eps**5 - 76*eps**4 - 242*eps**3 - 293*eps**2 - 71*eps + 60)/(3*(eps - 1)*(2*eps + 9))
+1 False 2 0 -6*eps**2*(eps + 1)/(eps - 1)
+1 False 2 1 2*eps*(eps + 1)*(eps + 2)*(3*eps + 1)/(eps - 1)
+1 False 2 2 -eps*(eps + 1)*(eps + 2)*(eps + 3)*(3*eps + 2)/(eps - 1)
+1 False 2 3 eps*(eps + 1)**2*(eps + 2)*(eps + 3)*(eps + 4)/(eps - 1)
+1 False 2 4 -eps*(eps + 1)*(eps + 2)*(eps + 3)*(eps + 4)*(eps + 5)*(3*eps + 4)/(12*(eps - 1))
+packet 0 32*eps**2*(L - 1)*(eps + 1)/(eps - 1)
+finite 0 0
+packet 1 -16*eps*(eps + 1)*(eps + 2)*(4*L*eps**2 + 7*L*eps + L - 2*eps**2 - 5*eps - 1)/((eps - 1)*(2*eps + 3))
+finite 1 64/3 - 64*log(2)/3
+simple poles [16, 16, -4]
+USp 4 vertex, legs, total slope / g² -0.6632680718860 -4.494751537452 -5.158019609338
+USp 6 vertex, legs, total slope / g² -0.9949021078290 -6.742127306178 -7.737029414007
+packet 2 8*eps*(eps + 1)*(eps + 2)*(eps + 3)*(4*L*eps**2 + 12*L*eps + 4*L + 2*eps**2 - 3*eps - 4)/((eps - 1)*(2*eps + 5))
+finite 2 -432/5 + 384*log(2)/5
+packet 3 -8*eps*(eps + 1)*(eps + 2)*(eps + 3)*(eps + 4)*(4*L*eps**2 + 17*L*eps + 9*L + 10*eps**2 + 5*eps - 9)/(3*(eps - 1)*(2*eps + 7))
+finite 3 1408/7 - 1152*log(2)/7
+packet 4 2*eps*(eps + 1)*(eps + 2)*(eps + 4)*(eps + 5)*(4*L*eps**3 + 34*L*eps**2 + 82*L*eps + 48*L + 26*eps**3 + 91*eps**2 + 43*eps - 48)/(3*(eps - 1)*(2*eps + 9))
+finite 4 -10000/27 + 2560*log(2)/9
+0 4*T*(2*eps + n)*(2*eps + n + 1)*(3*eps**2 + 2*eps*n + 3*eps + n)/((eps - 1)*(2*eps + 1))
+4 4*(32*L*P*eps**5 + 104*L*P*eps**4*n + 64*L*P*eps**4 + 120*L*P*eps**3*n**2 + 156*L*P*eps**3*n + 40*L*P*eps**3 + 56*L*P*eps**2*n**3 + 124*L*P*eps**2*n**2 + 68*L*P*eps**2*n + 8*L*P*eps**2 + 8*L*P*eps*n**4 + 36*L*P*eps*n**3 + 32*L*P*eps*n**2 + 8*L*P*eps*n + 4*L*P*n**4 + 4*L*P*n**3 - 8*T*eps**5 - 16*T*eps**4*n - 16*T*eps**4 - 10*T*eps**3*n**2 - 26*T*eps**3*n - 10*T*eps**3 - 2*T*eps**2*n**3 - 13*T*eps**2*n**2 - 7*T*eps**2*n - 2*T*eps**2 - 2*T*eps*n**3 + T*eps*n**2 + T*eps*n + T*n**3 + T*n**2)/((eps - 1)*(2*eps + 1)*(2*eps + 2*n + 1))
+1 -2*P*(eps + n)*(3*eps + n)*(eps + n + 1)/(eps - 1)
+all n, stripped times (-1)^n n! 8*(eps + n)*(eps + n + 1)*(8*L*P*eps**2 + 10*L*P*eps*n + 4*L*P*eps + 2*L*P*n**2 - 12*P*eps**2 - 16*P*eps*n - 6*P*eps - 4*P*n**2 - 2*P*n + 4*T*eps**2 + 4*T*eps*n + 2*T*eps + T*n**2 + T*n)/((eps - 1)*(2*eps + 2*n + 1))
+finite times (-1)^n 16*(n + 1)*(-H*n**2 - H*n + 2*l*n**2 - n - 1)/(2*n + 1)
+u*, packet, A2/N, mean/N 0.1547005383793 0.4631775935633 -0.249283296878 -0.1458852146064
+N, G2, shift/g² 1 -1.5860347181058 0.07630813095354
+N, G2, shift/g² 2 -2.5036937255977 0.16061202738247
+N, gs, zero, check, scaling 1 0.01 0.061396325984 0.061396325984 0.060939439929
+N, gs, zero, check, scaling 1 0.001 0.019286020419 0.019286020419 0.019270742951
+N, gs, zero, check, scaling 2 0.01 0.077315835164 0.077315835164 0.076391630737
+N, gs, zero, check, scaling 2 0.001 0.024188343166 0.024188343166 0.024157154730
+N, gs, zero, check, scaling 4 0.01 0.102513891338 0.102513891338 0.100398272209
+N, gs, zero, check, scaling 4 0.001 0.031820942014 0.031820942014 0.031748721332
+N, gs, zero, check, scaling 16 0.01 0.202212032427 0.202212032427 0.188532766269
+N, gs, zero, check, scaling 16 0.001 0.060095007508 0.060095007508 0.059619295498
+slope unsat
+negative unsat
+residual ignores sign unsat
+singular correction unsat
+same protected value sat
+a=14 b=12 s=-24
+IR remnant sat
+b=25/2 s=-32 x=7
+different metric sat
+/0=[(1, 2) -> 1/2, else -> 0] a=14 b=12 n=1 x=2
+recoil unsat
+local unsat
+relative unsat
+rank1 unsat
+Ricci unsat
+Jordan unsat
+long weight unsat
+twist unsat
+packet count unsat
+pole unsat
+hard origin unsat
+kinetic conversion unsat
+hard sign unsat
+total sign unsat
+color separation unsat
+extract unsat
+color ratio unsat
+rank extrapolation sat
+k=-1 p=0 u=9/16 w=1/2 x=-2 y=-3
+master unsat
+harmonic factor unsat
+first term unsat
+weighted mean unsat
+shifted determinant unsat
+zero identity unsat
+root sign unsat
+avoided crossing unsat
+upper branch unsat
+stable evaluation unsat
+loop only unsat
+loop negative unsat
+threshold positive unsat
+elasticity unsat
+threshold slope unsat
+asymptotic unsat
+projector fails sat
+a=6 d=9/2 n=1
+disk reversal sat
+a=5 d=14 n=2
+finite perturbation sat
+a=6 d=14/3 j=1/1024
+Counter({'unsat': 37, 'sat': 7})
+'Matching.reduction' depends on axioms: [propext, Quot.sound]
+'Matching.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Matching.irregular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Matching.localGap' depends on axioms: [propext, Quot.sound]
+'Matching.jordan' depends on axioms: [propext, Quot.sound]
+'Matching.pole' depends on axioms: [propext, Quot.sound]
+'Matching.originZero' does not depend on any axioms
+'Matching.spinWeight' does not depend on any axioms
+'Matching.parentSplit' depends on axioms: [propext, Quot.sound]
+'Matching.kinetic' depends on axioms: [propext, Quot.sound]
+'Matching.widens' depends on axioms: [propext, Quot.sound]
+'Matching.ranks' depends on axioms: [propext, Quot.sound]
+'Matching.extraction' depends on axioms: [propext, Quot.sound]
+'Matching.allPackets' depends on axioms: [propext]
+'Matching.recoilScale' depends on axioms: [propext]
+'Matching.packetRank' depends on axioms: [propext, Quot.sound]
+'Matching.masterUnique' depends on axioms: [propext]
+'Matching.nonresonant' depends on axioms: [propext, Quot.sound]
+'Matching.rises' depends on axioms: [propext, Quot.sound]
+'Modes.free' depends on axioms: [propext]
+'Modes.lifted' depends on axioms: [propext]
+'Modes.column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Modes.relative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Modes.spectrum' depends on axioms: [propext, Quot.sound]
+'Modes.signTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Modes.shifted' depends on axioms: [propext, Quot.sound]
+'Modes.threshold' depends on axioms: [propext, Quot.sound]
+'Modes.discriminant' depends on axioms: [propext, Quot.sound]
+'Modes.elastic' depends on axioms: [propext, Quot.sound]
+'Modes.rate' depends on axioms: [propext, Quot.sound]
+'Modes.scale' depends on axioms: [propext, Quot.sound]
+'Modes.noTuning' depends on axioms: [propext, Quot.sound]
+'Modes.thresholdOne' does not depend on any axioms
+AgentB.sha256: OK
+Matching.lean: OK
+Matching.log: OK
+Modes.lean: OK
+Modes.log: OK
+README.md: OK
+chart.py: OK
+color.log: OK
+color.py: OK
+comparison.png: OK
+e1_kernels.diff: OK
+e1_kernels.log: OK
+e1_kernels.out: OK
+e1_kernels.py: OK
+e2_threshold.diff: OK
+e2_threshold.log: OK
+e2_threshold.out: OK
+e2_threshold.py: OK
+e3_rules.diff: OK
+e3_rules.log: OK
+e3_rules.out: OK
+e3_rules.py: OK
+environment.txt: OK
+expected.log: OK
+f1_phase_memory_moduli.diff: OK
+f1_phase_memory_moduli.log: OK
+f1_phase_memory_moduli.out: OK
+f1_phase_memory_moduli.py: OK
+freeze.sha256: OK
+g1_recoil.diff: OK
+g1_recoil.log: OK
+g1_recoil.out: OK
+g1_recoil.py: OK
+h1_transfer.diff: OK
+h1_transfer.log: OK
+h1_transfer.out: OK
+h1_transfer.py: OK
+heat.log: OK
+heat.py: OK
+masters.log: OK
+masters.py: OK
+modes.csv: OK
+modes.log: OK
+modes.py: OK
+next.md: OK
+profile.log: OK
+profile.py: OK
+protocol.md: OK
+queries.smt2: OK
+review.md: OK
+simulate.sh: OK
+solver.log: OK
+solver.py: OK
+standalone.log: OK
+strings.md: OK
+tensor.log: OK
+tensor.py: OK
+two-loop.md: OK
+verify.sh: OK

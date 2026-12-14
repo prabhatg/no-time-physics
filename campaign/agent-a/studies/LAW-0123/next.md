@@ -1,0 +1,7 @@
+# LAW-0124 proposal · Can a prediction survive a finite return?
+
+The hardest open question is whether an internal reader can **use** a forecast before an echo undoes it, without a prepared escape to infinity or an external stop. Keep the common energy, phase and recoil interaction. Replace the three half-lines with finite reflectors and a charged reader whose outgoing sign controls a separate local action. Ask for a guaranteed useful action after a specified sequence of local exchanges, allowing erasure later. A current sum or a snapshot at a chosen time cannot certify that action.
+
+First test the fourth-contact rival. Prepare conditional spectator eigenstates d=±1 and known even parity. At the last contact compare a finite bypass reference on two conjugate axes, retaining its energy and recoil. With the existing ideal visibility and phase zero the baseline predicts agreement (1+V)/2 for either d. The extra phase predicts (1−V)/2 for d=−1. A rival controlling both signal and reference could survive. Transport an independently calibrated second reference and include its backaction.
+
+Derive the finite-reader dynamics and freeze the event criterion before evaluation. Challenge two overlapping excitations, a reverse launch and phase-matched returns. Require a complete support and battery ledger, separate geometric metrology, an independent-clock comparison where possible and a failure case with matched short data. No T/G allocation or manuscript change.

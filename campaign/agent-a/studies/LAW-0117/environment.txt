@@ -1,0 +1,2 @@
+Python 3.12.16 on Linux x86-64, NumPy 2.3.5, SciPy 1.17.0, Matplotlib 3.10.8 (DejaVu Sans), z3-solver 5.5.0, Lean 4.19.0 Std, bash and GNU coreutils.
+Run bash verify.sh from the extracted LAW-0117 folder. No network. Five processes with single-threaded BLAS. Allow several minutes. All case sets are enumerated. No random seed for dynamics. Z3 smt.random_seed=0 in solver.py.

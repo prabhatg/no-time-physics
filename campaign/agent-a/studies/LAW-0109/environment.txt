@@ -1,0 +1,3 @@
+Linux x86_64. Python 3.12.16. numpy 2.3.5, scipy 1.17.0, matplotlib 3.10.8 with DejaVu Sans.
+Lean 4.19.0 with Std, Z3 5.5.0, GNU bash and coreutils. No network. Set BLAS and OMP threads to one.
+Allow 2 GiB and several minutes. Five workers for transport. From an extracted directory run bash verify.sh.

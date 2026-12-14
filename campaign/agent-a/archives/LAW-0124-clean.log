@@ -1,0 +1,259 @@
+Engine.lean: OK
+Engine.log: OK
+README.md: OK
+Spectrum.lean: OK
+Spectrum.log: OK
+action.log: OK
+action.py: OK
+adversary.py: OK
+bypass.csv: OK
+delay.csv: OK
+dials.csv: OK
+dynamics.log: OK
+dynamics.py: OK
+environment.txt: OK
+expected.log: OK
+extension.md: OK
+extra.sha256: OK
+figure.py: OK
+freeze.sha256: OK
+kernel.csv: OK
+kernel.log: OK
+kernel.py: OK
+ledger.csv: OK
+meters.csv: OK
+meters.log: OK
+meters.md: OK
+meters.py: OK
+next.md: OK
+physics.md: OK
+pinch.csv: OK
+pinch.log: OK
+pinch.py: OK
+policy.csv: OK
+protocol.md: OK
+queries.smt2: OK
+reader.png: OK
+replay.md: OK
+resonance.csv: OK
+review.md: OK
+shells.log: OK
+shells.py: OK
+simulate.sh: OK
+sizes.csv: OK
+solver.log: OK
+spectra.csv: OK
+standalone.log: OK
+theory.md: OK
+transient.csv: OK
+verify.sh: OK
+witnesses.csv: OK
+work.csv: OK
+work.log: OK
+work.md: OK
+work.py: OK
+protocol.md: OK
+extension.md: OK
+4 3 1 8 0.5 0.5
+4 3 2 11 0.14772727272727273 0.28125
+4 3 3/2 16 0.4175824175824176 0.46875
+4 3 5/3 20 0.5 0.5
+4 3 201/100 20 0.5 0.5
+4 3 sqrt2 20 0.5 0.5
+6 3 1 10 0.5 0.5
+6 3 2 13 0.08223684210526316 0.2109375
+6 3 3/2 20 0.3666543903247815 0.46875
+6 3 5/3 26 0.5 0.5
+6 3 201/100 28 0.5 0.5
+6 3 sqrt2 28 0.5 0.5
+9 3 1 13 0.5 0.5
+9 3 2 16 0.041263620104483346 0.2109375
+9 3 3/2 26 0.3154863258610634 0.46875
+9 3 5/3 35 0.5 0.5
+9 3 201/100 40 0.5 0.5
+9 3 sqrt2 40 0.5 0.5
+17 11 1 29 0.5 0.5
+17 11 2 40 0.0003713860426144793 0.05005645751953125
+17 11 3/2 66 0.06045885657094739 0.36209821701049805
+17 11 5/3 99 0.5 0.5
+17 11 201/100 216 0.5 0.5
+17 11 sqrt2 216 0.5 0.5
+40 31 1 72 0.5 0.5
+40 31 2 103 2.9688419737236753e-09 0.0015856059694669966
+40 31 3/2 172 0.0008385953474429138 0.21607105753045086
+40 31 5/3 268 0.5 0.5
+40 31 201/100 1312 0.5 0.5
+40 31 sqrt2 1312 0.5 0.5
+80 63 1 144 0.5 0.5
+80 63 2 207 7.212992329781102e-18 5.028292580818748e-06
+80 63 3/2 348 6.435537209141403e-07 0.09337340380465481
+80 63 5/3 548 0.5 0.5
+80 63 201/100 5184 0.5 0.5
+80 63 sqrt2 5184 0.5 0.5
+full v exact 6.517009154549669e-14 dynamic 8.64461917403235e-14
+dark state checked {'delta': 0.01, 'centralGap': np.float64(0.001063590250513613), 'scaledGap': np.float64(10.63590250513613), 'cosineWeight': np.float64(0.18440850764940528), 'mean100': np.float64(0.1484750366366441), 'mean1000': np.float64(0.24134957568617907), 'mean10000': np.float64(0.5096723997209174)}
+dephased 0 0 0.249711350481235 0.24971135048123455 0.2912461179749818
+dephased 0 0.5 0.17447280042608804 0.4999999999999997 -0.22269720950960345
+dephased 0 -0.5 0.4999999999999997 0.17447280042608854 0.6785096187593038
+dephased 1 0 0.30733078467837094 0.3073307846783716 0.29124611797498
+dephased 1 0.5 0.22115657058468519 0.30641407379389995 0.1360453434984915
+dephased 1 -0.5 0.30641407379389995 0.22115657058468507 0.4324940806030749
+symmetry residual 5.825895321720509e-14 coherent input violation 0.03280697665555665
+7 exact spectral measures, 12 sector means checked 0.17447280042608782
+policy, references and orthogonal order rival 30 64
+support flag attack: all proper marginals match
+r, exact change 1 -73/200 + 27*sqrt(5)/200 -0.06313082303752839
+r, exact change 2 -11229/20000 + 4257*sqrt(5)/20000 -0.08550293098916976
+r, exact change 3 -443641/500000 + 194967*sqrt(5)/500000 -0.015363069261597005
+r, exact change 4 -261141/250000 + 127467*sqrt(5)/250000 0.09553550755186277
+{'case': 'pair_extremum', 'r': 4, 'meanK': np.float64(2.582492235949962), 'second': np.float64(5.001949611556376), 'gain': np.float64(1.164984471899924), 'passive': np.float64(1.1444832557732072), 'workDelta': np.float64(0.020501216126716848), 'stakeDelta': np.float64(-2.3094677276731312), 'sumLocalDelta': np.float64(-2.2889665115464144), 'evenOnlyDelta': np.float64(-1.1239820396464903), 'pairFloor': np.float64(0.02050121612671596), 'bits': np.float64(1.9144074010094125), 'weights': '0 0.14049775495581 0.33200483306087 0.33200483306087 0.19549257892245'}
+{'case': 'correlated_tags', 'r': 4, 'meanK': np.float64(2.582492235949962), 'second': np.float64(5.5263418195029805), 'gain': np.float64(1.164984471899924), 'passive': np.float64(1.4174116814924231), 'workDelta': np.float64(-0.2524272095924991), 'stakeDelta': np.float64(-2.582396153392347), 'sumLocalDelta': np.float64(-2.8348233629848463), 'evenOnlyDelta': np.float64(-1.6698388910849222), 'pairFloor': np.float64(-0.5038909918198886), 'bits': np.float64(2.088646613913413), 'weights': '0.021200388409086 0.22214698850118 0.22205090594356 0.22216343302305 0.31243828412313'}
+exact dual slack [15/22 + 5*sqrt(5)/11, 0, 0, 0, 0] gain -303231/220000 + 35157*sqrt(5)/55000 0.05101257972654739
+shell_4_3_1_1 unsat
+shell_4_3_2_1 sat
+[('h', '1'), ('j', '2'), ('k', '0'), ('l', '0')]
+shell_4_3_3_2 sat
+[('h', '2'), ('j', '3'), ('k', '0'), ('l', '0')]
+shell_4_3_5_3 unsat
+shell_4_3_201_100 unsat
+shell_17_11_1_1 unsat
+shell_17_11_2_1 sat
+[('h', '1'), ('j', '2'), ('k', '0'), ('l', '0')]
+shell_17_11_3_2 sat
+[('h', '2'), ('j', '3'), ('k', '0'), ('l', '0')]
+shell_17_11_5_3 unsat
+shell_17_11_201_100 unsat
+shell_80_63_1_1 unsat
+shell_80_63_2_1 sat
+[('h', '1'), ('j', '2'), ('k', '0'), ('l', '0')]
+shell_80_63_3_2 sat
+[('h', '2'), ('j', '3'), ('k', '0'), ('l', '0')]
+shell_80_63_5_3 unsat
+shell_80_63_201_100 unsat
+parity_exclude1 unsat
+support1 sat
+[('p0', '1/8'), ('p1', '0'), ('p10', '1/8'), ('p11', '0'), ('p12', '1/8'), ('p13', '0'), ('p14', '0'), ('p15', '1/8'), ('p2', '0'), ('p3', '1/8'), ('p4', '0'), ('p5', '1/8'), ('p6', '1/8'), ('p7', '0'), ('p8', '0'), ('p9', '1/8')]
+parity_exclude-1 unsat
+support-1 sat
+[('p0', '0'), ('p1', '1/8'), ('p10', '0'), ('p11', '1/8'), ('p12', '0'), ('p13', '1/8'), ('p14', '1/8'), ('p15', '0'), ('p2', '1/8'), ('p3', '0'), ('p4', '1/8'), ('p5', '0'), ('p6', '0'), ('p7', '1/8'), ('p8', '1/8'), ('p9', '0')]
+passive_steering sat
+[('mm', '1'), ('mp', '-1'), ('pm', '-1'), ('pp', '1')]
+intervention_excludes unsat
+illegal_before_arm unsat
+gate_energy unsat
+gate_range unsat
+charge_and_deposit unsat
+rank_one_gap unsat
+square_merge unsat
+signed_loss unsat
+factorized_score unsat
+score_shift unsat
+mirror_pool unsat
+fair_cancel unsat
+postselection unsat
+phase_shift_identity unsat
+sign_noise unsat
+clock_norm unsat
+chiral_edge unsat
+equal_gaps unsat
+force_readout unsat
+load_threshold unsat
+agreement_enclosure unsat
+fourth_phase_rival unsat
+offset_reversal unsat
+action_pool_positive unsat
+variance unsat
+field_exchange unsat
+spin_transfer unsat
+all_120_permutations unsat
+one_copy_loses unsat
+two_moment_floor unsat
+ordering unsat
+nonnegative_extremum unsat
+sharp_certificate unsat
+total 53 sat 9 unsat 44
+'Spectrum.invisible' does not depend on any axioms
+'Spectrum.sees' does not depend on any axioms
+'Spectrum.disjoint' does not depend on any axioms
+'Spectrum.rankOne' depends on axioms: [propext, Quot.sound]
+'Spectrum.pinched' depends on axioms: [propext, Quot.sound]
+'Spectrum.oddRatio' depends on axioms: [propext, Quot.sound]
+'Spectrum.conflict' depends on axioms: [propext, Quot.sound]
+'Spectrum.sq' depends on axioms: [propext, Quot.sound]
+'Spectrum.mergeIdentity' depends on axioms: [propext, Quot.sound]
+'Spectrum.mergeBound' depends on axioms: [propext, Quot.sound]
+'Spectrum.splitProduct' depends on axioms: [propext]
+'Spectrum.tensorBound' depends on axioms: [propext]
+'Engine.order' does not depend on any axioms
+'Engine.echo' does not depend on any axioms
+'Engine.hold' does not depend on any axioms
+'Engine.policy' does not depend on any axioms
+'Engine.honestFlip' does not depend on any axioms
+'Engine.steer' does not depend on any axioms
+'Engine.passive' does not depend on any axioms
+'Engine.forced' does not depend on any axioms
+'Engine.reverse' depends on axioms: [propext]
+'Engine.cost' depends on axioms: [propext, Quot.sound]
+'Engine.rotor' depends on axioms: [propext, Quot.sound]
+'Engine.pool' depends on axioms: [propext, Quot.sound]
+'Engine.gear' depends on axioms: [propext, Quot.sound]
+'Engine.aggregate' depends on axioms: [propext]
+'Engine.recurrent' depends on axioms: [propext]
+'Work.certificate' depends on axioms: [propext, Quot.sound]
+'Work.workGain' depends on axioms: [propext, Quot.sound]
+'Work.single' depends on axioms: [propext, Quot.sound]
+'Work.ladder' depends on axioms: [propext, Quot.sound]
+Engine.lean: OK
+Engine.log: OK
+README.md: OK
+Spectrum.lean: OK
+Spectrum.log: OK
+action.log: OK
+action.py: OK
+adversary.py: OK
+bypass.csv: OK
+delay.csv: OK
+dials.csv: OK
+dynamics.log: OK
+dynamics.py: OK
+environment.txt: OK
+expected.log: OK
+extension.md: OK
+extra.sha256: OK
+figure.py: OK
+freeze.sha256: OK
+kernel.csv: OK
+kernel.log: OK
+kernel.py: OK
+ledger.csv: OK
+meters.csv: OK
+meters.log: OK
+meters.md: OK
+meters.py: OK
+next.md: OK
+physics.md: OK
+pinch.csv: OK
+pinch.log: OK
+pinch.py: OK
+policy.csv: OK
+protocol.md: OK
+queries.smt2: OK
+reader.png: OK
+replay.md: OK
+resonance.csv: OK
+review.md: OK
+shells.log: OK
+shells.py: OK
+simulate.sh: OK
+sizes.csv: OK
+solver.log: OK
+spectra.csv: OK
+standalone.log: OK
+theory.md: OK
+transient.csv: OK
+verify.sh: OK
+witnesses.csv: OK
+work.csv: OK
+work.log: OK
+work.md: OK
+work.py: OK

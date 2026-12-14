@@ -1,0 +1,14 @@
+ambient [4] C {'111': 5} c2 [50] volume 5*t1**3/6
+Euler -200 Hodge 1 101 vectors and hypers 0 102 bosons 416
+(1,) b 0 unshifted (generic) 408 4D power 0 5D invariant 0
+ambient [2, 2] C {'112': 3, '122': 3} c2 [36, 36] volume 3*t1*t2*(t1 + t2)/2
+Euler -162 Hodge 2 83 vectors and hypers 1 84 bosons 348
+b(r) (r - 1)**2/(6*r**2 + 6*r + 6)
+(1, 1) b 0 unshifted (generic) 340 4D power 0 5D invariant 0
+(2, 1) b 1/42 unshifted (generic) 336 4D power 1/14 5D invariant 14/30375
+(1, 2) b 1/42 unshifted (generic) 336 4D power 1/14 5D invariant 14/30375
+(3, 1) b 2/39 unshifted (generic) 336 4D power 2/13 5D invariant 52/30375
+ambient [1, 1, 1, 1] C {'123': 2, '124': 2, '134': 2, '234': 2} c2 [24, 24, 24, 24] volume 2*(t1*t2*t3 + t1*t2*t4 + t1*t3*t4 + t2*t3*t4)
+Euler -128 Hodge 4 68 vectors and hypers 3 69 bosons 296
+(1, 1, 1, 1) b 0 unshifted (generic) 288 4D power 0 5D invariant 0
+(1, 2, 3, 4) b 13/303 unshifted (generic) 284 4D power 13/101 5D invariant 17069/13333896

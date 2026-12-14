@@ -1,0 +1,5 @@
+# Additional predictions before numerical evaluation
+
+The reviewer derived a sharper discriminator. Vary the bond transmission t at fixed R, χ and common dark phase. For L=4, R=1/3 and χ=.6, sweep t=.1,.2,…,1. The eventual completion probability conditional on launch is independent of t. The primary model predicts strictly decreasing completed contrast with t. The π-phase rival predicts strictly increasing contrast. Expect equality at t=1. These claims refer to an unlimited sequence of independent inputs. Keep finite-horizon records separate.
+
+For the same family with t=.36, test common phase angles 0, π/3, π/2, 2π/3 and π. At fixed t the identity phase should maximize absolute completed contrast within the specified family. Verify whether a scalar hold probe can distinguish the two real controls. Resolve a hazard ignored by an absorption-only analysis by computing how long an A record survives if inputs continue even after reaching L. Revisit survival after 1, 8, 32 and 128 contacts from L. Compare with zero-temperature and isolated-store controls. Report deficiencies even if the autonomous hardware assumption fails.

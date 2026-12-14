@@ -1,0 +1,7 @@
+# LAW-0152 · Flavor, Higgs decoupling and dangerous operators
+
+**VERIFIED within the selected charge model.** The 2,012 Oxford spectra with explicit descended fields yield no exact light-pair survivor. Four rows of one spectrum pass with a small nonzero mass. The local geometric test protects an up Higgs with no quark couplings. [Report](../campaign/agent-a/studies/LAW-0152/README.md) · [Decisions](../campaign/agent-a/studies/LAW-0152/decision.csv) · [Charge proof](../campaign/agent-a/studies/LAW-0152/selection.md) · [Geometric proof](../campaign/agent-a/studies/LAW-0152/geometry.md)
+
+**CONDITIONAL.** In the visible supersymmetric model an illustrative extra doublet threshold near 14 TeV can align one-loop gauge couplings without curing the flavor obstruction. Under the prior cyclic comparison the LAW-0150 moving witness fails two shape equations. **UNRESOLVED.** The single simultaneous Tian–Yau test gives an upper rank of four, with no full lift established. Stop there. Next test an independent geometric selection rule or symmetry for a charge-allowed intergenerational dimension-five term. The larger GUT file still needs actual Wilson descent. Manuscript on hold.
+
+[Coverage and follow-ups](../campaign/agent-a/studies/LAW-0152/catalogue.md) · [Review and Agent B prompt](../campaign/agent-a/studies/LAW-0152/review.md) · [Replay ZIP](../campaign/agent-a/archives/LAW-0152.zip) · [Checksum](../campaign/agent-a/archives/LAW-0152.sha256) · [Clean replay](../campaign/agent-a/archives/LAW-0152-clean.log) · [Previous](evidence-law-0151.md)

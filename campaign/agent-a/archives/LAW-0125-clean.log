@@ -1,0 +1,194 @@
+Majority.lean: OK
+Majority.log: OK
+README.md: OK
+Rail.lean: OK
+Rail.log: OK
+attacks.csv: OK
+bounds.log: OK
+bounds.py: OK
+calibration.md: OK
+charge.csv: OK
+counts.csv: OK
+environment.txt: OK
+expected.log: OK
+field.csv: OK
+figure.py: OK
+freeze.sha256: OK
+initial-timeout.txt: OK
+instrument.log: OK
+instrument.py: OK
+ledger.csv: OK
+lifted.csv: OK
+lifted.log: OK
+lifted.py: OK
+local.csv: OK
+motion.csv: OK
+motor.png: OK
+next.md: OK
+phase.csv: OK
+physics.md: OK
+precision.log: OK
+precision.py: OK
+protocol.md: OK
+queries.smt2: OK
+rail.csv: OK
+rail.log: OK
+rail.py: OK
+replay.md: OK
+review.md: OK
+simulate.sh: OK
+solver.log: OK
+solver.py: OK
+standalone.log: OK
+theory.md: OK
+transport.md: OK
+verify.sh: OK
+windows.csv: OK
+witnesses.csv: OK
+protocol.md: OK
+r, support, sharp excess over blind 2 [0, 1, 2] 1143/20000 + 981*sqrt(5)/20000
+r, support, sharp excess over blind 4 [0, 2, 4] -4971/40000 + 2043*sqrt(5)/40000
+r, support, sharp excess over blind 6 [3, 5, 6] -859/2000 + 819*sqrt(5)/4000
+r, support, sharp excess over blind 8 [4, 6, 7] -244807/480000 + 1311*sqrt(5)/5000
+r, support, sharp excess over blind 10 [5, 8, 9] -79471/192000 + 1857*sqrt(5)/8000
+r, support, sharp excess over blind 12 [6, 9, 10] -583497/1280000 + 5409*sqrt(5)/20000
+support line slack [sqrt(5)/8 + 3/8, 13*sqrt(5)/256 + 41/256, 0, 25/256 + 13*sqrt(5)/256, 0]
+sharp conditional-noise guarantee 583*sqrt(5)/12800 + 863/2560 0.4389552836626857
+all counts 35 r=4 {'r': 4, 'copy': '0.555218421443335408127024', 'nonqualifying': '0.444781578556664591872976', 'blind': '0.3125', 'reverse': '0.130701618703253185866515', 'sharpPair': '0.302432171950801758744099', 'cantelli': '0.270469935173165017765461', 'support': '0 2 4', 'weights': '0.0111860539758206860672729 0.686381774073377555188629 0.302432171950801758744099', 'motorCopy': '0.277609210721667704063512', 'motorBlind': '0.15625', 'motorPairMin': '0.151216085975400879372049', 'tagWordsLog2': 16} largest {'r': 1024, 'copy': '0.99999999999999999999893', 'nonqualifying': '1.06967520864639405707504e-21', 'blind': '0.487536097053510228143883', 'reverse': '5.83293132489731835059859e-22', 'sharpPair': '0.989583008008766061958367', 'cantelli': '0.989573648690354335251231', 'support': '512 662 663', 'weights': '0.0104169919912339380416327 0.309021806133366145178741 0.680561201875399916779626', 'motorCopy': '0.499999999999999999999465', 'motorBlind': '0.243768048526755114071941', 'motorPairMin': '0.494791504004383030979184', 'tagWordsLog2': 4096}
+maximum dynamic check error 1.4682804436306383e-14
+unresolved doublets, adopt mirror theorem [(0, 'dimer', np.float64(1.0658313555445477e-13), np.float64(0.49998482630776286)), (3, 'dimer', np.float64(1.7545832993179655e-15), np.float64(0.45352588052008047)), (19, 'dimer', np.float64(1.1349484893256234e-16), np.float64(0.031250000000000014)), (67, 'dimer', np.float64(1.2737174169404529e-15), np.float64(0.031250000000000076))]
+shifted dimer 22 all-parameter upper bound 0.06250075080516306 numerical dephased 0.0312500000006591
+shifted dimer 25 all-parameter upper bound 0.06250001731923208 numerical dephased 0.031250000000000326
+shifted dimer 41 all-parameter upper bound 0.06250000000011369 numerical dephased 0.03125000000000009
+shifted dimer 89 all-parameter upper bound 0.0625 numerical dephased 0.03125
+L 22 central splitting 1.065814103640150278806686e-13 imbalance 0.0
+L 25 central splitting 1.665334536937734810635448e-15 imbalance -5.4223e-181
+L 41 central splitting 3.877409121342317225959728e-25 imbalance 0.0
+L 89 central splitting 4.893978350998893395032721e-54 imbalance 1.205e-181
+active policy tests 52 manual phase settings 8
+{'model': 'ordinary', 'policy': 'copy', 'd': 3, 'noisy': 0, 'cleanMeanB': np.float64(-1.1102230246251568e-18), 'cleanAB': np.float64(0.2912461179749811), 'cleanSelectorB': np.float64(0.2912461179749811), 'positiveDeposit': np.float64(0.6456230589874905), 'eligibility': 0.5552184214433353, 'failed': 0.0, 'unsettled': 0.6376315939856837, 'blockedAtEnd': 0.03032601671977259, 'atEmitter': 0.010886635714575203, 'inFlight': 0.04354654285830081, 'spinning': 0.27760921072166767, 'observedPositive': 0.27760921072166767, 'observedNegative': 0.0, 'unread': 0.0}
+{'model': 'ordinary', 'policy': 'copy', 'd': 3, 'noisy': 1, 'cleanMeanB': np.float64(-1.1102230246251568e-18), 'cleanAB': np.float64(0.2912461179749811), 'cleanSelectorB': np.float64(0.2912461179749811), 'positiveDeposit': np.float64(0.6310607530887415), 'eligibility': 0.5294689308841933, 'failed': 0.09999999999999998, 'unsettled': 0.5861476368363747, 'blockedAtEnd': 0.028873497423015412, 'atEmitter': 0.009343569368544588, 'inFlight': 0.037374277474178354, 'spinning': 0.238261018897887, 'observedPositive': 0.18107837436239413, 'observedNegative': 0.009530440755915482, 'unread': 0.04765220377957741}
+[{'policy': 'copy', 'ideal': 0.27760921072166767, 'evenOnly': 0, 'companion': 0.27760921072166767, 'dark4': 0.19073594712253927, 'dark3': 0.08687326359912839, 'reversed4Signed': 0.10386268352341088, 'wrongFeed': 0.27760921072166767}, {'policy': 'blind', 'ideal': 0.15625, 'evenOnly': 0, 'companion': 0.15625, 'dark4': 0.125, 'dark3': 0.03125, 'reversed4Signed': 0.09375, 'wrongFeed': 0.15625}]
+sparse dimension 115200 max difference 3.2529534621517087e-14
+one_token_odd unsat
+floor_guard unsat
+no_positive_from_tie unsat
+false_trigger unsat
+two_token_floor unsat
+inverse_guard unsat
+rotor_pair unsat
+no_crossing unsat
+short_path unsat
+even_auxiliary_3 sat
+[('auxiliary', '1'), ('carrier', '0'), ('k', '3'), ('load', '4'), ('motor', '1'), ('stake', '2')]
+even_auxiliary_4 sat
+[('auxiliary', '1'), ('carrier', '0'), ('k', '4'), ('load', '6'), ('motor', '1'), ('stake', '0')]
+wrong_battery sat
+[('k', '3'), ('load', '6'), ('stake', '1')]
+hidden_block_3 sat
+[('k', '3'), ('motor', '0'), ('threshold', '1')]
+hidden_block_4 sat
+[('k', '4'), ('motor', '0'), ('threshold', '1')]
+pointwise_2 unsat
+pointwise_4 unsat
+pointwise_6 unsat
+pointwise_8 unsat
+pointwise_10 unsat
+pointwise_12 unsat
+pointwise_64 unsat
+pointwise_1024 unsat
+threshold_margin unsat
+variance_small unsat
+cantelli_6 unsat
+cantelli_8 unsat
+cantelli_10 unsat
+four_lower unsat
+four_loses unsat
+pair_rival sat
+[('a', '0.0111860539?'), ('b', '0'), ('c', '0.6863817740?'), ('d', '0'), ('e', '0.3024321719?'), ('p', '0.6456230589?'), ('v', '0.8090169943?')]
+product_noise_floor unsat
+half_mirror unsat
+endpoint_recurrence unsat
+current_balance unsat
+finite_window unsat
+window_constant unsat
+common_envelope unsat
+orientation_attack unsat
+spin_cancel unsat
+opposite_switch unsat
+mean_square unsat
+ordered_weight unsat
+deposition unsat
+total 43 sat 6 unsat 37
+'Rail.speed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rail.crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rail.backwards' depends on axioms: [propext, Quot.sound]
+'Rail.beforeReset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rail.order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rail.endpoint' depends on axioms: [propext, Quot.sound]
+'Rail.reflected' depends on axioms: [propext, Quot.sound]
+'Rail.balance' depends on axioms: [propext, Quot.sound]
+'Rail.window' depends on axioms: [propext, Quot.sound]
+'Rail.half' depends on axioms: [propext, Quot.sound]
+'Rail.budget' depends on axioms: [propext, Quot.sound]
+'Rail.pay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rail.companion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rail.parity' depends on axioms: [propext, Quot.sound]
+'Rail.current' depends on axioms: [propext, Quot.sound]
+'Majority.consecutive' depends on axioms: [propext, Quot.sound]
+'Majority.lowerHalf' depends on axioms: [propext, Quot.sound]
+'Majority.minor' depends on axioms: [propext, Quot.sound]
+'Majority.cap' depends on axioms: [propext, Quot.sound]
+'Majority.aggregate' depends on axioms: [propext]
+'Majority.moment' depends on axioms: [propext, Quot.sound]
+'Majority.witness' depends on axioms: [propext, Quot.sound]
+'Majority.cantelliPoint' depends on axioms: [propext, Quot.sound]
+'Majority.positiveScaling' depends on axioms: [propext]
+'Majority.tieDecrease' depends on axioms: [propext, Quot.sound]
+Majority.lean: OK
+Majority.log: OK
+README.md: OK
+Rail.lean: OK
+Rail.log: OK
+attacks.csv: OK
+bounds.log: OK
+bounds.py: OK
+calibration.md: OK
+charge.csv: OK
+counts.csv: OK
+environment.txt: OK
+expected.log: OK
+field.csv: OK
+figure.py: OK
+freeze.sha256: OK
+initial-timeout.txt: OK
+instrument.log: OK
+instrument.py: OK
+ledger.csv: OK
+lifted.csv: OK
+lifted.log: OK
+lifted.py: OK
+local.csv: OK
+motion.csv: OK
+motor.png: OK
+next.md: OK
+phase.csv: OK
+physics.md: OK
+precision.log: OK
+precision.py: OK
+protocol.md: OK
+queries.smt2: OK
+rail.csv: OK
+rail.log: OK
+rail.py: OK
+replay.md: OK
+review.md: OK
+simulate.sh: OK
+solver.log: OK
+solver.py: OK
+standalone.log: OK
+theory.md: OK
+transport.md: OK
+verify.sh: OK
+windows.csv: OK
+witnesses.csv: OK

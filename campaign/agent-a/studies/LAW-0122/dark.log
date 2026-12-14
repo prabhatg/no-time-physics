@@ -1,0 +1,10 @@
+N, bright rank, issuance rank, excess 2 5 3 0
+N, bright rank, issuance rank, excess 3 14 5 0
+N, bright rank, issuance rank, excess 4 41 9 1
+zero mode [0, 0, 0, 0, 1, 0, 0, -1, 0, 1, 0, -1, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, -1, 0, 1, -1, 0, -1, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, -1, 0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, -1, 0, 0, 0, -1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0] norm squared 18 overlap coefficients [0, 0, 0, -2]
+edge shift 0 /8, det modulo 1009 0
+edge shift 1 /8, det modulo 1009 387
+edge shift 2 /8, det modulo 1009 69
+edge shift 8 /8, det modulo 1009 760
+opposed detuning, null dimension and scaled overlap 5 [0, 0, 0, -8192]
+single site leak N=2 4*(g**4 + 6*g**2 + 12)/((g**2 + 8)*(g**4 + 24*g**2 + 72))

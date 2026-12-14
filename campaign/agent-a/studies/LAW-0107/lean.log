@@ -1,0 +1,18 @@
+'ReturnStudy.recoil' depends on axioms: [propext, Quot.sound]
+'ReturnStudy.ceiling' depends on axioms: [propext, Quot.sound]
+'ReturnStudy.inverseEnergy' depends on axioms: [propext, Quot.sound]
+'ReturnStudy.spectralGap' depends on axioms: [propext, Quot.sound]
+'ReturnStudy.distinctLines' depends on axioms: [propext, Quot.sound]
+'ReturnStudy.widthBound' depends on axioms: [propext, Quot.sound]
+'ReturnStudy.synchronize' depends on axioms: [propext, Quot.sound]
+'ReturnStudy.minimumWait' depends on axioms: [propext, Quot.sound]
+'ReturnStudy.allWaits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReturnStudy.sharedSchedule' depends on axioms: [propext, Quot.sound]
+'ReturnStudy.residualSpread' depends on axioms: [propext, Quot.sound]
+'ReturnStudy.persistent' does not depend on any axioms
+'ReturnStudy.reverseCircuit' does not depend on any axioms
+'ReturnStudy.factorCircuit' depends on axioms: [propext, Quot.sound]
+'ReturnStudy.closedCharge' depends on axioms: [propext]
+'ReturnStudy.transfer' depends on axioms: [propext, Quot.sound]
+'ReturnStudy.angular' depends on axioms: [propext, Quot.sound]
+'ReturnStudy.counterPhase' depends on axioms: [propext, Quot.sound]

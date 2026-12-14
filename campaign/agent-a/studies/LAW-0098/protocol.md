@@ -1,0 +1,21 @@
+# LAW-0098 · Can vacuum stress support a geometry that generates families?
+
+Follow LAW-0097 at e125eac. Primary hypothesis specified before the search. Time stays in the theory. Work at the level of a four-dimensional effective action from a six-dimensional reduction, signature (−+++++). The stress of the hidden sector is to be computed. Particle wave functions are probes. No assumption that a complete Standard Model vacuum exists.
+
+## Mechanism
+
+Use a flat torus with area exp(−p)/S², complex structure τ=L(z+i exp(s)), L=2.6204687982390857 fixed by the charged lepton stripe in LAW-0097. Shape and shear are dynamical. Four-dimensional Einstein metric factor exp(p), reduced Planck units for the scalar kinetic terms. The three-field target has kinetic metric diag(1,1/2,exp(−2s)/2). Use flux number 3 and g4=1 at the target. In S⁴ units the potential is
+V=a x+x²[w1(exp(s)+z²exp(−s))+w2 exp(−s)]+c x³+D
+where x=exp(p), c=2π² 3², w1,w2 arise from positive wound axion gradients and a is a bulk cosmological counterterm. Solve V=Vp=Vs=0 at zero fields for a,w1,w2. The z derivative vanishes by reflection. Count the target area, aspect, zero energy and all three continuous adjustments as inputs. Reject negative winding strengths. No negative tension term.
+
+D is the finite nonlocal one-loop energy after subtraction of the zero winding vector by proper time regularization. For a real degree of mass μS and boundary character θ it is ±x⁴/π³ times the sum of cos(2π n·θ) F(μ sqrt(d²/x))/(d²)³ over nonzero integer n. Minus for bosons. d²=|n1+τ n2|²/Im τ and F(t)=t³ K3(t)/8. Use neutral fields. A complete twist multiplet with short-cycle phases j/k for j=0 through k−1 projects the sum to n1 divisible by k. Allow also a uniform long-cycle phase of 0 or 1/2. Both spin signs belong to physical fields, with the phase an internal twist. Search masses .3 for bosons, 1,2,3,4,6,8 for fermions. For each choose independently k=1,2,3,4 and the two long phases. Count total real degrees per statistics in 24 times 2^j, j=0 through 18, allowing complex bosons and 6D Dirac fermions. Test 384×19² candidates. Neglect additional gravitational and visible vacuum contributions, listing this uncertainty.
+
+## Forecast and rejection
+
+Test the analytical null that if D is purely x⁴ times a function of shape, stationarity at zero energy forces an unstable area direction whenever c>0 and the windings are nonnegative. Predict at least one stable positive-winding solution with massive fields. On the lattice of windings through 64 in absolute value, require w1,w2>1 and smallest eigenvalue of the canonical Hessian above 1 in S⁴/Mp². Report full counts including shear failures. Pick least total number of degrees, then largest minimum eigenvalue, then enumeration order. Keep failed candidates and the selected parameters at each degree budget. Compare with a smaller winding cutoff of 32. Freeze the full eigenvalue and stress predictions before independent evaluation.
+
+Check the selected solution against a separate sum without the twist projection shortcut, direct proper time integrals and finite differences. Require maximum dimensionless value and gradient residual below .001 and relative eigenvalue discrepancy below .001. Challenge by removing one multiplet, adding one extra real periodic scalar, moving the massive fermion mass by ±1%, and changing S. Do not retune the three counterterms. Examine local and distant instabilities. A local minimum does not certify a cosmological history. Study dynamical motion, the nuclear and clock comparisons and possible symmetry suppression under a separate registered design after the selection. Include gauge and gravity source feedback and the prior charged and neutral flavor calibrations where justified. Preserve negative results.
+
+The underlying question is whether a common stress fixes a spectrum and limits composition response. Agreement between two algorithms for this action is an internal numerical check. All matter and observational comparisons will name their assumptions.
+
+Pre-run integrality clarification. Enumerate the full grid, then flag and exclude counts not divisible by 2k (complex scalar) and 8k (Dirac). Keep the flag separate from stress failures.

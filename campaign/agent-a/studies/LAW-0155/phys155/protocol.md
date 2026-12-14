@@ -1,0 +1,3 @@
+# Independent physical audit plan
+
+**CONDITIONAL predictions before scoring.** Given the parent LAW-0155 targets, the published line classes in 1404.2767 and the proposed extension filtration, reconstruct projected dimensions and the only mixed-pair determinant independently. Expect vanishing of the invariant triplet-channel cohomology of det A in degrees one and two. Check weak-channel cohomology as a positive control. Try to invalidate tree-level proton protection through massless ambiguities or additional nonnegative dressings. As a rival, allow a new spurion or new arrows absent from the spectrum. Test if the up rank cap depends on avoiding a cohomology jump. No cutoff in insertion count, tolerance or fit to data. No new experimental signal assumed.

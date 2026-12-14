@@ -1,0 +1,8 @@
+model,shape,bosons,b,generic_zero,flux_ratio,branch_invariant
+quintic,1,416,0,408,0,0
+bicubic,1:1,348,0,340,0,0
+bicubic,2:1,348,1/42,336,1/14,14/30375
+bicubic,1:2,348,1/42,336,1/14,14/30375
+bicubic,3:1,348,2/39,336,2/13,52/30375
+tetraquadric,1:1:1:1,296,0,288,0,0
+tetraquadric,1:2:3:4,296,13/303,284,13/101,17069/13333896

@@ -1,0 +1,41 @@
+{
+  "bypass_pairs": 16,
+  "bypass_passes": 16,
+  "flux_audit": {
+    "0.5": {
+      "max_site_residual": 1.4135798584282297e-16,
+      "outward_flux": 0.9999999999999986
+    },
+    "1": {
+      "max_site_residual": 1.7669748230352872e-16,
+      "outward_flux": 1.0000000000000004
+    }
+  },
+  "inventory_passes": 56,
+  "max_absolute_reflection_residual": 0.0,
+  "max_positive_clock_error": {
+    "hazard_delta": 0.009517564380448328,
+    "phase_delta": 0.009517564380425716
+  },
+  "max_positive_spin_two_angle_error": 0.005148739308568606,
+  "max_positive_survival_error": 1.3649168950525959e-05,
+  "max_refinement_changes": {
+    "angle": 0.01832134315150082,
+    "hazard_delta": 0.010729793238378343,
+    "phase_delta": 0.01072979323837814
+  },
+  "positive_angle_passes": {
+    "lapse": 0,
+    "scalar": 0,
+    "spin_two": 48
+  },
+  "positive_cases": 48,
+  "positive_clock_passes": {
+    "hazard_delta": 48,
+    "phase_delta": 48
+  },
+  "reflection_pairs": 28,
+  "registered_discrimination_pass": true,
+  "zero_cases": 8,
+  "zero_joint_passes": 8
+}

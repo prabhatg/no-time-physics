@@ -1,0 +1,19 @@
+# LAW-0075 · Canonical auxiliary modes and a tolerance-bound spring response
+
+## Construction and physical scope
+
+Use p for the rotor momenta, x for the oriented extensions, B for the link incidence, and D=diag(1/m_i,k_e) for the positive strain-momentum energy metric. The physical mechanical bracket is J=(0,−Bᵀ;B,0) and G=JD. The mathematical benchmark is the sampled flow exp(hG) for open chains, with h=1/2 in normalized model units. No outside experimental data enter the study.
+
+A link gate uses the rational midpoint map of the isolated three variables (p_i,p_j,x_e). It preserves their D-weighted energy and momentum sum. Compose even half, odd full, even half layers with pitch δ=h/16. The gate ordering and normalized pitch are supplied. In the augmented canonical state (X,P), update X by S and P by S^(−T)=D S D^(−1). Equivalently Evolve Y=D^(−1)P by the same S. The full invariant energy is (XᵀDX+PᵀD^(−1)P)/2. This is a conserved quadratic form of the discrete gate program, separate from an assertion that it generates physical elapsed-time evolution. With local observation U=X−JP/2 the equal-time measured bracket is exactly J. This brackets the strain-momentum observables and keeps the translation zero mode out of the readout. Each gate touches one link and its ends. Each microscopic step has three such layers. Inputs use zero auxiliary means; that is a preparation assumption and does not set quantum variances to zero.
+
+## Held-out targets and tolerances fixed before issuing
+
+Seed 751207 produces 12 heterogeneous short open chains and two longer controls (57 and 59 nodes), each with a unit end-momentum impulse. Freeze both end momenta and both adjacent strains at four reporting marks. Compare to a separately implemented rational Taylor enclosure of exp(tG) with an explicitly bounded tail. Bound the candidate numerical rounding in its conserved norm. The boundary target is a maximum certified absolute error of 1/500 in model units over each entire issued case. For the two long controls require exact zero response beyond the 48-link first-mark reach of the X impulse with zero auxiliary means. No retuning or time rescaling is permitted. Test opposite-incident orientation across the fixtures. Treat locality and energy identities as exact, distinct from numerical forecast accuracy.
+
+Issue 24 bulk points (four uniform mass/stiffness ratios and six exact rational unit-circle multipliers). Compare the sorted folded-band half-traces to the cosine of each sampled physical frequency, using the same pitch h and 16 microsteps. Half-trace absolute tolerance is 1/1000 at each point. Exact complex-rational symbol algebra and enclosing square roots certify the candidate; the reference uses enclosed square roots and cosine series. Auxiliary bands duplicate the X spectrum. This finite sample and tolerance leave the exact no-go of LAW-0074 intact.
+
+## Auxiliary stress test
+
+For each short fixture use exact local algebra to compare hidden preparations (X,Y)=(GY/2,Y) and its negative, with Y a unit left momentum. Both have U=0 and equal full energy and equal total X angular momentum. The full lifted maps remain canonical and conservative. Audit whether one microscopic split step produces opposite nonzero measured U. A nonzero response is a retained counterexample to an autonomous evolution of the observed spring sector from U alone. It does not count as a match of arbitrary auxiliary states.
+
+Lean and Z3 must verify local energy/canonical identities or their exact certificates and a hidden-state witness. Require all sitewise gate matrices in executed fixtures to preserve the D energy and the augmented canonical form, all registered numerical tolerance tests, and both strict reach controls. Save the synthetic vault privately and the protocol, source, hashes, forecast register, aggregate score and executable replay publicly.

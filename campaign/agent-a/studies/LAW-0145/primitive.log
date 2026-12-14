@@ -1,0 +1,17 @@
+diagonal determinant 16*f0**6*f1**6*f2**6*f3**6
+character block determinants [4*f0**2*f1**2*f2**2*f3**2, -2*f0**2*f1**2*f2**3*f3, -2*f0**2*f1**2*f2*f3**3]
+one-parameter det 16*c**12
+diagonal [1, 1, 1, 1] rank 24 block ranks [8, 8, 8]
+diagonal [2, 2, 1, 1] rank 24 block ranks [8, 8, 8]
+diagonal [1, 1, 1, 0] rank 18 block ranks [6, 7, 5]
+diagonal [1, 1, 0, 0] rank 14 block ranks [6, 4, 4]
+diagonal [1, 0, 0, 0] rank 9 block ranks [3, 3, 3]
+diagonal [0, 0, 0, 0] rank 0 block ranks [0, 0, 0]
+off-diagonal 1 2 det F -1 rank 24 block ranks [8, 8, 8]
+off-diagonal 2 1 det F -1 rank 24 block ranks [8, 8, 8]
+off-diagonal 2 2 det F -3 rank 24 block ranks [8, 8, 8]
+off-diagonal 2 2 det F -3 rank 24 block ranks [8, 8, 8]
+off-diagonal -1 2 det F 3 rank 24 block ranks [8, 8, 8]
+off-diagonal 2 -1 det F 3 rank 24 block ranks [8, 8, 8]
+Euler multiplication codomain 16 rank 6 cokernel 10
+mixed normal wedge candidates 6 invariant 2 d1 rank 6

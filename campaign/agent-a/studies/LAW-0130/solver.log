@@ -1,0 +1,81 @@
+force unsat
+centroid unsat
+twoSigns unsat
+bounded unsat
+connected unsat
+zeroMode unsat
+gauss unsat
+matchedEnergy unsat
+amplitudeOpt unsat
+diag unsat
+inverse11 unsat
+inverse12 unsat
+inverse22 unsat
+collective unsat
+pairTest unsat
+boundSpectrum unsat
+decoupled sat
+c=1 u=0 v=0 x=16/25
+split sat
+c=1 u=1 v=-1 x=16/25
+hiddenMix sat
+c=16/25 d=1 x=1 y=9/25
+large sat
+c=16/25 g=1/11375 n=4096
+closure unsat
+speed unsat
+positiveBias unsat
+stressBound unsat
+unresolvedBias sat
+d=1/1000000000 e=11999999997/63999999988000000000 s=16/25 v=16000000000/15999999997 w=9000000000/15999999997
+stressMatch sat
+p=1/2 s=16/25 v=1 w=9/16
+slopeGuard unsat
+stressFlux unsat
+oblique unsat
+charged unsat
+mixed unsat
+lowerGuard unsat
+upperGuard unsat
+BshortGuard unsat
+AshortGuard unsat
+both unsat
+commonLatency unsat
+half unsat
+samePort sat
+r=4/5 x=55/4 y=12
+switch sat
+d=0 x=2 y=0
+tie sat
+x=1 y=0
+parity unsat
+parityFail sat
+d=0 x=1 y=0
+jacobian unsat
+inverse unsat
+energyShell unsat
+reciprocal unsat
+collisionGuard unsat
+critical unsat
+coherentBias unsat
+counterPulse sat
+d=1 k=1
+threshold sat
+k=4/3
+reversalGuard unsat
+noPureContact unsat
+adaptiveContact sat
+k=0 x=2 y=-2
+qGuard unsat
+lateAbsorption unsat
+thresholdMimic unsat
+weakGuard unsat
+clip unsat
+energySplit unsat
+delayGuide unsat
+adaptiveRival unsat
+model margin check samePort -7/4
+model margin check switch -1
+model margin check tie 0
+model margin check parityFail -1
+Counter({'unsat': 50, 'sat': 13})

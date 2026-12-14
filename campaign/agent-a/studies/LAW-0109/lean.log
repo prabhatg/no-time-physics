@@ -1,0 +1,16 @@
+'Motion.squareLift' depends on axioms: [propext, Quot.sound]
+'Motion.mixedBinding' depends on axioms: [propext, Quot.sound]
+'Motion.levelSlope' depends on axioms: [propext, Quot.sound]
+'Motion.meanSlope' depends on axioms: [propext, Quot.sound]
+'Motion.echoPhase' depends on axioms: [propext, Quot.sound]
+'Motion.doubleReturn' depends on axioms: [propext]
+'Motion.integerGap' depends on axioms: [propext]
+'Motion.rationalEscape' does not depend on any axioms
+'Motion.mismatch' depends on axioms: [propext, Quot.sound]
+'Motion.squareEigen' does not depend on any axioms
+'Motion.history' does not depend on any axioms
+'Motion.constant' does not depend on any axioms
+'Motion.flux' depends on axioms: [propext, Quot.sound]
+'Motion.rangeTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Motion.clearance' depends on axioms: [propext, Quot.sound]
+'Motion.squaredLedger' depends on axioms: [propext, Quot.sound]
