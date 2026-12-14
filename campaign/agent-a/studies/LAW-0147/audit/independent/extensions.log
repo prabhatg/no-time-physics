@@ -1,0 +1,64 @@
+1111 X to (Y,F) invariant extension space 3
+  phases ['0000', '2022', '0222']
+   k 0 h(A) [0, 2, 3, 0] h(B) [0, 7, 3, 0] max 1 individual [0, 1, 1] light (8, 5)
+    connecting block [[-u3, -u2], [0, 0], [0, 0]]
+   k 2 h(A) [0, 1, 2, 0] h(B) [0, 6, 2, 0] max 0 individual [0, 0, 0] light (7, 4)
+    connecting block [[0], [0]]
+   k 1 h(A) [0, 1, 2, 0] h(B) [0, 6, 2, 0] max 0 individual [0, 0, 0] light (7, 4)
+    connecting block [[0], [0]]
+1111 Y to (X,F) invariant extension space 3
+  phases ['0000', '1011', '0111']
+   k 0 h(A) [0, 2, 3, 0] h(B) [0, 7, 3, 0] max 1 individual [0, 1, 1] light (8, 5)
+    connecting block [[-u3, -u2], [0, 0], [0, 0]]
+   k 2 h(A) [0, 1, 2, 0] h(B) [0, 6, 2, 0] max 0 individual [0, 0, 0] light (7, 4)
+    connecting block [[0], [0]]
+   k 1 h(A) [0, 1, 2, 0] h(B) [0, 6, 2, 0] max 0 individual [0, 0, 0] light (7, 4)
+    connecting block [[0], [0]]
+2211 X to (Y,F) invariant extension space 3
+  phases ['0000', '2022', '0222']
+   k 0 h(A) [0, 2, 3, 0] h(B) [0, 7, 3, 0] max 1 individual [0, 1, 1] light (8, 5)
+    connecting block [[-u3, -u2], [0, 0], [0, 0]]
+   k 2 h(A) [0, 1, 2, 0] h(B) [0, 6, 2, 0] max 0 individual [0, 0, 0] light (7, 4)
+    connecting block [[0], [0]]
+   k 1 h(A) [0, 1, 2, 0] h(B) [0, 6, 2, 0] max 0 individual [0, 0, 0] light (7, 4)
+    connecting block [[0], [0]]
+2211 Y to (X,F) invariant extension space 3
+  phases ['0000', '1011', '0111']
+   k 0 h(A) [0, 2, 3, 0] h(B) [0, 7, 3, 0] max 1 individual [0, 1, 1] light (8, 5)
+    connecting block [[-u3, -u2], [0, 0], [0, 0]]
+   k 2 h(A) [0, 1, 2, 0] h(B) [0, 6, 2, 0] max 0 individual [0, 0, 0] light (7, 4)
+    connecting block [[0], [0]]
+   k 1 h(A) [0, 1, 2, 0] h(B) [0, 6, 2, 0] max 0 individual [0, 0, 0] light (7, 4)
+    connecting block [[0], [0]]
+0111 X to (Y,F) invariant extension space 5
+  phases ['0000', '1011', '2022', '0222', '1200']
+   k 0 h(A) [0, 2, 3, 0] h(B) [0, 7, 3, 0] max 2 individual [0, 0, 1, 1, 1] light (7, 4)
+    connecting block [[-u4, -u3], [0, 3*u5], [0, 0]]
+   k 2 h(A) [0, 1, 2, 0] h(B) [0, 6, 2, 0] max 1 individual [0, 1, 0, 0, 0] light (6, 3)
+    connecting block [[3*u2/2], [0]]
+   k 1 h(A) [0, 1, 2, 0] h(B) [0, 6, 2, 0] max 1 individual [0, 1, 0, 0, 0] light (6, 3)
+    connecting block [[-3*u2/2], [0]]
+0111 Y to (X,F) invariant extension space 5
+  phases ['0000', '1011', '0111', '2022', '2100']
+   k 0 h(A) [0, 2, 3, 0] h(B) [0, 7, 3, 0] max 2 individual [0, 1, 1, 0, 1] light (7, 4)
+    connecting block [[-u3, -u2], [0, 0], [0, 3*u5]]
+   k 2 h(A) [0, 1, 2, 0] h(B) [0, 6, 2, 0] max 1 individual [0, 0, 0, 1, 0] light (6, 3)
+    connecting block [[0], [3*u4/2]]
+   k 1 h(A) [0, 1, 2, 0] h(B) [0, 6, 2, 0] max 1 individual [0, 0, 0, 1, 0] light (6, 3)
+    connecting block [[0], [-3*u4/2]]
+1110 X to (Y,F) invariant extension space 5
+  phases ['0000', '1011', '0111', '2022', '0222']
+   k 0 h(A) [0, 2, 3, 0] h(B) [0, 7, 3, 0] max 2 individual [0, 1, 1, 1, 1] light (7, 4)
+    connecting block [[-u5, -u4], [0, 0], [3*u2/2, 3*u3/2]]
+   k 2 h(A) [0, 1, 2, 0] h(B) [0, 6, 2, 0] max 1 individual [0, 1, 1, 0, 0] light (6, 3)
+    connecting block [[-3*u2/2], [-3*u3/2]]
+   k 1 h(A) [0, 1, 2, 0] h(B) [0, 6, 2, 0] max 0 individual [0, 0, 0, 0, 0] light (7, 4)
+    connecting block [[0], [0]]
+1110 Y to (X,F) invariant extension space 5
+  phases ['0000', '1011', '0111', '2022', '0222']
+   k 0 h(A) [0, 2, 3, 0] h(B) [0, 7, 3, 0] max 2 individual [0, 1, 1, 1, 1] light (7, 4)
+    connecting block [[-u3, -u2], [-3*u4/2, -3*u5/2], [0, 0]]
+   k 2 h(A) [0, 1, 2, 0] h(B) [0, 6, 2, 0] max 0 individual [0, 0, 0, 0, 0] light (7, 4)
+    connecting block [[0], [0]]
+   k 1 h(A) [0, 1, 2, 0] h(B) [0, 6, 2, 0] max 1 individual [0, 0, 0, 1, 1] light (6, 3)
+    connecting block [[3*u5/2], [3*u4/2]]

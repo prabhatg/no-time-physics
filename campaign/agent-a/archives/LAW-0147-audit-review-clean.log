@@ -1,0 +1,46 @@
+LAW-0147 review of 1c3ed909. Review additions only.
+Python 3.12.16
+SymPy 1.14.0 Z3 4.15.4
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Comparing code, inputs and heavy outputs from the separately extracted review source run.
+ambient.py matched
+candidate.py matched
+cross6.py matched
+cup.py matched
+finite.py matched
+linear6.py matched
+mass2.py matched
+mixed.py matched
+obstruction.py matched
+polar.py matched
+quadratic6.py matched
+reciprocal.py matched
+rescue.py matched
+six.py matched
+variation.py matched
+weights.py matched
+branches/axes.py matched
+branches/cubic.py matched
+branches/cubic0111.csv matched
+physics/fterms.py matched
+six.log matched
+branches/axes.log matched
+linear6.log matched
+polar.log matched
+quadratic6.log matched
+cross6.log matched
+mass2.log matched
+reciprocal.log matched
+Final ZIP extraction, bash review.sh certificate
+protocol-review.md: OK
+branches/cubic0111.csv: OK
+six.log: OK
+Using archived cochain traces for the reduction.
+Checking branches/axes.log
+Checking mass2.log
+Checking reduce6.log
+Checking certificate.log
+Checking Rescue.log
+Checking Reciprocal.log
+Review checks matched.
+Original unchanged calculations covered by prior replay at 1c3ed909 and Agent B review.
