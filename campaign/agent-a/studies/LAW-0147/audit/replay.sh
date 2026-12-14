@@ -34,4 +34,5 @@ check_log branches/axes.log branches/axes.py
 wait "$charged"
 wait "$long"
 check_log rescue.log rescue.py
+bash review.sh full
 echo "All outputs matched."

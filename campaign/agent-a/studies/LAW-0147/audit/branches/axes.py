@@ -86,6 +86,25 @@ for f, axis, expect, fixed in [('1110', 22, (1, 0, 2), [19, 22]),
     print('Terms in a, square, checked primitive', len(a), len(square), len(z))
     B, C = list(V[1]), list(V[2])
     possible, actual = set(), {}
+    phase_only = {(char(u),r,c) for c,u in enumerate(B) for r,v in enumerate(C)
+                  if tuple((x-y)%3 for x,y in zip(weight(v),weight(u))) in span}
+    def matching(edges, sector):
+        # Maximum number of distinct rows with distinct columns.
+        taken = {}
+        def visit(c, seen):
+            for s,r,j in sorted(edges):
+                if s != sector or j != c or r in seen:
+                    continue
+                seen.add(r)
+                if r not in taken or visit(taken[r], seen):
+                    taken[r] = c
+                    return True
+            return False
+        return sum(visit(c,set()) for c in range(len(B)))
+    upper = tuple(matching(phase_only,k) for k in (0,2,1))
+    print('Weight-only maximum matching',upper)
+    if f == '1110':
+        assert upper == (2,2,2)
     for c, u in enumerate(B):
         assert V[1][u] == {u: 1} and u[2] == 0
         p = include(u)
@@ -102,11 +121,13 @@ for f, axis, expect, fixed in [('1110', 22, (1, 0, 2), [19, 22]),
             assert char(v) == char(u)
             actual[char(u),C.index(v),c] = coeff
     assert possible == set(actual)
+    assert all(B[c][1] == 10 for _,_,c in phase_only-possible)
+    print('Protected slots removed',sorted(phase_only-possible))
     print('Allowed (character,row,column), leading values',
           [(e, str(actual[e])) for e in sorted(possible)])
     assert len({r for _,r,c in possible}) == len({c for _,r,c in possible}) == len(possible)
     ranks = tuple(sum(h == j for h,_,_ in possible) for j in (0,2,1))
     assert ranks == expect
     p = tuple(n-r for n,r in zip((6,4,4), ranks))
-    beta = tuple(3*(p[i]+p[j]) for i,j in ((1,2),(0,2),(0,1)))
+    beta = tuple(3*(p[i]+p[j]) for i,j in ((1,2),(0,1),(0,2)))
     print('Exact formal ranks', ranks, 'pairs', p, 'conditional b', beta)

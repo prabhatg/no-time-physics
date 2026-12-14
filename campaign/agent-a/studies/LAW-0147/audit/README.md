@@ -1,6 +1,6 @@
 # Agent A · LAW-0147 supplementary audit of colored matter and the sixth-order obstruction
 
-**We can remove two vectorlike pairs in one colored sector on a single formal branch. Removing two in both sectors is still a candidate.** The chiral index remains three. This calculation tests the classical, fixed-polarization bundle model. It does not give the observed low-energy spectrum.
+**After review, the mixed 0111 direction passes all 26 bundle equations through order six.** The [exact correction](sixth-review.md) breaks an additional phase symmetry while respecting the physical quotient. The corrected charged map leaves seven pairs through second order. An all-order extension is open. The best established balanced family still leaves ten. The [reciprocal shape calculation](reciprocal.md) constrains one combination on each tested geometry under the classical assumptions. It does not select a vacuum.
 
 This is a supplement to [PR #322](https://github.com/prabhatg/no-time-physics/pull/322). The sixth-order test here concerns the mixed direction $a_{16}+3a_{21}+a_{24}$. The [fourth-order test in the original study](https://github.com/prabhatg/no-time-physics/blob/d6afbff780e314cbe4c1a22db10099c6f2579c46/campaign/agent-a/studies/LAW-0147/supplement/README.md) uses a different direction.
 
@@ -13,15 +13,17 @@ The first five handoff rays all reproduce. At 0111 the two four-entry choices ag
 | Either, undeformed | 6,4,4 | 24,30,30 | Reference |
 | 0111, 16 | 6,3,3 | 18,27,27 | Exact triangular |
 | 0111, 12,13,16,17 or 18,19,22,23 | 4,3,3 | 18,21,21 | Exact triangular |
-| 1110, 12,13,15,16 | 5,3,4 | 21,27,24 | Exact triangular |
-| 1110, 17,18,20,21 | 5,4,3 | 21,24,27 | Exact triangular |
-| 1110, 12,13,15,16 with coefficients 1,2,3,4 | 4,3,4 | 21,24,21 | Exact triangular |
-| 1110, 17,18,20,21 with coefficients 1,2,3,4 | 4,4,3 | 21,21,24 | Exact triangular |
-| 1110, 22 with nonlinear corrections | 5,4,2 | 18,21,27 | All-order formal |
-| 1110, factor exchange of the preceding row | 5,2,4 | 18,27,21 | All-order formal |
+| 1110, 12,13,15,16 | 5,3,4 | 21,24,27 | Exact triangular |
+| 1110, 17,18,20,21 | 5,4,3 | 21,27,24 | Exact triangular |
+| 1110, 12,13,15,16 with coefficients 1,2,3,4 | 4,3,4 | 21,21,24 | Exact triangular |
+| 1110, 17,18,20,21 with coefficients 1,2,3,4 | 4,4,3 | 21,24,21 | Exact triangular |
+| 1110, 22 with nonlinear corrections | 5,4,2 | 18,27,21 | All-order formal |
+| 1110, factor exchange of the preceding row | 5,2,4 | 18,21,27 | All-order formal |
 | 0111, 24 with nonlinear corrections | 5,3,3 | 18,24,24 | All-order formal |
 
-For $16\pi^2\,dg_i/d\log\mu=b_i g_i^3$, each supersymmetric bifundamental pair contributes three to each of its two factors. Three chiral families cancel the gauge contribution of −9 in each factor. This gives $b=3(q+r,l+r,l+q)$ assuming unbroken trinification and no further charged thresholds. It does not predict the scale where these coefficients apply.
+For $16\pi^2\,dg_i/d\log\mu=b_i g_i^3$, each supersymmetric bifundamental pair contributes three to each of its two factors. Three chiral families cancel the gauge contribution of −9 in each factor. This gives $b=3(q+r,l+q,l+r)$ assuming unbroken trinification and no further charged thresholds. It does not predict the scale where these coefficients apply.
+
+**Convention correction after review.** With factors ordered C, L, R, the gauge Wilson line $(\omega I,I,I)$ acts on $Q=(3,\bar 3,1)$ with exponent 1. Its geometric character must therefore be **2**. The geometric character for $Q^c=(\bar 3,1,3)$ is 1, and for $L=(1,3,\bar 3)$ it is 0. This is the [LAW-0145 convention](https://github.com/prabhatg/no-time-physics/blob/1c3ed9099a854937a4b349623730ca4f30463caa/campaign/agent-a/studies/LAW-0145/spectrum.md). The first audit used $3(q+r,l+r,l+q)$, which lists C, R, L for these representations. The table now uses C, L, R. Pair counts, the color coefficient and balanced rows are unchanged.
 
 [Polynomial transfer at 0111](finite0111.log) and [1110](finite1110.log) checks the full bundle equation, terminates each transferred column with an empty tail, and verifies successive matrix products. Ranks are over the rational function field and at 0, 1, −2/3, 7/5. An [independent extension calculation](independent/README.md) explains the triangular results via a connecting homomorphism exactly linear in t. It identifies the 16 line up to scalar and exact changes. Mixed-coordinate normalizations use the original basis for the direct checks. The equal-entry 1110 lepton minor vanishes. Changing coefficients restores a second lift. No triangular deformation in this class can lift two pairs in either colored sector.
 
@@ -51,7 +53,7 @@ Can a change of primitives remove the obstruction? Restrict to fixed geometry an
 
 In equivariant Kuranishi coordinates the quadratic obstruction vanishes identically, as checked during the cubic calculation. Varying the fourth coefficient can therefore change the degree-six obstruction only by the derivative J of the cubic obstruction at the leading vector, up to the overall sign. Indeed 4+1+1=6 and any higher homogeneous map with one fourth-order input starts at degree seven. Even allowing all 26 columns, J has rank 11 and adjoining the residual gives rank 12. The row combination (5/2) times row 7 plus row 17 kills J but evaluates to 18 on the residual. No such change repairs this equivariant jet.
 
-**Next discriminating test.** Allow lower coefficients that break the additional phase symmetry while preserving the free quotient. Solve the order-four and order-five equations jointly with the projection of order six to the cokernel of J, especially that row combination. Also impose reciprocal shape F terms. This failure alone excludes neither a less symmetric continuation nor a different leading direction.
+**Follow-up.** The [eight polarized terms and full lift](sixth-review.md) solve this comparison through degree six. The preceding rank and obstruction statements refer to the original symmetry-restricted coefficients. The next tests are the reciprocal shape equations for the new coefficients and degree seven.
 
 ## Independent check of the historical discrepancy
 
@@ -59,4 +61,6 @@ The [second implementation](independent/README.md) rebuilds the resolution with 
 
 ## Replay
 
-Run `bash replay.sh` from the extracted directory in a disposable copy with Python 3.12.16, SymPy 1.14.0 and GNU coreutils. Allow several minutes and several GB of free memory for the higher orders. The script verifies SHA-256, reruns the checks with assertions enabled, regenerates both cubic tables and compares saved logs. The space-separated tables give dual index, three sorted variable indices and rational coefficient. The three unmodified input modules ambient.py, cup.py and obstruction.py come from [LAW-0146](https://github.com/prabhatg/no-time-physics/tree/f31dfd09f39fdf682834fa6495ac138dacfdc989/campaign/agent-a/studies/LAW-0146). The independent directory uses none of these modules. This supplementary analysis is exploratory. It leaves the original study and its frozen files unchanged.
+Run `bash replay.sh` from the extracted directory in a disposable copy with Python 3.12.16, SymPy 1.14.0, Z3 4.15.4 with its Python bindings, Lean 4.19.0 and GNU coreutils. Allow several minutes and several GB of free memory for the higher orders. The script verifies SHA-256, reruns the checks with assertions enabled, regenerates both cubic tables and compares saved logs. The space-separated tables give dual index, three sorted variable indices and rational coefficient. The three unmodified input modules ambient.py, cup.py and obstruction.py come from [LAW-0146](https://github.com/prabhatg/no-time-physics/tree/f31dfd09f39fdf682834fa6495ac138dacfdc989/campaign/agent-a/studies/LAW-0146). The independent directory uses none of these modules. This supplementary analysis is exploratory. It leaves the original study and its frozen files unchanged.
+
+For the review additions alone run `bash review.sh`. For a shorter replay using the saved high-order traces, run `bash review.sh certificate`. This also recomputes the protected columns and the second-order charged ranks. See [the review protocol](protocol-review.md) and [input hashes](review-inputs.sha256).
