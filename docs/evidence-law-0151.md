@@ -1,0 +1,7 @@
+# LAW-0151 · Masses and three-family chirality
+
+**VERIFIED within the resolved models.** The independent transfer reproduces the cubic L pivot and its zero control. The strict neutral 0111 representatives leave ten or more extra pairs. The two historical charged alignments have restricted formal branches retaining four Q and four up pairs. With charged fields leading, the sharp second-order spectator ranks are three each after the cubic F equations. The saturating jet has no claimed all-order lift.
+
+**VERIFIED within the local classical family.** In example {6732, 2, 1} the missing invariant shape lifts both Higgs pairs together. Projected residue products give quark ranks two and one at the generic split point and nonzero baryon and lepton couplings. **CONDITIONAL** The tree exchange has no three-dimensional lepton kernel for a finite positive right-down propagator. **UNRESOLVED** Physical scales, proton lifetime, moving joint solutions, and a viable unified vacuum. Test simultaneous neutral, charged and shape tangents with the exterior-square down map next. Manuscript on hold.
+
+[Report and thresholds](../campaign/agent-a/studies/LAW-0151/README.md) · [Geometry](../campaign/agent-a/studies/LAW-0151/benchmark.md) · [Adversarial review and Agent B prompt](../campaign/agent-a/studies/LAW-0151/review.md) · [Replay ZIP](../campaign/agent-a/archives/LAW-0151.zip) · [SHA-256](../campaign/agent-a/archives/LAW-0151.sha256) · [Clean log](../campaign/agent-a/archives/LAW-0151-clean.log) · [Previous](evidence-law-0150-review.md)
