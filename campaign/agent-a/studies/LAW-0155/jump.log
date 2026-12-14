@@ -1,0 +1,7 @@
+acyclic pair 3 1 (-1, 1, -1, 1) complement (1, -1, 1, -1)
+acyclic pair 3 2 (-1, -2, 1, 2) complement (1, 2, -1, -2)
+acyclic pair 3 4 (1, 2, -1, -2) complement (-1, -2, 1, 2)
+acyclic pair 3 5 (1, 2, -2, -1) complement (-1, -2, 2, 1)
+control 12 has both pages. No assumption on their map
+TFF, TT against triple primitive, TTTF: UNSAT. Expanded fiber controls pass
+31 nonempty common coordinate supports tested. Only size five survives
