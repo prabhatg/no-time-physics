@@ -1,0 +1,14 @@
+== bare (Abelian locus)
+up Yukawa 10_a 10_b H_u, rows a=3,4,5: ['011', '100', '100']
+down Yukawa 10_a 5bar_f H_d, rows a=3,4,5, cols (F12,F45): ['00', '10', '10']  -> down rank <= 1
+mu terms H_u H_d: {('Hu34', 'Hd34'): True, ('Hu34', 'Hd35'): False, ('Hu35', 'Hd34'): False, ('Hu35', 'Hd35'): True}
+dimension-4 10_a 5bar 5bar (QLd^c, u^c d^c d^c, LLe^c) allowed: [(3, 'F12', 'F45')]
+dimension-5 10 10 10 5bar (QQQL, u^c u^c d^c e^c) allowed: [(3, 4, 5, 'F12')]
+== with arbitrary singlet dressing
+up Yukawa 10_a 10_b H_u, rows a=3,4,5: ['111', '100', '100']
+down Yukawa 10_a 5bar_f H_d, rows a=3,4,5, cols (F12,F45): ['10', '10', '10']  -> down rank <= 1
+mu terms H_u H_d: {('Hu34', 'Hd34'): True, ('Hu34', 'Hd35'): True, ('Hu35', 'Hd34'): True, ('Hu35', 'Hd35'): True}
+dimension-4 10_a 5bar 5bar (QLd^c, u^c d^c d^c, LLe^c) allowed: [(3, 'F12', 'F12'), (3, 'F12', 'F45')]
+dimension-5 10 10 10 5bar (QQQL, u^c u^c d^c e^c) allowed: [(3, 3, 3, 'F12'), (3, 3, 4, 'F12'), (3, 3, 5, 'F12'), (3, 4, 4, 'F12'), (3, 4, 5, 'F12'), (3, 5, 5, 'F12')]
+example dressings: T3 T3 Hu34 -> {'S53': 1, 'S45': 1} ; Hu34 Hd35 -> {'S45': 1} ; Hu35 Hd34 -> {'S54': 1}
+alpha3^-1(1 TeV) = 11.15; with b3 = 9 above 1 TeV, alpha3^-1 reaches 1 at Lambda/1TeV = 1195
