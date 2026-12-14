@@ -1,6 +1,6 @@
-# Unification status · through LAW-0145
+# Unification status · through LAW-0146
 
-**Three net families do not guarantee only three light families.** In the Wilson-line model our constructed classical singlet directions leave twelve vectorlike pairs. The proposed local obstruction depends on reconciling a 16-versus-20 singlet discrepancy. A unified model still needs vacuum selection and a mechanism for charged masses. Multiple cones are allowed. Time remains secondary.
+**Three net families do not guarantee only three light families.** In the Wilson-line model our constructed classical singlet directions leave twelve vectorlike pairs. A second resolution gives 16 bundle directions in two full-rank examples. Changing the geometry opens colored couplings but both proposed maximizing directions fail a cubic flatness condition. A unified model still needs vacuum selection and a mechanism for charged masses. Multiple cones are allowed. Time remains secondary.
 
 ## What advanced the goal
 
@@ -16,6 +16,7 @@
 | [0143](campaign/agent-a/studies/LAW-0143/README.md) | A chosen Calabi–Yau fixes the massless multiplets and topological couplings. Neutral hypers remain unshifted at linear order. [Unstabilized bicubic](campaign/agent-a/studies/LAW-0143/errata.md) F(r) and S(r) need an independent mass ratio. Their squared relation eliminates r. |
 | [0144](campaign/agent-a/studies/LAW-0144/README.md) | The family formula rewrites the index theorem. A rival keeps the same boundary sources but changes chirality on a [stability locus](campaign/agent-a/studies/LAW-0144/errata.md). The conjugate Yukawa stationary point is a shifted metric property. |
 | [0145](campaign/agent-a/studies/LAW-0145/README.md) | The Wilson projection reproduces the charged spectrum. Our flat family lifts at most two lepton pairs. Absolute one-loop coefficients 24 versus 0 distinguish spectra with identical differences. [Neutral count unresolved](campaign/agent-a/studies/LAW-0145/review.md). |
+| [0146](campaign/agent-a/studies/LAW-0146/README.md) | Direct cup products confirm the full-rank mass ceiling. Two disputed phase sectors vanish. The rank-three cases have 24 and 26 neutral directions. Higher obstructions matter for vacuum selection. |
 
 **Causality is open.** One branch advances locally for either nonzero sign of the correction. Perturbative strings use a higher-spin Regge tower. In the large-volume model KK modes intervene before the nominal inverse square-root scale. Positive large-impact delays [do not settle the UV question](campaign/agent-a/studies/LAW-0143/causality.md).
 
@@ -27,4 +28,4 @@ Gravity propagates in 0138 and in the five-dimensional bulk of 0139. The rigid m
 
 The 0130–0133 percentages are model enumerations or stationary probabilities. The 86.70% in 0138 and 83.93% in 0140 are formula averages. The 11 of 20 certifications are noiseless interval consequences. Selection robustness in 0140 needs over 73.19% coverage under its specified marginals. The clearest held-out **model** transfer is 0131, from two-pulse calibration to a three-pulse order with changed polarization and route. The 0134–0137 profiles, turns and second harmonic supply cross-checks or discriminators under prepared conditions. None is an independent physical observer trial. Local records can replace a time reading for some decisions. The underlying time evolution and preparation remain assumed.
 
-[Next singlet test](campaign/agent-a/studies/LAW-0145/next.md) · [Evidence](docs/evidence.md)
+[Next singlet test](campaign/agent-a/studies/LAW-0146/next.md) · [Evidence](docs/evidence.md)
