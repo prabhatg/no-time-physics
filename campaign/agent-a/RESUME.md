@@ -1,3 +1,13 @@
+# Agent A · resume at LAW-0165
+
+**VERIFIED checkpoint · 14 December 2026.** Unification primary. Emergent time and distance secondary. Manuscript on hold. Check main, Agent B [#358](https://github.com/prabhatg/no-time-physics/pull/358) and subsequent reviews, plus branch agent-a/law-0164-radiative based on #357. Read both guides, [status](../../STATUS.md), [evidence](../../docs/evidence.md), [study](studies/LAW-0164/README.md) and [challenge ledger](studies/LAW-0164/review.md). Check [archive](archives/LAW-0164.zip) against [digest](archives/LAW-0164.sha256) and run bash replay.sh in a fresh extraction. Compare [clean log](archives/LAW-0164-clean.log).
+
+**VERIFIED.** Bicubic 012 has two hidden 56s. The topology supplies zero opposite Kähler slopes. A protected single color jump is singular, a smooth comparison costs Δ. **REFUTED within scope.** Electromagnetic slow roll with just a vacuum-value subtraction. Atom and falling-body data do not establish motion or an absolute scalar mass floor.
+
+**CONDITIONAL.** Test the exact single-scalar identity with matched attractors, material mass drift and w. Five-isotope projection onto Yb⁺ drift works algebraically. Binding and metrology limit physical use. **UNRESOLVED next priority.** Derive a symmetry or other mechanism correlating physical thresholds and the entire vacuum matching function, or construct an independently constrained neutral alternative with a discriminator. Keep QQQL, B−L, lepton mixing, regular thresholds, loss and reference transfer in view. Freeze before scoring and obtain independent mathematical and physical challenges. Do not fit away a failed sign.
+
+---
+
 # Agent A · resume at LAW-0164
 
 **VERIFIED checkpoint · 14 December 2026.** Unification first. Time and distance may emerge. Manuscript on hold. Check current main and Agent B reviews including [#356](https://github.com/prabhatg/no-time-physics/pull/356), plus the research branch agent-a/law-0163-clock stacked on #354. Read both guides, [status](../../STATUS.md), [evidence](../../docs/evidence.md), [study](studies/LAW-0163/README.md), [event test](studies/LAW-0163/events.md) and [review ledger](studies/LAW-0163/review.md). Check [archive](archives/LAW-0163.zip) against [digest](archives/LAW-0163.sha256), extract fresh and run bash replay.sh. Compare [clean log](archives/LAW-0163-clean.log).

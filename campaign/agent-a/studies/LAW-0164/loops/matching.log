@@ -1,0 +1,24 @@
+before vacuum subtraction 6*L**2 - 16*L + 18 + 2/eps - 6/eps**2
+fixed pole -6*L**2 + 12*L + 2
+finite roots, derivative squared 192
+K eV4 [ 5016068 , 5016069 ] x 10^ 11
+slope eV4 [ 802570 , 802571 ] x 10^ 7
+K/rho [ 200642 , 200643 ] x 10^ 23
+slope/rho [ 321028 , 321029 ] x 10^ 18
+epsilonV (value reset) [ 2576480 , 2576481 ] x 10^ 40
+mass^2/H^2 linear inverse alpha [ 1078655 , 1078656 ] x 10^ 13
+max d_e abs if epsilonV <=1 [ 996796 , 996797 ] x 10^ -34
+max A per year for unit budget (local) [ 3488788 , 3488789 ] x 10^ -45
+rate of V/rho per H (central) [ 280446 , 280447 ] x 10^ 15
+TeV cutoff slope/rho proxy [ 405284 , 405285 ] x 10^ 46
+abs d_l/d_e to offset at leading order [ 2904287 , 2904288 ] x 10^ -10
+slope vs LAW163 source [ 1048903 , 1048904 ] x 10^ 20
+residual/rho through order 0 [ 2804461 , 2804462 ] x 10^ 14
+residual/rho through order 1 [ 391990 , 391991 ] x 10^ 7
+residual/rho through order 2 [ 5479004 , 5479005 ] x 10^ -2
+residual/rho through order 3 [ 765821 , 765822 ] x 10^ -9
+residual/rho through order 4 [ 1070418 , 1070419 ] x 10^ -17
+no c1, absolute epsilonV slope test unsat
+null sat
+free c1 restores zero slope sat
+constant + c1 do not remove curvature unsat
