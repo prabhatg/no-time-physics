@@ -1,0 +1,37 @@
+Supplement replay against a clean copy of the LAW-0147 inputs
+../ambient.py input matches
+../charged.py input matches
+../charts.py input matches
+../closure.py input matches
+../components1110.py input matches
+../cubic.py input matches
+../cup.py input matches
+../incidence.py input matches
+../joint.py input matches
+../limit.py input matches
+../local1110.py input matches
+../motion.py input matches
+../observer.py input matches
+../obstruction.py input matches
+../p1_independent.py input matches
+../report0111.py input matches
+../solver.py input matches
+../triangular.py input matches
+../twist.py input matches
+../witness.py input matches
+../components0111.csv input matches
+../couplings.csv input matches
+../cubic0111.csv input matches
+../cubic1110.csv input matches
+../quartic0111.csv input matches
+../quartic1110.csv input matches
+../observer.log input matches
+First.lean input matches
+figure.py input matches
+exchange.py input matches
+fourth.py input matches
+First.log output identical
+forecast.png output identical
+exchange.log output identical
+fourth.log matches initial computation through cokernel witness
+direct left-associated trace on 8 agrees
