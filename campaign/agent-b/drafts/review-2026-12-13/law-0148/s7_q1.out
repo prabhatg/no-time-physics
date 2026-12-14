@@ -1,0 +1,26 @@
+order 2 exact, primitive terms [8631, 48, 440] 12 s
+order 3 exact, primitive terms [32176, 1220, 4123] 24 s
+order 4 exact, primitive terms [107065, 10055, 19745] 83 s
+order 5 class rows [[(13, '-170'), (15, '26'), (23, '8'), (25, '104')], [(13, '60'), (15, '-9'), (23, '-3'), (25, '-36')], []] | raw residue agrees True
+repaired order 5 at order 3
+order 2 exact, primitive terms [8631, 48, 440] 196 s
+order 3 exact, primitive terms [32548, 1356, 4123] 209 s
+order 4 exact, primitive terms [108161, 10490, 19745] 272 s
+order 5 exact, primitive terms [358073, 49189, 91574] 550 s
+order 6 class rows [[(1, '28'), (7, '-8'), (17, '20'), (22, '-28')], [], [(1, '-9')]] | raw residue agrees True
+repaired order 6 at order 4
+order 2 exact, primitive terms [8631, 48, 440] 1063 s
+order 3 exact, primitive terms [32548, 1356, 4123] 1075 s
+order 4 exact, primitive terms [109449, 10490, 20705] 1139 s
+order 5 exact, primitive terms [365088, 49189, 93935] 1428 s
+order 6 exact, primitive terms [1120083, 214150, 356631] 2593 s
+streamed products with A_1 done 2643 s
+streamed products with A_2 done 2706 s
+streamed products with A_3 done 2764 s
+streamed products with A_4 done 2819 s
+streamed products with A_5 done 2872 s
+streamed products with A_6 done 2919 s
+point q = 1 passive (y0,y3,y4,y6,y7,y8,y9,y14) = ['0', '0', '0', '0', '0', '0', '0', '0']
+raw Serre rows of R7: [(3, '-4593*theta**2/8 + 9*theta/2 + 228'), (5, '1365*theta**2/8 + 9*theta/2 - 116'), (8, '159/2'), (10, '177/2'), (12, '7'), (14, '-2'), (16, '-81*theta**2/2'), (19, '-63*theta**2/2'), (21, '59*theta**2/2 - 4*theta - 32/3'), (24, '-210*theta**2 + 12*theta + 32')]
+<a,R7> = R16 + 3 R21 + R24 = -162*theta**2   (prediction -162*theta**2)
+done 2919 s
