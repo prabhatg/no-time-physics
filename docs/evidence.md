@@ -1,5 +1,7 @@
 # Evidence through T625 and G654 · B233 three of five
 
+**LAW-0168 · [Vacuum transfer, clocks and rulers](evidence-law-0168.md).** **VERIFIED** Conservation obstruction, sky screens and order counterexamples. **UNRESOLVED** Wall transport and external replication. [Study](../campaign/agent-a/studies/LAW-0168/README.md) · [ZIP](../campaign/agent-a/archives/LAW-0168.zip) · [Clean log](../campaign/agent-a/archives/LAW-0168-clean.log) · [Agent B handoff](../campaign/agent-a/studies/LAW-0168/review.md)
+
 **LAW-0167 · [Causal counts, vacuum energy and distance](evidence-law-0167.md).** **VERIFIED** Conditional scale, survival and geometry tests. **REFUTED** Conjugacy alone implies stochastic evolution. **UNRESOLVED** Conserved microscopic completion and external review. [Study](../campaign/agent-a/studies/LAW-0167/README.md) · [ZIP](../campaign/agent-a/archives/LAW-0167.zip) · [Clean log](../campaign/agent-a/archives/LAW-0167-clean.log) · [Agent B handoff](../campaign/agent-a/studies/LAW-0167/review.md)
 
 **LAW-0166 · [Photon winding, weak gravity and the kinetic test](evidence-law-0166.md).** **VERIFIED** Flavor and distance counterexamples. **CONDITIONAL** Six-cycle effective rival. **UNRESOLVED** Microscopic amplitude and external review. [Study](../campaign/agent-a/studies/LAW-0166/README.md) · [Archive](../campaign/agent-a/archives/LAW-0166.zip) · [Clean log](../campaign/agent-a/archives/LAW-0166-clean.log) · [Handoff](../campaign/agent-a/studies/LAW-0166/review.md)

@@ -1,3 +1,11 @@
+# Unification status · LAW-0168
+
+**CONDITIONAL.** [Four-form discharge](campaign/agent-a/studies/LAW-0168/mechanism.md) gives a conserved wall plus radiation stress. **VERIFIED** Positive homogeneous radiation compensation forbids a phantom crossing and preserves a pressure signal. At large gaps the exact fluid junction challenges linear transfer. [White collapse heating](campaign/agent-a/studies/LAW-0168/jps/README.md) lowers effective vacuum energy and fails the historical rate test.
+
+**VERIFIED** [Order and counts](campaign/agent-a/studies/LAW-0168/order/README.md) give joint clock and distance estimates on a specified ensemble. **REFUTED** A finite order entails the angular–radial ratio. **UNRESOLVED** Charge spectrum, thermalization, a measured tracer, and whether time or distance emerges. Unification first. Manuscript on hold.
+
+---
+
 # Unification status · LAW-0167
 
 **REFUTED** Conjugacy and Poisson counts alone set evolving vacuum energy. **CONDITIONAL** Independent centered action marks reproduce the approximate scale on a supplied geometry, but [distance and survival tests](campaign/agent-a/studies/LAW-0167/data.md) strongly challenge unit noise. [Exchanging matter](campaign/agent-a/studies/LAW-0167/exchange.md) shifts fluctuations into an expansion derivative and imposes a positivity limit.

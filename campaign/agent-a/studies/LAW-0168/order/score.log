@@ -1,0 +1,17 @@
+d mean method | within25,returned,overestimate | per-target hits | paired hits/48
+2 512 chain | 94 96 18 | 46 48 | 46
+2 512 lens | 96 96 62 | 48 48 | 48
+2 512 RW | 0 0 0 | 0 0 | 0
+2 2048 chain | 96 96 24 | 48 48 | 48
+2 2048 lens | 96 96 55 | 48 48 | 48
+2 2048 RW | 0 0 0 | 0 0 | 0
+4 512 chain | 75 96 21 | 30 45 | 28
+4 512 lens | 84 96 44 | 43 41 | 38
+4 512 RW | 48 75 62 | 24 24 | 14
+4 2048 chain | 89 96 16 | 42 47 | 41
+4 2048 lens | 96 96 47 | 48 48 | 48
+4 2048 RW | 82 84 52 | 43 39 | 34
+all four pass 2 512 46 / 48
+all four pass 2 2048 48 / 48
+all four pass 4 512 22 / 48
+all four pass 4 2048 41 / 48
