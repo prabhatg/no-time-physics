@@ -1,0 +1,28 @@
+== 1. Consistency identity: symbolic derivation ==
+D'/(E B')^2 = 1/(M**2*c**2) -> independent of n: True
+same structure for ln(alpha): LAW-0163 eta(1+w) relation is the alpha-channel instance
+== 2. Trial history (own RK4, shooting on flatness) ==
+H today 1.0000000000009193   offset fraction C/rho_c 0.14735967003500736
+delta0 = pi/2-theta0 = 0.28555899619990166
+1+w_DE = 0.14212121031594802   1+w_axion alone = 0.1800235216916469
+beta(z=1099) deg = 0.009504
+beta(z=7) deg = 0.009470
+beta(z=1) deg = 0.007599
+tomographic ratio (b1099-b7)/(b1099-b1) = 0.017589793667821055
+required multiplier to reach 0.35 deg: 36.82815789615088
+D'/(E beta')^2 over 0<z<6.4: min 2.96388e+06 max 2.96388e+06 (expect (2pi/alpha)^2*4/3? ->) 987960.5600215796
+== 3. Observability of the identity ==
+beta'(today) deg per ln(1+z): 0.018177664675079086
+== 4. Axion numbers ==
+f_S GeV 1.0961351149212768e+16
+m_a eV (chi^1/4=75MeV) 5.131666638016592e-10   with 75.5MeV/5.70ueV scaling: 5.200088859856814e-10
+H0 eV 1.416972401113664e-33 m_a/H0 3.621571340403934e+23
+Hubble-light bound deg 2.6146924088199506e-22
+extra action b=42: 242.48327829561043
+extra action b=18: 222.5366582728181
+extra action b=54: 245.80771496607582
+primitive action S 257.4432433127047  t 40.97336473882648  f_diag/Mbar 0.004757339348401336  f_diag*S/Mbar 1.224744871391589 (=sqrt(3/2): saturates axion WGC f S <~ Mbar)
+== 5. Trial vs axion WGC and hilltop tuning ==
+f/Mbar=1.00000: |m^2|/H0^2 at extrema = 2.1; WGC needs S<~1; tachyonic growth e^(mu*t) with mu~1.449 H0 over ~1/H0 -> tuning ~e^-1.45 = 10^-0.629
+f/Mbar=0.00476: |m^2|/H0^2 at extrema = 9.279e+04; WGC needs S<~210.2; tachyonic growth e^(mu*t) with mu~304.6 H0 over ~1/H0 -> tuning ~e^-305 = 10^-132
+f/Mbar=0.00388: |m^2|/H0^2 at extrema = 1.392e+05; WGC needs S<~257.4; tachyonic growth e^(mu*t) with mu~373.1 H0 over ~1/H0 -> tuning ~e^-373 = 10^-162
