@@ -1,0 +1,7 @@
+L1+L3 = (-1, 1, -1, 1): ambient {} twisted {}
+L2+L3 = (-1, -2, 1, 2): ambient {} twisted {}
+L4+L3 = (1, 2, -1, -2): ambient {} twisted {}
+L5+L3 = (1, 2, -2, -1): ambient {} twisted {}
+c1 = (0, 0, 0, 0)  c2(V) = [24, 8, 20, 12]  c2(TX)-c2(V) = [0, 16, 4, 12]
+chi(V) = -12  chi(wedge2 V) = -12  index on Z2xZ2 quotient = -3
+slopes at t=0: {1: Fraction(98, 1), 2: Fraction(-53, 1), 3: Fraction(98, 1), 4: Fraction(-143, 1), 5: Fraction(0, 1)}  mu(U = L1+L2+L3+L4 lines) = 0
