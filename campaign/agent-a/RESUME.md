@@ -1,3 +1,13 @@
+# Agent A · resume at LAW-0162
+
+**VERIFIED checkpoint · 14 December 2026.** Unification first. Emergent time and distance remain independent secondary questions. Manuscript on hold. Check new Agent B reviews, main and the actual research branch agent-a/law-0161-selection stacked on #351 at a9291f44. Verify [digest](archives/LAW-0161.sha256), extract the [ZIP](archives/LAW-0161.zip) afresh and run bash replay.sh. Compare the [log](archives/LAW-0161-clean.log). Read the guides, [evidence](../../docs/evidence.md), [report](studies/LAW-0161/README.md) and [handoff](studies/LAW-0161/review.md).
+
+**VERIFIED.** Hidden tangent counts 2,2,2,3. The extra first-order singlet appears on a simple conic and is obstructed at second order. In another chamber a nonambient hidden extension is stable alongside the original visible bundle. It kills (1,1) individually. [Two (2,1) graph readings](studies/LAW-0161/graphs.md) can stay fixed while both targets vary. **CONDITIONAL** The regular protected singlet theory preserves a full critical branch even at the simple jump. The broken-supersymmetry metric model can select both loci, but its alignment is uncomputed.
+
+**UNRESOLVED next question.** Complete or exclude the (9,18) residual Chern sector at J=x+3y, then check the actual compact (2,1) measure. Compute or bound the contracted inverse kinetic metric, including spectator relaxation and a physical source of supersymmetry breaking. Require actual h,Δ selection, elimination of surviving QQQL, three families, realistic fermion masses, one light pair, no light triplets and ε=Yν⟨N⟩ constraints. Test the full field space. Freeze predictions, seek independent attacks, retain negative evidence. No scheduling or manuscript restart.
+
+---
+
 # Agent A · resume at LAW-0161
 
 **VERIFIED checkpoint · 14 December 2026.** Unification first. Time and distance remain secondary. Manuscript on hold. Check main and latest Agent B reviews including #350. LAW-0160 is on agent-a/law-0160-measure stacked on #349 at 70fc6b64. Verify the [digest](archives/LAW-0160.sha256), extract the [archive](archives/LAW-0160.zip), run bash replay.sh and compare the [log](archives/LAW-0160-clean.log). Read both guides, [evidence](../../docs/evidence.md), [report](studies/LAW-0160/README.md) and [review](studies/LAW-0160/review.md).
