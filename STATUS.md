@@ -1,3 +1,11 @@
+# Unification status · LAW-0165
+
+**VERIFIED.** The [vacuum split](campaign/agent-a/studies/LAW-0165/split.md) separates the response to a constant from the slope that defeated LAW-0163. **REFUTED** Simple offset removal protects a rolling charged field. The [four-volume reduction](campaign/agent-a/studies/LAW-0165/clocks.md) supplies a time variable but no universal rule converting it to local atomic cycles.
+
+**CONDITIONAL.** For the leading aligned bicubic couplings an angle shielded from QCD is also shielded from photons. A separate [photon-coupled trial](campaign/agent-a/studies/LAW-0165/cosmos.md) predicts a redshift pattern. [Test it](campaign/agent-a/studies/LAW-0165/signatures.md) with independent expansion data. **UNRESOLVED** A microscopic shift direction with the required amplitude and anomaly, residual vacuum energy, observational calibration and the nature of time. Unification first. Manuscript on hold.
+
+---
+
 # Unification status · LAW-0164
 
 **VERIFIED.** In the [bicubic test](campaign/agent-a/studies/LAW-0164/thresholds.md) both boundary cohomological slopes vanish. The protected color jump reaches a singular fixed point in the one-dimensional color dual patch. Relaxing protection gives a smooth simple mass jump. **REFUTED** The unprotected charged rolling benchmark with only a vacuum-value subtraction survives the [electron matching test](campaign/agent-a/studies/LAW-0164/loops/README.md). No universal light-field exclusion follows.
