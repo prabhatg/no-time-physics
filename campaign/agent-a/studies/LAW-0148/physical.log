@@ -1,0 +1,13 @@
+block rank 3 eigenvalue -3 and null direction checked
+hidden term vanishes through all seven orders
+model 0 ranks 11 2 radial -162*r**2*t**7
+cusp nonzero rows {(1, 0): 18*s**12}
+model 1 ranks 11 2 radial -162*r**2*t**7
+cusp nonzero rows {}
+slopes (24, 30, 30) contrast 6 change 0
+slopes (12, 21, 21) contrast 9 change 3
+slopes (18, 21, 21) contrast 3 change -3
+slopes (18, 27, 27) contrast 9 change 3
+mixed vs strict below and at bound unsat sat
+mixed vs pure, calibrated below and at bound unsat sat
+mixed vs pure, unknown common shift, exact overlap sat

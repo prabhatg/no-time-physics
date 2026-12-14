@@ -1,0 +1,56 @@
+LAW-0148 verification
+Full source replay in a fresh temporary directory, prior to final report assembly and separate discriminant check.
+Python 3.12.16
+SymPy 1.14.0 Z3 4.15.4
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+14.2.0
+solver matched
+physical matched
+data matched
+Exclusion matched
+Ramification matched
+Valuation matched
+euler matched
+full.dat matched
+cusp matched
+tensors matched
+fifth.dat matched
+raw matched
+transport-setup matched
+original matched
+rival-setup matched
+sample.log matched
+classify.log matched
+rival.log matched
+Chart.log matched
+transport matched
+chart derivatives matched
+rival matched
+eliminate matched
+checks matched
+LAW-0148 full passed
+
+Clean certificate replay from the final ZIP, including the discriminant. The cochain source and raw results are shared with the full run.
+c1e096324187878c468b092b98e50e11fb13e196595c35bbf7a8e00c2107bc93  LAW-0148.zip
+Python 3.12.16
+SymPy 1.14.0 Z3 4.15.4
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+14.2.0
+solver matched
+discriminant matched
+physical matched
+data matched
+Using archived trace data and chart tensors
+Exclusion matched
+Ramification matched
+Valuation matched
+transport-setup matched
+rival-setup matched
+euler matched
+classify.log matched
+rival.log matched
+Chart.log matched
+chart derivatives matched
+eliminate matched
+checks matched
+LAW-0148 certificate passed

@@ -1,0 +1,6 @@
+'Fixed0111.euler' does not depend on any axioms
+'Fixed0111.excludes' does not depend on any axioms
+'Fixed0111.solveRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fixed0111.converseRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fixed0111.weighted' depends on axioms: [propext, Quot.sound]
+'Fixed0111.affineRank' depends on axioms: [propext, Classical.choice, Quot.sound]
