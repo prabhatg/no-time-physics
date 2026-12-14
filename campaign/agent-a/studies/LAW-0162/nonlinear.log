@@ -1,0 +1,11 @@
+corner Matrix([[-23, 15, 21, -14], [-17, 1, -15, 26], [-14, -4, -21, -28], [25, 26, 3, -30]]) det -1435428
+01/02 minus identities 1 18
+plus identities 9
+01/02 minus identities 2 18
+odd order ['1001', '1010', '1012', '1021', '1100', '1102', '1111', '1120', '1122', '1201', '1210', '1212', '1221']
+arc [-t**2, -t**2, 0, 0, -t**2, 0, 6757*t**3/478476, 0, -t**2, 0, 0, -t**2, -t**2]
+det constant -6757/478476 Z constant 6757/478476
+Jacobian determinant -6757*t**26/478476
+rank/det 10009 13 8288
+rank/det 10039 13 6402
+projected null unsat

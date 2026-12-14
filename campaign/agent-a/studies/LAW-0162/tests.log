@@ -1,0 +1,48 @@
+Z3 4.15.4
+charge bound unsat
+cancellation unsat
+monad source mismatch unsat
+mirror projection unsat
+rank transport unsat
+singular control sat
+row -3 -3 0 exhausted unsat
+row -3 0 0 exhausted unsat
+row -2 -2 0 exhausted unsat
+row -1 -1 7 exhausted unsat
+row 0 -3 0 exhausted unsat
+row 0 0 0 exhausted unsat
+1 dual sections 18 kill 0
+2 dual sections 11 kill 0
+3 dual sections 4 forced mirrors >= 5
+cannot miss all 3 0 unsat
+cannot miss all 3 1 unsat
+cannot miss all 3 2 unsat
+cannot miss all 3 3 unsat
+cannot miss all 3 4 unsat
+cannot miss all 3 5 unsat
+cannot miss all 3 6 unsat
+cannot miss all 3 7 unsat
+cannot miss all 3 8 unsat
+4 dual sections 1 forced mirrors >= 8
+cannot miss all 4 0 unsat
+cannot miss all 4 1 unsat
+cannot miss all 4 2 unsat
+cannot miss all 4 3 unsat
+cannot miss all 4 4 unsat
+cannot miss all 4 5 unsat
+cannot miss all 4 6 unsat
+cannot miss all 4 7 unsat
+cannot miss all 4 8 unsat
+5 dual sections 10 kill 0
+6 dual sections 1 forced mirrors >= 8
+cannot miss all 6 0 unsat
+cannot miss all 6 1 unsat
+cannot miss all 6 2 unsat
+cannot miss all 6 3 unsat
+cannot miss all 6 4 unsat
+cannot miss all 6 5 unsat
+cannot miss all 6 6 unsat
+cannot miss all 6 7 unsat
+cannot miss all 6 8 unsat
+7 dual sections 10 kill 0
+total solver calls 46

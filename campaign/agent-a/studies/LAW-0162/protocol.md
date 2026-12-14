@@ -1,0 +1,11 @@
+# LAW-0162 · Frozen bicubic tests
+
+**CONDITIONAL mechanism.** At large radius use holomorphic Chern–Simons. Seek a visible mixed Hessian whose shape normal is the weak mass derivative and whose Serre partner changes Δ. Inputs are the free bicubic, map, three-family chirality and Wilson data of LAW-0158. The held-out outputs are exact holomorphic ranks and kernels over characteristic zero, with independent finite-prime certificates at 10009 and 10039 where applicable. Neither observer clocks nor laboratory measurements enter these dimensionless tests.
+
+**UNRESOLVED forecasts before scoring.** I predict no successful pair in these families.
+
+1. Preserve the actual two-row Yukawa presentation and enlarge the monad by equal split source and middle summands. Test the old map at its stable point, including nonambient complexes with nonzero composition proportional to P upstairs. Try to evade by allowing a noninvertible cancellation block. Test the dual construction. Require stability and both physical derivatives after all spectators move.
+2. Drop the old map and test genuine relation monads with one incoming and one outgoing line separated by (3,3), six intermediate lines between them, c₁=0, χ=−27 and its dual, effective anomaly budget and deck descent. Test whether varying the maps absorbs arbitrary invariant δP. No prescribed integer cutoff. Enlarge the scan if the small class fails.
+3. Test visible extensions on common line-sum walls without a charge cutoff. Include generic stability and shape jumps separately. Compute all invariant shape responses in the first balanced Koszul channel (−3,3) and its transpose, including rank-changing controls away from the witness. Require a nontrivial comparison to the actual h derivative. A filtered obstruction alone is only an upper bound. The old bundle is the null, a simple determinant jump the positive control, varying a free map at fixed shape the rival.
+
+**UNRESOLVED alternatives.** Independent tetraquadric and fallback tests have separate local forecasts. Preserve failures. No charged spectrum credit for topology alone. An empty family has no Atiyah rank, distinct from a surviving rank-zero object. A stable replacement with a nonzero paired normal matching both targets would reverse the prediction. Other constructions remain open. Manuscript on hold.

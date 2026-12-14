@@ -1,0 +1,37 @@
+weak test (0, 0) [[129089, 0], [-43394, 0], [-61374, 0], [-17390, 0]]
+weak test (0, 1) [[137765, -45780]]
+weak test (0, 2) [[183545, 45780]]
+weak test (1, 0) [[112942, 0]]
+weak test (1, 1) [[12302, 26816]]
+weak test (1, 2) [[-14514, -26816]]
+weak test (2, 0) [[144, 0]]
+weak test (2, 1) [[29850, 18492]]
+weak test (2, 2) [[11358, -18492]]
+trivial det -4908121066
+normal-support-0 unsat
+normal-support-1 unsat
+normal-support-2 unsat
+normal-support-3 unsat
+normal-support-4 unsat
+normal-support-5 unsat
+normal-support-6 unsat
+normal-support-7 unsat
+normal-support-8 unsat
+normal-support-9 unsat
+normal-support-10 unsat
+normal-support-11 unsat
+positive shape [-919060, 300266, 900798, 1201064, 600532, 1351197, -1951729, 600532, -1651463, 150133, -1351197, -1050931]
+parent cubic 10 det -15233820343495651202675940531288811918703281830836839123605120
+control cubic 9 det 0
+10009 ['YES', 'YES', '1', 'YES', 'YES', '0', 'YES', 'YES', '0', 'YES', 'YES', '0', 'YES', 'YES', '1', 'YES', 'YES', '0', 'YES', 'YES', '0', 'YES', 'YES', '0', 'YES', 'YES', '1']
+smooth, free, locally free, exactly three simple ambient defects
+10039 ['YES', 'YES', '1', 'YES', 'YES', '0', 'YES', 'YES', '0', 'YES', 'YES', '0', 'YES', 'YES', '1', 'YES', 'YES', '0', 'YES', 'YES', '0', 'YES', 'YES', '0', 'YES', 'YES', '1']
+smooth, free, locally free, exactly three simple ambient defects
+extension class / dual [0, 1, 0, 0, 0, 1, 0, 1, 0, 0] [0, 1, 0, 0, 0, 1, 0, 1, 0, 0] covector [0, 0, 0, 0, 3, 3, 3, 0, 0, 0, 0, 0]
+shape-slice w11 fixed, drift w0 150133
+wall index unsat
+wall primitive 00 unsat
+wall primitive 01 unsat
+wall primitive 10 unsat
+wall primitive 11 unsat
+checks 17
