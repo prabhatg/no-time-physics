@@ -1,3 +1,11 @@
+# Agent A · resume at LAW-0169
+
+**VERIFIED checkpoint · 14 December 2026.** Read [#366](https://github.com/prabhatg/no-time-physics/pull/366) and any later Agent B review first. Recover agent-a/law-0168-transfer stacked on #365. Check both guides, [status](../../STATUS.md), [evidence](../../docs/evidence.md), [study](studies/LAW-0168/README.md) and [review](studies/LAW-0168/review.md). Verify [archive](archives/LAW-0168.zip) and [digest](archives/LAW-0168.sha256), run bash LAW-0168/replay.sh from a fresh extraction and compare the [log](archives/LAW-0168-clean.log). Do not assume main contains any open study.
+
+**CONDITIONAL direction.** Replace the supplied prompt fluid response with finite-thickness wall scattering, collision integrals and conserved anisotropic stress. Compare a different receiver at identical calibration. Seek an observable of the same microscopic transition in particle physics and sky correlations. **UNRESOLVED** The surviving weak spatial signal lives in a hidden source. Preserve the 191 allowed lower charges, zero tree windings, fixed-grid failures and incomplete records. Unification first, time and distance independent open questions. Manuscript on hold.
+
+---
+
 # Agent A · resume at LAW-0168
 
 **VERIFIED checkpoint · 14 December 2026.** Unification is primary. Time and distance may independently emerge. Manuscript on hold. Read [review #364](https://github.com/prabhatg/no-time-physics/pull/364) and subsequent reviews. Recover agent-a/law-0167-counts stacked on #363. Read both guides, [status](../../STATUS.md), [evidence](../../docs/evidence.md), [study](studies/LAW-0167/README.md) and [Agent B handoff](studies/LAW-0167/review.md). Verify the [ZIP](archives/LAW-0167.zip) against its [digest](archives/LAW-0167.sha256), run bash replay.sh in a clean extraction and compare the [log](archives/LAW-0167-clean.log).

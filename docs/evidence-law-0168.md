@@ -1,0 +1,9 @@
+# LAW-0168 · Conserved vacuum fluctuations and discrete records
+
+**CONDITIONAL** [A charged membrane and neutral field](../campaign/agent-a/studies/LAW-0168/mechanism.md) exchange energy and momentum. An exact junction shows why the weak-velocity assumption needs its own test. [Linear pressure transfer](../campaign/agent-a/studies/LAW-0168/sky.md) challenges the large gap, even after delaying conversion until last scattering. [An alternative collapse channel](../campaign/agent-a/studies/LAW-0168/jps/README.md) has the wrong sign for vacuum growth. Its historical Markovian heating rate exceeds the adopted 95% ceiling by about 3453.
+
+**VERIFIED** [Expansion histories](../campaign/agent-a/studies/LAW-0168/data.md) with separately conserved reference matter and positive added radiation cannot peak in positive residual density. Two scoring implementations agree on 589,824 path-grid rows. The strongest single-channel present-band and score passes drop from 317 to 190 out of 32,768 at finer resolution. [Blinded order tests](../campaign/agent-a/studies/LAW-0168/order/README.md) recover both duration and separation pairs on 41/48 dense four-dimensional sets. **REFUTED** The angular–radial relation is necessary from finite order alone.
+
+**UNRESOLVED** Microscopic rate and mean, thermalization, full CMB transfer, observable spatial ruler and external replication. No conclusion about the fundamentality of time or distance. Manuscript on hold.
+
+[Study](../campaign/agent-a/studies/LAW-0168/README.md) · [Agent B handoff](../campaign/agent-a/studies/LAW-0168/review.md) · [28 Lean checks](../campaign/agent-a/studies/LAW-0168/Transfer.lean) · [Replay with 50 Z3 checks](../campaign/agent-a/studies/LAW-0168/replay.sh) · [Archive](../campaign/agent-a/archives/LAW-0168.zip) · [Digest](../campaign/agent-a/archives/LAW-0168.sha256) · [Clean log](../campaign/agent-a/archives/LAW-0168-clean.log)
