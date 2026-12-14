@@ -1,5 +1,7 @@
 # Evidence through T625 and G654 · B233 three of five
 
+**LAW-0156 · VERIFIED in a revised bicubic monad.** [Full charged ranks and two nonzero color channels](evidence-law-0156.md). **CONDITIONAL** Unbroken B−L forbids the matter trilinear. **UNRESOLVED** Test a map with vanishing mixed color minors and full weak ranks. [Report](../campaign/agent-a/studies/LAW-0156/README.md) · [Proof](../campaign/agent-a/studies/LAW-0156/exchange.md) · [Replay](../campaign/agent-a/archives/LAW-0156.zip) · [Clean log](../campaign/agent-a/archives/LAW-0156-clean.log)
+
 **LAW-0155 · VERIFIED in a stable nonsplit family.** [A surviving Higgs and missing charged masses](evidence-law-0155.md). **REFUTED** Full ranks. **UNRESOLVED** Find a down product outside the shared subbundle with a vanishing matter trilinear. [Study](../campaign/agent-a/studies/LAW-0155/README.md) · [Proof](../campaign/agent-a/studies/LAW-0155/proof.md) · [Replay](../campaign/agent-a/archives/LAW-0155.zip) · [Clean log](../campaign/agent-a/archives/LAW-0155-clean.log)
 
 **LAW-0154 · VERIFIED in row 1486.** [A geometric zero with nonzero replacement](evidence-law-0154.md). **CONDITIONAL** An exact light up Higgs forces rank zero near this split bundle. **UNRESOLVED** Other constructions. [Study](../campaign/agent-a/studies/LAW-0154/README.md) · [Local theorem](../campaign/agent-a/studies/LAW-0154/local.md) · [Replay](../campaign/agent-a/archives/LAW-0154.zip) · [Clean log](../campaign/agent-a/archives/LAW-0154-clean.log)

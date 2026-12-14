@@ -1,0 +1,3 @@
+# LAW-0156 independent physics audit design
+
+**CONDITIONAL hypotheses.** Given the monad in [0911.1569, §5.1](https://arxiv.org/abs/0911.1569), the two prior screens and no cup coefficients, test whether the printed spectrum follows. Challenge the Wilson action by requiring each Spin(10) invariant color and weak coupling to be neutral simultaneously. Test the one-upstairs-Higgs claim against equivariant self-duality and the free quotient. Check all nonnegative-degree neutral singlet dressings, then allow a charged rival. Check slope stability on the equal polarization by determinant twists. Test one cyclic reading of (5.27), and any proposed specializations separately. No fit or tolerance, no vacuum assumption. This audit computes no cup products.

@@ -1,0 +1,6 @@
+'Audit.twist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.oddPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.neutral' depends on axioms: [propext, Quot.sound]
+'Audit.removeCommon' depends on axioms: [propext, Quot.sound]
+'Audit.aligned' depends on axioms: [propext]
+'Audit.forceRankOne' depends on axioms: [propext, Quot.sound]

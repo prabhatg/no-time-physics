@@ -1,0 +1,23 @@
+slope zero at equal radii, C2 and index [20, 12, 20, 12, 8] -12
+156 F13 domain,target,rank 16 12 12
+15607 F13 domain,target,rank 16 12 12
+T1 [1, 1, 1, 1]
+T2 [1, 1, 1, 1]
+T3 [1, 1, 1, 1]
+F25 [2, 2, 2, 2]
+F34 [0, 1, 1, 1]
+S14 [1, 1, 1, 1]
+S15 [2, 2, 2, 2]
+S24 [4, 4, 4, 4]
+S34 [0, 1, 1, 1]
+S35 [3, 3, 3, 3]
+S43 [0, 1, 1, 1]
+S54 [1, 1, 1, 1]
+U [0, 1, 1, 1]
+(0, 1) down T1 F25 H34 [0, 2]
+(0, 1) lepton T1 F25 H34 [0, -2]
+(1, 0) down T1 F25 H34 [2, -2]
+(1, 0) lepton T1 F25 H34 [2, -2]
+(1, 1) down T1 F25 H34 [2, 2]
+(1, 1) lepton T1 F25 H34 [-2, -2]
+all 36 mismatched-character components vanish

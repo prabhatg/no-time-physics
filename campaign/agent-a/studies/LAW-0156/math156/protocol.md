@@ -1,0 +1,3 @@
+# Independent bicubic mathematical audit
+
+**CONDITIONAL design.** The main protocol's monad passes both graph screens. I was given 0911.1569 §5 and the Wilson labels (5.40) with Hu=(2,0) and Hd=(1,0) chosen to make cubic couplings invariant. I have no result matrices. Check (5.27), correcting the apparent row-two sign to enforce (5.26), using a generic invariant bicubic. Eliminate with all monad relations before any character projection. Score the actual projected family products by testing linear independence after reduction. Challenge any proposed replacement by rebuilding the same channels. Expect one upstairs ten cannot give both doublets, as the main protocol warns. Use a full unreduced monomial basis to avoid orbit sign subtleties.
