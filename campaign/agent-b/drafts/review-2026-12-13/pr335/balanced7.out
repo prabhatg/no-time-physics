@@ -1,0 +1,11 @@
+tangent [(12, 6), (14, 3), (16, 1), (18, 3), (20, 4), (21, 3), (24, 1)]
+order 3 all 26 rows zero for all q: True
+order 4 all 26 rows zero for all q: True
+order 5 all 26 rows zero for all q: True
+order 6 all 26 rows zero for all q: True
+S,H from formulas: -6 18
+B construction b equals A add-2: True
+M = U^T R7 (u0,u6,u8,W,r,k,x,v,y): [0, 0, 0, 53, -14/3, 7, -149/2, -16, -177/2]
+v*M_v - W*M_W = -48   (#334 identity: -8*6*27/27 = -48)
+<a,R7> = -218
+at q=-116/15 with random fourth-kernel and fifth additions, M unchanged: True
