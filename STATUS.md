@@ -1,3 +1,11 @@
+# Unification status · LAW-0164
+
+**VERIFIED.** In the [bicubic test](campaign/agent-a/studies/LAW-0164/thresholds.md) both boundary cohomological slopes vanish. The protected color jump reaches a singular fixed point in the one-dimensional color dual patch. Relaxing protection gives a smooth simple mass jump. **REFUTED** The unprotected charged rolling benchmark with only a vacuum-value subtraction survives the [electron matching test](campaign/agent-a/studies/LAW-0164/loops/README.md). No universal light-field exclusion follows.
+
+**CONDITIONAL.** A [two-source identity](campaign/agent-a/studies/LAW-0164/joint.md) cancels the unknown couplings for one canonical scalar. A nuclear mixture can isolate the α direction in the stated charge calculation. **UNRESOLVED** Precision, microscopic matching and a stabilized particle vacuum. The scale factor remains a possible relational clock. Unification first, manuscript on hold.
+
+---
+
 # Unification status · LAW-0163
 
 **VERIFIED scoped no-go record, LAW-0143 through LAW-0162.** Under the individual hypotheses below, none of the tested compactifications both selects the required particle couplings throughout its allowed local vacuum family and reproduces the target spectrum. For the bicubic the two conditions are the light Higgs determinant h(P,f)=0 and Δ=bc₁−ad₁=0 suppressing two right-handed operators. Even jointly they leave QQQL. The tetraquadric tests shape selection on a different space. No identification of its odd coordinates with those two couplings has been derived.
