@@ -1,3 +1,11 @@
+# Unification status · LAW-0166
+
+**VERIFIED.** [Threshold and flavor tests](campaign/agent-a/studies/LAW-0166/matching.md) isolate a normalization loophole and a photon winding constraint. **CONDITIONAL** A [six-cycle effective construction](campaign/agent-a/studies/LAW-0166/potential.md) has the target period and photon weight. **UNRESOLVED** The bicubic supplies neither a demonstrated winding nor the required potential. The full additive weak-gravity test fails.
+
+**VERIFIED conditional prediction.** [A common kinetic energy](campaign/agent-a/studies/LAW-0166/ledger.md) links angular and clock responses, free fall and expansion. [Frozen comparison](campaign/agent-a/studies/LAW-0166/data.md) gives no convincing observational separation from a constant and zero rotation. Unification first. Manuscript on hold.
+
+---
+
 # Unification status · LAW-0165
 
 **VERIFIED.** The [vacuum split](campaign/agent-a/studies/LAW-0165/split.md) separates the response to a constant from the slope that defeated LAW-0163. **REFUTED** Simple offset removal protects a rolling charged field. The [four-volume reduction](campaign/agent-a/studies/LAW-0165/clocks.md) supplies a time variable but no universal rule converting it to local atomic cycles.
