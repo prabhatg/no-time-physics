@@ -1,0 +1,11 @@
+smooth: unit ideal in all 16 charts over GF(32003) and GF(1000003): [(32003, 16), (1000003, 16)]
+P r-even (no odd power of the second coordinate of factor 1): True
+P deck-even (i+j+k+l even): True
+P nonzero at the 16 deck fixed points: True
+rank M = 6 => h1(L^2) = h2(L^2) = 3 on the cover
+invariant h1(L^2) = 2  invariant h2(L^2) = 2
+odd invariant shape coefficients: 13  coordinate directions among them: 0  => odd invariant shape moduli: 13
+extension class [0, 0, 0, 1, 0, 0, 0, 0, 0]: obstruction map on odd moduli has rank 2 -> unpaired odd moduli (flat at quadratic order): 11
+extension class [0, 0, 0, 0, 0, 1, 0, 0, 0]: obstruction map on odd moduli has rank 2 -> unpaired odd moduli (flat at quadratic order): 11
+A dual rows annihilate im M: True
+T from A dual rows and normals (1,3),(3,3): [[-79/153, -19/9], [-53/153, -23/9]]  det 10/17
