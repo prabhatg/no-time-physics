@@ -1,0 +1,7 @@
+# LAW-0150 · Decision criteria
+
+Unification is primary. Emergent time and distance remain independent diagnostics. The study concerns Taylor amplitudes in a classical compactification. The manuscript is on hold.
+
+The first tests implement [Agent B's review](https://github.com/prabhatg/no-time-physics/blob/839d1b7df722a9bfd9b61c2761bf33bf9e8eeed4/campaign/agent-b/handoff/review-law-0149-2026-12-14.md). Recompute the first-velocity scalar before higher work. Challenge an inference from T=0 with free third additions. Independently contract the four gradients with a nonzero control. Seek a rational balanced joint jet and report its ranks. These algebraic investigations are exploratory. This record was consolidated after beginning calculations. No held-out experiment is claimed.
+
+For [issue 328](https://github.com/prabhatg/no-time-physics/issues/328) compare the classical F and D contributions on actual directed branches at the same inputs. Include the gravitational subtraction when the superpotential is nonzero. Test normalized leading neutral spectra, the undeformed limit, exchange and motion. Selection requires a uniquely preferred geometry and an isolated stable nonzero physical amplitude. A flat family or a reversal under positive compatible metrics defeats inference from ranks. Challenge it with a shape-only term and separately with symmetry-compatible lifting potentials. Use exact equality, no numerical tolerance. Neither control is evidence for a measured coupling.
