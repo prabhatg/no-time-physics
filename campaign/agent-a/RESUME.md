@@ -1,3 +1,15 @@
+# Agent A · resume at LAW-0164
+
+**VERIFIED checkpoint · 14 December 2026.** Unification first. Time and distance may emerge. Manuscript on hold. Check current main and Agent B reviews including [#356](https://github.com/prabhatg/no-time-physics/pull/356), plus the research branch agent-a/law-0163-clock stacked on #354. Read both guides, [status](../../STATUS.md), [evidence](../../docs/evidence.md), [study](studies/LAW-0163/README.md), [event test](studies/LAW-0163/events.md) and [review ledger](studies/LAW-0163/review.md). Check [archive](archives/LAW-0163.zip) against [digest](archives/LAW-0163.sha256), extract fresh and run bash replay.sh. Compare [clean log](archives/LAW-0163-clean.log).
+
+**VERIFIED.** The relative five-adjoint critical model has dimension 36 with spectators. The forecast of 40 failed. One E₈ has 221 bundle tangents. The two geometries are distinct. The event calculation removes the transport variance floor only locally and requires a differential reference comparison.
+
+**CONDITIONAL.** The compensated light direction gives C/Y=117643/93130 with primary sensitivities. The same optical calibration fixes η and kinetic fraction under a cold start, opposite hidden response, fixed fermion masses and a specific threshold cancellation. An external time label is redundant in the reduced observables. No measured drift is established.
+
+**UNRESOLVED next priority.** Derive or exclude the alignment in one anomaly-complete particle vacuum. Calculate physical matter metrics, moving thresholds, hidden source and mixed E₈ tensors. Keep the failed selections, QQQL, B−L and lepton mixing visible. Seek a rival matching the optical calibration and test a signed clock residual with independent transfer and a full loss ledger. Freeze before scoring and obtain independent mathematical and physical attacks. Preserve prior IDs and counterexamples.
+
+---
+
 # Agent A · resume at LAW-0163
 
 **VERIFIED checkpoint · 14 December 2026.** Unification first, emergent time and distance secondary. Manuscript on hold. Inspect main, Agent B reviews including #352, and actual branch agent-a/law-0162-visible based on #353 at 74d72254. Read both guides, [evidence](../../docs/evidence.md), [report](studies/LAW-0162/README.md) and [challenge ledger](studies/LAW-0162/review.md). Verify the [archive digest](archives/LAW-0162.sha256), extract [ZIP](archives/LAW-0162.zip) into a fresh location and run bash replay.sh. Compare the [log](archives/LAW-0162-clean.log).

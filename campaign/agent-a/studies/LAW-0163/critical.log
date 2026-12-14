@@ -1,0 +1,19 @@
+corner Matrix([[-23, 15, 21, -14], [-17, 1, -15, 26], [-14, -4, -21, -28], [25, 26, 3, -30]]) det -1435428
+W3 h0*u0*x0 + h0*u2*x2 - h0*v0*y0 - h0*v2*y2 + h1*u1*x0 + h1*u3*x2 - h1*v0*y1 - h1*v2*y3 + h2*u0*x1 + h2*u2*x3 - h2*v1*y0 - h2*v3*y2 + h3*u1*x1 + h3*u3*x3 - h3*v1*y1 - h3*v3*y3
+variables 20 gradient 20
+negative graph residual 1 Matrix([[0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0]])
+negative graph residual 2 Matrix([[0, -u0*x0 - u2*x2 + v0*y0 + v2*y2, 0, 0, 0, 0, 0, -u0*x1 - u2*x3 + v1*y0 + v3*y2, 0], [0, -u1*x0 - u3*x2 + v0*y1 + v2*y3, 0, 0, 0, 0, 0, -u1*x1 - u3*x3 + v1*y1 + v3*y3, 0]])
+reverse with two or three factors forbidden [0, 6, 10, 12, 3, 5] 6
+rank B,W 0 0 active 8 total 32
+rank B,W 0 1 active 11 total 35
+rank B,W 0 2 active 12 total 36
+rank B,W 1 0 active 7 total 31
+rank B,W 1 1 active 10 total 34
+rank B,W 2 0 active 4 total 28
+Singular 0 dim GBsize mult (inc incl B, crit) [16, 11, 16, 12, 59, 16]
+Singular 10009 dim GBsize mult (inc incl B, crit) [16, 11, 16, 12, 59, 16]
+Singular 10039 dim GBsize mult (inc incl B, crit) [16, 11, 16, 12, 59, 16]
+upper unsat
+regular sat
+forced rank unsat
+reverse cut unsat
