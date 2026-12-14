@@ -1,0 +1,17 @@
+ambient quotient dim (f only): 10
+invariant cubic orbits: 12
+rank of the 8 linear forms: 3
+ chi (0, 1) and (0, 2) proportional: True
+ chi (1, 0) and (2, 0) proportional: True
+ chi (1, 1) and (2, 2) proportional: True
+ chi (1, 2) and (2, 1) proportional: True
+rank of the four pair forms: 3
+ three forms omitting pair 0 have rank 3
+ three forms omitting pair 1 have rank 3
+ three forms omitting pair 2 have rank 3
+ three forms omitting pair 3 have rank 3
+witness: forms vanish? {'01': False, '10': True, '11': False, '12': False}  h2 = 2
+ impose () -> forms vanishing 0  h2(X,W) = 0
+ impose (0,) -> forms vanishing 1  h2(X,W) = 2
+ impose (0, 1) -> forms vanishing 2  h2(X,W) = 4
+ impose (0, 1, 2) -> forms vanishing 4  h2(X,W) = 9
