@@ -1,0 +1,11 @@
+# LAW-0163 · A light field from particle couplings to clock records
+
+**VERIFIED.** The [scoped no-go statement](../STATUS.md) retains LAW-0143 through LAW-0162. [Geometry](../campaign/agent-a/studies/LAW-0163/geometry.md) gives a 31-dimensional filtered germ and 36 dimensions in the relative five-factor critical model including reverse modes, four Kähler parameters and the dilaton. **REFUTED** Forecast 40 double-counted four coordinates. [Extra bundle sectors](../campaign/agent-a/studies/LAW-0163/adjoint/README.md) contribute 192 more tangents. **CONDITIONAL** The full one-E₈ relative model has dimension 75–212 before spectator quotient. **UNRESOLVED** Exact full critical locus and the physical vacuum.
+
+**VERIFIED.** The [720 derivatives](../campaign/agent-a/studies/LAW-0163/jets.csv) on the separate bicubic have stacked rank ten. Matter kinetic derivatives remain unknown. [Gravity and quantum reduction](../campaign/agent-a/studies/LAW-0163/dynamics.md) permits a relational clock on one branch. **REFUTED** Generic identification of the gravitational action with every local reading.
+
+**CONDITIONAL outcome (b).** [One optical calibration](../campaign/agent-a/studies/LAW-0163/transfer.md) gives a signed E3/Cs drift −8.59×10⁻¹⁸ per year, Ti–Pt η ≈ −9.70×10⁻¹⁶ and Ωkin ≈ 2.52×10⁻⁷ in a light-field model. The threshold alignment, source and initial state are supplied. Zero drift survives. **UNRESOLVED** A microscopic realization, absolute mass gradients and any detection.
+
+**VERIFIED independent-mark theory.** [B232 extension and 13 area tests](../campaign/agent-a/studies/LAW-0163/events.md) retain T618–T620. The raw variance floor survives. At quadrature local motor subtraction leaves an inverse-square contribution in L. Equal mark weights reduce that variance by factors 5 and 2 on the respective rails. The exact finite design counts failed and erased packets. **UNRESOLVED** Independent reference transfer, physical decoherence and replication by Agent B.
+
+[Report](../campaign/agent-a/studies/LAW-0163/README.md) · [Review and handoff](../campaign/agent-a/studies/LAW-0163/review.md) · [Archive](../campaign/agent-a/archives/LAW-0163.zip) · [Digest](../campaign/agent-a/archives/LAW-0163.sha256) · [Clean replay](../campaign/agent-a/archives/LAW-0163-clean.log)

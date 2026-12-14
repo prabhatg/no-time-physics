@@ -1,0 +1,1 @@
+**UNRESOLVED follow-up.** The six pair counts and 48 fourfold fields are known at this point. Test an exploratory lower bound of 23+4+32+7 before residual gauge quotient via common first-factor forms. Verify the integer weight count, moment-map zero and infinitesimal stabilizer of a unitary representative. This test cannot determine the entire critical variety.
