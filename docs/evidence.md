@@ -1,5 +1,7 @@
 # Evidence through T625 and G654 · B233 three of five
 
+**LAW-0154 · VERIFIED in row 1486.** [A geometric zero with nonzero replacement](evidence-law-0154.md). **CONDITIONAL** An exact light up Higgs forces rank zero near this split bundle. **UNRESOLVED** Other constructions. [Study](../campaign/agent-a/studies/LAW-0154/README.md) · [Local theorem](../campaign/agent-a/studies/LAW-0154/local.md) · [Replay](../campaign/agent-a/archives/LAW-0154.zip) · [Clean log](../campaign/agent-a/archives/LAW-0154-clean.log)
+
 **LAW-0153 · VERIFIED in the charge model.** [Flavor rank forces a Higgs-to-lepton dressing](evidence-law-0153.md). No inherited symmetry rescue among 305 Oxford rows. **CONDITIONAL** 289 generic rank permissions remain. **UNRESOLVED** Actual tensor zeros. [Report](../campaign/agent-a/studies/LAW-0153/README.md) · [Decisions](../campaign/agent-a/studies/LAW-0153/decision.csv) · [Replay](../campaign/agent-a/archives/LAW-0153.zip) · [Clean log](../campaign/agent-a/archives/LAW-0153-clean.log)
 
 **LAW-0152 · VERIFIED within the charge model.** [A single Higgs pair and the flavor obstruction](evidence-law-0152.md). No exact survivor among 2,012 explicit Oxford spectra. A protected up Higgs defeats the sole finite-mass spectrum locally. **UNRESOLVED** Test geometric suppression of permitted dimension-five terms. [Report](../campaign/agent-a/studies/LAW-0152/README.md) · [Decisions](../campaign/agent-a/studies/LAW-0152/decision.csv) · [Replay](../campaign/agent-a/archives/LAW-0152.zip) · [Clean log](../campaign/agent-a/archives/LAW-0152-clean.log)
