@@ -1,0 +1,22 @@
+VERIFIED c1 zero, rank 3 cover index -6 quotient index -3 c2(V) [12, 12, 12, 12, 32]
+VERIFIED positive slope-zero point (4, 4, 9, 1, 4) volume polynomial 17984
+VERIFIED slope-zero curve b=a, e=1, d= (-a**3 - 2*a**2 + 2*a + 2)/(4*a**2 + 2*a - 2) c=1+(d+1)/a
+VERIFIED Z3 positive denominator for 1 <= a <= 11/10
+VERIFIED Z3 positive numerator for 1 <= a <= 11/10
+REFUTED equal third and fourth positive coordinates on a split slope-zero ray
+VERIFIED mixed SU(5) anomaly [1, 1, 3, 5, 5] X charges [10, -5, -5, 5, 5, 0, 0] slope minor 215040
+Z3 unbounded H insertions up ['111', '100', '100'] down ['100', '100', '100']
+Z3 unbounded reverse arrows up ['111', '111', '111'] down ['111', '111', '111']
+VERIFIED F45 down columns only Q3 L12, UDD only U3 D12 D45
+Z3 exchange vector zero for positive propagator unsat
+Z3 singular propagator countermodel sat
+Z3 X moment one sign unsat
+Z3 X balanced sat
+Z3 complex lambda times unit singular unsat
+Z3 independent diagonal mass rank one sat
+Z3 gap exceeding condition bound unsat
+Z3 positive metric hierarchy allowed sat
+Z3 two historical branches b3 below 9 unsat
+Z3 sharp jet same inference sat
+VERIFIED gravitational and cubic X traces zero including singlets
+VERIFIED c2(TX) [24, 24, 24, 24, 56] Bianchi remainder [12, 12, 12, 12, 24]
