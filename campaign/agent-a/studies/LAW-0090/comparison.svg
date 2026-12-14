@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" role="img">
+<title>Only the long serial detector exceeds two, and only in the stationary mean</title>
+<rect width="900" height="460" fill="#f8fafc"/><g font-family="sans-serif" fill="#162e48">
+<text x="24" y="38" font-size="23" font-weight="bold">How long does the detector keep its record?</text>
+<text x="24" y="66" font-size="16">Four-setting correlation M, counting every missing detection as zero</text>
+<rect x="24" y="89" width="14" height="14" fill="#00695c"/><text x="47" y="102">Stationary mean</text>
+<rect x="254" y="89" width="14" height="14" fill="#3365aa"/><text x="277" y="102">Window 0–128</text>
+<rect x="484" y="89" width="14" height="14" fill="#a25224"/><text x="507" y="102">85% efficiency, stationary</text>
+<path d="M52 352H880" stroke="#c1cdd9" stroke-dasharray="5 3"/><text x="22" y="357">0</text>
+<path d="M52 302.0H880" stroke="#c1cdd9" stroke-dasharray="5 3"/><text x="22" y="307.0">0.5</text>
+<path d="M52 252H880" stroke="#c1cdd9" stroke-dasharray="5 3"/><text x="22" y="257">1</text>
+<path d="M52 202.0H880" stroke="#c1cdd9" stroke-dasharray="5 3"/><text x="22" y="207.0">1.5</text>
+<path d="M52 152H880" stroke="#ad2945" stroke-dasharray="5 3"/><text x="22" y="157">2</text>
+<rect x="62" y="215.98965204208653" width="30" height="136.01034795791347" fill="#00695c"/>
+<rect x="97" y="218.68448112965598" width="30" height="133.31551887034402" fill="#3365aa"/>
+<rect x="132" y="268.4726450603464" width="30" height="83.52735493965359" fill="#a25224"/>
+<text x="112" y="377" text-anchor="middle">4 serial</text>
+<rect x="194" y="148.01582478113926" width="30" height="203.98417521886074" fill="#00695c"/>
+<rect x="229" y="156.24138726872255" width="30" height="195.75861273127745" fill="#3365aa"/>
+<rect x="264" y="226.72821839371716" width="30" height="125.27178160628283" fill="#a25224"/>
+<text x="244" y="377" text-anchor="middle">8 serial</text>
+<text x="209" y="136.01582478113926" font-weight="bold" text-anchor="middle">2.03984</text>
+<rect x="326" y="280.59722420189405" width="30" height="71.40277579810592" fill="#00695c"/>
+<rect x="361" y="278.48270751828875" width="30" height="73.51729248171127" fill="#3365aa"/>
+<rect x="396" y="308.1497703129882" width="30" height="43.85022968701179" fill="#a25224"/>
+<text x="376" y="377" text-anchor="middle">8 parallel</text>
+<text x="245" y="409" font-weight="bold" text-anchor="middle">Turn</text>
+<rect x="482" y="232.0218106575204" width="30" height="119.97818934247961" fill="#00695c"/>
+<rect x="517" y="239.17075634809356" width="30" height="112.82924365190642" fill="#3365aa"/>
+<rect x="552" y="278.3183944700497" width="30" height="73.68160552995028" fill="#a25224"/>
+<text x="532" y="377" text-anchor="middle">4 serial</text>
+<rect x="614" y="151.9714629990423" width="30" height="200.0285370009577" fill="#00695c"/>
+<rect x="649" y="176.5466987666554" width="30" height="175.4533012333446" fill="#3365aa"/>
+<rect x="684" y="229.15747471428688" width="30" height="122.84252528571314" fill="#a25224"/>
+<text x="664" y="377" text-anchor="middle">8 serial</text>
+<text x="629" y="139.9714629990423" font-weight="bold" text-anchor="middle">2.00029</text>
+<rect x="746" y="291.9412401266968" width="30" height="60.05875987330316" fill="#00695c"/>
+<rect x="781" y="292.9131959983547" width="30" height="59.08680400164529" fill="#3365aa"/>
+<rect x="816" y="315.1164140928077" width="30" height="36.8835859071923" fill="#a25224"/>
+<text x="796" y="377" text-anchor="middle">8 parallel</text>
+<text x="665" y="409" font-weight="bold" text-anchor="middle">Heavier load</text>
+<text x="24" y="443" font-size="14">Dashed line at 2 is the bound for preassigned local outcomes. Detector sizes count levels per channel.</text></g></svg>

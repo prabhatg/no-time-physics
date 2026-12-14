@@ -1,0 +1,16 @@
+1) bicubic 2:1  F = 1/14  S = -9/14   4 branches with zero: roots of z^3-(1+3b)z (q=0 in 4D) and generic q != 0 in 5D
+   closed forms vs README: F-(r-1)^2/(2D) = 0  S+3(r^2-1)/(2D) = 0
+2) S^2-3F(2-F) identically: 0  -> both are functions of the one shape ratio r = m1/m2
+   so the content is F(r) and S(r) at an independently measured mass ratio, e.g. r=3: 2/13 -12/13
+3) bicubic, c=(36,36), C112=C122=3 : S^2-3F(2-F) = 0  F(2) = 1/14
+3) same C, c=(36,24) : S^2-3F(2-F) = 9*r*(3*r**2 + 2*r - 2)**2*(6*r**2 + r - 4)/(4*(3*r + 2)**4*(r**2 + r + 1)**2)  F(2) = 7/32
+3) C111=1,C112=3,C122=3, c=(36,36) : S^2-3F(2-F) = r**2*(2*r**2 - 3)**2*(r**4 + 20*r**3 + 76*r**2 + 126*r + 72)/(36*(r + 1)**4*(2*r**2 + 3*r + 3)**2)  F(2) = 25/918
+4) rival c' at 2:1 = [24, 60] ~ [24.0, 60.0]  c'.h-c.h = 0
+   rival F = 1/14  rival S = 9/14  (c' is a fixed vector chosen at 2:1)
+   Riemann-Roch integrality chi(O(aH1+bH2)) for a,b in -3..3, c : True
+   Riemann-Roch integrality chi(O(aH1+bH2)) for a,b in -3..3, rival c' : True
+   rival F(r) - F(r) at r=1,3: [27/98, -459/3146]  -> the rival matches F only at the chosen 2:1 point
+   rival c'.J at ratio 1/3 : 68
+   rival c'.J at ratio 1 : 84
+   rival c'.J at ratio 3 : 132
+5) 4D (q=0) roots: [0, -tau*sqrt(3*b + 1), tau*sqrt(3*b + 1)]

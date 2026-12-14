@@ -1,0 +1,200 @@
+LAW-0118-replay.zip: OK
+Contacts.lean: OK
+README.md: OK
+Relations.lean: OK
+algebra.py: OK
+apparatus.py: OK
+audit.log: OK
+audit.py: OK
+channels.csv: OK
+environment.txt: OK
+examples.csv: OK
+experiment.log: OK
+experiment.py: OK
+extension.md: OK
+extension.sha256: OK
+figure.py: OK
+freeze.sha256: OK
+histories.json.gz: OK
+inputs.json.gz: OK
+lean.log: OK
+next.md: OK
+observer.py: OK
+oracle.csv: OK
+pair-plan.md: OK
+pair.sha256: OK
+principle.md: OK
+protocol.md: OK
+refined.csv: OK
+refined.log: OK
+refined.py: OK
+relations.log: OK
+relations.py: OK
+replay.md: OK
+rival.csv: OK
+sensitivity.csv: OK
+sharpen.py: OK
+simulate.sh: OK
+solver.log: OK
+summary.png: OK
+theory.md: OK
+transfer.json.gz: OK
+transfer.log: OK
+transfer.py: OK
+trials.csv: OK
+two.json.gz: OK
+two.log: OK
+two.py: OK
+twoExamples.csv: OK
+verify.sh: OK
+principle.md: OK
+protocol.md: OK
+extension.md: OK
+pair-plan.md: OK
+adaptive all 128 signed 68 wide 19 mean 8.7734375 min/max 4 12 flips 4
+adaptive ordinary 96 signed 68 wide 19 mean 7.697916666666667 min/max 4 12 flips 0
+adaptive close 32 signed 0 wide 0 mean 12.0 min/max 12 12 flips 4
+adaptive lost 43 signed 19 wide 3 mean 9.744186046511627 min/max 5 12 flips 4
+alternating all 128 signed 70 wide 44 mean 12.0 min/max 12 12 flips 0
+alternating ordinary 96 signed 70 wide 44 mean 12.0 min/max 12 12 flips 0
+alternating close 32 signed 0 wide 0 mean 12.0 min/max 12 12 flips 0
+alternating lost 43 signed 21 wide 11 mean 12.0 min/max 12 12 flips 0
+worst numerical error 5.820766091346741e-11
+full certified 81 queries 12.0 close 0 rival reversals 16
+early certified 81 queries 7.6328125 close 0 rival reversals 18
+adaptive certified 81 queries 7.625 close 0 rival reversals 17
+robust certified 57 queries 8.96875 close 0 rival reversals 0
+symmetric True 384
+F Fhat max 2.498001805406602e-16 above 1e-4 0
+p phat max 4.3298697960381105e-15 above 1e-4 0
+memory memoryHat max 2.220446049250313e-16 above 1e-4 0
+r corrected max 3.774758283725532e-15 above 1e-4 0
+r naive max 0.8397022038893145 above 1e-4 384
+clockError -6.661338147750939e-16 4.440892098500626e-16
+conservation 8.673617379884035e-18 3.2873009869760494e-16
+smallGap 2.936026977096162e-10 7.093956466697193e-08
+largeGap 5.783013824700589e-06 0.001395829139762661
+symmetric False 768
+F Fhat max 0.028027300854809076 above 1e-4 768
+p phat max 0.028027300854809645 above 1e-4 768
+memory memoryHat max 0.019321930993141778 above 1e-4 768
+r corrected max 3.774758283725532e-15 above 1e-4 0
+r naive max 0.8397022038893145 above 1e-4 768
+clockError -6.661338147750939e-16 4.440892098500626e-16
+conservation 8.673617379884035e-18 3.2873009869760494e-16
+smallGap 2.936026977096162e-10 7.093956466697193e-08
+largeGap 5.783013824700589e-06 0.001395829139762661
+hidden photon False 128
+r outside 0 max center residual 0.0 max width 0.006293671913099708
+D outside 0 max center residual 4.440892098500626e-16 max width 0.0023491137538376172
+beat outside 0 max center residual 1.554312234475219e-14 max width 0.6450579214106797
+F outside 0 max center residual 8.326672684688674e-17 max width 0.0022866889241716926
+mem outside 0 max center residual 1.1102230246251565e-16 max width 0.00550866714966558
+hidden photon True 128
+r outside 128 max center residual 0.00708005395162048 max width 0.006293671913099708
+D outside 128 max center residual 0.0027798207553413334 max width 0.0023491137538376172
+beat outside 0 max center residual 0.002787104316607447 max width 0.6450579214106797
+F outside 57 max center residual 0.0008200029604175652 max width 0.002276170338148087
+mem outside 0 max center residual 0.0007688856027905366 max width 0.005483685745792444
+single return 5/228 first strip intercept after conflation 57/50
+release without fire, biased and unequal-probe algebra witnesses checked 1/10 1/8 2/15
+symmetric pair null 0, mirrored rival signs 0.026761519537424894 -0.026761519537424894
+complete loss: terminal stall; no fire; stock debit 1/20 dump receipt 3/125
+comparator matches 2573
+heat oracle upper limit 103 both strict signs 21
+bias oracle upper limit 65 both strict signs 62
+adaptive actual reversal 16 only reference 1
+early actual reversal 18 only reference 0
+full actual reversal 16 only reference 0
+robust actual reversal 0 only reference 0
+memory ranges 0.07841875207174563 0.3551074594617236
+mean time-label ratio failure (log coordinates) 0.5688209592197588
+audit passed
+01 mass shell unsat
+02 elastic reflection unsat
+03 cumulative strip unsat
+04 two totals unsat
+05 single total degeneracy sat
+values 1/40 11/10 4/5 219/200 9/10
+06 count uncertainty unsat
+07 pilot recoil clock unsat
+08 two rays unsat
+09 impulse unsat
+10 memory unsat
+11 calorimeter unsat
+12 interval certificate unsat
+13 if both directions agree unsat
+14 W bound unsat
+15 derivative with H unsat
+16 derivative with W unsat
+17 noisy stop dual sign unsat
+18 timelike clock unsat
+19 observational equivalence unsat
+20 heat channel ambiguity sat
+values 1 501/500 3/20 149/1000
+21 bias reverses difference sat
+values 51/50 6/25 53/204 53/204 6/25
+22 unheralded terminal stall unsat
+23 loss with margin sat
+values 11/10 4/5 1/40 5/228 57/50
+24 probe alters sign sat
+values 6/5 5/4 1 1/10 1/8 2/15
+25 weighted inverse unsat
+26 squared ratio unsat
+27 elimination unsat
+28 lost impulse unsat
+29 same clock certificate unsat
+30 beat derivative unsat
+31 energy ratio witness sat
+values 1 2/3 9/5 3/2
+32 J monotonicity unsat
+33 signal null stress unsat
+31 replay 1 2/3 9/5 3/2
+Contacts.lean: OK
+README.md: OK
+Relations.lean: OK
+algebra.py: OK
+apparatus.py: OK
+audit.log: OK
+audit.py: OK
+channels.csv: OK
+environment.txt: OK
+examples.csv: OK
+experiment.log: OK
+experiment.py: OK
+extension.md: OK
+extension.sha256: OK
+figure.py: OK
+freeze.sha256: OK
+histories.json.gz: OK
+inputs.json.gz: OK
+lean.log: OK
+next.md: OK
+observer.py: OK
+oracle.csv: OK
+pair-plan.md: OK
+pair.sha256: OK
+principle.md: OK
+protocol.md: OK
+refined.csv: OK
+refined.log: OK
+refined.py: OK
+relations.log: OK
+relations.py: OK
+replay.md: OK
+rival.csv: OK
+sensitivity.csv: OK
+sharpen.py: OK
+simulate.sh: OK
+solver.log: OK
+summary.png: OK
+theory.md: OK
+transfer.json.gz: OK
+transfer.log: OK
+transfer.py: OK
+trials.csv: OK
+two.json.gz: OK
+two.log: OK
+two.py: OK
+twoExamples.csv: OK
+verify.sh: OK

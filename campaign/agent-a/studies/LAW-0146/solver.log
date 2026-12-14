@@ -1,0 +1,65 @@
+1111 sector 0 forbid larger minor unsat
+1111 sector 0 matching sat
+support witness [('0', '20'), ('1', '11')]
+exact attained 2 coordinates [12, 14]
+1111 sector 1 forbid larger minor unsat
+1111 sector 1 matching sat
+support witness []
+exact attained 0 coordinates [12, 14]
+1111 sector 2 forbid larger minor unsat
+1111 sector 2 matching sat
+support witness []
+exact attained 0 coordinates [12, 14]
+1111 full lift unsat
+1111 twenty unsat
+leading remaining [4, 4, 4] conditional b [24, 24, 24]
+2211 sector 0 forbid larger minor unsat
+2211 sector 0 matching sat
+support witness [('0', '20'), ('1', '11')]
+exact attained 2 coordinates [12, 14]
+2211 sector 1 forbid larger minor unsat
+2211 sector 1 matching sat
+support witness []
+exact attained 0 coordinates [12, 14]
+2211 sector 2 forbid larger minor unsat
+2211 sector 2 matching sat
+support witness []
+exact attained 0 coordinates [12, 14]
+2211 full lift unsat
+2211 twenty unsat
+leading remaining [4, 4, 4] conditional b [24, 24, 24]
+1110 sector 0 forbid larger minor unsat
+1110 sector 0 matching sat
+support witness [('0', '18'), ('1', '2'), ('13', '7'), ('2', '22'), ('7', '16')]
+exact attained 5 coordinates [12, 16, 17, 21, 22, 23]
+1110 sector 1 forbid larger minor unsat
+1110 sector 1 matching sat
+support witness [('4', '17'), ('6', '21')]
+exact attained 2 coordinates [12, 16, 17, 21, 22, 23]
+1110 sector 2 forbid larger minor unsat
+1110 sector 2 matching sat
+support witness [('10', '9'), ('12', '12')]
+exact attained 2 coordinates [12, 16, 17, 21, 22, 23]
+1110 full lift unsat
+1110 twenty unsat
+leading remaining [1, 2, 2] conditional b [12, 9, 9]
+0111 sector 0 forbid larger minor unsat
+0111 sector 0 matching sat
+support witness [('0', '15'), ('1', '5'), ('13', '22'), ('2', '17'), ('8', '10')]
+exact attained 5 coordinates [13, 17, 19, 22, 24, 25]
+0111 sector 1 forbid larger minor unsat
+0111 sector 1 matching sat
+support witness [('4', '18'), ('9', '13')]
+exact attained 2 coordinates [13, 17, 19, 22, 24, 25]
+0111 sector 2 forbid larger minor unsat
+0111 sector 2 matching sat
+support witness [('10', '12'), ('3', '20')]
+exact attained 2 coordinates [13, 17, 19, 22, 24, 25]
+0111 full lift unsat
+0111 twenty unsat
+leading remaining [1, 2, 2] conditional b [12, 9, 9]
+gauge only rival sat
+blind relative running sat
+absolute slopes unsat
+wrong column counts unsat
+Counter({'unsat': 22, 'sat': 14})

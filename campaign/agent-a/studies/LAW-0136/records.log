@@ -1,0 +1,7 @@
+null cycles -0.0000000000, ±0.02, rejects null: False
+base cycles -0.6953585567, ±0.02, rejects null: True
+twice cycles -2.7814342268, ±0.02, rejects null: True
+mass cycles -0.0434599098, ±0.02, rejects null: True
+equal cycles -0.0000000000, ±0.02, rejects null: False
+opposite cycles -2.7814342268, ±0.02, rejects null: True
+Counter({'unresolved': 96, 'success': 48, 'missing': 48, 'revoked': 48, 'error': 48})

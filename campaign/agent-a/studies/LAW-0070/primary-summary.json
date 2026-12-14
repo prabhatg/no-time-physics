@@ -1,0 +1,25 @@
+{
+  "cases": 72,
+  "chronology_passes": 72,
+  "endpoint_bypasses": 32,
+  "ledger_checks": 1105,
+  "ledger_passes": 72,
+  "matching_route_pairs": 30,
+  "max_errors": {
+    "guide_odd": 0.0,
+    "hazard_delta": 0.0,
+    "minus_x": 0.0,
+    "phase_delta": 0.0,
+    "plus_x": 0.0,
+    "source_a_odd": 0.0
+  },
+  "nonzero_odd_observations": 1521,
+  "order_invariance": 72,
+  "readout_count": 8840,
+  "registered_pass": false,
+  "wrong_current_observations": {
+    "energy_only": 1521,
+    "half_current": 1521
+  },
+  "zero_torque_controls": 8
+}

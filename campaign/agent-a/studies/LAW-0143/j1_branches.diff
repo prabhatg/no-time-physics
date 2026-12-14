@@ -1,0 +1,11 @@
+--- j1_branches.out
++++ j1_branches.log
+@@ -12,7 +12,7 @@
+    spin 3/2 x 1.5 -> [0.0, 1.0, 2.0, 3.0]
+    spin 3/2 x 2.5 -> [1.0, 2.0, 3.0, 4.0]
+ 6) 4D photon+graviton : equivariant maps 2
+-   max |photon-graviton block| over all solutions: 5.551115123125783e-17
++   max |photon-graviton block| over all solutions: 1.8565840302850903e-16
+    random equivariant M: distinct shifts 3
+ 6) 4D graviton+one scalar : equivariant maps 2
+    random equivariant M: distinct shifts 3

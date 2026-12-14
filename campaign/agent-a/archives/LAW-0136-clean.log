@@ -1,0 +1,346 @@
+B.sha256: OK
+Geometry.lean: OK
+Geometry.log: OK
+README.md: OK
+Threshold.lean: OK
+Threshold.log: OK
+annulus.log: OK
+annulus.md: OK
+annulus.py: OK
+c1_loops.log: OK
+c1_loops.py: OK
+c1_loops.txt: OK
+c2_metric.log: OK
+c2_metric.py: OK
+c2_metric.txt: OK
+c2b_pullback.log: OK
+c2b_pullback.py: OK
+c2b_pullback.txt: OK
+c3_rigidity.log: OK
+c3_rigidity.py: OK
+c3_rigidity.txt: OK
+c4_clocks.log: OK
+c4_clocks.py: OK
+c4_clocks.txt: OK
+c5_closure.log: OK
+c5_closure.py: OK
+c5_closure.txt: OK
+c6_d3d3.log: OK
+c6_d3d3.py: OK
+c6_d3d3.txt: OK
+c7_signature.log: OK
+c7_signature.py: OK
+c7_signature.txt: OK
+chart.py: OK
+comparison.png: OK
+environment.txt: OK
+expected.log: OK
+freeze.sha256: OK
+matter.md: OK
+mixed.log: OK
+mixed.py: OK
+next.md: OK
+parallel.md: OK
+protocol.md: OK
+queries.smt2: OK
+records.csv: OK
+records.log: OK
+records.py: OK
+review.md: OK
+simulate.sh: OK
+solver.log: OK
+solver.py: OK
+standalone.log: OK
+threshold.csv: OK
+transfer.md: OK
+verify.sh: OK
+warp.log: OK
+warp.py: OK
+protocol.md: OK
+c1_loops.py: OK
+c2_metric.py: OK
+c2b_pullback.py: OK
+c3_rigidity.py: OK
+c4_clocks.py: OK
+c5_closure.py: OK
+c6_d3d3.py: OK
+c7_signature.py: OK
+c1_loops.txt: OK
+c2_metric.txt: OK
+c2b_pullback.txt: OK
+c3_rigidity.txt: OK
+c4_clocks.txt: OK
+c5_closure.txt: OK
+c6_d3d3.txt: OK
+c7_signature.txt: OK
+reference ok
+y ok
+z ok
+pressure ok
+normal ok
+shifted product ok
+incorrect unshifted ratio at T=2 K=1 X=3 1/2
+tilt cone ok
+kinetic ok
+radial variation ok
+warp increment ok
+order 4 ok
+order 6 ok
+BI octic ok
+color at fixed charge ok
+color at fixed lambda ok
+amplitude ratio pi**2/(4*N**2*a**2) BI 5:6:1 vs W 1:2:1
+vecmult == 4(cosh x - cos y)^2 : True
+scalar {2: [7/90, 1/90], 3: [31/315, 11/315], 4: [127/315, 226/945, 13/945]}
+dirac {2: [8/45, 14/45], 3: [64/315, 104/315], 4: [256/315, 1408/945, 304/945]}
+vector {2: [29/10, 27/10], 3: [-137/105, -157/105], 4: [41/15, 398/45, 299/45]}
+hyper {2: [1/3, 1/3], 3: [2/5, 2/5], 4: [34/21, 124/63, 22/63]}
+vecmult {2: [4, 4], 3: [0, 0], 4: [8, 16, 8]}
+G diag: [E**2*kappa - 1, B**2*kappa + 1, B**2*kappa + 1, -E**2*kappa + 1] offdiag zero: True
+S_g = -(B - E)*(B + E)/2
+sqrt(-G)/sqrt(-g)==D : True
+S_G formula: True
+aG,bG: 0 0
+cG,dG: 0 0  (P^4 term: 169*S**2*a*kappa**4 + 12*S**2*b*kappa**4 + 138*S**2*c*kappa**3 + 66*S**2*d*kappa**3 ; S^2 term at deg4 off?)
+tree BI indices equal: True True  n^2= X*kappa + 1
+g gap n_z^2-n_y^2 to first loop order: X coeff -2*(a - b)  X^2 coeff -5*a*kappa + b*kappa + 3*c - d
+   normal shift -X**2*a*kappa  | y shift X*(6*X*a*kappa - 3*X*c + 2*a)
+G gap n_z^2-n_y^2 to first loop order: X coeff 0  X^2 coeff 0
+   normal shift 0  | y shift 0
+rho p tree: -1/kappa**2  loop: X**2*(3*X**2*a*kappa**2 + 6*X**2*c*kappa - 8*X*a*kappa + 8*X*c - 8*a)/(16*kappa)
+4 {(2, 0): a, (0, 2): b}
+6 {(3, 0): 6*a*kappa + c, (1, 2): 4*a*kappa + 2*b*kappa + d}
+8 {(4, 0): 2*kappa*(12*a*kappa + 5*c), (2, 2): kappa*(25*a*kappa + 4*b*kappa + 6*c + 6*d), (0, 4): kappa*(4*a*kappa + b*kappa + 2*d)}
+G gap X coeff -2*(a - b)  X^2 coeff 9*a*kappa - b*kappa + 3*c - d
+equal A,C: G X^2 -> 2*(4*A*kappa + C)
+BI residual: Matrix([[0, 0], [0, 0]])
+BI+loop residual at S=s,P=0 small: (1,1) ~ -2*a*(4*S*T**6*a + 2*S*T**4*sqrt(T**2) + 3*S*(T**2)**(5/2) - T*(T**2)**(5/2))/T**5
+BI photon block at normal speed (should be 0): [0.0, 0.0, 0.0, 0.0]  w_normal= 0.767068273092
+BI+equal-quartic loop block (nonzero -> cones differ): [0.026851989744426766, 8.397345134458861e-140, 5.248340709036788e-141, 0.02204151201061338]
+sine 25(1+.3sin2pix)/16      limit(mean V)= 0.47655224  gap n=256:  0.47656009  n=1: -0.131122
+gauss 1+.8exp                limit(mean V)= 0.69821765  gap n=256:  0.69824269  n=1:  1.993060
+inv-square 2/(1+.2x)^2       limit(mean V)= 0.00000000  gap n=256:  0.00000000  n=1:  0.000000
+secant 1.25sec^2(x/2)        limit(mean V)=-0.25000000  gap n=256: -0.25000000  n=1: -0.250000
+j=1 n=32 N=400: drift 0.125122 cycles
+j=1 n=64 N=800: drift 0.125030 cycles
+j=2 n=32 N=400: drift 0.501956 cycles
+j=2 n=64 N=800: drift 0.500488 cycles
+tap amplitude sin(pi/128)= 0.024541228522912288   budget 1/(64*800*64)= 3.0517578125e-07
+0.025 y-normal -0.173637511964754  z-normal -0.1737718353710332  y-z 0.00013432340627920287
+0.05 y-normal -0.6921487372009404  z-normal -0.6942786056435357  y-z 0.0021298684425952903
+0.10 y-normal -2.7316255182072746  z-normal -2.7644690292755913  y-z 0.03284351106831671
+BI degree 4 {(2, 0): kappa/2, (0, 2): kappa/2}
+BI degree 6 {(3, 0): kappa**2/2, (1, 2): kappa**2/2}
+BI degree 8 {(4, 0): 5*kappa**3/8, (2, 2): 3*kappa**3/4, (0, 4): kappa**3/8}
+vecmult first-loop gap n_z^2-n_y^2: -16*U4*X**3
+P1 (X - 1)**2  P1+2XP2 (X - 1)*(5*X - 1)  at 1/4: [9/16, -3/16]
+twist one end zero: 1 - b**2/3 + O(b**4)  equal-limit: 1/(b**2 + 1)
+Euclidean g -> non-positive G cases: 0 of 2000
+tau, fields, quartic, error 0.5 1 1 (2.02115631253291e-34 + 2.80422229447608e-115j) 2.0212e-34
+tau, fields, quartic, error 0.5 1 2 (-2.25006277238132 + 5.25791680214266e-115j) 3.7501e-18
+tau, fields, quartic, error 0.5 3 -1 (-16.0004463813783 - 4.67370382412681e-115j) 7.5002e-18
+tau, fields, quartic, error 1.0 1 1 (-8.87136378312181e-37 + 1.40211668857891e-115j) 8.8714e-37
+tau, fields, quartic, error 1.0 1 2 (-2.28367721044819 + 1.28795568964547e-114j) 3.8059e-18
+tau, fields, quartic, error 1.0 3 -1 (-16.2394823854094 + 1.13305896595275e-114j) 7.6117e-18
+tau, fields, quartic, error 2.0 1 1 (-6.26961734088649e-37 + 8.90155477780062e-115j) 6.2696e-37
+tau, fields, quartic, error 2.0 1 2 (-3.06735442089639 + 6.58934359028664e-114j) 5.0008e-18
+tau, fields, quartic, error 2.0 3 -1 (-21.8122981041521 + 5.0768102962986e-114j) 1.0002e-17
+ratio 0.01 0.9991878129780489 1.5044140949220567e-14 0.999187812978035 1.3877787807814457e-14 0.0
+ratio 0.1 0.9628469441496363 7.438760540785567e-14 0.9628469441496336 2.886579864025407e-15 0.0
+ratio 1.0 0.41940922533812525 7.653196275474165e-14 0.41940922533812564 8.881784197001252e-16 0.0
+ratio 4.0 0.02696740245331626 5.632792664252305e-14 0.02696740245331628 6.661338147750939e-16 0.0
+F4 -(-A*T + z)/T
+radial trilinear -q**3/(4*pi**2*m)
+radial contact q**4/(8*pi**2*m**2)
+stress residual -2*A*T
+normal leading (T - X)/T
+hyper heat kernel order four (x - y)**2*(x + y)**2/24
+one plane -(x - y)**2*(K*x**2 - 2*K*x*y + K*y**2 + x*y - 1)
+photon raw y -4*K*x**2 + 8*K*x*y - 4*K*y**2 - 2*x*y + y**2
+photon normalized minus ND y -2*(2*K - 1)*(x - y)**2
+photon raw z -4*K*x**2 + 8*K*x*y - 4*K*y**2 - 2*x*y + y**2
+photon normalized minus ND z -2*(2*K - 1)*(x - y)**2
+ND Hessian spatial minus temporal -z*(x - y)**2
+opposite helicity stress y**2*(e*x - u*y)**2
+null cycles -0.0000000000, ±0.02, rejects null: False
+base cycles -0.6953585567, ±0.02, rejects null: True
+twice cycles -2.7814342268, ±0.02, rejects null: True
+mass cycles -0.0434599098, ±0.02, rejects null: True
+equal cycles -0.0000000000, ±0.02, rejects null: False
+opposite cycles -2.7814342268, ±0.02, rejects null: True
+Counter({'unresolved': 96, 'success': 48, 'missing': 48, 'revoked': 48, 'error': 48})
+warp kinetic unsat
+C4 subtraction unsat
+offset changes ratio unsat
+pressure shifted unsat
+cone unsat
+BI tilted speed unsat
+radial source unsat
+warp positive unsat
+octic tensor unsat
+octic projection unsat
+lambda invariance unsat
+double N fixed q unsat
+hyper unsat
+angle norm unsat
+relative cubic unsat
+wick unsat
+theta quartic unsat
+atan quartic unsat
+canonical W unsat
+log cancels unsat
+no tuning unsat
+counterterm required unsat
+W strict unsat
+odd product unsat
+closed leading coefficient unsat
+open margin unsat
+closed derivative unsat
+weighted strict unsat
+steeper fall unsat
+normal pressure unsat
+product residual unsat
+photon normal gap unsat
+speed sign unsat
+endpoint null unsat
+opposite endpoint unsat
+DD Ward unsat
+relative modulus log unsat
+mix trace unsat
+slope extraction unsat
+curvature extraction unsat
+unordered roots unsat
+instability unsat
+first mass mimic fails unsat
+band excludes zero unsat
+two bands separated unsat
+second bias unsat
+reverse unsat
+zero field unsat
+overlap total unsat
+finite branch unsat
+scalar trace invisible unsat
+positive lag unsat
+no unique duration unsat
+offset sat
+c=1 k=1 p=1/2 r=2
+polarization sat
+a=2 b=2 c=1
+free stiffness sat
+a=3 b=1 d=4
+tuned sat
+a=16 c=16 d=1
+tracking sat
+a=16 c=16 d=1 e=1
+single momentum sat
+b=5/16 d=0 m=1 u=1 v=1 x=3/4
+hidden phase sat
+a=7/10 b=-7/10
+unstable sat
+b=3 m=1 r=1 u=1 v=1
+overlap sat
+a=1 b=3 c=2 d=2
+DD trace sat
+a=1 b=2 x=0
+Counter({'unsat': 53, 'sat': 10})
+'Geometry.tilt' does not depend on any axioms
+'Geometry.restore' depends on axioms: [propext, Quot.sound]
+'Geometry.removeOffset' depends on axioms: [propext]
+'Geometry.wrongOffset' does not depend on any axioms
+'Geometry.distinct' depends on axioms: [propext, Quot.sound]
+'Geometry.octic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Geometry.noProjection' depends on axioms: [propext, Quot.sound]
+'Geometry.commonScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Geometry.protection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Geometry.counterterm' depends on axioms: [propext, Quot.sound]
+'Geometry.noCompensation' depends on axioms: [propext, Quot.sound]
+'Geometry.canonical' depends on axioms: [propext, Quot.sound]
+'Geometry.residual' depends on axioms: [propext, Quot.sound]
+'Geometry.pressures' depends on axioms: [propext, Quot.sound]
+'Geometry.twoForms' depends on axioms: [propext, Quot.sound]
+'Geometry.samePolarizationInsufficient' depends on axioms: [propext, Quot.sound]
+'Geometry.massScan' depends on axioms: [propext, Quot.sound]
+'Geometry.twoMassNull' depends on axioms: [propext, Quot.sound]
+'Geometry.relative' depends on axioms: [propext, Quot.sound]
+'Geometry.oriented' depends on axioms: [propext, Quot.sound]
+'Geometry.relativeNull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Geometry.fork' depends on axioms: [propext, Quot.sound]
+'Geometry.countBand' depends on axioms: [propext, Quot.sound]
+'Geometry.missing' does not depend on any axioms
+'Geometry.recover' depends on axioms: [propext]
+'Geometry.phaseAlias' depends on axioms: [propext]
+'Geometry.overlap' depends on axioms: [propext, Quot.sound]
+'Geometry.slope' depends on axioms: [propext, Quot.sound]
+'Geometry.curvature' depends on axioms: [propext, Quot.sound]
+'Threshold.oddOnly' depends on axioms: [propext, Quot.sound]
+'Threshold.noEven' depends on axioms: [propext, Quot.sound]
+'Threshold.positiveOdd' depends on axioms: [propext, Quot.sound]
+'Threshold.nonneg' depends on axioms: [propext, Quot.sound]
+'Threshold.unitDivisor' depends on axioms: [propext, Quot.sound]
+'Threshold.second' does not depend on any axioms
+'Threshold.sixth' does not depend on any axioms
+'Threshold.compareSum' depends on axioms: [propext]
+'Threshold.strict' depends on axioms: [propext]
+'Threshold.derivativeMargin' depends on axioms: [propext]
+'Threshold.nome' depends on axioms: [propext]
+'Threshold.turns' depends on axioms: [propext]
+'Threshold.retained' depends on axioms: [propext]
+'Threshold.pair' depends on axioms: [propext]
+B.sha256: OK
+Geometry.lean: OK
+Geometry.log: OK
+README.md: OK
+Threshold.lean: OK
+Threshold.log: OK
+annulus.log: OK
+annulus.md: OK
+annulus.py: OK
+c1_loops.log: OK
+c1_loops.py: OK
+c1_loops.txt: OK
+c2_metric.log: OK
+c2_metric.py: OK
+c2_metric.txt: OK
+c2b_pullback.log: OK
+c2b_pullback.py: OK
+c2b_pullback.txt: OK
+c3_rigidity.log: OK
+c3_rigidity.py: OK
+c3_rigidity.txt: OK
+c4_clocks.log: OK
+c4_clocks.py: OK
+c4_clocks.txt: OK
+c5_closure.log: OK
+c5_closure.py: OK
+c5_closure.txt: OK
+c6_d3d3.log: OK
+c6_d3d3.py: OK
+c6_d3d3.txt: OK
+c7_signature.log: OK
+c7_signature.py: OK
+c7_signature.txt: OK
+chart.py: OK
+comparison.png: OK
+environment.txt: OK
+expected.log: OK
+freeze.sha256: OK
+matter.md: OK
+mixed.log: OK
+mixed.py: OK
+next.md: OK
+parallel.md: OK
+protocol.md: OK
+queries.smt2: OK
+records.csv: OK
+records.log: OK
+records.py: OK
+review.md: OK
+simulate.sh: OK
+solver.log: OK
+solver.py: OK
+standalone.log: OK
+threshold.csv: OK
+transfer.md: OK
+verify.sh: OK
+warp.log: OK
+warp.py: OK

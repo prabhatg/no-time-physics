@@ -1,0 +1,9 @@
+'Joint150.possibleWeights' depends on axioms: [propext, Quot.sound]
+'Joint150.twoInputs' depends on axioms: [propext, Quot.sound]
+'Joint150.transverse' depends on axioms: [propext, Quot.sound]
+'Joint150.adjustment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint150.bare' depends on axioms: [propext, Quot.sound]
+'Joint150.noVelocity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint150.excludes' does not depend on any axioms
+'Joint150.bias' depends on axioms: [propext, Quot.sound]
+'Joint150.flat' does not depend on any axioms

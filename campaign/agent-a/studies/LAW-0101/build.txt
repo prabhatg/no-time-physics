@@ -1,0 +1,2 @@
+In addition to environment.txt use g++ 12.2.0, C++17, -O3 -ffp-contract=off and GNU gzip -n -9.
+environment.txt is the inherited baseline. This study adds deterministic seeded Markov chains and does not require the previous high-precision shift calculation. GNU/libstdc++ and libm variations can change individual Markov histories. No network dependencies.

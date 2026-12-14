@@ -1,0 +1,43 @@
+rows 2012 input patterns 147
+upper up, union both, single both [((False, False, False), 1578), ((True, False, False), 125), ((True, True, False), 4), ((True, True, True), 305)]
+all direct, reverse, mutual, TFF, positive TTTF [((3, 3, 3, True, True), 305)]
+union candidates 15
+VEV supports tested 9728
+sub direct, reverse, mutual, TFF, positive TTTF [((1, 2, 0, True, True), 12), ((1, 3, 1, True, True), 20), ((3, 0, 0, True, True), 12), ((3, 2, 2, True, True), 6), ((3, 3, 3, True, True), 326)]
+weighted [((1, 2, 0, True, True), 48), ((1, 3, 1, True, True), 80), ((3, 0, 0, True, True), 12), ((3, 2, 2, True, True), 24), ((3, 3, 3, True, True), 10364)]
+orientation counterexample on 243 (True, True, {'34': ((5, 5, 5), (-1, -1, -1), 7, 8)})
+row 243 copies 1 min 3 witness (2, (1, 0, 0, 0, 0), [('12', 1), ('21', 1), ('51', 1)])
+row 258 copies 16 min impossible witness None
+row 281 copies 4 min impossible witness None
+row 283 copies 4 min impossible witness None
+row 364 copies 64 min impossible witness None
+row 391 copies 64 min impossible witness None
+row 424 copies 64 min impossible witness None
+row 428 copies 64 min impossible witness None
+row 1486 copies 4 min impossible witness None
+row 1491 copies 4 min impossible witness None
+row 1554 copies 2 min impossible witness None
+row 1565 copies 4 min impossible witness None
+row 1665 copies 8 min impossible witness None
+row 1733 copies 2 min impossible witness None
+partial 243 [(('R+B', 2), 8), (('R+B', 3), 8)]
+partial 258 [(('impossible', 0), 36)]
+partial 281 [(('impossible', 0), 18)]
+partial 283 [(('impossible', 0), 18)]
+partial 364 [(('impossible', 0), 36)]
+partial 391 [(('impossible', 0), 36)]
+partial 424 [(('impossible', 0), 36)]
+partial 428 [(('impossible', 0), 36)]
+partial 1486 [(('impossible', 0), 40)]
+partial 1491 [(('impossible', 0), 40)]
+partial 1554 [(('R only', 1), 2), (('R only', 2), 4), (('R only', 3), 2), (('impossible', 0), 8)]
+partial 1565 [(('R only', 1), 2), (('R only', 2), 4), (('R only', 3), 2), (('impossible', 0), 8)]
+partial 1665 [(('R only', 1), 2), (('R only', 2), 4), (('R only', 3), 2), (('impossible', 0), 8)]
+partial 1733 [(('R only', 1), 2), (('R only', 2), 4), (('R only', 3), 2), (('impossible', 0), 8)]
+Z3 integral span certificates checked 70
+matter parity +++++----++ instanton residues (0, 0)
+Z4R ++++------- instanton residues (2, 2)
+P6 +++++------ instanton residues (0, 0)
+U,D and projected ranks 3 3 3
+U,D and projected ranks 1 3 2
+U,D and projected ranks 1 1 0

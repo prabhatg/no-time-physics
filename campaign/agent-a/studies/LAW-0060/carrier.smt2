@@ -1,0 +1,67 @@
+(set-logic QF_LIA)
+(declare-const short Int)
+(declare-const long Int)
+(declare-const d0 Int)
+(declare-const c0 Int)
+(declare-const d1 Int)
+(declare-const c1 Int)
+(assert (= short 100))
+(assert (= long 104))
+(assert (= d0 short))
+(assert (= c0 short))
+
+; A complete ledger at both endpoints cannot match the shorter run.
+(push)
+(assert (= d1 long))
+(assert (= c1 long))
+(assert (= d0 d1))
+(assert (= c0 c1))
+(check-sat)
+(pop)
+
+; Four hidden moves in each direction leave the accurate snapshots intact.
+(push)
+(declare-const hiddenOut Int)
+(declare-const hiddenBack Int)
+(assert (= hiddenOut 4))
+(assert (= hiddenOut hiddenBack))
+(assert (= d1 (- long hiddenOut)))
+(assert (= c1 (- long hiddenBack)))
+(assert (= d0 d1))
+(assert (= c0 c1))
+(assert (= (- long long) (- short short)))
+(check-sat)
+
+; One independent, complete, non-wrapping directional counter is enough
+; to distinguish these worlds even with both ordinary logs censored.
+(push)
+(declare-const witness0 Int)
+(declare-const witness1 Int)
+(assert (= witness0 short))
+(assert (= witness1 long))
+(assert (= witness0 witness1))
+(check-sat)
+(pop)
+(pop)
+
+; Suppressed emissions versus simultaneous receiver blackout. Complete
+; transfer ledgers and the received counts alone cannot distinguish them.
+(push)
+(declare-const emittedA Int)
+(declare-const emittedB Int)
+(declare-const blackoutB Int)
+(assert (= emittedA short))
+(assert (= emittedB long))
+(assert (= blackoutB 4))
+(assert (distinct emittedA emittedB))
+(assert (= emittedA (- emittedB blackoutB)))
+(check-sat)
+(pop)
+
+; A one-sided missing acknowledgement contradicts an exact complete join.
+(push)
+(assert (= d1 long))
+(assert (= c1 (- long 1)))
+(assert (= d1 c1))
+(check-sat)
+(pop)

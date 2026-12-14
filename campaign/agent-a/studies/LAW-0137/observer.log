@@ -1,0 +1,11 @@
+1152 Counter({'success': 352, 'error': 224, 'missing': 192, 'unresolved': 192, 'revoked': 192})
+blind_loss 192 Counter({'error': 192})
+clean 192 Counter({'success': 192})
+dispersion 192 Counter({'success': 160, 'error': 32})
+pileup 192 Counter({'unresolved': 192})
+silent 192 Counter({'missing': 192})
+unarmed 192 Counter({'revoked': 192})
+n 1 trace A B 2.0 2.0 difference 0.0
+n 2 trace A B 1.999925 2.0 difference -7.500000000004725e-05
+n 3 trace A B 1.9999111111111112 2.0 difference -8.888888888880508e-05
+27 rational finite-stream controls, gate tie included

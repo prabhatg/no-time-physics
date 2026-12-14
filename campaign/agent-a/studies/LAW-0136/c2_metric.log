@@ -1,0 +1,12 @@
+G diag: [E**2*kappa - 1, B**2*kappa + 1, B**2*kappa + 1, -E**2*kappa + 1] offdiag zero: True
+S_g = -(B - E)*(B + E)/2
+sqrt(-G)/sqrt(-g)==D : True
+S_G formula: True
+aG,bG: 0 0
+cG,dG: 0 0  (P^4 term: 169*S**2*a*kappa**4 + 12*S**2*b*kappa**4 + 138*S**2*c*kappa**3 + 66*S**2*d*kappa**3 ; S^2 term at deg4 off?)
+tree BI indices equal: True True  n^2= X*kappa + 1
+g gap n_z^2-n_y^2 to first loop order: X coeff -2*(a - b)  X^2 coeff -5*a*kappa + b*kappa + 3*c - d
+   normal shift -X**2*a*kappa  | y shift X*(6*X*a*kappa - 3*X*c + 2*a)
+G gap n_z^2-n_y^2 to first loop order: X coeff 0  X^2 coeff 0
+   normal shift 0  | y shift 0
+rho p tree: -1/kappa**2  loop: X**2*(3*X**2*a*kappa**2 + 6*X**2*c*kappa - 8*X*a*kappa + 8*X*c - 8*a)/(16*kappa)

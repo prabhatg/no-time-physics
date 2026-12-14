@@ -1,0 +1,37 @@
+P 0
+0 30*eps**2*(eps + 1)/((eps - 3)*(eps - 2)*(eps - 1)*(2*eps + 3))
+1 2*eps*(156*eps**4 - 433*eps**3 - 696*eps**2 + 1223*eps + 1116)/(3*(eps - 3)*(eps - 2)*(eps - 1)*(2*eps + 3))
+2 -2*eps*(144*eps**5 - 108*eps**4 - 1441*eps**3 + 117*eps**2 + 3356*eps + 1548)/(3*(eps - 3)*(eps - 2)*(eps - 1)*(2*eps + 3))
+pinch 16*eps*(3*eps**2 + 5*eps + 1)/(eps - 1)
+total 0
+P 4
+0 30*eps*(eps + 1)*(4*L*eps**3 + 30*L*eps**2 + 62*L*eps + 12*L - 4*eps**3 + 24*eps**2 - 35*eps - 12)/((eps - 3)*(eps - 2)*(eps - 1)*(2*eps + 3)*(2*eps + 5)*(2*eps + 7))
+1 2*eps*(620*L*eps**6 + 1498*L*eps**5 - 10552*L*eps**4 - 27804*L*eps**3 + 26516*L*eps**2 + 95822*L*eps + 47892*L - 128*eps**6 - 1052*eps**5 + 1856*eps**4 + 13279*eps**3 - 5310*eps**2 - 33311*eps - 8832)/(3*(eps - 3)*(eps - 2)*(eps - 1)*(2*eps + 3)*(2*eps + 5)*(2*eps + 7))
+2 -2*eps*(1488*L*eps**7 + 7844*L*eps**6 - 8282*L*eps**5 - 99322*L*eps**4 - 99162*L*eps**3 + 232262*L*eps**2 + 453572*L*eps + 199632*L + 288*eps**7 + 1456*eps**6 - 2276*eps**5 - 17584*eps**4 - 8429*eps**3 + 34551*eps**2 + 56158*eps + 35988)/(3*(eps - 3)*(eps - 2)*(eps - 1)*(2*eps + 3)*(2*eps + 5)*(2*eps + 7))
+pinch 4*eps*(31*L*eps**2 + 73*L*eps + 40*L + 6*eps**2 + 18*eps + 12)/(eps - 1)
+total 0
+T 0
+0 6*eps**2*(eps + 1)/((eps - 3)*(eps - 2)*(eps - 1)*(2*eps + 3))
+1 2*eps*(92*eps**4 - 201*eps**3 - 410*eps**2 + 405*eps + 396)/(3*(eps - 3)*(eps - 2)*(eps - 1)*(2*eps + 3))
+2 2*eps*(136*eps**5 - 256*eps**4 - 967*eps**3 + 709*eps**2 + 2202*eps + 756)/(3*(eps - 3)*(eps - 2)*(eps - 1)*(2*eps + 3))
+pinch 8*eps*(7*eps + 4)/3
+total 32*eps*(eps + 1)*(2*eps + 1)/(eps - 1)
+T 4
+0 6*eps*(eps + 1)*(4*L*eps**3 + 30*L*eps**2 + 62*L*eps + 12*L - 4*eps**3 + 24*eps**2 - 35*eps - 12)/((eps - 3)*(eps - 2)*(eps - 1)*(2*eps + 3)*(2*eps + 5)*(2*eps + 7))
+1 2*eps*(364*L*eps**6 + 1194*L*eps**5 - 4424*L*eps**4 - 15696*L*eps**3 + 4852*L*eps**2 + 36138*L*eps + 15804*L - 348*eps**5 - 216*eps**4 + 4839*eps**3 + 1656*eps**2 - 13545*eps - 1944)/(3*(eps - 3)*(eps - 2)*(eps - 1)*(2*eps + 3)*(2*eps + 5)*(2*eps + 7))
+2 2*eps*(240*L*eps**7 + 380*L*eps**6 - 3750*L*eps**5 - 4174*L*eps**4 + 15318*L*eps**3 + 10274*L*eps**2 - 8280*L*eps + 4248*L - 320*eps**7 - 608*eps**6 + 4588*eps**5 + 6580*eps**4 - 14411*eps**3 - 11021*eps**2 - 3024*eps - 8028)/(3*(eps - 3)*(eps - 2)*(eps - 1)*(2*eps + 3)*(2*eps + 5)*(2*eps + 7))
+pinch 4*eps*(33*L*eps**2 + 39*L*eps - 28*eps**2 + 12*eps + 16)/(3*(eps - 1))
+total 32*eps*(eps + 1)*(2*eps + 1)*(2*L*eps + 2*L - 2*eps + 1)/((eps - 1)*(2*eps + 3))
+Q 1
+0 2*eps**2*(eps + 1)/((eps - 3)*(eps - 2)*(eps - 1)*(2*eps + 3))
+1 4*eps*(eps + 1)*(2*eps - 9)*(eps**2 - eps - 4)/(3*(eps - 3)*(eps - 2)*(eps - 1)*(2*eps + 3))
+2 -2*eps*(eps + 1)*(36*eps**4 - 74*eps**3 - 244*eps**2 + 257*eps + 504)/(3*(eps - 3)*(eps - 2)*(eps - 1)*(2*eps + 3))
+pinch 4*eps*(eps + 1)*(eps + 2)/(eps - 1)
+total -8*eps*(eps + 1)**2/(eps - 1)
+packet 64*eps*(eps + 1)*(2*L*eps**2 + 3*L*eps + L - 2*eps**2 - eps - 1)/((eps - 1)*(2*eps + 3))
+residues [-32, -32, 8]
+sector mixed + twice magnetic [96, 64, -20]
+anisotropy 128*(-1 + log(2))/3
+N vertex, residue, total, residual 1 0.33163403594299 2.2473757687259 2.5790098046688 0
+N vertex, residue, total, residual 2 0.49745105391448 3.3710636530888 3.8685147070033 0
+one loop anisotropy / magnetic 4

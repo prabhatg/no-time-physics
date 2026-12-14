@@ -1,0 +1,11 @@
+Gram Matrix([[524288/969969, 0, -1310720/415701], [0, 1310720/415701, 0], [-1310720/415701, 0, 2621440/51051]]) I 900719925474099200/167617744732006569 L 167353762153087631360/8213269491868321881
+order 6 error 14.7989
+order 8 error 0.358062
+order 10 error 0.000775919
+order 11 error 1.13687e-13
+order 16 error 1.13687e-13
+order 24 error 1.7053e-13
+order 36 error 3.83693e-13
+K,S Matrix([[5, 3], [3, 2]]) Matrix([[2, -3], [-3, 5]]) spectrum {1: 2}
+K,S Matrix([[5, 3], [3, 2]]) Matrix([[32/25, -48/25], [-48/25, 89/25]]) spectrum {34/25: 1, 16/25: 1}
+exact matrix, mixed invariants, flux checks passed

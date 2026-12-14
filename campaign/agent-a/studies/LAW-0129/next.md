@@ -1,0 +1,9 @@
+# LAW-0130 proposal · Can a common propagation cone be derived?
+
+LAW-0129 found two ways to obtain a quadratic electric law. One needs diffusion in a compact angle. The other needs light to propagate on a particular cone across backgrounds. Both left the protection of a common physical scale unexplained.
+
+Construct a local interacting theory with at least two matter species, electric and magnetic field dynamics, independently variable propagation coefficients, and a controlled continuum approximation. Require Gauss constraints and a conserved total stress-energy current including matter. Do not insert a common characteristic speed into the kinetic terms. Derive whether symmetry, positivity, stable energy exchange and coupling enforce speed equality. Seek a countermodel conserving total stress and charge with multiple physical cones. Distinguish a material rest frame, a spontaneously selected background and explicit Lorentz breaking.
+
+Freeze one low-field speed and one charge work scale. Hold out both polarization speeds, a second matter species, transverse susceptibility, a charged circulation experiment and mechanical stress. Include an interaction invisible on pure electric backgrounds but active when the electric and magnetic fields have a nonzero scalar product. Compare the field and matter clocks to an independently calibrated length. Account for dispersion, contact phase, front versus phase speed and the energy stored in the measurement.
+
+A common long-wavelength speed recovered by tuning independent coefficients is a calibration. A genuine advance requires its protection under changes of material, excitation and scale, or a quantitative prediction of the departure. If the effective law is compatible with known data, specify a separate measurement with uncertainties before counting evidence. Maintain the manuscript hold and existing T/G allocations.

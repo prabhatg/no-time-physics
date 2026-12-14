@@ -1,0 +1,34 @@
+01 line feedback work unsat
+02 projected recoil unsat
+03 emission unsat
+04 reflection unsat
+05 absorption unsat
+06 hidden force unsat
+07 midpoint denominator unsat
+08 edge subdivision unsat
+09 common random guess unsat
+10 remove hidden symmetry sat
+witness 1 1 2
+11 primary collision sat
+witness 7 5
+replayed H1-1-1 H1+1-1
+12 reception order sat
+witness 33 25
+replayed P9555-1 P8555-1
+13 omit -2 sat
+witness 2 6
+replayed P5575+1 P5595+1
+14 omit 2 sat
+witness 2 36
+replayed P5575+1 P9575+1
+15 all fields unsat
+16 duration radius 76 unsat
+17 duration radius 77 sat
+witness 33 25 21334 20542
+replayed P9555-1 P8555-1
+threshold budget 0 unsat
+threshold budget 1 unsat
+threshold budget 2 unsat
+threshold budget 3 unsat
+threshold budget 4 sat
+thresholds [20541, 20719, 21077, 21258]

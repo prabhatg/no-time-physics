@@ -1,0 +1,8 @@
+24 edges, energy, impulse, timing, local trace, reflection, terminal margin
+guide 2 delta energy 0 delta stress 0 delta intensity 0
+guide 4 delta energy 0 delta stress 0 delta intensity 0
+mixed 2 delta energy 1/64 delta stress 1/32 delta intensity -1/16
+mixed 4 delta energy 1/256 delta stress 1/128 delta intensity -1/32
+mask 2 delta energy 0 delta stress 0 delta intensity 0
+mask 4 delta energy -3/409600 delta stress -3/204800 delta intensity -3/51200
+coherent d=4 Hadamard-swap-Hadamard vs dephasing verified

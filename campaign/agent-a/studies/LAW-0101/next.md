@@ -1,0 +1,10 @@
+# LAW-0102 · Does gravity permit an internal reference across volumes?
+
+The quantum calculation makes a sharp prediction conditional on the measurement algebra. A sufficiently powerful external reference can detect a uniform phase gradient. Within a closed universe every purported reference also gravitates. Determine whether the required measurement is physically realizable.
+
+1. Derive the algebra of gauge-invariant operations from a three-form field coupled to dynamical geometry, charged membranes and a localized material clock. Include the lapse constraint, boundary and interface terms, charge quantization and gravitational dressing. Establish whether a loop around a compact coordinate and a change of winding are observable by a fully internal instrument. Check whether the reference cancels its own phase. Supply a transition amplitude or an obstruction theorem.
+2. Derive the weights of total increments, rather than assuming either a fixed Gaussian superposition or positive equilibrium weights. Compare a sharp sector, a translation-invariant boundary state and a finite reservoir with the same stationary local behavior. Quantify the operational effect of local vacuum terms that depend on the gravitational coefficient. Treat phase access and sector preparation separately.
+3. Use the hot production failure to challenge the particle model. With the same coupling, calculate collision and entropy sources through the electroweak and QCD eras, nuclear abundances and linear transfer functions. A proposed dilution mechanism must also predict a different observable. Compare with the failed neutrino profiles and check gauge consistency before adding particles.
+4. Preserve the baseline in which GR reproduces a history after one constant is fitted. Seek a genuine within-history discriminator involving a clock, a light path and an independent matter correlation. If all internal measurements reduce to the same theory, prove the extent of the equivalence.
+
+Keep the manuscript on hold. No requirement of emergent time.

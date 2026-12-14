@@ -1,0 +1,9 @@
+sine 25(1+.3sin2pix)/16      limit(mean V)= 0.47655224  gap n=256:  0.47656009  n=1: -0.131122
+gauss 1+.8exp                limit(mean V)= 0.69821765  gap n=256:  0.69824269  n=1:  1.993060
+inv-square 2/(1+.2x)^2       limit(mean V)= 0.00000000  gap n=256:  0.00000000  n=1:  0.000000
+secant 1.25sec^2(x/2)        limit(mean V)=-0.25000000  gap n=256: -0.25000000  n=1: -0.250000
+j=1 n=32 N=400: drift 0.125122 cycles
+j=1 n=64 N=800: drift 0.125030 cycles
+j=2 n=32 N=400: drift 0.501956 cycles
+j=2 n=64 N=800: drift 0.500488 cycles
+tap amplitude sin(pi/128)= 0.024541228522912288   budget 1/(64*800*64)= 3.0517578125e-07

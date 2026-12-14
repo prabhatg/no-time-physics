@@ -1,0 +1,12 @@
+1) two-mode slabs, |g|=.8, K=.64
+  ++--  P(photon->tensor)=0.236715  unitarity err 2.3e-16  arg Z=1.920000  (a-2b)K=1.920000  width cos(.8)=0.696707
+  +-+-  P(photon->tensor)=0.043970  unitarity err 2.2e-16  arg Z=1.920000  (a-2b)K=1.920000  width cos(.8)=0.696707
+  +--+  P(photon->tensor)=0.043563  unitarity err 3.3e-16  arg Z=1.920000  (a-2b)K=1.920000  width cos(.8)=0.696707
+  ++++  P(photon->tensor)=0.190640  unitarity err 5.6e-16  arg Z=1.920000  (a-2b)K=1.920000  width cos(.8)=0.696707
+2) phase (a-2b)K = 2*I*omega*(A - 2*B)   -> M and L drop out; gravity only calibrates the pump fluence
+3) lens transfers [[1/2, 5/2], [-3/10, 1/2]] [[1/2, 5/2], [-3/10, 1/2]]  equal: True  K: 7/20 217/600  K*= 71/200
+4) axiodilaton channel (r=d=0), ++-- at .8
+   lambda 1.0  phase error -0.05849  high 0.75652 low 0.12887 missing 0.11461  |detU3-[(1+l^2)detV-l^2 V11]| 1.2e-16  |V11|^2+(1+l^2)|V21|^2 = 1.000000000000  arg detU3-aK 6.3e+00
+   lambda 3.0  phase error -1.18256  high 0.22663 low 0.36235 missing 0.41103  |detU3-[(1+l^2)detV-l^2 V11]| 1.6e-15  |V11|^2+(1+l^2)|V21|^2 = 1.000000000000  arg detU3-aK 6.3e+00
+5) expected accuracy 0.86704, best constant 0.51017, matched+flipped mix 0.50000
+   worst at fixtures: |g|=.3 0.84986, |g|=.8 0.87065; sin-lobe floor (1+sin .55)/2 = 0.76134

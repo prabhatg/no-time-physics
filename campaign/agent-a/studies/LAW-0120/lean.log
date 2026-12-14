@@ -1,0 +1,17 @@
+'Storage.balance' depends on axioms: [propext, Quot.sound]
+'Storage.overflowBit' depends on axioms: [propext, Quot.sound]
+'Storage.fullAfterSpill' depends on axioms: [propext, Quot.sound]
+'Storage.saturates' depends on axioms: [propext, Quot.sound]
+'Storage.survives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Storage.cutoff' depends on axioms: [propext, Quot.sound]
+'Storage.uniqueAfterCutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Storage.paired' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Storage.order' does not depend on any axioms
+'Storage.undo' does not depend on any axioms
+'Storage.square' depends on axioms: [propext, Quot.sound]
+'Storage.onePair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Storage.energyBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Storage.cumulative' depends on axioms: [propext, Quot.sound]
+'Storage.noResonance' depends on axioms: [propext, Quot.sound]
+'Storage.mirror' depends on axioms: [propext, Quot.sound]
+'Storage.fair' depends on axioms: [propext, Classical.choice, Quot.sound]

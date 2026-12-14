@@ -1,0 +1,4 @@
+Python 3.12.16 Linux x86_64. numpy 2.3.5, scipy 1.17.0, matplotlib 3.10.8 DejaVu Sans. SymPy 1.14.0.
+Lean 4.19.0 Std, Z3 5.5.0, GNU bash and coreutils. No network. Allow 4 GiB and several minutes.
+Set OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 as in simulate.sh.
+In an extracted LAW-0116 directory run bash verify.sh.

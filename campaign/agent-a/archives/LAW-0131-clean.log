@@ -1,0 +1,249 @@
+README.md: OK
+Signals.lean: OK
+Signals.log: OK
+Spectral.lean: OK
+Spectral.log: OK
+action.log: OK
+action.py: OK
+bulk.csv: OK
+bulk.md: OK
+challenge.log: OK
+challenge.py: OK
+chart.py: OK
+collective.csv: OK
+comparison.png: OK
+composition.csv: OK
+cones.csv: OK
+environment.txt: OK
+exits.csv: OK
+expected.log: OK
+freeze.sha256: OK
+guide.log: OK
+guide.py: OK
+instruments.csv: OK
+lift.log: OK
+lift.py: OK
+next.md: OK
+observer.md: OK
+observer.py: OK
+orders.csv: OK
+physics.md: OK
+polarization.csv: OK
+protocol.md: OK
+queries.smt2: OK
+replay.md: OK
+review.md: OK
+scattering.md: OK
+score.log: OK
+score.py: OK
+scores.csv: OK
+selection.md: OK
+simulate.sh: OK
+solver.log: OK
+solver.py: OK
+standalone.log: OK
+stations.csv: OK
+swap.csv: OK
+tracking.csv: OK
+verify.sh: OK
+protocol.md: OK
+scalar degeneracy identity OK
+arbitrary two-jet principal block OK
+rival Matrix([[(25*c**2 - 6)/12, -sqrt(2)*c/24], [-sqrt(2)*c/24, (6*c**2 - 1)/12]]) det (2*c - 1)*(2*c + 1)*(5*c - 2)*(5*c + 2)/96
+arbitrary polarization, energy, stress and trace flow OK
+gauge + scalar determinant reduction OK
+480 regular bias examples
+54 non-diagonal determinant second variations
+rank-four collective contraction through 4096 channels
+0 0 1 x-range 25/2 149/8 trace16,18 17/18 5/18 area 27/8
+0 0 2 x-range 25/2 153/8 trace16,18 17/18 1/3 area 27/8
+0 0 3 x-range 25/2 157/8 trace16,18 5/6 1/3 area 27/8
+0 1 1 x-range 51/4 151/8 trace16,18 1 1/3 area 27/8
+0 1 2 x-range 51/4 155/8 trace16,18 1 1/3 area 27/8
+0 1 3 x-range 51/4 159/8 trace16,18 7/9 1/3 area 27/8
+1 0 1 x-range 25/2 167/8 trace16,18 23/18 23/18 area 27/4
+1 0 2 x-range 25/2 171/8 trace16,18 19/18 4/3 area 27/4
+1 0 3 x-range 25/2 175/8 trace16,18 5/6 10/9 area 27/4
+1 1 1 x-range 51/4 169/8 trace16,18 11/9 4/3 area 27/4
+1 1 2 x-range 51/4 173/8 trace16,18 1 11/9 area 27/4
+1 1 3 x-range 51/4 177/8 trace16,18 7/9 1 area 27/4
+common 24 main 1 internal 1 verified 0.66512502 joint 0.5387512662
+guard 48 main 1 internal 1 verified 0.66512502 joint 0.5387512662
+front 24 main 1 internal 1 verified 0.66512502 joint 0.5387512662
+half 24 main 1/2 internal 1 verified 0.33256251 joint 0.2693756331
+full 24 main 1/2 internal 1 verified 0.33256251 joint 0.2693756331
+null-free 24 main 1/2 internal 1/2 verified 0.33256251 joint 0.13468781655
+separate 24 main 1/2 internal 1/2 verified 0.33256251 joint 0.2693756331
+terminal-only 24 main 1 internal 1/2 verified 0.66512502 joint 0.2693756331
+tracking 24 main 1 internal 1 verified 0.66512502 joint 0.5387512662
+program-low 24 main 1/2 internal 1/2 verified 0.33256251 joint 0.2693756331
+flip 24 main 0 internal 0 verified 0.0 joint 0.0
+lateF 24 main 1/2 internal 1 verified 0.33256251 joint 0.2693756331
+tie 24 main 3/4 internal 1 verified 0.498843765 joint 0.40406344965
+both-late 24 main 1 internal 1 verified 0.66512502 joint 0.5387512662
+even 48 main 1 internal 1 verified 0.66512502 joint 0.5387512662
+odd 48 main 3/4 internal 1 verified 0.498843765 joint 0.40406344965
+total histories 116736
+rank four Matrix([[(25*c**2 - 6)/6, -sqrt(2)*c/12, 0, 0], [-sqrt(2)*c/12, (6*c**2 - 1)/6, 0, 0], [0, 0, (2*c - 1)*(2*c + 1)/4, 0], [0, 0, 0, (2*c - 1)*(2*c + 1)/4]])
+120 polarization profiles
+side-channel attacks and tail suppression
+permutation and coherent overlap checks
+held material gain and phase bookkeeping
+speedProduct unsat
+symbolOff unsat
+axisProduct unsat
+axisODE unsat
+inverseSlope unsat
+ODEconstant unsat
+mixedBound unsat
+contract unsat
+symmetricRoot unsat
+sliceScale unsat
+sliceExtension unsat
+freeLimit unsat
+polarization unsat
+characteristic unsat
+determinantSplit unsat
+rank4Split unsat
+spectator unsat
+mixedRival sat
+x=4/25
+rankFour sat
+k=2 x=4/25 y=64/9
+negativeBranch sat
+a=1/4 k=-1 t=5/4
+strictJac unsat
+traceFlow unsat
+area unsat
+traceNonnegative unsat
+sameFlux unsat
+traceMargin unsat
+freeMargin unsat
+areaLow unsat
+areaHigh unsat
+compose unsat
+reciprocal unsat
+budget unsat
+overlap sat
+x=1 y=-1
+high unsat
+low unsat
+tapLatency unsat
+reference unsat
+thresholdFits unsat
+halfRead unsat
+wholeRead unsat
+lagCommon unsat
+flip unsat
+freedom unsat
+tie sat
+j=1/2 x=1/4 y=0
+separate sat
+t=1
+upperThreshold sat
+t=1 x=1/4 y=0
+evenCorrect unsat
+wrongIff unsat
+noParityTie unsat
+oneCompletion unsat
+hiddenFailure sat
+d=1 h=1 x=1 y=0
+relay unsat
+reachable unsat
+limited unsat
+positiveSlope unsat
+probeRange unsat
+lowProbe unsat
+highProbe unsat
+firstAbsent unsat
+lowThreshold unsat
+highThreshold unsat
+midpointBlind sat
+d=1/4 g=3 x=25/3
+terminalClone sat
+t=1 x=9/4 y=3
+traceClone sat
+x=1/5 y=2/15
+separateCouplings sat
+g=0 k=2
+Counter({'unsat': 53, 'sat': 12})
+'Signals.front' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Signals.tap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Signals.common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Signals.interference' depends on axioms: [propext, Quot.sound]
+'Signals.composed' depends on axioms: [propext]
+'Signals.symmetric' depends on axioms: [propext]
+'Signals.traceBudget' depends on axioms: [propext]
+'Signals.low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Signals.high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Signals.resolved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Signals.spare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Signals.reachable' depends on axioms: [propext, Quot.sound]
+'Signals.tracking' depends on axioms: [propext, Quot.sound]
+'Signals.failureIff' does not depend on any axioms
+'Signals.even' does not depend on any axioms
+'Signals.hidden' does not depend on any axioms
+'Signals.latch' does not depend on any axioms
+'Signals.commit' does not depend on any axioms
+'Signals.indistinguishable' does not depend on any axioms
+'Spectral.cancel' depends on axioms: [propext]
+'Spectral.mixed' depends on axioms: [propext]
+'Spectral.sameRoot' depends on axioms: [propext]
+'Spectral.axis' depends on axioms: [propext, Quot.sound]
+'Spectral.curvature' depends on axioms: [propext, Quot.sound]
+'Spectral.absorb' depends on axioms: [propext, Quot.sound]
+'Spectral.contract' depends on axioms: [propext, Quot.sound]
+'Spectral.residual' depends on axioms: [propext, Quot.sound]
+'Spectral.allSlices' does not depend on any axioms
+'Spectral.prefactor' depends on axioms: [propext, Quot.sound]
+'Spectral.squareDiff' depends on axioms: [propext, Quot.sound]
+'Spectral.nonzeroBranch' depends on axioms: [propext, Quot.sound]
+'Spectral.twoSpeeds' depends on axioms: [propext, Quot.sound]
+README.md: OK
+Signals.lean: OK
+Signals.log: OK
+Spectral.lean: OK
+Spectral.log: OK
+action.log: OK
+action.py: OK
+bulk.csv: OK
+bulk.md: OK
+challenge.log: OK
+challenge.py: OK
+chart.py: OK
+collective.csv: OK
+comparison.png: OK
+composition.csv: OK
+cones.csv: OK
+environment.txt: OK
+exits.csv: OK
+expected.log: OK
+freeze.sha256: OK
+guide.log: OK
+guide.py: OK
+instruments.csv: OK
+lift.log: OK
+lift.py: OK
+next.md: OK
+observer.md: OK
+observer.py: OK
+orders.csv: OK
+physics.md: OK
+polarization.csv: OK
+protocol.md: OK
+queries.smt2: OK
+replay.md: OK
+review.md: OK
+scattering.md: OK
+score.log: OK
+score.py: OK
+scores.csv: OK
+selection.md: OK
+simulate.sh: OK
+solver.log: OK
+solver.py: OK
+standalone.log: OK
+stations.csv: OK
+swap.csv: OK
+tracking.csv: OK
+verify.sh: OK

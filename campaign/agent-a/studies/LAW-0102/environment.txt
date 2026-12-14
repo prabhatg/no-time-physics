@@ -1,0 +1,5 @@
+Linux x86_64, Python 3.12.16, numpy==2.3.5, scipy==1.17.0, z3-solver==5.5.0.0
+Lean 4.19.0 (6caaee842e94), Std only, bash and GNU coreutils.
+OPENBLAS_NUM_THREADS=1, PYTHONDONTWRITEBYTECODE=1.
+Binary64 deterministic enumeration and integration. Large shift check uses mpmath==1.3.0 at 120 decimal digits. Numerical output hashes are build-specific.
+Figure uses matplotlib==3.10.8 with DejaVu Sans.

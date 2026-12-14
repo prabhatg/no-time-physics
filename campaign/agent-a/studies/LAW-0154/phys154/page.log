@@ -1,0 +1,19 @@
+s41 [(('1', 1), (2, 2))]
+s54 [(('3', 1), (1, 1))]
+s15 [(('24', 1), (4, 4))]
+3 [(('', 1), (2, 2))]
+s13 [(('134', 2), (2, 2)), (('234', 1), (2, 2))]
+24 [(('', 1), (1, 1))]
+35 [(('2', 1), (1, 1))]
+1 []
+15 []
+-25 [(('123', 2), (1, 0)), (('124', 1), (1, 0))]
+S41 basis [(-2, -1, 0, 0, -1, -2, 0, 0, 0, 0, 0, 0), (-1, -2, 0, 0, -2, -1, 0, 0, 0, 0, 0, 0)] S54 (0, 0, -1, -1, 0, 0, -1, -2, 0, 0, 0, 0) S15 basis [(0, 1, 0, 0, 0, 1, 1, 0, -1, -1, -1, -1), (0, 1, 0, 0, 1, 0, 0, 1, -1, -1, -1, -1), (1, 0, 0, 0, 0, 1, 0, 1, -1, -1, -1, -1), (1, 0, 0, 0, 1, 0, 1, 0, -1, -1, -1, -1)]
+F15 rows by S41 columns, S54 stripped, common trace sign suppressed [[0, 0], [0, 1], [1, 0], [0, 0]]
+replacement, swapped character 1 0
+6 arrows, charge (-1, 0, 0, 0, 1) minimum on each of 41 and 54: 1 lower violation UNSAT, joint equality SAT
+6 arrows, charge (0, 0, -1, 0, 1) minimum on each of 41 and 54: 1 lower violation UNSAT, joint equality SAT
+6 arrows, charge (0, 1, -2, 0, 1) minimum on each of 41 and 54: 2 lower violation UNSAT, joint equality SAT
+10 arrows, charge (-1, 0, 0, 0, 1) minimum on each of 41 and 54: 1 lower violation UNSAT, joint equality SAT
+10 arrows, charge (0, 0, -1, 0, 1) minimum on each of 41 and 54: 1 lower violation UNSAT, joint equality SAT
+10 arrows, charge (0, 1, -2, 0, 1) minimum on each of 41 and 54: 2 lower violation UNSAT, joint equality SAT

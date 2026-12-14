@@ -1,0 +1,21 @@
+{'precision': 5.0775e-07, 'control': 0.0, 'dc': 0.0}
+256 0 0.0 0.0 ['space', 0, 'Direct'] ACB
+256 80 2.0 0.923076923077 ['space', 0, 'ReverseTag'] ABCcba
+256 80 2.0 0.923076923077 ['space', 0, 'ReverseTag'] ABCcba
+192 46 2.0 0.923076923077 ['space', 0, 'ReverseTag'] ABCcba
+160 28 2.0 0.923076923077 ['space', 0, 'ReverseTag'] ABCcba
+96 0 0.0 0.0 ['space', 0, 'Direct'] ACB
+space Direct {5} 32 0 0.0 0.0 ['space', 0, 'Direct'] ACB
+32 28 1.720582444592 0.794114974427 ['space', 0, 'Direct'] ABAB
+space Opposite {2} 32 12 1.132163551115 0.522537023591 ['space', 0, 'Opposite'] ACB
+32 0 0.0 0.0 ['space', 0, 'Opposite'] ACB
+space Disorder {2} 32 22 0.334552319597 0.154408762891 ['space', 0, 'Disorder'] ABCabc
+space ReverseTag {4} 32 14 2.0 0.923076923077 ['space', 0, 'ReverseTag'] ABCcba
+plane Direct {5} 32 0 0.0 0.0 ['plane', 0, 'Direct'] ACB
+32 26 1.720582444592 0.794114974427 ['plane', 0, 'Direct'] ABAB
+plane Opposite {5} 32 0 0.0 0.0 ['plane', 0, 'Opposite'] ACB
+32 0 0.0 0.0 ['plane', 0, 'Opposite'] ACB
+plane Disorder {3} 32 18 0.637696673078 0.255078669231 ['plane', 1, 'Disorder'] ACbacB
+plane ReverseTag {4} 32 14 2.0 0.923076923077 ['plane', 0, 'ReverseTag'] ABCcba
+256 220 2.0 0.923076923077 ['space', 0, 'ReverseTag'] ABCcba
+256 88 2.0 0.923076923077 ['space', 0, 'ReverseTag'] ABCcba

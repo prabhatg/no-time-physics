@@ -1,0 +1,5 @@
+# LAW-0059 · Shared clock response checkpoint
+
+The Agent A simulation separates 32 of 32 crossed route/clock shifts at 1% using tag overlap between two independent receivers of each relay direction. It predicts both nominal clocks on all 64 held-out geometry or equal-sum anisotropy cases. Upstream suppression before both receivers restores 32 exact receipt-and-clock collisions with separated interval targets. [Protocol and results](../campaign/agent-a/studies/LAW-0059/README.md) · [Archive](../campaign/agent-a/archives/LAW-0059.zip) · [Checksum](../campaign/agent-a/archives/LAW-0059.sha256)
+
+The score is conditional on one mark per link on the admitted routes, independent detection after emission, the null-lattice benchmark, and the supplied target-clock response laws. The next unresolved measurement is a source-side conserved-carrier record that detects loss before receiver splitting. [Study issue](https://github.com/prabhatg/no-time-physics/issues/191) · [Inherited T629 result](../experiments/T629/README.md)

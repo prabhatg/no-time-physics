@@ -1,0 +1,42 @@
+one unmatched word with nonzero energy
+unsat
+a single pair must agree
+unsat
+two unmatched pairs permit cancellation
+sat
+((j 1.0)
+ (k 2.0)
+ (r 2.0)
+ (s 1.0))
+a distant unchanged hopping coefficient fixes the sector scale
+unsat
+nonlocal superselection multiplier
+sat
+((a 1.0)
+ (b (- 1.0))
+ (r (/ 11.0 10.0))
+ (s (/ 9.0 10.0)))
+centred square respects spectators only with zero coefficient
+unsat
+connected scalar and polarization carry independent shift momenta
+sat
+((a 3.0)
+ (b (/ 1.0 3.0))
+ (x 1.0)
+ (y 1.0))
+positive cone
+unsat
+opposite constraint sign
+sat
+((a (- 1.0)))
+shell loss balance after clearing radius and time denominators
+unsat
+damped oscillator balance
+unsat
+nonzero stable remnant
+unsat
+normalized accuracy does not fix total variation
+sat
+((x 128.0)
+ (a (/ 1.0 10.0))
+ (b (/ 1.0 1280.0)))

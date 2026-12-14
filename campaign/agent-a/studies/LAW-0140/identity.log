@@ -1,0 +1,45 @@
+commuting Laplacians OK
+scaled residual OK
+first integration OK
+second integration OK
+arbitrary radial transfer OK
+arbitrary radial hyper OK
+arbitrary radial ray OK
+ambient A OK
+ambient B OK
+ambient C OK
+log anomaly OK
+BP closed 0 OK
+BP closed 1 OK
+BP closed 2 OK
+24 nonconstant Taylor orders per channel OK
+weak transfer OK
+weak hyper OK
+weak ray OK
+global rival transfer OK
+global rival hyper OK
+global rival ray OK
+A positive by exact root count
+B positive by exact root count
+C positive by exact root count
+AC-B^2 positive by exact root count
+delta 0 1944*t*(4*t**2 - 12*t + 3)/(2*t + 3)**6
+delta 1 -972*(2*t - 3)*(6*t - 1)/(2*t + 3)**6
+delta 2 15552*(t - 1)/(2*t + 3)**6
+same total OK
+moving endpoint OK
+finite nodes match at 0,1/4,1/2, unchecked positivity, delta B0=-2
+kernel A OK
+kernel B OK
+narrow C OK
+C(0)=32-120k, inadmissible at k>=2
+second transfer OK
+second hyper OK
+second ray OK
+second A positive by exact root count
+second B positive by exact root count
+second C positive by exact root count
+second AC-B^2 positive by exact root count
+hidden second moment OK
+mixture determinant OK
+stress crossing OK

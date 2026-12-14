@@ -1,0 +1,17 @@
+before_fill_distinct (0.24999999999999975+0j)
+order_without_guard see gate.csv and cursor.csv
+base 0.7499999999999998 0.7499999999999998
+marker 0.0 0.7499999999999999
+flip -0.7499999999999998 0.7499999999999998
+discharge 0.7499999999999998 -0.7499999999999998
+visibility_is_not_energy 0.0 1.0
+actuator_swap 1 1.25
+actuator_swap -1 -1.25
+tidal_freedom w=1, k_x=0, Q_xx=1 gives nonzero stress -1
+mu polarity early and late differences 0.0 1 0.0 0.0
+mu polarity early and late differences 0.0 -1 0.0 0.0
+mu polarity early and late differences 0.6 1 1.456230589874905 -0.023361988072859385
+mu polarity early and late differences 0.6 -1 -1.456230589874905 0.023361988072859385
+mu polarity early and late differences -0.6 1 -1.456230589874905 0.023361988072859385
+mu polarity early and late differences -0.6 -1 1.456230589874905 -0.023361988072859385
+mean signed momentum given + 1.3483616572915786 internal gain 1.358898943540674

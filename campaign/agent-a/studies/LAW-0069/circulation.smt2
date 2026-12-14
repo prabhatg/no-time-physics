@@ -1,0 +1,45 @@
+(set-logic QF_LRA)
+(declare-const even Real)
+(declare-const odd Real)
+(declare-const call Real)
+(declare-const bias Real)
+(declare-const backbias Real)
+(declare-const bottom Real)
+(declare-const top Real)
+(declare-const right Real)
+(declare-const left Real)
+(declare-const a Real)
+(declare-const b Real)
+(declare-const c Real)
+(declare-const d Real)
+
+; There is no energy-only call that matches both circulation signs.
+(push)
+(assert (distinct odd 0))
+(assert (= call (+ even odd)))
+(assert (= call (- even odd)))
+(check-sat)
+(pop)
+
+; An additive site gauge does not change the strip-cell circulation.
+(push)
+(assert (distinct (+ bottom (- b a) right (- c b) (- top) (- (- c d)) (- left) (- (- d a)))
+                  (+ bottom right (- top) (- left))))
+(check-sat)
+(pop)
+
+; The same angular offset cannot fake both travel directions.
+(push)
+(assert (distinct odd 0))
+(assert (= (+ even bias) (+ even odd)))
+(assert (= (+ even bias) (- even odd)))
+(check-sat)
+(pop)
+
+; A nonzero direction-odd reference offset leaves a feasible full collision.
+(push)
+(assert (= odd 7))
+(assert (= (+ even bias) (+ even odd)))
+(assert (= (+ even backbias) (- even odd)))
+(check-sat)
+(pop)

@@ -1,0 +1,7 @@
+'Relations.weighted' depends on axioms: [propext, Quot.sound]
+'Relations.weightedReturn' depends on axioms: [propext]
+'Relations.average' depends on axioms: [propext, Quot.sound]
+'Relations.ratioProduct' depends on axioms: [propext]
+'Relations.missingRay' depends on axioms: [propext]
+'Relations.identified' depends on axioms: [propext, Quot.sound]
+'Relations.scale' depends on axioms: [propext, Classical.choice, Quot.sound]

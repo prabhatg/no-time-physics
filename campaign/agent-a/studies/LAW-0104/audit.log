@@ -1,0 +1,36 @@
+wave3_0 peaks A B Zfar loop M [0.1400891  0.04533729 0.05083453 0.02758654 0.01984834]
+drift [1.09912079e-14 1.99840144e-14] parity 0.0
+sign, peaks t, valid pairs, largest conditional split A B far 1.0 [ 5. 10.] 1 [0.20897041 0.1668839  0.08978638]
+sign, peaks t, valid pairs, largest conditional split A B far -1.0 [ 5. 10.] 1 [0.32513386 0.18470976 0.10531591]
+wave5_0 peaks A B Zfar loop M [0.09830066 0.00614858 0.00502361 0.00361452 0.00579168]
+drift [8.00470801e-14 1.29896094e-13] parity 0.0
+sign, peaks t, valid pairs, largest conditional split A B far 1.0 [ 5. 10.] 1 [0.1986396  0.12232797 0.0822811 ]
+sign, peaks t, valid pairs, largest conditional split A B far -1.0 [ 5. 10.] 1 [0.33720613 0.1250524  0.0801763 ]
+wave5_1 peaks A B Zfar loop M [0.36350277 0.00588324 0.01375277 0.00677607 0.00651773]
+drift [8.40438830e-14 3.29958283e-13] parity 0.0
+sign, peaks t, valid pairs, largest conditional split A B far 1.0 [ 5. 10.] 1 [0.29073685 0.13056321 0.0907536 ]
+sign, peaks t, valid pairs, largest conditional split A B far -1.0 [ 5. 10.] 1 [0.13983616 0.12649746 0.09816239]
+fine peaks A B Zfar loop M [0.09830066 0.00614858 0.00502361 0.00361452 0.00579168]
+drift [8.00470801e-14 1.39888101e-13] parity 0.0
+sign, peaks t, valid pairs, largest conditional split A B far 1.0 [ 5. 10.] 1 [0.1986396  0.12232797 0.0822811 ]
+sign, peaks t, valid pairs, largest conditional split A B far -1.0 [ 5. 10.] 1 [0.33720613 0.1250524  0.0801763 ]
+refinement 9.059419880941277e-14
+speed0.5 peaks A B Zfar loop M [0.26054093 0.05723768 0.04864677 0.02915299 0.03743035]
+drift [9.99200722e-15 2.99760217e-14] parity 0.0
+sign, peaks t, valid pairs, largest conditional split A B far 1.0 [ 5. 10.] 1 [0.05982744 0.18296206 0.02662336]
+sign, peaks t, valid pairs, largest conditional split A B far -1.0 [ 5. 10.] 1 [0.35333378 0.20820604 0.01215382]
+speed2 peaks A B Zfar loop M [0.10672619 0.03367056 0.08144596 0.03940229 0.01272772]
+drift [1.19904087e-14 1.99840144e-14] parity 0.0
+sign, peaks t, valid pairs, largest conditional split A B far 1.0 [ 5. 10.] 1 [0.32607885 0.08634074 0.09461313]
+sign, peaks t, valid pairs, largest conditional split A B far -1.0 [ 5. 10.] 1 [0.31143687 0.11154739 0.10131804]
+speed: late Zfar max across rescalings 0.22336315537322102
+raw dimension, sector, columns, max error 4096 1 256 6.661338147750939e-16
+raw dimension, sector, columns, max error 4096 0 256 6.661338147750939e-16
+raw comparison 1.559863349598345e-14
+raw comparison 1.700029006457271e-14
+spectator linear 0 dZA/dt 0.8599999999594045 ZA [0.32832953 0.63656824 0.39603117]
+spectator linear 1 dZA/dt 0.85999999998716 ZA [0.32832953 0.63656824 0.39603117]
+derivative ratio and peak change 1.000000000032274 6.106226635438361e-16
+spectator square 0 dZA/dt 0.8600000000239594 ZA [0.32829019 0.63572342 0.39094414]
+spectator square 1 dZA/dt 0.8771999999963754 ZA [0.33422169 0.64022772 0.36578036]
+derivative ratio and peak change 1.0199999999673686 0.025163780327743024

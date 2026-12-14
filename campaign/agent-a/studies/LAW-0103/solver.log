@@ -1,0 +1,36 @@
+third vertex forces transverse coefficient
+unsat
+two endpoint rows
+unsat
+disconnected battery scale two
+sat
+((a 1.0)
+ (b 2.0)
+ (c 0.0)
+ (w 0.0))
+conjugates equal weights
+unsat
+calibration indistinguishable
+unsat
+a different third spectral point
+sat
+((a 0.0)
+ (b 1.0)
+ (c (/ 1.0 100.0))
+ (x 2.0)
+ (y (/ 101.0 50.0)))
+positive normal weight
+unsat
+normal sign counterexample
+sat
+((a (- 1.0))
+ (x 1.0))
+unsquared shell constraint
+unsat
+constant tension work
+unsat
+single calibration error can absorb recoil discrepancy
+sat
+((r (/ 13301042387861785203595.0 13301042356856496196133.0)))
+baryon preservation of two deuteron channels
+unsat

@@ -1,0 +1,23 @@
+complex X velocity unsat
+weight defect unsat
+Y contribution alone cancels the derivative at first X zero sat
+witness [('T', '1'), ('Y', '-4.2426406871?')]
+necessary product unsat
+pre-Euler survivor sat
+witness [('C', '79/2'), ('N', '-3'), ('T', '9/2'), ('Y', '3')]
+T zero unsat
+Y zero unsat
+joint seventh unsat
+drop normal sat
+drop T sat
+drop Euler sat
+drop radial sat
+drop stationary sat
+omitting chi alone still fails unsat
+added eta slope breaks Euler inference sat
+witness [('C', '79/2'), ('E', '0'), ('N', '-3'), ('P', '0'), ('T', '9/2'), ('Y', '3'), ('a', '-27')]
+balanced correction unique unsat
+balanced base obstructed unsat
+balanced degree five repaired sat
+witness [('q', '-116/15')]
+charged rank product required unsat

@@ -1,0 +1,39 @@
+net_displacement unsat
+reverse_extra unsat
+idle_length unsat
+recross_before_success sat
+witness [('d', '1'), ('l', '4'), ('n', '5'), ('s', '0')]
+nonnegative_stay unsat
+thermal_ratio unsat
+unbiased_step unsat
+absorption_gradient unsat
+hit_L4 unsat
+tilted_deficit unsat
+primary_monotonic unsat
+conjugate_monotonic unsat
+phase_split unsat
+hold_positive_bound unsat
+hold_reconstruction unsat
+hold_unique unsat
+real_mirror unsat
+invert_momentum unsat
+energy_split unsat
+two_body_general unsat
+receiver_invariant unsat
+rest_charge unsat
+memory_denominators unsat
+tidal_conservation unsat
+tidal_response sat
+witness [('a', '1'), ('t', '1'), ('x', '0')]
+phase_rival sat
+witness [('X', '2209/3125'), ('Y', '929/3125'), ('c', '4/5'), ('h', '89/125'), ('k', '9/25'), ('p', '3/5'), ('r', '1/5'), ('t', '9/25')]
+conjugate_rival sat
+witness [('D', '128/625'), ('X', '1569/3125'), ('Y', '1119/3125'), ('c', '4/5'), ('f', '369/6250'), ('h', '89/125'), ('k', '9/25'), ('p', '3/5'), ('r', '1/5'), ('t', '9/25')]
+direction_mirror sat
+witness [('X', '4/5'), ('Y', '-4/5'), ('a', '4/5'), ('b', '3/5')]
+same_reverse_different_phase sat
+witness [('X', '27/625'), ('Y', '36/625'), ('a', '3/5'), ('b', '4/5'), ('c', '4/5'), ('h', '89/125'), ('k', '9/25'), ('p', '3/5'), ('r', '1/5'), ('t', '9/25')]
+singular_orthogonal sat
+witness [('X', '88/125'), ('Y', '8/125'), ('c', '4/5'), ('f', '0'), ('h', '89/125'), ('k', '0'), ('p', '3/5'), ('r', '1/5'), ('t', '9/25')]
+determinant_gap unsat
+excursion_energy unsat

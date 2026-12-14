@@ -1,0 +1,26 @@
+electron [  0.5        -11.28502522   0.        ] aspect derivative -7.979717860147611
+body charges {'Earth': array([-21.86241162,   0.        , -16.86096009]), 'Ti': array([-21.82191787,   0.        , -16.82956608]), 'Pt': array([-21.75706682,   0.        , -16.77911717]), 'Be': array([-21.98603133,   0.        , -16.95598256]), 'TiPure': array([-21.81937598,   0.        , -16.82759803]), 'H': array([-22.91695726,   0.        , -17.67813439])}
+Ti Pt unscreened exact normalization 0.002983942425865248 bracket 0.0022847585680173975 0.003700841644503318
+imbalance 0 0.0
+imbalance 0.01 0.00039384242755708494
+imbalance 1e-07 4.536834906490764e-14
+Be TiPure unscreened exact normalization 0.007600753361965952 bracket 0.005922404410375399 0.009331868102548225
+imbalance 0 0.0
+imbalance 0.01 0.0010077236842762338
+imbalance 1e-07 1.1616348794965539e-13
+clock log response 1.0 1e-05 [-6.95000000e-05 -1.87398051e-04]
+clock log response 1.0 2e-05 [-0.000139  -0.0003748]
+clock log response 0.0 1e-05 [3.47500029e-10 1.93703886e-09]
+clock log response 0.0 2e-05 [1.39000011e-09 7.74815354e-09]
+clock log response 0.01 1e-05 [-6.94652535e-07 -1.87204899e-06]
+clock log response 0.01 2e-05 [-1.38861014e-06 -3.74022419e-06]
+long range neutral hydrogen dominated source dln alpha/dPhi 57.886209999999984
+Earth strength by mode [955.93008369   0.         568.58395059]
+S 1000.0 range m [5.22715687e-05 3.17165759e-05 9.45409621e-06] Ti Pt orbital 0.0 KK/high 185961876353358.66 species/S 1863649.273159132
+S 10000.0 range m [5.22715687e-07 3.17165759e-07 9.45409621e-08] Ti Pt orbital 0.0 KK/high 18596187635335.867 species/S 589337.6462900161
+S 100000.0 range m [5.22715687e-09 3.17165759e-09 9.45409621e-10] Ti Pt orbital 0.0 KK/high 1859618763533.5867 species/S 186364.9273159132
+S 1000000.0 range m [5.22715687e-11 3.17165759e-11 9.45409621e-12] Ti Pt orbital 0.0 KK/high 185961876353.35867 species/S 58933.76462900161
+S 10000000.0 range m [5.22715687e-13 3.17165759e-13 9.45409621e-14] Ti Pt orbital 0.0 KK/high 18596187635.33587 species/S 18636.49273159132
+clock max start direct and even [6.78884714e-06 1.85065700e-05] [3.31635830e-12 2.00321981e-11]
+clock max opposed direct and even [0.00139    0.00215181] [1.38999999e-07 1.52314326e-06]
+clock max aligned direct and even [0.00139    0.00374776] [1.38999999e-07 8.41738946e-07]

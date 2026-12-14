@@ -1,0 +1,6 @@
+spinor quartic -(x**4 + 5*x**2*y**2 + y**4)/45  scalar quartic (7*x**4 - 10*x**2*y**2 + 7*y**4)/360
+Dirac  c1,c2 = (8*alpha**2/(45*m**4), 14*alpha**2/(45*m**4)) ratio 7/4
+cplx scalar c1,c2 = (7*alpha**2/(90*m**4), alpha**2/(90*m**4)) ratio 1/7
+1 Dirac + 2 complex scalars (SQED / hypermultiplet): (alpha**2/(3*m**4), alpha**2/(3*m**4)) split c2-c1 = 0
+QED split at 2.5 T: 2.483753716476661e-23
+BI shift B^2/(2T) at 2.5T, M=100 GeV: 1.1925845233335278e-39  M^2 in tesla: 5.118944563724385e+19

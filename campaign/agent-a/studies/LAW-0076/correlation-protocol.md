@@ -1,0 +1,5 @@
+# LAW-0076 follow-up · Unequal-time fluctuations and response
+
+The primary covariance and impulse tests passed. Before issuing this additional test, freeze a new seed 761208 and four fresh chains of 6–9 sites. Hold the LAW-0076 gate, preparation, pitch and pin fixed. Compare two reporting lags (1/2 and 1). The original primary score remains separate.
+
+Project the conserved total-momentum direction out of the symmetrized covariance. The target is the spring ground state's C(t)=exp(tA) C0. Its unequal-time commutator divided by iℏ is exp(tA) A. In the candidate, T=S^r for the number of microsteps r contained in a lag. The stationary measured covariance is (T Q^(1/2) + A T Q^(−1/2) Aᵀ)/4, and the measured commutator kernel is (T A + A T)/2. Compare full matrices with certified operator-norm upper bounds. Require projected covariance error ≤1/500 and full commutator error ≤1/125 for every lag. Both pitch and pin remain supplied; no response fitting or rescaling is permitted. Freeze the forecasts and benchmark hash before score. Preserve a separate replay and aggregate verdict.

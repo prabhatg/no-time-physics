@@ -1,0 +1,7 @@
+# LAW-0109 proposal • Can the controller run and return itself?
+
+The bound uses the equality of the two outer energy gaps and the absence of intermediate bit flips. The ideal double flip evades that premise. A conserved inverse pair with unchanged free dynamics undoes its own benefit. Neither result decides the case of a genuinely changing controller.
+
+Build a finite propagating excitation whose position locally changes each clock Hamiltonian, with no prescribed flip times. Include the generator of controller motion in the boundary energy. Measure a returned trigger, clock coherence, all outgoing controller modes, energy variance and heat without postselection. Compare to freely moving control and an energy-matched local interaction that does not flip. Calibrate the first pulse alone. Reserve the opposite direction, incommensurate outer gap and the two moving-shell misses at .010 and .034.
+
+The decisive observation would be reference overlap above .99 and negativity above .20 with independently verified transport, closure and all timing records included. Determine exactly which assumption of the static bound breaks. Test whether replacing the boundary-time propagator by a stationary constraint conditioned on controller crossings changes any accessible prediction. Restore the null pulse, gravitational support action and tag transport before calling this a closed mechanical return. Keep the independent ranging comparison. No new canonical identifiers or manuscript changes.

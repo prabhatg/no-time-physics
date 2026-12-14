@@ -1,0 +1,7 @@
+# LAW-0148 proposal · Are the apparent massless modes really protected?
+
+Start from the [rank-seven point](witness.log). Solve the fourth-order Maurer–Cartan condition allowing **every** free second-order tangent. In the obstruction quotient divide out the image of the cubic derivative at the witness. A nonzero residual kills that point. Repeat on a dense parametrization of both rank-seven components. A zero residual requires the next lifting equation and the transferred quadratic mass map on the surviving kernels. Test the geometry F terms in the same solution. Preserve the pure 16 and directed family as exact controls.
+
+At nonzero 16 integrate the compensated geometry variation to second order and compute the first residual joint F term allowing all moduli. Compare with the rival charged alignment (0,8),(3,2) using the actual induced four-field tensor and canonical charge moments corrected by the physical metric. An allowed monomial is insufficient.
+
+Before assigning physical significance to the observer odds, either construct a gauge-invariant inclusive source or prove the required factorization fails. Use independent calorimetry, randomized analyzer preparation, marked losses and three-event histories. A gain overlap at 1/11 or hidden-state dependence defeats the two-case distinction from marks alone. Request independent checks of the last 1110 chart and of the physical mixed Hessian. No manuscript release.

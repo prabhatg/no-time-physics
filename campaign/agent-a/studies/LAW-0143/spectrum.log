@@ -1,0 +1,9 @@
+two on-shell CFF coefficients agree
+all STF Schur identities pass
+independent Pauli projection, five basis tensors, all entries pass
+[1, 2, -3] P (-84*r**2*z + 216*r**2 + 3*z**3 - 28*z)/3
+[1, -1, 0] P z*(-12*r**2 + 3*z**2 - 4)/3
+[-1, -1, 2] P (z + 2)*(-12*r**2 + z**2 - 2*z)
+[0, 0, 0] P z**3
+wrong CFF sign (z**3 - 10*z + 2)*(3*z**3 - 30*z - 4)*(3*z**3 - 30*z - 2)*(7*z**3 - 70*z + 12)/63
+added hyper GB column norm squared 28

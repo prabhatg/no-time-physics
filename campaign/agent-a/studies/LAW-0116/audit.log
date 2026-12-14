@@ -1,0 +1,25 @@
+self algebra 3.5799141429038173e-13
+self 192 288 15 real imag 4.742872761198669e-13
+cross 4.1638859028250136e-11
+cross static 4.1617653767644924e-11
+cross inertia 2.0766721675613553e-13
+cross 192 288 10 real imag 4.0017683611281996e-11
+interference 1.2878587085651816e-14
+shear 24 64 9 tensor trace 1.5987211554602254e-14
+Z3 pole replay 36 6.0
+Z3 pole replay 225 5.1796875
+Z3 pole replay 10 30.375
+Z3 sign replay, isolated norms unchanged and pair difference reverses
+energy 7.599293595254588e-15
+peak spread 0.0030487340256708517
+pulse phase 2.4717481202763e-14
+prefront 2.4717481202763e-14
+phase 1 3 10 theta noise crossNoise 7.383232480256963e-14
+records 1 3 180 minPT 1.4432899320127035e-15
+phase 2 3 10 theta noise crossNoise 8.881784197001252e-16
+records 2 3 180 minPT 7.216449660063518e-16
+capacity upper bound 3.776133538872578e-10
+all numerical gates passed
+optical normalization checked against endpoint quadrupole
+H budget, U, response infimum 96 4.4981315517682234e-05 1151521.6772526652 0.05062500879271486
+H budget, U, response infimum 144 4.4981315517669786e-05 1151521.6772523464 0.05062500879271485

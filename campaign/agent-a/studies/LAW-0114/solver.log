@@ -1,0 +1,39 @@
+1 closure after calibration
+unsat
+2 independent breathing pole with same static charge
+sat
+((a (/ 3.0 2.0))
+ (b (- (/ 1.0 2.0)))
+ (t (/ 3.0 4.0))
+ (q (/ 1.0 4.0)))
+3 positivity inside cone
+unsat
+4 negative trace residue gives negative energy
+sat
+((x 1.0)
+ (y 1.0)
+ (z 0.0)
+ (q (- 1.0)))
+5 linked visibility ratio and light delay
+unsat
+6 breaking universality permits GR light and scalar radiation
+sat
+((t 1.0)
+ (q (/ 1.0 4.0))
+ (r (/ 15.0 19.0)))
+7 tangency of transmitted phase circle
+unsat
+8 impossibility of required sine with two transparent single scatterers
+unsat
+9 single barrier cost for all B changes
+unsat
+10 energy invariant stock, both clock types
+unsat
+11 support and inverse shift
+unsat
+12 constant single intensity can leave nonzero mixed transmission phase
+sat
+((x 1.0)
+ (y (- 1.0))
+ (t (/ 1.0 2.0))
+ (s 1.0))

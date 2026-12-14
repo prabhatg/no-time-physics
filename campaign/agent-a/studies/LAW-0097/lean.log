@@ -1,0 +1,15 @@
+'Geometry.noTower' depends on axioms: [propext, Quot.sound]
+'Geometry.same' does not depend on any axioms
+'Geometry.opposite' does not depend on any axioms
+'Geometry.towerBound' depends on axioms: [propext, Quot.sound]
+'Geometry.saturates' depends on axioms: [propext, Quot.sound]
+'Geometry.hierarchy' depends on axioms: [propext, Quot.sound]
+'Geometry.additiveFails' depends on axioms: [propext, Quot.sound]
+'Geometry.equalRows' depends on axioms: [propext, Quot.sound]
+'Geometry.intertwine' does not depend on any axioms
+'Geometry.append' depends on axioms: [propext]
+'Geometry.reversed' depends on axioms: [propext]
+'Geometry.conservation' depends on axioms: [propext, Quot.sound]
+'Geometry.sumAppend' depends on axioms: [propext]
+'Geometry.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Geometry.torus' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,6 @@
+'Law148.rowSum' depends on axioms: [propext, Quot.sound]
+'Law148.cusp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Law148.projected' depends on axioms: [propext, Quot.sound]
+'Law148.shift' depends on axioms: [propext, Quot.sound]
+'Law148.steps' does not depend on any axioms
+'Law148.margin' depends on axioms: [propext, Classical.choice, Quot.sound]

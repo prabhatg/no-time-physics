@@ -1,0 +1,9 @@
+'Law154.missing' depends on axioms: [propext]
+'Law154.closed' depends on axioms: [propext, Quot.sound]
+'Law154.product25' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Law154.only13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Law154.lightForces' does not depend on any axioms
+'Law154.closedBlock' does not depend on any axioms
+'Law154.correct' does not depend on any axioms
+'Law154.persist' does not depend on any axioms
+'Law154.noUp' does not depend on any axioms

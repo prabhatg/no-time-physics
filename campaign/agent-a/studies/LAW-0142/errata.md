@@ -1,0 +1,10 @@
+# Review after PR 317 · 13 December 2026
+
+The original replay ZIP and its hash preserve the pre-review snapshot. This checkout includes the amended interpretation and a refreshed file manifest. [New calculation and replies](../LAW-0143/review.md)
+
+* **Conversion.** For the three cyclic blocks of [the inverse test](gravity.md), put $d=(c_1-2c_2)/2$, $\Delta=t_i-t_j$. In evolution parameter $s$ the transition probability is
+$$4c_5^2\Delta^2\sin^2(s\Omega_k)/\Omega_k^2,\qquad \Omega_k^2=d^2t_k^2+4c_5^2\Delta^2.$$
+Thus 1:1:4 on $(1,-1,0)$ at small angle follows from covariance for **any nonzero mixing**. At zero mixing all conversions vanish. The common finite-angle weights $(1/4,1/4,1)\sin^2\theta$ follow at the supersymmetric point. Even these weights persist wherever $d^2=12c_5^2$. Keep $c_1=1,c_5=1/(2\sqrt3)$ and change $c_2$ from −1/2 to 3/2. All probabilities on these axes agree but the block trace changes from zero to $-4t_k$. Measure the signed shifts or relative block phase too. Large angles are formal in this approximation.
+* **Causality.** The two shifts ±τ put one branch outside the background cone for either sign of nonzero α. This raises the [CEMZ high-energy question](https://arxiv.org/pdf/1407.5597) and parallels the [type-N example of Reall, Tanahashi and Way](https://arxiv.org/pdf/1406.3379). Perturbative strings change high-energy exchange through an infinite Regge tower. The nominal scale $1/\sqrt{|\alpha|}$ need not be the first new threshold in a compactification. A local advance alone proves neither an asymptotic time advance nor UV consistency. [Delay calculation](../LAW-0143/causality.md)
+* **Scope.** The Clifford restriction concerns SO(3), linear covariance and exactly two distinct shifts on general tides. It says nothing against unification with several cones. Its formal spin-three partner supplies no evidence for a physical UV tower. SO(2) allows the tensor and two-scalar example [derived by reduction](../LAW-0143/circle.md).
+* **Benchmark.** Only pole structure and rank scaling are published SU(n) comparisons. Finite values are reconstructions. The separate USp vertex remains provisional.

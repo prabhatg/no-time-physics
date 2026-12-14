@@ -1,0 +1,18 @@
+'Ward.subtractTrace' depends on axioms: [propext, Quot.sound]
+'Ward.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ward.selectedConstant' depends on axioms: [propext, Quot.sound]
+'Ward.commonOffset' depends on axioms: [propext, Quot.sound]
+'Ward.fixedVolume' depends on axioms: [propext, Quot.sound]
+'Ward.sufficient' depends on axioms: [propext, Quot.sound]
+'Ward.affine' depends on axioms: [propext, Quot.sound]
+'Ward.curvatureSplit' depends on axioms: [propext, Quot.sound]
+'Ward.differentSpins' depends on axioms: [propext, Quot.sound]
+'Ward.positiveCut' depends on axioms: [propext, Quot.sound]
+'Ward.allPairs' depends on axioms: [propext, Quot.sound]
+'Ward.states' depends on axioms: [propext, Quot.sound]
+'Ward.padding' does not depend on any axioms
+'Ward.balancedPair' depends on axioms: [propext, Quot.sound]
+'Ward.hypercharge' does not depend on any axioms
+'Ward.radiation' depends on axioms: [propext, Quot.sound]
+'Ward.conversion' depends on axioms: [propext, Quot.sound]
+'Ward.nonzeroInflow' depends on axioms: [propext, Quot.sound]

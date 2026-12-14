@@ -1,0 +1,10 @@
+# LAW-0098 · Derive the internal stresses that keep the families stable
+
+The central conflict is quantitative. Wave-function overlaps that generate a mass hierarchy also amplify scalar-mediated violations of universal free fall. The added restoring potential suppresses the signal and imports its own scale. A flat two-torus with only flux and a bulk cosmological term fails even a stationary zero-energy area test and leaves the shape free.
+
+1. Construct a six-dimensional Einstein, gauge and matter action with quantized flux, two moduli and dynamical sources for the mixed Yukawa profile. Include candidate anisotropic stresses such as winding fields and a regulated quantum vacuum contribution. Derive the kinetic matrix, effective potential and both scalar charges. Require a positive mass matrix, controlled curvature, a small vacuum term and separated excited modes. Score failed vacua and account for all tuning.
+2. Test the strongest alternative to a heavy modulus. Can a symmetry put the observed mass ratios at a stationary point of the scalar response while maintaining the mixed overlap hierarchy? Freeze predictions for composition dependence and neutrino mixing before fitting new sectors. Treat clock observables as independent probes.
+3. Couple the radius and shape to the gauge kinetic terms, running strong coupling, nuclear masses and electromagnetic binding. Compare at least two independent composition pairs and frequency ratios. Carry nuisance correlations and test whether any cancellation transfers. Check light sterile states, extra forces, anomaly constraints and the weak charged current before interpreting a surviving fit.
+4. Propagate the admissible source and its actual stresses back into a gravitational calculation. Restore finite detectors and their work and entropy accounting where the observables require them. Bound leakage into higher modes and cosmological production. No emergent-time condition.
+
+A candidate that hides the whole signal by decoupling the geometry must still predict something that an independent four-dimensional effective theory with the same calibration does not.

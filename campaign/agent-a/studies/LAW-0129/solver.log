@@ -1,0 +1,62 @@
+P3 unsat
+P4 unsat
+chordLower unsat
+variance unsat
+pairMixture unsat
+saturate unsat
+cyclic128 unsat
+nonlinear128 unsat
+tight2 unsat
+lo4 unsat
+hi4 unsat
+upperFactor unsat
+momentLow sat
+a=1/5 r=2 u=2 w=1/2 x=0 y=5/2
+momentHigh sat
+a=4/5 r=2 u=2 w=7/2 x=3/2 y=4
+chordAverage unsat
+secondDifference unsat
+loopEnvelope unsat
+loopError unsat
+short unsat
+long unsat
+final unsat
+total unsat
+uniform unsat
+mixed unsat
+mixedGap unsat
+covariance unsat
+odd unsat
+detBound unsat
+attain unsat
+calibrated unsat
+joint sat
+b=1/4 c=0 d=1/4 g=15/2
+gated sat
+a=1/2 n=0 r=7
+chordSum unsat
+orthogonal unsat
+force unsat
+trap unsat
+sourcePhase unsat
+balance unsat
+detStress unsat
+BIstress unsat
+reciprocal unsat
+speed unsat
+causal unsat
+mixedRival unsat
+secondMode sat
+g=1/40 u=4/5 x=2
+inverse unsat
+basis1 unsat
+basis2 unsat
+fullCone unsat
+spinStep unsat
+convexWork unsat
+twoRef unsat
+signWrap sat
+i=3 l=4 o=-2
+contact sat
+a=1/8 x=49/8
+Counter({'unsat': 47, 'sat': 7})

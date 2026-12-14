@@ -1,0 +1,47 @@
+one null emission ceiling
+unsat
+q=.45 freely recoiling launch impossible
+unsat
+recoil changes proper energy of inverse absorption
+unsat
+mass jump of inner emitter after kick in common frame
+unsat
+mechanical acceleration from pressure jump
+unsat
+different interior mass at fixed radii separates lines
+unsat
+clock mass gives early annulus mass above .964
+unsat
+one fixed line with half width .00025 cannot accept both
+unsat
+a broad line passes the two rounded energies
+sat
+((r (/ 9973.0 90000.0)))
+common waits cannot hide two different offsets
+unsat
+joint branch phase remains free given the three other phases
+sat
+((x 0.0)
+ (y 0.0)
+ (s 0.0)
+ (t 1.0))
+same population, orthogonal records in two dimensions
+sat
+((x (root-obj (+ (* 2 (^ x 2)) (- 1)) 2))
+ (y (root-obj (+ (* 2 (^ x 2)) (- 1)) 2))
+ (s (root-obj (+ (* 2 (^ x 2)) (- 1)) 2))
+ (t (root-obj (+ (* 2 (^ x 2)) (- 1)) 1)))
+equal energy and momentum leave angular stress free
+sat
+((x (/ 1.0 2.0))
+ (y 0.0)
+ (s (/ 1.0 2.0))
+ (a 0.0)
+ (b 1.0)
+ (t 0.0))
+daughter invariant mass and photon energy
+unsat
+massive energy cannot redshift as pressureless matter
+unsat
+linear source cancellation with proper lapse perturbation
+unsat

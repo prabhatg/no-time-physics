@@ -1,0 +1,27 @@
+{
+  "rows": 68,
+  "unique": 65,
+  "refused": 12,
+  "correlated": 36,
+  "independenceError": [
+    0.17999999999999985,
+    0.5625
+  ],
+  "discriminating": 24,
+  "chargeSplit": [
+    0.3117691453623977,
+    0.9742785792574934
+  ],
+  "literalFailures": 50,
+  "ratioLimit": [
+    4.000100002400059e-05,
+    0.005502778903208564
+  ],
+  "maxCornerFraction": 0.980779629717729,
+  "flagMisses": 60,
+  "worstFlag": 0.6557184568892522,
+  "branchMissRows": 54,
+  "correctedMaxAbsolute": 1.1379786002407855e-15,
+  "reducedPrecision": 3.5762786865234375e-07,
+  "branchExcess": 0.9698676080820886
+}

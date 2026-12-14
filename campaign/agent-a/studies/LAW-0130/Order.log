@@ -1,0 +1,16 @@
+'Order.bShort' depends on axioms: [propext, Quot.sound]
+'Order.aShort' depends on axioms: [propext, Quot.sound]
+'Order.bothOrders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Order.vacuum' depends on axioms: [propext, Quot.sound]
+'Order.commonOffset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Order.bothDelay' depends on axioms: [propext, Quot.sound]
+'Order.worstCollision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Order.critical' depends on axioms: [propext, Quot.sound]
+'Order.wrongIff' does not depend on any axioms
+'Order.parityProtects' does not depend on any axioms
+'Order.samePairs' does not depend on any axioms
+'Order.noCertainForecast' does not depend on any axioms
+'Order.minimax' depends on axioms: [propext, Quot.sound]
+'Order.firstPersists' does not depend on any axioms
+'Order.writeCausal' does not depend on any axioms
+'Order.ledger' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,10 @@
+2) J37(tau)-4 JM(tau/4) vs closed forms
+3) F(r)=2+4H, H by integral, and 3H = 4R(r)-R(2r) with LAW-0136 R
+ r 0.01  H 0.9998181884126  F 5.99927275365  decreasing True  |3H-(4R(r)-R(2r))| -
+ r 0.1  H 0.9842689519347  F 5.937075807739  decreasing True  |3H-(4R(r)-R(2r))| 0.0
+ r 1.0  H 0.5066920700065  F 4.026768280026  decreasing True  |3H-(4R(r)-R(2r))| 2.58e-26
+ r 4.0  H 0.03548578747788  F 2.141943149912  decreasing True  |3H-(4R(r)-R(2r))| 1.62e-27
+ r 10.0  H 0.0005210681430303  F 2.002084272572  decreasing True  |3H-(4R(r)-R(2r))| 1.01e-28
+ doubling at r=1: F(4)/(16F(1)) = 0.0332453813
+4) lattice spot check D(z)=sum F(d^2)/d^4, shells to 24
+ D(.2) 3769.0174798209814  D(.4) 283.6376379929841  ratio 0.0752550603735741

@@ -1,0 +1,310 @@
+Channels.lean: OK
+Channels.log: OK
+Memory.lean: OK
+Memory.log: OK
+README.md: OK
+chart.py: OK
+comparison.png: OK
+environment.txt: OK
+expected.log: OK
+field.log: OK
+field.py: OK
+freeze.sha256: OK
+matching.md: OK
+memory.csv: OK
+memory.log: OK
+memory.md: OK
+memory.py: OK
+moduli.csv: OK
+moduli.log: OK
+moduli.py: OK
+next.md: OK
+observer.log: OK
+observer.md: OK
+observer.py: OK
+protocol.md: OK
+queries.smt2: OK
+records.csv: OK
+review.md: OK
+rotation.csv: OK
+rotation.log: OK
+rotation.py: OK
+router.log: OK
+router.py: OK
+simulate.sh: OK
+slabs.csv: OK
+solver.log: OK
+solver.py: OK
+standalone.log: OK
+transfer.log: OK
+transfer.py: OK
+verify.sh: OK
+wave.md: OK
+protocol.md: OK
+Maxwell and two parity-even quartics OK
+scalar shift in quadratic density OK
+Ricci (0, 0) OK
+Ricci (0, 1) OK
+Ricci (0, 2) OK
+Ricci (0, 3) OK
+Ricci (1, 1) OK
+Ricci (1, 2) OK
+Ricci (1, 3) OK
+Ricci (2, 2) OK
+Ricci (2, 3) OK
+Ricci (3, 3) OK
+Maxwell cosine OK
+Maxwell conversion OK
+traceless generator square OK
+stress square OK
+universal tensor blind OK
+nonuniversal tensor OK
+Ricci coefficients OK
+KK determinant OK
+lens (0, 1/4, 0, 1/10) Matrix([[1/2, 5/2], [-3/10, 1/2]]) 7/20 [(1, 0), (1, 1/4), (3/4, 1/4), (1/2, 3/10)]
+lens (4/75, 1/8, 2/15, 1/20) Matrix([[1/2, 5/2], [-3/10, 1/2]]) 217/600 [(1, 4/75), (71/75, 103/600), (31/40, 11/40), (1/2, 3/10)]
+finite profile -2 transfer error 4.9960036108132044e-15 K 0.39546311083664093
+finite profile 0 transfer error 6.816769371198461e-14 K 0.39536259722638983
+finite profile 2 transfer error 8.548717289613705e-15 K 0.39520400359911256
+positivity certificate -2 (17, 4835/4862) (37, 327853/387464)
+positivity certificate 0 (0, 1) (3, 21/8)
+positivity certificate 2 (17, 4835/4862) (37, 12902799361/12666550400)
+magnitude cells range 0.0 1 0.0 0.0
+magnitude cells range 0.0 2 0.0 0.0
+magnitude cells range 0.0 4 0.0 0.0
+magnitude cells range 0.0 8 0.0 0.0
+magnitude cells range 0.3 1 0.0858595619603773 0.0858595619603773
+magnitude cells range 0.3 2 0.0011126455170697414 0.0858595619603773
+magnitude cells range 0.3 4 3.5412109772757134e-06 0.08585956196037733
+magnitude cells range 0.3 8 2.821121524857132e-09 0.08585956196037724
+magnitude cells range 0.8 1 0.19063991370161373 0.19063991370161373
+magnitude cells range 0.8 2 0.19063991370161373 0.23671497265842723
+PMMP 0.043562808771219125
+PMPM 0.043970065275741974
+PPMM 0.23671497265842728
+magnitude cells range 0.8 4 0.04199624858638128 0.23671497265842728
+magnitude cells range 0.8 8 0.001475025053488989 0.23738758153172546
+cases max residual 834 1.6504651808933464e-15
+unequal rail singlet survival 0.9124671259530385
+alpha q² omega L and |qf|/m² 0.000418929798006375 0.0052644271031467346 105288542062934.69 7.796495471640236e-06
+1.0 0.0 common turn 5.0 1.0 5.0 0.12965115493222934 0.12965115493222934 3.8400000000000007 4.710277376051325e-16
+1.0 0.0 offset turn 5.0 1.0 5.0 0.12965115493222934 0.12965115493222934 3.8400000000000007 4.710277376051325e-16
+1.0 0.25 common turn 6.0 1.5 6.0 0.16524699319483466 0.16524699319483466 3.8400000000000007 1.2658490090568385e-15
+1.0 0.25 offset turn 6.0 1.25 6.0 0.16524699319483466 0.16524699319483466 4.48 9.550499576785472e-16
+2.0 0.0 common turn 1.2495686106140707 1.0 1.2495686106140707 0.010842600718627186 0.010842600718627186 -0.9605521784139898 2.482534153247273e-16
+2.0 0.0 offset turn 1.2495686106140707 1.0 1.2495686106140707 0.010842600718627186 0.010842600718627186 -0.9605521784139898 2.482534153247273e-16
+2.0 0.25 common turn 2.2495686106140704 1.5 2.2495686106140704 0.0328654515006942 0.0328654515006942 -0.96055217841399 1.0235750533041806e-15
+2.0 0.25 offset turn 2.2495686106140704 1.25 2.2495686106140704 0.0328654515006942 0.0328654515006942 -0.3205521784139899 8.455206652451151e-16
+rotating unequal-quartic control ok
+bright reconstruction PPPP 0 0.0
+bright reconstruction PPPP 0.5 2.2215299868541707e-16
+bright reconstruction PPPP 1.0 3.608224830031759e-16
+PPPP 1.0 0.0 0.0 0.9009960936163769 0.1993488197095435 0.14271714328146523 7.001065424966057e-16
+bright reconstruction PPPP 3.0 8.187894806610529e-16
+bright reconstruction PPMM 0 0.0
+bright reconstruction PPMM 0.5 1.1295700899707568e-16
+bright reconstruction PPMM 1.0 1.2412670766236366e-16
+PPMM 1.0 0.0 0.0 0.8779425258977247 -0.05849096886879021 0.2113161392567553 4.3759065885905396e-16
+bright reconstruction PPMM 3.0 1.4683099563769502e-15
+bright reconstruction PMPM 0 0.0
+bright reconstruction PMPM 0.5 2.2301825219878386e-16
+bright reconstruction PMPM 1.0 2.7755575615628914e-17
+PMPM 1.0 0.0 0.0 0.9778046263081349 -0.01093295438121209 0.04328860283149475 6.231497613231321e-16
+bright reconstruction PMPM 3.0 2.8177377798042847e-16
+gapped control [np.float64(0.8412401891424961), np.float64(0.01479928116741175), np.float64(0.2722427249858785), np.float64(1.1102230246251565e-15)]
+bright reconstruction PPMM 1 1.2412670766236366e-16
+coupling, high, low, missing 1 0.756524904502472 0.1288666348873665 0.1146084606101615
+bright reconstruction PPMM 3 1.4683099563769502e-15
+coupling, high, low, missing 3 0.2266273038192259 0.36234681123640566 0.4110258849443685
+six modes lambda, missing amplitude, projection phase bias, full residual 0.0 -4.440892098500626e-16 1.7855952140352497e-15 1.790180836524724e-15
+six modes lambda, missing amplitude, projection phase bias, full residual 1.0 0.13658449075718693 -0.1226579922675192 1.047382306668854e-15
+six modes lambda, missing amplitude, projection phase bias, full residual 3.0 0.2371694826007067 -0.8712224186271282 1.6011864169946884e-15
+G, readings, worst conditional 0.0 [[999, 1000, 1001], [-1, 0, 1]] 0.932462268976439
+G, readings, worst conditional 0.3 [[955, 956], [88, 89]] 0.8498580376733018
+G, readings, worst conditional 0.8 [[696, 697], [573, 574]] 0.8706482558637512
+ambiguous lens blank holds source (1, 0, 0)
+denominators 1632 Counter({'delivered': 544, 'revoked': 272, 'missing': 272, 'unresolved': 272, 'no_work': 272})
+clean n E[ok] E[error] held L R 272 245.95271329258563 26.04728670741423 0 208 64
+late n E[ok] E[error] held L R 272 0.0 0.0 272 0 0
+missing n E[ok] E[error] held L R 272 0.0 0.0 0 208 64
+overlap n E[ok] E[error] held L R 272 0.0 0.0 0 208 64
+changed n E[ok] E[error] held L R 272 34.70125249075815 237.29874750924228 0 208 64
+withheld n E[ok] E[error] held L R 272 0.0 0.0 272 0 0
+equal non-null prior ['clean'] 128 forecast 0.86703521098875 best constant 0.51017479250225
+equal non-null prior ['clean', 'changed'] 256 forecast 0.5 best constant 0.51017479250225
+port -1 output [0. 1. 0.]
+port 0 output [1. 0. 0.]
+port 1 output [0. 0. 1.]
+final outputs Counter({0: 3, 1: 3, 2: 3}) retained calibration log states 3
+phase visibility high -1.065 0.0 0.5
+phase visibility high -1.065 0.5 0.28130276796283626
+phase visibility high -1.065 1.0 0.06260553592567258
+phase visibility high -0.795 0.0 0.5
+phase visibility high -0.795 0.5 0.3215340987662408
+phase visibility high -0.795 1.0 0.14306819753248157
+phase visibility high 0.855 0.0 0.5
+phase visibility high 0.855 0.5 0.6886427290336465
+phase visibility high 0.855 1.0 0.8772854580672931
+pilot target packet residual 0.09 0.09 0.2 1.1199999999999999
+pilot target packet residual 0.09 0.64 0.2 0.5699999999999998
+stability 0.3 0.91 coherence for 75% at worst locked error 0.7145755508794415
+stability 0.8 0.3599999999999999 coherence for 75% at worst locked error 0.6744939333854539
+refocused positive width 1.0 K 39.47841760435743
+Ricci shift unsat
+TT filter unsat
+Ricci filter unsat
+two shifts unsat
+KK minor unsat
+unequal shape unsat
+split protected unsat
+stress unsat
+RRW counting unsat
+trace sector unsat
+tt tune unsat
+unitarity unsat
+generator square unsat
+slab determinant unsat
+echo split unsat
+two-channel wedge unsat
+same-rail boson unsat
+rephase unsat
+conjugate invariance unsat
+caustic bound unsat
+slope bracket unsat
+single tap unsat
+partition gap unsat
+mesh refinement unsat
+noise budget unsat
+lens lower unsat
+lens upper unsat
+lens ambiguity unsat
+branch sensitivity unsat
+causal veto unsat
+spacelike flat unsat
+low guard unsat
+high guard unsat
+sign threshold unsat
+complement threshold unsat
+joint bound unsat
+blind guess unsat
+ambiguous capture unsat
+packet supply unsat
+one hot unsat
+two-arm conservation unsat
+low preferred unsat
+full cofactor visibility unsat
+leakage unsat
+nonuniversal tensor sign unsat
+cumulative bound unsat
+preparation mixing unsat
+spatial slope calibration unsat
+pulse constraint unsat
+cubic nonminimal unsat
+tag refinement unsat
+Ricci changes signal sat
+a=5 b=1 c=1/4
+different localization sat
+g=2 h=1
+negative cross sat
+g=2 h=-1
+blind tensor sat
+a=5 b=1 k=3
+same area different history sat
+x=1 y=-1
+dephased sat
+p=1/2 x=0 y=4/5
+endpoint low sat
+k=7/20 m=1/2 p=3/10
+endpoint high sat
+k=217/600 m=1/2 p=3/10
+different next sat
+x=9/100 y=16/25
+interior witness sat
+x=1 y=71/75
+unsigned loss sat
+u=0 v=1 x=1 y=0
+phase alias cycles sat
+p=1/4 s=5/4
+unresolved gate sat
+p=1/2
+Counter({'unsat': 51, 'sat': 13})
+'Channels.tensorImmune' depends on axioms: [propext, Quot.sound]
+'Channels.reduced' depends on axioms: [propext, Quot.sound]
+'Channels.condition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Channels.alternate' depends on axioms: [propext, Quot.sound]
+'Channels.distinguish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Channels.minimalSpinors' does not depend on any axioms
+'Channels.traceFree' depends on axioms: [propext, Quot.sound]
+'Channels.commonPhase' depends on axioms: [propext, Quot.sound]
+'Channels.appendPhase' depends on axioms: [propext]
+'Channels.permutation' depends on axioms: [propext, Quot.sound]
+'Channels.allCells' depends on axioms: [propext, Quot.sound]
+'Channels.contraryPhases' depends on axioms: [propext, Quot.sound]
+'Channels.passive' depends on axioms: [propext, Quot.sound]
+'Channels.inverse' does not depend on any axioms
+'Channels.injective' does not depend on any axioms
+'Channels.noFreePacket' does not depend on any axioms
+'Channels.paid' depends on axioms: [propext]
+'Channels.distinguishWork' depends on axioms: [propext, Quot.sound]
+'Channels.memoryCannotMerge' does not depend on any axioms
+'Memory.oneGap' depends on axioms: [propext]
+'Memory.cover' depends on axioms: [propext]
+'Memory.mesh' depends on axioms: [propext, Quot.sound]
+'Memory.low' depends on axioms: [propext]
+'Memory.high' depends on axioms: [propext]
+'Memory.rayOne' depends on axioms: [propext]
+'Memory.rayTwo' depends on axioms: [propext]
+'Memory.tap' depends on axioms: [propext]
+'Memory.opposite' depends on axioms: [propext]
+'Memory.noDeterministic' depends on axioms: [propext]
+'Memory.randomized' depends on axioms: [propext, Quot.sound]
+'Memory.blindCompletion' depends on axioms: [propext, Quot.sound]
+'Memory.ordering' depends on axioms: [propext, Quot.sound]
+'Memory.highGuard' depends on axioms: [propext, Quot.sound]
+'Memory.lowGuard' depends on axioms: [propext, Quot.sound]
+'Memory.upperGuard' depends on axioms: [propext, Quot.sound]
+'Memory.sineMargin' depends on axioms: [propext]
+'Memory.supplement' depends on axioms: [propext]
+'Memory.score' depends on axioms: [propext, Quot.sound]
+Channels.lean: OK
+Channels.log: OK
+Memory.lean: OK
+Memory.log: OK
+README.md: OK
+chart.py: OK
+comparison.png: OK
+environment.txt: OK
+expected.log: OK
+field.log: OK
+field.py: OK
+freeze.sha256: OK
+matching.md: OK
+memory.csv: OK
+memory.log: OK
+memory.md: OK
+memory.py: OK
+moduli.csv: OK
+moduli.log: OK
+moduli.py: OK
+next.md: OK
+observer.log: OK
+observer.md: OK
+observer.py: OK
+protocol.md: OK
+queries.smt2: OK
+records.csv: OK
+review.md: OK
+rotation.csv: OK
+rotation.log: OK
+rotation.py: OK
+router.log: OK
+router.py: OK
+simulate.sh: OK
+slabs.csv: OK
+solver.log: OK
+solver.py: OK
+standalone.log: OK
+transfer.log: OK
+transfer.py: OK
+verify.sh: OK
+wave.md: OK

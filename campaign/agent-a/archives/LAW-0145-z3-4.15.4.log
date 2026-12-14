@@ -1,0 +1,214 @@
+AgentB.sha256: OK
+README.md: OK
+Running.lean: OK
+Running.log: OK
+Wilson.lean: OK
+Wilson.log: OK
+chart.py: OK
+deformations.md: OK
+environment.txt: OK
+expected.log: OK
+flat.log: OK
+flat.py: OK
+flatness.md: OK
+freeze.sha256: OK
+geometry.py: OK
+n1_tianyau.log: OK
+n1_tianyau.out: OK
+n1_tianyau.py: OK
+next.md: OK
+primitive.csv: OK
+primitive.log: OK
+primitive.py: OK
+prior.sha256: OK
+projection.log: OK
+projection.py: OK
+protocol.md: OK
+queries.smt2: OK
+ranks.csv: OK
+review.md: OK
+simulate.sh: OK
+solver.log: OK
+solver.py: OK
+spectrum.md: OK
+spectrum.png: OK
+standalone.log: OK
+verify.sh: OK
+wall.log: OK
+wall.py: OK
+protocol.md: OK
+n1_tianyau.out: OK
+n1_tianyau.py: OK
+geometry.py: OK
+Agent B isolated replay identical
+primitive Gram Matrix([[-8, 4], [4, -8]]) FI vector [0, 0, 0]
+Kahler [59/10, -19/10, -2, 3, -1, -1] slopes [-4/5, 2/5, 2/5]
+Kahler [59/10, -19/10, -2, 61/20, -21/20, -1] slopes [0, 0, 0]
+Pic, cubic polynomials, cubic shape, mixed (3, 2, 2) (8, 6, 6) (2, 1, 1) (5, 5, 5)
+27, anti, net (9, 7, 7) (6, 4, 4) (3, 3, 3)
+L Q Qc Wilson phases (0, 1, 2) multiplicities [(9, 6), (7, 4), (7, 4)] gauge generators 24
+central kernel triples [(0, 0, 0), (1, 1, 1), (2, 2, 2)]
+End TS, Hom obstruction, diagonal kernel, cross (10, 10, 10) (4, 3, 3) (6, 7, 7) (2, 1, 1)
+cover End V characters (16, 16, 16) invariant 16
+cover H0(B), H0(C), monad lower bound 32 53 23
+diagonal determinant 16*f0**6*f1**6*f2**6*f3**6
+character block determinants [4*f0**2*f1**2*f2**2*f3**2, -2*f0**2*f1**2*f2**3*f3, -2*f0**2*f1**2*f2*f3**3]
+one-parameter det 16*c**12
+diagonal [1, 1, 1, 1] rank 24 block ranks [8, 8, 8]
+diagonal [2, 2, 1, 1] rank 24 block ranks [8, 8, 8]
+diagonal [1, 1, 1, 0] rank 18 block ranks [6, 7, 5]
+diagonal [1, 1, 0, 0] rank 14 block ranks [6, 4, 4]
+diagonal [1, 0, 0, 0] rank 9 block ranks [3, 3, 3]
+diagonal [0, 0, 0, 0] rank 0 block ranks [0, 0, 0]
+off-diagonal 1 2 det F -1 rank 24 block ranks [8, 8, 8]
+off-diagonal 2 1 det F -1 rank 24 block ranks [8, 8, 8]
+off-diagonal 2 2 det F -3 rank 24 block ranks [8, 8, 8]
+off-diagonal 2 2 det F -3 rank 24 block ranks [8, 8, 8]
+off-diagonal -1 2 det F 3 rank 24 block ranks [8, 8, 8]
+off-diagonal 2 -1 det F 3 rank 24 block ranks [8, 8, 8]
+Euler multiplication codomain 16 rank 6 cokernel 10
+mixed normal wedge candidates 6 invariant 2 d1 rank 6
+L sector Matrix([[0, 0, 0, 0, 0, a, b, 0, 0], [0, 0, 0, 0, 0, 0, 0, c, d], [0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0]])
+two color blocks Matrix([[0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0]])
+formal real two-row Gram determinant (a**2 + b**2)*(c**2 + d**2)
+mixed minors [a*c, a*d, b*c, b*d]
+mixed F derivatives vanish at charged origin; pure singlet F-flatness separately by holomorphic construction
+VEV (0, 0, 0, 0) rank 0 families [9, 7, 7] partners [6, 4, 4] b CLR [24, 30, 30]
+VEV (1, 0, 0, 0) rank 1 families [8, 7, 7] partners [5, 4, 4] b CLR [24, 27, 27]
+VEV (0, 0, 0, 1) rank 1 families [8, 7, 7] partners [5, 4, 4] b CLR [24, 27, 27]
+VEV (1, I, 0, 1) rank 2 families [7, 7, 7] partners [4, 4, 4] b CLR [24, 24, 24]
+VEV (1, 2, 3, 4) rank 2 families [7, 7, 7] partners [4, 4, 4] b CLR [24, 24, 24]
+kinematic rank triples 175 local 3
+equal running cases [([2, 0, 0], 24), ([3, 1, 1], 18), ([4, 2, 2], 12), ([5, 3, 3], 6), ([6, 4, 4], 0)]
+diagonal center unsat
+all central unsat
+triple charged unsat
+one of each unsat
+no breaking sat
+a=1 b=1 c=1
+picard unsat
+regular unsat
+Wilson index unsat
+zero gauge anomaly unsat
+mixed reps unsat
+fixed term no lift unsat
+Euler unsat
+diagonal deformation unsat
+poly unsat
+rank via characters unsat
+End count unsat
+invariant residual unsat
+no twenty with these maps unsat
+loss of surjectivity changes upper count sat
+h=20 r=6
+incidence pivots unsat
+weighted block unsat
+rank two unsat
+rank defect unsat
+one side sat
+A=1 B=0 C=0 D=0
+two sides sat
+A=1 B=0 C=0 D=1
+Gram unsat
+off slice zero sat
+A=1/20 B=-1/40
+one sided fails sat
+A=1/20 B=0
+full rank needed unsat
+even coarse bound fails unsat
+residual copies unsat
+light matter unsat
+exact massless count unsat
+gauge slopes unsat
+diagnostic unsat
+Q diagnostic unsat
+Qc diagnostic unsat
+common change unsat
+local unification unsat
+full ranks have zero coefficients unsat
+minimal distinguishable unsat
+pole bound unsat
+equal running 0 sat
+h=4 l=6 q=4
+equal running 1 sat
+h=3 l=5 q=3
+equal running 2 sat
+h=2 l=4 q=2
+equal running 3 sat
+h=1 l=3 q=1
+equal running 4 sat
+h=0 l=2 q=0
+local null sat
+h=0 l=0 q=0
+asymmetric sat
+h=1 l=3 q=2
+Counter({'unsat': 36, 'sat': 13})
+'Wilson.kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.equalPhases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.colorPhase' does not depend on any axioms
+'Wilson.projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.indexTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.monadBound' depends on axioms: [propext, Quot.sound]
+'Wilson.factorBound' depends on axioms: [propext, Quot.sound]
+'Wilson.determinantBlock' depends on axioms: [propext, Quot.sound]
+'Wilson.incidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.invariantKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.localDimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.allDirections' depends on axioms: [propext, Quot.sound]
+'Wilson.baseline' depends on axioms: [propext, Quot.sound]
+'Wilson.surviving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.fullRankTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.axial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wilson.nonzeroRows' depends on axioms: [propext]
+'Running.reconstruct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Running.injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Running.equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Running.relative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Running.shift' depends on axioms: [propext, Quot.sound]
+'Running.anomaly' depends on axioms: [propext, Quot.sound]
+'Running.pairs' depends on axioms: [propext, Quot.sound]
+'Running.blind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Running.silent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Running.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Running.distinguishing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Running.positiveWindow' depends on axioms: [propext, Quot.sound]
+AgentB.sha256: OK
+README.md: OK
+Running.lean: OK
+Running.log: OK
+Wilson.lean: OK
+Wilson.log: OK
+chart.py: OK
+deformations.md: OK
+environment.txt: OK
+expected.log: OK
+flat.log: OK
+flat.py: OK
+flatness.md: OK
+freeze.sha256: OK
+geometry.py: OK
+n1_tianyau.log: OK
+n1_tianyau.out: OK
+n1_tianyau.py: OK
+next.md: OK
+primitive.csv: OK
+primitive.log: OK
+primitive.py: OK
+prior.sha256: OK
+projection.log: OK
+projection.py: OK
+protocol.md: OK
+queries.smt2: OK
+ranks.csv: OK
+review.md: OK
+simulate.sh: OK
+solver.log: OK
+solver.py: OK
+spectrum.md: OK
+spectrum.png: OK
+standalone.log: OK
+verify.sh: OK
+wall.log: OK
+wall.py: OK

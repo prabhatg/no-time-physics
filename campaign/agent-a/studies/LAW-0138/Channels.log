@@ -1,0 +1,19 @@
+'Channels.tensorImmune' depends on axioms: [propext, Quot.sound]
+'Channels.reduced' depends on axioms: [propext, Quot.sound]
+'Channels.condition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Channels.alternate' depends on axioms: [propext, Quot.sound]
+'Channels.distinguish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Channels.minimalSpinors' does not depend on any axioms
+'Channels.traceFree' depends on axioms: [propext, Quot.sound]
+'Channels.commonPhase' depends on axioms: [propext, Quot.sound]
+'Channels.appendPhase' depends on axioms: [propext]
+'Channels.permutation' depends on axioms: [propext, Quot.sound]
+'Channels.allCells' depends on axioms: [propext, Quot.sound]
+'Channels.contraryPhases' depends on axioms: [propext, Quot.sound]
+'Channels.passive' depends on axioms: [propext, Quot.sound]
+'Channels.inverse' does not depend on any axioms
+'Channels.injective' does not depend on any axioms
+'Channels.noFreePacket' does not depend on any axioms
+'Channels.paid' depends on axioms: [propext]
+'Channels.distinguishWork' depends on axioms: [propext, Quot.sound]
+'Channels.memoryCannotMerge' does not depend on any axioms

@@ -1,0 +1,3 @@
+# After observing the window results
+
+Challenge the nominal successful schedule on the matched fixed polarities, split and gap controls and on full loss of local ladder phases. Use the unchanged 7.5 schedule at 128 slices, eight bands. Expect all controls to remain below two, S margin above .2. Repeat the same coherent test after a small common preparation phase offset on B of ±.10 radians, implemented as a local ladder advance. Predict both still clear 2.2. This last robustness threshold is exploratory. Verify that an independent summation over number sectors after evolution in exterior time recovers the original resonant score, including the phase offset where appropriate. Keep separate the assumed proper timing gates and the time label used to compute the state.

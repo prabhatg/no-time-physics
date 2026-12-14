@@ -1,0 +1,21 @@
+'Exchange.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exchange.inverse' depends on axioms: [propext, Quot.sound]
+'Exchange.onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exchange.recover' depends on axioms: [propext, Quot.sound]
+'Exchange.twoStocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exchange.donor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exchange.raceMargin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exchange.capacity' depends on axioms: [propext, Quot.sound]
+'Exchange.predict' depends on axioms: [propext, Quot.sound]
+'Exchange.triple' depends on axioms: [propext, Quot.sound]
+'Exchange.ambiguity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exchange.preLow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exchange.fork' depends on axioms: [propext, Quot.sound]
+'Exchange.swapBreaks' does not depend on any axioms
+'Exchange.relaxationBreaks' does not depend on any axioms
+'Exchange.gapBreaks' does not depend on any axioms
+'Exchange.balance' depends on axioms: [propext, Quot.sound]
+'Exchange.confined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exchange.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exchange.phase' depends on axioms: [propext, Quot.sound]
+'Exchange.error' depends on axioms: [propext, Classical.choice, Quot.sound]
