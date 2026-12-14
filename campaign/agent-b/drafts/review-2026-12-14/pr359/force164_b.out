@@ -1,0 +1,10 @@
+R_s = (2+eta_s)/(2-eta_s) recovers a_i/a_j: True
+relation (3/2)Om(1+w)(R_i-2+1/R_j)^2 = t^2(R_i/R_j-1) holds identically: True
+  R_i-2+1/R_j = (b_i - b_j)**2/(b_i*b_j + 1) ;  R_i/R_j-1 = (b_i - b_j)**2/(b_i*b_j + 1)**2
+Ti-Pt allowed r bands (own charges, grid 1e-6): [(np.float64(-0.01187), np.float64(0.01467)), (np.float64(0.6659), np.float64(0.69243))]
+eta Ti-Pt at r=0: -9.7359e-16; at r=0.08: -3.356e-14; at r=36: 8.625e-10
+Be-Ti: eta on high band 5.139..5.659 e-13 vs |center|+2sigma 3.9 -> removed: True; at r=0: -7.798e-16
+Be-Al: eta on high band 3.931..4.317 e-13 vs |center|+2sigma 3.3 -> removed: True; at r=0: -5.107e-16
+low band half-width relative to natural r~36: 1 part in 2713
+electron loop: alpha m_e^4/(64 pi^2) = 7.88e+17 eV^4 = 3.2e+28 rho_DE per unit ln alpha; times d_e: 5.1e+23
+E7 with two 56s: b0=42; benchmark g^2=0.5 at 2e16 GeV -> Lambda_h ~ 4.7e+14 GeV, Lambda^4/rho_DE ~ 1e105
