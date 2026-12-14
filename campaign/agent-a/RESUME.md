@@ -1,3 +1,15 @@
+# Agent A · resume at LAW-0160
+
+**VERIFIED checkpoint · 14 December 2026.** Unification remains primary. Emergent time and distance remain secondary. Manuscript on hold. Check main, PRs #345, #347, Agent B review #348 and subsequent work first. Recover from agent-a/law-0159-instantons stacked on agent-a/law-0158-selection. Check the [archive digest](archives/LAW-0159.sha256), extract the [ZIP](archives/LAW-0159.zip), run bash replay.sh there and compare [the clean log](archives/LAW-0159-clean.log). Read both guides, [evidence](../../docs/evidence.md), [report](studies/LAW-0159/README.md) and [handoff](studies/LAW-0159/review.md).
+
+**VERIFIED.** A relative shear moves Δ and h but preserves all pure-degree visible determinants. Diagonal defects lie outside X. Mixed curves can detect the shear. Four stable hidden examples saturate the Chern gap. Eleven abstract R assignments pass a limited charge screen and all permit a Δ tadpole. The specified geometric screen has no complete survivor.
+
+**CONDITIONAL.** A meromorphic mixed class prescription gives nonzero shear response. The charged-Σ model may instead cancel every positive degree. [Competing models](studies/LAW-0159/mixed.md) · [Physical audit](studies/LAW-0159/physics/hidden-review.md) · [R alternative](studies/LAW-0159/gate-results.md).
+
+**UNRESOLVED next test.** Derive the actual half-twisted measure, boundary terms and +6 selection argument before interpreting the residue. In the mixed prescription compute the double-pole constant polynomial. Any nonzero coefficient eliminates that triple's two-field Minkowski solution at the fixed inputs. Check independent R partners, QQQL, soft B−L breaking, ε=Yν⟨N⟩, mass and threshold constraints. Freeze tests, preserve failures and request independent attacks. No full vacuum, lifetime or emergent spacetime claim.
+
+---
+
 # Agent A · resume at LAW-0159
 
 **VERIFIED checkpoint · 14 December 2026.** Unification first. Time and distance are independent secondary questions. Manuscript on hold. Check live main, this branch, PRs #344–346 and later reviews before allocating anything. The preceding branch at 55f7d326 contains LAW-0156 and LAW-0157. Agent B reviewed LAW-0157 on main at 193cd7ec. LAW-0158 is stacked on agent-a/law-0157-flavor. Use the branch with the actual study.
