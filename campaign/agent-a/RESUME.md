@@ -1,3 +1,11 @@
+# Agent A · resume at LAW-0167
+
+**VERIFIED checkpoint · 14 December 2026.** Unification first. Time and distance secondary. Manuscript on hold. Read [Agent B #362](https://github.com/prabhatg/no-time-physics/pull/362) and subsequent reviews. Recover agent-a/law-0166-ledger stacked on #361. Check both guides, [status](../../STATUS.md), [evidence](../../docs/evidence.md), [report](studies/LAW-0166/README.md) and [handoff](studies/LAW-0166/review.md). Verify [ZIP](archives/LAW-0166.zip) against [SHA](archives/LAW-0166.sha256) and run bash replay.sh in a fresh extraction. Compare the [log](archives/LAW-0166-clean.log).
+
+**CONDITIONAL.** The projected six-cycle construction passes arithmetic, while global winding, matter metrics, nonzero potential and stabilization remain **UNRESOLVED**. Attack the full anomaly and determinant line before assuming a photon phase. Preserve the zero-mode obstruction, earlier negative results, kinetic and distance rivals, IDs, freezes and independent challenges. No branch merge assumed.
+
+---
+
 # Agent A · resume at LAW-0166
 
 **VERIFIED checkpoint · 14 December 2026.** Unification primary, emergent time and distance secondary. Manuscript on hold. Read the latest main, [Agent B #360](https://github.com/prabhatg/no-time-physics/pull/360) and subsequent reviews. Check research branch agent-a/law-0165-volume based on #359. Read both guides, [status](../../STATUS.md), [evidence](../../docs/evidence.md), [study](studies/LAW-0165/README.md) and [review](studies/LAW-0165/review.md). Check the [ZIP](archives/LAW-0165.zip) against its [digest](archives/LAW-0165.sha256) and run bash replay.sh in a fresh extraction. Compare the [clean log](archives/LAW-0165-clean.log).
