@@ -1,0 +1,18 @@
+original a.R7 Matrix([[0, 0, -162]])
+transport a.R7 Matrix([[0, 0, -162]])
+rival a.R7 Matrix([[0, 0, -162]])
+nonzero R7 rows (basis 1,q,q^2) [(3, [0, 0, -4593/8]), (5, [0, 0, 1365/8]), (8, [159/2, 0, 0]), (10, [177/2, 0, 0]), (12, [7, 0, 0]), (14, [-2, 0, 0]), (16, [0, 0, -81/2]), (19, [0, 0, -63/2]), (21, [0, 0, 59/2]), (24, [0, 0, -210])]
+g {(15, 0): 1, (23, 0): -2, (25, 0): 2} a.g 0
+normal order-five response after Lg [(1, [0, 0, -15/11]), (2, [-31/55, 0, 0]), (4, [31/55, 0, 0]), (18, [-32/55, 0, 0]), (20, [24/55, 0, 0]), (22, [0, 0, -114/55])]
+shape t^7 rank 0 augmented 1
+shape t^6 rank 1 augmented 2
+shape t^5 rank 5 augmented 6
+shape t^4 rank 2 augmented 3
+bundle d4 kernel and d5 unrestricted rank 13 augmented 14
+bundle and shapes >= 6 rank 13 augmented 14
+bundle and shapes >= 5 rank 14 augmented 15
+bundle and shapes >= 4 rank 14 augmented 15
+all tangents t^5 plus normal t^6, d4 fixed rank 5 augmented 6
+control g=JLg accepted, transported-source change absorbed
+projected image unsat
+extra radial term sat

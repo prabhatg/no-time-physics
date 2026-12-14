@@ -1,0 +1,3 @@
+# Response protocol
+
+For LAW-0148 (ordinary series, this tangent, fixed 0111, classical) test the split and transported Atiyah images before continuing geometry. Use the actual 26 signed rows. Check whether the contraction with the tangent separates the images. Distinguish late coefficients from changes of earlier solved jets. Audit multiplicativity and trace, with both cup orders and mass-rank controls. Compute the complete degree-six compatibility equations on 17-1 and its exchange. Derive the quartic discriminant from the critical value through the seventh bundle equation, retaining zero sets and failed pivots. No eighth-order bundle calculation. Work in exact characteristic zero. The regular cyclic comparison is a hypothesis. Hold the manuscript.
