@@ -1,0 +1,84 @@
+diagonal (1, 1, 1, 1)
+TX -1 basis (2, 0, 0) rank (2, 0, 0) H (0, 0, 0)
+TX 0 basis (15, 10, 10) rank (13, 10, 10) H (0, 0, 0)
+TX 1 basis (26, 19, 19) rank (4, 2, 2) H (9, 7, 7)
+TX 2 basis (10, 6, 6) rank (0, 0, 0) H (6, 4, 4)
+End 0 basis (91, 74, 74) rank (90, 74, 74) H (1, 0, 0)
+End 1 basis (458, 410, 410) rank (352, 320, 320) H (16, 16, 16)
+End 2 basis (458, 410, 410) rank (90, 74, 74) H (16, 16, 16)
+End 3 basis (91, 74, 74) rank (0, 0, 0) H (1, 0, 0)
+neutral phases [((0, 1, 1, 1), 3), ((0, 2, 2, 2), 3), ((1, 0, 1, 1), 3), ((1, 2, 0, 0), 2), ((2, 0, 2, 2), 3), ((2, 1, 0, 0), 2)]
+cup 12 (2, 0, 2, 2) sector 0 (row,column) [((1, 11), Fraction(1, 1))]
+cup 13 (0, 2, 2, 2) sector 0 (row,column) [((1, 5), Fraction(1, 1))]
+cup 14 (1, 0, 1, 1) sector 0 (row,column) [((0, 20), Fraction(1, 1))]
+cup 15 (0, 1, 1, 1) sector 0 (row,column) [((0, 19), Fraction(1, 1))]
+map space, outputs, row span [[4, 0, 0], [2, 0, 0], [4, 0, 0]]
+diagonal (2, 2, 1, 1)
+TX -1 basis (2, 0, 0) rank (2, 0, 0) H (0, 0, 0)
+TX 0 basis (15, 10, 10) rank (13, 10, 10) H (0, 0, 0)
+TX 1 basis (26, 19, 19) rank (4, 2, 2) H (9, 7, 7)
+TX 2 basis (10, 6, 6) rank (0, 0, 0) H (6, 4, 4)
+End 0 basis (91, 74, 74) rank (90, 74, 74) H (1, 0, 0)
+End 1 basis (458, 410, 410) rank (352, 320, 320) H (16, 16, 16)
+End 2 basis (458, 410, 410) rank (90, 74, 74) H (16, 16, 16)
+End 3 basis (91, 74, 74) rank (0, 0, 0) H (1, 0, 0)
+neutral phases [((0, 1, 1, 1), 3), ((0, 2, 2, 2), 3), ((1, 0, 1, 1), 3), ((1, 2, 0, 0), 2), ((2, 0, 2, 2), 3), ((2, 1, 0, 0), 2)]
+cup 12 (2, 0, 2, 2) sector 0 (row,column) [((1, 11), Fraction(1, 1))]
+cup 13 (0, 2, 2, 2) sector 0 (row,column) [((1, 5), Fraction(1, 1))]
+cup 14 (1, 0, 1, 1) sector 0 (row,column) [((0, 20), Fraction(1, 1))]
+cup 15 (0, 1, 1, 1) sector 0 (row,column) [((0, 19), Fraction(1, 1))]
+map space, outputs, row span [[4, 0, 0], [2, 0, 0], [4, 0, 0]]
+diagonal (1, 1, 1, 0)
+TX -1 basis (2, 0, 0) rank (2, 0, 0) H (0, 0, 0)
+TX 0 basis (15, 10, 10) rank (13, 10, 10) H (0, 0, 0)
+TX 1 basis (26, 19, 19) rank (4, 2, 2) H (9, 7, 7)
+TX 2 basis (10, 6, 6) rank (0, 0, 0) H (6, 4, 4)
+End 0 basis (91, 74, 74) rank (90, 74, 74) H (1, 0, 0)
+End 1 basis (458, 410, 410) rank (344, 311, 311) H (24, 25, 25)
+End 2 basis (458, 410, 410) rank (90, 74, 74) H (24, 25, 25)
+End 3 basis (91, 74, 74) rank (0, 0, 0) H (1, 0, 0)
+neutral phases [((0, 1, 1, 1), 4), ((0, 2, 2, 2), 4), ((1, 0, 1, 1), 4), ((1, 1, 2, 2), 2), ((1, 2, 0, 0), 2), ((2, 0, 2, 2), 4), ((2, 1, 0, 0), 2), ((2, 2, 1, 1), 2)]
+cup 12 (2, 0, 2, 2) sector 0 (row,column) [((1, 7), Fraction(1, 1))]
+cup 13 (0, 2, 2, 2) sector 0 (row,column) [((1, 2), Fraction(1, 1))]
+cup 15 (0, 1, 1, 1) sector 0 (row,column) [((13, 7), Fraction(1, 1))]
+cup 15 (0, 1, 1, 1) sector 2 (row,column) [((12, 9), Fraction(-1, 1))]
+cup 16 (1, 0, 1, 1) sector 0 (row,column) [((13, 2), Fraction(1, 1))]
+cup 16 (1, 0, 1, 1) sector 2 (row,column) [((10, 9), Fraction(-1, 1))]
+cup 17 (1, 0, 1, 1) sector 0 (row,column) [((0, 18), Fraction(1, 1))]
+cup 18 (0, 1, 1, 1) sector 0 (row,column) [((0, 16), Fraction(1, 1))]
+cup 20 (0, 2, 2, 2) sector 0 (row,column) [((7, 18), Fraction(1, 1))]
+cup 20 (0, 2, 2, 2) sector 1 (row,column) [((6, 19), Fraction(-1, 1))]
+cup 21 (2, 0, 2, 2) sector 0 (row,column) [((7, 16), Fraction(1, 1))]
+cup 21 (2, 0, 2, 2) sector 1 (row,column) [((4, 19), Fraction(-1, 1))]
+cup 22 (1, 1, 2, 2) sector 1 (row,column) [((4, 17), Fraction(-1, 1)), ((6, 21), Fraction(-1, 1))]
+cup 22 (1, 1, 2, 2) sector 0 (row,column) [((2, 22), Fraction(1, 1))]
+cup 23 (2, 2, 1, 1) sector 2 (row,column) [((10, 4), Fraction(-1, 1)), ((12, 12), Fraction(-1, 1))]
+cup 23 (2, 2, 1, 1) sector 0 (row,column) [((8, 22), Fraction(1, 1))]
+map space, outputs, row span [[10, 3, 3], [6, 2, 2], [5, 3, 3]]
+diagonal (0, 1, 1, 1)
+TX -1 basis (2, 0, 0) rank (2, 0, 0) H (0, 0, 0)
+TX 0 basis (15, 10, 10) rank (13, 10, 10) H (0, 0, 0)
+TX 1 basis (26, 19, 19) rank (4, 2, 2) H (9, 7, 7)
+TX 2 basis (10, 6, 6) rank (0, 0, 0) H (6, 4, 4)
+End 0 basis (91, 74, 74) rank (90, 74, 74) H (1, 0, 0)
+End 1 basis (458, 410, 410) rank (342, 312, 312) H (26, 24, 24)
+End 2 basis (458, 410, 410) rank (90, 74, 74) H (26, 24, 24)
+End 3 basis (91, 74, 74) rank (0, 0, 0) H (1, 0, 0)
+neutral phases [((0, 1, 1, 1), 4), ((0, 2, 2, 2), 4), ((1, 0, 1, 1), 4), ((1, 1, 2, 2), 2), ((1, 2, 0, 0), 3), ((2, 0, 2, 2), 4), ((2, 1, 0, 0), 3), ((2, 2, 1, 1), 2)]
+cup 12 (2, 0, 2, 2) sector 0 (row,column) [((1, 10), Fraction(1, 1))]
+cup 13 (0, 2, 2, 2) sector 0 (row,column) [((1, 5), Fraction(1, 1))]
+cup 16 (1, 0, 1, 1) sector 2 (row,column) [((10, 12), Fraction(1, 1))]
+cup 16 (1, 0, 1, 1) sector 1 (row,column) [((9, 13), Fraction(-1, 1))]
+cup 17 (1, 2, 0, 0) sector 0 (row,column) [((8, 10), Fraction(1, 1))]
+cup 18 (1, 0, 1, 1) sector 0 (row,column) [((0, 17), Fraction(1, 1))]
+cup 19 (0, 1, 1, 1) sector 0 (row,column) [((0, 15), Fraction(1, 1))]
+cup 22 (2, 1, 0, 0) sector 0 (row,column) [((2, 17), Fraction(1, 1))]
+cup 23 (2, 0, 2, 2) sector 1 (row,column) [((4, 19), Fraction(1, 1))]
+cup 23 (2, 0, 2, 2) sector 2 (row,column) [((3, 20), Fraction(-1, 1))]
+cup 24 (2, 2, 1, 1) sector 2 (row,column) [((3, 16), Fraction(-1, 1))]
+cup 24 (2, 2, 1, 1) sector 1 (row,column) [((4, 18), Fraction(-1, 1))]
+cup 24 (2, 2, 1, 1) sector 0 (row,column) [((7, 22), Fraction(1, 1))]
+cup 25 (1, 1, 2, 2) sector 1 (row,column) [((9, 9), Fraction(-1, 1))]
+cup 25 (1, 1, 2, 2) sector 2 (row,column) [((10, 11), Fraction(-1, 1))]
+cup 25 (1, 1, 2, 2) sector 0 (row,column) [((13, 22), Fraction(1, 1))]
+map space, outputs, row span [[8, 4, 4], [6, 2, 2], [5, 4, 4]]
