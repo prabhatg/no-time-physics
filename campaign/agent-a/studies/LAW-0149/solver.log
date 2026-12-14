@@ -1,0 +1,44 @@
+velocity 0 unsat
+velocity 1 unsat
+velocity 2 unsat
+velocity 3 unsat
+survivors sat
+large-rank cut unsat
+rank jump sat
+normal response unsat
+missing order-four variable sat
+false planar locus unsat
+phase (7, 1) unsat
+phase (8, 2) unsat
+phase (7, 2) unsat
+phase (8, 3) unsat
+phase (7, 3) sat
+phase (8, 4) sat
+phase (7, 4) unsat
+phase (8, 5) unsat
+phase (8, 6) unsat
+fixed all complex roots unsat
+fixed nonreal branch sat
+fixed real branch sat
+fixed degree-six reciprocal failure sign unsat
+real radial unsat
+real remove hypothesis 0 sat
+real remove hypothesis 1 sat
+real remove hypothesis 2 sat
+real remove hypothesis 3 sat
+real remove hypothesis 4 sat
+real remove hypothesis 5 sat
+imag radial unsat
+imag remove hypothesis 0 sat
+imag remove hypothesis 1 sat
+imag remove hypothesis 2 sat
+imag remove hypothesis 3 sat
+imag remove hypothesis 4 sat
+imag remove hypothesis 5 sat
+moving complex joint obstruction unsat
+complex nonvacuity sat
+null control sat
+compatible active rows sat
+positive critical value unsat
+forbidden constant bypass sat
+totals [('sat', 23), ('unsat', 20)]
