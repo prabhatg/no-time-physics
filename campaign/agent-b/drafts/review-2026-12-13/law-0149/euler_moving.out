@@ -1,0 +1,8 @@
+generic P7 terms 40 | generic U8 terms 100
+(1) E P8 - (4 P8 - 54 T) == 0: True
+(2) x_w^T Hess P7 == (3 - w) * grad P7 componentwise: True
+(2b) E P7 == 3 P7: True
+(3) sum_u w_u x_u [dP8 + Hess P7 v1]_u == 4P8 - 54T + sum (3-w) dP7 v1 : True
+    so where grad P7 = 0 and the stationarity holds: 4 P8 = 54 T and 8 P8 = 108 T
+    T-row of stationarity (P7 has no T): -2*T*X1/3 + 2*T*z1 + 2*T*z2 + 18 -> T != 0
+(4) control: with an extra constant c, E(P8+c) - (4(P8+c) - 54T) = -4*c (nonzero, so the forbidden constant would break the identity, as A says)
