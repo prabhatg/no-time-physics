@@ -1,0 +1,22 @@
+== 1. Flavor tangent ranks (own SVD) ==
+quark: rank B 26, rank T 18, joined 36, surviving 8; smallest kept / largest dropped sv of joined: 8.712e-02 / 0.000e+00
+lepton: rank B 26, rank T 18, joined 36, surviving 8; smallest kept / largest dropped sv of joined: 4.149e-03 / 0.000e+00
+both: rank B 52, rank T 18, joined 70, surviving 0; smallest kept / largest dropped sv of joined: 1.287e-03 / 4.950e-17
+== 2. Two-axion construction (27,1),(29,1) ==
+A = 257.4432433127047
+F(u=1)=1.23531; F=1 at u=1.27703031656; t1=1.35328 t2=1.72818
+trough q_h.v = 0 ; light q_l.v = 2 ; f = 1.0
+first closed multiple 3 -> cycles 6
+heavy/light amplitude ratio exp(2pi*(29-27)t1)... heavy action - light action = -17.005845066112926 (heavy is LOWER action, i.e. heavier coefficient) ratio e^ 17.00584506611294
+g_s^2 with t^3 -> t1*t2*(t1+t2)/2: 0.04804451608635876
+nonnegative sphere charges with action below A: 385 ; smallest action 8.50292253305647 at (1, 0)
+enhancement of primitive (1,0) over light term: e^(A-S) = 10^108.1
+== 3. Hilltop amplification ==
+F=0.005 b=1: kappa=230.942 log10 G=118.504
+F=0.005 b=0.5: kappa=163.302 log10 G=83.112
+F=0.00475734 b=1: kappa=242.722 log10 G=124.672
+F=0.00475734 b=0.5: kappa=171.632 log10 G=87.467
+== 4. Trial w0, wa (own RK4 of LAW-0165 frozen trial) ==
+w0=-0.85788, wa=-dw/da at a=1: -0.25635; w never below -1: True
+== 5. Ledger precision ==
+10% test on squared ratio C(n1)/C(n2) with two slopes each squared: sigma=0.1/(2*sqrt2) = 0.035355339059327376
