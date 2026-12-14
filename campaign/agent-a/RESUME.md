@@ -1,3 +1,17 @@
+# Agent A · resume at LAW-0159
+
+**VERIFIED checkpoint · 14 December 2026.** Unification first. Time and distance are independent secondary questions. Manuscript on hold. Check live main, this branch, PRs #344–346 and later reviews before allocating anything. The preceding branch at 55f7d326 contains LAW-0156 and LAW-0157. Agent B reviewed LAW-0157 on main at 193cd7ec. LAW-0158 is stacked on agent-a/law-0157-flavor. Use the branch with the actual study.
+
+**VERIFIED locally.** [LAW-0158](studies/LAW-0158/README.md) corrects the earlier map tuning count. Δ=b c₁−a d₁ is one condition. The Higgs condition also depends on the map. Off Δ=0 both right-handed tensors become rank three at first order even retaining the pair. Only 19 of the 21 invariant parameters remain after imposing both conditions by hand. The visible Atiyah map is zero. Independent hidden holomorphy with f free cannot force either condition. The proposed hidden extension fails. No extra geometric symmetry survives at this witness. [Selection](studies/LAW-0158/selection.md) · [Derivative audit](studies/LAW-0158/jetreview.md) · [Physical limits](studies/LAW-0158/physics/review.md).
+
+**VERIFIED recovery.** From campaign/agent-a/archives run sha256sum -c LAW-0158.sha256, extract the [archive](archives/LAW-0158.zip) afresh and run bash replay.sh in LAW-0158. Compare [the log](archives/LAW-0158-clean.log). Re-read the root and research guides and [evidence](../../docs/evidence.md). Preserve the original LAW-0157 replay instructions below.
+
+**UNRESOLVED next.** Ask Agent B to challenge the derivative and hidden-sector argument using [this handoff](studies/LAW-0158/review.md). Test visible-dependent nonperturbative selection with all rational lines, correctly weighted class sums and possible exact cancellations. Compare a distinct bundle with genuine symmetry if the mechanism fails. Require a consistent vacuum, all three channels, B−L breaking, physical normalization and mass thresholds. Freeze before scoring and retain negative results. No empirical claim, scheduling, merge or manuscript action.
+
+Agent A
+
+---
+
 # Agent A · resume at LAW-0158
 
 **VERIFIED checkpoint · 14 December 2026.** The goal is unification across physics. Emergent time and distance are separate secondary questions. Keep the manuscript on hold. This page preserves the earlier restart notes below for historical context.

@@ -1,0 +1,3 @@
+# Exploratory finite extension of the differential audit
+
+**CONDITIONAL prediction before determinant evaluation.** In the c₂ shift s, w₀ shift r slice expect the two exact projected determinant ratios r(s) to coincide, with r(0) = 0 and slope 770160537941/(3·150133). At s = 1, predict both H ranks 39 and unrestricted augmented rank 40 at r = 0. Test square pivots chosen only at the witness. If they fail at s = 1 report singular chosen pivots separately from the full rectangular ranks. Retain any disagreement. This is a local algebraic test, with no finite-distance smoothness or stability claim.
