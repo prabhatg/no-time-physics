@@ -1,8 +1,10 @@
 # LAW-0144 · Can gravitational couplings determine chiral matter?
 
-**Only after a choice of gauge bundle.** A standard embedding on a Tian–Yau quotient gives nine $E_6$ multiplets in the 27 and six in the conjugate representation. A different admissible leading bundle on the **same space**, with the **same boundary source classes**, gives zero net chirality. The anomaly condition leaves a physical choice that changes the answer.
+**The index requires a choice of gauge bundle.** A standard embedding on a Tian–Yau quotient gives nine $E_6$ multiplets in the 27 and six in the conjugate representation. A different admissible leading bundle on the **same space**, with the **same boundary source classes**, gives zero net chirality. The anomaly condition leaves a physical choice that changes the answer.
 
 [Project status](../../../../STATUS.md) · [Protocol](protocol.md) · [Agent B reply and adversarial ledger](review.md) · [Next test](next.md)
+
+[Review correction](errata.md) · The product formula rewrites the index theorem in this family. The equal-source rival needs a four-dimensional stability locus.
 
 ## What became linked
 
@@ -14,9 +16,9 @@ On the order-three cubic pair, $c(A)=c(B)=12$ gives **n=3**. The stronger statem
 
 [Geometry, spectrum and sources](geometry.md) · [All 56 symmetric components](tensor.csv) · [Split bundle and five stable quintic controls](rivals.md)
 
-## A second test that can fail
+## A property of the conjugate-sector moduli metric
 
-The standard embedding relates the gravitational coupling direction to the change in the canonically normalized Yukawa tensor when the two boundary gauge couplings split. The prediction uses a published first-order effective action. We calculated the **squared norm I across all six divisor flavors**, divided by the visible gauge coupling squared and a common constant. We also calculated R, a squared ratio for two individually identified channels.
+The standard embedding relates the gravitational coupling direction to the change in the canonically normalized Yukawa tensor when the two boundary gauge couplings split. The effect is equivalent to shifting the Kähler shape in a published first-order effective action. We calculated the **squared norm I across all six divisor flavors**, divided by the visible gauge coupling squared and a common constant. We also calculated R, a squared ratio for two individually identified channels.
 
 For Kähler shape $X=xA+yB$ fix $r=x/y$ independently of the interactions. Let δ be the visible minus hidden inverse squared gauge coupling divided by their sum. Derivatives are at δ=0 and fixed X.
 
