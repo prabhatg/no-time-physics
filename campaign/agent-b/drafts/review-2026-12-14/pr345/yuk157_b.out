@@ -1,0 +1,29 @@
+h0(C)= 45  rank f(H0(B))= 18  => h1(V)= 27
+f(H0(B)) invariant under Z3xZ3: True
+H1(V) character multiplicities: {'00': 3, '01': 3, '02': 3, '10': 3, '11': 3, '12': 3, '20': 3, '21': 3, '22': 3}
+h0(S2C)= 361  rank f-part= 351  rank with P= 359  => h2(W) on X = 2
+relation space invariant (sampled): True
+characters of H2(W) products that survive on X: ['01', '02']
+rank of every product block g x (t-g) -> t: [3] over 18 blocks
+ t=01 g=00 rank 3
+ t=01 g=01 rank 3
+ t=01 g=02 rank 3
+ t=01 g=10 rank 3
+ t=01 g=11 rank 3
+ t=01 g=12 rank 3
+ t=01 g=20 rank 3
+ t=01 g=21 rank 3
+ t=01 g=22 rank 3
+ t=02 g=00 rank 3
+ t=02 g=01 rank 3
+ t=02 g=02 rank 3
+ t=02 g=10 rank 3
+ t=02 g=11 rank 3
+ t=02 g=12 rank 3
+ t=02 g=20 rank 3
+ t=02 g=21 rank 3
+ t=02 g=22 rank 3
+second row of every f column vanishes at the three diagonal points: True
+P nonzero at those points (X avoids the ambient rank defects): True
+evaluation at p kills all of f(H0(B)): True
+evaluation nonzero on family block (character: number of reps with nonzero value): {'00': 1, '01': 0, '02': 0, '10': 1, '11': 0, '12': 0, '20': 1, '21': 0, '22': 0}
