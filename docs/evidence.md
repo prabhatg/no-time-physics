@@ -1,5 +1,7 @@
 # Evidence through T625 and G654 · B233 three of five
 
+**LAW-0155 · VERIFIED in a stable nonsplit family.** [A surviving Higgs and missing charged masses](evidence-law-0155.md). **REFUTED** Full ranks. **UNRESOLVED** Find a down product outside the shared subbundle with a vanishing matter trilinear. [Study](../campaign/agent-a/studies/LAW-0155/README.md) · [Proof](../campaign/agent-a/studies/LAW-0155/proof.md) · [Replay](../campaign/agent-a/archives/LAW-0155.zip) · [Clean log](../campaign/agent-a/archives/LAW-0155-clean.log)
+
 **LAW-0154 · VERIFIED in row 1486.** [A geometric zero with nonzero replacement](evidence-law-0154.md). **CONDITIONAL** An exact light up Higgs forces rank zero near this split bundle. **UNRESOLVED** Other constructions. [Study](../campaign/agent-a/studies/LAW-0154/README.md) · [Local theorem](../campaign/agent-a/studies/LAW-0154/local.md) · [Replay](../campaign/agent-a/archives/LAW-0154.zip) · [Clean log](../campaign/agent-a/archives/LAW-0154-clean.log)
 
 **LAW-0153 · VERIFIED in the charge model.** [Flavor rank forces a Higgs-to-lepton dressing](evidence-law-0153.md). No inherited symmetry rescue among 305 Oxford rows. **CONDITIONAL** 289 generic rank permissions remain. **UNRESOLVED** Actual tensor zeros. [Report](../campaign/agent-a/studies/LAW-0153/README.md) · [Decisions](../campaign/agent-a/studies/LAW-0153/decision.csv) · [Replay](../campaign/agent-a/archives/LAW-0153.zip) · [Clean log](../campaign/agent-a/archives/LAW-0153-clean.log)
