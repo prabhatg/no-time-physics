@@ -1,0 +1,21 @@
+rank and augmented rank 11 12
+left witness {(7, 0): 5/2, (17, 0): 1} 18
+TX -1 basis (2, 0, 0) rank (2, 0, 0) H (0, 0, 0)
+TX 0 basis (15, 10, 10) rank (13, 10, 10) H (0, 0, 0)
+TX 1 basis (26, 19, 19) rank (4, 2, 2) H (9, 7, 7)
+TX 2 basis (10, 6, 6) rank (0, 0, 0) H (6, 4, 4)
+End 0 basis (91, 74, 74) rank (90, 74, 74) H (1, 0, 0)
+End 1 basis (458, 410, 410) rank (342, 312, 312) H (26, 24, 24)
+End 2 basis (458, 410, 410) rank (90, 74, 74) H (26, 24, 24)
+End 3 basis (91, 74, 74) rank (0, 0, 0) H (1, 0, 0)
+Allowed single rotation(s) of order three with a of weight 1, no H1 weights 0 or 2:
+allowed order 1 indices [3, 5, 16, 19, 21, 24]
+allowed order 2 indices []
+allowed order 3 indices []
+allowed order 4 indices [3, 5, 16, 19, 21, 24]
+allowed order 5 indices []
+allowed order 6 indices []
+basis [[(0, '1')], [(2, '1')], [(4, '1')], [(6, '1')], [(8, '1')], [(10, '1')], [(9, '-1'), (11, '1')], [(12, '1')], [(14, '1')], [(16, '1')], [(7, '5/2'), (17, '1')], [(18, '1')], [(20, '1')], [(3, '1/3'), (5, '1/3'), (19, '1/3'), (21, '1')], [(3, '-1'), (5, '-1'), (19, '-1'), (24, '1')]]
+polarizations [(1, 10), (2, 10), (4, 6), (5, 6), (6, 7), (6, 8), (10, 11), (10, 12)]
+cross 1 10 raw [(1, '-5/2'), (17, '2')] reduced [(10, '2')]
+cross 2 10 raw [(1, '-19/6'), (17, '2'), (22, '-4/3')] reduced [(10, '2')]

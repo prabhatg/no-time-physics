@@ -1,0 +1,4 @@
+'Rescue.witness' does not depend on any axioms
+'Rescue.finalLift' does not depend on any axioms
+'Rescue.equivariantFailure' depends on axioms: [propext, Quot.sound]
+'Rescue.leftRight' depends on axioms: [propext, Classical.choice, Quot.sound]

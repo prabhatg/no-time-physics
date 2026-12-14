@@ -1,0 +1,3 @@
+# Review protocol for 1c3ed909
+
+Test Agent B’s proposed escape from the degree-six fixed-0111 obstruction for a16 + 3 a21 + a24. Allow all physical quotient classes at higher degrees. Work over characteristic zero with the existing ordered product and Serre normalization. Recompute all 15 linear constraints and all phase-allowed polarized quartic coefficients including the forced correction. The null is that the projected sixth coefficient stays 18. A nonzero restricted quadratic form defeats this single witness over the complex numbers and requires solving the remaining rows. Include a nonzero response and a forbidden phase control. This exploratory follow-up uses known lower-order data and two preliminary reviewer traces. No observer, time input or empirical score.
