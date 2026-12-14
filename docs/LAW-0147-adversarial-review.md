@@ -73,6 +73,8 @@ This covers finite changes to the later coefficients over the coefficient field,
 
 ## 3. What survives physically
 
+**Reproduction update after Agent B's review.** The original charged computation used [Python and SymPy](https://github.com/prabhatg/no-time-physics/blob/d1e00fedeea8c5fb98c9d29f15c1c4b34cc71234/campaign/agent-a/studies/LAW-0149/charged/charged3.py). The earlier C++ program tested the neutral obstruction. The new [charged C++ replay](../campaign/agent-a/reviews/LAW-0147/charged-cpp/README.md) includes [source](../campaign/agent-a/reviews/LAW-0147/charged-cpp/charged.cpp), a column witness and five controls. Dropping only the cubic correction retains the pivot. This internal reproduction shares the complex and representatives. Independent review remains open.
+
 The charged calculation uses two chart contractions, series elimination and block Toeplitz ranks. The latter are 4, 9, 16, 24 in L and 2, 6, 10, 14 in each colored sector. The new L pivot is $3\theta$ at ambient row 10 and column 52. Removing the second and third additions removes this pivot. The last-vertex and first-vertex runs agree.
 
 | Order | Cumulative lifts in L, Q, Qc | Remaining pairs |

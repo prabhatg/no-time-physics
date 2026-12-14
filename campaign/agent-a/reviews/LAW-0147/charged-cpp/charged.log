@@ -1,0 +1,103 @@
+entries (a,b,c)/d mean (a+b*q+c*q^2)/d with q^3=2
+mode 0 vertex first
+sector 0 Toeplitz 4 9 15 21
+order 2 row 13 col 49 pivot (1,0,0)/1
+positive pivots 2
+column 52 input t^0*e52*(1,0,0)/1 t^1*e1*(1,0,0)/1 residual through t^3 = 0
+sector 2 Toeplitz 2 6 10 14
+positive pivots 2
+sector 1 Toeplitz 2 6 10 14
+positive pivots 2
+mode 0 vertex last
+sector 0 Toeplitz 4 9 15 21
+order 2 row 13 col 49 pivot (1,0,0)/1
+positive pivots 2
+column 52 input t^0*e52*(1,0,0)/1 t^1*e1*(1,0,0)/1 residual through t^3 = 0
+sector 2 Toeplitz 2 6 10 14
+positive pivots 2
+sector 1 Toeplitz 2 6 10 14
+positive pivots 2
+mode 1 vertex first
+sector 0 Toeplitz 4 9 16 24
+order 2 row 20 col 16 pivot (0,0,-3)/2
+order 2 row 13 col 49 pivot (1,0,0)/1
+order 3 row 10 col 52 pivot (0,3,0)/1
+positive pivots 4
+column 52 input t^0*e52*(1,0,0)/1 t^1*e1*(1,0,0)/1 residual through t^3 = 3*q*t^3*lift(e10)
+sector 2 Toeplitz 2 6 10 14
+positive pivots 2
+sector 1 Toeplitz 2 6 10 14
+positive pivots 2
+mode 1 vertex last
+sector 0 Toeplitz 4 9 16 24
+order 2 row 20 col 16 pivot (0,0,-3)/2
+order 2 row 13 col 49 pivot (1,0,0)/1
+order 3 row 10 col 52 pivot (0,3,0)/1
+positive pivots 4
+column 52 input t^0*e52*(1,0,0)/1 t^1*e1*(1,0,0)/1 residual through t^3 = 3*q*t^3*lift(e10)
+sector 2 Toeplitz 2 6 10 14
+positive pivots 2
+sector 1 Toeplitz 2 6 10 14
+positive pivots 2
+mode 2 vertex first
+sector 0 Toeplitz 4 9 16 24
+order 2 row 20 col 16 pivot (0,0,-3)/2
+order 2 row 13 col 49 pivot (1,0,0)/1
+order 3 row 10 col 52 pivot (0,3,0)/1
+positive pivots 4
+column 52 input t^0*e52*(1,0,0)/1 t^1*e1*(1,0,0)/1 residual through t^3 = 3*q*t^3*lift(e10)
+sector 2 Toeplitz 2 6 10 14
+positive pivots 2
+sector 1 Toeplitz 2 6 10 14
+positive pivots 2
+mode 2 vertex last
+sector 0 Toeplitz 4 9 16 24
+order 2 row 20 col 16 pivot (0,0,-3)/2
+order 2 row 13 col 49 pivot (1,0,0)/1
+order 3 row 10 col 52 pivot (0,3,0)/1
+positive pivots 4
+column 52 input t^0*e52*(1,0,0)/1 t^1*e1*(1,0,0)/1 residual through t^3 = 3*q*t^3*lift(e10)
+sector 2 Toeplitz 2 6 10 14
+positive pivots 2
+sector 1 Toeplitz 2 6 10 14
+positive pivots 2
+mode 3 vertex first
+sector 0 Toeplitz 4 9 16 23
+order 2 row 20 col 16 pivot (0,0,-3)/2
+order 2 row 13 col 49 pivot (1,0,0)/1
+positive pivots 3
+column 52 input t^0*e52*(1,0,0)/1 t^1*e1*(1,0,0)/1 residual through t^3 = 0
+sector 2 Toeplitz 2 6 10 14
+positive pivots 2
+sector 1 Toeplitz 2 6 10 14
+positive pivots 2
+mode 3 vertex last
+sector 0 Toeplitz 4 9 16 23
+order 2 row 20 col 16 pivot (0,0,-3)/2
+order 2 row 13 col 49 pivot (1,0,0)/1
+positive pivots 3
+column 52 input t^0*e52*(1,0,0)/1 t^1*e1*(1,0,0)/1 residual through t^3 = 0
+sector 2 Toeplitz 2 6 10 14
+positive pivots 2
+sector 1 Toeplitz 2 6 10 14
+positive pivots 2
+mode 4 vertex first
+sector 0 Toeplitz 4 9 15 22
+order 2 row 13 col 49 pivot (1,0,0)/1
+order 3 row 10 col 52 pivot (0,3,0)/1
+positive pivots 3
+column 52 input t^0*e52*(1,0,0)/1 t^1*e1*(1,0,0)/1 residual through t^3 = 3*q*t^3*lift(e10)
+sector 2 Toeplitz 2 6 10 14
+positive pivots 2
+sector 1 Toeplitz 2 6 10 14
+positive pivots 2
+mode 4 vertex last
+sector 0 Toeplitz 4 9 15 22
+order 2 row 13 col 49 pivot (1,0,0)/1
+order 3 row 10 col 52 pivot (0,3,0)/1
+positive pivots 3
+column 52 input t^0*e52*(1,0,0)/1 t^1*e1*(1,0,0)/1 residual through t^3 = 3*q*t^3*lift(e10)
+sector 2 Toeplitz 2 6 10 14
+positive pivots 2
+sector 1 Toeplitz 2 6 10 14
+positive pivots 2
