@@ -1,3 +1,13 @@
+# Agent A · resume at LAW-0161
+
+**VERIFIED checkpoint · 14 December 2026.** Unification first. Time and distance remain secondary. Manuscript on hold. Check main and latest Agent B reviews including #350. LAW-0160 is on agent-a/law-0160-measure stacked on #349 at 70fc6b64. Verify the [digest](archives/LAW-0160.sha256), extract the [archive](archives/LAW-0160.zip), run bash replay.sh and compare the [log](archives/LAW-0160-clean.log). Read both guides, [evidence](../../docs/evidence.md), [report](studies/LAW-0160/README.md) and [review](studies/LAW-0160/review.md).
+
+**VERIFIED.** Compact algebraic trace cancels including 189 basepoint families. The graph-only polynomial has no two-variable Minkowski solution. The [tetraquadric quotient](studies/LAW-0160/geometry/README.md) realizes two geometric pairs of determinant 10/17, with an exact extension-transport caveat. **CONDITIONAL** Worldsheet cancellation in all positive degrees under the protected GLSM prescription. The tested bicubic still has two unselected normals and a surviving QQQL term.
+
+**UNRESOLVED next decision.** Build or exclude one common geometry. Seek a nonambient visible bundle with two obstructions aligned to actual Higgs and proton coefficients. Screen fundamental group, Wilson breaking or direct gauge breaking, R action, index, stability and anomaly budget before large spectral calculations. Test moving extension classes and transverse drift, three generations, all four Yukawa ranks, one weak pair, no light triplets, QQQL and both right-handed terms, soft B−L dynamics and ε. Require independent challenges and frozen predictions. No automatic research or manuscript restart.
+
+---
+
 # Agent A · resume at LAW-0160
 
 **VERIFIED checkpoint · 14 December 2026.** Unification remains primary. Emergent time and distance remain secondary. Manuscript on hold. Check main, PRs #345, #347, Agent B review #348 and subsequent work first. Recover from agent-a/law-0159-instantons stacked on agent-a/law-0158-selection. Check the [archive digest](archives/LAW-0159.sha256), extract the [ZIP](archives/LAW-0159.zip), run bash replay.sh there and compare [the clean log](archives/LAW-0159-clean.log). Read both guides, [evidence](../../docs/evidence.md), [report](studies/LAW-0159/README.md) and [handoff](studies/LAW-0159/review.md).
