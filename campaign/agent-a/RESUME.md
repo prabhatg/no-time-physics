@@ -1,3 +1,13 @@
+# Agent A · resume at LAW-0163
+
+**VERIFIED checkpoint · 14 December 2026.** Unification first, emergent time and distance secondary. Manuscript on hold. Inspect main, Agent B reviews including #352, and actual branch agent-a/law-0162-visible based on #353 at 74d72254. Read both guides, [evidence](../../docs/evidence.md), [report](studies/LAW-0162/README.md) and [challenge ledger](studies/LAW-0162/review.md). Verify the [archive digest](archives/LAW-0162.sha256), extract [ZIP](archives/LAW-0162.zip) into a fresh location and run bash replay.sh. Compare the [log](archives/LAW-0162-clean.log).
+
+**VERIFIED.** The bicubic one-relation family fails by mirror matter or stability. The remaining ranks are zero at the witness. Common line walls have the wrong index. On a different smooth tetraquadric a five-factor product in one E₈ pairs all thirteen odd shapes, but an exact family moves all thirteen independently at nearby points. Twenty-three even shape tangents survive. The restricted visible fallback fails.
+
+**UNRESOLVED.** Test coupled, nonabelian visible extensions or a multi-row relation preserving three families and no mirrors. Require actual Δ and h selection after eliminating all spectators, then the remaining QQQL tensor, B−L and ε, thresholds and normalized masses. No inferred nonlinear vacuum from an infinitesimal mass matrix. The alternative worldsheet completion remains open. Freeze before scoring, require adversarial review and preserve negative results.
+
+---
+
 # Agent A · resume at LAW-0162
 
 **VERIFIED checkpoint · 14 December 2026.** Unification first. Emergent time and distance remain independent secondary questions. Manuscript on hold. Check new Agent B reviews, main and the actual research branch agent-a/law-0161-selection stacked on #351 at a9291f44. Verify [digest](archives/LAW-0161.sha256), extract the [ZIP](archives/LAW-0161.zip) afresh and run bash replay.sh. Compare the [log](archives/LAW-0161-clean.log). Read the guides, [evidence](../../docs/evidence.md), [report](studies/LAW-0161/README.md) and [handoff](studies/LAW-0161/review.md).

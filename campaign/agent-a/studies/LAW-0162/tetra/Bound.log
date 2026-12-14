@@ -1,0 +1,6 @@
+'Tetra.split' depends on axioms: [propext, Quot.sound]
+'Tetra.nulls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tetra.old' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tetra.polystable' depends on axioms: [propext, Quot.sound]
+'Tetra.budget' does not depend on any axioms
+'Tetra.full' depends on axioms: [propext, Classical.choice, Quot.sound]
