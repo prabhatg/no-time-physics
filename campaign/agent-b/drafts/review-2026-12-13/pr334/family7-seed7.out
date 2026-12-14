@@ -1,0 +1,9 @@
+det pivot minor -44000  A: -44000 x^10 y^12 = -44000
+p0 27/4 root z -3/2
+K^T r6 after A sixth-order solution (all 15 rows): [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+M = U^T R7 (u0,u6,u8,W,r,k,x,v,y): [0, -36/25, 0, 30, -5/3, 22, 52766/8625, -278/69, -65656/2875]
+v M_v - W M_W = -16   A predicts -8 r x^4 v^3/27 = -16
+M - dP (fixed z): [0, 0, 0, 0, 0, 0, 0, 0, 0]
+<a,R7> = 513064/8625  8P = 513064/8625
+trial 0 K^T r6 zero: True  M unchanged: True
+trial 1 K^T r6 zero: True  M unchanged: True

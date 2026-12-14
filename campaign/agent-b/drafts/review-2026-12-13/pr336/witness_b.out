@@ -1,0 +1,18 @@
+v M_v - W M_W = -r*v*x**2*(-3*sigma*y**2 + 8*v**2*x**2)/27
+l - L -> 0
+sixth z*l + 27/2 -> 0
+dP/du0 -> 0
+dP/du6 -> 0
+dP/du8 -> 0
+dP/dW -> 0
+dP/dr -> 0
+dP/dk -> 0
+dP/dx -> 0
+dP/dv -> 0
+dP/dy -> 0
+G at witness = 16*V/(23*L)  (nonzero)
+dP/dsigma = G; dP/dchi = (128*V**3 + 1071)/(138*L**2)
+real roots: L = -4.53277202484773  V = 2.92797199566739
+numeric max |dP| at real witness: 0.e-164  |sixth|: 0
+witness values r,u8,k,W,z,sigma,chi: [-1.3812452, 4.5753747, -0.66184665, 0.26166898, 2.9783099, 22.861387, 6.7991580]
+charged product x y r v = -4.0442472

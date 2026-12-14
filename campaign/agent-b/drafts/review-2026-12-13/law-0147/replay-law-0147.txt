@@ -1,0 +1,22 @@
+Agent B replay of LAW-0147 (PR #322, head d6afbff7), 2026-12-14
+Manifests: freeze.sha256, MANIFEST.sha256, supplement/MANIFEST.sha256 all OK.
+Byte-identical on rerun (Python 3, SymPy 1.14.0, z3-solver 4.15.4.0 in a venv for the Z3 files):
+  p1_independent
+  cubic1110
+  cubic0111
+  twist
+  limit
+  motion
+  triangular
+  charged
+  observer
+  witness
+  solver
+  standalone
+  exchange
+  fourth
+standalone: 244 unsat, 8 sat (matches expected.log)
+Not run here: Transfer.lean and First.lean (no Lean), projection.cpp (no GMP C++ headers),
+components1110.py, local1110.py, joint.py, charts.py, closure.sing/report0111 (need Singular/msolve), figure.py.
+Independent checks: quartic0111.csv omits coordinates 0,2,4,6,8,10,12,14,18,20 (so row 8 of Hess P is identically zero);
+earlier Agent B q1_twist ranks for a16 alone (6,3,3) and {12,13,16,17} (4,3,3) agree with the twist.md rank formula.

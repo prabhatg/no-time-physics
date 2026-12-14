@@ -1,0 +1,7 @@
+first failures [('a_down', 125), ('a_up', 1579), ('b', 305), ('d', 4), ('nospec', 101)]
+after a_up: 433
+after a_down: 308
+after b: 3
+after c: 3
+after d: -1
+full-rank rows, gate d alone: [('fail_d', 4), ('pass_d', 305), ('pass_d_fail_b', 305)]

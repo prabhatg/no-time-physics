@@ -1,0 +1,10 @@
+supports with both ranks 40 minimum size 6 count at min 5
+types in every support ['13', '25', '41', '54']
+arrows leaving block 134 (unit moves j->i, j in 134, i in 25): ['54']
+replacement L24 -> Hd25 charge needs dressing; S54 alone feasible: True
+Y: H^2(det B0) feeders []
+Y: H^2(End B0 part O ) feeders []
+Y: H^2(End B0 part L2-L5 ) feeders []
+Y: H^2(End B0 part L5-L2 ) feeders []
+Y: kernel L2(-Q3) feeders for q=0..4 [[], [], [], [], []]
+Y: kernel L5(-Q3) feeders for q=0..4 [[], [], [], [], []]

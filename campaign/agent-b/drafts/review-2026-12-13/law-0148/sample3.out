@@ -1,0 +1,14 @@
+p(a) = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+J symmetric True rank 11
+kernel dim 15
+order 2 exact, primitive terms 28221 17 s
+order 3 exact, primitive terms 158106 76 s
+order 4 exact, primitive terms 838352 503 s
+order 5: streamed products with A_1 done 544 s
+order 5: streamed products with A_2 done 583 s
+order 5: streamed products with A_3 done 620 s
+order 5: streamed products with A_4 done 656 s
+order 5 class rows (streamed raw residue): [(1, '-20'), (3, '484/3'), (5, '-156'), (21, '-16/9'), (22, '-6'), (24, '16/3')]
+order 5 cokernel projection: ['0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0']
+ORDER 5 CLASS IN IMAGE OF J (repairable at order 3)
+done 656 s

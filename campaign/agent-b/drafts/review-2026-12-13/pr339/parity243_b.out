@@ -1,0 +1,5 @@
+up T2 T2 Hu(34)              charge [0, 2, -1, -1, 0]  dressing parity even (allowed)
+down T2 F12 Hd(34)           charge [0, 1, 0, 0, -1]  dressing parity even (allowed)
+replacement F12 -> Hd(34)    charge [1, 1, -1, -1, 0]  dressing parity odd (forbidden)
+TFF T2 F12 F12               charge [1, 2, -1, -1, -1]  dressing parity odd (forbidden)
+TTTF T2 T2 T2 F12            charge [0, 3, -1, -1, -1]  dressing parity even (allowed)

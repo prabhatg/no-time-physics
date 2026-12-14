@@ -1,0 +1,9 @@
+all 26 rows can vanish on the slice sat (expected sat)
+  witness x = 1.8898815748?  t = -2.3811015779?
+every real zero satisfies 2t^3=-27 and t^2=3x unsat (expected unsat)
+a real zero exists with 2t^3=-27 (consistency) sat (expected sat)
+the real zero is unique (x>0, t<0) unsat (expected unsat)
+no zero without the T coefficient (t=0) unsat (expected unsat)
+no zero without the X coefficient (x=0) unsat (expected unsat)
+b formula counterexample unsat
+b(3,2,2) = [12, 15, 15]
