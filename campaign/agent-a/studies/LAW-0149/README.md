@@ -1,6 +1,6 @@
 # LAW-0149 · Can the geometry and matter equations hold together?
 
-**Yes on a twelve-parameter family near 0111. The same structure that makes it solvable leaves at least ten extra charged pairs.** The more promising mixed direction fails a reciprocal equation at fixed geometry. Even allowing geometry to begin changing at second order cannot rescue it through seventh order, subject to the cyclic comparison below. Four possible first-order shape velocities remain open.
+**Yes on a twelve-parameter family near 0111. The same structure that makes it solvable leaves at least ten extra charged pairs.** The more promising mixed direction fails a reciprocal equation at fixed geometry. Even allowing geometry to begin changing at second order cannot rescue it through seventh order, subject to the cyclic comparison below. Four first velocities remained open in this calculation. [LAW-0150](../LAW-0150/README.md) subsequently tested them and the balanced finite jet. The original archive is retained unchanged. For the heterotic $L_\infty$ and holomorphic Chern–Simons framework see [Ashmore et al.](https://arxiv.org/abs/1806.08367).
 
 [Issue 327](https://github.com/prabhatg/no-time-physics/issues/327) · [Protocol](protocol.md) · [Previous result](../LAW-0148/README.md) · [Replay and review](review.md) · [Archive](../../archives/LAW-0149.zip)
 
@@ -52,16 +52,16 @@ Removing the cubic repair produces the expected missing-diagonal derivative $-12
 
 For delayed geometry motion the sixth bundle projection depends on two new combinations, $n-b_{01}b_{10}$ and $X_1$, where $n$ is the fourth normal coefficient. The unknown terms in the action independent of the free bundle coordinates matter. The [argument](moving.md) restricts their Euler weights and includes the effect of the next shape velocity. It leaves the radial obstruction nonzero even without solving for all these terms. This analytical step is the highest priority for independent review.
 
-## A quantitative physics test
+## A conditional structural relation for moduli
 
 Under the [kinetic and symmetry assumptions](physics/kinetics.md), two neutral singular values turn on linearly with amplitude on surviving branches with $Qa\ne0$, where $Q$ is the Hessian of the normal mixed quadratic. The missing-coordinate phase forces their leading slopes to agree if the metric respects that phase at the reference point. Thus
 $$
 \lim_{t\to 0}\frac{m_+}{m_-}=1.
 $$
-This is a conditional prediction for a specified neutral sector. A nonunit limit in the same regime would reject the assumptions. Higher-order splitting is allowed. It is separate from the charged pair count. A positive metric change reverses the illustrative mixed versus balanced slope ranking at $k=16/35$. The absolute scale and a dynamical selection of 0111 or 1110 remain unknown.
+This is a conditional structural relation for moduli on existing branches. Higher-order effects and supersymmetry breaking may split the pair. No accessible experimental test has been derived. It is separate from the charged pair count. A positive metric change reverses the illustrative mixed versus balanced slope ranking at $k=16/35$. The absolute scale and a dynamical selection of 0111 or 1110 remain unknown.
 
 For the actual family, require smooth free fibers, a locally free bundle, a common invariant polarization, irreducible reference holonomy and sufficiently small deformation. Openness of stability and the zero-slope Hermitian Yang–Mills correspondence then give classical D-flatness at the charged origin. The determinant and second Chern class remain those of the tangent bundle. A [separate Wilson-line test](physics/kinetics.md) treats the specified product lift. A pointwise Bianchi solution in a fixed flux sector, the corrected kinetic metric, stabilization and thresholds remain open. No observational calibration or measured spectrum enters.
 
-## Next decision
+## Next decision at the original checkpoint
 
 Test the remaining invariant shape velocities and the two rank-seven families jointly one order higher. A branch reaching fewer than ten pairs would have to evade the subcomplex bound. Prefer a left-right balanced survivor, then compute its actual neutral metric and threshold spectrum. [Review instructions and cross-sector limits](review.md) identify what would change these conclusions.

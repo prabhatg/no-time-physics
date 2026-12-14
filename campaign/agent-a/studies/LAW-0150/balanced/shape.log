@@ -1,0 +1,88 @@
+MC 1 verified 4502 weights 6
+MC 2 verified 30840 weights 14
+MC 3 verified 199764 weights 24
+MC 4 verified 1120348 weights 27
+controls b00 rev 0 a16+a23 -4,0,0 drop -X a23 at t^3 0,-12,0
+controls b00 rev 1 a16+a23 -4,0,0 drop -X a23 at t^3 0,-12,0
+X0 possible 1 2 3 4
+X0 rev 0 n 1 size 26992 bare 0,0,0 corrected 0,0,0
+X0 rev 0 n 2 size 221085 bare 0,0,0 corrected 0,0,0
+X0 rev 0 n 3 size 682440 bare 0,0,0 corrected 0,0,0
+X0 rev 0 n 4 size 8 bare -251270553600,0,0 corrected 0,0,0
+X0 rev 1 n 1 size 22707 bare 0,0,0 corrected 0,0,0
+X0 rev 1 n 2 size 171454 bare 0,0,0 corrected 0,0,0
+X0 rev 1 n 3 size 526328 bare 0,0,0 corrected 0,0,0
+X0 rev 1 n 4 size 6 bare -44341862400,0,0 corrected 0,0,0
+X1 possible 1 2 3 4
+X1 rev 0 n 1 size 27142 bare 0,0,0 corrected 0,0,0
+X1 rev 0 n 2 size 319542 bare 0,0,0 corrected 0,0,0
+X1 rev 0 n 3 size 1027027 bare 0,0,0 corrected 0,0,0
+X1 rev 0 n 4 size 7 bare -31039303680,0,0 corrected 0,0,0
+X1 rev 1 n 1 size 23672 bare 0,0,0 corrected 0,0,0
+X1 rev 1 n 2 size 263627 bare 0,0,0 corrected 0,0,0
+X1 rev 1 n 3 size 771397 bare 0,0,0 corrected 0,0,0
+X1 rev 1 n 4 size 6 bare -57644421120,0,0 corrected 0,0,0
+Y0 possible 1 2 3 4
+Y0 rev 0 n 1 size 21572 bare 0,0,0 corrected 0,0,0
+Y0 rev 0 n 2 size 138867 bare 0,0,0 corrected 0,0,0
+Y0 rev 0 n 3 size 583439 bare 0,0,0 corrected 0,0,0
+Y0 rev 0 n 4 size 6 bare 79815352320,0,0 corrected 0,0,0
+Y0 rev 1 n 1 size 17187 bare 0,0,0 corrected 0,0,0
+Y0 rev 1 n 2 size 143866 bare 0,0,0 corrected 0,0,0
+Y0 rev 1 n 3 size 583008 bare 0,0,0 corrected 0,0,0
+Y0 rev 1 n 4 size 5 bare 119723028480,0,0 corrected 0,0,0
+Y1 possible 2 3 4
+Y1 rev 0 n 1 size 26371 bare 0,0,0 corrected 0,0,0
+Y1 rev 0 n 2 size 160324 bare 0,0,0 corrected 0,0,0
+Y1 rev 0 n 3 size 299654 bare 0,0,0 corrected 0,0,0
+Y1 rev 0 n 4 size 0 bare 0,0,0 corrected 0,0,0
+Y1 rev 1 n 1 size 23521 bare 0,0,0 corrected 0,0,0
+Y1 rev 1 n 2 size 170785 bare 0,0,0 corrected 0,0,0
+Y1 rev 1 n 3 size 313452 bare 0,0,0 corrected 0,0,0
+Y1 rev 1 n 4 size 0 bare 0,0,0 corrected 0,0,0
+b00 possible 2 3 4
+b00 rev 0 n 1 size 17766 bare 0,0,0 corrected 0,0,0
+b00 rev 0 n 2 size 187355 bare -559872,0,0 corrected 0,0,0
+b00 rev 0 n 3 size 685138 bare 0,0,0 corrected 0,0,0
+b00 rev 0 n 4 size 11 bare -570800701440,0,0 corrected 280563056640,0,0
+b00 rev 1 n 1 size 17937 bare 0,0,0 corrected 0,0,0
+b00 rev 1 n 2 size 205701 bare -559872,0,0 corrected 0,0,0
+b00 rev 1 n 3 size 759805 bare 0,0,0 corrected 0,0,0
+b00 rev 1 n 4 size 9 bare 998901227520,0,0 corrected 280563056640,0,0
+b01 possible 1 2 3 4
+b01 rev 0 n 1 size 17871 bare 0,0,0 corrected 0,0,0
+b01 rev 0 n 2 size 224540 bare -653184,0,0 corrected 0,0,0
+b01 rev 0 n 3 size 1218473 bare 0,0,0 corrected 0,0,0
+b01 rev 0 n 4 size 12 bare 498845952000,0,0 corrected 0,0,0
+b01 rev 1 n 1 size 20431 bare 0,0,0 corrected 0,0,0
+b01 rev 1 n 2 size 250794 bare -186624,0,0 corrected 0,0,0
+b01 rev 1 n 3 size 1280362 bare 0,0,0 corrected 0,0,0
+b01 rev 1 n 4 size 13 bare 1147345689600,0,0 corrected 0,0,0
+b10 possible 1 2 3 4
+b10 rev 0 n 1 size 16824 bare 0,0,0 corrected 0,0,0
+b10 rev 0 n 2 size 211243 bare 0,0,0 corrected 0,0,0
+b10 rev 0 n 3 size 789885 bare 0,0,0 corrected 0,0,0
+b10 rev 0 n 4 size 2 bare 0,0,0 corrected 0,0,0
+b10 rev 1 n 1 size 17705 bare 0,0,0 corrected 0,0,0
+b10 rev 1 n 2 size 237562 bare 0,0,0 corrected 0,0,0
+b10 rev 1 n 3 size 828625 bare 0,0,0 corrected 0,0,0
+b10 rev 1 n 4 size 3 bare 0,0,0 corrected 0,0,0
+b22 possible 1 2 3 4
+b22 rev 0 n 1 size 16165 bare 0,0,0 corrected 0,0,0
+b22 rev 0 n 2 size 188000 bare 0,0,0 corrected 0,0,0
+b22 rev 0 n 3 size 692727 bare 0,0,0 corrected 0,0,0
+b22 rev 0 n 4 size 9 bare 159630704640,0,0 corrected 0,0,0
+b22 rev 1 n 1 size 15889 bare 0,0,0 corrected 0,0,0
+b22 rev 1 n 2 size 193229 bare 0,0,0 corrected 0,0,0
+b22 rev 1 n 3 size 721886 bare 0,0,0 corrected 0,0,0
+b22 rev 1 n 4 size 8 bare -259399895040,0,0 corrected 0,0,0
+b33 possible 1 2 3 4
+b33 rev 0 n 1 size 16117 bare 0,0,0 corrected 0,0,0
+b33 rev 0 n 2 size 184096 bare 0,0,0 corrected 0,0,0
+b33 rev 0 n 3 size 660215 bare 0,0,0 corrected 0,0,0
+b33 rev 0 n 4 size 10 bare -269376814080,0,0 corrected 0,0,0
+b33 rev 1 n 1 size 16536 bare 0,0,0 corrected 0,0,0
+b33 rev 1 n 2 size 192879 bare 0,0,0 corrected 0,0,0
+b33 rev 1 n 3 size 698861 bare 0,0,0 corrected 0,0,0
+b33 rev 1 n 4 size 9 bare -129699947520,0,0 corrected 0,0,0
+Both orders checked at all nine operators.

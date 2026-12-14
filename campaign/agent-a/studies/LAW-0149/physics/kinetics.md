@@ -20,7 +20,7 @@ Indeed, canonical normalization gives the singular values of the symmetric mass 
 
 **A symmetry test forces equal slopes.** For missing index $j=0$ at 0111 or $j=3$ at 1110, rotate $x_j$ by $\omega$ and $y_j$ by $\omega^{-1}$, with $\omega^3=1$ primitive. This preserves the Fermat equations, residue volume and missing-diagonal monomial and commutes with the free quotient. The normal covector $u$ is invariant. On the other hand, [lifting every invariant End class](phasepair.py) shows that every nonzero row of $Q$ has exponent $1$ or $2$ under this rotation. Thus $w$ has no invariant component, including when it is a sum of distinct characters. If the kinetic metric at the reference point preserves this one phase, averaging the inner product over its three powers gives $c=0$. Invariance at the reference point suffices even if the moving tangent breaks the symmetry. The stronger check using independent rotations of the two coordinates finds no End class of the missing monomial's joint weight $(1,1)$ in either geometry. See the [character counts](phasepair.log).
 
-Consequently a nonunit limiting ratio $m_+/m_-$ on such a branch would falsify at least one hypothesis. Finite-amplitude splitting at higher order is allowed. The measurement would need to resolve the neutral block in a regime where other mass sources are subleading.
+The equality is a conditional structural relation for moduli. Supersymmetry breaking may split the pair. A nonunit limiting ratio $m_+/m_-$ on such a branch would falsify at least one hypothesis. Finite-amplitude splitting at higher order is allowed. The measurement would need to resolve the neutral block in a regime where other mass sources are subleading.
 
 A pole in the bundle compensation could suggest a finite shape mass. Test the reduced potential $W=h(t x z-t^2x^2/2)$, with $x$ along the pole and $h\ne0$. At $x=z=0$ its Hessian in $(x,z)$ sends $(1/t,1)$ to $(0,h)$. Its determinant is $-h^2t^2$ and trace $-ht^2$. Both singular values tend to zero like $|ht|$ in unit kinetic coordinates. Eliminating $x$ algebraically gives a constant Schur complement even though the purported heavy diagonal entry is smaller than the mixing. This illustrative block only matches the response mechanism.
 
@@ -33,7 +33,7 @@ Use unit shape metric and a diagonal bundle metric equal to identity except $G_{
 | 0111 pure 16 | $-2e_{23}$ | $4$ |
 | 0111 balanced 12,13,16,17 | $-2e_{23}+e_{22}$ | $5/4$ |
 | 0111 mixed $a_{16}+3a_{21}+a_{24}$, conditional | $e_{15}-2e_{23}+2e_{25}$ | $(5+4/k)/11$ |
-| 1110 balanced 12,13,15,16 | $-2e_{20}-2e_{21}$ | $2$ |
+| 1110 equal coefficients 12,13,15,16 (asymmetric) | $-2e_{20}-2e_{21}$ | $2$ |
 
 For $k=1$ the mixed slope would be smaller than the balanced 0111 slope. For $k=1/4$ it would be larger. Equality occurs at $k=16/35$. These are two positive local effective metrics compatible with the displayed holomorphic tests. A compactification can impose additional kinetic constraints. No common normalization across geometries has been established. To test a mass ranking one needs at least the dual Gram matrix of the two covectors, the tangent norm and the superpotential normalization. Even a verified ranking would give no potential along a supersymmetric family with identically zero $W$ and F and D terms.
 

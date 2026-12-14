@@ -1,0 +1,23 @@
+0111 gradient {(23, 0): -2, (22, 0): 1} rank 2 leading nullity 33 squared slope 5/(4*k)
+1110 gradient {(20, 0): -2, (21, 0): -2} rank 2 leading nullity 31 squared slope 2
+pure 0111 gradient {(23, 0): -2} rank 2 leading nullity 33 squared slope 4/k
+diagonal control [0, 1, 1, t] I(1) 2/3 slope 1/3
+diagonal control [1, 1, t, 0] I(1) 1/3 slope 2/3
+lifted radial curvature at r^2=a 8*a*l origin -4*a*l
+metric 0111 lighter sat
+metric 1110 lighter sat
+metric tie sat
+classical energy selects a branch unsat
+classical amplitudes distinct at equal energy sat
+shape-only bias picks 0111 sat
+shape-only bias picks 1110 sat
+identical bias at midpoint unsat
+arbitrary positive lift with fixed minimum unsat
+origin remains stable with positive preferred radius unsat
+only undeformed radial minimum for negative target unsat
+unmeasured slope and scale ambiguity sat
+stationary input 0 energy 0 Hessian Matrix([[6*bias + 2*lam, 6*bias + 2*lam]])
+stationary input 1 energy bias Hessian Matrix([[-6*bias + 2*lam, 2*bias + 2*lam]])
+negative shape curvature under positive bound unsat
+stable lower endpoint zero sat
+stable lower endpoint one sat

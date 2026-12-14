@@ -1,0 +1,12 @@
+dual {(0, 0): 2*X1*Y1**2/27}
+transverse {P: -4*Y1**2/27 + 2*h10**2/3, Q: -U - Y1*h10/3, Z: U/6 - 19*Y1*h10/18}
+T 2*(27*U*Y1 - 29*Y1**2*h10 + 90*h10**3 + 1215)/135
+F8 -3*P**2/4 + P*(-2*Y1**2/9 + h10**2) - 273*Q**2/1100 + Q*(-31*U/55 + 43*Y1*h10/165 + 111*Z/275) + 37*U*Y1*h10/55 - 61*Y1**2*h10**2/990 - 27*Z**2/275 + Z*(24*U/55 - 4*Y1*h10/55) + 18*h10
+reduced scalar 7*U**2/22 + 4*Y1**4/243 - 29*Y1**2*h10**2/135 + h10**4/3 + h10*(2*U*Y1/5 + 18)
+integrated derivatives X1/3 - Y1**2/9
+normal order four -(-37*Y1*h10 + 64*b01*b10 + 31*h1 + 32*h11 - 24*h12 - 31*h2 - 64*n)/55
+P6 X1**2/12 P7 normalized X1**2*h13/9 - X1**2*h14/6 + X1**2*h9/6 + X1*Y0*h13/27 - X1*Y0*h14/9 + X1*Y1**2/54 - X1*h10**2/3 + X1*h13*h6/9 - X1*h14*h6/3 + 2*h13*h4 + 2*h13*h5 - 6*h14*h4 - 6*h14*h5
+known part after normal, delayed X1 and three transverse eliminations 5*Y1**4/324 - 2*Y1**2*h10**2/9 + 18*h10
+necessary on joint jets: 2*T*eta^2=81, 4*P8-E(P8)=54*T
+tangent weights (1, 0, 1, 1, 1) (2, 2, 1, 1, 0)
+linear b22,b33 excluded by top weight
