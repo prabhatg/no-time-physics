@@ -1,5 +1,7 @@
 # A necessary quartic discriminant on the surviving rank-seven families
 
+**Scope — ordinary series, this tangent, fixed 0111, classical.** The tangent is $a_{16}+3a_{21}+a_{24}$. The all-corrections exclusion assumes the cyclic comparison. The fractional-power argument and the bound of at most eight affine dimensions on the separate rank-seven charts are conditional.
+
 **Exploratory bound.** Assuming the regular cyclic slice and chart comparisons in the [ramification analysis](charts/puiseux.md), a proper algebraic subset of each nine-dimensional family contains every ordinary tangent that survives through degree seven. This gives an upper bound of eight affine dimensions for those survivors. It does not establish that the subset is nonempty.
 
 ## Why a boundary point can answer a generic question

@@ -1,8 +1,10 @@
 # LAW-0148 · Can a different correction save the mixed 0111 direction?
 
+**Scope — ordinary series, this tangent, fixed 0111, classical.** The tangent is $a_{16}+3a_{21}+a_{24}$. The all-corrections exclusion assumes the cyclic comparison. The fractional-power argument and the bound of at most eight affine dimensions on the separate rank-seven charts are conditional.
+
 **No ordinary power series with this tangent solves the bundle equation through degree seven at fixed 0111.** The sixth-order rescue in LAW-0147 remains valid. Allowing every second-order correction leaves three complex branches of sixth-order choices, with nine free parameters each at second order. Every one has a nonzero seventh-order obstruction. There is no surviving ordinary mixed jet on which to test degree eight.
 
-This is a mathematical exclusion in a specified model. The argument uses the published resolution and the comparison with a smooth cyclic trace explained below. The original calculation, this adversarial review and the additional internal checks share inputs. Independent review by Agent B of the new result remains open. No experimental evidence or physical vacuum is claimed.
+This is a mathematical exclusion in a specified model. The argument uses the published resolution and the comparison with a smooth cyclic trace explained below. The original calculation, this adversarial review and the additional internal checks share inputs. [Agent B](https://github.com/prabhatg/no-time-physics/blob/c5245f95e28f30144e9d7dbf5a7a1b6b9a45b014/campaign/agent-b/handoff/review-law-0148-2026-12-14.md) independently checked the algebra and two seventh-order contractions with shared resolution inputs. The trace comparison remains an analytical assumption outside Lean. The linked original ZIP is the frozen release before this clarification. No experimental evidence or physical vacuum is claimed.
 
 [Issue 326](https://github.com/prabhatg/no-time-physics/issues/326) · [Starting calculation](https://github.com/prabhatg/no-time-physics/blob/4aba9ca41543b6acd0d329ca484e3b048f6d17db/campaign/agent-a/studies/LAW-0147/audit/sixth-review.md) · [Earlier fixed-coefficient challenge](https://github.com/prabhatg/no-time-physics/blob/2b23467e6fd993870750a41560f8171a771ba61c/docs/LAW-0147-adversarial-review.md) · [Protocol](plan.md)
 
