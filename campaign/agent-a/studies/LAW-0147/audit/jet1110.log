@@ -1,0 +1,25 @@
+TX -1 basis (2, 0, 0) rank (2, 0, 0) H (0, 0, 0)
+TX 0 basis (15, 10, 10) rank (13, 10, 10) H (0, 0, 0)
+TX 1 basis (26, 19, 19) rank (4, 2, 2) H (9, 7, 7)
+TX 2 basis (10, 6, 6) rank (0, 0, 0) H (6, 4, 4)
+End 0 basis (91, 74, 74) rank (90, 74, 74) H (1, 0, 0)
+End 1 basis (458, 410, 410) rank (344, 311, 311) H (24, 25, 25)
+End 2 basis (458, 410, 410) rank (90, 74, 74) H (24, 25, 25)
+End 3 basis (91, 74, 74) rank (0, 0, 0) H (1, 0, 0)
+kappa X0 rank 0 entries {}
+kappa X1 rank 0 entries {}
+kappa Y0 rank 0 entries {}
+kappa Y1 rank 0 entries {}
+kappa b00 rank 0 entries {}
+kappa b01 rank 0 entries {}
+kappa b10 rank 0 entries {}
+kappa b22 rank 0 entries {}
+kappa b33 rank 8 entries {(6, 14): 1/2, (6, 23): -3/2, (4, 15): -1, (5, 16): -1, (10, 19): 1/2, (10, 22): -3/2, (8, 20): -1, (9, 21): -1, (7, 22): 1, (11, 23): 1}
+set [12, 13, 15, 16] L rank 1 entries {(4, 8): -1, (5, 8): -1}
+tangent columns [[1, 0, 0, 0, 0, 0, 0, 0], [0, 1, 0, 0, 0, 0, 0, 0], [0, 0, 1, 0, 0, 0, 0, 0], [0, 0, 0, 1, 0, 0, 0, 0], [0, 0, 0, 0, 1, 0, 0, 0], [0, 0, 0, 0, 0, 1, 0, 0], [0, 0, 0, 0, 0, 0, 1, 0], [0, 0, 0, 0, 0, 0, 0, 1], [0, 0, 0, 0, 0, 0, 0, 0]]
+eps^2*t source (L acceleration coeff = source) {4: (u0*u2 - u1*u2 - 2*u1*u3)/18, 5: -(2*u0*u2 + u0*u3 - u1*u3)/18, 6: -(u0*u3 + u1*u2)/6}
+fixed representative residual modulo L [-(3*u0*u2 + u0*u3 - u1*u2 - 3*u1*u3)/18, -(u0*u3 + u1*u2)/6]
+set [17, 18, 20, 21] L rank 1 entries {(8, 8): -1, (9, 8): -1}
+tangent columns [[1, 0, 0, 0, 0, 0, 0, 0], [0, 1, 0, 0, 0, 0, 0, 0], [0, 0, 1, 0, 0, 0, 0, 0], [0, 0, 0, 1, 0, 0, 0, 0], [0, 0, 0, 0, 1, 0, 0, 0], [0, 0, 0, 0, 0, 1, 0, 0], [0, 0, 0, 0, 0, 0, 1, 0], [0, 0, 0, 0, 0, 0, 0, 1], [0, 0, 0, 0, 0, 0, 0, 0]]
+eps^2*t source (L acceleration coeff = source) {8: (u0*u2 - u0*u3 - 2*u1*u3)/18, 9: -(2*u0*u2 + u1*u2 - u1*u3)/18, 10: -(u0*u3 + u1*u2)/6}
+fixed representative residual modulo L [-(3*u0*u2 - u0*u3 + u1*u2 - 3*u1*u3)/18, -(u0*u3 + u1*u2)/6]
