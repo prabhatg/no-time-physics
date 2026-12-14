@@ -1,0 +1,19 @@
+== 1. H^4 V for power laws a ~ t^p (closed form vs direct cone integral) ==
+radiation: closed 0.014960 direct 0.014960; unit rms fraction 1/(3sqrt) = 2.7253
+dust: closed 0.033849 direct 0.033849; unit rms fraction 1/(3sqrt) = 1.8118
+== 2. Today's cone in the reference LCDM (Om .3, Or 9e-5, OL .69991), H*=H0 ==
+H0^4 V(today) = 0.12910966692018985 (A: 0.12911)
+unit rms D = 0.9276825018517384 ; rms density eV^4 = 3.313577823762121e-11 (A: 3.31e-11; observed 2.5e-11)
+== 3. Lens identity L=V(u)+(d^2-h^2)/(4d) V'(u) vs direct section integral (dust a=eta^2) ==
+eta=(1.0,1.0) d=0.6: direct 0.00010458 identity 0.00010458
+eta=(1.0,0.8) d=0.5: direct 0.00003536 identity 0.00003536
+eta=(1.2,0.9) d=1.0: direct 0.00000967 identity 0.00000967
+== 4. Equal-time correlation (1-s)^(n+3)[1+(n+2)s/2] ==
+n=4 s=0.5: overlap/V 0.01953125 formula 0.01953125
+n=8 s=0.25: overlap/V 0.09502906 formula 0.09502906
+== 5. Small-separation increment variances (dust, eta=1): radial vs transverse ==
+h=b=0.01: R/(A h)=0.9753  T/(A b/2)=0.9996  T/R=0.5124 -> 1/2 so 2S_theta/S_z = b/h = H D_M dtheta/(c dz)
+h=b=0.003: R/(A h)=0.9925  T/(A b/2)=1.0000  T/R=0.5037 -> 1/2 so 2S_theta/S_z = b/h = H D_M dtheta/(c dz)
+== 6. What the CMB proxy leaves of the distance signal ==
+q=1.22e-07: transverse slope ratio at z=.510 becomes 3.79e-08 per radian (local value .311)
+q=1.22e-11: transverse slope ratio at z=.510 becomes 3.79e-12 per radian (local value .311)
