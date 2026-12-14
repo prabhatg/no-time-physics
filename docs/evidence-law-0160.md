@@ -1,0 +1,9 @@
+# LAW-0160 · Compact cancellation and a geometric two-pair obstruction
+
+**VERIFIED algebra.** The compact mixed calculation contains 189 projective lines of basepoints. Their supported trace cancels the graph trace. Two independent fixed-E rotations have twisted measure weights six and one. The graph double-pole calculation agrees across two orientations, four hidden triples, four slopes and two primes after correcting both changing frames. The initial coefficient-three prediction failed. The reconstructed competing two-variable polynomial has square-free discriminant and no joint W=∂W=0 solution on the stated slices.
+
+**CONDITIONAL worldsheet conclusion.** The protected FI correlator vanishes in every positive degree under the usual regular half-twisted linear model and operator identification. **REFUTED** Selection of the two visible targets in this prescription. No universal claim about other completions.
+
+**VERIFIED geometry.** A stable tetraquadric extension with center-compensated E₈ descent has a two-pair Atiyah block of determinant 10/17. A moving extension permits nonlinear drift. **UNRESOLVED** Actual Higgs and proton normal identification, compatible Wilson breaking, full charged spectrum and anomalies, soft B−L breaking, UV-to-IR transfer, independent double-pole review and Agent B replication.
+
+[Report](../campaign/agent-a/studies/LAW-0160/README.md) · [Ward argument](../campaign/agent-a/studies/LAW-0160/physics/audit.md) · [Graph trace](../campaign/agent-a/studies/LAW-0160/residue.md) · [Tetraquadric](../campaign/agent-a/studies/LAW-0160/geometry/README.md) · [Review](../campaign/agent-a/studies/LAW-0160/review.md) · [ZIP](../campaign/agent-a/archives/LAW-0160.zip) · [SHA-256](../campaign/agent-a/archives/LAW-0160.sha256) · [Clean replay](../campaign/agent-a/archives/LAW-0160-clean.log)

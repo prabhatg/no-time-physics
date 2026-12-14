@@ -1,0 +1,21 @@
+gauge axis 1 mixed gauge,r,l,c,c2 [0, 0, 0, 0, 0, 0]
+gauge axis 2 mixed gauge,r,l,c,c2 [0, 0, 0, 0, 0, 0]
+p or Sigma degree multiplier 1 unsat
+p or Sigma degree multiplier 2 unsat
+positive spectator with zero modes sat
+positive cone runaway unsat
+opposite spectator cone alone sat
+opposite spectator actually has sections unsat
+formal moment level with missing first block and active spectator mass unsat
+invariant Kähler correlator at finite insertion order unsat
+meromorphic rival sat
+second symmetry unsat
+raw residual 0
+K residual 0
+E residual 0
+V residual 0
+H residual 0
+target 1 Smith orders [0, 0, 1] sum 1
+target 2 Smith orders [0, 0, 0, 1, 2] sum 3
+target 3 Smith orders [0, 0, 0, 0, 1, 2, 3] sum 6
+single hidden Bezoutian linear coefficient (a*e - b*d)*(b*f - c*e)

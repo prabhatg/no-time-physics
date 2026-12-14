@@ -1,0 +1,25 @@
+Ward.lean:25:37: warning: unused variable `k`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'Selection.signed' depends on axioms: [propext, Quot.sound]
+'Selection.minimal' depends on axioms: [propext, Quot.sound]
+'Selection.six' depends on axioms: [propext, Quot.sound]
+'Selection.fixedE' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Selection.noWeight' depends on axioms: [propext, Quot.sound]
+'Selection.onlyPole' depends on axioms: [propext, Quot.sound]
+'Selection.coeffZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Selection.pNoSection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Selection.ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Selection.expectedDim' depends on axioms: [propext, Quot.sound]
+'Selection.detLine' depends on axioms: [propext, Quot.sound]
+'Selection.visibleOnly' depends on axioms: [propext, Quot.sound]
+'Selection.positive' depends on axioms: [propext, Quot.sound]
+'Selection.derivative' does not depend on any axioms
+'Selection.missingBoundary' depends on axioms: [propext, Quot.sound]
+'Selection.cubicChart' depends on axioms: [propext, Quot.sound]
+'Selection.corrected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Selection.split' does not depend on any axioms
+'Selection.bezout' does not depend on any axioms
+'Selection.paired' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Selection.varyingExtension' depends on axioms: [propext, Quot.sound]
+'Selection.quotient' depends on axioms: [propext, Quot.sound]
+'Selection.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
