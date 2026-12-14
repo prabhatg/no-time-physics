@@ -1,0 +1,4 @@
+bicubic 1:1  k000=2*sqrt(3)/3  k00e=0  k0ee=-sqrt(3)/3  keee=0  (sign of e fixed by e=(N_2,-N_1)); rho=0  keee*rho=0
+bicubic 2:1  k000=2*sqrt(3)/3  k00e=0  k0ee=-sqrt(3)/3  keee=-10*sqrt(42)/147  (sign of e fixed by e=(N_2,-N_1)); rho=sqrt(42)/42  keee*rho=-10/147
+bicubic 3:1  k000=2*sqrt(3)/3  k00e=0  k0ee=-sqrt(3)/3  keee=-35*sqrt(78)/507  (sign of e fixed by e=(N_2,-N_1)); rho=sqrt(78)/39  keee*rho=-70/507
+k000 = 2/sqrt3, k00e = 0 and k0ee = -1/sqrt3 hold for any cubic prepotential (special geometry); only keee is geometry-specific.
