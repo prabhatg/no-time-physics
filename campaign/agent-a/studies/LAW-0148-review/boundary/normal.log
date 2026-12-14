@@ -1,0 +1,22 @@
+discriminant 256*c**3 - 512*c**2*p**2 + 256*c*p**4 + 839808*c*p - 93312*p**3 - 229582512
+second derivative 2*(4*w**3 - 27)/w
+critical cubic discriminant -4*p**3 - 19683/4
+univariate exceptional resultant 3131031158784*(16*p**3 + 19683)**3
+origin multiple root unsat
+unfixed constant sat
+critical root zero unsat
+double formula unsat
+triple formula unsat
+triple example in coefficient space sat
+fourfold root unsat
+transverse elimination unsat
+shape test unsat
+omit shape row sat
+double Wv -261/23 v^3 1022949/736 direct projection -37887/92
+triple Wv -54*t**2/23 v^3 2916*t**2/23 + 2187*t/8 - 81/4 direct projection -864*t**2/23 - 81*t + 6
+other double Wv -54*t**2/23 v^3 2916*t**2/23 - 10935*t/32 - 81/4 direct projection -864*t**2/23 + 405*t/4 + 6
+mass domain unsat
+closed chart xy nonzero unsat
+remove r=0 protection sat
+remove v=0 protection sat
+scalar false positive sat

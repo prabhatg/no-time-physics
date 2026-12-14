@@ -1,5 +1,11 @@
 # A necessary quartic discriminant on the surviving rank-seven families
 
+**Update after review — ordinary series, this tangent, fixed 0111, classical.** [The new ordered-row test](../LAW-0148-review/boundary/discriminant.md) directly excludes the mixed point and both separate rank-seven families through degree seven within the specified complex. The original cyclic proof, fractional-power argument and earlier dimension bound retain their conditional status.
+
+**Scaling correction.** The determinant in the unscaled third coordinate at $x=1$ is $27y^6/275$. Using $y$ times that coordinate as variable gives the $27y^4/275$ printed in the original argument. The nonvanishing domain is unchanged.
+
+**Scope — ordinary series, this tangent, fixed 0111, classical.** The tangent is $a_{16}+3a_{21}+a_{24}$. The all-corrections exclusion assumes the cyclic comparison. The fractional-power argument and the bound of at most eight affine dimensions on the separate rank-seven charts are conditional.
+
 **Exploratory bound.** Assuming the regular cyclic slice and chart comparisons in the [ramification analysis](charts/puiseux.md), a proper algebraic subset of each nine-dimensional family contains every ordinary tangent that survives through degree seven. This gives an upper bound of eight affine dimensions for those survivors. It does not establish that the subset is nonempty.
 
 ## Why a boundary point can answer a generic question
@@ -48,4 +54,4 @@ In fact $(-4h^2/729)P+(h^3/729+1/18)P'=1$. This excludes a common complex root. 
 
 After clearing denominators the resultant is therefore a nonzero polynomial on the irreducible chart closure. Outside the domains of the chosen pivots include their zero loci in the exceptional set. A nonzero polynomial cuts a proper subset even after imposing both nonvanishing mass minors, a dense open condition. Restoring scale gives affine dimension at most eight. Factor exchange gives the same bound on the companion chart.
 
-The full discriminant as a function of $f$ has not been evaluated. A zero discriminant is necessary only. Either an invalid normal comparison or a critical-value term absent from this expansion could invalidate the bound. The next calculation should compute $\Psi$, its flat derivatives and the remaining discriminant coefficients before pursuing an eighth-order example.
+At the time of this bound the full discriminant as a function of $f$ was unknown. A zero discriminant is necessary only. Either an invalid normal comparison or a critical-value term absent from this expansion could invalidate the bound. The follow-up linked above computes $\Psi$, its flat derivatives and the remaining discriminant coefficients before pursuing an eighth-order example.
