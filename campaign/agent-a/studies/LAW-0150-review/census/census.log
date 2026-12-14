@@ -1,0 +1,7 @@
+VERIFIED support count before unit tests 39 uncovered 17 21 34 42
+VERIFIED dropping any one exclusion admits an extra Boolean support
+VERIFIED Z3 rank >=7 outside both charts and all tested opens UNSAT
+VERIFIED seven normalized systems match stored msolve [1] records
+VERIFIED complete cubic chart pivots and exchange. L <=3 on surviving chart.
+VERIFIED exact cubic rank (3,2,2) witnesses on each of 17,21,34,42
+VERIFIED early H valuation SAT without H row, UNSAT with it

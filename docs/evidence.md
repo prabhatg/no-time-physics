@@ -1,5 +1,7 @@
 # Evidence through T625 and G654 · B233 three of five
 
+**LAW-0150 review · VERIFIED in the model.** [An exact moving seventh-order bundle jet](evidence-law-0150-review.md) preserves the first-order charged ranks. **CONDITIONAL** The sixth-order reciprocal shape equation excludes a joint stationary jet on either charged family. **UNRESOLVED** General vacuum selection. [Study](../campaign/agent-a/studies/LAW-0150-review/README.md) · [Archive](../campaign/agent-a/archives/LAW-0150-review.zip) · [Clean replay](../campaign/agent-a/archives/LAW-0150-review-clean.log)
+
 **LAW-0150 · Can geometry motion rescue the mixed direction?** [A direct fifth row and a conditional joint exclusion through seven](evidence-law-0150.md). A separate balanced jet keeps ranks $(3,2,2)$ at bundle six and shape five. The classical model selects neither geometry nor amplitude. [Study](../campaign/agent-a/studies/LAW-0150/README.md) · [Replay](../campaign/agent-a/archives/LAW-0150.zip) · [Verification](../campaign/agent-a/archives/LAW-0150-clean.log)
 
 **LAW-0148 review · ordinary series, this tangent, fixed 0111, classical.** [Both separate rank-seven families pass at six and fail at seven](evidence-law-0148-review.md), including the exceptional set. The mixed source lies outside the late geometry and bundle response. [Report](../campaign/agent-a/studies/LAW-0148-review/README.md) · [Archive](../campaign/agent-a/archives/LAW-0148-review.zip) · [Clean certificate replay](../campaign/agent-a/archives/LAW-0148-review-clean.log)
