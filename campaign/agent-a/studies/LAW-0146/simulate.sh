@@ -1,6 +1,8 @@
 #!/usr/bin/env bash
 set -euo pipefail
 cd "$(dirname "$0")"
+python -c 'import z3; assert z3.get_version_string()=="4.15.4"'
+z3 --version | grep -q "version 4.15.4 "
 export PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MPLBACKEND=Agg
 sha256sum -c freeze.sha256
 python higher.py >trace.log & h=$!

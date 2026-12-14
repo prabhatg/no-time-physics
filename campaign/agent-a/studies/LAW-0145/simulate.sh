@@ -1,6 +1,8 @@
 #!/usr/bin/env bash
 set -euo pipefail
 cd "$(dirname "$0")"
+python -c 'import z3; assert z3.get_version_string()=="4.15.4"'
+z3 --version | grep -q "version 4.15.4 "
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 MPLBACKEND=Agg
 for f in freeze AgentB prior; do sha256sum -c "$f.sha256"; done
 python3 -I n1_tianyau.py >n1_tianyau.log

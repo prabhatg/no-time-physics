@@ -1,0 +1,7 @@
+Linux x86_64, CPython 3.12.16, SymPy 1.14.0. Keep assertions enabled.
+Lean 4.19.0 (Std), z3-solver 4.15.4.0 and Z3 CLI 4.15.4.
+GCC 14.2 with C++20 and GMP 6.3.0 C++ headers and libraries.
+Singular 4.4.1 with primdec.lib and msolve 0.7.5 available on PATH.
+Bash, GNU coreutils and diffutils, Linux fork. Budget several minutes and
+several GB of RAM for the full replay. Keep solver versions fixed because
+basis order, witness text and chart labels may change across releases.
