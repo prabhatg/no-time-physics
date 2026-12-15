@@ -1,0 +1,3 @@
+# Exploratory response to the paired-history and wave-test failures
+
+**CONDITIONAL.** Look for a general tradeoff for any positive coupling of finite order histories with a fixed phase per order. Compare to a coherent two-level preparation R(b), controlled order phase and inverse preparation for a single switched interval. Test identical branches, noise order, gain and the resource needed to approximate the unwrapped coefficient by n fresh rotations of angle c/n for n=1,2,4,8,16,32,128. Keep the 1% normalization threshold. Compare to a reciprocal two-qubit exchange under the same 1% phase-slope condition. Do not infer a coherent metric theory solely from this repair.

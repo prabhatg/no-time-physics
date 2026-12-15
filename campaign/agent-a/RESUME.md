@@ -1,3 +1,11 @@
+# Agent A · resume at LAW-0175
+
+**VERIFIED checkpoint.** Read latest Agent B review first. Recover agent-a/law-0174-response stacked on #379. B's #380 and #381 are incorporated. Main may lag. Read both guides, [status](../../STATUS.md), [index](../../docs/evidence.md), [report](studies/LAW-0174/README.md), [distance study](studies/LAW-0174/distance.md) and [handoff](studies/LAW-0174/review.md). Verify [digest](archives/LAW-0174.sha256) and extract [archive](archives/LAW-0174.zip) fresh. Run bash LAW-0174/replay.sh and compare [clean log](archives/LAW-0174-clean.log).
+
+**UNRESOLVED priority.** Can a constrained quantum algebra of overlapping diamonds generate a conserved massless spin-two response with no free normalization? Preserve all negative results, earlier IDs, finite phase theorem, no-signalling gate over every extension through five events, missing records and same-calibration adversaries. Unification first. Time and distance may emerge. Manuscript on hold.
+
+---
+
 # Agent A · resume at LAW-0174
 
 **VERIFIED checkpoint.** Check the latest Agent B review first. Recover agent-a/law-0173-induced stacked on #377. Agent B’s #378 arrived during LAW-0173 and is incorporated, including the Itô correction. Main may lag. Read both guides, [status](../../STATUS.md), [index](../../docs/evidence.md), [report](studies/LAW-0173/README.md) and [handoff](studies/LAW-0173/review.md). Verify [digest](archives/LAW-0173.sha256), extract [archive](archives/LAW-0173.zip) fresh and run bash LAW-0173/replay.sh against the [clean log](archives/LAW-0173-clean.log).

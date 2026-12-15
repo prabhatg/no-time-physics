@@ -1,3 +1,11 @@
+# Unification status · LAW-0174
+
+**VERIFIED in scope.** [Fixed order phases](campaign/agent-a/studies/LAW-0174/geometry.md) cannot yield smooth nonzero response through a finite positive average. A local scalar realization of the tidal pole fails. Coherently returned oscillator memory distinguishes source models with the same mean force.
+
+**CONDITIONAL.** [Common records](campaign/agent-a/studies/LAW-0174/distance.md) give duration, length and a frequency-dependent wave probe. **UNRESOLVED** A tensor algebra on overlapping diamonds, Newton and cosmological constants, and emergence of time and distance. [Next challenge](campaign/agent-a/studies/LAW-0174/review.md). Manuscript on hold.
+
+---
+
 # Unification status · LAW-0173
 
 **CONDITIONAL** [Two symmetric exchange channels](campaign/agent-a/studies/LAW-0173/vacuum.md) supply the correct fixed-volume curvature phase. **REFUTED** A shared register sends signals between incomparable tips. The independent-port version still lacks a universal state, phase selection and a tensor pole. The covariant free Standard Model determinant gives only 1.326% of the target inverse Newton coefficient at the matched count.

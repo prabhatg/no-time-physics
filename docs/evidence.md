@@ -1,5 +1,7 @@
 # Evidence through T625 and G654 · B233 three of five
 
+**LAW-0174 · [Quantum gravity response and shared distance records](evidence-law-0174.md).** **VERIFIED** Finite phase obstruction and two-probe coherence bound. **CONDITIONAL** Count ruler and wave transfer. **UNRESOLVED** Dynamical gravity from the same records. [Study](../campaign/agent-a/studies/LAW-0174/README.md) · [Archive](../campaign/agent-a/archives/LAW-0174.zip) · [Clean replay](../campaign/agent-a/archives/LAW-0174-clean.log) · [Handoff](../campaign/agent-a/studies/LAW-0174/review.md)
+
 **LAW-0173 · [Quantum matter and Newton’s constant](evidence-law-0173.md).** **CONDITIONAL** Two-channel vacuum phase matches the fixed-count action. **REFUTED in scope** Standard Model induction at matched mode density. **VERIFIED** LAW-0172 Itô correction. [Study](../campaign/agent-a/studies/LAW-0173/README.md) · [Archive](../campaign/agent-a/archives/LAW-0173.zip) · [Clean replay](../campaign/agent-a/archives/LAW-0173-clean.log) · [Handoff](../campaign/agent-a/studies/LAW-0173/review.md)
 
 **LAW-0172 · [Matter and entropy on causal links](evidence-law-0172.md).** **VERIFIED** Scalar endpoint entropy ceiling and finite-order comparisons. **UNRESOLVED** Common origin of gravity, states, clocks and matter. [Study](../campaign/agent-a/studies/LAW-0172/README.md) · [Archive](../campaign/agent-a/archives/LAW-0172.zip) · [Clean replay](../campaign/agent-a/archives/LAW-0172-clean.log) · [Handoff](../campaign/agent-a/studies/LAW-0172/review.md)

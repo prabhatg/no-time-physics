@@ -1,0 +1,40 @@
+T molecules per area, pre N0..N3/T^4, straddling N0..N3/T^4
+2 0.173205037 0.487164051 0.057242436 0.011157694 0.002341861 14.600503864 5.608043970 3.410321063 2.358889628
+4 0.173205081 0.973426998 0.357658053 0.214539778 0.147723334 17.160087716 8.167063359 5.913253356 4.784296719
+8 0.173205081 1.194183857 0.555148717 0.396395807 0.317483962 17.764062682 8.784601448 6.539045364 5.415960984
+16 0.173205081 1.259526900 0.618431180 0.458239811 0.378183057 17.908485860 8.930496800 6.685936469 5.563627132
+asymptotic 32 False 0 relative error 0.0045445 PASS
+asymptotic 32 False 1 relative error 0.0090678 PASS
+asymptotic 32 False 2 relative error 0.0120701 FAIL
+asymptotic 32 False 3 relative error 0.0144643 FAIL
+asymptotic 32 True 0 relative error 0.0006541 PASS
+asymptotic 32 True 1 relative error 0.0013094 PASS
+asymptotic 32 True 2 relative error 0.0017471 PASS
+asymptotic 32 True 3 relative error 0.0020977 PASS
+32 0.173205081 1.276721229 0.635459948 0.475151006 0.394999578 17.943952958 8.966092943 6.721622776 5.599385257
+asymptotic 64 False 0 relative error 0.0011404 PASS
+asymptotic 64 False 1 relative error 0.0022792 PASS
+asymptotic 64 False 2 relative error 0.0030375 PASS
+asymptotic 64 False 3 relative error 0.0036435 PASS
+asymptotic 64 True 0 relative error 0.0001633 PASS
+asymptotic 64 True 1 relative error 0.0003266 PASS
+asymptotic 64 True 2 relative error 0.0004356 PASS
+asymptotic 64 True 3 relative error 0.0005228 PASS
+64 0.173205081 1.281087213 0.639813302 0.479495299 0.399336526 17.952766011 8.974916348 6.730453534 5.608221936
+pre asymptotic coefficients 1.282549830 0.641274915 0.480956186 0.400796822
+entropy target and minimum Schmidt rank real threshold [36.2759872847 +/- 1.57e-11] [5.68147504349e+15 +/- 4.90e+3]
+screen n, z, S, E/T per side [1.97044495361 +/- 3.94e-12] [0.410452375600 +/- 3e-17] [3.79497113965 +/- 3.88e-13] [1.61754762440 +/- 2.58e-13]
+relative phase factor, visibility, negative log visibility [4.94088990723 +/- 2.14e-12] [0.0744390150661 +/- 3.87e-14] [2.59777507854 +/- 1.44e-12]
+fresh phase factor, visibility, negative log visibility [2.97044495361 +/- 3.94e-12] [0.193989635049 +/- 9.48e-14] [1.63995054893 +/- 9.25e-13]
+target n, z, S, E/T per side [27729118.3863 +/- 2.25e-5] [3.60631725840e-8 +/- 1.09e-20] [36.2759872847 +/- 1.57e-11] [1.99999996394 +/- 3.18e-12]
+relative phase factor, visibility, negative log visibility [55458237.7726 +/- 4.49e-5] [6.12222455238e-16 +/- 4.38e-28] [35.0294359685 +/- 2.37e-11]
+fresh phase factor, visibility, negative log visibility [27729119.3863 +/- 2.25e-5] [2.44888973264e-15 +/- 4.49e-27] [33.6431416434 +/- 1.97e-11]
+1% tolerance S caps relative and fresh [0.0630081321027 +/- 3.12e-14] [0.112203072043 +/- 1.62e-13]
+conditional relative exact slope unsat
+fresh exact slope unsat
+fresh tolerance unsat
+relative tolerance unsat
+thermal visibility unsat
+first layer moment with positive entropy unsat
+uniform occupation rescales unsat
+sum mode loophole sat

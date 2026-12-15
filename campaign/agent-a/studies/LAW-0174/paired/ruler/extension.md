@@ -1,0 +1,1 @@
+**CONDITIONAL post-score extension.** Parent requests the network value e=sin(2/√6)^8. Add that single comparison after the initial table with an Arb gap check for signed response. Keep the other tests identical.
