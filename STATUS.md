@@ -1,3 +1,9 @@
+# Unification status · LAW-0189
+
+[Mobile neutral pairs](campaign/agent-a/studies/LAW-0189/README.md) · [70-study review](campaign/agent-a/studies/LAW-0189/history/README.md) · [Evidence](docs/evidence-law-0189.md) · [Next](campaign/agent-a/studies/LAW-0189/next.md)
+
+[Late review response](campaign/agent-a/studies/LAW-0189/bridge/README.md) separates thin-past witnesses from a collective positivity obstruction. The face model resolves an imposed speed change but lacks a 1% interacting determination. A pair may agree with the line by construction. Two positive spectra have identical period-16 records and different limiting speeds even with isolated half-weight lowest states. The free front at fixed cutoff differs from the infrared curvature. Geometry, battery and color controls make further assumptions visible. Relative spatial recovery requires cubic structure. No emergence of an absolute length or autonomous time. Unification remains primary. The causal state problem and matter targets remain open. Manuscript on hold.
+
 # Unification status · LAW-0188
 
 [Shared causal order](campaign/agent-a/studies/LAW-0188/README.md) · [Evidence](docs/evidence-law-0188.md) · [Next](campaign/agent-a/studies/LAW-0188/next.md)

@@ -1,0 +1,55 @@
+LAW-0189.zip: OK
+LAW-0189-records.zip: OK
+protocol.md: OK
+generate.cpp: OK
+generate.sh: OK
+base/box.h: OK
+read.cpp: OK
+base/measure.cpp: OK
+read.sh: OK
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Python 3.12.16
+4.15.4.0
+g++ (Debian 14.2.0-19) 14.2.0
+Verified 12 streams within observation tolerances
+plan.md: OK
+common.py: OK
+shared.py: OK
+witness.txt: OK
+Verified operator ranges and exact sample decisions
+Verified bridge
+Verified proofs
+Verified scores
+protocol.md: OK
+wave.log passed
+equal.log passed
+conditional.log passed
+Verified geometry
+design.md: OK
+extension.md: OK
+Front and continuation checks reproduced
+Verified cone
+protocol.md: OK
+extend.md: OK
+clock16: OK
+flux16: OK
+clock: OK
+flux: OK
+Meters passed
+Verified meters
+protocol.md: OK
+cohort.md: OK
+sea.md: OK
+Verified projected windings, shell clock and holonomy check
+Verified records
+protocol.md: OK
+extension.md: OK
+field 0 gauge residual 7e-10 maximum absolute discrepancy 2.9e-11
+field 1 gauge residual 7.1e-10 maximum absolute discrepancy 1.6e-11
+field 2 gauge residual 8.2e-10 maximum absolute discrepancy 2.3e-11
+8 0 1 200 speed 0.98738972 0.86705739 0.83735601 1.01637679 1.01948719 1.17221397 1.21750746 1.02935727 1.03250740
+8 0 1 220 speed 0.98139465 0.90215777 0.87409971 1.00993610 1.01177013 1.11946728 1.15749967 1.02908254 1.03095134
+Verified toron
+Verified LAW-0189 color thresholds
+Verified color
+Verified LAW-0189

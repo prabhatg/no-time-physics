@@ -1,0 +1,16 @@
+witness past counts 10:35 11:1
+N 128 K 40 samples 12 rows 37 maxRow 0.58947 nullBound 0.10169 operatorLB 0.51432..0.99175 fail 0
+N 128 K 80 samples 2 rows 3 maxRow 0.35669 nullBound 0.04496 operatorLB 0.35035..0.48884 fail 0
+N 128 K 16 samples 12 rows 202 maxRow 1.71220 nullBound 0.31355 operatorLB 1.44856..3.01570 fail 12
+N 256 K 40 samples 12 rows 290 maxRow 0.62975 nullBound 0.13294 operatorLB 0.96337..1.62532 fail 11
+N 256 K 80 samples 12 rows 87 maxRow 0.40535 nullBound 0.06159 operatorLB 0.57155..0.81268 fail 0
+N 256 K 32 samples 12 rows 382 maxRow 0.82685 nullBound 0.17691 operatorLB 1.40783..2.02680 fail 12
+N 512 K 40 samples 12 rows 1271 maxRow 0.70900 nullBound 0.17285 operatorLB 2.10388..2.65394 fail 12
+N 512 K 80 samples 12 rows 564 maxRow 0.41369 nullBound 0.07748 operatorLB 1.07005..1.57155 fail 12
+N 512 K 64 samples 12 rows 759 maxRow 0.48032 nullBound 0.10166 operatorLB 1.39203..1.85200 fail 12
+N 1024 K 40 samples 4 rows 1394 maxRow 0.75101 nullBound 0.19259 operatorLB 3.24361..3.59840 fail 4
+N 1024 K 80 samples 4 rows 800 maxRow 0.47050 nullBound 0.08504 operatorLB 2.12010..2.28726 fail 4
+N 1024 K 128 samples 4 rows 477 maxRow 0.32294 nullBound 0.05348 operatorLB 1.48071..1.62375 fail 4
+N 2048 K 40 samples 4 rows 3705 maxRow 0.83399 nullBound 0.22258 operatorLB 4.24745..4.50146 fail 4
+N 2048 K 80 samples 4 rows 2681 maxRow 0.45464 nullBound 0.10845 operatorLB 3.12571..3.41003 fail 4
+N 2048 K 256 samples 4 rows 952 maxRow 0.23809 nullBound 0.03170 operatorLB 1.54476..1.62083 fail 4

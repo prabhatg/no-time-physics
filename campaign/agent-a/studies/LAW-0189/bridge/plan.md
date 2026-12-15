@@ -1,0 +1,3 @@
+# Response to #413 after publication of the core scores
+
+Preserve the face study. Test B's operator challenge on the 36 original fixed 3+1 orders, plus four each at 1024 and 2048. Use all predecessors, affine-exact minimum-norm rows, h=(V/N)^(1/4), K=40,80 initial-data thresholds, and a deterministic power lower bound on the largest singular value. Also remove events by a fixed fraction of N to separate a fixed-count cutoff from an interior test. Compare maximum row, null-coordinate lower bound and global failure. No admission by small rows alone. Compare floating records by tolerances separately from fixed-platform archive identity.

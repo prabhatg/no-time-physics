@@ -1,0 +1,3 @@
+# Window match
+
+After the first T=12,18,32 cosh integration, match the now available main protocol separately. T=16, forward log slopes at [2,3] and [3,4], periodic dressed leg with temporal residual fixed by the phase of the sum of temporal links, equal even shell, shifted odd shell, unsplit odd and rest. Compare to a factorized pair and add .125 times the spatial covariant Laplacian in both valence lines on the original sea. Use common toron branch throughout. Include the unwrapped versus rewrapped odd-shell distinction. Report the estimator drift on this known free ensemble before interpreting it as binding.
