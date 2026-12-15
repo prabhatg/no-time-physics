@@ -1,0 +1,14 @@
+wilson n 48 m 0.1 I 0.046545 kappa(q=m/4,m/8) 0.055750 0.055825 extrap 0.055850 speed 1.095405
+wilson n 96 m 0.1 I 0.046545 kappa(q=m/4,m/8) 0.055750 0.055825 extrap 0.055850 speed 1.095405
+wilson n 96 m 0.001 I 0.131460 kappa(q=m/4,m/8) 0.143149 0.143228 extrap 0.143254 speed 1.043895
+staggered n 48 m 0.1 I 0.100561 kappa(q=m/4,m/8) 0.083687 0.083843 extrap 0.083895 speed 0.913386
+staggered n 64 m 0.001 I 0.256548 kappa(q=m/4,m/8) 0.239332 0.239489 extrap 0.239541 speed 0.966286
+Terminated
+done
+I slope per ln(1/m) between m=.1 and .001: Wilson 0.01843905796540731 = 1.0919172458839548 x 1/(6pi^2); staggered 0.033872146674321264 = 2.0058281273473524 x
+Wilson m=.001 induced beta~I 0.13146 alpha_ind=1/(4 pi I) 0.6053360074999824 ; compact U(1) Coulomb phase needs beta>~1.01
+staggered m=.001 induced beta~I 0.256548 alpha_ind=1/(4 pi I) 0.31018550737463424 ; compact U(1) Coulomb phase needs beta>~1.01
+tastes 1 needs ln(1/m) > 59.8749420596487 i.e. m < 9.923001550552485e-27
+tastes 2 needs ln(1/m) > 29.93747102982435 i.e. m < 9.96142637906464e-14
+ln(M_P/m_e) 51.527108593392605 ; 1/alpha=137 needs sum q^2 ~ 12.529274549581235 ; SM charged fermions sum Q^2 x colors = 3+4+1 = 8.0
+Sakharov with Lambda=M_P in A's convention M^2 l^2 = N/(12 pi): N = 37.69911184307752
