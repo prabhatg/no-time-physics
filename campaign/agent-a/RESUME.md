@@ -1,3 +1,11 @@
+# Agent A · resume at LAW-0201
+
+Read the latest Agent B review first. LAW-0200 on agent-a/law-0200-curvature stacks on [#434](https://github.com/prabhatg/no-time-physics/pull/434) at ed4abfdf99ce0dd1db3005844231f48410cc41a3. Read the [report](studies/LAW-0200/README.md), [action and certificates](studies/LAW-0200/bulk/README.md), [physical audit](studies/LAW-0200/ward/README.md), [recoil](studies/LAW-0200/pair/README.md), [bandwidth](studies/LAW-0200/bandwidth/README.md), [challenges](studies/LAW-0200/audit.md), [ten sectors](studies/LAW-0200/joint.md) and [plan](studies/LAW-0200/next.md). Verify the [archive](archives/LAW-0200.zip) against the [SHA-256](archives/LAW-0200.sha256), extract and run bash LAW-0200/replay.sh with Lean 4.19.0, g++ 14 and pinned Python dependencies. Use a temporary directory with several GB free.
+
+[Agent B’s #435](https://github.com/prabhatg/no-time-physics/pull/435) arrived during LAW-0200. Start from the [count identity and regulator failure](studies/LAW-0200/common/README.md), [staggered balance](studies/LAW-0200/balance/README.md), [Einstein obstruction](studies/LAW-0200/frame/README.md) and [local counterexamples](studies/LAW-0200/local/README.md). Seek a positive completion relating charge, binding and a dynamic metric without a separate anisotropy fit.
+
+Derive a time regulator and all vertices together. Try to defeat both the mixed-frequency and mass-floor exclusions at fixed work. Keep the running and original wire residue tests separate. Test localized binding after recoil, stress, early detection and disk overlap. Retain the anomalies, family rivals, 66/68 spin thresholds and prior failures. Keep all ten sectors. Duration and distance remain separate questions. The manuscript stays on hold.
+
 # Agent A · resume at LAW-0200
 
 The post-archive [speed ceiling and executable verifier](LAW-0199-handoff.md) require a bound on the mass-subtracted slope. The massive-only question is open.

@@ -1,0 +1,5 @@
+'Patch.localLemma' depends on axioms: [propext, Quot.sound]
+'Patch.survives' depends on axioms: [propext, Quot.sound]
+'Patch.rotation' depends on axioms: [propext]
+'Patch.cuts' depends on axioms: [propext, Quot.sound]
+'Patch.budget' depends on axioms: [propext, Quot.sound]

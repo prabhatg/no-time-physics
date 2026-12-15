@@ -1,0 +1,3 @@
+# Additional adversary after the axial scores
+
+Expand the same nine-face stencil to independent real weights for its center and its two neighbor orbits, preserving cubic symmetry and normalization. Keep the positive square, allow signs first, and compare nonnegative weights. Ask whether even all axial calibration, π flux and all purely electric readings identify the original law. Test mixed static inverse response with currents in the plane and orthogonal to the lattice wavevector. Use waves (4,4,0), (8,8,0), (4,8,0) on W16,L64. Check identifiability after successively adding these readings and bound the absolute signal on the first wave. This refinement is exploratory.

@@ -1,0 +1,33 @@
+concave support unsat
+convex support unsat
+cap unsat
+moment unsat
+unconstrained control sat
+(8, 1, 2) sat
+(8, 1, 4) sat
+(8, 2, 2) sat
+(8, 2, 4) unsat
+(12, 1, 2) sat
+(12, 1, 4) sat
+(12, 2, 2) sat
+(12, 2, 4) unsat
+(16, 1, 2) sat
+(16, 1, 4) unsat
+(16, 2, 2) unsat
+(16, 2, 4) unsat
+(24, 1, 2) sat
+(24, 1, 4) unsat
+(24, 2, 2) unsat
+(24, 2, 4) unsat
+(32, 1, 2) unsat
+(32, 1, 4) unsat
+(32, 2, 2) unsat
+(32, 2, 4) unsat
+(48, 1, 2) unsat
+(48, 1, 4) unsat
+(48, 2, 2) unsat
+(48, 2, 4) unsat
+(64, 1, 2) unsat
+(64, 1, 4) unsat
+(64, 2, 2) unsat
+(64, 2, 4) unsat

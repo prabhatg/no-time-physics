@@ -1,0 +1,36 @@
+LAW-0200.zip: OK
+Checking bulk
+bulk/replay.sh: line 44:   467 Aborted                 "$d/check" < "$d/bad" > "$d/out" 2> "$d/errors"
+Verified 40 axial and 18 diagonal photon poles, 62 neutral roots, rejected a displaced root
+Checking bandwidth
+Verified positive contact replacement bound and mass tests
+Checking pair
+plan.md: OK
+bulk.md: OK
+Recoil audit, Arb work and bounds, Z3, Lean and numerical spectrum OK
+Checking order
+Verified causal network and 422159 directed pairs, rejected an added cover
+Verified spectral bridge, reading costs, height and timing witnesses
+Checking ward
+Verified neutral pulse, 28 receiver rows, binary bounds and joint local exclusions
+Checking vertex
+Verified curvature ambiguity, signed stencil recovery and flux controls
+Checking compact
+Verified charged cut locality and finite rail certificate
+Checking common
+Verified 42 logarithmic tests, cone, covariant count and common cut
+Checking balance
+plan.md: OK
+fold.md: OK
+general.md: OK
+lapse.md: OK
+8 48 raw 3.159e-05 7.898e-06 extrapolated 2.053e-09
+16 96 raw 1.233e-05 3.082e-06 extrapolated 2.196e-10
+32 160 raw 4.526e-06 1.132e-06 extrapolated 3.330e-10
+64 256 raw 1.532e-06 3.830e-07 extrapolated 3.432e-10
+Verified centered determinant chirality, counting, speeds and geometry
+Checking frame
+Verified frame obstruction, four lapse transfers, Tolman line and redshift controls
+Checking local
+Verified K8 counterexamples, K16 cone, front constants and failed transfer
+Verified LAW-0200
