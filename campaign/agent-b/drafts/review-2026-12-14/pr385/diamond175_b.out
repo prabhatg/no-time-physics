@@ -1,0 +1,8 @@
+V4 = 2*pi*T**4/3  V3 = 4*pi*T**3/3  A = 4*pi*T**2
+-dA4/K = q00 - 3*q11 - 3*q22 - 3*q33
+G00 + R/6 = q00 - 3*q11 - 3*q22 - 3*q33
+check -dA4/K == G00+R/6 : True
+check -dA3/K == G00     : True
+A's metric: G00 = -6*v  R = 6*(u - 3*v) (A: -6v, 6(u-3v))
+tau = T**3*q00/3 + 2*T
+trace-free part of (G - R g/6) equals trace-free part of G: R g/6 is pure trace -> True
