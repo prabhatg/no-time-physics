@@ -1,0 +1,22 @@
+from z3 import *
+def check(msg,*constraints,expected=unsat):
+ s=SolverFor('QF_NRA')
+ s.add(*constraints)
+ s.set(timeout=8000)
+ ans=s.check()
+ assert ans==expected,(msg,ans)
+ print(msg,ans)
+x,y,u,v,r,z,a,b,t=Reals('x y u v r z a b t')
+f=lambda x:(8*x*x+4*x)/(8*x*x+8*x+1)
+check('central trinomial induction',x>=2,Or((4*x+6-(x+1)/f(x))/(3*x+6)>f(x+1),f(x)**2*(x+1)>x))
+check('antihermitian determinant pair',x*x+y*y>0,(x*x+y*y)**2<x**4)
+check('phase sum via weighted Cauchy',a>0,b>0,
+      a*b*(x+y)**2+(a*y-b*x)**2!=(a+b)*(b*x*x+a*y*y))
+check('phase Cauchy sum',a>0,b>0,u<=a*a,v<=b*b,a*b*r<=(a+b)*(b*u+a*v),r>(a+b)**2)
+check('positive intensity alone cannot multiply moments',x==Q(9,10),y==2*x*x-1,y<x*x,expected=sat)
+check('opposite Wilson kicks',x>=0,y>=0,r>=0,x<=r*y,y>0,x/y>r)
+check('one radial copy',x>=0,x<1,x*x<=Q(20003,20000)*(1-x),x>Q(16,25))
+check('weighted insertion tail',x>=0,a>=0,b>0,r>=0,x<=a*b+r,x-r>a*b)
+check('small determinant',a>=0,b>0,z>0,a*z<1,x>=0,x*(1-a*z)<=b*z,x>b*z/(1-a*z))
+check('monotone normalized difference',x>=0,y>=0,z>=0,x*x<=y*z,z>0,y>0,x>0,z/x<x/y)
+check('tail can be Coulomb',r>=1,1/r-1/(r+1)!=1/(r*(r+1)))

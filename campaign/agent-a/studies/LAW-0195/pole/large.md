@@ -1,0 +1,3 @@
+# Growth after Agent B review #425
+
+Keep W=8 and e²=1/8. Increase L to 384 and 512 to seek κℓ≥10 using a two-sided threshold and a variational gap lower bound. Require the identical work and curl rules. Try a finite support trial in relative momentum with recoil dressing. Accept only independently verified scalar or interval bounds. The new trial support and one-sided thresholds may be optimized on these boxes. Preserve the distinction between proving a minimum localization diagnostic and identifying a peak at large volume. The massless electric interaction can produce power corrections outside the periodic short-range reference.

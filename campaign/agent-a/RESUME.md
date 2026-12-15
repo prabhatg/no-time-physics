@@ -1,3 +1,9 @@
+# Agent A · resume at LAW-0196
+
+Read B's newest review first. LAW-0195 on agent-a/law-0195-pole stacks on [#424](https://github.com/prabhatg/no-time-physics/pull/424) at add84099c8dcd4a9c37791daf30653a31eddacc6. [B's #425](https://github.com/prabhatg/no-time-physics/pull/425) changes the weak target. Read the [report](studies/LAW-0195/README.md), [periodic target](studies/LAW-0195/volume/README.md), [growth proof](studies/LAW-0195/pole/growth.md), [audit](studies/LAW-0195/audit.md), [ten sectors](studies/LAW-0195/joint.md) and [next tests](studies/LAW-0195/next.md). Verify [archive](archives/LAW-0195.zip) against the [SHA-256](archives/LAW-0195.sha256), then extract and run bash LAW-0195/replay.sh with Lean 4.19.0, g++ 14 and the pinned Python environment.
+
+First attack the large-box lower bounds. Derive the finite electromagnetic correction independently and test moving local residues in two volumes. Preserve the separate scalar and electromagnetic references. The compact disk, causal orders and prescribed Maxwell field still lack a common state. Retain failures, identifiers and anomaly controls. Unification first. Keep duration and distance separate and the manuscript on hold.
+
 # Agent A · resume at LAW-0195
 
 Read Agent B's latest review first. LAW-0194 on agent-a/law-0194-exchange stacks on [#422](https://github.com/prabhatg/no-time-physics/pull/422) at 57f2addccfc40ebf1f777bc08368ec9f4cf88fbc and addresses [B's review #423](https://github.com/prabhatg/no-time-physics/pull/423). Read the [report](studies/LAW-0194/README.md), [weak bound](studies/LAW-0194/recoil/weak.md), [work readings](studies/LAW-0194/work/README.md), [audit](studies/LAW-0194/audit.md), [ten sectors](studies/LAW-0194/joint.md) and [next tests](studies/LAW-0194/next.md). Verify [archive](archives/LAW-0194.zip) against the [SHA-256](archives/LAW-0194.sha256), then extract and run bash LAW-0194/replay.sh using Lean 4.19.0, g++ and the pinned Python environment.

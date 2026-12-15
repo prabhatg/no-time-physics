@@ -1,0 +1,3 @@
+# High sectors after the first floating exploration
+
+The first diagonal norm comparison suggests small-box rejection and loss of discrimination at larger volumes. Keep the full Gram of the two signed emitters in the form bound, including cross terms. Apply a mode-dependent retained cost min(|q_x|,2) times .706 plus a quarter mesh in motion, and .60 mesh at rest. For isolated lines keep the moving cost even for off-center partitions at P=2. Resolve the weight on the same coincident neutral operator via a 1/10 positive rank-one perturbation. Test W=8,16, L=16,32,48,64, e²=1/8 matched curl. The box extension uses the same gate. Keep the weak zero-axial-transfer coefficient and a charged-background control distinct from the finite spectral conclusion.

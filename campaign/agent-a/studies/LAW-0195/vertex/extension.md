@@ -1,0 +1,3 @@
+# Post-design identifiability and higher-current test
+
+The four-copy construction leaves open a tag objection. Add an exact swap control replacing B with −B at fixed A. It is a relabeling in the absence of flavor probes. Check the primary non-permutation pair with a tag-independent calibration. Prepare uniformly random flavor, repeat a transition exposure after ideal reset keeping that same flavor, and compare the average squared Born rate to the square of the average rate at the withheld momentum. This tests fourth moments. Also test whether varying an external current coefficient can preserve the complete compact gauge marginal under an additional premise.
