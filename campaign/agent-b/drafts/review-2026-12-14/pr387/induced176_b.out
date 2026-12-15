@@ -1,0 +1,23 @@
+Part A
+ E1(1/(2pi)) = 1.4137012
+ pair density m/A for W_vector=-4 (C=-1/2): 0.707363
+   D0 at that density = m/A e^{-1/(2pi)} = 0.603285 (continuum D0 = 1)
+ LAW-0176 primary state: C = -.001222 -> m/A = 0.0017288 ; ratio needed/observed = 409.17
+   LAW-0175 crossing-link density sqrt(3)/10     m/A= 0.17321  W_vector=0.53084
+   twice that                                    m/A= 0.34641  W_vector=-0.93832
+   needed                                        m/A= 0.70736  W_vector=-4.0
+
+Part B  (MZ = 91.1876 GeV, reduced Planck M = 2.435e18 GeV, alpha^-1(MZ)=127.95, sin^2=0.2312)
+ measured alpha_Y^-1(MZ) = 98.368
+ SM W=1: Lambda = 2.114e+19 GeV, ln(Lambda/MZ) = 39.985
+    SM b_Y=41/6                induced alpha_Y^-1 = 43.486
+    LAW-0176 rival b_Y=137/6   induced alpha_Y^-1 = 145.31
+    b_Y needed for measured value: 15.457  (K2 = 54(b_Y - 1/6) = 825.7 in 6Y units; SM K2 = 360)
+ W=24pi: Lambda = 2.435e+18 GeV, ln(Lambda/MZ) = 37.824
+    SM b_Y=41/6                induced alpha_Y^-1 = 41.135
+    LAW-0176 rival b_Y=137/6   induced alpha_Y^-1 = 137.45
+    b_Y needed for measured value: 16.341  (K2 = 54(b_Y - 1/6) = 873.4 in 6Y units; SM K2 = 360)
+
+ Non-Abelian: a fully induced coupling needs net screening, b0 < 0 in the AF convention.
+ SU(3) with 2g flavours: b0 = 11 - 4g/3 < 0 needs g >= 9 (17+ flavours); SU(2): (43-8g)/6 < 0 needs g >= 6.
+ So color (and weak) self-interaction cannot be fully induced with the observed spectrum: it must come from the order itself.
