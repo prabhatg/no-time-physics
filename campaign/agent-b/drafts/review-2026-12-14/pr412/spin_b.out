@@ -1,0 +1,13 @@
+identity D C D^H = I - L L^H and (C >= 0 <=> ||L|| <= 1): 20/20
+N=512 (6 histories): past-size band: rows tested, rows >1 with free h, rows >1 at density step
+   past 10-20: 370, 184, 314
+   past 20-40: 373, 6, 17
+   past 40-80: 349, 0, 0
+   past 80-160: 191, 0, 0
+   past 160-up: 58, 0, 0
+N=2048 (2 histories): past-size band: rows tested, rows >1 with free h, rows >1 at density step
+   past 10-20: 384, 188, 373
+   past 20-40: 474, 14, 107
+   past 40-80: 534, 0, 0
+   past 80-160: 530, 0, 0
+   past 160-up: 837, 0, 0

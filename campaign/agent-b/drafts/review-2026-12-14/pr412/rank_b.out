@@ -1,0 +1,5 @@
+block algebra: 200 random cases, inertia (r,r) in all; smallest |eigenvalue| 1.68e-08
+control with nonzero contact: rank 1 < 2
+d=4 N=128 budget=38 own lower bounds 2r: [42, 44, 46, 52, 52, 56] all exceed budget: True
+d=4 N=256 budget=64 own lower bounds 2r: [74, 78, 84, 84, 92, 94] all exceed budget: True
+d=4 N=512 budget=106 own lower bounds 2r: [140, 152, 154, 154, 168, 168] all exceed budget: True

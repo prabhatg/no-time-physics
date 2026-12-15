@@ -1,0 +1,76 @@
+== LAW-0187 replay (stack tip #411, this machine) ==
+prior/cell.py: OK
+../LAW-0187-records.zip: OK
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Verified neutral matrix, shells and photons
+Verified mobile
+design.md: OK
+latent.py: OK
+cone.cpp: OK
+addition.md: OK
+further.md: OK
+isolate.py: OK
+0.bin: FAILED
+1.bin: FAILED
+sha256sum: WARNING: 2 computed checksums did NOT match
+Verified LAW-0187 SU(3) control
+Verified color
+protocol.md: OK
+Gravity replay passed
+Verified gravity
+design.md: OK
+extension.md: OK
+Retarded checks reproduced
+Verified control
+protocol.md: OK
+raw-primary-below-by-.01 12
+within-.01 raw 4 of 24
+within-.01 equal 8 of 24
+threshold matches 24 max absolute speed error 1.51e-08
+C++ free absolute agreement <1e-7
+Verified pairs
+protocol.md: OK
+extension.md: OK
+Verified dipole, energy-shell, twist and erasure audit
+Verified records
+Verified vacuum
+Verified prior
+real	0m54.485s
+user	1m18.776s
+sys	0m5.543s
+exit 1
+
+== LAW-0187 meters steps rerun after regenerating cells ==
+reader.log: last-digit differences only (e.g. -6.862266e-10 vs -6.862263e-10); separated, controls, test, isolate logs identical; pairs and isolate hashes identical
+
+== LAW-0188 replay (stack tip #412) ==
+../common.py: OK
+samples.dat verified 685 lines
+scores.log verified 68 lines
+audit.log verified 15 lines
+Verified gravity
+Verified conditional SU(2) color transport
+Verified color
+Verified scalar
+Verified charged
+Verified mass
+Verified proofs
+Verified rank
+Verified thin
+design.md: OK
+screen.md: OK
+Retarded contour replay passed
+Verified photon
+protocol.md: OK
+extension.md: OK
+Verified local interferometer and retained controls
+Verified records
+design.md: OK
+follow.md: OK
+Verified clocks and rulers
+Verified meters
+Verified LAW-0188
+real	1m12.317s
+user	3m24.927s
+sys	0m12.033s
+exit 0
