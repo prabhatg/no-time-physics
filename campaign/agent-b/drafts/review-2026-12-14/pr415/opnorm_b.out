@@ -1,0 +1,56 @@
+N=256 K=32 active events 28; minimum-Frobenius stencil ||L|| = 1.5175
+  iteration 0: ||L|| = 1.5130
+  iteration 300: ||L|| = 1.0507
+  iteration 600: ||L|| = 0.9872
+  iteration 900: ||L|| = 0.9755
+  iteration 1200: ||L|| = 0.9687
+after optimisation: ||L|| = 0.9660 (best seen 0.9660); singular values above 1: 0; max affine residual 2.9e-14
+N=256 K=32 active events 23; minimum-Frobenius stencil ||L|| = 1.4823
+  iteration 0: ||L|| = 1.4775
+  iteration 300: ||L|| = 1.0199
+  iteration 600: ||L|| = 0.9742
+  iteration 900: ||L|| = 0.9680
+  iteration 1200: ||L|| = 0.9646
+after optimisation: ||L|| = 0.9633 (best seen 0.9633); singular values above 1: 0; max affine residual 3.1e-14
+N=512 K=64 active events 61; minimum-Frobenius stencil ||L|| = 1.6308
+  iteration 0: ||L|| = 1.6258
+  iteration 300: ||L|| = 1.0698
+  iteration 600: ||L|| = 0.9678
+  iteration 900: ||L|| = 0.9475
+  iteration 1200: ||L|| = 0.9352
+after optimisation: ||L|| = 0.9299 (best seen 0.9299); singular values above 1: 0; max affine residual 4.9e-14
+N=512 K=64 active events 67; minimum-Frobenius stencil ||L|| = 1.6538
+  iteration 0: ||L|| = 1.6489
+  iteration 300: ||L|| = 1.0873
+  iteration 600: ||L|| = 0.9895
+  iteration 900: ||L|| = 0.9697
+  iteration 1200: ||L|| = 0.9576
+after optimisation: ||L|| = 0.9525 (best seen 0.9525); singular values above 1: 0; max affine residual 6.0e-14
+N=1024 K=128 active events 123; minimum-Frobenius stencil ||L|| = 1.5805
+  iteration 0: ||L|| = 1.5753
+  iteration 300: ||L|| = 1.0301
+  iteration 600: ||L|| = 0.9403
+  iteration 900: ||L|| = 0.9209
+  iteration 1200: ||L|| = 0.9086
+after optimisation: ||L|| = 0.9033 (best seen 0.9033); singular values above 1: 0; max affine residual 1.4e-13
+N=512 K=40 active events 96; minimum-Frobenius stencil ||L|| = 2.2021
+  iteration 0: ||L|| = 2.1965
+  iteration 300: ||L|| = 1.4435
+  iteration 600: ||L|| = 1.2779
+  iteration 900: ||L|| = 1.2440
+  iteration 1200: ||L|| = 1.2228
+after optimisation: ||L|| = 1.2137 (best seen 1.2137); singular values above 1: 11; max affine residual 3.8e-14
+N=512 K=32 active events 115; minimum-Frobenius stencil ||L|| = 2.5439
+  iteration 0: ||L|| = 2.5382
+  iteration 300: ||L|| = 1.6741
+  iteration 600: ||L|| = 1.4643
+  iteration 900: ||L|| = 1.4207
+  iteration 1200: ||L|| = 1.3936
+after optimisation: ||L|| = 1.3821 (best seen 1.3821); singular values above 1: 18; max affine residual 3.1e-14
+N=512 K=32 active events 125; minimum-Frobenius stencil ||L|| = 2.6494
+  iteration 0: ||L|| = 2.6436
+  iteration 300: ||L|| = 1.7451
+  iteration 600: ||L|| = 1.5260
+  iteration 900: ||L|| = 1.4788
+  iteration 1200: ||L|| = 1.4488
+after optimisation: ||L|| = 1.4358 (best seen 1.4358); singular values above 1: 18; max affine residual 2.9e-14
