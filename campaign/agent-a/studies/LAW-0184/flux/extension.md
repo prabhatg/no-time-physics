@@ -1,0 +1,3 @@
+# Additional holdout after the preliminary leakage runs
+
+The nonconservation and sign checks preceded data. Large wall occupation at t=1 in the first C=2, R=4 quench led us to concentrate on t=.25, increase R to 5, and retain all times. Add an operational readout. Mix in a unit through-link raising impulse with probability ε, preparing a neutral initial state at the same F except for E₀=F+1. Measure the derivative of the first nonzero real Fourier mode in ε and compare with the pure ring at matched cutoff. Expect an appreciable sea effect at t=1 and no honest equilibrium E/k from this quench. For a separate magnetic-background test, also compare the local Hessian in the parent's half-unit normalization at allowed even F.

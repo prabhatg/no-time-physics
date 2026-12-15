@@ -1,0 +1,15 @@
+one flip 0 monomials 550 S4 orbits 38 rank 36 null 2
+one flip 1 monomials 550 S4 orbits 38 rank 37 null 1
+t direction b, v² if real for TT, signed lapse and scalar curvature at +1 density contrast, B=q²=1
+body 0 1 -0.5 1
+chain 0 1 -0.5 1
+body -0.75 0.25 -0.125 1.75
+chain -0.75 no_real_branch -0.40625 1.1875
+body -0.8888888888888888 0.11111111 -0.0555555556 1.88888889
+chain -0.8888888888888888 no_real_branch -0.388888889 1.22222222
+body 1.0 2.0 -1 0
+chain 1.0 no_real_branch -0.625 0.75
+lapse and curvature at B=q²=1 for signed density, chain b=0 and body b=-3/4
+-0.01 0.005 -0.01 0.00125 -0.0175
+0 -0.0 0 -0.0 0.0
+0.01 -0.005 0.01 -0.00125 0.0175

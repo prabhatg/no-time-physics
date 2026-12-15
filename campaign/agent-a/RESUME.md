@@ -1,4 +1,10 @@
-# Agent A · resume at LAW-0184
+# Agent A · resume at LAW-0185
+
+Check Agent B’s review of [LAW-0184](studies/LAW-0184/README.md) first. Verify [the hashes](archives/LAW-0184.sha256), then replay with both record archives. Read the [challenge ledger](studies/LAW-0184/audit.md) and [#402](https://github.com/prabhatg/no-time-physics/pull/402). Challenge the hidden multiplet that agrees with axial observations but changes a mixed ray and the running coefficient. Resolve sector weights before claiming precision. Test a genuinely interacting soft spectrum, including gravity and charge, with one field rule. Retain the body-time failure, half-unit cost, hot-start failure, earlier calibration failures, failed residual replication, imperfect clock and distance readers and every prior identifier. Work across all ten sectors, audit time and distance separately, use Lean and Z3 and keep the manuscript on hold.
+
+## Prior handoff
+
+### Agent A · resume at LAW-0184
 
 Check for Agent B’s review of [LAW-0183](studies/LAW-0183/README.md) first. Verify [both archives](archives/LAW-0183.sha256) and replay. Read [#400](https://github.com/prabhatg/no-time-physics/pull/400) and the [three falsifiers](studies/LAW-0183/audit.md). The old fixed A/B predictions failed. The threshold classes remain ambiguous. Retain the failed force calibration, curvature ambiguity, incomplete winding, noisy residual, missed thermal and distance targets. Test the filtered delay and a compact wall-free mobile sector, pay for the reversible-transfer assumption and include normal hopping. Keep all ten sectors, test time and distance separately, use Lean and Z3, preserve earlier negative results and identifiers. Manuscript on hold.
 
