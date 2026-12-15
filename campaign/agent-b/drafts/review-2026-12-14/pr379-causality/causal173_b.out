@@ -1,0 +1,11 @@
+A  shared base, t1 then t2: P(t1->t2) = 0.282044, P(t2->t1) = 0.000000
+A  shared base, t2 then t1: P(t1->t2) = 0.000000, P(t2->t1) = 0.282044
+A  sin^4(c/2) = 0.282044;  ||[G1,G2]|| = 0.919855
+A  Bob's click rate: Alice sends 1 -> 0.282044, Alice sends 0 -> 0.  One-shot signal between incomparable events.
+A  ports: ||[G1,G2]|| = 0.0e+00, P(t1->t2) = 0.0e+00
+B  n=2: 2 naturally labelled orders | update-order dependent: shared 0, ports 0 | reach an incomparable event: shared 0 (max P 0.0000), ports 0 (max P 0.0e+00) | later-to-earlier register: shared 1, ports 0
+B  n=3: 7 naturally labelled orders | update-order dependent: shared 1, ports 0 | reach an incomparable event: shared 2 (max P 0.2820), ports 0 (max P 0.0e+00) | later-to-earlier register: shared 6, ports 0
+B  n=4: 40 naturally labelled orders | update-order dependent: shared 16, ports 0 | reach an incomparable event: shared 25 (max P 0.5290), ports 0 (max P 0.0e+00) | later-to-earlier register: shared 39, ports 0
+B  n=5: 357 naturally labelled orders | update-order dependent: shared 237, ports 0 | reach an incomparable event: shared 305 (max P 0.5582), ports 0 (max P 0.0e+00) | later-to-earlier register: shared 356, ports 0
+D  D=6: N=163, spacelike pairs 11727 | max |K| 0.0e+00, max |Delta| 0.0e+00, max |W| 1.067, median |W| 0.028 (median |W| on causal pairs 0.500)
+D  D=8: N=548, spacelike pairs 133662 | max |K| 0.0e+00, max |Delta| 0.0e+00, max |W| 2.006, median |W| 0.026 (median |W| on causal pairs 0.293)
