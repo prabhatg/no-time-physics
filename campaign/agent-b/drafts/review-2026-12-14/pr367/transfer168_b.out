@@ -1,0 +1,43 @@
+== 1. Null junction at a luminal wall ==
+solutions: [{r: 3*Delta + rho, u: 3*Delta/(3*Delta + 2*rho)}]
+r = rho+3Delta, u = 3d/(2+3d), E/rho = 1+3d+3d^2, entropy flux ratio^4 = 1+3d: OK
+  medium N=4096: d=1.70876, u=0.719349
+  N=2,026,546: d=0.345371, u=0.341263
+  smallest b, N=4096: d=0.00170876, u=0.002557
+
+== 2. Drag pressure from reflection ==
+P = 2 R rho v (3+v^2) / (3 (1-v^2)): OK
+  d=1.70876: terminal gamma ~ 8.0049e+08 (A's wall.log: 8.00e8 and 2.53e7)
+  d=0.00170876: terminal gamma ~ 2.5314e+07 (A's wall.log: 8.00e8 and 2.53e7)
+
+== 3. Receiving-sector precursor and thermalization (B estimate) ==
+  d=1.70876: gamma=8.005e+08, reflected quantum gain 2.563e+18, hard energy ~ 7.144e+14 eV, energy share R*4gamma^2=2.563, lambda_chi for one 2->2 hit per Hubble time ~ 6.6e-04
+  d=0.00170876: gamma=2.531e+07, reflected quantum gain 2.563e+15, hard energy ~ 7.144e+11 eV, energy share R*4gamma^2=0.003, lambda_chi for one 2->2 hit per Hubble time ~ 2.1e-05
+  Reflected quanta outrun a subluminal wall, so the heat first appears as a forward beam ahead of it.
+  A's junction is the downstream state of wall+beam only after the beam relaxes in a thin sheath.
+
+== 4. Vacuum-plus-radiation equation of state and pressure jump ==
+3J(1+w) = 4R >= 0: OK, so no crossing of -1 for any positive receiver density
+pressure jump at zero density jump = 4Delta/3: OK
+
+== 5. Collapse-model heating numbers ==
+  xi at 95% XENONnT bound = 1.24530e-34 s^-1 (A: 1.2453e-34)
+  historical/95% = 3452.9734 (A: 3452.97)
+  heating at cap = 1.1192e-17 W/kg (A: 1.119e-17)
+  kick energy eps = 3.13512e-09 eV (A: 3.1351e-9)
+  H*I3 = 7.378648e+13; Delta D_Q (historical) = -0.7211 (A: -0.721); cap: -2.0883e-04 (A: -0.0002088)
+  thinning per reduced-Planck four-volume (H/M)^4 = 1.25071e-241 (A: 1.25071e-241)
+
+== 6. Same order, different distance: how many counts tell them apart ==
+  duration difference int(a1-a0) = -2.60e-14
+  H D_M at x=1: 1.0000 vs 1.2000
+  four-volume of the past cone to z=1: 0.110921 vs 0.111993 (relative 9.657e-03)
+  Poisson counts needed for a 3 sigma split: N > 9/delta^2 = 9.650e+04
+  With one element per Planck four-volume the cone holds ~1e240 elements, so number decides at once.
+  The ambiguity is order without number, the causal-set 'order + number = geometry' statement.
+
+== 7. Chain clock in sprinkled 4D diamonds (B's own sprinkler) ==
+  N~512: both probes within 25% on 12/24; mean est/true 0.906, min 0.571, max 1.270
+  N~2048: both probes within 25% on 22/24; mean est/true 0.921, min 0.659, max 1.224
+  N~8192: both probes within 25% on 22/24; mean est/true 0.926, min 0.680, max 1.143
+  The ratio of chains converges only as the sub-interval count grows; small probes read short.
