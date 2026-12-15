@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 460" font-family="sans-serif" fill="#182d40"><rect width="940" height="460" fill="#f6f8fa"/>
+<text x="30" y="42" font-size="26" font-weight="bold" text-anchor="start">How many modes does causal propagation require?</text>
+<text x="30" y="72" font-size="15" font-weight="normal" text-anchor="start">3+1 dimensions  ·  twelve histories at each size  ·  one charged sector</text>
+<rect x="32" y="96" width="20" height="13" fill="#ba5229"/>
+<text x="62" y="109" font-size="15" font-weight="normal" text-anchor="start">Spectral budget</text>
+<rect x="277" y="96" width="20" height="13" fill="#006e71"/>
+<text x="307" y="109" font-size="15" font-weight="normal" text-anchor="start">Required by a causal submatrix (median and range)</text>
+<path d="M140.0 137V377" stroke="#cbd2dc"/>
+<text x="140.0" y="402" font-size="14" font-weight="normal" text-anchor="middle">0</text>
+<path d="M245.0 137V377" stroke="#cbd2dc"/>
+<text x="245.0" y="402" font-size="14" font-weight="normal" text-anchor="middle">50</text>
+<path d="M350.0 137V377" stroke="#cbd2dc"/>
+<text x="350.0" y="402" font-size="14" font-weight="normal" text-anchor="middle">100</text>
+<path d="M455.0 137V377" stroke="#cbd2dc"/>
+<text x="455.0" y="402" font-size="14" font-weight="normal" text-anchor="middle">150</text>
+<path d="M560.0 137V377" stroke="#cbd2dc"/>
+<text x="560.0" y="402" font-size="14" font-weight="normal" text-anchor="middle">200</text>
+<path d="M665.0 137V377" stroke="#cbd2dc"/>
+<text x="665.0" y="402" font-size="14" font-weight="normal" text-anchor="middle">250</text>
+<path d="M770.0 137V377" stroke="#cbd2dc"/>
+<text x="770.0" y="402" font-size="14" font-weight="normal" text-anchor="middle">300</text>
+<path d="M875.0 137V377" stroke="#cbd2dc"/>
+<text x="875.0" y="402" font-size="14" font-weight="normal" text-anchor="middle">350</text>
+<text x="30" y="180" font-size="17" font-weight="bold" text-anchor="start">N = 128</text>
+<rect x="140" y="152" width="79.8" height="20" fill="#ba5229"/>
+<text x="234.8" y="168" font-size="16" font-weight="bold" text-anchor="start">38</text>
+<rect x="140" y="178" width="170.1" height="20" fill="#006e71"/>
+<path d="M282.8 182v12m0 -6h37.800000000000004m0 -6v12" stroke="#152a3e" stroke-width="2"/>
+<text x="335.6" y="194" font-size="16" font-weight="bold" text-anchor="start">81</text>
+<text x="30" y="262" font-size="17" font-weight="bold" text-anchor="start">N = 256</text>
+<rect x="140" y="234" width="134.4" height="20" fill="#ba5229"/>
+<text x="289.4" y="250" font-size="16" font-weight="bold" text-anchor="start">64</text>
+<rect x="140" y="260" width="331.8" height="20" fill="#006e71"/>
+<path d="M429.8 264v12m0 -6h63.0m0 -6v12" stroke="#152a3e" stroke-width="2"/>
+<text x="507.8" y="276" font-size="16" font-weight="bold" text-anchor="start">158</text>
+<text x="30" y="344" font-size="17" font-weight="bold" text-anchor="start">N = 512</text>
+<rect x="140" y="316" width="222.60000000000002" height="20" fill="#ba5229"/>
+<text x="377.6" y="332" font-size="16" font-weight="bold" text-anchor="start">106</text>
+<rect x="140" y="342" width="615.3000000000001" height="20" fill="#006e71"/>
+<path d="M728.0 346v12m0 -6h54.6m0 -6v12" stroke="#152a3e" stroke-width="2"/>
+<text x="797.6" y="358" font-size="16" font-weight="bold" text-anchor="start">293</text>
+<text x="30" y="442" font-size="15" font-weight="normal" text-anchor="start">Each witness gives a lower bound. It uses only spacelike zeros, zero contact and nonzero causal links.</text>
+</svg>

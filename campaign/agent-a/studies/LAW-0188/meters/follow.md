@@ -1,0 +1,1 @@
+After the first shared scores, calculate exact finite-n population RMS of the count clock, plus a lower bound from mandatory whole-tip fallback in the enclosing experiment. Compare existing moving and edge scores with exact probabilities. This follow-up uses only geometry and the previous lens formula, with a separate direct integration check.

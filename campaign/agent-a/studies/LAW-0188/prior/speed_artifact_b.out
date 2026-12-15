@@ -1,0 +1,34 @@
+c^2 at smallest momentum along axis (1,0,0) and diagonal (1,1,1)/|.|, m in lattice units
+   L            scalar            photon            Wilson             naive   max spread
+   8  0.90518/ 0.83494  0.90660/ 0.83612  0.71879/ 0.60646  0.69906/ 0.57269   0.33390
+  12  0.95474/ 0.91671  0.95629/ 0.91811  0.84972/ 0.75858  0.83961/ 0.74237   0.21392
+  16  0.97334/ 0.95027  0.97494/ 0.95177  0.90749/ 0.84172  0.90097/ 0.83144   0.14350
+  24  0.98707/ 0.97622  0.98871/ 0.97781  0.95379/ 0.91824  0.95015/ 0.91253   0.07617
+  32  0.99197/ 0.98574  0.99362/ 0.98736  0.97112/ 0.94962  0.96860/ 0.94579   0.04783
+  48  0.99550/ 0.99269  0.99715/ 0.99433  0.98390/ 0.97381  0.98222/ 0.97149   0.02566
+  64  0.99674/ 0.99515  0.99840/ 0.99680  0.98845/ 0.98267  0.98707/ 0.98091   0.01748
+ 128  0.99794/ 0.99754  0.99960/ 0.99920  0.99288/ 0.99140  0.99180/ 0.99023   0.00937
+
+Scaling: spread*L^2 should approach a constant if the split is O((a p)^2)
+L=  16 spread=1.435e-01  spread*L^2=36.736
+L=  32 spread=4.783e-02  spread*L^2=48.978
+L=  64 spread=1.748e-02  spread*L^2=71.605
+L= 128 spread=9.369e-03  spread*L^2=153.497
+L= 256 spread=7.305e-03  spread*L^2=478.736
+smallest box with all species and both directions inside 1%: L = 116
+
+Mass floor: c^2 as p -> 0 (tiny momentum 1e-4 along axis) for each massive species
+     a*m     scalar     Wilson      naive
+   0.400   0.974158   0.941321   0.905347
+   0.200   0.993386   0.980669   0.974158
+   0.100   0.998337   0.994362   0.993386
+   0.050   0.999584   0.998470   0.998337
+   0.025   0.999896   0.999601   0.999584
+scalar floor matches m/sinh(m): ['0.974158', '0.993386', '0.998337', '0.999584', '0.999896']
+
+Continuum-style approach: hold physical p/m = 2 and shrink a (m = 2 pi/(2L)), L = box in sites
+L=  16 a*m=0.1963 spread=1.565e-01 spread*L^2=40.07
+L=  32 a*m=0.0982 spread=4.761e-02 spread*L^2=48.76
+L=  64 a*m=0.0491 spread=1.260e-02 spread*L^2=51.61
+L= 128 a*m=0.0245 spread=3.197e-03 spread*L^2=52.38
+L= 256 a*m=0.0123 spread=8.022e-04 spread*L^2=52.57

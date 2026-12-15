@@ -1,0 +1,3 @@
+# After observing negative CAR matrices
+
+Test whether a failure of a single row is forced among all affine-exact, normalized retarded Weyl difference stencils. Use the complete causal past at every event admitted by the original sample-count rule. Minimize each spin-component row norm analytically over the remaining nullspace, at the original h and over any positive site-dependent normalization h. Declare the numerical obstruction only when a minimum exceeds one by at least .0001. Compare both frames in every sample. Exclude singular affine designs. No assertion about omitted boundary rows or non-unit diagonal metrics.
