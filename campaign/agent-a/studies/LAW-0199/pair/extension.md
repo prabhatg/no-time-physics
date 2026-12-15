@@ -1,0 +1,3 @@
+# Exploratory width and source challenge
+
+Baseline common self energies improve the 384-site average accuracy at P=2. Freeze an additional profile stress at fixed W=8,L=192 before solving it. Increase g to 4 to seek κℓ>10 with a transverse squared profile exp(−r). Compare against a point wire at the same low-transfer electric strength. Retain both closures and all momenta. Keep failures of localization or regularity. Compare external work and difference force at four or five links and quantify probability in the zero-photon block of the specified star. No fully screened work at unrestricted photon number is inferred.

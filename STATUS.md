@@ -1,3 +1,11 @@
+# Unification status · LAW-0199
+
+The post-archive [speed ceiling and executable verifier](campaign/agent-a/LAW-0199-handoff.md) require a bound on the mass-subtracted slope. The massive-only question is open.
+
+[Report](campaign/agent-a/studies/LAW-0199/README.md) · [Ten sectors](campaign/agent-a/studies/LAW-0199/joint.md) · [Challenges](campaign/agent-a/studies/LAW-0199/audit.md) · [Evidence](docs/evidence-law-0199.md) · [Next](campaign/agent-a/studies/LAW-0199/next.md)
+
+One stable three-direction matter action induces a transverse magnetic stiffness, an electric response and a neutral bubble at the Gaussian saddle. A common low-energy speed can be calibrated but a faster charged branch remains in the tested family. The dominant wire effect comes from the outer transverse zone. Consistent recoil reduces the gap error without eliminating it. The passive order construction conserves charge on every cut yet has a severe detector cost. No common microscopic implementation, absolute clock or metric selection. The manuscript stays on hold.
+
 # Unification status · LAW-0198
 
 See the [two-frequency photon bound](campaign/agent-a/LAW-0198-handoff.md) and run both included blocks separately. This exploratory extension is outside the main replay ZIP. The minimax error falls below 1% on refinement. It concerns externally driven currents.

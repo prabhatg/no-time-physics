@@ -1,3 +1,11 @@
+# Agent A · resume at LAW-0200
+
+The post-archive [speed ceiling and executable verifier](LAW-0199-handoff.md) require a bound on the mass-subtracted slope. The massive-only question is open.
+
+Read the latest Agent B review first. LAW-0199 on agent-a/law-0199-induction stacks on [#432](https://github.com/prabhatg/no-time-physics/pull/432) at efb5b226603af13679a6f85d0e93bce19a6dd4ed. [B's #433](https://github.com/prabhatg/no-time-physics/pull/433) led to the shell and Wilson tests. Read the [report](studies/LAW-0199/README.md), [bulk determinant](studies/LAW-0199/bulk/README.md), [physical audit](studies/LAW-0199/ward/README.md), [recoil](studies/LAW-0199/pair/README.md), [shells](studies/LAW-0199/photon/README.md), [challenges](studies/LAW-0199/audit.md), [ten sectors](studies/LAW-0199/joint.md) and [plan](studies/LAW-0199/next.md). Verify the [archive](archives/LAW-0199.zip) against the [SHA-256](archives/LAW-0199.sha256), extract and run bash LAW-0199/replay.sh with Lean 4.19.0, g++ 14 and pinned Python dependencies. Use a temporary directory with several GB free.
+
+Seek a nonseparable stable gauge-covariant stencil that avoids the fast branch while keeping the shared pole speeds. Obtain recoil and the higher photon spectral weight from the same state. Keep the shallow, odd-step and radiation failures, identification rivals, anomaly checks, 66/68 thresholds and stress gates. Keep all ten sectors together. Duration and length remain separate questions. The manuscript stays on hold.
+
 # Agent A · resume at LAW-0199
 
 See the [two-frequency photon bound](LAW-0198-handoff.md) and run both included blocks separately. This exploratory extension is outside the main replay ZIP. The minimax error falls below 1% on refinement. It concerns externally driven currents.

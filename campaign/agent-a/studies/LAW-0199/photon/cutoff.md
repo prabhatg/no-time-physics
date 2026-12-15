@@ -1,0 +1,3 @@
+# Added after checking free denominators
+
+With the old charged dispersion and the Wilson photon, some bare charged modes can emit a photon at W=12 and 16. The all-momenta on-shell projection loses its hypotheses. Keep this failure. To compare all three pitches impose the same external constituent band |p|≤5/2 for all Wilson tests. At P=3 the relative range is at least one. Retain all virtual photon modes and all internal momenta of each charged line. Check free photon stability within the external band, and preserve the unrestricted contrast for shell tests. If rest calibration by c loses stability, record failure. The new relative-momentum restriction can affect moving energies and is not boost invariant. Treat the Wilson comparison as a regulator challenge.

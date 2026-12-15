@@ -1,0 +1,3 @@
+# Adaptive test
+
+After the fixed-support design, split the source over support events of a deterministic classical adaptive query algorithm on spatial links. Project each piece onto the correct gauge character by Haar averaging. Test if its norm cost can still be summed by domination by the projection of the absolute value. The Gaussian tail conditional on all links has the same constants for any selected support. Require a worst-case lower cost Ω(R²) for a fixed positive two-step reading even for adaptive protocols, and an expected lower cost at nonvanishing norm for bounded amplitudes. Verify the partition argument on a finite phase toy, include signed output and selection on non-gauge-invariant data. Quantum queries in superposition are outside this budget.

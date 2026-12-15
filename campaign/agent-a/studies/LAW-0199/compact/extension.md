@@ -1,0 +1,3 @@
+# Width-scaling control
+
+Before evaluating the compact rival, try to sharpen the exponent from the full cubic Pólya control. Use variable transverse width, doubling through dyadic blocks at integer rate one, length at scale j of order 4^j/(j+1)^2 plus a width ramp. On a pinned box of fine depth L=2R require O(L² log² L) read links and static two-step reading ≥1/2, unit source norm, no postselection, at the same plaquette means. Use random independent ±θ per unpinned link followed by Haar site rotations. This rival tests scaling of the source cost. It has neither the disk measure nor the measured force. Seek a branch counterexample preserving compact records and an exponential-depth penalty for the principal phase rule in the disk if justified.
