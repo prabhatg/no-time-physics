@@ -1,0 +1,3 @@
+# Extension after the wire test
+
+Test the same rest-cost objection on a charged excitation in the inducing three-dimensional band, with the positive curvature coupling included. Keep the same positive spectral and leading self-energy assumptions, no neutral loop. Require the Gauss-subtracted current spectral matrix to dominate .99 times the target contact in the positive semidefinite order, or at least on each axial diagonal. Apply a weighted Cauchy bound to both scattering and stimulated terms at rest. Check the mass floor at Euclidean frequencies 44,29,25 for W=8,12,16, then the mass-subtracted charged corner at 1024. Keep failures. These are cutoff tests chosen using the wire results.

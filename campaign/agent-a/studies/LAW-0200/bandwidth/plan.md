@@ -1,0 +1,3 @@
+# Regulator test after the high-frequency obstruction
+
+Keep all induced poles and Gauss. Replace just the regular constant B⁻¹ by any positive oscillator measure with the same static value and at least .99 of each diagonal at Euclidean ν. Test ν=2 (rest pair scale) and ν=4. Bound its minimum contribution to the bare mass cost using Jensen and a supporting line. W=L=8,12,16,24,32,48,64 at first-mode g/8 with g=1,2. Test if the previous instability enters the physical band as W increases. The soft calibration remains β=.00235164. No running counterterms. Compare to a single cap. A zero pass on the lower bound is inconclusive.

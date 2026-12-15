@@ -1,0 +1,3 @@
+# Stronger Einstein tensor consistency test
+
+After the shear scores, allow arbitrary derivative-free counterterms clearing the homogeneous tadpoles and shear mass. Can one Newton coefficient still describe the remaining static gradients? Use the original endpoint mean of the whole link coefficient N J/gᵢᵢ, trace strain σ, lapse N=1+n, traceless strain h. Compare the nσ mixed spatial gradient to the hh gradient. A scalar curvature term alone requires opposite signs and equal magnitudes for these normalizations. I predict the same positive sign from the matter determinant. Check all original W=8,16,32,64 cubes. This tests the prescribed frame completion only. External derivative couplings remain rivals.

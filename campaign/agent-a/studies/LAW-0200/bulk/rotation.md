@@ -1,0 +1,3 @@
+# Off-shell invariant test
+
+After the density test, hold out a transverse and a mixed density record at equal invariant. Compare Q²=4 using (P,ν²)=(0,4),(1,3),(2,0), and Q²=1 using (0,1),(1,0),(2,−3). The last reading is real frequency below threshold. Use physical P for A₀. The transverse polarization is uniform along its own links. Test (i) full kernel divided by Q² and (ii) change relative to K against K−Δ and Δ respectively, within 1%. Also remove the measured soft anisotropy, keeping both readings. Predict all full response tests pass at W=64 and at least one subtracted test misses. Use no new fits.

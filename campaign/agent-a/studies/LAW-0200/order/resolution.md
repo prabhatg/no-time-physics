@@ -1,0 +1,3 @@
+# Additional stress tests after pair counts
+
+The ordered-pair population clock retained three positive joint passes and lost one reversed. It assumes perfectly readable support. At each history select the smallest amplitude upper bound from the positive absolute path sum with tap q modulus one. Report a sufficient budget for 95% cover detection and a necessary budget for 95% identification by one direct click at that hard pair. Keep population and finite resources separate. Try to distinguish the equal-rate conjugate rival using an extra charge-conserving reference path with the same geometric phase and a calibrated relative phase. If successful, record cost and a rival that defeats the discriminator.

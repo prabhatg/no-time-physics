@@ -1,0 +1,6 @@
+'Local.split' depends on axioms: [propext, Quot.sound]
+'Local.tap' depends on axioms: [propext, Quot.sound]
+'Local.circuit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Local.support' depends on axioms: [propext]
+'Local.banks' does not depend on any axioms
+'Local.anyCut' depends on axioms: [propext, Quot.sound]

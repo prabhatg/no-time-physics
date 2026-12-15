@@ -1,0 +1,3 @@
+## Extension before evaluating local dependence
+
+Permit product amplitudes multiplying a unit charged phase, with each nonnegative factor supported on a patch of diameter at most b fine units. Arbitrary zeros are allowed. Require an underlying local unit phase defined also at zeros. Try projecting onto the positive half of a rotated real part, block by block, to bound absolute mean divided by quadratic mean. Challenge with a nonunit parity mixture violating independence of Fourier labels, and with a global charged phase selecting one uniformly random cut label. Test the cut-flux obstruction at the 1/(4q) local-lemma threshold, q=6(4b+1)², and all angular patch positions.

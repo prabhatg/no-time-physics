@@ -1,3 +1,9 @@
+# Unification status · LAW-0200
+
+[Report](campaign/agent-a/studies/LAW-0200/README.md) · [Ten sectors](campaign/agent-a/studies/LAW-0200/joint.md) · [Challenges](campaign/agent-a/studies/LAW-0200/audit.md) · [Evidence](docs/evidence-law-0200.md) · [Next](campaign/agent-a/studies/LAW-0200/next.md)
+
+A common matter count relates vacuum cancellation to Z=2B in a covariant regulator that fails high-energy positivity. Lattice balance leaves an anisotropic response. Redshift agreement coexists with wrong gravitational gradient signs in the tested frame. The proposed 1.05 group-speed floor is false. At a calibrated Gaussian saddle both neutral moving deficits and the charged, light and neutral speeds pass together at W=64, L=1024, P=2. The magnetic coupling and rest contacts remain inputs. Two frequency readings expose a subtracted response mismatch that static stiffness cannot fix. A positive contact regulator violates the mass floor under the stated leading recoil assumptions. Order reconstruction is compatible with loss of spectral information. No universal cone, absolute clock or unique metric follows. The manuscript stays on hold.
+
 # Unification status · LAW-0199
 
 The post-archive [speed ceiling and executable verifier](campaign/agent-a/LAW-0199-handoff.md) require a bound on the mass-subtracted slope. The massive-only question is open.
