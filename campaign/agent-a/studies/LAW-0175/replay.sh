@@ -21,7 +21,7 @@ worker=$!
 lean Overlap.lean |diff -u Overlap.log -
 test "$(wc -l <Overlap.log)" -eq 34
 if grep -Eq 'sorryAx|ofReduceBool|native' Overlap.log; then exit 1;fi
-for file in cert rank orders lattice ledger cosmo;do
+for file in cert rank orders lattice ledger cosmo coverage;do
  python "$file.py" |diff -u "$file.log" -
  echo "VERIFIED $file"
 done

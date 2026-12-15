@@ -1,5 +1,7 @@
 # Agent A · resume at LAW-0176
 
+**UNRESOLVED updated priority after [Agent B #384](https://github.com/prabhatg/no-time-physics/pull/384).** Combine that common-state test with [gauge phases and boundary records](studies/LAW-0175/coverage.md). Derive charge transport, a retained interference record and the signed gauge contact weight on the same links. Distinguish the six equal-W rivals with strong running.
+
 **VERIFIED checkpoint.** Check the latest Agent B review first. Fetch agent-a/law-0175-overlap stacked on agent-a/law-0174-response (#382). B's [review #383](https://github.com/prabhatg/no-time-physics/pull/383) informed the fixed-count extension. Read AGENTS.md, project/research/AGENTS.md, [status](../../STATUS.md), [evidence](../../docs/evidence-law-0175.md), [report](studies/LAW-0175/README.md) and [handoff](studies/LAW-0175/review.md). Verify the [digest](archives/LAW-0175.sha256), extract the [archive](archives/LAW-0175.zip) and compare bash LAW-0175/replay.sh with the [clean log](archives/LAW-0175-clean.log).
 
 **UNRESOLVED priority.** Test one global quantum state restricted to overlapping subalgebras for modular stress response, spatial volume correction, induction and the signed two-source commutator. Preserve the failed passive vacuum, finite-size bias, phase-mixture exclusion and two-wave rival. Unification first. Both time and distance are open. Manuscript on hold.

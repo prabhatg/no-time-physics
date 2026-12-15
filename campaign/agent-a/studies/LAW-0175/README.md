@@ -41,3 +41,5 @@
 | Cosmology | **CONDITIONAL** A reproducible nonconstant dark density at fixed matter and curvature excludes the global-only sector. A changing vacuum must also pass stress conservation. |
 
 **VERIFIED replay instructions.** Linux x86-64, CPython 3.12.16, [packages](requirements.txt), Lean 4.19.0 Std, g++ C++17, Bash and coreutils. Verify the [digest](../../archives/LAW-0175.sha256), extract [LAW-0175.zip](../../archives/LAW-0175.zip) and run bash LAW-0175/replay.sh. The script checks bytes in this environment. Solver embeddings are witnesses checked directly. [Manifest](MANIFEST.sha256) · [clean log](../../archives/LAW-0175-clean.log) · [review, formal scope and next test](review.md). No new empirical observations. The manuscript stays on hold.
+
+**UNRESOLVED next step after Agent B #384.** [Updated sector map and gauge challenge](coverage.md). Six different generation and neutral-sector counts give exactly the same induced W. Use gauge response to break the degeneracy.
