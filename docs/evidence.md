@@ -1,5 +1,7 @@
 # Evidence through T625 and G654 · B233 three of five
 
+**LAW-0180 · [Mobile charge and a shared limiting speed](evidence-law-0180.md).** **VERIFIED** Gauss-compatible hopping. **REFUTED in scope** Zero-electric link dynamics. **CONDITIONAL** Two external polarization ratios approach one from opposite sides. **UNRESOLVED** A common interacting cone, gravity, time and distance.
+
 **LAW-0179 · [Electric inertia from charged matter](evidence-law-0179.md).** **CONDITIONAL** One hopping fixes both linear responses and the static force. **REFUTED in scope** Mobile charge, strict signal front and joint heat normalization. **UNRESOLVED** A constrained mobile carrier and gravitational stress. [Study](../campaign/agent-a/studies/LAW-0179/README.md) · [Archive](../campaign/agent-a/archives/LAW-0179.zip) · [Clean replay](../campaign/agent-a/archives/LAW-0179-clean.log) · [Handoff](../campaign/agent-a/studies/LAW-0179/review.md)
 
 **LAW-0178 · [Hidden charge and common gravitational scale](evidence-law-0178.md).** **VERIFIED** Global excitation can survive while a typical event loses sensitivity. **REFUTED in scope** Matched heat and gravitational strength. **UNRESOLVED** Stable induction from one dynamical source. [Study](../campaign/agent-a/studies/LAW-0178/README.md) · [Archive](../campaign/agent-a/archives/LAW-0178.zip) · [Clean replay](../campaign/agent-a/archives/LAW-0178-clean.log) · [Handoff](../campaign/agent-a/studies/LAW-0178/review.md)

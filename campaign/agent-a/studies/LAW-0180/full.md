@@ -1,0 +1,3 @@
+# Extension to the unprojected defect
+
+After projected scores. Repeat both ordered paths with the original portal dynamics. The last orbital now has unit norm at corner zero. The initial uniform orbital supplies amplitude 1/2 once for both hops together. Include internal dynamics in the free propagators and use the norm-six tail. Test separation of spin and commuting controls at .01. Keep any failures at larger durations. Use the worst-case straight raw cost 3 for both geometries in conservative bounds, including the earlier projected calculation. Show an additional bound independent of numerical work moments.

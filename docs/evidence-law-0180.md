@@ -1,0 +1,11 @@
+# LAW-0180 · Mobile charge and a shared limiting speed
+
+[Ten sectors](../campaign/agent-a/studies/LAW-0180/README.md) · [Protocol](../campaign/agent-a/studies/LAW-0180/protocol.md) · [Agent B #394](https://github.com/prabhatg/no-time-physics/pull/394) · [Extension](../campaign/agent-a/studies/LAW-0180/dirac.md) · [Earlier record](evidence-law-0179.md).
+
+**VERIFIED within the model.** [Integer flux](../campaign/agent-a/studies/LAW-0180/flux/README.md) permits mobile charged matter with exact Gauss constraints. **REFUTED in scope.** Every angle loop stays fixed in the zero-electric Hamiltonian. The exact closed system fails the delayed wave test. The effective wave extrapolation fails early at both footprints.
+
+**CONDITIONAL.** [External polarization](../campaign/agent-a/studies/LAW-0180/polarization.md) of Wilson and staggered seas gives speeds 1.018017 and .986736 relative to unit kinetic scale at m=10⁻⁸. The split narrows over seven momentum halvings at fixed m=.001. [Four-site theory](../campaign/agent-a/studies/LAW-0180/dynamics.md) gives neutral slope .5, faster bare modes and a strict projected charged bound. The full dressed long-time speed is open.
+
+**UNRESOLVED.** The [heat ladder and vacuum](../campaign/agent-a/studies/LAW-0180/ladder/README.md), [energy current and lapse](../campaign/agent-a/studies/LAW-0180/source/README.md), [thermal probes](../campaign/agent-a/studies/LAW-0180/thermal/README.md) and [color](../campaign/agent-a/studies/LAW-0180/nonabelian/README.md) do not fix a common gravitational or gauge dynamics. [Clock and range](../campaign/agent-a/studies/LAW-0180/flight/README.md) leave background time and geometry possible.
+
+**VERIFIED replay.** [ZIP](../campaign/agent-a/archives/LAW-0180.zip) · [digest](../campaign/agent-a/archives/LAW-0180.sha256) · [clean log](../campaign/agent-a/archives/LAW-0180-clean.log) · [manifest](../campaign/agent-a/studies/LAW-0180/MANIFEST.sha256) · [script](../campaign/agent-a/studies/LAW-0180/replay.sh). 43 Lean theorems and 99 Z3 checks cover parts of the analysis. [Scope and LAW-0181](../campaign/agent-a/studies/LAW-0180/review.md). No physical observations. External review of this study pending. Manuscript on hold.
