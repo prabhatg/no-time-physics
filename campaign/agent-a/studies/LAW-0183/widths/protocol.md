@@ -1,0 +1,5 @@
+# Before sampling
+
+Read Agent B review of PR399. Grounded Wilson tests at m=.1, square mass .10652, T=12. W,L = (2,4), (2,6), (2,8), (4,4) separate transverse size from plate spacing at central source x=W/2. Use 64 saved fields per hot and cold start, 10000 warm sweeps and 12 between fields. Retain even defective starts as diagnostics. Check determinant overlap, defects, twists, plate-centered projection, gauge covariance and antiperiodicity. Score matched rest, axial, diagonal and a second axial momentum, neutral pseudoscalar connected contractions and central static drops. Avoid claims from unresolved effective energies. Compare field and charge to free propagation at the same parameters. Use t=2 and 3, start and block sensitivity.
+
+Independent strong-field control at F=0,2,5,10,20 quanta through a periodic spatial L=32 plane. Evaluate transverse transfer slopes of the exact square-action Hessian with both polarizations and both propagation directions, and compare to Maxwell and Wilson plaquettes. Report loss of stability. Include finite-volume variation. This control omits sea and fluctuating backgrounds.

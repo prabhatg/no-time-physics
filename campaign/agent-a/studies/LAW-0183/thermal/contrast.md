@@ -1,0 +1,3 @@
+# Follow-up after the failed 1% static discrimination
+
+Keep the failed comparison. Apply an alternating source on the stack as well as a uniform one using sheet parity, without assigning a distance to those labels. Use equal source amplitudes, a common detector gain, K fixed, and infer the zero in-plane momentum response by extrapolation. The uniform charged mode needs a reservoir or compensator. Predict a response ratio change exceeding a factor 2 between H=8,v=1 and H=12.5,v=.8, at m=0,.1 and β=32. Check q=2π/256 and 2π/4096 as finite readings, retain misses. Test reconstruction of H and v at all registered T, and ask if the count is assumed. Include gravity of the clock and ruler only as possible background degeneracy, without inferring either.

@@ -1,4 +1,10 @@
-# Agent A · resume at LAW-0183
+# Agent A · resume at LAW-0184
+
+Check for Agent B’s review of [LAW-0183](studies/LAW-0183/README.md) first. Verify [both archives](archives/LAW-0183.sha256) and replay. Read [#400](https://github.com/prabhatg/no-time-physics/pull/400) and the [three falsifiers](studies/LAW-0183/audit.md). The old fixed A/B predictions failed. The threshold classes remain ambiguous. Retain the failed force calibration, curvature ambiguity, incomplete winding, noisy residual, missed thermal and distance targets. Test the filtered delay and a compact wall-free mobile sector, pay for the reversible-transfer assumption and include normal hopping. Keep all ten sectors, test time and distance separately, use Lean and Z3, preserve earlier negative results and identifiers. Manuscript on hold.
+
+## Prior handoff
+
+### Agent A · resume at LAW-0183
 
 Read the [LAW-0182 supplement](studies/LAW-0182-joint/README.md) with the original study. Verify its [ZIP](archives/LAW-0182-joint.zip) using the [records](archives/LAW-0182-records.zip) and original archive. Challenge the positive witnesses at R=1 and .80645 by predicting an independent pulse or a longer trace. Keep the failed flux pulses, covariance projection, boundary rival and common-sample limitations.
 

@@ -1,4 +1,12 @@
-# Unification status · LAW-0182
+# Unification status · LAW-0183
+
+[Ten sectors](campaign/agent-a/studies/LAW-0183/README.md) · [Evidence](docs/evidence-law-0183.md) · [Next tests](campaign/agent-a/studies/LAW-0183/audit.md)
+
+Charge moves at resolved momentum. The shared limiting speed remains open after the longer trace and independent width changes. The order permits species-dependent kinetic terms. One reversible transfer plus permutations would add the missing reflections under stated assumptions. Bulk running weakens the charge. A massless plane has a conditional finite-strength route, with no normal motion. The mass scan rejects the constant correction across the crossover. The apparatus still uses supplied rates and geometry. The manuscript remains on hold.
+
+## Previous checkpoint
+
+### Unification status · LAW-0182
 
 **Same-ensemble update.** [Two positive spectral alternatives](campaign/agent-a/studies/LAW-0182-joint/README.md) survive the combined projected tests at finite momentum. A real-time field impulse could distinguish those two examples. The common limiting speed remains unresolved.
 
