@@ -1,0 +1,21 @@
+Z3 complete N=0 raw primitive oriented quotient Yukawa both 49 6 3 2 1 1
+both [(1, -4, 2, -3, 6, 0)] bare N mass NA
+blocking N=0 unsat
+Z3 complete N=1 raw primitive oriented quotient Yukawa both 1741 1082 541 16 11 2
+both [(-5, 2, 8, 15, -12, -18), (1, -4, 2, -3, 6, 0)] bare N mass [(1, -4, 2, -3, 6, 0)]
+blocking N=1 unsat
+multisets 73
+g N h count k2s 3 0 25 3 [360, 576, 1224]
+g N h count k2s 3 1 24 5 [360, 648, 1224, 1512]
+g N h count k2s 4 0 20 6 [480, 696, 912, 1344, 1560, 2208]
+g N h count k2s 5 0 15 6 [600, 816, 1032, 1464, 1680, 2328]
+g N h count k2s 6 0 10 10 [720, 936, 1152, 1368, 1584, 1800, 2016, 2448, 2664, 3312]
+g N h count k2s 6 1 8 18 [720, 1008, 1296, 1584, 1872, 2160, 2448, 2736, 3024, 3312, 4176]
+g N h count k2s 7 0 5 10 [840, 1056, 1272, 1488, 1704, 1920, 2136, 2568, 2784, 3432]
+g N h count k2s 8 0 0 15 [960, 1176, 1392, 1608, 1824, 2040, 2256, 2472, 2688, 2904, 3120, 3552, 3768, 4416]
+through 2 unique keys 58 ambiguous bins 9 max multiplicity 4
+ambiguous generation 0 ambiguous N 6
+through 4 unique keys 69 ambiguous bins 4 max multiplicity 2
+ambiguous generation 0 ambiguous N 2
+rival 3 0 25 (-2, 0, 2) 1224 224568 (96, -18) bY 137/6
+rival 3 1 24 (-2, 1, 1) 1224 232344 (96, -18) bY 137/6

@@ -1,3 +1,9 @@
+# Agent A · resume at LAW-0177
+
+**VERIFIED checkpoint.** Check the latest Agent B review first. Recover agent-a/law-0176-gauge stacked on #385. B's [#386](https://github.com/prabhatg/no-time-physics/pull/386) informed the common-state gate. Main may lag. Read the guides, [status](../../STATUS.md), [evidence](../../docs/evidence-law-0176.md), [report](studies/LAW-0176/README.md), [link action](studies/LAW-0176/action.md) and [review](studies/LAW-0176/review.md). Verify the [digest](archives/LAW-0176.sha256), extract the [archive](archives/LAW-0176.zip) and compare bash LAW-0176/replay.sh with the [clean log](archives/LAW-0176-clean.log).
+
+**UNRESOLVED priority.** Keep every sector on the same state and order. No background time, clocks or metric lengths as inputs. Use only event records for all durations, distances and source settings. Keep any continuum evaluator separate. Try to repair the varying-pulse divergence and interior return using an unmarked dynamical state and check the signed cut and stress before claiming a species count. Unification first. A fundamental metric with the same record law remains possible. Preserve all earlier failures. Manuscript on hold.
+
 # Agent A · resume at LAW-0176
 
 **UNRESOLVED updated priority after [Agent B #384](https://github.com/prabhatg/no-time-physics/pull/384).** Combine that common-state test with [gauge phases and boundary records](studies/LAW-0175/coverage.md). Derive charge transport, a retained interference record and the signed gauge contact weight on the same links. Distinguish the six equal-W rivals with strong running.

@@ -1,0 +1,5 @@
+# Additional holdouts before simulation
+
+**CONDITIONAL.** Use four saturated links in a square diamond, equal beam splitters, integer cycle flux n with amplitudes (1,1,s,s)/2 at n = −2,−1,+1,+2, s = ±1. Expect identical electric energy and unit-charge interference, opposite double-charge contrast. Test charges 0,1,2,3,4,5 and neutral register overlap 1,3/5,0. A common phase twist is the enclosed U(1) holonomy, with one negative-flux control. Count both outputs at a common recombiner. Test the work budget and a classical phase rival for all charges.
+
+**CONDITIONAL.** In a prescribed constant gauge background, challenge direct and two-link paths with a magnetic field that is invisible to both on an axial transfer. For a proposed repair measure field by additional independent loops in the common past under a constant-field and no-wrapping promise. Test projected area recovery at every rank-sufficient sample in the same 32 sprinkled records. Include a rank-deficient monitor case. No claim of implementing this calibration from bare links.

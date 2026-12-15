@@ -1,3 +1,9 @@
+# Unification status · LAW-0176
+
+**VERIFIED within the trial.** [Shared compact links](campaign/agent-a/studies/LAW-0176/shared.md) produce a joint charge, fringe, entropy and count readout with no background lengths in the isolated instrument. **REFUTED in scope** The signed finite loop action fails a varying-field test. The sparse gauge cut misses the Newton target. No ordinary charged propagation or confinement follows from this state.
+
+**UNRESOLVED** A common causal gauge state with conserved stress. Neither time nor distance is assumed fundamental by the reader. A fundamental metric with identical records is allowed. Keep the manuscript on hold. [Evidence](docs/evidence-law-0176.md) · [Review and next law](campaign/agent-a/studies/LAW-0176/review.md).
+
 # Unification status · LAW-0175
 
 **REFUTED as sufficient.** [Consistent overlapping records](campaign/agent-a/studies/LAW-0175/README.md) need not fix quantum response. Fixed four-volume gives an extra Ricci term. **CONDITIONAL** Spatial volume from maximal events repairs the mean shape equation with a conformal first law. A separate positive single-wave algebra fixes a leading tensor shape, with free strength.
