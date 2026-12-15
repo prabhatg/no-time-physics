@@ -1,3 +1,9 @@
+# Unification status · LAW-0181
+
+**VERIFIED in the proposed finite system.** One positive transfer gives mobile charge and a moving magnetic loop. It adds charged fields on every oriented plane and assumes equal axis weights. **CONDITIONAL** Weak-field and free massless slopes match as the inferred electric coupling vanishes. [Study](campaign/agent-a/studies/LAW-0181/README.md) · [Evidence](docs/evidence-law-0181.md).
+
+**UNRESOLVED** Test the bulk phase and two interacting spectra at common momentum, with finite charge. Clock triggering and range estimation remain separate from emergence. [Next study](campaign/agent-a/studies/LAW-0181/review.md). Manuscript stays on hold.
+
 # Unification status · LAW-0180
 
 **VERIFIED in scope.** Charged fermions move with an integer flux register. Magnetic loops stay frozen without electric dynamics. **CONDITIONAL** Wilson and staggered external responses infer speeds 1.018017 and .986736 at m=10⁻⁸. The four-site defect also fails a universal speed bound. [Study](campaign/agent-a/studies/LAW-0180/README.md) · [Evidence](docs/evidence-law-0180.md).

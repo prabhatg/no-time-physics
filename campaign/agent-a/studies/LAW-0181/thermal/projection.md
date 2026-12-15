@@ -1,0 +1,3 @@
+# Followup to the first thermal scores
+
+Check the global charge constraint omitted by grand-canonical mode sums. Apply exact charge-zero Fourier projection at m=.1, Nt=16, L=16,32,64. Compare momentum modes including the lowest nonzero axial mode used in the probe. Expect canonical neutral pair up/down detailed balance to survive, but the total carrier energy to change. Use 2048 and 4096 angle quadrature, require <1e−9 absolute discrepancy. A separate bound must control numerical aliasing if the finite grid has fewer points than the support. Also resolve finite-volume bias for photons by an independent infinite-volume check, using Gauss quadrature at orders 32 and 64 to verify whether Nt=16 still misses 2% and Nt=32 passes it. 

@@ -1,0 +1,20 @@
+from z3 import Ints, Reals, Solver, sat, unsat
+j,q,x,l,t,b=Ints('j q x l t b')
+r,g,a,w,u,v=Reals('r g a w u v')
+def test(name,*eq,result=unsat):
+    s=Solver()
+    s.add(*eq)
+    state=s.check()
+    assert state==result
+    print(name,state)
+test('tail charge',x-(q-t)!=(x-1)-(q-1-t))
+test('head charge',x-(q-t)!=(x+1)-(q-(t-1)))
+test('loop preserving',q-t!=q-1-(t-1))
+test('walk representation',j==4*q+x,x>=0,x<4,q>=0,j!=x*(q+1)+(4-x)*q)
+test('negative walk',j==4*q+x,x>=0,x<4,q<=-1,-j!=x*(-q-1)+(4-x)*(-q))
+test('positive mobile',g>=0,2*g<1,a>=-1,a<=1,1+2*g*a<=0)
+test('singular edge',g*2==1,a==-1,1+2*g*a==0,result=sat)
+test('loop commutator',r>0,r<1,1-r**4==0)
+test('frozen limit',r==1,r**4==1,result=sat)
+test('geometric envelope',q>=0,t>=0,b>=q-t,2*q+2*t+b<3*q+t)
+test('probability difference',u<=1,v<=1,u>=0,v>=0,w>=0,u-v<=w,u*u-v*v>2*w)
