@@ -1,0 +1,16 @@
+T moments 1 7/16 27/128 447/4096 1953/32768
+1 impulse 2 n=1 7/2 correction 0
+-w/8 - x/8 - y/8 + 15/16 impulse 2 n=1 117/32 correction 5/32
+(-w/8 - x/8 - y/8 - 3/28)*(-w/8 - x/8 - y/8 + 3/8) + 1 impulse 2 n=1 12757/3584 correction 213/3584
+a 27/56
+local rival positive unsat
+impulse tuning unsat
+strict higher moment unsat
+unique linear weight unsat
+spectral ambiguity sat
+sine work identity unsat
+mode gain unsat
+aliasing unsat
+matched phase different energy sat
+irregular 0 H kick and n=1, rival 2.0 3.5 2.0000000000 3.5594308036
+irregular 1 H kick and n=1, rival 9.0 15.75 8.9726562500 15.9295479911

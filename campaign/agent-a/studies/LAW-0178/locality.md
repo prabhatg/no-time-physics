@@ -1,0 +1,16 @@
+# Where is the surviving excitation?
+
+**Analytical extension after the fourth-moment result.** The [running Abelian kick](induction/README.md) yields a nonvanishing probability of an electric excitation somewhere in a fixed diamond. Could a single local lab use it? In the same setup let A be a deterministic measurable part of that diamond. Allow arbitrary joint quantum measurements of **all** comparison edges having at least one endpoint in A, including very long edges. Compare the unforced state with the initial vacuum on the same order. There is a constant independent of A and small h such that
+$$
+ \mathbb E\operatorname{Tr}(\rho L_A)\le C |A|,\qquad
+ \mathbb E\,d_{tr}(\rho_A,|0_A\rangle)\le\sqrt{C|A|}.
+$$
+Volume here is the evaluator's 3+1 volume, not an input to an observer. The result is uniform over shrinking neighborhoods fixed in advance. A finitely bounded volume **held constant** under refinement need not have vanishing response.
+
+**Proof.** On a given order, the electric sum restricted to these edges is a sum of commuting nonnegative integer squares. Each kick increases the conditional mean of an individual square by half the sum of squared cosine coefficients of triangles containing that edge. This is exactly the fresh-angle calculation, component by component. Diagonal rotations do not alter it. Charge no more than three components to every triangle with at least one marked vertex. Bound the union by marking each of its three vertices in turn. Insert the vertices into the Poisson process. As in the [global bound](induction/README.md), each squared averaged layer factor is bounded in expectation by a constant times an exponential in minus the fourth power of proper separation divided by h⁴. For a single inserted triple, consecutive open intervals are disjoint. With the marked vertex as root, each of the two remaining integrations along the tree contributes at most a constant times h², also when integrated to the future. The total bound is
+$$
+ C |A|\,R^3 p^4 h^4=C|A|\,p h^{-8}.
+$$
+At $p=h^8$ this gives the first claim. The complement of the all-zero projector on the selected rotors is bounded by their electric sum. The pure-reference trace-distance inequality and concavity of the square root give the second. Enlarging to the full product rotor space only strengthens the adversary. Inserting a *single extra* marked event anywhere instead removes one R and the volume, giving $O(h^{12})$ for the mean incident bill and $O(h^6)$ on distance for that Palm detector. The suppression also holds for an order-dependent readout confined to the stated registers. It need not hold for a search over many labs followed by selecting an excited one.
+
+**Decision.** This rules out accessible order-one excitation on a typical event as an interpretation of the global result. It does not address driven channels, response relative to the *final* vacuum, renormalized unbounded fields, or a finite volume receiver as h goes to zero. A nontrivial open test is the local response to a conserved current smeared over fixed physical volume, with the matter and electric units calibrated before varying h. A divergence in the coefficient-weighted point estimator and a vanishing bounded measurement difference at a typical site are compatible. The point estimator acts on smooth externally imposed fields.

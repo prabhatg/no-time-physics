@@ -1,0 +1,3 @@
+# Exploratory attacks after joint scores
+
+Retain the initial timing miss and floating point underflow. Test the independent reviewer's Q=2 determinant, adjoint character and heat Jensen challenge. Compare an equal-weight spatial/temporal discretization to the chosen match. Follow 48 new sessions per duration and N under a single terminal paired-rail readout. Supply a fresh field with one controlled unit displacement on the alternative arm of each survivor. Blind original decoder receives only observed bright counts and 65536 preparations. Test suppression relative to full counts, bias and action on the field. Seed 178390. This is a change of instrument. It does not alter geometry. No required pass threshold, report all counts.

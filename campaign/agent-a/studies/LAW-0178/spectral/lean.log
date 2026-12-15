@@ -1,0 +1,5 @@
+'Spectral.reverseIntertwines' depends on axioms: [propext]
+'Spectral.moveThrough' depends on axioms: [propext]
+'Spectral.reverseReading' depends on axioms: [propext]
+'Spectral.phaseBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectral.subtractSigns' depends on axioms: [propext, Quot.sound]
