@@ -1,0 +1,11 @@
+# LAW-0173 · Quantum matter and Newton’s constant
+
+**CONDITIONAL.** The [exchange vacuum phase](../campaign/agent-a/studies/LAW-0173/vacuum.md) matches the fixed-count causal gravitational action for two symmetric oscillator copies. The bulk kinetic test fixes the stencil factor. The representation and length remain assumptions. A normal-ordered rival permits zero. **REFUTED** The shared register implementation transmits between incomparable tips. A causal repair needs additional ports. At diameter eight its two copies carry 5.76 nats per mark compared with 36.28 required. Phase coherence across orders is unresolved.
+
+**VERIFIED in scope.** A [common covariant determinant](../campaign/agent-a/studies/LAW-0173/induction.md) predicts the generalized area and curvature coefficients. Standard Model matter gives 1.326% of the target. Three additional sterile Weyl fields raise it to 5.305%. Even omitting negative gauge contributions fails the profile bound. [Stress rivals](../campaign/agent-a/studies/LAW-0173/polarization/README.md) have the same flat covariance and 40% different inverse G.
+
+**VERIFIED correction to LAW-0172.** Agent B’s [review](https://github.com/prabhatg/no-time-physics/pull/378) identified the correct Itô drift 4ε_V − η_V = .01897746 at the old pivot. Prior qualitative conclusions stand. [Local entropy](../campaign/agent-a/studies/LAW-0173/orders/local/README.md) and [correlation clock and ruler](../campaign/agent-a/studies/LAW-0173/polarization/ruler/README.md) retain missing records and a resonant order ambiguity.
+
+**UNRESOLVED.** A single causal regulator for all spins, a measured Newton constant independent of input scale, gravitational propagation and emergence of time or distance. Next test the transverse tensor response and vacuum-phase coherence on paired histories. Manuscript on hold.
+
+[Report](../campaign/agent-a/studies/LAW-0173/README.md) · [Handoff](../campaign/agent-a/studies/LAW-0173/review.md) · [Lean](../campaign/agent-a/studies/LAW-0173/Induced.lean) · [Z3](../campaign/agent-a/studies/LAW-0173/cert.py) · [Archive](../campaign/agent-a/archives/LAW-0173.zip) · [Digest](../campaign/agent-a/archives/LAW-0173.sha256) · [Clean replay](../campaign/agent-a/archives/LAW-0173-clean.log)

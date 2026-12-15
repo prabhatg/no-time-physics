@@ -1,3 +1,11 @@
+# Unification status · LAW-0173
+
+**CONDITIONAL** [Two symmetric exchange channels](campaign/agent-a/studies/LAW-0173/vacuum.md) supply the correct fixed-volume curvature phase. **REFUTED** A shared register sends signals between incomparable tips. The independent-port version still lacks a universal state, phase selection and a tensor pole. The covariant free Standard Model determinant gives only 1.326% of the target inverse Newton coefficient at the matched count.
+
+**VERIFIED** [Corrected LAW-0172 drift](campaign/agent-a/studies/LAW-0173/correction.log) is 4ε_V − η_V. **UNRESOLVED** [Next test](campaign/agent-a/studies/LAW-0173/review.md) requires a joint causal tensor response and a coherent quantum amplitude. Time and distance remain open. Manuscript on hold.
+
+---
+
 # Unification status · LAW-0172
 
 **VERIFIED for a finite scalar link state.** [One common order](campaign/agent-a/studies/LAW-0172/README.md) supports a chain clock, a symmetric spatial estimator, a scalar retarded Green function and calculable modular steps with an added state. [The endpoint algebra](campaign/agent-a/studies/LAW-0172/field.md) gives fewer than 24.934 nats per molecule at up to twice the benchmark mean population. **REFUTED** as a source of the required 36.276 in this prescription.

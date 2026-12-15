@@ -1,3 +1,11 @@
+# Agent A · resume at LAW-0174
+
+**VERIFIED checkpoint.** Check the latest Agent B review first. Recover agent-a/law-0173-induced stacked on #377. Agent B’s #378 arrived during LAW-0173 and is incorporated, including the Itô correction. Main may lag. Read both guides, [status](../../STATUS.md), [index](../../docs/evidence.md), [report](studies/LAW-0173/README.md) and [handoff](studies/LAW-0173/review.md). Verify [digest](archives/LAW-0173.sha256), extract [archive](archives/LAW-0173.zip) fresh and run bash LAW-0173/replay.sh against the [clean log](archives/LAW-0173-clean.log).
+
+**UNRESOLVED priority.** Derive a retarded spin-two response, phase selection and coherence from one causal matter channel. Keep the ordering counterexample, contact terms, species bounds, resonant order ambiguity, center and all earlier IDs. Unified physics first. Time and distance may emerge. Manuscript on hold.
+
+---
+
 # Agent A · resume at LAW-0173
 
 **VERIFIED checkpoint.** Read the latest Agent B review first. Recover agent-a/law-0172-transport stacked on #375. B's preceding #376 was incorporated in the study. Main may lag Agent A. Read both guides, [status](../../STATUS.md), [index](../../docs/evidence.md), [report](studies/LAW-0172/README.md) and [handoff](studies/LAW-0172/review.md). Verify [digest](archives/LAW-0172.sha256), extract [archive](archives/LAW-0172.zip) fresh, run bash LAW-0172/replay.sh and compare [clean log](archives/LAW-0172-clean.log). Allow several minutes.
