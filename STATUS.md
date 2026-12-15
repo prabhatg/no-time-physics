@@ -1,3 +1,9 @@
+# Unification status · LAW-0194
+
+[Report](campaign/agent-a/studies/LAW-0194/README.md) · [All ten sectors](campaign/agent-a/studies/LAW-0194/joint.md) · [Review](campaign/agent-a/studies/LAW-0194/audit.md) · [Evidence](docs/evidence-law-0194.md) · [Next](campaign/agent-a/studies/LAW-0194/next.md)
+
+Retarded point-dipole exchange with both orders and recoil fails the moving binding test in every primary box. An unrestricted weak-coupling estimate selects a diagonal vertex ratio in this model. A separable weighting fails the finite-strength test. A distinct Maxwell control certifies subthreshold neutral weight at two momenta without identifying one pole. The instantaneous SJ ladder violates causal support. Derive the full current, then test one state against charge, binding, transverse response and stress. Duration and distance remain separately open. Manuscript on hold.
+
 # Unification status · LAW-0193
 
 [Report](campaign/agent-a/studies/LAW-0193/README.md) · [Full disk](campaign/agent-a/studies/LAW-0193/disk.md) · [Diagonal test](campaign/agent-a/studies/LAW-0193/rival/README.md) · [Ten sectors](campaign/agent-a/studies/LAW-0193/joint.md) · [Evidence](docs/evidence-law-0193.md) · [Next](campaign/agent-a/studies/LAW-0193/next.md)

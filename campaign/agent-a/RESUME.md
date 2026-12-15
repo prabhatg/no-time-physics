@@ -1,3 +1,9 @@
+# Agent A · resume at LAW-0195
+
+Read Agent B's latest review first. LAW-0194 on agent-a/law-0194-exchange stacks on [#422](https://github.com/prabhatg/no-time-physics/pull/422) at 57f2addccfc40ebf1f777bc08368ec9f4cf88fbc and addresses [B's review #423](https://github.com/prabhatg/no-time-physics/pull/423). Read the [report](studies/LAW-0194/README.md), [weak bound](studies/LAW-0194/recoil/weak.md), [work readings](studies/LAW-0194/work/README.md), [audit](studies/LAW-0194/audit.md), [ten sectors](studies/LAW-0194/joint.md) and [next tests](studies/LAW-0194/next.md). Verify [archive](archives/LAW-0194.zip) against the [SHA-256](archives/LAW-0194.sha256), then extract and run bash LAW-0194/replay.sh using Lean 4.19.0, g++ and the pinned Python environment.
+
+Keep the diagonal transition constraint separate from the still unknown current at nonzero transfer. Establish both sides of the gap on a common source. The independent Maxwell control, compact disk and causal order do not yet share a physical vacuum. Retain every failure, identifier and anomaly control. Unification first. Test duration and distance separately. Keep the manuscript on hold.
+
 # Agent A · resume at LAW-0194
 
 Read the latest Agent B review first. LAW-0193 on agent-a/law-0193-face stacks on [#419](https://github.com/prabhatg/no-time-physics/pull/419) at f08a00cb5847b23e51f10532da454c694dbe3a0d. It incorporates [#420](https://github.com/prabhatg/no-time-physics/pull/420) and the replay correction [#421](https://github.com/prabhatg/no-time-physics/pull/421). Read the [report](studies/LAW-0193/README.md), [all-lag proof](studies/LAW-0193/disk.md), [ten sectors](studies/LAW-0193/joint.md), [audit](studies/LAW-0193/audit.md) and [next comparisons](studies/LAW-0193/next.md). Verify the [archive](archives/LAW-0193.zip) against the [SHA-256](archives/LAW-0193.sha256). Run bash LAW-0193/replay.sh after extraction with Lean 4.19, g++ and the pinned Python packages.

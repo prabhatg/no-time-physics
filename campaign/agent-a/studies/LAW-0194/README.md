@@ -1,0 +1,28 @@
+# LAW-0194 · What fixes the binding energy of a moving pair?
+
+**Decision, certified on the finite rails.** Reject a momentum-independent flip of a two-level charge as a general way to recover relativistic binding from the transverse mode. With the capacitor removed, recoil included and both directions of the transition allowed, **8 of 16** boxes agree on speed within 1%. **None** agrees on the moving gap. The measured deficits are 1.443 to 2.993 times the predicted ones. A second calculation that imposes the same total excitation cutoff at separation gives the same decisions.
+
+[Design](protocol.md) · [All ten sectors](joint.md) · [Challenges and review](audit.md) · [Prior](../LAW-0193/README.md) · [Next](next.md) · [Archive](../../archives/LAW-0194.zip) · [SHA-256](../../archives/LAW-0194.sha256) · [Clean replay](../../archives/LAW-0194-clean.log)
+
+![Moving gaps in eight boxes at each strength for point and weighted transitions](figure.svg)
+
+## A constraint on the common current
+
+The observer needs the charged energies at all partitions, the bound energy at rest and in motion, and an independently measured transverse dispersion. The Hamiltonian uses a supplied pitch, time generator, excitation space and vertex. At total momentum 2 the gap is T(2)−E(2), where T is the minimum sum of the dressed one-charge energies. The relativistic target is √(T(0)²+4)−√(E(0)²+4). The isolated rest masses are calibrated to one. No moving energy is fitted.
+
+* **Certified, conditional on the [operator reduction](recoil/weak.md).** At fixed volume and weak coupling, the two equal-momentum configurations mix through zero momentum transfer. The leading splitting below the separated edge is 2h² f(p,p)²/L at total momentum 2p. A unit score requires the diagonal transition strength squared at p=1 to be 1/√2 of its rest value. For 0<h≤1/200000 the point rule has score strictly between 1.40 and 1.43 even with unlimited photons. This excludes a pure photon-cutoff explanation in that window.
+* **Certified follow-up.** Weighting each vertex leg by w⁻¹ᐟ⁴ brings all eight small-strength bounds inside 1%. In the enlarged finite [recoil calculation](recoil/README.md), five of eight still pass at h=1/16. At h=1/4 and 1/2 the same rule passes 14/16 speed tests and **0/16** gap tests. The diagonal constraint leaves transitions between different momenta free. A current derived independently of the gap is still needed.
+* **Proved and certified.** The [energy moment](recoil/Boost.lean) gives projected boost residual −iP on the finite ring even for a free energy eigenstate. Independently the endpoint change of invariant mass squared separates a kinetic defect from an additional binding defect on all 64 original rows. The projected residual is exact. The unrestricted vector norm has only bounds.
+
+## What the other models can establish
+
+* **Proved finite algebra and certified intervals.** [B's contact test](toy/README.md) excludes a scalar instantaneous lab contact within 10% for every coupling giving 0<E₀<2 on these free rails and in the specified cutoff continuum. Keeping the negative-frequency term restores the infinite-line target in the covariant bubble. Only 11/32 finite face tests and 21/32 periodic continuum tests pass. A momentum-dependent instantaneous rival reproduces the pole. Creating an excitation and a photon in the two-charge Hamiltonian does not create another charged pair.
+* **Certified under the stated form estimates.** In the separate [Maxwell control](work/README.md), changing the hard transverse current while keeping both static work readings, rest mass and photon pole fixed changes the projected moving threshold in 32/32 comparisons. A targeted unrestricted-photon bound at W=8,L=16,e²=1/8 brackets T(2) in [2.826374,2.826487] and gives neutral weight above .001 below the edge at both momenta. These lower bounds neither identify one pole nor determine its moving gap.
+* **Certified sufficient bounds with transfer assumptions.** [Disk](disk/README.md) phase cancellation alone rescues 17/897 integer N from 128 through 1024 at k=10. Retaining both mandatory radii suffices for all 897. At N=1024 the exclusion reaches 1.801 times the bare line energy. The shallow window and physical threshold remain open.
+* **Proved and certified.** The [SJ Feynman kernel](order/README.md) fails the minimal current gate on all eight orders with each of three operators. One generalized choice lowers event-noise variance on every sample. Feeding the symmetric part directly back into the Wick ladder produces a nonzero commutator between unrelated events on both 128-event orders for all three choices. **Numerical** larger-order probes show the same failure. No physical order photon pole or dressed moving score was identified.
+
+These are different models. The supplied Maxwell field, the gapped oscillator, the compact disk and the causal-order covariance have no demonstrated common state. The strongest unresolved test requires two work readings with persistent long-range charge, one transverse cone and one moving neutral pole in the same state. Time and distance remain separately underdetermined. A metric rival survives. No observed new physical law or unified theory is claimed. Manuscript on hold.
+
+## Replay
+
+Use Lean 4.19.0, g++ with C++17 and signed 128-bit integers, Python 3.12 and [pinned packages](requirements.txt). From the extracted directory run `bash replay.sh`. It checks design hashes and the manifest, rebuilds the proposals, verifies integer and interval witnesses, runs Lean and Z3 and compares numerical probes within their stated tolerances. The [audit](audit.md) separates machine proofs from analytical reductions, targeted follow-ups and model assumptions.

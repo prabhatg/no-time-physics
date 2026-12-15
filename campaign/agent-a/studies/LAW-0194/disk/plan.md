@@ -1,0 +1,5 @@
+# Full disk after Agent B's #423 audit
+
+Frozen target. Test k=10, N=128,256,512,1024 with arbitrary g>0 and any positive gauge marginal on the killed four-dimensional LAW-0190 disk. Aim to exclude support below 1.50 M, M=2 asinh m the bare line, under the previous transfer and stationarity assumptions. Keep weaker and failed cases.
+
+Primary argument. A shortest angular chain has distinct hinges. Keep both compulsory powers of s at each hinge before integrating the original radial law. At a hinge, at most four arcs can have optional further internal hits. Delete these by first-hit domination before taking the conditional second moment. Use radial integration by parts, uniformly in the other variables. Test a phase improvement via singleton Fourier cancellation where legitimate, retaining a control where only radial factors improve. Check the tilted row sum and show where the shallow window survives. Use a separate verifier, Lean and Z3 reductions and an explicit attack on hidden conditioning. No dressed edge identification or long-distance Coulomb force is assumed.
