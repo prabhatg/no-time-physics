@@ -1,0 +1,39 @@
+Laurent x y [1, 0, -5, -7, 2, 1, 0, 9, 7, -1, 3, -2, -2] [2, 2, -3, -7, 1, -5, -4, 7, 6, 3, 5, 0, -1]
+autocorrelation [228, 74, -5, 28, -80, -110, -24, -13, 2, 23, 13, -2, -2]
+diamond 11 p0 0 purity 505/2166
+entropy [1.682717471523 +/- 4.84e-13] W proxy [12.09630482914 +/- 4.90e-12] mismatch [16.09630482914 +/- 4.90e-12]
+diamond 12 p0 4/57 purity 325/2166
+entropy [2.068158440009 +/- 1.83e-13] W proxy [14.40895064006 +/- 4.91e-12] mismatch [18.40895064006 +/- 4.91e-12]
+Sx-Sy [-0.3854409684867 +/- 3.49e-14]
+triangle 445 p0 10879/164616 purity 212324378765/11706520660992
+entropy [4.579490021436 +/- 4.99e-13] W proxy [20.31796008575 +/- 4.01e-12] mismatch [24.31796008575 +/- 4.01e-12]
+triangle 457 p0 4429/164616 purity 86821653833/11706520660992
+entropy [5.176349746867 +/- 5.38e-14] W proxy [22.70539898747 +/- 2.22e-12] mismatch [26.70539898747 +/- 2.22e-12]
+Sx-Sy [-0.5968597254304 +/- 4.78e-14]
+sigma path cycle, residual relative to asymptotic 0.5 1.3401960196 1.8243228086 -0.111386686 -0.176566041
+sigma path cycle, residual relative to asymptotic 1.0 2.8378768659 3.3871810732 -2.0053112e-07 -2.13749537e-06
+sigma path cycle, residual relative to asymptotic 2.0 4.2241714275 4.7734775719 -5.32907052e-15 -1.54321e-14
+sigma path cycle, residual relative to asymptotic 4.0 5.6104657886 6.1597719330 -2.57571742e-14 -1.36224365e-13
+box inverse spacing, count density, signed density, W, pass, adjusted time, adjusted signed density
+16 1 0.73272730 -0.52596061 -4.31152728 False impossible
+16 2 1.36058808 -0.61607958 -5.39295492 False 0.10919885 -0.42999481
+16 4 1.13794711 -0.51836780 -4.22041362 False 0.08891059 -0.45918687
+16 8 1.02232777 -0.49382265 -3.92587178 False 0.08130015 -0.48299515
+32 1 0.73565698 -0.53471995 -4.41663943 False impossible
+32 2 1.36351776 -0.62484166 -5.49809998 False 0.10950343 -0.43689867
+32 4 1.14087679 -0.52713056 -4.32556678 False 0.08913682 -0.46651468
+32 8 1.02525745 -0.50258558 -4.03102696 False 0.08153190 -0.49030139
+64 1 0.73638941 -0.53741815 -4.44901781 False impossible
+64 2 1.36425019 -0.62754003 -5.53048038 False 0.10957978 -0.43913148
+64 4 1.14160921 -0.52982897 -4.35794769 False 0.08919359 -0.46885311
+64 8 1.02598988 -0.50528400 -4.06340800 False 0.08159004 -0.49263432
+Gauss triangle unsat
+triangle cofactor unsat
+edge positivity unsat
+contact error unsat
+heat contact equivalence unsat
+cycle ambiguity sat
+cycle common shift unsat
+arbitrary measure sat
+Jensen D=.99, signed ceiling [-2.016479350854 +/- 2.32e-13]
+exact-contact count ceiling times 1e12 in 767407743655 767407743656

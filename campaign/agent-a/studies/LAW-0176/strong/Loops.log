@@ -1,0 +1,8 @@
+'Loops.join' depends on axioms: [propext]
+'Loops.loop' does not depend on any axioms
+'Loops.centreTelescopes' depends on axioms: [propext, Quot.sound]
+'Loops.centreStar' depends on axioms: [propext, Quot.sound]
+'Loops.localPotential' depends on axioms: [propext, Quot.sound]
+'Loops.tileInduction' does not depend on any axioms
+'Loops.rectangle' depends on axioms: [propext, Quot.sound]
+'Loops.normDimension' depends on axioms: [propext, Quot.sound]

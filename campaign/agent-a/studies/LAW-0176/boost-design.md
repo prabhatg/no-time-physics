@@ -1,0 +1,3 @@
+# Pre-score correction after spotting the rest-frame blind channel
+
+**REFUTED analytical forecast.** A purely magnetic field gives zero flux on every two-link loop about the rest tips. Retain those instruments as nulls, including the failed nonzero rest prediction. Without changing the field or any order, include the second existing pair of anchors (−.28,.115,0,0),(.28,−.115,0,0) and both sets of edge-disjoint cycles in the same state. Predict nonzero charge-one shift on some tilted arms. All marks are external insertions and never intermediate. Report one total equatorial entropy with the outer area πT². Retain all counts with no postselection. No score was read before this change.
