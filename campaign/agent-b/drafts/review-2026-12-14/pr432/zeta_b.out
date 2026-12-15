@@ -1,0 +1,17 @@
+zeta = Omega^2/D at selected lattice phases (t_x, t_y, t_z):
+  (0.001,0.000,0.000)  zeta = 1.000000
+  (0.100,0.000,0.000)  zeta = 1.000834
+  (0.500,0.000,0.000)  zeta = 1.021091
+  (0.785,0.000,0.000)  zeta = 1.052947
+  (1.571,0.000,0.000)  zeta = 1.227430
+  (3.142,0.000,0.000)  zeta = 1.734378
+  (0.000,3.142,0.000)  zeta = 1.734378
+  (1.571,1.571,0.000)  zeta = 1.227430
+  (3.142,3.142,3.142)  zeta = 1.734378
+exact transverse zone edge: acosh(7)^2/4 = 1.734378   (A reports equal-time variance ratio 1.73-1.74)
+small-t check zeta-1 vs t^2: ['-6.08e-09/1.00e-08', '8.35e-04/1.00e-02', '3.34e-03/4.00e-02', '7.53e-03/9.00e-02']
+
+Pitch extrapolation at fixed physical size (A's rows L=384/W=8, 576/12, 768/16), fit S = c0 + c1/W^2 + c2/W^4:
+  matched average            quadratic a->0: 1.0116   linear a->0: 1.0132
+  matched energy-dependent   quadratic a->0: 1.0497   linear a->0: 1.0513
+  original average           quadratic a->0: 1.1442   linear a->0: 1.1516
