@@ -1,0 +1,3 @@
+# Refactorization challenge
+
+The first projected static transfer shows a strong plateau-height dependence on the number of retained matter states. Add and subtract the same **constant diagonal spatial term** 2qh per site, including at the ends, on the two sides of the factorization. q=0 is the original reference, q=.5 and q=1 are new checks. The exact integral is unchanged. In the truncated model this replaces the free one-site basis by a heavier reference while the remaining spatial weight can grow along the constant mode. Compare R=8 energies, string overlap and L=8,12,16 dependence. No q is a coupling or a selected fit. Reject 10% stability across q if any ratio of largest to smallest exceeds 1.1.

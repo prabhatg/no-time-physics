@@ -1,0 +1,3 @@
+# Retarded follow-up to #407
+
+Use d=4 Poisson intervals from common.py, 48 samples per N at means 128,512,2048. Lower tip source. Compare in the rest lab and a lab boosted by ln 2 within the same history. In both labs restrict t to (0,.5], where the entire future cone is in the diamond. Empty sector scores zero. Report maximum r/t, aperture, integrated massless signal and massive tail. Mass 4 in the duration-two reference, random compact phases on every link, interference-dependent incoming phase kick .7, and pure gauge controls. Test gauge covariance, no spacelike support and physical photon qualifications separately.

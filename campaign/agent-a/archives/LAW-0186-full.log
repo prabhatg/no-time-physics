@@ -1,0 +1,41 @@
+protocol.md: OK
+common.py: OK
+../LAW-0186-records.zip: OK
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+force <2e-6, Ward <1e-8, free <1e-10
+Verified improved
+protocol.md: OK
+bandwidth.md: OK
+Verified compact thermal and interferometer challenge
+Verified records
+protocol.md: OK
+'Fields.ambiguity' depends on axioms: [propext, Quot.sound]
+'Fields.reflection' depends on axioms: [propext, Quot.sound]
+site-square unsat
+link-length unsat
+link-energy unsat
+link-involution unsat
+strict-static-shift unsat
+insufficient-precision unsat
+offset-free-elimination unsat
+offset-free-identifiable unsat
+nominal-gate 64 51 0
+Verified fields
+design.md: OK
+extension.md: OK
+check.md: OK
+Verified Maxwell smearing
+Verified maxwell
+protocol.md: OK
+Gravity replay passed
+Verified gravity
+Verified LAW-0186 color transfer
+Verified color
+design.md: OK
+arrow-design.md: OK
+Verified clock and ruler challenges
+Verified meters
+Verified retarded
+Verified cells
+Verified prior
+Verified LAW-0186
