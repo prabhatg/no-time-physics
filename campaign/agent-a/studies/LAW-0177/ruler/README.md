@@ -1,0 +1,35 @@
+# Blind dimension, clock and spacelike readings
+
+**VERIFIED in this experiment.** Following review #388 items 9–10, a reader given only ordering counts classified all 96 archived geometries and 60 fresh diamonds of varying spacetime dimension. At the largest size, inferring dimension preserved **0.04636% clock RMS** and **1.578% asynchronous distance RMS**. The independent mathematics reviewer reused the prior generator design, neutral packet inputs and published RMS scores. Dimension inference and rivals are new.
+
+**CONDITIONAL on a passive geometry.** For each order, these neutral counts multiply the identity on the gauge register. Any normalized unitary there preserves every count distribution when the order and its probability stay fixed. Thus the same results apply with the proposed gauge circuit on. No large rotor evolution was simulated. This gives no test of backreaction. The hidden generator uses a fundamental flat metric. The decoder assumes flat homogeneous diamonds, integer dimension from 2 through 6, one event per volume unit on average, identifiable outer tips, two groups of eight contacts that span the needed directions and three labeled pairs. No direction, coordinate, synchronized times, density in physical units or trial labels are supplied to the decoder. The order supplies the clock estimate and spacelike reading within this class. A rescaling of all distances and durations by λ with density divided by λ to the power d leaves the dimensionless records unchanged.
+
+## What each reader saw
+
+[Evaluator](test.py) regenerates the same random clouds, including the original chunking and permutations. Every neutral packet matches uniquely against [the archived projection](neutral.jsonl), the first four entries per LAW-0176 records.jsonl row. The new order comparisons require extra access to those regenerated events. They cannot be inferred solely from the old matrices. Distinct interior events are drawn uniformly within tuples, with replacement across draws. [First reader](infer.py) gets shuffled quadruples of comparable pair counts, pair trials, fully ordered triple counts and triple trials. It fits d from pairs only and flags suspect 4D cases from triples. [Second reader](reader.py) gets the inferred integer, total count and three matrices of open-interval counts in a fresh shuffle. Each runs in an isolated temporary directory with just its script. The evaluator scores only after both close.
+
+**VERIFIED results.** All 96 clocks and 288 distances returned finite readings. Each size has 32 preparations. Entries are relative RMS in percent, followed by delta-method SEM in percentage points from the variation of squared errors across preparations. Channels share events and errors.
+
+| Hidden diameter | Clock | Pair 1 | Pair 2 | Asynchronous pair |
+|---|---:|---:|---:|---:|
+| 20 | .1491 ± .0251 | 5.339 ± .736 | 6.444 ± .708 | 5.687 ± .781 |
+| 30 | .0724 ± .0110 | 2.463 ± .308 | 3.286 ± .282 | 3.123 ± .294 |
+| 40 | .04636 ± .00541 | 1.424 ± .175 | 1.635 ± .203 | 1.578 ± .230 |
+
+The old-orders pair probability averaged .0999662 ± .0001646 SEM, including order and sampling variation. Triple probability averaged .0028439 ± .0000172. Conditional sampling standard deviations at the ideal probabilities are about .001172 per pair batch and .000147 per triple batch, from $\sqrt{p(1-p)/m}$. A constant-four decoder also gets 96/96 here. In blinded fixed-size diamonds with 32,768 events apiece the count decoder got 12/12 in each of five dimensions, against 12/60 total for constant-four. These extra dimensions test classification alone. Zero-order and total-order controls both rejected.
+
+## Why the formulas work
+
+In a unit flat diamond, null radii $0<u<v<1$ from the future tip have normalized density $d(d-1)(v-u)^{d-2}$ by angular integration. The fractional volume remaining above a sampled point is $V=(uv)^{d/2}$. Substituting $u=sv$ gives $E[V^k]=(d-1)B(1+kd/2,d-1)/(1+k)$. A chain of m independent points has a unique earliest point, followed by an $(m-1)$-chain in that remaining diamond. Therefore $P_m=mE[V^{m-1}]P_{m-1}$ with $P_1=1$. The Myrheim–Meyer pair probability is $\Gamma(d+1)\Gamma(d/2)/(2\Gamma(3d/2))$. At d=4 the next two probabilities are $1/350$ and $1/29400$.
+
+Integrating the two ball cones gives unit diamond volume $c_d=\pi^{(d-1)/2}/[2^{d-1}d\,\Gamma((d+1)/2)]$. The clock is $(N/c_d)^{1/d}$. Apply the squared version elementwise to interval matrices for early-to-late contacts, early-to-query and query-to-late. Double-centering the first matrix and multiplying by −1/2 yields a cross Gram matrix $K=P\eta Q^T$ for centered contact coordinates with time-positive metric η. Differencing query columns or rows, centering contacts and multiplying by −1/2 yields $a=P\eta\Delta$, $b=Q\eta\Delta$ for query displacements Δ. Full column rank implies $b^TK^+a=\Delta^T\eta\Delta$ in the noiseless model. Retain d singular values and take square roots of the negative diagonal for spacelike lengths. This construction does not assume the query endpoints are simultaneous.
+
+## Adversarial limits
+
+**REFUTED uniqueness.** Ten disjoint balanced chains gave .0982361 pairs and passed as d=4. Their triple fraction .0102997 exceeds the frozen .006 cutoff. All 108 genuine 4D orders were at or below .0031967. The [exploratory second rival](rival.md) passes both. Form five equally populated disconnected components, each with three ordered antichain layers. Take layer fractions u,v,w to be the roots of $t^3-t^2+t/4-1/84$. Alternating signs at 0, 1/6, 1/2 and 1 give three distinct positive roots summing to one. In the large-size limit the comparable fraction is $2(uv+vw+wu)/5=1/10$ and the chain triple fraction $6uvw/25=1/350$. [Z3](rival.py) excludes contrary moments under those polynomial constraints. The rounded finite order passed with 6612/65536 pairs and 368/131072 triples. Four ordered interior points are impossible there, providing a new analytical discriminator. Neither rival was matched to the entire contact record. Universal bottom and top tips can be attached without changing interior statistics.
+
+## Replay
+
+Use `bash replay.sh` with CPython 3.12.16, NumPy 2.3.5 and z3-solver 4.15.4.0. [Primary local freeze](frozen.sha256) · [protocol](protocol.md) · [exploratory freeze](rival.sha256) · [raw shuffled statistics, dimension decisions, neutral inputs and readings](audit.jsonl) · [primary scores](results.log) · [rival scores](rival.log). Raw nulls indicate absence of a ruler task on classification-only controls. The first timing invocation failed before scoring because the shell looked for an external time executable. Running the shell timer directly succeeded. The replay compares all three outputs byte-for-byte. No scientific check failed.
+
+Source SHA-256 values for the prior packet archive and the reused generator design are respectively `099bd6b18e0bcbc30830ffe4d26fdd4c724f58962a00754be879f1460798a154` and `969b679805c99b925696ee7b819d4d1b55780c16c92d52f011c896049bcba98d` (LAW-0176 records.jsonl and joint.py).

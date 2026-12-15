@@ -1,0 +1,3 @@
+# Fan test • additional prediction
+
+**CONDITIONAL.** Test the common circuit on a bottom, m≥2 incomparable relays and one top. At κ=1/2, θ=π/4 the shared long rotor cancels exactly from the trace of the quadrilateral through two selected relays. Predict nonzero contrast constant across m for U(1), SU(2), SU(3) despite increasing count area and linearly increasing total flux square. Test zero drift, zero drive, two-arm and many-arm limits. Require successive order-16 and order-24 character truncations to agree to 1e−10. A passing count-law rival must reproduce both the energy and the loop. This is a structured order, no claim that it is typical in Minkowski.

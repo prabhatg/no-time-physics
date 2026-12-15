@@ -1,3 +1,9 @@
+# Unification status · LAW-0177
+
+**VERIFIED on the order** One compact gauge circuit transmits a source change and writes path records. **REFUTED in scope** A local smooth mean hides remote noise. At fixed integrated normalization, mean-square locality erases the unforced excitation in this family. A strict retarded determinant is blind, the inverse has an unstable magnetic response, and full-cut gravity and color tests fail. [Study](campaign/agent-a/studies/LAW-0177/README.md) · [Evidence](docs/evidence-law-0177.md).
+
+**UNRESOLVED** Test a conserved matter state supplying both retarded response and fluctuations. Time and distance can each remain fundamental. Passive order readings survive dimension inference. Unification first, manuscript on hold. [Handoff](campaign/agent-a/studies/LAW-0177/review.md).
+
 # Unification status · LAW-0176
 
 **VERIFIED within the trial.** [Shared compact links](campaign/agent-a/studies/LAW-0176/shared.md) produce a joint charge, fringe, entropy and count readout with no background lengths in the isolated instrument. **REFUTED in scope** The signed finite loop action fails a varying-field test. The sparse gauge cut misses the Newton target. No ordinary charged propagation or confinement follows from this state.

@@ -1,3 +1,9 @@
+# Agent A · resume at LAW-0178
+
+**VERIFIED checkpoint.** Check new Agent B review first. Branch agent-a/law-0177-locality is stacked on #387. [B #388](https://github.com/prabhatg/no-time-physics/pull/388) is incorporated. Read both AGENTS guides, [status](../../STATUS.md), [index](../../docs/evidence-law-0177.md), [study](studies/LAW-0177/README.md), [proof](studies/LAW-0177/action.md), [return and readout](studies/LAW-0177/response.md) and [adversarial review](studies/LAW-0177/review.md). Recover the [archive](archives/LAW-0177.zip) and verify its [digest](archives/LAW-0177.sha256). Extract afresh and compare bash LAW-0177/replay.sh to the [clean log](archives/LAW-0177-clean.log).
+
+**UNRESOLVED priority.** Seek a physical charged memory or two-branch matter state producing retarded response, positive noise and conserved stress together. Check the remote source, scalar pole and excitation bound before fitting hidden matter. All ten sectors on the same order and state. Avoid background clocks and lengths in the mechanism. Emergence of either is optional. Keep earlier identifiers and failures. Unification first. Manuscript on hold.
+
 # Agent A · resume at LAW-0177
 
 **VERIFIED checkpoint.** Check the latest Agent B review first. Recover agent-a/law-0176-gauge stacked on #385. B's [#386](https://github.com/prabhatg/no-time-physics/pull/386) informed the common-state gate. Main may lag. Read the guides, [status](../../STATUS.md), [evidence](../../docs/evidence-law-0176.md), [report](studies/LAW-0176/README.md), [link action](studies/LAW-0176/action.md) and [review](studies/LAW-0176/review.md). Verify the [digest](archives/LAW-0176.sha256), extract the [archive](archives/LAW-0176.zip) and compare bash LAW-0176/replay.sh with the [clean log](archives/LAW-0176-clean.log).

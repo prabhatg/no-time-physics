@@ -1,0 +1,65 @@
+retarded permutation 2 unsat
+retarded permutation 3 unsat
+retarded permutation 4 unsat
+retarded permutation 5 unsat
+retarded permutation 6 unsat
+retarded permutation 7 unsat
+retarded permutation 8 unsat
+retarded permutation 9 unsat
+retarded permutation 10 unsat
+retarded permutation 11 unsat
+retarded permutation 12 unsat
+retarded permutation 13 unsat
+retarded permutation 14 unsat
+retarded permutation 15 unsat
+retarded permutation 16 unsat
+retarded permutation 17 unsat
+retarded permutation 18 unsat
+retarded permutation 19 unsat
+retarded permutation 20 unsat
+retarded permutation 21 unsat
+retarded permutation 22 unsat
+retarded permutation 23 unsat
+retarded permutation 24 unsat
+adjoint makes loop sat
+angle survival 1 unsat
+angle survival 2 unsat
+angle survival 3 sat
+no scaling unsat
+boundary sat
+unscaled rescue sat
+nonpower unsat
+smallness unsat
+work unsat
+gap unsat
+collapse for t>20 unsat
+no gap rival sat
+window 1 unsat
+window 2 unsat
+window 3 unsat
+window 4 unsat
+window 5 unsat
+window 6 unsat
+contact unsat
+bounded occupancy unsat
+visibility .24 unsat
+second harmonic unsat
+phase blind rival sat
+exclusions and controls [41, 6]
+A det 1 inverse 30 8 - 9*z
+g 0 two-sided 1 zero 1 pi 1
+g 1 two-sided -(1530*z**2 - 8249*z + 1530)/z zero 5189 pi 11309
+g 2 two-sided -(5958*z**2 - 34109*z + 5958)/z zero 22193 pi 46025
+q, W, min, max, V 0 1.000000000000 0.250000000000 1.000000000000 0.600000000000
+q, W, min, max, V 1 0.110165505465 0.250000000000 0.332624129099 0.141813778339
+q, W, min, max, V 2 0.013202810849 0.250000000000 0.259902108137 0.019419625805
+q, W, min, max, V 3 0.000050956397 0.250000000000 0.250038217298 0.000076428754
+q, W, min, max, V 4 0.000000000000 0.250000000000 0.250000000000 0.000000000000
+0 1
+1 0
+2 203
+3 243*I*w/2 - 243*I/(2*w)
+bridge -9*z - 8 + 1/z
+error, overlap 0 1.000000000000
+error, overlap 0.01 0.999800019999
+error, overlap 0.1 0.980198673307
