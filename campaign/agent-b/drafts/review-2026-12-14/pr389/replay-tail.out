@@ -1,0 +1,39 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+VERIFIED symbol
+VERIFIED electric
+VERIFIED fan
+VERIFIED challenge
+VERIFIED length
+targets.md: OK
+--- evidence.log	2026-12-15 03:57:42.180521177 +0000
++++ -	2026-12-15 03:57:50.095844771 +0000
+@@ -3,7 +3,7 @@
+ 'LAW177.contrast' depends on axioms: [propext, Quot.sound]
+ 'LAW177.empty' depends on axioms: [propext]
+ 'LAW177.tensor' depends on axioms: [propext]
+-3.12.16 1.14.0 4.15.4
++3.13.18 1.14.0 4.15.4
+ Mellin multiplier -(s - 1)*(2*s - 3)*(2*s - 1)/3
+ linear pole, constant, quadratic 0 1 sqrt(6)*(laplace - time2)/4
+ signed contraction mismatch unsat
+python3: can't open file 'rival.py': [Errno 2] No such file or directory
+sh: 0: getcwd() failed: No such file or directory
+--- remaining steps (version strings 3.12.16->3.13.18, scipy 1.17.0->1.18.1 patched in a scratch copy)
+ruler exit 0
+targets.md: OK
+LAW-0177 mathematics checks reproduced
+VERIFIED relay and parity
+protocol.md: OK
+axial.md: OK
+search.py: OK
+certify.py: OK
+first.py: OK
+scalar audit OK
+VERIFIED cut and entropy
+protocol.md: OK
+test.py: OK
+species audit OK
+protocol.md: OK
+rival.md: OK
+LAW-0177 neutral records and rival checks reproduced
+ALLDONE
