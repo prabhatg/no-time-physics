@@ -1,0 +1,28 @@
+endpoint current unsat
+two contour response sat
+[('a', '0'), ('b', '1'), ('c', '0'), ('d', '0')]
+rescaled gains unsat
+Wick identity unsat
+spacelike scalar CAR unsat
+state occupation unsat
+diamond unsat
+current and stress improvement sat
+[('a', '1'), ('b', '1'), ('u', '2'), ('v', '0'), ('x', '1')]
+causal charge vertex unsat
+free transverse response sat
+[('a', '1'), ('b', '2'), ('p', '0'), ('q', '1'), ('w', '1'), ('x', '1'), ('y', '0'), ('z', '1')]
+rest flux pole unsat
+bounded energy via ratios unsat
+dilation rival sat
+[('a', '2'), ('b', '1'), ('c', '1'), ('d', '2')]
+three families sat
+[('a', '1'), ('b', '-4'), ('c', '2'), ('d', '-3'), ('u', '6'), ('v', '0'), ('x', '3')]
+four families sat
+[('a', '1'), ('b', '-4'), ('c', '2'), ('d', '-3'), ('u', '6'), ('v', '0'), ('x', '4')]
+mixing sat
+[('a', '1'), ('b', '-2'), ('c', '0'), ('d', '-3'), ('u', '2'), ('v', '4')]
+trace SU3 unsat
+null occupation cost unsat
+quadratic null transport unsat
+kernel bath sat
+[('a', '3/2'), ('b', '1/2')]

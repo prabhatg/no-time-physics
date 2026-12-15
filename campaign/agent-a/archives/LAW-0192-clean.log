@@ -1,0 +1,41 @@
+LAW-0192.zip: OK
+protocol.md: OK
+state/common.py: OK
+state/shared.py: OK
+Checking edge
+plan.md: OK
+tighten.md: OK
+variance.md: OK
+Dressed edge and relative-source tests verified
+Checking current
+plan.md: OK
+extra.md: OK
+96 exact finite comparisons and fresh search passed
+Checking spin
+plan.md: OK
+Verified common and separate Weyl contraction certificates and boost guards
+Checking energy
+plan.md: OK
+common.py: OK
+shared.py: OK
+cusp.md: OK
+seeds.md: OK
+stress.md: OK
+256 0 valid null witness for 01,12
+512 1 valid null witness for 01,12
+512 5 valid null witness for 01,12
+1024 2 valid null witness for 01,12
+128 full inner two 0.5141 3.5500 2.2679 stable True
+256 full inner two 1.1737 2.2326 4.4121 stable True
+512 full inner two 1.1652 2.4499 4.1842 stable True
+1024 full inner two 1.2425 1.8550 3.8748 stable False
+SJ variance, null cusp and continuum control verified
+Checking state
+ports.md: OK
+signs.md: OK
+field.md: OK
+cut.md: OK
+minimal.md: OK
+rank.md: OK
+Verified neutral loop responses and numerical phase comparison
+Verified LAW-0192
