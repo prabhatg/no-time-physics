@@ -1,0 +1,7 @@
+# Thermal and measurement gate before calculation
+
+Use the standard center symbol (m=.1, h=.25, two charge-one complex flavors), L=4,6,8, periods 12,18,32. Test spatial integer total momenta 000,100,110,200,220. Enumerate true free minima. For one resolving mode pair compare midpoint cosh energies and apparent speeds against the fine photon. Use unrestricted thermal, true common neutral projection with the complete two-flavor sea, and valence uniform temporal-phase averaging. Include the exact forward threshold as control. Require 1% speed agreement for a precision claim. Full thermal projection is predicted to retain some mixed-frequency weight. Record thermodynamics of projection and whether signed processing can be a success probability.
+
+On free oscillators build a bounded detector with charge-neutral branch labels. Cut each of four selected occupation numbers at 8 on both sides. Retain all aborts and charge the drive for work, erasing the two-path record locally where possible. Compare an externally timed Ramsey readout to a closed energy-conserving one with its battery. Include LAW-0188 packet loss, storage ledger and a 4 versus 12 delay. No externally timed readout proves emergence.
+
+At finite coupling use the common β=2 L=4 N=12 first two samples of both starts as an algebraic check only. Average an orbit of temporal holonomies with and without its determinant for local mobile-pair correlators. Compare their differences and retain any failed speed or positivity checks. No new fits and no inference of a thermal rate from four snapshots.

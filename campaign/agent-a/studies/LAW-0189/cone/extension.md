@@ -1,0 +1,3 @@
+# After Gaussian exploration • direct finite-history challenge
+
+The initial positive moment adversary concerns a local operator at zero temperature. The main experiment also has periodic L=4,6,8 and nonlocal charged-pair projectors. Add a stronger finite-box test: a positive gauge-invariant difference of spatial magnetic contours at a separation of 48 fine steps, with coefficient β/16, included in the spatial potential. Check exact invisibility at finite volume, time-transfer positivity, free infrared equality, and the axial group and commutator speed on the infinite grid. An example on an unsampled volume should distinguish it. This exploratory rival sacrifices four-axis equality and the assumed short interaction range. It is not a proposed fit.
