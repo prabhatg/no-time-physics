@@ -1,0 +1,35 @@
+### LAW-0138
+'Memory.sineMargin' depends on axioms: [propext]
+'Memory.supplement' depends on axioms: [propext]
+'Memory.score' depends on axioms: [propext, Quot.sound]
+exit 0
+### LAW-0143
+exit 0
+ .../studies/LAW-0143/comparison.png                | Bin 113002 -> 133819 bytes
+ .../agent-a => audit}/studies/LAW-0143/simulate.sh |   2 +-
+ 2 files changed, 1 insertion(+), 1 deletion(-)
+### LAW-0152
+VERIFIED independent/overlaps
+VERIFIED followups/mixed5273
+VERIFIED Lean, bounded support certificate, tables, figure and LAW-0152
+exit 0
+### LAW-0161
+VERIFIED Factor.lean
+VERIFIED physics/Kinetic.lean
+VERIFIED LAW-0161 · 61 Lean statements, 43 Z3 checks, two Cech orders and conic lift. Physical amplitudes unresolved.
+exit 0
+### LAW-0164
+supplemental.md: OK
+VERIFIED force audit, eight Z3 checks, two-source transfer and signed response windows
+VERIFIED LAW-0164. 17 Lean statements, 24 Z3 checks, exact bounds and tests at 10009 and 10039. Full matching and physical vacuum unresolved.
+exit 0
+### LAW-0167
+VERIFIED refine
+VERIFIED events
+VERIFIED 44 Z3 checks and 917504 path decisions. Model frequencies only. Microscopic origin, conserved fluctuations and emergence open.
+exit 0
+### LAW-0175
+VERIFIED limit
+VERIFIED 56 Lean results, 54 Z3 exclusions and 9 satisfiable controls
+VERIFIED 407 order witnesses, 6389 extensions, 640 fixed-N records, 288 marked pairs
+exit 0
