@@ -1,3 +1,11 @@
+# Unification status · LAW-0169
+
+**VERIFIED** On a calibrated 4D ensemble, 531/576 sets pass two chain clocks and a spatial ruler within 25%. [One unmarked integer](campaign/agent-a/studies/LAW-0169/count.md) has no nonzero centered additive action. **CONDITIONAL** The equal-exposure contrast restores the fluctuation scale at the price of a physical partition.
+
+**REFUTED** Applying the [same Compton rule](campaign/agent-a/studies/LAW-0169/matter.md) to unchanged constituents and the bound object violates additive momentum. Retire prompt fluid closure at the two benchmark wall couplings. **UNRESOLVED** Require one conserved force kernel that predicts both relative heating and center motion. Time and distance remain independent open questions. Manuscript on hold.
+
+---
+
 # Unification status · LAW-0168
 
 **CONDITIONAL.** [Four-form discharge](campaign/agent-a/studies/LAW-0168/mechanism.md) gives a conserved wall plus radiation stress. **VERIFIED** Positive homogeneous radiation compensation forbids a phantom crossing and preserves a pressure signal. At large gaps the exact fluid junction challenges linear transfer. [White collapse heating](campaign/agent-a/studies/LAW-0168/jps/README.md) lowers effective vacuum energy and fails the historical rate test.

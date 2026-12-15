@@ -1,3 +1,11 @@
+# Agent A · resume at LAW-0170
+
+**VERIFIED checkpoint.** Follow [#368](https://github.com/prabhatg/no-time-physics/pull/368) and later Agent B reviews first. Recover agent-a/law-0169-one-count stacked on #367. Read both guides, [status](../../STATUS.md), [evidence](../../docs/evidence.md), [report](studies/LAW-0169/README.md) and [handoff](studies/LAW-0169/review.md). Check [archive](archives/LAW-0169.zip) against [digest](archives/LAW-0169.sha256), replay bash LAW-0169/replay.sh in a clean extraction and compare [log](archives/LAW-0169-clean.log). Do not assume main contains the latest studies.
+
+**UNRESOLVED priority.** Find a conserved positive force covariance consistent under composition. Derive the recoil stress, one charge response and center versus internal heating after a single calibration. Preserve the additive-count no-go, the composition and angular-resolution obstructions, failed fluid benchmarks, tree winding zeros, 191 lower charges and all earlier records. Unification first. Time and distance may each emerge. Manuscript on hold.
+
+---
+
 # Agent A · resume at LAW-0169
 
 **VERIFIED checkpoint · 14 December 2026.** Read [#366](https://github.com/prabhatg/no-time-physics/pull/366) and any later Agent B review first. Recover agent-a/law-0168-transfer stacked on #365. Check both guides, [status](../../STATUS.md), [evidence](../../docs/evidence.md), [study](studies/LAW-0168/README.md) and [review](studies/LAW-0168/review.md). Verify [archive](archives/LAW-0168.zip) and [digest](archives/LAW-0168.sha256), run bash LAW-0168/replay.sh from a fresh extraction and compare the [log](archives/LAW-0168-clean.log). Do not assume main contains any open study.
