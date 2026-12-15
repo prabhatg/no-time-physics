@@ -1,0 +1,9 @@
+# LAW-0196 spectral design after review 427
+
+Keep the matched-curl Maxwell Hamiltonian from LAW-0195, pitch a=π/4, coupling squared 1/8, total physical momenta 0,2. L is axial site count, M is transverse site count on each of two sides. W=8 is the old inverse pitch parameter. Use L=M=384,512,768 with zero-mode removal. Fit a+b/(κℓ) by equal-weight least squares with ℓ=aL. Include the simultaneous interval for a from true ratio and localization brackets. A regression of lower endpoints will be labeled as a different diagnostic. Do not infer convergence from it.
+
+Subtract the proposed zero-transverse-mode quadratic image by adding σ r²/ℓ to the neutral Hamiltonian at each momentum, with r the shortest periodic relative coordinate and σ=e²/(2(aM)²). Check the sign and bound the actual energy shift using operator inequalities and a dressed localizing trial. Solve the localized moving prediction with each corrected rest energy, reference independent charged edges and common constant. Require agreement to 1% on two sizes, with 10% as a separate gate. Also test a static Coulomb image replacement if available. Distinguish the static and retarded contributions.
+
+Compare QED_L with a massive infrared prescription including the zero mode at fixed work. Freeze μℓ=2, match the finite-distance force with the electric coefficient and match the one-link work with a contact. Use the same current normalization in that prescription. Test at least two cubic sizes. At fixed L vary M separately through the flux regime. Compare moving energies where the separated charge plus background is a meaningful reference. Keep the strong thin-box self energy and failed margins.
+
+Use interval arithmetic and replay the Schur comparisons from the saved witness vectors. Numerical searches may choose better variational bounds but may not change the 1% decision rule. No asymptotic or infinite-volume identification from three boxes.

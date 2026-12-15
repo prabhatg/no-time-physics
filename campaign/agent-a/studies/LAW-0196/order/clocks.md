@@ -1,0 +1,2 @@
+## Additional calibration control
+Test all positive state-dependent multiplicative recalibrations of recorded proper durations after any change of rail energy. Use the same recalibration of the moving return window for both estimates. Require a single pair of calibration factors at fixed dimension and assigned rail parameters across the different sampling densities. Report the feasibility for individual populated histories and jointly. This tests a conditional extension beyond the original uncalibrated count and radar experiment.

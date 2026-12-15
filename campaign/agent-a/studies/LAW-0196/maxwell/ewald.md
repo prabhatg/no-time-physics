@@ -1,0 +1,3 @@
+# Signed infrared challenge
+
+After the positive soft comparison, test the signed sum minus integral in a continuum soft approximation. Keep the bare group derivative at half partition, transverse projector, forward and backward directions, linear soft denominator and continuous heat regularization. Compute the leading missing two-charge energy in the cube by Poisson summation with a bounded tail. Assume cancellation of the leading term on the neutral branch and no transverse rest term. Test whether adding this term to the static bulk correction is enough to reach 1%. No claim on higher orders or the finite part.

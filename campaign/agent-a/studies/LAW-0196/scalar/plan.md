@@ -1,0 +1,5 @@
+# Scalar cap challenge, fixed before the new solves
+
+Use LAW-0195 code 2 on W=8, h=1 and 1/2, zero added contact. Compare X=3,5,7 with the same rest calibration, even single through X−1 and odd single through X, minimizing over all threshold splits. Repeat at L=8 and 16 at minimum. Attempt larger volumes and explicitly mark any compression or uncertified data. Preserve the L=48,64 prior controls. No tuning to the moving branch.
+
+Primary S is the measured P=2 gap divided by the LAW-0195 regime target (matched periodic contact for κℓ<10, relativistic kinematics otherwise). Also give the raw kinematic ratio. Report both successive changes. Predict S∞ only for a contraction |r|<4/5, r=(S7−S5)/(S5−S3), by summing the geometric continuation S7+(S7−S5)r/(1−r). This is conditional on that continuation. Three caps alone do not certify its validity or convergence. Count success only if the measured interval is inside [0.99,1.01]. Report a persistent large excess when the lower endpoint exceeds 1.10. Do not transfer a finite-box conclusion to a different box or to an untruncated field theory.

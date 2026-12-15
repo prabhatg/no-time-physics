@@ -1,0 +1,8 @@
+'Pole.residue' depends on axioms: [propext, Quot.sound]
+'Pole.cancel' does not depend on any axioms
+'Pole.budget' depends on axioms: [propext, Quot.sound]
+'Pole.signedGram' depends on axioms: [propext, Quot.sound]
+'Images.bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Images.staticExclusion' depends on axioms: [propext, Quot.sound]
+'Images.spectralWeight' depends on axioms: [propext, Quot.sound]
+'Images.sumBudget' depends on axioms: [propext, Quot.sound]
