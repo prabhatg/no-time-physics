@@ -1,0 +1,19 @@
+Z3 4.15.4
+gap-step unsat
+fermion-seed unsat
+boundary-offset unsat
+gravity-offset sat
+[('a', '0'), ('b', '-1/48'), ('x', '0'), ('y', '1')]
+face-count unsat
+single-constant unsat
+material-offset sat
+[('a', '0'), ('b', '1'), ('x', '1'), ('y', '2')]
+closed-cycle unsat
+missing-battery sat
+[('x', '1'), ('y', '0'), ('z', '0'), ('v', '-1')]
+gauss-2 unsat
+plate-2 unsat
+gauss-3 unsat
+plate-3 unsat
+gauss-8 unsat
+plate-8 unsat

@@ -1,0 +1,5 @@
+# Grounded film audit
+
+Read the parent design and LAW-0181 gravity and vacuum audits first. Keep the parent parameters. Distinguish exact finite identities from a free-field diagnostic. At W=2,3 predict the grounded electrostatic inverse, its first parallel momentum and long-wavelength limit, the induced electrode charge and weak electric heat proxies on a boundary link. Vary L and W separately. Compare rD and rC to 1 and −.5 at r=1,4,16, flag 1% failures. Bound the shared-count inference and test curvature and volume counterterms.
+
+Test a pressure difference across consecutive widths by the centered second difference of minus log Z per plane three-volume about W=2,3, with W=1 empty interior. Evaluate the Gaussian photon and free sea on the parent boxes and larger controls. Check the zero mode and compare sign and magnitude. Require invariance under affine shifts. Give a full compact bound, account for wall supports and local heat and work, and check energy bookkeeping and ambiguity using Z3. No fits or promotion of this saddle to a full compact measurement.

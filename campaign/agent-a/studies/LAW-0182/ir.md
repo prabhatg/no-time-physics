@@ -1,0 +1,3 @@
+## Infrared extension
+
+The nonzero mass test can stop a logarithmic flow. After seeing the finite-mass flow, keep the square mass fixed at .10652 and lower the Wilson bare mass through .01, .001, .0001, .00001. Predict the leading log coefficients for magnetic and electric inverse kernels η/(6π²) and 1/(6ηπ²) by scaling the small-momentum Wilson integral. Check the last decade slopes within 1%, time Ward residual below 1e−6, two quadratures. Hold the carrier axis factor η=.8 fixed, λ=.5 and K_s=1,K_t=1/.81. If the quadratic photon approaches the carrier speed, test whether the electric strength stays finite. This is a Hessian diagnostic, no simultaneous fermion self-energy or mass tuning.

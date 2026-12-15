@@ -1,0 +1,5 @@
+# Grounded color challenge • frozen before evaluation
+
+Keep the LAW-0182 planes, one fundamental, one face boson, m=.1, control .4. First check global endpoint charges and whether the photon reader continues to project on a single weak color wave. Use an explicit commuting traceless generator with integer weights 1,1,−2 and a U(1) unit charge. Contrast singlet and adjoint and test multiparticle thresholds of the massless Gaussian rival at the first two momenta on L=4,6.
+
+Then isolate boundary and confinement effects in the electric reduction with independent columns, static external sources, no sea, and the same temporal x plaquette weight. Derive exact finite W energies for direct, through and boundary strings and disconnected thresholds. Compare U(1), SU(3) fundamental and adjoint by fusion enumeration at W=2,3,4,6,8,12. Seek an all-W bound in Z3. Separate ground-sector minimization from actual operator overlap. Require a comparison in the same endpoint sector and with the same total momentum before attributing a gap deficit to binding. No speed, phase or screening claim for the full dynamical system from an electric reduction.

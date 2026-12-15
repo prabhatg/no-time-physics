@@ -1,3 +1,9 @@
+# Unification status · LAW-0182
+
+The [ten-sector study](campaign/agent-a/studies/LAW-0182/README.md) and [evidence](docs/evidence-law-0182.md) give a short-distance force and mobile-charge correlations. The direct effective inverse coupling is 53.55 ± 1.86 on the side-four box. Quadratic calibration fails. Imposed equal axes protect regular gapless slopes. Unequal axes do not converge to one speed at finite strength in the tested reductions.
+
+**LAW-0183** should compare bulk spectra while removing the compensator and independently vary temporal extent, spatial size and wall distance. Require finite long-range force and include carrier self-energy. Time and distance remain independent questions. All earlier failures stand. Manuscript stays on hold.
+
 # Unification status · LAW-0181
 
 **VERIFIED in the proposed finite system.** One positive transfer gives mobile charge and a moving magnetic loop. It adds charged fields on every oriented plane and assumes equal axis weights. **CONDITIONAL** Weak-field and free massless slopes match as the inferred electric coupling vanishes. [Study](campaign/agent-a/studies/LAW-0181/README.md) · [Evidence](docs/evidence-law-0181.md).
