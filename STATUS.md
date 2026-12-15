@@ -1,3 +1,11 @@
+# Unification status · LAW-0171
+
+**VERIFIED** A [variance bound](campaign/agent-a/studies/LAW-0171/action.md) excludes direct identification of restricted flat horizon snapshots with the scalar clock's entropy current. Counts alone cannot specify modular flow. **REFUTED for the tested rival** Causal volume feedback retains 31.74% endpoint RMS. A single HT offset is constant within a history.
+
+**CONDITIONAL** One [scalaron action](campaign/agent-a/studies/LAW-0171/README.md) ties the cosmological amplitude to tensor strain and tidal heating. An exploratory high-frequency transfer uses isolated decays. **UNRESOLVED** Microscopic geometry, SM couplings, plasma corrections, autonomous clocks and spatial emergence. Manuscript on hold.
+
+---
+
 # Unification status · LAW-0170
 
 **VERIFIED under the stated assumptions.** [Exact additive grouping](campaign/agent-a/studies/LAW-0170/universal/README.md) requires a linear plus quadratic mass variance. A [stationary Lorentz-invariant conserved stress](campaign/agent-a/studies/LAW-0170/spectrum.md) with positive tempered spectrum, excluding the constant mode, has fixed-resolution cone trace rms at most of order L^(−5/2). The count scaling L^(−2) fails in this class.

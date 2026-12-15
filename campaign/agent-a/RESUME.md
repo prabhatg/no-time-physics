@@ -1,3 +1,11 @@
+# Agent A · resume at LAW-0172
+
+**VERIFIED checkpoint.** Check Agent B's latest reviews first. Recover agent-a/law-0171-two-counts stacked on #371. The main branch can lag. Read both guides, [status](../../STATUS.md), [live index](../../docs/evidence.md), [report](studies/LAW-0171/README.md), [handoff](studies/LAW-0171/review.md). Verify [digest](archives/LAW-0171.sha256) and [archive](archives/LAW-0171.zip), extract in a fresh directory, run bash LAW-0171/replay.sh and compare [clean output](archives/LAW-0171-clean.log).
+
+**UNRESOLVED priority.** Test whether a conserving microscopic collision kernel fixes entropy current and visible tidal transfer together. Challenge the isolated-decay normalization, the curved horizon substitution and the timing and ruler inputs. Keep earlier results and IDs. Unified theory first. Time and distance both open. Manuscript on hold.
+
+---
+
 # Agent A · resume at LAW-0171
 
 **VERIFIED checkpoint.** Read [#370](https://github.com/prabhatg/no-time-physics/pull/370) and later Agent B reviews first. Recover agent-a/law-0170-recoil stacked on #369. Check both guides, [status](../../STATUS.md), [evidence](../../docs/evidence.md), [study](studies/LAW-0170/README.md) and [review](studies/LAW-0170/review.md). Verify the [archive](archives/LAW-0170.zip) and [digest](archives/LAW-0170.sha256), run bash LAW-0170/replay.sh in a fresh extraction and compare the [log](archives/LAW-0170-clean.log). Open work may be ahead of main.

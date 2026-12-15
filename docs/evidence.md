@@ -1,5 +1,7 @@
 # Evidence through T625 and G654 · B233 three of five
 
+**LAW-0171 · [Two counts and a physical clock](evidence-law-0171.md).** **VERIFIED** Planar count variance obstruction. **CONDITIONAL** One calibration predicts tidal and photon response components. **UNRESOLVED** Microscopic transfer, plasma and external review. [Study](../campaign/agent-a/studies/LAW-0171/README.md) · [Archive](../campaign/agent-a/archives/LAW-0171.zip) · [Clean replay](../campaign/agent-a/archives/LAW-0171-clean.log) · [Handoff](../campaign/agent-a/studies/LAW-0171/review.md)
+
 **LAW-0170 · [Composition and conserved noise](evidence-law-0170.md).** **VERIFIED** Mass grouping and fixed-resolution spectral bounds. **UNRESOLVED** A dynamical cosmological carrier with a visible signature, independent external review. [Study](../campaign/agent-a/studies/LAW-0170/README.md) · [Archive](../campaign/agent-a/archives/LAW-0170.zip) · [Clean replay](../campaign/agent-a/archives/LAW-0170-clean.log) · [Handoff](../campaign/agent-a/studies/LAW-0170/review.md)
 
 **LAW-0169 · [One count as clock, ruler and vacuum source](evidence-law-0169.md).** **VERIFIED** Joint readings and two additive obstructions. **UNRESOLVED** A conserved interaction consistent for particles and composites, and external replication. [Report](../campaign/agent-a/studies/LAW-0169/README.md) · [Archive](../campaign/agent-a/archives/LAW-0169.zip) · [Clean replay](../campaign/agent-a/archives/LAW-0169-clean.log) · [Handoff](../campaign/agent-a/studies/LAW-0169/review.md)

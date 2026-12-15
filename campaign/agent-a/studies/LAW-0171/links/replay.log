@@ -1,0 +1,19 @@
+protocol.md: OK
+VERIFIED cap, mean, overlap -pi*(-t + x)**3*(5*t + 3*x)/48 sqrt(3)/10 -pi*(d - h - 1)**3*(d**2 + d*h + d - 2*h**2 + 4*h - 2)/(48*d)
+VERIFIED Z3 unsat disjoint
+VERIFIED Z3 unsat shared
+VERIFIED Z3 unsat positive
+VERIFIED Z3 unsat Poisson as exponential in count
+VERIFIED commutator Matrix([[0, 1/2], [-1/2, 0]])
+CONDITIONAL order 8 connected 0.029611379 F 1.1709614 sqrt(F) 1.0821097 c 36.275987
+CONDITIONAL order 12 connected 0.029619218 F 1.1710066 sqrt(F) 1.0821306 c 36.275987
+CONDITIONAL order 16 connected 0.029620572 F 1.1710145 sqrt(F) 1.0821342 c 36.275987
+CONDITIONAL order 20 connected 0.029620951 F 1.1710166 sqrt(F) 1.0821352 c 36.275987
+VERIFIED finite-age gradient and joint covariance
+CONDITIONAL F*c 42.479785 area RMS coefficient 2.6001669
+CONDITIONAL T/ell 1 retention 0.4469525 covariance/mean 1.4493897
+CONDITIONAL T/ell 2 retention 0.99999975 covariance/mean 0.50000409
+CONDITIONAL T/ell 4 retention 1 covariance/mean 0.5
+VERIFIED rational cut bounds B0 < 57, B3 < 1.34235e-31, covariance < 3e-15 per area unit
+VERIFIED Z3 decay and rational PSD bounds
+CONDITIONAL 4km planar estimator ASD upper 7.95265e-58 per sqrt Hz
