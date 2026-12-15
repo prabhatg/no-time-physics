@@ -1,0 +1,79 @@
+beat bracket ppm 800434 800437
+d n A B+ B- C 2 128 25 14 13 5
+linear click_ppm 118212 four_ppm 84 0010 0000
+rival click_ppm 92982 four_ppm 66 1010 1010
+program click_ppm 118056 four_ppm 84 0010 0000
+kinetic click_ppm 93561 four_ppm 66 1010 1010
+kin-program click_ppm 93387 four_ppm 66 1010 1010
+off click_ppm 0 four_ppm 0 0000 0000
+linear minus rival ppm 25229
+d n A B+ B- C 2 256 57 28 27 13
+linear click_ppm 133276 four_ppm 137 0000 0000
+rival click_ppm 104997 four_ppm 108 1111 1111
+program click_ppm 133188 four_ppm 137 0000 0000
+kinetic click_ppm 105647 four_ppm 108 1111 1111
+kin-program click_ppm 105549 four_ppm 108 1111 1111
+off click_ppm 0 four_ppm 0 0000 0000
+linear minus rival ppm 28277
+d n A B+ B- C 2 512 121 54 54 30
+linear click_ppm 140681 four_ppm 169 0000 0000
+rival click_ppm 110918 four_ppm 133 1111 1111
+program click_ppm 140635 four_ppm 169 0000 0000
+kinetic click_ppm 111603 four_ppm 134 1111 1111
+kin-program click_ppm 111552 four_ppm 134 1111 1111
+off click_ppm 0 four_ppm 0 0000 0000
+linear minus rival ppm 29761
+d n A B+ B- C 2 1024 228 123 113 62
+linear click_ppm 133028 four_ppm 176 0110 0100
+rival click_ppm 104778 four_ppm 139 1111 1111
+program click_ppm 133007 four_ppm 176 0110 0100
+kinetic click_ppm 105427 four_ppm 140 1111 1111
+kin-program click_ppm 105403 four_ppm 140 1111 1111
+off click_ppm 0 four_ppm 0 0000 0000
+linear minus rival ppm 28249
+d n A B+ B- C 4 128 3 0 3 0
+linear click_ppm 14983 four_ppm 0 0000 0000
+rival click_ppm 11642 four_ppm 0 0000 0000
+program click_ppm 9612 four_ppm 0 0000 0000
+kinetic click_ppm 11718 four_ppm 0 0000 0000
+kin-program click_ppm 5865 four_ppm 0 1000 1000
+off click_ppm 0 four_ppm 0 0000 0000
+linear minus rival ppm 3340
+d n A B+ B- C 4 256 8 1 0 1
+linear click_ppm 19874 four_ppm 0 0100 0100
+rival click_ppm 15448 four_ppm 0 0100 0100
+program click_ppm 12770 four_ppm 0 0100 0100
+kinetic click_ppm 15548 four_ppm 0 0100 0100
+kin-program click_ppm 7797 four_ppm 0 1000 1000
+off click_ppm 0 four_ppm 0 0000 0000
+linear minus rival ppm 4426
+d n A B+ B- C 4 512 25 7 6 1
+linear click_ppm 30839 four_ppm 0 0000 0000
+rival click_ppm 23998 four_ppm 0 0000 0000
+program click_ppm 19863 four_ppm 0 0000 0000
+kinetic click_ppm 24153 four_ppm 0 0000 0000
+kin-program click_ppm 12144 four_ppm 0 1010 1010
+off click_ppm 0 four_ppm 0 0000 0000
+linear minus rival ppm 6841
+d n A B+ B- C 4 1024 47 13 9 2
+linear click_ppm 28997 four_ppm 0 0000 0000
+rival click_ppm 22558 four_ppm 0 0000 0000
+program click_ppm 18673 four_ppm 0 0000 0000
+kinetic click_ppm 22704 four_ppm 0 0000 0000
+kin-program click_ppm 11414 four_ppm 0 1010 1010
+off click_ppm 0 four_ppm 0 0000 0000
+linear minus rival ppm 6439
+totals linear 1 0 2 2 0
+totals linear -1 0 2 0 0
+totals rival 1 4 4 4 3
+totals rival -1 4 4 4 3
+totals program 1 0 2 2 0
+totals program -1 0 2 0 0
+totals kinetic 1 4 4 4 3
+totals kinetic -1 4 4 4 3
+totals kin-program 1 8 3 6 3
+totals kin-program -1 8 3 6 3
+totals off 1 0 0 0 0
+totals off -1 0 0 0 0
+totals counts 1 6 3 7 3
+totals counts -1 6 4 7 4

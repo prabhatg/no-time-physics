@@ -1,0 +1,3 @@
+# Sensitivity after scoring the first-hit meter
+
+Exploratory bound with the same linear collision. Ask whether even a billion moving preparations (fixed or mixed among these eight histories, no energy spectroscopy, only classical record clicks including silence and the record of first arrival) can discriminate the previously scored forward and crossed face kernels with success above 60% for equiprobable hypotheses. Grant access to the hypothetical later attempts after a hit for an upper bound. Also quantify one-shot four-record coincidences with four sources and the independent-preparation budget for linear versus rival. This distinguishes calibration sensitivity from sensitivity to the physics.

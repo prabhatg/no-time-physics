@@ -1,0 +1,3 @@
+# Nonzero-coupling extension after the neutral-pulse test
+
+Given a nonzero eighth Fourier coefficient on the flat-link configuration, try to show the canonical Hamiltonian with dynamical links violates a strict signal delay on the physical subspace. No projection, any finite charge. Use unrestricted gauge-invariant smooth preparations, a local impulsive mass perturbation and a remote neutral mass readout. Compare with nearest-neighbor matter, varying initial gauge momenta, keeping full Gauss law. Test for a nonzero third derivative, no claim of an interacting-vacuum signal or finite-resolution detector. A nonzero coefficient falsifies exact delay, even if highly suppressed. No threshold on approximate causality.
