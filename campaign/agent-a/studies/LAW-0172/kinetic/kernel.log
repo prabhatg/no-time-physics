@@ -1,0 +1,27 @@
+VERIFIED Z3 unsat pair sum
+VERIFIED Z3 unsat quadrupole
+VERIFIED Z3 unsat octupole
+VERIFIED Z3 unsat even gap
+VERIFIED Z3 unsat odd gap
+VERIFIED Z3 unsat coercivity
+VERIFIED Z3 unsat parallel null
+VERIFIED Z3 unsat FDT real scalar
+VERIFIED d3/gamma, c1, c2 31/56 89/28
+CONDITIONAL k/gamma, t, L, real, imag, error 0 1/10 20 [1.0000000000 +/- 1e-15] 0 0
+CONDITIONAL k/gamma, t, L, real, imag, error 0 4/5 20 [1.0000000000 +/- 3e-16] 0 0
+CONDITIONAL ratio A/B [1.00000000 +/- 1e-13]
+CONDITIONAL k/gamma, t, L, real, imag, error 1/10 1/10 25 [0.98777580737 +/- 3.50e-12] [0.098092721737 +/- 4.21e-13] [5.36e-30 +/- 3.50e-33]
+CONDITIONAL k/gamma, t, L, real, imag, error 1/10 4/5 25 [0.98966625687 +/- 1.65e-12] [0.098908243636 +/- 2.03e-13] [4.43e-55 +/- 2.05e-58]
+CONDITIONAL ratio A/B [0.998089811 +/- 9.67e-11]
+CONDITIONAL k/gamma, t, L, real, imag, error 1 1/10 60 [0.54857996251 +/- 1.58e-12] [0.45668710586 +/- 5.32e-13] [7.27e-26 +/- 3.58e-29]
+CONDITIONAL k/gamma, t, L, real, imag, error 1 4/5 60 [0.50569724115 +/- 2.75e-12] [0.47981020146 +/- 1.86e-12] [3.61e-80 +/- 1.60e-83]
+CONDITIONAL ratio A/B [1.08479920 +/- 2.58e-10]
+CONDITIONAL k/gamma, t, L, real, imag, error 10 1/10 160 [0.018906569386 +/- 3.60e-13] [0.12027043973 +/- 2.00e-12] [7.23e-22 +/- 3.36e-25]
+CONDITIONAL k/gamma, t, L, real, imag, error 10 4/5 160 [0.020886829773 +/- 7.91e-14] [0.11126595653 +/- 3.38e-12] [6.00e-82 +/- 4.65e-85]
+CONDITIONAL ratio A/B [0.905190955 +/- 1.30e-10]
+CONDITIONAL k/gamma, t, L, real, imag, error 100 1/10 520 [0.00021709315037 +/- 4.76e-15] [0.012489669009 +/- 1.97e-13] [1.51e-23 +/- 3.96e-27]
+CONDITIONAL k/gamma, t, L, real, imag, error 100 4/5 520 [0.00047147766181 +/- 2.79e-15] [0.012308238801 +/- 8.40e-14] [1.06e-81 +/- 4.69e-84]
+CONDITIONAL ratio A/B [0.460452675 +/- 4.45e-10]
+CONDITIONAL k/gamma, orthogonal ray NN A,B and ratio 1 [5.54217002 +/- 1.26e-9] [5.11865851 +/- 5.04e-10] [1.08273877 +/- 5.15e-10]
+CONDITIONAL k/gamma, orthogonal ray NN A,B and ratio 10 [0.977319090 +/- 1.09e-10] [0.603244349 +/- 3.04e-11] [1.62010484 +/- 7.02e-10]
+CONDITIONAL k/gamma, orthogonal ray NN A,B and ratio 100 [0.104650580 +/- 8.39e-11] [0.0602055955 +/- 2.46e-11] [1.73822016 +/- 3.30e-9]

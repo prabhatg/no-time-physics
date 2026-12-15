@@ -1,0 +1,31 @@
+protocol.md: OK
+requirements.txt: OK
+model.py: OK
+records-design.md: OK
+joint-design.md: OK
+order-design.md: OK
+cell-design.md: OK
+mode-design.md: OK
+VERIFIED 57 Lean results
+VERIFIED horizon
+VERIFIED collision
+VERIFIED joint
+VERIFIED transfer
+VERIFIED cert
+VERIFIED audit
+VERIFIED mode
+VERIFIED subspace
+VERIFIED oscillator
+protocol.md: OK
+VERIFIED entropy collision checks, eight Z3 exclusions
+protocol.md: OK
+VERIFIED angular kernel, TT and null transfer and eight Z3 exclusions
+protocol.md: OK
+VERIFIED thermal transfer, normalized pair comparison and three Z3 exclusions
+protocol.md: OK
+VERIFIED scalar and decorated spinor means, six Z3 exclusions
+VERIFIED Z3 60 exclusions and 5 controls
+VERIFIED 288 paired order-only ruler cases
+protocol.md: OK
+VERIFIED 1728 exact longest chains, three tie rules and fitted diagnostics
+VERIFIED chart. Physics identification and independent external review remain open.

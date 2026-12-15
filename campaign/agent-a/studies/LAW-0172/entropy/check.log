@@ -1,0 +1,22 @@
+VERIFIED standardized cumulant rates kappa_i/m [1, 2, -m**2 - 6*m + z**2, 3*m**3 + 12*m**2 - 3*m*z**2 - 12*m + 2*z**2]
+VERIFIED unitary resonant block and Gibbs ratio
+VERIFIED Z3 edge score deformation unsat
+VERIFIED Z3 edge Fisher identity unsat
+VERIFIED Z3 strict bound from covariance unsat
+VERIFIED Z3 clock excess after randomizing attempts unsat
+VERIFIED Z3 mean drift demanded by equality unsat
+VERIFIED Z3 finite trial infeasible g=1 unsat
+VERIFIED Z3 finite trial g=2 needs partial swap unsat
+VERIFIED Z3 third cumulant at two nats unsat
+CONDITIONAL z,g,m,alpha 1.000000000 2.000000000 [0.1639534137 +/- 3.87e-11] [0.7095750987 +/- 7.73e-12]
+Pplus,Pminus,Pnull,Poisson ratio [0.2593704815 +/- 4.63e-11] [0.09541706781 +/- 2.40e-12] [0.6452124506 +/- 4.62e-11] [2.163953414 +/- 2.62e-10]
+k3/m,k4/m,attempts per e-fold,skewness over one nominal e-fold [-0.01060120431 +/- 1.53e-12] [-0.1235109852 +/- 1.49e-11] [5.811886562e+9 +/- 0.0639] [-1.214203316e-7 +/- 2.06e-17]
+CONDITIONAL z,g,m,alpha 2.000000000 2.000000000 [0.6260705710 +/- 1.34e-12] [0.8220527509 +/- 3.40e-11]
+Pplus,Pminus,Pnull,Poisson ratio [0.3620308305 +/- 1.69e-11] [0.04899554498 +/- 3.83e-12] [0.5889736245 +/- 3.31e-11] [2.626070571 +/- 1.36e-12]
+k3/m,k4/m,attempts per e-fold,skewness over one nominal e-fold [-0.1483877859 +/- 3.75e-11] [-1.585929334 +/- 2.66e-10] [1.521998775e+9 +/- 0.0182] [-1.699551639e-6 +/- 3.71e-16]
+CONDITIONAL z,g,m,alpha [36.27598728 +/- 4.69e-9] 64.00000000 [34.27598728 +/- 4.69e-9] [0.9743942077 +/- 4.04e-11]
+Pplus,Pminus,Pnull,Poisson ratio [0.9448671105 +/- 4.22e-11] [1.663066551e-16 +/- 1.03e-26] [0.05513288954 +/- 2.18e-12] [36.27598728 +/- 4.69e-9]
+k3/m,k4/m,attempts per e-fold,skewness over one nominal e-fold [-64.55197457 +/- 6.33e-10] [1809.270812 +/- 1.25e-7] [27800180.76 +/- 3.78e-3] [-0.0007393426188 +/- 4.34e-14]
+CONDITIONAL z,g,m,alpha 2.000000000 1.000000000 [0.6260705710 +/- 1.34e-12] [1.159585809 +/- 7.49e-11]
+REFUTED g=1 at z=2
+z=2 exp(2) check [7.389056099 +/- 6.94e-11]

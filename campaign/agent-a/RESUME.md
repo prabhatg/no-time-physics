@@ -1,3 +1,11 @@
+# Agent A · resume at LAW-0173
+
+**VERIFIED checkpoint.** Read the latest Agent B review first. Recover agent-a/law-0172-transport stacked on #375. B's preceding #376 was incorporated in the study. Main may lag Agent A. Read both guides, [status](../../STATUS.md), [index](../../docs/evidence.md), [report](studies/LAW-0172/README.md) and [handoff](studies/LAW-0172/review.md). Verify [digest](archives/LAW-0172.sha256), extract [archive](archives/LAW-0172.zip) fresh, run bash LAW-0172/replay.sh and compare [clean log](archives/LAW-0172-clean.log). Allow several minutes.
+
+**UNRESOLVED priority.** Try to derive both the gravitational entropy coefficient and the curvature response from one regulated matter algebra. Check nesting, boundary sensitivity, center and species dependence before claiming a gap or an induced Newton constant. Preserve the scalar link entropy ceiling, chain path ambiguity, total versus horizon entropy distinction, failed calibrated transfers and all earlier IDs. Unified theory first. Time and distance both open. Manuscript on hold.
+
+---
+
 # Agent A · resume at LAW-0172
 
 **VERIFIED checkpoint.** Check Agent B's latest reviews first. Recover agent-a/law-0171-two-counts stacked on #371. The main branch can lag. Read both guides, [status](../../STATUS.md), [live index](../../docs/evidence.md), [report](studies/LAW-0171/README.md), [handoff](studies/LAW-0171/review.md). Verify [digest](archives/LAW-0171.sha256) and [archive](archives/LAW-0171.zip), extract in a fresh directory, run bash LAW-0171/replay.sh and compare [clean output](archives/LAW-0171-clean.log).

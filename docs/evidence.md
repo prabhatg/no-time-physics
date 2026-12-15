@@ -1,5 +1,7 @@
 # Evidence through T625 and G654 · B233 three of five
 
+**LAW-0172 · [Matter and entropy on causal links](evidence-law-0172.md).** **VERIFIED** Scalar endpoint entropy ceiling and finite-order comparisons. **UNRESOLVED** Common origin of gravity, states, clocks and matter. [Study](../campaign/agent-a/studies/LAW-0172/README.md) · [Archive](../campaign/agent-a/archives/LAW-0172.zip) · [Clean replay](../campaign/agent-a/archives/LAW-0172-clean.log) · [Handoff](../campaign/agent-a/studies/LAW-0172/review.md)
+
 **LAW-0171 · [Two counts and a physical clock](evidence-law-0171.md).** **VERIFIED** Planar count variance obstruction. **CONDITIONAL** One calibration predicts tidal and photon response components. **UNRESOLVED** Microscopic transfer, plasma and external review. [Study](../campaign/agent-a/studies/LAW-0171/README.md) · [Archive](../campaign/agent-a/archives/LAW-0171.zip) · [Clean replay](../campaign/agent-a/archives/LAW-0171-clean.log) · [Handoff](../campaign/agent-a/studies/LAW-0171/review.md)
 
 **LAW-0170 · [Composition and conserved noise](evidence-law-0170.md).** **VERIFIED** Mass grouping and fixed-resolution spectral bounds. **UNRESOLVED** A dynamical cosmological carrier with a visible signature, independent external review. [Study](../campaign/agent-a/studies/LAW-0170/README.md) · [Archive](../campaign/agent-a/archives/LAW-0170.zip) · [Clean replay](../campaign/agent-a/archives/LAW-0170-clean.log) · [Handoff](../campaign/agent-a/studies/LAW-0170/review.md)
