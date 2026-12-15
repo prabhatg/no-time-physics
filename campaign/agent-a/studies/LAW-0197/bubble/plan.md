@@ -1,0 +1,5 @@
+# LAW-0197 · Backward ordering benchmark
+
+Lock B's one-dimensional equal-mass contact toy, infinite integral, no cutoff, m=1. Compare forward only against both time orderings at the same rest energies as zscale_b.py, plus E0=1. Within each branch the strength comes from that branch's rest pole and is then held fixed in motion. Include P=2 and a separate P=4 reading. Demand S=1 exactly for the full infinite integral and certify the sign and weak-binding coefficient with no fit. Include κ=.015,.045,.135 and compare to the one-percent band. Challenge the inference from covariance with a periodic box and a momentum cutoff, and ask which changes can mimic the restoration. Do not equate the toy and the finite Maxwell or scalar Hamiltonians.
+
+Prove the invariant change of variable under explicit analytic integration rules in Lean. Use Arb for independent endpoint verification, Z3 for the scalar identities. Retain failed controls and record inputs. No scientific role for numerical root proposals.

@@ -1,0 +1,3 @@
+# Nonzero background check
+
+Replace the earlier flat ring deletion test by a reduced two-axis face lattice (3×3) threaded by a single fine-link phase i and unit mass squared. Retain both paths to a corner of the two-face. Test the inverse Ward identity, both time orderings, contact, and the force in the covariant translation variation at a nontrivial background. Repeat with no phase and require the torque to vanish there. Test omission of both orderings individually and of the contact for every case where a gradient has nonzero response. This concerns the minimal kernel before source pullback.

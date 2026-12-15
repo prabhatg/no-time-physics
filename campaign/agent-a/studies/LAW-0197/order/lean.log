@@ -1,0 +1,15 @@
+'Closure.shear' does not depend on any axioms
+'Closure.dual' depends on axioms: [propext]
+'Closure.horizon' depends on axioms: [propext, Quot.sound]
+'Closure.kms' depends on axioms: [propext, Quot.sound]
+'Closure.signed' depends on axioms: [propext, Quot.sound]
+'Closure.antiparticleOnly' depends on axioms: [propext, Quot.sound]
+'Closure.wickIm' depends on axioms: [propext, Quot.sound]
+'Closure.wickReverse' depends on axioms: [propext, Quot.sound]
+'Flux.flux' depends on axioms: [propext, Quot.sound]
+'Flux.interior' depends on axioms: [propext, Quot.sound]
+'Flux.cut' depends on axioms: [propext, Quot.sound]
+'Contour.commutator' does not depend on any axioms
+'Contour.causal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Contour.ward' depends on axioms: [propext, Quot.sound]
+'Contour.endpoints' depends on axioms: [propext, Quot.sound]

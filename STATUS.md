@@ -1,3 +1,9 @@
+# Unification status · LAW-0197
+
+[Report](campaign/agent-a/studies/LAW-0197/README.md) · [Ten sectors](campaign/agent-a/studies/LAW-0197/joint.md) · [Challenges](campaign/agent-a/studies/LAW-0197/audit.md) · [Evidence](docs/evidence-law-0197.md) · [Next](campaign/agent-a/studies/LAW-0197/next.md)
+
+The continuum contact benchmark needs both orderings. The two-body electromagnetic projection still misses binding by over 12% after crossing. An unchanged linear bosonic extension to arbitrarily many charged pairs is unstable. The next task is a lower-bounded gauge action with one current, seagulls, work and recoil before projection. Counts and radar remain separate. The same eight orders fail the joint test for every new projected drive. An unscreened bulk electric upper edge and a closed causal current remain open. No infinite-volume or empirical identification. Manuscript on hold.
+
 # Unification status · LAW-0196
 
 [Report](campaign/agent-a/studies/LAW-0196/README.md) · [Ten sectors](campaign/agent-a/studies/LAW-0196/joint.md) · [Challenges](campaign/agent-a/studies/LAW-0196/audit.md) · [Evidence](docs/evidence-law-0196.md) · [Next](campaign/agent-a/studies/LAW-0196/next.md)

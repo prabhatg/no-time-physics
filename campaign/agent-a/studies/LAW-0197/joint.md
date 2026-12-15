@@ -1,0 +1,24 @@
+# Ten sectors on shared records
+
+[Checks](ledger.py) · [Results](ledger.log) · [Crossed beats](beats.py) · [Eight orders](order/README.md) · [Prior gates](../LAW-0196/joint.md)
+
+Use one candidate connection to ask which charge, stress and binding measurements survive crossing. Feed the resulting gap ratios to the same eight fixed records that test causal transport, noise, geometry and measurement. Twenty projected spectra on eight orders give 160 detector comparisons. The other systems use the same definitions where applicable, with their own dynamics. A universal microscopic state is still missing. In each row a fundamental metric reproducing the records remains allowed.
+
+| Sector and gate | Decision and status | Duration | Distance | Metric rival |
+|---|---|---|---|---|
+| Gravity · stress and G | **Proved algebra, certified example** of source stress balance including contact and force. Point lapse response remains nonunique. No interacting metric or G. | Supplied translation and lapse | Covers or lattice pitch | Yes |
+| Vacuum and cosmology · Λ | **Certified** shifted scalar vacuum at finite caps. Unbounded linear bosonic extension under the stated reduction. Λ remains a free datum per connected component for zero gradient. No gravitational cancellation derived. | Hamiltonian and contour order | External box and density | Yes |
+| Clocks · independent duration | **Certified** fixed counts 6/8. All 20 projected gap drives fail 8/8 each. No absolute period. | Count delivery plus external phase and spectrum | Supplied boost and diamond | Yes |
+| Distance · radar | **Certified** fixed radar 6/8 and joint 5/8. Driven echo passes 1/8 per projected spectrum, joint 0/8. | Counted returns | Separate echo, supplied tips and dimension | Yes |
+| Quantum fields · covariant moving gap | **Proved** continuum contact algebra. **Certified** charged-line recoil insufficient at order e², backward projected gap still high. Stable full crossing open. | Supplied Hamiltonian | Prescribed pitch | Yes |
+| Gauge and charge · closed current | **Certified** finite-transfer mismatch. Opposite-sign channels alone fail 24/24 at passive gain. A charged triple can carry the deficit with extra modes and energy. | Retarded order and probe schedule | Cover paths and imposed field modes | Yes |
+| Particles and masses · chiral families | **Certified** crossed channels and all-photon scalar sign obstruction. Prior spin thresholds 66 field-only and 68 joint unchanged. Anomaly-free rivals and multiple family counts persist. No doubler, chirality, three-family or Spin(10) selection. | Supplied normal and mass scale | Affine data and pitch | Yes |
+| Measurement · accessible weight | **Certified** positive inclusive translated weight on every recoil cube. Diagonal detector gains can hide a restricted defect. Delayed changes test the hidden calibration. No local peak guarantee. | State preparation and detector ordering | Prepared ports | Yes |
+| Statistical mechanics · temperature and SJ noise | **Certified** both frequency halves and common occupation fail the composite split on all 24 cases. The tested commuting thermal model also fails. | Supplied state, order | Finite windows | Yes |
+| Strong and nuclear · isolated charge | **Certified under contour bounds** sparse positive string dressings lose overlap in the wall-first limit. Same finite-window gauge records permit distinct asymptotic forces. Color controls retained. Nuclear spectra open. | Transfer steps | Imposed bulk shells | Yes |
+
+## Two independent emergence tests
+
+**Certified.** At fixed times, dilate only spatial coordinates. Independently hold spatial coordinates fixed and compress durations by the reciprocal factor. The internal orders survive at least a factor 1.000000649 in the first test and its reciprocal in the second. Integer arithmetic checks the two neighboring threshold factors on each sample. This is an ambiguity of the finite order alone. Imposed density, endpoints and phase data supply additional information.
+
+[Fixed records](order/ruler.log) use separate count and echo estimators at 10% tolerance. A drive change leaves the events intact. For a dynamical response take the [count-triggered meter](order/ticks.py) and insert each certified spectral ratio B₂/B₀, testing every possible integer crossing count in its bracket. [Log](beats.log) gives size, model, strength multiplier, backward switch, then clock, radar, moving-rate and joint pass counts. Every row gives 0,1,1,0. The old strong scalar drive gives 0,0,0,0. The imposed kinematic drive gives 8,6,6,5. The echo shares the moving detector. The detector consumes a supplied beat, and no backreaction changes the order. Fundamental time with inferred space, a prescribed spacetime, or relational dynamics with independent scales remain open.

@@ -1,0 +1,5 @@
+# Signed lattice challenge before scoring
+
+Recheck the charged moving image coefficient at p=1 and 0 for L=384,512,768, a=π/4, e²=1/8. Use the actual face dispersion, transverse projector, and energy denominator Ω+w(p−k)−w(p) at second order. Compare the continuum Brillouin-zone integral to each finite sum with the spatial zero deleted. Target uncertainty below 10⁻⁷ in the energies of two independent lines. Compare with the earlier signed soft model. At each L add the result to the LAW-0196 full static replacement at equal partition, after the same rest calibration. Test 1% and determine the minimum additional correction. Prior score bounds are public.
+
+Certify by removing the zero analytically in radial cube coordinates, integrating with rigorous derivative bounds, and separately summing the finite modes. Use Lean and Z3 for the algebra and interval checks on the numerical steps. Keep the nonperturbative question open unless the error is bounded for the fully dressed line, the partition and neutral branch. Compare a second frequency prescription or vertex if feasible.

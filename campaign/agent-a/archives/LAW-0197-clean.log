@@ -1,0 +1,87 @@
+LAW-0197.zip: OK
+Checking recoil
+plan.md: OK
+crossing.md: OK
+Verified unrestricted photon brackets, translated weight, and matched regulators
+Checking scalar
+plan.md: OK
+extension.md: OK
+plan.md: OK
+Verified crossed cubic spectra at both caps and both strengths.
+Verified all-photon fixed-charge bounds and two mass prescriptions.
+Checking pair
+plan.md: OK
+384 append 0.5 line residual 1.35119e-12
+384 append 1.0 line residual 2.69015e-12
+384 append 2.0 line residual 5.37228e-12
+384 face 0.5 line residual 1.60252e-12
+384 face 1.0 line residual 3.19556e-12
+384 face 2.0 line residual 6.38297e-12
+512 append 1.0 line residual 3.13304e-12
+512 face 1.0 line residual 3.49644e-12
+768 append 1.0 line residual 5.91607e-12
+768 face 1.0 line residual 6.24639e-12
+AssertionError
+Verified 60 pair poles, 30 charge comparisons and the strength and zone-edge controls.
+Checking images
+plan.md: OK
+prior.txt: OK
+refinement.md: OK
+Verified lattice recoil image corrections and rejected an erased response
+Checking vertex
+plan.md: OK
+mirror.md: OK
+background.md: OK
+cross.md: OK
+24 held rows and 288 directed ticks
+P=2,4 common exchange ratio [0.510689075300 +/- 4.58e-15] repeat ratio [0.527654486324 +/- 3.88e-13]
+phase i^ 0 residual squares AB BA contact force 180798817/1039567846464 180798817/1039567846464 122205865/28876884624 0
+phase i^ 1 residual squares AB BA contact force 8390289938608478952664/110472775207497434253745125 8390289938608478952664/110472775207497434253745125 56644463344971735318016/22094555041499486850749025 1/32
+8 0 1 J old, fine, coarse, density (426384295,426384296) (424550679,424550680) (432868118,432868119) (1015206524,1015206525)
+8 0 1 pair J coarse, density (432868118,432868119) (174633123,174633124)
+8 0 2 J old, fine, coarse, density (687810466,687810467) (687168783,687168784) (743786131,743786132) (1081382397,1081382398)
+8 0 2 pair J coarse, density (743786131,743786132) (413551975,413551976)
+8 1 2 J old, fine, coarse, density (844523728,844523729) (849432280,849432281) (866073642,866073643) (1025517238,1025517239)
+8 1 2 pair J coarse, density (866073642,866073643) (230975352,230975353)
+8 1 3 J old, fine, coarse, density (931007297,931007298) (904019339,904019340) (978503481,978503482) (1051015909,1051015910)
+8 1 3 pair J coarse, density (978503481,978503482) (390894314,390894315)
+Rejected forged density and quartic certificates
+Checking order
+plan.md: OK
+extension.md: OK
+station.md: OK
+common-gains.md: OK
+ticks.md: OK
+pair.md: OK
+shared.py: OK
+common.py: OK
+witness.json: OK
+levels.csv: OK
+thermal.tsv: OK
+columns: OK
+certificates: OK
+mix01: OK
+mix12: OK
+mix02: OK
+mix012: OK
+Radar benchmark independently enclosed
+Verified signed flux, output metrics, Wick and thermal defects, and triggered echoes.
+Checking compact
+plan.md: OK
+64 link classes, outgoing masses 5/27 1/18 1/27 1/27
+M 16 one-shell gain floor in billionths 2052171
+M 32 one-shell gain floor in billionths 1714442
+R 4 paths 127 mean squared flow ceiling in millionths 1210529
+R 8 paths 1013 mean squared flow ceiling in millionths 1346873
+R 16 paths 8171 mean squared flow ceiling in millionths 1421315
+First covariance discrepancy per K, moment 16 1/2815827300
+M 16 W(16,1) log separation > 10^-11
+M 32 W(16,1) log separation > 10^-11
+D(1024)/K discrete < 10^-5, uniform > .499
+Rejected an inflated shell rate and a forged quadrature rule.
+Checking bubble
+plan.md: OK
+challenge.md: OK
+finite.md: OK
+Verified two-order theorem, 56 contact scores, 10 calibration challenges and rejected false forward equality
+Verified LAW-0197
