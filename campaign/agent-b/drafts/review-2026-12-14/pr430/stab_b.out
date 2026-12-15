@@ -1,0 +1,6 @@
+form     min H at amplitude s = 1, 10, 100, 1000
+full               2           200         2e+04         2e+06
+square             2           200         2e+04         2e+06
+cos2           -1794    -3.576e+05    -3.594e+07    -3.594e+09
+lin              1.5         -9800    -1.158e+06     -1.16e+08
+bounded below: full and square (sums of squares plus positive terms); cos2 and lin fall like -s^4 at large occupation.
