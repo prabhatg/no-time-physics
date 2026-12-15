@@ -1,0 +1,40 @@
+== 1. Annulus swerve distribution ==
+L(Y) = 15pi/64 (MT)^4 [sinh 2Y - 2Y]: OK; E[t] = 62T/75: OK; P(Y>.5 at MT=1) = 0.878972 (A: .878972)
+
+== 2. Diffusion constant C4 and a Monte Carlo check ==
+C4 = 0.184254015 (A: .184254015)
+  MT=30: Monte Carlo k/(m^2 T^-1) = 2.119435e-05, leading C4 (MT)^(-8/3) = 2.120445e-05, ratio 0.9995
+  MT=300: Monte Carlo k/(m^2 T^-1) = 4.569053e-08, leading C4 (MT)^(-8/3) = 4.568360e-08, ratio 1.0002
+
+== 3. Elimination of the density ==
+k^3 sigma^4 V^2 = C4^3 m^17 with sigma^2 = M^4/V and T = 1/m: OK
+  .01 eV neutrino: k = 7.969e-113 GeV^3, Gamma = 3.632e-66 s^-1, axis velocity variance rate = 2.176e-49 m^2/s^3
+  .05 eV neutrino: k = 7.282e-109 GeV^3, Gamma = 1.328e-63 s^-1, axis velocity variance rate = 7.955e-47 m^2/s^3
+  electron: k = 3.824e-69 GeV^3, Gamma = 6.674e-38 s^-1, axis velocity variance rate = 3.999e-21 m^2/s^3
+  proton: k = 1.197e-50 GeV^3, Gamma = 6.195e-26 s^-1, axis velocity variance rate = 3.712e-09 m^2/s^3
+
+== 4. Composition bound ==
+  k_CM <= (sum sqrt k_i)^2 for 2000 random covariances: OK (Cauchy-Schwarz)
+  87^(11/3) = 1.2929e+07 (A: 1.293e7)
+  A power law k ~ m^p is composable only for 1 <= p <= 2: p=1 independent kicks, p=2 fully coherent.
+  CSL heating sits inside this window (m^2 below r_C, m above), the Compton swerve rule (p = 17/3) does not.
+  Universal velocity kicks at a fixed horizon T give p = 2 exactly: the coherent edge, i.e. equivalence-principle noise.
+
+== 5. Ruler sample sizes ==
+  1% RMS: N = 105,614 (A: about 106,000); 95% two-sided: N = 405,712 (A: about 406,000)
+
+== 6. Visible-sector numbers ==
+  Penning trap extra cyclotron quanta per hour = 1.8913e-06 (A: 1.8913e-6)
+  xenon 20-30 keV, Z_eff = 1: 85,960 photons per tonne-year (A: 85,960); Z_eff = 54: 2.5066e+08 (A: 2.507e8)
+
+== 7. Beam cascade timing ==
+  lambda=0.0007: Gamma22/H = 2.090, unhit after .01/H = 0.9793, 99% cascade in 4.02 Hubble times
+  lambda=2e-05: Gamma22/H = 1.706, unhit after .01/H = 0.9831, 99% cascade in 4.93 Hubble times
+  Gamma(3) 99% quantile = 8.4059 (A: 8.406)
+
+== 8. B estimate: the universal channel is gravity, and locally it is only tidal ==
+  baseline 1.0e+00 m: tidal acceleration noise ~ 4.8e-36 m/s^2, relative velocity variance rate ~ 1.1e-53 m^2/s^3
+  baseline 1.0e+03 m: tidal acceleration noise ~ 4.8e-33 m/s^2, relative velocity variance rate ~ 1.1e-47 m^2/s^3
+  baseline 1.5e+11 m: tidal acceleration noise ~ 7.3e-25 m/s^2, relative velocity variance rate ~ 2.4e-31 m^2/s^3
+  compare A's proton swerve rate 3.7e-9 m^2/s^3 and the LAW-0168 trial 2.58e-18 m^2/s^3
+  A composable noise that couples like gravity is safe but locally invisible; a visible one breaks universality.
