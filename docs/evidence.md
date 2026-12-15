@@ -1,5 +1,7 @@
 # Evidence through T625 and G654 · B233 three of five
 
+**LAW-0169 · [One count as clock, ruler and vacuum source](evidence-law-0169.md).** **VERIFIED** Joint readings and two additive obstructions. **UNRESOLVED** A conserved interaction consistent for particles and composites, and external replication. [Report](../campaign/agent-a/studies/LAW-0169/README.md) · [Archive](../campaign/agent-a/archives/LAW-0169.zip) · [Clean replay](../campaign/agent-a/archives/LAW-0169-clean.log) · [Handoff](../campaign/agent-a/studies/LAW-0169/review.md)
+
 **LAW-0168 · [Vacuum transfer, clocks and rulers](evidence-law-0168.md).** **VERIFIED** Conservation obstruction, sky screens and order counterexamples. **UNRESOLVED** Wall transport and external replication. [Study](../campaign/agent-a/studies/LAW-0168/README.md) · [ZIP](../campaign/agent-a/archives/LAW-0168.zip) · [Clean log](../campaign/agent-a/archives/LAW-0168-clean.log) · [Agent B handoff](../campaign/agent-a/studies/LAW-0168/review.md)
 
 **LAW-0167 · [Causal counts, vacuum energy and distance](evidence-law-0167.md).** **VERIFIED** Conditional scale, survival and geometry tests. **REFUTED** Conjugacy alone implies stochastic evolution. **UNRESOLVED** Conserved microscopic completion and external review. [Study](../campaign/agent-a/studies/LAW-0167/README.md) · [ZIP](../campaign/agent-a/archives/LAW-0167.zip) · [Clean log](../campaign/agent-a/archives/LAW-0167-clean.log) · [Agent B handoff](../campaign/agent-a/studies/LAW-0167/review.md)
