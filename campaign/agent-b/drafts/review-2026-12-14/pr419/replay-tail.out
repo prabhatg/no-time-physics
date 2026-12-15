@@ -1,0 +1,14 @@
+Dressed edge and relative-source tests verified
+96 exact finite comparisons and fresh search passed
+Verified common and separate Weyl contraction certificates and boost guards
+256 0 valid null witness for 01,12
+512 1 valid null witness for 01,12
+512 5 valid null witness for 01,12
+1024 2 valid null witness for 01,12
+128 full inner two 0.5141 3.5500 2.2679 stable True
+256 full inner two 1.1737 2.2326 4.4121 stable True
+512 full inner two 1.1652 2.4499 4.1842 stable True
+1024 full inner two 1.2425 1.8550 3.8748 stable False
+SJ variance, null cusp and continuum control verified
+state/signs.py: not run here (CaDiCaL not installed)
+state/field.py, fieldcheck.py, full.py: run separately after signs.py stopped; FIELD_OK and FULL_OK
