@@ -1,3 +1,11 @@
+# Unification status · LAW-0172
+
+**VERIFIED for a finite scalar link state.** [One common order](campaign/agent-a/studies/LAW-0172/README.md) supports a chain clock, a symmetric spatial estimator, a scalar retarded Green function and calculable modular steps with an added state. [The endpoint algebra](campaign/agent-a/studies/LAW-0172/field.md) gives fewer than 24.934 nats per molecule at up to twice the benchmark mean population. **REFUTED** as a source of the required 36.276 in this prescription.
+
+**CONDITIONAL** Total Gaussian entropy reversal implies variance twice mean. Horizon heat alone need not obey the identity. **UNRESOLVED** A state, regulator and species prescription predicting both the area coefficient and gravitational response, microscopic spin, asymptotic clock scaling, and whether time or distance emerges. Manuscript on hold.
+
+---
+
 # Unification status · LAW-0171
 
 **VERIFIED** A [variance bound](campaign/agent-a/studies/LAW-0171/action.md) excludes direct identification of restricted flat horizon snapshots with the scalar clock's entropy current. Counts alone cannot specify modular flow. **REFUTED for the tested rival** Causal volume feedback retains 31.74% endpoint RMS. A single HT offset is constant within a history.

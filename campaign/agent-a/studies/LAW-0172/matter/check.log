@@ -1,0 +1,27 @@
+VERIFIED scalar shell weights 1/(2 pi) for zero and one
+VERIFIED mean derivative in four directions and zero cone value
+VERIFIED Clifford numerator and sign reversal under rotation
+VERIFIED unchanged height and cancellations A**2*b*(3*A*b + 1)
+VERIFIED density-normalized point variance 16*c*exp(-1)/(3*pi**2)
+VERIFIED Z3 rotation blind unsat
+VERIFIED Z3 scalar inverse missing vector unsat
+VERIFIED Z3 longest only unsat
+VERIFIED Z3 light cone weight unsat
+VERIFIED Z3 massive ratio unsat
+VERIFIED Z3 finite residual unsat
+CONDITIONAL j,rho,A,G,relative defect 0 100 0.885746502 0.725167793 0.0935402584
+CONDITIONAL j,rho,A,G,relative defect 0 10000 0.980007393 0.787153364 0.0160582951
+CONDITIONAL j,rho,A,G,relative defect 0 100000000 0.999621282 0.799757602 0.00030299701
+CONDITIONAL j,rho,A,G,relative defect 0 1000000000000 0.999994418 0.799996427 4.46589753e-06
+CONDITIONAL j,rho,A,G,relative defect 1 100 0.806767274 0.671359546 0.160800567
+CONDITIONAL j,rho,A,G,relative defect 1 10000 0.963849780 0.776695366 0.0291307927
+CONDITIONAL j,rho,A,G,relative defect 1 100000000 0.999281538 0.799540118 0.000574852311
+CONDITIONAL j,rho,A,G,relative defect 1 1000000000000 0.999989225 0.799993104 8.61992626e-06
+VERIFIED analytic lower bound j,rho,A,G 0 100 [0.6365252878 +/- 3.66e-11] [0.5491399255 +/- 1.03e-11]
+VERIFIED analytic lower bound j,rho,A,G 0 10000 [0.8850592037 +/- 4.59e-11] [0.7247070439 +/- 3.28e-11]
+VERIFIED analytic lower bound j,rho,A,G 0 100000000 [0.9885059204 +/- 2.55e-11] [0.7926268395 +/- 9.61e-13]
+VERIFIED analytic lower bound j,rho,A,G 0 1000000000000 [0.9988505920 +/- 3.75e-11] [0.7992642098 +/- 4.07e-11]
+VERIFIED analytic lower bound j,rho,A,G 1 100 [0.4547879316 +/- 4.52e-11] [0.4083587714 +/- 7.51e-12]
+VERIFIED analytic lower bound j,rho,A,G 1 10000 [0.8275888056 +/- 1.88e-11] [0.6857160698 +/- 1.57e-11]
+VERIFIED analytic lower bound j,rho,A,G 1 100000000 [0.9827588806 +/- 3.82e-11] [0.7889275031 +/- 1.14e-11]
+VERIFIED analytic lower bound j,rho,A,G 1 1000000000000 [0.9982758881 +/- 4.39e-11] [0.7988961877 +/- 3.68e-11]

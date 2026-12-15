@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 495" font-family="sans-serif"><rect width="100%" height="100%" fill="#f7f7f2"/>
+<text x="35" y="41" font-size="27" text-anchor="start" fill="#192e43">One order, two measurements</text>
+<text x="35" y="72" font-size="18" text-anchor="start" fill="#192e43">Clock scatter grows with duration. Averaging spatial estimates reduces error but can lose readings.</text>
+<text x="50" y="118" font-size="20" text-anchor="start" fill="#192e43">Clock scatter in edges</text>
+<text x="565" y="118" font-size="20" text-anchor="start" fill="#192e43">Spatial RMS error at outer duration 16</text>
+<path d="M82 348.0 L466 348.0" stroke="#d4dbdb" stroke-width="1"/>
+<text x="70" y="353.0" font-size="14" text-anchor="end" fill="#192e43">0.7</text>
+<path d="M82 281.0 L466 281.0" stroke="#d4dbdb" stroke-width="1"/>
+<text x="70" y="286.0" font-size="14" text-anchor="end" fill="#192e43">0.9</text>
+<path d="M82 213.99999999999994 L466 213.99999999999994" stroke="#d4dbdb" stroke-width="1"/>
+<text x="70" y="218.99999999999994" font-size="14" text-anchor="end" fill="#192e43">1.1</text>
+<path d="M82 146.99999999999997 L466 146.99999999999997" stroke="#d4dbdb" stroke-width="1"/>
+<text x="70" y="151.99999999999997" font-size="14" text-anchor="end" fill="#192e43">1.3</text>
+<text x="90.0" y="374" font-size="14" text-anchor="middle" fill="#192e43">10</text>
+<circle cx="90.0" cy="329.56548671032044" r="5" fill="#006d77"/>
+<text x="138.0" y="374" font-size="14" text-anchor="middle" fill="#192e43">14</text>
+<circle cx="138.0" cy="295.4261873744053" r="5" fill="#006d77"/>
+<text x="210.0" y="374" font-size="14" text-anchor="middle" fill="#192e43">20</text>
+<circle cx="210.0" cy="288.0788711192442" r="5" fill="#006d77"/>
+<text x="306.0" y="374" font-size="14" text-anchor="middle" fill="#192e43">28</text>
+<circle cx="306.0" cy="252.37706970647338" r="5" fill="#006d77"/>
+<text x="378.0" y="374" font-size="14" text-anchor="middle" fill="#192e43">34</text>
+<circle cx="378.0" cy="229.07130936490864" r="5" fill="#006d77"/>
+<text x="450.0" y="374" font-size="14" text-anchor="middle" fill="#192e43">40</text>
+<circle cx="450.0" cy="167.82221992211518" r="5" fill="#006d77"/>
+<path d="M90.0 329.56548671032044 L138.0 295.4261873744053" stroke="#006d77" stroke-width="2"/>
+<path d="M138.0 295.4261873744053 L210.0 288.0788711192442" stroke="#006d77" stroke-width="2"/>
+<path d="M210.0 288.0788711192442 L306.0 252.37706970647338" stroke="#006d77" stroke-width="2"/>
+<path d="M306.0 252.37706970647338 L378.0 229.07130936490864" stroke="#006d77" stroke-width="2"/>
+<path d="M378.0 229.07130936490864 L450.0 167.82221992211518" stroke="#006d77" stroke-width="2"/>
+<text x="265" y="405" font-size="16" text-anchor="middle" fill="#192e43">Tip separation / ℓ</text>
+<path d="M620 348 L620 183.02545413616238" stroke="#ac4525" stroke-width="21"/>
+<text x="620" y="173.02545413616238" font-size="12" text-anchor="middle" fill="#ac4525">19.2</text>
+<path d="M650 348 L650 271.69416331254615" stroke="#006d77" stroke-width="21"/>
+<text x="650" y="261.69416331254615" font-size="12" text-anchor="middle" fill="#006d77">8.9</text>
+<path d="M680 348 L680 256.0621274815041" stroke="#192e43" stroke-width="21"/>
+<text x="680" y="246.0621274815041" font-size="12" text-anchor="middle" fill="#192e43">10.7</text>
+<text x="650" y="376" font-size="15" text-anchor="middle" fill="#192e43">3 ℓ</text>
+<text x="650" y="399" font-size="13" text-anchor="middle" fill="#192e43">all 48 returned</text>
+<path d="M773 348 L773 214.9098969432604" stroke="#ac4525" stroke-width="21"/>
+<text x="773" y="204.9098969432604" font-size="12" text-anchor="middle" fill="#ac4525">15.5</text>
+<path d="M803 348 L803 284.2335003177178" stroke="#006d77" stroke-width="21"/>
+<text x="803" y="274.2335003177178" font-size="12" text-anchor="middle" fill="#006d77">7.4</text>
+<path d="M833 348 L833 298.57369143681314" stroke="#192e43" stroke-width="21"/>
+<text x="833" y="288.57369143681314" font-size="12" text-anchor="middle" fill="#192e43">5.7</text>
+<text x="803" y="376" font-size="15" text-anchor="middle" fill="#192e43">5 ℓ</text>
+<text x="803" y="399" font-size="13" text-anchor="middle" fill="#192e43">all 48 returned</text>
+<path d="M926 348 L926 251.73111694996942" stroke="#ac4525" stroke-width="21"/>
+<text x="926" y="241.73111694996942" font-size="12" text-anchor="middle" fill="#ac4525">11.2</text>
+<path d="M956 348 L956 281.46450459261723" stroke="#006d77" stroke-width="21"/>
+<text x="956" y="271.46450459261723" font-size="12" text-anchor="middle" fill="#006d77">7.7</text>
+<path d="M986 348 L986 286.3347998466738" stroke="#192e43" stroke-width="21"/>
+<text x="986" y="276.3347998466738" font-size="12" text-anchor="middle" fill="#192e43">7.2</text>
+<text x="956" y="376" font-size="15" text-anchor="middle" fill="#192e43">7 ℓ</text>
+<text x="956" y="399" font-size="13" text-anchor="middle" fill="#192e43">missing 0 / 7 / 0</text>
+<text x="622" y="149" font-size="14" text-anchor="start" fill="#ac4525">Min (%)</text>
+<text x="762" y="149" font-size="14" text-anchor="start" fill="#006d77">2-link (%)</text>
+<text x="902" y="149" font-size="14" text-anchor="start" fill="#192e43">Thick (%)</text>
+<text x="42" y="448" font-size="16" text-anchor="start" fill="#192e43">1,728 independent diamonds for the clock. Spatial errors are conditional on a returned value.</text>
+<text x="42" y="473" font-size="15" text-anchor="start" fill="#192e43">Each group of spatial trials shares its background across target separations. Finite sizes only.</text>
+</svg>
