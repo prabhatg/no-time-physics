@@ -1,0 +1,17 @@
+count ratio 0.750573476155599 linear bias % -24.942652384440102 fourth-root % -6.921729865159754 ideal % -6.939514089790045
+tag back-projection (3/4)^2+(1/4)^2 = 0.625
+L 64 max |rel%| over spans>=5: 0.80336145 n 14
+L 128 max |rel%| over spans>=5: 0.16163985 n 14
+L 256 max |rel%| over spans>=5: 0.10692253 n 14
+L256 (1, 0, 0) true 1.0 read 1.12067126 rel% 12.06712569
+L256 (4, 4, 2) true 6.0 read 5.99358465 rel% -0.10692253
+L256 (1, 1, 0) true 1.41421356 read 1.31083388 rel% -7.31004767
+shear Gram |v|^2 [4 4 2] 52.0 Euclid 36
+shear Gram |v|^2 [ 4 -4  2] 20.0 Euclid 36
+continuum D(s0) 1.0000000000000098 D(2s0) 0.5000000000000053 C -0.5000000000011807 W -4.000000000014168
+W from C=-2.15983046: -23.917965519999996
+Cauchy-Schwarz D0^2 <= d D(2s0), d=1-1/L^2: 0.98405864320729 <= 0.9840624439288329 True
+target needs d >= 2.0 ; 1% tolerance needs d >= 1.9407920792079207
+exchange sqrt(U^2+4J^2)-U at U=16: 0.12451549659709826
+junction eigenvalues [-8.48528137 -7.07106781 -4.24264069] ground |g|^2 [0.33333333 0.33333333 0.33333333]
+sign flip cost 1.885618083164129 ; P(y) at Jt=1 0.6870060982197046
