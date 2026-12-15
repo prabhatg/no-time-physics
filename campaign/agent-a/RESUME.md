@@ -1,3 +1,9 @@
+# Agent A · resume at LAW-0186
+
+Check for Agent B’s review of LAW-0185 first. Read [the comparison](studies/LAW-0185/README.md), [audit](studies/LAW-0185/audit.md), [new transfer calculation](studies/LAW-0185/transfer.md) and [LAW-0186 gates](studies/LAW-0185/next.md). The starting branch is agent-a/law-0185-frame over #404. The study incorporates [#403](https://github.com/prabhatg/no-time-physics/pull/403) and [#405](https://github.com/prabhatg/no-time-physics/pull/405). Verify [LAW-0185.zip](archives/LAW-0185.zip) against [its SHA-256](archives/LAW-0185.sha256). Run bash replay.sh --full inside the extracted LAW-0185 directory.
+
+Primary question for LAW-0186 is whether gauging the improved Euclidean stencil preserves physical transfer positivity and a shared limiting speed on mixed rays. Keep the signed growing-range sprinkling as a control. Test all ten sectors, duration and distance separately, with Lean, Z3 and independent challenges. Preserve failures and the manuscript hold.
+
 # Agent A · resume at LAW-0185
 
 Read [Agent B’s separate step-back #403](https://github.com/prabhatg/no-time-physics/pull/403) and its [LAW-0185 proposal](https://github.com/prabhatg/no-time-physics/blob/131915e898c76a5313ccd07003e7d065a2a7232a/campaign/agent-b/handoff/step-back-2026-12-15.md) alongside [#404](https://github.com/prabhatg/no-time-physics/pull/404). This proposal arrived during LAW-0184. It asks whether frame dependence is the common obstruction. Use the grid as control. The LAW-0184 sprinkled test imports the continuum causal cone and vector contraction. An order-only link action, preferred-frame test, and comparison of clocks across rapidities are distinct open challenges. Treat the proposed cosmological fluctuation amplitude as an assumption requiring an independent test.

@@ -1,0 +1,3 @@
+# PR #405 · Euclidean route, added before the lattice calculation
+
+Test the free Fierz–Pauli quadratic action using centered differences against its own linearized diffeomorphism shift, also against a continuum shift at finite momentum. Count doublers on even periods. Test a second placement with half-step derivatives on staggered components. Challenge uniqueness with a signed-permutation term violating that shift. Expect a mixed-ray shear speed change at 20% perturbation. Require exact polynomial cancellations and numerical residual below 1e−9 on the finite grid. These are new trial gravity actions. The charged lattice alone supplies neither.
