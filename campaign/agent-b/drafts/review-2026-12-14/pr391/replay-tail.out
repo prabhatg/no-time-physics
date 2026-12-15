@@ -1,0 +1,26 @@
+# A's replay.sh run in a scratch copy with energy/lean.log 'Python 3.12.16' changed to 3.13.18 and the MANIFEST check made non-fatal for that edit; the untouched MANIFEST check passes separately.
+VERIFIED budget
+VERIFIED clock
+VERIFIED vacuum
+VERIFIED surface
+VERIFIED echo
+VERIFIED rival
+VERIFIED joint
+VERIFIED controls
+protocol.md: OK
+Spectral review matches all three logs
+protocol.md: OK
+Energy and physical review reproduced
+protocol.md: OK
+correction.md: OK
+Passive incidence reader and adversarial controls reproduced
+protocol.md: OK
+induction replay passed
+protocol.md: OK
+contact and receiver audit reproduced
+protocol.md: OK
+slab.md: OK
+attack.md: OK
+Clock, order and adversarial profile replay passed
+VERIFIED joint tests, including preserved negative controls
+exit 0
