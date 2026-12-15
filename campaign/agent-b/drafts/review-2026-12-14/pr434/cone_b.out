@@ -1,0 +1,30 @@
+# check against A at W=16,L=64 (A: eta root in [3.0185,3.0195], c<.99 for eta in [0,1])
+eta=0       c_IR=0.9250838 max3D_v=0.9811 max_axial_v=0.9562
+eta=0.5     c_IR=0.9367383 max3D_v=1.0080 max_axial_v=0.9904
+eta=1       c_IR=0.9487617 max3D_v=1.0553 max_axial_v=1.0407
+eta=3.0185  c_IR=0.9999757 max3D_v=1.2891 max_axial_v=1.2762
+eta=3.019   c_IR=0.9999887 max3D_v=1.2891 max_axial_v=1.2763
+eta=3.0195  c_IR=1.0000018 max3D_v=1.2892 max_axial_v=1.2764
+# (1) eta=0 under refinement at fixed side 8pi, L=4W
+W=8    c_IR=0.88350 1/(1-c^2)=   4.557  axial_vmax=0.8881
+W=12   c_IR=0.91097 1/(1-c^2)=   5.878  axial_vmax=0.9349
+W=16   c_IR=0.92508 1/(1-c^2)=   6.934  axial_vmax=0.9562
+W=24   c_IR=0.93963 1/(1-c^2)=   8.540  axial_vmax=0.9754
+W=32   c_IR=0.94726 1/(1-c^2)=   9.738  axial_vmax=0.9838
+W=48   c_IR=0.95544 1/(1-c^2)=  11.476  axial_vmax=0.9911
+W=64   c_IR=0.95992 1/(1-c^2)=  12.731  axial_vmax=0.9942
+W=96   c_IR=0.96495 1/(1-c^2)=  14.519  axial_vmax=0.9968
+W=128  c_IR=0.96783 1/(1-c^2)=  15.795  axial_vmax=0.9979
+# (2) separable local class f=(1/a^2) sum_k c_k(1-cos k t), sum c_k k^2 = 2 (unit matter speed)
+/home/claude/scratch/c434/b/cone_b.py:20: RuntimeWarning: invalid value encountered in power
+  x5=X**2.5
+/home/claude/scratch/c434/b/cone_b.py:23: RuntimeWarning: invalid value encountered in sqrt
+  v=np.sqrt((dx2+dy2+dz2)/(4*X))          # full 3D group speed
+/home/claude/scratch/c434/b/cone_b.py:24: RuntimeWarning: invalid value encountered in sqrt
+  vax=np.sqrt(d**2/(4*(1+f)))             # single-axis group speed
+bound |v|<=1.00c: no feasible point found
+bound |v|<=1.01c: no feasible point found
+bound |v|<=1.05c: no feasible point found
+bound |v|<=1.10c: no feasible point found
+bound |v|<=1.20c: no feasible point found
+bound |v|<=1.30c: no feasible point found
