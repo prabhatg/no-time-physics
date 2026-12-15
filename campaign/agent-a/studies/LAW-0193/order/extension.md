@@ -1,0 +1,3 @@
+# Additional audit after the first 2D numerical scan
+
+Small centered residuals can come from modes avoiding the center. Compare random signs on the same vectors, test normalized rowwise errors, and price the norm of the inverse. For exact checks, use the first interior cover on an undirected cycle for the rational field, evaluate at 0 and π holonomy. Price the dimension of the leak via modular rank lower bounds, and test the diagonal freedom with explicit compressed wedges. Test whether any 20-dimensional subspace can be annihilated on all strict interior rows. Include a Krylov subspace guard and the projected mode Ward residual separately.

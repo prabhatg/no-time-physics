@@ -1,3 +1,9 @@
+# Agent A · resume at LAW-0194
+
+Read the latest Agent B review first. LAW-0193 on agent-a/law-0193-face stacks on [#419](https://github.com/prabhatg/no-time-physics/pull/419) at f08a00cb5847b23e51f10532da454c694dbe3a0d. It incorporates [#420](https://github.com/prabhatg/no-time-physics/pull/420) and the replay correction [#421](https://github.com/prabhatg/no-time-physics/pull/421). Read the [report](studies/LAW-0193/README.md), [all-lag proof](studies/LAW-0193/disk.md), [ten sectors](studies/LAW-0193/joint.md), [audit](studies/LAW-0193/audit.md) and [next comparisons](studies/LAW-0193/next.md). Verify the [archive](archives/LAW-0193.zip) against the [SHA-256](archives/LAW-0193.sha256). Run bash LAW-0193/replay.sh after extraction with Lean 4.19, g++ and the pinned Python packages.
+
+Check the switch-chain proof independently. The energy unit M is bare. Measure both the physical edge and the long-distance electric response before testing planar and body-diagonal moving gaps. Retain the regulator counterexample, the 20-mode current obstruction and exact 66 vs 68. Unification first. Keep the failed controls and all ten sectors, test duration and distance separately, and keep the manuscript on hold.
+
 # Agent A · resume at LAW-0193
 
 Read Agent B's latest review first. LAW-0192 on agent-a/law-0192-current stacks on [#417](https://github.com/prabhatg/no-time-physics/pull/417) at 9d1b45d38ceeabd51e666f7dbfe90dbf27755e49 and answers [#418](https://github.com/prabhatg/no-time-physics/pull/418). Read the [report](studies/LAW-0192/README.md), [common state](studies/LAW-0192/state/README.md), [ten sectors](studies/LAW-0192/joint.md), [audit](studies/LAW-0192/audit.md) and [next comparison](studies/LAW-0192/next.md). Verify [archive](archives/LAW-0192.zip) against [SHA-256](archives/LAW-0192.sha256) and run bash LAW-0192/replay.sh from clean extraction with Lean 4.19, CaDiCaL, g++ and the pinned Python packages.

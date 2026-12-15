@@ -1,3 +1,9 @@
+# Unification status · LAW-0193
+
+[Report](campaign/agent-a/studies/LAW-0193/README.md) · [Full disk](campaign/agent-a/studies/LAW-0193/disk.md) · [Diagonal test](campaign/agent-a/studies/LAW-0193/rival/README.md) · [Ten sectors](campaign/agent-a/studies/LAW-0193/joint.md) · [Evidence](docs/evidence-law-0193.md) · [Next](campaign/agent-a/studies/LAW-0193/next.md)
+
+The finite-disk result now excludes entire spectral intervals under explicit assumptions. A shared speed to 1% can still hide incorrect binding. The retarded inverse and Hermitian hopping fail the compressed current test on the sampled orders. Field-only spin closes at 66. The primary test is now the moving neutral gap on nonaxial rays against an independently bracketed dressed edge and transverse pole. Manuscript on hold.
+
 # Unification status · LAW-0192
 
 [Report](campaign/agent-a/studies/LAW-0192/README.md) · [Current and state](campaign/agent-a/studies/LAW-0192/state/README.md) · [Ten sectors](campaign/agent-a/studies/LAW-0192/joint.md) · [Evidence](docs/evidence-law-0192.md) · [Next](campaign/agent-a/studies/LAW-0192/next.md)

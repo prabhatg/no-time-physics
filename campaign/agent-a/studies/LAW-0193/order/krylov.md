@@ -1,0 +1,3 @@
+# Mode-subspace Ward test after seeing the modular leakage ranks
+
+Use a scalar Hankel matrix of trace moments Tr([P,D]K^j), j starting at one. Nonvanishing rank counts distinct visible modes, so n minus rank bounds the dimension of any K-invariant subspace on which the compressed Ward operator vanishes at a vertex. Try a central vertex. Require fewer than 20 dark dimensions. Use modular exact residues of real signed fields and extend nonzero minors by transcendence to nonzero rational background strengths. Conditional on the finite spectral theorem. No singular-vector tolerance or assumption of a simple spectrum.

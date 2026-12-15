@@ -1,0 +1,5 @@
+'Current.onShell' does not depend on any axioms
+'Current.compression' depends on axioms: [propext]
+'Disk.multi' depends on axioms: [propext, Quot.sound]
+'Disk.chain' depends on axioms: [propext, Quot.sound]
+'Disk.noWeight' depends on axioms: [propext, Quot.sound]
