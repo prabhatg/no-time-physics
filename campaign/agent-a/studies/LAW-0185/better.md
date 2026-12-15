@@ -1,0 +1,3 @@
+# Follow-up prediction before spectral diagonalization
+
+Test a local quartic improvement on the Euclidean fallback. Finite-transfer positivity is a separate gate. For x=4 sin²(p/2), replace Σx with 6(1−Π(1−x/6)). For F_ij use the two complementary axes u,v and weight 1−(u+v)/12+uv/48. At fixed spatial momentum use temporal gauge and remove the static gauge mode. Predict positive-semidefinite time kinetic matrix, no negative transfer branch, axis and diagonal massless errors O(p⁴) in E/|p| for both fields. Look for a split at generic rays and compare the simple product 1/144 coefficient. These are free tests. No guarantee for gauged extended hops.

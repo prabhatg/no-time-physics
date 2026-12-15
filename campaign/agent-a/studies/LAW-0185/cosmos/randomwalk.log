@@ -1,0 +1,21 @@
+Vref H0^4Vref B alpha 0.012212647 0.12308034 0.72095171 0.028685757
+check 0 8 maxRel 0.0080567055 V 0.033054773
+check 2.1746032 8 maxRel 0.0062221287 V 0.01226568
+check 0 32 maxRel 0.0020182552 V 0.033646365
+check 2.1746032 32 maxRel 0.001570452 V 0.012239061
+check 0 128 maxRel 0.00050481873 V 0.033797948
+check 2.1746032 128 maxRel 0.00039354536 V 0.012232831
+check 0 512 maxRel 0.00012622061 V 0.033836079
+check 2.1746032 512 maxRel 9.8444613e-05 V 0.0122313
+B steps runs randomInit survive 0.72095171 8 32768 0 7552
+pass6 pass13 both 2 0 0 score6_min_median 7.3283702 643.71188 medianOmega 0.73440965 positive 6732
+B steps runs randomInit survive 0.72095171 32 32768 0 5099
+pass6 pass13 both 2 0 0 score6_min_median 3.7884724 529.38242 medianOmega 0.80597645 positive 4833
+B steps runs randomInit survive 0.72095171 128 32768 0 3842
+pass6 pass13 both 1 0 0 score6_min_median 13.920008 485.47839 medianOmega 0.83372663 positive 3731
+B steps runs randomInit survive 0.72095171 32 32768 1 4545
+pass6 pass13 both 3 0 0 score6_min_median 3.3276786 489.13454 medianOmega 0.8380489 positive 4361
+B steps runs randomInit survive 2.055 32 32768 0 2603
+pass6 pass13 both 1 0 0 score6_min_median 16.57146 908.23989 medianOmega 0.98423335 positive 2602
+B steps runs randomInit survive 0.36047585 32 32768 0 23387
+pass6 pass13 both 16 0 0 score6_min_median 9.5658621 665.59228 medianOmega 0.21362382 positive 15416

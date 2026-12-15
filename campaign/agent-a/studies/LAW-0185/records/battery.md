@@ -1,0 +1,3 @@
+# Finite supply, exploratory
+
+After counting incidence, use the first isolated minimal plaquette of the N=256 fixed 4D seed zero unsmeared order. Isolation is with respect to the active face action. In the full charge sector retain its exact four-edge phase state truncated only at integer flux ±12. Check phase-kick work using exact path amplitudes and energy-conserving battery shifts for charges one and two. Compare one carried battery and four stationary edge batteries with a contiguous coherent window of B=1,4,8,16,64,256,4096 levels. Predict zero q=1 visibility for B=1, residual q=2 and nonzero battery-only loss after tag reversal. Report an ideal large-reference comparison and first-harmonic losses on the same order. No click data or external detector model.

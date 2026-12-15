@@ -1,0 +1,26 @@
+1. Running-coupling bound
+   identity holds: True
+   I = 5.0000 units, P = 5.1000 units (A: 5 and 5.1); excess 2.00%
+   r=1.25: min R-1 found 0.01667, bound (r-1)^2/(3r) = 0.01667
+   r=1.5: min R-1 found 0.05556, bound (r-1)^2/(3r) = 0.05556
+   r=2.0: min R-1 found 0.16667, bound (r-1)^2/(3r) = 0.16667
+
+2. Five-species counterexample
+   axis 0: multiset I [1, 1, 1, 1, 1.5625]  P [1, 1, 1, 1, 1.5625]
+   axis 1: multiset I [1, 1, 1, 1, 1.5625]  P [1, 1, 1, 1, 1.5625]
+   axis 2: multiset I [1, 1, 1, 1, 1.5625]  P [1, 1, 1, 1, 1.5625]
+   axis 3: multiset I [1, 1, 1, 1, 1.5625]  P [1, 1, 1, 1, 1.5625]
+   single-axis d=[2, 0, 0, 0]: P-I = 0.00e+00
+   single-axis d=[0, 0, 1.3, 0]: P-I = 0.00e+00
+   single-axis d=[0.4, 0, 0, 0]: P-I = 0.00e+00
+   two active axes d1=d2=2, m=0: contrast -1.7031%  (A: -1.7031%)
+   speeds along axis 1, P: [1.0, 0.8, 1.25, 1.0, 1.0]  I: [1.0, 1.0, 1.0, 1.0, 1.0]
+   photon induced F^2 per plane from the P quartet: [4.1, 4.1, 4.1, 4.1, 4.1, 4.1]
+
+3. Dispersion curvatures at m=.1 (finite mass, one species)
+   b=0: sqrt curvature 0.999168  formula 0.999168
+   b=0.0625: sqrt curvature 0.999480  formula 0.999480
+   Wilson: sqrt curvature formula 0.997177  (A: .999168, .999480, .997177)
+
+4. Tetrahedral clock circuit (product order, body-diagonal time)
+   forward circuit 4.000 ticks, reverse 12.000 ticks (A: 4 and 12)

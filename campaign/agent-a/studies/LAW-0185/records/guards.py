@@ -1,0 +1,20 @@
+from z3 import *
+r,t,s,a,b,x,y,m,z=Reals('r t s a b x y m z')
+def case(name,*args,want=unsat):
+    q=Solver()
+    q.add(*args)
+    v=q.check()
+    assert v==want
+    print(name,v)
+case('single link conditional projection',r>=0,x*x+y*y==r*r,x>r)
+case('Bessel-k2-lower',r>0,x>=r,t>=0,y<=Q(1,8),x+t<2*r*y)
+case('Bessel-k1-lower',r>0,t>=0,y<=Q(1,2),r+t<2*r*y)
+case('Born-equal-calibration',x==y,x>0,a*(x*x+y*y)==x*x,a!=Q(1,2))
+case('rival',x==4*y,y>0,a*(x*x+y*y)==x*x,a==Q(16,17),want=sat)
+case('refinement',5*x==1,y==4*x,y==Q(16,17))
+case('real memory',r>=0,r<=1,s*s==r*(1-r),4*s*s>1)
+case('battery overlap',0<=x,x<=1,(1-x)**4<1-4*x)
+case('tag',a>=0,b>=0,0<=t,t<=1,z>=0,z*z==a*b,2*z*t>a+b)
+case('opposite charges cancel',a==x-y,b==y-z,a+b!=x-z)
+case('joint normalized',m==1-s,2*(s+a)+2*(s-a)+4*m!=4)
+case('identical modular',0<x,x<y,y<1,(1+x)*(1-y)==(1+y)*(1-x))

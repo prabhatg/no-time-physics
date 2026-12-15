@@ -1,3 +1,9 @@
+# Unification status · LAW-0185
+
+[Preferred frame comparison](campaign/agent-a/studies/LAW-0185/README.md) · [Evidence](docs/evidence-law-0185.md) · [Next](campaign/agent-a/studies/LAW-0185/next.md)
+
+Continue with the Euclidean field route under explicit transfer assumptions. The direct positive Lorentzian diamond action fails the boost and sign tests even with mobile scalar feedback. The independent Poisson count clock passes a frame test, while general distance accuracy fails. The free improvement reduces dispersion error but cannot eliminate the polarization split in the tested family with positive transfer. No interacting shared pole, absolute standard or emergent arrow established. Manuscript on hold.
+
 # Unification status · LAW-0184
 
 [Three-dimensional charge and the shared-speed test](campaign/agent-a/studies/LAW-0184/README.md) · [Evidence](docs/evidence-law-0184.md) · [Open challenges](campaign/agent-a/studies/LAW-0184/audit.md)
