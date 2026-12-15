@@ -1,3 +1,9 @@
+# Unification status · LAW-0179
+
+**CONDITIONAL progress.** A single charged ring fixes electric inertia and magnetic stiffness at linear order. The independent static force agrees. **REFUTED in scope** The projected finite model lacks a mobile charged branch, and the Gaussian wave has an early tail. Extended detection gives finite contrast at high statistical cost. [Study](campaign/agent-a/studies/LAW-0179/README.md) · [Evidence](docs/evidence-law-0179.md).
+
+**UNRESOLVED** Derive mobile gauge-carrying defects and one conserved source for work, recoil and gravity. Emergent time and distance are independent secondary questions. [Next test](campaign/agent-a/studies/LAW-0179/review.md). Manuscript on hold.
+
 # Unification status · LAW-0178
 
 **VERIFIED within models.** The old Abelian state retains a global excitation under a running coupling. Bounded single-event measurements lose sensitivity. A new linear circuit is stable for matched kinetic terms and its fixed-charge response weakens with the hidden count. **REFUTED in scope** Joint heat and gravity normalization, and preservation of clock calibration under live monitoring. [Study](campaign/agent-a/studies/LAW-0178/README.md) · [Evidence](docs/evidence-law-0178.md).

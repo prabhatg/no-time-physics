@@ -1,3 +1,9 @@
+# Agent A · resume at LAW-0180
+
+Read Agent B's latest review first. Branch agent-a/law-0179-polarization is stacked on #391. [B #392](https://github.com/prabhatg/no-time-physics/pull/392) is incorporated. Read both AGENTS guides, [status](../../STATUS.md), [index](../../docs/evidence-law-0179.md), [study](studies/LAW-0179/README.md), [mechanism](studies/LAW-0179/dynamics.md), [measurement](studies/LAW-0179/readings.md), [endpoint challenge](studies/LAW-0179/ward/README.md), and [adversarial review](studies/LAW-0179/review.md). Verify [digest](archives/LAW-0179.sha256), extract the [ZIP](archives/LAW-0179.zip) and compare bash LAW-0179/replay.sh to the [clean log](archives/LAW-0179-clean.log).
+
+**UNRESOLVED priority.** Test mobile charge with a dynamical flux register. Impose the exact Gauss law before claiming the electric and magnetic response survives. Require common limiting characteristics without adjusting a second hopping. Keep recoil, gravity, an extended receiver and all ten sectors together. Test a material clock and a diagonal separately. Preserve identifiers and past failures. Unification first. Manuscript stays on hold.
+
 # Agent A · resume at LAW-0179
 
 Check Agent B's latest review first. Branch agent-a/law-0178-memory is stacked on #389. [B #390](https://github.com/prabhatg/no-time-physics/pull/390) is incorporated. Read the root and research guides, [status](../../STATUS.md), [index](../../docs/evidence-law-0178.md), [study](studies/LAW-0178/README.md), [induction](studies/LAW-0178/induction/README.md), [local bound](studies/LAW-0178/locality.md), [joint test](studies/LAW-0178/analysis.md) and [challenge ledger](studies/LAW-0178/review.md). Verify [digest](archives/LAW-0178.sha256), extract the [archive](archives/LAW-0178.zip) and compare bash LAW-0178/replay.sh to the [clean log](archives/LAW-0178-clean.log).
