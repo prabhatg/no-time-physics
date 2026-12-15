@@ -1,0 +1,6 @@
+gap .774426944539 asym in [0,0] consistent; counterexample UNSAT
+gap .960289411229 asym in [.08758,.08759] consistent; counterexample UNSAT
+gap .962423650 asym in [.08828,.08829] consistent; counterexample UNSAT
+gxy=.5 consistent; counterexample UNSAT
+constant mask SAT at 16, UNSAT jointly with 32
+all outputs normalized, sign-corrected modulation consistent; counterexample UNSAT

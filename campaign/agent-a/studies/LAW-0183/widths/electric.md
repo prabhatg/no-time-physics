@@ -1,0 +1,3 @@
+# Extension before ring sampling
+
+LAW-0182's F refers to electric flux density in a reduced transfer ring. Retain the magnetic control, separately extend that same pure electric ring to N=16 with T=256, compare N=4 against the earlier extrapolation. Use integer height paths including temporal winding and measure first two momentum electric correlators. Test early and later effective gap estimators using blocks and starts. With preselected t=1,2,4,8,16,32,64, report when the apparent gap becomes unresolved or changes materially. The expected suppression can fail if the smaller momentum or thermal images dominate. No dynamical sea on these rings.
