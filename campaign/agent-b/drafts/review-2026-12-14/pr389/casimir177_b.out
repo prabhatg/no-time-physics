@@ -1,0 +1,5 @@
+per-edge Haar mean |grad Re tr U|^2 (exact 1/2, 3/4, 2/3):
+  U(1) 0.499384461876924
+  SU(2) (np.float64(0.7504636058912116), np.float64(0.0017725790672930555))
+  SU(3) (np.float64(0.66635408464109), np.float64(0.001961697152706087))
+three edges per triangle, total 5.748606457227677 exact 23/4 = 5.75 ; times kappa^2 at .5: 1.4371516143069192 (A: 1.4375)

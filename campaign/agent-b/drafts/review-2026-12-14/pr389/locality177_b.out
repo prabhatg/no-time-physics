@@ -1,0 +1,6 @@
+variance scaling p**2/h**12 -> locality needs p=o(h^6)
+electric bill scaling p**3/h**8
+with p=eps*h^6: epsilon**3*h**10 -> o(h^10)
+loophole: drop last p (action x 1/p, bill x 1/p^2): p/h**8
+ at R=h^-12: p = h**8 ; variance h**4 ; bill 1
+ equivalent to bare action coefficient kappa_eff = kappa/p = h**(-8) * kappa, i.e. one unit per hidden parent site

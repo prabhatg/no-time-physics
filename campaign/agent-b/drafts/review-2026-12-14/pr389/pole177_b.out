@@ -1,0 +1,11 @@
+  the requested tolerance from being achieved.  The error may be 
+  underestimated.
+  re=quad(lambda t:g(t).real,0,8,limit=400,epsabs=1e-14,epsrel=1e-13)[0]
+small s: (1-F)/s^2 0.6115770609685378  c0=sqrt6/4= 0.6123724356957945 (log corrections at order s^2 log s)
+small s: (1-F)/s^2 0.6084923409209518  c0=sqrt6/4= 0.6123724356957945 (log corrections at order s^2 log s)
+small s: (1-F)/s^2 0.6001295141650597  c0=sqrt6/4= 0.6123724356957945 (log corrections at order s^2 log s)
+root of 1-F by direct quadrature: (0.37559833144061044+5.0522386539724815j)  A: 0.3755983314413+5.052238653973i  diff 8.628661989751533e-13
+|1-F| at root 1.3877787807814457e-17 ; conjugate root |1-F| 2.7755575615628914e-17
+A'-B + c0 f'^3/(1-f)^4 = 0
+A + c0 f'^2/(1-f)^3 = 0
+formal f=1-c0 w gives J' = w**(-4)
