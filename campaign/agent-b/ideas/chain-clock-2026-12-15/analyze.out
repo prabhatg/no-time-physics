@@ -1,0 +1,20 @@
+== d = 2 ==
+  N=  1024 T=  45.25 n= 1000 <L>/T=1.3225 sd(L)=2.8093±0.0595 rms wander=3.705±0.075  sd/N^(1/6)=0.885 (Tracy-Widom 0.902)
+  N=  4096 T=  90.51 n= 1000 <L>/T=1.3541 sd(L)=3.4926±0.0759 rms wander=5.736±0.116  sd/N^(1/6)=0.873 (Tracy-Widom 0.902)
+  N= 16384 T= 181.02 n= 1000 <L>/T=1.3732 sd(L)=4.4894±0.1021 rms wander=8.905±0.175  sd/N^(1/6)=0.891 (Tracy-Widom 0.902)
+  clock-noise chi: weighted fit 0.338 ± 0.022; last pair 0.362 ± 0.045
+  wander zeta: weighted fit 0.633 ± 0.020; last pair 0.635 ± 0.041
+== d = 3 ==
+  N=  1024 T=  15.76 n= 1000 <L>/T=1.2737 sd(L)=1.1982±0.0259 rms wander=2.031±0.028
+  N=  4096 T=  25.01 n=  600 <L>/T=1.3082 sd(L)=1.3984±0.0399 rms wander=2.665±0.051
+  N= 16384 T=  39.70 n=  360 <L>/T=1.3402 sd(L)=1.4582±0.0522 rms wander=3.493±0.090
+  N= 65536 T=  63.02 n=   50 <L>/T=1.3623 sd(L)=1.8184±0.1687 rms wander=4.473±0.257
+  clock-noise chi: weighted fit 0.248 ± 0.039; last pair 0.478 ± 0.215
+  wander zeta: weighted fit 0.582 ± 0.026; last pair 0.535 ± 0.136
+== d = 4 ==
+  N=  1024 T=   9.40 n= 2000 <L>/T=1.1771 sd(L)=0.7374±0.0119 rms wander=1.549±0.012
+  N=  4096 T=  13.30 n= 1600 <L>/T=1.2158 sd(L)=0.8120±0.0148 rms wander=1.858±0.017
+  N= 16384 T=  18.81 n=  600 <L>/T=1.2530 sd(L)=0.8832±0.0268 rms wander=2.241±0.034
+  N= 65536 T=  26.60 n=  160 <L>/T=1.2796 sd(L)=0.9443±0.0441 rms wander=2.766±0.077
+  clock-noise chi: weighted fit 0.251 ± 0.036; last pair 0.193 ± 0.161
+  wander zeta: weighted fit 0.541 ± 0.019; last pair 0.608 ± 0.092

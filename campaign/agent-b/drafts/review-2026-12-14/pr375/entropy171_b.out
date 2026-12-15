@@ -1,0 +1,32 @@
+== 1. Stochastic inflation projected on horizon entropy (symbolic) ==
+  drift b - 2 eps S = 0
+  variance rate v - 2 b = 0
+  P_zeta = H^2/(8 pi^2 eps M^2) equals 2/b: True
+  P_t = 2H^2/(pi^2 M^2) equals 16/S: True
+
+== 2. The ratio of two is the Gaussian form of an integral fluctuation theorem ==
+  d/dn log E[e^-dS] for drift b, variance v: -b + v/2 -> zero exactly when v = 2b
+  reversible jumps with r+/r- = e^z: d/dn E[e^-dS] = 0 (fluctuation theorem holds exactly)
+  but their variance/(2 drift) = z/(2*tanh(z/2)) = (z/2) coth(z/2)
+    step z =   0.1000 nats: kappa = 1.00083
+    step z =   0.6931 nats: kappa = 1.03972
+    step z =   1.0000 nats: kappa = 1.08198
+    step z =   1.0986 nats: kappa = 1.09861
+    step z =   2.0000 nats: kappa = 1.31304
+    step z =  36.2760 nats: kappa = 18.13800
+  kappa <= 1.014 needs a step z <= 0.4105 nats (0.592 bits); 36.276/z -> 89 substeps (A: 89)
+
+== 3. What a step size does to the inflationary consistency relation ==
+  If curvature power is read from entropy variance, P_zeta = 2 kappa / b, so r = 16 eps / kappa = -8 n_t / kappa.
+  one bit, ln 2                     : r/(-8 n_t) = 0.9618
+  ln 3 (Bekenstein-Mukhanov style)  : r/(-8 n_t) = 0.9102
+
+== 4. A's pivot numbers ==
+  eps = 2.4919e-04, r = 16 eps = 0.003987 (A: .003988), P_zeta = 2/b = 2.0989e-09
+  needed c F = 4 eps = 0.000997 (A: .000997)
+  c = 20 pi/sqrt3 = 36.2760 (A: 36.276); c F = 42.480 (A: 42.48); ratio 42,618 (A: 42,609)
+  independent floor: .085^2/37 = 0.000195; times c / a4 = 0.0409 (A: > .04)
+  correlation needed for two cuts 1 - 2 eps/(cF) = 0.99998827 (A: .99998827)
+
+== 5. Order of magnitude of the primordial tensor strain at 100 Hz ==
+  Omega_gw ~ 7.14e-18, strain ASD ~ 2.28e-30 /sqrt(Hz) (A: 1.08e-30, rough agreement expected)
