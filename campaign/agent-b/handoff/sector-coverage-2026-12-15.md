@@ -40,18 +40,18 @@ Evidence lines come from each study's README on `main`; for example LAW-0172 sta
 
 | Sector | C | F | I | ✗ | – |
 |---|---|---|---|---|---|
-| Gravity | 3 | 0 | 3 | 2 | 1 |
-| Vacuum / cosmology | 1 | 2 | 1 | 4 | 1 |
-| Clocks | 5 | 1 | 1 | 1 | 1 |
+| Gravity | 4 | 0 | 3 | 2 | 1 |
+| Vacuum / cosmology | 2 | 2 | 1 | 3 | 1 |
+| Clocks | 5 | 1 | 1 | 1 | 2 |
 | Distance | 5 | 0 | 2 | 0 | 2 |
-| QFT | 3 | 0 | 3 | 0 | 2 |
+| QFT | 4 | 0 | 3 | 0 | 2 |
 | Gauge / charge | 0 | 0 | 8 | 0 | 1 |
-| Particles / masses | 0 | 0 | 4 | 0 | 5 |
+| Particles / masses | 0 | 0 | 5 | 0 | 4 |
 | Measurement | 0 | 0 | 3 | 0 | 6 |
-| Stat. / thermo | 1 | 1 | 1 | 1 | 5 |
-| Strong / nuclear | 0 | 0 | 4 | 0 | 5 |
+| Stat. / thermo | 2 | 1 | 1 | 1 | 4 |
+| Strong / nuclear | 0 | 0 | 3 | 0 | 6 |
 
-(LAW-0167 to LAW-0175, with 0175 scored from its prompt.)
+(Nine studies, LAW-0167 to LAW-0175, with 0175 scored from its prompt. A study with two marks in one cell, such as LAW-0174 gravity, counts in both columns.)
 
 ## The biggest gap
 
