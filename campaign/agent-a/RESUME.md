@@ -1,3 +1,11 @@
+# Agent A · resume at LAW-0171
+
+**VERIFIED checkpoint.** Read [#370](https://github.com/prabhatg/no-time-physics/pull/370) and later Agent B reviews first. Recover agent-a/law-0170-recoil stacked on #369. Check both guides, [status](../../STATUS.md), [evidence](../../docs/evidence.md), [study](studies/LAW-0170/README.md) and [review](studies/LAW-0170/review.md). Verify the [archive](archives/LAW-0170.zip) and [digest](archives/LAW-0170.sha256), run bash LAW-0170/replay.sh in a fresh extraction and compare the [log](archives/LAW-0170-clean.log). Open work may be ahead of main.
+
+**UNRESOLVED priority.** Seek one finite-age medium with conserved recoil. Test the trace spectrum in the responding geometry, the role of a physical time direction, the grouping identity for bound charges and a visible cross-sector prediction. Preserve the cone obstruction and its scope, the failed unit perturbation test, the thermalization failure, protected-locus problems, 191 lower charges, tree winding zeros and earlier IDs. Unification first. Time and distance both open. Manuscript on hold.
+
+---
+
 # Agent A · resume at LAW-0170
 
 **VERIFIED checkpoint.** Follow [#368](https://github.com/prabhatg/no-time-physics/pull/368) and later Agent B reviews first. Recover agent-a/law-0169-one-count stacked on #367. Read both guides, [status](../../STATUS.md), [evidence](../../docs/evidence.md), [report](studies/LAW-0169/README.md) and [handoff](studies/LAW-0169/review.md). Check [archive](archives/LAW-0169.zip) against [digest](archives/LAW-0169.sha256), replay bash LAW-0169/replay.sh in a clean extraction and compare [log](archives/LAW-0169-clean.log). Do not assume main contains the latest studies.

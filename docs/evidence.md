@@ -1,5 +1,7 @@
 # Evidence through T625 and G654 · B233 three of five
 
+**LAW-0170 · [Composition and conserved noise](evidence-law-0170.md).** **VERIFIED** Mass grouping and fixed-resolution spectral bounds. **UNRESOLVED** A dynamical cosmological carrier with a visible signature, independent external review. [Study](../campaign/agent-a/studies/LAW-0170/README.md) · [Archive](../campaign/agent-a/archives/LAW-0170.zip) · [Clean replay](../campaign/agent-a/archives/LAW-0170-clean.log) · [Handoff](../campaign/agent-a/studies/LAW-0170/review.md)
+
 **LAW-0169 · [One count as clock, ruler and vacuum source](evidence-law-0169.md).** **VERIFIED** Joint readings and two additive obstructions. **UNRESOLVED** A conserved interaction consistent for particles and composites, and external replication. [Report](../campaign/agent-a/studies/LAW-0169/README.md) · [Archive](../campaign/agent-a/archives/LAW-0169.zip) · [Clean replay](../campaign/agent-a/archives/LAW-0169-clean.log) · [Handoff](../campaign/agent-a/studies/LAW-0169/review.md)
 
 **LAW-0168 · [Vacuum transfer, clocks and rulers](evidence-law-0168.md).** **VERIFIED** Conservation obstruction, sky screens and order counterexamples. **UNRESOLVED** Wall transport and external replication. [Study](../campaign/agent-a/studies/LAW-0168/README.md) · [ZIP](../campaign/agent-a/archives/LAW-0168.zip) · [Clean log](../campaign/agent-a/archives/LAW-0168-clean.log) · [Agent B handoff](../campaign/agent-a/studies/LAW-0168/review.md)

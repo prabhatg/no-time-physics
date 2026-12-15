@@ -1,3 +1,11 @@
+# Unification status · LAW-0170
+
+**VERIFIED under the stated assumptions.** [Exact additive grouping](campaign/agent-a/studies/LAW-0170/universal/README.md) requires a linear plus quadratic mass variance. A [stationary Lorentz-invariant conserved stress](campaign/agent-a/studies/LAW-0170/spectrum.md) with positive tempered spectrum, excluding the constant mode, has fixed-resolution cone trace rms at most of order L^(−5/2). The count scaling L^(−2) fails in this class.
+
+**REFUTED** The homogeneous count trial as a small metric perturbation and the white, volume-filling photon trial at the previous proton calibration. **UNRESOLVED** Dynamical finite-age states, binding and a visible response from the same source. Test a conserved physical medium against both cosmological perturbations and relative heating. Time and distance remain open. Manuscript on hold.
+
+---
+
 # Unification status · LAW-0169
 
 **VERIFIED** On a calibrated 4D ensemble, 531/576 sets pass two chain clocks and a spatial ruler within 25%. [One unmarked integer](campaign/agent-a/studies/LAW-0169/count.md) has no nonzero centered additive action. **CONDITIONAL** The equal-exposure contrast restores the fluctuation scale at the price of a physical partition.
