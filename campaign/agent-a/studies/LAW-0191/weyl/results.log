@@ -1,0 +1,35 @@
+128 16 15 2.17697 1.79523 159
+128 24 4 1.04174 0.98235 10
+256 32 24 1.46701 0.98376 28
+256 30 25 1.49253 0.98483 31
+512 64 68 1.62863 0.98366 35
+512 49 86 1.97299 0.99835 239
+1024 128 121 1.55858 0.98202 20
+1024 85 186 2.13482 0.98497 66
+128 23 6 1.32238 1.12555 499
+256 29 27 1.58319 1.03342 499
+512 48 89 2.02237 1.02773 649
+dual 128 23 6 gap x2 0.04297177 residual cost x2 0.00015094
+dual 256 29 27 gap x2 0.00357145 residual cost x2 0.00000059
+dual 512 48 89 gap x2 0.00268711 residual cost x2 0.00194987
+primal 128 24 4 pivots 16 direct
+primal 256 30 25 pivots 100 direct
+primal 256 32 24 pivots 96 direct
+primal 512 49 86 pivots 344 LDL circuit + lower enclosure
+primal 512 64 68 pivots 272 LDL circuit + lower enclosure
+primal 1024 85 186 pivots 744 LDL circuit + lower enclosure
+primal 1024 128 121 pivots 484 LDL circuit + lower enclosure
+128 24 norm low+ low- mid+ highMin boosted gauge 0.982350 0.011132 1.999939 0.111161 1.101570 1.793335 0.981940 affineBoostOK rephaseOK
+128 24 allpaths norm 0.981336 rephaseOK
+256 30 norm low+ low- mid+ highMin boosted gauge 0.984827 0.010497 1.999914 0.104802 0.965657 2.618241 0.987945 affineBoostOK rephaseOK
+256 30 allpaths norm 0.985727 rephaseOK
+256 32 norm low+ low- mid+ highMin boosted gauge 0.983755 0.011061 1.999903 0.110422 0.956604 2.439074 0.987442 affineBoostOK rephaseOK
+256 32 allpaths norm 0.984719 rephaseOK
+512 49 norm low+ low- mid+ highMin boosted gauge 0.998346 0.010036 1.999923 0.100175 1.094730 3.822069 0.999174 affineBoostOK rephaseOK
+512 49 allpaths norm 0.998596 rephaseOK
+512 64 norm low+ low- mid+ highMin boosted gauge 0.983659 0.012208 1.999981 0.121940 0.929070 2.913740 0.984008 affineBoostOK rephaseOK
+512 64 allpaths norm 0.983310 rephaseOK
+1024 85 norm low+ low- mid+ highMin boosted gauge 0.984973 0.009241 1.999979 0.092295 0.887879 3.983533 0.987347 affineBoostOK rephaseOK
+1024 85 allpaths norm 0.986062 rephaseOK
+1024 128 norm low+ low- mid+ highMin boosted gauge 0.982020 0.012343 1.999976 0.123307 0.869439 2.605399 0.982221 affineBoostOK rephaseOK
+1024 128 allpaths norm 0.981452 rephaseOK
