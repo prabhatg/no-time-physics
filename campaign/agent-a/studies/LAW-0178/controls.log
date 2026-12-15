@@ -1,0 +1,68 @@
+unit Hessian unsat
+double Hessian unsat
+full-cycle sign unsat
+magnetic corner unsat
+isotropic determinant fails unsat
+feasible matched sat
+contact guard unsat
+joint Gauss unsat
+branch work unsat
+port norm unsat
+impulse mixture unsat
+fixed SNR unsat
+scaled charge sat
+sheet rival sat
+no universal count unsat
+heat Jensen 4.03295870 0.76740774
+Q 1 pi action 1.098612289
+Q 2 pi action 0.000000000
+N 1 eta 0.559751122 correct 202 of 432
+[[ 0 48  0  0  0  0  0  0  0]
+ [ 0 48  0  0  0  0  0  0  0]
+ [ 0  0 48  0  0  0  0  0  0]
+ [ 0  0  0 41  7  0  0  0  0]
+ [ 0  0  0  0 17  0  0  0 31]
+ [ 0  0  0  0  3  0  0  0 45]
+ [ 0  0  0  0  1  0  0  0 47]
+ [ 0  0  0  0  0  0  0  0 48]
+ [ 0  0  0  0  0  0  0  0 48]]
+N 2 eta 0.672845483 correct 211 of 432
+[[ 0 48  0  0  0  0  0  0  0]
+ [ 0 48  0  0  0  0  0  0  0]
+ [ 0  0 48  0  0  0  0  0  0]
+ [ 0  0  0 45  3  0  0  0  0]
+ [ 0  0  0  0 22  0  0  0 26]
+ [ 0  0  0  0  1  0  0  0 47]
+ [ 0  0  0  0  0  0  0  0 48]
+ [ 0  0  0  0  0  0  0  0 48]
+ [ 0  0  0  0  0  0  0  0 48]]
+N 4 eta 0.793977451 correct 221 of 432
+[[ 0 48  0  0  0  0  0  0  0]
+ [ 0 48  0  0  0  0  0  0  0]
+ [ 0  0 48  0  0  0  0  0  0]
+ [ 0  0  0 48  0  0  0  0  0]
+ [ 0  0  0  0 29  0  0  0 19]
+ [ 0  0  0  0  6  0  0  0 42]
+ [ 0  0  0  0  0  0  0  0 48]
+ [ 0  0  0  0  0  0  0  0 48]
+ [ 0  0  0  0  0  0  0  0 48]]
+N 16 eta 0.937830496 correct 221 of 432
+[[ 0 48  0  0  0  0  0  0  0]
+ [ 0 48  0  0  0  0  0  0  0]
+ [ 0  0 48  0  0  0  0  0  0]
+ [ 0  0  0 48  0  0  0  0  0]
+ [ 0  0  0  0 29  0  0  0 19]
+ [ 0  0  0  0  5  0  0  0 43]
+ [ 0  0  0  0  1  0  0  0 47]
+ [ 0  0  0  0  0  0  0  0 48]
+ [ 0  0  0  0  0  0  0  0 48]]
+N 64 eta 0.983675406 correct 220 of 432
+[[ 0 48  0  0  0  0  0  0  0]
+ [ 0 48  0  0  0  0  0  0  0]
+ [ 0  0 48  0  0  0  0  0  0]
+ [ 0  0  0 47  1  0  0  0  0]
+ [ 0  0  0  0 29  0  0  0 19]
+ [ 0  0  0  0  4  0  0  0 44]
+ [ 0  0  0  0  0  0  0  0 48]
+ [ 0  0  0  0  0  0  0  0 48]
+ [ 0  0  0  0  0  0  0  0 48]]

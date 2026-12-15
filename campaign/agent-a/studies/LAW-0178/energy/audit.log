@@ -1,0 +1,70 @@
+Z3 4.15.4
+C m H0 delta(F-M) tuned detuned 1 3/2 4 0 -1/5
+  C held out 1 delta 0
+  C held out 3/4 delta -3/4
+  C held out 4/3 delta 1
+C m H0 delta(F-M) tuned detuned 3/4 9/8 3 0 -1/5
+  C held out 1 delta 3/4
+  C held out 3/4 delta 0
+  C held out 4/3 delta 7/4
+C m H0 delta(F-M) tuned detuned 4/3 2 16/3 0 -1/5
+  C held out 1 delta -1
+  C held out 3/4 delta -7/4
+  C held out 4/3 delta 0
+x sign flows(sorted edges) max|div| energy 1 1 -1 1 -1 0 1 -1 1 0 6
+x sign flows(sorted edges) max|div| energy 1 -1 -1 1 -1 2 -1 1 -1 0 10
+x sign flows(sorted edges) max|div| energy 2 1 -1 1 -1 1 -1 1 -1 1 0 8
+x sign flows(sorted edges) max|div| energy 2 -1 -1 1 -1 1 1 -1 1 -1 0 8
+veto 0 order (0, 1) -- -> --
+veto 0 order (0, 1) -M -> -F
+veto 0 order (0, 1) -F -> -M
+veto 0 order (0, 1) M- -> F-
+veto 0 order (0, 1) MM -> FM
+veto 0 order (0, 1) MF -> MM
+veto 0 order (0, 1) F- -> M-
+veto 0 order (0, 1) FM -> MF
+  M edges 0 1 amplitude before edge coin 1/2
+  M edges 1 1 amplitude before edge coin 1/2
+  M edges 2 1 amplitude before edge coin -1/2
+  M edges 3 1 amplitude before edge coin 1/2
+  distribution [((0, 1), '3/4'), ((1, 1), '1/4')]
+veto 0 order (1, 0) -- -> --
+veto 0 order (1, 0) -M -> -F
+veto 0 order (1, 0) -F -> -M
+veto 0 order (1, 0) M- -> F-
+veto 0 order (1, 0) MM -> MF
+veto 0 order (1, 0) MF -> FM
+veto 0 order (1, 0) F- -> M-
+veto 0 order (1, 0) FM -> MM
+  M edges 3 0 amplitude before edge coin -1/2
+  M edges 3 1 amplitude before edge coin 1/2
+  M edges 3 2 amplitude before edge coin 1/2
+  M edges 3 3 amplitude before edge coin 1/2
+  distribution [((1, 0), '3/4'), ((1, 1), '1/4')]
+veto 1 order (0, 1) -- -> --
+veto 1 order (0, 1) -M -> -F
+veto 1 order (0, 1) -F -> -M
+veto 1 order (0, 1) M- -> F-
+veto 1 order (0, 1) MM -> MM
+veto 1 order (0, 1) MF -> MF
+veto 1 order (0, 1) F- -> M-
+veto 1 order (0, 1) FM -> FM
+  M edges 3 1 amplitude before edge coin 1
+  distribution [((1, 1), '1')]
+veto 1 order (1, 0) -- -> --
+veto 1 order (1, 0) -M -> -F
+veto 1 order (1, 0) -F -> -M
+veto 1 order (1, 0) M- -> F-
+veto 1 order (1, 0) MM -> MM
+veto 1 order (1, 0) MF -> MF
+veto 1 order (1, 0) F- -> M-
+veto 1 order (1, 0) FM -> FM
+  M edges 3 1 amplitude before edge coin 1
+  distribution [((1, 1), '1')]
+unequal costs unsat
+vacuum no work unsat
+one-shot battery sat b=4 w=0
+shared link integer repair unsat
+scalar generator unsat
+partial records unsat
+sharp common error sat c=3/8 d=3/8 b=5/8

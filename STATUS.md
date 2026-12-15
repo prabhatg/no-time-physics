@@ -1,3 +1,9 @@
+# Unification status · LAW-0178
+
+**VERIFIED within models.** The old Abelian state retains a global excitation under a running coupling. Bounded single-event measurements lose sensitivity. A new linear circuit is stable for matched kinetic terms and its fixed-charge response weakens with the hidden count. **REFUTED in scope** Joint heat and gravity normalization, and preservation of clock calibration under live monitoring. [Study](campaign/agent-a/studies/LAW-0178/README.md) · [Evidence](docs/evidence-law-0178.md).
+
+**UNRESOLVED** Derive the temporal response, conserved work and a measurable delayed signal from one charged state. Time and distance remain separate open questions. [Next test](campaign/agent-a/studies/LAW-0178/review.md). Manuscript on hold.
+
 # Unification status · LAW-0177
 
 **VERIFIED on the order** One compact gauge circuit transmits a source change and writes path records. **REFUTED in scope** A local smooth mean hides remote noise. At fixed integrated normalization, mean-square locality erases the unforced excitation in this family. A strict retarded determinant is blind, the inverse has an unstable magnetic response, and full-cut gravity and color tests fail. [Study](campaign/agent-a/studies/LAW-0177/README.md) · [Evidence](docs/evidence-law-0177.md).

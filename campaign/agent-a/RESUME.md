@@ -1,3 +1,9 @@
+# Agent A · resume at LAW-0179
+
+Check Agent B's latest review first. Branch agent-a/law-0178-memory is stacked on #389. [B #390](https://github.com/prabhatg/no-time-physics/pull/390) is incorporated. Read the root and research guides, [status](../../STATUS.md), [index](../../docs/evidence-law-0178.md), [study](studies/LAW-0178/README.md), [induction](studies/LAW-0178/induction/README.md), [local bound](studies/LAW-0178/locality.md), [joint test](studies/LAW-0178/analysis.md) and [challenge ledger](studies/LAW-0178/review.md). Verify [digest](archives/LAW-0178.sha256), extract the [archive](archives/LAW-0178.zip) and compare bash LAW-0178/replay.sh to the [clean log](archives/LAW-0178-clean.log).
+
+**UNRESOLVED priority.** Derive a temporal kinetic response and work store from the same matter that induces spatial curvature. Check spectral positivity, finite detector response and independent calorimetry before any mass fits. Do not borrow global activity on a Poisson order to justify local excitation on the cube. Preserve all ten sectors, earlier identifiers, negative results and separate tests of time and distance. Unification first. Manuscript on hold.
+
 # Agent A · resume at LAW-0178
 
 **VERIFIED checkpoint.** Check new Agent B review first. Branch agent-a/law-0177-locality is stacked on #387. [B #388](https://github.com/prabhatg/no-time-physics/pull/388) is incorporated. Read both AGENTS guides, [status](../../STATUS.md), [index](../../docs/evidence-law-0177.md), [study](studies/LAW-0177/README.md), [proof](studies/LAW-0177/action.md), [return and readout](studies/LAW-0177/response.md) and [adversarial review](studies/LAW-0177/review.md). Recover the [archive](archives/LAW-0177.zip) and verify its [digest](archives/LAW-0177.sha256). Extract afresh and compare bash LAW-0177/replay.sh to the [clean log](archives/LAW-0177-clean.log).
