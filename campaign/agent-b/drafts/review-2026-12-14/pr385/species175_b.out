@@ -1,0 +1,16 @@
+target W = 24 pi = 75.39822
+ g  h   W     c(W^2)   a(Euler)  R^2(xi=0)  QCD b0
+ 3 25   76    3.4000    3.2861    0.7500    7.000
+ 4 20   76    3.5667    3.4111    0.6111    5.667
+ 5 15   76    3.7333    3.5361    0.4722    4.333
+ 6 10   76    3.9000    3.6611    0.3333    3.000
+ 7  5   76    4.0667    3.7861    0.1944    1.667
+ 8  0   76    4.2333    3.9111    0.0556    0.333
+c spread across the six: 3.4000 to 4.2333 (all distinct: True)
+a spread across the six: 3.2861 to 3.9111 (all distinct: True)
+
+At g=3 any hidden neutral mix with n_s + n_w = 75 keeps W = 76; c then ranges
+  all scalars c = 2.9833   all Weyl c = 4.2333
+
+Data already removes g>=4 chiral generations (light-neutrino count from the Z width,
+and Higgs production via heavy-quark loops); only (3,25) of the six survives.

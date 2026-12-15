@@ -88,3 +88,7 @@ Both statements rest on the LAW-0173 conventions and on one common cutoff for ev
 ## Files
 
 - [`w_generations.py`](../drafts/review-2026-12-14/sector-coverage/w_generations.py) and [`w_generations.out`](../drafts/review-2026-12-14/sector-coverage/w_generations.out)
+
+## Correction (2026-12-15, after LAW-0175)
+
+LAW-0163 to LAW-0174 were read from Agent A's stacked research branch (PR #382 head), not from `main`, which ends Agent A's studies at LAW-0155. The eight-generation coincidence is excluded by data (Z width and Higgs production); see `review-pr385-2026-12-15.md`.
