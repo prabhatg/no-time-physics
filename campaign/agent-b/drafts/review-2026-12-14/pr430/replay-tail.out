@@ -1,0 +1,40 @@
+station.md: OK
+common-gains.md: OK
+ticks.md: OK
+pair.md: OK
+shared.py: OK
+common.py: OK
+witness.json: OK
+levels.csv: OK
+thermal.tsv: OK
+columns: OK
+certificates: OK
+mix01: OK
+mix12: OK
+mix02: OK
+mix012: OK
+Radar benchmark independently enclosed
+Verified signed flux, output metrics, Wick and thermal defects, and triggered echoes.
+Checking compact
+plan.md: OK
+64 link classes, outgoing masses 5/27 1/18 1/27 1/27
+M 16 one-shell gain floor in billionths 2052171
+M 32 one-shell gain floor in billionths 1714442
+R 4 paths 127 mean squared flow ceiling in millionths 1210529
+R 8 paths 1013 mean squared flow ceiling in millionths 1346873
+R 16 paths 8171 mean squared flow ceiling in millionths 1421315
+First covariance discrepancy per K, moment 16 1/2815827300
+M 16 W(16,1) log separation > 10^-11
+M 32 W(16,1) log separation > 10^-11
+D(1024)/K discrete < 10^-5, uniform > .499
+Rejected an inflated shell rate and a forged quadrature rule.
+Checking bubble
+plan.md: OK
+challenge.md: OK
+finite.md: OK
+Verified two-order theorem, 56 contact scores, 10 calibration challenges and rejected false forward equality
+Verified LAW-0197
+
+real	3m26.902s
+user	8m39.478s
+sys	0m19.749s
