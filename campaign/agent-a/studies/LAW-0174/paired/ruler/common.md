@@ -1,0 +1,1 @@
+**CONDITIONAL correction before publication.** The first implementation used independent thinning of the two comparisons at each anchor. A common retained set requires the overlap correction below. Preserve the independent results and report the common set as primary, with otherwise identical estimates. Expect both to degrade accuracy.

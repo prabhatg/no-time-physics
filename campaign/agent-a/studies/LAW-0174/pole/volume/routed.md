@@ -1,0 +1,1 @@
+**CONDITIONAL extension.** Apply parent routing e=sin⁸(c/2) and B reference .1 to the fixed-density volume test. The contracted action assumes a √e prefactor on the one-point term. Compare centered mark scatter, phase visibility, required e to fit a deterministic offset and remaining resolved count. No fit credit for e. Keep mark normalization and one-point coefficient distinct.
