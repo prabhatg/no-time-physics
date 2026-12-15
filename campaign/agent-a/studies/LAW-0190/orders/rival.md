@@ -1,0 +1,3 @@
+# Alternative after primary scores
+
+Add the strict reachability matrix R as a second kernel, allowing a mass response W=A R A/(8πρ). Predicted first mass derivative is exactly the flat continuum coefficient, up to parallel transport. The mass insertion has no diagonal. Test the held order set at finite m²=1 in both 3+1 bands at N=128,256,512. Relative scale 1/(8π), 5% error gate unchanged. Test both the full charged response (subtracting the straight-phase times free massless response) and the change at fixed field. Price the independent calibration, non-positivity, lost direct sensitivity and missing backreaction. Exploratory only.

@@ -1,0 +1,3 @@
+# Exploratory extension after the subtraction test
+
+Compare two static lapse rules with identical uniform subtraction and every flat record. Add the earlier allowed curvature insertion −2ξ Δλ |φ|² with ξ=1/6. Test the difference of the off-diagonal pole splittings when the background scatters axial P=E0 to −P. Use one Fourier coefficient, hold the same contact at each point, move the σ bound consistently. Compute the two-line triangle by partial fractions. Compare its P→0 limit at fixed M to the derivative with respect to x. A difference >1% of the moving energy rules out a unique response from the uniform readings. No Einstein action or tidal backreaction assumed.

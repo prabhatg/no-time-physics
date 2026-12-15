@@ -1,0 +1,54 @@
+quadrature 30
+bubble.py:39: RuntimeWarning: divide by zero encountered in divide
+  return np.sum(b/(a-2*np.sinh(E/2)**2))
+tilt 0 m 0.1 B0 1.088914432 g 0.877520110 margin inf fixedMargin 0.050660592 M/E 1.509310026 Z/E² 31.613974590
+locked 0.301361152 1.260366125 threshold_excess inf
+spread max 0.00333781 vPair 0.99980461..0.99992352 max vContact 0.99992348 fixedGrad 1.00619922 singularGrad 1.14476266
+tilt 0 m 0.05 B0 1.242208379 g 0.773473587 margin inf fixedMargin -0.102633355 M/E 1.499057286 Z/E² 31.510763115
+locked nan nan threshold_excess inf
+spread max 0.00083366 vPair 0.99998508..0.99999414 max vContact 0.99999414 fixedGrad 1.00156671 singularGrad 1.14448163
+tilt 0 m 0.025 B0 1.386438413 g 0.695846283 margin inf fixedMargin -0.246863389 M/E 1.496456337 Z/E² 31.482658992
+locked nan nan threshold_excess inf
+spread max 0.00020835 vPair 0.99999773..1.00000026 max vContact 1.00000025 fixedGrad 1.00039320 singularGrad 1.14439059
+tilt 0 m 0.0125 B0 1.527976032 g 0.633458001 margin inf fixedMargin -0.388401009 M/E 1.495806821 Z/E² 31.475255268
+locked nan nan threshold_excess inf
+spread max 0.00006821 vPair 0.99999458..1.00001613 max vContact 1.00001603 fixedGrad 1.00011443 singularGrad 1.14436476
+tilt 0.125 m 0.1 B0 0.521818378 g 1.820185640 margin 0.080496904 fixedMargin 0.027576133 M/E 1.512938049 Z/E² 58.059958008
+spread max 0.23536108 vPair 1.23127717..1.23308075 max vContact 1.23323795 fixedGrad 1.24239225 singularGrad 1.44264934
+tilt 0.125 m 0.05 B0 0.602275081 g 1.587676545 margin 0.082139411 fixedMargin -0.052880570 M/E 1.500451996 Z/E² 57.889033502
+spread max 0.22804961 vPair 1.22702836..1.22742490 max vContact 1.22742656 fixedGrad 1.22977608 singularGrad 1.43784393
+tilt 0.125 m 0.025 B0 0.679926259 g 1.413422782 margin 0.082613049 fixedMargin -0.130531748 M/E 1.496927999 Z/E² 57.837996106
+spread max 0.22572309 vPair 1.22546787..1.22555606 max vContact 1.22555271 fixedGrad 1.22614552 singularGrad 1.43625234
+tilt 0.125 m 0.0125 B0 0.756729231 g 1.275013593 margin 0.082784683 fixedMargin -0.207334720 M/E 1.495948197 Z/E² 57.823056706
+spread max 0.22506281 vPair 1.22494487..1.22499901 max vContact 1.22499745 fixedGrad 1.22514624 singularGrad 1.43577054
+quadrature 48
+tilt 0 m 0.1 B0 1.088914432 g 0.877520110 margin inf fixedMargin 0.050660592 M/E 1.509310026 Z/E² 31.613974595
+locked 0.301361152 1.260366125 threshold_excess inf
+spread max 0.00333781 vPair 0.99980464..0.99992352 max vContact 0.99992348 fixedGrad 1.00619922 singularGrad 1.14476266
+tilt 0 m 0.05 B0 1.242208379 g 0.773473587 margin inf fixedMargin -0.102633355 M/E 1.499057282 Z/E² 31.510758903
+locked nan nan threshold_excess inf
+spread max 0.00083366 vPair 0.99998499..0.99999416 max vContact 0.99999416 fixedGrad 1.00156673 singularGrad 1.14448163
+tilt 0 m 0.025 B0 1.386438399 g 0.695846289 margin inf fixedMargin -0.246863375 M/E 1.496455969 Z/E² 31.482669200
+locked nan nan threshold_excess inf
+spread max 0.00020835 vPair 0.99999889..0.99999957 max vContact 0.99999957 fixedGrad 1.00039292 singularGrad 1.14439088
+tilt 0 m 0.0125 B0 1.527975870 g 0.633458066 margin inf fixedMargin -0.388400846 M/E 1.495802862 Z/E² 31.475497868
+locked nan nan threshold_excess inf
+spread max 0.00005208 vPair 0.99999988..0.99999997 max vContact 0.99999997 fixedGrad 1.00009832 singularGrad 1.14436672
+tilt 0.125 m 0.1 B0 0.521818378 g 1.820185640 margin inf fixedMargin 0.027576133 M/E 1.512938048 Z/E² 58.059957499
+spread max 0.23536118 vPair 1.23127726..1.23308075 max vContact 1.23323795 fixedGrad 1.24239225 singularGrad 1.44264934
+tilt 0.125 m 0.05 B0 0.602275080 g 1.587676547 margin inf fixedMargin -0.052880569 M/E 1.500451968 Z/E² 57.889053492
+spread max 0.22805106 vPair 1.22702981..1.22742489 max vContact 1.22742656 fixedGrad 1.22977608 singularGrad 1.43784398
+tilt 0.125 m 0.025 B0 0.679926263 g 1.413422775 margin 0.082565943 fixedMargin -0.130531751 M/E 1.496928283 Z/E² 57.838200311
+spread max 0.22571667 vPair 1.22546145..1.22555497 max vContact 1.22555162 fixedGrad 1.22614443 singularGrad 1.43625214
+tilt 0.125 m 0.0125 B0 0.756729331 g 1.275013430 margin 0.082690632 fixedMargin -0.207334820 M/E 1.495951976 Z/E² 57.824555965
+spread max 0.22502228 vPair 1.22495848..1.22498168 max vContact 1.22498040 fixedGrad 1.22512916 singularGrad 1.43576743
+refinement tilt 0 max speed diff 1.6247189e-05
+0.1 pass 6 of 6
+0.05 pass 6 of 6
+0.025 pass 6 of 6
+0.0125 pass 6 of 6
+refinement tilt 0.125 max speed diff 4.0530643e-05
+0.1 pass 0 of 6
+0.05 pass 0 of 6
+0.025 pass 0 of 6
+0.0125 pass 0 of 6

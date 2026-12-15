@@ -1,0 +1,30 @@
+quartic unsat 
+barrier unsat 
+cycle unsat 
+quartic cycle unsat 
+geometric unsat 
+kernel bound unsat 
+radial unsat 
+contact limit unsat 
+threshold subtraction unsat 
+tilt threshold unsat 
+tilt bound unsat 
+pole monotone unsat 
+two point residue unsat 
+axis locked unsat 
+wrong gradient sat ['a=1', 'b=3/2', 'c=3/2']
+unseen spatial term sat ['a=0', 'b=1', 'c=1', 'd=1']
+same increment unsat 
+matched shift unsat 
+fixed g fails unsat 
+bare contact insufficient after halving unsat 
+equal diagonal rest but tilted pole sat ['a=1', 'b=1', 'k=1', 'x=3', 'y=2']
+symmetric kinetic rival unsat 
+stable Hessian but lower competitor sat ['a=2', 'b=1', 'k=1/10', 'x=1']
+finite N strong barrier unsat 
+squeezed threshold unsat 
+rotation test unsat 
+strong channel swap unsat 
+auxiliary singular tilt unsat 
+calibration continuum unsat 
+{'unsat': 25, 'sat': 4}

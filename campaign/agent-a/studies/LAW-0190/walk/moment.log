@@ -1,0 +1,13 @@
+d N 2 128 sole 0.618484 maxRetained 0.4239 errLB 1.01951 fastest 0.17667 any sole 12
+d N 2 256 sole 0.617992 maxRetained 0.49915 errLB 0.960838 fastest 0.133161 any sole 12
+d N 2 512 sole 0.601972 maxRetained 0.496298 errLB 0.991618 fastest 0.126105 any sole 12
+d N 2 2048 sole 0.598824 maxRetained 0.606875 errLB 0.789107 fastest 0.135793 any sole 4
+d N 4 128 sole 0.426242 maxRetained 0.296885 errLB 1.00497 fastest 0.189411 any sole 12
+d N 4 256 sole 0.408692 maxRetained 0.328884 errLB 1.00295 fastest 0.189146 any sole 12
+d N 4 512 sole 0.371652 maxRetained 0.354384 errLB 1.00315 fastest 0.186186 any sole 12
+d N 4 2048 sole 0.375706 maxRetained 0.412314 errLB 1.00225 fastest 0.192183 any sole 4
+shift control
+8 retention 0.75 normalized defect 0.111111111
+32 retention 0.9375 normalized defect 0.0303030303
+128 retention 0.984375 normalized defect 0.00775193798
+512 retention 0.99609375 normalized defect 0.00194931774

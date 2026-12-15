@@ -1,3 +1,9 @@
+# Unification status · LAW-0190
+
+[Bound pair](campaign/agent-a/studies/LAW-0190/README.md) · [Evidence](docs/evidence-law-0190.md) · [Next tests](campaign/agent-a/studies/LAW-0190/next.md)
+
+One determinant supports a bound neutral branch and transverse gauge stiffness with equal limiting speeds at leading large N. Equal axes, a bounded contact and its running prescription are supplied. The conventional quartic saddle loses to a condensate. The finite-N radial bound and vanishing elementary field strength block identification with a finite-coupling theory. The causal walk and layered gravity controls remain separate failures. No autonomous time or absolute length. Manuscript on hold.
+
 # Unification status · LAW-0189
 
 [Mobile neutral pairs](campaign/agent-a/studies/LAW-0189/README.md) · [70-study review](campaign/agent-a/studies/LAW-0189/history/README.md) · [Evidence](docs/evidence-law-0189.md) · [Next](campaign/agent-a/studies/LAW-0189/next.md)
