@@ -1,3 +1,9 @@
+# Unification status · LAW-0195
+
+[Report](campaign/agent-a/studies/LAW-0195/README.md) · [All ten sectors](campaign/agent-a/studies/LAW-0195/joint.md) · [Review](campaign/agent-a/studies/LAW-0195/audit.md) · [Evidence](docs/evidence-law-0195.md) · [Next](campaign/agent-a/studies/LAW-0195/next.md)
+
+Correction to LAW-0194. A periodic weak scalar contact tends to a gap ratio of 1/√2 at momentum two. The earlier five apparent passes miss the corrected test. In a separate Maxwell model with unrestricted photon occupation, two large boxes agree on speeds to .413% and miss the localized 1% moving-gap test. The source weight is inclusive there. Resolve electromagnetic images, missing nonlinear currents and large-volume pole identity before interpreting the excess. The closed contour fixes causal support while charged Ward leakage persists. Time and distance remain open. Manuscript on hold.
+
 # Unification status · LAW-0194
 
 [Report](campaign/agent-a/studies/LAW-0194/README.md) · [All ten sectors](campaign/agent-a/studies/LAW-0194/joint.md) · [Review](campaign/agent-a/studies/LAW-0194/audit.md) · [Evidence](docs/evidence-law-0194.md) · [Next](campaign/agent-a/studies/LAW-0194/next.md)

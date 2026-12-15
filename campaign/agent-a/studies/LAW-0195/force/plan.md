@@ -1,0 +1,7 @@
+# Compact transfer protocol
+
+The primary test is a bounded positive *static* work in the actual LAW-0194 disk, beyond a one-step calibration. Keep m=.1, 1≤N≤128, all positive g, both plaquette means and the killed-box sequence. Require a homogeneous vacuum retaining that mean. Use closed Wilson rectangles with both corners on matter rails, measure the infinite-time limit first at each integer separation, then take separation to infinity. Check two-sided bounds, string tension, and whether a Coulomb coefficient is fixed. Keep the proxy of an open charge against a static transporter distinct from an isolated dynamical charge. Test compatibility of the neutral exclusion with charged-line bounds.
+
+* Lower cost from a complex gauge shift along one straight temporal source. Control the symmetric part of the tilted precision by transience transverse to the rail, with no small-radius assumption. Compare uniform and rail-restricted tilt controls.
+* Upper cost from insertion of a long dynamical screening loop in the determinant. Keep a control using only one prescribed straight hop. Try summing paths within a tube by projecting plaquette surfaces and weighted walks. No assumption that a positive work plateau distinguishes screening and Coulomb behavior.
+* Use independent rational verifiers, Lean and Z3 for the finite steps. Record analytical assumptions and retain failures. No continuum extrapolation.

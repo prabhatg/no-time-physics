@@ -1,0 +1,9 @@
+# LAW-0196 · Is the residual a finite electromagnetic image effect?
+
+Check B's newest review first. Unification leads. Keep all identifiers, the prior failures, all ten gates and distinct duration and distance tests. Manuscript on hold.
+
+1. Independently attack the [large-box inequalities](pole/growth.md). At L=384 and 512 resolve the next energy and local residue, starting from the signed emitter Gram and the rest Schur bound. Keep the same current, force and compensator. Sharpen the moving upper gap to decide the 10% comparison too.
+2. Calculate the moving finite-volume electromagnetic image shift for this wire and the removed zero mode. Separate charged self energy, recoil, Coulomb images and the effect of the wire. Vary transverse area independently of axial length. Check an alternative infrared prescription at matched absolute pair insertion work. Keep the short-range scalar winding test as a control only.
+3. Gauge the face matter Hamiltonian through the second variation before projecting. Keep antiparticles, dynamical transverse motion, both orderings and the conserved stress vertex. Attack the four-copy ambiguity by a repeated planar transfer. Fit no moving gap. Require a visible mobile neutral branch and a transverse pole at fixed work on two genuinely localized volumes.
+4. On the orders require a causally supported current carrying net cut charge. Keep the circulation null, the occupied Ward test and positive measurement ports. Test energy-ruler versus radar with independent preparations. Retain 66/68, chirality, color and the anomaly rivals.
+5. On the compact disk separate screening from nonzero Coulomb strength and bound the physical threshold above as well as below. The strongest rejection is persistent excess binding after controlling image effects, missing sectors and compensation in the same state.

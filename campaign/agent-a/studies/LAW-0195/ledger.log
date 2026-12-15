@@ -1,0 +1,32 @@
+subgroup (1, -4, 2, -3, 6, 0) sat
+subgroup (1, -2, 0, -3, 2, 4) sat
+clock scale sat
+point lapse unsat
+same commutator unsat
+measurement unsat
+unit color unsat
+2 128 Lambda 1 lapse cover 1 4 point ratio 5
+2 256 Lambda 1 lapse cover 2 4 point ratio 7
+2 512 Lambda 1 lapse cover 2 4 point ratio 8
+2 1024 Lambda 1 lapse cover 1 4 point ratio 6
+4 128 Lambda 12 lapse cover 8 87 point ratio 23
+4 256 Lambda 7 lapse cover 5 37 point ratio 45
+4 512 Lambda 8 lapse cover 5 43 point ratio 53
+4 1024 Lambda 14 lapse cover 15 54 point ratio 73
+16 0 projected imag 0 norm lower 0 upper 1465472
+16 2 projected imag -2 norm lower 2 upper 1465474
+32 0 projected imag 0 norm lower 0 upper 5861888
+32 2 projected imag -2 norm lower 2 upper 5861890
+48 0 projected imag 0 norm lower 0 upper 13189248
+48 2 projected imag -2 norm lower 2 upper 13189250
+64 0 projected imag 0 norm lower 0 upper 23447552
+64 2 projected imag -2 norm lower 2 upper 23447554
+projected residual unsat
+projection norm unsat
+invariant difference unsat
+thermal occupation sat
+homogeneous dilation unsat
+volume/rescore.csv 96
+legs/rescore.csv 64
+pole/scores.csv 10
+R^2 F at 1000 500000/501501 screened below 10^-290 True

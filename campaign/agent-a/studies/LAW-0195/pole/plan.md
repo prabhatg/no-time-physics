@@ -1,0 +1,7 @@
+# LAW-0195 · One neutral source in the same Maxwell vacuum
+
+Primary box from LAW-0194, W=8, L=16, matched curl, e²=1/8, η=0. Keep every mode and momentum, same longitudinal work, zero-mode rule and linear transition. No fitting to pair motion. Keep the same independently calibrated rest counterterm. Test P=0 and 2. If possible double L, add a second strength, and deform the transverse vertex at fixed diagonal and work.
+
+Require two-sided dressed-edge and neutral-level brackets with any occupation, positive gap and separation from every other state. Require positive residue in the same source at each P. Compare (T2-E2)/(sqrt(T0²+4)-sqrt(E0²+4)) to one with a 1% gate and report a separate 10% sensitivity. Test the speed spread on oscillator, charge edge and composite. Reject the finite model as an exact kinematic mechanism if the target is outside rigorous intervals. At a minimum certify these tests after one photon, keeping truncation limitations explicit.
+
+Use matrix Schur complements after eliminating one photon. Higher occupations get form bounds and remain in the lower comparison. Check every momentum partition including escaping photons, and use an independent verifier for all variational and definite inequalities. Restore the first virtual correction if simple bounds are loose. A full electromagnetic theory must also justify this transverse law, include nonlinear vertices and remove background and finite-volume artifacts.

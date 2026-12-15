@@ -1,0 +1,3 @@
+# Local-source follow-up
+
+The first localized h=1 test gives an energy deficit that has stabilized between the two circumferences. A large proxy κℓ alone does not verify localization. For each accepted h=1 case, test a neutral coincident zero-photon source against the actual ground eigenvector in the exchange-symmetric sector. Prove a lower bound on residue and bound the probability at relative site separations at least one quarter circumference. Target weight above .001 and probability below 10%. Use the componentwise positive residual bounds, an anchored energy estimate for the next symmetric state, and integer enclosures of shifted overlaps. Any revisions to the Poincaré estimate are exploratory.

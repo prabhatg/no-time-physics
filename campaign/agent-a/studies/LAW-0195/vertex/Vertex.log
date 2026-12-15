@@ -1,0 +1,8 @@
+'Vertex.telescope' depends on axioms: [propext, Quot.sound]
+'Vertex.ward' depends on axioms: [propext]
+'Vertex.seagull' does not depend on any axioms
+'Vertex.sheets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vertex.stress' depends on axioms: [propext, Quot.sound]
+'Vertex.split' depends on axioms: [propext, Quot.sound]
+'Vertex.pole' depends on axioms: [propext, Quot.sound]
+'Vertex.crossed' depends on axioms: [propext]
