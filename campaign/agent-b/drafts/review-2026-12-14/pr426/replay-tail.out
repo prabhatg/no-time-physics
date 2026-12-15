@@ -1,0 +1,40 @@
+16 128 2374196 374053 3337 166933
+16 256 2374196 374053 2043 172424
+32 1 3125071 346573 4819 87606
+32 8 3125071 346573 4590 126290
+32 32 3125071 346573 3946 151490
+32 64 3125071 346573 3324 160084
+32 128 3125071 346573 2527 166933
+32 256 3125071 346573 1708 172424
+32 320 3125071 346573 1470 173950
+Checking vertex
+plan.md: OK
+extension.md: OK
+residue.md: OK
+W 8 floors*1e8 single ratio 112472300 same-flavor repeat factors 189795052 251814179 ratio 132676893
+W 16 floors*1e8 single ratio 112472300 same-flavor repeat factors 189795052 251814179 ratio 132676893
+24 ray checks, 8 axial matches, 8 planar separations
+8 16 floors*1e8 leg, reference, weak score, ratio to box target 84277899 84051139 71346031 100898524
+8 32 floors*1e8 leg, reference, weak score, ratio to box target 84277899 84051139 71346031 100898524
+8 48 floors*1e8 leg, reference, weak score, ratio to box target 84277899 84051139 71346031 100898524
+8 64 floors*1e8 leg, reference, weak score, ratio to box target 84277899 84051139 71346031 100898524
+16 16 floors*1e8 leg, reference, weak score, ratio to box target 84102939 84086963 70755418 100063272
+16 32 floors*1e8 leg, reference, weak score, ratio to box target 84102939 84086963 70755418 100063272
+16 48 floors*1e8 leg, reference, weak score, ratio to box target 84102939 84086963 70755418 100063272
+16 64 floors*1e8 leg, reference, weak score, ratio to box target 84102939 84086963 70755418 100063272
+160 nonzero axial representatives all distinguish exact legs from inverse-root energies
+16 equal partitions separated by >1/200, 8 dropped contact tests >3/1000
+Rejected corrupted planar amplitude
+Verified tagged and untagged face vertices
+Checking volume
+plan.md: OK
+inputs.csv: OK
+winding.md: OK
+b.md: OK
+periodic comparisons certified 96
+Rejected shortened moving bracket. Verified volume audit.
+Verified LAW-0195
+
+real	1m41.603s
+user	4m11.138s
+sys	0m6.736s
