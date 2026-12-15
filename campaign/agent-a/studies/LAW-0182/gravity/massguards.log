@@ -1,0 +1,13 @@
+Z3 4.15.4
+mass-ratio unsat
+pairing-gain unsat
+upper-count-24-complex unsat
+normalization unsat
+common-shift sat
+[('a', '1'), ('b', '2'), ('t', '5'), ('g', '1'), ('u', '20')]
+lapse sat
+[('a', '1'), ('b', '9/10'), ('u', '0'), ('v', '1/10')]
+lapse-flat unsat
+rescaled-lapse unsat
+counterterm sat
+[('a', '-2667/100000'), ('b', '-102667/4800000')]

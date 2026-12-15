@@ -1,0 +1,31 @@
+beta 10.861847684 tree 1/alpha 136.494003548
+clock 1 1 0 g,w,v,PX+,PX-,PY+,PY-,loss,X,Y 0.079271858 0.097625722 0.000000000 0.290527710 0.542052306 0.431603504 0.400976512 0.167419984 -0.302102610 0.036785644
+clock 1 1 1 g,w,v,PX+,PX-,PY+,PY-,loss,X,Y 0.079271858 0.097625722 -0.000036467 0.290527633 0.542052244 0.431603514 0.400976363 0.167420123 -0.302102678 0.036785841
+clock 0.8 1 1 g,w,v,PX+,PX-,PY+,PY-,loss,X,Y 0.059737055 0.097625722 -0.000036467 0.333761040 0.460529833 0.388831502 0.405459371 0.205709127 -0.159599961 -0.020934232
+clock 1 1.2 1 g,w,v,PX+,PX-,PY+,PY-,loss,X,Y 0.079271858 0.117007598 -0.000036467 0.338826337 0.493753540 0.399105693 0.433474184 0.167420123 -0.186080888 -0.041279513
+clock 0.8 1.2 1 g,w,v,PX+,PX-,PY+,PY-,loss,X,Y 0.059737055 0.117007598 -0.000036467 0.360170274 0.434120599 0.382502664 0.411788209 0.205709127 -0.093102323 -0.036870051
+equal mass relative clock
+clock 1 1 1 g,w,v,PX+,PX-,PY+,PY-,loss,X,Y 0.158543717 0.097625722 -0.000036467 0.419296831 0.454812623 0.692263288 0.181846166 0.125890546 -0.040630829 0.583928156
+work and bending 128 (6, 0, 0) V -0.0010682937 displacement 0.47723455 length 5.9797136 6.0000000 passes True True
+work and bending 128 (4, 4, 2) V -0.0010548173 displacement 0.47833147 length 6.0459456 6.0137910 passes True True
+work and bending 128 (4, -4, 2) V -0.0010548173 displacement 0.47833147 length 6.0459456 6.0137910 passes True True
+work and bending 40 (6, 0, 0) V -0.0007197279 displacement 0.43040625 length 5.8020796 6.0000000 passes True True
+work and bending 40 (4, 4, 2) V -0.0007058224 displacement 0.43239431 length 5.8760380 6.0277142 passes True True
+work and bending 40 (4, -4, 2) V -0.0007058224 displacement 0.43239431 length 5.8760380 6.0277142 passes True True
+max drift static and bending 0.0306156 0.0023099
+refinement h,n,grid 0 1 0.25 peaks 8.0 8.25 8.25 span 6.1875000 passes True
+refinement h,n,grid 0 1 0.125 peaks 8.0 8.375 8.375 span 6.2812500 passes True
+refinement h,n,grid 1 1 0.25 peaks 10.25 13.25 13.25 span 7.7560976 passes False
+refinement h,n,grid 1 1 0.125 peaks 10.25 13.25 13.25 span 7.7560976 passes False
+refinement h,n,grid 1 2 0.25 peaks 5.0 6.75 6.75 span 8.1000000 passes False
+refinement h,n,grid 1 2 0.125 peaks 5.125 6.625 6.625 span 7.7560976 passes False
+flight h,a,substeps 0 1 1 peaks t 8.0 8.25 8.25 p 0.01810002 0.03820899 0.03820899 diag 6.1875000 passes True
+flight h,a,substeps 0 1.2 1 peaks t 7.0 7.25 7.25 p 0.01750359 0.03610359 0.03610359 diag 6.2142857 passes True
+flight h,a,substeps 1 0 1 peaks t 10.0 13.25 13.25 p 0.00372678 0.04224263 0.04224263 diag 7.9500000 passes False
+flight h,a,substeps 1 1 1 peaks t 10.25 13.25 13.25 p 0.00382221 0.04240632 0.04240632 diag 7.7560976 passes False
+flight h,a,substeps 1 1 2 peaks t 10.25 13.25 13.25 p 0.00382220 0.04240637 0.04240637 diag 7.7560976 passes False
+max absolute P change 0.000000063 span drift 0.0000000
+flight h,a,substeps 0.8 1 1 peaks t 12.5 14.0 14.0 p 0.00467189 0.04649776 0.04649776 diag 6.7200000 passes False
+flight h,a,substeps 0.8 1 2 peaks t 12.5 14.0 14.0 p 0.00467187 0.04649779 0.04649779 diag 6.7200000 passes False
+max absolute P change 0.000000062 span drift 0.0000000
+shear 52,20 sat and equal length unsat

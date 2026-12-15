@@ -1,0 +1,6 @@
+# After B review, before bulk scores
+
+Retain slab results. Test a separate periodic bulk reduction at m_sq=.10652, m_f=.1. Use the face Hessian β and omit the zero mode of d. Keep instantaneous attraction V=−G/β to a static hole at the origin, with G the inverse spatial Laplacian. No transverse dressing or vacuum polarization. Scale the Wilson spatial mass increment and gradient together by h=.8 versus one, the magnetic stiffness by c²=1.2² versus one, separately and together. Fix electric stiffness.
+
+1. Repeat LAW-0181's k,2k phase latch at L=64, γ=.08, λ=.005, projecting the compensator into this two-mode filter. Report unconditional frequencies and response to anisotropy, compare zero Coulomb.
+2. Use LAW-0181's 27-site packet, axial 6 mark and (4,±4,2) rays at L=40. Scan snapshot maxima t=0 to 24 in .25 steps, symmetric splitting for V, compare dt=.125 at retained snapshots. Compare zero Coulomb. Static work from the same G, 8 and 16 marks. Add an independent mechanical displacement meter with bending energy equal to half the sum of squared lattice Laplacians, opposite unit test loads, read their relative displacement calibrated on axial 6. Test static and mechanical at L=128 too. Flag 10% length and 5% volume or integration drift. Repeat shear ambiguity. Time and length standards remain inputs. Keep failures.

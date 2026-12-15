@@ -1,0 +1,48 @@
+protocol.md: OK
+requirements.txt: OK
+transfer.md: OK
+sharpen.md: OK
+norm.md: OK
+phase.md: OK
+sector.md: OK
+twist.md: OK
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+g++ (Debian 14.2.0-19) 14.2.0
+VERIFIED guards
+VERIFIED square
+VERIFIED twist
+VERIFIED norm
+VERIFIED ritz
+VERIFIED strip
+VERIFIED hessian
+VERIFIED dispersion
+VERIFIED light
+protocol.md: OK
+tail.md: OK
+erasure.md: OK
+tail-extra.md: OK
+Charged interference and log-tail tests reproduced
+protocol.md: OK
+wilson.log: OK
+secants.log: OK
+charging rival reproduced
+protocol.md: OK
+lapse.md: OK
+source audit reproduced
+protocol.md: OK
+uncertainty.md: OK
+stop.md: OK
+refine.md: OK
+Transfer clock and arrival histories reproduced
+protocol.md: OK
+binding.md: OK
+Color face determinant, support and Haar checks passed
+protocol.md: OK
+projection.md: OK
+density.md: OK
+Common-speed rival, finite bath and probe reproduced
+protocol.md: OK
+Vacuum bounds, zero-point and heat ladder reproduced
+protocol.md: OK
+Gravity and common inventory comparison reproduced
+VERIFIED LAW-0181 phase, transfer and all controls

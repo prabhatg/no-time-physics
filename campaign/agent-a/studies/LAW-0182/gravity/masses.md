@@ -1,0 +1,5 @@
+# Review extension after B posted on PR 397
+
+Use the same slab with m_f=.1 fixed and face masses .1,.10652,.33,.4. Preserve prior scores. Compare the imported one-loop bulk susceptibility to the 137.036 inverse charge target (1%), the continuum mass dictionary to squared Planck mass one (1%), and a rival counting six additional propagating complex scalars. Derive the exact face curvature response for minimal and nonminimal couplings before attributing bulk modes. Keep local lapse rescaling and a common gravitational shift as controls.
+
+For W=2,3 on the even boxes derive normalized compact vacuum sign bounds. Predict negative action density at both light face masses and positive on the two heavier ones. Use a convolution bound against an independent Jensen and Hermitian-part bound. Bound the domain pressure change at fixed W directly by mass ratios, including .10652 against .1, and compare to affine normalization ambiguities. Test the scope using exact arithmetic. Supply the square contribution to weak absolute energies at zero temperature and explain its uncertainty.

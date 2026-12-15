@@ -1,5 +1,9 @@
 # Evidence through T625 and G654 · B233 three of five
 
+**LAW-0182 supplement · [Matched and split spectra on one sample](../campaign/agent-a/studies/LAW-0182-joint/README.md).** Two positive examples with threshold ratios 1 and .80645 survive strengthened tests on the same 256 configurations. [Archive](../campaign/agent-a/archives/LAW-0182-joint.zip) · [Replay](../campaign/agent-a/archives/LAW-0182-joint-clean.log) · [Next discriminating response](../campaign/agent-a/studies/LAW-0182-joint/prediction.log)
+
+**LAW-0182 · [Mobile charge, electric strength and speed](evidence-law-0182.md).** **Verified in finite volumes** Momentum-sensitive charge and finite short-distance force. **Failed calibration** Inverse coupling 53.55 ± 1.86 versus quadratic 137.025. **Open** Shared limiting speed without tuning. [Report](../campaign/agent-a/studies/LAW-0182/README.md) · [Archive](../campaign/agent-a/archives/LAW-0182.zip) · [Original records](../campaign/agent-a/archives/LAW-0182-records.zip) · [Replay](../campaign/agent-a/archives/LAW-0182-clean.log) · [Next comparison](../campaign/agent-a/studies/LAW-0182/review.md)
+
 **LAW-0181 · [Moving compact loops and mobile matter](evidence-law-0181.md).** **VERIFIED** Finite-volume delayed loop response. **CONDITIONAL** Coulomb-like diagnostics. **UNRESOLVED** Shared limiting speed at finite charge, gravity and separate emergence tests.
 
 **LAW-0180 · [Mobile charge and a shared limiting speed](evidence-law-0180.md).** **VERIFIED** Gauss-compatible hopping. **REFUTED in scope** Zero-electric link dynamics. **CONDITIONAL** Two external polarization ratios approach one from opposite sides. **UNRESOLVED** A common interacting cone, gravity, time and distance.
