@@ -1,0 +1,25 @@
+Checking bulk
+bulk/replay.sh: line 23:   994 Aborted                 "$d/check" < "$d/bad" > "$d/out" 2> "$d/errors"
+Verified 114 transverse roots, 112 neutral poles, positive factors and all-eta exclusion.
+Checking photon
+Verified photon shells, Wilson operator, transfer and regulator controls
+Checking pair
+plan.md: OK
+extension.md: OK
+fine.md: OK
+Verified 88 energy brackets and rejected altered threshold. Small-volume full columns confirmed.
+Checking scalar
+Verified 41 scalar sectors, 38 vacuum controls, two matched-contact challenges and eight-site seams.
+Checking order
+Verified causal network and 422159 directed pairs, rejected an added cover
+Checking ward
+Verified twist tests, bulk bounds and noncommuting controls
+Checking vertex
+Verified bulk coupling rivals, tagged two-body discriminator and off-axis failure
+Checking compact
+Verified adaptive support, plaquette products and compact tube control
+Verified LAW-0199
+
+real	4m18.793s
+user	11m41.446s
+sys	1m52.128s
