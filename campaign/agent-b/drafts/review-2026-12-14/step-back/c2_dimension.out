@@ -1,0 +1,16 @@
+r(2) = 0.50000
+r(3) = 0.22857
+r(4) = 0.10000
+
+Sprinklings (N=1500, 4 trials):
+  d=2: ordering fraction 0.4936 +- 0.0033  (theory 0.5000)
+  d=4: ordering fraction 0.0998 +- 0.0028  (theory 0.1000)
+
+Products of d chains (continuum limit 2/2^d), measured, and the dimension an observer would infer:
+  2 chains: fraction 0.4965 (exact limit 0.5000)  inferred Myrheim-Meyer dimension 2.009
+  3 chains: fraction 0.2440 (exact limit 0.2500)  inferred Myrheim-Meyer dimension 2.919
+  4 chains: fraction 0.1254 (exact limit 0.1250)  inferred Myrheim-Meyer dimension 3.730
+
+Reading: two chains are indistinguishable from 1+1 Minkowski by this count (both 1/2).
+Four chains look like a 3.73-dimensional spacetime, not 4: the orthant cone is not a round light cone,
+and the defect is visible from counting alone, before any field is put on the order.
