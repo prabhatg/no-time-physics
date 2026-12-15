@@ -1,0 +1,3 @@
+# Additional construction after determinant test
+
+**CONDITIONAL.** Test the mixed coefficient of log det(I−sW−tJ†), where J is every comparable transport without layer weights. Predict the signed bare triangle at order s²t after subtracting the identity-field value and changing sign. Verify exact Laurent polynomial on a chain with U20=z. Realize the same phase by a closed oscillator displacement sequence. A systematic fractional error ε in the third displacement leaves path information with visibility loss growing like ε² times the squared path-amplitude separation. Test opposite two-path amplitudes, κ=.5, ε=0,.01,.1. This requires an additional resource. It cannot count as spontaneous induction.

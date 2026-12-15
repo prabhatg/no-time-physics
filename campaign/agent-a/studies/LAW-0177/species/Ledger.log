@@ -1,0 +1,6 @@
+'Ledger.colorBudget' depends on axioms: [propext, Quot.sound]
+'Ledger.colorSign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ledger.weakSign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ledger.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ledger.exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ledger.lattice' depends on axioms: [propext, Quot.sound]
