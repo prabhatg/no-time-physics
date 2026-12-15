@@ -1,0 +1,40 @@
+contact.md: OK
+88 rows, 968 Arb intervals including singles, repeats and normalized coefficients
+original keep swap,AA,PP,AP 0 1.08222185892 1.89795052253 1.11754964960
+rival keep swap,AA,PP,AP 0 1.08222185892 2.51814179605 1.18365428047
+rival mix swap,AA,PP,AP 0.281597559620 1.08222185892 1.89795052253 1.18365428047
+Both transfer directions nonzero in all 16 spectral controls
+A future-aware reset matches both mixed observations too
+Exact rational ring witness verified, three deletion controls fail
+W 8 n=1 fourth separation floor x 1e9 39786851
+W 16 n=1 fourth separation floor x 1e9 42973142
+Rejected forged mixed reading
+Rejected erased fourth response
+Checking order
+plan.md: OK
+extension.md: OK
+sites.tsv: OK
+witness.json: OK
+common.py: OK
+shared.py: OK
+clocks.md: OK
+Radar benchmark independently enclosed
+Checked all 24 transfer and noise tests and eight clock histories.
+Checking compact
+plan.md: OK
+extension.md: OK
+odd.md: OK
+tilted radial comparison and two outward mass floors verified
+finite conductor subspace ceiling verified
+all mobile endpoint classes and exponential margins verified
+strict nonzero Wilson coefficient at both matched readings
+explicit odd detector exponent verified for eight parities
+floor millionths 194267 175489
+wall ceiling millionths 2592960
+16 6169349 7390748
+32 11036841 6809102
+Verified LAW-0196
+
+real	5m14.586s
+user	7m18.410s
+sys	0m15.525s
