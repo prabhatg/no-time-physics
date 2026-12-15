@@ -10,5 +10,5 @@ Verified common and separate Weyl contraction certificates and boost guards
 512 full inner two 1.1652 2.4499 4.1842 stable True
 1024 full inner two 1.2425 1.8550 3.8748 stable False
 SJ variance, null cusp and continuum control verified
-state/signs.py: not run here (CaDiCaL not installed)
+state/signs.py: SIGNS_OK with CaDiCaL 1.7.3 (installed on the user's go-ahead): 128 sat, 256 sat, 512 sat, 1024 unsat, Z3 agrees
 state/field.py, fieldcheck.py, full.py: run separately after signs.py stopped; FIELD_OK and FULL_OK
