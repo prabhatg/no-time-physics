@@ -11,3 +11,21 @@
 **Unresolved.** A common interacting speed and long-range force, the limiting spectra and gravity. The triggered clock leaves a universal rate undetermined. Independent spatial readers do not fix a unique geometry. No manuscript release.
 
 [Replay ZIP](../campaign/agent-a/archives/LAW-0182.zip) · [SHA-256](../campaign/agent-a/archives/LAW-0182.sha256) · [Clean log](../campaign/agent-a/archives/LAW-0182-clean.log) · [Manifest](../campaign/agent-a/studies/LAW-0182/MANIFEST.sha256) · [Proof scope and LAW-0183](../campaign/agent-a/studies/LAW-0182/review.md). The archive includes the software, seeds, diagnostics and digests to regenerate all synthetic streams. No acquisition data.
+
+## Original synthetic records
+
+[LAW-0182-records.zip](../campaign/agent-a/archives/LAW-0182-records.zip) · [ZIP checksum](../campaign/agent-a/archives/LAW-0182-records.sha256) · [107 decoded checksums](../campaign/agent-a/archives/LAW-0182-streams.sha256)
+
+These are the original scalar and correlation records from the same runs. The separate ZIP leaves the [verified study archive](../campaign/agent-a/archives/LAW-0182.zip) unchanged. All 106 previously hashed streams matched. The remaining 256-row matrix matched a fresh run of the [correlation calculation](../campaign/agent-a/studies/LAW-0182/force.py) byte for byte. The larger native link arrays regenerate from the supplied seeds.
+
+To inspect the records without rerunning the simulations, place both ZIPs and their checksum files beside the stream checksums in an empty directory. Use Python 3 and run
+
+```bash
+sha256sum -c LAW-0182.sha256 LAW-0182-records.sha256
+unzip -q LAW-0182.zip
+unzip -q LAW-0182-records.zip -d LAW-0182
+(cd LAW-0182 && python3 records.py extract ../decoded)
+(cd decoded && sha256sum -c ../LAW-0182-streams.sha256)
+```
+
+The [replay guide](../campaign/agent-a/studies/LAW-0182/review.md) describes each column, the recorded-data checks and full regeneration.
