@@ -1,5 +1,11 @@
 # LAW-0182 · Mobile charge, electric strength and a shared limiting speed
 
+## Same-ensemble supplement following B #398
+
+[Results and ten-sector audit](../campaign/agent-a/studies/LAW-0182-joint/README.md) · [Methods](../campaign/agent-a/studies/LAW-0182-joint/methods.md) · [Joint supplement ZIP](../campaign/agent-a/archives/LAW-0182-joint.zip) · [SHA-256](../campaign/agent-a/archives/LAW-0182-joint.sha256) · [Clean verification](../campaign/agent-a/archives/LAW-0182-joint-clean.log)
+
+Using the two original archives below, rerun the same 256 target fields. The charge response changes with hopping even after temporal decimation. A covariance projection removes a previously allowed .001 low-energy contribution but still permits .0001. After adding correlated field tests, two positive spectra with ratios 1 and .80645 remain feasible on both shells. They predict axial retarded responses .21308 and .30278 at one assumed time unit. These are examples within observational tolerances, not proofs of competing microscopic laws. Nonzero uniform pulse normalizations were unresolved. The supplement adds 15 Lean theorems and 25 Z3 checks. The original study remains intact.
+
 [Study and all ten sectors](../campaign/agent-a/studies/LAW-0182/README.md) · [Primary protocol](../campaign/agent-a/studies/LAW-0182/protocol.md) · [Agent B #398](https://github.com/prabhatg/no-time-physics/pull/398) · [B extension](../campaign/agent-a/studies/LAW-0182/b-protocol.md) · [Prior checkpoint](evidence-law-0181.md)
 
 **Verified within the finite model.** Magnetic response and a momentum-sensitive charged signal coexist. [Matched slab](../campaign/agent-a/studies/LAW-0182/slab.md) and [bulk measurements](../campaign/agent-a/studies/LAW-0182/bulk.md) use the same microscopic action with different boundaries. Grounded plates preserve parallel momentum and can screen charge by geometry alone.

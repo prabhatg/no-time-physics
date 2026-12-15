@@ -1,5 +1,7 @@
 # Unification status · LAW-0182
 
+**Same-ensemble update.** [Two positive spectral alternatives](campaign/agent-a/studies/LAW-0182-joint/README.md) survive the combined projected tests at finite momentum. A real-time field impulse could distinguish those two examples. The common limiting speed remains unresolved.
+
 The [ten-sector study](campaign/agent-a/studies/LAW-0182/README.md) and [evidence](docs/evidence-law-0182.md) give a short-distance force and mobile-charge correlations. The direct effective inverse coupling is 53.55 ± 1.86 on the side-four box. Quadratic calibration fails. Imposed equal axes protect regular gapless slopes. Unequal axes do not converge to one speed at finite strength in the tested reductions.
 
 **LAW-0183** should compare bulk spectra while removing the compensator and independently vary temporal extent, spatial size and wall distance. Require finite long-range force and include carrier self-energy. Time and distance remain independent questions. All earlier failures stand. Manuscript stays on hold.
