@@ -1,0 +1,3 @@
+primal K=68 active=230 ||L||=0.999663539 float margin 4.1e-13  contraction: True
+dual K=67 active=232 forced value v=1.000001  nuclear norm of Y=0.999817  gap=0.000184  infeasible: True
+diagnostics: nuclear(BD)=0.999546  (|B|^2+|D|^2)/2=0.999546  |Y-BD|_F=2.077e-05  sqrt(r)|Y-BD|_F=0.000447
