@@ -1,0 +1,23 @@
+a = 8 asinh(m/2) = 0.3998335205547893  4b = 0.3998335205547893
+theta 0.00 det 0.162008010000  2cosh a-2cos th 0.162008010000
+theta 0.70 det 0.632323635431  2cosh a-2cos th 0.632323635431
+theta 2.10 det 3.171700219200  2cosh a-2cos th 3.171700219200
+theta 3.14 det 4.162008010000  2cosh a-2cos th 4.162008010000
+boson 1/det Fourier n=0..3: [1.         0.67043165 0.4494786  0.30134468] min coeff -5.751591000400675e-17
+fermion det Fourier n=0..3: [ 1.         -0.46253298 -0.         -0.        ] min coeff -0.4625329764620067
+boson ratio c1/c0 = 0.6704316498346284
+plaquette shift exponents D over |E|<=3: {-4: 81, -2: 432, 0: 864, 2: 768, 4: 256} commuting fraction 0.35985006247396917
+identity D = sum s_l sgn(E_l) when no link at E=0: True
+background F=1 in loop plane: D=2 (only transverse zero links resist)
+  all four links F=1 (curl-free sgn): D=0 -> loop commutes with electric transfer
+background F=2 in loop plane: D=2 (only transverse zero links resist)
+  all four links F=2 (curl-free sgn): D=0 -> loop commutes with electric transfer
+background F=5 in loop plane: D=2 (only transverse zero links resist)
+  all four links F=5 (curl-free sgn): D=0 -> loop commutes with electric transfer
+E0=0 second difference of a|E| = 0.799667
+E0=1 second difference of a|E| = 0.000000
+E0=3 second difference of a|E| = 0.000000
+variance-matched beta_face = 1/(cosh a -1) = 12.345068617286262
+smooth det phases real-part signs: [np.float64(1.0)] max |imag phase| 1.013483062411326e-16
+rough det phases real-part signs: [np.float64(1.0)] max |imag phase| 2.1110701643922467e-16
+random det phases real-part signs: [np.float64(1.0)] max |imag phase| 1.6086113214534678e-16

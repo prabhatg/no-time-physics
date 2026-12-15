@@ -1,0 +1,18 @@
+theta 0.3: det 0.251335031749  2cosh(a)-2cos(theta) 0.251335031749
+theta 1.7: det 2.419696998591  2cosh(a)-2cos(theta) 2.419696998591
+theta 3.0: det 4.141993003201  2cosh(a)-2cos(theta) 4.141993003201
+Fourier coefficient ratios c1/c0,c2/c1,c3/c2 [np.float64(0.6704316498346284), np.float64(0.6704316498346284), np.float64(0.6704316498346282)] exp(-a) 0.6704316498346283
+a 0.3998335205547894 beta_face 12.345068617286262 inverse alpha 4pi(beta+mobile) 155.66415067025417
+square mass for 1/alpha=137.036: 0.10651593963652227
+square mass where beta_face=1.0111 (Wilson-action compact U(1) transition): 0.32911665388067834
+beta_face at m 0.1 12.345068617286262
+beta_face at m 0.4 0.6440345705392001
+rest energy 0.09531017980432575 ln(1+m) 0.09531017980432493
+formula sqrt(h(1+1/sinh h)e^-h) 0.9971768229057266
+numeric sqrt((E^2-E0^2))/p at p 0.01 0.997145877356356
+numeric sqrt((E^2-E0^2))/p at p 0.001 0.9971765133055576
+numeric sqrt((E^2-E0^2))/p at p 0.0001 0.9971768101177414
+axial sqrt(E^2-E0^2)/E_photon 0.9647880370362442
+body sqrt(E^2-E0^2)/E_photon 0.9404105272155446
+beta 16 u*beta^4 transfer 0.6741947305375167 ; continuum pi^2/15 0.6579736267392905
+   with continuous-time dispersion 2 sqrt(sum sin^2) 0.6636913218653913
