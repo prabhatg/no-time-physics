@@ -1,0 +1,17 @@
+subgroup (1, -4, 2, -3, 6, 0) sat
+subgroup (1, -2, 0, -3, 2, 4) sat
+clock scale sat
+point lapse unsat
+same commutator unsat
+measurement unsat
+unit color unsat
+2 128 Lambda 1 lapse cover 1 4 point ratio 5
+2 256 Lambda 1 lapse cover 2 4 point ratio 7
+2 512 Lambda 1 lapse cover 2 4 point ratio 8
+2 1024 Lambda 1 lapse cover 1 4 point ratio 6
+4 128 Lambda 12 lapse cover 8 87 point ratio 23
+4 256 Lambda 7 lapse cover 5 37 point ratio 45
+4 512 Lambda 8 lapse cover 5 43 point ratio 53
+4 1024 Lambda 14 lapse cover 15 54 point ratio 73
+matched both 28 clears 1.50 14
+speed false positives 8

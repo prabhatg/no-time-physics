@@ -1,0 +1,37 @@
+# Ten sectors on the shared samples
+
+Use the same eight fixed orders (2D and 4D, 128, 256, 512, 1024, replicate zero) and ε=1,.30,.10,.03. Use all four shared 4D orders for the electromagnetic and spin tests. The 1024 circuits keep the same ports as LAW-0192. The face-center grid has 44 rows, 28 with two certified local electric matches. The recoil grid has 16 held-out cases. These are separate realizations. The ledger identifies gates that can be placed on a sample without claiming the sample generates the instrument.
+
+[Shared checks](ledger.py) · [Results](ledger.log) · [Face spectrum](disk.md) · [Orders](order/README.md) · [Response](response/README.md)
+
+| Sector and gate | Result and decision | Duration source | Length source | Fundamental metric with the same records allowed |
+|---|---|---|---|---|
+| Gravity. Do the same inverse and uniform lapse fix local stress? | **Certified fail** on 8/8 orders via two indistinguishable uniform calibrations below. The face also allows a stress improvement. No Newton coupling. | supplied lapse | count adjacency, density to interpret curvature | yes |
+| Vacuum and cosmology. Does the state fix Λ? | **Certified** one integration datum per connected component under an imposed zero-gradient law. A regulator can tune the projected phase ratio. Absolute vacuum stress open. | order for covariance, generator supplied for energy | external window and volume | yes |
+| Clocks. Can a count select a physical period? | **Certified fail** for a unique period. Scale change preserves all comparisons. Recoil branches also fail to follow a single relativistic clock law. | ordered steps and retained phase, oscillator input | no ruler derived | yes |
+| Distance. One nonlocal scale for charge, spin and light? | **Certified** thinning fixes a count scale given ε. No common ε passes. Simultaneous dilation preserves the order exactly. | ordering | counts convert to length only with supplied density | yes |
+| Quantum fields. Visible moving neutral pole? | **Certified finite inequalities** plus positive-transfer assumptions exclude 1.50 M in 26/44 disk rows, including 14/28 locally matched rows. Eight false speed passes in a separate recoil model. | prescribed transfer and generator | supplied lattice pitch | yes |
+| Gauge and charge. Conserved current and Maxwell propagation? | **Proved** on-shell equivalence for nonzero columns. **Certified** compressed Ward failures on 32 samples at zero field. **Numerical** smoothed phase 0/12 at each smaller floor. No induced photon demonstrated. | order supports propagation | field planes and amplitudes external | yes |
+| Particles and masses. Spin flux, chirality and three families? | **Certified** field-only minimum 66 on 1024 for the affine rule. Direct smearing contracts twice but fails the constant test throughout. Subgroup anomalies allow rivals. Mass and family selection open. | antichain and supplied normal | affine calibration uses coordinates and density | yes |
+| Quantum measurement. Can output mixing be removed? | **Certified** two independent calibration injections, baseline and stable nonsingular mixer recover the four-channel ratio on 1024. Unknown drift defeats this. | pulse and record order | ports by order, field by coordinates | yes |
+| Statistical mechanics. Do common records determine occupation? | **Certified fail** for uniqueness. Scaling the positive symmetric part preserves K but changes noise. Equilibration, temperature and dissociation open. | no temperature clock selected | no absolute thermal length | yes |
+| Strong and nuclear. Is a color invariant sufficient? | **Certified** every interior has a cycle supporting a supplied SU(3) phase with a changed trace and conserved singlet. No confinement or nuclear spectrum. | order links | cycle count, external holonomy | yes |
+
+## Exact shared controls
+
+For gravity take L diagonal with entries exp(εₗ fᵢ), independent of thinning ε. Replace B by L⁻¹ᐟ² B L⁻¹ᐟ². Its inverse transforms by the opposite congruence, hence K does too. On one interior cover i,j the squared trace moment of the restricted commutator is 2|Bᵢⱼ|² exp(εₗ(fᵢ+fⱼ)). Change f to f+Δf with Δ the graph Laplacian of the cover graph. The readings agree for uniform f, including all orders in εₗ. For f supported at i the response ratio is deg(i), respectively 5,7,8,6 in 2D and 23,45,53,73 in 4D. This is a state moment, not a definition of stress. The separate [compact-face pressure](ward/README.md) exhibits a point response ambiguity even when the uniform calibration is known. A derivation of the lapse coupling is missing.
+
+For Λ the assumed equation Λⱼ−Λᵢ=0 on covers leaves 1 free value per 2D order and 12,7,8,14 free values on the 4D orders. This counts components, with no prediction of the integration datum. For statistical mechanics write W,V=(Y±K)/2 with Y±K positive. Replacing Y by cY for c≥1 is allowed by positivity and preserves the difference. It alters equal-event noise in the [circuit](circuit/README.md). An occupation law is extra input.
+
+For clocks compare a phase difference ωT in two histories related by T→kT and ω→ω/k. For distance the exact rounded light cones are unchanged under X→2X. A field rescaled by 1/4 also preserves the link phases. Given thinning probability ε, the mean number of events per retained event in an independent sequence is 1/ε. The candidate (ερ)^(−1/d) requires a density ρ in physical units and a dimension. A count by itself distinguishes neither absolute period nor absolute separation. A family of fundamental metrics with the same records remains possible.
+
+For color, insert diag(z,conjugate z,1) on one edge of an interior loop and identity elsewhere, with z=(3+4i)/5. The loop trace is 11/5 and the alternating color volume is invariant. For a two-path instrument the same phase gives probabilities (1±visibility Re z)/2, normalized also for visibility 0. These are supplied transport and Born rules. On the same graph one may assign Q,uᶜ,dᶜ,L,eᶜ,νᶜ with multiplicities 6,3,3,2,1,1 and 6Y=(1,−4,2,−3,6,0). The color cubic balance, even weak doublet count, mixed color and weak, gravitational and cubic abelian sums all vanish. So do the sums for (1,−2,0,−3,2,4), and for 1,3,4 copies. The Spin(10) 16 and three generations are targets. The subgroup arithmetic does not supply a chiral regulator, Yukawa matrices or absence of doublers.
+
+| Other branches | Supplied scale or law and evidence | Next falsifier |
+|---|---|---|
+| Mechanics and relativity | Face pitch and gauge normalization supplied. Boosted gaps fail despite matching slopes. | Moving threshold and bound energy measured separately on two nonaxial rays |
+| Waves, optics, atoms and molecules | Gapped transverse branch and an electric dipole transition supplied | Counter-rotating shift, radiative damping and a second transition at matched static force |
+| Weak interactions and flavor | Representations supplied, repeated anomaly cancellation | Mass and mixing matrix across charged currents without extra family parameters |
+| Condensed matter and information | Positive transfer assumed, two output channels independently calibrated | String overlap matrix, lost trials and off-diagonal detector injections |
+| Fluids and plasmas | No medium dynamics inferred from the static electric work step | Static screening length against transverse spectral weight at fixed state |
+| Astrophysics and cosmology | No inferred Newton constant, background scale or expansion law | Independently measured stress and lensing for one nonuniform source |
