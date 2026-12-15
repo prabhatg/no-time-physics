@@ -1,0 +1,5 @@
+# LAW-0196 compact disk protocol
+
+Keep the LAW-0195 positive-transfer and homogeneous-limit conditions, killed boxes, two flavors, m=.1, all g>0. Work on the N=256 overlap at both calibrations. Keep the isolated-charge lower gate, no identification with an unrenormalized static line. Seek two-sided bounds on the actual global charge sector in boxes with an electrical boundary, test the wall escape loophole, and separately bracket the two mobile, screenable cluster continuum with replica labels in the original bulk vacuum. Preserve any distinction from an isolated flux-carrying bulk particle.
+
+Test screening independently of whether the bare stiffness vanishes. Seek a strict finite-separation connected exchange response under the same calibration, retaining both Coulomb and exponential controls whenever compatible. Do not extrapolate finite-separation work to a Coulomb coefficient. Use exact rational verification separate from search, Lean and Z3 for finite steps. The analytical reductions and transfer assumptions remain explicit.

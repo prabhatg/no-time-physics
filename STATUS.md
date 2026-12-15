@@ -1,3 +1,9 @@
+# Unification status · LAW-0196
+
+[Report](campaign/agent-a/studies/LAW-0196/README.md) · [Ten sectors](campaign/agent-a/studies/LAW-0196/joint.md) · [Challenges](campaign/agent-a/studies/LAW-0196/audit.md) · [Evidence](docs/evidence-law-0196.md) · [Next](campaign/agent-a/studies/LAW-0196/next.md)
+
+The moving neutral binding deficit remains too large at all three cubic sizes after the tested static corrections. A signed leading transverse calculation under soft assumptions also misses 1%. The higher-order finite-volume remainder is unknown. Raising the separate scalar cap to seven worsens the original 1.40 failure. A conserved rank-20 order current requires supplied ports in the present construction. The closed current and pair noise still fail. No single state yet predicts work, binding, causal readout, stress and clocks. Duration and distance remain independently open. Manuscript on hold.
+
 # Unification status · LAW-0195
 
 [Report](campaign/agent-a/studies/LAW-0195/README.md) · [All ten sectors](campaign/agent-a/studies/LAW-0195/joint.md) · [Review](campaign/agent-a/studies/LAW-0195/audit.md) · [Evidence](docs/evidence-law-0195.md) · [Next](campaign/agent-a/studies/LAW-0195/next.md)
