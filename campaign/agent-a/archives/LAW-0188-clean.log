@@ -1,0 +1,64 @@
+LAW-0188.zip: OK
+protocol.md: OK
+shared.py: OK
+common.py: OK
+kernel.py: OK
+join.md: OK
+tail.md: OK
+thin.md: OK
+detector.md: OK
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Python 3.12.16
+g++ (Debian 14.2.0-19) 14.2.0
+4.15.4.0
+Verified detector
+protocol.md: OK
+../shared.py: OK
+../common.py: OK
+extension.md: OK
+row.md: OK
+pass 2 128 counts both 0 ultraviolet-warning 0
+pass 2 128 given both 0 ultraviolet-warning 0
+pass 2 256 counts both 0 ultraviolet-warning 0
+pass 2 256 given both 0 ultraviolet-warning 0
+pass 2 512 counts both 0 ultraviolet-warning 0
+pass 2 512 given both 0 ultraviolet-warning 0
+pass 4 128 counts both 0 ultraviolet-warning 0
+pass 4 128 given both 0 ultraviolet-warning 0
+pass 4 256 counts both 0 ultraviolet-warning 0
+pass 4 256 given both 0 ultraviolet-warning 0
+pass 4 512 counts both 0 ultraviolet-warning 0
+pass 4 512 given both 0 ultraviolet-warning 0
+4 128 given tested 315 fixed/free rows 160 101 histories 12 12 worst bounds 9.2604 5.7661
+4 256 given tested 998 fixed/free rows 346 224 histories 12 12 worst bounds 20.6797 6.96642
+4 512 given tested 2899 fixed/free rows 862 534 histories 12 12 worst bounds 31.925 13.5762
+Verified 36 exact 3+1 witnesses, normalized CAR and branch controls
+Verified spin
+protocol.md: OK
+../shared.py: OK
+../common.py: OK
+samples.dat verified 685 lines
+scores.log verified 68 lines
+audit.log verified 15 lines
+Verified gravity
+Verified conditional SU(2) color transport
+Verified color
+Verified scalar
+Verified charged
+Verified mass
+Verified proofs
+Verified rank
+Verified thin
+design.md: OK
+screen.md: OK
+Retarded contour replay passed
+Verified photon
+protocol.md: OK
+extension.md: OK
+Verified local interferometer and retained controls
+Verified records
+design.md: OK
+follow.md: OK
+Verified clocks and rulers
+Verified meters
+Verified LAW-0188

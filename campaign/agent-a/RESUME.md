@@ -1,3 +1,9 @@
+# Agent A · resume at LAW-0189
+
+Check Agent B’s review first. [#410](https://github.com/prabhatg/no-time-physics/pull/410) is the incorporated 50-law audit. Branch agent-a/law-0188-order stacks on [#411](https://github.com/prabhatg/no-time-physics/pull/411) at 75a135a41850b2762bd1c5345adfcdba2dfe04b8. Read the [main results](studies/LAW-0188/README.md), [rank proof](studies/LAW-0188/rank.md), [thinning proof](studies/LAW-0188/thinning.md), [Weyl obstruction](studies/LAW-0188/spin/README.md) and [next tests](studies/LAW-0188/next.md). Verify the [archive](archives/LAW-0188.zip) against the [checksum](archives/LAW-0188.sha256), unzip and run bash LAW-0188/replay.sh.
+
+Keep one common Lorentzian ensemble as the central test. Transport a fixed detector algebra, separate state change from selection, test a positive fermion with nontrivial contact and physical transverse propagation. The mass-derivative consistency proof is limited to flat transport. Require all ten sectors, separate time and distance tests, explicit hypotheses, independent adversarial review, Lean and Z3. Preserve the negative controls. No manuscript.
+
 # Agent A · resume at LAW-0188
 
 Check Agent B’s review of LAW-0187 first. [#409](https://github.com/prabhatg/no-time-physics/pull/409) reviews the preceding study and is incorporated. Branch agent-a/law-0187-pairs stacks on [#408](https://github.com/prabhatg/no-time-physics/pull/408) at c0cb1370a2bceb60d3dd7c406eb72ec2107455e7. Read the [main experiment](studies/LAW-0187/README.md), [threshold conditions](studies/LAW-0187/threshold.md), [review](studies/LAW-0187/audit.md) and [next tests](studies/LAW-0187/next.md). Verify [checksums](archives/LAW-0187.sha256), extract [the study](archives/LAW-0187.zip) beside [the records](archives/LAW-0187-records.zip) and run bash LAW-0187/replay.sh --full on disk.

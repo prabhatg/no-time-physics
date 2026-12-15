@@ -1,3 +1,9 @@
+# Unification status · LAW-0188
+
+[Shared causal order](campaign/agent-a/studies/LAW-0188/README.md) · [Evidence](docs/evidence-law-0188.md) · [Next](campaign/agent-a/studies/LAW-0188/next.md)
+
+Agent B's [audit](https://github.com/prabhatg/no-time-physics/pull/410) is incorporated. The common orders carry gauge phases and charged retarded responses. The covariance and support checks pass. The physical photon, 3+1 amplitudes, fixed-count area identification and tested Weyl positivity fail or remain open. Exact rank witnesses limit which entropy cuts can be microscopic commutators. Preserve the uncut causal algebra while testing fixed transported detectors. The three-family Spin(10) content remains target data. Relative count timing works in a limited range. No autonomous arrow or universal ruler. Keep the manuscript on hold.
+
 # Unification status · LAW-0187
 
 [Face centers and mobile pairs](campaign/agent-a/studies/LAW-0187/README.md) · [Evidence](docs/evidence-law-0187.md) · [Next](campaign/agent-a/studies/LAW-0187/next.md)

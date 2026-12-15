@@ -1,0 +1,31 @@
+from z3 import *
+
+def check(label,*clauses,want=unsat):
+    s=Solver();s.set(timeout=8000);s.add(*clauses)
+    r=s.check();print(label,r)
+    assert r==want
+    if r==sat:print(s.model())
+a,b,c,d,e,f,w,u,v,x,y,z,s,t,p,q,r,m,n=Reals('a b c d e f w u v x y z s t p q r m n')
+k=Int('k')
+check('integer positivity',(k-9)*(k-10)<0)
+check('integer rounding',(k-c)**2 < (19-2*c)*(k-c)+(c-9)*(10-c))
+check('limit 5 percent',c>=9.42,c<=9.43,400*(c-9)*(10-c)<=c*c)
+check('directed phase',(a+y-x)+(b+z-y)-(c+t-x)-(d+z-t)!=a+b-c-d)
+check('unit phase',a*a+b*b==1,(x*a-y*b)**2+(x*b+y*a)**2!=x*x+y*y)
+check('common diamond domination',u>=0,v>=0,u+v<=1,8*((u*(1-v))**2+(v*(1-u))**2)<u*u+v*v)
+check('factorial moment union',x>=a,x>=b,2*x<a+b)
+check('squared correlation transfer',p>=0,r>=0,r*r<=s*t,t<=p*r,s>=0,r>p*s)
+check('one step thinning',p>=0,p<=1,x>=0,x<=p,x*p>p)
+check('tail datum',4*(a+2*b*w+b*w)+m+c*w==0,4*a==-m,w>0,12*b!=-c)
+check('no local defect recognition',c>0,w>0,m+c*w==m)
+check('invisible alternate weight',a!=b,x==0,a*x!=b*x)
+check('non-equivalence at curvature',a!=b,x==0,a*x==b*x,a*1!=b*1,want=sat)
+check('antichain requires no contact',a==1,d==1,b==1,a*d==b*b,want=sat)
+check('arbitrary lower block minor',b!=0,c!=0,b*y==0,c*x+d*y==0,Or(x!=0,y!=0))
+check('two complex pivots',a*a+b*b>0,c*c+d*d>0,a*x-b*y==0,b*x+a*y==0,
+      c*u-d*v+e*x-f*y==0,d*u+c*v+e*y+f*x==0,Or(x!=0,y!=0,u!=0,v!=0))
+check('multiple species',s>0,x>0,4*s*x==1,4*2*s*x==1)
+check('volume-normalized common shift',x>0,y>0,z>0,x*z*(x+y)!=x*(x*z+y*z))
+check('nearest c2 spread',12*x==18,12*y==2,3*(x-y)!=4)
+check('preserved link budget',n>=280,2*r>=n,2*(r-x)<=106,x<87)
+check('dropped rank can fit',n==280,2*r==n,2*(r-x)==106,x==87,want=sat)
