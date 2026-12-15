@@ -1,0 +1,18 @@
+periodic-decomposition unsat
+energy-difference-below-sum unsat
+positive-mixture-bound unsat
+thermal-false-binding unsat
+inversion-monotone-factor unsat
+trace-blind unsat
+unit charge Gauss law 4 unsat
+sign seam real flux 4 sat
+sign seam integer flux 4 source 1 unsat
+sign seam integer flux 4 source 2 sat
+unit charge Gauss law 6 unsat
+sign seam real flux 6 sat
+sign seam integer flux 6 source 1 unsat
+sign seam integer flux 6 source 2 sat
+unit charge Gauss law 8 unsat
+sign seam real flux 8 sat
+sign seam integer flux 8 source 1 unsat
+sign seam integer flux 8 source 2 sat

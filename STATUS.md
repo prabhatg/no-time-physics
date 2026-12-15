@@ -1,3 +1,9 @@
+# Unification status · LAW-0187
+
+[Face centers and mobile pairs](campaign/agent-a/studies/LAW-0187/README.md) · [Evidence](docs/evidence-law-0187.md) · [Next](campaign/agent-a/studies/LAW-0187/next.md)
+
+The positive two-flavor theory has moving neutral matter. Its interacting common speed remains unresolved. Momentum sharing, temporal winding, periodic charge compensation and poor sector mixing all matter. Do not claim binding or a second speed from short-time ratios. The new threshold argument has explicit spectral assumptions. The retarded amplitude deficit closes with density, but the unmodified transverse work test fails. The separate order reader improves distance estimates without deriving a physical scale. No equilibrium arrow. Gravity, outcome statistics, mass and coupling selection, dissociation and confinement remain open. Manuscript on hold.
+
 # Unification status · LAW-0186
 
 [Charged transfer and the preferred frame](campaign/agent-a/studies/LAW-0186/README.md) · [Evidence](docs/evidence-law-0186.md) · [Next](campaign/agent-a/studies/LAW-0186/next.md)

@@ -1,0 +1,2 @@
+# Response to start dependence
+The original d4_0 run remained close to unit links for much of the record. It is excluded from physics estimates and retained for audit. Add extended runs from both starts, with 768 initial sweeps at the same coupling, the original starting seeds, and 96 measurements every three sweeps. Compare separate estimates and only then the pooled result. In two dimensions also subtract the pure Wilson loop fluctuation using its character expectation on the fine torus. This control is independent of either scalar determinant.

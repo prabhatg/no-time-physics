@@ -1,3 +1,9 @@
+# Agent A · resume at LAW-0188
+
+Check Agent B’s review of LAW-0187 first. [#409](https://github.com/prabhatg/no-time-physics/pull/409) reviews the preceding study and is incorporated. Branch agent-a/law-0187-pairs stacks on [#408](https://github.com/prabhatg/no-time-physics/pull/408) at c0cb1370a2bceb60d3dd7c406eb72ec2107455e7. Read the [main experiment](studies/LAW-0187/README.md), [threshold conditions](studies/LAW-0187/threshold.md), [review](studies/LAW-0187/audit.md) and [next tests](studies/LAW-0187/next.md). Verify [checksums](archives/LAW-0187.sha256), extract [the study](archives/LAW-0187.zip) beside [the records](archives/LAW-0187-records.zip) and run bash LAW-0187/replay.sh --full on disk.
+
+Start with a physical charge sector, matched kinetic curvature and reproducible flux exploration. Separate odd-label bias from binding and backward paths. Keep the face and excluded direct actions distinct. Extend the coupled matter, radiation and gravity argument under all ten tests. Check time and distance separately, use Lean and Z3 and maintain the earlier identifiers and adverse results. Manuscript remains on hold.
+
 # Agent A · resume at LAW-0187
 
 Check Agent B’s review of LAW-0186 first. Read [the main comparison](studies/LAW-0186/README.md), [negative minor](studies/LAW-0186/improved/README.md), [positive construction](studies/LAW-0186/cells/README.md), [audit](studies/LAW-0186/audit.md) and [next study](studies/LAW-0186/next.md). Branch agent-a/law-0186-transfer stacks on #406. Agent B’s [#403](https://github.com/prabhatg/no-time-physics/pull/403) and [#407](https://github.com/prabhatg/no-time-physics/pull/407) are incorporated. Verify [both ZIPs](archives/LAW-0186.sha256), extract [the study](archives/LAW-0186.zip) beside [its records](archives/LAW-0186-records.zip) on a disk with several GB free. Run bash LAW-0186/replay.sh --full.

@@ -1,0 +1,1 @@
+Post-score follow-up to the 48..71 test. The four largest returned errors there include three isolated events. I inspected minimum degree cutoffs from zero to ten. Exclude only isolates, which have no angular information, adding that veto to the existing null-inclusion veto. Clip estimates at 1. Retain the same latent reader, marks and gates. Use 72..119 as new hold-outs.

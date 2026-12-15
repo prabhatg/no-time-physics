@@ -1,0 +1,4 @@
+Mobile.cauchy (l : List (Int × Int)) (hn : 0 < count l) : amplitude l * amplitude l ≤ count l * power l
+Mobile.oddCost (n j : Int) : 1 ≤ (2 * j - (2 * n + 1)) * (2 * j - (2 * n + 1))
+Mobile.sandwich (P D : Int) (realAxis : P - D ≤ 0) (imagAxis : D - P ≤ 0) : P = D
+Mobile.envelope (v gap r u : Int) (hp : -gap + v * u ≤ r) (hm : -gap - v * u ≤ r) : -(gap + r) ≤ v * u ∧ v * u ≤ gap + r

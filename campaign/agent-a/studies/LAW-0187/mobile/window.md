@@ -1,0 +1,3 @@
+# Estimator choices before aggregate scoring
+
+Correct link transport for the periodic residual phase by normalizing the sum of slice temporal links after tree-initialized compact spatial Coulomb relaxation. Report gauge tests and divergence. Use normalized local and one-link z-oriented symmetric flavor operators. Primary diagnostic is local cosh at centers 2 and 3, magnetic polarizations transverse to momenta 100 and 110. Report jackknife delete eight, lag and operator stability, two-error interval gate ±1%. Use mass .3 on the first 32 configurations per T=12 start as a valence-only change. Include higher harmonics and free partition bias. Do not infer asymptotic particles from the short window.
