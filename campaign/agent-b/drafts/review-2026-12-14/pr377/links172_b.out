@@ -1,0 +1,15 @@
+== Link-field horizon modes (A's table: D=4 .6744, 6 1.1137, 8 1.4339 mean separate entropy) ==
+  D= 4 trials=24 mean N=   31.8 molecules=   9 empty=18 mean entropy=0.5763 lowest gap=1.1861 bound 1+ln(sqrt(N-1)/2)=2.021
+  D= 6 trials=24 mean N=  166.7 molecules=  42 empty= 3 mean entropy=1.1293 lowest gap=0.6348 bound 1+ln(sqrt(N-1)/2)=2.862
+  D= 8 trials=24 mean N=  532.2 molecules= 105 empty= 0 mean entropy=1.4622 lowest gap=0.4752 bound 1+ln(sqrt(N-1)/2)=3.444
+  D=10 trials=12 mean N= 1299.7 molecules=  82 empty= 0 mean entropy=1.7513 lowest gap=0.3636 bound 1+ln(sqrt(N-1)/2)=3.891
+  D=12 trials=6 mean N= 2736.7 molecules=  72 empty= 0 mean entropy=1.9113 lowest gap=0.2776 bound 1+ln(sqrt(N-1)/2)=4.264
+  fit mean entropy per molecule = -1.097 + 1.226 ln D
+  extrapolated to the Hubble-diameter benchmark D = 311192: 14.41 nats per molecule per scalar (bound 24.934)
+  scalar-equivalents needed for 36.276: 2.52 (extrapolated mean), 1.455 (bound)
+
+== Bound arithmetic ==
+  Poisson mean of the benchmark diamond = 1.2276e+21 (A: 1.228e21)
+  relaxed bound at 2 EN: 24.9331 (A: 24.934)
+  events needed for c = 36.27599: 1 + 4 exp(2(c-1)) = 1.747e+31 (A: 1.74e31)
+  equivalent diamond diameter: 345.4 x the benchmark

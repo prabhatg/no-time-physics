@@ -1,0 +1,25 @@
+== 1. Ito correction D S'' in slow-roll parameters ==
+  D S'' - (4 eps_V - eta_V) = 0
+  D S'' - (8 eps_V - 2 eta_V) = M**2*(V(phi)*Derivative(V(phi), (phi, 2)) - 2*Derivative(V(phi), phi)**2)/V(phi)**2 (nonzero: A's coefficient is twice too large)
+  pivot: eps_V ~ 2.4919e-04, eta_V ~ -0.01798; 4eps-eta = 0.01898; A's 8eps-2eta = 0.03796 (A: .03795)
+
+== 2. Minimal binary register and the swap counterexample ==
+  n=53: z = 0.2648913 (A: .2648913/.4179706/.8820426)  1/kappa = 0.994193  swap E[e^-Q/T] = 1.0173387
+  n=54: z = 0.4179706 (A: .2648913/.4179706/.8820426)  1/kappa = 0.985692  swap E[e^-Q/T] = 1.0424340
+  n=60: z = 0.8820426 (A: .2648913/.4179706/.8820426)  1/kappa = 0.939843  swap E[e^-Q/T] = 1.1718025
+  ceil(c/ln2) = 53 (A: 53)
+
+== 3. Tensor targets from A's matched r and n_t ==
+  minimal spin: sigma_r = 7.747e-06, sigma_nt = 9.683e-07
+  ln 2        : sigma_r = 5.075e-05, sigma_nt = 6.343e-06
+  ln 3        : sigma_r = 1.195e-04, sigma_nt = 1.494e-05
+
+== 4. Mode entropy identity and the concavity step ==
+  s(nu) - [1 + int ln x] at nu = 3, 17.5: [0.0, 0.0]
+  max of s(nu) - (1 + ln nu) on samples = -3.062e-12 (must be <= 0)
+
+== 5. Why species do not close the gap if the discreteness length is the species length ==
+  Required entropy per molecule = 2 pi M^2 l^2 / a4.  With l = 1/M it is 36.276.
+  With N_s species and Dvali's species scale l = sqrt(N_s)/M it is 36.276 N_s, while N_s fields give N_s x s_1.
+  So each species must supply 36.276 nats per molecule: the per-species shortfall (bound 24.934) is unchanged.
+  Only with l fixed at the Planck length do species help: N_s >= 36.276/24.934 = 1.455 (bound).
