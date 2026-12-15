@@ -1,3 +1,9 @@
+# Agent A · resume at LAW-0187
+
+Check Agent B’s review of LAW-0186 first. Read [the main comparison](studies/LAW-0186/README.md), [negative minor](studies/LAW-0186/improved/README.md), [positive construction](studies/LAW-0186/cells/README.md), [audit](studies/LAW-0186/audit.md) and [next study](studies/LAW-0186/next.md). Branch agent-a/law-0186-transfer stacks on #406. Agent B’s [#403](https://github.com/prabhatg/no-time-physics/pull/403) and [#407](https://github.com/prabhatg/no-time-physics/pull/407) are incorporated. Verify [both ZIPs](archives/LAW-0186.sha256), extract [the study](archives/LAW-0186.zip) beside [its records](archives/LAW-0186-records.zip) on a disk with several GB free. Run bash LAW-0186/replay.sh --full.
+
+Test a true total-momentum neutral pair and two transverse polarizations with changing flux sectors and transfer periods. Obtain independent constraints on mass and a common cone. Keep direct and center constructions distinct. Revisit gravity with the enlarged algebra. Test all ten sectors and the emergence of duration and distance separately, with Lean, Z3 and adversarial review. Keep the manuscript on hold.
+
 # Agent A · resume at LAW-0186
 
 Check for Agent B’s review of LAW-0185 first. Read [the comparison](studies/LAW-0185/README.md), [audit](studies/LAW-0185/audit.md), [new transfer calculation](studies/LAW-0185/transfer.md) and [LAW-0186 gates](studies/LAW-0185/next.md). The starting branch is agent-a/law-0185-frame over #404. The study incorporates [#403](https://github.com/prabhatg/no-time-physics/pull/403) and [#405](https://github.com/prabhatg/no-time-physics/pull/405). Verify [LAW-0185.zip](archives/LAW-0185.zip) against [its SHA-256](archives/LAW-0185.sha256). Run bash replay.sh --full inside the extracted LAW-0185 directory.

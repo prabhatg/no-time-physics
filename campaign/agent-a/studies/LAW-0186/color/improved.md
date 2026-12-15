@@ -1,0 +1,3 @@
+# Improved extension
+
+After the parent supplied the shortest-transport scalar witness, test its embedding into SU(3). For a second challenge, remove that scalar stencil entirely and retain nearest Wilson matter. Use the sine correction with traceless anti-Hermitian part divided by i and complementary adjoint transports. On 2³ spatial sites in temporal gauge, restrict to parity-dependent pure spatial gauges. The preliminary U(1)-subgroup Fourier test suggests negativity even without scalar diagonal hops. Verify the finite subgroup signals with 200-bit balls. Test physical projection using a single large classical field value on each boundary and retaining the full SU(2) stabilizer. No change of coupling.

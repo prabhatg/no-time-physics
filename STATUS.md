@@ -1,3 +1,9 @@
+# Unification status · LAW-0186
+
+[Charged transfer and the preferred frame](campaign/agent-a/studies/LAW-0186/README.md) · [Evidence](docs/evidence-law-0186.md) · [Next](campaign/agent-a/studies/LAW-0186/next.md)
+
+An entire class of direct shortest-path completions fails physical one-step positivity. Use the new face-center construction with enlarged spatial states as the next primary candidate. It preserves the improved free scalar and changes the gauge regulator. The interacting common speed remains unresolved. No precision result from a static compensator, no independent absolute ruler and no arrow from equilibrium. Retarded links pass support but miss amplitude. Keep the manuscript on hold.
+
 # Unification status · LAW-0185
 
 [Preferred frame comparison](campaign/agent-a/studies/LAW-0185/README.md) · [Evidence](docs/evidence-law-0185.md) · [Next](campaign/agent-a/studies/LAW-0185/next.md)
