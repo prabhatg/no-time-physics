@@ -1,0 +1,29 @@
+required W = 24*pi = 75.3982
+
+Higgs xi = 0.0000
+ Ngen   W     M^2l^2   QCD b0   AF?
+   1  -29.0  -0.3846   9.667   yes
+   2  -14.0  -0.1857   8.333   yes
+   3    1.0   0.0133   7.000   yes
+   4   16.0   0.2122   5.667   yes
+   5   31.0   0.4112   4.333   yes
+   6   46.0   0.6101   3.000   yes
+   7   61.0   0.8090   1.667   yes
+   8   76.0   1.0080   0.333   yes
+   9   91.0   1.2069  -1.000   no
+ smallest Ngen with W>0: 3;  Ngen solving W=24pi: 7.9599
+
+Higgs xi = 0.1667
+ Ngen   W     M^2l^2   QCD b0   AF?
+   1  -33.0  -0.4377   9.667   yes
+   2  -18.0  -0.2387   8.333   yes
+   3   -3.0  -0.0398   7.000   yes
+   4   12.0   0.1592   5.667   yes
+   5   27.0   0.3581   4.333   yes
+   6   42.0   0.5570   3.000   yes
+   7   57.0   0.7560   1.667   yes
+   8   72.0   0.9549   0.333   yes
+   9   87.0   1.1539  -1.000   no
+ smallest Ngen with W>0: 4;  Ngen solving W=24pi: 8.2265
+
+Ngen=2 needs xi < -0.5833 (negative, tachyonic during inflation per LAW-0174)
