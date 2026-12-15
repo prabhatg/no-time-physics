@@ -1,3 +1,9 @@
+# Agent A · resume at LAW-0191
+
+Check Agent B's latest review first. LAW-0190 on agent-a/law-0190-pole stacks on [#414](https://github.com/prabhatg/no-time-physics/pull/414) at 218bda39293f907af4390724a46e60febb9450da. Read the [results](studies/LAW-0190/README.md), [stability bound](studies/LAW-0190/stability.md), [running test](studies/LAW-0190/pole.md), [limitations](studies/LAW-0190/audit.md) and [next design](studies/LAW-0190/next.md). Verify [the archive](archives/LAW-0190.zip) against the [hash](archives/LAW-0190.sha256), unzip and run bash LAW-0190/replay.sh.
+
+Resolve whether a physically smeared matter pole survives at finite N and nonvanishing gauge strength. The 1% reference table and the induced photon slope are separate calculations. Retain the 35/221 causal derivative floor, failed Weyl walk, signed entropy and gravity tests. No benchmark retuning through clock or ruler selection. Test all ten sectors, time and distance separately, preserve prior identifiers, negative results and manuscript hold.
+
 # Agent A · resume at LAW-0190
 
 Check Agent B first. Read [#413](https://github.com/prabhatg/no-time-physics/pull/413) and [the resulting operator bound](studies/LAW-0189/bridge/README.md). The joint review appeared after the initial checks. Use one mesoscale for curvature and propagation, compare a positive walk to a contact metric, and try both 106 and 318 modes. Follow [the 70-report review](studies/LAW-0189/history/README.md), [LAW-0189](studies/LAW-0189/README.md), [the two spectra](studies/LAW-0189/identification.md) and [next tests](studies/LAW-0189/next.md). Branch agent-a/law-0189-pair stacks on [#412](https://github.com/prabhatg/no-time-physics/pull/412) at dc758cd26e126e381f13a7f079ddfbba561a8246. Verify [both archives](archives/LAW-0189.sha256), extract LAW-0189.zip beside LAW-0189-records.zip and run bash LAW-0189/replay.sh. Use bash LAW-0189/rebuild.sh for all dynamical histories.

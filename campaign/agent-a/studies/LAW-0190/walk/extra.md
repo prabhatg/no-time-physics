@@ -1,0 +1,5 @@
+# Post-score challenges
+
+The first run exposed a reused variable in the summary of field dependence (a boost parameter shadowed the flat field reference). Recompute the charged versus flat pulse difference from the actual field arrays. No change to other quantities or gates.
+
+Attack exactness with a more generous theory. Use the whole contact of both spin components, all signed weights and all orthogonal dumped modes. Does an arbitrarily chosen spin coin evade affine failure? Test analytic contraction bounds and an explicit contact-loss control. For 3+1 test whether even an approximate Weyl update has to lose norm at fixed mean time without spin-dependent geometry. Record the cost of any conditioning. Test finite light-cone deficit and asymptotic scaling of how near a typical local link direction gets to null velocity for a prescribed spin. Use order-based height, not embedding time, to define the allowed links, and permit the oracle to pick the fastest input per receiver after seeing the coordinates. This is exploratory.
