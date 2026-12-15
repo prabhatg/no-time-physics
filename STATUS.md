@@ -1,3 +1,9 @@
+# Unification status · LAW-0175
+
+**REFUTED as sufficient.** [Consistent overlapping records](campaign/agent-a/studies/LAW-0175/README.md) need not fix quantum response. Fixed four-volume gives an extra Ricci term. **CONDITIONAL** Spatial volume from maximal events repairs the mean shape equation with a conformal first law. A separate positive single-wave algebra fixes a leading tensor shape, with free strength.
+
+**UNRESOLVED** Derive the entangled state, stress coupling and gravitational normalization on the same records. Time and distance remain open. Manuscript on hold. [Evidence](docs/evidence-law-0175.md) · [Challenge ledger](campaign/agent-a/studies/LAW-0175/review.md).
+
 # Unification status · LAW-0174
 
 **VERIFIED in scope.** [Fixed order phases](campaign/agent-a/studies/LAW-0174/geometry.md) cannot yield smooth nonzero response through a finite positive average. A local scalar realization of the tidal pole fails. Coherently returned oscillator memory distinguishes source models with the same mean force.

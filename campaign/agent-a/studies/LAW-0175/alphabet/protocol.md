@@ -1,0 +1,5 @@
+# Independent phase challenge · LAW-0175
+
+**CONDITIONAL tests frozen before scoring.** Use the LAW-0174 real order phases c(N−W), c=4/√6. Sort the distinct phases for W=0,…,q−1 using two-layer orders. Test every convergent denominator 2≤q≤50000 of c/(2π) by rational interval bounds on the worst gap, phase-kernel error and event cost. Across all controls use common affine rounding, never independently match pairs by output. Test a linear action on overlapping additive records. Expect a smooth potential phase in the limit and finite cusps.
+
+**CONDITIONAL stronger challenge.** Test the central-difference imaginary response on five controls with a *single* joint classical path distribution. Expect vanishing antisymmetric response even at infinite alphabet for regular limits. Compare a two-channel coherent order encoding at cos angle 4/5, amplitudes ±3/5 and ±3 exp(−ic)/5. Challenge with entrywise complex error 1/100. Use exact algebra, arb and Z3, including a nontrivial scalar sanity case. Distinguish channel prep cost from emergence. No physical weighting, gravitational pole or operational data assumed.
