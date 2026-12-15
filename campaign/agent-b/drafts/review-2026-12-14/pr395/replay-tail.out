@@ -1,0 +1,20 @@
+  H=H+s.kron(S-S.T,s.kron(1j*mat,P),format='csr')
+Mobile clock and parked material ruler checks passed
+protocol.md: OK
+Compact charge, flux and tagged-path comparisons reproduced
+protocol.md: OK
+paired source replay verified
+protocol.md: OK
+static.md: OK
+Peierls packet clock, flight and static probes replayed
+protocol.md: OK
+Heat-scale and sea comparison reproduced
+protocol.md: OK
+normalization.md: OK
+speeds.json: OK
+rival.md: OK
+Thermal and resonant-probe audit reproduced
+protocol.md: OK
+Color current, covariance and adjoint probes reproduced
+VERIFIED LAW-0180 full replay including negative controls
+exit 0
