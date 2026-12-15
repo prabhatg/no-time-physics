@@ -1,0 +1,3 @@
+# Follow-up after neutral curvature and projected soft-mode scores
+
+The lower bare band bends below the assumed common wave speed. In the full portal model at total crystal momentum zero, test a one-photon final momentum q along x and recoiling lower helicity. Predict an energy-shell crossing away from the origin and a nonzero transverse vertex. Demand an interval bracket narrower than 1e−9 for the squared half-wave sine, independently check with full Bloch eigenvalues, and bound the sign of the slope at the root. Estimate the directionally nearby resonance along a generic ray. Inspect for a selection rule. This is a weak-coupling kinematic diagnostic, not a finite-width calculation or a claim about exact unit-charge dressed particles.

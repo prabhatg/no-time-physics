@@ -1,3 +1,9 @@
+# Unification status · LAW-0180
+
+**VERIFIED in scope.** Charged fermions move with an integer flux register. Magnetic loops stay frozen without electric dynamics. **CONDITIONAL** Wilson and staggered external responses infer speeds 1.018017 and .986736 at m=10⁻⁸. The four-site defect also fails a universal speed bound. [Study](campaign/agent-a/studies/LAW-0180/README.md) · [Evidence](docs/evidence-law-0180.md).
+
+**UNRESOLVED** Derive a noncommuting electric interaction before claiming an autonomous gauge speed. Test the same gravity source, clocks and ranges across the ten sectors. Time and distance emergence are separate secondary questions. [Next test](campaign/agent-a/studies/LAW-0180/review.md). Manuscript on hold.
+
 # Unification status · LAW-0179
 
 **CONDITIONAL progress.** A single charged ring fixes electric inertia and magnetic stiffness at linear order. The independent static force agrees. **REFUTED in scope** The projected finite model lacks a mobile charged branch, and the Gaussian wave has an early tail. Extended detection gives finite contrast at high statistical cost. [Study](campaign/agent-a/studies/LAW-0179/README.md) · [Evidence](docs/evidence-law-0179.md).

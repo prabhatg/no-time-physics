@@ -1,0 +1,39 @@
+L 8 one-hop medium 0.977726720639
+Gauss and real-space work agree
+full rate 1.500000 field 1.466590081 internal 3.000000000 contact -4.466590081
+b* 2.977726721 entropy t^2 constant 3.579441542
+projected rate 0.375000 field 0.366647520 internal 0.000000000 contact -0.366647520
+b* 0.977726721 entropy t^2 constant 1.414720771
+off rate 0.000000 field 0.000000000 internal 0.000000000 contact 0.000000000
+L 16 one-hop medium 0.978849755690
+full rate 1.500000 field 1.468274634 internal 3.000000000 contact -4.468274634
+b* 2.978849756 entropy t^2 constant 3.579441542
+projected rate 0.375000 field 0.367068658 internal 0.000000000 contact -0.367068658
+b* 0.978849756 entropy t^2 constant 1.414720771
+off rate 0.000000 field 0.000000000 internal 0.000000000 contact 0.000000000
+L 32 one-hop medium 0.978991657670
+full rate 1.500000 field 1.468487487 internal 3.000000000 contact -4.468487487
+b* 2.978991658 entropy t^2 constant 3.579441542
+projected rate 0.375000 field 0.367121872 internal 0.000000000 contact -0.367121872
+b* 0.978991658 entropy t^2 constant 1.414720771
+off rate 0.000000 field 0.000000000 internal 0.000000000 contact 0.000000000
+L 64 one-hop medium 0.979009443528
+full rate 1.500000 field 1.468514165 internal 3.000000000 contact -4.468514165
+b* 2.979009444 entropy t^2 constant 3.579441542
+projected rate 0.375000 field 0.367128541 internal 0.000000000 contact -0.367128541
+b* 0.979009444 entropy t^2 constant 1.414720771
+off rate 0.000000 field 0.000000000 internal 0.000000000 contact 0.000000000
+neutral eps 0.000 moved 0.000 quartics -4.875000000 -4.250000000 -3.875000000 optimum 2.000000000
+neutral eps 0.000 moved 0.500 quartics -4.875000000 -4.250000000 -3.875000000 optimum 2.000000000
+neutral eps 0.000 moved 1.000 quartics -4.875000000 -4.250000000 -3.875000000 optimum 2.000000000
+neutral eps 0.010 moved 0.000 quartics -4.796275000 -4.196275000 -3.846275000 optimum 1.900000000
+neutral eps 0.010 moved 0.500 quartics -4.810825000 -4.205825000 -3.850825000 optimum 1.920000000
+neutral eps 0.010 moved 1.000 quartics -4.825475000 -4.215475000 -3.855475000 optimum 1.940000000
+quartic curvature unsat
+optimal detuning unsat
+energy continuity unsat
+no flat compensation without contact unsat
+linear lapse unsat
+checker degeneracy sat
+counterterm breaks local uniqueness unsat
+neutral gapped rest offset unsat

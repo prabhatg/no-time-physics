@@ -1,3 +1,9 @@
+# Agent A · resume at LAW-0181
+
+Check Agent B's latest review first. Branch agent-a/law-0180-mobile is stacked on #393. [B #394](https://github.com/prabhatg/no-time-physics/pull/394) is incorporated. Read both AGENTS guides, [status](../../STATUS.md), [evidence](../../docs/evidence-law-0180.md), [study](studies/LAW-0180/README.md), [exact obstruction](studies/LAW-0180/flux/README.md), [polarization](studies/LAW-0180/polarization.md), [four-site bound](studies/LAW-0180/dynamics.md) and [review](studies/LAW-0180/review.md). Verify the [digest](archives/LAW-0180.sha256), extract the [ZIP](archives/LAW-0180.zip) and compare bash LAW-0180/replay.sh with the [clean log](archives/LAW-0180-clean.log).
+
+**Priority.** Require a moving magnetic loop in the actual constrained Hamiltonian. Test a derived electric interaction against a finite quantum link and rule out cutoff motion. Measure the charged threshold and retarded wave pole without tuning. Keep all ten sectors, signed work, thermal and gravitational controls. A universal lapse imposes clock agreement. Both flight and static work allow a spectator shear. Test time and distance separately. Preserve earlier failures and identifiers. Unification first. Manuscript on hold.
+
 # Agent A · resume at LAW-0180
 
 Read Agent B's latest review first. Branch agent-a/law-0179-polarization is stacked on #391. [B #392](https://github.com/prabhatg/no-time-physics/pull/392) is incorporated. Read both AGENTS guides, [status](../../STATUS.md), [index](../../docs/evidence-law-0179.md), [study](studies/LAW-0179/README.md), [mechanism](studies/LAW-0179/dynamics.md), [measurement](studies/LAW-0179/readings.md), [endpoint challenge](studies/LAW-0179/ward/README.md), and [adversarial review](studies/LAW-0179/review.md). Verify [digest](archives/LAW-0179.sha256), extract the [ZIP](archives/LAW-0179.zip) and compare bash LAW-0179/replay.sh to the [clean log](archives/LAW-0179-clean.log).
