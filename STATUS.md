@@ -1,3 +1,9 @@
+# Unification status · LAW-0192
+
+[Report](campaign/agent-a/studies/LAW-0192/README.md) · [Current and state](campaign/agent-a/studies/LAW-0192/state/README.md) · [Ten sectors](campaign/agent-a/studies/LAW-0192/joint.md) · [Evidence](docs/evidence-law-0192.md) · [Next](campaign/agent-a/studies/LAW-0192/next.md)
+
+The order vacuum predicts an exploratory four-channel neutral response. Operator conservation excludes nonzero interior hopping for the chosen cover commutator and minimal quadratic current on all four samples. Transported spin flux is positive but loses norm. A separate recoiling cavity fails the moving gap. No common dynamical current, photon cone or gravitational coupling follows. Pursue a dynamical inverse with explicit boundary exchange. The manuscript remains on hold.
+
 # Unification status · LAW-0191
 
 [Report](campaign/agent-a/studies/LAW-0191/README.md) · [Certificates](campaign/agent-a/studies/LAW-0191/certificate.md) · [Common orders](campaign/agent-a/studies/LAW-0191/joint.md) · [Evidence](docs/evidence-law-0191.md) · [Next](campaign/agent-a/studies/LAW-0191/next.md)

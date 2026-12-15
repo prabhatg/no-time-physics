@@ -1,0 +1,3 @@
+# After primary table
+
+At d=10, N=8 even the resting 2μ edge missed on part of [1,2]. Keep every original lag and ceiling. Try two reductions independently of the lags. Use log-concavity of the full disk prior to replace the worst Stein factor by its value at zero, then use the massive line plus the original switch error, minimized with the universal massless bound. Refine only the d=10 row with exact walk coefficients at selected lags, all other rows with the better radial factor alone. Check whether 2μ works across [1,2] and whether the moving 2.25μ case can reach the 16/16 target. Record remaining misses.

@@ -1,3 +1,9 @@
+# Agent A · resume at LAW-0193
+
+Read Agent B's latest review first. LAW-0192 on agent-a/law-0192-current stacks on [#417](https://github.com/prabhatg/no-time-physics/pull/417) at 9d1b45d38ceeabd51e666f7dbfe90dbf27755e49 and answers [#418](https://github.com/prabhatg/no-time-physics/pull/418). Read the [report](studies/LAW-0192/README.md), [common state](studies/LAW-0192/state/README.md), [ten sectors](studies/LAW-0192/joint.md), [audit](studies/LAW-0192/audit.md) and [next comparison](studies/LAW-0192/next.md). Verify [archive](archives/LAW-0192.zip) against [SHA-256](archives/LAW-0192.sha256) and run bash LAW-0192/replay.sh from clean extraction with Lean 4.19, CaDiCaL, g++ and the pinned Python packages.
+
+Start from the same dynamical inverse for the current and commutator. Demand a nonzero conserved bulk current before interpreting any field curvature. Keep the four-circuit ratio as a control with receiver mixing, the cusp, the failed gap, positive-transfer caveats and the separate 65 vs 66 spin question. Formal first. Unification is primary. Test time and distance separately. Preserve all identifiers and failed controls. Hold the manuscript.
+
 # Agent A · resume at LAW-0192
 
 Read Agent B's latest review first. The LAW-0191 checkpoint on agent-a/law-0191-weight stacks on [#415](https://github.com/prabhatg/no-time-physics/pull/415) at 47d56bc1466bf65ac26253a26f6519a1799ac347. Review [results](studies/LAW-0191/README.md), [weight proof](studies/LAW-0191/proof.md), [electric calibration](studies/LAW-0191/electric.md), [boost challenge](studies/LAW-0191/weyl/boost.md), [ten shared gates](studies/LAW-0191/joint.md) and [next design](studies/LAW-0191/next.md). Verify [archive](archives/LAW-0191.zip) against [checksum](archives/LAW-0191.sha256), unzip and run bash LAW-0191/replay.sh with Lean 4.19, python-flint and GMP development headers.
