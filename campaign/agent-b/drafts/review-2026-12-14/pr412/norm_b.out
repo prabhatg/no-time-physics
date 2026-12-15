@@ -1,0 +1,12 @@
+N=512 past>=10 h=density: active 242, max row 4.117, ||L|| 6.983; active 243, max row 5.208, ||L|| 7.585; active 241, max row 2.612, ||L|| 5.758; active 255, max row 4.043, ||L|| 6.592
+N=512 past>=10 h=free: active 245, max row 2.539, ||L|| 5.635; active 212, max row 2.516, ||L|| 4.464; active 257, max row 3.984, ||L|| 5.601; active 242, max row 1.961, ||L|| 5.465
+N=512 past>=40 h=density: active 115, max row 0.657, ||L|| 2.630; active 101, max row 0.612, ||L|| 2.287; active 90, max row 0.616, ||L|| 2.127; active 95, max row 0.599, ||L|| 2.265
+N=512 past>=40 h=free: active 97, max row 0.613, ||L|| 2.319; active 99, max row 0.755, ||L|| 2.274; active 110, max row 0.622, ||L|| 2.463; active 140, max row 0.621, ||L|| 2.741
+N=512 past>=80 h=density: active 61, max row 0.416, ||L|| 1.732; active 56, max row 0.436, ||L|| 1.553; active 41, max row 0.431, ||L|| 1.274; active 36, max row 0.388, ||L|| 1.160
+N=512 past>=80 h=free: active 37, max row 0.448, ||L|| 1.217; active 52, max row 0.382, ||L|| 1.457; active 40, max row 0.401, ||L|| 1.325; active 54, max row 0.415, ||L|| 1.415
+N=1024 past>=10 h=density: active 577, max row 6.616, ||L|| 10.170; active 632, max row 4.839, ||L|| 11.256
+N=1024 past>=10 h=free: active 595, max row 2.821, ||L|| 5.737; active 575, max row 3.059, ||L|| 6.816
+N=1024 past>=40 h=density: active 332, max row 0.851, ||L|| 3.303; active 344, max row 0.640, ||L|| 3.533
+N=1024 past>=40 h=free: active 342, max row 0.651, ||L|| 3.334; active 329, max row 0.710, ||L|| 3.242
+N=1024 past>=80 h=density: active 176, max row 0.432, ||L|| 1.970; active 212, max row 0.422, ||L|| 2.258
+N=1024 past>=80 h=free: active 190, max row 0.445, ||L|| 2.126; active 221, max row 0.421, ||L|| 2.258
