@@ -1,0 +1,3 @@
+# Off-axis guard
+
+The phase maps commute with longitudinal gauge transformations. They scale transverse spatial fields without scaling a longitudinal electric source. The all-mode R prediction in plan.md therefore needs a vanishing longitudinal and transverse cross response. Test this before accepting it. At W=8,L=32 and Euclidean frequency 1, compare q=(2,0,0),(2,2,0),(2,1,0) using the density to transverse-current matrix element of the free determinant. The first two are nulls by symmetry. A nonzero mixed term at the last wave falsifies the broad prediction. Retain the axial test separately. Use a 10^−10 absolute interval threshold for the mixed term.

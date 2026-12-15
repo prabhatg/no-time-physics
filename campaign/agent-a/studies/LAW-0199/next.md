@@ -1,0 +1,6 @@
+# LAW-0200 · A shared cone without a faster charged branch
+
+1. Try to defeat the new no-go on W=16. Keep the three correlators on one stable determinant. Use a nonseparable gauge-covariant dispersion with plaquette paths fixed before solving. Require charge, light and neutral propagation, current residue and a bound on every group velocity. Try to derive the angular-weight relation or an exclusion for the whole cubic class. Check finite holonomy, stress and actual first arrival.
+2. Replace supplied wire photons by the full bulk tensor and spectral measure, including contact and higher poles. Match work and force at two separations, preserve the Ward vertex and common energy derivative, check P=1,2,3, both strengths and refine without a charge-band cutoff. Compare against the 77% shell effect and residual 1.9–3.5% fits. Bound two-photon corrections and radiative isolation. Test odd and even momentum sharing and larger shallow boxes.
+3. Close the causal network with the same matter spectrum. Require realized records at finite preparation cost. Preserve all earlier exclusions and dimensional controls. Target a disk dressing with sufficient two-step weight and a matching cost ceiling. Distinguish actual screening from small overlap.
+4. Keep all ten sectors and separate duration and distance gates. The manuscript stays on hold.
