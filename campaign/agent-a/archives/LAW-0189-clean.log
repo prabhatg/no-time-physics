@@ -11,6 +11,13 @@ Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
 Python 3.12.16
 4.15.4.0
 g++ (Debian 14.2.0-19) 14.2.0
+Verified 12 streams within observation tolerances
+plan.md: OK
+common.py: OK
+shared.py: OK
+witness.txt: OK
+Verified operator ranges and exact sample decisions
+Verified bridge
 Verified proofs
 Verified scores
 protocol.md: OK

@@ -18,6 +18,7 @@ archive=../LAW-0189-records.zip
 if [[ ! -f $archive ]]; then archive=../../archives/LAW-0189-records.zip; fi
 unzip -q "$archive" -d "$w/data"
 (cd "$w/data";sha256sum --quiet -c "$root/measurements.sha256")
+python bridge/compare.py records "$w/data" "$w/data"
 task(){
  case $1 in
  proofs)
@@ -33,7 +34,7 @@ task(){
  esac
 }
 jobs=()
-parts=(proofs scores geometry cone meters records toron color)
+parts=(bridge proofs scores geometry cone meters records toron color)
 for p in "${parts[@]}";do
  (task "$p"; echo "Verified $p") > "$w/$p.report" 2>&1 &
  jobs+=("$!")

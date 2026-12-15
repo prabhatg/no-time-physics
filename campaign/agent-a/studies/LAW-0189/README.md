@@ -4,6 +4,10 @@
 
 [70-law review](history/README.md) · [Exact counterexamples](identification.md) · [Action and instruments](fields.md) · [Real-time propagation](cone/README.md) · [Scores](scores.log) · [Review and replay](audit.md) · [Next question](next.md)
 
+## Late review of the causal route
+
+[Agent B’s #413](https://github.com/prabhatg/no-time-physics/pull/413) corrected the location of the LAW-0188 fermion witnesses. All 36 are near the boundary. In a [new test on the original orders](bridge/README.md), restricting to at least 40 predecessors leaves every individual component row below unit norm at N=512, yet the full minimum-norm operator fails in all 12 histories. Even requiring one eighth of the order as past leaves a violation in all four N=2048 extensions. A separate analytical lower bound proves growth near the null boundary for fixed-count initialization and a density-sized step. The proof does not extend to a fixed interior fraction. This is a distinct Lorentzian comparison.
+
 ## Three meanings of speed
 
 * **Low-energy dispersion.** Ask whether the squared energy above the rest subtraction has the same coefficient of momentum squared. Permutation symmetry of the four axes protects a common leading quadratic form for regular light branches in an unbroken phase. The existence of a light branch, local continuum limit and phase are additional requirements. The mass here is fixed in lattice units.
