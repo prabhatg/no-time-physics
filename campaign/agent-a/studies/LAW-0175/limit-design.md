@@ -1,0 +1,3 @@
+# Finite-density diagnosis after the corrected test
+
+**CONDITIONAL.** Integrate the full spherical lens with the conformal sampling weight. Use the supplied depth cutoff, binomial interior and Poisson exterior. Compare the ten link and maximal means, fixed finite secants and symmetric .0001 derivatives, with extrapolation to R=100,1000,10000. Predict finite-size suppression of v response and corrected continuum slopes 0,.4 to leading order in inverse size with a possible exponentially small depth-cutoff tail. Keep the experimental discrepancy and any failures. No fit of edge entropy or offset.

@@ -1,0 +1,23 @@
+normalized kernel (-45*x*cos(x) + 15*(3 - x**2)*sin(x))/x**5
+small x 1 - x**2/14 + x**4/504 - x**6/33264 + O(x**8)
+exact dyadic polynomial identities x**4 + 3*x**2 + 9 16*x**4 + 12*x**2 + 9
+frame determinant 512/729 rank 10 max inverse absolute row sum 7
+unit shear residual projection [0, 0, 0, 0, 0, 0, 0, x**2/2, 0, 0]
+gain 0 1.000000000000 1.000000000000
+gain 1 [0.9305257801706 +/- 7.92e-15] [0.7441798089643 +/- 3.34e-16]
+gain 3 [0.4977291617929 +/- 1.08e-14] [-0.01555237985946 +/- 3.92e-15]
+gain 6 [-0.01555237985946 +/- 3.92e-15] [0.002729434252248 +/- 4.6e-19]
+gain 10 [0.01169132904428 +/- 4.37e-15] [-0.001813707132411 +/- 3.90e-17]
+bracket 5 [5.763459196894550 +/- 2.09e-16] dyadic [0.006961334063121 +/- 2.32e-16] inverse [143.6506265800 +/- 8.93e-12]
+bracket 9 [9.095011330476355 +/- 1.57e-16] dyadic [0.001188442400850 +/- 1.98e-16] inverse [841.4374977572 +/- 4.25e-11]
+bracket 12 [12.32294097056658 +/- 2.06e-15] dyadic [0.0003586691186592 +/- 4.84e-17] inverse [2788.085028726 +/- 1.96e-10]
+bracket 94 [94.21593786202357 +/- 4.10e-15] dyadic [1.070457629775e-7 +/- 4.33e-20] inverse [9341798.985634 +/- 2.90e-7]
+dyadic lower from projected square unsat
+dyadic maximum bound unsat
+no common zero unsat
+first shell second-radius sign unsat
+two-radii injectivity unsat
+two nonconformal radii unsat
+empty-source normalization undetermined sat
+two positive couplings sat
+zero area law unsat
