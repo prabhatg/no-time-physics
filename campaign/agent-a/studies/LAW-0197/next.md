@@ -1,0 +1,8 @@
+# LAW-0198 · Stable matter and a common current
+
+Read B's latest review first. Keep every prior identifier, failure, ten-sector gate and separate duration and distance decision. Manuscript on hold.
+
+1. Start with the most restrictive new fact. In the linear bosonic extension a neutral counterflow makes the energy unbounded below. Derive a lower-bounded matter transfer from the compact gauged face action before projecting out antiparticles. Retain the seagull and Gauss energy, both signs of frequency, determinant vacuum shift, crossed current and charged sector calibration. Test reflection positivity or exhibit a negative two-time minor. Compare the full current with both of the LAW-0197 prescriptions.
+2. Obtain a mobile tagged level from that transfer with charged and neutral occupations controlled separately. Use the same work, force, photon slope and rest calibration. Test P=2 and a second interior momentum below the failing zone edge. Repeat the 384 strength sweep, thicken the field and refine pitch at fixed physical size. Bound the dynamical finite-volume remainder beyond order e². Separate an isolated level from a radiative channel.
+3. Attack the scalar sign obstruction by measuring the boost dependence of the interaction energy, including the full charged sea with a stabilizing contact. Match absolute vacuum-subtracted work. Preserve the X=3,5 control.
+4. Build a delayed probe of the local vertex rivals. Put the scalar or Maxwell beat into an energy-conserving detector with independent echoes and backreaction on the same order. Test the cost of at least twenty extra charged channels. In the disk retain a full exponential path sum and bound its normalized overlap in the wall-first limit.

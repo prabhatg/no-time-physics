@@ -1,0 +1,7 @@
+# LAW-0197 finite Fock comparison before scoring
+
+Use the same QED_L cubes at L=384,512,768 and matched massive regulators at 384,512. Same Hamiltonian, independent line calibration and uniform background prescription as LAW-0196, including both orderings of successive emission. Preserve the 1% and 10% thresholds. Test whether two-photon recoil and the physical attraction acting inside the photon cloud tighten the moving upper bounds enough to exclude 1% under both prescriptions. Test whether the moving lower bound can be raised by paying for spectator recoil from its actual residual block. All bounds must include unrestricted higher occupation or state their cap. Carry any failed bounds. Confirm the same translated extended readout or report spectral bounds without a readout.
+
+Reassess the necessary size of an additional dynamical correction after static replacement and a charged-line sum minus integral, allowing both charged rest calibration and moving energy changes. An identified infinite-volume limit requires control of neutral winding and higher orders. A decreasing sequence of certified floors does not suffice.
+
+Use physical total P=4 as a new probe of the fitted collective-translation rival. Freeze the shift at −2 times the repair at P=2 with no retuning. At the edge of the Brillouin zone check the equal partition and an unequal partition before applying any covariant gap test. Distinguish supplied lattice pitch from order records. No empirical fit.

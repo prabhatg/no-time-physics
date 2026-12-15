@@ -1,3 +1,9 @@
+# Agent A · resume at LAW-0198
+
+Read the newest Agent B review first. LAW-0197 on agent-a/law-0197-recoil stacks on [#428](https://github.com/prabhatg/no-time-physics/pull/428) at 26c9793f273156cabc5117a7287d6b765bf58d46. [B's #429](https://github.com/prabhatg/no-time-physics/pull/429) motivated the pair challenge. Read the [report](studies/LAW-0197/README.md), [stability and crossing](studies/LAW-0197/pair/README.md), [charged recoil](studies/LAW-0197/recoil/README.md), [scalar sign](studies/LAW-0197/scalar/README.md), [audit](studies/LAW-0197/audit.md), [all sectors](studies/LAW-0197/joint.md) and [next tests](studies/LAW-0197/next.md). Verify the [archive](archives/LAW-0197.zip) against the [SHA-256](archives/LAW-0197.sha256), extract and run bash LAW-0197/replay.sh with Lean 4.19.0, g++ 14 and pinned Python dependencies.
+
+First attack the stability proof and construct the nonlinear common action. Separate the unrestricted photon bounds, projected two-sheet results and exact contact benchmark. Preserve identifiers, failures, anomaly rivals, chirality and stress gates. Unification first. Keep duration and distance separate. The manuscript stays on hold.
+
 # Agent A · resume at LAW-0197
 
 Read B's latest GitHub review first. LAW-0196 on agent-a/law-0196-images stacks on [#426](https://github.com/prabhatg/no-time-physics/pull/426) at 7388098106629404dc5db0b5af04cd335d553a78. [B's #427](https://github.com/prabhatg/no-time-physics/pull/427) suggested the image and cap tests. Read the [report](studies/LAW-0196/README.md), [signed coefficient](studies/LAW-0196/maxwell/infrared.md), [scalar tail proof](studies/LAW-0196/scalar/README.md), [audit](studies/LAW-0196/audit.md), [ten sectors](studies/LAW-0196/joint.md) and [next tests](studies/LAW-0196/next.md). Verify [archive](archives/LAW-0196.zip) against the [SHA-256](archives/LAW-0196.sha256), extract and run bash LAW-0196/replay.sh with Lean 4.19.0, g++ 14 and the pinned Python environment.
