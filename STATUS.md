@@ -1,3 +1,11 @@
+# Unification status · LAW-0198
+
+See the [two-frequency photon bound](campaign/agent-a/LAW-0198-handoff.md) and run both included blocks separately. This exploratory extension is outside the main replay ZIP. The minimax error falls below 1% on refinement. It concerns externally driven currents.
+
+[Report](campaign/agent-a/studies/LAW-0198/README.md) · [Ten sectors](campaign/agent-a/studies/LAW-0198/joint.md) · [Challenges](campaign/agent-a/studies/LAW-0198/audit.md) · [Evidence](docs/evidence-law-0198.md) · [Next](campaign/agent-a/studies/LAW-0198/next.md)
+
+A compact matter square resolves the linear instability within a canonical completion. Static work and the photon spectrum leave the transverse residue unconstrained. Matching it to the electric kernel greatly improves projected moving binding, but the energy-dependent comparison misses 1% at all five settings. One wire has no induced transverse magnetic stiffness. Predict the residue and use a consistent energy-dependent charged and neutral reduction next. Separate count and echo gates still disagree. No empirical identification. Manuscript on hold.
+
 # Unification status · LAW-0197
 
 [Report](campaign/agent-a/studies/LAW-0197/README.md) · [Ten sectors](campaign/agent-a/studies/LAW-0197/joint.md) · [Challenges](campaign/agent-a/studies/LAW-0197/audit.md) · [Evidence](docs/evidence-law-0197.md) · [Next](campaign/agent-a/studies/LAW-0197/next.md)

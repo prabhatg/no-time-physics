@@ -1,0 +1,3 @@
+# Balanced split attack following first scores
+
+The 0+2 threshold has two degenerate allocations. On the strongest full-sea sample (h=1, primary t) and its same-t no-sea control, add an antiperiodic seam for both species. This puts P=1 on each charge grid while keeping P=2 on the pair grid. Freeze all couplings, measure the new vacuum and moving threshold and compare B2 with the periodic B0. Use this intervention to expose regulator dependence if ordering reverses or relative B2 changes by over 10%. New boundary conditions change the local record ensemble. No equivalence to the infinite-size correction assumed. Exploratory after the primary scores.

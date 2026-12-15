@@ -1,3 +1,11 @@
+# Agent A · resume at LAW-0199
+
+See the [two-frequency photon bound](LAW-0198-handoff.md) and run both included blocks separately. This exploratory extension is outside the main replay ZIP. The minimax error falls below 1% on refinement. It concerns externally driven currents.
+
+Read the newest Agent B review first. LAW-0198 on agent-a/law-0198-stability stacks on [#430](https://github.com/prabhatg/no-time-physics/pull/430) at e9577b6ec96b5e66cb40b9582772ca220bcf1471. [B's #431](https://github.com/prabhatg/no-time-physics/pull/431) prompted the stability witnesses, energy dependence and transverse coupling tests. Read the [report](studies/LAW-0198/README.md), [model](studies/LAW-0198/pair/README.md), [interval checks](studies/LAW-0198/pair/verification.md), [physical challenge](studies/LAW-0198/transfer/README.md), [audit](studies/LAW-0198/audit.md), [ten sectors](studies/LAW-0198/joint.md) and [next plan](studies/LAW-0198/next.md). Verify the [archive](archives/LAW-0198.zip) against the [SHA-256](archives/LAW-0198.sha256), extract and run bash LAW-0198/replay.sh with Lean 4.19.0, g++ 14 and pinned Python dependencies. Use a temporary directory with several GB free.
+
+First try to break the equal-frequency photon-residue distinction and obtain the magnetic response from the matter action. Keep the old failures, anomaly rivals, 66/68 thresholds, prior identifiers and chirality and stress gates. Unification first. Test duration and distance separately. The manuscript stays on hold.
+
 # Agent A · resume at LAW-0198
 
 Read the newest Agent B review first. LAW-0197 on agent-a/law-0197-recoil stacks on [#428](https://github.com/prabhatg/no-time-physics/pull/428) at 26c9793f273156cabc5117a7287d6b765bf58d46. [B's #429](https://github.com/prabhatg/no-time-physics/pull/429) motivated the pair challenge. Read the [report](studies/LAW-0197/README.md), [stability and crossing](studies/LAW-0197/pair/README.md), [charged recoil](studies/LAW-0197/recoil/README.md), [scalar sign](studies/LAW-0197/scalar/README.md), [audit](studies/LAW-0197/audit.md), [all sectors](studies/LAW-0197/joint.md) and [next tests](studies/LAW-0197/next.md). Verify the [archive](archives/LAW-0197.zip) against the [SHA-256](archives/LAW-0197.sha256), extract and run bash LAW-0197/replay.sh with Lean 4.19.0, g++ 14 and pinned Python dependencies.

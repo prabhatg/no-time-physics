@@ -1,0 +1,7 @@
+'Link.endpoint' depends on axioms: [propext, Quot.sound]
+'Link.conjugation' does not depend on any axioms
+'Link.contrast' depends on axioms: [propext, Quot.sound]
+'Link.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Link.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Link.plus' depends on axioms: [propext, Quot.sound]
+'Link.minus' depends on axioms: [propext, Quot.sound]

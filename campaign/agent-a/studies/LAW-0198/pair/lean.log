@@ -1,0 +1,5 @@
+'Compact.positive' does not depend on any axioms
+'Compact.linkFloor' does not depend on any axioms
+'Compact.unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Compact.ward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Compact.rootError' depends on axioms: [propext, Quot.sound]

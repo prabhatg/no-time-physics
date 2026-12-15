@@ -1,0 +1,5 @@
+# Supplemental backreaction discriminator
+
+After seeing nonzero Z in sea.py, before solving any coupled mode. Keep all original cubes plus the W=16 refinement. Use e²=1/8, transverse physical area (aL)², one complex wire species. Quantize the same transverse free oscillator modes as LAW-0197, remove the zero mode. Retain the whole second variation of the matter determinant at zero applied phase with arbitrary frequency and all transverse mode mixing at fixed axial index zero. Neither photon loops nor higher vertices enter this quadratic test. Use no moving levels to fit the speed.
+
+Predict a bright/dark split of the first transverse shell. Predict fractional bright softening strictly between 10⁻⁹ and 10⁻⁵ (well inside 1% tolerances) and dark modes exactly untouched. Require a root bracket narrower than 10⁻⁹. Turning off matter must erase the split. Test a contact-free linearized rival for spurious static instability by comparison to the free stiffness. Report either sign. For the seagull computation independently evaluate a second-derivative transfer with half-angle variables.

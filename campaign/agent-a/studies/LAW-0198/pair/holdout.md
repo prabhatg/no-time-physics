@@ -1,0 +1,1 @@
+After looking at the L=384 scan at .8,1,1.1,1.2,1.3, bracket the first indicated average crossing using 1.052 and 1.054, delayed crossing with 1.063 and 1.065. Exploratory transfer check at the average bracket midpoint 1.053, still with g=1. Does the P=2 adjustment also land within .01 at 1 and 3? Keep this transfer separate from independent baselines.

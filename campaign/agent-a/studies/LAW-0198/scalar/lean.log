@@ -1,0 +1,5 @@
+'Ring.translation' depends on axioms: [propext]
+'Ring.split' depends on axioms: [propext, Quot.sound]
+'Ring.edge' depends on axioms: [propext, Quot.sound]
+'Ring.floor8' depends on axioms: [propext, Quot.sound]
+'Ring.residual' depends on axioms: [propext, Quot.sound]
