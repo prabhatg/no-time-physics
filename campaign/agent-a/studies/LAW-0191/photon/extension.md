@@ -1,0 +1,1 @@
+Following the first axial scan, bound tilted velocities at 1.03 and 1.06 with full Hessians and interpolate a tilted root inside. Extend the earlier jet prediction to mixed β₀ with an independent formula. Include a block monotonicity argument and algebra checks. These are follow-ups.

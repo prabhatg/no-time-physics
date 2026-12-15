@@ -1,3 +1,9 @@
+# Unification status · LAW-0191
+
+[Report](campaign/agent-a/studies/LAW-0191/README.md) · [Certificates](campaign/agent-a/studies/LAW-0191/certificate.md) · [Common orders](campaign/agent-a/studies/LAW-0191/joint.md) · [Evidence](docs/evidence-law-0191.md) · [Next](campaign/agent-a/studies/LAW-0191/next.md)
+
+The finite-N neutral signal has a certified upper bound relative to a bare energy. The induced finite part leaves binding free. Positive affine fermions exist with an initial-data region, yet cannot retain a fixed component norm in all frames. The causal open determinant cannot generate the photon. Test a measured moving gap against a dynamical current next. The long-distance charge, a gravitational law and absolute time and distance are unresolved. Manuscript on hold.
+
 # Unification status · LAW-0190
 
 [Bound pair](campaign/agent-a/studies/LAW-0190/README.md) · [Evidence](docs/evidence-law-0190.md) · [Next tests](campaign/agent-a/studies/LAW-0190/next.md)

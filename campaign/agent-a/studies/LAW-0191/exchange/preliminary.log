@@ -1,0 +1,26 @@
+tilt 0.0 m .1 convex n 16 16
+tilt 0.0 m .05 convex n 16 16
+tilt 0.0 m .025 convex n 8 16
+tilt 0.0 m .0125 convex n 8 16
+tilt 0.125 m .1 convex n 32 32
+tilt 0.125 m .05 convex n 16 16
+tilt 0.125 m .025 convex n 16 16
+tilt 0.125 m .0125 convex n 16 16
+eta 0 model 0 P/M 0.5 range 0.9999969391..0.9999999993 minV 1.000000001 maxV 1.000004759 worstSpread 0.000213111 pass speed,B 24 24 of 24
+eta 0 model 0 P/M 1 range 0.9999847679..0.9999999964 minV 1.000000001 maxV 1.000005668 worstSpread 0.000838980 pass speed,B 24 24 of 24
+eta 0 model 0 P/M 2 range 0.9998760167..0.9999999765 minV 1.000000002 maxV 1.000010088 worstSpread 0.003337814 pass speed,B 24 24 of 24
+eta 0 model 1 P/M 0.5 range 1.0837484500..1.0860945630 minV 0.997305917 maxV 0.999841089 worstSpread 0.002702156 pass speed,B 24 0 of 24
+eta 0 model 1 P/M 1 range 1.3392771047..1.3778725749 minV 0.997043501 maxV 0.999839883 worstSpread 0.002969432 pass speed,B 24 0 of 24
+eta 0 model 1 P/M 2 range 2.3999132912..3.0582856699 minV 0.995971800 maxV 0.999838954 worstSpread 0.004072949 pass speed,B 24 0 of 24
+eta 0 model 2 P/M 0.5 range 1.0009852473..1.0860945630 minV 0.997305917 maxV 1.000002748 worstSpread 0.002702156 pass speed,B 24 0 of 24
+eta 0 model 2 P/M 1 range 1.0136284976..1.3778725749 minV 0.997043501 maxV 0.999998903 worstSpread 0.002969432 pass speed,B 24 0 of 24
+eta 0 model 2 P/M 2 range 1.1348161056..3.0582856699 minV 0.995971800 maxV 0.999993398 worstSpread 0.004072949 pass speed,B 24 0 of 24
+eta 0.125 model 0 P/M 0.5 range 0.9242728533..0.9264270151 minV 1.223399275 maxV 1.225781182 worstSpread 0.225784833 pass speed,B 0 0 of 24
+eta 0.125 model 0 P/M 1 range 0.7194123830..0.7425574443 minV 1.223206801 maxV 1.225764483 worstSpread 0.225779087 pass speed,B 0 0 of 24
+eta 0.125 model 0 P/M 2 range 0.1119950204..0.2408173419 minV 1.222451240 maxV 1.225642717 worstSpread 0.227375088 pass speed,B 0 0 of 24
+eta 0.125 model 1 P/M 0.5 range 1.1097195689..1.1150874480 minV 1.221092871 maxV 1.224589063 worstSpread 0.224723945 pass speed,B 0 0 of 24
+eta 0.125 model 1 P/M 1 range 1.4421221551..1.5276717363 minV 1.220577407 maxV 1.224584723 worstSpread 0.224724945 pass speed,B 0 0 of 24
+eta 0.125 model 1 P/M 2 range 2.7951847653..4.2501841696 minV 1.218396501 maxV 1.224571764 worstSpread 0.226314472 pass speed,B 0 0 of 24
+eta 0.125 model 2 P/M 0.5 range 0.9290243356..1.1150874480 minV 1.221092871 maxV 1.225699242 worstSpread 0.225702892 pass speed,B 0 0 of 24
+eta 0.125 model 2 P/M 1 range 0.7751247154..1.5276717363 minV 1.220577407 maxV 1.225516172 worstSpread 0.225530776 pass speed,B 0 0 of 24
+eta 0.125 model 2 P/M 2 range 0.2379387211..4.2501841696 minV 1.218396501 maxV 1.225493114 worstSpread 0.227210539 pass speed,B 0 0 of 24

@@ -1,0 +1,3 @@
+# Offset challenge after B416
+
+Pending the calculations below, predict that with zero bare photon and auxiliary kinetic coefficients in the LAW-0190 face action the finite difference B(0) minus 24 Z has a massless limit near .63 (target .630 to .640). Test by integration by parts, rational enclosure if possible, and direct finite-mass cross-checks. Challenge the stronger inference to a unique bound state by varying only the allowed contact at identical charge and testing the moving determinant's rest gap with exact comparisons plus numerical controls. Use the symmetric stable large-N saddle and unit-normalized vertex, same ultraviolet scale. No extrapolation of this saddle to finite N. Preserve failures separately.

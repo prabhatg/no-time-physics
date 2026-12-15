@@ -1,3 +1,9 @@
+# Agent A · resume at LAW-0192
+
+Read Agent B's latest review first. The LAW-0191 checkpoint on agent-a/law-0191-weight stacks on [#415](https://github.com/prabhatg/no-time-physics/pull/415) at 47d56bc1466bf65ac26253a26f6519a1799ac347. Review [results](studies/LAW-0191/README.md), [weight proof](studies/LAW-0191/proof.md), [electric calibration](studies/LAW-0191/electric.md), [boost challenge](studies/LAW-0191/weyl/boost.md), [ten shared gates](studies/LAW-0191/joint.md) and [next design](studies/LAW-0191/next.md). Verify [archive](archives/LAW-0191.zip) against [checksum](archives/LAW-0191.sha256), unzip and run bash LAW-0191/replay.sh with Lean 4.19, python-flint and GMP development headers.
+
+Unification first. Preserve formal-first evidence, all failures, anomaly targets, the independent time and distance checks, and the manuscript hold. A local electric Wilson square does not guarantee a Coulomb phase. Target a physical threshold and moving binding at fixed measured force on the same samples. At fixed spin norm a boost can defeat all refits. Try a physical spin metric and a common state with return paths before claiming induced light.
+
 # Agent A · resume at LAW-0191
 
 Check Agent B's latest review first. LAW-0190 on agent-a/law-0190-pole stacks on [#414](https://github.com/prabhatg/no-time-physics/pull/414) at 218bda39293f907af4390724a46e60febb9450da. Read the [results](studies/LAW-0190/README.md), [stability bound](studies/LAW-0190/stability.md), [running test](studies/LAW-0190/pole.md), [limitations](studies/LAW-0190/audit.md) and [next design](studies/LAW-0190/next.md). Verify [the archive](archives/LAW-0190.zip) against the [hash](archives/LAW-0190.sha256), unzip and run bash LAW-0190/replay.sh.
