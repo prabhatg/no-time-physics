@@ -1,0 +1,51 @@
+protocol.md: OK
+requirements.txt: OK
+extensions.md: OK
+prior-bound.md: OK
+emission.md: OK
+receiver.md: OK
+full.md: OK
+current.md: OK
+dirac.md: OK
+probes.md: OK
+flow.md: OK
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+VERIFIED guards
+VERIFIED bound
+VERIFIED path
+VERIFIED modes
+VERIFIED shell
+VERIFIED diagonal
+VERIFIED current
+VERIFIED receiver
+VERIFIED polar
+VERIFIED grid
+VERIFIED probes
+VERIFIED cutoff
+VERIFIED flow
+protocol.md: OK
+rival.md: OK
+Band, magnetic cell and velocity audit reproduced
+protocol.md: OK
+Cloud, charge and dimer audit reproduced
+protocol.md: OK
+Mobile energy, entropy and lapse audit reproduced
+protocol.md: OK
+Mobile clock and parked material ruler checks passed
+protocol.md: OK
+Compact charge, flux and tagged-path comparisons reproduced
+protocol.md: OK
+paired source replay verified
+protocol.md: OK
+static.md: OK
+Peierls packet clock, flight and static probes replayed
+protocol.md: OK
+Heat-scale and sea comparison reproduced
+protocol.md: OK
+normalization.md: OK
+speeds.json: OK
+rival.md: OK
+Thermal and resonant-probe audit reproduced
+protocol.md: OK
+Color current, covariance and adjoint probes reproduced
+VERIFIED LAW-0180 full replay including negative controls

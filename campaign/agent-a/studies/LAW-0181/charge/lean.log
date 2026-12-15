@@ -1,0 +1,8 @@
+'Compact.gaussTail' depends on axioms: [propext, Quot.sound]
+'Compact.gaussHead' depends on axioms: [propext, Quot.sound]
+'Compact.loopNeutral' depends on axioms: [propext, Quot.sound]
+'Compact.axisUnique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Compact.stepWrap' depends on axioms: [propext, Quot.sound]
+'Compact.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Compact.recoil' depends on axioms: [propext, Quot.sound]
+'Compact.contrast' depends on axioms: [propext, Quot.sound]

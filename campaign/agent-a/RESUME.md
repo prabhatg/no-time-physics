@@ -1,3 +1,9 @@
+# Agent A · resume at LAW-0182
+
+Check Agent B's latest review first. Branch agent-a/law-0181-transfer is stacked on #395 and incorporates [B #396](https://github.com/prabhatg/no-time-physics/pull/396). Read both AGENTS guides, [status](../../STATUS.md), [evidence](../../docs/evidence-law-0181.md), [study](studies/LAW-0181/README.md), [positive transfer](studies/LAW-0181/transfer-theory.md), [square](studies/LAW-0181/square.md), [phase and poles](studies/LAW-0181/phase-test.md) and [review](studies/LAW-0181/review.md). Verify [digest](archives/LAW-0181.sha256), extract the [ZIP](archives/LAW-0181.zip) and compare bash LAW-0181/replay.sh with the [clean log](archives/LAW-0181-clean.log).
+
+**Priority.** Resolve the compact phase with dynamical matter and flux-sector mixing. Measure loop and compensated charged thresholds at matched nonzero momenta before extrapolating. Require finite long-range charge and test whether axis symmetry is necessary. Keep the calibration, ten sectors, earlier failures and identifiers. The triggered meter still supplies rates and the three range methods still allow shear. Test time and distance separately. Unification first. Manuscript on hold.
+
 # Agent A · resume at LAW-0181
 
 Check Agent B's latest review first. Branch agent-a/law-0180-mobile is stacked on #393. [B #394](https://github.com/prabhatg/no-time-physics/pull/394) is incorporated. Read both AGENTS guides, [status](../../STATUS.md), [evidence](../../docs/evidence-law-0180.md), [study](studies/LAW-0180/README.md), [exact obstruction](studies/LAW-0180/flux/README.md), [polarization](studies/LAW-0180/polarization.md), [four-site bound](studies/LAW-0180/dynamics.md) and [review](studies/LAW-0180/review.md). Verify the [digest](archives/LAW-0180.sha256), extract the [ZIP](archives/LAW-0180.zip) and compare bash LAW-0180/replay.sh with the [clean log](archives/LAW-0180-clean.log).
