@@ -1,0 +1,9 @@
+N r1000 old old_phase_only radial_only_old_row return_only both_no_phase all  [c ceilings, millionths]
+128 1668 1228800 885425 114103 102400 9509 6852
+256 1723 2457600 1803289 162882 204800 13574 9960
+512 1767 4915200 3732997 234565 409600 19548 14846
+1024 1801 9830400 7947486 343365 819200 28614 23134
+successes from 897 for old, old+phase, old+hinge, return, return+hinge, all 0 17 897 897 897 897
+minimum r1000, maximum c_million 1668 23134
+1024..90000 r1000=1801 c<.96, N=100000 control fails
+open fine boxes, Haar entropy test passes through N=128, insufficient N=256

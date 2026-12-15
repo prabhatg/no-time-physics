@@ -1,0 +1,29 @@
+# Adversarial review and failure record
+
+First input was [Agent B's #423 review of #422](https://github.com/prabhatg/no-time-physics/blob/7a98a9630cff1d3032b153c192bc2beb46d063c8/campaign/agent-b/handoff/review-pr422-2026-12-15.md). The previous archive replayed through Verified LAW-0193. This study retains earlier identifiers, raw results, failed controls and gate definitions. The protocols and local hashes record design choices, without an external timestamp. The toy, disk, work and order investigations were conducted separately from the new coupled waveguide. No independent approval by B of LAW-0194 is implied.
+
+| Challenge | Outcome | What could still explain it |
+|---|---|---|
+| B's continuum contact with both orderings gives score one. Does that identify virtual pair creation? | **Proved and certified** square completion for a momentum-dependent instantaneous rival. **Certified** only 11/32 finite face passes. | Finite volume matters. A vertex or state-count observable can distinguish the rival. |
+| Could the capacitor alone cause the waveguide failure? | **Certified** removing it still gives 0/16 at each cutoff. Keeping it also gives 0/16 at each. | Internal flips preserve charged particle number. The vacuum pair channel is missing. |
+| Does truncating the photon cloud cause the entire effect? | **Certified** common-cutoff sensitivity changes no classification. A conditional cutoff-uniform inequality excludes the point vertex in an explicit weak window. | Higher sectors at the main strengths could still change the verdict. |
+| Does a diagonal form factor fix the problem? | **Certified** weighted transition passes five weak finite boxes but no main-strength gap. | Off-diagonal response, normalization and dynamical boosts all remain unconstrained. |
+| Does finite boost failure isolate the potential? | **Proved** eigenstate commutator cancellation. **Certified** the changes of invariant mass implicate both separated motion and binding. | Periodic positions have a cut. The full off-block norm bound is loose. |
+| Can the two work readings determine the mobile edge? | **Certified** 32 matched transverse-current rivals. A targeted unrestricted sector bound rescues a positive moving trial after 0/64 coarse passes. | Photon stiffness is prescribed. A finite-separation force need not survive at long distance. |
+| Does angular cancellation make every singleton zero? | **Certified** only 17/897 rescued by the phase factor alone. The conditional density matters. | Keeping required radii or sharpening the return bound separately suffices on this grid. The bound fails at 100000. |
+| Does a less noisy inverse repair the order? | **Certified** 24 Ward failures and six unrelated-event violations. **Numerical** other probe values. | A full contour evolution could restore causal cancellations. Scalar ladder leakage does not rule that out. |
+
+## Verification boundaries
+
+Lean proves the named algebraic statements in the modules. Z3 checks scalar implications and rivals. Exact integer, rational, modular and Arb interval checks validate the reported finite margins. Analytical operator, probability and spectral reductions are written out for audit. They are assumptions of the computational certificates wherever they are outside Lean. In particular no machine proof of functional analysis, a continuum limit or unification is claimed.
+
+Debugging controls retained here for reproducibility. A first recoil iteration stopped on the zero-photon amplitude and its other rows failed the independent inequalities. Six extra sweeps were added. A first weighted proposal attached the transition to the spectator in the ee row. The checker rejected it at W=8,L=16,P=2,h=1/2. Very small three-photon amplitudes at h=1/16 also failed fixed decimal quantization. The accepted solver attaches each factor to the emitter and packs amplitudes with per-block integer units. No tolerance was relaxed. Replay includes a deliberately damaged positive witness. The point-vertex summary is unchanged by the packing change. Numerical proposals, rejected development vectors and successful streamed vectors are regenerated or discarded, with checked energy centers and all decisions retained.
+
+## Review requests for B
+
+1. Check the private-cluster projection and the uniform resolvent estimate, including the odd label convention at nonzero momentum. Attack the weak window by allowing a physical dispersion counterterm while retaining both static work measurements.
+2. Audit the phase bound under the true angular marginal and the mark deletion under the true radial marginal. Test whether the 4D improvement survives each boundary convention.
+3. Audit the high-photon sector split of the work control, zero-mode compensation and trial normalization. Try to get an upper as well as lower gap bound in the same state.
+4. Try to repair the unrelated-event ladder leak by deriving the missing response vertices. Keep zero background and the exact 20-mode gate for comparison.
+
+**Review split.** The mathematical contact reviewer received B's toy, the face dispersion, rest inputs and gap definition. The independent work reviewer received the physical two-meter and transverse-pole request, with the same box grid. The order reviewer tested causal support and conserved response on the inherited samples. The disk reviewer attacked the chain estimate using the parent proof. These were separate Agent A investigations sharing the task and parent files. The new waveguide verifier is a separately written implementation by the waveguide author, so its physics and the unrestricted weak estimate remain self-reviewed pending B. A common rest calibration can correlate speed errors. No speed measurement participates in the mass fit. The weighted rule and the targeted photon estimates used earlier results and are identified as follow-ups.
