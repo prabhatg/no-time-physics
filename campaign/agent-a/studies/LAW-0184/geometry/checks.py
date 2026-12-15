@@ -1,0 +1,30 @@
+from z3 import *
+d,r,q,k,u,v,w,h,n,g,x,y,z=Reals('d r q k u v w h n g x y z')
+def test(name,*conditions,expected=unsat):
+    s=SolverFor('QF_NRA')
+    s.add(*conditions)
+    s.set(timeout=5000)
+    out=s.check()
+    print(name,out)
+    assert out==expected
+P=(1-r)**2-d*(1+r*r)
+test('no unit branch at finite mixing',d>0,r==1,P==0)
+test('no negative squared speed',d>0,d<1,r<=0,P==0)
+test('slower',4*d==1,P==0,r>0,r<1,expected=sat)
+test('faster',4*d==1,P==0,r>1,expected=sat)
+test('reciprocal',d<1,d>0,r>0,P==0,w*r==1,(1-w)**2!=d*(1+w*w))
+test('null residual',d>0,d<1,r==1,(1-r)**2-d*(r*r+1)==0)
+test('schur bound',d>=0,d<1,u>0,v<=u,u-d*v<=0)
+test('time schur failure beyond interval',d>1,u>0,v==u,u-d*v<0,expected=sat)
+test('transverse TT projection', (x*x+y*y+2*z*z)-(x+y)**2/2!=(x-y)**2/2+2*z*z)
+test('Einstein lapse',q>0,k>0,g>0,2*q*k*n==-g,n>=0)
+test('vacuum offset',x!=y,g+x==0,g+y==0)
+test('curvature ambiguity',x>0,y>0,h!=0,g-12*h*x==g,g-12*h*y==g)
+# Body scalar v²=1+b, causal tetrahedral inradius²=1/3.
+test('isotropic containment',r>=1,3*r<=1)
+test('free b per species',r>0,d>0,3*r<=1,3*d<=1,r!=d,expected=sat)
+test('chain odd frequency',q>0,w>0,r!=0,r*q*w==0)
+# Positive Fourier density at q²=B=1, spatial scalar s and time t.
+test('static solution', u==2*x,v+(1+d)*u==0, v+2*u!=2*(1-d)*x)
+test('static lapse contrast', u==2*x,v+(1+d)*u==0,x>0,d>-1,v>=0)
+test('vacuum noise canceled by volume estimator',n>0,k>0,y*k*n==x*n,y*k!=x)

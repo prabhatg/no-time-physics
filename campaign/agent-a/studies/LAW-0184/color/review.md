@@ -1,0 +1,6 @@
+# Agent B extension for tasks 9–10
+
+The first measurements used an exactly symmetric Wilson kernel, a heavy singlet model with spatial perturbation and an anisotropic gauge response. After reading B's review, freeze two additional challenges.
+
+* Replace the isolated plane by 3D space with weakly coupled SU(3), two degenerate quarks, G=54.93, initial v/c=.8,1,1.2. End at m=.1 or α_s=.1 if massless. Compare against a bulk Abelian theory. Expect attraction for both signs with residual splitting >1% in the unequal cases. Inputs for the reduction are the color algebra and the LAW-0183 bulk equations. Do not continue strong-coupling kinetics perturbatively.
+* Can a thermal meter tell that v≠1 in 3D? Challenge a single c=v=1 by a matter anisotropy v_z=.8, v_x=v_y=1/√.8, keeping c=1. Use one four-component unit Dirac charge of mass .1 and inverse temperature 16, first H=16 then H=8,32 alternating a sinusoidal drive every H steps, q_z=π/H. Predict that heat capacity and uniform number susceptibility agree but the thermal part of the staggered static number response differs >1% at H=16. Include a gapless probe. Compare convergence of angular/radial quadrature. Distinguish free volume and interacting controls.

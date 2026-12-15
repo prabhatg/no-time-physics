@@ -1,4 +1,12 @@
-# Unification status · LAW-0183
+# Unification status · LAW-0184
+
+[Three-dimensional charge and the shared-speed test](campaign/agent-a/studies/LAW-0184/README.md) · [Evidence](docs/evidence-law-0184.md) · [Open challenges](campaign/agent-a/studies/LAW-0184/audit.md)
+
+The proposed order supplies signed permutations. With a symmetric state they protect the leading kinetics of a standard single Dirac field and photon. A different multiplet or additional gravity modes can evade this result. A wall-free compact model has charge motion along all three axes, with a changed charge lattice, separated starts and unresolved limiting speed. A transfer direction is still supplied. Neither time nor distance is derived in full. The manuscript stays on hold.
+
+## Previous checkpoint
+
+### Unification status · LAW-0183
 
 [Ten sectors](campaign/agent-a/studies/LAW-0183/README.md) · [Evidence](docs/evidence-law-0183.md) · [Next tests](campaign/agent-a/studies/LAW-0183/audit.md)
 
