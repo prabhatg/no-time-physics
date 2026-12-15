@@ -1,0 +1,37 @@
+== 1. Verlinde-Zurek chain, rederived (l^2 = 8 pi G, natural units) ==
+  <dM^2> = l**(-2), <dK^2>/<K> = 2
+  dL^2/L^2 = -8 Phi = l/(pi*L)
+
+== 2. Poisson horizon bits: c nats per element ==
+  dL^2/L^2 = sqrt(2)*sqrt(c)*l/(2*pi*L)  (c = 2 reproduces Verlinde-Zurek; c = 1 gives 1/sqrt 2 of it)
+  So the noise amplitude measures sqrt(c), the entropy carried by one discrete horizon element.
+
+== 3. Sizes ==
+  reduced Planck length l = 8.1027e-35 m
+  1 m bench, c=1: rms dL = 4.271e-18 m, strain rms 4.271e-18
+  1 m bench, c=2: rms dL = 5.079e-18 m, strain rms 5.079e-18
+  Holometer arm 39 m, c=1: rms dL = 2.667e-17 m, strain rms 6.838e-19
+  Holometer arm 39 m, c=2: rms dL = 3.172e-17 m, strain rms 8.132e-19
+  LIGO arm 4 km, c=1: rms dL = 2.701e-16 m, strain rms 6.752e-20
+  LIGO arm 4 km, c=2: rms dL = 3.212e-16 m, strain rms 8.030e-20
+  strain power per unit bandwidth ~ (dL/L)^2 * L/c = l/(pi c) = 8.60e-44 /Hz, independent of L
+  Holometer reached 5.39e-44 /Hz for correlated signals between two interferometers;
+  Verlinde and Zurek say their signal is suppressed in that cross-correlation, so this is not an exclusion.
+
+== 4. Volume count used locally would be excluded at once ==
+  L = 1 m: curvature fluctuation ~ 1/L^2, so dL/L ~ order one. Excluded by every interferometer.
+  L = 4000 m: curvature fluctuation ~ 1/L^2, so dL/L ~ order one. Excluded by every interferometer.
+  Hence the volume count can only fix one global number per history (unimodular Lambda),
+  never independent local curvature. That is exactly how unimodular gravity treats Lambda.
+
+== 5. Area count used globally does not give Lambda ==
+  area count on the Hubble horizon: delta rho ~ M_P H^3 = 7.39e-72 eV^4
+  volume count (everpresent Lambda): rho ~ M_P^2 H^2 = 3.73e-11 eV^4 (observed dark energy about 2.5e-11)
+  ratio 2.0e-61: the area channel is 60 orders too small for Lambda
+
+== 6. Division of labor ==
+  global element count  -> Lambda magnitude (one number per history, conjugate to four-volume time)
+  local horizon links   -> horizon entropy, Einstein equation (Jacobson), modular time, lab length noise
+  both noises act through the metric, so they compose (p = 2, coherent within a diamond)
+  open numbers: Lambda coefficient, nats per link c, link density per area; entropy = A/4G fixes one,
+  so a measured interferometer amplitude plus Lambda would over-determine the model: a real test.
