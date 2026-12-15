@@ -1,0 +1,3 @@
+# Longer axis for the static-source question in review 409
+
+Additional test, after seeing the small-volume scores. Extend only one spatial length to six coarse steps. Periodic 6×2×2×4, 768 initial sweeps, then same sampling and operators along the long axis. Estimate Wilson loops for R=1,2,3 and t=1,2. Also integrate the orbit of each temporal link on the loop under a finite subgroup, under pure Wilson only. Add back the measured determinant correction to the loop. Compare screened static-pair lag 1 with lag 2 and with twice the static-light lag. Do not identify a ground-state potential unless ratios at both lags resolve and are consistent and there is evidence excluding excited states and thermal images.

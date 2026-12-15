@@ -1,0 +1,50 @@
+protocol.md: OK
+common.py: OK
+prior/cell.py: OK
+../LAW-0187-records.zip: OK
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Reproduced beta 2 streams and every measurement
+Reproduced beta 4 streams and every measurement
+Verified neutral matrix, shells and photons
+Verified mobile
+design.md: OK
+latent.py: OK
+cone.cpp: OK
+addition.md: OK
+further.md: OK
+isolate.py: OK
+0.bin: OK
+1.bin: OK
+meter checks passed
+Verified meters
+4 0 96 done
+4 1 96 done
+2 0 96 done
+2 1 96 done
+4 0 96 done
+4 1 96 done
+4 0 96 done
+4 1 96 done
+Verified LAW-0187 SU(3) control
+Verified color
+protocol.md: OK
+Gravity replay passed
+Verified gravity
+design.md: OK
+extension.md: OK
+Retarded checks reproduced
+Verified control
+protocol.md: OK
+raw-primary-below-by-.01 12
+within-.01 raw 4 of 24
+within-.01 equal 8 of 24
+threshold matches 24 max absolute speed error 1.51e-08
+C++ free absolute agreement <1e-7
+Verified pairs
+protocol.md: OK
+extension.md: OK
+Verified dipole, energy-shell, twist and erasure audit
+Verified records
+Verified vacuum
+Verified prior
+Verified LAW-0187

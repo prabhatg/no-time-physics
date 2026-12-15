@@ -1,0 +1,3 @@
+# Exploratory test after observing local pair and dressing scores
+
+Test if momentum partition, rather than a second limiting speed, biases the neutral gap. Compute two independently moving, separately momentum-projected charged waves in the spatial Coulomb prescription. Use one leg at rest for odd total labels 100 and 110, opposite constituent wave vectors in the complex-conjugate convention for 200 and 220. Require residual phases to cancel pointwise in the neutral product. Predict reduced local excitation energy at lag 2, distinguish equal sharing from the free odd partition, compare matched total 110 at L4 with 220 at L8. No binding claim from short-time energies. Run first 48 histories of every start. Calibrate against free propagators and Jensen inequality.
