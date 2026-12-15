@@ -1,0 +1,38 @@
+Lehmann, density, both Ward tests, rival 0 pass
+Lehmann, density, both Ward tests, rival 0.5 pass
+Lehmann, density, both Ward tests, rival 1.5 pass
+Lehmann, density, both Ward tests, rival (1.99+0.1j) pass
+Lehmann, density, both Ward tests, rival 2.1 pass
+Lehmann, density, both Ward tests, rival 3 pass
+Lehmann, density, both Ward tests, rival (4+0.1j) pass
+Lehmann, density, both Ward tests, rival 5 pass
+Lehmann, density, both Ward tests, rival 2j pass
+Phi, 1x unit, 4x unit, double and 3 neutral, extra path
+0.000000000 0.000000000 0.000000000 0.000000000 0.000000000
+0.010000000 0.000006250 0.000025000 0.000025000 0.000006250
+0.500000000 0.015604666 0.062418662 0.062175157 0.016559807
+1.570796327 0.152240935 0.608963740 0.585786438 0.228361402
+3.141592654 0.585786438 2.343145751 0.000000000 1.171572875
+6.283185307 0.000000000 0.000000000 0.000000000 0.000000000
+bias, imbalance, linear
+0 0.000000000 0.0
+0.01 -0.004999938 -0.005
+0.5 -0.242535625 -0.25
+1 -0.447213595 -0.5
+2 -0.707106781 -1.0
+4 -0.894427191 -2.0
+transient 0.01 peak 0.16412894 error 0.00000559
+transient 0.001 peak 0.16412931 error 0.00000006
+SU 2 all 9 generator pairs pass
+SU 3 all 64 generator pairs pass
+copies, variance, probability of exact neutrality at one vertex
+1 2.25 0.258103609
+2 4.5 0.185257136
+4 9.0 0.131984296
+16 36.0 0.066365445
+64 144.0 0.033229562
+U, neutral split exact, leading
+4 0.4721359550 0.5000000000
+16 0.1245154966 0.1250000000
+64 0.0312423743 0.0312500000
+256 0.0078123808 0.0078125000

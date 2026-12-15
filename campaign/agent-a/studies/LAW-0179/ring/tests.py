@@ -1,0 +1,20 @@
+import z3 as z
+def check(title,status,*tests):
+    s=z.Solver()
+    s.add(*tests)
+    assert s.check()==status
+    print(title,status)
+a,b,j,k=z.Ints('a b j k')
+check('single hop',z.unsat,j!=0,a-j==a,b+j==b)
+check('opposite swap',z.sat,a==1,b==1,j==1,k==1,a-j+k==a,b+j-k==b)
+g,x,r,d,f,u,t=z.Reals('g x r d f u t')
+check('strict scalar curvature',z.unsat,g>0,t>0,g+t<=0)
+check('curl stiffness',z.unsat,d>0,4*f==d,f<=0)
+check('spectral Ward',z.unsat,g>0,g!=x,r*(g-x)==g,(1-r)*(g-x)+x!=0)
+check('electric sign',z.unsat,d>0,g>x,x>0,(g-x)*f==-d*x,f>=0)
+check('electric ceiling',z.unsat,g>0,t>0,(g+t)*f==t,z.Or(f>=1,f<=0))
+check('linear saturation',z.unsat,u>2,2*x==-u,x>=-1)
+check('compact saturation',z.sat,u==4,x*x*(4+u*u)==u*u,x<=0,x>=-1)
+check('neutral split',z.unsat,u>0,r>0,t>0,r*r==u*u+4*t,r<=u)
+check('suppression',z.unsat,u>0,r>0,t>0,r*r==u*u+4*t,(r-u)*u>=2*t)
+check('charge moment',z.sat,a==1,b==2,4*a*a==b*b,4*a*a*a*a!=b*b*b*b)

@@ -1,0 +1,41 @@
+protocol.md: OK
+requirements.txt: OK
+canonical.md: OK
+queue.md: OK
+alternative.md: OK
+battery.md: OK
+identity.md: OK
+surface.md: OK
+thermo.md: OK
+transfer.md: OK
+joint.md: OK
+follow.md: OK
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+VERIFIED stability
+VERIFIED flight
+VERIFIED covariance
+VERIFIED check
+VERIFIED budget
+VERIFIED clock
+VERIFIED vacuum
+VERIFIED surface
+VERIFIED echo
+VERIFIED rival
+VERIFIED joint
+VERIFIED controls
+protocol.md: OK
+Spectral review matches all three logs
+protocol.md: OK
+Energy and physical review reproduced
+protocol.md: OK
+correction.md: OK
+Passive incidence reader and adversarial controls reproduced
+protocol.md: OK
+induction replay passed
+protocol.md: OK
+contact and receiver audit reproduced
+protocol.md: OK
+slab.md: OK
+attack.md: OK
+Clock, order and adversarial profile replay passed
+VERIFIED joint tests, including preserved negative controls

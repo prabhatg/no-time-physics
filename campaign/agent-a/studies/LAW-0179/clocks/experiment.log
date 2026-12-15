@@ -1,0 +1,19 @@
+N mode faces w 1 0 4 2
+N mode faces w 1 2 64 4
+N mode faces w 2 0 8 2
+N mode faces w 2 1 2 2
+N mode faces w 2 2 128 4
+N mode faces w 2 3 2 4
+clock max abs frequency error 0.00545692
+vis 1 shots 147456 correct 120625 wrong 26831 Brier 0.12531766
+vis 0.5 shots 147456 correct 97441 wrong 50015 Brier 0.21820183
+vis 0 shots 147456 correct 73531 wrong 73925 Brier 0.25000000
+product phase mixture energy outside total 4 0.5
+product phase mixture energy outside total 4 0.5
+product phase mixture energy outside total 4 0.5
+constrained KKT and energy checks pass
+L 64 max abs held-out 0.8033615% nearest 9.5095426%
+L 128 max abs held-out 0.1616398% nearest 11.8065965%
+L 256 max abs held-out 0.1069225% nearest 12.0671257%
+pass 5 percent True
+L limit max abs held-out 0.0991257% nearest 12.1043250%
