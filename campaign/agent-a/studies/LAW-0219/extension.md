@@ -1,0 +1,3 @@
+# Held-out costs and symmetry tests
+
+After deriving the finite band density for the flat logarithmic allocation, test a second height allocation with half uniform logarithmic budget and half uniform linear budget on the same range. Forecast simultaneous quadratic noise power and order 2^J maximum gain per path. Try a fixed summable profile approaching the quadratic lower exponent. Bound the frequency range for recovering the third spectral moment under a chord cutoff, and develop an unweighted occupancy statistic at a fixed null-pair frame using little-group translations. Extend the independent-profile obstruction to many independent mixing layers and compare with both randomized dilation and the bare Poisson control. Keep analytical statements outside Lean explicit.

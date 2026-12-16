@@ -1,0 +1,3 @@
+# Test a stronger endpoint rival
+
+Following the first aperture separation, allow the compressed response to carry an additive signed J(0)−Re J(B) polarizability proportional to b² with arbitrary amplitude at each endpoint calibrated to the full signal at b=40. Keep the same aperture and reference at b=240. Test the normalized signed contrast D(40)−D(240)/36 which should cancel any such quadratic addition. Forecast separation larger than .001 for charge and .0005 for diagonal color allowing ±.001 error in each normalized reading. Keep the field geometry fixed, with only intensity changed. An arbitrarily nonlinear endpoint function is a wider rival.

@@ -1,0 +1,21 @@
+motion 0 extra 0 rad 0 loss False L/k [0.6363636364 +/- 3.64e-11] velocity [+/- 1.58e-45] midpoint residual [+/- 7.72e-46]
+motion 0 extra 0 rad .00025 loss False L/k [0.6 +/- 0.0438] velocity [+/- 0.0253] midpoint residual [+/- 0.0118]
+relative ruler, absolute speed, family risk [+/- 0.0116] [+/- 0.0253] [7.338082896e-119 +/- 4.19e-129]
+residual cap .01 False
+motion [0.8000000000 +/- 1e-15] extra 0 rad 0 loss False L/k [0.6363636364 +/- 3.64e-11] velocity [0.8000000000 +/- 1e-15] midpoint residual [+/- 8.67e-46]
+motion [0.8000000000 +/- 1e-15] extra 0 rad .00025 loss False L/k [0.6 +/- 0.0437] velocity [0.8 +/- 0.0449] midpoint residual [+/- 0.0117]
+relative ruler, absolute speed, family risk [+/- 0.0115] [+/- 0.0449] [5.267173495e-600 +/- 2.76e-610]
+residual cap .01 False
+motion [-0.2000000000 +/- 1e-15] extra 0 rad 0 loss False L/k [0.6363636364 +/- 3.64e-11] velocity [-0.2000000000 +/- 1e-15] midpoint residual [+/- 9.89e-46]
+motion [-0.2000000000 +/- 1e-15] extra 0 rad .00025 loss False L/k [0.6 +/- 0.0438] velocity [-0.2 +/- 0.0305] midpoint residual [+/- 0.0118]
+relative ruler, absolute speed, family risk [+/- 0.0117] [+/- 0.0305] [3.204667010e-45 +/- 2.49e-55]
+residual cap .01 False
+motion [0.8000000000 +/- 1e-15] extra .02 rad .00025 loss False L/k [0.6 +/- 0.0437] velocity [0.8 +/- 0.0449] midpoint residual [+/- 0.0482]
+relative ruler, absolute speed, family risk [+/- 0.0115] [+/- 0.0449] [2.118260358e-401 +/- 4.28e-411]
+motion 0 extra .02 rad .00025 loss False L/k [0.6 +/- 0.0438] velocity [+/- 0.0253] midpoint residual [+/- 0.0483]
+relative ruler, absolute speed, family risk [+/- 0.0116] [+/- 0.0253] [7.338082896e-119 +/- 4.19e-129]
+motion [0.8000000000 +/- 1e-15] extra 0 rad 0 loss True L/k [0.6331520833 +/- 4.68e-11] velocity [0.7898829714 +/- 2.69e-11] midpoint residual [0.003211553017 +/- 1.41e-13]
+equalization veto sat 1/8, with positive-conditional retention >=.99 unsat
+audit offer risk, clock relative error [4.121726448e-71 +/- 4.35e-81] [+/- 0.0169]
+selective erasure expected fraction of all A before shutter 7/5120
+naive trigger ratio vs corrected [0.7937005260 +/- 1.60e-11] [0.7071067812 +/- 1.35e-11]
