@@ -1,0 +1,37 @@
+source, neutral response, transverse moments and endpoint derivatives checked
+W 3*t**4/55 - t**3/3 + 6*t**2/7 - 6*t/5 + 1
+deficit 2*t*(1587222*t**7 - 17272255*t**6 + 81876795*t**5 - 211176108*t**4 + 264343200*t**3 - 14549535*t**2 - 352098747*t + 320089770)/(62985*(63*t**4 - 385*t**3 + 990*t**2 - 1386*t + 1155)**2)
+series 4*t/525 + 26*t**2/2625 - 614*t**3/1010625 + O(t**4)
+Bernstein derivative certificate on [0,1/4] [0, 1869057515325/4, 13697810070945/16, 376394374645443/320, 1378799159593471/960, 20199525702095047/12288, 25888505205368081/14336, 189560477361271195/98304, 123902278609724261/61440, 5441073143626005801/2621440, 2211905250856096291/1048576, 8899798883947943609/4194304, 8876106212123459073/4194304] [1132217533321875, 8378409746581875/8, 15516379608604875/16, 230123372452208235/256, 213529181230380015/256, 1586662681160732175/2048, 11801784898330830975/16384, 10983770299504377375/16384, 40929915022445807085/65536, 610676190077055464635/1048576, 1140005771676933017675/2097152, 8520679214106402117775/16777216, 7968154637014694251675/16777216]
+10 rational pair fractions checked
+one beam ambiguity sat
+[G = 2, K = 1, H = 0, C = 1, F = 1, B = 1/2]
+two distinct settings fixed H unsat
+no switch sat
+[K = 1, H = 0, C = 1, F = 1, B = 1/2, G = 1]
+clone pointwise unsat
+second setting doubled charge blind to clone sat
+[V = 1,
+ K = 1,
+ H = 1/2,
+ F = 1/2,
+ U = 1/4,
+ B = 1/2,
+ G = 5/2,
+ D = 7/2,
+ C = 3/2]
+upper bound unsat
+known second stress channel unsat
+two-width inversion unsat
+quadratic hidden flux breaks two width sat
+[D = 1/320,
+ H = 1/8,
+ K = 1,
+ V = 7/120,
+ T = 3/16,
+ U = 103/7680]
+port spoof sat
+[R = 7/10, A = 427/600, L = 273/400, V = 61/100, U = 3/5]
+secret swap unsat
+two no-click laws at same swap efficiency unsat
+ratio gate unsat

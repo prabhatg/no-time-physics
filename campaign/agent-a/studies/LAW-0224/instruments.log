@@ -1,0 +1,16 @@
+ordinary direct mean,RMSE,max abs,failures 1.000001 8.071788e-05 0.0002652032 0
+ordinary two-width mean,RMSE,max abs,failures 1.00005 0.001719555 0.005902994 0
+pre-swap direct mean,RMSE,max abs,failures 0.591412 0.408588 0.4086813 1024
+pre-swap two-width mean,RMSE,max abs,failures inf inf inf 1024
+swapped direct mean,RMSE,max abs,failures 0.9999981 7.973383e-05 0.0003101265 0
+swapped two-width mean,RMSE,max abs,failures 1.00009 0.001743307 0.005774086 0
+order roundtrip 0.5 0.062500000004 0.1875
+order roundtrip 0.25 0.015625000005 0.046874999996
+order roundtrip 0.125 0.0039062499996 0.011718750006
+order roundtrip 0.0625 0.00097656249521 0.002929687496
+floor, clock relative, arms relative (0,-.8,-.2,.8), gates .95 0.9872092..1.0129565 0.9396905..1.0584272 0.9410715..1.0570994 0.9395852..1.0585211 0.9431114..1.0552093 False False
+floor, clock relative, arms relative (0,-.8,-.2,.8), gates .97 0.9923645..1.0076943 0.9644070..1.0349305 0.9652193..1.0341368 0.9643457..1.0349878 0.9664137..1.0329951 True False
+floor, clock relative, arms relative (0,-.8,-.2,.8), gates .99 0.9974407..1.0025659 0.9881974..1.0117290 0.9884660..1.0114624 0.9881773..1.0117486 0.9888593..1.0110750 True False
+floor, clock relative, arms relative (0,-.8,-.2,.8), gates .999 0.9996999..1.0003002 0.9986225..1.0013765 0.9986538..1.0013452 0.9986202..1.0013788 0.9986996..1.0012995 True True
+floor, clock relative, arms relative (0,-.8,-.2,.8), gates .9999 0.9999250..1.0000750 0.9996559..1.0003441 0.9996637..1.0003362 0.9996553..1.0003446 0.9996751..1.0003248 True True
+floor, clock relative, arms relative (0,-.8,-.2,.8), gates 1 0.9999500..1.0000500 0.9997706..1.0002294 0.9997758..1.0002242 0.9997702..1.0002298 0.9997834..1.0002166 True True
