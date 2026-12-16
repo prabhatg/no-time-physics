@@ -1,0 +1,3 @@
+# Extension after the link and shell review
+
+Try removing the conditional intensity and second moment assumptions entirely for the mean. Assume only Lorentz-invariant locally finite *absolute* mean row measure in the causal cone and absolute damping at one frequency. Forecast that the Q times Laplace limit extracts precisely the null sheet, even for singular timelike radial measures. A finite-intensity Poisson process should therefore be excluded regardless of how its weights depend on remote counts. For the local cubic positive model test whether the shortfall in the simultaneous high-momentum limit is exactly a nonnegative square. Apply the special-case bounds to determine a rate for the approach to the limit.

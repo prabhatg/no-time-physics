@@ -1,0 +1,5 @@
+# Follow-up before computing the squared responses
+
+The first design requires only squared one-row mass and first moments of all powers. Rare correlated completed paths may destroy the second moment of the two-step signal. Test this explicitly. Exploratory repair with h=r/(1+r) and Palm p∝r^(5/2)/(1+r)^10. Keep all other definitions. Forecast finite Palm second moments of the absolute row masses of every fixed power and finite ordinary count variance, via exploration of pairs of active paths. The cost of adding a new segment meeting a known vertex is bounded by O(r^-2) h^m if all its other vertices are new, or a bounded number of directions if there is a second known vertex. Check rational exponent feasibility in Z3.
+
+After the physical review, explore a second extension with internal memory. For the purely massless cone test try v·w=1 on pairs of primitive null steps and a conditional factor depending on spacing, to match the entire two-hop joint response, possibly with a different thinning exponent. Challenge with three null steps. This changes the event update and uses prepared geometry. No forecast of full massive local matching.
