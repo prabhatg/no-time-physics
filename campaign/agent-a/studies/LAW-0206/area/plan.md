@@ -1,0 +1,7 @@
+# Area test after Agent B #447
+
+Use both exact LAW-0205 monotone filters f(t)=Σ aᵢ 1[t≤uᵢ], with aᵢ=B wᵢ/b(uᵢ), original weights and complete five-mass scalar/Dirac tower, no new fit. Entropy in nats per flat horizon area, natural units. Assume Solodukhin's physical-mode area term, separate curvature contact and induced conical coefficient. A retained timelike two-body spectrum does not define a regulator for individual-field entanglement. Compare explicit bridges without identifying them.
+
+* Primary thin a proper-time heat trace with f(1/τ), namely coefficients aᵢ on cutoff h=1/uᵢ. Include the missing weight as no response. Test dependence on threshold convention by also using f(4/τ). Predict positive bare entanglement, negative contact, less than 1% relative separation in raw area coefficients despite density ratio 2022. Compare net conical term to A/(4G) at fixed tower G, with and without a local Einstein term. Test exact and 1% separation separately.
+* Controls common h=1/16 and h=ρ^(-1/2) with earlier κ=1. Predict equal entropies for the former and large sensitivity for the latter, conditional on feeding in the event spacing. Check the same entropy-unit scaling under conformal rescaling. Include the minimal two compensated vectors for μ=1/2 and one ξ=1/4 light multiplet mass 1/100 as compensating controls. No apparatus observation inferred.
+* Hash inputs, Lean, Z3 and exact checks first, then Arb intervals. Keep ambiguities and failures.

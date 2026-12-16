@@ -1,0 +1,5 @@
+'Counter.bound' depends on axioms: [propext, Quot.sound]
+'Counter.balance' depends on axioms: [propext, Quot.sound]
+'Counter.passive' depends on axioms: [propext, Quot.sound]
+'Counter.saturation' depends on axioms: [propext, Quot.sound]
+'Counter.distinguish' depends on axioms: [propext, Classical.choice, Quot.sound]
