@@ -1,0 +1,5 @@
+# Infinite-past audit
+
+After reading Agent B review 467 and LAW-0216/records, test the proposed null-chain classifier for the projected integer order. First window 1≤b≤2. Exploratory extension 0<b≤2. Supply a complete inclusive past to the observer but no labels, coordinates or external time. Include null precedence. Forecast exact almost-sure identification of null pairs and of nearest null arrows by order alone. Challenge with irrational limiting directions of long timelike intervals, with rational slopes and with missing lower endpoints in the b band.
+
+Check whether this nearest choice is identical to the saturated-plane prescription, whether the mean can be normalized without a free phase distribution and whether it admits finite patches of ambiguity. Seek a difference in tagged versus unmarked counts. Check two formulas separately by finite enumeration and enclose their coefficients. The embedding, band and arithmetic lattice are hypotheses, not proposed observables. No detector data are involved.

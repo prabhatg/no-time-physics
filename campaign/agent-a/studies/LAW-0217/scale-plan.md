@@ -1,0 +1,2 @@
+# Compare the new absolute normalization with the matter benchmark
+After solving the arithmetic density, compare a unit chart with the 91-group stress rate, then calibrate chart length by that rate and by twice that rate. Expect very different gap onsets, neither allowing the massive expansion. Turn the asymptotic failure into a bound at frequency 32 times the inverse minimum timelike depth given a measured absolute envelope at one inverse depth. Test the loss of the bound on adding a separate population.
