@@ -1,0 +1,31 @@
+== 1. Lagrange identity (exact, sympy) ==
+(sum a^2)(sum b^2)-(sum ab)^2 - sum_{i<j}(a_i b_j - a_j b_i)^2 = 0
+So C(Q)=M^2/(R G) <= 1, with C=1 at every Q iff drho_m = sqrt(drho_r drho_g) with drho_g/drho_r constant (rank one, one shared coupling).
+== 2. Z3: a positive 2x2 weight cannot exceed the bound ==
+PSD and m^2 > r g: unsat (unsat expected)
+== 3. Five-mass spectrum: shared coupling gives C=1; a hidden gravitating component lowers it ==
+ hidden weight 0.01 x (total visible weight) as an atom at s=50.0:
+   Q=    0.1  C(Q)=0.999581  deficit 1-C=4.190e-04
+   Q=    1.0  C(Q)=0.999412  deficit 1-C=5.879e-04
+   Q=   10.0  C(Q)=0.998004  deficit 1-C=1.996e-03
+   Q=  100.0  C(Q)=0.993246  deficit 1-C=6.754e-03
+ hidden weight 0.01 x (total visible weight) as an atom at s=4.0:
+   Q=    0.1  C(Q)=0.994904  deficit 1-C=5.096e-03
+   Q=    1.0  C(Q)=0.994036  deficit 1-C=5.964e-03
+   Q=   10.0  C(Q)=0.991501  deficit 1-C=8.499e-03
+   Q=  100.0  C(Q)=0.990288  deficit 1-C=9.712e-03
+ hidden weight 0.05 x (total visible weight) as an atom at s=50.0:
+   Q=    0.1  C(Q)=0.997909  deficit 1-C=2.091e-03
+   Q=    1.0  C(Q)=0.997067  deficit 1-C=2.933e-03
+   Q=   10.0  C(Q)=0.990099  deficit 1-C=9.901e-03
+   Q=  100.0  C(Q)=0.967118  deficit 1-C=3.288e-02
+== 4. Two independent channels with different spectral shapes: C(Q) varies with Q ==
+   Q=   0.1  C=0.291143
+   Q=   1.0  C=0.411674
+   Q=  10.0  C=0.702507
+   Q= 100.0  C=0.816767
+== 5. Statistics: attempts to see a coherence deficit delta at z=3 if each attempt gives M,R,G with unit-normalised noise sigma ==
+   delta=0.01 sigma=1: N ~ 5.4e+05
+   delta=0.01 sigma=0.1: N ~ 5.4e+03
+   delta=0.001 sigma=1: N ~ 5.4e+07
+   delta=0.001 sigma=0.1: N ~ 5.4e+05
