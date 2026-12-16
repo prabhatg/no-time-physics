@@ -1,0 +1,3 @@
+'Bills.free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bills.price' depends on axioms: [propext, Quot.sound]
+'Bills.count' depends on axioms: [propext, Classical.choice, Quot.sound]

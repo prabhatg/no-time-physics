@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 425" font-family="sans-serif"><rect width="920" height="425" fill="#f7fafb"/>
+<text x="30" y="36" font-size="24" fill="#142f42" text-anchor="start">How much binding do three scattering readings determine?</text>
+<text x="30" y="64" font-size="16" fill="#142f42" text-anchor="start">Same scattering at energies 1 and 4. The third reading at energy 2 fixes a mean over hidden levels.</text>
+<path d="M205.0 92 L205.0 325" stroke="#cfdae1" stroke-width="1"/>
+<text x="205.0" y="350" font-size="15" fill="#142f42" text-anchor="middle">0.98%</text>
+<path d="M352.0000000000001 92 L352.0000000000001 325" stroke="#cfdae1" stroke-width="1"/>
+<text x="352.0000000000001" y="350" font-size="15" fill="#142f42" text-anchor="middle">0.99%</text>
+<path d="M499.0000000000003 92 L499.0000000000003 325" stroke="#647882" stroke-width="2"/>
+<text x="499.0000000000003" y="350" font-size="15" fill="#142f42" text-anchor="middle">1.00%</text>
+<path d="M646.0000000000005 92 L646.0000000000005 325" stroke="#cfdae1" stroke-width="1"/>
+<text x="646.0000000000005" y="350" font-size="15" fill="#142f42" text-anchor="middle">1.01%</text>
+<text x="506.0000000000003" y="105" font-size="14" fill="#142f42" text-anchor="start">gate</text>
+<text x="30" y="142" font-size="16" fill="#142f42" text-anchor="start">Level 9</text>
+<path d="M205 137 L700 137" stroke="#d2dfe5" stroke-width="1"/>
+<path d="M499.0000000000003 137 L661.9276999001617 137" stroke="#ac4718" stroke-width="3"/>
+<circle cx="661.93" cy="137.00" r="5.6" fill="#ac4718"/>
+<text x="718" y="142" font-size="16" fill="#ac4718" text-anchor="start">1.011084%  miss</text>
+<text x="30" y="197" font-size="16" fill="#142f42" text-anchor="start">Level 16</text>
+<path d="M205 192 L700 192" stroke="#d2dfe5" stroke-width="1"/>
+<path d="M499.0000000000003 192 L508.032369430082 192" stroke="#ac4718" stroke-width="3"/>
+<circle cx="508.03" cy="192.00" r="5.6" fill="#ac4718"/>
+<text x="718" y="197" font-size="16" fill="#ac4718" text-anchor="start">1.000614%  miss</text>
+<text x="30" y="252" font-size="16" fill="#142f42" text-anchor="start">Mixture 9 and 64</text>
+<path d="M205 247 L700 247" stroke="#d2dfe5" stroke-width="1"/>
+<path d="M499.0000000000003 247 L483.89649675988966 247" stroke="#006e67" stroke-width="3"/>
+<circle cx="483.90" cy="247.00" r="5.6" fill="#006e67"/>
+<text x="718" y="252" font-size="16" fill="#006e67" text-anchor="start">0.998973%  pass</text>
+<text x="30" y="307" font-size="16" fill="#142f42" text-anchor="start">Level 64</text>
+<path d="M205 302 L700 302" stroke="#d2dfe5" stroke-width="1"/>
+<path d="M499.0000000000003 302 L348.98394366998434 302" stroke="#006e67" stroke-width="3"/>
+<circle cx="348.98" cy="302.00" r="5.6" fill="#006e67"/>
+<text x="718" y="307" font-size="16" fill="#006e67" text-anchor="start">0.989795%  pass</text>
+<path d="M180 192 L180 247" stroke="#42769a" stroke-width="2"/>
+<path d="M172 192 L180 192" stroke="#42769a" stroke-width="2"/>
+<path d="M172 247 L180 247" stroke="#42769a" stroke-width="2"/>
+<text x="30" y="386" font-size="17" fill="#142f42" text-anchor="start">Increase over Coulomb binding. The two middle rows agree at all three energies.</text>
+<text x="30" y="411" font-size="14" fill="#4b606c" text-anchor="start">Synthetic elastic inputs in Coulomb energy units. The mixture assigns weight 24/55 to level 9.</text>
+</svg>

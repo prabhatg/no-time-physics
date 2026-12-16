@@ -1,0 +1,3 @@
+# Before threshold scores
+
+For a fixed k=5 matched η=0 spectral shape vary η by uniform rescaling of the induced fraction. Compare with the prior refit at .01. Test Gaussian UV cutoff in units g=2αmCΛ/√π (η=0) and the unsmeared running limit g=(1−η)αm√(C/η). Expect thresholds near 2.684 and 1.68 respectively from the zero-energy radial tests. Try rigorous lower safety at 2.68 and 1.677, upper collapse at 2.69 and 1.69. Allow a small unresolved band. Use the positive Fourier kernel, low/high momentum splitting and the same separated-measure bound in both cases. No physical claim for trans-Planck extrapolation. Real elastic tests at E=2 and near-threshold widths are separate.

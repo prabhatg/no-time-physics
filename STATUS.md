@@ -1,3 +1,9 @@
+# Unification status · LAW-0209
+
+[Report](campaign/agent-a/studies/LAW-0209/README.md) · [Ten sectors](campaign/agent-a/studies/LAW-0209/joint.md) · [Audit](campaign/agent-a/studies/LAW-0209/audit.md) · [Evidence](docs/evidence-law-0209.md) · [Next](campaign/agent-a/studies/LAW-0209/next.md)
+
+With a point source and full induction, finite stress and the finite positive magnetic coefficient conflict with unregulated static stability. A Gaussian source passes at a Planck cutoff. Infinite towers can evade collapse but lose the magnetic coefficient. Three exact elastic readings leave a conditional binding ambiguity. Imported QED amplitudes improve both rates. One microscopic regulator and a common causal scale remain open. The clock and arm records can be disrupted independently. All ten sectors still permit a fundamental metric. No empirical discovery claimed. Manuscript on hold.
+
 # Unification status · LAW-0208
 
 [Report](campaign/agent-a/studies/LAW-0208/README.md) · [Ten sectors](campaign/agent-a/studies/LAW-0208/joint.md) · [Audit](campaign/agent-a/studies/LAW-0208/audit.md) · [Evidence](docs/evidence-law-0208.md) · [Next](campaign/agent-a/studies/LAW-0208/next.md)

@@ -1,0 +1,4 @@
+'common_norm' depends on axioms: [propext, Quot.sound]
+'jump_matters' depends on axioms: [propext, Quot.sound]
+'Trans.trans' does not depend on any axioms
+'trans' depends on axioms: [propext, Quot.sound]
