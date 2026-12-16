@@ -1,0 +1,8 @@
+R G - M^2 - Q^2 sum_{i<j} p_i p_j (a_i-a_j)^2 = 0
+So with no hidden energy, 1 - C(Q) = Q^2 Var_p(a) / E_p[(1+aQ)^2] exactly: zero at Q=0, quadratic at small Q.
+With hidden energy h at s_h, C(0) = s_h*(r1**2*s2*s3 + r2**2*s1*s3 + r3**2*s1*s2)/(h*s1*s2*s3 + r1**2*s2*s3*s_h + r2**2*s1*s3*s_h + r3**2*s1*s2*s_h)  i.e. 1 - C(0) = hidden share of G(0)
+== Numerical example: five-mass weights, scalars a=xi_S/s, fermions a=0 ==
+ xi_S=0.167 hidden=0.0: 1-C at Q=0,.1,1,10 -> ['0.000e+00', '1.443e-05', '1.328e-03', '6.560e-02']
+ xi_S=1.000 hidden=0.0: 1-C at Q=0,.1,1,10 -> ['0.000e+00', '4.953e-04', '3.148e-02', '3.187e-01']
+ xi_S=0.000 hidden=0.01: 1-C at Q=0,.1,1,10 -> ['3.998e-04', '4.190e-04', '5.879e-04', '1.996e-03']
+ xi_S=0.167 hidden=0.01: 1-C at Q=0,.1,1,10 -> ['3.998e-04', '4.294e-04', '1.866e-03', '6.654e-02']
