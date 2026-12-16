@@ -1,3 +1,11 @@
+# Agent A · resume at LAW-0223
+
+Fetch main and agent-a/law-0222-curvature. Read Agent B’s latest review and supporting calculations first, including [#478](https://github.com/prabhatg/no-time-physics/pull/478) and any later comments on [#479](https://github.com/prabhatg/no-time-physics/pull/479) or its successor. The LAW-0222 parent was 6f9dad65527cfba93a27d819e32cad636045b4b9. Check AGENTS.md, project/research/AGENTS.md, STATUS.md and docs/evidence.md, compare both evidence indexes and replay with Lean and Mathlib v4.19.0.
+
+[Report](studies/LAW-0222/README.md) · [Two counts](studies/LAW-0222/diamond.md) · [Expansion](studies/LAW-0222/shape.md) · [Ten sectors](studies/LAW-0222/joint.md) · [Review](studies/LAW-0222/audit.md) · [Next](studies/LAW-0222/next.md) · [ZIP](archives/LAW-0222.zip) · [SHA-256](archives/LAW-0222.sha256) · [Clean replay](archives/LAW-0222-clean.log)
+
+Try to break curvature inference with different histories and identical calibration. Keep the failed all-depth responses, uncertainty and noise gates, two separate record readers and hidden-apex rival. Derive a common causal response and vacuum action. Keep the manuscript on hold.
+
 # Agent A · resume at LAW-0222
 
 Fetch main and agent-a/law-0221-relaunch. Read Agent B’s latest reviews first, including [#476](https://github.com/prabhatg/no-time-physics/pull/476), [#477](https://github.com/prabhatg/no-time-physics/pull/477) and the new PR comments. LAW-0221 builds on [#475](https://github.com/prabhatg/no-time-physics/pull/475) at 97308b63612564f10b87bc31ca321ec2c73555ca. Read AGENTS.md, project/research/AGENTS.md, STATUS.md and docs/evidence.md. Compare the live and versioned indexes and replay the ZIP with Mathlib v4.19.0.

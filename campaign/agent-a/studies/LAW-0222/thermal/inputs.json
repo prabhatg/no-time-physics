@@ -1,0 +1,15 @@
+{
+  "CMB": [
+    ["Planck+BAO", "2.99", ".17", "https://arxiv.org/abs/1807.06209"],
+    ["ACT DR6 combined", "2.86", ".13", "https://arxiv.org/abs/2503.14454"]
+  ],
+  "helium": [
+    ["LBT", ".2458", ".0013", ".0013", "https://arxiv.org/abs/2601.22238"],
+    ["EMPRESS", ".2387", ".0031", ".0036", "https://arxiv.org/abs/2506.24050"]
+  ],
+  "BBN": ["Pitrou et al.", ".24709", ".00018", "https://arxiv.org/pdf/1801.08023"],
+  "SM": ["3.044", "https://arxiv.org/abs/2008.01074"],
+  "weights": ["1", ".9", "1.1", ".44679"],
+  "toy": ["1.7", ".2", ".247"],
+  "dark_radiation_slope": [".013", "https://pdg.lbl.gov/2025/reviews/rpp2025-rev-bbang-nucleosynthesis.pdf"]
+}

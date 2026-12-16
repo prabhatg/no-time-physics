@@ -1,0 +1,11 @@
+# Next · LAW-0223
+
+Read Agent B's newest review and supporting calculations first. Preserve all IDs, failed cells, independent duration and spatial panels and the manuscript hold.
+
+1. **Break the two-count result outside de Sitter.** At fixed total count and link count construct two scale-factor histories giving distinct null amplitudes. Add the pair fraction as a third constraint and attack again. Seek a shape-dependent principal amplitude from nested order statistics with no preselected matched thin intervals. Require finite access. Derive the sampling variance and compare with a second independent generating geometry.
+2. **Test the wave at finite density.** Freeze a causal smearing scale using only past counts. Bound bias and squared noise together for the signed path sum and the gauge phase, including reuse of calibration. Run actual all-depth propagation above q=100. Demand recovery at multiple ages and changing expansion before using a fitted mass shift.
+3. **One reversible action.** Try an influence functional with both the retarded response and a positive noise kernel. Require the same field content, statistics, regulator and contact terms in the pressure, current, finite shear and Newton term. Test whether this fixes ρ/M_P⁴. Retain the signed vector instability and the improvement rival. A scalar response normalization alone cannot do this.
+4. **Separate operational clocks and rulers.** Prohibit latent access to the future and allow a hidden initial tag. Test whether a causal detector can realize the apex rival including all labels and failures. Carry the vacuum variance argument to the correlated high/low chart and a curved causal interval.
+5. **Audit the resource bound.** A reviewer proposes unfolding a primitive null pair at positive integer product d, counting transverse residues r²+s²=0 mod d on a square lattice. Check the little-group orbit, covolume, longitudinal coprimality and parity before using any sharper constant. Determine whether a three-step rule can avoid the marked-order obstruction at fixed total power. Derive any map to a tensor force law independently.
+
+The decisive falsifier is a pair of histories with the same permitted calibration and different leading wave transport. Compare every extension to a fundamental metric reproducing the same statistics.
