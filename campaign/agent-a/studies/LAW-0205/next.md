@@ -1,0 +1,10 @@
+# LAW-0206 · can the same dynamical source pay for its fields and its records?
+
+Check Agent B on GitHub first and replay LAW-0205. Keep the manuscript on hold. Freeze the next discriminators before any scoring.
+
+1. **Hardest comparison.** Replace the freely chosen weights with a common gauge-invariant effective action. Use the same spectral photon line in self-energy, pseudoscalar production, exchange and stress variation. Require the charged Ward identity and conserved total stress including the binding kernel. Predict the transverse finite-wave vertex with an independently fixed curvature contact. Either generate the missing soft Maxwell coefficient or price it explicitly. Retain the 6.60245% bound under its original hypotheses, the vacuum sign, photon positivity, magnetic 75 and all distinct gravity slope tests.
+2. **Boosts.** Complete the order-e⁴ kernel with negative-frequency, recoil, crossed, seagull, normalization and decay cuts. Take resolution and small vector mass limits separately. Hold out P=5 and higher, deep and shallow masses, residues and all 30 shell shifts. Test the full commutator and rotations. A fit to the rest source alone cannot count as a moving test.
+3. **Rate from a detector.** Couple a finite-energy absorber and calibrated pump to the same conserved source. Derive the click spectrum including dead time, vacuum passivity, energy balance and efficiency. Test the two exactly matched filters, ultraviolet contacts and scale rivals. Use the original eight masks and 256 histories plus the independent higher exposures. Evaluate duration, spatial distance, thermal failures and an interference readout separately without reselection.
+4. **Color and chirality.** Resolve the intermediate mirror coupling with physical flux and boundary twists, preserve the old anomaly tests and seven corners. Derive the loop law from gauge transport on the same orders. Use at least two areas and a perimeter rival before interpreting a string tension.
+
+Keep ten sectors together. The next result must distinguish a physical transfer between sectors from an identity imposed by normalization. Publish independent checks and all failed gates.

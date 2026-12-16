@@ -1,0 +1,20 @@
+mode sample countT radar spatial combined thermalWrong absolute4 blankT
+forced thermal [20017379, 20085494, 20100574, 18232583, 1, 1]
+fixed 8 4 1 0 0 5 0 3
+fixed 256 83 48 41 6 152 0 79
+poisson 8 3 1 1 0 5 0 3
+poisson 256 86 48 39 9 154 0 78
+bias ticks 1e-6 b mean/SDratioVol mean/SDratioChain mean/SDcalS mean/SDcalM
+1 -5915 30235 135790 248305 1579873 193637 1440372 264284
+4 -467 16220 114114 150769 1757934 139366 1595912 166492
+16 48 9799 92477 112852 1908679 127308 1757934 131776
+64 -2052 3699 40157 65188 1987600 69394 1916699 110833
+Gaussian diagnostic single and moving (station 4x) 17 22
+single first integer mean, probability ticks 18 916878677406 failures after through 151 []
+pair first integer mean, probability ticks 23 904335193297 failures after through 151 []
+single sufficient all larger means 39 error upper ticks 97706685255
+pair sufficient all larger means 151 error upper ticks 98541651351
+arm b and probability lower ticks 1 787595979353
+arm b and probability lower ticks 2 962265574854
+arm b and probability lower ticks 4 998767972775
+fixed cutoff λT ratio, λJ ratio and J after common stress calibration ticks 1188644159647 1098830448331 924440203077

@@ -1,0 +1,3 @@
+# Exploratory challenges after the first sweep
+
+Λ=4 failed the sufficient c≤1 test. Try the sharper c<1.1 by bounding the ratio of two successive cut increments by 10. Check all spin shapes. Retain the previous failure. Test whether the photon and stress signs suffice for elementary propagation by exponentiating the filter. Predict failure at the second threshold when b>1. Check the direct shear budget of the main plan. Compute the unadjusted shear coefficient with no free polynomial, check loss of 1% and sign at Λ=4,128 with and without the neutral multiplet. Predict a divergent total stress weight, hence a negative inverse response at high Q. No tuning.

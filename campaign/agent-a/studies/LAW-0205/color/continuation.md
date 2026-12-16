@@ -1,0 +1,3 @@
+# Further test after the Pauli polynomial
+
+For the strong gate Δ=2²⁶ seek a physical pair line throughout the 64-point zone. Extend all K eigenvalues to approximate eigenoperators using the same bound. Use a three-mode matrix unit at a zero corner to compare Gauss and absolute ground energies. Forecast that at each nonzero positive colored Pauli frequency λ on this mesh an even center-invariant visible pair has more than 60% weight within .01 of 2λ. Treat continuous momenta as a symbol and possible limits of admissible finite tori. Check the six-factor error budgets including norms of all other factors.
