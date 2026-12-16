@@ -1,0 +1,26 @@
+Lean (version 4.19.0, stand-in)
+Verified evolve
+Verified witness
+Verified core
+--- echo.log	2026-12-16 22:55:12.138069299 +0000
++++ -	2026-12-16 22:55:28.095791830 +0000
+@@ -13,13 +13,13 @@
+ true test ratios, R scalar, residual 1 -1 1 0.995858301 18.2877843 6.05912861e-17
+ true test ratios, R scalar, residual 1 -1 2 0.962569353 12.8278796 0.0441577032
+ true test ratios, R scalar, residual 1 0 1 0.996400461 17.750557 9.29818256e-17
+-true test ratios, R scalar, residual 1 0 2 0.962428571 12.4021236 0.0420417236
++true test ratios, R scalar, residual 1 0 2 0.96242857 12.4021235 0.0420417236
+ true test ratios, R scalar, residual -1 -1 1 0.25 0.176095891 0.130185858
+ true test ratios, R scalar, residual -1 -1 2 2.67910567 20 0.247500266
+-true test ratios, R scalar, residual -1 1 1 1.89851337 8.28159317e-16 0.059889077
+-true test ratios, R scalar, residual -1 1 2 1.94902325 2.45258586e-20 0.0862408391
+-true test ratios, R scalar, residual -1 0 1 0.951813756 1.98948823e-29 0.0441865106
+-true test ratios, R scalar, residual -1 0 2 0.944933923 4.50224396e-32 0.0829400078
++true test ratios, R scalar, residual -1 1 1 1.89851338 8.59693232e-22 0.059889077
++true test ratios, R scalar, residual -1 1 2 1.94902325 2.30674463e-20 0.0862408391
++true test ratios, R scalar, residual -1 0 1 0.951813752 2.18176783e-32 0.0441865106
++true test ratios, R scalar, residual -1 0 2 0.944933916 6.63350952e-32 0.0829400078
+ far alias 1 1 2.3322285032192265 -198.25586020963053
+ far alias 1 1 4.846475050098021 467.6083004721769
+ far alias 1 1 7.82782191315868 -950.9953440428683
+rc=1
