@@ -1,0 +1,42 @@
+== LAW-0223 shear ceiling, zero mass ==
+N scalar, Dirac, vector: 0.0444841849498 0.130117750764 0.240678005618
+p minimal scalar, Dirac: 0.13345255485 0.390353252291  Dirac/scalar = 2.9250339
+xi for exact equality: 0.116563210057  de Sitter shift (12xi-2)H^2 = -0.601241479315
+p at xi=.1146196: 0.427345744908
+5 scalars + 1 Dirac + 1 Maxwell: p, B = ['0.444912510848', '1.33333333333']
+SM (2 complex scalars, 22.5 Dirac, 12 vectors) : B = 0.166667  p = 35.428523
+SM + 3 right-handed neutrinos (24 Dirac) : B = 0.666667  p = 9.1498957
+smallest contents within 1% (scalars, Dirac, vectors, p): [(5, 1, 1, 0.4449125108481723), (4, 7, 1, 0.4431463335878685), (10, 2, 2, 0.4449125108481723), (3, 12, 1, 0.44666390068443607), (9, 7, 2, 0.44813448278268586), (9, 8, 2, 0.443689772744885), (9, 9, 2, 0.4398800212839129)]
+all with nv=0 within 1%: []
+== LAW-0223 direct amplitude A=1/(b(1) sqrt W) ==
+a=1-x/2 A = 0.8345761876
+b=1+x-x^2 A = 1.423940136
+== LAW-0223 closure constant: (.1-c)/R with b''/b = 4 pi G b^2 |B'|^2 ==
+G m^2/q^2 =  175/(32*pi) * (.1-c)/R
+== LAW-0223 vacuum tail ==
+P(Z > .721) = 0.235455 ; P(Z > .7209) = 0.235486
+== LAW-0224 pair deficit g(t) ==
+g(t) series: 4*t/525 + 26*t**2/2625 + O(t**3)
+== LAW-0224 visible variance and sharp endpoints (high setting, d=1/2, s=3/4, H=1/2, K=1) ==
+V = 0.0614583333333  P(t)-H d^2/12 = 0.0614583333333
+whole pulse bound: 1.18618496
+rightmost 0.5 bound: 1.14776019
+rightmost 0.25 bound: 1.13244376
+rightmost 0.0625 bound: 1.12247053
+rightmost 0.00390625 bound: 1.11959118
+pointwise infimum at z=1: 1.119402985  75/67 = 1.119402985
+== LAW-0224 switched estimator ==
+fixed hidden flux: 1.0
+hidden flux +1/4 at high only: 1.11627907
+midpoint reversal both settings: 2.666666667
+== Proposal: U-statistic variance of the comparability fraction in a flat 4D diamond ==
+E p(x) = 1/10   zeta1 = Var p(x) = 1/100 = 0.01000000000
+sd of c-hat ~ 2 sqrt(zeta1)/sqrt(N) = 0.200000/sqrt(N)
+independent-pair equivalent: N_pairs_eff = N * c(1-c)/(4 zeta1) = 2.2500 N
+LAW-0224 Hoeffding width (2/sqrt(m/2), prob 2e^-8 ~ 3.9 sd) as 1-sd equivalent: 0.7252/sqrt(m)
+variance ratio Hoeffding/CLT at equal coverage: 13.15
+== Corrections to the Hoeffding comparison and the hidden-scalar count ==
+two-sided tail 2e^-8 corresponds to 3.401 sd
+Hoeffding 1-sd equivalent: 0.8316/sqrt(m); variance ratio to CLT at m=N: 17.3, at m=N/2: 34.6
+SM : extra minimal complex scalars needed to reach the shear target = 56.3412
+SM+3 nuR : extra minimal complex scalars needed to reach the shear target = 56.0824
