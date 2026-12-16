@@ -1,3 +1,9 @@
+# Unification status · LAW-0204
+
+[Report](campaign/agent-a/studies/LAW-0204/README.md) · [Ten sectors and emergence](campaign/agent-a/studies/LAW-0204/joint.md) · [Audit](campaign/agent-a/studies/LAW-0204/audit.md) · [Evidence](docs/evidence-law-0204.md) · [Next](campaign/agent-a/studies/LAW-0204/next.md)
+
+The model's best paired shear stays within 1% up to a lower momentum .526012 M_P. Identifying that stress directly with the minimal averaged causal wave fails a spectral sign. Independently calibrated wave length remains unresolved. The combined action worsens shallow moving binding. An origin-to-corner crossing survives a nonlocal seven-corner success. Random 4D orders show zero chain hits and one spatial hit in 128 cases in either sampling scheme. Sparse records and matched metric rivals leave time and length separately undecided. Manuscript on hold.
+
 # Unification status · LAW-0203
 
 [Report](campaign/agent-a/studies/LAW-0203/README.md) · [Stress at finite momentum](campaign/agent-a/studies/LAW-0203/curvature.log) · [Binding](campaign/agent-a/studies/LAW-0203/memory/README.md) · [Ten sectors](campaign/agent-a/studies/LAW-0203/joint.md) · [Audit](campaign/agent-a/studies/LAW-0203/audit.md) · [Evidence](docs/evidence-law-0203.md) · [Next](campaign/agent-a/studies/LAW-0203/next.md)

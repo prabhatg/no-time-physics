@@ -1,0 +1,3 @@
+## Exploratory integrated charge test
+
+After the separate source and BD tests, combine the full positive, blocked and Gauss charged shift with the L=.5 matched normal-ordered two-charge residual. Keep the zero-L control. Remove the loop grid analytically by radial subtraction including zero through 2. Validate against direct angular and radial quadrature and test support on the previous external charge grid. Simultaneously compare primary projected P=1,2,3 at 10×26 and P=2 at 6×14 and 14×26. Predict no shallow repair and an unchanged recoil shell obstruction at equal radius for both L. Test shell condition on every primary shell. No extra moving fits or changes to the omitted coincident exchange cell.

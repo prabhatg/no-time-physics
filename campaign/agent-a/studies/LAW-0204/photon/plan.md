@@ -1,0 +1,10 @@
+# Independent gauge challenge, LAW-0204
+
+Use four-dimensional flat Euclidean heat response from LAW-0203/stress. No new charge or momentum calibration. Unit charges, c=ℏ=1, x=m²=(1/2,1,2,4,8), S=(64,0,84,0,2), D=(0,64,0,11,0), ξ=(23/96,–,131/504,–,1/6). Momentum Q=k². Use Λ=4,8,16,64,128. No resampling. Verify vacuum cancellations and compare shear log to constant-field (eB)² and transverse logs. Test the positive charged spectral cut of these very fields as a rival to finite proper-time regularization.
+
+Set z=16π² Z from the prior heat integral. Soft input z(0) only. Forecast this heat function fails TWO different requirements.
+
+* A nonnegative retained fraction of the free cut (any s-dependent fraction, plus optional nonnegative constant) cannot reproduce both heat z(0) and z(Q) at k=1/4,1/2,1. For T=4Λ², λ=Q/(T+Q) test the strictly positive excess in (1−λ)z(0)−z(Q) above the filled-cut bound through T. Report relative size against the 1% gate, even if too small to matter observationally.
+* Even unrestricted positive photon propagation of Stieltjes form for 1/(Q z) fails if Q z has a strictly positive second difference on equally spaced Q/Λ²=32,64,96. Allow any added local Maxwell constant. A high-frequency test beyond the cutoff checks an all-scale claim only. Preserve negative results.
+
+Construct a positive alternative with exactly equal soft coefficient per species by replacing E1((x+Qw)/Λ²) with log((x exp(E1(x/Λ²))+Qw)/(x+Qw)), w=v(1−v). Predict passing the filled-cut inequality, negative second difference and positive Euclidean coefficient. Does this constitute a new joint regulator? Check whether the extra heavy determinants would cancel in the four flat moments if extended to gravity. Report induced-field and vacuum limitations. Unit-charge and neutral controls. Prove algebra or certify with Lean, Z3, exact rationals before Arb scoring. Require strict signs outside interval uncertainty. All tests concern free determinants or transverse response with supplied metric, no material observations.

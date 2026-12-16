@@ -1,0 +1,5 @@
+# Post-primary audit, frozen before its new scores
+
+Explain the 4D misses by an ideal independent sampling bound. Show saturation of the chain gate requires ≥2 comparable M points, ≥3 ordered S points for observed near-equal role sizes and either dimension readout. Integrate the ordered chain counts in the flat diamond and bound expected successes at each size. Predict an upper bound below 10% for the largest equal roles. Derive a joint reading upper bound with the spatial occupancy independently.
+
+Challenge the same-ray assumption using a different instrument on exactly the same panel, both prescribed endpoints and all E opportunities. Give the reader neither angular labels nor time. Use the minimum open interval cardinality over pairs of E events in the common strict past and common strict future. For each admissible pair count only other E events. No such pair or a zero minimum is a blank. Length = 2 (minimum / hE)^(1/dhat). Score 10% bands on .24 and oracle dimension. Expect <10% hits in every held-out dimension. This is exploratory after seeing primary sparsity. It does not supplant the primary gate.

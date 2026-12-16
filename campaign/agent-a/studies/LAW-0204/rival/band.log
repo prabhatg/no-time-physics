@@ -1,0 +1,24 @@
+Bernstein lower ticks 1e-8 119565459 599197 117770606 120161916
+pair columns k split contact shear and minus-mixed differences in 1e-16 status
+pair 1/4 split False contact False 296930900839313 1415740369940 sat
+pair 1/2 split False contact False 4439233134816351 22300854322585 unsat
+pair onset
+bracket ticks 1e-9 285300414 285300415 in M ticks (lower,upper) 526011500 526011503
+pair 142650207/500000000 split False contact False 499999998151921 2400177844622 unsat
+pair 57060083/200000000 split False contact False 500000005053794 2400177878230 unsat
+MISSED joint feasibility just below shear boundary
+joint pair obstruction
+bracket ticks 1e-9 285213912 285213913 in M ticks (lower,upper) 525852015 525852018
+pair 35651739/125000000 split False contact False 499403235486717 2397271944414 sat
+pair 285213913/1000000000 split False contact False 499403242382506 2397271977992 unsat
+band onset
+bracket ticks 1e-9 552008516 552008517 in M ticks (lower,upper) 1017744151 1017744154
+witness a b ticks 1e-14 -16034856935479 -124820998331
+band min slack ticks 1e-18 804
+infeasibility witness Q ticks 1e-14 and deficit ticks 1e-18 12534847559085 21523952
+pair 1/4 split True contact False 296930900839313 -1272427775786151 unsat
+pair 1/4 split False contact True 516657463339313 1415740369940 unsat
+pair 1/2 split False contact True 4439233134816351 22300854322585 unsat
+fifth difference 1e-16 on Q=i/5
+False -278464421297
+True -278464421297
