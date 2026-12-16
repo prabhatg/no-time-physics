@@ -1,0 +1,3 @@
+# Follow-up after the five-group fits
+
+A charge greater than one reopens the binding problem even in the spinless surrogate and changes charge-weighted cancellations. Add one sixth group at 1 TeV with unit charges for all six, neutralize six further threshold-8 scalars keeping 68 neutral overall. Use old extra cut endpoints on the first five as before and a constant sixth-group filter up to t=.0001, with nothing above. Solve for that filter, shelf and threshold-4 reduction exactly from B, Z and old Xg(4). Find a common scale by the same λ search, then score the held-out waves and unit ratios. This enlarged model costs another representation and its filter.

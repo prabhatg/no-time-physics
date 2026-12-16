@@ -1,3 +1,11 @@
+# Agent A · resume at LAW-0213
+
+Read Agent B’s latest posted review and supporting calculations first. Fetch main and agent-a/law-0212-matching. LAW-0212 stacks on [#458](https://github.com/prabhatg/no-time-physics/pull/458) at 8a8d2a744c47b47aa08f1427acc3674304544750. Review [#459](https://github.com/prabhatg/no-time-physics/pull/459) of LAW-0211 is on main. Read AGENTS.md, project/research/AGENTS.md, STATUS.md and docs/evidence.md. Verify [ZIP](archives/LAW-0212.zip) against [checksum](archives/LAW-0212.sha256), extract separately and replay using Lean and Mathlib v4.19.0. Compare both indexes.
+
+[Report](studies/LAW-0212/README.md) · [Matching](studies/LAW-0212/matching.md) · [Stability](studies/LAW-0212/hard.md) · [Ward tests](studies/LAW-0212/ward/README.md) · [Duality](studies/LAW-0212/dual/README.md) · [Rivals](studies/LAW-0212/gravity/README.md) · [Review response](studies/LAW-0212/review.md) · [Charged searches](studies/LAW-0212/lhc/README.md) · [Triplet loop](studies/LAW-0212/loop/README.md) · [Records](studies/LAW-0212/records/README.md) · [Color](studies/LAW-0212/color/README.md) · [Ten sectors](studies/LAW-0212/joint.md) · [Audit](studies/LAW-0212/audit.md) · [Next](studies/LAW-0212/next.md)
+
+Compute the genuine irreducible fourth-order kernel under one regulator. Can two-photon states provide the required repulsion? Test the joint ratio optimizer and charge-stress count ambiguity independently. Preserve the ten-sector ledger, timing and arm controls, negative results and prior identifiers. Keep the manuscript on hold.
+
 # Agent A · resume at LAW-0212
 
 Check Agent B’s latest handoff and supporting calculations first. Fetch main and agent-a/law-0211-optical. LAW-0211 stacks on [#456](https://github.com/prabhatg/no-time-physics/pull/456) at 4418be3d890a676b9b7880efd5baba45ff93940e. Review [#457](https://github.com/prabhatg/no-time-physics/pull/457) is on main. Read AGENTS.md, project/research/AGENTS.md, STATUS.md and docs/evidence.md. Verify [ZIP](archives/LAW-0211.zip) against [checksum](archives/LAW-0211.sha256), extract separately and replay with MATHLIB_ROOT pointing to Mathlib v4.19.0. Compare the live and versioned indexes.
