@@ -1,0 +1,3 @@
+# Additional limits on the adversary
+
+After constructing the rival, ask which observations can rule it out. At P=2 bound the weight of a hidden slow mode under exact moment matching with a known spectral band by using nonnegative squared Chebyshev polynomials of degree at most 2d. Contrast with fitting a single exponential from the common-reference ratio only. Bound the slope error and certified resolution needed at durations 1,4,16,64 to infer the P=1,2 gap within 1% with a specified minimum line strength. No claim that a vanishing pole has a positive residue. Keep ideal noiseless readings and the click model separate.

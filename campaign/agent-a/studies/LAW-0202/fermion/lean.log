@@ -1,0 +1,7 @@
+'Pair.latticeWard' depends on axioms: [propext, Quot.sound]
+'Pair.contact' depends on axioms: [propext, Quot.sound]
+'Pair.recoil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pair.onShell' depends on axioms: [propext]
+'Pair.born' depends on axioms: [propext]
+'Pair.commutator' depends on axioms: [propext, Quot.sound]
+'Pair.residue' depends on axioms: [propext, Quot.sound]

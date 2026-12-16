@@ -1,0 +1,3 @@
+# Sharper constants before scoring
+
+Refine the Fisher bound using exact squared curl 9 on a unit plaquette and the neighboring free Green bound G(0)−1/8. Count closed four-dimensional walks up to 256 steps exactly and majorize the remaining returns with two Gaussian integrals. Target G(0)−1/8 < 1/32. Keep the weaker 16/q + 2Nπ²/16 control. Test perimeter screening by adding a reverse Poisson loop to the numerator. For rectangles, test the bound in contact units C=1/1024 and the calibrated positive vertex C near 1.74658×10⁻⁹ at a=2⁻¹²…2⁻²⁰. Predict this wins over the old Gaussian contact suppression for small enough a. Keep arbitrary bare masses nonnegative, charges unit, and finite positive copy counts.

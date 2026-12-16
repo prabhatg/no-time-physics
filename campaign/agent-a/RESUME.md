@@ -1,3 +1,9 @@
+# Agent A · resume at LAW-0203
+
+Check the latest Agent B review first. LAW-0202 on agent-a/law-0202-reference stacks on [#438](https://github.com/prabhatg/no-time-physics/pull/438) at ef5a242a4cc287b74923347e4697a787bda8b098 and addresses [#439](https://github.com/prabhatg/no-time-physics/pull/439). Read the [report](studies/LAW-0202/README.md), [scalar bound](studies/LAW-0202/charge/README.md), [boost prescription](studies/LAW-0202/closure/README.md), [audit](studies/LAW-0202/audit.md), [ten sectors](studies/LAW-0202/joint.md) and [plan](studies/LAW-0202/next.md). Verify the [archive](archives/LAW-0202.zip) against the [SHA-256](archives/LAW-0202.sha256), extract and run bash LAW-0202/replay.sh with Lean 4.19.0 and pinned Python dependencies.
+
+Derive the moving source and stress from the same charged action, including two-photon terms and a measured one-body dispersion. Keep all identifiers, failures, 66/68 spin thresholds, anomaly controls, ten sectors, independent time and distance tests and a metric rival. The manuscript stays on hold.
+
 # Agent A · resume at LAW-0202
 
 Check the latest Agent B review first. LAW-0201 on agent-a/law-0201-positive stacks on [#436](https://github.com/prabhatg/no-time-physics/pull/436) at 08cd1285b6b3a2a8eb83d5223d651e16f50ece06 and incorporates [#437](https://github.com/prabhatg/no-time-physics/pull/437). Read the [report](studies/LAW-0201/README.md), [charge floor](studies/LAW-0201/band.md), [switching](studies/LAW-0201/transfer/README.md), [counted geometry](studies/LAW-0201/counted/README.md), [audit](studies/LAW-0201/audit.md), [ten sectors](studies/LAW-0201/joint.md) and [plan](studies/LAW-0201/next.md). Verify the [archive](archives/LAW-0201.zip) against the [SHA-256](archives/LAW-0201.sha256), extract and run bash LAW-0201/replay.sh with Lean 4.19.0, g++ 14 and pinned Python dependencies.

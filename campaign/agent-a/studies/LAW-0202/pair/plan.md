@@ -1,0 +1,5 @@
+# Neutral test
+
+Use the same equal-pitch contact and bare m=1. Hold both dimensionless rest costs B(−m_pair²) from the N=28 positive kernel calibration fixed in the canonical integral normalization per inducing copy. Do not refit the proposal. The new bubble is the lattice sum of the squared propagator averaged over the same gauge field with compact phases and all valence orderings. Test at P=0,1,2, E≤3. Expect the earlier poles to be lost. Compare against re-fitting the cost and against zero field. Require an observable two-charge edge, then both moving deficits within one percent. Include all independent positive inputs used.
+
+Proposed analytic bound: stitch two paths into one closed walk and condition on the first k steps. Of all flux classes reaching a fixed endpoint in k steps, at most the most frequent can survive unsuppressed. Enumerate k=2,4,6 exactly, use largest conditional multiplicities for large total length, exact return sums for the first lengths, and a split into small endpoint displacement and large displacement controlled by the previous switching proof. Seek a uniform exclusion at small a. Document all loose estimates.
