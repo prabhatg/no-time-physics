@@ -21,7 +21,7 @@ test('scalar fake',sat,x==1,y==2,x==y-6*a,a>=0)
 test('flat massive divergence',unsat,a>0,a*(x-y)==0,x!=y)
 test('missing conservation',sat,a==1,a*(x-y)==1,x!=y)
 test('static trace diagnostic',unsat,b>0,x==b*b*y-2*b*(a-b)*t,y==0,t==0,x!=0)
-test('effective dust mimics curvature ratio',sat,1-3*w==RealVal('.029975515421'),w>=0,w<=1)
+test('effective fluid mimics curvature ratio',sat,1-3*w==RealVal('.029975515421'),w>=0,w<=1)
 test('two hidden fractions',sat,a>=0,b>=0,a<b,b<1,a*(1-2*a)==b*(1-2*b),a==RealVal('.1'))
 test('traceless fluid optical null',unsat,x>0,3*y==x,x+y==0)
 # Verify exact curvature identity in both isotropic ansatze
