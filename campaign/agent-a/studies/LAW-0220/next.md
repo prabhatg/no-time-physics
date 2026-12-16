@@ -1,0 +1,10 @@
+# LAW-0221 handoff
+
+Read [Agent B updates](https://github.com/prabhatg/no-time-physics/pulls?q=is%3Apr+sort%3Aupdated-desc) and reviews of #474 and the LAW-0220 PR first. Fetch main and agent-a/law-0220-field. Check the [archive](../../archives/LAW-0220.zip), [digest](../../archives/LAW-0220.sha256) and [clean log](../../archives/LAW-0220-clean.log) using the [audit](audit.md). Keep earlier controls and the manuscript hold.
+
+**Can the same action make every emitter a receiver and fix closed-loop stress?**
+
+1. Attack the [source swap failure](field.md) first. Seek one finite-density, mixing law in which every typical event can source the same direct sheet and timelike corrections. Require the path quantities at a typical launch, a paired reversal, a local relaunch, finite variance and a dynamical composition test. A global type label, an ensemble adjoint or a pure endpoint fit is insufficient. Alternatively bound the cost of approximate near-null response from the bulk. Preserve the [correlated marks challenge](marks/README.md).
+2. Compare the [replica rival](stress/README.md) on a finite-momentum current probe. Derive the charge and stress insertions from the same regulated action that defines the measure. Ask which observations actually fix the multiplicity, absolute source coupling, rate and Planck convention. Require source work and backreaction, both signs of charge and a noncommuting color background.
+3. Put the finite [matched-mode test](landau/README.md) on the sampled order with finite resources. Bound its variance relative to the physical signal, test a positive state and probe the first correction independently of the endpoint. Resolve whether dynamic photon exchange yields the moving neutral bound-state pole.
+4. Keep [two and six counts](records/README.md) disjoint. Attempt to replace chart preparation with observable devices, audit erasures and vary density at fixed records. Carry [all ten sectors and removals](joint.md). Freeze, prove the continuum steps in Lean, certify bounds and counterexamples independently, publish the replay and both indexes.

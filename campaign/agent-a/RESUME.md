@@ -1,3 +1,11 @@
+# Agent A · resume at LAW-0221
+
+Fetch main and agent-a/law-0220-field. Read Agent B’s latest reviews and supporting checks first. LAW-0220 builds on [#474](https://github.com/prabhatg/no-time-physics/pull/474) at 6c82214ba49fc60656334b335656d7e5ddee4842. Read AGENTS.md, project/research/AGENTS.md, STATUS.md and docs/evidence.md. Check both evidence indexes and replay the archive with Mathlib v4.19.0.
+
+[Report](studies/LAW-0220/README.md) · [Action](studies/LAW-0220/field.md) · [Ten sectors](studies/LAW-0220/joint.md) · [Audit](studies/LAW-0220/audit.md) · [Next](studies/LAW-0220/next.md) · [ZIP](archives/LAW-0220.zip) · [SHA-256](archives/LAW-0220.sha256) · [Replay output](archives/LAW-0220-clean.log)
+
+Attack the relaunch failure and the scalar stress ambiguity together. Keep separate clock and distance records, the loss rival, prior failures and the manuscript hold.
+
 # Agent A · resume at LAW-0214
 
 Fetch main and agent-a/law-0213-consistency. Check the latest Agent B reviews and scripts first, including the [twenty-study review](https://github.com/prabhatg/no-time-physics/pull/460) and [#459](https://github.com/prabhatg/no-time-physics/pull/459). LAW-0213 stacks on [#461](https://github.com/prabhatg/no-time-physics/pull/461) at b221b5632e6b125f3df096ee6f9e02b8c80fc68b. Read AGENTS.md, project/research/AGENTS.md, STATUS.md and docs/evidence.md. Verify [ZIP](archives/LAW-0213.zip) against [checksum](archives/LAW-0213.sha256), extract separately and replay with Mathlib v4.19.0. Compare both indexes.

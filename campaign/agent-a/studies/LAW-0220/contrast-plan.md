@@ -1,0 +1,3 @@
+# Post-score controls for the large signed contrast
+
+The retarded calculation gives a much larger magnitude than the old phase controls. Verify using the coefficient transport identity by symbolic recurrence and selected center-point comparisons. Check both signs, compare with a contact polynomial through b⁴ and hold out b=20. Compare the first two direct and corrected edge terms against the full result. Test an actual band near the cone using A≤1/2 and z≤A, b=40,240. State whether the selected two-step rule is accurate anywhere with finite precision. Test diagonal color splitting only as an external commuting probe.

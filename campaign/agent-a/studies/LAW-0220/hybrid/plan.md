@@ -1,0 +1,5 @@
+# Adversarial replay of the mixed chart and bulk sum
+
+Use one hard-band chart and one independent stationary Poisson bulk in 3+1. Start at a chart site and launch one P, then any number of E transfers, with source and reception roles distinguished. Assume an externally supplied compact lab time T and constant envelopes p,e on regular P,E interiors. The direct P sheet uses calibrated saturated arrows. Require strict causal times and normalization 1/ρ per bulk arrival. No clipping or resampling.
+
+Forecast exact smeared first moment, and use shared arrival points of two paths in the same bulk realization to test absolute second moment and variance. Seek an explicit relative variance envelope against the absolute mean majorant, conditional on the chart. Test the constant unit envelope at T=1,2 and ρ=1/10,1,10,100, with an exact one-leg variance control and a two-leg shared-point polynomial. Check how many independent launches suffice for 1% error at 95% confidence in envelope units. Challenge the universal propagator interpretation by changing the source or readout class. No instrumental data.

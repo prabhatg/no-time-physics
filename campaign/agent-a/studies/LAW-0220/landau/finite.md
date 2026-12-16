@@ -1,0 +1,3 @@
+# Finite supports after finding the infinite-mode sign
+
+Keep the initial settings. Truncate the normalized n=1 wavefunction at b R²/2=25 and renormalize, with longitudinal Dirichlet sine window of length L=100 and duration U=5. Forecast errors below .00001 from combined truncations at all four settings. Include the independent .00001 readout bound, and try uncontrolled coherent admixture of norm .001 beyond the ideal finite preparation. Distinguish the tolerance for a single squared mass from the one for the reference 91-group average. Try a tachyonic continuation test at b=40, t=1 and x=exp(−50), x=1. This is a test of analytically resumming the segment rule past the convergent range.
