@@ -1,0 +1,3 @@
+# Precision extension after deriving a coarse width bound
+
+Use the exact inverse of the open normal Laplacian shifted by the mass gate squared. Determine the smallest integer N for which any linear combination of bare photon modes can have RMS mass ≤.0025 and effective mirror-to-charge ratio ≤.01 on the two rest singular profiles. Keep a single mass eigenstate as a distinct, stronger control. Forecast width of order 1500, with a first standing mode within a factor three of this mass. Preserve the free boundary prescription. Explicit gauge symmetry breaking and dressed gauge fields are excluded.

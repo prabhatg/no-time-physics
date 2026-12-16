@@ -1,0 +1,3 @@
+# Follow-up to the bridge design
+
+Delays on these fixed orders reach 60 layers. The resolved rest channel aliases at multiples of 8 and 16. Check all integer delays 1 through 60 for the zero-setting commutator supports of the equal-site bulk field and its local pair, summing over every momentum weighted by 1/(2x) and normalizing the total variance. Do the same test for an independent single oscillator per slot with the rest frequency. This test follows inspection of the order depths. Compare rounded and constant dispersion on a single physical momentum 1 in a one-layer cover against a calibrated equal-charge phase reference. Require a finite 95% test conditional on ideal reference control.

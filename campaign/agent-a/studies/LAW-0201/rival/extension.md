@@ -1,0 +1,3 @@
+# Extra readings after the endpoint attack
+
+A and B differ by about 3% in total while the largest relative mismatch among four static probes is about 1.82% at Q²=256. At the midpoint C, add this eighth reading and freeze the target that exact data now constrain the total ratio to less than 1.01 on [1,16]. Seek sharp two-sided bounds and certified positive extremizers, then repeat allowing ±1% relative error on this last reading. Independently, test total-ratio identification with no cutoff for arbitrarily precise fixed probes or even a common smooth threshold. Compare the proposed gravitational discriminator to the actual asymptote of Q² B(Q²). No claim for a specified UV model without identifying all additional inputs.

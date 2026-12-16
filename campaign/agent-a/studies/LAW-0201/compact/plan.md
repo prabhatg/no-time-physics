@@ -1,0 +1,5 @@
+# Frozen global attack
+
+In the compact face disk of LAW-0200 test an arbitrarily long spatial dressing that uses correlated, randomly directed paths with finite intersection moments. At minimum prove that bounded joint interaction degree in a phase and amplitude factorization still fails at any range. Keep .01 visibility and both plaquette means. Test how many incident links must be coupled to keep that visibility. Accept no upper edge without a uniform lower spectral reading.
+
+As a constructive control, use independent tiny full-support link noise plus canceling microcycle phases on pairs of fine links, then Haar gauge rotations. Match each elementary plaquette mean in bulk. Work on coarse rails with two fine links per step. Compare static overlap and large-distance work to distinguish a visible line from a Coulomb tail. Test a deliberately straight path, a diffusive walk, and a process with random dyadic velocities and exponential intersection tails. Count resources including normalization. Keep conditional hypotheses explicit. No claim of a true disk edge from a distinct ensemble.

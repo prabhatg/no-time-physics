@@ -1,0 +1,3 @@
+# Isotropic refinement after the fixed-space exclusion
+
+The first proof needs h extremely small against a. Try an independent limit h=a→0 in infinite volume with the same density and charge. For closed path currents, use first crossings on a skeleton of two-step blocks at separated levels and switch the order of orthogonal steps. Forecast an exponential charged-line gap of order 1/a and an exponentially localized neutral bubble. Test if exact cubic symmetry, positivity, bounded moments and an auxiliary coupling tuned to its rest energy nevertheless recover a unit-speed mobile neutral pole at both depths. Keep the cost of critical tuning visible. Seek explicit interval bounds even if very conservative. Separate finite work from the point-charge contact.

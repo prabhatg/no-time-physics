@@ -1,0 +1,3 @@
+# After the fixed-mass bound
+
+Permit an arbitrary positive mixture of paired vertices at squared masses t≥1, with different form factors at different masses. Preserve physical thresholds, the free on-shell spin contractions, positive tensor inverse, no independent Maxwell term and the switching test of the same photon. Test whether a bound on the charge-weighted mean squared mass suffices for the exclusion. Predict that any escape needs the total electric spectrum concentrated at small relative velocity in addition to a divergent mean squared mass. Try a positive spectral rival outside the bounded-mean assumption. Require an explicit comparison of its running with the unit-mass reference. This is a post-hoc generalization.

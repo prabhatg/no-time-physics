@@ -1,3 +1,9 @@
+# Unification status · LAW-0201
+
+[Report](campaign/agent-a/studies/LAW-0201/README.md) · [Main bound](campaign/agent-a/studies/LAW-0201/band.md) · [Ten sectors](campaign/agent-a/studies/LAW-0201/joint.md) · [Challenges](campaign/agent-a/studies/LAW-0201/audit.md) · [Evidence](docs/evidence-law-0201.md) · [Next](campaign/agent-a/studies/LAW-0201/next.md)
+
+At finite soft charge the Gaussian path bound excludes finite unsubtracted charged-reference energy in the isotropic continuum limit. A tuned neutral pole still reaches the common speed. A reference-subtracted comparison is decisive. Counted geometry corrects both gradient signs but matches their required ratio only once in 42 cases. The supersymmetric neutral multiplet fails the binding identification. The disjoint clock and radar tests fail jointly and all sectors still permit a fundamental metric. The manuscript stays on hold.
+
 # Unification status · LAW-0200
 
 [Report](campaign/agent-a/studies/LAW-0200/README.md) · [Ten sectors](campaign/agent-a/studies/LAW-0200/joint.md) · [Challenges](campaign/agent-a/studies/LAW-0200/audit.md) · [Evidence](docs/evidence-law-0200.md) · [Next](campaign/agent-a/studies/LAW-0200/next.md)

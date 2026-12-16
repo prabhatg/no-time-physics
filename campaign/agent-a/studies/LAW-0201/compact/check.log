@@ -1,0 +1,8 @@
+future 56482/17 cost ppm 12
+rows 1 1 [0, 1, 0, 0]
+rows 2 4 [0, 10, 3, 2, 1, 0, 0]
+rows 3 16 [0, 144, 50, 31, 18, 8, 4, 1, 0, 0]
+rows 4 64 [0, 2160, 796, 510, 327, 158, 83, 38, 17, 6, 1, 0, 0]
+M A2 floor mass work1 work2 16 92817171 18576289 73041644 6787185 7053852
+M A2 floor mass work1 work2 32 95911077 19195499 71402152 3508203 3774869
+same paths, disk RMS and general 1% query bounds exceed 10^12 at depth 1000000
