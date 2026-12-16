@@ -1,0 +1,3 @@
+# Testing the rational rival beyond leading order
+
+After the leading calculation I read the parent pole.py. Its small corrections can exceed the size of the leading decision reversal. Test whether a new common coefficient can still put the same two UV rivals on opposite sides of the full complex-pole gate at the shallow mass. Use only the six-location pair with no kinetic term and four common spacelike calibration nodes, both μ. Keep leading coefficients and their finite-cut predictions. Compute open channels by deforming t into the lower half-plane and integrate local Taylor coefficients directly. Use a separate root certificate. Predict the leading prefactors need revision but a retuned interval exists. The scale is selected on purpose for this counterexample.

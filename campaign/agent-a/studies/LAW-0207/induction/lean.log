@@ -1,0 +1,4 @@
+'Bounds.transfer' depends on axioms: [propext, Quot.sound]
+'Bounds.bills' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bounds.split' depends on axioms: [propext, Quot.sound]
+'Bounds.boundSum' depends on axioms: [propext, Quot.sound]

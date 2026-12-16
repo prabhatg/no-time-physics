@@ -1,0 +1,3 @@
+# Running triangle challenge after the constant-vertex calculation
+
+Use a single Dirac triangle as a function of the pair invariant t for both mass calibrations. Use its two-fermion dispersion integral, and test below threshold against the independent simplex at both masses. Keep both μ, all three vector pairs and U=20. Use the modulus squared above the fermion threshold and the analytic square on a deformed contour below it. Predict that the running spectral weight shifts the real subtraction and complex residue while preserving the shallow miss and deep pass at Z=0. Compare to the 1% gate, free charged channel first, then central linear elastic plus real moments. Test quadrature doubling, deformation and the Z=.04 alternative. Numerical sensitivity only.

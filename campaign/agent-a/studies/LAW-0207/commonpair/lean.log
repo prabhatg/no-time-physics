@@ -1,0 +1,3 @@
+'Common.scale' depends on axioms: [propext, Quot.sound]
+'Common.distinguish' depends on axioms: [propext, Quot.sound]
+'Common.uniqueTwo' depends on axioms: [propext, Classical.choice, Quot.sound]

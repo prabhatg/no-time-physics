@@ -1,0 +1,3 @@
+# Exploratory attack after first survival scores
+
+Challenge the clock with a smooth cumulative hazard perturbation vanishing before .96 and after T₀, matching both rest calibrations and all endpoint slopes. In u=(τ−.96)/(T₀−.96) on [0,1] add 4Γ(T₀−.96)u²(1−u)². Predict a disjoint 10% time rival for all four long moving cases, identified by an independently timed midpoint readout. Certify in Z3 and Arb. In the old b=64 panel sum exact binomial duration probabilities conditional on each N, then lower-bound joint transfer with the spatial Chernoff criterion. Expect calibrated long b=64 above .90 across repetitions, with short inherited preparations far below.

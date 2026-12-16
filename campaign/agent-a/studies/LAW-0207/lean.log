@@ -1,0 +1,8 @@
+'Pole.finiteWard' depends on axioms: [propext, Quot.sound]
+'Pole.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pole.poleContact' depends on axioms: [propext, Quot.sound]
+'Pole.omission' depends on axioms: [propext, Quot.sound]
+'Pole.boost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pole.calibrated' depends on axioms: [propext]
+'Pole.threshold' depends on axioms: [propext, Quot.sound]
+'Pole.passive' depends on axioms: [propext, Quot.sound]
