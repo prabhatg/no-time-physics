@@ -1,0 +1,45 @@
+positive spectral weights unsat
+spectrum cap additive unsat
+audit mixture unsat
+packet |A|^2, Re A^2 gated, mean and full in inverse tau [0.1332667410 +/- 2.58e-12] [0.1075956529 +/- 1.18e-11] [-0.04024934640 +/- 5.18e-13] [0.1176470588 +/- 2.36e-11]
+compact sign upper coefficient [-0.3898967972 +/- 2.42e-11]
+old B=0 cap and honest target [0.2588190451 +/- 2.53e-12] 0.5000000000
+n, critical delta E 1 [0.02156064895 +/- 7.78e-13]
+  delta E, hidden overlap squared, D, reaches target [0.01000000000 +/- 3e-16] [0.7541260946 +/- 3.68e-11] [0.5444178312 +/- 1.44e-11] True
+  delta E, hidden overlap squared, D, reaches target [0.1000000000 +/- 1e-15] [0.9095673657 +/- 2.05e-11] [0.3890528172 +/- 2.96e-11] False
+  delta E, hidden overlap squared, D, reaches target 1.000000000 [0.9965199564 +/- 4.13e-11] [0.2650174014 +/- 3.13e-11] False
+  delta E, hidden overlap squared, D, reaches target 10.00000000 [0.9999636555 +/- 9.35e-12] [0.2588845457 +/- 1.10e-11] False
+  delta E, hidden overlap squared, D, reaches target 100.0000000 [0.9999996364 +/- 8.62e-12] [0.2588197005 +/- 1.49e-11] False
+  full line, hidden overlap squared, D, reaches target 1.000000000 [0.2588190451 +/- 2.53e-12] False
+n, critical delta E 24 [0.5980172359 +/- 3.87e-12]
+  delta E, hidden overlap squared, D, reaches target [0.01000000000 +/- 3e-16] [0.001144603971 +/- 2.74e-13] [0.9994658923 +/- 4.29e-11] True
+  delta E, hidden overlap squared, D, reaches target [0.1000000000 +/- 1e-15] [0.1028103596 +/- 3.20e-11] [0.9508294424 +/- 2.25e-11] True
+  delta E, hidden overlap squared, D, reaches target 1.000000000 [0.9197377408 +/- 3.77e-11] [0.3766603316 +/- 1.62e-11] False
+  delta E, hidden overlap squared, D, reaches target 10.00000000 [0.9991280963 +/- 4.65e-11] [0.2603858586 +/- 3.69e-11] False
+  delta E, hidden overlap squared, D, reaches target 100.0000000 [0.9999912734 +/- 2.99e-11] [0.2588347738 +/- 3.78e-11] False
+  full line, hidden overlap squared, D, reaches target 1.000000000 [0.2588190451 +/- 2.53e-12] False
+n, critical delta E 56 [0.9431932107 +/- 1.34e-11]
+  delta E, hidden overlap squared, D, reaches target [0.01000000000 +/- 3e-16] [1.370447004e-7 +/- 7.54e-18] [0.9999999361 +/- 3.23e-11] True
+  delta E, hidden overlap squared, D, reaches target [0.1000000000 +/- 1e-15] [0.004951681656 +/- 4.88e-14] [0.9976873348 +/- 4.96e-11] True
+  delta E, hidden overlap squared, D, reaches target 1.000000000 [0.8226517356 +/- 1.05e-11] [0.4821363723 +/- 3.46e-11] False
+  delta E, hidden overlap squared, D, reaches target 10.00000000 [0.9979667404 +/- 3.12e-11] [0.2624582922 +/- 4.84e-11] False
+  delta E, hidden overlap squared, D, reaches target 100.0000000 [0.9999796381 +/- 2.16e-11] [0.2588557436 +/- 8.32e-12] False
+  full line, hidden overlap squared, D, reaches target 1.000000000 [0.2588190451 +/- 2.53e-12] False
+zero flags, bad probability upper, mixture cap, needed bad probability [3.744659733e-6 +/- 5.94e-17] [0.3826857440 +/- 5.59e-12] [0.1900427978 +/- 1.09e-11]
+unseen carriers unsat
+zero audit efficiency leaves the entire failure fraction [0,1]
+delta E, work lower /E for 1, 24, 56 channels [0.01000000000 +/- 3e-16] [2.984155183 +/- 2.70e-11] [71.61972439 +/- 1.36e-9] [167.1126902 +/- 4.65e-8]
+delta E, work lower /E for 1, 24, 56 channels [0.1000000000 +/- 1e-15] [0.04527073937 +/- 1.64e-12] [1.086497745 +/- 1.60e-10] [2.535161405 +/- 3.72e-10]
+delta E, work lower /E for 1, 24, 56 channels 1.000000000 [7.073553026e-5 +/- 3.07e-15] [0.001697652726 +/- 3.14e-13] [0.003961189695 +/- 2.69e-13]
+weak-switch coefficient per channel [0.02493389253 +/- 4.92e-12]
+finite visible fraction and stressed discrimination [0.9950371902 +/- 1.00e-11] [0.5439687260 +/- 4.43e-11]
+gate penalty multiplier, unprojected margin [0.06141145667 +/- 1.45e-12] [0.1907957527 +/- 2.97e-12]
+n, delta E, projected and general lower B/E (clip below at zero) 1 1 [0.9385885433 +/- 3.15e-11] [0.1293842960 +/- 3.45e-11]
+n, delta E, projected and general lower B/E (clip below at zero) 1 10 [0.9938588543 +/- 3.32e-11] [0.1846546070 +/- 3.62e-11]
+n, delta E, projected and general lower B/E (clip below at zero) 1 100 [0.9993858854 +/- 3.34e-11] [0.1901816381 +/- 3.63e-11]
+n, delta E, projected and general lower B/E (clip below at zero) 24 1 [-0.4738749600 +/- 4.53e-11] [-1.283079207 +/- 3.43e-10]
+n, delta E, projected and general lower B/E (clip below at zero) 24 10 [0.8526125040 +/- 4.54e-12] [0.04340825670 +/- 1.57e-12]
+n, delta E, projected and general lower B/E (clip below at zero) 24 100 [0.9852612504 +/- 4.55e-13] [0.1760570031 +/- 2.52e-12]
+n, delta E, projected and general lower B/E (clip below at zero) 56 1 [-2.439041573 +/- 4.40e-10] [-3.248245821 +/- 2.64e-10]
+n, delta E, projected and general lower B/E (clip below at zero) 56 10 [0.6560958427 +/- 4.40e-11] [-0.1531084046 +/- 4.10e-11]
+n, delta E, projected and general lower B/E (clip below at zero) 56 100 [0.9656095843 +/- 3.44e-11] [0.1564053370 +/- 3.15e-11]
