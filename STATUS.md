@@ -1,3 +1,9 @@
+# Unification status · LAW-0205
+
+[Report](campaign/agent-a/studies/LAW-0205/README.md) · [Ten sectors and emergence](campaign/agent-a/studies/LAW-0205/joint.md) · [Audit](campaign/agent-a/studies/LAW-0205/audit.md) · [Evidence](docs/evidence-law-0205.md) · [Next](campaign/agent-a/studies/LAW-0205/next.md)
+
+A single cone with separate positive transverse responses survives as a hypothesis. Shared non-amplified states cannot supply both soft coefficients at fixed unit charge. The electric share is at most 6.60245%. Matched finite waves leave the clock rate undetermined. Calibrated duration and spatial success require 95 and 348 preparations respectively under a particular sharp cutoff. A fundamental metric can still reproduce the records. Covariant matching passes at the original coupling, but shallow binding misses 1% at P=5 after charge transfer. Fourth-order boost closure, mirror decoupling, vacuum protection and a dynamical area law remain open. Manuscript on hold.
+
 # Unification status · LAW-0204
 
 [Report](campaign/agent-a/studies/LAW-0204/README.md) · [Ten sectors and emergence](campaign/agent-a/studies/LAW-0204/joint.md) · [Audit](campaign/agent-a/studies/LAW-0204/audit.md) · [Evidence](docs/evidence-law-0204.md) · [Next](campaign/agent-a/studies/LAW-0204/next.md)
