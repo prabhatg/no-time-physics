@@ -1,0 +1,3 @@
+# Exploratory endpoint-only discriminator
+
+After passing the primary record test, remove raw count access. For S=1, test W=fX≤a with a=.10,.05,.02,.01,.001. Use the final .025 of the volume clock. Bound the probability under discard using the maximum reversed rise when there was no upper contact, and the maximum reversed drop after a contact. Test whether the retained-balance rule has a strictly larger probability. With a single calibrated bit recording the threshold and 1% symmetric errors, require a lower Bayes factor above 10 on a positive report for strong discrimination. Test thresholds against the same constant-vacuum control. No independent-trials claim across thresholds.
