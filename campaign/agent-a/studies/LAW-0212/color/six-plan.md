@@ -1,0 +1,3 @@
+# Agent B #459 · new rows, frozen before counting
+
+Use the six new groups in the gravity follow-up and the actual five-plus-one filter split. Keep all inherited high rows and all neutralized components active at high energy. Forecast negative one-loop beta for singlet extra groups, a sign depending on neutral quark partners if the six groups are promoted to color fundamentals, and a different count when preserving total states and filters. Enumerate equal-charge, equal-mask triplet repackings for the nonvisible rows and test whether a formal zero inverse at a finite upper boundary is compatible with negative beta on the last interval. No scattering or stress extrapolation to new color degrees without recomputation.

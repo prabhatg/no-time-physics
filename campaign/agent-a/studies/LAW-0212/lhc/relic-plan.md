@@ -1,0 +1,3 @@
+# Additional abundance diagnostic
+
+Exploratory once the Smith water scale was known. Supply an initially equilibrated symmetric population at x=m/T=30, g*s=100. Use dilute Maxwell-Boltzmann statistics with one spin state per sign as lower control. Assume adiabatic dilution, an integrated post-preparation two-body annihilation ceiling equal to radiation domination with g*s/sqrt(gρ)=10 and cross section times velocity ≤10^−4 GeV^−2 throughout, and no other sinks. M_P=1.22 × 10^19 GeV, s_today/(ρ_crit/h²)=2.7 × 10^8 GeV^−1 are rounded inputs. Predict a lower bound on Ωh² above the terrestrial conversion, then remove the initial density or the exposure to the ocean. No claim these inputs follow from the charge spectrum.
