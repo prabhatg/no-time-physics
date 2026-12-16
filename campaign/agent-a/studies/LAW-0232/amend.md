@@ -1,0 +1,5 @@
+# Correction and review tests
+
+The first Friedmann implementation failed the independent trace check before returning a scored row. It copied a factor of three from the leaf equation to the hub. The hub time component S⁰₀/det S−1 is y³−1 for each edge. Thus x=p Σ(yᵢ³−1)/r. Retain the frozen plan and reproduce this failure as a negative control. Preserve all targets. Test a dimensionless single-site combination Cᵢ=Rᵢ/(3Hᵢ²) in addition to the dimensional split. Seek an exact rational radiation witness. Demand a ratio of leading coefficient to the derived nonzero small-density coefficient within 1% at 1e−8.
+
+After Agent B #498 add two-invariant and speed tests, pole statistics and slip, scalar contamination of the echo and a nonlinear compact-source control. Prioritize conditions under which the signal could actually be observed. Use an explicitly added massive scalar of squared mass 4 and residue .1 relative to the massless normalization for the echo. Attack the old range test by allowing independent scalar charges. Treat extensions as exploratory.

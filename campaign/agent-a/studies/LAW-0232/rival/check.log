@@ -1,0 +1,21 @@
+zero 1 rest rays target inferred 0 [0, 0, 0, 0, 0, 0] 0 0
+zero 1/2 rest rays target inferred 0 [0, 0, 0, 0, 0, 0] 0 0
+positive 1 rest rays target inferred -6 [-4, -4, -4, -4, -4, -4] 12 12
+positive 1/2 rest rays target inferred -6 [-4, -4, -4, -4, -4, -4] 12 12
+null 1 rest rays target inferred 0 [0, 0, 0, 0, 0, 0] -120/7 0
+null 1/2 rest rays target inferred 9/7 [-36/7, -36/7, -36/7, -36/7, -36/7, -36/7] -174/7 -144/7
+higher family 15*e/28 + 7/8 -100/21 -125*e/84 - 25/56 7/2
+second 7*t**4*(x**2 + y**2 + z**2)/2 - 25*t**4/56 + 7*t**2/8 + (1 - 100*t**2/21)*(x**2 + y**2 + z**2)
+second 1 rest rays target inferred 0 [0, 0, 0, 0, 0, 0] -12/7 0
+second 1/2 rest rays target inferred 0 [0, 0, 0, 0, 0, 0] -453/28 0
+invisible stress sat
+a=5/7 b=-20/21
+half gate in original family unsat
+rejected missing transverse Hessian sat
+a=1 b=0
+matched Ricci identity unsat
+moments [1, 1/2, 3/10, 1/5, 1/7, 3/28] [1, 1/2, 3/10, 1/5, 7/50, 1/10] [1, 1/2, 3/10, 1/5, 1/7, 3/28]
+quadratic Q 2 star target 2808/7 read 2808/7 error 0
+quadratic Q 3 star target 2808/7 read 2808/7 error 0
+quartic Q 2 star target -1062216/175 read -1062408/175 error -192/175
+quartic Q 3 star target -1062216/175 read -1062216/175 error 0
