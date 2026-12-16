@@ -1,0 +1,3 @@
+# Addition after Agent B review of PR 501
+
+Test side-by-side identifiability on the homogeneous branch. Compare Poisson events with density fixed per proper four-volume against events proportional to shift flux times radiation phase. Use the exact witness and another solution with identical visible calibrated comoving radiation. Derive the ratio of count intensities and any curvature combination it determines. Seek a counterexample with equal geometric volume ratio and unequal curvature splits. Any branches found by search are exploratory. Keep information from a bridge, cross-sector calibration and the field equations separate.
