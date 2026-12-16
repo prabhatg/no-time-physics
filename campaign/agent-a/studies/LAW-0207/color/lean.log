@@ -1,0 +1,5 @@
+'Parity.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Parity.cancellation' depends on axioms: [propext, Quot.sound]
+'Parity.center' depends on axioms: [propext, Quot.sound]
+'Parity.correction' depends on axioms: [propext, Quot.sound]
+'Parity.triplet' depends on axioms: [propext, Quot.sound]

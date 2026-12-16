@@ -1,3 +1,9 @@
+# Unification status · LAW-0207
+
+[Report](campaign/agent-a/studies/LAW-0207/README.md) · [Ten sectors](campaign/agent-a/studies/LAW-0207/joint.md) · [Audit](campaign/agent-a/studies/LAW-0207/audit.md) · [Evidence](docs/evidence-law-0207.md) · [Next](campaign/agent-a/studies/LAW-0207/next.md)
+
+One gauged source links normalization, decay and forward stress in a spectral reduction. The shallow width misses 1% at the benchmark. A free kinetic coefficient can change that. The earlier free width infimum rounds to 1.0774% on six radial nodes. The three-family electric target cannot keep the force and binding in the two-mode limit, and the induced continuum changes the line itself. On identical records, which interval is easier to distinguish depends on momentum. Entropy and curvature contact still allow a large density ambiguity. Every sector admits a fundamental metric with matching records. Manuscript on hold.
+
 # Unification status · LAW-0206
 
 [Report](campaign/agent-a/studies/LAW-0206/README.md) · [Ten sectors](campaign/agent-a/studies/LAW-0206/joint.md) · [Audit](campaign/agent-a/studies/LAW-0206/audit.md) · [Evidence](docs/evidence-law-0206.md) · [Next](campaign/agent-a/studies/LAW-0206/next.md)

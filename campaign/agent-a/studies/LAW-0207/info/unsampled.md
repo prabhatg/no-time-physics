@@ -1,0 +1,2 @@
+# Additional support-rival test
+Count exact hits on the far central orbit R=1 among all 154 selected records. If there are none, test a smooth positive conformal factor supported strictly between that center and the nearest sampled far radius. Require unchanged causal data and local inverse temperatures at every sampled H location but a 4/3 change in central lapse. This is a post-sample ambiguity witness with an additional profile, not a prospective indistinguishability claim under random resampling.

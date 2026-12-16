@@ -1,0 +1,4 @@
+'Common.staticMiss' depends on axioms: [propext, Quot.sound]
+'Common.pinned' depends on axioms: [propext, Quot.sound]
+'Common.constantKernel' depends on axioms: [propext, Quot.sound]
+'Common.rounded' depends on axioms: [propext, Classical.choice, Quot.sound]
