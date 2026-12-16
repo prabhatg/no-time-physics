@@ -1,0 +1,35 @@
+symbolic trace coefficient -B**2*d**2*y/(2*N*(N + y)) + (u - v)**2/(4*y)
+inverse determinant unsat
+vector outside two cone bracket unsat
+relative vector faster sat
+[('a', '1/2')]
+tensor cut extra zero sat
+[('a', '1'), ('b', '0'), ('h', '0'), ('l', '0'), ('r', '1')]
+negative inverse shift sat
+[('h', '1'), ('k', '1'), ('l', '1'), ('r', '1'), ('t', '1'), ('w', '-3')]
+witness index, tensor, vector, vector/matter, hub/matter 0 0.99999937764 0.99999953323 1.00000015559 1.00000062236
+witness index, tensor, vector, vector/matter, hub/matter 1 0.988142298456 0.991102290496 1.00299551193 1.01199999389
+flat check
+mass eigenvalues squared 1 1.01761349
+phase velocities k=100 vectors, tensors, max fractional difference, 1% limit 1.00005 1.00005088 1 1.00005 1.00005088 5.08793801e-05 True
+log10 load, yL yR NL NR H/√s wL wR -4 1 1.000000303 1 0.9999990919 5.163074531e-05 1 0.9999987892
+mass eigenvalues squared 0.9999989405 1.017612428
+phase velocities k=100 vectors, tensors, max fractional difference, 1% limit 1.00004935 1.00005062 0.999999989 1.00004909 1.00005059 5.0617483e-05 True
+log10 load, yL yR NL NR H/√s wL wR 0 1 1.003 0.9999993776 0.9911067254 0.0051477738 0.9999993776 0.9881422985
+mass eigenvalues squared 0.9849004348 1.012040411
+phase velocities k=100 vectors, tensors, max fractional difference, 1% limit 0.99115214 1.00004997 0.988191851 1.00000043 1.00004983 5.04390716e-05 True
+log10 load, yL yR NL NR H/√s wL wR 2 1.000716308 1.182876402 0.9963564568 0.683211475 0.04392429615 0.9956432692 0.5775848378
+mass eigenvalues squared 0.4029076415 1.000926563
+phase velocities k=100 vectors, tensors, max fractional difference, 1% limit 0.675007292 0.99678206 0.577618997 0.995693081 1.00000087 5.91419965e-05 True
+log10 load, yL yR NL NR H/√s wL wR 3 1.014869135 1.660535053 0.947241689 0.4566694093 0.1031432599 0.9333633831 0.2750134112
+mass eigenvalues squared 0.1365537422 0.8928387555
+phase velocities k=100 vectors, tensors, max fractional difference, 1% limit 0.418732088 0.949923452 0.275036244 0.933410744 1.00000098 8.30232066e-05 True
+log10 load, yL yR NL NR H/√s wL wR 4 1.135030587 2.639931925 0.7199107843 0.3526785284 0.2289785462 0.6342655364 0.1335937965
+mass eigenvalues squared 0.06831582928 0.4652284238
+phase velocities k=100 vectors, tensors, max fractional difference, 1% limit 0.275186165 0.719948354 0.133611429 0.634301531 1.00000149 0.000131987595 True
+log10 load, yL yR NL NR H/√s wL wR 6 2.386031465 7.648589411 0.4645957297 0.3158760601 1.160831796 0.1947148378 0.04129860333
+mass eigenvalues squared 0.07583153448 0.2137115237
+phase velocities k=100 vectors, tensors, max fractional difference, 1% limit 0.146695832 0.341065579 0.0413143939 0.194738066 1.0000093 0.000408670817 True
+log10 load, yL yR NL NR H/√s wL wR 8 6.159679848 23.35167719 1.20188601 0.6197764859 6.169358391 0.1951215063 0.02654098379
+mass eigenvalues squared 0.207038304 3.421894503
+phase velocities k=100 vectors, tensors, max fractional difference, 1% limit 0.117990971 0.341556265 0.0265719453 0.195181589 1.00016888 0.0109207671 False
