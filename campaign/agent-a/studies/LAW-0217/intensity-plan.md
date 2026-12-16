@@ -1,0 +1,2 @@
+# Absolute calibration extension after the ratio trials
+Test whether the unknown ordinary intensity can be fixed from the non-null sheets by averaging the Palm shear and matching to large-window pair counts. Forecast that 2n times the primitive residue density has mean L(2,χ₄)/(L(3,χ₄)ζ(4)). Test exact residues through n=40. Use this for the factorial clock and the incomparable onset. Try to fix even the bounded coincidence rate in the chart open at zero via the first two consecutive neighbors.

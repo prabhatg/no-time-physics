@@ -1,0 +1,5 @@
+# Count challenge · forecast
+
+In the proposed random SO(4,2) lattice, inspect primitive null vectors in a fixed compact window of the positive conformal chart, b between 1 and 2, projecting to ordinary Minkowski events. Hold the observation window fixed while the frame ranges over the invariant probability. This is a background spacetime and length convention.
+
+Forecast finite second ordinary moments and failure of third ordinary moments in every open window, through contraction of an entire rational totally isotropic plane in the rank-two cusp. Test sharpness by comparing contraction of a single rational line with the two-dimensional patch. Require a matching upper bound over all orientations, and a genuine lower bound for primitive vectors carrying allowed scale labels. Examine how the same concentration affects Palm measurements. If one cusp fails, report which and preserve the alternate. Check analytic estimates by independent finite computations and formal inequalities. No data fitting.

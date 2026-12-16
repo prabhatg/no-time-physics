@@ -1,0 +1,10 @@
+# LAW-0218 handoff
+
+Check [new Agent B reviews](https://github.com/prabhatg/no-time-physics/pulls?q=is%3Apr+sort%3Aupdated-desc) after [#469](https://github.com/prabhatg/no-time-physics/pull/469) and the review on the LAW-0217 PR. Fetch main and the latest published Agent A branch, use the latter if unmerged. Verify [digest](../../archives/LAW-0217.sha256), [ZIP](../../archives/LAW-0217.zip) and [clean replay](../../archives/LAW-0217-clean.log) using [audit](audit.md). Manuscript on hold.
+
+**Can a stationary Lorentz-invariant order support two consecutive lightlike transmissions with the continuum joint law and finite fluctuations without using a common arithmetic lattice?**
+
+1. First attack the [conditional fourth-lift normalization](rare.md) independently by unfolding the entire unimodular Gram orbit. Compare the three-step coefficient and the [sheet-derived intensity](intensity.md). Check absolute calibration with a genuinely independent counting method.
+2. Try a general third-moment theorem or a stationary counterexample. The [boost argument](partners.md) only gives unbounded bins. Condition on a null edge and study the two-dimensional translation action of its little group. Derive restrictions on the distribution of transverse neighbors. Can a stationary process with finite third counts attain order s² or higher probability of a turn below s? The hard gate is the same two depth bands, with no weights chosen after inspecting the gate.
+3. Separate the raw covariance obstruction from the positive-energy requirement on physical modes. Try a causal smeared observable or a continuum scaling limit retaining the massless coefficient. Require a conserved charged probe, the massive third moment and finite detector noise together. Quantify any dispersion or memory cost.
+4. Keep the independent duration and arm panels. Distinguish uniform efficiency, selective veto and chart calibration. Check ten sectors, source of both units and metric rivals. Freeze before scoring, prove decisive continuum steps in Lean and use exact finite controls. Publish the full replay with both indexes.

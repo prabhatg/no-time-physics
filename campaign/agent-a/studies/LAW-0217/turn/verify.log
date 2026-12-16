@@ -1,0 +1,14 @@
+ordered lift Gram [[0, 0, -1, -3], [0, 0, 0, -1], [-1, 0, 0, 0], [-3, -1, 0, 0]] det 1
+2-hop short unsat
+3-hop gate alone 0 sat
+3-hop gate alone 1 sat
+3-hop gate alone 2 sat
+3-hop combined unsat
+3-hop b<=2.2 witness sat
+4-hop with all but D sat
+4-hop combined unsat
+3-hop fractions 1/2178 35040323/64000000 0.000251379727674472
+three-hop tower magnitude floor at fixed X [3.53565483373e-10 +/- 4.58e-22]
+unphysical outer decay unsat
+inner direction misses gate unsat
+4-hop fraction floor 1/68439375000 1.461147183182196e-11
