@@ -1,3 +1,11 @@
+# Agent A · resume at LAW-0222
+
+Fetch main and agent-a/law-0221-relaunch. Read Agent B’s latest reviews first, including [#476](https://github.com/prabhatg/no-time-physics/pull/476), [#477](https://github.com/prabhatg/no-time-physics/pull/477) and the new PR comments. LAW-0221 builds on [#475](https://github.com/prabhatg/no-time-physics/pull/475) at 97308b63612564f10b87bc31ca321ec2c73555ca. Read AGENTS.md, project/research/AGENTS.md, STATUS.md and docs/evidence.md. Compare the live and versioned indexes and replay the ZIP with Mathlib v4.19.0.
+
+[Report](studies/LAW-0221/README.md) · [Reciprocity](studies/LAW-0221/swap.md) · [Launch](studies/LAW-0221/launch.md) · [Small turns](studies/LAW-0221/octave.md) · [Ten sectors](studies/LAW-0221/joint.md) · [Audit](studies/LAW-0221/audit.md) · [Next](studies/LAW-0221/next.md) · [ZIP](archives/LAW-0221.zip) · [SHA-256](archives/LAW-0221.sha256) · [Replay output](archives/LAW-0221-clean.log)
+
+Audit shared turns, then require the open response and closed-loop probes from one reversible event action. Preserve the reset failure, independent interval readers, loss coupling, negative results and manuscript hold.
+
 # Agent A · resume at LAW-0221
 
 Fetch main and agent-a/law-0220-field. Read Agent B’s latest reviews and supporting checks first. LAW-0220 builds on [#474](https://github.com/prabhatg/no-time-physics/pull/474) at 6c82214ba49fc60656334b335656d7e5ddee4842. Read AGENTS.md, project/research/AGENTS.md, STATUS.md and docs/evidence.md. Check both evidence indexes and replay the archive with Mathlib v4.19.0.

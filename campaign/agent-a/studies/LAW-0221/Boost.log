@@ -1,0 +1,6 @@
+'Boost.form' depends on axioms: [propext, Quot.sound]
+'Boost.compose' depends on axioms: [propext]
+'Boost.parity' depends on axioms: [propext, Quot.sound]
+'Boost.collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Boost.finiteOrbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Boost.bessel' depends on axioms: [propext, Classical.choice, Quot.sound]

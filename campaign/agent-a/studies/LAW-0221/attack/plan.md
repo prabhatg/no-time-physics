@@ -1,0 +1,5 @@
+# Adversarial conditional relaunch and reversibility test
+
+Use independent hard-chart layers i≥1 with scale i^(3/4), the proposed smallest unused layer update and its alternative that restarts with no memory. Test two and three strictly timelike legs at depths ≤1/5 per leg, total <1/√2, positive magnitude gates. Require unit ratios to the continuum with 1% tolerance. Check whether exact reversal with positive routing is compatible with the Palm masses. Quantify reciprocity failure and cost of any signed repair.
+
+Try to prove a general exclusion for nonnegative, time-independent, memoryless layer transitions reproducing every finite timelike path mass on arbitrarily small increments. Does an acyclic transition graph force divergent noise over source layers? Use the induced one-step variance lower bound, test rare monotone routing and finite-memory extensions. Keep conditional mean, one-source relaunch and path composition separate. Verify decisive algebra with Lean, Z3 and Arb. No physical data or coordinates in the reader beyond supplied layer, field and chart settings.
