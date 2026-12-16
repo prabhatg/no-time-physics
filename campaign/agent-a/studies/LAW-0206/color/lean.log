@@ -1,0 +1,6 @@
+'Twist.detOne' depends on axioms: [propext, Quot.sound]
+'Twist.corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twist.obstruction' depends on axioms: [propext, Quot.sound]
+'Twist.transfer' depends on axioms: [propext, Quot.sound]
+'Twist.closed' depends on axioms: [propext, Quot.sound]
+'Twist.compare' does not depend on any axioms

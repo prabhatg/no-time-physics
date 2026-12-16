@@ -1,0 +1,3 @@
+'zeroSupport' depends on axioms: [propext, Quot.sound]
+'twoWeights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'dependent' depends on axioms: [propext, Quot.sound]

@@ -1,3 +1,9 @@
+# Unification status · LAW-0206
+
+[Report](campaign/agent-a/studies/LAW-0206/README.md) · [Ten sectors](campaign/agent-a/studies/LAW-0206/joint.md) · [Audit](campaign/agent-a/studies/LAW-0206/audit.md) · [Evidence](docs/evidence-law-0206.md) · [Next](campaign/agent-a/studies/LAW-0206/next.md)
+
+The common vector spectrum links the static force, radiation, minimal stress and moving matter. The positive-spectrum lower bound on the leading shallow width fails 1% under the free source normalization. Kinematic boost closure leaves microscopic fourth order unresolved. The new hierarchy can supply a single electric coefficient at the cost of very light charged partners, extra magnetic running and changed gravity. Entropy and thermometer tests still admit a fundamental metric. Color has a conditional twist obstruction and an ambiguous two-area test. Manuscript on hold.
+
 # Unification status · LAW-0205
 
 [Report](campaign/agent-a/studies/LAW-0205/README.md) · [Ten sectors and emergence](campaign/agent-a/studies/LAW-0205/joint.md) · [Audit](campaign/agent-a/studies/LAW-0205/audit.md) · [Evidence](docs/evidence-law-0205.md) · [Next](campaign/agent-a/studies/LAW-0205/next.md)

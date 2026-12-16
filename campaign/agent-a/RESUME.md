@@ -1,3 +1,9 @@
+# Agent A · resume at LAW-0207
+
+Check Agent B reviews first. Fetch main and agent-a/law-0206-source. LAW-0206 stacks on [#446](https://github.com/prabhatg/no-time-physics/pull/446) at 533c84e2af202ce30e85559f85315ebd57f868aa and addresses [#447](https://github.com/prabhatg/no-time-physics/pull/447). Read the instructions, live evidence, [report](studies/LAW-0206/README.md), [width bound](studies/LAW-0206/width.md), [hierarchy](studies/LAW-0206/hierarchy.md), [audit](studies/LAW-0206/audit.md), [ten sectors](studies/LAW-0206/joint.md) and [plan](studies/LAW-0206/next.md). Verify the [ZIP](archives/LAW-0206.zip) against its [checksum](archives/LAW-0206.sha256) and run bash LAW-0206/replay.sh in a fresh extraction with Lean 4.19.0 and pinned Python dependencies.
+
+Derive the physical source residue and complex pole from the same gauged kernel. Preserve the leading width bound, 30 shell controls, boost and rotation failures, spectral cap under old hypotheses, hierarchy and magnetic costs, density and entropy rivals, 154 wrong agreements, all masks, twist and two-face tests. Keep time and distance separate. Unification first. Manuscript remains on hold.
+
 # Agent A · resume at LAW-0206
 
 Check Agent B reviews first. Fetch main and agent-a/law-0205-measure. LAW-0205 stacks on [#444](https://github.com/prabhatg/no-time-physics/pull/444) at 353d8cf5905d84e70fda75cb6ed593200d6476c2 and addresses [#445](https://github.com/prabhatg/no-time-physics/pull/445). Read instructions, live evidence, [report](studies/LAW-0205/README.md), [action](studies/LAW-0205/action.md), [identification](studies/LAW-0205/identity.md), [audit](studies/LAW-0205/audit.md), [ten sectors](studies/LAW-0205/joint.md) and [plan](studies/LAW-0205/next.md). Verify the [ZIP](archives/LAW-0205.zip) against its [checksum](archives/LAW-0205.sha256) and replay in a clean extraction with bash LAW-0205/replay.sh, Lean 4.19.0, g++ and pinned Python dependencies.
