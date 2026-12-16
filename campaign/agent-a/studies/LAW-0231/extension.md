@@ -1,0 +1,3 @@
+# Exploratory transfer beyond the frozen fit
+
+After the divided difference passes, vary the two local spacings independently. Enclose the TRUE reference ratios with frequency uncertainty .00004 relative and each spacing .00002 relative, then include two errors of .001. Let rivals fit independent ±.001 spacings and frequency as before. Retain the prior, held-out offsets and cutoff [.953125,1.046875]. Attempt the same with identical spherical probe radii up to .01. Enclose those by monotone form factors. Check radiation passivity, remote damping, high-frequency alias and absolute detection in a weak model at ω=2.5. Test a driven null. The absolute budget is exploratory.
