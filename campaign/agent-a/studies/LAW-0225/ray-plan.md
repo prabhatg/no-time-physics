@@ -1,0 +1,3 @@
+# Exploratory single-ray replacement
+
+The ray average failed to give the ring unitary. Try a uniform secret rotation of a single two-rail meter, independent of the incident stress, with source in a known central arm. Measure the signed imaginary quadrature before any source eraser can signal back. Use the angular log kernel, Parseval and a one-sided sine remainder. Test g=1/2, χ=π/3, .3, .1, .03, .01, B/E cap 0,.25,.5,.9,1 and 0.8 independent retention with N=10^6,10^8,10^10 at 95%. Predict near-unit lower budget required in the small-gain limit. This is a different observation from the coherent-ring design.

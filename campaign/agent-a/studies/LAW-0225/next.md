@@ -1,0 +1,10 @@
+# LAW-0226 · Can a real meter enforce the hidden-energy limit?
+
+Read Agent B’s latest PRs and comments, verify the published parent tree and replay the archive. Keep the manuscript on hold. Lead with analysis, statistical identification, independent adversarial review, Lean and Z3. Keep all ten sectors and both time and distance controls.
+
+1. Replace the coherent ring integral by a quantum state of finite transverse extent. Specify a stress operator, a finite source width and gauge-invariant detector. Compute recoil, diffraction and the reciprocal field of the counterpropagating meter. Test whether a positive **total** energy limit survives localized negative quantum stress. Predict a two-setting phase and aperture dependence before scoring.
+2. Try to bound extra incident momentum with a measurement that does not itself require G. Include preparation, supports, returned carriers, supply, reset, and every signal from the private choice to the source readout. A direct dependence on the choice invalidates the common-channel bound. Test the strongest rival with the same readout budget. A copied and uncomputed path label already defeats unrestricted final-state tomography.
+3. In the same finite pulse, infer the duration and diameter with no externally tagged shock slice. Keep the partial-retention rival and distinguish actual material endpoints from the maximal diameter. Seek a joint measurement of t and χ without inserting the affine ratio h/R².
+4. Analyze a specific interacting correction or higher-derivative term that changes the failed simultaneous shear targets without spoiling positivity or the thermal and electrical tests. The free vector positivity bound is a hard control. Preserve the vacuum conservation, finite-depth wave and widely separated three-turn questions.
+
+For every proposed estimator state the record law, nuisance assumptions, usable information or exact degeneracy, uncertainty and rejection rule. Publish both indexes, clean replay and changes in scope.

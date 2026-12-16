@@ -1,0 +1,3 @@
+# Exploratory second audit of layer uncertainty
+
+The raw range Bernstein interval is too loose to establish a gain. Retain that result. For a fresh independent test seed 225485 (same training seed, trained model and sizes), tighten the range using a Bernstein polynomial enclosure for the projected score and upper-bound the second moment from the sample via a separate concentration event. Use the original ±1 clip and test whether the 1% improvement over the linear pair score can be certified for either observable. Equal Bonferroni allocation over two records and two tail events per record. Confirm that the reported bound is for the gain over the pair mean, not over the exact Fisher information of the full discrete pair histogram.
