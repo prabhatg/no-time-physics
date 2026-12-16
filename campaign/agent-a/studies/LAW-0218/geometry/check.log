@@ -1,0 +1,15 @@
+group dimension 10 det Ad boost 1
+line dimension 5 det Ad boost r**3
+hyperplane dimension 7 det Ad boost r**3
+invariant unmarked determinant unsat
+positive mark density boost unsat
+disjoint projected annuli unsat
+line threshold unsat
+missed lines with gain unsat
+mean diamond pi*T**6/1152
+mean box (11 + 5*pi)/(120*pi)
+diamond mean, line hit, pair hit [0.00272707695624 +/- 1.15e-15] [0.00543930701971 +/- 1.54e-15] [0.00272336185976 +/- 3.84e-15]
+box mean, line hit, pair hit [0.0708450729002 +/- 1.93e-14] [0.132109865770 +/- 2.30e-13] [0.0683937880036 +/- 2.78e-14]
+10^-1 turn chance, divided by s^2 [0.0246900879717 +/- 3.27e-14] [2.46900879717 +/- 3.27e-12]
+10^-3 turn chance, divided by s^2 [0.000249968752604 +/- 3.93e-18] [249.968752604 +/- 3.93e-12]
+10^-6 turn chance, divided by s^2 [2.49999968750e-7 +/- 2.62e-21] [249999.968750 +/- 2.62e-9]

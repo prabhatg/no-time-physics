@@ -1,0 +1,2 @@
+# Extension to the wider set of three-step Gram products
+After constructing square k support, widen to all primitive W and forecast an integrable bound on the weighted third-step absolute second moment by a lower density estimate using primitive sums of two squares. Check residue counts for k≤160, a discrete clearance bound for the whole ratio domain, and the scaling argument. The test uses the hard projected chart scaled once for the whole realization, h(r) proportional to r near zero and positive away from zero, site density in r proportional to r^(5/2) near zero.

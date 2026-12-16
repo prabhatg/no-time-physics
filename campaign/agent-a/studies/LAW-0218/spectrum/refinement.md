@@ -1,0 +1,2 @@
+# Revision after the first interval check
+The first three frequencies passed. At Q=40 directly subtracting nearly equal broad intervals failed to prove ordering. Keep every original frequency. Use positive polynomial error kernels for sign and tight error bounds, including a uniform relative envelope for all Q≥2. Check whether both the one-pole and five-term errors have a 1% boundary close to Q=2. The five-term estimate barely failed at Q=2 while the one-pole estimate barely passed.

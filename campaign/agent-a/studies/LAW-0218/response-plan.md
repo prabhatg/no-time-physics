@@ -1,0 +1,3 @@
+# Response and measurement extension
+
+After getting a candidate finite-variance second-order kernel, try resumming the entire massive tail into a signed weight on two lightlike hops on that same order. Compare with true repeated mass insertions by a local variation at a third site and a delayed phase at the second. Forecast exact agreement on the mean endpoint, a unit normalized zero-mode and zero normalized first cosine on the split sphere, and failure of the response to two separate intervening gates. Test color holonomy and a charge-conserving finite analogue, distinguishing model edge weights from physical probabilities. Test the dependence of the record inference on a global scale using distant count averages. No pole position or intrinsic physical unit is fitted.
