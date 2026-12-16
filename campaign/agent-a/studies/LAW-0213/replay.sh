@@ -5,10 +5,13 @@ unset PYTHONPATH PYTHONOPTIMIZE
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 LC_ALL=C PYTHONDONTWRITEBYTECODE=1
 : "${MATHLIB_ROOT:?set to initialized Mathlib v4.19.0 directory}"
 export LEAN_PATH="$MATHLIB_ROOT/.lake/build/lib/lean:$(echo "$MATHLIB_ROOT"/.lake/packages/*/.lake/build/lib/lean | tr ' ' ':')"
-sha256sum --quiet -c MANIFEST.sha256 freeze.sha256 gate.sha256 alternative.sha256 bridge.sha256 current.sha256
+sha256sum --quiet -c MANIFEST.sha256 freeze.sha256 gate.sha256 alternative.sha256 bridge.sha256 current.sha256 late.sha256
 tmp=$(mktemp -d)
 trap 'rm -rf "$tmp"' EXIT
 ( lean Joint.lean |diff -u Joint.log -
+  lean Packet.lean |diff -u Packet.log -
+  python late.py |diff -u late.log -
+  echo "Verified late review bounds, finite-packet obstruction and rate factors"
   for f in optimum loss far gate alternative bridge current;do python "$f.py"|diff -u "$f.log" -; done
   python figure.py|diff -u figure.svg -
   echo 'Verified joint optimum, all-rate inequalities, rate alternatives, differential fall and two-form controls'

@@ -21,6 +21,8 @@ Use one positive stress measure dS at invariant squared mass t, total B=8 ln(2)/
 
 ![Upper bound on the paired reading when the first comparison passes](figure.svg)
 
+**After [Agent B #462](https://github.com/prabhatg/no-time-physics/pull/462).** The same 91-group example also [passes the reduced transverse tree test](late.md) with an all-packet supremum .975840 under a direct 1% Maxwell term. Lean bounds the finite-packet fourth-order error. Full interacting stability remains open.
+
 ## What is still supplied?
 
 [Lean](moments/README.md) proves finite continuous moments do not determine a strictly positive continuous density on an infinite compact space with full-support reference measure. It also gives an exact span test for each proposed reading. This does not preclude unique determination on a restricted boundary family. The one dimensional anchor proposed here is the absolute intensity n in physical four-volume units. A rule relating stress to counted events and the smoothing convention are still required. Neither is fixed by converting units.

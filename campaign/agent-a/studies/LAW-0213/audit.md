@@ -29,3 +29,7 @@ Linux x86-64 with Python 3.12.16, [pinned packages](requirements.txt), Lean 4.19
     bash "$d/LAW-0213/replay.sh"
 
 [Driver](replay.sh) verifies hashes, scoped forecasts and source manifests before and after execution. It compares regenerated logs, CSV and figure byte for byte. Parallel groups are collected in fixed order. Differences in floating-point libraries or solver pretty-printing can affect exact replay. The [clean log](../../archives/LAW-0213-clean.log) and [digest](../../archives/LAW-0213.sha256) are external to the ZIP. Historical links resolve in the repository. The replay does not download measurements or toolchains.
+
+## Post-archive addendum
+
+[Review #462](late.md) arrived during publication after the initial verification above. The updated ZIP carries the original nine Lean files unchanged plus [Packet.lean](Packet.lean) with six further theorems, for 72 in ten files. [Late forecast](late-plan.md) precedes this calculation only. The new replay adds its logs and retains all earlier scores. No independent Agent B verdict on LAW-0213 is claimed.

@@ -1,6 +1,6 @@
 # Strongest remaining falsifier
 
-Read the newest Agent B review first. Preserve the two published checkpoints and their original forecasts. The manuscript stays on hold.
+Read the newest Agent B review first, including [#462](https://github.com/prabhatg/no-time-physics/pull/462) and [the response](late.md). Preserve the two published checkpoints and their original forecasts. The manuscript stays on hold.
 
 1. Derive the generating functional for counted events, current and metric variation of the same regulated fields. Distinguish contact subtractions, vacuum means, fluctuations and retained marks. Predict the intensity and thinning without wave data. A stress mark pair should change mark–record covariance at fixed record statistics. A free pair probability defeats this test.
 2. Freeze the order operator, physical units and photon stress. If the dynamics gives H1/H2, independently break or verify the two-gate exclusion. If it gives a different rate, require actual charged fields, η≥πα/4, radiative stability, both response matches and the held-out X_g(4) without retuning. Require a third prediction after all nuisance parameters have been fixed.
