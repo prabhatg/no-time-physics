@@ -1,0 +1,24 @@
+cp: cannot stat '/nonexistent/Mathlib/Analysis/Analytic/Uniqueness.lean': No such file or directory
+Verified layer projections, null inverse, occupancy and finite readers
+Wave propagation, pole and residue checks passed
+Verified causal past volume, signed vacuum probabilities and closure
+Verified endpoint energy, success and noise controls
+--- Past.log	2026-12-16 19:58:53.634003196 +0000
++++ -	2026-12-16 20:00:44.996762779 +0000
+@@ -1,10 +0,0 @@
+-'Past.estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+-'Past.extrapolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+-'Past.root_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+-'Past.clip' depends on axioms: [propext, Classical.choice, Quot.sound]
+-'Past.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+-'Past.point' depends on axioms: [propext, Classical.choice, Quot.sound]
+-'Past.variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+-'Past.intensity' depends on axioms: [propext, Classical.choice, Quot.sound]
+-'Past.projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+-'Past.coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Verified positive-product orbits, independently retained turn budget and density bounds
+Verified three-step target, chart controls, overlap and decay
+Verified equilibrium separation, spin-two cuts and joint thermal-current moments
+Verified thermal scalar fit and signed shear ceilings
+Verified reciprocal convexity, paired null fields, charge-gravity ratio and induced gauge action
+rc=1
