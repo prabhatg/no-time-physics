@@ -1,3 +1,9 @@
+# Unification status · LAW-0211
+
+[Report](campaign/agent-a/studies/LAW-0211/README.md) · [Optical response](campaign/agent-a/studies/LAW-0211/optical.md) · [Robustness](campaign/agent-a/studies/LAW-0211/tests.md) · [Gravity](campaign/agent-a/studies/LAW-0211/gravity/README.md) · [Spin](campaign/agent-a/studies/LAW-0211/spin/README.md) · [Ten sectors](campaign/agent-a/studies/LAW-0211/joint.md) · [Audit](campaign/agent-a/studies/LAW-0211/audit.md) · [Next](campaign/agent-a/studies/LAW-0211/next.md) · [Evidence](docs/evidence-law-0211.md)
+
+The calibrated five-group matter family requires causal momentum at least 11.82% above the paired gravitational crossing across all permitted row filters. Projected and direct photons share an ultraviolet floor but differ at finite momentum. Three poles occur in the inverse response. Two Dirac reductions match elastic tree scattering and disagree on infinite-cutoff stability. LEP excludes two specific production benchmarks. Timing and arm records still require calibrated gains. See the LAW-0210 thermal subset correction in the ledger. Every sector admits a fundamental metric rival. No discovery claimed. Manuscript on hold.
+
 # Unification status · LAW-0210
 
 [Report](campaign/agent-a/studies/LAW-0210/README.md) · [Action](campaign/agent-a/studies/LAW-0210/action.md) · [Stability](campaign/agent-a/studies/LAW-0210/stability.md) · [Ten sectors](campaign/agent-a/studies/LAW-0210/joint.md) · [Audit](campaign/agent-a/studies/LAW-0210/audit.md) · [Next](campaign/agent-a/studies/LAW-0210/next.md) · [Evidence](docs/evidence-law-0210.md)

@@ -1,0 +1,3 @@
+# Follow-up after finite bandwidth scores
+
+Without observing X_g, D or M₀, combine stress and optical normalization at fixed old masses. The optical normalization nearly exhausts the fixed-stress dual, so even the smallest ρ may remain too large for the previous paired gravity. Certify the lower dual with λ>0, stress multiplier −16.052 λ. Try bounding the actual paired crossing for each compatible spectrum as well. Mass and charges are supplied independently, using the benchmark's common mass and the 62 original neutralizations. Preserve the earlier finite-band methods as tests with weaker or different assumptions. Forecast that the 1% common-origin match fails for all allowed filters at fixed benchmark masses.

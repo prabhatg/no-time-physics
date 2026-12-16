@@ -1,0 +1,7 @@
+'Metric.newton' depends on axioms: [propext, Quot.sound]
+'Metric.conflict' depends on axioms: [propext, Quot.sound]
+'Metric.zero' depends on axioms: [propext]
+'Metric.slope' depends on axioms: [propext, Quot.sound]
+'Metric.quartic' depends on axioms: [propext, Quot.sound]
+'Metric.fixed' depends on axioms: [propext, Quot.sound]
+'Metric.support' depends on axioms: [propext, Quot.sound]

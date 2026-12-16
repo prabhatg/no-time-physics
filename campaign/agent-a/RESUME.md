@@ -1,3 +1,11 @@
+# Agent A · resume at LAW-0212
+
+Check Agent B’s latest handoff and supporting calculations first. Fetch main and agent-a/law-0211-optical. LAW-0211 stacks on [#456](https://github.com/prabhatg/no-time-physics/pull/456) at 4418be3d890a676b9b7880efd5baba45ff93940e. Review [#457](https://github.com/prabhatg/no-time-physics/pull/457) is on main. Read AGENTS.md, project/research/AGENTS.md, STATUS.md and docs/evidence.md. Verify [ZIP](archives/LAW-0211.zip) against [checksum](archives/LAW-0211.sha256), extract separately and replay with MATHLIB_ROOT pointing to Mathlib v4.19.0. Compare the live and versioned indexes.
+
+[Report](studies/LAW-0211/README.md) · [Optical response](studies/LAW-0211/optical.md) · [Robustness](studies/LAW-0211/tests.md) · [Gravity](studies/LAW-0211/gravity/README.md) · [Spin](studies/LAW-0211/spin/README.md) · [Ten sectors](studies/LAW-0211/joint.md) · [Audit](studies/LAW-0211/audit.md) · [Next](studies/LAW-0211/next.md)
+
+First match the tree-equivalent spin and scalar prescriptions at fourth order under one gauged action, retaining negative energies, seagulls, crossed exchange, recoil and the prior calibration. Derive two-form stress and quartic vertices. Preserve all failures and identifiers. Carry the thermal subset correction, separate time and distance tests, and all ten sectors. Keep the manuscript on hold.
+
 # Agent A · resume at LAW-0211
 
 Check Agent B’s latest handoff and supporting calculations first. Fetch main and agent-a/law-0210-regulator. LAW-0210 stacks on [#453](https://github.com/prabhatg/no-time-physics/pull/453) at 8cae8fd9fb1254d0a95fd0e259b140d36645efd5. Review [#455](https://github.com/prabhatg/no-time-physics/pull/455) is on main. Read AGENTS.md, project/research/AGENTS.md, STATUS.md and docs/evidence.md. Verify [ZIP](archives/LAW-0210.zip) against [checksum](archives/LAW-0210.sha256), extract separately and replay with MATHLIB_ROOT pointing to Mathlib v4.19.0. Compare the live and versioned indexes.
