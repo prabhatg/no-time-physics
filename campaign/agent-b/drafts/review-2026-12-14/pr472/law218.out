@@ -1,0 +1,24 @@
+C0 = 1/(8 pi V)             0.521269392989  (A: .521269392989)
+F = 2C0 = 1/(4 pi V)        1.04253878598 1.04253878598
+C2 = 1/(8V), 2C2/pi == F    1.63761609556 0.0
+radial marginal numeric vs 2pi sqrt(tau^2-2) 16.623746 16.623746
+D2 = 1.156212512  6F ln2/Z = 1.156212512 (A: 1.15621251)
+D3 = 1.027744455  16F ln2/(3Z) = 1.027744455 (A: 1.02774446)
+lambda = 16G/(pi^3 zeta4)  0.436709404069 (LAW-0217: .436709404069)
+primitive null count R=256 58142779840 (A: 58142779840)  normalized 0.436602595 (A: .43660259)
+Jacobi r2,r4 vs brute force n<=64: True
+K = 1.72305583 (A: 1.72305583)
+  D(0.05) quad 0.182190972  K A^g 0.182190972
+  D(0.20) quad 0.515313887  K A^g 0.515313887
+  D(0.50) quad 1.024535126  K A^g 1.024535126
+E N_s coefficient pi^2 K/(1+g) 9.717645371 (A: 9.71764537)
+sum of squared weights coeff 1/(16pi^2 K (1-g)) 0.01470079813 (A: .0147007981)
+occupancy bound (2s)^(7/4)/(3.5B): 1/((al+1)B)= 0.72  exponent (al+1)/2 = 1.75
+E lambda_r/lambda0 1.121463078  * lambda0 = 1.836575522 (A: 1.83657552)
+E lambda^2 quad vs closed 5.869565217 5.869565217
+distant covariance Var/mean^2 3.666980355 (A: 3.66698036)
+moment divergence q >= (al+4)/3 = 2.16667 = 13/6
+packing constant C 926.39005 < 927: True
+  q=2  alpha window (2, 3)
+  q=2.167  alpha window (2.5, 3)
+  q=2.3  alpha window (2.9, 3)
