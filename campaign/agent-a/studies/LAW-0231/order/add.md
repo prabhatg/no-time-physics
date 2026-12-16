@@ -1,0 +1,3 @@
+# Link to the longitudinal array after first numerical scoring
+
+Use the clock for a local cycle of known phase return at angular frequencies .25,2.5,3.5,4. Test ±.1% frequency and baseline, with ±.00005 registration discrepancies and an exactly tagged reference. Include 2 equal local spacing chords, two returns per cycle endpoint bound (early and late), six echo arrivals with both endpoints, and a common reference. Reserve 32 count readings. This extends the original 9 readings with fixed deterministic brackets so no selection of points by the count noise is required. Stress the threshold with signal at the registration limit and lag .02. These are exploratory additions.

@@ -1,0 +1,12 @@
+reference ratio change, raw 0 [+/- 2.28e-3]
+neighbor ratio deviation 0 [7.5e-5 +/- 7.21e-7]
+reference ratio change, raw 1 [+/- 4.14e-3]
+neighbor ratio deviation 1 [0.00021 +/- 5.49e-6]
+truth test range excluded boxes 1 1 0.25 0.953125 True 117
+truth test range excluded boxes 1 1 1.046875 8 True 169
+truth test range excluded boxes 1 -1 0.25 8 True 223
+truth test range excluded boxes 1 0 0.25 8 True 167
+truth test range excluded boxes -1 1 0.25 8 True 641
+truth test range excluded boxes -1 -1 0.25 0.953125 True 10659
+truth test range excluded boxes -1 -1 1.046875 8 True 10177
+truth test range excluded boxes -1 0 0.25 8 True 1569

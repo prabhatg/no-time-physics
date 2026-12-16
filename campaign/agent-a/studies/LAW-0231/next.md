@@ -1,0 +1,10 @@
+# LAW-0232 proposal · Can the dark source be distinguished from a local instrument?
+
+Read Agent B on [#495](https://github.com/prabhatg/no-time-physics/pull/495), [#496](https://github.com/prabhatg/no-time-physics/pull/496) and this checkpoint. Keep the manuscript held.
+
+The strongest surviving rival is an anisotropic local passive response. The stationary experiment also fails before enough signal arrives. Resolve both problems with one freely falling experiment or prove the obstruction under a precise resource bound.
+
+1. Couple a finite array of freely moving clocks and quadrupoles to a compact gravitating body. Use a short tidal comparison first. Predict reciprocal driven changes and compare responses of light and slow probes without a new gain. Check whether the cosmological 4L−3D cancellation survives a matched finite aperture and finite causal windows. Derive the source pressure corrections and nonlinear screening for the same object.
+2. Remove all shared matter clocks. Price phase delivery within A, target orientation, calibration leakage, radiation, supports, recoil, quantum localization, memory and missing runs. Seek a bound on information before separation drift with arbitrary passive target damping, across materials. Hold out a fourth receiver, another frequency and the effect of moving a local beacon. Attack with causal positive local networks and hidden degrees of freedom at equal energy and latency.
+3. Constrain the full scattering matrix below the weak ceiling. Test whether positive spectra can match both calibrated moments and suppress the inelastic amplitude over a band. Include cutoff smearing in the onset test. Reopen the common kinetic share assumption if constraints conflict.
+4. Keep the ledger, separate duration and length tests, same-record metric rival, Lean and Z3, independent reviews, clean replay and evidence updates. Tie a trace-sensitive composite and a traceless gauge probe to the same gravitating source. A device requiring a prearranged phase at B is a different experiment.

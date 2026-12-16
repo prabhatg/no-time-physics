@@ -1,0 +1,34 @@
+time same cross ratio 0.02 1.500067901e-09 7.284570167e-20 4.856160286e-11
+time same cross ratio 0.04 9.587527491e-08 7.454201301e-17 7.774894318e-10
+time same cross ratio 0.08 6.103076728e-06 7.611845011e-14 1.247214372e-08
+time same cross ratio 0.16 0.0003822669039 7.708049476e-11 2.016405134e-07
+m index ratios slope 4 1 1.247214372e-08 2.016405134e-07 4.015004169
+m index ratios slope 2 1 3.737409628e-08 6.021878868e-07 4.010103088
+m index ratios slope 4 3 7.927044521e-09 1.247482667e-07 3.976092881
+relative early filter gain needed 1.573366176
+positive sample time shift, split slope, same slope 1.594e-05 4.01356496 -0.0008663849828
+positive sample time shift, split slope, same slope 0.00011594 4.004545833 -0.006295800648
+positive sample time shift, split slope, same slope 0.01 3.189040588 -0.4973729509
+positive sample time shift, split slope, same slope -0.01 5.011702743 0.5998121847
+mean signs, normal per bin, nonpositive early prob 4.988857489e-09 8.065620537e-08 5.122774883e+15 0.344866756
+same late reference both bins, Gaussian N for rescaled difference 1.005128761e+19
+count bin, mean, low and high timing shifts 0.08 2560000 0.0003544965372 0.0003560743763
+count bin, mean, low and high timing shifts 0.16 40960000 0.0007089930743 0.0007121487527
+epsilon and b 0.008861875328 1.00445093
+offsets c d N-diff N-log 0 0 1 7.566734788e-08 1.168352696e+16 2.407383586e+17
+split slope bounds 4.015004169 4.015004169
+offsets c d N-diff N-log 1.594e-05 1.594e-05 1.001788165 7.556838851e-08 1.17351125e+16 2.416989947e+17
+split slope bounds 4.010698944 4.019309825
+offsets c d N-diff N-log 0.00011594 0.00011594 1.013083579 7.494757759e-08 1.206584535e+16 2.478181418e+17
+split slope bounds 3.983699786 4.046331279
+offsets c d N-diff N-log 0.0004560743763 0.0008121487527 1.066505082 7.103433328e-08 1.416827263e+16 2.698782638e+17
+split slope bounds 3.859852713 4.170252044
+log10 evidences fixed -5.587702738 -60.32142528 0.02396316303
+log10 split BF against shared, same fixed 5.611665901 60.34538845
+log10 evidences gain -5.729218751 -8.859295217 -0.09038520198
+log10 split BF against shared, same gain 5.638833549 8.768910015
+log10 evidences kick only -0.2482618412 -3.378338307 -0.2178079956
+log10 split BF against shared, same kick only 0.03045384558 3.160530312
+residual at low, high rate 0.002887050492 -0.08022139571
+rate gain extra bin model X/S counterfeit X/S 0.06959531661 65279.39719 7.774894318e-10 7.778834395e-10
+calibration N per ref sign, c d N-diff N-log 161240247.8 1.068640227 7.094082082e-08 1.424631613e+16 2.70427318e+17

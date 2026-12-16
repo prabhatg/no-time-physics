@@ -1,0 +1,3 @@
+# Additional tests after #496
+
+After direct ratio and finite profile scoring, the first Arb solver hit its 80001 box cap on two of eight domains. Keep those logs, retry with a divided difference at the identical tolerance and range. Use #496 to add an independent Lean proof of the onset coefficient for all finite graphs, a path rival, spatial front check, onset exposure and Bayesian stress test. Test whether the fitted slope and curvature force a small kinetic share on arbitrary positive trees. Seek a necessary cutoff condition. Other reviewers have their own protocols. Any new comparison is exploratory. Test gain, radiation and range independently. Do not translate a fixed spatial Fourier mode automatically into a localized pulse.

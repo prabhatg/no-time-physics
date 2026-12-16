@@ -1,0 +1,20 @@
+targets 1 False [0.179 +/- 6.10e-4] + [-0.126 +/- 7.19e-4]j [0.008 +/- 2.82e-4] + [0.119 +/- 2.56e-4]j
+truth test range excluded boxes 1 1 0.25 0.953125 True 117
+truth test range excluded boxes 1 1 1.046875 8 True 155
+truth test range excluded boxes 1 -1 0.25 8 True 221
+truth test range excluded boxes 1 0 0.25 8 True 165
+targets -1 False [-0.252 +/- 5.99e-4] + [0.421 +/- 7.81e-4]j [-0.074 +/- 7.33e-4] + [-0.331 +/- 8.67e-4]j
+truth test range excluded boxes -1 1 0.25 8 True 603
+truth test range excluded boxes -1 -1 0.25 0.953125 True 1793
+truth test range excluded boxes -1 -1 1.046875 8 True 3875
+truth test range excluded boxes -1 0 0.25 8 True 1333
+targets 1 True [0.179 +/- 6.69e-4] + [-0.126 +/- 7.25e-4]j [0.008 +/- 2.87e-4] + [0.119 +/- 2.56e-4]j
+truth test range excluded boxes 1 1 0.25 0.953125 True 117
+truth test range excluded boxes 1 1 1.046875 8 True 155
+truth test range excluded boxes 1 -1 0.25 8 True 221
+truth test range excluded boxes 1 0 0.25 8 True 165
+targets -1 True [-0.252 +/- 6.52e-4] + [0.421 +/- 8.38e-4]j [-0.074 +/- 7.51e-4] + [-0.331 +/- 9.18e-4]j
+truth test range excluded boxes -1 1 0.25 8 True 603
+truth test range excluded boxes -1 -1 0.25 0.953125 True 1915
+truth test range excluded boxes -1 -1 1.046875 8 True 4093
+truth test range excluded boxes -1 0 0.25 8 True 1339
