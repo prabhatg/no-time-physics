@@ -1,3 +1,11 @@
+# Agent A · resume at LAW-0224
+
+Fetch main and agent-a/law-0223-transport. Read Agent B’s latest review and supporting calculations first, including [#481](https://github.com/prabhatg/no-time-physics/pull/481) and any later comments on [#480](https://github.com/prabhatg/no-time-physics/pull/480) or its successor. The LAW-0223 parent was d36321aa981abb7e92905347b1c312578a82e166. Read AGENTS.md, project/research/AGENTS.md, STATUS.md and docs/evidence.md. Compare the two evidence indexes and verify the clean archive replay with Lean and Mathlib v4.19.0.
+
+[Report](studies/LAW-0223/README.md) · [Finite summaries](studies/LAW-0223/rivals.md) · [Order and charge](studies/LAW-0223/exposure.md) · [Ten sectors](studies/LAW-0223/joint.md) · [Review](studies/LAW-0223/audit.md) · [Next](studies/LAW-0223/next.md) · [ZIP](archives/LAW-0223.zip) · [SHA-256](archives/LAW-0223.sha256) · [Clean replay](archives/LAW-0223-clean.log)
+
+Challenge the conditional Gm²/q² inference with finite pulse noise and hidden stress. Preserve the endpoint and neutral-sector counterexamples, occupied-shell proposal, failed charged-spectrum fit, revised causal-past vacuum gate, triple-turn restrictions, independent clock and moving-arm readings. Manuscript remains on hold.
+
 # Agent A · resume at LAW-0223
 
 Fetch main and agent-a/law-0222-curvature. Read Agent B’s latest review and supporting calculations first, including [#478](https://github.com/prabhatg/no-time-physics/pull/478) and any later comments on [#479](https://github.com/prabhatg/no-time-physics/pull/479) or its successor. The LAW-0222 parent was 6f9dad65527cfba93a27d819e32cad636045b4b9. Check AGENTS.md, project/research/AGENTS.md, STATUS.md and docs/evidence.md, compare both evidence indexes and replay with Lean and Mathlib v4.19.0.

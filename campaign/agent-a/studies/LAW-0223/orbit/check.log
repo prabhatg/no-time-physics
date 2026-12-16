@@ -1,0 +1,45 @@
+hyperbolic split and parity shear passed
+parity of square complement unsat
+parity converse unsat
+all d through 128 checked. d, raw, primitive
+1 1 1
+2 2 1
+3 1 0
+4 4 2
+5 9 8
+6 2 0
+7 1 0
+8 8 4
+9 9 8
+12 4 0
+25 65 56
+64 64 32
+81 81 72
+125 425 360
+128 128 64
+Euler products passed
+C0 Euler raw primitive [0.5212693929891 +/- 2.92e-14] [1.554991488164 +/- 3.67e-13] [49.77662336995 +/- 2.23e-12] [42.49242044040 +/- 3.55e-12]
+raw and primitive n limit [57.01216176215 +/- 3.37e-12] [52.67572568563 +/- 1.33e-12]
+prefix removed, cap, bin n limit, full n limit 0 [45.88563618436 +/- 3.95e-12] [54.73853514362 +/- 3.64e-12] [39.48550659862 +/- 3.97e-12]
+prefix removed, cap, bin n limit, full n limit 1 [34.30937577398 +/- 8.03e-13] [48.33269150242 +/- 3.11e-12] [35.14331965124 +/- 3.51e-12]
+prefix removed, cap, bin n limit, full n limit 2 [28.52124556879 +/- 7.68e-13] [45.15578654666 +/- 4.71e-12] [33.13031961826 +/- 1.13e-12]
+prefix removed, cap, bin n limit, full n limit 3 [25.62718046619 +/- 3.45e-12] [43.90771353008 +/- 1.92e-12] [32.50867772198 +/- 5.00e-12]
+prefix removed, cap, bin n limit, full n limit 4 [24.18014791490 +/- 4.45e-12] [43.73601116315 +/- 2.29e-12] [32.66347312489 +/- 4.15e-12]
+prefix removed, cap, bin n limit, full n limit 5 [23.45663163925 +/- 3.40e-12] [44.13700757094 +/- 4.76e-13] [33.23138336891 +/- 4.14e-12]
+prefix removed, cap, bin n limit, full n limit 6 [23.09487350142 +/- 2.14e-12] [44.83404113446 +/- 4.46e-12] [34.01283928118 +/- 1.49e-12]
+prefix removed, cap, bin n limit, full n limit 7 [22.91399443251 +/- 1.02e-13] [45.68166807992 +/- 1.47e-12] [34.90292535611 +/- 4.31e-12]
+bin cost unsat
+full cost unsat
+m, bin power, full power, gain, attempts 43 [4.258524662976 +/- 3.97e-13] [7.911460902287 +/- 3.75e-13] [4.211781948144e+23 +/- 1.31e+10] [2.501634765065e+50 +/- 4.81e+37]
+m, bin power, full power, gain, attempts 57 [7.663317730817 +/- 1.32e-13] [14.14967481159 +/- 4.36e-12] [1.130591607823e+32 +/- 3.62e+19] [1.802617823323e+67 +/- 4.45e+54]
+m, bin power, full power, gain, attempts 84 [17.03409865191 +/- 4.42e-12] [31.26571680429 +/- 6.11e-14] [2.036692777479e+48 +/- 2.98e+35] [5.849829288235e+99 +/- 3.73e+86]
+m, bin power, full power, gain, attempts 202 [101.3331270191 +/- 3.05e-11] [184.6669799025 +/- 3.91e-11] [2.249077909840e+119 +/- 3.95e+106] [7.133475039119e+241 +/- 6.54e+227]
+B M lambda old intensity [4.104602029166 +/- 3.22e-13] [0.5349922439811 +/- 3.77e-14] [0.4367094040687 +/- 2.06e-14] [2.074369669326 +/- 4.23e-13]
+m test j density multiplier 43 bin 5 [5.403203489643 +/- 6.05e-14] [2.604744742241 +/- 4.15e-13]
+m test j density multiplier 43 full 6 [8.317999453013 +/- 4.09e-13] [4.009892535555 +/- 1.49e-13]
+m test j density multiplier 57 bin 6 [8.031780957020 +/- 3.17e-13] [3.871913996712 +/- 2.40e-13]
+m test j density multiplier 57 full 7 [12.35731216733 +/- 4.67e-12] [5.957140788381 +/- 2.39e-13]
+m test j density multiplier 84 bin 7 [13.77416929075 +/- 4.73e-12] [6.640170985154 +/- 2.23e-13]
+m test j density multiplier 84 full 8 [21.22331965521 +/- 3.52e-12] [10.23121383283 +/- 9.52e-13]
+m test j density multiplier 202 bin 9 [45.91342456120 +/- 3.99e-12] [22.13367522680 +/- 2.24e-13]
+m test j density multiplier 202 full 10 [70.89747571830 +/- 6.88e-13] [34.17784051062 +/- 2.58e-12]

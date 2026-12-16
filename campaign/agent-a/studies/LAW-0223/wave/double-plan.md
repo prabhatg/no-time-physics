@@ -1,0 +1,3 @@
+# Review #481 follow-up, after seeing the primary panel
+
+Agent B's proposal already appears in the path sum. Test the two-link correction again as an explicit double count under the exact shift. Use every inherited q=100 summary in [LAW-0222](../../LAW-0222/paths.log) and every new raw panel. Predict that adding the same term fails the 1% gate across ages, and no fixed multiple works. Separate the expected result from sample means by deriving a radial recurrence for the Poisson mean in both chord variables and bracketing the link and total contribution across each chord. Use positivity and monotonicity on time bins. Retain failure or inconclusive intervals, no fit or reselection.

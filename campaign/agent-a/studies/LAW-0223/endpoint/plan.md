@@ -1,0 +1,7 @@
+# LAW-0223 · Independent review of identifiability at finite resources
+
+The main reviewer supplied the null-coordinate ansatz with mean total count 100, a link fraction and a comparable-pair fraction. Before formal checks I explored the null energy condition (NEC) on a polynomial deformation numerically, including .25, .5, .7 baseline offsets and .1 to 1 perturbation scales. Negative examples included scale .8 on baseline .7. This is an exploratory review, not a fresh forecast of the numerical answer.
+
+Freeze for certification the baseline .7 and scale ±.5 multiplying u²−1.0442993532720073u+.236020429128338, allowing coefficient boxes ±10⁻¹¹. The parent handles equality of the statistics and endpoint amplitude. Require NEC pointwise for both profiles by a Bernstein test. A negative point kills that claim. Check baseline .7 and scale −.8 as an adverse case.
+
+Independently attack finite estimation even if the entire order in each diamond is given. Assume an oracle gives the two tips, no independent endpoint metric or curvature bound. Compare b=1/a equal to one and 1+(1−x/ε)₊⁴ with volume normalization. Expect A near one half but total variation below 10⁻⁶ by choosing ε≤10⁻⁴/√(nR), n≥1 mean count and R≥1 preparations. Gate simultaneous 1% accuracy with 95% probability for each. Require NEC and test the dominant energy condition (DEC) also. For expanding FLRW in the thin limit use a common projective transform κ=ε/32. No simulation, new observations or assumption that vacuum alone sources the profiles.
