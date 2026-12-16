@@ -1,3 +1,9 @@
+# Unification status · LAW-0225
+
+[Report](campaign/agent-a/studies/LAW-0225/README.md) · [Energy](campaign/agent-a/studies/LAW-0225/pulse.md) · [Coherence](campaign/agent-a/studies/LAW-0225/measurement.md) · [Clock and ruler](campaign/agent-a/studies/LAW-0225/records.md) · [Causal inference](campaign/agent-a/studies/LAW-0225/statistics.md) · [Pair statistics](campaign/agent-a/studies/LAW-0225/pairs/README.md) · [Shear](campaign/agent-a/studies/LAW-0225/shear/README.md) · [Vacuum](campaign/agent-a/studies/LAW-0225/vacuum/README.md) · [Matter](campaign/agent-a/studies/LAW-0225/wave/README.md) · [Ten sectors](campaign/agent-a/studies/LAW-0225/joint.md) · [Audit](campaign/agent-a/studies/LAW-0225/audit.md) · [Next](campaign/agent-a/studies/LAW-0225/next.md) · [Evidence](docs/evidence-law-0225.md)
+
+With positive null stress and an isolated two-ring meter, mimicking half-strength gravity at full visibility costs at least the visible pulse momentum in extra radiation. A reversible copy attains that bound. A private single-ray version gives a weaker finite bound. Separate counts recover a duration and a transverse diameter with a tagged observer. Tighter shared-event statistics improve one previous 1% decision. Four massless vectors preclude both gravity targets under the free-kernel prescription. All ten sectors still admit a fundamental metric. Manuscript on hold.
+
 # Unification status · LAW-0224
 
 [Report](campaign/agent-a/studies/LAW-0224/README.md) · [Bound](campaign/agent-a/studies/LAW-0224/theory.md) · [Instrument](campaign/agent-a/studies/LAW-0224/detector.md) · [Ten sectors](campaign/agent-a/studies/LAW-0224/joint.md) · [Audit](campaign/agent-a/studies/LAW-0224/audit.md) · [Next](campaign/agent-a/studies/LAW-0224/next.md) · [Evidence](docs/evidence-law-0224.md)

@@ -1,0 +1,62 @@
+profile j c A neutral 0 1 0.09963195005 0.9804123501 1.016666667
+R q-channel P single doubled 0 0.5 1.016666667 1.016666667
+R q-channel P single doubled 0.125 0.5586206897 1.14375 1.525
+R q-channel P single doubled 0.5 0.6923076923 1.525 3.05
+R q-channel P single doubled 1 0.8 2.033333333 5.083333333
+profile j c A neutral 0 2 0.09886343236 0.937696246 1.055555556
+R q-channel P single doubled 0 0.5 1.055555556 1.055555556
+R q-channel P single doubled 0.125 0.5586206897 1.1875 1.583333333
+R q-channel P single doubled 0.5 0.6923076923 1.583333333 3.166666667
+R q-channel P single doubled 1 0.8 2.111111111 5.277777778
+profile j c A neutral 0 3 0.09800420159 0.8866926697 1.107142857
+R q-channel P single doubled 0 0.5 1.107142857 1.107142857
+R q-channel P single doubled 0.125 0.5586206897 1.245535714 1.660714286
+R q-channel P single doubled 0.5 0.6923076923 1.660714286 3.321428571
+R q-channel P single doubled 1 0.8 2.214285714 5.535714286
+profile j c A neutral 1 1 0.100277137 1.014750564 0.9878614758
+R q-channel P single doubled 0 0.5 0.9878614758 0.9878614758
+R q-channel P single doubled 0.125 0.5586206897 1.11134416 1.481792214
+R q-channel P single doubled 0.5 0.6923076923 1.481792214 2.963584428
+R q-channel P single doubled 1 0.8 1.975722952 4.939307379
+profile j c A neutral 1 2 0.1011512379 1.062470489 0.9507235796
+R q-channel P single doubled 0 0.5 0.9507235796 0.9507235796
+R q-channel P single doubled 0.125 0.5586206897 1.069564027 1.426085369
+R q-channel P single doubled 0.5 0.6923076923 1.426085369 2.852170739
+R q-channel P single doubled 1 0.8 1.901447159 4.753617898
+profile j c A neutral 1 3 0.102533845 1.139723576 0.8968552074
+R q-channel P single doubled 0 0.5 0.8968552074 0.8968552074
+R q-channel P single doubled 0.125 0.5586206897 1.008962108 1.345282811
+R q-channel P single doubled 0.5 0.6923076923 1.345282811 2.690565622
+R q-channel P single doubled 1 0.8 1.793710415 4.484276037
+minimum gap and mixed separation 0.0006451869964 0.0004948644029
+log10 N protocol shape_certified T2_error_if_shape_known joint_certified 6 labels False 0.05590169944 False
+log10 N protocol shape_certified T2_error_if_shape_known joint_certified 6 one tally False 111.8033989 False
+log10 N protocol shape_certified T2_error_if_shape_known joint_certified 8 labels True 0.005590169944 True
+log10 N protocol shape_certified T2_error_if_shape_known joint_certified 8 one tally True 11.18033989 False
+log10 N protocol shape_certified T2_error_if_shape_known joint_certified 10 labels True 0.0005590169944 True
+log10 N protocol shape_certified T2_error_if_shape_known joint_certified 10 one tally True 1.118033989 False
+log10 N protocol shape_certified T2_error_if_shape_known joint_certified 12 labels True 5.590169944e-05 True
+log10 N protocol shape_certified T2_error_if_shape_known joint_certified 12 one tally True 0.1118033989 False
+log10 N protocol shape_certified T2_error_if_shape_known joint_certified 14 labels True 5.590169944e-06 True
+log10 N protocol shape_certified T2_error_if_shape_known joint_certified 14 one tally True 0.01118033989 False
+log10 N protocol shape_certified T2_error_if_shape_known joint_certified 16 labels True 5.590169944e-07 True
+log10 N protocol shape_certified T2_error_if_shape_known joint_certified 16 one tally True 0.001118033989 True
+R c I_label I_mixed 0.125 0.09963195005 0.7792627824 5.343744981e-07
+R c I_label I_mixed 0.125 0.09886343236 0.7792627824 5.380576132e-07
+R c I_label I_mixed 0.125 0.09800420159 0.7792627824 5.422446031e-07
+R c I_label I_mixed 0.125 0.100277137 0.7792627824 5.31326512e-07
+R c I_label I_mixed 0.125 0.1011512379 0.7792627824 5.272598101e-07
+R c I_label I_mixed 0.125 0.102533845 0.7792627824 5.209705127e-07
+R c I_label I_mixed 0.5 0.09963195005 0.3786982249 2.242247326e-07
+R c I_label I_mixed 0.5 0.09886343236 0.3786982249 2.25768991e-07
+R c I_label I_mixed 0.5 0.09800420159 0.3786982249 2.275244952e-07
+R c I_label I_mixed 0.5 0.100277137 0.3786982249 2.229467596e-07
+R c I_label I_mixed 0.5 0.1011512379 0.3786982249 2.212416381e-07
+R c I_label I_mixed 0.5 0.102533845 0.3786982249 2.186045702e-07
+charge monotonicity unsat
+gain confounder sat
+[s = 1, r = 0, q = 4]
+projective endpoint product unsat
+absolute magnitude confounder sat
+[s = 2, q = 4, v = 2, u = 1]
+derivative cap unsat
