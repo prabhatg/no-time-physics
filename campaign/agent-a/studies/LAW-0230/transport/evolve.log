@@ -1,0 +1,35 @@
+all-scale pressure lock unsat
+no dust creation unsat
+fixed fractional binding budget .2 at a=16 unsat
+local density matching unsat
+comoving free radiation with gradient unsat
+selection counterexample sat
+e=571/625 r=429/625
+negative distribution unsat
+mu-power, P4 moment 0 0
+mu-power, P4 moment 1 0
+mu-power, P4 moment 2 0
+mu-power, P4 moment 3 0
+mu-power, P4 moment 4 8/315
+D d X 0.1865031297 0.01036128499 0.793542858
+a, fractional density split, pressure split, comoving refill / D
+1 0 0 0
+1.01 6.171109372e-06 -0.0004042937708 0.002200220022
+1.1 0.0004858583085 -0.003284387925 0.0202020202
+1.5 0.004973196409 -0.008314611408 0.07407407407
+2 0.008720491267 -0.009713704674 0.1111111111
+4 0.0123485968 -0.01032081122 0.1666666667
+infinity 0.01305699482 -0.01036128499 0.2222222222
+z/pi, rel density shift, longitudinal and transverse pressure shift / bath density
+0 0 2.602085214e-17 2.602085214e-18
+.5 0.00460257366 -0.01863337827 0.01161797596
+1 0.05177304025 -0.02132845104 0.03655074565
+2 0.1487459604 0.06084208471 0.04395193787
+4 0.04729206639 0.04747733365 -9.263362901e-05
+peak, detected peak, robust lower gap, threshold, error upper 0.1420419292 0.1136335434 0.1105777685 0.05528888423 0.001910384488
+per launch Fisher information on modulation 0.02573919882
+dust number ratio, threshold, upper errors baseline vs exchange 1.142857143 1.071428571 3.684774957e-05 8.788172647e-05
+reference log count, duration numerator relative error, chord relative error, phase error, passes
+6 0.002086482754 0.01388937636 0.1014842079 False
+9 6.578065509e-05 0.0004386754283 0.003170680767 True
+12 2.079968207e-06 1.387159979e-05 0.0001002277469 True
