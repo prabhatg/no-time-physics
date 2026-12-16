@@ -1,0 +1,28 @@
+--- poles.log	2026-12-16 13:03:15.159997371 +0000
++++ -	2026-12-16 13:03:55.149873931 +0000
+@@ -6,10 +6,10 @@
+ 3 -0.01161 -0.00000 -0.00000 249.57632
+ 128 0.0001 40 binding 12.817586 12.816159 12.817585 12.817586 residue 0.8843347 fixed source ppm -4.5 fixed lapse binding ppm -0.42
+ P bare fourth exact static (% gap error)
+-0 -0.01113 -0.00000 -0.00000 -0.00000
+-1 -0.01113 -0.00000 -0.00000 26.08398
+-2 -0.01113 -0.00000 -0.00000 105.19835
+-3 -0.01113 -0.00000 -0.00000 238.95864
++0 -0.01113 -0.00000 0.00000 -0.00000
++1 -0.01113 -0.00000 0.00000 26.08398
++2 -0.01113 -0.00000 0.00000 105.19835
++3 -0.01113 -0.00000 0.00000 238.95864
+ 256 0.0001 40 binding 12.631564 12.630179 12.631564 12.631564 residue 0.8763217 fixed source ppm -5.12 fixed lapse binding ppm -0.41
+ P bare fourth exact static (% gap error)
+ 0 -0.01096 -0.00000 0.00000 -0.00000
+Verified all three forward meshes and disjoint intervals
+Verified virtual Ward products, frequency and seagull controls, and polarized two-photon cuts
+Verified leading heavy triplet loops, rational polarizations, interference and charge rivals
+Verified collider interval comparisons and conditional relic abundance bounds
+Verified periodic mirror algebra, nonresonance cells and independent orbital controls
+Verified six-group continuum color counts and spectator assumptions
+Verified sharp intensity duality and the joint paired-scale enclosure
+Verified paired gravity and causal coincidence with held-out waves and charge tests
+Verified reciprocal interval and arm transfers, common gain rival, pairwise sampling and entropy
+
+rc=1
