@@ -1,0 +1,3 @@
+# Nonforward extension
+
+Test distinguishable unit-mass scalars at spacelike transfer squared D=1/4, equal s=u=2+D/2, and the D=0 control. Use the LAW-0213 regulator subtraction (.5,4), the 91-group charge line in tower units (the probe mass is chosen as one tower unit), and a shifted Wick contour along the sum of the two imaginary average external momenta for each box. Include both orderings and scalar contacts. Expect the forward Maxwell value 33.711206, a distinguishable compensated nonforward value and shift independence within 0.1% on two contours. Numerical diagnostic only, since the signed line already failed positivity. Keep any contour failures.

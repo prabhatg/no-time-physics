@@ -1,0 +1,5 @@
+# Extension after review 465
+
+The full review arrived after the main path, record and shell scores. Those are held fixed. Use the exact two-frequency observable requested by B. Prove the continuum matter limit for nonnegative spectra with finite second moment. The Poisson coefficient should vanish, with the bare link starting at inverse squared Q. The known diamond link counts suggest quadratic growth in the time cutoff, different from the ultraviolet log. Test that forecast independently at a flat time cut T=2,4,8,16,32 and n=1. No fit of a horizon.
+
+Apply the same link replacement to the positive induced Maxwell integral, keeping the direct term local. Forecast unchanged reduced ultraviolet supremum at both fractions, with the spectral defect blocking a physical loop interpretation. Try the nonforward two-photon cut for the underlying Maxwell pole. Challenge the erasure rival by retaining all trial labels, test unprotected ratios against static and arbitrary apparatus, and estimate ideal mirror exposure at the stated upper bound.

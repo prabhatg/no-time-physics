@@ -1,0 +1,20 @@
+splits, order-27, center 0 1 1
+splits, order-27, center 1 10/9 2
+splits, order-27, center 2 4/3 4
+splits, order-27, center 3 136/81 8
+splits, order-27, center 4 176/81 16
+diamonds, relative second moment 1 1.05555556 1.5
+diamonds, relative second moment 2 1.13888889 2.25
+diamonds, relative second moment 4 1.39583333 5.0625
+diamonds, relative second moment 8 2.36566513 25.62890625
+diamonds, relative second moment 16 7.87142309 656.84083557
+diamonds, relative second moment 32 92.51466635 431439.88327399
+diamonds, relative second moment 64 12838.17458755 186140372879.47342
+clock-shift Wilson fourth 9
+N, upper Hoeffding error 4096 [4.55403405545e-7 +/- 9.87e-20]
+matching one-face perimeter and two-face area unsat
+rectangle area perimeter 1 1 1/2 0.500000000000000000000000000000000000000000000000000000000
+rectangle area perimeter 1 2 1/4 [0.353553390593273762200422181052424519642417968844237018294 +/- 2.10e-58]
+rectangle area perimeter 1 3 1/8 0.250000000000000000000000000000000000000000000000000000000
+rectangle area perimeter 2 2 1/16 0.250000000000000000000000000000000000000000000000000000000
+rectangle area perimeter 2 3 1/64 [0.176776695296636881100211090526212259821208984422118509147 +/- 1.09e-58]

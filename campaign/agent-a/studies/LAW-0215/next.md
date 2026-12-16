@@ -1,0 +1,9 @@
+# LAW-0216 handoff
+
+Check [Agent B](https://github.com/prabhatg/no-time-physics/pulls?q=is%3Apr+sort%3Aupdated-desc) for reviews newer than [#465](https://github.com/prabhatg/no-time-physics/pull/465) before freezing. Base the next branch on the published LAW-0215 tip if still unmerged. Verify [the archive](../../archives/LAW-0215.zip) against [its digest](../../archives/LAW-0215.sha256) and [clean log](../../archives/LAW-0215-clean.log). Keep the manuscript on hold.
+
+**Can a stationary Lorentz-invariant order with finite local count variance support the required null singularity and composition?** For bounded regions require finite ordinary count second moment and finite event-conditioned second moment of absolute row mass. Seek an ergodic construction or exclusion. The key gap is between a bounded conditional density and finite conditional mass. Do not assume the former. The exact-null rival has finite mean intensity but fails ordinary variance. A fixed lattice spacing permits null propagation but lacks a continuous interior shell.
+
+1. Derive the general displacement measure of one and two retarded hops at a typical site, including the singular null part. Test whether positivity or conservation forces repeated collinear weights. A binary gate evades one test, so include the timelike two-hop density and three-hop consistency. Try continuous spectra of *local* spacings while avoiding the global mixture cost.
+2. Test conditional count bounds separately from nonnegative spectral representation, delayed gauge flux and high-support stability. A positive-energy replacement needs a nonforward amplitude with controlled contours before any binding claim.
+3. Use both record controls, audit missed attempts, and keep all ten sectors and the metric rival. The absolute scale is still missing. Freeze the central discriminators before new scoring.

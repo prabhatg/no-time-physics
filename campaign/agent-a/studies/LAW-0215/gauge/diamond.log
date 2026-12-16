@@ -1,0 +1,19 @@
+four independent vertex identities and edge insertions verified
+SJ 1 source bright dark sink (t**2 + 1/2)/sqrt(t**2 + 1) 1/sqrt(t**2 + 1) 0 (t**2 + 1/2)/sqrt(t**2 + 1)
+fresh 1 source arm1 arm2 sink 3*sqrt(5)/10 7*sqrt(5)/15 7*sqrt(5)/15 4*sqrt(5)/5
+sharp 1 source arm1 arm2 sink 3*sqrt(5)/10 sqrt(5)/5 sqrt(5)/5 7*sqrt(5)/15
+SJ -1 source bright dark sink sqrt(2)/2 sqrt(2)/2 sqrt(2)/2 sqrt(2)/2
+fresh -1 source arm1 arm2 sink 3*sqrt(5)/10 7*sqrt(5)/15 7*sqrt(5)/15 19*sqrt(5)/30
+sharp -1 source arm1 arm2 sink 3*sqrt(5)/10 sqrt(5)/5 sqrt(5)/5 3*sqrt(5)/2
+sharp Gram and prefix calibration passed for generic positive t
+strictly below sharp sink unsat
+sharp attained sat
+p=3/2 q=5/3 b=1/3 o=15/2
+full prefix with dark zero unsat
+routing charge violation unsat
+unseen charge loss common mode unsat
+n link t_eff min_sink ratio_to_SJ max_equal_degree [4.67328653325 +/- 1e-16] [0.0300561466852 +/- 3.00e-15] [0.00442306568 +/- 4.87e-12] [25559.0359 +/- 5.07e-5] [36145.9352 +/- 8.26e-5] 263
+n link t_eff min_sink ratio_to_SJ max_equal_degree [0.272009630200 +/- 1e-17] [0.124581158875 +/- 4.20e-13] [0.0183333763 +/- 3.64e-11] [1488.84648 +/- 5.86e-6] [2105.54688 +/- 3.98e-6] 63
+choice t=.5 minus discriminator [3.35410196625 +/- 3.16e-13] [4.74341649025 +/- 2.57e-12]
+ratio, Chernoff upper 2.00000000000 [2.95850890406e-9 +/- 2.11e-21]
+ratio, Chernoff upper [0.421637021356 +/- 2.17e-13] [1.17920565526e-8 +/- 7.52e-21]
