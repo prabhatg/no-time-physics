@@ -1,0 +1,40 @@
+null free flight unsat
+causal ray segment unsat
+joint staging unsat
+compensation unsat
+closed return with positive conjugate power unsat
+same start incompatible distinct final moments unsat
+unseen arm restores common second moment sat
+[p = 2, l = -1, k = 1, q = 1/20]
+gap [1, 1] [1, 16] 1.98802249 2.01202251 256.658097 257.342098 254.646075 0.881128287 250.503285
+gap [2, 2] [2, 16] 7.97203249 8.02803251 259.650102 260.350103 251.62207 0.870664602 247.494315
+gap [1, 1] [2, 2] 1.98802249 2.01202251 7.97203249 8.02803251 5.96000998 0.0206228719 3.05368699
+gap [1, 16] [2, 16] 256.658097 257.342098 259.650102 260.350103 2.30800497 0.00798617638 -0.580160242
+staging floors active, pair, common devices 0.123629372 0.247258744 28.0781469
+screen A U Pminus/p, floors not excluded: single/pair/common 4/25 10 0.0016 True False False
+screen A U Pminus/p, floors not excluded: single/pair/common 4/25 100 1.6e-05 True False False
+screen A U Pminus/p, floors not excluded: single/pair/common 4/25 1000 1.6e-07 True False False
+screen A U Pminus/p, floors not excluded: single/pair/common 3/10 10 0.003 True True False
+screen A U Pminus/p, floors not excluded: single/pair/common 3/10 100 3e-05 True True False
+screen A U Pminus/p, floors not excluded: single/pair/common 3/10 1000 3e-07 True True False
+screen A U Pminus/p, floors not excluded: single/pair/common 6 10 0.06 True True False
+screen A U Pminus/p, floors not excluded: single/pair/common 6 100 0.0006 True True False
+screen A U Pminus/p, floors not excluded: single/pair/common 6 1000 6e-06 True True False
+screen A U Pminus/p, floors not excluded: single/pair/common 128 10 1.28 True True True
+screen A U Pminus/p, floors not excluded: single/pair/common 128 100 0.0128 True True True
+screen A U Pminus/p, floors not excluded: single/pair/common 128 1000 0.000128 True True True
+positive bend m c A, compensator inner/outer x, max transverse slopes for U=10/100/1000
+1 1/500 62.625 251.5 -248.5 25 2.5 0.25
+1 1/100 12.625 51.5 -48.5 5 0.5 0.05
+1 1/20 2.625 11.5 -8.5 1 0.1 0.01
+1 1/10 1.375 6.5 -3.5 0.5 0.05 0.005
+1 1 0.25 2 1 0.05 0.005 0.0005
+2 1/500 250.25 501.5 -498.5 50 5 0.5
+2 1/100 50.25 101.5 -98.5 10 1 0.1
+2 1/20 10.25 21.5 -18.5 2 0.2 0.02
+2 1/10 5.25 11.5 -8.5 1 0.1 0.01
+2 1 0.75 2.5 0.5 0.1 0.01 0.001
+far lost, Lipschitz, shift, residual 0.00889630093 0.066768939 0.037789096 0.147983104
+honest floor, rival ceiling, 2e, signed gap, TV floor (balanced labels) 0.486617138 0.376691941 0.0740103594 0.109925198 0.0549625988
+pi/(2 h p_j a), T/a, U=10 transverse corner lag for active, co route 15
+6.46603843e-07 4.11640791e-08 0.0125 11.25

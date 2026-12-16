@@ -1,0 +1,13 @@
+M truth, full and half tests at visibility .65 10000 full feasible-envelope reject-box
+M truth, full and half tests at visibility .65 10000 half reject-box feasible-envelope
+M truth, full and half tests at visibility .65 10000 tracking feasible-envelope reject-box
+M truth, full and half tests at visibility .65 10000 dephased reject-radius reject-radius
+zero floor test feasible-envelope feasible-envelope
+M truth, full and half tests at visibility .65 1000000 full feasible-envelope reject-box
+M truth, full and half tests at visibility .65 1000000 half reject-box feasible-envelope
+M truth, full and half tests at visibility .65 1000000 tracking feasible-envelope reject-box
+M truth, full and half tests at visibility .65 1000000 dephased reject-radius reject-radius
+zero floor test feasible-envelope feasible-envelope
+park error per bank, full plus half angular allowances at s=1,7 0.002308333343 0.0276775204 0.04831764221
+M, sufficient visibility strictly above 10000 0.5502145401
+M, sufficient visibility strictly above 1000000 0.458507332
