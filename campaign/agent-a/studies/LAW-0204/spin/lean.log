@@ -1,0 +1,7 @@
+'Cell.linked' depends on axioms: [propext, Quot.sound]
+'Cell.edges' depends on axioms: [propext]
+'Cell.dark' depends on axioms: [propext, Quot.sound]
+'Cell.exchange' does not depend on any axioms
+'Cell.dark_weight' depends on axioms: [propext, Quot.sound]
+'Cell.switch' depends on axioms: [propext, Quot.sound]
+'Cell.discrete_switch' does not depend on any axioms

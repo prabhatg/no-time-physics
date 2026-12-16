@@ -1,0 +1,5 @@
+'Source.forbidden' depends on axioms: [propext, Quot.sound]
+'Source.oddAllowed' depends on axioms: [propext, Quot.sound]
+'Source.pairCancellation' depends on axioms: [propext, Quot.sound]
+'Source.incompatible' depends on axioms: [propext]
+'Source.common' depends on axioms: [propext, Quot.sound]

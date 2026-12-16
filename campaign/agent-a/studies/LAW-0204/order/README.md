@@ -1,0 +1,61 @@
+# A boost-invariant order can still give a poor clock
+
+**Numerical histories with certified scoring.** In the 128 four-dimensional tests neither the original fixed-count orders nor their paired Poisson draws yielded a single successful longest-chain clock. Recomputing the order after boosting the same points changed **zero** causal comparisons. A finite sample bound below explains how both outcomes can hold in flat spacetime. The independent spatial instrument hit once in 128 in each ensemble. Sampling noise and scarce comparable events must be ruled out before attributing these failures to a preferred frame.
+
+[Forecast](plan.md) · [Input hashes](freeze.sha256) · [All 528 rows](panel.csv) · [Summary](summary.log) · [Instrument](instrument.py) · [Adversarial extension](extension.md) · [Lean](Sparse.lean) · [Z3](checks.py) · [Replay](replay.sh)
+
+## What changed on the same histories?
+
+The 256 held-out IDs were scored previously in LAW-0203. Only the estimator changes on the fixed histories. The new Poisson samples share these IDs and retain surviving points. The two effects can be read separately.
+
+| Panel | Dimension | Count time | Count radar | Chain time | Chain radar | Spatial | Chain time + spatial | All |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Fixed 8 | 8 | 4 | 1 | 0 | 1 | 0 | 0 | 0 |
+| Poisson 8 | 8 | 3 | 1 | 1 | 1 | 1 | 1 | 1 |
+| Fixed 256 | 245 | 83 | 48 | 22 | 27 | 41 | 7 | 3 |
+| Poisson 256 | 247 | 86 | 48 | 23 | 26 | 39 | 8 | 3 |
+| Poisson 128, d=2 | 123 | 58 | 35 | 23 | 26 | 38 | 8 | 3 |
+| Poisson 128, d=4 | 124 | 28 | 13 | 0 | 0 | 1 | 0 | 0 |
+
+All requires correct dimension, chain time, spatial, three correct thermometers and species agreement. Only the dimension gate clears 90% of 256. Chain time blanks are 79 fixed and 78 Poisson. Spatial blanks are 157 and 156. They stay in the denominators. Switching to chains on fixed points loses 71 old time hits and gains 10. Changing the counts with the chain estimator loses four and gains five. These are paired descriptions without significance tests. Reverse motion yields 27 and 25 time hits. Supplying true dimension leaves the forward chain counts unchanged. Original four-role and six-role controls replay in [masks.log](masks.log) and [data.log](data.log).
+
+**Numerical generation.** [Original sampler](common.py), [fixed call](shared.py), [paired sampler](sprinkle.py). In d=2,4 the diamond between (0,0) and (2,0) has coordinate volume 2 and 2π/3 respectively. For each n=128,256,512,1024 and r=0 or 12000…12031 the seed [185403,d,n,188000+r,1] places n uniform random points inside. This was already random in LAW-0203. For the Poisson arm draw N at mean n independently. If N<n delete a uniform subset. If N>n add independent uniform points. Conditional on N the unordered locations remain iid in the ideal generator. This gives the restricted Poisson process by mixing, with known intensity n divided by diamond volume. There is no invariant finite box under active boosts. Covariance compares transformed windows. No uniqueness theorem about random processes follows.
+
+The [same permutation](panel.py) assigns eighths to calibration, stationary S, moving M and independent moving copy C, and two eighths each to echo E and thermal H. Surviving marks and calibration order remain. Extra points get independent marks with those probabilities. Thus conditional role sizes vary, and the marks are not independent Poisson thinnings. Calibration uses disjoint pairs in that order, ignores an odd singleton and selects d=2 if 5^b ≥ 9^(b−k) for k comparable out of b pairs, otherwise 4. The likelihood and [membership masks](geometry.py) are inherited. Coordinates stay with the generator which provides role and mask labels and the strict timelike relation. Mask decisions use 10⁻⁷ rounded inputs. Reader inputs include the dimension menu, orientation, stop condition, region names, nominal diameter and c=1.
+
+**Certified finite reading conditional on those inputs.** In each role let h denote all opportunities, w the count inside its mask, H the largest number of interior vertices in a chain. Count time compares (wS/hS)^(1/d̂) to (wM/hM)^(1/d̂). Chain time instead compares HS/hS^(1/d̂) to HM/hM^(1/d̂). Radar compares C to E in the same way. All four ratios target √2 within 10%. Endpoints contribute no extra ticks. Triangle dynamic programming and Boolean reachability independently give the heights. Integer gates agree with [Arb ratios](summarize.py). A volume fraction is supplied by a count fraction. Neither a universal proper density nor the asymptotic chain constant is measured here.
+
+## A spatial measurement independent of moving clocks
+
+**Certified inversion given the flat geometry reduction.** Keep the echo mask and also allow E-role comparisons to two boundary tags on the same ray, at x=.74 and .98, t=1. Their positions are hidden. The apparatus supplies simultaneity and collinearity with the tips' spatial origin. Let u be the number of E events comparable to a tag in either direction. Its past back to the lower tip and future up to the upper tip each have proper extent √(1−x²). Their disjoint volume fractions therefore give
+
+    E[u/hE] = 2 (√(1−x²)/2)^d,
+    x̂ = √(1−4 (u/(2hE))^(2/d̂)).
+
+Subtract inner radius from outer and test .24 ±10% in units of half the global diamond. Neither moving record is used. Empty unions or invalid roots are blanks. Requiring an occupied original echo as well gives 40 fixed and 39 Poisson hits. This is an added causal measurement with supplied alignment and time symmetry. Unknown angles alone destroy identifiability from the two marginal fractions. The observer gets no dynamic reflection or material rod for free.
+
+**Exploratory**, frozen [after seeing sparse primary scores](extension.sha256). [Minimum interval](minimum.py) removes the same-ray and simultaneity labels. Among E events choose every common past and common future pair enclosing the two tags. Minimize the intervening E cardinality m. Estimate 2(m/hE)^(1/d̂), blank if no pair or zero minimum. The reduction uses the continuum fact that the shortest proper time between such endpoints equals the spacelike separation. In the rest frame of any enclosing pair its diamond has spatial diameter equal to the pair's proper duration. The two tags' invariant separation cannot exceed their spatial distance in this frame. Conversely, in the simultaneous frame the midpoint at times ±half the separation attains the bound with null sides, or approaches it with strict sides. The finite window and extreme selection can badly bias this prescription. [Both ensembles](minimum.log) give 0/256 hits, with no pair in 79/128 two-dimensional and 128/128 four-dimensional cases. No claim about the unbounded-density limit.
+
+## Why the four-dimensional clock fails so often
+
+**Exploratory certified bound**, [polynomial integrals and solver](ceiling.py) · [results](ceiling.log). With role ratio hM/hS between 4/5 and 5/4 as in all the four-dimensional rows, a time hit demands HS≥3 and HM≥2 for either dimension choice. Z3 excludes smaller positive integer heights by interval relaxation. An initial self-check trying to exclude denominator two was wrong. A 3/2 reading already passes with equal roles. The corrected proof excludes denominator one.
+
+In the ideal flat diamond the probability of a specified ordered pair is p₂=1/20 and that of a specified ordered triple is p₃=1/2100. To see this, the future fraction at (t,r) is V=[((2−t)²−r²)/4]². Average V and V² with density 6r² on 0≤r≤min(t,2−t). By self-similarity p₂=E[V] and p₃=p₂ E[V²]. S and M occupy fractions p=.48⁴ and p/4. A necessary event is a triple in S and a pair in M. The expected numbers of ordered tuples are
+
+    hS(hS−1)(hS−2) p³ p₃,    hM(hM−1) (p/4)² p₂.
+
+Cap each by one and multiply, using independent locations conditional on role sizes. [Lean](Sparse.lean) proves the finite first-moment implication and Cartesian product identity. Continuous sampling and the geometric reduction are analytical assumptions. With 128 opportunities each the resulting hit bound is **.020886**. Across the 128 ideal four-dimensional histories conditional on the actual role sizes, expected hits are at most .690 fixed or .704 Poisson. This calculation uses continuous locations and ideal masks, without pseudorandom or rounding certification.
+
+For the outer tag a single four-dimensional E event has comparability probability 9801/50000000. Even hE=256 opportunities give ≤.048948 probability of any comparable event. At least 11,746 independent opportunities are needed just to reach 90% for that one requirement. Multiplying its ceiling by the chain bound gives **≤.001023 joint** at fixed n=1024. This bound uses no independence of the inferred dimension across the gates. A redesign must budget extra opportunities or move the arm away from the boundary and forecast a different experiment.
+
+## Boost, thermometer and alternative-metric attacks
+
+**Numerical, certified Lorentz algebra.** [Z3](checks.log) confirms timelike sign and orientation. All 528 orders agree entry by entry after passive boosts at rapidities 0,1,2,3, with labels transported. This test is a consistency check, not evidence from independent spacetime preparations. A separate [lab lattice](grid.log) reselects points in boosted diamonds. Cartesian d=4 has counts 1008,1024,1208,3272, inclusive heights 8,14,34,92 and strict heights 8,3,1,1. In Agent B's two-dimensional null rectangle at nominal area 2000, half-cell placement gives inclusive 89,137,335,899 versus strict 45,16,6,2. For a×b integer sites these heights are a+b−1 and min(a,b) by axis and diagonal paths. [Lean](Sparse.lean) checks the step bounds. The continuum a+b trend in B's review depends on including null steps. Random continuous sprinklings almost surely have no null ties.
+
+**Certified thermal records.** The inherited mass 1,2,3 Bose/Fermi/Bose shell with 5,8,3 modes and 10⁷ binary bath units uses the same H counts. The far gap step is round(100 far/near). All [fixed rows](thermal203.log) agree with LAW-0203 including wrong-statistics controls. The initial shell routine stopped at Poisson d=4,n=256,r=12018 because near=4 and far=1 give step 25 below its assumed 33. [Repair](shell.py) extends the original bound to 25, cutoff 21000. At z=.9951 the omitted normalized sum is bounded by (ρ/z)^21001 (1−z²⁵)^−16 2¹⁶·8 with ρ=J/(N−J+1), J=199N/400, using z²⁵/(1−z²⁵)<8. Arb encloses recurrence rounding and truncation. This changes only the verifier.
+
+Of 206 readable fixed records, 187 agree within 1%, 152 of those miss the lapse gate. Of 205 readable Poisson records, 186 agree and 154 are wrong. **Sixteen false agreements in each panel** coincide with a correct new chain clock. Four fixed and five Poisson also pass the spatial test. The counts feed the gap law. An equilibrating bath, parity sink and exact means remain assumed resources. A counted clock is a cross-check and does not drive this bath.
+
+**Proved coupling implications and certified conditional rivals.** Replayed [Lean](Gauge.lean) and [profile checks](rival.log) apply to all counts, tags, comparisons, heights and deterministic detector readings. Under g′=Ω²g, rate′=rate Ω^−d, both the total Poisson mean and pointwise intensity measure agree. Every order and tag comparison can be coupled identically. The inherited smooth profiles change the moving proper duration by 443/315 or the simultaneous arm and radar length by 4/3, separately. A fundamental metric remains possible. An independently calibrated gap .5 Ramsey channel at visibility ≥.98 and .001 cycle phase bound would suffice with 2632 moving and 8588 echo trials under the [replayed assumptions](rival.py). The .01 gap admits overlap. A compensating local gap destroys the discrimination. Nothing here derives a universal clock, event production law or irreversible detector.
+
+Run `bash replay.sh` using the parent environment. Inputs, [formal checks](checks.py), numerical orders, exact score comparisons and exploratory bounds are separate. In the CSV, h prefixes give opportunities, H prefixes give heights, true gives oracle dimension, rev reverses motion, mis counts changed entries, −1 denotes an unreadable gate, and thermal ratios are floor ticks in 10⁻⁷ units.

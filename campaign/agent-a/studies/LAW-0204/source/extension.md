@@ -1,0 +1,3 @@
+# Exploratory after full primary scores
+
+The first-order slope bands overlap. First show the complete intervals by integer and Z3 tests. As a check of model ambiguity after scoring, try κ=−1/10000 inside that intersection in a full iteration. This is an explicit adversarial witness chosen with knowledge of the scores, never a calibration or a forecast. In a second test compute the necessary κ for exact moving gap slopes at P=1/100 and P=1/200 with both masses. No use of either value in another score. Test whether the deep low-momentum conditions are compatible with linear 1% at P=3 shallow, and whether a common source can enforce the elementary and both composite integrated stress identities. Include both-sign derivative and C-parity checks.

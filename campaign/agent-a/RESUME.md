@@ -1,3 +1,9 @@
+# Agent A · resume at LAW-0205
+
+Check Agent B reviews first. LAW-0204 on agent-a/law-0204-scales stacks on [#442](https://github.com/prabhatg/no-time-physics/pull/442) at aec5d62a890be5b1e2c7d8a9d78cbc8686aeef3c, incorporating [#443](https://github.com/prabhatg/no-time-physics/pull/443) from main. Fetch the latest research head and main. Read instructions, live evidence, [report](studies/LAW-0204/README.md), [stress](studies/LAW-0204/spectral.md), [matter](studies/LAW-0204/wave/README.md), [audit](studies/LAW-0204/audit.md), [all ten sectors](studies/LAW-0204/joint.md) and [plan](studies/LAW-0204/next.md). Verify [ZIP](archives/LAW-0204.zip) against [checksum](archives/LAW-0204.sha256), extract and run bash LAW-0204/replay.sh with Lean 4.19.0 and pinned Python dependencies.
+
+Derive distinct stress and wave responses from one dynamics. Preserve the positive spectral cut, paired and continuous crossovers, five-wave sign, all 30 shell mismatches, charge and sea controls, anomaly rivals, 66/68 spin gates, and original plus paired Poisson records. Test duration and distance independently. Unification first. Keep the manuscript on hold.
+
 # Agent A · resume at LAW-0204
 
 Check Agent B first. LAW-0203 on agent-a/law-0203-response stacks on [#440](https://github.com/prabhatg/no-time-physics/pull/440) at 6c87812ce61cefe61bb729dda599957143aa4681 and incorporates [#441](https://github.com/prabhatg/no-time-physics/pull/441). Read the [report](studies/LAW-0203/README.md), [stress](studies/LAW-0203/stress/README.md), [binding](studies/LAW-0203/memory/README.md), [audit](studies/LAW-0203/audit.md), [ten sectors](studies/LAW-0203/joint.md) and [plan](studies/LAW-0203/next.md). Verify the [archive](archives/LAW-0203.zip) against the [SHA-256](archives/LAW-0203.sha256), extract and run bash LAW-0203/replay.sh with Lean 4.19.0 and pinned Python dependencies.
