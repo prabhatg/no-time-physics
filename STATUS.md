@@ -1,3 +1,9 @@
+# Unification status · LAW-0202
+
+[Report](campaign/agent-a/studies/LAW-0202/README.md) · [Charge](campaign/agent-a/studies/LAW-0202/charge/README.md) · [Boost](campaign/agent-a/studies/LAW-0202/closure/README.md) · [Ten sectors](campaign/agent-a/studies/LAW-0202/joint.md) · [Audit](campaign/agent-a/studies/LAW-0202/audit.md) · [Evidence](docs/evidence-law-0202.md) · [Next](campaign/agent-a/studies/LAW-0202/next.md)
+
+The nearest-neighbor quenched scalar retains a divergent energy after subtracting the static charge. A chiral pair with supplied constituent dispersion passes the two-depth moving tests at 1/128 after a boost correction. Its microscopic origin remains open. The graded mesh misses the gravitational ratio in all 54 cases. Disjoint duration passes 2/8 and radar 1/8. Each sector allows a matching metric. The manuscript stays on hold.
+
 # Unification status · LAW-0201
 
 [Report](campaign/agent-a/studies/LAW-0201/README.md) · [Main bound](campaign/agent-a/studies/LAW-0201/band.md) · [Ten sectors](campaign/agent-a/studies/LAW-0201/joint.md) · [Challenges](campaign/agent-a/studies/LAW-0201/audit.md) · [Evidence](docs/evidence-law-0201.md) · [Next](campaign/agent-a/studies/LAW-0201/next.md)

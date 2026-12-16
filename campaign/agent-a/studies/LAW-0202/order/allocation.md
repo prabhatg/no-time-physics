@@ -1,0 +1,3 @@
+# After the first quarter split
+
+One jointly successful history is too weak. Is this small-echo sampling failure avoidable by relabeling events? Require equal role sizes, all three geometric conditions as before, and disjoint thermometers. First relax thermal success to one near and one far, then require one near and two far. Derive exact assignment feasibility for the two geometric readings using integer counts and a flow test with complement bins. Test the strongest oracle with no evidentiary value assigned to an optimized split. Retain both orientations and report a witness or cut on every row. Compare the original split with 1024 deterministic randomized alternatives for robustness.

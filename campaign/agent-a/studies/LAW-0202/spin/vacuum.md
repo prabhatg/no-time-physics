@@ -1,0 +1,3 @@
+# Vacuum extension after the mass test
+
+One overlap Dirac and two complex scalars of the same charge and dimensionless bare mass (0,2]. Test whether the balanced count alone cancels the flat log determinant with the same nearest-neighbor charged matter. Pair k with k+(π,π,π,π). Forecast that the real hopping terms in the Wilson probe and the bounded overlap band lead to opposite discrepancies. Then replace the scalar kernel by the spin-normalized partial trace of D†D. Expect cancellation in vacuum but failure for spin-sensitive backgrounds. Test a quantized π flux on the periodic 2⁴ lattice. No further shifts of the flat or magnetic vacuum terms.

@@ -1,0 +1,79 @@
+subgroup (1, -4, 2, -3, 6, 0) sat
+subgroup (1, -2, 0, -3, 2, 4) sat
+clock scale sat
+point lapse unsat
+same commutator unsat
+measurement unsat
+unit color unsat
+2 128 length times f/b OR duration times b/f, b=10^9, f 1001328585
+2 128 Lambda 1 lapse cover 1 4 point ratio 5
+2 256 length times f/b OR duration times b/f, b=10^9, f 1000383971
+2 256 Lambda 1 lapse cover 2 4 point ratio 7
+2 512 length times f/b OR duration times b/f, b=10^9, f 1000000649
+2 512 Lambda 1 lapse cover 2 4 point ratio 8
+2 1024 length times f/b OR duration times b/f, b=10^9, f 1000019195
+2 1024 Lambda 1 lapse cover 1 4 point ratio 6
+4 128 length times f/b OR duration times b/f, b=10^9, f 1000122582
+4 128 Lambda 12 lapse cover 8 87 point ratio 23
+4 256 length times f/b OR duration times b/f, b=10^9, f 1000309682
+4 256 Lambda 7 lapse cover 5 37 point ratio 45
+4 512 length times f/b OR duration times b/f, b=10^9, f 1000020992
+4 512 Lambda 8 lapse cover 5 43 point ratio 53
+4 1024 length times f/b OR duration times b/f, b=10^9, f 1000002247
+4 1024 Lambda 14 lapse cover 15 54 point ratio 73
+16 0 projected imag 0 norm lower 0 upper 1465472
+16 2 projected imag -2 norm lower 2 upper 1465474
+32 0 projected imag 0 norm lower 0 upper 5861888
+32 2 projected imag -2 norm lower 2 upper 5861890
+48 0 projected imag 0 norm lower 0 upper 13189248
+48 2 projected imag -2 norm lower 2 upper 13189250
+64 0 projected imag 0 norm lower 0 upper 23447552
+64 2 projected imag -2 norm lower 2 upper 23447554
+projected residual unsat
+projection norm unsat
+invariant difference unsat
+thermal occupation sat
+homogeneous dilation unsat
+separate geometry unsat
+common coefficient fails unsat
+clocks radar joint 6 6 5
+driven lab 150 8 6 7 6
+driven lab 199 8 5 6 4
+driven both 150 8 6 6 6
+driven both 199 8 6 6 5
+calibration leaves absolute dilation sat
+fixed ratio temporal rescale alone unsat
+fixed ratio spatial rescale alone unsat
+independent static energy agrees for Maxwell and three shared contact pitches
+324 positive residual floors and all 54 discrete gradient failures
+150 lab 1003602092 1003602105 1
+150 off 1005494056 1005494069 1
+150 source 998393984 998393997 1
+150 both 1000283172 1000283185 1
+150 all 1000277908 1000277921 1
+199 lab 1027237186 1027237760 0
+199 off 1048574279 1048574854 0
+199 source 981951754 981952327 0
+199 both 1002873672 1002874246 1
+199 all 1002809701 1002810276 1
+interference 150 0 0
+interference 199 7 0
+disjoint time 2 radar 1 thermal 2 all 1
+rotation 0 2 150 1 1
+rotation 0 2 199 1 1
+rotation 0 1 150 1 1
+rotation 0 1 199 1 1
+rotation 0 3 150 1 1
+rotation 0 3 199 1 1
+rotation 128 2 150 1 1
+rotation 128 2 199 1 1
+rotation 128 1 150 1 1
+rotation 128 1 199 1 1
+rotation 128 3 150 1 1
+rotation 128 3 199 1 1
+rotation 64 2 150 1 1
+rotation 64 2 199 0 1
+rotation 64 1 150 1 1
+rotation 64 1 199 1 1
+rotation 64 3 150 1 1
+rotation 64 3 199 0 0
