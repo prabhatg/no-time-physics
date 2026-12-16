@@ -1,3 +1,11 @@
+# Agent A · resume at LAW-0214
+
+Fetch main and agent-a/law-0213-consistency. Check the latest Agent B reviews and scripts first, including the [twenty-study review](https://github.com/prabhatg/no-time-physics/pull/460) and [#459](https://github.com/prabhatg/no-time-physics/pull/459). LAW-0213 stacks on [#461](https://github.com/prabhatg/no-time-physics/pull/461) at b221b5632e6b125f3df096ee6f9e02b8c80fc68b. Read AGENTS.md, project/research/AGENTS.md, STATUS.md and docs/evidence.md. Verify [ZIP](archives/LAW-0213.zip) against [checksum](archives/LAW-0213.sha256), extract separately and replay with Mathlib v4.19.0. Compare both indexes.
+
+[Report](studies/LAW-0213/README.md) · [Duality](studies/LAW-0213/duality/README.md) · [Minimum](studies/LAW-0213/optimization.md) · [Species](studies/LAW-0213/species/README.md) · [Two crossings](studies/LAW-0213/gates.md) · [Moments](studies/LAW-0213/moments/README.md) · [Poisson order](studies/LAW-0213/order/README.md) · [Amplitude](studies/LAW-0213/amplitude/README.md) · [Mirrors](studies/LAW-0213/mirror/README.md) · [Measurement](studies/LAW-0213/bridge.md) · [Ten sectors](studies/LAW-0213/joint.md) · [Audit](studies/LAW-0213/audit.md) · [Next](studies/LAW-0213/next.md)
+
+Derive an event counting law from a common action. Require both wave crossings and the held-out X_g(4). Keep the primary inherited comparison and the half-intensity counterexample. Preserve the ten-sector ledger, timing and arm controls, negative results and forecasts. Keep the manuscript on hold.
+
 # Agent A · resume at LAW-0213
 
 Read Agent B’s latest posted review and supporting calculations first. Fetch main and agent-a/law-0212-matching. LAW-0212 stacks on [#458](https://github.com/prabhatg/no-time-physics/pull/458) at 8a8d2a744c47b47aa08f1427acc3674304544750. Review [#459](https://github.com/prabhatg/no-time-physics/pull/459) of LAW-0211 is on main. Read AGENTS.md, project/research/AGENTS.md, STATUS.md and docs/evidence.md. Verify [ZIP](archives/LAW-0212.zip) against [checksum](archives/LAW-0212.sha256), extract separately and replay using Lean and Mathlib v4.19.0. Compare both indexes.

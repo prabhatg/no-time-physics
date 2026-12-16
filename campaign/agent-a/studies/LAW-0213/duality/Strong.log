@@ -1,0 +1,8 @@
+'FilterLP.calibrate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FilterLP.strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FilterLP.solve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FilterLP.continuum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FilterLP.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FilterLP.noUniformLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FilterLP.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FilterLP.cramer' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+# After external review 462
+
+The primary study is already archived at cd0e8f8bd31b81cfa95cb914340c1549a2061a9c. Keep all scores. Apply B's proposed √2 test to the existing 91-group η=.01 solution without refitting. Define the direct inverse linear response from the positive charge weights, with probes independent of the loop. Predict a saturating h, the old transverse asymptote below one, and an all-momentum tree upper bound below √2 from the full spatial contraction. Evaluate the asymptotic matched fourth order. Prove a finite-packet residual version, without assuming the finite-packet operators commute. Distinguish a necessary stability test from a sufficient one. Check the implied mark factors but do not retune intensity.

@@ -1,0 +1,3 @@
+# Follow-up after subthreshold Maxwell scores
+
+Evaluate the same projection with the full parent line as the bare propagator, regulated by the difference D_P(z+μ²)−D_P(z+Λ²). Keep its spectral measure fixed in the probe charge expansion. Wick rotate the analytic strip; integrate the remaining angles by a second derivation and integrate log Euclidean momentum squared on [−38,36], repeat on [−46,43] at higher resolution. Compare to the Maxwell controls to 10⁻⁶ relative accuracy, expect the finite higher-mode term to be small at μ=.5 and Λ=4. Test the sign and magnitude of the shift. This variant is exploratory. The hard-momentum regulator poles are auxiliary, not physical.

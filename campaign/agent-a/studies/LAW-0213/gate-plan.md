@@ -1,0 +1,3 @@
+# Exploratory consistency requirement after the BD conversion audit
+
+The order review locates H2 at the one-percent propagator gate rather than the paired inverse gate used for gravity. Compare the two operators also at the *same* one-percent propagator gate. Require both gate matches for a common shape. Keep H1, H2, B and photon P on [0,1]. Forecast a universal Jensen obstruction to simultaneous matching for arbitrary nonnegative matter under these conditions. Certify bounds over all rates or give a counterexample. Test the literal Planck version and the half-intensity control. Do not redefine the original gate.
