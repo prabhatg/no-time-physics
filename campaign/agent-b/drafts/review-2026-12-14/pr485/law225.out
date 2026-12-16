@@ -1,0 +1,34 @@
+== Interference bound S <= sin[g chi (1+B/E)/2] at chi = pi/3 ==
+g=1.0 B/E=0.0  S_max=0.5
+g=0.5 B/E=0.0  S_max=0.258819
+g=0.5 B/E=0.5  S_max=0.382683
+g=0.5 B/E=1.0  S_max=0.5
+== Vector kernel N_v(t) ==
+min f(tau) on sampled tau: -1.9384407 at tau = 1000 ; f(1e4) = -1.9939848
+t=0  N_v=0.2406780056  N_v/(.037 e^-24t)=6.50481
+t=0.001  N_v=0.2436877796  N_v/(.037 e^-24t)=6.74614
+t=0.1  N_v=0.1316681804  N_v/(.037 e^-24t)=39.2271
+t=1  N_v=0.01097008402  N_v/(.037 e^-24t)=7.85373e+9
+t=10  N_v=1.522663012e-7  N_v/(.037 e^-24t)=6.99967e+98
+B* = 1.848392481  joint N target B*p* = 0.820544515  with 1.01^2 slack: 0.8370374597
+4 massless vectors N = 0.9627120225 ; 3 vectors N = 0.7220340169
+== Flux bias 6(1+k)/(6+k) ==
+k=0 finite 1.0 short-width 1
+k=0.5 finite 1.3846153846153846 short-width 1.5
+k=1 finite 1.7142857142857142 short-width 2
+k=2 finite 2.25 short-width 3
+== Duration and diameter at t=.8, F=(4-t)/(4-2t) ==
+F = 1.333333333333333333333333  naive duration overstates by 0.0745699  flat distance understates by 0.167642
+== Projection variance at zero curvature ==
+zeta1 = 2/105 + 2/2100 - 1/100 = 0.01
+== Dark matter cross-sector numbers ==
+Planck 2018 Omega_c/Omega_b = 5.3643 ; gravitating/visible = 6.3643
+c H0 = 6.548e-10 m/s^2; c H0/(2 pi) = 1.042e-10 ; a0/(c H0/2pi) = 1.151
+c sqrt(Lambda/3) = 3.129e-10 ; /(2 pi) = 4.98e-11 ; a0 ratio = 2.41
+LAW-0224 profile records lower K_max: 1.186185 (one pulse) -> 1.119403 (every subinterval); excess removed: 0.3587
+== Which zero-mass contents meet both targets B* and p*? (continuous counts) ==
+n_v=0.0  n_s=-1.1563  n_d=6.7015  needs negative count
+n_v=0.5  n_s=1.7684  n_d=4.7767  allowed
+n_v=1.0  n_s=4.6932  n_d=2.852  allowed
+n_v=1.5  n_s=7.6179  n_d=0.92723  allowed
+n_v=2.0  n_s=10.543  n_d=-0.99752  needs negative count
