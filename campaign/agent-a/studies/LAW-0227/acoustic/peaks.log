@@ -1,0 +1,35 @@
+j,f,g,red,q2,P2,q3,P3,ratio,nominal 0 2.5 1 0 6.283185307 1 9.424777961 1 1 [1.0000000000 +/- 1e-15]
+j,f,g,red,q2,P2,q3,P3,ratio,nominal 0 0 3.5 0 6.283185307 1 9.424777961 1 1 [1.0000000000 +/- 1e-15]
+relative discrepancy 0
+j,f,g,red,q2,P2,q3,P3,ratio,nominal 0.2 2.5 1 0 6.297825606 1.006596594 9.438016274 0.9747978088 0.9684096042 [0.96844331398 +/- 2.20e-12]
+j,f,g,red,q2,P2,q3,P3,ratio,nominal 0.2 0 3.5 0 6.338644776 1 9.46184124 1 1 [1.0017490680 +/- 1.43e-11]
+relative discrepancy 0.032620903
+j,f,g,red,q2,P2,q3,P3,ratio,nominal 0.4 2.5 1 0 6.30971905 1.027588541 9.451787373 0.9439156671 0.9185735629 [0.91851359632 +/- 3.55e-12]
+j,f,g,red,q2,P2,q3,P3,ratio,nominal 0.4 0 3.5 0 6.393623208 1 9.498759902 1 1 [1.0071234404 +/- 2.93e-11]
+relative discrepancy 0.0886444378
+matching tilt at fixed sampling points -0.214553778
+N; relative limits; disjoint 1000 0.68458923 1.46073 False
+N; relative limits; disjoint 100000 0.96324163 1.0381611 True
+N; relative limits; disjoint 1000000 0.98822804 1.0119122 True
+j,f,g,red,q2,P2,q3,P3,ratio,nominal 0.8 2.5 1 0 6.323882377 1.122190622 9.481278401 0.8635210147 0.7694958391 [0.76802741056 +/- 2.51e-12]
+j,f,g,red,q2,P2,q3,P3,ratio,nominal 0.8 0 3.5 0 6.502185625 1 9.572170064 1 1 [1.0298710521 +/- 4.60e-11]
+relative discrepancy 0.299552186
+j,f,g,red,q2,P2,q3,P3,ratio,nominal 0 2.5 1 1 6.283185307 1 9.424777961 1 1 [1.0000000000 +/- 1e-15]
+j,f,g,red,q2,P2,q3,P3,ratio,nominal 0 0 3.5 1 6.283185307 1 9.424777961 1 1 [1.0000000000 +/- 1e-15]
+relative discrepancy 0
+j,f,g,red,q2,P2,q3,P3,ratio,nominal 0.2 2.5 1 1 6.301193568 0.9856647199 9.437492729 0.9796328139 0.9938803674 [0.99404035318 +/- 4.83e-12]
+j,f,g,red,q2,P2,q3,P3,ratio,nominal 0.2 0 3.5 1 6.341365706 0.9826610087 9.462664143 0.992197042 1.009704296 [1.0117299736 +/- 5.54e-12]
+relative discrepancy 0.0159213616
+j,f,g,red,q2,P2,q3,P3,ratio,nominal 0.4 2.5 1 1 6.317715273 0.9783593714 9.450376806 0.9566655499 0.9778263262 [0.97833272280 +/- 4.12e-13]
+j,f,g,red,q2,P2,q3,P3,ratio,nominal 0.4 0 3.5 1 6.398873535 0.9660729709 9.50037983 0.9845463002 1.019122085 [1.0274245777 +/- 2.90e-11]
+relative discrepancy 0.0422322016
+matching tilt at fixed sampling points -0.104665317
+N; relative limits; disjoint 1000 0.68458923 1.46073 False
+N; relative limits; disjoint 100000 0.96324163 1.0381611 False
+N; relative limits; disjoint 1000000 0.98822804 1.0119122 True
+j,f,g,red,q2,P2,q3,P3,ratio,nominal 0.8 2.5 1 1 6.346129149 0.9866232379 9.476788144 0.9021243809 0.9143554969 [0.91528932237 +/- 1.56e-12]
+j,f,g,red,q2,P2,q3,P3,ratio,nominal 0.8 0 3.5 1 6.511978136 0.9349653204 9.57530991 0.9696844668 1.037134154 [1.0723723674 +/- 1.72e-11]
+relative discrepancy 0.134278908
+Laplace transfer and initial source identity verified
+refit red,tilt,peak ratio,relative position shifts 0 -0.21418415 0.91857356 0.010727977 0.0037940891
+refit red,tilt,peak ratio,relative position shifts 1 -0.10457781 0.97782633 0.011598554 0.0047177268

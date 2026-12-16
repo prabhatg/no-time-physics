@@ -1,0 +1,3 @@
+# Moving markers after the single flash scores
+
+Use bracketing flashes A₀,A₁ and B₀,B₁ instead of a single flash each. In the PQ rest frame choose target time 4. Place A at (1,0) with velocity (1/4,0), B at (0,1) with velocity (0,−1/3), at that instant. Choose offsets (−.4,.3) on A and (−.2,.5) on B. Recover simultaneous separation from all six pair distances and the relative times using the same two reference tags, no simultaneous flashes. Require agreement at 10^−12 for true mean counts. Test 1% relative error with a simultaneous count bound over 10^6,10^9,10^12,10^15 nominal PQ events. Counter with a bent, subluminal trajectory returning to identical tagged events but moving one marker by .1 in the first coordinate at the target instant.

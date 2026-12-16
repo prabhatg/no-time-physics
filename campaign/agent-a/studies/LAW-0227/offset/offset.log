@@ -1,0 +1,30 @@
+null 4 unresolved unresolved True False
+null 6 -0.337826235..0.327151562 -0.170209347..0.150502903 True False
+null 8 -0.0328643636..0.0381254571 -0.0145310024..0.0215143818 True False
+null 10 -0.00339808049..0.00326074132 -0.00173530186..0.00155182126 True False
+null 12 -0.000343572425..0.000348465141 -0.000171438565..0.000177959565 True False
+offset 4 unresolved unresolved True False
+offset 6 -0.294576553..0.374431795 -0.114464423..0.219007153 True False
+offset 8 -0.00192868025..0.0695224143 0.0269531135..0.0633449715 True False
+offset 10 0.0298486422..0.0369155141 0.0427661126..0.0463509307 True True
+offset 12 0.0330030543..0.033673441 0.0443367347..0.0446634713 True True
+half-bias 4 unresolved unresolved True False
+half-bias 6 -0.365323767..0.366155736 -0.186698297..0.182867326 True False
+half-bias 8 7.34486378e-05..0.0694714957 0.0285534277..0.06434428 False False
+half-bias 10 0.0300844211..0.0367801208 0.0430333801..0.0462301303 False True
+half-bias 12 0.0329660092..0.0337043965 0.0443059641..0.0446862076 False True
+offset, correct, raw on centroid, CR sd times sqrt(lambda) equal rates 0 0 3/16 12.4945056
+offset, correct, raw on centroid, CR sd times sqrt(lambda) equal rates 1/10 1/30 106/483 12.53052
+co-centered gain tracking unsat
+ratio ordering unsat
+gain cancellation unsat
+inverse unsat
+side,v,true t,alternate gain,remainder efficiency -1 0 39/200 117/200 0.79424542
+side,v,true t,alternate gain,remainder efficiency -1 2/3 377/600 377/600 0.791610493
+side,v,true t,alternate gain,remainder efficiency -1 1 169/200 507/800 0.789468621
+side,v,true t,alternate gain,remainder efficiency -1 1/2 13/25 78/125 0.792428792
+side,v,true t,alternate gain,remainder efficiency 1 0 209/600 209/200 0.809402631
+side,v,true t,alternate gain,remainder efficiency 1 2/3 589/600 589/600 0.817849148
+side,v,true t,alternate gain,remainder efficiency 1 1 779/600 779/800 0.828317265
+side,v,true t,alternate gain,remainder efficiency 1 1/2 247/300 247/250 0.814816169
+empty (Fraction(0, 1), Fraction(8, 5))

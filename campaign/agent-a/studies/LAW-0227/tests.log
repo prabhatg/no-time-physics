@@ -1,0 +1,30 @@
+certified single 77/135
+outer successes 45
+phase cases and max sampled difference 12960 0.052878141
+N sign full, static half, moving half twist 4 0 0.0 0.0 0.0
+N sign full, static half, moving half twist 4 1 1.070095269 0.535047635 1.070095269
+N sign full, static half, moving half twist 4 -1 -1.070095269 -0.535047635 -1.070095269
+N sign full, static half, moving half twist 8 0 0.0 0.0 0.0
+N sign full, static half, moving half twist 8 1 1.047933803 0.523966901 1.047933803
+N sign full, static half, moving half twist 8 -1 -1.047933803 -0.523966901 -1.047933803
+N sign full, static half, moving half twist 16 0 0.0 0.0 0.0
+N sign full, static half, moving half twist 16 1 1.047198992 0.523599496 1.047198992
+N sign full, static half, moving half twist 16 -1 -1.047198992 -0.523599496 -1.047198992
+offset signed crossing phase -3 1.047197551
+offset signed crossing phase -3 -1.047197551
+offset signed crossing phase 0 1.047197551
+offset signed crossing phase 0 -1.047197551
+offset signed crossing phase 3 1.047197551
+offset signed crossing phase 3 -1.047197551
+Dirichlet n max_error scaled 16 0.0032189644 0.8240549
+Dirichlet n max_error scaled 32 0.00080357768 0.82286354
+Dirichlet n max_error scaled 64 0.00020082181 0.82256613
+Dirichlet n max_error scaled 128 5.0200916e-05 0.82249181
+positive conjugation verified; no continuum locality test
+pad P/p, clearance, coherence cost 1 0.06153846 0.005154991
+pad P/p, clearance, coherence cost 2 0.44444444 0.000373117
+pad P/p, clearance, coherence cost 4 1.0448155 0.00026866
+anchor double constant residual after local delays 0.001 1.0472e-06
+anchor double constant residual after local delays 0.01 0.0001047198
+long park active total variation rms radius 3.02310237e-09 2.09538844e-08 0.000479539736 6.46603843e+11 1e+24
+Arb discrete signal, quadrature error, packet allowance 0.396358008 0.004345346 0.00226618
