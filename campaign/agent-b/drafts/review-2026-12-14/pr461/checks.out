@@ -1,0 +1,13 @@
+T = b+(a^2-b^2)/2 = 1.945909714563  A: 1.945909714563
+ln 7 = 1.945910149055  T - ln7 = -4.345e-7 (A's enclosure +/-2.2e-13: not ln 7)
+a^2/2 = 1.449351947  sqrt2 = 1.414213562
+exact limiting energy (1-a)exp(a-b) = -1.541110809715  A: -1.541110809714
+coeffs n=1..5: ['-0.917027', '-1.02888', '-0.444503', '-0.121678', '-0.0245187']
+partial sums of attraction: ['0.91702733', '1.9459097', '2.3904123', '2.5120908', '2.5366094']
+paired/old = 0.840896415458  2^(-1/4) = 0.840896415254
+ k=2 marks per event: 0.113200649  vs gravity .113423346 -> -0.19634%
+ k=3 marks per event: 0.102288333  vs gravity .113423346 -> -9.8172%
+ k=4 marks per event: 0.09519002  vs gravity .113423346 -> -16.075%
+events-per-mark factor needed at ratio 1.16902 : 1.8676168
+events-per-mark factor needed at ratio 1.169200231 : 1.8687688
+sharp example needs 1.9843389
