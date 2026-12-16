@@ -1,0 +1,3 @@
+# Conditional mass ceiling after the common gravity table
+
+Use same visible proxy and full photonic stress charge. Require exact Z and show that even arbitrary allowed row filters and fully split new masses require at least one unit row no heavier than a maximum for each fixed k. Use the unmodified charge table for the most optimistic ceiling. Compare the k=5 root with OPAL hep-ex/0305031 stable charged direct production. Test k=6 with a mass split by 100 and the matched magnetic assignment, and a one-percent tolerance on exact Z. Predict significant variation of particle masses and a smaller change of the gravity prediction. Keep the k=5 benchmark even if the empirical proxy fails.

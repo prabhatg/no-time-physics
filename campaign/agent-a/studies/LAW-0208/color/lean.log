@@ -1,0 +1,6 @@
+'Orbit.centers' depends on axioms: [propext, Quot.sound]
+'Orbit.parityCopies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orbit.weight' depends on axioms: [propext, Quot.sound]
+'Orbit.required' depends on axioms: [propext, Quot.sound]
+'Orbit.conditionalCharge' depends on axioms: [propext, Quot.sound]
+'Orbit.star' depends on axioms: [propext, Quot.sound]

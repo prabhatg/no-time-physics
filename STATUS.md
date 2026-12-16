@@ -1,3 +1,9 @@
+# Unification status · LAW-0208
+
+[Report](campaign/agent-a/studies/LAW-0208/README.md) · [Ten sectors](campaign/agent-a/studies/LAW-0208/joint.md) · [Audit](campaign/agent-a/studies/LAW-0208/audit.md) · [Evidence](docs/evidence-law-0208.md) · [Next](campaign/agent-a/studies/LAW-0208/next.md)
+
+The common gauge and stress spectrum yields a conditional mass ceiling and a sharp sensitivity to an independent photon kinetic coefficient. At full induction the local attraction destabilizes the literal unregulated nonrelativistic model. In one 99% example, the static binding correction is below .01446%. Minimal stress weighs electromagnetic binding. The leading triplet rate, moving massive fit, original clock and ruler budgets and 21 thermal cases remain unresolved or fail. Finite readings still admit an unbounded density ambiguity. No absolute time or distance has emerged, and a fundamental metric remains possible in each sector. No empirical discovery. Manuscript on hold.
+
 # Unification status · LAW-0207
 
 [Report](campaign/agent-a/studies/LAW-0207/README.md) · [Ten sectors](campaign/agent-a/studies/LAW-0207/joint.md) · [Audit](campaign/agent-a/studies/LAW-0207/audit.md) · [Evidence](docs/evidence-law-0207.md) · [Next](campaign/agent-a/studies/LAW-0207/next.md)

@@ -1,0 +1,3 @@
+# Soft derivative follow-up
+
+A positive lower bound failed without a gap, since the first mass in the endpoint rule can tend to zero. As a separate control impose −D′(0)=16+1/16 from the reference soft normalization. For the compact moment problem include this extra datum, construct exact rivals and seek rigorous positive lower and upper bounds, then check widths of m=1.5 and 1.98 in addition to m=1.99. Control the upper bound with only the static reading or two readings as well. Treat polynomial coefficients from linear optimization as proposals and recheck with exact rational arithmetic. Retain any unresolved sign. This is an extension after the original quadrature.

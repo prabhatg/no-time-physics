@@ -1,0 +1,3 @@
+# Review #451, item 5
+
+Strengthen the nine-row matched density witness to include uniform nonzero absolute precision at every spacelike wave for X and z/Z, preserving exact finite rows, raw entropy and curvature contact. Reuse the first nine normalized columns and exact prescriptions of LAW-0207. Replace the remote cutoff by 10²⁰ and give it share 10⁻¹⁰. Forecast both entire curves within 10⁻⁶ at every Q≥0, with a rate ratio above 10⁶. Disprove the stronger claim for unknown filters with exact open-interval data by analytic continuation. Include a bounded heat detector exp(−t/Λ²) for the two old light spectra at Λ=1,4,16. Strict signs and enclosures. No adjustment of the reference density unit.

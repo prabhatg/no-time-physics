@@ -1,0 +1,2 @@
+# Exploratory independent verification
+The prior thermal results used 128/192 numerical quadrature. Seek Arb enclosure from moments of normalized energy displacement through degree six. Bound the analytic kernel on the circle |E−m|=.5 with a geometric remainder. Require the same gates on every row. Report failures honestly. Test earlier switched effective time as a rival, preserving short and long endpoint windows; compare the midpoint on the new spectrum.
