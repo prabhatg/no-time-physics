@@ -1,0 +1,5 @@
+# Extension before evaluating the Coulomb source
+
+Agent B review #451 item 2. Treat the charge as a calibrated massless Coulomb pole with α=1/137.036, isolate the leading para pole using the standard nonrelativistic relative-coordinate delta source. This change removes the screened vector masses and hence defines a separate branch. Predict gravitational mass from the normalized forward insertion equals 2−α²/4 in unit lepton masses. Compare to a Coulomb virial stress calculation and repeat at P=5,6,8. Show the required relative resolution for 1% of the binding shift. No resolution has been measured here.
+
+Test a neutral point-pole effective action with ξRφ² and the spatial metric warp. Use squared wave numbers Q=xα²/400 at x=1/4,1,4. For prospective null measurements at 1% of binding in the energy coefficient of ε², derive a bound on |ξ| with zero, one and two independent curvature-squared contacts. Predict a finite but weaker bound as contacts are added. Try one more derivative contact. No claim that these terms exhaust a composite response.

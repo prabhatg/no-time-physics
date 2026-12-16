@@ -1,0 +1,3 @@
+# Adversarial production test after the three-lepton magnetic table
+
+At the k=3,4 equal masses use the free colored part of each remaining row as a hadronic spectral proxy R=3J/4. Compare with the now known endpoints of CLEO Table VIII (arXiv:0706.2813, 6.964 and 10.538 GeV). No calibration. Require 10% agreement at both. Expect failure even though the magnetic gate passes. Test whether any equal mass and no form factor can pass. This diagnoses the free proxy, with no assertion about hadronization. Compute the shortest new scales and the first-order change to Coulomb density at the origin separately, and distinguish a soft preparation from hard amplitudes.

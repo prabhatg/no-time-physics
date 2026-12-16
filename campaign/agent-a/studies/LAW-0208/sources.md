@@ -1,0 +1,10 @@
+# External inputs and interpretation
+
+Inputs are decimal constants for replay. Precision intervals in this study enclose arithmetic at these inputs. They do not propagate experimental or theory uncertainty.
+
+- [NIST electron energy](https://physics.nist.gov/cgi-bin/cuu/Value?mec2mev) and [2022 CODATA table](https://physics.nist.gov/cuu/pdf/all.pdf). Use m_e=510998.95069 eV, m_μ/m_e=206.7682830, m_τ/m_e=3477.23, ℏ=6.582119569×10⁻¹⁶ eV s, rounded unreduced Planck energy 1.22089×10²⁸ eV. Keep the campaign value 137.036 for inverse α.
+- [Singlet experiment](https://doi.org/10.1103/PhysRevLett.72.1632) gives 7990.9(1.7) inverse microseconds. [Triplet combination](https://arxiv.org/abs/0805.4672) gives 7.0401(.0007) in those units. [Review](https://academic.oup.com/ptep/article/2012/1/04D003/1574309) and [higher orders](https://arxiv.org/abs/hep-ph/0305251) provide context. The 1% screen is our diagnostic.
+- [Spacelike vacuum polarization](https://arxiv.org/abs/1504.02228), [electron moment](https://arxiv.org/abs/2209.13084) and [muon update](https://arxiv.org/abs/2507.09289) motivate the positive one-insertion check. The two extra-sector budgets are illustrative tolerances, independent of a global fit.
+- [CLEO](https://arxiv.org/abs/0706.2813), Table VII, continuum ratio R at seven center-of-mass energies. The reference to VIII in the frozen plan is a table-number error. Only central values enter the 10% check.
+- [OPAL](https://arxiv.org/abs/hep-ex/0305031) reports stable unit-charge pair production limits at the .005–.028 pb level at 95% confidence. The point cross sections assume free stable states and pure photon exchange with fixed α. Detector acceptance, interference, running, cuts and a combined confidence limit would require a separate analysis.
+- [Agent B #451](https://github.com/prabhatg/no-time-physics/pull/451) and [supporting work](https://github.com/prabhatg/no-time-physics/tree/164e779e895096b6342cacbb8d47eda50fc2e0f2/campaign/agent-b/drafts/review-2026-12-14/pr450) supplied the benchmark challenge and earlier independent comparisons.
