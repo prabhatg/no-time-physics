@@ -1,0 +1,3 @@
+# Spin test, after scalar moments
+
+Use a continuous-time Hamiltonian t γ4 D for a four-component spatial overlap, Wilson parameter and negative mass one, μ=m/t. On the same graded links put the square-root DEC weight on the central derivative and DEC weight on the Wilson Laplacian. Perturb the lapse by anticommutation. Compare 5 and 3 canonical complex scalar loops at masses 1,3 with four Dirac fields at 2. Negative scalar control uses −8. Compare k=1,2 waves and shear versus uniform subtraction in periodic L=8,16,32, t=2,4,8. Require A>0 and |B/A+1|<.01. Forecast ultraviolet failure since the canonical symbols differ. Use the identical test on the vacuum-balanced tower, separating scalar curvature couplings. Keep the two-moment subtraction as a control.

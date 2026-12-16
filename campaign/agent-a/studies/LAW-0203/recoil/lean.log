@@ -1,0 +1,6 @@
+'Edge.cancel' depends on axioms: [propext, Quot.sound]
+'Edge.threshold' depends on axioms: [propext, Quot.sound]
+'Edge.block' depends on axioms: [propext, Quot.sound]
+'Edge.crossed' depends on axioms: [propext, Quot.sound]
+'Edge.kinetic' depends on axioms: [propext]
+'Edge.average' depends on axioms: [propext, Quot.sound]

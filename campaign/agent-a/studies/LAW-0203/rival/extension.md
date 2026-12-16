@@ -1,0 +1,3 @@
+# Exploratory extension after seeing the primary scores
+
+The primary v,w directions failed to shift any gap by 1%. Try a single change to the tensor basis. Use the near-edge susceptibility of the *unbound* exchange X at squared energy 4−q² as input instead of u. The soft scale is the squared electromagnetic coupling q² in units m=1, without the shallow calibration. Project off the calibrated deep state as before and choose w by removing d and v from u. Test both signs at |ξ|=1/8, 1/128, 1/256 and 1/512. Check the fastest mode for visibility in the original source. Retain the old coefficients and every failure. This is an exploratory choice of basis.
