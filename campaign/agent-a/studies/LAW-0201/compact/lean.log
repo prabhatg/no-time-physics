@@ -1,0 +1,8 @@
+'Global.cover' depends on axioms: [propext, Quot.sound]
+'Global.countGood' depends on axioms: [propext, Quot.sound]
+'Global.block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Global.append' depends on axioms: [propext]
+'Global.iteration' depends on axioms: [propext, Quot.sound]
+'Global.excess' depends on axioms: [propext, Quot.sound]
+'Global.cost' depends on axioms: [propext, Quot.sound]
+'Global.samples' depends on axioms: [propext, Quot.sound]

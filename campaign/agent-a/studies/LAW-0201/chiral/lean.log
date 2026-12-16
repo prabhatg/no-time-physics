@@ -1,0 +1,5 @@
+'Slab.opposite' depends on axioms: [propext, Quot.sound]
+'Slab.periodic' depends on axioms: [propext, Quot.sound]
+'Slab.scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Slab.expansion' depends on axioms: [propext, Quot.sound]
+'Slab.contrast' depends on axioms: [propext, Quot.sound]

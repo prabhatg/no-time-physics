@@ -1,0 +1,5 @@
+'Volume.dilation' depends on axioms: [propext, Quot.sound]
+'Volume.ratio' depends on axioms: [propext, Quot.sound]
+'Volume.cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Volume.defect' depends on axioms: [propext, Quot.sound]
+'Volume.tail' depends on axioms: [propext, Quot.sound]

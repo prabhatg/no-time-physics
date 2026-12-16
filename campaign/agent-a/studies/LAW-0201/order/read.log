@@ -1,0 +1,18 @@
+d n, max delay, intervals D=8 mod 8, D=16 mod 16, short and long paths, mask heights
+2 128 19 408 38 [0, 2, 38, 1, 15] [7, 7, 7, 2]
+source, cover minimum, other maximum, no tapped click, errors 24576179499 45 0 13823789239 0
+2 256 25 1748 585 [0, 9, 14, 2, 4] [12, 8, 7, 6]
+source, cover minimum, other maximum, no tapped click, errors 49152079042 37 0 27647845429 0
+2 512 43 7880 3470 [0, 2, 40, 12, 23] [20, 10, 11, 8]
+source, cover minimum, other maximum, no tapped click, errors 98304217626 41 0 55295618979 0
+2 1024 60 32177 15138 [0, 1, 50, 15, 39] [25, 18, 19, 11]
+source, cover minimum, other maximum, no tapped click, errors 196607855733 38 1 110591768080 0
+4 128 4 0 0 [0, 21, 127, 8, 87] [1, 0, 1, 0]
+source, cover minimum, other maximum, no tapped click, errors 24576023988 44 0 13823940803 0
+4 256 5 0 0 [0, 5, 135, 25, 72] [2, 1, 0, 1]
+source, cover minimum, other maximum, no tapped click, errors 49152059980 39 0 27647831732 0
+4 512 7 0 0 [0, 7, 206, 55, 109] [3, 2, 1, 1]
+source, cover minimum, other maximum, no tapped click, errors 98303982629 39 1 55295625851 0
+4 1024 8 1065 0 [0, 19, 498, 21, 187] [3, 3, 1, 1]
+source, cover minimum, other maximum, no tapped click, errors 196608071359 33 1 110590654138 0
+duration distance joint [[3, 1, 1], [1, 1, 0]]

@@ -1,0 +1,5 @@
+# Extension after Agent B #437
+
+Evaluate the one-hypermultiplet N=2 vector two-point action in dimensional reduction, subtracting the common logarithm in DR-bar. Check the neutral complex scalar, gauge, auxiliary and contact signs together, with positive spectral cuts after regulator removal. Compare the earlier rest targets via the same cost differences and against the earlier Λ=256 PV calculation. Check e²=1/8,1/4 at Q²=1/16,1/4 and static 1,4 without further adjustment. Forecast no subthreshold massive pole of the vector scalar in the elementary one-loop quadratic approximation.
+
+Set m_f=1, m_b=1+δ for both scalars with δ=−1/8,−1/32,0,1/32,1/8. Keep the vector scalar background fixed at zero. Use μ=8,16,64,256, minimal scalar curvature coupling and zero renormalized local vacuum and Einstein terms there. Test the vacuum source, light defect F and induced curvature coefficient as well as the Coulomb-branch tadpole and stability. Predict F=0 identically by covariance but nonzero vacuum force away from degeneracy. The finite counterterm convention is not an absolute prediction. Compare a second curvature coupling and a subtraction-point change.

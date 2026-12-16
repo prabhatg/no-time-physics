@@ -1,0 +1,3 @@
+# Dynamic source test after the static contact and flavor tests
+
+Use a background copy of the entire Abelian gauge multiplet in the matter action. A change of integration variable moves it to the quadratic vector kinetic term. Test whether, under a common supersymmetric quadratic Ward identity, this yields a relation for the connected response of that same gauged current to all orders. Check the mapping of massive pole residues, continua, the zero bare kinetic limit and a local contact rival. No identification with a distinct flavor probe. This assumes flat vacuum, an exact translation of the integration measure, external sources of nonzero momentum and a regulator preserving the normalized kinetic multiplet.
