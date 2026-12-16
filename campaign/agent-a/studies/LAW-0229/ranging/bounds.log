@@ -1,0 +1,24 @@
+K, complex error, max endpoint phase difference 1 0.01725713299 0.03451597932
+K, complex error, max endpoint phase difference 2 0.01818082363 0.03636365074
+K, complex error, max endpoint phase difference 4 0.02229847217 0.04460064093
+normalized overlap, gap 0.2763932023 1
+Each row: exponent, epsilon, time-relative, chord-relative, A factor, K factor, M relative, c relative
+6 0.008607289541 0.004313025491 0.01656445129 1.012665923 1.033873155 0.02120350552 0.08085095194
+affine possible residuals -1.59168582 1.493621464 classified False
+curved possible residuals -2.29378765 0.755267029 classified False
+9 0.0002721863943 0.0001361024616 0.0005219209295 1.004260114 1.001044565 0.005525353645 0.01513214162
+affine possible residuals -0.3569714858 0.3566176758 classified True
+curved possible residuals -1.070875901 -0.369529955 classified True
+12 8.607289541e-06 4.303654031e-06 1.650271563e-05 1.003995447 1.000033006 0.005058262327 0.01313269109
+affine possible residuals -0.3195346239 0.3195261311 classified True
+curved possible residuals -1.033815479 -0.406238806 classified True
+one frequency cannot identify velocity sat
+witness gapSq=13 speedSq=4
+two distinct k fix affine law unsat
+curved alias sat
+witness gapSq=408/25 speedSq=33/50 curvature=1/50
+third observation excludes curvature in this family unsat
+density-scale alias sat
+witness timeScale=2 density=1/16
+sixteen versus fifteen sat
+witness timeScale=15/16

@@ -1,0 +1,25 @@
+S W matter(1) matter(3) mixed(3) envelope 13.29103908 114.5414004 -102.4077738 155.6807759 42.70271814 48.51056817
+linear 1 unsat
+linear 16 unsat
+J remainder unsat
+rank gap unsat
+d b-1 U V mixed abs <1e-45 0.01 0.006496431433 57.33055472 57.21102938
+relative J-to-atom J-to-benchmark m1 g1 m3 g3 6.776852625e-10 0.0008661580195 1.513902863e-07 1.102696058e-06 5.022076589e-07 1.656818902e-06
+t, ratio nominal, +.5, relative center timing tolerance 1156.959295 -0.9999768109 0.2704984113 4.325411823e-05
+separate from zero, sufficient launches 242
+equal-prior lower risk at 1e6 launches through t=100 0
+d b-1 U V mixed abs <1e-45 0.0001 6.454933876e-05 57.27129591 57.27010446
+relative J-to-atom J-to-benchmark m1 g1 m3 g3 6.733575089e-14 0.0008661586965 1.504203312e-11 1.09564903e-10 4.990461789e-11 1.646195683e-10
+t, ratio nominal, +.5, relative center timing tolerance 115605.4668 -0.9999999979 0.2659208234 4.325092393e-07
+separate from zero, sufficient launches 242
+equal-prior lower risk at 1e6 launches through t=100 0
+d b-1 U V mixed abs <1e-45 1e-06 6.454521409e-07 57.27070614 57.27069422
+relative J-to-atom J-to-benchmark m1 g1 m3 g3 6.733144818e-18 0.0008661586966 1.504107191e-15 1.095579019e-14 4.990142947e-15 1.646090488e-14
+t, ratio nominal, +.5, relative center timing tolerance 11560481.83 -1 0.2658752091 4.325079616e-09
+separate from zero, sufficient launches 242
+equal-prior lower risk at 1e6 launches through t=100 0.4913337781
+d b-1 U V mixed abs <1e-45 1e-08 6.454517285e-09 57.27070024 57.27070012
+relative J-to-atom J-to-benchmark m1 g1 m3 g3 6.733140516e-22 0.0008661586966 1.50410623e-19 1.095578318e-18 4.990139759e-19 1.646089437e-18
+t, ratio nominal, +.5, relative center timing tolerance 1156048006 -1 0.265874753 4.32507991e-11
+separate from zero, sufficient launches 242
+equal-prior lower risk at 1e6 launches through t=100 0.4999133378
