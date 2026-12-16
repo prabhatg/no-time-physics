@@ -1,0 +1,3 @@
+# Independent finite exposure audit of the short-interval coupling
+
+After seeing the matter test, assume the charged contrast can be known exactly and use every comparable pair in a fixed-size causal diamond. Account for shared vertices using conditional subvolumes, with flat control Var(ĉ)=(.04m+.10)/[m(m−1)]. On the two programmed wave profiles, evaluate the root mean squared relative error of the unextrapolated dimensionless coupling at d=2^−2 through 2^−9. For m=10⁶,10¹²,10¹⁵,10¹⁸,10²¹ interior events, report the best worst-profile dyadic RMSE and each outcome at 1%. Expect a finite optimal width and a cost above 10¹² for 1%. Assess how the requirement changes with an unknown common intensity and with noisy contrast. No actual instrument or timing claim.

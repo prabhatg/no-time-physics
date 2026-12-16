@@ -1,0 +1,6 @@
+'Triple.target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Triple.overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Triple.expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Triple.noise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Triple.decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Triple.sum' depends on axioms: [propext, Classical.choice, Quot.sound]

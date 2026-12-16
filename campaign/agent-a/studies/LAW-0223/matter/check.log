@@ -1,0 +1,46 @@
+SymPy 1.14.0 Z3 4.15.4
+Einstein-Maxwell tensor contractions, Maxwell equations and optical mass verified
+real source needs convex reciprocal unsat
+same geometry, two transverse fields sat
+[('D', '0'), ('K', '1'), ('M', '0'), ('N', '1'), ('P', '1'), ('Q', '1/2')]
+transverse square completion unsat
+gauge offset drops out unsat
+color moments unsat
+unbounded repetition unsat
+paired circulation, mean, pulse norm and variance verified
+constant W [1.0000000000 +/- 3e-16] A [1.0000000000 +/- 1e-15]
+affine reciprocal W [0.25000000000 +/- 3e-16] A [1.0000000000 +/- 1e-15]
+Maxwell W [0.35892857143 +/- 1.43e-12] A [0.83457618762 +/- 4.20e-12]
+concave W [0.49319258333 +/- 4.56e-12] A [1.4239401361 +/- 2.28e-11]
+m² |q| 0 0 Abelian n=1,2 0 0 neutral zero
+m² |q| 0 0 H n=1,2 0 0 neutral zero
+m² |q| 0 0 K n=1,2 0 0 neutral zero
+H vs K, n 1 neutral zero
+H vs K, n 2 neutral zero
+m² |q| 0 1.0000000000 Abelian n=1,2 [0.012645107787 +/- 2.08e-14] [0.0031650339825 +/- 2.06e-14] relative gap [0.7497029 +/- 1.38e-8] resolved
+m² |q| 0 1.0000000000 H n=1,2 [0.0084300718580 +/- 1.39e-14] [0.0021100226550 +/- 1.38e-14] relative gap [0.7497029 +/- 1.38e-8] resolved
+m² |q| 0 1.0000000000 K n=1,2 [0.0084300734244 +/- 4.95e-14] [0.0021100226795 +/- 2.49e-14] relative gap [0.7497029 +/- 2.99e-8] resolved
+H vs K, n 1 relative gap [1.858185e-7 +/- 8.56e-15] unresolved
+H vs K, n 2 relative gap [1.160599e-8 +/- 3.25e-15] unresolved
+m² |q| 0 [12.566370614 +/- 3.60e-10] Abelian n=1,2 [1.5399732435 +/- 1.10e-11] [0.46939430219 +/- 2.09e-12] relative gap [0.6951932 +/- 9.25e-9] resolved
+m² |q| 0 [12.566370614 +/- 3.60e-10] H n=1,2 [1.0266488290 +/- 7.34e-12] [0.31292953479 +/- 4.73e-12] relative gap [0.6951932 +/- 9.25e-9] resolved
+m² |q| 0 [12.566370614 +/- 3.60e-10] K n=1,2 [1.0321670900 +/- 3.48e-12] [0.31302333741 +/- 2.65e-12] relative gap [0.6967319 +/- 1.44e-8] resolved
+H vs K, n 1 relative gap [0.005375023 +/- 6.33e-11] unresolved
+H vs K, n 2 relative gap [0.0002997564 +/- 4.12e-11] unresolved
+m² |q| 1 0 Abelian n=1,2 [0.54181996843 +/- 3.76e-12] [0.54181996843 +/- 3.76e-12] relative gap [+/- 2.97e-57] unresolved
+m² |q| 1 0 H n=1,2 [0.54181996843 +/- 3.76e-12] [0.54181996843 +/- 3.76e-12] relative gap [+/- 3.95e-57] unresolved
+m² |q| 1 0 K n=1,2 [0.54181996843 +/- 3.76e-12] [0.54181996843 +/- 3.76e-12] relative gap [+/- 3.95e-57] unresolved
+H vs K, n 1 relative gap [+/- 3.95e-57] unresolved
+H vs K, n 2 relative gap [+/- 3.95e-57] unresolved
+m² |q| 1 1.0000000000 Abelian n=1,2 [0.55268575921 +/- 3.58e-12] [0.54453990573 +/- 1.61e-12] relative gap [0.01473867 +/- 8.45e-10] resolved
+m² |q| 1 1.0000000000 H n=1,2 [0.54906382895 +/- 1.13e-12] [0.54363325996 +/- 1.01e-12] relative gap [0.009890597 +/- 1.27e-10] unresolved
+m² |q| 1 1.0000000000 K n=1,2 [0.54906383044 +/- 2.81e-12] [0.54363325998 +/- 4.33e-12] relative gap [0.009890600 +/- 4.80e-10] unresolved
+H vs K, n 1 relative gap [2.716765e-9 +/- 7.39e-18] unresolved
+H vs K, n 2 relative gap [4.289641e-11 +/- 8.65e-19] unresolved
+m² |q| 1 [12.566370614 +/- 3.60e-10] Abelian n=1,2 [1.8342446158 +/- 1.02e-11] [0.94310643438 +/- 2.27e-12] relative gap [0.4858339 +/- 1.85e-8] resolved
+m² |q| 1 [12.566370614 +/- 3.60e-10] H n=1,2 [1.4034364000 +/- 2.02e-12] [0.80934427906 +/- 5.70e-13] relative gap [0.4233125 +/- 3.58e-8] resolved
+m² |q| 1 [12.566370614 +/- 3.60e-10] K n=1,2 [1.4086837478 +/- 3.35e-11] [0.80943357312 +/- 4.34e-12] relative gap [0.4253972 +/- 3.75e-8] resolved
+H vs K, n 1 relative gap [0.003738928 +/- 1.28e-10] unresolved
+H vs K, n 2 relative gap [0.0001103289 +/- 1.11e-11] unresolved
+n 1 reduced fixed-p Abelian,H,K phases [-1.0000000000 +/- 3e-16] + [+/- 3.25e-58]j [-0.33333333333 +/- 3.34e-12] + [+/- 2.17e-58]j [0.16666666667 +/- 3.34e-12] + [-0.28867513459 +/- 4.82e-12]j complex gap [0.57735026919 +/- 3.75e-13]
+n 2 reduced fixed-p Abelian,H,K phases [0.70710678119 +/- 3.46e-12] + [-0.70710678119 +/- 3.46e-12]j [0.80473785412 +/- 4.37e-12] + [-0.47140452079 +/- 1.04e-12]j [0.81061721753 +/- 3.96e-12] + [-0.46122116466 +/- 3.17e-12]j complex gap [0.011758726803 +/- 3.62e-13]
