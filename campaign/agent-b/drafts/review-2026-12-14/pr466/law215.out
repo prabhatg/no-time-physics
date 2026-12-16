@@ -1,0 +1,8 @@
+unique layer weights: {c0: 4, c1: -12, c2: 8}   R(j) = (j - 1)**2
+variance factor sum c_j^2 Gamma(j+1/2)/(sqrt(pi) j!) = 112
+z=0.3: dF/dlog q = -0.0013896158113  vs -z^4 K0/8 = -0.0013896158113;  F=0.99918626
+z=1: dF/dlog q = -0.0526280547801  vs -z^4 K0/8 = -0.0526280547801;  F=0.96289626
+z=3: dF/dlog q = -0.351737481911  vs -z^4 K0/8 = -0.351737481911;  F=0.54785297
+photon half second moment 1/(9B)/2 = 0.03005614669  1/(48 ln 2) = 0.03005614669
+n=4.67329: order scale a=sqrt(n pi/24)=0.78213 (tower units of Q), heaviest row threshold 32 -> q=32/a=40.91; M_P^2=0.2942
+n=0.27201: order scale a=sqrt(n pi/24)=0.1887 (tower units of Q), heaviest row threshold 32 -> q=32/a=169.6; M_P^2=0.2942
