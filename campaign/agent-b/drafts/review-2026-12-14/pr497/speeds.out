@@ -1,0 +1,14 @@
+== 1. Probe speed adds nothing: the three shapes span only two dimensions ==
+ rank of [massless, massive, scalar] shapes over five probe speeds: 2
+ identity: massive = massless + scalar/6 -> 0
+== 2. In terms of a and b, normalised by massless (a0, b0=-a0/2): L = a/a0, D = 2(a+b)/a0 ==
+ 4L - 3D = -2*(a + 3*b)/a0  -> zero exactly when b/a = -1/3 (Fierz-Pauli); a scalar (a=0) gives -6b/a0
+== 3. Pole-by-pole spin test from the scale dependence of L(q) and D(q) ==
+  massless       : residue in L 1, residue in D 1, ratio D/L residue 1
+  massive spin-2 : residue in L 1, residue in D 4/3, ratio D/L residue 4/3
+  scalar         : residue in L 0, residue in D 2, ratio D/L residue inf
+  So each pole's D/L residue ratio is 1 (massless, only at q=0), 4/3 (massive spin-2) or infinite (scalar).
+== 4. Example: LAW-0230 tree plus a 10% scalar at mass 4; slow probes see the scalar, light does not ==
+  q= 0.01: L=1.08611  D=1.31432  4L-3D=0.40150  (1 without the scalar)
+  q= 1.00: L=9.01491  D=11.84655  4L-3D=0.52000  (1 without the scalar)
+  q=10.00: L=50.17886  D=66.62896  4L-3D=0.82857  (1 without the scalar)
