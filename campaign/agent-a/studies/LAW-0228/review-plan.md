@@ -1,0 +1,5 @@
+# Added after #490 and the initial clean replay
+
+1. Predict an exterior dipole slope gJ in the pure logarithmic model for open kick delivery, independent of the internal switch. Include the emitter recoil to test a zero slope. Use two null particles with opposite transverse momenta, positive powers 1,2 and an elastic turn. Check finite angles at radius 8 with 8,16,32 points. Test a massive kernel, signed weight, leakage, free calibration and varying longitudinal momenta.
+2. Predict the 5/2 and 7/2 powers in #490 by contour rotation. Bound remainders at t=400,800 and compare against the actual rotated integral for all five masses. Test a 1% hidden amplitude with known and unknown phase, near-degenerate frequencies, fixed independent efficiency .8 and .65 reference visibility. Require 95% confidence and distinguish frequency overlap from gain degeneracy.
+3. Try a signed lower wall at −.05/√f in the same present units, with the existing upper wall. Require survival to doubled volume. Test positivity of the count correlator and contact identifiability on a finite ordered chain. No autonomous spin or species identification presumed.
