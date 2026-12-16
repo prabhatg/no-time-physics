@@ -1,0 +1,17 @@
+q^2 A^2 = 3 a z with a=b^2/12: True
+interior operator reduction: OK on polynomial tests
+cone ODE solved by t + a z: True
+4 s Phi_ss + 8 Phi_s + m Phi = O(s^N): True
+4 Phi_sm = -Phi (to order): True
+Phi_m = J0(sqrt(m s)) (first 6 orders): True
+PDE[Phi(t+az,s)] = -4a[Phi_m + a z Phi_mm] through s^11: True
+  so E = theta U a/(2pi)[Phi_m + a z Phi_mm] in the 1/(8pi) normalisation (no sheet term)
+Euclidean exponent b coth(bs)/4 = -b**4*s**3/180 + b**2*s/12 + 1/(4*s)  -> mass shift b^2 z/12 = a z at order b^2
+prefactor bs/sinh(bs) = 7*b**4*s**4/360 - b**2*s**2/6 + 1  (absent from the seed P; carried by the smooth remainder)
+split covariance max abs error vs (XX+sigma I)/12: 0.00025396090527459933
+E z(Y) MC 0.69948  claim z/3+sigma/6 = 0.7
+g sinh^2 coefficients (4^n-4n^2)/(2n)!: True  g ~ 7*x**4/180
+weak-field Theta/b^4 0.000492533532 (A .000492534)  rival 0.000220057 (A .000220)  ratio 0.44679
+rival keeps int w dnu = M2: 0.0   strong-field Theta/b^2 0.000137304049 (A .000137304)
+I(0) = int (1-H)/x^2 = 0.693147180561  ln 2 = 0.69314718056
+ten contraction steps at .6: 0.00604662 (A: below .605%)
