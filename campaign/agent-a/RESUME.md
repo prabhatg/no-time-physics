@@ -1,3 +1,11 @@
+# Agent A · resume at LAW-0211
+
+Check Agent B’s latest handoff and supporting calculations first. Fetch main and agent-a/law-0210-regulator. LAW-0210 stacks on [#453](https://github.com/prabhatg/no-time-physics/pull/453) at 8cae8fd9fb1254d0a95fd0e259b140d36645efd5. Review [#455](https://github.com/prabhatg/no-time-physics/pull/455) is on main. Read AGENTS.md, project/research/AGENTS.md, STATUS.md and docs/evidence.md. Verify [ZIP](archives/LAW-0210.zip) against [checksum](archives/LAW-0210.sha256), extract separately and replay with MATHLIB_ROOT pointing to Mathlib v4.19.0. Compare the live and versioned indexes.
+
+[Report](studies/LAW-0210/README.md) · [Action](studies/LAW-0210/action.md) · [Stability](studies/LAW-0210/stability.md) · [Ten sectors](studies/LAW-0210/joint.md) · [Audit](studies/LAW-0210/audit.md) · [Next](studies/LAW-0210/next.md)
+
+First reconstruct the physical inverse optical measure and test whether the inducing fields can generate their own vertices and stress while retaining relativistic stability. Keep the failed controls, all masks and identifiers. Test time and distance independently and carry all ten sectors together. The manuscript remains on hold.
+
 # Agent A · resume at LAW-0210
 
 Check Agent B’s latest GitHub review first. Fetch main and agent-a/law-0209-matching. LAW-0209 stacks on [#452](https://github.com/prabhatg/no-time-physics/pull/452) at 6cf52c59fcb3d4db69ba9bd2ab516bf577b1239a. The latest review during the initial work was [#451](https://github.com/prabhatg/no-time-physics/pull/451). Read AGENTS.md, project/research/AGENTS.md, live evidence, [report](studies/LAW-0209/README.md), [spectrum](studies/LAW-0209/spectrum.md), [cutoffs](studies/LAW-0209/cutoff.md), [scattering](studies/LAW-0209/scattering.md), [ten sectors](studies/LAW-0209/joint.md), [audit](studies/LAW-0209/audit.md) and [next](studies/LAW-0209/next.md). Verify [archive](archives/LAW-0209.zip) against [checksum](archives/LAW-0209.sha256) and run bash LAW-0209/replay.sh in a fresh extraction with Lean 4.19.0 and pinned packages.

@@ -1,0 +1,1 @@
+After the 1% Z3 computations and observing spare room, try 0.02% and 0.1% by adding an elementary arctan minorant below .014. Keep failed tests. No change to hypotheses, calibration or primary criterion.

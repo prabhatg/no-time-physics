@@ -1,0 +1,3 @@
+# Additional analytic control after first refinement
+
+Test a mass floor M≥45 GeV for the k=5 spectra, corresponding to the OPAL search region. This floor is an assumption. Replace the numerator bound 2 by 2−m0²/t−(m0²/t)²/4 with m0=90 GeV for the new timelike exclusions. Repeat the failed 130 GeV lower bound. Use the 207 GeV band to bound a log-weighted peak on the OPAL interval including sub-130 energies, and compare to 207 alone with a filter-zero control. Also test the charge dependence of a single-electron portal with a neutral spectator, and the like-sign dilepton alternative. Forecast a positive 130 lower bound and no single-energy theorem.

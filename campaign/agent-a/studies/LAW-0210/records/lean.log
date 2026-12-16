@@ -1,0 +1,9 @@
+'Radar.symmetric' depends on axioms: [propext, Quot.sound]
+'Radar.asymmetric' depends on axioms: [propext, Quot.sound]
+'Radar.hide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radar.cost' depends on axioms: [propext, Quot.sound]
+'PhasePair.twoSigns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhasePair.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pointer.sum_bound' does not depend on any axioms
+'Pointer.silent' does not depend on any axioms
+'Pointer.envelope' does not depend on any axioms

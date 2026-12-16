@@ -1,0 +1,3 @@
+# After observing 14 and 21 repaired cases with a new reference
+
+Check whether the same ideal protocol can have ≥90% success across all 21 rows at the original trial count. Freeze the individual anti-concentration argument (already scored for a row). Multiply over independent rows having one far site. Evaluate the first multiplier sufficient by the conservative Chernoff certificate, expecting at least 10×. Challenge unknown calibration by a different local bath-temperature law yielding exactly the same counts. Show an additional timing standard is needed to separate them. Keep the 1× and 512× protocols unchanged.
