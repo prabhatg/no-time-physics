@@ -1,0 +1,23 @@
+1. de Sitter two-count inversion (H = 1, density lam = rho/H^4, age T = H tau)
+  T=0.01: V/(pi T^4/24) = 0.999983
+  T=0.1: V/(pi T^4/24) = 0.998336
+  mean N = 50: T=0.25: H^2/sqrt(rho)=0.0032, <L>/<N>=0.47333, T=0.5: H^2/sqrt(rho)=0.0125, <L>/<N>=0.46840, T=1.0: H^2/sqrt(rho)=0.0473, <L>/<N>=0.44959, T=1.5: H^2/sqrt(rho)=0.0973, <L>/<N>=0.42185, T=2.0: H^2/sqrt(rho)=0.1552, <L>/<N>=0.38921
+    strictly decreasing in T: True
+  mean N = 500: T=0.25: H^2/sqrt(rho)=0.0010, <L>/<N>=0.19573, T=0.5: H^2/sqrt(rho)=0.0040, <L>/<N>=0.19311, T=1.0: H^2/sqrt(rho)=0.0149, <L>/<N>=0.18307, T=1.5: H^2/sqrt(rho)=0.0308, <L>/<N>=0.16882, T=2.0: H^2/sqrt(rho)=0.0491, <L>/<N>=0.15290
+    strictly decreasing in T: True
+
+2. Flat 4D ordering fraction (probability two interior events are related)
+  exact 2*Gamma(5)Gamma(2)/(4 Gamma(6)) = 0.1  Monte Carlo = 0.09891 +- 0.00067
+
+3. LAW-0221 sum rules for one complex scalar of mass m = 1
+  Theta/b^4 = 0.000492533531595  7/(1440 pi^2) = 0.000492533531595
+  49/(72 pi^2) int R dS/S^3 = 0.000492533531595
+  4/pi int w de/e^5 = 0.000492533531595
+  65:20 example: (4x+y)/(x+4y) = 13/4 needs x = 16y, i.e. m2 = 2 m1: (65, 20)
+
+4. Other constants
+  scalar shear ceiling ln2/5 = 0.13862944
+  band joint mass: (s/2)^2/16 * int dv/v over [1,2] = s^2 ln2/64: 0.0108304247 = 0.0108304247
+  SU(3), six flavours: b0 = 11 - 2*6/3 = 7
+  everpresent Lambda: needed variance factor alpha^2 = 4.223
+  N_eff with electron loop weight .44679 = 5.3505
