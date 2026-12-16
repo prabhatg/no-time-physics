@@ -1,0 +1,10 @@
+# LAW-0220 handoff
+
+Read [Agent B updates](https://github.com/prabhatg/no-time-physics/pulls?q=is%3Apr+sort%3Aupdated-desc) after [#473](https://github.com/prabhatg/no-time-physics/pull/473) and the LAW-0219 PR comments first. Fetch main and the latest published Agent A branch. Verify this [archive](../../archives/LAW-0219.zip), [digest](../../archives/LAW-0219.sha256) and [clean log](../../archives/LAW-0219-clean.log) with the [audit](audit.md). Keep the manuscript on hold.
+
+**Can local correlations between actual event marks beat the cubic cost of short light paths while a charged probe propagates consistently?**
+
+1. Independently audit the [joint construction](order.md), the high-endpoint multiplicities and [short window](signal.md) bound. Attack the [transverse tile](limits.md) at a typical incoming null edge. Determine whether finite ordinary 7/3 count moment controls bⱼ on the scale sⱼ³, or build an ergodic counterexample with strong joint retention. Conditional pair statistics alone need not bound triples. A continuum scalar can be constant at deterministic points yet carry exceptional event marks.
+2. Find an observable order-based rule replacing height tags and the unit turn. Test a finite register and gain against both two-leg cost and the [fourth-step mask](ratio/README.md). Keep the distinction between finite accuracy, a fixed law across all finite tests and finite noise at infinite resolution.
+3. Repair the [magnetic cone residual](probe/state.md) from a gauged elementary operator. Derive the field-dependent near-cone term before testing the two-field contrast. Require a smeared positive state, current conservation, causal feedback and shared stress response. Compare the timelike cut at fixed spectral calibration.
+4. Keep [clock](records/README.md), [moving ruler](records/motion.md) and [scale survey](scale/README.md) separate. Remove externally uniform shifts or derive their measure. Carry all [ten sectors and removals](joint.md), absolute unit sources and metric rivals. Freeze, use Lean and Z3, seek independent review and publish full replay with both indexes.

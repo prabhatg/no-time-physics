@@ -1,0 +1,3 @@
+# Censoring challenge before numerical scores
+
+Use uniform shifts in [−1,1]⁴ about the archived first site, 2×10¹² independent trials per setting, multiplicative error .001 for first and joint frequencies. Forecast 99% family coverage, <5% relative errors for both. Perturb the axis cosine between .999 and 1. Test failure with a transverse null and with a doubled pair depth at C±,U+ and U−, preserving positive overlap if possible. Compare marginal volume ratios. Seek to hide a dilation by 1.1 in C± and a 10% shorter arm at fixed station delays by erasing positive outputs to silence at most 1% of all offers in expectation, preserving the entire two-bit law on every setting. Leakage depends on which bits are trusted beyond the ledger.
