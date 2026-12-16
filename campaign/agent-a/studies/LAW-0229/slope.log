@@ -1,0 +1,14 @@
+C weights -1/2835 1/135 -4/135 64/2835 paired and C weights -1/2835 332/2835 -20176/2835 1/64
+C and P values 0.603069178899 0.63658346167 0.645976081309 0.648398428411 0.443923313482 0.0296930900839 0.00189014247737
+five residual, force, atom residual, force 2.44128584305e-07 3.24472255471e-06 6.11874327481e-08 8.13244559901e-07
+error, kick, extra full phase, .01 budget pass 0 3.24472255471e-06 2.70158323294e-05 True
+error, kick, extra full phase, .01 budget pass 1e-8 3.24833994742e-06 2.70459510447e-05 True
+error, kick, extra full phase, .01 budget pass 1e-6 3.60646182576e-06 3.0027703862e-05 True
+error, kick, extra full phase, .01 budget pass 1e-4 3.94186496604e-05 0.000328202985594 True
+error, kick, extra full phase, .01 budget pass .001 0.000364983993612 0.00303888736497 True
+error, kick, extra full phase, .01 budget pass .01 0.00362063743313 0.0301457311588 False
+slope tolerance for .01 phase at ideal p and X, common gain tolerance multiplier 9.01208771383e-05 1
+light contribution and after unit slope shift 8 0.999999150001 -8.499994203e-07
+light contribution and after unit slope shift 12 0.999999999915 -8.49999999942e-11
+light contribution and after unit slope shift 20 1 -8.5e-19
+light contribution and after unit slope shift 32 1 -8.5e-31

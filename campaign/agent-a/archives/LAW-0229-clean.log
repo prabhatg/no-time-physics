@@ -1,0 +1,14 @@
+LAW-0229.zip: OK
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Verified crossing vacuum flux, kinetic bath and finite-count contrast
+Verified law
+Verified control
+Verified slope
+Verified coherence
+Verified switch
+Verified split poles, exact cancellation, beat timing and finite-horizon risk
+Verified clock, chord and three-setting dispersion bounds
+Verified recoil, quadrupole, aperture and loss checks
+Checked reciprocal finite packets, drift, erasure and gapped trace exclusion
+Verified additive coherence forecasts, failed median prediction, drift and gain controls
+LAW-0229 replay passed including Lean

@@ -1,0 +1,3 @@
+# Added test after the light-state failure
+
+Test a finite contact-calibrated C(q)=(X−1−c₁q)/q² at q=1/64, together with the three p values. Forecast a positive rational kernel with four factors and force bound at d≥20 using the previous Bessel inequality. Test six independent errors 0, 10⁻⁸, 10⁻⁶, 10⁻⁴, 10⁻³, 10⁻² on C and three p values, then separate slope drift and correlated gain. Use the five-mass and single pole, added light state and aperture at 10¹². Preserve the uncalibrated contact failure. Check whether the 1% case gives less than .01 radians in the four-ray measurement or requires a tighter calibration.
