@@ -1,0 +1,3 @@
+# After Agent B #502
+
+B independently reproduced the two peaks. Check the empty-leaf envelope using y_L as parameter and include the gradient condition, which can fail before a kinetic boundary. Distinguish the principal helicity bound from positivity of the physical momentum quadratic form in a specified chart. Derive an independent first-order evolution in the two comoving density, shear, metric and velocity variables. Test causal access, volume ratios, the thermodynamic derivative near peak, shared matter positivity, and epoch and thermal constraints. The direct derivation and envelope refinements are exploratory.

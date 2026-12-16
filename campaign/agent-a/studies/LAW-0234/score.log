@@ -1,0 +1,88 @@
+scale k 100000 0.085209038
+init and direct initial mismatch 277.93454 3.8944818e-16
+min momentum left center right -0.0083472402 9.6980608e-16 0.0089313898
+peak gain, endpoint gain, reverse absolute defect 5.2547965 5.2547965 1.4575843e-10
+max errors init response / step / full obs / symplectic / generator / max auxiliary+velocity 1.0957169e-11 4.5693149e-10 6.0748701e-12 4.2438861e-10 7.9580786e-13 0.63954332
+peak absolute response 1 0.0010943953 0.035982321 0.011481784 0.016101869 0.005604253
+center ΔLR RicLR WeylLR 0.98697698 -0.00049833658 0.01854075 0.005594343 -0.0087780343 -0.0027663329
+end ΔLR RicLR WeylLR 0.99106766 -0.0010943953 0.035982321 0.011481784 -0.016101869 -0.005604253
+end hidden seed -0.12648683 0.86527166 3.5667176 1.3316873 -1.6023527 -0.6499983
+end unit canonical impulse 0.3676151 -0.00040614613 -0.17531351 4.3558277e-05 0.25341845 -2.1489725e-05
+secant growth per hub e-fold, gain / absolute density / directional Ricci second half 4.7872698 -0.025889096 3.8263548
+scale k 100000 0.04
+init and direct initial mismatch 277.93454 3.3196993e-16
+min momentum left center right -0.010370755 -0.0015412684 0.00798625
+peak gain, endpoint gain, reverse absolute defect 5.250769 5.250769 1.1647411e-10
+max errors init response / step / full obs / symplectic / generator / max auxiliary+velocity 1.3573084e-11 4.5458329e-10 7.5765265e-12 5.5902161e-10 7.3896445e-13 0.6390984
+peak absolute response 1 0.001097503 0.032058242 0.01148172 0.014388637 0.0056042886
+center ΔLR RicLR WeylLR 0.98804989 -0.00049983585 0.016569953 0.0055942637 -0.0078748819 -0.0027663283
+end ΔLR RicLR WeylLR 0.9934891 -0.001097503 0.032058242 0.01148172 -0.014388637 -0.0056042886
+end hidden seed -0.1265552 0.86794249 3.5666115 1.3250083 -1.6023123 -0.64674415
+end unit canonical impulse 0.36763858 -0.00040617354 -0.17503204 4.3533362e-05 0.25343327 -2.1505459e-05
+secant growth per hub e-fold, gain / absolute density / directional Ricci second half 4.7850575 -0.018847913 3.8085033
+scale k 100000 0.2
+init and direct initial mismatch 277.93454 4.9343501e-16
+min momentum left center right 0.0025455628 0.0082365415 0.013910666
+peak gain, endpoint gain, reverse absolute defect 5.2785553 5.2785553 3.5648994e-11
+max errors init response / step / full obs / symplectic / generator / max auxiliary+velocity 1.133452e-11 4.9461075e-10 6.2983109e-12 4.4925579e-10 8.6686214e-13 0.64212116
+peak absolute response 1 0.0010764298 0.0587656 0.011482146 0.026008239 0.0056040522
+center ΔLR RicLR WeylLR 0.98077176 -0.00048966613 0.029987801 0.0055947949 -0.014001403 -0.0027663606
+end ΔLR RicLR WeylLR 0.9770661 -0.0010764298 0.0587656 0.011482146 -0.026008239 -0.0056040522
+end hidden seed -0.12609166 0.84982438 3.567329 1.370331 -1.602587 -0.66881939
+end unit canonical impulse 0.3674793 -0.00040598759 -0.17694104 4.3702239e-05 0.25333274 -2.139873e-05
+secant growth per hub e-fold, gain / absolute density / directional Ricci second half 4.8002862 -0.066943865 3.8823846
+scale k 100000 1
+init and direct initial mismatch 277.93454 2.6455509e-16
+min momentum left center right 0.069369602 0.068498013 0.06013227
+peak gain, endpoint gain, reverse absolute defect 6.2700819 6.2700819 1.6217573e-10
+max errors init response / step / full obs / symplectic / generator / max auxiliary+velocity 1.1853185e-11 1.3665571e-09 6.4772605e-12 2.7461485e-10 1.2221335e-12 2.6129464
+peak absolute response 1 0.00055628514 0.79258518 0.011487734 0.31455941 0.00560199
+center ΔLR RicLR WeylLR 0.7990382 -0.00023617455 0.40232016 0.0056027793 -0.16697742 -0.0027677315
+end ΔLR RicLR WeylLR 0.56914165 -0.00055628514 0.79258518 0.011487734 -0.31455941 -0.00560199
+end hidden seed -0.11473626 0.39696645 3.5835086 2.5140452 -1.6096214 -1.220585
+end unit canonical impulse 0.36350445 -0.0004013468 -0.22433981 4.7817431e-05 0.25082402 -1.8734083e-05
+secant growth per hub e-fold, gain / absolute density / directional Ricci second half 5.2969686 -1.6262807 3.9128879
+scale k 50 0.032157201
+init and direct initial mismatch 33.304352 6.9901832e-16
+min momentum left center right -0.0042476306 -2.8754007e-15 0.0045536195
+peak gain, endpoint gain, reverse absolute defect 5.1057434 5.1057434 5.6057152e-10
+max errors init response / step / full obs / symplectic / generator / max auxiliary+velocity 5.4859357e-11 3.518387e-10 8.0408194e-11 2.1303051e-09 7.3375972e-11 1.7247433
+peak absolute response 1 0.018348462 0.18520895 0.14039608 0.08343899 0.066148998
+center ΔLR RicLR WeylLR 0.98126126 -0.0083475763 0.10294083 0.072964661 -0.049195239 -0.035535987
+end ΔLR RicLR WeylLR 0.97404147 -0.018348462 0.18520895 0.14039608 -0.08343899 -0.066148998
+end hidden seed -0.099093737 0.89294393 0.98030246 0.76368192 -0.44165638 -0.35982005
+end unit canonical impulse 0.38339489 -0.0072061981 -0.93821994 0.0032270305 0.58999747 -0.0015676827
+secant growth per hub e-fold, gain / absolute density / directional Ricci second half 4.7042421 -0.075889782 3.389354
+scale k 1000 1
+init and direct initial mismatch 13.828285 1.1271077e-15
+min momentum left center right 4.0685593 3.0947311 2.2095167
+peak gain, endpoint gain, reverse absolute defect 31.684991 31.221916 1.8703021e-09
+max errors init response / step / full obs / symplectic / generator / max auxiliary+velocity 2.5412574e-10 1.8526271e-08 1.4404389e-09 2.1296768e-09 5.5422333e-13 1.3508026
+peak absolute response 1 0.0014137693 0.50977009 0.0022076749 0.13732987 0.001045884
+center ΔLR RicLR WeylLR 0.27369121 -0.00040487329 0.41896975 0.0021752944 -0.10653916 -0.0010210291
+end ΔLR RicLR WeylLR -0.41303114 -0.0014137693 -0.33823923 6.2280206e-05 0.11449877 1.0812858e-07
+end hidden seed 0.11751034 -7.452711 -0.47017423 9.7102358 0.045527213 -4.2938496
+end unit canonical impulse -11.741631 -0.050308299 7.2734901 0.10577508 -2.5829061 -0.048281989
+secant growth per hub e-fold, gain / absolute density / directional Ricci second half 9.9289743 -2.551355 -1.2352083
+scale k 1000 3
+init and direct initial mismatch 13.828285 2.4712945e-15
+min momentum left center right 13.908535 14.847434 13.498613
+peak gain, endpoint gain, reverse absolute defect 194.17587 88.596924 6.1267326e-08
+max errors init response / step / full obs / symplectic / generator / max auxiliary+velocity 4.2088065e-09 9.5577881e-08 2.0485545e-08 3.1338932e-09 1.1368684e-12 62.965298
+peak absolute response 1.3177921 0.0066945537 9.7715296 0.017154734 0.62140582 0.0058927681
+center ΔLR RicLR WeylLR 0.21411207 0.0036162743 -7.2822174 -0.017074501 0.53133602 0.005863231
+end ΔLR RicLR WeylLR 1.218327 0.0030113327 -2.0185353 0.0018351969 0.24476858 0.0016864318
+end hidden seed -0.16119621 -22.439975 0.067666484 -13.641778 0.0073131051 -5.6722821
+end unit canonical impulse 16.575184 -0.011936025 5.2366769 -0.005711216 -0.32892037 -0.0055523233
+secant growth per hub e-fold, gain / absolute density / directional Ricci second half 12.938369 0.56980279 -7.4042759
+scale k 1000000 100
+init and direct initial mismatch 1218.6211 2.2484433e-16
+min momentum left center right 0.00024251993 0.00034039841 0.00048231827
+peak gain, endpoint gain, reverse absolute defect 607044.78 603445.11 3851359.1
+max errors init response / step / full obs / symplectic / generator / max auxiliary+velocity 0.00094881292 7.7129281e-05 0.0012536598 96.202584 2.2267923e-06 10170449
+peak absolute response 192.19642 19.38207 172677.74 1679.0572 239.14181 26.045686
+center ΔLR RicLR WeylLR -151.33519 -3.8207963 132767.04 337.93857 -183.13044 -5.7397909
+end ΔLR RicLR WeylLR 181.33031 -19.38207 -149977.76 1679.0572 199.24525 -26.045686
+end hidden seed -463.72305 -1262.3728 378169.28 109321.23 -600.099 -1723.9252
+end unit canonical impulse -0.05784495 0.00032735488 2.5343512 -0.028358568 -0.061575272 0.00043989687
+secant growth per hub e-fold, gain / absolute density / directional Ricci second half 38.405726 15.004953 0.70340648
