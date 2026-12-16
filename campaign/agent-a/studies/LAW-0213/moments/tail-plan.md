@@ -1,0 +1,3 @@
+# Follow-up after proving the general span and probability results
+
+Test the event-intensity moment directly. Compactify a single nonzero shear tail with coordinate u=1/(1+t). Use reference measure (1+t)dS₀ and perturb its density f by another strictly interior density 0<g<1. Every physical test O(t)=o(t) has reweighted kernel u O(t) vanishing at u=0. The first moment has reweighted kernel 1−u, nonzero at that endpoint. Predict exact nonidentification even with arbitrary finitely many such tests when the reference has full support and finite first moment. Fixed-support cutoffs and tests containing the target itself are outside this argument. Seek a Lean proof respecting both pointwise filter bounds.
