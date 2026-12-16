@@ -1,0 +1,27 @@
+common line cancels unsat
+two rival terms unsat
+complement random routing unsat
+face symmetry unsat
+32t 8 A B 1/5626 140636520000/305317097850173
+32t 32 A B 1 0
+32t 25 A B 64/30689 30625/30689
+32t 39 A B 64/30689 30625/30689
+common threshold 108537894721/389810934721
+target 866 timeout and risk [0.01658389122 +/- 2.04e-12] [0.01844710662 +/- 4.21e-12]
+split 866 timeout and risk [0.02460618611 +/- 2.42e-13] [0.02505889319 +/- 1.50e-12]
+target 867 timeout and risk [0.01646903987 +/- 2.90e-12] [0.01833247287 +/- 3.58e-12]
+split 867 timeout and risk [0.02444981840 +/- 3.70e-12] [0.02490259806 +/- 3.02e-12]
+line h, fixed decrement, fixed contrast, stopped contrast, stopped decrement [0.9833558984 +/- 9.21e-12] [0.01678417106 +/- 3.61e-12] [4.788510194e-7 +/- 7.66e-18] [6.817910172e-6 +/- 3.77e-16] [11.89595756 +/- 4.85e-10]
+pointer h, fixed decrement, fixed contrast, stopped contrast, stopped decrement [0.9936818432 +/- 4.62e-11] [0.006338200778 +/- 4.12e-13] [0.004106352661 +/- 1.63e-14] [0.02169712349 +/- 4.20e-12] [3.830575585 +/- 9.35e-11]
+matched common factor, log cost/pair, contrast, equivalent rate/us [0.9850704765 +/- 2.47e-12] [2.089373507e-5 +/- 2.66e-15] [0.06680558980 +/- 4.95e-13] [0.0001469645064 +/- 3.62e-14]
+central common factor, log cost/pair, contrast, equivalent rate/us [0.9855054965 +/- 2.05e-11] [2.212670972e-5 +/- 3.04e-15] [0.05694597299 +/- 1.40e-12] [0.0001556371305 +/- 2.84e-14]
+Na d/lambda=.02 n, decrement/photon, contrast [4.800000000 +/- 1e-14] [0.004809951705 +/- 1.30e-13] [0.9771767150 +/- 1.57e-11]
+Na d/lambda=.05 n, decrement/photon, contrast [4.800000000 +/- 1e-14] [0.03006219816 +/- 4.56e-12] [0.8656292749 +/- 3.48e-11]
+line equivalent spacing d/lambda [0.03736023388 +/- 4.67e-12]
+pointer equivalent spacing d/lambda [0.02295845370 +/- 4.11e-12]
+matched lifetime pair equivalent spacing d/lambda [0.001318158637 +/- 2.52e-13]
+Na d/lambda=.02 n, decrement/photon, contrast [8.100000000 +/- 1e-13] [0.005568016523 +/- 4.04e-13] [0.9559009942 +/- 6.16e-12]
+Na d/lambda=.05 n, decrement/photon, contrast [8.100000000 +/- 1e-13] [0.03480010327 +/- 1.28e-12] [0.7543635718 +/- 1.72e-11]
+line equivalent spacing d/lambda [0.03472399512 +/- 3.40e-12]
+pointer equivalent spacing d/lambda [0.02133844335 +/- 3.04e-12]
+matched lifetime pair equivalent spacing d/lambda [0.001225145812 +/- 1.29e-13]

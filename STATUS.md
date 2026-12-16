@@ -1,3 +1,9 @@
+# Unification status · LAW-0210
+
+[Report](campaign/agent-a/studies/LAW-0210/README.md) · [Action](campaign/agent-a/studies/LAW-0210/action.md) · [Stability](campaign/agent-a/studies/LAW-0210/stability.md) · [Ten sectors](campaign/agent-a/studies/LAW-0210/joint.md) · [Audit](campaign/agent-a/studies/LAW-0210/audit.md) · [Next](campaign/agent-a/studies/LAW-0210/next.md) · [Evidence](docs/evidence-law-0210.md)
+
+The direct fully induced point-source model loses its lower bound with relativistic kinetic energy, even for both infinite tails. A projected source passes the spinless binding gate within 0.02% but changes the physical inverse response. Only 3 of 186 five-group assignments and 0 of 195 six-group assignments are subcritical. Paired gravity and the converted causal scale differ by 18.69%. Calibrated two-way records still fail at ordinary resources. All ten sectors allow a fundamental metric. No experimental discovery. Manuscript on hold.
+
 # Unification status · LAW-0209
 
 [Report](campaign/agent-a/studies/LAW-0209/README.md) · [Ten sectors](campaign/agent-a/studies/LAW-0209/joint.md) · [Audit](campaign/agent-a/studies/LAW-0209/audit.md) · [Evidence](docs/evidence-law-0209.md) · [Next](campaign/agent-a/studies/LAW-0209/next.md)
