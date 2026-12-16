@@ -1,0 +1,22 @@
+C(1/4,1/4): GL = 1.173901556931  mpmath = 1.173901559137  (A: >= 1.17387740663, quadratic antiderivative 1.1739015591)
+J floor = 0.979545 (A: 431/440 = 0.979545)
+  nodes  6: bound Gamma/gap >= 1.03745%
+  nodes 10: bound Gamma/gap >= 1.04954%
+  nodes 14: bound Gamma/gap >= 1.04849%
+  nodes  0: bound Gamma/gap >= 1.04861%
+two-mode model width/gap at d(10 nodes): 1.1638%  (A scan table mu=.5: 1.164%)
+  start 0: value 5.511184e+01 feasible True
+  start 1: value 5.511184e+01 feasible True
+  start 2: value 5.511185e+01 feasible True
+  start 3: value 5.511183e+01 feasible True
+  start 4: value 5.511184e+01 feasible True
+  start 5: value 5.511184e+01 feasible True
+  start 6: value 5.511184e+01 feasible True
+  start 7: value 5.511187e+01 feasible True
+grid minimum of the positive double integral (trust-constr, 34 points):
+  nodes  6: min Gamma/gap = 1.0774%
+  nodes 10: min Gamma/gap = 1.0900%
+  nodes 14: min Gamma/gap = 1.0889%
+  nodes  0: min Gamma/gap = 1.0890%
+  minimiser support: [(np.float64(0.25), np.float64(0.9982)), (np.float64(2.2201), np.float64(0.0643))]  W=1.06250 D=4.02188
+rival t=.01: width/gap upper ~ 0.002079% (A: < .003101%)
