@@ -1,0 +1,3 @@
+# Exploratory extension after the marked line formula
+
+For a bounded convex spacetime detector let Ω be its total integrated one-step output on independently scattered normalized null lines. Treat the detector as perfectly sensitive with linewise weight equal to overlap in affine parameter. Forecast an exact conditional jump survival function (1+t)⁻³ for each contributing line, variance twice the mean, and hence an exponential no-hit law. Check the massless-sheet normalization on a unit four-diamond and unit spacetime box. Compare a Poisson cloud of pointlike path marks at the same mean. Test missed-line thinning as a rival.
