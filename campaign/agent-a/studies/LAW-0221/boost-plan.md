@@ -1,0 +1,3 @@
+# After Agent B review #476
+
+Test the boost dilution conjecture on the primitive chart. Prove that the conditional mean of an arbitrary Poincaré-covariant site mark given the whole raw lattice depends only on its height. Use the shear torus and explicit integer Lorentz elements. Forecast complete exclusion for deterministic invariant thinnings of that lattice and a budget for arbitrary invariant markings when at most one site per tested triple is high. Challenge unrestricted stochastic extensions and two-high triples. Compare the weak-field coefficient with the reviewed n-gon calculation, with a remainder through the whole rest series. Correct the inherited n=64 rounding.

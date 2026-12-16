@@ -1,0 +1,3 @@
+# Middle overlap extension
+
+Condition on a selected unit pair v,u with marked endpoint residues and primitive transverse product one at a low middle. Other selected pairs v′,u′ have the same sum modulo p. Use the norm-two timelike vector X=v+u to bound counts via orthogonal integer coordinates and conditional rotation area. Aim for a uniform conditional mean number of eligible direction pairs before the longitudinal multiplicities O((H/p)^2). Use independent low thinning p^(−1/16) as the working exponent for a stronger finite-noise comparison. Preserve the p^(−1/4) expected-mass test. Permit constant height multipliers.

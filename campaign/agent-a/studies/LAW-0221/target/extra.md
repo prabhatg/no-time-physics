@@ -1,0 +1,3 @@
+# Independent recurrence, exploratory
+
+After the main target calculation, test the coefficients at squared masses 0 and 1 by iterating the radial characteristic equation from its boundary value. Use both signs of the radial metric and all three field strengths. Compare all retained power coefficients at Z=0 for the magnetic center and Z=1 for electric against the hyperbolic or trigonometric generator. Require agreement by overlaps and a certified error below 10⁻¹² for the summed center. This is a second iteration of the same PDE. Distinguish it from the causal path sum and preserve full-aperture tail comparisons.

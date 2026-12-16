@@ -1,0 +1,3 @@
+# Additional tests after deriving the characteristic and heat formulas
+
+Use a=1, 0<σ≤10⁻⁸ and lab duration ≤4 for the original transverse aperture. Bound the scalar interior readout error by comparing the uniform null split to its collapsed chord and summing a compact retarded residual series. Require discrimination with the same ±.01 reading error. Test whether the heat response at every positive scale distinguishes the two connections, comparing a quadratic polynomial to y coth y. Use any sign to bound the subtracted vacuum energy difference and global dilation trace at unit strength under the parent scalar determinant hypothesis. Treat all extensions as exploratory.
