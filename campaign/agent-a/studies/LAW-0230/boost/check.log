@@ -1,0 +1,41 @@
+v delta parallel+ parallel- transverse two-way ratio
+-0.6 0 1 1 1 1
+-0.6 0.0001 1.000012501 1.00020003 1.000078134 1.000028129
+-0.6 0.001 1.00012507 1.002003005 1.000782167 1.00028165
+-0.6 0.01 1.001257079 1.020304698 1.007905261 1.002853073
+0 0 1 1 1 1
+0 0.0001 1.000050004 1.000050004 1.000050004 1
+0 0.001 1.000500375 1.000500375 1.000500375 1
+0 0.01 1.005037815 1.005037815 1.005037815 1
+0.6 0 1 1 1 1
+0.6 0.0001 1.00020003 1.000012501 1.000078134 1.000028129
+0.6 0.001 1.002003005 1.00012507 1.000782167 1.00028165
+0.6 0.01 1.020304698 1.001257079 1.007905261 1.002853073
+n, eps, direct ratio factor, compatible ratio factor, compatible G endpoints 6 0.008546420112 1.033317098 1.06775328 1.467314314 1.659594403
+d, compatible outer bounds, nonzero 0 0 0.2082048985 False
+d, compatible outer bounds, nonzero 0.0001 0 0.2082710903 False
+d, compatible outer bounds, nonzero 0.001 0 0.2088669145 False
+d, compatible outer bounds, nonzero 0.01 0 0.2148348484 False
+n, eps, direct ratio factor, compatible ratio factor, compatible G endpoints 9 0.0002702615339 1.001036876 1.002074827 1.559460512 1.565541396
+d, compatible outer bounds, nonzero 0 0 0.007339947759 False
+d, compatible outer bounds, nonzero 0.0001 0 0.007438610718 False
+d, compatible outer bounds, nonzero 0.001 0 0.008326582746 False
+d, compatible outer bounds, nonzero 0.01 0.002735815777 0.01720683716 True
+n, eps, direct ratio factor, compatible ratio factor, compatible G endpoints 12 8.546420112e-06 1.000032772 1.000065546 1.562403854 1.562596148
+d, compatible outer bounds, nonzero 0 0 0.0002330148808 False
+d, compatible outer bounds, nonzero 0.0001 0 0.0003329722688 False
+d, compatible outer bounds, nonzero 0.001 0.0007673517824 0.001232588934 True
+d, compatible outer bounds, nonzero 0.01 0.00977116986 0.01022877279 True
+n, eps, direct ratio factor, compatible ratio factor, compatible G endpoints 15 2.702615339e-07 1.000001036 1.000002073 1.56249696 1.56250304
+d, compatible outer bounds, nonzero 0 0 7.369488381e-06 False
+d, compatible outer bounds, nonzero 0.0001 9.263179998e-05 0.0001073681405 True
+d, compatible outer bounds, nonzero 0.001 0.0009926439253 0.001007356015 True
+d, compatible outer bounds, nonzero 0.01 0.009992764634 0.01000723531 True
+inversion unsat
+no boost sat
+witness x=1/100 g=1 r=1
+unequal squared length restores time ratio sat
+witness x=1/100 y=175/176 g=25/16 r=176/175
+kinematics do not set coupling sat
+witness p=1 q=2 x=0 y=0 g=25/16 r=1
+extra Ward premise unsat

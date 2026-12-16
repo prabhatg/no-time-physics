@@ -1,0 +1,43 @@
+compensated record kernel unsat
+mixed step update unsat
+truncation factors unsat
+spatial Jensen gap unsat
+mixed contact calibration rival sat
+s, T, mean operator norm bound, equal-prior error lower bound
+1e-08 100 1.00005e-08 0.4999974999
+1e-08 1000000 5.001e-05 0.4874975
+1e-08 1e+12 50000000 0
+kick at 20 13.29085751
+kick at 1000000000000 log10 upper -30709255.89
+1e-16 100 1e-16 0.5
+1e-16 1000000 1.00005e-16 0.5
+1e-16 1e+12 5.0000001e-09 0.49999875
+kick at 20 13.29103908
+kick at 1000000000000 log10 upper -3069.501143
+1e-28 100 1e-28 0.5
+1e-28 1000000 1e-28 0.5
+1e-28 1e+12 1.00005e-28 0.5
+kick at 20 13.29103908
+kick at 1000000000000 13.28756934
+D-drive L2 ratio at k=0 22.79287503
+s K light response, loss 1e-08 0 0.9999992951 7.048691462e-07
+s K light response, loss 1e-08 0.001 0.9999992952 7.04838638e-07
+s K light response, loss 1e-08 0.01 0.9999992982 7.018273664e-07
+s K light response, loss 1e-08 0.1 0.9999995258 4.742142075e-07
+s K light response, loss 1e-16 0 1 7.048694513e-15
+s K light response, loss 1e-16 0.001 1 7.048389431e-15
+s K light response, loss 1e-16 0.01 1 7.018276697e-15
+s K light response, loss 1e-16 0.1 1 4.742143782e-15
+s K light response, loss 1e-28 0 1 7.048694513e-27
+s K light response, loss 1e-28 0.001 1 7.048389431e-27
+s K light response, loss 1e-28 0.01 1 7.018276697e-27
+s K light response, loss 1e-28 0.1 1 4.742143782e-27
+C0, E cap, ripple, signal budget 0.6492127684 2.44129e-07 1.113834741 9.036500572e-05
+K, upper mixed, phase, sufficient n (95% coverage and pass at benchmark), pass with 1e-4 bias?
+0 2.719193616e-07 3.009122386e-05 3635812853 False
+0.001 9.2113213e-07 0.0001019346065 3688784227 False
+cube width lower 6283.185307
+0.01 6.51931962e-05 0.007214429489 46575291005 False
+cube width lower 628.3185307
+0.1 0.006492399603 0.7184639177 open False
+cube width lower 62.83185307
