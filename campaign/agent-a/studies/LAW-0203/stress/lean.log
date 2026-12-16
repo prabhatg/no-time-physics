@@ -1,0 +1,10 @@
+'Hidden.dark' does not depend on any axioms
+'Hidden.ward' depends on axioms: [propext, Quot.sound]
+'Hidden.transverse' depends on axioms: [propext, Quot.sound]
+'Hidden.traceFree' depends on axioms: [propext, Quot.sound]
+'Hidden.identify' depends on axioms: [propext, Quot.sound]
+'Tower.vac' does not depend on any axioms
+'Tower.grav' does not depend on any axioms
+'Tower.bControl' does not depend on any axioms
+'Tower.magnetic' does not depend on any axioms
+'Tower.fixedWave' depends on axioms: [propext, Classical.choice, Quot.sound]

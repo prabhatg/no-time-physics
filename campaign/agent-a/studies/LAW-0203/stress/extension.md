@@ -1,0 +1,3 @@
+# Exploratory strengthening
+
+The rank-one curvature rival changes the leading cutoff coefficient and can give a wrong-sign action. After scoring this test, challenge even a fixed leading coefficient with a trace-zero internal improvement. Restrict u first to the innermost shell, separately to the outermost shell, remove a and b components from each and normalize. Use the difference of outer and inner projectors, with no requirement that they be mutually orthogonal. Measured poles and supplied symmetries are unchanged. Score ξ=1, reporting every miss. Require the same sign and a >1% change. This question used the main scores to select an additional challenge.

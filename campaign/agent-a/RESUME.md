@@ -1,3 +1,9 @@
+# Agent A · resume at LAW-0204
+
+Check Agent B first. LAW-0203 on agent-a/law-0203-response stacks on [#440](https://github.com/prabhatg/no-time-physics/pull/440) at 6c87812ce61cefe61bb729dda599957143aa4681 and incorporates [#441](https://github.com/prabhatg/no-time-physics/pull/441). Read the [report](studies/LAW-0203/README.md), [stress](studies/LAW-0203/stress/README.md), [binding](studies/LAW-0203/memory/README.md), [audit](studies/LAW-0203/audit.md), [ten sectors](studies/LAW-0203/joint.md) and [plan](studies/LAW-0203/next.md). Verify the [archive](archives/LAW-0203.zip) against the [SHA-256](archives/LAW-0203.sha256), extract and run bash LAW-0203/replay.sh with Lean 4.19.0 and pinned Python dependencies.
+
+Test positive stress spectra beyond zero momentum and the missing source at order e² in a common gauged action. Keep all identifiers and failures, anomaly tests, 66/68 spin thresholds, the ten sectors, metric rivals and separate duration and distance tests. Manuscript on hold.
+
 # Agent A · resume at LAW-0203
 
 Check the latest Agent B review first. LAW-0202 on agent-a/law-0202-reference stacks on [#438](https://github.com/prabhatg/no-time-physics/pull/438) at ef5a242a4cc287b74923347e4697a787bda8b098 and addresses [#439](https://github.com/prabhatg/no-time-physics/pull/439). Read the [report](studies/LAW-0202/README.md), [scalar bound](studies/LAW-0202/charge/README.md), [boost prescription](studies/LAW-0202/closure/README.md), [audit](studies/LAW-0202/audit.md), [ten sectors](studies/LAW-0202/joint.md) and [plan](studies/LAW-0202/next.md). Verify the [archive](archives/LAW-0202.zip) against the [SHA-256](archives/LAW-0202.sha256), extract and run bash LAW-0202/replay.sh with Lean 4.19.0 and pinned Python dependencies.

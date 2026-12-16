@@ -1,3 +1,9 @@
+# Unification status · LAW-0203
+
+[Report](campaign/agent-a/studies/LAW-0203/README.md) · [Stress at finite momentum](campaign/agent-a/studies/LAW-0203/curvature.log) · [Binding](campaign/agent-a/studies/LAW-0203/memory/README.md) · [Ten sectors](campaign/agent-a/studies/LAW-0203/joint.md) · [Audit](campaign/agent-a/studies/LAW-0203/audit.md) · [Evidence](docs/evidence-law-0203.md) · [Next](campaign/agent-a/studies/LAW-0203/next.md)
+
+A positive soft gravitational response and flat cancellation coexist in a designed free spectrum. Its finite-wave prediction fails after two allowed curvature adjustments. The photon-dressed pair with both charged lines recomputed passes the deep test but misses shallow binding at P=2 and 3. New disjoint records pass duration 83/256, distance 48/256 and every gate 4/256. A fundamental metric remains possible in every sector. The manuscript stays on hold.
+
 # Unification status · LAW-0202
 
 [Report](campaign/agent-a/studies/LAW-0202/README.md) · [Charge](campaign/agent-a/studies/LAW-0202/charge/README.md) · [Boost](campaign/agent-a/studies/LAW-0202/closure/README.md) · [Ten sectors](campaign/agent-a/studies/LAW-0202/joint.md) · [Audit](campaign/agent-a/studies/LAW-0202/audit.md) · [Evidence](docs/evidence-law-0202.md) · [Next](campaign/agent-a/studies/LAW-0202/next.md)
