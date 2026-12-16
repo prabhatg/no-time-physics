@@ -1,0 +1,3 @@
+# Finite-table extension
+
+Assume table integrals calibrated exactly, and use 64 bins per octave over the long-depth measurements. No smoothness assumed on an orientation or depth probe, but marginalize the angular opening at fixed A using the invariant law. Bound the effect of ±e chord errors for all internal comparisons, including near bin edges by guarded operation. Target 1% error for unit-amplitude binned queries, relative to open mass on the same support. Use a common precision e=2^(−2n−24) in chart units². Estimate gain, discard cost and uncertainty before inferring any optical effect. Countercheck one large nonsaturated raw pair.

@@ -1,0 +1,19 @@
+matched eigenmode, two gauges, seagull removal fails 0
+matched eigenmode, two gauges, seagull removal fails 1
+b Q W0 W1, minimal n=0 floor/cap, minimal n=1 floor/cap 40 24 [0.02069833588184 +/- 2.28e-15] [0.004463661059957 +/- 1.52e-17] [0.01538461538462 +/- 4.62e-15] 0.01562500000000 [0.006896551724138 +/- 6.90e-17] [0.006944444444444 +/- 4.45e-16]
+finite, extra mode contamination, total incl read [5.170891604041e-6 +/- 2.05e-20] [8.695652173913e-5 +/- 4.36e-19] [0.0001021274133432 +/- 2.86e-17]
+resolved cap, compressed cap, minimal floor after errors [0.004565788473300 +/- 1.87e-16] [0.0057817173927 +/- 6.91e-14] [0.006794424310795 +/- 2.41e-16]
+b Q W0 W1, minimal n=0 floor/cap, minimal n=1 floor/cap 40 32 [0.01728113494507 +/- 7.88e-16] [0.005069049142816 +/- 4.68e-17] [0.01369863013699 +/- 3.70e-15] [0.01388888888889 +/- 1.12e-15] [0.006535947712418 +/- 3.01e-16] [0.006578947368421 +/- 5.27e-17]
+finite, extra mode contamination, total incl read [3.478929018575e-6 +/- 2.53e-19] [6.451612903226e-5 +/- 1.94e-18] [7.799505805083e-5 +/- 2.82e-18]
+resolved cap, compressed cap, minimal floor after errors [0.005147044200867 +/- 2.14e-16] [0.0058310042180 +/- 1.93e-14] [0.006457952654367 +/- 4.68e-16]
+b Q W0 W1, minimal n=0 floor/cap, minimal n=1 floor/cap 240 24 [0.008394343936285 +/- 2.16e-16] [-0.001739879390209 +/- 7.50e-17] [0.003773584905660 +/- 3.78e-16] [0.003787878787879 +/- 2.13e-16] [0.001342281879195 +/- 3.70e-16] [0.001344086021505 +/- 3.77e-16]
+finite, extra mode contamination, total incl read [5.170891604041e-6 +/- 2.05e-20] [8.695652173913e-5 +/- 4.36e-19] [0.0001021274133432 +/- 2.86e-17]
+resolved cap, compressed cap, minimal floor after errors [-0.001637751976866 +/- 2.47e-16] [-0.0004218230575 +/- 3.51e-14] [0.001240154465851 +/- 4.60e-16]
+b Q W0 W1, minimal n=0 floor/cap, minimal n=1 floor/cap 240 32 [0.007459021137370 +/- 2.59e-17] [-0.001114760107335 +/- 3.01e-16] [0.003663003663004 +/- 3.38e-16] [0.003676470588235 +/- 2.95e-16] [0.001328021248340 +/- 2.66e-17] [0.001329787234043 +/- 4.47e-16]
+finite, extra mode contamination, total incl read [3.478929018575e-6 +/- 2.53e-19] [6.451612903226e-5 +/- 1.94e-18] [7.799505805083e-5 +/- 2.82e-18]
+resolved cap, compressed cap, minimal floor after errors [-0.001036765049284 +/- 4.68e-16] [-0.0003528050321 +/- 6.10e-14] [0.001250026190289 +/- 1.41e-16]
+x, analytic continuation denominator t=1 b=40 [1.928749847964e-22 +/- 8.23e-36] [-0.1855696083775 +/- 3.84e-14]
+x, analytic continuation denominator t=1 b=40 1.000000000000 [1.005273947826 +/- 2.40e-13]
+resolvent cannot exceed bare projection unsat
+first-order cone pass lacks positivity unsat
+weak-field remainder unsat

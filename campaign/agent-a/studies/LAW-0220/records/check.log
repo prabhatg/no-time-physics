@@ -1,0 +1,30 @@
+L masked, anchor miss, bounding counts, total 1000000 False [5601289.245 +/- 1.63e-4] [5553.514936 +/- 1.37e-7] [5606842.760 +/- 2.27e-4]
+L masked, anchor miss, bounding counts, total 1000000 True [5.539507765e+18 +/- 2.52e+8] [14152.24075 +/- 4.04e-6] [5.539507765e+18 +/- 2.52e+8]
+L masked, anchor miss, bounding counts, total 1000000000 False [6.402410882 +/- 1.32e-10] [0.006206642117 +/- 1.23e-13] [6.408617524 +/- 1.44e-11]
+L masked, anchor miss, bounding counts, total 1000000000 True [5539509.183 +/- 9.73e-5] [0.003093947726 +/- 4.86e-13] [5539509.186 +/- 3.36e-6]
+L masked, anchor miss, bounding counts, total 1000000000000 False [7.247265387e-6 +/- 4.75e-16] [6.859769298e-9 +/- 3.83e-19] [7.254125157e-6 +/- 2.27e-16]
+L masked, anchor miss, bounding counts, total 1000000000000 True [8.299877781e-6 +/- 2.08e-16] [4.131944599e-9 +/- 2.92e-19] [8.304009726e-6 +/- 1.94e-16]
+L masked, anchor miss, bounding counts, total 1000000000000000 False [8.092119937e-12 +/- 1.87e-22] [7.512896480e-15 +/- 3.58e-25] [8.099632833e-12 +/- 2.94e-22]
+L masked, anchor miss, bounding counts, total 1000000000000000 True [4.103095053e-12 +/- 3.51e-23] [5.169953569e-15 +/- 3.58e-25] [4.108265007e-12 +/- 4.66e-22]
+L masked, anchor miss, bounding counts, total 1000000000000000000 False [8.936974486e-18 +/- 1.54e-28] [8.166023661e-21 +/- 9.80e-32] [8.945140510e-18 +/- 1.86e-28]
+L masked, anchor miss, bounding counts, total 1000000000000000000 True [5.445809011e-18 +/- 3.56e-29] [6.207962539e-21 +/- 4.36e-31] [5.452016974e-18 +/- 4.97e-28]
+L masked, anchor miss, bounding counts, total 1000000000000000000000 False [9.781829035e-24 +/- 4.93e-34] [8.819150842e-27 +/- 1.63e-37] [9.790648186e-24 +/- 3.35e-34]
+L masked, anchor miss, bounding counts, total 1000000000000000000000 True [6.788528508e-24 +/- 4.61e-34] [7.245971510e-27 +/- 4.86e-37] [6.795774480e-24 +/- 3.01e-35]
+loss, clock, clock relative error 0 [0.7071 +/- 4.29e-5] [5.100954872e-5 +/- 4.90e-15]
+prior static upper speed [0.02290673174 +/- 7.39e-13]
+v arm rel speed_lower speed_upper abs_error direction 0 [0.636 +/- 5.12e-4] [0.0002325946208 +/- 4.63e-14] 0 [0.01773811750 +/- 3.73e-12] [0.01773811750 +/- 3.73e-12] unresolved
+v arm rel speed_lower speed_upper abs_error direction [0.8000000000 +/- 1e-15] [0.636 +/- 5.04e-4] [0.0002197157600 +/- 2.67e-15] [0.7999295736 +/- 3.02e-11] [0.8000703910 +/- 1.49e-12] [7.042643011e-5 +/- 3.37e-15] outward
+v arm rel speed_lower speed_upper abs_error direction [-0.2000000000 +/- 1e-15] [0.636 +/- 5.12e-4] [0.0002329853771 +/- 4.07e-14] [0.1992437146 +/- 9.44e-13] [0.2007531187 +/- 1.89e-11] [0.0007562853991 +/- 4.29e-14] inward
+v arm rel speed_lower speed_upper abs_error direction [-0.8000000000 +/- 1e-15] [0.636 +/- 5.09e-4] [0.0002273625836 +/- 2.94e-14] [0.7999295736 +/- 3.02e-11] [0.8000703910 +/- 1.49e-12] [7.042643011e-5 +/- 3.37e-15] inward
+loss, clock, clock relative error [0.001000000000 +/- 3e-17] [0.707 +/- 3.20e-4] [0.0003012024626 +/- 1.20e-14]
+prior static upper speed [0.05584699852 +/- 1.33e-12]
+v arm rel speed_lower speed_upper abs_error direction 0 [0.64 +/- 4.52e-3] [0.001380769939 +/- 1.96e-13] 0 [0.04307472642 +/- 3.11e-12] [0.04307472642 +/- 3.11e-12] unresolved
+v arm rel speed_lower speed_upper abs_error direction [0.8000000000 +/- 1e-15] [0.64 +/- 4.47e-3] [0.001303629954 +/- 1.54e-13] [0.7995878020 +/- 1.44e-11] [0.8004109797 +/- 1.87e-11] [0.0004121980144 +/- 3.47e-14] outward
+v arm rel speed_lower speed_upper abs_error direction [-0.2000000000 +/- 1e-15] [0.64 +/- 4.52e-3] [0.001383104234 +/- 4.62e-15] [0.1954895362 +/- 4.10e-11] [0.2044000405 +/- 2.45e-11] [0.004510463841 +/- 3.09e-14] inward
+v arm rel speed_lower speed_upper abs_error direction [-0.8000000000 +/- 1e-15] [0.64 +/- 4.50e-3] [0.001349431867 +/- 7.88e-14] [0.7995878020 +/- 1.44e-11] [0.8004109797 +/- 1.87e-11] [0.0004121980144 +/- 3.47e-14] inward
+highest transformed height, minimum available probability [261.7472000 +/- 3e-12] [4.728604639e-12 +/- 4.97e-22]
+transformed clock and relative shift [0.81515 +/- 4.54e-6] [0.15280 +/- 3.01e-6]
+transformed arm, relative shift, speed [0.596 +/- 1.38e-4] [-0.063 +/- 4.60e-4] [0.14 +/- 3.37e-3]
+reversal under conformal change unsat
+opposite-side static control with timelike motion unsat
+transformed thinning mismatch unsat
