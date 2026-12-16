@@ -1,0 +1,3 @@
+# Exploratory extrapolation after the occupation energies
+
+For the original unrestricted sector test whether nonresonance, the visible commutator, the two canonical anticommutators and the first three visible moments can identify the threshold. Supply a free local-in-momentum rival with four orbitals per momentum and adjustable auxiliary poles. Forecast every mirror mass strictly between zero and one realized in the band while matching these inputs with d diagonal −k and avoiding any line at k. Test full Fock differences, operator energy cap 4 in hopping units at first-axis k, and a visible readout precise enough to reject the ambiguity. Keep the rival separate from the actual interacting model.

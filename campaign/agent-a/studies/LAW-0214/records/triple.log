@@ -1,0 +1,13 @@
+conditional triple probs, per offered, threshold [0.02663252586 +/- 2.63e-12] [0.04459076357 +/- 1.63e-12] [0.02130602069 +/- 4.11e-12] [0.03567261085 +/- 4.71e-12] 302
+tails [4.76798349862e-7 +/- 7.45e-20] [2.13985337011e-5 +/- 1.66e-17]
+independent blank 2040 000..111 3014 1272 1247 501 1248 522 504 221 decision iid-compatible
+affine blank 2125 000..111 2696 1385 1444 397 1424 361 381 356 decision affine
+quadratic blank 2100 000..111 2906 1246 1211 508 1256 547 579 216 decision iid-compatible
+max common delivery under hidden veto [0.928167049156 +/- 3.07e-14]
+independent, affine, delivered, survival fractions [0.34501377 +/- 3.45e-9] [0.32705553 +/- 1.16e-9] [0.28189368 +/- 2.23e-9] [0.81705052 +/- 1.17e-9] [0.86191381 +/- 2.53e-9]
+independent, affine, delivered, survival fractions [0.14690223 +/- 4.59e-9] [0.16486047 +/- 2.30e-9] [0.12661707 +/- 4.93e-9] [0.86191381 +/- 2.53e-9] [0.76802561 +/- 1.70e-9]
+independent, affine, delivered, survival fractions [0.062549001 +/- 2.80e-10] [0.044590764 +/- 4.32e-10] [0.038433395 +/- 3.08e-11] [0.61445258 +/- 2.91e-9] [0.86191381 +/- 2.53e-9]
+independent, affine, delivered, survival fractions [0.026632526 +/- 1.43e-10] [0.044590764 +/- 4.32e-10] [0.022954942 +/- 1.02e-10] [0.86191381 +/- 2.53e-9] [0.51479141 +/- 3.40e-9]
+max common delivery retaining conditional p and p^2 [0.79863276300 +/- 4.32e-13]
+triple gap per attempt and minimum pair-control error to hide at 80% [0.000121932283656 +/- 3.61e-16] [0.000152415354570 +/- 4.51e-16]
+KL, lower for N=10569 error, necessary trials, sufficient trials by triple alone [9.8683498317e-7 +/- 5.29e-19] [0.46389276572 +/- 2.91e-12] [1641611.8476 +/- 1.14e-6] [41942382.197 +/- 4.15e-4]
