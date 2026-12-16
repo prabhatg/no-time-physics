@@ -67,7 +67,7 @@ theorem kinetic (p q k l : ℝ) (hp : 0<p) (hq : 0<q) :
   field_simp
   ring
 
-theorem extra (s b : ℝ) (hs : 0≤s) 
+theorem extra (s b : ℝ) (hs : 0≤s)
     (e : (1+s)*(1+b)=2) (cap : s≤1/2) : 1/3≤b := by nlinarith
 
 theorem telescope (n : ℕ) (x : ℕ → ℝ) (d : ℝ)
