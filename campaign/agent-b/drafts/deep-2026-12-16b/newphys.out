@@ -1,0 +1,27 @@
+P2/P6 heat-kernel coefficients
+ scalar magnetic prefactor bs/sinh(bs): 7*b**4*s**4/360 - b**2*s**2/6 + 1
+ exponent b coth(bs)/4: -b**4*s**3/180 + b**2*s/12 + 1/(4*s)
+ spinor prefactor bs coth(bs) (both spins): -b**4*s**4/45 + b**2*s**2/3 + 1
+  Nielsen-Hughes S=0: -(-1)^(2S)[(2S)^2-1/3] = 1/3
+  Nielsen-Hughes S=1/2: -(-1)^(2S)[(2S)^2-1/3] = 2/3
+  Nielsen-Hughes S=1: -(-1)^(2S)[(2S)^2-1/3] = -11/3
+  de Sitter R=12H^2, a1=(1/6-xi)R, xi=0: m_eff^2 - m^2 = -a1 = -2*H**2
+  de Sitter R=12H^2, a1=(1/6-xi)R, xi=1/6: m_eff^2 - m^2 = -a1 = 0
+
+P4 everpresent Lambda (Planck units, H0 = 67.4 km/s/Mpc, Omega_L = 0.685)
+ H0*tP = 1.1776e-61  Hubble 4-volume in Planck units N = 5.2e+243
+ 1/sqrt(N) = 1.387e-122   observed Lambda lP^2 = 3*OmegaL*H^2 = 2.85e-122  ratio = 2.055
+ ln(L_H/lP) = 140.294  octaves log2 = 202.402
+
+P5 octaves of tested inverse-square gravity
+  torsion balance to lunar ranging: 42.748 octaves
+  torsion balance to outer planets: 57.416 octaves
+  torsion balance to galaxy (30 kpc): 83.881 octaves
+  Planck length to Hubble length: 202.4 octaves
+
+P1 loop weight of the lightest charged species and N_eff
+ (T_nu/T_gamma)^3 = 2/(2+3.5w); N_eff(w=1) = 3 ; dN_eff/dw at 1 = -2.54545
+ with sigma(N_eff) = 0.17: sigma(w_e) = 0.0668
+  w=0.9: N_eff = 3.2749
+  w=1.1: N_eff = 2.7631
+  w=0.44679: N_eff = 5.3505
