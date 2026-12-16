@@ -1,0 +1,3 @@
+# Can repeated trials break the copy?
+
+Exploratory extension after seeing the per-shot bounds. At 10⁴ attempts per rail, .005 is much too loose to imply repeated-channel agreement. Raise the age and spatial budget. Use a=10¹⁸, L/a=10⁶, N=8, j=10⁻⁶, w/a=.002, d/a=.05, fractional spread 10⁻⁹, same χ=π/3 and same energies. Test a hybrid sum over 20,000 calls on the same input subspace. Require experiment-level total variation below .01, with all outputs decoded. Report aperture, launch window and cost. Add a varied infrared anchor and a numerical check of positive spectral dressing by a finite Hermitian matrix with a noncommuting crossing coordinate. Distinguish the chiral generator, its positive extension and a fully local field theory.
