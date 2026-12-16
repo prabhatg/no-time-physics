@@ -1,0 +1,3 @@
+# Exploratory closure after the constant-w comparison
+
+At the same three load points construct a flexible Einstein barotrope for the hidden component separately from the visible radiation at g=1. Evaluate density, enthalpy, the pressure ratio and the adiabatic derivative from the matched expansion, comparing two centered step sizes. Check that background positivity alone does not rule this rival out at these samples. Also sample the two kinetic boundaries at E/p=803.222 and 42.17764 respectively, reporting any negative values or superluminality. The full derivative test is independent of the curvature-direction shear null.
