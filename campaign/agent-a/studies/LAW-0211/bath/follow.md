@@ -1,0 +1,3 @@
+# After observing 20/21 at the original bit budget
+
+The held-out joint count of successful old histories was higher than forecast. Test whether independence between the finite trains makes **simultaneous** success on all 21 less than 90% at ×1. This probability question differs from the original empirical success fraction. In each single-far-site case condition on everything except the gap .6 far local train. Given mutual agreement, its log estimate must lie in a positive interval of endpoint ratio at most 1.01². Enumerate the maximum hypergeometric mass of any such window. Multiply across these keys only for independent shells. Also challenge fixed-shell thermality with an equal-mean two-support rival for the occupation count.

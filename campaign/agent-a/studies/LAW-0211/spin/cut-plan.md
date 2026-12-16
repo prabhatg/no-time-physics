@@ -1,0 +1,3 @@
+# Before evaluating the Planck cutoff
+
+Attack physical extrapolation. Use the same sharp projection of relative momenta p,q≤M_P in the CM. Forecast that although the uncut transverse channel fails, with this finite cutoff the binding ratio |B/B₀−1| still lies below 1%. Attempt a second Schur bound on all spin states combining h=1/(p²+κ²)²+3/(p²+κ²), κ=α/2, the nonrelativistic expansion below p=.1 with rigorous inequalities, a hard split H=10¹¹ and then angular improvement above 10⁷ for q>1000. Keep failed attempts. For the uncut model test explicit instability with the shell starting at 100 in tower units and ending exp(12) times higher.

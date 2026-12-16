@@ -1,0 +1,3 @@
+'Exchange.common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exchange.ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exchange.indist' depends on axioms: [propext, Classical.choice, Quot.sound]

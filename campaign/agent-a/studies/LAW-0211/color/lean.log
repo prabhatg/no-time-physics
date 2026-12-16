@@ -1,0 +1,6 @@
+'Flux.triality' depends on axioms: [propext, Quot.sound]
+'Flux.shells' depends on axioms: [propext, Quot.sound]
+'Flux.reservoir' depends on axioms: [propext, Quot.sound]
+'Flux.mixed' depends on axioms: [propext, Quot.sound]
+'Flux.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Flux.iterate' depends on axioms: [propext]

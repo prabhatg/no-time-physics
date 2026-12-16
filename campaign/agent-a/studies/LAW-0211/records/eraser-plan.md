@@ -1,0 +1,3 @@
+# Contrast recovery after the split-setting failure
+
+After seeing 19/32 joint successes under half visibility in each large panel, replace a traced two-state label by a port measured in its conjugate basis. Design equivalent sign flips at probability 1/4. Keep missing markers uncorrected, only alter the parity sign when a flip is observed. No postselection. Test b64 conditional on old counts as in risk.py, marker efficiencies 0,7/8,63/64,1. Keep the nominal one-setting estimator. Require ≥90% probability of ≥29/32 joint successes. Predict complete recovery at 1 and passing at 63/64, possible failure at 7/8. Also try a different environment with the same coarse statistics and inaccessible phase. Include the marking memory entropy.
