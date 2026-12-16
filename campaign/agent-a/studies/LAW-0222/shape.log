@@ -1,0 +1,21 @@
+mixture derivative unsat
+curvature contrast unsat
+same count units unsat
+different absolute intensity sat
+inverse of mean fails under random calibration unsat
+shift, magnetic and opposite charge unsat
+link -2*a**2*d**2/5 + b*d**2/5 + 1
+fraction -4*a**2*d**2/525 + 2*b*d**2/525 + 1/10
+local polynomial -(u - 1)*(2*u - 3)*(2*u - 1)/3 volume and angular checks passed
+flat 0.25000000000 W link comparable corrected passes 1.0000000000 1.0000000000 [0.10000000000 +/- 1e-16] [1.0000000000 +/- 3e-16] True True
+flat 0.50000000000 W link comparable corrected passes 1.0000000000 1.0000000000 [0.10000000000 +/- 1e-16] [1.0000000000 +/- 3e-16] True True
+flat 0.75000000000 W link comparable corrected passes 1.0000000000 1.0000000000 [0.10000000000 +/- 1e-16] [1.0000000000 +/- 3e-16] True True
+deSitter 0.25000000000 W link comparable corrected passes [0.64000000000 +/- 3e-16] [1.0000000000 +/- 1e-15] [0.10000000000 +/- 3e-16] [1.0000000000 +/- 1e-15] True True
+deSitter 0.50000000000 W link comparable corrected passes [0.44444444444 +/- 4.45e-12] [1.0000000000 +/- 1e-15] [0.10000000000 +/- 3e-16] [1.0000000000 +/- 1e-15] True True
+deSitter 0.75000000000 W link comparable corrected passes [0.32653061224 +/- 4.90e-12] [1.0000000000 +/- 1e-15] [0.10000000000 +/- 3e-16] [1.0000000000 +/- 1e-15] True True
+linear 0.25000000000 W link comparable corrected passes [1.6255580357 +/- 1.43e-11] [0.98041235011 +/- 1.94e-12] [0.099631950045 +/- 2.23e-13] [0.99935648797 +/- 3.10e-12] False True
+linear 0.50000000000 W link comparable corrected passes [2.5589285714 +/- 2.86e-11] [0.93769624603 +/- 3.62e-12] [0.098863432364 +/- 3.67e-13] [0.99364839431 +/- 1.70e-12] False True
+linear 0.75000000000 W link comparable corrected passes [3.8952008929 +/- 4.29e-11] [0.88669266966 +/- 2.35e-12] [0.098004201593 +/- 4.61e-13] [0.97959981007 +/- 4.52e-12] False False
+perturbed 0.25000000000 W link comparable corrected passes [0.66098148451 +/- 2.72e-12] [1.0147505642 +/- 4.25e-11] [0.10027713704 +/- 1.63e-12] [0.99998625335 +/- 9.78e-13] False True
+perturbed 0.50000000000 W link comparable corrected passes [0.49829757651 +/- 2.96e-12] [1.0624704888 +/- 2.25e-11] [0.10115123788 +/- 4.84e-12] [0.99825478417 +/- 1.85e-12] False True
+perturbed 0.75000000000 W link comparable corrected passes [0.41266021055 +/- 6.25e-13] [1.1397235758 +/- 3.68e-11] [0.10253384502 +/- 3.24e-12] [0.98810972304 +/- 4.47e-12] False False

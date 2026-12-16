@@ -1,0 +1,20 @@
+paired interior generator through cubic -k**2*x**3*z/24 + k**2*x**2/2 - x**3*z**3/10368 + 7*x**3*z/360 + x**2*z**2/288 - x**2/6 - x*z/12 + 1
+Cartan fundamental and adjoint [1, -1, 0] [2, 1, -2, -1, -1, 1, 0, 0]
+sigma minimum, maximum, aperture volume, K, direct power [0.0192000000000 +/- 3e-18] [0.0400000000000 +/- 3e-18] [8.57864233940e-5 +/- 2.53e-17] [1.01041136920 +/- 4.01e-12] [0.00914063040765 +/- 3.79e-15]
+k, slope target, heat error, order vs exact, second power 0 [0.333333333333 +/- 3.34e-13] [4.20729967483e-5 +/- 1.19e-17] [0.000109024107859 +/- 4.23e-16] [20290230.9191 +/- 7.26e-6]
+k, slope target, heat error, order vs exact, second power 1 [-0.666666666667 +/- 3.34e-13] [6.49806053342e-5 +/- 1.66e-18] [0.000131931716445 +/- 3.13e-16] [20405304.6200 +/- 4.43e-5]
+k, slope target, heat error, order vs exact, second power 2 [-3.66666666667 +/- 3.34e-12] [0.000162952644967 +/- 6.34e-17] [0.000229903756078 +/- 4.78e-17] [22131409.3473 +/- 3.20e-5]
+95 percent joint gate sufficient shots [4.78038441902e+14 +/- 3.70e+2]
+ceil sufficient power of ten 1000000000000000
+origin,fresh,joint sufficient shots 1 2 [2.41434296184e+14 +/- 4.79e+2]
+origin,fresh,joint sufficient shots 2 1 [7.62704704564e+13 +/- 40.3]
+y, noncommuting Dirac, Cartan, excess [0.0400000000000 +/- 3e-18] [1.00013122267 +/- 1.21e-12] [1.00013332978 +/- 2.09e-12] [2.10710911453e-6 +/- 6.37e-19]
+y, noncommuting Dirac, Cartan, excess 1.00000000000 [1.05735178699 +/- 1.94e-12] [1.08197670687 +/- 6.74e-13] [0.0246249198774 +/- 8.26e-15]
+y, noncommuting Dirac, Cartan, excess 4.00000000000 [1.39123921021 +/- 3.22e-12] [2.07462944146 +/- 4.91e-12] [0.683390231248 +/- 3.08e-13]
+y, noncommuting Dirac, Cartan, excess 40.0000000000 [3.30249560820 +/- 1.04e-12] [20.0000000000 +/- 2e-15] [16.6975043918 +/- 1.04e-12]
+gauge longitudinal residual unsat
+statistics swap unsat
+noncanonical vector moment unsat
+lowest vector energy unsat
+adjoint two thirds unsat
+ghost normalization unsat
