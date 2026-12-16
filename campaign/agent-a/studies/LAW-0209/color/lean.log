@@ -1,0 +1,4 @@
+'Mirror.bound' depends on axioms: [propext]
+'Mirror.cancel' depends on axioms: [propext, Quot.sound]
+'Mirror.paths' depends on axioms: [propext, Quot.sound]
+'Mirror.center' depends on axioms: [propext, Quot.sound]

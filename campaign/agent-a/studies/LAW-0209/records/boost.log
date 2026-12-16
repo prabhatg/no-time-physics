@@ -1,0 +1,12 @@
+boost: right-moving packet energy factor and duration factor 0.5 2.0
+v tcross uStart tCrossPrime 0 96000000 -4000000 120000000
+v tcross uStart tCrossPrime 0 595589603506 595489603506 744487004382
+v tcross uStart tCrossPrime 70710678 96000000 -71882251 69088312
+v tcross uStart tCrossPrime 70710678 595589603506 174344156063 428627918800
+tag mixed naive length/true ticks 199 55347645
+tag mixed naive length/true ticks 150 58372126
+both 1312 186 208
+noClock 1312 0 208
+noPhase 1312 186 0
+none 1312 0 0
+identical arrivals for 3/4 launch interval and additional delay; phase offset hides half arm

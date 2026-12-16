@@ -1,0 +1,5 @@
+# LAW-0209 · photon adversary
+
+Fix Thomson α=1/137.036, Q in units of electron mass squared, five inverse readings q=α²/4,1/4,1,4,16. Background B has η=.01, common electron Dirac cut from 4 to 10^10, six equal positive heavy inverse weights sharing the remaining norm at t=10^12,10^14,…,10^22. These define synthetic targets. This is a spectral challenge, with no assertion that the gravity budget or charged spectrum fits.
+
+Predict that subtracting .01 Q∏(Q−q)/∏(Q+t) from the normalized inverse leaves positive weights with η=0 but creates attractive UV contact and collapse in the unregulated static model. Predict the same five readings and η=0 with zero contact and stability by averaging this perturbation with the last t replaced by 10^22/y² for y uniform in (0,1]. Target 1% whole ground-energy bounds for B and the infinite case. Seek a direct transverse quantization, specify which source has Thomson charge, test a sixth reading at Q=10^22 and state the full-curve exception. Run Lean and Z3 before Arb. Distinguish analytical continuum steps, certified finite inequalities and conditional physical extrapolations.

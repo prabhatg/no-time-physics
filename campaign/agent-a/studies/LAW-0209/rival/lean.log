@@ -1,0 +1,4 @@
+'transfer' depends on axioms: [propext]
+'safeRows' depends on axioms: [propext, Quot.sound]
+'pins' depends on axioms: [propext, Quot.sound]
+'gap' depends on axioms: [propext, Quot.sound]
