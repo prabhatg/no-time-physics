@@ -1,0 +1,46 @@
+# Console outputs of Agent B's LAW-0211 checks (copied from the runs; scripts need A's LAW-0210 model.py via rows_b.py)
+
+## poles_b.py
+zero u = .751024957985   sqrt(u)/M_P = 1.597791  R = .0005682993463  R/u = .0007566983497
+zero u = 2.62298322586   sqrt(u)/M_P = 2.986005  R = 4.654022955e-7  R/u = 1.77432433e-7
+zero u = 13.5157785903   sqrt(u)/M_P = 6.778184  R = .01126952423    R/u = .0008338050346
+(f' > 0 at all three zeros)
+
+## dual_b.py
+w=2, g=16.052: rho >= 1.362966623, causal momentum >= 0.129893465 M_P
+w=4, g=16.052: rho >= 1.432134027, causal momentum >= 0.131510949 M_P
+w=8, g=16.052: rho >= 1.451598123, causal momentum >= 0.13195553 M_P
+w=16, g=16.052: rho >= 1.419190818, causal momentum >= 0.131212798 M_P
+A: rho > 1.45159812 at w=8, causal > .13195553 M_P
+sharp example rho = 1.57239508311 (A 1.57239508311), causal 0.134619017
+
+## dualopt_b.py / dualopt2_b.py
+w=8, g=15: rho >= 1.153951734
+w=8, g=17: rho >= 0.8907003727
+w=8, g=18: rho >= -0.4422642811 (vacuous)
+w=8, g=20: rho >= -5.039420848 (vacuous)
+w=8, g=15.9: rho >= 1.471575215, causal >= 0.132407203 M_P
+w=8, g=16.2: rho >= 1.412870333
+w=6, g=16.052: rho >= 1.449414939
+w=10, g=16.052: rho >= 1.447318328
+
+## dualopt3_b.py (see dualopt3.out)
+w=8: best g=15.827717, rho >= 1.473910586, causal >= 0.132459704 M_P, ratio to .118 = 1.12254
+
+## dualopt4_b.py
+w=6, g=15.827717: rho >= 1.476336321
+w=7, g=15.827717: rho >= 1.476309012
+w=9, g=15.827717: rho >= 1.469889323
+w=10, g=15.827717: rho >= 1.464708323
+w=12, g=15.827717: rho >= 1.451978763
+w=6: best g=15.758314, rho >= 1.477958375, causal >= 0.132550554 M_P  (ratio to .118 = 1.12331)
+
+## spinlep_b.py
+Int 1/D = 4.93480220054 pi^2/2 = 4.93480220054
+Int c/D = 2.0
+Int A0*delta/D = 1.46740110027  pi^2/4-1 = 1.46740110027
+density: f=0.7026423673, ratio=0.702607572
+transverse: f=1.702642367, ratio=1.70255805
+full spatial: f=2.0, ratio=1.99990096
+m=53.93618: Dirac 1.97201 pb (82.17x cap), scalar 0.315582 pb (11.27x cap)
+m=88.34784: Dirac 1.44013 pb (60.01x cap), scalar 0.0707917 pb (2.528x cap)
