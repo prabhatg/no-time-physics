@@ -1,0 +1,21 @@
+chamber volume V vs Catalan/12 0.07633046618143 0.07633046618143
+C0 = 3/(2 pi G) = 1/(8 pi V) 0.521269392989 0.521269392989
+Z 4.75  intensity lam Z 2.0743696693 (A 2.07436967)
+C = B Z^(3/2) 4403.7305262 (A 4403.73)
+one-step weight 1/(2 pi c1) 0.2663777493 (A .26637775)
+K 0.308646351112 (A .30864635111)
+ n=  1 hi-band Z 1.0  D(.3)/(K kap .3) 1.0  EN 0.206005  D0 0.019715  cap 1667.631  peak 0.455087
+ n=  4 hi-band Z 1.0  D(.3)/(K kap .3) 1.0  EN 0.10944  D0 0.19715  cap 6591.676  peak 9.10174
+ n= 16 hi-band Z 1.0  D(.3)/(K kap .3) 1.0  EN 0.0323144  D0 2.6813  cap 55359.02  peak 126755.0
+ n= 64 hi-band Z 1.0  D(.3)/(K kap .3) 1.0  EN 0.00845147  D0 41.008  cap 715567.1  peak 1.36417e+20
+ n=256 hi-band Z 1.0  D(.3)/(K kap .3) 1.0  EN 0.00213753  D0 648.55  cap 1.079862e+7  peak 3.38569e+78
+ Q=400      EN 4.5981e-8  launches .95/EN 20660919.0
+ Q=10000    EN 2.9428e-12  launches .95/EN 322826873463.0
+ Q=1000000  EN 2.9428e-18  launches .95/EN 3.22826873463e+17
+ 392/9 check: int int (4xy)^2/2 = 43.55555556  vs 392/9 = 43.55555556
+max W/sqrt(Z) over 4000 random profiles 0.999209 (<=1 claimed, equality for filled [0,T])
+allocation: equal p_j=C/n gives sum 1/(64p) = n^2/(64C) (Cauchy-Schwarz, tight)
+MC E Z^2 * 2880 = 1.0002   E Z^4 * 3225600 = 1.001  (both 1 claimed)
+MC side-length check sum t_i = T: 1.0
+exact Dirichlet: E[x1x2x3]=1/60, E[(x1x2x3)^2]=1/2520 -> 1/(16*60*3)=1/2880, 1/(256*2520*5)=1/3225600
+rc=0

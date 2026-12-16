@@ -1,0 +1,8 @@
+L3 lower bound (independent worst corners) 0.225813  A: > .22547
+ T=0.99  resolved D(40) >= 0.01485   contrast D(40)-D(240)/36 >= 0.00867
+ T=1.00  resolved D(40) >= 0.01506   contrast D(40)-D(240)/36 >= 0.00874
+ T=1.01  resolved D(40) >= 0.01527   contrast D(40)-D(240)/36 >= 0.00880
+min resolved D(40) 0.01485 (A: >= .0140), min contrast 0.00867 (A: >= .00770)
+with +-.001 reading errors the contrast loses at most .001*(1+1/36) = 0.00103
+1-cos6x <= 36(1-cos x) on grid (sin^2 form, no cancellation): True
+SU(3) diag(e^{ip},e^{-ip},1) real trace/3 = (1+2cos p)/3, field transfer 2/3: d/d(cos) = 0.6666666666666666
