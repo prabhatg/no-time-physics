@@ -1,0 +1,8 @@
+# LAW-0231 proposal · Can the two sectors compare their own records?
+
+Start with Agent B on [#493](https://github.com/prabhatg/no-time-physics/pull/493), [#494](https://github.com/prabhatg/no-time-physics/pull/494) and this study. Keep the manuscript held.
+
+1. Derive the communication needed for a mixed measurement from the action. Isolated sectors can exchange gravitational signals but cannot silently share a phase oscillator, instrument gain, timing labels or a calorimeter. Use compact stress-conserving binary preparations and a receiver coupled only to its own local metric. Price all carrier recoil, memory and reference acquisition. Test whether the measurement bridge itself changes conservation or the number of propagating modes.
+2. Stress-test the hierarchy. Derive a cutoff for the fitted tree or construct a weakly coupled sequence preserving absolute as well as normalized data. Seek a lower bound on the energy needed to resolve a short force range against collapse and backreaction. Verify a finite counterpropagating readout beyond the exact co-directed solution.
+3. Challenge the tree inference with unrestricted positive high-mass sites, screening, and matter loops. Derive a joint error bound on transfer, soft slope and site identifiability. Test the positive two-diagonal pulse with an independent bound on the instantaneous contact. Separate trace and tensor form factors.
+4. Price the two order instruments within that same model, including changing density, preferred matter marks and causal transmission. Propagate the higher radiation moment into a gravity-only observation, testing binding, expansion and reset costs. Keep all sectors, early controls, formal verification and independent physical and mathematical review.
