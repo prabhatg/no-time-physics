@@ -1,0 +1,3 @@
+# Finite-window exploration after the analytic upper bound
+
+Use s-wave electron packets over log momenta [−8,8], [−8,16] and [−8,24] in tower units, common η=.01, masses at the centers of published boxes, with nested resolutions Δ=.25,.125 and several values of the integration order. Report the largest tree and induced Rayleigh ratios and residual of the best matched packet. Try Δ=.0625 if affordable. Predict no finite instability on those matrices. The homogeneous line control should approach the continuum limit from below as the sampled interval widens. Quadrature comparisons are numerical, with no spectral exclusion outside the calculation.
