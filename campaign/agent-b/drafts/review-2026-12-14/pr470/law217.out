@@ -1,0 +1,8 @@
+t-integral: -1/(2*(u**2 - 2*u + v**2 - 1))   equals 1/(2(1+2u-u^2-v^2)): True
+V = 0.07633046618143   (Coxeter simplex [3,4,4] volume, literature .0763304662)
+C sat [1,2] = 0.756805933525  weight 1/(2 pi C) = 0.210298223153
+C raw = C sat * zeta2/zeta3 = 1.03563804573
+C nearest (0,2] = 0.880366085937
+lambda = 0.436709404069  L(3,chi4) check: -1.29e-26
+D_m brute force = divisor formula for m=1..40: True   P3 = 20/27  P5 = 144/125
+one oriented null sheet in diamond: pi**2*T**6/576   vs pi^2 T^6/576: True
