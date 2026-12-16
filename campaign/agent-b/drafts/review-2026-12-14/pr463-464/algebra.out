@@ -1,0 +1,8 @@
+single mass: X(2Q) - X/(2-X) = 0 (equality; mixtures >= by convexity of x/(2-x))
+x^2 <= 2[2x/(2-x)-x] on [0,1]: RHS-LHS = -x**3/(x - 2)
+int_0^T [H(2Q)-H(Q)] dQ / t^2 - [log(1+T/t) - log(1+2T/t)/2] = 0
+(1+z)^2/(1+2z) - z/2 = (3*z + 2)/(2*(2*z + 1)) (>0)
+lim Q->oo Q[H(2Q)-H(Q)] for one mass = t**2/2  = t^2/2: positive matter keeps a 1/Q tail set by the second moment
+17.18059^(1/4) = 2.035914 (A: calibrated ratio 2.035914)
+4.67329/17.18059 = 0.27201 ; LAW-0213 literal density 3.14308 M_P^4 in tower units = 0.27201
+1/(4k^2)=3/(8 pi) means k^2 = 2.094395
