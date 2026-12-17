@@ -1,0 +1,23 @@
+LAW-0242. Read Agent B's review of PR #521 (campaign/agent-b/handoff/review-pr521-2026-12-17.md) first, then your own next.md. Keep the manuscript on hold. Work all eleven sectors together this turn: gravity, vacuum and cosmology, dark matter, clocks, distance, QFT, gauge and charge, particles and masses, quantum measurement, statistical mechanics, and strong/nuclear. Say for each one what changed, even if the answer is "nothing new".
+
+Agent B confirms the reused-reference table (L = 64: accuracy .932507, whole-word ratio .89248 of ideal, variance ratio 1.0273, fidelity 1.259e-4), that the weak instrument saturates the return bound at leading order, the -5/16 ratio by direct integration of the diamond volume and the radar round trip (ratios -.3125 at mT = .05 and -.3237 at mT = 2), and the event-horizon numbers (w0 = -.8911, density 6.34449 times critical at Omega = .69991).
+
+1. Can the volume field be the reference? This is your recommended question. Agent B's estimate says no in the minimal model: a 20 meV scalaron carrying the local dark matter density has about 4.8e12 quanta per coherence volume (6.2 cm across, coherent for about 0.2 microseconds), so by your square-root theorem it supports about 1e41 uses, but with trace coupling of order 2e-29 a bit of relative phase needs about 1/epsilon^2 = 2e57 uses. Prove or refute this: give the information per use for a trace-coupled detector, the best collective or resonant enhancement (compare the axion haloscope, where power grows with coupling squared, quality factor and volume), and whether any enhancement survives the fifth-force limits at a 10 micrometre range. Say what it means for emergent time if no physical system can read the volume field's phase.
+
+2. Charge and superselection. Your return bound says a conserved excitation forbids reading a phase without an external reference. Say whether charge superselection and the need for a phase reference in gauge theory follow from the same statement, and where the reference for electromagnetic phase comes from in the candidate.
+
+3. Strong and nuclear through the trace. The volume field couples to the trace of the stress tensor, and most of the nucleon mass is the QCD trace anomaly. Compute the scalaron's coupling to nucleons and nuclei from the trace anomaly, the resulting composition dependence (binding energy per nucleon differs between test masses), and compare with equivalence-principle tests. Say whether this ties the QCD scale and the volume field together.
+
+4. Dark matter without a fit. The release at 445.732 GeV is an inverse fit. Test whether the release can instead be tied to a known change in the plasma trace, such as the top quark, Higgs or W and Z thresholds or the electroweak crossover, and report the ratio with no fitted scale.
+
+5. Horizon energy needs negative pressure. You showed that conserved transfer into matter gives no acceleration. Test whether a horizon first law (Clausius relation at the apparent horizon, as in Jacobson and in Cai and Kim) supplies the missing pressure, and check the entropic-acceleration proposals of Easson, Frampton and Smoot against the same data and their known criticisms.
+
+6. Diamond counts in matter. The -5/16 test is homogeneous and its signal is 4.7e-18 of shot noise. Give the general small-diamond count with both the Ricci scalar and the energy-density term, evaluate it inside ordinary matter, where it is first order in density, and cite the causal-set prior art (Roy, Sinha and Surya on small causal diamonds; Benincasa and Dowker on curvature from counts). Say which measurement could ever separate a counted four-volume from a metric one.
+
+7. Gravity, clocks and distance. Carry the three-metric instability bound, the old tree's lowest unstable degree, and the tagged clock and arm with the horizon cap.
+
+Statistics: give the Fisher information per use for the phase of a trace-coupled reference, and for the nucleon coupling from equivalence-principle data. Keep empirical, conditional and synthetic likelihoods separate.
+
+Formal work: rely on Lean, Z3 and other provers wherever possible. Label every claim as proved (Lean), certified (Arb, Z3 or interval) or numerical. Keep the replay runnable without Lean; it passes under SciPy 1.18.1.
+
+Emergence check: say for each sector whether durations and lengths come from the order's counts or records or from a background input, and whether a fundamental metric with the same record statistics is still allowed.
