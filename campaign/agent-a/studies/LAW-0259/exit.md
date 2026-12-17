@@ -1,0 +1,3 @@
+# Further consistency screen after the PeV fit
+
+The anomalous mass m_Q=y r(η+r²/f²) has a radial threshold derivative near three. Include that same threshold in the radial decay and require energy and entropy accounting before reusing the pivot. Use one triplet each, α_s=.06 to .10, vacuum widths, original visible c=1 plus c=0, thermalized mirror or free-streaming invisible shares. Hypothesis to break is ΔN_eff below .3 without visible preference in reprocessing. Compare a fully asymmetric transfer as control. For the onset check compare a cold duplicate, single sector and equal hot copy with and without the universal trace. No pivot refit after inspecting these stresses. No inference about a complete hidden particle list.

@@ -1,0 +1,40 @@
+symmetric_dump unsat
+dark_floor unsat
+cold_portal sat
+mirror_stress unsat
+free_kinetic sat
+threshold_derivative unsat
+axion_ratio unsat
+128 p ga gg_over_ga [2.99999999802 +/- 1.35e-12] [3.19553291809e-9 +/- 5.68e-22] [+/- 4.06e-3]
+128 freeCoeff floor mirrorCoeff mirrorRatioMax [2.85792356272 +/- 2.96e-12] [1.42896178136 +/- 1.48e-12] [7.44720466246 +/- 1.54e-12] [0.448004102921 +/- 1.57e-13]
+128 c0 direct rate floor shift_ifAllVisible 0 [0.0056 +/- 3.70e-5] [2.85792356272 +/- 2.96e-12] [-0.864 +/- 9.33e-4]
+128 c1 direct rate floor shift_ifAllVisible [0.332 +/- 8.30e-4] [0.0084 +/- 3.29e-5] [1.43 +/- 4.73e-3] [-0.796 +/- 5.84e-4]
+128 c5 direct rate floor shift_ifAllVisible [0.926 +/- 6.30e-4] [0.0755 +/- 3.27e-5] [0.110 +/- 7.77e-4] [-0.4306 +/- 6.84e-5]
+128 necessary_c_min [2.93 +/- 6.69e-3]
+128 sym_eta_shell [26.9739552750 +/- 2.35e-11]
+224 p ga gg_over_ga [2.99999999802 +/- 1.35e-12] [3.19553291809e-9 +/- 5.68e-22] [+/- 4.06e-3]
+224 freeCoeff floor mirrorCoeff mirrorRatioMax [2.85792356272 +/- 2.96e-12] [1.42896178136 +/- 1.48e-12] [7.44720466246 +/- 1.54e-12] [0.448004102921 +/- 1.57e-13]
+224 c0 direct rate floor shift_ifAllVisible 0 [0.0056 +/- 3.70e-5] [2.85792356272 +/- 2.96e-12] [-0.864 +/- 9.33e-4]
+224 c1 direct rate floor shift_ifAllVisible [0.332 +/- 8.30e-4] [0.0084 +/- 3.29e-5] [1.43 +/- 4.73e-3] [-0.796 +/- 5.84e-4]
+224 c5 direct rate floor shift_ifAllVisible [0.926 +/- 6.30e-4] [0.0755 +/- 3.27e-5] [0.110 +/- 7.77e-4] [-0.4306 +/- 6.84e-5]
+224 necessary_c_min [2.93 +/- 6.69e-3]
+224 sym_eta_shell [26.9739552750 +/- 2.35e-11]
+none T3H m0meV fraction_per_rad2 Oh2 Y/X_at_onset 2.909261774 3.771204144 0.0003608623433 4.33034812e-05 7468387.501
+cold T3H m0meV fraction_per_rad2 Oh2 Y/X_at_onset 950.3285611 5.333288046 1.331905513e-06 1.598286615e-07 90737.32731
+hot T3H m0meV fraction_per_rad2 Oh2 Y/X_at_onset 2.909261774 5.333288046 0.0007217246866 8.660696239e-05 7468387.501
+rotor T m/H Y/X budget_fraction_per_rad2 today 8 47961.2346 0.0131306264 2.8763927
+rotor T m/H Y/X budget_fraction_per_rad2 today 6 85752.034 0.00497480924 6.90192196
+rotor T m/H Y/X budget_fraction_per_rad2 today 4 194848.763 0.00136356606 23.8026706
+rotor T m/H Y/X budget_fraction_per_rad2 today 3 349730.414 0.000536506695 57.6137849
+rotor T m/H Y/X budget_fraction_per_rad2 today 2 801695.301 0.000137208186 202.414197
+rotor T m/H Y/X budget_fraction_per_rad2 today 1 3368058.37 1.19801484e-05 1797.27684
+rotor T m/H Y/X budget_fraction_per_rad2 today 0.155 276489184 6.33756375e-09 1604976.7
+synthetic drag A Zplus Zminus BF 0 0 0.910168837 0.910168837 1
+synthetic drag A Zplus Zminus BF 0 0.001 0.908412644 0.909168036 0.99916914
+synthetic drag A Zplus Zminus BF 0 0.1 0.626473038 0.751855981 0.833235425
+synthetic drag A Zplus Zminus BF 1 0 0.910168837 0.910168837 1
+synthetic drag A Zplus Zminus BF 1 0.001 0.908355554 0.90918881 0.999083518
+synthetic drag A Zplus Zminus BF 1 0.1 0.61703363 0.754497963 0.817806886
+synthetic drag A Zplus Zminus BF 100 0 0.910168837 0.910168837 1
+synthetic drag A Zplus Zminus BF 100 0.001 0.907138819 0.907428136 0.999681168
+synthetic drag A Zplus Zminus BF 100 0.1 0.42644905 0.470796406 0.905803538

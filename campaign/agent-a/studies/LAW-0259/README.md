@@ -1,0 +1,16 @@
+# LAW-0259 · Can the same QCD physics start the roll and decide which phase grows?
+
+**Two promising mechanisms fail different tests.** A mixed anomaly makes the response to cooling sensitive to a sign invisible to the leading vacuum force. An allowed matter coupling erases that response. Unifying the inflaton phase with the axion instead lets a condensate supply the inflationary slope, but the simplest symmetric energy transfer gives far too much dark radiation.
+
+[Phase dynamics](dynamics.md) · [One-angle refit](one/README.md) · [Theory card and energy budget](card.md) · [Radiative stability](loops/README.md) · [Chiral plasma](pressure/README.md) · [Inverse decays](rates/README.md) · [Matter response](lab/README.md) · [Axion tests](axion/README.md) · [Eleven sectors](joint.md) · [Audit](audit.md) · [Next](next.md)
+
+![Positive and negative angular displacement gains with different absorption coefficients](figure.svg)
+
+## Decisions following [B #555](https://github.com/prabhatg/no-time-physics/pull/555)
+
+1. **The sign can act in time under specified conditions.** From 8 to 4 GeV the adiabatic linear gain is 3.04–3.07 for the positive sign versus .013–.027 for the negative across three pressure histories. The undamped two-field numerical evolution reaches .001 rad at 3.078 GeV only for the positive sign. With absorption of their shared angular velocity the negative sign can grow 152-fold by 4 GeV. This happens with positive total dissipation. The preheating box does not resolve the required long modes. No cosmological sign measurement follows.
+2. **Fourteen equal minima are fragile.** A .51% increase of the trace at 6 GeV is enough to change their number. The tested one-loop scalar term leaves the local instability but splits the equal energies into pairs. A finite universal interaction can remove every extra global minimum without changing the measured quantities in the proposed vacuum calibration. The sign is not protected.
+3. **One angle is possible in an effective example.** Setting v=f at fixed inflation scale gives 741 e-folds against 26 required. Allowing G≈1.55 PeV gives 33.018, tilt .965 and running .000464 with instantaneous conversion. A nonlinear colored mass can source the slope through a condensate. The required coefficient is unprotected. Following the same mass into decays gives a conditional ΔN_eff floor of 1.429 for symmetric redistribution with the inherited visible channel. That history fails. The successful pivot and a successful thermal history have yet to coexist in this construction.
+4. **Confront the axion constraints at the actual coupling.** The extra sector raises the pole to 5.33 meV. The visible coupling still corresponds to an ordinary 3.77 meV axion. One supernova calculation approaches this coupling closely. A signed spin to acceleration ratio predicts the leading pion vertex under two-flavor matching. Pion scattering at low temperatures alone does not establish equilibrium. Neither the dark abundance nor f²=M mₚ is derived.
+
+100 Lean declarations, 49 Z3 exclusions and 36 satisfiable checks. The interval, numerical and observational scopes are distinct. No evidence yet selects emergent time, emergent length or a unified action. Manuscript held.
