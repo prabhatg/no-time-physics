@@ -1,0 +1,3 @@
+# Domain clarification before scoring
+
+Use f=β/β_R. On the regular dust trajectory with retained coherent term, the maximum ordinary dust fraction is 1−f β_R/β_D, at vanishing coherent part. Integrate uniform Ω only over the intersection with the frozen prior, normalized conditionally for each f, and also report the globally normalized truncated rectangle. Split quadrature at the kink. The reference U has zero f. Use the same sound-scale prior and same Gaussian block treatment. For the background reserve failure forecast, use one-sided residual >3 standard deviations as the criterion for rejecting the single high-redshift pair. No new data. Earlier values are known.
