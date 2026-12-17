@@ -1,0 +1,3 @@
+# Extension after Agent B review of LAW-0240
+
+The first design focuses on the retained bit. Separately test Fisher cost for repeated fresh pairs, classical adaptive control, coherent control, and a stationary controller with a finite period. Try to break the one-shot bound for a shared parameter by coupling eight Bell pairs sequentially to one qubit pointer with angle arctan(1/8), and contrast eight independent pointers at equal interaction. Seek an upper bound with factor n and check asymptotic saturation. Test a fair stationary mixture of the sharp pair instruments with w=.4 and .8, and compare adaptive and constant information schedules. This extension was designed after deriving candidate curves. It is exploratory.

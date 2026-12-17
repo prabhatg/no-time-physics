@@ -1,0 +1,9 @@
+# One fitted release temperature for the massive volume mode
+
+[Design](../review520.md) · [Solver](history.py) · [Sweep](rest.py) · [Output](rest.log) · [Parent equations, plasma coefficients and sources](../../LAW-0240/dark/README.md)
+
+Use the same nonlinear homogeneous expanding solution and tabulated [Saikawa–Shirai](https://arxiv.org/abs/1803.01038) plasma approximation. Take h=H_GR/m, r=h², τ=(ρ−3P)/ρ, Y=Φ−1 and V=dY/d(mt). Suppose the mode is held at its instantaneous trace equilibrium Y=τr and released at rest, V=0. This sets two initial quantities by a rule, with one adjustable release scale. There is no derivation of the prior holding force or the release. The previous early hot start is still excluded for the tested inputs.
+
+For m=.020 eV, h=.01 and .02 yield cold-to-baryon ratios 1.97614 and 16.2794. Solving within this first bracket gives h=.013846945, or **445.732 GeV**, matching the supplied [Planck baseline](https://arxiv.org/abs/1807.06209) .1200/.02237=5.36433 at final h=1/800. This is an inverse fit. Sampling the same solution at 1/400 gives 5.35265. The log compares 1/1200 and tighter integrator tolerances on the design grid. A 1% decrease or increase in onset h gives 5.20655 or 5.53022. Halving or doubling the plasma trace at fixed onset h gives 1.33115 or 21.91715. Keeping h but changing m to 13.4 or 6.3 meV gives 7.72271 or 14.36777. Tracking the moving equilibrium velocity and a zero displacement both change the result strongly.
+
+The calculation assumes the parent conversion to cold energy, late survival, entropy evolution, negligible subsequent production and an independently supplied baryon density. It uses thermal and metric expansion scales. It does not infer the hot history from records, establish formation at this temperature or predict an abundance without a fit. A physical model for release must also account for the energy of preparing the mode and for perturbations.

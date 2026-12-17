@@ -1,0 +1,3 @@
+# Extension after solving the finite programs
+
+The first 32-link search exhausted an arbitrary upper budget 20 and first-order stationarity was inaccurate. Increasing the search interval to 40 and polishing with the active-face stationarity equations suggests a structured solution. Independently certify the optimum budgets to ±10⁻⁶ by tangent bounds using rounded witnesses. Derive the analytical plateau rule for any link count and positive request rate. Include a matched two-link rival whose calibration can be verified by rational substitution. No statistical discovery claim is attached to the inferred structure.

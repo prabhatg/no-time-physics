@@ -1,0 +1,25 @@
+# Eleven sectors sharing a stress and record audit
+
+The [action](../LAW-0239/action.md) remains metric R+R²/(6m²), positive Φ and matter coupled to γ=Φ⁻¹g. Ordinary matter, M and m are supplied. The [lab Hamiltonian and source balance](apparatus.md) couple energy and records to this common geometry. No term fixes the detector phase, reset reservoir, gauge running or count efficiency. The competing detectors and cosmologies are separate conditional tests. “Metric input” includes dynamically solved geometry where the interval prescription is supplied. Every row admits a fundamental metric with the same full statistics.
+
+| Sector | Change and independent inputs | Duration | Length | Metric rival | Next falsifier |
+|---|---|---|---|---|---|
+| Gravity and relativity | Finite conserved stress transfer and finite diamond curvature response. Old stability restrictions retained. | Proper time input | Metric cones | Yes | Nonuniform tides and control stress |
+| Vacuum and cosmology | Entropy capacity verified with retention assumption. Dust and heat fail to accelerate. Future horizon fit depends on Ω. | H and stellar ages supplied | Metric horizon and survey ratios | Yes | Growth and early-universe consistency |
+| Dark matter | Single fitted release with supplied plasma trace and scalar mass | FLRW proper time input | Metric expansion | Yes | Derive onset and test perturbations |
+| Clocks and atomic standards | Thermal readiness and ring precision costs. Second clock holdout retained. | Tagged counts conditional on rate and reference, dynamics supplied | No tick length derived | Yes | Blind change of request distribution |
+| Distance and optics | Finite-width count inverse predicts supported radar change | Matter clock and calibrated gates | Counts predict shift given baseline, support and metric light law | Yes | Free vs supported mirror with measured force |
+| QFT and waves | Finite conserved source and scattering test. No continuum measurement vertex. | Hamiltonian and damping input | Lattice and metric input | Yes | Derive local vertex and momentum stress |
+| Gauge, charge and weak sector | Excitation U(1) constrains readout. No electromagnetic or weak spectrum derived. | Phase and gap input | No length test | Yes | Add a gauge-invariant local pointer |
+| Particles and masses | Common trace coupling survives. No new mass ratio. | Supplied gap and rest energies | Compton and material scales supplied | Yes | Independent mass ratio response |
+| Quantum measurement | Whole-word optimum, return bound and coherent-memory exception | Ordered signs alone, calibrated pulses for timing | No intrinsic length | Yes | Triplet and perpendicular drives |
+| Statistical mechanics and condensed matter | Finite weight, tape correlations and reservoir capacity | Jumps counted, kinetics and bath supplied | Register graph only, physical spacing supplied | Yes | Joint entropy and reset heat |
+| Strong and nuclear | Two phases and thresholds admit three poles. Anomaly couples to scalar, strong scale independent. | Beam energy and clock input | Supplied scattering lengths | Yes | Pole residue and a third phase |
+
+Mechanics enters through mirror support and cursor recoil. Fluids and plasmas use supplied equations of state, expansion time and metric volume. No hydrodynamic transport, stellar plasma or molecular spectrum is newly derived. Thermal trace uncertainty moves the cold abundance substantially. All such probes still permit a metric model.
+
+## Stability and shared calibration
+
+Retain [L10–L13](../LAW-0240/joint.md) and the [previous constraint ledger](../LAW-0240/ledger.csv). For the old three-metric tree at fixed switch h, healthy center with b≥b₀>0 implies h(3−b₀²)>1. Positive vector inertia at the same h forces 1/4<y<4/b₀². Approaching h=1/3 forces a singular b→0 to evade the limit. On the ideal radiation low plateau the scalar gradient quotient stays below −1/30 under the specified form perturbations of size |u|²/30. The lowest free unstable angular degree of the old tree is **still unresolved**. The replacement removes that link. Its [weak isolated cold star](../LAW-0239/star/repair.md) controls translation and nonnegative mode energy only under the earlier assumptions. No new stellar stability proof here.
+
+[Separate gate tests](cells/README.md) use C=R/H⁴, not a literal event count. Even after imposing the uniform one-crossing cap, at H₀ one can thin to C=10⁸ for a tagged second clock (223.61–226.40 cycles around 225) or C=10¹⁰ for the arm (.5120–.5168 around .514396 in reference light units). These are inherited conditional forward envelopes with ≥99% coverage, using a supplied frequency ratio and geometry. At H₀ those instruments span cosmological times. The local scalar test at mT=2 has .06980 mean events, 6.742% nonempty and signal/noise 1.64×10⁻³². Even exact agreement with count ratios cannot distinguish a fundamental metric using the same sampling. [Finite calibration and total stress](scale.md) leave independent quantum responses unconstrained.

@@ -1,0 +1,3 @@
+# Added after Agent B #520
+
+The original finite endpoint occupancy test measures reliability at a random demand. For a steady clock, instead evaluate the first passage of the signed crossing count, as in a driven homogeneous ring. Fix a 1% relative RMS intertick target and n=10000, 20000, 10^6 internal steps. Count medium entropy in k_B per completed net tick and separately price a fair independent output bit if it is reset. Use the individual forward/backward sequence to infer the affinity and challenge with an unknown rate, an unobserved counter and uncalibrated durations. No applicability to a general coherent clock is assumed.

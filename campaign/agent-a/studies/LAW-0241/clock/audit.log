@@ -1,0 +1,31 @@
+n coherent speedCeiling 1 0.4999999987 0.99990001
+n coherent speedCeiling 8 0.1499999921 0.9992003599
+n coherent speedCeiling 32 0.04411761886 0.996805274
+n coherent speedCeiling 128 0.01153835324 0.9872822034
+n Wcenter, budget bracket +/-1e-6, tangent slack 1 4.605069181 9.954841987e-09
+n pUniform pLast pCandidate 1 0.99 0.99 0.99
+n upperWitness z success missing revoked both 1 1e-05 0.9900882267 9.999900001e-06 0.009901773436 0.9802844993
+n upperWitness z success missing revoked both 1 0.0001 0.9900000098 9.9990001e-05 0.009900000197 0.9801980294
+n upperWitness z success missing revoked both 1 0.001 0.989118705 0.000999000999 0.009882293974 0.9793341684
+n Wcenter, budget bracket +/-1e-6, tangent slack 8 7.116612169 6.4279396e-09
+n pUniform pLast pCandidate 8 0.5887059027 0.99 0.99
+n upperWitness z success missing revoked both 8 1e-05 0.993193854 0.000359891432 0.006446254594 0.9867891685
+n upperWitness z success missing revoked both 8 0.0001 0.9900000064 0.003589171904 0.006410821726 0.9836304313
+n upperWitness z success missing revoked both 8 0.001 0.9589833991 0.03494508481 0.006071516049 0.9529500812
+n Wcenter, budget bracket +/-1e-6, tangent slack 32 20.01767547 4.284324242e-10
+n pUniform pLast pCandidate 32 0.462074627 0.9494282738 0.99
+n upperWitness z success missing revoked both 32 1e-05 0.99843512 0.0009429735904 0.0006219063898 0.9978136008
+n upperWitness z success missing revoked both 32 0.0001 0.9900000006 0.009383861365 0.0006161380189 0.9893842458
+n upperWitness z success missing revoked both 32 0.001 0.9100050404 0.08943326355 0.0005616960679 0.9094436908
+q1 q2 rates fast terminal 1/4 1/8 12 8/3 4/19
+q1 q2 rates fast terminal 1/8 1/4 8 4 4/17
+balanced phase unsat
+reverse escape excludes perfection unsat
+last-only bias saturation sat
+inactive monotone unsat
+plateau ramp unsat
+hidden-rate rival sat
+n=10000 finite affinity infeasible
+ring n p affinity expected_steps information 20000 0.75 21972.24577 40000 1.875e-05
+ring n p affinity expected_steps information 1000000 0.505 20000.66671 100000000 2.49975e-05
+first and second passage moments verified
