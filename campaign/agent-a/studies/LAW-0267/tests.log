@@ -1,0 +1,41 @@
+polynomial unsat
+linear unsat
+rising_fourth unsat
+nonlinear_monotone sat
+ witness gain=1 t=3/2
+fermion_mirror unsat
+mirror_without_slope_match sat
+ witness x=101 y=-101
+full_charged unsat
+allowed_resonance_unpaired unsat
+resonance_heavy sat
+ witness gain=100000 x=21/100
+heavy_pair_decay unsat
+light_pair_decay sat
+ witness gain=1100 h=9059
+cone_step unsat
+uncertainty unsat
+48_cycles unsat
+24_cycles unsat
+inverse_with_same_trace sat
+ witness a=3/2 b=1/4 c=5 d=-1/4 h=-5
+fourier_pair unsat
+flux_only unsat
+isotropic_alias sat
+ witness gain=3 h=1/3 t=3 x=6
+duration_alias sat
+ witness gain=2 h=1 t=12 x=24
+length_alias sat
+ witness t=1 u=12 v=4 x=1 y=3
+duration_with_calibration unsat
+ruler_with_calibration unsat
+passage_not_positive unsat
+tachyon_witness sat
+ witness x=1/2
+static_contact unsat
+drude_work unsat
+fluid_envelope unsat
+perturbative_match sat
+ witness t=1 x=0 y=1000
+no_contact unsat
+coherent_shortfall unsat

@@ -1,0 +1,3 @@
+# Bose amplification after the dilute calculation
+
+The free-shell occupation from the first comparison may also be the swept-band exponent of narrow parametric amplification. Test the rotating-wave closure with feedback from the reservoir on the mean energy, zero initial occupation and one crossing per mode. Keep the dust, zero trace and central expansion target. Compare number requirements as the gain rises. Check adiabaticity throughout the crossing, parent amplitude dependence, energy conservation and a possible failure mode. This is exploratory. The original vacuum test and its limitations remain unchanged.

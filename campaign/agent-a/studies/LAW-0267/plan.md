@@ -1,0 +1,13 @@
+# LAW-0267 · Can a kinetic coupling protect a static vacuum and release its energy?
+
+Local parent 284feccf0605f85b446493b11db33293c81f1e58, descended from #569. Agent B's #570 is the latest review, of LAW-0265. Check again before release. Keep the manuscript on hold. Follow the cold lighter point in LAW-0266, without treating it as a completed theory.
+
+## Mechanism and proposed falsifier
+
+Add N neutral shift scalars with action −I² Σ(∂χ)²/2 in the Einstein metric of signature −+++. Fix ln I=λ(z−1)/2 with z=|Φ|²/f². Compare N=1, λ=1 to λ=0, the tiny universal conformal coupling and a many-species interpretation of the same cold radial width. Use a covariant measure on a constant background. At free spectator one loop the static background causes no potential difference. Real excitations measure rate of change instead. Check whether the spectral strength needed for radiation contradicts the cold static bound. A competing realization uses matched boson and fermion masses.
+
+Test the first complete radial excursion in the zero-Hubble, zero-angular-momentum leading potential G⁴(1−z²)² at separatrix energy G⁴, scales from LAW-0266. Start and end in constant kinetic normalization with vacuum in and an out energy measurement. This is distinct from stopping at f with residual velocity. Use one-dimensional scattering of v=Iχ and three integrated trace identities to bound real particle energy. Seek bounds uniform over spectra, with finite momentum and backreaction limitations. Do not count a basis change as heat. Expect single natural channels to fail at .95 of G⁴. Check repeated passages and rate alternatives separately. Freeze comparisons after any initial test as exploratory. Track energy, occupations, kinetic normalization, the final uniform-density clock, visibility and a thermal angle test. Include a same-record rival, separate count tests for clocks and rulers and the full sector ledger. Use Lean for algebraic and inequality implications, Z3 for independent exclusions and witnesses, Arb for enclosures, and numerical propagation as a separate check.
+
+## Challenges
+
+A physical reviewer is asked to test expansion with no prompt component. A mathematical reviewer is testing the information in the moments. A matched particle reviewer is attacking the vacuum inference and a thermal reviewer is testing visibility. A proposed two-pulse ambiguity is known before the single-excursion scoring. The high-temperature and mass sweeps are exploratory. A protected isolated spectator leaving dark radiation is a failure of a visible history. The comparison must distinguish a conditional prediction from the cosmology used to obtain it.
