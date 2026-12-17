@@ -1,0 +1,19 @@
+pair counts a [12, 7, 8, 7, 6, 7, 6, 5, 6, 5, 4, 5, 0]
+pair counts b [12, 7, 8, 7, 6, 7, 6, 5, 6, 5, 4, 5, 0]
+antisym True
+antisym True
+all ordered triple statistics equal: True
+1111 runs a,b: 3 4
+first differing 4-point statistic: ((1, 2, 3), ('0', '0', '0', '0'), 3, 4)
+lower-bound coefficient c = 1/8388608000 == 1/8388608000: True
+integrated bound 6.0378287760416385e-34
+A=0.4: sigma=6.0100e+12, T_dom=0.779 MeV
+A=0.8: sigma=6.0100e+12, T_dom=1.101 MeV
+sheet energy fraction 3sig/(8mM^2) = 7.602230664771889e-14 ; rest 3sig/(4 pi m M^2) = 4.8397303552929263e-14
+pair-strength difference 0.0002903412001986547  product ratio 1.0017133569584988  gap mimic nm 33.78022831702455
+NANOGrav Omega h^2 at 3 nHz 7.526861379544249e-10
+decoupled thermal Goldstone, g*=106.75: dNeff = 0.0268
+decoupled thermal Goldstone, g*=61.75: dNeff = 0.0555
+decoupled thermal Goldstone, g*=10.75: dNeff = 0.5714
+dNeff=0.3 <-> Goldstone/total radiation at BBN: 0.0387236446009675
+L v0 = 1.8791875870173853e-40  angular potential scale G^4 (L v0)^2 = 1.787743906020113e-67 GeV^4
