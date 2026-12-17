@@ -1,0 +1,3 @@
+# After threshold results, fit m and hold out the torque
+
+The leading approximation suggests m≈3.83 meV at 159.5 GeV and ≈4.37 meV at 172.56 GeV. Use each no-fit kink estimate to fit one scalar mass, test the resulting nonlinear cold ratio at the same 54.68 GeV conversion point, then compare a held-out gravitational response model. Reuse first 59 lines and input of the LAW-0240/carry torque code, originally LAW-0239/lab. This model and its data have already been used in other hypotheses. Compare 1/3 coupling to Newton at the central and ±1 μm shifted gaps, re-fit the same three gains. Include top and EW with trace ×.5 and ×2 as sensitivity controls. Conditional diagnosis, no definitive likelihood ratio bound.

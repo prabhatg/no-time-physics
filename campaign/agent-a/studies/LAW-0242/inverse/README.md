@@ -1,0 +1,58 @@
+# Can a complete conversion spectrum certify a second arm?
+
+[Design](plan.md) · [Positive-frequency extension](extra.md) · [Threshold control](threshold.md) · [Phase audit](fisher.md) · [Calculation](check.py) · [Results](check.log) · [Lean](Inverse.lean)
+
+**No.** Two reciprocal networks can have exactly the same scalar-input reflection amplitude, every converted spectral probability and the same complex transmission and derivative at three tones. A new balanced-arm test nevertheless gives **.324 versus .200**. The effect is in the path after absorption. It cannot increase the total conversion budget of the original body.
+
+## Records and hypotheses
+
+I received the parent's damped resonance χ=1/(ω−Ω+iγ), with 2γ=Γ_s+Γ_b and P=Γ_s Γ_b |χ|². The parent asked whether one resonance, observed counts and energy can predict another packet or arm. Use one incident port, no returned wave from the receiver, a linear passive device, empty ancillary ports, identical impedance and asymptotic directions. The observer has full complex reflection from that port, all frequency-resolved number and energy records in the outgoing line, calibrated γ and Ω, transmission phasor and group delay at detunings z=0,±1, the leading high-frequency coefficient and integrated phase delay. There is no access to the inner cable, absolute time-domain waveform, an independently injected wave from the opposite side or spatially resolved stress. Full complex forward transmission on a frequency interval would be stronger information. The test is synthetic.
+
+Use z=(ω−Ω)/γ within the narrow-band model and Ω=20γ in the numerical example. At critical coupling a unitary reciprocal completion has diagonal entries r=z/(z+i) and off-diagonal entries t=−i/(z+i). The matched, reflectionless reciprocal network after the converted port has transfer A in both directions. The full scattering matrix has entries r, At, At, A²r. For real z it remains symmetric and unitary when |A|=1. The single-port calculation works equally for an arbitrary fixed core or additional untouched ports. Relative to a bare core there are new internal degrees of freedom.
+
+Take a cascade of three cells with positive widths,
+
+    B_s(z)=(z²−1−isz)/(z²−1+isz),   A(z)=∏ B_s(z).
+    First widths (.5,2,2),  second (.75,.75,3).
+
+With time convention exp(−iωt), the poles lie strictly below the real axis. For Im z>0 the variable z−1/z is upper-half-plane valued and B_s is its Cayley transform, so |B_s|<1. B_s tends to one at infinity. These are causal, passive all-pass filters. A real common propagation delay can be added to both networks. This is an instance of the established nonminimum-phase ambiguity, see [Bechhoefer](https://arxiv.org/abs/1107.0071). Each cell needs resonant storage. An ideal matched two-port realization has even and odd parity eigenchannels with reflection coefficients B_s and −B_s respectively. It can be modeled by damped oscillators with all damping into those channels. This network-level construction supplies no claim about the exact mass or cost of a microfabricated device.
+
+The incident single port sees the same impedance at all frequencies. The body and incident drive can thus stay identical, including every moment of the primary stress spectrum. Asymptotic number, energy, and momentum in the same output guide are identical for arbitrary spectral inputs in that port. Frequency-diagonal counting is insensitive to the phase transformation on each Fock component. Integrated recoil follows for identical incoming and outgoing momenta and complete ring-down. During transmission the stored stress and instantaneous forces can differ. Additional resonant units may themselves couple to the incident scalar or contribute to the total oscillator-strength budget. The construction treats them as remote readout hardware with negligible direct drive. It does not equate the full gravitating stress of two distinct apparatuses. Probing the back side gives reflection A²r and can reveal the difference. A return pass through the device multiplies phases again rather than complex-conjugating them.
+
+## Three tones leave a fourth unresolved
+
+The dimensionless phase derivative of one cell is 2s(1+z²)/[(z²−1)²+s²z²]. It is positive, with integral 2π over the whole detuning line by the Cayley form on each half-line. For both triples, Σs=9/2 and Σ1/s=3. Hence A(0)=1, A(±1)=−1, the phase slopes are 9 and 12, the full detuning integral is 6π and A=1−9i/z+O(1/z²). The first run of the check had an erroneous slope assertion of 6 at ±1. Direct differentiation fixes it to 12 in both cases. Equal slopes do not match arbitrary finite pulses centered on those tones.
+
+Split one converted wave into equal arms before the unknown filter, use an identical matched bypass as reference and recombine after a controlled path phase. For complete collection condition on one converted quantum. The two separate phase settings give P₁=(1+Re A)/2 and P₂=(1+Im A)/2. Reversing the quadrature convention exchanges the second setting's outcomes. Random uncontrolled relative phase washes out both contrasts.
+
+| Quantity at z=1/2 | First | Second |
+|---|---:|---:|
+| A | −.352−.936i | −.6−.8i |
+| P₁ | .324 | .200 |
+| P₂ | .032 | .100 |
+| Additional delay in units 1/γ | 8.4 | 8 |
+| P₁ for packet half-width .01 | .3240454 | .2001188 |
+
+For the linear detuning model the packet density in z is proportional to (1−u²)², u=(z−.5)/width on [−1,1], then weighted by P(z) for conversion. The mean extra time shift is the spectral average of d arg A/dω by the Fourier first-moment identity for a differentiable packet. It is a path delay and need not be a geometric distance. A common change of launch time changes neither probability. Broadening or changing the input weights requires re-integration. Quadrature at 32 and 64 points agrees to 10⁻⁹. A width .01 midpoint decision on 900 independent converted and delivered packets has a Hoeffding upper error of .001 under either hypothesis. This presumes independent, complete, unrevoked readout, stable interferometer phase and matched arms. For the monochromatic example conversion is .8, so per launched quantum .8 P₁ and .8(1−P₁) exit the two ports and .2 reflects. Loss, unresolved and revoked fractions are zero in this ideal model. With additional uniform efficiency η the resolved fractions scale by η, and .8(1−η) is unrecorded. At η=0 neither path can be distinguished. Frequency-dependent losses can fake a changed packet response.
+
+**Recovery test.** Two cells would already be fixed up to permutation by the two sums. For three cells put S=Σs, k=Σ1/s, d=∏s, y=z−1/z. Dividing the numerator by z³ gives the real and imaginary components y³−kdy and d−Sy², with conjugate denominator. Equality of complex transmission at a fixed nonzero y makes the two component pairs collinear. Their determinant is y³(1−Sk)(d₂−d₁). Since Sk≥9, the extra phase fixes d, hence all three symmetric coefficients and the multiset of widths. This uses a known three-cell topology and no unmeasured cable delay. The [Lean reductions](Inverse.log) prove the corresponding algebra, flux preservation and a decision margin. Each model can sustain absolute probability errors of .05 without making the line predictions overlap.
+
+## If only integrated visible counts and energies are available
+
+This is a distinct, weaker calibration. Mix two outgoing paths with a balanced reciprocal interferometer. One carries B₂² A, the other unity. The visible and hidden amplitudes relative to core transmission are (1±B₂² A)/2. Their squared magnitudes sum to one. This preserves all input-side records and the full conversion spectrum. The complex visible responses and derivatives still agree at 0 and ±1. At z=.5 the two visible fractions become **62001/156250=.3968064** and **1681/3125=.53792**. In the original one-B₂ design a flat ideal detuning drive gives the same integrated visible transfer for both models by the same contour argument below with a first-order denominator. The held-out fractions are .99856 and .968. A white drive over the entire rotating frame has no finite physical incident energy.
+
+For a physical positive-frequency control set z=(ω²−Ω²)/(2γω). This real-oscillator version, distinct from the linear approximation, maps the upper half-plane to itself and obeys the real-wave reflection symmetry. In frequency units γ=1, Ω=20, put R=√(400+z²) and ω=R+z. The incident probability density in z is
+
+    8/(3π) (1+z²)^−3 [1−z/(R+20)].
+
+This nonnegative weight has finite moments through second order in ω. The conditional mean ω given |z| is 20. All intensity factors are even. After conversion the even weight is proportional to (1+z²)^−4. In the upper half-plane the fourth-order pole at i cancels because B₂²=(z−i)^4/(z+i)^4. The contour integral of B₂² A times that weight vanishes. Both models therefore have integrated conversion 5/6, visible probability 5/12 and visible energy 25/3 per incident quantum in these frequency units. Quadrature at 32 and 64 points missed the prescribed 10⁻⁹ absolute tolerance, while 128 and 256 passed. These are equal means for one incident spectrum. The visible energy distributions differ.
+
+The preceding whole-band control assumes arbitrarily low positive incident frequencies. A massive scalar threshold can exclude its lower portion. For a restricted propagating band, the [selected four-line test](threshold.md) uses only z=±1/4,±2/5. The two line pairs give opposite signed visible differences after multiplication by P. The [log](check.log) gives the rational mixture fraction chosen to cancel them. Equal weights inside each pair in linear detuning, or the preceding unequal partner weights in the real-oscillator model, also cancel the integrated energy difference. All four lines must actually propagate. This is an existence control, not a generic claim about the galactic velocity distribution. A single visible frequency scan outside the three tones challenges this variant.
+
+## Phase, duration and distance
+
+A coherent scalar field split into two paths acquires a common phase. The recombination probabilities above and every count generated only by a passive number-preserving network and vacuum auxiliaries have **zero** information about that phase. They can retain information about differential propagation. Supply a second independent coherent field with mean count L and known phase. For matched modes, converted mean S and phase difference φ including the cable phase, the ideal outputs are independent Poisson with means (L+S±2√(LS) cos φ)/2. At quadrature the information per launched pair of packets is 4LS/(L+S), equal to 2 for L=S=1, bounded by 4S. The quadrature phase, path and local oscillator are resources. If signal phase and cable phase are both unknown, the two-parameter Fisher matrix for this setting is proportional to the all-ones matrix. Profiling the free relative cable phase destroys identification. An independent calibration at the exact target or a trusted response model is needed. This does not bound arbitrary nonclassical input or phase-sensitive matter interactions.
+
+The elapsed duration here uses a frequency scale and phase reference. Length from a delay additionally requires a propagation model and known internal storage. The branch probabilities alone generate neither. A fundamental metric with the same joint records remains allowed.
+
+Run **bash replay.sh** or **bash replay.sh --skip-lean** with the parent packages. Seven Lean statements check reduced real identities and inequalities. Six Z3 exclusions and three witnesses check algebraic conditions, separately from the analytical causality, numerical packet and realizability arguments.

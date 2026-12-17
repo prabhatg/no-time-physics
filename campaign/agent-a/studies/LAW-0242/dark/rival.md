@@ -1,0 +1,3 @@
+# Additional challenge after seeing the width sensitivity
+
+For smooth width .4 vary reciprocal enthalpy only on the interpolation interval, keeping the complete high and low equilibrium curves identical. Write B(u)=sin⁴(πu) cos(πu), u=l/d. Set 1/(4r−F_e)=1/(4r−F)+e B(u)/(4r), e=±8×10⁻⁶ and ±5×10⁻⁵. Check causality and positive entropy, include nonmonotone trace slopes if present. Thermal matching requires the zero integral of B from 0 to 1. Test the same preparation. Probe an incoming velocity ±10⁻⁸ at the start of the .4 interval. Preserve the original inputs, including the trace at both endpoints. Report all ratios and tabulate sensitivity separately. This profile family and tests are exploratory.
