@@ -1,0 +1,3 @@
+# Additional analytical falsifier of the use-count argument
+
+After seeing B's estimate, distinguish repeated interrogation of one unknown relative sign from correctly decoding all independent signs. Supply N copies at small angle δ=ε, same unknown sign, against a coherent token of mean occupation λ. Predict N=ceil(16/δ²) sufficient for error below .07 with unconditional reference loss below 1e−10 at the design λ, in the abstract shift protocol. This assumes prepared copies and headroom and says nothing about how the scalar field produces them. Test exact small instances and use algebra and interval bounds at full size. The phase-information forecast for an actual rod is separate.

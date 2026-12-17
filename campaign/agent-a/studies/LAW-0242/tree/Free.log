@@ -1,0 +1,5 @@
+'OpenStar.reserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OpenStar.cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OpenStar.monotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OpenStar.shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OpenStar.unstable' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+# B review of LAW-0241, item 6
+
+Read /tmp/b521. Use Roy, Sinha and Surya's small continuum diamond coefficients to separate two curvature contractions. Compare a three-axis radar array to order-chain ratios. Include Einstein dust and a static scalaron ball, on-axis pressure correction, long and short source size and shot noise. Test the ρ=10⁴ kg/m³ design at full diameter .01 m inside a .1 m radius sphere and a short 1 μm diameter inside a 10 μm sphere. Distinguish the mathematical order, optical transits inside matter and the evacuated-cavity rival. Carry parent tagged clock and arm. Test a Poisson-sampling rival and address false independence of overlapping chains.

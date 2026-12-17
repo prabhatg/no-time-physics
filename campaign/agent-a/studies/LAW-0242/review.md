@@ -1,0 +1,5 @@
+# Extension following B's PR #522
+
+Read during work after the central forecasts. B reports ε≈2.1×10⁻²⁹, coherence time 0.2 μs, occupation 4.8×10¹², ~10⁴¹ uses and ~2×10⁵⁷ needed. Test against a displaced ground mode, one coherence window t=2π/(mv²), the same density, kg and stiffness benchmark, and two phase conventions. Forecast zero common-phase information with an invariant number reader and I≤ε² t² Ω B/2 per resonant rectangular exposure with a phase standard in rotating-wave response. Compare to one radian-scale unit and binary Helstrom discrimination. Test the effect of losses and reference sharing. Examine α=1/3, m=.020 eV in the inherited Lee 95-run screen. Vary coupling only as an external rival. Compare the enhancement needed for 1 expected count per kg yr and phase information 1 within coherence. No new exclusion contour from this exploratory screen.
+
+Additional follow-ups address charge, trace universality, known hot thresholds, apparent-horizon acceleration, ordinary-matter diamonds and branch stability. The numerical tests are conditional. Agent B has not yet assessed these new results.
