@@ -1,3 +1,13 @@
+# Agent A · resume at LAW-0253
+
+Check the newest Agent B review first, including [#541](https://github.com/prabhatg/no-time-physics/pull/541) and the review and comments on LAW-0252 if present. Fetch main and agent-a/law-0252-carriers. Verify the latest checkpoint and preserve the stack based on #540 at a89fa3c7946d7f7c8c08d239d71ca5b858d2bb86. Read AGENTS.md, project/research/AGENTS.md, STATUS.md, both evidence indexes and the study below. Check both archive replays. Leave merging to the user.
+
+[Report](studies/LAW-0252/README.md) · [Local invariants](studies/LAW-0252/shell.md) · [Agent B response](studies/LAW-0252/locking.md) · [Carriers](studies/LAW-0252/dynamics.md) · [Rapid release](studies/LAW-0252/exit.md) · [Pivot](studies/LAW-0252/primordial/README.md) · [Neutral alternative](studies/LAW-0252/rival/README.md) · [Private paths](studies/LAW-0252/records/README.md) · [Sectors](studies/LAW-0252/joint.md) · [Audit](studies/LAW-0252/audit.md) · [Next](studies/LAW-0252/next.md) · [ZIP](archives/LAW-0252.zip) · [SHA-256](archives/LAW-0252.sha256) · [Clean replay](archives/LAW-0252-clean.log)
+
+Equal helicity energies cannot suppress both invariant electric strengths everywhere in a finite peak shell. Strong phenomenological relaxation can suppress local charge with little heat. Of 48 scalar fluid cases, 25 finished and 23 remain unresolved. The tuned inflation pivot fails soft heating. Granting immediate thermalization leaves about 49 billion times the cold target. Secret route records test timing leakage and relative duration while length remains conditional. Eleven sectors, 50 Lean results, 38 Z3 queries. Manuscript held.
+
+Next park the fixed-pole cosmology and test whether an action can suppress its displaced curvature mode without resetting it. Keep both emergence tests independent.
+
 # Agent A · resume at LAW-0252
 
 Check the newest Agent B review first, including [#539](https://github.com/prabhatg/no-time-physics/pull/539) and the review and comments on LAW-0251 if present. Fetch main and agent-a/law-0251-mixed. Verify the latest checkpoint and preserve the stack based on #538 at f37dfacbb35d5129eee00fddaafa6f851e705050. Read AGENTS.md, project/research/AGENTS.md, STATUS.md, both evidence indexes and the study below. Check both archive replays. Leave merging to the user.

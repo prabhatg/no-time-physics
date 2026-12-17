@@ -1,0 +1,3 @@
+# Fast transfer stress after the calibrated fall
+
+Grant immediate conversion of all remaining material at the first minimum into an equilibrium bath, no hidden residue and no scalaron reset. Use the plateau limit Y=4u²,V=0, b=u². This is a maximally fast counterfactual, not a derived decay or a new fit. Test the residual energy at 170 GeV and adiabatic proxy through QCD with the inherited pressure variations. Aim <1% change at step halving. Prove a duration-dependent early lower bound and a late traceless control for arbitrary exit shapes. The common claim being challenged is that opening any sufficiently fast hard channel alone repairs the fit.

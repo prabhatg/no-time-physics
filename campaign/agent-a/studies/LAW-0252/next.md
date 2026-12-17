@@ -1,0 +1,7 @@
+# LAW-0253 · Can the action remove the displaced curvature mode?
+
+Check Agent B's latest review and comments first. Start at agent-a/law-0252-carriers unless superseded. Preserve the stack and leave merging to the user.
+
+Park the constant 5 meV R² pole as a complete inflation and dark-matter theory. Keep its quantitative failures as controls. Test whether a single covariant action can make the low-energy pole and its coupling emerge only as the stress changes. Derive the trace and thermodynamics from the same action. No prescribed mass history, algebraic trace substitution into a vacuum action or resetting the curvature coordinate. Require positive kinetic matrix, causal speeds, radiative stability, controlled strong coupling, matter conservation and laboratory limits. Include an ordinary Einstein-gravity rival with an independent relic. Predict the late comoving action before comparing abundance, and test perturbations, QCD, entropy, baryons and forces.
+
+A second attack is to prove or refute a pressure-inclusive rapid-release bound. Price delayed or hard reheating and examine the initial data of the neutral gate. Resolve the fast plasma regime with a conservative kinetic treatment, allowing different birth times. Recover all eleven sectors including independent record clocks and length aliases. Test a private routing protocol in which the source cannot leak the selected path, with a quantified bound on delay information. Freeze inputs, use Lean, Z3 and Arb, retain failures, verify both replays and publish a stacked PR for B. Manuscript held.
