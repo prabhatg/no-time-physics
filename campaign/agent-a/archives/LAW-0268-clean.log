@@ -1,0 +1,31 @@
+Core snapshot, two independent clean extractions
+LAW-0268.zip: OK
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Angular charge minimum and rotation response passed
+Lighter spectrum, displaced pivot and likelihood comparisons passed
+tensor transfer, bin and strain checks passed
+design.md: OK
+18 lattice evolutions and 99 tables passed
+Charged band edges and scalar metric perturbation checks passed
+LAW-0267 cycle diagnostic and mutation controls passed
+Integrated pressure, virial, short-window and visible entropy checks passed
+Covariant reservoir, spectral moments and finite dust checks passed
+Visible seed, stress and angular relic calculations passed
+LAW-0268 replay passed including Lean
+LAW-0268.zip: OK
+Partial replay checks the saved Lean logs only.
+Angular charge minimum and rotation response passed
+Lighter spectrum, displaced pivot and likelihood comparisons passed
+tensor transfer, bin and strain checks passed
+design.md: OK
+18 lattice evolutions and 99 tables passed
+Charged band edges and scalar metric perturbation checks passed
+LAW-0267 cycle diagnostic and mutation controls passed
+Integrated pressure, virial, short-window and visible entropy checks passed
+Covariant reservoir, spectral moments and finite dust checks passed
+Visible seed, stress and angular relic calculations passed
+LAW-0268 replay passed --skip-lean
+Release archive with analysis and supplement
+1ac855789eac4ab145e07318b3f300b2f6c75acc25ddb5af6843ca6761c3ce71  LAW-0268.zip
+All core inputs, code and results identical to both clean replays
+Resolution stresses, detector comparison, pressure figure and final manifest passed

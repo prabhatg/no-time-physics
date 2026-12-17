@@ -1,0 +1,26 @@
+from z3 import *
+def check(label,want,*assumptions):
+    q=SolverFor("QF_NRA");q.add(*assumptions)
+    r=q.check();assert r==want,(label,r)
+    print(label,r)
+r,x,y,p,u,v,g,T,I,d,j,c=Reals("r x y p u v g T I d j c")
+check('sign',unsat,T>0,I>0,j-T*(-I)-j<=0)
+check('smallK',unsat,T>0,I>0,c>0,x>0,c*x<T*I,p>=2+x*T*I-c*x*x,p<=2)
+check('pairSlope',unsat,0<x,x<1,u>0,v>0,u**4*(1-x)**7==1,v**4*(1+x)**7==1,u<=v)
+check('red',unsat,3*32*d==3*32*1632-5*288**2,d>=0)
+check('traceFactor',unsat,1-r**8+2*r*(r**6-r**2)!=(r-1)**2*(1+r+r*r+r**3)*(1+r+r*r-r**3))
+check('cap',unsat,r>=0,2*r<=3,65*(1+r+r*r-r**3)<11*(1+r+r*r+r**3))
+check('capEssential',sat,r>0,1-r**8+2*r*(r**6-r**2)<0)
+check('gap',unsat,d>0,65*(x+2*y)>=11*d,3*p==u-4*x,y<=0,3*p>=u)
+check('bend',sat,d==1,65*(x+2*y)>=11*d,3*p==u-4*x,y>0,3*p==u)
+check('chiral',unsat,(x+y)**2-(x-y)**2==0,x*y!=0)
+check('virialWave',unsat,x==y,x+y!=3*x-y)
+check('samePressure',sat,x>0,y>0,x==y,3*p==x+y,c==0)
+# In a shared relativistic calibration the same dilation preserves both absolute records.
+common=[T>0,I>0,x>0,y>0,u>0,v>0,x==13*T,y==3*I,u==13*d,v==3*g,d>0,g>0]
+check('timeOnly',sat,*common,d==2*T,g==I,u!=x,v==y)
+check('spaceOnly',sat,*common,d==T,g==2*I,u==x,v!=y)
+check('sameSpeed',unsat,*common,g*T==I*d,v==y,u!=x)
+check('commonScale',sat,*common,g*T==I*d,d==2*T,u!=x,v!=y)
+check('timeFixedWithCalibration',unsat,*common,d==T,u!=x)
+check('lengthFixedWithCalibration',unsat,*common,g==I,v!=y)

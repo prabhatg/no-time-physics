@@ -1,0 +1,3 @@
+# Which angular records can survive nonlinear growth?
+
+Test whether the broken O(2) theory can support energy-minimizing localized charge rather than just time-dependent overdensities. Compare infinite and finite volume, explicit breaking and global strings. Derive the separate-universe transfer for an initially constant rotational offset and its limits when density, angular velocity and the radial profile also vary. Seek a counterexample with full rotation covariance but vanishing readout, and test whether one can inherit both the previous .151% yield and its isocurvature coefficient after fragmentation.
