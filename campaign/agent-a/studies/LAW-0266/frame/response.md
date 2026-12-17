@@ -1,0 +1,3 @@
+# Challenge after the divided-difference proposal
+
+The parent asks whether I=W(0)−W(1)+[W′(0)+W′(1)]/2 survives a quadratic counterterm and a compensated change to the Einstein sector. It does. Test whether one higher-operator template cancels both value and slope at zero in the seven-flavor model while keeping the first three derivatives fixed at z=1. Start with a single monomial in 1−z, degree ≥3. Compute the required matching accuracy, effective suppression scale, radial fourth derivative, interior response and residual sensitivity to a hard gap in one mass or a higher logarithm. Treat the operator as a paid finite interaction. Hold photon, proton, cold mass and first response records fixed. This is an exploratory extension.

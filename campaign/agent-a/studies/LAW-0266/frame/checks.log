@@ -1,0 +1,33 @@
+q2 origin dY dXX dYY, cold dXXY l 0 l**2 8*l/f**2
+q2_swap sat
+model a=1 b=-2 c=1 d=0
+q2_mixed_known unsat
+q3_mixed_known sat
+model a=1 b=-3 c=3 d=-1
+quadratic_changes_I unsat
+R T I(R) I(T) -z**2*log(z) + 3*z**2/2 - 2*z + 1/2 -z**4/2 + 2*z**3 - z**2*log(z) - 3*z**2/2 -1/2 0
+d3z d4z R at one and T at one -2 2 -2 -10
+single_degree sat
+model a=-1/2 n=4
+another_degree unsat
+double_log_shift unsat
+k I(z^2k) R2proj(z^2k) 0 0 0
+k I(z^2k) R2proj(z^2k) 1 0 0
+k I(z^2k) R2proj(z^2k) 2 1 z**4 - 6*z**2 + 8*z - 3
+f G H2 slope matterDelta0 [1511519870.86 +/- 1.54e-3] [1555848.30700 +/- 3e-10] [3.29419892150e-13 +/- 3.86e-25] [2.00713376493e-15 +/- 3.32e-27] [2992.89111048 +/- 2.86e-9]
+C C/2G^4 C/2W [3.08152608000e+20 +/- 3.50e+8] [2.62946167654e-5 +/- 4.19e-17] [5.14807583410e+16 +/- 4.35e+4]
+q2 unit-force dXXY dYY/H2 allowed_c [7.02811051574e-33 +/- 3.93e-45] [4.08612733964e-21 +/- 2.48e-33] [14.9644555524 +/- 1.43e-11]
+q2 force at epsilon=1e-6, 2nd harmonic [4.01426752985e-27 +/- 4.37e-39]
+q4 relative tolerance tilt curvature [9.71236664168e-20 +/- 1.17e-32] [3.21550398565e-17 +/- 4.51e-29]
+q4 scale, mixed derivative dXXXX, ratio to 1632 G^4/f^4 [2.05066046568e+13 +/- 0.164] [-1.13347418309e-14 +/- 2.90e-26] [6.18696865067e-6 +/- 2.52e-18]
+q4 cost at z=1/2 over W [1.75413426702e+15 +/- 5.00e+3]
+q4 if hard double-log coefficient u, largest abs u from curvature after exact force refit [3.21550398565e-17 +/- 4.51e-29]
+r z T/W dT/dz over 4G^4z [0.00203097810500 +/- 1e-19] [1.80543875728e-24 +/- 6.27e-37] [1.78450278802e-29 +/- 2.36e-41] [0.00138497003330 +/- 1.45e-15]
+r z T/W dT/dz over 4G^4z [0.0284336934700 +/- 3e-18] [3.53865996427e-22 +/- 2.77e-36] [6.17484075949e-25 +/- 2.97e-37] [0.00124618403109 +/- 3.36e-15]
+r z T/W dT/dz over 4G^4z [0.450000000000 +/- 3e-17] [8.86333788700e-20 +/- 2.66e-32] [3.42709178320e-20 +/- 4.23e-32] [0.00110094977785 +/- 4.94e-15]
+r z T/W dT/dz over 4G^4z [755759935.429 +/- 2.35e-4] [0.250000000000 +/- 1e-17] [2.28474411940e+15 +/- 4.60e+3] [1.94039444509e-6 +/- 1.98e-18]
+h R0 Rprime0 q4 refit remaining derivative [1.00000000000e-6 +/- 3e-22] [0.499998000015 +/- 3.16e-13] [-1.99996836901 +/- 1.49e-12] [2.36310527469e-5 +/- 4.97e-17]
+h R0 Rprime0 q4 refit remaining derivative [0.0100000000000 +/- 1e-18] [0.480610517019 +/- 4.02e-13] [-1.86901763032 +/- 2.57e-12] [0.0534244377570 +/- 4.06e-14]
+h R0 Rprime0 q4 refit remaining derivative [0.100000000000 +/- 1e-17] [0.338025850930 +/- 5.96e-14] [-1.20553468326 +/- 1.08e-12] [0.146568720459 +/- 3.10e-13]
+h R0 Rprime0 q4 refit remaining derivative 0.500000000000 [0.0482867951400 +/- 1.37e-14] [-0.153426409720 +/- 2.74e-14] [0.0397207708399 +/- 1.80e-14]
+tail mass 1/3

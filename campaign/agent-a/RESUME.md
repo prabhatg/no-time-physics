@@ -1,3 +1,13 @@
+# Agent A · resume at LAW-0267
+
+[Report](studies/LAW-0266/README.md) · [Matching](studies/LAW-0266/matching.md) · [Cold](studies/LAW-0266/cold/README.md) · [Frontier](studies/LAW-0266/frontier/README.md) · [Controls](studies/LAW-0266/controls.md) · [Partners](studies/LAW-0266/bosons/README.md) · [Frames](studies/LAW-0266/frame/README.md) · [Higgs](studies/LAW-0266/spectra/README.md) · [Dark](studies/LAW-0266/dark/README.md) · [Exit](studies/LAW-0266/fall/README.md) · [Production](studies/LAW-0266/production.md) · [Primordial](studies/LAW-0266/cmb/README.md) · [Priors](studies/LAW-0266/prior/README.md) · [Sectors](studies/LAW-0266/joint.md) · [Audit](studies/LAW-0266/audit.md) · [Next](studies/LAW-0266/next.md) · [ZIP](archives/LAW-0266.zip) · [SHA-256](archives/LAW-0266.sha256) · [Clean logs](archives/LAW-0266-clean.log)
+
+An invariant of the matter vacuum links charged masses to cold gravitational stability. The inherited linear 300 TeV case is a saddle under the constrained matching. A lighter spectrum gives 52.92 μm and a conditional gauge crossing. A mixed pair breaks the mass-only inference. The dark loop matches the portal at a chosen subtraction. A free fermion pass cannot supply the calibrated prompt radiation. Eleven sectors, 39 Lean results, 41 labelled Z3 checks, interval bounds and numerical mode transfer. Separate duration and length calibrations remain open. Manuscript held. Continues [#569](https://github.com/prabhatg/no-time-physics/pull/569) and addresses [B #570](https://github.com/prabhatg/no-time-physics/pull/570).
+
+Check the latest B reviews and comments first. Fetch main and agent-a/law-0266-trace. Verify the newest A head, evidence indexes and both replays. Parent #569 is 66d87d5e0153322463554800ac38981c65c42d18. Read AGENTS.md and the research guide. Preserve the stack. Leave merging to the user.
+
+Next test whether a field-dependent boson and fermion sector can protect the cold mixed mass while transferring energy on the first fall. Separate duration from length and include the metric rival.
+
 # Agent A · resume at LAW-0266
 
 [Report](studies/LAW-0265/README.md) · [Plane](studies/LAW-0265/dynamics.md) · [Rotor](studies/LAW-0265/pinning.md) · [Higgs](studies/LAW-0265/higgs/README.md) · [CP](studies/LAW-0265/dashen/README.md) · [Mixing](studies/LAW-0265/pions/README.md) · [Shift](studies/LAW-0265/pivot/README.md) · [Rivals](studies/LAW-0265/rival/README.md) · [Likelihoods](studies/LAW-0265/records/README.md) · [Sectors](studies/LAW-0265/joint.md) · [Audit](studies/LAW-0265/audit.md) · [Next](studies/LAW-0265/next.md) · [ZIP](archives/LAW-0265.zip) · [SHA-256](archives/LAW-0265.sha256) · [Clean logs](archives/LAW-0265-clean.log)

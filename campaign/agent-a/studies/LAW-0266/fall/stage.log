@@ -1,0 +1,97 @@
+K N theta 130 32.9329557 1.56410403
+check N theta density -1 -7.81408905e-12 1.25959363e-07
+arrival N theta logR 22.9329557 1.56410403 -7.02229053e-10
+logk P1e9 rms_angle corr rms_logR 0 2.1025524 2.15763715e-06 0.0058243929 5.77831378e-12
+logk P1e9 rms_angle corr rms_logR 0.05 2.09890264 2.15569729e-06 0.00580410766 5.77330047e-12
+logk P1e9 rms_angle corr rms_logR -0.05 2.10620581 2.15957432e-06 0.00584151349 5.78332838e-12
+check N theta density -1 1.86441436e-11 7.45288246e-08
+arrival N theta logR 22.9329557 1.56410403 -7.02229053e-10
+logk P1e9 rms_angle corr rms_logR 0 2.10255241 2.15763715e-06 0.00582439337 2.66108455e-11
+logk P1e9 rms_angle corr rms_logR 0.05 2.09890265 2.15569729e-06 0.00580410813 2.6586866e-11
+logk P1e9 rms_angle corr rms_logR -0.05 2.10620581 2.15957432e-06 0.00584151396 2.66347818e-11
+K N theta 350 32.9329557 1.56410403
+check N theta density -1 -7.81408905e-12 1.25959363e-07
+arrival N theta logR 22.9329557 1.56410403 -7.02229053e-10
+logk P1e9 rms_angle corr rms_logR 0 2.10255456 2.15763818e-06 0.00582439008 5.77831674e-12
+logk P1e9 rms_angle corr rms_logR 0.05 2.09890479 2.15569832e-06 0.00580410484 5.77330343e-12
+logk P1e9 rms_angle corr rms_logR -0.05 2.10620797 2.15957535e-06 0.00584151065 5.78333136e-12
+check N theta density -1 1.86441436e-11 7.45288246e-08
+arrival N theta logR 22.9329557 1.56410403 -7.02229053e-10
+logk P1e9 rms_angle corr rms_logR 0 2.10255456 2.15763818e-06 0.00582439055 2.66108581e-11
+logk P1e9 rms_angle corr rms_logR 0.05 2.0989048 2.15569832e-06 0.00580410531 2.65868787e-11
+logk P1e9 rms_angle corr rms_logR -0.05 2.10620798 2.15957535e-06 0.00584151112 2.66347945e-11
+P Q m 2.10255241 0.00465539806 0.00115247767
+P Q m 2.10255456 0.0046554025 0.00115247825
+ratio eps 0.005640067713 2.534190568e-10
+rate xi B shift dN/dB m residual 1 0 0 0.885105333 -0.318715164 2.80987357e-12 0.797663903
+rate xi B shift dN/dB m residual 1 0 0.5 0.670465643 -0.596695694 2.73641662e-12 0.583024213
+rate xi B shift dN/dB m residual 1 0 0.9 0.267100243 -1.88807788 2.07570213e-12 0.179658813
+rate xi B shift dN/dB m residual 1 0 1 -1.75556458e-10 -3.93344119 0 -0.0874414301
+calibrated rate xi B depth sensitivity dN/dthetaPerUnit 1 0 0.974918183 1.91979482 -3.10278518 0.298803569
+rate xi B shift dN/dB m residual 1 0.01 0 0.889646532 -0.318316206 2.59183309e-12 0.802205102
+rate xi B shift dN/dB m residual 1 0.01 0.5 0.675425003 -0.595012838 2.52172118e-12 0.587983573
+rate xi B shift dN/dB m residual 1 0.01 0.9 0.274451652 -1.86836794 1.89930696e-12 0.187010222
+rate xi B shift dN/dB m residual 1 0.01 1 0.0115417797 -3.84613556 0 -0.0758996502
+calibrated rate xi B depth sensitivity dN/dthetaPerUnit 1 0.01 0.978094627 1.9547438 -3.13120224 0.268146352
+rate xi B shift dN/dB m residual 1 0.03 0 0.898813265 -0.317478866 2.20231689e-12 0.811371836
+rate xi B shift dN/dB m residual 1 0.03 0.5 0.685465127 -0.591511882 2.13827108e-12 0.598023697
+rate xi B shift dN/dB m residual 1 0.03 0.9 0.289393593 -1.82850027 1.58724266e-12 0.201952163
+rate xi B shift dN/dB m residual 1 0.03 1 0.0347997745 -3.67596625 0 -0.0526416554
+calibrated rate xi B depth sensitivity dN/dthetaPerUnit 1 0.03 0.984612149 2.04308026 -3.1884537 0.200476647
+rate xi B shift dN/dB m residual 3 0 0 0.704341913 -0.304300037 -1.90533894e-16 0.616900483
+rate xi B shift dN/dB m residual 3 0 0.5 0.504239763 -0.540145383 -5.95072294e-16 0.416798333
+rate xi B shift dN/dB m residual 3 0 0.9 0.171340867 -1.36971824 1.87297245e-17 0.0838994369
+rate xi B shift dN/dB m residual 3 0 1 -1.75556458e-10 -2.1778303 0 -0.0874414301
+calibrated rate xi B depth sensitivity dN/dthetaPerUnit 3 0 0.954746078 1.75939363 -1.72137282 0.274103415
+rate xi B shift dN/dB m residual 3 0.01 0 0.710255903 -0.303686964 -4.12057156e-16 0.622814473
+rate xi B shift dN/dB m residual 3 0.01 0.5 0.510748947 -0.5379082 -1.18936095e-15 0.423307517
+rate xi B shift dN/dB m residual 3 0.01 0.9 0.180305543 -1.35369165 -5.10365092e-16 0.0928641134
+rate xi B shift dN/dB m residual 3 0.01 1 0.0115417797 -2.13674719 0 -0.0758996502
+calibrated rate xi B depth sensitivity dN/dthetaPerUnit 3 0.01 0.960606318 1.79837422 -1.74263793 0.246907384
+rate xi B shift dN/dB m residual 3 0.03 0 0.722188685 -0.302412228 -1.35447043e-16 0.634747255
+rate xi B shift dN/dB m residual 3 0.03 0.5 0.523912712 -0.533302319 -4.71456985e-16 0.436471282
+rate xi B shift dN/dB m residual 3 0.03 0.9 0.198454682 -1.32155507 -1.35381495e-16 0.111013252
+rate xi B shift dN/dB m residual 3 0.03 1 0.0347997745 -2.05619681 0 -0.0526416554
+calibrated rate xi B depth sensitivity dN/dthetaPerUnit 3 0.03 0.972508063 1.89574854 -1.78574992 0.186134542
+rate xi spurion transfer P1e9 ns pass 1 0 0 0 2.10255241 0.965265248 1
+rate xi spurion transfer P1e9 ns pass 1 0 2 0.597607139 2.10490374 0.965243087 1
+rate xi spurion transfer P1e9 ns pass 1 0 -2 -0.597607139 2.10352628 0.965285522 1
+rate xi spurion transfer P1e9 ns pass 1 0 20 5.97607139 2.27569992 0.964981171 0
+rate xi spurion transfer P1e9 ns pass 1 0 -20 -5.97607139 2.26192535 0.965374204 0
+rate xi spurion transfer P1e9 ns pass 1 0 100 29.8803569 6.29349458 0.964116026 0
+rate xi spurion transfer P1e9 ns pass 1 0 -100 -29.8803569 6.22462169 0.964820564 0
+rate xi spurion transfer P1e9 ns pass 1 0.01 0 0 2.10255241 0.965265248 1
+rate xi spurion transfer P1e9 ns pass 1 0.01 2 0.536292705 2.10450941 0.965245445 1
+rate xi spurion transfer P1e9 ns pass 1 0.01 -2 -0.536292705 2.10327328 0.965283531 1
+rate xi spurion transfer P1e9 ns pass 1 0.01 20 5.36292705 2.2426269 0.96501477 0
+rate xi spurion transfer P1e9 ns pass 1 0.01 -20 -5.36292705 2.23026559 0.96537267 0
+rate xi spurion transfer P1e9 ns pass 1 0.01 100 26.8146352 5.48080169 0.964165014 0
+rate xi spurion transfer P1e9 ns pass 1 0.01 -100 -26.8146352 5.41899516 0.964891821 0
+rate xi spurion transfer P1e9 ns pass 1 0.03 0 0 2.10255241 0.965265248 1
+rate xi spurion transfer P1e9 ns pass 1 0.03 2 0.400953295 2.10376291 0.965250582 1
+rate xi spurion transfer P1e9 ns pass 1 0.03 -2 -0.400953295 2.10283873 0.965279065 1
+rate xi spurion transfer P1e9 ns pass 1 0.03 20 4.00953295 2.18201513 0.965086707 0
+rate xi spurion transfer P1e9 ns pass 1 0.03 -20 -4.00953295 2.17277334 0.965361673 0
+rate xi spurion transfer P1e9 ns pass 1 0.03 100 20.0476647 3.99670263 0.964327322 0
+rate xi spurion transfer P1e9 ns pass 1 0.03 -100 -20.0476647 3.95049365 0.965074601 0
+rate xi spurion transfer P1e9 ns pass 3 0 0 0 2.10255241 0.965265248 1
+rate xi spurion transfer P1e9 ns pass 3 0 2 0.54820683 2.10458329 0.965244988 1
+rate xi spurion transfer P1e9 ns pass 3 0 -2 -0.54820683 2.1033197 0.96528392 1
+rate xi spurion transfer P1e9 ns pass 3 0 20 5.4820683 2.24877938 0.965008279 0
+rate xi spurion transfer P1e9 ns pass 3 0 -20 -5.4820683 2.23614346 0.965373132 0
+rate xi spurion transfer P1e9 ns pass 3 0 100 27.4103415 5.63186764 0.964154502 0
+rate xi spurion transfer P1e9 ns pass 3 0 -100 -27.4103415 5.56868802 0.964877364 0
+rate xi spurion transfer P1e9 ns pass 3 0.01 0 0 2.10255241 0.965265248 1
+rate xi spurion transfer P1e9 ns pass 3 0.01 2 0.493814768 2.10425675 0.965247067 1
+rate xi spurion transfer P1e9 ns pass 3 0.01 -2 -0.493814768 2.10311853 0.96528214 1
+rate xi spurion transfer P1e9 ns pass 3 0.01 20 4.93814768 2.2217668 0.965037731 0
+rate xi spurion transfer P1e9 ns pass 3 0.01 -20 -4.93814768 2.21038459 0.965370366 0
+rate xi spurion transfer P1e9 ns pass 3 0.01 100 24.6907384 4.96909018 0.964206937 0
+rate xi spurion transfer P1e9 ns pass 3 0.01 -100 -24.6907384 4.91217913 0.96494571 0
+rate xi spurion transfer P1e9 ns pass 3 0.03 0 0 2.10255241 0.965265248 1
+rate xi spurion transfer P1e9 ns pass 3 0.03 2 0.372269084 2.1036266 0.965251658 1
+rate xi spurion transfer P1e9 ns pass 3 0.03 -2 -0.372269084 2.10276854 0.965278105 1
+rate xi spurion transfer P1e9 ns pass 3 0.03 20 3.72269084 2.17135922 0.96510142 0
+rate xi spurion transfer P1e9 ns pass 3 0.03 -20 -3.72269084 2.16277858 0.965357954 0
+rate xi spurion transfer P1e9 ns pass 3 0.03 100 18.6134542 3.73691637 0.964373891 0
+rate xi spurion transfer P1e9 ns pass 3 0.03 -100 -18.6134542 3.69401318 0.965116422 0

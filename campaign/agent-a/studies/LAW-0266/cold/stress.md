@@ -1,0 +1,3 @@
+# Exploratory follow-up after the stable pole result
+
+Test sensitivity of the residual matter subtraction to a further loop of the radial and angular modes. Start at J=0, retune only a radial counterterm to keep the radius fixed under the stress. Work in the local scalar theory truncated to the same quadratic matching of charged logs, canonical fields and a separable QCD susceptibility at the vacuum with bounded logarithmic radial derivative. Seek the derivative of tr(Hessian²) along the angular direction to avoid the near-degenerate scale separation. Compare its equivalent J cost with the strong CP bound. Since the radiative subtraction scheme and other operators matter, interpret the result only as an isolated sensitivity.

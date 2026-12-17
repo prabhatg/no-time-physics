@@ -1,0 +1,20 @@
+inherited unsat
+how_much_origin_adjustment unsat
+minimal_replacement sat
+  witness C=5760869217500000000 J=0 W0=-2993 extra=0 p0=2993 p1=-5760869217499997007
+independent_origin_term sat
+  witness C=308152608000000000000 J=321/100000000 W0=-299299999679/100000000 a=308152607999999997007 extra=0 p0=-308152607999999994014 p1=0
+higher_local_term sat
+  witness C=308152608000000000000 J=0 W0=-2993 extra=308152608000000000000 p0=2993 p1=2993
+quadratic_repair unsat
+strict_running unsat
+scale_free unsat
+soft_common_positive unsat
+burst_shortfall unsat
+clock_frame unsat
+clock_alias sat
+  witness /0=[(11, 1/2) -> 22, (11, 11) -> 1, else -> 0] a=1 b=11 d=22 p1=1/2
+ruler_frame unsat
+length_alias_at_fixed_time sat
+  witness /0=[(13, 3) -> 13/3, (13, 13) -> 1, else -> 0] J=1 W0=1 a=13 b=13/3 p0=3 p1=1
+independent_clock_breaks_alias unsat
