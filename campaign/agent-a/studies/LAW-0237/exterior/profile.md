@@ -1,0 +1,3 @@
+# Added compact profile
+
+Exploratory after finding a radial pole with rounded cold limiting clocks (.50490099,1.03966985) for A=1,B=−1 at vacuum T=1000. The initial upper bracket w=10000 was too small, w=10⁶ gives opposite signs. Hold these lapse inputs fixed in weak static equations. Join a constant core to vacuum using a 1% cubic taper in radius. Require interval continuation of the two b values including the taper, regular shift and map, determine where angular and time determinants change sign and look for a growing pole while temporal inertia is still positive. Distinguish this local test from the expanding central family.

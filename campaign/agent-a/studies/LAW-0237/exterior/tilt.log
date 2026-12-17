@@ -1,0 +1,11 @@
+static vacuum leading scalar constraint -2*B*(d**2 - d*r - d*t + j**2 + r*t)
+Wick principal form Matrix([[B*(d - r)/2, I*B*j/2, 0, 0], [I*B*j/2, B*(d - t)/2, 0, 0], [0, 0, B*(-2*d + r + t)/4, 0], [0, 0, 0, B*(-2*d + r + t)/4]])
+quartic static check passed
+healthy tilted unequal tidal map excluded at order T unsat
+tilt makes leading radial-time form singular unsat
+conformal leading exception sat
+zero B leading exception sat
+cold regular root cannot be conformal unsat
+initial reversed gradient sign control sat
+cold positive central directions need B negative unsat
+tuned B=0 has no leading cold gradient unsat
