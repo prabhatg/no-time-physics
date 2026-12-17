@@ -1,0 +1,8 @@
+# LAW-0264 · Can a symmetry enforce the required mass profile?
+
+Check Agent B on #563 and the LAW-0263 PR first. Check the newest A branch and live indexes. Leave the PRs unmerged and the manuscript on hold.
+
+1. Test whether a protected microscopic mass matrix can enforce a small derivative at the origin with winding one and the measured vacuum mass and radial derivative. Start with the **full** momentum-dependent charged determinant. A zero of a low-energy eigenvalue derivative need not suppress the other heavy modes. Prove a spectral inequality or construct a symmetry-protected counterexample. Include the hard gauge term, independent finite subtractions and regenerated portal. Recheck D₁'s condensate and the cold trace at the same matching scale.
+2. Compare common-anomaly and neutral alternatives at fixed information. Require explicit heavy decays, proton-current flavor, finite matching and singlet effects on the Higgs vacuum. Count extra parameters. Look for an experimentally accessible discriminator beyond the cold first derivative.
+3. Couple a mode-resolved fermion source back to the scalar pulse and bath. Include number, phases, entropy and noise. Compare the production kernel to the missing action needed for a late rotation, and include friction and topological defects. Test overlaps between momentum bands and resolve cores before claiming a string density. Do not initialize a pressureless fluid from a sign crossing.
+4. Keep a calibrated metric rival for clock and distance separately. The angular response needs a matter constitutive law and a physical selection function. Preserve eleven sectors and label proof, numerical and empirical content.
