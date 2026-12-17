@@ -1,4 +1,4 @@
-# Linear onset · independent audit of [B #527](../../../../agent-b/handoff/review-pr527-2026-12-17.md)
+# Linear onset · independent audit of [B #527](https://github.com/prabhatg/no-time-physics/blob/main/campaign/agent-b/handoff/review-pr527-2026-12-17.md)
 
 **Certified with Arb, conditional on the linear radiation model and Bessel identities.** B's three cycle estimates reproduce. The quoted 0.81 uses a particular displacement. At the earliest start, optimizing that displacement leaves 0.67489 per unit trace in B's asymptotic convention. Tuning both initial data removes the obstruction. This checks the transfer used to interpret preparation. It supplies no likelihood for the early universe.
 

@@ -1,0 +1,22 @@
+# Adversarial review and claim boundaries
+
+Read the [review of #527](https://github.com/prabhatg/no-time-physics/blob/main/campaign/agent-b/handoff/review-pr527-2026-12-17.md), [review of #528](https://github.com/prabhatg/no-time-physics/blob/main/campaign/agent-b/handoff/review-pr528-2026-12-17.md), then [next.md](../LAW-0245/next.md). Rechecked the parent discussion during analysis and publication preparation. The reviews are on main in #529 and #530. The study builds directly on #528. Persistence after entry and entry itself are different. The new result concerns the second question. No external review of this new calculation is implied.
+
+The [central protocol](plan.md) and [input hashes](freeze.sha256) preceded scoring of these central curves. Six parallel internal attacks in the shared workspace used B's questions and inherited equations. They are independent calculations with shared assumptions, not independent observational replications. Each directory records its design, checks, qualifications and replay. The choice of shape coefficients, the final relative tolerance, selected densities, fitted exits and alternate spectra are exploratory. There was no blind validation sample.
+
+| Attack | Disposition |
+|---|---|
+| Mathematical onset | [Bessel and projection](linear/README.md) reproduce the grid, separate the asymptote and improve B's displacement trial. The background in this test is supplied radiation. |
+| Inflation | [Analytic inequalities](inflation/README.md) distinguish the vacuum transient from the later accelerated epoch. Perturbation transfer and a physical exit remain open. |
+| Reheating | [Pressure and velocity](reheat/README.md) defeat the proposed sufficiency of H below m. A failed velocity iteration was replaced by the quadratic solution. The hot and cold extrapolations here use local barotropic tangents. This is independent of the precision hot-table calculation. |
+| Kination | [Free redshift and dissipation](stiff/README.md) move the tuning to another parameter. The pulse audit uses the historical reference. [New central retest](running.log) changes the fitted width. |
+| Singlet | [Portal calculation](singlet/README.md) changes the transition and the fitted mass. The force conflict is conditional on the wall, trace and universal strength. A singlet alone does not explain the baryon asymmetry. |
+| Measuring geometry | [Joint law](arms/README.md) breaks the rival. Separate streams and finite precision obstruct a general instrument claim. |
+| Thermal shape | [Thermodynamic attack](attack.log) gives a rival inside all tested marginal errors. [Arb](tube.log) follows two fixed Hermite histories separately. An early 1% tube at 10 TeV and a 2% tube at 3 TeV failed to certify positive Y for the light mass. Stopping at an earlier density with 1.5% control succeeds for both masses. |
+| Formal falsification | A draft forcing bound retained an extra uU term. Lean rejected equality. [Z3](check.log) confirms the wrong form can fail. The final equality uses C₁+4U. Intervals were rerun with the corrected expression. |
+
+## Reproduction and levels
+
+There are 42 Lean declarations with printed axiom dependencies, 22 UNSAT and 13 SAT named Z3 checks, excluding optimization iterations. Full replay checks the Lean logs. The partial option checks hashes and reruns Python, Z3 and Arb. [Source.lean](Source.lean) covers algebra for the enclosure and covariance. The ODE enclosure argument, assumptions of regularity and physical interpretation remain mathematical arguments outside Lean. Arb certifies specific real arithmetic and trajectories with exact stated inputs. The barrier continuation uses [the inherited theorem](../LAW-0245/Barrier.lean). The 140 GeV projections, optimization and nuisance gradients are numerical. Cosmological forecasts and detector comparisons are conditional. Data citations are in the relevant studies. No observational likelihood is inferred from solver outcomes.
+
+The [root comparison](numeric.py) uses 2×10⁻⁶ relative and 10⁻¹² absolute numerical tolerances, with integer labels and words exact. Substudies use their own replay checks. No random sample is needed. The frozen decimal [curve](curve.csv) fixes the interval target separately from an optimizer rerun. The search can regenerate it using `python attack.py --export` in a scratch copy. A solver update can shift low-order digits. The [figure](figure.svg) uses the frozen curve. The release pins SciPy 1.17.0. No SciPy 1.18.1 compatibility claim for this new release.
