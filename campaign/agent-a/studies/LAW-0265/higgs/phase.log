@@ -1,0 +1,77 @@
+H TdS S L7 Llo Lhi L13 5.73951123e-07 9.13471584e-08 2.00713376e-15 1.04791193e-05 5.25050524e-06 1.72185128e-05 2.28756305e-13
+ratio kappa sign v/246 origin_curvature/H2 -2 -6.83899528e-15 -1 0 0
+ratio kappa sign v/246 origin_curvature/H2 0 0 1 1 0
+ratio kappa sign v/246 origin_curvature/H2 1 3.41949764e-15 1 1.41421356 1256.35594
+critical |kappa|, xi 3.41949764e-15 1.97632773e+15
+sum test all unsat
+sum test larger sat
+1/10 1/10 19/200 1/10 1/10 1/10 1/10
+L Kneeded U_Xlimit freezeUbare freezeUfit freezeDpairfit 5.25050524e-06 25405.8038 1.04126378e-07 0.000158056127 6.22126062e-09 4.14750708e-08
+X, max_matching_fraction_at_C1: arbitrary, universal, mU/L_at_fit 0.000254 0.00104349985 0.000409946371 243.934346
+X, max_matching_fraction_at_C1: arbitrary, universal, mU/L_at_fit 0.000507744526 0.000522012448 0.000205076319 487.623343
+X, max_matching_fraction_at_C1: arbitrary, universal, mU/L_at_fit 0.00203097811 0.000130503112 5.12690797e-05 1950.49337
+L Kneeded U_Xlimit freezeUbare freezeUfit freezeDpairfit 1.04791193e-05 3195.66966 1.65217296e-06 7.91931555e-05 2.4781396e-08 1.65209307e-07
+X, max_matching_fraction_at_C1: arbitrary, universal, mU/L_at_fit 0.000254 0.0165572093 0.00650461795 15.3736931
+X, max_matching_fraction_at_C1: arbitrary, universal, mU/L_at_fit 0.000507744526 0.00828277008 0.00325394539 30.7319233
+X, max_matching_fraction_at_C1: arbitrary, universal, mU/L_at_fit 0.00203097811 0.00207069252 0.000813486347 122.927693
+minimum Lambda for .1 chiral at a, all, fixed 4.9124244e-05 6.20493471e-05
+L Kneeded U_Xlimit freezeUbare freezeUfit freezeDpairfit 1.72185128e-05 720.359548 1.20431176e-05 4.81966434e-05 6.69063714e-08 4.46042476e-07
+X, max_matching_fraction_at_C1: arbitrary, universal, mU/L_at_fit 0.000254 0.120689797 0.0474138488 2.10908843
+X, max_matching_fraction_at_C1: arbitrary, universal, mU/L_at_fit 0.000507744526 0.0603752612 0.0237188526 4.21605554
+X, max_matching_fraction_at_C1: arbitrary, universal, mU/L_at_fit 0.00203097811 0.0150938153 0.00592971315 16.8642222
+N b0 b1 alpha_star_or_zero 7 6.33333333 13.3333333 0
+N b0 b1 alpha_star_or_zero 8 5.66666667 0.666666667 0
+N b0 b1 alpha_star_or_zero 9 5 -12 5.23598776
+N b0 b1 alpha_star_or_zero 10 4.33333333 -24.6666667 2.20760565
+N b0 b1 alpha_star_or_zero 11 3.66666667 -37.3333333 1.23419711
+N b0 b1 alpha_star_or_zero 12 3 -50 0.753982237
+N b0 b1 alpha_star_or_zero 13 2.33333333 -62.6666667 0.467896778
+restored x3 cap stop alpha K1 K2 0 8.37 0.3 5.30031786e-05 0.3 4.24029092 5.04860805
+restored x3 cap stop alpha K1 K2 0 8.37 0.5 1.52909049e-05 0.5 5.73979867 7.72034602
+restored x3 cap stop alpha K1 K2 0 8.37 1 6.28400102e-06 1 8.48398527 15.2370383
+restored x3 cap stop alpha K1 K2 0 8.47 0.3 4.84089949e-05 0.3 4.24038073 5.04793786
+restored x3 cap stop alpha K1 K2 0 8.47 0.5 1.39655273e-05 0.5 5.73992023 7.71932117
+segment n,u,v,alpha 5 91.19 173 0.107681022
+segment n,u,v,alpha 6 173 45000 0.0639694866
+segment n,u,v,alpha 11 45000 300000 0.0599376055
+segment n,u,v,alpha 13 300000 173 0.0699431606
+segment n,u,v,alpha 12 173 4.18 0.078773348
+segment n,u,v,alpha 11 4.18 1.27 0.0830220313
+segment n,u,v,alpha 10 1.27 0.093 0.0969436031
+segment n,u,v,alpha 9 0.093 0.00467 0.125239079
+segment n,u,v,alpha 8 0.00467 0.00216 0.137202795
+segment n,u,v,alpha 7 0.00216 5.73931945e-06 1
+restored x3 cap stop alpha K1 K2 0 8.47 1 5.73931945e-06 1 8.48416496 15.2350156
+restored x3 cap stop alpha K1 K2 0 8.57 0.3 4.42076885e-05 0.3 4.24063324 5.04749693
+restored x3 cap stop alpha K1 K2 0 8.57 0.5 1.2753491e-05 0.5 5.74026204 7.71864691
+restored x3 cap stop alpha K1 K2 0 8.57 1 5.24121698e-06 1 8.48467018 15.2336849
+restored x3 cap stop alpha K1 K2 1 8.37 0.3 5.73951123e-07 0.11955923 4.23298586 4.66131314
+restored x3 cap stop alpha K1 K2 1 8.37 0.5 5.73951123e-07 0.11955923 4.23298586 4.66131314
+restored x3 cap stop alpha K1 K2 1 8.37 1 5.73951123e-07 0.11955923 4.23298586 4.66131314
+restored x3 cap stop alpha K1 K2 1 8.47 0.3 5.73951123e-07 0.118364263 4.1849115 4.60117051
+restored x3 cap stop alpha K1 K2 1 8.47 0.5 5.73951123e-07 0.118364263 4.1849115 4.60117051
+segment n,u,v,alpha 5 91.19 173 0.107681022
+segment n,u,v,alpha 6 173 45000 0.0639694866
+segment n,u,v,alpha 11 45000 300000 0.0599376055
+segment n,u,v,alpha 13 300000 5.73951123e-07 0.118364263
+restored x3 cap stop alpha K1 K2 1 8.47 1 5.73951123e-07 0.118364263 4.1849115 4.60117051
+restored x3 cap stop alpha K1 K2 1 8.57 0.3 5.73951123e-07 0.117189715 4.13807816 4.54273153
+restored x3 cap stop alpha K1 K2 1 8.57 0.5 5.73951123e-07 0.117189715 4.13807816 4.54273153
+restored x3 cap stop alpha K1 K2 1 8.57 1 5.73951123e-07 0.117189715 4.13807816 4.54273153
+lever gamma_needed K_at_.6 13.655914 3.08684732 4.79946096
+gamma K slope_ratio freezeU chiralXlimit 0.05 1.13963568 0.000356618738 6.94898876e-05 0.00463288319
+gamma K slope_ratio freezeU chiralXlimit 0.5 3.69539091 0.0011563745 2.14302512e-05 0.0014287525
+gamma K slope_ratio freezeU chiralXlimit 0.95 11.9827013 0.00374966833 6.60895682e-06 0.000440618427
+slope_at_least conditional, joint 0 0
+radius_at_least_stop conditional, joint 0 0
+chiral_at_a conditional, joint 0.365458078 0.182729039
+lever gamma_needed K_at_.6 4.29425402e+09 0.363812179 602188.751
+gamma K slope_ratio freezeU chiralXlimit 0.05 3.03140796 0.00094859866 2.61242157e-05 0.0017416986
+gamma K slope_ratio freezeU chiralXlimit 0.5 65530.5579 20.5060488 1.20849201e-09 8.05700298e-08
+gamma K slope_ratio freezeU chiralXlimit 0.95 1.4165873e+09 443283.396 5.59041829e-14 3.72712575e-12
+slope_at_least conditional, joint 0.636187821 0.31809391
+radius_at_least_stop conditional, joint 0 0
+chiral_at_a conditional, joint 0.0430724576 0.0215362288
+DeltaVEW restored, |Y slope|/S 118195312 39492.019
+Y derivative/S, ratio, kappa, curvature/H2 -1 1.26607058e-05 4.32932537e-20 0.00795327719
+Y derivative/S, ratio, kappa, curvature/H2 1 -1.26608661e-05 -4.32938019e-20 -0.00795317649

@@ -1,0 +1,3 @@
+# Additional challenge after the cutoff test
+
+A nonzero Higgs expectation during inflation leaves the top as a spectator even if every new fermion mass vanishes at Φ=0. Evaluate the purely gluonic three-loop comparison from LAW-0264 on the seven-flavor spectrum at g₃=.8, 1, 1.16, |m_t|=173 GeV and ±1% variation in its squared mass with all other inputs fixed. Test a reduced top threshold, solve for the critical top mass, compare the single D₁ coupling and the vanishing spectator limit. This is an exploratory comparison of a single diagram. Top Yukawa variation in a full theory changes other coefficients too.

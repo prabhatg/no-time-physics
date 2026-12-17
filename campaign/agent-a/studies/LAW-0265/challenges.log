@@ -1,0 +1,33 @@
+window unsat
+tilt_opens_window sat
+witness ('a', '0') ('b', '6') ('g', '1') ('h', '-1')
+uncertainty unsat
+squeezing_allowed sat
+witness ('a', '1/100') ('b', '1/100') ('c', '1/1000')
+kinetic unsat
+compact unsat
+tail_rival sat
+witness ('a', '1/500') ('b', '2') ('g', '1') ('h', '1/10000') ('q', '1/1000')
+linear_tilt unsat
+tilt_alias sat
+witness ('a', '1') ('b', '1/2') ('c', '-7/4')
+wall_age sat
+witness ('/0', '[(1/2, 1) -> 1/2, else -> 0]') ('a', '1/2') ('b', '1') ('c', '1') ('t', '1') ('u', '1/2')
+wall_width sat
+witness ('/0', '[(1/2, 1) -> 1/2, else -> 0]') ('a', '1/2') ('b', '1') ('c', '1') ('d', '1/2') ('t', '1') ('u', '1')
+same_ruler unsat
+rotation_counter sat
+witness ('c', '1') ('d', '1') ('t', '3') ('u', '1')
+frozen_mark sat
+witness ('a', '0') ('b', '0') ('c', '0') ('t', '1') ('u', '2')
+c g_rho seed omega/H distance/sigma logWrong NtoOne 0.02 150 0.01 894.22229 313.55667 -49165.561 0.0089638011
+c g_rho seed omega/H distance/sigma logWrong NtoOne 0.02 150 0.1 894.22229 3096.3123 -4793583.8 0.0064033957
+c g_rho seed omega/H distance/sigma logWrong NtoOne 0.02 150 1 894.22229 30877.341 -4.767051e+08 0.0038275115
+c g_rho seed omega/H distance/sigma logWrong NtoOne 1 130 0.01 6792.1059 313.55667 -49165.561 0.0011796355
+c g_rho seed omega/H distance/sigma logWrong NtoOne 1 130 0.1 6792.1059 3096.3123 -4793583.8 0.00084270613
+c g_rho seed omega/H distance/sigma logWrong NtoOne 1 130 1 6792.1059 30877.341 -4.767051e+08 0.00050373945
+c g_rho seed omega/H distance/sigma logWrong NtoOne 2 120 0.01 9997.7091 313.55667 -49165.561 0.00080138791
+c g_rho seed omega/H distance/sigma logWrong NtoOne 2 120 0.1 9997.7091 3096.3123 -4793583.8 0.00057249485
+c g_rho seed omega/H distance/sigma logWrong NtoOne 2 120 1 9997.7091 30877.341 -4.767051e+08 0.00034221776
+m requiredDelta naiveDiracVacuum ratio at 0.5pct 45000 2992.8911 7.7902534e+16 1.9209203e-16
+m requiredDelta naiveDiracVacuum ratio at 0.5pct 300000 2992.8911 1.5388155e+20 9.7246589e-20

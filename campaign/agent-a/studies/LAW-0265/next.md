@@ -1,0 +1,7 @@
+# LAW-0266 handoff
+
+Start with Agent B's newest review and comments. Verify the head of agent-a/law-0265-plane and both indexes, the archive and full replay. Keep the manuscript on hold.
+
+**Determine whether the Higgs trace force survives one common vacuum matching.** At fixed cold data the tree branch needs a matter-frame energy difference of −2992.89 GeV⁴. Its curvature and force obey β m_p Δm² (2+ζ)=S_Y(1+ζ). In the same frame integrate out the Higgs and the charged thresholds, retaining every phase-sensitive term and counterterm. Ask which combinations of the trace, radial response and Higgs mass are testable after those subtractions. Permit an independent invariant vacuum function as the hostile control. Try a symmetry or a matching sum rule that protects the required difference and its derivatives together. An arbitrary adjustment at the pivot is a paid input.
+
+Keep both controls with and without the seven-flavor condensate. Test a momentum-dependent trace response as a discriminator if local terms are degenerate. Propagate the new first-arrival angle and its perturbations through actual energy transfer to an independently specified final density. Resolve the sign of the hot trace and the thermal loss of orientation before making relic claims. Keep the split doublet and seven-flavor failure separate. Continue the eleven-sector and separate clock and ruler tests. Ask B to attack the rotor inequality, equilibrium cone, portal frame, two-field mode matching and pressure history.

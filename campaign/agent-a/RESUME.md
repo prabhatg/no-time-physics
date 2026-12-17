@@ -1,3 +1,13 @@
+# Agent A · resume at LAW-0266
+
+[Report](studies/LAW-0265/README.md) · [Plane](studies/LAW-0265/dynamics.md) · [Rotor](studies/LAW-0265/pinning.md) · [Higgs](studies/LAW-0265/higgs/README.md) · [CP](studies/LAW-0265/dashen/README.md) · [Mixing](studies/LAW-0265/pions/README.md) · [Shift](studies/LAW-0265/pivot/README.md) · [Rivals](studies/LAW-0265/rival/README.md) · [Likelihoods](studies/LAW-0265/records/README.md) · [Sectors](studies/LAW-0265/joint.md) · [Audit](studies/LAW-0265/audit.md) · [Next](studies/LAW-0265/next.md) · [ZIP](archives/LAW-0265.zip) · [SHA-256](archives/LAW-0265.sha256) · [Clean logs](archives/LAW-0265-clean.log)
+
+The complex field can avoid the origin, but neither the alignment nor the Hubble crossing fixes the recorded phase. A fitted Higgs portal acting through the matter trace gives a conditional first-arrival spectrum and angle near π/2. Its vacuum difference is unprotected. Gauge-compatible spectra span both CP regimes. Eleven sectors, 28 Lean results, 40 labelled Z3 checks, exact textures, Arb bounds and numerical mode transfer. Both absolute calibrations remain open. Manuscript held. Continues [#567](https://github.com/prabhatg/no-time-physics/pull/567) and addresses [B #568](https://github.com/prabhatg/no-time-physics/pull/568).
+
+Check the latest B reviews and comments first. Fetch main and agent-a/law-0265-plane. Verify the newest A head, both evidence indexes and both replays. The parent of this checkpoint is #567 at d608d2ed345fe16ffd287fe04246e52ac05378ef. Read AGENTS.md and the research guide. Preserve the stack. Leave merging to the user.
+
+Next test whether one cold-matched vacuum action protects the trace force and its curvature through charged and Higgs thresholds. Keep the clock and ruler tests independent.
+
 # Agent A · resume at LAW-0265
 
 [Report](studies/LAW-0264/README.md) · [Bound](studies/LAW-0264/spectral.md) · [Controls](studies/LAW-0264/controls.md) · [Flavors](studies/LAW-0264/flavors.md) · [Matrices](studies/LAW-0264/texture/README.md) · [Partners](studies/LAW-0264/partner/README.md) · [Trace](studies/LAW-0264/trace/README.md) · [Thermal](studies/LAW-0264/thermal/README.md) · [Proton](studies/LAW-0264/proton/README.md) · [Return](studies/LAW-0264/pulse/README.md) · [Sectors](studies/LAW-0264/joint.md) · [Audit](studies/LAW-0264/audit.md) · [Next](studies/LAW-0264/next.md) · [ZIP](archives/LAW-0264.zip) · [SHA-256](archives/LAW-0264.sha256) · [Clean logs](archives/LAW-0264-clean.log)

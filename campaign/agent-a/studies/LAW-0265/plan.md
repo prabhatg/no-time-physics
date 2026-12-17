@@ -1,0 +1,13 @@
+# LAW-0265 · Can a quantum condensate stay on the wrong side of the chiral potential?
+
+Parent #567 at d608d2ed345fe16ffd287fe04246e52ac05378ef. At first check no review yet of #567 and main still B #566. Manuscript remains on hold. Unification first.
+
+## Mechanism and forecast
+
+Inherit the real X trajectory of LAW-0261 with G=1555848.307 GeV, a=.002030978105 GeV, b=.01755384599, M=2.435e18 GeV, f²=.938272 M, H=G²/(√3 M), S=3H²a. Set x=X/a. Use the bounded LAW-0264 DUUQQL gauge example with masses D and both Q at 45 TeV and U at 300 TeV. Test exact light chiral symmetry at zero except for gauge interactions, an aligned cold vacuum and a retained identity orientation on X<0. Use U∈SU(7), canonical F² tr ∂U†∂U/4 and leading real mass potential −Σ X Re tr(y U). Lock the anomalous common phase. Use an off-diagonal generator between the identical U copies neutral to gauge and orthogonal to the imaginary scalar mixing at quadratic order. Compare a one-flavor model without this nonsinglet, the equilibrium cusp, an explicitly pinned rival and a shifted pivot. No inference that a small-curvature inflation solution was derived.
+
+Forecast failure of simultaneous narrow preparation for the inherited negative approach, even if Σ is freely raised to give the required force. Use a local comoving cell of initial physical volume H⁻³ as a specified periodic homogeneous-mode model. Require rms angle ≤.1 radians at each end of x=−.5 to −.25. Compare elapsed e-folds, Hubble drag, unstable mass, EFT validity mπ<4πF and chiral small mass m_U(X)<.1Λ₇. Test F/Λ₇ around 1, range .1 to 100, at Λ₇=1.04791e−5 GeV. Test a larger box, finite momentum, natural Σ=Λ₇³, suppression, prepared squeezed states and longer intervals within |x|≤2. Seek a two-time canonical uncertainty bound for the linearized motion, a classical nonlinear first-exit comparison, and energy or initial-state restrictions. Treat compact quantum dynamics and backreaction separately. Use Lean for reductions, Arb for rigorous bounds, Z3 for countermodels. Report surviving regions, not just exclusions.
+
+## Tests across sectors
+
+Retain ten sectors and dark matter. Compare inherited weak and gauge predictions, the absence of an odd singlet and impact on relics. Test time from clock records and distance from spatial records independently, with an explicit matched metric rival. Ask independent internal reviewers to attack gauge lifting, a refit bypassing the negative side and a paid stabilizer. Freeze further tests separately or label exploratory. No direct cosmological data likelihood unless an observable transfer is supplied.
