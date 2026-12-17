@@ -1,0 +1,3 @@
+# After first scores
+
+The first run stopped on a nonpositive gain in the free-curvature scan far from the optimum. Use nonnegative least squares for those evaluations, unchanged data. Inspect both random and common gap uncertainties reduced by 2, 5, 10, 20, 50, and 100 while leaving curvature fixed, then reduce curvature as well. Compare λ=35.63, 36.33 and 36.80 at a flat ten-fold calibration improvement. Distinguish local historical-error-weight design from independent repeats. Bound sensitivity of the main precision factors to freezing the slope at the alternative rather than Newton. Check shifts against their assumed scale by replaying a noiseless null rival in the full exponential at its fitted gaps. Exploratory.

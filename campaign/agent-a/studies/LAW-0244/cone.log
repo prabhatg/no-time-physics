@@ -1,0 +1,19 @@
+runs 95 gap 46.2 3036.3 gap sigma 0.7 1.2
+radial recurrence vs quadrature ok
+omega2 k2 reference swap 0 1 13/10 13/10
+omega2 k2 reference swap 1/2 0 22/7 22/7
+omega2 k2 reference swap 1/2 1 14/9 28/15
+vacuum ratio m/E length um rho ratio 2.42480992 88.092402 34.5709091
+R0/m2 at stated vacuum scale 5.75708573e-61
+fixed precision calibration IlogSpeed_fixed floated fixed_vertex sigmas 1 1 9.69861052 0.124734558 1.7984723 0.321103649 2.83143505 0.745672494
+fixed precision calibration IlogSpeed_fixed floated fixed_vertex sigmas 6 10 349.149979 4.49044408 64.7450028 0.0535172748 0.471905842 0.124278749
+gap precision calibration IlogSpeed_fixed floated fixed_vertex sigmas 1 1 8.71067583 0.114529416 1.6246379 0.338823929 2.95489108 0.784551957
+gap precision calibration IlogSpeed_fixed floated fixed_vertex sigmas 6 10 334.999856 4.34791841 62.2615202 0.0546358482 0.479578061 0.126733124
+soft precision calibration IlogSpeed_fixed floated fixed_vertex sigmas 1 1 8.69608967 0.114152898 1.62085601 0.339107969 2.95976022 0.785466708
+soft precision calibration IlogSpeed_fixed floated fixed_vertex sigmas 6 10 334.790725 4.34253849 62.2074497 0.05465291 0.47987504 0.12678819
+free precision calibration IlogSpeed_fixed floated fixed_vertex sigmas 1 1 1.87448258 0.0341540048 0.221408837 0.73039753 5.41102054 2.1252133
+free precision calibration IlogSpeed_fixed floated fixed_vertex sigmas 6 10 71.4115979 1.28814875 8.38426697 0.118335656 0.881083344 0.345356354
+band edge L soft IlogSpeed_fixed floated fixed_vertex 35.493293 7.70070073 0.0976467814 1.50613794
+band edge L soft IlogSpeed_fixed floated fixed_vertex 36.9646888 9.49576514 0.127974936 1.70475436
+range abs95 pos95 35.493293 1.37556267 1.6773939
+range abs95 pos95 36.9646888 1.18046789 1.43516268

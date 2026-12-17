@@ -1,0 +1,60 @@
+runs 95 gap 46.2 3036.3 gap sigma 0.7 1.2
+radial recurrence vs quadrature ok
+normalized Newton curvature 72, gain 6.1686664e-05 1.2665156e-06 7.1384457e-07 0.98676025 1.0178174 1.0203922
+fixed Newton 282.46794
+fixed lambda alphaBest sigmaLin minChi dChiThird dChiUnitFromBest 14 72.42969 43.334843 279.69561 -0.025548632 2.69604
+fixed lambda alphaBest sigmaLin minChi dChiThird dChiUnitFromBest 16 30.67672 18.220085 279.6566 -0.060994695 2.6303737
+fixed lambda alphaBest sigmaLin minChi dChiThird dChiUnitFromBest 35.63 0.71496377 0.39335158 279.21318 -2.3333947 0.50740359
+fixed lambda alphaBest sigmaLin minChi dChiThird dChiUnitFromBest 36.329611 0.66922418 0.36769678 279.20526 -2.4465077 0.78052991
+fixed lambda alphaBest sigmaLin minChi dChiThird dChiUnitFromBest 36.8 0.64095437 0.35186668 279.20025 -2.5205439 1.0029478
+fixed lambda alphaBest sigmaLin minChi dChiThird dChiUnitFromBest 38.6 0.54824972 0.30010958 279.18335 -2.7843691 2.17099
+fixed critical delta6.2 42.160243
+fixed factor for 35.63 central 36.8 centralCut52 5.9193555 5.5348101 5.2975448 5.5590151
+gap Newton 278.51826
+gap lambda alphaBest sigmaLin minChi dChiThird dChiUnitFromBest 14 67.31645 45.680367 276.36191 -0.021373071 2.0925522
+gap lambda alphaBest sigmaLin minChi dChiThird dChiUnitFromBest 16 28.352424 19.231867 276.36143 -0.050594812 2.0068576
+gap lambda alphaBest sigmaLin minChi dChiThird dChiUnitFromBest 35.63 0.65209211 0.41588866 276.09321 -1.8493276 0.67699128
+gap lambda alphaBest sigmaLin minChi dChiThird dChiUnitFromBest 36.329611 0.61036695 0.38872038 276.08678 -1.9340905 0.97014109
+gap lambda alphaBest sigmaLin minChi dChiThird dChiUnitFromBest 36.8 0.58458021 0.37195617 276.08266 -1.9890245 1.2028841
+gap lambda alphaBest sigmaLin minChi dChiThird dChiUnitFromBest 38.6 0.50002806 0.31714413 276.06841 -2.1800278 2.3839667
+gap critical delta6.2 42.097075
+gap factor for 35.63 central 36.8 centralCut52 39.598294 34.079366 30.583756 37.009277
+soft Newton 278.51295
+soft lambda alphaBest sigmaLin minChi dChiThird dChiUnitFromBest 14 67.299309 45.692827 276.359 -0.021353045 2.0902191
+soft lambda alphaBest sigmaLin minChi dChiThird dChiUnitFromBest 16 28.345788 19.23775 276.35856 -0.050545158 2.0045659
+soft lambda alphaBest sigmaLin minChi dChiThird dChiUnitFromBest 35.63 0.65220069 0.41615764 276.09033 -1.8472171 0.67583119
+soft lambda alphaBest sigmaLin minChi dChiThird dChiUnitFromBest 36.329611 0.61048065 0.38897736 276.08388 -1.9318965 0.96850129
+soft lambda alphaBest sigmaLin minChi dChiThird dChiUnitFromBest 36.8 0.58469701 0.3722057 276.07975 -1.9867794 1.200862
+soft lambda alphaBest sigmaLin minChi dChiThird dChiUnitFromBest 38.6 0.50015477 0.31736905 276.06544 -2.1776337 2.3799713
+soft critical delta6.2 42.104757
+soft factor for 35.63 central 36.8 centralCut52 63.22798 47.933293 39.446192 58.809441
+free Newton 276.66542
+free lambda alphaBest sigmaLin minChi dChiThird dChiUnitFromBest 14 57.627111 63.680156 275.91253 -0.0075488061 0.73032203
+free lambda alphaBest sigmaLin minChi dChiThird dChiUnitFromBest 16 24.545073 27.942664 275.93798 -0.016964087 0.67694509
+free lambda alphaBest sigmaLin minChi dChiThird dChiUnitFromBest 35.63 0.74449206 0.85796271 275.70269 -0.60111356 0.22104287
+free lambda alphaBest sigmaLin minChi dChiThird dChiUnitFromBest 36.329611 0.70436398 0.81113663 275.69022 -0.63664029 0.35344532
+free lambda alphaBest sigmaLin minChi dChiThird dChiUnitFromBest 36.8 0.67946716 0.78212538 275.68184 -0.66069172 0.46759953
+free lambda alphaBest sigmaLin minChi dChiThird dChiUnitFromBest 38.6 0.59725965 0.68659628 275.64982 -0.75323791 1.1503447
+free critical delta6.2 43.255115
+free factor for 35.63 central 36.8 centralCut52 84.130445 75.510652 70.354593 80.706091
+original fractions 0.65263158 0.13684211 0.084210526 0.12631579
+soft fractions then factor 35.63 central 36.8 0.47938592 0.071431402 0.25868284 0.19049984 61.076921 46.050462 37.512038
+free fractions then factor 35.63 central 36.8 0.33513715 0.025 0.57828146 0.06158139 74.060697 65.736268 60.86506
+gap improvement, factors gap soft free 2 9.234435 9.4772852 38.893516
+all calibration improvement, factors soft 2 9.3440895
+gap improvement, factors gap soft free 5 5.973303 6.0414641 12.86072
+all calibration improvement, factors soft 5 5.9791394
+gap improvement, factors gap soft free 10 5.6410975 5.696153 10.871412
+all calibration improvement, factors soft 10 5.6422715
+all calibration x10, soft at 35.63 central 36.8 6.0512533 5.6422715 5.3915656
+gap x10, free at 35.63 central 36.8 11.686467 10.871412 10.373822
+gap improvement, factors gap soft free 20 5.5611947 5.6132705 10.425281
+all calibration improvement, factors soft 20 5.5614717
+gap improvement, factors gap soft free 50 5.5390235 5.5902841 10.303095
+all calibration improvement, factors soft 50 5.5390671
+gap improvement, factors gap soft free 100 5.5358632 5.587008 10.285727
+all calibration improvement, factors soft 100 5.535874
+use alternative slope gap soft free 35.450917 53.336191 78.216877
+gap null mimic maxAbsDeltaUm commonUm maxB72 linear nonlinearTorque penalty nonlinearTotal 0.61591913 -0.22209977 1.8968827e-15 5.021446 3.2639446 3.791888 5.0031739
+soft null mimic maxAbsDeltaUm commonUm maxB72 linear nonlinearTorque penalty nonlinearTotal 0.82163306 -0.39109515 0.004183114 4.9919347 2.3807683 4.390704 4.994631
+free null mimic maxAbsDeltaUm commonUm maxB72 linear nonlinearTorque penalty nonlinearTotal 0.49132836 -0.13132506 0.065362166 4.6877493 4.5785653 2.8133973 5.3738686

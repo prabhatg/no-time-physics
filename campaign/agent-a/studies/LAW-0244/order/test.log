@@ -1,0 +1,97 @@
+turn 10000 6209.2127384 6209.2127385
+outer 10000 223 237 243 257
+outer overlap unsat
+inner 10000 35 85
+inner overlap unsat
+turn 13000 8071.97655992 8071.97656005
+outer 13000 2899/10 3081/10 3159/10 3341/10
+outer overlap unsat
+inner 13000 91/2 221/2
+inner overlap unsat
+long short same sat
+missing short path delay 17/5000
+four match sat
+fifth match unsat
+rival affine and amplitudes -11/9 1/6 2/9 2
+gap 0 1 1
+gap 1 1/2 1/2
+gap 2 1/4 1/4
+gap 3 1/8 1/8
+gap 4 1/16 5/64
+noise extreme unsat
+noisy tie unsat
+quadratic rescue sat
+quadratic coefficients and amplitudes -85/27 47/72 -1/24 4/27 4
+step um, two way fs, line THz 25.1817676 167.994671 1.31334881
+THz,round trips,marks,dx,dz 100.0 1 16.799467 0.082597706 0.043052394
+THz,round trips,marks,dx,dz 100.0 1000 16799.467 0.00015184311 7.5927319e-05
+THz,round trips,marks,dx,dz 120.0 1 20.15936 0.068842974 0.03563399
+THz,round trips,marks,dx,dz 120.0 1000 20159.36 0.00013808838 6.9048956e-05
+slab R T U total relative 1 1 1 1.70882279
+slab R T U total relative 0.1 0.25 2 1.71426863
+slab R T U total relative 2 1 10 2.69224817
+mask 0 sat
+mask 1 sat
+mask 2 sat
+mask 3 sat
+mask 4 sat
+mask 5 sat
+mask 6 sat
+mask 7 unsat
+mask 8 sat
+mask 9 sat
+mask 10 sat
+mask 11 sat
+mask 12 sat
+mask 13 unsat
+mask 14 unsat
+mask 15 unsat
+mask 16 sat
+mask 17 sat
+mask 18 sat
+mask 19 unsat
+mask 20 sat
+mask 21 sat
+mask 22 unsat
+mask 23 unsat
+mask 24 sat
+mask 25 unsat
+mask 26 unsat
+mask 27 unsat
+mask 28 unsat
+mask 29 unsat
+mask 30 unsat
+mask 31 unsat
+mask 32 sat
+mask 33 sat
+mask 34 sat
+mask 35 unsat
+mask 36 sat
+mask 37 unsat
+mask 38 sat
+mask 39 unsat
+mask 40 sat
+mask 41 unsat
+mask 42 unsat
+mask 43 unsat
+mask 44 unsat
+mask 45 unsat
+mask 46 unsat
+mask 47 unsat
+mask 48 sat
+mask 49 unsat
+mask 50 unsat
+mask 51 unsat
+mask 52 unsat
+mask 53 unsat
+mask 54 unsat
+mask 55 unsat
+mask 56 sat
+mask 57 unsat
+mask 58 unsat
+mask 59 unsat
+mask 60 unsat
+mask 61 unsat
+mask 62 unsat
+mask 63 unsat
+connected/minimal 38 16
