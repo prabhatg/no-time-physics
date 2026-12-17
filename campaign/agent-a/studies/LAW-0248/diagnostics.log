@@ -1,0 +1,46 @@
+Npivot Ntoexit phiGeV As effective_r 19.79382446 26.18339658 3088269928 6.201603426e-45 1.500144295e-18
+dlogG dN dlogC dlogB_at_fixed_Y131 S/zeta beta max_fraction_if_same_tilt 0.001 -0.05957695 -1.656140261 0.1036652341 27.79833914 0.998707589 0.001109300839
+Gaussian_log_rate_only_fNL 18.80592529
+dlogG dN dlogC dlogB_at_fixed_Y131 S/zeta beta max_fraction_if_same_tilt 0.0005 -0.059577 -1.656132461 0.1036651303 27.79818488 0.9987075747 0.001109306995
+Gaussian_log_rate_only_fNL 18.78241862
+relax stop log_shift dx depth YB f_needed_signed_GeV 130 -1.9 0.04 601885.9731 -3.00014981e-19 -8396971020
+relax stop log_shift dx depth YB f_needed_signed_GeV 130 -1.9 0.02 601904.2884 -3.000157358e-19 -8396992146
+relax stop log_shift dx depth YB f_needed_signed_GeV 130 0 0.04 4024146.082 -1.612472869e-19 -4513070616
+relax stop log_shift dx depth YB f_needed_signed_GeV 130 0 0.02 4024268.536 -1.612460061e-19 -4513034769
+relax stop log_shift dx depth YB f_needed_signed_GeV 130 1.9 0.04 26905015.93 7.379438615e-20 2065394601
+relax stop log_shift dx depth YB f_needed_signed_GeV 130 1.9 0.02 26905834.64 7.379639194e-20 2065450740
+relax stop log_shift dx depth YB f_needed_signed_GeV 125 -1.9 0.04 601885.9272 -2.996267506e-19 -8386105030
+relax stop log_shift dx depth YB f_needed_signed_GeV 125 -1.9 0.02 601904.2846 -2.996275011e-19 -8386126036
+relax stop log_shift dx depth YB f_needed_signed_GeV 125 0 0.04 4024145.775 -1.594359174e-19 -4462373090
+relax stop log_shift dx depth YB f_needed_signed_GeV 125 0 0.02 4024268.511 -1.59434613e-19 -4462336582
+relax stop log_shift dx depth YB f_needed_signed_GeV 125 1.9 0.04 26905013.87 7.701927315e-20 2155654369
+relax stop log_shift dx depth YB f_needed_signed_GeV 125 1.9 0.02 26905834.47 7.7021301e-20 2155711126
+relax stop log_shift dx depth YB f_needed_signed_GeV 120 -1.9 0.04 601885.947 -2.996250014e-19 -8386056074
+relax stop log_shift dx depth YB f_needed_signed_GeV 120 -1.9 0.02 601904.285 -2.996257511e-19 -8386077056
+relax stop log_shift dx depth YB f_needed_signed_GeV 120 0 0.04 4024145.908 -1.594377627e-19 -4462424739
+relax stop log_shift dx depth YB f_needed_signed_GeV 120 0 0.02 4024268.514 -1.594364599e-19 -4462388273
+relax stop log_shift dx depth YB f_needed_signed_GeV 120 1.9 0.04 26905014.76 7.685421461e-20 2151034627
+relax stop log_shift dx depth YB f_needed_signed_GeV 120 1.9 0.02 26905834.49 7.685623778e-20 2151091253
+m range_um abs95 gap 4 49.3317451 0.43724417 1.31173251
+m range_um abs95 gap 5 39.46539608 0.9225785686 2.767735706
+m range_um abs95 gap 6 32.88783007 1.862987466 5.588962397
+S_final/S_EW_heating 56.01510239
+weak freezeout proxies critical_T_MeV n_p_freeze_ratio
+0 0.8 0.1986422124
+0.74683 1.032332754 0.2857885364
+fixed cold_logL_proxy -2.049241101e+17
+fine cold_logL_proxy -2.049241094e+17
+fixed4 cold_logL_proxy -4.299373094e+20
+scaled4 cold_logL_proxy -7.313875172e+20
+fixed6 cold_logL_proxy -8.604820981e+13
+scaled6 cold_logL_proxy -3.878327214e+13
+mod0.001 cold_logL_proxy -2.042460931e+17
+mod-0.001 cold_logL_proxy -2.056036256e+17
+mod0.0005 cold_logL_proxy -2.045849143e+17
+mod-0.0005 cold_logL_proxy -2.052636773e+17
+seed cold_logL_proxy -2.049238622e+17
+twice cold_logL_proxy -6.996603261e+15
+eos-1 cold_logL_proxy -2.056031215e+17
+eos1 cold_logL_proxy -2.042507104e+17
+wide cold_logL_proxy -2.0497611e+17
+CMB_logAs_logL_proxy -17073744

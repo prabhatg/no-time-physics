@@ -1,3 +1,9 @@
+# Unification status · LAW-0248
+
+[Report](campaign/agent-a/studies/LAW-0248/README.md) · [Dynamics](campaign/agent-a/studies/LAW-0248/dynamics.md) · [Triggers](campaign/agent-a/studies/LAW-0248/triggers/README.md) · [Perturbations](campaign/agent-a/studies/LAW-0248/pivot/README.md) · [Tests](campaign/agent-a/studies/LAW-0248/tests.md) · [Pressure](campaign/agent-a/studies/LAW-0248/pressure/README.md) · [Interference](campaign/agent-a/studies/LAW-0248/overlap/README.md) · [Sectors](campaign/agent-a/studies/LAW-0248/joint.md) · [Audit](campaign/agent-a/studies/LAW-0248/audit.md) · [Next](campaign/agent-a/studies/LAW-0248/next.md) · [Evidence](docs/evidence-law-0248.md)
+
+An autonomous hilltop reaches 266 GeV and produces 15.5% more comoving entropy after cooling through 170 GeV. The 5 meV benchmark overproduces the cold target 6.40 million times. A conditional bound carries the failure through QCD. The direct fermion decay is closed, the CMB spectrum fails, and the minimal baryon yield vanishes. A bounded hybrid cannot release promptly. A quartic curvature trigger fails the final tensor sign. Coherent interference explains the earlier mass shift. A new fitted pressure matches even three hot trace readings. Eleven sectors, 37 Lean checks, 49 Z3 queries. Manuscript held.
+
 # Unification status · LAW-0247
 
 [Report](campaign/agent-a/studies/LAW-0247/README.md) · [Pressure](campaign/agent-a/studies/LAW-0247/pressure.md) · [Preparation](campaign/agent-a/studies/LAW-0247/preparation.md) · [Sectors](campaign/agent-a/studies/LAW-0247/joint.md) · [Review](campaign/agent-a/studies/LAW-0247/audit.md) · [Next](campaign/agent-a/studies/LAW-0247/next.md) · [Evidence](docs/evidence-law-0247.md)

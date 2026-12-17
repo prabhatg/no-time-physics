@@ -1,0 +1,3 @@
+# Matched order test
+
+Adopt the same EW and QCD scales and q range as LAW-0247. Add the scale logs of the g⁷ QCD pressure, vary its boundary constant by ±10,000 in the same normalization as p₆ (synthetic, about the size of the log coefficient). Add the thermal Higgs condensate and vacuum terms through the explicit three-loop condensate expression with leading dimensional reduction inputs, running the Higgs mass and vacuum at one loop. Recenter this correction at the nominal scale, zero new constants to keep the same underlying table. Check all s in [−1,1]. Compare W with .021 for the old fitted cases. A narrow result here remains a statement about chosen correlated variations. Report the direct unsubtracted result too.
