@@ -1,0 +1,45 @@
+noise unsat
+null unsat
+drift sat
+[b = 1,
+ y = 1/2,
+ x = 1,
+ a = 1/4,
+ /0 = [(1/4, 1) -> 1/4, else -> 0]]
+loss unsat
+bias sat
+[b = 1,
+ c = 1,
+ d = 1/2,
+ a = 1/2,
+ /0 = [(1/2, 1) -> 1/2, else -> 0]]
+128
+Newton,scalar,difference Ca40 [6.5000588728e-11 +/- 3.49e-22] [1.528894e-12 +/- 4.55e-19] [4.33378e-13 +/- 1.33e-19]
+Newton,scalar,difference Ca48 [7.8000706474e-11 +/- 1.84e-23] [1.840314e-12 +/- 7.38e-19] [5.21653e-13 +/- 5.60e-19]
+log product, spacing and fractional density budgets [-0.00614 +/- 1.29e-6] [2.423e-8 +/- 3.34e-12] [0.0003070 +/- 6.44e-8]
+per second difference tolerance, individual signal setting, fractional clock tolerance [2.217e-17 +/- 5.97e-21] [5.54e-18 +/- 4.00e-21] [6.94e-8 +/- 3.79e-11]
+R residual, worst linear log effect [0.040000000000 +/- 1e-17] [8.0098535475e-18 +/- 3.64e-29] [0.0002957179 +/- 9.18e-11]
+R residual, worst linear log effect [0.10000000000 +/- 1e-16] [5.1263062704e-19 +/- 2.33e-30] [1.892595e-5 +/- 6.52e-12]
+eff,powerW,SQL and thermal coefficients 1.0000000000 [0.025052565845 +/- 2.08e-13] [4.1632826611e-29 +/- 1.79e-40] [6.9398988089e-24 +/- 3.78e-35]
+duration s, years, SNR yearly [5.15e+4 +/- 40.6] [0.001634 +/- 5.60e-7] [74.2 +/- 0.0284]
+duration s, years, SNR yearly [8.59e+9 +/- 3.23e+6] [2.72e+2 +/- 0.435] [0.1818 +/- 4.35e-5]
+required Q at 4K [2.728e+8 +/- 7.91e+4]
+eff,powerW,SQL and thermal coefficients 0.25000000000 [0.050105131690 +/- 4.16e-13] [8.3265653222e-29 +/- 3.58e-40] [6.9398988089e-24 +/- 3.78e-35]
+duration s, years, SNR yearly [1.031e+5 +/- 75.7] [0.00327 +/- 3.12e-6] [52.48 +/- 7.34e-3]
+duration s, years, SNR yearly [8.59e+9 +/- 3.18e+6] [2.72e+2 +/- 0.437] [0.1818 +/- 4.41e-5]
+required Q at 4K [2.73e+8 +/- 3.27e+5]
+192
+Newton,scalar,difference Ca40 [6.5000588728e-11 +/- 3.49e-22] [1.528894e-12 +/- 4.55e-19] [4.33378e-13 +/- 1.33e-19]
+Newton,scalar,difference Ca48 [7.8000706474e-11 +/- 1.84e-23] [1.840314e-12 +/- 7.38e-19] [5.21653e-13 +/- 5.60e-19]
+log product, spacing and fractional density budgets [-0.00614 +/- 1.29e-6] [2.423e-8 +/- 3.34e-12] [0.0003070 +/- 6.44e-8]
+per second difference tolerance, individual signal setting, fractional clock tolerance [2.217e-17 +/- 5.97e-21] [5.54e-18 +/- 4.00e-21] [6.94e-8 +/- 3.79e-11]
+R residual, worst linear log effect [0.040000000000 +/- 3e-17] [8.0098535475e-18 +/- 3.64e-29] [0.0002957179 +/- 9.18e-11]
+R residual, worst linear log effect [0.10000000000 +/- 1e-16] [5.1263062704e-19 +/- 2.33e-30] [1.892595e-5 +/- 6.52e-12]
+eff,powerW,SQL and thermal coefficients 1.0000000000 [0.025052565845 +/- 2.08e-13] [4.1632826611e-29 +/- 1.79e-40] [6.9398988089e-24 +/- 3.78e-35]
+duration s, years, SNR yearly [5.15e+4 +/- 40.6] [0.001634 +/- 5.60e-7] [74.2 +/- 0.0284]
+duration s, years, SNR yearly [8.59e+9 +/- 3.23e+6] [2.72e+2 +/- 0.435] [0.1818 +/- 4.35e-5]
+required Q at 4K [2.728e+8 +/- 7.91e+4]
+eff,powerW,SQL and thermal coefficients 0.25000000000 [0.050105131690 +/- 4.16e-13] [8.3265653222e-29 +/- 3.58e-40] [6.9398988089e-24 +/- 3.78e-35]
+duration s, years, SNR yearly [1.031e+5 +/- 75.7] [0.00327 +/- 3.12e-6] [52.48 +/- 7.34e-3]
+duration s, years, SNR yearly [8.59e+9 +/- 3.18e+6] [2.72e+2 +/- 0.437] [0.1818 +/- 4.41e-5]
+required Q at 4K [2.73e+8 +/- 3.27e+5]

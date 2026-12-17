@@ -1,0 +1,3 @@
+# Instrument challenge after central values
+
+Allow source edge clearance ≥1 mm over the foil, gap jitter ≤1 nm, 10 ppm step-to-step dwell-time variation, and additive error ≤1e−15 m/s² on each inferred reading. Demand disjoint positive-pair versus arbitrary one-pole fits for the central benchmark under a total per-reading uncertainty 2.5e−15 on both hypotheses. Assume uniform rigid sources, a common readout scale and independent bound on residual baseline nonlinearity. Try to fake the fifth reading by an unrecorded final change of dwell or final gap, retaining the first four. Estimate shot-noise cost of a momentum readout, ignoring classical noise. Spatial steps, integration clocks and gains must all be identified as inputs or counted records.

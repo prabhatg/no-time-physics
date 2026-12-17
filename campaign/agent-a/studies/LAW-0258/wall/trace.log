@@ -1,0 +1,13 @@
+static unsat
+zero_interface unsat
+drop_trace sat
+[j = 1/32, d = 1, v = 1/2]
+universalnull unsat
+128 j a staticExcess linearStatic [0.00018749318095 +/- 4.17e-15] [0.0026874854240 +/- 1.27e-14] [64.304270733 +/- 2.20e-11] [64.304469832 +/- 2.70e-10]
+128 v directEnergy fractionalChange combinedEta combinedRest upperRelativeError 0.50000000000 [1.7311357657 +/- 3.54e-11] [0.039372136049 +/- 3.30e-13] [3.2925785751e-12 +/- 2.72e-23] [0.81375310465 +/- 3.48e-13] [0.0012917209560 +/- 2.25e-14]
+128 v directEnergy fractionalChange combinedEta combinedRest upperRelativeError [0.90000000000 +/- 3e-16] [2.3388042429 +/- 1.29e-11] [0.0082632878128 +/- 2.23e-14] [1.0348658184e-11 +/- 3.69e-22] [0.66874491291 +/- 8.55e-13] [0.00020049125266 +/- 1.19e-15]
+128 v directEnergy fractionalChange combinedEta combinedRest upperRelativeError [0.99000000000 +/- 3e-16] [6.1937656004 +/- 6.00e-12] [0.0058529948193 +/- 8.78e-15] [1.2491942366e-11 +/- 3.08e-22] [0.39166909666 +/- 2.77e-12] [5.3618512107e-5 +/- 4.72e-16]
+192 j a staticExcess linearStatic [0.00018749318095 +/- 4.17e-15] [0.0026874854240 +/- 1.27e-14] [64.304270733 +/- 2.20e-11] [64.304469832 +/- 2.70e-10]
+192 v directEnergy fractionalChange combinedEta combinedRest upperRelativeError 0.50000000000 [1.7311357657 +/- 3.54e-11] [0.039372136049 +/- 3.30e-13] [3.2925785751e-12 +/- 2.72e-23] [0.81375310465 +/- 3.48e-13] [0.0012917209560 +/- 2.25e-14]
+192 v directEnergy fractionalChange combinedEta combinedRest upperRelativeError [0.90000000000 +/- 3e-16] [2.3388042429 +/- 1.29e-11] [0.0082632878128 +/- 2.23e-14] [1.0348658184e-11 +/- 3.69e-22] [0.66874491291 +/- 8.55e-13] [0.00020049125266 +/- 1.19e-15]
+192 v directEnergy fractionalChange combinedEta combinedRest upperRelativeError [0.99000000000 +/- 3e-16] [6.1937656004 +/- 6.00e-12] [0.0058529948193 +/- 8.78e-15] [1.2491942366e-11 +/- 3.08e-22] [0.39166909666 +/- 2.77e-12] [5.3618512107e-5 +/- 4.72e-16]

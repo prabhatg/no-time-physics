@@ -1,0 +1,3 @@
+# Post-score pressure attack
+
+Two trace reversals appeared in the low-plasma stress at rates 10 and 100, with many turns of the compact angle. Challenge the homogeneous relic by integrating perturbations about those same trajectories. Keep local stress fixed, use test fields, no metric or plasma perturbations. At comoving k/H₀=1,10,30,100,300,1000,3000,10000,30000 and a zero mode, start a normalized pair of WKB quadratures and measure rms angle per log k against one radian. Flag breakdown if any reaches one. Compare central trace at rate 100 and rerun with doubled substeps. This is a stability diagnostic, not CMB initial data. Treat entropy and cold proxies beyond breakdown as failed predictions.

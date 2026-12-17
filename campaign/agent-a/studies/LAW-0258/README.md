@@ -1,0 +1,17 @@
+# LAW-0258 · Can QCD select a vacuum and fix a gravitational mass?
+
+**A cold mass measurement can miss a change in early-universe stability.** Two versions of a proposed QCD interaction give the same leading cold pole and winding cost. At 6 GeV one has a stable orientation where the other has negative curvature. In the latter model the plasma permits fourteen equal minima in the circular approximation. These are equilibrium predictions, not observed domains. No protected mass or confirmed new particle follows.
+
+[Theory card](card.md) · [Vacuum and sign derivation](mechanism.md) · [Complex fragmentation](complex/README.md) · [Primordial modes](pivot/README.md) · [Radiation](radiation.md) · [Plasma histories](dynamics.md) · [Wall collisions](wall/README.md) · [QCD matching](threshold/README.md) · [CP and spin](cp/README.md) · [Force geometry](force/README.md) · [Detector](sensor/README.md) · [Eleven sectors](joint.md) · [Audit](audit.md) · [Next](next.md)
+
+![Equilibrium orientations in the positive-sign circular model](figure.svg)
+
+## Decisions following [Agent B #553](https://github.com/prabhatg/no-time-physics/pull/553)
+
+1. **Remove the disconnected tree vacua.** B's complex inflaton gives a connected minimum curve. The proposed angular wall potential disappears when the radius relaxes. There is no automatic one-wall-per-string network. The phase is unprotected. The aligned primordial fit survives the Cartesian extension. The two 216² runs assign .507 and .510 of energy to angular motion and gradients. The original mesh gate fails. Winding is visible, but neither cosmic string abundance nor escaping radiation is resolved.
+2. **Compare two radiation limits.** Collisionless decays to one visible gauge channel and the phase give excessive radiation. A conditional reversible gas gives ΔN_eff≈.0628 across three initial fractions. Thermal decoupling above the electroweak scale gives .0268. The gas approximation is challenged by a nonthermal spectrum. Reheating remains an input with bounds.
+3. **Try a compact scalar coupled to two QCD sectors.** One sector relaxes the vacuum gap away. Two can leave a pressure and a 5.333 meV pole if f²=M m_p. The real-field bias passes the central 10 MeV test but fails the conservative one. A radial construction leaves a free coupling and a new force. The scale relation and the residue remain assumptions.
+4. **Combine both proposals.** Adjacent phase harmonics select a unique cold orientation. A unit winding costs about 147–215 GeV³ in the reduced model, compared with 6.01×10¹² GeV³ for the old real wall. A positive thermal trace makes the sign of the relative phase observable. At 6 GeV the sign chooses between one and fourteen global orientations. The result requires the stated cold duplicate, pressure and angular potential. A separate low-trace stress makes the homogeneous rotor unstable. The nonlinear check resolves angular dispersion above .61 on three meshes.
+5. **Test universality.** A photon response can hide a nonmetric strong threshold in Ti/Pt. Calcium isotopes expose that rival within a declared nuclear model. Extra couplings can hide it again. The thermal instrument budget fails its one-year goal. The spin-to-impulse ratio transfers between sectors, conditional on axial matching.
+
+121 Lean declarations, 49 Z3 exclusions, 32 satisfiable checks, Arb bounds and numerical evolutions. The finite claims and physical assumptions are separated in the [audit](audit.md). No observation distinguishes record-based time or distance from a metric twin. Manuscript held.

@@ -1,0 +1,3 @@
+# Reversing the interaction after the thermal test
+
+Freeze before computing the new contrast. Keep the same masses, fields, plasma, trace convention and charges. Change just the sign of D in the two-sector angular interaction, with Y kept positive. Predict that it eliminates the hot extra vacua whenever 0≤|D|≤.01 and Y>0, at the same leading cold tension and scalar pole. Quantify the reversal at 6 GeV, the fractional defect versus the QCD potential at its minimum, and the change in small-oscillation mass at the origin. Check the 1/2 factor of angular lifting against a finite difference. Compare zero Y and negative Y. Restrict the comparison to static Born theory and the circular valley, excluding radiative terms.
