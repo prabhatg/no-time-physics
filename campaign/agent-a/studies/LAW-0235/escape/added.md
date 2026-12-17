@@ -1,0 +1,3 @@
+# After the exact center challenge
+
+The Fermi expansion gave the static identity even with a moving relative frame. Taking u=1/b_L small, v=1/b_R=4/3, a_L=1 and choosing a_R to enforce a traceless R leaf suggests an algebraic sequence with arbitrarily large T_L and small fractional trace error. Test actual center jets. As a separate exploratory screen, derive whether LAW-0233's longitudinal principal pencil, extended conditionally to this isotropic center, can have K and G both positive at large positive T_L. Retain the conditional nature of that extension. The high-frequency geometry depends on the matter closure and cutoff.

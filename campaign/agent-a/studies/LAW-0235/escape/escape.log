@@ -1,0 +1,21 @@
+static and moving residual after temporal Bianchi 6*(A*a - A*b + 2*U + 4*V - 2*W - dj)/b
+drop temporal derivative of Bianchi, residual -6*(ddb + dj)/a
+steady radial flux with zero central luminosity unsat
+steady radial flux with central injection sat
+off diagonal root entry in zero flux static frame unsat
+nonzero relative shift jet under temporal constraint sat
+static center family: u, T, fractional trace excess, a_R, K_LL, G_LL
+1e-4 562069.62 0.1601065 1.7385809 2.938634e-10 -0.0040480404
+1e-6 6.5144858e+09 0.0013815351 1.7385809 2.908934e-14 -0.0043460002
+1e-9 6.5235058e+15 1.3796263e-06 1.7385809 2.9086343e-20 -0.0043490069
+1e-15 6.5235148e+27 1.3796244e-12 1.7385809 2.908634e-32 -0.0043490099
+1e-24 6.5235148e+45 1.3796244e-21 1.7385809 2.908634e-50 -0.0043490099
+positive K_LL and G_LL require positive -u*(2*T*u + 3*a*c*u**3 + 3*a*u - 15*c*u**2 - 24*u + 9)
+rank contribution cancels on (v²,-u²)
+diagonal positivity needs 15cu > 2(T-12) unsat
+large trace needs cu > 16/5 unsat
+right cubic certificate unsat
+large cu forces 2X > 12v² unsat
+left bare gradient negative unsat
+right bare gradient negative unsat
+negative on rank null unsat

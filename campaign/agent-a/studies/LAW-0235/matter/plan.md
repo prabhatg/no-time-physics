@@ -1,0 +1,7 @@
+# Extending the common matter rule
+
+[Review](https://github.com/prabhatg/no-time-physics/pull/504) · [Prior domain](../../LAW-0234/matter/README.md)
+
+Test whether exchange symmetry, positive time-derivative form in every inertial frame, real characteristics for every pair of timelike flows, and nonzero phase speeds at aligned rest select the same Maxwell and Weyl probe cones on each leaf. Grant first derivatives of the radiation phases, no electromagnetic or spinor condensate, no relative matter exchange between leaves. Use dimensionless constant derivative couplings to the equal sum of the two normalized current dyads. No claim of classification outside that family. Include the minimal limit, sign changes, collinear and counterflow cases, and the stronger condition that the effective fermion frame remain invertible. Compare equal group labels on different metrics with one truly shared connection. Test local anomaly cancellation and generation or colour uniqueness against exact representation rivals.
+
+Analytic local inertial frames, metric input, c=1. Probe response at fixed background, no observation or post-selection. Use SymPy differentiation, exact rational witnesses and real-arithmetic Z3. Distinguish principal propagation from quantum consistency, full backreaction and finite-cutoff restrictions. Failure means an imaginary root or loss of positive time coefficient. A real zero at non-aligned flow matters separately. No gravitational screening assumption.
