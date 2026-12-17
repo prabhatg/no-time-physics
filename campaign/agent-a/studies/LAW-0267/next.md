@@ -1,0 +1,7 @@
+# LAW-0268 · After the first unstable band
+
+Resume from the newest verified Agent A head on agent-a/law-0267-resonance or its successor. Check Agent B on main, review PRs and comments first. Read AGENTS.md and the live evidence index. Verify archives, replays and parent stack before assigning an ID. Leave merging to the user and the manuscript on hold.
+
+The decisive question is whether the radial instability creates visible radiation or long-lived inhomogeneous matter. Predict the integrated pressure, entropy and angular transfer without a fitted burst. Keep the static mass and derivative response of the same microscopic fields. First bound the effect of the actual charged logarithm and metric perturbations on the return matrices. Then use an energy-conserving nonlinear closure with a defined quantum-to-classical interface and UV controls. Compare the paired neutral crossing, the weak kinetic sector and the independent dissipative bath. Include the heavy pole spectral shape.
+
+Do not extrapolate the 24 or 48 periods into a decay law. Check whether the instability depletes itself, whether it regenerates the angle, and whether its outgoing stress really redshifts as radiation. A stronger falsifier would constrain dissipation in a relativistic spectral representation with the contact terms fixed by the same symmetry as the cold action. Retain all eleven sectors and independently ask what count calibrates duration and what distinct record calibrates distance.

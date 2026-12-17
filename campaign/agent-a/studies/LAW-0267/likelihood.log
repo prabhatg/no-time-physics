@@ -1,0 +1,42 @@
+SK log parent hybrid -0.1904003757 -0.1332596592
+expResidual baseline hybrid logL BF_hybrid sterile 0 -0.3887006155 -0.3173226593 1.073987069
+assignmentCount conditional BFpaired/mirror 2 1.036993535
+assignmentCount conditional BFpaired/mirror 36 0.05761075192
+expResidual baseline hybrid logL BF_hybrid sterile 0.04136346 -0.4742474067 -0.4028694504 1.073987069
+assignmentCount conditional BFpaired/mirror 2 1.036993535
+assignmentCount conditional BFpaired/mirror 36 0.05761075192
+expResidual baseline hybrid logL BF_hybrid sterile 0.11260338 -1.022676675 -0.9512987187 1.073987069
+assignmentCount conditional BFpaired/mirror 2 1.036993535
+assignmentCount conditional BFpaired/mirror 36 0.05761075192
+range precision BFlinear/static 52.32466 0.2 0.7020293825
+range precision BFlinear/static 52.92042 0.2 1.40236088
+range precision BFlinear/static 52.32466 0.1 0.8575582175
+range precision BFlinear/static 52.92042 0.1 1.153922161
+range precision BFlinear/static 52.32466 0.05 0.9722785222
+range precision BFlinear/static 52.92042 0.05 1.001681591
+range delta sigma3 sigma5 0.59576174 0.1985872467 0.119152348
+g Tinstant TmaxEnd 106.75 639117.4245 6391.174245
+g Tinstant TmaxEnd 187.25 555350.5066 5553.505066
+mirror width q 249.3828637
+period GeV^-1 seconds omegaInvGeV length um 0.0008679779185 5.713134443e-28 0.0003153815797 3.910233227e-13
+L shell density 1614958202
+linear 0 -l 0 -2*l - 1 -1
+mirror -l 0 2*l + 1 0 1
+sum -l -l 2*l + 1 -2*l - 1 0
+monotone 0 -l 0 -3*l - 3/2 -l - 3/2
+linear Jhalf evidence BFvsLinear 1e-06 0.4625500421 1
+pairedRefit Jhalf evidence BFvsLinear 1e-06 0.4967727599 1.07398706
+mixed Jhalf evidence BFvsLinear 1e-06 0.5917726443 1.279369993
+linear Jhalf evidence BFvsLinear 1e-05 0.1449484271 1
+pairedRefit Jhalf evidence BFvsLinear 1e-05 0.1592378549 1.098582842
+mixed Jhalf evidence BFvsLinear 1e-05 0.1896895605 1.308669327
+linear Jhalf evidence BFvsLinear 0.001 0.001449484271 1
+pairedRefit Jhalf evidence BFvsLinear 0.001 0.001592378549 1.098582842
+mixed Jhalf evidence BFvsLinear 0.001 0.001896895605 1.308669327
+expansion_tolerance allRad vs dustRem -0.0874414 0.06956234881
+tau lnP0 3.065590741e+35 -0.1904003757
+tau lnP0 4.40352e+35 -0.1332596592
+tau lnP0 5.900972911e+35 -0.09975346117
+trace offset nsHeld conditional BFvsZeroShift 0 0 0.96526525 0.6822903888
+trace offset nsHeld conditional BFvsZeroShift 0.01 0.01154177991 0.96526525 0.7497333894
+trace offset nsHeld conditional BFvsZeroShift 0.03 0.03479977471 0.96526525 0.8706135938
