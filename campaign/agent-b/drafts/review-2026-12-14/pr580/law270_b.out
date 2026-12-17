@@ -1,0 +1,31 @@
+1. trace inequality rho(rho-3p) >= (m n)^2: random mass-shell mixtures + extra nonneg-trace component
+   min ratio LHS/RHS = 0.9999999999999998
+2. comparison ODE closed form and A's thresholds (mpmath)
+   ZV > 0.699745341708142142041371994227  recoverable e-fold 0.0892597019222288325013925443001
+   J_max (weak, gamma=.0091) = 0.227360559693170284059862684317
+   B= 50.00  Jmax=0.22323  min s at J=.2136: 0.17572
+   B= 60.00  Jmax=0.21068  min s at J=.2136: 0.19106
+   B= 80.00  Jmax=0.19204  min s at J=.2136: 0.21481
+   B=106.75  Jmax=0.17457  min s at J=.2136: 0.23814
+   min s at final J=.22104009, B=106.75: 0.247222785730468967772864343163
+   a at rho=1e-8 G^4 from S>=1: 84.0896415253714543031125476233
+3. how fast does the lattice's own radial count fall?
+   J(480)=0.2901 J(4800)=0.2210  mean log drain 5.060e-05 per 1/m = 1.129e+06 H_i  (A's ceiling .0091 H_i; ratio 1.24e+08)
+   window 480-1600 drain 1.433e-04 /m = 3.198e+06 H_i
+   window 1600-3200 drain 4.611e-05 /m = 1.029e+06 H_i
+   window 3200-4800 drain 1.778e-05 /m = 3.969e+05 H_i
+   fit J=Jinf+c s^-p: Jinf=0.1685 +- 0.0171, p=0.370 +- 0.084
+   e-folds of radial number per Hubble time at the mean drain: 1.13e+06
+4. stimulated sigma<->theta theta: occupations in fine4800.dat
+   rho_i/m^4=4.350e+08; angular n at k~m/2: 2.269e+09; radial n at k<.2m: 9.129e+09; ratio n_sigma/(n_theta/2)=8.048
+   vacuum width/m 4.034e-13; Bose-enhanced gross rate (1+2n)Gamma = 1.830e-03 /m (= 4.09e+07 H_i)
+   relaxation time to sigma<->theta theta balance ~ 546 /m (lattice run 4800)
+5. dark matter: L as a 1.1 TeV Higgsino-like Dirac doublet
+   Majorana splitting v^2/Lambda at Lambda=1.51e+09 GeV: 20.0 keV
+   Majorana splitting v^2/Lambda at Lambda=1.00e+09 GeV: 30.3 keV
+   Majorana splitting v^2/Lambda at Lambda=1.50e+08 GeV: 201.8 keV
+480 [0.16847021 1.17963425 0.37014861] [0.01712658 0.46119415 0.08381259]
+1200 [0.09343578 0.54522423 0.17317828] [0.19779992 0.27315641 0.24387114]
+2400 [2.17478329e-01 3.58848115e+07 2.73299380e+00] [3.46518018e-03 2.97859987e+08 1.07961541e+00]
+s where fit J=.1746: 1503371.9291742493
+s where fit J=.2136: 6744.652522326109
