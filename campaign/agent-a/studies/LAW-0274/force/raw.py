@@ -56,7 +56,7 @@ def study(dk,maximum,full):
             assert r.success and abs(r.x)<.98
             step=.002
             width=step*np.sqrt(2/(q(r.x+step)+q(r.x-step)-2*r.fun))
-            print(kind,length,*(f'{x:.5f}' for x in (null,r.x,width,(null-alt)/2)))
+            print(kind,length,*(f'{x:.4f}' for x in (null,r.x,width,(null-alt)/2)))
             if full:
                 passed&=abs(null-275.)<=1
                 if h0 is not None:

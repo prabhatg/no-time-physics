@@ -1,0 +1,27 @@
+f omega b q0 V4 direct48 direct96 0.02 0.3 0.699966887 -0.549935718 0.12908478 0.12908478 0.12908478
+DM DH incl reserved per B 0.448594065 0.7596148 0.589113456 0.675751123 0.733178708 0.590192286 0.93797745 0.47388562 1.01192957 0.434329845 1.31266237 0.291185274
+f omega b q0 V4 direct48 direct96 0.4 0.3 0.683852998 -0.516664564 0.107119539 0.107119539 0.107119539
+DM DH incl reserved per B 0.443728574 0.740006948 0.579681228 0.648942574 0.716845295 0.556862197 0.907476256 0.435132447 0.975059718 0.395080148 1.24416147 0.256898535
+f omega b q0 V4 direct48 direct96 0.94 0.3 0.458930334 -0.00733276571 0.0473136429 0.0473136429 0.0473136429
+DM DH incl reserved per B 0.396738956 0.595141382 0.50350961 0.498750633 0.607147789 0.414532522 0.747071147 0.315912579 0.796010685 0.285426229 0.989375125 0.183987666
+U prior log scores (0.15, 0.5, 20, 40) [-11.8164662 +/- 1.54e-8] [-12.3559684 +/- 4.70e-8]
+relative log Z train, all, conditional reserve 1 0.1 conditional [-0.0690187502 +/- 3.80e-11] [-0.0959820884 +/- 3.86e-11] [-0.0269633382 +/- 5.87e-13]
+relative log Z train, all, conditional reserve 1 0.1 joint [-0.0690187502 +/- 3.80e-11] [-0.0959820884 +/- 3.86e-11] [-0.0269633382 +/- 5.87e-13]
+relative log Z train, all, conditional reserve 1 1 conditional [-1.57809509 +/- 3.83e-11] [-1.92224378 +/- 2.57e-9] [-0.344148687 +/- 3.97e-10]
+relative log Z train, all, conditional reserve 1 1 joint [-1.51799412 +/- 4.56e-9] [-1.86210750 +/- 8.64e-10] [-0.344113384 +/- 3.05e-10]
+U prior log scores (0.1, 0.6, 15, 45) [-12.5786062 +/- 3.68e-8] [-13.1181084 +/- 5.14e-9]
+relative log Z train, all, conditional reserve 1 0.1 conditional [-0.0690187502 +/- 4.58e-11] [-0.0959820883 +/- 2.21e-11] [-0.0269633382 +/- 3.22e-11]
+relative log Z train, all, conditional reserve 1 0.1 joint [-0.0690187502 +/- 4.58e-11] [-0.0959820883 +/- 2.21e-11] [-0.0269633382 +/- 3.22e-11]
+relative log Z train, all, conditional reserve 1 1 conditional [-1.57528453 +/- 2.04e-9] [-1.92222315 +/- 2.65e-10] [-0.346938622 +/- 2.95e-10]
+relative log Z train, all, conditional reserve 1 1 joint [-1.46528168 +/- 3.97e-9] [-1.81076772 +/- 1.08e-9] [-0.345486037 +/- 1.03e-10]
+U prior log scores (0.15, 0.5, 20, 40) [-11.8164662 +/- 1.54e-8] [-12.3559684 +/- 4.70e-8]
+relative log Z train, all, conditional reserve 2 0.1 conditional [-0.0690187502 +/- 2.06e-11] [-0.0959820884 +/- 2.08e-11] [-0.0269633382 +/- 2.35e-13]
+relative log Z train, all, conditional reserve 2 0.1 joint [-0.0690187502 +/- 2.06e-11] [-0.0959820884 +/- 2.08e-11] [-0.0269633382 +/- 2.35e-13]
+relative log Z train, all, conditional reserve 2 1 conditional [-1.57809509 +/- 5.51e-11] [-1.92224378 +/- 3.59e-9] [-0.344148686 +/- 4.66e-10]
+relative log Z train, all, conditional reserve 2 1 joint [-1.51799412 +/- 4.66e-9] [-1.86210750 +/- 1.89e-9] [-0.344113383 +/- 2.36e-10]
+U prior log scores (0.1, 0.6, 15, 45) [-12.5786062 +/- 3.68e-8] [-13.1181084 +/- 5.15e-9]
+relative log Z train, all, conditional reserve 2 0.1 conditional [-0.0690187502 +/- 2.05e-11] [-0.0959820884 +/- 2.07e-11] [-0.0269633382 +/- 1.81e-13]
+relative log Z train, all, conditional reserve 2 0.1 joint [-0.0690187502 +/- 2.05e-11] [-0.0959820884 +/- 2.07e-11] [-0.0269633382 +/- 1.81e-13]
+relative log Z train, all, conditional reserve 2 1 conditional [-1.57528453 +/- 2.04e-9] [-1.92222315 +/- 1.83e-10] [-0.346938622 +/- 2.15e-10]
+relative log Z train, all, conditional reserve 2 1 joint [-1.46528168 +/- 3.98e-9] [-1.81076772 +/- 1.02e-9] [-0.345486037 +/- 3.59e-11]
+resolution delta 1e-09

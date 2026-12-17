@@ -1,0 +1,145 @@
+seed, survive 275 21528/131072=0.164246[0.1622,0.1663]
+launch abs>10%, reach near zstar, there abs>10% 88550 21555 9987
+target all 0/131072=0[0,2.814e-05] live 0/21528=0[0,0.0001713]
+accel all 3434/131072=0.0261993[0.02534,0.02708] live 3434/21528=0.159513[0.1546,0.1645] joint target 0
+accel all 5965/131072=0.0455093[0.04439,0.04665] live 5965/21528=0.277081[0.2711,0.2831] joint target 0
+omega live quantiles .05 .16 .5 .84 .95 -0.3231084 -0.132089 0.002988039 0.1371788 0.2637762
+z positive_fraction crossing_fraction w16 w50 w84 0 0.5222501 0.2342995 -6.454396 -1.003194 4.438067
+z positive_fraction crossing_fraction w16 w50 w84 0.5 0.5188592 0.2274712 -6.20694 -0.9566776 4.49061
+z positive_fraction crossing_fraction w16 w50 w84 1 0.5284281 0.2324879 -6.470769 -0.942456 4.355356
+z positive_fraction crossing_fraction w16 w50 w84 2 0.5221107 0.2311873 -6.482578 -0.9769781 4.307978
+z positive_fraction crossing_fraction w16 w50 w84 5 0.5239223 0.2316518 -6.422998 -0.9575574 4.614483
+seed, survive 276 65533/65536=0.999954[0.9999,1]
+launch abs>10%, reach near zstar, there abs>10% 25689 65533 20003
+target all 0/65536=0[0,5.629e-05] live 0/65533=0[0,5.629e-05]
+accel all 5208/65536=0.0794678[0.07741,0.08156] live 5208/65533=0.0794714[0.07741,0.08157] joint target 0
+accel all 13666/65536=0.208527[0.2054,0.2117] live 13666/65533=0.208536[0.2054,0.2117] joint target 0
+omega live quantiles .05 .16 .5 .84 .95 -0.1884758 -0.08307454 0.0009209527 0.08380843 0.1633185
+z positive_fraction crossing_fraction w16 w50 w84 0 0.5120321 0.2338059 -6.433918 -1.004521 4.429964
+z positive_fraction crossing_fraction w16 w50 w84 0.5 0.5112997 0.2325546 -6.428016 -1.007349 4.42369
+z positive_fraction crossing_fraction w16 w50 w84 1 0.5133444 0.2302657 -6.366207 -0.9657738 4.475946
+z positive_fraction crossing_fraction w16 w50 w84 2 0.5101552 0.2257946 -6.222202 -0.9603639 4.516206
+z positive_fraction crossing_fraction w16 w50 w84 5 0.5144736 0.2329819 -6.492523 -0.9502435 4.532143
+seed, survive 277 5514/32768=0.168274[0.1642,0.1724]
+launch abs>10%, reach near zstar, there abs>10% 22268 5518 2554
+target all 0/32768=0[0,0.0001126] live 0/5514=0[0,0.0006688]
+accel all 903/32768=0.0275574[0.02581,0.02939] live 903/5514=0.163765[0.1541,0.1738] joint target 0
+accel all 1566/32768=0.0477905[0.04551,0.05016] live 1566/5514=0.284004[0.2721,0.2961] joint target 0
+omega live quantiles .05 .16 .5 .84 .95 -0.329036 -0.1327952 0.003287838 0.1451454 0.2710023
+seed, survive 278 5203/32768=0.158783[0.1548,0.1628]
+launch abs>10%, reach near zstar, there abs>10% 22162 5214 2417
+target all 2/32768=6.10352e-05[7.392e-06,0.0002205] live 2/5203=0.000384394[4.656e-05,0.001388]
+accel all 821/32768=0.0250549[0.02339,0.02681] live 821/5203=0.157794[0.148,0.168] joint target 1
+accel all 1432/32768=0.0437012[0.04151,0.04597] live 1432/5203=0.275226[0.2631,0.2876] joint target 1
+omega live quantiles .05 .16 .5 .84 .95 -0.3168061 -0.1285533 0.002446538 0.1387535 0.2591864
+seed, survive 279 5362/32768=0.163635[0.1596,0.1677]
+launch abs>10%, reach near zstar, there abs>10% 22126 5365 2462
+target all 0/32768=0[0,0.0001126] live 0/5362=0[0,0.0006877]
+accel all 862/32768=0.0263062[0.0246,0.0281] live 862/5362=0.160761[0.151,0.1709] joint target 0
+accel all 1459/32768=0.0445251[0.04232,0.04681] live 1459/5362=0.2721[0.2602,0.2842] joint target 0
+omega live quantiles .05 .16 .5 .84 .95 -0.3234867 -0.1311313 0.004524709 0.1381073 0.2599053
+seed, survive 280 100/100=1[0.9638,1]
+launch abs>10%, reach near zstar, there abs>10% 0 100 0
+target all 0/100=0[0,0.03622] live 0/100=0[0,0.03622]
+accel all 0/100=0[0,0.03622] live 0/100=0[0,0.03622] joint target 0
+accel all 0/100=0[0,0.03622] live 0/100=0[0,0.03622] joint target 0
+omega live quantiles .05 .16 .5 .84 .95 0 0 0 0 0
+seed, survive 281 16384/16384=1[0.9998,1]
+launch abs>10%, reach near zstar, there abs>10% 7632 16384 5486
+target all 0/16384=0[0,0.0002251] live 0/16384=0[0,0.0002251]
+accel all 952/16384=0.0581055[0.05457,0.0618] live 952/16384=0.0581055[0.05457,0.0618] joint target 0
+accel all 4097/16384=0.250061[0.2434,0.2568] live 4097/16384=0.250061[0.2434,0.2568] joint target 0
+omega live quantiles .05 .16 .5 .84 .95 -0.1604609 -0.09389709 0.00102229 0.08682386 0.1391887
+seed, survive 282 16364/16384=0.998779[0.9981,0.9993]
+launch abs>10%, reach near zstar, there abs>10% 11723 16364 10367
+target all 0/16384=0[0,0.0002251] live 0/16364=0[0,0.0002254]
+accel all 3679/16384=0.224548[0.2182,0.231] live 3679/16364=0.224823[0.2184,0.2313] joint target 0
+accel all 6113/16384=0.373108[0.3657,0.3806] live 6113/16364=0.373564[0.3661,0.381] joint target 0
+omega live quantiles .05 .16 .5 .84 .95 -0.3418501 -0.1848557 0.01132014 0.1705242 0.2624966
+z positive_fraction crossing_fraction w16 w50 w84 0 0.5254828 0.2355781 -6.563069 -1.021681 4.513803
+z positive_fraction crossing_fraction w16 w50 w84 0.5 0.5275605 0.2369225 -6.473889 -1.031334 4.507283
+z positive_fraction crossing_fraction w16 w50 w84 1 0.5216329 0.2307504 -6.359782 -0.9407532 4.422164
+z positive_fraction crossing_fraction w16 w50 w84 2 0.5278049 0.2353948 -6.54577 -1.023502 4.353982
+z positive_fraction crossing_fraction w16 w50 w84 5 0.5263994 0.2291005 -6.361656 -0.9038159 4.597155
+seed, survive 283 1044/16384=0.0637207[0.06003,0.06757]
+launch abs>10%, reach near zstar, there abs>10% 13412 1133 909
+target all 2/16384=0.00012207[1.478e-05,0.0004409] live 2/1044=0.00191571[0.0002321,0.006903]
+accel all 352/16384=0.0214844[0.01932,0.02382] live 352/1044=0.337165[0.3085,0.3667] joint target 1
+accel all 440/16384=0.0268555[0.02443,0.02945] live 440/1044=0.421456[0.3913,0.4521] joint target 1
+omega live quantiles .05 .16 .5 .84 .95 -0.8529216 -0.3600408 0.03687419 0.3087715 0.4559222
+seed, survive 284 0/16384=0[0,0.0002251]
+launch abs>10%, reach near zstar, there abs>10% 12823 0 0
+seed, survive 285 0/16384=0[0,0.0002251]
+launch abs>10%, reach near zstar, there abs>10% 10110 0 0
+prior 0.15 0.5 20 40
+U logZ train all +SN +SN+CMB -11.82128 -12.36056 -15.20431 -18.15297
+Arb peak integral [-9.538051148 +/- 4.97e-10]
+Arb peak integral [-9.668197171 +/- 2.64e-10]
+Arb peak integral [-12.43153861 +/- 1.11e-9]
+Arb peak integral [-14.69482337 +/- 4.72e-9]
+U logZ train all +SN +SN+CMB -11.82128 -12.36056 -15.20431 -18.15297
+Arb peak integral [-14.88218964 +/- 4.64e-9]
+seed k mode logZ logratio neff logRatioUpper95 maxID 275 5 0 -26.51469 -14.69341 1.338744 -3.025838 5525
+Arb peak integral [-22.57985038 +/- 1.52e-9]
+seed k mode logZ logratio neff logRatioUpper95 maxID 275 6 0 -34.36247 -22.00191 1.001767 -2.581441 5525
+Arb peak integral [-72.85738674 +/- 2.82e-9]
+seed k mode logZ logratio neff logRatioUpper95 maxID 275 6 1 -84.64086 -69.43654 1.000063 0.2623139 9236
+Arb peak integral [-106.9796975 +/- 9.42e-9]
+seed k mode logZ logratio neff logRatioUpper95 maxID 275 6 2 -118.7632 -100.6102 1 1.620229 9236
+logPredRatio 275 -7.308495
+seed k mode logZ logratio neff logRatioUpper95 maxID 276 5 0 -23.78874 -11.96746 2.189725 -2.332236 14607
+seed k mode logZ logratio neff logRatioUpper95 maxID 276 6 0 -58.53237 -46.17181 1.330984 -1.888293 45358
+seed k mode logZ logratio neff logRatioUpper95 maxID 276 6 1 -144.1777 -128.9734 1 0.9554611 45263
+seed k mode logZ logratio neff logRatioUpper95 maxID 276 6 2 -306.6609 -288.5079 1 2.313376 12240
+logPredRatio 276 -34.20435
+seed k mode logZ logratio neff logRatioUpper95 maxID 277 5 0 -25.00571 -13.18443 1.423486 -1.639534 2060
+seed k mode logZ logratio neff logRatioUpper95 maxID 277 6 0 -37.88099 -25.52043 1.001344 -1.195146 1144
+seed k mode logZ logratio neff logRatioUpper95 maxID 277 6 1 -145.5754 -130.3711 1.000843 1.648608 1144
+seed k mode logZ logratio neff logRatioUpper95 maxID 277 6 2 -233.934 -215.781 1 3.006523 5286
+logPredRatio 277 -12.33599
+seed k mode logZ logratio neff logRatioUpper95 maxID 278 5 0 -18.13112 -6.309843 1.000683 -1.567304 4590
+seed k mode logZ logratio neff logRatioUpper95 maxID 278 6 0 -46.86164 -34.50108 1.139821 -1.195146 2430
+seed k mode logZ logratio neff logRatioUpper95 maxID 278 6 1 -111.4742 -96.26993 1 1.648608 1620
+seed k mode logZ logratio neff logRatioUpper95 maxID 278 6 2 -128.5507 -110.3977 1 3.006523 1620
+logPredRatio 278 -28.19124
+seed k mode logZ logratio neff logRatioUpper95 maxID 279 5 0 -29.44622 -17.62494 1.005474 -1.639611 1333
+seed k mode logZ logratio neff logRatioUpper95 maxID 279 6 0 -58.65094 -46.29038 1.000003 -1.195146 908
+seed k mode logZ logratio neff logRatioUpper95 maxID 279 6 1 -122.5784 -107.3741 1.000005 1.648608 908
+seed k mode logZ logratio neff logRatioUpper95 maxID 279 6 2 -295.8543 -277.7014 1 3.006523 804
+logPredRatio 279 -28.66544
+prior 0.1 0.6 15 45
+U logZ train all +SN +SN+CMB -12.58342 -13.1227 -15.96645 -18.91511
+Arb peak integral [-9.943493375 +/- 3.17e-10]
+Arb peak integral [-10.07487706 +/- 4.58e-9]
+Arb peak integral [-12.83727701 +/- 2.99e-9]
+Arb peak integral [-15.10793300 +/- 3.76e-9]
+U logZ train all +SN +SN+CMB -12.58342 -13.1227 -15.96645 -18.91511
+Arb peak integral [-15.28765475 +/- 2.74e-9]
+seed k mode logZ logratio neff logRatioUpper95 maxID 275 5 0 -26.92004 -14.33662 1.339071 -2.551387 5525
+Arb peak integral [-22.98531549 +/- 3.79e-10]
+seed k mode logZ logratio neff logRatioUpper95 maxID 275 6 0 -34.76047 -21.63777 1.016768 -2.106983 5525
+Arb peak integral [-73.26285185 +/- 4.71e-9]
+seed k mode logZ logratio neff logRatioUpper95 maxID 275 6 1 -85.04632 -69.07987 1.000063 0.7367719 9236
+Arb peak integral [-107.3851626 +/- 1.31e-9]
+seed k mode logZ logratio neff logRatioUpper95 maxID 275 6 2 -119.1687 -100.2536 1 2.094687 9236
+logPredRatio 275 -7.301156
+seed k mode logZ logratio neff logRatioUpper95 maxID 276 5 0 -24.19419 -11.61077 2.189782 -1.857836 14607
+seed k mode logZ logratio neff logRatioUpper95 maxID 276 6 0 -48.83478 -35.71208 1.00007 -1.413835 45949
+seed k mode logZ logratio neff logRatioUpper95 maxID 276 6 1 -144.5832 -128.6167 1 1.429919 45263
+seed k mode logZ logratio neff logRatioUpper95 maxID 276 6 2 -307.0664 -288.1512 1 2.787834 12240
+logPredRatio 276 -24.10131
+seed k mode logZ logratio neff logRatioUpper95 maxID 277 5 0 -25.41118 -12.82776 1.423486 -1.165085 2060
+seed k mode logZ logratio neff logRatioUpper95 maxID 277 6 0 -38.28645 -25.16375 1.001344 -0.7206883 1144
+seed k mode logZ logratio neff logRatioUpper95 maxID 277 6 1 -145.9808 -130.0144 1.000843 2.123066 1144
+seed k mode logZ logratio neff logRatioUpper95 maxID 277 6 2 -234.3395 -215.4244 1 3.480981 5286
+logPredRatio 277 -12.33599
+seed k mode logZ logratio neff logRatioUpper95 maxID 278 5 0 -18.53656 -5.953145 1.000728 -1.100626 4590
+seed k mode logZ logratio neff logRatioUpper95 maxID 278 6 0 -47.26702 -34.14432 1.140007 -0.7206883 2430
+seed k mode logZ logratio neff logRatioUpper95 maxID 278 6 1 -111.8797 -95.91326 1 2.123066 1620
+seed k mode logZ logratio neff logRatioUpper95 maxID 278 6 2 -128.9562 -110.0411 1 3.480981 1620
+logPredRatio 278 -28.19118
+seed k mode logZ logratio neff logRatioUpper95 maxID 279 5 0 -21.76126 -9.177838 1.000613 -1.162507 3668
+seed k mode logZ logratio neff logRatioUpper95 maxID 279 6 0 -59.05641 -45.93371 1.000003 -0.7206883 908
+seed k mode logZ logratio neff logRatioUpper95 maxID 279 6 1 -122.9839 -107.0174 1.000005 2.123066 908
+seed k mode logZ logratio neff logRatioUpper95 maxID 279 6 2 -296.2598 -277.3447 1 3.480981 804
+logPredRatio 279 -36.75587

@@ -1,0 +1,87 @@
+LAW-0275.zip: OK
+9b06fccc1be872f96a7ad7d97160067005ec352cc1773fe39e979f152cb2bc46  LAW-0275.zip
+Clean extracted archive
+Causal-cone iteration, uniqueness and fixed-point checks passed
+Geodesic pressure, cap innovations and retarded carrier passed
+Clock and ruler twins, signed memberships and extra event passed
+Nonacceleration distances, drift and joint tails passed
+Compressed SN and conditional acoustic angle checks passed
+Signed cone angular projection and early expansion checks passed
+Positive and coherent cone fits passed
+Signed histories, distance scores, raw hashes and confirmation passed
+      8 sat
+     19 unsat
+'Exchange.uncertainty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exchange.scaling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exchange.compensate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exchange.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exchange.cold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exchange.tracefree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exchange.exchangeable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exchange.elastic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exchange.slope_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exchange.log_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exchange.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict constant unsat
+trace free compensator unsat
+rising rate sat
+falling rate unsat
+positive cold exhaustion unsat
+gap unsat
+elasticity below one sat
+overlap PSD unsat
+negative signed vacuum allowed sat
+volume uncertainty need not saturate sat
+common start opposite finite acceleration sat
+1275.bin 9c9edfb38540b4d1a585cab3acde3e60d675997d4b40081942a03d5d2f81ebaa
+seed, survive 1275 172482/1048576=0.164492[0.1638,0.1652]
+launch abs>10%, reach near zstar, there abs>10% 708890 172765 80051
+target all 17/1048576=1.62125e-05[9.444e-06,2.596e-05] live 17/172482=9.8561e-05[5.742e-05,0.0001578]
+accel all 27353/1048576=0.0260859[0.02578,0.02639] live 27353/172482=0.158585[0.1569,0.1603] joint target 6
+accel all 49080/1048576=0.0468063[0.0464,0.04721] live 49080/172482=0.284551[0.2824,0.2867] joint target 10
+omega live quantiles .05 .16 .5 .84 .95 -0.327132 -0.1333005 0.00274589 0.1383384 0.2643981
+z positive_fraction crossing_fraction w16 w50 w84 0 0.5209413 0.2330794 -6.448627 -0.985904 4.489699
+z positive_fraction crossing_fraction w16 w50 w84 0.5 0.5229531 0.2310212 -6.37424 -0.9808332 4.480572
+z positive_fraction crossing_fraction w16 w50 w84 1 0.5219907 0.2294152 -6.357027 -0.972743 4.424089
+z positive_fraction crossing_fraction w16 w50 w84 2 0.5222226 0.2296182 -6.354122 -0.9578253 4.457631
+z positive_fraction crossing_fraction w16 w50 w84 5 0.5207326 0.2320358 -6.422332 -0.9606157 4.485213
+decile live hits 0 104965 0
+decile live hits 1 66788 13
+decile live hits 2 729 4
+decile live hits 3 0 0
+decile live hits 4 0 0
+decile live hits 5 0 0
+decile live hits 6 0 0
+decile live hits 7 0 0
+decile live hits 8 0 0
+decile live hits 9 0 0
+Arb peak integral [-7.929708191 +/- 1.80e-10]
+lo k mode logZ logratio neff upper97.5 tightened maxID 20 5 0 -20.88504 -9.06376 4.13123 -4.780242 -4.780242 312953
+Arb peak integral [-13.14296002 +/- 3.50e-9]
+lo k mode logZ logratio neff upper97.5 tightened maxID 20 6 0 -26.82136 -14.4608 1.41537 -4.452388 -4.452388 598137
+Arb peak integral [-56.33512880 +/- 1.27e-9]
+lo k mode logZ logratio neff upper97.5 tightened maxID 20 6 1 -70.15886 -54.95454 1.080053 -1.608994 -1.608994 196503
+Arb peak integral [-67.09952806 +/- 2.18e-9]
+lo k mode logZ logratio neff upper97.5 tightened maxID 20 6 2 -80.96247 -62.8095 1.000001 -0.2510785 -0.9342753 196503
+holdout logRatio -5.397043
+Arb peak integral [-8.335173299 +/- 7.11e-11]
+lo k mode logZ logratio neff upper97.5 tightened maxID 15 5 0 -21.28819 -8.704775 4.150293 -4.317896 -4.317896 312953
+Arb peak integral [-13.54842513 +/- 1.61e-9]
+lo k mode logZ logratio neff upper97.5 tightened maxID 15 6 0 -27.22682 -14.10412 1.415382 -3.97797 -3.97797 598137
+Arb peak integral [-56.74059391 +/- 3.16e-9]
+lo k mode logZ logratio neff upper97.5 tightened maxID 15 6 1 -70.56432 -54.59787 1.080053 -1.134536 -1.134536 196503
+Arb peak integral [-67.50499317 +/- 4.07e-9]
+lo k mode logZ logratio neff upper97.5 tightened maxID 15 6 2 -81.36794 -62.45283 1.000001 0.2233795 -0.4598173 196503
+holdout logRatio -5.399349
+275.bin 129082fb22095b5a514189bbdeb6429b3387ff2743a8ede0e1825db09f054d9a
+276.bin 83cf3a871c516558f5391491bb12bdfa962d1d43a87517fd8100d58e253eb494
+277.bin 8c5b6cea3f144332a9b3d263962ef5a0eea397051d8323ac0917d084fa718a86
+278.bin 613f4064ea6bb2e152e0989d461d18781bf56da8c854e2434e1394582c724e7c
+279.bin 1087cd1455e8446d383a69412c649ae7d7f21c025fb49bd55d9f0d68b2716407
+280.bin df374d8993b7265dbdc78a135dc45841d874a4ba96149cc22cdf60b2485674b9
+281.bin eb7d3b40ec9901fb093bcd926482e65cd8d00f95a67de6adb59de756bdd14fe8
+282.bin 3778b17c064877300b91385823894d7c3ed4c6edfd285335b77e1f8575e3a45b
+283.bin ccec6c79f55630c0ab38fcf1199a0570c8dc69e5acda232f2dc8f45b6d5e1bab
+284.bin ce6128ffb7d7c5d6e1718a6469aa4f4d7a2b9c13f1b6d960184c09ffd5815c5e
+285.bin 0d14f576f9a21a7c0a7467ec8c972a544d61bbf0ce1bb8dd11da7cc7d49f3146
+LAW-0275 replay passed
