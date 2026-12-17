@@ -1,0 +1,8 @@
+1. Ydot - [Y+(X+Y-Y^2/4)/H] = 0
+   Hdot = -Y + 4*h**2
+   rdot = -F + 4*r
+   Xdot - (4X+3Y+F-Ydot) = 0
+2. random backward runs leaving the region: 0 of 400
+3. m=5.43157422 meV: L > 0.001055
+3. m=20 meV: L > 0.000425
+4. barrier requires H>1 (H_J>m); for m=5.43 meV this is T above about 1970 GeV
