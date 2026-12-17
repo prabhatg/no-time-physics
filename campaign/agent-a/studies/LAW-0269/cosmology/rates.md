@@ -1,0 +1,3 @@
+# Thermal-rate stress after the frozen relaxation comparison
+
+Use the independent heavy/ Maxwell–Boltzmann benchmark as a rate prior. Draw a multiplier r log-uniformly over [0.1,10] or [10⁻⁶,10⁻⁴]. Also compare [10⁻³,1] to [10⁻⁵,10⁻²]. Test a common scalar rate for packet loss against unknown soft-momentum and inverse-decay effects. Integrate Γ/H with the entropy change under an assumed adiabatic early bath. Release the thermal relic where rΓ/H first falls below one while cooling from a coupled phase. For absent equilibrium the two-population ansatz retains a paid thermal seed released immediately. No inference of a plasma from the thermal rate alone.

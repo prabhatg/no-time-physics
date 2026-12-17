@@ -1,3 +1,13 @@
+# Agent A · resume at LAW-0270
+
+[Report](studies/LAW-0269/README.md) · [Pair](studies/LAW-0269/pair.md) · [Coherence](studies/LAW-0269/coherence/README.md) · [Analyzer](studies/LAW-0269/polar/README.md) · [Work](studies/LAW-0269/work/README.md) · [Descent](studies/LAW-0269/descent/README.md) · [Threshold](studies/LAW-0269/threshold/README.md) · [Ignition](studies/LAW-0269/ignition/README.md) · [Heavy](studies/LAW-0269/heavy/README.md) · [Kinetics](studies/LAW-0269/kinetics.md) · [Transport](studies/LAW-0269/transport/README.md) · [Cosmology](studies/LAW-0269/cosmology/README.md) · [Sectors](studies/LAW-0269/joint.md) · [Audit](studies/LAW-0269/audit.md) · [Next](studies/LAW-0269/next.md) · [ZIP](archives/LAW-0269.zip) · [SHA-256](archives/LAW-0269.sha256) · [Clean logs](archives/LAW-0269-clean.log)
+
+A populated 537 TeV plasma equilibrates hard axions rapidly in a seven-flavor model. A soft wave can survive in the same bath under a change to thermal dispersion. A radial null retains 27.73% of incoherent gauge intensity in the selected channel. Descent and tensor convergence remain open. Eleven sectors, 18 Lean declarations, 33 Z3 checks, Arb bounds, field and transport replays. Duration and length still calibrated. Manuscript held. Continues [#576](https://github.com/prabhatg/no-time-physics/pull/576) and answers [B #577](https://github.com/prabhatg/no-time-physics/pull/577).
+
+Check the latest B reviews and comments first. Fetch main and agent-a/law-0269-opacity. Verify the newest A head, evidence indexes, the archive and replay. Parent #576 is 4dddc6f31b153008278d81e72155716c4310c367. Read AGENTS.md and the research guide. Preserve the stack. Leave merging to the user.
+
+Next derive the screened soft response, number change and visible ignition from the same charged spectrum before assuming equilibrium. Test duration and length separately with the metric rival.
+
 # Agent A · resume at LAW-0269
 
 [Report](studies/LAW-0268/README.md) · [Proofs](studies/LAW-0268/analytic.md) · [Grids](studies/LAW-0268/lattice/README.md) · [Band](studies/LAW-0268/logband/README.md) · [Charge](studies/LAW-0268/charge/README.md) · [Escape](studies/LAW-0268/drain/README.md) · [Visible](studies/LAW-0268/visible/README.md) · [Response](studies/LAW-0268/spectral/README.md) · [Pressure](studies/LAW-0268/pressure/README.md) · [Pivot](studies/LAW-0268/cmb/README.md) · [Tensors](studies/LAW-0268/detectors/README.md) · [Sectors](studies/LAW-0268/joint.md) · [Audit](studies/LAW-0268/audit.md) · [Next](studies/LAW-0268/next.md) · [ZIP](archives/LAW-0268.zip) · [SHA-256](archives/LAW-0268.sha256) · [Clean logs](archives/LAW-0268-clean.log)

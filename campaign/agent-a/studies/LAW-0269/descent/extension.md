@@ -1,0 +1,3 @@
+# Extension after the first return estimate
+
+Derive the infrared asymptotic using zero modes after numerical inspection of the soft sequence. Compare the center formula with direct evolution across both halves. Compare first minima times using three samples around each minimum. Transport a coherent lowest mode through the entire intervening delay to the next outer turn. Compare the same continuum and lattice frequencies with the same initial covariance at fixed energy, then compare drift in timing. Refine tolerance in all principal comparisons. This extension cannot predict a second nonlinear period.

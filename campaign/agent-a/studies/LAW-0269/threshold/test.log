@@ -1,0 +1,130 @@
+norm unsat
+vacuum unsat
+angular-control unsat
+joint unsat
+energy unsat
+field unsat
+alpha,delta,c,width_gg/Gamma_angle [0.060000000 +/- 3e-14] [4.6666667 +/- 3.34e-8] [0.044563384 +/- 6.58e-11] [0.0079435808 +/- 2.47e-12]
+local chi/s ceiling [0.0058573540 +/- 3.19e-11]
+both classical gain,seed_1pc,seed_tiny; radial vacuum fraction s640 [6.5166034 +/- 6.02e-9] [0.065166034 +/- 6.03e-11] [6.5166034e-12 +/- 6.02e-21] [2.0980564e-7 +/- 5.98e-16]
+e,T,chi,chi/T,k1/(Mmin*u),k4/(Mmin*u) 0.50000000 [7.8632903 +/- 2.00e-8] [0.019563584 +/- 2.16e-10] [0.0024879641 +/- 1.79e-11] [0.16399953 +/- 3.23e-9] [0.65599813 +/- 2.89e-9]
+s,half-cycles,chi_bound,n_bound,fraction 160 41 [0.40105347 +/- 2.43e-9] [0.16965455 +/- 1.03e-9] [7.9038606e-11 +/- 4.34e-19]
+s,half-cycles,chi_bound,n_bound,fraction 640 163 [1.5944321 +/- 2.16e-8] [5.5755185 +/- 1.94e-8] [2.5975207e-9 +/- 4.74e-17]
+chi_for_1pc,cycles_needed [9.1341090 +/- 4.11e-8] [466.89344 +/- 1.40e-6]
+fraction_19_returns [6.7388872e-11 +/- 2.20e-19]
+e,T,chi,chi/T,k1/(Mmin*u),k4/(Mmin*u) [0.99000000 +/- 1e-13] [25.061763 +/- 1.36e-7] [0.065048902 +/- 2.38e-10] [0.0025955437 +/- 3.28e-11] [0.14226487 +/- 5.36e-10] [0.56905948 +/- 2.15e-9]
+s,half-cycles,chi_bound,n_bound,fraction 160 13 [0.42281786 +/- 4.55e-9] [0.18968565 +/- 2.80e-9] [4.4631662e-11 +/- 7.85e-20]
+s,half-cycles,chi_bound,n_bound,fraction 640 52 [1.6912715 +/- 4.19e-8] [6.8698786 +/- 3.86e-8] [1.6164327e-9 +/- 4.72e-17]
+chi_for_1pc,cycles_needed [9.4756574 +/- 2.45e-8] [145.66975 +/- 7.53e-7]
+e,T,chi,chi/T,k1/(Mmin*u),k4/(Mmin*u) [0.99990000 +/- 1e-13] [85.346322 +/- 7.53e-8] [0.11241186 +/- 2.74e-9] [0.0013171260 +/- 3.43e-11] [0.13218867 +/- 2.86e-9] [0.52875467 +/- 1.42e-9]
+s,half-cycles,chi_bound,n_bound,fraction 160 4 [0.22482373 +/- 4.54e-9] [0.051403091 +/- 4.01e-10] [1.1975025e-11 +/- 1.19e-19]
+s,half-cycles,chi_bound,n_bound,fraction 640 15 [0.84308897 +/- 4.80e-10] [0.89600820 +/- 4.57e-9] [2.0873688e-10 +/- 2.10e-18]
+chi_for_1pc,cycles_needed [9.4806325 +/- 4.10e-8] [84.338364 +/- 4.98e-7]
+rise_03,chi,k_cut_00=30000u/m,fraction [0.076473205 +/- 2.60e-10] [0.099345198 +/- 3.97e-10] [1.3295244e-16 +/- 2.49e-24]
+A,s_10pc_response,d,chi,classical_energy_gain [0.0030000000 +/- 3e-15] [149.07120 +/- 1.51e-6] [0.0013596408 +/- 1.36e-11] [0.0023036111 +/- 4.38e-11] [0.0046178519 +/- 4.60e-11]
+A,s_10pc_response,d,chi,classical_energy_gain [0.010000000 +/- 3e-14] [44.721360 +/- 4.51e-7] [0.0046721360 +/- 4.51e-11] [0.0024808415 +/- 1.99e-12] [0.0049740125 +/- 2.85e-11]
+alpha,delta,c,width_gg/Gamma_angle [0.060000000 +/- 3e-14] 5.0000000 [0.047746483 +/- 7.25e-11] [0.0091189065 +/- 2.79e-11]
+local chi/s ceiling [0.0062792270 +/- 3.03e-11]
+both classical gain,seed_1pc,seed_tiny; radial vacuum fraction s640 [7.4584874 +/- 1.44e-8] [0.074584874 +/- 1.44e-10] [7.4584874e-12 +/- 1.44e-20] [3.6019368e-7 +/- 1.06e-15]
+e,T,chi,chi/T,k1/(Mmin*u),k4/(Mmin*u) 0.50000000 [7.8632903 +/- 2.00e-8] [0.020955324 +/- 1.05e-11] [0.0026649562 +/- 2.48e-11] [0.16399953 +/- 3.23e-9] [0.65599813 +/- 2.89e-9]
+s,half-cycles,chi_bound,n_bound,fraction 160 41 [0.42958414 +/- 1.79e-9] [0.19617755 +/- 2.72e-9] [9.1395135e-11 +/- 1.62e-19]
+s,half-cycles,chi_bound,n_bound,fraction 640 163 [1.7078589 +/- 5.16e-9] [7.1179109 +/- 2.04e-8] [3.3160900e-9 +/- 3.86e-17]
+chi_for_1pc,cycles_needed [9.1341090 +/- 4.11e-8] [435.88488 +/- 3.65e-6]
+fraction_19_returns [7.7839210e-11 +/- 3.13e-19]
+e,T,chi,chi/T,k1/(Mmin*u),k4/(Mmin*u) [0.99000000 +/- 1e-13] [25.061763 +/- 1.36e-7] [0.069574494 +/- 4.33e-10] [0.0027761213 +/- 3.55e-11] [0.14226487 +/- 5.36e-10] [0.56905948 +/- 2.15e-9]
+s,half-cycles,chi_bound,n_bound,fraction 160 13 [0.45223421 +/- 1.81e-9] [0.21884381 +/- 4.04e-9] [5.1492364e-11 +/- 4.33e-19]
+s,half-cycles,chi_bound,n_bound,fraction 640 52 [1.8089368 +/- 3.28e-8] [8.8212749 +/- 2.45e-8] [2.0755822e-9 +/- 2.32e-17]
+chi_for_1pc,cycles_needed [9.4756574 +/- 2.45e-8] [136.19441 +/- 3.93e-6]
+e,T,chi,chi/T,k1/(Mmin*u),k4/(Mmin*u) [0.99990000 +/- 1e-13] [85.346322 +/- 7.53e-8] [0.12004061 +/- 1.38e-9] [0.0014065118 +/- 2.68e-11] [0.13218867 +/- 2.86e-9] [0.52875467 +/- 1.42e-9]
+s,half-cycles,chi_bound,n_bound,fraction 160 4 [0.24008122 +/- 2.75e-9] [0.058754957 +/- 2.27e-10] [1.3687739e-11 +/- 1.33e-20]
+s,half-cycles,chi_bound,n_bound,fraction 640 15 [0.90030459 +/- 4.73e-9] [1.0546330 +/- 1.95e-8] [2.4569061e-10 +/- 4.16e-18]
+chi_for_1pc,cycles_needed [9.4806325 +/- 4.10e-8] [78.978543 +/- 3.83e-7]
+rise_03,chi,k_cut_00=30000u/m,fraction [0.081554706 +/- 4.51e-10] [0.099345198 +/- 3.97e-10] [1.5124882e-16 +/- 4.79e-24]
+A,s_10pc_response,d,chi,classical_energy_gain [0.0030000000 +/- 3e-15] [149.07120 +/- 1.51e-6] [0.0013596408 +/- 1.36e-11] [0.0024681655 +/- 2.79e-11] [0.0049485347 +/- 1.76e-12]
+A,s_10pc_response,d,chi,classical_energy_gain [0.010000000 +/- 3e-14] [44.721360 +/- 4.51e-7] [0.0046721360 +/- 4.51e-11] [0.0026580839 +/- 8.98e-12] [0.0053303237 +/- 1.21e-11]
+alpha,delta,c,width_gg/Gamma_angle [0.10000000 +/- 1e-13] [4.6666667 +/- 3.34e-8] [0.074272307 +/- 2.24e-10] [0.022065502 +/- 2.16e-10]
+local chi/s ceiling [0.0098131697 +/- 1.09e-11]
+both classical gain,seed_1pc,seed_tiny; radial vacuum fraction s640 [23.108819 +/- 4.40e-7] [0.23108819 +/- 4.40e-9] [2.3108819e-11 +/- 4.40e-19] [3.3214040e-5 +/- 3.96e-13]
+e,T,chi,chi/T,k1/(Mmin*u),k4/(Mmin*u) 0.50000000 [7.8632903 +/- 2.00e-8] [0.032524409 +/- 2.46e-10] [0.0041362340 +/- 1.87e-11] [0.16399953 +/- 3.23e-9] [0.65599813 +/- 2.89e-9]
+s,half-cycles,chi_bound,n_bound,fraction 160 41 [0.66675038 +/- 5.33e-10] [0.51446403 +/- 1.53e-9] [2.3967834e-10 +/- 4.73e-18]
+s,half-cycles,chi_bound,n_bound,fraction 640 163 [2.6507393 +/- 1.35e-8] [49.659559 +/- 1.80e-7] [2.3135379e-8 +/- 3.77e-16]
+chi_for_1pc,cycles_needed [9.1341090 +/- 4.11e-8] [280.83859 +/- 4.19e-6]
+fraction_19_returns [2.0174155e-10 +/- 3.73e-18]
+e,T,chi,chi/T,k1/(Mmin*u),k4/(Mmin*u) [0.99000000 +/- 1e-13] [25.061763 +/- 1.36e-7] [0.10670030 +/- 3.70e-9] [0.0042574936 +/- 6.06e-12] [0.14226487 +/- 5.36e-10] [0.56905948 +/- 2.15e-9]
+s,half-cycles,chi_bound,n_bound,fraction 160 13 [0.69355193 +/- 4.02e-9] [0.56325925 +/- 4.13e-9] [1.3253083e-10 +/- 4.06e-18]
+s,half-cycles,chi_bound,n_bound,fraction 640 52 [2.7742077 +/- 3.95e-9] [63.708539 +/- 7.24e-8] [1.4990158e-8 +/- 3.44e-16]
+chi_for_1pc,cycles_needed [9.4756574 +/- 2.45e-8] [88.806289 +/- 2.39e-7]
+e,T,chi,chi/T,k1/(Mmin*u),k4/(Mmin*u) [0.99990000 +/- 1e-13] [85.346322 +/- 7.53e-8] [0.18175763 +/- 1.47e-9] [0.0021296481 +/- 1.40e-11] [0.13218867 +/- 2.86e-9] [0.52875467 +/- 1.42e-9]
+s,half-cycles,chi_bound,n_bound,fraction 160 4 [0.36351526 +/- 2.93e-9] [0.13806750 +/- 4.42e-9] [3.2164637e-11 +/- 4.31e-19]
+s,half-cycles,chi_bound,n_bound,fraction 640 15 [1.3631822 +/- 3.60e-8] [3.3356755 +/- 2.22e-8] [7.7708942e-10 +/- 4.42e-18]
+chi_for_1pc,cycles_needed [9.4806325 +/- 4.10e-8] [52.160850 +/- 5.52e-8]
+rise_03,chi,k_cut_00=30000u/m,fraction [0.12220747 +/- 4.09e-9] [0.099345198 +/- 3.97e-10] [3.4055534e-16 +/- 2.55e-24]
+A,s_10pc_response,d,chi,classical_energy_gain [0.0030000000 +/- 3e-15] [149.07120 +/- 1.51e-6] [0.0013596408 +/- 1.36e-11] [0.0038395069 +/- 1.28e-12] [0.0077085730 +/- 4.26e-11]
+A,s_10pc_response,d,chi,classical_energy_gain [0.010000000 +/- 3e-14] [44.721360 +/- 4.51e-7] [0.0046721360 +/- 4.51e-11] [0.0041353086 +/- 1.02e-11] [0.0083049133 +/- 4.05e-11]
+alpha,delta,c,width_gg/Gamma_angle [0.10000000 +/- 1e-13] 5.0000000 [0.079577472 +/- 4.55e-10] [0.025330296 +/- 8.95e-11]
+local chi/s ceiling [0.010523911 +/- 3.13e-10]
+both classical gain,seed_1pc,seed_tiny; radial vacuum fraction s640 [29.010320 +/- 2.51e-7] [0.29010320 +/- 2.51e-9] [2.9010320e-11 +/- 2.51e-19] [8.2494047e-5 +/- 6.78e-14]
+e,T,chi,chi/T,k1/(Mmin*u),k4/(Mmin*u) 0.50000000 [7.8632903 +/- 2.00e-8] [0.034832124 +/- 3.30e-10] [0.0044297136 +/- 2.85e-11] [0.16399953 +/- 3.23e-9] [0.65599813 +/- 2.89e-9]
+s,half-cycles,chi_bound,n_bound,fraction 160 41 [0.71405854 +/- 4.76e-9] [0.60264959 +/- 3.15e-9] [2.8076219e-10 +/- 4.71e-18]
+s,half-cycles,chi_bound,n_bound,fraction 640 163 [2.8388181 +/- 2.09e-8] [72.565296 +/- 1.79e-7] [3.3806697e-8 +/- 4.41e-16]
+chi_for_1pc,cycles_needed [9.1341090 +/- 4.11e-8] [262.23233 +/- 2.91e-7]
+fraction_19_returns [2.3563840e-10 +/- 2.29e-18]
+e,T,chi,chi/T,k1/(Mmin*u),k4/(Mmin*u) [0.99000000 +/- 1e-13] [25.061763 +/- 1.36e-7] [0.11400320 +/- 1.04e-9] [0.0045488899 +/- 6.67e-12] [0.14226487 +/- 5.36e-10] [0.56905948 +/- 2.15e-9]
+s,half-cycles,chi_bound,n_bound,fraction 160 13 [0.74102081 +/- 3.27e-9] [0.65727424 +/- 1.55e-9] [1.5465187e-10 +/- 3.61e-18]
+s,half-cycles,chi_bound,n_bound,fraction 640 52 [2.9640832 +/- 2.70e-8] [93.367028 +/- 1.11e-7] [2.1968586e-8 +/- 3.00e-16]
+chi_for_1pc,cycles_needed [9.4756574 +/- 2.45e-8] [83.117468 +/- 3.38e-7]
+e,T,chi,chi/T,k1/(Mmin*u),k4/(Mmin*u) [0.99990000 +/- 1e-13] [85.346322 +/- 7.53e-8] [0.19372293 +/- 3.71e-10] [0.0022698451 +/- 1.57e-11] [0.13218867 +/- 2.86e-9] [0.52875467 +/- 1.42e-9]
+s,half-cycles,chi_bound,n_bound,fraction 160 4 [0.38744586 +/- 7.42e-10] [0.15777769 +/- 3.60e-9] [3.6756386e-11 +/- 8.11e-20]
+s,half-cycles,chi_bound,n_bound,fraction 640 15 [1.4529220 +/- 2.78e-8] [4.0838419 +/- 3.68e-9] [9.5138461e-10 +/- 1.41e-18]
+chi_for_1pc,cycles_needed [9.4806325 +/- 4.10e-8] [48.939135 +/- 3.35e-7]
+rise_03,chi,k_cut_00=30000u/m,fraction [0.12999892 +/- 1.33e-9] [0.099345198 +/- 3.97e-10] [3.8561673e-16 +/- 1.78e-24]
+A,s_10pc_response,d,chi,classical_energy_gain [0.0030000000 +/- 3e-15] [149.07120 +/- 1.51e-6] [0.0013596408 +/- 1.36e-11] [0.0041137871 +/- 4.98e-11] [0.0082615136 +/- 4.46e-12]
+A,s_10pc_response,d,chi,classical_energy_gain [0.010000000 +/- 3e-14] [44.721360 +/- 4.51e-7] [0.0046721360 +/- 4.51e-11] [0.0044307974 +/- 2.54e-12] [0.0089009750 +/- 2.60e-11]
+e tag n mu singular_rate phase_reset_rate 0.5 null 1 0.0000000 0.0000000 0.0000000
+e tag n mu singular_rate phase_reset_rate 0.5 null 2 0.0000000 0.0000000 0.0000000
+e tag n mu singular_rate phase_reset_rate 0.5 null 3 0.0000000 0.0000000 0.0000000
+e tag n mu singular_rate phase_reset_rate 0.5 null 4 0.0000001 0.0000000 0.0000000
+e tag n mu singular_rate phase_reset_rate 0.5 sterile 1 0.0019168 0.0019168 0.0000289
+e tag n mu singular_rate phase_reset_rate 0.5 sterile 2 0.0004198 0.0004198 0.0000014
+e tag n mu singular_rate phase_reset_rate 0.5 sterile 3 0.0001072 0.0001073 0.0000001
+e tag n mu singular_rate phase_reset_rate 0.5 sterile 4 0.0000274 0.0000275 0.0000000
+e tag n mu singular_rate phase_reset_rate 0.5 hybrid 1 0.0020531 0.0020531 0.0000331
+e tag n mu singular_rate phase_reset_rate 0.5 hybrid 2 0.0004504 0.0004504 0.0000016
+e tag n mu singular_rate phase_reset_rate 0.5 hybrid 3 0.0001151 0.0001152 0.0000001
+e tag n mu singular_rate phase_reset_rate 0.5 hybrid 4 0.0000294 0.0000296 0.0000000
+e tag n mu singular_rate phase_reset_rate 0.5 angle 1 0.0865769 0.0885399 0.0482743
+e tag n mu singular_rate phase_reset_rate 0.5 angle 2 0.0139188 0.0174359 0.0023612
+e tag n mu singular_rate phase_reset_rate 0.5 angle 3 0.0000000 0.0038994 0.0001195
+e tag n mu singular_rate phase_reset_rate 0.5 angle 4 0.0000000 0.0008436 0.0000056
+e tag n mu singular_rate phase_reset_rate 0.99 null 1 0.0000000 0.0000000 0.0000000
+e tag n mu singular_rate phase_reset_rate 0.99 null 2 0.0000000 0.0000000 0.0000000
+e tag n mu singular_rate phase_reset_rate 0.99 null 3 0.0000000 0.0000000 0.0000000
+e tag n mu singular_rate phase_reset_rate 0.99 null 4 0.0000000 0.0000000 0.0000000
+e tag n mu singular_rate phase_reset_rate 0.99 sterile 1 0.0017027 0.0017033 0.0000726
+e tag n mu singular_rate phase_reset_rate 0.99 sterile 2 0.0010167 0.0010169 0.0000259
+e tag n mu singular_rate phase_reset_rate 0.99 sterile 3 0.0006958 0.0006959 0.0000121
+e tag n mu singular_rate phase_reset_rate 0.99 sterile 4 0.0004792 0.0004793 0.0000058
+e tag n mu singular_rate phase_reset_rate 0.99 hybrid 1 0.0018203 0.0018211 0.0000830
+e tag n mu singular_rate phase_reset_rate 0.99 hybrid 2 0.0010889 0.0010891 0.0000297
+e tag n mu singular_rate phase_reset_rate 0.99 hybrid 3 0.0007456 0.0007457 0.0000139
+e tag n mu singular_rate phase_reset_rate 0.99 hybrid 4 0.0005137 0.0005138 0.0000066
+e tag n mu singular_rate phase_reset_rate 0.99 angle 1 0.0829380 0.1031179 0.0892897
+e tag n mu singular_rate phase_reset_rate 0.99 angle 2 0.0372747 0.0488591 0.0351787
+e tag n mu singular_rate phase_reset_rate 0.99 angle 3 0.0160306 0.0280247 0.0153629
+e tag n mu singular_rate phase_reset_rate 0.99 angle 4 0.0000000 0.0171947 0.0066410
+e tag n mu singular_rate phase_reset_rate 0.9999 null 1 0.0000000 0.0000000 0.0000000
+e tag n mu singular_rate phase_reset_rate 0.9999 null 2 0.0000000 0.0000000 0.0000000
+e tag n mu singular_rate phase_reset_rate 0.9999 null 3 0.0000000 0.0000000 0.0000000
+e tag n mu singular_rate phase_reset_rate 0.9999 null 4 0.0000000 0.0000000 0.0000000
+e tag n mu singular_rate phase_reset_rate 0.9999 sterile 1 0.0006765 0.0006778 0.0000391
+e tag n mu singular_rate phase_reset_rate 0.9999 sterile 2 0.0005353 0.0005358 0.0000245
+e tag n mu singular_rate phase_reset_rate 0.9999 sterile 3 0.0004717 0.0004720 0.0000190
+e tag n mu singular_rate phase_reset_rate 0.9999 sterile 4 0.0004166 0.0004168 0.0000148
+e tag n mu singular_rate phase_reset_rate 0.9999 hybrid 1 0.0007215 0.0007231 0.0000445
+e tag n mu singular_rate phase_reset_rate 0.9999 hybrid 2 0.0005720 0.0005727 0.0000279
+e tag n mu singular_rate phase_reset_rate 0.9999 hybrid 3 0.0005044 0.0005048 0.0000217
+e tag n mu singular_rate phase_reset_rate 0.9999 hybrid 4 0.0004457 0.0004459 0.0000170
+e tag n mu singular_rate phase_reset_rate 0.9999 angle 1 0.0391580 0.0571138 0.0530531
+e tag n mu singular_rate phase_reset_rate 0.9999 angle 2 0.0237269 0.0357417 0.0316809
+e tag n mu singular_rate phase_reset_rate 0.9999 angle 3 0.0160279 0.0258691 0.0218091
+e tag n mu singular_rate phase_reset_rate 0.9999 angle 4 0.0108309 0.0199425 0.0158882
