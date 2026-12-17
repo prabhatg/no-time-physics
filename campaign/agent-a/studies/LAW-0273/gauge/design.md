@@ -1,0 +1,3 @@
+# Independent gauge attack
+
+Test LAW-0272's D,U,U,Q,Q,L thresholds with the **actual** charged chiral partners required by an ordinary N=1 multiplet. Include the entire MSSM at a common adjustable scale. Hold out the first high-scale x₁=x₂ crossing, its gap x₃−x₁ and perturbativity xᵢ>5 using the original effective boundaries and cuts. Try to restore a meeting over the full continuous superpartner threshold interval at one loop. Attack with independent thresholds and test how large a spread is needed. Compare at least one full charged N=1 two-loop stress, conditional on negligible new superpotential couplings, if possible. The inherited partly sterile gauge result is known. No fitting of finite matching jumps. No observational claims.

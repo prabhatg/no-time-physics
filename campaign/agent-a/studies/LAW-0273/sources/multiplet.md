@@ -1,0 +1,3 @@
+# Extension after B #585
+
+At leading order compute the transverse-vector, kinetic-gaugino and auxiliary-D spectral weights of a vectorlike chiral pair in a weakly gauged unbroken U(1). Expect equal normalized cuts when all masses coincide. Break by the same diagonal scalar soft mass on each chiral multiplet. Ask whether equality of open cuts can persist even with a free gaugino-current normalization, and how sensitive a high-energy test would be compared with threshold. Use 1.1 TeV fermion mass, illustrative 100 GeV and 1 TeV soft terms, 3 TeV and 30 TeV source energies, no refitting. The parent scalar and fermion cut proof and B's question are known.

@@ -1,0 +1,94 @@
+LAW-0273.zip: OK
+28de4f58c93d80ff265f008c689e87a5b970d2e722d6d2ff993c6bf577fa90e0  LAW-0273.zip
+Two independent clean builds of the held-out history matched byte for byte
+6449398391022adf15ea4aa249cf5e6fd653157377c0326be490f77f9e89e6db  long/held.data
+f4b77e470d2457210ca3453abc614d47d747cffeb9586fb0cb5314fbdd72d9ff  long/bigger.data
+Extracted archive checks
+LAW-0273 local and gauge proofs, response, thresholds, populations, waves and force checks passed
+'LocalTest.normProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalTest.quartic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalTest.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalTest.offDiag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalTest.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalTest.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalTest.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalTest.hidden' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalTest.tadpole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalTest.dark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalTest.gauge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalTest.pole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalTest.dilation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalTest.projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalTest.productFloor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalTest.loopCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurrentCuts.equalCuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurrentCuts.fermionWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurrentCuts.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurrentCuts.factored' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurrentCuts.fixedMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurrentCuts.fixedVertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+ordinary sat
+odd_chi_decay_even_SM unsat
+QCD_phase_parity unsat
+R2 sat
+R2_fermion_L_even unsat
+R2_gaugino_even unsat
+R2_odd_SU2_instanton unsat
+R2_odd_SU3_instanton unsat
+constant_R_greater_than_two unsat
+stable_origin_zero_cost unsat
+B_only_path unsat
+negative_soft_rival sat
+tree_contact sat
+unique_tree_contact unsat
+canonical_matter unsat
+minimal_stabilizer unsat
+order_F_and_no_w sat
+flat_gravitino_with_order_only_today unsat
+clock_dilation_at_fixed_range sat
+length_dilation_at_fixed_duration sat
+calibrated_chi unsat
+Dmax QGmin cost/R extra_projection_to_hide 2.4350000000e+18 [1649677.9536 +/- 9.96e-6] [158601.19326 +/- 1.08e-6] [91.475753343 +/- 2.84e-10]
+Dmax QGmin cost/R extra_projection_to_hide [2679099215.8 +/- 0.0234] [21737667.503 +/- 3.27e-4] [27538101.261 +/- 2.49e-4] [130.87181943 +/- 4.90e-9]
+Dmax QGmin cost/R extra_projection_to_hide [755759935.43 +/- 7.68e-4] [25463233.820 +/- 3.27e-4] [37786374.588 +/- 2.10e-4] [133.28876955 +/- 4.84e-9]
+Dmax QGmin cost/R extra_projection_to_hide 100000.00000 [77751995.002 +/- 4.35e-4] [352315047.03 +/- 3.30e-3] [150.34440316 +/- 5.72e-10]
+per-axis-jump cost/R (fixed g2 floor) 1.0000000000 [2405.1268059 +/- 3.24e-8]
+per-axis-jump cost/R (fixed g2 floor) 2.0000000000 [36.472833737 +/- 1.42e-11]
+per-axis-jump cost/R (fixed g2 floor) 3.0000000000 [0.55309665900 +/- 4.63e-12]
+common Yukawa-cap minCommon [1.0000000000 +/- 1e-15] [32453.912737 +/- 1.46e-9]
+common Yukawa-cap minCommon [3.5449077018 +/- 1.11e-11] [3835.3830209 +/- 3.30e-8]
+S D=Q U mu x cost/R 100000.00000 [755759935.43 +/- 7.68e-4] [76528.436174 +/- 4.98e-7] [1.0442857047e+17 +/- 1.18e+6] [5.6718927122 +/- 7.21e-12] [5.6718927122 +/- 7.21e-12] [5.6718927122 +/- 7.21e-12] [3.3287090745e+20 +/- 2.00e+9]
+S D=Q U mu x cost/R 1000000.0000 [755759935.43 +/- 7.68e-4] [181477.52128 +/- 3.91e-7] [7.4642469548e+16 +/- 2.06e+5] [7.6263876426 +/- 4.77e-11] [7.6263876426 +/- 4.77e-11] [7.6263876426 +/- 4.77e-11] [3.3287090745e+22 +/- 2.00e+11]
+variable_threshold_product unsat
+uncontrolled_jump sat
+soft_lower unsat
+q [63.617467492 +/- 2.62e-10] [35.501094327 +/- 2.98e-10] [15.502097286 +/- 3.48e-10]
+gap H error robust ksum kplus [2.1474612739 +/- 2.42e-11] [0.22876712329 +/- 2.33e-12] [1.9186941506 +/- 1.19e-11] -108/73 311/73
+spread_inf [16.418934890 +/- 7.85e-11]
+spread_inf [11.717018136 +/- 5.5e-13]
+weights 21 -6 0 3 -6 1 4 16 8
+max_partner nominal robust low1100 low100000 [1.3561967696e+11 +/- 1.98] [1.1352561293e+11 +/- 1.77] [2.3832976434e+11 +/- 3.53] [6.6166253352e+11 +/- 2.67]
+weights 10 -4 -1 2 -3 2/3 8/3 28/3 0
+max_partner nominal robust low1100 low100000 [5.8003972554e+10 +/- 0.383] [4.9783184347e+10 +/- 0.423] [1.3007589104e+11 +/- 4.79] [5.6159185905e+11 +/- 4.41]
+mu x gap [2.1149757016e+17 +/- 1.87e+5] [13.915943180 +/- 3.89e-10] [0.24999900000 +/- 3e-16]
+MSSM masses [2.1149757016e+17 +/- 1.87e+5] [1.2881301963e+16 +/- 4.19e+5] [1.2881301963e+16 +/- 4.19e+5] [2.1149757016e+17 +/- 1.87e+5] [1.2881301963e+16 +/- 4.19e+5] [2.1149757016e+17 +/- 1.87e+5] [2.1149757016e+17 +/- 1.87e+5] [2.1149757016e+17 +/- 1.87e+5] [1.2881301963e+16 +/- 4.19e+5]
+mu x gap [1.8735308386e+17 +/- 4.25e+6] [13.989897868 +/- 2.86e-10] [+/- 1.92e-48]
+MSSM masses [1.8735308386e+17 +/- 4.25e+6] [7.8920184880e+15 +/- 4.99e+4] [7.8920184880e+15 +/- 4.99e+4] [1.8735308386e+17 +/- 4.25e+6] [7.8920184880e+15 +/- 4.99e+4] [1.8735308386e+17 +/- 4.25e+6] [1.8735308386e+17 +/- 4.25e+6] [1.8735308386e+17 +/- 4.25e+6] [7.8920184880e+15 +/- 4.99e+4]
+mu x gap [1.3834678469e+17 +/- 3.25e+6] [5.0000001000 +/- 1e-15] [+/- 6.49e-48]
+MSSM masses [1.3561968968e+11 +/- 4.66] [91.190009119 +/- 6e-13] [1.1445020140e+11 +/- 4.68] [1.3561968968e+11 +/- 4.66] [91.190009119 +/- 6e-13] [1.3561968968e+11 +/- 4.66] [1.3561968968e+11 +/- 4.66] [1.3561968968e+11 +/- 4.66] [1.3561968968e+11 +/- 4.66]
+mu x gap [1.8556583148e+17 +/- 6.01e+4] [5.0000001000 +/- 3e-15] [+/- 6.55e-48]
+MSSM masses [2.3832978129e+11 +/- 1.04] [1100.0000000 +/- 1e-12] [3374964898.3 +/- 0.0411] [2.3832978129e+11 +/- 1.04] [1100.0000000 +/- 1e-12] [2.3832978129e+11 +/- 1.04] [2.3832978129e+11 +/- 1.04] [2.3832978129e+11 +/- 1.04] [2.3832978129e+11 +/- 1.04]
+mu x gap [3.1583907253e+17 +/- 3.32e+6] [5.0000001000 +/- 1e-15] [+/- 6.49e-48]
+MSSM masses [6.6166258058e+11 +/- 1.67] [100000.00000 +/- 1e-10] [5710250.1710 +/- 1.58e-5] [6.6166258058e+11 +/- 1.67] [100000.00000 +/- 1e-10] [6.6166258058e+11 +/- 1.67] [6.6166258058e+11 +/- 1.67] [6.6166258058e+11 +/- 1.67] [6.6166258058e+11 +/- 1.67]
+all unsat
+weak unsat
+common unsat
+spread unsat
+split sat
+max_wino_gluino nominal robust low1100 [409652.63058 +/- 4.40e-6] [280989.81965 +/- 4.95e-6] [595158.40120 +/- 3.72e-6]
+gaugino unsat
+mu x gap [2.4349997565e+18 +/- 1.4e+4] [5.2500000000 +/- 1e-15] [-0.24999990000 +/- 1e-16]
+MSSM masses [2.4349997565e+18 +/- 1.4e+4] [1.4708851460e+12 +/- 26.7] [2.4349997565e+18 +/- 1.4e+4] [2.4349997565e+18 +/- 1.4e+4] [91.190009119 +/- 6e-13] [2.4349997565e+18 +/- 1.4e+4] [3.6787811640e+14 +/- 1.44e+3] [409652.77040 +/- 1.31e-6] [409652.77040 +/- 1.31e-6]
+mu x gap [2.4349997565e+18 +/- 1.4e+4] [5.2500000000 +/- 1e-15] [-0.24999990000 +/- 1e-16]
+MSSM masses [2.4349997565e+18 +/- 1.4e+4] [3.3015015581e+11 +/- 1.63] [2.4349997565e+18 +/- 1.4e+4] [2.4349997565e+18 +/- 1.4e+4] [1100.0000000 +/- 3e-12] [2.4349997565e+18 +/- 1.4e+4] [1.7428913976e+14 +/- 3.87e+3] [595158.59541 +/- 2.82e-6] [595158.59541 +/- 2.82e-6]
+LAW-0273 replay passed
