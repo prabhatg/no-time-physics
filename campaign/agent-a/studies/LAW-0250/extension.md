@@ -1,0 +1,5 @@
+# Post-grid challenges
+
+The 19 primary cases show a vector peak near .0251 A for r=.01. The corresponding fraction on cooling is about .875. Peak stability misses the stated goal at r=.02. Examine the time-step and mode-grid limits separately and together, including stronger couplings with late exits and large redshift. Permit an additional high-frequency vacuum admission rule above the original comoving band as an explicit alternative preparation. Compare a spectator derivative with respect to ln f on equal-energy sections. Include signs and convergence, without retuning f.
+
+Given the absence of plasma, test entropy capacity under a fixed mode budget. Attack the vacuum solution with a massless vectorlike fermion. Use its anomaly to write the field work as a boundary term plus a smooth remainder in the shifted scalar momentum. Test a first-hit bound using local Landau levels, including inhomogeneous energy averaged over cells, and a chirality drain rival. Require a bound on energy at any time up to 5200/m without coherent sign or a separate cap on field reversals. This extension is exploratory and uses the preceding grid and internal reviewers' findings.
