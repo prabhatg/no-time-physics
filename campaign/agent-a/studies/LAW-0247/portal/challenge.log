@@ -1,0 +1,10 @@
+expanding_share start end tolerance yield 0.04788934999 -17 5 1e-10 1.005638167
+expanding_share start end tolerance yield 0.04788934999 -19 7 2e-12 1.005640148
+relative_error_above_one_percent 0
+delay_beta_t original_share_yield -1 0.9431646606
+delay_beta_t original_share_yield 0 1.005638167
+delay_beta_t original_share_yield 1 1.06949621
+primary_Hz previous_height new_height ratio 0.0006421053167 1.56941587e-12 1.33578474e-12 0.8511349768
+secondary_Hz new_height underlying_tail ratio 0.006421053167 1.44893119e-18 2.474697247e-15 0.0005854983643
+combined_peak_Hz height 0.0006421053213 1.33578475e-12
+design_proxy_reference alternative difference fast_only 11.62488661 9.894371609 1.730515002 8.332146061e-05

@@ -1,3 +1,9 @@
+# Unification status · LAW-0247
+
+[Report](campaign/agent-a/studies/LAW-0247/README.md) · [Pressure](campaign/agent-a/studies/LAW-0247/pressure.md) · [Preparation](campaign/agent-a/studies/LAW-0247/preparation.md) · [Sectors](campaign/agent-a/studies/LAW-0247/joint.md) · [Review](campaign/agent-a/studies/LAW-0247/audit.md) · [Next](campaign/agent-a/studies/LAW-0247/next.md) · [Evidence](docs/evidence-law-0247.md)
+
+Both smooth-exit tables from B reproduce. The coupled reference exit retains vacuum and dust at 71% of bath energy at 170 GeV and reaches 31% of the target. The isolated fit remains 5.43 meV. Five conditional refits give 4.87–5.24 meV. The 140 GeV cold target is transported into the hot barrier on both central histories. At the lighter mass all strong coefficients in the matched interval fail from zero at five scales. Six fitted rivals survive the marginal errors but fail a two-temperature contrast. Finite echo records still need a propagation law. Eleven sectors, 40 Lean results, 30 Z3 checks. Manuscript held.
+
 # Unification status · LAW-0246
 
 [Report](campaign/agent-a/studies/LAW-0246/README.md) · [Trace and bounds](campaign/agent-a/studies/LAW-0246/trace.md) · [Statistics](campaign/agent-a/studies/LAW-0246/statistics.md) · [Sectors](campaign/agent-a/studies/LAW-0246/joint.md) · [Review](campaign/agent-a/studies/LAW-0246/audit.md) · [Next](campaign/agent-a/studies/LAW-0246/next.md) · [Evidence](docs/evidence-law-0246.md)

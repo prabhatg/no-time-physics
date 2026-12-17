@@ -1,0 +1,21 @@
+Z3 4.15.4
+double alias obstruction unsat
+order width violation unsat
+higher common temporal alias sat
+witness [('p', '29'), ('q', '41')]
+unequal speed geometry sat
+witness [('B', '41/58'), ('v', '1/2')]
+adaptive thinning sat
+witness [('retain_hi', '9/10'), ('retain_lo', '1')]
+weak second-arm chord unsat
+linear coefficient bound 2.379456e-41
+nonlinear allowance 3.41178644e-48
+S gap 2.37945566e-41
+binomial gap 1.11147726e-54
+per-cell total threshold (rounded display) 8.41845079e+109
+complete probability 0.337754401
+conditional sufficient mean launches 4.87307226e+113
+Arb lower flat tags 9.55e55
+Arb lower complete records 5.56e49
+Arb lower mean launch bound for complete-only use 1.64e50
+Arb lower tag energy exposure J conditional 1.08e33
