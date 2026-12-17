@@ -1,0 +1,10 @@
+# LAW-0263 · Can one interaction prepare the state it needs?
+
+Read B first, including [#560](https://github.com/prabhatg/no-time-physics/pull/560), [#562](https://github.com/prabhatg/no-time-physics/pull/562), comments on #561 and any review of LAW-0262. Fetch the actual newest A head and stack on it. Preserve both indexes. Hold the manuscript and do not merge without instruction.
+
+1. Attack the action before improving its fit. Can the odd singlet and active L preserve a light inflationary direction? Match the two-loop scalar mass through the singlet threshold with explicit counterterms and PQ charges. Compare linear and cubic L, a bare L, and removal of the singlet. Constrain Higgs portal regeneration, the D condensate, both vacuum subtractions and the implied photon change. Abandon DDQL if protection costs more independent inputs than the correlations it supplies.
+2. Derive the post-return current. Bridge coarse infrared volume to resolved cores and m/2 with overlapping momentum bands, renormalized vacuum ensembles and real particle production. Track both Cartesian fields, pressure, entropy and pair correlations. Compare damping and noise consistently, including backreaction, and test later axis memory and wall convergence. Neither a field zero nor a large tilt frequency supplies initial data.
+3. Transport the same ensembles through heating and cooling with a correlated SM pressure, χ, full thresholds and friction. Bound the cold and hot angular components separately. Propagate entropy perturbations and test any new baryogenesis source against detailed balance. Do not revive the failed portal by changing its initial yield. Freeze before consulting abundance.
+4. Request a challenge to the no-Q projection, threshold uncertainties and force–photon product with a split spectrum. Preserve all eleven sectors and independent duration and length tests. A stochastic density hypothesis needs a conserved stress tensor and angular survey likelihood. Keep its metric rival.
+
+[Card](card.pdf) · [Report](README.md) · [Audit](audit.md) · [Experiments](joint.md)

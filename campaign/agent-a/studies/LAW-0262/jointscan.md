@@ -1,0 +1,3 @@
+# Joint post-selection scan
+
+The nominal 60 TeV DDQL with active 1.1 TeV L just misses the pivot proxy in a thermal test. Compare common D₁,Q masses 30,45,60,90,120 TeV with D₂ fixed at 37.123 PeV from fitted two-loop alignment at 60 TeV. Hold the rest fixed. Test both y_N=.16 and .32 switched on above G. Decay parameters remain κ=10⁻⁸ for each colored state. Screen the profiles with W=1 unit winding, equal anomalies, high crossing and |gap|<.25. Use reduced heat gates as before and no dark abundance information for the inflation fit. All scan outcomes descriptive. These mass choices and the thermal closure lack protection.

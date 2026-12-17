@@ -1,0 +1,3 @@
+# Nonlinear and trace-shape challenge
+
+After observing rapid linear growth at p/m_trace=.3, test a single real periodic cosine of the same initial amplitude, displacement only, against finite-amplitude evolution. Require circular dispersion >.1 before T=1200 GeV and flag if finite-grid gate shifts >2%. Challenge with a metric coupling B(θ)=((θ+π/2)²−(π/2)²)/π on the explored interval, smoothly continued to a periodic function outside it. This variant matches the vacuum force and has purely quadratic thermal potential. Compare local Floquet growth from an independent continuum integration. Keep zero-mode, high-k and unavailable reheating controls explicit. This follow-up is exploratory.

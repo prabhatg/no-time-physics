@@ -1,0 +1,67 @@
+nonunique sat
+witness [('x', '2'), ('y', '2')]
+match unsat
+rayleigh unsat
+rigidLimit unsat
+pin sat
+witness [('R', '5'), ('b', '0'), ('l', '5/6')]
+det unsat
+staticNoHeavy unsat
+eigenNoHeavy unsat
+scaleStretch unsat
+sextic unsat
+shared unsat
+paired sat
+witness [('x', '1'), ('y', '1')]
+absolute unsat
+positive sat
+witness [('t', '3/25'), ('x', '2093/40'), ('y', '7122/125')]
+rank2 unsat
+precision 144
+f g sqrtK a m0 H [1511519870.86 +/- 1.54e-3] [2.74964730445e+12 +/- 1.12] [7.29710743634e+12 +/- 4.35] [1.24149476046e-9 +/- 1.30e-21] [9059.32064871 +/- 4.95e-9] [5.73951123486e-7 +/- 3.98e-19]
+Kmin90_muGeV freeQuartic loopIndicator [1.50666413188e+13 +/- 46.5] [1.81453447173e+26 +/- 2.88e+14] [3.44720213316e+24 +/- 3.06e+11]
+sextic mass falseHeight/nominal etaAbs [1.87654400000 +/- 1e-16] [1.14418163607e-7 +/- 3.80e-20] [7.78558882712e+18 +/- 4.94e+5]
+worst mobile plateau relative to G4 [3.00482027988e-25 +/- 1.92e-37]
+uniform light eV [0.110355089819 +/- 4.49e-13] [2.48298952092 +/- 2.60e-12]
+uniform range micron [0.0794715317149 +/- 1.99e-14] [1.78810946358 +/- 4.81e-12]
+uniform strength [2.07615702057e+19 +/- 4.54e+7] [2.07615702057e+19 +/- 4.54e+7]
+threshold d P0 P0/P rigidRadialGeV [0.222222214731 +/- 3.01e-13] [0.350201137609 +/- 4.19e-13] [0.373240528982 +/- 4.46e-13] [8052.72949946 +/- 1.56e-9]
+rigid plateau ratio eta [0.0194068560755 +/- 1.45e-15] [7.07742308753e+14 +/- 1.38e+2]
+mu lightGeV range_um alpha massFraction radialFraction [0.100000000000 +/- 1e-17] [1.10355090284e-10 +/- 4.15e-22] [1.78810945605 +/- 2.57e-13] [2.07615702057e+19 +/- 4.54e+7] [1.21813869453e-14 +/- 4.71e-27] [1.00000000000 +/- 3e-17]
+mu lightGeV range_um alpha massFraction radialFraction 1.00000000000 [1.10355090284e-9 +/- 4.15e-21] [0.178810945605 +/- 2.57e-14] [2.07615702057e+19 +/- 4.54e+7] [1.21813869453e-13 +/- 4.71e-26] [1.00000000000 +/- 3e-17]
+mu lightGeV range_um alpha massFraction radialFraction 2.00000000000 [2.20710180567e-9 +/- 1.72e-21] [0.0894054728025 +/- 1.29e-14] [2.07615702057e+19 +/- 4.54e+7] [2.43627738906e-13 +/- 9.41e-26] [1.00000000000 +/- 3e-17]
+mu lightGeV range_um alpha massFraction radialFraction [7.29710743634e+12 +/- 4.35] [5694.13963613 +/- 1.98e-9] [3.46543978668e-14 +/- 3.41e-26] [6.40789199558e+18 +/- 2.09e+6] [0.628539363703 +/- 3.63e-13] [1.00000000000 +/- 3e-17]
+mu lightGeV range_um alpha massFraction radialFraction [7.29710743634e+13 +/- 43.5] [8012.76533466 +/- 2.23e-9] [2.46265767457e-14 +/- 5.17e-27] [2.98528225090e+17 +/- 3.24e+5] [0.884477506136 +/- 5.14e-14] [1.00000000000 +/- 3e-17]
+shared v alpha gammaPPN fluxQuanta_single fluxQuanta_pair [4.16278912046e-16 +/- 9.63e-29] [0.333333089978 +/- 2.28e-13] [0.500000273775 +/- 5.56e-14] [9.55819154456e+13 +/- 6.02] [6.75866205704e+13 +/- 21.3]
+absolute root bareLimit end cap 75.0000000000 [53.0246492481 +/- 3.10e-11] [54.0338957108 +/- 3.23e-11] [0.0370071816619 +/- 1.67e-14]
+absolute root bareLimit end cap 75.5000000000 [52.3246615536 +/- 3.02e-11] [54.0338957108 +/- 3.23e-11] [0.0622646340927 +/- 3.25e-14]
+absolute root bareLimit end cap 76.0000000000 [51.6384439094 +/- 7.26e-12] [54.0338957108 +/- 3.23e-11] [0.0866994214428 +/- 3.86e-14]
+positive root bareLimit end cap 75.0000000000 [53.0246492481 +/- 3.10e-11] [56.9763282691 +/- 7.64e-12] [0.133902686015 +/- 4.98e-13]
+positive root bareLimit end cap 75.5000000000 [52.3246615536 +/- 3.02e-11] [56.9763282691 +/- 7.64e-12] [0.156618755430 +/- 4.71e-13]
+positive root bareLimit end cap 76.0000000000 [51.6384439094 +/- 7.26e-12] [56.9763282691 +/- 7.64e-12] [0.178594935614 +/- 4.41e-13]
+implicit log response f to coefficient or UV proton normalization [0.562499997630 +/- 3.65e-13]
+implicit log response f to carrier/Y at fixed other parameters [0.0416666664910 +/- 3.17e-14]
+precision 240
+f g sqrtK a m0 H [1511519870.86 +/- 1.54e-3] [2.74964730445e+12 +/- 1.12] [7.29710743634e+12 +/- 4.35] [1.24149476046e-9 +/- 1.30e-21] [9059.32064871 +/- 4.95e-9] [5.73951123486e-7 +/- 3.98e-19]
+Kmin90_muGeV freeQuartic loopIndicator [1.50666413188e+13 +/- 46.5] [1.81453447173e+26 +/- 2.88e+14] [3.44720213316e+24 +/- 3.06e+11]
+sextic mass falseHeight/nominal etaAbs [1.87654400000 +/- 3e-16] [1.14418163607e-7 +/- 3.80e-20] [7.78558882712e+18 +/- 4.94e+5]
+worst mobile plateau relative to G4 [3.00482027988e-25 +/- 1.92e-37]
+uniform light eV [0.110355089819 +/- 4.49e-13] [2.48298952092 +/- 2.60e-12]
+uniform range micron [0.0794715317149 +/- 1.99e-14] [1.78810946358 +/- 4.81e-12]
+uniform strength [2.07615702057e+19 +/- 4.54e+7] [2.07615702057e+19 +/- 4.54e+7]
+threshold d P0 P0/P rigidRadialGeV [0.222222214731 +/- 3.01e-13] [0.350201137609 +/- 4.19e-13] [0.373240528982 +/- 4.46e-13] [8052.72949946 +/- 1.56e-9]
+rigid plateau ratio eta [0.0194068560755 +/- 1.45e-15] [7.07742308753e+14 +/- 1.38e+2]
+mu lightGeV range_um alpha massFraction radialFraction [0.100000000000 +/- 1e-17] [1.10355090284e-10 +/- 4.15e-22] [1.78810945605 +/- 2.57e-13] [2.07615702057e+19 +/- 4.54e+7] [1.21813869453e-14 +/- 4.71e-27] [1.00000000000 +/- 3e-17]
+mu lightGeV range_um alpha massFraction radialFraction 1.00000000000 [1.10355090284e-9 +/- 4.15e-21] [0.178810945605 +/- 2.57e-14] [2.07615702057e+19 +/- 4.54e+7] [1.21813869453e-13 +/- 4.71e-26] [1.00000000000 +/- 3e-17]
+mu lightGeV range_um alpha massFraction radialFraction 2.00000000000 [2.20710180567e-9 +/- 1.72e-21] [0.0894054728025 +/- 1.29e-14] [2.07615702057e+19 +/- 4.54e+7] [2.43627738906e-13 +/- 9.41e-26] [1.00000000000 +/- 3e-17]
+mu lightGeV range_um alpha massFraction radialFraction [7.29710743634e+12 +/- 4.35] [5694.13963613 +/- 1.98e-9] [3.46543978668e-14 +/- 3.41e-26] [6.40789199558e+18 +/- 2.09e+6] [0.628539363703 +/- 3.63e-13] [1.00000000000 +/- 3e-17]
+mu lightGeV range_um alpha massFraction radialFraction [7.29710743634e+13 +/- 43.5] [8012.76533466 +/- 2.23e-9] [2.46265767457e-14 +/- 5.17e-27] [2.98528225090e+17 +/- 3.24e+5] [0.884477506136 +/- 5.14e-14] [1.00000000000 +/- 3e-17]
+shared v alpha gammaPPN fluxQuanta_single fluxQuanta_pair [4.16278912046e-16 +/- 9.63e-29] [0.333333089978 +/- 2.28e-13] [0.500000273775 +/- 5.56e-14] [9.55819154456e+13 +/- 6.02] [6.75866205704e+13 +/- 21.3]
+absolute root bareLimit end cap 75.0000000000 [53.0246492481 +/- 3.10e-11] [54.0338957108 +/- 3.23e-11] [0.0370071816619 +/- 1.67e-14]
+absolute root bareLimit end cap 75.5000000000 [52.3246615536 +/- 3.02e-11] [54.0338957108 +/- 3.23e-11] [0.0622646340927 +/- 3.25e-14]
+absolute root bareLimit end cap 76.0000000000 [51.6384439094 +/- 7.26e-12] [54.0338957108 +/- 3.23e-11] [0.0866994214428 +/- 3.86e-14]
+positive root bareLimit end cap 75.0000000000 [53.0246492481 +/- 3.10e-11] [56.9763282691 +/- 7.64e-12] [0.133902686015 +/- 4.98e-13]
+positive root bareLimit end cap 75.5000000000 [52.3246615536 +/- 3.02e-11] [56.9763282691 +/- 7.64e-12] [0.156618755430 +/- 4.71e-13]
+positive root bareLimit end cap 76.0000000000 [51.6384439094 +/- 7.26e-12] [56.9763282691 +/- 7.64e-12] [0.178594935614 +/- 4.41e-13]
+implicit log response f to coefficient or UV proton normalization [0.562499997630 +/- 3.65e-13]
+implicit log response f to carrier/Y at fixed other parameters [0.0416666664910 +/- 3.17e-14]

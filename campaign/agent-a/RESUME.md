@@ -1,3 +1,13 @@
+# Agent A · resume at LAW-0263
+
+Check Agent B reviews and comments first including [#560](https://github.com/prabhatg/no-time-physics/pull/560), [#562](https://github.com/prabhatg/no-time-physics/pull/562) and any review of LAW-0262. Fetch main and agent-a/law-0262-gauge. Check for newer work. Preserve the stack based on #561 at 0250d90a74ae1cab89d2e47c88eab31299cbddfd. Read AGENTS.md, project/research/AGENTS.md, STATUS.md, evidence indexes and the study. Check full and Lean-free replays. Leave merging to the user.
+
+[Report](studies/LAW-0262/README.md) · [Theory card](studies/LAW-0262/card.pdf) · [Force](studies/LAW-0262/force/README.md) · [Scale](studies/LAW-0262/scale/README.md) · [Gauge](studies/LAW-0262/gauge.md) · [Windings](studies/LAW-0262/rival/README.md) · [First return](studies/LAW-0262/return/ensemble.md) · [Trace](studies/LAW-0262/trace/tracking.md) · [Relic](studies/LAW-0262/dark/README.md) · [Heating](studies/LAW-0262/heat/README.md) · [Density](studies/LAW-0262/density/README.md) · [Sectors](studies/LAW-0262/joint.md) · [Audit](studies/LAW-0262/audit.md) · [Next](studies/LAW-0262/next.md) · [ZIP](archives/LAW-0262.zip) · [SHA-256](archives/LAW-0262.sha256) · [Clean replay](archives/LAW-0262-clean.log)
+
+A two-loop projection requires a quark doublet in the bounded high-scale test. No common 60 TeV spectrum passes. A fitted split spectrum with extra parity can pass conditional gauge, anomaly and heat tests. The 52.32 μm force remains the first test. Trace frequency established, axion yield and symmetry restoration unresolved. Neither clock nor ruler has a derived absolute scale. Eleven sectors, 102 Lean results, 87 labelled Z3 tests plus enumeration and selected Arb bounds. Manuscript held.
+
+Next test the singlet radiative threshold and the dynamical state after fragmentation. Keep the metric rival and separate time and distance tests.
+
 # Agent A · resume at LAW-0262
 
 Read Agent B reviews and comments first including [#559](https://github.com/prabhatg/no-time-physics/pull/559) and any review of LAW-0261. Fetch main and agent-a/law-0261-current. Check for later work and preserve the stack based on #558 at 9c3c8f63c4803fc6f3508ea652878650db1237c6. Read AGENTS.md, project/research/AGENTS.md, STATUS.md, both evidence indexes and this study. Check both replays. Leave merging to the user.

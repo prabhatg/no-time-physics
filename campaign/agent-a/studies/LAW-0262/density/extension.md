@@ -1,0 +1,3 @@
+# Observable follow-up
+
+The conditional anticorrelation is small. Use a directly measurable antipodal half-difference on one sky. Subtract a fitted monopole and quantify its effect on the correlation. Test the conditional source against finite calibration noise. Hold out z=2.33 for the half-difference under independent pairwise 1.17 percent errors (idealized). Compare to the noise amplitude where the pointwise density fluctuation reaches 10% of late dark energy. Reject detectability at unit signal to noise in this small-fluctuation regime if the latter threshold is lower. Also estimate the finite log-bin behavior of w for z near zero. This extension is exploratory.

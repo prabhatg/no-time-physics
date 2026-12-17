@@ -1,0 +1,3 @@
+# Exploratory follow-up to the running scan
+
+Use the split DDUQQL candidate with fixed D winding +1, Q masses G=1555850 GeV and 60 TeV respectively and all others 60 TeV. Compare DDQL with second D at f, remaining fields at 60 TeV. Impose normalized anomaly +1 in all three gauge factors. Forecast two Q doublets can restore a large gluon radial width even when their net phase anomaly vanishes. Test a PQ-neutral power-two mass for the extra D and a bare neutral mass, keeping thresholds and angular couplings fixed. Compare one-loop shape relative to the tree inflation height and vacuum curvature before retuning. Estimate survival and entropy injection with κ=10⁻⁸, no late production and conditional annihilation bounds. Use linear and cubic L profiles separately.

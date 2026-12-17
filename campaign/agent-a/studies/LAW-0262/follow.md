@@ -1,0 +1,3 @@
+# Split threshold test after the common scan
+
+The common-threshold ranks are known. Explore DQL with one anomalous D and L, Q a phase-neutral quark doublet, or DDQL with one phase-neutral D and Q. Vary one threshold at a time from 30 TeV to 10^14 GeV, retaining D at 60 TeV. Also inspect DUQQ, DDQQE and DDUQQL from the one-loop false hits. Test whether any unsplit partner predicts the mass preferred by running. In particular the scale hypothesis already supplies f≈1.51×10^9 GeV and G≈1.56×10^6 GeV. Test those scales as submitted values separately before fitting a new mass. Report costs for top, gauge boundary, matching, UV sensitivity and allowed decay interactions. Treat every such comparison as post-selection.

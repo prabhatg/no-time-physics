@@ -1,0 +1,3 @@
+# Exploratory thermal gate for B #562
+
+Return the proposed doublet to the parent continuous one-bath transfer. Dirac L mass from Φ, derivative p=1. The radial decay opens when m_L=1.1 TeV. Include it with Fermi factors, inverse reactions and trial dispersion c_L=.25, vary to 0 and .5. Also include D,Q,L and heavier colored spectator energy and trace from equilibrium Fermi integrals. Take DDQL with D₂=37.123 PeV, DDUQQL with Q₂=8.357 PeV. Exclude very heavy spectator contributions to the thermalized bath if negligible. Compare D alone, DL and bare-L rivals, common axion and radial temperature. Test Δ<.1 and inherited |shift+.08|<.05. Freeze prior to checking. No application to the actual first-return state until thermal closure established.
