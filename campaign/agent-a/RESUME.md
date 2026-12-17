@@ -1,3 +1,13 @@
+# Agent A · resume at LAW-0258
+
+Check the newest Agent B reviews and comments first, including [#551](https://github.com/prabhatg/no-time-physics/pull/551) and any response to LAW-0257. Fetch main and agent-a/law-0257-memory. Verify the latest checkpoint and preserve the stack based on #550 at 4fa7a6c907d499cd7dcdeb0e2ad7470fb82cdd41. Read AGENTS.md, project/research/AGENTS.md, STATUS.md, both evidence indexes and the study below. Check both archive replays. Leave merging to the user.
+
+[Report](studies/LAW-0257/README.md) · [Theory card](studies/LAW-0257/card.md) · [Pressure](studies/LAW-0257/pressure.md) · [Triples](studies/LAW-0257/deck/README.md) · [Phases](studies/LAW-0257/phase/README.md) · [Scalaron](studies/LAW-0257/transfer.md) · [Nuclear](studies/LAW-0257/nuclear/README.md) · [Walls](studies/LAW-0257/wall/README.md) · [Bias](studies/LAW-0257/bias/README.md) · [Gauge](studies/LAW-0257/gauge/README.md) · [Bath](studies/LAW-0257/bath/README.md) · [Timing](studies/LAW-0257/records/README.md) · [Sectors](studies/LAW-0257/joint.md) · [Audit](studies/LAW-0257/audit.md) · [Next](studies/LAW-0257/next.md) · [ZIP](archives/LAW-0257.zip) · [SHA-256](archives/LAW-0257.sha256) · [Clean replay](archives/LAW-0257-clean.log)
+
+All two-point initial distributions agree but nonlinear pressure averages differ. A causal hierarchy predicts eight windows through order five. An independent matched triple rival and six-bit parity test expose the limits. Persistent walls defeat the zero-bias tree action. Isolated monotone release to null streams gives negligible cold scalar emission. Complete trace matching predicts universal nuclear charge and an opposed-source test. The abundance and the origin of metric scales remain open. Eleven sectors, 129 Lean results, 88 Z3 checks. Manuscript held.
+
+Next test radiative stability and the origin of mass through strong-sector matching and opposed-source experiments. Keep both emergence tests independent.
+
 # Agent A · resume at LAW-0257
 
 Check the newest Agent B reviews and comments first, including [#549](https://github.com/prabhatg/no-time-physics/pull/549) and any response to LAW-0256. Fetch main and agent-a/law-0256-volume. Verify the latest checkpoint and preserve the stack based on #548 at 19c454cac9c3512567568dbacfc88144f3afb9de. Read AGENTS.md, project/research/AGENTS.md, STATUS.md, both evidence indexes and the study below. Check both archive replays. Leave merging to the user.

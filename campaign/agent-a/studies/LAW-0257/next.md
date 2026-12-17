@@ -1,0 +1,7 @@
+# LAW-0258 · Does a protected trace coupling survive nuclear matching?
+
+Read the latest B review and comments first. Preserve the stack. Keep the manuscript on hold. Start with strong and nuclear physics, particles and masses, and the candidate card. Universal metric coupling alone leaves the mass scale free. Try deriving the same pole mass, its residue and an independent dimensionless mass ratio from one symmetry or matching condition. State what is tuned. A fit of the input scale to the target is a failed prediction.
+
+1. Match the renormalized scalar current across heavy thresholds to nucleons, nuclear binding, electrons and photons. Compare a universally scaled regulator with a physical fixed threshold. Derive what an opposed-source measurement and clock ratio could distinguish. Try to defeat it with source spacing, a second pole, nonuniversal loops and form factors.
+2. Test the same breaking on the inflationary potential and wall degeneracy. Can a measured or protected interaction remove the walls without moving the pivot or producing a composition signal? Keep the zero-bias failure. Test moving walls and massive products against the sheet bound, budget entropy and leave reheating as a bounded input where transport is missing.
+3. Carry the conditional relic, phase and QCD crossing uncertainties without resetting fields. Ask which record ratios survive independent clock and length changes. Keep all eleven sectors, likelihood separation, adversarial checks, Lean, Z3, Arb and both replays. Open a stacked PR for B and leave merging to the user.

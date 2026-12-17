@@ -1,0 +1,22 @@
+LAW-0257.zip: OK
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Gauge and weighted pressure bounds verified
+Triple statistics and pressure obstruction verified
+Verified triple records, compensated flight and sensor budgets
+Reversible charged kinetics verified
+Verified twisted-boundary and biased 3D wall comparisons
+Verified wall tension and bias audit
+Phase, equal-energy root and pressure slope verified
+Composite charge and slab checks passed
+LAW-0257 replay passed including Lean
+LAW-0257.zip: OK
+Partial replay, Lean compilation skipped.
+Gauge and weighted pressure bounds verified
+Triple statistics and pressure obstruction verified
+Verified triple records, compensated flight and sensor budgets
+Reversible charged kinetics verified
+Verified twisted-boundary and biased 3D wall comparisons
+Verified wall tension and bias audit
+Phase, equal-energy root and pressure slope verified
+Composite charge and slab checks passed
+LAW-0257 replay passed --skip-lean

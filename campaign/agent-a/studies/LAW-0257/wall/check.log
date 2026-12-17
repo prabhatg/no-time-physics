@@ -1,0 +1,33 @@
+twisted_row unsat
+moving_twist unsat
+monotone unsat
+gap_ratio unsat
+unit_orbit unsat
+sign_ambiguity sat
+[s = 3/20,
+ p = -655544734567/655360000000,
+ d = 3969/2000000,
+ e = 655111213927/655360000000,
+ b = 21/200]
+incoming_reversal sat
+[err = 3, p = 1, d = 2]
+stress_counterexample sat
+[s = 2/3, e = 0]
+bits 128
+.15 min and gap [0.9691931424082 +/- 2.72e-14] [0.1345549485180 +/- 3.19e-14] ratio [0.897032990120 +/- 2.13e-13]
+.015 min and gap [0.9967401254353 +/- 3.90e-14] [0.01482969117551 +/- 1.35e-15] ratio [0.988646078367 +/- 4.23e-13]
+1e-21 min and gap [1.000000000000 +/- 3e-18] [1.000000000000e-21 +/- 3e-38] ratio [1.00000000000 +/- 3e-17]
+ideal displacement [9.765625000e-20 +/- 3e-33]
+slab 48 impulse error [0.00157030 +/- 6.82e-9] negative fraction [0.2083333 +/- 4.34e-8]
+slab 72 impulse error [0.00034618 +/- 3.99e-9] negative fraction [0.2222222 +/- 3.23e-8]
+ripple 48 impulse error [0.00234504 +/- 8.69e-9] negative fraction [0.2259838 +/- 1.38e-8]
+ripple 72 impulse error [0.00042847 +/- 8.62e-9] negative fraction [0.2265518 +/- 2.68e-8]
+bits 192
+.15 min and gap [0.9691931424082 +/- 2.72e-14] [0.1345549485180 +/- 3.19e-14] ratio [0.897032990120 +/- 2.13e-13]
+.015 min and gap [0.9967401254353 +/- 3.90e-14] [0.01482969117551 +/- 1.35e-15] ratio [0.988646078367 +/- 4.23e-13]
+1e-21 min and gap [1.000000000000 +/- 3e-18] [1.000000000000e-21 +/- 3e-38] ratio [1.00000000000 +/- 3e-17]
+ideal displacement [9.765625000e-20 +/- 3e-33]
+slab 48 impulse error [0.00157030 +/- 6.82e-9] negative fraction [0.2083333 +/- 4.34e-8]
+slab 72 impulse error [0.00034618 +/- 3.99e-9] negative fraction [0.2222222 +/- 3.23e-8]
+ripple 48 impulse error [0.00234504 +/- 8.69e-9] negative fraction [0.2259838 +/- 1.38e-8]
+ripple 72 impulse error [0.00042847 +/- 8.62e-9] negative fraction [0.2265518 +/- 2.68e-8]

@@ -1,0 +1,13 @@
+cap unsat
+gain unsat
+loss unsat
+mono-equilibrium sat
+[c = 35/8, h = 7/16, x = 7/2]
+same-stress sat
+[s = 1/2, r = 1/2, x = 1, p = 1/4, c = 1]
+no-inverse sat
+[x = 1, h = 1/3]
+polynomial unsat
+slope unsat
+128 [4.3771529 +/- 2.63e-8] [0.9896303 +/- 3.60e-8] [1.007823 +/- 6.50e-8]
+192 [4.3771529 +/- 2.63e-8] [0.9896303 +/- 3.60e-8] [1.007823 +/- 6.50e-8]
