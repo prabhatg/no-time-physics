@@ -1,0 +1,38 @@
+Lean (version 4.19.0, stand-in)
+Verified exit, entropy and cold transport algebra
+Verified trigger bounds, curvature sign, and vacuum decay thresholds
+Verified hilltop pivot test
+Verified active clock, loss bound and ordering rivals
+Verified 15 coupled trajectories, two late integrations, bounds, perturbations, baryon and force diagnostics
+plan.md: OK
+inherited.sha256: OK
+heat.py: OK
+inverse.py: OK
+rival.py: OK
+tanh.py: OK
+thermal.py: OK
+plasma.csv: OK
+sm.csv: OK
+overlap replay passed 58 numerical cases, 7 UNSAT, 1 SAT and Arb
+8 exploratory peak-response tests passed
+plan.md: OK
+cold.csv: OK
+curve.csv: OK
+hot.csv: OK
+plasma.csv: OK
+sm.csv: OK
+extra.md: OK
+expansion.md: OK
+third.md: OK
+gb.csv: OK
+gw.csv: OK
+sw.csv: OK
+gt.csv: OK
+old/abs.csv: OK
+old/down.csv: OK
+old/tail.csv: OK
+old/tight.csv: OK
+old/u.csv: OK
+Pressure tests passed, including nonlinear adversarial transfer.
+LAW-0248 replay passed including Lean
+rc=0
