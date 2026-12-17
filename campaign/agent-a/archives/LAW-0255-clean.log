@@ -1,0 +1,41 @@
+LAW-0255.zip: OK
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Two-scale line response verified
+Verified moment bounds and storage challenges
+Verified tower response, pressure and finite recurrence
+peak Lean 9 ok
+peak densities, evolution, Z3, Arb pass
+Focusing and compact control verified
+plan.md: OK
+solve.py: OK
+trace.cpp: OK
+grid.log: OK
+eos/flow.py: OK
+eos/gstar.csv: OK
+eos/heat.py: OK
+eos/plasma.csv: OK
+eos/sm.csv: OK
+extended.md: OK
+rates.log: OK
+life replay PASS
+LAW-0255 replay passed including Lean
+LAW-0255.zip: OK
+Partial replay, Lean compilation skipped.
+Two-scale line response verified
+Verified moment bounds and storage challenges
+Verified tower response, pressure and finite recurrence
+peak densities, evolution, Z3, Arb pass
+Focusing and compact control verified
+plan.md: OK
+solve.py: OK
+trace.cpp: OK
+grid.log: OK
+eos/flow.py: OK
+eos/gstar.csv: OK
+eos/heat.py: OK
+eos/plasma.csv: OK
+eos/sm.csv: OK
+extended.md: OK
+rates.log: OK
+life replay PASS
+LAW-0255 replay passed --skip-lean

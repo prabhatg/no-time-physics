@@ -1,0 +1,3 @@
+# New dynamical forecast after the fixed-site test
+
+Test seeds 262–267 at n=48 with fixed observation at the launch maximum, also 262 at 64, and a wider boundary on 263. Free-stream adjacent normals from the near-.25 slice with curvature eigenvalues k_i of −Hess y / p. Forecast the loss via θ(s)=Σ k_i/(1+s k_i), s=z−z0, in the local mechanical equation. Frozen K overpredicts losses. Forecast that expansion improves on K in ≥5/6 and is within 1% relative error on ≥4/6. Challenge with the simpler isotropic θ=K/(1+sK/3), no selection or refit. No claim of exact normal flow near a turning point. Report second hits when observed.

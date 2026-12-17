@@ -1,0 +1,15 @@
+monotone unsat
+turn sat
+[y = 31/32, x = 1/2]
+bound unsat
+extension unsat
+kernel unsat
+escape sat
+[a = -400002699997813/400000000000000,
+ x = 3/100,
+ y = 1/5000]
+cap unsat
+w_nonnegative unsat
+radiation unsat
+radiation_moment_relaxation sat
+[M = 5/6, F = 1369/2073, U = 1, G = 0]

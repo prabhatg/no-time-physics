@@ -1,0 +1,3 @@
+# Refinement and a new test
+
+After grid.log, try an improved forecast. Hold K=−Δy/p constant even on the descent in y″=f−K y′ from the actual near-.25 state. For seeds 258 through 261 on 48³ predict rise within .1 and loss within 3% by first descending 1. Fix observation site to that section. Also predict the location of the leading positive maximum at 280 from the linear W map alone (distance <60 in torus units to selected core by .25). Record any failures including sign. Test on 254–257 as calibration. Expand side from 48 to 64 at fixed h during last two levels for 254 and 255 and follow multiple passes. Check second-pulse extrapolation. No classification from the duration of this window.

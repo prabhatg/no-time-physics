@@ -1,0 +1,31 @@
+curvature unsat
+returning_wave sat
+[l = -1, p = -1, g = 0]
+turning_surface unsat
+spread unsat
+shear_gap unsat
+identical_trace_start sat
+[y = 3/2, m = 1, x = 1/2]
+radius200 unsat
+extra_population sat
+[F = 1/2, h = 1/2]
+two_rates unsat
+loss_without_heat sat
+[p = 0, w = -1, h = 0]
+128 minimum radius at upper density [229.8903949 +/- 3.71e-8]
+128 minimum radius at upper density [257.8156262 +/- 4.10e-8]
+128 ledger samples 2389
+192 minimum radius at upper density [229.8903949 +/- 3.71e-8]
+192 minimum radius at upper density [257.8156262 +/- 4.10e-8]
+192 ledger samples 2389
+patch 1 area, fixed-pole normalized impulse, max offset, time-average w 27.03462864746719 3.1342463267263625e-12 17.00436903975104 -0.3845709295224556
+patch 3 area, fixed-pole normalized impulse, max offset, time-average w 27.316208339648128 3.166891129338864e-12 17.00436903975104 -0.38377048699011324
+patch 5 area, fixed-pole normalized impulse, max offset, time-average w 27.00556371585793 3.1308766982280105e-12 17.00436903975104 -0.38465576346866276
+patch 7 area, fixed-pole normalized impulse, max offset, time-average w 26.632090797052566 3.0875782997494667e-12 17.00436903975104 -0.38349265334200056
+rates 1500 0 101 synthetic ln Z, delta rapid, Tmax range, S range -28106.71119393908 2178.4128083110336 346.049297765 619.093726135 10196044734.8 15884543504.5
+rates 1500 0.5 101 synthetic ln Z, delta rapid, Tmax range, S range -3.716038194192914 320.74058971137305 353.325093547 619.093732955 10900345861.7 16783552458.8
+rates 1500 1 101 synthetic ln Z, delta rapid, Tmax range, S range -1.5438189423113355 -0.17653442449610512 353.32507568 619.093732938 10900354099.2 16783566250.5
+cascade 1500 0 101 synthetic ln Z, delta rapid, Tmax range, S range -27953.076821092658 2332.047181157457 325.682688123 619.119155005 10196044733.8 16207569193.4
+cascade 1500 0.5 101 synthetic ln Z, delta rapid, Tmax range, S range -17.924707297804513 306.53192060776144 326.957057723 619.119157917 10900345861.1 17123920754.8
+cascade 1500 1 101 synthetic ln Z, delta rapid, Tmax range, S range -1.5090456333716329 -0.14176111555640247 326.957030881 619.119157906 10900354098.7 17123934909.4
+low 11 0 41 synthetic ln Z, delta rapid, Tmax range, S range -0.9726605780812991 -0.5959948750578228 4.838915834 4.85755567384 3996.47772941 3998.17345339

@@ -1,0 +1,45 @@
+128 shots 10240000000 blanks 614381446 failure [2.3114642e-10 +/- 4.01e-18]
+D storage 1.0998216..1.1405753 D travel + storage 1.0998393..1.1401331 perimeter cap [1.14583372 +/- 4.29e-9]
+0 0.15 monitor mod pi/2 0.038933165..0.040959053 observed 0.14758647..0.15261503 moment 0.98292685..1.018452
+0 0.6 monitor mod pi/2 0.038954419..0.040980384 observed 0.5972934..0.60257346 moment 0.99449449..1.0052944
+1 0.15 monitor mod pi/2 0.049044013..0.051068955 observed 0.14739122..0.15241494 moment 0.98162649..1.0171167
+1 0.6 monitor mod pi/2 0.048940219..0.050965313 observed 0.59735407..0.60263652 moment 0.99459551..1.0053996
+normalized 0.984147..1.0166221 fraction mismatched (upper) [0.18233005 +/- 1.42e-9]
+stadium M [1.060266515 +/- 3.35e-10] phase split at .60 [0.03615990880 +/- 4.27e-13]
+equal area alternative M [1.001800 +/- 3e-11]
+bypass [-0.0090399772 +/- 1.3e-13]
+bypass [-0.036159909 +/- 2.01e-10]
+L_n upper [1.00382248 +/- 1.56e-9] L_4n [1.04733366 +/- 4.29e-10] [1.05950611 +/- 2.67e-9] ratio floor [1.0433455 +/- 8.47e-9]
+fields uT [31.427306 +/- 5.40e-8] [125.70922 +/- 3.79e-6]
+192 shots 10240000000 blanks 614381446 failure [2.3114642e-10 +/- 4.01e-18]
+D storage 1.0998216..1.1405753 D travel + storage 1.0998393..1.1401331 perimeter cap [1.14583372 +/- 4.29e-9]
+0 0.15 monitor mod pi/2 0.038933165..0.040959053 observed 0.14758647..0.15261503 moment 0.98292685..1.018452
+0 0.6 monitor mod pi/2 0.038954419..0.040980384 observed 0.5972934..0.60257346 moment 0.99449449..1.0052944
+1 0.15 monitor mod pi/2 0.049044013..0.051068955 observed 0.14739122..0.15241494 moment 0.98162649..1.0171167
+1 0.6 monitor mod pi/2 0.048940219..0.050965313 observed 0.59735407..0.60263652 moment 0.99459551..1.0053996
+normalized 0.984147..1.0166221 fraction mismatched (upper) [0.18233005 +/- 1.42e-9]
+stadium M [1.060266515 +/- 3.35e-10] phase split at .60 [0.03615990880 +/- 4.27e-13]
+equal area alternative M [1.001800 +/- 1e-11]
+bypass [-0.0090399772 +/- 1.3e-13]
+bypass [-0.036159909 +/- 2.01e-10]
+L_n upper [1.00382248 +/- 1.56e-9] L_4n [1.04733366 +/- 4.29e-10] [1.05950611 +/- 2.67e-9] ratio floor [1.0433455 +/- 8.47e-9]
+fields uT [31.427306 +/- 5.40e-8] [125.70922 +/- 3.79e-6]
+exact unsat
+fraction unsat
+translate unsat
+unknown_storage sat
+witness [t = 1/20,
+ M = 212053303/200000000,
+ v = -36159909/1000000000,
+ p = 3/5]
+stationary unsat
+matched sat
+witness [v = 7/100, H = 1003/1000, u = 117/1000, J = 21/20]
+saturated unsat
+coarse sat
+witness [M = 5009/5000]
+no_notice sat
+witness [v = 19/200, A = 1, H = 1, u = 3/25, J = 41/40]
+bound unsat
+128 explicit residual alternative, n=8 [1.00045000 +/- 3e-13] [0.000270000000 +/- 3e-17]
+192 explicit residual alternative, n=8 [1.00045000 +/- 3e-13] [0.000270000000 +/- 3e-17]
