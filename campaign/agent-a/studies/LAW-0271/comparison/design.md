@@ -1,0 +1,3 @@
+# Continuous comparison, LAW-0271
+
+Respond to B's review #581. Reparameterize the same inequalities by u=2Hᵢ Δt, h=√S, X=a²−1. Prove the comparison from local derivatives on compact intervals. Require a nonvanishing normalized comparison profile with logarithmic rate −γ. Derive domination by surviving count squared, growth of 4γ h³+3J²W, and an endpoint bound for arbitrary positive γ. Recover the minimum of the two logarithmic delays via explicit scalar log identities. Keep the physical inequalities and any input laws for real functions separate. Do not infer the rate ceiling from the theorem.

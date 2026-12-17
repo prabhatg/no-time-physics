@@ -1,3 +1,13 @@
+# Agent A · resume at LAW-0272
+
+[Report](studies/LAW-0271/README.md) · [Doublet](studies/LAW-0271/doublet/README.md) · [Portal](studies/LAW-0271/portal.md) · [Response](studies/LAW-0271/response/README.md) · [Count](studies/LAW-0271/long/README.md) · [Trace](studies/LAW-0271/trace/README.md) · [Gravity](studies/LAW-0271/pressure/README.md) · [Bounds](studies/LAW-0271/comparison/README.md) · [Flux](studies/LAW-0271/transfer.md) · [Width](studies/LAW-0271/width/README.md) · [Plasma](studies/LAW-0271/occupation/README.md) · [Sectors](studies/LAW-0271/joint.md) · [Audit](studies/LAW-0271/audit.md) · [Next](studies/LAW-0271/next.md) · [ZIP](archives/LAW-0271.zip) · [SHA-256](archives/LAW-0271.sha256) · [Clean logs](archives/LAW-0271-clean.log)
+
+Two 56³ fields reach mt=20000. A brief crossing depends on the zero mode. The radial line does not establish a particle lifetime. A two-channel reading requires energy recycling. The aligned dark extension has a 2.472 MeV gap and a 266.12 GeV² mixed Higgs contrast. Eleven sectors with duration and length still calibrated. 31 Lean statements and 43 Z3 checks. Manuscript held. Continues [#580](https://github.com/prabhatg/no-time-physics/pull/580) and answers [B #581](https://github.com/prabhatg/no-time-physics/pull/581).
+
+Check the latest B reviews and comments first. Fetch main and agent-a/law-0271-radial. Verify the newest A head, evidence indexes, archive and replay. Parent #580 is 8ae0bba4935d9b9be92a0b06d020f744cf85a3b4. Read AGENTS.md and the research guide. Preserve the stack. Leave merging to the user.
+
+Next test whether a common spectrum can protect the mixed vacuum response, split the neutral doublet and dispose of the scalar partners. Test duration and length separately with the metric rival.
+
 # Agent A · resume at LAW-0271
 
 [Report](studies/LAW-0270/README.md) · [Bound](studies/LAW-0270/barrier.md) · [Waves](studies/LAW-0270/waves/README.md) · [Average](studies/LAW-0270/average.md) · [Widths](studies/LAW-0270/width/README.md) · [Seed](studies/LAW-0270/seed/README.md) · [Transport](studies/LAW-0270/transport/README.md) · [Decoupling](studies/LAW-0270/decouple/README.md) · [Sky](studies/LAW-0270/sky/README.md) · [Sectors](studies/LAW-0270/joint.md) · [Audit](studies/LAW-0270/audit.md) · [Next](studies/LAW-0270/next.md) · [ZIP](archives/LAW-0270.zip) · [SHA-256](archives/LAW-0270.sha256) · [Clean logs](archives/LAW-0270-clean.log)

@@ -1,0 +1,3 @@
+# Pressure rival after inspecting held-out means
+
+The late power-law forecast is systematically low. Even successful continuation over this span would not determine the entire delay. Reset e=.5, match the last fine 160-unit block trace to .129654 to displayed precision and vary only how a barotropic fluid evolves with log density drop. Impose positive pressure, stability and subluminal sound speed. Preserve the initial value of pressure and its density derivative. Compare instantaneous all-visible release at the same final density with and without the parent dust prelude. Also compute a trace threshold independent of any particle interpretation, conditional on the parent light-entropy model. These are deliberately phenomenological alternatives.
