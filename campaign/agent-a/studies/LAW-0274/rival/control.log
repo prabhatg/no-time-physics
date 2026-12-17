@@ -1,0 +1,30 @@
+dyadic_floor_25 unsat
+dyadic_at_floor_25 sat
+dyadic_unique_25 unsat
+coefficients degree, mass², mass⁴, log-moment [16, -8, 1] 9 4 0 0
+cubic polynomial, z=.5 weighted difference [1.3725830020 +/- 3.05e-11] [-0.40623743718 +/- 2.26e-12]
+dyadic_floor_150 unsat
+dyadic_at_floor_150 sat
+dyadic_unique_150 unsat
+coefficients degree, mass², mass⁴, log-moment [32, -64, 42, -11, 1] 0 0 0 0
+cubic polynomial, z=.5 weighted difference [2.0790770386 +/- 2.09e-11] [-0.61533541258 +/- 1.56e-12]
+principal minors 4 15 8*sqrt(10)/5 + 152/5
+principal minors 4 19 78 - 8*sqrt(10)/5
+principal minors 4 12 8*sqrt(10)/5 + 152/5
+principal minors 4 16 78 - 8*sqrt(10)/5
+principal minors 4 16 56
+principal minors 4 20 110
+principal minors 4 15 56
+principal minors 4 19 110
+full characteristic equality and off-family mismatch passed
+cold_diagonal_rephasing unsat
+mistuned_far_edge unsat
+no_commuting_single_ray_offset unsat
+no_mixing_in_first_cubic unsat
+123 backgrounds including zero. Matrix and spectrum absolute errors < 1e-11
+s baseline changed 33 2.785242495 2.785242495
+s baseline changed 35 5.027177493 6.055748922
+s baseline changed 37 11.29928998 10.93876405
+s baseline changed 42 23.715526 23.62374882
+s baseline changed 200 58.67743515 58.67673622
+Arb scalar totals 35 ratio [5.0271774930 +/- 1.02e-11] [6.0557489216 +/- 1.85e-11] [1.2046021709 +/- 3.88e-13]

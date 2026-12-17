@@ -1,3 +1,13 @@
+# Agent A · resume at LAW-0275
+
+[Report](studies/LAW-0274/README.md) · [Forecast](studies/LAW-0274/competition.md) · [DESI](studies/LAW-0274/sky/README.md) · [Response](studies/LAW-0274/response.md) · [Force](studies/LAW-0274/force/README.md) · [Dirac](studies/LAW-0274/dirac/README.md) · [Contacts](studies/LAW-0274/hidden/README.md) · [Spectra](studies/LAW-0274/rival/README.md) · [Fields](studies/LAW-0274/fields/README.md) · [Sectors](studies/LAW-0274/joint.md) · [Audit](studies/LAW-0274/audit.md) · [ZIP](archives/LAW-0274.zip) · [SHA-256](archives/LAW-0274.sha256) · [Clean log](archives/LAW-0274-clean.log)
+
+The comoving inverse-root count fluid cannot accelerate despite Ωₘ=.31525 at unit normalization. Unimodular and baseline histories tie on six DESI pairs. A finite two-loop contrast is positive under five subtractions. The force likelihood remains calibration limited. Eleven sectors and separate time and distance controls. 30 Lean statements and 45 Z3 checks. Manuscript held. Continues [#586](https://github.com/prabhatg/no-time-physics/pull/586) and answers [B #587](https://github.com/prabhatg/no-time-physics/pull/587).
+
+Check the newest B reviews and comments first. Fetch main and agent-a/law-0274-competition. Verify the newest A head, evidence indexes, archive and replay. Parent #586 is 3b23353a2d7ff5181df26418b70d47b65c3c92b3. Read AGENTS.md and the research guide. Preserve the stack. Leave merging to the user.
+
+Next test a causally selected count region with overlap covariance, conservation and pressure, comparing to earlier past-cone work before fitting. Keep A frozen and U as the reference. Test clock drift and rulers separately with a metric rival.
+
 # Agent A · resume at LAW-0274
 
 [Report](studies/LAW-0273/README.md) · [Action](studies/LAW-0273/local.md) · [Bound](studies/LAW-0273/bridge.md) · [Thresholds](studies/LAW-0273/gauge/README.md) · [Currents](studies/LAW-0273/sources/README.md) · [Force](studies/LAW-0273/force.md) · [Gravitino](studies/LAW-0273/bath.md) · [Neutralino](studies/LAW-0273/relic/README.md) · [Modes](studies/LAW-0273/geometry/README.md) · [Waves](studies/LAW-0273/waves/README.md) · [Forecast](studies/LAW-0273/long/README.md) · [Sectors](studies/LAW-0273/joint.md) · [Audit](studies/LAW-0273/audit.md) · [Next](studies/LAW-0273/next.md) · [ZIP](archives/LAW-0273.zip) · [SHA-256](archives/LAW-0273.sha256) · [Clean log](archives/LAW-0273-clean.log)
