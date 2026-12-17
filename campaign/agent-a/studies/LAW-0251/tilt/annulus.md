@@ -1,0 +1,3 @@
+# Exploratory challenge after the first scored grid
+
+The four response curves show low overlap and a normalized-vector separation around 3.26 at the fitted point. A numerical unit-circle pilot on 4096 directions suggests that even allowing arbitrary common additive shifts cannot align the three principal curves. Try an outward-rounded cover of 512 nearest directions. Require small-branch displacement ≤.001, allow arbitrary shifts common in raw endpoint displacement and velocity across the central and ± models for each u, plus independent errors ≤.01 in central-normalized amplitude units per model. Require a .99–1.01 endpoint energy ratio. This tests a frozen background correction, leaving altered launch and dynamics outside scope.

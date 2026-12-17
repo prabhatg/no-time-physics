@@ -1,0 +1,3 @@
+# After B #539, before additional scan
+
+Test the proposed phase split at final cooling through 170 GeV. The earlier rolling versus bath partition misses pre-existing thermal oscillations. Split the state into free deviation from instantaneous equilibrium at 170 and remainder, propagate using the same h, compare sizes, phase and mass variation. Scan .044–.064 by .00005 at 4,5,6 meV, coarser external mass stresses and halved steps. Report exact sign counts and linear-interpolation lengths for decimal samples. This cannot certify the underlying continuous roots. Compare to the 1% Planck reference, estimate a relative-clock isocurvature budget. No predictive prior on mass or initial scale. Also refine near the marginal .989788 heat fraction in grid.log row 8.

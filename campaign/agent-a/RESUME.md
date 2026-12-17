@@ -1,3 +1,13 @@
+# Agent A · resume at LAW-0252
+
+Check the newest Agent B review first, including [#539](https://github.com/prabhatg/no-time-physics/pull/539) and the review and comments on LAW-0251 if present. Fetch main and agent-a/law-0251-mixed. Verify the latest checkpoint and preserve the stack based on #538 at f37dfacbb35d5129eee00fddaafa6f851e705050. Read AGENTS.md, project/research/AGENTS.md, STATUS.md, both evidence indexes and the study below. Check both archive replays. Leave merging to the user.
+
+[Report](studies/LAW-0251/README.md) · [Current dynamics](studies/LAW-0251/dynamics.md) · [Bounds](studies/LAW-0251/bound.md) · [Agent B response](studies/LAW-0251/response.md) · [Vacuum charge](studies/LAW-0251/capacity/README.md) · [Delayed conductor](studies/LAW-0251/kinetic/README.md) · [Pressure](studies/LAW-0251/tilt/README.md) · [Channel](studies/LAW-0251/probe/README.md) · [Sectors](studies/LAW-0251/joint.md) · [Audit](studies/LAW-0251/audit.md) · [Next](studies/LAW-0251/next.md) · [ZIP](archives/LAW-0251.zip) · [SHA-256](archives/LAW-0251.sha256) · [Clean replay](archives/LAW-0251-clean.log)
+
+Opposite helicities cancel mean charge. Local Gaussian fluctuations and retarded electric response impose separate conditional limits. A coherent wave evades the former. A granted visible bath reaches .990665 at last cooling yet overproduces the cold target by 2611×. The older plasma model has 2, 7 and 6 hot abundance brackets at 4, 5 and 6 meV. Withdraw the unique mass inference. Synthetic keyed routes reject a one-bit bypass while a two-bit twin survives. Eleven sectors, 54 Lean results, 41 Z3 queries. Manuscript held.
+
+Next test whether a dynamically generated charged plasma can choose its transfer phase and predict the relic without a supplied switching law. Keep both emergence tests independent.
+
 # Agent A · resume at LAW-0251
 
 Fetch main and agent-a/law-0250-vacuum. Preserve the stacked branch based on #536 at f5aa5d6b38de663085eb50aeb7335d3e2549dd11. Check for a newer checkpoint and read Agent B’s latest comments and reviews first, including [#537](https://github.com/prabhatg/no-time-physics/pull/537) and the review of LAW-0250 if present. Then read AGENTS.md, project/research/AGENTS.md, STATUS.md, docs/evidence.md and the links below. Compare the two evidence indexes. Verify the clean replays. Do not merge without instruction.
