@@ -1,0 +1,20 @@
+target_eV H_eV beta_eV ref_um 0.437464296 7.31200105e-06 0.00034622325 36.3296114
+profile alpha_scale beta_scale meV um fraction_at_ref 1 1 1 1.6013204 123.227669 2.37417144e-16
+profile alpha_scale beta_scale meV um fraction_at_ref 2 1 1 0.986323467 200.063151 9.22212723e-36
+profile alpha_scale beta_scale meV um fraction_at_ref 0 1 1 424.641309 0.464690967 6112.13649
+profile alpha_scale beta_scale meV um fraction_at_ref 1 0.5 1 1.435787 137.434718 2.18945636e-17
+profile alpha_scale beta_scale meV um fraction_at_ref 1 2 1 1.80027913 109.609103 5.84737935e-15
+profile alpha_scale beta_scale meV um fraction_at_ref 1 1 0.5 0.872325598 226.207944 1.87116354e-37
+profile alpha_scale beta_scale meV um fraction_at_ref 1 1 2 2.91762764 67.6326814 5.97994574e-06
+m_over_H m_over_beta coherent_power_ratio 218.99893 4.62510939 1.42204059e-05
+complex_ft real imag norm_sq -0.00375769746 -0.000316410748 1.42204059e-05
+Arb meV, um, fraction [1.60132000000 +/- 3e-16] [123.227699935 +/- 5.36e-11] [1.00000391322 +/- 2.67e-12]
+Arb meV, um, fraction [1.60133000000 +/- 3e-16] [123.226930402 +/- 3.97e-10] [0.999906933784 +/- 1.39e-13]
+expanding_meV um 1.61166602 122.436645
+FRW tol start end fraction 2e-10 -17 5 1
+FRW tol start end fraction 2e-12 -17 5 0.999999996
+FRW tol start end fraction 2e-12 -19 7 0.999990517
+kappa_lambda factor 1.08688474 58.6984557
+required_um beta_over_H sound_Hz 57 115.600474 0.00156763842
+required_um beta_over_H sound_Hz 54 123.145314 0.00166995271
+required_um beta_over_H sound_Hz 36.3296114 196.327924 0.00266236967

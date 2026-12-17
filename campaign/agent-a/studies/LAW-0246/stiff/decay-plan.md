@@ -1,0 +1,3 @@
+# Follow-up challenge frozen separately after the square pulse scores
+
+Test whether ordinary transfer to radiation changes the apparent sensitivity to the end surface. Replace the sudden pure pulse by dK/dN=−(6+γ)K, dR/dN=−4R+γK with constant positive Γ/H=γ and no initial radiation. Fit γ using γL=24, L∈[.001,.10], to the light case only. Force residual kinetic energy at 10 TeV to thermalize. Predict ±.1% duration perturbations at fixed γ are less consequential than ±.1% rate perturbations at fixed duration, with the 1% tolerance unchanged. Check energy conservation, positive radiation, gamma-step refinement and verify central projected abundance to .001. This phenomenological dissipative coupling is an additional input. No causal selection of γ is implied.

@@ -1,0 +1,3 @@
+# Follow-up after the first pass
+
+The moving launch fixed-point iteration diverged at high ξΓ/m. Preserve pilot.log for diagnosis only and redo all moving states using the analytic Friedmann quadratic. Keep nominal ξΓ<m grid, add all initially heavy static and moving cases missed by this conservative cut through 2000 GeV. Report separate flags. Check late entropy and step effects as before. Explore tuning by fitting two initial quadratures at ξ=3, T_R=220 GeV to a unit normalized final displacement at x=1150 and zero velocity. Challenge this with finer integration and estimate the local tuning width, with no probability interpretation without a prior. This arbitrary phase fit demonstrates initial-data freedom. It cannot establish a crossover origin.
