@@ -1,0 +1,3 @@
+# Agent B #526 extension after initial four/five-gap test
+
+Item 5 asks for a minimal record set for a span. Use ideal expected readings in a class with separately unknown positive clock and spatial scales. Represent every ratio observation by an edge. Predict uniqueness up to scale exactly for connected observation graphs, and test disconnection by explicit rescaling. Enumerate all 64 simple graphs with four vertices and one fixed root, analytically expect 16 minimal connected trees (four stars and twelve paths). Test a separate force-range bridge and its deletion. Show extra records physically required for clock counts, order counts and fractional compliance. Keep finite errors from the original design.

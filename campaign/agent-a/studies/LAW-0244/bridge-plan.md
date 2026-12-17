@@ -1,0 +1,3 @@
+# Exploratory continuation
+
+After the independent late-time result, test the gap between 140 GeV and 400 MeV with a surrogate trace matching value and log-scale-factor derivative at 140 GeV. Assume F=F_i exp(−βN) down to 400 MeV, conserve r_N=F−4r and equilibrium entropy. Use the full nonlinear constraint. Derive an error bound around Y_b=F−r(F_NN+F_N)−F F_N/2 and test 20 meV zero and incoming, 5.43157422 meV zero and a short direct interval. Predict less than 5% of target amplitude at 20 meV without an incoming oscillation and matched amplitudes within 10% at the other two settings. No identification with a measured thermal curve. Compare endpoint density or entropy with the independent 400 MeV reference. Keep alternatives open.
