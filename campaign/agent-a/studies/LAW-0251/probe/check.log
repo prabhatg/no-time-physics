@@ -1,0 +1,48 @@
+one classical bit unsat
+one entangled bit unsat
+transmission unsat
+axis disclosed one-bit perfect key sign sat
+[z = -1, u = -1, x = 1, t = -1, y = -1, s = 1]
+common relaxation unsat
+two relaxation rates sat
+[z = 1/2,
+ y = 1,
+ x = 1,
+ v = 1,
+ w = 1,
+ u = 1/2,
+ /0 = [(1, 1) -> 1, (1/2, 1) -> 1/2, else -> 0]]
+unequal speeds sat
+[x = 1,
+ y = 1,
+ v = 1,
+ z = 2,
+ w = 1,
+ u = 2,
+ /0 = [(2, 1) -> 2, else -> 0]]
+bits 128 tail [0.002888707324 +/- 1.32e-14]
+counts open 0 4318600 4500246 closed -2 470
+visibility 0 [0.96 +/- 5.40e-3]
+counts open 1 3723809 4201109 closed -28 480
+visibility 1 [0.89 +/- 8.70e-3]
+counts open 2 3313874 4051088 closed -4 506
+visibility 2 [0.82 +/- 7.00e-3]
+loop ratio lower center upper [0.425800349770 +/- 3.79e-13] [0.497280576945 +/- 3.86e-13] [0.569575420634 +/- 3.80e-13]
+required eta 0 [0.6289583333 +/- 3.34e-11]
+required eta 1 [0.6813424286 +/- 6.40e-12]
+required eta 2 [0.7380894416 +/- 3.25e-11]
+minimum completely leaked fraction at score .60 [0.05358983849 +/- 3.78e-12]
+signal energy pJ [3.844733917 +/- 6.25e-11]
+bits 192 tail [0.002888707324 +/- 1.32e-14]
+counts open 0 4318600 4500246 closed -2 470
+visibility 0 [0.96 +/- 5.40e-3]
+counts open 1 3723809 4201109 closed -28 480
+visibility 1 [0.89 +/- 8.70e-3]
+counts open 2 3313874 4051088 closed -4 506
+visibility 2 [0.82 +/- 7.00e-3]
+loop ratio lower center upper [0.425800349770 +/- 3.79e-13] [0.497280576945 +/- 3.86e-13] [0.569575420634 +/- 3.80e-13]
+required eta 0 [0.6289583333 +/- 3.34e-11]
+required eta 1 [0.6813424286 +/- 6.40e-12]
+required eta 2 [0.7380894416 +/- 3.25e-11]
+minimum completely leaked fraction at score .60 [0.05358983849 +/- 3.78e-12]
+signal energy pJ [3.844733917 +/- 6.25e-11]
