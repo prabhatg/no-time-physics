@@ -1,0 +1,9 @@
+wall tension sigma = 6.0100e+12 GeV^3 = 6.0100e+03 TeV^3 (sigma^(1/3) = 1.818e+04 GeV)
+walls dominate at H = 2.703e-25 GeV, T = 0.779 MeV (A: 0.87 MeV)
+bias needed to annihilate just before domination: eps ~ sigma*H_dom = 1.62e-12 GeV^4 (eps^1/4 = 1.13 MeV), eps/G^4 = 3.2e-25
+ T_ann    f_peak(Hz)   Omega_GW h^2   wall fraction alpha   bias eps^1/4
+     3 MeV  3.34e-10   1.31e-08      0.067            2.22 MeV
+    10 MeV  1.11e-09   1.06e-10      0.006            4.05 MeV
+    30 MeV  3.34e-09   1.31e-12      0.001            7.01 MeV
+   100 MeV  1.20e-08   5.74e-15      0.000            13.55 MeV
+   300 MeV  4.45e-08   1.32e-17      0.000            27.47 MeV
