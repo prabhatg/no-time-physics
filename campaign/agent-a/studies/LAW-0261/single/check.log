@@ -1,0 +1,54 @@
+fixedEll unsat
+shiftedEll sat
+a c d k 1 2 8
+stellar unsat
+weakStellar sat
+a c d k 1.0688060418? 9447/6250 b
+misaligned unsat
+budget unsat
+twoHarmonics unsat
+explicitQuartic sat
+35129/100000 364871/2400000 d k x y b
+explicitSixth unsat
+extended sat
+1 1/8 1/16 1 x y b
+local 1 4*(6*C - 1) -16*(30*C - 45*D - 1)
+chiral 1 3*r - 1 45*r**2 - 15*r + 1
+160 f slope mI targetf [1.511519871e+9 +/- 0.142] [2.007133765e-15 +/- 7.34e-26] [9059.320649 +/- 2.86e-7] [1.068805951e+9 +/- 0.418]
+160 copies massInMilliElectronVolts rangeMicron ell 2.000000000 [5.333288046 +/- 2.49e-10] [36.99912300 +/- 3.30e-9] [1.003566882e-12 +/- 4.64e-22]
+160 Q eta shell D_V tadpole_cold 60000.00000 [2.528185538e-8 +/- 2.16e-18] [1.061544249 +/- 3.31e-10] [4.201820753e-8 +/- 1.87e-18] [1.931709650 +/- 3.51e-10]
+160 Q eta shell D_V tadpole_cold [1511519.871 +/- 1.42e-4] [1.003566883e-9 +/- 4.71e-19] [26.74242109 +/- 3.56e-9] [0.01692341342 +/- 3.49e-12] [778022.7919 +/- 3.88e-5]
+160 totalShell totalD_V pivotFail coldFail P3tadpoleFail [13.90198267 +/- 1.45e-9] [0.01692345543 +/- 4.73e-12] [4.970022917e+21 +/- 4.58e+11] [2.320228553e+28 +/- 7.08e+17] [778024.7236 +/- 2.92e-5]
+160 mu chiralSlopeRatio ellMatched shellWeighted [0.05000000000 +/- 1e-16] [0.7296985324 +/- 4.25e-11] [1.375317118e-12 +/- 2.53e-22] [6.922083727 +/- 2.40e-12]
+160 mu chiralSlopeRatio ellMatched shellWeighted [0.1000000000 +/- 1e-15] [0.8512145282 +/- 3.01e-11] [1.178982324e-12 +/- 2.96e-22] [8.074811686 +/- 3.90e-10]
+160 mu chiralSlopeRatio ellMatched shellWeighted [0.2000000000 +/- 1e-15] [0.9929664661 +/- 1.12e-11] [1.010675503e-12 +/- 1.14e-22] [9.419502326 +/- 2.51e-10]
+160 mu chiralSlopeRatio ellMatched shellWeighted [0.4000000000 +/- 1e-15] [1.158324218 +/- 1.51e-11] [8.663954935e-13 +/- 3.18e-23] [10.98812301 +/- 4.20e-9]
+160 copies massInMilliElectronVolts rangeMicron ell 1.000000000 [3.771204144 +/- 4.77e-10] [52.32466154 +/- 2.16e-9] [2.007133765e-12 +/- 7.34e-23]
+160 Q eta shell D_V tadpole_cold 60000.00000 [5.056371204e-8 +/- 2.65e-18] [0.5307721112 +/- 4.62e-11] [4.201820753e-8 +/- 1.87e-18] [3.863419040 +/- 2.36e-10]
+160 totalShell totalD_V pivotFail coldFail P3tadpoleFail [0.5307721112 +/- 4.62e-11] [4.201820753e-8 +/- 1.87e-18] [1.233976449e+16 +/- 3.33e+6] [1.152150579e+23 +/- 4.65e+13] [3.863419040 +/- 2.36e-10]
+160 mu chiralSlopeRatio ellMatched shellWeighted [0.05000000000 +/- 1e-16] [0.9806379874 +/- 6.12e-12] [2.046763220e-12 +/- 1.73e-22] [0.5204952944 +/- 2.41e-11]
+160 mu chiralSlopeRatio ellMatched shellWeighted [0.1000000000 +/- 1e-15] [1.143942690 +/- 3.80e-10] [1.754575455e-12 +/- 1.82e-22] [0.6071728804 +/- 2.25e-11]
+160 mu chiralSlopeRatio ellMatched shellWeighted [0.2000000000 +/- 1e-15] [1.334442367 +/- 5.20e-11] [1.504099251e-12 +/- 1.06e-22] [0.7082848015 +/- 2.80e-11]
+160 mu chiralSlopeRatio ellMatched shellWeighted [0.4000000000 +/- 1e-15] [1.556665773 +/- 1.99e-10] [1.289380033e-12 +/- 3.72e-22] [0.8262347937 +/- 2.62e-11]
+160 alpha sixth pairedMimicQuartic c bareSixth mixedSixth d [0.3512901698 +/- 4.26e-11] [-0.1394269319 +/- 4.63e-11] [2.175645085 +/- 1.22e-10] [0.1520295763 +/- 3.99e-11] [-56.97419660 +/- 4.86e-9] [-28.55681177 +/- 1.61e-9] [0.07893718010 +/- 1.26e-12]
+160 alpha sixth pairedMimicQuartic c bareSixth mixedSixth d 1.000000000 1.000000000 2.500000000 0.1250000000 -44.00000000 -21.50000000 0.06250000000
+160 chi/f4 relativeToH2 atf [6.224899768e-42 +/- 2.58e-52] [4.317280477e-11 +/- 2.94e-21]
+256 f slope mI targetf [1.511519871e+9 +/- 0.142] [2.007133765e-15 +/- 7.34e-26] [9059.320649 +/- 2.86e-7] [1.068805951e+9 +/- 0.418]
+256 copies massInMilliElectronVolts rangeMicron ell 2.000000000 [5.333288046 +/- 2.49e-10] [36.99912300 +/- 3.30e-9] [1.003566882e-12 +/- 4.64e-22]
+256 Q eta shell D_V tadpole_cold 60000.00000 [2.528185538e-8 +/- 2.16e-18] [1.061544249 +/- 3.31e-10] [4.201820753e-8 +/- 1.87e-18] [1.931709650 +/- 3.51e-10]
+256 Q eta shell D_V tadpole_cold [1511519.871 +/- 1.42e-4] [1.003566883e-9 +/- 4.71e-19] [26.74242109 +/- 3.56e-9] [0.01692341342 +/- 3.49e-12] [778022.7919 +/- 3.88e-5]
+256 totalShell totalD_V pivotFail coldFail P3tadpoleFail [13.90198267 +/- 1.45e-9] [0.01692345543 +/- 4.73e-12] [4.970022917e+21 +/- 4.58e+11] [2.320228553e+28 +/- 7.08e+17] [778024.7236 +/- 2.92e-5]
+256 mu chiralSlopeRatio ellMatched shellWeighted [0.05000000000 +/- 1e-16] [0.7296985324 +/- 4.25e-11] [1.375317118e-12 +/- 2.53e-22] [6.922083727 +/- 2.40e-12]
+256 mu chiralSlopeRatio ellMatched shellWeighted [0.1000000000 +/- 1e-15] [0.8512145282 +/- 3.01e-11] [1.178982324e-12 +/- 2.96e-22] [8.074811686 +/- 3.90e-10]
+256 mu chiralSlopeRatio ellMatched shellWeighted [0.2000000000 +/- 1e-15] [0.9929664661 +/- 1.12e-11] [1.010675503e-12 +/- 1.14e-22] [9.419502326 +/- 2.51e-10]
+256 mu chiralSlopeRatio ellMatched shellWeighted [0.4000000000 +/- 1e-15] [1.158324218 +/- 1.51e-11] [8.663954935e-13 +/- 3.18e-23] [10.98812301 +/- 4.20e-9]
+256 copies massInMilliElectronVolts rangeMicron ell 1.000000000 [3.771204144 +/- 4.77e-10] [52.32466154 +/- 2.16e-9] [2.007133765e-12 +/- 7.34e-23]
+256 Q eta shell D_V tadpole_cold 60000.00000 [5.056371204e-8 +/- 2.65e-18] [0.5307721112 +/- 4.62e-11] [4.201820753e-8 +/- 1.87e-18] [3.863419040 +/- 2.36e-10]
+256 totalShell totalD_V pivotFail coldFail P3tadpoleFail [0.5307721112 +/- 4.62e-11] [4.201820753e-8 +/- 1.87e-18] [1.233976449e+16 +/- 3.33e+6] [1.152150579e+23 +/- 4.65e+13] [3.863419040 +/- 2.36e-10]
+256 mu chiralSlopeRatio ellMatched shellWeighted [0.05000000000 +/- 1e-16] [0.9806379874 +/- 6.12e-12] [2.046763220e-12 +/- 1.73e-22] [0.5204952944 +/- 2.41e-11]
+256 mu chiralSlopeRatio ellMatched shellWeighted [0.1000000000 +/- 1e-15] [1.143942690 +/- 3.80e-10] [1.754575455e-12 +/- 1.82e-22] [0.6071728804 +/- 2.25e-11]
+256 mu chiralSlopeRatio ellMatched shellWeighted [0.2000000000 +/- 1e-15] [1.334442367 +/- 5.20e-11] [1.504099251e-12 +/- 1.06e-22] [0.7082848015 +/- 2.80e-11]
+256 mu chiralSlopeRatio ellMatched shellWeighted [0.4000000000 +/- 1e-15] [1.556665773 +/- 1.99e-10] [1.289380033e-12 +/- 3.72e-22] [0.8262347937 +/- 2.62e-11]
+256 alpha sixth pairedMimicQuartic c bareSixth mixedSixth d [0.3512901698 +/- 4.26e-11] [-0.1394269319 +/- 4.63e-11] [2.175645085 +/- 1.22e-10] [0.1520295763 +/- 3.99e-11] [-56.97419660 +/- 4.86e-9] [-28.55681177 +/- 1.61e-9] [0.07893718010 +/- 1.26e-12]
+256 alpha sixth pairedMimicQuartic c bareSixth mixedSixth d 1.000000000 1.000000000 2.500000000 0.1250000000 -44.00000000 -21.50000000 0.06250000000
+256 chi/f4 relativeToH2 atf [6.224899768e-42 +/- 2.58e-52] [4.317280477e-11 +/- 2.94e-21]

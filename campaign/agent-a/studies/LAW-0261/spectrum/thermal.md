@@ -1,0 +1,3 @@
+# Massive stress after the hard-cut finding
+
+The phase-space lower sum can use one domain for all trial masses L in [0,m]. Replace the vacuum lines in both diagrams by Dirac masses L and √(Q²+L²). Keep the gluon massless and derivative coupling fixed. Check the real color Ward identity again. Recompute the conservative bound on reaching 2m using this one domain through T=2m and c=.5. This tests a dispersion and numerator perturbation that preserves gauge invariance of these diagrams. A massive Dirac line does not reproduce a chirally symmetric plasma. Count a failure as an inconclusive comparison.

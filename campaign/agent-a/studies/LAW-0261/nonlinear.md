@@ -1,0 +1,3 @@
+# Nonlinear continuation after the independent linear warning
+
+Exploratory. Propagate a plane wave near the unstable k/W=.021 at a vacuum-scale amplitude Wk/(2πf) per logarithmic interval. Take x=.001 on the first fall with outgoing speed near 2x². Use a periodic line embedded in three dimensions. Test the non-linear radial PDE through ~120/W after the first outer turn and retain the null, amplitude and grid controls. Forecast the inhomogeneous rms crosses .1 of the homogeneous reference before its inner turn. Check for patches reaching x<0. Check absolute energy and work residual below 1e-10 since the turn depends on losses of order 1e-9. A single classical plane wave does not predict the ensemble. Do not substitute the nonlinear test for thermal initial data.
