@@ -1,0 +1,3 @@
+# Exploratory controls after choosing the two algebraic families
+
+Before scoring numbers, also try an exactly degenerate cold spectrum with dyadic masses squared. Assign the profiles z and (1+z)/2 to spectral groups whose signed multiplicities define (t−4)², then swap. Test whether augmenting the polynomial by (t−1)(t−2) also cancels scale-independent degree and mass traces without cancelling a thermal cubic or timelike response. Seek the smallest dyadic realization in each fixed degree. For the noncommuting matrix trial compare an absent adjacent transition r=0 to one with r=1 under the same determinant, and test a deliberately mistuned far edge.

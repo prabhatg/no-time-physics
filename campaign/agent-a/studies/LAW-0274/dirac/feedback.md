@@ -1,0 +1,3 @@
+# Additional test after fixed-threshold projection
+
+Close the one-loop feedback numerically by generating the visible scalar thresholds from the finite supersoft masses with real:imaginary:fermionic masses 2:1:1. Use a common Higgsino and extra Higgs mass. Look for a solution by tuning the wino and gluino masses with an independent bino scale. Include the two extra charged scalar partners per exotic Dirac field and the three families of SM sfermions. Compare iterated and direct solution, track threshold crossings and loss of perturbative control. Illustrative leading matching only. The adjoint imaginary mass, Higgs sector and cancellation of higher-loop adjoint effects are inputs. Preserve a counterterm-matched rival.
