@@ -1,0 +1,7 @@
+# Exploratory extension after elastic review, before numerical transfer scoring
+
+At the same weak homogeneous tidal drive, let Ω_j be the normal frequencies, y_j=Ω_j⟨j|x⟩ for mass-normalized affine displacements x, z_j=ℓ_j/Ω_j for the fractional radar readout with ℓ·x=1. Field absorption strengths measure y² up to normalization. Static compliance for fractional extension is z². Predict the dynamic radar coefficient R(q)=Σ z_j y_j/(Ω_j²−q) lies inside
+
+    |R−μ|² ≤ (B J−1) Var_p[1/(Ω²−q)],  p=y²/B,  μ=E_p[1/(Ω²−q)].
+
+Test equality for uniform stiffness and sharpness using passive parallel arms with Ω=1,2, unit masses and lengths in mechanical units, readout fractions (.2±.1,.8∓.1). Model the arms as opposite balanced pairs to remove translation. Include q=0 and .25. Test whether a further static acceleration calibration R(0) suffices for three modes Ω=1,2,3. Seek a sharper conditional extension. For a homogeneous free rod reconstruct acoustic duration from spectral ratios and light length from separate matched gated count and radar residuals, assuming the metric propagation law. Challenge conditioning and unknown line efficiency. Require algebra within 1e-9 and 1% holdout error under the stated ideal calibrations. Analytic predictions under specified spectral completeness, band restrictions and weak driving. These are separate probes of a common response, no assertion that one cold scalar line measures the full spectrum.
