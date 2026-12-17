@@ -1,0 +1,3 @@
+# Forecast for a wider band
+
+Hold out seeds 300–307, n=24, fundamental .004, upper .028, launch .08, fourth-order Laplacian, step parameter .08. Compare to the linear filter without fitting a coefficient. For all eight predict the first 25% dispersion time within 2% relative of the nonlinear first sample. Count failures on absent crossings through 330. No threshold on the sign fraction. Measure the fraction of nonconstant field power outside half the axial Nyquist sphere at the final sample, and test whether the relevant response remains below the UV cutoff. Distinct from the data that motivated it.

@@ -1,0 +1,3 @@
+# Additions after Agent B #545
+
+Compare the fast loss of uniform amplitude with actual pressure and transfer. Test a local strong friction Γ/mI=.3 y⁶ with rapid equilibration as a separate phenomenological rival, using the same seeds. The coefficient is a stress test with no particle derivation. Feed the short impulse into the same gravitational branches with alternative unresolved local continuations. Preserve the distinction between complete release, a matter-like phase and surviving vacuum stress. Test the low-scale pivot separately. Try a 3D Maxwell partner and consistency checks at κ=.4. Read peak positions and compare B's GW scale. No choice of a long-time continuation from its fit quality.

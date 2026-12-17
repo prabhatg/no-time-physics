@@ -1,0 +1,27 @@
+# Eleven sectors and two emergence questions
+
+All sectors use one candidate local stress and its coupling to gravity where applicable. In the optical challenge the new ingredient is gauge phase accumulated along a route. A metric twin means a fundamental metric with identical accessible statistics remains allowed.
+
+| Sector | Change | Duration | Length | Metric twin |
+|---|---|---|---|---|
+| Gravity | Integrated short pulse barely moves a 5 meV pole | Metric and supplied masses | Metric and Yukawa range | Yes |
+| Vacuum and cosmology | Large field contrast with pressure still near −ρ. No completed exit | Supplied FLRW clock | Supplied geometry and modes | Yes |
+| Dark matter | Same pulse permits very different yields as pressure relaxes | Calculated oscillator phase in proper time | Supplied wave numbers | Yes |
+| Clocks | Signed loop test bounds total exposure ratio | Records plus common calibrated dephaser | Apparatus supplied | Yes |
+| Distance | Flux excludes passive equal perimeter, shape rival survives | Conditional exposure records | Record bounds plus field, speed and plane | Yes |
+| QFT | Vacuum delay spectrum, finite-band transfer and first-return filter | Canonical time input | Physical momentum and cutoff inputs | Yes |
+| Gauge and charge | 3D reciprocal axial work, no robust helicity sign | Background evolution | Supplied lattice spacing | Yes |
+| Particles and masses | Rapid rival requires much more damping. No mass origin | Width in metric units | Inverse masses supplied | Yes |
+| Quantum measurement | Squeezed modes and port likelihood, no decoherence derivation | Ordered port records and external exposure | Supplied interferometer | Yes |
+| Statistical mechanics | Local loss and entropy separated from mere dispersion | One-way constitutive rate supplied | Metric volume supplied | Yes |
+| Strong and nuclear | Conditional QCD heating and cooling. No reaction network | Bath evolution input | EOS and nuclear inputs | Yes |
+
+The delay contrast cancels a shared phase. Its measurement still needs a spatial ball, equality of propagation speeds and a clock calibration. The scalaron counts almost zero cycles before the dispersion marker. The inflaton has not completed a periodic return. Neither count alone fixes the subsequent trace. A duration ratio from [synthetic interference](records/README.md) does survive a calibrated change in speed. Flux adds a separate area reading. Passive waiting cannot change that area. A stadium changes one perimeter by 2.5% with the same area and compensated delay. An active magnetic phase can even restore equal perimeters. Absolute duration and length do not follow from order alone.
+
+## Measurements and experimental gaps
+
+- **Laboratory gravity.** A torsion balance should seek α=1/3 at 39.465 μm. [Lee et al.](https://arxiv.org/abs/2002.11761) give 38.6 μm at unit strength, 95%. The [previous interpolation](../LAW-0248/diagnostics.log) needs about 2.77× stronger sensitivity. It cannot distinguish the two B choices at ordinary density. A wholly coupled .4 GeV/cm³ local halo implies [universal amplitude](../LAW-0253/check.log) 8.31×10⁻²⁹ at 1.209 THz, invisible in an ideal co-located ratio. No demonstrated transducer at this amplitude.
+- **Primordial running separates the two calibrated tree potentials.** High +.00109 versus low +.002264 differ by .001174. Relative to [Planck](https://arxiv.org/abs/1807.06211) σ=.0067, discrimination at two standard deviations needs about 11.4× smaller uncertainty. The separate unit-sensitivity gaps to zero are 6.1× and 3.0×. Both fits assume a reheating match which remains conditional. A common time shift cancels from uniform-temperature isocurvature. The new spatial contrast lies far inside the horizon and does not determine a CMB entropy spectrum. A full coupled calculation is missing.
+- **Cold matter and charges.** The [Planck](https://arxiv.org/abs/1807.06209) reference Ω_c h²=.1200±.0012 and baryons .02237±.00015 imply ratio 5.36. The B* rapid rival gives 4.55 if ordinary matter is inserted. The symmetric model has no baryon source, versus about 6×10⁻¹⁰ per photon at .67% baryon-density precision. No verified rotation-curve, cluster offset, acoustic peak or light-element fit. The inherited ΔN_eff=.02508 comparator requires 5.2× lower error than the .13 [P-ACT-LB result](https://arxiv.org/abs/2503.14454). It is not an output of this visible-bath calculation.
+- **Gravity waves.** [Shell output](spectrum.log) at z=250 on 24³ gives TT stress power around 4.88×10⁻¹⁷ G⁸ in shell two (κ≈.01). With instantaneous standard radiation redshift, this corresponds to 3.28 MHz, compared to 131 MHz for B's hard κ=.4. A dimensional estimate 1.67×10⁻⁵(H/k)² at .4 gives 2.56×10⁻³¹ before efficiency, compatible with B's ~10⁻³² for modest efficiency. The resolved soft TT power is tiny. No measured temporal source correlator or tensor spectrum supports a detection forecast. We cannot justify a precise noise gap or a detectable signal.
+- **Charged interferometer.** [Loop design](records/README.md) calls for 1.92 billion synthetic trials, 1 μm reference radius, 37.713 and 75.426 μT magnetic changes, 62.83 ps time unit, field scale ±.56%, rate ±.5% and residual joint phase ≤.01 rad. Nominal visibility .779 is .159 above [Ji et al.'s .62](https://pubmed.ncbi.nlm.nih.gov/12660779/) in a different high-field device. Reverse circulation and magnetic field independently. Use an isolated storage element as a null. Compare duration and perimeter readings separately.
