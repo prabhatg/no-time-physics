@@ -1,0 +1,22 @@
+1. divergence of (Phi_N,h_N): -3
+   W(R) equals (Phi-1)^2/4: True
+   R/(6m^2) equals W_Phi=(Phi-1)/2: True
+   Friedmann gives Phi_N - [(r+W)/h^2-Phi] = (Hd**2 + 4*h**2*m**2*(H**2 + Hd) - (2*H**2 + Hd)**2)/(h**2*m**4)
+2. omega^2=1/2,k^2=1: 14/9 28/15
+   static responses equal: True
+3. area ratio after 2.5 e-folds / exp(-7.5): 1.000500
+4. h0=30: Phi-1 after 1,3,6 e-folds of w=-1: [ 10.041 145.904 225.367]
+4. h0=100: Phi-1 after 1,3,6 e-folds of w=-1: [ 10.198 449.453 739.719]
+4. h0=300: Phi-1 after 1,3,6 e-folds of w=-1: [  10.212 1221.246 2164.964]
+   radiation: N=3 Phi-1=449.4533 h=10.1
+   radiation: N=4 Phi-1=492.5082 h=11
+   radiation: N=5 Phi-1=493.2662 h=11.1
+   radiation: N=6 Phi-1=492.0368 h=11.1
+5. T(H=m)=1966 GeV; growth a_eq/a_osc=8.16e+11; required |Phi-1| at onset ~ 2.0e-06
+   overproduction if Phi-1 ~ (4/3)*1: 4.3e+11
+   overproduction if Phi-1 ~ (4/3)*10: 4.3e+13
+   overproduction if Phi-1 ~ (4/3)*60: 1.6e+15
+   H_inf=1e+13 GeV: dPhi per e-fold 5.3e-07, S~2dPhi/delta_req=5.3e-01 (Planck limit ~8.9e-06)
+   H_inf=1e+10 GeV: dPhi per e-fold 5.3e-10, S~2dPhi/delta_req=5.3e-04 (Planck limit ~8.9e-06)
+   H_inf=1e+08 GeV: dPhi per e-fold 5.3e-12, S~2dPhi/delta_req=5.3e-06 (Planck limit ~8.9e-06)
+   isocurvature needs H_inf below ~2e+08 GeV, tensor ratio r~5e-13
