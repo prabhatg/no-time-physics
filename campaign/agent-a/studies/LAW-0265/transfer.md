@@ -1,0 +1,3 @@
+# Follow-up after the first successful portal fits
+
+The Y solution appears to have a large orthogonal mode ten e-folds after the pivot. Check the first-arrival δN response and angle including that component. Linearize by centered differences of full homogeneous continuation maps from the late flat slice to r=f. Check two step sizes. Compare derivative of the endpoint against shifting the initial trajectory forward. This does not determine the transfer through reheating. Retain the pressure and matter-vacuum assumptions. Investigate the minimum price of aligning the angle at the cold circle. Compare a freely chosen cold-subtracted vacuum function that exactly imitates the measured linear force, an independent clock and a wall readout.

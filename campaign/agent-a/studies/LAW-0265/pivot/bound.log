@@ -1,0 +1,8 @@
+c q s cap_margin [9.08724996531 +/- 4.11e-12] [0.000255365293327 +/- 2.61e-16] [0.738400296532 +/- 1.30e-13] [1.00958597253 +/- 1.85e-12]
+target ceiling [32.7875360864 +/- 3.24e-11]
+init g0 mult, min ratio, right sum, lag, floor 1 [0.494409590567 +/- 3.01e-13] [32.4173411101 +/- 1.72e-11] [0.947713802401 +/- 4.05e-13] [33.3650549125 +/- 1.78e-11]
+init g0 mult, min ratio, right sum, lag, floor 2 [0.494409590567 +/- 3.01e-13] [32.4173411101 +/- 1.72e-11] [0.614380469067 +/- 2.62e-13] [33.0317215792 +/- 1.57e-11]
+maximum unsat
+lag_barrier unsat
+comparison unsat
+translated_cubic unsat

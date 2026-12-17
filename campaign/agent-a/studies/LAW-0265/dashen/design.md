@@ -1,0 +1,5 @@
+# Review of B #568
+
+Use the leading SU(7) alignment potential with the anomalous phase fixed, no other mass sources and exact winding one. Test necessity and sufficiency of the reciprocal mass criterion at θ=π, including equality, the 45/300 TeV case and the entire relaxed 30–4000 TeV positive mass box. Try to find a CP-preserving counterexample also passing the parent gauge and quartic thresholds. Separate the real-ray cusp as a function of X from the angular derivative discontinuity at fixed r.
+
+If two CP-conjugate vacua exist at the benchmark, test the minimax barrier over the full unitary manifold by following the principal phases along any wall. Attempt an explicit interpolating path with the same barrier. Give a variational tension bound and cost per Hubble volume for r=.002030978105 GeV, F=Λ₇, Λ₇=1.04791e−5 GeV and Σ=Λ₇³ or Σ calibrated to supply the inflation pivot slope. Distinguish frozen θ from an evolving complex field. No real-time formation model or abundance forecast is presumed.
