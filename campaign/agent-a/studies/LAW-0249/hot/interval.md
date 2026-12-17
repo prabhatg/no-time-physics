@@ -1,0 +1,3 @@
+# Exploratory refinement
+
+Following the observed initial floor results, challenge the stronger requirement that the entire pressure trace f at high T be identical to the reference. Freeze every knot value and derivative above a chosen threshold and retain W and both individual temperatures plus 3 TeV. Maximize the lower bound on G and demand causal speed and positive f through the entire spline. Compare knots j=70,80,90,100,110 (x=j/32). Matching p itself requires an integral condition in addition to matching f. Require it here. Log solver failures as numerical. Use interval certificates on saved candidates.
