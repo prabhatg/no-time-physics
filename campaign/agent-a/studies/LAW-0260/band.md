@@ -1,0 +1,3 @@
+# Activation band after the combined runs
+
+The 60 TeV point kept large visible release when the gluon channel closed completely above mI/(2c_T). The 90 TeV point did not. Explore a response band by varying the mass between 30 and 90 TeV. Use zero extra scattering, the heavy mirror, h=1 and a fully blocked high-temperature gluon width. Compare heating peaks, dilution and the invisible spectrum. Repeat with a suppressed chiral numerator and selected pressure mass variations. Retain failures even when nearly all axions eventually thermalize. Refit the 60 TeV case through the same pivot test. This is exploratory model selection, not a mass measurement.

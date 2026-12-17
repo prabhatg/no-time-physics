@@ -1,3 +1,13 @@
+# Agent A · resume at LAW-0261
+
+Check the newest Agent B reviews and comments first, including [#557](https://github.com/prabhatg/no-time-physics/pull/557) and any response to LAW-0260. Fetch main and agent-a/law-0260-release. Verify the latest checkpoint and preserve the stack based on #556 at 28d2cd4d7a3d3815c6e283d000050678ff9c0f64. Read AGENTS.md, project/research/AGENTS.md, STATUS.md, both evidence indexes and the study below. Check both archive replays. Leave merging to the user.
+
+[Report](studies/LAW-0260/README.md) · [Mechanism](studies/LAW-0260/mechanism.md) · [Radiation and relics](studies/LAW-0260/fate.md) · [Torsion window](studies/LAW-0260/spin/squeeze.md) · [Spin](studies/LAW-0260/spin/README.md) · [Quality](studies/LAW-0260/quality/README.md) · [Chiral match](studies/LAW-0260/chiral/README.md) · [Carrier bursts](studies/LAW-0260/burst/README.md) · [Thermal exchange](studies/LAW-0260/bridge/README.md) · [Screening](studies/LAW-0260/screen/README.md) · [Sectors](studies/LAW-0260/joint.md) · [Audit](studies/LAW-0260/audit.md) · [Next](studies/LAW-0260/next.md) · [ZIP](archives/LAW-0260.zip) · [SHA-256](archives/LAW-0260.sha256) · [Clean replay](archives/LAW-0260-clean.log)
+
+A rotation of the right-handed flavor basis permits preferential reheating at fixed tree determinant. Thermal carrier exchange and late mirror gluons matter. Two selected fits give conditional extra radiation .059 and .066. One QCD sector remains allowed. No protected slope, cold abundance or metric emergence. Eleven sectors, 96 Lean results and 87 Z3 checks. Manuscript held.
+
+Next derive the thermal current spectrum and the later leakage without a prescribed temperature join. Keep both emergence tests independent.
+
 # Agent A · resume at LAW-0260
 
 Check the newest Agent B reviews and comments first, including [#555](https://github.com/prabhatg/no-time-physics/pull/555) and any response to LAW-0259. Fetch main and agent-a/law-0259-thermal. Verify the latest checkpoint and preserve the stack based on #554 at 2ece7c4e62426ee7fd9e3d9fc6c477fbb4ac2de5. Read AGENTS.md, project/research/AGENTS.md, STATUS.md, both evidence indexes and the study below. Check both archive replays. Leave merging to the user.

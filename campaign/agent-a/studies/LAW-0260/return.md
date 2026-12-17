@@ -1,0 +1,3 @@
+# Replace the abrupt late separation with an energy current
+
+After the split-temperature scan, evolve a common internally equilibrated axion plus radial gas coupled to the visible bath by Q ↔ d σ with both directions evaluated at their actual temperatures. Include σ ↔ gg in both sectors. Test whether the late leakage remains important without an assigned separation temperature. Use Maxwell-Boltzmann decay kinematics, no assigned clock profile, vary the decay current and energy quadrature. Treat the common scalar temperature and thermal carrier density as hypotheses. Require .001 stability of ΔN_eff under refinement. Challenge omitted visible and mirror axion collisions separately.

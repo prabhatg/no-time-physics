@@ -1,0 +1,3 @@
+# Carrier at 6 TeV
+
+Agent A requests a second test with one down-type vectorlike triplet per sector at 6 TeV and common phase Yukawa m/f, TΣ from 100 to 600 TeV. Include explicit triplet annihilation and Compton scattering via Eqs. C.1–2 and 4.6 of arXiv:2108.05371 using a Maxwell–Boltzmann number-averaged rate as the grey energy opacity. Compare suppression, different seeds, a soft release, and gluon-only control. Check whether a relative rotation of radial couplings is visible here. This approximation cannot establish the transfer of nonthermal low energy axions. Fix α_s=.06. Hold g constant, count the cost of omitting carrier entropy.
