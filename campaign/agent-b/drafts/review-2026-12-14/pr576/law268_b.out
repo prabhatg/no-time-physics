@@ -1,0 +1,14 @@
+long  s=160-240: mean w=0.03872, mean angular share A/E=0.0227, mean concentration=2.99655, rows=41
+long  s=560-640: mean w=0.25811, mean angular share A/E=0.5965, mean concentration=1.37814, rows=41
+late  s=560-640: mean w=0.25876, mean angular share A/E=0.6014, mean concentration=1.38356, rows=41
+fine no rows in 560 640 (s range 0-240)
+only  s=560-640: mean w=0.10715, mean angular share A/E=0.0001, mean concentration=2.00798, rows=41
+shifted virial (rho-3p)/V with centre c=1: 4*(-r**4 + 2*r**3 - 1)/(r**4 - 1)
+value at r=1.5: 44/65 ; min on [0,1.5] numerically: 0.676923076923077
+centre c=0 (plain virial) gives 4*(-r**4 - 1)/(r**4 - 1) which is negative for r>1, so the shift to c=1 is essential
+invariant mass of two k=m/2 counter-propagating waves: sqrt((m/2+m/2)^2-0) = m (exact threshold for sigma <-> theta theta)
+Gamma(sigma->2 theta), v=f: 3.24e-09 GeV, Gamma/H0 = 5.64e-03
+Gamma(sigma->2 theta), v=sqrt2 f: 1.62e-09 GeV, Gamma/H0 = 2.82e-03
+axion/visible energy ratio 0.050 at reheating -> Delta N_eff ~ 0.14
+axion/visible energy ratio 0.105 at reheating -> Delta N_eff ~ 0.30
+axion/visible energy ratio 1.500 at reheating -> Delta N_eff ~ 4.29
