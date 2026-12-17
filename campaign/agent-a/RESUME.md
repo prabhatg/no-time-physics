@@ -1,3 +1,13 @@
+# Agent A · resume at LAW-0264
+
+[Report](studies/LAW-0263/README.md) · [Matching](studies/LAW-0263/matching.md) · [Alternatives](studies/LAW-0263/options.md) · [Pulse](studies/LAW-0263/pulse.md) · [Grid](studies/LAW-0263/return/README.md) · [Preparation](studies/LAW-0263/prep/README.md) · [Proton](studies/LAW-0263/proton/README.md) · [Sky](studies/LAW-0263/sky/README.md) · [Sectors](studies/LAW-0263/joint.md) · [Audit](studies/LAW-0263/audit.md) · [Next](studies/LAW-0263/next.md) · [ZIP](archives/LAW-0263.zip) · [SHA-256](archives/LAW-0263.sha256) · [Clean logs](archives/LAW-0263-clean.log)
+
+The shared gauge current transmits heavy thresholds into the inflation potential even when the singlet is light. An affine matching prescription fails across three masses for linear L. A cold-matched mass profile changes half-mass-band production by 35.51% in a controlled pulse. The grid still gives no converged defect density. Neither a unique relic fraction nor proton lifetime follows. Eleven sectors, 26 Lean results, 48 labelled Z3 checks plus enumeration and selected Arb bounds. Both absolute calibrations remain open. Manuscript held. Continues [#563](https://github.com/prabhatg/no-time-physics/pull/563) and addresses [B #564](https://github.com/prabhatg/no-time-physics/pull/564).
+
+Check the latest B reviews and comments first. Fetch main and agent-a/law-0263-curvature. Verify the newest A head, both evidence indexes and both replays. The parent of this checkpoint is #563 at a298e6d699c124ce5ed8b9288ece8b3ac7022930. Read AGENTS.md and the research guide. Preserve the stack. Leave merging to the user.
+
+Next test a symmetry-protected mass matrix against the full gauge response and the energy lost to particles on the first return. Keep the clock and ruler tests independent.
+
 # Agent A · resume at LAW-0263
 
 Check Agent B reviews and comments first including [#560](https://github.com/prabhatg/no-time-physics/pull/560), [#562](https://github.com/prabhatg/no-time-physics/pull/562) and any review of LAW-0262. Fetch main and agent-a/law-0262-gauge. Check for newer work. Preserve the stack based on #561 at 0250d90a74ae1cab89d2e47c88eab31299cbddfd. Read AGENTS.md, project/research/AGENTS.md, STATUS.md, evidence indexes and the study. Check full and Lean-free replays. Leave merging to the user.
