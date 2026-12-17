@@ -1,0 +1,44 @@
+Partial replay checks the saved proof logs only.
+Hidden radiation, entropy and angular transfer passed
+Charged mass, width and resonance checks passed
+Zero-burst pressure, daughter phase space and swept gain passed
+Gauge schedules, hybrid assignments and pole checks passed
+Partner occupation, recoil and decay checks passed
+Angular source and helicity bounds passed
+Separated pulse interference checks passed
+--- cycle.log	2026-12-17 20:13:06.947347692 +0000
++++ /tmp/tmp.jQILGBWX6G/cycle.log	2026-12-17 20:13:29.668946110 +0000
+@@ -11,21 +11,21 @@
+ orbit 15 0.9999999498 0.9999999546 1.000000299 0.9999998996 0.9999999116 0.9999999403 1.000000146 1.000000657 1.398881011e-14
+ xi q L lowerRateShift fourierShift upperRateShift residual remainder change 0 1 177.3027978 0.2204249214 0.2000447772 0.1923224671 0.1126033772 8.319290126e-09 1.627932038e-07
+ xi q L lowerRateShift fourierShift upperRateShift residual remainder change 0 1.943763625 344.6347289 0.150996424 0.1313562817 0.1246475741 0.04391488175 2.538884712e-09 1.790777002e-07
+-xi q L lowerRateShift fourierShift upperRateShift residual remainder change 0 2 354.6055955 0.1483436983 0.1288048586 0.1221595346 0.0413634586 2.413683019e-09 1.977814881e-07
+-xi q L lowerRateShift fourierShift upperRateShift residual remainder change 0 3 531.9083933 0.1137371009 0.09615200305 0.0905130344 0.00871060305 1.182433629e-09 1.847603146e-07
+-xi q L lowerRateShift fourierShift upperRateShift residual remainder change 0 4 709.2111911 0.09275926488 0.0770049105 0.07214112913 -0.0104364895 7.184978421e-10 1.795517521e-07
++xi q L lowerRateShift fourierShift upperRateShift residual remainder change 0 2 354.6055955 0.1483436983 0.1288048586 0.1221595346 0.0413634586 2.413683019e-09 1.973413699e-07
++xi q L lowerRateShift fourierShift upperRateShift residual remainder change 0 3 531.9083933 0.1137371009 0.09615200305 0.0905130344 0.00871060305 1.182433629e-09 1.881005458e-07
++xi q L lowerRateShift fourierShift upperRateShift residual remainder change 0 4 709.2111911 0.09275926488 0.0770049105 0.07214112913 -0.0104364895 7.184978421e-10 1.828105036e-07
+ central xi q L 0 3.399013739 602.6546456
+-xi q L lowerRateShift fourierShift upperRateShift residual remainder change 0.01 1 177.3027978 0.2308195306 0.2105291366 0.2028458226 0.1230877366 8.27539958e-09 1.714877573e-07
+-xi q L lowerRateShift fourierShift upperRateShift residual remainder change 0.01 1.943763625 344.6347289 0.1618166494 0.1422578511 0.1355809719 0.05481645106 2.525938991e-09 2.080495207e-07
+-xi q L lowerRateShift fourierShift upperRateShift residual remainder change 0.01 2 354.6055955 0.159179215 0.1397210402 0.1331071279 0.05227964022 2.401398951e-09 1.943517693e-07
++xi q L lowerRateShift fourierShift upperRateShift residual remainder change 0.01 1 177.3027978 0.2308195306 0.2105291366 0.2028458226 0.1230877366 8.27539958e-09 1.786209483e-07
++xi q L lowerRateShift fourierShift upperRateShift residual remainder change 0.01 1.943763625 344.6347289 0.1618166494 0.1422578511 0.1355809719 0.05481645106 2.525938991e-09 2.061045441e-07
++xi q L lowerRateShift fourierShift upperRateShift residual remainder change 0.01 2 354.6055955 0.159179215 0.1397210402 0.1331071279 0.05227964022 2.401398951e-09 1.965561838e-07
+ xi q L lowerRateShift fourierShift upperRateShift residual remainder change 0.01 3 531.9083933 0.124764459 0.1072484032 0.101634786 0.01980700321 1.176602649e-09 1.919032684e-07
+-xi q L lowerRateShift fourierShift upperRateShift residual remainder change 0.01 4 709.2111911 0.103895593 0.08820083379 0.08335813606 0.0007594337927 7.150540861e-10 1.828536806e-07
++xi q L lowerRateShift fourierShift upperRateShift residual remainder change 0.01 4 709.2111911 0.103895593 0.08820083379 0.08335813606 0.0007594337927 7.150540861e-10 1.834499921e-07
+ central xi q L 0.01 4.050590445 718.1810186
+-xi q L lowerRateShift fourierShift upperRateShift residual remainder change 0.03 1 177.3027978 0.2517706431 0.2316611848 0.2240564203 0.1442197848 8.187956117e-09 1.765761422e-07
++xi q L lowerRateShift fourierShift upperRateShift residual remainder change 0.03 1 177.3027978 0.2517706431 0.2316611848 0.2240564203 0.1442197848 8.187956117e-09 1.769778946e-07
+ xi q L lowerRateShift fourierShift upperRateShift residual remainder change 0.03 1.943763625 344.6347289 0.1836232243 0.1642283039 0.1576154355 0.07678690393 2.500146863e-09 1.804978611e-07
+ xi q L lowerRateShift fourierShift upperRateShift residual remainder change 0.03 2 354.6055955 0.1810165194 0.1617208024 0.1551701072 0.07427940239 2.376924928e-09 2.105709003e-07
+-xi q L lowerRateShift fourierShift upperRateShift residual remainder change 0.03 3 531.9083933 0.1469874293 0.1296103907 0.1240477823 0.04216899074 1.164984577e-09 1.910514698e-07
+-xi q L lowerRateShift fourierShift upperRateShift residual remainder change 0.03 4 709.2111911 0.1263376529 0.1107628814 0.1059626098 0.02332148138 7.081919534e-10 1.819638564e-07
++xi q L lowerRateShift fourierShift upperRateShift residual remainder change 0.03 3 531.9083933 0.1469874293 0.1296103907 0.1240477823 0.04216899074 1.164984577e-09 1.898311845e-07
++xi q L lowerRateShift fourierShift upperRateShift residual remainder change 0.03 4 709.2111911 0.1263376529 0.1107628814 0.1059626098 0.02332148138 7.081919534e-10 1.818588755e-07
+ central xi q L 0.03 6.259675772 1109.858028
+ start shift residual rem -10 0.1286684418 0.04122704184 2.413685905e-09
+ start shift residual rem -12 0.1287756661 0.04133426605 2.413683467e-09
+rc=1
+rc=1
