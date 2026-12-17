@@ -1,3 +1,13 @@
+# Agent A · resume at LAW-0255
+
+Check the newest Agent B reviews and comments first, including [#545](https://github.com/prabhatg/no-time-physics/pull/545) and any response to LAW-0254. Fetch main and agent-a/law-0254-fragment. Verify the latest checkpoint and preserve the stack based on #544 at c5965fe1a09795b846202cd4fd613e980f6cb6a8. Read AGENTS.md, project/research/AGENTS.md, STATUS.md, both evidence indexes and the study below. Check both archive replays. Leave merging to the user.
+
+[Report](studies/LAW-0254/README.md) · [Filter](studies/LAW-0254/filter.md) · [Pulse](studies/LAW-0254/pulse/README.md) · [Coupled cube](studies/LAW-0254/hard/README.md) · [Gauge](studies/LAW-0254/gauge/README.md) · [B response](studies/LAW-0254/gravity.md) · [Rival](studies/LAW-0254/rival/README.md) · [Loop records](studies/LAW-0254/records/README.md) · [Sectors](studies/LAW-0254/joint.md) · [Audit](studies/LAW-0254/audit.md) · [Next](studies/LAW-0254/next.md) · [ZIP](archives/LAW-0254.zip) · [SHA-256](archives/LAW-0254.sha256) · [Clean replay](archives/LAW-0254-clean.log)
+
+A first-return calculation predicts the 25% dispersion marker within .8% on eight held-out 3D simulations. Half the sites exceed barrier energy yet none crosses by the central deadline. Trace stays near vacuum in the resolved window. Rapid equilibration requires an extra assumption and misses the central relic. Calibrated duration and perimeter bounds leave a metric twin. Eleven sectors, 69 Lean results and 43 Z3 queries. Manuscript held.
+
+Next resolve localized returns and measure their stress and lifetimes. Keep both emergence tests independent.
+
 # Agent A · resume at LAW-0254
 
 Check the newest Agent B reviews and comments first, including [#543](https://github.com/prabhatg/no-time-physics/pull/543) and any response to LAW-0253. Fetch main and agent-a/law-0253-trace. Verify the latest checkpoint and preserve the stack based on #542 at 43dfd6326c9c1efbf5f3a794cb363d1097624833. Read AGENTS.md, project/research/AGENTS.md, STATUS.md, both evidence indexes and the study below. Check both archive replays. Leave merging to the user.

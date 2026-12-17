@@ -1,0 +1,3 @@
+# After the primary grid
+
+A large over-barrier fraction need not lead to sign changes. Predict the linear relative rms from the separatrix delay impulse followed by the outgoing retarded mode filter. In the formal leading IR model with all modes, solve for the 25% dispersion scale without fitting it. For finite boxes evaluate the same linear transfer on held initial seeds. Use fresh 257–264, and follow the field further to check sign inversion, energy flow and power above half Nyquist. Examine 1%, 10%, 25% predicted vs measured dispersion and shifts of the mean. New Z3 and Arb checks. These tests were chosen after the primary grid.

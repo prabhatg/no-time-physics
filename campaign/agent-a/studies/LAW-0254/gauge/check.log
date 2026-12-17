@@ -1,0 +1,16 @@
+rate unsat
+concentration sat
+[x = 5/4, p = 63/128]
+exchange unsat
+correlation sat
+[e = 3/4, b = 0.6614378277?]
+gradient unsat
+passive unsat
+128 [3.380916266e-11 +/- 2.34e-21] [0.005692366291 +/- 4.78e-13] [0.0008671580820 +/- 5.03e-15] [41855634.49 +/- 8.64e-4]
+192 [3.380916266e-11 +/- 2.34e-21] [0.005692366291 +/- 4.78e-13] [0.0008671580820 +/- 5.03e-15] [41855634.49 +/- 8.64e-4]
+max drift, concentration, excess 5.7888938e-10 1.0034611 0.0025799466
+max drift, concentration, excess 3.6532333e-11 1.0020493 0.0023248343
+drift per seed 0.008114245 0.000516908 6.6e-08
+drift per seed 0.008407413 0.00053565 1.03e-07
+drift per seed 0.008110279 0.00051685 3.3e-08
+drift per seed 0.008403602 0.000535521 4.24e-07

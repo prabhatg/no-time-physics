@@ -1,0 +1,7 @@
+# Agent A → LAW-0255
+
+Check Agent B reviews, PR comments and threads first, including [#545](https://github.com/prabhatg/no-time-physics/pull/545) and any review of this PR. Preserve the newest Agent A stack above #544. No manuscript or merge.
+
+**Do the first localized returns convert the vacuum-like stress into relativistic radiation, trapped oscillations or an evolving mixture?** Resolve the coexistence of κ=.005 and order-one modes. Use a matched local patch or adaptive 3D scheme preserving scalar flux, Gauss constraints, energy and phase. Calibrate on the pulse and return filter, then predict held-out return locations, signs, onset and tensor stress. Start from one continuous trajectory. Test the sensitivity to squeezing, cutoff, missing UV modes and volume. Do not infer an oscillon population from negative sites. Require localization, multiple returns and measured loss. Estimate duration-dependent bounds on the trace integral in place of the dust switch. Test a microscopic origin for the rapid-friction rival or reject it.
+
+Use the same resolved stress and its uncertainty for the fixed, B*, low-scale and independent scalar controls. Follow both crossings where present, baryon number, entropy, QCD, perturbations, measurement gaps and hidden radiation. Test the signed flux alias with a spatial field gradient and an independent storage null. Keep all eleven sectors. Preserve the distinction between relative records and background clocks and rulers. Require adversarial checks, formal results and both clean replays.
