@@ -1,0 +1,25 @@
+old cold and reference a, speeds 0.5049009901 1.030410976 0.5100010001 1.040819167
+legacy ratio, nominal flag, worst flag range 0.05764783283 1 0.9999999999 1
+legacy optimal average classification error 5.738952344e-09
+fast ratio, nominal flag, worst flag range 0.8870704168 5.000366332e-06 7.619294445e-07 2.811959958e-05
+fast optimal average classification error 0.3820235485
+visible ratio, nominal flag, worst flag range 0.8868989808 5.022204024e-06 7.655438277e-07 2.823192106e-05
+visible optimal average classification error 0.3818390938
+unit lapse ratio, nominal flag, worst flag range 1 2.818141017e-07 3.400517299e-08 1.998244261e-06
+unit lapse optimal average classification error 0.5
+cold xi, fraction 0.2 0.0441
+reference xi, fraction 0.1921563383 0.04540135691
+own metric n, cold/unit and reference/unit 1000000 0.9266115301 1.079200903 0.9165902835 1.069146559
+own metric n, cold/unit and reference/unit 100000000 0.9906345033 1.009454038 0.9806536004 0.9994338818
+own metric n, cold/unit and reference/unit 1e+10 0.9972628104 1.002744702 0.9872827346 0.9927247013
+flash nominal and extremes 0.005913385663 1.606416032e-05 0.005315362026
+n, threshold, worst FP FN 100 1 0.001605113554 0.5885293183
+n, threshold, worst FP FN 10000 5 7.791896871e-07 3.402266236e-18
+m/eV, K/eV^4, K^(-1/4) eV, rest-diamond mean at 1 eV^-1 0.0063 8.824910259e+49 3.26266456e-13 1.155178052e+49
+m/eV, K/eV^4, K^(-1/4) eV, rest-diamond mean at 1 eV^-1 0.0134 3.992443654e+50 2.237125258e-13 5.226096522e+49
+m/eV, K/eV^4, K^(-1/4) eV, rest-diamond mean at 1 eV^-1 0.02 8.8938375e+50 1.831165943e-13 1.164200606e+50
+two metric speed bound unsat
+clock pullback density unsat
+cold arm is blind unsat
+nonconvex union sat
+retarded local gate sat

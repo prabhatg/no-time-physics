@@ -1,0 +1,3 @@
+# Extension after seeing thermal baseline
+
+Check whether a freely chosen incoming mode can restore the target while preserving H=100m. In the linear GR-background approximation with r held at 10⁴ initially, V=−100Y keeps the first-order Friedmann constraint fixed. Project the final two-vector onto the transfer direction for that single parameter, then check the exact nonlinear solution at its predicted minimizer. Separately drop initial H. Back-propagate a target-sized phase and test it by forward replay in the full system. This last test is an explicit fit. Use the tabulated trace with the same endpoint projection as in the parent protocol.

@@ -1,0 +1,3 @@
+# Follow-up after the two grids
+
+Exploratory. First pass counts k=32 were 0,0,2,1. Repeat with independent seeds at k=64,128 and count separately how many joint survivors satisfy the null energy condition at every sampled node. For the finite memory and lag kernels this tests a necessary condition for the positive receiving-bath interpretation if ordinary matter remains separately conserved. A signed effective stress need not satisfy that interpretation. Recompute the 1.31 ratio in matched units, and check the prior amplitude distortion of the new filters. Do not select exponents or seeds from favorable plots.
