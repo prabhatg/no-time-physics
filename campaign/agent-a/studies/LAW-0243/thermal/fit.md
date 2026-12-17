@@ -1,0 +1,5 @@
+# Exploratory comparison after the three fixed-mass scores
+
+Find a nonlinear mass crossing of .1200/.02237 on [4,8] meV if bracketed. Check at projected temperatures 140,142,145 GeV, the old sensitivity rectangle and alternative source choices. This is a fit. Check profile Δχ² for the force geometry normal and ±1 μm shifts. The 95 runs and templates are from the parent comparison, not new data.
+
+To test lack of covariance, construct perturbations δP(T)=φ, δρ=Tφ′−φ, δΘ=Tφ′−4φ on 154.5–164.5 GeV. Use both signs of a degree-12 compact envelope times a harmonic function at the nominal temporal resonance for each test mass. Limit shifts to half the published error scales on the primary heat-capacity, trace, pressure, energy and sound observables, measured relative to the thermodynamically integrated baseline. Compare oscillatory yields with matched thermal endpoints. This tests the input precision needed, not whether a lattice likelihood admits that perturbation. No smoothing or covariance model inferred. Independently check the infinite-time homogeneous oscillation projection using an exact homogeneous evolution operator outside the readouts if possible.

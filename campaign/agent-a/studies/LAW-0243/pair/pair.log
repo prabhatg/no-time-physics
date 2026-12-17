@@ -1,0 +1,46 @@
+weight unsat
+inverse moment unsat
+positive quartic completion unsat
+bulk null unsat
+dimer residual sat
+unmeasured cubic sat
+dimer frequency direct mixing full 0.2 0.25 0.08333333333 0.3333333333
+dimer frequency direct mixing full 1 0.25 0.08333333333 0.3333333333
+dimer frequency direct mixing full 3.7 0.25 0.08333333333 0.3333333333
+atoms/kg mass B_per_site linear_flat_cap 2.146844139e+25 2.612946372e+10 20.66066232 0.01442922672
+bonds, coefficients eV2 2 0.000917508297 0.0001881523337
+Gamma THz relative_error 14.64837199 -0.05494374272
+qcenter linewidth qspacing_length_m 0.2461521301 1.245529065e-07 0.003424647039
+B_pair_per_site Bpair_to_linear Bband_to_pair Bband_to_linear 0.08665733768 0.004194315571 9.150165999e-09 3.837868373e-11
+events/kgyr continuum all_tuned toy_tuned_10meV 5.537747286e-13 6.05207303e-05 1.396783638e-05
+h relative_rate continuum/kgyr 0 1 5.537747286e-13
+h relative_rate continuum/kgyr -2 0.25 1.384436821e-13
+h relative_rate continuum/kgyr -4 0 0
+periodic N distinct_lines same_chains_kgyr 100000 0 0
+periodic N distinct_lines same_chains_kgyr 1000000 0 0
+periodic N distinct_lines same_chains_kgyr 10000000 0 0
+periodic N distinct_lines same_chains_kgyr 100000000 2 5.587134091e-13
+free N boundary_B/site pair_B/site Ipair/I 8 16.91428371 0.07685053356 0.0001872819139
+free N boundary_B/site pair_B/site Ipair/I 33 19.75244933 0.08434149751 1.596178783e-05
+free N boundary_B/site pair_B/site Ipair/I 128 20.42651366 0.08606404539 1.375632036e-06
+bonds, coefficients eV2 3 0.001013570631 0.0001332595711 1.372319063e-05
+Gamma THz relative_error 15.5 0
+qcenter linewidth qspacing_length_m 0.2462728297 1.247342278e-07 0.003419668765
+B_pair_per_site Bpair_to_linear Bband_to_pair Bband_to_linear 0.08842334774 0.004279792504 8.980471478e-09 3.843455452e-11
+events/kgyr continuum all_tuned toy_tuned_10meV 5.545809009e-13 6.175409635e-05 1.396783638e-05
+h relative_rate continuum/kgyr 0 1 5.545809009e-13
+h relative_rate continuum/kgyr -2 0.25 1.386452252e-13
+h relative_rate continuum/kgyr -4 0 0
+periodic N distinct_lines same_chains_kgyr 100000 0 0
+periodic N distinct_lines same_chains_kgyr 1000000 0 0
+periodic N distinct_lines same_chains_kgyr 10000000 0 0
+periodic N distinct_lines same_chains_kgyr 100000000 2 5.587134102e-13
+free N boundary_B/site pair_B/site Ipair/I 8 16.87184206 0.07858536317 0.0001855415272
+free N boundary_B/site pair_B/site Ipair/I 33 19.74216044 0.08609997252 1.586676656e-05
+free N boundary_B/site pair_B/site Ipair/I 128 20.42386106 0.08782811287 1.369402041e-06
+abs_cosine phase_shift q split_eV response_ratio 0 0 0.2462728297 0 1
+abs_cosine phase_shift q split_eV response_ratio 0.5 8.427117555e-09 0.2462728339 3.378029315e-10 0.99999925
+abs_cosine phase_shift q split_eV response_ratio 1 1.685423511e-08 0.2462728381 6.756058629e-10 0.999997
+Debye speed Emax Bpair/site kgyr_single 8430 0.1593542575 0.1195156931 4.142094697e-14
+Debye speed Emax Bpair/site kgyr_single 5840 0.110394883 0.08279616223 1.245845552e-13
+Debye all Bpair/site kgyr 0.2851080176 2.905900574e-13

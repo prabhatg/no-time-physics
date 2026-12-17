@@ -1,0 +1,3 @@
+# Exploratory transfer after scoring the longitudinal chain
+
+The one-dimensional phase space is a poor approximation to a crystal. Retain a distinct [100]-speed isotropic Debye surrogate with v_L=8430 and v_T=5840 m/s, one mode per atom per branch, and all three branches driven by a Cartesian harmonic network with Θ₂=Σ(P²−ω²Q²). Compute its rate independently. Allow anisotropy and the measured folded branches to remain open. The same source is also tested at finite longitudinal momentum in the homogeneous harmonic chain. Compute the normalized ratio for perpendicular and parallel incidence and compare to 10⁻⁵ tolerance for the differential continuum response. Do not extrapolate this tolerance to discrete lines or to the anharmonic null.

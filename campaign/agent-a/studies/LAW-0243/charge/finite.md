@@ -1,0 +1,3 @@
+# B #524 extension
+
+After the operator test, compute the leading impulse elastic mass form factor for the three parent wave functions at spacelike momentum magnitude 20 and 100 MeV, the static Yukawa pole and the low-Q silicon benchmark. Include the effect of a conserved stress addition. For the actual neutron-silicon apparatus adopt Heacock et al. Table 1, their linear fifth-force formula and a separately stated illustrative nuclear trace profile. Compare their single-channel sensitivity with the predicted whole-mass signal and the finite nuclear correction. Check the MICROSCOPE forward null separately. These are conditional numerical sensitivities, not new experimental observations or extrapolated limits.
