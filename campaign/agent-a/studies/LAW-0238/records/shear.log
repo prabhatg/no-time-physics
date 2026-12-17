@@ -1,0 +1,27 @@
+friction, speed, spring and six impulse moments verified
+third jet with fixed k unsat
+third jet without spatial standard sat
+fourth jet and H repair k unsat
+same return at distinct strains unsat
+hidden derivative can mask mass sat
+equal impulse through fifth possible with local mass at fixed k unsat
+mass, hub return, terminal error bound, u(.5), u(1), ratio 0 False [1.1132e-45 +/- 4.26e-50] [0.372702585113877296987786859285065458252992280 +/- 2.76e-46] [0.84711611357745827364926691074820251110809922 +/- 5.38e-45] [2.27290109436355650901257478826363703403842068 +/- 6.06e-45]
+mass, hub return, terminal error bound, u(.5), u(1), ratio 1 False [1.0006196724162e-36 +/- 2.67e-50] [0.3634366605483921686954323683546686813 +/- 9.15e-38] [0.73747781303484188682370688373837565 +/- 4.50e-36] [2.02917837711268961124890681887993825 +/- 7.28e-36]
+mass, hub return, terminal error bound, u(.5), u(1), ratio 1.3 False [1.4581629799010141e-33 +/- 1.79e-50] [0.357128755193023541977902221750849 +/- 1.46e-34] [0.66695511543576040506874293550086 +/- 6.30e-33] [1.86754806421364659617019662212432 +/- 6.79e-33]
+mass, hub return, terminal error bound, u(.5), u(1), ratio 1 True [2.5139135993599e-36 +/- 1.39e-50] [0.363437536400482214804515502010636531 +/- 2.22e-37] [0.73753025763154707357795414187567427 +/- 6.60e-36] [2.02931778851494687409306788355588559 +/- 8.86e-36]
+mass, hub return, terminal error bound, u(.5), u(1), ratio 1.3 True [1.8044993029609957e-33 +/- 6.06e-50] [0.357130951655581859755901245643672 +/- 3.23e-34] [0.66708440613722981626986328065871 +/- 3.22e-33] [1.86789860426482434856361000259274 +/- 8.34e-33]
+per-ratio symmetric fractional ceiling [0.04141909711484789052249199866517 +/- 3.72e-33]
+per-ratio symmetric fractional ceiling [3.435050732287761382551904069631e-5 +/- 4.03e-36]
+per-ratio symmetric fractional ceiling [9.384153550786337856601999754e-5 +/- 4.58e-33]
+numerical fit 0.9997071830297517 [2.02931779 2.41163413] [2.02931779 2.41089368]
+fixed hub 0.999707183029 fit residual [2.436429892325235800278e-13 +/- 1.46e-35]
+fixed hub 0.999707183031 fit residual [-7.084391612037091467095e-13 +/- 1.40e-35]
+third ratio true and refitted [2.411634126141495026109336647469673 +/- 2.69e-34] [2.4108937 +/- 2.53e-8]
+per-ratio symmetric fractional ceiling [0.00015354 +/- 3.06e-9]
+frozen observability determinant mu^4*l^2
+mass epsilon b a 1 0.102194397 0.947526043 1.16323388
+mass epsilon b a 1.3 0.0604700574 0.969293528 1.09406493
+rival k^2 needed to refit third derivative 0.2505855481987186
+ratio, second derivative bound, full slope 1 [2.1404667970063005190252665297661579447458827622484488 +/- 3.89e-53] [-0.5 +/- 0.0453]
+ratio, second derivative bound, full slope 2 [7.319938063262080846149563459253617317567828241840316 +/- 2.08e-52] [-1.8 +/- 0.0931]
+worst refit offset, upper readout, separation after both errors [9e-5 +/- 8.44e-6] [2.4110 +/- 6.27e-5] [0.0005 +/- 5.04e-5]

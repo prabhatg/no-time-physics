@@ -1,0 +1,42 @@
+a, ref, ratio, mean ratio 0.5049009901 1.030410976 0.4899996235 0.05764783283
+n, gain, FP, FN 20 1 0.02069473267 0.0005226091217
+n, gain, FP, FN 20 1.02020202 0.03130877535 0.0007794656402
+n, empty probability, nonlinear conditional mean, std, Fisher[log ratio] 20 0.3259705184 0.5343867614 0.06869058861 16.49114446
+n, gain, FP, FN 50 1 0.0001529320008 1.966754069e-06
+n, gain, FP, FN 50 1.02020202 0.0004298216624 4.501723105e-06
+n, empty probability, nonlinear conditional mean, std, Fisher[log ratio] 50 0.06066606244 0.4859195432 0.06972388322 41.22786115
+n, gain, FP, FN 100 1 2.818141017e-07 1.840980776e-11
+n, gain, FP, FN 100 1.02020202 1.998244261e-06 9.514593407e-11
+n, empty probability, nonlinear conditional mean, std, Fisher[log ratio] 100 0.003680371132 0.4821439292 0.05723500327 82.45572229
+event density conversion, ref duration in spacing units, mean core, mean ref at total expectation 200 6.165063728 10.9011395 189.0988605
+a,b, radial fraction, subinterval mean fraction, residual fraction 0.5049009901 0.99 0.3921560937 0.009257056468 0.9814858871
+a,b, radial fraction, subinterval mean fraction, residual fraction 0.5049009901 1 0.3961172664 0.008665954996 0.98266809
+a,b, radial fraction, subinterval mean fraction, residual fraction 1 1 0.2 0.0441 0.9118
+vertical core mean,b,lower,upper 10000 0.99 0.6839847798 1.473216236
+vertical core mean,b,lower,upper 10000 1 0.6947324339 1.484448674
+certified distinct False
+vertical core mean,b,lower,upper 1000000 0.99 0.9544617838 1.027129671
+vertical core mean,b,lower,upper 1000000 1 0.9644863078 1.037121233
+certified distinct False
+vertical core mean,b,lower,upper 100000000 0.99 0.9863773391 0.9936385595
+vertical core mean,b,lower,upper 100000000 1 0.9963790976 1.003636962
+certified distinct True
+vertical core mean,b,lower,upper 10000000000 0.99 0.9896370213 0.9903631377
+vertical core mean,b,lower,upper 10000000000 1 0.9996371899 1.000362971
+certified distinct True
+a common rescaling changes a mean unsat
+independent arm reconstruction unsat
+leaf gate change exactly fakes low rate sat
+location-dependent retention fakes lapse sat
+a pure common local scale hides anisotropy unsat
+strict hub chain carries leaf flash unsat
+arm gate can fake a changed length sat
+worst binomial probability, Chernoff n>=100 0.4800099942 1.421630617e-05
+worst binomial probability, Chernoff n>=100 0.05877863278 4.778321438e-09
+Poisson abstention for mean>=200 1.388794386e-11
+leaf speed cap 0.5100010001
+arm ±0.1% nuisance contrast interval 0.99 0.982440557 0.9976221645
+arm ±0.1% nuisance contrast interval 1 0.9924025552 1.007660809
+resolved after arm uncertainty False
+tight ±0.1% nuisance 100000000 0.9861393386 0.9938772645 0.9961195303 1.003897266 True
+tight ±0.1% nuisance 10000000000 0.9878334835 0.9921712762 0.9978135171 1.002191291 True

@@ -1,0 +1,5 @@
+# Independent cutoff challenge
+
+Freeze the LAW-0237 compact profile, temporal eigenvalues, A=1 and B=−1. Test h=.70 and the bracket .61462882–.61462887 on the angular sign boundary. Use ε=.01, T_surface=1000, mR_star=10⁻⁵, m=10⁻²⁰ eV and M√p=2.435×10²⁷ eV. Compare qR_star=10⁴,10⁶,10⁸, and a reference q≈Λ₃. The target is an obstruction to a uniform perturbative expansion across that layer, or a finite conditional band. Test the distinct claims of finite time normalization and vanishing spatial stiffness.
+
+Probes: two orthogonal angular Hessians in the leading direct cubic against a collinear null, the principal transverse vector for a diagonal Hessian modulation to cubic and quartic order, and a shift-symmetric higher derivative rival. Use algebra, Z3 and interval or numerical estimates with explicit assumptions. Predict no singularity of temporal normalization at the angular crossing, but a vanishing range of dominance of the leading angular gradient over a generic allowed higher derivative term. Avoid interpreting individual vertices as scattering cutoffs. Retain failures or additional probes separately. No autonomous clock, length or detector is assumed.
