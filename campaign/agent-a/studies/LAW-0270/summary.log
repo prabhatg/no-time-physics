@@ -1,0 +1,32 @@
+k hard /m 453.5, H_i /m 4.4798583386294715e-11
+run validTimes minJ minJfree minJall below_all below_valid
+base 20 0.2405242359 0.2419120367 0.2408093383 52 0
+k50 beta_needed 0.90409724 0.37796
+log10_Ht median -3.117
+log10_Ht geo 7.861
+log10_Ht number 311.955
+other 18 0.2477128296 0.2512486044 0.2501369926 0 0
+k50 beta_needed 0.98514563 0.37274
+log10_Ht median -1.861
+log10_Ht geo 10.163
+log10_Ht number no-forward-hit
+box 21 0.2375776484 0.2404544532 0.2387469235 8 0
+k50 beta_needed 0.9216105 0.37679
+log10_Ht median -3.292
+log10_Ht geo 8.503
+log10_Ht number 320.721
+larger 29 0.2338502188 0.2363976123 0.2351111982 0 0
+k50 beta_needed 0.89402997 0.37864
+log10_Ht median -3.189
+log10_Ht geo 9.297
+log10_Ht number no-forward-hit
+fine 49 0.2303564056 0.2343159185 0.2349338219 0 0
+k50 beta_needed 0.87349954 0.38005
+log10_Ht median -2.158
+log10_Ht geo 8.462
+log10_Ht number 80.957
+late 61 0.2136032946 0.216021121 0.2168648654 42 42
+uniform 0.2500000000
+null 0.0000000000
+standing 0.0000000000
+standing^2 0.5000000000

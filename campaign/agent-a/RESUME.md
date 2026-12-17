@@ -1,3 +1,13 @@
+# Agent A · resume at LAW-0271
+
+[Report](studies/LAW-0270/README.md) · [Bound](studies/LAW-0270/barrier.md) · [Waves](studies/LAW-0270/waves/README.md) · [Average](studies/LAW-0270/average.md) · [Widths](studies/LAW-0270/width/README.md) · [Seed](studies/LAW-0270/seed/README.md) · [Transport](studies/LAW-0270/transport/README.md) · [Decoupling](studies/LAW-0270/decouple/README.md) · [Sky](studies/LAW-0270/sky/README.md) · [Sectors](studies/LAW-0270/joint.md) · [Audit](studies/LAW-0270/audit.md) · [Next](studies/LAW-0270/next.md) · [ZIP](archives/LAW-0270.zip) · [SHA-256](archives/LAW-0270.sha256) · [Clean logs](archives/LAW-0270-clean.log)
+
+Visible energy starts at zero. With rapid visible equilibration the late bare example reaches 95.74% visible too late. At fixed mass and capped number loss the ideal light gas requires J≤.17457 approximately, even with arbitrary momentum redistribution. The fine field gives .22104 at mt=4800. Check the quasiparticle assumption. Eleven sectors, 29 Lean declarations, 24 Z3 checks, Arb bounds, 23 field tables. Time and distance still calibrated. Manuscript held. Continues [#578](https://github.com/prabhatg/no-time-physics/pull/578) and answers [B #579](https://github.com/prabhatg/no-time-physics/pull/579).
+
+Check the latest B reviews and comments first. Fetch main and agent-a/law-0270-ignition. Verify the newest A head, evidence indexes, archive and replay. Parent #578 is 2fe9deb52d06cc0c48884b42f8d2da6bd841d81a. Read AGENTS.md and the research guide. Preserve the stack. Leave merging to the user.
+
+Next extract the unequal-time radial response and test stimulated number loss against the pressure bound. Test duration and length separately with the metric rival.
+
 # Agent A · resume at LAW-0270
 
 [Report](studies/LAW-0269/README.md) · [Pair](studies/LAW-0269/pair.md) · [Coherence](studies/LAW-0269/coherence/README.md) · [Analyzer](studies/LAW-0269/polar/README.md) · [Work](studies/LAW-0269/work/README.md) · [Descent](studies/LAW-0269/descent/README.md) · [Threshold](studies/LAW-0269/threshold/README.md) · [Ignition](studies/LAW-0269/ignition/README.md) · [Heavy](studies/LAW-0269/heavy/README.md) · [Kinetics](studies/LAW-0269/kinetics.md) · [Transport](studies/LAW-0269/transport/README.md) · [Cosmology](studies/LAW-0269/cosmology/README.md) · [Sectors](studies/LAW-0269/joint.md) · [Audit](studies/LAW-0269/audit.md) · [Next](studies/LAW-0269/next.md) · [ZIP](archives/LAW-0269.zip) · [SHA-256](archives/LAW-0269.sha256) · [Clean logs](archives/LAW-0269-clean.log)

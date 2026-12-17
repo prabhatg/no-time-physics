@@ -1,0 +1,3 @@
+# Radial width audit after B #579
+
+Use the diagonal lighter DUUQQL spectrum and charge-compatible hybrid D+L scalar pairs or all-sterile partners. At rest calculate the leading two-body cuts for angles, fermions, scalar partners and transverse vectors, including the finite-mass dependence of the one-loop triangles. Compare B’s 89/10/1 estimate to the actual total, including color partners. Expose assumptions with vacuum, thermal quasiparticle and collisionless stable-L histories. In particular ask whether a closed decay channel can be counted as reheating. Check width ratios, kinematic openings and Hubble conversion using Arb, retain preparation assumptions and counterexamples. No decoupling fit. No supplied temperature for the bath-free calculation.
