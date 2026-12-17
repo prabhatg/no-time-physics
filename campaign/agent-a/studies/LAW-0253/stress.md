@@ -1,0 +1,3 @@
+# Exploratory tests after the grid
+
+Investigate the isolated half-B hit before assigning it any weight. Keep all central inputs including B fixed when varying another, except for identities mI=√32 G²/v and Γ. Local partials at 1 and .5. Estimate by symmetric 0.1% changes, re-evaluate at half that displacement. Compare smooth bath, sudden and physical trace, sign-changing and positive high-temperature pressure rivals, and truncation at 1 GeV. Include sensitivity of the fixed pole. Test resonance in both sectors at e=.5 and k=.4 mI chosen after a numerical scan. Bounds are for a frozen cycle only.

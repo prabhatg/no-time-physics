@@ -1,0 +1,3 @@
+# Adversarial repair
+
+Before scoring the free initial misalignment control, also test a shift potential m²[D−d F(φ)]²/2 with F² the preceding hilltop shape from LAW-0252/primordial, and compare the resulting D motion through the first fast fall to a 1% target. The drop must be driven by φ, the matter sector retaining the parent problem of releasing the heat. Check the energy and local mass mixing. Test the earlier parked de Sitter interval with N=26.076 and stress N=10. The laboratory test assumes no present residual φ oscillation. Include loop sensitivity of the repair and a degenerate charged pole control.

@@ -1,0 +1,21 @@
+screen unsat
+negative sat
+witness [b = 1/2, u = 2, t = -1, q = 2]
+unstable sat
+witness [b = 2, t = -1]
+bath unsat
+energy unsat
+contraction sat
+witness [u = 1, v = -2, h = 1]
+blocked unsat
+cone unsat
+phase_blind sat
+witness [y = 0, x = 1, Y = 0, X = -1]
+late unsat
+entropy unsat
+signed_charge unsat
+same_count sat
+witness [u = 1, v = 1/2, q = 1, x = 1, y = 1, t = 1]
+amplification unsat
+128 [8.31342731e-29 +/- 3.47e-38] [1.20899462 +/- 1.32e-9] [39.4653961 +/- 2.01e-8] [330813.741 +/- 3.19e-4] [4.14900848e-13 +/- 2.27e-22] [1.48438612e-13 +/- 2.38e-22] [3.57080047e-12 +/- 2.22e-21]
+192 [8.31342731e-29 +/- 3.47e-38] [1.20899462 +/- 1.32e-9] [39.4653961 +/- 2.01e-8] [330813.741 +/- 3.19e-4] [4.14900848e-13 +/- 2.27e-22] [1.48438612e-13 +/- 2.38e-22] [3.57080047e-12 +/- 2.22e-21]

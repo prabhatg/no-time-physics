@@ -1,0 +1,3 @@
+# Response to #543 before scoring the new model
+
+Use the same release kernel, pressure and material ledger for the fixed pole in Einstein variables. V/C=3(1−exp(2βq))²/4, C=M²m², A=exp(βq). Compare c=.1,.3,1,3,10 in each case. Check smoothness at first passage, effective adiabaticity and measure phase and the two quadratures of the trace force using the full evolving propagator. A time translation alone should not generate entropy perturbations. Add a family with the same conversion mechanism and a frozen choice of portal coefficients. Compare width and force measurements. Keep the low-scale and prescribed tanh challenges independent. Identify tunings and irremovable unknowns.

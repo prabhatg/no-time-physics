@@ -1,0 +1,18 @@
+hubble cap unsat
+linear comparison unsat
+trace unsat
+kinematic unsat
+negative trace sat
+static displacement alias sat
+precision 128
+duration var I drift amplitude cold/plasma yield/target [0.1000000000 +/- 1e-15] [0.0001000000000 +/- 1e-18] [0.07464543723 +/- 2.44e-12] [0.4534198213 +/- 4.98e-11] [0.02323498771 +/- 3.86e-12] [1411.872832 +/- 4.39e-7] [1.210275472e+10 +/- 0.0258]
+duration var I drift amplitude cold/plasma yield/target [0.1000000000 +/- 1e-15] 0 [0.07443710618 +/- 5.1e-14] [0.4522127414 +/- 1.43e-13] [0.02342524680 +/- 1.67e-12] [2636.191972 +/- 2.48e-7] [2.259777517e+10 +/- 0.857]
+duration var I drift amplitude cold/plasma yield/target 0.7500000000 [0.0001000000000 +/- 1e-18] [0.1185433634 +/- 1.79e-11] [0.6401498056 +/- 1.85e-11] [0.008900787541 +/- 2.47e-13] [207.1894114 +/- 4.86e-8] [1.776054166e+9 +/- 0.175]
+duration var I drift amplitude cold/plasma yield/target 0.7500000000 0 [0.1183350323 +/- 2.97e-11] [0.6389427258 +/- 3.17e-11] [0.009073733654 +/- 6.79e-14] [395.5311910 +/- 2.90e-8] [3.390544020e+9 +/- 0.0685]
+slow control minimum h bound [0.07200734696 +/- 3.21e-12]
+precision 192
+duration var I drift amplitude cold/plasma yield/target [0.1000000000 +/- 1e-15] [0.0001000000000 +/- 3e-18] [0.07464543723 +/- 2.44e-12] [0.4534198213 +/- 4.98e-11] [0.02323498771 +/- 3.86e-12] [1411.872832 +/- 4.39e-7] [1.210275472e+10 +/- 0.0258]
+duration var I drift amplitude cold/plasma yield/target [0.1000000000 +/- 1e-15] 0 [0.07443710618 +/- 5.1e-14] [0.4522127414 +/- 1.43e-13] [0.02342524680 +/- 1.67e-12] [2636.191972 +/- 2.48e-7] [2.259777517e+10 +/- 0.857]
+duration var I drift amplitude cold/plasma yield/target 0.7500000000 [0.0001000000000 +/- 3e-18] [0.1185433634 +/- 1.79e-11] [0.6401498056 +/- 1.85e-11] [0.008900787541 +/- 2.47e-13] [207.1894114 +/- 4.86e-8] [1.776054166e+9 +/- 0.175]
+duration var I drift amplitude cold/plasma yield/target 0.7500000000 0 [0.1183350323 +/- 2.97e-11] [0.6389427258 +/- 3.17e-11] [0.009073733654 +/- 6.79e-14] [395.5311910 +/- 2.90e-8] [3.390544020e+9 +/- 0.0685]
+slow control minimum h bound [0.07200734696 +/- 3.21e-12]

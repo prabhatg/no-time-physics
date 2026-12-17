@@ -1,0 +1,3 @@
+# Post-score checks
+
+Case 14 misses the pre-return energy tolerance and later sign counts drift even when kinetic energy appears stable. Increase dt refinement to 8 and 16 and focus on 8 and 14. Cap at 4 million steps, suppress individual comoving birth weights below 1e-19 instead of 1e-50. Compare the true minimum absolute kinetic spread (weighted median) with that at net momentum zero. At each monotone current cell compute the exact spread bound given the stored cohorts. Report a normalized sample of intermediate nodes, including energy residuals and density. Test a separate tighter step only during production if unresolved.
