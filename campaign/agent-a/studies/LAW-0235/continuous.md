@@ -1,0 +1,3 @@
+# Continuous force challenge after resuming
+
+The mathematical reviewer suggested factoring the weak load and bounding its two terms. This is an exploratory extension after the numerical scan. Check the factorization exactly, require γ<.504 at every positive load from vacuum to the first turning point, and exclude loss of orientation before the turn. Check whether the corresponding grazing deflection can approach Einstein after fitting acceleration anywhere in this regime. Use the same theory and no new adjustable parameters. Test the counterexample of a constant rescaling of GM on slow bodies. Keep the finite-range outer correction distinct.
