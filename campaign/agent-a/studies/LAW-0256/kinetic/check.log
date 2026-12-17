@@ -1,0 +1,53 @@
+log-derivative unsat
+collisionless sat
+[x = 1, u = 0, y = 1, b = 0]
+head-on sat
+[x = 1, u = 2, y = 1, b = 2]
+matched-two-bin sat
+[y = 31/16,
+ x = 1/16,
+ /0 = [(1, 31/16) -> 16/31, (1, 1/16) -> 16, else -> 0]]
+number-defect unsat
+blocked unsat
+pressure-ambiguous sat
+[b = 0, x = 1, l = 1/3, y = 1, u = 1/3]
+precision 128
+head-on isotropic GeV^-2 [0.000217865359 +/- 4.12e-14] [0.0002063 +/- 7.33e-8]
+case 0 tauHead tauIso pHead [0.82678217 +/- 6.57e-9] [0.783 +/- 2.34e-4] [0.562545319 +/- 8.32e-10]
+case 1 tauHead tauIso pHead [0.72941524 +/- 3.89e-9] [0.691 +/- 4.17e-4] [0.51780913 +/- 5.48e-9]
+case 2 tauHead tauIso pHead [0.72088446 +/- 3.39e-9] [0.683 +/- 4.94e-4] [0.51367807 +/- 5.04e-9]
+case 4 tauHead tauIso pHead [0.95409215 +/- 2.41e-9] [0.904 +/- 7.01e-4] [0.614838345 +/- 8.14e-10]
+case 6 tauHead tauIso pHead [0.0094871295 +/- 2.06e-11] [0.00898 +/- 6.70e-6] [0.0094422687 +/- 5.46e-11]
+case 7 tauHead tauIso pHead [7.1999241 +/- 6.29e-8] [6.82 +/- 3.38e-3] [0.999253358 +/- 4.52e-10]
+case 8 tauHead tauIso pHead [1.07907500e-7 +/- 5.82e-16] [1.022e-7 +/- 3.72e-11] [1.07907495e-7 +/- 6.72e-16]
+split tau and probability [5.87 +/- 4.63e-3] [0.99717 +/- 5.98e-6]
+mu tauIso [0.277 +/- 2.31e-4]
+tau tauIso [0.0737 +/- 6.94e-5]
+all-three head-on depth [1.14475397 +/- 4.98e-9]
+rho N T nEq over excess Smax [1028.29323 +/- 6.47e-6] [190.743468 +/- 3.87e-7] [4.88251907 +/- 7.06e-9] [70.880559 +/- 4.77e-7] [2.6910548 +/- 1.61e-8] [0.62839850 +/- 2.32e-9] [280.80948 +/- 2.41e-6]
+QED Debye plasma cutoff and blocked temperature [0.853744600 +/- 5.27e-10] [0.492909675 +/- 6.75e-10] [53.4003258 +/- 2.71e-8]
+opacity regulator m=eT/2 [0.1344 +/- 8.58e-5]
+width/mI and 1000 vacuum release [4.14900848e-13 +/- 2.27e-22] [4.14900848e-10 +/- 3.13e-19]
+seed fraction and source-only head depth [0.068177712 +/- 5.43e-10] [0.45105219 +/- 2.65e-9]
+required fraction at 9.805036174059613e-16 [4.8272219e-6 +/- 2.44e-14]
+required fraction at 0.005692366290522654 [28024695.3 +/- 0.0750]
+precision 192
+head-on isotropic GeV^-2 [0.000217865359 +/- 4.12e-14] [0.0002063 +/- 7.33e-8]
+case 0 tauHead tauIso pHead [0.82678217 +/- 6.57e-9] [0.783 +/- 2.34e-4] [0.562545319 +/- 8.32e-10]
+case 1 tauHead tauIso pHead [0.72941524 +/- 3.89e-9] [0.691 +/- 4.17e-4] [0.51780913 +/- 5.48e-9]
+case 2 tauHead tauIso pHead [0.72088446 +/- 3.39e-9] [0.683 +/- 4.94e-4] [0.51367807 +/- 5.04e-9]
+case 4 tauHead tauIso pHead [0.95409215 +/- 2.41e-9] [0.904 +/- 7.01e-4] [0.614838345 +/- 8.14e-10]
+case 6 tauHead tauIso pHead [0.0094871295 +/- 2.06e-11] [0.00898 +/- 6.70e-6] [0.0094422687 +/- 5.46e-11]
+case 7 tauHead tauIso pHead [7.1999241 +/- 6.29e-8] [6.82 +/- 3.38e-3] [0.999253358 +/- 4.52e-10]
+case 8 tauHead tauIso pHead [1.07907500e-7 +/- 5.82e-16] [1.022e-7 +/- 3.72e-11] [1.07907495e-7 +/- 6.72e-16]
+split tau and probability [5.87 +/- 4.63e-3] [0.99717 +/- 5.98e-6]
+mu tauIso [0.277 +/- 2.31e-4]
+tau tauIso [0.0737 +/- 6.94e-5]
+all-three head-on depth [1.14475397 +/- 4.98e-9]
+rho N T nEq over excess Smax [1028.29323 +/- 6.47e-6] [190.743468 +/- 3.87e-7] [4.88251907 +/- 7.06e-9] [70.880559 +/- 4.77e-7] [2.6910548 +/- 1.61e-8] [0.62839850 +/- 2.32e-9] [280.80948 +/- 2.41e-6]
+QED Debye plasma cutoff and blocked temperature [0.853744600 +/- 5.27e-10] [0.492909675 +/- 6.75e-10] [53.4003258 +/- 2.71e-8]
+opacity regulator m=eT/2 [0.1344 +/- 8.58e-5]
+width/mI and 1000 vacuum release [4.14900848e-13 +/- 2.27e-22] [4.14900848e-10 +/- 3.13e-19]
+seed fraction and source-only head depth [0.068177712 +/- 5.43e-10] [0.45105219 +/- 2.65e-9]
+required fraction at 9.805036174059613e-16 [4.8272219e-6 +/- 2.44e-14]
+required fraction at 0.005692366290522654 [28024695.3 +/- 0.0750]

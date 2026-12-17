@@ -1,0 +1,26 @@
+transfer_error unsat
+separation unsat
+coarse_alias sat
+[x = 25021/25000, a = -269/100000, y = 100353/100000]
+offset_shift sat
+[t = 28/25,
+ x = 25021/25000,
+ a = 2979/25000,
+ y = 100353/100000,
+ b = 11647/100000]
+equal_dwell_null unsat
+common_bend_transfer sat
+[v = 68013/100000,
+ x = 25021/25000,
+ a = 269/65471,
+ y = 100353/100000,
+ u = 1271/50000]
+independent_ring unsat
+bounded_speed unsat
+angular_gap unsat
+scale_twin sat
+[y = 2,
+ x = 1,
+ a = 1/2,
+ b = 1,
+ /0 = [(1, 2) -> 1/2, else -> 0]]

@@ -1,0 +1,18 @@
+trace_reduction unsat
+jump unsat
+gradient_sum unsat
+homogeneous_not_complete sat
+[y = 0, x = 2]
+equal_mean_and_abs sat
+[y = -1, x = 1]
+local_rms unsat
+bootstrap unsat
+mode_normalization unsat
+negative_site_edge sat
+[a = 0, b = 1]
+128 0 q0 A alpha velocity per impulse [-0.0545388336081 +/- 1.38e-14] [0.977980658640 +/- 1.96e-13] [0.408248290464 +/- 1.38e-13] [6.04804449312e-15 +/- 6.08e-28]
+128 330814 q0 A alpha velocity per impulse [-1.23404468133e-6 +/- 3.13e-19] [0.999999748096 +/- 1.43e-13] [9.03325425718e-6 +/- 3.70e-19] [1.43068396989e-19 +/- 1.37e-31]
+128 feedback L*T², velocity error/epsilon, site |delta q|, derivative energy over G^4 [3.81505036e-11 +/- 4.28e-20] [1.92676810e-5 +/- 4.45e-14] [1.56116789e-16 +/- 4.63e-25] [9.36700731e-16 +/- 2.60e-25]
+192 0 q0 A alpha velocity per impulse [-0.0545388336081 +/- 1.38e-14] [0.977980658640 +/- 1.96e-13] [0.408248290464 +/- 1.38e-13] [6.04804449312e-15 +/- 6.08e-28]
+192 330814 q0 A alpha velocity per impulse [-1.23404468133e-6 +/- 3.13e-19] [0.999999748096 +/- 1.43e-13] [9.03325425718e-6 +/- 3.70e-19] [1.43068396989e-19 +/- 1.37e-31]
+192 feedback L*T², velocity error/epsilon, site |delta q|, derivative energy over G^4 [3.81505036e-11 +/- 4.28e-20] [1.92676810e-5 +/- 4.45e-14] [1.56116789e-16 +/- 4.63e-25] [9.36700731e-16 +/- 2.60e-25]

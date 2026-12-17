@@ -1,0 +1,15 @@
+same_energy unsat
+same_local_claim unsat
+matched_local_fit unsat
+minimax15 unsat
+matched_total sat
+[y = 1, v = -1, x = 1, u = 1, /0 = [(1, 1) -> 1, else -> 0]]
+lag unsat
+matched_sign_rival sat
+[y = -1, x = 1]
+128 thin shell correction upper cap [917.087360000 +/- 3e-13]
+128 rounded minimax relative error [0.164153 +/- 5.46e-7]
+192 thin shell correction upper cap [917.087360000 +/- 3e-13]
+192 rounded minimax relative error [0.164153 +/- 5.46e-7]
+0.0003 improvements 4 4
+0.001 improvements 2 4

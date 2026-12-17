@@ -1,0 +1,38 @@
+# What each sector inherits
+
+Each experiment tests the same stress, its channels, or the instruments needed to read it. A metric twin means a fundamental metric with identical accessible record statistics is allowed.
+
+| Sector | Change | Duration | Length | Metric twin |
+|---|---|---|---|---|
+| Gravity | Nonzero scalaron response measured in the line reduction | Proper time and mass input | Metric Green function | Yes |
+| Vacuum and cosmology | Sustained mean w>−1/3 in reduced runs, one-point forecast fails | Background window | Metric cell weights | Yes |
+| Dark matter | Four early responses, no late yield | Oscillator phase from masses and proper time | Supplied wave numbers | Yes |
+| Clocks | Repeated level sets require branch labels, two-speed delay test | Arrival counts and calibrated timestamps | Guide and speed inputs | Yes |
+| Distance | Convex curves can match flight and magnetic data | Calibrated flight records | Speed law and magnetic profile | Yes |
+| QFT | Incident spectral response and failure of local closure | Evolution parameter supplied | Background momentum cutoff | Yes |
+| Gauge and charge | Pair conversion depends on spectrum at fixed stress | Rate and field-time inputs | Screening/guide geometry supplied | Yes |
+| Particles and masses | Wall tension and plasma thresholds | Input masses and rates | Inverse masses | Yes |
+| Quantum measurement | Monitored phase distinguishes one pair, second rival passes | Synthetic records and dephasing model | Field calibration | Yes |
+| Statistical mechanics | Pressure distinguished from kinetic entropy and relaxation | Supplied column and duration | Periodic volume | Yes |
+| Strong and nuclear | Possible wall domination near BBN, no new QCD dynamics | Conditional cooling history | Plasma and Hubble scales | Yes |
+
+## Time and distance independently
+
+An oriented level crossing can label order on a monotone branch. It cannot establish its duration. The scalar repeatedly revisits levels, turning points can have S=0, and a spacelike gradient defeats a timelike normal. Normalizing S requires a metric. A common dilation of time and space respects a fixed propagation speed and changes dimensional curvature. An ordered list alone cannot supply a Hessian, a proper area or the normalization of the triangular pressure window.
+
+The [guide experiment](records/README.md) compares two speeds and two directions over 1 and 129 laps. With .02% transfer of the calibrated slowness difference and ≤.3142 ps timing errors, the inferred perimeter is accurate to about 2.25 nm. Allowing ≤2.23% curvature-dependent slowness distortion hides a 16.91 nm difference even with straight and ring calibration. The fourth angular magnetic harmonic splits this pair by 8.105 mrad. A second pair hides 8.46 nm under ≤2.77% distortion and passes every degree-four magnetic profile. The [previous >4.33% ambiguity](../LAW-0255/records/README.md) had no such bend bound. An independent calibration at 1.5 μm⁻¹ is a further falsifier of the specific material response.
+
+## Gravitational and particle accounting
+
+[Finite response](impulse.log) uses q for the scalaron coordinate here, B=0,165407,330814, m=5 meV and the [parent potential](../LAW-0253/dynamics.md). Starting at the plateau equilibrium q₀ with zero initial velocity, freeze A, α and restoring frequency ν there. In x=mt_E, δq″+ν²δq=α A⁴ d (4−Θ), d=G⁴/(Mm)². The complex terminal velocity plus iνδq is the Fourier integral of that source against exp(iν(x_end−x)). dx=m dz/(A mI). Include the initial pulse from the .1 preparation and every sampled trace through 1100. No reset, pressure switch or chosen decay rate. This harmonic law is exact for the frozen driven oscillator. The physical calculation is a short-window approximation and the quadrature numerical. It omits bath trace, full metric feedback and evolution of the effective frequency.
+
+The three held 384² responses dq/dx span 5.53×10⁻¹²–1.00×10⁻¹¹ fixed, 2.62–4.75×10⁻¹⁶ at half coupling and 1.31–2.38×10⁻¹⁶ at full coupling. The separate low G=11 GeV run gives 3.99×10⁻¹⁸. All phase advances <1.12×10⁻⁷. The [inhomogeneous calculation](source/README.md) keeps the spatial kernel. A local integral reproduces the zero mode yet misses the fluctuating velocity by 86% and 186% rms. Short-wave energy is not cold energy. No late transfer function is identified. The [prior inverse targets](../LAW-0255/life/README.md) are unused. The [Planck](https://arxiv.org/abs/1807.06209) cold-to-baryon target ≈5.36 remains unpredicted. A uniform time translation cancels on a common-temperature slice. These subhorizon runs provide no CMB isocurvature spectrum, baryogenesis mechanism, cluster fit or late abundance. Initial zero net baryon number remains zero in this model versus about 6×10⁻¹⁰ per photon.
+
+[Photon challenge](kinetic/README.md) assumes the partner interacts as a photon. Prior transverse gauge modes obey Gauss by symmetry. The new scalar planes have no gauge degrees of freedom. At fixed energy, pressure and number columns a two-bin target changes isotropic probe conversion from about 49.5% to 99.7%. The number and transport checks reject a simple immediate equilibrium prescription. Backreaction of these hypothetical collisions is not solved. No kinetic entropy history or heating and cooling pair through .155 GeV can be assigned. The seeded coherent radiation already exceeds the equivalent QCD energy and falls far short of the electroweak one. Calling it heat would artificially eliminate an event. [Correlated plasma stresses](../LAW-0255/life/README.md) previously changed nominal matches to .073 and .192 targets. They remain conditional. No new BBN network was run. A stable wall network would independently threaten radiation domination. [Wall audit](walls/README.md) tests a seventh-order deformation through force and radiative bounds.
+
+## Experiments with a quantitative gap
+
+- Test Yukawa strength 1/3 at 39.465 μm. [Lee et al.](https://arxiv.org/abs/2002.11761) give 38.6 μm at unit strength, 95%. The [interpolated gap](../LAW-0248/diagnostics.log) is about 2.77×. For a .4 GeV/cm³ halo the earlier universal modulation 8.31×10⁻²⁹ at 1.209 THz cancels in a colocated ideal ratio. No demonstrated differential sensitivity.
+- The [P-ACT-LB analysis](https://arxiv.org/html/2503.14454v1) gives running .0062±.0052. The inherited high and low values differ by .001174. A two-standard-deviation test needs σ≤.000587, about 8.9× smaller, conditional on reheating. Its N_eff uncertainty .13 or .11 with primordial elements leaves a 5.18× or 4.39× unit-signal gap to the earlier .02508 light-relic example.
+- To test a hidden channel, under the **additional** assumption of a free relativistic daughter after electron annihilation, ΔN_eff=(8/7)(11/4)^(4/3)ρ_hidden/ρ_γ. A 1% fraction gives .044, requiring about 5× smaller than .11 for a two-standard-deviation test. The [actual 6000-field rival](../LAW-0255/rival/README.md) has no visible heating and stores massive energy. Its literal all-hidden limit cannot populate the visible plasma. For a partial survivor with dust redshift, test expansion at BBN against radiation instead. A fraction .01 at 1 GeV relative to radiation would grow to order ten at 1 MeV if degrees of freedom stayed fixed. Branching, survival and entropy dilution are free.
+- Test the fourth magnetic harmonic with ≤1 mrad component errors and ≤.5 mrad monitor mismatch. The .779 visibility goal is .159 above [Ji et al.](https://pubmed.ncbi.nlm.nih.gov/12660779/) in a different apparatus. Loss, calibration, bend response and active backgrounds remain physical costs. No observed data likelihood was used.
