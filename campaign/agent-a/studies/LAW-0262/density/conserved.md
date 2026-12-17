@@ -1,0 +1,3 @@
+# Conservation challenge
+
+A literal separately conserved time-varying vacuum fluid fails the continuity equation. As a controlled rival to fitting an effective pressure, couple its stochastic part to pressureless matter, conditioning on the same present total and vacuum densities. Compare the resulting rms of the total density perturbation at z=.51, 1 and 2.33 with the non-interacting effective-pressure result along a comoving worldline. Forecast suppression at .51 and amplification at 2.33. Require deterministic integral refinement within .001. Conditional boundary correlations are supplied and no sky calculation follows from this worldline test.

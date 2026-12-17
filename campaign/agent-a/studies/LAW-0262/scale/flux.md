@@ -1,0 +1,3 @@
+# Exploratory fixed-flux escape
+
+After the mobile scale test, introduce a nondynamical four-form so its electric displacement is fixed on one branch. Try sharing the same topological channel with the QCD angle. Test rank of the canonical mass matrix and the long-range scalar coupling. Control with two opposite radial slopes and aligned angles, equal susceptibilities, opposite fluxes. Predict a common four-form alone leaves one combination massless at a joint zero whereas two independent forms can restore both masses at the cost of an additional branch label. Test the flux magnitude in a hypothetical QCD-normalized ladder. This is a local quadratic exercise without an assumption of large-angle validity. Corrections outside this potential are an open loophole.

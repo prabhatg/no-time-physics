@@ -1,0 +1,21 @@
+one unsat
+two sat
+model [('a', '2'), ('b', '3'), ('c', '1'), ('d', '3/2'), ('g', '1/54')]
+conformal sat
+model [('a', '1'), ('b', '2'), ('c', '1'), ('d', '1/16')]
+homogeneous unsat
+unknownEfficiency sat
+model [('c', '2'), ('g', '1'), ('h', '1/2')]
+calibrated unsat
+independentReadout sat
+model [('c', '1'), ('d', '1'), ('k', '0'), ('r', '1')]
+conserved unsat
+matchedSources sat
+model [('d', '1'), ('k', '1'), ('p', '-1'), ('r', '1')]
+dust unsat
+independentArcs sat
+model [('k', '0'), ('v', '1'), ('w', '3')]
+uniformArcs sat
+model [('k', '1'), ('v', '1'), ('w', '3')]
+opposite unsat
+sharedNull unsat
