@@ -1,0 +1,48 @@
+gamma_0, strength, total force, Fisher gamma, unscreened log10 BF(E/linear) Cassini
+0.5032524 152.73244 153.73244 1.8903592e+09 1.0129941e+08
+lunar alpha Fisher at 380000 km, sigma 1.8e-11 as scale 3.0864198e+21
+LLR precession sensitivity at 380000 km, alpha fisher from older summary
+0.18605717 5.4089486e+20
+held m, lambda metres, solar rv AU, Earth rv m, lunar x and fractional precession
+1.36e-32 1.4509337e+25 5705067.4 1.2314201e+16 7.0341606e-34 3.5170803e-34
+3.17e-28 6.2248259e+20 6991.6639 1.5091278e+13 3.8216683e-25 1.9108342e-25
+4.23e-15 46649404 1.2427768e-05 26824.931 1.9575101 None
+0.005 3.9465396e-05 1.1116636e-13 0.00023994895 0 0
+0.015 1.3155132e-05 5.3443211e-14 0.00011535542 0 0
+n m_2sigma lambda_microns Fisher_alpha at edge and .01 eV 2 0.015618868 12.633884 0.00017147366 0.019969542
+short upper, 2sigma volume, Zs/Ze 0.04 0.40841042 0.36633839
+short upper, 2sigma volume, Zs/Ze 0.4 0.70420521 0.6831692
+n m_2sigma lambda_microns Fisher_alpha at edge and .01 eV 3 0.013248486 14.894304 0.00017147366 0.0051747961
+short upper, 2sigma volume, Zs/Ze 0.04 0.47989375 0.43962964
+short upper, 2sigma volume, Zs/Ze 0.4 0.73994687 0.71981482
+n m_2sigma lambda_microns Fisher_alpha at edge and .01 eV 4 0.011618525 16.983823 0.00017147366 0.001341019
+short upper, 2sigma volume, Zs/Ze 0.04 0.53690898 0.49941284
+short upper, 2sigma volume, Zs/Ze 0.4 0.76845449 0.74970642
+screen m, solar dgamma, lunar residual, Fgg Fgr Frr conditional_R_after_gamma 1.36e-32 -3.6453951e-11 -1.3788141e-12 1.0180333e-11 7.5855841e-12 0.066836539 0.066836539
+screen m, solar dgamma, lunar residual, Fgg Fgr Frr conditional_R_after_gamma 3.17e-28 -8.4969871e-07 -3.2138532e-08 0.0055309878 0.0041212573 36312367 36312367
+screen m, solar dgamma, lunar residual, Fgg Fgr Frr conditional_R_after_gamma 1e-24 -0.0026804376 -0.00010136455 55040.729 41012.025 3.6108819e+14 3.6108819e+14
+h eta lunar_sigma upper m2sigma, 2sigma volume, Zlong/Ze, Ze/Zgraph equal windows
+1.5 1 8e-12 1e-27 1.5781678e-31 0.45687903 0.41747043 2.3334498
+1.5 1 8e-12 1e-24 1.5781678e-31 0.31981532 0.2922293 1.9761984
+2 1 8e-12 1e-27 4.4968059e-29 0.80755773 0.77800089 1.6425344
+2 1 8e-12 1e-24 4.4968059e-29 0.56529041 0.54460062 1.5817586
+1.5 0.1 8e-12 1e-27 4.9906049e-33 0.24259331 0.20320962 3.1111977
+1.5 0.1 8e-12 1e-24 4.9906049e-33 0.16981532 0.14224673 2.32002
+1.5 10 8e-12 1e-27 4.9906049e-30 0.67116474 0.63175612 1.8667413
+1.5 10 8e-12 1e-24 4.9906049e-30 0.46981532 0.44222928 1.7211051
+1.5 1 1.6e-11 1e-27 3.1563357e-31 0.49988331 0.46047404 2.2219662
+1.5 1 1.6e-11 1e-24 3.1563357e-31 0.34991832 0.32233183 1.9191157
+reference if long window given zero likelihood without renormalizing, Ze/Zgraph 4.5492838
+reference if conditioned on short window alone, Ze/Zshort 2.2746419
+T proxy GeV for h=.06 and .5 with constant g*=106.75, Lambda3 in GeV, H/temperature
+0.005 462.06581 1333.8691 0.017824544 6.4925817e-16
+0.015 800.32145 2310.329 0.037076545 1.1245481e-15
+0.04 1306.9195 3772.7515 0.071298175 1.8363794e-15
+Fisher determinant unsat
+Cassini alone null shift sat
+screening normalization trades mass sat
+positive double pole between extremes unsat
+stable epicycle has small new positive precession unsat
+Relic illustration m=.015 eV, Tstar GeV, present cyclic f for massless mode omega=100H, Hz
+800.32145 0.0021221198
+2310.329 0.0061260323

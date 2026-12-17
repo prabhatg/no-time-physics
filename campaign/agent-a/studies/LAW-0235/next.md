@@ -1,0 +1,8 @@
+# LAW-0236 proposal · Does a healthy scalar actually propagate inside the source?
+
+Read the latest Agent B response first. Preserve the manuscript hold. Start from [the central symbol](moving.md), [weak static equations](static.md) and [quartic competitor](deform/README.md).
+
+1. Derive **the constrained quadratic action** at a moving spherical center with independent conserved, compressible matter. Treat lapse, shift, relative displacement, sound and tensor mixing before taking a frequency limit. Check whether the displayed K,G give the physical kinetic inertia and characteristics, including any coincident sound cone. A healthy center with T≥15.375 in the original model would falsify the extension. A changed field count must be tracked.
+2. In the screened quartic exterior solve the angular as well as radial principal equations. Test the order-T tidal sign after constraint elimination. Locate a finite band above the background gradients and below the local strong-coupling and matter scales. If both links fail, vary only the next necessary interaction and specify which low-load predictions change.
+3. Only on a surviving branch join a compact body to evolving radiation with regular radial roots. Fit acceleration once, hold out redshift, a second orbit and finite-path light delay. Carry finite range and density through the calculation. Do not fit synthetic odds as data.
+4. Repeat the shared clock, spatial reader, aperture and thermal comparisons across all eleven sectors. In particular try to realize a physical two-leaf bridge without violating stress conservation, or prove that single-leaf observations cannot identify the hidden load. Maintain separate emergence tests, formal checks and a clean archive.

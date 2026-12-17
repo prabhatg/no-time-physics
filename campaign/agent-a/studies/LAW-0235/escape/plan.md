@@ -1,0 +1,7 @@
+# Can radial motion evade a center obstruction?
+
+Take the LAW-0230 trace-only link tree with fixed kinetic shares and one matter coupling per leaf. Assume C² spherical regularity at a common symmetry center, timelike center for every metric and the positive square root continuous from identity. Use local Fermi coordinates on one leaf. Retain an O(radius) relative shift, source motion, time derivatives of all central eigenvalues, and O(radius²) spatial terms. Seek the strongest counterexample to a static center restriction, including non-diagonal relative motion.
+
+1. Check the static identity R_g=b²R_f−2b(a−b)D_f from LAW-0232 using simultaneous time-dependent and off-diagonal jets. A nonzero remainder when the two Bianchi residuals vanish would refute its extension. Preserve failures. Test zero-shift and nonzero-shift controls. Require an exact SymPy identity and Z3 sign tests. Use signature −+++, curvature in m² units.
+2. Examine the hub algebra under large positive visible matter trace density. Test whether positive eigenvalues alone forbid a regular center and whether an unrestricted radial flux can save a globally static ansatz. Resolve changes of premise explicitly. If a center rival survives, isolate its cost and test one obstructing inequality or determinant. No inference of a star, exterior solution, stability or observational viability solely from algebraic jets.
+3. Report separate operational time and distance inputs, alongside unresolved physical effects and adversarial results. No observations.

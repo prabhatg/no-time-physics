@@ -1,0 +1,38 @@
+p, gamma [0.00865431239930000000000000000000000000000000 +/- 4.81e-46] [0.503252403979759892175272322577534215925125 +/- 2.51e-43]
+r x v² ωφ 1000000 1000001 1.000002e-06 1e-09
+r x v² ωφ 2000000 2000001 5.000005e-07 3.53553390593e-10
+r x v² ωφ 4000000 4000001 2.50000125e-07 1.25e-10
+Bounds on one-way radial phase residual
+[1.3862971111247656 +/- 3.87e-17]
+[1.38629573612110937 +/- 2.69e-18]
+[1.0419771070653266 +/- 3.08e-17]
+[1.04197613627608915 +/- 3.70e-18]
+Identifiability at constant phase. All numbers below are nominal.
+a, gap, max phase rms (one-way), K per ring with exact phase 1000000 0.344320004059 0.0804194457987 8.5902512084e+13
+if both phase and length use half of variance: maximum one-way rms, K 0.0568651354635 1.71805024168e+14
+fractional bound if both radius errors arbitrary signs share threshold 2.68064640619e-08
+a, gap, max phase rms (one-way), K per ring with exact phase 2000000 0.344319599845 0.0804193513903 3.43610648933e+14
+if both phase and length use half of variance: maximum one-way rms, K 0.0568650687067 6.87221297866e+14
+fractional bound if both radius errors arbitrary signs share threshold 1.3403220764e-08
+Hidden spatial-gain rival. Infer coordinates from light time assuming GR.
+r, inferred shift, mark gain-1, fractional phase frequency excess 2000000 -0.344319659739 -5.16479142452e-07 2.58239800378e-07
+r, inferred shift, mark gain-1, fractional phase frequency excess 4000000 -0.688639259585 -5.16479226652e-07 2.58239777917e-07
+Conformal impostor, lambda=-1/2
+r v² ratio local gamma 1000000 1 0.50325240398
+r v² ratio local gamma 2000000 0.875000179688 0.718002433851
+r v² ratio local gamma 4000000 1.09374992749 0.374402260859
+Z3
+local radial optical derivative invariant unsat
+timelike measurement fixes dilation slope unsat
+common record scale unsat
+unresolved proper time and distance sat
+mass normalization unsat
+same local light and slow response fixes gamma unsat
+redshift from static phase alone absent unsat
+Follow-up at source compactness 2.12e-6
+r0 units, redshift 1-Z, apparent shift versus scalar phase 1 5.30000702251e-07 0
+orbits and optical sensitivity 1.09133679494e-09 3.85845824132e-10 0.344320052565
+r0 units, redshift 1-Z, apparent shift versus scalar phase 2 2.65000175563e-07 0
+orbits and optical sensitivity 3.85845824132e-10 1.36417099368e-10 0.344319624098
+Test stress example. M/Planck length factor multiplies the energy fraction.
+upper stress coefficient, minimum M/Planck length for 1e-6 ratio 1.88495759021e+31 4.3416098284e+18
