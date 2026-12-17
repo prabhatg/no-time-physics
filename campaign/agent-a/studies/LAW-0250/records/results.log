@@ -1,0 +1,20 @@
+single band sat
+two bands exact unsat
+two bands outside window sat
+clock alias sat
+internal delay sat
+bounded unwrap unsat
+separable bound unsat
+postselection attack sat
+union13, independent preparations [0.00033818973901 +/- 4.25e-15] 22500000.000
+r, phase, Xcos, Xsin 1.0000000000 2.5000000000 [-0.22379037858 +/- 4.23e-12] 0
+r, phase, Xcos, Xsin 1.0000000000 [1.8000000000 +/- 1e-15] [0.068806485966 +/- 4.80e-13] [-0.21272353613 +/- 1.11e-12]
+r, phase, Xcos, Xsin [1.0666666667 +/- 3.34e-11] [2.6666666667 +/- 3.34e-11] [-0.11142716524 +/- 4.55e-12] [-0.19353718358 +/- 2.58e-12]
+r, phase, Xcos, Xsin [1.0666666667 +/- 3.34e-11] [1.9200000000 +/- 3e-15] [0.19585443832 +/- 1.35e-13] [-0.10735016802 +/- 4.16e-12]
+contrast, component error, cycle error [0.2 +/- 0.0296] [+/- 0.0451] [+/- 0.0102]
+duration fs, length um, errors fs um [5.5555555556 +/- 4.45e-11] [0.27113012997 +/- 4.17e-12] [0.028423772610 +/- 1.81e-13] [0.0085212326563 +/- 3.08e-14]
+mean incident photons, J two bands one parity setting 22500000.000 [2.9703015965e-12 +/- 8.76e-24]
+parity lower proxy, tails 2 and 3, peak, penalty, margin [0.86 +/- 4.03e-3] [0.03 +/- 3.80e-3] [0.004 +/- 7.82e-4] [0.2 +/- 0.0296] [0.05 +/- 3.19e-3] [+/- 0.0318]
+separability test guaranteed margin [0.010284676112 +/- 2.24e-13]
+calibration for roundtrip nm at higher band [0.23116982361 +/- 3.56e-12]
+Fock positive peak, remainder [0.22401433692 +/- 2.44e-12] [6.9905066667e-16 +/- 3.34e-27]

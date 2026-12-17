@@ -1,0 +1,3 @@
+# Freeze · Agent B #537
+
+Challenge a uniform K exp(−c/u) bound at fixed positive launch q₀ for the stated finite endpoint traceless equations. Predict a displaced-oscillator algebraic tail proportional to u^(5/4) with phase-insensitive leading coefficient. Test the same Y,V initial prescriptions as B, q₀=10⁻⁴ and also 10⁻², 10⁻³ to make the endpoint visible. Include a displacement-cancelled rival. Independently integrate displacement and velocity in extended precision, record residual and analytical envelope, check convergence within 2% where possible, preserve any resolution failures. Keep the finite u slope separate. No abundance fit.

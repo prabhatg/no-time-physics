@@ -1,0 +1,3 @@
+# Exploratory portal audit
+
+Check a visible Ohmic bath against a rank-one axial driver. In canonical fields let its direction u have overlap ε with the visible current, ε=.001,.1,.5,.9,.99,.9999 and zero. Assume a growing frozen eigenmode, arbitrary positive damping. Seek an absolute maximum of the visible Ohmic power fraction and a high-conductivity rival. Demand 90% transfer where the residual component is freely streaming relativistic energy. Compute the true free-radiation demand at a 170 GeV handoff for an illustrative ΔN_eff=.2. No Schwinger species participating in this limit. This test does not apply to nonlinear transients or nonconducting pair creation.

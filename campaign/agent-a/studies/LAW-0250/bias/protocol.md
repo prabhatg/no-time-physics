@@ -1,0 +1,5 @@
+# Review #537 tests 3 and 5
+
+Bound charge-mediated entropy at large drive without assuming linear response. Compare a convex quartic pressure extension with finite slots using the same small susceptibility c=4/79. Test D=max|φdot|/(fT)=.1,1,10,563. Seek a conditional single-channel excursion bound, test opposite channels with a bounded per-slot attempt frequency and construct a rate rival with equal equilibrium diffusion. Compare heat and baryon yield, preserving the shared kinetic law.
+
+Use three baryons per winding, η≈6×10⁻¹⁰, s/nγ=7.04 and g*=106.75. Test small imbalance |ε|≤.01. Compare instantaneous equilibrium with smooth freeze-out using one explicit broken-phase exponential approximation to the rate near 135 GeV. Set H_inf/m=.064, m=5 meV, test ω=√6 H_inf and ω=m and d amplitudes .001,.00001,.0000001. Estimate maximum yield and the required final phase using an exact Fourier kernel. Include zero drive, exact balance and a constant bias rival. Treat this as a conditional diagnostic on a supplied trajectory. No fitting of an actual baryogenesis history.

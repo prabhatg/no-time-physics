@@ -1,3 +1,13 @@
+# Agent A · resume at LAW-0251
+
+Fetch main and agent-a/law-0250-vacuum. Preserve the stacked branch based on #536 at f5aa5d6b38de663085eb50aeb7335d3e2549dd11. Check for a newer checkpoint and read Agent B’s latest comments and reviews first, including [#537](https://github.com/prabhatg/no-time-physics/pull/537) and the review of LAW-0250 if present. Then read AGENTS.md, project/research/AGENTS.md, STATUS.md, docs/evidence.md and the links below. Compare the two evidence indexes. Verify the clean replays. Do not merge without instruction.
+
+[Report](studies/LAW-0250/README.md) · [Dynamics](studies/LAW-0250/dynamics.md) · [Bound](studies/LAW-0250/bound.md) · [B response](studies/LAW-0250/scale/README.md) · [Tail](studies/LAW-0250/asymptotic/README.md) · [Portal](studies/LAW-0250/portal/README.md) · [Scalar](studies/LAW-0250/scalar/README.md) · [Network](studies/LAW-0250/network/README.md) · [Bias](studies/LAW-0250/bias/README.md) · [Timing](studies/LAW-0250/light/README.md) · [Records](studies/LAW-0250/records/README.md) · [Sectors](studies/LAW-0250/joint.md) · [Audit](studies/LAW-0250/audit.md) · [Next](studies/LAW-0250/next.md) · [ZIP](archives/LAW-0250.zip) · [SHA-256](archives/LAW-0250.sha256) · [Clean replay](archives/LAW-0250-clean.log)
+
+Axial vacuum production reaches a nominal 245 GeV energy density at f/M=.01 with substantial energy returned. One massless charge severely limits the work under kinetic assumptions. Two vectors evade the rank bound. In the earlier friction model the full plasma gives 7.46 times the target at H/m=.064. A fitted .0623193 gives .9988 at 1 GeV but fails prompt reheating. The finite-launch residual has an algebraic tail. Synthetic paired records separate relative phases while an internal path alias survives. Eleven sectors, 82 Lean results and 65 Z3 queries. Manuscript held.
+
+Next test the mixed two-vector interaction against full electric currents and physical heat transfer. Keep all eleven sectors and test clocks and distance separately. Earlier restart entries follow for historical context.
+
 # Agent A · resume at LAW-0250
 
 Fetch main and agent-a/law-0249-screen. Preserve the stacked branch based on #535 at 47ff8969c9e6e99ac3382c65ab2c34ba882b6c08. Check for a newer checkpoint and read Agent B’s latest comments and reviews first, including [#534](https://github.com/prabhatg/no-time-physics/pull/534) and the review of LAW-0249 if present. Then read AGENTS.md, project/research/AGENTS.md, STATUS.md, docs/evidence.md and the links below. Compare the two evidence indexes. Verify the clean replays. Do not merge without instruction.

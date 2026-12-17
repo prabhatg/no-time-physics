@@ -1,0 +1,3 @@
+# B review 537 point 4, frozen after the main axial tests
+
+H/m=.064 at m=5 meV. A_s=2.10×10⁻⁹, n_s=.965±.004 as calibration. Seek a common-translated release from a spectator, assume a 15 to 30 e-fold growing interval pivot to switch, compare a late curvaton with a mass jump up to 10 TeV, standard adiabatic visible thermal history to 5 MeV, any preexisting fraction of cold matter. Include growth kinematics, bispectrum, compensated versus uncompensated isocurvature, timing trigger reciprocity and force sensitivity. Hold out Planck local fNL and isocurvature. Reject β>.038, compare to both correlated limits. The earlier LAW-0247 timing normalization is known. No retuning of axial runs. No new likelihood.
