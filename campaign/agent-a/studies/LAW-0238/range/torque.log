@@ -1,0 +1,47 @@
+runs 95 gap 46.2 3036.3 gap sigma 0.7 1.2
+radial recurrence vs quadrature ok
+step 4e-05 Newton fNm at min gap 1.732212 1.0545648 0.12758465
+step 2e-05 Newton fNm at min gap 1.732212 1.0545648 0.12758465
+max normalized error 2.3430226e-13
+offset 0 Newton gains 0.98676025 1.0178174 1.0203922 chi2 64.115242 124.92479 93.427912 282.46794
+single 14 linear best sigma 72.134743 43.334843
+single 16 linear best sigma 30.540581 18.220085
+m 6.3 tree gains 0.49607172 0.9743702 0.88802524 delta chi2 15607.214 rho at Newton 0.99999394
+F upper 59889.28 -108.68496 -105.26211 0.207562 0.20135019 0.195334 sv 244.72364 0.14369507 2.7138751e-07
+m 13.4 tree gains 0.97633752 1.0173172 1.0189234 delta chi2 6.6999256 rho at Newton 0.99999202
+F upper 956.9522 -0.97660186 -0.92192611 0.0010013274 0.00094552871 0.00089285398 sv 30.934674 0.0030568434 1.2086895e-08
+m 20.0 tree gains 0.98634456 1.0177982 1.0203379 delta chi2 -0.73736698 rho at Newton 0.99999147
+F upper 4.1320338 -0.0032857528 -0.0030497229 2.6203157e-06 2.4326263e-06 2.2584194e-06 sv 2.0327417 0.00012260963 8.4406108e-10
+offset -1 Newton gains 0.980479 1.0168183 1.0179752 chi2 64.06443 124.92667 93.426426 282.41752
+single 14 linear best sigma 67.030754 40.591047
+single 16 linear best sigma 28.624683 17.218742
+m 6.3 tree gains 0.48589584 0.97203645 0.88217906 delta chi2 16064.828 rho at Newton 0.99999394
+m 13.4 tree gains 0.96945787 1.0162838 1.0164098 delta chi2 8.7817533 rho at Newton 0.99999202
+m 20.0 tree gains 0.98002446 1.0167971 1.0179153 delta chi2 -0.7989442 rho at Newton 0.99999147
+offset 1 Newton gains 0.9930808 1.0188173 1.0228147 chi2 64.166676 124.9234 93.429392 282.51947
+single 14 linear best sigma 77.621315 46.264121
+single 16 linear best sigma 32.582002 19.279664
+m 6.3 tree gains 0.50635676 0.97666522 0.8938002 delta chi2 15157.812 rho at Newton 0.99999394
+m 13.4 tree gains 0.98322401 1.0183492 1.0214365 delta chi2 4.9147454 rho at Newton 0.99999202
+m 20.0 tree gains 0.99270063 1.0187999 1.0227654 delta chi2 -0.67989119 rho at Newton 0.99999147
+gap propagated shift cut n 0 0 95 chi2 278.92546
+L best local jacobian sigma 14 72.13713 46.164356
+L best local jacobian sigma 16 30.382994 19.430664
+m delta chi2 6.3 10758.627
+m delta chi2 13.4 5.8740216
+m delta chi2 20 -0.68127112
+gap propagated shift cut n 0 52 86 chi2 265.21527
+L best local jacobian sigma 14 75.643213 46.822347
+L best local jacobian sigma 16 31.634014 19.664129
+m delta chi2 6.3 10572.765
+m delta chi2 13.4 5.0979764
+m delta chi2 20 -0.70680875
+gap propagated shift cut n 5.8 0 95 chi2 279.19916
+L best local jacobian sigma 14 110.34276 67.503549
+L best local jacobian sigma 16 44.227101 26.985771
+m delta chi2 6.3 9115.2942
+m delta chi2 13.4 -0.50064751
+m delta chi2 20 -0.42118734
+m fixed-gain two vs one difference norm in torque errors 6.3 0.091089468
+m fixed-gain two vs one difference norm in torque errors 13.4 0.0032375526
+m fixed-gain two vs one difference norm in torque errors 20 0.00023285859

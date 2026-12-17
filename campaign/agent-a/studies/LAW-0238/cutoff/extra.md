@@ -1,0 +1,3 @@
+# Further angular probe before evaluation
+
+Extend the direct cubic probe to the complete static tangent-plane sector of the same leading weak action, imposing Einstein exchange and including inverse-map terms. Compute the quartic for a two-direction pattern after eliminating the stiff scalar. Check the static angular zero by repeating the Hessian reduction at its numerical location. Verify an independent nonlinear Legendre transformation against the exchange expansion and check collinear forcing. These tests share LAW-0237 background equations and have no mobile matter. A nonzero cubic along the null direction would obstruct uniform perturbation theory about this compact profile.
