@@ -1,0 +1,12 @@
+== A. Diatomic chain: A's counterexample to my position bound ==
+ my bound Om^2 sum m tau^2 = 0.4000; exact g^2/(k1+k2) = 4.9000
+ clamped 5.8000 - relaxed 0.9000 = 4.9000
+ free chain N=512: optical-band strength per cell 4.89077 (A 4.89077); total B=2963.840, sum b=2963.840
+== B. The 5.43 meV candidate ==
+ m=20.00000 meV: range 9.86635 um, line 4.83598 THz, kinetic width 2.418 MHz, slab pressure at 20 um 3.851e-13 Pa
+ m=5.43157 meV: range 36.32964 um, line 1.31335 THz, kinetic width 0.657 MHz, slab pressure at 20 um 5.434e-12 Pa
+ 5-sigma factor 5/(alpha sqrt(I)) with I=7.294: 5.554; with I=2.625e-6: 9258
+ dark-energy scale rho_L^(1/4)=2.241 meV; m/rho_L^(1/4)=2.424; dark-energy length 88.1 um
+== C. Joint test measures the scalar's own limiting speed ==
+ residual of c_f^2 lap(phi) - m^2 phi: 0
+ so range = c_f/m (hbar=1) and line frequency = m, giving h nu * range = hbar c_f
