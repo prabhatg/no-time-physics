@@ -1,0 +1,12 @@
+128 halving 5
+128 .1 transfer 13
+128 .01 transfer 11
+128 coarse loss shift bound 0.005125723914167997
+192 halving 5
+192 .1 transfer 13
+192 .01 transfer 11
+192 coarse loss shift bound 0.005125723914167997
+shell_common unsat
+slope_reversal sat
+[u = 1, t = 1/2, p = 1]
+traceless_loss unsat

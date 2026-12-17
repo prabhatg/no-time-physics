@@ -1,0 +1,3 @@
+# Infrared challenge
+
+After the six primary tests, observe that the first four harmonics carry >97% of the nonzero response in both main cases. Double the period holding dx, retained cutoff and amplitudes of all existing modes fixed at the 1024 seed-255 values (duplicate on 2048). Check replication. In a second run add a single lower scalar harmonic at .0025 sampled with seed 257. This preparation lies outside the original shell discretization. Predict sensitivity of the nonzero ratio at >10%. A physical infinite-volume prediction would require a consistent 3D infrared measure, phase-space average and causal evolution.

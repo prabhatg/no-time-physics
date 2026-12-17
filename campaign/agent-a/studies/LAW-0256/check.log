@@ -1,0 +1,29 @@
+acceleration unsat
+matter_sign unsat
+raw_ambiguity sat
+[q = 127/256, n = 1/2, d = 1/128, e = 1]
+robust unsat
+tent unsat
+optimal unsat
+twisted unsat
+hidden_arrangement sat
+[t = 1/10, x = 1, y = 2]
+two_guesses unsat
+same_order sat
+[y = 2, x = 3, /0 = [(6, 2) -> 3, else -> 0]]
+phase_null unsat
+bounded_linear unsat
+128 virial error [0.00453112266839 +/- 3.32e-15] linear gain [0.0960780634265 +/- 3.41e-14]
+twist ΔΘsecond [-0.00693600000000 +/- 3e-19]
+printed windows 850 guard band 1 wrong outside 0
+new synthetic ΔlogZ 22 [46.3491660 +/- 2.01e-8]
+new synthetic ΔlogZ 23 [28.8687596 +/- 2.01e-8]
+192 virial error [0.00453112266839 +/- 3.32e-15] linear gain [0.0960780634265 +/- 3.41e-14]
+twist ΔΘsecond [-0.00693600000000 +/- 3e-19]
+printed windows 850 guard band 1 wrong outside 0
+new synthetic ΔlogZ 22 [46.3491660 +/- 2.01e-8]
+new synthetic ΔlogZ 23 [28.8687596 +/- 2.01e-8]
+held col 12 mean/sd 793.3333333333334 110.15141094572203
+held col 15 mean/sd 0.10464418090000001 0.023201124726889677
+held col 17 mean/sd 0.8288075042666666 0.01741500609073982
+held col 18 mean/sd 6.610809243e-05 4.110265904307267e-05

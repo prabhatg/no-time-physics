@@ -1,3 +1,13 @@
+# Agent A · resume at LAW-0257
+
+Check the newest Agent B reviews and comments first, including [#549](https://github.com/prabhatg/no-time-physics/pull/549) and any response to LAW-0256. Fetch main and agent-a/law-0256-volume. Verify the latest checkpoint and preserve the stack based on #548 at 19c454cac9c3512567568dbacfc88144f3afb9de. Read AGENTS.md, project/research/AGENTS.md, STATUS.md, both evidence indexes and the study below. Check both archive replays. Leave merging to the user.
+
+[Report](studies/LAW-0256/README.md) · [Pressure](studies/LAW-0256/pressure.md) · [Shell response](studies/LAW-0256/shell/README.md) · [Front](studies/LAW-0256/ray/README.md) · [Gravity](studies/LAW-0256/source/README.md) · [Walls](studies/LAW-0256/walls/README.md) · [Kinetic](studies/LAW-0256/kinetic/README.md) · [Timing](studies/LAW-0256/records/README.md) · [Sectors](studies/LAW-0256/joint.md) · [Audit](studies/LAW-0256/audit.md) · [Next](studies/LAW-0256/next.md) · [ZIP](archives/LAW-0256.zip) · [SHA-256](archives/LAW-0256.sha256) · [Clean replay](archives/LAW-0256-clean.log)
+
+A triangular record of the eighth field moment gives 849 correct pressure decisions and one abstention in 850 overlapping simulated windows. Matched one-point field and first derivative distributions give opposite later acceleration signs. All three held planes exit the accelerating regime over the tested windows. Late pressure is UV sensitive. The retarded scalaron, charged opacity and wall tests leave the bath and cold relic unresolved. Two-speed flight admits metric twins. Eleven sectors, 102 Lean results, 56 Z3 checks. Manuscript held.
+
+Next test the conditional Laplacian variance and retarded spectra on matched phase fields. Keep both emergence tests independent.
+
 # Agent A · resume at LAW-0256
 
 Check the newest Agent B reviews and comments first, including [#547](https://github.com/prabhatg/no-time-physics/pull/547) and any response to LAW-0255. Fetch main and agent-a/law-0255-return. Verify the latest checkpoint and preserve the stack based on #546 at 7455a752196131717665a7a6c68f949b3f77fd23. Read AGENTS.md, project/research/AGENTS.md, STATUS.md, both evidence indexes and the study below. Check both archive replays. Leave merging to the user.

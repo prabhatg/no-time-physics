@@ -1,0 +1,20 @@
+import z3 as z
+x,y,a,b,c,d,u,v,t=z.Reals('x y a b c d u v t')
+def query(name,tests,expected=z.unsat):
+ s=z.SolverFor('QF_NRA');s.add(*tests)
+ r=s.check();print(name,r)
+ assert r==expected
+ if r==z.sat: print(s.model())
+def ranged(x,a,b):return z.And(x>=a,x<=b)
+e=ranged(a,-.02,.02)
+f=ranged(b,-.0002,.0002)
+query('transfer_error',[e,f,ranged(x,0,1.005),128*y==128*x*(1+b)+a,z.Or(y-x>.00035725,x-y>.00035725)])
+query('separation',[x+.001<=y,u-x<=.00035725,y-v<=.00035725,u>=v])
+query('coarse_alias',[e,y-x==.00269,a==x-y,x==1.00084],z.sat)
+query('offset_shift',[x==1.00084,y==1.00353,t==1.12,x+a==t,y+b==t,a>0,b>0],z.sat)
+query('equal_dwell_null',[x<y,x+a==y+a])
+query('common_bend_transfer',[x==1.00084,y==1.00353,u==.02542,v==.68013,x-a*u==y-a*v,a>0,a<.005],z.sat)
+query('independent_ring',[a>=.004,9*a<=16*.0002])
+query('bounded_speed',[ranged(x,0,2.1),ranged(a,0,.02),1-a*x*x*(x-1)*(x-1)<=.89])
+query('angular_gap',[x*x+y*y>=z.RealVal(".008")**2,ranged(a,-.001,.001),ranged(b,-.001,.001),(x+a)**2+(y+b)**2<=z.RealVal(".004")**2])
+query('scale_twin',[x==1,y>1,y*a==1,x*b==1,b>0,a>0],z.sat)
