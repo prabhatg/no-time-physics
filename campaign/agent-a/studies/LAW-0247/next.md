@@ -1,0 +1,8 @@
+# LAW-0248 · Can a dynamical trigger predict the release and entropy together?
+
+Read B's newest comments and reviews first, including #532. Keep the manuscript held, all eleven sectors, time and distance separate, and a fundamental metric rival. Preserve full and Python-only replays.
+
+1. Replace the prescribed proper-time hazard by coupled local field equations. Derive the vacuum roll, matter width and thermalization, including whether a symmetry protects the very light timing field. Test the timing-only and rate-modulated limits with perturbations, baryon and cold isocurvature, non-Gaussianity, entropy and the force range. Do not reset either scalar coordinate. Fit the inflationary sector without using the dark abundance, then hold out that abundance.
+2. Remove the 140 GeV tangent with a matched thermal history through QCD and light elements. Bound residual source, thermal ringing and particle production through the hot splice and both crossings. Improve the observational calculation from a projected density to a transfer function. Test rates held fixed in dimensional units as well as fixed Γ/m.
+3. Independently break the two-temperature contrast using higher orders, the full Higgs sector and an optimized curve satisfying W. Enclose the continuous scale, mass and pressure family dynamically. Check if a common microscopic principle determines the leftover pressure, not just its variation.
+4. Test whether the fast portal channel has a real interaction and CP source and whether the acoustic spectrum or collider data exclude it. Keep thin-force constraints independent. Design a physically specified record mechanism, deriving loss or proving an obstruction, before attributing metric units to the records.
