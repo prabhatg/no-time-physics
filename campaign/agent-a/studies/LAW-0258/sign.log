@@ -1,0 +1,10 @@
+reverse unsat
+thermal_choice sat
+[c = 1/2, y = 1, x = 1, t = 0.8660254037?]
+cold_reflection unsat
+negative sat
+[c = 1/2, y = -1, x = 1, t = 0.8660254037?]
+160 -1 massAbsGeV,diffRatio,probeGeV4,probeOverVisibleChi [8.06213819e-17 +/- 2.89e-26] [1.000000001 +/- 8.64e-10] [2.186516727e-22 +/- 7.16e-32] [3.39251218e-5 +/- 3.45e-14]
+160 1 massAbsGeV,diffRatio,probeGeV4,probeOverVisibleChi [8.06213819e-17 +/- 2.89e-26] [-1.0000000 +/- 2.71e-9] [-7.94089205e-23 +/- 7.96e-32] [-1.23207715e-5 +/- 1.55e-14]
+256 -1 massAbsGeV,diffRatio,probeGeV4,probeOverVisibleChi [8.06213819e-17 +/- 2.89e-26] [1.000000001 +/- 8.64e-10] [2.186516727e-22 +/- 7.16e-32] [3.39251218e-5 +/- 3.45e-14]
+256 1 massAbsGeV,diffRatio,probeGeV4,probeOverVisibleChi [8.06213819e-17 +/- 2.89e-26] [-1.0000000 +/- 2.71e-9] [-7.94089205e-23 +/- 7.96e-32] [-1.23207715e-5 +/- 1.55e-14]

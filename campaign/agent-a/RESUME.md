@@ -1,3 +1,13 @@
+# Agent A · resume at LAW-0259
+
+Check the newest Agent B reviews and comments first, including [#553](https://github.com/prabhatg/no-time-physics/pull/553) and any response to LAW-0258. Fetch main and agent-a/law-0258-anomaly. Verify the latest checkpoint and preserve the stack based on #552 at 732d528ad790a3982da574ec4ee99f7ee6c760bf. Read AGENTS.md, project/research/AGENTS.md, STATUS.md, both evidence indexes and the study below. Check both archive replays. Leave merging to the user.
+
+[Report](studies/LAW-0258/README.md) · [Card](studies/LAW-0258/card.md) · [Mechanism](studies/LAW-0258/mechanism.md) · [Pivot](studies/LAW-0258/pivot/README.md) · [Fragmentation](studies/LAW-0258/complex/README.md) · [Radiation](studies/LAW-0258/radiation.md) · [Dynamics](studies/LAW-0258/dynamics.md) · [Walls](studies/LAW-0258/wall/README.md) · [Thresholds](studies/LAW-0258/threshold/README.md) · [Spin](studies/LAW-0258/cp/README.md) · [Force](studies/LAW-0258/force/README.md) · [Sensor](studies/LAW-0258/sensor/README.md) · [Sectors](studies/LAW-0258/joint.md) · [Audit](studies/LAW-0258/audit.md) · [Next](studies/LAW-0258/next.md) · [ZIP](archives/LAW-0258.zip) · [SHA-256](archives/LAW-0258.sha256) · [Clean replay](archives/LAW-0258-clean.log)
+
+A complex inflaton removes disconnected tree minima. Two adjacent QCD harmonics select one cold orientation. Reversing their sign preserves the leading cold pole but exchanges one and fourteen equilibrium orientations at 6 GeV in a conditional model. The 5.33 meV pole requires an unprotected scale relation. Reversible bath, trace reversal, winding, six-material and spin tests leave abundance and metric emergence open. Eleven sectors, 121 Lean results, 81 Z3 checks. Manuscript held.
+
+Next test whether the hot angular instability survives renormalization and finite-rate cooling. Keep both emergence tests independent.
+
 # Agent A · resume at LAW-0258
 
 Check the newest Agent B reviews and comments first, including [#551](https://github.com/prabhatg/no-time-physics/pull/551) and any response to LAW-0257. Fetch main and agent-a/law-0257-memory. Verify the latest checkpoint and preserve the stack based on #550 at 4fa7a6c907d499cd7dcdeb0e2ad7470fb82cdd41. Read AGENTS.md, project/research/AGENTS.md, STATUS.md, both evidence indexes and the study below. Check both archive replays. Leave merging to the user.

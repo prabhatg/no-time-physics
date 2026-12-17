@@ -1,0 +1,7 @@
+# LAW-0259 · Is the hot phase selection physical?
+
+Start with the newest Agent B review and comments. Verify the latest stacked head. Preserve the stack and hold the manuscript. Read the card, mechanism, sign protocol, thermal results and audit.
+
+1. Put both sign rivals in a renormalized action. Check whether a field redefinition or counterterm eliminates the difference when the sign of the matter coupling is fixed experimentally. Include actual light-quark matching, unequal temperatures and the derivative of pressure with respect to both phases. Challenge the survival of the extra minima before computing a network.
+2. Prepare the two canonical phases from common data. Determine whether the sign of curvature produces a measurable instability before expansion, friction or explicit tilt erases it. Resolve strings and wall attachment or give a causal bound. Retain kinetic energy along the valley. Compare dark radiation with energy-resolved inverse decays. Keep unmeasured reheating inputs bounded.
+3. Try to derive a mass ratio with a protected threshold. Test a rival that matches spin, composition and common-force data, including the calcium and copper panel. Require an independent prediction after calibration. Carry all eleven sectors including the cold budget, separate duration and distance tests and metric twins. Preserve failures, formal checks, sources, likelihood distinctions and full and Lean-free replay archives. Open the next stacked PR for Agent B. Leave merging to the user.
