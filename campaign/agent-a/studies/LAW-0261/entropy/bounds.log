@@ -1,0 +1,66 @@
+reference [0.056653300104000000000000000000000000000000000000 +/- 1.73e-49] bracket [0.05637860461708464683389318801124038065744554436 +/- 3.33e-48] [0.05695330242159086635786495288314879700311108880 +/- 3.13e-48]
+high temperature axion factors [2.857923562722953019592641991488675337352412288 +/- 3.24e-46] [2.8783752088505577100738166118738998687862133265 +/- 7.30e-47]
+equal share factor [7.403204662458465475331778748903547741920540058 +/- 2.17e-46]
+(declare-fun b () Real)
+(declare-fun x () Real)
+(declare-fun y () Real)
+(assert (= (* 2.0 (^ x 3.0)) (- 1.0 b)))
+(assert (= (* 21.0 (^ y 3.0)) (* 4.0 b)))
+(assert (>= b (/ 483.0 1000.0)))
+(assert (<= b (/ 62.0 125.0)))
+(assert (<= x y))
+colderPhoton unsat
+(declare-fun y () Real)
+(declare-fun x () Real)
+(declare-fun d () Real)
+(declare-fun h () Real)
+(assert (> x y))
+(assert (> d 0.0))
+(assert (>= (* 3.0 h) (* 4.0 (- x y) d)))
+(assert (<= h 0.0))
+energyDropsDespiteHeat unsat
+(declare-fun h () Real)
+(declare-fun k () Real)
+(assert (>= h (/ 563.0 10000.0)))
+(assert (<= h (/ 571.0 10000.0)))
+(assert (>= k (/ 563.0 10000.0)))
+(assert (<= k (/ 571.0 10000.0)))
+(assert (>= (- h k) (/ 1.0 1000.0)))
+shareAmbiguity unsat
+(declare-fun y () Real)
+(declare-fun x () Real)
+(assert (= (* 16.0 (^ x 4.0)) (* 2.0 (^ y 4.0))))
+(assert (> x 0.0))
+(assert (> y 0.0))
+(assert (distinct (* 16.0 (^ x 3.0)) (* 2.0 (^ y 3.0))))
+(assert (= x 1.0))
+entropyRival sat
+[('x', '1'), ('y', '1.6817928305?')]
+(declare-fun y () Real)
+(declare-fun x () Real)
+(assert (= (* 16.0 (^ x 4.0)) (* 2.0 (^ y 4.0))))
+(assert (> x 0.0))
+(assert (> y 0.0))
+(assert (= (* 16.0 (^ x 3.0)) (* 2.0 (^ y 3.0))))
+identity unsat
+(declare-fun x () Real)
+(declare-fun y () Real)
+(declare-fun d () Real)
+(declare-fun t () Real)
+(assert (> x 0.0))
+(assert (> y 0.0))
+(assert (> (* d (- x y)) 0.0))
+(assert (= (* t x y) (* d (- x y))))
+(assert (<= t 0.0))
+positiveEntropy unsat
+(declare-fun x () Real)
+(declare-fun y () Real)
+(declare-fun d () Real)
+(declare-fun t () Real)
+(assert (= x 2.0))
+(assert (= y 1.0))
+(assert (= d 1.0))
+(assert (= (* t x y) (* d (- x y))))
+(assert (> t 0.0))
+heatRival sat
+[('d', '1'), ('t', '1/2'), ('x', '2'), ('y', '1')]

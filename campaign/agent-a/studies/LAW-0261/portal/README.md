@@ -1,0 +1,48 @@
+# Can the reheating event split baryon number?
+
+**The charge identity works. The portal tested here fails.** This independent attack on [B #559](https://github.com/prabhatg/no-time-physics/pull/559) uses the previous susceptibility ansatz and the scale of the new thermal histories. No field already present in the baseline action transfers baryon number between the sectors. The following extension adds two Dirac singlets. A late vacuum decay time is an inadequate test of its early thermal effects.
+
+[Protocol](plan.md) · [Cases](follow.md) · [Kinetics](portal.py) · [Runs](portal.log) · [Pions and halo](halo.py) · [Halo results](halo.log) · [Lean](Split.lean) · [Bounds](checks.py) · [Certificates](checks.log)
+
+## Charges, CP and the weak epoch
+
+Use GeV. Following the logic of [hylogenesis](https://arxiv.org/abs/1008.2399) and [twin baryogenesis](https://arxiv.org/abs/1604.08211), let X₁ and X₂ each carry B=1 with interactions
+
+    Σ_i (κᵢ/Λ²) ε_abc (X̄ᵢ P_R s_a)(u_bᵀ C P_R d_c) + mirror terms κ′ᵢ + h.c.
+
+Three distinct flavors avoid an identical-quark counting factor. Each right-handed triplet current J has B=1 and zero hypercharge. A low-energy transfer operator has the charges of J̄′J, with at least six quarks if only these singlet chiralities are used. With both currents right-handed the scalar J̄′J vanishes. The propagator gives a derivative operator J̄′ i∂̸ J of dimension ten at leading order. An opposite-chirality mirror assignment can allow dimension nine. Z3 counts the minimum net quark content, excluding Lorentz contractions and flavor constraints from that count. Its unique content counts s as a down type.
+
+A single complex coefficient can be rephased in the isolated portal. With two parents use the invariant arg(κ₁ κ′₁* κ₂* κ′₂)=φ up to sign convention. For equal branching, set tree amplitudes (1,exp(iφ))/√2 and final-state interactions U=I+(exp(iδ)−1)P where P projects onto (1,1)/√2. The antiparticle conjugates φ only. The visible branching difference is ε=−sin δ sin φ, balanced exactly by the other channel. [Lean](Split.log) verifies the amplitude algebra. This unitary two-channel model is a CP stress, with the whole three-body continuum represented by one state per channel. For equal coupling magnitudes and M₂=2M₁, take tan δ=M₁Γ₂(M₁)/(M₂²−M₁²) from an isolated rank-one resonance with Γ₂(M₁)=Γ₁. Even maximal weak phase then gives only |ε|≈2.93×10⁻¹⁹. No thermal absorptive calculation or bound on general near-degenerate models is implied.
+
+For one late release of X and anti-X with equal number per visible entropy Ypair, net visible yield ε Ypair requires |ε|Ypair=8.6×10⁻¹¹. If half their nonrelativistic energy goes to the copy at T=50 and it may receive .001 of visible radiation, Ypair≤.001×3T/(4M₁)=9.375×10⁻⁶, hence |ε|≥9.17×10⁻⁶. This uses equal visible entropy and energy degrees of freedom. Actual production, washout and departure from equilibrium matter. Multiplying an equilibrium reaction count by ε would violate detailed balance.
+
+The exact conserved charge through the anomalous electroweak epoch should be total B−L. For zero initial lepton asymmetries and portal transfer ±a, after separate processing the baryon numbers are c a and −c′ a. Matched conversion preserves their cancellation. Reheating above the visible [sphaleron freeze-out scale](https://pubmed.ncbi.nlm.nih.gov/25325629/) of about 132 GeV requires care. For three equilibrated generations and one Higgs, neutrality and the usual Yukawa and weak equilibrium conditions give 6q+14H−6l=0 and l=−3q, with B=12q and L=9l−3H, hence c=28/79. If only visible processing occurs, 5.4 c′/c becomes 15.236. If both baths process fully, or both processes are frozen, the density ratio is 5.4 given negligible symmetric remnants, binding and other dark components. A split made at different times requires integration, especially as the copy cools earlier. This distinguishes conservation by the portal from exact B conservation in the full theory.
+
+## Crossed production spoils a late decay
+
+Set M₁=m=4000 so a 9 TeV radial particle can create a pair. Its pair vertex and yield remain unspecified. Take Λ=5×10⁶ and each |κ|=.18449 giving total Γ=H(50) at g=106.75. For massless quarks the parent-spin averaged trace including colors is 3|κ|² s(m²−s)/Λ⁴ for diquark mass squared s. Integration against (m²−s) ds/(256π³m³) gives Γᵢ=|κᵢ|²m⁵/(1024π³Λ⁴) per channel. Crossing the spectator gives X anti-s → u d with cross section 3|κ|²s/(16πΛ⁴) summed over the interacting spectator colors and helicity, here s is the incoming invariant. This one crossing suffices for a stress. The other crossings, Pauli factors, the second parent and thermal propagators are omitted.
+
+Take Maxwell-Boltzmann statistics, assume a kinetic X temperature t equal to visible temperature T and let b be the struck bath temperature. The relative-velocity angular integral replaces s by m²+2Ek(1+β²/3) for incoming momentum k. Integrating k gives the loss rate per X in units of Γᵢ,
+
+    r(E,b)=m/E+192(b/m)³[1+b(8E−2m²/E)/m²].
+
+The second term is the crossed process. Define r(t,b) and w(t,b) as the averages of r and E r. With K=K₁(m/t)/K₂(m/t), ⟨1/E⟩=K/m, ⟨E⟩=mK+3t and ⟨E²⟩=m²+3mtK+12t². Inverse reactions follow by detailed balance at b. Y counts both signs per visible entropy, Yeq(b) uses that same denominator. For expansion N and mirror temperature b use
+
+    dY/dN = Σ_i Γᵢ/H [r(bᵢ,bᵢ)Yeq(bᵢ)−r(T,bᵢ)Y]
+    dW/dN = 4Γ′/(3TH) [w(T,b)Y−w(b,b)Yeq(b)].
+
+W counts added mirror energy relative to visible radiation. Start empty at T=100 TeV with fixed b/T and unperturbed radiation expansion. The calculation diagnoses loss of consistency. Once W=.01 the test rejects a spectator history. At .24 the condition is reached near 98.8 TeV, at .05 near 120 GeV. Even reducing the crossing term to 1% at .24 gives a crossing near 136 GeV. With decays alone at .24 W reaches only .000110 by 5 GeV. Formal continuations beyond failure in [the log](portal.log) have no quantitative status. Even at .001 mirror branching the parent density would threaten visible entropy conservation. At T=100 GeV Y≈.00638 implies 4mY/(3T)≈.34. Refining the step ceiling from .04 to .02 agrees within 10⁻⁶ relative plus 10⁻¹² absolute. Evolving a cold copy and a kinetic parent distribution consistently would require new coupled histories. Neither the CP phase nor a viable source has been derived from the flavor interaction.
+
+## Fate of the light products
+
+Test a neutral antineutron relic with m′=5.0667, mirror photons, light leptons, unchanged weak coupling and a light 25 MeV pion. This supposes the neutral baryon is stable and heavier charged baryons disappear. Tiny quark masses could make the electromagnetic mass shift decisive. The mass ordering, nuclear binding, recombination, CP quality and actual p-wave and s-wave annihilation amplitudes remain open. The earlier gapped-sector entropy bound does not apply with mirror photons.
+
+For an explicit asymmetric annihilation test let p,n be majority and minority number yields, p−n=Y=8.6×10⁻¹¹. From ṅ=−s⟨σv⟩(pn−q²) for yields with conserved visible entropy, (n/p)̇=−s⟨σv⟩Y(n/p−q²/p²). Assume T′/T=.24, T∝a⁻¹ and constant cross section from x=m′/T′=30 to 60. Bound the one-sign equilibrium yield q by 1.2 times the nonrelativistic value at 30 with two spins, taking the 20% margin as an input. With g_s≥10.75, g_ρ≤120 the integrated coefficient is at least Y⟨σv⟩s₍₃₀,min₎/(2H₍₃₀,max₎). The initial ratio ≤1 is suppressed exponentially plus the floor bound (q_max/Y)². At 10⁻⁶ GeV⁻² the final ratio is below 6.4×10⁻⁹. At 10⁻⁹ the argument fails. [Arb](checks.log) checks the endpoints conditional on these boxes. No mirror strong rate is measured.
+
+Taking fπ′=.497, the neutral anomaly width α²mπ′³/(64π³ fπ′²) gives 3.87×10⁻¹³ s. The charged lepton width G_F²|Vud|²(√2 fπ′)² mπ′ m_l²(1−m_l²/mπ′²)²/(8π) gives 3.98×10⁻⁵ s for electrons at 25 MeV. Scaling the ordinary electromagnetic squared mass splitting by 5.4² instead gives a charged mass near .193 and a muonic lifetime 2.45×10⁻¹⁰ s. Both routes deposit heat in light particles before nucleosynthesis if no late sources exist. Inverse reactions and neutrino heating must still be included. The modified thresholds preclude importing a precision radiation result from an exact SM copy.
+
+## Halo discriminator
+
+For identical unpolarized spin-half neutral relics in the singlet s-wave use the finite-range part of [one-pion exchange](https://arxiv.org/pdf/1803.10725), V=−g_A²mπ′² exp(−mπ′r)/(16π fπ′²r), g_A=1.27. Include the unresolved contact via the exterior free phase δ(R)=−atan(k a), R=.5 GeV⁻¹. Integrate δ′=−m′ V sin²(kr+δ)/k with k=m′v/2. The identical-particle enhancement and 1/4 spin weight give σ=2π sin²δ/k². The no-tail control at unitarity gives 2π/k². At 1000 km/s the geometric guess .867 cm²/g becomes .000081, .358 or 3.68 for a=0, 40 GeV⁻¹ or an infinite input length. At 1900 km/s these become .000041, .288 and 1.04. Varying the integration endpoint from 28 to 36 pion lengths and tightening tolerance changes σ/m by <10⁻⁶ cm²/g. [Sagunski et al.](https://arxiv.org/abs/2006.12515) find a model-dependent cluster upper limit .35 cm²/g at 95% under their halo modeling. The single-speed numbers only indicate scale. A likelihood comparison needs velocity averages, higher partial waves and a treatment of the halo composition. The pion mass alone fixes none of the short-range phase.
+
+All results here use background expansion, scattering momenta, clocks and calibrated density or length scales. No absolute interval emerges. A fundamental metric twin survives. Run `bash replay.sh` or `bash replay.sh --skip-lean` with the parent environment.

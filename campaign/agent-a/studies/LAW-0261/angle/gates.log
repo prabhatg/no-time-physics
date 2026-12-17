@@ -1,0 +1,12 @@
+precision delay20 delay100 sufficient100 slope Bessel 160 [1.60333807674e-7 +/- 4.68e-19] [8.01768192703e-39 +/- 3.40e-51] [7.44015195204e-44 +/- 1.68e-56] [3.81232700823 +/- 7.29e-13] [0.000542784786076 +/- 5.20e-17]
+precision delay20 delay100 sufficient100 slope Bessel 256 [1.60333807674e-7 +/- 4.68e-19] [8.01768192703e-39 +/- 3.40e-51] [7.44015195204e-44 +/- 1.68e-56] [3.81232700823 +/- 7.29e-13] [0.000542784786076 +/- 5.20e-17]
+slope unsat
+small-angle sat
+s w r 1221/1000000 1 43/20000000
+flat-unsuppressed unsat
+flat-damped sat
+s w r 57 1/100 43/20000000
+flat-higher unsat
+coherence unsat
+coherence-suppressed sat
+s w r 0 1/1000000000000000000000000000000000000000000000 43/20000000

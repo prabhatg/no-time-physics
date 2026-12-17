@@ -1,0 +1,3 @@
+# Exploratory controls for a new force mimic
+
+After the single pivot score, take one χ and add the analytic local energy χ[Y²r²/2+cY⁴]/f⁴ in the same canonical coordinates, with phase aligned to the real axis. Both the real-axis force and mass are unchanged. The transverse cold stiffness at f doubles. Compare the sixth and fourth angular derivatives to a paired chiral or cosine potential. Challenge a quartic separator by varying c, challenge the sixth by adding Y⁶ and a stabilizer if needed. Check the transverse curvature throughout the real roll. Test alignment with phase perturbation. This is extra explicit breaking, with no symmetry protection.

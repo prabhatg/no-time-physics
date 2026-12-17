@@ -1,0 +1,3 @@
+# Exploratory current test after the linear scan
+
+The radial projection at the first inner turn exceeded the flag. Attack the cancellation of the time-shift mode by deriving a finite-k Wronskian source. Expect normalized absolute turn current near 6 times the total velocity-squared integral for κ=.003 and .005, within 10%, since both are above the initial pump scale but low compared with inverse turn duration. Compare with κ=.02, .04 and .1, with an independent adaptive quadrature and mode solver. Check the collisionless background pressure averaged outer to inner. Resolve the 10% crossing as a diagnostic. Higher damping exploration tests the first and later turns.
