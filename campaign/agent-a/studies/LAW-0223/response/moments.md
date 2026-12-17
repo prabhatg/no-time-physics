@@ -1,0 +1,3 @@
+# Exploratory moment closure after positive-cut scoring
+
+Derive the low-wave shear coefficient (fixed historical B₀) and the next inverse-power moment from two integrated measurements with no thermal contrast required. For unit-charge scalar and Dirac matter at zero chemical potential, try positive linear combinations of one vacuum current moment and one pressure moment. Forecast exact identities and test both unknown charge and spectator control failures. Compare the historical LAW-0204 infrared k⁴ coefficient to relative 10⁻⁶, with synthetic unit charges. Do not infer the local Einstein term. This derivation was prompted by the spin mixing test.

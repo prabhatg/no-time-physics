@@ -1,0 +1,3 @@
+# Fisher challenge after coverage scores
+
+Bound information in the full order by an observer who splits the induced order into disjoint triples without looking at it. Compute the two-parameter Fisher matrix per triple from the exact conditional-poset probability law by independent numerical quadrature. Test all twelve impulse cells, swap orientation, and test u=0 separately for singularity. Expect rank two with orientation retained. Require smallest eigenvalue above 10^−10, agreement of independent Gauss rules to 10^−11 in absolute Fisher entries, and compare the pair-only information. No simulation.

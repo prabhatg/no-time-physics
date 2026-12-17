@@ -1,0 +1,3 @@
+# Follow-up after seeing corrected scores
+
+Challenge the static conclusion by changing the moving charged threshold. Assume a positive missing soft spectral measure of total static work C equal to the cubic origin shift G∞−G_L in energy units, arbitrary directions, two independent charges at equal partition, linear dispersion at the charged leg, recoil denominator |q|(1−v cos θ), transverse fraction 1−cos²θ. Test any speed up to 4/5, including the bare derivative, with reflection symmetry. Require one-percent recovery. Drop the measure constraint and derive a necessary budget. Keep the signed sum–integral rival explicit. No assertion that the actual self-energy satisfies these assumptions.

@@ -1,0 +1,6 @@
+# Order predesign, LAW-0196
+Use the fixed LAW-0195 8 orders × BD/U/C. Repeat the original middle-vertex 20-mode hopping failure. Replace the charged transfer by a passive unitary realization with explicit leads to extrema and discarded ports counted as charged. Keep the same retarded amplitudes up to a uniform attenuation and the same average over saturated routes. Test every interior divergence on all 20 inputs and require nonzero net charge on a complete cut and nonzero interferometric sensitivity. Report attenuation, auxiliary assumptions and any residual failures of a closed-system interpretation.
+
+Test the stationarity-free zero-temperature SJ split. Require Re X = |i(R−Rᵀ)|/2 for the elementary, bare Wick and dressed channels separately. A nonzero diagonal or trace of X conjugate(X) rejects the split. Attempt independent interval exclusion, otherwise label numerical. This tests one specified finite-order FDR. Do not infer a temperature.
+
+Recompute fixed-tip count, radar and joint decisions at the old 10% tolerance after subtracting a generic rail image energy, holding the actual order records fixed. Test whether such a subtraction can enter these clocks at all and keep the missing dynamical clock-ruler link explicit.

@@ -1,0 +1,3 @@
+# Full current test after seeing bare bands and path counts
+
+The projected speed exclusion need not apply to the full Hamiltonian. Prepare a correlated equal superposition of neighboring corner states, the right cloud obtained by applying the Wilson kick to the left. Choose spin +x and zero relative phase. Predict integrated directed current per unit duration above 1/2 up to .01 under the full generator, and no such excess after orbital projection. Compare the incoherent mixture and reverse phase. Require a moment bound independent of any finite oscillator cutoff. This tests a universal instantaneous current bound. A prepared packet can contain coherences between bands, so leave the long-time dressed speed question open.

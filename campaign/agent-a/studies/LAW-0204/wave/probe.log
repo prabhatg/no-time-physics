@@ -1,0 +1,12 @@
+training p=3 per n best L 0.5 0.5 0.5 0.5
+pooled L 0.5 training RMSE 0.6483792 0.7147534 0.7826308 0.8329253 0.8689635 0.914297 0.9399933 0.9660648
+fixed 128 RMSE p=3,p=4 at frozen L 0.61078951 0.72933812 diagnostic optima 0.5 0.5
+fixed 256 RMSE p=3,p=4 at frozen L 0.60925099 0.73282712 diagnostic optima 0.5 0.5
+fixed 512 RMSE p=3,p=4 at frozen L 0.60898701 0.73112742 diagnostic optima 0.5 0.5
+fixed 1024 RMSE p=3,p=4 at frozen L 0.61406369 0.73232091 diagnostic optima 0.5 0.5
+fixed all RMSE p=3,p=4 at frozen L 0.61077614 0.73140463 diagnostic optima 0.5 0.5
+poisson 128 RMSE p=3,p=4 at frozen L 0.61394943 0.73012601 diagnostic optima 0.5 0.5
+poisson 256 RMSE p=3,p=4 at frozen L 0.61216975 0.73379921 diagnostic optima 0.5 0.5
+poisson 512 RMSE p=3,p=4 at frozen L 0.60926063 0.73160772 diagnostic optima 0.5 0.5
+poisson 1024 RMSE p=3,p=4 at frozen L 0.61539300 0.73264092 diagnostic optima 0.5 0.5
+poisson all RMSE p=3,p=4 at frozen L 0.61269747 0.73204471 diagnostic optima 0.5 0.5

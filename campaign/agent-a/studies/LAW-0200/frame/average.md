@@ -1,0 +1,3 @@
+# Adversarial link placement after the curvature sign test
+
+All previously scored lapse-only and frame-only readings are unchanged if the lapse and spatial link coefficient are evaluated on opposite endpoints instead of the same endpoint and then symmetrized. Try every convex mixture of the two placements. Does the mixed Einstein identity become attainable at any W in the test? I expect the residual remains positive at least at the coarsest pitch. Also construct a strictly positive unrestricted derivative coupling if the convex class fails. Report the extra parameter and which calibration remains identical.

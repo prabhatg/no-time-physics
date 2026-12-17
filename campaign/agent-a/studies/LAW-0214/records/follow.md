@@ -1,0 +1,3 @@
+# After initial records and tails
+
+The first 4% envelope lost too much precision on the short arm. Preserve the original 4% measurement protocol and factor the single shared denominator before taking extrema. Outcome-dependent vetoes were already planned. After seeing full-law overlap, refine this to a sharp LP threshold for indistinguishability at known retention under exact conditional single and pair controls. A preliminary scratch formula for the upper bound failed its equality check. Solve the linear inequality from the cells +++ and ++− symbolically. Also give a sample-cost bound for 5% worst-case discrimination under those assumptions and the minimum pair-control drift required to hide the two models at .8 retention.

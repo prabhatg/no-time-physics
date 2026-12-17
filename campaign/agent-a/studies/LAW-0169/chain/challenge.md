@@ -1,0 +1,1 @@
+**CONDITIONAL exploratory challenge after scoring.** Test whether the integer height alphabet explains the lack of corrected dual 1% successes and audit all scored hits by integer arithmetic. Check the uncertainty of the fitted offset and the analytical limiting bounds independently.

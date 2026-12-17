@@ -1,0 +1,7 @@
+'PhotonPair.dirac' depends on axioms: [propext]
+'PhotonPair.scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhotonPair.twoPoles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhotonPair.transverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhotonPair.trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhotonPair.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhotonPair.lift' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,43 @@
+small common shell exact enumeration OK, isolated negative degeneracy coefficient -8
+rows D countT countRadar chainT chainRadar spatial stricterL both all lapse agree false falseWithChain falseWithSpatial falseWithBoth
+fixed 8 8 8 4 1 0 1 0 0 0 0 0 5 5 0 0 0
+blanks 0 3 6 3 6 5 6 5 5 2 2
+fixed 256 256 245 83 48 22 27 41 40 7 3 35 187 152 16 29 4
+blanks 0 79 112 79 112 157 162 158 161 50 50
+control true 81 51 22 30 44 43 8 3
+control rev 55 42 27 30 41 40 7 2
+control revtrue 51 41 27 33 44 43 7 2
+misties at 0,1,2,3 0 0 0 0
+N min max mean 128 1024 480
+fixed held2 128 121 57 34 22 27 40 39 7 3 21 107 86 16 28 4
+blanks 0 9 11 9 11 34 37 35 37 8 8
+fixed held4 128 124 26 14 0 0 1 1 0 0 14 80 66 0 1 0
+blanks 0 70 101 70 101 123 125 123 124 42 42
+poisson 8 8 8 3 1 1 1 1 1 1 1 1 6 5 0 0 0
+blanks 0 3 6 3 6 5 6 5 5 1 1
+poisson 256 256 247 86 48 23 26 39 39 8 3 32 186 154 16 27 5
+blanks 0 78 113 78 113 156 160 157 159 51 51
+control true 84 52 23 29 39 39 8 3
+control rev 54 35 25 34 39 39 4 2
+control revtrue 53 36 25 35 39 39 4 2
+misties at 0,1,2,3 0 0 0 0
+N min max mean 90 1088 30667/64
+poisson held2 128 123 58 35 23 26 38 38 8 3 20 107 87 16 26 5
+blanks 0 8 12 8 12 33 35 34 35 8 8
+poisson held4 128 124 28 13 0 0 1 1 0 0 12 79 67 0 1 0
+blanks 0 70 101 70 101 123 125 123 124 43 43
+paired: hits both / lost / gained
+fixed chainT poisson chainT 18 4 5
+fixed countT poisson countT 76 7 10
+fixed radar poisson radar 43 5 5
+fixed spatial poisson spatial 34 7 5
+fixed agree poisson agree 185 2 1
+fixed countT fixed chainT 12 71 10
+fixed radar fixed chainRadar 10 38 17
+fixed radar fixed spatial 13 35 28
+poisson countT poisson chainT 13 73 10
+poisson radar poisson chainRadar 9 39 17
+poisson radar poisson spatial 11 37 28
+outer d p ceil at h=256 (upper ticks 1e-6) role sample required 90%, and ideal Poisson ceiling
+2 99/5000 994022 116 993711
+4 9801/50000000 48948 11746 48943

@@ -1,0 +1,3 @@
+# Follow-up, after the free root and integrated coefficient
+
+Same calibration, same zero. Fresh analytical discriminator at the exact LAW-0176 source and detector, T>0 fixed, x=0, varying L continuously to zero, no detector smearing. Attempt to refute convergence to the same coefficient even there by reducing the quadratic term to two radial profiles. Test whether their leading singularity cancels in the derivative of the radial transform of the axial evaluation. Require exact algebraic noncancellation plus growth contradiction. The sign and normalization in the formal infrared control must give −T²/(192π). Failure to reconstruct the profile or exclude cancellation leaves this extension open. No fixed nonzero b or quantum-state extrapolation.

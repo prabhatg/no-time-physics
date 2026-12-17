@@ -1,0 +1,3 @@
+# Additional algebraic target before scoring
+
+Try to exclude the signed determinant as a positive theory by a fixed local linear combination of stress trace and a derivative of the singlet density. Normalize the cut by the positive scalar kinematic factor only. The total ratio of integrated R₃ and R₁ should be three, forcing an obstruction independent of tail shape or α=1−6ξ. If the density is withheld, classify which p,ξ evade this test. Independently bracket the first loss of transverse Euclidean stability for ξ=1/6 and 5/24 through an integral bound on the subtracted transverse inverse. Keep the possibility of independent gravity terms explicit.

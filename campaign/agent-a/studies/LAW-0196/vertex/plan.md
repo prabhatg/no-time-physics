@@ -1,0 +1,7 @@
+# LAW-0196 vertex design before scoring
+
+Keep the exact compact four-copy class of LAW-0195 §3 with u fixed. Allow every real v orthogonal to u and 1 with v·v=4. Use the eight prior boxes, all signs of the two energies, either charge, axial A and planar P rays, no fit to moving gaps. Retain both ordered insertions, the contact and the free stress divergence. Test on synthetic reset exposures with probabilities (J X / 100)². Repeat rates divide out both singles. These supplied Bernoulli probabilities model the weak Born coefficients exactly, without claiming finite-source dynamics.
+
+1. Prove injectivity up to within-block permutations for stable uniform tags or exhibit a counterexample. Check the original two vertices, both endpoints and the reflected rival. Include uniform redraw as a failed control.
+2. Allow any common doubly stochastic reset. Try to match every single plus AA and PP of the original using the rival and partial swaps. Withhold AP and PA. Test whether these break the degeneracy at saturated AA, and bound z = v₁²−1 from a 10⁻⁵ absolute error in each normalized coefficient relative to the original stable prediction.
+3. Independently check finite predictions by Arb and universal inequalities by Lean or SMT. Keep inherited failures and distinguish conditional identification from a measured vertex or a common moving pole. All runs are synthetic. This is a local hash commitment.

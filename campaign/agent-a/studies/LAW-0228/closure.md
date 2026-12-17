@@ -1,0 +1,3 @@
+# Follow-up on closure
+
+Apply the H,J cap at independent 1% tolerance to the selective-loss test. Forecast that at visibility .65 it still separates the stationary-supply designs at 10⁴ attempts per dose/axis if the banks lie within the stated apertures. Use a conservative uniform ratio 6 across each path pair and test the earlier P,H cap as well. Include a freely tracking supply and a mixed-response counterexample. Test whether conserved scalar improvement terms could themselves replace the missing routing moment. Probe the trace cost of a massive compensator and its dependence on supplied mass. Extend only the stated linearized channels.

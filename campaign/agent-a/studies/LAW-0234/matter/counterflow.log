@@ -1,0 +1,21 @@
+SymPy: trace, basis change, Hessian, transverse roots, even determinant and parallel sign identities PASS
+B, D, aligned (+,-) squared speeds
+0 0 1/3 1/3
+1 0 1/3 3/5
+0 1 1/3 1/5
+-2 2 1/3 -1/3
+D=1 B=0 t=1 transverse relative equation 7*w**2/2 + 1/2 =0
+D=0 B=1 t=3/4 parallel determinant 3*(117*w**4 - 98*w**2 - 3)/16
+negative squared root -0.029568446
+canonical normalization, cubic and quartic coefficients PASS
+aligned requires positive diagonal unsat
+transverse D sign 1 unsat
+transverse D sign -1 unsat
+parallel B nonzero constant term unsat
+one negative squared root unsat
+real distinct speeds unsat
+strictly inside light cone unsat
+aligned-only B rival sat
+aligned-only D rival sat
+arbitrary homogeneous gradients fix only B+D sat
+old negative mode excluded by aligned test unsat

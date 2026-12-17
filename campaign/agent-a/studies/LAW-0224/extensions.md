@@ -1,0 +1,5 @@
+# Follow-up tests after the noiseless scores
+
+Keep the analytic bounds. Verify the inverse numerically with raw synthetic signs at d=1/2, N=10^12, 1,024 preparations per setting from NumPy PCG64 seed 224. Do not provide t to the reader. Test the direct-only estimator at 1% and report all errors, including denominator failure. Do not fabricate independent pair draws for the order. Challenge a known analyzer with the same total efficiency but sign-selective loss before or after the random swap. Score a count channel through exact rounded means and the simultaneous bound separately. Recheck the two-width formula at the same N.
+
+Bound the clock and arm readers of LAW-0223 separately at fixed center events, common latent Poisson density 10^16, fractional Poisson tolerance 10^-4 and retention floors .95, .97, .99, .999, .9999. Permit spatially varying retention, using a conservative interval for each count. Predict the 1% gate is harder for the arm. Hold out v=−.8, −.2, .8 in addition to the static calibration. A loose bound is not a counterexample. Check the case with a common scalar loss and the null-geometry attack.

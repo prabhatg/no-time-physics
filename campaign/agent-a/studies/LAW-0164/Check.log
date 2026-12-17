@@ -1,0 +1,17 @@
+'Joint.calibration' depends on axioms: [propext, Quot.sound]
+'Joint.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint.cancel' depends on axioms: [propext, Quot.sound]
+'Joint.zeroLinear' depends on axioms: [propext, Quot.sound]
+'Joint.strong' depends on axioms: [propext, Quot.sound]
+'Joint.beta' does not depend on any axioms
+'Joint.energy' depends on axioms: [propext]
+'Joint.normalized' depends on axioms: [propext]
+'Joint.gram' depends on axioms: [propext, Quot.sound]
+'Joint.contrast' depends on axioms: [propext, Quot.sound]
+'Joint.joint' depends on axioms: [propext]
+'Joint.arbitrary' depends on axioms: [propext, Quot.sound]
+'Joint.isospin' depends on axioms: [propext, Quot.sound]
+'Joint.mixture' depends on axioms: [propext, Quot.sound]
+'Joint.pole' does not depend on any axioms
+'Joint.split' depends on axioms: [propext, Quot.sound]
+'Joint.threshold' depends on axioms: [propext, Quot.sound]

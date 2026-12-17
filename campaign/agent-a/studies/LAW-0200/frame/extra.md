@@ -1,0 +1,3 @@
+# After scoring static shear and periodic lapse mixing
+
+Try the stronger claim of a stationary flat solution with a single cosmological volume term. Test both the homogeneous lapse and isotropic spatial source. Compute the lapse Hessian in the fixed spatial frame and identify the leading derivative order. Keep separate from solving the coupled constraints. For Tolman use W=16 at L=64,128,256,512, lapse 1+cos(4πz/L)/8 and inverse coordinate temperature two. Enclose a nonzero local energy-exchange line by a positive-vector eigenvalue test. Keep the cost of tuning the proper detector gap explicit. No continuum inference.

@@ -1,0 +1,3 @@
+# After radial background scoring
+
+The k=4 profile solves the reduced algebraic constraints. Challenge its angular gradient in a static weak vacuum annulus with large T. Use a longitudinal spatial displacement, fixed regular hub perturbations and weak Newtonian lapse. Test whether the Hessian of the local lapse multiplies a scalar gradient with opposite radial and angular signs. Keep this a principal-action check and record assumptions needed for inference about the full constrained modes. The dilute C_L shift also appears one order smaller than the simple bound. Check cubic cancellation at fixed radiation loading.

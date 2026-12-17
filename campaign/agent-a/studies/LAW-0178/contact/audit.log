@@ -1,0 +1,54 @@
+L 8 plane probes 16
+ D 0.963512841 C -1.677797777 W -18.133573330 D2 0.943174842
+ C lower edge scale 13.96821775 maximal D 0.73555656 joint scale 27.81889038 density 1.78538382 D2 0.60654272
+ nu min 0.509344451 max 0.530814956 S total 1.840785192 per mode 0.115049074 per site 0.028762269
+ current covariance diag 4.248285802 adjacent 1.036444029 opposite 0.967258269
+ q 0 adj 1 opp 1 Pmax 1 Pmin 0.25 V 0.6
+ missed unit visibility forecast True
+ q 1 adj 0.0402823539295 opp 0.0375896123807 Pmax 0.27953858006 Pmin 0.25 V 0.0557817337059
+ q 2 adj 2.63305156188e-06 opp 1.99650953838e-06 Pmax 0.250001815653 Pmin 0.25 V 3.63129314474e-06
+L 16 plane probes 64
+ D 0.975228995 C -1.716097392 W -18.593168699 D2 0.954888386
+ C lower edge scale 14.85782356 maximal D 0.73412114 joint scale 30.82929715 density 1.84964498 D2 0.58974433
+ nu min 0.509344357 max 0.530905974 S total 7.380952440 per mode 0.115327382 per site 0.028831845
+ current covariance diag 4.248806050 adjacent 1.036459764 opposite 0.966689876
+ q 0 adj 1 opp 1 Pmax 1 Pmin 0.25 V 0.6
+ missed unit visibility forecast True
+ q 1 adj 0.0402620361048 opp 0.0375487130568 Pmax 0.279518196317 Pmin 0.25 V 0.0557453861301
+ q 2 adj 2.62774329032e-06 opp 1.98783451213e-06 Pmax 0.25000181083 Pmin 0.25 V 3.62164742997e-06
+L 32 plane probes 256
+ D 0.978158523 C -1.727454208 W -18.729450495 D2 0.957817754
+ C lower edge scale 15.16030069 maximal D 0.73265310 joint scale 32.17820031 density 1.88564045 D2 0.58173196
+ nu min 0.509344357 max 0.531056149 S total 29.527658257 per mode 0.115342415 per site 0.028835604
+ current covariance diag 4.248838138 adjacent 1.036459967 opposite 0.966657179
+ q 0 adj 1 opp 1 Pmax 1 Pmin 0.25 V 0.6
+ missed unit visibility forecast True
+ q 1 adj 0.0402607523466 opp 0.0375462805143 Pmax 0.279516946302 Pmin 0.25 V 0.0557431570567
+ q 2 adj 2.62740816315e-06 opp 1.98731944553e-06 Pmax 0.250001810534 Pmin 0.25 V 3.6210547739e-06
+L 64 plane probes 1024
+ D 0.978890935 C -1.730746938 W -18.768963253 D2 0.958550156
+ C lower edge scale 15.25566218 maximal D 0.73200637 joint scale 32.67293744 density 1.90005496 D2 0.57868032
+ nu min 0.509344357 max 0.531056149 S total 118.111571050 per mode 0.115343331 per site 0.028835833
+ current covariance diag 4.248840137 adjacent 1.036459970 opposite 0.966655170
+ q 0 adj 1 opp 1 Pmax 1 Pmin 0.25 V 0.6
+ missed unit visibility forecast True
+ q 1 adj 0.0402606719883 opp 0.0375461300622 Pmax 0.27951686851 Pmin 0.25 V 0.0557430183344
+ q 2 adj 2.62738718654e-06 opp 1.98728759207e-06 Pmax 0.250001810515 Pmin 0.25 V 3.6210178708e-06
+L 128 plane probes 4096
+ D 0.979074040 C -1.731685164 W -18.780221963 D2 0.958733261
+ C lower edge scale 15.28439864 maximal D 0.73177454 joint scale 32.83496574 density 1.90498680 D2 0.57765177
+ nu min 0.509344357 max 0.531090794 S total 472.446516807 per mode 0.115343388 per site 0.028835847
+ current covariance diag 4.248840262 adjacent 1.036459970 opposite 0.966655045
+ q 0 adj 1 opp 1 Pmax 1 Pmin 0.25 V 0.6
+ missed unit visibility forecast True
+ q 1 adj 0.0402606669642 opp 0.0375461206826 Pmax 0.279516863653 Pmin 0.25 V 0.0557430096733
+ q 2 adj 2.62738587507e-06 opp 1.98728560626e-06 Pmax 0.250001810514 Pmin 0.25 V 3.62101556643e-06
+battery field and reservoir S each 0.5623351446 coherent MI 1.1246702892 mixed MI 0.5623351446 dS 1.0986146591 error 2.37e-06
+battery field and reservoir S each 0.5623351446 coherent MI 1.1246702892 mixed MI 0.5623351446 dS 1.0986122889 error 2.4e-10
+Z3 4.15.4
+unit neutral impossible unsat
+unit with extra attenuation sat
+ amplitudes reference 1 marked 1 in raw units (raw 3:1, reference attenuated by 1/3)
+first-order work lost without battery unsat
+click visibility is strictly monotone unsat
+heat positive scale exclusion after monotonic bounds unsat

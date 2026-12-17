@@ -1,0 +1,4 @@
+'Samples.cancel' depends on axioms: [propext]
+'Samples.coupling' does not depend on any axioms
+'Samples.reject' depends on axioms: [propext, Quot.sound]
+'Samples.power' depends on axioms: [propext, Quot.sound]

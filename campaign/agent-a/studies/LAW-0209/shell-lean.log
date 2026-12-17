@@ -1,0 +1,5 @@
+'Shell.weighted' depends on axioms: [propext]
+'Shell.cumulative' depends on axioms: [propext, Quot.sound]
+'Shell.infimum' depends on axioms: [propext, Quot.sound]
+'Shell.marginal' depends on axioms: [propext, Quot.sound]
+'Shell.floorBudget' depends on axioms: [propext, Quot.sound]

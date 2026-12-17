@@ -1,0 +1,112 @@
+LAW-0195.zip: OK
+Checking pole
+plan.md: OK
+refine.md: OK
+large.md: OK
+momentum.md: OK
+L 384 work 0.02652582338 force 7.705329369e-05 ratio 1.003437012 minU -3.163262353e-06
+p 0 tail 0.02434923324 lower 1.570205872e-06 worst 0 upper -7.27158159e-07
+rest lower OK 1.994398
+coarse 1.950135124 cloud 0.0009331104202
+pair residual -1.031344112e-05
+p 48 tail 0.00857421775 lower 1.364643271e-06 worst 48 upper -3.957812786e-06
+Moving lower 2.815 full comparisons 34
+coarse 2.762228575 cloud 0.00482222275
+pair residual -4.879706593e-06
+L 512 work 0.02652582365 force 5.282115073e-05 ratio 1.002325775 minU -2.37270673e-06
+p 0 tail 0.01810169104 lower 1.576076774e-06 worst 0 upper -7.006620298e-07
+rest lower OK 1.994375
+coarse 1.95012156 cloud 0.0009341440273
+pair residual -3.190887983e-05
+p 64 tail 0.005777112258 lower 9.927606885e-07 worst 64 upper -6.977086675e-06
+Moving lower 2.815 full comparisons 46
+coarse 2.762217162 cloud 0.004822651917
+pair residual -5.023755414e-06
+W,L,klLo,klHi,gap0Lo,gap0Hi,gap2Lo,gap2Hi,kineLo,kineHi,speedLo,speedHi,spreadHi,weakLo,weakHi,weight0Lo,weight2Lo,sep0Lo,sep2Lo
+8,16,894410,895607,5072,5086,2949,3020,820695,842361,997455,999065,1614,799223,799225,63318,60377,6331,6037
+8,32,1444795,1447601,3307,3321,1960,2063,835464,882430,997455,998591,1138,781295,781297,33867,31181,3386,3118
+8,48,1932826,1937436,2630,2643,1624,1744,869682,937945,997455,998387,934,773535,773538,24697,22423,2469,2242
+8,64,2404988,2411494,2290,2303,1486,1616,913249,997701,997455,998262,808,768879,768882,20550,18681,2055,1868
+16,16,627149,629160,9987,10053,5761,5893,811583,835354,996451,999962,3523,803940,803942,64550,64548,6455,6454
+16,32,997518,1002383,6311,6373,3611,3805,802166,853269,995956,999962,4022,786150,786152,34000,33975,3400,3397
+16,48,1309208,1317361,4829,4891,2787,3020,806723,884527,995764,999962,4215,778450,778452,24105,24162,2410,2416
+16,64,1594601,1606346,4029,4090,2364,2622,818141,920543,995664,999962,4316,773830,773832,19361,19558,1936,1955
+8,384,13396279,13638448,1973,2047,1503,7171,1039820,5138081,994000,998102,4126,,,250000,200,,
+8,512,17861706,18286469,1973,2070,1509,7171,1032366,5138081,994000,998102,4126,,,250000,200,,
+Rejected over-tightened neutral lower bound
+Verified the common Maxwell and neutral spectral comparisons
+Checking legs
+plan.md: OK
+source.md: OK
+transfer.md: OK
+periodic comparisons certified 64
+Checked 64 score rows, weak bounds and altered witness rejection
+weight invH n speed gap periodic small-pass small-unknown small-boxes lower upper (relative to regime target)
+2 16 8 8 8 8 6 1 7 0.99924363 1.00126176
+2 4 8 8 1 1 0 0 0 1.00745479 1.04472635
+2 2 8 2 0 0 0 0 0 1.03108111 1.19819624
+2 1 2 0 0 0 0 0 0 1.40016014 1.40020692
+3 16 8 8 4 4 4 0 7 1.00089192 1.01157010
+3 4 8 8 1 1 0 0 0 1.00825160 1.06443448
+3 2 8 2 0 0 0 0 0 1.03199252 1.22736073
+3 1 2 0 0 0 0 0 0 1.43172231 1.43172673
+4 16 2 2 2 2 1 0 2 1.00049860 1.00954521
+4 4 8 8 4 4 0 0 0 1.00155133 1.03285426
+4 1 2 0 0 0 0 0 0 1.27877829 1.27877918
+W8 L48 h=1/16 mode 2 tighter ruler ratio bounds * 1e8 99007053 99023152
+Checking order
+plan.md: OK
+extra.md: OK
+ruler.md: OK
+Radar benchmark independently enclosed
+Replayed 24 numerical contour diagnostics
+Verified contour support, Ward rank, split noise and clock controls
+Checking force
+plan.md: OK
+extension.md: OK
+calibration.md: OK
+single outgoing half link mass 5/27
+Bessel caps certified
+thirteen per-rail lower work, screening and charged inequalities
+entropy endpoint tests for 256 both, 320 finer only. Quadratic cost fails at 256.
+post-plan simultaneous tilt doubles every listed lower bound at R>=2
+16 1 2374196 374053 8970 87606
+16 8 2374196 374053 8206 126290
+16 32 2374196 374053 6352 151490
+16 64 2374196 374053 4882 160084
+16 128 2374196 374053 3337 166933
+16 256 2374196 374053 2043 172424
+32 1 3125071 346573 4819 87606
+32 8 3125071 346573 4590 126290
+32 32 3125071 346573 3946 151490
+32 64 3125071 346573 3324 160084
+32 128 3125071 346573 2527 166933
+32 256 3125071 346573 1708 172424
+32 320 3125071 346573 1470 173950
+Checking vertex
+plan.md: OK
+extension.md: OK
+residue.md: OK
+W 8 floors*1e8 single ratio 112472300 same-flavor repeat factors 189795052 251814179 ratio 132676893
+W 16 floors*1e8 single ratio 112472300 same-flavor repeat factors 189795052 251814179 ratio 132676893
+24 ray checks, 8 axial matches, 8 planar separations
+8 16 floors*1e8 leg, reference, weak score, ratio to box target 84277899 84051139 71346031 100898524
+8 32 floors*1e8 leg, reference, weak score, ratio to box target 84277899 84051139 71346031 100898524
+8 48 floors*1e8 leg, reference, weak score, ratio to box target 84277899 84051139 71346031 100898524
+8 64 floors*1e8 leg, reference, weak score, ratio to box target 84277899 84051139 71346031 100898524
+16 16 floors*1e8 leg, reference, weak score, ratio to box target 84102939 84086963 70755418 100063272
+16 32 floors*1e8 leg, reference, weak score, ratio to box target 84102939 84086963 70755418 100063272
+16 48 floors*1e8 leg, reference, weak score, ratio to box target 84102939 84086963 70755418 100063272
+16 64 floors*1e8 leg, reference, weak score, ratio to box target 84102939 84086963 70755418 100063272
+160 nonzero axial representatives all distinguish exact legs from inverse-root energies
+16 equal partitions separated by >1/200, 8 dropped contact tests >3/1000
+Rejected corrupted planar amplitude
+Verified tagged and untagged face vertices
+Checking volume
+plan.md: OK
+inputs.csv: OK
+winding.md: OK
+b.md: OK
+periodic comparisons certified 96
+Rejected shortened moving bracket. Verified volume audit.
+Verified LAW-0195

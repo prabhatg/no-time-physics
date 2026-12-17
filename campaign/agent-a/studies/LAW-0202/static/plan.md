@@ -1,0 +1,3 @@
+# Charge, work and current
+
+Use the identical isotropic photon covariance for both matter readings and for static work. Calculate the two-charge plateau and a large-distance force, including a pure Maxwell field, single spectral atom and the calibrated vertex form. Separate the static plateau, the mobile pair edge and the perimeter counterterm. Require unit soft strength in units of 1/8 within 1%. Test what remains after subtracting like perimeter terms. Check ordinary coupling and whether the neutral cost is predicted. Try to separate instantaneous contact and propagating part and derive an observable sensitive to the difference.

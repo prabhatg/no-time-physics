@@ -1,0 +1,3 @@
+# Source challenge added after the first replays
+
+The single pulse changed some traces but the 4D strictly interior sample was sparse. Enumerate every selected source and endpoint loop exactly using GF(2) masks for independent roots and selected innovations. Determine whether an effect on a retained random history survives integrating over the latent roots. Test for exact mean response by eliminating independent word letters where justified. Keep unresolved words explicit. Record residual physical flat modes and the Ward divergence of the conditional-history score. Use the identical seeds, no change to original estimators or choices.

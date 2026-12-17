@@ -1,0 +1,22 @@
+import z3 as z
+a,b,c,d,h,k,x,y,q,p=z.Reals('a b c d h k x y q p')
+def test(name,expr,answer=z.unsat):
+    s=z.Solver()
+    s.add(expr)
+    assert s.check()==answer
+    print(name,answer)
+test('closed transport',(x-a)+(a-y)!=(x-b)+(b-y))
+test('curl lower',z.And(p*p+q*q>0,q*a==p*b,p*a+q*b==0,a*a+b*b>0))
+test('response tensor',z.And(a==0,b+c==0, (a*p*p+b*q*q)*p+c*p*q*q!=0))
+test('optical correction', c*(a*x*x+2*b*x*y+c*y*y)!=(a*c-b*b)*x*x+(c*y+b*x)**2)
+test('zero-mode loss',z.And(a>0,c>0,a*c>b*b,(a*c-b*b)*x*x+(c*y+b*x)**2==0,x*x+y*y>0))
+test('positive coefficient',z.And(h>0,k*124416*h>=1,b>=0,k+b<=0))
+test('speed',z.And(b>=0,k>0,(k+b)*x==k+b,x!=1))
+test('gauge-only mismatch',z.And(b>0,k>0,(k+b)*x==k+b*11/10,x<=1))
+test('anisotropy rival',z.And(b==2,k==1,(k+b)*x==k+b*11/10,x>1),z.sat)
+test('opposite pole slopes',z.And(h>0,k>0,q>0,p>0,k*q+h*p==0))
+test('negative contact omission',z.And(a>0,b==a,-b>=0))
+test('auxiliary block',z.And(h>0,x*x+y*y<h*h,h*h-x*x-y*y<=0))
+test('quartic scalar',z.And(h*h-k*k==1,x*(k*k)+(h+2)*(k-x*h)!=(h+2)*k-x*(1+2*h)))
+test('scalar gradient sign',z.And(h*h-k*k==1,k>x,x>0,k*k+(h+2)*h-(1+2*h)-2*x*k<=0))
+test('mixed quartic separation',z.And(k>0,b>=0,x<0,a>=0,(x-b/24-a)>=0))

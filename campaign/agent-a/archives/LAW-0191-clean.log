@@ -1,0 +1,187 @@
+LAW-0191.zip: OK
+protocol.md: OK
+extension.md: OK
+followup.md: OK
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Python 3.12.16
+4.15.4.0
+g++ (Debian 14.2.0-19) 14.2.0
+'Match.low' depends on axioms: [propext, Quot.sound]
+'Match.high' depends on axioms: [propext, Quot.sound]
+Verified proofs
+Verified main
+Verified more
+plan.md: OK
+Verified capped and full disk certificates
+Verified cap
+protocol.md: OK
+extension.md: OK
+preliminary.log: OK
+exchange OK
+Verified exchange
+protocol.md: OK
+higher.md: OK
+edge.md: OK
+full.md: OK
+moment.md: OK
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+unsat two halves
+unsat unequal sharp halves identity
+unsat disk sign
+unsat accidental second match
+unsat line constraints
+unsat longitudinal ambiguity
+sat diagonal blind spot
+sat unequal radii
+unsat negative half eighth
+even partial 8 -5025335516471/38355131695104 -0.13102120353591382
+even partial 10 -31843058791344631/243018114420178944 -0.13103162645846186
+1S-2S T/B 0.419026240703 rival |transition|/B 0.209513120352
+m 0.1 N 1 B/A² 1.3335133 phi -0.13091919 jSub -0.3625714 jFit 959481.77 jShell 934039.31 subDef 0.99966091 D2 8.7148454e-05 D3 0.39924294
+m 0.1 N 32 B/A² 1.3390789 phi -0.12742012 jSub -0.3625714 jFit 29489.635 jShell 28699.328 subDef 0.98913098 D2 0.0026867678 D3 0.37658145
+m 0.05 N 1 B/A² 1.3335126 phi -0.13091967 jSub -0.3638597 jFit 15351742 jShell 15249516 subDef 0.99966166 D2 8.6266514e-05 D3 0.39924955
+m 0.05 N 32 B/A² 1.3390553 phi -0.12743572 jSub -0.3638597 jFit 471867.31 jShell 468691.8 subDef 0.9891553 D2 0.0026589214 D3 0.3767894
+m 0.025 N 1 B/A² 1.3335126 phi -0.1309197 jSub -0.364046 jFit 2.4562791e+08 jShell 2.4521855e+08 subDef 0.99966172 D2 8.6203882e-05 D3 0.39925002
+m 0.025 N 32 B/A² 1.3390536 phi -0.12743683 jSub -0.364046 jFit 7549914.6 jShell 7537198.3 subDef 0.98915712 D2 0.0026569438 D3 0.37680417
+m 0.0125 N 1 B/A² 1.3335126 phi -0.13091971 jSub -0.3640592 jFit 3.9300467e+09 jShell 3.9284087e+09 subDef 0.99966172 D2 8.6199526e-05 D3 0.39925006
+m 0.0125 N 32 B/A² 1.3390535 phi -0.12743691 jSub -0.3640592 jFit 1.2079868e+08 jShell 1.207478e+08 subDef 0.98915726 D2 0.0026568063 D3 0.37680519
+max analytic derivative check error 1.7e-08
+1% matches of next two after first 20 0 of 20
+max |a-1| 0.0132099633 max |δE/B| 7.76778235e-06 max |δE/(B α²)| 0.00198855228 max |fractional total defect| 2.58662082e-05
+site scaled drift 1.85e-09
+bound scaled drift 1.49e-16
+full m 0.0125 N 1 B/A² 1.4014051 phi -0.066849455 subDef 0.81729541 D2 -0.058763409 D3 0.65101429
+full m 0.0125 N 2 B/A² 1.4326422 phi -0.014897379 subDef 0.74635254 D2 -0.091642737 D3 0.78771317
+full m 0.0125 N 4 B/A² 1.4640288 phi 0.064232953 subDef 0.68186767 D2 -0.126504 D3 0.9232208
+full m 0.0125 N 8 B/A² 1.4913463 phi 0.16969709 subDef 0.63047351 D2 -0.15691188 D3 1.030619
+full m 0.0125 N 32 B/A² 1.5292798 phi 0.42082514 subDef 0.56512469 D2 -0.19682233 D3 1.1514207
+N32 full n 88 m 0.1 weighted 0.99358775 eighth -2.8398864
+N32 full n 88 m 0.05 weighted 0.99389744 eighth -2.8449815
+N32 full n 88 m 0.025 weighted 0.99391944 eighth -2.8453435
+N32 full n 88 m 0.0125 weighted 0.99392097 eighth -2.8453686
+N32 full n 112 m 0.1 weighted 0.99358775 eighth -2.8398864
+N32 full n 112 m 0.05 weighted 0.99389744 eighth -2.8449815
+N32 full n 112 m 0.025 weighted 0.99391944 eighth -2.8453435
+N32 full n 112 m 0.0125 weighted 0.99392097 eighth -2.8453686
+full N 1 B/A² upper 1.4036578489071228
+full N 2 B/A² upper 1.4369126262542489
+full N 4 B/A² upper 1.4717105493259384
+full N 8 B/A² upper 1.4942119157111327
+full N 32 half eighth upper -2.5414751916255094e-05
+Verified metric
+protocol.md: OK
+extension.md: OK
+cell.py: OK
+acoustic.py: OK
+jet.log: OK
+acoustic.log: OK
+dispersion.csv: OK
+cost.log: OK
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+half-angle unsat
+partial fractions unsat
+Cauchy remainder unsat
+subthreshold decrease unsat
+non-real zero unsat
+coupling cap unsat
+sigma support conflicts with saddle matching even at weakest target unsat
+tilt control unsat
+disk at m=.1 needs <1.64% of leading stiffness unsat
+disk at m=.0125 needs <3e-7 of leading stiffness unsat
+0 permutations 1.308372057 links 1.308372057
+1 permutations 3.719887577 links 3.719887573
+2 permutations 1.683927778 links 1.683927777
+0 real mesh 0.153194424685 contour 0.153194424685
+1 real mesh 0.177930577084 contour 0.177930577084
+2 real mesh 0.440011888405 contour 0.440011888405
+3 real mesh 0.458467316195 contour 0.458467316195
+0.1 p=0 acoustic defect 3.355e-15 contact removed -0.05545202
+0.0125 p=0 acoustic defect 1.432e-14 contact removed -0.06020321
+single node 0.2 reconstruct 1.22e-15 slope 1.09e-15
+single node 0.37 reconstruct 8.88e-16 slope 1.9e-15
+single node 0.55 reconstruct 6.11e-16 slope 4.96e-15
+40 refine speed 3.84e-06 residue 4.539e-05 gap 2.001e-09
+m 0.1 p/E₀ 0.5 Wilson-free 0.999907047 β2 0.999794113 matched 0.999793764..0.999813599
+m 0.1 p/E₀ 1 Wilson-free 0.999628335 β2 0.999177214 matched 0.999175819..0.999255017
+m 0.1 p/E₀ 2 Wilson-free 0.998515190 β2 0.996720942 matched 0.996715405..0.997029817
+m 0.05 p/E₀ 0.5 Wilson-free 0.999981552 β2 0.999948533 matched 0.999948417..0.999955130
+m 0.05 p/E₀ 1 Wilson-free 0.999926214 β2 0.999794180 matched 0.999793715..0.999820555
+m 0.05 p/E₀ 2 Wilson-free 0.999704940 β2 0.999177482 matched 0.999175625..0.999282788
+m 0.025 p/E₀ 0.5 Wilson-free 0.999996214 β2 0.999987161 matched 0.999987125..0.999989248
+m 0.025 p/E₀ 1 Wilson-free 0.999984857 β2 0.999948648 matched 0.999948503..0.999956996
+m 0.025 p/E₀ 2 Wilson-free 0.999939433 β2 0.999794640 matched 0.999794061..0.999828015
+m 0.0125 p/E₀ 0.5 Wilson-free 0.999999201 β2 0.999996799 matched 0.999996788..0.999997431
+m 0.0125 p/E₀ 1 Wilson-free 0.999996801 β2 0.999987196 matched 0.999987153..0.999989723
+m 0.0125 p/E₀ 2 Wilson-free 0.999987200 β2 0.999948787 matched 0.999948615..0.999958894
+54 refine speed 3.114e-07 residue 5.351e-07 gap 4.627e-11
+induced 12 passes 12 optical max 0.000932309 quartic max 3.745495e-06 spread max 0.001507981 minGap 0.05812676 minNres 26.82282 maxNres 50.58431
+Wilson2 12 passes 12 optical max 2.783402e-08 quartic max 2.159668e-05 spread max 0.003310846 minGap 31.43465 minNres 0.4908002 maxNres 0.4949033
+matched 96 passes 96 optical max 4.86665e-06 quartic max 2.167364e-05 spread max 0.00331642 minGap 2.048392 minNres 0.3901387 maxNres 6.283153
+tilt envelope 1.0375065 to 1.0482728
+Verified photon
+protocol.md: OK
+extension.md: OK
+verified read.log
+verified challenge.log
+verified scan.csv
+verified original.csv
+verified original.log
+Verified receiver
+protocol.md: OK
+box.log checked
+screen.log checked
+slopes.log checked
+cost.log checked
+thermal.csv checked
+slopes.csv checked
+Verified thermal
+protocol.md: OK
+offset OK
+Verified offset
+protocol.md: OK
+extension.md: OK
+2 128 done
+2 256 done
+2 512 done
+4 128 done
+4 256 done
+4 512 done
+4 2048 done
+dense relative change range 0.05772397 0.3224845
+Ward error 4.26326e-13 FD error 8.92398e-10
+N lambda Emean Bmean opposite magmatch allNeg allAxisOpp allAxisMatch bubbleOff bubbleSpace
+128 0 6.476301e-17 -4.6259293e-18 0 0 0 0 0 2.886235 0.7329917
+128 0.01 -0.00021534951 -4.253539e-05 1 0 11 0 0 2.50764 0.7237403
+128 1 -0.0041318012 -0.000410316 1 0 9 0 0 0.04522466 0.2700126
+128 100 -0.00028829448 -5.1998653e-05 0 0 12 0 0 2.759237e-08 0.7115196
+SJ N 128 mean bubble/line 0.04225713 Wspace 0.4209538 max leakage 2.20161e-16
+256 0 -9.9920072e-16 2.3129646e-17 0 0 0 0 0 4.155328 0.813152
+256 0.01 -0.00083147371 -0.00015158384 0 0 12 0 0 3.541959 0.8049725
+256 1 -0.011276017 -0.0015139267 0 0 12 0 0 0.05280115 0.3079565
+256 100 -0.00076416177 -0.00016336806 0 0 12 0 0 4.246707e-08 0.7542719
+SJ N 256 mean bubble/line 0.03452964 Wspace 0.4251449 max leakage 2.188359e-16
+512 0 -1.2582528e-15 1.0177044e-16 0 0 0 0 0 6.162557 0.8757711
+512 0.01 -0.0017245195 -0.00035189351 0 0 12 0 0 5.203304 0.8707376
+512 1 -0.022693583 -0.0038007155 0 0 12 0 0 0.06230978 0.3604169
+512 100 -0.0015822388 -0.00039324424 0 0 12 0 0 5.871121e-08 0.7560133
+SJ N 512 mean bubble/line 0.02813395 Wspace 0.4263174 max leakage 2.840201e-16
+128 min fixed miss 1.850376 max fixed miss 2.908913 max completed error 3.10152e-14
+256 min fixed miss 2.300802 max fixed miss 2.855829 max completed error 2.00104e-14
+512 min fixed miss 2.526692 max fixed miss 3.007973 max completed error 2.65663e-14
+open.csv 76 records passed
+state.csv 36 records passed
+completion.csv 624 records passed
+noise.csv 36 records passed
+Verified lorentz
+plan.md: OK
+common.py: OK
+shared.py: OK
+Verified four common orders and seven boost witnesses
+dual 1024 67 232 gap x2 0.00090861 residual cost x2 0.00089465
+primal 1024 68 230 pivots 920 LDL circuit + lower enclosure
+1024 68 norm low+ low- mid+ highMin boosted gauge 0.999664 0.008105 1.999915 0.080980 1.013432 4.966701 1.003072 affineBoostOK rephaseOK
+1024 68 allpaths norm 1.002998 rephaseOK
+squared response / input strictly between 1005/1000 and 1007/1000
+Weyl primal and dual certificates verified
+Verified weyl
+Verified LAW-0191

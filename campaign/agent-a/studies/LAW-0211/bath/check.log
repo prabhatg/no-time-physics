@@ -1,0 +1,26 @@
+fixed prior LAW-0210 ready ideal x1 x512 206 40 175 206
+poisson prior LAW-0210 ready ideal x1 x512 205 41 168 205
+1 old total ready truth agree joint 21 21 21 20 20
+1 fixed256 total ready truth agree joint 256 206 206 196 196
+1 poisson256 total ready truth agree joint 256 205 205 197 197
+1 all total ready truth agree joint 528 424 424 405 405
+1 trains modes quanta trials 516 17965056 2385801 16908288
+simultaneous failure union [955.02 +/- 4.12e-3]
+shell nats, pointer nats low and high [6317993.27498 +/- 6.05e-7] [4894051.07148 +/- 4.07e-6] [4899507.45682 +/- 1.83e-6]
+center energies near_local near_ref far_local far_ref [479441.496 +/- 9.60e-4] [226416.507 +/- 5.99e-4] [91527.912 +/- 4.42e-4] [256423.431 +/- 5.54e-4]
+512 old total ready truth agree joint 21 21 21 21 21
+512 fixed256 total ready truth agree joint 256 206 206 206 206
+512 poisson256 total ready truth agree joint 256 205 205 205 205
+512 all total ready truth agree joint 528 424 424 424 424
+512 trains modes quanta trials 516 9198108672 1221568064 8657043456
+simultaneous failure union [0.025 +/- 3.90e-4]
+shell nats, pointer nats low and high [3236177815.48 +/- 1.59e-3] [2508548892.02 +/- 2.00e-3] [2508557567.38 +/- 4.53e-3]
+center energies near_local near_ref far_local far_ref [2.45481801e+8 +/- 0.401] [1.15928564e+8 +/- 0.378] [46863910.5 +/- 0.0860] [1.31294107e+8 +/- 0.265]
+4096 old total ready truth agree joint 21 21 21 21 21
+4096 fixed256 total ready truth agree joint 256 206 206 206 206
+4096 poisson256 total ready truth agree joint 256 205 205 205 205
+4096 all total ready truth agree joint 528 424 424 424 424
+4096 trains modes quanta trials 516 73584869376 9772544936 69256347648
+simultaneous failure union [2e-20 +/- 2.94e-21]
+shell nats, pointer nats low and high [25889451693.8 +/- 0.0356] [20068450691.5 +/- 0.0419] [20068460439.9 +/- 3.76e-3]
+center energies near_local near_ref far_local far_ref [1.96385451e+9 +/- 6.64] [9.2742854e+8 +/- 6.04] [3.74911288e+8 +/- 0.497] [1.05035291e+9 +/- 5.48]

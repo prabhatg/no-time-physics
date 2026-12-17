@@ -1,0 +1,3 @@
+# Follow-up after the one-channel scores
+
+Challenge the same-X failure with an arbitrary nonnegative share a of direct X plus BF channels with different nonnegative normalizations Lᵢ and identical form X. Predict a single BF channel plus aX fails even with both scales free, using the endpoint trade. For many channels attempt the necessary ultraviolet derivative test −τχ′(τ)/χ(τ)≤1−χ(τ) in y=QX, χ=X/F, τ=⟨t⟩, at a=0. The direct term has derivative −aτ/⟨t²⟩ there. For a>0 use the sharp edge obstruction. The third moment and derivative are unscored. If the derivative test passes, retain the result and seek a higher-order test or finite interpolation bound. This extends the frozen initial plan.

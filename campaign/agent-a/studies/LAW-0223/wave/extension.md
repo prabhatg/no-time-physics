@@ -1,0 +1,3 @@
+# Exploratory repairs after the single-gain scores
+
+For the stationary calibrated C,D on the tested range with D>1, let z=C J(s). Preserve the single-link coefficient by multiplying J/(1−z) by any filter having value 1 at zero and D at one. Compare 1/(1−rz), r=1−1/D, and D−(D−1)(1−z)^k for k=1,2,3,4. These are causal ancestry filters, no fitted coefficients. Score on the same full past calibration from the prior run and the same test cells, seeking 1% and 10%. Predict differences mostly on the shortest chord. Check stability, finite-age sensitivity and hidden sign assumptions. Treat all as exploratory even if they pass all cells.

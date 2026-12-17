@@ -1,0 +1,3 @@
+# Additional finite-resolution control before scoring
+
+On mixed-panel S use 4096 equal-probability midpoint bins per K, in the variable x^n. Test the lower-boundary and upper-boundary choices as worst-case alternatives. Algebraic error bound uniform over unknown positive spectra with total charged multiplicities bounded by the test totals. Report both discretization and absolute ±.0001 errors on normalized current commutators. Test temperature dependence with T=.5, .05 at S=12. Compare a direct evaluation of thermal current data at all quadrature points for T=.5 against the independently derived stress formula at S=12. Keep all failures.

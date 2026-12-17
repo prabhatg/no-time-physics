@@ -1,0 +1,7 @@
+exact division, positive rational differences m=4..9 and Z3 remainder bound OK
+0.5 floor 1e-12 signed fourth difference, relative margin 17851782338 995604680 pass True
+1 floor 1e-12 signed fourth difference, relative margin 59153095565 1189374805 pass True
+2 floor 1e-12 signed fourth difference, relative margin 133359495899 1070960723 pass True
+4 floor 1e-12 signed fourth difference, relative margin 172101180258 605861425 pass True
+8 floor 1e-12 signed fourth difference, relative margin 73667628060 121723956 pass True
+12 floor 1e-12 signed fourth difference, relative margin -25541251546 27650155 pass False

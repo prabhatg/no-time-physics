@@ -1,0 +1,23 @@
+'Instanton.pureInvisible' depends on axioms: [Quot.sound]
+'Instanton.flatFamily' does not depend on any axioms
+'Instanton.jump' depends on axioms: [propext, Quot.sound]
+'Instanton.rowGauge' depends on axioms: [propext, Quot.sound]
+'Instanton.weak' depends on axioms: [propext, Quot.sound]
+'Instanton.exitsBoth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Instanton.independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Instanton.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Instanton.counts' does not depend on any axioms
+'Instanton.ranks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Instanton.twist' depends on axioms: [propext, Quot.sound]
+'Instanton.shearBoundary' depends on axioms: [propext, Quot.sound]
+'Instanton.hiddenChern' depends on axioms: [propext, Quot.sound]
+'Instanton.anomalyOverCurve' depends on axioms: [propext, Quot.sound]
+'Instanton.shearInvariant' depends on axioms: [Quot.sound]
+'Instanton.neededForStationarity' does not depend on any axioms
+'Instanton.tunedCurvature' does not depend on any axioms
+'Instanton.flatRival' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Instanton.isolatedRival' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Instanton.signSwap' depends on axioms: [propext, Quot.sound]
+'Instanton.measure' depends on axioms: [propext, Quot.sound]
+'Instanton.obstruction' depends on axioms: [propext, Quot.sound]
+'Instanton.spectator' depends on axioms: [propext, Quot.sound]

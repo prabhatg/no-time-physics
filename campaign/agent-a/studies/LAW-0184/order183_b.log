@@ -1,0 +1,18 @@
+== 1. Was one correction factor enough? ==
+m=0.06680 quadratic 350.595, measured force 143.03, Z=2.4512, B's prediction 137.036 is 1.1 errors away
+m=0.06680 quadratic 350.595, measured twist 145.83, Z=2.4041, B's prediction 137.036 is 11.0 errors away
+m=0.10652 quadratic 137.025, measured force 53.55, Z=2.5588
+m=0.10652 quadratic 137.025, measured twist 54.93, Z=2.4945
+A: Z = 5.32 at .215; local curvature correction 1.44
+Z rises from about 2.4 to 2.56 to 5.32 as the square mass approaches the stiffness loss
+
+== 2. Axis permutations plus one reflection ==
+|<S4>| = 24
+|<S4, one reflection>| = 384 (hyperoctahedral group B4 has 2^4*4! = 384)
+|<S3 on space, time reflection>| = 12 -> time stays distinct without permutations that move it
+
+== 3. The causal cone of a product of d chains ==
+d=2 chains: fastest/slowest signal speed in the orthant cone = 1.0000 (generator speed 1.0000)
+d=3 chains: fastest/slowest signal speed in the orthant cone = 2.0000 (generator speed 1.4142)
+d=4 chains: fastest/slowest signal speed in the orthant cone = 3.0000 (generator speed 1.7321)
+Two chains give exactly the 1+1 Minkowski cone in null coordinates; four chains give a tetrahedral cone with speeds differing by 3.

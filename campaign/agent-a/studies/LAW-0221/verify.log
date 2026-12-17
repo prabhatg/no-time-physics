@@ -1,0 +1,38 @@
+density hard, total, saturated, w, raw [1.637660265258 +/- 2.98e-13] [1.968560826883 +/- 1.94e-13] [0.7568059335250 +/- 4.21e-14] [0.2102982231529 +/- 3.30e-14] [1.035638045733 +/- 1.11e-14]
+alpha, direct diagonal power at depth 1 2.125 [1.131044053798 +/- 5.77e-14]
+alpha, direct diagonal power at depth 1 2.5 [0.3601763069088 +/- 3.70e-14]
+alpha, direct diagonal power at depth 1 3 [0.2285157601912 +/- 4.45e-14]
+alpha, direct diagonal power at depth 1 3.5 [0.1831277296894 +/- 1.93e-14]
+alpha, direct diagonal power at depth 1 4 [0.1598074866580 +/- 1.74e-14]
+T b layers (first omitted regular depth) tail, K, H, log10 shots, sufficient power 5.000000000000 0 6 [1.298556716326e-6 +/- 2.97e-19] [650284.0536691 +/- 2.10e-8] [9154.056195656 +/- 2.22e-10] [40.52833550101 +/- 8.36e-13] 41
+T b layers (first omitted regular depth) tail, K, H, log10 shots, sufficient power 5.000000000000 1 8 [2.724714470488e-7 +/- 4.56e-20] [650284.0536691 +/- 2.10e-8] [9154.056195656 +/- 2.22e-10] [58.64110740607 +/- 4.00e-12] 59
+T b layers (first omitted regular depth) tail, K, H, log10 shots, sufficient power 5.000000000000 40 199 [2.237911728628e-6 +/- 3.25e-19] [650284.0536691 +/- 2.10e-8] [9154.056195656 +/- 2.22e-10] [3412.621678530 +/- 1.97e-11] 3413
+T b layers (first omitted regular depth) tail, K, H, log10 shots, sufficient power 5.000000000000 240 1180 [5.925992440205e-7 +/- 1.19e-20] [650284.0536691 +/- 2.10e-8] [9154.056195656 +/- 2.22e-10] [26632.92551495 +/- 2.28e-9] 26633
+h, single deficit ends, symmetric deficit ends [1.000000000000e-6 +/- 1e-23] [4.171495275325e-6 +/- 2.35e-20] [4.179406312789e-6 +/- 2.69e-20] [8.342973149248e-6 +/- 2.15e-19] [8.358795158201e-6 +/- 2.19e-19]
+single/symmetric Lipschitz bounds, relative variance floor [1.681551055796e-5 +/- 4.28e-18] [3.363102111593e-5 +/- 1.46e-18] [1554948.548141 +/- 3.72e-7]
+h, single deficit ends, symmetric deficit ends [0.0001000000000000 +/- 1e-21] [0.0003021322918924 +/- 1.27e-17] [0.0003026985326036 +/- 4.28e-18] [0.0006041732998605 +/- 2.02e-17] [0.0006053054389683 +/- 1.58e-17]
+single/symmetric Lipschitz bounds, relative variance floor [0.001221034037198 +/- 3.82e-16] [0.002442068074395 +/- 2.37e-16] [15548.49548141 +/- 3.72e-9]
+h, single deficit ends, symmetric deficit ends [0.01000000000000 +/- 1e-19] [0.01870742003352 +/- 2.93e-15] [0.01874154580644 +/- 3.79e-15] [0.03706487250260 +/- 3.86e-15] [0.03713184665607 +/- 3.21e-15]
+single/symmetric Lipschitz bounds, relative variance floor [0.07605170185988 +/- 9.15e-16] [0.1521034037198 +/- 3.82e-14] [154.4949548141 +/- 3.72e-11]
+no small two-null turn on one layer unsat
+physical shell successor unsat
+second power price unsat
+doubled loss unsat
+triangle-only contribution [1.90248574982e-5 +/- 8.33e-17]
+rest, minimal b^2 coefficient bounds, absolute Wilson cap True [0.06021649067957 +/- 1.24e-15] [0.06021649068113 +/- 2.96e-15] [4.934840009239e-5 +/- 3.33e-18]
+earlier inconclusive area cap [0.1593181188218 +/- 2.96e-14]
+rest, minimal b^2 coefficient bounds, absolute Wilson cap False [0.05874120269436 +/- 3.90e-15] [0.06170997431036 +/- 8.50e-16] [0.01076990483478 +/- 2.94e-15]
+additional square postulate unsat
+reciprocal ports unsat
+congruence product floor unsat
+variance mass, Planck square base minus tilt lower bound [0.004208449547 +/- 8.79e-13] [1.948883878e-6 +/- 3.12e-16]
+integer model Planck squares [0.004684872012138 +/- 5.6e-19] [0.002346666480543 +/- 2.81e-16]
+octave, prime, H, D times Z floor, scaled counts times Z floor, diagonal/Z cap 1 3 [2.309401076759 +/- 4.97e-13] [0.01185258624898 +/- 1.43e-16] [0.2339606748144 +/- 4.57e-14] [0.06678472787101 +/- 2.63e-15]
+octave, prime, H, D times Z floor, scaled counts times Z floor, diagonal/Z cap 4 5 [6.531972647422 +/- 1.92e-13] [0.05292678637196 +/- 4.77e-15] [8.357863099395 +/- 3.50e-13] [0.001869497001109 +/- 2.55e-16]
+octave, prime, H, D times Z floor, scaled counts times Z floor, diagonal/Z cap 16 131 [418.0462494350 +/- 4.28e-12] [0.0005259809831645 +/- 1.92e-17] [340.2120708967 +/- 2.81e-11] [4.592723579389e-5 +/- 4.85e-18]
+octave, prime, H, D times Z floor, scaled counts times Z floor, diagonal/Z cap 64 134217757 [7013652224.761 +/- 1.99e-4] [3.969698342629e-15 +/- 3.35e-29] [722731.4836234 +/- 2.26e-9] [2.161937089230e-8 +/- 4.88e-21]
+octave, prime, H, D times Z floor, scaled counts times Z floor, diagonal/Z cap 128 18014398509482143 [3.012340693087e+19 +/- 4.72e+6] [5.473189181258e-31 +/- 9.98e-45] [1838144504.686 +/- 6.86e-5] [8.500419831067e-12 +/- 1.56e-25]
+octave, prime, H, D times Z floor, scaled counts times Z floor, diagonal/Z cap 256 162259276829213363391578010288167 [5.556787782819e+38 +/- 1.97e+25] [5.562743083786e-60 +/- 8.54e-74] [6.357225808136e+18 +/- 4.48e+5] [2.457833097576e-21 +/- 3.30e-34]
+low, scaled count, high power, middle power 1/4 7/20 -3/20 1/20
+low, scaled count, high power, middle power 1/16 43/80 -27/80 -11/80
+geometric ratio for noise [0.9610666119019 +/- 3.22e-14]

@@ -1,0 +1,35 @@
+protocol.md: OK
+requirements.txt: OK
+bench.py: OK
+geometry.py: OK
+screen.py: OK
+recovery.log: OK
+refinement.md: OK
+weak.py: OK
+relation.py: OK
+full.md: OK
+tangent.py: OK
+normal.md: OK
+nonlinear.md: OK
+design.md: OK
+sign.txt: OK
+sharp.md: OK
+stack.md: OK
+design.md: OK
+VERIFIED weak
+VERIFIED relation
+VERIFIED tests
+VERIFIED tangent
+VERIFIED rank
+VERIFIED normal
+VERIFIED census
+VERIFIED stack
+VERIFIED drift
+VERIFIED nonlinear
+VERIFIED Visible.lean
+VERIFIED tetra/Bound.lean
+design.md: OK
+follow.md: OK
+pair.md: OK
+VERIFIED split and twisted tetraquadric screens
+VERIFIED LAW-0162. Exact geometry, 44 Lean statements and 312 Z3 calls. Physical vacuum unresolved.

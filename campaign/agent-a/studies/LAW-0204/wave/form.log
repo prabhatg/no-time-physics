@@ -1,0 +1,17 @@
+0.25 F floor 1e-15 1262845856913331
+1 F floor 1e-15 1781651904428271
+4 F floor 1e-15 3530748757261654
+16 F floor 1e-15 10462257137610762
+64 F floor 1e-15 39421141078101269
+1 2Q times propagator drop x1e12 1179251859349 positive KL True
+2 2Q times propagator drop x1e12 1237355141753 positive KL True
+4 2Q times propagator drop x1e12 1252355768181 positive KL True
+8 2Q times propagator drop x1e12 1156026355071 positive KL True
+16 2Q times propagator drop x1e12 913641809171 positive KL False
+32 2Q times propagator drop x1e12 600603853999 positive KL False
+floor 1e-12, k_BD L, k_BD/M for L=.5, L for equality 65203837921 240434061303 228544490862
+n 128 floor 1e-12 Lmin, max k_BD/k* 357653237778 639011385110
+n 256 floor 1e-12 Lmin, max k_BD/k* 300749325551 759916885741
+n 512 floor 1e-12 Lmin, max k_BD/k* 252899029746 903698567334
+n 1024 floor 1e-12 Lmin, max k_BD/k* 212661887534 1074684766091
+min count for equality 768

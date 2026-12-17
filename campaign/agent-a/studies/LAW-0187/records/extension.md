@@ -1,0 +1,5 @@
+# Thermal challenge after the primary run
+
+For L=3 rerun the same seeds and require agreement on the gauge data. As an exploratory response to the dissociation question, test the small-angle relative flavor twist and the spatial profile of accepted pairs. On the three-torus average over every shortest signed axial route (permutations of whole coarse edges), and all four squared radii 0,1,2,3. Normalize the equal-time creation strength away before comparing the lag-one profile. A rising width when N decreases would be consistent with thermal spreading. Frozen links supply an unbound control. A nonzero net flavor fluctuation counts both bound and unbound excitations. No binding prediction is fitted. Thresholds and survival of asymptotic scattering states are independent requirements.
+
+After the unaveraged variance failed positivity on two random starts, integrate the common temporal twist on the same configurations. Inspect convergence at 32,64,128 nodes. Use a common-twist projection also on the control for this susceptibility only. Keep the uncorrected variance and do not overwrite the other observables.

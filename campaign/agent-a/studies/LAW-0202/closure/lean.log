@@ -1,0 +1,4 @@
+'Change.response' does not depend on any axioms
+'Change.transport' does not depend on any axioms
+'Change.rotate' depends on axioms: [propext, Quot.sound]
+'Change.twoCosts' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'Test.common' depends on axioms: [propext, Quot.sound]
+'Test.invariant' depends on axioms: [propext, Quot.sound]
+'Test.ambiguous' depends on axioms: [propext, Quot.sound]

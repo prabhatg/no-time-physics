@@ -1,0 +1,3 @@
+# Further exploratory test after the central numerical calculation
+
+At k=4 and central mean load 10 the computed kinetic form changes sign. Test whether this is inevitable for bounded nonzero spatial maps in a dense regular static core for the full two-parameter class. Use the positive vector time block, the isotropic stress limit and the scalar Hessian. Reproduce the k=4 sign at load 10 by intervals. Keep the singular and moving branches outside this proof. Compare times on finite and infinite chords. For scale estimates use a solar compactness and the test polytrope. Do not infer the actual solar equation of state or physical existence of a strong-coupling window from those estimates.

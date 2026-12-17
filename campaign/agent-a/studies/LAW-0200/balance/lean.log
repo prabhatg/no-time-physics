@@ -1,0 +1,8 @@
+'Count.cancel' does not depend on any axioms
+'Count.net' does not depend on any axioms
+'Count.no_diagonal' does not depend on any axioms
+'Count.taste_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Count.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Count.defect' depends on axioms: [propext, Quot.sound]
+'Count.counted_identity' depends on axioms: [propext, Quot.sound]
+'Count.conformal' depends on axioms: [propext, Quot.sound]

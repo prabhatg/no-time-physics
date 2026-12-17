@@ -1,0 +1,21 @@
+case, log10 expected flat count, L_min range, exclusions at 1.02,1.05,1.07,1.10
+null 4 open
+null 6 1..1.28355083 open open open open
+null 8 1..1.0332139 open open open open
+null 10 1..1.00260524 open open open open
+null 12 1..1.00026698 open open open open
+offset 4 open
+offset 6 1..1.43587094 open open open open
+offset 8 1.04109706..1.10146032 reject open open open
+offset 10 1.06643862..1.07235236 reject reject open open
+offset 12 1.06902511..1.06956173 reject reject open open
+half-bias 4 open
+half-bias 6 1..1.35757386 open open open open
+half-bias 8 1.04356263..1.10319358 reject open open open
+half-bias 10 1.06690001..1.07216409 reject reject open open
+half-bias 12 1.06897456..1.06959977 reject reject open open
+sharp noiseless off/on threshold 319/279 1.06928442
+co-centered fraction, gain off/on 0.33184689 0.935204871
+co-centered fraction, gain off/on 0.33184689 1.06928442
+hidden copy side, gain, off-hidden, conversion, on-hidden -1 377/620 93/290 2/29 11/30
+hidden copy side, gain, off-hidden, conversion, on-hidden 1 19/20 11/30 0 11/30

@@ -1,0 +1,25 @@
+battery L, s, real contrast after removing q times the common twist, q=0..5
+1 1 1 0 1/4 0 1/4 0
+1 -1 1 0 -1/4 0 -1/4 0
+7 1 1 1/14 1/4 1/14 1/4 0
+7 -1 1 1/14 -1/4 -1/14 -1/4 0
+13 1 1 7/26 1/4 7/26 1/4 0
+13 -1 1 7/26 -1/4 -7/26 -1/4 0
+101 1 1 95/202 1/4 95/202 1/4 0
+101 -1 1 95/202 -1/4 -95/202 -1/4 0
+oriented AB test, q twist Re Im, ideal balanced plus with theta=pi/2
+1 1j 0 1 0
+1 (-0-1j) 0 -1 1
+2 1j -1 0 1/2
+2 (-0-1j) -1 0 1/2
+unit contrast finite energy unsat
+initial energy five unsat
+zero shift sat
+phase pair sat
+two charges discriminate unsat
+outcome positivity unsat
+axial aliases sat
+cone Jacobian unsat
+deficit tangent unsat
+tail ratio unsat
+battery overlap unsat

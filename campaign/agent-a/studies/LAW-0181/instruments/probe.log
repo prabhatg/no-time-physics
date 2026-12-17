@@ -1,0 +1,29 @@
+gap 0.0411118764 period 152.831392 rms 0.0857999 max 0.2408135
+rms gate True
+monitor cross-check and norm OK
+snapshot 1 0 10 10 0.003726869 6.00000 0.0000%
+monitor 0 1 0 peak 8 90th unreached success 0.00470843
+monitor 0 1 -2 peak 7 90th unreached success 0.00093848
+monitor 0 4 0 peak 8 90th unreached success 0.01162673
+monitor 0 4 -2 peak 12 90th unreached success 0.03388559
+snapshot 1 1 13 13 0.042129294 7.78926 29.8210%
+monitor 1 1 0 peak 10 90th unreached success 0.02051538
+monitor 1 1 -2 peak 7 90th unreached success 0.00070831
+monitor 1 4 0 peak 12 90th unreached success 0.05047532
+monitor 1 4 -2 peak 8 90th unreached success 0.04687579
+snapshot 1 2 13 13 0.042129294 7.78926 29.8210%
+return 1 snapshot(t=1) 0.923553031 monitored survival at 80 0.067223461
+snapshot 2 0 38 38 0.000565665 22.93694 91.1412%
+snapshot 2 1 26 26 0.005843203 15.68609 30.7175%
+snapshot 2 2 26 26 0.005843203 15.68609 30.7175%
+return 2 snapshot(t=1) 0.923553031 monitored survival at 80 0.067223461
+snapshot 4 0 78 35 0.000078947 47.16400 96.5167%
+snapshot 4 1 59 57 0.001474037 35.71100 48.7958%
+snapshot 4 2 59 57 0.001474037 35.71100 48.7958%
+return 4 snapshot(t=1) 0.923553031 monitored survival at 80 0.067223461
+work 64 0.0 5.94987550 6.01728714 0.90893191
+work 64 0.5 5.95216226 6.01830580 1.20802449
+work 128 0.0 5.97971356 6.04594556 0.92845034
+work 128 0.5 5.98196916 6.04695072 1.23265942
+work 256 0.0 5.98299333 6.04910781 0.93066662
+work 256 0.5 5.98524538 6.05011143 1.23545171

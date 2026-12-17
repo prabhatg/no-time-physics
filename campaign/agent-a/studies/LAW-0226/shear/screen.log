@@ -1,0 +1,10 @@
+numeric massless rational L,b,p3,attenuation@1 0.09779924823 1.387106027 0.2624154987 0.00793642972
+bracket, high-Q stiffness, p3 [0.0977992482 +/- 3.98e-11] [1.3871060273 +/- 9.01e-11] [0.2624154987 +/- 2.31e-11]
+numeric massless exponential L,b,p3,attenuation@1 0.07708629162 1.484802139 0.2803222868 2.323408849e-06
+numeric gapped subset rational L,b,p3,attenuation@1 0.1113782363 1.351483937 0.2436073615 0.01004331067
+bracket, high-Q stiffness, p3 [0.1113782363 +/- 3.36e-11] [1.3514839372 +/- 6.06e-11] [0.2436073615 +/- 1.33e-11]
+charged matter R,H,screened H 31.99980774 62.78937126 0.6306131623
+numeric gapped subset exponential L,b,p3,attenuation@1 0.08732532406 1.46619342 0.2612011397 1.063423673e-05
+charged matter R,H,screened H 31.99980774 62.78937126 0.0006677170379
+inverse alpha, charged Dirac only [5.3743775316 +/- 4.37e-11]
+charged Dirac pressure / photon pressure at T=1/8 36.25272367

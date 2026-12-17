@@ -1,0 +1,3 @@
+# Conditional bridge after the two-target fits
+
+Use the rational spectral response only. Distinguish its suppression scale λ in squared cutoff units from L=log R of the geometric experiment. Under a scalar transverse propagator replacement in the primary disk-smoothed eikonal, bound the maximum added potential for all impact parameters. Use a uniform radius d=.01a or .05a disk, a=10⁶,10⁹,10¹²,10¹⁵,10¹⁸ in Planck lengths, χ=π/3, R=2,4,8,16,64 and the two mass panels. Forecast a sub-1% additive change relative to ideal visibility .5, even at minimum aperture. Do not infer stability of derivatives or of the full metric. Keep the third-point failure.

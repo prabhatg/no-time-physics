@@ -1,0 +1,3 @@
+# After scoring first insertions
+
+Use a transverse static metric ripple coupling directly to the yy vertex with amplitude ε cos(kx), Q=k². Keep longitudinal P=0,5,6,8 and every successful calibration of the primary action. The first-order transverse ambiguity is invisible to diagonal elastic probes. Predict a negative ε² difference of ground mass squared through the virtual higher channel and a nonzero difference of normalized shifts at Q=1/4,1,4 even allowing one extra Q² contact. Check the energy shifts against the matrix inverse and the extracted scalar excited pole. This is exploratory and assumes the same local covariant action through quadratic order except for the stated curvature operators.

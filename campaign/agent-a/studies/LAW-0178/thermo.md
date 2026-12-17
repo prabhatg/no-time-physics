@@ -1,0 +1,3 @@
+# Thermodynamic extension
+
+**CONDITIONAL.** For the same Gaussian state compare two candidate energy assignments in return-phase units, the return logarithm ω and the low-frequency calibrated invariant charge 2Ω. Both agree at small q and fix the vacuum. Compare thermal energy density on 256³ minus harmonics with the two-polarization blackbody coefficient π²/(15 v³) at v=1/2. Require each within 5% at T=.04 but test discrimination at T=.2. Record zero-point offsets. Check whether an exact density-independent local quadratic generator could fix the ambiguity. Include static sources in Gauss and work balance. Treat all temperatures, redshifts and gravity matching as conditional, with no matter clock or Newton calibration assumed.

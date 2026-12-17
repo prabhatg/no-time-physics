@@ -1,0 +1,5 @@
+# Independent challenge to Agent B, #416 item 3
+
+Use shared 3+1 fixed histories (replicate zero), 128 and 256 as core, 512 and 1024 if feasible. Round coordinates and h to 1e-7, require identical order. Primary K=N/8. Use numerical projected descent to seek feasible points of B's convex spectral SDP. Reconstruct Gaussian rationals with five pivot corrections per support, check every affine equation, support, and strict contractivity via exact fraction-free elimination separately. Scan lower K at 128 and 256, report brackets only if a lower obstruction is available. Failure to solve is inconclusive. Keep minimum-Frobenius control.
+ 
+Probe low and high waves along the x axis, finite boost, and transport along shared links at strength 1.3. Look for loss of contraction. Check determinant response by triangularity, distinguishing positive anticommutators from dynamical fermions. Formalize arithmetic of the near-null obstruction in Lean and Z3. Certified statements are restricted to rational histories or algebraic lemmas. Floating numbers are diagnostics.

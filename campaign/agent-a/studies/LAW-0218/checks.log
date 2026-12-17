@@ -1,0 +1,24 @@
+site normalizer, ordinary normalizer, mean density, long-distance relative covariance [0.396825396825 +/- 3.97e-13] [0.353846153846 +/- 1.54e-13] [1.83657552177 +/- 6.66e-13] [3.66698035503 +/- 4.15e-13]
+one hop saturated C, weight [0.756805933525 +/- 6.53e-13] [0.210298223153 +/- 2.60e-13]
+joint density constant, mean count, diagonal cost [1.72305582965 +/- 5.52e-12] [9.71764537125 +/- 7.11e-12] [0.0147007981254 +/- 2.82e-14]
+all-turn cap C, product floor 16,64,256 bins [926.390052884 +/- 6.04e-10] [0.000539729456770 +/- 5.82e-16] [0.00863567130831 +/- 8.65e-15] [0.138170740933 +/- 9.84e-14]
+j s mean P_floor P_cap P_floor/s² diagonal cost 1 0.500000000000 [2.88907325414 +/- 1.49e-12] [0.000274339877898 +/- 4.76e-16] [0.720000000000 +/- 1e-17] [0.00109735951159 +/- 1.11e-15] [0.0123618484450 +/- 4.11e-14]
+j s mean P_floor P_cap P_floor/s² diagonal cost 4 0.0625000000000 [0.0759191044629 +/- 6.49e-14] [7.20910687141e-6 +/- 8.20e-18] [0.0189201693432 +/- 8.58e-15] [0.00184553135908 +/- 3.06e-15] [0.00735039906271 +/- 4.07e-15]
+j s mean P_floor P_cap P_floor/s² diagonal cost 8 0.00390625000000 [0.000593118003616 +/- 4.46e-16] [5.63211474329e-8 +/- 5.47e-20] [0.000147813822994 +/- 1.84e-16] [0.00369106271816 +/- 6.12e-15] [0.00367519953136 +/- 6.36e-15]
+j s mean P_floor P_cap P_floor/s² diagonal cost 16 1.52587890625e-5 [3.62010500254e-8 +/- 1.78e-20] [3.43757003375e-12 +/- 3.50e-24] [9.02183978234e-9 +/- 2.54e-21] [0.0147642508727 +/- 4.92e-14] [0.000918799882839 +/- 5.88e-16]
+j s mean P_floor P_cap P_floor/s² diagonal cost 32 [2.32830643654e-10 +/- 1.31e-22] [1.34859420454e-16 +/- 3.01e-28] [1.28059462970e-20 +/- 1.11e-32] [3.36089722154e-17 +/- 1.96e-29] [0.236228013963 +/- 5.86e-13] [5.74249926774e-5 +/- 5.36e-17]
+j s mean P_floor P_cap P_floor/s² diagonal cost 64 [5.42101086243e-20 +/- 2.48e-32] [1.87155042094e-33 +/- 3.00e-45] [1.77718205388e-37 +/- 1.87e-49] [4.66418184844e-34 +/- 3.24e-46] [60.4743715744 +/- 3.37e-11] [2.24316377646e-7 +/- 3.04e-19]
+conditional second cost unsat
+cap low thinning unsat
+cap high thinning unsat
+G(1) lower, upper, magnitude of smooth J at sigma=1 [0.041196332477 +/- 6.67e-13] [0.041196367420 +/- 4.13e-13] [0.00163915 +/- 1.39e-9]
+unit endpoint omitted three-step coefficient M4/(64 pi) [0.000179623399154 +/- 6.39e-16]
+dark, phase flip, separate and common transmission products [0.00229563397626 +/- 2.79e-15] [0.0671914877333 +/- 1.10e-14] [0.0341655476564 +/- 5.44e-15] 0.0625000000000
+diagonal trace fourth moment 19/81
+two output charge balance unsat
+first-site amplitude center, tail cap, compressed maximum and full minimum at e=.01 [7.2798621648e-5 +/- 5.02e-16] [6.3622234994e-6 +/- 4.08e-17] [1.9986405602e-5 +/- 2.22e-16] [4.6449992547e-5 +/- 3.64e-16]
+normalized compressed cap and full floor [0.012193152397 +/- 1.28e-13] [0.028337829665 +/- 3.83e-13]
+finite fringe separation unsat
+selected mixture c, c/sqrt(lambda), bias of unit amplitude [0.936237740310 +/- 6.44e-13] [0.690846796352 +/- 6.02e-13] [1.23709090909 +/- 2.05e-12]
+weighted selected pair statistic / Nmean^1.5, single massless channel [0.0849796713107 +/- 9.30e-15]
+fixed or ensemble calibrated, scale mismatch r=.5 vs 1 [0.707106781187 +/- 4.53e-13] [0.636363636364 +/- 3.64e-13] 0.250000000000 [0.961621499911 +/- 8.96e-14]

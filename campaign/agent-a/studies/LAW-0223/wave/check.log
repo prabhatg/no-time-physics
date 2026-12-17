@@ -1,0 +1,14 @@
+deficit unsat
+no joint match unsat
+gain exceeds one unsat
+positive ramp unsat
+causal rational identity unsat
+overshoot unsat
+stationary density ambiguity with unknown rate unsat
+filter 1 1 - D
+filter 2 D*u - D - u + 1
+filter 3 -D*u**2 + 2*D*u - D + u**2 - 2*u + 1
+filter 4 D*u**3 - 3*D*u**2 + 3*D*u - D - u**3 + 3*u**2 - 3*u + 1
+q=.001 J lower [2.05468148020500 +/- 2.52e-15]
+common vertices denominator unsat
+maximum c and cR [0.0150871331038716 +/- 4.26e-17] [0.875681037821420 +/- 6.52e-16]

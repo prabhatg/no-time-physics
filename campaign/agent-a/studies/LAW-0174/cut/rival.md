@@ -1,0 +1,3 @@
+# Post-score loopholes
+
+**CONDITIONAL.** To test whether local response can be replaced by a single common pulse, take one copy of a w=1 and w=−9 port pair with perfectly correlated occupations (9j,j) at uniform j over 53 bits. Compare vacuum-normalized visibility under common and independent π/9 perturbations. For an approximate fixed-angle test at c=4/√6 try uniform occupation along the first 53-bit arithmetic progression with stride q from continued fractions of c/(2π) satisfying q>10²². Expect at least .99 visibility at the calibrated setting including |w|≤16, at enormous occupation cost. No area law or causal preparation assumed. These are rival calibrations, outside the initial protocol.

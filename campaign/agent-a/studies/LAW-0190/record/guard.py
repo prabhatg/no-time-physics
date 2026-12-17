@@ -1,0 +1,20 @@
+import z3 as z
+a,b,c,d,e,f,g,k,l,m,o,r,s,t,u,v,w,x,y=z.Reals("a b c d e f g k l m o r s t u v w x y")
+def test(name,expr,goal=z.unsat):
+    solver=z.Solver()
+    solver.add(expr)
+    q=solver.check()
+    print(name,q)
+    assert q==goal
+test("unitary",d*d+l*l+u*u+2*u*l!=d*d+(u+l)**2)
+test("tag",z.And(s>=0, y<=s,y>=-s,z.Or(s+y<0,s-y<0,(s+y)+(s-y)!=2*s)))
+test("center",(a*(x+y)-(a*y+b*x))*y!=((a*y+b*x)-b*(x+y))*x)
+test("pole",z.And(g>0,d>0,r*g*g*d==1,r<=0))
+test("convexity", ((2-c)**2-1)*c*(2+c)-3*(1-c*c)!=(1-c)**2*(c*c-3))
+test("margin",z.And(m>0,100*m<=1,c>=z.RealVal('.92'),c<=1,1-c<=8*m,4*m*c*(2+c)-3*(1-c)**2<=0))
+test("continuum slope",z.And(16>e,e>o,o>0,2*e*(16-e)-(e-o)*(16-2*e)<=0))
+test("duration",z.And(u>=0,l>=0,(u+l)**2<4*u*l))
+test("selection",z.And(t>=0,t<=1, r<=1,r>=0, c>=0,c<=1, t*r+(1-t)*c>t*r+1-t))
+test("gain mimic",z.And(0<x,x<1,0<y,y<1,r!=t,r>0,r<1,t>0,t<1,r*x==t*y),z.sat)
+test("scale mimic",z.And(e>0,e<1,b>1,e*b==1),z.sat)
+test("uncalibrated phase",z.And(x==2,y==5,x+u==y+v),z.sat)

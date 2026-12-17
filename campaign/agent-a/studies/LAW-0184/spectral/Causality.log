@@ -1,0 +1,3 @@
+'Causality.envelope' depends on axioms: [propext]
+'Causality.foldPair' depends on axioms: [propext, Quot.sound]
+'Causality.bands' depends on axioms: [propext, Quot.sound]

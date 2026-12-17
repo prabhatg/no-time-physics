@@ -1,0 +1,3 @@
+# First-site fringe after the two-step endpoint construction
+
+For the timelike unit chord compare the endpoint-equivalent signed rule and the full mass-insertion representation under a multiplicative cos(2πz) at the first interior vertex only. The calibrated two-step rule should vanish. Expect a strictly positive result for the full series from the first surviving three-step term times 4/π², even allowing either sign for all higher terms. Test a finite error in the phase setting. The sensitivity to first-site labels and source preparation is part of the cost. No physical detector or universal interaction vertex assumed.

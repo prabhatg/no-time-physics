@@ -1,0 +1,3 @@
+# Additional controls following review of PR #430
+
+The preliminary floating estimates were already available when this was added. For every binding use the exact Galilean B0/K and the illustrative 2.2–2.9 range reported by Agent B. Also compare an instantaneous tight-binding two-body contact at matched M=C0, C1 and E0 in the same box. This removes an important confounder specific to a small ring. The first moving momentum has two degenerate equal-cost allocations, while rest has only one. Use every split with a bare kinetic w_n=M+(C1−M)(1−cos(nπ/2)), fit the attractive contact to B0 only, then predict B2. Report fractional difference at 1% and 10%. Exploratory. No changes to the primary score.

@@ -1,0 +1,3 @@
+# Exploratory after the initial gate
+
+Hold a fourth detector setting after finding the three-step exclusion. Try all two-hop squares in [.51,.54], three-hop squares in [1.55,1.60] and total square in [3.35,3.45]. Forecast each consecutive triple feasible at the central chords, the four-step test empty by the cross ratio, and strictly positive continuum mass at fixed total endpoint. Try an explicit lower bound from pair decays and angular caps. Also compute the earlier three-step gate by integrating the exact angular phase space and bound contamination from smooth interiors. No detector sample is planned.

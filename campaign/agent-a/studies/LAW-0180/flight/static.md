@@ -1,0 +1,2 @@
+# After flight scores: static response in the same free sea
+Compare the two reflection-related ranges via the weak-source inverse of the static density kernel. Periodic L=32 and 64 with marks 8 and 16. Predict equality to 1e−9, report absolute deviations from six without required accuracy. Use 32 and 48 Legendre nodes on t in [0,∞) mapped by t=u/(1−u), [0,1]. Compare three resolved Fourier modes to direct sums within relative 1e−5 at 48 nodes and report errors without discarding misses.

@@ -1,0 +1,3 @@
+# Additional thermal sum rule after the electron test
+
+Using the inherited complex scalar measure dν, zero chemical potential and a common regulator prescription, test whether a temperature integral of vacuum-subtracted scalar pressure recovers the same inverse moment as the current, electric and magnetic loop tests in LAW-0221. Forecast ∫P(T)dT/T⁹ = 96 ζ(8) ∫dν(t)/t² /π² by separating the positive Bose series in p and inverse temperature. Verify the radial and thermal integrals, include a massless counterexample, bound bandwidth errors at T∈[.001,100] in tower units and evaluate base and tilt before interpreting any physical constraint. This is an exploratory extension with a new hypothesis, distinct from the electron comparison.

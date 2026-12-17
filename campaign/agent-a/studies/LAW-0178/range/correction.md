@@ -1,0 +1,1 @@
+Pre-score correction. Subtracting x from (1,1,1) gives squared separation three from (1,0,0). To test the intended planar diagonal of squared size two, use (0,1,0) as third destination instead. This preserves the denominator. The contact path length should be two.

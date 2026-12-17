@@ -1,0 +1,3 @@
+# Exact species convention after the first moments
+
+The initial moment outputs use two complex scalars plus one naive Dirac for balanced coefficients. Convert to a single staggered fermion by a parity-dependent on-site Clifford basis and retain one spin component. Check whether four copies of the resulting positive determinant equal the naive one, including the symmetric frame perturbation. Count Weyl orientations in the folded zone, and give all balanced gravity coefficients per smallest integer staggered combination. Check the photon integrals independently on a fine periodic mesh, and the gravity slopes directly with nonzero external frequencies and momenta. These are verification tests after opening the first table.

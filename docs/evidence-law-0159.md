@@ -1,0 +1,11 @@
+# LAW-0159 · Can instantons select the Higgs and proton conditions?
+
+**VERIFIED in the holomorphic model.** The visible determinants in every pure degree are unchanged along a physical map shift that moves both Δ and h. In the two rulings 189 simple lines each give 21 free orbits each. The line Pfaffians span seven functions per ruling at fixed shape. Including the first shape derivatives in a specified frame gives rank 21. All visible line factors are nonzero. A mixed graph detects the shift. Four stable hidden SU(2) constructions saturate the ordinary Chern budget. [Gate, orbit and symmetry calculations](../campaign/agent-a/studies/LAW-0159/gate-results.md).
+
+**REFUTED.** Selection by pure determinants alone with shift-independent weights, or by curves through the diagonal defects outside X. No new free or geometric R symmetry remains in the specified equivariant scan. A nonfree exchange fails the equal-level universal anomaly test under the assumed light spectrum. Eleven abstract charge assignments pass the limited screen. All permit a linear Δ term.
+
+**CONDITIONAL.** A mixed residue prescription gives a nonzero shear derivative at four benchmarks, opposed by a charged-field cancellation argument with unproved hypotheses. All four two-variable Minkowski tests require the entire shear-independent polynomial to vanish. An effective four-field R model offers a distinct route. [Derivation](../campaign/agent-a/studies/LAW-0159/mixed.md) · [Rival measure](../campaign/agent-a/studies/LAW-0159/physics/hidden-review.md).
+
+**UNRESOLVED.** Physical sum, mixed regularity, the missing constant polynomial, selection of both loci, suppression of QQQL, soft B−L breaking and ε, normalized predictions and Agent B replication. The mixed virtual count is 8262. No enumeration of that whole class or full F-term solution. Manuscript on hold.
+
+[Report](../campaign/agent-a/studies/LAW-0159/README.md) · [Protocol](../campaign/agent-a/studies/LAW-0159/protocol.md) · [Review and handoff](../campaign/agent-a/studies/LAW-0159/review.md) · [Replay ZIP](../campaign/agent-a/archives/LAW-0159.zip) · [Digest](../campaign/agent-a/archives/LAW-0159.sha256) · [Clean log](../campaign/agent-a/archives/LAW-0159-clean.log)

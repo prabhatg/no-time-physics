@@ -1,0 +1,22 @@
+opposite speeds rank loss sat
+[('u', '1/2'), ('v', '-1/2')]
+unequal speed squares unsat
+pressure alias sat
+[('a', '0'), ('b', '1/3'), ('x', '1'), ('y', '2')]
+scalar fake sat
+[('a', '1/6'), ('x', '1'), ('y', '2')]
+flat massive divergence unsat
+missing conservation sat
+[('a', '1'), ('x', '1'), ('y', '0')]
+static trace diagnostic unsat
+effective fluid mimics curvature ratio sat
+[('w', '970024484579/3000000000000')]
+two hidden fractions sat
+[('a', '1/10'), ('b', '2/5')]
+traceless fluid optical null unsat
+18 expanding identities pass
+echo discrepancy 1 [0.096809380072429382636531069999167799 +/- 5.31e-37]
+echo discrepancy 2 [2.405774253795550541556e-15 +/- 4.29e-37]
+G radius_m mass_kg gate_s 1e-12 1.616255e-29 2.1764343098291583e-09 4.3129970934759146e-38
+G radius_m mass_kg gate_s 1e-50 1.616255e-10 21764343098.291584 4.3129970934759144e-19
+G radius_m mass_kg gate_s 1e-60 1.6162550000000003e-05 2176434309829158.8 4.3129970934759146e-14

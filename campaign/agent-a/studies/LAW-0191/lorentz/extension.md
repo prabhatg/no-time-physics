@@ -1,0 +1,3 @@
+# State follow-up
+
+After the positive Gaussian control, ask why an imposed Sorkin–Johnston covariance cannot simply be propagated by varying the connection with a fixed driving covariance. Test the exact full-rank obstruction in real zero field. Compare a transported pair of positive covariances supplied by diagonal symmetric noise and a connection-dependent commutator on all 36 3+1 histories at N through 512. Demand Ward and commutator errors below 1e−8 relative, verify positivity by norm domination and check linear scaling of the retarded bubble after doubling noise. The preliminary state.csv already uses the positive spectral part at zero field. Do not identify this extra state input with the no-state determinant.

@@ -1,0 +1,271 @@
+case L N start plaquette err ESS 2 4 -1 1 0 1
+q P0 V0 P1 V1 P2 V2 log01 log12 1 0.1918186 1 0.04233854 1 0.03689507 1 1.510852 0.1376199
+block4-jackknife 0 0 0 0 0 0 0 0
+fail P0 P1 P2 order01 order12 logconvex 0 0 0 0 0 0
+raw modular0 modular1 inf inf
+bounds successWorkLow high perSuccessLow totalHigh 0.005443472 0.09408815 0.1285701 1.083333
+d survival loss conditional incident nats 0 0.03297329 0.9670267 1 0.03297329 0.890826
+d survival loss conditional incident nats 8 0.0264863 0.9735137 0.1312135 0.003475359 0.9145806
+q P0 V0 P1 V1 P2 V2 log01 log12 2 0.2257165 1 0.01848861 1 0.0146256 1 2.502124 0.234382
+block4-jackknife 0 0 0 0 0 0 0 0
+fail P0 P1 P2 order01 order12 logconvex 0 0 0 0 0 0
+raw modular0 modular1 inf inf
+bounds successWorkLow high perSuccessLow totalHigh 0.003863019 0.1107153 0.2089404 1.083333
+d survival loss conditional incident nats 0 0.01439895 0.9856011 1 0.01439895 0.7950143
+d survival loss conditional incident nats 8 0.01156618 0.9884338 0.1312135 0.001517638 0.8053876
+case L N start plaquette err ESS 2 4 0 0.8644992 0.00110459 29.77572
+q P0 V0 P1 V1 P2 V2 log01 log12 1 0.4570868 0.6742419 0.001576807 0.9952287 0.0001447725 0.9793827 5.669471 2.387994
+block4-jackknife 0.0003094707 0.009060342 0.0001291849 0.003572446 3.819105e-05 0.01873345 0.0830749 0.2029151
+fail P0 P1 P2 order01 order12 logconvex 0 0 0 0 0 0
+raw modular0 modular1 1.63696 6.035894
+bounds successWorkLow high perSuccessLow totalHigh 0.001432035 0.2242038 0.9081863 1.083333
+d survival loss conditional incident nats 0 0.001228019 0.998772 0.9952287 0.001222159 0.7057507
+d survival loss conditional incident nats 8 0.0009864248 0.9990136 0.1305874 0.0001288147 0.7066149
+q P0 V0 P1 V1 P2 V2 log01 log12 2 0.1821529 0.2110263 1.256598e-06 0.9980377 1.606376e-08 0.9243323 11.88419 4.359598
+block4-jackknife 0.001090111 0.01031215 2.21135e-07 0.05712677 7.407758e-09 0.02886513 0.1766254 0.358635
+fail P0 P1 P2 order01 order12 logconvex 0 0 0 0 0 0
+raw modular0 modular1 0.4284905 6.925824
+bounds successWorkLow high perSuccessLow totalHigh 1.240535e-06 0.08934709 0.9872165 1.083333
+d survival loss conditional incident nats 0 9.786398e-07 0.999999 0.9980377 9.767194e-07 0.6931662
+d survival loss conditional incident nats 8 7.861074e-07 0.9999992 0.130956 1.029455e-07 0.6931669
+case L N start plaquette err ESS 2 4 1 0.864527 0.001064176 30.01981
+q P0 V0 P1 V1 P2 V2 log01 log12 1 0.4542158 0.6935718 0.0008297575 0.9841188 7.368146e-06 0.9985355 6.305194 4.723967
+block4-jackknife 0.0003042245 0.009853302 5.041342e-05 0.007778124 1.843577e-06 0.0146194 0.06066183 0.2220863
+fail P0 P1 P2 order01 order12 logconvex 0 0 0 0 0 0
+raw modular0 modular1 1.709611 4.827797
+bounds successWorkLow high perSuccessLow totalHigh 0.0008223894 0.2227955 0.9911201 1.083333
+d survival loss conditional incident nats 0 0.0006462158 0.9993538 0.9841188 0.0006359531 0.7003316
+d survival loss conditional incident nats 8 0.0005190827 0.9994809 0.1291296 6.702897e-05 0.7007674
+q P0 V0 P1 V1 P2 V2 log01 log12 2 0.1734565 0.2371565 3.216175e-07 0.9010965 5.059611e-11 1.064483 13.19807 8.757244
+block4-jackknife 0.000823657 0.01476426 4.718027e-08 0.05606737 2.205764e-11 0.1448601 0.1476844 0.426321
+fail P0 P1 P2 order01 order12 logconvex 0 0 1 0 0 0
+raw modular0 modular1 0.4835179 2.956041
+bounds successWorkLow high perSuccessLow totalHigh 3.215669e-07 0.08508143 0.9998427 1.083333
+d survival loss conditional incident nats 0 2.50476e-07 0.9999997 0.9010965 2.25703e-07 0.6931525
+d survival loss conditional incident nats 8 2.011987e-07 0.9999998 0.118236 2.378892e-08 0.6931527
+case L N start plaquette err ESS 2 8 -1 1 0 1
+q P0 V0 P1 V1 P2 V2 log01 log12 1 0.3024928 1 0.05338139 1 0.03805499 1 1.734595 0.3384299
+block4-jackknife 0 0 0 0 0 0 0 0
+fail P0 P1 P2 order01 order12 logconvex 0 0 0 0 0 0
+raw modular0 modular1 inf inf
+bounds successWorkLow high perSuccessLow totalHigh 0.0153264 0.1271781 0.2871113 1.017857
+d survival loss conditional incident nats 0 0.04157347 0.9584265 1 0.04157347 0.9297087
+d survival loss conditional incident nats 8 0.03339452 0.9666055 0.1312135 0.004381811 0.9596591
+q P0 V0 P1 V1 P2 V2 log01 log12 2 0.2883328 1 0.01417692 1 0.007660347 1 3.0125 0.6155581
+block4-jackknife 0 0 0 0 0 0 0 0
+fail P0 P1 P2 order01 order12 logconvex 0 0 0 0 0 0
+raw modular0 modular1 inf inf
+bounds successWorkLow high perSuccessLow totalHigh 0.006516575 0.1212248 0.4596607 1.017857
+d survival loss conditional incident nats 0 0.011041 0.988959 1 0.011041 0.7750535
+d survival loss conditional incident nats 8 0.008868851 0.9911311 0.1312135 0.001163713 0.7830076
+case L N start plaquette err ESS 2 8 0 0.8656104 0.0002830481 20.74902
+q P0 V0 P1 V1 P2 V2 log01 log12 1 0.4580185 0.6952514 0.001950137 0.9953345 9.145198e-05 0.9987559 5.45901 3.059841
+block4-jackknife 0.0004180624 0.003711895 0.0001644686 0.006610206 1.610705e-05 0.01785717 0.08525856 0.09950342
+fail P0 P1 P2 order01 order12 logconvex 0 0 0 0 0 0
+raw modular0 modular1 1.716099 6.058375
+bounds successWorkLow high perSuccessLow totalHigh 0.001858685 0.1925664 0.9531048 1.017857
+d survival loss conditional incident nats 0 0.001518768 0.9984812 0.9953345 0.001511683 0.7083195
+d survival loss conditional incident nats 8 0.001219974 0.99878 0.1306013 0.0001593302 0.7093887
+q P0 V0 P1 V1 P2 V2 log01 log12 2 0.1856907 0.235989 2.047497e-06 0.9698356 5.409757e-09 0.9028401 11.41522 5.936169
+block4-jackknife 0.001533614 0.007876846 3.588278e-07 0.05428616 1.665489e-09 0.09770829 0.1791814 0.1805898
+fail P0 P1 P2 order01 order12 logconvex 0 0 0 0 0 0
+raw modular0 modular1 0.4810445 4.179042
+bounds successWorkLow high perSuccessLow totalHigh 2.042087e-06 0.07807062 0.9973579 1.017857
+d survival loss conditional incident nats 0 1.594592e-06 0.9999984 0.9698356 1.546492e-06 0.6931773
+d survival loss conditional incident nats 8 1.280881e-06 0.9999987 0.1272555 1.629991e-07 0.6931783
+case L N start plaquette err ESS 2 8 1 0.8623271 0.0007760706 30.91849
+q P0 V0 P1 V1 P2 V2 log01 log12 1 0.4554816 0.6787459 0.00102881 0.9717003 1.50271e-05 1.002102 6.092953 4.226303
+block4-jackknife 6.691771e-05 0.005890824 3.013576e-05 0.009328064 1.007223e-06 0.009366606 0.02918656 0.04208344
+fail P0 P1 P2 order01 order12 logconvex 0 0 1 0 0 1
+raw modular0 modular1 1.65357 4.2438
+bounds successWorkLow high perSuccessLow totalHigh 0.001013783 0.1914998 0.9853937 1.017857
+d survival loss conditional incident nats 0 0.000801238 0.9991988 0.9717003 0.0007785632 0.7018562
+d survival loss conditional incident nats 8 0.0006436067 0.9993564 0.1275002 8.205996e-05 0.7023742
+q P0 V0 P1 V1 P2 V2 log01 log12 2 0.1771244 0.2119263 4.854079e-07 0.8422205 9.151194e-11 0.9284526 12.80737 8.576275
+block4-jackknife 0.0002040844 0.01028581 4.902079e-08 0.04377448 2.209046e-11 0.1302479 0.1001417 0.1997787
+fail P0 P1 P2 order01 order12 logconvex 0 0 0 0 0 0
+raw modular0 modular1 0.4303747 2.457528
+bounds successWorkLow high perSuccessLow totalHigh 4.853164e-07 0.07446907 0.9998115 1.017857
+d survival loss conditional incident nats 0 3.78036e-07 0.9999996 0.8422205 3.183897e-07 0.6931551
+d survival loss conditional incident nats 8 3.036632e-07 0.9999997 0.1105107 3.355803e-08 0.6931553
+case L N start plaquette err ESS 2 12 -1 1 0 1
+q P0 V0 P1 V1 P2 V2 log01 log12 1 0.3447804 1 0.05303573 1 0.03396632 1 1.871942 0.4455963
+block4-jackknife 0 0 0 0 0 0 0 0
+fail P0 P1 P2 order01 order12 logconvex 0 0 0 0 0 0
+raw modular0 modular1 inf inf
+bounds successWorkLow high perSuccessLow totalHigh 0.01906941 0.1383683 0.3595578 1.007576
+d survival loss conditional incident nats 0 0.04130426 0.9586957 1 0.04130426 0.928531
+d survival loss conditional incident nats 8 0.03317828 0.9668217 0.1312135 0.004353437 0.9582874
+q P0 V0 P1 V1 P2 V2 log01 log12 2 0.2982913 1 0.01080442 1 0.004702692 1 3.318115 0.8318206
+block4-jackknife 0 0 0 0 0 0 0 0
+fail P0 P1 P2 order01 order12 logconvex 0 0 0 0 0 0
+raw modular0 modular1 inf inf
+bounds successWorkLow high perSuccessLow totalHigh 0.006101732 0.1197111 0.5647439 1.007576
+d survival loss conditional incident nats 0 0.008414494 0.9915855 1 0.008414494 0.7585226
+d survival loss conditional incident nats 8 0.006759071 0.9932409 0.1312135 0.0008868812 0.7645846
+case L N start plaquette err ESS 2 12 0 0.8658719 0.0005392342 28.72732
+q P0 V0 P1 V1 P2 V2 log01 log12 1 0.4590065 0.6838476 0.002321692 0.984503 0.0001307884 1.005253 5.286768 2.876471
+block4-jackknife 9.12405e-05 0.00701052 5.460063e-05 0.00625793 6.305291e-06 0.007242425 0.02336576 0.02573836
+fail P0 P1 P2 order01 order12 logconvex 0 0 1 0 0 1
+raw modular0 modular1 1.672612 4.852477
+bounds successWorkLow high perSuccessLow totalHigh 0.002190904 0.1842099 0.9436668 1.007576
+d survival loss conditional incident nats 0 0.001808135 0.9981919 0.984503 0.001780115 0.7108572
+d survival loss conditional incident nats 8 0.001452413 0.9985476 0.12918 0.0001876227 0.7120781
+q P0 V0 P1 V1 P2 V2 log01 log12 2 0.189451 0.2211842 2.823441e-06 0.9213773 9.001321e-09 1.055188 11.11393 5.74834
+block4-jackknife 0.0003880472 0.0103798 1.915378e-07 0.0377568 1.094103e-09 0.0816716 0.06648599 0.1101273
+fail P0 P1 P2 order01 order12 logconvex 0 0 1 0 0 1
+raw modular0 modular1 0.4498017 3.196137
+bounds successWorkLow high perSuccessLow totalHigh 2.81444e-06 0.07603104 0.9968119 1.007576
+d survival loss conditional incident nats 0 2.198898e-06 0.9999978 0.9213773 2.026015e-06 0.6931879
+d survival loss conditional incident nats 8 1.766299e-06 0.9999982 0.1208971 2.135404e-07 0.6931892
+case L N start plaquette err ESS 2 12 1 0.8645339 0.0003695695 31.01435
+q P0 V0 P1 V1 P2 V2 log01 log12 1 0.4534031 0.6864599 0.0006648263 0.9908042 3.262448e-06 0.9862791 6.525011 5.317048
+block4-jackknife 3.936107e-05 0.007042539 7.840534e-06 0.005718151 1.26944e-07 0.006014489 0.01175657 0.02886281
+fail P0 P1 P2 order01 order12 logconvex 0 0 0 0 0 0
+raw modular0 modular1 1.68246 5.377544
+bounds successWorkLow high perSuccessLow totalHigh 0.0006615638 0.1819611 0.9950928 1.007576
+d survival loss conditional incident nats 0 0.0005177672 0.9994822 0.9908042 0.0005130059 0.6990421
+d survival loss conditional incident nats 8 0.0004159045 0.9995841 0.1300068 5.407043e-05 0.6994
+q P0 V0 P1 V1 P2 V2 log01 log12 2 0.1712786 0.2198316 1.782742e-07 0.9735593 3.966093e-12 0.9452164 13.77548 10.7133
+block4-jackknife 9.953689e-05 0.01046476 8.265924e-09 0.03260928 7.580801e-13 0.06904296 0.04619051 0.1495995
+fail P0 P1 P2 order01 order12 logconvex 0 0 0 0 0 0
+raw modular0 modular1 0.4469584 4.312689
+bounds successWorkLow high perSuccessLow totalHigh 1.782702e-07 0.06873804 0.9999778 1.007576
+d survival loss conditional incident nats 0 1.388401e-07 0.9999999 0.9735593 1.35169e-07 0.6931502
+d survival loss conditional incident nats 8 1.115254e-07 0.9999999 0.1277441 1.424671e-08 0.6931503
+case L N start plaquette err ESS 3 4 -1 1 0 1
+q P0 V0 P1 V1 P2 V2 log01 log12 1 0.393543 1 0.05745954 1 0.04883152 1 1.924109 0.1627051
+block4-jackknife 0 0 0 0 0 0 0 0
+fail P0 P1 P2 order01 order12 logconvex 0 0 0 0 0 0
+raw modular0 modular1 inf inf
+bounds successWorkLow high perSuccessLow totalHigh 0.008628022 0.1930352 0.1501582 1.083333
+d survival loss conditional incident nats 0 0.04474954 0.9552505 1 0.04474954 0.9434294
+d survival loss conditional incident nats 8 0.03594575 0.9640542 0.1312135 0.004716567 0.9756679
+q P0 V0 P1 V1 P2 V2 log01 log12 2 0.2964963 1 0.00906308 1 0.00665793 1 3.487826 0.3084004
+block4-jackknife 0 0 0 0 0 0 0 0
+fail P0 P1 P2 order01 order12 logconvex 0 0 0 0 0 0
+raw modular0 modular1 inf inf
+bounds successWorkLow high perSuccessLow totalHigh 0.00240515 0.1454332 0.2653789 1.083333
+d survival loss conditional incident nats 0 0.007058334 0.9929417 1 0.007058334 0.7495868
+d survival loss conditional incident nats 8 0.005669715 0.9943303 0.1312135 0.0007439429 0.7546718
+case L N start plaquette err ESS 3 4 0 0.8647814 0.0004827127 31.18523
+q P0 V0 P1 V1 P2 V2 log01 log12 1 0.4555735 0.6692137 0.001165844 0.981638 6.705203e-05 0.9869579 5.968111 2.855732
+block4-jackknife 2.47237e-05 0.003112592 2.166218e-05 0.003307708 1.152287e-05 0.007225324 0.01856031 0.1536617
+fail P0 P1 P2 order01 order12 logconvex 0 0 0 0 0 0
+raw modular0 modular1 1.618635 4.681394
+bounds successWorkLow high perSuccessLow totalHigh 0.001098792 0.2234615 0.9424863 1.083333
+d survival loss conditional incident nats 0 0.0009079606 0.999092 0.981638 0.0008912886 0.7028503
+d survival loss conditional incident nats 8 0.0007293333 0.9992707 0.1288041 9.394113e-05 0.7034572
+q P0 V0 P1 V1 P2 V2 log01 log12 2 0.1771957 0.1958016 6.279756e-07 0.926557 2.784531e-09 0.9103741 12.55026 5.418422
+block4-jackknife 7.258677e-05 0.003671275 3.642551e-08 0.03317616 7.273263e-10 0.05613769 0.05806143 0.2172421
+fail P0 P1 P2 order01 order12 logconvex 0 0 0 0 0 0
+raw modular0 modular1 0.3967259 3.26698
+bounds successWorkLow high perSuccessLow totalHigh 6.25191e-07 0.08691553 0.9955659 1.083333
+d survival loss conditional incident nats 0 4.890679e-07 0.9999995 0.926557 4.531492e-07 0.6931572
+d survival loss conditional incident nats 8 3.928513e-07 0.9999996 0.1215767 4.776158e-08 0.6931575
+case L N start plaquette err ESS 3 4 1 0.8476459 0.0006337549 31.12603
+q P0 V0 P1 V1 P2 V2 log01 log12 1 0.4542477 0.5808038 0.0006205605 0.9272357 4.811796e-06 1.023204 6.595775 4.859553
+block4-jackknife 2.720877e-05 0.006229847 1.127048e-05 0.01031407 8.530534e-07 0.0141506 0.01815816 0.1670695
+fail P0 P1 P2 order01 order12 logconvex 0 0 1 0 0 1
+raw modular0 modular1 1.32735 3.276616
+bounds successWorkLow high perSuccessLow totalHigh 0.0006157487 0.2228112 0.992246 1.083333
+d survival loss conditional incident nats 0 0.000483293 0.9995167 0.9272357 0.0004481265 0.6987538
+d survival loss conditional incident nats 8 0.0003882125 0.9996118 0.1216658 4.723218e-05 0.6990269
+q P0 V0 P1 V1 P2 V2 log01 log12 2 0.1734943 0.1343528 1.636905e-07 0.8212539 1.301506e-11 1.555039 13.87368 9.439626
+block4-jackknife 7.380743e-05 0.007403369 1.453099e-08 0.08028422 6.242876e-12 0.3809383 0.08694023 0.4669182
+fail P0 P1 P2 order01 order12 logconvex 0 0 1 0 0 1
+raw modular0 modular1 0.2703402 2.321314
+bounds successWorkLow high perSuccessLow totalHigh 1.636775e-07 0.08509997 0.9999205 1.083333
+d survival loss conditional incident nats 0 1.274823e-07 0.9999999 0.8212539 1.046954e-07 0.69315
+d survival loss conditional incident nats 8 1.024021e-07 0.9999999 0.1077596 1.103481e-08 0.6931501
+case L N start plaquette err ESS 3 8 -1 1 0 1
+q P0 V0 P1 V1 P2 V2 log01 log12 1 0.4414255 1 0.03909036 1 0.02638219 1 2.424133 0.3931866
+block4-jackknife 0 0 0 0 0 0 0 0
+fail P0 P1 P2 order01 order12 logconvex 0 0 0 0 0 0
+raw modular0 modular1 inf inf
+bounds successWorkLow high perSuccessLow totalHigh 0.01270817 0.1855901 0.3250972 1.017857
+d survival loss conditional incident nats 0 0.0304436 0.9695564 1 0.0304436 0.8788458
+d survival loss conditional incident nats 8 0.02445429 0.9755457 0.1312135 0.003208732 0.900778
+q P0 V0 P1 V1 P2 V2 log01 log12 2 0.2693285 1 0.002855386 1 0.001321981 1 4.546725 0.7700756
+block4-jackknife 0 0 0 0 0 0 0 0
+fail P0 P1 P2 order01 order12 logconvex 0 0 0 0 0 0
+raw modular0 modular1 inf inf
+bounds successWorkLow high perSuccessLow totalHigh 0.001533405 0.1132347 0.5370219 1.017857
+d survival loss conditional incident nats 0 0.002223777 0.9977762 1 0.002223777 0.7142357
+d survival loss conditional incident nats 8 0.001786283 0.9982137 0.1312135 0.0002343843 0.7158378
+case L N start plaquette err ESS 3 8 0 0.8649821 0.0005016565 30.39345
+q P0 V0 P1 V1 P2 V2 log01 log12 1 0.4555037 0.6717232 0.001140924 0.9771831 2.701682e-05 0.9987463 5.989566 3.743134
+block4-jackknife 2.316381e-05 0.003598675 1.372133e-05 0.005216594 5.407746e-07 0.001601039 0.01201848 0.01054133
+fail P0 P1 P2 order01 order12 logconvex 0 0 0 0 0 0
+raw modular0 modular1 1.627753 4.461928
+bounds successWorkLow high perSuccessLow totalHigh 0.001113907 0.1915091 0.9763202 1.017857
+d survival loss conditional incident nats 0 0.0008885522 0.9991114 0.9771831 0.0008682782 0.7026766
+d survival loss conditional incident nats 8 0.0007137432 0.9992863 0.1282196 9.151585e-05 0.7032616
+q P0 V0 P1 V1 P2 V2 log01 log12 2 0.1769911 0.2070779 6.173563e-07 0.8763767 3.371898e-10 1.025969 12.56616 7.512555
+block4-jackknife 6.793518e-05 0.004624617 2.598753e-08 0.02103414 1.712239e-11 0.02009041 0.04209129 0.0260463
+fail P0 P1 P2 order01 order12 logconvex 0 0 1 0 0 1
+raw modular0 modular1 0.4202328 2.719859
+bounds successWorkLow high perSuccessLow totalHigh 6.170191e-07 0.07441303 0.9994538 1.017857
+d survival loss conditional incident nats 0 4.807976e-07 0.9999995 0.8763767 4.213598e-07 0.6931571
+d survival loss conditional incident nats 8 3.86208e-07 0.9999996 0.1149924 4.441099e-08 0.6931573
+case L N start plaquette err ESS 3 8 1 0.8642786 0.0003317885 30.44292
+q P0 V0 P1 V1 P2 V2 log01 log12 1 0.4548484 0.6734248 0.0009244523 0.9884426 1.093224e-05 0.997999 6.198518 4.437485
+block4-jackknife 2.022388e-05 0.00412455 9.52821e-06 0.002925803 3.094339e-07 0.004666019 0.01027822 0.02146896
+fail P0 P1 P2 order01 order12 logconvex 0 0 0 0 0 0
+raw modular0 modular1 1.633967 5.147785
+bounds successWorkLow high perSuccessLow totalHigh 0.00091352 0.1912336 0.9881744 1.017857
+d survival loss conditional incident nats 0 0.0007199641 0.99928 0.9884426 0.0007116433 0.7010438
+d survival loss conditional incident nats 8 0.0005783222 0.9994217 0.129697 7.500665e-05 0.701537
+q P0 V0 P1 V1 P2 V2 log01 log12 2 0.1751119 0.2112613 3.612023e-07 0.9600619 4.271125e-11 1.012794 13.0915 9.042731
+block4-jackknife 5.676628e-05 0.007070905 1.590259e-08 0.02412009 4.168063e-12 0.03678362 0.04399425 0.08899365
+fail P0 P1 P2 order01 order12 logconvex 0 0 0 0 0 0
+raw modular0 modular1 0.4289824 3.893402
+bounds successWorkLow high perSuccessLow totalHigh 3.611596e-07 0.07362294 0.9998818 1.017857
+d survival loss conditional incident nats 0 2.813046e-07 0.9999997 0.9600619 2.700699e-07 0.6931531
+d survival loss conditional incident nats 8 2.259622e-07 0.9999998 0.1259731 2.846515e-08 0.6931533
+case L N start plaquette err ESS 3 12 -1 1 0 1
+q P0 V0 P1 V1 P2 V2 log01 log12 1 0.4514207 1 0.03078786 1 0.01794883 1 2.685279 0.5395956
+block4-jackknife 0 0 0 0 0 0 0 0
+fail P0 P1 P2 order01 order12 logconvex 0 0 0 0 0 0
+raw modular0 modular1 inf inf
+bounds successWorkLow high perSuccessLow totalHigh 0.01283903 0.1811655 0.4170161 1.007576
+d survival loss conditional incident nats 0 0.02397761 0.9760224 1 0.02397761 0.8468864
+d survival loss conditional incident nats 8 0.01926039 0.9807396 0.1312135 0.002527222 0.8641604
+q P0 V0 P1 V1 P2 V2 log01 log12 2 0.2551919 1 0.001571902 1 0.0005418802 1 5.089729 1.064997
+block4-jackknife 0 0 0 0 0 0 0 0
+fail P0 P1 P2 order01 order12 logconvex 0 0 0 0 0 0
+raw modular0 modular1 inf inf
+bounds successWorkLow high perSuccessLow totalHigh 0.001030022 0.1024144 0.6552711 1.007576
+d survival loss conditional incident nats 0 0.001224199 0.9987758 1 0.001224199 0.7056958
+d survival loss conditional incident nats 8 0.0009833565 0.9990166 0.1312135 0.0001290296 0.7065778
+case L N start plaquette err ESS 3 12 0 0.8653657 0.0003725985 30.22204
+q P0 V0 P1 V1 P2 V2 log01 log12 1 0.455576 0.6750796 0.001163166 0.9815121 2.84009e-05 1.001832 5.970417 3.712481
+block4-jackknife 1.146489e-05 0.002419537 9.344049e-06 0.003300114 3.379329e-07 0.002678383 0.008016591 0.005695203
+fail P0 P1 P2 order01 order12 logconvex 0 0 1 0 0 1
+raw modular0 modular1 1.640036 4.674498
+bounds successWorkLow high perSuccessLow totalHigh 0.001134765 0.1828331 0.9755831 1.007576
+d survival loss conditional incident nats 0 0.0009058749 0.9990941 0.9815121 0.0008891272 0.7028309
+d survival loss conditional incident nats 8 0.0007276579 0.9992723 0.1287876 9.371331e-05 0.7034362
+q P0 V0 P1 V1 P2 V2 log01 log12 2 0.177202 0.2087198 6.350051e-07 0.92392 3.718974e-10 0.985885 12.53917 7.44277
+block4-jackknife 3.404669e-05 0.003421273 2.056641e-08 0.01387784 1.574141e-11 0.01264121 0.03221911 0.0172381
+fail P0 P1 P2 order01 order12 logconvex 0 0 0 0 0 0
+raw modular0 modular1 0.423665 3.230335
+bounds successWorkLow high perSuccessLow totalHigh 6.346332e-07 0.07111523 0.9994143 1.007576
+d survival loss conditional incident nats 0 4.945425e-07 0.9999995 0.92392 4.569177e-07 0.6931573
+d survival loss conditional incident nats 8 3.972488e-07 0.9999996 0.1212307 4.815877e-08 0.6931576
+case L N start plaquette err ESS 3 12 1 0.858852 0.0004523069 30.07075
+q P0 V0 P1 V1 P2 V2 log01 log12 1 0.4546688 0.6297416 0.0008076573 0.9407778 7.371158e-06 0.9667233 6.333187 4.696563
+block4-jackknife 1.429145e-05 0.00393771 4.008404e-06 0.00317446 5.552917e-08 0.00344576 0.004942394 0.009567088
+fail P0 P1 P2 order01 order12 logconvex 0 0 0 0 0 0
+raw modular0 modular1 1.481976 3.489548
+bounds successWorkLow high perSuccessLow totalHigh 0.0008002861 0.182469 0.9908734 1.007576
+d survival loss conditional incident nats 0 0.0006290041 0.999371 0.9407778 0.0005917531 0.7002168
+d survival loss conditional incident nats 8 0.0005052572 0.9994947 0.1234427 6.237032e-05 0.7005866
+q P0 V0 P1 V1 P2 V2 log01 log12 2 0.174625 0.1675081 2.704193e-07 0.7747517 1.435559e-11 0.6358282 13.37818 9.843589
+block4-jackknife 3.85879e-05 0.005149113 2.462689e-09 0.02414914 1.46222e-12 0.06290532 0.009052131 0.1027564
+fail P0 P1 P2 order01 order12 logconvex 0 0 0 0 0 0
+raw modular0 modular1 0.3382034 2.064212
+bounds successWorkLow high perSuccessLow totalHigh 2.704049e-07 0.07008105 0.9999469 1.007576
+d survival loss conditional incident nats 0 2.106028e-07 0.9999998 0.7747517 1.631648e-07 0.6931518
+d survival loss conditional incident nats 8 1.691699e-07 0.9999998 0.1016578 1.719745e-08 0.6931518
+failed-rows P0 P1 P2 order01 order12 logconvex 0 0 8 0 0 7

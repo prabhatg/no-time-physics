@@ -1,0 +1,3 @@
+# Massive test after finding the exact massless normalization
+
+Allow every Lorentz-covariant linear response supported on physical strict predecessors of the same hard chart and an adjustable point contact. Assume a locally finite mean measure with absolute damping in one Laplace half-plane. Calibrate the contact and the entire null amplitude, even if many hops change it. Forecast the next term in H(Q) rejects every nonzero massive positive Stieltjes target. Compare the 91-group third moment with a general two-moment lower bound. Use the exact support gap rather than the size of a loop at particular momenta. Test what can be rescued by a second, independent population and charge transport.

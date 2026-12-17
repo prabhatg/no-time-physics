@@ -1,0 +1,3 @@
+'Thin.ward' depends on axioms: [propext, Quot.sound]
+'Thin.pair_add' depends on axioms: [propext, Quot.sound]
+'Thin.regime' depends on axioms: [propext, Classical.choice, Quot.sound]

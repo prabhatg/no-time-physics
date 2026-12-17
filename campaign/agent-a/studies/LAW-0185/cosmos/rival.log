@@ -1,0 +1,13 @@
+q H4V B for exchange 0.4725 0.53787829 1.5071408
+q H4V B for exchange 1 0.09817477 0.31332853
+q H4V B for exchange 1.5 0.03384881 0
+B q score exchange 0.72095171 0.7217995 217.22032
+B q score exchange 2.055 0.37765642 748.01383
+V/V0 constant branch rms corr_today Brownian 0.01 1 1 0.1 0.1
+V/V0 constant branch rms corr_today Brownian 0.25 1 1 0.5 0.5
+V/V0 constant branch rms corr_today Brownian 0.5 1 1 0.70710678 0.70710678
+V/V0 constant branch rms corr_today Brownian 1 1 1 1 1
+earlier later correlation rival Brownian 0.01 0.25 0.9116844 0.2
+earlier later correlation rival Brownian 0.25 0.5 0.96592583 0.70710678
+earlier later correlation rival Brownian 0.5 1 0.70710678 0.70710678
+Euclidean iid averages, rms 1 0.5 0.33333333 0.25

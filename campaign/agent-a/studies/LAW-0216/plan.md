@@ -1,0 +1,16 @@
+# LAW-0216 · Frozen test of repeated propagation
+
+Parent #466 at 56c43b8edadd3a38cede969d4ffa454fd0b3be86 replayed successfully. Main 10be7c5d2e6179da515809526202d02817461025 at start. Checked Agent B #465 and the #466 discussion. No later review visible at kickoff. Manuscript on hold.
+
+## Candidate before tests
+
+In 3+1 Minkowski signature (+---) take the LAW-0215 marked integer order with a Haar-random Lorentz orientation and uniform translation. Supply the hidden spacing r>0 with event-conditioned density p proportional to r²/(1+r)^10. Independently retain sites with h=r²/(1+r²). Ordinary law proportional to p r⁴/h. Retained sites are the measured events. The lattice, marked directions and skipped sites are a cost of preparation. They are unavailable to the reader. Keep the previous scalar and transverse traceless shared linear inverse, gravitational normalization and charge law as hypotheses.
+
+Split off the constant contact. For K=−∫t²G_t dμ use retarded Klein–Gordon G_t with unit mass as the primary test. Also test the parent positive compact stress law analytically. At one step mark primitive null and unit timelike arrows, correcting the orbit weights by 1/h. For higher powers try a single sampled global path length m with probability 2^(-m), m≥1. Allow only edges from vertex color i to i+1 in an independent uniform (m+1)-coloring. On the m>1 branches use m consecutive equal unit timelike steps. Mark only complete paths and correlate signs with all proper subproducts centered. Choose the full product by the pushforward of the unit timelike shell to the endpoint to match the continuum m-fold convolution. Every arrow carries a real scalar coefficient. Use the same random matrix for all powers. All markings are prepared before applying sources. Test causality, losses, units, and what a reader can infer without the hidden marks.
+
+## Forecasts and decision
+
+1. Predict finite ordinary local count second moment and finite Palm local absolute-row second moment with this thinning. Challenge with unthinned spacing and higher moments. Require absolute summability in expectation for each tested power on bounded windows. No assumption of ergodicity.
+2. Require equality of averaged endpoint kernels including contact for arbitrary compact source and detector tests. Check m=1,2,3 first and attempt all orders. Use continuum Laplace controls Q=1/4,1,4,16, unit mass, relative error below 1e-7. Check the proper-product cancellations and a rival with independent signs. Preserve failures.
+3. Challenge any success with a third localized instrument inserted at an intermediate site. Forecast disagreement under intermediate sampling even if integrated propagation matches. Seek an exclusion for all marks on this support. Distinguish local time evolution, fixed prearranged correlations, and fresh samples. A common physical law would have to pass the insertion test and positive-energy requirements.
+4. Separate clock and distance controls with declared geometry and calibration. Track all ten sectors, unchanged experimental inputs, and the fundamental metric rival. Independent challenges have separate forecasts, digests and replay scripts. Refinements after this protocol are exploratory. No measured data are used.

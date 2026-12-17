@@ -1,0 +1,3 @@
+# Exact sparse window and dual after the exploratory linear program
+
+The first numerical optimization suggested alternating positive supports. Test y=1019/1000, relative to nominal P=2 threshold. Solve rational interpolation at nine nodes from the trial support, replacing the zero node by 10⁻⁴. Try to keep >1% overlap at both thresholds and >1% true speed error with exact equality at all nine time points. Check a dual polynomial upper bound over all positive baseline spectra on the nominal band. Require the same static work and normalized source. Translation-invariant positive Fourier transfer is required here, position-space entry positivity and short-range hopping are extra requirements kept in the path model only.

@@ -1,0 +1,26 @@
+exact identities passed
+unique split unsat
+common hidden sat
+witness 2 0 1
+gain attack sat
+witness 1.095948419 0 0.9764714257
+invisible at soft limit sat
+witness 2 0 1
+q u v L D independent_coherence worst_relative_total worst_relative_fraction passes
+0.01 1.0861146 0.99849714 6.4779992 6.5039989 0.038993868 0.07097499 0.89862941 True False
+0.1 1.8553586 0.98512255 7.1750204 7.4333605 0.10845086 0.079687755 0.11561483 True False
+1 9.0149106 0.86496642 13.685729 16.114306 0.78836384 0.16107162 0.055998648 False True
+10 50.17886 0.325687 51.93757 67.11676 0.99877309 0.63921962 0.33647624 False False
+100 102.10905 0.013767781 102.1834 134.1112 0.99999947 1.2672925 pole False False
+1000 114.04661 0.00017211006 114.04754 149.93005 1 1.4155942 pole False False
+density ratio increment, H ratio increment 0.0087204913 0.004350781
+cold over baryon, TT third over second 5.3643272 0.97370456
+l positive roots/poles [] [] sign at .01 1
+D/T positive roots/poles [] [] sign at .01 1
+e-.1 positive roots/poles [0.314370972] [] sign at .01 -1
+w-.1 positive roots/poles [0.122596638, 3.121469605] [29.889983691] sign at .01 1
+e-1 positive roots/poles [29.889983691] [] sign at .01 -1
+interior q, total and fraction error 1/100 0.07097499 0.898629414
+interior q, total and fraction error 1/5 0.08923925 0.074046955
+interior q, total and fraction error 1 0.161071617 0.055998648
+interior q, total and fraction error 10 0.639219622 0.336476245

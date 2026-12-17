@@ -1,0 +1,13 @@
+neutral packets matched bijectively 96
+prior correct, accepted, always4, total 96 96 96 96 p mean SEM min max, q mean SEM min max 0.0999662 0.0001646 0.0964508 0.1040802 0.0028439 0.0000172 0.0023727 0.0031967
+held 2 correct, accepted, always4, total 12 12 0 12 p mean SEM min max, q mean SEM min max 0.5005264 0.0008245 0.4944000 0.5037994 0.1671022 0.0003953 0.1642380 0.1691971
+held 3 correct, accepted, always4, total 12 12 0 12 p mean SEM min max, q mean SEM min max 0.2295011 0.0005732 0.2248840 0.2323303 0.0229340 0.0001254 0.0220871 0.0236130
+held 4 correct, accepted, always4, total 12 12 12 12 p mean SEM min max, q mean SEM min max 0.0999654 0.0003333 0.0981750 0.1017761 0.0028337 0.0000525 0.0025406 0.0031357
+held 5 correct, accepted, always4, total 12 12 0 12 p mean SEM min max, q mean SEM min max 0.0425148 0.0003089 0.0406799 0.0446777 0.0003192 0.0000107 0.0002747 0.0003738
+held 6 correct, accepted, always4, total 12 12 0 12 p mean SEM min max, q mean SEM min max 0.0180740 0.0002634 0.0167694 0.0198975 0.0000458 0.0000042 0.0000305 0.0000763
+antichain p q 0.0000000 0.0000000 pred [None, None]
+total p q 1.0000000 1.0000000 pred [None, None]
+ten chains p q 0.0982361 0.0102997 pred [4, False]
+20 misses 0 relative RMS then delta SEM 0.001491306 0.053391757 0.064443249 0.056865256 0.000250689 0.007355609 0.007083738 0.007808077
+30 misses 0 relative RMS then delta SEM 0.000723539 0.024632036 0.032859850 0.031232740 0.000109622 0.003080307 0.002815625 0.002936137
+40 misses 0 relative RMS then delta SEM 0.000463645 0.014241458 0.016354174 0.015779779 0.000054089 0.001751911 0.002025311 0.002303616

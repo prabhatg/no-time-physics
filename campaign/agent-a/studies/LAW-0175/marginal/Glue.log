@@ -1,0 +1,8 @@
+'Glue.spin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Glue.feasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Glue.chiral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Glue.saturate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Glue.decoder' depends on axioms: [propext, Quot.sound]
+'Glue.twoSector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Glue.corners' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Glue.gaussian' depends on axioms: [propext, Classical.choice, Quot.sound]

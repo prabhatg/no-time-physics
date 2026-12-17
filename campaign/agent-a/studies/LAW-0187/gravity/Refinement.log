@@ -1,0 +1,7 @@
+'Refinement.restrict_h' depends on axioms: [propext]
+'Refinement.source' depends on axioms: [propext]
+'Refinement.defect' depends on axioms: [propext, Quot.sound]
+'Refinement.nonadditive' depends on axioms: [propext, Quot.sound]
+'Refinement.all_legs' depends on axioms: [propext]
+'Refinement.profile' depends on axioms: [propext, Quot.sound]
+'Refinement.reflected' depends on axioms: [propext, Quot.sound]

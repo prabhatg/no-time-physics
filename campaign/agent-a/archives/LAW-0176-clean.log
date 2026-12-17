@@ -1,0 +1,33 @@
+protocol.md: OK
+requirements.txt: OK
+tail-design.md: OK
+light-design.md: OK
+joint-design.md: OK
+boost-design.md: OK
+order-design.md: OK
+VERIFIED order-only packet reader, all 96 records
+VERIFIED cert
+VERIFIED moments
+VERIFIED tail
+VERIFIED bulk
+VERIFIED sample
+VERIFIED charged and baseline memberships identical, 96 shared orders
+VERIFIED checks
+VERIFIED readout
+VERIFIED species
+protocol.md: OK
+extension.md: OK
+VERIFIED 15 Lean results, 14 Z3 exclusions including enumeration completion, 2 controls, 1790 models
+protocol.md: OK
+calibration.md: OK
+work-design.md: OK
+echo-design.md: OK
+shot-design.md: OK
+VERIFIED magnetic return, two-link count, flux records, 14 Lean reductions and Z3 8 exclusions + 3 controls
+protocol.md: OK
+filter.md: OK
+VERIFIED 10 Lean reductions, 6 Z3 exclusions and 2 controls, flux rivals and 12 heat tests
+protocol.md: OK
+repair.md: OK
+VERIFIED SU(3) strong-coupling challenge, 8 Lean, 5 Z3 exclusions and 1 witness
+VERIFIED 75 Lean results, 57 Z3 exclusions, 13 SAT controls and 1790 enumerated assignments

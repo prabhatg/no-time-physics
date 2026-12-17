@@ -1,0 +1,8 @@
+'Spin.inverse' does not depend on any axioms
+'Spin.protect' does not depend on any axioms
+'Spin.noMass' does not depend on any axioms
+'Spin.scalar' depends on axioms: [propext, Quot.sound]
+'Spin.poleLog' depends on axioms: [propext, Quot.sound]
+'Spin.wilson' depends on axioms: [propext, Quot.sound]
+'Spin.mismatch' depends on axioms: [propext, Quot.sound]
+'Spin.chargedPair' depends on axioms: [propext, Classical.choice, Quot.sound]

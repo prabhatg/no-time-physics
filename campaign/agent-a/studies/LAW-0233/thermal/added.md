@@ -1,0 +1,3 @@
+# Adversarial follow-up
+
+The seven-bin fit is conditional on restrictive thermal shapes. After inspecting it, test the unrestricted Einstein rival explicitly. Require positive density, 0<w<1 and 0<dP/dρ<1 at the seven designs. Use centered differences in log B at .0001 and .00005 and require sound-speed agreement to 1e−7. Compare its equilibrium temperature to a free thermometer at equal midpoint. Check how inclusion of the best threshold affects the signed amplitude evidence. The tuned grid point is a stress test, not a model selected before scoring. Compute a separate uniform-log prior evidence integral over the mass range for the threshold family. The anomaly coefficient estimates and nuclear loading examples are order-of-magnitude comparisons.

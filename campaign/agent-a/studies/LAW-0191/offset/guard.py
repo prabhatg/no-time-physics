@@ -1,0 +1,26 @@
+from z3 import *
+a,b,c,d,p,q,r,s,t,u,v,w,x,y,z,n,k=Reals('a b c d p q r s t u v w x y z n k')
+def ck(name,*xs,expect=unsat):
+    g=SolverFor("QF_NRA")
+    g.set(timeout=6000)
+    g.add(*xs)
+    h=g.check()
+    print(name,h)
+    assert h==expect
+ck('periodic',a+2*b==3*c,d==2*(a-b),3*(a-c)!=d)
+T=((3*a-2)*(3*b-2)*a*b-(1-(3*a-2)**2)*(1-(3*b-2)**2)/9+
+    (1-(3*a-2)**2)*b*(3*b-1)/2)
+ck('expand T',2*T!=-2+11*b-15*b*b+a*(8-36*b+48*b*b)+a*a*(-6+21*b-27*b*b))
+ck('recurrence',3*(n+1)*c==(4*n+2)*b-n*a,(n+1)*(3*c-b)!=b+n*(3*b-a))
+ck('step-monotone',0<a,a<=b,n>=0,(4*n+2)-n/a>(4*n+2)-n/b)
+ck('Jensen',x>=0,y>=x*x,3*x>=2,3*y<2*x)
+ck('tail-product',x>=0,y>=0,(1-x)*(1-y)<1-(x+y))
+ck('tail-upper',x>=0,x<1,(1-x)*(1+x)>1)
+ck('contact-sign',a+b>0,b<0,0<u,u<1,0<v,v<1,a+b<=a*u*v+b*u)
+ck('threshold-increase',0<x,x<y,y<d,y*(d-x)<=x*(d-y))
+ck('ball',0<x,x<=Q(1,16),b>=1-x/2,s>=0,b*s<=7*x/4,4*s*(1+s)>9*x)
+ck('cube-coefficient',a>=Q(16,9),t>=Q(1,2),p>=0,p<=18,q>=0,q<=18,23328*a*t<64*p*q)
+ck('collapse',r>0,k>=0,r*r<=23328*k,23328*k<q*q,q>0,r>=q)
+ck('exact-offset',x>Q(633670164018,10**12),x<Q(633670164612,10**12),Or(x<=Q(630,1000),x>=Q(640,1000)))
+ck('two-bare-zeros-do-not-fix-contact',a==0,b==0,n>0,z>0,c>0,d>c,w>d,n*z*x==1,n*z*y==1,x==y,d-c!=w-c,expect=sat)
+ck('spectator-shift',z>0,t>0,x==c-24*z,y==c-24*(z+t),y>=x)

@@ -1,0 +1,3 @@
+## Follow-up forecast after the direct BD sign test
+
+Consider an alternative shared wave and shear response X(Q)=∫dμ(t) t/(t+Q), with μ probability, allowing t=∞. Positive mixture with unit IR. Test equality of the Q² and Q⁴ tower coefficients by moment variance. Predict impossible even for arbitrary extra light weight with an unrestricted slope. For the fixed threshold t≥2, test the Q² ceiling alone. Construct the sharp single-pole alternative saturating variance with the same Q², and calculate its spectral gap, shear crossover and trace implication. This is a new test conditional on a Stieltjes response, not a consequence of stress positivity alone.

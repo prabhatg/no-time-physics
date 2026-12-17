@@ -1,0 +1,3 @@
+# Exploratory extension after the first calibration
+
+Test the entire arbitrary-thinning class, including the divergent-density construction, on the photon interval. Forecast that any mixing with the correct IR coefficient has E s=P/(Bc) and by convexity only worsens the X(4) and first-crossing discrepancies. For exact equality test the Laplace densities at r=10,20,40. Compare the missing saturation of r² times the order density, from y=s u/r, with the exponentially small missing photon tail. Predict a contradiction even for infinite mean density. Try both tangents and Z3 checks. This uses the canonical spacelike symbol with no extra polynomial term.

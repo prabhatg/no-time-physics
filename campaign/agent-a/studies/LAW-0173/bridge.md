@@ -1,0 +1,3 @@
+# Exploratory extension after the main freeze
+
+**CONDITIONAL.** Compare a random rank cutoff to a fixed spectral cutoff. If phase-space arrivals have unit-rate Poisson counts in the flat Weyl variable x=u²/(32π²), retaining modes below the first arrival produces f=e^(−x). Test this rival, the sign, absolute weight and full multiplet-count dependence of the LAW-0164 visible and hidden zero modes, and gapped neutral multiplets. Separately work out a causal-order-native determinant with an advanced return, checking its first nontrivial coefficient for nonlocality by varying the size of a flat slab. Do not equate a momentum Poisson process with a spacetime sprinkling. No spectrum adjusted to give a pass.

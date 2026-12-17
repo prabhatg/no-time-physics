@@ -1,0 +1,8 @@
+M,t,Ilinear,Icap,lambda,Rmax 8 0.1875 0.01683434659520696 0.8015366054921456 1.0027936393220211 69.7360042733455
+held-out c,residual mean,expected residual second moment,observed
+0.098159041 2.3336982e-05 0.78470226 0.78533056
+pair gain SE lower_gain guaranteed_1percent_gain I_lower 7.5249002e-05 1.7367187e-05 -0.0076123236 False 0.016834347
+pair+layers gain SE lower_gain guaranteed_1percent_gain I_lower 0.00048005733 5.7171312e-05 -0.0072075152 False 0.016834347
+Tighter residual bound 15.766454204765221
+pair B gain upper_rms lower_gain guaranteed_1percent_gain I_lower 4.6827413 5.7432982e-05 0.031288615 -4.7005493e-05 False 0.016834347
+pair+layers B gain upper_rms lower_gain guaranteed_1percent_gain I_lower 10.933483 0.00049361095 0.090045041 0.00020105111 True 0.017035398

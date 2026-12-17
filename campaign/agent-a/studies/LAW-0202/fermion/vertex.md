@@ -1,0 +1,3 @@
+# Vertex and temporal sensitivity tests after boost comparison
+
+Keep the soft electric and static readings fixed but use the exactly transverse multiplier 1/(1+K²) on each emitter in place of one, in the same units. It preserves the longitudinal Ward identity and changes the rest electromagnetic exchange. Refit only the same two rest pole locations by the original lab prescription. Test the forecast of the first plan that this can upset the moving verdict, and compare residues at rest to expose any additional costs. Also include an alternative temporal continuation with the complete lattice frequency propagator rather than only the pole residue divided by the energy denominator. Predict small temporal differences at a=1/128. Use n=10,26 directions, R=2, P=2.

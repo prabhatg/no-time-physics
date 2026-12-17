@@ -1,0 +1,5 @@
+# Post-protocol test, after zero passes in 16 field-only X≤3 cases
+
+At fixed finite box and small h the unperturbed minimum is at equal partition p=P/2. Exchange between the two degenerate states requires zero momentum transfer at second order. Its two virtual denominators are both 1. Self energies cancel against the independently dressed edge. Thus the leading exchange gap is 2 h² f(p,p)² / L. The moving-gap gate requires f(1,1)²/f(0,0)²=1/√2. A momentum-independent flip misses before considering higher sectors.
+
+Test f(p,r)=b(p)b(r), b=w^(-1/4) rounded down in 10^-5 units. This is a symmetric, separable additional hypothesis chosen from the weak limit. There are no finite-strength fits. Compare at h=1/4,1/2 on **all** field-only X≤3 rails and extend down to h=1/16. Include the point vertex at 1/16. Keep the same independent mass calibration and the 1% gates. No assertion of local gauge coupling. Broad success requires both speed and gap for every rail at both original couplings. This is a new control.

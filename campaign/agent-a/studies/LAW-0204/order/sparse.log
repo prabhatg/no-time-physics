@@ -1,0 +1,4 @@
+'Sparse.firstMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sparse.productMoment' depends on axioms: [propext]
+'Sparse.weakStep' depends on axioms: [propext, Quot.sound]
+'Sparse.strictStep' depends on axioms: [propext, Quot.sound]

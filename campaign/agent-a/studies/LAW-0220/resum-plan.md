@@ -1,0 +1,3 @@
+# Response to the independent Landau sign attack
+
+The matched n=1 sign issue suggests testing convergence of the local residual iteration at high field. Test whether the undamped series fails on the lowest and first excited mode despite compact-time convergence. Then try multiplying the direct sheet by exp(−b z_edge/4) with b positive and using a damped residual iteration for the same minimal operator. Forecast spectral equivalence on ALL Landau levels at Q≥24, 0<b/Q≤10 and t∈[0,1]. Target contraction ≤.6 with step .8 and relative error 1% by ten updates. Check independently by intervals and inequalities. Audit the cost in light-cone distributions, time evolution and actual order accessibility. Hold the previously proposed rules and fields fixed.

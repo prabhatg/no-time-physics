@@ -1,0 +1,3 @@
+# Finite-readout details after checking the five ideal time samples
+
+Use the strongest of those trials, z=2π, as an exploratory design. Compare equally wide cells centered at kx=0 and π, half-width π/6, with 4096 independent single packet label attempts and known .8 efficiency, missing label scored zero. Record error at the midpoint of homogeneous and modulated predictions, including a ±.01 absolute allowance in z. Test whether changing an unknown cell efficiency under the homogeneous law can impersonate the modulated law. Compare absolute expansion predictions with conditional counting in a comoving dust sample of known particle mass at a=2.

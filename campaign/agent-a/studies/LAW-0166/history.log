@@ -1,0 +1,81 @@
+mesh 6600
+beta degrees recombination [9494984945,9512219908]e-12
+target .35 signed pulls trial, null, opposite [-24321787,-24320555]e-7 [-25000000,-25000000]e-7 [-25679445,-25678213]e-7
+target .05 signed pulls trial, null, opposite [-3375418,-3373981]e-7 [-4166667,-4166666]e-7 [-4959352,-4957915]e-7
+z 0 w, w_n, beta, beta_n, D_n, subtraction factor [-8579206365,-8578369782]e-10 [-2565786014,-2560392853]e-10 [-172350,172350]e-10 [181777208,181830717]e-10 [2983283020,2985039616]e-10 [40162413767,40180173780]e-10
+errors 10%, 10% pair ideal, with D_n 5% & E 1%, independent endpoint errors across 0.1 in n (ideal local linear)
+[1817772083,1818307169]e-12 [642679483,642868665]e-12 [416503908,416626512]e-12 [45444302,45457680]e-12
+forward slope relative error [-73071,-53315]e-6
+z 1/2 w, w_n, beta, beta_n, D_n, subtraction factor [-9379502141,-9378864161]e-10 [-1424614527,-1421624792]e-10 [55301338,55579531]e-10 [95009304,95051906]e-10 [1468438239,1469605411]e-10 [216812146849,216976529120]e-10
+errors 10%, 10% pair ideal, with D_n 5% & E 1%, independent endpoint errors across 0.1 in n (ideal local linear)
+[950093042,950519055]e-12 [335908616,336059235]e-12 [217693664,217791276]e-12 [23752326,23762977]e-12
+endpoint bound ratio [137803,139506]e-5
+forward slope relative error [-105384,-82160]e-6
+centered slope relative error [-13207,14087]e-6
+z 1 w, w_n, beta, beta_n, D_n, subtraction factor [-9693886114,-9693449366]e-10 [-798333260,-796432943]e-10 [75874801,76115069]e-10 [50884102,50913922]e-10 [753067467,753884978]e-10 [965816896781,966854506941]e-10
+errors 10%, 10% pair ideal, with D_n 5% & E 1%, independent endpoint errors across 0.1 in n (ideal local linear)
+[508841022,509139218]e-12 [179902468,180007897]e-12 [116590125,116658451]e-12 [12721025,12728481]e-12
+endpoint bound ratio [128791,133062]e-5
+forward slope relative error [-124799,-97055]e-6
+centered slope relative error [-15151,18262]e-6
+z 2 w, w_n, beta, beta_n, D_n, subtraction factor [-9899591354,-9899377309]e-10 [-287792463,-286884055]e-10 [88802453,89007773]e-10 [17687458,17702831]e-10 [252686911,253116043]e-10 [9621860135022,9638183683270]e-10
+errors 10%, 10% pair ideal, with D_n 5% & E 1%, independent endpoint errors across 0.1 in n (ideal local linear)
+[176874589,177028307]e-12 [62534610,62588958]e-12 [40527059,40562281]e-12 [4421864,4425708]e-12
+endpoint bound ratio [146535,154230]e-5
+forward slope relative error [-146313,-107708]e-6
+centered slope relative error [-21348,26044]e-6
+z=1 secant wa [-223103267,-222848600]e-9
+mesh 26400
+beta degrees recombination [9501443681,9505752465]e-12
+target .35 signed pulls trial, null, opposite [-24321326,-24321017]e-7 [-25000000,-25000000]e-7 [-25678983,-25678674]e-7
+target .05 signed pulls trial, null, opposite [-3374880,-3374520]e-7 [-4166667,-4166666]e-7 [-4958813,-4958453]e-7
+z 0 w, w_n, beta, beta_n, D_n, subtraction factor [-8578892490,-8578683330]e-10 [-2563763708,-2562415349]e-10 [-43088,43088]e-10 [181797285,181810664]e-10 [2983942072,2984381251]e-10 [40169067701,40173508003]e-10
+errors 10%, 10% pair ideal, with D_n 5% & E 1%, independent endpoint errors across 0.1 in n (ideal local linear)
+[1817972858,1818106639]e-12 [642750468,642797767]e-12 [416549911,416580565]e-12 [45449321,45452666]e-12
+forward slope relative error [-66212,-61272]e-6
+z 1/2 w, w_n, beta, beta_n, D_n, subtraction factor [-9379262878,-9379103379]e-10 [-1423493162,-1422745711]e-10 [55405655,55475204]e-10 [95025283,95035935]e-10 [1468875994,1469167795]e-10 [216873749247,216914845852]e-10
+errors 10%, 10% pair ideal, with D_n 5% & E 1%, independent endpoint errors across 0.1 in n (ideal local linear)
+[950252839,950359346]e-12 [335965113,336002769]e-12 [217730278,217754682]e-12 [23756320,23758984]e-12
+endpoint bound ratio [138438,138865]e-5
+forward slope relative error [-96420,-90614]e-6
+centered slope relative error [-2408,4417]e-6
+z 1 w, w_n, beta, beta_n, D_n, subtraction factor [-9693722340,-9693613151]e-10 [-797620408,-797145323]e-10 [75964890,76024958]e-10 [50895286,50902742]e-10 [753374043,753578424]e-10 [966205721550,966465126586]e-10
+errors 10%, 10% pair ideal, with D_n 5% & E 1%, independent endpoint errors across 0.1 in n (ideal local linear)
+[508952868,509027418]e-12 [179942012,179968370]e-12 [116615752,116632834]e-12 [12723821,12725686]e-12
+endpoint bound ratio [130377,131445]e-5
+forward slope relative error [-115381,-108444]e-6
+centered slope relative error [-2783,5570]e-6
+z 2 w, w_n, beta, beta_n, D_n, subtraction factor [-9899511099,-9899457587]e-10 [-287451632,-287224528]e-10 [88879427,88930758]e-10 [17693224,17697068]e-10 [252847828,252955112]e-10 [9627975241026,9632056134894]e-10
+errors 10%, 10% pair ideal, with D_n 5% & E 1%, independent endpoint errors across 0.1 in n (ideal local linear)
+[176932246,176970676]e-12 [62554995,62568583]e-12 [40540270,40549076]e-12 [4423306,4424267]e-12
+endpoint bound ratio [149393,151317]e-5
+forward slope relative error [-132316,-122664]e-6
+centered slope relative error [-2247,9604]e-6
+z=1 secant wa [-223007802,-222944132]e-9
+mesh 52800
+beta degrees recombination [9502520643,9504675067]e-12
+target .35 signed pulls trial, null, opposite [-24321249,-24321094]e-7 [-25000000,-25000000]e-7 [-25678906,-25678751]e-7
+target .05 signed pulls trial, null, opposite [-3374790,-3374610]e-7 [-4166667,-4166666]e-7 [-4958723,-4958543]e-7
+z 0 w, w_n, beta, beta_n, D_n, subtraction factor [-8578840197,-8578735607]e-10 [-2563426646,-2562752420]e-10 [-21545,21545]e-10 [181800630,181807321]e-10 [2984051874,2984271484]e-10 [40170177380,40172397733]e-10
+errors 10%, 10% pair ideal, with D_n 5% & E 1%, independent endpoint errors across 0.1 in n (ideal local linear)
+[1818006306,1818073204]e-12 [642762293,642785946]e-12 [416557575,416572904]e-12 [45450157,45451831]e-12
+forward slope relative error [-65069,-62598]e-6
+z 1/2 w, w_n, beta, beta_n, D_n, subtraction factor [-9379223004,-9379143251]e-10 [-1423306294,-1422932557]e-10 [55423042,55457817]e-10 [95027946,95033273]e-10 [1468948945,1469094851]e-10 [216884021026,216904570030]e-10
+errors 10%, 10% pair ideal, with D_n 5% & E 1%, independent endpoint errors across 0.1 in n (ideal local linear)
+[950279467,950332722]e-12 [335974527,335993356]e-12 [217736379,217748582]e-12 [23756986,23758319]e-12
+endpoint bound ratio [138544,138758]e-5
+forward slope relative error [-94841,-91937]e-6
+centered slope relative error [-986,2427]e-6
+z 1 w, w_n, beta, beta_n, D_n, subtraction factor [-9693695044,-9693640448]e-10 [-797501627,-797264081]e-10 [75979906,76009941]e-10 [50897150,50900879]e-10 [753425138,753527330]e-10 [966270558061,966400262296]e-10
+errors 10%, 10% pair ideal, with D_n 5% & E 1%, independent endpoint errors across 0.1 in n (ideal local linear)
+[508971506,509008782]e-12 [179948601,179961781]e-12 [116620022,116628564]e-12 [12724287,12725220]e-12
+endpoint bound ratio [130643,131178]e-5
+forward slope relative error [-113811,-110342]e-6
+centered slope relative error [-316,3861]e-6
+z 2 w, w_n, beta, beta_n, D_n, subtraction factor [-9899497722,-9899470965]e-10 [-287394847,-287281295]e-10 [88892259,88917925]e-10 [17694185,17696107]e-10 [252874648,252928291]e-10 [9628995150471,9631035603331]e-10
+errors 10%, 10% pair ideal, with D_n 5% & E 1%, independent endpoint errors across 0.1 in n (ideal local linear)
+[176941854,176961069]e-12 [62558392,62565186]e-12 [40542471,40546875]e-12 [4423546,4424027]e-12
+endpoint bound ratio [149872,150835]e-5
+forward slope relative error [-130141,-125314]e-6
+centered slope relative error [145,6071]e-6
+z=1 secant wa [-222991888,-222960050]e-9

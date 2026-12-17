@@ -1,0 +1,3 @@
+# Extension before spectra · bulk of the periodic reciprocal lattice
+
+Strengthen the one-axis support test before running it. Take L=5^r, any positive integer r, and general positive-helicity Fourier addition, with k²=Σ sin²(2π a_j/L). Forecast that all but O(L) of L³ sites satisfy the same nonresonance test using the cyclotomic polynomial over F₂. In the positive octant 1≤a_j≤floor(L/32), require a support statement in [k/2,3k/2] for every cell, with a visible lower bound >80% and a strictly positive mirror bound uniform over cells at fixed size. Check L=5,25,125. Cell enumeration is not a lower bound on a thermodynamic spectral density.

@@ -1,0 +1,45 @@
+q m transform target pass 0.25 1 -0.8 -0.8 True
+q m transform target pass 0.25 2 0.64 0.64 True
+q m transform target pass 0.25 3 -0.512 -0.512 True
+q m transform target pass 0.25 4 0.4096 0.4096 True
+q m transform target pass 0.25 5 -0.32768 -0.32768 True
+q m transform target pass 0.25 6 0.262144 0.262144 True
+q m transform target pass 1 1 -0.5 -0.5 True
+q m transform target pass 1 2 0.25 0.25 True
+q m transform target pass 1 3 -0.125 -0.125 True
+q m transform target pass 1 4 0.0625 0.0625 True
+q m transform target pass 1 5 -0.03125 -0.03125 True
+q m transform target pass 1 6 0.015625 0.015625 True
+q m transform target pass 4 1 -0.2 -0.2 True
+q m transform target pass 4 2 0.04 0.04 True
+q m transform target pass 4 3 -0.008 -0.008 True
+q m transform target pass 4 4 0.0016 0.0016 True
+q m transform target pass 4 5 -0.00032 -0.00032 True
+q m transform target pass 4 6 6.4e-05 6.4e-05 True
+q m transform target pass 16 1 -0.05882352941 -0.05882352941 True
+q m transform target pass 16 2 0.003460207612 0.003460207612 True
+q m transform target pass 16 3 -0.0002035416243 -0.0002035416243 True
+q m transform target pass 16 4 1.197303672e-05 1.197303672e-05 True
+q m transform target pass 16 5 -7.042962777e-07 -7.042962777e-07 True
+q m transform target pass 16 6 4.142919281e-08 4.142919281e-08 True
+branch signs subsets 2 3
+branch signs subsets 3 7
+branch signs subsets 4 15
+branch signs subsets 5 31
+branch signs subsets 6 63
+branch signs subsets 7 127
+branch signs subsets 8 255
+branch signs subsets 9 511
+long path 1 unsat
+long path 2 unsat
+long path 3 unsat
+long path 6 unsat
+repair finite costs violated unsat
+unthinned obstruction unsat
+pair height 3 or higher unsat
+pair splittings [((1, 0, 1, 0), (1, 1, 0, 0)), ((1, 1, 0, 0), (1, 0, 1, 0))]
+two dimensions 1 1/2
+two dimensions 2 1/2
+two dimensions 3 1/8
+ten readout family bound 130000 [0.1629852632 +/- 2.39e-11]
+ten readout family bound 170000 [0.04592404506 +/- 1.93e-12]

@@ -1,0 +1,3 @@
+# Spin extension
+
+Extend the frozen charged-scalar cut test to the distinguishable Dirac pair before evaluating any cut or virtual sample. Keep the same masses, momenta, t, λ and t₀. Use the scalar Dirac bilinear at the two-photon contact and equal normalized spin-index combination σ_z/√2 on the collinear axes, in the explicit external spinor convention of the derivation. Predict nonzero changes in the mixed cuts for both t values. Verify the projected tensor, including crossed exchange, in exact spin algebra. This tests an additional operator with its own adjustable coefficient, not common scalar and spinor data.

@@ -1,0 +1,3 @@
+# Refinement after failed relaxed floor
+
+The independent β relaxation failed at E=207 exact and 500 at η=.01. Preserve it. Use the shared threshold a within each species. If a≥E² the dual surplus for τ=E² is bounded by the unrestricted mass-at-E/2 expression. If a<E² extend the positive current integral to U=12/g+E² with β=1 and bound the omitted shear using β³≥1−3a/(2t). For spacelike q=E², include the full 0..E² interval in the 2/(t+q) bound. Predict positive floors for 130,207 GeV at η=0 k=5, for 365 GeV at η=.01 k=5 and 100 TeV at k=6 η=0. Calculate the original mass benchmarks as pointwise controls.

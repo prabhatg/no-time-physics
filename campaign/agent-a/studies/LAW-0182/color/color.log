@@ -1,0 +1,45 @@
+z3 4.15.4 sympy 1.14.0
+endpoint deficit u impossible unsat
+canonical split fails unsat
+neutral direct has shortcut charge unsat
+one F from arbitrary through-only powers unsat
+nontrivial SU3 dimension below 3 unsat
+unit t - t**3/6 + t**5/120 + O(t**6)
+singlet t**3 - t**5/4 + O(t**6)
+even 3*t**2 - 3*t**4/4 + O(t**6)
+octet 6*t - 3*t**3 + 11*t**5/20 + O(t**6)
+Gaussian y link L,p 4 (1, 0) [(1.3169579, ((1, 0),)), (3.0797051, ((2, 0), (3, 0))), (3.9508737, ((1, 0), (1, 0), (3, 0)))]
+Gaussian y link L,p 4 (1, 1) [(1.7627472, ((1, 1),)), (3.380395, ((2, 1), (3, 0))), (4.396663, ((1, 0), (1, 0), (3, 1)))]
+Gaussian y link L,p 6 (1, 0) [(0.9624237, ((1, 0),)), (2.5292229, ((2, 0), (5, 0))), (2.887271, ((1, 0), (1, 0), (5, 0)))]
+Gaussian y link L,p 6 (1, 1) [(1.3169579, ((1, 1),)), (2.7251708, ((2, 1), (5, 0))), (3.2418052, ((1, 0), (1, 0), (5, 1)))]
+SU3 tensor dimension checks 243
+m U1 F adj 2F-adj 0.1 0.399833521 1.498445809 2.879108583 0.117783036
+U1 triples singles pairs 17 29 90
+F triples singles pairs 640 29 90
+8 triples singles pairs 3159 29 90
+W=2 through and relative F gap 2.9968916 5.9937832 no distinct interior pair
+W, through F gap, relative gap, extreme pair direct and minimized 3 4.4953374 8.9906749 1.4984458 1.4984458
+W, through F gap, relative gap, extreme pair direct and minimized 4 5.9937832 11.9875665 2.9968916 2.9968916
+W, through F gap, relative gap, extreme pair direct and minimized 6 8.9906749 17.9813497 5.9937832 2.9968916
+W, through F gap, relative gap, extreme pair direct and minimized 8 11.9875665 23.9751329 8.9906749 2.9968916
+W, through F gap, relative gap, extreme pair direct and minimized 12 17.9813497 35.9626994 14.9844581 2.9968916
+two left strings at 1,2. separated / same column singlet / octet
+4.49533743 1.49844581 4.37755439
+step, normalized product singlet fraction 1 0.68990325
+step, normalized product singlet fraction 2 0.97536817
+step, normalized product singlet fraction 3 0.99858313
+m U1 F adj 2F-adj 0.4 1.589520883 2.688133171 5.258483307 0.117783036
+U1 triples singles pairs 17 29 90
+F triples singles pairs 640 29 90
+8 triples singles pairs 3159 29 90
+W=2 through and relative F gap 5.3762663 10.7525327 no distinct interior pair
+W, through F gap, relative gap, extreme pair direct and minimized 3 8.0643995 16.128799 2.6881332 2.6881332
+W, through F gap, relative gap, extreme pair direct and minimized 4 10.7525327 21.5050654 5.3762663 5.3762663
+W, through F gap, relative gap, extreme pair direct and minimized 6 16.128799 32.2575981 10.7525327 5.3762663
+W, through F gap, relative gap, extreme pair direct and minimized 8 21.5050654 43.0101307 16.128799 5.3762663
+W, through F gap, relative gap, extreme pair direct and minimized 12 32.2575981 64.5151961 26.8813317 5.3762663
+two left strings at 1,2. separated / same column singlet / octet
+8.06439951 2.68813317 7.94661648
+step, normalized product singlet fraction 1 0.96003792
+step, normalized product singlet fraction 2 0.99978346
+step, normalized product singlet fraction 3 0.99999887

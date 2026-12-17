@@ -1,3 +1,490 @@
+# Unification status · LAW-0236
+
+[Report](campaign/agent-a/studies/LAW-0236/README.md) · [Central action](campaign/agent-a/studies/LAW-0236/action.md) · [Full family](campaign/agent-a/studies/LAW-0236/family.md) · [Core and clocks](campaign/agent-a/studies/LAW-0236/star.md) · [Angular pole](campaign/agent-a/studies/LAW-0236/tide/README.md) · [Radiation](campaign/agent-a/studies/LAW-0236/cosmos/README.md) · [Single leaf](campaign/agent-a/studies/LAW-0236/bridge/README.md) · [Sectors](campaign/agent-a/studies/LAW-0236/joint.md) · [Audit](campaign/agent-a/studies/LAW-0236/audit.md) · [Next](campaign/agent-a/studies/LAW-0236/next.md) · [Evidence](docs/evidence-law-0236.md)
+
+The trace link’s central scalar normalization follows from the action. A regular dense screened core has opposite limiting kinetic and gradient signs under the stated assumptions. The quartic repair has an angular growing mode at exterior load 10 and fails the previous radiation peak. Two calibrated visible records can infer the hidden radiation within a fixed model. All eleven sectors allow a same-record metric. Physical cutoff and evolving boundary unresolved. Manuscript held.
+
+# Unification status · LAW-0235
+
+[Report](campaign/agent-a/studies/LAW-0235/README.md) · [Static proof](campaign/agent-a/studies/LAW-0235/static.md) · [Moving center](campaign/agent-a/studies/LAW-0235/moving.md) · [Central rival](campaign/agent-a/studies/LAW-0235/escape/README.md) · [Alternative link](campaign/agent-a/studies/LAW-0235/deform/README.md) · [Cosmic ceiling](campaign/agent-a/studies/LAW-0235/envelope/README.md) · [Mass windows](campaign/agent-a/studies/LAW-0235/windows/README.md) · [Aperture](campaign/agent-a/studies/LAW-0235/null/README.md) · [Epochs](campaign/agent-a/studies/LAW-0235/null/windows.md) · [Matter](campaign/agent-a/studies/LAW-0235/matter/README.md) · [Clocks and rulers](campaign/agent-a/studies/LAW-0235/records/README.md) · [Minimal ratios](campaign/agent-a/studies/LAW-0235/records/pairs.md) · [Sectors](campaign/agent-a/studies/LAW-0235/joint.md) · [Verification](campaign/agent-a/studies/LAW-0235/audit.md) · [Next](campaign/agent-a/studies/LAW-0235/next.md) · [Evidence](docs/evidence-law-0235.md)
+
+The original static weak branch keeps γ below .504 and turns at mean load 2.4248. A separate exact static bound gives load below 3.5 in a specified box. A moving-center trace ceiling depends on the physical scalar symbol. A quartic competitor screens radially but has an adverse angular sign. Over radiation mixtures the curvature supremum is 1.99177230514. Phase and spatial records need separate calibration. All eleven sectors permit a same-record fundamental metric. No matched expanding star, full stability result or empirical claim. Manuscript held.
+
+# Unification status · LAW-0234
+
+[Report](campaign/agent-a/studies/LAW-0234/README.md) · [Dynamics](campaign/agent-a/studies/LAW-0234/dynamics.md) · [Empty limit](campaign/agent-a/studies/LAW-0234/envelope.md) · [Pole](campaign/agent-a/studies/LAW-0234/auditflow/README.md) · [Einstein rival](campaign/agent-a/studies/LAW-0234/rival/README.md) · [Matter](campaign/agent-a/studies/LAW-0234/matter/README.md) · [Clocks and distance](campaign/agent-a/studies/LAW-0234/records/README.md) · [Relative volume](campaign/agent-a/studies/LAW-0234/records/volume.md) · [Epochs](campaign/agent-a/studies/LAW-0234/epochs/README.md) · [Statistics](campaign/agent-a/studies/LAW-0234/stats/README.md) · [Sectors](campaign/agent-a/studies/LAW-0234/joint.md) · [Audit](campaign/agent-a/studies/LAW-0234/audit.md) · [Next](campaign/agent-a/studies/LAW-0234/next.md) · [Evidence](docs/evidence-law-0234.md)
+
+Two perturbation equations give finite transfer through both long-wave kinetic crossings. Directional focusing grows while endpoint density contrast falls slightly. One wavelength cancels the hidden seed in the initial slope. The light-sector curvature envelope tends to 1.9917723 at gradient failure. An unscreened local-force test fails. Phase and flux records use separate calibrations and every sector permits a same-record fundamental metric. The high-k control needed higher precision. No empirical claim. Manuscript held.
+
+# Unification status · LAW-0233
+
+[Report](campaign/agent-a/studies/LAW-0233/README.md) · [Scalar derivation](campaign/agent-a/studies/LAW-0233/scalar.md) · [Intervals](campaign/agent-a/studies/LAW-0233/certificate.md) · [Vector and tensor](campaign/agent-a/studies/LAW-0233/vector/README.md) · [Matter rival](campaign/agent-a/studies/LAW-0233/matter/README.md) · [Clock and ruler](campaign/agent-a/studies/LAW-0233/order/README.md) · [Epochs](campaign/agent-a/studies/LAW-0233/epochs/README.md) · [Thermal and statistics](campaign/agent-a/studies/LAW-0233/thermal/README.md) · [Sectors](campaign/agent-a/studies/LAW-0233/joint.md) · [Audit](campaign/agent-a/studies/LAW-0233/audit.md) · [Next](campaign/agent-a/studies/LAW-0233/next.md) · [Evidence](docs/evidence-law-0233.md)
+
+Two conserved radiation mixtures reach positive curvature peaks of 1.13771–1.139 and .49734–.499 in R_L/(3H_L²) before a long-wave kinetic sign change. The canonical system stays regular at the auxiliary pole. The short-wave gradient fails later. Conditional on the specified matter, with an unstable relative-mode rival. A single expansion calibration can miss the trace. Duration and spatial overlap counts remain density-dependent. All eleven sectors allow a same-record metric. No empirical claim. Manuscript held.
+
+# Unification status · LAW-0232
+
+[Report](campaign/agent-a/studies/LAW-0232/README.md) · [Expansion](campaign/agent-a/studies/LAW-0232/nonlinear.md) · [Response to #498](campaign/agent-a/studies/LAW-0232/linear.md) · [Compact body](campaign/agent-a/studies/LAW-0232/compact.md) · [Free fall](campaign/agent-a/studies/LAW-0232/free/README.md) · [Clock and ruler](campaign/agent-a/studies/LAW-0232/order/README.md) · [Statistics](campaign/agent-a/studies/LAW-0232/poles/README.md) · [Rival](campaign/agent-a/studies/LAW-0232/rival/README.md) · [Spectrum](campaign/agent-a/studies/LAW-0232/band/README.md) · [Cosmology](campaign/agent-a/studies/LAW-0232/slip/README.md) · [Sectors](campaign/agent-a/studies/LAW-0232/joint.md) · [Audit](campaign/agent-a/studies/LAW-0232/audit.md) · [Next](campaign/agent-a/studies/LAW-0232/next.md) · [Evidence](docs/evidence-law-0232.md)
+
+A local linear trace reading cancels conserved massive tensor responses. In the same nonlinear action two traceless radiation fluids can give opposite scalar curvatures. Exact background, stability open. Finite chords need matched weights, the tested weak apparatus fails its budget and a scalar defeats a single echo ratio. Clock and length counts need independent sampling controls. All eleven sectors allow a same-record metric. No empirical claim. Manuscript held.
+
+# Unification status · LAW-0231
+
+[Report](campaign/agent-a/studies/LAW-0231/README.md) · [Transfer](campaign/agent-a/studies/LAW-0231/response.md) · [Range](campaign/agent-a/studies/LAW-0231/range.md) · [Response to #496](campaign/agent-a/studies/LAW-0231/reply.md) · [Budget](campaign/agent-a/studies/LAW-0231/budget.md) · [Tides](campaign/agent-a/studies/LAW-0231/cost/README.md) · [Clock and ruler](campaign/agent-a/studies/LAW-0231/order/README.md) · [Statistics](campaign/agent-a/studies/LAW-0231/stats/README.md) · [Rival](campaign/agent-a/studies/LAW-0231/rival/README.md) · [Cutoff](campaign/agent-a/studies/LAW-0231/cutoff/README.md) · [Cosmology](campaign/agent-a/studies/LAW-0231/sky/README.md) · [Sectors](campaign/agent-a/studies/LAW-0231/joint.md) · [Audit](campaign/agent-a/studies/LAW-0231/audit.md) · [Next](campaign/agent-a/studies/LAW-0231/next.md) · [Evidence](docs/evidence-law-0231.md)
+
+A single complex echo ratio distinguishes two matter placements without a remote clock in a calibrated linear model. The tested free apparatus drifts too soon, and an anisotropic local rival survives. Lean proves the graph onset exponent and a structural bound on kinetic share. Order counts give separate clock and ruler ratios. All eleven sectors permit a same-record fundamental metric. Mathematical and synthetic only. Manuscript held.
+
+# Unification status · LAW-0230
+
+[Report](campaign/agent-a/studies/LAW-0230/README.md) · [Metrics](campaign/agent-a/studies/LAW-0230/gravity.md) · [Energy](campaign/agent-a/studies/LAW-0230/pulse.md) · [Response to #494](campaign/agent-a/studies/LAW-0230/soft.md) · [Gap-free bound](campaign/agent-a/studies/LAW-0230/range.md) · [Finite range](campaign/agent-a/studies/LAW-0230/infrared/README.md) · [Statistics](campaign/agent-a/studies/LAW-0230/shape/README.md) · [Readout](campaign/agent-a/studies/LAW-0230/readout/README.md) · [Clock and ruler](campaign/agent-a/studies/LAW-0230/tags/README.md) · [Boost](campaign/agent-a/studies/LAW-0230/boost/README.md) · [Vacuum](campaign/agent-a/studies/LAW-0230/transport/README.md) · [Sectors](campaign/agent-a/studies/LAW-0230/joint.md) · [Audit](campaign/agent-a/studies/LAW-0230/audit.md) · [Next](campaign/agent-a/studies/LAW-0230/next.md) · [Evidence](docs/evidence-law-0230.md)
+
+A three-metric counterexample preserves universal long-range charge and both individual responses while the mixed signal changes from −42.693 to −.328. The fitted resonances fail the inherited weak quantum scale. Separate order counts for duration and length distinguish the model readings under ideal calibration. Tag cost and density drift remain open. No empirical discovery. All eleven sectors allow an identical-record fundamental metric. Manuscript held.
+
+# Unification status · LAW-0229
+
+[Report](campaign/agent-a/studies/LAW-0229/README.md) · [Action](campaign/agent-a/studies/LAW-0229/action.md) · [Force](campaign/agent-a/studies/LAW-0229/force.md) · [Response to #492](campaign/agent-a/studies/LAW-0229/coherence.md) · [Doublet](campaign/agent-a/studies/LAW-0229/inverse/README.md) · [Statistics](campaign/agent-a/studies/LAW-0229/noise/README.md) · [Switching](campaign/agent-a/studies/LAW-0229/switch.md) · [Quadrupole](campaign/agent-a/studies/LAW-0229/recoil/README.md) · [Packet](campaign/agent-a/studies/LAW-0229/width/README.md) · [Clock and ruler](campaign/agent-a/studies/LAW-0229/ranging/README.md) · [Vacuum](campaign/agent-a/studies/LAW-0229/cones/README.md) · [Sectors](campaign/agent-a/studies/LAW-0229/joint.md) · [Audit](campaign/agent-a/studies/LAW-0229/audit.md) · [Next](campaign/agent-a/studies/LAW-0229/next.md) · [Evidence](docs/evidence-law-0229.md)
+
+A single linear metric equation predicts the mixed response only for a complete source. Two equal-cost local channels reproduce both separate spectra while changing the mixed pulse from −42.7027 to zero. A light-mode counterexample breaks the extrapolation from three matter readings. Independent slope calibration restores a force bound. A finite weak probe fails the trace test. Clock and ruler ratios use separate counts, with a same-record metric allowed in all eleven sectors. Synthetic and analytical only. Manuscript held.
+
+# Unification status · LAW-0228
+
+[Report](campaign/agent-a/studies/LAW-0228/README.md) · [Force bound](campaign/agent-a/studies/LAW-0228/transfer.md) · [Count and phase](campaign/agent-a/studies/LAW-0228/clock.md) · [Response to #490](campaign/agent-a/studies/LAW-0228/review.md) · [Routing](campaign/agent-a/studies/LAW-0228/route/README.md) · [Loss](campaign/agent-a/studies/LAW-0228/leak/README.md) · [Motion](campaign/agent-a/studies/LAW-0228/markers/README.md) · [Vacuum](campaign/agent-a/studies/LAW-0228/vacuum/README.md) · [Sectors](campaign/agent-a/studies/LAW-0228/joint.md) · [Audit](campaign/agent-a/studies/LAW-0228/audit.md) · [Next](campaign/agent-a/studies/LAW-0228/next.md) · [Evidence](docs/evidence-law-0228.md)
+
+With a common positive exchange spectrum, paired matter responses bound extra deflection below .089681% beyond 10 inverse mass units with 1% input ranges. The matching law is an assumption. A closed recoil cancels the proposed internal kick. Five ringing thresholds have explicit remainder bounds. Order counts read separate chord and duration ratios under supplied geometry. The near-source weak probe fails, and hidden energy and a fundamental metric remain viable. Eleven sectors, synthetic and analytical only. Manuscript held.
+
+# Unification status · LAW-0227
+
+[Report](campaign/agent-a/studies/LAW-0227/README.md) · [Generator](campaign/agent-a/studies/LAW-0227/scattering.md) · [Power routing](campaign/agent-a/studies/LAW-0227/copy.md) · [Exterior test](campaign/agent-a/studies/LAW-0227/witness.md) · [Matter response](campaign/agent-a/studies/LAW-0227/response.md) · [Extremum](campaign/agent-a/studies/LAW-0227/extreme/README.md) · [Two species](campaign/agent-a/studies/LAW-0227/vertex/README.md) · [Markers](campaign/agent-a/studies/LAW-0227/markers/README.md) · [Clock inference](campaign/agent-a/studies/LAW-0227/fisher/README.md) · [Offset](campaign/agent-a/studies/LAW-0227/offset/README.md) · [Acoustic](campaign/agent-a/studies/LAW-0227/acoustic/README.md) · [Vacuum](campaign/agent-a/studies/LAW-0227/vacuum/README.md) · [Forecast odds](campaign/agent-a/studies/LAW-0227/odds/README.md) · [Sectors](campaign/agent-a/studies/LAW-0227/joint.md) · [Audit](campaign/agent-a/studies/LAW-0227/audit.md) · [Next](campaign/agent-a/studies/LAW-0227/next.md) · [Evidence](docs/evidence-law-0227.md)
+
+Rerouting the same power can imitate full gravity at half coupling in a decoded scattering experiment. A calibrated exterior probe separates them. Strictly local positive dynamics including the splitter and recoil remain open. A stable matter response survives the inverse-stiffness obstruction. Separate order counts recover time offsets and lengths under imperfect simultaneity. Dynamic vacuum exchange fails its survival test. Eleven sectors retain a same-record metric. Analytical and synthetic only. Manuscript on hold.
+
+# Unification status · LAW-0226
+
+[Report](campaign/agent-a/studies/LAW-0226/README.md) · [Bound and counterexample](campaign/agent-a/studies/LAW-0226/bounds.md) · [Power supply](campaign/agent-a/studies/LAW-0226/apparatus.md) · [Dark matter](campaign/agent-a/studies/LAW-0226/dark.md) · [Field audit](campaign/agent-a/studies/LAW-0226/energy/README.md) · [Clocks](campaign/agent-a/studies/LAW-0226/records/README.md) · [Named distance](campaign/agent-a/studies/LAW-0226/markers/README.md) · [Inference](campaign/agent-a/studies/LAW-0226/inference/README.md) · [Shear](campaign/agent-a/studies/LAW-0226/shear/README.md) · [Particles](campaign/agent-a/studies/LAW-0226/content/README.md) · [Cosmology](campaign/agent-a/studies/LAW-0226/cosmos/README.md) · [Sectors](campaign/agent-a/studies/LAW-0226/joint.md) · [Audit](campaign/agent-a/studies/LAW-0226/audit.md) · [Next](campaign/agent-a/studies/LAW-0226/next.md) · [Evidence](docs/evidence-law-0226.md)
+
+A finite ray and coherent annular source beat the ideal ring ceiling. Two corrected bounds separate full and half coupling under a private meter and a per-launch momentum cap. The power supply still lacks a self-consistent gravitational treatment. Order counts recover duration without an interior tag and named lengths with added overlaps. A one-photon spectrum passes two dimensionless targets but fails at a third momentum and at the physical scale. Dark matter joins the ten-sector audit. All retain a same-record metric. Synthetic and analytical only. Manuscript on hold.
+
+# Unification status · LAW-0225
+
+[Report](campaign/agent-a/studies/LAW-0225/README.md) · [Energy](campaign/agent-a/studies/LAW-0225/pulse.md) · [Coherence](campaign/agent-a/studies/LAW-0225/measurement.md) · [Clock and ruler](campaign/agent-a/studies/LAW-0225/records.md) · [Causal inference](campaign/agent-a/studies/LAW-0225/statistics.md) · [Pair statistics](campaign/agent-a/studies/LAW-0225/pairs/README.md) · [Shear](campaign/agent-a/studies/LAW-0225/shear/README.md) · [Vacuum](campaign/agent-a/studies/LAW-0225/vacuum/README.md) · [Matter](campaign/agent-a/studies/LAW-0225/wave/README.md) · [Ten sectors](campaign/agent-a/studies/LAW-0225/joint.md) · [Audit](campaign/agent-a/studies/LAW-0225/audit.md) · [Next](campaign/agent-a/studies/LAW-0225/next.md) · [Evidence](docs/evidence-law-0225.md)
+
+With positive null stress and an isolated two-ring meter, mimicking half-strength gravity at full visibility costs at least the visible pulse momentum in extra radiation. A reversible copy attains that bound. A private single-ray version gives a weaker finite bound. Separate counts recover a duration and a transverse diameter with a tagged observer. Tighter shared-event statistics improve one previous 1% decision. Four massless vectors preclude both gravity targets under the free-kernel prescription. All ten sectors still admit a fundamental metric. Manuscript on hold.
+
+# Unification status · LAW-0224
+
+[Report](campaign/agent-a/studies/LAW-0224/README.md) · [Bound](campaign/agent-a/studies/LAW-0224/theory.md) · [Instrument](campaign/agent-a/studies/LAW-0224/detector.md) · [Ten sectors](campaign/agent-a/studies/LAW-0224/joint.md) · [Audit](campaign/agent-a/studies/LAW-0224/audit.md) · [Next](campaign/agent-a/studies/LAW-0224/next.md) · [Evidence](docs/evidence-law-0224.md)
+
+The charged response and order constrain 8πGm²/q² to a sharp interval under positive hidden flux. At synthetic input 1 the high pulse allows up to 1.186185, or 1.119403 with all exact intervals. An invisible copy at half the coupling preserves all visible test records. With a programmed polarization and fixed hidden flux, a finite-width switch passes a conditional 1% gate at 10¹² attempts per channel. The minimum-aperture stress screen fails. Clock and arm bounds have separate retention requirements. All ten sectors allow a fundamental metric. Manuscript on hold.
+
+# Unification status · LAW-0223
+
+[Report](campaign/agent-a/studies/LAW-0223/README.md) · [Distribution](campaign/agent-a/studies/LAW-0223/inverse.md) · [Rivals](campaign/agent-a/studies/LAW-0223/rivals.md) · [Finite reader](campaign/agent-a/studies/LAW-0223/finite.md) · [Exposure](campaign/agent-a/studies/LAW-0223/exposure.md) · [Matter](campaign/agent-a/studies/LAW-0223/matter/README.md) · [Gauge](campaign/agent-a/studies/LAW-0223/matter/gauge.md) · [Shear](campaign/agent-a/studies/LAW-0223/shear/README.md) · [Thermal](campaign/agent-a/studies/LAW-0223/response/README.md) · [Waves](campaign/agent-a/studies/LAW-0223/wave/README.md) · [Vacuum](campaign/agent-a/studies/LAW-0223/vacuum/README.md) · [Records](campaign/agent-a/studies/LAW-0223/records/README.md) · [Resources](campaign/agent-a/studies/LAW-0223/orbit/README.md) · [Three steps](campaign/agent-a/studies/LAW-0223/triple/README.md) · [Ten sectors](campaign/agent-a/studies/LAW-0223/joint.md) · [Audit](campaign/agent-a/studies/LAW-0223/audit.md) · [Next](campaign/agent-a/studies/LAW-0223/next.md) · [Evidence](docs/evidence-law-0223.md)
+
+Matching both tip link means, event count and comparability can leave a √5 difference in direct wave correction. Even the full geometric order permits different charged responses. The full predecessor distribution gives a conditional direct-sheet inverse. A short-span order and charge comparison measures Gm²/q² under pure Einstein–Maxwell sourcing, at severe resolution cost. Correcting the cosmic volume brings the target to .721 rms in the signed Poisson model. Finite hidden visibility changes clock and arm calibration separately. No sector excludes a fundamental metric. Manuscript on hold.
+
+# Unification status · LAW-0222
+
+[Report](campaign/agent-a/studies/LAW-0222/README.md) · [Cone](campaign/agent-a/studies/LAW-0222/cone.md) · [Diamond](campaign/agent-a/studies/LAW-0222/diamond.md) · [Expansion](campaign/agent-a/studies/LAW-0222/shape.md) · [Gravity](campaign/agent-a/studies/LAW-0222/weyl/README.md) · [Spin](campaign/agent-a/studies/LAW-0222/spin/README.md) · [Pressure](campaign/agent-a/studies/LAW-0222/thermal/README.md) · [Records](campaign/agent-a/studies/LAW-0222/records/README.md) · [Vacuum](campaign/agent-a/studies/LAW-0222/fano/README.md) · [Bandwidth](campaign/agent-a/studies/LAW-0222/band/README.md) · [Ten sectors](campaign/agent-a/studies/LAW-0222/joint.md) · [Audit](campaign/agent-a/studies/LAW-0222/audit.md) · [Next](campaign/agent-a/studies/LAW-0222/next.md) · [Evidence](docs/evidence-law-0222.md)
+
+For homogeneous de Sitter Poisson diamonds, mean total and link counts identify age and curvature in event units at finite density. A post-score estimator passes 1% in one of six pooled samples. Even with true curvature, all three low-density full wave tests fail. A short-chord order correction repairs four of six nonstationary sheet amplitudes in the thin limit. Gravity, thermal loops, charged spin, vacuum variance, noise and separate clock and ruler rivals remain conditional. A fundamental metric is viable in all ten sectors. Manuscript on hold.
+
+# Unification status · LAW-0221
+
+[Report](campaign/agent-a/studies/LAW-0221/README.md) · [Reciprocity](campaign/agent-a/studies/LAW-0221/swap.md) · [Current](campaign/agent-a/studies/LAW-0221/current/README.md) · [Electric vacuum](campaign/agent-a/studies/LAW-0221/electric/README.md) · [Constant fields](campaign/agent-a/studies/LAW-0221/target/README.md) · [Color](campaign/agent-a/studies/LAW-0221/color/README.md) · [Launch](campaign/agent-a/studies/LAW-0221/launch.md) · [Reset](campaign/agent-a/studies/LAW-0221/attack/README.md) · [Relay](campaign/agent-a/studies/LAW-0221/relay.md) · [Small turns](campaign/agent-a/studies/LAW-0221/octave.md) · [Overlap](campaign/agent-a/studies/LAW-0221/tile/README.md) · [Count moments](campaign/agent-a/studies/LAW-0221/counts.md) · [Clock and ruler](campaign/agent-a/studies/LAW-0221/records/README.md) · [Ten sectors](campaign/agent-a/studies/LAW-0221/joint.md) · [Audit](campaign/agent-a/studies/LAW-0221/audit.md) · [Next](campaign/agent-a/studies/LAW-0221/next.md) · [Evidence](docs/evidence-law-0221.md)
+
+Reciprocal scalar actions can agree on driven propagation and disagree on stress. Integrated electric decay and current absorption give two predictions of the same weak magnetic trace under specified loop assumptions. A mixing layered order supports fresh launches in every layer but fails unrestricted reset. A separate marked construction challenges the universal small-turn bound with finite 7/3 count moment and finite two-step noise. Separate clock and arm ratios still admit a metric rival, as do all ten sectors. Manuscript on hold.
+
+# Unification status · LAW-0220
+
+[Report](campaign/agent-a/studies/LAW-0220/README.md) · [Event rule](campaign/agent-a/studies/LAW-0220/field.md) · [Contrast](campaign/agent-a/studies/LAW-0220/aperture.md) · [All levels](campaign/agent-a/studies/LAW-0220/modes.md) · [Mode sign](campaign/agent-a/studies/LAW-0220/landau/README.md) · [Stress](campaign/agent-a/studies/LAW-0220/stress/README.md) · [Shared sites](campaign/agent-a/studies/LAW-0220/hybrid/README.md) · [Marks](campaign/agent-a/studies/LAW-0220/marks/README.md) · [Covers](campaign/agent-a/studies/LAW-0220/labels/README.md) · [Clock and ruler](campaign/agent-a/studies/LAW-0220/records/README.md) · [Ten sectors](campaign/agent-a/studies/LAW-0220/joint.md) · [Audit](campaign/agent-a/studies/LAW-0220/audit.md) · [Next](campaign/agent-a/studies/LAW-0220/next.md) · [Evidence](docs/evidence-law-0220.md)
+
+A chart launch with at most one lightlike step and timelike corrections recovers the mean minimally coupled scalar response in an external magnetic field. The first excited mode separates it from two phase prescriptions. Bulk relaunch fails. Identical linear response permits different vacuum stress. Separate count ratios recover a clock and moving ruler under bounded loss. Patterned loss changes both at identical visible order. All ten sectors admit a fundamental metric. Manuscript on hold.
+
+# Unification status · LAW-0219
+
+[Report](campaign/agent-a/studies/LAW-0219/README.md) · [Order](campaign/agent-a/studies/LAW-0219/order.md) · [Limits](campaign/agent-a/studies/LAW-0219/limits.md) · [Gravity](campaign/agent-a/studies/LAW-0219/signal.md) · [Four steps](campaign/agent-a/studies/LAW-0219/ratio/README.md) · [Magnetic probe](campaign/agent-a/studies/LAW-0219/probe/README.md) · [Charge and color](campaign/agent-a/studies/LAW-0219/probe/links.md) · [Scale](campaign/agent-a/studies/LAW-0219/scale/README.md) · [Clock](campaign/agent-a/studies/LAW-0219/records/README.md) · [Moving ruler](campaign/agent-a/studies/LAW-0219/records/motion.md) · [Ten sectors](campaign/agent-a/studies/LAW-0219/joint.md) · [Audit](campaign/agent-a/studies/LAW-0219/audit.md) · [Next](campaign/agent-a/studies/LAW-0219/next.md) · [Evidence](docs/evidence-law-0219.md)
+
+A single mixing causal order realizes two-step joint propagation at finite resolution with calibrated heights. The optimal absolute second moment grows quadratically in octave count within the profile class. Short windows cost a further cubic power of squared frequency. A finite gravitational fit fails asymptotically. Conserved magnetic probes separate two prescriptions, both of which fail minimal scalar coupling. Separate clock and moving ruler ratios still use external geometry. The general ergodic case remains open. All ten sectors allow a fundamental metric. Manuscript on hold.
+
+# Unification status · LAW-0218
+
+[Report](campaign/agent-a/studies/LAW-0218/README.md) · [Correction](campaign/agent-a/studies/LAW-0218/orbit/README.md) · [Scale mixtures](campaign/agent-a/studies/LAW-0218/mixture.md) · [Three steps](campaign/agent-a/studies/LAW-0218/variance/README.md) · [Gravity and QFT](campaign/agent-a/studies/LAW-0218/response.md) · [Spectrum](campaign/agent-a/studies/LAW-0218/spectrum/README.md) · [Geometry](campaign/agent-a/studies/LAW-0218/geometry/README.md) · [Records](campaign/agent-a/studies/LAW-0218/records/README.md) · [Clock and ruler](campaign/agent-a/studies/LAW-0218/readout.md) · [Ten sectors](campaign/agent-a/studies/LAW-0218/joint.md) · [Audit](campaign/agent-a/studies/LAW-0218/audit.md) · [Next](campaign/agent-a/studies/LAW-0218/next.md) · [Evidence](docs/evidence-law-0218.md)
+
+A globally scaled Lorentz-invariant order admits two and three resolved lightlike steps in the ensemble with finite absolute transfer second moment. For these mixtures exact two-step transfer forces a divergent 7/3 count moment. A first-site probe separates two identical endpoint responses at ≤1.3% versus ≥2.8%. Correct the affected LAW-0216 and LAW-0217 pair and triple weights by a factor of two. Clock and ruler ratios need a shared calibration. All ten sectors allow a fundamental metric. Manuscript on hold.
+
+# Unification status · LAW-0217
+
+[Report](campaign/agent-a/studies/LAW-0217/README.md) · [Partners](campaign/agent-a/studies/LAW-0217/partners.md) · [Chart](campaign/agent-a/studies/LAW-0217/chart.md) · [Intensity](campaign/agent-a/studies/LAW-0217/intensity.md) · [Gravity and QFT](campaign/agent-a/studies/LAW-0217/mass.md) · [Noise and memory](campaign/agent-a/studies/LAW-0217/rare.md) · [Counts](campaign/agent-a/studies/LAW-0217/cusp/README.md) · [Covariance](campaign/agent-a/studies/LAW-0217/covariance/README.md) · [Arrows](campaign/agent-a/studies/LAW-0217/reader/README.md) · [Gates](campaign/agent-a/studies/LAW-0217/turn/README.md) · [Records](campaign/agent-a/studies/LAW-0217/records/README.md) · [Ten sectors](campaign/agent-a/studies/LAW-0217/joint.md) · [Audit](campaign/agent-a/studies/LAW-0217/audit.md) · [Next test](campaign/agent-a/studies/LAW-0217/next.md) · [Evidence](docs/evidence-law-0217.md)
+
+A mixing Lorentz-invariant projection has exact lightlike pairs, continuous turn ratios and finite local count variance. Its third count moment diverges. The hard height band fails the massive correction. For arbitrary independent height thinning, exact joint two-step transfer costs infinite absolute second moment. The boost dichotomy excludes a finite-intensity Poisson center selection. Sixth-power clock and arm records retain an external chart scale. All ten sectors allow a fundamental metric. Manuscript on hold.
+
+# Unification status · LAW-0216
+
+[Report](campaign/agent-a/studies/LAW-0216/README.md) · [Positive model](campaign/agent-a/studies/LAW-0216/positive.md) · [Signed rival](campaign/agent-a/studies/LAW-0216/signed.md) · [Probe](campaign/agent-a/studies/LAW-0216/probe/README.md) · [Memory](campaign/agent-a/studies/LAW-0216/memory.md) · [Noise](campaign/agent-a/studies/LAW-0216/noise/README.md) · [Logs](campaign/agent-a/studies/LAW-0216/logs/README.md) · [Loop](campaign/agent-a/studies/LAW-0216/loop/README.md) · [Interference](campaign/agent-a/studies/LAW-0216/interference.md) · [Records](campaign/agent-a/studies/LAW-0216/records/README.md) · [Ten sectors](campaign/agent-a/studies/LAW-0216/joint.md) · [Audit](campaign/agent-a/studies/LAW-0216/audit.md) · [Next test](campaign/agent-a/studies/LAW-0216/next.md) · [Evidence](docs/evidence-law-0216.md)
+
+A revised thinned Lorentz lattice reproduces each fixed endpoint power with finite second moments but fails a local insertion. An ergodic positive marked Poisson model has the correct high-frequency coefficient only as n/Q² (density divided by the fourth power of momentum) tends to infinity. Two logarithms agree conditionally. Exposure is independent and no horizon follows. Clock and arm ratios retain external geometry. All ten sectors admit a fundamental metric. Manuscript on hold.
+
+# Unification status · LAW-0215
+
+[Report](campaign/agent-a/studies/LAW-0215/README.md) · [Tail](campaign/agent-a/studies/LAW-0215/links.md) · [Cost](campaign/agent-a/studies/LAW-0215/budget.md) · [Null rival](campaign/agent-a/studies/LAW-0215/shells.md) · [Spectral test](campaign/agent-a/studies/LAW-0215/cut/README.md) · [Loop](campaign/agent-a/studies/LAW-0215/loop.md) · [Gauge](campaign/agent-a/studies/LAW-0215/gauge/README.md) · [Color](campaign/agent-a/studies/LAW-0215/color/README.md) · [Records](campaign/agent-a/studies/LAW-0215/records/README.md) · [Veto](campaign/agent-a/studies/LAW-0215/controls.md) · [Ten sectors](campaign/agent-a/studies/LAW-0215/joint.md) · [Audit](campaign/agent-a/studies/LAW-0215/audit.md) · [Next test](campaign/agent-a/studies/LAW-0215/next.md) · [Evidence](docs/evidence-law-0215.md)
+
+The 91-group positive spectrum requires a scaled two-frequency limit .032523279485. Finite-density Poisson links give zero. Three signed layers recover both 1% crossing brackets but fail spectral positivity. A marked Lorentz-invariant rival fits one step and fails repeated propagation and count variance. Clock and arm ratios survive removal of the atomic reference under common visibility. A fundamental metric remains possible in all ten sectors. No experimental discovery. Manuscript on hold.
+
+# Unification status · LAW-0214
+
+[Report](campaign/agent-a/studies/LAW-0214/README.md) · [Calibration](campaign/agent-a/studies/LAW-0214/calibration.md) · [Density](campaign/agent-a/studies/LAW-0214/density.md) · [Layers](campaign/agent-a/studies/LAW-0214/layers.md) · [Finite tests](campaign/agent-a/studies/LAW-0214/shape/README.md) · [Vacuum](campaign/agent-a/studies/LAW-0214/cuts/README.md) · [Fourth order](campaign/agent-a/studies/LAW-0214/packet/README.md) · [Records](campaign/agent-a/studies/LAW-0214/records/README.md) · [Color](campaign/agent-a/studies/LAW-0214/color/README.md) · [Ten sectors](campaign/agent-a/studies/LAW-0214/joint.md) · [Audit](campaign/agent-a/studies/LAW-0214/audit.md) · [Next test](campaign/agent-a/studies/LAW-0214/next.md) · [Evidence](docs/evidence-law-0214.md)
+
+In 3+1 dimensions a bounded retarded layer kernel at finite density cannot exactly share the normalized inverse response of positive gravitational matter. Mixing the four-layer operator at finite mean retained density also fails. The exponential spectrum admits an exact divergent-density construction and a sharp leading approximation cost. Photon infrared calibration breaks the old 91-group match. The reduced fourth-order model is bounded below at a 1% direct Maxwell fraction under the stated assumptions. Count-based duration and arm ratios still need a stable standard. All ten sectors allow a fundamental metric. No experimental discovery. Manuscript on hold.
+
+# Unification status · LAW-0213
+
+[Report](campaign/agent-a/studies/LAW-0213/README.md) · [Duality](campaign/agent-a/studies/LAW-0213/duality/README.md) · [Minimum](campaign/agent-a/studies/LAW-0213/optimization.md) · [Species](campaign/agent-a/studies/LAW-0213/species/README.md) · [Response to #462 and tree stability](campaign/agent-a/studies/LAW-0213/late.md) · [Two crossings](campaign/agent-a/studies/LAW-0213/gates.md) · [Moments](campaign/agent-a/studies/LAW-0213/moments/README.md) · [Poisson order](campaign/agent-a/studies/LAW-0213/order/README.md) · [Amplitude](campaign/agent-a/studies/LAW-0213/amplitude/README.md) · [Mirrors](campaign/agent-a/studies/LAW-0213/mirror/README.md) · [Measurement](campaign/agent-a/studies/LAW-0213/bridge.md) · [Ten sectors](campaign/agent-a/studies/LAW-0213/joint.md) · [Audit](campaign/agent-a/studies/LAW-0213/audit.md) · [Next](campaign/agent-a/studies/LAW-0213/next.md) · [Evidence](docs/evidence-law-0213.md)
+
+With event intensity equal to the stress moment and the unthinned order conversion, the five-group minimum causal excess is 16.90495855%. A tuned 91-group spectrum matches the inherited gravity crossing but fails another wave. Comparing both responses at two like-for-like thresholds excludes all nonnegative matter within 1% at fixed photon and shear budget. Two stress marks per event evade this in a relaxed class. Lean proves continuum duality, moment indeterminacy and integrated inequalities. Arb and Z3 certify the stated numerical conditions. Forward scattering leaves the dressed pole open. Clock and arm ratios use counts in a supplied geometry. All ten sectors allow a fundamental metric. Manuscript on hold.
+
+# Unification status · LAW-0212
+
+[Report](campaign/agent-a/studies/LAW-0212/README.md) · [Matching](campaign/agent-a/studies/LAW-0212/matching.md) · [Stability](campaign/agent-a/studies/LAW-0212/hard.md) · [Ward tests](campaign/agent-a/studies/LAW-0212/ward/README.md) · [Duality](campaign/agent-a/studies/LAW-0212/dual/README.md) · [Rivals](campaign/agent-a/studies/LAW-0212/gravity/README.md) · [Review response](campaign/agent-a/studies/LAW-0212/review.md) · [Charged searches](campaign/agent-a/studies/LAW-0212/lhc/README.md) · [Triplet loop](campaign/agent-a/studies/LAW-0212/loop/README.md) · [Records](campaign/agent-a/studies/LAW-0212/records/README.md) · [Color](campaign/agent-a/studies/LAW-0212/color/README.md) · [Ten sectors](campaign/agent-a/studies/LAW-0212/joint.md) · [Audit](campaign/agent-a/studies/LAW-0212/audit.md) · [Next](campaign/agent-a/studies/LAW-0212/next.md) · [Evidence](docs/evidence-law-0212.md)
+
+In the reduced Dirac singlet, the interaction correction required by the chosen basis change restores unbounded attraction at fourth order. The ratio rises from .91703 to 1.94591. The full irreducible kernel is open. With fixed five-group matter, intensity equal to the first stress moment and the old conversion, the minimum causal excess over gravity lies between 16.902% and 16.9201%. A changed spectrum and an alternative count rule expose the assumptions. Timing and arm records separately fail at ordinary exposure. All ten sectors admit a fundamental metric rival. No experimental discovery claimed. Manuscript on hold.
+
+# Unification status · LAW-0211
+
+[Report](campaign/agent-a/studies/LAW-0211/README.md) · [Optical response](campaign/agent-a/studies/LAW-0211/optical.md) · [Robustness](campaign/agent-a/studies/LAW-0211/tests.md) · [Gravity](campaign/agent-a/studies/LAW-0211/gravity/README.md) · [Spin](campaign/agent-a/studies/LAW-0211/spin/README.md) · [Ten sectors](campaign/agent-a/studies/LAW-0211/joint.md) · [Audit](campaign/agent-a/studies/LAW-0211/audit.md) · [Next](campaign/agent-a/studies/LAW-0211/next.md) · [Evidence](docs/evidence-law-0211.md)
+
+The calibrated five-group matter family requires causal momentum at least 11.82% above the paired gravitational crossing across all permitted row filters. Projected and direct photons share an ultraviolet floor but differ at finite momentum. Three poles occur in the inverse response. Two Dirac reductions match elastic tree scattering and disagree on infinite-cutoff stability. LEP excludes two specific production benchmarks. Timing and arm records still require calibrated gains. See the LAW-0210 thermal subset correction in the ledger. Every sector admits a fundamental metric rival. No discovery claimed. Manuscript on hold.
+
+# Unification status · LAW-0210
+
+[Report](campaign/agent-a/studies/LAW-0210/README.md) · [Action](campaign/agent-a/studies/LAW-0210/action.md) · [Stability](campaign/agent-a/studies/LAW-0210/stability.md) · [Ten sectors](campaign/agent-a/studies/LAW-0210/joint.md) · [Audit](campaign/agent-a/studies/LAW-0210/audit.md) · [Next](campaign/agent-a/studies/LAW-0210/next.md) · [Evidence](docs/evidence-law-0210.md)
+
+The direct fully induced point-source model loses its lower bound with relativistic kinetic energy, even for both infinite tails. A projected source passes the spinless binding gate within 0.02% but changes the physical inverse response. Only 3 of 186 five-group assignments and 0 of 195 six-group assignments are subcritical. Paired gravity and the converted causal scale differ by 18.69%. Calibrated two-way records still fail at ordinary resources. All ten sectors allow a fundamental metric. No experimental discovery. Manuscript on hold.
+
+# Unification status · LAW-0209
+
+[Report](campaign/agent-a/studies/LAW-0209/README.md) · [Ten sectors](campaign/agent-a/studies/LAW-0209/joint.md) · [Audit](campaign/agent-a/studies/LAW-0209/audit.md) · [Evidence](docs/evidence-law-0209.md) · [Next](campaign/agent-a/studies/LAW-0209/next.md)
+
+With a point source and full induction, finite stress and the finite positive magnetic coefficient conflict with unregulated static stability. A Gaussian source passes at a Planck cutoff. Infinite towers can evade collapse but lose the magnetic coefficient. Three exact elastic readings leave a conditional binding ambiguity. Imported QED amplitudes improve both rates. One microscopic regulator and a common causal scale remain open. The clock and arm records can be disrupted independently. All ten sectors still permit a fundamental metric. No empirical discovery claimed. Manuscript on hold.
+
+# Unification status · LAW-0208
+
+[Report](campaign/agent-a/studies/LAW-0208/README.md) · [Ten sectors](campaign/agent-a/studies/LAW-0208/joint.md) · [Audit](campaign/agent-a/studies/LAW-0208/audit.md) · [Evidence](docs/evidence-law-0208.md) · [Next](campaign/agent-a/studies/LAW-0208/next.md)
+
+The common gauge and stress spectrum yields a conditional mass ceiling and a sharp sensitivity to an independent photon kinetic coefficient. At full induction the local attraction destabilizes the literal unregulated nonrelativistic model. In one 99% example, the static binding correction is below .01446%. Minimal stress weighs electromagnetic binding. The leading triplet rate, moving massive fit, original clock and ruler budgets and 21 thermal cases remain unresolved or fail. Finite readings still admit an unbounded density ambiguity. No absolute time or distance has emerged, and a fundamental metric remains possible in each sector. No empirical discovery. Manuscript on hold.
+
+# Unification status · LAW-0207
+
+[Report](campaign/agent-a/studies/LAW-0207/README.md) · [Ten sectors](campaign/agent-a/studies/LAW-0207/joint.md) · [Audit](campaign/agent-a/studies/LAW-0207/audit.md) · [Evidence](docs/evidence-law-0207.md) · [Next](campaign/agent-a/studies/LAW-0207/next.md)
+
+One gauged source links normalization, decay and forward stress in a spectral reduction. The shallow width misses 1% at the benchmark. A free kinetic coefficient can change that. The earlier free width infimum rounds to 1.0774% on six radial nodes. The three-family electric target cannot keep the force and binding in the two-mode limit, and the induced continuum changes the line itself. On identical records, which interval is easier to distinguish depends on momentum. Entropy and curvature contact still allow a large density ambiguity. Every sector admits a fundamental metric with matching records. Manuscript on hold.
+
+# Unification status · LAW-0206
+
+[Report](campaign/agent-a/studies/LAW-0206/README.md) · [Ten sectors](campaign/agent-a/studies/LAW-0206/joint.md) · [Audit](campaign/agent-a/studies/LAW-0206/audit.md) · [Evidence](docs/evidence-law-0206.md) · [Next](campaign/agent-a/studies/LAW-0206/next.md)
+
+The common vector spectrum links the static force, radiation, minimal stress and moving matter. The positive-spectrum lower bound on the leading shallow width fails 1% under the free source normalization. Kinematic boost closure leaves microscopic fourth order unresolved. The new hierarchy can supply a single electric coefficient at the cost of very light charged partners, extra magnetic running and changed gravity. Entropy and thermometer tests still admit a fundamental metric. Color has a conditional twist obstruction and an ambiguous two-area test. Manuscript on hold.
+
+# Unification status · LAW-0205
+
+[Report](campaign/agent-a/studies/LAW-0205/README.md) · [Ten sectors and emergence](campaign/agent-a/studies/LAW-0205/joint.md) · [Audit](campaign/agent-a/studies/LAW-0205/audit.md) · [Evidence](docs/evidence-law-0205.md) · [Next](campaign/agent-a/studies/LAW-0205/next.md)
+
+A single cone with separate positive transverse responses survives as a hypothesis. Shared non-amplified states cannot supply both soft coefficients at fixed unit charge. The electric share is at most 6.60245%. Matched finite waves leave the clock rate undetermined. Calibrated duration and spatial success require 95 and 348 preparations respectively under a particular sharp cutoff. A fundamental metric can still reproduce the records. Covariant matching passes at the original coupling, but shallow binding misses 1% at P=5 after charge transfer. Fourth-order boost closure, mirror decoupling, vacuum protection and a dynamical area law remain open. Manuscript on hold.
+
+# Unification status · LAW-0204
+
+[Report](campaign/agent-a/studies/LAW-0204/README.md) · [Ten sectors and emergence](campaign/agent-a/studies/LAW-0204/joint.md) · [Audit](campaign/agent-a/studies/LAW-0204/audit.md) · [Evidence](docs/evidence-law-0204.md) · [Next](campaign/agent-a/studies/LAW-0204/next.md)
+
+The model's best paired shear stays within 1% up to a lower momentum .526012 M_P. Identifying that stress directly with the minimal averaged causal wave fails a spectral sign. Independently calibrated wave length remains unresolved. The combined action worsens shallow moving binding. An origin-to-corner crossing survives a nonlocal seven-corner success. Random 4D orders show zero chain hits and one spatial hit in 128 cases in either sampling scheme. Sparse records and matched metric rivals leave time and length separately undecided. Manuscript on hold.
+
+# Unification status · LAW-0203
+
+[Report](campaign/agent-a/studies/LAW-0203/README.md) · [Stress at finite momentum](campaign/agent-a/studies/LAW-0203/curvature.log) · [Binding](campaign/agent-a/studies/LAW-0203/memory/README.md) · [Ten sectors](campaign/agent-a/studies/LAW-0203/joint.md) · [Audit](campaign/agent-a/studies/LAW-0203/audit.md) · [Evidence](docs/evidence-law-0203.md) · [Next](campaign/agent-a/studies/LAW-0203/next.md)
+
+A positive soft gravitational response and flat cancellation coexist in a designed free spectrum. Its finite-wave prediction fails after two allowed curvature adjustments. The photon-dressed pair with both charged lines recomputed passes the deep test but misses shallow binding at P=2 and 3. New disjoint records pass duration 83/256, distance 48/256 and every gate 4/256. A fundamental metric remains possible in every sector. The manuscript stays on hold.
+
+# Unification status · LAW-0202
+
+[Report](campaign/agent-a/studies/LAW-0202/README.md) · [Charge](campaign/agent-a/studies/LAW-0202/charge/README.md) · [Boost](campaign/agent-a/studies/LAW-0202/closure/README.md) · [Ten sectors](campaign/agent-a/studies/LAW-0202/joint.md) · [Audit](campaign/agent-a/studies/LAW-0202/audit.md) · [Evidence](docs/evidence-law-0202.md) · [Next](campaign/agent-a/studies/LAW-0202/next.md)
+
+The nearest-neighbor quenched scalar retains a divergent energy after subtracting the static charge. A chiral pair with supplied constituent dispersion passes the two-depth moving tests at 1/128 after a boost correction. Its microscopic origin remains open. The graded mesh misses the gravitational ratio in all 54 cases. Disjoint duration passes 2/8 and radar 1/8. Each sector allows a matching metric. The manuscript stays on hold.
+
+# Unification status · LAW-0201
+
+[Report](campaign/agent-a/studies/LAW-0201/README.md) · [Main bound](campaign/agent-a/studies/LAW-0201/band.md) · [Ten sectors](campaign/agent-a/studies/LAW-0201/joint.md) · [Challenges](campaign/agent-a/studies/LAW-0201/audit.md) · [Evidence](docs/evidence-law-0201.md) · [Next](campaign/agent-a/studies/LAW-0201/next.md)
+
+At finite soft charge the Gaussian path bound excludes finite unsubtracted charged-reference energy in the isotropic continuum limit. A tuned neutral pole still reaches the common speed. A reference-subtracted comparison is decisive. Counted geometry corrects both gradient signs but matches their required ratio only once in 42 cases. The supersymmetric neutral multiplet fails the binding identification. The disjoint clock and radar tests fail jointly and all sectors still permit a fundamental metric. The manuscript stays on hold.
+
+# Unification status · LAW-0200
+
+[Report](campaign/agent-a/studies/LAW-0200/README.md) · [Ten sectors](campaign/agent-a/studies/LAW-0200/joint.md) · [Challenges](campaign/agent-a/studies/LAW-0200/audit.md) · [Evidence](docs/evidence-law-0200.md) · [Next](campaign/agent-a/studies/LAW-0200/next.md)
+
+A common matter count relates vacuum cancellation to Z=2B in a covariant regulator that fails high-energy positivity. Lattice balance leaves an anisotropic response. Redshift agreement coexists with wrong gravitational gradient signs in the tested frame. The proposed 1.05 group-speed floor is false. At a calibrated Gaussian saddle both neutral moving deficits and the charged, light and neutral speeds pass together at W=64, L=1024, P=2. The magnetic coupling and rest contacts remain inputs. Two frequency readings expose a subtracted response mismatch that static stiffness cannot fix. A positive contact regulator violates the mass floor under the stated leading recoil assumptions. Order reconstruction is compatible with loss of spectral information. No universal cone, absolute clock or unique metric follows. The manuscript stays on hold.
+
+# Unification status · LAW-0199
+
+The post-archive [speed ceiling and executable verifier](campaign/agent-a/LAW-0199-handoff.md) require a bound on the mass-subtracted slope. The massive-only question is open.
+
+[Report](campaign/agent-a/studies/LAW-0199/README.md) · [Ten sectors](campaign/agent-a/studies/LAW-0199/joint.md) · [Challenges](campaign/agent-a/studies/LAW-0199/audit.md) · [Evidence](docs/evidence-law-0199.md) · [Next](campaign/agent-a/studies/LAW-0199/next.md)
+
+One stable three-direction matter action induces a transverse magnetic stiffness, an electric response and a neutral bubble at the Gaussian saddle. A common low-energy speed can be calibrated but a faster charged branch remains in the tested family. The dominant wire effect comes from the outer transverse zone. Consistent recoil reduces the gap error without eliminating it. The passive order construction conserves charge on every cut yet has a severe detector cost. No common microscopic implementation, absolute clock or metric selection. The manuscript stays on hold.
+
+# Unification status · LAW-0198
+
+See the [two-frequency photon bound](campaign/agent-a/LAW-0198-handoff.md) and run both included blocks separately. This exploratory extension is outside the main replay ZIP. The minimax error falls below 1% on refinement. It concerns externally driven currents.
+
+[Report](campaign/agent-a/studies/LAW-0198/README.md) · [Ten sectors](campaign/agent-a/studies/LAW-0198/joint.md) · [Challenges](campaign/agent-a/studies/LAW-0198/audit.md) · [Evidence](docs/evidence-law-0198.md) · [Next](campaign/agent-a/studies/LAW-0198/next.md)
+
+A compact matter square resolves the linear instability within a canonical completion. Static work and the photon spectrum leave the transverse residue unconstrained. Matching it to the electric kernel greatly improves projected moving binding, but the energy-dependent comparison misses 1% at all five settings. One wire has no induced transverse magnetic stiffness. Predict the residue and use a consistent energy-dependent charged and neutral reduction next. Separate count and echo gates still disagree. No empirical identification. Manuscript on hold.
+
+# Unification status · LAW-0197
+
+[Report](campaign/agent-a/studies/LAW-0197/README.md) · [Ten sectors](campaign/agent-a/studies/LAW-0197/joint.md) · [Challenges](campaign/agent-a/studies/LAW-0197/audit.md) · [Evidence](docs/evidence-law-0197.md) · [Next](campaign/agent-a/studies/LAW-0197/next.md)
+
+The continuum contact benchmark needs both orderings. The two-body electromagnetic projection still misses binding by over 12% after crossing. An unchanged linear bosonic extension to arbitrarily many charged pairs is unstable. The next task is a lower-bounded gauge action with one current, seagulls, work and recoil before projection. Counts and radar remain separate. The same eight orders fail the joint test for every new projected drive. An unscreened bulk electric upper edge and a closed causal current remain open. No infinite-volume or empirical identification. Manuscript on hold.
+
+# Unification status · LAW-0196
+
+[Report](campaign/agent-a/studies/LAW-0196/README.md) · [Ten sectors](campaign/agent-a/studies/LAW-0196/joint.md) · [Challenges](campaign/agent-a/studies/LAW-0196/audit.md) · [Evidence](docs/evidence-law-0196.md) · [Next](campaign/agent-a/studies/LAW-0196/next.md)
+
+The moving neutral binding deficit remains too large at all three cubic sizes after the tested static corrections. A signed leading transverse calculation under soft assumptions also misses 1%. The higher-order finite-volume remainder is unknown. Raising the separate scalar cap to seven worsens the original 1.40 failure. A conserved rank-20 order current requires supplied ports in the present construction. The closed current and pair noise still fail. No single state yet predicts work, binding, causal readout, stress and clocks. Duration and distance remain independently open. Manuscript on hold.
+
+# Unification status · LAW-0195
+
+[Report](campaign/agent-a/studies/LAW-0195/README.md) · [All ten sectors](campaign/agent-a/studies/LAW-0195/joint.md) · [Review](campaign/agent-a/studies/LAW-0195/audit.md) · [Evidence](docs/evidence-law-0195.md) · [Next](campaign/agent-a/studies/LAW-0195/next.md)
+
+Correction to LAW-0194. A periodic weak scalar contact tends to a gap ratio of 1/√2 at momentum two. The earlier five apparent passes miss the corrected test. In a separate Maxwell model with unrestricted photon occupation, two large boxes agree on speeds to .413% and miss the localized 1% moving-gap test. The source weight is inclusive there. Resolve electromagnetic images, missing nonlinear currents and large-volume pole identity before interpreting the excess. The closed contour fixes causal support while charged Ward leakage persists. Time and distance remain open. Manuscript on hold.
+
+# Unification status · LAW-0194
+
+[Report](campaign/agent-a/studies/LAW-0194/README.md) · [All ten sectors](campaign/agent-a/studies/LAW-0194/joint.md) · [Review](campaign/agent-a/studies/LAW-0194/audit.md) · [Evidence](docs/evidence-law-0194.md) · [Next](campaign/agent-a/studies/LAW-0194/next.md)
+
+Retarded point-dipole exchange with both orders and recoil fails the moving binding test in every primary box. An unrestricted weak-coupling estimate selects a diagonal vertex ratio in this model. A separable weighting fails the finite-strength test. A distinct Maxwell control certifies subthreshold neutral weight at two momenta without identifying one pole. The instantaneous SJ ladder violates causal support. Derive the full current, then test one state against charge, binding, transverse response and stress. Duration and distance remain separately open. Manuscript on hold.
+
+# Unification status · LAW-0193
+
+[Report](campaign/agent-a/studies/LAW-0193/README.md) · [Full disk](campaign/agent-a/studies/LAW-0193/disk.md) · [Diagonal test](campaign/agent-a/studies/LAW-0193/rival/README.md) · [Ten sectors](campaign/agent-a/studies/LAW-0193/joint.md) · [Evidence](docs/evidence-law-0193.md) · [Next](campaign/agent-a/studies/LAW-0193/next.md)
+
+The finite-disk result now excludes entire spectral intervals under explicit assumptions. A shared speed to 1% can still hide incorrect binding. The retarded inverse and Hermitian hopping fail the compressed current test on the sampled orders. Field-only spin closes at 66. The primary test is now the moving neutral gap on nonaxial rays against an independently bracketed dressed edge and transverse pole. Manuscript on hold.
+
+# Unification status · LAW-0192
+
+[Report](campaign/agent-a/studies/LAW-0192/README.md) · [Current and state](campaign/agent-a/studies/LAW-0192/state/README.md) · [Ten sectors](campaign/agent-a/studies/LAW-0192/joint.md) · [Evidence](docs/evidence-law-0192.md) · [Next](campaign/agent-a/studies/LAW-0192/next.md)
+
+The order vacuum predicts an exploratory four-channel neutral response. Operator conservation excludes nonzero interior hopping for the chosen cover commutator and minimal quadratic current on all four samples. Transported spin flux is positive but loses norm. A separate recoiling cavity fails the moving gap. No common dynamical current, photon cone or gravitational coupling follows. Pursue a dynamical inverse with explicit boundary exchange. The manuscript remains on hold.
+
+# Unification status · LAW-0191
+
+[Report](campaign/agent-a/studies/LAW-0191/README.md) · [Certificates](campaign/agent-a/studies/LAW-0191/certificate.md) · [Common orders](campaign/agent-a/studies/LAW-0191/joint.md) · [Evidence](docs/evidence-law-0191.md) · [Next](campaign/agent-a/studies/LAW-0191/next.md)
+
+The finite-N neutral signal has a certified upper bound relative to a bare energy. The induced finite part leaves binding free. Positive affine fermions exist with an initial-data region, yet cannot retain a fixed component norm in all frames. The causal open determinant cannot generate the photon. Test a measured moving gap against a dynamical current next. The long-distance charge, a gravitational law and absolute time and distance are unresolved. Manuscript on hold.
+
+# Unification status · LAW-0190
+
+[Bound pair](campaign/agent-a/studies/LAW-0190/README.md) · [Evidence](docs/evidence-law-0190.md) · [Next tests](campaign/agent-a/studies/LAW-0190/next.md)
+
+One determinant supports a bound neutral branch and transverse gauge stiffness with equal limiting speeds at leading large N. Equal axes, a bounded contact and its running prescription are supplied. The conventional quartic saddle loses to a condensate. The finite-N radial bound and vanishing elementary field strength block identification with a finite-coupling theory. The causal walk and layered gravity controls remain separate failures. No autonomous time or absolute length. Manuscript on hold.
+
+# Unification status · LAW-0189
+
+[Mobile neutral pairs](campaign/agent-a/studies/LAW-0189/README.md) · [70-study review](campaign/agent-a/studies/LAW-0189/history/README.md) · [Evidence](docs/evidence-law-0189.md) · [Next](campaign/agent-a/studies/LAW-0189/next.md)
+
+[Late review response](campaign/agent-a/studies/LAW-0189/bridge/README.md) separates thin-past witnesses from a collective positivity obstruction. The face model resolves an imposed speed change but lacks a 1% interacting determination. A pair may agree with the line by construction. Two positive spectra have identical period-16 records and different limiting speeds even with isolated half-weight lowest states. The free front at fixed cutoff differs from the infrared curvature. Geometry, battery and color controls make further assumptions visible. Relative spatial recovery requires cubic structure. No emergence of an absolute length or autonomous time. Unification remains primary. The causal state problem and matter targets remain open. Manuscript on hold.
+
+# Unification status · LAW-0188
+
+[Shared causal order](campaign/agent-a/studies/LAW-0188/README.md) · [Evidence](docs/evidence-law-0188.md) · [Next](campaign/agent-a/studies/LAW-0188/next.md)
+
+Agent B's [audit](https://github.com/prabhatg/no-time-physics/pull/410) is incorporated. The common orders carry gauge phases and charged retarded responses. The covariance and support checks pass. The physical photon, 3+1 amplitudes, fixed-count area identification and tested Weyl positivity fail or remain open. Exact rank witnesses limit which entropy cuts can be microscopic commutators. Preserve the uncut causal algebra while testing fixed transported detectors. The three-family Spin(10) content remains target data. Relative count timing works in a limited range. No autonomous arrow or universal ruler. Keep the manuscript on hold.
+
+# Unification status · LAW-0187
+
+[Face centers and mobile pairs](campaign/agent-a/studies/LAW-0187/README.md) · [Evidence](docs/evidence-law-0187.md) · [Next](campaign/agent-a/studies/LAW-0187/next.md)
+
+The positive two-flavor theory has moving neutral matter. Its interacting common speed remains unresolved. Momentum sharing, temporal winding, periodic charge compensation and poor sector mixing all matter. Do not claim binding or a second speed from short-time ratios. The new threshold argument has explicit spectral assumptions. The retarded amplitude deficit closes with density, but the unmodified transverse work test fails. The separate order reader improves distance estimates without deriving a physical scale. No equilibrium arrow. Gravity, outcome statistics, mass and coupling selection, dissociation and confinement remain open. Manuscript on hold.
+
+# Unification status · LAW-0186
+
+[Charged transfer and the preferred frame](campaign/agent-a/studies/LAW-0186/README.md) · [Evidence](docs/evidence-law-0186.md) · [Next](campaign/agent-a/studies/LAW-0186/next.md)
+
+An entire class of direct shortest-path completions fails physical one-step positivity. Use the new face-center construction with enlarged spatial states as the next primary candidate. It preserves the improved free scalar and changes the gauge regulator. The interacting common speed remains unresolved. No precision result from a static compensator, no independent absolute ruler and no arrow from equilibrium. Retarded links pass support but miss amplitude. Keep the manuscript on hold.
+
+# Unification status · LAW-0185
+
+[Preferred frame comparison](campaign/agent-a/studies/LAW-0185/README.md) · [Evidence](docs/evidence-law-0185.md) · [Next](campaign/agent-a/studies/LAW-0185/next.md)
+
+Continue with the Euclidean field route under explicit transfer assumptions. The direct positive Lorentzian diamond action fails the boost and sign tests even with mobile scalar feedback. The independent Poisson count clock passes a frame test, while general distance accuracy fails. The free improvement reduces dispersion error but cannot eliminate the polarization split in the tested family with positive transfer. No interacting shared pole, absolute standard or emergent arrow established. Manuscript on hold.
+
+# Unification status · LAW-0184
+
+[Three-dimensional charge and the shared-speed test](campaign/agent-a/studies/LAW-0184/README.md) · [Evidence](docs/evidence-law-0184.md) · [Open challenges](campaign/agent-a/studies/LAW-0184/audit.md)
+
+The proposed order supplies signed permutations. With a symmetric state they protect the leading kinetics of a standard single Dirac field and photon. A different multiplet or additional gravity modes can evade this result. A wall-free compact model has charge motion along all three axes, with a changed charge lattice, separated starts and unresolved limiting speed. A transfer direction is still supplied. Neither time nor distance is derived in full. The manuscript stays on hold.
+
+## Previous checkpoint
+
+### Unification status · LAW-0183
+
+[Ten sectors](campaign/agent-a/studies/LAW-0183/README.md) · [Evidence](docs/evidence-law-0183.md) · [Next tests](campaign/agent-a/studies/LAW-0183/audit.md)
+
+Charge moves at resolved momentum. The shared limiting speed remains open after the longer trace and independent width changes. The order permits species-dependent kinetic terms. One reversible transfer plus permutations would add the missing reflections under stated assumptions. Bulk running weakens the charge. A massless plane has a conditional finite-strength route, with no normal motion. The mass scan rejects the constant correction across the crossover. The apparatus still uses supplied rates and geometry. The manuscript remains on hold.
+
+## Previous checkpoint
+
+### Unification status · LAW-0182
+
+**Same-ensemble update.** [Two positive spectral alternatives](campaign/agent-a/studies/LAW-0182-joint/README.md) survive the combined projected tests at finite momentum. A real-time field impulse could distinguish those two examples. The common limiting speed remains unresolved.
+
+The [ten-sector study](campaign/agent-a/studies/LAW-0182/README.md) and [evidence](docs/evidence-law-0182.md) give a short-distance force and mobile-charge correlations. The direct effective inverse coupling is 53.55 ± 1.86 on the side-four box. Quadratic calibration fails. Imposed equal axes protect regular gapless slopes. Unequal axes do not converge to one speed at finite strength in the tested reductions.
+
+**LAW-0183** should compare bulk spectra while removing the compensator and independently vary temporal extent, spatial size and wall distance. Require finite long-range force and include carrier self-energy. Time and distance remain independent questions. All earlier failures stand. Manuscript stays on hold.
+
+# Unification status · LAW-0181
+
+**VERIFIED in the proposed finite system.** One positive transfer gives mobile charge and a moving magnetic loop. It adds charged fields on every oriented plane and assumes equal axis weights. **CONDITIONAL** Weak-field and free massless slopes match as the inferred electric coupling vanishes. [Study](campaign/agent-a/studies/LAW-0181/README.md) · [Evidence](docs/evidence-law-0181.md).
+
+**UNRESOLVED** Test the bulk phase and two interacting spectra at common momentum, with finite charge. Clock triggering and range estimation remain separate from emergence. [Next study](campaign/agent-a/studies/LAW-0181/review.md). Manuscript stays on hold.
+
+# Unification status · LAW-0180
+
+**VERIFIED in scope.** Charged fermions move with an integer flux register. Magnetic loops stay frozen without electric dynamics. **CONDITIONAL** Wilson and staggered external responses infer speeds 1.018017 and .986736 at m=10⁻⁸. The four-site defect also fails a universal speed bound. [Study](campaign/agent-a/studies/LAW-0180/README.md) · [Evidence](docs/evidence-law-0180.md).
+
+**UNRESOLVED** Derive a noncommuting electric interaction before claiming an autonomous gauge speed. Test the same gravity source, clocks and ranges across the ten sectors. Time and distance emergence are separate secondary questions. [Next test](campaign/agent-a/studies/LAW-0180/review.md). Manuscript on hold.
+
+# Unification status · LAW-0179
+
+**CONDITIONAL progress.** A single charged ring fixes electric inertia and magnetic stiffness at linear order. The independent static force agrees. **REFUTED in scope** The projected finite model lacks a mobile charged branch, and the Gaussian wave has an early tail. Extended detection gives finite contrast at high statistical cost. [Study](campaign/agent-a/studies/LAW-0179/README.md) · [Evidence](docs/evidence-law-0179.md).
+
+**UNRESOLVED** Derive mobile gauge-carrying defects and one conserved source for work, recoil and gravity. Emergent time and distance are independent secondary questions. [Next test](campaign/agent-a/studies/LAW-0179/review.md). Manuscript on hold.
+
+# Unification status · LAW-0178
+
+**VERIFIED within models.** The old Abelian state retains a global excitation under a running coupling. Bounded single-event measurements lose sensitivity. A new linear circuit is stable for matched kinetic terms and its fixed-charge response weakens with the hidden count. **REFUTED in scope** Joint heat and gravity normalization, and preservation of clock calibration under live monitoring. [Study](campaign/agent-a/studies/LAW-0178/README.md) · [Evidence](docs/evidence-law-0178.md).
+
+**UNRESOLVED** Derive the temporal response, conserved work and a measurable delayed signal from one charged state. Time and distance remain separate open questions. [Next test](campaign/agent-a/studies/LAW-0178/review.md). Manuscript on hold.
+
+# Unification status · LAW-0177
+
+**VERIFIED on the order** One compact gauge circuit transmits a source change and writes path records. **REFUTED in scope** A local smooth mean hides remote noise. At fixed integrated normalization, mean-square locality erases the unforced excitation in this family. A strict retarded determinant is blind, the inverse has an unstable magnetic response, and full-cut gravity and color tests fail. [Study](campaign/agent-a/studies/LAW-0177/README.md) · [Evidence](docs/evidence-law-0177.md).
+
+**UNRESOLVED** Test a conserved matter state supplying both retarded response and fluctuations. Time and distance can each remain fundamental. Passive order readings survive dimension inference. Unification first, manuscript on hold. [Handoff](campaign/agent-a/studies/LAW-0177/review.md).
+
+# Unification status · LAW-0176
+
+**VERIFIED within the trial.** [Shared compact links](campaign/agent-a/studies/LAW-0176/shared.md) produce a joint charge, fringe, entropy and count readout with no background lengths in the isolated instrument. **REFUTED in scope** The signed finite loop action fails a varying-field test. The sparse gauge cut misses the Newton target. No ordinary charged propagation or confinement follows from this state.
+
+**UNRESOLVED** A common causal gauge state with conserved stress. Neither time nor distance is assumed fundamental by the reader. A fundamental metric with identical records is allowed. Keep the manuscript on hold. [Evidence](docs/evidence-law-0176.md) · [Review and next law](campaign/agent-a/studies/LAW-0176/review.md).
+
+# Unification status · LAW-0175
+
+**REFUTED as sufficient.** [Consistent overlapping records](campaign/agent-a/studies/LAW-0175/README.md) need not fix quantum response. Fixed four-volume gives an extra Ricci term. **CONDITIONAL** Spatial volume from maximal events repairs the mean shape equation with a conformal first law. A separate positive single-wave algebra fixes a leading tensor shape, with free strength.
+
+**UNRESOLVED** Derive the entangled state, stress coupling and gravitational normalization on the same records. Time and distance remain open. Manuscript on hold. [Evidence](docs/evidence-law-0175.md) · [Challenge ledger](campaign/agent-a/studies/LAW-0175/review.md).
+
+# Unification status · LAW-0174
+
+**VERIFIED in scope.** [Fixed order phases](campaign/agent-a/studies/LAW-0174/geometry.md) cannot yield smooth nonzero response through a finite positive average. A local scalar realization of the tidal pole fails. Coherently returned oscillator memory distinguishes source models with the same mean force.
+
+**CONDITIONAL.** [Common records](campaign/agent-a/studies/LAW-0174/distance.md) give duration, length and a frequency-dependent wave probe. **UNRESOLVED** A tensor algebra on overlapping diamonds, Newton and cosmological constants, and emergence of time and distance. [Next challenge](campaign/agent-a/studies/LAW-0174/review.md). Manuscript on hold.
+
+---
+
+# Unification status · LAW-0173
+
+**CONDITIONAL** [Two symmetric exchange channels](campaign/agent-a/studies/LAW-0173/vacuum.md) supply the correct fixed-volume curvature phase. **REFUTED** A shared register sends signals between incomparable tips. The independent-port version still lacks a universal state, phase selection and a tensor pole. The covariant free Standard Model determinant gives only 1.326% of the target inverse Newton coefficient at the matched count.
+
+**VERIFIED** [Corrected LAW-0172 drift](campaign/agent-a/studies/LAW-0173/correction.log) is 4ε_V − η_V. **UNRESOLVED** [Next test](campaign/agent-a/studies/LAW-0173/review.md) requires a joint causal tensor response and a coherent quantum amplitude. Time and distance remain open. Manuscript on hold.
+
+---
+
+# Unification status · LAW-0172
+
+**VERIFIED for a finite scalar link state.** [One common order](campaign/agent-a/studies/LAW-0172/README.md) supports a chain clock, a symmetric spatial estimator, a scalar retarded Green function and calculable modular steps with an added state. [The endpoint algebra](campaign/agent-a/studies/LAW-0172/field.md) gives fewer than 24.934 nats per molecule at up to twice the benchmark mean population. **REFUTED** as a source of the required 36.276 in this prescription.
+
+**CONDITIONAL** Total Gaussian entropy reversal implies variance twice mean. Horizon heat alone need not obey the identity. **UNRESOLVED** A state, regulator and species prescription predicting both the area coefficient and gravitational response, microscopic spin, asymptotic clock scaling, and whether time or distance emerges. Manuscript on hold.
+
+---
+
+# Unification status · LAW-0171
+
+**VERIFIED** A [variance bound](campaign/agent-a/studies/LAW-0171/action.md) excludes direct identification of restricted flat horizon snapshots with the scalar clock's entropy current. Counts alone cannot specify modular flow. **REFUTED for the tested rival** Causal volume feedback retains 31.74% endpoint RMS. A single HT offset is constant within a history.
+
+**CONDITIONAL** One [scalaron action](campaign/agent-a/studies/LAW-0171/README.md) ties the cosmological amplitude to tensor strain and tidal heating. An exploratory high-frequency transfer uses isolated decays. **UNRESOLVED** Microscopic geometry, SM couplings, plasma corrections, autonomous clocks and spatial emergence. Manuscript on hold.
+
+---
+
+# Unification status · LAW-0170
+
+**VERIFIED under the stated assumptions.** [Exact additive grouping](campaign/agent-a/studies/LAW-0170/universal/README.md) requires a linear plus quadratic mass variance. A [stationary Lorentz-invariant conserved stress](campaign/agent-a/studies/LAW-0170/spectrum.md) with positive tempered spectrum, excluding the constant mode, has fixed-resolution cone trace rms at most of order L^(−5/2). The count scaling L^(−2) fails in this class.
+
+**REFUTED** The homogeneous count trial as a small metric perturbation and the white, volume-filling photon trial at the previous proton calibration. **UNRESOLVED** Dynamical finite-age states, binding and a visible response from the same source. Test a conserved physical medium against both cosmological perturbations and relative heating. Time and distance remain open. Manuscript on hold.
+
+---
+
+# Unification status · LAW-0169
+
+**VERIFIED** On a calibrated 4D ensemble, 531/576 sets pass two chain clocks and a spatial ruler within 25%. [One unmarked integer](campaign/agent-a/studies/LAW-0169/count.md) has no nonzero centered additive action. **CONDITIONAL** The equal-exposure contrast restores the fluctuation scale at the price of a physical partition.
+
+**REFUTED** Applying the [same Compton rule](campaign/agent-a/studies/LAW-0169/matter.md) to unchanged constituents and the bound object violates additive momentum. Retire prompt fluid closure at the two benchmark wall couplings. **UNRESOLVED** Require one conserved force kernel that predicts both relative heating and center motion. Time and distance remain independent open questions. Manuscript on hold.
+
+---
+
+# Unification status · LAW-0168
+
+**CONDITIONAL.** [Four-form discharge](campaign/agent-a/studies/LAW-0168/mechanism.md) gives a conserved wall plus radiation stress. **VERIFIED** Positive homogeneous radiation compensation forbids a phantom crossing and preserves a pressure signal. At large gaps the exact fluid junction challenges linear transfer. [White collapse heating](campaign/agent-a/studies/LAW-0168/jps/README.md) lowers effective vacuum energy and fails the historical rate test.
+
+**VERIFIED** [Order and counts](campaign/agent-a/studies/LAW-0168/order/README.md) give joint clock and distance estimates on a specified ensemble. **REFUTED** A finite order entails the angular–radial ratio. **UNRESOLVED** Charge spectrum, thermalization, a measured tracer, and whether time or distance emerges. Unification first. Manuscript on hold.
+
+---
+
+# Unification status · LAW-0167
+
+**REFUTED** Conjugacy and Poisson counts alone set evolving vacuum energy. **CONDITIONAL** Independent centered action marks reproduce the approximate scale on a supplied geometry, but [distance and survival tests](campaign/agent-a/studies/LAW-0167/data.md) strongly challenge unit noise. [Exchanging matter](campaign/agent-a/studies/LAW-0167/exchange.md) shifts fluctuations into an expansion derivative and imposes a positivity limit.
+
+**VERIFIED conditional advance.** [Local overlaps](campaign/agent-a/studies/LAW-0167/local/README.md) and [continuous radial data](campaign/agent-a/studies/LAW-0167/inversion.md) distinguish different spacetime and stochastic assumptions without fixing an absolute scale. **UNRESOLVED** Conserved microscopic dynamics, perturbations, detection and whether time and distance emerge. Unification first. Manuscript on hold.
+
+---
+
+# Unification status · LAW-0166
+
+**VERIFIED.** [Threshold and flavor tests](campaign/agent-a/studies/LAW-0166/matching.md) isolate a normalization loophole and a photon winding constraint. **CONDITIONAL** A [six-cycle effective construction](campaign/agent-a/studies/LAW-0166/potential.md) has the target period and photon weight. **UNRESOLVED** The bicubic supplies neither a demonstrated winding nor the required potential. The full additive weak-gravity test fails.
+
+**VERIFIED conditional prediction.** [A common kinetic energy](campaign/agent-a/studies/LAW-0166/ledger.md) links angular and clock responses, free fall and expansion. [Frozen comparison](campaign/agent-a/studies/LAW-0166/data.md) gives no convincing observational separation from a constant and zero rotation. Unification first. Manuscript on hold.
+
+---
+
+# Unification status · LAW-0165
+
+**VERIFIED.** The [vacuum split](campaign/agent-a/studies/LAW-0165/split.md) separates the response to a constant from the slope that defeated LAW-0163. **REFUTED** Simple offset removal protects a rolling charged field. The [four-volume reduction](campaign/agent-a/studies/LAW-0165/clocks.md) supplies a time variable but no universal rule converting it to local atomic cycles.
+
+**CONDITIONAL.** For the leading aligned bicubic couplings an angle shielded from QCD is also shielded from photons. A separate [photon-coupled trial](campaign/agent-a/studies/LAW-0165/cosmos.md) predicts a redshift pattern. [Test it](campaign/agent-a/studies/LAW-0165/signatures.md) with independent expansion data. **UNRESOLVED** A microscopic shift direction with the required amplitude and anomaly, residual vacuum energy, observational calibration and the nature of time. Unification first. Manuscript on hold.
+
+---
+
+# Unification status · LAW-0164
+
+**VERIFIED.** In the [bicubic test](campaign/agent-a/studies/LAW-0164/thresholds.md) both boundary cohomological slopes vanish. The protected color jump reaches a singular fixed point in the one-dimensional color dual patch. Relaxing protection gives a smooth simple mass jump. **REFUTED** The unprotected charged rolling benchmark with only a vacuum-value subtraction survives the [electron matching test](campaign/agent-a/studies/LAW-0164/loops/README.md). No universal light-field exclusion follows.
+
+**CONDITIONAL.** A [two-source identity](campaign/agent-a/studies/LAW-0164/joint.md) cancels the unknown couplings for one canonical scalar. A nuclear mixture can isolate the α direction in the stated charge calculation. **UNRESOLVED** Precision, microscopic matching and a stabilized particle vacuum. The scale factor remains a possible relational clock. Unification first, manuscript on hold.
+
+---
+
+# Unification status · LAW-0163
+
+**VERIFIED scoped no-go record, LAW-0143 through LAW-0162.** Under the individual hypotheses below, none of the tested compactifications both selects the required particle couplings throughout its allowed local vacuum family and reproduces the target spectrum. For the bicubic the two conditions are the light Higgs determinant h(P,f)=0 and Δ=bc₁−ad₁=0 suppressing two right-handed operators. Even jointly they leave QQQL. The tetraquadric tests shape selection on a different space. No identification of its odd coordinates with those two couplings has been derived.
+
+| Domain and assumptions | Established boundary and remaining opening |
+|---|---|
+| [0143](docs/evidence-law-0143.md)–[0147](docs/evidence-law-0147.md), selected five-dimensional reductions, index families and Tian–Yau branches | **VERIFIED** Geometric couplings and some multiplet counts. The index relation does not fix the number of generations independently of topology. Extra pairs survive the tested neutral deformations. **UNRESOLVED** Other topology and charged branches. |
+| [0148 review](docs/evidence-law-0148-review.md)–[0151](docs/evidence-law-0151.md), specified classical deformation complexes | **VERIFIED** Fixed 0111 exclusions and finite moving jets. **CONDITIONAL** The reciprocal sixth-order equation obstructs the two stated moving families. A truncated jet does not establish a complete vacuum. |
+| [0152](docs/evidence-law-0152.md)–[0155](docs/evidence-law-0155.md), listed Oxford charges, singlet supports and tested nonsplit extensions | **VERIFIED** Replacement operators survive the specified full-rank charge screen. In the nonsplit tetraquadric family the retained weak pair does not coexist with full charged ranks. **UNRESOLVED** Other recombinations and symmetries. |
+| [0156](docs/evidence-law-0156.md)–[0158](docs/evidence-law-0158.md), stable equivariant bicubic SU(4) monad and Wilson choices | **VERIFIED** Three families, four rank-three Dirac matrices, no light Higgs triplets and one tuned pair. The best tested dimension-five ranks are (2,0,0). All eleven shapes lift. Two independent changes of the target outputs remain even at fixed shape, defeating an independent hidden shape selector. N alone with zero FI cannot break B−L supersymmetrically. **UNRESOLVED** Soft breaking and lepton mixing. |
+| [0159](docs/evidence-law-0159.md)–[0161](docs/evidence-law-0161.md), four completed bicubic examples | **VERIFIED** The graph prescription missed 189 basepoint families. The additional hidden singlet at a simple mass zero is obstructed. **CONDITIONAL** In the compact protected singlet prescription with the stated regularity, worldsheet terms leave a critical sheet over both targets. This does not cover other completions, kinetic corrections or singular effective theories. |
+| [0162](docs/evidence-law-0162.md), specified common line walls, one-relation monads, independent cubic jumps, sign extensions and split fallbacks | **VERIFIED** Index, stability, mirror or tangent obstructions exclude the named visible families. A single tetraquadric sign extension has rank at most four. Five can hit thirteen odd tangents but allow nonlinear drift of all thirteen coefficients. **UNRESOLVED** Coupled nonabelian extensions, a complete anomaly sector and dynamics lifting the remaining fields. |
+
+**VERIFIED continuation.** [LAW-0163](campaign/agent-a/studies/LAW-0163/README.md) recovers the geometry and counts additional E₈ deformations. **CONDITIONAL** One light direction can link frequency ratios, differential free fall and expansion following a single optical calibration in a specified effective theory. **UNRESOLVED** Its microscopic origin and the full vacuum. A redundant coordinate time does not decide whether temporal structure is fundamental. Unification remains primary. Manuscript on hold.
+
+---
+
 # Unification status · through LAW-0147
 
 **The colored deformation leaves the infinitesimal geometry test unconstrained.** In [LAW-0147](campaign/agent-a/studies/LAW-0147/README.md), a finite small bundle deformation lifts one pair in each colored sector while admitting all nine infinitesimal complex-structure variations. A joint family leaves ten extra vectorlike pairs. The proposed [local observer](campaign/agent-a/studies/LAW-0147/observer.md) relates the spectrum to a conditional mark probability and a thermal weight. A history-dependent rival defeats inference from all pairwise calibrations. Unification remains primary. Neither vacuum selection nor the origin of time is established.

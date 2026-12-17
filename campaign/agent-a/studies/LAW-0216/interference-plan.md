@@ -1,0 +1,3 @@
+# Interference after the local averages
+
+The inherited four-event diamond provides a discriminating held-out statistic for local versus shared spacing. Equalize only the ensemble means and single-arm distributions. Use unit input, equal split and recombination with one passive attenuation sqrt(h) at each receiving vertex, independently repeated preparations, all ports counted. Prediction at fixed band ratio two is a nonzero mean dark yield at phase π for local independent marks, zero for a fully shared arm attenuation. Treat the vacuum intensity bound separately. Challenge the inference with a phase-noise rival and both output counts. This is a proposed laboratory analogue with a supplied source, switches, reference and ports. No actual detector data.

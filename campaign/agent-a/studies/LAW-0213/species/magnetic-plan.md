@@ -1,0 +1,3 @@
+# Additional exploratory control after single-edge solution
+
+Restore the old unfiltered magnetic coefficient 75 using 18+51 fully charged groups and one group with neutral partners. Their charged Dirac states all have unit charge, the first 18 share the lighter new mass and the other 52 have a common mass. Retain the single edge. Vary the heavier threshold rapidity [.01,1.5] and bracket a simultaneous solution or record an inconclusive attempt. Retain η=.01 and the same H1/H2. Reject a coincident tower on any charge, stress, kinematic, free cancellation or spinless Maxwell inconsistency. Test old wave separately.

@@ -1,0 +1,3 @@
+# Exploratory strengthening to two tips
+
+Before scoring, impose x↦1−x symmetry on h=a⁴, W=1. This makes both link means identical within a history. Match n=100, both means and the pair fraction across two histories. Vary h around a symmetric concave quadratic by opposite signed polynomial perturbations with zero normalization and zero first variation of pair probability, then use the intermediate value theorem for the link mean. Search for a >2.1% amplitude ratio and test the null energy condition via 5h′²−4hh″≥0. Also retain the separate nonsymmetric G pair for the primary samples, centering P at .7 and using opposite half-weight quadratic perturbations. No selection based on synthetic sample scores.

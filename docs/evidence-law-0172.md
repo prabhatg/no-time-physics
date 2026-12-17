@@ -1,0 +1,9 @@
+# LAW-0172 · Matter and entropy on causal links
+
+**VERIFIED in scope.** A finite [Sorkin–Johnston scalar endpoint construction](../campaign/agent-a/studies/LAW-0172/field.md) calculates thermal modular steps from the same links as the [retarded scalar propagator](../campaign/agent-a/studies/LAW-0172/matter/README.md). The nondegenerate endpoint subsystem has entropy below 24.934 nats per molecule at up to twice the pivot benchmark mean population. **REFUTED** It cannot supply the required 36.276 nats in this setup. Center, regulator, other fields and outer volume remain open.
+
+**VERIFIED within the stipulated laws.** [Total path reversal](../campaign/agent-a/studies/LAW-0172/horizon.md) implies the Gaussian ratio two. A reversible thermal swap refutes the generic horizon-only identity. A bit and a trit predict consistency multipliers .961797 and .910239 in a specific jump model. [Conserved kinetic rivals](../campaign/agent-a/studies/LAW-0172/current.md) coincide on homogeneous response and differ on the light cone.
+
+**CONDITIONAL numerical evidence.** [Clock and ruler](../campaign/agent-a/studies/LAW-0172/distance.md) include 1,728 clock histories and 288 paired distance cases. Exponents depend on size range. Equally long paths need not predict the same phase. **UNRESOLVED** Asymptotic scaling, single-history quantum transport, gravitational coupling, emergence of time and distance, and external replication. Manuscript on hold.
+
+[Report](../campaign/agent-a/studies/LAW-0172/README.md) · [Adversarial ledger](../campaign/agent-a/studies/LAW-0172/review.md) · [Lean](../campaign/agent-a/studies/LAW-0172/Transport.lean) · [Z3](../campaign/agent-a/studies/LAW-0172/cert.py) · [Archive](../campaign/agent-a/archives/LAW-0172.zip) · [Digest](../campaign/agent-a/archives/LAW-0172.sha256) · [Clean replay](../campaign/agent-a/archives/LAW-0172-clean.log)

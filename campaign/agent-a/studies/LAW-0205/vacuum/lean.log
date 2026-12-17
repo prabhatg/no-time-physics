@@ -1,0 +1,3 @@
+'Filter.positive' depends on axioms: [propext, Quot.sound]
+'Filter.neutral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Filter.limiting' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,80 @@
+17 phases Hessian 0.99999993
+N 1 D0 0.97907404 C -1.73168516 W -18.78022196 M2l2 0.02652582 inv_alpha 12.56637061
+charge 1 V 0.1195022438 P0 0.5597511219 record_entropy 0.6859896945
+charge 2 V 0.0002039408567 P0 0.5001019704 record_entropy 0.6931471598
+n 0 flux/Z 0 centered 0 energy 2
+n 1 flux/Z 0 centered 0 energy 2
+n 2 flux/Z 0 centered 0 energy 2
+n 3 flux/Z 0 centered 0 energy 2
+n 4 flux/Z 0 centered 0 energy 2
+n 5 flux/Z 0 centered -0.000244140625 energy 2
+n 6 flux/Z -0.00048828125 centered -0.00054931640625 energy 2
+n 7 flux/Z -0.0006103515625 centered -0.00048828125 energy 2
+zero-mean impulse work before 0 after 2.0
+n=3 survival * flag bright 0.000136657988747
+N 2 D0 0.95873326 C -1.39549946 W -14.74599358 M2l2 0.05305165 inv_alpha 25.13274123
+charge 1 V 0.3456909658 P0 0.6728454829 record_entropy 0.6321451702
+charge 2 V 0.01428078628 P0 0.5071403931 record_entropy 0.6930452067
+n 0 flux/Z 0 centered 0 energy 1
+n 1 flux/Z 0 centered 0 energy 1
+n 2 flux/Z 0 centered 0 energy 1
+n 3 flux/Z 0 centered 0 energy 1
+n 4 flux/Z 0 centered 0 energy 1
+n 5 flux/Z 0 centered -0.0001220703125 energy 1
+n 6 flux/Z -0.000244140625 centered -0.000274658203125 energy 1
+n 7 flux/Z -0.00030517578125 centered -0.000244140625 energy 1
+zero-mean impulse work before 0 after 1.0
+n=3 survival * flag bright 0.00016426891672
+N 4 D0 0.91956594 C -1.06929349 W -10.83152188 M2l2 0.10610330 inv_alpha 50.26548246
+charge 1 V 0.5879549011 P0 0.7939774506 record_entropy 0.5086389423
+charge 2 V 0.1195022438 P0 0.5597511219 record_entropy 0.6859896945
+n 0 flux/Z 0 centered 0 energy 0.5
+n 1 flux/Z 0 centered 0 energy 0.5
+n 2 flux/Z 0 centered 0 energy 0.5
+n 3 flux/Z 0 centered 0 energy 0.5
+n 4 flux/Z 0 centered 0 energy 0.5
+n 5 flux/Z 0 centered -6.103515625e-05 energy 0.5
+n 6 flux/Z -0.0001220703125 centered -0.000137329101562 energy 0.5
+n 7 flux/Z -0.000152587890625 centered -0.0001220703125 energy 0.5
+zero-mean impulse work before 0 after 0.5
+n=3 survival * flag bright 0.000193842151017
+N 16 D0 0.72153508 C -0.48837500 W -3.86049997 M2l2 0.42441318 inv_alpha 201.06192983
+charge 1 V 0.8756609922 P0 0.9378304961 record_entropy 0.2328957251
+charge 2 V 0.5879549011 P0 0.7939774506 record_entropy 0.5086389423
+n 0 flux/Z 0 centered 0 energy 0.125
+n 1 flux/Z 0 centered 0 energy 0.125
+n 2 flux/Z 0 centered 0 energy 0.125
+n 3 flux/Z 0 centered 0 energy 0.125
+n 4 flux/Z 0 centered 0 energy 0.125
+n 5 flux/Z 0 centered -1.52587890625e-05 energy 0.125
+n 6 flux/Z -3.0517578125e-05 centered -3.43322753906e-05 energy 0.125
+n 7 flux/Z -3.81469726562e-05 centered -3.0517578125e-05 energy 0.125
+zero-mean impulse work before 0 after 0.125
+n=3 survival * flag bright 0.000228962523458
+N 64 D0 0.31112986 C -0.12304542 W 0.52345492 M2l2 1.69765273 inv_alpha 804.24771932
+charge 1 V 0.9673508129 P0 0.9836754064 record_entropy 0.08336766565
+charge 2 V 0.8756609922 P0 0.9378304961 record_entropy 0.2328957251
+n 0 flux/Z 0 centered 0 energy 0.03125
+n 1 flux/Z 0 centered 0 energy 0.03125
+n 2 flux/Z 0 centered 0 energy 0.03125
+n 3 flux/Z 0 centered 0 energy 0.03125
+n 4 flux/Z 0 centered 0 energy 0.03125
+n 5 flux/Z 0 centered -3.81469726562e-06 energy 0.03125
+n 6 flux/Z -7.62939453125e-06 centered -8.58306884766e-06 energy 0.03125
+n 7 flux/Z -9.53674316406e-06 centered -7.62939453125e-06 energy 0.03125
+zero-mean impulse work before 0 after 0.03125
+n=3 survival * flag bright 0.000240155128525
+rectangles on cut sheet
+SU 2 1 1 area 1 perimeter 4 minus_log 2.079441542 per_P 0.519860385 per_A 2.079441542
+SU 3 1 1 area 1 perimeter 4 minus_log 3.178053830 per_P 0.794513458 per_A 3.178053830
+SU 2 1 8 area 8 perimeter 18 minus_log 16.635532333 per_P 0.924196241 per_A 2.079441542
+SU 3 1 8 area 8 perimeter 18 minus_log 25.424430643 per_P 1.412468369 per_A 3.178053830
+SU 2 2 4 area 8 perimeter 12 minus_log 16.635532333 per_P 1.386294361 per_A 2.079441542
+SU 3 2 4 area 8 perimeter 12 minus_log 25.424430643 per_P 2.118702554 per_A 3.178053830
+SU 2 3 3 area 9 perimeter 12 minus_log 18.714973875 per_P 1.559581156 per_A 2.079441542
+SU 3 3 3 area 9 perimeter 12 minus_log 28.602484473 per_P 2.383540373 per_A 3.178053830
+SU 2 4 4 area 16 perimeter 16 minus_log 33.271064667 per_P 2.079441542 per_A 2.079441542
+SU 3 4 4 area 16 perimeter 16 minus_log 50.848861286 per_P 3.178053830 per_A 3.178053830
+SU 2 8 8 area 64 perimeter 32 minus_log 133.084258668 per_P 4.158883083 per_A 2.079441542
+SU 3 8 8 area 64 perimeter 32 minus_log 203.395445142 per_P 6.356107661 per_A 3.178053830
+SU 2 16 16 area 256 perimeter 64 minus_log 532.337034670 per_P 8.317766167 per_A 2.079441542

@@ -1,0 +1,3 @@
+# Exploratory order discriminator
+
+Following the cone expansion and before scoring the new discriminator, test twice the probability that the first of two uniform interior events precedes the second in a thin causal interval, asymptotically flat value 1/10. With a(v)=1+Av+Bv²/2+…, the predicted link amplitude ratio has defect (B−2A²)D²/5, and the ordering fraction has defect 2(B−2A²)D²/525. Multiply the bare link by 1−(105/2)(fraction−1/10) on a separate dense calibration. Forecast improvement on the two nonconstant-curvature challenges, check 1% and retain breakdown. Independent matched preparations for calibration. The empty interval itself contains no pair.

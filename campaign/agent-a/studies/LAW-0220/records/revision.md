@@ -1,0 +1,3 @@
+# Bound refinements and attack support
+
+The initial count-error bound with independent occurrences of the same reference interval gave .05585 static speed uncertainty, above .05. Cancel the repeated reference before interval evaluation. The initial union allocation of 15 tags and 40 counts is enough for the primary 3 motions only. Enlarge to 19 and 52 to include the reversed positive-speed control. The first inspection of the conformal test showed height support can fail at tiny negative times. Center the transformation at the diamond's lower pole −.01 before computing final interval scores. Retain the same diamond, parameter, efficiency and tests.

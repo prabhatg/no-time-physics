@@ -1,0 +1,8 @@
+shear 8 32 massive fail fail
+shear 16 64 massive fail fail
+lapse 16 64 fail fail fail fail long short
+shear 32 128 massive fail fail
+shear 64 256 massive fail fail
+lapse 16 128 fail fail fail fail long short
+lapse 16 256 pass pass fail fail long long
+lapse 16 512 pass pass pass pass long long

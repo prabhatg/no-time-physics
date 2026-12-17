@@ -1,0 +1,3 @@
+# Explanatory follow-up after the 3+1 failure
+
+Test the derivative with respect to mass squared at zero field and zero mass between fixed timelike tips in four dimensions. Direct subtraction leaves an integer two-link count times −1/(24π²), whereas the continuum target is −1/(8π). Predict mean count 3π in the density limit, and ≥5% asymptotic relative RMS if unbiased. Confirm the mean independently by quadrature and simulate the actual counts with 128 fixed-n histories per size n=128,512,2048,8192,32768 in their enclosing diamond. Test conditional averaging over independent thinning as an exploratory rival. Use p=1,.25,n^(-1/3) with the effective density in the thinned rule. No claim about finite masses or dense covariance across all tips.

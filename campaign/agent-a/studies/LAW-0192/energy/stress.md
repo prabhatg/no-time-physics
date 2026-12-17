@@ -1,0 +1,3 @@
+# Exploratory stress test after the trace comparison
+
+Keep the projected continuum covariance and radial gauge. Contract the gauge-covariant kinetic stress on the central spatial slice. Test its electric and magnetic second derivatives including the A² contact. Compare their signs to each other and to the raw trace. This is a Galerkin energy diagnostic with canonical scalar stress supplied. The two-mode regulator does not preserve the minimally coupled field equation or a canonical equal-time bracket. Add a direct test for the admitted cusp by varying the raw field around zero on the last history.

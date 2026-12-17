@@ -1,0 +1,5 @@
+# Agent B #494, item 2
+
+Test whether Lorentz symmetry of unmarked Minkowski Poisson intervals forces a universal soft coupling. Attach a uniform unit timelike direction n and a positive subluminal scalar channel with u²=1−δ in that frame. Compare δ=0,.0001,.001,.01, a null control species, and boosts 0,±.6. Use two-way times and independent overlap lengths along and across the boost. Infer boost magnitude from timelike count ratios on a tagged n reference and the laboratory worldline. Allow an unknown common multiplicative time normalization on the two round trips. Challenge unequal arm shapes, species-dependent response and lack of a reference for n.
+
+Target a simultaneous 95% upper bound on δ under the null and distinguish δ=.001 at 10¹² expected reference events. Test 10⁶,10⁹,10¹²,10¹⁵. Prove analytically which model assumptions allow this bound and give a counterexample for unconditional soft universality. Preserve the same-record metric. This is a prospective designed test, with no empirical observations.

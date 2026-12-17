@@ -1,0 +1,12 @@
+w g shear excess charge excess 4.000000000000 [15.62259067376 +/- 1.40e-12] [1.00000000000e-6 +/- 1.02e-18] [-0.00758804752905 +/- 5.53e-15]
+w g shear excess charge excess 10.00000000000 [15.87018083976 +/- 2.74e-12] [1.00000000000e-6 +/- 1.04e-18] [0.00474553688738 +/- 2.96e-15]
+tail e^-t integrated caps
+shear and moment, charge [26.83333333333 +/- 3.34e-12] [3298.424019221 +/- 3.39e-10]
+determinant, p, q, 1-p-q-eps [0.0186861222333 +/- 1.44e-14] [0.292609 +/- 3.13e-7] [0.707391 +/- 5.61e-7] [+/- 8.74e-7]
+slack min and max [4.469562579965e-7 +/- 1.23e-20] [8.735074656849e-7 +/- 3.15e-20]
+IVT charge residuals [-1.99e-12 +/- 7.37e-15] [2.76e-12 +/- 8.86e-15]
+minimum lower and upper [1.477983883280 +/- 2.94e-13] [1.477983883314 +/- 2.50e-13]
+refined w endpoints and charge residuals [5.851798840812 +/- 5.01e-13] [5.851798840844 +/- 2.51e-13] [-6e-14 +/- 9.75e-15] [2e-14 +/- 9.11e-15]
+refined minimum lower and upper [1.477983883280 +/- 2.94e-13] [1.477983883281 +/- 3.50e-13]
+strict box unsat
+duplicate ray cannot cover budget rectangle unsat

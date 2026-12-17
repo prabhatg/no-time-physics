@@ -1,0 +1,3 @@
+# Stronger detector, after binary scoring
+
+Keep all 28 rows, launch, pulse work, box and stop. Try to rule out 5% error at 10¹² repeats even for an arbitrary joint receiver observable restricted to the one complex site across all fresh copies, with both canonical quadratures and no preshared auxiliary correlation. A Gaussian mixture around a common squeezed pure kernel, chosen by scaling down both unpulsed variances proportionally, bounds quantum discrimination by an easier classical problem. Test positive definiteness of both residual covariances. If either fails, report unresolved. Use an independent collective measurement lower bound and retain binary upper costs. This is exploratory.

@@ -1,0 +1,3 @@
+# Exploratory exact synthesis after the flag-trace failure
+
+**CONDITIONAL.** Passive conjugation cannot alter a determinant. Try a driven four-kick loop on relative modes instead. Use binomial amplitudes from repeated SU(2) splits with probability e=sin⁸(c/2), counter-controlled signed weights, amplitude scales √c e^(3/4) for each leg. Test the compressed symmetric mode rotation for n=0..12 and the exact link angle, signed closure, and preservation of all idle outputs at every event extension for N≤5. Expect residue below 1e−10. Compare a hard assignment of first successes to the conditional average. The loop and drive strengths are new physical inputs. Charge memory and work. It is not passive zero-point induction.

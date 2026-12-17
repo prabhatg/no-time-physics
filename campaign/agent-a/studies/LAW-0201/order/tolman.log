@@ -1,0 +1,45 @@
+midpoint unsat
+narrow ambiguity sat
+disjoint count errors unsat
+disjoint count errors upper unsat
+rapidity half-width, proper over chord 255412811 989209566
+bath 1 p, inverse proper T in gap units 249750249 1099944733
+bath 2 p, inverse proper T in gap units 99281979 2205228161
+thermal lapse lower ticks, 1e-9 2004853601 1955912522 2055408760 14906
+sufficient events per history 2 3319993
+readings 2 128 13 9 3 3 6
+    full 0 0 0 0 0
+    narrow 0 0 0 0 0
+    ignore 0 0 0 0 0
+readings 2 256 13 32 12 4 13
+    full 0 0 1 0 0
+    narrow 1 1 1 1 1
+    ignore 0 0 1 0 0
+readings 2 512 30 70 36 8 37
+    full 0 0 1 1 0
+    narrow 0 0 1 0 0
+    ignore 0 0 1 0 0
+readings 2 1024 65 115 48 13 51
+    full 0 0 1 0 0
+    narrow 0 0 1 0 0
+    ignore 0 0 1 0 0
+sufficient events per history 4 199199492
+readings 4 128 0 4 3 0 0
+    full -1 -1 -1 -1 -1
+    narrow -1 -1 -1 -1 -1
+    ignore -1 -1 -1 -1 -1
+readings 4 256 4 5 2 0 2
+    full 0 0 -1 -1 -1
+    narrow 0 0 -1 -1 -1
+    ignore 0 0 -1 -1 -1
+readings 4 512 7 17 7 1 4
+    full 0 0 0 0 0
+    narrow 1 1 0 0 0
+    ignore 0 0 0 0 0
+readings 4 1024 19 23 14 0 4
+    full 0 0 -1 -1 -1
+    narrow 0 0 -1 -1 -1
+    ignore 0 0 -1 -1 -1
+pass,fail,empty full (0, 7, 1) (0, 7, 1) (3, 2, 3) (1, 4, 3) (0, 5, 3)
+pass,fail,empty narrow (2, 5, 1) (2, 5, 1) (3, 2, 3) (1, 4, 3) (1, 4, 3)
+pass,fail,empty ignore (0, 7, 1) (0, 7, 1) (3, 2, 3) (0, 5, 3) (0, 5, 3)

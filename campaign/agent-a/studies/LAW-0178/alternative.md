@@ -1,0 +1,3 @@
+# Energy ambiguity after independent attack
+
+**CONDITIONAL.** An independent reviewer supplied the rival weight 1+t−7/16, t=s², calibrated to a single unit elementary impulse. Check its claimed 5/32 offset in ΔH₁. Then demand preservation of the entire static Gauss calibration, one isolated impulse and the small-k coefficient. Choose w=1+t(t−a) with a fixed only by the impulse. Predict strictly positive deviation of ΔH₁ by the strict moment inequality. Evaluate it exactly and challenge positivity, locality and the possibility of identification from finitely many probes. Test irregular contours without retuning.

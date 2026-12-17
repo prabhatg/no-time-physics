@@ -1,0 +1,3 @@
+# Transfer of the new local witnesses
+
+The W=16 search in local/refine.log gives promising additional candidates without exact extra zeros. Use the first branch (index 1) of K=8,12,16. Hold all seven, eleven or fifteen independent printed coefficients fixed, enforcing the low-energy curvature with c₁. Extend the same W=8…256 IR test. Check if any one candidate keeps both the soft speed and the full charged speed within the one-percent requirements as the mass in lattice units drops. Look for extra slow branches in the local audit. This is a test of the printed numbers, separate from the exact matched witnesses.

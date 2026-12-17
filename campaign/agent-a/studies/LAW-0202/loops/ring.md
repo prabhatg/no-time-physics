@@ -1,0 +1,3 @@
+# Additional finite detector after deriving the perimeter bound
+
+Take a four-edge ring inside a Dirichlet lattice, d=8+a² on the diagonal. Set all other matter sites to zero. Couple one complex scalar to a plaquette flux with Gaussian variance 4C/a². Compare quenched and determinant-weighted Wilson signals at a=2⁻¹², 2⁻¹⁴, 2⁻¹⁶, 2⁻²⁰ using C=1.746582784×10⁻⁹. Expect the determinant response to stay above the perimeter lower bound as the Gaussian signal dies. At a=2⁻²⁰ compare the signal difference for mass one and two. Keep a null q=0 phase control and a compact strong-noise limit with known exact measure. Use an ordinary two-port binary measurement. Report preparation cost for an absolute pass against the quenched rival and for resolving the masses.

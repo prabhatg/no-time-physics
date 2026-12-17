@@ -1,0 +1,54 @@
+ray (3, -1, -1, -1) r 1.7320508 round-speed 0.8660254 forward reverse chain0,0 1 3 4 0
+ray (-3, 1, 1, 1) r 1.7320508 round-speed 0.8660254 forward reverse chain0,0 3 1 0 4
+ray (1, 1, -1, -1) r 1.0000000 round-speed 1.0000000 forward reverse chain0,0 1 1 2 0
+ray (6, -2, -2, -2) r 3.4641016 round-speed 0.8660254 forward reverse chain0,0 2 6 8 0
+ray (-6, 2, 2, 2) r 3.4641016 round-speed 0.8660254 forward reverse chain0,0 6 2 0 8
+ray (2, 2, -2, -2) r 2.0000000 round-speed 1.0000000 forward reverse chain0,0 2 2 4 0
+ray (12, -4, -4, -4) r 6.9282032 round-speed 0.8660254 forward reverse chain0,0 4 12 16 0
+ray (-12, 4, 4, 4) r 6.9282032 round-speed 0.8660254 forward reverse chain0,0 12 4 0 16
+ray (4, 4, -4, -4) r 4.0000000 round-speed 1.0000000 forward reverse chain0,0 4 4 8 0
+ray (24, -8, -8, -8) r 13.8564065 round-speed 0.8660254 forward reverse chain0,0 8 24 32 0
+ray (-24, 8, 8, 8) r 13.8564065 round-speed 0.8660254 forward reverse chain0,0 24 8 0 32
+ray (8, 8, -8, -8) r 8.0000000 round-speed 1.0000000 forward reverse chain0,0 8 8 16 0
+CIRCUIT direction, increments 1 [array([0, 0, 0, 4]), array([0, 0, 4, 0]), array([0, 4, 0, 0]), array([4, 0, 0, 0])]
+CIRCUIT direction, increments -1 [array([4, 4, 4, 0]), array([4, 4, 0, 4]), array([4, 0, 4, 4]), array([0, 4, 4, 4])]
+least_time unsat
+cannot_retime_all_four unsat
+can_retime_one sat
+single_zero sat
+half_speed_inside_all unsat
+N 96 chain n 1 work/continuum B vertex 1.0850926 0.9109029
+N 96 chain n 2 work/continuum B vertex 1.1359084 0.9749917
+N 96 chain n 4 work/continuum B vertex 1.0346307 0.9892747
+N 96 chain n 8 work/continuum B vertex 0.9995797 0.9644140
+N 96 body n 1 work/continuum B vertex 0.9518690 1.0093686
+N 96 body n 2 work/continuum B vertex 0.9792611 0.9690395
+N 96 body n 4 work/continuum B vertex 0.9260265 0.7979405
+N 192 chain n 1 work/continuum B vertex 1.0851050 0.9109674
+N 192 chain n 2 work/continuum B vertex 1.1360082 0.9755046
+N 192 chain n 4 work/continuum B vertex 1.0354374 0.9932902
+N 192 chain n 8 work/continuum B vertex 1.0063075 0.9938741
+N 192 body n 1 work/continuum B vertex 0.9526760 1.0133868
+N 192 body n 2 work/continuum B vertex 0.9859912 0.9985270
+N 192 body n 4 work/continuum B vertex 0.9889718 0.9666881
+N 192 body n 8 work/continuum B vertex 0.9285494 0.7975018
+N 384 chain n 1 work/continuum B vertex 1.0851066 0.9109754
+N 384 chain n 2 work/continuum B vertex 1.1360206 0.9755690
+N 384 chain n 4 work/continuum B vertex 1.0355371 0.9938032
+N 384 chain n 8 work/continuum B vertex 1.0071142 0.9978903
+N 384 body n 1 work/continuum B vertex 0.9527758 1.0138998
+N 384 body n 2 work/continuum B vertex 0.9867980 1.0025439
+N 384 body n 4 work/continuum B vertex 0.9957007 0.9961619
+N 384 body n 8 work/continuum B vertex 0.9914986 0.9661168
+common speed 13.856406460551018 13.856406460551018
+q 1 ports(++,+- at 0),lost,V,incident,mean deposited 0.21031001 0.00000000 0.57937997 1.00000000 0.42062003 0.01314438
+q 2 ports(++,+- at 0),lost,V,incident,mean deposited 0.21031001 0.00000000 0.57937997 1.00000000 0.42062003 0.05257750
+isotropic max 6.928203230275509 6.928203230275509
+q 1 ports(++,+- at 0),lost,V,incident,mean deposited 0.32427613 0.00000000 0.35144775 1.00000000 0.64855225 0.02026726
+q 2 ports(++,+- at 0),lost,V,incident,mean deposited 0.32427613 0.00000000 0.35144775 1.00000000 0.64855225 0.08106903
+order max 4 12
+q 1 ports(++,+- at 0),lost,V,incident,mean deposited 0.17691717 0.13587467 0.37441633 0.13121346 0.08208500 0.01954949
+q 2 ports(++,+- at 0),lost,V,incident,mean deposited 0.17691717 0.13587467 0.37441633 0.13121346 0.08208500 0.07819796
+order wait 12 12
+q 1 ports(++,+- at 0),lost,V,incident,mean deposited 0.23618328 0.00000000 0.52763345 1.00000000 0.47236655 0.01476145
+q 2 ports(++,+- at 0),lost,V,incident,mean deposited 0.23618328 0.00000000 0.52763345 1.00000000 0.47236655 0.05904582

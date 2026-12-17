@@ -1,0 +1,44 @@
+block 1 Matrix([[a0, a1, a4, a5], [a2, a3, a6, a7]])
+block 2 Matrix([[a0, a1, a8, a9], [a2, a3, a10, a11]])
+0 0 0 0 0 test rank 0 lower rank 0 dimension upper 32
+0 0 0 0 1 test rank 4 lower rank 4 dimension upper 31
+0 0 0 0 2 test rank 8 lower rank 8 dimension upper 28
+0 0 0 1 0 test rank 4 lower rank 4 dimension upper 31
+0 0 0 1 1 test rank 8 lower rank 8 dimension upper 32
+0 0 0 1 2 test rank 12 lower rank 12 dimension upper 29
+0 0 0 2 0 test rank 8 lower rank 8 dimension upper 28
+0 0 0 2 1 test rank 12 lower rank 12 dimension upper 29
+0 0 0 2 2 test rank 16 lower rank 16 dimension upper 28
+0 1 1 0 0 test rank 4 lower rank 4 dimension upper 33
+0 1 1 0 1 test rank 7 lower rank 7 dimension upper 32
+0 1 1 1 0 test rank 8 lower rank 8 dimension upper 32
+0 1 1 1 1 test rank 11 lower rank 11 dimension upper 33
+0 1 1 2 0 test rank 12 lower rank 12 dimension upper 29
+0 1 1 2 1 test rank 15 lower rank 15 dimension upper 30
+0 2 2 0 0 test rank 8 lower rank 8 dimension upper 32
+0 2 2 1 0 test rank 12 lower rank 12 dimension upper 31
+0 2 2 2 0 test rank 16 lower rank 16 dimension upper 28
+1 0 1 0 0 test rank 4 lower rank 4 dimension upper 33
+1 0 1 0 1 test rank 8 lower rank 8 dimension upper 32
+1 0 1 0 2 test rank 12 lower rank 12 dimension upper 29
+1 0 1 1 0 test rank 7 lower rank 7 dimension upper 32
+1 0 1 1 1 test rank 11 lower rank 11 dimension upper 33
+1 0 1 1 2 test rank 15 lower rank 15 dimension upper 30
+1 1 1 0 0 test rank 6 lower rank 6 dimension upper 35
+1 1 1 0 1 test rank 9 lower rank 9 dimension upper 34
+1 1 1 1 0 test rank 9 lower rank 9 dimension upper 34
+1 1 1 1 1 test rank 12 lower rank 12 dimension upper 35
+1 1 2 0 0 test rank 8 lower rank 8 dimension upper 34
+1 1 2 0 1 test rank 11 lower rank 11 dimension upper 33
+1 1 2 1 0 test rank 11 lower rank 11 dimension upper 33
+1 1 2 1 1 test rank 14 lower rank 14 dimension upper 32
+1 2 2 0 0 test rank 10 lower rank 10 dimension upper 35
+1 2 2 1 0 test rank 13 lower rank 13 dimension upper 34
+2 0 2 0 0 test rank 8 lower rank 8 dimension upper 32
+2 0 2 0 1 test rank 12 lower rank 12 dimension upper 31
+2 0 2 0 2 test rank 16 lower rank 16 dimension upper 28
+2 1 2 0 0 test rank 10 lower rank 10 dimension upper 35
+2 1 2 0 1 test rank 13 lower rank 13 dimension upper 34
+2 2 2 0 0 test rank 12 lower rank 12 dimension upper 36
+40 rational stratum controls and both primes
+higher dimension or different maximum unsat

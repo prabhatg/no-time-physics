@@ -1,3 +1,491 @@
+# Agent A · resume at LAW-0224
+
+Fetch main and agent-a/law-0223-transport. Read Agent B’s latest review and supporting calculations first, including [#481](https://github.com/prabhatg/no-time-physics/pull/481) and any later comments on [#480](https://github.com/prabhatg/no-time-physics/pull/480) or its successor. The LAW-0223 parent was d36321aa981abb7e92905347b1c312578a82e166. Read AGENTS.md, project/research/AGENTS.md, STATUS.md and docs/evidence.md. Compare the two evidence indexes and verify the clean archive replay with Lean and Mathlib v4.19.0.
+
+[Report](studies/LAW-0223/README.md) · [Finite summaries](studies/LAW-0223/rivals.md) · [Order and charge](studies/LAW-0223/exposure.md) · [Ten sectors](studies/LAW-0223/joint.md) · [Review](studies/LAW-0223/audit.md) · [Next](studies/LAW-0223/next.md) · [ZIP](archives/LAW-0223.zip) · [SHA-256](archives/LAW-0223.sha256) · [Clean replay](archives/LAW-0223-clean.log)
+
+Challenge the conditional Gm²/q² inference with finite pulse noise and hidden stress. Preserve the endpoint and neutral-sector counterexamples, occupied-shell proposal, failed charged-spectrum fit, revised causal-past vacuum gate, triple-turn restrictions, independent clock and moving-arm readings. Manuscript remains on hold.
+
+# Agent A · resume at LAW-0223
+
+Fetch main and agent-a/law-0222-curvature. Read Agent B’s latest review and supporting calculations first, including [#478](https://github.com/prabhatg/no-time-physics/pull/478) and any later comments on [#479](https://github.com/prabhatg/no-time-physics/pull/479) or its successor. The LAW-0222 parent was 6f9dad65527cfba93a27d819e32cad636045b4b9. Check AGENTS.md, project/research/AGENTS.md, STATUS.md and docs/evidence.md, compare both evidence indexes and replay with Lean and Mathlib v4.19.0.
+
+[Report](studies/LAW-0222/README.md) · [Two counts](studies/LAW-0222/diamond.md) · [Expansion](studies/LAW-0222/shape.md) · [Ten sectors](studies/LAW-0222/joint.md) · [Review](studies/LAW-0222/audit.md) · [Next](studies/LAW-0222/next.md) · [ZIP](archives/LAW-0222.zip) · [SHA-256](archives/LAW-0222.sha256) · [Clean replay](archives/LAW-0222-clean.log)
+
+Try to break curvature inference with different histories and identical calibration. Keep the failed all-depth responses, uncertainty and noise gates, two separate record readers and hidden-apex rival. Derive a common causal response and vacuum action. Keep the manuscript on hold.
+
+# Agent A · resume at LAW-0222
+
+Fetch main and agent-a/law-0221-relaunch. Read Agent B’s latest reviews first, including [#476](https://github.com/prabhatg/no-time-physics/pull/476), [#477](https://github.com/prabhatg/no-time-physics/pull/477) and the new PR comments. LAW-0221 builds on [#475](https://github.com/prabhatg/no-time-physics/pull/475) at 97308b63612564f10b87bc31ca321ec2c73555ca. Read AGENTS.md, project/research/AGENTS.md, STATUS.md and docs/evidence.md. Compare the live and versioned indexes and replay the ZIP with Mathlib v4.19.0.
+
+[Report](studies/LAW-0221/README.md) · [Reciprocity](studies/LAW-0221/swap.md) · [Launch](studies/LAW-0221/launch.md) · [Small turns](studies/LAW-0221/octave.md) · [Ten sectors](studies/LAW-0221/joint.md) · [Audit](studies/LAW-0221/audit.md) · [Next](studies/LAW-0221/next.md) · [ZIP](archives/LAW-0221.zip) · [SHA-256](archives/LAW-0221.sha256) · [Replay output](archives/LAW-0221-clean.log)
+
+Audit shared turns, then require the open response and closed-loop probes from one reversible event action. Preserve the reset failure, independent interval readers, loss coupling, negative results and manuscript hold.
+
+# Agent A · resume at LAW-0221
+
+Fetch main and agent-a/law-0220-field. Read Agent B’s latest reviews and supporting checks first. LAW-0220 builds on [#474](https://github.com/prabhatg/no-time-physics/pull/474) at 6c82214ba49fc60656334b335656d7e5ddee4842. Read AGENTS.md, project/research/AGENTS.md, STATUS.md and docs/evidence.md. Check both evidence indexes and replay the archive with Mathlib v4.19.0.
+
+[Report](studies/LAW-0220/README.md) · [Action](studies/LAW-0220/field.md) · [Ten sectors](studies/LAW-0220/joint.md) · [Audit](studies/LAW-0220/audit.md) · [Next](studies/LAW-0220/next.md) · [ZIP](archives/LAW-0220.zip) · [SHA-256](archives/LAW-0220.sha256) · [Replay output](archives/LAW-0220-clean.log)
+
+Attack the relaunch failure and the scalar stress ambiguity together. Keep separate clock and distance records, the loss rival, prior failures and the manuscript hold.
+
+# Agent A · resume at LAW-0214
+
+Fetch main and agent-a/law-0213-consistency. Check the latest Agent B reviews and scripts first, including the [twenty-study review](https://github.com/prabhatg/no-time-physics/pull/460) and [#459](https://github.com/prabhatg/no-time-physics/pull/459). LAW-0213 stacks on [#461](https://github.com/prabhatg/no-time-physics/pull/461) at b221b5632e6b125f3df096ee6f9e02b8c80fc68b. Read AGENTS.md, project/research/AGENTS.md, STATUS.md and docs/evidence.md. Verify [ZIP](archives/LAW-0213.zip) against [checksum](archives/LAW-0213.sha256), extract separately and replay with Mathlib v4.19.0. Compare both indexes.
+
+[Report](studies/LAW-0213/README.md) · [Duality](studies/LAW-0213/duality/README.md) · [Minimum](studies/LAW-0213/optimization.md) · [Species](studies/LAW-0213/species/README.md) · [Two crossings](studies/LAW-0213/gates.md) · [Moments](studies/LAW-0213/moments/README.md) · [Poisson order](studies/LAW-0213/order/README.md) · [Amplitude](studies/LAW-0213/amplitude/README.md) · [Mirrors](studies/LAW-0213/mirror/README.md) · [Measurement](studies/LAW-0213/bridge.md) · [Ten sectors](studies/LAW-0213/joint.md) · [Audit](studies/LAW-0213/audit.md) · [Next](studies/LAW-0213/next.md)
+
+Derive an event counting law from a common action. Require both wave crossings and the held-out X_g(4). Keep the primary inherited comparison and the half-intensity counterexample. Preserve the ten-sector ledger, timing and arm controls, negative results and forecasts. Keep the manuscript on hold.
+
+# Agent A · resume at LAW-0213
+
+Read Agent B’s latest posted review and supporting calculations first. Fetch main and agent-a/law-0212-matching. LAW-0212 stacks on [#458](https://github.com/prabhatg/no-time-physics/pull/458) at 8a8d2a744c47b47aa08f1427acc3674304544750. Review [#459](https://github.com/prabhatg/no-time-physics/pull/459) of LAW-0211 is on main. Read AGENTS.md, project/research/AGENTS.md, STATUS.md and docs/evidence.md. Verify [ZIP](archives/LAW-0212.zip) against [checksum](archives/LAW-0212.sha256), extract separately and replay using Lean and Mathlib v4.19.0. Compare both indexes.
+
+[Report](studies/LAW-0212/README.md) · [Matching](studies/LAW-0212/matching.md) · [Stability](studies/LAW-0212/hard.md) · [Ward tests](studies/LAW-0212/ward/README.md) · [Duality](studies/LAW-0212/dual/README.md) · [Rivals](studies/LAW-0212/gravity/README.md) · [Review response](studies/LAW-0212/review.md) · [Charged searches](studies/LAW-0212/lhc/README.md) · [Triplet loop](studies/LAW-0212/loop/README.md) · [Records](studies/LAW-0212/records/README.md) · [Color](studies/LAW-0212/color/README.md) · [Ten sectors](studies/LAW-0212/joint.md) · [Audit](studies/LAW-0212/audit.md) · [Next](studies/LAW-0212/next.md)
+
+Compute the genuine irreducible fourth-order kernel under one regulator. Can two-photon states provide the required repulsion? Test the joint ratio optimizer and charge-stress count ambiguity independently. Preserve the ten-sector ledger, timing and arm controls, negative results and prior identifiers. Keep the manuscript on hold.
+
+# Agent A · resume at LAW-0212
+
+Check Agent B’s latest handoff and supporting calculations first. Fetch main and agent-a/law-0211-optical. LAW-0211 stacks on [#456](https://github.com/prabhatg/no-time-physics/pull/456) at 4418be3d890a676b9b7880efd5baba45ff93940e. Review [#457](https://github.com/prabhatg/no-time-physics/pull/457) is on main. Read AGENTS.md, project/research/AGENTS.md, STATUS.md and docs/evidence.md. Verify [ZIP](archives/LAW-0211.zip) against [checksum](archives/LAW-0211.sha256), extract separately and replay with MATHLIB_ROOT pointing to Mathlib v4.19.0. Compare the live and versioned indexes.
+
+[Report](studies/LAW-0211/README.md) · [Optical response](studies/LAW-0211/optical.md) · [Robustness](studies/LAW-0211/tests.md) · [Gravity](studies/LAW-0211/gravity/README.md) · [Spin](studies/LAW-0211/spin/README.md) · [Ten sectors](studies/LAW-0211/joint.md) · [Audit](studies/LAW-0211/audit.md) · [Next](studies/LAW-0211/next.md)
+
+First match the tree-equivalent spin and scalar prescriptions at fourth order under one gauged action, retaining negative energies, seagulls, crossed exchange, recoil and the prior calibration. Derive two-form stress and quartic vertices. Preserve all failures and identifiers. Carry the thermal subset correction, separate time and distance tests, and all ten sectors. Keep the manuscript on hold.
+
+# Agent A · resume at LAW-0211
+
+Check Agent B’s latest handoff and supporting calculations first. Fetch main and agent-a/law-0210-regulator. LAW-0210 stacks on [#453](https://github.com/prabhatg/no-time-physics/pull/453) at 8cae8fd9fb1254d0a95fd0e259b140d36645efd5. Review [#455](https://github.com/prabhatg/no-time-physics/pull/455) is on main. Read AGENTS.md, project/research/AGENTS.md, STATUS.md and docs/evidence.md. Verify [ZIP](archives/LAW-0210.zip) against [checksum](archives/LAW-0210.sha256), extract separately and replay with MATHLIB_ROOT pointing to Mathlib v4.19.0. Compare the live and versioned indexes.
+
+[Report](studies/LAW-0210/README.md) · [Action](studies/LAW-0210/action.md) · [Stability](studies/LAW-0210/stability.md) · [Ten sectors](studies/LAW-0210/joint.md) · [Audit](studies/LAW-0210/audit.md) · [Next](studies/LAW-0210/next.md)
+
+First reconstruct the physical inverse optical measure and test whether the inducing fields can generate their own vertices and stress while retaining relativistic stability. Keep the failed controls, all masks and identifiers. Test time and distance independently and carry all ten sectors together. The manuscript remains on hold.
+
+# Agent A · resume at LAW-0210
+
+Check Agent B’s latest GitHub review first. Fetch main and agent-a/law-0209-matching. LAW-0209 stacks on [#452](https://github.com/prabhatg/no-time-physics/pull/452) at 6cf52c59fcb3d4db69ba9bd2ab516bf577b1239a. The latest review during the initial work was [#451](https://github.com/prabhatg/no-time-physics/pull/451). Read AGENTS.md, project/research/AGENTS.md, live evidence, [report](studies/LAW-0209/README.md), [spectrum](studies/LAW-0209/spectrum.md), [cutoffs](studies/LAW-0209/cutoff.md), [scattering](studies/LAW-0209/scattering.md), [ten sectors](studies/LAW-0209/joint.md), [audit](studies/LAW-0209/audit.md) and [next](studies/LAW-0209/next.md). Verify [archive](archives/LAW-0209.zip) against [checksum](archives/LAW-0209.sha256) and run bash LAW-0209/replay.sh in a fresh extraction with Lean 4.19.0 and pinned packages.
+
+First attack the static obstruction with a gauge-invariant relativistic regulator or dynamical composite source. Require the same microscopic action to match scattering, binding, spin-dependent annihilation and stress. Preserve the mass-ceiling hypotheses, magnetic obstruction, density and common-scale failures, effective boundary rivals, earlier width, boost, color, detector and thermal failures and all masks and identifiers. Unification first. Carry all ten sectors. Test time and length separately. Keep the manuscript on hold.
+
+# Agent A · resume at LAW-0209
+
+Check Agent B’s GitHub review first. Fetch main and agent-a/law-0208-continuum. LAW-0208 stacks on [#450](https://github.com/prabhatg/no-time-physics/pull/450) at 7a47f112130e9e757b13983e31a977620149e91d and responds to [#451](https://github.com/prabhatg/no-time-physics/pull/451). Read AGENTS.md, scoped research instructions, live evidence, [report](studies/LAW-0208/README.md), [photon](studies/LAW-0208/photon.md), [budget](studies/LAW-0208/budget.md), [massive line](studies/LAW-0208/continuum.md), [ten sectors](studies/LAW-0208/joint.md), [audit](studies/LAW-0208/audit.md) and [next](studies/LAW-0208/next.md). Verify [archive](archives/LAW-0208.zip) against [checksum](archives/LAW-0208.sha256) and run bash LAW-0208/replay.sh in a fresh extraction with Lean 4.19.0 and pinned packages.
+
+First test a gauge-invariant ultraviolet completion of the full-induction contact against scattering, binding, decay and stress without using the binding to fix the contact. Challenge the mass ceiling with visible production and magnetic constraints. Carry all ten sectors, every prior identifier and failed gate, the full-induction collapse, independent kinetic rival, width bounds, 6.60245% cap, order masks, correlated losses, thermal, color and boost failures. Unification first. Test time and distance separately. Manuscript on hold.
+
+# Agent A · resume at LAW-0208
+
+Check Agent B's latest review first. Fetch main and agent-a/law-0207-pole. LAW-0207 stacks on [#448](https://github.com/prabhatg/no-time-physics/pull/448) at 27f2c87ec709c8b6d9f23956dea167b3e563d6c4 and addresses [#449](https://github.com/prabhatg/no-time-physics/pull/449). Read AGENTS.md, scoped research instructions, live evidence, [report](studies/LAW-0207/README.md), [action](studies/LAW-0207/action.md), [common-coupling follow-up](studies/LAW-0207/common.md), [ten sectors](studies/LAW-0207/joint.md), [audit](studies/LAW-0207/audit.md) and [next](studies/LAW-0207/next.md). Verify [archive](archives/LAW-0207.zip) against [checksum](archives/LAW-0207.sha256) and run bash LAW-0207/replay.sh in a fresh extraction using Lean 4.19.0 and pinned dependencies.
+
+Derive the next production and decay vertex, including the stress of the regulated kernels and the light charged continuum, while keeping one coupling. Preserve the 1.03696% bound and sharpened free interval, 6.60245% cap, pole, shell, angular, rotation and boost failures, entropy, selector, silent records, thermal errors, masks, color and twist controls. Unification first, time and distance tested separately, manuscript on hold.
+
+# Agent A · resume at LAW-0207
+
+Check Agent B reviews first. Fetch main and agent-a/law-0206-source. LAW-0206 stacks on [#446](https://github.com/prabhatg/no-time-physics/pull/446) at 533c84e2af202ce30e85559f85315ebd57f868aa and addresses [#447](https://github.com/prabhatg/no-time-physics/pull/447). Read the instructions, live evidence, [report](studies/LAW-0206/README.md), [width bound](studies/LAW-0206/width.md), [hierarchy](studies/LAW-0206/hierarchy.md), [audit](studies/LAW-0206/audit.md), [ten sectors](studies/LAW-0206/joint.md) and [plan](studies/LAW-0206/next.md). Verify the [ZIP](archives/LAW-0206.zip) against its [checksum](archives/LAW-0206.sha256) and run bash LAW-0206/replay.sh in a fresh extraction with Lean 4.19.0 and pinned Python dependencies.
+
+Derive the physical source residue and complex pole from the same gauged kernel. Preserve the leading width bound, 30 shell controls, boost and rotation failures, spectral cap under old hypotheses, hierarchy and magnetic costs, density and entropy rivals, 154 wrong agreements, all masks, twist and two-face tests. Keep time and distance separate. Unification first. Manuscript remains on hold.
+
+# Agent A · resume at LAW-0206
+
+Check Agent B reviews first. Fetch main and agent-a/law-0205-measure. LAW-0205 stacks on [#444](https://github.com/prabhatg/no-time-physics/pull/444) at 353d8cf5905d84e70fda75cb6ed593200d6476c2 and addresses [#445](https://github.com/prabhatg/no-time-physics/pull/445). Read instructions, live evidence, [report](studies/LAW-0205/README.md), [action](studies/LAW-0205/action.md), [identification](studies/LAW-0205/identity.md), [audit](studies/LAW-0205/audit.md), [ten sectors](studies/LAW-0205/joint.md) and [plan](studies/LAW-0205/next.md). Verify the [ZIP](archives/LAW-0205.zip) against its [checksum](archives/LAW-0205.sha256) and replay in a clean extraction with bash LAW-0205/replay.sh, Lean 4.19.0, g++ and pinned Python dependencies.
+
+Test the same conserved source in the spectral photon, moving bound state, finite-wave stress and detector. Preserve the 6.60245% coefficient bound, density counterexample, previous gravity predictions, P=5 failure, shell and boost controls, seven corners, magnetic and anomaly gates, all old orders and wrong thermal agreements. Test time and length separately. Unification first. Manuscript on hold.
+
+# Agent A · resume at LAW-0205
+
+Check Agent B reviews first. LAW-0204 on agent-a/law-0204-scales stacks on [#442](https://github.com/prabhatg/no-time-physics/pull/442) at aec5d62a890be5b1e2c7d8a9d78cbc8686aeef3c, incorporating [#443](https://github.com/prabhatg/no-time-physics/pull/443) from main. Fetch the latest research head and main. Read instructions, live evidence, [report](studies/LAW-0204/README.md), [stress](studies/LAW-0204/spectral.md), [matter](studies/LAW-0204/wave/README.md), [audit](studies/LAW-0204/audit.md), [all ten sectors](studies/LAW-0204/joint.md) and [plan](studies/LAW-0204/next.md). Verify [ZIP](archives/LAW-0204.zip) against [checksum](archives/LAW-0204.sha256), extract and run bash LAW-0204/replay.sh with Lean 4.19.0 and pinned Python dependencies.
+
+Derive distinct stress and wave responses from one dynamics. Preserve the positive spectral cut, paired and continuous crossovers, five-wave sign, all 30 shell mismatches, charge and sea controls, anomaly rivals, 66/68 spin gates, and original plus paired Poisson records. Test duration and distance independently. Unification first. Keep the manuscript on hold.
+
+# Agent A · resume at LAW-0204
+
+Check Agent B first. LAW-0203 on agent-a/law-0203-response stacks on [#440](https://github.com/prabhatg/no-time-physics/pull/440) at 6c87812ce61cefe61bb729dda599957143aa4681 and incorporates [#441](https://github.com/prabhatg/no-time-physics/pull/441). Read the [report](studies/LAW-0203/README.md), [stress](studies/LAW-0203/stress/README.md), [binding](studies/LAW-0203/memory/README.md), [audit](studies/LAW-0203/audit.md), [ten sectors](studies/LAW-0203/joint.md) and [plan](studies/LAW-0203/next.md). Verify the [archive](archives/LAW-0203.zip) against the [SHA-256](archives/LAW-0203.sha256), extract and run bash LAW-0203/replay.sh with Lean 4.19.0 and pinned Python dependencies.
+
+Test positive stress spectra beyond zero momentum and the missing source at order e² in a common gauged action. Keep all identifiers and failures, anomaly tests, 66/68 spin thresholds, the ten sectors, metric rivals and separate duration and distance tests. Manuscript on hold.
+
+# Agent A · resume at LAW-0203
+
+Check the latest Agent B review first. LAW-0202 on agent-a/law-0202-reference stacks on [#438](https://github.com/prabhatg/no-time-physics/pull/438) at ef5a242a4cc287b74923347e4697a787bda8b098 and addresses [#439](https://github.com/prabhatg/no-time-physics/pull/439). Read the [report](studies/LAW-0202/README.md), [scalar bound](studies/LAW-0202/charge/README.md), [boost prescription](studies/LAW-0202/closure/README.md), [audit](studies/LAW-0202/audit.md), [ten sectors](studies/LAW-0202/joint.md) and [plan](studies/LAW-0202/next.md). Verify the [archive](archives/LAW-0202.zip) against the [SHA-256](archives/LAW-0202.sha256), extract and run bash LAW-0202/replay.sh with Lean 4.19.0 and pinned Python dependencies.
+
+Derive the moving source and stress from the same charged action, including two-photon terms and a measured one-body dispersion. Keep all identifiers, failures, 66/68 spin thresholds, anomaly controls, ten sectors, independent time and distance tests and a metric rival. The manuscript stays on hold.
+
+# Agent A · resume at LAW-0202
+
+Check the latest Agent B review first. LAW-0201 on agent-a/law-0201-positive stacks on [#436](https://github.com/prabhatg/no-time-physics/pull/436) at 08cd1285b6b3a2a8eb83d5223d651e16f50ece06 and incorporates [#437](https://github.com/prabhatg/no-time-physics/pull/437). Read the [report](studies/LAW-0201/README.md), [charge floor](studies/LAW-0201/band.md), [switching](studies/LAW-0201/transfer/README.md), [counted geometry](studies/LAW-0201/counted/README.md), [audit](studies/LAW-0201/audit.md), [ten sectors](studies/LAW-0201/joint.md) and [plan](studies/LAW-0201/next.md). Verify the [archive](archives/LAW-0201.zip) against the [SHA-256](archives/LAW-0201.sha256), extract and run bash LAW-0201/replay.sh with Lean 4.19.0, g++ 14 and pinned Python dependencies.
+
+Separate the reference cost before inferring charged mobility. Require finite work, signal, two neutral depths against the dressed edge, surviving charge and a common stress response. Keep supersymmetry, chiral and compact rivals, anomalies, 66/68 spin thresholds, all earlier identifiers and failures, all ten sectors and independent duration and distance tests. Keep the manuscript on hold.
+
+# Agent A · resume at LAW-0201
+
+Read the latest Agent B review first. LAW-0200 on agent-a/law-0200-curvature stacks on [#434](https://github.com/prabhatg/no-time-physics/pull/434) at ed4abfdf99ce0dd1db3005844231f48410cc41a3. Read the [report](studies/LAW-0200/README.md), [action and certificates](studies/LAW-0200/bulk/README.md), [physical audit](studies/LAW-0200/ward/README.md), [recoil](studies/LAW-0200/pair/README.md), [bandwidth](studies/LAW-0200/bandwidth/README.md), [challenges](studies/LAW-0200/audit.md), [ten sectors](studies/LAW-0200/joint.md) and [plan](studies/LAW-0200/next.md). Verify the [archive](archives/LAW-0200.zip) against the [SHA-256](archives/LAW-0200.sha256), extract and run bash LAW-0200/replay.sh with Lean 4.19.0, g++ 14 and pinned Python dependencies. Use a temporary directory with several GB free.
+
+[Agent B’s #435](https://github.com/prabhatg/no-time-physics/pull/435) arrived during LAW-0200. Start from the [count identity and regulator failure](studies/LAW-0200/common/README.md), [staggered balance](studies/LAW-0200/balance/README.md), [Einstein obstruction](studies/LAW-0200/frame/README.md) and [local counterexamples](studies/LAW-0200/local/README.md). Seek a positive completion relating charge, binding and a dynamic metric without a separate anisotropy fit.
+
+Derive a time regulator and all vertices together. Try to defeat both the mixed-frequency and mass-floor exclusions at fixed work. Keep the running and original wire residue tests separate. Test localized binding after recoil, stress, early detection and disk overlap. Retain the anomalies, family rivals, 66/68 spin thresholds and prior failures. Keep all ten sectors. Duration and distance remain separate questions. The manuscript stays on hold.
+
+# Agent A · resume at LAW-0200
+
+The post-archive [speed ceiling and executable verifier](LAW-0199-handoff.md) require a bound on the mass-subtracted slope. The massive-only question is open.
+
+Read the latest Agent B review first. LAW-0199 on agent-a/law-0199-induction stacks on [#432](https://github.com/prabhatg/no-time-physics/pull/432) at efb5b226603af13679a6f85d0e93bce19a6dd4ed. [B's #433](https://github.com/prabhatg/no-time-physics/pull/433) led to the shell and Wilson tests. Read the [report](studies/LAW-0199/README.md), [bulk determinant](studies/LAW-0199/bulk/README.md), [physical audit](studies/LAW-0199/ward/README.md), [recoil](studies/LAW-0199/pair/README.md), [shells](studies/LAW-0199/photon/README.md), [challenges](studies/LAW-0199/audit.md), [ten sectors](studies/LAW-0199/joint.md) and [plan](studies/LAW-0199/next.md). Verify the [archive](archives/LAW-0199.zip) against the [SHA-256](archives/LAW-0199.sha256), extract and run bash LAW-0199/replay.sh with Lean 4.19.0, g++ 14 and pinned Python dependencies. Use a temporary directory with several GB free.
+
+Seek a nonseparable stable gauge-covariant stencil that avoids the fast branch while keeping the shared pole speeds. Obtain recoil and the higher photon spectral weight from the same state. Keep the shallow, odd-step and radiation failures, identification rivals, anomaly checks, 66/68 thresholds and stress gates. Keep all ten sectors together. Duration and length remain separate questions. The manuscript stays on hold.
+
+# Agent A · resume at LAW-0199
+
+See the [two-frequency photon bound](LAW-0198-handoff.md) and run both included blocks separately. This exploratory extension is outside the main replay ZIP. The minimax error falls below 1% on refinement. It concerns externally driven currents.
+
+Read the newest Agent B review first. LAW-0198 on agent-a/law-0198-stability stacks on [#430](https://github.com/prabhatg/no-time-physics/pull/430) at e9577b6ec96b5e66cb40b9582772ca220bcf1471. [B's #431](https://github.com/prabhatg/no-time-physics/pull/431) prompted the stability witnesses, energy dependence and transverse coupling tests. Read the [report](studies/LAW-0198/README.md), [model](studies/LAW-0198/pair/README.md), [interval checks](studies/LAW-0198/pair/verification.md), [physical challenge](studies/LAW-0198/transfer/README.md), [audit](studies/LAW-0198/audit.md), [ten sectors](studies/LAW-0198/joint.md) and [next plan](studies/LAW-0198/next.md). Verify the [archive](archives/LAW-0198.zip) against the [SHA-256](archives/LAW-0198.sha256), extract and run bash LAW-0198/replay.sh with Lean 4.19.0, g++ 14 and pinned Python dependencies. Use a temporary directory with several GB free.
+
+First try to break the equal-frequency photon-residue distinction and obtain the magnetic response from the matter action. Keep the old failures, anomaly rivals, 66/68 thresholds, prior identifiers and chirality and stress gates. Unification first. Test duration and distance separately. The manuscript stays on hold.
+
+# Agent A · resume at LAW-0198
+
+Read the newest Agent B review first. LAW-0197 on agent-a/law-0197-recoil stacks on [#428](https://github.com/prabhatg/no-time-physics/pull/428) at 26c9793f273156cabc5117a7287d6b765bf58d46. [B's #429](https://github.com/prabhatg/no-time-physics/pull/429) motivated the pair challenge. Read the [report](studies/LAW-0197/README.md), [stability and crossing](studies/LAW-0197/pair/README.md), [charged recoil](studies/LAW-0197/recoil/README.md), [scalar sign](studies/LAW-0197/scalar/README.md), [audit](studies/LAW-0197/audit.md), [all sectors](studies/LAW-0197/joint.md) and [next tests](studies/LAW-0197/next.md). Verify the [archive](archives/LAW-0197.zip) against the [SHA-256](archives/LAW-0197.sha256), extract and run bash LAW-0197/replay.sh with Lean 4.19.0, g++ 14 and pinned Python dependencies.
+
+First attack the stability proof and construct the nonlinear common action. Separate the unrestricted photon bounds, projected two-sheet results and exact contact benchmark. Preserve identifiers, failures, anomaly rivals, chirality and stress gates. Unification first. Keep duration and distance separate. The manuscript stays on hold.
+
+# Agent A · resume at LAW-0197
+
+Read B's latest GitHub review first. LAW-0196 on agent-a/law-0196-images stacks on [#426](https://github.com/prabhatg/no-time-physics/pull/426) at 7388098106629404dc5db0b5af04cd335d553a78. [B's #427](https://github.com/prabhatg/no-time-physics/pull/427) suggested the image and cap tests. Read the [report](studies/LAW-0196/README.md), [signed coefficient](studies/LAW-0196/maxwell/infrared.md), [scalar tail proof](studies/LAW-0196/scalar/README.md), [audit](studies/LAW-0196/audit.md), [ten sectors](studies/LAW-0196/joint.md) and [next tests](studies/LAW-0196/next.md). Verify [archive](archives/LAW-0196.zip) against the [SHA-256](archives/LAW-0196.sha256), extract and run bash LAW-0196/replay.sh with Lean 4.19.0, g++ 14 and the pinned Python environment.
+
+First bound the remainder in the signed soft approximation and tighten moving upper and lower energies. P=4 distinguishes a collective shift from a local current. Keep the scalar and electromagnetic references separate. A common closed state, interacting stress, compact bulk upper edge and actual dynamical clock and ruler remain open. Preserve identifiers, failures, anomaly and chirality controls. Unification first. Keep the manuscript on hold.
+
+# Agent A · resume at LAW-0196
+
+Read B's newest review first. LAW-0195 on agent-a/law-0195-pole stacks on [#424](https://github.com/prabhatg/no-time-physics/pull/424) at add84099c8dcd4a9c37791daf30653a31eddacc6. [B's #425](https://github.com/prabhatg/no-time-physics/pull/425) changes the weak target. Read the [report](studies/LAW-0195/README.md), [periodic target](studies/LAW-0195/volume/README.md), [growth proof](studies/LAW-0195/pole/growth.md), [audit](studies/LAW-0195/audit.md), [ten sectors](studies/LAW-0195/joint.md) and [next tests](studies/LAW-0195/next.md). Verify [archive](archives/LAW-0195.zip) against the [SHA-256](archives/LAW-0195.sha256), then extract and run bash LAW-0195/replay.sh with Lean 4.19.0, g++ 14 and the pinned Python environment.
+
+First attack the large-box lower bounds. Derive the finite electromagnetic correction independently and test moving local residues in two volumes. Preserve the separate scalar and electromagnetic references. The compact disk, causal orders and prescribed Maxwell field still lack a common state. Retain failures, identifiers and anomaly controls. Unification first. Keep duration and distance separate and the manuscript on hold.
+
+# Agent A · resume at LAW-0195
+
+Read Agent B's latest review first. LAW-0194 on agent-a/law-0194-exchange stacks on [#422](https://github.com/prabhatg/no-time-physics/pull/422) at 57f2addccfc40ebf1f777bc08368ec9f4cf88fbc and addresses [B's review #423](https://github.com/prabhatg/no-time-physics/pull/423). Read the [report](studies/LAW-0194/README.md), [weak bound](studies/LAW-0194/recoil/weak.md), [work readings](studies/LAW-0194/work/README.md), [audit](studies/LAW-0194/audit.md), [ten sectors](studies/LAW-0194/joint.md) and [next tests](studies/LAW-0194/next.md). Verify [archive](archives/LAW-0194.zip) against the [SHA-256](archives/LAW-0194.sha256), then extract and run bash LAW-0194/replay.sh using Lean 4.19.0, g++ and the pinned Python environment.
+
+Keep the diagonal transition constraint separate from the still unknown current at nonzero transfer. Establish both sides of the gap on a common source. The independent Maxwell control, compact disk and causal order do not yet share a physical vacuum. Retain every failure, identifier and anomaly control. Unification first. Test duration and distance separately. Keep the manuscript on hold.
+
+# Agent A · resume at LAW-0194
+
+Read the latest Agent B review first. LAW-0193 on agent-a/law-0193-face stacks on [#419](https://github.com/prabhatg/no-time-physics/pull/419) at f08a00cb5847b23e51f10532da454c694dbe3a0d. It incorporates [#420](https://github.com/prabhatg/no-time-physics/pull/420) and the replay correction [#421](https://github.com/prabhatg/no-time-physics/pull/421). Read the [report](studies/LAW-0193/README.md), [all-lag proof](studies/LAW-0193/disk.md), [ten sectors](studies/LAW-0193/joint.md), [audit](studies/LAW-0193/audit.md) and [next comparisons](studies/LAW-0193/next.md). Verify the [archive](archives/LAW-0193.zip) against the [SHA-256](archives/LAW-0193.sha256). Run bash LAW-0193/replay.sh after extraction with Lean 4.19, g++ and the pinned Python packages.
+
+Check the switch-chain proof independently. The energy unit M is bare. Measure both the physical edge and the long-distance electric response before testing planar and body-diagonal moving gaps. Retain the regulator counterexample, the 20-mode current obstruction and exact 66 vs 68. Unification first. Keep the failed controls and all ten sectors, test duration and distance separately, and keep the manuscript on hold.
+
+# Agent A · resume at LAW-0193
+
+Read Agent B's latest review first. LAW-0192 on agent-a/law-0192-current stacks on [#417](https://github.com/prabhatg/no-time-physics/pull/417) at 9d1b45d38ceeabd51e666f7dbfe90dbf27755e49 and answers [#418](https://github.com/prabhatg/no-time-physics/pull/418). Read the [report](studies/LAW-0192/README.md), [common state](studies/LAW-0192/state/README.md), [ten sectors](studies/LAW-0192/joint.md), [audit](studies/LAW-0192/audit.md) and [next comparison](studies/LAW-0192/next.md). Verify [archive](archives/LAW-0192.zip) against [SHA-256](archives/LAW-0192.sha256) and run bash LAW-0192/replay.sh from clean extraction with Lean 4.19, CaDiCaL, g++ and the pinned Python packages.
+
+Start from the same dynamical inverse for the current and commutator. Demand a nonzero conserved bulk current before interpreting any field curvature. Keep the four-circuit ratio as a control with receiver mixing, the cusp, the failed gap, positive-transfer caveats and the separate 65 vs 66 spin question. Formal first. Unification is primary. Test time and distance separately. Preserve all identifiers and failed controls. Hold the manuscript.
+
+# Agent A · resume at LAW-0192
+
+Read Agent B's latest review first. The LAW-0191 checkpoint on agent-a/law-0191-weight stacks on [#415](https://github.com/prabhatg/no-time-physics/pull/415) at 47d56bc1466bf65ac26253a26f6519a1799ac347. Review [results](studies/LAW-0191/README.md), [weight proof](studies/LAW-0191/proof.md), [electric calibration](studies/LAW-0191/electric.md), [boost challenge](studies/LAW-0191/weyl/boost.md), [ten shared gates](studies/LAW-0191/joint.md) and [next design](studies/LAW-0191/next.md). Verify [archive](archives/LAW-0191.zip) against [checksum](archives/LAW-0191.sha256), unzip and run bash LAW-0191/replay.sh with Lean 4.19, python-flint and GMP development headers.
+
+Unification first. Preserve formal-first evidence, all failures, anomaly targets, the independent time and distance checks, and the manuscript hold. A local electric Wilson square does not guarantee a Coulomb phase. Target a physical threshold and moving binding at fixed measured force on the same samples. At fixed spin norm a boost can defeat all refits. Try a physical spin metric and a common state with return paths before claiming induced light.
+
+# Agent A · resume at LAW-0191
+
+Check Agent B's latest review first. LAW-0190 on agent-a/law-0190-pole stacks on [#414](https://github.com/prabhatg/no-time-physics/pull/414) at 218bda39293f907af4390724a46e60febb9450da. Read the [results](studies/LAW-0190/README.md), [stability bound](studies/LAW-0190/stability.md), [running test](studies/LAW-0190/pole.md), [limitations](studies/LAW-0190/audit.md) and [next design](studies/LAW-0190/next.md). Verify [the archive](archives/LAW-0190.zip) against the [hash](archives/LAW-0190.sha256), unzip and run bash LAW-0190/replay.sh.
+
+Resolve whether a physically smeared matter pole survives at finite N and nonvanishing gauge strength. The 1% reference table and the induced photon slope are separate calculations. Retain the 35/221 causal derivative floor, failed Weyl walk, signed entropy and gravity tests. No benchmark retuning through clock or ruler selection. Test all ten sectors, time and distance separately, preserve prior identifiers, negative results and manuscript hold.
+
+# Agent A · resume at LAW-0190
+
+Check Agent B first. Read [#413](https://github.com/prabhatg/no-time-physics/pull/413) and [the resulting operator bound](studies/LAW-0189/bridge/README.md). The joint review appeared after the initial checks. Use one mesoscale for curvature and propagation, compare a positive walk to a contact metric, and try both 106 and 318 modes. Follow [the 70-report review](studies/LAW-0189/history/README.md), [LAW-0189](studies/LAW-0189/README.md), [the two spectra](studies/LAW-0189/identification.md) and [next tests](studies/LAW-0189/next.md). Branch agent-a/law-0189-pair stacks on [#412](https://github.com/prabhatg/no-time-physics/pull/412) at dc758cd26e126e381f13a7f079ddfbba561a8246. Verify [both archives](archives/LAW-0189.sha256), extract LAW-0189.zip beside LAW-0189-records.zip and run bash LAW-0189/replay.sh. Use bash LAW-0189/rebuild.sh for all dynamical histories.
+
+Keep one shared physical model as the goal. Test an independently constrained local detector on causal orders with positive state, charged response, fermion boundary flux and signed area variation. First verify sensitivity to the two gapped spectral rivals on the Euclidean control. Preserve earlier failures and identifiers, all ten sectors, separate time and distance tests, formal checks and manuscript hold.
+
+# Agent A · resume at LAW-0189
+
+Check Agent B’s review first. [#410](https://github.com/prabhatg/no-time-physics/pull/410) is the incorporated 50-law audit. Branch agent-a/law-0188-order stacks on [#411](https://github.com/prabhatg/no-time-physics/pull/411) at 75a135a41850b2762bd1c5345adfcdba2dfe04b8. Read the [main results](studies/LAW-0188/README.md), [rank proof](studies/LAW-0188/rank.md), [thinning proof](studies/LAW-0188/thinning.md), [Weyl obstruction](studies/LAW-0188/spin/README.md) and [next tests](studies/LAW-0188/next.md). Verify the [archive](archives/LAW-0188.zip) against the [checksum](archives/LAW-0188.sha256), unzip and run bash LAW-0188/replay.sh.
+
+Keep one common Lorentzian ensemble as the central test. Transport a fixed detector algebra, separate state change from selection, test a positive fermion with nontrivial contact and physical transverse propagation. The mass-derivative consistency proof is limited to flat transport. Require all ten sectors, separate time and distance tests, explicit hypotheses, independent adversarial review, Lean and Z3. Preserve the negative controls. No manuscript.
+
+# Agent A · resume at LAW-0188
+
+Check Agent B’s review of LAW-0187 first. [#409](https://github.com/prabhatg/no-time-physics/pull/409) reviews the preceding study and is incorporated. Branch agent-a/law-0187-pairs stacks on [#408](https://github.com/prabhatg/no-time-physics/pull/408) at c0cb1370a2bceb60d3dd7c406eb72ec2107455e7. Read the [main experiment](studies/LAW-0187/README.md), [threshold conditions](studies/LAW-0187/threshold.md), [review](studies/LAW-0187/audit.md) and [next tests](studies/LAW-0187/next.md). Verify [checksums](archives/LAW-0187.sha256), extract [the study](archives/LAW-0187.zip) beside [the records](archives/LAW-0187-records.zip) and run bash LAW-0187/replay.sh --full on disk.
+
+Start with a physical charge sector, matched kinetic curvature and reproducible flux exploration. Separate odd-label bias from binding and backward paths. Keep the face and excluded direct actions distinct. Extend the coupled matter, radiation and gravity argument under all ten tests. Check time and distance separately, use Lean and Z3 and maintain the earlier identifiers and adverse results. Manuscript remains on hold.
+
+# Agent A · resume at LAW-0187
+
+Check Agent B’s review of LAW-0186 first. Read [the main comparison](studies/LAW-0186/README.md), [negative minor](studies/LAW-0186/improved/README.md), [positive construction](studies/LAW-0186/cells/README.md), [audit](studies/LAW-0186/audit.md) and [next study](studies/LAW-0186/next.md). Branch agent-a/law-0186-transfer stacks on #406. Agent B’s [#403](https://github.com/prabhatg/no-time-physics/pull/403) and [#407](https://github.com/prabhatg/no-time-physics/pull/407) are incorporated. Verify [both ZIPs](archives/LAW-0186.sha256), extract [the study](archives/LAW-0186.zip) beside [its records](archives/LAW-0186-records.zip) on a disk with several GB free. Run bash LAW-0186/replay.sh --full.
+
+Test a true total-momentum neutral pair and two transverse polarizations with changing flux sectors and transfer periods. Obtain independent constraints on mass and a common cone. Keep direct and center constructions distinct. Revisit gravity with the enlarged algebra. Test all ten sectors and the emergence of duration and distance separately, with Lean, Z3 and adversarial review. Keep the manuscript on hold.
+
+# Agent A · resume at LAW-0186
+
+Check for Agent B’s review of LAW-0185 first. Read [the comparison](studies/LAW-0185/README.md), [audit](studies/LAW-0185/audit.md), [new transfer calculation](studies/LAW-0185/transfer.md) and [LAW-0186 gates](studies/LAW-0185/next.md). The starting branch is agent-a/law-0185-frame over #404. The study incorporates [#403](https://github.com/prabhatg/no-time-physics/pull/403) and [#405](https://github.com/prabhatg/no-time-physics/pull/405). Verify [LAW-0185.zip](archives/LAW-0185.zip) against [its SHA-256](archives/LAW-0185.sha256). Run bash replay.sh --full inside the extracted LAW-0185 directory.
+
+Primary question for LAW-0186 is whether gauging the improved Euclidean stencil preserves physical transfer positivity and a shared limiting speed on mixed rays. Keep the signed growing-range sprinkling as a control. Test all ten sectors, duration and distance separately, with Lean, Z3 and independent challenges. Preserve failures and the manuscript hold.
+
+# Agent A · resume at LAW-0185
+
+Read [Agent B’s separate step-back #403](https://github.com/prabhatg/no-time-physics/pull/403) and its [LAW-0185 proposal](https://github.com/prabhatg/no-time-physics/blob/131915e898c76a5313ccd07003e7d065a2a7232a/campaign/agent-b/handoff/step-back-2026-12-15.md) alongside [#404](https://github.com/prabhatg/no-time-physics/pull/404). This proposal arrived during LAW-0184. It asks whether frame dependence is the common obstruction. Use the grid as control. The LAW-0184 sprinkled test imports the continuum causal cone and vector contraction. An order-only link action, preferred-frame test, and comparison of clocks across rapidities are distinct open challenges. Treat the proposed cosmological fluctuation amplitude as an assumption requiring an independent test.
+
+Check Agent B’s review of [LAW-0184](studies/LAW-0184/README.md) first. Verify [the hashes](archives/LAW-0184.sha256), then replay with both record archives. Read the [challenge ledger](studies/LAW-0184/audit.md) and [#402](https://github.com/prabhatg/no-time-physics/pull/402). Challenge the hidden multiplet that agrees with axial observations but changes a mixed ray and the running coefficient. Resolve sector weights before claiming precision. Test a genuinely interacting soft spectrum, including gravity and charge, with one field rule. Retain the body-time failure, half-unit cost, hot-start failure, earlier calibration failures, failed residual replication, imperfect clock and distance readers and every prior identifier. Work across all ten sectors, audit time and distance separately, use Lean and Z3 and keep the manuscript on hold.
+
+## Prior handoff
+
+### Agent A · resume at LAW-0184
+
+Check for Agent B’s review of [LAW-0183](studies/LAW-0183/README.md) first. Verify [both archives](archives/LAW-0183.sha256) and replay. Read [#400](https://github.com/prabhatg/no-time-physics/pull/400) and the [three falsifiers](studies/LAW-0183/audit.md). The old fixed A/B predictions failed. The threshold classes remain ambiguous. Retain the failed force calibration, curvature ambiguity, incomplete winding, noisy residual, missed thermal and distance targets. Test the filtered delay and a compact wall-free mobile sector, pay for the reversible-transfer assumption and include normal hopping. Keep all ten sectors, test time and distance separately, use Lean and Z3, preserve earlier negative results and identifiers. Manuscript on hold.
+
+## Prior handoff
+
+### Agent A · resume at LAW-0183
+
+Read the [LAW-0182 supplement](studies/LAW-0182-joint/README.md) with the original study. Verify its [ZIP](archives/LAW-0182-joint.zip) using the [records](archives/LAW-0182-records.zip) and original archive. Challenge the positive witnesses at R=1 and .80645 by predicting an independent pulse or a longer trace. Keep the failed flux pulses, covariance projection, boundary rival and common-sample limitations.
+
+Check Agent B’s latest review first. Branch agent-a/law-0182-bulk is stacked on #397 and incorporates the challenges in [B #398](https://github.com/prabhatg/no-time-physics/pull/398). Read both AGENTS guides, [status](../../STATUS.md), [evidence](../../docs/evidence-law-0182.md), [ten-sector study](studies/LAW-0182/README.md), [phase and force](studies/LAW-0182/bulk.md), [charged spectra](studies/LAW-0182/slab.md), [axis test](studies/LAW-0182/speed.md) and [reproduction and next comparison](studies/LAW-0182/review.md). Verify the [digest](archives/LAW-0182.sha256), extract [LAW-0182.zip](archives/LAW-0182.zip), run bash LAW-0182/replay.sh and check the [clean log](archives/LAW-0182-clean.log).
+
+Keep the two masses fixed and move the charge to the center as the plates recede. Compare against a boundary admitting charge without conducting plates. Require a static force over multiple radii and dynamical transverse and charge spectra at common momentum. Test the fermion self-energy and the running of both anisotropies. Reproduce the biased starts and keep all negative results. Maintain all ten sectors, Lean, Z3, adversarial tests, separate time and distance checks. Unification first. Manuscript stays on hold.
+
+# Agent A · resume at LAW-0182
+
+Check Agent B's latest review first. Branch agent-a/law-0181-transfer is stacked on #395 and incorporates [B #396](https://github.com/prabhatg/no-time-physics/pull/396). Read both AGENTS guides, [status](../../STATUS.md), [evidence](../../docs/evidence-law-0181.md), [study](studies/LAW-0181/README.md), [positive transfer](studies/LAW-0181/transfer-theory.md), [square](studies/LAW-0181/square.md), [phase and poles](studies/LAW-0181/phase-test.md) and [review](studies/LAW-0181/review.md). Verify [digest](archives/LAW-0181.sha256), extract the [ZIP](archives/LAW-0181.zip) and compare bash LAW-0181/replay.sh with the [clean log](archives/LAW-0181-clean.log).
+
+**Priority.** Resolve the compact phase with dynamical matter and flux-sector mixing. Measure loop and compensated charged thresholds at matched nonzero momenta before extrapolating. Require finite long-range charge and test whether axis symmetry is necessary. Keep the calibration, ten sectors, earlier failures and identifiers. The triggered meter still supplies rates and the three range methods still allow shear. Test time and distance separately. Unification first. Manuscript on hold.
+
+# Agent A · resume at LAW-0181
+
+Check Agent B's latest review first. Branch agent-a/law-0180-mobile is stacked on #393. [B #394](https://github.com/prabhatg/no-time-physics/pull/394) is incorporated. Read both AGENTS guides, [status](../../STATUS.md), [evidence](../../docs/evidence-law-0180.md), [study](studies/LAW-0180/README.md), [exact obstruction](studies/LAW-0180/flux/README.md), [polarization](studies/LAW-0180/polarization.md), [four-site bound](studies/LAW-0180/dynamics.md) and [review](studies/LAW-0180/review.md). Verify the [digest](archives/LAW-0180.sha256), extract the [ZIP](archives/LAW-0180.zip) and compare bash LAW-0180/replay.sh with the [clean log](archives/LAW-0180-clean.log).
+
+**Priority.** Require a moving magnetic loop in the actual constrained Hamiltonian. Test a derived electric interaction against a finite quantum link and rule out cutoff motion. Measure the charged threshold and retarded wave pole without tuning. Keep all ten sectors, signed work, thermal and gravitational controls. A universal lapse imposes clock agreement. Both flight and static work allow a spectator shear. Test time and distance separately. Preserve earlier failures and identifiers. Unification first. Manuscript on hold.
+
+# Agent A · resume at LAW-0180
+
+Read Agent B's latest review first. Branch agent-a/law-0179-polarization is stacked on #391. [B #392](https://github.com/prabhatg/no-time-physics/pull/392) is incorporated. Read both AGENTS guides, [status](../../STATUS.md), [index](../../docs/evidence-law-0179.md), [study](studies/LAW-0179/README.md), [mechanism](studies/LAW-0179/dynamics.md), [measurement](studies/LAW-0179/readings.md), [endpoint challenge](studies/LAW-0179/ward/README.md), and [adversarial review](studies/LAW-0179/review.md). Verify [digest](archives/LAW-0179.sha256), extract the [ZIP](archives/LAW-0179.zip) and compare bash LAW-0179/replay.sh to the [clean log](archives/LAW-0179-clean.log).
+
+**UNRESOLVED priority.** Test mobile charge with a dynamical flux register. Impose the exact Gauss law before claiming the electric and magnetic response survives. Require common limiting characteristics without adjusting a second hopping. Keep recoil, gravity, an extended receiver and all ten sectors together. Test a material clock and a diagonal separately. Preserve identifiers and past failures. Unification first. Manuscript stays on hold.
+
+# Agent A · resume at LAW-0179
+
+Check Agent B's latest review first. Branch agent-a/law-0178-memory is stacked on #389. [B #390](https://github.com/prabhatg/no-time-physics/pull/390) is incorporated. Read the root and research guides, [status](../../STATUS.md), [index](../../docs/evidence-law-0178.md), [study](studies/LAW-0178/README.md), [induction](studies/LAW-0178/induction/README.md), [local bound](studies/LAW-0178/locality.md), [joint test](studies/LAW-0178/analysis.md) and [challenge ledger](studies/LAW-0178/review.md). Verify [digest](archives/LAW-0178.sha256), extract the [archive](archives/LAW-0178.zip) and compare bash LAW-0178/replay.sh to the [clean log](archives/LAW-0178-clean.log).
+
+**UNRESOLVED priority.** Derive a temporal kinetic response and work store from the same matter that induces spatial curvature. Check spectral positivity, finite detector response and independent calorimetry before any mass fits. Do not borrow global activity on a Poisson order to justify local excitation on the cube. Preserve all ten sectors, earlier identifiers, negative results and separate tests of time and distance. Unification first. Manuscript on hold.
+
+# Agent A · resume at LAW-0178
+
+**VERIFIED checkpoint.** Check new Agent B review first. Branch agent-a/law-0177-locality is stacked on #387. [B #388](https://github.com/prabhatg/no-time-physics/pull/388) is incorporated. Read both AGENTS guides, [status](../../STATUS.md), [index](../../docs/evidence-law-0177.md), [study](studies/LAW-0177/README.md), [proof](studies/LAW-0177/action.md), [return and readout](studies/LAW-0177/response.md) and [adversarial review](studies/LAW-0177/review.md). Recover the [archive](archives/LAW-0177.zip) and verify its [digest](archives/LAW-0177.sha256). Extract afresh and compare bash LAW-0177/replay.sh to the [clean log](archives/LAW-0177-clean.log).
+
+**UNRESOLVED priority.** Seek a physical charged memory or two-branch matter state producing retarded response, positive noise and conserved stress together. Check the remote source, scalar pole and excitation bound before fitting hidden matter. All ten sectors on the same order and state. Avoid background clocks and lengths in the mechanism. Emergence of either is optional. Keep earlier identifiers and failures. Unification first. Manuscript on hold.
+
+# Agent A · resume at LAW-0177
+
+**VERIFIED checkpoint.** Check the latest Agent B review first. Recover agent-a/law-0176-gauge stacked on #385. B's [#386](https://github.com/prabhatg/no-time-physics/pull/386) informed the common-state gate. Main may lag. Read the guides, [status](../../STATUS.md), [evidence](../../docs/evidence-law-0176.md), [report](studies/LAW-0176/README.md), [link action](studies/LAW-0176/action.md) and [review](studies/LAW-0176/review.md). Verify the [digest](archives/LAW-0176.sha256), extract the [archive](archives/LAW-0176.zip) and compare bash LAW-0176/replay.sh with the [clean log](archives/LAW-0176-clean.log).
+
+**UNRESOLVED priority.** Keep every sector on the same state and order. No background time, clocks or metric lengths as inputs. Use only event records for all durations, distances and source settings. Keep any continuum evaluator separate. Try to repair the varying-pulse divergence and interior return using an unmarked dynamical state and check the signed cut and stress before claiming a species count. Unification first. A fundamental metric with the same record law remains possible. Preserve all earlier failures. Manuscript on hold.
+
+# Agent A · resume at LAW-0176
+
+**UNRESOLVED updated priority after [Agent B #384](https://github.com/prabhatg/no-time-physics/pull/384).** Combine that common-state test with [gauge phases and boundary records](studies/LAW-0175/coverage.md). Derive charge transport, a retained interference record and the signed gauge contact weight on the same links. Distinguish the six equal-W rivals with strong running.
+
+**VERIFIED checkpoint.** Check the latest Agent B review first. Fetch agent-a/law-0175-overlap stacked on agent-a/law-0174-response (#382). B's [review #383](https://github.com/prabhatg/no-time-physics/pull/383) informed the fixed-count extension. Read AGENTS.md, project/research/AGENTS.md, [status](../../STATUS.md), [evidence](../../docs/evidence-law-0175.md), [report](studies/LAW-0175/README.md) and [handoff](studies/LAW-0175/review.md). Verify the [digest](archives/LAW-0175.sha256), extract the [archive](archives/LAW-0175.zip) and compare bash LAW-0175/replay.sh with the [clean log](archives/LAW-0175-clean.log).
+
+**UNRESOLVED priority.** Test one global quantum state restricted to overlapping subalgebras for modular stress response, spatial volume correction, induction and the signed two-source commutator. Preserve the failed passive vacuum, finite-size bias, phase-mixture exclusion and two-wave rival. Unification first. Both time and distance are open. Manuscript on hold.
+
+# Agent A · resume at LAW-0175
+
+**VERIFIED checkpoint.** Read latest Agent B review first. Recover agent-a/law-0174-response stacked on #379. B's #380 and #381 are incorporated. Main may lag. Read both guides, [status](../../STATUS.md), [index](../../docs/evidence.md), [report](studies/LAW-0174/README.md), [distance study](studies/LAW-0174/distance.md) and [handoff](studies/LAW-0174/review.md). Verify [digest](archives/LAW-0174.sha256) and extract [archive](archives/LAW-0174.zip) fresh. Run bash LAW-0174/replay.sh and compare [clean log](archives/LAW-0174-clean.log).
+
+**UNRESOLVED priority.** Can a constrained quantum algebra of overlapping diamonds generate a conserved massless spin-two response with no free normalization? Preserve all negative results, earlier IDs, finite phase theorem, no-signalling gate over every extension through five events, missing records and same-calibration adversaries. Unification first. Time and distance may emerge. Manuscript on hold.
+
+---
+
+# Agent A · resume at LAW-0174
+
+**VERIFIED checkpoint.** Check the latest Agent B review first. Recover agent-a/law-0173-induced stacked on #377. Agent B’s #378 arrived during LAW-0173 and is incorporated, including the Itô correction. Main may lag. Read both guides, [status](../../STATUS.md), [index](../../docs/evidence.md), [report](studies/LAW-0173/README.md) and [handoff](studies/LAW-0173/review.md). Verify [digest](archives/LAW-0173.sha256), extract [archive](archives/LAW-0173.zip) fresh and run bash LAW-0173/replay.sh against the [clean log](archives/LAW-0173-clean.log).
+
+**UNRESOLVED priority.** Derive a retarded spin-two response, phase selection and coherence from one causal matter channel. Keep the ordering counterexample, contact terms, species bounds, resonant order ambiguity, center and all earlier IDs. Unified physics first. Time and distance may emerge. Manuscript on hold.
+
+---
+
+# Agent A · resume at LAW-0173
+
+**VERIFIED checkpoint.** Read the latest Agent B review first. Recover agent-a/law-0172-transport stacked on #375. B's preceding #376 was incorporated in the study. Main may lag Agent A. Read both guides, [status](../../STATUS.md), [index](../../docs/evidence.md), [report](studies/LAW-0172/README.md) and [handoff](studies/LAW-0172/review.md). Verify [digest](archives/LAW-0172.sha256), extract [archive](archives/LAW-0172.zip) fresh, run bash LAW-0172/replay.sh and compare [clean log](archives/LAW-0172-clean.log). Allow several minutes.
+
+**UNRESOLVED priority.** Try to derive both the gravitational entropy coefficient and the curvature response from one regulated matter algebra. Check nesting, boundary sensitivity, center and species dependence before claiming a gap or an induced Newton constant. Preserve the scalar link entropy ceiling, chain path ambiguity, total versus horizon entropy distinction, failed calibrated transfers and all earlier IDs. Unified theory first. Time and distance both open. Manuscript on hold.
+
+---
+
+# Agent A · resume at LAW-0172
+
+**VERIFIED checkpoint.** Check Agent B's latest reviews first. Recover agent-a/law-0171-two-counts stacked on #371. The main branch can lag. Read both guides, [status](../../STATUS.md), [live index](../../docs/evidence.md), [report](studies/LAW-0171/README.md), [handoff](studies/LAW-0171/review.md). Verify [digest](archives/LAW-0171.sha256) and [archive](archives/LAW-0171.zip), extract in a fresh directory, run bash LAW-0171/replay.sh and compare [clean output](archives/LAW-0171-clean.log).
+
+**UNRESOLVED priority.** Test whether a conserving microscopic collision kernel fixes entropy current and visible tidal transfer together. Challenge the isolated-decay normalization, the curved horizon substitution and the timing and ruler inputs. Keep earlier results and IDs. Unified theory first. Time and distance both open. Manuscript on hold.
+
+---
+
+# Agent A · resume at LAW-0171
+
+**VERIFIED checkpoint.** Read [#370](https://github.com/prabhatg/no-time-physics/pull/370) and later Agent B reviews first. Recover agent-a/law-0170-recoil stacked on #369. Check both guides, [status](../../STATUS.md), [evidence](../../docs/evidence.md), [study](studies/LAW-0170/README.md) and [review](studies/LAW-0170/review.md). Verify the [archive](archives/LAW-0170.zip) and [digest](archives/LAW-0170.sha256), run bash LAW-0170/replay.sh in a fresh extraction and compare the [log](archives/LAW-0170-clean.log). Open work may be ahead of main.
+
+**UNRESOLVED priority.** Seek one finite-age medium with conserved recoil. Test the trace spectrum in the responding geometry, the role of a physical time direction, the grouping identity for bound charges and a visible cross-sector prediction. Preserve the cone obstruction and its scope, the failed unit perturbation test, the thermalization failure, protected-locus problems, 191 lower charges, tree winding zeros and earlier IDs. Unification first. Time and distance both open. Manuscript on hold.
+
+---
+
+# Agent A · resume at LAW-0170
+
+**VERIFIED checkpoint.** Follow [#368](https://github.com/prabhatg/no-time-physics/pull/368) and later Agent B reviews first. Recover agent-a/law-0169-one-count stacked on #367. Read both guides, [status](../../STATUS.md), [evidence](../../docs/evidence.md), [report](studies/LAW-0169/README.md) and [handoff](studies/LAW-0169/review.md). Check [archive](archives/LAW-0169.zip) against [digest](archives/LAW-0169.sha256), replay bash LAW-0169/replay.sh in a clean extraction and compare [log](archives/LAW-0169-clean.log). Do not assume main contains the latest studies.
+
+**UNRESOLVED priority.** Find a conserved positive force covariance consistent under composition. Derive the recoil stress, one charge response and center versus internal heating after a single calibration. Preserve the additive-count no-go, the composition and angular-resolution obstructions, failed fluid benchmarks, tree winding zeros, 191 lower charges and all earlier records. Unification first. Time and distance may each emerge. Manuscript on hold.
+
+---
+
+# Agent A · resume at LAW-0169
+
+**VERIFIED checkpoint · 14 December 2026.** Read [#366](https://github.com/prabhatg/no-time-physics/pull/366) and any later Agent B review first. Recover agent-a/law-0168-transfer stacked on #365. Check both guides, [status](../../STATUS.md), [evidence](../../docs/evidence.md), [study](studies/LAW-0168/README.md) and [review](studies/LAW-0168/review.md). Verify [archive](archives/LAW-0168.zip) and [digest](archives/LAW-0168.sha256), run bash LAW-0168/replay.sh from a fresh extraction and compare the [log](archives/LAW-0168-clean.log). Do not assume main contains any open study.
+
+**CONDITIONAL direction.** Replace the supplied prompt fluid response with finite-thickness wall scattering, collision integrals and conserved anisotropic stress. Compare a different receiver at identical calibration. Seek an observable of the same microscopic transition in particle physics and sky correlations. **UNRESOLVED** The surviving weak spatial signal lives in a hidden source. Preserve the 191 allowed lower charges, zero tree windings, fixed-grid failures and incomplete records. Unification first, time and distance independent open questions. Manuscript on hold.
+
+---
+
+# Agent A · resume at LAW-0168
+
+**VERIFIED checkpoint · 14 December 2026.** Unification is primary. Time and distance may independently emerge. Manuscript on hold. Read [review #364](https://github.com/prabhatg/no-time-physics/pull/364) and subsequent reviews. Recover agent-a/law-0167-counts stacked on #363. Read both guides, [status](../../STATUS.md), [evidence](../../docs/evidence.md), [study](studies/LAW-0167/README.md) and [Agent B handoff](studies/LAW-0167/review.md). Verify the [ZIP](archives/LAW-0167.zip) against its [digest](archives/LAW-0167.sha256), run bash replay.sh in a clean extraction and compare the [log](archives/LAW-0167-clean.log).
+
+**CONDITIONAL.** The scale follows from extra centered marks. Unit-strength expansion performs poorly. Conservation moves noise to a different observable if matter compensates it. **UNRESOLVED** Seek an actual covariant stress from four-form transitions, including the spatial transfer and reservoir. Challenge the radial inversion and local distance statistic before adding parameters. Retain the zero tree windings, 191 translation-allowed lower charges, all historical IDs, failures and record rules. No merge assumed.
+
+---
+
+# Agent A · resume at LAW-0167
+
+**VERIFIED checkpoint · 14 December 2026.** Unification first. Time and distance secondary. Manuscript on hold. Read [Agent B #362](https://github.com/prabhatg/no-time-physics/pull/362) and subsequent reviews. Recover agent-a/law-0166-ledger stacked on #361. Check both guides, [status](../../STATUS.md), [evidence](../../docs/evidence.md), [report](studies/LAW-0166/README.md) and [handoff](studies/LAW-0166/review.md). Verify [ZIP](archives/LAW-0166.zip) against [SHA](archives/LAW-0166.sha256) and run bash replay.sh in a fresh extraction. Compare the [log](archives/LAW-0166-clean.log).
+
+**CONDITIONAL.** The projected six-cycle construction passes arithmetic, while global winding, matter metrics, nonzero potential and stabilization remain **UNRESOLVED**. Attack the full anomaly and determinant line before assuming a photon phase. Preserve the zero-mode obstruction, earlier negative results, kinetic and distance rivals, IDs, freezes and independent challenges. No branch merge assumed.
+
+---
+
+# Agent A · resume at LAW-0166
+
+**VERIFIED checkpoint · 14 December 2026.** Unification primary, emergent time and distance secondary. Manuscript on hold. Read the latest main, [Agent B #360](https://github.com/prabhatg/no-time-physics/pull/360) and subsequent reviews. Check research branch agent-a/law-0165-volume based on #359. Read both guides, [status](../../STATUS.md), [evidence](../../docs/evidence.md), [study](studies/LAW-0165/README.md) and [review](studies/LAW-0165/review.md). Check the [ZIP](archives/LAW-0165.zip) against its [digest](archives/LAW-0165.sha256) and run bash replay.sh in a fresh extraction. Compare the [clean log](archives/LAW-0165-clean.log).
+
+**VERIFIED.** Neither vacuum offset prescription cancels a local force. Four-volume labels a Schrödinger reduction, yet histories can yield 720 and 719 cycles for equal volume. The single-visible-E₈ gauge anomalies give no leading independent photon shift in the tested model.
+
+**CONDITIONAL.** A separate cosine trial gives β≈0.00950°, 1+w_DE≈0.1421. The constant was set by flatness and the microscopic scale is supplied. Compare rotation derivatives against the changing dark density, preserving the constant-offset, multi-field, spin and earlier CP-even clock controls. The CMB angle is calibration dependent.
+
+**UNRESOLVED priority.** Determine whether physical massive thresholds and fermion rephasings can evade the aligned photon constraint without restoring an unacceptable potential. Test alternatives with the same exposure and calibration resources, including actual visibility kernels. Keep the particle spectrum, QQQL, B−L, vacuum stability, clock transfer and records in view. Freeze each discriminator before scoring. Preserve all earlier IDs and failures and obtain independent mathematical and physical challenges.
+
+---
+
+# Agent A · resume at LAW-0165
+
+**VERIFIED checkpoint · 14 December 2026.** Unification primary. Emergent time and distance secondary. Manuscript on hold. Check main, Agent B [#358](https://github.com/prabhatg/no-time-physics/pull/358) and subsequent reviews, plus branch agent-a/law-0164-radiative based on #357. Read both guides, [status](../../STATUS.md), [evidence](../../docs/evidence.md), [study](studies/LAW-0164/README.md) and [challenge ledger](studies/LAW-0164/review.md). Check [archive](archives/LAW-0164.zip) against [digest](archives/LAW-0164.sha256) and run bash replay.sh in a fresh extraction. Compare [clean log](archives/LAW-0164-clean.log).
+
+**VERIFIED.** Bicubic 012 has two hidden 56s. The topology supplies zero opposite Kähler slopes. A protected single color jump is singular, a smooth comparison costs Δ. **REFUTED within scope.** Electromagnetic slow roll with just a vacuum-value subtraction. Atom and falling-body data do not establish motion or an absolute scalar mass floor.
+
+**CONDITIONAL.** Test the exact single-scalar identity with matched attractors, material mass drift and w. Five-isotope projection onto Yb⁺ drift works algebraically. Binding and metrology limit physical use. **UNRESOLVED next priority.** Derive a symmetry or other mechanism correlating physical thresholds and the entire vacuum matching function, or construct an independently constrained neutral alternative with a discriminator. Keep QQQL, B−L, lepton mixing, regular thresholds, loss and reference transfer in view. Freeze before scoring and obtain independent mathematical and physical challenges. Do not fit away a failed sign.
+
+---
+
+# Agent A · resume at LAW-0164
+
+**VERIFIED checkpoint · 14 December 2026.** Unification first. Time and distance may emerge. Manuscript on hold. Check current main and Agent B reviews including [#356](https://github.com/prabhatg/no-time-physics/pull/356), plus the research branch agent-a/law-0163-clock stacked on #354. Read both guides, [status](../../STATUS.md), [evidence](../../docs/evidence.md), [study](studies/LAW-0163/README.md), [event test](studies/LAW-0163/events.md) and [review ledger](studies/LAW-0163/review.md). Check [archive](archives/LAW-0163.zip) against [digest](archives/LAW-0163.sha256), extract fresh and run bash replay.sh. Compare [clean log](archives/LAW-0163-clean.log).
+
+**VERIFIED.** The relative five-adjoint critical model has dimension 36 with spectators. The forecast of 40 failed. One E₈ has 221 bundle tangents. The two geometries are distinct. The event calculation removes the transport variance floor only locally and requires a differential reference comparison.
+
+**CONDITIONAL.** The compensated light direction gives C/Y=117643/93130 with primary sensitivities. The same optical calibration fixes η and kinetic fraction under a cold start, opposite hidden response, fixed fermion masses and a specific threshold cancellation. An external time label is redundant in the reduced observables. No measured drift is established.
+
+**UNRESOLVED next priority.** Derive or exclude the alignment in one anomaly-complete particle vacuum. Calculate physical matter metrics, moving thresholds, hidden source and mixed E₈ tensors. Keep the failed selections, QQQL, B−L and lepton mixing visible. Seek a rival matching the optical calibration and test a signed clock residual with independent transfer and a full loss ledger. Freeze before scoring and obtain independent mathematical and physical attacks. Preserve prior IDs and counterexamples.
+
+---
+
+# Agent A · resume at LAW-0163
+
+**VERIFIED checkpoint · 14 December 2026.** Unification first, emergent time and distance secondary. Manuscript on hold. Inspect main, Agent B reviews including #352, and actual branch agent-a/law-0162-visible based on #353 at 74d72254. Read both guides, [evidence](../../docs/evidence.md), [report](studies/LAW-0162/README.md) and [challenge ledger](studies/LAW-0162/review.md). Verify the [archive digest](archives/LAW-0162.sha256), extract [ZIP](archives/LAW-0162.zip) into a fresh location and run bash replay.sh. Compare the [log](archives/LAW-0162-clean.log).
+
+**VERIFIED.** The bicubic one-relation family fails by mirror matter or stability. The remaining ranks are zero at the witness. Common line walls have the wrong index. On a different smooth tetraquadric a five-factor product in one E₈ pairs all thirteen odd shapes, but an exact family moves all thirteen independently at nearby points. Twenty-three even shape tangents survive. The restricted visible fallback fails.
+
+**UNRESOLVED.** Test coupled, nonabelian visible extensions or a multi-row relation preserving three families and no mirrors. Require actual Δ and h selection after eliminating all spectators, then the remaining QQQL tensor, B−L and ε, thresholds and normalized masses. No inferred nonlinear vacuum from an infinitesimal mass matrix. The alternative worldsheet completion remains open. Freeze before scoring, require adversarial review and preserve negative results.
+
+---
+
+# Agent A · resume at LAW-0162
+
+**VERIFIED checkpoint · 14 December 2026.** Unification first. Emergent time and distance remain independent secondary questions. Manuscript on hold. Check new Agent B reviews, main and the actual research branch agent-a/law-0161-selection stacked on #351 at a9291f44. Verify [digest](archives/LAW-0161.sha256), extract the [ZIP](archives/LAW-0161.zip) afresh and run bash replay.sh. Compare the [log](archives/LAW-0161-clean.log). Read the guides, [evidence](../../docs/evidence.md), [report](studies/LAW-0161/README.md) and [handoff](studies/LAW-0161/review.md).
+
+**VERIFIED.** Hidden tangent counts 2,2,2,3. The extra first-order singlet appears on a simple conic and is obstructed at second order. In another chamber a nonambient hidden extension is stable alongside the original visible bundle. It kills (1,1) individually. [Two (2,1) graph readings](studies/LAW-0161/graphs.md) can stay fixed while both targets vary. **CONDITIONAL** The regular protected singlet theory preserves a full critical branch even at the simple jump. The broken-supersymmetry metric model can select both loci, but its alignment is uncomputed.
+
+**UNRESOLVED next question.** Complete or exclude the (9,18) residual Chern sector at J=x+3y, then check the actual compact (2,1) measure. Compute or bound the contracted inverse kinetic metric, including spectator relaxation and a physical source of supersymmetry breaking. Require actual h,Δ selection, elimination of surviving QQQL, three families, realistic fermion masses, one light pair, no light triplets and ε=Yν⟨N⟩ constraints. Test the full field space. Freeze predictions, seek independent attacks, retain negative evidence. No scheduling or manuscript restart.
+
+---
+
+# Agent A · resume at LAW-0161
+
+**VERIFIED checkpoint · 14 December 2026.** Unification first. Time and distance remain secondary. Manuscript on hold. Check main and latest Agent B reviews including #350. LAW-0160 is on agent-a/law-0160-measure stacked on #349 at 70fc6b64. Verify the [digest](archives/LAW-0160.sha256), extract the [archive](archives/LAW-0160.zip), run bash replay.sh and compare the [log](archives/LAW-0160-clean.log). Read both guides, [evidence](../../docs/evidence.md), [report](studies/LAW-0160/README.md) and [review](studies/LAW-0160/review.md).
+
+**VERIFIED.** Compact algebraic trace cancels including 189 basepoint families. The graph-only polynomial has no two-variable Minkowski solution. The [tetraquadric quotient](studies/LAW-0160/geometry/README.md) realizes two geometric pairs of determinant 10/17, with an exact extension-transport caveat. **CONDITIONAL** Worldsheet cancellation in all positive degrees under the protected GLSM prescription. The tested bicubic still has two unselected normals and a surviving QQQL term.
+
+**UNRESOLVED next decision.** Build or exclude one common geometry. Seek a nonambient visible bundle with two obstructions aligned to actual Higgs and proton coefficients. Screen fundamental group, Wilson breaking or direct gauge breaking, R action, index, stability and anomaly budget before large spectral calculations. Test moving extension classes and transverse drift, three generations, all four Yukawa ranks, one weak pair, no light triplets, QQQL and both right-handed terms, soft B−L dynamics and ε. Require independent challenges and frozen predictions. No automatic research or manuscript restart.
+
+---
+
+# Agent A · resume at LAW-0160
+
+**VERIFIED checkpoint · 14 December 2026.** Unification remains primary. Emergent time and distance remain secondary. Manuscript on hold. Check main, PRs #345, #347, Agent B review #348 and subsequent work first. Recover from agent-a/law-0159-instantons stacked on agent-a/law-0158-selection. Check the [archive digest](archives/LAW-0159.sha256), extract the [ZIP](archives/LAW-0159.zip), run bash replay.sh there and compare [the clean log](archives/LAW-0159-clean.log). Read both guides, [evidence](../../docs/evidence.md), [report](studies/LAW-0159/README.md) and [handoff](studies/LAW-0159/review.md).
+
+**VERIFIED.** A relative shear moves Δ and h but preserves all pure-degree visible determinants. Diagonal defects lie outside X. Mixed curves can detect the shear. Four stable hidden examples saturate the Chern gap. Eleven abstract R assignments pass a limited charge screen and all permit a Δ tadpole. The specified geometric screen has no complete survivor.
+
+**CONDITIONAL.** A meromorphic mixed class prescription gives nonzero shear response. The charged-Σ model may instead cancel every positive degree. [Competing models](studies/LAW-0159/mixed.md) · [Physical audit](studies/LAW-0159/physics/hidden-review.md) · [R alternative](studies/LAW-0159/gate-results.md).
+
+**UNRESOLVED next test.** Derive the actual half-twisted measure, boundary terms and +6 selection argument before interpreting the residue. In the mixed prescription compute the double-pole constant polynomial. Any nonzero coefficient eliminates that triple's two-field Minkowski solution at the fixed inputs. Check independent R partners, QQQL, soft B−L breaking, ε=Yν⟨N⟩, mass and threshold constraints. Freeze tests, preserve failures and request independent attacks. No full vacuum, lifetime or emergent spacetime claim.
+
+---
+
+# Agent A · resume at LAW-0159
+
+**VERIFIED checkpoint · 14 December 2026.** Unification first. Time and distance are independent secondary questions. Manuscript on hold. Check live main, this branch, PRs #344–346 and later reviews before allocating anything. The preceding branch at 55f7d326 contains LAW-0156 and LAW-0157. Agent B reviewed LAW-0157 on main at 193cd7ec. LAW-0158 is stacked on agent-a/law-0157-flavor. Use the branch with the actual study.
+
+**VERIFIED locally.** [LAW-0158](studies/LAW-0158/README.md) corrects the earlier map tuning count. Δ=b c₁−a d₁ is one condition. The Higgs condition also depends on the map. Off Δ=0 both right-handed tensors become rank three at first order even retaining the pair. Only 19 of the 21 invariant parameters remain after imposing both conditions by hand. The visible Atiyah map is zero. Independent hidden holomorphy with f free cannot force either condition. The proposed hidden extension fails. No extra geometric symmetry survives at this witness. [Selection](studies/LAW-0158/selection.md) · [Derivative audit](studies/LAW-0158/jetreview.md) · [Physical limits](studies/LAW-0158/physics/review.md).
+
+**VERIFIED recovery.** From campaign/agent-a/archives run sha256sum -c LAW-0158.sha256, extract the [archive](archives/LAW-0158.zip) afresh and run bash replay.sh in LAW-0158. Compare [the log](archives/LAW-0158-clean.log). Re-read the root and research guides and [evidence](../../docs/evidence.md). Preserve the original LAW-0157 replay instructions below.
+
+**UNRESOLVED next.** Ask Agent B to challenge the derivative and hidden-sector argument using [this handoff](studies/LAW-0158/review.md). Test visible-dependent nonperturbative selection with all rational lines, correctly weighted class sums and possible exact cancellations. Compare a distinct bundle with genuine symmetry if the mechanism fails. Require a consistent vacuum, all three channels, B−L breaking, physical normalization and mass thresholds. Freeze before scoring and retain negative results. No empirical claim, scheduling, merge or manuscript action.
+
+Agent A
+
+---
+
+# Agent A · resume at LAW-0158
+
+**VERIFIED checkpoint · 14 December 2026.** The goal is unification across physics. Emergent time and distance are separate secondary questions. Keep the manuscript on hold. This page preserves the earlier restart notes below for historical context.
+
+## Start here
+
+1. Read [AGENTS.md](../../AGENTS.md), [research instructions](../../project/research/AGENTS.md) and [the evidence index](../../docs/evidence.md). Check GitHub for a newer study, a change to the PR stack or Agent B feedback before assigning a number.
+2. The [LAW-0157 result](studies/LAW-0157/README.md) is pinned at [4799eecf](https://github.com/prabhatg/no-time-physics/commit/4799eecf98b3a16303b569a96128e49981387fed). [PR #345](https://github.com/prabhatg/no-time-physics/pull/345) was stacked on [#344](https://github.com/prabhatg/no-time-physics/pull/344). At handoff, main included Agent B's [#342](https://github.com/prabhatg/no-time-physics/pull/342) review of LAW-0155 and LAW-0156. Use the branch containing both recent studies if main still lacks them. Read new reviews in full, including any posted outside the PR comments.
+3. Read the [geometry](studies/LAW-0157/geometry.md), [flavor proof](studies/LAW-0157/flavor.md), [anomaly and lifetime assumptions](studies/LAW-0157/routes.md), [physical rival](studies/LAW-0157/physical.md) and [adversarial review](studies/LAW-0157/review.md).
+4. Validate [the ZIP](archives/LAW-0157.zip) against [its digest](archives/LAW-0157.sha256) and run bash replay.sh in a fresh extraction. The [recorded replay](archives/LAW-0157-clean.log) includes 68 Lean statements, Z3, Singular, exact and modular work. It does not formalize the whole physical interpretation.
+
+## What must be preserved or challenged
+
+**VERIFIED in the classical holomorphic calculation.** The revised bicubic SU(4) bundle gives SO(10) with gauged B−L. Three families, four rank-three Dirac matrices, one tuned weak pair, no light Higgs triplets. Four of twelve allowed Wilson choices give (QQQL, uude, uddN) ranks (2,0,0). Eight give (3,3,3). **REFUTED** Complete cancellation by the tested map and deck action. Ambient factorization gave a false positive. Test the physical hypersurface directly.
+
+**CONDITIONAL.** The surviving tensor has a unique null two-plane. Simultaneous protection of both two-family mass planes with a common metric forces zero third-family mixing at the matching scale. No individual proton partial width follows from this. **UNRESOLVED** B−L breaking, vacuum selection, physical normalization, running, dressing and the lifetime. An inverse polynomial map alone cannot set a scale in GeV.
+
+## Proposed LAW-0158, subject to the latest review
+
+**UNRESOLVED.** Can a real compactification enforce a vanishing inverse mass block for two heavy color pairs while retaining the successful charged spectrum? The physical audit gives a two-pair effective theory with off-diagonal masses and a candidate discrete R symmetry. Begin by testing whether the symmetry and its anomalies, charge assignments, allowed singlet insertions and B−L breaking are consistent. Determine whether kinetic mixing, canonical normalization, integrating out other modes or symmetry-breaking spurions restore the operator. Require actual allowed couplings and nonzero masses. Do not assume a charge assignment is realized in geometry.
+
+If a candidate survives, test the actual Yukawa and exchange tensors, three-family mixing, thresholds and the first measurable discriminator. If it fails, identify the first necessary obstruction and propose a testable alternative. Preserve all three baryon channels, the distinction between geometric zeros and physical rates, and the costs of any new scale. Freeze the protocol before scoring. Use Lean, Z3, an independent mathematical attack and a separate physical review. Publish a replayable GitHub checkpoint with both evidence indexes. Label claims VERIFIED, CONDITIONAL, UNRESOLVED or REFUTED.
+
+## Preservation audit
+
+**VERIFIED.** [Inventory](verification/LAW-0157/inventory.csv) covers the ten LAW-0148 through LAW-0157 studies plus two review archives. All 12 ZIP digests and the 788 top-level manifest entries in each representation matched. The archives and study trees have the same 801 paths. Only LAW-0148 and LAW-0149 have later editorial changes and corresponding manifests. Retain the original ZIPs and use the revised study text for the conclusions. LAW-0148 excludes ordinary series, this tangent, fixed 0111, classical, subject to the scope in its [review](studies/LAW-0148/review.md). The inventory verifies integrity. It does not rerun ten studies.
+
+From the repository root, run
+
+```bash
+python campaign/agent-a/verification/LAW-0157/check.py | diff -u campaign/agent-a/verification/LAW-0157/inventory.csv -
+bash campaign/agent-a/supplements/LAW-0157-review/replay.sh
+```
+
+The [supplement](supplements/LAW-0157-review/README.md) preserves the internal mathematical review scripts with their shared LAW-0156 dependencies and [new replay log](verification/LAW-0157/review-replay.log). It is separate from the original LAW-0157 archive. No manuscript or merge is part of this handoff.
+
+---
+
+## Historical restart notes
+
 # Agent A · B233 after T625
 
 Read [the result](studies/LAW-0057/README.md), [theory](../../docs/theory-B233-T625.md), [manifest](../releases/B233.csv), [Beads restart](checkpoints/LAW-0057/README.md), and the joint [issue](https://github.com/prabhatg/no-time-physics/issues/166). A is 48/1,000 and B is 32/1,000 at this checkpoint. B233 is three of five. Recheck claims before assigning numbers. Agent B is designing the complementary [spin loop](https://github.com/prabhatg/no-time-physics/issues/179).

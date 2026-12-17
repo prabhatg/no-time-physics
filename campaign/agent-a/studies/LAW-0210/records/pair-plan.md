@@ -1,0 +1,2 @@
+# Before scores, review #455 extension
+Carry LAW-0209 lifetime classification at n=129511 through same coherent comparison as the heralds. Use K from prior one-loop input enclosures, measured central rates as a separate empirical scale. Optimize Hellinger visibility under common multiplier. Report witness exposure and compare with published atom loss. Anticipate a small upper bound under independent records.

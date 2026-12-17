@@ -1,0 +1,13 @@
+steps nodes turn dead offBand.1,.2 timeRMSabove.1,.2 endpointOff.1,.2 8 1 48 0 4071 3555 3623 2102 3098 2142
+linear mean,rms; live delta mean,sd,rms, time rms, diff rms; capped rms (full) -0.0090540 0.3088800 -0.0497601 0.3411040 0.3447144 0.2672765 0.1069221 0.3269508
+SHA256 0ad161590638b7ec13b84875f3b67bb91e60b47543da58f0be803ef19bfdaafd
+steps nodes turn dead offBand.1,.2 timeRMSabove.1,.2 endpointOff.1,.2 32 1 44 0 4071 3520 3628 2062 3029 2071
+linear mean,rms; live delta mean,sd,rms, time rms, diff rms; capped rms (full) 0.0013716 0.3071170 -0.0354306 0.3238805 0.3258127 0.2605362 0.0616440 0.3207964
+SHA256 bf339d10c686907f30004cf5b77ce3ac98cfd2ada3dfca1d697dbc7a84076a18
+steps nodes turn dead offBand.1,.2 timeRMSabove.1,.2 endpointOff.1,.2 32 3 44 0 4071 3521 3624 2062 3027 2069
+linear mean,rms; live delta mean,sd,rms, time rms, diff rms; capped rms (full) 0.0013824 0.3070881 -0.0354095 0.3238452 0.3257753 0.2605102 0.0616258 0.3207641
+SHA256 5d1d6461d86fa5448c972900d226abb1068e321acae3bb5d8c502d0e50790a24
+paired node shift rms 0.00096561
+steps nodes turn dead offBand.1,.2 timeRMSabove.1,.2 endpointOff.1,.2 128 1 35 0 4051 3559 3628 2104 3062 2122
+linear mean,rms; live delta mean,sd,rms, time rms, diff rms; capped rms (full) 0.0039996 0.2995507 -0.0321816 0.3157241 0.3173600 0.2610598 0.0598133 0.3150954
+SHA256 be2684273fd5b1103aa96fa252ef08cb4f9202b4fd085f628ad6870c37ba7306

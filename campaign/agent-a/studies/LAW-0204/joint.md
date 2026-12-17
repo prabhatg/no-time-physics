@@ -1,0 +1,30 @@
+# Ten sectors • what the observer gets
+
+The candidate is one causal order with scalar wave response D, one positive stress response X, and gauge-dressed matter. Its strongest identification X=D/Z fails. Matter transfer is tested separately under that same D. The intrinsic gravitational scale, sampling density, charge and source coupling are still independent. Every numerical experiment here is synthetic. Controls use the old masses, c=ℏ=1 in radians, supplied dimension menu, orientation, initial states and finite cutoffs. Duration and length are independent columns.
+
+| Sector | Quantitative gate, change and decision | Duration | Length | Fundamental metric possible? |
+|---|---|---|---|---|
+| Gravity | **Proved algebra, certified** [shear](spectral.md). 1% lower pair limit .526012 M_P. Shared BD sign fails at step 12. Unknown contacts and nonlinear dynamics remain. | Supplied Euclidean continuation and lapse | Background wave number, induced G in mass units | Yes |
+| Vacuum and cosmology | **Certified** [free moments](photon/README.md) remain zero, equal-charge magnetic log 75 fails zero. No radiative protection or cosmological constant prediction. | Supplied heat evolution, no cosmological clock | Background curvature and cutoff | Yes |
+| Clocks | **Numerical orders, certified scores.** [90% at ±10%](order/README.md) fails, 22→23/256 with Poisson fluctuations. Too few comparable vertices. | Chain or count records normalized by opportunities | Preset station and trajectory masks | Yes |
+| Distance | **Numerical orders, certified scores.** [90% at ±10%](order/README.md) fails, 41→39/256 independent spatial, count radar 48→48. Unknown alignments and sparse tags. | Global closing tips supplied, no moving clock for spatial | Causal comparisons and counts, supplied simultaneity, ray and reference scale | Yes |
+| QFT | **Certified** [strip](boost/README.md) fourth-order trace must vanish, −.148370 at P=2,L=.5. Rotation misses 1%. Missing vertices or larger state space. | Hamiltonian or light-front time supplied | Supplied momentum grid and BD length, wave-probe records do not calibrate it | Yes |
+| Gauge and charge | **Certified** [spectral tests](photon/README.md) reject heat regulator. BD pole drop .913642 below one at Z=16. [Integrated threshold](wave/README.md) 2.828807 at P=2. Local gauging and positive UV completion open. | Background evolution | Supplied photon momenta, links, cutoff | Yes |
+| Particles and masses | **Certified** [combined](wave/combined.log) S,R within 1% for all deep, shallow S fails 3/3. [Mirror](spin/README.md) gaps >1.984 at seven corners but crossing forced under continuity. No exact boost or local chiral action. | Poles relative to supplied Hamiltonian | Boosted shell grid and lattice input | Yes |
+| Quantum measurement | **Proved finite coupling, certified profiles.** [Matched records](order/rival.log) discriminate neither 443/315 time nor 4/3 length change. Independent .5 gap and .001 cycle control would need 2632 and 8588 trials for the respective error budgets. Coherence and gap transport unverified. | Ordered records, hypothetical independent Ramsey phase | Tag, echo and mask records, externally placed stations | Yes |
+| Statistical mechanics | **Certified given records.** [1% species agreement and 10% lapse](order/summary.log), false 152/187→154/186. Agreement fails as validation even with 10⁷ bath units. Mixing and gap law assumed. | Thermal counts and populations supplied to reader, no dynamics of mixing | Near/far masks imposed | Yes |
+| Strong and nuclear | **Certified algebra.** [Pure-gauge color](spin/README.md) rotations preserve corner spectra. −4/3,+1/6 and 66/68 controls retained. Mixed traces −72 still fail zero. No new confinement or binding prediction. | Hamiltonian time supplied | Lattice and transporter supplied | Yes |
+
+A fundamental metric with a compensating intensity matches every Poisson record including blanks, independent tags and longest chains. Fixing the proper density dynamically would remove that particular freedom. These observations also allow a fundamental temporal evolution with relational spatial records or an event-only description of the measured subalgebra. No autonomous clock law, thermodynamic arrow, absolute length or irreversible measurement dynamics follows.
+
+| Further field | Change and supplied scale | Discriminator |
+|---|---|---|
+| Mechanics and special relativity | Integrated elementary and composite Ward tests at supplied momentum differ even within 1% | Moving stress including binding and the apparatus |
+| Waves and optics | Averaged inverse gives a scale-dependent spacelike response. Polarization and field inputs supplied | Measure a conserved-current response with independently fixed contact |
+| Atomic and molecular | Two model depths, no new atomic lines. Charge and ℏ supplied | Transfer a rest phase to a second material and to an echo without resetting the phase |
+| Weak and electromagnetic | Chiral charges and photon log checked in separate actions | Nonzero gauge flux and a common regulator |
+| Condensed matter | Finite bath and interacting corner cell only. Temperature and lattice scales supplied | Local transport and response to a symmetry-breaking perturbation |
+| Fluids and plasmas | No new hydrodynamic or collective mode. A thermal bath is assumed | Conserved density response and screening from the charged action |
+| Astrophysics and cosmology | No new observational mapping. Weak external metric and spectrum imposed | Derive background evolution and tensor propagation from the same conserved source |
+
+The prior 66 field-only and 68 joint spin thresholds, periodic and slab chirality, charge subtraction, scalar cost, compact disk, color cycle, lapse, triplet, reversal, null, negative and failed controls remain in [the earlier chain](../LAW-0203/joint.md). Every historical D, T, G, B and LAW identifier retains its status. LAW-0014 remains a proposal and LAW-0030 a separate pilot. Retention does not imply re-execution of all previous studies.

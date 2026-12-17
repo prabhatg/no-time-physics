@@ -1,0 +1,34 @@
+B G M_Pl 1.8483924814931874 3.3992701063703956 0.5423843657440132
+S J H neutral-J 1 0 0 0
+S J H neutral-J 3 12.3168057 4.10560191 0
+S J H neutral-J 6 231.906079 76.5976165 0
+S J H neutral-J 12 308.712569 173.696998 0
+S J H neutral-J 20 373.102885 232.831232 0
+S J H neutral-J 40 415.449677 298.705857 0
+T P/Pphoton 0.125 3.09022713
+T P/Pphoton 0.5 127.782462
+T P/Pphoton 1 213.977593
+inverse pole Re Im; growth k0 -0.0580184939 1.24051844 0.806192576
+k T mid after1 tail_bound ode_error_lt_1e-7 0 0.5 -1466.400046 -74.82032423 78.29665851
+k T mid after1 tail_bound ode_error_lt_1e-7 0 1 -423.5611194 -99.62246501 156.593317
+k T mid after1 tail_bound ode_error_lt_1e-7 0 2 -103.9900849 152.6322693 313.1866341
+k T mid after1 tail_bound ode_error_lt_1e-7 0.25 0.5 -1465.862205 -74.75406488 78.11321349
+k T mid after1 tail_bound ode_error_lt_1e-7 0.25 1 -423.0341777 -98.11462641 156.226427
+k T mid after1 tail_bound ode_error_lt_1e-7 0.25 2 -103.5948646 153.4825507 312.452854
+k T mid after1 tail_bound ode_error_lt_1e-7 0.5 0.5 -1464.248679 -74.50704316 77.57051945
+k T mid after1 tail_bound ode_error_lt_1e-7 0.5 1 -421.4533237 -93.56773281 155.1410389
+k T mid after1 tail_bound ode_error_lt_1e-7 0.5 2 -102.4077738 155.6807759 310.2820778
+k T mid after1 tail_bound ode_error_lt_1e-7 1 0.5 -1457.794568 -72.84440415 75.50762183
+k T mid after1 tail_bound ode_error_lt_1e-7 1 1 -415.1294758 -75.17254186 151.0152437
+k T mid after1 tail_bound ode_error_lt_1e-7 1 2 -97.63814094 159.5402607 302.0304873
+continuum M result tail bound 100 4.46782502 0.40019573
+continuum M result tail bound 1000 4.4682204 0.00400185825
+continuum M result tail bound 10000 4.46821892 4.00185726e-05
+rank, 6Yq, mixed, grav, cubic, doublet parity 2 1 -1 0 54 1
+rank, 6Yq, mixed, grav, cubic, doublet parity 2 1.5 0.0 0.0 0.0 1
+vectorlike cubic residual 2 0
+rank, 6Yq, mixed, grav, cubic, doublet parity 3 1 0 0 0 0
+rank, 6Yq, mixed, grav, cubic, doublet parity 3 1.0 0.0 0.0 0.0 0
+vectorlike cubic residual 3 0
+fixed unsat
+vectorlike sat

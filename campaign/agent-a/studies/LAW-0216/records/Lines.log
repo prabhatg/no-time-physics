@@ -1,0 +1,4 @@
+'Lines.exactNull' depends on axioms: [propext, Quot.sound]
+'Lines.defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lines.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lines.metric' depends on axioms: [propext, Quot.sound]

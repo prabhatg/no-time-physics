@@ -1,0 +1,24 @@
+z -I extra damping 0 diagonal 16/17 + 4*I/17 flipped cross 16/17 + 4*I/17
+closure 1 |C-1| 0.000000000 lower 0.000000000
+z -I/2 extra damping 0 diagonal 59488/21473 + 15056*I/21473 flipped cross -35072/21473 - 13312*I/21473
+closure 170752/469225 + 39936*I/469225 |C-1| 0.641766503 lower 0.626437812
+z 1 extra damping 0 diagonal 172/221 flipped cross -36/221
+closure 81/1849 |C-1| 0.956192537 lower 0.954395720
+z -I extra damping 1/1000 diagonal 16/17 + 4072*I/17017 flipped cross 16/17 + 3936*I/17017
+closure 62744238012/63003510025 - 1002985984*I/63003510025 |C-1| 0.016442815 lower 0.000000000
+duration 1 max error 0.336751568 bound 1.471517765 pass False
+duration 12 max error 0.000001237 bound 0.000159750 pass True
+bridge sign -1 stiffness minors [2, 4, 127/16, 8001/1024, 5969/1024] damping on four [1, 1, 1/4, 7/128]
+bridge x64 cross at 1, -i, 2 4/13 16/17 + 4*I/17 -42/1417
+bridge sign 1 stiffness minors [2, 4, 127/16, 125/16, 373/64] damping on four [1, 1, 1/4, 7/128]
+bridge x64 cross at 1, -i, 2 4/13 16/17 + 4*I/17 478/1417
+Z3 4.15.4
+flipped sign sat
+[('x', '1'), ('y', '-1')]
+orthogonal match sat
+[('x', '1'), ('y', '1'), ('c', '0')]
+independent vectors fail closure in positive 2D unsat
+two positive modules fail flipped closure unsat
+fixed common direction forces ratio unsat
+bridge invisible sat
+[('x', '1'), ('d', '1')]

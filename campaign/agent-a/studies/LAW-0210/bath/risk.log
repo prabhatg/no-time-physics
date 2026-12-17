@@ -1,0 +1,27 @@
+21 total nonempty excluded150 excluded199 21 21 10 10
+log10 ceiling and far199 ceiling x1e9 -31 399360
+unc accuracy agreement joint 0 21 0
+x1 accuracy agreement joint 21 14 14
+x512 accuracy agreement joint 21 21 21
+fixed total nonempty excluded150 excluded199 256 205 88 36
+log10 ceiling and far199 ceiling x1e9 -27 1314575
+unc accuracy agreement joint 91 107 39
+x1 accuracy agreement joint 205 177 177
+x512 accuracy agreement joint 205 205 205
+poisson total nonempty excluded150 excluded199 256 205 87 36
+log10 ceiling and far199 ceiling x1e9 -27 1274850
+unc accuracy agreement joint 93 104 40
+x1 accuracy agreement joint 205 169 169
+x512 accuracy agreement joint 205 205 205
+all total nonempty excluded150 excluded199 528 424 181 76
+log10 ceiling and far199 ceiling x1e9 -27 1314575
+unc accuracy agreement joint 188 221 81
+x1 accuracy agreement joint 424 355 355
+x512 accuracy agreement joint 424 424 424
+one far site conditional agreement cap x1e9, tail x1e9 848566704 78
+union failure sum multiplier 1 [138.68260215 +/- 1.95e-9]
+union failure sum multiplier 512 [3.2478135897e-11 +/- 8.27e-23]
+attempts each multiplier 1 and 512 16908288 8657043456
+old gap, lower area multiplier 150 64526
+old gap, lower area multiplier 199 42457
+far thermal factor 4/5 gives ratio 1.6

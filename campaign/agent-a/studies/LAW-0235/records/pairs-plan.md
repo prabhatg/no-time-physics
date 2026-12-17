@@ -1,0 +1,3 @@
+# Agent B #504 · Paired ratio test
+
+Use the instantaneous, calibrated V, J and W ratios of LAW-0234 on the same homogeneous branch with two conserved X² radiation fields. Restrict to positive loads and lapses and check pointwise scalar kinetic and gradient signs. For every pair seek two distinct events with equal ratios and a different curvature difference C_L−C_R. Use numerical roots only to propose boxes, certify with Arb and continuity. Retain the earlier triple inversion if a pair fails. State what extra data and cross-sector mapping are granted. No universal claim for arbitrary histories or composite statistics.

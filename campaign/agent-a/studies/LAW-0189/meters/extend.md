@@ -1,0 +1,1 @@
+After the original T=12 ruler run, the parent protocol supplies a new T=16 ensemble with explicit holonomy proposals. Repeat both tests unchanged on β=2, L=6, T=16, first 32 per start. Use that as the current shared test. Retain T=12 as a pilot. No new transfer or speed parameter.

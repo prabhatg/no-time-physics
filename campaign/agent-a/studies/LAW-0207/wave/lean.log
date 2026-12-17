@@ -1,0 +1,8 @@
+'bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'narrow' depends on axioms: [propext]
+'tailA' depends on axioms: [propext, Quot.sound]
+'unique_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'tailD' depends on axioms: [propext, Quot.sound]
+'tailRatio' depends on axioms: [propext, Quot.sound]
+'slope' depends on axioms: [propext, Quot.sound]
+'weighted_bound' depends on axioms: [propext]

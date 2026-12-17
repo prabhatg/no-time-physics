@@ -1,0 +1,3 @@
+### Bulk static follow-up after phase.log
+
+Keep the original exact streams. Add a fourth m_sq=.23 pair. Reconstruct the Polyakov lines on the identical fields. Average Re P(x) P*(x+r) over all sites and axes. Take + log[C(1)/C(2)] / 4 to estimate V(2)−V(1), compare to the periodic free lattice kernel difference in cutoff units. Report the inverse alpha proxy as 4π ΔG / ΔV (undefined if nonpositive), including block error. Include the two diagonals and their nearest-neighbor differences as shape checks. A 4^4 box cannot demonstrate a long-range force. Also keep plaquette and second harmonic correlator matrix at first momentum, include time images. Retain both starts and all failures.

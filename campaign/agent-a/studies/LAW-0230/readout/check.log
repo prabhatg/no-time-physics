@@ -1,0 +1,39 @@
+pair recoil unsat
+positive split unsat
+replacement silence unsat
+positive single port addition unsat
+tracking at fixed total sat
+x=1 y=0
+change phase with same marginals sat
+c=1 g=-1 u=1/2 v=1/2 x=1/2 y=1/2
+incoming meter plus balancing carrier, energy per collision 7.359630176
+ports common directional operator [[0, 1], [1, 0]]
+phase means 1 -1 0 0
+ports opposite directional operator [[0, -1], [-1, 0]]
+phase means -1 1 0 0
+ports orthogonal directional operator [[0, 0], [0, 0]]
+phase means 0 0 0 0
+ports steered directional operator [[0, 1], [1, 0]]
+phase means 1 -1 0 0
+common uncorrected and corrected 0-phase contrasts
+0 1
+0.5 1
+0.9 1
+1 1
+lower full, upper null, midpoint, half gap 0.6964642309 0.15 0.4232321154 0.2732321154
+tap, minimum per phase, energy for both phases 1 99 1457.206775
+n, simultaneous error bound 100 0.04785200477 pass
+n, simultaneous error bound 1000 1.229508152e-16 pass
+n, simultaneous error bound 10000 1.541857236e-162 pass
+tap, minimum per phase, energy for both phases 0.5 200 2943.85207
+n, simultaneous error bound 100 0.3147957047 open
+n, simultaneous error bound 1000 1.866457126e-08 pass
+n, simultaneous error bound 10000 1.00209806e-80 pass
+tap, minimum per phase, energy for both phases 0.1 1005 14792.85665
+n, simultaneous error bound 100 1.385521122 open
+n, simultaneous error bound 1000 0.05091685221 open
+n, simultaneous error bound 10000 2.287417854e-16 pass
+tap, minimum per phase, energy for both phases 0.01 10067 148178.794
+n, simultaneous error bound 100 1.928033689 open
+n, simultaneous error bound 1000 1.386360643 open
+n, simultaneous error bound 10000 0.05122621265 open

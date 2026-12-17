@@ -1,0 +1,2 @@
+# Exploratory finite discrimination check
+After seeing lower bounds, test an explicit classifier at one trial fewer than the other axis's lower bound. P=1 compare survival counts to midpoint. P=8 record the first 50 tagged decays, compare their plus count to midpoint. Include the whole shortage probability in each error. Forecast below 10% error for both hypotheses. This suffices for reversal of the two-point comparison only.

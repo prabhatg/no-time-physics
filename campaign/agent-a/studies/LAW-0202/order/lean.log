@@ -1,0 +1,5 @@
+'Readout.doubleRatio' depends on axioms: [propext, Quot.sound]
+'Readout.eliminate' depends on axioms: [propext, Quot.sound]
+'Readout.floor4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Readout.adaptive' depends on axioms: [propext, Quot.sound]
+'Readout.miss' depends on axioms: [propext, Quot.sound]

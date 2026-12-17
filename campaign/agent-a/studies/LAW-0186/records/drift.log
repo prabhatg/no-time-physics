@@ -1,0 +1,39 @@
+free 0 W q 1 last pair max |delta| 0.00057578
+free 0 W q 2 last pair max |delta| 0.000615095
+free 0 echo q 1 last pair max |delta| 0.0074724
+free 0 echo q 2 last pair max |delta| 0.057791912
+free 0 filtered q 1 last pair max |delta| 0.00253798
+free 0 filtered q 2 last pair max |delta| 0.0077837
+free 0 leak q 1 last pair max |delta| 0.01148226
+free 0 leak q 2 last pair max |delta| 0.00200091
+N q 8 1 W leak filtered(0,1,4,8) 0.40085922 0.015608553 0.85217472 0.82072353 0.69875202 0.80984052
+N q 8 2 W leak filtered(0,1,4,8) 0.097667907 0.17472503 0.72845876 0.6708333 0.29148369 0.62220467
+N q 12 1 W leak filtered(0,1,4,8) 0.40292252 0.015591329 0.85210722 0.82058 0.69918036 0.81137737
+N q 12 2 W leak filtered(0,1,4,8) 0.097742437 0.1746389 0.72773372 0.66996668 0.29005526 0.62720991
+free 1 W q 1 last pair max |delta| 0
+free 1 W q 2 last pair max |delta| 0
+free 1 echo q 1 last pair max |delta| 0.03508278
+free 1 echo q 2 last pair max |delta| 0.00730122
+free 1 filtered q 1 last pair max |delta| 0.00010105
+free 1 filtered q 2 last pair max |delta| 2.271e-05
+free 1 leak q 1 last pair max |delta| 0.0014101049
+free 1 leak q 2 last pair max |delta| 0.000579314
+N q 8 1 W leak filtered(0,1,4,8) 1.0 0.0032431114 1.0 0.97854799 0.94020844 0.92251215
+N q 8 2 W leak filtered(0,1,4,8) 1.0 0.062173755 1.0 0.94531072 0.80248973 0.6991394
+N q 12 1 W leak filtered(0,1,4,8) 1.0 0.003250091 1.0 0.97824647 0.94020439 0.92294718
+N q 12 2 W leak filtered(0,1,4,8) 1.0 0.0624408 1.0 0.94402413 0.80061715 0.69584653
+free K R 0 3 4 impulse 8 q=1,2 0.25690619 0.09473254
+free K R 0 3 6 impulse 8 q=1,2 0.16990526 0.10384341
+free K R 0 3 8 impulse 8 q=1,2 0.21226156 0.13741
+free K R 0 4 6 impulse 8 q=1,2 0.17113986 0.12242124
+free K R 0 4 7 impulse 8 q=1,2 0.20238873 0.15419279
+free K R 1 5 7 impulse 8 q=1,2 0.53404209 0.11653639
+free K R 1 8 10 impulse 8 q=1,2 0.47433138 0.060966603
+free K R 1 10 12 impulse 8 q=1,2 0.53276571 0.076645306
+free K R 1 12 12 impulse 8 q=1,2 0.49204689 0.059547999
+free K R 0 3 8 impulse 8 q=1,2 0.21224024 0.11382906
+free K R 0 4 7 impulse 8 q=1,2 0.19662552 0.078497355
+free K R 0 4 8 impulse 8 q=1,2 0.20401254 0.13594583
+free K R 1 10 12 impulse 8 q=1,2 0.49866458 0.042955682
+free K R 1 12 13 impulse 8 q=1,2 0.48880085 0.090512413
+free K R 1 12 14 impulse 8 q=1,2 0.52155767 0.092604602

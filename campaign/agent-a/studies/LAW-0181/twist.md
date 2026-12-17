@@ -1,0 +1,3 @@
+# Final check after square scores
+
+The spatial-only check cannot fix the phase multiplier from the lower time row. Before publication compare the original spacetime determinant against the full transfer product with nontrivial, independently randomized temporal links at each vertex. Test both plane spinors, time lengths 2,3,4,7, cold and nonuniform twists, and an intentionally omitted reference factor. Require agreement to 1e−9 on complex ratios, and failure of the missing reference on at least one test. The phase mismatch should equal the determinant of the temporal holonomy per lower component. This check uses the scored square implementation.

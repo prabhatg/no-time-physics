@@ -1,0 +1,5 @@
+# Test of the proposed K=8 speed floor
+
+Use W16 L64, unit bare curvature at zero momentum, f≥0 and real c₁..c₈ in the separable cosine differences of B's front_b.py. Compare max charged speed on the sampled cube and on all angular triples with 1.05 and 1.01 under exact soft matching. Replace B's penalized simplex with a constrained epigraph search, multiple starts and analytic derivatives. Seek a certified counterexample by an interval root bracket and continuous positivity. Retain negative controls. Numerical failure cannot prove a floor. If unsuccessful seek a certified exclusion on a stated coefficient domain.
+
+Challenge the extension to genuinely local noncommuting shift operators with nearest-neighbor f and the same β spatial commutator square as in LAW-0200. Fit β only on W16 L64. Require c=1, continuous group velocity ≤1.01 and certify an exponential propagation envelope or identify the missing assumption. The added coupling is independent. Pitch and canonical time are supplied.

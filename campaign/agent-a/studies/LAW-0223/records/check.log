@@ -1,0 +1,60 @@
+inverted chord violation unsat
+orientation violation unsat
+past projection unsat
+two past births, single target unsat
+probability domain unsat
+unshifted intensity balance unsat
+static vs moving split unsat
+one R exponent, TV, <=1e-6 8 [1449.10749310 +/- 4.23e-9] False
+two R exponent, TV, <=1e-6 8 [3893.76019316 +/- 4.83e-10] False
+one R exponent, TV, <=1e-6 12 [14.4910749310 +/- 4.23e-11] False
+two R exponent, TV, <=1e-6 12 [38.9376019316 +/- 4.83e-12] False
+one R exponent, TV, <=1e-6 20 [0.00144910749310 +/- 4.23e-15] False
+two R exponent, TV, <=1e-6 20 [0.00389376019316 +/- 4.83e-16] False
+one R exponent, TV, <=1e-6 30 [1.44910749310e-8 +/- 4.23e-20] True
+two R exponent, TV, <=1e-6 30 [3.89376019316e-8 +/- 4.83e-21] True
+one R exponent, TV, <=1e-6 40 [1.44910749310e-13 +/- 4.23e-25] True
+two R exponent, TV, <=1e-6 40 [3.89376019316e-13 +/- 4.83e-26] True
+latent mean max [1.50000000000e+82 +/- 2e+66] cap [1.00000000000e+83 +/- 1e+67] Chebyshev fail upper [6.00000000000e-84 +/- 3e-100]
+tag mean minimum, count floor, failure probability [1766049.42690 +/- 4.63e-6] [2.21345510159e+29 +/- 4.59e+17] [4.57569345051e-42 +/- 4.38e-54]
+image, Poisson tolerance, clock False False [0.70711 +/- 3.93e-6]
+v,arm,speed low,high 0 [0.63636 +/- 5.67e-6] 0 [0.0027824 +/- 5.07e-8]
+v,arm,speed low,high [0.800000000000 +/- 1e-17] [0.63636 +/- 5.64e-6] [0.80000 +/- 6.83e-6] [0.80000 +/- 6.84e-6]
+v,arm,speed low,high [-0.200000000000 +/- 1e-17] [0.63636 +/- 5.67e-6] [0.199981 +/- 8.58e-7] [0.200019 +/- 8.52e-7]
+v,arm,speed low,high [-0.800000000000 +/- 1e-17] [0.63636 +/- 5.66e-6] [0.80000 +/- 6.84e-6] [0.80000 +/- 6.84e-6]
+image, Poisson tolerance, clock True False [0.81515 +/- 3.89e-6]
+v,arm,speed low,high 0 [0.59606 +/- 3.45e-6] [0.137704 +/- 5.05e-7] [0.137766 +/- 8.79e-7]
+v,arm,speed low,high [0.800000000000 +/- 1e-17] [0.59163 +/- 6.75e-6] [0.74454 +/- 6.29e-6] [0.74455 +/- 3.63e-6]
+v,arm,speed low,high [-0.200000000000 +/- 1e-17] [0.59772 +/- 5.43e-6] [0.32881 +/- 2.50e-6] [0.32884 +/- 4.60e-6]
+v,arm,speed low,high [-0.800000000000 +/- 1e-17] [0.60405 +/- 6.31e-6] [0.84485 +/- 2.94e-6] [0.84486 +/- 3.21e-6]
+clock relative gap [0.15280 +/- 3.25e-6]
+arm relative reduction [0.0633 +/- 4.27e-5]
+arm relative reduction [0.07029 +/- 7.82e-6]
+arm relative reduction [0.06073 +/- 7.24e-6]
+arm relative reduction [0.0508 +/- 2.19e-5]
+image, Poisson tolerance, clock False True [0.70711 +/- 4.29e-6]
+v,arm,speed low,high 0 [0.63636 +/- 7.14e-6] 0 [0.0035970 +/- 3.17e-8]
+v,arm,speed low,high [0.800000000000 +/- 1e-17] [0.63636 +/- 7.02e-6] [0.79999 +/- 6.33e-6] [0.80001 +/- 6.33e-6]
+v,arm,speed low,high [-0.200000000000 +/- 1e-17] [0.63636 +/- 7.14e-6] [0.19997 +/- 3.16e-6] [0.20003 +/- 3.15e-6]
+v,arm,speed low,high [-0.800000000000 +/- 1e-17] [0.63636 +/- 7.09e-6] [0.79999 +/- 6.33e-6] [0.80001 +/- 6.33e-6]
+image, Poisson tolerance, clock True True [0.81515 +/- 4.30e-6]
+v,arm,speed low,high 0 [0.59606 +/- 4.93e-6] [0.137686 +/- 9.49e-7] [0.13778 +/- 4.39e-6]
+v,arm,speed low,high [0.800000000000 +/- 1e-17] [0.59163 +/- 8.16e-6] [0.74453 +/- 7.11e-6] [0.74455 +/- 6.32e-6]
+v,arm,speed low,high [-0.200000000000 +/- 1e-17] [0.59772 +/- 6.91e-6] [0.32880 +/- 5.86e-6] [0.32884 +/- 5.26e-6]
+v,arm,speed low,high [-0.800000000000 +/- 1e-17] [0.60405 +/- 7.75e-6] [0.84485 +/- 5.30e-6] [0.84486 +/- 5.03e-6]
+clock relative gap [0.15280 +/- 4.41e-6]
+arm relative reduction [0.0633 +/- 4.72e-5]
+arm relative reduction [0.0703 +/- 2.21e-5]
+arm relative reduction [0.0607 +/- 4.18e-5]
+arm relative reduction [0.0508 +/- 2.63e-5]
+virtual null axis unsat
+unit diamond flat TV upper,W,amplitude 0 [1.00000000000 +/- 1e-16] [1.00000000000 +/- 1e-16]
+unit diamond reciprocal affine TV upper,W,amplitude [6.00000000000e-20 +/- 3e-35] [0.250000000000 +/- 3e-17] [1.00000000000 +/- 1e-16]
+unit diamond linear TV upper,W,amplitude [1.20000000000e-19 +/- 3e-35] [5.74285714286 +/- 2.86e-12] [0.834576187616 +/- 2.00e-13]
+unit diamond reciprocal quadratic TV upper,W,amplitude [1.20000000000e-19 +/- 3e-35] [0.455475688726 +/- 4.32e-14] [0.740862143358 +/- 3.63e-13]
+unit diamond mean max, overflow upper [3.20000000000e+82 +/- 2e+66] [1.28000000000e-83 +/- 3e-99]
+target m, occurrence, conditional TV ceiling 64 [0.0498028958212 +/- 8.05e-15] [2.40949844424e-18 +/- 3.84e-30]
+target m, occurrence, conditional TV ceiling 100 [0.0398609968091 +/- 4.72e-14] [3.01046159419e-18 +/- 1.70e-30]
+target m, occurrence, conditional TV ceiling 256 [0.0249257773486 +/- 4.53e-14] [4.81429318418e-18 +/- 1.16e-30]
+target m, occurrence, conditional TV ceiling 1024 [0.0124659317412 +/- 2.56e-14] [9.62623592777e-18 +/- 1.75e-30]
+conditioning bound unsat

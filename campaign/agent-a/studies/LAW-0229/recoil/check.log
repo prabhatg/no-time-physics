@@ -1,0 +1,32 @@
+local null balance unsat
+ballistic pair unsat
+anisotropic bound unsat
+octagon on finite grid unsat
+free anisotropy product sat
+a=2 b=4 g=1/2
+worst silent mass unsat
+interior positive powers unsat
+grid direction dipole quad_re quad_im abs_error 4 0 0.000000000 8.173209980 -0.000000000 4.173209980
+grid direction dipole quad_re quad_im abs_error 4 0.7854 0.000000000 -0.000000000 -0.000000000 4.000000000
+grid direction dipole quad_re quad_im abs_error 4 1.5708 0.000000000 -8.173209980 -0.000000000 4.173209980
+grid direction dipole quad_re quad_im abs_error 8 0 0.000000000 4.086604990 -0.000000000 0.086604990
+grid direction dipole quad_re quad_im abs_error 8 0.7854 0.000000000 0.000000000 4.086604990 0.086604990
+grid direction dipole quad_re quad_im abs_error 8 1.5708 0.000000000 -4.086604990 0.000000000 0.086604990
+static vs tracking angular difference spread 8 0.0
+static vs tracking angular difference spread 8 0.0
+grid direction dipole quad_re quad_im abs_error 16 0 0.000000000 4.000146292 0.000000000 0.000146292
+grid direction dipole quad_re quad_im abs_error 16 0.7854 0.000000000 0.000000000 4.000146292 0.000146292
+grid direction dipole quad_re quad_im abs_error 16 1.5708 0.000000000 -4.000146292 0.000000000 0.000146292
+static vs tracking angular difference spread 16 0.0019531349
+static vs tracking angular difference spread 16 0.0019531349
+grid direction dipole quad_re quad_im abs_error 32 0 0.000000000 4.000000001 -0.000000000 0.000000001
+grid direction dipole quad_re quad_im abs_error 32 0.7854 0.000000000 0.000000000 4.000000001 0.000000001
+grid direction dipole quad_re quad_im abs_error 32 1.5708 0.000000000 -4.000000001 0.000000000 0.000000001
+static vs tracking angular difference spread 32 0.0019531349
+static vs tracking angular difference spread 32 0.0019531349
+ideal target full_lower full_upper half_abs_cap offset margin 1.021651248 0.9785333609 1.064769134 0.5923764028 0.7854548819 0.06309891356
+launches radius decision 1000 0.09361652242 open
+launches radius decision 10000 0.02960414375 pass
+launches radius decision 100000 0.009361652242 pass
+outer_radius weight_fraction half_at_R3 full_at_R3 1.961052123 0.2600289643 0.237454477 0.4462871026
+large design p, total ratio, transverse rms floor per half-ray, source compactness 0.00025 6.25e-08 2e-06 4e-09

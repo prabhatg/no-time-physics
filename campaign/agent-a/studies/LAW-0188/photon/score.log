@@ -1,0 +1,41 @@
+order 2 128 bridges min med max 4573 9272 21236 pair trials 12 complete slabs 0 max electric leak 0
+order pair hits 12 free hits 0 pair mean abs 1.1275691e-05 median slab singular values 0 0 0 rank>=2 count 0
+random delayed rms 0.00010340432 boost change rms 0 work min max 0.99999397 1.0000213 defect 1.9984014e-15 gauge 3.0547473e-17 max steps 6
+lab pair hits 0 free hits 0 pair mean abs 0 median slab singular values 0 0 0 rank>=2 count 0
+random delayed rms 0 boost change rms 0 work min max 1 1 defect 0 gauge 0 max steps 0
+order 2 256 bridges min med max 78835 111953 312948 pair trials 12 complete slabs 0 max electric leak 0
+order pair hits 12 free hits 0 pair mean abs 1.0729773e-06 median slab singular values 0 0 0 rank>=2 count 0
+random delayed rms 1.6203637e-05 boost change rms 0 work min max 0.99999906 1.0000021 defect 4.5519144e-15 gauge 8.8891365e-18 max steps 9
+lab pair hits 0 free hits 0 pair mean abs 0 median slab singular values 0 0 0 rank>=2 count 0
+random delayed rms 0 boost change rms 0 work min max 1 1 defect 0 gauge 0 max steps 0
+order 2 512 bridges min med max 697950 1148909 1669526 pair trials 12 complete slabs 0 max electric leak 0
+order pair hits 12 free hits 0 pair mean abs 2.2815247e-07 median slab singular values 0 0 0 rank>=2 count 0
+random delayed rms 3.5556363e-06 boost change rms 0 work min max 0.99999973 1.0000001 defect 2.1538327e-14 gauge 8.2934162e-18 max steps 15
+lab pair hits 0 free hits 0 pair mean abs 0 median slab singular values 0 0 0 rank>=2 count 0
+random delayed rms 0 boost change rms 0 work min max 1 1 defect 0 gauge 0 max steps 0
+order 4 128 bridges min med max 0 0 0 pair trials 0 complete slabs 0 max electric leak 2.1492707e-15
+order pair hits 0 free hits 0 pair mean abs 0 median slab singular values 0 0 0 rank>=2 count 0
+random delayed rms 0 boost change rms 0 work min max 1 1 defect 0 gauge 0 max steps 0
+lab pair hits 0 free hits 0 pair mean abs 0 median slab singular values 0 0 0 rank>=2 count 0
+random delayed rms 0 boost change rms 0 work min max 1 1 defect 1.110223e-16 gauge 0 max steps 0
+order 4 256 bridges min med max 0 13.5 162 pair trials 8 complete slabs 6 max electric leak 3.3470735e-16
+order pair hits 8 free hits 0 pair mean abs 1.8394558e-05 median slab singular values 4.6173684e-07 5.7418965e-22 1.1994303e-22 rank>=2 count 5
+random delayed rms 2.2137394e-06 boost change rms 0 work min max 0.99999987 1 defect 1.4432899e-15 gauge 1.9604545e-18 max steps 1
+lab pair hits 8 free hits 8 pair mean abs 0.0053268106 median slab singular values 0.00083958404 0.00013192186 3.2732386e-20 rank>=2 count 6
+random delayed rms 0.0010160937 boost change rms 0.0015294165 work min max 0.99996357 1.000042 defect 6.6613381e-16 gauge 2.777177e-18 max steps 1
+order 4 512 bridges min med max 401 4555.5 44885 pair trials 12 complete slabs 12 max electric leak 2.4230552e-16
+order pair hits 12 free hits 0 pair mean abs 5.1861911e-06 median slab singular values 1.1953935e-05 1.8637337e-06 6.4096521e-07 rank>=2 count 12
+random delayed rms 9.3975711e-06 boost change rms 0 work min max 0.99999972 1.0000003 defect 3.9968029e-15 gauge 7.0168756e-18 max steps 2
+largest pair r and abs score 1 1.8522813e-05
+lab pair hits 12 free hits 12 pair mean abs 0.0011247833 median slab singular values 0.0012488611 0.00063508514 0.00019032312 rank>=2 count 12
+random delayed rms 0.00068549276 boost change rms 0.0011599806 work min max 0.99998106 1.0000101 defect 2.8865799e-15 gauge 5.1207587e-18 max steps 2
+largest pair r and abs score 4 0.0068298849
+screen 2 128 tested 6144 rms exact count diff 1.6070474e-19 6.0985925e-05 6.0985925e-05 cosine undefined clip 0 nonzero 4134
+screen 2 256 tested 6144 rms exact count diff 1.7732876e-19 4.1400085e-05 4.1400085e-05 cosine undefined clip 0 nonzero 4192
+screen 2 512 tested 6144 rms exact count diff 1.8374386e-19 3.0188233e-05 3.0188233e-05 cosine undefined clip 0 nonzero 4393
+screen 4 256 tested 432 rms exact count diff 3.758249e-05 0.0001246719 0.00013348281 cosine -0.092000595 clip 0 nonzero 424
+exact mean pair magnitude 3.6056048e-07 free hits 8 s modes med 5.7750055e-08 3.3913669e-09 8.8438463e-25 rank>=2 6
+counts mean pair magnitude 3.33055e-06 free hits 8 s modes med 7.8048427e-08 3.7565047e-08 7.3674587e-25 rank>=2 6
+screen 4 512 tested 98840 rms exact count diff 3.5812766e-05 8.4060149e-05 8.9000614e-05 cosine 0.071012141 clip 0 nonzero 98447
+exact mean pair magnitude 8.2771177e-08 free hits 12 s modes med 2.1317775e-07 8.9192279e-08 2.7176197e-08 rank>=2 12
+counts mean pair magnitude 2.0823223e-07 free hits 12 s modes med 1.4278722e-07 7.7132083e-08 2.3812678e-08 rank>=2 12

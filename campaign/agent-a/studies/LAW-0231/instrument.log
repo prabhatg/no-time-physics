@@ -1,0 +1,17 @@
+conservation contraction and axial fourth derivatives passed
+w,site,rad inverse,noise amplification,roots 0.25 1 110.29422 302781 [1.]
+w,site,rad inverse,noise amplification,roots 0.25 -1 0.90924087 2720.84 [1.]
+w,site,rad inverse,noise amplification,roots 2.5 1 107.40632 7.90851 [1.      2.31458 3.57747 4.83331 6.08785 7.34231]
+echo norm, null, reverse B, isotropic 0.0100608 1.17502e-15 0 0
+local mimic minimum damping 0.5242294
+1 percent leak, closure, ratio bias 0.00991367 0.00217053
+G,N,gr,F0,T,cycles,free drift time 1e-12 0.00125 1.5625e-12 1.15618e-22 1.64321e+53 6.53813e+52 141.421
+G,N,gr,F0,T,cycles,free drift time 1e-30 1.25e+15 1.5625e-12 0.000115618 1.64321e+35 6.53813e+34 141.421
+w,site,rad inverse,noise amplification,roots 2.5 -1 -37.431982 2.37399 [1.      1.90268 3.1639  4.42806 5.68976 6.94994]
+echo norm, null, reverse B, isotropic 0.00158469 8.9999e-16 0 0
+local mimic minimum damping 0.5218043
+1 percent leak, closure, ratio bias 0.00993642 0.00487766
+G,N,gr,F0,T,cycles,free drift time 1e-12 0.00125 1.5625e-12 1.42691e-23 1.07884e+55 4.29255e+54 141.421
+G,N,gr,F0,T,cycles,free drift time 1e-30 1.25e+15 1.5625e-12 1.42691e-05 1.07884e+37 4.29255e+36 141.421
+w,site,rad inverse,noise amplification,roots 3.5 1 4474.3951 51.0362 [1.      2.11092 3.072   4.00299 4.92164 5.83385 6.74225 7.64817]
+w,site,rad inverse,noise amplification,roots 3.5 -1 -422.75118 5.33449 [1.      2.13076 3.09125 4.02139 4.93936 5.85106 6.75904 7.66463]

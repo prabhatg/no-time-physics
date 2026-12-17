@@ -1,0 +1,3 @@
+# Extension after rational support challenge
+
+The parent proposed adding memory to enforce a unit inner product on consecutive primitive null hops. Try three null displacements a,b,c with individual rest-frame temporal depths in [1/2,1]. The two successive pair invariants should have an exchangeable atomless ratio in the continuum, so the event (a+b)²>(b+c)² should carry half the mass, versus zero if both inner products are forced equal. Challenge exact null readout by replacing the comparisons with finite windows. Check unit-mass probe numerically using the independently differentiated retarded kernel as constant calibration.

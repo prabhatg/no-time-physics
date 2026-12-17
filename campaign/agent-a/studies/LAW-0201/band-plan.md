@@ -1,0 +1,3 @@
+# Before computing the Brillouin-zone bound
+
+The contact-only switching test ignores modes beyond the lattice cutoff. On an equal-pitch spacetime lattice the largest scalar symbol is 16/a². Predict a nonzero lower bound on the decay per step from soft electric strength alone, even with a bare Maxwell term or an unbounded mass tower. Require decreasing Z and the same Gaussian measure on conserved loops. Compare the resulting energy floor to one for e²=1/8 at a=2^(-k), k=6…18 and for the positive calibration. Check the exact dyadic crossing. Look for a counterexample if the monotonicity assumption is dropped. This is an exploratory consequence of the mass-extension question.

@@ -1,0 +1,40 @@
+LAW-0193.zip: OK
+protocol.md: OK
+refine.md: OK
+electric.md: OK
+certified rows 44 positive 40 above 1.500 26 fourth root 17
+k 10 clears 1.500 [16, 32, 64]
+k 20 clears 1.500 [16, 32, 64, 128, 256, 512, 1024]
+k 40 clears 1.500 [8, 16, 32, 64, 128, 256, 512, 1024]
+k 80 clears 1.500 [8, 16, 32, 64, 128, 256, 512, 1024]
+Checking rival
+plan.md: OK
+volume.md: OK
+soft.md: OK
+light.md: OK
+Verified hypercubic rival, moving gaps and corrupted-box rejection
+Checking ward
+plan.md: OK
+match.md: OK
+Resolved face and strong neutral counterexamples verified
+Checking recoil
+plan.md: OK
+192 exact finite comparisons, 16/16 held-out gap failures, 8 misleading speed passes
+Checking order
+plan.md: OK
+common.py: OK
+shared.py: OK
+extension.md: OK
+krylov.md: OK
+Verified order ranks and numerical mode controls
+Checking response
+plan.md: OK
+common.py: OK
+shared.py: OK
+smooth.md: OK
+Verified smeared spin bounds, vacuum controls and numerical phase comparison
+Checking spin
+Exact field-only threshold 66
+Checking circuit
+plan.md: OK
+Verified LAW-0193

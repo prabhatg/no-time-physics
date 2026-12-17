@@ -1,0 +1,3 @@
+# Proposed counterexample after identifying a congruence enhancement
+
+For each sparse odd prime p, mark one ordered hyperbolic pair of null lifts modulo p uniformly from the integral orbit. Keep high lifts of height H=p^(6/5) to 2H equal modulo p to either marked vector. Keep low lifts in [1,2] with independent probability p^(−1/4). Superpose over primes p>2^j. Expect finite second count moment and infinite weighted turn mass. Check off-diagonal primitive pair, diagonal equal-residue pair, null pair separately. Seek a quantitative separation between hit and mean. Preserve the 3-adic controls and all hypotheses.

@@ -1,0 +1,5 @@
+'Transfer.gaugeSea' depends on axioms: [propext, Quot.sound]
+'Transfer.residual' depends on axioms: [propext, Quot.sound]
+'Transfer.gram' depends on axioms: [propext, Quot.sound]
+'Transfer.floor' depends on axioms: [propext]
+'Transfer.noCone' does not depend on any axioms

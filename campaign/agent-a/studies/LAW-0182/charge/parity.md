@@ -1,0 +1,3 @@
+# Parity alarm during first run
+
+Before M=8 scoring the script failed its extra assertion of equal final matter yields on both arms to 1e-12. Earlier checks purposely bypassed this test at M<8. Preserve the preceding output. A single planar two-component spinor need not be reflection symmetric. Check with the conjugate representation as an independent shot, and test a balanced incoherent mixture of the two shots. Retain ordered arm yields. Reverse the y Clifford coefficient while keeping electric orientation, gates and sources unchanged. This mixture still omits the simultaneous partner in the determinant.

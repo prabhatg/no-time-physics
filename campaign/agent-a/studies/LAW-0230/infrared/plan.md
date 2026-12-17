@@ -1,0 +1,5 @@
+# Independent infrared challenge
+
+Test an adaptive record-only observer seeing full causal X including raw contacts, with unknown slope. Gaussian white detector, unit variance rate and total L² drive budget 10⁶. Try a state of weight one, squared masses 10⁻⁸,10⁻¹⁶,10⁻²⁸, with c₁ shifted by −1. Horizons 10²,10⁶,10¹², impact 20 and 10¹². Forecast a uniform accuracy obstruction for every finite budget and horizon in the unrestricted class. Compare a known-slope control. Test whether rank-one residue alone rescues inference.
+
+Add a mixed meter with raw step response and known relative gain, ideal single spatial mode. Drive with the integral of the density of a sum of four truncated exponentials with scales 1,2,4,8 and cutoff five scales each. Read with the same density. Predict a guaranteed gap-free upper force bound at b≥20 from 75 time units. Challenge with k=0,.001,.01,.1, the five masses and the light pole. Test .01 rad four-path budget, independent and 10⁻⁴ common calibration offset, independent sign or Gaussian noise normalized to unit scale, 95% coverage. Preserve controls if arbitrary mixed contact or finite spatial support defeats the test.

@@ -1,0 +1,3 @@
+# Stress test of the uncorrected sine ceiling
+
+Added during interpretation, after the grid. At one privately rotated point, test an input superposition of a central ray and a *coherent annulus* of radius Ra. The angle is inaccessible. Forecast that the setting-dependent weight in nonconstant source harmonics can lift the optimal signed signal above the old ceiling even with common recovery. Test R=2,4,8,16,64 and χ=π/6,π/3 with g=.5 and B/E=.5, in the regulated impulse, d=.01a,.05a, check 4096 and 65536 angles. Keep the negative result if all fail. Independently test an autonomous positive translation on a lattice using the energy-preserving battery shells as link matrices. Require the free hopping spectrum and the expected transmitted rotation.

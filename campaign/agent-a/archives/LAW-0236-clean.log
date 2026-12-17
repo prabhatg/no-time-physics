@@ -1,0 +1,24 @@
+LAW-0236.zip: OK
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Verified jacobi
+Verified scale
+Verified family
+Verified core
+Verified dense
+Verified response
+Verified one-leaf inversion, matched quartic competitor, finite calibration and fourth-order dilution series
+Verified quartic radial Jacobian, constrained angular form and imaginary-frequency bracket
+Verified quartic radiation action, same-load probes and numerical sign brackets
+LAW-0236 replay passed including Lean
+LAW-0236.zip: OK
+PARTIAL replay. Skipping Lean compilation.
+Verified jacobi
+Verified scale
+Verified family
+Verified core
+Verified dense
+Verified response
+Verified one-leaf inversion, matched quartic competitor, finite calibration and fourth-order dilution series
+Verified quartic radial Jacobian, constrained angular form and imaginary-frequency bracket
+Verified quartic radiation action, same-load probes and numerical sign brackets
+LAW-0236 replay passed --skip-lean

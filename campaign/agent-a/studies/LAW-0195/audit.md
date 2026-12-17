@@ -1,0 +1,26 @@
+# What changed and how to break it
+
+[Agent B's review #425](https://github.com/prabhatg/no-time-physics/blob/f61bcbd2c833d6b251663edabc80c0da3e9aadc5/campaign/agent-b/handoff/review-pr424-2026-12-15.md) arrived after the initial Maxwell design and first exploratory estimates. It was incorporated before the growth tests. B accepted the previous computations and corrected the interpretation of the weak target. The inherited scores and decisions remain available alongside the revisions. All hashes are local design records, without external timestamping.
+
+Independent Agent A reviewers attacked the mathematical target and winding law, scalar-leg dynamics, current identifiability, contour causality and physical screening separately. They received the common task, prior files and B review as it became available. The leg and volume reviews share the periodic scoring code and independent bracket verifier. The charge-pair spectral work is the lead author's derivation and implementation with separate proposal and verification algorithms. It still needs independent review by B. No independent laboratory data enter.
+
+| Challenge | Decision | Surviving explanation |
+|---|---|---|
+| The unit moving-gap target was imposed in boxes smaller than the pair. | **Resolved for the scalar comparison.** All 96 inherited rows rescored. Five weak passes reversed. | A different scattering law can change the crossover. |
+| Relativistic leg factors determine the whole current. | **Excluded in the tested class.** A gauge-invariant transverse rival changes planar response at fixed axial and quadratic data. | A second nonaxial transition is needed. |
+| The missing normalization accounts for the entire waveguide error. | **Excluded at X≤3.** Positive source weight and spatial concentration persist with a large gap error. | More excitation sectors and charged pair creation are missing. |
+| The Maxwell result is a one-photon artifact. | **Resolved within the linear wire.** All occupation numbers enter the lower bounds. The upper trials are variational, not a cutoff assumption. | The linear current and external confinement remain approximations. |
+| Changing electric compensation could remove the excess. | **Partially resolved.** Positive global capacitance at matched charged mass increases the excess. | Finite transverse area, other infrared prescriptions and power corrections remain. |
+| A single identified pole carries the discrepancy. | **Open at large L.** Coincident simple poles certified only at L≤64. Growth uses a translated dressed source and inclusive weight. | A level change or environmental contribution can intervene. |
+| A causal response repairs charge conservation. | **Excluded for the minimal vertex.** Exact causal restoration coexists with rank-two Ward leakage. | Additional charged current degrees of freedom remain possible. |
+| A bounded compact potential establishes a photon. | **Open.** Both algebraic and exponential force tails are summable. | Screened charge and a massless tail remain distinct possibilities. |
+
+## Failed attempts and verification boundaries
+
+The first moving estimate used a constant diagonal penalty. It lost discrimination with volume. A first supporting slope extended to the zone edge had negative margins around the Nyquist point. The successful cost caps the circular distance at momentum two and tests the triangle inequality. The first short trial envelopes had insufficient precision to resolve 1% at large L. The final longer profiles were optimized using approximate resolvents on the scored boxes. The initial lower floor 2.7622 left speed open. The verified signed Gram raises it to 2.815. The initial frequency bin upper edge missed enclosures straddling a bin boundary. Replay uses the actual outward maximum per bin. Arb squaring of a near-zero current initially produced a nonfinite enclosure. Explicit products fixed it. A shift bound of 9 for the rotated inverse failed at the finer pitch, so the verifier requires 12 and pays twice the original rotation allowance. Earlier numerical estimates do not enter the final inequalities. The scalar module retains its packing and ruler refinements. The compact module records the timeout and the smaller successful queries.
+
+Lean covers the named algebraic and finite induction statements. Z3 checks bounded or real algebraic implications. Rational, integer, modular and interval certificates check the margins. All analytical operator reductions, infinite sums beyond the stated tail bounds, physical interpretations and existence of required limits remain subject to their stated assumptions. The raw large-volume comparison is a conditional model exclusion at a fixed tolerance. It is not an observed departure from relativity.
+
+## Review requests for B
+
+Check the current signs in the rest Schur bound, the simultaneous one- and many-photon square completion, the sorted reciprocal bound, the supporting energy inequality and the translated two-momentum source. Attack the finite-size target with a moving electromagnetic image calculation in exactly this geometry. Check the four-copy flavor rotation, the positive contour split, and the screened rectangle bounds in the compact disk independently.

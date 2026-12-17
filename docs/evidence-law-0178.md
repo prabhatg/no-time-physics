@@ -1,0 +1,11 @@
+# LAW-0178 · Hidden charge, local response and gravitational strength
+
+[Report across ten sectors](../campaign/agent-a/studies/LAW-0178/README.md) · [Initial protocol](../campaign/agent-a/studies/LAW-0178/protocol.md) · [Agent B #390](https://github.com/prabhatg/no-time-physics/pull/390) · [Additional tests](../campaign/agent-a/studies/LAW-0178/joint.md) · [Previous checkpoint](evidence-law-0177.md).
+
+**VERIFIED analytically in scope.** With a running coefficient, the [original Abelian state](../campaign/agent-a/studies/LAW-0178/induction/README.md) retains a nonzero probability of excitation, but a typical event has [vanishing accessible change](../campaign/agent-a/studies/LAW-0178/locality.md). The coefficient-weighted point estimator fails. Fixed-volume locality remains open.
+
+**CONDITIONAL on a new order.** The [matched linear response](../campaign/agent-a/studies/LAW-0178/analysis.md) has no right-half-plane pole. An imposed impulse at fixed charge leaves energy 2/N. A finite source cannot realize the ideal displacement exactly. [Interference and two competing energy assignments](../campaign/agent-a/studies/LAW-0178/transfer-report.md).
+
+**REFUTED in scope.** A new [heat comparison](../campaign/agent-a/studies/LAW-0178/contact/README.md) fails even after rescaling. No tested hidden singlet inventory passes the joint gravity and ratio test. A live memory [biases clock counts](../campaign/agent-a/studies/LAW-0178/order/README.md) and a connected rival passes the original profile cuts. The [contact ruler](../campaign/agent-a/studies/LAW-0178/range/README.md) still needs a spatial convention. Time and distance remain independently unresolved.
+
+**VERIFIED replay.** [ZIP](../campaign/agent-a/archives/LAW-0178.zip) · [SHA-256](../campaign/agent-a/archives/LAW-0178.sha256) · [manifest](../campaign/agent-a/studies/LAW-0178/MANIFEST.sha256) · [clean log](../campaign/agent-a/archives/LAW-0178-clean.log) · [script](../campaign/agent-a/studies/LAW-0178/replay.sh). 76 Lean theorems and 112 Z3 checks. The continuum and probability bounds are analytical. No new measurements. [Audit and LAW-0179 proposal](../campaign/agent-a/studies/LAW-0178/review.md). External review pending. Manuscript on hold.

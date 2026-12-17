@@ -1,0 +1,3 @@
+# Supplement after analytic gate
+
+Use the same 24 inputs to test executable readers at N=10^8. Unlike the primary concentration certificate these are diagnostics. PCG64(225061), one run of each cell, reserve means 2N per combined label sample by an external pilot, and score silence and unresolved counts as failures. Expect all labeled runs and fewer than half of mixed runs within 1%. Use all counts through the Nth pooled event. Preserve detector totals separately. For the analytic projective extension test logit scale three on all six profiles by direct quadrature plus independent polynomial identities.

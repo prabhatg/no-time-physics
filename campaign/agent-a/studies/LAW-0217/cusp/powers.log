@@ -1,0 +1,21 @@
+positive roots [(0, 1), (0, 1), (1, -1), (1, 0), (1, 0), (1, 1)]
+balanced wall minimal threshold unsat
+single line below threshold unsat
+balanced wall endpoint unsat
+three consecutive lifts fit band unsat
+two consecutive lifts fit closed band sat
+two consecutive lifts fit open band unsat
+absolute squared chord below half unsat
+R balanced count count/R^2 N^2/R^6 N^3/R^6 unbalanced
+16 5 0.01953125 1.490116119e-06 7.450580597e-06 0
+32 20 0.01953125 3.725290298e-07 7.450580597e-06 0
+64 75 0.01831054688 8.185452316e-08 6.139089237e-06 0
+128 320 0.01953125 2.328306437e-08 7.450580597e-06 0
+256 1235 0.01884460449 5.418687721e-09 6.692079335e-06 0
+512 5004 0.01908874512 1.390000115e-09 6.955560576e-06 0
+1024 19854 0.01893424988 3.418977913e-10 6.788038749e-06 0
+2048 79819 0.01903033257 8.634413661e-11 6.89190264e-06 0
+limiting count/R^2 [0.0189977219329 +/- 3.84e-14] limit cubed [6.85653314917e-6 +/- 3.01e-18]
+R N raw_rx_sum_sq saturated_rx_sum_sq max_saturated 16 5 30 0 0
+R N raw_rx_sum_sq saturated_rx_sum_sq max_saturated 32 20 2470 0 0
+R N raw_rx_sum_sq saturated_rx_sum_sq max_saturated 64 75 137825 9 1

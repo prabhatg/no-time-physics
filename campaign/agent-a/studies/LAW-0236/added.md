@@ -1,0 +1,3 @@
+# New review #505 and exploratory extension
+
+B identified the elementary-symmetric link family from the report before #506 landed. Check its factorial convention and map the two coefficients. Test a joint region for screening, stability and no faster propagation than visible light on the connected static branch. First try an analytical exclusion from the dilute spherical shear, including propagating scalars, before a parameter scan. Separate a fastest-cone criterion and the finite central-strain screening assumption. Test if angular failure extends beyond k=4. Include a physical compressible source, near-zone calibration, action scale and statistical identifiability. Response derivatives, parameter extensions and all numerical choices here are exploratory.

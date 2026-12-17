@@ -1,0 +1,138 @@
+protocol.md: OK
+requirements.txt: OK
+stream.md: OK
+extend.md: OK
+sample.cpp: OK
+streams.sh: OK
+wilson.py: OK
+fermions.sh: OK
+b-protocol.md: OK
+bulk.cpp: OK
+bulk.sh: OK
+target.sh: OK
+force.md: OK
+exact.py: OK
+exact.cpp: OK
+exact.sh: OK
+flow.md: OK
+ir.md: OK
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+g++ (Debian 14.2.0-19) 14.2.0
+VERIFIED wilson
+VERIFIED guards
+VERIFIED infrared
+protocol.md: OK
+mobile.md: OK
+parity.md: OK
+charged strip replay passed
+protocol.md: OK
+bulk.md: OK
+pair.md: OK
+Instrument checks reproduced.
+protocol.md: OK
+theory.md: OK
+Verified grounded-film gravity, heat and vacuum audit
+masses.md: OK
+pairing.md: OK
+Verified Agent B extensions for mass, lapse and pressure
+protocol.md: OK
+finite.md: OK
+hop.md: OK
+'allocate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'attain' depends on axioms: [propext, Quot.sound]
+z3 4.15.4 sympy 1.14.0
+endpoint deficit u impossible unsat
+canonical split fails unsat
+neutral direct has shortcut charge unsat
+one F from arbitrary through-only powers unsat
+nontrivial SU3 dimension below 3 unsat
+unit t - t**3/6 + t**5/120 + O(t**6)
+singlet t**3 - t**5/4 + O(t**6)
+even 3*t**2 - 3*t**4/4 + O(t**6)
+octet 6*t - 3*t**3 + 11*t**5/20 + O(t**6)
+Gaussian y link L,p 4 (1, 0) [(1.3169579, ((1, 0),)), (3.0797051, ((2, 0), (3, 0))), (3.9508737, ((1, 0), (1, 0), (3, 0)))]
+Gaussian y link L,p 4 (1, 1) [(1.7627472, ((1, 1),)), (3.380395, ((2, 1), (3, 0))), (4.396663, ((1, 0), (1, 0), (3, 1)))]
+Gaussian y link L,p 6 (1, 0) [(0.9624237, ((1, 0),)), (2.5292229, ((2, 0), (5, 0))), (2.887271, ((1, 0), (1, 0), (5, 0)))]
+Gaussian y link L,p 6 (1, 1) [(1.3169579, ((1, 1),)), (2.7251708, ((2, 1), (5, 0))), (3.2418052, ((1, 0), (1, 0), (5, 1)))]
+SU3 tensor dimension checks 243
+m U1 F adj 2F-adj 0.1 0.399833521 1.498445809 2.879108583 0.117783036
+U1 triples singles pairs 17 29 90
+F triples singles pairs 640 29 90
+8 triples singles pairs 3159 29 90
+W=2 through and relative F gap 2.9968916 5.9937832 no distinct interior pair
+W, through F gap, relative gap, extreme pair direct and minimized 3 4.4953374 8.9906749 1.4984458 1.4984458
+W, through F gap, relative gap, extreme pair direct and minimized 4 5.9937832 11.9875665 2.9968916 2.9968916
+W, through F gap, relative gap, extreme pair direct and minimized 6 8.9906749 17.9813497 5.9937832 2.9968916
+W, through F gap, relative gap, extreme pair direct and minimized 8 11.9875665 23.9751329 8.9906749 2.9968916
+W, through F gap, relative gap, extreme pair direct and minimized 12 17.9813497 35.9626994 14.9844581 2.9968916
+two left strings at 1,2. separated / same column singlet / octet
+4.49533743 1.49844581 4.37755439
+step, normalized product singlet fraction 1 0.68990325
+step, normalized product singlet fraction 2 0.97536817
+step, normalized product singlet fraction 3 0.99858313
+m U1 F adj 2F-adj 0.4 1.589520883 2.688133171 5.258483307 0.117783036
+U1 triples singles pairs 17 29 90
+F triples singles pairs 640 29 90
+8 triples singles pairs 3159 29 90
+W=2 through and relative F gap 5.3762663 10.7525327 no distinct interior pair
+W, through F gap, relative gap, extreme pair direct and minimized 3 8.0643995 16.128799 2.6881332 2.6881332
+W, through F gap, relative gap, extreme pair direct and minimized 4 10.7525327 21.5050654 5.3762663 5.3762663
+W, through F gap, relative gap, extreme pair direct and minimized 6 16.128799 32.2575981 10.7525327 5.3762663
+W, through F gap, relative gap, extreme pair direct and minimized 8 21.5050654 43.0101307 16.128799 5.3762663
+W, through F gap, relative gap, extreme pair direct and minimized 12 32.2575981 64.5151961 26.8813317 5.3762663
+two left strings at 1,2. separated / same column singlet / octet
+8.06439951 2.68813317 7.94661648
+step, normalized product singlet fraction 1 0.96003792
+step, normalized product singlet fraction 2 0.99978346
+step, normalized product singlet fraction 3 0.99999887
+Grassmann nonnegative or growth identity fails unsat
+m_sq 0.1 F 1.498445809 adj 2.879108583 ratio 1.921396533 Grassmann F -0.133293308
+lambda_F 0.223477217 creation 0.0334827419 growth raw 0.0001805558 subtracted 0.0001245660
+m_sq 0.10652 F 1.524491107 adj 2.931199178 ratio 1.922739441 Grassmann F -0.130527948
+lambda_F 0.217731831 creation 0.0309661368 growth raw 0.0001520034 subtracted 0.0001065446
+Cartan face 5.430923842
+cutoff,dim 3 10 vacuum 1.0019359296 tail 7.15e-06
+even lambda 0.0037383120 gap 5.5910551656 tail width 0.00192
+odd lambda 0.0007833170 gap 7.1539071540 tail width 0.00909
+cutoff,dim 6 28 vacuum 1.0019359314 tail 1.3e-09
+even lambda 0.0037383172 gap 5.5910537639 tail width 3.49e-07
+odd lambda 0.0007833176 gap 7.1539063639 tail width 1.66e-06
+cutoff,dim 10 66 vacuum 1.0019359314 tail 6.48e-14
+even lambda 0.0037383172 gap 5.5910537639 tail width 1.74e-11
+odd lambda 0.0007833176 gap 7.1539063639 tail width 8.28e-11
+m_sq 0.33 F 2.412695000 adj 4.707606964 ratio 1.951181962 Grassmann F -0.068047078
+lambda_F 0.089573568 creation 0.0021560602 growth raw 0.0000005538 subtracted 0.0000005165
+m_sq 0.4 F 2.688133171 adj 5.258483307 ratio 1.956184077 Grassmann F -0.055047986
+lambda_F 0.068007780 creation 0.0009436198 growth raw 0.0000001031 subtracted 0.0000000989
+Wilson bulk n 16 |K0| 0.000000000 q=.025,.2,1 0.021099643 0.019065979 0.011091508
+Wilson bulk n 24 |K0| 0.000000000 q=.025,.2,1 0.021099643 0.019065978 0.011088912
+Wilson bulk n 32 |K0| 0.000000000 q=.025,.2,1 0.021099643 0.019065978 0.011088723
+Wilson bulk n 48 |K0| 0.000000000 q=.025,.2,1 0.021099643 0.019065978 0.011088781
+hop cutoff 3 S00 1.003868334574 S0L 0.031202377590 SRL 0.000969862913 sub 0.000000026199 disjoint 0 tail 1.88e-05
+hop cutoff 6 S00 1.003868338119 S0L 0.031202377825 SRL 0.000969862924 sub 0.000000026199 disjoint 0 tail 3.61e-09
+hop cutoff 10 S00 1.003868338119 S0L 0.031202377825 SRL 0.000969862924 sub 0.000000026199 disjoint 0 tail 1.06e-13
+hop cutoff 12 S00 1.003868338119 S0L 0.031202377825 SRL 0.000969862924 sub 0.000000026199 disjoint 0 tail 7.16e-16
+protocol.md: OK
+bulk.md: OK
+continuation.md: OK
+thermal reduction replayed including failed chi prediction
+protocol.md: OK
+extension.md: OK
+Spectral checks reproduced
+protocol.md: OK
+extension.md: OK
+Strong field reduction reproduced
+VERIFIED original slabs
+VERIFIED slab extension
+VERIFIED B mass, phase and dynamical bulk
+VERIFIED force and spectral
+VERIFIED records s182 18
+VERIFIED records l182 12
+VERIFIED records t182 5
+VERIFIED records b182 40
+VERIFIED records e182 6
+VERIFIED records g182 18
+VERIFIED records x182 8
+VERIFIED flow and raw data
+VERIFIED LAW-0182

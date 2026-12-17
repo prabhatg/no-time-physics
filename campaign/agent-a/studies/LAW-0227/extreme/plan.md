@@ -1,0 +1,3 @@
+# Agent B #488 item 2a
+
+Before scoring, use a positive stiffness measure with its constant contact fixed only by B>0 and allow negative UV stiffness. Calculate the extremal spectral weight and latest positive-Q zero analytically for all positive measures, using the two five-mass reference values and independent closed ±1% relative bands. Compare Agent B's 3,001-point LP numbers to the actual extrema, preserving rounding differences. Recompute both paired targets by Acb quadrature. Inspect pole sign, momentum in cutoff units and a third paired measurement at k=.125. Test a non-atomic rival via a global tangent inequality. Forecast the single-atom solution is sharp in both cases.

@@ -1,0 +1,13 @@
+N 32 vacuum stiffness 0.0422909043 alpha_inv 137.025446725 match True
+N 56 vacuum stiffness 0.0422909034 alpha_inv 137.025446714 match True
+N 80 vacuum stiffness 0.0422909034 alpha_inv 137.025446714 match True
+q pi/2 projected 0.0349269241 direct 0.0349269239
+agreement to 1e-7 True
+q i_kappa projected 0.0022252556 direct 0.0022252556
+pole residual / chi <1e-6 True
+12 leading fixed-side smooth continuation 0.66850497 discrete 0.68640052
+16 leading fixed-side smooth continuation 0.66352510 discrete 0.67359135
+24 leading fixed-side smooth continuation 0.65901001 discrete 0.66348390
+32 leading fixed-side smooth continuation 0.65557731 discrete 0.65809388
+48 leading fixed-side smooth continuation 0.64546112 discrete 0.64657959
+64 leading fixed-side smooth continuation 0.62710111 discrete 0.62773025

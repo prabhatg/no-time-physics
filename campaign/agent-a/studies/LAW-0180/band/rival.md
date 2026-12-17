@@ -1,0 +1,3 @@
+# Exploratory, after the first spectra
+
+Keep the exact unperturbed internal and spin matrices, rank-one contact, hopping norm and projected low-energy response, replacing the single corner by a coherent vector of overlap 1/2 with the internal ground and remaining weight solely in a gap-2 orbital. Predict previous −5/16 curvature in s=norm(sin k) becomes −3/8. Test the upper and lower low-band mean at sin(kx)=.01,.001 and .0001 with absolute coefficient error <1e−5 at the middle setting. This costs a coherent contact instead of a single matrix element. Compare multiplying spin links by a sign, a rival invisible to the plaquette signs and the speed magnitude. Address the status of helicity under site and momentum relabelings.

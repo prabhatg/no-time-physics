@@ -1,0 +1,20 @@
+unit shell calibration unsat
+same endpoints under projective gauge unsat
+ratio threshold unsat
+no fixed one-percent fit unsat
+projective ambiguity sat
+cdf gap unsat
+empirical inverse stability unsat
+count-noise window unsat
+analytic determinant 1/34560
+flat radial m factor and passes 1% 2 [1.040107745951 +/- 2.57e-14] False
+flat radial m factor and passes 1% 8 [1.010839527886 +/- 3.72e-13] False
+flat radial m factor and passes 1% 32 [1.002749934270 +/- 1.05e-13] True
+flat radial m factor and passes 1% 128 [1.000689785163 +/- 2.36e-13] True
+flat radial m factor and passes 1% 512 [1.000172586908 +/- 7.89e-14] True
+linear 0.25 target, reconstruction, error 0.98041235011 0.98041245243 1.0436160413e-7
+linear 0.5 target, reconstruction, error 0.93769624603 0.93769634921 1.100367922e-7
+linear 0.75 target, reconstruction, error 0.88669266966 0.88669277109 1.1438663259e-7
+perturbed 0.25 target, reconstruction, error 1.0147505642 1.0147506586 9.3008963926e-8
+perturbed 0.5 target, reconstruction, error 1.0624704888 1.0624705642 7.0948716242e-8
+perturbed 0.75 target, reconstruction, error 1.1397235758 1.139723632 4.9258080507e-8

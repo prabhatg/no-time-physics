@@ -1,0 +1,4 @@
+'Perimeter.cancel' depends on axioms: [propext, Quot.sound]
+'Perimeter.net' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Perimeter.circulation' depends on axioms: [propext, Quot.sound]
+'Perimeter.extra' depends on axioms: [propext, Classical.choice, Quot.sound]

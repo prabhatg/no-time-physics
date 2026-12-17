@@ -1,0 +1,3 @@
+# Additional validation before the new evaluations
+
+After the bulk scores, extend the same polarization to the zero-temperature stiffness using positive Gauss nodes in all three integrated directions. Expect the Wilson coefficient .0422909 within 1e−5, compare 32,56,80 points. Evaluate explicit Fourier-space matrix inverses at q=iκ and q=π/2 after combining ±kₓ rather than relying on the residue decomposition. Require relative pole residual below 1e−6 against χ and real-momentum response agreement within 1e−7 absolute. Explore the next thermal term in the photon gas and the leading L-dependent term.

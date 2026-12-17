@@ -1,0 +1,3 @@
+# Further adversarial check after the unlimited opportunity calculation
+
+Cap the incident packet supply itself, separately from the detector. Give each channel F=512b packet quanta even at fixed readout budget, b=1 on the original panel. Keep the first F attempts in a uniform random order, no replacement energy. Compare every underlying recorded attempt count with F and bound any change to the ideal probabilities by the chance of clipping. The phase simulation records bin aggregates only. For those channels a coupling bound replaces an attempted replay under a falsely assumed packet count. Include failed clipping checks. Challenge the hidden gain by asking whether the paid-source ledger was observable.

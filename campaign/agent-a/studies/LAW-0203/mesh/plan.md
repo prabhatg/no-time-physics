@@ -1,0 +1,3 @@
+# Independent sum-rule prediction after #441
+
+Reproduce B's reduced loop on the exact graded stencil with interval moments by differential recurrence. Forecast error below 1% first at t=64 on dyadics from t=2. Keep absolute stiffness and signs. At fixed radial grading, derive the continuum value. Compare an isotropic control. Test ghost-free loop replacement including the gravitational and magnetic spin factors. Check flat, curvature and gauge cancellations separately. Test whether satisfying flat mass sums can protect against ultraviolet changes in the kinetic symbol. Compare with the multi-mass construction in stress. This is a static determinant diagnostic, for supplied Euclidean geometry.

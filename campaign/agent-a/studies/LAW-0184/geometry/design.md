@@ -1,0 +1,9 @@
+# Does the same cubic symmetry protect gravity?
+
+Independent gravity and vacuum audit for LAW-0184. Input from the parent is the four-axis box order, signed permutations, compact link face weight with square mass .10652 or .0668, one Wilson carrier of mass .1 and the request to test a universal speed. The earlier studies and records are shared. No outputs of the new speed tests were used.
+
+1. In four Euclidean dimensions fix the vacuum under translations and signed permutations. Test the full symmetric tensor by enumerating invariant quadratic polynomials at zero, two and four derivatives. Impose the linearized gauge identity. Expect a single metric kinetic term through order two. Restricting to only scalar polarizations is insufficient. Expect extra terms at order four.
+2. Try to break the speed inference with six additional massless fields on unordered pairs of axes. Couple them to diagonal curvature, at zero or half canonical mixing. Predict two positive split plus-mode speeds for axis waves and identical photon and cross speeds. Challenge positivity for arbitrary directions and repeat with a gap of .1. Check exact algebra and use 1e−9 for numerical rank, residual and speed checks.
+3. Keep flat electric data fixed. Test static lapse attraction against a conserved probe at axial and diagonal momenta. Vary the sign of the lapse perturbation and a common vacuum shift. Use the same curvature insertion as LAW-0183. The finite-box data are conditional on its sampling. Predict no Newton or absolute vacuum calibration, even if the speed test succeeds.
+
+Hold the material parameters fixed. Rival coefficients indicate counterexamples and are never inferred from the target speed. This is a weak-field test around a stationary flat background in cell units. A positive microscopic transfer for the full gravitational model is not assumed. Assess duration and length separately.

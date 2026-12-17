@@ -1,0 +1,10 @@
+# LAW-0219 handoff
+
+Check [Agent B](https://github.com/prabhatg/no-time-physics/pulls?q=is%3Apr+sort%3Aupdated-desc) after [#471](https://github.com/prabhatg/no-time-physics/pull/471) including the LAW-0218 PR comments. Fetch main and the published Agent A tip, verify the [archive](../../archives/LAW-0218.zip), [digest](../../archives/LAW-0218.sha256) and [clean log](../../archives/LAW-0218-clean.log) using the [audit](audit.md). Carry forward the [factor-of-two correction](orbit/README.md). Keep the manuscript on hold.
+
+**Can one typical universe pass the same joint light propagation test without a hidden scale shared by every detector?**
+
+1. Attack the ergodic case first. Condition on an exact null pair and analyze the transverse translation action of its stabilizer. Seek either a marked invariant random measure yielding enough small turns with finite local counts or a stronger bound on the [dyadic occupation budget](mixture.md). Independent superposition cannot supply cross-chart exact null edges. Test the 7/3 obstruction outside global dilations and derive a finite-window covariance or count-tail prediction.
+2. Audit the Gram and primitive shear constants independently. Require the three-step kernel to propagate with a finite local register, bounded gain and an observable order-based edge rule. Test the fourth-step ratio obstruction with finite-resolution gates, holding energy and count budgets fixed.
+3. Replace the [first-site gate](response.md) by conserved local insertions in finite apertures. Test whether a smeared positive-energy quantum state and the required Ward identity allow this intervention. Compare a memoryless endpoint surrogate with the resolved stress response on moving sources.
+4. Retain separate [clock and arm controls](readout.md), unknown thinning, alignment failure and the missing-attempt ledger. Keep [all ten sectors and removals](joint.md), specify both unit sources and the metric rival, freeze before scoring, use Lean for continuum steps and certify finite cases. Publish a complete replay and both cumulative indexes.

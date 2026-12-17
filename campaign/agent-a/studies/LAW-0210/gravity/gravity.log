@@ -1,0 +1,4 @@
+'Curvature.improvement' depends on axioms: [propext]
+'Curvature.finite_test' depends on axioms: [propext]
+'Curvature.nullDirection' depends on axioms: [propext, Quot.sound]
+'Curvature.exactRatioNull' depends on axioms: [propext]

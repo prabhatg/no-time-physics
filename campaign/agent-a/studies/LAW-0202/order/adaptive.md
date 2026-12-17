@@ -1,0 +1,3 @@
+# After the first impossibility test
+
+Strengthen total variation to an exact leading exponent in the log trial budget. Compare the one-shot square root overlap to 1−η with η proportional to exp[−πτ₀] where τ₀=√(2E/B), E the common exponent at P=2 and B=D₂/10. Test an upper protocol using one optimized Euclidean separation and calibrated threshold, including rounding to multiples of the pitch. Predict that concentrating near the boundary of the first Fourier alias gives the same leading exponent. Keep the first total-variation result. At a=2⁻²⁰ require an explicit count threshold, positive integer trial count, and an interval certificate of both error bounds.

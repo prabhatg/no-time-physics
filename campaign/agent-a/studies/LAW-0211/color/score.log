@@ -1,0 +1,37 @@
+R 1 screened lower / upper [-44.56921938165 +/- 3.06e-12] [22.28460969083 +/- 3.48e-12]
+E B R pure lower disjoint 50percent 1 0 1 1 0 0
+E B R pure lower disjoint 50percent 1 1 1 -191 0 0
+E B R pure lower disjoint 50percent 16 0 1 16 0 0
+E B R pure lower disjoint 50percent 16 1 1 -176 0 0
+E B R pure lower disjoint 50percent 256 0 1 256 1 1
+E B R pure lower disjoint 50percent 256 1 1 64 1 0
+E B R pure lower disjoint 50percent 1024 0 1 1024 1 1
+E B R pure lower disjoint 50percent 1024 1 1 832 1 1
+R 3 screened lower / upper [-41.56921938165 +/- 3.06e-12] [20.78460969083 +/- 3.48e-12]
+E B R pure lower disjoint 50percent 1 0 3 3 0 0
+E B R pure lower disjoint 50percent 1 1 3 -189 0 0
+E B R pure lower disjoint 50percent 16 0 3 48 1 1
+E B R pure lower disjoint 50percent 16 1 3 -144 0 0
+E B R pure lower disjoint 50percent 256 0 3 768 1 1
+E B R pure lower disjoint 50percent 256 1 3 576 1 1
+E B R pure lower disjoint 50percent 1024 0 3 3072 1 1
+E B R pure lower disjoint 50percent 1024 1 3 2880 1 1
+R 6 screened lower / upper [-41.56921938165 +/- 3.06e-12] [20.78460969083 +/- 3.48e-12]
+E B R pure lower disjoint 50percent 1 0 6 6 0 0
+E B R pure lower disjoint 50percent 1 1 6 -186 0 0
+E B R pure lower disjoint 50percent 16 0 6 96 1 1
+E B R pure lower disjoint 50percent 16 1 6 -96 0 0
+E B R pure lower disjoint 50percent 256 0 6 1536 1 1
+E B R pure lower disjoint 50percent 256 1 6 1344 1 1
+E B R pure lower disjoint 50percent 1024 0 6 6144 1 1
+E B R pure lower disjoint 50percent 1024 1 6 5952 1 1
+E 1024 eps amp err weight [0.04226928765768 +/- 4.95e-15] [0.02507203310201 +/- 2.69e-15] [1.016216628157 +/- 2.32e-13] [-1.032067628498 +/- 4.44e-13]
+E 262144 eps amp err weight [0.0001651144049128 +/- 3.19e-17] [0.2228331156608 +/- 2.13e-14] [0.06351353925980 +/- 1.99e-15] [0.04562062776578 +/- 4.10e-15]
+lower scaled response difference [0.0003899198954341 +/- 4.80e-17]
+ad dimension digits 3016
+n 1000 k W visible weight [0.0009227218972332 +/- 1.20e-18] [4.257079404304e-7 +/- 4.23e-20] [0.9999987228759 +/- 6.87e-15]
+mixed weight lower = 10^(-exponent), j, exponent prefix and digits 61 234330995964461 3019
+n 10000 k W visible weight [9.230414201549e-5 +/- 4.28e-18] [4.260027325681e-9 +/- 3.96e-22] [0.9999999872199 +/- 1.80e-14]
+mixed weight lower = 10^(-exponent), j, exponent prefix and digits 73 280428896809929 3019
+n 100000 k W visible weight [9.230733727814e-6 +/- 2.94e-19] [4.260322257781e-11 +/- 1.70e-24] [0.9999999998722 +/- 9.67e-15]
+mixed weight lower = 10^(-exponent), j, exponent prefix and digits 85 326526797655397 3019

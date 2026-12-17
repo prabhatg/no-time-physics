@@ -1,0 +1,23 @@
+from heat import C,A,lo,hi
+from flint import ctx
+ctx.prec=100
+def f(v,sigma,an):
+ x=v*v
+ if an and not x.real>0 and abs(v)>2:return C('nan')
+ a,b,c,d=[x.bessel_i(i,scaled=True) for i in [0,1,2,3]]
+ h=(a+c)/2;j=(3*b+d)/4
+ return 2*(x*x)*((j*a-h*b)*a if sigma else 2*(h*a-b*b)*b)
+p=A.pi()
+prefactor=(A(2)**(-A(5)/2))/A(5/2).gamma()
+tail=prefactor*15*p**(A(3)/2)/(16*(2*p)**3)*(p*p/2)**(A(7)/2)
+s=[A(0),A(0)]
+def bound(a):return [lo(a),hi(a)]
+for i in range(14):
+ r=2**i;l=r//2
+ for j in (0,1):
+  z=C.integral(lambda x,an:f(x,j,an),l,r,abs_tol=1e-16,rel_tol=1e-16)
+  assert z.imag.contains(0) and z.real.rad()<A('1e-9')
+  s[j]+=prefactor*z.real
+ pad=A(0,(tail/(r*r)).upper())
+ a,b=[v+pad for v in s]
+ if i>=6:print(i,*bound(a),*bound(b),*bound(-b/a),flush=True)

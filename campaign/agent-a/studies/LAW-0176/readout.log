@@ -1,0 +1,17 @@
+rep, entropy, derivative 1 0.5004024235 1.38629436
+rep, entropy, derivative 2 0.7776612958 2.77258872
+rep, entropy, derivative 3 0.9398473390 3.58351894
+T detector n prep blind q=0, q=1, q=2 visibilities per available pair (all paths), normalized large Wilson, planted normalized loop, area proxy
+20 0 1464 32 1 0.60000 0.02230 0 0.0123862 0.1333333 0.0050373 mean P+ selected 0.6200000
+20 1 1309 32 0 0.60000 0.02475 0 0.0137510 0.1333333 0.0050373 mean P+ selected 0.5753960
+W +/- SEM 1.942836563 0.003624119
+30 0 1621 32 0 0.60000 0.02236 0 0.0124203 0.1333333 0.0022388 mean P+ selected 0.6200000
+30 1 1503 32 0 0.60000 0.02347 0 0.0130406 0.1333333 0.0022388 mean P+ selected 0.4966032
+W +/- SEM 1.972062806 0.001520633
+40 0 1363 32 0 0.60000 0.02448 0 0.0135975 0.1333333 0.0012593 mean P+ selected 0.6200000
+40 1 1341 32 0 0.60000 0.02488 0 0.0138205 0.1333333 0.0012593 mean P+ selected 0.5031954
+W +/- SEM 1.985340004 0.000559046
+cell 2 Poisson prob of hit 0.1118923
+cell 4 Poisson prob of hit 0.2074479
+2 Counter({'pass': 12, 'fail': 1})
+4 Counter({'fail': 30, 'pass': 13})

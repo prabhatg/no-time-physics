@@ -1,0 +1,69 @@
+symbol matches, errors below 1e-10 True
+pair (0, 0, 0) energy 0.000000000
+pair (1, 0, 0) energy 0.518139351
+pair (1, 1, 0) energy 0.536351544
+pair (1, 2, 2) energy 0.591019246
+side 8 dressing coefficient -33/2752
+path x work 3/2 rival 3/2 gap 0.000000000
+N 1 charge 1 work 3/2 minimum mean occupation 0
+N 1 charge 2 work 6 minimum mean occupation -1/4
+N 2 charge 1 work 3/4 minimum mean occupation 1/8
+N 2 charge 2 work 3 minimum mean occupation 0
+N 4 charge 1 work 3/8 minimum mean occupation 3/16
+N 4 charge 2 work 3/2 minimum mean occupation 1/8
+N 16 charge 1 work 3/32 minimum mean occupation 15/64
+N 16 charge 2 work 3/8 minimum mean occupation 7/32
+N 64 charge 1 work 3/128 minimum mean occupation 63/256
+N 64 charge 2 work 3/32 minimum mean occupation 31/128
+path xx work 3 rival 5080221/1893376 gap -0.316845149
+path xy work 5/2 rival 37941209/15147008 gap 0.004864921
+path xxx work 9/2 rival 1977621/473344 gap -0.322021616
+path xyXY work 9/2 rival 9/2 gap 0.000000000
+path xX work 0 rival 0 gap 0.000000000
+side 12 dressing coefficient -33/2752
+path x work 3/2 rival 3/2 gap 0.000000000
+N 1 charge 1 work 3/2 minimum mean occupation 0
+N 1 charge 2 work 6 minimum mean occupation -1/4
+N 2 charge 1 work 3/4 minimum mean occupation 1/8
+N 2 charge 2 work 3 minimum mean occupation 0
+N 4 charge 1 work 3/8 minimum mean occupation 3/16
+N 4 charge 2 work 3/2 minimum mean occupation 1/8
+N 16 charge 1 work 3/32 minimum mean occupation 15/64
+N 16 charge 2 work 3/8 minimum mean occupation 7/32
+N 64 charge 1 work 3/128 minimum mean occupation 63/256
+N 64 charge 2 work 3/32 minimum mean occupation 31/128
+path xx work 3 rival 5080221/1893376 gap -0.316845149
+path xy work 5/2 rival 37941209/15147008 gap 0.004864921
+path xxx work 9/2 rival 1977621/473344 gap -0.322021616
+path xyXY work 9/2 rival 9/2 gap 0.000000000
+path xX work 0 rival 0 gap 0.000000000
+L 16 mu2 0 xy 4 0 difference 0.0138692388 ratio 0.69714398
+L 16 mu2 0 xy 5 0 difference 0.0040518456 ratio 0.25458497
+L 16 mu2 0 xy 3 4 difference 0.0107553815 ratio 0.67578055
+L 16 mu2 0.25 xy 4 0 difference 0.0045220187 ratio 0.22730145
+L 16 mu2 0.25 xy 5 0 difference 0.0012025587 ratio 0.07555899
+L 16 mu2 0.25 xy 3 4 difference 0.0023669171 ratio 0.14871779
+L 32 mu2 0 xy 4 0 difference 0.0192673117 ratio 0.96848072
+L 32 mu2 0 xy 5 0 difference 0.0149681726 ratio 0.94047802
+L 32 mu2 0 xy 3 4 difference 0.0151926138 ratio 0.95458008
+L 32 mu2 0.25 xy 4 0 difference 0.0048473452 ratio 0.24365415
+L 32 mu2 0.25 xy 5 0 difference 0.0024365240 ratio 0.15309132
+L 32 mu2 0.25 xy 3 4 difference 0.0024735384 ratio 0.15541700
+L 64 mu2 0 xy 4 0 difference 0.0197503544 ratio 0.99276109
+L 64 mu2 0 xy 5 0 difference 0.0157737370 ratio 0.99109312
+L 64 mu2 0 xy 3 4 difference 0.0158367465 ratio 0.99505213
+L 64 mu2 0.25 xy 4 0 difference 0.0048473832 ratio 0.24365606
+L 64 mu2 0.25 xy 5 0 difference 0.0024366431 ratio 0.15309880
+L 64 mu2 0.25 xy 3 4 difference 0.0024735681 ratio 0.15541887
+L 128 mu2 0 xy 4 0 difference 0.0198054820 ratio 0.99553211
+L 128 mu2 0 xy 5 0 difference 0.0158613938 ratio 0.99660076
+L 128 mu2 0 xy 3 4 difference 0.0159195335 ratio 1.00025379
+L 128 mu2 0.25 xy 4 0 difference 0.0048473832 ratio 0.24365606
+L 128 mu2 0.25 xy 5 0 difference 0.0024366431 ratio 0.15309880
+L 128 mu2 0.25 xy 3 4 difference 0.0024735681 ratio 0.15541887
+L 256 mu2 0 xy 4 0 difference 0.0198122114 ratio 0.99587036
+L 256 mu2 0 xy 5 0 difference 0.0158719557 ratio 0.99726439
+L 256 mu2 0 xy 3 4 difference 0.0159299444 ratio 1.00090793
+L 256 mu2 0.25 xy 4 0 difference 0.0048473832 ratio 0.24365606
+L 256 mu2 0.25 xy 5 0 difference 0.0024366431 ratio 0.15309880
+L 256 mu2 0.25 xy 3 4 difference 0.0024735681 ratio 0.15541887

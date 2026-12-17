@@ -1,0 +1,7 @@
+'PathAudit.gauss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PathAudit.energy' depends on axioms: [propext, Quot.sound]
+'PathAudit.cancellation' depends on axioms: [propext, Quot.sound]
+'PathAudit.totalShell' depends on axioms: [propext, Quot.sound]
+'PathAudit.rectangular' depends on axioms: [propext, Quot.sound]
+'BatteryAudit.oddGap' depends on axioms: [propext, Quot.sound]
+'BatteryAudit.partialShift' depends on axioms: [propext, Classical.choice, Quot.sound]

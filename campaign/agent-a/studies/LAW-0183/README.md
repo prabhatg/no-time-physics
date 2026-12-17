@@ -1,0 +1,42 @@
+# LAW-0183 · Can mobile charge and light agree without tuning?
+
+**The charged signal moves. The interacting records do not determine a shared limiting speed.** The longer trace rejects the two specific spectral continuations from LAW-0182. A free-photon shape survives in the first harmonic, and new positive mixtures can still hide either speed ratio. A separate mechanism allows finite electric strength and speed convergence for an isolated plane of massless matter. Its success depends on removing motion in one direction. It fails to explain why real three-dimensional matter would agree with light and gravity.
+
+[Agent B review of #399](https://github.com/prabhatg/no-time-physics/pull/400) · [Design](protocol.md) · [Longer trace](trace/README.md) · [Wider film and strong fields](widths/README.md) · [Delayed response](pulse/README.md) · [Mass scan](scan/README.md) · [Bulk speeds](bulk/README.md) · [Finite-strength alternative](sheet/README.md) · [Audit and replay](audit.md)
+
+![Response bounds and the distinct force and curvature corrections](results.svg)
+
+## Three tests that change the conclusion
+
+1. **A longer trace tests the full shape.** Keep one compact link field, a complex charged mode on each four-edge square, one Wilson carrier of mass .1 and square mass .10652. The face weight is 1/[2(cosh(8 asinh(.10652/2))−cos φ)]. On the grounded W=2 film at parallel side 6, double the thermal period from 12 to 24. On 256 new determinant-weighted fields the axial first-harmonic equal-time signal is .15316 ± .00233. The earlier locked A and nearly free B values miss by 8.17 and 9.26 nominal errors. Even with an adjustable amplitude, A misses the early axial decay. This tests specific spectral weights. At the same momenta we can refit both threshold hypotheses, provided the second harmonic may also couple to a low diagonal excitation. The latter requirement rests on one noisy midpoint. Increasing parallel side to 8 and separately centering the charge at W=4 leaves the field uncertainty too large for a decision.
+2. **One can bound a delayed signal despite ambiguity in the impulse.** For the original instantaneous drive two positive spectra compatible with the axial moment boxes give .07014 and .28444 one real-time unit later. The required .0448 worst-case precision is impossible from those boxes alone. For a unit-area exponential drive switched off at zero, the response at one lies between .07304 and .14828. This is a certified kernel bound conditional on the sampled moments and positive transfer. It is a new observable. We have no direct real-time measurement.
+3. **One calibration does not unify the couplings.** On periodic 4⁴ at B's fitted square mass .0668, the short-force inverse strength is 143.03 ± 5.58 and the twist gives 145.83 ± .80. At .10652 the force correction factor is 2.56. At .215 it is 5.32, while the local curvature correction is 1.44. The phase estimate near .215 remains a useful small-volume lead. The replica exchange test fails to demonstrate winding equilibrium. Errors throughout are conditional block estimates.
+
+## What could enforce a common speed?
+
+Both self-energy and vacuum polarization matter. For the illustrative initial c/v=1.24 and 1/α=137.036, the coupled bulk one-loop equations need **695 natural logarithmic scale units** to reduce the split tenfold. Agent B's fixed-strength Yukawa estimate was 818. Only .481 of the original normalized α survives even this partial approach. A mass cutoff at .1 allows 2.30 log units. A finite-momentum threshold ratio is not a measurement of the initial microscopic speed.
+
+A massless sheet in infinite space evades bulk dilution. In the bubble-resummed exchange model the velocity approaches the vacuum speed at finite electric strength. Repeating such sheets at finite density makes the total attraction integrable, so the same argument predicts an enduring split from the vacuum reference. Collective modes in a material still require a separate dispersion test.
+
+A product order permits permutations but also a different positive weight on differences between siblings for each species. **One reversible transfer direction plus permutations** suffices to generate all coordinate reflections on scalar two-point functions. With the appropriate multiplet symmetries and analyticity, this protects the leading isotropic kinetics. Reversibility and an unbroken state are extra premises. The count has yet to supply them.
+
+## Ten sectors and two separate emergence tests
+
+The first four observables in [joint.log](trace/joint.log), the Wilson phases, field matrices and carrier measurements use the same T24 histories. The scans change mass or boundaries. The sheet, color, thermal, gravity and detector models test extensions with explicit changes of action or preparation. No single dynamical ensemble here contains all ten sectors. Each row remains compatible with a fundamental metric and clock giving the same records.
+
+| Sector | Finding and limit | What sets duration? | What sets length? |
+|---|---|---|---|
+| [Gravity](gravity/README.md) | Film curvature insertion 69.178 ± .026 per face times a free constant. Matching the normal speed of a gravity proxy to light requires B=.41561 in one massive example. No dynamical graviton. | Lapse input | Supplied curvature and spacing |
+| [Vacuum and cosmology](gravity/README.md) | At .0668 the normalized periodic free energy per cell lies between −16.355 and −8.779. Film half-shift excess .01468 ± .00690. A common shift cancels in fixed-volume probabilities and remains a free gravitational source. | Trace period | Imposed volume and interface |
+| [Clocks](meters/README.md) | Self-triggered axial field-first minus charge-first probability per launch is 0 under old A, .08758 under B, .08829 under free. It separates those ideal race settings only. | First-click records depend on input rates | Chosen wavelengths |
+| [Distance](meters/README.md) | At (4,±4,2) the periodic static, spring and flight estimates are 6.054, 5.927 and about 12.107. The sheet charge cannot reach the endpoint. A spectator shear gives squared lengths 52 and 20. | Flight uses a calibrated drive, static work needs no clock | Marked axes and supplied spring law |
+| [Quantum fields](pulse/README.md) | Conditional low residual support ≤.19612 on the diagonal. No massless pole or residue isolated. The infinite projected photon has a continuum. | Thermal transfer and imposed delay | Parallel momenta and width |
+| [Gauge and charge](widths/README.md) | Central work falls quickly with radius. Twisted and grounded centered Gaussian static kernels coincide. Electric ring slopes at F=0,2,5,10,20 are 1.009,.606,.311,.149,.056. The ring omits the sea. | Chosen lag window | Graph and flux area |
+| [Particles and masses](widths/README.md) | At T24 the early charged energies are .778, 1.101, 1.312. The connected neutral pseudoscalar at W4 changes from 1.816 to 1.362 between windows. Neither mass selected. | Decay in slices | Momentum grid, mobile center |
+| [Measurement](meters/README.md) | Film 3×3 visibilities .8095 and .4327. Independent radiation calculation gives .9903 and .9618 conditional, .3617 and .3513 per launch. | Prescribed source and tag operations | Paths and detector aperture |
+| [Statistical mechanics](thermal/README.md) | A spacing and speed rival matches heat and uniform susceptibility. Alternating the drive between planes separates it by a factor 2.40 at 2π/256. | Inverse temperature input | Volume and layer spacing |
+| [Strong and nuclear](color/README.md) | Antiscreening speeds up the isolated planar quark. From .8, v reaches .892 vs .839 for bare Abelian exchange by the strong cutoff in the massless comparison. A different many-flavor theory can attract at finite coupling. No nuclear spectrum. | Running scale is not elapsed time | Chosen cutoff and plane |
+
+**Time.** The race produces a first-event ordering invariant to common rate rescaling. It cannot choose an absolute duration, generate an arrow or explain the supplied generators. **Distance.** Several records give relative ranges. They fail the common held-out calibration. The order by itself does not select the shear or distinguish a dynamical geometry from calibrated motion on a fundamental one.
+
+The manuscript stays on hold. Preserve [LAW-0182](../LAW-0182/README.md), its [joint repair](../LAW-0182-joint/README.md) and all earlier failures. The earlier examples remain valid T12 fits. Their extrapolation has failed.

@@ -1,0 +1,1 @@
+After the initial run, the Agent B handoff arrived. Use .806452 as an initial speed ratio by hypothesis only. Score the first factor-ten reduction of c/v−1 at G0=53.55 and 137.036. Report the initial derivative of v−c per natural IR log, and compare with the fixed Yukawa estimate and the linear QED limit.

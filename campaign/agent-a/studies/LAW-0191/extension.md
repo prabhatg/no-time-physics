@@ -1,0 +1,5 @@
+# After the first weight table
+
+Agent B #416 arrived during work. Preserve the original freeze. Add a longer independent integer enclosure, Lean finite positive-operator and spectral lemmas, an order challenge, and tests of the two zero kinetic conditions. Test the color-singlet extension by allowing arbitrary unitary color links. Forecast the same exclusion for effective count n=N times fundamental dimension 3 up to n=12 on all four masses. Include n=24 as stress. Same 1.9 E0 shell and reference with 1/g≥B0, contact prior scaled by n. Adapt the chiral target anomaly check with one right-handed neutrino. No confinement or spectrum claim. The stronger asymptotic result below 2 E0 was derived after the protocol.
+
+Second exploratory extension after color scores. Find the largest N with an exclusion for the same moving shell by monotonicity, and compare with necessary upper counts for the leading charge match. Check count 128 at the smallest mass. Do not infer the actual Coulomb coefficient.

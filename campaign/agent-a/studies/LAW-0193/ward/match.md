@@ -1,0 +1,3 @@
+# Stronger challenge after the first match
+
+Replace the one-corner contact by two homogeneous positive local polynomials plus 1 at that corner. For each even degree j in the dimensionless intensities, use either the balanced monomial or the equally weighted two extremes. Hold the full compact prior fixed, r=1/2 and s=1/4. Hold both the matter weight and charged two-point function at every field, then also match the normalized neutral transmission at no twist. Seek a different fractional curvature when only the matter feels the twist. Test lower degree 2 with coefficient one and higher degrees 4, 8, 16, 24 and 32. Report all, even below 1% contrast. Use no variation of source normalization.

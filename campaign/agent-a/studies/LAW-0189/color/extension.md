@@ -1,0 +1,2 @@
+# Fieldwise bound after the dispersion calculations
+The large background gaps suggest testing exact domination by the trivial-connection propagator. Use the triangle inequality on the matrix-valued positive path expansion for every field, then positive determinant averaging and a separate positive spectral hypothesis. Verify on the prescribed fixed examples plus Haar U(1), SU(2) and SU(3) links with independent random local frames. Test if this excludes genuine interaction-driven binding or only levels below a bare rest threshold.

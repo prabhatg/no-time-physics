@@ -1,0 +1,3 @@
+# Endpoint challenge
+
+Check both possible rooted two-null-path counts before weighting in the thinned scale mixture from the parent plan. A compact depth constraint on each hop admits arbitrarily small depth, which may make shared-neighbor and raw pair counts large on extreme boosts. Expect at most logarithmic losses after integrating the root, allowing finite second moments for Palm powers 2<α<3 under h=r. Compare the hard chart to the earlier spacing lattice, and test whether the three-step orbit covers the target. Keep finite arithmetic or exact interval controls and distinguish analytical limits.

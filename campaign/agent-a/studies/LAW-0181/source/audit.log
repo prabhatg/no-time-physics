@@ -1,0 +1,33 @@
+unit coefficient 0.399833520555
+paired 0 upper 0.0000000000
+paired 1 upper 0.7996670411
+paired 2 upper 1.5993340822
+spatial 0 K 3 d 0 static 0.0000000000 work 0.0000000000 var 0.0000000000
+spatial 0 K 3 d 1 static 0.7996670411 work 0.7996670411 var 0.0000000000
+spatial 0 K 3 d 2 static 1.5993340822 work 1.5993340822 var 0.0000000000
+spatial 1 K 3 d 0 static 0.0000000000 work 0.0000000000 var 0.0000000000
+spatial 1 K 3 d 1 static 0.5194988877 work 0.5792318088 var 0.1020811985
+spatial 1 K 3 d 2 static 0.9878184808 work 1.1505053204 var 0.2405535407
+spatial 1 K 5 d 0 static 0.0000000000 work 0.0000000000 var 0.0000000000
+spatial 1 K 5 d 1 static 0.5158443924 work 0.5763213305 var 0.1032938756
+spatial 1 K 5 d 2 static 0.9794232257 work 1.1445283648 var 0.2437908774
+spatial 1 K 7 d 0 static 0.0000000000 work 0.0000000000 var 0.0000000000
+spatial 1 K 7 d 1 static 0.5154038753 work 0.5759577464 var 0.1034358082
+spatial 1 K 7 d 2 static 0.9784227062 work 1.1437803749 var 0.2441735926
+spatial 1 K 9 d 0 static 0.0000000000 work 0.0000000000 var 0.0000000000
+spatial 1 K 9 d 1 static 0.5153393247 work 0.5759035799 var 0.1034563319
+spatial 1 K 9 d 2 static 0.9782769041 work 1.1436688468 var 0.2442291891
+paired mean last change below .01 True
+K 1 max H 12.0746 matrix 4.580481718e-05 -0.001556233892 1.594427831e-05
+K 2 max H 16.8521 matrix 6.88338046e-05 -0.001100682322 -3.601637409e-05
+K 3 max H 21.6501 matrix 6.961685847e-05 -0.001019240676 -5.000471166e-05
+K 4 max H 26.4481 matrix 6.9325587e-05 -0.0009959332419 -5.442051242e-05
+above threshold True True True
+relative change below 1% True False False
+Z3 4.15.4
+translation absolute bound unsat
+two-step old work excluded unsat
+battery ledger unsat
+recoil equal flat unsat
+alternating lapse mismatch unsat
+density ambiguity sat

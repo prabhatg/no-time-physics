@@ -1,0 +1,23 @@
+import z3 as z
+def check(name,*p,expect=z.unsat):
+    s=z.SolverFor('QF_NRA')
+    s.set(timeout=5000)
+    s.add(*p)
+    t=s.check()
+    assert t==expect
+    print(name,t)
+x,y,q,r,p,m,t,a,b=z.Reals('x y q r p m t a b')
+check('contrast',x>0,x<1,y>0,y<1,x*(1-x)*(1-y)<=0)
+check('weight',r>0,p>0,2*r*p>r*r+p*p)
+check('slow',r>0,r<=1,p>0,r*(1+p*p)<r*(r*r+p*p))
+check('fast',r>=1,p>0,r*r*(1+p*p)<r*r+p*p)
+check('exp_minor',x>=0,1+x+x*x/2+x*x*x/6 < 1+x*x)
+check('tail',x>=0,x<1,y>0,y<1,x*(1-x)*(1-y)>x*(1-x)*(1-y*x*x*x))
+check('incompatible',x>=.035,y==0,x==y)
+check('two_axes',x>=.035,y==0,expect=z.sat)
+check('shear',r*r<1,x*x+y*y>0,x*x+y*y+2*r*x*y<=0)
+check('unused_shear',r==.5,x==1,y==1,x*x+y*y+2*r*x*y!=x*x+y*y-2*r*x*y,expect=z.sat)
+check('null_shell',x>=0,y>=0,y*y==x*x+q,q>0,(y-x)*(y-x)>q)
+check('loss_lower',x>0,p>=2*x,(p-x)*(p-x)<p*p/4)
+check('projection',a>0,b>0,p>0,q>0,a*b*p*a*b*p*q*q!=p*p*a*a*q*b*b*q)
+check('axis_signs',r>0,p>0,a==r*p,b==-r*p,a==b)

@@ -1,0 +1,3 @@
+# Extension before scores
+
+Test all separations on the three cubic tori. Replace the finite Coulomb matrix for the relative coordinate by the infinite-space Coulomb Green sampled at minimal circular distance. Keep the isolated charge calibration by removing the corresponding isolated self-energy change. If the pointwise change has one sign, test whether its range can certify a conclusion about a gap score independently of the wavefunction. This is a static-only subtraction. It retains the winding kinetic term and the finite transverse oscillators. Also separate the pure shape prescription that changes only the work curve. The isolated reference changes in the latter prescription unless specified separately.

@@ -1,0 +1,17 @@
+intensity, saturated, all-null, overprediction [1.637660265 +/- 2.58e-10] [0.7568059335 +/- 2.51e-11] [1.035638046 +/- 2.68e-10] [0.3684327776 +/- 2.13e-11]
+c/sqrt(intensity), count ratio, M2 reconstructed, wrong pairs [0.5913881560 +/- 7.73e-13] [0.4279292116 +/- 1.23e-11] [0.06504655897 +/- 5.70e-12] [0.08901184337 +/- 6.73e-12]
+label C mean A,B,O,D, inferred/true bound [0.001842235548 +/- 2.59e-13] [0.002344663425 +/- 5.65e-14] [0.001289564884 +/- 2.19e-13] [2.509406484e-5 +/- 3.81e-16] [1.0 +/- 0.0179]
+label A mean A,B,O,D, inferred/true bound [0.01205826904 +/- 3.15e-12] [0.009378653700 +/- 2.26e-13] [0.008440788330 +/- 2.04e-13] [0.0005375521989 +/- 5.65e-15] [1.0 +/- 0.0179]
+label A mean A,B,O,D, inferred/true bound [0.01205826904 +/- 3.15e-12] [0.009378653700 +/- 2.26e-13] [0.008440788330 +/- 2.04e-13] [0.0005375521989 +/- 5.65e-15] [1.0 +/- 0.0179]
+label B mean A,B,O,D, inferred/true bound [0.02083668891 +/- 3.45e-12] [0.01944757631 +/- 2.79e-12] [0.01458568223 +/- 4.60e-12] [0.001114668240 +/- 3.73e-13] [1.0 +/- 0.0179]
+label U mean A,B,O,D, inferred/true bound [0.007255058541 +/- 3.98e-14] [0.008464234964 +/- 4.54e-13] [0.005078540979 +/- 3.28e-13] [0.0002048372518 +/- 1.03e-14] [1.0 +/- 0.0179]
+label V mean A,B,O,D, inferred/true bound [0.001742419877 +/- 2.66e-13] [0.002439387827 +/- 4.29e-13] [0.001219693914 +/- 2.86e-13] [2.200828294e-5 +/- 3.09e-15] [1.0 +/- 0.0179]
+clock and arm absolute boxes [0.7 +/- 0.0179] [0.6 +/- 0.0609]
+max relative errors [0.01513884251 +/- 3.43e-12] [0.03877453056 +/- 1.31e-12]
+ignored loss, volume fourth roots [0.6251943538 +/- 3.05e-11] [0.7111081265 +/- 3.23e-11]
+worst second moment ratio, total tail bound [248712.3200 +/- 2.27e-5] [0.001097687846 +/- 4.58e-13]
+block size, max offers total 100000000000 12600000000000
+RAW hard M2/selected M2 exceeds 1.30 confirmed
+both conditional detections independent, different thinning but same output unsat
+correlated output matches thinner independent rival sat
+line incidence exception unsat

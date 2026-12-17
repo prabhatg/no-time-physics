@@ -1,0 +1,5 @@
+# Witness choices before scoring
+
+Use u=16t, a=12/[(u+1)(u+4)], b=192/[(u+4)(u+16)] for the two paired differences. For a pure atom solve a+b=p₁+p₂ by bisection against the tower and set the tower slope for alternating errors on the three waves. Use a tangent line in the a,b plane as a lower bound. Then repeat construction with 1/20 weight on the constant term, requiring the resulting nonzero physical pole to have squared mass ≥2. Check the smaller k=1/8 wave and both absolute and relative errors. Only errors divided by soft X, i.e., absolute in normalized units, are primary.
+
+For the fixed zero-slope tower allow an external local readout W(Q) on a free massless TT channel plus independent white contact 1/4. Require W(0)=1, W′(0)=−1/8 to match normalization and the inverse slope. Interpolate W at all four old Q by the polynomial of degree ≤5 with positive sign at these nodes. Test k=3/4, not a calibration point. Expect over 1% difference at this extra reading. A changed readout is an extra assumption.

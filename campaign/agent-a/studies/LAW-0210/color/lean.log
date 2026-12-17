@@ -1,0 +1,8 @@
+'Color.screening' depends on axioms: [propext, Quot.sound]
+'Color.crossing' depends on axioms: [propext, Quot.sound]
+'Color.obstruction' depends on axioms: [propext, Quot.sound]
+'Color.cut' depends on axioms: [propext, Quot.sound]
+'Color.mirrorMod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Color.interaction' depends on axioms: [propext, Quot.sound]
+'Color.lowerMass' depends on axioms: [propext, Quot.sound]
+'Color.nilEigen' depends on axioms: [propext]

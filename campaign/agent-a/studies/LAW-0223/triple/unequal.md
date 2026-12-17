@@ -1,0 +1,3 @@
+# Extension after the equal-bin design
+
+Require C≤10Ks and A in (s/2,s], B in (Ks/2,Ks], K a dyadic integer from 1 through H^(1/2). Cover the reversed bins too. Use distinct independent copies at each s,K, products 02,13,03 equal to −1,−K,−3K and orthogonal unit pairs modulo p. Forecast coverage on all such shapes with finite absolute power at every rooting, including depths arbitrarily near zero. Test against saturation failure on the final edge, conditional acceptance ρ(K), and small middle-depth inflation. At K=1 no reversal. Retain the remaining gap to fixed B and vanishing A for the mixing case.
