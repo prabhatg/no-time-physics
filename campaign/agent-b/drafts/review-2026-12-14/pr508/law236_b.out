@@ -1,0 +1,14 @@
+U2-2e2,U3-6e3,U4-24e4: [0, 0, 0]
+so a3=3 alpha3, a4=12 alpha4; 1+3alpha3=1+a3, alpha3+4alpha4=(a3+a4)/3
+  (a3,a4)=(-1,1): 1+3al3=0, al3+4al4=0, A=-1-a3=0, B=a3+a4=0
+  (a3,a4)=(-1,5): 1+3al3=0, al3+4al4=4/3, A=-1-a3=0, B=a3+a4=4
+leaf stress = -(e1+A e2+B e3) of other three: True
+hub dual coefficients 1-A, 1-2A+B: True
+C_RR == -2p(1-p)/(3r): True  C_LL= 1.000050811
+leading angular coefficient 2(1-p)/3 = 0.6608971251
+eig K^-1 C: [-0.00577803450781324, 0.991354180508980]
+1-A in [-0.00872978858, 0.99999143302]  (A: -.00872978858, .99999143302)
+minimax: 0.00290165818610 0.00290165818610 0.00290165818610
+2W-J = -a3*delta**2 - a4*delta**2 + 1
+delta(A+B delta) - J/2 at B delta^2=1: 0
+  k=4: delta=-1/2, K_LL/T=-96, G_LL/T=8
