@@ -1,0 +1,6 @@
+'Current.act' depends on axioms: [propext]
+'Current.iterate' depends on axioms: [propext]
+'Current.moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Current.forwardCharge' depends on axioms: [Quot.sound]
+'Current.divergence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Current.traceShift' depends on axioms: [propext, Classical.choice, Quot.sound]

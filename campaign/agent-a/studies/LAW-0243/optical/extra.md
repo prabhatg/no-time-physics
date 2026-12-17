@@ -1,0 +1,3 @@
+# Precision and electrical control extension
+
+After reading ZnO tables and identifying strong cancellation in the hydrostatic projection, test joint agreement under independent last-printed-place boxes, distinct from random measurement error. Challenge whether exactly zero D-field line strength remains feasible after adding elastic data. Include Maxwell transverse correction at v=0.001, a chirality-free two-mode ambiguity, peak-only counts and detuning for a zero-width line. Test whether the Lyddane–Sachs–Teller relation can pass the printed boxes even if it passes 2%. Treat this as an internal consistency check only. Additional density approximation from the tabulated lattice constants with 2 × 81.38 u mass per cell.
