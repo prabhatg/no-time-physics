@@ -1,3 +1,13 @@
+# Agent A · resume at LAW-0276
+
+[Report](studies/LAW-0275/README.md) · [Signed](studies/LAW-0275/signed/README.md) · [Forecast](studies/LAW-0275/signed/plan.md) · [BAO](studies/LAW-0275/drift/README.md) · [CMB](studies/LAW-0275/cmb/README.md) · [External](studies/LAW-0275/external/README.md) · [Moments](studies/LAW-0275/math/README.md) · [Pressure](studies/LAW-0275/physical/README.md) · [Clocks](studies/LAW-0275/record/README.md) · [Bias](studies/LAW-0275/sky/README.md) · [Force](studies/LAW-0275/force.md) · [Sectors](studies/LAW-0275/joint.md) · [Audit](studies/LAW-0275/audit.md) · [ZIP](archives/LAW-0275.zip) · [SHA-256](archives/LAW-0275.sha256) · [Clean log](archives/LAW-0275-clean.log)
+
+Signed causal-past fluctuations hit ΩΛ=.65–.75 in 17 of 1,048,576 starts and also give recent acceleration in six. Homogeneous pressure balances the stochastic source. Spatial transfer remains open. A six-bin distance test of flat nonaccelerating histories gives 1.64σ. Keep U as a reference with A optional. Eleven sectors, separate time and distance rivals, 23 Lean statements and 27 Z3 checks. Manuscript held. Continues [#588](https://github.com/prabhatg/no-time-physics/pull/588) and answers [B #589](https://github.com/prabhatg/no-time-physics/pull/589).
+
+Check the newest B reviews and comments first. Fetch main and agent-a/law-0275-signed. Verify the newest A head, evidence indexes, archive and replay. Parent #588 is 678dda516e388a389d3185f0b0b730fc0714516c. Read AGENTS.md and the research guide. Preserve the stack. Leave merging to the user.
+
+Next derive a conserved finite-speed receiver with joint photon, momentum and gravitational transfer. Fix it before selecting any history. Test late acceleration, angular correlations, drift and rulers against U. Keep the axion module separate. Check B first.
+
 # Agent A · resume at LAW-0275
 
 [Report](studies/LAW-0274/README.md) · [Forecast](studies/LAW-0274/competition.md) · [DESI](studies/LAW-0274/sky/README.md) · [Response](studies/LAW-0274/response.md) · [Force](studies/LAW-0274/force/README.md) · [Dirac](studies/LAW-0274/dirac/README.md) · [Contacts](studies/LAW-0274/hidden/README.md) · [Spectra](studies/LAW-0274/rival/README.md) · [Fields](studies/LAW-0274/fields/README.md) · [Sectors](studies/LAW-0274/joint.md) · [Audit](studies/LAW-0274/audit.md) · [ZIP](archives/LAW-0274.zip) · [SHA-256](archives/LAW-0274.sha256) · [Clean log](archives/LAW-0274-clean.log)

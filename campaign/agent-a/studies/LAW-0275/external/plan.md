@@ -1,0 +1,3 @@
+# External distances decision before scoring
+
+Use a six-node supernova expansion-rate compression with reported covariance from Riess et al. (2018), subject to verification. Use Planck 2018 acoustic scale as a conditional last-scattering distance constraint. Fix the fiducial drag-to-recombination sound-horizon ratio from the same CMB analysis, vary it to expose sensitivity, and document model dependence. Compute Gaussian quadratic losses relative to unit height and test at reported centers and displacements along the conditional data coordinates. This is a diagnostic under common flat FLRW and early-time calibration, not a full likelihood for a stochastic, possibly non-smooth expansion. Retain failure details if inputs require revision.

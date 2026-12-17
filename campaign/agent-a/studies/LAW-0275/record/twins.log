@@ -1,0 +1,25 @@
+Extra moment enforced False
+T -35*s**3*(s - 1)**3*(11*s - 4)/22
+held delta / (pi/12) -194643/738197504
+relative to flat mean -0.00011245376848631963
+sufficient trials per unit density 10305786218
+L -s**3*(936*s**2 - 1785*s + 820)/280
+held delta / (pi/12) 736263/1027604480
+relative to flat mean 0.0003055728633211927
+sufficient trials per unit density 1395122378
+Lean-envelope lower 33511/9966528
+T relative change lower upper [0.0039778735 +/- 4.28e-11] [0.0042199088 +/- 4.65e-11]
+L relative change [0.024943940 +/- 2.09e-11]
+Extra moment enforced True
+T -140*s**3*(s - 1)**3*(5874*s**2 - 4543*s + 762)/26351
+held delta / (pi/12) 0
+L -s**3*(176703120*s**3 - 429596856*s**2 + 333329655*s - 81851020)/25549052
+held delta / (pi/12) 0
+Lean-envelope lower 127000560679/121537880181432
+T relative change lower upper [0.0011230570 +/- 3.55e-11] [0.0011537718 +/- 3.26e-11]
+L relative change [0.013568251 +/- 2.90e-10]
+nonempty domain sat
+inclusion exclusion unsat
+A unsat
+C unsat
+B unsat

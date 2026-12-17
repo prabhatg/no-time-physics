@@ -1,0 +1,21 @@
+reference chi_star/eta_star 49.566546351, adopted 50, support deg 2.29198400
+quadratic fraction, J3 [0.33974199807 +/- 3.90e-12] [0.0018994378906 +/- 3.15e-14]
+radiation rms F/beta C2 C30 [C normalized by F variance] [2.7252946038 +/- 2.21e-11] [0.00022336558968 +/- 3.28e-15] [0.00021781221080 +/- 2.29e-15]
+mixed rms F/beta C2 C30 [C normalized by F variance] [2.0819943588 +/- 4.30e-11] [0.00018902350840 +/- 2.12e-15] [0.00018485504331 +/- 4.73e-15]
+matter rms F/beta C2 C30 [C normalized by F variance] [1.8117866048 +/- 1.73e-11] [0.00011046364554 +/- 2.23e-15] [0.00010894487401 +/- 2.57e-15]
+theta, corr 0 1
+theta, corr 0.1 0.80835416946
+theta, corr 0.5 0.25233077858
+theta, corr 1 0.028841192756
+theta, corr 2 8.2598401519e-07
+theta, corr 3 0
+theta, corr 90 0
+ell normalized C, D microK² for gain*beta=0.1 and 0 2 [0.00018902350840 +/- 2.12e-15] [58121748.559 +/- 6.65e-5] 0
+ell normalized C, D microK² for gain*beta=0.1 and 0 10 [0.00018854917144 +/- 9.36e-16] [1062891452.8 +/- 0.0355] 0
+ell normalized C, D microK² for gain*beta=0.1 and 0 20 [0.00018714308227 +/- 2.60e-15] [4028048302.0 +/- 0.0415] 0
+ell normalized C, D microK² for gain*beta=0.1 and 0 30 [0.00018485504331 +/- 4.73e-15] [8810201746.2 +/- 0.0219] 0
+bin, exp(mu+3sigma), min, mean at 0.1, |beta*gain| caps at r=45,50,55 2 15 [1090.5200810 +/- 4.27e-8] [58121748.559 +/- 6.65e-5] [936295779.92 +/- 3.05e-3] [0.00038984986844 +/- 2.82e-15] [0.00043315915510 +/- 3.39e-15] [0.00047646907623 +/- 4.13e-15]
+bin, exp(mu+3sigma), min, mean at 0.1, |beta*gain| caps at r=45,50,55 16 29 [1007.4120553 +/- 1.41e-8] [2617977903.7 +/- 0.0129] [5203209746.7 +/- 2.1e-5] [5.5872435929e-5 +/- 4.69e-16] [6.2032685576e-5 +/- 2.62e-17] [6.8197072759e-5 +/- 3.45e-17]
+pre-ee |F| budget, RMS beta cap, unit-beta one-site probability [0.081395348837 +/- 2.10e-13] [0.029866623859 +/- 3.95e-14] [0.023826575730 +/- 3.15e-13]
+post-ee |F| budget, RMS beta cap, unit-beta one-site probability [0.067121259605 +/- 4.70e-14] [0.024628992224 +/- 2.19e-13] [0.019649106141 +/- 4.94e-13]
+recombination |F| budget, RMS beta cap, unit-beta one-site probability [0.016302158110 +/- 2.26e-13] [0.0078300683387 +/- 3.92e-14] [0.0062474267991 +/- 2.52e-14]
