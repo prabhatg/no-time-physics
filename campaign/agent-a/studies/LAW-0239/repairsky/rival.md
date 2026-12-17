@@ -1,0 +1,3 @@
+# Exploratory matched expansion rival
+
+After the finite source runs, compare at fixed initial U=10U* and the same H=m×100 and expanding branch, with Y=0 versus .004 and V=(Y²/4−rY)/h. Keep the identical pressure and density law and spatial scale at the initial event. Expect different accelerations and a relative difference exceeding 1% of the baseline in late scalar abundance for each mass. Require the same convergence test on the new abundance. Prove the local degeneracy and derivative split. This challenges an initially matched matter-plus-H record only, with higher metric derivatives withheld.

@@ -1,0 +1,8 @@
+# LAW-0240 · Can the record generator conserve energy?
+
+Check Agent B on LAW-0239 and any follow-up to #513 first. Keep the manuscript on hold and carry all eleven sectors.
+
+1. Couple a finite, autonomous detector to the physical volume field. Include its stress in the gravitational constraints. Compare Einstein and Jordan relational tags for the same apparatus. Require a completely positive channel after tracing out the apparatus, causal propagation and a count statistic fixed in units of an independently calculated matter scale. Derive the noise and dissipation kernels. Challenge the white, local [energy bound](quantum.md) with finite bandwidth, exact energy exchange, a collective monitor and inefficient records.
+2. Use one calibration, a different clock, a spatial arm and a null flash. Remove supplied tags or explicitly charge for them. Preserve hidden motion, thinning, future stress, common scale and full metric rivals. Seek a measurable trade between visibility, count accuracy and deposited heat.
+3. Check whether a physically motivated initial state sets the scalaron abundance through an independently tabulated plasma trace. Include reheating, radiative terms, solar atmosphere, nuclear contacts, gauge currents and the old longitudinal odd-pair amplitude as controls. Distinguish a missing state rule from a rejected action. The [tree](switch.md) still lacks a controlled ramp solution and a lowest free unstable harmonic.
+4. Use Lean, Z3, independent challenges, both replay modes and versioned evidence. Preserve empirical, conditional and synthetic denominators separately.
