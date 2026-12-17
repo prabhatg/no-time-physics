@@ -1,0 +1,29 @@
+f = 1.51152e+09 GeV
+Lambda for y=1: 2.0770e+15 GeV; Lambda/MX = 0.338; y needed at Lambda=MX: 2.960
+m_L for y=1, Lambda=MX: 371.6 GeV
+a = 7.2775e-07; S2 leading operator 3a Phi|Phi|^4/f^4 -> Lambda_8 = 3.932e+10 GeV
+L winding 0: E/N = 0.6667, g_agamma = 9.63 e-13 /GeV, helioscope rate ratio (g^4) = 1.0
+L winding 1: E/N = 2.6667, g_agamma = 5.74 e-13 /GeV, helioscope rate ratio (g^4) = 0.1
+L winding 2: E/N = 4.6667, g_agamma = 21.10 e-13 /GeV, helioscope rate ratio (g^4) = 23.1
+winding 1, m^2 ln m^2 : 2[F(m^2(X))-F(0)]/X^2 at X=1e-3,1e-5,1e-7: -2.76e+01, -4.61e+01, -6.45e+01
+winding 1, m^4 ln m^2 : 2[F(m^2(X))-F(0)]/X^2 at X=1e-3,1e-5,1e-7: -2.76e-05, -4.61e-09, -6.45e-13
+winding 1, m^2        : 2[F(m^2(X))-F(0)]/X^2 at X=1e-3,1e-5,1e-7: 2.00e+00, 2.00e+00, 2.00e+00
+winding 2, m^2 ln m^2 : 2[F(m^2(X))-F(0)]/X^2 at X=1e-3,1e-5,1e-7: -5.53e-05, -9.21e-09, -1.29e-12
+winding 2, m^4 ln m^2 : 2[F(m^2(X))-F(0)]/X^2 at X=1e-3,1e-5,1e-7: -5.53e-17, -9.21e-29, -1.29e-40
+winding 2, m^2        : 2[F(m^2(X))-F(0)]/X^2 at X=1e-3,1e-5,1e-7: 2.00e-06, 2.00e-10, 2.00e-14
+S2(1)=1 S2'(1)=0 ; S1(1)=1 S1'(1)=0
+radial exponent p_L at f: linear 1, S1 1, S2 1, winding-two 2
+radial 9059 GeV    t = 2.275e-13 ; S2 linear coefficient ~ 3*(2!)*t^2*... order t^2 = 5.17e-26
+D2 cutoff 10 PeV   t = 2.772e-07 ; S2 linear coefficient ~ 3*(2!)*t^2*... order t^2 = 7.68e-14
+cutoff f           t = 6.333e-03 ; S2 linear coefficient ~ 3*(2!)*t^2*... order t^2 = 4.01e-05
+tau at 6.148e15 (M_X^4 only) = 3.55 e34 yr; ratio to SK 2.4 = 1.48; to HK 7.8 = 0.45
+/home/claude/scratch/b565/law263_b.py:42: RuntimeWarning: overflow encountered in exp
+  I=quad(lambda p: p*p*m*m/np.sqrt(p*p+m*m)/(np.exp(np.sqrt(p*p+m*m)/T)+s),0,60*T+10*m,limit=200)[0]
+Q 45 TeV (24 dof)    peak c = 1.368 at T = 1.83e+04 GeV (T/m = 0.41)
+D1 45 TeV (12)       peak c = 0.684 at T = 1.83e+04 GeV (T/m = 0.41)
+L 1.1 TeV (8)        peak c = 0.456 at T = 447 GeV (T/m = 0.41)
+D2 10 PeV (12)       peak c = 0.684 at T = 4.06e+06 GeV (T/m = 0.41)
+Ti=15000 ci=0.30 c2500=0.05 -> F = 8.41e-05
+Ti=60000 ci=0.30 c2500=0.05 -> F = 2.10e-05
+Ti=2500 ci=1.00 c2500=1.00 -> F = 2.06e-04
+c ratio needed for F=1 at Ti=15 TeV: 8.48e+08
