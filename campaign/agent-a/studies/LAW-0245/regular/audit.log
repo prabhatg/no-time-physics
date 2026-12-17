@@ -1,0 +1,29 @@
+X, B/d, constant (formal), x^(.125) 2 0.5645476857 0.8845490485 0.7478556015
+initial, A/d, B/d, refined B/d 0 1.669268605 0.5645476857 0.5645476857
+initial, A/d, B/d, refined B/d -0.002 -0.4865319442 0.5645476857 0.5645476857
+initial, A/d, B/d, refined B/d 0.001 2.74716888 0.5645476857 0.5645476857
+X, B/d, constant (formal), x^(.125) 10 0.5381244209 0.8581257837 0.7168450407
+initial, A/d, B/d, refined B/d 0 1.558140357 0.5381244209 0.5381244209
+initial, A/d, B/d, refined B/d -0.002 -0.597660193 0.5381244209 0.5381244209
+initial, A/d, B/d, refined B/d 0.001 2.636040631 0.5381244209 0.5381244209
+X, B/d, constant (formal), x^(.125) 100 0.5256002925 0.8456016553 0.6998734351
+initial, A/d, B/d, refined B/d 0 1.570848097 0.5256002925 0.5256002925
+initial, A/d, B/d, refined B/d -0.002 -0.5849524522 0.5256002925 0.5256002925
+initial, A/d, B/d, refined B/d 0.001 2.648748372 0.5256002925 0.5256002925
+pulse peak multiplier above baseline, B/d 11.73497308 -1.176629551e-15
+m, X, B/d, B0/d, linear minimum, conservative minimum 5.43157422 67.47243419 0.5260993904 -0.008847819558 659.609143 26.08288569
+finite x, extra dY/dln x 0.01 -0.003670948724
+finite x, extra dY/dln x 0.1 -0.001163157721
+finite x, extra dY/dln x 1 -0.0004527303716
+m, X, B/d, B0/d, linear minimum, conservative minimum 20 248.4452259 0.5268330414 0.004290132827 896.8324446 74.11679193
+finite x, extra dY/dln x 0.01 -0.003585827139
+finite x, extra dY/dln x 0.1 -0.001136186538
+finite x, extra dY/dln x 1 -0.0004422325059
+first lobe and tail unsat
+velocity control sat
+constant source logarithm unsat
+regular homogeneous freedom unsat
+nonnegative pulse cancellation sat
+positive asymptotic power fails to cancel unsat
+matched m, p, B/d, linear minimum, pulse extra/d, projected residual 5.43157422 1.839609786 0.5181823799 649.8471843 11.76689833 -9.722244169e-18
+matched m, p, B/d, linear minimum, pulse extra/d, projected residual 20 1.839609786 0.5309102814 903.8301496 11.7577432 -3.918374414e-18

@@ -1,0 +1,37 @@
+PR Ps_bound sqrtPs transfer 2.098903167e-09 8.290885692e-11 9.105430079e-06 0.8600399873
+Bessel at x=200 residual normRatio 1.070382457e-10 1.00182633
+band n loop asymptotic 1000 27.63101912 27.63102112
+mass T_H=m_GeV q_star_GeV q_over_M 5.43157422 1966.102077 2.246058657e+12 9.224060194e-07
+cos2 fluctuationRMSperLog G_Hstar_GeV mean_noise 1 4.55271504e-06 64249748.27 2.863570471e-10
+cos2 fluctuationRMSperLog G_Hstar_GeV mean_noise 0.01 4.552711845e-05 642497031.9 2.863566452e-08
+cos2 fluctuationRMSperLog G_Hstar_GeV mean_noise 0 0.00131613672 1.857385147e+10 2.393144658e-05
+plateau 55 scalarPower powerRatio 6.354302671e-59 3.02743965e-50
+u H_E_over_m radiation_ratio_scalar_over_bath T_J_GeV 0.1 0.09805806757 0.04 621.7360676
+u H_E_over_m radiation_ratio_scalar_over_bath T_J_GeV 1 0.4472135955 4 1966.102077
+u H_E_over_m radiation_ratio_scalar_over_bath T_J_GeV 10 0.4993761694 400 6217.360676
+mass T_H=m_GeV q_star_GeV q_over_M 20 3772.751502 1.621418129e+12 6.658801353e-07
+cos2 fluctuationRMSperLog G_Hstar_GeV mean_noise 1 4.55271504e-06 46381561.01 2.863570471e-10
+cos2 fluctuationRMSperLog G_Hstar_GeV mean_noise 0.01 4.552711845e-05 463815284.7 2.863566452e-08
+cos2 fluctuationRMSperLog G_Hstar_GeV mean_noise 0 0.00131613672 1.340836733e+10 2.393144658e-05
+least sensitive 20 G_Hstar_GeV 46390626.79
+plateau 55 scalarPower powerRatio 8.615419961e-58 4.104724837e-49
+u H_E_over_m radiation_ratio_scalar_over_bath T_J_GeV 0.1 0.09805806757 0.04 1193.048779
+u H_E_over_m radiation_ratio_scalar_over_bath T_J_GeV 1 0.4472135955 4 3772.751502
+u H_E_over_m radiation_ratio_scalar_over_bath T_J_GeV 10 0.4993761694 400 11930.48779
+band n loop asymptotic 100 18.42048006 18.42068074
+mass T_H=m_GeV q_star_GeV q_over_M 5.43157422 1966.102077 2.246058657e+12 9.224060194e-07
+cos2 fluctuationRMSperLog G_Hstar_GeV mean_noise 1 4.55271504e-06 64249748.27 1.90904698e-10
+cos2 fluctuationRMSperLog G_Hstar_GeV mean_noise 0.01 4.55271291e-05 642497182.1 1.909045194e-08
+cos2 fluctuationRMSperLog G_Hstar_GeV mean_noise 0 0.001456548653 2.055540122e+10 1.954005004e-05
+mass T_H=m_GeV q_star_GeV q_over_M 20 3772.751502 1.621418129e+12 6.658801353e-07
+cos2 fluctuationRMSperLog G_Hstar_GeV mean_noise 1 4.55271504e-06 46381561.01 1.90904698e-10
+cos2 fluctuationRMSperLog G_Hstar_GeV mean_noise 0.01 4.55271291e-05 463815393.2 1.909045194e-08
+cos2 fluctuationRMSperLog G_Hstar_GeV mean_noise 0 0.001456548653 1.483883784e+10 1.954005004e-05
+least sensitive 20 G_Hstar_GeV 46390626.79
+20_meV_radial_floor unsat
+5_meV_perpendicular sat
+extra_drive_perpendicular sat
+unchanged_phase_energy unsat
+deSitter_limit unsat
+hot_radiation_dominance unsat
+quasi_deSitter_limit unsat
