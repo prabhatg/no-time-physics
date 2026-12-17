@@ -1,0 +1,37 @@
+exact IR coeffs radial angular [0.02569421463349 +/- 2.50e-15] [0.3038431571150 +/- 1.34e-14]
+tail error exponent [3.14453821e-6 +/- 2.28e-15]
+variation of delay proxy in inverse power regime
+deficitRatio period 0.5 1622.6646
+deficitRatio period 1 1364.0395
+deficitRatio period 2 1146.5625
+deficitRatio period 4 963.68692
+half x tail numerical roundtrip 4.4816709e-07 9.8758636e-09 4.4408921e-16
+center k scaled rad ang 0.05 0.025990538 0.29939253
+center k scaled rad ang 0.025 0.025769776 0.30270669
+center k scaled rad ang 0.0125 0.025713228 0.30355707
+center k scaled rad ang 0.00625 0.025698978 0.30377148
+center k scaled rad ang 0.003125 0.025695406 0.30382523
+center k scaled rad ang 0.0015625 0.025694511 0.30383867
+homogeneous tol, s, predicted s, N, work/drag, drift/drag 1e-11 774.81037 774.8758 4.9087928e-08 0.99998866 -0.00039437372
+homogeneous tol, s, predicted s, N, work/drag, drift/drag 1e-12 774.83723 774.8758 4.908963e-08 0.99998866 -0.0002370851
+homogeneous tol, s, predicted s, N, work/drag, drift/drag 1e-13 774.87749 774.8758 4.909218e-08 0.99998866 -1.4363596e-06
+L N modes first seed seedTail mean firstFrac instantMean delta turn time wronsk 40 24 375 2.9137923e-11 5.7091876e-11 5.7024214e-11 6.1102947e-11 0.53106069 6.1222488e-11 1.7902798e-09 0.0054698162 769.36065 9.3534924e-10
+turn L N time sampledEstimate diff 40 24 769.36065 769.31195 0.048703445
+L N phaseSlip vRad vAng Werr relTol max 40 24 -0.60642144 1771243.3 305.90161 1.4568442e-09 1.1936674e-10
+alternative N deficit κ phase rad ang Werr 0 1.7902798e-09 212.53019 637665.18 148.49985 1.2701218e-10
+alternative N deficit κ phase rad ang Werr 24 1.7331879e-09 213.65146 482994.03 40.46652 1.4014101e-10
+L N modes first seed seedTail mean firstFrac instantMean delta turn time wronsk 40 32 375 2.9492087e-11 5.7377955e-11 5.7330824e-11 6.0356482e-11 0.53439637 6.0417785e-11 1.7905659e-09 0.0054700347 769.33357 9.4851083e-10
+turn L N time sampledEstimate diff 40 32 769.33357 769.28855 0.045025151
+L N phaseSlip vRad vAng Werr relTol max 40 32 -0.34122629 1331064.9 253.95203 2.3057427e-09 3.9261394e-10
+alternative N deficit κ phase rad ang Werr 0 1.7905659e-09 212.52168 653296.55 151.1773 2.5878821e-10
+alternative N deficit κ phase rad ang Werr 32 1.7331879e-09 213.9188 982111.64 110.70905 7.2849327e-10
+L N modes first seed seedTail mean firstFrac instantMean delta turn time wronsk 40 48 375 2.9738536e-11 5.7487012e-11 5.744082e-11 5.9840087e-11 0.53669245 5.9885722e-11 1.790675e-09 0.0054701179 769.32325 9.5444441e-10
+turn L N time sampledEstimate diff 40 48 769.32325 769.27835 0.044902461
+L N phaseSlip vRad vAng Werr relTol max 40 48 -0.15169442 957635.24 200.23749 1.0233692e-09 9.1473673e-10
+alternative N deficit κ phase rad ang Werr 0 1.790675e-09 212.51844 659279.52 152.19838 8.0801521e-10
+alternative N deficit κ phase rad ang Werr 48 1.7331879e-09 214.10988 1341268.6 169.99476 2.6594726e-10
+L N modes first seed seedTail mean firstFrac instantMean delta turn time wronsk 56 32 1054 6.5376058e-11 1.091956e-10 1.0915743e-10 1.1184041e-10 0.53994877 1.1188795e-10 1.8423835e-09 0.005509187 764.5159 7.9351692e-10
+turn L N time sampledEstimate diff 56 32 764.5159 764.31378 0.20211991
+L N phaseSlip vRad vAng Werr relTol max 56 32 -0.24199727 296194.12 8.5512053 1.4301116e-11 1.6068731e-08
+alternative N deficit κ phase rad ang Werr 0 1.8423835e-09 150.72012 6845315.7 50.778701 7.9101348e-10
+alternative N deficit κ phase rad ang Werr 32 1.7331879e-09 152.79914 36903697 1052.8144 1.0003522e-09

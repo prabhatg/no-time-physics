@@ -1,0 +1,3 @@
+# Macroscopic and coherence challenge
+
+After deriving the phase-sensitive lowering operator, use its collective Casimir to avoid a large-occupation extrapolation. Test whether an aligned state can convert at least 40% at the comparison time T=π/√(8+10/n) for every n≥100 and dephasing γ/(λ√n)≤.1. Can the dark state remain below 6% then? Use the same phase diffusion channels on the three pair numbers. Treat postselection and counting collapse separately. Bound first-order off-axis leakage for the minimal periodic box. Assess the very different half-energy and dilute regimes and state how the truncation could fail.

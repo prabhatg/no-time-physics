@@ -1,0 +1,3 @@
+# Extension before scoring combined classical bounds
+
+The exact threshold squeeze bound suggests a stronger joint constraint with the angular anomaly. Include both couplings using the energy norm of the gauge field. Compare .9267 target at initial seed .01 or 10⁻¹² within 160/m. Stress the local pointwise scalar energy cap e≤1 allowing changing directions and spatial gradients. Also evaluate the homogeneous quantum bound for 640/m if e need only be ≤1 throughout without a periodicity assumption and initial e≥.5. These are additional tests prompted by the parent seed comparison. Keep periodic design results and their narrow assumptions.
