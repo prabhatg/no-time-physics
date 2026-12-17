@@ -1,0 +1,3 @@
+# Follow-up after the successful absolute and normalized shape attacks
+
+Can the strongest jointly monotone counterexample also agree with the central logarithmic temperature derivative of the absolute trace? Challenge it by adding a relative tube around both f and G=4f+df/dx. Fit the smallest common tube radius visible to our successive linearizations, using Bernstein sufficient bounds for continuous control. Leave the same relative pressure row tests in force. No claim of global optimality. If the final tube is very broad, identify temperatures where better theory would reject this adversary. Compare with an alternative objective holding the density or entropy close to central at 10 TeV if the joint tube fails the inherited row test.

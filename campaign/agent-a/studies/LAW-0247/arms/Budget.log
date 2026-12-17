@@ -1,0 +1,8 @@
+'Budget.contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Budget.baseline' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Budget.action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Budget.wipe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Budget.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Budget.response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Budget.fractionGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Budget.speed' depends on axioms: [propext, Classical.choice, Quot.sound]

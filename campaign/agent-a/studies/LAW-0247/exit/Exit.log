@@ -1,0 +1,5 @@
+'FiniteExit.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteExit.equilibrium' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteExit.rotation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteExit.gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteExit.band' depends on axioms: [propext, Classical.choice, Quot.sound]
