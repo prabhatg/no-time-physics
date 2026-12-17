@@ -1,0 +1,3 @@
+# Exploratory energy refinement
+
+After the two three-mode rivals were found to cost substantially more energy for equal coupling per mode, preliminary least-squares work on lower aliases found room to recover total energy. Freeze x=.7+6π and three lower aliases .7,.7+2π,.7+4π. Vary positive squared couplings summing to one, keeping energy of canonical scalar excitations and total short-distance static strength fixed. Match all integer diamonds at first order, test a mixed-scale arm ratio 1/√2 and a static force at one nominal range. Matching individual static poles is excluded from this rival.

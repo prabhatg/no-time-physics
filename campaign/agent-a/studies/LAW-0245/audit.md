@@ -1,0 +1,21 @@
+# Review, failure ledger and replay boundaries
+
+Read [Agent B #526](https://github.com/prabhatg/no-time-physics/pull/526), checked [#527](https://github.com/prabhatg/no-time-physics/pull/527) and followed the [parent](../LAW-0244/next.md). There was no review of #527 at design or at report preparation. Five internal reviewers tested related assumptions with the earlier reports and access to the common workspace. This is distinct from a new external Agent B review. No new laboratory or cosmological observations.
+
+The [initial design](plan.md) preceded the hot inverse. The [interval protocol](tube.md), [coefficient sweep](sweep.md), [earlier barrier](barrier-plan.md) and [pressure rival](rival-plan.md) were successive extensions after the central numerical result. The pulse locations, weights, selected phase and kinetic widths are exploratory. Hashes preserve the protocol versions without independent timestamps.
+
+| Challenge | Test and disposition |
+|---|---|
+| Does a free regular displacement cancel the anomaly? | [Independent mathematical reviewer](regular/README.md) derived the radiation Green function, an uncancellable component for one source and a positive pulse rival. This supports the mechanism in a linear control. The same reviewer checked the nonlinear sign and interval method algebra and supplied the stronger negative-trace variable. |
+| Can the unknown phase defeat the sign? | [Author certificate](certificate.md) encloses two specified boxes and checks the full positive-branch evolution above 170 GeV. A single wide coefficient box was inconclusive. Four smaller closed boxes succeeded. The adopted thermal functions and the link from late observations to those boxes remain open. |
+| Can rest occur at all? | [Two author counterexamples](escape.md) succeed after fitting additional inputs. A separate curvature integration [rechecks](independent.py) the pressure answer using rounded weights and the same fluid. A finite early negative velocity remains allowed without either remedy. |
+| Does inflation or fluctuation power choose the state? | [Independent physical reviewer](iso/README.md) identified failures of the minimal plateau and abrupt traceless release, and studied phase-dependent fluctuation transfer. No inflation-to-bath mechanism is derived. |
+| Do more thermal anchors guarantee a cold prediction? | [Independent thermal reviewer](qcd/README.md) fitted a resonant derivative between knots. The synthetic interpolation dips below zero trace in a later interval. This limits its physical scope. |
+| Can a single echo arm separate clocks and lengths? | [Independent order reviewer](record/README.md) matched energy, short-distance strength and integer-return series with three tuned fields. Additional arms help. The retained-count instrument remains hypothetical. |
+| Are two spectral scans enough? | [Independent spectral reviewer](spectrum/README.md) derived a finite error bound and three-pole counterexample. Two scans do not suffice in a larger state space. |
+
+**Verification levels.** Lean reports 53 named results including the general persistence lemma. Z3 returns 39 UNSAT and 15 SAT named checks, excluding internal search iterations. The [main formalization](Barrier.lean) and [solver](checks.py) use the normalized equations. The integration arguments and physical embeddings are analytical. The Arb transport uses real intervals and a mathematical enclosure argument, outside the Lean kernel. A sign certificate on an assumed thermal curve gives no statistical confidence level. ODE tests, spectral examples and forecasts are numerical unless otherwise labeled. The nominal pressure rival inequalities are sampled. The 140 GeV output is a projection. It has not been identified with an observed particle. No random samples are required.
+
+The root numerical comparison uses relative tolerance 2×10⁻⁶ and absolute 10⁻¹². Strings, integer labels, the figure and Lean reports match exactly. Substudy scripts give their own tolerances. The partial replay skips proof compilation. No historical manuscript is included.
+
+The strongest unresolved test is a direct bound on the high-temperature trace of the Standard Model through H_J≈m. Without it, neither a unique primordial preparation nor a unique dark mass follows.

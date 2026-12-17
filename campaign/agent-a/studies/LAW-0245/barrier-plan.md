@@ -1,0 +1,3 @@
+# Extension after the backward sign test
+
+Let l=−ln(a/a_R), r=ρ/C, F=Θ/C and X=h²−r−Y. The computed boxes at T_R=10 TeV suggest X>0, Y>0 and h²>1 throughout. Test an invariant cone for all earlier homogeneous conserved histories with r,F≥0, even when pressure jumps. Seek a certificate excluding any earlier rest for the same branch. Challenge the sign premise with a brief dominating kinetic fluid (P=ρ) immediately preceding conversion at 10 TeV. Match total density and curvature canonical data across the switch. Shoot for earlier V=0 in less than .01 e-fold, and compare with the certified sign. Check the width needed for retention of the cold target. This extension is exploratory.

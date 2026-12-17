@@ -1,0 +1,3 @@
+# Interval control after numerical inverse
+
+Test the continuum of small endpoints using real ball Taylor integration at κ=1. Use x=ln(T/170 GeV), y=Y, z=2(h−√r). For a 170 GeV box take centers (Y,V)=(9.34353e−7,−3.65333e−9) and (6.89038e−8,−7.438e−11), half widths 8.23e−8 and 2.24e−8 respectively. These include the small-state 3-amplitude circles at rounded join inputs. Use ρ/T₀⁴=34.50342350519143, Θ/T₀⁴=.5869782958233656, derivative .3159615898014326 as exact decimals. Try logarithmic norm transport and validated Taylor steps. If wrapping precludes the sign, improve the norm. Keep the distinction from a proof of the incoming disk or of the equation of state.

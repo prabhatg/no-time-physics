@@ -1,0 +1,45 @@
+x eps reconstructed K cosx clock_max_error 0.7 0 0.7 3.80929408 0.764842187 4.6629367e-15
+x eps reconstructed K cosx clock_max_error 0.7 1e-06 0.700000027 3.80929347 0.764842172 1.29555138e-06
+x eps reconstructed K cosx clock_max_error 0.7 0.0001 0.700002697 3.80923322 0.764840642 0.000129547603
+x eps reconstructed K cosx clock_max_error 2 0 2 2.7174454 -0.416146837 5.55111512e-16
+x eps reconstructed K cosx clock_max_error 2 1e-06 1.99999999 2.7174454 -0.416146826 3.45591031e-07
+x eps reconstructed K cosx clock_max_error 2 0.0001 1.99999901 2.7174455 -0.416145769 3.45556766e-05
+x eps reconstructed K cosx clock_max_error 3.84159265 0 3.84159265 1.27739815 -0.764842187 1.16573418e-15
+x eps reconstructed K cosx clock_max_error 3.84159265 1e-06 3.84159311 1.27739806 -0.764842192 1.57912307e-07
+x eps reconstructed K cosx clock_max_error 3.84159265 0.0001 3.84163878 1.27738958 -0.764842703 1.57938524e-05
+x eps reconstructed K cosx clock_max_error 6.98318531 0 6.98318531 1.00114504 0.764842187 1.23201449e-12
+x eps reconstructed K cosx clock_max_error 6.98318531 1e-06 6.98333595 1.00114499 0.764842183 2.39939402e-05
+x eps reconstructed K cosx clock_max_error 6.98318531 0.0001 6.99829924 1.00114006 0.764841782 0.00239953929
+x eps reconstructed K cosx clock_max_error 9 0 9 1.04732477 -0.911130262 3.19258509e-14
+x eps reconstructed K cosx clock_max_error 9 1e-06 8.99999426 1.04732483 -0.911130255 4.54260577e-07
+x eps reconstructed K cosx clock_max_error 9 0.0001 8.99942655 1.04733107 -0.9111296 4.53983636e-05
+node x max_span_1_2 1.57079633 0.666297862 1.34830767
+node x max_span_1_2 3.14159265 1.99840144e-15 9.43689571e-16
+target alias frequencies signed amplitudes mean_kinetic_ratio 6.98318531 0.7 13.2663706 19.5495559 5.8235169e-05 7.15541998 -7.74646007 655.083391
+arm ratio count_delta clock_delta 1 3.7997383e-14 7.48012763e-15
+eps fractional first count gap/eps² 0.0001 229.450247
+eps fractional first count gap/eps² 1e-06 229.456671
+arm ratio count_delta clock_delta 0.5 3.54834648 6.70297151e-15
+arm ratio count_delta clock_delta 0.707106781 1.83032929 0.414201824
+target alias frequencies signed amplitudes mean_kinetic_ratio 13.2663706 0.7 25.8327412 38.3991118 4.59513027e-06 7.56467401 -8.35030159 801.153011
+arm ratio count_delta clock_delta 1 3.50899865e-14 1.58831281e-14
+eps fractional first count gap/eps² 0.0001 349.028819
+eps fractional first count gap/eps² 1e-06 349.031006
+arm ratio count_delta clock_delta 0.5 2.5049407e-14 1.21777588e-14
+arm ratio count_delta clock_delta 0.707106781 0.505564758 0.505004615
+m eps mu peak_fraction ideal_single_snr necessary_mu_5sigma 20 2.07836e-29 0.00436 8.04121924e-29 5.30964087e-30 3.86630581e+57
+m eps mu peak_fraction ideal_single_snr necessary_mu_5sigma 5.43157422 7.65288263e-29 0.801500133 2.96091664e-28 2.65080621e-28 2.85159371e+56
+count ratio positive unsat
+inverse square unique unsat
+cos sign unsat
+cadence uniqueness unsat
+moment alias 2 unsat
+moment alias 3 sat
+moment witness 13/456 567/152 -176/57
+all positive alias unsat
+common drift control sat
+matched energy x amplitudes squared couplings minimum actual 19.5495559 7.51764916e-06 -0.129091222 0.923701911 0.298598466 0.305738874 0.39566266 0.452845966 1
+balanced ratio count_delta clock_delta 1 4.92314522e-15 9.64506253e-16
+balanced ratio count_delta clock_delta 0.707106781 0.236279445 0.0534698198
+acceleration fraction at one range target rival 0.245252961 0.308556143
+positive alias tangent unsat

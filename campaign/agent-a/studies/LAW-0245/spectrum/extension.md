@@ -1,0 +1,3 @@
+# Exploratory minimax bound after initial scores
+
+Test whether the first frame estimate can be tightened. At fixed H=diag(1,h) and known J=(1,1), order all positive speed-capped rivals by D. Removing all but the largest normalized deficit lowers each measured response. Optimize over its single remaining unit eigenvector by treating its slope as a real variable and exploiting the exact rank-one inverse. Bracket the maximal allowed squared speed deficit at 0.001 and 0.0001 using rational real feasibility in Z3. Include h=.99 as well as .25, and a physical witness rechecked by direct inversion. Unit speeds cap, positive gradient, each endpoint contrast certified ≤ε. Test an unconstrained transfer gain and preserve limits of exact calibration.

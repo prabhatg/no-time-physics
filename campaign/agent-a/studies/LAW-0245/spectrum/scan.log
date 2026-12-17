@@ -1,0 +1,29 @@
+metric D Matrix([[0,0],[0,0]])
+squared speeds 1
+a step F0 F1 F2 end curvature 0 1/10 2 2 2 0 0
+a step F0 F1 F2 end curvature 3/4 1/10 68/13 68/13 68/13 0 0
+a step F0 F1 F2 end curvature 9/10 1/25 350/31 350/31 350/31 0 0
+permutation D Matrix([[3/4,0],[0,-3/4]])
+squared speeds 4 1/4
+a step F0 F1 F2 end curvature 0 1/10 2 3200/1591 800/391 0.02301790281 0.01170426359
+a step F0 F1 F2 end curvature 3/4 1/10 68/13 3400/497 850/77 1.11038961 0.4946954454
+a step F0 F1 F2 end curvature 9/10 1/25 350/31 2500/161 4375/167 1.320359281 0.5696937979
+deficit D Matrix([[1/10,-1/10],[-1/10,1/10]])
+squared speeds 1 1/2
+a step F0 F1 F2 end curvature 0 1/10 2 2 2 0 0
+a step F0 F1 F2 end curvature 3/4 1/10 68/13 409/77 524/97 0.03274711947 0.00180747088
+a step F0 F1 F2 end curvature 9/10 1/25 350/31 859/74 562/47 0.0590881459 0.002794709603
+extra D Matrix([[1/565,13/1130,-3/226],[13/1130,169/2260,-39/452],[-3/226,-39/452,45/452]])
+squared speeds 1 1/2
+a step F0 F1 F2 end curvature 0 1/10 3 3 3 0 0
+a step F0 F1 F2 end curvature 3/4 1/10 444/65 444/65 444/65 0 0
+a step F0 F1 F2 end curvature 9/10 1/25 4470/341 1248018/95195 822174/62705 0.000249683053 2.983501999e-06
+extra holdout at .001 False
+h sigma_sq bound_coefficient eps .001 .0001 precision_for_1pct_squared_speed 0.25 0.1094315073 330.3787643 0.3303787643 0.03303787643 3.026828925e-05
+h sigma_sq bound_coefficient eps .001 .0001 precision_for_1pct_squared_speed 0.99 0.0004081871303 121065.7369 121.0657369 12.10657369 8.259975328e-08
+a x THz um phase_speed_over_c 0 0.1 0.4153177365 721.8394602 1
+a x THz um phase_speed_over_c 0 0.2 0.5873479756 510.4175773 1
+a x THz um phase_speed_over_c 0.75 0.1 1.210848871 721.8394602 2.915475947
+a x THz um phase_speed_over_c 0.75 0.2 1.280095235 510.4175773 2.179449472
+eps simultaneous_L2_of_two_contrasts_5rms_shots_per_setting 0.001 10000
+eps simultaneous_L2_of_two_contrasts_5rms_shots_per_setting 0.0001 1000000

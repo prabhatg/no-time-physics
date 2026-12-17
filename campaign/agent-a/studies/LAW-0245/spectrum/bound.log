@@ -1,0 +1,18 @@
+no sign cancellation in convexity unsat
+cap bound unsat
+per-setting transfer rival sat
+one percent transfer cannot hide deficit unsat
+h eps t_lo t_hi 1/4 1/1000 0.172936 0.172937
+lower sat
+upper unsat
+slope contrasts -129409/65536 0.0009999969857 0.0009999962789
+h eps t_lo t_hi 1/4 1/10000 0.017493 0.017494
+lower sat
+upper unsat
+slope contrasts -32319/16384 9.999962777e-05 9.999239407e-05
+h eps t_lo t_hi 99/100 1/1000 0.999999 1.0
+lower sat
+slope contrasts -1 0 0.0007945227325
+h eps t_lo t_hi 99/100 1/10000 0.999999 1.0
+lower sat
+slope contrasts -33/32 5.877505299e-05 1.333785207e-06

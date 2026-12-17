@@ -1,0 +1,3 @@
+# After the nonzero-velocity result
+
+Attack profile dependence. Preserve the entire bath below 170 GeV and at 10 TeV. Move positive integrated trace from the first log-temperature interval into two compact pulses at higher temperatures. Since d(p/T⁴)/dx = Θ/T⁴, require the area changes to sum to zero. Seek an expanding equilibrium history with Y=V=0 at 10 TeV whose 140 GeV output is the target. Choose pulse centers using numerical sensitivity of the inverse initial (Y,V) to area. Fit two areas to a selected target vector. Require positive trace, entropy and heat capacity, 0<sound speed squared<1, and recovered abundance to .001 relative. Report any failure. This is an exploratory thermal rival with added freedom, not a prediction of the Standard Model.

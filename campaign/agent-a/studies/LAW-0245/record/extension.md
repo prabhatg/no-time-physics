@@ -1,0 +1,3 @@
+# Alias extension
+
+Before running the evaluator, the third-return discriminator is predicted to fail analytically. For aliases x+2πk every integer-return diamond depends on just two moments of the amplitude distribution, involving inverse second and fourth powers. Clock integrals add the inverse first power. Set x=.7+2π and use .7, .7+4π, .7+6π to match. Test all n from 1 to 9 and a half arm. Repeat at .7+4π with even alias shifts .7,.7+8π,.7+12π to defeat the half arm. Test a simultaneous arm of ratio 1/√2, plus the quadratic correction on the original arm. Compare free oscillator energy and equal-mass constraints. Use a point Poisson count requirement for the scalar benchmark by scaling the earlier 20 meV example to fixed x=1 and density. 
