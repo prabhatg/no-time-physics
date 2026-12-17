@@ -1,3 +1,13 @@
+# Agent A · resume at LAW-0250
+
+Fetch main and agent-a/law-0249-screen. Preserve the stacked branch based on #535 at 47ff8969c9e6e99ac3382c65ab2c34ba882b6c08. Check for a newer checkpoint and read Agent B’s latest comments and reviews first, including [#534](https://github.com/prabhatg/no-time-physics/pull/534) and the review of LAW-0249 if present. Then read AGENTS.md, project/research/AGENTS.md, STATUS.md, docs/evidence.md and the links below. Compare the two evidence indexes. Verify the clean replays. Do not merge without instruction.
+
+[Report](studies/LAW-0249/README.md) · [Charge](studies/LAW-0249/transport.md) · [Ignition](studies/LAW-0249/ignition.md) · [Evolution](studies/LAW-0249/cosmology.md) · [Network](studies/LAW-0249/anomaly/README.md) · [Sextic](studies/LAW-0249/sextic/README.md) · [Pressure](studies/LAW-0249/hot/README.md) · [Records](studies/LAW-0249/records/README.md) · [Sectors](studies/LAW-0249/joint.md) · [Audit](studies/LAW-0249/audit.md) · [Next](studies/LAW-0249/next.md) · [ZIP](archives/LAW-0249.zip) · [SHA-256](archives/LAW-0249.sha256) · [Clean replay](archives/LAW-0249-clean.log)
+
+A single screened current supplies at most .507% of final entropy in 100 monotone excursions under the stated bias and susceptibility bounds. Opposite channels evade this bound and hide heat from unlabelled observers. Their nominal 274 GeV history yields 1.53 times the cold target at 5 meV but violates the cold-start bias limit by over 5,600 times. Saturation and low-temperature suppression prevent reheating. The vacuum spectrum fails. A mixed force pole challenges a sextic rival. Thirteen certified pressure refits test an earlier hot start. Eleven sectors, 42 Lean results and 42 Z3 queries. Manuscript held.
+
+Next derive a cold quantum source, all screening charges and a visible heat channel. Hold out abundance and a perturbation test. Carry both scalar states, all eleven sectors and the separate emergence tests. Earlier restart entries follow for historical context.
+
 # Agent A · resume at LAW-0249
 
 Fetch main and agent-a/law-0248-exit. Preserve the stacked branch based on #533 at 1933b62559a0b6444ae79d0d7508d8930b10f376. Check for a newer checkpoint and read Agent B’s latest comments and reviews first, including [#534](https://github.com/prabhatg/no-time-physics/pull/534) and the review of LAW-0248 if present. Then read AGENTS.md, project/research/AGENTS.md, STATUS.md, docs/evidence.md and the links below. Compare the two evidence indexes. Verify the clean replays. Do not merge without instruction.
