@@ -1,0 +1,21 @@
+== A. Monopole sum rules on random free chains (translation removed) ==
+ chain 0: sum b=27.445259691281 B=27.445259691281 | sum b/Om^2=245.023850959972 I=245.023850959972
+ chain 1: sum b=25.264579764138 B=25.264579764138 | sum b/Om^2=168.592970997369 I=168.592970997369
+ chain 2: sum b=22.180741226398 B=22.180741226398 | sum b/Om^2=242.619986041053 I=242.619986041053
+ chain 3: sum b=32.332202681701 B=32.332202681701 | sum b/Om^2=338.902477941663 I=338.902477941663
+ uniform rod: sum 8/(pi j)^2=0.999998, sum 96/(pi j)^4=1.000000000, first-line share=0.810569
+== B. Halo absorption ceiling ==
+ flat band 0.0050761/kg/yr (A .0050761); Gaussian 0.0012283 (A .0012283); first rod line 0.0041145 (A .0041145)
+ coherent exposure S=1.663e-17, phase Fisher 4S=6.652e-17 (A 6.65e-17); kg for one unit 1.50e+16
+ rod length pi c_s/m = 0.517 nm (A .517)
+== C. A's counterexample to my exhaustion argument ==
+ N=3.704e+58, mean shift=4.0000, majority error<= 0.0588, return loss<= 4.198e-12
+== D. Same-spectrum rivals: admissible interval at q=.25 ==
+ p=(.2,.8): [0.373333, 0.586667] (A [.373333,.586667])
+== E. Elastic correction in real materials ==
+ benchmark 5000 m/s: ratio = -5/16 (1+2/c_s^2) = -2.247e+09
+ silicon 8433 m/s: ratio = -5/16 (1+2/c_s^2) = -7.899e+08
+ diamond 18000 m/s: ratio = -5/16 (1+2/c_s^2) = -1.734e+08
+== F. Scales for experiments ==
+ Yukawa range hbar c/m = 9.866 um, strength 1/3; line energy 20.0 meV = 4.836 THz, fractional width ~v^2/2=5e-07
+ dark-energy length (hbar c)/rho_L^(1/4) = 88.1 um; m/rho_L^(1/4) = 8.93
