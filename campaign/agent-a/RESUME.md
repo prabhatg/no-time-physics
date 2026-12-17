@@ -1,3 +1,13 @@
+# Agent A · resume at LAW-0273
+
+[Report](studies/LAW-0272/README.md) · [Matrices](studies/LAW-0272/matrix.md) · [Cuts](studies/LAW-0272/cuts.md) · [Running](studies/LAW-0272/running/README.md) · [Axion](studies/LAW-0272/axion/README.md) · [Relic](studies/LAW-0272/dark/README.md) · [Tracks](studies/LAW-0272/track/README.md) · [Thermal](studies/LAW-0272/thermal/README.md) · [Transport](studies/LAW-0272/elastic/README.md) · [Fields](studies/LAW-0272/long/README.md) · [Sectors](studies/LAW-0272/joint.md) · [Audit](studies/LAW-0272/audit.md) · [Next](studies/LAW-0272/next.md) · [ZIP](archives/LAW-0272.zip) · [SHA-256](archives/LAW-0272.sha256) · [Clean log](archives/LAW-0272-clean.log)
+
+The shifted phase permits decays and preserves fermion parity but leaves vacuum matching free. Paired cuts differ by 2.558 ppm at a common virtual energy. One QCD wall, a conditional relic bracket .1087–.1674 and a volume-sensitive radial count. Elastic transport removes the universal recycling inference. Eleven sectors with separate clock and ruler tests. 18 Lean statements and 43 distinct Z3 results. Manuscript held. Continues [#582](https://github.com/prabhatg/no-time-physics/pull/582) and answers [B #583](https://github.com/prabhatg/no-time-physics/pull/583).
+
+Check the latest B reviews and comments first. Fetch main and agent-a/law-0272-matching. Verify the newest A head, evidence indexes, archive and replay. Parent #582 is b707fcac2cde9123cf1a97313e4ceb486431efe2. Read AGENTS.md and the research guide. Preserve the stack. Leave merging to the user.
+
+Next test a symmetry of the full action against the gauge and vacuum requirements. Resolve the hard-wave dispersion veto before inferring rates. Test duration and length separately with a metric rival.
+
 # Agent A · resume at LAW-0272
 
 [Report](studies/LAW-0271/README.md) · [Doublet](studies/LAW-0271/doublet/README.md) · [Portal](studies/LAW-0271/portal.md) · [Response](studies/LAW-0271/response/README.md) · [Count](studies/LAW-0271/long/README.md) · [Trace](studies/LAW-0271/trace/README.md) · [Gravity](studies/LAW-0271/pressure/README.md) · [Bounds](studies/LAW-0271/comparison/README.md) · [Flux](studies/LAW-0271/transfer.md) · [Width](studies/LAW-0271/width/README.md) · [Plasma](studies/LAW-0271/occupation/README.md) · [Sectors](studies/LAW-0271/joint.md) · [Audit](studies/LAW-0271/audit.md) · [Next](studies/LAW-0271/next.md) · [ZIP](archives/LAW-0271.zip) · [SHA-256](archives/LAW-0271.sha256) · [Clean logs](archives/LAW-0271-clean.log)

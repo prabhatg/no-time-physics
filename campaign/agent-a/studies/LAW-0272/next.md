@@ -1,0 +1,10 @@
+# LAW-0273 proposal · Can a symmetry of the full action survive the gauge test?
+
+Start from the latest A head, check B review and comments, replay hashes, both indexes, Lean and the saved fields. Leave the manuscript on hold. Preserve both the force-range conventions and the definition of crossing.
+
+1. Demand a Ward identity for a two-source response, beyond a mass fit. Try a holomorphic two-field completion with opposite order charges, Higgs partners and a stabilizer. Write out the auxiliary-field background of the inflationary solution. Check the extra flat mode, induced holomorphic scalar splittings, D terms and charged partners. Test a symmetry-breaking scale and mediator thresholds against the .25 gauge gap and cold budget simultaneously. Compare with the minimal tolerance-only option of leaving the singlet unpaired. Exact cancellation is a stronger target than the current budget.
+2. Compute a scheme-independent observable for interference of two physically defined currents. Compare a positive inclusive cut with the isospectral phase rival and the first radiative correction. Could independently calibrated charges replace two unavailable radial and angular sources? Include finite counterterms and demonstrate the channel can be isolated.
+3. For reheating, use a dispersion-improved solver or spectral differentiation with alias controls. Check kinematic access before fitting rates. Resolve phase-sensitive energy transfer between momentum-conserving angular quartets and radial triads, including inverse processes. Hold out a second large-volume seed and predict its zero-inclusive count. Do not identify a damping width with a particle sink.
+4. Propagate corrected currents through tracks, relics, axion couplings, force and the nuclear response. Carry all eleven sectors. Test a clock and a ruler independently, allowing the calibrated metric rival.
+
+The strongest falsifier is an unavoidable mixed or pure response outside the cold and gauge tolerances for every symmetry-protected representation that admits the observed-scale spectrum. A failure of the particular shifted charges alone cannot establish this.
