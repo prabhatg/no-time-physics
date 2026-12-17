@@ -1,0 +1,33 @@
+1. long runs: plateau fits J = Jinf + c s^-p on the 56^3 mL=32 runs
+   finer: J(20000)=0.17770, min J=0.17770, max UV=0.0352
+     from  2400: Jinf=0.1383 +- 0.0077, p=0.41
+     from  6000: Jinf=-0.1085 +- 0.7202, p=0.07
+     from 10000: Jinf=0.1438 +- 0.0461, p=0.51
+     drain 10000-15000: 8.743e-06 /m = 1.952e+05 H_i
+     drain 15000-20000: 3.942e-06 /m = 8.799e+04 H_i
+   second: J(20000)=0.17612, min J=0.17365, max UV=0.0338
+     from  2400: Jinf=0.1094 +- 0.0197, p=0.26
+     from  6000: Jinf=-0.1778 +- 1.4243, p=0.06
+     from 10000: Jinf=-17.7053 +- 10072.3857, p=0.00
+     drain 10000-15000: 7.851e-06 /m = 1.753e+05 H_i
+     drain 15000-20000: 6.894e-06 /m = 1.539e+05 H_i
+2. radial width versus B's Bose-enhanced estimate from the #581 review
+   B estimate (1+2n)Gamma = 1.83e-3 m; A fitted decay .00268 m at 4800, range .00161-.00361 m: same order
+3. neutral and charged gaps of the order-generated singlet
+   U=19.673687 GeV^2, neutral gap 2.4718 MeV, charged gap 343.18+gap = 345.65 MeV
+   inelastic closure Xe-136 at 800 km/s: 404.2 keV
+   inelastic closure Xe-136 at 900 km/s: 511.6 keV
+   inelastic closure W-184 at 800 km/s: 527.4 keV
+   inelastic closure Fe-56 at 1650 km/s: 753.4 keV
+4. Higgs response contrast
+   B=767.87 GeV^2, contrast B ln2/2 = 266.124 GeV^2
+   compare with the SM Higgs mass parameter m_h^2/2 = 7844 GeV^2: contrast is 3.4%, B is 9.8%
+   compare with LAW-0266 tree portal kappa0 f^2 = .0989 GeV^2: contrast is 2691 times
+5. singlet vacuum term against the LAW-0266 cold-pole budget P=3.85012e19 GeV^4
+   N^4/(32 pi^2) = 2.133e+13 GeV^4, ratio to P 5.54e-07
+   2 N^4/(16 pi^2) (Majorana, d=2) = 8.531e+13 GeV^4, ratio to P 2.22e-06
+6. Higgs-exchange scattering of the light state (rough)
+   g_hXX ~ 2.01e-05, sigma_SI ~ 2.3e-52 cm^2 (far below LZ; loop-level electroweak scattering dominates)
+7. charged partner decay length (rough, pion mode scaling from Higgsino cτ≈6.6 mm at 341 MeV)
+   gap 343.18 MeV: c tau ~ 6.4 mm
+   gap 345.65 MeV: c tau ~ 6.2 mm
