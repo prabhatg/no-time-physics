@@ -1,0 +1,40 @@
+LAW-0247.zip: OK
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Verified Bridge
+Verified both tables from B
+Verified bound
+Verified contrast
+Verified logic
+Replayed fixed-radiation variation witness and monotone construction
+Verified five monotone thermal attacks
+Verified clock modulation, heavy scalar bounds and conditional portal tension
+Portal checks passed
+Verified finite order, bounded spectrum and two-arm information estimates
+Verified tanh
+Verified fit
+Verified adjoint
+Verified pressure
+Verified kinetic
+Verified cover
+Finite exit checks passed including Lean
+LAW-0247 replay passed including Lean
+LAW-0247.zip: OK
+PARTIAL replay. Skipping Lean compilation.
+Verified both tables from B
+Verified bound
+Verified contrast
+Verified logic
+Replayed fixed-radiation variation witness and monotone construction
+Verified five monotone thermal attacks
+Verified clock modulation, heavy scalar bounds and conditional portal tension
+Portal skipping Lean
+Portal checks passed
+Verified finite order, bounded spectrum and two-arm information estimates
+Verified tanh
+Verified fit
+Verified adjoint
+Verified pressure
+Verified kinetic
+Verified cover
+Finite exit checks passed --skip-lean
+LAW-0247 replay passed --skip-lean
