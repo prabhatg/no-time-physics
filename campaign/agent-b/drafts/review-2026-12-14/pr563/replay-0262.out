@@ -1,0 +1,14 @@
+Partial replay, Lean compilation skipped.
+Odd doublet checks passed
+Density and light-cone tests passed
+Force-class and spectral-shape checks passed
+Verified doublet transfer stresses
+Verified nonlinear transverse and daughter-line tests
+Verified winding and joint observable
+Scale adjustment tests passed
+Verified trace budget, misalignment and nonlinear self-resonance
+Traceback (most recent call last):
+  File "/tmp/tmp.NvEmbpSZ8h/card.py", line 2, in <module>
+    from reportlab.pdfgen.canvas import Canvas
+ModuleNotFoundError: No module named 'reportlab'
+rc=1
