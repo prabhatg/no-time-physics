@@ -1,0 +1,10 @@
+eps Gamma0/H y_upper Kbound Dcorr intL q expansionBound
+[2.53419056789e-10 +/- 4.47e-22] [0.00564006771313 +/- 3.81e-15] [18.4216807440 +/- 4.77e-11] [1.52051444074e-11 +/- 2.89e-23] [3.08664431471e-11 +/- 1.95e-23] [393.669105019 +/- 4.29e-10] [1.35012944987e-9 +/- 1.59e-21] [2.82669616110e-9 +/- 8.29e-23]
+dN/dlogArrival upper [0.865515221492 +/- 4.28e-14]
+D_floor unsat
+ratio_growth unsat
+positive_kinetic_increases_D unsat
+all_gains_up_to_one_pass unsat
+all_gains_beyond_2p3_fail unsat
+calibrated_degenerate_response sat
+witness ('P', '1051/500') ('Q', '93/20000') ('m', '23/20000') ('x', '6') ('z', '22763/10000')

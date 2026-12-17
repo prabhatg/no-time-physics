@@ -1,0 +1,3 @@
+# Finite threshold challenge
+
+The charged control has a second Higgs coupling. Compare the Higgs mass-parameter secant between z=0 and 1 with the tangent at z=1, z=r²/f². A constant Higgs mass and affine portal are removed. Use the LAW-0263 singlet matrix and y_N=.02549897756, N=10000 GeV. Test the exact broken-background tadpole derivative at v=246 against the leading expansion in H†H. Predict an obstruction even after affine matching for winding-one S₂, and test whether the same mismatch survives subtraction scale freedom for winding two. Hold other mixed operators zero first, then allow independent Higgs operators as rivals. A zero-momentum derivative does not by itself fix an on-shell matrix element.
