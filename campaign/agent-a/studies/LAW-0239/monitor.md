@@ -1,0 +1,3 @@
+# Additional quantum test before numerical evaluation
+
+Suppose the local count records themselves are quantum jumps resolving Einstein-frame cells. Use the minimal real diagonal instrument. Test whether its dephasing heats the canonical volume mode even when records are ignored. Use a sharp rest-space momentum cutoff m, 10m and one eV, the inherited 4.35×10^17 s age and 9.7125×10^−12 eV⁴ cold budget. Also test a detector resolving only total volume and cells calibrated in the Jordan metric. This is a conditional monitor, independent of the classical action. No claim that a fundamental event must be an external measurement.

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="970" height="435" viewBox="0 0 970 435">
+<title>Separate synthetic clock and spatial holdouts</title>
+<rect width="970" height="435" fill="#f7f9fc"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#193449">
+<text x="35" y="44" font-size="25" font-weight="bold">How much count exposure does each test need?</text>
+<text x="36" y="76" font-size="16">Worst end of the simultaneous 99% interval, relative to the design value</text>
+<rect x="304" y="100" width="304" height="224" fill="#e0f2eb"/>
+<text x="38" y="119" font-size="15">Exposure</text><text x="312" y="119" font-size="15">Within 1%</text>
+<path stroke="#aec5d0" d="M304 129v195"/><text x="304" y="346" font-size="14" text-anchor="middle">0.01%</text>
+<path stroke="#aec5d0" d="M456 129v195"/><text x="456" y="346" font-size="14" text-anchor="middle">0.1%</text>
+<path stroke="#aec5d0" d="M608 129v195"/><text x="608" y="346" font-size="14" text-anchor="middle">1%</text>
+<path stroke="#aec5d0" d="M760 129v195"/><text x="760" y="346" font-size="14" text-anchor="middle">10%</text>
+<path stroke="#aec5d0" d="M912 129v195"/><text x="912" y="346" font-size="14" text-anchor="middle">100%</text>
+<text x="39" y="165" font-size="18">10⁶</text>
+<text x="128" y="153" fill="#126c72" font-size="15">Clock</text><path stroke="#126c72" stroke-width="3" d="M304 148H730.544"/><circle cx="730.544" cy="148" r="5" fill="#126c72"/><text x="740.544" y="153" font-size="14">6.4%</text>
+<text x="128" y="177" fill="#b55721" font-size="15">Arm</text><path stroke="#b55721" stroke-width="3" d="M304 172H891.707"/><circle cx="891.707" cy="172" r="5" fill="#b55721"/><text x="901.707" y="177" font-size="14">73.5%</text>
+<text x="39" y="234" font-size="18">10⁸</text>
+<text x="128" y="222" fill="#126c72" font-size="15">Clock</text><path stroke="#126c72" stroke-width="3" d="M304 217H576.590"/><circle cx="576.590" cy="217" r="5" fill="#126c72"/><text x="586.590" y="222" font-size="14">0.621%</text>
+<text x="128" y="246" fill="#b55721" font-size="15">Arm</text><path stroke="#b55721" stroke-width="3" d="M304 241H710.159"/><circle cx="710.159" cy="241" r="5" fill="#b55721"/><text x="720.159" y="246" font-size="14">4.7%</text>
+<text x="39" y="303" font-size="18">10¹⁰</text>
+<text x="128" y="291" fill="#126c72" font-size="15">Clock</text><path stroke="#126c72" stroke-width="3" d="M304 286H424.403"/><circle cx="424.403" cy="286" r="5" fill="#126c72"/><text x="434.403" y="291" font-size="14">0.062%</text>
+<text x="128" y="315" fill="#b55721" font-size="15">Arm</text><path stroke="#b55721" stroke-width="3" d="M304 310H556.045"/><circle cx="556.045" cy="310" r="5" fill="#b55721"/><text x="566.045" y="315" font-size="14">0.455%</text>
+<text x="36" y="384" font-size="15">Exposure is retained count density divided by H⁴. One clock sets the units.</text>
+<text x="36" y="409" font-size="15">Assumes tagged geodesic intervals in de Sitter geometry and a uniform Poisson process.</text>
+</g></svg>

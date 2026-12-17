@@ -1,0 +1,3 @@
+# Repair test after the auxiliary calculation
+
+For the new metric R+R²/(6m²) take m=20 meV. Test an isolated weak Sun-sized sphere of cold adiabatic Γ=5/3 fluid with a freely moving outer boundary in Jordan units. Extend the field into all of space, retaining an exterior decaying tail. Predict radial stability from a variational bound on the coupled weak equations. Test at any central-to-mean density ratio ≤100, include the equilibrium Yukawa term even near the taper and bound short-distance response. Check a weak Lane–Emden reference, the surface tail and its sensitivity to losing a microscopic layer. Separate exact weak-model inequalities, numerical controls and unresolved physics. Do not infer all-mode or full relativistic stability.

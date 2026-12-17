@@ -1,0 +1,3 @@
+# Extensions after deriving the flat kinetic term
+
+Check a maximally symmetric positive-curvature patch as a rival to the flat tachyon test. Test reversing K to make the dynamical mode healthy against induced cold dust compressibility when derivative operators are removed. For a representative single minimally coupled real scalar at subtraction scale equal to its mass use no independent curvature coefficient, set M=10^6 K^(1/4) and compare masses .1, 1, 10, 100, 1000 in units K^(1/4). A scalar pole below the matching threshold is a challenge, with a separate test of whether the matching mass itself lies within the matter theory. These are conditional sensitivity calculations.

@@ -1,0 +1,3 @@
+# Retrospective test of LAW-0238
+
+After consulting published values and before running the comparison, use hydrogen 4P F=1 doublet divided by 2S to 4P gross spacing, and muonium ground hyperfine divided by 1S to 2S. Test a common terrestrial rest patch at u=.510001 and a co-located control u=1. Assume minimally coupled Dirac particles, a common electric coupling which may be freely refit, muon/electron mass ratio in [200,215] and a deliberately broad ±20% correction in each predicted ratio. This is an assumed tolerance for model error. Compare the dimensionless double ratio independently of the electric coupling. Show a free magnetic normalization degeneracy. No extrapolation from lab to stellar center.
