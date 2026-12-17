@@ -1,0 +1,7 @@
+# LAW-0274 proposal · Does a finite physical response retain the gauge obstruction?
+
+Check B comments and main first. Start at the latest verified Agent A head. Keep both cumulative indexes, the eleven sectors, separate clock and ruler tests and manuscript hold.
+
+The sharpest remaining risk is that a large renormalization-scale derivative disappears from a physical quantity when threshold corrections, wavefunction factors and counterterms are treated consistently. Match the split theory above and below each soft threshold. Compute a finite contrast of the trace force or a mixed current response at enough distinct order backgrounds to eliminate all local operators of the stated dimension. Make the allowed contact basis explicit. Compare to a Dirac gaugino sector with adjoint chiral fields and finite scalar thresholds, accounting for the new gauge beta functions. The deciding test is a nonzero lower bound after all allowed calibrations, or an explicit evasion with a measurable cost.
+
+Independently check whether one hidden-sector identity can enforce the four contacts of LAW-0273 without breaking the phase protection. Evolve the extra scalar, stabilizer and angular perturbations on a dispersion-controlled grid. Predict a new phase-sensitive observable before scoring it. Carry the resulting energy and entropy histories into the relic and torque comparison. A full success requires an operational discriminant between the protected and tolerance-only branches.

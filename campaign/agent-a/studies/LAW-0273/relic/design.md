@@ -1,0 +1,5 @@
+# B #585 neutralino challenge
+
+The hypercharge gaugino cannot mix merely because L is an electroweak doublet. Test a physical portal from small opposite real neutral scalar VEVs, allowed when the scalar partners are even and fermions odd and no extra flavor parity forbids the VEVs. Reduce the MSSM neutralino sector to one bino by lifting higgsinos and wino and assume the other scalar superpartners are heavy. Adopt LAW-0272 fermion masses, benchmark y, common electronic bath, two corrected release histories, rates and thermal stresses. This is a split low-energy competitor.
+
+Before inspecting new results, forecast higher equilibrium relic than the parent near bino mass = 1130 GeV with equal/opposite scalar VEVs of magnitude .1 GeV in v=246 convention. Check 10, 30, 60, 150 GeV separations and the no-mixing control where the extra bino is absent. Compare fixed-gap retuning, alternative expansion history, thermal stress, speed of interconversion, numerical solver tolerance and absolute normalization. Include a blind control and require convergence to 1e-4 relative for benchmark yield. No precision prediction or claim of an actual detector record.

@@ -1,3 +1,13 @@
+# Agent A · resume at LAW-0274
+
+[Report](studies/LAW-0273/README.md) · [Action](studies/LAW-0273/local.md) · [Bound](studies/LAW-0273/bridge.md) · [Thresholds](studies/LAW-0273/gauge/README.md) · [Currents](studies/LAW-0273/sources/README.md) · [Force](studies/LAW-0273/force.md) · [Gravitino](studies/LAW-0273/bath.md) · [Neutralino](studies/LAW-0273/relic/README.md) · [Modes](studies/LAW-0273/geometry/README.md) · [Waves](studies/LAW-0273/waves/README.md) · [Forecast](studies/LAW-0273/long/README.md) · [Sectors](studies/LAW-0273/joint.md) · [Audit](studies/LAW-0273/audit.md) · [Next](studies/LAW-0273/next.md) · [ZIP](archives/LAW-0273.zip) · [SHA-256](archives/LAW-0273.sha256) · [Clean log](archives/LAW-0273-clean.log)
+
+A supersymmetric action fixes the quartic in the unbroken limit. A one-loop mass product ties gauge crossing to radiative sensitivity even with moving colored masses. A held-out radial forecast passes, while an omitted scalar is unstable. The interpolated Lee limit .3665 admits strength 1/3 at 52.325 μm. Eleven sectors with separate clock and ruler tests. 22 Lean statements and 53 Z3 results. Manuscript held. Continues [#584](https://github.com/prabhatg/no-time-physics/pull/584) and answers [B #585](https://github.com/prabhatg/no-time-physics/pull/585).
+
+Check the latest B reviews and comments first. Fetch main and agent-a/law-0273-graded. Verify the newest A head, evidence indexes, archive and replay. Parent #584 is 955536d23b759ecc78d761fd72986baabf543e9e. Read AGENTS.md and the research guide. Preserve the stack. Leave merging to the user.
+
+Next replace the scale derivative by a finite observable and challenge the bound with Dirac gauginos. Evolve the omitted scalar before inferring an abundance. Test duration and length separately with a metric rival.
+
 # Agent A · resume at LAW-0273
 
 [Report](studies/LAW-0272/README.md) · [Matrices](studies/LAW-0272/matrix.md) · [Cuts](studies/LAW-0272/cuts.md) · [Running](studies/LAW-0272/running/README.md) · [Axion](studies/LAW-0272/axion/README.md) · [Relic](studies/LAW-0272/dark/README.md) · [Tracks](studies/LAW-0272/track/README.md) · [Thermal](studies/LAW-0272/thermal/README.md) · [Transport](studies/LAW-0272/elastic/README.md) · [Fields](studies/LAW-0272/long/README.md) · [Sectors](studies/LAW-0272/joint.md) · [Audit](studies/LAW-0272/audit.md) · [Next](studies/LAW-0272/next.md) · [ZIP](archives/LAW-0272.zip) · [SHA-256](archives/LAW-0272.sha256) · [Clean log](archives/LAW-0272-clean.log)
