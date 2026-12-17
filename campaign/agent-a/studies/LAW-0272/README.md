@@ -1,0 +1,24 @@
+# LAW-0272 · Can one symmetry keep the vacuum matched and the dark fermion stable?
+
+**The proposed phase protects the lightest odd fermion. It leaves a scalar coupling free, so it cannot enforce vacuum matching.** A single mass matrix does give a testable relation between responses at a chosen subtraction scale. Its static cancellation survives arbitrary constant Higgs backgrounds and its dynamical signal depends on the interactions.
+
+[Eleven sectors and emergence](joint.md) · [Checks and replay](audit.md) · [Next experiment](next.md) · [Archive](../../archives/LAW-0272.zip)
+
+## What changed after Agent B’s review
+
+1. [One matrix](matrix.md) gives a 2.47178 MeV neutral gap and allows all scalar copies to decay with added interactions. Neither the common Yukawa strength nor the scalar decay couplings follow from the phase. [Electroweak running](running/README.md) changes one matched mass-squared ratio by .01332 per log unit in the gauge projection. A tuned mixed cancellation leaves the pure drift. Replacing sterile copies by charged partners removes the gauge meeting in this spectrum.
+2. [Positive cuts](cuts.md) add where the static determinants cancel. At a common virtual energy 9059.32 GeV the radial and angular absorptive responses of the light block differ by 2.558 ppm at tree vertices. A counterexample with identical background masses changes the mixed response above the heavy threshold. The prediction depends on the matrix rule, canonical kinetic terms and calibrated sources.
+3. [Thermal response](thermal/README.md) persists. The unpaired 266.124 GeV² Higgs contrast is 3.39% of 7844 GeV², despite being 2691 times the tiny reference portal. It is removed today by endpoint matching. In a trial near the thermal crossover the unpaired curvature changes sign locally away from the vacuum, while the paired curvature stays negative in that test. No phase transition is established. The Majorana log coefficient n⁴/(32π²)=2.133×10¹³ GeV⁴ already counts the two real fermionic degrees. It costs 5.54×10⁻⁷ of the cold budget, or 1.11×10⁻⁶ if doubled again. Exact cancellation and a finite tolerance are different criteria.
+4. [Coupled populations](dark/README.md) give Ω_F h²=.11650 bare and .11912 with first-order screened Sommerfeld and thermal masses. A different radiation history gives .12446. The conditional comparison bracket .1087–.1674 cannot resolve .120±.001. It excludes neither a tuned relic nor a failure. Stable scalar control .84–.97 becomes a light-scalar survival proxy below .000312 by x=50 with the proposed decays. These results assume a bath. The field calculation does not establish one.
+5. [Axion and gauge](axion/README.md) give one QCD vacuum per angular period and intact instanton parity. A different winding has three with the same photon ratio. The trace force biases the phase even at the origin, so strings are uncertain. The paired range is 52.325 μm. The θ-induced neutron EDM is zero at aligned J=0, with the old 1.52×10⁻²⁶ e cm scale conditional on |θ|=10⁻¹⁰. The vector proton proxy is 4.40346×10³⁵ years.
+6. [Elastic scattering](elastic/README.md) invalidates extending the two-channel 116% recycling requirement to three channels. The full printed endpoint spectra admit 40.86% forward and 43.94% reverse in the continuum transport construction. These are kinematic limits. No physical scattering rate has been inferred.
+
+![Five-record means of radial count with zero mode](long/chart.svg)
+
+[New trajectories](long/README.md) reproduce twice. The larger box crosses even including the zero mode, while three smaller-box seeds remain above on that definition. The volume comparison fails the preset agreement test. More importantly, both lattices kinematically block on-shell conversion of two free radial waves into a first-shell angular wave and its hard partner. Failure to see such a pair in these records cannot settle continuum physics.
+
+## Measurement priorities
+
+The [track and recoil audit](track/README.md) gives cτ=6.94 mm and a tree recoil cross section 2.49×10⁻⁵² cm² in the aligned trial. At transverse momentum equal to the mass, only 1.33% survive 30 mm. A rival can reproduce the gap and track length while removing the tree Higgs response. A close-in tracker at a future hadron or muon collider would need acceptance and background estimates. XLZD comparisons need an electroweak recoil amplitude with phase and nuclear uncertainties. CTA needs a line and continuum calculation, halo model and the actual halo fraction. No discovery reach or irreducible recoil floor follows from this work.
+
+At fₐ=1.51152×10⁹ GeV the trial axion mass is 3.7712 meV. The photon coupling is 5.74×10⁻¹³ GeV⁻¹, below the two design references discussed in the axion audit. Cooling and any string gravitational waves depend on additional nuclear and network assumptions. No string abundance, baryogenesis, inflationary initial condition or universal clock has been derived. Manuscript on hold.

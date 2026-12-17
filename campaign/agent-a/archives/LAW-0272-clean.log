@@ -1,0 +1,55 @@
+LAW-0272.zip: OK
+82153d085305787864bb06700c0ceef1a0246ba30557b7e7551941ba26ef4ba9  LAW-0272.zip
+Two independent clean builds of both new histories matched byte for byte
+b16aae71aa6679d9b32700c334157fe3e8ccf3342a2b02b06724218251c08503  long/third.data
+f4b77e470d2457210ca3453abc614d47d747cffeb9586fb0cb5314fbdd72d9ff  long/bigger.data
+Extracted archive checks
+LAW-0272 mass, anomaly, response, gauge, thermal, relic, elastic and stored field checks passed
+'Paired.anomaly' does not depend on any axioms
+'Paired.allowed' does not depend on any axioms
+'Paired.shifted' does not depend on any axioms
+'Paired.triplets' depends on axioms: [propext, Quot.sound]
+'Paired.portal' depends on axioms: [propext, Quot.sound]
+'Paired.common' depends on axioms: [propext, Quot.sound]
+'Paired.parity' depends on axioms: [propext, Quot.sound]
+'Paired.wrongBranch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paired.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paired.response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paired.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paired.oddEven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paired.difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paired.offDiagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paired.twist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paired.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paired.triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paired.blocked' depends on axioms: [propext, Classical.choice, Quot.sound]
+unshifted_scalar_stable_parity unsat
+SM_neutral_decays sat
+minimal_unique unsat
+no_smaller_tadpole_free unsat
+one_shift sat
+odd_fermion_to_even unsat
+bare_gap unsat
+odd_QCD unsat
+ratio_allows_walls sat
+fixed_weak unsat
+cyclic_parity unsat
+portal_forbidden_cyclic unsat
+match_allowed sat
+split_allowed_same_charges sat
+universal_matching unsat
+pencil unsat
+wrong_assignment unsat
+separation_free_at_fixed_cycles sat
+another_separation sat
+duration_free_at_fixed_network sat
+known_ratio unsat
+two new soft daughters unsat
+no common positive timelike invariant unsat
+vanishing subpole amplitude unsat
+one elastic soft gain sat
+under shell minimum unsat
+missing soft surplus at q=.20 unsat
+both flows below unity with too little elastic gain unsat
+collinear null, pair threshold 0 -8
+LAW-0272 replay passed

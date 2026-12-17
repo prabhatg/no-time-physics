@@ -1,0 +1,7 @@
+# One-loop matching under one infinitesimal renormalization step
+
+New challenge to LAW-0271 at the inherited aligned m=1100 GeV, N=9059.320649 GeV, T=.02549897756². Assume exact scalar K=M†M with the same gauge representations, gauge-singlet Φ and common PQ shift, no other coupling tied to the gauge couplings. Test whether ordinary electroweak terms alone preserve K. If the matrix drifts, test the weaker requirement that the matched determinant cancels its leading order-two logarithm in the pure and mixed backgrounds.
+
+Compute the terms of degree g² and g⁴ using one-loop gauge contributions to all entries, in a mass-independent subtraction. Compare on a common dilation of z=|Φ|²/f² and t=H†H. Extract a local-polynomial- and single-log-free comparison using three amplitudes at each of two Higgs backgrounds. Compare to the inherited .09891176 GeV² Higgs-response scale as a size diagnostic only. This is a perturbative calculation of specified coefficients, not a full finite effective potential. Test the uncharged null and a rival that can tune the projected mixed coefficient at the cost of additional parameters. Retain the shift in particle masses or gap caused by the rival. No physical clock, spatial ruler or detector readout is derived.
+
+Inputs use the campaign's inverse EW couplings and hypercharge convention. Repeat at several values and verify algebraic controls. No comparison to new observational data. Time, spacings and the field scales are supplied. The external B review is pending.

@@ -1,0 +1,3 @@
+# Conditional upper envelope, added after seeing numerical rates
+
+Independently bound the scalar remnant from x=50 onward for the two-width nominal model including inverse feed, without trusting late tiny numbers from the ODE. Prove entry into a small total-yield region by integrating an annihilation lower bound from x=29 to 46. Require the same .001 density threshold as the original x=1000 test but use it earlier. The transition points and slack chosen here are exploratory. Use Arb with the equilibrium integral, one-sided kinetic estimates and the actual doublet weights. No lower bound assumed on cosmological annihilation outside these equations. Include a control checking equilibrium and inward-pointing signs for the two opposite boundaries.

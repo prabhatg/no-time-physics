@@ -1,0 +1,18 @@
+finer n min minAll crossed first last5mean last5bound 96 [0.177702486 +/- 3.11e-10] [0.179981500 +/- 4.01e-11] 0 - [0.180218964 +/- 5.81e-11] [0.195100110 +/- 4.83e-11]
+previous5 drain_per_H endpointBound [0.180498915 +/- 3.29e-10] [43310.2397 +/- 3.78e-5] [0.191700749 +/- 1.02e-11]
+second n min minAll crossed first last5mean last5bound 96 [0.173649341 +/- 4.71e-10] [0.176232151 +/- 2.41e-10] 2 18720.0000 [0.176426763 +/- 7.81e-11] [0.189969238 +/- 7.93e-11]
+previous5 drain_per_H endpointBound [0.176789922 +/- 4.55e-10] [57376.0764 +/- 2.54e-6] [0.189548856 +/- 3.87e-10]
+third n min minAll crossed first last5mean last5bound 96 [0.176550177 +/- 2.51e-10] [0.179085079 +/- 1.01e-10] 0 - [0.179818744 +/- 4.53e-10] [0.194560917 +/- 4.84e-10]
+previous5 drain_per_H endpointBound [0.180140168 +/- 5.21e-11] [49831.2470 +/- 2.12e-5] [0.191797860 +/- 3.00e-11]
+bigger n min minAll crossed first last5mean last5bound 96 [0.170993271 +/- 1.21e-10] [0.172623896 +/- 4.11e-10] 19 13280.0000 [0.172690165 +/- 4.39e-10] [0.184866021 +/- 1.99e-10]
+previous5 drain_per_H endpointBound [0.173750976 +/- 1.01e-10] [170877.743 +/- 3.95e-4] [0.183944121 +/- 1.24e-10]
+finer/second common_blocks max_delta 19 0.0039543
+finer/third common_blocks max_delta 19 0.0031923
+second/third common_blocks max_delta 19 0.0050904
+finer/bigger common_blocks max_delta 19 0.0147941
+conditional_delay_if_frozen [0.114000000 +/- 1e-14] [0.0994381553 +/- 2.97e-11]
+conditional_delay_if_frozen [0.166000000 +/- 3e-14] [0.175612596 +/- 4.92e-10]
+conditional_delay_if_frozen [0.170000000 +/- 1e-14] [0.181162976 +/- 3.91e-10]
+conditional_delay_if_frozen [0.174000000 +/- 3e-14] [0.186660262 +/- 1.57e-10]
+conditional_delay_if_frozen [0.180000000 +/- 1e-14] [0.194805180 +/- 2.62e-10]
+conditional_delay_if_frozen [0.190000000 +/- 1e-14] [0.208107242 +/- 3.51e-10]
