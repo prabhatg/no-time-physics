@@ -1,0 +1,19 @@
+Gauge projection, stress, barrier, spectra and record tests passed
+Two priors, two resolutions and predictive scores passed
+No-scale contacts, local Hessian and restricted isometry passed
+Noncommuting and dyadic controls passed
+Dirac gauge projection, scalar thresholds and finite contrast passed
+Squared potential, six gradient components and both infinitesimal phase torques match
+Six-field Galerkin phase controls and energy checks passed
+--- raw.log	2026-12-17 23:07:14.659999816 +0000
++++ -	2026-12-17 23:07:54.096478377 +0000
+@@ -14,7 +14,7 @@
+ shared 56 278.51826 0.18159 0.11619 0.40387
+ shared 52.324661432 278.51826 0.21288 0.13603 0.85765
+ passes calibration? False
+-free 50 276.66542 0.33553 0.21860 0.60550
++free 50 276.66542 0.33553 0.21860 0.60549
+ free 56 276.66542 0.27741 0.16746 0.58636
+ free 52.324661432 276.66542 0.30951 0.19567 0.61648
+ passes calibration? False
+rc=1
