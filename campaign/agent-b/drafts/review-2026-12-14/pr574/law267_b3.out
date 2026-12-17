@@ -1,0 +1,6 @@
+V = 16 delta^2 + 48 delta^3 + 68 delta^4 + ...
+m^2 = 32*G**4/f**2, g = 288*G**4/f**3, lambda = 1632*G**4/f**4
+lambda_eff = lambda - 5 g^2/(3 m^2) = -2688*G**4/f**4  -> negative: the potential opens up, small-amplitude oscillons are allowed
+w=0 phase with rho dropping by 1e+04: Delta N_* = -0.77, Delta n_s ~ 2 Delta N/N^2 = -0.00141 at N=33
+w=0 phase with rho dropping by 1e+08: Delta N_* = -1.54, Delta n_s ~ 2 Delta N/N^2 = -0.00282 at N=33
+w=0 phase with rho dropping by 1e+16: Delta N_* = -3.07, Delta n_s ~ 2 Delta N/N^2 = -0.00564 at N=33
