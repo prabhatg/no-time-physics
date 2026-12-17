@@ -1,0 +1,8 @@
+# LAW-0246 · frozen central test
+
+Read B #529, #530 and the LAW-0245 handoff in that order. Hold the manuscript. Test the hot branch of the same Jordan-frame quadratic action. Previous illustrative and analytical results are known. Before scoring the new tabulated histories, commit this central protocol and data. Parallel controls have their own provenance.
+
+* Use Saikawa–Shirai's direct EOS2018 w and paired energy/entropy tables, rows 1870–2660 and 3498–4288 in zero-based text lines including headers, matched on T. Use the LAW-0245 170 GeV Laine–Meyer endpoint and particular-solution convention. Join trace and slope smoothly, integrate pressure and check consistency. Compare interpolation choices, tabulated errors, high-temperature running and threshold controls. Never interpret a pointwise error band as a measured covariance.
+* Primary mass 5.43157422 meV, control 20. At 10 TeV start Y=V=0. Predict free norm at 170 and conditional score at 140. Reverse the 170 GeV incoming disk, test the LAW-0245 entry inequalities with real balls. Count a failure of any strict sign as no certificate. Separate central curve, correlated perturbations and possible rivals. Seek a smooth in-band counterexample before claiming robustness.
+* Priors at 10 TeV include a point at rest, uniform in Y and H/m on a stated box, and a preparation concentrated on the inverse image. Exact zero and tolerance 0.1 of the target amplitude are separate. Propagate covariance also to the cold score. No posterior or data discovery.
+* Independent attacks on preparation, inflation, kination, first-order transition, linear transfer and the identifiability of ordered records. A metric producing identical records survives by construction. Publish failed tests too.

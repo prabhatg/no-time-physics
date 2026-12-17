@@ -1,0 +1,30 @@
+quadrature omega=19.549556, all 49 gates pass
+quadrature omega=0.7, all 49 gates pass
+quadrature omega=6.2831853, all 49 gates pass
+quadrature omega=12.566371, all 49 gates pass
+blind sine at 2pi on arm one, raw cross -0.1933026
+triple 1 clock below 1e-8
+ghost 1 clock below 1e-8
+triple 1 response below 1e-8
+ghost 1 response below 1e-8
+triple 1.4142135623730951 clock max raw mismatch 0.0954969
+ghost 1.4142135623730951 clock below 1e-8
+triple 1.4142135623730951 response max raw mismatch 143.364
+ghost 1.4142135623730951 response below 1e-8
+triple cross max raw mismatch 143.364
+ghost cross max raw mismatch 20597.9
+triple fractional cross deviation per eps 1.4554747
+cross mean 3448.4125 SNR 6.5384636e-27
+5-sigma expected counts 2.0165445e+57
+Z3 4.15.4
+squared ratio 2 unsat
+squared ratio 4 sat
+witness [('a', '1'), ('b', '2')]
+mixed residual nodes (1, 2) unsat
+mixed residual nodes (2, 1) unsat
+mixed residual nodes (2, 3) unsat
+mixed residual nodes (1, 1) sat
+witness [('A', '1'), ('B', '0'), ('C', '-2')]
+fourth differences through cubic unsat
+Arb first cross contrast 1.4554746 1.4554748
+Arb conditional 5-sigma count budget 2.01654e57 2.01655e57

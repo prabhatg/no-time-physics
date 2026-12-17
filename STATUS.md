@@ -1,3 +1,9 @@
+# Unification status · LAW-0246
+
+[Report](campaign/agent-a/studies/LAW-0246/README.md) · [Trace and bounds](campaign/agent-a/studies/LAW-0246/trace.md) · [Statistics](campaign/agent-a/studies/LAW-0246/statistics.md) · [Sectors](campaign/agent-a/studies/LAW-0246/joint.md) · [Review](campaign/agent-a/studies/LAW-0246/audit.md) · [Next](campaign/agent-a/studies/LAW-0246/next.md) · [Evidence](docs/evidence-law-0246.md)
+
+The central tabulated plasma reconstruction leaves 565 and 481 target amplitudes from zero displacement and velocity at 10 TeV. Real-ball transport excludes earlier rest for the specified boxes under 1.5% relative trace variations at equal density. A fitted positive-trace curve passes 779 pointwise table checks and cancels the lighter wave. The physical joint uncertainty remains open. Low-H decay misses on 547 eligible grid cases. Vacuum release drives a long accelerating epoch. The singlet example conflicts with the static force bound. Two incommensurate arms separate finite visible spectra with joint counts, while absolute duration and distance still need external scales. Eleven sectors, 42 Lean results and 35 Z3 checks. Manuscript on hold.
+
 # Unification status · LAW-0245
 
 [Report](campaign/agent-a/studies/LAW-0245/README.md) · [Theorem](campaign/agent-a/studies/LAW-0245/theorem.md) · [Intervals](campaign/agent-a/studies/LAW-0245/certificate.md) · [Rivals](campaign/agent-a/studies/LAW-0245/escape.md) · [Regularity](campaign/agent-a/studies/LAW-0245/regular/README.md) · [Initial state](campaign/agent-a/studies/LAW-0245/iso/README.md) · [QCD](campaign/agent-a/studies/LAW-0245/qcd/README.md) · [Records](campaign/agent-a/studies/LAW-0245/record/README.md) · [Spectrum](campaign/agent-a/studies/LAW-0245/spectrum/README.md) · [Sectors](campaign/agent-a/studies/LAW-0245/joint.md) · [Audit](campaign/agent-a/studies/LAW-0245/audit.md) · [Next](campaign/agent-a/studies/LAW-0245/next.md) · [Evidence](docs/evidence-law-0245.md)
