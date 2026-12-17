@@ -1,0 +1,23 @@
+# LAW-0268 · Does breakup reheat the universe?
+
+**The angular field disperses concentrations in a controlled numerical comparison. Visible reheating is still open.** A confined radial field faces a pressure bound even if it has fragmented completely. A wave moving in just one direction can have radiation pressure with zero pair production. The missing information is the local distribution of directions and phases, plus their interactions with visible matter.
+
+[Eleven sectors and emergence](joint.md) · [Mathematics](analytic.md) · [Simulation](lattice/README.md) · [Audit](audit.md) · [Replay ZIP](../../archives/LAW-0268.zip) · [Next test](next.md)
+
+![Pressure and angular energy in the half-energy box, with two resolutions and a radial control](pressure.svg)
+
+## Evidence for a transient concentration
+
+In the leading complex scalar model, start at half the hilltop energy in a periodic 3D box with tiny fluctuations. At s=mt from 160 to 240 the mean pressure ratio is .03994. Roughly 33% of the energy sits above three times the mean smoothed density. By s=560–640 that fraction falls below .004% on both grids. The angular kinetic and gradient share reaches about 60% while w rises to .25805 on 32³ and .25734 on 48³. Suppress transverse seeds with identical radial initial data and the 32³ result is .10573 with 8.68% still concentrated. Neither late result reaches the predeclared radiation interval. A density mask alone cannot establish oscillon identity or lifetime.
+
+The **first descent from near the hilltop fails spatial convergence**. Changing 32³ to 48³ shifts w by .0472 against a tolerance of .03. The larger box first crosses the gradient threshold at 2265.75/m, later than the entire original window. The homogeneous expansion by then is only about 1.4×10⁻⁷ e-fold. These tests cannot select a late cosmological history. The half-energy experiment assumes a prepared state that the first trajectory may never reach.
+
+## What the common action explains and where it fails
+
+1. [Instability](logband/README.md). The first frozen radial band runs from zero to κ≈.5447251 at half energy. Including the tested charged logarithm and the scalar metric correction in a radial truncation still forces failure of linear evolution by 19 vacuum or 37 energy-limited arbitrary-state returns. These bounds are independent of the lattice seed realization.
+2. [Pressure](analytic.md). For a stationary ray with 0≤r≤1.5, ē−3p̄≥44 V̄/65. The two-component generalization exhibits the signed bending term needed to evade it. A null angular wave gives w=1/3 and no spontaneous two-particle collision invariant. Opposite waves at m/2 can return energy resonantly to the radial mode. [Charge minimization](charge/README.md) rules out conventional absolutely stable localized Q-balls in the broken global model.
+3. [Energy transfer](drain/README.md). A prescribed periodic core losing energy through single-insertion fermion and partner emission has Γ/H₀<.006310. At most 7.531% can start as persistent dust of that kind if the rest converts immediately and the inherited expansion gate holds. Masked energy is not this fraction. [Visible scattering](visible/README.md) gives a fast possible parton feedback but no controlled thermalization rate. A [positive gapped reservoir](spectral/README.md) accepts over 99% of the work and retains the light pole while losing the narrow radial resonance. A finite quadratic rival still redshifts like dust. No channel demonstrated prompt visible radiation with all cold and gauge requirements.
+4. [Expansion](pressure/README.md). Dust through a density drop of 10⁸ violates the inherited expansion tolerance. Its [local tilt](cmb/README.md) is .96777 compared with .96529 for prompt radiation. The conditional radiation/slow Bayes factor is 1.013 or 1.807 with fixed power included. Replacing the slow pressure prior by equal weight on the three first-descent resolutions gives .879 or .985, using the same log-uniform duration prior. The [additional stresses](supplement.log) expose the resolution dependence. Neither the data compression nor the short simulation determines the duration.
+5. [Tensor record](detectors/README.md). The strongest first-descent frequency shell shifts from 52.6 to 86.8 MHz when the time step is halved. Its prompt Ωh² is of order 10⁻²⁴ per log interval. Source switch-off, volume, grid and transfer history remain unresolved. This is a conditional target, not a detection forecast.
+
+The primary aim is unification. No claim of experimentally established new physics follows. Duration and length remain separately calibrated, and fundamental metrics with identical records survive in every sector. Manuscript held.

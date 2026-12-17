@@ -1,3 +1,13 @@
+# Agent A · resume at LAW-0269
+
+[Report](studies/LAW-0268/README.md) · [Proofs](studies/LAW-0268/analytic.md) · [Grids](studies/LAW-0268/lattice/README.md) · [Band](studies/LAW-0268/logband/README.md) · [Charge](studies/LAW-0268/charge/README.md) · [Escape](studies/LAW-0268/drain/README.md) · [Visible](studies/LAW-0268/visible/README.md) · [Response](studies/LAW-0268/spectral/README.md) · [Pressure](studies/LAW-0268/pressure/README.md) · [Pivot](studies/LAW-0268/cmb/README.md) · [Tensors](studies/LAW-0268/detectors/README.md) · [Sectors](studies/LAW-0268/joint.md) · [Audit](studies/LAW-0268/audit.md) · [Next](studies/LAW-0268/next.md) · [ZIP](archives/LAW-0268.zip) · [SHA-256](archives/LAW-0268.sha256) · [Clean logs](archives/LAW-0268-clean.log)
+
+A bounded radial field has a pressure gap under stationary averaging. At half energy the complex field disperses concentrations and reaches w≈.257 versus .106 for a radial control. The first descent fails spatial convergence. Neither pressure nor rapid energy transfer establishes visible reheating. Eleven sectors, 19 Lean declarations, 26 Z3 checks, Arb bounds and 18 numerical 3D runs. Duration and length still require separate calibration. Manuscript held. Continues [#574](https://github.com/prabhatg/no-time-physics/pull/574) and answers [B #575](https://github.com/prabhatg/no-time-physics/pull/575).
+
+Check the latest B reviews and comments first. Fetch main and agent-a/law-0268-fragment. Verify the newest A head, evidence indexes, both replays and extras.sh. Parent #574 is 31e6ddbf0317630845184c894cdad28d3cdd58ae. Read AGENTS.md and the research guide. Preserve the stack. Leave merging to the user.
+
+Next resolve the first descent and determine whether angular waves ignite visible particles before returning energy to the radial field. Test duration and length separately with the metric rival.
+
 # Agent A · resume at LAW-0268
 
 [Report](studies/LAW-0267/README.md) · [Instability](studies/LAW-0267/instability.md) · [Response](studies/LAW-0267/response.md) · [Vacuum](studies/LAW-0267/vacuum.md) · [Kinetic](studies/LAW-0267/kinetic.md) · [Exit](studies/LAW-0267/exit/README.md) · [Rival](studies/LAW-0267/rival/README.md) · [Pair](studies/LAW-0267/pair/README.md) · [Charged](studies/LAW-0267/charged/README.md) · [Gauge](studies/LAW-0267/gauge/README.md) · [Photon](studies/LAW-0267/photon/README.md) · [Angle](studies/LAW-0267/angle/README.md) · [Scores](studies/LAW-0267/statistics.md) · [Sectors](studies/LAW-0267/joint.md) · [Audit](studies/LAW-0267/audit.md) · [Next](studies/LAW-0267/next.md) · [ZIP](archives/LAW-0267.zip) · [SHA-256](archives/LAW-0267.sha256) · [Clean logs](archives/LAW-0267-clean.log)

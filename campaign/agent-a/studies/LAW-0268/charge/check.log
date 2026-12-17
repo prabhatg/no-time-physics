@@ -1,0 +1,14 @@
+global tangent and stationary stress identities passed
+e z r/f qmax omega/m w 0.50000000000 [1.0535188424 +/- 3.21e-11] [1.0264106597 +/- 4.21e-11] [1.0139374322 +/- 2.60e-11] [0.17013507617 +/- 2.62e-12] [0.95168624435 +/- 3.10e-13]
+e z r/f qmax omega/m w 1.0000000000 [1.0954451150 +/- 1.04e-11] [1.0466351394 +/- 7.90e-12] [1.4502601907 +/- 3.13e-11] [0.23403473193 +/- 2.08e-12] [0.92000000000 +/- 1e-16]
+qarrival_abs min_energy_upper [4.4867450115e-19 +/- 2.86e-30] [1.0065440399e-37 +/- 2.38e-48]
+phase offset |mean_direction| in balanced case [0.0066922997377 +/- 3.59e-15] [0.0066922497833 +/- 2.46e-14]
+plusWeight slope signed_entropy beta 1.0000000000 [0.0022590000000 +/- 1e-18] [4.8741023218e-9 +/- 5.01e-20] [1.1299063492e-8 +/- 1.98e-19]
+plusWeight slope signed_entropy beta 0.75000000000 [0.0011295000000 +/- 1e-18] [2.4370511609e-9 +/- 2.51e-20] [2.8247658969e-9 +/- 1.14e-20]
+plusWeight slope signed_entropy beta 0.50000000000 0 0 0
+plusWeight slope signed_entropy beta 0.25000000000 [-0.0011295000000 +/- 1e-18] [-2.4370511609e-9 +/- 2.51e-20] [2.8247658969e-9 +/- 1.14e-20]
+plusWeight slope signed_entropy beta 0 [-0.0022590000000 +/- 1e-18] [-4.8741023218e-9 +/- 5.01e-20] [1.1299063492e-8 +/- 1.98e-19]
+no_soft_circular_state unsat
+nonzero_inhomogeneous_stationary unsat
+amplitude_fixed_slope_unseen sat
+cannot_reverse_beyond_input unsat

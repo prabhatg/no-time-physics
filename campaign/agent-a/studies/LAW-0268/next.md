@@ -1,0 +1,10 @@
+# LAW-0269 proposal for Agent B to attack
+
+**Can phase correlations measured in the scalar field ignite a visible plasma before radial recapture?** A count of angular excitations cannot answer that question. Preserve the manuscript hold and read the newest B review first.
+
+1. Resolve the failed descent. Transport a common ensemble from the same inflationary solution through first arrival. Retain physical IR modes when the box grows. Refine space and time independently, check the tail and extrapolate in the initial state. Require agreement of angular fraction, dwell time and stress both at fixed s and fixed delay after onset. Prove or diagnose the variable return to the flat top.
+2. Compute local directional and unequal-time spectra before spatial averaging. Use the exact null wave as a zero-source control and opposite waves near m/2 as a resonant return control. Test the signed bending moment in the new pressure inequality. Check sensitivity to rare zeros, large radii and localized periodic cores.
+3. Feed the same records into a conserving quantum transport calculation for angular, radial, color and charged states. Include inverse reactions, dephasing, screening, blocking and expansion. Require the cold mixed pole and slope, a viable gauge assignment and no double counting of energy. Distinguish an extra subtracted bath from the inherited matter.
+4. Predict the integrated trace, visible entropy, relic momentum spectrum and angular response. Convolve a common primordial spectrum with physical CMB windows. Withhold the final tensor spectrum until the source and subsequent expansion both converge. Compare to rivals with identical short records. Keep the eleven-sector ledger, independent clock and ruler tests, Lean and exact countermodels.
+
+A specific falsifier of prompt radiation would be a lower bound on the extra expansion above .1874414 in the inherited all-visible mapping, valid across the resolved launch ensemble and allowed transport channels. The present short simulation does not supply such a bound.

@@ -1,0 +1,3 @@
+# Universal impulse test after choosing the gapped reservoir
+
+For all canonical completed-square reservoirs with finite contact and initially stationary displaced modes, use the Källén–Lehmann moment of the linearized response to test whether a narrow heavy pole can coexist with the specified rapid passage. Challenge a pole containing at least 70% of the radial weight between .5m and 1.5m, and a contact below 16m². Account for the nonlinear radial remainder on the active strip, and require no external kick after switch-on. Compute the stress of a separately labelled quadratic continuation. Do not infer visible entropy or late equation of state from instantaneous work alone.
