@@ -1,0 +1,9 @@
+<S^2>/(EB/3)=1.0010  <S^4>/(5(EB)^2/9)=1.0020
+Mx == -(B1^2+B2^2): True
+S+ == (B2^2-B1^2)/2: True  S- == S+: True
+<Mx>^2/(12<S^2>) = 0.9994   (A's Wick inequality saturated if 1)
+<Mx>^2/(4 E B) = 1.0000
+RMS(S+)/|<Mx>| = 0.2888  (exact 1/sqrt(12)=0.2887)
+s=1 residuals: {gamma + k + mu, gamma - k} -> solve: [{gamma: -mu/2, k: -mu/2}]
+s=-1 residuals: {-gamma - k + mu, -gamma + k, gamma - k, gamma + k - mu} -> solve: [{gamma: mu/2, k: mu/2}]
+S+ = E+.B+ = 0 ;  S- = 0 ;  Mx = s*(a(t)**2*cos(k*z)**2 + g(t)**2*sin(k*z)**2)
