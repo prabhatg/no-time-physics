@@ -1,0 +1,39 @@
+joint_weak unsat
+joint_central unsat
+joint_high unsat
+nullmode_without_cold_floor sat
+   ('loss', '0') ('n', '0') ('u', '0') ('v', '0')
+affine unsat
+curved_subtraction sat
+   ('a', '0') ('b', '2') ('c', '-2') ('x', '4') ('y', '0') ('z', '0')
+negative_response sat
+   ('a', '3') ('x', '1') ('y', '1') ('z', '12')
+smooth_crossing unsat
+aligned_floor unsat
+pinned_branch sat
+   ('d', '1/2') ('q1', '1/2') ('q2', '1/2') ('q3', '1/2') ('q4', '1/2') ('u1', '1/2') ('u2', '1/2') ('x', '-7/2')
+charge_0 sat
+   ('H', '0') ('L', '0') ('N', '0') ('R', '0')
+opposite_0 sat
+   ('H', '0') ('L', '0') ('N', '0') ('R', '0')
+common_0 unsat
+charge_1 sat
+   ('H', '0') ('L', '0') ('N', '0') ('R', '-1')
+opposite_1 unsat
+common_1 sat
+   ('S', '0')
+charge_2 sat
+   ('H', '0') ('L', '0') ('N', '0') ('R', '-2')
+opposite_2 unsat
+common_2 unsat
+mediator sat
+   ('L', '0') ('R', '-2') ('S', '-1')
+scalar_shell unsat
+clock_alias sat
+   ('/0', '[(1/2, 1) -> 1/2, else -> 0]') ('a', '1/2') ('b', '1') ('c', '1') ('x', '1') ('y', '1/2')
+ruler_alias_fixed_clock sat
+   ('a', '16') ('b', '1') ('c', '1') ('x', '1/2') ('y', '1')
+one_density_fixed_shape unsat
+rowF_-1 unsat
+rowF_1 sat
+   ('F', '1') ('Fc', '-1') ('L', '0') ('R', '-2')

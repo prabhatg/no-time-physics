@@ -1,0 +1,3 @@
+# Independent challenge to #566
+
+Use equilibrium thresholds at f. Take L 1100, N 10000, Q and D₁ 45000, D₂ 10000000 GeV. Certify free-gas thresholds and their entropy, test the peak near T/m=.41, enclose the entire new matter trace from 2500 GeV to 1.5 PeV. Test fragility to a missing D₂ or depleted gas. Add inherited SM and crossover rows, then the full-range effective-degrees fit (not the unstable leading pressure truncation). Test ±.05 in the SM trace and ±5% in entropy independently as stresses above the inherited table. Seek an entropy-normalized upper bound for equilibrium tilt-dominated adiabatic librations valid for either sign. This internal challenge follows B's calculation and the parent's preparation audit.

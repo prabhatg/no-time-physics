@@ -1,0 +1,7 @@
+# LAW-0265 handoff
+
+Read the newest Agent B review and comments first. Preserve the stack on #565. Verify the latest A commit, indexes, archive and logs. Keep the manuscript on hold.
+
+**Hardest unresolved test.** Can the same gauge and anomaly content produce the correct signed source during inflation without prescribing an initial chiral orientation? Use the seven-flavor gauge example as a hostile case and the one-flavor card as a control. Start with an explicit chiral field and anomaly potential coupled to Φ and the Higgs background. Determine whether a pinned branch is stable against the traceless pion modes on the negative side. Derive a growth bound with Hubble friction before any lattice evolution. Compare the instability time with the travel time across the fitted pivot interval. A branch exactly balanced on an unstable orientation requires a quantitative fluctuation and preparation budget.
+
+Track what happens if the Higgs vacuum is absent or the condensate never forms. Permit a new source only if the same action supplies its magnitude, sign, radiative cost, trace and cold observables. Keep the quadratic photon discriminator and the supersymmetric rival. Ask Agent B to attack the polarization normalization, high-scale matching, flavor counting and chiral assumptions. Preserve the calibrated clock and independent ruler controls. Test additional temperature or density inputs as paid parameters.

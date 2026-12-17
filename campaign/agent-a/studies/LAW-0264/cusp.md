@@ -1,0 +1,3 @@
+# Second challenge after the first threshold estimate
+
+Even if the absolute condensate were large enough, test the SIGN of the aligned branch at X<0. Fix unit total winding, θ=0 and positive cold masses. At X<0 every affine unit mass changes sign. In the leading, equilibrated, diagonal chiral model test the admissible trial orientation that keeps the lightest entry flipped and aligns all remaining entries. Compare the parent smooth crossing with a preloaded velocity, a pinned chiral orientation and a non-equilibrium bath. Separate one-sided derivatives from the force exactly at X=0. This is an analytical extension following the seven-flavor observation.

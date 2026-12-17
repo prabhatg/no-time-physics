@@ -1,0 +1,44 @@
+n2 generic linear missing w+1 unsat
+n2 generic linear missing w-1 unsat
+n2 quadratic onset allowed sat
+n2 unique linear plus cubic path sat
+n2 multiple bare nulls sat
+n2 all matrices blocked unsat
+size 2 canonical labelled
+all 35 85
+one_null 14 40
+w1 6 16
+w1_one_null 4 12
+w2_one_null 3 8
+w1_forced_linear 4 12
+w1_unique_linear 2 8
+w1_cubic_path 2 8
+w1_multiple_linear 2 4
+n3 generic linear missing w+1 unsat
+n3 generic linear missing w-1 unsat
+n3 quadratic onset allowed sat
+n3 unique linear plus cubic path unsat
+n3 multiple bare nulls sat
+n3 all matrices blocked unsat
+size 3 canonical labelled
+all 126 1001
+one_null 30 330
+w1 19 189
+w1_one_null 9 105
+w2_one_null 6 60
+w1_forced_linear 9 105
+w1_unique_linear 0 0
+w1_cubic_path 7 99
+w1_multiple_linear 9 105
+nonzero affine cancellation sat
+ordered nonzero coefficients 1 2 3 4
+2x2 both paths cubic with bare pair unsat
+full determinant t*(delta*q*t - delta - 2*q*t) projected derivative delta/2
+cold singular values 0.43100246894 0.79366398617 5.8467370686
+small real-ray comparison
+delta 0 ray 1/10 light/t 0.01012298778
+delta 0 ray 1/100 light/t 0.0001000124981
+delta 0 ray 1/1000 light/t 1.000001250e-6
+delta 1/100 ray 1/10 light/t 0.01513309027
+delta 1/100 ray 1/100 light/t 0.005100134783
+delta 1/100 ray 1/1000 light/t 0.005001001226

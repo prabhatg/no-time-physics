@@ -1,0 +1,23 @@
+D(t) -752500*t**3*(t**2 - 2) winding 1
+cold log derivative 1
+singular origin [0, 5, 10, 10, 10, 10, 10]
+cold characteristic (lambda - 1)*(lambda**2 - 15*lambda + 25)*(lambda**4 - lambda**3 - 401*lambda**2 + lambda + 30100)
+singular cold 1.0 1.9098300562505 9.7726965388218 10.270790509672 13.090169943749 16.584203169895 18.082297140745
+light second derivative at 1 -800/297 det-normalized second derivative at 1 -8
+singular numerical 1/10 0.002979590803 4.950490243 9.498100929 9.581611413 10.04950976 10.47919185 10.59270177
+singular numerical 1/2 0.2857892217 3.964466094 8.674675786 8.674675786 11.03553391 12.87473643 13.58894721
+singular numerical 9/10 0.8867156621 2.35218493 9.34375391 9.777662884 12.64781507 15.79816466 17.14535797
+singular numerical 11/10 1.086651103 1.458477013 10.29244897 10.82449553 13.54152299 17.38720778 19.03260324
+singular numerical 119/100 1.046125195 1.142879036 10.82840314 11.36619233 13.95387481 18.12278468 19.89769485
+five-state shortcut signed root inside (0,1/2), fails gap
+dim N P L 5 404 60600 404*(p + 50)/(p + 100)**2
+dim N P L 2 50 8750 50*(p - 50)/((p + 25)*(p + 100))
+dim N P L 7 454 69350 2*(227*p**2 + 16400*p + 127500)/((p + 25)*(p + 100)**2)
+positive by coefficients 454*p**3 + 32800*p**2 + 255000*p p**3 + 225*p**2 + 15000*p + 250000
+positive by coefficients 69350*p**2 + 6555000*p + 113500000 p**3 + 225*p**2 + 15000*p + 250000
+positive by coefficients 9048750*p**2 + 926750000*p + 17337500000 p**3 + 225*p**2 + 15000*p + 250000
+extra one-loop delta inverse couplings -10.37434942 -17.29058237 0.0
+C/H² at mu=10m 4673011497.8171 slope 6834520211.8394 zero mu [GeV] 7814.8594664506
+independent numerical CW 4673011497.8171
+mass error bound and residual bracket in H² 10000000.0 1.202142309 245940.319611 251574.953859
+mass error bound and residual bracket in H² 37123000.0 0.3238268215 3395920.16125 3466997.5314
