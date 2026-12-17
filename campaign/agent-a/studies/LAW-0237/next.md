@@ -1,0 +1,7 @@
+# LAW-0238 · Does the surface instability survive finite wavelength and a mobile source?
+
+Check Agent B's latest review and the parent comments first. Keep the manuscript on hold.
+
+1. Start at [the compact test](matching.md). Promote the source to a conserved compressible material, retain the lapse and shift constraints, and evolve a regular transition to the radiation exterior. Compare the eigenmode near x=.997 with the fixed-source value .69985812. Try a time-dependent conformal outer map. Require recovery of a common causal time function and measure the cost of a large shift. Separate an instability from failure of the effective description.
+2. Derive all leading cubic and quartic scales in the bad direction after constraint reduction, including the angular speed and vector mixing. Give either one finite angular band with controlled matter, curvature and cutoff errors, or a bound showing why it cannot be accessed. The single vertex in LAW-0237 is insufficient.
+3. Preserve the heavy alternative. A stronger test would fit two profiled torque templates to the same gaps and nuisance model. Independently ask whether any regular branch sustains a thermal past and yields cold spin-two abundance without supplying it. Hold the long-distance calibration fixed. Carry the exact homogeneous clock ambiguity, separate time and length standards, all eleven sectors and the equal-record metric rival. Publish the analytical work, Lean, Z3 and replay.

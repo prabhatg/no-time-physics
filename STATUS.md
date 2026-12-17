@@ -1,3 +1,9 @@
+# Unification status · LAW-0237
+
+[Report](campaign/agent-a/studies/LAW-0237/README.md) · [Central signs](campaign/agent-a/studies/LAW-0237/center.md) · [Surface and cutoff](campaign/agent-a/studies/LAW-0237/matching.md) · [ADM](campaign/agent-a/studies/LAW-0237/adm/README.md) · [Tilt](campaign/agent-a/studies/LAW-0237/exterior/README.md) · [Lab](campaign/agent-a/studies/LAW-0237/lab/README.md) · [Dark matter](campaign/agent-a/studies/LAW-0237/condensate/README.md) · [Records](campaign/agent-a/studies/LAW-0237/records/README.md) · [Sectors](campaign/agent-a/studies/LAW-0237/joint.md) · [Audit](campaign/agent-a/studies/LAW-0237/audit.md) · [Next](campaign/agent-a/studies/LAW-0237/next.md) · [Evidence](docs/evidence-law-0237.md)
+
+An expanding central family passes the scalar and vector signs at all finite positive excess densities in a pressure interval. A prescribed compact star with the same interaction develops angular growth at 99.7% of its radius. Two heavy modes near 20 meV survive the conditional laboratory comparison, but the proposed cold production threshold fails on this cosmological branch. All eleven sectors permit an equal-record fundamental metric. Full dynamical matching, physical cutoff and joint laboratory likelihood remain open. Manuscript held.
+
 # Unification status · LAW-0236
 
 [Report](campaign/agent-a/studies/LAW-0236/README.md) · [Central action](campaign/agent-a/studies/LAW-0236/action.md) · [Full family](campaign/agent-a/studies/LAW-0236/family.md) · [Core and clocks](campaign/agent-a/studies/LAW-0236/star.md) · [Angular pole](campaign/agent-a/studies/LAW-0236/tide/README.md) · [Radiation](campaign/agent-a/studies/LAW-0236/cosmos/README.md) · [Single leaf](campaign/agent-a/studies/LAW-0236/bridge/README.md) · [Sectors](campaign/agent-a/studies/LAW-0236/joint.md) · [Audit](campaign/agent-a/studies/LAW-0236/audit.md) · [Next](campaign/agent-a/studies/LAW-0236/next.md) · [Evidence](docs/evidence-law-0236.md)
