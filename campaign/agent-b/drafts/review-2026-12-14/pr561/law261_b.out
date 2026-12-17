@@ -1,0 +1,29 @@
+f=1.511520e+09 GeV, eps=2.5342e-10, W=1601.48 GeV, m_sigma=9059.3 GeV
+D0/G^4=1.000000000000  K=1.5496e+09  closed form pi*sqrt3*M/(sqrt32 f)=1.5496e+09  2KH/m=0.196350 pi/16=0.196350
+Gam/H=5.640e-03 (narrow line width ~Gam/m=3.573e-13) -> stimulated rate/m ~ (pi/16)/eps_line
+g=106.75: m_tilt/H = 7495.4*sqrt(c); c_min for m/H=1: 1.78e-08
+g=75.00: m_tilt/H = 8942.2*sqrt(c); c_min for m/H=1: 1.25e-08
+g=17.25: m_tilt/H = 18645.8*sqrt(c); c_min for m/H=1: 2.88e-09
+  c=1e-3: m/H=237 (g=106.75)
+  c=1e-2: m/H=750 (g=106.75)
+  c=1e-1: m/H=2370 (g=106.75)
+  c=0.01: chi=tilt at T=1.129 GeV
+  c=0.1: chi=tilt at T=0.932 GeV
+  c=0.3: chi=tilt at T=0.850 GeV
+  c=1: chi=tilt at T=0.769 GeV
+  m/H=240: lag amplitude <= 2.73e-05 rad -> relic <= 4.3e-13 of DM (lag treated as free amplitude; true value exponentially smaller)
+  m/H=750: lag amplitude <= 2.79e-06 rad -> relic <= 4.5e-15 of DM (lag treated as free amplitude; true value exponentially smaller)
+  theta shift in lab 5 g/cc: 1.7e-22
+  theta shift in NS core 1e15 g/cc: 3.4e-08
+m_a=3.7712 meV, nu=0.912 THz
+  string scenario, full-DM mass 0.040 meV -> fraction 0.005
+  string scenario, full-DM mass 0.18 meV -> fraction 0.029
+  string scenario, full-DM mass 0.45 meV -> fraction 0.084
+  string scenario, full-DM mass 1.0 meV -> fraction 0.213
+  post-inflation misalignment fraction ~ 2.67e-03
+  T=1e+04: Gamma_ag/H ~ 8.4e-02 (order of magnitude, alpha_s=.03, unit coefficient)
+  T=1e+06: Gamma_ag/H ~ 8.4e+00 (order of magnitude, alpha_s=.03, unit coefficient)
+SM: mismatch -5.58 at 10^13.01
+lone Dirac (3,1,-1/3) at 60 TeV: -7.92 at 10^12.72
+Dirac doublet (1,2,1/2) at 1100 GeV: -2.51 at 10^13.39
+Dirac doublet (1,2,1/2) at 60000 GeV: -3.05 at 10^13.33
