@@ -1,0 +1,52 @@
+diag_max unsat
+width unsat
+clears sat
+same_mass sat
+kinetic_null unsat
+determinant unsat
+signed_gate unsat
+mirrorequal unsat
+mirrorcold sat
+mirrorsmall sat
+freeequal unsat
+freecold sat
+freesmall sat
+isolated unsat
+colder sat
+filled unsat
+noBsource unsat
+equalAsymmetry sat
+untied sat
+thermal_moving unsat
+barrier unsat
+units sat
+160 threshold_free_mirror [0.30000000000 +/- 1e-16] [0.90500086717 +/- 6.67e-13] [0.96127635540 +/- 9.68e-13]
+160 threshold_free_mirror [0.10000000000 +/- 1e-16] [0.96619250029 +/- 3.74e-12] [0.98675006119 +/- 4.76e-12]
+160 threshold_free_mirror [0.060000000000 +/- 1e-17] [0.97943743257 +/- 4.83e-12] [0.99200767760 +/- 1.98e-12]
+160 m diagMax diagDeltaFloor rot rotV rotDelta [9020.3548508 +/- 4.52e-8] [5.0193864167 +/- 1.52e-11] [0.56892369522 +/- 4.92e-12] [260.63819818 +/- 1.36e-9] [0.99616809032 +/- 2.12e-12] [0.011039102000 +/- 1.19e-13]
+160 barrier_Gamma_over_A required_fraction_gg seedEnergyFraction [8.8053551002e-5 +/- 2.93e-16] [0.00045397402450 +/- 2.33e-15] [0.14107384046 +/- 2.80e-12] [6.3461656816e-7 +/- 2.18e-18]
+160 gPhoton gap n1 n2 [1e-12 +/- 6.78e-14] [6e+1 +/- 2.22] [3.7712041435e-12 +/- 2.38e-23] [5.3332880462e-12 +/- 4.90e-23]
+160 LambdaRatio neededInverseCouplingShift [1.2324049484 +/- 6.72e-12] [0.29932389941 +/- 4.10e-12]
+160 Q eta shell tau_s 6000.0000000 [2.4957042673e-7 +/- 1.08e-19] [0.10707347907 +/- 1.47e-12] [5.5142239565e-11 +/- 4.58e-22]
+160 Q eta shell tau_s 90000.000000 [1.6638024573e-8 +/- 1.25e-19] [1.6061025602 +/- 1.49e-11] [3.6761493044e-12 +/- 3.62e-23]
+160 Q eta shell tau_s [1511519.8709 +/- 4.16e-5] [9.9067317408e-10 +/- 1.44e-21] [26.973955248 +/- 2.55e-10] [2.1888791790e-13 +/- 2.61e-24]
+256 threshold_free_mirror [0.30000000000 +/- 1e-16] [0.90500086717 +/- 6.67e-13] [0.96127635540 +/- 9.68e-13]
+256 threshold_free_mirror [0.10000000000 +/- 1e-16] [0.96619250029 +/- 3.74e-12] [0.98675006119 +/- 4.76e-12]
+256 threshold_free_mirror [0.060000000000 +/- 1e-17] [0.97943743257 +/- 4.83e-12] [0.99200767760 +/- 1.98e-12]
+256 m diagMax diagDeltaFloor rot rotV rotDelta [9020.3548508 +/- 4.52e-8] [5.0193864167 +/- 1.52e-11] [0.56892369522 +/- 4.92e-12] [260.63819818 +/- 1.36e-9] [0.99616809032 +/- 2.12e-12] [0.011039102000 +/- 1.19e-13]
+256 barrier_Gamma_over_A required_fraction_gg seedEnergyFraction [8.8053551002e-5 +/- 2.93e-16] [0.00045397402450 +/- 2.33e-15] [0.14107384046 +/- 2.80e-12] [6.3461656816e-7 +/- 2.18e-18]
+256 gPhoton gap n1 n2 [1e-12 +/- 6.78e-14] [6e+1 +/- 2.22] [3.7712041435e-12 +/- 2.38e-23] [5.3332880462e-12 +/- 4.90e-23]
+256 LambdaRatio neededInverseCouplingShift [1.2324049484 +/- 6.72e-12] [0.29932389941 +/- 4.10e-12]
+256 Q eta shell tau_s 6000.0000000 [2.4957042673e-7 +/- 1.08e-19] [0.10707347907 +/- 1.47e-12] [5.5142239565e-11 +/- 4.58e-22]
+256 Q eta shell tau_s 90000.000000 [1.6638024573e-8 +/- 1.25e-19] [1.6061025602 +/- 1.49e-11] [3.6761493044e-12 +/- 3.62e-23]
+256 Q eta shell tau_s [1511519.8709 +/- 4.16e-5] [9.9067317408e-10 +/- 1.44e-21] [26.973955248 +/- 2.55e-10] [2.1888791790e-13 +/- 2.61e-24]
+Qp V W U entropy minStep peakT ratio etaMirrorForEqualCounts emittedEntropyRatio 1511520 1.1000937 4.786076e-06 0.010305191 1.0843328 0 588544.36 0.04567068 9.0278848e-07 9.5260409e-05
+DeltaAdded Delta conditional_logL_vs_SM 0 0.0268041633 -0.3708324573
+DeltaAdded Delta conditional_logL_vs_SM 0.03 0.0568041633 -0.856297325
+DeltaAdded Delta conditional_logL_vs_SM 0.1 0.1268041633 -2.278304881
+DeltaAdded Delta conditional_logL_vs_SM 0.3 0.3268041633 -8.572588572
+Qp V W U entropy minStep peakT ratio etaMirrorForEqualCounts emittedEntropyRatio 90000 0.57360444 0.54061697 0.0052268082 1.295634 -1.0561552e-11 582417.93 0.98530184 8.9906393e-11 0.95655044
+DeltaAdded Delta conditional_logL_vs_SM 0 7.044964706 -2140.552762
+DeltaAdded Delta conditional_logL_vs_SM 0.03 7.074964706 -2158.438625
+DeltaAdded Delta conditional_logL_vs_SM 0.1 7.144964706 -2200.461561
+DeltaAdded Delta conditional_logL_vs_SM 0.3 7.344964706 -2322.758498
