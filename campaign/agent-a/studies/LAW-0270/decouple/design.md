@@ -1,0 +1,3 @@
+# Is there a last crossing in the equilibrium rate proxy?
+
+Reconstruct the heavy-only Maxwell–Boltzmann collision integrals of LAW-0269 with independent Arb enclosures. Require opposite signs within ±1 GeV of the two previously numerical decoupling temperatures, 4968.26 and 4945.82 GeV. Seek a proof of uniqueness or an explicit exception over 1–537 TeV. Test extension to the L doublet and hard light estimate, and hostile high-temperature continuation. Decompose gρ, gₛ at the crossing by mass and statistics. Use the calibrated Hubble law, masses, visible content and thermal shapes of the earlier proxy. No thermal initial condition follows from a sign test.

@@ -1,0 +1,3 @@
+# Pulse stress
+
+Adopt a spatially uniform Sauter electric pulse in the Abelian Y direction, at fixed peak energy fraction ξ. Scan ξ=10⁻¹⁶ through 10⁻⁸ at e=.5 in selected decades. Take τ=2/m or 8/m. Evaluate exact Dirac mode occupation and final energy, independently verify selected modes with the Dirac ODE, and compare to static tunnelling and a null wave. Check 1.1 TeV L and 30–100 TeV triplets. Energy in such an external pulse is not a separately additive visible source. Check plasma applicability by gauge quanta per logarithmic momentum shell and sensitivity to unknown coherence. Include magnetic survival limits and evaluate coefficients on shell as well as at small momentum. No supplied lattice result is used to select the scan.

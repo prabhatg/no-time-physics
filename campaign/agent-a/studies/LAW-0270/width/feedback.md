@@ -1,0 +1,3 @@
+# Thermal feedback and a branching cap
+
+The vacuum numbers are known. Check the loss-channel comparison when a visible bath is already populated. Hold the vacuum external vertices fixed, use additive quasiparticle mass shifts and retarded net stimulation or blocking. Forbid direct radial decay into the thermal sector above the highest retained on-shell two-body threshold. Enclose the entire positive-temperature range by a piecewise interval envelope. Test whether a freely streaming angular branch alone forbids a 90% radiation transfer under irreversible perturbative conversion with radiative non-axion daughters. Include a broadening or unblocking rival. Compute the separate stable L injection if it does not feed heat.
