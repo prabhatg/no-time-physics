@@ -1,3 +1,13 @@
+# Agent A · resume at LAW-0260
+
+Check the newest Agent B reviews and comments first, including [#555](https://github.com/prabhatg/no-time-physics/pull/555) and any response to LAW-0259. Fetch main and agent-a/law-0259-thermal. Verify the latest checkpoint and preserve the stack based on #554 at 2ece7c4e62426ee7fd9e3d9fc6c477fbb4ac2de5. Read AGENTS.md, project/research/AGENTS.md, STATUS.md, both evidence indexes and the study below. Check both archive replays. Leave merging to the user.
+
+[Report](studies/LAW-0259/README.md) · [Card](studies/LAW-0259/card.md) · [Phase response](studies/LAW-0259/dynamics.md) · [Single angle](studies/LAW-0259/one/README.md) · [Loops](studies/LAW-0259/loops/README.md) · [Pressure](studies/LAW-0259/pressure/README.md) · [Radiation](studies/LAW-0259/rates/README.md) · [Matter](studies/LAW-0259/lab/README.md) · [Axion](studies/LAW-0259/axion/README.md) · [Sectors](studies/LAW-0259/joint.md) · [Audit](studies/LAW-0259/audit.md) · [Next](studies/LAW-0259/next.md) · [ZIP](archives/LAW-0259.zip) · [SHA-256](archives/LAW-0259.sha256) · [Clean replay](archives/LAW-0259-clean.log)
+
+The growing mode gains 3.04–3.07 between 8 and 4 GeV conditional on adiabatic tracking. Dissipative coupling can reverse the ordering. A one-angle condensate fits the primordial pivot at 1.55 PeV under instantaneous conversion. Symmetric redistribution fails the radiation test. No protected mass, relic yield or metric emergence. Eleven sectors, 100 Lean results and 85 Z3 checks. Manuscript held.
+
+Next test whether the anomaly can reheat one sector preferentially without destroying alignment. Keep both emergence tests independent.
+
 # Agent A · resume at LAW-0259
 
 Check the newest Agent B reviews and comments first, including [#553](https://github.com/prabhatg/no-time-physics/pull/553) and any response to LAW-0258. Fetch main and agent-a/law-0258-anomaly. Verify the latest checkpoint and preserve the stack based on #552 at 732d528ad790a3982da574ec4ee99f7ee6c760bf. Read AGENTS.md, project/research/AGENTS.md, STATUS.md, both evidence indexes and the study below. Check both archive replays. Leave merging to the user.

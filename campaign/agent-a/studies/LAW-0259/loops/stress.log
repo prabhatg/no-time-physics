@@ -1,0 +1,79 @@
+cold-insensitive sat
+sign-error sat
+global-erasure unsat
+gain-null unsat
+split unsat
+one-row sat
+two-rows unsat
+three-rows unsat
+extra sat
+four-rows unsat
+symbolic Cartesian Hessian and radial jets verified
+bits 160
+all-T universal c [3.579544177e-11 +/- 1.39e-21]
+.155 Y/chi, crit c, curvature GeV4, abs mass GeV [9.50634563e-9 +/- 7.01e-18] [2.38636278e-11 +/- 5.77e-20] [2.908697810e-14 +/- 8.63e-24] [1.444737982e-13 +/- 4.41e-23]
+1 Y/chi, crit c, curvature GeV4, abs mass GeV [1.19801524e-5 +/- 3.01e-14] [2.3851243e-17 +/- 1.45e-25] [3.6637168e-17 +/- 2.13e-25] [5.12744178e-15 +/- 8.59e-24]
+6 Y/chi, crit c, curvature GeV4, abs mass GeV [0.00497480924 +/- 6.01e-12] [1.42002480e-23 +/- 5.67e-32] [9.05776187e-21 +/- 4.39e-30] [8.06213819e-17 +/- 2.89e-26]
+soft w,cold curvature GeV4,abs cold/6 signal [1.136056309e-17 +/- 1.14e-27] [-1.291979756e-25 +/- 2.48e-35] [1.426378585e-5 +/- 8.99e-15]
+cold leading |phi|, |eta| [4.464219032e-10 +/- 4.52e-20] [1.407503392e-20 +/- 4.60e-30]
+s=-1 hot correction/signal [-2.83724893e-18 +/- 2.75e-27]
+s=1 hot correction/signal [-2.82127314e-18 +/- 4.59e-27]
+G w,cold curvature GeV4,abs cold/6 signal [1.022450678e-8 +/- 2.30e-20] [-1.162781780e-16 +/- 1.77e-26] [12837.40726 +/- 7.24e-6]
+cold leading |phi|, |eta| [1.339265709e-5 +/- 4.65e-15] [1.266753052e-11 +/- 3.87e-21]
+s=-1 hot correction/signal [-2.55352404e-9 +/- 5.48e-18]
+s=1 hot correction/signal [-2.53914582e-9 +/- 3.93e-18]
+formal-heavy w,cold curvature GeV4,abs cold/6 signal [-5.280771439e-13 +/- 3.77e-23] [1.672279244e-18 +/- 4.13e-28] [184.623891 +/- 4.35e-7]
+s=-1 hot correction/signal [2.99394924e-11 +/- 6.50e-20]
+s=1 hot correction/signal [5.63052209e-11 +/- 7.25e-20]
+2 Y/chi, crit c, curvature GeV4, abs mass GeV [0.000137208186 +/- 3.01e-13] [9.3168979e-20 +/- 4.63e-28] [1.63907904e-18 +/- 3.27e-27] [1.08452542e-15 +/- 3.32e-24]
+weights [414.58323 +/- 3.12e-6] [-415.58323 +/- 3.12e-6] 1.000000000 0
+contrast GeV4,max abs per-row error GeV4,GeV2 [1.20437475e-11 +/- 4.40e-20] [1.44901751e-14 +/- 7.08e-23] [1.03980814e-26 +/- 9.28e-35]
+three match C[GeV4], c, e, cold mass GeV [5.82202073e-14 +/- 2.33e-23] [-3.7945522e-14 +/- 5.41e-22] [-7.6092800e-12 +/- 5.11e-20] [2.043980096e-13 +/- 3.04e-23]
+fit residual GeV4 [+/- 2.47e-23]
+fit residual GeV4 [+/- 2.22e-22]
+fit residual GeV4 [+/- 1.51e-19]
+fit residual GeV4 [-5.9097362e-13 +/- 5.13e-21]
+weights [10.1727475 +/- 6.77e-8] [-11.1720516 +/- 5.95e-8] [-0.00069590821 +/- 4.04e-12] 1.000000000
+contrast GeV4,max abs per-row error GeV4,GeV2 [2.9548681e-13 +/- 2.56e-21] [1.3223552e-14 +/- 3.00e-22] [9.489158e-27 +/- 5.07e-34]
+bits 256
+all-T universal c [3.579544177e-11 +/- 1.39e-21]
+.155 Y/chi, crit c, curvature GeV4, abs mass GeV [9.50634562e-9 +/- 7.01e-18] [2.38636278e-11 +/- 5.77e-20] [2.908697810e-14 +/- 8.63e-24] [1.444737982e-13 +/- 4.41e-23]
+1 Y/chi, crit c, curvature GeV4, abs mass GeV [1.19801524e-5 +/- 3.01e-14] [2.3851243e-17 +/- 1.45e-25] [3.6637168e-17 +/- 2.13e-25] [5.12744178e-15 +/- 8.59e-24]
+6 Y/chi, crit c, curvature GeV4, abs mass GeV [0.00497480924 +/- 6.01e-12] [1.42002480e-23 +/- 5.67e-32] [9.05776187e-21 +/- 4.39e-30] [8.06213819e-17 +/- 2.89e-26]
+soft w,cold curvature GeV4,abs cold/6 signal [1.136056309e-17 +/- 1.14e-27] [-1.291979756e-25 +/- 2.48e-35] [1.426378585e-5 +/- 8.99e-15]
+cold leading |phi|, |eta| [4.464219032e-10 +/- 4.52e-20] [1.407503392e-20 +/- 4.60e-30]
+s=-1 hot correction/signal [-2.83724893e-18 +/- 2.75e-27]
+s=1 hot correction/signal [-2.82127314e-18 +/- 4.59e-27]
+G w,cold curvature GeV4,abs cold/6 signal [1.022450678e-8 +/- 2.30e-20] [-1.162781780e-16 +/- 1.77e-26] [12837.40726 +/- 7.24e-6]
+cold leading |phi|, |eta| [1.339265709e-5 +/- 4.65e-15] [1.266753052e-11 +/- 3.87e-21]
+s=-1 hot correction/signal [-2.55352404e-9 +/- 5.48e-18]
+s=1 hot correction/signal [-2.53914582e-9 +/- 3.93e-18]
+formal-heavy w,cold curvature GeV4,abs cold/6 signal [-5.280771439e-13 +/- 3.77e-23] [1.672279244e-18 +/- 4.13e-28] [184.623891 +/- 4.35e-7]
+s=-1 hot correction/signal [2.99394924e-11 +/- 6.50e-20]
+s=1 hot correction/signal [5.63052209e-11 +/- 7.25e-20]
+2 Y/chi, crit c, curvature GeV4, abs mass GeV [0.000137208186 +/- 3.01e-13] [9.3168979e-20 +/- 4.63e-28] [1.63907904e-18 +/- 3.27e-27] [1.08452542e-15 +/- 3.32e-24]
+weights [414.58323 +/- 3.12e-6] [-415.58323 +/- 3.12e-6] 1.000000000 0
+contrast GeV4,max abs per-row error GeV4,GeV2 [1.20437475e-11 +/- 4.40e-20] [1.44901751e-14 +/- 7.08e-23] [1.03980814e-26 +/- 9.28e-35]
+three match C[GeV4], c, e, cold mass GeV [5.82202073e-14 +/- 2.33e-23] [-3.7945522e-14 +/- 5.41e-22] [-7.6092800e-12 +/- 5.11e-20] [2.043980096e-13 +/- 3.04e-23]
+fit residual GeV4 [+/- 2.47e-23]
+fit residual GeV4 [+/- 2.22e-22]
+fit residual GeV4 [+/- 1.51e-19]
+fit residual GeV4 [-5.9097362e-13 +/- 5.13e-21]
+weights [10.1727475 +/- 6.77e-8] [-11.1720516 +/- 5.95e-8] [-0.00069590821 +/- 4.04e-12] 1.000000000
+contrast GeV4,max abs per-row error GeV4,GeV2 [2.9548681e-13 +/- 2.56e-21] [1.3223552e-14 +/- 3.00e-22] [9.489158e-27 +/- 5.07e-34]
+opposite unsat
+both-positive unsat
+both-negative unsat
+zero-mode sat
+boundary unsat
+inversion unsat
+thermal abs relative s=-1 [3.117021420e-9 +/- 4.99e-19]
+thermal abs relative s=1 [4.697787513e-9 +/- 1.75e-19]
+thermal radial factor 0.2123371389
+phi and thermal GeV4 0.20876297702 9.6503757847e-33
+phi and thermal GeV4 0.62902608977 8.8212983946e-33
+phi and thermal GeV4 1.04642078287 7.3248487959e-33
+phi and thermal GeV4 1.46698235451 5.3838783326e-33
+phi and thermal GeV4 1.88381176077 3.3858758548e-33
+phi and thermal GeV4 2.30549200050 1.6107245270e-33
+phi and thermal GeV4 2.71950136800 4.4179486003e-34
