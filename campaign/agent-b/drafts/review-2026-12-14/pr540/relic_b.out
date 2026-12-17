@@ -1,0 +1,8 @@
+target rho_c/s = 4.374e-01 eV
+5 MeV: target cold/plasma 1.166e-07, A 3.05e-4 -> 2615x
+155 MeV: target 3.762e-09, A 9.22e-6 -> 2451x (g_rho/g_s not applied)
+Omega_c h^2 = 313, dark/baryon = 13995
+Delta N_eff from hidden/plasma .00408 at 5 MeV: 0.0251
+1 thermal vector(s) decoupled at g*=106.75: dNeff=0.05354
+2 thermal vector(s) decoupled at g*=106.75: dNeff=0.10709
+RMS S_c allowed 9.108e-06  dlnu bounds ['5.09e-08', '7.59e-08', '1.47e-07']
