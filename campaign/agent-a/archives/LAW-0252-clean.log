@@ -1,0 +1,12 @@
+LAW-0252.zip: OK
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Verified neutral polarization and conditional transfer
+Verified random route, leakage, timing entropy and slope checks
+Verified tilted release, geometric delay and finite-band transfer bounds
+LAW-0252 replay passed including Lean
+LAW-0252.zip: OK
+Partial replay, Lean compilation skipped.
+Verified neutral polarization and conditional transfer
+Verified random route, leakage, timing entropy and slope checks
+Verified tilted release, geometric delay and finite-band transfer bounds
+LAW-0252 replay passed --skip-lean

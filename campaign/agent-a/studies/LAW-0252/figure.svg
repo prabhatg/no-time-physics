@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 510" fill="#18304b" font-family="sans-serif" font-size="14"><title>Fluctuation suppression and the missing radiation</title><rect width="940" height="510" fill="#fbfcff"/>
+<text x="24" y="38" font-size="25">Reducing the anomaly does not guarantee energy delivery</text>
+<text x="24" y="67" font-size="16">Gaussian patches at fixed drive   /   4,096 samples   /   illustrative responses</text>
+<text x="75" y="112" font-size="18">Local fluctuation ratio R</text>
+<text x="522" y="112" font-size="18">Energy / target density at the endpoint</text>
+<text x="12" y="154.0" font-size="14">1</text>
+<path d="M75 150.0H417" stroke="#d6deea"/>
+<text x="12" y="222.0" font-size="14">0.1</text>
+<path d="M75 218.0H417" stroke="#d6deea"/>
+<text x="12" y="290.0" font-size="14">0.01</text>
+<path d="M75 286.0H417" stroke="#d6deea"/>
+<text x="12" y="358.0" font-size="14">0.001</text>
+<path d="M75 354.0H417" stroke="#d6deea"/>
+<text x="12" y="426.0" font-size="14">0.0001</text>
+<path d="M75 422.0H417" stroke="#d6deea"/>
+<text x="70" y="450" font-size="14">-3</text>
+<text x="184" y="450" font-size="14">-2</text>
+<text x="298" y="450" font-size="14">-1</text>
+<text x="412" y="450" font-size="14">0</text>
+<text x="146" y="472" font-size="14">Growth phase k(t − t₀)</text>
+<path d="M75 216.27920116199562H417" stroke="#666" stroke-dasharray="4 4"/>
+<text x="95" y="238" font-size="14">0.106 reference</text>
+<polyline stroke="#47596e" points="75.0,150.1 189.0,150.1 303.0,150.1 360.0,150.1 388.5,150.1 417.0,150.1" fill="none" stroke-width="2.7"/>
+<text x="524" y="160" font-size="14">Free</text>
+<rect x="500" y="148" width="13" height="13" fill="#47596e"/><rect x="632" y="145" width="242.8269527285" height="20" fill="#829bb4"/><rect x="874.8269527285" y="145" width="0.0" height="20" fill="#b7542f"/>
+<text x="882.8269527285" y="160" font-size="14">0.99</text>
+<polyline stroke="#136894" points="75.0,150.5 189.0,153.5 303.0,172.0 360.0,199.5 388.5,220.6 417.0,246.6" fill="none" stroke-width="2.7"/>
+<text x="524" y="205" font-size="14">Feedback 10</text>
+<rect x="500" y="193" width="13" height="13" fill="#136894"/><rect x="632" y="190" width="202.052155228" height="20" fill="#829bb4"/><rect x="834.052155228" y="190" width="8.273039509" height="20" fill="#b7542f"/>
+<text x="850.325194737" y="205" font-size="14">0.86</text>
+<polyline stroke="#028878" points="75.0,154.6 189.0,178.5 303.0,264.4 360.0,330.3 388.5,365.0 417.0,399.8" fill="none" stroke-width="2.7"/>
+<text x="524" y="250" font-size="14">Feedback 100</text>
+<rect x="500" y="238" width="13" height="13" fill="#028878"/><rect x="632" y="235" width="194.5068953485" height="20" fill="#829bb4"/><rect x="826.5068953484999" y="235" width="1.76195555193" height="20" fill="#b7542f"/>
+<text x="836.2688509004299" y="250" font-size="14">0.80</text>
+<polyline stroke="#724ba3" points="75.0,149.9 189.0,156.2 303.0,177.9 360.0,190.8 388.5,197.4 417.0,204.3" fill="none" stroke-width="2.7"/>
+<text x="524" y="295" font-size="14">Dirac 200</text>
+<rect x="500" y="283" width="13" height="13" fill="#724ba3"/><rect x="632" y="280" width="30.831523166500002" height="20" fill="#829bb4"/><rect x="662.8315231665" y="280" width="13.7231388861" height="20" fill="#b7542f"/>
+<text x="684.5546620526" y="295" font-size="14">0.18</text>
+<polyline stroke="#dd712e" points="75.0,150.1 189.0,150.0 303.0,151.8 360.0,158.6 388.5,163.6 417.0,169.2" fill="none" stroke-width="2.7"/>
+<text x="524" y="340" font-size="14">Dirac 400</text>
+<rect x="500" y="328" width="13" height="13" fill="#dd712e"/><rect x="632" y="325" width="92.50038190400001" height="20" fill="#829bb4"/><rect x="724.500381904" y="325" width="32.3673191415" height="20" fill="#b7542f"/>
+<text x="764.8677010455001" y="340" font-size="14">0.51</text>
+<polyline stroke="#b6394b" points="75.0,150.1 189.0,150.1 303.0,150.0 360.0,150.2 388.5,151.5 417.0,154.0" fill="none" stroke-width="2.7"/>
+<text x="524" y="385" font-size="14">Dirac 600</text>
+<rect x="500" y="373" width="13" height="13" fill="#b6394b"/><rect x="632" y="370" width="161.6221368685" height="20" fill="#829bb4"/><rect x="793.6221368685" y="370" width="36.700780920999996" height="20" fill="#b7542f"/>
+<text x="838.3229177895" y="385" font-size="14">0.81</text>
+<text x="542" y="420" font-size="14">Blue = fields     Orange = dissipated work</text>
+<text x="537" y="447" font-size="14">Dirac labels give carrier mass in GeV.</text>
+<text x="25" y="498" font-size="13">The dashed comparison assumes the earlier charge budget. Deposited work has no established visible branching fraction.</text>
+</svg>

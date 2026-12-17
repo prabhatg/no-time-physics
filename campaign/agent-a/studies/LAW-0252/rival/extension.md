@@ -1,0 +1,3 @@
+# Dynamical adversarial check after the fixed-field design
+
+Use the full homogeneous single standing mode in flat space. Try to prove ≥.99 R transferred by the first y=200 in the saturating model under a constant local friction coefficient .8 in units of √(2R)/Λ. At launch impose y=10⁻¹⁰ and d²−b²=r, d²+b²=1 with d positive displacement, b positive magnetic amplitude. Keep the external axial drive arbitrary within |μφ|≤2k. Charge any additional energy to the pump, check the zero-drive control and the undamped case. This explicitly grants approach to the electric phase, no claim of a completed cosmological solution.
