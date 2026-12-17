@@ -1,0 +1,3 @@
+# Long records after B #581
+
+Use the parent fine 48³, L=32 final fields and refine from the original seed at N=56 on the same box. For cost, switch to centered leapfrog in a local flat patch (H Δt < 10⁻⁶), compare step sizes 1/6 and 1/10 in mass units at N=48. Store every 160 units, through 20000. Record the actual Hamiltonian and zero-included and omitted J from the same shell prescription. Keep the parent 5% UV cut, require relative energy drift <.01 and agreement to .01 in block-mean J for an inference. Hold out the last quarter to test asymptotic extrapolation. Report any failure to identify a plateau. Include the dependence on starting window and prior, using block summaries to limit overcounting. No claim of observed data.
