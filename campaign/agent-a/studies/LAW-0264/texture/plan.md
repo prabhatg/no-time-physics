@@ -1,0 +1,3 @@
+# Unit winding is a statement about a light pair
+
+Check B #566 with independent preferred-basis entries. At the symmetric origin require exactly one massless singular value and otherwise nonzero bare masses. Require a nonsingular cold Dirac matrix. Enumerate 2- and 3-pair PQ textures with each entry weight from −2 to +2. Distinguish a zero enforced by charge from an affine cancellation among allowed nonzero entries. Test both generic couplings and a constructed singular projection. Expect no charge-only protected zero for net +1, and a cancellation with three affine pairs. Include the winding-two control, a suppressed allowed coupling and a multiple-null example or exclusion. Counts measure textures, never their statistical probability.

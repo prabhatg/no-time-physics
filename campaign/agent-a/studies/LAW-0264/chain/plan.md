@@ -1,0 +1,3 @@
+# Adversarial calibration
+
+Keep the inherited canonical kinetic terms. Use five vectorlike doublets and a real symmetric chain on the X axis. Construct an exact eigenvector with unit mass and unit log derivative at t=X/f=1 but cubic small-t onset. Attempt to preserve the entire low-momentum radial determinant derivative with one more reverse link. Check cold minimality, all singular values at the origin and vacuum, phase winding, the one-loop scale coefficient P, and the momentum-dependent determinant. Compare the cost of these calibrations with the one-field law and the loss of gauge matching. Treat the parent mixed gauge calculation separately. This is a constructed rival, not a population fit.

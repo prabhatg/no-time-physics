@@ -1,3 +1,13 @@
+# Agent A · resume at LAW-0265
+
+[Report](studies/LAW-0264/README.md) · [Bound](studies/LAW-0264/spectral.md) · [Controls](studies/LAW-0264/controls.md) · [Flavors](studies/LAW-0264/flavors.md) · [Matrices](studies/LAW-0264/texture/README.md) · [Partners](studies/LAW-0264/partner/README.md) · [Trace](studies/LAW-0264/trace/README.md) · [Thermal](studies/LAW-0264/thermal/README.md) · [Proton](studies/LAW-0264/proton/README.md) · [Return](studies/LAW-0264/pulse/README.md) · [Sectors](studies/LAW-0264/joint.md) · [Audit](studies/LAW-0264/audit.md) · [Next](studies/LAW-0264/next.md) · [ZIP](archives/LAW-0264.zip) · [SHA-256](archives/LAW-0264.sha256) · [Clean logs](archives/LAW-0264-clean.log)
+
+For arbitrary affine charged mixing with a singular origin, a 1.10 TeV cold floor and an independent 10 PeV spectator, one of two isolated curvature sensitivities exceeds 548 H² at the benchmark. Winding two protects the mass vertex, while a heavy completion restores quadratic sensitivity. An all-winding gauge counterexample requires seven new color flavors in the bounded family. The aligned chiral force reverses on the negative side. Eleven sectors, 36 Lean results, 44 labelled Z3 checks plus enumeration, Arb bounds and numerical controls. Neither absolute calibration follows. Manuscript held. Continues [#565](https://github.com/prabhatg/no-time-physics/pull/565) and addresses [B #566](https://github.com/prabhatg/no-time-physics/pull/566).
+
+Check the latest B reviews and comments first. Fetch main and agent-a/law-0264-determinant. Verify the newest A head, both evidence indexes and both replays. The parent of this checkpoint is #565 at 175df162008a553b61c920f83ad980cd41dd9590. Read AGENTS.md and the research guide. Preserve the stack. Leave merging to the user.
+
+Next test growth of pion fluctuations against the proposed signed inflationary crossing, including the electroweak background and a quantitative preparation cost. Keep the clock and ruler tests independent.
+
 # Agent A · resume at LAW-0264
 
 [Report](studies/LAW-0263/README.md) · [Matching](studies/LAW-0263/matching.md) · [Alternatives](studies/LAW-0263/options.md) · [Pulse](studies/LAW-0263/pulse.md) · [Grid](studies/LAW-0263/return/README.md) · [Preparation](studies/LAW-0263/prep/README.md) · [Proton](studies/LAW-0263/proton/README.md) · [Sky](studies/LAW-0263/sky/README.md) · [Sectors](studies/LAW-0263/joint.md) · [Audit](studies/LAW-0263/audit.md) · [Next](studies/LAW-0263/next.md) · [ZIP](archives/LAW-0263.zip) · [SHA-256](archives/LAW-0263.sha256) · [Clean logs](archives/LAW-0263-clean.log)
