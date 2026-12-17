@@ -1,0 +1,3 @@
+# Audit protocol after Agent B #551
+
+Test the normalization of wall energy and annihilation against Saikawa Eqs. 2.17, 2.27, 3.9 and 3.10 with A=.8, efficiency .7, C=1. T in MeV at 3/10/30 and 100 with g=10.75 and the 100 MeV test at g=17.25. Include wall plus half false vacuum energy to test fast visible, free radiation, delayed cold deposition. Compare peak and ideal inverse frequency tail to 3 nHz. Use a diagnostic ΔN=.1 threshold. Treat it as a test, never BBN acceptance. Reject tree removal if the physical vacua have equal energy. Evaluate the zero-temperature one-loop scalar contribution at the two tree extrema and test a finite operator. Compare no-domination and ten-MeV deadlines over A=.4–1 and C=1–5. No new observational likelihood.

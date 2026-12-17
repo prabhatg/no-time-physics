@@ -1,0 +1,42 @@
+exhaust unsat
+tripleXY unsat
+rival sat
+[w3 = True,
+ w7 = False,
+ w9 = True,
+ w8 = False,
+ w2 = False,
+ w10 = False,
+ w5 = False,
+ w1 = True,
+ w4 = True,
+ w0 = False,
+ w11 = False,
+ w6 = False]
+range unsat
+common unsat
+coarse sat
+[b = -103517/125000, a = -211943/250000, p = -209443/250000]
+trace unsat
+derivative unsat
+overlap unsat
+radial unsat
+erase sat
+[b = -1/2, v = 0, r = 1/2]
+parity2 unsat
+parity3 unsat
+parity4 unsat
+parity5 unsat
+parity6 unsat
+Arb 128 mass endpoints [1.206412041188 +/- 1.24e-13] [1.207388603688 +/- 1.24e-13]
+lower bounds P N V [5.077511111111e-9 +/- 1.12e-22] [2.537828909778e-16 +/- 2.23e-29] [1.523253333333e-9 +/- 3.34e-22]
+conditional upper in targets [857212.805708 +/- 1.98e-7]
+Arb 192 mass endpoints [1.206412041188 +/- 1.24e-13] [1.207388603688 +/- 1.24e-13]
+lower bounds P N V [5.077511111111e-9 +/- 1.12e-22] [2.537828909778e-16 +/- 2.23e-29] [1.523253333333e-9 +/- 3.34e-22]
+conditional upper in targets [857212.805708 +/- 1.98e-7]
+errors 10 0.16461276 0.12988824 0.010316236 0.016372212 0 0
+max change 0.000105056808
+errors 20 0.16468867 0.13001171 0.010313898 0.016361358 0 0
+max change 1.359501e-06
+errors 40 0.16468639 0.13000825 0.010313945 0.016361603 0 0
+seed scatter 0.02303851429

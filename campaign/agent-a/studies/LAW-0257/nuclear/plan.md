@@ -1,0 +1,3 @@
+# Composition test before arithmetic
+
+Take m=5 meV, local scalar derivative 1/√6 at the origin. Confront Agent B’s binding conjecture with the forward matrix element of the full trace. Compare equal-shaped objects of Ti-48 and Pt-195 and a rival where the mass defect is omitted in the scalar charge. Use measured neutral atom masses and free H and n masses. Include inverse-range suppression for an Earth satellite and slab source at tens of micrometres, plus clock comparison if possible. Check sign, common-mode cancellation and geometric impostors. Exact universal cancellation or failure of satellite reach undermines the proposed mapping to MICROSCOPE. No inferential fit.

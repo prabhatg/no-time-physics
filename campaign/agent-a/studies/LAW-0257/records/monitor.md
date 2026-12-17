@@ -1,0 +1,3 @@
+# Independent extended calibration
+
+Given an external absolute curvature scale and equal normal-angle sampling, suppose the dimensionless radius-of-curvature variation has verified Lipschitz constant .164 in angle fraction across each port. Sample 32 equal subarcs per port, bounding each radius error by .0005 in circle units. Include independent front speed error .0002 relative and combined launch and comparison duration error .0002 of the nominal T₀/8. Predict the inferred short and long triple ranges remain on opposite sides of T₀/8 when the midpoint estimate is exactly the nominal rival value. Check whether all adversarial sensor readings also yield disjoint decisions. Keep unit transfer and samplers explicit.

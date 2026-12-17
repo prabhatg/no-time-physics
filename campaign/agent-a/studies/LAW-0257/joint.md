@@ -1,0 +1,28 @@
+# Common stress and independent emergence tests
+
+A metric twin means that a fundamental metric can have identical accessible record statistics.
+
+| Sector | Change and falsifier | Duration | Length | Twin |
+|---|---|---|---|---|
+| Gravity | Forecast trace drives four test responses. Check a moving sheet against the static limit | Proper time and m | Metric Green function | Yes |
+| Vacuum and cosmology | Averages differ. Persistent walls defeat the tree model. Measure network scaling | Background window, H | Periodic box and area | Yes |
+| Dark matter | Isolated monotone wall channel insufficient. Test radiating collisions | Mass phase input | Metric wave number | Yes |
+| Clocks | Triple token tally survives arbitrary idle delay. Test live generation swaps | Order counts only for sequence, calibrated flight for duration | Supplied guide | Yes |
+| Distance | Equal local calibrations hide a shifted triple meeting. Test a quarter-port monitor | Timed record plus speed | Ordered gaps are counts, physical arcs require metric | Yes |
+| QFT | Unfixed odd counterterm. Test a symmetry-protected completion | Mass and evolution input | Cutoff and pole input | Yes |
+| Gauge and charge | Reciprocal flux reads the triple. Check nonconstant modes with carriers | Field clock input | Periodic metric | Yes |
+| Particles and masses | Root and curvature tied to fitted couplings. Test a common pole in two instruments | Inverse mass | Compton scale supplied | Yes |
+| Quantum measurement | Opposed source products reject one gap error. Magnetic phase retained | Readout records, calibrated response | Geometry and field profile | Yes |
+| Statistical mechanics | Equal stress permits unequal charge and entropy. Measure shell occupations | Rate and duration inputs | Box and phase-space measure | Yes |
+| Strong and nuclear | Binding cancels at universal monopole order. Test Ti/Pt and wall debris through BBN | Stationary limit and cooling clock | Nuclear sizes and slab geometry | Yes |
+
+## Instruments, calibration and present gaps
+
+- [Timing](records/README.md). Acknowledged cyclic order distinguishes all 48 frozen preparations without a duration scale. A moving word can spoof the scan. The same local calibrations hide ±19.635 fs in the first physical meeting of fronts on a guide. The proposed 768 samples, .5 nm curvature calibration, 20 m/s speed and 1.57 fs aggregate timing budget assume a regularity prior. A common dilation leaves the count ratio fixed. Even separate time calibration does not supply all distances. No result on the card requires metric emergence.
+- [Strong and nuclear](nuclear/README.md). The complete trace includes the anomaly and the negative mass defect. A rival omitting the latter changes the normalized opposed-source product by .0017134. Aim well below that precision and independently monitor total spacing much better than 67.6 nm. A rigid 33.781 nm offset spoofs an entire one-sided gap scan. MICROSCOPE errors 2.3 and 1.5 in 10⁻¹⁵ and the solar torsion 2.1×10⁻¹³ benchmark do not test this short range. [Lee et al.](https://arxiv.org/abs/2002.11761) reached 52 μm, with unit strength excluded above 38.6 μm. The [earlier interpolation](../LAW-0248/diagnostics.log) leaves a 2.77× common-force gap. The slab clock redshift needs ~7.55×10¹³ better than the cited 5.5×10⁻¹⁹ systematic. None is a differential-foil detection.
+- [ACT combinations](https://arxiv.org/html/2503.14454v1) give running .0062±.0052. Resolving .001174 at two standard deviations needs .000587, 8.9× smaller. N_eff uncertainty .13 or .11 with primordial elements gives a 5.18× or 4.39× one-sigma gap to .02508. That illustrative relativistic channel is separate from the [conditional wall spectrum](bias/README.md). At 10 MeV the legacy fit gives Ωh²=3.93×10⁻¹¹ at 3 nHz, about 19× below the reference background. A radio array would need to separate components there. No array noise threshold or detection claimed.
+- [Earlier magnetic shape test](../LAW-0256/records/README.md). Resolve 8.105 mrad with ≤1 mrad component error and ≤.5 mrad field mismatch. Visibility .779 exceeds the cited [different device](https://pubmed.ncbi.nlm.nih.gov/12660779/) by .159. A second shape evades this test. In a condensed-matter implementation compare the ratio of phases in radians in two guide materials after a shared flux calibration. A disagreement tests phase transfer only after material and field corrections. ℏ, charge normalization and light speed remain supplied. Converting 5 meV to cycles per second uses h, inverse length uses ℏc. No Born rule or decoherence law was derived.
+
+## Fluid, plasma and perturbation limits
+
+[Bath](bath/README.md) includes reversible pair conversion. At matched stress the charged fractions are 9.21% and 8.26% with screening and 18.78% and 20.82% without. The order reverses. This constructed kinetic example supplies no controlled map from [coherent gauge excitation](gauge/README.md) to a thermal fluid. Therefore neither the upward nor the downward QCD crossing is predicted by the new fields. Prior correlated [plasma tests](../LAW-0255/life/README.md) moved nominal matches to .073 and .192 targets. They have no fitted probability distribution. No new electroweak asymmetry source, weak freeze-out network or derivation of the observed baryon abundance. Phase-matched perturbations probe local realization dependence. They do not yield a uniform-temperature isocurvature spectrum or a metric perturbation transfer function. A common time translation alone cancels on that slice. Relativistic stress conservation is an input. No nonlinear Einstein evolution or astrophysical cluster fit was added.

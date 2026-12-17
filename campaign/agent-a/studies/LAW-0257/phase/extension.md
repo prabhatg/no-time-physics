@@ -1,0 +1,3 @@
+# Exact-energy stress after primary scoring
+
+To eliminate even the tiny initial potential mismatch, rotate every retained positive representative in seed 274 by α and conjugates by −α. Enforce equality of the spatially averaged full potential under subsequent sign reversal. A root exists by continuity. Implement the first brentq result from [0,π], bracket one nearby equal-energy solution for the rounded complex coefficients and compute both returns on 144². A contrast >.10 in w in some common window would survive this stronger preparation, in a numerical sense only. This tuning changes the ensemble. Preserve the outcome even if no contrast.
