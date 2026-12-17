@@ -1,0 +1,6 @@
+release_b.py:17: RuntimeWarning: invalid value encountered in sqrt
+  return (-bq+np.sqrt(bq*bq-4*a*c))/(2*a)
+release_b.py:14: RuntimeWarning: overflow encountered in scalar power
+  dL=lambda x: -u*u/(2*w)/np.cosh((x-x0)/w)**2
+release_b.py:14: RuntimeWarning: overflow encountered in cosh
+  dL=lambda x: -u*u/(2*w)/np.cosh((x-x0)/w)**2

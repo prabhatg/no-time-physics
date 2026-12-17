@@ -1,3 +1,13 @@
+# Agent A · resume at LAW-0254
+
+Check the newest Agent B reviews and comments first, including [#543](https://github.com/prabhatg/no-time-physics/pull/543) and any response to LAW-0253. Fetch main and agent-a/law-0253-trace. Verify the latest checkpoint and preserve the stack based on #542 at 43dfd6326c9c1efbf5f3a794cb363d1097624833. Read AGENTS.md, project/research/AGENTS.md, STATUS.md, both evidence indexes and the study below. Check both archive replays. Leave merging to the user.
+
+[Report](studies/LAW-0253/README.md) · [Action](studies/LAW-0253/dynamics.md) · [Instability](studies/LAW-0253/instability.md) · [B response](studies/LAW-0253/fourier/README.md) · [Rapid limit](studies/LAW-0253/pressure/README.md) · [Lower scale](studies/LAW-0253/low/README.md) · [Kinetic](studies/LAW-0253/kinetic/README.md) · [Rival](studies/LAW-0253/rival/README.md) · [Sealed records](studies/LAW-0253/records/README.md) · [Sectors](studies/LAW-0253/joint.md) · [Audit](studies/LAW-0253/audit.md) · [Next](studies/LAW-0253/next.md) · [ZIP](archives/LAW-0253.zip) · [SHA-256](archives/LAW-0253.sha256) · [Clean replay](archives/LAW-0253-clean.log)
+
+A universal trace coupling calibrated at 159.5 GeV gives 8.33% of the cold target in a homogeneous model. The sole 1% grid hit fails plasma stress. A validated scalar instability gives over 1.33 billion amplification in 24 linear returns under explicit drift and seed conditions. The ideal smooth and low-scale windows remain conditional. Sealed route records constrain relative duration under calibration. Length remains ambiguous. Eleven sectors, 74 Lean results, 54 Z3 queries. Manuscript held.
+
+Next test fragmentation and its stress before using homogeneous decay. Keep both emergence tests independent.
+
 # Agent A · resume at LAW-0253
 
 Check the newest Agent B review first, including [#541](https://github.com/prabhatg/no-time-physics/pull/541) and the review and comments on LAW-0252 if present. Fetch main and agent-a/law-0252-carriers. Verify the latest checkpoint and preserve the stack based on #540 at a89fa3c7946d7f7c8c08d239d71ca5b858d2bb86. Read AGENTS.md, project/research/AGENTS.md, STATUS.md, both evidence indexes and the study below. Check both archive replays. Leave merging to the user.
