@@ -1,0 +1,3 @@
+# Finite detector closure test
+
+Exploratory after spin examples. Test a homogeneous cell of the repaired action in dimensionless reduced Planck and scalar mass units. Include a conserved gas of independent worldline oscillators, physical clock dτ=A(σ)dt, A=exp(−σ/√6), extra equilibrium shift gσ/ω². Compare g=.7 with pure common coupling g=0, ω=1.1, n₀=.01, rest mass per detector 1, initial σ=±.1 and all other momenta and positions zero, a=1. Check Friedmann, detector exchange and retarded response through t=20, two numerical tolerances with absolute constraint budget 1e−8. Use mean classical sources as a control of the stress equation. Treat pointer quantum mechanically on each conditional trajectory. No claim of a closed theory of quantum gravity.

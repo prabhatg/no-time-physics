@@ -1,0 +1,3 @@
+# Additional test following the threshold design
+
+An estimate during the deuteron analysis suggests a large *derivative* despite tiny changes to the scattering length, because the range 1/m can be macroscopic. This is exploratory. Work with the potential after subtracting the massless Newton term at the Hamiltonian level. Set an inner radius b=3 fm where the undressed triplet effective range function has coefficients −1/(5.42 fm), .875 fm. Outside b, add only the scalar Yukawa potential. Test the threshold drift in the scattering length and the effective range via the running phase equation. Contrast the derivative with a bound on the effect at finite scattering momentum and the actual binding energy. Use the same three benchmark masses. No additional deuteron fit.

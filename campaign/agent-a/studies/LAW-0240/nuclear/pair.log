@@ -1,0 +1,29 @@
+mu, Gmnmp, Emax, Emax/B, required coupling ratio 469.45915515 5.9158619684e-39 1.4604320492e-74 6.5649935346e-75 1.2341923457e+37
+6.3meV radial scalar-only bound 2.9388947743e-28
+13.4meV radial scalar-only bound 1.3817191849e-28
+20meV radial scalar-only bound 9.2575185389e-29
+Houk (at,as) plus then minus 5.4043447884 -23.725034365 -9.1603447884 19.969034365
+Bzero, Bzero/B, r fitted at zero shape 1.4199041711 0.6382810969 1.7363496838
+input rectangle at then Bzero 5.3952671739 5.4134195193 1.4151476715 1.4246942773
+Dilg+interferometry (at,as) plus then minus 5.4239083521 -23.748525056 -9.1623083521 20.010125056
+Bzero, Bzero/B, r fitted at zero shape 1.4096797032 0.63368495249 1.7612337101
+input rectangle at then Bzero 5.4202764116 5.4275393304 1.4077941999 1.4115707632
+R x y V0 Bwell Bwell/B 1.3510861971 1.7581641696 1.7346230397 70.225989611 1.8680067875 0.83971400717
+R x y V0 Bwell Bwell/B 2.7021723942 2.0287578381 1.9118839433 23.376497845 2.6157937709 1.1758622527
+6.3meV q, da, dr, dr_error_ceiling, phase ceiling, energy ceiling 3.1926703512e-11 -9.2051306586e-18 1229.6548222 1.4008803713e-12 2.1103834441e-34 1.2970657545e-37
+13.4meV q, da, dr, dr_error_ceiling, phase ceiling, energy ceiling 6.7907591596e-11 -2.0347050328e-18 60.079487799 8.0142438143e-14 2.0395700542e-34 1.2970657545e-37
+20meV q, da, dr, dr_error_ceiling, phase ceiling, energy ceiling 1.0135461432e-10 -9.1337908891e-19 12.10669028 1.9864457373e-14 2.0019935556e-34 1.2970657545e-37
+gravity over target unsat
+no scalar-only binding unsat
+alternate spin assignment sat
+L0 target excluded unsat
+spurious threshold pole loss unsat
+same scattering length variable pole sat
+shape ambiguity sat
+cutoff C0(MeV^-2) gamma(MeV) B(MeV) B/Bobs 100 -0.00049297293246 52.89817025 2.9802554547 1.3396965509
+cutoff C0(MeV^-2) gamma(MeV) B(MeV) B/Bobs 120 -0.00033558937946 48.260743092 2.4806197708 1.1150982866
+cutoff C0(MeV^-2) gamma(MeV) B(MeV) B/Bobs 140 -0.00025437815136 45.687478493 2.2231387632 0.99935437697
+cutoff C0(MeV^-2) gamma(MeV) B(MeV) B/Bobs 500 -4.7494720356e-5 38.384983151 1.5692599829 0.70542012873
+fitted cutoff MeV 139.85299679
+same C0 L B_sharp B_Gauss B_Yamaguchi 140 2.2231387632 2.7349293941 3.0767977885
+same C0 L B_sharp B_Gauss B_Yamaguchi 139.57039 2.2273505567 2.7420432987 3.0862495062

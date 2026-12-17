@@ -1,0 +1,63 @@
+constant D H.12 71.37816
+k score 8 6.21634907
+arm -1 k 8 n 16384 survive band shape CC all 8 0 0 0 0 fail early later 16367 9
+all-pass zero-based ids
+arm 0 k 8 n 16384 survive band shape CC all 81 0 0 0 0 fail early later 16194 109
+all-pass zero-based ids
+NEC at sampled nodes survive joint 0 0
+arm 0.001 k 8 n 16384 survive band shape CC all 8492 180 1 468 1 fail early later 0 7892
+all-pass zero-based ids 13237
+NEC at sampled nodes survive joint 0 0
+pass median H.12 and D at z=2.33,.934,.51,.12,0 69.19737 0.3552995 0.563691 0.6324257 0.6324256 0.6324256
+min/max D(.51)-D(0) 6.998301e-08 6.998301e-08
+arm 0.03 k 8 n 16384 survive band shape CC all 9667 858 5 2377 0 fail early later 0 6717
+all-pass zero-based ids
+NEC at sampled nodes survive joint 0 0
+k score 32 6.21654875
+arm -1 k 32 n 16384 survive band shape CC all 1 0 0 0 0 fail early later 16373 10
+all-pass zero-based ids
+arm 0 k 32 n 16384 survive band shape CC all 65 0 0 0 0 fail early later 16226 93
+all-pass zero-based ids
+NEC at sampled nodes survive joint 0 0
+arm 0.001 k 32 n 16384 survive band shape CC all 8529 192 2 497 2 fail early later 0 7855
+all-pass zero-based ids 4573 11853
+NEC at sampled nodes survive joint 0 0
+pass median H.12 and D at z=2.33,.934,.51,.12,0 71.34217 0.4353293 0.6690756 0.6988353 0.6988353 0.6988353
+min/max D(.51)-D(0) -3.99339e-09 1.428645e-08
+arm 0.03 k 32 n 16384 survive band shape CC all 9648 833 11 2335 1 fail early later 0 6736
+all-pass zero-based ids 4965
+NEC at sampled nodes survive joint 0 0
+pass median H.12 and D at z=2.33,.934,.51,.12,0 68.99205 0.0001403114 0.2908155 0.7479181 0.6261798 0.7903744
+min/max D(.51)-D(0) -0.04245628 -0.04245628
+k score 64 6.21655999
+arm -1 k 64 n 16384 survive band shape CC all 3 0 0 0 0 fail early later 16377 4
+all-pass zero-based ids
+arm 0 k 64 n 16384 survive band shape CC all 66 0 0 0 0 fail early later 16237 81
+all-pass zero-based ids
+NEC at sampled nodes survive joint 0 0
+arm 0.001 k 64 n 16384 survive band shape CC all 8452 153 2 455 2 fail early later 0 7932
+all-pass zero-based ids 5509 10284
+NEC at sampled nodes survive joint 0 0
+pass median H.12 and D at z=2.33,.934,.51,.12,0 68.35741 0.177094 0.5854597 0.6069952 0.6069952 0.6069952
+min/max D(.51)-D(0) -3.091423e-09 -2.14993e-09
+arm 0.03 k 64 n 16384 survive band shape CC all 9681 865 12 2392 2 fail early later 0 6703
+all-pass zero-based ids 15805 16305
+NEC at sampled nodes survive joint 0 0
+pass median H.12 and D at z=2.33,.934,.51,.12,0 66.40552 -0.0008163472 0.2378681 0.6598077 0.5492218 0.6437575
+min/max D(.51)-D(0) -0.05697566 0.08907616
+k score 128 6.21656282
+arm -1 k 128 n 16384 survive band shape CC all 0 0 0 0 0 fail early later 16379 5
+all-pass zero-based ids
+arm 0 k 128 n 16384 survive band shape CC all 47 0 0 0 0 fail early later 16255 82
+all-pass zero-based ids
+NEC at sampled nodes survive joint 0 0
+arm 0.001 k 128 n 16384 survive band shape CC all 8417 171 1 472 1 fail early later 0 7967
+all-pass zero-based ids 9133
+NEC at sampled nodes survive joint 0 0
+pass median H.12 and D at z=2.33,.934,.51,.12,0 70.03884 0.02544425 0.6275961 0.6582166 0.6582166 0.6582166
+min/max D(.51)-D(0) 2.218237e-09 2.218237e-09
+arm 0.03 k 128 n 16384 survive band shape CC all 9576 849 7 2406 1 fail early later 0 6808
+all-pass zero-based ids 11863
+NEC at sampled nodes survive joint 0 0
+pass median H.12 and D at z=2.33,.934,.51,.12,0 68.66841 -0.0006534623 0.2043478 0.573024 0.6163725 0.6477135
+min/max D(.51)-D(0) -0.07468949 -0.07468949

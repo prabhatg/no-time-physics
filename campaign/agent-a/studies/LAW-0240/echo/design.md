@@ -1,0 +1,3 @@
+# Echo verification design
+
+Exploratory challenge to extension of the strictly local excess-energy bound to a finite-duration contact. Use a full-rank local input and the ideal spin pair with one exchange coupling to a gapped sensor. Condition on a common external end time T=2π and compare a ±.01 timing window. Evaluate AB energy before pointer readout, initial costs, the pointer Fisher slope and the energy injected by projective readout. The candidate was found analytically and checked numerically before this file. An initial trial with n_A n_B coefficient 1 gave a different slope from a mistaken cubic reduction. The chosen 5/2 restores the required polynomial identity. Retain both controls.
