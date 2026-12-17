@@ -1,0 +1,27 @@
+Arb b in (.30524,.30525), FI in (.09317,.09318), overlap squared in (.093,.094)
+rank one incompatible unsat
+phase decoder feasible sat
+permanent preparation lower bound unsat
+external work cannot be zero for signal unsat
+reset residual nonzero unsat
+gamma real imaginary 0.30524069 0.02044181984
+theta pplus single error if theta nonzero, raw R1, encoded work, V detach work, recovery work, sink occupation
+case -1.570796327 0.347379655 0.347379655 0.590286302 1.57532889 -0.2745522696 -1.300776621 0.4532051266
+case -0.1 0.4847633895 0.4847633895 0.9979531381 0.007870082769 -0.001371617762 -0.006498465008 0.002264137908
+case 0 0.5 0.5 1 0 0 0 0
+case 0.1 0.5152366105 0.4847633895 0.9979531381 0.007870082769 -0.001371617762 -0.006498465008 0.002264137908
+case 1.570796327 0.652620345 0.347379655 0.590286302 1.57532889 -0.2745522696 -1.300776621 0.4532051266
+offset slope baseline recovery fidelity -0.01 0.3037586498 0.9999807635
+offset slope baseline recovery fidelity 0.01 0.306440852 0.999980815
+wrong input pplus 0.5210564778
+Relative phase averaging to zero, exact ideal-cycle return and work balances checked
+hidden R initial level 0 erases signed signal
+delta marginal success Hsink|pointer bits Hjoint before pointer bits
+source 0.1 0.5152366105 0.02315266723 0.02519387013
+source 1.047197551 0.6321730959 0.7547854812 0.8112781245
+N iid bits common bits common guess error 2 1.509570962 0.8534792757 0.3678269041
+N iid bits common bits common guess error 16 12.0765677 0.4636797511 0.1445692182
+N iid bits common bits common guess error 64 48.30627079 0.06057796241 0.01598287631
+N iid bits common bits common guess error 256 193.2250832 3.54079374e-05 8.456078042e-06
+source 1.570796327 0.652620345 0.9313946947 1
+imaginary held-out pplus true vs shortcut 0.4897790901 0.02386238303

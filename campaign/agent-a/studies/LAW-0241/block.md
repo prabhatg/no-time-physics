@@ -1,0 +1,3 @@
+# Analytical extension before block scoring
+
+Investigate the best possible probability of getting all N signs right by an arbitrary total-excitation-invariant joint measurement. Predict an exact Toeplitz eigenvalue and a guarded sequential implementation attaining the joint optimum. Compare the same sine reference against a fresh reference per sign, a correlated phase offset with the same single-response law, and a finite reserve. Challenge whether any positive sign visibility with pure reference returned exactly is possible for independently supplied inputs under a U(1)-covariant dilation. Seek a quantitative approximate-return bound. This extends the original protocol after deriving the sector argument. No claim of experimental novelty.

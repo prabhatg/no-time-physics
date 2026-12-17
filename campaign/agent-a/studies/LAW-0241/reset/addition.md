@@ -1,0 +1,3 @@
+# Detector-only challenge
+
+Exploratory extension after seeing the parent's expression for the pointer. Ask whether a measurement restricted to D after the same echo can reproduce the sign law while consuming less than one retained bit per use. Keep actual echo dynamics and look for another available pointer quadrature. Try prime field p=65521, k=65410 selected residues, 16 bits per seed word, same selection law as the first rival. Check selector contrast, third-order parity, and whether tomography of each local effect defeats a correlated attack after unrestricted preparations. Also test a held-out injected pointer eigenstate. No change to the original 127-point test.
