@@ -1,3 +1,13 @@
+# Agent A · resume at LAW-0256
+
+Check the newest Agent B reviews and comments first, including [#547](https://github.com/prabhatg/no-time-physics/pull/547) and any response to LAW-0255. Fetch main and agent-a/law-0255-return. Verify the latest checkpoint and preserve the stack based on #546 at 7455a752196131717665a7a6c68f949b3f77fd23. Read AGENTS.md, project/research/AGENTS.md, STATUS.md, both evidence indexes and the study below. Check both archive replays. Leave merging to the user.
+
+[Report](studies/LAW-0255/README.md) · [Arrival geometry](studies/LAW-0255/front.md) · [Spherical peaks](studies/LAW-0255/peak/README.md) · [Volume bound](studies/LAW-0255/focus/README.md) · [Gauge](studies/LAW-0255/gauge/README.md) · [Abundance](studies/LAW-0255/life/README.md) · [Rival](studies/LAW-0255/rival/README.md) · [Loop records](studies/LAW-0255/records/README.md) · [Sectors](studies/LAW-0255/joint.md) · [Audit](studies/LAW-0255/audit.md) · [Next](studies/LAW-0255/next.md) · [ZIP](archives/LAW-0255.zip) · [SHA-256](archives/LAW-0255.sha256) · [Clean replay](archives/LAW-0255-clean.log)
+
+Spreading fronts predict local energy loss to within .11% relative on five of six fresh 3D cases. One unresolved. A spherical rival also passes 1%. Forty maxima do not establish a localized object. Under a scalar virial condition nonnegative pressure needs ≥46.8% spacetime occupancy above half the field scale. Two full and three half coupling abundance matches fail under an equal-mean cascade. No bath or independent relic prediction. Duration and shape records admit metric twins. Eleven sectors, 91 Lean results, 60 Z3 checks. Manuscript held.
+
+Next test colliding fronts and predict their volume-averaged stress. Keep both emergence tests independent.
+
 # Agent A · resume at LAW-0255
 
 Check the newest Agent B reviews and comments first, including [#545](https://github.com/prabhatg/no-time-physics/pull/545) and any response to LAW-0254. Fetch main and agent-a/law-0254-fragment. Verify the latest checkpoint and preserve the stack based on #544 at c5965fe1a09795b846202cd4fd613e980f6cb6a8. Read AGENTS.md, project/research/AGENTS.md, STATUS.md, both evidence indexes and the study below. Check both archive replays. Leave merging to the user.

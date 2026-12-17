@@ -1,0 +1,3 @@
+# Post-grid response
+
+The 25 GeV grid shows B* crossings near 4.3m and 27m and at least three half-B* sign changes. Use a 10 GeV readout with a 0.12 step cap to refine those brackets and evaluate the same rates for two-step decay, altered plasma traces and local partials. Use an equal-mean two-step pressureless cascade on the entire original grid. Estimate a high-scale conditional log-uniform prior grid score as a 10%-width log-yield test. Do not use individual grid nodes to estimate a 1%-width marginal likelihood. For low scale use a cold log-spaced control grid .01–100 at 10 per decade and compare with the two-phasor limit.
