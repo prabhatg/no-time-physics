@@ -1,0 +1,5 @@
+# Post-forecast extension
+
+The author found a radial quartic residual −3/256 in the frozen case A while comparing the two independent reviewers' formulas. The physical reviewer independently flagged the same problem. Keep all tests on A. In case B try μB=1/9 and M²=169/81 only. This is a repair after the miss, with no independent predictive credit for the quartic. Predict that the held-out sixth terms differ from nearest-neighbor values even in B.
+
+The math reviewer proposed that the high-momentum spectral diameter opens both charged 1→3 and photon conversion at high momenta. Expect a nonzero transverse current in a noncollinear decay, a photon threshold below k=6 on the axis and a three-body charged opening below 12 in A. Test both points including possible unequal sharing. Seek lower bounds over all daughter directions via axial reduction and supporting lines, not only an equal split. Use the same calibrated units. For physical comparison, check whether a one-scale extrapolation to electrons and photons survives even accelerator energies. No assumption that this effective action holds that far.
