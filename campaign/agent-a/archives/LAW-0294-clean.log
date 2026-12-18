@@ -1,0 +1,158 @@
+LAW-0294.zip: OK
+d33101eb6ee7409853a8c7645cd6785be114cdff83f7f130b9db0ed71a09e613  LAW-0294.zip
+Clean extracted archive
+tree passed
+running passed
+check passed
+wilson passed
+sky passed
+gates passed
+Doublet Lean recompiled
+Lattice Lean recompiled
+13 UNSAT and 8 SAT, 36 Lean declarations recorded
+'Doublet.stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Doublet.front' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Doublet.drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Doublet.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Doublet.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Doublet.determinant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Doublet.quartic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Doublet.noStandardSUSY' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Doublet.loopProjection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Doublet.difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Doublet.coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Doublet.commonShift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Doublet.positivePoly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Doublet.signedPoly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Doublet.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Doublet.attraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Doublet.gravity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Doublet.rangeLock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Doublet.tidal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Doublet.phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Doublet.length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Doublet.rising' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Doublet.eventual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Doublet.polynomialRatio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Doublet.copies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lattice.torus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lattice.integerWrap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lattice.sineTriangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lattice.normTriangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lattice.subadd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lattice.energyTriangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lattice.shared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lattice.strictDecay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lattice.conversion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lattice.strictPhoton' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lattice.cubicSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+v c time space h(v,p) 17/13 17/13 13/34 1/2 26/17
+v c time space h(v,p) 17/13 7/13 3757/2016 -881/6048 4849/1428
+v c time space h(v,p) 7/13 17/13 637/4896 9449/14688 7943/4896
+v c time space h(v,p) 7/13 7/13 13/14 1/2 6383/2016
+v c time space h(v,p) -7/13 17/13 637/4896 -9449/14688 91/408
+v c time space h(v,p) -7/13 7/13 13/14 -1/2 221/168
+hard log [2.302585092994 +/- 4.57e-14] smooth log [2.302585092994 +/- 4.57e-14]
+electric, magnetic log weights 1/v v
+front unsat
+signal unsat
+susy unsat
+subadd unsat
+flipped witness p=17/13 q=-7/13 v=-3/13 x=0.6880209161?
+flipped sat
+positive witness p=17/13 q=7/13 v=11/13 x=0.3768445758?
+positive sat
+speedzero witness t=0.2335756863?
+speedzero sat
+speedno unsat
+quartic1 unsat
+quartic2 unsat
+spectators unsat
+flow unsat
+slip unsat
+divergence witness c=289/169 g=120/169
+divergence sat
+tidal witness g=1/2 l=-1/4
+tidal sat
+permutation unsat
+wilson unsat
+share witness x=0.1464466094?
+share sat
+angular unsat
+clock witness m=1/2 t=1 x=1/2 y=1
+clock sat
+length witness m=1/2 t=1 x=1 y=1/2
+length sat
+sign 1
+spectator invariant 128*t**4*(8*t**10 - 40*t**8 + 19*t**6 + 11*t**4 - 19*t**2 - 11)/(3*(t - 1)*(t + 1)*(t**2 + 1)**5*(t**2 - 2*t - 1)*(t**2 + 2*t - 1)) value/(2g²) 895789/1002456
+unequal control E B speed charge² 1104623/154224 13694705/2004912 0.976557059225 10.4918241172
+mass 3*t**2*(t**2 + 1)/((t**2 - 2*t - 1)*(t**2 + 2*t - 1)) at 1/5 39/238
+heavy -(t**2 - 3)*(t**2 + 1)*(5*t**4 - 4*t**2 + 1)/(2*(t - 1)**2*(t + 1)**2*(t**2 - 2*t - 1)*(t**2 + 2*t - 1)) at 1/5 127465/68544
+rotation 2*t**2*(5*t**2 + 1)/((t**2 - 2*t - 1)*(t**2 + 2*t - 1)) at 1/5 15/119
+fermion 4*t**2*(8*t**6 - 17*t**4 + 11*t**2 - 6)/(3*(t - 1)**2*(t + 1)**2*(t**2 - 2*t - 1)*(t**2 + 2*t - 1)) at 1/5 -21823/51408
+photon 16*t**2*(t - 1)*(t + 1)/(3*(t**2 + 1)*(t**2 - 2*t - 1)*(t**2 + 2*t - 1)) at 1/5 -400/1547
+diff 4*t**2*(8*t**8 - 13*t**6 + 6*t**4 - 7*t**2 - 2)/(3*(t - 1)**2*(t + 1)**2*(t**2 + 1)*(t**2 - 2*t - 1)*(t**2 + 2*t - 1)) at 1/5 -110899/668304
+unsubtracted -4*t**2*(t**8 - 14*t**6 + 21*t**4 - 2*t**2 + 2)/(3*(t - 1)**2*(t + 1)**2*(t**2 + 1)*(t**2 - 2*t - 1)*(t**2 + 2*t - 1)) at 1/5 -13621/95472
+quartic -16*t**2*(19*t**8 - 24*t**4 + 24*t**2 + 13)/(3*(t - 1)*(t + 1)*(t**2 + 1)**3*(t**2 - 2*t - 1)*(t**2 + 2*t - 1)) at 1/5 8497100/2352987
+gcd t**2 leading diff -8*t**2/3 + O(t**4)
+coefficient at t=0.2 [-0.165940949029184 +/- 3.24e-16]
+including coupling and ln 10 [-0.000887766633980 +/- 4.81e-16]
+sign -1
+spectator invariant -64*t**3*(t + 1)*(5*t**8 - 14*t**7 + 56*t**6 - 42*t**5 + 6*t**4 - 42*t**3 + 56*t**2 - 14*t + 5)/(3*(t - 1)*(t**2 + 1)**5*(t**2 - 2*t - 1)*(t**2 + 2*t - 1)) value/(2g²) 166975/148512
+unequal control E B speed charge² 2137447/308448 28582511/4009824 1.01421688397 10.5423029294
+mass -3*t*(t - 1)*(t**2 + 1)/((t + 1)*(t**2 - 2*t - 1)*(t**2 + 2*t - 1)) at 1/5 65/119
+heavy -(t**2 + 1)*(3*t**6 + 4*t**5 - 5*t**4 - 8*t**3 - 5*t**2 + 4*t + 3)/(2*(t - 1)*(t + 1)**3*(t**2 - 2*t - 1)*(t**2 + 2*t - 1)) at 1/5 10543/6048
+rotation -2*t*(t - 1)*(3*t**2 - 4*t + 3)/((t + 1)*(t**2 - 2*t - 1)*(t**2 + 2*t - 1)) at 1/5 290/357
+fermion -2*t*(5*t**6 - 28*t**5 - 21*t**4 + 28*t**3 - 21*t**2 - 28*t + 5)/(3*(t - 1)*(t + 1)**3*(t**2 - 2*t - 1)*(t**2 + 2*t - 1)) at 1/5 -24575/154224
+photon 16*t**2*(t - 1)*(t + 1)/(3*(t**2 + 1)*(t**2 - 2*t - 1)*(t**2 + 2*t - 1)) at 1/5 -400/1547
+diff -2*t*(5*t**8 - 20*t**7 - 8*t**5 - 74*t**4 - 8*t**3 - 20*t + 5)/(3*(t - 1)*(t + 1)**3*(t**2 + 1)*(t**2 - 2*t - 1)*(t**2 + 2*t - 1)) at 1/5 198925/2004912
+unsubtracted -2*t*(5*t**8 - 2*t**7 - 36*t**6 - 26*t**5 - 2*t**4 - 26*t**3 - 36*t**2 - 2*t + 5)/(3*(t - 1)*(t + 1)**3*(t**2 + 1)*(t**2 - 2*t - 1)*(t**2 + 2*t - 1)) at 1/5 102475/286416
+quartic -16*t**2*(13*t**8 - 6*t**7 + 42*t**6 + 18*t**5 - 102*t**4 + 18*t**3 + 42*t**2 - 6*t + 13)/(3*(t - 1)*(t + 1)*(t**2 + 1)**3*(t**2 - 2*t - 1)*(t**2 + 2*t - 1)) at 1/5 8220950/2352987
+gcd t leading diff 10*t/3 - 20*t**2 + 170*t**3/3 + O(t**4)
+root mass fixed [0.233575686307671 +/- 8.38e-17]
+g [0.794295471644787 +/- 3.72e-16]
+mass [0.679537061688782 +/- 3.30e-16]
+heavy [1.92460693850339 +/- 4.71e-15]
+relative speed [+/- 3.61e-40]
+fermion Q [6.61510021178618 +/- 1.66e-15]
+photon Q [1.24136292721115 +/- 3.92e-15]
+difference Q [5.37373728457503 +/- 2.26e-15]
+root unsubtracted [0.310614793673008 +/- 3.49e-17]
+g [0.933719644226364 +/- 3.39e-16]
+IR factor for log span 50 [0.7994870842222 +/- 2.22e-14]
+plaquette -c*t**4/12 - t**4/12 + t**2
+Wilson -c*t**4/3 + m**2*t**4 - t**4/3 + t**2
+improved -c*t**4/12 + m**2*t**4 - t**4/12 + t**2
+share 0.146446609407
+active directions, inverse a GeV survival proxy, GRB proxy 1 [6.9755876398e+14 +/- 4.62e+3] [2.9883774862e+11 +/- 0.453]
+trial 0.999 [-6.7238307497e-15 +/- 1.41e-26]
+trial 1.001 [6.7305177958e-15 +/- 7.82e-27]
+active directions, inverse a GeV survival proxy, GRB proxy 3 [5.6955434579e+14 +/- 3.93e+2] [2.4400000000e+11 +/- 3e-4]
+trial 0.999 [-6.0756759918e-15 +/- 3.81e-26]
+trial 1.001 [6.0817002813e-15 +/- 3.37e-26]
+paired/fixed-axis information 13/9 unknown common offset profile 1/18
+Dirac trace determinant M**2 + p**2*(d**2 + h**2) + p**2*(h**2 + v**2) p**2*(M**2*v**2 + d**2*p**2*v**2 - 2*d*h**2*p**2*v + h**4*p**2)
+slow signed 7/13 matrix Matrix([[1, 2*sqrt(6)/13], [2*sqrt(6)/13, 11/13]])
+slow signed -7/13 matrix Matrix([[1, 4*sqrt(5)/13], [4*sqrt(5)/13, -3/13]])
+tidal residue numerator C=1 (g + 2*l)**2
+p/M, low high speed high_residue depth beat_Mt [0.100000000000 +/- 1e-17] [0.0997476021719 +/- 7.97e-15] [1.00501264463 +/- 2.61e-12] [0.992422188158 +/- 4.66e-13] [5.04107779524e-5 +/- 1.16e-17] [0.000201632946824 +/- 4.90e-16] [6.94071350655 +/- 1.21e-12]
+p/M, low high speed high_residue depth beat_Mt 1.00000000000 [0.794708944636 +/- 4.68e-13] [1.53897293456 +/- 2.14e-12] [0.527785148472 +/- 3.65e-13] [0.212126728349 +/- 4.88e-13] [0.668515917875 +/- 3.24e-13] [8.44214605601 +/- 2.24e-12]
+p/M, low high speed high_residue depth beat_Mt 2.00000000000 [1.27125477053 +/- 1.77e-12] [2.71733533234 +/- 3.11e-12] [0.473066668024 +/- 2.20e-13] [0.413312174590 +/- 1.82e-13] [0.969940883703 +/- 1.33e-13] [4.34497598067 +/- 3.09e-12]
+fast over slow, inferred g [2.42857142857 +/- 1.43e-12] [0.710059171598 +/- 3.67e-13]
+C epsilon range force(Mr=1) dynamics/lensing(k=M) 1.00000000000 [0.168061342390 +/- 2.77e-14] 1.00000000000 [1.12365262544 +/- 1.90e-12] [1.04032122577 +/- 4.74e-12]
+C epsilon range force(Mr=1) dynamics/lensing(k=M) [1.71005917160 +/- 2.37e-12] [0.0982780860343 +/- 2.56e-14] [1.30769230769 +/- 2.31e-12] [1.08072749537 +/- 4.53e-12] [1.03007443422 +/- 4.71e-12]
+m/M, S drift, Eotvos, gap/M, radius*M [0.0100000000000 +/- 3e-18] [0.499831938658 +/- 3.90e-13] [1.67891212628e-9 +/- 1.58e-21] [9.98987692472e-8 +/- 3.72e-20] [27400.0000000 +/- 1e-12]
+N xi electron DiracPhoton purePhoton difference; coefficients per e²
+Arb 8 1 [+/- 3.55e-40] [+/- 8.97e-41] [+/- 3.40e-40] [+/- 7.82e-40]
+Arb 16 1 [+/- 2.85e-39] [+/- 2.37e-40] [+/- 5.23e-39] [+/- 8.31e-39]
+numerical 16 1 0.0000000000 0.0000000000 0.0000000000 0.0000000000
+numerical 32 1 0.0000000000 0.0000000000 0.0000000000 0.0000000000
+numerical 64 1 0.0000000000 0.0000000000 0.0000000000 0.0000000000
+numerical 96 1 0.0000000000 0.0000000000 0.0000000000 0.0000000000
+Arb 8 2 [-0.075773850355 +/- 3.18e-13] [0.0025066157961 +/- 2.85e-14] [-0.085342341893 +/- 9.87e-14] [0.0070618757417 +/- 9.47e-15]
+Arb 16 2 [-0.076130453105 +/- 1.49e-13] [0.0024032624324 +/- 6.08e-15] [-0.085342047624 +/- 1.07e-13] [0.0068083320866 +/- 4.91e-14]
+numerical 16 2 -0.0761304531 0.0024032624 -0.0853420476 0.0068083321
+numerical 32 2 -0.0761831968 0.0023811312 -0.0853420431 0.0067777151
+numerical 64 2 -0.0761945364 0.0023759184 -0.0853420431 0.0067715882
+numerical 96 2 -0.0761965580 0.0023749654 -0.0853420431 0.0067705196
+LAW-0294 replay passed
