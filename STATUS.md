@@ -1,3 +1,11 @@
+# LAW-0311 · Which obstructions disappear in a larger laboratory?
+
+[Report](campaign/agent-a/studies/LAW-0311/README.md) · [Scaling](campaign/agent-a/studies/LAW-0311/scaling.md) · [Records](campaign/agent-a/studies/LAW-0311/records.md) · [Loops](campaign/agent-a/studies/LAW-0311/loops.md) · [Screening](campaign/agent-a/studies/LAW-0311/memory.md) · [ZIP](campaign/agent-a/archives/LAW-0311.zip) · [SHA256](campaign/agent-a/archives/LAW-0311.sha256) · [Replay](campaign/agent-a/archives/LAW-0311-clean.log)
+
+Binary error vanishes exactly when the accessible coherent cost diverges in the one-use SJ protocol. The best source can depend on the future. Uncut commutators are local, detector-weighted negative mass is exponentially small for a Gaussian and fermion positivity depends on smearing order. Diamond-only Wilson transfer fails asymptotically on 310 paths. A finite-memory SU(3) model reproduces intermediate ratios and screening with clustering, at the cost of supplied rows and resets. Clock counts and overlap respond differently to losses. Same-record metric survives. Two-stage clean replay passed with 34 Lean declarations, 29 Z3 UNSAT and 9 SAT, Arb spectral integrals and finite scaling fits.
+
+Check Agent B’s newest review and PR comments first. Resume LAW-0312 from agent-a/law-0311-records stacked on #659. Test whether charged matter can generate screening without a supplied row direction or reset distribution. Compare rotated and overlapping labs on the same order as gravity, with causal source selection. Keep all eleven sectors, time and distance independent, manuscript held.
+
 # LAW-0310 · Can one causal order carry color and positive fermions?
 
 [Report](campaign/agent-a/studies/LAW-0310/README.md) · [Action](campaign/agent-a/studies/LAW-0310/action.md) · [Loops](campaign/agent-a/studies/LAW-0310/loops.md) · [Fermions](campaign/agent-a/studies/LAW-0310/fermions.md) · [ZIP](campaign/agent-a/archives/LAW-0310.zip) · [SHA256](campaign/agent-a/archives/LAW-0310.sha256) · [Replay](campaign/agent-a/archives/LAW-0310-clean.log)

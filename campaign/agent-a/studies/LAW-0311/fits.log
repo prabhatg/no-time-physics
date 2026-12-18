@@ -56,7 +56,7 @@ fit C p CI_C CI_p valid strip-linear 0.0528050306 0.678668584 0.0359294421 0.068
 rms op-lower 0.654401055 0.5 0.333333333 0.580474144 0.495920861 0.481966458
 Arb C p within 1e-8 on fixed binary inputs op-lower 2001
 fit C p CI_C CI_p valid op-lower 0.619870869 0.0474338466 0.591832025 0.636449236 0.0387958015 0.0531696778 2000
-polar cases, shifted, worst residual and defect 40 19 3.44796003e-13 0
+polar cases, ending on even cut, worst residual and defect 40 19 3.44796003e-13 0
 geometry n ratio-T pooled-overlap inferred-d/T 128 0.999765235 0.666666667 0.171259562
 geometry n ratio-T pooled-overlap inferred-d/T 256 1.00406738 0.491525424 0.271540808
 geometry n ratio-T pooled-overlap inferred-d/T 512 1.00735779 0.537142857 0.244215315

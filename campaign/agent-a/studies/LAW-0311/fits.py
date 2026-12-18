@@ -65,7 +65,7 @@ fit('rebuild-relative',r,1-r[:,6]/r[:,5],4)
 for tag,key,j in [('fermion','cover',2),('pool','cover',3),('microscopic','micro',2),('strip','strip',2),('strip-linear','strip',3),('op-lower','strip',4)]:
     a=load(key);fit(tag,a,a[:,j])
 r=load('polar')
-emit('polar cases, shifted, worst residual and defect',len(r),sum(r[:,2]%2==0),r[:,4].max(),abs(r[:,5]-1).max())
+emit('polar cases, ending on even cut, worst residual and defect',len(r),sum(r[:,2]%2==0),r[:,4].max(),abs(r[:,5]-1).max())
 r=load('geometry')
 for n in np.unique(r[:,0]):
     t=r[r[:,0]==n]
