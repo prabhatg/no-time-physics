@@ -1,0 +1,6 @@
+gauge invariance: CC(q xi + xi q) = Matrix([[0, 0, 0], [0, 0, 0], [0, 0, 0]])
+divergence q_i S_ij = Matrix([[0, 0, 0]])
+A.CC(A) = 2*q**2*(a00*a11 - a01**2)
+TT plus (a00=-a11) : energy per unit norm = -q**2
+TT cross (a01) : energy per unit norm = -q**2
+transverse trace (a00=a11) : energy per unit norm = q**2
