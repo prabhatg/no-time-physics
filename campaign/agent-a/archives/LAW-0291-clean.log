@@ -1,0 +1,300 @@
+LAW-0291.zip: OK
+94fd7103ba89f524f91d84e103a75a16293d72767fabb296613a95aff6019a07  LAW-0291.zip
+Clean extracted archive
+poles passed
+threshold passed
+angular passed
+waves passed
+readout passed
+magnetic passed
+boxes passed
+gates passed
+grid passed
+ratios passed
+review_tests passed
+16 UNSAT and 10 SAT, 36 Lean declarations recorded
+Full Lean replay passed
+Review coverage: 100 distinct studies in order
+'Stable.lattice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stable.latticeStrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stable.chargedVertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stable.stressCommutes' does not depend on any axioms
+'Stable.seagull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stable.chargeOrigin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stable.slopeMismatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stable.sharing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stable.harmonicSlope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stable.speed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stable.rootCompare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stable.landau' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stable.pairBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stable.axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stable.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stable.triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stable.diameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stable.ward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stable.clock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stable.strain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stable.universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stable.refresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stable.ruler' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stable.disconnected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stable.rayLandau' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stable.invariantStress' depends on axioms: [propext]
+'Stable.pairedVertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stable.distinguish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stable.benchmark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stable.minimax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stable.optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stable.pairLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stable.commonLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stable.sensorCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stable.sharingGrid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stable.endpointGain' depends on axioms: [propext, Classical.choice, Quot.sound]
+original photon -> +- root counts 10 threshold in 5.50649180664024706373551646 5.50649180664024706373551648
+original positive -> ++- root counts 47 threshold in 11.64889183731344335973994663 11.64889183731344335973994664
+corrected photon -> +- root counts 10 threshold in 5.54768252268030754418760944 5.54768252268030754418760945
+corrected positive -> ++- root counts 47 threshold in 11.65942206129388914979984612 11.65942206129388914979984613
+Laurent rank 9
+moves 2 R 6 excess -623/440 -591490123/4694976000
+moves 2 R 7 excess -829/528 -576694333/4173312000
+moves 2 R 8 excess -569/330 -564857701/3755980800
+moves 9 R 6 excess -223561/170280 -3278671117612267563457209769098282029/24230499608832871169529412524861235200
+moves 9 R 7 excess -3454547/2383920 -9000083876676496267978362568079574869/60576249022082177923823531312153088000
+moves 9 R 8 excess -94481/59598 -19606979918644647254627401426826889331/121152498044164355847647062624306176000
+diagonal unsat
+shared witness a=2 x=1 y=1
+shared sat
+opposite unsat
+cancel_one witness a=1 b=-1
+cancel_one sat
+time_vertex witness a=1 b=0 c=-1
+time_vertex sat
+speed unsat
+triangle unsat
+support unsat
+higher_pairs unsat
+mass unsat
+sharing unsat
+chord unsat
+sat unsat
+origin witness c=-1/3 e=4/3 f=2/3
+origin sat
+recoil unsat
+strain unsat
+strain_rival witness g=1 x=-1/27
+strain_rival sat
+preferred unsat
+refresh witness a=2 b=3 c=4 d=3/2
+refresh sat
+label witness a=1 b=6 x=2 y=3
+label sat
+closure unsat
+sharp witness a=6/5 b=1 x=1/10
+sharp sat
+common unsat
+common_sharp witness a=8/7 x=1/7
+common_sharp sat
+offset witness a=4/3 b=10/9 d=-2/9
+offset sat
+paired_grid unsat
+1 1 3/2 0.01 1.4999805
+1 1 3/2 0.001 1.4999998
+2 1 33/40 0.01 0.8249990
+2 1 33/40 0.001 0.8250000
+11 6 9/11 0.01 0.8181300
+11 6 9/11 0.001 0.8181813
+LAW files manifest Lean SMT2 unsat sat other
+LAW-0192 173 172 4 0 0 0 0
+LAW-0193 160 159 5 0 0 0 0
+LAW-0194 114 113 5 0 0 0 0
+LAW-0195 167 166 6 0 0 0 0
+LAW-0196 158 157 7 0 0 0 0
+LAW-0197 215 214 10 0 0 0 0
+LAW-0198 150 149 7 0 0 0 0
+LAW-0199 190 189 8 0 0 0 0
+LAW-0200 291 290 13 0 0 0 0
+LAW-0201 292 291 15 0 0 0 0
+LAW-0202 229 228 9 0 0 0 0
+LAW-0203 153 152 6 0 0 0 0
+LAW-0204 161 160 8 0 0 0 0
+LAW-0205 167 166 9 0 0 0 0
+LAW-0206 221 220 12 0 0 0 0
+LAW-0207 293 292 14 0 0 0 0
+LAW-0208 276 275 13 0 0 0 0
+LAW-0209 176 175 8 0 0 0 0
+LAW-0210 187 186 14 0 0 0 0
+LAW-0211 233 232 14 0 0 0 0
+LAW-0212 155 154 8 0 0 0 0
+LAW-0213 177 176 10 0 0 0 0
+LAW-0214 96 95 6 0 0 0 0
+LAW-0215 109 108 7 0 0 0 0
+LAW-0216 87 86 8 0 0 0 0
+LAW-0217 99 98 11 0 0 0 0
+LAW-0218 93 92 9 0 0 0 0
+LAW-0219 94 93 9 0 0 0 0
+LAW-0220 97 96 9 0 0 0 0
+LAW-0221 110 109 12 0 0 0 0
+LAW-0222 115 114 9 0 0 0 0
+LAW-0223 172 171 11 0 0 0 0
+LAW-0224 29 28 1 0 0 0 0
+LAW-0225 75 74 2 0 0 0 0
+LAW-0226 112 111 3 0 0 0 0
+LAW-0227 104 103 4 0 0 0 0
+LAW-0228 76 75 3 0 0 0 0
+LAW-0229 81 80 4 0 0 0 0
+LAW-0230 85 84 3 0 0 0 0
+LAW-0231 93 92 2 0 0 0 0
+LAW-0232 68 67 2 0 0 0 0
+LAW-0233 79 78 1 0 0 0 0
+LAW-0234 91 90 1 0 0 0 0
+LAW-0235 118 117 1 0 0 0 0
+LAW-0236 64 63 1 0 0 0 0
+LAW-0237 76 75 1 0 0 0 0
+LAW-0238 138 137 5 0 0 0 0
+LAW-0239 107 106 3 0 0 0 0
+LAW-0240 105 104 6 0 0 0 0
+LAW-0241 115 114 7 0 0 0 0
+LAW-0242 158 157 8 0 0 0 0
+LAW-0243 125 124 8 0 0 0 0
+LAW-0244 102 101 6 0 0 0 0
+LAW-0245 108 107 6 0 0 0 0
+LAW-0246 116 115 7 0 0 0 0
+LAW-0247 150 149 7 0 0 0 0
+LAW-0248 121 120 5 0 0 0 0
+LAW-0249 129 128 4 0 0 0 0
+LAW-0250 124 123 8 0 0 0 0
+LAW-0251 94 93 5 0 0 0 0
+LAW-0252 83 82 4 0 0 0 0
+LAW-0253 121 120 7 0 0 0 0
+LAW-0254 114 113 5 0 0 0 0
+LAW-0255 131 130 7 0 0 0 0
+LAW-0256 133 132 7 0 0 0 0
+LAW-0257 153 152 9 0 0 0 0
+LAW-0258 142 141 8 0 0 0 0
+LAW-0259 119 118 7 0 0 0 0
+LAW-0260 143 142 7 0 0 0 0
+LAW-0261 148 147 7 0 0 0 0
+LAW-0262 177 176 8 0 0 0 0
+LAW-0263 70 69 1 0 0 0 0
+LAW-0264 94 93 1 0 0 0 0
+LAW-0265 80 79 1 0 0 0 0
+LAW-0266 118 117 1 0 0 0 0
+LAW-0267 117 116 3 0 0 0 0
+LAW-0268 209 208 2 0 0 0 0
+LAW-0269 150 149 1 0 0 0 0
+LAW-0270 129 128 4 0 0 0 0
+LAW-0271 207 206 2 0 0 0 0
+LAW-0272 103 102 1 0 0 0 0
+LAW-0273 99 98 2 0 0 0 0
+LAW-0274 81 80 3 0 0 0 0
+LAW-0275 81 80 4 0 0 0 0
+LAW-0276 87 86 8 0 0 0 0
+LAW-0277 89 88 5 0 0 0 0
+LAW-0278 94 93 7 0 0 0 0
+LAW-0279 83 82 7 0 0 0 0
+LAW-0280 82 81 6 0 0 0 0
+LAW-0281 92 91 7 0 0 0 0
+LAW-0282 105 104 7 0 0 0 0
+LAW-0283 101 100 7 0 0 0 0
+LAW-0284 80 79 6 0 0 0 0
+LAW-0285 27 26 1 0 0 0 0
+LAW-0286 75 74 3 0 0 0 0
+LAW-0287 67 66 1 28 19 9 0
+LAW-0288 54 53 1 17 12 5 0
+LAW-0289 68 67 2 29 23 6 0
+LAW-0290 62 61 1 26 17 9 0
+TOTAL 12421 12322 581 100 71 29 0
+Laurent rank 9
+moves 2 second -37/240 fourth -168689/13824000 -0.0122026186
+by first overlap [(0, Fraction(-14413, 1382400)), (1, Fraction(-24559, 13824000))]
+1/10 series only 1.99845711
+1/2 series only 1.96069567
+1 series only 1.83363071
+2 series only 1.18809144
+3 series only -0.37591211
+moves 9 second -2957/18480 fourth -1097616970321588693/419526154584561024000 -0.0026163255
+by first overlap [(0, Fraction(26666178083208107, 1351130932639488000)), (1, Fraction(-1356102751, 1750484736000)), (2, Fraction(8957505132534199, 27968410305637401600)), (3, Fraction(-36218635847557, 4145515361507520)), (5, Fraction(-102028937141344033, 13984205152818700800)), (8, Fraction(-1547563732504081, 263852927411673600))]
+1/10 series only 1.99839963
+1/2 series only 1.95983377
+1 series only 1.83737285
+2 series only 1.31809550
+3 series only 0.34798023
+A
+bare minus temporal square row bounds [2/3, 56/27, 49/27]
+slopes 3/4 39/43 tagged 285/344 shared 78/95 sum kinetic masses 95/39
+acceleration 5/6 130/129
+components 1 E² terms [1, -73/768, 2659/32768] lattice sixth 1/360
+components 2 E² terms [2, -41/192, 5081/12288] lattice sixth 1/180
+components 3 E² terms [3, -91/256, 34993/32768] lattice sixth 1/120
+J/k at zero 23/32 swap/u³ limit 87/1024
+B
+bare minus temporal square row bounds [2/3, 2, 49/27]
+slopes 3/4 9/10 tagged 33/40 shared 9/11 sum kinetic masses 22/9
+acceleration 5/6 1
+components 1 E² terms [1, -1/12, 19/256] lattice sixth 1/360
+components 2 E² terms [2, -1/6, 65/192] lattice sixth 1/180
+components 3 E² terms [3, -1/4, 203/256] lattice sixth 1/120
+J/k at zero 13/18 swap/u³ limit 1/16
+minimal and medium redshift [0.00077368707967195 +/- 4.77e-18] [0.00085965231074661 +/- 4.19e-18]
+pressure term parameter for minimal redshift -1/27
+pointwise photon tree mean path bound m=0.511MeV e=0.30 (m) [715.1083569 +/- 1.09e-8]
+Five-group rate multiplier must be below 0.6394662789567349
+91-group shape ratios 2.515515802649421 2.4045408751162936
+Best error on displayed values 0.022555619742072392 lower with rounded inputs 0.022312822306463028
+sigma/W 0.05 I fixed, profiled, local error N=1000, KL 3.4844948 3.3849308 0.01718799 13.560153
+sigma/W 0.2 I fixed, profiled, local error N=1000, KL 2.2355001 1.39813 0.026743991 0.42686208
+sigma/W 1.0 I fixed, profiled, local error N=1000, KL 0.27931449 0.0035579462 0.53015189 0.0013755316
+sigma/W 4.0 I fixed, profiled, local error N=1000, KL 0.01916343 1.144012e-05 9.3494208 5.6192278e-06
+0192-0211 two-scale error 0.022555620
+0212-0231 weak=41 normalized cut difference 0.353553391
+0232-0251 response ratios 357/407 1190/1221 10/9
+0252-0271 four-background GeV² from rounded midpoint [220.902878916 +/- 1.67e-10]
+0272-0291 independent triple cap 0.0504487466
+minimax error A 17/173
+minimax error B 1/10
+B finite grid
+1 1 3/2
+2 1 33/40
+3 2 13/15
+5 3 207/250
+11 6 9/11
+A
+n 1 support 4516484917/5000000000 2558719951/5000000000 207503763/10000000000 sharing 3.0227481 2.4837437 threshold 68831/12500 550651/100000 ~ 5.5064800 5.5065100
+upper witness 6045496287/2000000000 4967523713/2000000000 4052729101/1250000000 11321624899/5000000000
+n 2 support 1180697033/1250000000 3679262037/10000000000 -993335059/10000000000 sharing 4.0892943 3.4703031 threshold 145611/12500 1164891/100000 ~ 11.6488800 11.6489100
+all directions safe through 1073/100
+upper witness 4089294349/1000000000 1735160651/500000000 42305003787/10000000000 3178584957/1000000000
+equal split photon 5.55088946 triple 11.71625482
+B
+n 1 support 4525392439/5000000000 5166360537/10000000000 19916717/2000000000 sharing 3.0092973 2.5383853 threshold 554767/100000 55477/10000 ~ 5.5476700 5.5477000
+upper witness 30092972613/10000000000 25384027387/10000000000 32402862793/10000000000 23074120817/10000000000
+n 2 support 4727365317/5000000000 941452039/2500000000 -1099558787/10000000000 sharing 4.0639252 3.5315717 threshold 1165941/100000 145743/12500 ~ 11.6594100 11.6594400
+all directions safe through 1073/100
+upper witness 40639251759/10000000000 17657948241/5000000000 42189126121/10000000000 32290670157/10000000000
+equal split photon 5.58152017 triple 11.70941508
+A
+K=6 u E+ E- transverse normed Ward [0.357381139966 +/- 5.32e-14] [3.24190899736 +/- 2.12e-12] [2.75809100264 +/- 2.12e-12] [0.319092063921 +/- 1.28e-13] [0.0240504712727 +/- 3.37e-14] [+/- 3.83e-21]
+L, shift-current swap/u^3, frequency proxy/u^3, central projection, stress energy H
+8 [-0.0701811728631 +/- 5.78e-15] [0.0858364182234 +/- 3.79e-14] [0.463935726480 +/- 2.08e-13] [1.97165074732 +/- 3.78e-12]
+12 [-0.0792956485197 +/- 2.54e-14] [0.273508360973 +/- 4.99e-13] [0.626592774685 +/- 3.51e-13] [1.52283645575 +/- 3.04e-12]
+16 [-0.0560807258008 +/- 1.23e-14] [0.469449745676 +/- 4.83e-13] [0.743456952199 +/- 4.37e-13] [1.32564550296 +/- 1.76e-12]
+24 [-0.00393357410938 +/- 1.90e-15] [0.735173033657 +/- 1.36e-13] [0.868137184374 +/- 3.77e-13] [1.15885994387 +/- 2.33e-12]
+32 [0.0280755969248 +/- 1.16e-14] [0.871507461398 +/- 2.55e-13] [0.922383640237 +/- 4.74e-13] [1.09277124266 +/- 1.65e-12]
+48 [0.0572302378349 +/- 4.84e-14] [0.987736692644 +/- 1.43e-13] [0.964521664194 +/- 3.28e-13] [1.04241531000 +/- 1.53e-12]
+64 [0.0688530613920 +/- 4.41e-14] [1.03261394562 +/- 2.63e-12] [0.979870608990 +/- 2.46e-13] [1.02410282176 +/- 2.95e-12]
+patch reduced amplitude and bound coefficient [0.02 +/- 6.48e-3] [+/- 1.14e-14]
+lower endpoint 7.51010332091146e-15
+B
+K=6 u E+ E- transverse normed Ward [0.342317485054 +/- 1.41e-13] [3.25051756976 +/- 1.22e-14] [2.74948243024 +/- 1.23e-14] [0.292936519706 +/- 4.53e-13] [0.0222645246589 +/- 3.62e-14] [+/- 3.99e-21]
+L, shift-current swap/u^3, frequency proxy/u^3, central projection, stress energy H
+8 [-0.0668248391433 +/- 4.66e-14] [0.0837503042443 +/- 3.23e-14] [0.478851274251 +/- 2.79e-13] [1.95909684954 +/- 7.42e-13]
+12 [-0.0769302318433 +/- 3.39e-14] [0.254013000294 +/- 4.50e-13] [0.637229242060 +/- 1.76e-13] [1.51165218331 +/- 2.72e-12]
+16 [-0.0581482362516 +/- 4.84e-14] [0.430259073398 +/- 3.27e-14] [0.749883116208 +/- 3.49e-13] [1.31691604648 +/- 1.59e-12]
+24 [-0.0142600916095 +/- 2.80e-15] [0.670281147283 +/- 2.88e-13] [0.870327780877 +/- 6.17e-14] [1.15387556696 +/- 4.86e-12]
+32 [0.0131120458848 +/- 2.68e-14] [0.794632426872 +/- 4.99e-13] [0.923232897322 +/- 4.66e-13] [1.08972787696 +/- 1.06e-12]
+48 [0.0383007677561 +/- 4.31e-14] [0.901573287117 +/- 1.04e-13] [0.964715735878 +/- 1.40e-14] [1.04098975366 +/- 2.79e-12]
+64 [0.0484138676234 +/- 4.25e-14] [0.943128879817 +/- 4.25e-13] [0.979935201747 +/- 1.77e-13] [1.02328752845 +/- 3.54e-12]
+patch reduced amplitude and bound coefficient [0.02 +/- 4.63e-3] [+/- 9.41e-15]
+lower endpoint 6.085639697886637e-15
+LAW-0291 replay passed

@@ -1,0 +1,36 @@
+diagonal unsat
+shared witness a=2 x=1 y=1
+shared sat
+opposite unsat
+cancel_one witness a=1 b=-1
+cancel_one sat
+time_vertex witness a=1 b=0 c=-1
+time_vertex sat
+speed unsat
+triangle unsat
+support unsat
+higher_pairs unsat
+mass unsat
+sharing unsat
+chord unsat
+sat unsat
+origin witness c=-1/3 e=4/3 f=2/3
+origin sat
+recoil unsat
+strain unsat
+strain_rival witness g=1 x=-1/27
+strain_rival sat
+preferred unsat
+refresh witness a=2 b=3 c=4 d=3/2
+refresh sat
+label witness a=1 b=6 x=2 y=3
+label sat
+closure unsat
+sharp witness a=6/5 b=1 x=1/10
+sharp sat
+common unsat
+common_sharp witness a=8/7 x=1/7
+common_sharp sat
+offset witness a=4/3 b=10/9 d=-2/9
+offset sat
+paired_grid unsat
