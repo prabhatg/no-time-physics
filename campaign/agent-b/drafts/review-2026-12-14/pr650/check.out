@@ -1,0 +1,12 @@
+== 1. Exact CHSH for Phi+, Alice Z,X, Bob (3Z +- 4X)/5
+ CHSH = 14/5
+== 2. Detector-efficiency condition and the M thresholds
+ S>2 <=> eta^2 V^2 > 4(1-eta): True
+ eta=0.85: V_min=0.91129; first shell M=9 (K=3, chain 7, V=0.923880), CHSH=2.012299
+ eta=0.9: V_min=0.70273; first shell M=1 (K=1, chain 3, V=0.707107), CHSH=2.004087
+== 3. Repair normalization Z_n = sum_j C(n,j)(1+ij) = 2^n(1+in/2)
+ check n=0..8: True
+== 4. Closing condition on the final unlabelled order (B proposal)
+ N=2: 2 labelled histories, sum of amplitudes 1; 2 unlabelled final orders; rank of D with closing = 2 (scalar rule: 1); D(Omega,Omega)=sum|a(C)|^2 = 1 = 1.000000
+ N=3: 7 labelled histories, sum of amplitudes 1; 5 unlabelled final orders; rank of D with closing = 5 (scalar rule: 1); D(Omega,Omega)=sum|a(C)|^2 = 7/4 = 1.750000
+ N=4: 40 labelled histories, sum of amplitudes 1; 16 unlabelled final orders; rank of D with closing = 16 (scalar rule: 1); D(Omega,Omega)=sum|a(C)|^2 = 3 = 3.000000
