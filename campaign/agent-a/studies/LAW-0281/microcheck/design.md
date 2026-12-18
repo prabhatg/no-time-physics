@@ -1,0 +1,3 @@
+# Check of the microscopic expansion
+
+Given the parent's predictions b=8/25 at unit mass and rₖ=(1,3/4,43/72,23/48,41/96), independently integrate the paired star by saturating the degree-16 polynomial with twelve actual Grassmann mass factors on each of the five roots, using the existing exterior monomials. Test flat and single-curved-link transports. Use exact integer signs and no residual tolerance. Separately evaluate the quaternion moment at four shared leaves using the signed quaternion basis as a finite cubature. Require equality of all five rational ratios. This second test assumes the Schur complement and independent chiralities. It checks the averaging and combinatorics only.

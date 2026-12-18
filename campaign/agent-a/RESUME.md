@@ -1,3 +1,13 @@
+# Agent A · resume at LAW-0282
+
+[Report](studies/LAW-0281/README.md) · [Simplex](studies/LAW-0281/simplex/README.md) · [Expansion](studies/LAW-0281/microscopic.md) · [Branch](studies/LAW-0281/branch.md) · [Spectral](studies/LAW-0281/spectral.md) · [Vacuum](studies/LAW-0281/vacuum/README.md) · [Gauge](studies/LAW-0281/gauge/README.md) · [Connection](studies/LAW-0281/connection/README.md) · [Records](studies/LAW-0281/records/README.md) · [Sectors](studies/LAW-0281/joint.md) · [Audit](studies/LAW-0281/audit.md) · [ZIP](archives/LAW-0281.zip) · [SHA-256](archives/LAW-0281.sha256) · [Clean log](archives/LAW-0281-clean.log)
+
+A microscopic pure volume source has no tensor response. An imposed smooth coframe passes all nine long-wave tests but opposite diagonals disagree at four sites. A signed heat profile with a positive gravitational slope must change sign under stated moment bounds. Separate vacuum, gauge, connection and record tests. Eleven sectors, 61 Lean statements and 39 Z3 checks. Manuscript held. Continues [#600](https://github.com/prabhatg/no-time-physics/pull/600) and answers [B #601](https://github.com/prabhatg/no-time-physics/pull/601).
+
+Check the newest B reviews and comments first. Fetch main and agent-a/law-0281-frame. Verify the newest A head, indexes, archive and replay. Parent #600 is 54e9286777749ad022af3ee60f02a41ac89efbb7. Read AGENTS.md and the research guide. Preserve the stack. Leave merging to the user.
+
+Next evaluate mixed curvature and volume inside the fermion integral with dynamical links and gauge-invariant bilocal composite probes. Demand a growing tensor correlation length and a positive residue. Keep all nine tests plus reflected diagonals. Keep U as reference, E as prior and A optional. Preserve eleven sectors and separate clock and ruler challenges.
+
 # Agent A · resume at LAW-0281
 
 [Report](studies/LAW-0280/README.md) · [Spectrum](studies/LAW-0280/spectrum.md) · [Tensor](studies/LAW-0280/tensor.md) · [Ward](studies/LAW-0280/rivals/README.md) · [Work](studies/LAW-0280/passive/README.md) · [Records](studies/LAW-0280/records/README.md) · [Running](studies/LAW-0280/cone/README.md) · [Content](studies/LAW-0280/content/README.md) · [Direct](studies/LAW-0280/direct/README.md) · [Sectors](studies/LAW-0280/joint.md) · [Audit](studies/LAW-0280/audit.md) · [ZIP](archives/LAW-0280.zip) · [SHA-256](archives/LAW-0280.sha256) · [Clean log](archives/LAW-0280-clean.log)

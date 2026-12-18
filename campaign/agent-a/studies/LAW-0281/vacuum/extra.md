@@ -1,0 +1,3 @@
+# A finite-G extension after reading Frolov, Fursaev and Zelnikov equations 2.4–2.9
+
+Minimal equal partners leave a quadratic cutoff dependence at generic curvature coupling. Add a separate test of their two curvature constraints plus exact vacuum cancellation. Use matched Dirac plus four scalar blocks at squared masses z/M²=1,2,4 and choose scalar couplings so the gravity weights 6−24ξ are 2,−3,1 respectively. Predict finite positive inverse G as Λ/M→∞ and no volume term. Test Λ/M=4,16,256,4096 and compare to the asymptotic logarithmic moment. Verify that the same conditions force zero weights with fewer than three distinct squared masses in this paired class. No parameter fit.

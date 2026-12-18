@@ -1,0 +1,27 @@
+uniform mean, residuals, ratio [-0.2259721 +/- 4.33e-8] [0.0094506 +/- 3.99e-8] [-0.0189011 +/- 5.98e-8] [1.1309418 +/- 9.42e-8]
+fixed-axis TT slopes mean, difference [0.01252453 +/- 6.03e-9] [0.0022182 +/- 6.28e-8]
+common offset unsat
+all fermions unsat
+minimal partner count unsat
+minimal partner witness sat
+two masses unsat
+finite weights sat
+paired minimal sign failure unsat
+sharp xi 0 inverse G Dirac, Majorana [0.127062334625 +/- 8.48e-14] [0.0635311673125 +/- 4.24e-14]
+sharp xi 1/6 inverse G Dirac, Majorana [0.0423541115416 +/- 3.85e-14] [0.0211770557708 +/- 1.93e-14]
+sharp xi 1/4 inverse G Dirac, Majorana 0 0
+sharp xi 1/3 inverse G Dirac, Majorana [-0.0423541115416 +/- 3.85e-14] [-0.0211770557708 +/- 1.93e-14]
+mixed xi 0 inverse G Dirac, Majorana [0.305783700194 +/- 4.56e-13] [0.152891850097 +/- 2.28e-13]
+mixed xi 1/6 inverse G Dirac, Majorana [0.101927900065 +/- 1.82e-13] [0.0509639500324 +/- 9.18e-15]
+mixed xi 1/4 inverse G Dirac, Majorana 0 0
+mixed xi 1/3 inverse G Dirac, Majorana [-0.101927900065 +/- 1.82e-13] [-0.0509639500324 +/- 9.18e-15]
+unequal vacuum limit [-2.07914131341e-7 +/- 4.34e-19]
+cutoff, unequal vacuum 4 [-2.07913363535e-7 +/- 3.85e-19]
+cutoff, unequal vacuum 16 [-2.07914128336e-7 +/- 3.26e-19]
+cutoff, unequal vacuum 256 [-2.07914131341e-7 +/- 3.88e-19]
+cutoff, unequal vacuum 4096 [-2.07914131341e-7 +/- 4.34e-19]
+three paired blocks curvature limit [0.0367726000254 +/- 4.20e-14] G M² [27.1941608510 +/- 3.69e-11]
+cutoff, 1/(GM²), deficit 4 [0.0321435349516 +/- 4.66e-14] [0.00462906507389 +/- 1.53e-15]
+cutoff, 1/(GM²), deficit 16 [0.0364631625596 +/- 4.84e-14] [0.000309437465890 +/- 3.14e-16]
+cutoff, 1/(GM²), deficit 256 [0.0367713857912 +/- 5.30e-15] [1.21423423664e-6 +/- 4.67e-18]
+cutoff, 1/(GM²), deficit 4096 [0.0367725952823 +/- 4.47e-14] [4.74318659378e-9 +/- 4.69e-21]
