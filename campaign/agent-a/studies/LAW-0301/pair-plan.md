@@ -1,0 +1,3 @@
+# Extension after the first Clifford reduction
+
+The preliminary one-contact channel sum favors a second copy of the atomic ground state. Before evaluating the finite coupling bounds, test the physical periodic two-site slab with A(0) removed. Predict that two transfers on different caps add a scalar to the fourth-order operator. Expect half the one-contact leading gap, with the first ten states transforming as the vector and odd states higher. Use the exact even/odd Schur complement, t=2, g/t=16,32,64,256 and 1024. Expect a separation at 64. Check both charge and neutral sectors and give their accessible weights. The factor 1/2 is exploratory. It follows from the tentative sum of fourth powers of the contact amplitudes, not from observations.
