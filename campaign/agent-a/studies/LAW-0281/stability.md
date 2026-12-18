@@ -1,0 +1,3 @@
+# Additional falsifier after finding the tensor sign failure
+
+Test the simplest local repair of the spectral sector. Add a bare Einstein term equal to the spectral IR slope. Predict a positive total TT stiffness for every positive spacelike momentum for a single heat time, via Jensen. Then demand a positive Källén–Lehmann representation without polynomial contacts for its physical exchange coefficient. Predict failure even for any finite positive bare slope in every signed profile of the no-go class. Use both a general monotonicity argument and a concrete x=16 versus 64 witness. A dynamical theory with different physical variables or restricted momentum domain need not meet this stronger test. No extra pulse or measured propagation data enter.
