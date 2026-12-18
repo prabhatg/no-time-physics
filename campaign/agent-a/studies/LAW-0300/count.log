@@ -1,0 +1,13 @@
+direct incidence checks 1..8 passed
+L, box alpha, cone alpha 8 [4.05577867597 +/- 3.62e-12] [5.35366509530 +/- 2.33e-12]
+L, box alpha, cone alpha 16 [2.91527460320 +/- 2.36e-12] [3.98880845404 +/- 1.65e-13]
+L, box alpha, cone alpha 1000000 [0.0118476848732 +/- 3.34e-14] [0.0167551482528 +/- 2.98e-14]
+L, box alpha, cone alpha 1000000000000000000000000000000000000000000000000000000000000 [1.18476878351e-29 +/- 1.11e-41] [1.67551608191e-29 +/- 4.56e-41]
+uncompensated variance fraction for inherited alpha scale .14162 [0.0002857669306 +/- 3.19e-14]
+uncompensated variance fraction for inherited alpha scale .0080265 [9.179419342e-7 +/- 1.84e-17]
+8, side doubling alpha ratio [0.718795288428 +/- 2.61e-13]
+8->16 cone variances, covariance 575 4991 575/2
+rho, opposite sign probability -7/30 [0.574963326786 +/- 3.99e-13]
+n, k, size, power 1748 979 [2.798040801e-7 +/- 4.55e-17] [0.9002814563 +/- 1.81e-11]
+rho, opposite sign probability -7/90 [0.524782464988 +/- 1.89e-13]
+n, k, size, power 16065 8350 [2.826885103e-7 +/- 1.75e-17] [0.9000226742 +/- 8.22e-12]

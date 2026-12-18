@@ -1,0 +1,22 @@
+V, W(-), W(0), W(+) 0.003783449 0.068751191 0.060117601 0.054013930
+frozen X -0.25 mu -0.015733532 beta 0.118441936 slope 0.114905555
+frozen X 0.25 mu 0.015733532 beta 0.118441936 slope 0.114905555
+feedback X -0.25 mu -0.013757757 beta 0.111221799 slope 0.107900995
+feedback X 0.25 mu 0.017511449 beta 0.124479876 slope 0.120763218
+sign and counter -1 -1 threshold T,D and relative shifts 1.5460119 0.3028005 -0.0053233 -0.0023084
+sign and counter -1 1 threshold T,D and relative shifts 1.3693635 0.2868184 +0.0023658 +0.0010905
+sign and counter 1 -1 threshold T,D and relative shifts 1.2090238 0.2315624 +0.0014942 +0.0006262
+sign and counter 1 1 threshold T,D and relative shifts 1.1187178 0.2239809 -0.0023805 -0.0010445
+keep 0.9973002039 alpha 2.86651571879e-07
+channel 1 gain 6e-05 error bound 0.0018937555 null and signal 0.51001272 0.55478129
+trials 5859 K >= 3191 size 2.8298968e-07 power 0.900389713 expected starts 5874.86
+frozen injected -1 0.49883431
+frozen injected 1 0.50122563
+5 sigma independent Gaussian gain calibration sum of squared counters >= 694445
+channel 2 gain 3e-05 error bound 0.00094687773 null and signal 0.51412615 0.53438807
+trials 29178 K >= 15456 size 2.86583088e-07 power 0.900063174 expected starts 29256.99
+frozen injected -1 0.49913212
+frozen injected 1 0.50078547
+5 sigma independent Gaussian gain calibration sum of squared counters >= 2777778
+thinned all-event counter 48 0.003474066924 0.510042994 0.514151448
+thinned all-event counter 64 0.003474066924 0.510042994 0.514151448

@@ -1,0 +1,3 @@
+# Local symmetric comparator, before evaluating
+
+Use a single 16 of Spin(10) with two spin components at each site. The real and imaginary choice of the symmetric pair matrix in the 10 fixes an on-site quartic H proportional to minus the sum of squares of ten Hermitian pair fields. Particle-hole transform the second spin component to expose a Spin(11) Casimir minus the Spin(10) Casimir. Predict a unique invariant ground ray, a nonzero volume-independent gap and a nonzero one-particle threshold. Challenge this with intersite exchange, physical hopping, and a sign reversal where possible. This is a separate interacting boundary system. It need not gap an existing chiral slab with a free opposite surface.
