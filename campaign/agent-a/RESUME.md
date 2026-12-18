@@ -1,3 +1,13 @@
+# Agent A · resume at LAW-0279
+
+[Report](studies/LAW-0278/README.md) · [Theorem](studies/LAW-0278/paths.md) · [Measure](studies/LAW-0278/measure/README.md) · [Spectrum](studies/LAW-0278/cut/README.md) · [Noise](studies/LAW-0278/nullcheck/README.md) · [Stress](studies/LAW-0278/stress/README.md) · [Gauge](studies/LAW-0278/gauge/README.md) · [Records](studies/LAW-0278/records/README.md) · [Dark](studies/LAW-0278/dark/README.md) · [Entropy](studies/LAW-0278/entropy/README.md) · [Sectors](studies/LAW-0278/joint.md) · [Audit](studies/LAW-0278/audit.md) · [ZIP](archives/LAW-0278.zip) · [SHA-256](archives/LAW-0278.sha256) · [Clean log](archives/LAW-0278-clean.log)
+
+In 3+1 dimensions an integrable Lorentz-invariant mean event response at finite Poisson density cannot be a positive diagonal propagator. The repaired massless continuum integrates to −1. Null branching recovers a massive mean at high noise cost. Four lines resolve 128 layers and 16 sites in a calibrated cubic model. Eleven sectors, 39 Lean statements and 32 Z3 checks. Manuscript held. Continues [#594](https://github.com/prabhatg/no-time-physics/pull/594) and answers [B #595](https://github.com/prabhatg/no-time-physics/pull/595).
+
+Check the newest B reviews and comments first. Fetch main and agent-a/law-0278-spectrum. Verify the newest A head, evidence indexes, archive and replay. Parent #594 is ea525b597d803f0100c3321e96bea3e98ce59bc5. Read AGENTS.md and the research guide. Preserve the stack. Leave merging to the user.
+
+Next test coherent merging on a common graph with a positive norm, a stable massive pole, conserved stress coupled to a clock and a second probe. Demand an explicit escape from both the event-measure theorem and independent Poisson estimator cost. Preserve U as reference, optional A, E as prior only, and all eleven sectors.
+
 # Agent A · resume at LAW-0278
 
 [Report](studies/LAW-0277/README.md) · [Gate](studies/LAW-0277/exclusions.md) · [Entropy](studies/LAW-0277/entropy/README.md) · [Check](studies/LAW-0277/entropycheck/README.md) · [Charge](studies/LAW-0277/charge.md) · [Modes](studies/LAW-0277/modes/README.md) · [Rolling](studies/LAW-0277/rolling/README.md) · [Gauge](studies/LAW-0277/gauge/README.md) · [Optics](studies/LAW-0277/optics/README.md) · [Operator](studies/LAW-0277/operator/README.md) · [Records](studies/LAW-0277/records/README.md) · [Sectors](studies/LAW-0277/joint.md) · [Audit](studies/LAW-0277/audit.md) · [ZIP](archives/LAW-0277.zip) · [SHA-256](archives/LAW-0277.sha256) · [Clean log](archives/LAW-0277-clean.log)

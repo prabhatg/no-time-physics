@@ -1,0 +1,136 @@
+LAW-0278.zip: OK
+fb72db1d75194653beb1660a6612f6dd3c69eb4c6917d9cf2548444ab209cd6b  LAW-0278.zip
+Clean extracted archive
+Subtractions, lower dimensions and finite sample controls passed
+Continuum, integrated weight bounds and conditional force passed
+Lapse, strain and conserved step energy passed
+Gauge vertex, resonant rival and recoil bounds passed
+Unknown layer and site count review passed
+Null-branch work versus noise test passed
+Vacuum-dependent collapse and first-light interval checks passed
+Continuum production and radiation budget controls passed
+     10 sat
+     22 unsat
+'Spectrum.squeeze' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.noPositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.missingWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.signTransfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.mobius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.massless' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.linearEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.stress' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.shot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectrum.rates' depends on axioms: [propext, Classical.choice, Quot.sound]
+signed-cut unsat
+positive-hilbert unsat
+signed-energy-rival sat
+zero-sum-pole unsat
+shot-budget unsat
+null-tree unsat
+rate-balance unsat
+alias-scale sat
+occupancy, relative RMS lower [0.01000000000 +/- 3e-16] [9.975010443 +/- 3.02e-10]
+occupancy, relative RMS lower 1.000000000 [0.7628739784 +/- 3.32e-11]
+occupancy, relative RMS lower 10.00000000 [0.006738099955 +/- 4.54e-13]
+minimum occupancy for 10 percent [4.615120517 +/- 1.59e-10]
+m kappa T mean variance work relRMS pass
+1 0.25 1 0.459697694 2.42568348 0.127625965 3.38801044 False
+1 0.25 3 1.9899925 150.546685 1.35240962 6.16572512 False
+1 0.25 6 0.0398297133 61032.3358 9.067662 6202.58629 False
+1 0.25 10 1.83907153 181936948 73.2099485 7334.35338 False
+1 1 1 0.459697694 0.467463065 0.543080635 1.48730941 False
+1 1 3 1.9899925 5.44458017 9.067662 1.17254835 False
+1 1 6 0.0398297133 120.444996 200.715636 275.541616 False
+1 1 10 1.83907153 6607.39894 11012.2329 44.1994275 False
+1 4 1 0.459697694 0.109218065 2.76219569 0.718910644 False
+1 4 3 1.9899925 0.717153023 200.715636 0.425553805 False
+1 4 6 0.0398297133 4.80511947 81376.3957 55.0357532 False
+1 4 10 1.83907153 38.7756174 242582597 3.38595155 False
+1 16 1 0.459697694 0.0268416264 26.3082328 0.356395398 False
+1 16 3 1.9899925 0.149914819 81376.3957 0.194567744 False
+1 16 6 0.0398297133 0.687809082 1.32445611e+10 20.8222076 False
+1 16 10 1.83907153 2.6101771 1.17692633e+17 0.878489079 False
+0 0.25 1 0.5 2 0.127625965 2.82842712 False
+0 0.25 3 4.5 18 1.35240962 0.942809042 False
+0 0.25 6 18 72 9.067662 0.471404521 False
+0 0.25 10 50 200 73.2099485 0.282842712 False
+0 1 1 0.5 0.5 0.543080635 1.41421356 False
+0 1 3 4.5 4.5 9.067662 0.471404521 False
+0 1 6 18 18 200.715636 0.23570226 False
+0 1 10 50 50 11012.2329 0.141421356 False
+0 4 1 0.5 0.125 2.76219569 0.707106781 False
+0 4 3 4.5 1.125 200.715636 0.23570226 False
+0 4 6 18 4.5 81376.3957 0.11785113 False
+0 4 10 50 12.5 242582597 0.0707106781 True
+0 16 1 0.5 0.03125 26.3082328 0.353553391 False
+0 16 3 4.5 0.28125 81376.3957 0.11785113 False
+0 16 6 18 1.125 1.32445611e+10 0.0589255651 True
+0 16 10 50 3.125 1.17692633e+17 0.0353553391 True
+Arb decisive controls
+k,t,relRMS 1.000000000 3.000000000 [1.172548349 +/- 2.68e-10]
+k,t,relRMS 1.000000000 10.00000000 [44.19942746 +/- 2.99e-10]
+k,t,relRMS 16.00000000 3.000000000 [0.1945677442 +/- 4.32e-11]
+k,t,relRMS 16.00000000 10.00000000 [0.8784890790 +/- 4.90e-11]
+lap -1024*t**5 + 11008*t**4 - 29952*t**3 + 19776*t**2 - 1344*t
+tail32 [0.0083535912706304978171858671676142383743955881031305812638047300534147589776872239445748685195753035 +/- 6.46e-101] second derivative [2.1485917317405870328799308055289438874652052174961620580935091447951067680620582237165363373444167 +/- 5.85e-98]
+tail [1.119889054154122222800567960414221779588112369770778746677797780379370400286576427238418486656227e-59 +/- 5.35e-156]
+q and A
+0 [-0.38984840062 +/- 3.17e-12]
+1 [-0.10152652129 +/- 2.00e-12]
+2 [0.21460618277 +/- 3.82e-12]
+3 [0.11476890990 +/- 2.52e-12]
+4 [-0.024056591467 +/- 3.21e-13]
+5 [-0.013640171491 +/- 4.29e-14]
+6 [0.0048726796176 +/- 2.62e-14]
+7 [0.00028532699947 +/- 2.36e-15]
+8 [-0.00050247446604 +/- 3.78e-15]
+9 [0.00012589644495 +/- 8.87e-16]
+10 [-4.5399470582e-6 +/- 2.21e-17]
+11 [-6.5494541719e-6 +/- 3.25e-18]
+437 [0.2228077505790721292039358476263288174697321901887166422559829254023844143789034588104316983963750 +/- 6.16e-98]
+K bound q>=1 [12.19343993 +/- 4.64e-9]
+δ,x,abs(global min) lower upper [0.010000000000 +/- 3e-17] 0 [3.3354507491e-5 +/- 2.13e-16] [3.3489396508e-5 +/- 2.08e-17]
+δ,x,abs(global min) lower upper [0.010000000000 +/- 3e-17] [0.010000000000 +/- 3e-17] [3.2695833701e-5 +/- 3.21e-16] [3.4170921673e-5 +/- 4.03e-16]
+δ,x,abs(global min) lower upper [0.0050000000000 +/- 3e-18] 0 [8.3510895639e-6 +/- 1.03e-17] [8.3597449860e-6 +/- 4.17e-17]
+δ,x,abs(global min) lower upper [0.0050000000000 +/- 3e-18] [0.010000000000 +/- 3e-17] [8.1864488990e-6 +/- 3.64e-17] [8.5295786222e-6 +/- 1.98e-17]
+negative area lower bound [0.70804800 +/- 3e-13]
+upper bound negative area [137.86951 +/- 2.14e-6]
+r/L potential force abs upper [2.651690098e+15 +/- 2.58e+4] [1.422179670e-35 +/- 4.11e-45] [4.266539011e-35 +/- 2.33e-45]
+r/L potential force abs upper 100.0000000 [1.000000000e-8 +/- 5.42e-20] [3.000000000e-8 +/- 2.76e-18]
+number, mass, momentum, birth energy, momentum², momentum²/mass [1, 8/15, 1/3, 2/3, 1/8, 16/35]
+t fraction, width ratio, rest ratio 0 0 0
+t fraction, width ratio, rest ratio 0.5000000000 [1.989436789e-12 +/- 3.52e-22] [0.1061032954 +/- 5.41e-12]
+J to fit [5.089380099e+12 +/- 1.85e+2]
+t fraction, width ratio, rest ratio 1.000000000 [7.957747155e-12 +/- 4.06e-22] [0.4244131816 +/- 2.17e-11]
+J to fit [1.272345025e+12 +/- 2.97e+2]
+t fraction, width ratio, rest ratio 2.000000000 [3.183098862e-11 +/- 1.63e-21] [1.697652726 +/- 3.14e-10]
+J to fit [3.180862562e+11 +/- 24.1]
+w_rec upper, relative energy excess today upper [3.400802857e-19 +/- 1.43e-29] [4.285714286e-25 +/- 2.86e-35]
+kinetic deltaNeff upper early and recombination [9.171246283e-13 +/- 3.37e-23] [1.000582969e-17 +/- 4.39e-27]
+radiation-like deltaNeff total upper era, latest switch for <.1 [19.61464222 +/- 2.27e-9] [4.672990075e-6 +/- 3.14e-16]
+late-cold unsat
+early-hot unsat
+scale-free-rival sat
+fixed-production-rival unsat
+radiation overspend ratios primary and fitted [53.21304269 +/- 3.04e-10] [677.0535012 +/- 4.42e-8]
+compatible launch primary, fitted, fitted w_rec upper [1.879238528e-14 +/- 2.75e-24] [1.476988153e-15 +/- 2.29e-25] [7.418831040e-25 +/- 3.01e-35]
+rest ratio at frozen launch with radiation fixed [0.007975736025 +/- 3.20e-14]
+nu A tau refHeat 0 0.0000000 1.5000000 6.7500000
+nu A tau refHeat 0.5 0.1545228 1.2632800 2.4601108
+nu A tau refHeat 1 0.3090455 0.9993946 0.5541946
+nu A tau refHeat 2 0.6180910 0.5861902 0.0064354
+nu mode omega50 window L50 [mass lnZboxed lnZfull] primary then wide
+0 varying 0.9290129 0.0673396 13.0909250 0.2408270 -0.0099985 -1.4336750 0.3580407 -0.0498914 -1.0770001
+0.5 frozen 0.9124594 0.0748667 10.4263339 0.2675906 -0.0087785 -1.3270756 0.3975032 -0.0478483 -0.9704006
+0.5 varying 0.9074826 0.0769549 9.8116629 0.2748551 -0.0080603 -1.2995715 0.4078606 -0.0460666 -0.9428965
+1 frozen 0.9019361 0.0805253 9.2001392 0.2877012 -0.0075063 -1.2533392 0.4270073 -0.0457101 -0.8966643
+1 varying 0.8903874 0.0856517 8.1254266 0.3054084 -0.0055117 -1.1916172 0.4519747 -0.0408133 -0.8349423
+time2 0.7519035 0.1082809 3.0315808 0.3775325 0.0122061 -0.9618925 0.5404434 0.0101478 -0.6052175
+both 0.6700497 0.1161027 2.0313567 0.4026205 0.0159725 -0.8937884 0.5711768 0.0229430 -0.5371134
+2 frozen 0.8944494 0.0857211 8.4766257 0.3069596 -0.0080581 -1.1890972 0.4556532 -0.0463990 -0.8324223
+2 varying 0.8672720 0.0993036 6.5361283 0.3532669 -0.0013743 -1.0419056 0.5195515 -0.0304413 -0.6852307
+refinement 1.27e-06 4.96e-07 2.52e-04 1.77e-06 2.86e-09 7.36e-06 2.64e-06 3.73e-09 7.36e-06
+growth integral cross-check passed
+LAW-0278 replay passed
