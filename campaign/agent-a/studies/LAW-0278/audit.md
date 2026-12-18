@@ -1,0 +1,21 @@
+# Audit, sources and offline replay
+
+Started from [#594](https://github.com/prabhatg/no-time-physics/pull/594) at ea525b597d803f0100c3321e96bea3e98ce59bc5. Parent archive checksum and full replay passed, 18 UNSAT and 10 SAT. [#593](https://github.com/prabhatg/no-time-physics/pull/593) was latest when the [primary protocol](plan.md) was frozen. Agent B posted [#595](https://github.com/prabhatg/no-time-physics/pull/595) during analysis. Its two-million-draw check gave .928 and .0675 for the parent stellar prior. The charged-condensate background behavior has known antecedents as discussed in [the ledger](joint.md). The [cut test](spectral.md) and [null alternative](null.md) were frozen separately at that point before their evaluations. No external review of LAW-0278 itself is assumed.
+
+| Independent challenge | Information shared | Outcome |
+|---|---|---|
+| [Mathematical](measure/README.md) | Primary plan and parent | Extended the high-frequency contradiction to finite subtractions, identified the dimension boundary and built a signed finite rival |
+| [Physical](stress/README.md) | Layer action and modes | Two calibrated sources differ. Finite stencils cannot match unwrapped phase energy on an open band |
+| [Gauge](gauge/README.md) | Layer and parent path rules | Retarded Ward test passes, induced kinetic term fails. A separate Maxwell action permits different photon channels |
+| [Measurement](records/README.md) | Layer action | Recovered two separate counts with error bounds. Common dilation survives |
+| [Adaptive rates](nullcheck/README.md) | Null proposal only, same mathematical reviewer | Sharp work versus noise bound, plus a lower-cost continuum rival with additional inputs |
+| [Dark matter](dark/README.md) | B prompt and signed failure | Separate positive surrogate. Initial launch overspent radiation. Earlier fitted launch retained as a sensitivity test |
+| [Cosmology](entropy/README.md) | Parent prediction, code and priors | Matched reference history leaves off-reference predictions free |
+
+Agent A supplied the primary theorem, spectral sign and global bound, stress localization, point-force benchmark and branching model. Reported comparisons of different actions are controls. There is no multiplication of their probabilities or claim that their individually successful features coexist.
+
+**Scope of proof.** 39 Lean statements with printed axiom dependencies. [Budget.lean](Budget.lean) checks the high-frequency contradiction from the analytical estimates, sign transfer, weight bookkeeping, energy identity, branching resolvent, noise and rate algebra. Substudies check the additional reductions. Z3 gives 22 UNSAT and 10 SAT for named real algebra queries. SAT may witness only the reduced constraints. Arb bounds constants, mode comparisons, spectral interpolation and sampling values. The Laplace and measure argument, slit contour, Fourier tails, detector interpretation, conservation laws beyond the displayed algebra and Cauchy optimization are analytical. Cosmological ODEs and fitted evidence are numerical. No detector data were newly acquired.
+
+The [nonlocal scalar literature](https://arxiv.org/abs/1411.6513) motivates treating the cut explicitly. The model definitions, coefficients and stability premise are inherited from [LAW-0277](../LAW-0277/operator/README.md). [Saravani and Aslanbeigi](https://arxiv.org/abs/1502.01655) motivate the positive continuum rival. No priority claim is made for standard spectral identities, Klein–Gordon Green functions, general sampling inequalities or the known thermal phase.
+
+**Replay.** From the extracted LAW-0278 directory, run bash verify.sh with Python 3.12.16, [requirements](requirements.txt), Lean 4.19.0 on PATH and MATHLIB_ROOT pointing at compiled mathlib v4.19.0. No network is used. The --skip-lean option checks the other programs without compiling the proofs. Stored logs and generated SVG use exact comparisons on the tested environment. See [tree.py](tree.py), [coefficients](cut/coeff.py), [scan](cut/scan.py) and [plot](plot.py). The archive includes all new inputs and tests. Historical links use the GitHub checkout. Replaying the earlier stability proof uses the LAW-0277 archive.

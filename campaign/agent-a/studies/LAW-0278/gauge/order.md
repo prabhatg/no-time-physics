@@ -1,0 +1,3 @@
+# Secondary protocol after B #595
+
+Take LAW-0277 repaired finite G and F exactly. Couple external U(1) phases to each nonzero causal edge. Require endpoint covariance under independent node phases and the infinitesimal identity for every ordered pair. Check an exact four-event diamond with bδ²=1/100 in the same normalization test as the parent and holonomy 0, π/2, π. Opposite paths should cancel at π. A nontrivial determinant dependence would falsify the triangular obstruction. Test whether this alone induces photon dynamics. Also state the null residue conditional on independently assigning the same mean free kernel to transverse modes.

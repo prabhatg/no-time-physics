@@ -1,0 +1,3 @@
+# Optimization challenge after reading only null.md
+
+Allow any predictable positive Poisson intensity chosen along the ancestral path, including endpoint T and a detector frame. Retain independent subtrees and the exact inverse intensity marks. Minimize product of expected generated descendants C with variance V of the estimate of the integrated retarded field. Predict a sharp Cauchy bound via all depths and an endpoint-aware intensity attaining it in the idealized class. Test m=1, T=1,3,6,10 and κ=1/4,1,4,16, target relative RMS ≤.1. Control m=0 by one-generation termination and compare an unrestricted signed sample. Report numerical or certified results and the extra calibrations. No git writes.
