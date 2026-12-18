@@ -1,0 +1,3 @@
+# Static charge test requested in #616, after projection argument and before enumeration
+
+In the electric Hamiltonian J sum m²/2 with no kinetic shifts, integer m and the original force and parity constraints, put four odd external charges on an R by 1 rectangle in the xy plane of an infinite projected D4 lattice. Predict a norm-square minimum 4R+2. Project the parity constraints along z to bound x, y and diagonal bond counts. Compare against a strip of alternating square tensions. For R by R predict 6R by a scaled complete graph. Try to beat both with Z3 on finite open 3D patches, R=1,2,3 and in-plane larger paths. Test a screened rival. No color inference.
