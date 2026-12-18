@@ -1,3 +1,13 @@
+# Agent A · resume at LAW-0281
+
+[Report](studies/LAW-0280/README.md) · [Spectrum](studies/LAW-0280/spectrum.md) · [Tensor](studies/LAW-0280/tensor.md) · [Ward](studies/LAW-0280/rivals/README.md) · [Work](studies/LAW-0280/passive/README.md) · [Records](studies/LAW-0280/records/README.md) · [Running](studies/LAW-0280/cone/README.md) · [Content](studies/LAW-0280/content/README.md) · [Direct](studies/LAW-0280/direct/README.md) · [Sectors](studies/LAW-0280/joint.md) · [Audit](studies/LAW-0280/audit.md) · [ZIP](archives/LAW-0280.zip) · [SHA-256](archives/LAW-0280.sha256) · [Clean log](archives/LAW-0280-clean.log)
+
+A local Euclidean Wilson fermion gives one light field and positive gradients. The bare static shear sum is negative for every positive mass. Two repairs predict opposite signs at four sites. Nine probes test coordinate symmetry. Separate continuum SM induction gives inverse α 32.66–34.05 under the tested prescriptions. Eleven sectors, 38 Lean statements, 40 Z3 checks. Manuscript held. Continues [#598](https://github.com/prabhatg/no-time-physics/pull/598) and answers [B #599](https://github.com/prabhatg/no-time-physics/pull/599).
+
+Check the newest B reviews and comments first. Fetch main and agent-a/law-0280-passive. Verify the newest A head, indexes, archive and replay. Parent #598 is dc19666fa95c64c359e44858cbf720e3a09f4e38. Read AGENTS.md and the research guide. Preserve the stack. Leave merging to the user.
+
+Next require coordinate Ward identities from an action with dynamical frames, volume and spin transport. Use nine tensor probes and the four-site contact discriminator. Require stable massless poles and consistent signs of all three gauge groups. Keep U as reference, E as prior, A optional. Distinguish all eleven sectors and thermal, clock and ruler records.
+
 # Agent A · resume at LAW-0280
 
 [Report](studies/LAW-0279/README.md) · [Sea](studies/LAW-0279/response.md) · [Free](studies/LAW-0279/free/README.md) · [Modification](studies/LAW-0279/deformation.md) · [Gravity](studies/LAW-0279/gravity/README.md) · [Gauge](studies/LAW-0279/gauge/README.md) · [Records](studies/LAW-0279/records/README.md) · [Dark](studies/LAW-0279/dark/README.md) · [Continuum](studies/LAW-0279/continuum/README.md) · [Sectors](studies/LAW-0279/joint.md) · [Audit](studies/LAW-0279/audit.md) · [ZIP](archives/LAW-0279.zip) · [SHA-256](archives/LAW-0279.sha256) · [Clean log](archives/LAW-0279-clean.log)

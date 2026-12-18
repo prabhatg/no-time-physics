@@ -1,0 +1,7 @@
+# Independent determinant check · fixed before evaluation
+
+Use one Euclidean fermion on a periodic 4⁴ lattice with unit spacing and m=1/4. Test the shared candidate D=m+Σ(1−cos p)+iγ·sin p with r=1, four components, external prescribed source t f. Use actual finite perturbations of the shift matrices, including exponential links. Supply traversal, polarization and amplitude. Compare the curvature of −log|det D| at zero divided by 256 and mean f² with the independently computed momentum kernel. No dynamical gravity or actual recorded duration is assumed.
+
+* Use f=cos(q x₄), q=0,π/2,π. Test A₁ links, A₄ links, h₁₂=h₂₁ and h₁₁=−h₂₂. The metric perturbation contributes iγₐ{hₐμ,sin pμ}/2. Leave the Wilson term unchanged for h. Predict A₄ pure gauge at both nonzero q on the torus. The uniform A₄ can have holonomy and must match uniform A₁. Require transverse and shear variations with q above 10⁻⁵ as sensitivity checks.
+* Hold out the oblique case f=cos(q(x₁+x₂)), h₁₃=h₃₁=−h₂₃=−h₃₂, same q. At q=0 expect twice the single off-diagonal curvature by reflection and permutation symmetry. Keep the two shears at full strength.
+* Use centered differences at .02, .01, .005, .0025 and Richardson extrapolation. Require agreement between the last two fourth-order estimates and symmetry residuals below 10⁻⁷, and agreement with an analytic evaluation within 10⁻⁷, well below the sensitivity gate. Verify the determinant phase near zero and a free momentum-product benchmark separately. These are numerical tolerances.

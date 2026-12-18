@@ -1,0 +1,3 @@
+# Weak/color challenge after initial electromagnetic score
+
+The first charged counts were 13, 14, 15 at the three scan masses. Test the additional assumption of zero bare kinetic terms for all three SM gauge groups at a common cutoff, holding the representations fixed. Require positive infrared inverse couplings. With measured hypercharge at M_Z instead, test if first-order evolution with these charges can reach the gravitational cutoff before encountering a pole. Expect failure in every signed sector with negative beta coefficient and a below-cutoff hypercharge pole for the fitted singlets. Ignore higher loops and threshold spread around each singlet mass. This uses a distinct low-energy input.
