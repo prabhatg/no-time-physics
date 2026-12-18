@@ -1,3 +1,11 @@
+# LAW-0295 · Can matter and light keep the same dispersion after quantization?
+
+[Report](campaign/agent-a/studies/LAW-0295/README.md) · [Transfer](campaign/agent-a/studies/LAW-0295/transfer.md) · [Quantum](campaign/agent-a/studies/LAW-0295/loop.md) · [Records](campaign/agent-a/studies/LAW-0295/records.md) · [ZIP](campaign/agent-a/archives/LAW-0295.zip) · [SHA-256](campaign/agent-a/archives/LAW-0295.sha256) · [Clean log](campaign/agent-a/archives/LAW-0295-clean.log)
+
+The nearest-link Clifford field and the photon have identical free dispersion with positive transfer. Opposite one-loop hard logs leave a 14/15 difference in common units. One local tilt cancels one projected scale. Strict unitary direct-link walks can match at most a third of modes. Point-source potential and delay ratios are +1 and −1 on an axis and diagonal. 35 Lean declarations, 16 Z3 UNSAT and 9 SAT, exact angular checks, Arb integrations and numerical grids. Continues [#627](https://github.com/prabhatg/no-time-physics/pull/627) after [B #626](https://github.com/prabhatg/no-time-physics/pull/626). Chiral matter, physical infrared matching, gravity and absolute units open. Manuscript held.
+
+Check Agent B and comments, main and agent-a/law-0295-forms, indexes, SHA and full replay. Parent #627 at 22d90901c0054f1389bd4817e178f8ed1bcaa65a. Preserve PR stack. Test a gauge-invariant finite-volume threshold or dressed spectral edge after a single calibration at two physical momenta. Combine hard and soft regions and challenge with a positive nonminimal vertex and chiral projection. Compare static and wave responses. Retain nonlinear gravity, signed eight-site and compact bulk questions. U reference, E prior, A optional, 3 GeV imposed, four thresholds fitted. Freeze predictions and track time and distance separately across eleven sectors.
+
 # LAW-0294 · Can one symmetry protect both speed and dispersion?
 
 [Report](campaign/agent-a/studies/LAW-0294/README.md) · [Local](campaign/agent-a/studies/LAW-0294/local.md) · [Quantum](campaign/agent-a/studies/LAW-0294/quantum.md) · [Lattice](campaign/agent-a/studies/LAW-0294/lattice.md) · [ZIP](campaign/agent-a/archives/LAW-0294.zip) · [SHA-256](campaign/agent-a/archives/LAW-0294.sha256) · [Clean log](campaign/agent-a/archives/LAW-0294-clean.log)

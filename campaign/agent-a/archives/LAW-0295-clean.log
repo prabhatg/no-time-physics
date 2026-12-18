@@ -1,0 +1,127 @@
+LAW-0295.zip: OK
+5ff12913223e3acc93ed50567b69a16c17a87adc437f71c22166d476c29d8a61  LAW-0295.zip
+Clean extracted archive
+tree passed
+vertices passed
+angles passed
+heat passed
+geometry passed
+gates passed
+Forms Lean recompiled
+16 UNSAT and 9 SAT, 35 Lean declarations recorded
+'Forms.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Forms.gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Forms.gramPositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Forms.tilt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Forms.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Forms.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Forms.canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Forms.sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Forms.nambu' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Forms.reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Forms.trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Forms.ghost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Forms.spectralTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Forms.rhoShift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Forms.longitudinal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Forms.fermionIBP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Forms.photonIBP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Forms.shiftSign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Forms.pairSign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Forms.mismatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Forms.noCopies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Forms.twoScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Forms.logDifference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Forms.hardPhoton' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Forms.conversion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Forms.axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Forms.time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Forms.length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Forms.rankBudget' depends on axioms: [propext, Quot.sound]
+'Forms.involution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Forms.flatLeak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Forms.shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Forms.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Forms.staticCorrection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Forms.smear' depends on axioms: [propext, Classical.choice, Quot.sound]
+sphere 2/3 [-1/12, 1/8, -1/20] -4/15 14/15
+0.25 16 0.017569575 -0.003281381 2.27e-05
+0.25 32 0.017601972 -0.003287564 9.70e-06
+0.25 64 0.017592281 -0.003283532 7.63e-09
+0.25 96 0.017592274 -0.003283529 3.52e-12
+0.25 192 0.017592274 -0.003283529 9.30e-15
+0.1 16 0.022555032 -0.005045477 2.85e-03
+0.1 32 0.025138958 -0.006057260 2.70e-04
+0.1 64 0.025437314 -0.006174051 2.85e-05
+0.1 96 0.025411416 -0.006163589 2.59e-06
+0.1 192 0.025408829 -0.006162548 3.48e-10
+free unsat
+gram unsat
+canonical unsat
+negative_tilt witness r=-1/4 w=6
+negative_tilt sat
+tilted_pole unsat
+transfer unsat
+ghost_plus unsat
+ghost_minus unsat
+spectral unsat
+critical unsat
+pair unsat
+monotone unsat
+copies unsat
+two_scales unsat
+repair witness f=1 g=-1 q=1/8 r=1/2
+repair sat
+sign_rival witness f=1 g=-1 n=-1
+sign_rival sat
+conversion unsat
+emission witness a=161/1000 b=169/1000 y=1/125
+emission sat
+walk_rank unsat
+walk_saturation witness n=6 r=2 w=2 x=2 y=2
+walk_saturation sat
+walk_coin witness a=1/2 t=1/2
+walk_coin sat
+leakage unsat
+clock witness f=1 t=1
+clock sat
+ruler witness q=1 x=1
+ruler sat
+smearing witness a=1/2 d=1/4
+smearing sat
+offset geometry G scaled_correction inferred_spacing_from_static
+4 axis [0.020288867275 +/- 2.94e-13] [0.31727523372 +/- 2.44e-13] [1.1265438007 +/- 6.61e-12]
+4 diagonal [0.011445856230 +/- 2.81e-13] [-0.16783851971 +/- 1.31e-12] [1.0035094012 +/- 2.23e-11]
+8 axis [0.0099880473834 +/- 3.63e-14] [0.26291462863 +/- 1.78e-12] [1.0255040295 +/- 3.83e-12]
+8 diagonal [0.0057380122754 +/- 1.52e-14] [-0.16706118953 +/- 2.84e-12] [1.0011828690 +/- 8.04e-12]
+16 axis [0.0049785051306 +/- 5.76e-15] [0.25288940149 +/- 4.86e-12] [1.0057622015 +/- 6.61e-12]
+16 diagonal [0.0028708811110 +/- 4.54e-14] [-0.1667726368 +/- 1.40e-11] [1.0003178599 +/- 3.77e-11]
+32 axis [0.0024874048302 +/- 1.02e-14] [0.2507067921 +/- 4.91e-11] [1.0014125864 +/- 6.54e-11]
+32 diagonal [0.0014356744247 +/- 2.53e-14] [-0.166693634 +/- 2.44e-10] [1.000080898 +/- 4.93e-10]
+I, induced rho/e², gap in spacing units at leading order [0.15493339023106 +/- 3.29e-16] [0.11620004267330 +/- 4.96e-15] [0.021316975206379 +/- 2.60e-16]
+mu F G difference 0.25000000000000 [0.017592273521430 +/- 4.74e-16] [-0.0032835285650093 +/- 1.68e-18] [0.020875802086440 +/- 2.25e-16]
+finite remainders, tilt [0.46483400063163 +/- 1.76e-16] [0.11042147248809 +/- 5.86e-17] [0.0038296797940177 +/- 3.29e-17]
+mu F G difference [0.10000000000000 +/- 1e-19] [0.025408828166910 +/- 4.65e-16] [-0.0061625483217566 +/- 2.20e-17] [0.031571376488666 +/- 1.14e-16]
+finite remainders, tilt [0.47114392975853 +/- 1.75e-15] [0.12744737915840 +/- 2.34e-15] [0.0057917900403218 +/- 9.26e-18]
+mu F G difference [0.030000000000000 +/- 1e-20] [0.035597938810527 +/- 2.12e-16] [-0.010176359628642 +/- 2.12e-16] [0.045774298439169 +/- 4.3e-19]
+finite remainders, tilt [0.47299532355272 +/- 4.65e-15] [0.13158895572871 +/- 3.46e-15] [0.0083973255299107 +/- 3.90e-17]
+mu F G difference [0.010000000000000 +/- 1e-20] [0.044877065277026 +/- 3.33e-16] [-0.013880566433645 +/- 4.02e-16] [0.058757631710671 +/- 6.93e-17]
+finite remainders, tilt [0.47323759040351 +/- 3.99e-15] [0.13207978642526 +/- 2.11e-15] [0.010779126664209 +/- 3.82e-17]
+mu F G difference [0.0010000000000000 +/- 3e-21] [0.064319292376550 +/- 9.06e-17] [-0.021656282594409 +/- 3.37e-16] [0.085975574970959 +/- 2.47e-16]
+finite remainders, tilt [0.47327758292831 +/- 4.03e-16] [0.13215653835510 +/- 1.54e-15] [0.015772276479820 +/- 3.84e-16]
+mu F G difference [0.00010000000000000 +/- 3e-22] [0.0837610204360 +/- 2.13e-14] [-0.0294329572594 +/- 4.86e-14] [0.1131939776954 +/- 5.19e-14]
+finite remainders, tilt [0.47327817283 +/- 3.42e-12] [0.13215760982 +/- 2.83e-12] [0.02076551058444 +/- 6.05e-15]
+mu, residual after same tilt [0.030000000000000 +/- 1e-20] [+/- 1.61e-29]
+mu, residual after same tilt [0.0010000000000000 +/- 3e-21] [0.0036874754749549 +/- 3.88e-17]
+illustrative b a y and P/(m/a_spacing)^0.5 [0.16865309639813 +/- 1.22e-15] [0.16076695815822 +/- 1.03e-15] [0.0079181356527643 +/- 3.46e-18] [13.378039547932 +/- 4.10e-13]
+8 Clifford generators, 16 components, 64 anticommutators, chi trace zero
+ghost s E exp(-E) residue -1 [1.3556848618324 +/- 2.69e-15] [0.25777069667453 +/- 3.32e-15] [-0.43746708343959 +/- 6.76e-16]
+ghost s E exp(-E) residue 1 [2.0352626586806 +/- 1.87e-14] [0.13064616264831 +/- 7.40e-16] [-0.076912281798292 +/- 7.70e-17]
+q and transition factor 0.125 0.1251220305
+q and transition factor 0.750 0.1293378480
+q and transition factor 1.500 0.1414279688
+commuting even-algebra basis labels [0, 255] chiral ranks 8 8
+P 0.01 81 Ward, rainbow, longitudinal and transverse identities passed
+P 0.25 81 Ward, rainbow, longitudinal and transverse identities passed
+P 1.0 81 Ward, rainbow, longitudinal and transverse identities passed
+LAW-0295 replay passed
