@@ -28,3 +28,7 @@
 'Readout.areaProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Readout.noSwitch' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Readout.weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Readout.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Readout.weightIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Readout.zeroOverlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Readout.forget' depends on axioms: [propext, Classical.choice, Quot.sound]

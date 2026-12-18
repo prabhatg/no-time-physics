@@ -56,3 +56,7 @@ check('void',unsat,x>=0,y>=0,u>=v,v>=0,d>=1,
 check('screen',unsat,p>0,q>0,u>v,r*(p+q)==p*u+q*v,Or(r<=v,r>=u))
 check('mixture',unsat,x>0,x<1,u!=v,x*(1-x)*(u-v)**2<=0)
 check('iid',unsat,u>0,x>0,y>0,x*y*u==0)
+check('frame',unsat,a>b,b>=0,(a+b)*x==q,(a-b)*w==q*x,(a*a-b*b)*w!=q*q)
+check('decay',unsat,a>b,b>=0,(a-b)*w==q*s,-(1-w)*a*x-w*b*y!= -a*((1-w)*x+w*y)+q*s*y)
+check('cluster',unsat,x>=0,y>=0,1-(1-x)*(1-y)>x+y)
+check('plateau',sat,a==2,b==0,100*q==1,w*(a*a-b*b)==q*q,w>0,w<1)

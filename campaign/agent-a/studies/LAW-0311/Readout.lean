@@ -163,4 +163,20 @@ theorem weight (p q x y : ℝ) (a : 0<p) (b : 0<q) (u : y<x) :
 #print axioms areaProduct
 #print axioms noSwitch
 #print axioms weight
+-- h'=−a h + q m z, z'=−b z, (a+b)m=q. Verify the two-exponential solution.
+theorem transfer (a b q m w x y : ℝ)
+    (c : (a-b)*w=q*m) :
+    -(1-w)*a*x-w*b*y = -a*((1-w)*x+w*y)+q*m*y := by
+  linear_combination y*c
+theorem weightIdentity (a b m q w : ℝ) (h : (a+b)*m=q)
+    (p : (a-b)*w=q*m) : (a^2-b^2)*w=q^2 := by
+  linear_combination q*h + (a+b)*p
+theorem zeroOverlap (a b w : ℝ) (h : a>b) (p : (a-b)*w=0) : w=0 :=
+  (mul_eq_zero.mp p).resolve_left (sub_ne_zero.mpr (ne_of_gt h))
+theorem forget (p q : ℝ) (u : 0≤p) (v : 0≤q) : 1-(1-p)*(1-q) ≤ p+q := by
+  nlinarith
+#print axioms transfer
+#print axioms weightIdentity
+#print axioms zeroOverlap
+#print axioms forget
 end Readout
