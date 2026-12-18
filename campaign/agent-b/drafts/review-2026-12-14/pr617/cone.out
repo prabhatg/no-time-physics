@@ -1,0 +1,9 @@
+1. axial fastest speed sqrt(1.5) = 1.224744871391589
+2. max of C - v^2(1-v^2)/Delta_min over 20000 random cases: -2.5176132206920695e-05 (<=0 means bound holds)
+3. max low-branch slope d omega^2/dk^2 with positive spectral weight: 0.9999998766486037 (<1: strictly subluminal)
+   continuum rho=0.3 on [4,400]: slope at omega^2=0: 0.9308820080510923
+4. max group speed of 3D nearest-neighbour band (m=0): 0.9998794640667091 ; m=1: 0.752065988746269
+5. m=1 k=  2.0 axial group speed 0.600000
+5. m=1 k= 20.0 axial group speed 0.702758
+5. m=2 k=  2.0 axial group speed 0.453557
+5. m=2 k= 20.0 axial group speed 0.697609
