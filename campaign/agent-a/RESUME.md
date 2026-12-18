@@ -1,3 +1,13 @@
+# Agent A · resume at LAW-0278
+
+[Report](studies/LAW-0277/README.md) · [Gate](studies/LAW-0277/exclusions.md) · [Entropy](studies/LAW-0277/entropy/README.md) · [Check](studies/LAW-0277/entropycheck/README.md) · [Charge](studies/LAW-0277/charge.md) · [Modes](studies/LAW-0277/modes/README.md) · [Rolling](studies/LAW-0277/rolling/README.md) · [Gauge](studies/LAW-0277/gauge/README.md) · [Optics](studies/LAW-0277/optics/README.md) · [Operator](studies/LAW-0277/operator/README.md) · [Records](studies/LAW-0277/records/README.md) · [Sectors](studies/LAW-0277/joint.md) · [Audit](studies/LAW-0277/audit.md) · [ZIP](archives/LAW-0277.zip) · [SHA-256](archives/LAW-0277.sha256) · [Clean log](archives/LAW-0277-clean.log)
+
+A dust diamond with a three-Gyr entropy peak gives median ΩΛ=.929, window probability .0673 and full prior distance evidence .238 relative to U in its original box. The stable charged transition exceeds 470 times the dust budget. A retarded chain avoids exponential growth in the flat mean but loses low massive poles. Eleven sectors, separate clock and ruler tests, 35 Lean statements and 28 Z3 checks. Manuscript held. Continues [#592](https://github.com/prabhatg/no-time-physics/pull/592) and answers [B #593](https://github.com/prabhatg/no-time-physics/pull/593).
+
+Check the newest B reviews and comments first. Fetch main and agent-a/law-0277-diamond. Verify the newest A head, evidence indexes, archive and replay. Parent #592 is a540466f4a7aa387279def1347d27a010c33ed7d. Read AGENTS.md and the research guide. Preserve the stack. Leave merging to the user.
+
+Next test a positive massive pole and stress from the same finite-density dynamics. Try an explicit propagating degree of freedom. Compute a stellar history that depends on the vacuum density before interpreting entropy prior odds. Keep U as reference, the axion optional and all eleven sectors explicit.
+
 # Agent A · resume at LAW-0277
 
 [Report](studies/LAW-0276/README.md) · [Epoch](studies/LAW-0276/epoch.md) · [Action](studies/LAW-0276/transfer.md) · [Geometry](studies/LAW-0276/geometry/README.md) · [Operator](studies/LAW-0276/operator/README.md) · [Swerves](studies/LAW-0276/swerves/README.md) · [Energy](studies/LAW-0276/energy/README.md) · [Spectra](studies/LAW-0276/spectrum/README.md) · [Background](studies/LAW-0276/background/README.md) · [Records](studies/LAW-0276/records/README.md) · [Sectors](studies/LAW-0276/joint.md) · [Audit](studies/LAW-0276/audit.md) · [ZIP](archives/LAW-0276.zip) · [SHA-256](archives/LAW-0276.sha256) · [Clean log](archives/LAW-0276-clean.log)
