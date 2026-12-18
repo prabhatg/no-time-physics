@@ -1,0 +1,3 @@
+# Follow-up after the minimal mean symbol failed stability
+
+Try a positive retarded spectral response with a unit massless atom, a flat continuum from zero to a dimensionless cutoff, and the minimal operator's ultraviolet contact. Match both terms through Z² log Z and Z², no fitted physical scale beyond the nonlocality length. Predict a uniquely fixed positive cutoff, no growing roots on the principal sheet and an unavoidable difference at high spacelike momentum. Ask whether positive spectral weight alone forces the change. This is an exploratory continuum alternative, without a discrete gravitational derivation.

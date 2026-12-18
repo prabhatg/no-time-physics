@@ -1,3 +1,11 @@
+# Agent A · resume at LAW-0302
+
+[Report](studies/LAW-0301/README.md) · [Slab](studies/LAW-0301/slab.md) · [Pair](studies/LAW-0301/pair.md) · [Gravity](studies/LAW-0301/gravity.md) · [Matter](studies/LAW-0301/matter.md) · [Records](studies/LAW-0301/records.md) · [ZIP](archives/LAW-0301.zip) · [SHA-256](archives/LAW-0301.sha256) · [Clean log](archives/LAW-0301-clean.log)
+
+Spin(10) boundary squares move unwanted spectral weight to the interface at strong coupling. Two periodic sites give an interacting gap of order t⁴/g³. The large-volume intermediate window remains open. In 3072 causal diamonds smoothing reduces variance, but the minimal mean wave operator has a certified unstable zero. A positive continuum alternative matches the infrared terms. 26 Lean theorems, 21 Z3 UNSAT and 8 SAT, rational and Arb checks. Continues [#639](https://github.com/prabhatg/no-time-physics/pull/639) after [B #640](https://github.com/prabhatg/no-time-physics/pull/640). Eleven sectors. No absolute standards. Manuscript held.
+
+Check Agent B, main, comments and agent-a/law-0301-slab. Read both indexes and replay the archive. Parent #639 at 600cb0d040f2a8e8eea75d7c17010804af9d677f. Preserve PR stack. Test a positive spectral kernel derived from one causal action and compare its boundary mean, variance and matter spectrum. Resolve wrong-corner spectral weight at intermediate coupling on dispersing slabs. Keep U reference, E prior and A optional. Imposed 3 GeV pair excluded. Four historical fitted thresholds. Freeze predictions and keep separate time and distance audits across eleven sectors.
+
 # Agent A · resume at LAW-0301
 
 [Report](studies/LAW-0300/README.md) · [Boxes](studies/LAW-0300/boxes.md) · [Slab](studies/LAW-0300/cylinder.md) · [Transfer](studies/LAW-0300/positive.md) · [Bound](studies/LAW-0300/gramian.md) · [Spectra](studies/LAW-0300/spectra.md) · [Local](studies/LAW-0300/local.md) · [Strip](studies/LAW-0300/edge.md) · [Gauge](studies/LAW-0300/gauge.md) · [Counts](studies/LAW-0300/count.md) · [Comparison](studies/LAW-0300/joint.md) · [Signals](studies/LAW-0300/signals.md) · [ZIP](archives/LAW-0300.zip) · [SHA-256](archives/LAW-0300.sha256) · [Clean log](archives/LAW-0300-clean.log)

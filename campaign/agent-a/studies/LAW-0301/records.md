@@ -1,0 +1,36 @@
+# One source for curvature and fluctuations?
+
+[First forecast](forecast.md) · [Follow-up](records-plan.md) · [Interval checks](events.log)
+
+## An obstruction for arbitrary local weighting
+
+Suppose the event number N in a fixed physical cell is Poisson of mean M, with uniform conditional locations. For a total weight W let $v=\operatorname{Var}W/M$. With the [parent convention](../LAW-0300/joint.md), if the dimensionless curvature coefficient is κ and the centered weight is converted to a vacuum source, impose $G/\ell^2=1/\kappa$ and $\alpha=(8\pi/3)\sqrt v/\kappa$. Both are extra hypotheses. For iid marks independent of the sprinkling and with positive mean, $v=Ew^2$, $\kappa=Ew$ implies $\alpha\ge8\pi/3$.
+
+A stronger result holds if gravity measures the **response** $\chi=\partial_{\log M}EW/M$ rather than the mean. Keep the marking algorithm fixed under a density change, including all nominal calibrations. It may depend on the entire observed configuration, with independent auxiliary randomness whose distribution is fixed. For perturbation $M\mapsto M(1+\epsilon)$ the likelihood ratio $R=e^{-M\epsilon}(1+\epsilon)^N$ has mean one and variance $e^{M\epsilon^2}-1$. Cauchy–Schwarz gives
+$$(E'W-EW)^2\le\operatorname{Var}W(e^{M\epsilon^2}-1).$$
+In the limit $\chi=\operatorname{Cov}(W,N)/M$ and $\chi^2\le v$. Thus taking $\kappa=\chi>0$ blocks suppression **even for dependent weights**. Equality needs an affine count statistic. Include every extra region or correlated clock whose likelihood also changes. The [Lean file](Slab.lean) proves the finite weighted inequality and scalar implication. The Poisson limit is analytical. This is a response test conditional on the gravitational identification, not a derivation of that identification.
+
+## Competing records
+
+* **Delayed cell normalization.** At nominal M, put $q=e^{-M},p=1-q$ and give each event in an occupied cell $M/(pN)$. This uses the final count and a preferred cell. The expectation of W is M and $v=\chi=M/(e^M-1)$. At M=11 and 17 the mean-coupling amplitudes are .113553 and .007028. With response coupling they are 618.1 and 9986.1. At M=17 a one percent density increase with the rule frozen gives fractional response per fractional density change of $6.47\times10^{-7}$. This is a falsifiable difference even at equal nominal marks. Renormalizing a detector by its final count can counterfeit it.
+* **Separate duration and length readings.** In independent ensembles split each fixed cell first by early versus late ticks, then by equal left and right transverse masks at the same imposed time. Conditional on occupation the measured fractions have mean 1/2 and variance $h/4$, $h=E[1/N\mid N>0]$, by the binomial split. For the unconditioned halves the sum and difference variances are $M^2q/p$ and $M^2h/p$. Both experiments predict correlation $(q-h)/(q+h)$, or −.9996705 at M=11 and −.9999987 at M=17. Empty cells remain in that comparison. Shift the halves into independent cells to obtain zero. The fraction is a record. Choosing equal ticks and masks is external calibration. No duration or length standard follows.
+* **Causal age alternative.** In independent spatial tubes let unit-rate Poisson arrivals carry the elapsed interval since the last arrival. The stationary age has covariance $e^{-T}$ because a reset erases the prior age. The accumulated weight is $T+A(0)-A(T)$. If elapsed intervals are read by counts of an independent rate-r clock divided by r, conditional Poisson variance adds $T/r$. Adjacent windows have covariance $-(1-e^{-T})^2$, while transverse tubes have zero covariance. At T=8, r=4096 the two correlations are −.49934 and zero. This time/space asymmetry separates the alternative from cell normalization. The rule requires a reference clock or externally supplied elapsed time. The score bound must account for events outside the observation window.
+
+For a flat grid past cone of height L sum independent tubes at Manhattan radius j with duration $T=L-j$, multiplicity one at zero and $4j^2+2$ otherwise. The variance per tube is $2(1-e^{-T})+T/r$. For a second cone with the same base and apex L ticks later the covariance is $(1+e^{-L})(1-e^{-T})+T/r$. The variance/mean approaches $8/L+1/r$ to leading order. The asymptotic amplitude floor for mean coupling requires r above 3499 or 1.088 million to reach .14162 or .00803 respectively. Even at L=4096 and r=2²¹ the amplitude is .3701. A preferred frame and clock precision have entered the explanation.
+
+**Variation check.** A fixed weighted point sum minus a continuum volume has only the deterministic volume variation in the interior if all events and marks are held fixed. Adding a fixed scalar weight W to the action density $\sqrt{-g}W(R-2\Lambda_0)$ gives $W(G_{ab}+\Lambda_0g_{ab})+(g_{ab}\Box-\nabla_a\nabla_b)W$. Its divergence is $(\Lambda_0-R/2)\nabla_bW$. Generic conserved matter requires further dynamics or exchange. The [causal-set action](gravity.md) is a separate dynamical candidate and the score inequality cannot be substituted for its field equations.
+
+## Existing data and competing sectors
+
+The [LAW-0300 scorecard](../LAW-0300/joint.md) is unchanged. Relative evidence on eight compressed background summaries is 1 for constant Λ, $1.497\times10^{-6}$ for unit Poisson, below $4\times10^{-31}$ for the specified translated sharp D4 cone, $1.884\times10^{-5}$ for uniform activity and .1943 for log-uniform activity. These particular fluctuation prescriptions are disfavored, with strong prior dependence. The .14162 and .00803 amplitude limits map to active fractions .000286 and .000000919 under their **amplitude** priors. They are not universal fraction bounds. The exact [D4 layer result](checks.log) has leading variance $\pi^2 L^6/432$. The [clock and distance designs](../LAW-0300/signals.md) require counter-dependent gain control of 60 and 30 ppm. Local optical frequency ratios can exceed this precision, but none of the cosmological inputs provides the tagged histories needed for either test.
+
+Retain the hot Dirac-partner branch from [the X calculation](../LAW-0300/signals.md). The start temperatures are minimum bath temperatures in the broken-phase proxy, hence lower requirements on a reheating scenario without later heating. They do not guarantee strings.
+
+| v in GeV | g_X | Minimum start in GeV | Decoupling in GeV | Critical string Gμ |
+|---|---|---|---|---|
+| 10¹¹ | .1 | 1.05 × 10⁹ | 5.11 × 10⁸ | 2.11 × 10⁻¹⁶ |
+| 10¹³ | .1 | 3.16 × 10¹¹ | 2.06 × 10¹¹ | 2.11 × 10⁻¹² |
+| 10¹⁴ | .1 | 4.35 × 10¹² | 2.86 × 10¹² | 2.11 × 10⁻¹⁰ |
+| 10¹⁴ | .03 | 1.62 × 10¹² | 1.02 × 10¹² | 2.11 × 10⁻¹⁰ |
+
+CMB-S4 could test the conditional extra radiation .14055. Timing arrays and LISA require network assumptions beyond the tension. The mirror vector carries order-four charge two. The interaction violates continuous mirror number, the model does not isolate a stable neutral composite, and two light 16s admit a vector channel. A decay rate needs dynamics and kinematics. No calibrated cold mass or abundance is predicted. A finite energy spacing does not give a color area law or confinement. The ordinary neutrinoless double beta selection rule is unchanged on the exact order-four branch.
