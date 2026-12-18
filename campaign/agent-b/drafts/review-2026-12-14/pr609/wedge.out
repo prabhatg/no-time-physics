@@ -1,0 +1,8 @@
+wedge pairing symmetric? True eigs [-1.0, -1.0, -1.0, 1.0, 1.0, 1.0]
+reflected wedge eps(theta a, b) symmetric? False eigs [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+sym part of reflected symmetric? True eigs [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+[(0, 1), (0, 2), (0, 3), (1, 2), (1, 3), (2, 3)]
+restricted wedge on self-dual Matrix([[2, 0, 0], [0, 2, 0], [0, 0, 2]])
+restricted wedge on anti-self-dual Matrix([[-2, 0, 0], [0, -2, 0], [0, 0, -2]])
+reflected form on SD Matrix([[0, 0, 0], [0, 0, 0], [0, 0, 0]])  on ASD Matrix([[0, 0, 0], [0, 0, 0], [0, 0, 0]])
+theta maps SD to [Matrix([[1, 0, 0, 0, 0, -1]]), Matrix([[0, 1, 0, 0, 1, 0]]), Matrix([[0, 0, -1, 1, 0, 0]])]
