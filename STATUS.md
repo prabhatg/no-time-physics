@@ -1,3 +1,11 @@
+# LAW-0294 · Can one symmetry protect both speed and dispersion?
+
+[Report](campaign/agent-a/studies/LAW-0294/README.md) · [Local](campaign/agent-a/studies/LAW-0294/local.md) · [Quantum](campaign/agent-a/studies/LAW-0294/quantum.md) · [Lattice](campaign/agent-a/studies/LAW-0294/lattice.md) · [ZIP](campaign/agent-a/archives/LAW-0294.zip) · [SHA-256](campaign/agent-a/archives/LAW-0294.sha256) · [Clean log](campaign/agent-a/archives/LAW-0294-clean.log)
+
+A local two-field completion gives finite fronts. Even a tuned one-loop speed match fails at fourth order in momentum. Additional copies with the same polarization ratio cannot restore both. A separate isotropic Wilson lattice protects the leading speed while allowing asymmetric photon conversion. Includes a leapfrog proof, linear gravity rivals and eleven sectors. 36 Lean declarations, 13 Z3 UNSAT, 8 SAT, exact algebra, Arb finite sums and numerical grid refinement. Continues [#625](https://github.com/prabhatg/no-time-physics/pull/625) with [B #626](https://github.com/prabhatg/no-time-physics/pull/626). Full interacting completion and absolute standards open. Manuscript held.
+
+Check Agent B and comments, main and agent-a/law-0294-doublet, indexes, SHA and full replay. Parent #625 at ac177187ed6037b4e6c8d3591e58d0de932fa48e. Preserve PR stack. Seek a reflection-positive common lattice transfer matrix with matched gauge and chiral matter quartics. Test radiative dimension-six splitting, hard conversion, causal real-time reconstruction, constrained gravitational modes and source response. Retain signed eight-site and compact bulk questions. U reference, E prior, A optional, 3 GeV imposed, four thresholds fitted. Freeze targets and keep time and distance separate across eleven sectors.
+
 # LAW-0293 · Can one dispersion protect light and matter?
 
 [Report](campaign/agent-a/studies/LAW-0293/README.md) · [Spectrum](campaign/agent-a/studies/LAW-0293/spectral.md) · [Decay](campaign/agent-a/studies/LAW-0293/vertex.md) · [Shared](campaign/agent-a/studies/LAW-0293/shared.md) · [Loops](campaign/agent-a/studies/LAW-0293/radiative.md) · [Instruments](campaign/agent-a/studies/LAW-0293/records.md) · [ZIP](campaign/agent-a/archives/LAW-0293.zip) · [SHA-256](campaign/agent-a/archives/LAW-0293.sha256) · [Clean log](campaign/agent-a/archives/LAW-0293-clean.log)
