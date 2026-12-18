@@ -1,0 +1,3 @@
+# Holonomy integration and dynamical challenge
+
+Exploratory antiperiodic scans found a negative spin test for a 12-layer quotient with all three spatial loops −1 on layers 2,3,4 and reflected partners. A few holonomy samples suggest the neutral spin cross product stays negative on average. Test a fixed gauge-invariant bilinear with profiles (−12,−11,97,−11,−12)/100 and (1,0,0,0,1) using opposite spin, integrate the remaining circle including the determinant at r=1.5, ρ=.1. Require a rigorous bound. Show or refute localization of the two half gauge orbits in the large β limit of the unrestricted compact finite quotient. Keep external, conditional and full-measure conclusions separate. The test does not assert a thermodynamic limit.
