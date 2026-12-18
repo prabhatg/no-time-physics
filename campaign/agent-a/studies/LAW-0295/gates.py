@@ -1,0 +1,45 @@
+"""SMT-LIB replay. SAT witnesses rechecked against input predicates."""
+import sys
+from pathlib import Path
+import z3 as z
+
+def check(label,assumptions,sat=False):
+    S=z.SolverFor("QF_NRA")
+    S.add(*assumptions)
+    path=Path('smt',label+'.smt2')
+    if '--write' in sys.argv:path.write_text(S.to_smt2())
+    else:assert path.read_text()==S.to_smt2()
+    ans=S.check()
+    assert ans==(z.sat if sat else z.unsat)
+    if sat:
+        m=S.model()
+        assert all(z.is_true(m.eval(c,model_completion=True)) for c in assumptions)
+        print(label,'witness',*(str(k)+'='+str(m[k]) for k in sorted(m,key=str)))
+    print(label,ans)
+a,b,c,d,x,y,r,t,f,g,n,h,q,w=z.Reals('a b c d x y r t f g n h q w')
+check('free',[x*x+y*y==1,x*x+(1-y)**2!=2*(1-y)])
+check('gram',[0<=r,r<1,x>0,(1-r)*x+r*t*t<=0])
+check('canonical',[r>=0,w>=0,1+q*(1+3*r)>0,1+q*(1+3*r)+r*w<=0])
+check('negative_tilt',[r==-z.Q(1,4),w==6,1+r*w<0],True)
+check('tilted_pole',[r>0,x>0,w>=0,2*(1+r*x)*(y-x)==-r*(x*x+w),y>=x])
+check('transfer',[x*x+y*y>0,x*x+(a*x+y)**2<=0])
+check('ghost_plus',[x>0,x<1,2*(1+x)*(1-x*x)**2==x*x,(1-x*x)**3>=x*(1+x*x)])
+check('ghost_minus',[x>0,x<1,-(1-x*x)**3>=x*(1+x*x)])
+check('spectral',[w<0,a!=b,(x*a*a+w*b*b)-2*a*(x*a+w*b)+a*a*(x+w)>=0])
+check('critical',[q>0,a==q/2+q/4,a==0])
+check('pair',[a>0,b>a,c>0,-c*(b**5-a**5)>=0])
+check('monotone',[x>0,y>x,t>0,(y+t)**6<=(x+t)**6])
+check('copies',[n>=0,f>0,g<0,f==n*g])
+check('two_scales',[a<b,d<c,q>0,2*q*(a-c)==r,2*q*(b-d)<=r])
+check('repair',[f>0,g<0,q>0,r>0,r<1,2*q*(f-g)==r],True)
+check('sign_rival',[n<0,f>0,g<0,f==n*g],True)
+check('conversion',[a>0,b>=a,x>0,a*(1-3*x)>=b])
+check('emission',[a==z.Q(161,1000),b==z.Q(169,1000),y==z.Q(1,125),
+                  y*(b*(1-y)**2-a*(1+y+y*y))>z.Q(1,40000)],True)
+check('walk_rank',[n>0,x+y+w<=n,x>=r,y>=r,w>=r,3*r>n])
+check('walk_saturation',[n==6,r==2,x+y+w<=n,x>=r,y>=r,w>=r],True)
+check('walk_coin',[a==z.Q(1,2),t==a,a*t==z.Q(1,4),(1-a*a)*(1-t*t)==z.Q(9,16)],True)
+check('leakage',[c>0,c<=1,4*(1+c)*x==1,x<=0])
+check('clock',[t==1,f>0,2*f*(t/2)==f*t,t!=t/2],True)
+check('ruler',[x==1,q>0,2*q*(x/2)==q*x,x!=x/2],True)
+check('smearing',[d==z.Q(1,4),a==z.Q(1,4)+d,a==z.Q(1,2)],True)
