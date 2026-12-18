@@ -1,0 +1,21 @@
+== 1. Three-event interval census and the U(1) ceiling
+ perm (0, 1, 2): covers 4, independent loops 0
+ perm (0, 2, 1): covers 5, independent loops 1
+ perm (1, 0, 2): covers 5, independent loops 1
+ perm (1, 2, 0): covers 5, independent loops 1
+ perm (2, 0, 1): covers 5, independent loops 1
+ perm (2, 1, 0): covers 6, independent loops 2
+ beta = 2.93419 (A: 2.93419), r = 0.805, n=2 mean (1+r)/2 = 0.9025 (target .95^2 = .9025)
+ s = 0.87780723;  W3 = (1+2r+s)/6 = 0.581301 (A: .581301); ceiling 4/6 = 0.666667; target .95^3 = 0.857375
+== 2. Strict plaquette moment k = int (1-d)(1-e)(d+e)^2/4 = 5/144; leading coefficient 12k = 5/12
+ k = 5/144  12k = 5/12
+== 3. SU(3) characters for the two jump models (exact)
+ model A <chi3,chi8,chi6> = [0, 0, 1]   model B = [0, 0, 0]
+  model A: sigma3:sigma8:sigma6 = [1, 1, 5/6]  -> sextet loop at sigma3 A = 1: exp(-5/6) = 0.434598
+  model B: sigma3:sigma8:sigma6 = [1, 1, 1]  -> sextet loop at sigma3 A = 1: exp(-1) = 0.367879
+ Casimir ratios C8/C3 = 9/4, C6/C3 = (10/3)/(4/3) = 5/2
+== 4. Size of the finite-density correction 9 sigma3/(8 rho) relative to Casimir, if l is the Planck length
+ sigma3 * l^2 = 1.30e-39  -> relative correction ~ 6.5e-40
+== 5. Is the 1+1 cover graph planar in light-cone coordinates? (count crossing cover segments)
+ n=200: covers 793 per sample, crossing pairs 25516 over 3 samples
+ n=800: covers 4164 per sample, crossing pairs 413763 over 3 samples
