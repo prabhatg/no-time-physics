@@ -1,0 +1,33 @@
+group unsat
+quartic unsat
+shell1 unsat
+shell2 unsat
+shell3 unsat
+shell4 unsat
+ghost unsat
+positive unsat
+repair witness t=1/2
+repair sat
+low_t witness t=1/20
+low_t sat
+spectral unsat
+contact unsat
+pair_open unsat
+emission_open unsat
+equal_but_fast witness a=-1 b=-1 x=1/4
+equal_but_fast sat
+sextic_pair unsat
+sextic_soft unsat
+walk unsat
+walk_saturates witness a=0.7071067811? n=12 r=2
+walk_saturates sat
+clock witness t=2 x=1
+clock sat
+distance witness h=2 x=3
+distance sat
+scale_degeneracy witness a=1 b=2 r=1/16 t=1
+scale_degeneracy sat
+axis unsat
+pole_equal unsat
+contact_only witness a=1 b=0
+contact_only sat

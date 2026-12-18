@@ -1,0 +1,44 @@
+Gauss 64
+p=2m 0.02 0.0502789 -0.0115384
+p=2m 0.01 0.0561345 -0.0138795
+p=2m 0.005 0.0619878 -0.0162206
+r 0.00000000
+lambda a b gap 1 0.12522993 0.18247393 0.05724399
+lambda a b gap 2 0.12559284 0.18244966 0.05685682
+lambda a b gap 10 0.12783222 0.18179153 0.05395931
+conversion no crossing located through 60
+emission lambda, fraction, GeV 5.020774 0.056995 3.96425e+08
+r 0.11448798
+lambda a b gap 1 0.18247393 0.18247393 -0.00000000
+lambda a b gap 2 0.18283684 0.18244966 -0.00038718
+lambda a b gap 10 0.18507621 0.18179153 -0.00328468
+conversion lambda, fraction, GeV 18.101894 0.004098 1.42927e+09
+emission no crossing located through 60
+Gauss 128
+p=2m 0.02 0.0502789 -0.0115384
+p=2m 0.01 0.0561345 -0.0138795
+p=2m 0.005 0.0619878 -0.0162206
+r 0.00000000
+lambda a b gap 1 0.12522993 0.18247393 0.05724399
+lambda a b gap 2 0.12559284 0.18244966 0.05685682
+lambda a b gap 10 0.12783222 0.18179153 0.05395931
+conversion no crossing located through 60
+emission lambda, fraction, GeV 5.020774 0.056995 3.96425e+08
+r 0.11448798
+lambda a b gap 1 0.18247393 0.18247393 -0.00000000
+lambda a b gap 2 0.18283684 0.18244966 -0.00038718
+lambda a b gap 10 0.18507621 0.18179153 -0.00328468
+conversion lambda, fraction, GeV 18.101894 0.004097 1.42927e+09
+emission no crossing located through 60
+D4 thresholds and scalar static coefficients
+1 K4 [-0.08333333333 +/- 3.34e-12] speed correction 0
+2 K4 [0.2083333333 +/- 3.34e-11] speed correction [0.007812500000 +/- 3e-17]
+formal fermion emission GeV [5.338142780e+11 +/- 26.9]
+3 K4 [-0.2777777778 +/- 2.23e-11] speed correction [0.009259259259 +/- 2.60e-13]
+formal fermion emission GeV [5.189105296e+11 +/- 25.4]
+paired range if M>1.4PeV [1.409478431e-22 +/- 4.29e-32]
+old Wilson axis conversion GeV [187792334.14116082233961577370425523165876412472 +/- 8.12e-39]
+gap common pair share GeV emission share GeV 0.0250 0.000000 0.2113249 3.695734e+08 0.3333333 3.200599e+08
+gap common pair share GeV emission share GeV 0.0250 0.166667 0.0222335 6.149677e+08 0.0227626 6.080141e+08
+gap common pair share GeV emission share GeV 0.0330 0.000000 0.2113249 3.44792e+08 0.3333333 2.985986e+08
+gap common pair share GeV emission share GeV 0.0330 0.166667 0.0283496 5.407607e+08 0.0292266 5.329266e+08
