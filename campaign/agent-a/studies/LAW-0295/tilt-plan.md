@@ -1,0 +1,3 @@
+# Proposed repair and its cost
+
+After the preliminary loop reduction, tilt the four even Clifford directions to a unit Gram matrix with constant off-diagonal r, retaining the same four odd matrices. Expect a positive nearest-time transfer at small r≥0, an unchanged dimension-four speed and a shift −r/2 in the axial fourth-order squared energy. Predict a single-scale compensation r=2 e² (F−G) at order e² where F,G denote the projected fermion and photon quartic corrections before e². At other scales expect residual splitting. Test with μ=0.03 and 0.001. Contrast compact Wilson and the higher-derivative alternative, compare rate clocks and static screening poles after mass calibration, and test common unit rescalings. No inferred experimental anomaly.
