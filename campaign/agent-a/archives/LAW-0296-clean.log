@@ -1,0 +1,277 @@
+LAW-0296.zip: OK
+66149fc55625baffa2c4efe5cc97dfc1b29b0a2f1452422e47671a27f92e91ae  LAW-0296.zip
+Clean extracted archive
+group passed
+gauge passed
+support passed
+rival passed
+paths passed
+gaugeodd passed
+onshell passed
+threshold passed
+records passed
+gates passed
+Checker Lean recompiled
+17 UNSAT and 8 SAT, 38 Lean declarations recorded
+'Checker.moment2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checker.moment4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checker.moment6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checker.groupCount' depends on axioms: [propext]
+'Checker.triangles' does not depend on any axioms
+'Checker.forbidden' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checker.projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checker.face' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checker.sextic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checker.sexticSign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checker.equalSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checker.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checker.share' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checker.noConversion6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checker.soft6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checker.emission6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checker.closePair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checker.closeEmission' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checker.pairOpen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checker.emissionOpen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checker.closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checker.hankel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checker.atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checker.spectralWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checker.width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checker.contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checker.edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checker.shell4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checker.time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checker.ruler' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checker.fisher' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checker.cubicHarmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checker.staticD4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checker.walkRank' depends on axioms: [propext, Quot.sound]
+'Checker.determinant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checker.longitudinal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checker.combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checker.logSlope' depends on axioms: [propext, Classical.choice, Quot.sound]
+group unsat
+quartic unsat
+shell1 unsat
+shell2 unsat
+shell3 unsat
+shell4 unsat
+ghost unsat
+positive unsat
+repair witness t=1/2
+repair sat
+low_t witness t=1/20
+low_t sat
+spectral unsat
+contact unsat
+pair_open unsat
+emission_open unsat
+equal_but_fast witness a=-1 b=-1 x=1/4
+equal_but_fast sat
+sextic_pair unsat
+sextic_soft unsat
+walk unsat
+walk_saturates witness a=0.7071067811? n=12 r=2
+walk_saturates sat
+clock witness t=2 x=1
+clock sat
+distance witness h=2 x=3
+distance sat
+scale_degeneracy witness a=1 b=2 r=1/16 t=1
+scale_degeneracy sat
+axis unsat
+pole_equal unsat
+contact_only witness a=1 b=0
+contact_only sat
+Hessian 8K, null gauge vector, K(0) multiplicities 4 and 8
+all-direction Schur identities, transverse quadratic form (p^2 - sum(p_i^6)/240)/2
+1 row -2*(2*x*y - 3*x - 3*y) quartic 0 sextic 0
+2 row 2*(y - 3)*(x*y - x - 2*y) quartic 0 sextic 1/40
+2 odd -x**2*y - 4*x*y**2 - 18*x*y + 18*x - 4*y**3 + 36*y quartic 0 sextic 1/40
+face odd, y=1/2, x roots 8 +/- sqrt(99)
+3 odd 9*(x**2*y**2 - x**2*y - 2*x*y**3 + 2*x*y**2 - 12*x*y + 6*x + y**4 - y**3 - 12*y**2 + 18*y) quartic 0 sextic 1/10
+row k E derivative [1.047197551197 +/- 4.03e-13] [1.490996308995 +/- 1.92e-13] [-1.254457253621 +/- 4.86e-13]
+length 2 closed 24 projected Hessian [+/- 1.30e-56]
+length 3 closed 192 projected Hessian [+/- 1.31e-55]
+length 4 closed 3384 projected Hessian [-0.09917355371901 +/- 1.74e-15]
+length 5 closed 51840 projected Hessian [-2.380165289256 +/- 1.99e-13]
+length 6 closed 911040 projected Hessian [-91.73553719008 +/- 2.65e-12]
+delta E^2/e^2, normalized [-2.358e-25 +/- 5.66e-29] [-0.02235 +/- 5.13e-6]
+odd k E derivative [1.047197551197 +/- 4.03e-13] [1.490511162287 +/- 3.37e-14] [-24.51428682373 +/- 3.77e-13]
+length 2 closed 24 projected Hessian [+/- 3.07e-54]
+length 3 closed 192 projected Hessian [+/- 3.34e-53]
+length 4 closed 3384 projected Hessian [-1.599570422361 +/- 3.88e-13]
+length 5 closed 51840 projected Hessian [-38.38969013665 +/- 4.71e-12]
+length 6 closed 911040 projected Hessian [-1540.849368420 +/- 1.59e-10]
+delta E^2/e^2, normalized [-1.94518e-25 +/- 5.00e-31] [-0.0184373 +/- 7.70e-8]
+odd minus row normalized [0.00391 +/- 2.50e-6]
+row k E derivative [1.570796326795 +/- 1.04e-13] [2.292431669561 +/- 1.78e-13] [-1.567673435381 +/- 2.34e-13]
+length 2 closed 24 projected Hessian [+/- 1.14e-56]
+length 3 closed 192 projected Hessian [+/- 1.14e-55]
+length 4 closed 3384 projected Hessian [-0.6400000000000 +/- 3e-18]
+length 5 closed 51840 projected Hessian [-15.36000000000 +/- 3e-16]
+length 6 closed 911040 projected Hessian [-750.0800000000 +/- 3e-14]
+delta E^2/e^2, normalized [-1.872e-24 +/- 3.84e-28] [-0.01558 +/- 5.74e-6]
+odd k E derivative [1.570796326795 +/- 1.04e-13] [2.271751182778 +/- 2.72e-13] [-46.27774345941 +/- 1.65e-12]
+length 2 closed 24 projected Hessian [+/- 2.45e-54]
+length 3 closed 192 projected Hessian [+/- 2.72e-53]
+length 4 closed 3384 projected Hessian [9.160729358481 +/- 2.52e-13]
+length 5 closed 51840 projected Hessian [219.8575046035 +/- 3.80e-11]
+length 6 closed 911040 projected Hessian [-1013.708027206 +/- 2.09e-10]
+delta E^2/e^2, normalized [8.9941e-25 +/- 8.77e-30] [0.0074843 +/- 7.35e-8]
+odd minus row normalized [0.02306 +/- 1.78e-6]
+odd held-out minus first [0.025922 +/- 4.88e-7]
+odd k E derivative [1.463800000000 +/- 1e-17] [2.109889461084 +/- 2.57e-13] [-39.70585037086 +/- 3.66e-12]
+length 2 closed 24 projected Hessian [+/- 2.13e-54]
+length 3 closed 192 projected Hessian [+/- 2.37e-53]
+length 4 closed 3384 projected Hessian [-0.0006448028335334 +/- 5.87e-18]
+length 5 closed 51840 projected Hessian [-0.01547526800480 +/- 1.46e-15]
+length 6 closed 911040 projected Hessian [-4261.899286914 +/- 3.11e-10]
+delta E^2/e^2, normalized [-7e-29 +/- 5.14e-30] [-9e-7 +/- 7.59e-8]
+odd k E derivative [1.463830000000 +/- 3e-17] [2.109934831551 +/- 2.45e-14] [-39.70744223013 +/- 1.67e-12]
+length 2 closed 24 projected Hessian [+/- 2.31e-54]
+length 3 closed 192 projected Hessian [+/- 2.57e-53]
+length 4 closed 3384 projected Hessian [0.0007745444151798 +/- 4.53e-17]
+length 5 closed 51840 projected Hessian [0.01858906596432 +/- 3.72e-15]
+length 6 closed 911040 projected Hessian [-4261.570217757 +/- 6.29e-11]
+delta E^2/e^2, normalized [8e-29 +/- 5.99e-30] [1.0e-6 +/- 9.24e-8]
+bracket endpoint normalized shifts [-9e-7 +/- 7.59e-8] [1.0e-6 +/- 9.24e-8]
+order 384 characteristic polynomials 14
+scalar [(2, 1), (4, 2), (6, 3), (8, 5), (10, 6), (12, 9)]
+vector [(1, 1), (3, 2), (5, 4)]
+ward [(2, 1), (4, 2), (6, 5)]
+order 1152 characteristic polynomials 17
+scalar [(2, 1), (4, 1), (6, 2), (8, 3), (10, 3), (12, 5)]
+vector [(1, 1), (3, 1), (5, 2)]
+ward [(2, 1), (4, 1), (6, 2)]
+root moments exact, triangles per site 32
+m N L 0.1 24 24 F1 G1 r1 F2 G2 r2 residual 0.0361480318 -0.0061480390 0.0077592424 0.0327578769 -0.0059604539 0.0071029036 -0.0003281694
+m N L 0.1 48 32 F1 G1 r1 F2 G2 r2 residual 0.0361490653 -0.0061480390 0.0077594320 0.0327585300 -0.0059604539 0.0071030234 -0.0003282043
+m N L 0.1 96 40 F1 G1 r1 F2 G2 r2 residual 0.0361490776 -0.0061480390 0.0077594342 0.0327585275 -0.0059604539 0.0071030229 -0.0003282057
+m N L 0.1 160 50 F1 G1 r1 F2 G2 r2 residual 0.0361490772 -0.0061480390 0.0077594341 0.0327585272 -0.0059604539 0.0071030229 -0.0003282056
+m N L 0.03 24 24 F1 G1 r1 F2 G2 r2 residual 0.0436618779 -0.0100126996 0.0098466370 0.0354644656 -0.0087415517 0.0081096233 -0.0008685068
+m N L 0.03 48 32 F1 G1 r1 F2 G2 r2 residual 0.0436630393 -0.0100126996 0.0098468500 0.0354652317 -0.0087415517 0.0081097639 -0.0008685431
+m N L 0.03 96 40 F1 G1 r1 F2 G2 r2 residual 0.0436630839 -0.0100126996 0.0098468582 0.0354652353 -0.0087415517 0.0081097645 -0.0008685469
+m N L 0.03 160 50 F1 G1 r1 F2 G2 r2 residual 0.0436630838 -0.0100126996 0.0098468582 0.0354652350 -0.0087415517 0.0081097645 -0.0008685469
+p=2m 0.02 0.0502758 -0.0115419
+p=2m 0.01 0.0561336 -0.0138805
+slope F and G 0.667273 -0.266394
+p=2m 0.005 0.0619875 -0.0162209
+slope F and G 0.666824 -0.266588
+m=p² 0.025 0.07897567 -0.02322372
+m=p² 0.0125 0.09068096 -0.02790575
+slope F G 1.333357 -0.533333
+m=p² 0.00625 0.10238609 -0.03258778
+slope F G 1.333339 -0.533333
+k E H0 derivative [1.047197551197 +/- 4.03e-13] [1.490996308995 +/- 1.92e-13] [-1.254457253621 +/- 4.86e-13]
+length 2 projected Hessian 0
+length 3 projected Hessian [+/- 1.12e-55]
+length 4 projected Hessian [-0.09917355371901 +/- 1.74e-15]
+length 5 projected Hessian [-2.380165289256 +/- 1.99e-13]
+length 6 projected Hessian [-91.73553719008 +/- 2.65e-12]
+tail, delta E²/e², delta E²/(e² kappa^4 P^6) [2.470305918902e-31 +/- 6.58e-45] [-2.35753e-25 +/- 7.15e-31] [-0.0223458 +/- 8.71e-8]
+k E H0 derivative [1.570796326795 +/- 1.04e-13] [2.292431669561 +/- 1.78e-13] [-1.567673435381 +/- 2.34e-13]
+length 2 projected Hessian 0
+length 3 projected Hessian [+/- 9.61e-56]
+length 4 projected Hessian [-0.6400000000000 +/- 1e-18]
+length 5 projected Hessian [-15.36000000000 +/- 1e-16]
+length 6 projected Hessian [-750.0800000000 +/- 1e-14]
+tail, delta E²/e², delta E²/(e² kappa^4 P^6) [4.082906694250e-30 +/- 1.90e-43] [-1.8718e-24 +/- 1.95e-29] [-0.015576 +/- 2.43e-7]
+held-out minus first [0.006770 +/- 2.44e-7]
+active axes K2 K4 1 1/4 -1/12
+active axes K2 K4 2 -1/16 5/24
+active axes K2 K4 3 -1/6 -5/18
+power, timing and threshold log-a information for fixed coefficient 2 4*a + b/4
+power, timing and threshold log-a information for fixed coefficient 4 16*a + 4*b/9
+mass target cosine dispersive flat 0 0.90130598 2 10
+mass target cosine dispersive flat 0.5 0.85963931 2 10
+mass target cosine dispersive flat 1.5 0.52630598 2 10
+free zeros: k W orientation count
+0 0 1 1
+0 2 -1 4
+0 8/3 1 3
+2 7/3 -1 24
+3 9/4 1 32
+4 2 -1 8
+massless d^2 through degree six: q - q^2/3 + q^3/36 + q*f/12 - h/15
+repair quartic: 19*q^2/48 - 2*f/3
+axis Euclidean inverse at p0=i*p: order-eight coefficient -1/378
+nearest witness 9T: X**2 - 16*X + 33
+repair: degree 2, X^2 coefficient -m-17V/36-5/4+B/6
+C2 endpoints at m=0 [-(8*t**2 + 14*t - 1)/3, t*(t - 2)] boundary 0.0687293044088
+normalized derivative 1 axial quartic magnitude at boundary 0.183278145090
+normal (1, 0, 0, 0) shell 1 height 1 high lags 19
+(2, -2, 0, 0) gives -2*a1**2 + b1**2
+(2, -1, -1, 0) gives -a1**2 + b1**2
+normal (1, 0, 0, 0) shell 2 height 2 high lags 15
+(4, 0, 0, 0) gives -4*a2**2 + b2**2
+(3, -1, -1, -1) gives -2*a2**2 + b2**2
+normal (1, 0, 0, 0) shell 3 height 2 high lags 171
+(4, -2, -2, 0) gives -6*a3**2 + b3**2
+(3, -3, -2, 0) gives -5*a3**2 + b3**2
+normal (1, 0, 0, 0) shell 4 height 2 high lags 225
+(4, -4, 0, 0) gives -8*a4**2 + b4**2
+(3, -4, -1, 0) gives -6*a3*a4 + b3*b4
+(4, -2, -2, 0) gives -6*a3**2 - 8*a4**2 + b3**2 + 2*b4**2
+(3, -3, -2, 0) gives -5*a3**2 - 4*a3*a4 + b3**2 + b3*b4
+normal (1, 1, 0, 0) shell 1 height 2 high lags 9
+(2, 2, 0, 0) gives -2*a1**2 + b1**2
+(1, 2, -1, 0) gives -a1**2 + b1**2
+normal (1, 1, 0, 0) shell 2 height 2 high lags 57
+(0, 4, 0, 0) gives -4*a2**2 + b2**2
+(1, 3, -1, -1) gives -2*a2**2 + b2**2
+normal (1, 1, 0, 0) shell 3 height 3 high lags 176
+(0, 4, -2, -2) gives -6*a3**2 + b3**2
+(1, 4, -2, -1) gives -5*a3**2 + b3**2
+normal (1, 1, 0, 0) shell 4 height 4 high lags 100
+(4, 4, 0, 0) gives -8*a4**2 + b4**2
+(1, 4, -3, 0) gives -6*a3*a4 + b3*b4
+(2, 4, -2, 0) gives -6*a3**2 - 8*a4**2 + b3**2 + 2*b4**2
+(1, 4, -2, -1) gives -5*a3**2 - 4*a3*a4 + b3**2 + b3*b4
+unit ideal for every normalized top shell, both time classes
+Gauss 64
+p=2m 0.02 0.0502789 -0.0115384
+p=2m 0.01 0.0561345 -0.0138795
+p=2m 0.005 0.0619878 -0.0162206
+r 0.00000000
+lambda a b gap 1 0.12522993 0.18247393 0.05724399
+lambda a b gap 2 0.12559284 0.18244966 0.05685682
+lambda a b gap 10 0.12783222 0.18179153 0.05395931
+conversion no crossing located through 60
+emission lambda, fraction, GeV 5.020774 0.056995 3.96425e+08
+r 0.11448798
+lambda a b gap 1 0.18247393 0.18247393 -0.00000000
+lambda a b gap 2 0.18283684 0.18244966 -0.00038718
+lambda a b gap 10 0.18507621 0.18179153 -0.00328468
+conversion lambda, fraction, GeV 18.101894 0.004098 1.42927e+09
+emission no crossing located through 60
+Gauss 128
+p=2m 0.02 0.0502789 -0.0115384
+p=2m 0.01 0.0561345 -0.0138795
+p=2m 0.005 0.0619878 -0.0162206
+r 0.00000000
+lambda a b gap 1 0.12522993 0.18247393 0.05724399
+lambda a b gap 2 0.12559284 0.18244966 0.05685682
+lambda a b gap 10 0.12783222 0.18179153 0.05395931
+conversion no crossing located through 60
+emission lambda, fraction, GeV 5.020774 0.056995 3.96425e+08
+r 0.11448798
+lambda a b gap 1 0.18247393 0.18247393 -0.00000000
+lambda a b gap 2 0.18283684 0.18244966 -0.00038718
+lambda a b gap 10 0.18507621 0.18179153 -0.00328468
+conversion lambda, fraction, GeV 18.101894 0.004097 1.42927e+09
+emission no crossing located through 60
+D4 thresholds and scalar static coefficients
+1 K4 [-0.08333333333 +/- 3.34e-12] speed correction 0
+2 K4 [0.2083333333 +/- 3.34e-11] speed correction [0.007812500000 +/- 3e-17]
+formal fermion emission GeV [5.338142780e+11 +/- 26.9]
+3 K4 [-0.2777777778 +/- 2.23e-11] speed correction [0.009259259259 +/- 2.60e-13]
+formal fermion emission GeV [5.189105296e+11 +/- 25.4]
+paired range if M>1.4PeV [1.409478431e-22 +/- 4.29e-32]
+old Wilson axis conversion GeV [187792334.14116082233961577370425523165876412472 +/- 8.12e-39]
+gap common pair share GeV emission share GeV 0.0250 0.000000 0.2113249 3.695734e+08 0.3333333 3.200599e+08
+gap common pair share GeV emission share GeV 0.0250 0.166667 0.0222335 6.149677e+08 0.0227626 6.080141e+08
+gap common pair share GeV emission share GeV 0.0330 0.000000 0.2113249 3.44792e+08 0.3333333 2.985986e+08
+gap common pair share GeV emission share GeV 0.0330 0.166667 0.0283496 5.407607e+08 0.0292266 5.329266e+08
+LAW-0296 replay passed

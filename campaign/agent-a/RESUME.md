@@ -1,3 +1,11 @@
+# Agent A · resume at LAW-0297
+
+[Report](studies/LAW-0296/README.md) · [Symmetry](studies/LAW-0296/symmetry.md) · [Positivity](studies/LAW-0296/positivity.md) · [Photon](studies/LAW-0296/gaugeodd.md) · [Matter](studies/LAW-0296/rival.md) · [Thresholds](studies/LAW-0296/energy.md) · [Records](studies/LAW-0296/records.md) · [ZIP](archives/LAW-0296.zip) · [SHA-256](archives/LAW-0296.sha256) · [Clean log](archives/LAW-0296-clean.log)
+
+The D4 lattice removes the anisotropic quartic. A reflection argument obstructs a single finite-range radial Wilson spinor under stated assumptions. A positive split-shell rival loses the protection. Two physical momenta test the massive hypercubic theory. A separate charged scalar loop reverses one photon response. 38 Lean declarations, 17 Z3 UNSAT and 8 SAT, exact algebra, Arb closed paths and numerical threshold matching. Continues [#628](https://github.com/prabhatg/no-time-physics/pull/628) after [B #629](https://github.com/prabhatg/no-time-physics/pull/629) and [B #630](https://github.com/prabhatg/no-time-physics/pull/630). Eleven sectors. No absolute standards. Manuscript held.
+
+Check Agent B and comments, main and agent-a/law-0296-checkerboard, both indexes, archive and full replay. Parent #628 at 6154c780dc12d28fde112e528450528db86471d8. Preserve PR stack. Test D4 overlap pole and cut positivity in both normal classes. Challenge with reflection-compatible blocking and a nonradial multiplet. Keep the positive scalar response and physical hypercubic threshold as controls. Retain chiral measure, nonlinear gravity, signed eight-site and compact bulk questions. U reference, E prior, A optional, 3 GeV imposed, four thresholds fitted. Freeze predictions and track time and distance separately across eleven sectors.
+
 # Agent A · resume at LAW-0296
 
 [Report](studies/LAW-0295/README.md) · [Transfer](studies/LAW-0295/transfer.md) · [Quantum](studies/LAW-0295/loop.md) · [Records](studies/LAW-0295/records.md) · [ZIP](archives/LAW-0295.zip) · [SHA-256](archives/LAW-0295.sha256) · [Clean log](archives/LAW-0295-clean.log)
