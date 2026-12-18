@@ -1,0 +1,12 @@
+w(p)/p along axis, face and body diagonals at |p|=1,2,3 (a=1):
+   [0.9589, 0.8415, 0.665]
+   [0.9793, 0.9187, 0.8228]
+   [0.9862, 0.9454, 0.8796]
+continuous time, E=sqrt(m^2+w^2)
+   max excess: conversion -3.78e-02, splitting -2.63e-02, Cherenkov -2.10e-02
+Euclidean isotropic lattice, E=2 asinh(sqrt(m^2+w^2)/2)
+   max excess: conversion -5.83e-02, splitting -2.78e-02, Cherenkov -2.87e-02
+leapfrog real time tau=0.5, E=(2/tau) asin(tau sqrt(m^2+w^2)/2)
+   max excess: conversion -2.12e-02, splitting -1.73e-02, Cherenkov -4.37e-03
+Leapfrog energy-umklapp check: max E(tau=0.5) = 4.1895  vs pi/tau = 6.2832  (two maxima < 2 pi/tau, so no energy umklapp)
+Small-p photon velocity, Euclidean lattice along axis: v = 1 - p^2/4 + ... (v at p=0.1): 0.99750519
