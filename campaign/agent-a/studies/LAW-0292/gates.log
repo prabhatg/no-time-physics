@@ -1,0 +1,32 @@
+harmonic witness a=2 b=2/3
+harmonic sat
+both_slow unsat
+joint unsat
+slopes unsat
+unshifted unsat
+strain witness r=1 x=14675/63423
+strain sat
+static_ne_dynamic witness c=1873/2673 r=1
+static_ne_dynamic sat
+zero_virial witness a=2 b=1/2 s=-1 t=1/2
+zero_virial sat
+face unsat
+closure unsat
+common unsat
+balance witness a=2673/2273 e=400/2273 r=1873/2273
+balance sat
+escape unsat
+conversion unsat
+breakup unsat
+optimal_share unsat
+attain witness x=0.2113248654?
+attain sat
+unstable_uv witness /0=[(25, 289/256) -> 6400/289, else -> 0] d=17/16 x=5
+unstable_uv sat
+positive_tail unsat
+subcone_group unsat
+log_cov unsat
+clock_scale witness s=1/2 t=1 x=1/2 y=1
+clock_scale sat
+rod_scale witness s=1/2 t=1 x=1/2 y=1
+rod_scale sat
