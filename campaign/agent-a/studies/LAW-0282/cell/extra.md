@@ -1,0 +1,3 @@
+# Follow-up · first mixed term on a single cell
+
+After the analytic cubic cancellation, test λ²κ². The conjectured contractions are 60 placements of one doubled volume and one doubled curvature with a triangular endpoint at the volume root. Their connected mass complement gives the tentative squarefree weight 88 before polarization. Check using a chiral quaternion integration, a separate two-leaf cubature and exact integer determinants at fixed source vectors. Orientations of endpoint sources must be averaged independently, even for the connecting edge. Include an insertion sharing a spoke as a saturation null. Do not extrapolate this coefficient to all neighboring cells.

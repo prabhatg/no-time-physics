@@ -1,0 +1,13 @@
+N, shared nodes of 8 cycles 4 [(0, (0, 0, 0, 0))]
+N, shared nodes of 8 cycles 5 [(0, (0, 0, 0, 0))]
+N, shared nodes of 8 cycles 7 [(0, (0, 0, 0, 0))]
+distinct signed node on every loop unsat
+repeated node sat
+single unmatched link from V XOR R sat
+one-point count, moment, individual and summed coefficient 18 192 -128/25 -2304/25
+separation, two and three insertions 0 0 0
+witness (root, triangle tips, common f leaf) ((0, 0, 0, 0), ((0, 0, -1, -1), (1, 1, 0, 0)), (0, 0, -1, 0)) ((1, 0, 0, 0), ((1, 0, -1, -1), (1, 0, -1, 0)), (2, 1, 0, 0)) shared site (1, 0, 0, 0) choices 216
+ratio and connected tagged coefficient 1/4 -12288/625
+separation, two and three insertions 2 0 0
+witness (root, triangle tips, common f leaf) ((0, 0, 0, 0), ((0, 0, -1, -1), (1, 1, 0, 0)), (0, 0, 0, -1)) ((0, 0, 1, 0), ((0, 0, 0, 0), (1, 1, 1, 0)), (0, 0, 0, -1)) shared site (0, 0, 0, -1) choices 16
+ratio and connected tagged coefficient 3/4 -4096/625

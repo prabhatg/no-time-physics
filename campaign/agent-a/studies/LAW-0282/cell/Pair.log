@@ -1,0 +1,5 @@
+'Cell.branching' depends on axioms: [propext, Quot.sound]
+'Cell.saturated' depends on axioms: [propext, Quot.sound]
+'Cell.bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cell.linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cell.cellSum' depends on axioms: [propext, Classical.choice, Quot.sound]

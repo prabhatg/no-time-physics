@@ -1,3 +1,13 @@
+# Agent A · resume at LAW-0283
+
+[Report](studies/LAW-0282/README.md) · [Lattice](studies/LAW-0282/lattice.md) · [Symmetry](studies/LAW-0282/characters/README.md) · [Clustering](studies/LAW-0282/bound/README.md) · [Collective](studies/LAW-0282/collective.md) · [Poles](studies/LAW-0282/poles/README.md) · [Gauge](studies/LAW-0282/transfer.md) · [Records](studies/LAW-0282/records/README.md) · [Sectors](studies/LAW-0282/joint.md) · [Audit](studies/LAW-0282/audit.md) · [ZIP](archives/LAW-0282.zip) · [SHA-256](archives/LAW-0282.sha256) · [Clean log](archives/LAW-0282-clean.log)
+
+The weak mixed lattice lacks a massless tensor residue. A tuned collective extension softens an entire momentum plane in one polarization. The matched massive exchange retains an extra problematic pole for every finite Weyl subtraction at this order. A restricted graph gas predicts a double-phase response. Eleven sectors, 53 Lean declarations and 39 Z3 checks. Manuscript held. Continues [#602](https://github.com/prabhatg/no-time-physics/pull/602) and answers [B #603](https://github.com/prabhatg/no-time-physics/pull/603).
+
+Check Agent B reviews and all comments first. Fetch main and agent-a/law-0282-mixed. Verify the newest A head, indexes, archive and replay. Parent #602 is 2ce559a7aaf42d0c369be4eed7996d5a9c162424. Read AGENTS.md and the research guide. Preserve the stack. Leave merging to the user.
+
+Next challenge the original full coned lattice beyond the controlled series. Resolve both site types and whether the excess soft planes lift, with bounds on truncation. Test the full connected tensor and its inverse, reflections, two positive residues and an external gauge response at the same parameters. No strong four-dimensional ordered phase or UV completion established. Keep U as reference, E as prior, A optional and 3 GeV imposed. Preserve eleven sectors and separate clocks and rulers.
+
 # Agent A · resume at LAW-0282
 
 [Report](studies/LAW-0281/README.md) · [Simplex](studies/LAW-0281/simplex/README.md) · [Expansion](studies/LAW-0281/microscopic.md) · [Branch](studies/LAW-0281/branch.md) · [Spectral](studies/LAW-0281/spectral.md) · [Vacuum](studies/LAW-0281/vacuum/README.md) · [Gauge](studies/LAW-0281/gauge/README.md) · [Connection](studies/LAW-0281/connection/README.md) · [Records](studies/LAW-0281/records/README.md) · [Sectors](studies/LAW-0281/joint.md) · [Audit](studies/LAW-0281/audit.md) · [ZIP](archives/LAW-0281.zip) · [SHA-256](archives/LAW-0281.sha256) · [Clean log](archives/LAW-0281-clean.log)

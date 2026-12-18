@@ -1,0 +1,30 @@
+B4 all order 384 uniform 3 kinetic 9 Sym2,4,6 1 2 3 harmonics 2,4,6 0 1 1
+B4 proper order 192 uniform 3 kinetic 9 Sym2,4,6 1 2 3 harmonics 2,4,6 0 1 1
+character census (uniform,kinetic) [((-1, 0), 48), ((1, 0), 96), ((1, 1), 128), ((3, 6), 24), ((7, -14), 12), ((7, 14), 42), ((13, 52), 32), ((55, 550), 2)]
+F4 all order 1152 uniform 2 kinetic 5 Sym2,4,6 1 1 2 harmonics 2,4,6 0 0 1
+F4 proper order 576 uniform 2 kinetic 5 Sym2,4,6 1 1 2 harmonics 2,4,6 0 0 1
+character census (uniform,kinetic) [((-1, 0), 144), ((1, 0), 144), ((1, 1), 640), ((3, 6), 72), ((7, -14), 12), ((7, 14), 90), ((13, 52), 48), ((55, 550), 2)]
+A4_C2 all order 240 uniform 3 kinetic 11 Sym2,4,6 1 2 3 harmonics 2,4,6 0 1 1
+A4_C2 proper order 120 uniform 3 kinetic 13 Sym2,4,6 1 2 3 harmonics 2,4,6 0 1 1
+character census (uniform,kinetic) [((0, 0), 48), ((1, 0), 60), ((1, 1), 80), ((7, 14), 30), ((13, 52), 20), ((55, 550), 2)]
+S4_C2 all order 48 uniform 7 kinetic 38 Sym2,4,6 2 5 9 harmonics 2,4,6 1 3 4
+S4_C2 proper order 24 uniform 7 kinetic 50 Sym2,4,6 2 5 10 harmonics 2,4,6 1 3 5
+character census (uniform,kinetic) [((1, 0), 12), ((1, 1), 16), ((7, 14), 6), ((13, 52), 12), ((55, 550), 2)]
+H6 -3*x0**6 + 15*x0**4*x1**2 + 15*x0**4*x2**2 + 15*x0**4*x3**2 + 15*x0**2*x1**4 - 90*x0**2*x1**2*x2**2 - 90*x0**2*x1**2*x3**2 + 15*x0**2*x2**4 - 90*x0**2*x2**2*x3**2 + 15*x0**2*x3**4 - 3*x1**6 + 15*x1**4*x2**2 + 15*x1**4*x3**2 + 15*x1**2*x2**4 - 90*x1**2*x2**2*x3**2 + 15*x1**2*x3**4 - 3*x2**6 + 15*x2**4*x3**2 + 15*x2**2*x3**4 - 3*x3**6
+direction [1, 0, 0, 0] Freud4 16 D4_long4 12 D4_long6 12
+direction [1, 1, 0, 0] Freud4 36 D4_long4 12 D4_long6 18
+direction [1, -1, 0, 0] Freud4 4 D4_long4 12 D4_long6 18
+probe 1 1 0 0 0 -2
+probe 2 1 0 0 0 2
+probe 3 1 0 0 0 2
+probe 4 1 0 0 0 -1
+probe 5 1 1 1 1 -3
+probe 6 1 0 1/2 0 2
+probe 7 1 1 0 0 1
+probe 8 1 2 1/2 1 0
+probe 9 1 1/3 5/6 1/2 7/3
+project rank 5 Ward sample rank 4
+pure-gauge samples suffice unsat
+axis split invertible unsat
+positive axes can split sat
+isotropic coefficient alone insufficient sat

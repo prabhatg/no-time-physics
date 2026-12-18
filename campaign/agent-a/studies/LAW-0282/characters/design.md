@@ -1,0 +1,3 @@
+# Independent rank challenge · frozen
+
+For V real four-dimensional, use U=Sym² V for the strain and the two derivative indices, W=Sym² U for a real quadratic response. Count invariants in W and W⊗U by exact character sums. Recheck Agent B #603's targets (2,5) for the 24-cell point group W(F₄), (3,9) for signed permutations B₄ and (3,11) for W(A₄)×C₂. Challenge the last identification using the equal orthogonal edges of the actual Freudenthal grid instead of the regular projected-simplex metric. Include independent enumeration and rank-four and rank-six directional tests. Report whether a fifth coefficient is actually measured, forced, or only permitted. No fitted inputs. Distinguish polynomial rank-six effects from a prediction of an astronomical sky multipole.
