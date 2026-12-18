@@ -1,0 +1,7 @@
+# Extension after reviewer suggestions, before algebraic and numerical evaluation
+
+The physical reviewer supplied a trace test that can invalidate the old identification. Test the exact xz square trace and a finite-range filter on the six stress readings. The main proposal uses a new action.
+
+Add a local, dynamical traceless quadrupole per site (components on their staggered sublattices), with unit inertia and frequency Ω, coupled by the conserved second-derivative source (d Q d, −ν Q d, ν²Q) to the same potential. Predict two positive transverse lines per polarization for nonzero coupling a=g²/Z<1, a stable scalar if Ω²>4a, a slower low branch and enhanced static response. Test the exact dimensionless relation 3(1−1/R)=(t−x)(y−t)/(xy) for squared lattice momentum t and squared frequencies x<y. R is static attraction divided by the bare value. Challenge its generalization to arbitrary isotropic oscillator multiplets using the variance of t/ω² under static susceptibility weights. Predict the same left side. This is a synthetic test of reciprocal coupling, with no new source normalization.
+
+Use Z=2, a=1/4, Ω²=4 for one species and (a,Ω²)=(1/4,4),(1/8,9) for two. Hold out t=1,2,4,8,12, plus all initial box modes. Use a vector or scalar sector, independent scalar force, anisotropic coupling and unobserved high modes as adversaries. Test instability across the zone. No credit for a physical fit. Retain a and Ω as supplied parameters.
