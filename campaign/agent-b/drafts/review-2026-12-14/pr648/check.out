@@ -1,0 +1,21 @@
+== 1. Five-event family: SJ log negativity between the two lab chains vs log(1+2m)/4
+ m= 0: E_N = 0.00000   log(1+2m)/4 = 0.00000   PT symplectic eigs [0.5 0.5]
+ m= 1: E_N = 0.27465   log(1+2m)/4 = 0.27465   PT symplectic eigs [0.37992 0.65804]
+ m= 2: E_N = 0.40236   log(1+2m)/4 = 0.40236   PT symplectic eigs [0.33437 0.74767]
+ m= 5: E_N = 0.59947   log(1+2m)/4 = 0.59947   PT symplectic eigs [0.27455 0.91058]
+ m=32: E_N = 1.04360   log(1+2m)/4 = 1.04360   PT symplectic eigs [0.17609 1.41971]
+ kappa-independence: True
+== 2. Split two-mode squeezed source (vacuum = I/2), e^{2s} = 4
+ local, cross at k=1: 1.0625 0.9375 (A: 17/16, 15/16)
+ k= 1: D_EPR=0.50000 (2-1.5/k=0.50000)  E_N=1.38629
+ k= 2: D_EPR=1.25000 (2-1.5/k=1.25000)  E_N=0.47000
+ k= 4: D_EPR=1.62500 (2-1.5/k=1.62500)  E_N=0.20764
+ k= 8: D_EPR=1.81250 (2-1.5/k=1.81250)  E_N=0.09844
+ k=16: D_EPR=1.90625 (2-1.5/k=1.90625)  E_N=0.04801
+== 3. Null-pulse focusing a(U)=cos z
+ calibration z^2=.04: z^2=0.0400, transverse ratio 0.980067
+ split k=4: z^2 = 2(2-D)/75: z^2=0.0100, transverse ratio 0.995004
+ difference 0.014938
+ fourth-root clock 3(1-z cot z)/z^2 at z^2=.04:  1.0006685458200195
+ lab scale: intensity 1e+12 W/m^2 over 1 m -> z^2 ~ 3.5e-40
+ lab scale: intensity 1e+12 W/m^2 over 1000 m -> z^2 ~ 3.5e-34
