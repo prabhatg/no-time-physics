@@ -100,3 +100,22 @@ for n in range(2,6):
         for y in D:
             if event(x)==event(y):assert dim(x)==dim(y) and triples(x)==triples(y)
     print('bounded whole diamonds',n,len(D))
+# Compare an expanding closed diamond around the LAW-0308 pair. Count every
+# triple in that ONE large diamond in the pooled rival, unlike the local flags.
+from math import sqrt
+for m in [1,2,4,8,16,32,64,128]:
+    rows=[];items=[]
+    for T in (P,S):
+        r=join(T,m)+((1<<(m+4))-1,);items.append(r)
+        N=m+5
+        J=list(triples(T));A=sum(x.bit_count() for x in T)
+        # triples with two suffix vertices and one outside
+        J[2]+=(m+1)*(6-A)
+        J[3]+=(m+1)*A+4*comb(m+1,2)+comb(m+1,3)
+        assert sum(J)==comb(N,3)
+        if m<=8:assert tuple(J)==triples(r)
+        rows.append([N,*layers(r),*J])
+    def dot(a,b):return sum(x*y for x,y in zip(a,b))
+    a,b=rows;g=gram(*items)
+    gap=1-F(dot(a,b)**2,dot(a,a)*dot(b,b))
+    print('enlarged',N,g,'%.10g'%((1-sqrt(1-g*g))/2),'%.10g'%((1-sqrt(gap))/2),'%.10g'%(N*N*sqrt(gap)/2),a,b)
