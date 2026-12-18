@@ -1,0 +1,3 @@
+# Exploratory extension after the geometric checks
+
+The internal physical reviewer proposed a stronger test. Assume access to the Dirac holonomy trace W on the fixed plane. Test both a compensating chiral polynomial and a trace-only filter H=(5+zW)². The latter should give opposite signs for the odd Haar coefficient at z=±2 for every real hopping. Verify the proposed quartic by independent Haar expansion and exact root exclusion. The filter adds an observable. It changes which states can be tested. No inference of strict interior support for the filter. Test the unfiltered single-sign exceptional set by polynomial degree and the simultaneous two-sign case separately.

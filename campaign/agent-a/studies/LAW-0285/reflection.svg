@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 280" font-family="sans-serif" fill="#132e44"><rect width="820" height="280" fill="#f8fafb"/>
+<text x="22" y="29" font-size="18" font-weight="bold">Reflection test at N = 16</text>
+<text x="146" y="65" font-size="14" text-anchor="middle">-7</text>
+<text x="210" y="65" font-size="14" text-anchor="middle">-5</text>
+<text x="274" y="65" font-size="14" text-anchor="middle">-3</text>
+<text x="338" y="65" font-size="14" text-anchor="middle">-1</text>
+<text x="402" y="65" font-size="14" text-anchor="middle">1</text>
+<text x="466" y="65" font-size="14" text-anchor="middle">3</text>
+<text x="530" y="65" font-size="14" text-anchor="middle">5</text>
+<text x="594" y="65" font-size="14" text-anchor="middle">7</text>
+<path d="M370 44 V244" stroke="#556474" stroke-dasharray="5 4"/><text x="370" y="65" text-anchor="middle">0</text>
+<text x="22" y="107">θA · A</text><path d="M115 102 H625" stroke="#bccad3"/><text x="660" y="107" font-weight="bold">0</text>
+<circle cx="338" cy="102" r="9" fill="#b85024"/>
+<circle cx="402" cy="102" r="9" fill="#007873"/>
+<text x="22" y="165">θB · B</text><path d="M115 160 H625" stroke="#bccad3"/><text x="660" y="165" font-weight="bold">0</text>
+<circle cx="146" cy="160" r="9" fill="#b85024"/>
+<circle cx="210" cy="160" r="9" fill="#b85024"/>
+<circle cx="274" cy="160" r="9" fill="#b85024"/>
+<circle cx="466" cy="160" r="9" fill="#007873"/>
+<circle cx="530" cy="160" r="9" fill="#007873"/>
+<circle cx="594" cy="160" r="9" fill="#007873"/>
+<text x="22" y="223">θA · B</text><path d="M115 218 H625" stroke="#bccad3"/><text x="660" y="223" font-weight="bold">nonzero</text>
+<circle cx="338" cy="218" r="9" fill="#b85024"/>
+<circle cx="466" cy="218" r="9" fill="#007873"/>
+<circle cx="530" cy="218" r="9" fill="#007873"/>
+<circle cx="594" cy="218" r="9" fill="#007873"/>
+<text x="22" y="268" font-size="13">Dots mark old-tip heights. The center lies another half step outward. Values are fixed-K strong limits.</text></svg>

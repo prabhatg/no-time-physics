@@ -1,0 +1,137 @@
+LAW-0285.zip: OK
+343e40f8cde7863ae6b61250fde086f4a2512667e0ad127f2a06dffbb03c3db9  LAW-0285.zip
+Clean extracted archive
+checks passed
+signed passed
+packing passed
+Lean replay passed
+19 recorded Lean declarations, 15 UNSAT and 7 SAT production checks
+'Transfer.top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transfer.fourClasses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transfer.window' depends on axioms: [propext, Quot.sound]
+'Transfer.balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transfer.nullOverlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transfer.schwarz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transfer.stableFailure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transfer.signature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transfer.staticControl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transfer.controlPSD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transfer.sumPSD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transfer.signPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transfer.blindLink' depends on axioms: [propext, Quot.sound]
+'Transfer.oddLink' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transfer.compensate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transfer.evenAverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transfer.filteredAverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transfer.clock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transfer.splitEdge' depends on axioms: [propext, Classical.choice, Quot.sound]
+top 2 unsat
+top 4 sat
+  [('j', '1')]
+top 6 unsat
+one repeated class unsat
+even missing unsat
+odd unique unsat
+volume sign parity unsat
+chord degree unsat
+mixed placement sat
+  [('a', '1'), ('b', '4'), ('j', '0'), ('m', '0')]
+row cap 1 unsat
+row cap 2 unsat
+row cap 4 unsat
+Haar W endpoint -3600*p**4 - 16740*p**3*q - 30320*p**2*q**2 - 26180*p*q**3 - 9440*q**4
+negative endpoint unsat
+null overlap unsat
+blind channel sat
+  [('A', '0'), ('B', '0'), ('C', '0')]
+static control sat
+  [('A', '1'), ('B', '16'), ('C', '4')]
+opposite signs unsat
+one sign cancels sat
+  [('C', '1'), ('T', '-1')]
+clock sat
+  [('A', '3'), ('B', '10'), ('C', '6'), ('T', '5')]
+count fixed scale unsat
+hidden edge sat
+  [('A', '1'), ('B', '2'), ('C', '2'), ('T', '1')]
+two-size growth fit unsat
+ring 4 passed 36
+ring 6 passed 36
+ring 8 passed 36
+ring 16 passed 36
+ring 32 passed 36
+rounded design input 4 p, independent p^4 0.3333333333333333 0.01234568
+rounded design input 8 p, independent p^4 0.3695018528843 0.01864088
+draft encoding permits spurious origin via 0^0, fixed polynomial value -3600
+support 1 permutations 24 class covers 1 distinct weight monomials 1
+support 2 permutations 24 class covers 4 distinct weight monomials 1
+support 3 permutations 24 class covers 6 distinct weight monomials 1
+support 4 permutations 24 class covers 24 distinct weight monomials 1
+N 16 heights 1 3 5 7 stars 32767 translated assignments 96 last graph 9e8144c7d6a6d0bdfd8af48d0a3991b411dfb0fb3d79849bbceaf05dccd6437b
+N 20 heights 3 5 7 9 stars 79999 translated assignments 96 last graph e6c670c80bddbe247f7e249d48788abd249a355448331aad0fe7c856ec8bedbe
+N 24 heights 1 3 7 11 stars 165887 translated assignments 96 last graph 9942aa0b2d40c61d568abe83ccc52d5e0072a933bee7c069342245e4c0a3edeb
+four curvature ordered class choices 18 of 1296
+mixed radial bound False
+n 4 anchor 168689664/78125
+ VV VR RR RRRR 1 4 0 0 absolute budget 1470672766671031766580159578112/1953125
+ VV VR RR RRRR 2 2 1 0 absolute budget 5744815494808717838203748352/1953125
+ VV VR RR RRRR 3 0 2 0 absolute budget 1246704751477586336415744/1953125
+ VV VR RR RRRR 3 0 0 1 absolute budget 831136500985057557610496/1953125
+ k^ 4 budget 1476419660007092947062257352704/1953125
+ k^ 8 budget 80311772367076741106008537794922329875152896/48828125
+ k^ 12 budget 1059343715778487659996124911089639741953238838068379648/6103515625
+ k^ 16 budget 560581017948317588204096396883257016879710447134784065502183424/152587890625
+ q 18 previous budget/anchor [1.18615552 +/- 4.24e-9] new budget/anchor [0.0741347198 +/- 4.77e-11]
+ limiting bounds [1999.15395884 +/- 1.76e-9] [2319.30143956 +/- 1.76e-9]
+ finite t >= 2^ 70 bounds [1800.17407508 +/- 3.27e-9] [2518.28132332 +/- 3.27e-9]
+ common twist costs [(4, '0'), (8, '0'), (16, '0'), (32, '0'), (64, '0'), (128, '0')]
+n 8 anchor 16982985718166528/4119873046875
+ VV VR RR RRRR 5 4 0 0 absolute budget 3189190544537766986880525382664465044337623826432/11444091796875
+ VV VR RR RRRR 6 2 1 0 absolute budget 12457775564600652292502052276033066579443843072/34332275390625
+ VV VR RR RRRR 7 0 2 0 absolute budget 3475941842801521286970438693089583308996608/102996826171875
+ VV VR RR RRRR 7 0 0 1 absolute budget 3475941842801521286970438693089583308996608/308990478515625
+ k^ 4 budget 86220278586368485722491851684179626154664073887744/308990478515625
+ k^ 8 budget 1597073364942187344235306371942855085995474065262738848320780763136/95367431640625
+ k^ 12 budget 14892013701225769882822803753445275705144144028527624231282747757826963958398976/2384185791015625
+ k^ 16 budget 1052038351863268598930843808316688403888522931410176053694724532759736991341988418078900224/59604644775390625
+ k^ 20 budget 7708413744099207857935640388131230133988311022157580717575284558250422323305086945939070458418692096/1490116119384765625
+ k^ 24 budget 4963273309564138567197313198002641726095602757587500572664731910369322031571010509505217927998979408914284544/7450580596923828125
+ k^ 28 budget 3126655094688109749803625157135095100229525870123106104091181230819409154394448274528845570918477001630294952080572416/186264514923095703125
+ k^ 32 budget 1379776970936303469275917933580516820688004195956345386000392128854742402054419524899272859590603439689640521721494251035951104/23283064365386962890625
+ q 27 previous budget/anchor [3.33744844 +/- 7.82e-10] new budget/anchor [0.208590527 +/- 4.52e-10]
+ limiting bounds [3262.35678056 +/- 2.38e-10] [4982.06508630 +/- 2.27e-9]
+ finite t >= 2^ 141 bounds [787.794646701 +/- 3.32e-10] [7456.62722016 +/- 3.18e-9]
+ common twist costs [(4, '0'), (8, '0'), (16, '0'), (32, '0'), (64, '0'), (128, '0')]
+mixed radial bound True
+n 4 anchor 168689664/78125
+ VV VR RR RRRR 1 4 0 0 absolute budget 51946031311566097350656/5859375
+ VV VR RR RRRR 2 2 1 0 absolute budget 623352375738793168207872/1953125
+ VV VR RR RRRR 3 0 2 0 absolute budget 1246704751477586336415744/1953125
+ VV VR RR RRRR 3 0 0 1 absolute budget 831136500985057557610496/1953125
+ k^ 4 budget 8155526915915877284052992/5859375
+ k^ 8 budget 1254318872251351740496919958866148458496/48828125
+ k^ 12 budget 3101995903295041374678058276263510819694444762103808/6103515625
+ k^ 16 budget 560581017948317588204096396883257016879710447134784065502183424/152587890625
+ q 13 previous budget/anchor [2.44031495 +/- 8.39e-10] new budget/anchor [0.143720476 +/- 1.96e-10]
+ limiting bounds [1848.90246690 +/- 1.55e-10] [2469.55293150 +/- 1.55e-10]
+ finite t >= 2^ 70 bounds [1649.92258314 +/- 1.67e-9] [2668.53281526 +/- 1.67e-9]
+ common twist costs [(4, '0'), (8, '0'), (16, '0'), (32, '0'), (64, '0'), (128, '0')]
+n 8 anchor 16982985718166528/4119873046875
+ VV VR RR RRRR 5 4 0 0 absolute budget 3041449112451331126099133856453385395372032/926971435546875
+ VV VR RR RRRR 6 2 1 0 absolute budget 12165796449805324504396535425813541581488128/308990478515625
+ VV VR RR RRRR 7 0 2 0 absolute budget 3475941842801521286970438693089583308996608/102996826171875
+ VV VR RR RRRR 7 0 0 1 absolute budget 3475941842801521286970438693089583308996608/308990478515625
+ k^ 4 budget 81250140575485560082934004450969009847795712/926971435546875
+ k^ 8 budget 218357614836666030296071332102341730099001478209817542656/95367431640625
+ k^ 12 budget 361219740978860652714071761115291760136735647543158082210662581272576/2384185791015625
+ k^ 16 budget 355644316840798465126784293528224399184984541556595800780432229558621233211244544/59604644775390625
+ k^ 20 budget 215585712754643301255292286399789760424975157975419288666289608729134158649084620993174962176/1490116119384765625
+ k^ 24 budget 15798545689338851818194600731769385273879522146938942431897946140203585180711829478507869478213526749184/7450580596923828125
+ k^ 28 budget 3206418616406028440053139994384820010953178194346286417823359544926585394385112641420206585928898973119077695881216/186264514923095703125
+ k^ 32 budget 1379776970936303469275917933580516820688004195956345386000392128854742402054419524899272859590603439689640521721494251035951104/23283064365386962890625
+ q 22 previous budget/anchor [1.09927898 +/- 2.17e-9] new budget/anchor [0.0687049361 +/- 1.49e-11]
+ limiting bounds [3838.99469460 +/- 4.53e-9] [4405.42717226 +/- 2.03e-9]
+ finite t >= 2^ 141 bounds [1364.43256074 +/- 3.63e-9] [6879.98930612 +/- 1.12e-9]
+ common twist costs [(4, '0'), (8, '0'), (16, '0'), (32, '0'), (64, '0'), (128, '0')]
+line scale [4.48142011772455 +/- 2.14e-16] strip [3.09214446676272 +/- 1.88e-15]
+LAW-0285 replay passed
