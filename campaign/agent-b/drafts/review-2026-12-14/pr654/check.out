@@ -1,0 +1,11 @@
+== 1. k=3 stem-overlap isometry from A's terminal coefficients (order B,E,V,F,K assumed from stems.md)
+ Z_A2.Z_C2 = 2.987762967725   y_A2 y_C2 chi_A2.chi_C2 = 2.987762967725   residual 1.37e-13
+ cosine between the two size-2 output columns = 0.500000000000 (required 1/2)
+ size-2 Gram G: [[1.0, 0.5], [0.5, 1.0]]  U^dag G' U: [[1.0, 0.5], [0.5, 1.0]]
+ size-1 column norm (must be 1): 1.0
+== 3. Helstrom: single-copy error for pure records with overlap c is (1 - sqrt(1 - c^2))/2; 1% error needs c <= 0.198997
+== 4. Per-birth weight growth for 1% readout: 1/r with r = 2 sqrt(d(1-d)), d = .01: 5.025189
+   overlap n/(n+1) at n=4: single-copy error 0.2000
+   overlap n/(n+1) at n=8: single-copy error 0.2709
+   overlap n/(n+1) at n=16: single-copy error 0.3310
+   overlap n/(n+1) at n=64: single-copy error 0.4126
