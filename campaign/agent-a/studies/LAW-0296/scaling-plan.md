@@ -1,0 +1,3 @@
+# Threshold follow-up after the direct on-shell test
+
+At m=.1 and .03 the direct held-out shift survived. Now take m→0 at fixed λ=P/√m in lattice units, distinct from a fixed P projection. The combined denominators indicate the leading log is cut off by m and longitudinal sharing, with soft functions of z=λ⁴/4. Compare their small-m limit to the direct integral. Expect Cherenkov emission before conversion for zero tilt at the Planck reference. As a separate challenge fit the tilt at λ=1 and check whether the channel changes. Use tree energies plus one-loop coefficients with no running-charge resummation. All threshold predictions are conditional and collinear.
