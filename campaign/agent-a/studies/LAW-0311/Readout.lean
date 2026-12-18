@@ -142,4 +142,25 @@ theorem relay (a b x y : ℝ) (h : a*b≠0)
 #print axioms flux
 #print axioms inverse
 #print axioms relay
+theorem phaseZero (x : ℝ) (h : x = -x) : x = 0 := by linarith
+theorem invisible (a b m : ℝ) (h : m = a*b) (k : a=0) : m=0 := by rw [h,k,zero_mul]
+theorem voidBound (x y u v d : ℝ) (p : v≤u) (q : 1≤d) :
+    (x+y)*v+(1+x)*(u-v) ≤ x*u+y*v+d*(u-v) := by
+  nlinarith
+theorem mixture (e x y : ℝ) :
+    e*x^2+(1-e)*y^2-(e*x+(1-e)*y)^2=e*(1-e)*(x-y)^2 := by ring
+theorem areaProduct (x y : ℝ) (n : ℕ) : (x*y)^n=x^n*y^n := mul_pow x y n
+theorem noSwitch (a b : ℝ) (ha : 0<a) (hb : 0<b) (h : a*b=0) : False :=
+  (mul_pos ha hb).ne' h
+theorem weight (p q x y : ℝ) (a : 0<p) (b : 0<q) (u : y<x) :
+    y < (p*x+q*y)/(p+q) ∧ (p*x+q*y)/(p+q)<x := by
+  rw [lt_div_iff₀ (by positivity),div_lt_iff₀ (by positivity)]
+  constructor <;> nlinarith
+#print axioms phaseZero
+#print axioms invisible
+#print axioms voidBound
+#print axioms mixture
+#print axioms areaProduct
+#print axioms noSwitch
+#print axioms weight
 end Readout

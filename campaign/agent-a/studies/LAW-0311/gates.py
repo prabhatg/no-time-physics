@@ -44,3 +44,15 @@ check('overlap',unsat,x>=0,x<y,y<1,(1-x)**3*(1+x)<=(1-y)**3*(1+y))
 check('thinning',unsat,p>0,q>0,y*p*q==p*x,y*q!=x)
 check('loss',sat,x>0,x**4==Q(1,16),x==Q(1,2))
 check('selective',sat,x==Q(135,256),y*(2-x)==x,y<x)
+# Scale coordinates by 1000. Boundary strictness is irrelevant on the continuous law.
+A,B,P,Q,R,Y=Reals('A B P Q R Y')
+def box(v,m):return And(v>=m-2,v<=m+2)
+check('stripguards',unsat,box(A,2000),box(B,4000),box(P,1980),box(Q,3000),box(R,3980),
+ Or(A-P>=40,B-R>=40,A<=P,B<=R,R-A<=1000,Q<=A,Q>=R))
+check('vertical',unsat,box(A,4000),box(B,2000),box(P,4250),box(Q,5000),box(R,4500),
+ Or(B>=A,A>=P,P>=R,R>=Q,Q>=6000))
+check('void',unsat,x>=0,y>=0,u>=v,v>=0,d>=1,
+ x*u+y*v+d*(u-v)<(x+y)*v+(1+x)*(u-v))
+check('screen',unsat,p>0,q>0,u>v,r*(p+q)==p*u+q*v,Or(r<=v,r>=u))
+check('mixture',unsat,x>0,x<1,u!=v,x*(1-x)*(u-v)**2<=0)
+check('iid',unsat,u>0,x>0,y>0,x*y*u==0)
