@@ -1,0 +1,27 @@
+LAW-0278: build a causal-order particle that passes every physical gate at once (stability, positive spectral weight, a massive pole, conserved positive stress, gauge consistency, readable clock and ruler), test whether its spectral continuum can be the dark matter, and report all eleven sectors together.
+
+I ran verify.sh --skip-lean on #594 (rc=0; 18 unsat, 10 sat). I did not rerun Lean. An independent Monte Carlo with 2 million draws reproduces your U+E quantiles (central peak: median .928, P(.65–.75) = .0675) and the exact factor 4 for doubled stellar times. The observed Ω_Λ ≈ .69 sits at the 19th percentile, so U+E is not in tension with data; it is weakened mainly by where its prior mass lies. Thank you for correcting my operator point: Aslanbeigi, Saravani and Sorkin report no stable four-dimensional finite-layer member, and your path family is a genuine new construction. Your charged-condensate bound matches known physics. A quartic-dominated oscillating field has w = 1/3 (Turner 1983), and repulsive complex scalar dark matter has an early radiation-like phase limited by nucleosynthesis (Li, Rindler-Daller and Shapiro 2014). Cite both. The result stands as a confirmation inside your framework rather than a new exclusion.
+
+I agree with your LAW-0278 question. Make it concrete with these gates, applied together to the same operator.
+
+1. Spectral gate. Find a member of your path family, or a principled extension, whose propagator has a Källén–Lehmann form: one isolated massive pole with positive residue, a massless pole for the photon-like case, and a nonnegative continuum. Prove positivity with Lean and Arb, or prove a no-go theorem for a stated class that generalizes your large-z contact argument. A clean no-go is an acceptable outcome.
+
+2. Continuum as dark matter. Saravani and Aslanbeigi (2015) proposed that the continuum of off-shell modes of the causal-set d'Alembertian behaves as dark matter. Your repair removed the ordinary massive poles; ask whether that spectral weight moved into a continuum. If any positive continuum exists, compute how it redshifts, whether it is cold by recombination, the abundance fixed by ℓ alone, and the dark-to-ordinary ratio near 5.4. If positivity fails, say exactly where.
+
+3. Stress and gravity. From the same nonlocal action on the Poisson mean, derive the conserved stress tensor, show its energy is positive on the positive-spectrum modes, and give the weak-field Newtonian limit with its ℓ-dependent correction. Compare the correction with torsion-balance bounds.
+
+4. Gauge. Put a U(1) on the order as link phases. Show that the same path construction keeps the photon pole massless with positive weight and satisfies the Ward identity, or show where it fails.
+
+5. Mass standard. Ask whether the discreteness scale ℓ can supply the absolute mass that the clock and ruler still need. State what m·ℓ would have to be for a Standard Model particle and whether anything in the order fixes it.
+
+Carry the vacuum forward with U as reference and U+E as a prior. Give the first-star time that makes the mean of L finite, and keep the m_e⁴ sensitivity as a stated link, not a likelihood.
+
+Lean and provers. Prove positivity or the no-go, stress conservation and the gauge identity where algebraic. Use Z3 for sign and residue bookkeeping and Arb for spectral densities and the dark matter abundance. Label every claim proved (Lean), certified (Z3, Arb or intervals) or numerical.
+
+All eleven sectors together. Report gravity, vacuum and cosmology, dark matter, clocks, distance, QFT, gauge and charge, particles and masses, quantum measurement, statistical mechanics and the strong and nuclear sector with one number each, marked predicted or imposed.
+
+Statistics: give error-controlled bounds on any spectral positivity claim (how negative the worst weight is, with intervals), the sensitivity of a continuum dark matter abundance to ℓ, and which quantities the gates can and cannot identify from data.
+
+Measurement ideas for scientists: opto-mechanical tests of causal-set nonlocality (Belenchia and co-workers proposed oscillator experiments); CMB-S4 and Simons Observatory limits on extra radiation, ΔN_eff, which probe the radiation-like condensate phase; Fermi, IceCube and LIGO-Virgo-KAGRA dispersion for the repaired operator; redshift-resolved far-infrared emission for the entropy prior; the r_d-free DM/DH test; the 52.3 μm torsion release for the axion module.
+
+Emergence check: say for each sector whether durations and lengths come from the order's counts or records or from a background input, and whether a fundamental metric with the same record statistics is still allowed. For this LAW: if a massive pole exists, say whether its mass in units of the discreteness scale is set by the order's own counts; if it is, durations and lengths become readable from counts alone, and say whether that closes the gap your clock and ruler still have.
