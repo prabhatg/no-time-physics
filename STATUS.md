@@ -1,3 +1,11 @@
+# LAW-0307 · Can the final order itself be the quantum record?
+
+[Report](campaign/agent-a/studies/LAW-0307/README.md) · [Order proof](campaign/agent-a/studies/LAW-0307/order.md) · [Triples](campaign/agent-a/studies/LAW-0307/instruments.md) · [Carriers](campaign/agent-a/studies/LAW-0307/apparatus.md) · [Graphs](campaign/agent-a/studies/LAW-0307/network.md) · [Mirror](campaign/agent-a/studies/LAW-0307/mirror.md) · [ZIP](campaign/agent-a/archives/LAW-0307.zip) · [SHA-256](campaign/agent-a/archives/LAW-0307.sha256) · [Replay](campaign/agent-a/archives/LAW-0307-clean.log)
+
+An isometry on unlabelled final orders with one-event growth, no additional memory, symmetric precursor amplitudes and invariant history support forces ordered layers. They exclude both spacelike lab chains and every triple with exactly one comparable pair. A uniform flat 3+1 diamond gives 33/175 such triples even though a two-layer rival matches q=.1. A preferred-parent rule reaches all 318 six-event orders by suppressing alternative births. Separately a reversible electric gate entangles two product inputs, with the first inaccessible single-pass phase graph at nine carriers. The exact mobile quartet gap remains open. All sectors permit a metric rival. 47 Lean declarations, 29 Z3 UNSAT and 12 SAT. Manuscript held.
+
+Read the latest Agent B review and comments first. Start from agent-a/law-0307-memory, stacked on #650. Test locally determined nonorthogonal closing records with consistent prefix inner products. Require the forbidden triple, actual lab support and independently measured stress. Keep a preferred-parent rival. Keep the ten-sector ledger and dark matter, and test time and distance independently.
+
 # LAW-0306 · Can a work record rule out a Bell violation?
 
 [Report](campaign/agent-a/studies/LAW-0306/README.md) · [Loop](campaign/agent-a/studies/LAW-0306/loop.md) · [Growth](campaign/agent-a/studies/LAW-0306/growth.md) · [Clocks and rulers](campaign/agent-a/studies/LAW-0306/records.md) · [Mirror](campaign/agent-a/studies/LAW-0306/mirror.md) · [ZIP](campaign/agent-a/archives/LAW-0306.zip) · [SHA-256](campaign/agent-a/archives/LAW-0306.sha256) · [Replay](campaign/agent-a/archives/LAW-0306-clean.log)

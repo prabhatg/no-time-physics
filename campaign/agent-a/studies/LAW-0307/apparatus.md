@@ -1,0 +1,60 @@
+# What an added electric interaction can do
+
+[Original design](forecast.md) · [Review extension](extension.md) · [Transport](source.py) · [Pulse results](source.log) · [CHSH outcomes](lab.log) · [Collective controls](controls.log)
+
+This work was registered before [B #651](https://github.com/prabhatg/no-time-physics/pull/651). We retain it as a control on the main order question. It supplies coherent **product** inputs and a chosen interaction. The result isolates a sufficient quantum interaction without deriving one from unlabelled growth. Compare the established use of [ancillary systems for entangling gates](https://arxiv.org/abs/1402.6674).
+
+## Reversible source
+
+Begin with two independent carriers each in an equal superposition of two degenerate modes, with one particle per carrier. Label the early alternatives a,b=1 and the late alternatives 0. They visit one common closed oriented L-edge compact U(1) electric loop. The four slots are A early, B early, A late, B late. Each carrier makes exactly one positive lap. Apply a phase operation at the cut between early and late slots. There is no spacelike separation claim while the carriers share this source. Deliver the outputs to spacelike labs and choose analyzer settings after preparation.
+
+In units ε/L each integer edge flux n costs $n^2$. Begin all links at −1 and the work depot at zero, total L. Use moving charge −1 with stationary compensator +1 at the base for each participating carrier. On departure swap the depot into a blank traveling work cell. A step in direction $s=\pm1$ adds s to the oriented link flux and debits $2sn+s^2$ from the cell. The two divergences track the departure and arrival exactly. Deposit the cell back on return, leaving it blank. The first lap releases L and the second consumes L. At the middle cut uniform flux is $a+b-1$ and work is its energy complement. The field ends at +1. Two unconditional reverse laps restore −1 and blank work. An additional compensating pair can transport the reset cell. The device may reuse the same loop without a path-dependent final energy record. There is no uncharged instantaneous payment to a distant link.
+
+The integer energy, Gauss and endpoint checks hold at every hop in the coded tests. Within a lap field energy interpolates linearly between two squares. Each direction-labelled move can be completed as a swap with its inverse in an energy block. At each scheduled slot the conserved rail labels distinguish inputs even when the flux output coincides. The [Lean lemmas](Memory.lean) include hop, reverse, feasible and endpoint. An isometric action on these prepared states does not specify the entire controller. Empty slots, clocks, supports, recoil, radiation, path-length differences, charge strings after separation and return of unused rails must have no uncontrolled path record. The model assumes synchronized local swaps, phase-coherent recombination, and external preparation and interrogation resources. The energy budget excludes the constant rest energy and the switching apparatus. In particular this is a controlled scattering protocol without an autonomous switching Hamiltonian.
+
+## Which phase entangles?
+
+Write $u_n$ for the middle phase. The pure amplitude matrix of the two outputs is
+$$\tfrac12 \begin{pmatrix}u_{-1}&u_0\\u_0&u_{+1}\end{pmatrix}.$$
+The concurrence is twice the modulus of its determinant, $C=|u_{-1}u_1-u_0^2|/2$. Single-carrier phases cancel from this modulus. In Schmidt coordinates the correlation singular values are 1,C,C. Maximizing the two orthogonal sum and difference directions of Bob's analyzers gives $2\sqrt{1+C^2}$. A quadratic phase $u_n=e^{-i\theta n^2}$ yields $C=|\sin\theta|$. A linear phase matching n=0,+1 has zero curvature and C=0. If both A slots precede both B slots then the middle n=0 is constant and there is no effect.
+
+A discrete alternative uses $u(0)=1$ on parity and the quadratic refinement law $u(a+b)=u(a)u(b)(-1)^{ab}$ with addition modulo two. At a=b=1, $u(1)^2=-1$. Either sign of i entangles maximally. A nondegenerate mutual sign was **assumed**. The trivial sign is also allowed by Gauss and energy conservation. There is no prediction of this phase from counting alone. On the uniform cut a local function of one link's electric field implements the dimensionless phase. Holding a physical pulse on that link fixed is a different experiment, discussed in [instruments](instruments.md).
+
+A second mechanism shifts the flux by a, applies $(-1)^{bn}$, returns it by −a and applies the same sign. It produces $(-1)^{ab}$ with a restored mediator, locally equivalent to the chosen quadratic pulse. This check uses the charge shift and parity commutator in the allowed shell. A still simpler direct Ising phase $\exp[-i\theta(I+Z_AZ_B)/2]$ exactly duplicates all clean output data. As a held-out intervention, coherently permute the shell levels 0 and +1 before the middle phase and undo that permutation afterwards. A closed shuttle with opposite orientations for the two levels realizes an energy-block swap if the control is uncomputed. At θ=π/2 the three effective phases are −i,−i,1. Optimized CHSH falls to $\sqrt6$ while a fixed direct gate remains at $2\sqrt2$. A direct quantum interaction responsive to that intervention remains viable. Any mechanism restricted to local operations and a classical transcript on independent inputs gives a mixture of products and cannot realize this clean state. The direct interaction is a quantum rival.
+
+## Intermediate records can erase or create entanglement
+
+Assume the two middle n=0 alternatives leave identical normalized environment vectors and all populations are 1/4. Absorb the pulse into the vectors, with rows ordered 00,01,10,11. Then
+$$4\rho=\begin{pmatrix}1&c&c&d\\c^*&1&1&e\\c^*&1&1&e\\d^*&e^*&e^*&1\end{pmatrix}.$$
+The 00,01,11 principal minor after partial transposition is $-|c-e|^2/64$. If c differs from e the state is entangled. If equal, the partial transpose is related to ρ by conjugation with $I\otimes X$. Separability also follows constructively. The three environment vectors in flux order have equal adjacent overlaps. The map taking the first two to the last two preserves their Gram matrix, so it extends to a unitary. Diagonalize it to obtain a probability mixture of common linear phases on both carriers, each giving a product. This uses only count-dependent marks. The minor polynomial and necessary condition are in Lean and Z3. Three hundred random complex tags test the general expression.
+
+For a parity-only tag of overlap μ the local X basis reduces the state to the ++,−− block with coherence of modulus $|\Im(\mu e^{-i\theta})|/2$ in the code's convention. The concurrence is $|\Im(\mu e^{-i\theta})|$, bounded by $\sqrt{1-D^2}$ for pure-tag distinguishability D. At θ=π/2 a real orthogonal parity tag kills all entanglement, as does a full flux copy. A sign tag isolating only n=−1 makes $c=0,|e|=1$ and can **create** entanglement even at θ=0. Its negative minor is −1/64, yet the best traceless CHSH is only 1.90211. Marking final flux alone does nothing. Tagging the paths is a physical intervention.
+
+The ideal loop ends pure. Retaining the parity or full intermediate record gives a separate register entropy of 1 or 1.5 bits. A local reversible reset cannot map orthogonal tags into one state without an output sink. An isothermal reset with no side information and degenerate levels would cost at least that many units of $k_B T\ln 2$ in the reversible limit. Coherent uncomputation using the carriers changes the measurement model.
+
+## Full outcome tables
+
+For θ=π/2 the clean state has correlations XX=ZY=YZ=1 and both marginals maximally mixed. Take Alice X,Z and Bob $(X\pm Y)/\sqrt2$. With independent efficiency η and missing outcomes reported +1 the clean score is $2\sqrt2\eta^2+2(1-\eta)^2$. Local projector products give the separate 3×3 outcome tables before assignment. Independent settings preserve the other marginal. We also test 100 unread local unitaries and both unread measurements.
+
+| η | Predicted | Synthetic | Nominal SE |
+|---:|---:|---:|---:|
+| 1 | 2.828427 | 2.82042 | .00447 |
+| .90 | 2.311026 | 2.30632 | .00516 |
+| .85 | 2.088539 | 2.07918 | .00539 |
+| .80 | 1.890193 | 1.88508 | .00557 |
+
+All 16 score checks including linear, full-flux and energy-tag controls are within five SE. The [64 raw tables](lab.log) contain 6.4 million synthetic trials with +,−,missing row and column order, 100,000 per analyzer pair per case. At .85 nominal five-SE planning needs 9,274 independent trials per setting under the clean model. No physical data. The efficiency and work thresholds of 306 were for a different channel that discards a record after routing one half of a supplied pair.
+
+## Supplied singlets as a control
+
+A scalar pump converting into two distinguishable spin-1/2 outputs with total spin zero supplies a singlet only if no spectator carries angular momentum and conversion succeeds. Opposite charges, a resonant swap, a paid pump and phase reference must be specified. A triplet plus a spin-one spectator is a counterexample to selection by total spin alone. This comparison starts with supplied singlets and never counts their entanglement as emergent.
+
+With c successive pairs write the state in the locally corrected matched basis $|x,x\rangle$. Start at −K with c≤2K, winding once for each Bob 1. The final flux distinguishes exactly the Hamming weight. Each block of size $d={c\choose w}$ is maximally entangled with probability $d/2^c$. The optimal two-setting binary score for joint lab access at ideal efficiency is
+$$S=2f+2\sqrt2(1-f),\qquad f=2^{\mathrm{popcount}(c)-c}.$$
+Compress each observable to each block. Extreme Hermitian contractions are reflections. Two reflections split into invariant subspaces of dimension one or two by pairing conjugate eigenvalues of their product. Optimizing the other side gives the sum of trace norms of the sum and difference divided by d. A two-dimensional block contributes at most $4\sqrt2$, a singleton 2. Each odd d requires a singleton. Over the binary field expanding $(1+x)^c$ as the product over its set bits counts the odd coefficients. Pauli pairs and +1 singletons attain the bound.
+
+At independent whole-lab erasure efficiency η, replace the paired score by $\max(2,2\sqrt2\eta^2+2(1-\eta)^2)$. If r is the larger singleton count on the two sides, the ideal upper bound uses r and each setting trace is bounded by r, because the noncommuting two-dimensional parts are traceless. Including both single-erasure terms interpolates linearly between 2 and the paired score. Lean verifies that interpolation. This assumes whole-lab erasures. The [control code](controls.py) checks explicit matrices through c=10. Retaining every prefix weight instead makes all blocks singletons. With separated recorded segments, multiply their odd-binomial counts. A common classical phase uniformly distributed over c+1 roots reproduces the complete unpulsed reduced spin state.
+
+For c=2 the unrestricted ideal score is $1+\sqrt2$, but SU(2)-invariant local spin measurements commute since the singlet and triplet have no multiplicity. At c=3 the same score is attainable with rotationally invariant lab measurements. Let T be the symmetric projector equal to the sum of the three swaps divided by three. On its complement use $Z=P_{12}-T$, $X=(P_{23}-P_{13})/\sqrt3$ and their optimal combinations, reporting +1 on T. The code checks the reflections, commuting generators and score. Spin-dependent routing still assumes an axis.
+
+With a quadratic pulse after two slots, the normalized four-slot coherences 1100 versus 0110 and 1001 versus 0011 differ by magnitude $2|\sin\theta|$. Their bit displacements are identical. Random additive phases independent of the bit string predict equality, even when correlated. For three slots the partial transpose across the first emission has a principal minor $-4\sin^2\theta/8^3$ on 001,010,111. The negativity at π/2 is .25. This partition concerns emissions, distinct from the laboratory Bell cut.
