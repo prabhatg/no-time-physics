@@ -1,0 +1,40 @@
+"""Scalar implications, negative controls and parameter rivals."""
+from z3 import *
+from pathlib import Path
+import sys
+def test(name,*constraints,satcase=False):
+    s=Solver();s.set(timeout=5000)
+    s.add(*constraints)
+    result=s.check()
+    assert result==(sat if satcase else unsat),name
+    if '--write' in sys.argv:
+        Path('smt').mkdir(exist_ok=True)
+        Path('smt/'+name+'.smt2').write_text(s.to_smt2())
+    print(name,result)
+a,b,c,d,x,y,z,r,e,u,m=Reals("a b c d x y z r e u m")
+test('cut',y>0,z*(x*x+y*y)==-y,z>=0)
+test('density',c>0,z*c>0,z<=0)
+test('pole',x>u,u>0,c>0,1+c*x*u/(x-u)<=0)
+test('cusp',x>0,b*x<c,c/x<=b)
+test('gap',e>0,m>0,e*m<=0)
+test('annulus',a>=-b,x>=y,b<y,a+x==0)
+test('negative',x==-1,y==1,x+y==0,satcase=True)
+test('signed',y<0,z*(x*x+y*y)==-y,z>0,satcase=True)
+test('zerointerp',x==0,1+(x-1)*(2*x-3)!=4)
+test('log',x==2,1+(x-1)*(2*x-3)!=2)
+test('cone',a*a+b*b>0,a*a+b*b==0)
+test('uv',x>0,x*x*y<=b,b<x,y*x>=1)
+test('curve',x>0,6*x*x==2*x*x)
+test('flat',x==0,6*x*x==2*x*x,satcase=True)
+test('mass',x>0,x*x*a==1,x*a!=1/x)
+test('defect',x>0,y>0,x*a<=y*b,d*b<=c+y*a,x*d>y*y,b*(x*d-y*y)>x*c)
+test('adjacent',x>=.5856,y>=x-.05,y*y<=.286)
+test('low',a>=.4573,b>0,b<=3.2,z*b==a,z<.1429)
+test('atom',a>=.4573,b==3.2,z*b+a==a,z==0,satcase=True)
+test('signal',x>=0,y>0,x+y<=x)
+test('same',x==y,x>0,d>0,x+d==y+d,satcase=True)
+test('blind',x!=y,x*x==y*y,satcase=True)
+test('clock',x==2,m==1,a==16,m*x**4==a,satcase=True)
+test('space',x==2,y==1,x*y==2,x!=y,satcase=True)
+test('blindband',x==1,y==2,z==0,z*x==z*y,satcase=True)
+test('quad',x*x+y*y>0,(x+y)**2>2*(x*x+y*y))

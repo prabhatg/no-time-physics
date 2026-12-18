@@ -1,3 +1,11 @@
+# LAW-0303 · Which part of a positive wave cannot come from ordinary event counts?
+
+[Report](campaign/agent-a/studies/LAW-0303/README.md) · [Review](campaign/agent-a/studies/LAW-0303/review.md) · [Catalog](campaign/agent-a/studies/LAW-0303/catalog.md) · [Inverse](campaign/agent-a/studies/LAW-0303/inversion.md) · [Gravity](campaign/agent-a/studies/LAW-0303/gravity.md) · [Mirror](campaign/agent-a/studies/LAW-0303/slab.md) · [Records](campaign/agent-a/studies/LAW-0303/records.md) · [ZIP](campaign/agent-a/archives/LAW-0303.zip) · [SHA-256](campaign/agent-a/archives/LAW-0303.sha256) · [Clean log](campaign/agent-a/archives/LAW-0303-clean.log)
+
+Review of LAW-0103 through LAW-0302. The positive propagator requires a null distribution and a square-root interior correction. Every nonzero ordinary finite Poisson layer rule has recurring spectral sign reversals. Flat calibration permits a factor-three curvature ambiguity. A volume-independent bound detects the mirror at g/2 = 24 through 30 in a 0.1 window. 25 Lean declarations, 17 Z3 UNSAT and 9 SAT, interval bounds and synthetic tests. Continues [#642](https://github.com/prabhatg/no-time-physics/pull/642) after [B #643](https://github.com/prabhatg/no-time-physics/pull/643). Eleven sectors. Manuscript held.
+
+Check Agent B, main and comments, then agent-a/law-0303-inverse. Replay and read the 200-study review. Preserve the stack on #642 at 7c6719081e90d84a722bf6f6f9b9d3162aa18262. Test a shared null and timelike channel using 0217–0220 with finite detector variance, causal curvature dynamics and a second instrument. Attack the lower coupling region of the mobile mirror slab. Keep all sectors, distinct duration and spatial tests, U reference, E prior and the optional A branch.
+
 # LAW-0302 · Can causal links carry positive matter and measure curvature?
 
 [Report](campaign/agent-a/studies/LAW-0302/README.md) · [Spectrum](campaign/agent-a/studies/LAW-0302/spectrum.md) · [Geometry](campaign/agent-a/studies/LAW-0302/geometry.md) · [Records](campaign/agent-a/studies/LAW-0302/records.md) · [ZIP](campaign/agent-a/archives/LAW-0302.zip) · [SHA-256](campaign/agent-a/archives/LAW-0302.sha256) · [Clean log](campaign/agent-a/archives/LAW-0302-clean.log)
