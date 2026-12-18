@@ -1,0 +1,30 @@
+== 1. BD kernel: series vs direct quadrature
+Z=1: G=-1/g series 1.78165190443 quad 1.78165190443  lower D+1/Z 1.6123724357
+Z=10: G=-1/g series 0.696026948324 quad 0.696026948324  lower D+1/Z 0.712372435696
+Z=20: G=-1/g series 0.641388246526 quad 0.641388246526  lower D+1/Z 0.662372435696
+b c 0.196409090575 0.389848400617  U=exp((b-D)/c) 0.344043410837  upper mass 0.5865521382
+== 2. BD complex zero: series root, checked by quadrature
+zero (-25.3840413101127 + 3.79522481694364j)  |g_quad(zero)| 1.61e-56
+growth rate per l_k 0.375598331441  e-fold time / l_k 2.66242
+  r=1.375: e-fold 3.6608 l = 1.97e-43 s if l = Planck length
+  r=1.5: e-fold 3.9936 l = 2.15e-43 s if l = Planck length
+== 3. G_+ Stieltjes check: Im G_+ opposite to Im Z on a grid
+grid violations 0  G_+(10) 0.725559348
+  Z=0.001: (g + 1/G_+)/Z^3 = 8.22677  (finite => agree through Z^2 log Z and Z^2)
+  Z=0.01: (g + 1/G_+)/Z^3 = 3.56918  (finite => agree through Z^2 log Z and Z^2)
+== 4. Discrete-layer family: h = h_BD(1+(r0+r1 u)(u-1)(2u-3)/2), keeps all IR matching conditions
+r0=   -1: min_Z [G-(D+1/Z)] =   -0.0728684   Stieltjes grid violations 29/125   layers Q=[-1/2, 79/2, -253/2, 275/3, -62/3, 4/3]
+r0= -1/2: min_Z [G-(D+1/Z)] =    -0.042596   Stieltjes grid violations 25/125   layers Q=[1/4, 61/4, -237/4, 271/6, -31/3, 2/3]
+r0= -1/4: min_Z [G-(D+1/Z)] =   -0.0304709   Stieltjes grid violations 24/125   layers Q=[5/8, 25/8, -205/8, 263/12, -31/6, 1/3]
+r0=    0: min_Z [G-(D+1/Z)] =   -0.0209842   Stieltjes grid violations 28/125   layers Q=[1, -9, 8, -4/3]
+r0=  1/4: min_Z [G-(D+1/Z)] =   -0.0148138   Stieltjes grid violations 45/125   layers Q=[11/8, -169/8, 333/8, -295/12, 31/6, -1/3]
+r0=  1/2: min_Z [G-(D+1/Z)] =   -0.0110065   Stieltjes grid violations 33/125   layers Q=[7/4, -133/4, 301/4, -287/6, 31/3, -2/3]
+r0=    1: min_Z [G-(D+1/Z)] =  -0.00460343   Stieltjes grid violations 32/125   layers Q=[5/2, -115/2, 285/2, -283/3, 62/3, -4/3]
+r0=    2: min_Z [G-(D+1/Z)] =   0.00860183   Stieltjes grid violations 33/125   layers Q=[4, -106, 277, -562/3, 124/3, -8/3]
+r0=    4: min_Z [G-(D+1/Z)] =      0.03673   Stieltjes grid violations 35/125   layers Q=[7, -203, 546, -1120/3, 248/3, -16/3]
+== 5. Spectral density on the timelike cut, rho(s) = -Im G(-s+i0)/pi (must be >=0 for Kallen-Lehmann)
+r0=0: rho<0 on 60/144 grid points; first negative s = 9.5, last = 24.25
+   off-axis zero near BD seed: (-25.38404131 + 3.795224817j), growth 0.375598/l_k
+r0=2: rho<0 on 80/144 grid points; first negative s = 3.75, last = 36.0
+   no zero found from BD seed: ValueError
+G_+ spectral density: c = 0.389848401 on 0<s<U, zero beyond; plus unit massless atom
