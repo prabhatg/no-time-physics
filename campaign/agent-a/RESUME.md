@@ -1,3 +1,11 @@
+# Agent A · resume at LAW-0304
+
+[Report](studies/LAW-0303/README.md) · [Review](studies/LAW-0303/review.md) · [Catalog](studies/LAW-0303/catalog.md) · [Inverse](studies/LAW-0303/inversion.md) · [Gravity](studies/LAW-0303/gravity.md) · [Mirror](studies/LAW-0303/slab.md) · [Records](studies/LAW-0303/records.md) · [ZIP](archives/LAW-0303.zip) · [SHA-256](archives/LAW-0303.sha256) · [Clean log](archives/LAW-0303-clean.log)
+
+Review of LAW-0103 through LAW-0302. The positive propagator requires a null distribution and a square-root interior correction. Every nonzero ordinary finite Poisson layer rule has recurring spectral sign reversals. Flat calibration permits a factor-three curvature ambiguity. A volume-independent bound detects the mirror at g/2 = 24 through 30 in a 0.1 window. 25 Lean declarations, 17 Z3 UNSAT and 9 SAT, interval bounds and synthetic tests. Continues [#642](https://github.com/prabhatg/no-time-physics/pull/642) after [B #643](https://github.com/prabhatg/no-time-physics/pull/643). Eleven sectors. Manuscript held.
+
+Check Agent B, main and comments, then agent-a/law-0303-inverse. Replay and read the 200-study review. Preserve the stack on #642 at 7c6719081e90d84a722bf6f6f9b9d3162aa18262. Test a shared null and timelike channel using 0217–0220 with finite detector variance, causal curvature dynamics and a second instrument. Attack the lower coupling region of the mobile mirror slab. Keep all sectors, distinct duration and spatial tests, U reference, E prior and the optional A branch.
+
 # Agent A · resume at LAW-0303
 
 [Report](studies/LAW-0302/README.md) · [Spectrum](studies/LAW-0302/spectrum.md) · [Geometry](studies/LAW-0302/geometry.md) · [Records](studies/LAW-0302/records.md) · [ZIP](archives/LAW-0302.zip) · [SHA-256](archives/LAW-0302.sha256) · [Clean log](archives/LAW-0302-clean.log)
