@@ -1,0 +1,11 @@
+size histories normalization restrictions swaps 1 1 1 [0, 0, 0] [0, 0, 0] {}
+size histories normalization restrictions swaps 2 2 2 + I [0, 0, 0] [0, 0, 0] {}
+size histories normalization restrictions swaps 3 7 19/3 + 23*I/3 [0, 2, 0] [1, 0, 0] {'restriction': ((0, 0), '252/445 - 24*I/445', '2/5 - I/5'), 'labels': ((0, 0, 1), (0, 1, 0), '1/10 - I/20', '87/425 + 9*I/425')}
+size histories normalization restrictions swaps 4 40 124/9 + 616*I/9 [0, 7, 0] [14, 0, 0] {'restriction': ((0, 0, 0), '4716/24677 - 1935*I/24677', '57/890 - 69*I/890'), 'labels': ((0, 0, 0, 1), (0, 0, 1, 0), '1/1040 - I/130', '69/9860 - 33*I/2465')}
+size histories normalization restrictions swaps 5 357 -2482/9 + 6847*I/9 [0, 40, 0] [220, 0, 0] {'restriction': ((0, 0, 0, 0), '1614528/53041733 - 1700784*I/53041733', '279/98708 - 693*I/49354'), 'labels': ((0, 0, 0, 0, 1), (0, 0, 0, 1, 0), '-3/16640 - I/8320', '-237/840320 - 249*I/840320')}
+five event geometry 5661/926120 + 963*I/231530 212598/53041733 + 201816*I/53041733 -I/32
+size histories normalization restrictions swaps 6 4824 -312014/27 + 231347*I/27 [0, 357, 0] [4448, 0, 0] {'restriction': ((0, 0, 0, 0, 0), '230129424/150874170605 - 873834048*I/150874170605', '-22338/53041733 - 61623*I/53041733'), 'labels': ((0, 0, 0, 0, 0, 1), (0, 0, 0, 0, 1, 0), '-1/482560 + 11*I/7720960', '-87/21382400 + 171*I/85529600')}
+exact CHSH and largest fine interference 14/5 12/125
+visibility CHSH interference 0 2 0
+visibility CHSH interference 0.923879532511 2.72290535318 0.0998417768426
+visibility CHSH interference 1 2.82842712475 0.106694173824
