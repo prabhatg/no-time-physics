@@ -1,0 +1,19 @@
+m 0.25000000000 E0 [0.22314355131 +/- 4.21e-12] c_m^2 [0.97191413461 +/- 3.01e-12] c_m [0.98585705587 +/- 2.21e-12]
+corner 0 E [0.22314355131 +/- 4.21e-12]
+corner 1 E [1.1786549963 +/- 4.17e-11]
+corner 2 E [1.6582280766 +/- 3.54e-12]
+corner 3 E [1.9810014689 +/- 3.35e-11]
+odd half-pi E [1.6075978442 +/- 2.50e-11] strobe pi gap at least [1.1605911847 +/- 2.33e-11]
+m [0.010000000000 +/- 3e-17] c_m [0.99996724180 +/- 4.92e-12]
+m [0.0010000000000 +/- 3e-18] c_m [0.99999966725 +/- 8.30e-13]
+m [1.0000000000e-8 +/- 3e-23] c_m [1.0000000000 +/- 3e-16]
+light unsat
+pi transfer unsat
+zero inverse elasticity unsat
+signed counterterm sat
+axis slopes unsat
+axis equality speed unsat
+offset kills massless pole unsat
+first activation 9 low, high (E, numerator, occupations) (9, 19683, (0, 9, 0)) (10, 20000, (4, 0, 5)) work numerator -317 denominator 1000000000
+activated copies sat
+finite-site response to a unit quadratic vertex [-1.9314957363 +/- 4.01e-12]

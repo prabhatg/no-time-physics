@@ -1,0 +1,7 @@
+# Independent infrared challenge · frozen before evaluation
+
+Test whether an infrared attraction of two limiting speeds could hide the previous trial ratio R=c_EM/c_grav=1.2941929, **conditional** on matching it to real, isotropic, dispersionless modes at an imposed scale U=10¹⁹ GeV. Input is the rounded nominal ratio. No matching, interaction or beta function of gravity has been derived from either determinant. Do not interpret this as a cosmological fit.
+
+Set x=ln(U/μ) and η=R−1. Use d ln η/dx=−p a/(1+a x) down to freeze-out, a≥0. This parametrizes the logarithmic falloff of a speed difference in Anber and Donoghue §7. Adopt p=.4, a=1/ln 2 as a reference and test the whole rectangle 0≤p≤4, 0≤a≤2. These are imposed scenarios, including much faster damping. Require −3×10⁻¹⁵≤1/R−1≤7×10⁻¹⁶ (GW170817) for frozen low-energy speeds. Stop at μ=100, .000511 GeV and also grant the full formal range to 4×10⁻²² GeV. This last scale represents approximately 100 Hz, an optimistic extra running budget only. Include the new Wilson mass threshold μ/U=ln(5/4). Allow exact equality and a faster constant-rate rival d ln η/dx=−.8. Predict failure of the logarithmic rectangle. Determine the necessary integrated rate without assuming this functional form. Use Arb and Z3. No sampling or adjusted coefficients.
+
+Test blind directions with cubic anisotropy, holding single-direction GW propagation fixed. Verify consequences for the main candidate only conditionally on a real pole and matching. A positive coupling and two Euclidean slopes alone do not establish gravity.
