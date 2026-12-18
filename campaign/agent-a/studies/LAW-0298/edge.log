@@ -1,0 +1,14 @@
+end 4 characteristic polynomial x^4 + (-2)*x^2 + 1
+open exact m L total states ground energy multiplicity next energy 4 2 256 -6 4 -4
+open exact m L total states ground energy multiplicity next energy 4 3 4096 -10 4 -8
+end 8 characteristic polynomial x^16 + (-112)*x^14 + 896*x^13 + (-3360)*x^12 + 7168*x^11 + (-8960)*x^10 + 6144*x^9 + (-1792)*x^8
+open exact m L total states ground energy multiplicity next energy 8 2 65536 -36 1 -34
+open exact m L total states ground energy multiplicity next energy 8 3 16777216 -44 1 -42
+grid points min gap numerator interval, denominator, sample 65 119663 119669 64000 58
+uniform gap lower bound numerator, denominator 83663 64000
+m=4 L=2 interacting gap numerator interval, denominator 328850929 328850935 2000000000
+m=4 free L, gap in units of 1e-12 2 414213562373 414213562374
+m=4 free L, gap in units of 1e-12 3 193936566474 193936566475
+m=4 free L, gap in units of 1e-12 4 94787587743 94787587744
+m=4 free L, gap in units of 1e-12 8 5859889207 5859889208
+m=4 free L, gap in units of 1e-12 16 22888183 22888184

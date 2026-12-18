@@ -1,0 +1,43 @@
+minimal4 unsat
+attain4 witness n=16
+attain4 sat
+minimal8 unsat
+attain8 witness n=32
+attain8 sat
+minimal16 unsat
+attain16 witness n=64
+attain16 sat
+minimal32 unsat
+attain32 witness n=128
+attain32 sat
+old16 unsat
+old48 unsat
+subgroup unsat
+lift unsat
+signed witness n=16 s=-16
+signed sat
+instantons unsat
+opposite unsat
+inversion unsat
+twist witness a=0 b=0 r=252
+twist sat
+odd_rank unsat
+same_handed unsat
+singular unsat
+reset unsat
+finite unsat
+tail_is_not_zero witness p=1/512
+tail_is_not_zero sat
+residue unsat
+equal_period witness t=1 u=1 x=1 y=2
+equal_period sat
+clock unsat
+ruler witness t=1 u=1 x=1/2 y=1
+ruler sat
+majorana unsat
+breaking witness j=2 n=5
+breaking sat
+allowed_mixing witness n=5
+allowed_mixing sat
+different_scales witness t=1/2 u=1 x=1/4 y=1
+different_scales sat

@@ -1,0 +1,15 @@
+symbolic slab 1..8 columns and restricted determinant passed
+pi count, multiplicity, chirality, A1 weight, A4 weight, leakage^2 0 1 1 1 0 0
+pi count, multiplicity, chirality, A1 weight, A4 weight, leakage^2 1 3 -1 1/85 64/85 256/85
+pi count, multiplicity, chirality, A1 weight, A4 weight, leakage^2 2 3 1 1/4369 4096/4369 65536/4369
+pi count, multiplicity, chirality, A1 weight, A4 weight, leakage^2 3 1 -1 1/47989 46656/47989 1679616/47989
+r, envelope lengths with j=1,2,3,5,6,7 1 [1.480823658105 +/- 2.32e-13] [0.9422627892574 +/- 3.89e-14] [0.7958262050664 +/- 3.56e-14] [0.7958262050664 +/- 3.56e-14] [0.9422627892574 +/- 3.89e-14] [1.480823658105 +/- 2.32e-13]
+dominant length [1.4808236581048 +/- 3.19e-14]
+A1 residue at pi/2 1/4
+r, envelope lengths with j=1,2,3,5,6,7 2 [2.349037325024 +/- 2.84e-13] [1.364521424534 +/- 3.21e-13] [1.102919234872 +/- 4.83e-13] [1.102919234872 +/- 4.83e-13] [1.364521424534 +/- 3.21e-13] [2.349037325024 +/- 2.84e-13]
+dominant length [2.3490373250243 +/- 1.65e-14]
+A1 residue at pi/2 1/85
+sqrt(q), residual and weight inside .01 2.80031083450263e-05 0.002052018650070158 0.9578897321392624
+trials, any if original >=, any if repair <= 9 [0.9240094770852941 +/- 1.83e-17] [8.999999964000000e-9 +/- 8.41e-26]
+trials, any if original >=, any if repair <= 54 [0.9999998074442028 +/- 2.66e-17] [5.399999856900002e-8 +/- 4.81e-24]
+miss original at 54, 5 sigma [1.92555797173e-7 +/- 4.37e-19] [2.86651571879e-7 +/- 1.94e-19]

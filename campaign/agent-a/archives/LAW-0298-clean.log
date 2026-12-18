@@ -1,0 +1,225 @@
+LAW-0298.zip: OK
+565facb0c75186995573b9d447e98c148e80539ff45182a174079ecde11b3258  LAW-0298.zip
+Clean extracted archive
+quartet passed
+slab passed
+island passed
+edge passed
+field passed
+matter passed
+cone passed
+gates passed
+Wall Lean recompiled
+19 UNSAT and 12 SAT, 41 Lean declarations recorded
+'Wall.z4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wall.z8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wall.z16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wall.z32' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wall.accidental' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wall.repaired' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wall.lift' depends on axioms: [propext]
+'Wall.weak' does not depend on any axioms
+'Wall.stabilizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wall.balanced' does not depend on any axioms
+'Wall.recursion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wall.null4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wall.end4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wall.geo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wall.leakage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wall.weight' depends on axioms: [propext]
+'Wall.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wall.inversion' depends on axioms: [propext, Quot.sound]
+'Wall.surplus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wall.fluxrank' depends on axioms: [propext, Quot.sound]
+'Wall.twisted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wall.reset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wall.star' depends on axioms: [propext]
+'Wall.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wall.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wall.benchmark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wall.readout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wall.pole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wall.moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wall.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wall.sector32' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wall.delay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wall.clock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wall.ruler' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wall.prob' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wall.charges' does not depend on any axioms
+'Wall.majorana' depends on axioms: [propext, Quot.sound]
+'Wall.broken' does not depend on any axioms
+'Wall.mixing' does not depend on any axioms
+'Wall.rescale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wall.identical' depends on axioms: [propext, Classical.choice, Quot.sound]
+LCDM quad Z 0.000115000524 joint fraction 0.0174641718
+n 16 alpha 0.03 fixed False fit b,X,Y 0.626514 0.070732 0.080425
+local chi2 SN BAO CMB total 5.51341 0.00207 0.00001 5.51549
+Z 1.00685e-05 se 8.3e-08 BF 0.0875515 se 0.00072 joint 0.0011977 se 5.1e-05 ESS 6724
+n 32 alpha 0.03 fixed False fit b,X,Y 0.626514 0.070732 0.080425
+local chi2 SN BAO CMB total 5.51341 0.00207 0.00001 5.51549
+Z 1.00685e-05 se 8.3e-08 BF 0.0875514 se 0.00072 joint 0.0011977 se 5.1e-05 ESS 6724
+n 32 alpha 0.03 fixed True fit b,X,Y 0.626514 0.070732 0.080425
+local chi2 SN BAO CMB total 5.51341 0.00207 0.00001 5.51549
+Z 1.00544e-05 se 8.2e-08 BF 0.087429 se 0.00072 joint 0.00119109 se 5e-05 ESS 6869
+paired BF difference 0.000122469 se 1.5e-05
+n 32 alpha 0.01 fixed False fit b,X,Y 0.626514 0.070732 0.080425
+local chi2 SN BAO CMB total 5.51341 0.00207 0.00001 5.51549
+Z 3.54784e-05 se 5.1e-07 BF 0.308507 se 0.0044 joint 0.00474281 se 0.00021 ESS 2735
+n 32 alpha 0.09 fixed False fit b,X,Y 0.626514 0.070732 0.080425
+local chi2 SN BAO CMB total 5.51341 0.00207 0.00001 5.51549
+Z 1.42306e-06 se 1.1e-08 BF 0.0123744 se 9.9e-05 joint 0.000168194 se 6.1e-06 ESS 7329
+prior draws, valid, joint, Z se 65536 63919 74 8.98e-06 1.9e-06
+b .67 X 0.00 V W 0.00378345 0.06011760
+b .67 X 0.08 V W 0.00378345 0.05795428
+b .67 X -0.08 V W 0.00378345 0.06253095
+end 4 characteristic polynomial x^4 + (-2)*x^2 + 1
+open exact m L total states ground energy multiplicity next energy 4 2 256 -6 4 -4
+open exact m L total states ground energy multiplicity next energy 4 3 4096 -10 4 -8
+end 8 characteristic polynomial x^16 + (-112)*x^14 + 896*x^13 + (-3360)*x^12 + 7168*x^11 + (-8960)*x^10 + 6144*x^9 + (-1792)*x^8
+open exact m L total states ground energy multiplicity next energy 8 2 65536 -36 1 -34
+open exact m L total states ground energy multiplicity next energy 8 3 16777216 -44 1 -42
+grid points min gap numerator interval, denominator, sample 65 119663 119669 64000 58
+uniform gap lower bound numerator, denominator 83663 64000
+m=4 L=2 interacting gap numerator interval, denominator 328850929 328850935 2000000000
+m=4 free L, gap in units of 1e-12 2 414213562373 414213562374
+m=4 free L, gap in units of 1e-12 3 193936566474 193936566475
+m=4 free L, gap in units of 1e-12 4 94787587743 94787587744
+m=4 free L, gap in units of 1e-12 8 5859889207 5859889208
+m=4 free L, gap in units of 1e-12 16 22888183 22888184
+L m N twist z 6 0 4 (0, 0) 0 pairs 4 resolved min 0.866025404
++ A1 0.0002289 0.0117647 0.0117647 1.0000000 AN 0.0000000 0.7529412 0.7529412 0.9375143
+- A1 0.0002289 0.0117647 0.0117647 1.0000000 AN 0.0000000 0.7529412 0.7529412 0.9375143
+L m N twist z 6 0 4 (0, 0) 2 pairs 4 resolved min 0.866025404
++ A1 0.0000208 0.0002289 0.0002289 0.0117647 AN 0.7529412 0.9375143 0.9375143 0.9722228
+- A1 0.0000208 0.0002289 0.0002289 0.0117647 AN 0.7529412 0.9375143 0.9375143 0.9722228
+L m N twist z 6 1 4 (0, 0) 0 pairs 2 resolved min 0.556849013
++ A1 0.0122855 0.0122855 AN 0.7508173 0.7508173
+- A1 0.0002599 0.9926490 AN 0.0000008 0.9347544
+L m N twist z 6 1 4 (0, 0) 2 pairs 2 resolved min 0.56452519
++ A1 0.0002330 0.0002330 AN 0.9373399 0.9373399
+- A1 0.0000227 0.0093869 AN 0.7722343 0.9714134
+L m N twist z 6 -1 4 (0, 0) 0 pairs 2 resolved min 0.556849013
++ A1 0.0002599 0.9926490 AN 0.0000008 0.9347544
+- A1 0.0122855 0.0122855 AN 0.7508173 0.7508173
+L m N twist z 6 -1 4 (0, 0) 2 pairs 2 resolved min 0.56452519
++ A1 0.0000227 0.0093869 AN 0.7722343 0.9714134
+- A1 0.0002330 0.0002330 AN 0.9373399 0.9373399
+L m N twist z 8 1 4 (0, 0) 0 pairs 2 resolved min 0.430251795
++ A1 0.0119492 0.0119492 AN 0.7522279 0.7522279
+- A1 0.0002459 0.9976415 AN 0.0000000 0.9359716
+L m N twist z 8 1 4 (0, 0) 2 pairs 2 resolved min 0.432109845
++ A1 0.0002302 0.0002302 AN 0.9374590 0.9374590
+- A1 0.0000219 0.0103410 AN 0.7641639 0.9717681
+L m N twist z 10 1 4 (0, 0) 0 pairs 2 resolved min 0.34826179
++ A1 0.0118456 0.0118456 AN 0.7526387 0.7526387
+- A1 0.0002396 0.9990271 AN 0.0000000 0.9365294
+L m N twist z 10 1 4 (0, 0) 2 pairs 2 resolved min 0.348877786
++ A1 0.0002294 0.0002294 AN 0.9374916 0.9374916
+- A1 0.0000215 0.0108260 AN 0.7602393 0.9719319
+L m N twist z 6 1 4 (0.5235987755982988, -0.5235987755982988) 0 pairs 0 resolved min 7.57658758e-06
++ A1 0.0122855 0.0122855 AN 0.7508173 0.7508173
+near pairs 1.78169e-05 7.57659e-06
+- A1 0.0002599 0.9926490 AN 0.0000008 0.9347544
+near pairs 1.78169e-05 7.57659e-06
+L m N twist z 6 1 4 (0.5235987755982988, -0.5235987755982988) 2 pairs 0 resolved min 1.77465427e-05
++ A1 0.0002330 0.0002330 AN 0.9373399 0.9373399
+near pairs 1.78926e-05 1.77465e-05
+- A1 0.0000227 0.0093869 AN 0.7722343 0.9714134
+near pairs 1.78926e-05 1.77465e-05
+Certificate, A1 weights ordered Γ− then Γ+
+L m N twist power z root rank size 6 1 4 1 0 2 252 252
+L m N twist power z root rank size 6 1 4 1 2 2 252 252
+L m N twist power z root rank size 6 1 4 0 0 2 250 252
+certified A1 weights [0.000259855352 +/- 8.24e-14] [0.992649042 +/- 1.99e-10]
+certified A1 weights [0.0122854850 +/- 4.44e-11] [0.0122854853 +/- 1.48e-11]
+L m N twist power z root rank size 6 1 4 0 2 2 250 252
+certified A1 weights [2.26955602e-5 +/- 6.73e-15] [0.00938693234 +/- 4.55e-12]
+certified A1 weights [0.000233005727 +/- 4.93e-13] [0.000233005748 +/- 1.85e-13]
+minimal4 unsat
+attain4 witness n=16
+attain4 sat
+minimal8 unsat
+attain8 witness n=32
+attain8 sat
+minimal16 unsat
+attain16 witness n=64
+attain16 sat
+minimal32 unsat
+attain32 witness n=128
+attain32 sat
+old16 unsat
+old48 unsat
+subgroup unsat
+lift unsat
+signed witness n=16 s=-16
+signed sat
+instantons unsat
+opposite unsat
+inversion unsat
+twist witness a=0 b=0 r=252
+twist sat
+odd_rank unsat
+same_handed unsat
+singular unsat
+reset unsat
+finite unsat
+tail_is_not_zero witness p=1/512
+tail_is_not_zero sat
+residue unsat
+equal_period witness t=1 u=1 x=1 y=2
+equal_period sat
+clock unsat
+ruler witness t=1 u=1 x=1/2 y=1
+ruler sat
+majorana unsat
+breaking witness j=2 n=5
+breaking sat
+allowed_mixing witness n=5
+allowed_mixing sat
+different_scales witness t=1/2 u=1 x=1/4 y=1
+different_scales sat
+Fock dimension, linked, unlinked 18446744073709551616 3706036082736386 18443038037626815230
+leading charged, neutral coefficients 155/2 263130836933693530167218012160000000
+g/t 100
+neutral gap/t 4.609541275933E-27 4.609541275934E-27
+neutral gap/leading 1.751805804918 1.751805804919
+charged gap/t 0.00007865767172632 0.00007865767172633
+charged gap/leading 1.014937699694 1.014937699695
+neutral and charged transition weights above 0.63234304 0.2833357952655
+g/t 1000
+neutral gap/t 2.645623945604E-58 2.645623945605E-58
+neutral gap/leading 1.005440478369 1.005440478370
+charged gap/t 7.751128683406E-8 7.751128683407E-8
+charged gap/leading 1.000145636568 1.000145636569
+neutral and charged transition weights above 0.995908194304 0.4975213445904
+thermal extra, total, Planck residual, design sensitivity ratio [0.1405536178388 +/- 3.38e-14] [3.184553617839 +/- 1.67e-13] [1.144433046111 +/- 2.14e-13] [4.578293740679 +/- 3.77e-13]
+cutoff GeV, f GeV for 10 meV 1000000 [0.00033029462280354 +/- 7.59e-19]
+cutoff GeV, f GeV for 10 meV 1000000000 [330.29462280354 +/- 7.59e-13]
+cutoff GeV, f GeV for 10 meV 1000000000000 [330294622.80354 +/- 7.59e-7]
+equal asymmetric mass, asymmetry for 3 [5.02913792000 +/- 3e-16] [1.67637930667 +/- 3.34e-12]
+peak coefficient [1.09544511501 +/- 3.33e-13]
+island period ratio [2.929792307e+50 +/- 1.38e+40]
+Clifford 10, Spin(10) generators 45, spin generators 3, time reversal and PH square passed
+quartet terms, gcd before reduction, norm squared, l1 240 4 480 320
+quadruple example 368640 -2
+Z 4 residues 16, 48, smallest positive (0, 0) (0, 0) 16
+Z 8 residues 16, 48, smallest positive (96, 0) (96, 0) 32
+Z 16 residues 16, 48, smallest positive (96, 0) (288, 0) 64
+Z 32 residues 16, 48, smallest positive (480, 16) (672, 16) 128
+symbolic slab 1..8 columns and restricted determinant passed
+pi count, multiplicity, chirality, A1 weight, A4 weight, leakage^2 0 1 1 1 0 0
+pi count, multiplicity, chirality, A1 weight, A4 weight, leakage^2 1 3 -1 1/85 64/85 256/85
+pi count, multiplicity, chirality, A1 weight, A4 weight, leakage^2 2 3 1 1/4369 4096/4369 65536/4369
+pi count, multiplicity, chirality, A1 weight, A4 weight, leakage^2 3 1 -1 1/47989 46656/47989 1679616/47989
+r, envelope lengths with j=1,2,3,5,6,7 1 [1.480823658105 +/- 2.32e-13] [0.9422627892574 +/- 3.89e-14] [0.7958262050664 +/- 3.56e-14] [0.7958262050664 +/- 3.56e-14] [0.9422627892574 +/- 3.89e-14] [1.480823658105 +/- 2.32e-13]
+dominant length [1.4808236581048 +/- 3.19e-14]
+A1 residue at pi/2 1/4
+r, envelope lengths with j=1,2,3,5,6,7 2 [2.349037325024 +/- 2.84e-13] [1.364521424534 +/- 3.21e-13] [1.102919234872 +/- 4.83e-13] [1.102919234872 +/- 4.83e-13] [1.364521424534 +/- 3.21e-13] [2.349037325024 +/- 2.84e-13]
+dominant length [2.3490373250243 +/- 1.65e-14]
+A1 residue at pi/2 1/85
+sqrt(q), residual and weight inside .01 2.80031083450263e-05 0.002052018650070158 0.9578897321392624
+trials, any if original >=, any if repair <= 9 [0.9240094770852941 +/- 1.83e-17] [8.999999964000000e-9 +/- 8.41e-26]
+trials, any if original >=, any if repair <= 54 [0.9999998074442028 +/- 2.66e-17] [5.399999856900002e-8 +/- 4.81e-24]
+miss original at 54, 5 sigma [1.92555797173e-7 +/- 4.37e-19] [2.86651571879e-7 +/- 1.94e-19]
+LAW-0298 replay passed
