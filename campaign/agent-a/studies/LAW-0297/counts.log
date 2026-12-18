@@ -1,0 +1,8 @@
+spatial lens ratio -(-T + d)**3*(T + d)/T**4
+derivative -2*(z - 1)**2*(2*z + 1)
+temporal and spatial offsets at half overlap [0.15910358474629 +/- 4.55e-15] [0.26638525216286 +/- 4.47e-15]
+alpha and silent pair rates [2.86651571879194e-7 +/- 8.84e-23] [0.0183156388887342 +/- 1.98e-17] [0.0497870683678639 +/- 4.30e-17]
+reject independent if K>= 47 n 1120 size [2.779311077457e-7 +/- 3.01e-20] power [0.9009428471781 +/- 1.96e-14] smaller n blocks 46
+reject shared if K<= 31 n 1360 size [2.863758659733e-7 +/- 2.32e-20] power [0.9052330574928 +/- 1.45e-14] smaller n blocks 32
+Fisher per exposure for log joint count probability [0.0186573603638 +/- 2.60e-14]
+Fisher per exposure for log joint count probability [0.0523956964913 +/- 4.41e-14]

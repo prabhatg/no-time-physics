@@ -1,0 +1,199 @@
+LAW-0297.zip: OK
+f127bcde320be8a3b58961d377e7139b60c63ae44e5c6980fa4791e0d8780e65  LAW-0297.zip
+Clean extracted archive
+identity passed
+window passed
+coordinate passed
+frame passed
+flux passed
+pulse passed
+block passed
+mirror passed
+counts passed
+cosmo passed
+gates passed
+Orbit Lean recompiled
+19 UNSAT and 10 SAT, 44 Lean declarations recorded
+'Orbit.colorCube' does not depend on any axioms
+'Orbit.colorY' does not depend on any axioms
+'Orbit.weakY' does not depend on any axioms
+'Orbit.gravY' does not depend on any axioms
+'Orbit.cubeY' depends on axioms: [propext]
+'Orbit.witten' does not depend on any axioms
+'Orbit.allX' does not depend on any axioms
+'Orbit.residues' does not depend on any axioms
+'Orbit.count' depends on axioms: [propext, Quot.sound]
+'Orbit.bare15' does not depend on any axioms
+'Orbit.complete16' does not depend on any axioms
+'Orbit.minimal' depends on axioms: [propext, Quot.sound]
+'Orbit.uniqueMinimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orbit.fourPairs' depends on axioms: [propext, Quot.sound]
+'Orbit.spectator' does not depend on any axioms
+'Orbit.majorana' depends on axioms: [propext, Quot.sound]
+'Orbit.dirac' does not depend on any axioms
+'Orbit.weinberg' does not depend on any axioms
+'Orbit.indexReversal' depends on axioms: [propext, Quot.sound]
+'Orbit.negGram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orbit.neutral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orbit.centered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orbit.anticorrelation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orbit.gramBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orbit.spin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orbit.cutGram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orbit.poleGram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orbit.massRotation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orbit.negativeSample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orbit.ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orbit.fluxSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orbit.probeBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orbit.squareConvex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orbit.fluxTriangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orbit.cubeSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orbit.rotation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orbit.maxPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orbit.optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orbit.spatialLens' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orbit.distinguish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orbit.metricRival' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orbit.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orbit.time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orbit.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+coordinate alias decays [0.7165313105738 +/- 1.08e-14] [0.002606226279508 +/- 3.78e-16] [-0.003551382294700 +/- 2.59e-16]
+coordinate trace Gram determinant contribution [3.525929359991e-15 +/- 3.03e-28]
+coordinate neutral reflected norms, baseline and sign flip [8.020298636472e-5 +/- 1.37e-18] [-8.020298636472e-5 +/- 1.37e-18]
+coordinate neutral scalar relative factors and double ratio [3.284864260265 +/- 3.29e-13] [2.272615070414 +/- 7.70e-14] [0.6918444387199 +/- 1.58e-14]
+root alias decays [0.7900158579283 +/- 4.63e-14] [0.01488828409373 +/- 8.21e-17] [-0.04283403907258 +/- 1.55e-15]
+root trace Gram determinant contribution [9.968995786457e-10 +/- 4.92e-23]
+root neutral reflected norms, baseline and sign flip [0.0006416238909178 +/- 2.91e-17] [-0.0006416238909178 +/- 2.91e-17]
+root neutral scalar relative factors and double ratio [3.591752553604 +/- 1.10e-13] [2.834120850817 +/- 4.94e-13] [0.7890635027109 +/- 3.24e-15]
+lowest magnetic branch, energy, normalized overlap floor 0.2500000000000 [0.8687973063551 +/- 7.91e-16]
+flux pi, t=2, normalized neutral eigenvalue -47/81
+unit coefficient-vector reflected norm [-5.817191912256e-6 +/- 2.53e-20]
+r rho g3 and neutral norm 1.0000000000000 1.0000000000000 [-0.0012459466981404 +/- 2.76e-17] [-1.5523831746070e-6 +/- 3.39e-20]
+r rho g3 and neutral norm 1.5000000000000 [0.10000000000000 +/- 3e-19] [-0.00060158831133624 +/- 2.66e-18] [-3.6190849633639e-7 +/- 2.03e-21]
+r rho g3 and neutral norm 2.0000000000000 [0.10000000000000 +/- 3e-19] [-0.00025004032061778 +/- 4.99e-18] [-6.2520161934645e-8 +/- 2.92e-22]
+inner branch point and 1/acosh in layers [1.0031608357583 +/- 1.58e-14] [12.580513423715 +/- 1.19e-13]
+95 percent thresholds SN joint 12.591587 15.507313
+prior mu=0 N=131072 hits SN joint 62282 2310
+fractions SN joint and mean Z 0.47517 0.017624 0.00011563 se 0.00138 0.000363 2.92e-06
+prior mu=3 N=131072 hits SN joint 2457 3
+fractions SN joint and mean Z 0.018745 2.2888e-05 5.2511e-08 se 0.000375 1.32e-05 3.09e-08
+mu=0 width=1 nodes=18 optimum h=0.673974 local chi2 SN BAO CMB total 6.1963 2.3088 0.0539 8.5590
+Z 0.00011478 se 1.8e-07 joint fraction 0.017457 se 3.2e-05 ESS 29524
+mu=3 width=1 nodes=18 optimum h=0.675482 local chi2 SN BAO CMB total 8.3915 0.0685 0.0003 8.4603
+Z 7.006e-08 se 2.6e-10 joint fraction 2.3931e-05 se 1.7e-07 ESS 25492
+BF(E/L) 0.000610397 se 2.4e-06
+mu=1 width=1 nodes=18 optimum h=0.683964 local chi2 SN BAO CMB total 5.7882 0.0159 0.0001 5.8042
+Z 4.8847e-07 se 1.5e-09 joint fraction 7.2194e-05 se 6.4e-07 ESS 25436
+BF(E/L) 0.00425579 se 1.5e-05
+mu=9 width=1 nodes=18 optimum h=0.657825 local chi2 SN BAO CMB total 21.1146 0.2055 0.0004 21.3204
+Z 6.7605e-11 se 9.9e-14 joint fraction 0 se 0 ESS 25596
+BF(E/L) 5.89009e-07 se 1.3e-09
+mu=0 width=2 nodes=18 optimum h=0.674623 local chi2 SN BAO CMB total 6.1545 2.0580 0.1933 8.4059
+Z 0.00024161 se 3.7e-07 joint fraction 0.034225 se 0.00011 ESS 29538
+mu=3 width=2 nodes=18 optimum h=0.675486 local chi2 SN BAO CMB total 8.3900 0.0684 0.0010 8.4595
+Z 1.4044e-07 se 4.7e-10 joint fraction 4.8131e-05 se 2e-07 ESS 25625
+BF(E/L) 0.000581279 se 2.2e-06
+mu=0 width=1 nodes=36 optimum h=0.673974 local chi2 SN BAO CMB total 6.1963 2.3088 0.0539 8.5590
+Z 0.00011478 se 1.8e-07 joint fraction 0.017457 se 3.2e-05 ESS 29524
+mu=3 width=1 nodes=36 optimum h=0.675482 local chi2 SN BAO CMB total 8.3915 0.0685 0.0003 8.4603
+Z 7.006e-08 se 2.6e-10 joint fraction 2.3931e-05 se 1.7e-07 ESS 25492
+BF(E/L) 0.000610397 se 2.4e-06
+control LCDM quad Z 0.000115000524 joint fraction 0.0174641718
+spatial lens ratio -(-T + d)**3*(T + d)/T**4
+derivative -2*(z - 1)**2*(2*z + 1)
+temporal and spatial offsets at half overlap [0.15910358474629 +/- 4.55e-15] [0.26638525216286 +/- 4.47e-15]
+alpha and silent pair rates [2.86651571879194e-7 +/- 8.84e-23] [0.0183156388887342 +/- 1.98e-17] [0.0497870683678639 +/- 4.30e-17]
+reject independent if K>= 47 n 1120 size [2.779311077457e-7 +/- 3.01e-20] power [0.9009428471781 +/- 1.96e-14] smaller n blocks 46
+reject shared if K<= 31 n 1360 size [2.863758659733e-7 +/- 2.32e-20] power [0.9052330574928 +/- 1.45e-14] smaller n blocks 32
+Fisher per exposure for log joint count probability [0.0186573603638 +/- 2.60e-14]
+Fisher per exposure for log joint count probability [0.0523956964913 +/- 4.41e-14]
+certified lower bounds over v in [-1,1] for polynomial 30*v**2*x**2 - 9*v**2 - 192*v*x**2 + 102*v + 8*x**6 - 68*x**4 + 400*x**2 - 289
+X 13/10 6 v -1 1 lower 34841/1250
+certified lower bounds over v in [-1,1] for polynomial 468*v**4*x**4 - 540*v**4*x**2 + 81*v**4 - 576*v**3*x**6 - 6624*v**3*x**4 + 9576*v**3*x**2 - 1836*v**3 + 288*v**2*x**8 + 2112*v**2*x**6 + 48648*v**2*x**4 - 63708*v**2*x**2 + 15606*v**2 - 3072*v*x**8 + 28320*v*x**6 - 172368*v*x**4 + 192576*v*x**2 - 58956*v + 64*x**12 - 1088*x**10 + 11216*x**8 - 65360*x**6 + 213176*x**4 - 231200*x**2 + 83521
+X 13/10 73/20 v -1 0 lower 1002330758781681/15625000000
+X 13/10 99/40 v 0 1/2 lower 10271001990033/488281250
+X 13/10 151/80 v 1/2 1 lower 40036737396681/15625000000
+X 151/80 99/40 v 1/2 1 lower 3335221230592277771366011/738197504000000000000
+X 99/40 73/20 v 0 1 lower 39376175187263926071601/262144000000000000
+X 73/20 6 v -1 1 lower 6174540884148638178321/64000000000000
+spatial and tilted frame operators exact
+null sixth moment 3*(x**2 + y**2)*(x**2 + z**2)*(y**2 + z**2)
+K4 (x**6 - 11*x**4*y**2 - 11*x**4*z**2 - 11*x**2*y**4 + 153*x**2*y**2*z**2 - 11*x**2*z**4 + y**6 - 11*y**4*z**2 - 11*y**2*z**4 + z**6)/(12*(x**2 + y**2 + z**2)**3)
+maximum -25/27 + 35*sqrt(7)/54
+u and fraction [0.1128540574113 +/- 1.59e-14] [0.1296677942864 +/- 2.13e-14]
+components H B A delay K4 1 0 0 0 0 1/12
+components H B A delay K4 2 3/4 1/320 1/20 1/128 -5/24
+conversion proxy GeV [1.152746136078e+12 +/- 0.324] aP [9.448738820309e-8 +/- 1.75e-21]
+components H B A delay K4 3 8/9 1/270 8/135 1/108 5/18
+conversion proxy GeV [1.120562211652e+12 +/- 0.395] aP [9.184936161085e-8 +/- 1.98e-21]
+massless d² sign bracket, j P E (P²−E²)/P^6 W 1 [0.1000000000000 +/- 1e-18] [0.09999999986773 +/- 4.78e-15] [2.645495383123e-5 +/- 2.11e-18] [1.157404507774e-11 +/- 3.01e-24]
+massless d² sign bracket, j P E (P²−E²)/P^6 W 1 [0.02000000000000 +/- 3e-19] [0.02000000000000 +/- 1.70e-15] [1.058201053562e-6 +/- 2.83e-19] [2.962962951110e-17 +/- 1.10e-30]
+massless d² sign bracket, j P E (P²−E²)/P^6 W 2 [0.1000000000000 +/- 1e-18] [0.09999974992716 +/- 2.34e-15] [0.05001450593077 +/- 1.57e-15] [2.083968741626e-8 +/- 4.87e-21]
+massless d² sign bracket, j P E (P²−E²)/P^6 W 2 [0.02000000000000 +/- 3e-19] [0.01999999992000 +/- 9.52e-16] [0.05000059463809 +/- 3.63e-15] [1.333349984000e-12 +/- 3.49e-25]
+massless d² sign bracket, j P E (P²−E²)/P^6 W 3 [0.1000000000000 +/- 1e-18] [0.09999970370590 +/- 2.89e-15] [0.05925873278600 +/- 4.72e-15] [2.469113855958e-8 +/- 3.93e-23]
+massless d² sign bracket, j P E (P²−E²)/P^6 W 3 [0.02000000000000 +/- 3e-19] [0.01999999990519 +/- 4.82e-15] [0.05925925841648 +/- 1.81e-15] [1.580246891106e-12 +/- 3.30e-25]
+minimal unsat
+unique_minimal unsat
+three witness n=3 p=0
+three sat
+unbalanced witness j=0 k=3 l=0 n=3 p=0
+unbalanced sat
+opposite_only unsat
+alternate witness n=0 p=13
+alternate sat
+four_dirac unsat
+heavy_pair witness n=4 p=1
+heavy_pair sat
+majorana unsat
+opposite_mass witness n=5 p=-5
+opposite_mass sat
+scalar_escape witness h=2 n=5
+scalar_escape sat
+weinberg unsat
+hypercharge unsat
+allX unsat
+no_inflow unsat
+inflow witness g=3 n=0 p=0
+inflow sat
+chern unsat
+neutral unsat
+cut unsat
+negative_gram unsat
+tilts unsat
+flux unsat
+root_sample unsat
+threshold unsat
+spatial_clock unsat
+independent unsat
+metric_copy witness t=1 x=1 y=1
+metric_copy sat
+scale witness x=1 y=2
+scale sat
+rates witness x=1 y=2
+rates sat
+Rotated scalar and norm, imaginary-branch fiber checked
+Fixed-S expansion and derivative checked. Lower bounds on sign-flip slope [44, 36, 36, 12, 36, 12, 12, 36]
+Critical polynomial and left-tail signs checked. T at r=2 rho=1/10 x=7/6 -27437/16200
+r, maximizer, rho* [1.4142135623731 +/- 4.96e-15] [1.2057370639049 +/- 1.36e-14] [0.41615063512944 +/- 3.01e-15]
+r, maximizer, rho* 1.5000000000000 [1.1691389835660 +/- 2.69e-14] [0.38317902762550 +/- 4.13e-15]
+r, maximizer, rho* 2.0000000000000 [1.0766391571118 +/- 6.80e-15] [0.26812467519698 +/- 3.11e-15]
+r, maximizer, rho* 3.0000000000000 [1.0301938685535 +/- 3.06e-14] [0.17159029128288 +/- 2.39e-15]
+null rank, primitive index, doubled index 2 1 2
+det T, paired charges 1 [-1, 2, -1, 2]
+V [[3, 0, -2, 2], [0, 3, -2, -2], [-2, -2, 3, 0], [2, -2, 0, 3]]
+dimensions in free coordinates [5, 5]
+dimensions in free coordinates [1, 1]
+single pair characteristic polynomial (z - 1)*(z + 1)*(z**2 - 7)**2
+Fock size, ground multiplicity, gap, neutral gap 4096 1 1 2
+one mirror mass off, periodic ground multiplicity 4
+Weyl labels, center phase of filled state 15 -1
+Weyl labels, center phase of filled state 16 1
+site Fock size, g=1, J=1/12, gap on periodic cubic array 4294967296 1/2
+positive leading minors for gap 1/4 [99/20, 6201/400, 815589/8000, 131822721/160000, 21978373869/3200000, 1701297217431/64000000, 89306278597269/1280000000, 2716651598378031/25600000000, 191944549143279459/512000000000, 26497574033918906151/10240000000000, 4317041115494867210139/204800000000000, 29874561456404363640561/4096000000000000]
+free vGv, uGu, weight [0.02779427016653046 +/- 2.10e-18] [0.5518223263455396 +/- 3.80e-17] [0.01991530787158968 +/- 4.60e-18]
+pulse vGv, uGu, weight [-3.648403977564403e-5 +/- 4.43e-21] [0.2595420798739738 +/- 2.34e-17] [0.4140996072295078 +/- 3.89e-17]
+N tail average numerator denominator normalized 512 [9.7599877287195e-16 +/- 3.40e-30] [-1.99152114e-6 +/- 2.91e-15] [0.42903825857883 +/- 5.28e-15] [-4.64182646e-6 +/- 4.40e-15]
+r 3/2 2 rho 0 1/10 degree 4 leaves 190 depths [(4, 6), (5, 8), (6, 14), (7, 10), (9, 22), (10, 12), (11, 20), (12, 34), (13, 30), (14, 22), (15, 12)]
+DFS boxes and witnesses SHA256 6aa12130b920c8250f6769abd58e42fb43029fcb9021b88bda71c06b549b1aeb
+LAW-0297 replay passed
