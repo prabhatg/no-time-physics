@@ -1,0 +1,55 @@
+[3, 1, 1, 3, 3, 1, 1, 3, 3, 1, 1] Matrix([[3, 10, 45, 360, 630, 252, 210, 360, 135, 10, 1]]) 2016
+rank 7
+Matrix([[0, 17/10, 0, 91/230, 4/23, 11/46, 36/115, 27/230, 56/115, 7/230, 16/23]])
+1 17/10 [9] 9
+3 91/230 [31, 27] 27
+4 4/23 [30, 28] 30
+5 11/46 [29] 29
+6 36/115 [30, 28] 28
+7 27/230 [31, 27] 31
+8 56/115 [32, 26] 26
+9 7/230 [33, 25] 33
+10 16/23 [24] 24
+response Matrix([[0, 17/90, 0, 91/6210, 2/345, 11/1334, 9/805, 27/7130, 28/1495, 7/7590, 2/69]])
+effective 19856*j/7843 - 9362011*r/20697677 - 7184*s/186279093 + 4607*u/186279093 + 796005664/186279093
+effective 768*j/23 - 216*r/23 + 120
+one-contact W 7988627096/931395465 8.577051742462585
+one-contact W 8814651331/1064451960 8.280929212625058
+one-contact W 7225441/890010 8.118381815934653
+flat gap coefficient 1836/115
+Temple 1 units 1e-15 5633745001576 5633745541847
+Temple 2 units 1e-15 2816872500788 2816872770924
+contacts 1 cross 0
+fourth gap coefficient enclosure 0.0056299581675016775 0.005637486487433958
+g/t 16 gap and odd gap, scaled units 1e-10 (2858155, 111471773) (37563577, 145048714) ten isolated False gap/t 6.9779183e-08 2.7214788e-06
+A above low cluster <= 7.971939e-05 B in low <= 0.02040816
+all B low, stronger bound 1.68913417e-09
+g/t 32 gap and odd gap, scaled units 1e-10 (43337022, 69741846) (77246016, 103377138) ten isolated True gap/t 1.322541e-07 2.1283522e-07
+A above low cluster <= 1.525879e-05 B in low <= 0.00390625
+all B low, stronger bound 2.51840566e-11
+g/t 64 gap and odd gap, scaled units 1e-10 (53087895, 59687251) (86803514, 93335055) ten isolated True gap/t 2.0251425e-08 2.2768879e-08
+A above low cluster <= 3.379109e-06 B in low <= 0.0008650519
+all B low, stronger bound 3.88982251e-13
+g/t 256 gap and odd gap, scaled units 1e-10 (56099679, 56581063) (89755325, 90232487) ten isolated True gap/t 3.3438015e-10 3.3724941e-10
+A above low cluster <= 1.93724e-07 B in low <= 4.959333e-05
+all B low, stronger bound 9.46255206e-17
+g/t 1024 gap and odd gap, scaled units 1e-10 (56287096, 56387744) (89939000, 90039385) ten isolated True gap/t 5.2421444e-12 5.2515179e-12
+A above low cluster <= 1.185595e-08 B in low <= 3.035122e-06
+all B low, stronger bound 2.30967477e-20
+contacts 2 cross 252/29
+fourth gap coefficient enclosure 0.0028149790837508387 0.002818743243716979
+g/t 16 gap and odd gap, scaled units 1e-10 (-12553207, 69722328) (4799504, 86510798) ten isolated False gap/t -3.0647478e-07 1.7022053e-06
+A above low cluster <= 7.971939e-05 B in low <= 0.02040816
+all B low, stronger bound 9.58457191e-10
+g/t 32 gap and odd gap, scaled units 1e-10 (18276281, 38263405) (35230778, 55081051) ten isolated True gap/t 5.5774785e-08 1.1677064e-07
+A above low cluster <= 1.525879e-05 B in low <= 0.00390625
+all B low, stronger bound 1.42900668e-11
+g/t 64 gap and odd gap, scaled units 1e-10 (25703380, 30684208) (42561190, 47508110) ten isolated True gap/t 9.8050616e-09 1.1705096e-08
+A above low cluster <= 3.379109e-06 B in low <= 0.0008650519
+all B low, stronger bound 2.20718309e-13
+g/t 256 gap and odd gap, scaled units 1e-10 (27997517, 28342854) (44825340, 45168566) ten isolated True gap/t 1.6687821e-10 1.6893657e-10
+A above low cluster <= 1.93724e-07 B in low <= 4.959333e-05
+all B low, stronger bound 5.36928993e-17
+g/t 1024 gap and odd gap, scaled units 1e-10 (28140280, 28197140) (44966232, 45022961) ten isolated True gap/t 2.6207678e-12 2.6260633e-12
+A above low cluster <= 1.185595e-08 B in low <= 3.035122e-06
+all B low, stronger bound 1.31056753e-20
