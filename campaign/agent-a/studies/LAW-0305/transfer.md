@@ -1,0 +1,3 @@
+# Exploratory link between the two tests
+
+Before producing the null-pulse results, combine them with the fixed squeezed source. Assign the mean normally ordered energy in each traveling mode to a collimated packet of prescribed shape (semiclassical mean stress). Use spread over k as a common cause of reduced excitation and reduced EPR signal. Calibrate on the unsplit packet at z²=.04. Predict z²=(2−D_EPR)*2/75 for one path with k=2,4,8,16. Compare a local attenuator after gravity with identical optical action, and a coherent displacement. Both should break identification of energy from covariance alone. Scalar and EM coupling transfer remains conditional. Use counts only as a calibrated discriminator. Extra point-level experiments after the forecast remain exploratory.
