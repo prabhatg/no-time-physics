@@ -1,0 +1,8 @@
+T=1: mean 0.459698 abs-weight 0.5431 A 0.5014 minC 118.961  abs-precision cost 100*A^2/T^4 25.14
+T=3: mean 1.989992 abs-weight 9.0677 A 6.5068 minC 1069.12  abs-precision cost 100*A^2/T^4 52.27
+T=6: mean 0.039830 abs-weight 200.7156 A 143.9782 minC 1.30671e+09  abs-precision cost 100*A^2/T^4 1600
+T=10: mean 1.839072 abs-weight 11012.2329 A 7898.7725 minC 1.84468e+09  abs-precision cost 100*A^2/T^4 6.239e+05
+t=0.5: null t + interior 0.47942554 vs sin(mt)/m 0.47942554
+t=2.0: null t + interior 0.90929743 vs sin(mt)/m 0.90929743
+t=5.0: null t + interior -0.95892427 vs sin(mt)/m -0.95892427
+mu near zero at mT=2*pi*k: 1-cos(6) = 0.03982971334963403 so the mT=6 row is ill-conditioned, not extra exponential growth
