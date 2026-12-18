@@ -1,0 +1,5 @@
+# Interacting check after preliminary tree spectra
+
+The gauge reviewer has found a superluminal face sextic for a polarization orthogonal to the face. The matter reviewer has found a fermion positivity failure. Test this photon pole directly with a positive charged complex scalar of kernel 1−κ Σ T_r, a deliberate change of matter. One complex species with κ positive and sufficiently small, one closed matter loop. Predict a nonzero pole shift from length-four closed paths after zero for the triangles. Sum the entire long-path remainder by a bound and reduce κ if needed to resolve it. Hold κ and the Maxwell normalization fixed at the second momentum. Choose (k,k,0) with k=π/3 and π/2. Predict that dividing the squared-energy shifts by |p|⁶ gives different values. Include a comparison of polarizations if possible. The absolute scale and viability of a charged spinor completion remain open.
+
+Explore a two-shell or blocked fermion remedy, separate background units, and a causal real-time construction after the nearest fermion failure. No claim about a physical electron from a scalar loop.
