@@ -1,0 +1,27 @@
+c = sqrt6/(2pi) = 0.389848400617  (LAW-0301 c = 0.389848400617)
+== 1. Spot values vs A's spectrum.log (r=1)
+ links  x(10) = 0.01436725981  z(F-D) at 10 = 0.1628951835
+ signed x(10) = 0.03822134362  z(F-D) at 10 = 0.4331435951
+== 2. Signed threshold from the timelike lip
+ t1 = 1.51021464422  A = 1.52363206162  q = 0.533342466863  r_c = sqrt(A/q) = 1.69019560775
+c = sqrt6/(2pi) = 0.389848400617  (LAW-0301 c = 0.389848400617)
+ t2 = 13.6316570546  -Re x1 = -0.233823642714
+ class bound D/(1+cU/(1-UD)) = 0.523428779454
+ r=1.5: inverse pole at w=(-1.801489 + 0.40157374j), Im w >0 (growing)
+ r=1.68: inverse pole at w=(-1.5268205 + 0.019338626j), Im w >0 (growing)
+ r=1.7: no off-axis root from seed (ValueError)
+ r=2.0: no off-axis root from seed (ValueError)
+== 3. Band of spacelike positivity (band.py; z in l_k^-2 units, k = z/r^2; momentum sqrt(z)/l_k = sqrt(k)/l)
+r 2.0 [(0.05, '1.1125'), (0.1, '1.1436'), (0.25, '1.1675'), (0.5, '1.1516'), (1, '1.0818'), (2, '0.94057'), (4, '0.73407'), (8, '0.50336'), (16, '0.30358')]
+r=2.0: positivity z(F-D)>=1 fails above z = 6.2335 (= 1.558 r^2), |k| = 2.497/l_k = 4.993/l
+r 4.0 [(0.05, '1.1475'), (0.1, '1.17'), (0.25, '1.1821'), (0.5, '1.1595'), (1, '1.0856'), (2, '0.94202'), (4, '0.73452'), (8, '0.50347'), (16, '0.3036')]
+r=4.0: positivity z(F-D)>=1 fails above z = 25.169 (= 1.573 r^2), |k| = 5.017/l_k = 20.07/l
+r 8.0 [(0.05, '1.1643'), (0.1, '1.1799'), (0.25, '1.1865'), (0.5, '1.1617'), (1, '1.0865'), (2, '0.94239'), (4, '0.73464'), (8, '0.50349'), (16, '0.30361')]
+r=8.0: positivity z(F-D)>=1 fails above z = 100.91 (= 1.577 r^2), |k| = 10.05/l_k = 80.36/l
+r 16.0 [(0.05, '1.1695'), (0.1, '1.1827'), (0.25, '1.1876'), (0.5, '1.1623'), (1, '1.0868'), (2, '0.94248'), (4, '0.73466'), (8, '0.5035'), (16, '0.30361')]
+r=16.0: positivity z(F-D)>=1 fails above z = 403.89 (= 1.578 r^2), |k| = 20.1/l_k = 321.6/l
+NOTE: the '/l' figure printed above multiplies by r instead of dividing; the correct edge momentum is sqrt(k)/l = 1.25/l for every r.
+== 4. Timelike spectral density, signed kernel, r=4 (band.py rho)
+timelike r=4: rho<0 on 40/64 points, s from 24.54 to 64.00 (l_k^-2)
+== 5. Diamond overlap and clock thinning
+overlap/volume = -(-T + d)**3*(T + d)/T**4 True  1-2**-0.25 = 0.1591035847462855
