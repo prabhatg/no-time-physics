@@ -1,0 +1,3 @@
+## Reviewer extensions: locality and information loss
+
+After the polynomial run, the independent mathematical reviewer proposed an all-depth extension to arbitrary commuting phase mixtures depending on the whole open interval, and a rank-three finite counterexample outside that family. Test the supporting equalities and the exceptional-step isolation for every interval type through six events. Include an arbitrary weakly rotated phase mark. Preserve the distinction between isometry at each size and a fixed embedding on the same memory space. Use the competing finite epoch source to quantify loss of comparison data, including exact triplet rates within and across epochs. Conditional probabilities are permitted only for compatible records.
