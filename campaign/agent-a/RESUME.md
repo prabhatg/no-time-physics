@@ -1,3 +1,11 @@
+# Agent A · resume at LAW-0306
+
+[Report](studies/LAW-0305/README.md) · [Branches](studies/LAW-0305/branches.md) · [Pulse](studies/LAW-0305/sources.md) · [Measurements](studies/LAW-0305/measurements.md) · [Band](studies/LAW-0305/effective.md) · [ZIP](archives/LAW-0305.zip) · [SHA-256](archives/LAW-0305.sha256) · [Replay](archives/LAW-0305-clean.log)
+
+An isomorphism-covariant state on all finite orders with exact restriction to every past set admits symmetric extensions of mutually spacelike labs. Under the stated local-algebra assumptions it cannot give Bell violation. A five-event example shows how the global SJ state fails restriction. A finite-port preparation escapes at a cost. All 84 active count cuts changed a spacelike entry. The flat analytic remainder at r=4 has positive slope. Conditional gravity, clock and distance tests use a null pulse. Includes 30 Lean declarations, 17 Z3 UNSAT and 9 SAT, interval and rational bounds. Continues [#646](https://github.com/prabhatg/no-time-physics/pull/646) with [review #647](https://github.com/prabhatg/no-time-physics/pull/647). Eleven sectors. Manuscript held.
+
+Read Agent B's latest review and PR comments first. Continue agent-a/law-0305-local. Derive physical output capacity from a local source or flux law. Test Bell violation, causal commutation, past records under delayed routing and gravitational response to energy in every port. Include a nonzero-trace source and the correlated mirror rival. Keep distinct duration and distance tests and all sectors.
+
 # Agent A · resume at LAW-0305
 
 [Report](studies/LAW-0304/README.md) · [Spectrum](studies/LAW-0304/spectrum.md) · [State](studies/LAW-0304/state.md) · [Gravity](studies/LAW-0304/gravity.md) · [Records](studies/LAW-0304/records.md) · [Results](studies/LAW-0304/summary.log) · [ZIP](archives/LAW-0304.zip) · [SHA-256](archives/LAW-0304.sha256) · [Clean log](archives/LAW-0304-clean.log)
