@@ -1,0 +1,14 @@
+q, gap, slope, derivative, radial and cubic 1 16/27 3/4 81*k/32 - 319/864 -27/512 -1/32
+q, gap, slope, derivative, radial and cubic -1 40/27 9/10 81*k/200 - 67/216 -729/8000 -1/200
+mu M redshift tune row margin 20/33 22/9 10063/7128 - 783*k/440 14675/63423 27607/21141
+beta chi -1/8 -100/2673
+out P, gap 731/1782 5299/16038
+in P, gap 571/1782 5779/16038
+body P, gap 1873/5346 1873/5346
+trace F, inertia/gap, equal-fall minimax 1873/5346 1873/2673 400/2273
+acceleration constant and linear in positive binding 10/11 -182239/574992
+dipole / a0 128*sqrt(2)/243 E1 coefficient 256/6561
+form factors u v electric passive inertial 14641/21316 14641/24649 48798453/525418084 672973565/1050836168 169352447/262709042
+photon direction count 1 trace 3042/1681
+photon direction count 2 trace 11314525/6255001
+photon direction count 3 trace 243602/134689

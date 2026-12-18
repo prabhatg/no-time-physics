@@ -1,0 +1,36 @@
+# Instruments, counting and the cosmic boundary condition
+
+## Clock, ruler and statistical information
+
+**Exact leading observables** from [levels.log](levels.log). Use the 1S radial transform $f(t)=(1+t^2/4)^{-2}$ and inertial center fractions 5/11, 6/11. At momentum transfer Q define $u=f(5a_0Q/11)$ and $w=f(6a_0Q/11)$. The electric difference in charge units, normalized passive form factor and inertial density proxy are respectively $u-w,(u+w)/2,(6u+5w)/11$. Their last two differ by $-(u-w)/22$. At $Q=2/a_0$ the electric difference is $48798453/525418084$. The leading expressions omit binding stress and finite constituent size. Equal passive constituent charges were used here, with no claim of a complete off-forward gravitational vertex. For a static gravitational probe of the passive combination the source must produce the specified metric and reference response.
+
+**Independent readings.** Count phase cycles against a second transition using two detector events. Separately scan elastic momentum transfer and locate the form-factor scale with independent beam calibration. With α=1/137 and m=1 the gap is 0.00001210894 and radius 226.05. Their product is $3\alpha/8$, a dimensionless transfer prediction at common calibration. Cycles alone permit doubling frequency and halving duration. Elastic phases alone permit doubling radius and halving momentum. [Lean and Z3](Atom.lean) check each rescaling. Their product test constrains a relative calibration with a supplied propagation speed. Neither establishes an absolute unit. With no external elapsed time an observer still needs recorded preparation and readout cuts. The timelike Y background supplies a direction and rate, independent of any records or entropy arrow. A quartic coupling to the normalized gradient can reveal the preferred frame through motion, but it is invariant under constant positive rescaling of Y. When decoupled it supplies no direct matter tick.
+
+**Analytical Gaussian forecast.** For the free pair use log readings of A and R with known covariance matrix Σ and common unknown log source response. Their difference estimates log H. With $V=\Sigma_{AA}+\Sigma_{RR}-2\Sigma_{AR}$ the profiled information on $1-H$ is $1/(H^2 V)$ per paired reading. Either reading alone has zero profiled information. With independent equal log errors σ the joint standard error is $\sqrt2 H\sigma$. For equal-fall bound levels replace H by C and reverse the log difference. Without equal fall use $R f=M_2 A_2-M_1 A_1$ and propagate the full covariance. Independent acceleration errors are magnified by order M/f and the mass difference needs separate recoil data. Shared gravity and timing calibrations can cancel, while a differential detector offset can mimic the entire effect.
+
+Keep the [synthetic fourfold test](../LAW-0291/records.md) of 0.369502 ± 0.004827 versus independent 0.018641 ± 0.001353 per 10,000 trials. If every triple has the calibrated independent coincidence probability $p^3=0.050449$ then fourfold is bounded by that probability. A common live gate can counterfeit the larger rate if only marginal calibration is imposed. Inject randomized tags before the common gate, record all starts including silence, rejected preparations and unresolved lines. The proposed splitting is conditional on the prepared transition and calibrated detection. No success probability for an autonomous apparatus is established.
+
+## Experimental translations
+
+**Conditional model signals.** No composition, photon path or apparatus has been fitted. These tests would probe the following quantities if the corresponding scalar system could be realized.
+
+| Measurement | Model consequence and missing input |
+|---|---|
+| Gravity Probe A, [Galileo](https://arxiv.org/abs/1906.06161), ACES | Minimal B internal redshift anomaly +0.41176, free threshold +1/9. Offset family internal zero, free +d. Quartic both zero at leading rest order. Galileo reports (+0.19 ± 2.48) × 10⁻⁵ for hydrogen masers. No identification with the maser or actual orbital clocks |
+| [MICROSCOPE](https://arxiv.org/abs/2209.15487) and torsion balances | B ground versus excited ideal scalar trace gives 4.22 × 10⁻⁶, offset family zero at leading binding order, quartic magnitude $(20m^2/3\Lambda^2) f/(2m)$ at leading order. No Ti/Pt or other material mapping |
+| [BASE](https://arxiv.org/abs/2311.16006) and two-isotope recoil | B cyclotron ratio 5/6 versus unity in both repairs. Equal scalar charge magnitudes assumed. Proton, nuclear and isotope dynamics absent |
+| Lunar laser ranging | Gravitational self-binding was neglected. No Earth–Moon prediction in these models |
+| Condensed matter, fluids and plasmas | No equation of state or dielectric fit. The unscreened vacuum kernel would fail if the screening length were short compared with the radius. Vary density and compare to vacuum before interpreting an angular split |
+| Nuclear, strong and weak | No weak rates or color dynamics. Retain the [compact magnetic expansion](../LAW-0291/string.md) as a separate system. Measure the long-string energy and bulk gap before a confinement interpretation |
+
+## A cross-check between laboratory and cosmological use of Y
+
+**Analytical with [Arb conversions](observables.log).** For a freely evolving homogeneous canonical shift in FLRW, $a^3 K^2\dot Y$ is conserved, $\rho_Y=(K\dot Y)^2/2$, $w=1$. Assume entropy conservation in a standard bath, no late production and no screening. Use the historical helium bound from [Dutta and Scherrer, Eq. 9](https://arxiv.org/pdf/1006.4166) of $\rho_Y/\rho_r<30$ at 10 MeV as a benchmark. This is a dated input, with no new likelihood analysis. For temperature in eV,
+
+$$\rho_Y/\rho_r<30(T/10^7)^2 g_s^2/(10.75 g_*),\qquad \rho_r=\pi^2 g_* T^4/30.$$
+
+With $(g_*,g_s)=(10.75,10.75)$ then (3.36,3.91), the ceiling on $K|\dot Y|$ is $1.46\times10^{15}$ eV² at the initial epoch, $9.32\times10^{-9}$ eV² at T=0.26 eV and $6.88\times10^{-18}$ eV² at T=0.000235 eV. At the middle epoch the propagated ratio is below $8.59\times10^{-15}$. An independent illustrative 1% radiation budget at last scattering would allow about 0.0101 eV². That budget is assumed. An actual CMB maximum needs perturbations, background history and a likelihood.
+
+**New incompatibility under these assumptions.** Normalize the present homogeneous gradient to unity by redefining Y. Then its canonical normalization is precisely the present $K|\dot Y|$ above. The sufficient local hierarchy $K\gg m^2/\sqrt\alpha$ used in B with α=1/137 would require $m\ll7.67\times10^{-10}$ eV. One cannot use both that hierarchy at an ordinary charged mass and this free homogeneous history. A local prepared gradient, a new source, altered thermal history or small physical coupling requires a different calculation. The estimate is a consistency check on a sufficient hierarchy, with no lower-bound theorem on all binding corrections. Spatial rod stress also needs a cosmological solution. There is no derived accelerating vacuum.
+
+No abundance is predicted for a stable charge without production, annihilation and neutrality data. Electric stability supplies no neutral relic. The immobile sector lacks a demonstrated cold clustering and production history. Neither replaces the imposed 3 GeV sterile species.

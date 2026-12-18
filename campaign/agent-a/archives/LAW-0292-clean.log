@@ -1,0 +1,130 @@
+LAW-0292.zip: OK
+75880a2c5de23988f8e7adf8328f9ab8a097ef71eaca1e115060ad5d26233fe5  LAW-0292.zip
+Clean extracted archive
+levels passed
+drift passed
+escape passed
+quartic passed
+observables passed
+gates passed
+14 UNSAT and 9 SAT, 27 Lean declarations recorded
+Full Lean replay passed
+'Atom.boostLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Atom.boostRay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Atom.twoSlopes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Atom.defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Atom.quartic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Atom.laue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Atom.tolman' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Atom.virial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Atom.closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Atom.boundError' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Atom.equalFall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Atom.atomic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Atom.drift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Atom.faceSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Atom.signedFace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Atom.stationary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Atom.temple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Atom.heavyFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Atom.pairThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Atom.tripleThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Atom.gapTrade' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Atom.photon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Atom.noPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Atom.noTriple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Atom.density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Atom.timeScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Atom.lengthScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+v axis-count [0.01000000000000 +/- 3e-19] 1 Hessian [1.649843434450 +/- 1.71e-13] [1.649917498430 +/- 4.23e-13] [1.649917498430 +/- 4.23e-13]
+  gap_1 gap_2 D1 D2 [0.227265217 +/- 6.65e-10] [0.227265217 +/- 6.65e-10] [0.3304 +/- 4.00e-5] [0.3304 +/- 4.00e-5]
+v axis-count [0.01000000000000 +/- 3e-19] 2 Hessian [1.649880469099 +/- 4.91e-14] [1.649880463423 +/- 4.26e-13] [1.649917498184 +/- 1.18e-13]
+  gap_1 gap_2 D1 D2 [0.2272645372 +/- 5.68e-11] [0.2272652174 +/- 8.13e-11] [0.36036 +/- 5.70e-6] [0.33044 +/- 6.50e-6]
+  signed P out minus in [6.802e-7 +/- 3.18e-11] fraction divided by v² [0.029928 +/- 5.99e-7]
+v axis-count [0.01000000000000 +/- 3e-19] 3 Hessian [1.649892812691 +/- 2.64e-13] [1.649892808907 +/- 2.33e-13] [1.649892808907 +/- 2.33e-13]
+  gap_1 gap_2 D1 D2 [0.2272647638991 +/- 2.43e-14] [0.2272647638991 +/- 2.43e-14] [0.3503884385341 +/- 2.39e-14] [0.3503884385341 +/- 2.39e-14]
+v axis-count [0.03000000000000 +/- 3e-19] 1 Hessian [1.648591525651 +/- 3.87e-15] [1.649257372772 +/- 2.31e-13] [1.649257372772 +/- 2.31e-13]
+  gap_1 gap_2 D1 D2 [0.2272051 +/- 2.37e-8] [0.2272051 +/- 2.37e-8] [0.331 +/- 4.17e-4] [0.331 +/- 4.17e-4]
+v axis-count [0.03000000000000 +/- 3e-19] 2 Hessian [1.648924663697 +/- 3.79e-13] [1.648924204193 +/- 4.75e-13] [1.649257352797 +/- 8.40e-14]
+  gap_1 gap_2 D1 D2 [0.22719896 +/- 8.38e-9] [0.22720508 +/- 8.29e-9] [0.3606 +/- 3.78e-5] [0.3307 +/- 2.06e-5]
+  signed P out minus in [6.12e-6 +/- 9.75e-10] fraction divided by v² [0.02992 +/- 4.77e-6]
+v axis-count [0.03000000000000 +/- 3e-19] 3 Hessian [1.649035605459 +/- 2.89e-13] [1.649035299301 +/- 4.37e-13] [1.649035299301 +/- 4.37e-13]
+  gap_1 gap_2 D1 D2 [0.2272010028414 +/- 2.66e-14] [0.2272010028414 +/- 2.66e-14] [0.3506527753 +/- 5.22e-11] [0.3506527753 +/- 5.22e-11]
+v axis-count [0.05000000000000 +/- 1e-19] 1 Hessian [1.646091019098 +/- 3.29e-13] [1.647936516866 +/- 4.12e-13] [1.647936516866 +/- 4.12e-13]
+  gap_1 gap_2 D1 D2 [0.227085 +/- 5.33e-7] [0.227085 +/- 5.33e-7] [0.331 +/- 3.38e-4] [0.331 +/- 3.38e-4]
+v axis-count [0.05000000000000 +/- 1e-19] 2 Hessian [1.647015409259 +/- 2.33e-13] [1.647011867165 +/- 2.05e-13] [1.647936362666 +/- 4.80e-13]
+  gap_1 gap_2 D1 D2 [0.2270675 +/- 7.08e-8] [0.2270845 +/- 6.11e-8] [0.3611 +/- 8.26e-5] [0.3312 +/- 8.38e-5]
+  signed P out minus in [1.699e-5 +/- 6.63e-9] fraction divided by v² [0.0299 +/- 1.09e-5]
+v axis-count [0.05000000000000 +/- 1e-19] 3 Hessian [1.647322740283 +/- 1.77e-13] [1.647320382683 +/- 1.98e-13] [1.647320382683 +/- 1.98e-13]
+  gap_1 gap_2 D1 D2 [0.227073192131 +/- 5.31e-13] [0.227073192131 +/- 5.31e-13] [0.351181850 +/- 3.74e-10] [0.351181850 +/- 3.74e-10]
+bare 1 - d -2*d**2 - 3*d + 1
+static residual at W=2 d=1/4 -9/112
+K, speed, angular factor, width/e² 7.00000000000 [0.371390676354 +/- 1.04e-13] [0.0939760910848 +/- 2.63e-14] [3.30642916682e-5 +/- 1.57e-17]
+K, speed, angular factor, width/e² 8.00000000000 [0.492365963917 +/- 3.31e-13] [0.0806895204878 +/- 2.70e-14] [6.58649030287e-5 +/- 1.51e-17]
+K, speed, angular factor, width/e² 12.0000000000 [0.699854212224 +/- 2.35e-13] [0.0489002940652 +/- 2.63e-15] [0.000113474413280 +/- 1.65e-16]
+harmonic witness a=2 b=2/3
+harmonic sat
+both_slow unsat
+joint unsat
+slopes unsat
+unshifted unsat
+strain witness r=1 x=14675/63423
+strain sat
+static_ne_dynamic witness c=1873/2673 r=1
+static_ne_dynamic sat
+zero_virial witness a=2 b=1/2 s=-1 t=1/2
+zero_virial sat
+face unsat
+closure unsat
+common unsat
+balance witness a=2673/2273 e=400/2273 r=1873/2273
+balance sat
+escape unsat
+conversion unsat
+breakup unsat
+optimal_share unsat
+attain witness x=0.2113248654?
+attain sat
+unstable_uv witness /0=[(25, 289/256) -> 6400/289, else -> 0] d=17/16 x=5
+unstable_uv sat
+positive_tail unsat
+subcone_group unsat
+log_cov unsat
+clock_scale witness s=1/2 t=1 x=1/2 y=1
+clock_scale sat
+rod_scale witness s=1/2 t=1 x=1/2 y=1
+rod_scale sat
+q, gap, slope, derivative, radial and cubic 1 16/27 3/4 81*k/32 - 319/864 -27/512 -1/32
+q, gap, slope, derivative, radial and cubic -1 40/27 9/10 81*k/200 - 67/216 -729/8000 -1/200
+mu M redshift tune row margin 20/33 22/9 10063/7128 - 783*k/440 14675/63423 27607/21141
+beta chi -1/8 -100/2673
+out P, gap 731/1782 5299/16038
+in P, gap 571/1782 5779/16038
+body P, gap 1873/5346 1873/5346
+trace F, inertia/gap, equal-fall minimax 1873/5346 1873/2673 400/2273
+acceleration constant and linear in positive binding 10/11 -182239/574992
+dipole / a0 128*sqrt(2)/243 E1 coefficient 256/6561
+form factors u v electric passive inertial 14641/21316 14641/24649 48798453/525418084 672973565/1050836168 169352447/262709042
+photon direction count 1 trace 3042/1681
+photon direction count 2 trace 11314525/6255001
+photon direction count 3 trace 243602/134689
+B_xi/B, B_zeta/B, Hilbert coefficient of B 19121/35640 247/1980 -1733/1980
+H coefficient -697/3993
+binding gap radius [1.6145255636e-5 +/- 9.50e-17] [1.2108941727e-5 +/- 7.12e-17] [226.05000000 +/- 1e-13]
+proper example, free, internal [0.00077368707967 +/- 1.95e-15] [0.00085965231075 +/- 3.40e-15] [0.0010922577277 +/- 4.31e-14]
+H correction, abs eta, floor leading [-2.8182427193e-6 +/- 1.53e-17] [4.2216127781e-6 +/- 1.03e-17] [7.4128813755e-7 +/- 3.04e-18]
+width S, P, combined/gap range [8.3e-12 +/- 4.72e-14] [4.8998540894e-13 +/- 2.17e-24] [7.3e-7 +/- 3.20e-9]
+speed, leading fraction, width ratio range 0.01 [2.9928918818e-6 +/- 1.93e-17] [4.11 +/- 9.03e-3]
+speed, leading fraction, width ratio range 0.03 [2.6936026936e-5 +/- 2.70e-17] [37.0 +/- 0.0913]
+speed, leading fraction, width ratio range 0.05 [7.4822297045e-5 +/- 4.81e-16] [1.03e+2 +/- 0.476]
+pair and triple 6.0000000000 [12.186057607 +/- 4.61e-11]
+asymmetric K factor, small share, illustrative cutoff eV [1.8612097182 +/- 4.21e-12] [0.21132486541 +/- 4.82e-12] [1.1391086916e+24 +/- 2.08e+13]
+T, ratio, K|Ydot| eV², m crossing eV 10000000.000 30.000000000 [1.4566965869e+15 +/- 1.79e+4] [11155894.782 +/- 4.58e-4]
+T, ratio, K|Ydot| eV², m crossing eV [0.26000000000 +/- 1e-16] [8.5836840532e-15 +/- 4.39e-26] [9.3123103177e-9 +/- 9.65e-21] [2.8206459599e-5 +/- 2.60e-16]
+CMB illustrative 1% budget [0.010051261634 +/- 6.85e-14]
+T, ratio, K|Ydot| eV², m crossing eV [0.00023500000000 +/- 1e-19] [7.0123365656e-21 +/- 1.47e-32] [6.8760809777e-18 +/- 8.02e-30] [7.6646150839e-10 +/- 3.22e-21]
+second derivative -24*t*y + 10*t - 6
+100 K/sqrt(m Lambda) [1.8539208046601773 +/- 9.81e-18] small fraction [0.20455239055325345 +/- 4.92e-18]
+10000 K/sqrt(m Lambda) [1.8611380677996710 +/- 2.91e-17] small fraction [0.21125818847145291 +/- 4.10e-18]
+1000000000000000000 K/sqrt(m Lambda) [1.8612097182041992 +/- 2.84e-18] small fraction [0.21132486540518712 +/- 2.93e-18]
+LAW-0292 replay passed

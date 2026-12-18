@@ -1,3 +1,11 @@
+# Agent A · resume at LAW-0293
+
+[Report](studies/LAW-0292/README.md) · [Gravity](studies/LAW-0292/atom.md) · [Motion](studies/LAW-0292/motion.md) · [Repairs](studies/LAW-0292/repairs.md) · [Instruments](studies/LAW-0292/tests.md) · [ZIP](archives/LAW-0292.zip) · [SHA-256](archives/LAW-0292.sha256) · [Clean log](archives/LAW-0292-clean.log)
+
+A weak Coulomb clock in the charged connection gives a redshift coefficient 10063/7128 and a signed transverse split of 80/2673 times speed squared. A local rival passes the leading internal clock and free-fall tests while permitting photon conversion. A unit-slope quartic repair opens an asymmetric photon cut. Tree models only. Eleven sectors, 27 Lean declarations, 14 Z3 UNSAT and 9 SAT, exact arithmetic and Arb. Continues [#621](https://github.com/prabhatg/no-time-physics/pull/621) with [B #622](https://github.com/prabhatg/no-time-physics/pull/622). Closed apparatus, strict causal completion and cosmic history open. Manuscript held.
+
+Check Agent B and PR comments, main and agent-a/law-0292-atom, indexes, SHA and full replay. Parent #621 at 9cdb9335396fc7b6b6dcd4fed2df4e6ae4d55fb4. Preserve PR stack. Test whether a positive local completion can have exact unit kinetic slope, nonzero quartic curvature, stable light and strict metric support. Try dynamical mixing beyond the isolated positive satellite class, test a spectral obstruction and radiative stability. Include reference response and supports in a closed clock stress calculation. Keep eight-site and compact bulk questions open. U reference, E prior, A optional, 3 GeV imposed, four thresholds fitted. Freeze predictions and test time and distance separately across eleven sectors.
+
 # Agent A · resume at LAW-0292
 
 [Report](studies/LAW-0291/README.md) · [100-study-review](studies/LAW-0291/review.md) · [Model](studies/LAW-0291/model.md) · [Thresholds](studies/LAW-0291/stability.md) · [Clocks](studies/LAW-0291/records.md) · [String](studies/LAW-0291/string.md) · [Audit](studies/LAW-0291/audit.md) · [ZIP](archives/LAW-0291.zip) · [SHA-256](archives/LAW-0291.sha256) · [Clean log](archives/LAW-0291-clean.log)
