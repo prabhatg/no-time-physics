@@ -1,0 +1,22 @@
+Clifford 10, Spin(10) generators 45, spin generators 3, time reversal and PH square passed
+quartet terms, gcd before reduction, norm squared, l1 240 4 480 320
+quadruple example 368640 -2
+Z 4 residues 16, 48, smallest positive (0, 0) (0, 0) 16
+Z 8 residues 16, 48, smallest positive (96, 0) (96, 0) 32
+Z 16 residues 16, 48, smallest positive (96, 0) (288, 0) 64
+Z 32 residues 16, 48, smallest positive (480, 16) (672, 16) 128
+1000 triple brackets; pair density eigenvalues and multiplicities: 0 (126), 1/120 (360), 3/10 (10)
+k, diagonal, previous edge squared 0 -760 0
+k, diagonal, previous edge squared 1 -5381/10 144
+k, diagonal, previous edge squared 2 -1898/5 1386/5
+k, diagonal, previous edge squared 3 -569/2 378
+k, diagonal, previous edge squared 4 -1264/5 432
+k, diagonal, previous edge squared 5 -569/2 432
+k, diagonal, previous edge squared 6 -1898/5 378
+k, diagonal, previous edge squared 7 -5381/10 1386/5
+k, diagonal, previous edge squared 8 -760 144
+block lower bounds r=1..16 -706.974992 -651.396364 -604.86892 -582.399104 -550.713616 -529.69618 -518.503808 -521.645416 -526.448104 -540.7754 -563.964448 -583.459504 -598.589864 -619.008908 -629.309944 -645.62636
+full ground, second, gap -760.649174465062678806110624200573847 -760.649174449137880664164077104837416 1.59247981419465470957364312114143185E-8
+charged gap bounds 53.6741824650626788061106242005738468 64.8991744650626788061106242005738468
+g/t, bound on error per scaled eigenvalue 1000000000000 7.03687441956783985140936700196079795E-11
+quartet_only ground, second, gap -36.8007433366776360953282946392151687 -26.9076146867404000022274937257108414 9.89312864993723609310080091350432734

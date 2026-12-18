@@ -1,0 +1,65 @@
+nodes 16 points per component 1024 replicates 6 proposal scale 1.45 reference 0.0001150005
+a=1e-06 0.99871 se 0.0011
+a=0.0001 0.99987 se 0.0025
+a=0.001 1.0534 se 0.0018
+a=0.003 0.78423 se 0.0012
+a=0.01 0.30749 se 0.00024
+a=0.03 0.088566 se 4e-05
+a=0.09 0.012544 se 7.9e-06
+a=0.33333 0.00094423 se 6.3e-07
+a=1 0.00010515 se 7.1e-08
+a=8.3776 1.4987e-06 se 1e-09
+flat 0 1 BF 0.012674 se 3.4e-06
+flat 0 1 median 0.010305 se 1.2e-05
+flat 0 1 upper95 0.14169 se 9.8e-05
+flat 0 1 P>.03 0.24354 se 0.00017
+flat 0 1 P>1/3 0.016578 se 1.3e-05
+flat 0 0.1 BF 0.11737 se 3.6e-05
+flat 0 0.1 median 0.0088408 se 1.1e-05
+flat 0 0.1 upper95 0.063095 se 1.9e-05
+flat 0 0.1 P>.03 0.18316 se 0.00013
+flat 0 10 BF 0.0012768 se 3.4e-07
+flat 0 10 median 0.010464 se 1.3e-05
+flat 0 10 upper95 0.1615 se 0.00013
+flat 0 10 P>.03 0.24915 se 0.00017
+log 1e-05 1 BF 0.57294 se 0.00027
+log 1e-05 1 median 0.00026988 se 6.4e-07
+log 1e-05 1 upper95 0.0080321 se 7.2e-06
+log 1e-05 1 P>.03 0.007681 se 6.6e-06
+log 0.0001 1 BF 0.46619 se 0.00032
+log 0.0001 1 median 0.00082735 se 1.4e-06
+log 0.0001 1 upper95 0.01152 se 9.6e-06
+log 0.0001 1 P>.03 0.0118 se 1.3e-05
+nodes 32 points per component 2048 replicates 10 proposal scale 1.1 reference 0.0001150005
+a=1e-06 0.99917 se 0.00054
+a=0.0001 1.0015 se 0.00063
+a=0.001 1.0535 se 0.00078
+a=0.003 0.78527 se 0.00054
+a=0.01 0.3075 se 0.00012
+a=0.03 0.08851 se 2.5e-05
+a=0.09 0.012536 se 4.4e-06
+a=0.33333 0.00094365 se 3.5e-07
+a=1 0.00010509 se 3.9e-08
+a=8.3776 1.4977e-06 se 5.5e-10
+flat 0 1 BF 0.012673 se 2.4e-06
+flat 0 1 median 0.010296 se 3.9e-06
+flat 0 1 upper95 0.14162 se 4.2e-05
+flat 0 1 P>.03 0.24341 se 7e-05
+flat 0 1 P>1/3 0.016569 se 5.7e-06
+flat 0 0.1 BF 0.11737 se 2.3e-05
+flat 0 0.1 median 0.0088336 se 3.1e-06
+flat 0 0.1 upper95 0.06308 se 8.1e-06
+flat 0 0.1 P>.03 0.18305 se 5.4e-05
+flat 0 10 BF 0.0012768 se 2.5e-07
+flat 0 10 median 0.010455 se 4e-06
+flat 0 10 upper95 0.16141 se 5.4e-05
+flat 0 10 P>.03 0.24901 se 7.1e-05
+log 1e-05 1 BF 0.57324 se 7.9e-05
+log 1e-05 1 median 0.00026973 se 1.8e-07
+log 1e-05 1 upper95 0.0080265 se 1.9e-06
+log 1e-05 1 P>.03 0.0076722 se 1.8e-06
+log 0.0001 1 BF 0.46651 se 0.00011
+log 0.0001 1 median 0.00082657 se 4.9e-07
+log 0.0001 1 upper95 0.01151 se 3e-06
+log 0.0001 1 P>.03 0.011784 se 3.4e-06
+max absolute batch shift in standard errors 1.29

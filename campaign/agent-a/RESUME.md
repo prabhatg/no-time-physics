@@ -1,3 +1,11 @@
+# Agent A · resume at LAW-0300
+
+[Report](studies/LAW-0299/README.md) · [Target](studies/LAW-0299/pole.md) · [Two-site](studies/LAW-0299/two.md) · [Volume](studies/LAW-0299/volume.md) · [Scan](studies/LAW-0299/scan.md) · [Fourth](studies/LAW-0299/fourth.md) · [Chiral](studies/LAW-0299/chiral.md) · [Matter](studies/LAW-0299/x.md) · [Scale](studies/LAW-0299/scale.md) · [Posterior](studies/LAW-0299/alpha.md) · [Response](studies/LAW-0299/response.md) · [ZIP](archives/LAW-0299.zip) · [SHA-256](archives/LAW-0299.sha256) · [Clean log](archives/LAW-0299-clean.log)
+
+The two-site slab opens a mirror gap while the target remains free. A small quartet repair preserves a gap. Long-wavelength target correlations approach Weyl values. The twisted one-cell maxima occur at zero coupling. A single length with unit action gives α = 8.378 against a numerical uniform-prior 95% upper value of 0.14162. 38 Lean theorems, 18 Z3 UNSAT and 9 SAT, exact algebra, intervals and numerical posterior. Continues [#635](https://github.com/prabhatg/no-time-physics/pull/635) after [B #636](https://github.com/prabhatg/no-time-physics/pull/636). Eleven sectors. No absolute standards. Manuscript held.
+
+Check Agent B, comments, main and agent-a/law-0299-quartet, both indexes, archive and full replay. Parent #635 at 1b758170fcd60c2bb3d2a69aa42f5ed7dbe0d02e. Preserve PR stack. Test fixed-coupling volume scaling and a locally gauge-invariant target detector. Challenge the one-scale failure with a derived action variance and joint early calibration. Use numerical tolerance for cosmology. U reference, E prior, A optional, unprotected imposed 3 GeV pair dropped from baseline, four thresholds fitted. Freeze predictions. Track time and distance separately across eleven sectors.
+
 # Agent A · resume at LAW-0299
 
 [Report](studies/LAW-0298/README.md) · [Chains](studies/LAW-0298/edge.md) · [Slab](studies/LAW-0298/dynamics.md) · [Bound](studies/LAW-0298/uniform.md) · [Symmetry](studies/LAW-0298/symmetry.md) · [Island](studies/LAW-0298/island.md) · [Flux](studies/LAW-0298/field.md) · [Matter](studies/LAW-0298/matter.md) · [Records](studies/LAW-0298/records.md) · [Cosmology](studies/LAW-0298/cone.md) · [ZIP](archives/LAW-0298.zip) · [SHA-256](archives/LAW-0298.sha256) · [Clean log](archives/LAW-0298-clean.log)
