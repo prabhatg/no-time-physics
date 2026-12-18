@@ -1,0 +1,20 @@
+M Matrix([[6451/1875, 1912/625, 976/1875], [49/25, 24/25, 0], [33/25, 8/25, 0]]) char t**3 - 8251*t**2/1875 - 52816*t/15625 + 15616/46875
+eigenvalues [-0.744071152794 +/- 5.00e-13] [0.0885528517177 +/- 2.80e-14] [5.05605163441 +/- 8.95e-13] density [0.0217686297493 +/- 3.58e-15]
+ratios [-0.147164468759 +/- 4.73e-13] [0.0175142300991 +/- 4.83e-14] residues [0.00282716416518 +/- 9.03e-16] [-0.00330103740634 +/- 3.17e-15]
+C1..6 [-0.000473873241162 +/- 2.65e-16] [6.02163836259e-5 +/- 1.80e-17] [-9.02846369345e-6 +/- 9.52e-19] [1.32574853750e-6 +/- 4.53e-18] [-1.95154229986e-7 +/- 2.81e-19] [2.87188727158e-8 +/- 4.13e-20]
+N=96 trace absolute deviations <1e-33
+determinants [6.52334496152e-10 +/- 4.00e-23] [-1.68137413868e-12 +/- 2.67e-24] [-2.82625279164e-14 +/- 2.22e-26]
+both negative for independent absolute errors 1e-10
+positive residues even determinant unsat
+opposite signs zero blocked determinant unsat
+equal absolute alias sat
+transition Matrix([[1/2, 1/2], [1, 0]]) Matrix([[5/6, 1/6], [1/3, 2/3]]) square Matrix([[3/4, 1/4], [1/2, 1/2]])
+control -1/2 -1/8 5/32 -7/128 shift -9/512
+control 1/2 3/8 5/32 9/128 shift 1/512
+n=6 11/96 rival 8 43/384 difference 1/384
+endpoints even sign unsat
+silent subdivision sat
+99% Hoeffding single event budget 2649160
+joint [0.472222222222 +/- 2.23e-13] gamma T [2.1 +/- 0.0560] target [2.07944154168 +/- 1.65e-13] held fixed time [0.447916666667 +/- 3.34e-13]
+same normalized duration sat
+independent stop unsat

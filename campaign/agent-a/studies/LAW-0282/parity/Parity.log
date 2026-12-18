@@ -1,0 +1,4 @@
+'Parity.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Parity.twoFlips' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Parity.probe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Parity.connected' depends on axioms: [propext, Classical.choice, Quot.sound]
