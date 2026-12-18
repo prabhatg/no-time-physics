@@ -1,0 +1,153 @@
+LAW-0287.zip: OK
+8ac1d8cd7751f383a11134456134111bb9662f59ad7e788395be4590f1a1cfa2  LAW-0287.zip
+Clean extracted archive
+stress passed
+winding passed
+thermal passed
+checks passed
+rank passed
+interaction passed
+vacuum/witness passed
+vacuum/paths passed
+vacuum/population passed
+19 UNSAT and 9 SAT, 29 Lean declarations recorded
+Full Lean replay passed
+'Planes.plane_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Planes.immobile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Planes.square' depends on axioms: [propext, Quot.sound]
+'Planes.copy_rival' depends on axioms: [propext, Quot.sound]
+'Planes.shear' depends on axioms: [propext, Quot.sound]
+'Planes.abs_parity' depends on axioms: [propext, Quot.sound]
+'Planes.reference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Planes.minimal_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Planes.no_dipole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Planes.segment_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Planes.commutator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Planes.pole_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Planes.metric_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Planes.gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Planes.energies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Planes.clock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Planes.rod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Planes.moment_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Planes.spectral_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Planes.spectral_ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Planes.limiting_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Planes.relative_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Planes.geometric_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Planes.ambiguity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Planes.commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Planes.dressed_volume' depends on axioms: [propext]
+'Planes.shared_corner' depends on axioms: [propext, Quot.sound]
+'Planes.top_degree' depends on axioms: [propext, Quot.sound]
+'Planes.equal_TT' depends on axioms: [propext, Classical.choice, Quot.sound]
+plane unsat
+parallel unsat
+split witness u=1 v=-1
+split sat
+center_swap witness u=1 v=-1
+center_swap sat
+dipole unsat
+drop_symmetry witness a=1 b=-1 c=-1
+drop_symmetry sat
+K4 witness left=1 lower=1 neg=-1 pos=-1 right=1 upper=1
+K4 sat
+K4_unique unsat
+K4_pair_only unsat
+length5 unsat
+pinned5 unsat
+equal5 unsat
+bound5 witness A0=1 A1=1 A2=1 A3=1 A4=1 B0=0 B1=0 B2=0 B3=0 B4=0 C0=0 C1=0 C2=0 C3=0 C4=0 D0=1 D1=1 D2=1 D3=1 D4=1 net=-1
+bound5 sat
+length6 unsat
+pinned6 unsat
+equal6 unsat
+bound6 witness A0=1 A1=1 A2=1 A3=1 A4=1 A5=1 B0=0 B1=0 B2=0 B3=0 B4=0 B5=0 C0=0 C1=0 C2=0 C3=0 C4=0 C5=0 D0=1 D1=1 D2=1 D3=1 D4=1 D5=1 net=-1
+bound6 sat
+length8 unsat
+pinned8 unsat
+equal8 unsat
+bound8 witness A0=1 A1=1 A2=1 A3=1 A4=1 A5=1 A6=1 A7=1 B0=0 B1=0 B2=0 B3=0 B4=0 B5=0 B6=0 B7=0 C0=0 C1=0 C2=0 C3=0 C4=0 C5=0 C6=0 C7=0 D0=1 D1=1 D2=1 D3=1 D4=1 D5=1 D6=1 D7=1 net=-1
+bound8 sat
+length12 unsat
+pinned12 unsat
+equal12 unsat
+bound12 witness A0=1 A1=1 A10=1 A11=1 A2=1 A3=1 A4=1 A5=1 A6=1 A7=1 A8=1 A9=1 B0=0 B1=0 B10=0 B11=0 B2=0 B3=0 B4=0 B5=0 B6=0 B7=0 B8=0 B9=0 C0=0 C1=0 C10=0 C11=0 C2=0 C3=0 C4=0 C5=0 C6=0 C7=0 C8=0 C9=0 D0=1 D1=1 D10=1 D11=1 D2=1 D3=1 D4=1 D5=1 D6=1 D7=1 D8=1 D9=1 net=-1
+bound12 sat
+any_equal unsat
+clock unsat
+rod witness rod=1
+rod sat
+B3 0 ambient 21 invariants 3 gauge 0 TT rank 0 split False
+B3 2 ambient 126 invariants 9 gauge 1 TT rank 1 split False
+B3 4 ambient 315 invariants 19 gauge 3 TT rank 2 split True
+B3 witness [0, 0, -1/2, 1, 0, 2, -2, 0, -1, -1, -1, 4, 2, 0, -2, 2, 2, 0, -4]
+orbits ((0, 0), (0, 0), (0, 0, 0, 0)) ((0, 0), (0, 0), (0, 0, 1, 1)) ((0, 0), (0, 0), (1, 1, 1, 1)) ((0, 0), (0, 0), (1, 1, 2, 2)) ((0, 0), (0, 1), (0, 0, 0, 1)) ((0, 0), (0, 1), (0, 1, 1, 1)) ((0, 0), (0, 1), (0, 1, 2, 2)) ((0, 0), (1, 1), (0, 0, 0, 0)) ((0, 0), (1, 1), (0, 0, 1, 1)) ((0, 0), (1, 1), (0, 0, 2, 2)) ((0, 0), (1, 1), (2, 2, 2, 2)) ((0, 0), (1, 2), (0, 0, 1, 2)) ((0, 0), (1, 2), (1, 1, 1, 2)) ((0, 1), (0, 1), (0, 0, 0, 0)) ((0, 1), (0, 1), (0, 0, 1, 1)) ((0, 1), (0, 1), (0, 0, 2, 2)) ((0, 1), (0, 1), (2, 2, 2, 2)) ((0, 1), (0, 2), (0, 0, 1, 2)) ((0, 1), (0, 2), (1, 1, 1, 2))
+B4 0 ambient 55 invariants 3 gauge 0 TT rank 0 split False
+F4 0 ambient 55 invariants 2 gauge 0 TT rank 0 split False
+B4 2 ambient 550 invariants 9 gauge 1 TT rank 1 split False
+F4 2 ambient 550 invariants 5 gauge 1 TT rank 1 split False
+B4 4 ambient 1925 invariants 24 gauge 5 TT rank 2 split True
+B4 witness [0, 0, -1/2, 1, 0, 2, -2, 0, -1, -1, -1, 0, 4, 2, 0, 0, -2, 2, 2, 0, 0, -4, 0, 0]
+orbits ((0, 0), (0, 0), (0, 0, 0, 0)) ((0, 0), (0, 0), (0, 0, 1, 1)) ((0, 0), (0, 0), (1, 1, 1, 1)) ((0, 0), (0, 0), (1, 1, 2, 2)) ((0, 0), (0, 1), (0, 0, 0, 1)) ((0, 0), (0, 1), (0, 1, 1, 1)) ((0, 0), (0, 1), (0, 1, 2, 2)) ((0, 0), (1, 1), (0, 0, 0, 0)) ((0, 0), (1, 1), (0, 0, 1, 1)) ((0, 0), (1, 1), (0, 0, 2, 2)) ((0, 0), (1, 1), (2, 2, 2, 2)) ((0, 0), (1, 1), (2, 2, 3, 3)) ((0, 0), (1, 2), (0, 0, 1, 2)) ((0, 0), (1, 2), (1, 1, 1, 2)) ((0, 0), (1, 2), (1, 2, 3, 3)) ((0, 1), (0, 1), (0, 0, 0, 0)) ((0, 1), (0, 1), (0, 0, 1, 1)) ((0, 1), (0, 1), (0, 0, 2, 2)) ((0, 1), (0, 1), (2, 2, 2, 2)) ((0, 1), (0, 1), (2, 2, 3, 3)) ((0, 1), (0, 2), (0, 0, 1, 2)) ((0, 1), (0, 2), (1, 1, 1, 2)) ((0, 1), (0, 2), (1, 2, 3, 3)) ((0, 1), (2, 3), (0, 1, 2, 3))
+F4 4 ambient 1925 invariants 11 gauge 3 TT rank 2 split True
+F4 witness [0, 0, 2, 6, 0, -8, -12, 0, 4, 4, 4, 4, 4, -8, -4, 0, 8, 2, 2, -4, 20, -4, 4, 0]
+orbits ((0, 0), (0, 0), (0, 0, 0, 0)) ((0, 0), (0, 0), (0, 0, 1, 1)) ((0, 0), (0, 0), (1, 1, 1, 1)) ((0, 0), (0, 0), (1, 1, 2, 2)) ((0, 0), (0, 1), (0, 0, 0, 1)) ((0, 0), (0, 1), (0, 1, 1, 1)) ((0, 0), (0, 1), (0, 1, 2, 2)) ((0, 0), (1, 1), (0, 0, 0, 0)) ((0, 0), (1, 1), (0, 0, 1, 1)) ((0, 0), (1, 1), (0, 0, 2, 2)) ((0, 0), (1, 1), (2, 2, 2, 2)) ((0, 0), (1, 1), (2, 2, 3, 3)) ((0, 0), (1, 2), (0, 0, 1, 2)) ((0, 0), (1, 2), (1, 1, 1, 2)) ((0, 0), (1, 2), (1, 2, 3, 3)) ((0, 1), (0, 1), (0, 0, 0, 0)) ((0, 1), (0, 1), (0, 0, 1, 1)) ((0, 1), (0, 1), (0, 0, 2, 2)) ((0, 1), (0, 1), (2, 2, 2, 2)) ((0, 1), (0, 1), (2, 2, 3, 3)) ((0, 1), (0, 2), (0, 0, 1, 2)) ((0, 1), (0, 2), (1, 1, 1, 2)) ((0, 1), (0, 2), (1, 2, 3, 3)) ((0, 1), (2, 3), (0, 1, 2, 3))
+0 1 square 0 6 norm2 6 odd 4 undoubled {}
+0 1 square 1 6 norm2 6 odd 4 undoubled {}
+0 1 shear 0 38 norm2 44 odd 8 undoubled {('x', 0, -1): 4, ('x', 0, 0): -8, ('x', 0, 1): 4}
+0 2 square 0 6 norm2 6 odd 4 undoubled {('+', 0, 0): 1, ('+', 1, 0): -2, ('+', 0, 1): 1}
+0 2 square 1 6 norm2 6 odd 4 undoubled {('+', 0, 0): 1, ('+', 1, 0): -2, ('+', 0, 1): 1}
+0 2 shear 0 38 norm2 44 odd 8 undoubled {}
+1 2 square 0 6 norm2 6 odd 4 undoubled {('+', 0, 0): -1, ('+', 1, 0): 2, ('+', 0, 1): -1}
+1 2 square 1 6 norm2 6 odd 4 undoubled {('+', 0, 0): -1, ('+', 1, 0): 2, ('+', 0, 1): -1}
+1 2 shear 0 38 norm2 44 odd 8 undoubled {}
+L, q, plus, cross, cross/plus, plus/q^4, cross/q^4
+5 [1.256637061436 +/- 8.28e-14] [2.047390718661 +/- 1.94e-13] [244.4582472001 +/- 3.28e-11] [119.3999000640 +/- 1.97e-11] [0.8210342494602 +/- 3.75e-15] [98.03140733465 +/- 3.42e-12]
+6 [1.047197551197 +/- 4.03e-13] [1.011707714005 +/- 3.44e-14] [128.0000000000 +/- 1e-15] [126.5187546048 +/- 2.24e-11] [0.8412800485511 +/- 1.92e-14] [106.4377040166 +/- 3.29e-11]
+8 [0.7853981633974 +/- 4.84e-14] [0.3279311143482 +/- 7.00e-15] [43.92265606498 +/- 4.67e-12] [133.9386662113 +/- 2.12e-11] [0.8618329601683 +/- 3.32e-15] [115.4327571819 +/- 4.02e-11]
+12 [0.5235987755983 +/- 1.13e-15] [0.06589962011535 +/- 1.26e-15] [9.189986524735 +/- 1.75e-13] [139.4543171668 +/- 4.56e-11] [0.8767755325802 +/- 4.68e-14] [122.2701332045 +/- 4.22e-12]
+24 [0.2617993877991 +/- 4.95e-14] [0.004161341100794 +/- 2.06e-16] [0.5944572488104 +/- 3.21e-14] [142.8523243858 +/- 4.55e-11] [0.8858471847965 +/- 3.16e-14] [126.5453293988 +/- 3.85e-11]
+48 [0.1308996938996 +/- 2.53e-14] [0.0002607533536589 +/- 7.2e-20] [0.03747348321962 +/- 3.97e-16] [143.7123729908 +/- 3.62e-11] [0.8881276248983 +/- 4.43e-14] [127.6349284928 +/- 7.91e-12]
+96 [0.06544984694979 +/- 2.65e-15] [1.630756050070e-5 +/- 3.19e-18] [0.002347115365474 +/- 3.54e-16] [143.9280489177 +/- 4.87e-11] [0.8886985204767 +/- 2.71e-14] [127.9086441283 +/- 5.22e-12]
+192 [0.03272492347489 +/- 3.68e-15] [1.019386273540e-6 +/- 1.75e-19] [0.0001467732840778 +/- 2.88e-17] [143.9820094577 +/- 3.14e-11] [0.8888412935093 +/- 9.17e-15] [127.9771555284 +/- 2.12e-11]
+384 [0.01636246173745 +/- 3.17e-15] [6.371420078901e-8 +/- 3.14e-21] [9.174558339323e-6 +/- 4.16e-19] [143.9955021912 +/- 3.63e-11] [0.8888769898392 +/- 5.63e-15] [127.9942885381 +/- 3.53e-11]
+J gaps square shear intermediate 12 88 3
+inherited strip in layers [3.0921444667627 +/- 2.19e-14]
+L 5 +1 words 16128 coefficient 1/225 leading at 1/8 [4.13921144274e-12 +/- 4.55e-24] positive subset bound [1.30843938469e-14 +/- 1.02e-26]
+L 6 +1 words 118272 coefficient 1/4050 leading at 1/8 [3.59306548849e-15 +/- 4.36e-27] positive subset bound [6.19526223811e-18 +/- 7.24e-31]
+L 8 +1 words 6589440 coefficient 1/3175200 leading at 1/8 [1.11889445666e-21 +/- 4.31e-33] positive subset bound [5.54034869909e-25 +/- 1.17e-37]
+L 12 +1 words 22152445952 coefficient 1/28008121680000 leading at 1/8 [7.56060114395e-36 +/- 4.42e-48] positive subset bound [2.85082850280e-40 +/- 1.67e-52]
+second order quartet coupling in h²/J 4/3
+5 Delta F (dimensionless) upper expression [6.0626083915155e-7 +/- 8.90e-23] ln upper [-14.3159555158 +/- 4.17e-11]
+6 Delta F (dimensionless) upper expression [4.5232973371413e-9 +/- 1.21e-23] ln upper [-19.2140246097 +/- 9.95e-12]
+8 Delta F (dimensionless) upper expression [1.0156389331323e-13 +/- 3.23e-27] ln upper [-29.9180883037 +/- 4.35e-12]
+12 Delta F (dimensionless) upper expression [3.3577866064502e-24 +/- 4.66e-38] ln upper [-54.0507602230 +/- 3.22e-11]
+24 Delta F (dimensionless) upper expression [1.6446596977784e-61 +/- 2.24e-75] ln upper [-139.960157180 +/- 4.72e-10]
+48 Delta F (dimensionless) upper expression [2.0377919708341e-150 +/- 2.98e-164] ln upper [-344.675897095 +/- 3.29e-10]
+four-particle 120V nonzeros 2376 Frobenius square 73728
+bare fourth-degree nonzero entries violating center 2376
+dressed force and center defects 0 0 max shift 2 norm2 14
+sector 0 dimension 1 bare V entries 0
+sector 1 dimension 20 bare V entries 0
+sector 2 dimension 190 bare V entries 0
+sector 3 dimension 1140 bare V entries 0
+sector 4 dimension 4845 bare V entries 2376
+information per independent log-pair, variance 1 Matrix([[2, 1], [1, 1]]) profile 1/2
+opposite lift A cycle sum 39 B path sum 2676 product 104364
+24 cases by number of integer centers (3421440, 68808960, 457374720, 1205428224, 1073479680)
+24 cases by number of integer centers (3611520, 0, 0, 0, 0)
+placements 67490989056 numerator 14087259163680768
+mixed centers (0, 8) (1, 2) remaining half centers [3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15]
+half 0 old IDs [0, 1, 6, 7] rays [(1, -1, -1, -1), (-1, 1, -1, -1), (1, 1, -1, 1), (1, 1, 1, -1)]
+half 8 old IDs [0, 1, 6, 7] rays [(1, -1, -1, 1), (-1, 1, -1, 1), (1, 1, -1, -1), (1, 1, 1, 1)]
+half 1 old IDs [4, 5, 2, 3] rays [(1, 1, 1, 1), (-1, -1, 1, 1), (1, -1, 1, -1), (1, -1, -1, 1)]
+half 2 old IDs [4, 5, 2, 3] rays [(-1, -1, 1, 1), (1, 1, 1, 1), (-1, 1, 1, -1), (-1, 1, -1, 1)]
+ordered chord type assignments to disjoint unordered pairs of half centers 432
+placements on half centers, fixed classes and masks 3421440
+lifts 0 0 0
+lifts 0 1 104364
+lifts 1 0 104364
+lifts 1 1 0
+core 208728 selected numerator 714150328320
+LAW-0287 replay passed
