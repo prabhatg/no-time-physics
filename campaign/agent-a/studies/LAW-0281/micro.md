@@ -1,0 +1,5 @@
+# Microscopic expansion challenge added after the saddle evaluation
+
+A single pure volume simplex has zero normalization. To test the actual dynamical spinors before assuming a frame, add a positive dimensionless on-site scalar mass m, sum vertex-star volumes with coupling λ, integrate link Spin(4) with independent Haar measure, and differentiate log Z in a site source f→exp(h) f. This is a monomer deformation on the abstract complex, not identified with the Dirac regulator mass. Use the same periodic oriented simplices and nine profiles as for the conditional branch.
+
+Forecast zero TT gradients to all orders by source factorization, including on any lattice with a nonzero denominator. Expect the first trace gradients from two overlapping paired stars at order λ⁴. Test this or a further cancellation. Verify leading coefficient by exact Grassmann or determinant extraction. Keep raw uniform susceptibility distinct. Use m=.5,1,2 and report exact series coefficients or state if uncomputed. Do not extrapolate the series to a broken phase.
