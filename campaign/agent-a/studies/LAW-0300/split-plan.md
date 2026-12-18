@@ -1,0 +1,3 @@
+# Follow-up to the first leakage computation
+
+The first and inverse-squared leakage calculations suggest one more parity cancellation will separate the first levels at V=4 and 8. Predict that the lowest excitation is neutral in those boxes at u = 1/4 and 1. Bound the odd trial cubic correction by three-transfer determinant amplitudes. Compare with exact positive transfer lower bounds and test a charge-four deformation. Separately predict a nonzero finite mirror splitting on a dispersing period-three axial ring with opposite spin phases. Seek a neutral reading. Do not fit a thermodynamic exponent across box shapes.
