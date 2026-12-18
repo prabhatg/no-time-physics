@@ -1,0 +1,24 @@
+== 1. Four-event counterexample (exact where symbolic)
+ singular values: [1/2 + sqrt(5)/2, -1/2 + sqrt(5)/2]  phi = 1.618033988749895
+ ||W - W^T - Q|| = 8.881784197001252e-16
+ S(b1,t1) uncut = 0.486508  (A: 0.486508)
+ largest pair only: spacelike (b2,t2) commutator entry -0.447214j  1/sqrt5 = 0.447214
+ truncated block A' = [[1.17082  0.723607]
+ [0.723607 0.447214]]
+ S(b1,t1) truncated = 0.0  (A: 0)
+== 2. Two-reading monotonicity bound, signed kernel (direct Bessel quadrature)
+ X(1/4) = 4.190124088  X(1) = 0.9583285026
+ lower H(1/4) >= x/4 (1 + 2cU/(2+Ux)) = 1.12917938  (A: > 1.1291793)
+ upper H(1) <= b(1+cU) = 1.0868641  (A: < 1.0868641)
+  r=1: H(1/4)=1.1345303  H(1)=1.069419
+  r=1.7: H(1/4)=1.1615145  H(1)=1.080046
+  r=4: H(1/4)=1.1820576  H(1)=1.0855577
+  r=16: H(1/4)=1.1876368  H(1)=1.0867814
+== 3. Entropy scaling arithmetic (A's summary numbers, r=4, a=.70)
+ area R^2: forecast 0.7188 vs 0.677: overshoot 6.17%
+ spatial volume R^3: forecast 1.0165 vs 0.677: overshoot 50.15%
+ spacetime volume R^4: forecast 1.4376 vs 0.677: overshoot 112.35%
+ local exponent of S in R (S ~ R^n, R ~ M^(1/4)): 2.403 1.827
+ eta l^2 = 0.003516: G/l^2 = 1/(4 eta) = 71.10;  scalar-like species needed for G = l^2: 71
+ eta l^2 = 0.010138: G/l^2 = 1/(4 eta) = 24.66;  scalar-like species needed for G = l^2: 25
+ eta l^2 = 0.011241: G/l^2 = 1/(4 eta) = 22.24;  scalar-like species needed for G = l^2: 22
