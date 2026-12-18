@@ -1,0 +1,7 @@
+1. Naive D4 Dirac zeros: v(p) = sum over 12 root pairs of r sin(p.r) = 0
+   distinct zeros found in the Brillouin zone: 72; Jacobian ranks: [np.int64(4)] (A: 72 naive zeros)
+2. Sextic structure of the D4 nearest-neighbour scalar kernel (1/6) sum_r (1 - cos p.r):
+   sum over 24 roots of (p.r)^6 = []
+   axis: E = k + (0) k^5, group velocity deficit coefficient 0 (k^4)
+   face diagonal: E = k + (1/240) k^5, group velocity deficit coefficient -1/48 (k^4)
+   body diagonal: E = k + (2/405) k^5, group velocity deficit coefficient -2/81 (k^4)
