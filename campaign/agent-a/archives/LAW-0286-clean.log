@@ -1,0 +1,300 @@
+LAW-0286.zip: OK
+f37d3b806f14bfc8608765580e52f82af54fc217a8705fd961263f2f6fade562  LAW-0286.zip
+Clean extracted archive
+tensor passed
+rival passed
+quartic passed
+radius passed
+late passed
+hopping passed
+packing passed
+contact witness passed
+Complementary chord contraction and two shared centers passed
+Mirror incidence, ordering and fixed-site mass tests passed
+Local and periodic stress checks passed
+Full Lean replay passed
+49 Lean declarations recorded, 29 UNSAT and 18 SAT
+'Pair.pairNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pair.changeBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pair.strain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pair.diagonalRule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pair.minor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pair.rowSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pair.cb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pair.trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pair.threeMinors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pair.shiftDet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pair.productGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pair.productLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pair.sumGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pair.tt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pair.nullPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pair.axisRepair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pair.singletonObstacle' depends on axioms: [propext]
+'Pair.classPairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pair.populations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pair.commonLift' depends on axioms: [propext, Quot.sound]
+'Pair.cancel' does not depend on any axioms
+'Pair.quartic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pair.margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pair.separateClock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pair.separateRod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wedge.sym' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wedge.definite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wedge.anti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wedge.vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wedge.signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wedge.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wedge.opposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wedge.scalarBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wedge.chiralSwap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wedge.gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wedge.gramNegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wedge.star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wedge.axial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wedge.blockCount' does not depend on any axioms
+'Wedge.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wedge.slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Star.planeRight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Star.planeLeft' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Star.balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Star.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Star.axes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Star.shearIndependent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Star.allForces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Star.coordinateCounts' does not depend on any axioms
+ordered Gram per c
+0000000000000000
+0000000000010010
+0000000100000100
+0000001001000000
+0000000000010010
+0000000000000000
+0001000000001000
+0010000010000000
+0000000100000100
+0001000000001000
+0000000000000000
+0100100000000000
+0000001001000000
+0010000010000000
+0100100000000000
+0000000000000000
+eigenvalues 2 x 3, -2 x 3, 0 x 10
+uniform pair 24, scalar times axis -8, axis times same axis 24
+normal (0, 0, 1) trace 1 det -2
+normal (0, 1, 1) trace 1/4 det -5/4
+normal (1, 1, 1) trace 0 det 0
+normal (1, 2, 3) trace 1/4 det -1229/1372
+directed primitive tests [('indefinite', 570), ('null', 8)]
+positive determinant unsat
+zero away from body diagonal unsat
+body diagonal sat
+  [('x', '1/3'), ('y', '1/3'), ('z', '1/3')]
+leading null can lift negatively sat
+  [('x', '0'), ('y', '-1'), ('z', '-1')]
+leaf lift unsat
+one complemented pair sat
+  [('p0', '2'), ('p1', '3'), ('p2', '0'), ('p3', '1')]
+four distinct times consistent transformed first leaf unsat
+one slot all mates unsat
+independent-pair repair eigenvalues 2 x 6, 0 x 10
+weak neutral harmonic common twist only unsat
+relative sign sat
+  [('x', '1'), ('y', '-1')]
+Poisson indistinguishable sat
+  [('x', '3'), ('y', '10'), ('z', '5')]
+absolute tick extra standard unsat
+subdivision sat
+  [('x', '1'), ('y', '2'), ('z', '2')]
+coefficient sign exclusion unsat
+diagonal leakage unsat
+two independent changes escape common condition sat
+  [('a', '1'), ('b', '1'), ('c', '1'), ('d', '-1')]
+repeated class pair obstruction unsat
+same calibration implies unequal responses unsat
+no common positive relative signs unsat
+one sign alone inconclusive sat
+  [('a', '0'), ('b', '-16'), ('u', '1'), ('v', '1')]
+filter positivity unsat
+unremoved rate ambiguity sat
+  [('a', '3'), ('b', '10'), ('c', '6'), ('d', '5')]
+same length hidden resolution unsat
+possible oriented transformed labels [(2, 3, 0, 1), (2, 3, 1, 0), (3, 2, 0, 1), (3, 2, 1, 0)] [(1, 0, 3, 2), (1, 2, 3, 0), (3, 0, 1, 2), (3, 2, 1, 0)] [(1, 0, 3, 2), (1, 3, 0, 2), (2, 0, 3, 1), (2, 3, 0, 1)]
+scalar original 1 primitive pairs 1
+mixed original -1/3 primitive pairs 1/3
+plus original 8/3 primitive pairs 8/3
+cross original -4/3 primitive pairs 4/3
+two-time antisymmetry forces proportional maps unsat
+N 8 heights 1 3 stars 2047 permutations 24 hash e8d4f9c1fa5f728aaefc99360808163d0640bd3682ffc6c9d6cf9ba38371de9f
+N 12 heights 1 3 stars 10367 permutations 24 hash 2400224e7122c24ca7652bb194626a1c2731f03fb9d632a94c3410ae590c82b1
+N 12 heights 1 5 stars 10367 permutations 24 hash 2badb337ab218b5c1649a1cca6f6644f86a65d33c05397203ea6be3321c40122
+N 12 heights 3 5 stars 10367 permutations 24 hash f07422cea5cca54b1398fa1029e0988f8ca9ac6e27d8249f207cb2a75a64e3fa
+N 16 heights 1 3 stars 32767 permutations 24 hash 34dca15464d65bbff3d8b4df92856f3ecc56ae651d803ec40d1b5079c23e2274
+N 16 heights 1 5 stars 32767 permutations 24 hash d8fc330f0a3c5eec72a617ad9a6c7e545914b2049a4409fbffc7d081b2027cbb
+N 16 heights 1 7 stars 32767 permutations 24 hash 2caa2793d252ef5421eb7703492644365036b309b26e034eebfabb807867dd84
+N 16 heights 3 5 stars 32767 permutations 24 hash ede5fab02efb3dca7859d47b3326aabd9a00e2888101dbd7210f55b866ca7518
+N 16 heights 3 7 stars 32767 permutations 24 hash 074678c27f98e2234ecd8dae7c475b9dad05af72fa20d2437cfe4a80615754e2
+N 16 heights 5 7 stars 32767 permutations 24 hash ad99d10db74c60d605a4fd96e6339ba64ea10ad7c5f0be45a5044f0562993225
+repeated-edge Laplacian 737280 private doubled star 1/75
+N 4 states 30 30 stars 68 class marks [28, 28, 32, 32] [32, 32, 28, 28] cross filled, both diagonals excluded
+N 12 states 2430 2430 stars 5508 class marks [2376, 2376, 2484, 2484] [2484, 2484, 2376, 2376] cross filled, both diagonals excluded
+N 20 states 18750 18750 stars 42500 class marks [18500, 18500, 19000, 19000] [19000, 19000, 18500, 18500] cross filled, both diagonals excluded
+one-lift path (0, 1) (2, 3) 3
+one-lift path (0, 2) (1, 3) 21
+one-lift path (0, 3) (1, 2) 21
+complementary chord incidences [(0, 48), (4, 144)]
+VVVDE placements 49828331520 core 1326 term 2610266374144/5859375 ratio 139264/675
+VVVZ placements 6228541440 core 2106 term 172738215936/1953125 ratio 1024/25
+VVSSD placements 16986931200 core -276 term -3087007744/390625 ratio -23552/6435
+VSSTT placements 972029952 core 0 term 0 ratio 0
+VVSTX placements 1868562432 core 408 term 3137339392/9765625 ratio 2176/14625
+VVVXX placements 424673280 core 0 term 0 ratio 0
+Z0 168689664/78125 direct 3128481021952/5859375 other -74037854208/9765625 Z4 15420291547136/29296875 Z4/Z0 117647488/482625
+[[192   0   0   0   0   0   0   0]
+ [  0   0   0   0   0   0   0   0]
+ [  0   0   0   0   0   0   0   0]
+ [  0   0   0   0   0   0   0   0]
+ [  0   0   0   0 192   0   0   0]
+ [  0   0   0   0   0   0   0   0]
+ [  0   0   0   0   0   0   0   0]
+ [  0   0   0   0   0   0   0   0]]
+Haar identification for all linear and conjugate entries verified
+per permitted lift 1/75
+angular identity unsat
+independent lift rival sat
+lift mismatch at remaining partners unsat
+consistent lift witness sat
+centers oooo ccoo ccoo oocc oocc
+(0, 0) [(-4, 16), (0, 61), (12, 4)] -16
+(0, 1) [(0, 77), (4, 4)] 16
+(1, 0) [(0, 77), (4, 4)] 16
+(1, 1) [(-4, 16), (0, 61), (12, 4)] -16
+total 0
+centers oooo oooo ccoo oocc cccc
+(0, 0) [(0, 75), (18, 2), (42, 4)] 204
+(1, 1) [(0, 75), (18, 2), (42, 4)] 204
+total 408
+centers oooo oooo oooo cccc cccc
+(0, 0) [(0, 81)] 0
+(1, 1) [(0, 81)] 0
+total 0
+centers oooo oooo ccoo ccoo oo..
+(0, None) [(-18, 8), (-12, 16), (0, 291), (18, 8), (54, 1)] -138
+(1, None) [(-18, 8), (-12, 16), (0, 291), (18, 8), (54, 1)] -138
+total -276
+centers oooo oooo oooo oo.. ..oo
+(None, None) [(0, 1206), (4, 48), (9, 24), (36, 12), (81, 6)] 1326
+total 1326
+centers oooo oooo oooo oooo
+(None, None) [(0, 1206), (9, 72), (81, 18)] 2106
+total 2106
+partition 0 1 2 3 complementary pair multiplicities [(4, 48)]
+partition 0 2 1 3 complementary pair multiplicities [(4, 48)]
+partition 0 3 1 2 complementary pair multiplicities [(4, 48)]
+before ordinary backgrounds 9216 101376 1843200 202752
+one four-curvature scaled numerator 209876932362240 relative 1024/25
+two direct scaled numerator 1057157881528320 relative 139264/675
+one direct two mixed scaled numerator -18753572044800 relative -23552/6435
+one shared two mixed scaled numerator 762373472256 relative 2176/14625
+sum 1249043615318016 absolute 15420291547136/29296875 relative 117647488/482625
+((0, 1), (2, 3)) I iZ iY iX 30 -6 -6 -6 Haar 3
+((0, 2), (1, 3)) I iZ iY iX 30 18 18 18 Haar 21
+((0, 3), (1, 2)) I iZ iY iX 30 18 18 18 Haar 21
+n 4 order 4 class words 18 budget 8155526915915877284052992/5859375
+n 4 order 8 class words 7770 budget 10444591946794627725974224194519433216/87890625
+n 4 order 12 class words 8734572 budget 12447090420084875279925313044353703459765738274816/6103515625
+n 4 order 16 class words 7060572090 budget 280600389162357532952350946344900934340745508574358218473472/30517578125
+Z4/Z0 [243.765838901839 +/- 9.82e-14] coherent relative to direct [0.0141994508558926 +/- 2.64e-17]
+q 10 tail/anchor [46.23854749 +/- 1.20e-9] derivative error/Q [4.203513433e+11 +/- 45.1]
+q 11 tail/anchor [0.1780059059 +/- 2.0e-14] derivative error/Q [2.570532186e+10 +/- 2.38]
+q 13 tail/anchor [2.713517256e-6 +/- 4.97e-16] derivative error/Q [100265227.0 +/- 0.0191]
+q 19 tail/anchor [9.640313137e-21 +/- 8.46e-32] derivative error/Q [5.976239079 +/- 1.53e-11]
+q 20 tail/anchor [3.765747319e-23 +/- 1.73e-33] derivative error/Q [0.3735149424 +/- 3.84e-11]
+scaled enclosure q 11 [1774.87241656 +/- 5.09e-10] [2543.58298187 +/- 4.28e-10]
+finite t exponent 70
+scaled enclosure q 11 [1575.89253280 +/- 2.03e-9] [2742.56286563 +/- 1.95e-9]
+monotone exponent 20 derivative lower [329747.873708 +/- 4.73e-7]
+test delta from anchor at k=2^-m [3.54072107359e-19 +/- 8.78e-32] [5.16694225754e-19 +/- 1.67e-31]
+wedge {-1: 3, 1: 3} reflected spectrum {-I: 3, I: 3} symmetric part rank 0
+1|3 {-1: 4, 1: 4}
+2|2 skew completion {-1: 6, 1: 6}
+two-form vs triangle {-1: 6, 1: 6}
+positive hopping {1: 4}
+volume square 24 star 1/75 one-axis 6
+relative harmonic at side 4, unnormalized convention 2048/625
+ordered plus square 48 star 2/75 one-axis 12
+relative harmonic at side 4, unnormalized convention 8192/625
+ordered minus square 48 star 2/75 one-axis 12
+relative harmonic at side 4, unnormalized convention 8192/625
+K=0 normalized old sites 128 monomer-pair single coefficient ratio 1 four-mark ratio 1
+K=0 normalized old sites 2048 monomer-pair single coefficient ratio 1 four-mark ratio 1
+K=0 normalized old sites 10368 monomer-pair single coefficient ratio 1 four-mark ratio 1
+self-dual real reflection closed unsat
+compensated spatial reflection plus subspace possible sat
+  [('x', '1'), ('y', '1')]
+volume interference unsat
+hopping PSD unsat
+unequal positive coefficients allowed by sign alone sat
+  [('x', '1'), ('y', '2')]
+area multiplicities [(0, 496), (1, 256), (2, 768), (3, 512), (4, 704), (6, 768), (8, 192), (9, 256), (12, 128), (16, 16)]
+volume multiplicities [(0, 721), (1, 64), (2, 288), (3, 192), (4, 480), (6, 576), (8, 360), (9, 192), (12, 528), (16, 120), (18, 288), (24, 144), (27, 64), (32, 18), (36, 48), (48, 12), (64, 1)]
+normalized infinite-temperature plus and cross norms 2 2
+zero volume admitted sat
+  [('u', '0'), ('x', '1'), ('y', '1')]
+formal ratio [1.449291960933608 +/- 3.47e-16]
+effective |Lb|=1/1 ratio [1.4492919609336 +/- 7.66e-15] conditional Fisher [0.189647403760 +/- 3.18e-13]
+effective |Lb|=1/4 ratio [0.20093981417696 +/- 1.49e-15] conditional Fisher [513.223399901 +/- 2.90e-10]
+effective |Lb|=1/8 ratio [0.14045090278655 +/- 2.50e-15] conditional Fisher [2150.16750513 +/- 4.51e-9]
+absolute N=8 over N=4 leading ratios 1/625 1/10000
+four-particle 120V nonzeros 2376 Frobenius square 73728
+energy/h -2 rank per spin 1
+energy/h 0 rank per spin 3
+energy/h 2 rank per spin 1
+plus mean 0 weights gap/h 0,2,4 [0, 1/4, 0]
+cross mean 1/4 weights gap/h 0,2,4 [1/16, 1/8, 1/16]
+rays 4 force rank 4 balanced dimension 0 stress rank 0 joint kernel 0
+4 plus unsat
+4 cross unsat
+rays 8 force rank 4 balanced dimension 4 stress rank 4 joint kernel 0
+8 plus sat
+8 cross unsat
+rays 24 force rank 4 balanced dimension 20 stress rank 10 joint kernel 10
+24 plus sat
+24 cross sat
+equal unit tensions give 12 I
+period 4 sites 128 scale 1 0 matched directed edges 3072
+period 4 sites 128 scale 0 1 matched directed edges 3072
+period 4 sites 128 scale 2 -3 matched directed edges 3072
+period 6 sites 648 scale 1 0 matched directed edges 15552
+period 6 sites 648 scale 0 1 matched directed edges 15552
+period 6 sites 648 scale 2 -3 matched directed edges 15552
+period 8 sites 2048 scale 1 0 matched directed edges 49152
+period 8 sites 2048 scale 0 1 matched directed edges 49152
+period 8 sites 2048 scale 2 -3 matched directed edges 49152
+single shared bond forces (1, 1, 0, 0) (-1, -1, 0, 0)
+nonnegative cross at zero trace unsat
+axis old counterexample at integer unsat
+axis half-step old survivor unsat
+axis quarter-step integral image unsat
+diagonal old counterexample unsat
+involutive half-period shift N six sat
+involutive odd shift N multiple four unsat
+site touching plane (-,0,+) [((0, 1, 4), 64), ((0, 2, 3), 48), ((0, 3, 2), 32), ((0, 4, 1), 40), ((1, 4, 0), 40), ((2, 3, 0), 32), ((3, 2, 0), 48), ((4, 1, 0), 64)]
+strict crossings (center side; tip counts) []
+sampled reverse signs []
+half touching plane (-,0,+) [((0, 1, 4), 8), ((1, 0, 4), 32), ((1, 1, 3), 32), ((2, 1, 2), 48), ((3, 1, 1), 32), ((4, 0, 1), 32), ((4, 1, 0), 8)]
+strict crossings (center side; tip counts) [((-1, 3, 0, 1), 32), ((0, 1, 0, 3), 32), ((0, 2, 0, 2), 48), ((0, 3, 0, 1), 32), ((1, 1, 0, 3), 32)]
+sampled reverse signs [(('R', -1), 2400), (('R', 1), 1344), (('V', -1), 304), (('V', 1), 384)]
+quarter touching plane (-,0,+) [((1, 0, 4), 64), ((2, 0, 3), 48), ((3, 0, 2), 32), ((4, 0, 1), 40)]
+strict crossings (center side; tip counts) [((-1, 3, 0, 1), 32), ((1, 1, 0, 3), 64), ((1, 2, 0, 2), 48), ((1, 3, 0, 1), 32), ((1, 4, 0, 0), 8)]
+sampled reverse signs [(('R', -1), 2016), (('R', 1), 864), (('V', -1), 256), (('V', 1), 192)]
+diagonal touching plane (-,0,+) [((0, 1, 4), 96), ((0, 2, 3), 48), ((0, 3, 2), 48), ((1, 3, 1), 96), ((2, 3, 0), 48), ((3, 2, 0), 48), ((4, 1, 0), 96)]
+strict crossings (center side; tip counts) [((0, 1, 2, 1), 96)]
+sampled reverse signs [(('R', -1), 1200), (('R', 1), 624), (('V', -1), 128), (('V', 1), 128)]
+straddling terms (kind, root side, fermion counts) [(('R', -1, (2, 1, 1)), 288), (('R', -1, (2, 2, 0)), 288), (('R', 0, (0, 3, 1)), 576), (('R', 0, (0, 4, 0)), 288), (('R', 0, (1, 2, 1)), 288), (('R', 0, (1, 3, 0)), 576), (('R', 1, (0, 2, 2)), 288), (('R', 1, (1, 1, 2)), 288), (('V', -1, (4, 3, 1)), 96), (('V', 0, (1, 6, 1)), 288), (('V', 1, (1, 3, 4)), 96)]
+bare mass 1 moments 4 12 det -4
+bare mass 3/2 moments 8/3 16/3 det -16/9
+bare mass -2 moments -2 3 det -1
+mass moment determinant 7962624 zero-mass antidiagonal 24
+LAW-0286 replay passed

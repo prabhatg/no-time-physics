@@ -1,0 +1,23 @@
+axis old counterexample at integer unsat
+axis half-step old survivor unsat
+axis quarter-step integral image unsat
+diagonal old counterexample unsat
+involutive half-period shift N six sat
+involutive odd shift N multiple four unsat
+site touching plane (-,0,+) [((0, 1, 4), 64), ((0, 2, 3), 48), ((0, 3, 2), 32), ((0, 4, 1), 40), ((1, 4, 0), 40), ((2, 3, 0), 32), ((3, 2, 0), 48), ((4, 1, 0), 64)]
+strict crossings (center side; tip counts) []
+sampled reverse signs []
+half touching plane (-,0,+) [((0, 1, 4), 8), ((1, 0, 4), 32), ((1, 1, 3), 32), ((2, 1, 2), 48), ((3, 1, 1), 32), ((4, 0, 1), 32), ((4, 1, 0), 8)]
+strict crossings (center side; tip counts) [((-1, 3, 0, 1), 32), ((0, 1, 0, 3), 32), ((0, 2, 0, 2), 48), ((0, 3, 0, 1), 32), ((1, 1, 0, 3), 32)]
+sampled reverse signs [(('R', -1), 2400), (('R', 1), 1344), (('V', -1), 304), (('V', 1), 384)]
+quarter touching plane (-,0,+) [((1, 0, 4), 64), ((2, 0, 3), 48), ((3, 0, 2), 32), ((4, 0, 1), 40)]
+strict crossings (center side; tip counts) [((-1, 3, 0, 1), 32), ((1, 1, 0, 3), 64), ((1, 2, 0, 2), 48), ((1, 3, 0, 1), 32), ((1, 4, 0, 0), 8)]
+sampled reverse signs [(('R', -1), 2016), (('R', 1), 864), (('V', -1), 256), (('V', 1), 192)]
+diagonal touching plane (-,0,+) [((0, 1, 4), 96), ((0, 2, 3), 48), ((0, 3, 2), 48), ((1, 3, 1), 96), ((2, 3, 0), 48), ((3, 2, 0), 48), ((4, 1, 0), 96)]
+strict crossings (center side; tip counts) [((0, 1, 2, 1), 96)]
+sampled reverse signs [(('R', -1), 1200), (('R', 1), 624), (('V', -1), 128), (('V', 1), 128)]
+straddling terms (kind, root side, fermion counts) [(('R', -1, (2, 1, 1)), 288), (('R', -1, (2, 2, 0)), 288), (('R', 0, (0, 3, 1)), 576), (('R', 0, (0, 4, 0)), 288), (('R', 0, (1, 2, 1)), 288), (('R', 0, (1, 3, 0)), 576), (('R', 1, (0, 2, 2)), 288), (('R', 1, (1, 1, 2)), 288), (('V', -1, (4, 3, 1)), 96), (('V', 0, (1, 6, 1)), 288), (('V', 1, (1, 3, 4)), 96)]
+bare mass 1 moments 4 12 det -4
+bare mass 3/2 moments 8/3 16/3 det -16/9
+bare mass -2 moments -2 3 det -1
+mass moment determinant 7962624 zero-mass antidiagonal 24
