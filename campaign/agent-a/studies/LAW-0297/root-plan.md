@@ -1,0 +1,3 @@
+# Root-normal revision after the first counterexample
+
+The coordinate test fails. The other normal has a different highest harmonic and the reviewer has identified a branch obstruction below r=√2. Before testing further I now predict a positive root-normal region for r>√2 at small ρ. Test r=2 and ρ=1/10 first, widen or move if necessary. Seek a sign certificate T<0 at some real X>1 with N>0 and analogously X<−1 with N<0 throughout the tangential momentum cube, then prove the complete pole and cut signs. Try exact rational Bernstein subdivision. Record any failing benchmarks. Challenge the positive candidate by static gauge phases or a magnetic background and compare the two reflection choices as an emergence test. This is a revised prediction, not the original forecast.

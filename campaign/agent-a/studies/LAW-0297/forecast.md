@@ -1,0 +1,7 @@
+# LAW-0297 targets
+
+Parent PR #631 and main 19af31fb, B #630 and #629 checked before starting. Full parent archive replay passed. No newer review at launch. Keep checking.
+
+Use D4 coordinates with unit a, vectors of even integer sum and site reflections normal to e0 or e0+e1. Test the free massless overlap of LAW-0296 with r>0, 0<ρ<2r. The mathematical reviewer already has a negative coordinate-normal witness at spatial (π/2,π/2,π/2). Verify it independently at r=ρ=1 by an interval and derive a second test for the root normal. Predict failure there too, but allow a restricted positive parameter region. Check poles, cuts and physical neutral bilinears, not just a scalar denominator. Challenge the diagnosis with a positive hypercubic or continuum control.
+
+Construct a competing single-species Ginsparg–Wilson covariance using compact radial smearing of a continuum Dirac field, plus a contact α>0. The physical reviewer predicts exact smearing independence off site by harmonicity, exponential locality of the action and site positivity for both normals. Try to remove the assumed continuum by a purely discrete construction or expose which assumptions remain. Test a gauge or interacting extension and a detector that can tell the proposals apart. Preserve independent time and length checks, all eleven sectors, U reference, E prior, A optional, 3 GeV imposed and four thresholds fitted. Use 2p penalties at equal likelihood and keep the manuscript on hold.
