@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 348" width="960" height="348">
+<title>Six orders with three interior points. Two have a loop invisible to any four-edge action.</title>
+<rect width="960" height="348" fill="#f4f6f8"/>
+<text x="480" y="34" text-anchor="middle" fill="#193348" font-family="sans-serif" font-size="24">Which loops does a diamond action see?</text>
+<text x="480" y="60" text-anchor="middle" fill="#193348" font-family="sans-serif" font-size="15">Three interior events in increasing first null rank. The labels give the second rank.</text>
+<path d="M 80 252 L 80 210" stroke="#006862" stroke-width="3"/>
+<path d="M 80 210 L 80 168" stroke="#006862" stroke-width="3"/>
+<path d="M 80 168 L 80 126" stroke="#006862" stroke-width="3"/>
+<path d="M 80 126 L 80 84" stroke="#006862" stroke-width="3"/>
+<circle cx="80" cy="252" r="5" fill="#193348"/>
+<circle cx="80" cy="210" r="5" fill="#193348"/>
+<circle cx="80" cy="168" r="5" fill="#193348"/>
+<circle cx="80" cy="126" r="5" fill="#193348"/>
+<circle cx="80" cy="84" r="5" fill="#193348"/>
+<text x="80" y="286" text-anchor="middle" fill="#193348" font-family="sans-serif" font-size="19">123</text>
+<text x="80" y="309" text-anchor="middle" fill="#006862" font-family="sans-serif" font-size="16">No loop</text>
+<path d="M 240 252 L 240 210" stroke="#006862" stroke-width="3"/>
+<path d="M 240 210 L 213 147" stroke="#006862" stroke-width="3"/>
+<path d="M 240 210 L 267 147" stroke="#006862" stroke-width="3"/>
+<path d="M 213 147 L 240 84" stroke="#006862" stroke-width="3"/>
+<path d="M 267 147 L 240 84" stroke="#006862" stroke-width="3"/>
+<circle cx="240" cy="252" r="5" fill="#193348"/>
+<circle cx="240" cy="210" r="5" fill="#193348"/>
+<circle cx="213" cy="147" r="5" fill="#193348"/>
+<circle cx="267" cy="147" r="5" fill="#193348"/>
+<circle cx="240" cy="84" r="5" fill="#193348"/>
+<text x="240" y="286" text-anchor="middle" fill="#193348" font-family="sans-serif" font-size="19">132</text>
+<text x="240" y="309" text-anchor="middle" fill="#006862" font-family="sans-serif" font-size="16">1 face</text>
+<path d="M 400 252 L 373 189" stroke="#006862" stroke-width="3"/>
+<path d="M 400 252 L 427 189" stroke="#006862" stroke-width="3"/>
+<path d="M 373 189 L 400 126" stroke="#006862" stroke-width="3"/>
+<path d="M 427 189 L 400 126" stroke="#006862" stroke-width="3"/>
+<path d="M 400 126 L 400 84" stroke="#006862" stroke-width="3"/>
+<circle cx="400" cy="252" r="5" fill="#193348"/>
+<circle cx="373" cy="189" r="5" fill="#193348"/>
+<circle cx="427" cy="189" r="5" fill="#193348"/>
+<circle cx="400" cy="126" r="5" fill="#193348"/>
+<circle cx="400" cy="84" r="5" fill="#193348"/>
+<text x="400" y="286" text-anchor="middle" fill="#193348" font-family="sans-serif" font-size="19">213</text>
+<text x="400" y="309" text-anchor="middle" fill="#006862" font-family="sans-serif" font-size="16">1 face</text>
+<path d="M 560 252 L 533 189" stroke="#b33816" stroke-width="3"/>
+<path d="M 560 252 L 614 168" stroke="#b33816" stroke-width="3"/>
+<path d="M 533 189 L 533 147" stroke="#b33816" stroke-width="3"/>
+<path d="M 533 147 L 560 84" stroke="#b33816" stroke-width="3"/>
+<path d="M 614 168 L 560 84" stroke="#b33816" stroke-width="3"/>
+<circle cx="560" cy="252" r="5" fill="#193348"/>
+<circle cx="533" cy="189" r="5" fill="#193348"/>
+<circle cx="533" cy="147" r="5" fill="#193348"/>
+<circle cx="614" cy="168" r="5" fill="#193348"/>
+<circle cx="560" cy="84" r="5" fill="#193348"/>
+<text x="560" y="286" text-anchor="middle" fill="#193348" font-family="sans-serif" font-size="19">231</text>
+<text x="560" y="309" text-anchor="middle" fill="#b33816" font-family="sans-serif" font-size="16">Unseen loop</text>
+<path d="M 720 252 L 666 168" stroke="#b33816" stroke-width="3"/>
+<path d="M 720 252 L 747 189" stroke="#b33816" stroke-width="3"/>
+<path d="M 666 168 L 720 84" stroke="#b33816" stroke-width="3"/>
+<path d="M 747 189 L 747 147" stroke="#b33816" stroke-width="3"/>
+<path d="M 747 147 L 720 84" stroke="#b33816" stroke-width="3"/>
+<circle cx="720" cy="252" r="5" fill="#193348"/>
+<circle cx="666" cy="168" r="5" fill="#193348"/>
+<circle cx="747" cy="189" r="5" fill="#193348"/>
+<circle cx="747" cy="147" r="5" fill="#193348"/>
+<circle cx="720" cy="84" r="5" fill="#193348"/>
+<text x="720" y="286" text-anchor="middle" fill="#193348" font-family="sans-serif" font-size="19">312</text>
+<text x="720" y="309" text-anchor="middle" fill="#b33816" font-family="sans-serif" font-size="16">Unseen loop</text>
+<path d="M 880 252 L 826 168" stroke="#006862" stroke-width="3"/>
+<path d="M 880 252 L 880 168" stroke="#006862" stroke-width="3"/>
+<path d="M 880 252 L 934 168" stroke="#006862" stroke-width="3"/>
+<path d="M 826 168 L 880 84" stroke="#006862" stroke-width="3"/>
+<path d="M 880 168 L 880 84" stroke="#006862" stroke-width="3"/>
+<path d="M 934 168 L 880 84" stroke="#006862" stroke-width="3"/>
+<circle cx="880" cy="252" r="5" fill="#193348"/>
+<circle cx="826" cy="168" r="5" fill="#193348"/>
+<circle cx="880" cy="168" r="5" fill="#193348"/>
+<circle cx="934" cy="168" r="5" fill="#193348"/>
+<circle cx="880" cy="84" r="5" fill="#193348"/>
+<text x="880" y="286" text-anchor="middle" fill="#193348" font-family="sans-serif" font-size="19">321</text>
+<text x="880" y="309" text-anchor="middle" fill="#006862" font-family="sans-serif" font-size="16">3 faces</text>
+<text x="480" y="337" text-anchor="middle" fill="#193348" font-family="sans-serif" font-size="15">The two five-edge loops have zero Haar mean, even at arbitrarily strong plaquette weight.</text>
+</svg>
