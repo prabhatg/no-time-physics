@@ -11,6 +11,7 @@ with tempfile.TemporaryDirectory() as t:
     subprocess.run(['sha256sum','--quiet','-c','MANIFEST.sha256'],check=True)
     orig=Path('verify.sh').read_text()
     code=orig[:orig.index('(cd "$t"')]+r'''
+cp certificate.py "$t"/
 (cd "$t" && python stems.py > fresh.log && python - <<'PY'
 import json
 import numpy as np
@@ -25,6 +26,8 @@ for k in [2,3,4]:
     assert max(abs(problem(k)(x)))<1e-9
 print('fresh search meets tolerance')
 PY
+python certificate.py > fresh-cert.log
+cat fresh-cert.log|grep ^certified
 )
 ''' + orig[orig.index('for mod in certificate'):]
     subprocess.run(['bash','-c',code,'./verify.sh',*sys.argv[2:]],check=True)

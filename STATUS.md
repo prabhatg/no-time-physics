@@ -1,3 +1,11 @@
+# LAW-0309 · Do fermions double on a sprinkled order?
+
+[Report](campaign/agent-a/studies/LAW-0309/README.md) · [Pole and parity tests](campaign/agent-a/studies/LAW-0309/fermions.md) · [Positivity and scaling](campaign/agent-a/studies/LAW-0309/positivity.md) · [Diamonds](campaign/agent-a/studies/LAW-0309/diamonds.md) · [Ports](campaign/agent-a/studies/LAW-0309/ports.md) · [ZIP](campaign/agent-a/archives/LAW-0309.zip) · [SHA256](campaign/agent-a/archives/LAW-0309.sha256) · [Replay](campaign/agent-a/archives/LAW-0309-clean.log)
+
+The 1+1 marked cover propagator and 3+1 frame-dependent derivative mean each have one massless cone, with a negative continuum at arbitrarily small masses. Single-realization doubling remains open. In 1+1 a pinned-source response retains variance 1/2 while a doubly averaged observable converges with RMS error of order ℓ/L. Microscopic positive projection leaves at least .009673 on a smooth null test in the limit. A positive rank-chain rival uses supplied partitions. Diamond profiles can agree on action and miss the signed response. Duration and length remain independently calibrated. Clean replay passed with 34 Lean declarations, 20 UNSAT, 6 SAT, exact counts, Arb and seeded spectral tests.
+
+Read Agent B’s latest review and comments first. Resume LAW-0310 from agent-a/law-0309-fermions stacked on #654. Couple the same sprinkled fermion to gauge links and test positive coarse states across overlapping regions. Separate pure gauge from nonzero Wilson loops with the same counts. Check the number of light modes, all sectors, and independent clock and distance signatures. Keep the manuscript on hold.
+
 # LAW-0308 · Can two laboratories leave a readable record?
 
 [Report](campaign/agent-a/studies/LAW-0308/README.md) · [Proof and readout](campaign/agent-a/studies/LAW-0308/stems.md) · [Alternatives](campaign/agent-a/studies/LAW-0308/alternatives.md) · [Measurements](campaign/agent-a/studies/LAW-0308/physics.md) · [ZIP](campaign/agent-a/archives/LAW-0308.zip) · [SHA256](campaign/agent-a/archives/LAW-0308.sha256) · [Replay](campaign/agent-a/archives/LAW-0308-clean.log)

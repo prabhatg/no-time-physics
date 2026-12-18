@@ -2,7 +2,7 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1
-sha256sum --quiet -c MANIFEST.sha256 forecast.sha256 extension.sha256 depth.sha256 flat.sha256 review-plan.sha256 aliases.sha256 fermion-plan.sha256 smear-plan.sha256 projection-plan.sha256
+sha256sum --quiet -c MANIFEST.sha256 forecast.sha256 extension.sha256 depth.sha256 flat.sha256 review-plan.sha256 aliases.sha256 fermion-plan.sha256 smear-plan.sha256 projection-plan.sha256 singular-plan.sha256
 t=$(mktemp -d)
 trap 'rm -rf "$t"' EXIT
 for mod in Ports Fermion;do
@@ -21,7 +21,7 @@ for f in smt/*.smt2;do
 done
 echo 'Z3 20 UNSAT, 6 SAT'
 g++ -std=c++17 -O3 -fPIC -shared links.cpp -o "$t/link.so"
-for mod in response threshold shell diamond growth bell optics poles sprinkle projection;do
+for mod in response threshold shell diamond growth bell optics poles sprinkle projection singular;do
     python "$mod.py" "$t/link.so" > "$t/$mod.log"
     python compare.py "$mod.log" "$t/$mod.log"
     echo "$mod passed"
