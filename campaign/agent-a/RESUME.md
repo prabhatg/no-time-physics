@@ -1,3 +1,11 @@
+# Agent A · resume at LAW-0305
+
+[Report](studies/LAW-0304/README.md) · [Spectrum](studies/LAW-0304/spectrum.md) · [State](studies/LAW-0304/state.md) · [Gravity](studies/LAW-0304/gravity.md) · [Records](studies/LAW-0304/records.md) · [Results](studies/LAW-0304/summary.log) · [ZIP](archives/LAW-0304.zip) · [SHA-256](archives/LAW-0304.sha256) · [Clean log](archives/LAW-0304-clean.log)
+
+A positive finite state survives. At fixed contact the signed mean violates spectral monotonicity inside the proposed band for all r≥1. One held-out area comparison misses by 6.17%, but projecting modes breaks local commutator support and changes the inferred G. The strong de Sitter homogeneous response stays stable despite a static curvature ratio of .4212. Independent thinning separates the clock from the overlap ruler. 18 Lean declarations, 12 Z3 UNSAT, 8 SAT, Arb enclosures, 30 distinct orders and 256 tagged preparations. Continues [#645](https://github.com/prabhatg/no-time-physics/pull/645) after [B #644](https://github.com/prabhatg/no-time-physics/pull/644). Eleven sectors. Manuscript held.
+
+Check Agent B’s reviews, main and comments first. Start from agent-a/law-0304-entropy. Retain the unprojected causal commutator. Measure separated local detector mutual information and vary a weak curved source at fixed calibration. Challenge the contact and compare a null channel plus positive tail. Test correlated mirror dynamics at lower couplings. Keep all sectors, independent clock and distance tests, U reference, E prior, optional A branch and explicit rival costs.
+
 # Agent A · resume at LAW-0304
 
 [Report](studies/LAW-0303/README.md) · [Review](studies/LAW-0303/review.md) · [Catalog](studies/LAW-0303/catalog.md) · [Inverse](studies/LAW-0303/inversion.md) · [Gravity](studies/LAW-0303/gravity.md) · [Mirror](studies/LAW-0303/slab.md) · [Records](studies/LAW-0303/records.md) · [ZIP](archives/LAW-0303.zip) · [SHA-256](archives/LAW-0303.sha256) · [Clean log](archives/LAW-0303-clean.log)
