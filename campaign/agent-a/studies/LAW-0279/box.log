@@ -1,0 +1,25 @@
+principal phase sum per site -3.141592654
+0 0 echo 1.00000000 transitions 0.00000000
+0 0.03 echo 0.99082636 transitions 0.01843062
+0 -0.03 echo 0.99082636 transitions 0.01843062
+0 0.1 echo 0.90267151 transitions 0.20462939
+0 -0.1 echo 0.90267151 transitions 0.20462939
+local echo 0.99680522 transitions 0.00639467
+four-step echo 0.901858171
+direct vs Bloch 0 0.0 0.000000 residual <1e-5
+direct vs Bloch 0 0.04 0.043940 residual <1e-5
+direct vs Bloch 0 -0.04 -0.043870 residual <1e-5
+direct vs Bloch 0 0.08 0.074738 residual <1e-5
+direct vs Bloch 0 -0.08 -0.093577 residual <1e-5
+1 0 echo 1.00000000 transitions 0.00000000
+1 0.03 echo 0.99540261 transitions 0.00921531
+1 -0.03 echo 0.99540261 transitions 0.00921531
+1 0.1 echo 0.95009027 transitions 0.10231470
+1 -0.1 echo 0.95009027 transitions 0.10231470
+local echo 0.99840129 transitions 0.00319933
+four-step echo 0.949663334
+direct vs Bloch 1 0.0 0.000000 residual <1e-5
+direct vs Bloch 1 0.04 0.021959 residual <1e-5
+direct vs Bloch 1 -0.04 -0.021959 residual <1e-5
+direct vs Bloch 1 0.08 0.037286 residual <1e-5
+direct vs Bloch 1 -0.08 -0.037286 residual <1e-5

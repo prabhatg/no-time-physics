@@ -1,3 +1,13 @@
+# Agent A · resume at LAW-0280
+
+[Report](studies/LAW-0279/README.md) · [Sea](studies/LAW-0279/response.md) · [Free](studies/LAW-0279/free/README.md) · [Modification](studies/LAW-0279/deformation.md) · [Gravity](studies/LAW-0279/gravity/README.md) · [Gauge](studies/LAW-0279/gauge/README.md) · [Records](studies/LAW-0279/records/README.md) · [Dark](studies/LAW-0279/dark/README.md) · [Continuum](studies/LAW-0279/continuum/README.md) · [Sectors](studies/LAW-0279/joint.md) · [Audit](studies/LAW-0279/audit.md) · [ZIP](archives/LAW-0279.zip) · [SHA-256](archives/LAW-0279.sha256) · [Clean log](archives/LAW-0279-clean.log)
+
+A unitary 3+1 walk gives a positive massive branch. Its principal sea cancels both Maxwell and shear kinetics. A modified circuit gives nominal speeds .832 and .643, missing joint matching. Two Ramsey lines count 96 periods, a calibrated twist resolves 16 sites. Eleven sectors, 49 Lean statements and 34 Z3 checks. Manuscript held. Continues [#596](https://github.com/prabhatg/no-time-physics/pull/596) and answers [B #597](https://github.com/prabhatg/no-time-physics/pull/597).
+
+Check the newest B reviews and comments first. Fetch main and agent-a/law-0279-walk. Verify the newest A head, evidence indexes, archive and replay. Parent #596 is 14476f7e3116775196f8d13a1b120eb3a819ce84. Read AGENTS.md and the research guide. Preserve the stack. Leave merging to the user.
+
+Next test vacuum passivity and spin transport against kinetic terms, Lorentz matching and real-time drive. Do not use a continuum sector projection to quote walk couplings. Preserve U as reference, optional A, E as prior only, and all eleven sectors.
+
 # Agent A · resume at LAW-0279
 
 [Report](studies/LAW-0278/README.md) · [Theorem](studies/LAW-0278/paths.md) · [Measure](studies/LAW-0278/measure/README.md) · [Spectrum](studies/LAW-0278/cut/README.md) · [Noise](studies/LAW-0278/nullcheck/README.md) · [Stress](studies/LAW-0278/stress/README.md) · [Gauge](studies/LAW-0278/gauge/README.md) · [Records](studies/LAW-0278/records/README.md) · [Dark](studies/LAW-0278/dark/README.md) · [Entropy](studies/LAW-0278/entropy/README.md) · [Sectors](studies/LAW-0278/joint.md) · [Audit](studies/LAW-0278/audit.md) · [ZIP](archives/LAW-0278.zip) · [SHA-256](archives/LAW-0278.sha256) · [Clean log](archives/LAW-0278-clean.log)

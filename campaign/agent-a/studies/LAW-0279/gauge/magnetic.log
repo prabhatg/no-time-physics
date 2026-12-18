@@ -1,0 +1,15 @@
+box, abs(curvature) at unit coupling 4 [1.40000000000 +/- 3e-16]
+box, abs(curvature) at unit coupling 8 [1.32979369059 +/- 4.52e-12]
+box, abs(curvature) at unit coupling 16 [1.32871903429 +/- 4.11e-12]
+box, abs(curvature) at unit coupling 32 [1.32871785985 +/- 2.26e-12]
+infinite abs(curvature) [1.3287178598416073 +/- 3.97e-17]
+pair cancellation unsat
+opposite sign induction unsat
+same zero and first derivative sat
+rival at fixed coupling unsat
+lambda, probe, measured curvature (tolerance 1e-6) 0 wave 0.00000
+lambda, probe, measured curvature (tolerance 1e-6) 0 one link 0.00000
+lambda, probe, measured curvature (tolerance 1e-6) 1 wave -1.40000
+lambda, probe, measured curvature (tolerance 1e-6) 1 one link -1.40000
+lambda, probe, measured curvature (tolerance 1e-6) -1 wave 1.40000
+lambda, probe, measured curvature (tolerance 1e-6) -1 one link 1.40000

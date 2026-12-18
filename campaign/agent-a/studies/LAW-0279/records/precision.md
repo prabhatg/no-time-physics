@@ -1,0 +1,3 @@
+# Exploratory readout cost
+
+After identifying the wrapped rival, estimate the resources for a sufficient ideal unwrapping protocol. Permit fresh identical coherent Ramsey preparations, two independent binary quadratures and access at every layer with visibility one, no missed reads and known phase orientation. Require .001 turns in every inferred phase, simultaneous confidence at least .99 for 96 layers and 3 lines. Use a union bound on independent repetitions per setting. This extra information is supplied only for a resource check. A physical absolute clock cannot be claimed by counting these externally synchronized samples.

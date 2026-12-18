@@ -1,0 +1,32 @@
+a**2*c**2*d**2*n**2 + a**2*d**4*n**2 - b**2*c**4*n**2 + b**2*d**4*n**2 - c**2*m**2 + d**2*m**2
+a**2*d**2*n**2 + 2*b**2*d**2*n**2 - b**2*n**2 + 2*d**2*m**2 - m**2
+missing-transition unsat
+same-resonance unsat
+vanishing-control sat
+lapse-is-energy unsat
+rest phase, axial phase, coin lapse, scaled sin [0.64350110879 +/- 3.29e-12] [0.80540350057 +/- 4.45e-12] [0.46369190035 +/- 1.68e-12] [0.77339208119 +/- 7.07e-13]
+uniform stress positive, negative [0.25000000000 +/- 3e-16] [-0.25000000000 +/- 3e-16]
+sin^2 k, one-sided, split 0 0 0
+sin^2 k, one-sided, split 0.25000000000 [0.026315789474 +/- 3.16e-13] [0.0065789473684 +/- 2.11e-14]
+sin^2 k, one-sided, split 1.0000000000 [0.080000000000 +/- 3e-16] [0.020000000000 +/- 3e-17]
+k/pi 0.0
+one 0.0001 0.000000000
+split 0.0001 0.000000000
+frame 0.0001 0.000000000
+one 1e-05 0.000000000
+split 1e-05 0.000000000
+frame 1e-05 0.000000000
+k/pi 0.1666667
+one 0.0001 0.026315789
+split 0.0001 0.006578947
+frame 0.0001 0.006578947
+one 1e-05 0.026315789
+split 1e-05 0.006578947
+frame 1e-05 0.006578947
+k/pi 0.5
+one 0.0001 0.080000000
+split 0.0001 0.020000000
+frame 0.0001 0.020000000
+one 1e-05 0.080000000
+split 1e-05 0.020000000
+frame 1e-05 0.020000000
