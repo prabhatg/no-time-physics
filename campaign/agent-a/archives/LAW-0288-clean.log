@@ -1,0 +1,165 @@
+LAW-0288.zip: OK
+0d7afef7f428ddd84e09a85d0bb99c8a3a0bc0e8ef6f4e427329b2241ea4b296  LAW-0288.zip
+Clean extracted archive
+compact passed
+cutoff/block passed
+algebra passed
+gates passed
+boxes passed
+spectra passed
+rail passed
+12 UNSAT and 5 SAT, 30 Lean declarations recorded
+Full Lean replay passed
+'Bridge.project' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.parseval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.static_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.force_from_waves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.two_lines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.stable_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.shear_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.vector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.oscillator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.local_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.no_filter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.quadrupole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.no_mass_hop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.speed_force' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.scales' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.checkerboard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.improvement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.stable_rival' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.velocity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.eta_bond' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.beltrami' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.tt_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.compact_axial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bridge.trace_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+direct stencil Laurent identities passed
+axis six-square determinant 16384*c**2*(c**2 + 1)*(c**2 + 9) shear [0, 0, 2*d**4]
+singlet Matrix([[16*c**2 + 4, 0, -8*sqrt(2)*c**2*d**2], [0, 16*c**2, 0], [-8*sqrt(2)*c**2*d**2, 0, 8*c**2*d**4 + 2*d**4]]) leading soft coefficient per k^4 2/5
+doublet Matrix([[4*c**2 + 4, 0, 4*sqrt(2)*c**2*d**2], [0, 4*c**2, 0], [4*sqrt(2)*c**2*d**2, 0, 8*c**2*d**4 + 8*d**4]]) leading soft coefficient per k^4 4/3
+normal 0 shear False trace -2*I + p + 1 plus 2*I - p - 1
+normal 0 shear True trace 0 plus 0
+normal 1 shear False trace -2*I + p + 1 plus -2*I + p + 1
+normal 1 shear True trace 0 plus 0
+normal 2 shear False trace 0 plus 0
+normal 2 shear True trace 0 plus 0
+sites 125 links 1500 signed shifts per state 2250
+state 0 to 1 at origin, axes, type, sign ((0, 0, 0), 0, 2, 0, -1)
+state 0 to 2 at origin, axes, type, sign ((0, 0, 0), 0, 2, 1, -1)
+state 1 to 0 at origin, axes, type, sign ((0, 0, 0), 0, 2, 0, 1)
+state 2 to 0 at origin, axes, type, sign ((0, 0, 0), 0, 2, 1, 1)
+all relative offsets passed 5
+electric diagonals in J [11940, 11928, 11928]
+move readout change (mode, segment height, layer) {('P', 0, 0): -2, ('P', 1, 0): 4, ('P', 0, 1): -2}
+H minus 11928 J I Matrix([[12*J, -h, -h], [-h, 0, 0], [-h, 0, 0]])
+relative levels [6*J - sqrt(36*J**2 + 2*h**2), 0, 6*J + sqrt(36*J**2 + 2*h**2)]
+dark and bright weights per squared record change 0 h**2/(4*(18*J**2 + h**2))
+h/J 1 dark gap/J [0.164414002968976 +/- 4.51e-16] bright gap/J [12.3288280059380 +/- 4.72e-14] P weight [2.69393515613315e-5 +/- 1.26e-20]
+h/J 4 dark gap/J [2.24621125123532 +/- 1.10e-15] bright gap/J [16.4924225024706 +/- 4.23e-14] P weight [0.000240869496313082 +/- 4.66e-19]
+h/J 16 dark gap/J [17.4093998214393 +/- 4.98e-14] bright gap/J [46.8187996428785 +/- 4.38e-16] P weight [0.000478222649614293 +/- 2.66e-19]
+copy contrast detects only dark gap with weight (1+6J/D)/2
+Einstein Ward, spatial trace, transversality and curl passed
+source conservation, inverse on transverse sector, improved source passed
+all 25 helicity contractions and scalar improvement passed
+real balanced projected D4 embedding passed
+fourth derivative and improved derivative passed
+two species t 1 variance 11/144 static R 432/421
+two species t 2 variance 11/72 static R 216/205
+two species t 4 variance 11/36 static R 108/97
+two species t 8 variance 11/18 static R 54/43
+two species t 12 variance 11/12 static R 36/25
+fourth constraint is first class. bracket with free H = dᵀπd/Z, not strong zero
+two unsat
+static unsat
+scalar_bad witness a=1/2 b=1 t=12
+scalar_bad sat
+cutoff unsat
+healthy_improvement unsat
+break witness R=2 a=1/4 b=1/12 h=4 t=12 v=3/4
+break sat
+mass_hop unsat
+exchange unsat
+charge_swap witness m=1 n=1 x=0 y=1
+charge_swap sat
+moving_energy unsat
+two_step unsat
+filter unsat
+analytic_stiffness unsat
+unseen_gain witness a=1 b=2 x=1 y=1/4
+unseen_gain sat
+fixed_clock unsat
+fixed_rod unsat
+scalar_rival witness m=1 n=2 t=4
+scalar_rival sat
+t 1 low and high squared, static ratio [0.9296324830240 +/- 7.14e-15] [5.737034183643 +/- 3.41e-13] [1.021276595745 +/- 3.20e-13]
+t 2 low and high squared, static ratio [1.690598923241 +/- 4.97e-13] [6.309401076759 +/- 4.97e-13] [1.043478260870 +/- 4.35e-13]
+t 4 low and high squared, static ratio [2.666666666667 +/- 3.34e-13] 8.000000000000 [1.090909090909 +/- 9.10e-14]
+t 8 low and high squared, static ratio [3.381197846483 +/- 6.14e-15] [12.61880215352 +/- 3.00e-12] [1.200000000000 +/- 3e-17]
+t 12 low and high squared, static ratio [3.611329837161 +/- 9.18e-14] [17.72200349617 +/- 2.25e-12] [1.333333333333 +/- 3.34e-13]
+bare calibration W/k^3 [0.2500000000000 +/- 3e-18]
+mode 8 1 k W bare_gain/t speed x y R [0.7653668647302 +/- 2.05e-14] [0.1120853822920 +/- 8.73e-15] [0.4267766952966 +/- 3.69e-14] [0.9238795325113 +/- 1.33e-14] [0.5627527005686 +/- 4.24e-14] [5.551629216267 +/- 2.31e-13] [1.012354658943 +/- 2.79e-13]
+mode 8 2 k W bare_gain/t speed x y R [1.082392200292 +/- 3.94e-13] [0.3170253355622 +/- 1.45e-14] [0.2133883476483 +/- 1.85e-14] [0.9238795325113 +/- 1.33e-14] [1.073193871401 +/- 3.65e-13] [5.822236628938 +/- 2.23e-13] [1.025018411832 +/- 4.51e-14]
+mode 8 3 k W bare_gain/t speed x y R [1.325654296142 +/- 3.68e-13] [0.5824127307465 +/- 2.96e-14] [0.1422588984322 +/- 1.23e-14] [0.9238795325113 +/- 1.33e-14] [1.523180195137 +/- 4.09e-13] [6.153298888704 +/- 3.63e-13] [1.038003005165 +/- 1.06e-13]
+L 8 G300-G221 [0.002460807911874 +/- 4.28e-16] correction with zero included, r=1,2,3 [-0.0005717712042857 +/- 3.49e-17] [1.371521855537e-5 +/- 4.81e-18] [-3.299374569730e-7 +/- 4.39e-21]
+mode 12 1 k W bare_gain/t speed x y R [0.5176380902050 +/- 4.16e-14] [0.03467517706051 +/- 2.62e-15] [0.9330127018922 +/- 1.94e-14] [0.9659258262891 +/- 3.18e-14] [0.2633105641491 +/- 3.73e-14] [5.427288359092 +/- 3.60e-13] [1.005613611565 +/- 7.16e-14]
+mode 12 2 k W bare_gain/t speed x y R [0.7320508075689 +/- 2.28e-14] [0.09807621135332 +/- 4.07e-15] [0.4665063509461 +/- 9.67e-15] [0.9659258262891 +/- 3.18e-14] [0.5167343040612 +/- 2.07e-14] [5.531130209088 +/- 4.40e-13] [1.011290604196 +/- 1.48e-13]
+mode 12 3 k W bare_gain/t speed x y R [0.8965754721681 +/- 4.65e-14] [0.1801775052907 +/- 3.69e-14] [0.3110042339641 +/- 2.69e-14] [0.9659258262891 +/- 3.18e-14] [0.7593630888626 +/- 2.04e-14] [5.645767014195 +/- 2.04e-13] [1.017032057404 +/- 3.84e-13]
+L 12 G300-G221 [0.001514776343085 +/- 1.59e-16] correction with zero included, r=1,2,3 [-0.0005717712041706 +/- 4.85e-17] [1.371521390933e-5 +/- 2.81e-18] [-3.297455411811e-7 +/- 2.90e-20]
+mode 16 1 k W bare_gain/t speed x y R [0.3901806440323 +/- 4.35e-14] [0.01485036651439 +/- 1.29e-15] [1.642133898068 +/- 1.13e-14] [0.9807852804032 +/- 3.05e-14] [0.1507646686953 +/- 3.21e-14] [5.385556577941 +/- 3.01e-13] [1.003181777746 +/- 2.44e-13]
+mode 16 2 k W bare_gain/t speed x y R [0.5517987585659 +/- 1.40e-14] [0.04200317946173 +/- 3.15e-15] [0.8210669490340 +/- 5.64e-15] [0.9807852804032 +/- 3.05e-14] [0.2984653411319 +/- 1.57e-15] [5.440843818808 +/- 9.45e-14] [1.006383867539 +/- 1.82e-13]
+mode 16 3 k W bare_gain/t speed x y R [0.6758126995938 +/- 1.46e-14] [0.07716476794184 +/- 4.27e-15] [0.5473779660227 +/- 2.96e-14] [0.9807852804032 +/- 3.05e-14] [0.4429340150610 +/- 2.25e-14] [5.499363058182 +/- 1.69e-14] [1.009606464507 +/- 2.40e-13]
+L 16 G300-G221 [0.001415888817249 +/- 3.83e-16] correction with zero included, r=1,2,3 [-0.0005717712041706 +/- 4.86e-17] [1.371521390933e-5 +/- 4.44e-18] [-3.297455411143e-7 +/- 2.22e-20]
+mode 24 1 k W bare_gain/t speed x y R [0.2610523844401 +/- 3.19e-15] [0.004447572147533 +/- 4.99e-16] [3.668467533811 +/- 3.15e-13] [0.9914448613738 +/- 1.05e-14] [0.06785560744325 +/- 2.24e-15] [5.356342189119 +/- 2.33e-13] [1.001421775814 +/- 4.59e-13]
+mode 24 2 k W bare_gain/t speed x y R [0.3691838225650 +/- 2.91e-14] [0.01257963370135 +/- 3.41e-15] [1.834233766906 +/- 3.43e-13] [0.9914448613738 +/- 1.05e-14] [0.1351157877901 +/- 2.93e-14] [5.379946472002 +/- 4.94e-13] [1.002847600278 +/- 1.23e-13]
+mode 24 3 k W bare_gain/t speed x y R [0.4521559932873 +/- 3.83e-14] [0.02311026278956 +/- 3.55e-15] [1.222822511270 +/- 4.39e-13] [0.9914448613738 +/- 1.05e-14] [0.2017655514199 +/- 4.83e-14] [5.404161171601 +/- 6.48e-14] [1.004277490709 +/- 4.99e-14]
+L 24 G300-G221 [0.001390190811790 +/- 1.83e-17] correction with zero included, r=1,2,3 [-0.0005717712041706 +/- 4.86e-17] [1.371521390933e-5 +/- 4.44e-18] [-3.297455411143e-7 +/- 2.22e-20]
+mode 32 1 k W bare_gain/t speed x y R [0.1960342806591 +/- 2.13e-14] [0.001883371867110 +/- 2.81e-16] [6.505429307489 +/- 4.09e-13] [0.9951847266722 +/- 3.12e-15] [0.03833669392548 +/- 5.52e-16] [5.346235891666 +/- 9.40e-14] [1.000801254812 +/- 1.96e-13]
+mode 32 2 k W bare_gain/t speed x y R [0.2772343383982 +/- 1.71e-14] [0.005326980074917 +/- 6.65e-18] [3.252714653744 +/- 2.96e-13] [0.9951847266722 +/- 3.12e-15] [0.07648611774551 +/- 1.50e-15] [5.359325720104 +/- 7.40e-14] [1.001603794672 +/- 1.94e-13]
+mode 32 3 k W bare_gain/t speed x y R [0.3395413341268 +/- 1.49e-14] [0.009786287290140 +/- 3.21e-16] [2.168476435830 +/- 4.70e-13] [0.9951847266722 +/- 3.12e-15] [0.1144455939557 +/- 2.37e-14] [5.372605496152 +/- 1.87e-13] [1.002407622674 +/- 8.21e-14]
+L 32 G300-G221 [0.001387288381314 +/- 3.29e-16] correction with zero included, r=1,2,3 [-0.0005717712041706 +/- 4.86e-17] [1.371521390933e-5 +/- 4.44e-18] [-3.297455411143e-7 +/- 2.22e-20]
+mode 48 1 k W bare_gain/t speed x y R [0.1308062584603 +/- 1.39e-14] [0.0005595328371505 +/- 3.38e-17] [14.61110163865 +/- 3.97e-13] [0.9978589232386 +/- 3.51e-15] [0.01709194049783 +/- 4.09e-15] [5.339055095839 +/- 3.21e-13] [1.000356591221 +/- 3.97e-13]
+mode 48 2 k W bare_gain/t speed x y R [0.1849879847578 +/- 1.71e-14] [0.001582597853783 +/- 4.29e-16] [7.305550819325 +/- 1.99e-13] [0.9978589232386 +/- 3.51e-15] [0.03414705070327 +/- 3.97e-15] [5.344813688636 +/- 4.12e-13] [1.000713436848 +/- 1.11e-13]
+mode 48 3 k W bare_gain/t speed x y R [0.2265630856012 +/- 1.89e-15] [0.002907417907343 +/- 3.11e-16] [4.870367212883 +/- 4.66e-13] [0.9978589232386 +/- 3.51e-15] [0.05116509508933 +/- 3.29e-15] [5.350609347254 +/- 4.77e-13] [1.001070537152 +/- 4.92e-13]
+L 48 G300-G221 [0.001386511723529 +/- 2.47e-16] correction with zero included, r=1,2,3 [-0.0005717712041706 +/- 4.86e-17] [1.371521390933e-5 +/- 4.44e-18] [-3.297455411143e-7 +/- 2.22e-20]
+mode 64 1 k W bare_gain/t speed x y R [0.09813534865484 +/- 3.98e-15] [0.0002362742634461 +/- 4.56e-17] [25.95906638949 +/- 3.85e-12] [0.9987954562052 +/- 2.77e-14] [0.009624742961022 +/- 4.70e-16] [5.336549319246 +/- 4.53e-13] [1.000200676652 +/- 3.03e-13]
+mode 64 2 k W bare_gain/t speed x y R [0.1387843410159 +/- 1.87e-14] [0.0006682845356105 +/- 5.32e-18] [12.97953319475 +/- 3.08e-12] [0.9987954562052 +/- 2.77e-14] [0.01923785059527 +/- 2.11e-15] [5.339776940486 +/- 3.49e-13] [1.000401433862 +/- 2.03e-13]
+mode 64 3 k W bare_gain/t speed x y R [0.1699754098887 +/- 3.80e-14] [0.001227717086429 +/- 8.59e-17] [8.653022129831 +/- 2.83e-13] [0.9987954562052 +/- 2.77e-14] [0.02883928095990 +/- 1.91e-15] [5.343016238996 +/- 1.40e-13] [1.000602271679 +/- 1.81e-13]
+L 64 G300-G221 [0.001386422419248 +/- 4.25e-16] correction with zero included, r=1,2,3 [-0.0005717712041706 +/- 4.86e-17] [1.371521390933e-5 +/- 4.44e-18] [-3.297455411143e-7 +/- 2.22e-20]
+checkerboard axis length [0.2749599788663 +/- 2.91e-14] inherited strip [3.092144466763 +/- 2.79e-13]
+omega [4.209751  1.9003499] weights [0.8779645 0.1220355] v 0.75 R 1.333333333
+omega [4.8989795 2.8284271 1.8973666] weights [0.7352941 0.1363636 0.1283422] v 0.916666667 R 1.44
+52 spectral/static comparisons within 1e-12
+profile Fisher times sigma² 3.297785098 standard error at sigma=.1 0.055066671
+dlogR/db [0.0425532 0.173913  0.7272727 3.2       8.       ] profile vs unknown gain 45.306902944
+two-site separation element 1
+local commutator nonzeros 8
+bond times 3J/h² [[0, 0, 0, 0], [0, -4, -4, 0], [0, -4, -4, 0], [0, 0, 0, 0]]
+type L N energy_gap D cost_2 cost_8 cost_32 (energies in hopping units)
+Q 5 1 0.38196601 0.40000000 0.08954878 0.29532656 0.36030516
+D 5 1 0.38196601 0.40000000 0.08954878 0.29532656 0.36030516
+Q 5 2 0.59235915 0.62426407 0.25823630 0.50571576 0.57069830
+D 5 2 0.61803399 0.64721360 0.27284198 0.53138961 0.59637314
+Q 6 1 0.26794919 0.33333333 0.02734101 0.18138951 0.24628834
+D 6 1 0.26794919 0.33333333 0.02734101 0.18138951 0.24628834
+Q 6 3 0.48255357 0.61324951 0.16824600 0.39591236 0.46089272
+D 6 3 0.53589838 0.66666667 0.19744871 0.44925480 0.51423754
+Q 8 1 0.15224093 0.25000000 0.00173598 0.06786008 0.13058009
+D 8 1 0.15224093 0.25000000 0.00173598 0.06786008 0.13058009
+Q 8 4 0.35384367 0.59238488 0.07159292 0.26722947 0.33218282
+D 8 4 0.39782473 0.65328148 0.08532302 0.31118068 0.37616389
+Q 10 1 0.09788697 0.20000000 0.00007145 0.02212420 0.07622643
+D 10 1 0.09788697 0.20000000 0.00007145 0.02212420 0.07622643
+Q 10 5 0.27954713 0.58126408 0.03096564 0.19304765 0.25788628
+D 10 5 0.31676888 0.64721360 0.03714307 0.23013022 0.29510803
+Q 12 1 0.06814835 0.16666667 0.00000205 0.00592865 0.04649930
+D 12 1 0.06814835 0.16666667 0.00000205 0.00592865 0.04649930
+Q 12 6 0.23107171 0.57428923 0.01343160 0.14485546 0.20941086
+D 12 6 0.26330500 0.64395055 0.01617929 0.17670408 0.24164415
+LAW-0288 replay passed
