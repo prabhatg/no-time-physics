@@ -1,0 +1,16 @@
+# LAW-0288 · Can curvature waves predict the static force?
+
+**One noncompact potential with a scalar constraint passes the linear wave and static attraction tests.** Adding dynamical quadrupoles gives a stronger test. In the minimal model the transverse spectrum predicts the static response at each nonzero momentum. A single extra local coupling can violate this prediction while leaving every transverse line unchanged. This is a conditional discriminator. The original compact model has not generated the noncompact theory.
+
+[Compact spectrum](compact.md) · [Exact cutoff block](cutoff/README.md) · [Gravity](gravity.md) · [Dynamical matter](matter.md) · [Energy and charge](motion.md) · [Eleven sectors](sectors.md) · [Audit and replay](audit.md)
+
+## What changed after [#613](https://github.com/prabhatg/no-time-physics/pull/613)
+
+1. **Original model, exact harmonic algebra.** [B #614](https://github.com/prabhatg/no-time-physics/pull/614) proposed three quadratic soft modes. The literal nine lattice moves give three along a body diagonal and only one along an axis. A finite high-tension sector diagonalizes exactly but does not settle the bulk ground state.
+2. **New candidate, analytical and certified.** Interpret the readings as a spatial double curl. A first-class scalar constraint removes the negative conformal direction. With universal source and detector normalization, two equal tensor waves have energy k and weight W=k³/(2Z) each. Static attraction has kernel magnitude W/k⁵. Imposing this dynamics costs a new potential and constraint. An old vacuum trace measurement rules out simply relabeling the original readings.
+3. **New test, finite identity proved in Lean.** For squared lattice momentum t, normalize each curvature line's weight divided by frequency. The variance of t/ω² in those weights equals 3(1−1/R), with R the static exchange magnitude divided by the bare value. At t=12, a conserved local improvement changes R from 4/3 to 2 with the same wave spectrum. An independent static reading can separate them. Internal calculations at 52 points are not observations.
+4. **Transport, analytical and numerical.** Exact local conservation of the full energy dipole forces flat bands under explicit locality assumptions. Equal-rest-mass label exchange escapes. In a restricted two-rail reduction the four-particle mechanism gives a half-filled antiferromagnetic chain and an exact link-parity-dressed SU(2) at zero twist on even rings in the specified sector. A strict trace projection removes the old elementary hopping moves. No interacting three-dimensional model here has passed all tests simultaneously.
+
+## Next decision
+
+Test whether a local matter Hamiltonian can carry its **own** kinetic and binding energy into the scalar constraint without freezing propagation. Include the nonlinear gravitational energy or a controlled long-range dressing. Demand a consistent constraint algebra, the same propagation speed for independently calibrated light and matter, and an independently predicted static response. Challenge the improvement freedom with the scalar and mixed-source correlators. Keep the compact bulk spectrum and net eight-site signed coefficient open. Manuscript remains on hold.

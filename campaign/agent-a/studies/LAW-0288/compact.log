@@ -1,0 +1,10 @@
+direct stencil Laurent identities passed
+axis six-square determinant 16384*c**2*(c**2 + 1)*(c**2 + 9) shear [0, 0, 2*d**4]
+singlet Matrix([[16*c**2 + 4, 0, -8*sqrt(2)*c**2*d**2], [0, 16*c**2, 0], [-8*sqrt(2)*c**2*d**2, 0, 8*c**2*d**4 + 2*d**4]]) leading soft coefficient per k^4 2/5
+doublet Matrix([[4*c**2 + 4, 0, 4*sqrt(2)*c**2*d**2], [0, 4*c**2, 0], [4*sqrt(2)*c**2*d**2, 0, 8*c**2*d**4 + 8*d**4]]) leading soft coefficient per k^4 4/3
+normal 0 shear False trace -2*I + p + 1 plus 2*I - p - 1
+normal 0 shear True trace 0 plus 0
+normal 1 shear False trace -2*I + p + 1 plus -2*I + p + 1
+normal 1 shear True trace 0 plus 0
+normal 2 shear False trace 0 plus 0
+normal 2 shear True trace 0 plus 0

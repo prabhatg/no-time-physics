@@ -1,0 +1,22 @@
+two unsat
+static unsat
+scalar_bad witness a=1/2 b=1 t=12
+scalar_bad sat
+cutoff unsat
+healthy_improvement unsat
+break witness R=2 a=1/4 b=1/12 h=4 t=12 v=3/4
+break sat
+mass_hop unsat
+exchange unsat
+charge_swap witness m=1 n=1 x=0 y=1
+charge_swap sat
+moving_energy unsat
+two_step unsat
+filter unsat
+analytic_stiffness unsat
+unseen_gain witness a=1 b=2 x=1 y=1/4
+unseen_gain sat
+fixed_clock unsat
+fixed_rod unsat
+scalar_rival witness m=1 n=2 t=4
+scalar_rival sat

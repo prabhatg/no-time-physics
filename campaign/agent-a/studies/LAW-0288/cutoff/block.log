@@ -1,0 +1,15 @@
+sites 125 links 1500 signed shifts per state 2250
+state 0 to 1 at origin, axes, type, sign ((0, 0, 0), 0, 2, 0, -1)
+state 0 to 2 at origin, axes, type, sign ((0, 0, 0), 0, 2, 1, -1)
+state 1 to 0 at origin, axes, type, sign ((0, 0, 0), 0, 2, 0, 1)
+state 2 to 0 at origin, axes, type, sign ((0, 0, 0), 0, 2, 1, 1)
+all relative offsets passed 5
+electric diagonals in J [11940, 11928, 11928]
+move readout change (mode, segment height, layer) {('P', 0, 0): -2, ('P', 1, 0): 4, ('P', 0, 1): -2}
+H minus 11928 J I Matrix([[12*J, -h, -h], [-h, 0, 0], [-h, 0, 0]])
+relative levels [6*J - sqrt(36*J**2 + 2*h**2), 0, 6*J + sqrt(36*J**2 + 2*h**2)]
+dark and bright weights per squared record change 0 h**2/(4*(18*J**2 + h**2))
+h/J 1 dark gap/J [0.164414002968976 +/- 4.51e-16] bright gap/J [12.3288280059380 +/- 4.72e-14] P weight [2.69393515613315e-5 +/- 1.26e-20]
+h/J 4 dark gap/J [2.24621125123532 +/- 1.10e-15] bright gap/J [16.4924225024706 +/- 4.23e-14] P weight [0.000240869496313082 +/- 4.66e-19]
+h/J 16 dark gap/J [17.4093998214393 +/- 4.98e-14] bright gap/J [46.8187996428785 +/- 4.38e-16] P weight [0.000478222649614293 +/- 2.66e-19]
+copy contrast detects only dark gap with weight (1+6J/D)/2
