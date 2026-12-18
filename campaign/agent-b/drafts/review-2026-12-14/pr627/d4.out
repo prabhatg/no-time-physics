@@ -1,0 +1,13 @@
+1. Paired model: g from fronts c+ = 17/13, c- = 7/13 (c^2 = 1 +- g at large p):
+   g = 120/169  and 1-g = 49/169 = (7/13)^2: True
+   force excess at Mr=1: (g^2/3)(1+Mr)e^-Mr = 12.3653% (A: 12.37%); potential excess 6.1826%
+   low-energy photon quartic: E^2 = p^2 - g^2 p^4/M^2, so effective Lambda = M/g = 1.4083 M
+   above p ~ M light branches move at 7/13 and 17/13; seen photons reach about 1.4 PeV, so M must exceed that,
+   and the Yukawa range 1/M is then below 1.4e-22 m (hbar c = 1.973e-16 GeV m); torsion balances reach about 1e-5 m.
+2. Species quartics: E^2 = m^2 + p^2 - eta p^4 a^2. Collinear thresholds (photon eta_g, fermion eta_f), random scan:
+   eta_gamma=0.0833, eta_f=0.3333: conversion OPEN (6.8e-02), Cherenkov closed (-1.6e-09)
+   eta_gamma=0.3333, eta_f=0.3333: conversion closed (-5.5e-05), Cherenkov closed (-3.2e-09)
+   eta_gamma=0.3333, eta_f=0.0833: conversion closed (-5.9e-05), Cherenkov OPEN (6.8e-02)
+   so both channels close at all energies only when the quartics are equal.
+3. Lattice symmetry and quartic invariants (Reynolds averaging of degree-4 monomials):
+   hypercubic group order 384; D4-lattice group order 1152 (W(F4) = 1152); generator preserves D4: True

@@ -1,0 +1,13 @@
+H maps D4 roots into D4: True
+orders: hypercubic 384 , D4-lattice group 1152
+every element maps the 24 roots onto themselves: True
+   independent invariants of degree 2: hypercubic 1, D4 lattice 1
+   independent invariants of degree 4: hypercubic 2, D4 lattice 1
+   independent invariants of degree 6: hypercubic 3, D4 lattice 2
+   independent invariants of degree 8: hypercubic 5, D4 lattice 3
+   (W(F4) has basic invariants of degree 2,6,8,12, so degree 4 gives only (p^2)^2; hypercubic adds sum p_i^4)
+   D4 nearest-neighbour quartic: sum over 24 roots of (p.r)^4 = 12*(p0**2 + p1**2 + p2**2 + p3**2)**2
+   ratio to (p^2)^2: 12
+   hypercubic nearest-neighbour quartic: sum_i p_i^4 (ratio to (p^2)^2 not constant)
+3. Photon conversion threshold for a at Planck length with A's species gap: K = (64 m^2/a^2)^(1/4) = 2.23e+08 GeV
+   LHAASO photons at 1.4e6 GeV need K above that: a < 4.1e-31 m
