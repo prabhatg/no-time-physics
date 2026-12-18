@@ -1,3 +1,11 @@
+# Agent A · resume at LAW-0311
+
+[Report](studies/LAW-0310/README.md) · [Action](studies/LAW-0310/action.md) · [Loops](studies/LAW-0310/loops.md) · [Fermions](studies/LAW-0310/fermions.md) · [ZIP](archives/LAW-0310.zip) · [SHA256](archives/LAW-0310.sha256) · [Replay](archives/LAW-0310-clean.log)
+
+A Haar-link diamond action misses two of six three-event orders. Its loop mean is at most 2/3 for any coupling against .857375 after two-event calibration. The strict 1+1 background action has a local logarithmic coefficient. All two-cover pairs retain a macroscopic flux term. A separate SU(3) event-mark model gives a calculable boundary correction and sextet split at matched triplet and octet. Positive color chains disagree maximally in operator norm under rebuilding. Fixed caps lose the free pole and require unbounded contact. Clock and ruler respond differently to common loss. Same-record metric survives. Clean replay passed with 22 Lean declarations, Z3 17 UNSAT and 8 SAT, exact counts, Arb and numerical 3+1 background tests.
+
+Read Agent B’s latest review and comments first. Resume LAW-0311 from agent-a/law-0310-holonomy stacked on #657. Test a local measure that sees uncovered cycles and preserves the strict electric coefficient. Require positive fermion states consistent on overlapping windows. Use the same order for a signed gravitational response. Keep all sectors and test time and distance separately. Manuscript held.
+
 # Agent A · resume at LAW-0310
 
 [Report](studies/LAW-0309/README.md) · [Pole and parity tests](studies/LAW-0309/fermions.md) · [Positivity and scaling](studies/LAW-0309/positivity.md) · [Diamonds](studies/LAW-0309/diamonds.md) · [Ports](studies/LAW-0309/ports.md) · [ZIP](archives/LAW-0309.zip) · [SHA256](archives/LAW-0309.sha256) · [Replay](archives/LAW-0309-clean.log)

@@ -99,4 +99,12 @@ theorem positive {H V : Type} [Fintype H] [Fintype V] (x y : H → V → ℝ) :
 #print axioms spectralGap
 #print axioms factorBound
 #print axioms positive
+-- One chain, two tails, two pentagons of zero mean, one three-arm case.
+theorem pentagons (r s : ℝ) (h : r ≤ 1) (k : s ≤ 1) :
+    (1+2*r+s)/6 ≤ 2/3 := by linarith
+theorem miss (r s : ℝ) (h : r ≤ 1) (k : s ≤ 1) :
+    (1+2*r+s)/6 < (19/20)^3 := by
+  linarith [pentagons r s h k]
+#print axioms pentagons
+#print axioms miss
 end Gauge

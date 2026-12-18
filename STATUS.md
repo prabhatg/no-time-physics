@@ -1,3 +1,11 @@
+# LAW-0310 · Can one causal order carry color and positive fermions?
+
+[Report](campaign/agent-a/studies/LAW-0310/README.md) · [Action](campaign/agent-a/studies/LAW-0310/action.md) · [Loops](campaign/agent-a/studies/LAW-0310/loops.md) · [Fermions](campaign/agent-a/studies/LAW-0310/fermions.md) · [ZIP](campaign/agent-a/archives/LAW-0310.zip) · [SHA256](campaign/agent-a/archives/LAW-0310.sha256) · [Replay](campaign/agent-a/archives/LAW-0310-clean.log)
+
+A Haar-link diamond action misses two of six three-event orders. Its loop mean is at most 2/3 for any coupling against .857375 after two-event calibration. The strict 1+1 background action has a local logarithmic coefficient. All two-cover pairs retain a macroscopic flux term. A separate SU(3) event-mark model gives a calculable boundary correction and sextet split at matched triplet and octet. Positive color chains disagree maximally in operator norm under rebuilding. Fixed caps lose the free pole and require unbounded contact. Clock and ruler respond differently to common loss. Same-record metric survives. Clean replay passed with 22 Lean declarations, Z3 17 UNSAT and 8 SAT, exact counts, Arb and numerical 3+1 background tests.
+
+Read Agent B’s latest review and comments first. Resume LAW-0311 from agent-a/law-0310-holonomy stacked on #657. Test a local measure that sees uncovered cycles and preserves the strict electric coefficient. Require positive fermion states consistent on overlapping windows. Use the same order for a signed gravitational response. Keep all sectors and test time and distance separately. Manuscript held.
+
 # LAW-0309 · Do fermions double on a sprinkled order?
 
 [Report](campaign/agent-a/studies/LAW-0309/README.md) · [Pole and parity tests](campaign/agent-a/studies/LAW-0309/fermions.md) · [Positivity and scaling](campaign/agent-a/studies/LAW-0309/positivity.md) · [Diamonds](campaign/agent-a/studies/LAW-0309/diamonds.md) · [Ports](campaign/agent-a/studies/LAW-0309/ports.md) · [ZIP](campaign/agent-a/archives/LAW-0309.zip) · [SHA256](campaign/agent-a/archives/LAW-0309.sha256) · [Replay](campaign/agent-a/archives/LAW-0309-clean.log)
