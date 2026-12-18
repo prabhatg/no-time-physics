@@ -1,0 +1,37 @@
+== 1. spectral obstruction
+H zero x= 6.768124170804878439205010013378137988559  q/L= 2.601561871415876674345688971914000609345
+H(8)= -0.04001788815188661147678760533163781721184
+identity 2yF'-(1-(1+y/2)F) = 1.147943701974890144500719274631099294745e-41
+signed witness K(pi^2/4)= -0.0359078156954691949872221531898612065564  vol moment 0.0  grav moment 1.0
+min a x+H on (0,200]: 0.01641961984364265287443701898937228026505
+xD(16),xD(64)= 14.72368738272650278572771963979563693678 13.10652937896508172496897348928342817473
+P0 at .01,1,10,100: ['0.0166167', '0.124094', '0.0444575', '0.00103237']
+== 2. microscopic coefficients
+b coefficient 8/25
+r_k [1, 3/4, 43/72, 23/48, 41/96]
+E[(p.q)^2] unit quaternions 0.24919520297005182
+== 3. supertrace finite G
+64 0.03675317746439520714692939128277903298412
+4096 0.03677259528225533844806087069616701628277
+1000000 0.03677260002536235476119688385855776648326
+limit ln2/(6pi)= 0.03677260002544193223274273868633294849711
+Weyl^2 (c-anomaly) units per block: 4 real scalars x1 + 1 Dirac x6 = 10  (positive for every unitary field; cannot cancel)
+== 4. isospectral tori
+3 T T^T=12I: True
+-3 T T^T=12I: True
+theta series equal to 150: True  shells: [(0, 1), (18, 2), (26, 2), (34, 2), (36, 2), (40, 2)]
++3 |<18,26>|_w = 2 sidebands 40 48
+-3 |<18,26>|_w = 4 sidebands 36 52
+== 5. lattice symmetry: invariant counts
+|B4|,|F4|,|A4xZ2| = 384 1152 240
+hypercubic B4 invariants [shear rank-4, q^2 kernel rank-6] = [3. 9.]
+Freudenthal A4xZ2 invariants [shear rank-4, q^2 kernel rank-6] = [ 3. 11.]
+F4 (24-cell) invariants [shear rank-4, q^2 kernel rank-6] = [2. 5.]
+O(4) reference: [2, 4] (tr h^2,(tr h)^2 ; Fierz-Pauli four)
+D4 roots 4th moments (1,1,0,0),(1,-1,0,0),(1,0,0,0): 11.999999999999996 11.999999999999996 12.0
+Freudenthal edges 4th moments (1,1,0,0),(1,-1,0,0),(1,0,0,0): 35.99999999999999 3.999999999999999 16.0
+== 6. scales
+T_GH 2.1976961472817636e-30 K  2pi/H 3.475563529118913e+18 s
+g^2=16pi G Lam/3 (Planck units) 4.8391200184004226e-121
+1.9938485827737622 0.003864784832019753
+3.983014339081704 0.016949109900527906
