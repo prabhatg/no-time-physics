@@ -1,0 +1,3 @@
+# Dual-apex challenge, exploratory
+
+A legal tagged defect with nonzero plus slope was constructed by deleting the integer origin star with all signs positive and switching two other centers to their opposite apices. The tagged term is insufficient. With all signs positive the two apex choices per star are independent, so the sum of same-layer plus tags on the e₄ hole averages to zero even in this defect. Search for a stronger witness that survives the complete apex sum, using line-wise sign changes to preserve old-site saturation. Retain the all-positive control. The homogeneous untagged partition sums all leaf sets and remains separate.

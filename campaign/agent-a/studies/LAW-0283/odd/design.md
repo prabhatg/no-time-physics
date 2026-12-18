@@ -1,0 +1,3 @@
+# Odd phase challenge
+
+Center-rooted volume V and curvature R on the coned D4 cover, with phases only on f and neutral Spin(4) triangles. At finite mass take one V and one R with identical facet at each of two centers sharing a chord, keeping four spoke endpoints other than the chord distinct if possible. Forecast an odd harmonic around the four-edge square connecting both centers to both chord endpoints. Haar parity allows the term. Evaluate the Grassmann coefficient and compare with two-R variants, nulls and earlier orders. Separate the finite-mass tagged answer, any untagged implication, and the global saturation limit. Retain failures. A nonzero term would disprove configuration-wise π periodicity with shared neutral spin chords.

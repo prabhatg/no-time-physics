@@ -1,0 +1,21 @@
+mixed covariance, plane flip, global interchange 128 -128 128
+plane flip preserves cross unsat
+pinned to plus sat
+dim 2 order 1 rooted sets 2 terms [((0,), 64)]
+dim 2 order 2 rooted sets 14 terms [((0, 0), -768), ((0, 1), -4096)]
+dim 2 order 3 rooted sets 92 terms [((0, 0, 0), -16384), ((0, 0, 1), 245760), ((0, 1, 1), 245760)]
+dim 2 order 4 rooted sets 588 terms [((0, 0, 0, 0), 4620288), ((0, 0, 0, 1), -3145728), ((0, 0, 1, 1), -39321600), ((0, 1, 1, 1), -3145728)]
+dim 4 order 1 rooted sets 4 terms [((0,), 64)]
+dim 4 order 2 rooted sets 60 terms [((0, 0), -768), ((0, 1), -4096)]
+dim 4 order 3 rooted sets 872 terms [((0, 0, 0), -16384), ((0, 0, 1), 245760), ((0, 1, 1), 245760), ((0, 1, 2), 983040)]
+dim 4 order 4 rooted sets 12840 terms [((0, 0, 0, 0), 4620288), ((0, 0, 0, 1), -3145728), ((0, 0, 1, 1), -39321600), ((0, 0, 1, 2), -154140672), ((0, 1, 1, 1), -3145728), ((0, 1, 1, 2), -154140672), ((0, 1, 2, 2), -154140672), ((0, 1, 2, 3), -528482304)]
+h (1, -1, 0, 0) kappa [0, 2560, 0, -23789568] effective cubic and quartic 0 991232
+h (1, 1, -2, 0) kappa [0, 7680, -393216, -214106112] effective cubic and quartic 65536 8921088
+h (3, -1, -1, -1) kappa [0, 15360, 1572864, -791543808] effective cubic and quartic -262144 32980992
+h (1, 1, -1, -1) kappa [0, 5120, 0, -116785152] effective cubic and quartic 0 4866048
+third cumulants same touch star path -8192 -2048 4096 2048
+κ3 = 32768 sum over edges of matched weights cubed
+mixed cubic (0, 0, 0, 1) (1, 0, 0, 1) 8704
+mixed cubic (0, 0, 0, 1) (0, 1, 0, 1) -8704
+mixed cubic (0, 0, 0, 1) (2, 0, 0, 1) -5120
+mixed cubic (0, 0, 0, 1) (1, 0, 1, 1) 5120

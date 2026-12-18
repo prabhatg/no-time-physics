@@ -1,0 +1,3 @@
+# Fourth-mark extension
+
+After seeing negative two-mark coefficients and the four-hole proof, test a stronger objection independent of coincident second-order subtractions. At leading strong power, a product of four different radial marks filling a legal facet should equal 8⁴·75 times the probability of that specific occupied star. On the small quotients no same-edge fourth power should survive at that normalization, since a deficit of four on one old vertex is impossible with one missing star. Compare a positive classical length model by Hölder. Look for a directly discriminatory moment with no Gaussian ansatz. This is a Euclidean composite test, separate from a propagating Lorentzian state.

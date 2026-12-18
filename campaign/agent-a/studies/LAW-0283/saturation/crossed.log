@@ -1,0 +1,19 @@
+[[-3.+0.j  0.+0.j  0.+0.j  0.+0.j]
+ [ 0.+0.j -3.+0.j  0.+0.j  0.+0.j]
+ [ 0.+0.j  0.+0.j -3.+0.j  0.+0.j]
+ [ 0.+0.j  0.+0.j  0.+0.j -3.+0.j]]
+Schur 0 0 -96
+Schur 1 0 -192
+Schur 0 1 -192
+Schur 1 1 -224
+Schur 2 3 960
+dimer -30 51
+private check -2/625
+packing old, centers, fillers, dimer 128 256 254 3
+one color at d 1
+volume regular 128
+off-center top unsat
+even V subset unsat
+crossed allowed sat
+negative tagged term unsat
+VR state sat

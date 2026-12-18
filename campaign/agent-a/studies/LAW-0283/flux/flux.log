@@ -1,0 +1,30 @@
+odd Fourier index unsat
+two square lifts unsat
+first charge-two index sat
+size 4 all unoriented per site 6 active roots [(3, 6)]
+dcDC multiplicity 6 roots 3
+  q4/A^4 upgrade,attach,normalization 3756 58384 -155136
+  events ('attach', 646) ('local3', 9) ('local4', 150) ('subtract', 808)
+  q3 q4 1024/46875 -23806976/31640625 scaled 144 -92996
+size 6 all unoriented per site 76 active roots [(3, 4), (4, 24), (5, 48)]
+dcDbCB multiplicity 12 roots 4
+  q4/A^4 upgrade,attach,normalization 136 0 0
+  events ('local4', 9)
+  q3 q4 0 34816/31640625 scaled 0 136
+dbCDcB multiplicity 12 roots 4
+  q4/A^4 upgrade,attach,normalization 144 0 0
+  events ('local4', 9)
+  q3 q4 0 4096/3515625 scaled 0 144
+cDbCdB multiplicity 4 roots 3
+  q4/A^4 upgrade,attach,normalization 532 1320 -4176
+  events ('attach', 69) ('local3', 1) ('local4', 24) ('subtract', 87)
+  q3 q4 256/421875 -594944/31640625 scaled 4 -2324
+size 8 all unoriented per site 1434 active roots [(4, 6), (5, 228), (6, 714), (7, 486)]
+cDbCaBdA multiplicity 3 roots 4
+  q4/A^4 upgrade,attach,normalization 4 0 0
+  events ('local4', 1)
+  q3 q4 0 1024/31640625 scaled 0 4
+cDaBdCbA multiplicity 3 roots 4
+  q4/A^4 upgrade,attach,normalization 4 0 0
+  events ('local4', 1)
+  q3 q4 0 1024/31640625 scaled 0 4

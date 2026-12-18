@@ -1,0 +1,3 @@
+# Exchange audit before the numerical check
+
+Use the matched matter kernel and M normalization of LAW-0282, with the parent acb disc for c=0 and its expected 8.8 unreduced Planck scale supplied by B. Convert the complex momentum modulus to Planck units. For |q|≤M_Pl bound the entire massive matter correction in the complex z disk, testing c=0, |c|≤1 and unbounded c as a rival. Predict below 0.1% for c=0 and below 5% for |c|≤1 in this channel. Distinguish a TT pole-free interval from EFT control. Compare a one-loop Einstein-Hilbert flow diagnostic at N_s=12 real, N_D=3 Dirac, N_v=0 to the required continuum physics. No fitting.

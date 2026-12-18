@@ -1,0 +1,3 @@
+# Saturation audit
+
+The proposed scaling L=t⁴ and K=k t², fixed k and fixed finite coned D₄ torus, was shared. Count powers of t directly against the eight old-site Grassmann generators. Test whether center-rooted interactions alone occur in the leading power, whether the pure volume coefficient is positive, and how soon deviations can appear. Attempt to remove any positivity assumption on the curvature interactions by finding shared-link interference or a signed local witness. Test at least one periodic packing with explicit color assignment. Use exact algebra or integers, Lean for implications, Z3 for exclusions and counterexamples. Preserve unresolved signs. No continuum or positive measure assumption.
