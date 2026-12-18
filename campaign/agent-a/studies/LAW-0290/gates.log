@@ -1,0 +1,35 @@
+passive unsat
+signed witness a=1 b=-1 v=1
+signed sat
+stationary unsat
+at_limit unsat
+mixed unsat
+lighter witness a=2 b=1 d=3 h=1 x=1 y=1/2
+lighter sat
+min_width unsat
+allowed witness x=1
+allowed sat
+boundary unsat
+decay unsat
+root unsat
+shell_silent unsat
+recoil unsat
+harmonic unsat
+ward unsat
+cubic unsat
+universal unsat
+photon_only unsat
+emission witness a=1 b=0 t=2/3
+emission sat
+equal_rate unsat
+exchange witness a=1 b=2 t=1 x=1 y=-1
+exchange sat
+clock_rival witness u=4 v=3/2 x=2 y=3
+clock_rival sat
+ruler_rival witness u=5/2 v=14 x=5 y=7
+ruler_rival sat
+lag_rival witness a=0 b=1 c=1 d=0 x=1 y=2
+lag_rival sat
+cone_fast unsat
+danger witness x=-1 y=1
+danger sat

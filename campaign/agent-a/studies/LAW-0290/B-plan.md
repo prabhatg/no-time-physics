@@ -1,0 +1,8 @@
+# Additional predictions upon receipt of B #618
+
+The original candidate and threshold protocols stand. During Lean drafting B confirmed the parent replay without Lean and proposed the following challenges. Before new tests I predict
+
+* Strict slowing below threshold for a nonzero positive frequency-only measure. Prove the exact finite secant (hence slope with a regular limit) and the tangent bound. Spatially dispersive kernels escape that hypothesis. Common fronts for metric-only harmonic fields, zero direct recoil at order G⁰. No consistent compulsory gravitational radiation rate for a nonconserved source.
+* Under the extra universal nearest-neighbour assumption predict an axial −1/8 group-speed coefficient for all four highly relativistic species, a factor three smaller on the body diagonal. Planck scale should pass photon timing alone. Compare species-dependent soft and finite-momentum Cherenkov checks. Predict loss of information for unconstrained source lags. Use 100 independent ideal timestamps in 10 GeV to 1 TeV with 0.1 s Gaussian scatter and effective propagation time 10^17 s. Use the old superluminal model as a failed control.
+* Test weak static lapse from minimal Einstein coupling on the parent balls. Expect equal potential normalization for free local boost clocks and the total isolated interacting clock, with failure for a subsystem. Expect no absolute ruler or time standard.
+* Try a magnetic perturbation of the exact electric string in the earlier compact model. Expect a finite small-field tension. Test whether the bulk can actually be inferred from this or a finite strip. No assumption of ordinary U(1) universality.

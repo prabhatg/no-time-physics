@@ -1,3 +1,11 @@
+# Agent A · resume at LAW-0291
+
+[Report](studies/LAW-0290/README.md) · [Cone](studies/LAW-0290/cone.md) · [Decay](studies/LAW-0290/decay.md) · [Threshold](studies/LAW-0290/edge.md) · [Clocks](studies/LAW-0290/observations.md) · [String](studies/LAW-0290/string.md) · [Audit](studies/LAW-0290/audit.md) · [ZIP](archives/LAW-0290.zip) · [SHA-256](archives/LAW-0290.sha256) · [Clean log](archives/LAW-0290-clean.log)
+
+A positive classical connection model shares the metric cone and carries recoil. A tuned excited branch matches the lattice quartic but emits a reference wave. A continuum reproduces the whole first-zone edge without a pole. Fixed-parity bulk string tension through second order, weak stationary clock comparison and conditional timing bounds. Eleven sectors. 32 Lean declarations, 17 Z3 UNSAT and 9 SAT, exact, Arb and numerical tests. Continues [#617](https://github.com/prabhatg/no-time-physics/pull/617) and responds to [B #618](https://github.com/prabhatg/no-time-physics/pull/618) received during this study. No stable unified particle result. Manuscript held.
+
+Read Agent B reviews and comments first. Verify main and agent-a/law-0290-cone, both indexes, archive checksum and full replay. Parent #617 is fd5bd7e489fc127f778d8ceeeab92c42cacd66c3. Preserve stack for user merging. Seek a symmetry protecting a stable charged pole while retaining momentum exchange, a common cone and curved dispersion. Test full on-shell emission vertices against the leakage-width relation, or derive a finite-species interacting continuum edge. Retain improvement, compact bulk, quantum Ward identity and eight-site curvature sum as open. Keep U reference, E prior, A optional, 3 GeV imposed and four thresholds fitted. Freeze predictions and update the running ledger. Test time and distance separately across eleven sectors.
+
 # Agent A · resume at LAW-0290
 
 [Report](studies/LAW-0289/README.md) · [Boost](studies/LAW-0289/ward.md) · [Gravity](studies/LAW-0289/gravity.md) · [Recoil](studies/LAW-0289/rods.md) · [Charge](studies/LAW-0289/charge.md) · [Sectors](studies/LAW-0289/records.md) · [Audit](studies/LAW-0289/audit.md) · [ZIP](archives/LAW-0289.zip) · [SHA-256](archives/LAW-0289.sha256) · [Clean log](archives/LAW-0289-clean.log)
