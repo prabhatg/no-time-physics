@@ -1,0 +1,14 @@
+1. Z3: eps >= (1-H)/(1+H) for 0<H<=1, a_i>=1-eps, R<=1+eps, 2R = a+/al+ + a-/al-, H = 2/(1/al+ + 1/al-)
+   counterexample search: unsat
+   saturating witness at H=9/11, eps=1/10: sat
+2. Extra clock term d needed for eps=1% at H=9/11: d <= (20 eps - 2)/9 = -1/5
+3. Center-of-energy identity dD/dt = P (c=1) means v=dE/dp=p/E:
+   [Eq(E(p), -sqrt(C1 + p**2)), Eq(E(p), sqrt(C1 + p**2))]
+   kinetic slope alpha = rest energy * E''(0) = 1  so H = 1 and the joint bound gives eps >= 0
+4. Any O(p^2) breaking E = M + alpha p^2/(2M): identity defect dD/dt - P = (alpha-1) p/M + O(p^3)
+   v - p/E = alpha*p**3/(2*M**3) + p*(alpha/M - 1/M) + O(p**4)
+5. Size versus present tests (fractional discrepancy eps=0.10 against bound):
+   Gravity Probe A redshift               1.4e-04  excess factor 7.1e+02
+   Galileo 5/6 eccentric orbits           2.5e-05  excess factor 4.0e+03
+   MICROSCOPE WEP (species difference)    2.7e-15  excess factor 3.7e+13
+   For a dressed clock with 1-H = c*(m/Lam)^2, eps ~ (1-H)/2: GP-A needs (m/Lam)^2 < 2.8e-4/c
