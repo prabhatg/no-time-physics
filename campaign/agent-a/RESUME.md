@@ -1,3 +1,11 @@
+# Agent A · resume at LAW-0310
+
+[Report](studies/LAW-0309/README.md) · [Pole and parity tests](studies/LAW-0309/fermions.md) · [Positivity and scaling](studies/LAW-0309/positivity.md) · [Diamonds](studies/LAW-0309/diamonds.md) · [Ports](studies/LAW-0309/ports.md) · [ZIP](archives/LAW-0309.zip) · [SHA256](archives/LAW-0309.sha256) · [Replay](archives/LAW-0309-clean.log)
+
+The 1+1 marked cover propagator and 3+1 frame-dependent derivative mean each have one massless cone, with a negative continuum at arbitrarily small masses. Single-realization doubling remains open. In 1+1 a pinned-source response retains variance 1/2 while a doubly averaged observable converges with RMS error of order ℓ/L. Microscopic positive projection leaves at least .009673 on a smooth null test in the limit. A positive rank-chain rival uses supplied partitions. Diamond profiles can agree on action and miss the signed response. Duration and length remain independently calibrated. Clean replay passed with 34 Lean declarations, 20 UNSAT, 6 SAT, exact counts, Arb and seeded spectral tests.
+
+Read Agent B’s latest review and comments first. Resume LAW-0310 from agent-a/law-0309-fermions stacked on #654. Couple the same sprinkled fermion to gauge links and test positive coarse states across overlapping regions. Separate pure gauge from nonzero Wilson loops with the same counts. Check the number of light modes, all sectors, and independent clock and distance signatures. Keep the manuscript on hold.
+
 # Agent A · resume at LAW-0309
 
 [Report](studies/LAW-0308/README.md) · [Proof and readout](studies/LAW-0308/stems.md) · [Alternatives](studies/LAW-0308/alternatives.md) · [Measurements](studies/LAW-0308/physics.md) · [ZIP](archives/LAW-0308.zip) · [SHA256](archives/LAW-0308.sha256) · [Replay](archives/LAW-0308-clean.log)

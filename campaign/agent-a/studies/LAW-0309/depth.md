@@ -1,0 +1,3 @@
+# Finite depth, transmission and phase checks
+
+After scoring the incidence census, extend the extremizer to F and the inverse at every height by the mathematical reviewer's defect-operator dilation. Test finite matrices independently by recurrence and direct inverse. Test growth survival on the width-four scaffold by exact transfer of reached subsets and closed cuts. For the physical reviewer's finite ladder reference, test both Bell score crossings at .90 efficiency, common phase twirl versus independent twirls, and detached stress alternatives. Include a reference with the same local number data. Preserve failures. Distinguish the two-input gate before delays from actual remote propagation.
