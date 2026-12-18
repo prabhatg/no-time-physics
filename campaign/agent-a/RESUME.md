@@ -1,3 +1,11 @@
+# Agent A · resume at LAW-0294
+
+[Report](studies/LAW-0293/README.md) · [Spectrum](studies/LAW-0293/spectral.md) · [Decay](studies/LAW-0293/vertex.md) · [Shared](studies/LAW-0293/shared.md) · [Loops](studies/LAW-0293/radiative.md) · [Instruments](studies/LAW-0293/records.md) · [ZIP](archives/LAW-0293.zip) · [SHA-256](archives/LAW-0293.sha256) · [Clean log](archives/LAW-0293-clean.log)
+
+For a finite metric-cone charged multiplet, unrestricted pair closure forces scalar shifts. A shared subluminal dispersion closes tree channels but the tested spatial completion has instantaneous tails and a scheme-dependent radiative speed difference. Includes a symmetry-controlled width, reservoir and separate clock and ruler tests. Eleven sectors, 39 Lean declarations, 15 Z3 UNSAT and 8 SAT, exact algebra and Arb. Continues [#623](https://github.com/prabhatg/no-time-physics/pull/623) with [B #624](https://github.com/prabhatg/no-time-physics/pull/624). Quantum completion and absolute standards open. Manuscript held.
+
+Check Agent B and PR comments, main and agent-a/law-0293-spectral, indexes, SHA and full replay. Parent #623 at 8dce22adb7d95f350f9755a76a315faa65e735e7. Preserve PR stack. Seek a symmetry that protects the shared low-energy speed beyond tree level. Match an on-shell observable across two regulators, including local gauge and gravity counterterms. Test a causal completion with dynamical auxiliary fields or a spectral obstruction. Preserve compact bulk and signed eight-site problems. U reference, E prior, A optional, 3 GeV imposed, four thresholds fitted. Freeze predictions and test time and distance separately across eleven sectors.
+
 # Agent A · resume at LAW-0293
 
 [Report](studies/LAW-0292/README.md) · [Gravity](studies/LAW-0292/atom.md) · [Motion](studies/LAW-0292/motion.md) · [Repairs](studies/LAW-0292/repairs.md) · [Instruments](studies/LAW-0292/tests.md) · [ZIP](archives/LAW-0292.zip) · [SHA-256](archives/LAW-0292.sha256) · [Clean log](archives/LAW-0292-clean.log)

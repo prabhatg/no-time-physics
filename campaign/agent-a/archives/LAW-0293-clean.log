@@ -1,0 +1,129 @@
+LAW-0293.zip: OK
+8375ca33966b7e0f6a151c6e80b71c1abd7e8e1947ca9414ee9584b147e0dee5  LAW-0293.zip
+Clean extracted archive
+match passed
+width passed
+loop passed
+gates passed
+Cone Lean recompiled
+Shared Lean recompiled
+15 UNSAT and 8 SAT, 39 Lean declarations recorded
+'Cone.trial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cone.normLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cone.combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cone.attain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cone.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cone.unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cone.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cone.spectator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cone.bothDirections' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cone.restSign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cone.slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cone.positiveKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cone.cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cone.energyVertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cone.aperture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cone.opening' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cone.overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cone.thresholdPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cone.onShell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cone.almostOrthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cone.reservoir' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cone.wall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cone.clock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cone.ruler' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shared.sumRule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shared.triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shared.strictSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shared.rationalChord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shared.massGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shared.conversion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shared.cherenkov' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shared.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shared.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shared.mismatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shared.maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shared.universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shared.coneSpeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shared.loop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shared.angular' depends on axioms: [propext, Classical.choice, Quot.sound]
+width unsat
+sharp unsat
+spectator unsat
+slope unsat
+rigid unsat
+darkCross witness k=3 p=1.8027756377?
+darkCross sat
+rate unsat
+zeroOverlap witness /0=[(1, 1) -> 1, else -> 0] a=1 b=1 x=1 y=1
+zeroOverlap sat
+bright unsat
+strict unsat
+linear witness e=2 p=1 q=1 x=1 y=1
+linear sat
+cherenkov unsat
+rational unsat
+shared unsat
+positiveSign witness a=-1 u=1/4
+positiveSign sat
+mismatch unsat
+finite unsat
+unequal witness a=1 b=9/10 u=1/60
+unequal sat
+shell unsat
+regulator witness a=-11/3 b=-11/3 s=11/5 t=1
+regulator sat
+reservoir unsat
+clock witness a=1/2 b=1 p=1/2 t=1
+clock sat
+length witness k=1 p=2 q=1 x=1/2
+length sat
+Feynman Matrix([[-5/4, -5/4], [3, -17/6], [-15/8, 5/8], [0, 5]]) space-time 5/3
+Coulomb Matrix([[-3/4, -5/4], [2, -5/3], [-15/8, 5/8], [0, 10/3]]) space-time 5/3
+independent Pauli trace, time x y z Matrix([[-5/4, 3, -15/8, 0], [-1, -3, 0, 5], [-1, -3, 0, 5], [-7/4, -5/2, 15/8, 5]])
+heat insertion 20*x**2/3 + 30 E B speed -5 1/2 11/3
+split / (e²J/Lambda²) 1
+zero if determinant squared shell ratio 5/11
+e²/(16pi²) [0.00058085745654 +/- 2.37e-16] shell .01 [5.8085745654e-8 +/- 2.37e-20]
+tolerance, shell fraction 1e-15 [1.3120948038e-6 +/- 3.15e-18]
+tolerance, shell fraction 1e-20 [4.1492080861e-9 +/- 1.04e-20]
+electron GeV 10000.000000 linear only [1.3056050000e-15 +/- 3e-30]
+Lambda, optimal remaining fraction, critical delta 1.0000000000e+12 1.0000000000 [1.4556050000e-15 +/- 3e-30]
+Lambda, optimal remaining fraction, critical delta 1.0000000000e+15 1.0000000000 [1.3056051500e-15 +/- 3e-30]
+electron GeV 2300000.0000 linear only [2.4680623819e-20 +/- 4.75e-31]
+Lambda, optimal remaining fraction, critical delta 1.0000000000e+12 [5.5770508045e-5 +/- 4.07e-16] [8.8507796267e-16 +/- 2.31e-27]
+Lambda, optimal remaining fraction, critical delta 1.0000000000e+15 [0.055770508045 +/- 4.07e-13] [8.8507796267e-19 +/- 2.31e-30]
+historical split at 370 km/s [4.5588265671e-8 +/- 1.54e-19]
+m sqrt(3 - sqrt(5)) approx 0.874032048898
+slope 1 - sqrt(5)/10 approx 0.776393202250
+quartic_squared sqrt(5)/200 approx 0.0111803398875
+kinetic 2*sqrt(5)*sqrt(3 - sqrt(5))/19 + 20*sqrt(3 - sqrt(5))/19 approx 1.12575953314
+free_R 23*sqrt(5)/160 + 37/32 approx 1.47768477177
+acceleration 9*sqrt(5)/320 + 347/320 approx 1.14726441187
+internal_R 3283/3040 - 27*sqrt(5)/3040 approx 1.06007439625
+S_drift 43*sqrt(5)/1083 + 331/722 approx 0.547230769190
+gap 3*sqrt(5)*sqrt(3 - sqrt(5))/2852888 + 15*sqrt(3 - sqrt(5))/1426444 approx 1.12461991829e-5
+radius 137*(10 - sqrt(5))/(5*sqrt(3 - sqrt(5))) approx 243.391232261
+adiabatic K shift times capacity 147/64
+trial b, mass, cut [-2/5, 2/5] [2*sqrt(11)/5, 2*sqrt(11)/5] 4
+spectator bound Kmax sqrt(85)/2
+curvatures 23/216 5/12
+threshold law 3*sqrt(23)/(9200*pi)
+Pauli transverse vertex squared / e² 63/25 - 18*sqrt(6)/25
+isotropic K at d=1/4 6
+Arb free_R, internal_R, fall [1.477684771766 +/- 4.06e-13] [1.060074396252 +/- 4.69e-13] [1.147264411867 +/- 1.82e-13]
+threshold coefficient [0.000497791495546 +/- 4.05e-16]
+K min_energy width/e² ratio_to_leading [4.00000100000 +/- 3e-16] [1.99895792782 +/- 4.62e-12] [4.97791180582e-13 +/- 3.76e-25] [0.999999367277 +/- 1.99e-13]
+K min_energy width/e² ratio_to_leading [4.00100000000 +/- 3e-16] [1.96752736096 +/- 1.76e-13] [1.57315933279e-8 +/- 1.94e-20] [0.999367538112 +/- 6.29e-14]
+K min_energy width/e² ratio_to_leading [4.10000000000 +/- 3e-16] [1.71671015744 +/- 1.71e-12] [1.47853117622e-5 +/- 2.75e-17] [0.939253914590 +/- 2.82e-13]
+K min_energy width/e² ratio_to_leading 5.00000000000 [1.34786052954 +/- 3.34e-12] [0.000279082694141 +/- 3.53e-16] [0.560641747877 +/- 1.84e-13]
+K min_energy width/e² ratio_to_leading 8.00000000000 [1.12795092615 +/- 3.16e-13] [0.000609376927213 +/- 1.52e-16] [0.153020123050 +/- 2.36e-13]
+K min_energy width/e² ratio_to_leading 32.0000000000 [0.994670545491 +/- 2.48e-13] [0.0001701272360 +/- 5.05e-14] [0.002306690498 +/- 1.32e-13]
+j threshold width/e² scaled_by_h^-2 0 4.00000000000 [0.000279082694141 +/- 3.53e-16] [0.000124036752952 +/- 2.89e-16]
+j threshold width/e² scaled_by_h^-2 1 [3.16227766017 +/- 1.63e-12] [0.000253654598653 +/- 3.55e-16] [0.000450941508716 +/- 1.86e-16]
+j threshold width/e² scaled_by_h^-2 3 [2.34520787991 +/- 1.72e-12] [3.4953407612e-5 +/- 5.43e-16] [0.00099423026095 +/- 2.77e-15]
+j threshold width/e² scaled_by_h^-2 5 [2.09165006634 +/- 4.82e-12] [2.626450413e-6 +/- 6.51e-16] [0.001195326766 +/- 1.07e-13]
+j threshold width/e² scaled_by_h^-2 8 [2.01168461743 +/- 1.12e-12] [4.3274095e-8 +/- 2.85e-16] [0.00126044937 +/- 6.07e-12]
+j threshold width/e² scaled_by_h^-2 12 [2.00073228781 +/- 3.64e-12] [1.70241e-10 +/- 5.15e-16] [0.00126941 +/- 2.74e-9]
+h=0: R(E)=E and overlap identically zero
+LAW-0293 replay passed

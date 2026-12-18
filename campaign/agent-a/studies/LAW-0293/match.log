@@ -1,0 +1,18 @@
+m sqrt(3 - sqrt(5)) approx 0.874032048898
+slope 1 - sqrt(5)/10 approx 0.776393202250
+quartic_squared sqrt(5)/200 approx 0.0111803398875
+kinetic 2*sqrt(5)*sqrt(3 - sqrt(5))/19 + 20*sqrt(3 - sqrt(5))/19 approx 1.12575953314
+free_R 23*sqrt(5)/160 + 37/32 approx 1.47768477177
+acceleration 9*sqrt(5)/320 + 347/320 approx 1.14726441187
+internal_R 3283/3040 - 27*sqrt(5)/3040 approx 1.06007439625
+S_drift 43*sqrt(5)/1083 + 331/722 approx 0.547230769190
+gap 3*sqrt(5)*sqrt(3 - sqrt(5))/2852888 + 15*sqrt(3 - sqrt(5))/1426444 approx 1.12461991829e-5
+radius 137*(10 - sqrt(5))/(5*sqrt(3 - sqrt(5))) approx 243.391232261
+adiabatic K shift times capacity 147/64
+trial b, mass, cut [-2/5, 2/5] [2*sqrt(11)/5, 2*sqrt(11)/5] 4
+spectator bound Kmax sqrt(85)/2
+curvatures 23/216 5/12
+threshold law 3*sqrt(23)/(9200*pi)
+Pauli transverse vertex squared / e² 63/25 - 18*sqrt(6)/25
+isotropic K at d=1/4 6
+Arb free_R, internal_R, fall [1.477684771766 +/- 4.06e-13] [1.060074396252 +/- 4.69e-13] [1.147264411867 +/- 1.82e-13]

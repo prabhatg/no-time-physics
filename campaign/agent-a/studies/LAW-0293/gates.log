@@ -1,0 +1,31 @@
+width unsat
+sharp unsat
+spectator unsat
+slope unsat
+rigid unsat
+darkCross witness k=3 p=1.8027756377?
+darkCross sat
+rate unsat
+zeroOverlap witness /0=[(1, 1) -> 1, else -> 0] a=1 b=1 x=1 y=1
+zeroOverlap sat
+bright unsat
+strict unsat
+linear witness e=2 p=1 q=1 x=1 y=1
+linear sat
+cherenkov unsat
+rational unsat
+shared unsat
+positiveSign witness a=-1 u=1/4
+positiveSign sat
+mismatch unsat
+finite unsat
+unequal witness a=1 b=9/10 u=1/60
+unequal sat
+shell unsat
+regulator witness a=-11/3 b=-11/3 s=11/5 t=1
+regulator sat
+reservoir unsat
+clock witness a=1/2 b=1 p=1/2 t=1
+clock sat
+length witness k=1 p=2 q=1 x=1/2
+length sat
