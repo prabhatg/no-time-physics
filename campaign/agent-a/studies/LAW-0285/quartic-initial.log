@@ -1,0 +1,16 @@
+top 2 unsat
+top 4 sat
+  [('j', '1')]
+top 6 unsat
+one repeated class unsat
+even missing unsat
+odd unique unsat
+volume sign parity unsat
+chord degree unsat
+mixed placement sat
+  [('a', '1'), ('b', '4'), ('j', '0'), ('m', '0')]
+row cap 1 unsat
+row cap 2 unsat
+row cap 4 unsat
+Haar W endpoint -3600*p**4 - 16740*p**3*q - 30320*p**2*q**2 - 26180*p*q**3 - 9440*q**4
+negative endpoint sat

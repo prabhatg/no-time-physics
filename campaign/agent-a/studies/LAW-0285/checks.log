@@ -1,0 +1,38 @@
+top 2 unsat
+top 4 sat
+  [('j', '1')]
+top 6 unsat
+one repeated class unsat
+even missing unsat
+odd unique unsat
+volume sign parity unsat
+chord degree unsat
+mixed placement sat
+  [('a', '1'), ('b', '4'), ('j', '0'), ('m', '0')]
+row cap 1 unsat
+row cap 2 unsat
+row cap 4 unsat
+Haar W endpoint -3600*p**4 - 16740*p**3*q - 30320*p**2*q**2 - 26180*p*q**3 - 9440*q**4
+negative endpoint unsat
+null overlap unsat
+blind channel sat
+  [('A', '0'), ('B', '0'), ('C', '0')]
+static control sat
+  [('A', '1'), ('B', '16'), ('C', '4')]
+opposite signs unsat
+one sign cancels sat
+  [('C', '1'), ('T', '-1')]
+clock sat
+  [('A', '3'), ('B', '10'), ('C', '6'), ('T', '5')]
+count fixed scale unsat
+hidden edge sat
+  [('A', '1'), ('B', '2'), ('C', '2'), ('T', '1')]
+two-size growth fit unsat
+ring 4 passed 36
+ring 6 passed 36
+ring 8 passed 36
+ring 16 passed 36
+ring 32 passed 36
+rounded design input 4 p, independent p^4 0.3333333333333333 0.01234568
+rounded design input 8 p, independent p^4 0.3695018528843 0.01864088
+draft encoding permits spurious origin via 0^0, fixed polynomial value -3600

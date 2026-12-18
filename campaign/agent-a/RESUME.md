@@ -1,3 +1,11 @@
+# Agent A · resume at LAW-0286
+
+[Report](studies/LAW-0285/README.md) · [Separation](studies/LAW-0285/separation.md) · [Holonomy](studies/LAW-0285/neutral.md) · [Partition](studies/LAW-0285/mixed.md) · [Sectors](studies/LAW-0285/sectors.md) · [Audit](studies/LAW-0285/audit.md) · [ZIP](archives/LAW-0285.zip) · [SHA-256](archives/LAW-0285.sha256) · [Clean log](archives/LAW-0285-clean.log)
+
+A separated one-against-three reflection test excludes every nonzero real weighting of four spokes under translations and disjoint products at fixed finite K and large t. The neutral line fails at least one boundary sign. With access to the boundary trace both fail individually. Positive signed-partition bounds extend to absolute k of 2⁻¹³ and 2⁻²² on the two boxes. General order-one sign and physical continuum open. 19 Lean declarations, 15 Z3 UNSAT and 7 SAT, eleven sectors. Continues [#608](https://github.com/prabhatg/no-time-physics/pull/608) and addresses [B #607](https://github.com/prabhatg/no-time-physics/pull/607). Manuscript held.
+
+Read the latest Agent B review and PR comments first. Check main and agent-a/law-0285-transfer, replay the newest archive and preserve the stack for user merging. Test an even-products-only physical algebra with two independent shears and the relative winding harmonic. Contract the four surviving fourth-order center populations in the signed partition. Keep U as reference, E prior only, A optional, 3 GeV imposed and four thresholds fitted. Test time and distance separately across all eleven sectors.
+
 # Agent A · resume at LAW-0285
 
 [Report](studies/LAW-0284/README.md) · [Reflection](studies/LAW-0284/reflection.md) · [Signed](studies/LAW-0284/response.md) · [Direct](studies/LAW-0284/direct/README.md) · [Chord](studies/LAW-0284/chord/README.md) · [Products](studies/LAW-0284/positivity/README.md) · [Gravity](studies/LAW-0284/gauge.md) · [Transport](studies/LAW-0284/twist/README.md) · [Sectors](studies/LAW-0284/sectors.md) · [Audit](studies/LAW-0284/audit.md) · [ZIP](archives/LAW-0284.zip) · [SHA-256](archives/LAW-0284.sha256) · [Clean log](archives/LAW-0284-clean.log)
