@@ -1,0 +1,15 @@
+== 1. Closed forms vs spectral integrals at real and complex z
+ z=           0.3: H2 0.6332393185 vs 0.6332393185; (z+2)H4 1.049835995 vs 1.049835995
+ z=           5.0: H2 0.1478891186 vs 0.1478891186; (z+2)H4 0.2465668102 vs 0.2465668102
+ z= (-3.0 + 2.0j): H2 (-0.1361709779 - 0.3284389237j) vs (-0.1361709779 - 0.3284389237j); (z+2)H4 (0.09475723868 - 0.4699993174j) vs (0.09475723868 - 0.4699993174j)
+ z=  (0.5 - 4.0j): H2 (0.09794509934 + 0.1824949206j) vs (0.09794509934 + 0.1824949206j); (z+2)H4 (0.1949336939 + 0.2617725372j) vs (0.1949336939 + 0.2617725372j)
+ z=(-20.0 + 0.1j): H2 (-0.05595409179 - 0.0003159295355j) vs (-0.05595408037 - 0.0003159652763j); (z+2)H4 (-0.1297035468 - 0.0009232797459j) vs (-0.1296999741 - 0.000934900543j)
+== 2. Off-cut zero search (argument principle on a big contour avoiding the cut, radius 50, eps 1e-6)
+ H2: min |H| over grid off the cut = 0.0193794
+ H4: min |H| over grid off the cut = 0.000728379
+== 3. Record-sum moments: D = U(1 + D'), E D = 1, E D^2 = 3/2, Var = 1/2 (Monte Carlo 1e6)
+ mean 1.0  E D^2 1.5011  var 0.501
+== 4. Fermion anticommutator C = R + R^T for the 1+1 cover hop on unit-density null squares (A's entries lam*u, lam*v, lam = rho/2)
+ m=128: mean links per event 3.37; contact b needed for bI + C >= 0: right 13.067, left 14.015 (max 17.604)
+ m=512: mean links per event 4.86; contact b needed for bI + C >= 0: right 32.282, left 29.011 (max 37.508)
+ m=2048: mean links per event 6.22; contact b needed for bI + C >= 0: right 65.255, left 69.743 (max 82.689)
