@@ -1,0 +1,152 @@
+LAW-0289.zip: OK
+43b8bd5f924e62afd0142d9fc97040397c03420bd381cb83dbd69961ffa0a24f  LAW-0289.zip
+Clean extracted archive
+ward passed
+boost passed
+action passed
+gates passed
+charge passed
+binding passed
+boxes passed
+23 UNSAT and 6 SAT, 37 Lean declarations recorded
+Full Lean replay passed
+'Recoil.bond' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recoil.quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recoil.defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recoil.resonance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recoil.exact_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recoil.density_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recoil.swap_to_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recoil.cyclic_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recoil.minor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recoil.symmetric_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recoil.isotropic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recoil.adm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recoil.adm_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recoil.lapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recoil.branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recoil.stable_wave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recoil.mechanical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recoil.detune' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recoil.product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recoil.enthalpy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recoil.clock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recoil.distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recoil.pair_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recoil.entrained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recoil.invisible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recoil.eigen_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recoil.speed_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recoil.saturated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recoil.kinetic_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recoil.binding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recoil.conformal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Boost.small_increments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Boost.sourced_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Boost.square_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Boost.clock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Boost.generator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Boost.deformation' depends on axioms: [propext, Classical.choice, Quot.sound]
+axis 0 energy 0; momentum residual lambda*(-f(0, 0, 0) + f(1, 0, 0))**3*(f(0, 0, 0) + f(1, 0, 0))/24
+axis 1 energy 0; momentum residual lambda*(-f(0, 0, 0) + f(0, 1, 0))**3*(f(0, 0, 0) + f(0, 1, 0))/24
+axis 2 energy 0; momentum residual lambda*(-f(0, 0, 0) + f(0, 0, 1))**3*(f(0, 0, 0) + f(0, 0, 1))/24
+seven resonant Fock transitions, 24 ordered factors per vertex
+nearest out-in q**3 - q**5/4 + q**7/40 + O(q**9)
+improved out-in 27*q**5/32 - 9*q**7/32 + O(q**9)
+matter flux residual 0, shift and Legendre current verified
+rod kinetic entry f - 2*gamma*v*w
+4 by 4 determinant and current verified
+dE/du shift verified
+rod out-in k**3 - 59*k**7/54 + O(k**10)
+sub-luminal control det(K),det(I-K) 7/24 1/24
+entrainment energy positive for 0<l<b and f>0
+seven generators, 49 anticommutators, H² and three energy currents verified
+Wilson common-mass velocity factor m - q1 - q2 + 3
+transverse Maxwell curl, charge-invariant real doublet verified
+5-site H-H edge bracket exact; H vs physical current residual at fields (1,2,0,0,0) -lambda/2
+D-D next-neighbor term -M0*N1/4 + M1*N0/4
+conditional order-two Lie-density recursion passed for EH and independent curvature improvement
+M 512*pi/3465 potential -2*pi*(63*r**10 - 385*r**8 + 990*r**6 - 1386*r**4 + 1155*r**2 - 693)/3465 self integral 1048576*pi**2/24249225
+psi upper [1.01256637061 +/- 4.36e-12] fraction upper [0.342597696294 +/- 4.93e-13]
+3 ADM proper mutual [0.9284244956063 +/- 3.43e-14] [0.9334105833986 +/- 3.99e-15] [-0.0007183100367016 +/- 3.65e-17]
+4 ADM proper mutual [0.9284244956063 +/- 3.43e-14] [0.9332310058894 +/- 2.86e-14] [-0.0005387325275262 +/- 2.74e-17]
+8 ADM proper mutual [0.9284244956063 +/- 3.43e-14] [0.9329616396257 +/- 3.46e-14] [-0.0002693662637631 +/- 1.37e-17]
+periodic5 unsat
+periodic8 unsat
+no_wrap witness g0=0 g1=1 g2=2 g3=3 g4=4 g5=5 g6=6 g7=7
+no_wrap sat
+periodic12 unsat
+periodic16 unsat
+periodic24 unsat
+periodic32 unsat
+periodic48 unsat
+periodic64 unsat
+full3 unsat
+full4 unsat
+full5 unsat
+rank unsat
+resonant unsat
+silent witness a=2 b=1 c=0 d=0
+silent sat
+speed unsat
+light unsat
+small_gap witness g=1 x=3/4
+small_gap sat
+luminal_free witness a=0 g=3 x=1
+luminal_free sat
+ghost witness a=2 b=1 g=1/2 x=1
+ghost sat
+inertia witness a=1 b=2 l=1
+inertia sat
+recoil unsat
+clock unsat
+rod unsat
+witness 1 1 6
+charge1_1 unsat
+witness 2 1 10
+charge2_1 unsat
+witness 2 2 12
+charge2_2 unsat
+witness 3 1 14
+charge3_1 unsat
+witness 3 3 18
+charge3_3 unsat
+witness 4 1 18
+witness 4 4 24
+witness 8 1 34
+witness 8 8 48
+witness 16 1 66
+witness 16 16 96
+witness 32 1 130
+witness 32 32 192
+8 nearest improved rod [0.414213562373 +/- 9.51e-14] [0.200645590322 +/- 3.81e-13] [0.352043387957 +/- 2.01e-13]
+8 scaled /u³ /u⁵ /u³ [0.854977470053 +/- 2.58e-13] [0.671398261957 +/- 4.21e-13] [0.726652124715 +/- 1.89e-13]
+8 Vfi, abs comm, Vrod, cost, Vrod/cost [0.000204764887891 +/- 4.34e-16] [8.48163936624e-5 +/- 3.80e-17] [0.000177855016625 +/- 4.58e-16] [0.000242059662117 +/- 3.87e-16] [0.734756939958 +/- 3.98e-13]
+8 boost ratio for u and 2u [0.900316316157 +/- 1.07e-13] [0.636619772368 +/- 4.19e-13]
+12 nearest improved rod [0.133974596216 +/- 4.39e-13] [0.0301586201876 +/- 1.32e-14] [0.132891296958 +/- 2.77e-13]
+12 scaled /u³ /u⁵ /u³ [0.933311441452 +/- 3.58e-13] [0.766334462253 +/- 3.88e-13] [0.925764819780 +/- 3.97e-14]
+12 Vfi, abs comm, Vrod, cost, Vrod/cost [8.53156461425e-5 +/- 2.79e-17] [1.14301292428e-5 +/- 1.49e-17] [8.24082520114e-5 +/- 2.39e-17] [1.02199634301e-5 +/- 2.33e-17] [8.06345859991 +/- 3.04e-12]
+12 boost ratio for u and 2u [0.954929658551 +/- 3.73e-13] [0.826993343133 +/- 3.12e-13]
+16 nearest improved rod [0.0582600835436 +/- 3.21e-14] [0.00747315543382 +/- 4.58e-15] [0.0590371058305 +/- 2.10e-14]
+16 scaled /u³ /u⁵ /u³ [0.962036270330 +/- 1.26e-13] [0.800211128337 +/- 3.25e-13] [0.974867072782 +/- 4.07e-13]
+16 Vfi, abs comm, Vrod, cost, Vrod/cost [4.31300642071e-5 +/- 4.22e-17] [2.51276114395e-6 +/- 3.15e-19] [4.26369696035e-5 +/- 4.33e-17] [8.50922818564e-7 +/- 2.54e-19] [50.1067413792 +/- 2.65e-12]
+16 boost ratio for u and 2u [0.974495358404 +/- 4.33e-13] [0.900316316157 +/- 1.07e-13]
+24 nearest improved rod [0.0176380902050 +/- 4.16e-14] [0.00101390438609 +/- 2.90e-15] [0.0178519648456 +/- 1.14e-14]
+24 scaled /u³ /u⁵ /u³ [0.982982258353 +/- 2.37e-13] [0.824430155125 +/- 2.14e-14] [0.994901631410 +/- 9.63e-14]
+24 Vfi, abs comm, Vrod, cost, Vrod/cost [1.51381015728e-5 +/- 1.17e-17] [2.67007201074e-7 +/- 7.73e-20] [1.51030221518e-5 +/- 3.96e-17] [2.30535770289e-8 +/- 4.48e-20] [655.127060450 +/- 4.07e-10]
+24 boost ratio for u and 2u [0.988615929465 +/- 3.70e-13] [0.954929658551 +/- 3.73e-13]
+32 nearest improved rod [0.00749721166717 +/- 3.24e-15] [0.000243073807748 +/- 3.88e-16] [0.00755762452683 +/- 9.72e-16]
+32 scaled /u³ /u⁵ /u³ [0.990398792649 +/- 1.71e-13] [0.832892044877 +/- 4.75e-13] [0.998379469457 +/- 4.85e-13]
+32 Vfi, abs comm, Vrod, cost, Vrod/cost [6.86129044678e-6 +/- 6.31e-19] [5.14405467894e-8 +/- 1.42e-20] [6.85622764247e-6 +/- 1.95e-19] [1.74309352077e-9 +/- 1.05e-21] [3933.36763678 +/- 1.91e-9]
+32 boost ratio for u and 2u [0.993586851144 +/- 2.06e-13] [0.974495358404 +/- 4.33e-13]
+48 nearest improved rod [0.00223333933758 +/- 2.43e-15] [3.22416837039e-5 +/- 7.57e-19] [0.00224221169916 +/- 3.97e-15]
+48 scaled /u³ /u⁵ /u³ [0.995723650443 +/- 4.65e-13] [0.838927746237 +/- 5.14e-14] [0.999679350369 +/- 3.04e-13]
+48 Vfi, abs comm, Vrod, cost, Vrod/cost [2.15162039511e-6 +/- 2.84e-18] [4.80529846795e-9 +/- 1.23e-22] [2.15130552185e-6 +/- 2.50e-18] [4.54600088961e-11 +/- 4.80e-23] [47323.0334550 +/- 6.02e-10]
+48 boost ratio for u and 2u [0.997146657350 +/- 3.64e-13] [0.988615929465 +/- 3.70e-13]
+64 nearest improved rod [0.000943958642993 +/- 6.39e-17] [7.67035048164e-6 +/- 2.40e-18] [0.000946140442509 +/- 1.63e-16]
+64 scaled /u³ /u⁵ /u³ [0.997592749769 +/- 2.00e-13] [0.841038228743 +/- 4.34e-13] [0.999898515382 +/- 4.87e-13]
+64 Vfi, abs comm, Vrod, cost, Vrod/cost [9.27098280722e-7 +/- 1.99e-19] [8.75142434992e-10 +/- 3.90e-22] [9.27055294112e-7 +/- 2.27e-19] [3.41484732419e-12 +/- 3.93e-24] [271477.816166 +/- 4.19e-7]
+64 boost ratio for u and 2u [0.998394393036 +/- 3.82e-13] [0.993586851144 +/- 2.06e-13]
+vmax [1.22474487139 +/- 1.59e-12]
+log force separation and SNR sigma=0.1 each [0.405465108108 +/- 1.65e-13] [2.86707127478 +/- 1.81e-12]
+LAW-0289 replay passed

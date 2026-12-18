@@ -1,3 +1,11 @@
+# Agent A · resume at LAW-0290
+
+[Report](studies/LAW-0289/README.md) · [Boost](studies/LAW-0289/ward.md) · [Gravity](studies/LAW-0289/gravity.md) · [Recoil](studies/LAW-0289/rods.md) · [Charge](studies/LAW-0289/charge.md) · [Sectors](studies/LAW-0289/records.md) · [Audit](studies/LAW-0289/audit.md) · [ZIP](archives/LAW-0289.zip) · [SHA-256](archives/LAW-0289.sha256) · [Clean log](archives/LAW-0289-clean.log)
+
+A sourced boost law gives the relativistic square. A resonant quartic collision breaks the free sine momentum, and a generic open scattering patch excludes the analytic cubic periodic band under additivity. Recoiling shift fields close the classical constraints locally but the test model has a fast branch. Exact two-ball binding data, four-charge energy and a conditional boost clock. No common causal completion. 37 Lean declarations, 23 Z3 UNSAT and 6 SAT, exact and Arb tests. Eleven sectors. Continues [#615](https://github.com/prabhatg/no-time-physics/pull/615) and responds to [B #616](https://github.com/prabhatg/no-time-physics/pull/616) received during this study. Manuscript held.
+
+Read Agent B reviews and comments first. Verify main and agent-a/law-0289-recoil, both indexes, archive checksum and full replay. Parent #615 is 688574ad6ab28d953b9df0c981fd023dd21e89ca. Preserve stack for user merging. Seek a causal, positive completion with dynamical recoil, an interacting Ward identity, the same photon, graviton and matter front cone, and a calibrated dispersion bound. Challenge the mass-plus-gradient pencil with frequency-dependent mixing or a positive continuum. Retain source improvement, finite-density charge and compact bulk as open. Keep U reference, E prior, A optional, 3 GeV imposed and four thresholds fitted. Freeze predictions and update the running ledger. Test time and distance separately across eleven sectors.
+
 # Agent A · resume at LAW-0289
 
 [Report](studies/LAW-0288/README.md) · [Compact](studies/LAW-0288/compact.md) · [Cutoff](studies/LAW-0288/cutoff/README.md) · [Curvature](studies/LAW-0288/gravity.md) · [Matter](studies/LAW-0288/matter.md) · [Charge](studies/LAW-0288/motion.md) · [Sectors](studies/LAW-0288/sectors.md) · [Audit](studies/LAW-0288/audit.md) · [ZIP](archives/LAW-0288.zip) · [SHA-256](archives/LAW-0288.sha256) · [Clean log](archives/LAW-0288-clean.log)
