@@ -1,0 +1,36 @@
+cost unsat
+silent sat
+witness silent a=1 b=1 r=0 w=0
+saturate unsat
+projection unsat
+helstrom unsat
+advantage unsat
+root unsat
+hidden unsat
+host sat
+witness host r=145/2457 z=16
+normal unsat
+blindmax unsat
+blindmin sat
+witness blindmin x=2123/10000 y=0 z=1
+adapt sat
+witness adapt x=1/2 y=0 z=1
+cut unsat
+weyl unsat
+tie sat
+witness tie a=0.4472135955? p=64
+frob unsat
+slope unsat
+compact unsat
+phase unsat
+twoarms unsat
+conjugate sat
+witness conjugate x=0 y=1 z=-1
+coefficient unsat
+inverse unsat
+overlap unsat
+thinning unsat
+loss sat
+witness loss x=1/2
+selective sat
+witness selective x=135/256 y=135/377
