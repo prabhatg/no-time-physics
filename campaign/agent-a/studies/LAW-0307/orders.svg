@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="930" height="350" viewBox="0 0 930 350" font-family="sans-serif"><rect width="930" height="350" fill="#fbfaf7"/>
+<text x="465" y="34" font-size="23" fill="#162f43" text-anchor="middle">Which three-event records are possible?</text>
+<path d="M420 58 L420 315" stroke="#d3d7d5" stroke-width="2"/>
+<text x="112" y="85" font-size="17" fill="#162f43" text-anchor="middle">Two layers</text>
+<path d="M75 207 L75 123" stroke="#162f43" stroke-width="2"/>
+<path d="M149 207 L75 123" stroke="#162f43" stroke-width="2"/>
+<circle cx="75" cy="207" r="8" fill="#162f43"/>
+<circle cx="75" cy="123" r="8" fill="#162f43"/>
+<circle cx="149" cy="207" r="8" fill="#08716b"/>
+<text x="112" y="251" font-size="18" fill="#08716b" text-anchor="middle">Allowed</text>
+<text x="297" y="85" font-size="17" fill="#162f43" text-anchor="middle">One pair only</text>
+<path d="M260 207 L260 123" stroke="#162f43" stroke-width="2"/>
+<circle cx="260" cy="207" r="8" fill="#162f43"/>
+<circle cx="260" cy="123" r="8" fill="#162f43"/>
+<circle cx="334" cy="165" r="8" fill="#b54a21"/>
+<text x="297" y="251" font-size="18" fill="#b54a21" text-anchor="middle">Forbidden</text>
+<text x="205" y="302" font-size="14" fill="#162f43" text-anchor="middle">Edges indicate causal precedence</text>
+<text x="664" y="85" font-size="17" fill="#162f43" text-anchor="middle">Fraction with exactly one comparable pair</text>
+<text x="578" y="134" font-size="15" fill="#162f43" text-anchor="end">Layered</text>
+<rect x="598" y="117" width="1" height="24" fill="#08716b"/>
+<text x="608" y="134" font-size="15" fill="#08716b" text-anchor="start">0.00%</text>
+<text x="578" y="189" font-size="15" fill="#162f43" text-anchor="end">Flat prediction</text>
+<rect x="598" y="172" width="207.42857142857144" height="24" fill="#162f43"/>
+<text x="815.4285714285714" y="189" font-size="15" fill="#162f43" text-anchor="start">18.86%</text>
+<text x="578" y="244" font-size="15" fill="#162f43" text-anchor="end">Flat simulation</text>
+<rect x="598" y="227" width="208.1023186" height="24" fill="#b54a21"/>
+<text x="816.1023186" y="244" font-size="15" fill="#b54a21" text-anchor="start">18.92%</text>
+<text x="673" y="302" font-size="14" fill="#162f43" text-anchor="middle">87,296 disjoint synthetic triples</text>
+</svg>
