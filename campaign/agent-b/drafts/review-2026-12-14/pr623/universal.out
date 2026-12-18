@@ -1,0 +1,18 @@
+1. Collinear photon conversion threshold, electron has -p^4/L^2, photon exact (eta_g=0):
+   optimal split x = 0.21132487  K^4 = 12 m^2 L^2, K/sqrt(mL) = 1.8612097
+   numeric: excess at 0.99K = -1.94e-06  at 1.01K = 2.15e-06
+2. Universal quartic: photon and electron share eta=1 (same dispersion function, masses differ).
+   gamma->ee                  max normalized excess -1.737e-03 (closed)
+   e->e gamma (Cherenkov)     max normalized excess -1.913e-06 (closed)
+   gamma->gamma gamma         max normalized excess -6.796e-07 (closed)
+3. Universal quartic with the other sign (+p^4), same test:
+   gamma->ee                  max normalized excess 5.409e-02 (OPEN)
+   e->e gamma                 max normalized excess 5.232e-02 (OPEN)
+   gamma->gamma gamma         max normalized excess 5.410e-02 (OPEN)
+4. Observational floor for the species-specific quartic (electron, m=0.511 MeV):
+   LHAASO 1.4 PeV photon: Lambda > 1.11e+24 eV = 1.11e+15 GeV = 9.1e-05 Planck masses
+   100 TeV photon: Lambda > 5.65e+21 eV = 5.65e+12 GeV = 4.6e-07 Planck masses
+5. Orientation splitting 80/2673 v^2 at Earth's speed in the CMB frame (v = 369.8 km/s):
+   v/c = 1.2335e-03, splitting = 4.55e-08; ion-clock anisotropy tests reach about 1e-18, ratio 4.6e+10
+6. Hydrogen check: gap(1s-2p) * a0 = (3/8) alpha^2 m * 1/(alpha m) = 3 alpha/8: 0.00273651
+7. 1/H for H=9/11 is 1.2222222222222223  not the reported pair redshift 10/9; B's #622 stocktake line equating them was wrong.
