@@ -1,0 +1,3 @@
+# Follow-up forecast after the small-box signatures
+
+The strict k=0 construction already gives six products with three negative norms. Keep K=0 and go one order beyond the limiting zero of the single-X Gram matrix. Predict that the same geometry, leaving two of the four holes for scalar mass monomers, produces a strictly separated four by four single-X coefficient at order t⁻⁴, with zero diagonal and a common positive off-diagonal by spatial permutation. That would give one positive and three negative directions at sufficiently large finite t. Check old-root terms, the costs of disconnected means, possible restoration by small fixed K, and an explicit bound. This is an exploratory extension.

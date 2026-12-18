@@ -1,0 +1,3 @@
+# Replacing the charged test channel
+
+The positive first harmonic for a second imposed charged hopping channel is known. Now keep the charged coned model untouched, K=0, L formal. Insert one neutral spinor determinant with scalar gauge-covariant adjacency hopping b on a specified noncontractible line alternating integer centers and old sites in the x₁ direction. Before enumeration my prediction is [Lᴺbᴺcos φ] log Z = 8(16/25)^(N/2) at every even side N≥4. Use Haar mark counting, independent direct Clifford moment checks and exact unit-mass labeled graph determinants. Account for old roots, sign of opposite facets, spectator allocation, reversed direction, and the difference between a line defect and bulk matter.

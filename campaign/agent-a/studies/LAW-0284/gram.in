@@ -1,0 +1,46 @@
+import Std
+namespace Signature
+abbrev Mat := Array (Array Int)
+-- Congruences of a symmetric matrix followed by positive integer rescaling.
+def eliminate (a : Mat) (n : Nat) : Nat × Nat × Nat := Id.run do
+  let mut g := a
+  let mut p := 0
+  let mut m := 0
+  for _ in [:n] do
+    let d := g.size
+    let mut pivot := d
+    for i in [:d] do
+      if g[i]![i]! != 0 then
+        pivot := i
+        break
+    if pivot == d then
+      for i in [:d] do
+        for j in [:d] do
+          if g[i]![j]! != 0 then
+            pivot := i
+            let r := (g[i]!).zipWith (· + ·) g[j]!
+            g := g.set! i r
+            g := g.map (fun v => v.set! i (v[i]!+v[j]!))
+            break
+        if pivot != d then break
+    if pivot == d then return (p,m,d)
+    let k := pivot
+    let q := g[k]![k]!
+    if q > 0 then p := p+1 else m := m+1
+    let mut h : Mat := #[]
+    let mut divisor : Nat := 0
+    for i in [:d] do
+      if i == k then continue
+      let mut row := #[]
+      for j in [:d] do
+        if j == k then continue
+        let v := (q*g[i]![j]! - g[i]![k]!*g[k]![j]!)*q.sign
+        divisor := Nat.gcd divisor v.natAbs
+        row := row.push v
+      h := h.push row
+    let f := Int.ofNat (max 1 divisor)
+    g := h.map (fun row => row.map (· / f))
+  return (p,m,g.size)
+
+def gram (key : Array Int) (rows : Array String) : Mat :=
+  rows.map (fun s => s.toList.toArray.map (fun c => key[c.toNat-65]!))

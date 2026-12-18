@@ -1,0 +1,194 @@
+LAW-0284.zip: OK
+d858f9a026c2e673a2d1578f113eccc2a89749abf0e36e5ff002d8db7346421c  LAW-0284.zip
+Clean extracted archive
+Direct pair and endpoint sums passed
+Shared-chord checks passed
+Class powers, saturation, separated reflection witness and finite margin passed
+twist checks passed
+Signed contractions, reflected forms, longitudinal modes, twist and calibration passed
+     17 sat
+     30 unsat
+'Joint.holonomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint.faithful' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint.addLoop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint.contractible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint.edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint.reindex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint.zeroCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint.pivot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint.pairRotation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint.pairSigns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint.boxSigns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint.force' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint.darkMode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joint.simulate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Strict.slots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Strict.spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Strict.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Strict.signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Strict.onlyOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Signature.inertia24' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+'Signature.inertia48' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+'Signature.inertia72' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+histogram entries 4292
+n 4 norm 1067489280 ordered off-diagonal, direct / crossed / sum
+2208 0 0 0 0.0
+288 274432/891 -921632/57915 5638816/19305 292.090961
+288 274432/891 -918032/57915 5640016/19305 292.153121
+2304 274432/891 -246928/15795 50798032/173745 292.371188
+2304 274432/891 -2710808/173745 50803432/173745 292.402268
+1152 274432/891 -533504/34749 10169344/34749 292.651414
+576 41728/81 -14720/3861 5922944/11583 511.34801
+n 8 norm 64482273898663536 ordered off-diagonal, direct / crossed / sum
+9024 0 0 0 0.0
+384 217779757615689728/447793568740719 -11114186671578112/447793568740719 206665570944111616/447793568740719 461.519739
+3072 227978845343978240/447793568740719 -68144967488680/2618675840589 216326055903413960/447793568740719 483.093262
+3072 227978845343978240/447793568740719 -1292933284903120/49754840971191 216342445779850160/447793568740719 483.129864
+384 705380761229103104/1343380706222157 -35002152944438272/1343380706222157 670378608284664832/1343380706222157 499.023549
+1536 37339745277341696/70704247695903 -12327389570499328/447793568740719 672472991557994240/1343380706222157 500.582589
+2304 2179021384606742528/4030142118666471 -110595144913595308/4030142118666471 2068426239693147220/4030142118666471 513.239032
+2304 2179021384606742528/4030142118666471 -110477700941676304/4030142118666471 2068543683665066224/4030142118666471 513.268173
+6912 2179021384606742528/4030142118666471 -4052742067460288/149264522913573 2069597348785314752/4030142118666471 513.52962
+3072 757807432624421120/1343380706222157 -39420896698987292/1343380706222157 79820726213937092/149264522913573 534.760201
+3072 757807432624421120/1343380706222157 -2069693462899024/70704247695903 718483256829339664/1343380706222157 534.832199
+192 773929062260609024/1343380706222157 -43616089429851584/1343380706222157 81145885870084160/149264522913573 543.638128
+192 773929062260609024/1343380706222157 -2287321705524992/70704247695903 243489983285211392/447793568740719 543.754981
+768 3721805315223548800/4030142118666471 -11589341246555680/447793568740719 3617501244004547680/4030142118666471 897.611334
+384 3888922819961645056/4030142118666471 -35304871360604032/1343380706222157 3783008205879832960/4030142118666471 938.678611
+n 4
+diagonals [Fraction(0, 1), Fraction(5922944, 11583)]
+reflection [1 1 0 0] edges 24 signature (17, 7, 0)
+null pair 16 24 5922944/11583 reflection 27 19
+projection -153093472/173745 -151621856/173745 difference 8.46997611
+projection -153093472/173745 19090696/173745 difference 991.01653573
+projection 5408276752/521235 -55068496/173745 difference -10692.83958291
+projection -153093472/173745 -151621856/173745 difference 8.46997611
+projection -153093472/173745 19090696/173745 difference 991.01653573
+zero (1, 9, 0)
+q -2000 (1, 3, 6) longitudinal (1, 0, 3)
+q 0011 (2, 4, 4) longitudinal (0, 0, 4)
+zero (2, 4, 4)
+q 0101 (2, 4, 4) longitudinal (0, 0, 4)
+zero (2, 4, 4)
+q 0110 (2, 4, 4) longitudinal (0, 0, 4)
+zero (2, 4, 4)
+q 1001 (2, 4, 4) longitudinal (0, 0, 4)
+zero (2, 4, 4)
+q 1010 (2, 4, 4) longitudinal (0, 0, 4)
+zero (2, 4, 4)
+q 1100 (2, 4, 4) longitudinal (0, 0, 4)
+zero (2, 4, 4)
+q 1111 (1, 3, 6) longitudinal (1, 0, 3)
+q -1111 (1, 3, 6) longitudinal (1, 0, 3)
+n 8
+diagonals [Fraction(0, 1), Fraction(3617501244004547680, 4030142118666471), Fraction(3783008205879832960, 4030142118666471)]
+reflection [1 1 0 0] edges 48 signature (35, 13, 0)
+null pair 16 24 3783008205879832960/4030142118666471 reflection 27 19
+diagonals [Fraction(0, 1)]
+reflection [0 0 0 1] edges 72 signature (26, 26, 20)
+null pair 7 38 243489983285211392/447793568740719 reflection 6 39
+projection -6218312871425924432/4030142118666471 -1550363557375486996/4030142118666471 difference 1158.25923171
+projection -6841305447399929728/4030142118666471 -5762752541973022336/4030142118666471 difference 267.62155618
+projection -6218312871425924432/4030142118666471 -2060905494675755824/1343380706222157 difference 8.83253899
+projection -6685557303406428404/4030142118666471 804710068454984692/4030142118666471 difference 1858.56159691
+projection 151151239543709989880/1343380706222157 257613186834469478/447793568740719 difference -111940.27075623
+projection -6218312871425924432/4030142118666471 -171716025895886540/447793568740719 difference 1159.47986467
+projection 151151239543709989880/1343380706222157 1769875705366776802/1343380706222157 difference -111198.08639982
+projection 913748742709659869008/4030142118666471 2321925768848463316/1343380706222157 difference -225000.24532712
+projection 441017092888278120776/12090426355999413 -15004425346638452968/12090426355999413 difference -37717.57130869
+projection -6218312871425924432/4030142118666471 -2060905494675755824/1343380706222157 difference 8.83253899
+projection -6685557303406428404/4030142118666471 804710068454984692/4030142118666471 difference 1858.56159691
+zero (1, 9, 0)
+q -2000 (1, 3, 6) longitudinal (1, 0, 3)
+q 0001 (2, 8, 0) longitudinal (1, 3, 0)
+q -2001 (2, 8, 0) longitudinal (1, 3, 0)
+q 0010 (2, 8, 0) longitudinal (1, 3, 0)
+q -2010 (2, 8, 0) longitudinal (1, 3, 0)
+q 0011 (2, 4, 4) longitudinal (0, 0, 4)
+zero (2, 4, 4)
+q 0100 (2, 8, 0) longitudinal (1, 3, 0)
+q -2100 (2, 8, 0) longitudinal (1, 3, 0)
+q 0101 (2, 4, 4) longitudinal (0, 0, 4)
+zero (2, 4, 4)
+q 0110 (2, 4, 4) longitudinal (0, 0, 4)
+zero (2, 4, 4)
+q 0111 (1, 7, 2) longitudinal (1, 3, 0)
+q -2111 (1, 7, 2) longitudinal (1, 3, 0)
+q 1000 (2, 8, 0) longitudinal (1, 3, 0)
+q -1000 (2, 8, 0) longitudinal (1, 3, 0)
+q 1001 (2, 4, 4) longitudinal (0, 0, 4)
+zero (2, 4, 4)
+q 1010 (2, 4, 4) longitudinal (0, 0, 4)
+zero (2, 4, 4)
+q 1011 (1, 7, 2) longitudinal (1, 3, 0)
+q -1011 (1, 7, 2) longitudinal (1, 3, 0)
+q 1100 (2, 4, 4) longitudinal (0, 0, 4)
+zero (2, 4, 4)
+q 1101 (1, 7, 2) longitudinal (1, 3, 0)
+q -1101 (1, 7, 2) longitudinal (1, 3, 0)
+q 1110 (1, 7, 2) longitudinal (1, 3, 0)
+q -1110 (1, 7, 2) longitudinal (1, 3, 0)
+q 1111 (1, 3, 6) longitudinal (1, 0, 3)
+q -1111 (1, 3, 6) longitudinal (1, 0, 3)
+negative mixed channel unsat
+odd current with neutral sat
+one species odd current unsat
+flat signs unsat
+growth from zero unsat
+orthogonal star unsat
+paired spokes sat
+equal refresh, unequal duration sat
+odd integer subdivision impossible unsat
+held time, hidden refinement rational sat
+N normalized spin ratio, cost, relative leading coefficient / 8
+4 1.000000000000 0 [0.4096000000000 +/- 3e-18]
+8 1.000000000000 0 [0.1677721600000 +/- 3e-18]
+16 1.000000000000 0 [0.02814749767107 +/- 4.41e-15]
+32 1.000000000000 0 [0.0007922816251426 +/- 4.34e-17]
+64 1.000000000000 0 [6.277101735387e-7 +/- 3.20e-20]
+128 1.000000000000 0 [3.940200619639e-13 +/- 4.48e-26]
+relative coefficient length [4.481420117725 +/- 4.51e-13] strip [3.092144466763 +/- 2.79e-13]
+old 4 q 79 scaled Z lower [2159.227699194 +/- 2.09e-10] upper [2159.227699206 +/- 2.09e-10]
+old 8 q 150 scaled Z lower [4122.210933357 +/- 2.73e-10] upper [4122.210933501 +/- 2.35e-10]
+old, event probability and SE 4 [0.3333333333333 +/- 3.34e-14] [0.004714045207910 +/- 3.17e-16]
+old, event probability and SE 4 [0.01234567901235 +/- 4.33e-15] [0.001104231100000 +/- 1.04e-16]
+old, event probability and SE 8 [0.3695018528843 +/- 1.86e-15] [0.004826699012776 +/- 4.20e-16]
+old, event probability and SE 8 [0.01864088306456 +/- 4.94e-15] [0.001352530980907 +/- 2.09e-16]
+two-source power unsat
+same-class repeated unsat
+two different K squares unsat
+one zero possible algebraically sat
+odd leading unsat
+second same unsat
+fourth same unsat
+fourth mixed sat
+two-pair diagonal unsat
+two-pair exchange sat
+side height stars components permutations 4 1 127 8 24
+side height stars components permutations 6 1 647 27 24
+side height stars components permutations 8 1 2047 64 24
+side height stars components permutations 8 3 2047 65 24
+side height stars components permutations 12 1 10367 216 24
+side height stars components permutations 12 3 10367 217 24
+side height stars components permutations 12 5 10367 218 24
+side q for t>=2^q and |k|<=2^(-q) 4 2510
+side q for t>=2^q and |k|<=2^(-q) 8 40016
+side q for t>=2^q and |k|<=2^(-q) 12 202543
+mixed determinant -1152 transfer -2/25
+Haar trace square 2
+old root at N 4 unsat
+positive spectators at N 4 sat
+line N, strength 4 2048/625
+old root at N 6 unsat
+positive spectators at N 6 sat
+line N, strength 6 32768/15625
+old root at N 8 unsat
+positive spectators at N 8 sat
+line N, strength 8 524288/390625
+old root at N 10 unsat
+positive spectators at N 10 sat
+line N, strength 10 8388608/9765625
+old root at N 12 unsat
+positive spectators at N 12 sat
+line N, strength 12 134217728/244140625
+LAW-0284 replay passed
