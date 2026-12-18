@@ -3,30 +3,42 @@ percolation rank D mismatched_labels badNorm badOverlap 1 1 0 0 0 -
 signed rank D mismatched_labels badNorm badOverlap 1 1 0 0 0 -
 subset rank D mismatched_labels badNorm badOverlap 1 1 0 0 0 -
 layers rank D mismatched_labels badNorm badOverlap 1 1 0 0 0 -
+canonical classes nonzeroPaths excluded 1 1 0
 size labelled classes layers firstForbidden twoLabs eligibleLabs 2 2 2 2 0 0 0
 percolation rank D mismatched_labels badNorm badOverlap 2 1 0 0 0 -
 signed rank D mismatched_labels badNorm badOverlap 2 3/5 0 1 0 -
 subset rank D mismatched_labels badNorm badOverlap 2 3/5 0 1 0 -
 layers rank D mismatched_labels badNorm badOverlap 2 1 0 0 0 -
+canonical classes nonzeroPaths excluded 2 2 0
 size labelled classes layers firstForbidden twoLabs eligibleLabs 3 7 5 4 1 0 0
 percolation rank D mismatched_labels badNorm badOverlap 5 7/4 0 1 1 ((0, 0), (0, 1), '-I/2')
 signed rank D mismatched_labels badNorm badOverlap 5 2307/6800 1 2 1 ((0, 0), (0, 1), '27/170 - 3*I/85')
 subset rank D mismatched_labels badNorm badOverlap 5 27/80 0 2 1 ((0, 0), (0, 1), '1/16 - I/16')
 layers rank D mismatched_labels badNorm badOverlap 4 1 0 0 0 -
+canonical classes nonzeroPaths excluded 5 6 1
 size labelled classes layers firstForbidden twoLabs eligibleLabs 4 40 16 8 2 1 0
 percolation rank D mismatched_labels badNorm badOverlap 16 3 0 3 6 ((0, 0, 0), (0, 0, 1), '-3*I/8')
 signed rank D mismatched_labels badNorm badOverlap 16 26640252319/162962924800 14 5 6 ((0, 0, 0), (0, 0, 1), '927/25636 - 423*I/25636')
 subset rank D mismatched_labels badNorm badOverlap 16 2443/16640 0 5 6 ((0, 0, 0), (0, 0, 1), '3/208 - 3*I/208')
 layers rank D mismatched_labels badNorm badOverlap 8 1 0 0 0 -
+canonical classes nonzeroPaths excluded 16 26 14
 size labelled classes layers firstForbidden twoLabs eligibleLabs 5 357 63 16 4 10 0
 mask86 amplitudes -I/32 5661/926120 + 963*I/231530 9/16640 - 7*I/16640 0
 percolation rank D mismatched_labels badNorm badOverlap 63 769/128 0 11 39 ((0, 0, 0, 0), (0, 0, 0, 1), '-I/4')
 signed rank D mismatched_labels badNorm badOverlap 63 73694416976633742564624165629/998068422689202985576095744000 204 16 39 ((0, 0, 0, 0), (0, 0, 0, 1), '57/8080 - 9*I/2020')
 subset rank D mismatched_labels badNorm badOverlap 63 646337/10649600 0 16 39 ((0, 0, 0, 0), (0, 0, 0, 1), '1/320 - I/320')
 layers rank D mismatched_labels badNorm badOverlap 16 1 0 0 0 -
+canonical classes nonzeroPaths excluded 63 153 204
+canonical mask86 mass 1/120 labelling retained False
 size labelled classes layers firstForbidden twoLabs eligibleLabs 6 4824 318 32 8 101 0
 percolation rank D mismatched_labels badNorm badOverlap 318 206219/16384 0 44 284 ((0, 0, 0, 0, 0), (0, 0, 0, 0, 1), '-5*I/32')
 signed rank D mismatched_labels badNorm badOverlap 318 3126855081130319338538243615889921115487879998275037867283313843473154960640410718213/101063184338910694820795066747031300552995763217398869393701472749406281008414720000000 3621 63 284 ((0, 0, 0, 0, 0), (0, 0, 0, 0, 1), '657/476992 - 489*I/476992')
 subset rank D mismatched_labels badNorm badOverlap 318 966360709/39531315200 0 63 284 ((0, 0, 0, 0, 0), (0, 0, 0, 0, 1), '5/7424 - 5*I/7424')
 layers rank D mismatched_labels badNorm badOverlap 32 1 0 0 0 -
+canonical classes nonzeroPaths excluded 318 1199 3625
 growth fair settings and reports 16 cells x 1/16. S=0. Constant reporting S=2
+support N overlapSquared rawQ totalNorm 1 1/2 5/4 3/2
+support N overlapSquared rawQ totalNorm 10 1/101 61/101 111/101
+support N overlapSquared rawQ totalNorm 100 1/10001 5101/10001 10101/10001
+support N overlapSquared rawQ totalNorm 1000 1/1000001 501001/1000001 1001001/1000001
+support N overlapSquared rawQ totalNorm 10000 1/100000001 50010001/100000001 100010001/100000001

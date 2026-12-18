@@ -1,0 +1,129 @@
+ports c eta singletons S 1 1 2 2
+ports c eta singletons S 1 0.85 2 2
+segments [1] 2
+ports c eta singletons S 2 1 2 2.414213562
+ports c eta singletons S 2 0.85 2 2.044269299
+segments [2] 2.414213562
+segments [1, 1] 2
+ports c eta singletons S 3 1 4 2.414213562
+ports c eta singletons S 3 0.85 4 2.044269299
+segments [3] 2.414213562
+segments [2, 1] 2.414213562
+segments [1, 2] 2.414213562
+segments [1, 1, 1] 2
+ports c eta singletons S 4 1 2 2.724873734
+ports c eta singletons S 4 0.85 2 2.077471273
+segments [4] 2.724873734
+segments [3, 1] 2.414213562
+segments [2, 2] 2.621320344
+segments [1, 3] 2.414213562
+segments [1, 1, 1, 1] 2
+ports c eta singletons S 5 1 4 2.724873734
+ports c eta singletons S 5 0.85 4 2.077471273
+segments [5] 2.724873734
+segments [4, 1] 2.724873734
+segments [3, 2] 2.621320344
+segments [2, 3] 2.621320344
+segments [1, 4] 2.724873734
+segments [1, 1, 1, 1, 1] 2
+ports c eta singletons S 6 1 4 2.776650429
+ports c eta singletons S 6 0.85 4 2.083004935
+segments [6] 2.776650429
+segments [5, 1] 2.724873734
+segments [4, 2] 2.776650429
+segments [3, 3] 2.621320344
+segments [2, 4] 2.776650429
+segments [1, 5] 2.724873734
+segments [1, 1, 1, 1, 1, 1] 2
+ports c eta singletons S 7 1 8 2.776650429
+ports c eta singletons S 7 0.85 8 2.083004935
+segments [7] 2.776650429
+segments [6, 1] 2.776650429
+segments [5, 2] 2.776650429
+segments [4, 3] 2.776650429
+segments [3, 4] 2.776650429
+segments [2, 5] 2.776650429
+segments [1, 6] 2.776650429
+segments [1, 1, 1, 1, 1, 1, 1] 2
+ports c eta singletons S 8 1 2 2.821955038
+ports c eta singletons S 8 0.85 2 2.08784689
+segments [8] 2.821955038
+segments [7, 1] 2.776650429
+segments [6, 2] 2.802538777
+segments [5, 3] 2.776650429
+segments [4, 4] 2.815482951
+segments [3, 5] 2.776650429
+segments [2, 6] 2.802538777
+segments [1, 7] 2.776650429
+segments [1, 1, 1, 1, 1, 1, 1, 1] 2
+ports c eta singletons S 9 1 4 2.821955038
+ports c eta singletons S 9 0.85 4 2.08784689
+segments [9] 2.821955038
+segments [8, 1] 2.821955038
+segments [7, 2] 2.802538777
+segments [6, 3] 2.802538777
+segments [5, 4] 2.815482951
+segments [4, 5] 2.815482951
+segments [3, 6] 2.802538777
+segments [2, 7] 2.802538777
+segments [1, 8] 2.821955038
+segments [1, 1, 1, 1, 1, 1, 1, 1, 1] 2
+ports c eta singletons S 10 1 4 2.825191081
+ports c eta singletons S 10 0.85 4 2.088192744
+segments [10] 2.825191081
+segments [9, 1] 2.821955038
+segments [8, 2] 2.825191081
+segments [7, 3] 2.802538777
+segments [6, 4] 2.821955038
+segments [5, 5] 2.815482951
+segments [4, 6] 2.821955038
+segments [3, 7] 2.802538777
+segments [2, 8] 2.825191081
+segments [1, 9] 2.821955038
+segments [1, 1, 1, 1, 1, 1, 1, 1, 1, 1] 2
+axisFree 2.414213562
+displacement 0 1 0 1 0
+slot transpose 0 0 0
+displacement 0.7853981634 0.7071067812 0.7071067812 -0.7071067812 0.7071067812
+slot transpose 0.7853981634 -0.00390625 0.1830127019
+displacement 1.570796327 0 1 0 -1
+slot transpose 1.570796327 -0.0078125 0.25
+displacement 3.141592654 -1 0 -1 0
+slot transpose 3.141592654 0 0
+span rival 3 (3, 3, 3) (1, [0, 2, 1, 0, 2, 1]) (0, [1, 0, 2, 1, 0, 2])
+mobile t ratio necessaryWidth A10lower 2 10 [7.98779743 +/- 4.99e-10] vacuous
+mobile t ratio necessaryWidth A10lower 2 15 [2.53854286 +/- 7.97e-11] vacuous
+mobile t ratio necessaryWidth A10lower 2 20 [1.38595340 +/- 7.93e-10] vacuous
+mobile t ratio necessaryWidth A10lower 2 25 [0.913456174 +/- 2.80e-10] vacuous
+mobile t ratio necessaryWidth A10lower 2 30 [0.665451535 +/- 4.75e-10] vacuous
+mobile t ratio necessaryWidth A10lower 2 60 [0.229969086 +/- 4.45e-10] vacuous
+mobile t ratio necessaryWidth A10lower 2 120 [0.0934615525 +/- 1.19e-11] [0.0659970691 +/- 4.24e-11]
+mobile t ratio necessaryWidth A10lower 2 240 [0.0420237200 +/- 1.76e-11] [0.540187588 +/- 2.13e-10]
+mobile t ratio necessaryWidth A10lower 2 480 [0.0199547913 +/- 2.95e-11] [0.637352961 +/- 1.36e-10]
+mobile t ratio necessaryWidth A10lower 2 960 [0.00973208451 +/- 4.65e-12] [0.659088896 +/- 1.53e-10]
+mobile t ratio necessaryWidth A10lower 4 5 [19.5765051 +/- 2.48e-9] vacuous
+mobile t ratio necessaryWidth A10lower 4 10 [3.18066794 +/- 8.64e-10] vacuous
+mobile t ratio necessaryWidth A10lower 4 15 [1.49737252 +/- 7.77e-10] vacuous
+mobile t ratio necessaryWidth A10lower 4 20 [0.931436645 +/- 4.72e-10] vacuous
+mobile t ratio necessaryWidth A10lower 4 25 [0.661717256 +/- 2.60e-10] vacuous
+mobile t ratio necessaryWidth A10lower 4 30 [0.507859431 +/- 2.96e-10] vacuous
+mobile t ratio necessaryWidth A10lower 4 60 [0.204542649 +/- 3.81e-10] vacuous
+mobile t ratio necessaryWidth A10lower 4 120 [0.0915627475 +/- 2.65e-11] [0.143960072 +/- 1.14e-10]
+mobile t ratio necessaryWidth A10lower 4 240 [0.0433827219 +/- 4.36e-11] [0.744737815 +/- 4.68e-10]
+mobile t ratio necessaryWidth A10lower 4 480 [0.0211349021 +/- 4.83e-11] [0.879291461 +/- 8.16e-11]
+mobile t ratio necessaryWidth A10lower 4 960 [0.0104344324 +/- 2.19e-12] [0.911136539 +/- 3.01e-10]
+mobile t ratio necessaryWidth A10lower 6 5 [9.83888482 +/- 3.34e-9] vacuous
+mobile t ratio necessaryWidth A10lower 6 10 [2.36973292 +/- 3.85e-9] vacuous
+mobile t ratio necessaryWidth A10lower 6 15 [1.21157393 +/- 2.23e-9] vacuous
+mobile t ratio necessaryWidth A10lower 6 20 [0.788385797 +/- 4.25e-11] vacuous
+mobile t ratio necessaryWidth A10lower 6 25 [0.577263572 +/- 2.66e-10] vacuous
+mobile t ratio necessaryWidth A10lower 6 30 [0.452898534 +/- 2.74e-10] vacuous
+mobile t ratio necessaryWidth A10lower 6 60 [0.194259781 +/- 1.55e-11] vacuous
+mobile t ratio necessaryWidth A10lower 6 120 [0.0900519232 +/- 1.30e-11] [0.179544847 +/- 3.43e-10]
+mobile t ratio necessaryWidth A10lower 6 240 [0.0434095467 +/- 4.99e-11] [0.781146032 +/- 1.54e-10]
+mobile t ratio necessaryWidth A10lower 6 480 [0.0213227605 +/- 2.53e-11] [0.920937461 +/- 3.47e-10]
+mobile t ratio necessaryWidth A10lower 6 960 [0.0105688599 +/- 3.74e-11] [0.954647912 +/- 1.66e-10]
+pulse fraction and screen 0 1.000000000
+pulse fraction and screen 1/4 [0.9950041653 +/- 2.20e-11]
+pulse fraction and screen 1/2 [0.9900166556 +/- 4.05e-11]
+pulse fraction and screen 1 [0.9800665778 +/- 4.13e-11]

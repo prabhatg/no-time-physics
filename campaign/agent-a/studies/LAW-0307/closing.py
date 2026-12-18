@@ -54,6 +54,7 @@ def twolabs(r):
     return False
 names=['percolation','signed','subset','layers']
 labels={():()};hist={():[one]*4};eligible={()}
+prob={():F(1)};supported={()}
 for n in range(1,7):
     kids={r:grow(r) for r in hist}
     out={x:[a*b for a,b in zip(hist[r],t)] for r in hist for x,t in kids[r].items()}
@@ -102,6 +103,16 @@ for n in range(1,7):
             assert err==0 and rank==len(orders)
             if n<=4:assert F(str(norm))==[0,1,1,F(7,4),3][n]
         if j==3:assert norm==1 and rank==len(weak) and not (err or diag or wrong)
+    # Escape: one allowed parent class per child. Equal weight for each retained child.
+    pick={x:min(parent[x]) for x in orders}
+    den={r:list(pick.values()).count(r) for r in prob}
+    assert min(den.values())>=1
+    prob={x:prob[r]/den[r] for x,r in pick.items()}
+    assert sum(prob.values())==1 and min(prob.values())>0
+    supported={r for r in out if r[:-1] in supported and labels[r[:-1]]==pick[new[r]]}
+    assert set(map(new.get,supported))==set(orders)
+    print('canonical classes nonzeroPaths excluded',len(prob),len(supported),len(out)-len(supported))
+    if n==5: print('canonical mask86 mass',prob[new[lab]],'labelling retained',lab in supported)
     hist=out;labels=new;eligible=viable
 # exact CHSH for recorded fair alternative bits x,y, predetermined outcomes for both settings
 assert max(a*(c+d)+b*(c-d) for a in [-1,1] for b in [-1,1] for c in [-1,1] for d in [-1,1])==2
@@ -114,3 +125,9 @@ for r,t in hist.items():
     v[x,y,a,b]+=F(str(sq(t[3])))
 assert len(v)==16 and set(v.values())=={F(1,16)}
 print('growth fair settings and reports',len(v),'cells x 1/16. S=0. Constant reporting S=2')
+# t=(1-exp(i phi))/2=(1-iN)/(1+N^2), t+(1-t)=1
+for N in (1,10,100,1000,10000):
+    t=C(F(1,N*N+1),F(-N,N*N+1))
+    assert sq(t)+sq(one-t)==1
+    raw=p*t+(one-p)
+    print('support N overlapSquared rawQ totalNorm',N,sq(t),sq(raw),sq(raw)+sq(p*(one-t)))
