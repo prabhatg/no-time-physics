@@ -33,4 +33,3 @@ for sign,inside,outside in [(1,F(924,1000),F(87,100)),(-1,F(924,1000),F(11,10))]
     if '--write' in sys.argv:file.write_text(sol.to_smt2())
     else:assert file.read_text()==sol.to_smt2()
     print(file.stem,'unsat')
-

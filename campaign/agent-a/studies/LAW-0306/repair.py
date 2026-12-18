@@ -28,4 +28,3 @@ for n in range(6):
                 assert sum((C(x)*nd[u] for u,_,_ in children(r)),C(0))==C(x)*d[r]
         print('unread sixth event verified',len(w))
     d=nd
-

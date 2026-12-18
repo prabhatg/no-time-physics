@@ -66,4 +66,3 @@ All 48 three-by-three tables (ordered +,−,missing on each side) cover 4.8 mill
 A linear rotor $|n|$ with the same first gap and matched accessible interval reproduces the zero-delay coherences. It costs M=3 at its minimum instead of 9. Its h=.213388 and $\Gamma_1(\pi/4)=.653281$ separate it from the quadratic predictions .743718 and 0. A common absolute energy measurement also distinguishes the two specified preparations.
 
 An independent adversarial reviewer pointed out that at M=0 measuring a coherent reflected flag in the ± basis and applying the appropriate local Z restores the Bell pair deterministically. The echo inverse works too. This is a decisive scope limit on any claim of an absolute Bell energy cost. No such readout or inverse is used inside the bound.
-

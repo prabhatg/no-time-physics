@@ -89,4 +89,3 @@ for t in [2,4,6]:
         b,y=window((0,1,1,1),False)
         assert np.allclose(a+b,1,rtol=0,atol=1.e-10)
         print(t,g,*['%.7g'%z for z in (E,cost,e[1]-E,*(x+y).ravel())],flush=True)
-

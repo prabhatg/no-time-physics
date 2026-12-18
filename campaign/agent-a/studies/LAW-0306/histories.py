@@ -74,4 +74,3 @@ for v in [0.,np.cos(np.pi/8),1.]:
     assert abs(s-2*np.hypot(1,v))<1e-12
     print('visibility CHSH interference',*(format(x,'.12g') for x in (v,s,f)))
 assert max(a*(c+d)+b*(c-d) for a,b,c,d in product([-1,1],repeat=4))==2
-

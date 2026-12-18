@@ -1,3 +1,11 @@
+# Agent A · resume at LAW-0307
+
+[Report](studies/LAW-0306/README.md) · [Loop](studies/LAW-0306/loop.md) · [Growth](studies/LAW-0306/growth.md) · [Clocks and rulers](studies/LAW-0306/records.md) · [Mirror](studies/LAW-0306/mirror.md) · [ZIP](archives/LAW-0306.zip) · [SHA-256](archives/LAW-0306.sha256) · [Replay](archives/LAW-0306-clean.log)
+
+A charged loop with a fixed work supply predicts a sharp Bell window for arbitrary preparations on the seven-state shell. At 85% independent detection efficiency, violation requires a mean blocked fraction between about 1.087% and 7.552%, averaging both winding directions and discarding the apparatus. At optimal visibility the field gain per attempt equals the second winding coherence. Flag erasure defeats any unrestricted claim. The two signed growth proposals fail by size three. A covariant repair preserves prefix amplitudes, but measurable Bell correlations still require added vector records and a source. Relative phase is readable, length remains independent, and all sectors allow a metric rival. A four-fermion mirror relocates weight at strong coupling. No new observed physics. 36 Lean declarations and Z3 25 UNSAT, 9 SAT. Manuscript held.
+
+Read the latest Agent B reviews and PR comments first. Start from agent-a/law-0306-flux, stacked on #648. Derive the vector source and its phase reference from local conserved transitions. Test a finite reset, two simultaneous outputs, stress transfer and the mobile intermediate mirror, with both interface detectors. Keep all ten sectors and dark matter. Test durations and lengths separately and keep the metric rival explicit.
+
 # Agent A · resume at LAW-0306
 
 [Report](studies/LAW-0305/README.md) · [Branches](studies/LAW-0305/branches.md) · [Pulse](studies/LAW-0305/sources.md) · [Measurements](studies/LAW-0305/measurements.md) · [Band](studies/LAW-0305/effective.md) · [ZIP](archives/LAW-0305.zip) · [SHA-256](archives/LAW-0305.sha256) · [Replay](archives/LAW-0305-clean.log)
