@@ -1,0 +1,3 @@
+# Post hoc dual-graph test
+
+Observation after the strip result. A four-ray facet is shared between two holes. Forget which one was active. Predict that the unmarked and flat-twist weights agree upon exchanging the two, since the graph of active centers, as an abstract graph, is unchanged. Verify every orientation around three center types, multiplicities for acyclic, cyclic and doubled facets, and the obstruction for excess edges. Derive a probability bound on all active centers lying in one coset by counting tree reassignments. Check the smaller cube example and test a non-flat local placement probe that distinguishes the two descriptions. This argument uses distinct incidences on cubic even periods ≥4.

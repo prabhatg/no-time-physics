@@ -1,0 +1,6 @@
+'Saturation.account' depends on axioms: [propext, Quot.sound]
+'Saturation.onlyCenters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Saturation.centerStates' depends on axioms: [propext, Quot.sound]
+'Saturation.evenVolumeSubset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Saturation.nextPower' depends on axioms: [propext, Quot.sound]
+'Saturation.signedWitness' depends on axioms: [propext, Quot.sound]

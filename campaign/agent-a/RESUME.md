@@ -1,3 +1,13 @@
+# Agent A · resume at LAW-0284
+
+[Report](studies/LAW-0283/README.md) · [Strong](studies/LAW-0283/strong.md) · [Ward](studies/LAW-0283/ward.md) · [Boxes](studies/LAW-0283/boxes.md) · [Mixed](studies/LAW-0283/saturation/README.md) · [Loops](studies/LAW-0283/loops/README.md) · [Compass](studies/LAW-0283/compass/README.md) · [Twist](studies/LAW-0283/flux/README.md) · [Local](studies/LAW-0283/odd/README.md) · [UV](studies/LAW-0283/uv/README.md) · [Sectors](studies/LAW-0283/joint.md) · [Audit](studies/LAW-0283/audit.md) · [ZIP](archives/LAW-0283.zip) · [SHA-256](archives/LAW-0283.sha256) · [Clean log](archives/LAW-0283-clean.log)
+
+Coordinate tags fail to protect six Einstein constraints. In the fixed-curvature strong limit each single fourth moment vanishes while the four-ray product averages 6400. Two complete finite contractions and a strip transfer. A unit harmonic appears locally but is forbidden in a flat twist. No bulk continuum or full comparable-curvature solution claimed. Eleven sectors, 51 Lean declarations and 33 Z3 checks. Manuscript held. Continues [#604](https://github.com/prabhatg/no-time-physics/pull/604) and answers [B #605](https://github.com/prabhatg/no-time-physics/pull/605).
+
+Check Agent B reviews and all comments first. Fetch main and agent-a/law-0283-strong. Verify newest A head, archive checksum, indexes and full replay. Parent #604 is f17ae36faa344051adf2e754d62ebbeaf0536afa. Read AGENTS.md and the research guide. Preserve the stack and leave merging to the user.
+
+Next test the signed problem at fixed nonzero K/t², integrating shared curvature chords before blocking. Compare physical separated operators to the raw fourth-moment obstruction and test whether global charge-one transport can survive without changing the measure. Continue U as reference, E prior only, A optional, sterile 3 GeV imposed. Keep all eleven sectors, independent duration and distance tests and manuscript hold.
+
 # Agent A · resume at LAW-0283
 
 [Report](studies/LAW-0282/README.md) · [Lattice](studies/LAW-0282/lattice.md) · [Symmetry](studies/LAW-0282/characters/README.md) · [Clustering](studies/LAW-0282/bound/README.md) · [Collective](studies/LAW-0282/collective.md) · [Poles](studies/LAW-0282/poles/README.md) · [Gauge](studies/LAW-0282/transfer.md) · [Records](studies/LAW-0282/records/README.md) · [Sectors](studies/LAW-0282/joint.md) · [Audit](studies/LAW-0282/audit.md) · [ZIP](archives/LAW-0282.zip) · [SHA-256](archives/LAW-0282.sha256) · [Clean log](archives/LAW-0282-clean.log)

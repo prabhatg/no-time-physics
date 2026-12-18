@@ -1,0 +1,8 @@
+'Holes.budget' depends on axioms: [propext, Quot.sound]
+'Holes.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holes.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holes.first' depends on axioms: [propext, Quot.sound]
+'Holes.onlyPath' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holes.joint' depends on axioms: [propext]
+'Holes.repeated' depends on axioms: [propext, Quot.sound]
+'Holes.slopeWitness' does not depend on any axioms
