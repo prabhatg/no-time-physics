@@ -1,0 +1,3 @@
+# One-cell spectral challenge
+
+The compressed resolvent and a Bell basis already suggest a gap ≥0.9t at g/t=29. This follows an analytical attack and exploratory rational arithmetic. Test the full one-cell Hamiltonian with both the original and the repaired LAW-0298 cap against this bound and the g=0 control. The high degeneracy outside the free ground line and a possible exchange of eigenvectors near g/t≈32 challenge the result. Before checking transition weights, predict a sizable A addition line near t below this exchange. Try to certify the highest g/t using the free one-excitation subspace, particle-hole symmetry, or a residual norm estimate. Distinguish a unique ground ray on a twisted one-cell box from a gap of the full mirror in arbitrary volume.
