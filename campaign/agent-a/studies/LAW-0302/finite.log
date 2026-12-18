@@ -1,0 +1,48 @@
+128 joint 98.23936
+link 1.375 mean SD joint-ratio min max count_in_band pass 249.276583 18.853446 2.537441 198.507903 313.035405 0 False
+link 1.5 mean SD joint-ratio min max count_in_band pass 219.405478 16.743406 2.233376 176.521478 275.740748 0 False
+link 4 mean SD joint-ratio min max count_in_band pass 37.658883 3.272095 0.383338 30.005561 47.468185 0 False
+signed 1.375 mean SD joint-ratio min max count_in_band pass 183.632973 19.675015 1.869240 131.831009 236.609315 0 False
+signed 1.5 mean SD joint-ratio min max count_in_band pass 169.931990 15.967329 1.729775 133.028483 214.677052 0 False
+signed 4 mean SD joint-ratio min max count_in_band pass 36.374261 3.095555 0.370262 29.805654 45.744257 0 False
+clock 1 empty mean sd 0 0.493833 0.046030
+left 1 empty mean sd 155 0.123711 0.154631
+right 1 empty mean sd 157 0.120540 0.152953
+spatial correlation -0.050165
+clock 0.5 empty mean sd 4 0.483050 0.085079
+left 0.5 empty mean sd 196 0.085738 0.155773
+right 0.5 empty mean sd 198 0.082715 0.153601
+spatial correlation 0.071793
+clock calibration held, raw thinned/full means 0.822534
+512 joint 196.47873
+link 1.375 mean SD joint-ratio min max count_in_band pass 600.323024 31.524530 3.055410 517.355984 695.169747 0 False
+link 1.5 mean SD joint-ratio min max count_in_band pass 578.143944 26.764357 2.942527 510.779761 657.232098 0 False
+link 4 mean SD joint-ratio min max count_in_band pass 143.991053 5.812477 0.732858 127.355864 160.291275 4 False
+signed 1.375 mean SD joint-ratio min max count_in_band pass 424.581457 45.708581 2.160954 292.469625 554.795637 0 False
+signed 1.5 mean SD joint-ratio min max count_in_band pass 413.808998 34.096265 2.106126 309.605009 511.491197 0 False
+signed 4 mean SD joint-ratio min max count_in_band pass 135.206964 5.470241 0.688151 118.496232 150.590091 0 False
+clock 1 empty mean sd 0 0.498048 0.021275
+left 1 empty mean sd 31 0.219455 0.087665
+right 1 empty mean sd 41 0.210875 0.097339
+spatial correlation 0.044692
+clock 0.5 empty mean sd 0 0.495951 0.031785
+left 0.5 empty mean sd 93 0.171773 0.132299
+right 0.5 empty mean sd 93 0.174229 0.134043
+spatial correlation -0.074848
+clock calibration held, raw thinned/full means 0.837356
+2048 joint 392.95746
+link 1.375 mean SD joint-ratio min max count_in_band pass 1009.764682 50.065472 2.569654 836.757909 1138.810621 0 False
+link 1.5 mean SD joint-ratio min max count_in_band pass 1027.225217 38.115791 2.614088 909.880459 1131.780660 0 False
+link 4 mean SD joint-ratio min max count_in_band pass 506.784795 10.336577 1.289668 482.272098 536.545755 0 False
+signed 1.375 mean SD joint-ratio min max count_in_band pass 943.984405 147.640018 2.402256 472.387834 1305.707868 0 False
+signed 1.5 mean SD joint-ratio min max count_in_band pass 929.217308 87.891666 2.364677 614.851840 1141.690728 0 False
+signed 4 mean SD joint-ratio min max count_in_band pass 460.900574 9.667516 1.172902 438.579676 488.685719 226 True
+clock 1 empty mean sd 0 0.500119 0.010342
+left 1 empty mean sd 0 0.246218 0.024003
+right 1 empty mean sd 0 0.248597 0.023283
+spatial correlation 0.079599
+clock 0.5 empty mean sd 0 0.501292 0.014870
+left 0.5 empty mean sd 7 0.239882 0.050816
+right 0.5 empty mean sd 2 0.244936 0.039498
+spatial correlation 0.053538
+clock calibration held, raw thinned/full means 0.842868
