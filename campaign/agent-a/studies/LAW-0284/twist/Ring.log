@@ -1,0 +1,7 @@
+'Mixed.lattice' depends on axioms: [propext, Quot.sound]
+'Mixed.allowed' depends on axioms: [propext, Quot.sound]
+'Mixed.oddCharges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mixed.su2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mixed.twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mixed.harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mixed.mixedSign' depends on axioms: [propext, Classical.choice, Quot.sound]

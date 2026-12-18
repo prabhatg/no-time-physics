@@ -1,0 +1,7 @@
+'Chord.mixed_power' depends on axioms: [propext, Quot.sound]
+'Chord.common_lift' depends on axioms: [propext, Quot.sound]
+'Chord.center_capacity' depends on axioms: [propext, Quot.sound]
+'Chord.mixed_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chord.singles_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chord.doubles_path' depends on axioms: [propext]
+'Chord.cubic' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,30 @@
+odd length 1 even length 2 [] -4
+odd length 1 even length 2 [(0, 1)] 2
+odd length 1 even length 2 [(0, 2)] -6
+odd length 1 even length 2 [(0, 1), (2, 3)] 3
+odd length 1 even length 2 [(0, 2), (1, 3)] -9
+odd length 1 even length 2 [(0, 3), (1, 2)] -9
+odd length 3 even length 4 [] -4
+odd length 3 even length 4 [(0, 1)] 2
+odd length 3 even length 4 [(0, 2)] -6
+odd length 3 even length 4 [(0, 1), (2, 3)] 3
+odd length 3 even length 4 [(0, 2), (1, 3)] -9
+odd length 3 even length 4 [(0, 3), (1, 2)] -9
+odd length 5 even length 6 [] -4
+odd length 5 even length 6 [(0, 1)] 2
+odd length 5 even length 6 [(0, 2)] -6
+odd length 5 even length 6 [(0, 1), (2, 3)] 3
+odd length 5 even length 6 [(0, 2), (1, 3)] -9
+odd length 5 even length 6 [(0, 3), (1, 2)] -9
+one-corner tails, lengths 1..5 verified
+spectator overlap 0 zero angles, oriented, pure mode (times 5625) -288 -288 -288
+spectator overlap 1 zero angles, oriented, pure mode (times 5625) -176 -208 -208
+spectator overlap 2 zero angles, oriented, pure mode (times 5625) -136 -168 -152
+cubic ((0, 0),) () -4 -6
+cubic ((0, 0),) ((1, 1),) -6 -9
+cubic ((0, 0), (1, 1)) () -4 -9
+24-direction quartic spherical moments, both chiral averages, Haar coherence verified
+old parity disagreement unsat
+coincident inactive pair sat
+two marks at one mixed center unsat
+one same-side path changes sign sat

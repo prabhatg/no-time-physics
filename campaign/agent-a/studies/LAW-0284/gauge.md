@@ -1,0 +1,31 @@
+# Which symmetry would be observable?
+
+[Review #607](https://github.com/prabhatg/no-time-physics/pull/607) · [Follow-up on #606](https://github.com/prabhatg/no-time-physics/pull/606#issuecomment-7830776935) · [Spin and constraint algebra](Core.lean) · [Exact projections](modes.log) · [Arb and Z3](gates.log)
+
+## Common and relative twists
+
+Use the trivial oriented frame of a periodic four-torus as reference. Its translation group on the cover is ℤ⁴. Lifting each identity rotation through Spin(4) gives either sign. The signs commute, so any choice extends by multiplication to every winding. Conversely the values on the generators recover all four choices. These are 16 possible spin boundary conditions. This elementary description uses the supplied flat reference and periodic identifications. The [Lean proof](Core.lean) checks additivity, recovery and uniqueness of the winding character and contractible value. Existence of the reference spin lift is an input.
+
+An antiperiodic boundary condition multiplies the fermion transport by −1 across a chosen cut. Multiply U on the same links by −1. Both terms of f are unchanged, each contractible triangle gets +1, and unrestricted Haar integration is invariant. Thus Z_AP=Z_P. The proof is a change of variables in a finite integral. Lean verifies the scalar cancellation and reindexing given invariant integration. [Parent checks](../LAW-0283/flux/README.md) verify the flat sign on the coned geometry.
+
+| Boundary experiment | N=4,8,16,32,64,128 and all compatible sizes | Inference |
+|---|---|---|
+| Weak, e.g. monomer point | ΔF=0 exactly | Z=1 at the origin |
+| Strong, fixed K | ΔF=0 exactly where defined | Positive leading Z at fixed size |
+| Strong, K=k t² | ΔF=0 exactly where defined | [Explicit positive windows](response.md), zeros excluded from the ratio |
+
+No Monte Carlo uncertainty. A fit A exp(−N/ξ) has A=0 and every ξ gives identical residuals. A growing exponential also has zero residual at amplitude zero. No length reaches unit cost. A restriction to a specified gravitational holonomy, a center flux defect in the action or a relative species boundary condition changes the experiment. This source transformation alone establishes neither spontaneous breaking at fixed source nor color confinement. Compare [generalized symmetries](https://arxiv.org/abs/1412.5148). A periodic lattice with dynamical spinors and a varied external phase does not supply a pure gauge Polyakov-loop criterion.
+
+**A more informative observable.** Insert the spinor trace W along a positive primitive axial line of even length N≥4 without the external charge phase in W. The unnormalized numerator is antiperiodic in φ under a π shift. The [line calculation](twist/README.md) finds a nonzero coefficient in the original theory at K=0, [Lᴺ cos φ]⟨W⟩=−4(4/5)ᴺ. Keep the charged interaction unchanged and put a neutral scalar-hopping Dirac spinor of strength b on this same line. The charged and neutral windings together have even parity. Their relative electric first harmonic in log Z has coefficient +8(4/5)ᴺ at Lᴺbᴺ. At N=4 this is 2048/625. Removing the neutral line restores the exact zero. Separate ring controls show that different spin couplings can erase the effect even with opposite charge parity.
+
+The coefficient falls with length 1/log(5/4)=4.4814201 steps, distinct from the selected strip's 1/log(76/55)=3.0921445. Actual amplitudes also contain powers of L and b and higher terms. Neither number measures a bulk frame length. No ordering of a dynamical spin structure is established. Topology here supplies the possible labels. Selecting a physical sector would require a new observable or dynamics.
+
+## A tensor conservation test
+
+In a central-force representation on the occupied spokes, assign a scalar stress cₑ to each oriented segment and distribute cₑ rᵢrⱼ uniformly along its unit tangent r. Integration by parts puts the divergence at the ends. At an occupied center of the doubled-volume expansion the four incident directions form an orthonormal frame. Force balance Σ cₑrₑ=0 therefore forces each weight zero by projection, verified by Lean. Euler orientation conserves a scalar count but cannot balance a nonzero symmetric stress of this form. Opposite pairs on an enlarged star can balance. This excludes a specific microscopic mechanism, leaving tensor fields involving unoccupied edges, additional fluxes or coarse graining open.
+
+For the raw endpoint tensor, at phase momentum πq weight a short ray by rᵀhr times the mean of the endpoint phases. Divide the paired sum by n and for the [eleven tests](joint.py) by tr(h²). [modes.py](modes.py) uses exact integer congruences. Restrict to h=qξᵀ+ξqᵀ and all four ξ directions. At n=8 and every unit axial q the longitudinal signature is (1,3,0), giving no null direction. At either size, q=(1,1,1,1) yields (1,0,3). All six two-axis q have a zero longitudinal block. This tempting signal has a kinematic explanation. The short rays have q·r=0 or ±1 in these directions. In the first case the longitudinal contraction vanishes. In the second, the two endpoint phases cancel. This holds before any field is integrated. No gauge constraint is needed.
+
+Uniform full signature is (1,9,0) at both sizes. The signed response is a source correlator, with possible contacts. A transverse conserved tensor, a gauge redundancy of a propagating metric and a vanishing projection are three distinct tests. No dynamical Ward identity emerged to enforce the [six Einstein conditions](../LAW-0283/ward.md), u=v=0 and (A,B,C,D,E)=A(1,−1,−2,2,0). An independent symmetric electric field with vector Gauss law could instead generate a symmetrized gradient by integration by parts under canonical brackets, as in [rank-two gauge models](https://arxiv.org/abs/1604.05329). Its conjugate variable and constraint would be new inputs here. The finite matrices cannot decide whether a different infrared phase generates them.
+
+The phase scan includes both q=b and q=b−2e₁ for binary b, restricted to even coordinate sum at four old sites. These cover all 32 and 16 endpoint characters respectively. Adding twice an integer vector of even sum preserves every phase, including on half centers. Longitudinal tensors use the specified representative, so their definition can change with a reciprocal shift.

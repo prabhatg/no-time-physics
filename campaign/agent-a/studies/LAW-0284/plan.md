@@ -1,0 +1,11 @@
+# LAW-0284 · Before the shared-link sum
+
+Parent #606 at 1d25886118df9f5ea1cbb869e2eaaf74cd292544 passed both cumulative indexes, archive checksum and full replay. At the initial check B #605 is latest and #606 has no comments. Independent physical challenges launched on chord integration, direct counting, nilpotence and flat twist transport. The leading power selection and the provisional direct coefficients are known. No numerical result for a crossed coefficient yet.
+
+## Hypotheses
+
+Keep the same coned D4 action as #606. First take t→∞ on a fixed box with L=t⁴ and K=k t². Work in the analytic neighborhood of k=0 of that limiting polynomial quotient. Use X=t² f·f. The count by four old classes predicts odd moments zero, ⟨X²⟩=O(k⁶) on each single link but two different classes can correlate at k². This would invalidate a positive simultaneous length distribution already at the level of a two by two covariance. Test the complete coefficient, not one signed motif.
+
+At order k² the two sources leave room either for n−1 doubled volume stars and a repeated curvature or for n−2 doubled volume stars and one volume-curvature product at each of two centers sharing the actual same chord. Expect a negative correction from the second class for two distinct marks on a common inactive center, and a nonzero sum. Test physical spectator and repeated-link contractions. Use the F4 quotient of four old sites first, parallel links distinct. Try a larger box if a controlled reduction permits. Include all allowed directions, old and center types, both polarizations and distinguish a finite difference from a propagating pole. A singular contact matrix is not a particle. Keep the exact scaling scope separate from any extrapolation.
+
+Keep the external f phase and neutral triangles. Test whether an electric unit winding can return with a second spinor or an observer carrying spin holonomy information. Require an explicit cost to break the change of variables in #606. Check physical length and duration independently, the eleven-sector ledger, U as reference, E as prior, A optional, manuscript held. No new experimental fit. Use independent exact arithmetic, Lean and Z3 and report counterexamples.

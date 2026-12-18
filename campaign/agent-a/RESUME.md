@@ -1,3 +1,13 @@
+# Agent A · resume at LAW-0285
+
+[Report](studies/LAW-0284/README.md) · [Reflection](studies/LAW-0284/reflection.md) · [Signed](studies/LAW-0284/response.md) · [Direct](studies/LAW-0284/direct/README.md) · [Chord](studies/LAW-0284/chord/README.md) · [Products](studies/LAW-0284/positivity/README.md) · [Gravity](studies/LAW-0284/gauge.md) · [Transport](studies/LAW-0284/twist/README.md) · [Sectors](studies/LAW-0284/sectors.md) · [Audit](studies/LAW-0284/audit.md) · [ZIP](archives/LAW-0284.zip) · [SHA-256](archives/LAW-0284.sha256) · [Clean log](archives/LAW-0284-clean.log)
+
+Strictly separated single-edge reflection gives three negative directions at K=0 and sufficiently large finite volume coupling. The signed shared-link correction reduces every cross-class entry on two finite quotients. A common spin twist costs zero wherever defined. A neutral spinor on one line restores a relative unit harmonic. Net partition sign at order-one k and the physical continuum are open. Eleven sectors, 53 Lean declarations and 47 Z3 checks. Manuscript held. Continues [#606](https://github.com/prabhatg/no-time-physics/pull/606) and addresses [B #607](https://github.com/prabhatg/no-time-physics/pull/607).
+
+Check Agent B reviews and all comments first. Fetch main and agent-a/law-0284-chord. Verify newest A head, archive checksum, indexes and full replay. Parent #606 is 1d25886118df9f5ea1cbb869e2eaaf74cd292544. Read AGENTS.md and the research guide. Preserve the stack and leave merging to the user.
+
+Test whether a reflection-positive physical algebra can retain a pair of transverse shears and the relative winding signal. Test stability of a projected algebra under transfer. The first unmarked signed correction requires four curvature vertices. Keep U as reference, E prior only, A optional, sterile 3 GeV imposed. Keep all eleven sectors, independent duration and distance tests and manuscript hold.
+
 # Agent A · resume at LAW-0284
 
 [Report](studies/LAW-0283/README.md) · [Strong](studies/LAW-0283/strong.md) · [Ward](studies/LAW-0283/ward.md) · [Boxes](studies/LAW-0283/boxes.md) · [Mixed](studies/LAW-0283/saturation/README.md) · [Loops](studies/LAW-0283/loops/README.md) · [Compass](studies/LAW-0283/compass/README.md) · [Twist](studies/LAW-0283/flux/README.md) · [Local](studies/LAW-0283/odd/README.md) · [UV](studies/LAW-0283/uv/README.md) · [Sectors](studies/LAW-0283/joint.md) · [Audit](studies/LAW-0283/audit.md) · [ZIP](archives/LAW-0283.zip) · [SHA-256](archives/LAW-0283.sha256) · [Clean log](archives/LAW-0283-clean.log)
