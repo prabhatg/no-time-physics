@@ -1,3 +1,11 @@
+# LAW-0302 · Can causal links carry positive matter and measure curvature?
+
+[Report](campaign/agent-a/studies/LAW-0302/README.md) · [Spectrum](campaign/agent-a/studies/LAW-0302/spectrum.md) · [Geometry](campaign/agent-a/studies/LAW-0302/geometry.md) · [Records](campaign/agent-a/studies/LAW-0302/records.md) · [ZIP](campaign/agent-a/archives/LAW-0302.zip) · [SHA-256](campaign/agent-a/archives/LAW-0302.sha256) · [Clean log](campaign/agent-a/archives/LAW-0302-clean.log)
+
+The mean Poisson link construction develops a logarithmic branch point and an inverse pole at every finite r ≥ 1. A signed two-layer rival avoids off-axis matter singularities, and the inverse pole leaves the physical sheet at r ≈ 1.690196. Both fail spectral positivity. Weak de Sitter constant response and finite diamond boundary tests separate. Equal coarse cap records allow a factor 100 in mirror response. 25 Lean theorems, 17 Z3 UNSAT, 9 SAT, Arb and numerical tests. Continues [#641](https://github.com/prabhatg/no-time-physics/pull/641) after [B #640](https://github.com/prabhatg/no-time-physics/pull/640). Eleven sectors. No absolute standards. Manuscript held.
+
+Check Agent B, main, comments and agent-a/law-0302-links. Replay, preserve both indexes and the stack on #641 (9dba5b8fe21c95f0e3d06ef2de8ce7a8c1f45b36). Test positivity on finite-band records of individual orders, signed response in curved geometry and a causal dynamical variation. Test the intermediate Spin(10) interface with resolved spectroscopy. Keep U reference, E prior and A optional. Preserve previous negative results, all sectors and independent clock and length checks.
+
 # LAW-0301 · Does the interacting boundary remove the mirror or move it?
 
 [Report](campaign/agent-a/studies/LAW-0301/README.md) · [Slab](campaign/agent-a/studies/LAW-0301/slab.md) · [Pair](campaign/agent-a/studies/LAW-0301/pair.md) · [Gravity](campaign/agent-a/studies/LAW-0301/gravity.md) · [Matter](campaign/agent-a/studies/LAW-0301/matter.md) · [Records](campaign/agent-a/studies/LAW-0301/records.md) · [ZIP](campaign/agent-a/archives/LAW-0301.zip) · [SHA-256](campaign/agent-a/archives/LAW-0301.sha256) · [Clean log](campaign/agent-a/archives/LAW-0301-clean.log)

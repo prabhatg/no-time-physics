@@ -1,0 +1,40 @@
+"""Scalar implications, negative controls and parameter rivals."""
+from z3 import *
+from pathlib import Path
+import sys
+def test(name,*constraints,satcase=False):
+    s=Solver();s.set(timeout=5000)
+    s.add(*constraints)
+    result=s.check()
+    assert result==(sat if satcase else unsat),name
+    if '--write' in sys.argv:
+        Path('smt').mkdir(exist_ok=True)
+        Path('smt/'+name+'.smt2').write_text(s.to_smt2())
+    print(name,result)
+a,b,c,d,x,y,z,r,e,u,m=Reals("a b c d x y z r e u m")
+test('uv',z>0,z*z*y<=m,m<z,y*z>=1)
+test('contact',x>0,c>=0,y<=u*x,x+c*y>(1+c*u)*x)
+test('classBound',e>0,e<=.52,d>.612,m<=.135,d<=e+m*e/.788)
+test('classControl',e==.51,d==.612,m==.2,d<=e+m*e/.788,satcase=True)
+test('outer',e>=.52,r>=1,e*r*r<=.508)
+test('lip',x>0,a>=.04,b==-x*a,b>=0)
+test('layers',a+b/2==1,a+b==-1,Or(a!=3,b!=-4))
+test('sameResidue',a+b/2==1,a+b>0,a==1,satcase=True)
+test('stableBranch',e>2.9,r>=1,e*r*r<=1.524)
+test('inverseBelow',e>=.533,e<=.534,r==1.5,e*r*r>=1.523)
+test('inverseAbove',e>=.533,e<=.534,r==1.7,e*r*r<=1.524)
+test('threshold',e==.53334,r>1.69,r<1.691,e*r*r==1.52363,satcase=True)
+test('complex',m>0,4*u>m,z*(z+m)+u*m==0)
+test('negativeAtom',m>0,z>0,m>=z+m)
+test('rationalRoots',m==2,u==.344,z<0,z*(z+m)+u*m==0,satcase=True)
+test('age',r>=1,c>0,c==c*r*r,r!=1)
+test('curvature',x>0,y>0,z*(x+y)==6,z*x>=6)
+test('flatRival',a==1,b==2,x==0,a*x==b*x,y>0,a*y!=b*y,satcase=True)
+test('selector',a>0,b>0,a*b==1,a==2,b!=1,satcase=True)
+test('duration',x==1,y==2,a==16,b==1,a*x**4==b*y**4,satcase=True)
+test('overlap',x>=0,x<y,y<=1,(1-x)**3*(1+x)<=(1-y)**3*(1+y))
+test('orientation',x==1,y==-1,x*x==y*y,x!=y,satcase=True)
+test('band',a/10000==b/100,a!=100*b)
+test('mirror',a==.5,b==.005,a/10000==b/100,a!=b,satcase=True)
+test('curvatureSign',a>0,b>0,a==6*b,a<=0)
+test('retarded',x!=0,y==0,x==y)

@@ -1,0 +1,434 @@
+LAW-0302.zip: OK
+44de90fa2f73143d2af5acc468425e13f1997e631a4915d09ff59cf515ca0db3  LAW-0302.zip
+Clean extracted archive
+spectrum passed
+winding passed
+signed passed
+curved passed
+alternatives passed
+finite passed
+overlap passed
+gates passed
+Lean recompiled
+128 passed
+512 passed
+2048 passed
+768 paired diamonds and 768 separate spatial trials verified
+17 UNSAT 9 SAT 25 Lean declarations recorded
+'LinkTest.ultraviolet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinkTest.dressing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinkTest.linearBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinkTest.finiteClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinkTest.classPole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinkTest.exterior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinkTest.noRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinkTest.cone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinkTest.signedWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinkTest.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinkTest.strictCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinkTest.conjugate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinkTest.branchRate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinkTest.rational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinkTest.rationalFail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinkTest.volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinkTest.overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinkTest.clock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinkTest.zeroLog' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinkTest.hubble' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinkTest.matterClock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinkTest.constantFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinkTest.detector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinkTest.ambiguity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinkTest.action' depends on axioms: [propext, Classical.choice, Quot.sound]
+rational 1 endpoint stable, inverse discriminant -9.580572
+time 1 continuum, tail, total -0.000891981972 -0.000909128431 0.0637390554
+time 4 continuum, tail, total -0.000563063893 -0.000564592285 -0.000564592285
+time 10 continuum, tail, total 4.57593112e-05 4.56846546e-05 4.56846546e-05
+rational 1.375 endpoint stable, inverse discriminant -13.623035
+time 1 continuum, tail, total -0.000891981972 -0.000902474159 0.0863556849
+time 4 continuum, tail, total -0.000563063893 -0.000563487129 -0.000563487129
+time 10 continuum, tail, total 4.57593112e-05 4.57384393e-05 4.57384393e-05
+rational 1.5 endpoint stable, inverse discriminant -14.056288
+time 1 continuum, tail, total -0.000891981972 -0.000900368569 0.0845649124
+time 4 continuum, tail, total -0.000563063893 -0.000563362387 -0.000563362387
+time 10 continuum, tail, total 4.57593112e-05 4.57445754e-05 4.57445754e-05
+rational 4 endpoint stable, inverse discriminant 486.710843
+time 1 continuum, tail, total -0.000891981972 -0.00089208147 -0.00089208147
+time 4 continuum, tail, total -0.000563063893 -0.00056306978 -0.00056306978
+time 10 continuum, tail, total 4.57593112e-05 4.57590199e-05 4.57590199e-05
+rational 16 endpoint stable, inverse discriminant 171627.373489
+time 1 continuum, tail, total -0.000891981972 -0.000891982356 -0.000891982356
+time 4 continuum, tail, total -0.000563063893 -0.000563063916 -0.000563063916
+time 10 continuum, tail, total 4.57593112e-05 4.57593101e-05 4.57593101e-05
+A lines 1/100 1/10 1 2 3 4 weights 0 5000000/963662467 5939999835/7709299736 0 395999901/7709299736 166662500/963662467
+B weights 0 12500/963662467 5939999835/30837198944 0 3563999109/30837198944 666650000/963662467
+band A B 0.005188538696090983 1.2971346740227458e-05
+A lines 1/100 1/10 1 2 3 4 weights 500000000/963662467 0 0 296999967/963662467 0 166662500/963662467
+B weights 12500/963662467 0 0 296999967/963662467 0 666650000/963662467
+band A B 0.5188538696090983 1.2971346740227458e-05
+1 0.02 0 k and ratio 1247.34081 0.999746252 in band
+1 0.02 1 k and ratio 1251.88319 0.996126219 in band
+1 0.1 0 k and ratio 48.567171 0.994035766 in band
+1 0.1 1 k and ratio 50.7007529 0.953299459 in band
+1 0.25 0 k and ratio 7.19516315 0.964648187 in band
+1 0.25 1 k and ratio 8.18392884 0.858521164 flag
+1 1 0 k and ratio 0.326748867 0.509864123 flag
+1 1 1 k and ratio 0.399693069 0.470679125 flag
+1.375 0.02 0 k and ratio 1248.46264 0.998849772 in band
+1.375 0.02 1 k and ratio 1251.1261 0.996727757 in band
+1.375 0.1 0 k and ratio 49.117215 0.983203179 in band
+1.375 0.1 1 k and ratio 50.4860951 0.957245691 in band
+1.375 0.25 0 k and ratio 7.46520774 0.933106938 in band
+1.375 0.25 1 k and ratio 8.17937236 0.858955943 flag
+1.375 1 0 k and ratio 0.355408705 0.493703513 flag
+1.375 1 1 k and ratio 0.455787247 0.444465136 flag
+1.5 0.02 0 k and ratio 1248.67811 0.998677763 in band
+1.5 0.02 1 k and ratio 1250.97618 0.996846961 in band
+1.5 0.1 0 k and ratio 49.2291391 0.981027888 in band
+1.5 0.1 1 k and ratio 50.4358917 0.958173357 in band
+1.5 0.25 0 k and ratio 7.52441548 0.926469037 in band
+1.5 0.25 1 k and ratio 8.1718515 0.859674559 flag
+1.5 1 0 k and ratio 0.364234045 0.488934329 flag
+1.5 1 1 k and ratio 0.466414259 0.439829236 flag
+4 0.02 0 k and ratio 1249.76637 0.997809944 in band
+4 0.02 1 k and ratio 1250.18492 0.997476572 in band
+4 0.1 0 k and ratio 49.8446121 0.969236457 in band
+4 0.1 1 k and ratio 50.1069928 0.964295718 in band
+4 0.25 0 k and ratio 7.88855257 0.887661031 flag
+4 0.25 1 k and ratio 8.06418874 0.870097 flag
+4 1 0 k and ratio 0.449697697 0.447166639 flag
+4 1 1 k and ratio 0.511495552 0.42120798 flag
+16 0.02 0 k and ratio 1249.98118 0.997638825 in band
+16 0.02 1 k and ratio 1250.01578 0.997611266 in band
+16 0.1 0 k and ratio 49.9860772 0.966566315 in band
+16 0.1 1 k and ratio 50.010879 0.966099703 in band
+16 0.25 0 k and ratio 7.98886359 0.877542643 flag
+16 0.25 1 k and ratio 8.0081002 0.875628908 flag
+16 1 0 k and ratio 0.493034536 0.428636427 flag
+16 1 1 k and ratio 0.504011796 0.424187588 flag
+asymptotic residual 1 0.01 -0.00063217
+asymptotic residual 1 0.001 -9.9019e-06
+asymptotic residual 1 0.0001 -1.2545e-06
+asymptotic residual 1.5 0.01 -0.00013634
+asymptotic residual 1.5 0.001 -2.5174e-06
+asymptotic residual 1.5 0.0001 -5.3156e-07
+asymptotic residual 4 0.01 -3.2459e-06
+asymptotic residual 4 0.001 -1.1617e-07
+asymptotic residual 4 0.0001 -6.9449e-08
+gap, second, product, probability correction 52/105 17/105 -3/35 8/15
+128 joint 98.23936
+link 1.375 mean SD joint-ratio min max count_in_band pass 249.276583 18.853446 2.537441 198.507903 313.035405 0 False
+link 1.5 mean SD joint-ratio min max count_in_band pass 219.405478 16.743406 2.233376 176.521478 275.740748 0 False
+link 4 mean SD joint-ratio min max count_in_band pass 37.658883 3.272095 0.383338 30.005561 47.468185 0 False
+signed 1.375 mean SD joint-ratio min max count_in_band pass 183.632973 19.675015 1.869240 131.831009 236.609315 0 False
+signed 1.5 mean SD joint-ratio min max count_in_band pass 169.931990 15.967329 1.729775 133.028483 214.677052 0 False
+signed 4 mean SD joint-ratio min max count_in_band pass 36.374261 3.095555 0.370262 29.805654 45.744257 0 False
+clock 1 empty mean sd 0 0.493833 0.046030
+left 1 empty mean sd 155 0.123711 0.154631
+right 1 empty mean sd 157 0.120540 0.152953
+spatial correlation -0.050165
+clock 0.5 empty mean sd 4 0.483050 0.085079
+left 0.5 empty mean sd 196 0.085738 0.155773
+right 0.5 empty mean sd 198 0.082715 0.153601
+spatial correlation 0.071793
+clock calibration held, raw thinned/full means 0.822534
+512 joint 196.47873
+link 1.375 mean SD joint-ratio min max count_in_band pass 600.323024 31.524530 3.055410 517.355984 695.169747 0 False
+link 1.5 mean SD joint-ratio min max count_in_band pass 578.143944 26.764357 2.942527 510.779761 657.232098 0 False
+link 4 mean SD joint-ratio min max count_in_band pass 143.991053 5.812477 0.732858 127.355864 160.291275 4 False
+signed 1.375 mean SD joint-ratio min max count_in_band pass 424.581457 45.708581 2.160954 292.469625 554.795637 0 False
+signed 1.5 mean SD joint-ratio min max count_in_band pass 413.808998 34.096265 2.106126 309.605009 511.491197 0 False
+signed 4 mean SD joint-ratio min max count_in_band pass 135.206964 5.470241 0.688151 118.496232 150.590091 0 False
+clock 1 empty mean sd 0 0.498048 0.021275
+left 1 empty mean sd 31 0.219455 0.087665
+right 1 empty mean sd 41 0.210875 0.097339
+spatial correlation 0.044692
+clock 0.5 empty mean sd 0 0.495951 0.031785
+left 0.5 empty mean sd 93 0.171773 0.132299
+right 0.5 empty mean sd 93 0.174229 0.134043
+spatial correlation -0.074848
+clock calibration held, raw thinned/full means 0.837356
+2048 joint 392.95746
+link 1.375 mean SD joint-ratio min max count_in_band pass 1009.764682 50.065472 2.569654 836.757909 1138.810621 0 False
+link 1.5 mean SD joint-ratio min max count_in_band pass 1027.225217 38.115791 2.614088 909.880459 1131.780660 0 False
+link 4 mean SD joint-ratio min max count_in_band pass 506.784795 10.336577 1.289668 482.272098 536.545755 0 False
+signed 1.375 mean SD joint-ratio min max count_in_band pass 943.984405 147.640018 2.402256 472.387834 1305.707868 0 False
+signed 1.5 mean SD joint-ratio min max count_in_band pass 929.217308 87.891666 2.364677 614.851840 1141.690728 0 False
+signed 4 mean SD joint-ratio min max count_in_band pass 460.900574 9.667516 1.172902 438.579676 488.685719 226 True
+clock 1 empty mean sd 0 0.500119 0.010342
+left 1 empty mean sd 0 0.246218 0.024003
+right 1 empty mean sd 0 0.248597 0.023283
+spatial correlation 0.079599
+clock 0.5 empty mean sd 0 0.501292 0.014870
+left 0.5 empty mean sd 7 0.239882 0.050816
+right 0.5 empty mean sd 2 0.244936 0.039498
+spatial correlation 0.053538
+clock calibration held, raw thinned/full means 0.842868
+uv unsat
+contact unsat
+classBound unsat
+classControl sat
+outer unsat
+lip unsat
+layers unsat
+sameResidue sat
+stableBranch unsat
+inverseBelow unsat
+inverseAbove unsat
+threshold sat
+complex unsat
+negativeAtom unsat
+rationalRoots sat
+age unsat
+curvature unsat
+flatRival sat
+selector sat
+duration sat
+overlap unsat
+orientation sat
+band unsat
+mirror sat
+curvatureSign unsat
+retarded unsat
+128 0 0 empty, overlap, distance/T, RMS 0 1.000000 0.000000 0.000000
+128 0 1 empty, overlap, distance/T, RMS 0 1.000000 0.000000 0.000000
+128 0.25 0 empty, overlap, distance/T, RMS 0 0.526284 0.251080 0.025954
+128 0.25 1 empty, overlap, distance/T, RMS 0 0.524435 0.252603 0.036102
+128 0.5 0 empty, overlap, distance/T, RMS 0 0.184350 0.504897 0.034164
+128 0.5 1 empty, overlap, distance/T, RMS 0 0.186793 0.504397 0.049729
+128 0.75 0 empty, overlap, distance/T, RMS 9 0.026403 0.765413 0.064052
+128 0.75 1 empty, overlap, distance/T, RMS 48 0.025811 0.792160 0.116381
+128 1 0 empty, overlap, distance/T, RMS 256 0.000000 1.000000 0.000000
+128 1 1 empty, overlap, distance/T, RMS 256 0.000000 1.000000 0.000000
+512 0 0 empty, overlap, distance/T, RMS 0 1.000000 0.000000 0.000000
+512 0 1 empty, overlap, distance/T, RMS 0 1.000000 0.000000 0.000000
+512 0.25 0 empty, overlap, distance/T, RMS 0 0.527796 0.249837 0.012558
+512 0.25 1 empty, overlap, distance/T, RMS 0 0.530270 0.248512 0.019232
+512 0.5 0 empty, overlap, distance/T, RMS 0 0.188649 0.499293 0.017163
+512 0.5 1 empty, overlap, distance/T, RMS 0 0.190518 0.497912 0.024918
+512 0.75 0 empty, overlap, distance/T, RMS 0 0.027437 0.751771 0.024155
+512 0.75 1 empty, overlap, distance/T, RMS 0 0.028595 0.750110 0.034044
+512 1 0 empty, overlap, distance/T, RMS 256 0.000000 1.000000 0.000000
+512 1 1 empty, overlap, distance/T, RMS 256 0.000000 1.000000 0.000000
+2048 0 0 empty, overlap, distance/T, RMS 0 1.000000 0.000000 0.000000
+2048 0 1 empty, overlap, distance/T, RMS 0 1.000000 0.000000 0.000000
+2048 0.25 0 empty, overlap, distance/T, RMS 0 0.527958 0.249668 0.006952
+2048 0.25 1 empty, overlap, distance/T, RMS 0 0.528017 0.249670 0.010166
+2048 0.5 0 empty, overlap, distance/T, RMS 0 0.187875 0.499731 0.008408
+2048 0.5 1 empty, overlap, distance/T, RMS 0 0.188480 0.499260 0.012654
+2048 0.75 0 empty, overlap, distance/T, RMS 0 0.027488 0.750035 0.011751
+2048 0.75 1 empty, overlap, distance/T, RMS 0 0.027447 0.750795 0.017700
+2048 1 0 empty, overlap, distance/T, RMS 256 0.000000 1.000000 0.000000
+2048 1 1 empty, overlap, distance/T, RMS 256 0.000000 1.000000 0.000000
+atomic passed
+channels passed
+checks passed
+pair passed
+slab passed
+sweep passed
+events passed
+modes passed
+gates passed
+Lean recompiled
+completed 128
+completed 512
+completed 2048
+All 3072 interval histograms, mean and fluctuation tests passed
+21 UNSAT 8 SAT 26 Lean declarations recorded
+[0.6123724356958 +/- 5.48e-15] [0.3898484006168 +/- 3.81e-14] [0.1964090905750 +/- 4.15e-14] [0.3440434108371 +/- 3.29e-14]
+[0.5333424668627 +/- 5.33e-15] [1.874967890486 +/- 2.74e-13]
+tail [7.73897e-120 +/- 2.43e-126]
+[1.732606724098 +/- 9.11e-14] [0.2537191080294 +/- 4.04e-14] [0.9401353378351 +/- 2.86e-14]
+[2.405053149826 +/- 2.31e-13] [3.160369396009 +/- 4.67e-13] [0.4952598996852 +/- 7.15e-15]
+0 1 0 -1 [0.1015265213 +/- 8.01e-12]
+1 2 1 1 [0.1317445153 +/- 3.19e-11]
+2 13 0 1 [0.01018044249 +/- 1.43e-12]
+13 14 1 -1 [0.01321750446 +/- 7.42e-13]
+14 18 0 -1 [0.005149651371 +/- 6.34e-14]
+[1.510214644222 +/- 2.52e-14] [1.523632061615 +/- 1.04e-13]
+critical r [1.690195607746 +/- 2.91e-13]
+[13.63165705455 +/- 2.93e-12] [-0.2338236427136 +/- 4.11e-15]
+general inverse bound [0.523428779454 +/- 1.62e-13]
+[0.6123724356958 +/- 5.48e-15] [0.3898484006168 +/- 3.81e-14] [0.1964090905750 +/- 4.15e-14] [0.3440434108371 +/- 3.29e-14]
+[0.5333424668627 +/- 5.33e-15] [1.874967890486 +/- 2.74e-13]
+tail [7.73897e-120 +/- 2.43e-126]
+[1.732606724098 +/- 9.11e-14] [0.2537191080294 +/- 4.04e-14] [0.9401353378351 +/- 2.86e-14]
+r 1
+layer 0 endpoint then inverse
+certified z, growth, error/linear [-0.3617203471746474 +/- 2.85e-17] + [0.1393267741075304 +/- 4.43e-17]j [0.11380947498 +/- 7.73e-14] [+/- 1.39e-15]
+certified z, growth, error/linear [-0.9949048314693176 +/- 2.62e-17] + [1.180085853811141 +/- 3.84e-16]j [0.52374138102 +/- 4.27e-12] [+/- 5.75e-16]
+0.01 X and Z(F-D) [98.0007393 +/- 8.66e-9] [0.993836155 +/- 1.30e-10] below
+1 X and Z(F-D) [0.561276868 +/- 4.40e-10] [0.630107716 +/- 2.10e-11] below
+10 X and Z(F-D) [0.0143672598 +/- 8.10e-12] [0.162895184 +/- 4.54e-10] below
+20 X and Z(F-D) [0.00389779516 +/- 4.67e-12] [0.0884047165 +/- 3.00e-11] below
+layer 1 endpoint then inverse
+unresolved [5692.9728 +/- 2.49e-5] + [-7898.4639 +/- 4.78e-5]j
+certified z, growth, error/linear [-2.419074896191468 +/- 4.43e-16] + [2.094344406192430 +/- 1.59e-16]j [0.62475760491 +/- 4.22e-12] [+/- 1.67e-15]
+0.01 X and Z(F-D) [101.232262 +/- 1.77e-7] [1.02627427 +/- 6.22e-10] above
+1 X and Z(F-D) [0.958328503 +/- 3.67e-10] [1.06941905 +/- 1.50e-9] above
+10 X and Z(F-D) [0.0382213436 +/- 2.30e-11] [0.433143595 +/- 1.45e-10] below
+20 X and Z(F-D) [0.0111142744 +/- 4.94e-12] [0.252042622 +/- 2.39e-10] below
+r 1.375
+layer 0 endpoint then inverse
+certified z, growth, error/linear [-0.3797553789309102 +/- 5.13e-18] + [0.08442640377203287 +/- 6.40e-19]j [0.068086592126 +/- 3.77e-13] [+/- 1.32e-15]
+certified z, growth, error/linear [-1.421690657848604 +/- 3.97e-16] + [1.157159442090519 +/- 4.26e-16]j [0.45354176032 +/- 3.11e-13] [+/- 3.43e-16]
+0.01 X and Z(F-D) [98.8128746 +/- 1.40e-8] [1.00198876 +/- 1.25e-9] above
+1 X and Z(F-D) [0.679692225 +/- 4.87e-10] [0.761612708 +/- 4.41e-10] below
+10 X and Z(F-D) [0.0234587001 +/- 4.35e-12] [0.265924639 +/- 2.42e-10] below
+20 X and Z(F-D) [0.00685410010 +/- 3.88e-12] [0.155446450 +/- 3.76e-10] below
+layer 1 endpoint then inverse
+unresolved [1714824.6 +/- 0.0397] + [113386.94 +/- 4.25e-3]j
+certified z, growth, error/linear [-3.735227212290355 +/- 4.81e-16] + [1.363899324947701 +/- 1.70e-16]j [0.34729052415 +/- 1.79e-12] [+/- 4.19e-16]
+0.01 X and Z(F-D) [100.778697 +/- 1.15e-7] [1.02172160 +/- 4.76e-9] above
+1 X and Z(F-D) [1.02150067 +/- 2.28e-10] [1.13891175 +/- 1.92e-9] above
+10 X and Z(F-D) [0.0565303161 +/- 5.50e-12] [0.640396424 +/- 3.70e-10] below
+20 X and Z(F-D) [0.0183650421 +/- 2.17e-11] [0.416410002 +/- 3.69e-10] below
+r 1.5
+layer 0 endpoint then inverse
+certified z, growth, error/linear [-0.3801430647377831 +/- 1.61e-17] + [0.07191292151692632 +/- 1.49e-18]j [0.058061229604 +/- 2.46e-13] [+/- 1.28e-15]
+certified z, growth, error/linear [-1.536232436703680 +/- 1.76e-16] + [1.119734060478229 +/- 5.00e-16]j [0.42706621562 +/- 3.58e-12] [+/- 3.33e-16]
+0.01 X and Z(F-D) [98.9726030 +/- 4.89e-8] [1.00359216 +/- 3.12e-10] above
+1 X and Z(F-D) [0.708610591 +/- 3.54e-10] [0.793662033 +/- 2.91e-10] below
+10 X and Z(F-D) [0.0264331670 +/- 3.18e-12] [0.299624857 +/- 4.29e-10] below
+20 X and Z(F-D) [0.00791185044 +/- 1.06e-13] [0.179431679 +/- 3.29e-10] below
+layer 1 endpoint then inverse
+unresolved [2079.1924 +/- 1.83e-5] + [-75.174790 +/- 3.33e-7]j
+certified z, growth, error/linear [-4.053350232145930 +/- 2.26e-17] + [0.9035409130798908 +/- 2.22e-17]j [0.22302943305 +/- 3.69e-13] [+/- 2.99e-16]
+0.01 X and Z(F-D) [100.683752 +/- 2.73e-7] [1.02076858 +/- 1.68e-9] above
+1 X and Z(F-D) [1.03132720 +/- 4.01e-9] [1.14971231 +/- 3.94e-9] above
+10 X and Z(F-D) [0.0616916690 +/- 3.47e-11] [0.698794629 +/- 4.67e-10] below
+20 X and Z(F-D) [0.0207166294 +/- 3.34e-11] [0.469707746 +/- 1.50e-10] below
+r 4
+layer 0 endpoint then inverse
+certified z, growth, error/linear [-0.3565591032579393 +/- 6.75e-18] + [0.009586608733487964 +/- 2.66e-19]j [0.0080265702327 +/- 1.19e-14] [+/- 8.95e-16]
+certified z, growth, error/linear [-2.062903543351381 +/- 2.63e-16] + [0.3028025145846421 +/- 1.38e-17]j [0.10513073747 +/- 4.88e-12] [+/- 2.20e-16]
+0.01 X and Z(F-D) [99.8079191 +/- 4.58e-8] [1.01197715 +/- 4.95e-9] above
+1 X and Z(F-D) [0.918065367 +/- 2.62e-10] [1.02507335 +/- 5.77e-10] above
+10 X and Z(F-D) [0.0650444474 +/- 1.40e-11] [0.736723373 +/- 9.83e-11] below
+20 X and Z(F-D) [0.0258157252 +/- 1.87e-11] [0.585259346 +/- 5.82e-11] below
+layer 1 endpoint then inverse
+unresolved Newton [-0.338300347 +/- 2.20e-10] + [0.00869682112 +/- 3.30e-12]j
+unresolved Newton [-2.00442709 +/- 1.81e-9] + [0.338267224 +/- 3.69e-10]j
+0.01 X and Z(F-D) [100.143425 +/- 1.19e-7] [1.01534493 +/- 2.10e-9] above
+1 X and Z(F-D) [1.03650950 +/- 3.29e-10] [1.15540730 +/- 2.74e-9] above
+10 X and Z(F-D) [0.100935186 +/- 2.95e-10] [1.14243340 +/- 1.14e-9] above
+20 X and Z(F-D) [0.0462172984 +/- 3.48e-12] [1.04734832 +/- 2.41e-9] above
+r 16
+layer 0 endpoint then inverse
+certified z, growth, error/linear [-0.3453286451665171 +/- 4.63e-17] + [0.0005699853054769776 +/- 1.03e-20]j [0.00048497261231 +/- 1.40e-15] [+/- 8.26e-16]
+certified z, growth, error/linear [-1.904118152428246 +/- 5.11e-17] + [0.01725704197029796 +/- 1.74e-18]j [0.0062529499737 +/- 4.36e-14] [+/- 1.56e-16]
+0.01 X and Z(F-D) [99.9837752 +/- 4.82e-8] [1.01374238 +/- 3.84e-9] above
+1 X and Z(F-D) [0.990775132 +/- 4.97e-10] [1.10512484 +/- 6.87e-10] above
+10 X and Z(F-D) [0.0942043247 +/- 3.60e-11] [1.06639023 +/- 1.83e-10] above
+20 X and Z(F-D) [0.0451938608 +/- 9.44e-12] [1.02417670 +/- 7.33e-10] above
+layer 1 endpoint then inverse
+unresolved Newton [-0.343127687 +/- 4.64e-10] + [0.000562881547 +/- 3.65e-13]j
+unresolved Newton [-1.85742963 +/- 2.07e-10] + [0.0164502398 +/- 4.12e-11]j
+0.01 X and Z(F-D) [100.013180 +/- 4.48e-7] [1.01403754 +/- 1.82e-9] above
+1 X and Z(F-D) [1.00620194 +/- 3.83e-9] [1.12209172 +/- 3.24e-9] above
+10 X and Z(F-D) [0.102895381 +/- 3.03e-10] [1.16457539 +/- 3.84e-9] above
+20 X and Z(F-D) [0.0520035220 +/- 3.00e-11] [1.17833642 +/- 2.24e-9] above
+[0.6123724356958 +/- 5.48e-15] [0.3898484006168 +/- 3.81e-14] [0.1964090905750 +/- 4.15e-14] [0.3440434108371 +/- 3.29e-14]
+[0.5333424668627 +/- 5.33e-15] [1.874967890486 +/- 2.74e-13]
+tail [7.73897e-120 +/- 2.43e-126]
+[1.732606724098 +/- 9.11e-14] [0.2537191080294 +/- 4.04e-14] [0.9401353378351 +/- 2.86e-14]
+[1.307898169933 +/- 8.20e-14] [0.5078285430114 +/- 1.03e-14] [0.5333424668627 +/- 5.33e-15] [2.906609946596 +/- 7.08e-14]
+Bernstein coefficients of degree 95
+0 [0.3898484006 +/- 1.69e-11]
+1 [0.3823094823 +/- 4.02e-11]
+2 [0.3748956292 +/- 3.33e-11]
+3 [0.3676049886 +/- 3.64e-11]
+4 [0.3604357327 +/- 6.29e-12]
+5 [0.3533860584 +/- 3.82e-11]
+6 [0.3464541874 +/- 2.70e-12]
+7 [0.3396383653 +/- 1.56e-11]
+8 [0.3329368617 +/- 7.81e-12]
+9 [0.3263479698 +/- 9.24e-12]
+10 [0.3198700060 +/- 2.91e-11]
+11 [0.3135013098 +/- 3.96e-11]
+12 [0.3072402433 +/- 4.72e-11]
+13 [0.3010851911 +/- 1.92e-11]
+14 [0.2950345597 +/- 1.11e-11]
+15 [0.2890867777 +/- 4.17e-11]
+16 [0.2832402950 +/- 3.63e-11]
+17 [0.2774935832 +/- 4.42e-11]
+18 [0.2718451344 +/- 3.52e-11]
+19 [0.2662934618 +/- 4.20e-11]
+20 [0.2608370989 +/- 1.18e-11]
+21 [0.2554745996 +/- 2.28e-11]
+22 [0.2502045376 +/- 4.97e-11]
+23 [0.2450255065 +/- 4.26e-11]
+24 [0.2399361190 +/- 3.45e-11]
+25 [0.2349350073 +/- 2.01e-12]
+26 [0.2300208225 +/- 3.76e-11]
+27 [0.2251922345 +/- 1.76e-11]
+28 [0.2204479314 +/- 5.59e-12]
+29 [0.2157866198 +/- 1.77e-11]
+30 [0.2112070242 +/- 3.20e-11]
+31 [0.2067078869 +/- 3.32e-11]
+32 [0.2022879677 +/- 4.77e-11]
+33 [0.1979460438 +/- 1.82e-11]
+34 [0.1936809094 +/- 2.05e-11]
+35 [0.1894913755 +/- 3.83e-11]
+36 [0.1853762701 +/- 4.57e-11]
+37 [0.1813344371 +/- 2.60e-11]
+38 [0.1773647372 +/- 2.36e-11]
+39 [0.1734660466 +/- 4.41e-11]
+40 [0.1696372578 +/- 2.58e-11]
+41 [0.1658772784 +/- 1.45e-11]
+42 [0.1621850318 +/- 1.15e-11]
+43 [0.1585594564 +/- 1.13e-11]
+44 [0.1549995057 +/- 3.90e-11]
+45 [0.1515041478 +/- 1.38e-11]
+46 [0.1480723657 +/- 3.54e-11]
+47 [0.1447031567 +/- 1.41e-11]
+48 [0.1413955323 +/- 2.81e-11]
+49 [0.1381485180 +/- 2.12e-11]
+50 [0.1349611533 +/- 3.11e-11]
+51 [0.1318324913 +/- 4.13e-11]
+52 [0.1287615986 +/- 3.18e-11]
+53 [0.1257475551 +/- 4.36e-11]
+54 [0.1227894541 +/- 1.80e-11]
+55 [0.1198864015 +/- 4.04e-11]
+56 [0.1170375162 +/- 3.98e-11]
+57 [0.1142419297 +/- 6.77e-12]
+58 [0.1114987861 +/- 4.96e-12]
+59 [0.1088072416 +/- 2.93e-11]
+60 [0.1061664648 +/- 4.07e-11]
+61 [0.1035756359 +/- 2.11e-11]
+62 [0.1010339474 +/- 2.33e-11]
+63 [0.09854060306 +/- 3.56e-13]
+64 [0.09609481842 +/- 1.24e-12]
+65 [0.09369582027 +/- 3.49e-12]
+66 [0.09134284663 +/- 2.19e-12]
+67 [0.08903514659 +/- 1.25e-12]
+68 [0.08677198016 +/- 1.92e-12]
+69 [0.08455261812 +/- 3.69e-12]
+70 [0.08237634186 +/- 1.23e-12]
+71 [0.08024244328 +/- 1.16e-13]
+72 [0.07815022462 +/- 3.50e-12]
+73 [0.07609899831 +/- 3.66e-12]
+74 [0.07408808689 +/- 1.96e-12]
+75 [0.07211682279 +/- 3.31e-12]
+76 [0.07018454829 +/- 3.10e-12]
+77 [0.06829061530 +/- 1.25e-12]
+78 [0.06643438530 +/- 1.42e-12]
+79 [0.06461522918 +/- 1.90e-12]
+80 [0.06283252712 +/- 4.90e-12]
+81 [0.06108566844 +/- 1.09e-12]
+82 [0.05937405153 +/- 6.66e-13]
+83 [0.05769708369 +/- 4.70e-12]
+84 [0.05605418100 +/- 4.94e-12]
+85 [0.05444476823 +/- 5.78e-13]
+86 [0.05286827872 +/- 3.54e-12]
+87 [0.05132415425 +/- 8.11e-13]
+88 [0.04981184492 +/- 1.21e-14]
+89 [0.04833080906 +/- 3.50e-12]
+90 [0.04688051309 +/- 1.84e-12]
+91 [0.04546043145 +/- 3.57e-12]
+92 [0.04407004646 +/- 3.51e-12]
+93 [0.04270884820 +/- 4.77e-12]
+94 [0.04137633444 +/- 1.81e-12]
+95 [0.04007201052 +/- 2.83e-12]
+strictly positive upper lip including tail
+LAW-0302 replay passed
