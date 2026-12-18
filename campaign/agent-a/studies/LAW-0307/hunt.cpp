@@ -69,4 +69,5 @@ int main(){
         if(!run(cycle)||!run(ladder))return 0;
         for(int i=0;i<500;i++)if(!run(rng()&((1ULL<<j)-1)))return 0;
     }
+    return 0;
 }
