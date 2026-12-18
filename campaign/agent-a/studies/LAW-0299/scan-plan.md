@@ -1,0 +1,3 @@
+# One-cell coupling scan after B #636
+
+B expects unique positive-coupling maxima in both gaps. The earlier Bell proof already shows a substantial free gap. Before numerical evaluation of the original hypercube branches, I expect both global maxima to sit at the free endpoint instead. Analytical planning suggests coupling the binomial pole locations by conditioning the last bit on total parity. Test this comparison, the identification of the first levels at all couplings and exact bisection across the change from free to strong response. Check the physically relevant definition of neutral gap, including levels outside the reduced parity block. No claim about local extrema before testing.
