@@ -1,0 +1,20 @@
+q, residues, orbits, multiplicity histogram 3 144 73 [(1, 8), (2, 64), (8, 1)]
+small shells [(0, 1), (18, 2), (26, 2), (34, 2), (36, 2), (40, 2), (42, 2), (44, 2), (48, 2), (50, 2), (52, 2)]
+shell representatives and |inner| (-3, -1, -1, -1) (1, -3, -1, 1) 2
+shift, null [[40, 48], [26, 26]]
+q, residues, orbits, multiplicity histogram -3 144 73 [(1, 8), (2, 64), (8, 1)]
+small shells [(0, 1), (18, 2), (26, 2), (34, 2), (36, 2), (40, 2), (42, 2), (44, 2), (48, 2), (50, 2), (52, 2)]
+shell representatives and |inner| (3, -1, -1, -1) (1, 3, -1, 1) 4
+shift, null [[36, 52], [26, 26]]
+shift overlap unsat
+H F G rival and split 10.000000000 [10.743428544 +/- 1.56e-10] [15.452873904 +/- 8.44e-11] [10.337015621 +/- 1.75e-10] [0.40641292302 +/- 1.08e-12]
+held out length from third [8.00 +/- 2.27e-3]
+mT, mL, held-out third line box [31.42 +/- 7.22e-3] [8.0 +/- 0.0116] [15.5 +/- 0.0586]
+radii in mT mL G [0.0031415926678 +/- 1.65e-14] [0.011562399566 +/- 1.74e-13] [0.011434748769 +/- 1.94e-13]
+wrapped rival extra turns, residuals 347525 [0.00046997113982 +/- 2.69e-15] [0.00034583065538 +/- 3.68e-15]
+wrong length for tagged line unsat
+untracked odd mode sat
+adjacent third line rejects alias unsat
+L=24 next adjacent line minus target [-3.5014378121 +/- 3.15e-11]
+thermal spatial swap sat
+two possible beta, mL pairs (8, 12) (12, 8)

@@ -1,0 +1,14 @@
+axis numerator (T**2*Z - T*Z**2 + T - Z**2 + 2*Z - 1)/(2*Z) diagonal numerator -(Z - 1)**2*(2*T*Z**2 - 2*T + 9*Z**2 + 6*Z + 9)/(24*Z**2)
+probe 1 (T**2*Z - T*Z**2 + T - Z**2 + 2*Z - 1)/(2*Z)
+probe 2 (T**2*Z - T*Z**2 + T - Z**2 + 2*Z - 1)/(2*Z)
+probe 3 -(Z - 1)**2*(2*T*Z**2 - 2*T + 9*Z**2 + 6*Z + 9)/(24*Z**2)
+probe 4 -(Z - 1)**2*(2*T*Z**2 - 2*T + 9*Z**2 + 6*Z + 9)/(24*Z**2)
+probe 5 0
+probe 6 0
+probe 7 0
+probe 8 0
+probe 9 0
+reflected 3 (T**2*Z - T*Z**2 + T - Z**2 + 2*Z - 1)/(2*Z)
+reflected 4 (T**2*Z - T*Z**2 + T - Z**2 + 2*Z - 1)/(2*Z)
+reflected 9 0
+flat link tadpole vanishes on each displacement

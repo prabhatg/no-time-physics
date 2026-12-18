@@ -1,0 +1,3 @@
+# Follow-up after observing the 288 curved monomials
+
+Test actual Berezin saturation for the parity-allowed curvature-only witness. Hold links fixed with U₀₁=γ₁γ₂ and every other link the identity. Every term in R uses either two generators at site zero, two at site one, or only generators at sites two through four. Thus only the product R₀⁴ R₁⁴ R_rest² can saturate. Use a disjoint-mask recurrence and evaluate the signed top coefficient. Require a positive normalization check by replacing R with ten disjoint ordered monomials of degree four. A nonzero value gives only a fixed-link witness. A zero is an additional obstruction at this specific link configuration. It does not decide the Haar integral.

@@ -1,0 +1,8 @@
+'Observer.lift' depends on axioms: [propext, Quot.sound]
+'Observer.invertLift' depends on axioms: [propext]
+'Observer.between' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Observer.thermalSwap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Observer.length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Observer.tagged' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Observer.odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Observer.rescale' depends on axioms: [propext, Classical.choice, Quot.sound]
