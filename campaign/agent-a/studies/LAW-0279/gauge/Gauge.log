@@ -1,0 +1,8 @@
+'WalkGauge.link' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WalkGauge.localCoin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WalkGauge.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WalkGauge.chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WalkGauge.adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WalkGauge.loop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WalkGauge.pairedTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WalkGauge.gradingBreak' depends on axioms: [propext, Classical.choice, Quot.sound]
