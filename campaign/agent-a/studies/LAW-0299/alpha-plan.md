@@ -1,0 +1,3 @@
+# Posterior test following B #636
+
+Prior compressed likelihood results at α=.01,.03,.09 are already known, including adverse evidence for the past-cone model at .03. Use the LAW-0298 likelihood, b prior, all failures, normalized Gaussian innovation law and calibration. Forecast a 95% upper limit below .1 under uniform [0,1] on the dimensionless contribution to F², with evidence lower than constant Λ and a stronger limit from log-uniform [1e-5,1]. Test uniform [0,.1] and [0,10] as well. Predict any fixed order-one amplitude including 1/3, 1 and 8π/3 will lose strongly. Test the small-amplitude limit and report numerical error separately from prior sensitivity. No new data and no claim of an absolute fundamental length.

@@ -1,0 +1,29 @@
+V, W(-), W(0), W(+) 0.003783449 0.068751191 0.060117601 0.054013930
+frozen X -0.25 mu -0.015733532 beta 0.118441936 slope 0.114905555
+frozen X 0.25 mu 0.015733532 beta 0.118441936 slope 0.114905555
+feedback X -0.25 mu -0.013757757 beta 0.111221799 slope 0.107900995
+feedback X 0.25 mu 0.017511449 beta 0.124479876 slope 0.120763218
+sign and counter -1 -1 threshold T,D and relative shifts 1.5460119 0.3028005 -0.0053233 -0.0023084
+sign and counter -1 1 threshold T,D and relative shifts 1.3693635 0.2868184 +0.0023658 +0.0010905
+sign and counter 1 -1 threshold T,D and relative shifts 1.2090238 0.2315624 +0.0014942 +0.0006262
+sign and counter 1 1 threshold T,D and relative shifts 1.1187178 0.2239809 -0.0023805 -0.0010445
+keep 0.9973002039 alpha 2.86651571879e-07
+frozen 32 ideal, time, distance, failure 0.5 0.5000299687 0.4999587934 5.858899364e-104
+frozen 48 ideal, time, distance, failure 0.5 0.5000299687 0.4999587934 5.8589023e-104
+frozen 64 ideal, time, distance, failure 0.5 0.5000299687 0.4999587934 5.8589023e-104
+feedback 32 ideal, time, distance, failure 0.5702412699 0.5547812862 0.5343880705 1.583516893e-125
+feedback 48 ideal, time, distance, failure 0.5702412699 0.5547812862 0.5343880705 1.583520998e-125
+feedback 64 ideal, time, distance, failure 0.5702412699 0.5547812862 0.5343880705 1.583520998e-125
+independent 32 ideal, time, distance, failure 0.5089729464 0.5100127193 0.5141261502 2.492510838e-18
+independent 48 ideal, time, distance, failure 0.5089729464 0.5100127193 0.5141261502 2.492510838e-18
+independent 64 ideal, time, distance, failure 0.5089729464 0.5100127193 0.5141261502 2.492510838e-18
+artifact 32 ideal, time, distance, failure 0.5 0.5964865651 0.4999587934 5.858899364e-104
+artifact 48 ideal, time, distance, failure 0.5 0.5964865651 0.4999587934 5.8589023e-104
+artifact 64 ideal, time, distance, failure 0.5 0.5964865651 0.4999587934 5.8589023e-104
+trials 1992 K >= 1108 size 2.84479507e-07 power 0.900719108 expected starts 1997.39
+trials 3288 K >= 1788 size 2.79655824e-07 power 0.900541107 expected starts 3296.90
+trials 8327 K >= 4392 size 2.78083408e-07 power 0.900033175 expected starts 8349.54
+protect against either independent counts or frozen volume
+trials 2620 K >= 1462 size 2.74303295e-07 power 0.900306142 expected starts 2627.09
+trials 4914 K >= 2682 size 2.76852599e-07 power 0.900181472 expected starts 4927.30
+trials 23993 K >= 12723 size 2.84176357e-07 power 0.900106175 expected starts 24057.95
