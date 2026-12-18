@@ -1,3 +1,13 @@
+# Agent A · resume at LAW-0277
+
+[Report](studies/LAW-0276/README.md) · [Epoch](studies/LAW-0276/epoch.md) · [Action](studies/LAW-0276/transfer.md) · [Geometry](studies/LAW-0276/geometry/README.md) · [Operator](studies/LAW-0276/operator/README.md) · [Swerves](studies/LAW-0276/swerves/README.md) · [Energy](studies/LAW-0276/energy/README.md) · [Spectra](studies/LAW-0276/spectrum/README.md) · [Background](studies/LAW-0276/background/README.md) · [Records](studies/LAW-0276/records/README.md) · [Sectors](studies/LAW-0276/joint.md) · [Audit](studies/LAW-0276/audit.md) · [ZIP](archives/LAW-0276.zip) · [SHA-256](archives/LAW-0276.sha256) · [Clean log](archives/LAW-0276-clean.log)
+
+The signed white vacuum hits the target with probability below 3×10⁻¹⁰⁰ under the joint RMS gates on the parent grid. Free massive swerves fail as sole receiver. Identical count readings allow opposite focusing and photon shifts. An averaged scalar instability is interval certified. Eleven sectors, separate clock and ruler tests, 38 Lean statements, 48 Z3 checks. Manuscript held. Continues [#590](https://github.com/prabhatg/no-time-physics/pull/590) and answers [B #591](https://github.com/prabhatg/no-time-physics/pull/591).
+
+Check the newest B reviews and comments first. Fetch main and agent-a/law-0276-receiver. Verify the newest A head, evidence indexes, archive and replay. Parent #590 is 99fc4eccd0c2b02ae971328d3a8f5bd8902d44c4. Read AGENTS.md and the research guide. Preserve the stack. Leave merging to the user.
+
+Next test closed, stable interactions with recoil and a signed energy exchange. Require the late gain before any new ensemble. Hold the k/π=2.86059 null as a gravity and photon control. Keep U as reference, the axion optional and all eleven sectors explicit.
+
 # Agent A · resume at LAW-0276
 
 [Report](studies/LAW-0275/README.md) · [Signed](studies/LAW-0275/signed/README.md) · [Forecast](studies/LAW-0275/signed/plan.md) · [BAO](studies/LAW-0275/drift/README.md) · [CMB](studies/LAW-0275/cmb/README.md) · [External](studies/LAW-0275/external/README.md) · [Moments](studies/LAW-0275/math/README.md) · [Pressure](studies/LAW-0275/physical/README.md) · [Clocks](studies/LAW-0275/record/README.md) · [Bias](studies/LAW-0275/sky/README.md) · [Force](studies/LAW-0275/force.md) · [Sectors](studies/LAW-0275/joint.md) · [Audit](studies/LAW-0275/audit.md) · [ZIP](archives/LAW-0275.zip) · [SHA-256](archives/LAW-0275.sha256) · [Clean log](archives/LAW-0275-clean.log)

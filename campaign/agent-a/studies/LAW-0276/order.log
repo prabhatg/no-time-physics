@@ -1,0 +1,18 @@
+intervening counts [0, 1, 2]
+W 1 1 - 10*e 35*e**2 - 20*e + 1
+symbolic inverse elements [e/(dt*dy), -e*(10*dm*e - dm - e)/(dm*dt*dy), e*(35*dm*e**2 - 20*dm*e + dm + 2*e)/(dm*dt*dy)]
+eps, common detector relative gain, minimax floor 1/10 1.0 1.2590822962830013 1.8681645925660024 0.0958904109589041
+eps, common detector relative gain, minimax floor 1/50 1.0 1.394296510650403 1.8025930213008061 0.0035122930255895636
+eps, common detector relative gain, minimax floor 1/100 1.0 1.4421832386778886 1.8878664773557772 0.00087576629550857
+Mobius detector row [2, -1, 0, 1, -1, -1, -1, 1]
+order_exact unsat
+extra_contact sat
+twomode unsat
+symmetric_hessian unsat
+late_crossing unsat
+small_beta unsat
+growth_needed unsat
+front_floor unsat
+retune_source sat
+energy_nec unsat
+stress_twin sat
