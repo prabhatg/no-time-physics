@@ -1,0 +1,100 @@
+LAW-0277.zip: OK
+0f6f7e8a7fb4aa86466db96b5749daaa8c51bc6883af9eb5fc87ebda87933b4a  LAW-0277.zip
+Clean extracted archive
+Three-mode spectrum and recoil checks passed
+Maxwell neutralization and longitudinal roots passed
+Matched terminal charge, signed focusing and photon contrast passed
+Neutral clock and transverse shape replay passed
+Finite charge forward, refinement and backward expansion checks passed
+Mean retarded chain stability, plain-link counterexample and mass tests passed
+Entropy distribution, interval probabilities and distance tests passed
+     10 sat
+     18 unsat
+'Gate.cellBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gate.unionGate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gate.fixedFlux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gate.change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gate.medianScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gate.electronScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gate.normalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gate.stiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gate.scaleX' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gate.chargeHeat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gate.hot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gate.tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+union unsat
+unclassified-U sat
+opposite-transfers unsat
+stellar-rescale unsat
+dust-cancels unsat
+cold-vs-stability unsat
+unstable-cold sat
+threshold sat
+mixed-phase unsat
+reversible sat
+case median+-0.0008 and certified window intervals
+central 0.9290126 0.0673398 ± 0.0004144
+early 0.9671547 0.0434959 ± 0.0002160
+late 0.9057931 0.0754729 ± 0.0005071
+electron.8 0.8427780 0.0869654 ± 0.0006938
+electron1.2 0.9644599 0.0458660 ± 0.0002322
+proton10 0.9453777 0.0592496 ± 0.0003373
+proton100 0.9309514 0.0665027 ± 0.0004058
+full E natural log joint evidence at early, central, late. B 20-40 then 15-45
+-20.022512 -19.586643 -19.473476 -20.427977 -19.992108 -19.878941
+relative to U primary and wide boxes -1.869542 -1.433673 -1.320506 -1.512867 -1.076998 -0.963831
+max error <.002
+case tau q16 q50 q84 window peak(Gyr) L50
+central 1.5000000 0.6365153 0.9290126 0.9914496 0.0673397 3.9321067 13.0908485
+early 1.0000000 0.7975742 0.9671547 0.9961817 0.0434959 2.9934071 29.4544092
+late 1.7500000 0.5626613 0.9057931 0.9883977 0.0754729 3.9321068 9.6177663
+electron.8 2.3437500 0.4176804 0.8427780 0.9793791 0.0869654 3.9321068 5.3620116
+electron1.2 1.0416667 0.7840723 0.9644599 0.9958582 0.0458660 3.1175544 27.1451835
+proton10 1.3043478 0.6984221 0.9453777 0.9935211 0.0592496 3.8985133 17.3126472
+proton100 1.4778325 0.6433763 0.9309514 0.9916983 0.0665027 3.9321067 13.4865194
+edge at .70 3.932107
+late dust 0.5 median/window 0.939763 0.062642
+late dust 2 median/window 0.906231 0.074848
+box (0.15, 0.5, 20, 40) mass train all SN joint reserve joint_censored / U and alternate bases train all SN joint only
+U -11.821279 -12.360560 -15.204315 -18.152970
+central 0.240828 -0.010157 -0.011186 -0.011822 -0.009998 -0.001029 -1.433673
+logL in box -0.036245 -0.036439 -0.036352 -0.036948
+flat L alone -0.142020 -0.145161 -0.146413 -0.143979
+early 0.160544 -0.040063 -0.041711 -0.042575 -0.040356 -0.001648 -1.869542
+late 0.268013 -0.004017 -0.004876 -0.005435 -0.003785 -0.000858 -1.320506
+electron.8 0.306538 0.001426 0.000809 0.000380 0.001690 -0.000617 -1.180725
+electron1.2 0.168609 -0.036116 -0.037691 -0.038532 -0.036345 -0.001575 -1.816520
+proton10 0.213742 -0.018110 -0.019324 -0.020036 -0.018062 -0.001214 -1.561048
+proton100 0.238028 -0.010891 -0.011938 -0.012583 -0.010742 -0.001047 -1.446108
+refinement 8.1e-07
+box (0.1, 0.6, 15, 45) mass train all SN joint reserve joint_censored / U and alternate bases train all SN joint only
+U -12.583419 -13.122700 -15.966455 -18.915110
+central 0.358041 -0.050050 -0.051079 -0.051715 -0.049891 -0.001029 -1.076998
+logL in box -0.073582 -0.073776 -0.073689 -0.074285
+flat L alone -0.365164 -0.368304 -0.369556 -0.367123
+early 0.248735 -0.121207 -0.122855 -0.123719 -0.121500 -0.001648 -1.512867
+late 0.394406 -0.033690 -0.034548 -0.035107 -0.033458 -0.000858 -0.963831
+electron.8 0.445659 -0.016113 -0.016730 -0.017159 -0.015849 -0.000617 -0.824050
+electron1.2 0.259908 -0.112189 -0.113764 -0.114605 -0.112418 -0.001575 -1.459845
+proton10 0.321561 -0.069853 -0.071067 -0.071779 -0.069805 -0.001214 -1.204373
+proton100 0.354285 -0.051927 -0.052974 -0.053618 -0.051778 -0.001047 -1.089433
+refinement 5.1e-07
+positive-real-root unsat
+complex-pole unsat
+repaired-small-negative-real unsat
+cancelled-wavefront-negative-residue sat
+contact-positive-weight unsat
+ordinary-heavy-shell sat
+chain and diamond (equal count) 27561/500000 -99/2500
+large bound on |k|, |G| [727.47654405 +/- 4.99e-10] [0.072747654405 +/- 4.99e-14]
+small log coefficient, angular remainder [-0.38984840062 +/- 3.17e-12] [0.026420609908 +/- 1.24e-14]
+tail for angular or absolute error [1.5391876561e-125 +/- 2.26e-136]
+plain centre [-2.00140739163201008931543149111163102129095667 +/- 2.20e-45] + [0.000490519342134263943506248896981343275212749246 +/- 3.07e-49]j radius 1e-24
+Rouche ratio, L growth at k=0 [+/- 1.42e-24] [0.00017336378830 +/- 1.94e-15]
+scale m change lightShift heavyMassL finiteChange 10000.000000 [5.0000000000e-11 +/- 3e-26] [1.8750000000e-29 +/- 3e-44] [-9.3750000000e-30 +/- 3e-44] [1.4142135624 +/- 2.70e-11] [1.8821705622e-29 +/- 4.15e-40] + [3.0618621785e-33 +/- 2.11e-44]j
+scale m change lightShift heavyMassL finiteChange 10000.000000 125.00000000 [0.00011720428723 +/- 1.37e-15] [-5.8590126213e-5 +/- 3.22e-16] [1.4142411835 +/- 3.81e-11] [0.00011730468578 +/- 3.97e-15] + [1.9141128297e-8 +/- 2.82e-19]j
+scale m change lightShift heavyMassL finiteChange 10000.000000 173.00000000 [0.00022452910049 +/- 9.40e-16] [-0.00011222045501 +/- 4.93e-15] [1.4142664689 +/- 2.00e-11] [0.00022471386385 +/- 3.01e-15] + [3.6671864458e-8 +/- 2.93e-19]j
+scale m change lightShift heavyMassL finiteChange 100000.00000 [5.0000000000e-11 +/- 3e-26] [1.8750000000e-31 +/- 3e-46] [-9.3750000000e-32 +/- 3e-47] [1.4142135624 +/- 2.70e-11] [1.8826193917e-31 +/- 1.65e-42] + [3.0618621785e-35 +/- 2.11e-46]j
+scale m change lightShift heavyMassL finiteChange 100000.00000 125.00000000 [1.1718766785e-6 +/- 3.07e-17] [-5.8593713760e-7 +/- 3.94e-18] [1.4142138386 +/- 1.34e-11] [1.1731609501e-6 +/- 4.54e-18] + [1.9136683513e-10 +/- 4.94e-21]j
+scale m change lightShift heavyMassL finiteChange 100000.00000 173.00000000 [2.2446811583e-6 +/- 3.49e-17] [-1.1223361704e-6 +/- 2.04e-17] [1.4142140914 +/- 4.80e-11] [2.2470652936e-6 +/- 4.09e-17] + [3.6655553980e-10 +/- 1.34e-21]j
+LAW-0277 replay passed
