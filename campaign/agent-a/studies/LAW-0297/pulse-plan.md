@@ -1,0 +1,3 @@
+# Reflected pulse challenge
+
+The free and constant-phase root tests passed. Before checking a time-dependent field, take the smallest spatial quotient by the tangent lattice and an even antiperiodic temporal circle. Keep tilted links and normal links flat, and turn spatial self-loops on or off with reflection-symmetric π pulses. These are external link fields. Predict that the free Gram test passes but a pulse can introduce a negative reflected eigenvalue at r=3/2, ρ=.1. Check spin and neutral norms, try neighborhoods, fixed determinant and finite-size controls. A counterexample on a prescribed background need not imply failure after integrating all gauge fields. If no counterexample appears try a less constrained family and report limits.
