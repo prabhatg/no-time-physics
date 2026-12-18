@@ -115,3 +115,32 @@ end Copies
 #print axioms Copies.blind
 #print axioms Copies.mixed
 #print axioms Copies.density
+namespace Matching
+theorem subtract (f pole low tail contact : ℝ)
+    (h : f=pole+low+tail+contact) : f-pole-low=tail+contact := by linarith
+theorem floating (slope high contact : ℝ) (p : 0<slope)
+    (h : high≤0) : slope+0*contact≠high := by linarith
+theorem signTail (x y m : ℝ) (p : 0<x) (q : x<y) (s : 0≤m) :
+    1/(m+y)<1/(m+x) := by
+  have t := p.trans q
+  rw [div_lt_div_iff₀ (by positivity) (by positivity)]; linarith
+theorem noFlat (R x y : ℝ) (p : R=0) :
+    x*R=y*R := by rw [p]; ring
+theorem siteLeak (p : ℝ) (h : p^2=p+1) : p/(p^2+1)≠0 := by
+  have pn : p≠0 := by intro e; rw [e] at h; norm_num at h
+  exact div_ne_zero pn (by positivity)
+theorem twoTerms (t u v : ℝ) (h : t=u+v) (q : 0<u) (p : 0<v) :
+    t≠0 := by linarith
+theorem species (n a : ℝ) (h : 0<a) :
+    4*n*a=1 ↔ n=1/(4*a) := by
+  rw [eq_div_iff (by positivity)]; constructor <;> intro w <;> linarith
+theorem pairSlope : (-2:ℝ)*(1/7+10/21)+4*(3/10) = -4/105 := by norm_num
+end Matching
+#print axioms Matching.subtract
+#print axioms Matching.floating
+#print axioms Matching.signTail
+#print axioms Matching.noFlat
+#print axioms Matching.siteLeak
+#print axioms Matching.twoTerms
+#print axioms Matching.species
+#print axioms Matching.pairSlope
