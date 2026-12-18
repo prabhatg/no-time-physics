@@ -1,0 +1,7 @@
+# LAW-0300 · before computing
+
+Parent #637 commit 6be31662, main b85e968f, B #636 and comments checked at launch. No newer review seen. Parent archive replayed including Lean. Keep checking B. Manuscript held.
+
+Keep the one-layer cubic Wilson model and actual determinant cap. Use periodic boxes of spatial periods (2,1,1),(2,2,1),(2,2,2) followed if possible by a dispersing box with a period greater than two. Factor out the exact A(0) sector. In units of the first corner hopping t=2 use u=g/t=1/4 and 1. Predict a nonzero but rapidly diminishing gap in the remaining sector. Seek a neutral first excitation after the two-site charged line. Seek separate bounds on both gaps by compressing virtual states. The independent algebra reviewer has suggested positivity via even powers of real one-species amplitudes on the period-two boxes. Try to falsify this argument and test sensitivity to a nonzero quartet angle. A small finite gap does not prove an infinite-volume gap.
+
+For the repaired cap at equal mixing, predict a first-order matrix on B(0) with charge-four terms suppressed by 1/V instead of V^−15. Keep the number-conserving terms. Test a background or gauge projection of the target detector, and whether correlated action increments can repair the failed unit-action length test. Preserve separate time and distance clocks and controls, 2p penalties at equal likelihood, U reference, E prior, A optional. The 3 GeV sterile state stays imposed and out of baseline. Four historical thresholds fitted.
