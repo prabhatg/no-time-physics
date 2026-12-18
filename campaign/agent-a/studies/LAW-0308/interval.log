@@ -1,0 +1,17 @@
+open size, isolated components 1 1
+open size, isolated components 2 2
+open size, isolated components 3 5
+open size, isolated components 4 16
+witness parents 3 (0, 3) (1, 2)
+witness parents 4 (0, 6) (1, 5)
+witness parents 5 (0, 10) (1, 9)
+witness parents 6 (0, 15) (1, 14)
+character 0 (1+0j) (1+0j) (1+0j)
+character 1 (-1+0j) (1+0j) 1j
+character 2 (-1+0j) (1+0j) -1j
+character 3 (1+0j) (1+0j) (1+0j)
+rank three through size three, no continuation asserted
+factored joint cross -0.25
+common extensions 1 0
+common extensions 2 1
+common extensions 3 10

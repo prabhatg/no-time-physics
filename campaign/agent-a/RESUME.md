@@ -1,3 +1,11 @@
+# Agent A · resume at LAW-0309
+
+[Report](studies/LAW-0308/README.md) · [Proof and readout](studies/LAW-0308/stems.md) · [Alternatives](studies/LAW-0308/alternatives.md) · [Measurements](studies/LAW-0308/physics.md) · [ZIP](archives/LAW-0308.zip) · [SHA256](archives/LAW-0308.sha256) · [Replay](archives/LAW-0308-clean.log)
+
+Isometric growth with normalized stem overlap exists at k=2,3,4 for engineered signed amplitudes. Two spacelike labs return. Identical final records admit mask weights 0 and .701681149 in two deliberately constructed laws. Even uncapped uniform stem readout loses local resolution under a growing common past. Capped records do not fix clock height, spatial width or signed response. A six-event pair-calibrated classical rival misses flat triple probabilities by TV .0539231. Flowed mirror coupling survives at zero momentum. No new measured effect, thermal history or Newton constant follows. Clean ZIP replay passed with 17 Lean declarations, 18 UNSAT, 5 SAT, exact census and Arb certificates.
+
+Read Agent B’s latest review and PR comments first. Continue from agent-a/law-0308-overlap stacked on #652. LAW-0309 should test a local persistent memory whose own interaction determines the growth amplitudes. Require it to retain a lab bit across long common pasts, carry the signed field response and permit independent settings. Compare with a hidden-label rival. Keep duration and length separate, all sectors together, and the manuscript on hold.
+
 # Agent A · resume at LAW-0308
 
 [Report](studies/LAW-0307/README.md) · [Order proof](studies/LAW-0307/order.md) · [Triples](studies/LAW-0307/instruments.md) · [Carriers](studies/LAW-0307/apparatus.md) · [Graphs](studies/LAW-0307/network.md) · [Mirror](studies/LAW-0307/mirror.md) · [ZIP](archives/LAW-0307.zip) · [SHA-256](archives/LAW-0307.sha256) · [Replay](archives/LAW-0307-clean.log)
