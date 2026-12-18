@@ -1,0 +1,3 @@
+# Hopping follow-up before matrix evaluation
+
+Use an isolated cell, 20 fermion modes on a center and four leaves. Supply identity link frames, a common real hopping h>0 and a normal-ordered determinant of four vector bilinears with real g. Predict a nonzero Hermitian volume vertex in the four-particle sector, while the single-particle sector has the ordinary star spectrum independent of g. Use plus N₁−N₂ and cross c₁†c₂+h.c. with spin sums. Predict positive weights but unequal connected one-particle residues because only the cross has a component in the bright spatial doublet after subtracting the mean. Check exact integer entries and spectral projectors. These are isolated cell tests. No Lorentzian continuum or unit-charge harmonic is presumed.

@@ -1,0 +1,21 @@
+rays 4 force rank 4 balanced dimension 0 stress rank 0 joint kernel 0
+4 plus unsat
+4 cross unsat
+rays 8 force rank 4 balanced dimension 4 stress rank 4 joint kernel 0
+8 plus sat
+8 cross unsat
+rays 24 force rank 4 balanced dimension 20 stress rank 10 joint kernel 10
+24 plus sat
+24 cross sat
+equal unit tensions give 12 I
+period 4 sites 128 scale 1 0 matched directed edges 3072
+period 4 sites 128 scale 0 1 matched directed edges 3072
+period 4 sites 128 scale 2 -3 matched directed edges 3072
+period 6 sites 648 scale 1 0 matched directed edges 15552
+period 6 sites 648 scale 0 1 matched directed edges 15552
+period 6 sites 648 scale 2 -3 matched directed edges 15552
+period 8 sites 2048 scale 1 0 matched directed edges 49152
+period 8 sites 2048 scale 0 1 matched directed edges 49152
+period 8 sites 2048 scale 2 -3 matched directed edges 49152
+single shared bond forces (1, 1, 0, 0) (-1, -1, 0, 0)
+nonnegative cross at zero trace unsat

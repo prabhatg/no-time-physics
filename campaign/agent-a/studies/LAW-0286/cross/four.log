@@ -1,0 +1,24 @@
+centers oooo ccoo ccoo oocc oocc
+(0, 0) [(-4, 16), (0, 61), (12, 4)] -16
+(0, 1) [(0, 77), (4, 4)] 16
+(1, 0) [(0, 77), (4, 4)] 16
+(1, 1) [(-4, 16), (0, 61), (12, 4)] -16
+total 0
+centers oooo oooo ccoo oocc cccc
+(0, 0) [(0, 75), (18, 2), (42, 4)] 204
+(1, 1) [(0, 75), (18, 2), (42, 4)] 204
+total 408
+centers oooo oooo oooo cccc cccc
+(0, 0) [(0, 81)] 0
+(1, 1) [(0, 81)] 0
+total 0
+centers oooo oooo ccoo ccoo oo..
+(0, None) [(-18, 8), (-12, 16), (0, 291), (18, 8), (54, 1)] -138
+(1, None) [(-18, 8), (-12, 16), (0, 291), (18, 8), (54, 1)] -138
+total -276
+centers oooo oooo oooo oo.. ..oo
+(None, None) [(0, 1206), (4, 48), (9, 24), (36, 12), (81, 6)] 1326
+total 1326
+centers oooo oooo oooo oooo
+(None, None) [(0, 1206), (9, 72), (81, 18)] 2106
+total 2106

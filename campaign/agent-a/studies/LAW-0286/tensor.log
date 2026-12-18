@@ -1,0 +1,45 @@
+ordered Gram per c
+0000000000000000
+0000000000010010
+0000000100000100
+0000001001000000
+0000000000010010
+0000000000000000
+0001000000001000
+0010000010000000
+0000000100000100
+0001000000001000
+0000000000000000
+0100100000000000
+0000001001000000
+0010000010000000
+0100100000000000
+0000000000000000
+eigenvalues 2 x 3, -2 x 3, 0 x 10
+uniform pair 24, scalar times axis -8, axis times same axis 24
+normal (0, 0, 1) trace 1 det -2
+normal (0, 1, 1) trace 1/4 det -5/4
+normal (1, 1, 1) trace 0 det 0
+normal (1, 2, 3) trace 1/4 det -1229/1372
+directed primitive tests [('indefinite', 570), ('null', 8)]
+positive determinant unsat
+zero away from body diagonal unsat
+body diagonal sat
+  [('x', '1/3'), ('y', '1/3'), ('z', '1/3')]
+leading null can lift negatively sat
+  [('x', '0'), ('y', '-1'), ('z', '-1')]
+leaf lift unsat
+one complemented pair sat
+  [('p0', '2'), ('p1', '3'), ('p2', '0'), ('p3', '1')]
+four distinct times consistent transformed first leaf unsat
+one slot all mates unsat
+independent-pair repair eigenvalues 2 x 6, 0 x 10
+weak neutral harmonic common twist only unsat
+relative sign sat
+  [('x', '1'), ('y', '-1')]
+Poisson indistinguishable sat
+  [('x', '3'), ('y', '10'), ('z', '5')]
+absolute tick extra standard unsat
+subdivision sat
+  [('x', '1'), ('y', '2'), ('z', '2')]
+coefficient sign exclusion unsat

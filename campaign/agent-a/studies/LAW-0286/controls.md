@@ -1,0 +1,3 @@
+# Follow-up controls after the direction scan
+
+Model a positive rival with the six unordered pairs as independent channels and match the uniform-pair norm. Use the same chirality and spin boundary rules. Check the normalized scalar-cross and traceless-cross ratios, both relative sign choices under addition, the old simultaneous-sign filter with real hopping, and the rigidity of a leaf-local change of reflection. The alternative introduces a new pairing record. It must distinguish two different matchings of four temporally separated labels. Test that prediction. These are exploratory algebraic controls, separate from the computed determinant.

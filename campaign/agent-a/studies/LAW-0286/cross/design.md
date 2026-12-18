@@ -1,0 +1,3 @@
+# Complementary chords before evaluation
+
+For two distinct curvature insertions at a center on one facet ordered AB CD, test whether the angular contraction of four singly occupied f rays preserves two independent chiral identifications. Evaluate the complete real bilinear form on the eight basis elements of even quaternion blocks per chord. The scalar part may depend on the two chiralities. A nonzero vector part would instead require correlated spin insertions and a new joint rule. Keep the orientation and the distinction between a shared and two separate center vertices. Use the H tensor of LAW-0282 and compare with the conventions of LAW-0284. This is a conditional finite local check at vanishing applied phases.
