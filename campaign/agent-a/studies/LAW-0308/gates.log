@@ -1,0 +1,28 @@
+realGram unsat
+realCrossRemoved sat
+witness realCrossRemoved c=0 x=1 y=0
+positiveNovelty unsat
+rankOne unsat
+meter unsat
+copy unsat
+reflection unsat
+mask unsat
+maskTwoChoices sat
+witness maskTwoChoices a=-1/2 b=0 x=-1/2
+dilution unsat
+onePercent unsat
+circle unsat
+phase1 unsat
+phase2 unsat
+commuting unsat
+coarse sat
+witness coarse u=0 v=1 x=1 y=1
+pulse unsat
+extraCoupling sat
+witness extraCoupling c=1/2 x=1/2 y=1/2
+flowStieltjes unsat
+flat unsat
+localBell unsat
+matchedBell unsat
+marginalsOnly sat
+witness marginalsOnly a=1 b=1 c=1 d=-1

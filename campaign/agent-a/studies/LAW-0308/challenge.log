@@ -1,0 +1,86 @@
+proper parent supports 4 16
+proper parent supports 5 63
+proper parent supports 6 318
+nearest overlap squared, mask 2 1
+certified 2 dimension 1 radius 1e-10, shift < 1e-12, derivative < .1
+center 2 [5.449770738479309, -4.346841951906229, 4.485374211662828, -1.879998883698886, -1.4792140677655339]
+nearest reachable overlap squared 2 2/3 one copy error 0.21132487
+nearest overlap squared, mask 3 1
+certified 3 dimension 1 radius 1e-10, shift < 1e-12, derivative < .1
+center 3 [1.1334855609724808, 0.18120871328369753, 0.2595343876037033, 1.2141171479772723, -0.16578490213522892]
+uniform flag probability 3 [0.1327833847 +/- 7.04e-11] conditional triple bins
+0 [0.395593496 +/- 2.01e-10]
+1 [0.121326748 +/- 3.12e-10]
+2 [0.474617092 +/- 6.45e-10]
+3 [0.00846266429 +/- 6.66e-12]
+nearest reachable overlap squared 3 1/3 one copy error 0.09175171
+nearest overlap squared, mask 4 6/7
+certified 4 dimension 10 radius 1e-10, shift < 1e-12, derivative < .1
+center 4 [0.8939114764104474, 0.26758176598102273, 0.5208818153270938, -1.4431104648797044, 0.5723126488335492, 0.6677425067683735, 0.6380491204151048, 0.8136592761964396, -1.372708367676621, 2.837980507382898, 7.702173652407763, 3.7106470109640597, 0.9118010570797572, -1.1330690145419406, 9.064977245496076, 8.30927238417786]
+uniform flag probability 4 [0.0480591067 +/- 1.77e-11] conditional triple bins
+0 [0.0312633188 +/- 5.73e-11]
+1 [0.127278630 +/- 3.65e-10]
+2 [0.366921677 +/- 1.54e-10]
+3 [0.474536374 +/- 2.69e-10]
+nearest reachable overlap squared 4 16/25 one copy error 0.2
+ancestors 3 [(0, 0, 1), (0, 0, 3)]
+ancestors 4 [(0, 0, 1, 2), (0, 0, 1, 3)]
+ancestors 5 [(0, 0, 1, 2, 3)]
+reflected 10 1
+alternative False 5 10 1
+alternative False 6 10 1
+binary mask weight False 0
+alternative True 5 11 2
+alternative True 6 11 2
+binary mask weight True [0.701681149 +/- 2.39e-10]
+certified 2 dimension 1 radius 1e-10, shift < 1e-12, derivative < .1
+center 2 [5.449770738479309, -4.346841951906229, 4.485374211662828, -1.879998883698886, -1.4792140677655339]
+reachable 2 (0, 0, 0) per history [0.430582726 +/- 1.40e-10]
+reachable 2 (0, 0, 1) per history [-0.420627681 +/- 2.49e-10]
+reachable 2 (0, 0, 3) per history [0.354386404 +/- 1.29e-11]
+reachable 2 (0, 1, 1) per history [-0.148537449 +/- 1.59e-10]
+reachable 2 (0, 1, 3) per history [-0.116871710 +/- 2.61e-11]
+certified 3 dimension 1 radius 1e-10, shift < 1e-12, derivative < .1
+center 3 [1.1334855609724808, 0.18120871328369753, 0.2595343876037033, 1.2141171479772723, -0.16578490213522892]
+reachable 3 (0, 0, 0) per history [0.458380817 +/- 1.64e-10]
+reachable 3 (0, 0, 1) per history [0.0846172461 +/- 9.04e-11]
+reachable 3 (0, 0, 3) per history [0.104955536 +/- 6.33e-11]
+reachable 3 (0, 1, 1) per history [0.490988178 +/- 4.49e-11]
+reachable 3 (0, 1, 3) per history [-0.0670433056 +/- 5.00e-11]
+size acceptance 3 3 [0.1716744542 +/- 6.26e-11]
+bin 0 [0.407967849 +/- 3.13e-10]
+bin 1 [0.093841430 +/- 1.75e-10]
+bin 2 [0.489463340 +/- 6.69e-10]
+bin 3 [0.00872738046 +/- 4.23e-12]
+certified 4 dimension 10 radius 1e-10, shift < 1e-12, derivative < .1
+center 4 [0.8939114764104474, 0.26758176598102273, 0.5208818153270938, -1.4431104648797044, 0.5723126488335492, 0.6677425067683735, 0.6380491204151048, 0.8136592761964396, -1.372708367676621, 2.837980507382898, 7.702173652407763, 3.7106470109640597, 0.9118010570797572, -1.1330690145419406, 9.064977245496076, 8.30927238417786]
+reachable 4 (0, 0, 0, 0) per history [0.0268168038 +/- 2.93e-11]
+reachable 4 (0, 0, 0, 1) per history [0.00983138371 +/- 8.93e-12]
+reachable 4 (0, 0, 0, 3) per history [0.0174705551 +/- 3.16e-11]
+reachable 4 (0, 0, 0, 7) per history [-0.0432924413 +/- 4.89e-11]
+reachable 4 (0, 0, 1, 1) per history [0.0210276856 +/- 1.54e-11]
+reachable 4 (0, 0, 1, 2) per history [0.0223963131 +/- 3.33e-11]
+reachable 4 (0, 0, 1, 3) per history [0.0234429491 +/- 2.64e-11]
+reachable 4 (0, 0, 1, 5) per history [0.0298951482 +/- 5.86e-12]
+reachable 4 (0, 0, 1, 7) per history [-0.0460411103 +/- 5.20e-11]
+reachable 4 (0, 0, 3, 3) per history [0.0851376992 +/- 2.07e-11]
+reachable 4 (0, 0, 3, 7) per history [0.231060552 +/- 3.27e-10]
+reachable 4 (0, 1, 1, 1) per history [0.111317167 +/- 3.89e-10]
+reachable 4 (0, 1, 1, 3) per history [0.0305821208 +/- 3.52e-11]
+reachable 4 (0, 1, 1, 7) per history [-0.0339913853 +/- 1.05e-11]
+reachable 4 (0, 1, 3, 3) per history [0.271943836 +/- 7.71e-11]
+reachable 4 (0, 1, 3, 7) per history [0.249273147 +/- 1.87e-10]
+size acceptance 4 3 [0.209527043 +/- 4.01e-10]
+bin 0 [0.0105860543 +/- 3.60e-11]
+bin 1 [0.072638662 +/- 2.70e-10]
+bin 2 [0.330596495 +/- 2.22e-10]
+bin 3 [0.586178789 +/- 6.81e-10]
+size acceptance 4 4 [0.0670279060 +/- 5.16e-11]
+bin 0 [0.0283510974 +/- 1.88e-11]
+bin 1 [0.098136686 +/- 2.99e-10]
+bin 2 [0.372719434 +/- 1.76e-10]
+bin 3 [0.500792783 +/- 2.76e-10]
+lab flag [0.000902870715 +/- 5.35e-13]
+direct defect 2 0.0 0.09175171 0.31649658 -0.09175171
+direct defect 3 0.16666667 0.0446582 0.07735027 -0.21132487
+direct defect 4 0.16666667 0.0446582 0.07735027 -0.21132487

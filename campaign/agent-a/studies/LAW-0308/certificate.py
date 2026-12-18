@@ -40,6 +40,8 @@ def problemD(k,x,idx,rad):
         if j==4:
             # All coefficient pairs of the rank-one rectangle.
             M=step(3).tolist();C=arrays(4,k).tolist()
+            V=arrays(3,k).tolist()
+            assert all(dot(V[i],V[j])==1 for i in [0,2] for j in [3,4])
             for i in [0,2]:
                 for h in [3,4]:
                     for a,v in enumerate(M[i]):
@@ -56,6 +58,7 @@ def certify(k):
     # Newton-refine the binary64 starting point before treating decimals as rationals.
     for j in range(3):
         F,_=problemD(k,x,idx,0)
+        assert len(F)==len(idx)==len(set(idx))
         J=np.array([[float(z) for z in v.v] for v in F])
         B=np.linalg.inv(J)
         if j<2:
@@ -69,7 +72,7 @@ def certify(k):
         assert residual < A('1e-12') and bound<A('.1')
         assert residual+eps*bound<eps
     print('certified',k,'dimension',d,'radius 1e-10, shift < 1e-12, derivative < .1')
-    print('center',k,*['%.11g'%v for v in x])
+    print('center',k,repr(x))
     return layers
 if __name__=='__main__':
     for k in [2,3,4]:certify(k)

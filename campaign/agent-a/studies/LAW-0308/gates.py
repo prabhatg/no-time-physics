@@ -1,0 +1,42 @@
+from z3 import *
+from pathlib import Path
+import sys
+def check(name,want,*args,logic='QF_NRA'):
+    s=SolverFor(logic);s.set(timeout=10000);s.add(*args)
+    f=Path('smt',name+'.smt2')
+    if '--write' in sys.argv:f.write_text(s.to_smt2())
+    else:assert f.read_text()==s.to_smt2()
+    out=s.check()
+    print(name,out)
+    assert out==want
+    if out==sat:
+        m=s.model()
+        assert all(is_true(m.eval(a,model_completion=True)) for a in args)
+        print('witness',name,*sorted(str(k)+'='+str(m[k]) for k in m if not k.arity()))
+def integer(name,want,*args):check(name,want,*args,logic='QF_NIA')
+x,y,c,d,b,a,h,s,t,w,p,q,u,v,k,e,f,g=Reals('x y c d b a h s t w p q u v k e f g')
+r=Real("r")
+check('realGram',unsat,1+(2-2*x)/4==1,(y-1)/2==0,(2+2*c)/4+(2-2*y)/4==1,d==(1+c)/2,Or(x!=1,y!=1,c!=1,d!=1))
+check('realCrossRemoved',sat,1+(2-2*x)/4==1,(2+2*c)/4+(2-2*y)/4==1,y==0,c==0)
+check('positiveNovelty',unsat,s>0,t>0,x<1,2*s*t*(1-x)==0)
+check('rankOne',unsat,a!=0,a*d==b*c,a==x*y,b==x*v,c==u*y,d!=u*v)
+check('meter',unsat,c>0,c*x==c*y,x!=y)
+check('copy',unsat,c!=0,c==c*s,s!=1)
+check('reflection',unsat,c-2*x*y-2*y*x+4*x*y!=c)
+check('mask',unsat,a*(x-a)==0,a!=0,a!=x)
+check('maskTwoChoices',sat,x<0,x*x<1,a==x,b==0,a*(x-a)==0,b*(x-b)==0,a*a!=b*b)
+check('dilution',unsat,u>0,w>=0,r>0,u<=r*(u+w),5*r==1,w<4*u)
+check('onePercent',unsat,u>0,w>=0,2500*u*u<=99*(u+w)**2,1000*(u+w)<5025*u)
+check('circle',unsat,x*x+y*y==x,(2*x-1)**2+4*y*y!=1)
+check('phase1',unsat,x*x+y*y==1,(x-y+1)**2+(x+y-1)**2==4,y!=0)
+check('phase2',unsat,u==0,x-1+u==0,x!=1)
+check('commuting',unsat,a*a+b*b==1,c*c+d*d==1,(a-c)**2+(b-d)**2==0,Or(a!=c,b!=d))
+check('coarse',sat,x==y,u!=v,x==1,u==0,v==1)
+check('pulse',unsat,x+y==1,g*x+g*y!=g)
+check('extraCoupling',sat,x+y==1,x>0,y>0,c>0,c<1,x+c*y!=1)
+check('flowStieltjes',unsat,t>0,p>0,2*t*p>=1,s>=0,s-2*t*p*(p+s)>=0)
+check('flat',unsat,350*a==265,350*b==66,350*c==18,350*d==1,Or(a+b+c+d!=1,10*(b+2*c+3*d)!=3))
+signs=[v*v==1 for v in (a,b,c,d)]
+check('localBell',unsat,*signs,a*c+a*d+b*c-b*d>2)
+check('matchedBell',unsat,*signs,a*b*c*d==1,a+b+c-d>2)
+check('marginalsOnly',sat,*signs,a==1,b==1,c==1,d==-1)
