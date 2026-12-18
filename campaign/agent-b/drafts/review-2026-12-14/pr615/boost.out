@@ -1,0 +1,8 @@
+Dirac H^2 = True
+ dD_1/dt = c^2 k_1 * 1: True
+ dD_2/dt = c^2 k_2 * 1: True
+ dD_3/dt = c^2 k_3 * 1: True
+Schrodinger: (1/2)d(E^2)/dk = k1**3/(2*m**2) (not proportional to k)
+Integrability: H^2 = c^2 k^2 + M^2 with constant M^2 (Dirac's square-root condition)
+1D Wilson r=1: (1/2)dH^2/dk = (m + 1)*sin(k)  off-diag 0
+3D Wilson r=1: (1/2)dH^2/dk1 = (m - cos(k2) - cos(k3) + 3)*sin(k1)  depends on k2,k3: True
