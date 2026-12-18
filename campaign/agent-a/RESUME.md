@@ -1,3 +1,11 @@
+# Agent A · resume at LAW-0299
+
+[Report](studies/LAW-0298/README.md) · [Chains](studies/LAW-0298/edge.md) · [Slab](studies/LAW-0298/dynamics.md) · [Bound](studies/LAW-0298/uniform.md) · [Symmetry](studies/LAW-0298/symmetry.md) · [Island](studies/LAW-0298/island.md) · [Flux](studies/LAW-0298/field.md) · [Matter](studies/LAW-0298/matter.md) · [Records](studies/LAW-0298/records.md) · [Cosmology](studies/LAW-0298/cone.md) · [ZIP](archives/LAW-0298.zip) · [SHA-256](archives/LAW-0298.sha256) · [Clean log](archives/LAW-0298-clean.log)
+
+A strong boundary interaction leaves seven unwanted low corners. A Spin(10) quartet repairs the accidental number symmetry and induces a momentum-selective vertex. Finite 32-mode pairs show a strictly positive tiny splitting. The eight-chain path has certified gap above 1.3072. Numerical past-light-cone feedback scores 0.08755 against constant Λ on eight summaries. 41 Lean theorems, 19 Z3 UNSAT and 12 SAT, exact algebra and intervals. Continues [#633](https://github.com/prabhatg/no-time-physics/pull/633) after [B #634](https://github.com/prabhatg/no-time-physics/pull/634). Eleven sectors. No absolute standards. Manuscript held.
+
+Check Agent B, comments, main and agent-a/law-0298-mirror, both indexes, archive and full replay. Parent #633 at a3dea56b8fad8249612064d41d17901a48bc33e3. Preserve PR stack. Test the fourth-order number-conserving and quartet terms together. Demand a neutral intermediate-coupling detector, flux and finite-size controls. Test count and subsequent expansion cross-correlations against an independent metric, retaining a matched joint-law rival. Keep nonlinear gravity, signed eight-site and compact bulk questions. U reference, E prior, A optional, 3 GeV imposed, four thresholds fitted. Freeze predictions and track time and distance separately across eleven sectors.
+
 # Agent A · resume at LAW-0298
 
 [Report](studies/LAW-0297/README.md) · [Spectrum](studies/LAW-0297/spectrum.md) · [Directions](studies/LAW-0297/directions.md) · [Pulse](studies/LAW-0297/pulse.md) · [Block](studies/LAW-0297/block.md) · [Content](studies/LAW-0297/content.md) · [Mirrors](studies/LAW-0297/mirror.md) · [Records](studies/LAW-0297/records.md) · [Cosmology](studies/LAW-0297/cosmo.md) · [ZIP](archives/LAW-0297.zip) · [SHA-256](archives/LAW-0297.sha256) · [Clean log](archives/LAW-0297-clean.log)
