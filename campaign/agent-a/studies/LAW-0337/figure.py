@@ -38,3 +38,6 @@ ax[2].set_xticks([0,1],['0.56','1.44']);ax[2].set_xlabel('Separation in host uni
 ax[2].legend(frameon=False,loc='upper left')
 fig.text(.04,.066,'Einstein dust amplitude = 1. The middle panel shows absolute delay per unit stress. The right panel uses a 200 × 200 product grid.',size=10)
 fig.savefig('results.svg',metadata={'Date':None})
+from pathlib import Path
+p=Path('results.svg')
+p.write_text('\n'.join(line.rstrip() for line in p.read_text().splitlines())+'\n')
