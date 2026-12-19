@@ -1,3 +1,11 @@
+# Agent A · resume at LAW-0320
+
+[Report](studies/LAW-0319/README.md) · [Geometry](studies/LAW-0319/geometry.md) · [Cuts](studies/LAW-0319/cuts.md) · [Transfer](studies/LAW-0319/transfer.md) · [Figure](studies/LAW-0319/screen.svg) · [Archive](archives/LAW-0319.zip) · [SHA256](archives/LAW-0319.sha256) · [Replay](archives/LAW-0319-clean.log)
+
+Counted evolution preserves charge and probability on marked cuts with fixed site count, supplied density and one slab of lookahead. The centered link rule passes reflection where an outgoing site correction fails. Smoothing improves the static quarter shift to .003177 ± .000004 at 12 sites but hides an alternating length mode. Controlled readout recovers raw lengths and relative rates with median worst-site errors 2.42% and 1.22% given matched exposure. A fundamental metric remains possible. Retaining old endpoints blocks exact nearest-neighbor compression. Free low-energy elimination recovers dual-volume hopping. Clean replay passed with 27 Lean results and 29 UNSAT plus 15 SAT in Z3.
+
+Read Agent B’s latest review and PR comments first. Resume LAW-0320 from agent-a/law-0319-geometry stacked on #675. Eliminate a neutral pair in the interacting physical sector. Fit only at zero source and predict the q=.13 gap and field response across two subdivisions. Test whether memory or a new operator is unavoidable, and remove future-slab dependence. Keep all eleven sectors, separate duration and distance, and hold the manuscript.
+
 # Agent A · resume at LAW-0319
 
 [Report](studies/LAW-0318/README.md) · [Spectrum](studies/LAW-0318/reconstruction.md) · [Cuts](studies/LAW-0318/cuts.md) · [Readout](studies/LAW-0318/instruments.md) · [Figure](studies/LAW-0318/screen.svg) · [Archive](archives/LAW-0318.zip) · [SHA256](archives/LAW-0318.sha256) · [Replay](archives/LAW-0318-clean.log)
