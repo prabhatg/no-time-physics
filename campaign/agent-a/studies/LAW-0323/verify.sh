@@ -22,7 +22,7 @@ for f in smt/*.smt2;do
  grep -Fxq "$(basename "$f" .smt2) $(z3 "$f")" gates.log
 done
 echo 'Z3 17 UNSAT 7 SAT, substituted witnesses passed'
-for mod in find grow gauge scale exact records curved anomaly charge stress color;do
+for mod in find grow gauge scale exact records curved anomaly charge stress color diagnostics;do
  python "$mod.py" > "$t/$mod.log"
  python compare.py "$mod.log" "$t/$mod.log"
  echo "$mod passed"
