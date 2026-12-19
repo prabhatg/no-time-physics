@@ -1,0 +1,12 @@
+== 1. Stiffness difference = Grueneisen-mismatch relaxation (general spectra)
+Kpop 3.462505 Ksep 1.333088 Kshared -0.244245
+Ksep-Kshared 1.577332e+00  formula beta v1v2/(v1+v2)(z1-z2)^2 1.577338e+00  ratio 1.00000
+== 2. Two-gap control
+4vw/(v+w) 0.484007  half 0.242003 (A: K_pop +.242003, K_shared -.242003 by designed support)
+== 3. Independent everpresent-count distance fit
+q at DESI z: [  5.219  10.549  21.445  60.409  89.146 490.211] (A: 5.217 10.544 21.440 60.398 89.125 490.10)
+profiled offset A 50/95: 0.00749 0.04357
+   uniform-in-variance prior 95: 0.08398
+flat-marginalised offset A 50/95: 0.01555 0.07001
+   uniform-in-variance prior 95: 0.11152
+logdet+offset term at Om .298, A=.07: [np.float64(56.553), np.float64(53.005)]
