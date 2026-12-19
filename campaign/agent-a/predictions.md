@@ -190,3 +190,13 @@ At LAW-0320 the nonlocal length proposed in #681 was uncalibrated. LAW-0321 sets
 |Carry conditionally|[Current to shear](studies/LAW-0335/ruler.md) passes 108 synthetic cases. Identical spectra permit a doubled circle and a neutral field can change the shear.|Use independent flux and external curvature.|
 |Retain the clock discrepancy|[Paired data](studies/LAW-0335/uv.md) improve fourth transfer by .08016 ± .06819 but fail 5% gain tolerance.|Match the measured smearing functions between the order and exact vacuum.|
 |Bound the coupling|[Composition](studies/LAW-0335/order.md) constrains the fraction of the benchmark to .000119 at the positive +1σ edge or .000210 at +1.96σ, .000280 for the conservative unsigned envelope. Cassini permits .434. Clock drift permits .000789 of the reference coupling times roll at 1.96σ.|Include independent material charges and constrain the roll separately.|
+
+## LAW-0336 · Held wavelengths and species
+
+|Decision|Result|Next discriminator|
+|---|---|---|
+|Carry conditionally|[192 weights](studies/LAW-0336/moments.md) reduce full action SD to .465 [.236,.612]. Eight-wavelength worst errors 9.08% at 65536 and 2.96% at 262144. Fixed-order derivative is zero.|Vary slab size at fixed physical momentum. Source a fluctuating order.|
+|Reject common multiplier|[Relative logarithms](studies/LAW-0336/mellin.log) differ by a factor of 32 for the original two profiles.|Test stationary Ward identities with constrained sources and boundaries.|
+|Retire the sign as an order exclusion|[Fixed host](studies/LAW-0336/fix.md) reverses the central trend, [lattice](studies/LAW-0336/lat.md) shows rank bias. Full inner order slope too noisy.|Choose smearings by detector couplings.|
+|Retain clock discrepancy|[Equal moment counts](studies/LAW-0336/match.md) miss 5% at all three ranks. [Gauge](studies/LAW-0336/records.md) propagation responds while the retarded determinant stays constant.|Measure state-dependent current correlations and the local clock in the same preparation.|
+|Reject single-cell kicks in the stated motion rule|[Compton horizon](studies/LAW-0336/motion.md) passes proton and relic-neutrino screens, but whole-cluster Gaussian kicks erase observed fringes. Atomic kicks survive. 100 GeV free heating gives .017–.024 c in 10 Gyr.|Derive the composition law and the compensation of energy.|

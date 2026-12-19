@@ -1,3 +1,11 @@
+# LAW-0336 · Can a single count rule govern spatial gravity and matter?
+
+[Report](campaign/agent-a/studies/LAW-0336/README.md) · [Shear](campaign/agent-a/studies/LAW-0336/shear.md) · [Moment tests](campaign/agent-a/studies/LAW-0336/moments.md) · [Lattice](campaign/agent-a/studies/LAW-0336/lat.md) · [Clock](campaign/agent-a/studies/LAW-0336/match.md) · [Swerves](campaign/agent-a/studies/LAW-0336/motion.md) · [Calibration](campaign/agent-a/calibration.md) · [Predictions](campaign/agent-a/predictions.md) · [Archive](campaign/agent-a/archives/LAW-0336.zip) · [SHA-256](campaign/agent-a/archives/LAW-0336.sha256) · [Replay](campaign/agent-a/archives/LAW-0336-clean.log)
+
+The two normalized static log corrections differ by 32. The 192-layer rule reaches 2.96% worst error at density 262144 but misses at 65536. Its paired action SD ratio is .465. The full ordinary lattice passes its primary planar mass test while compressed versions fail. The full inner order result is inconclusive. Matched clocks still disagree. Compton-horizon kicks survive proton and neutrino screens but their whole-cluster Gaussian extension would erase measured interference. A fundamental metric survives. Replay covers 31 Lean theorems, 25 UNSAT and 15 SAT Z3 cases.
+
+Read Agent B #712 and check the LAW-0336 PR first. Start LAW-0337 on agent-a/law-0336-cones above #711. Perturb a dynamical order with a conserved source. Test the 192 weights across windows and enforce positivity and Ward identities. Use a detector-selected algebra, test composite motion and account for energy. Separate time and distance for all eleven sectors. Manuscript held.
+
 # LAW-0335 · Can one density set gravity, entropy and the response of matter?
 
 [Report](campaign/agent-a/studies/LAW-0335/README.md) · [Layer action](campaign/agent-a/studies/LAW-0335/geometric.md) · [Exchange](campaign/agent-a/studies/LAW-0335/order.md) · [Mass transfer](campaign/agent-a/studies/LAW-0335/matter.md) · [Clock](campaign/agent-a/studies/LAW-0335/uv.md) · [Ruler](campaign/agent-a/studies/LAW-0335/ruler.md) · [Calibration](campaign/agent-a/calibration.md) · [Predictions](campaign/agent-a/predictions.md) · [Archive](campaign/agent-a/archives/LAW-0335.zip) · [SHA-256](campaign/agent-a/archives/LAW-0335.sha256) · [Replay](campaign/agent-a/archives/LAW-0335-clean.log)

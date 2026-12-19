@@ -1,0 +1,24 @@
+proper-time planar target -0.0026743840389150016
+chain M analytic numerical 0.25 0.135475951083 0.135475951085
+chain M analytic numerical 1 0.055900404567 0.055900404570
+chain M analytic numerical 4 0.013624759193 0.013624759197
+plane N S0 S1 shift 128 0.048516860830 0.045094406986 -0.003422453844
+plane N S0 S1 shift 256 0.048522149143 0.045094406986 -0.003427742156
+plane N S0 S1 shift 512 0.048523471217 0.045094406986 -0.003429064231
+plane convergence True
+window 0
+rule adaptiveOrFixed mean half95 drift properPlane latticePlane negative 0 7 -0.0035038182 0.0001760895 0.0000240336 False True True
+rule adaptiveOrFixed mean half95 drift properPlane latticePlane negative 1 7 -0.0028860098 0.0001037324 0.0000232976 False False True
+rule adaptiveOrFixed mean half95 drift properPlane latticePlane negative 1 8 -0.0028837299 0.0001037627 0.0000233813 False False True
+rule adaptiveOrFixed mean half95 drift properPlane latticePlane negative 2 7 -0.0019372861 0.0000783003 0.0000231638 False False True
+rule adaptiveOrFixed mean half95 drift properPlane latticePlane negative 2 8 -0.0019376796 0.0000776783 0.0000233212 False False True
+fixed less full rule mean half95 1 0.0006200883 0.0000798546
+fixed less full rule mean half95 2 0.0015661386 0.0000997747
+window 3
+rule adaptiveOrFixed mean half95 drift properPlane latticePlane negative 0 7 -0.0036361584 0.0000977041 0.0000245617 False False True
+rule adaptiveOrFixed mean half95 drift properPlane latticePlane negative 1 7 -0.0027445247 0.0000470383 0.0000229581 False False True
+rule adaptiveOrFixed mean half95 drift properPlane latticePlane negative 1 8 -0.0027351015 0.0000471485 0.0000232169 False False True
+rule adaptiveOrFixed mean half95 drift properPlane latticePlane negative 2 7 -0.0025132675 0.0000265797 0.0000229168 False False True
+rule adaptiveOrFixed mean half95 drift properPlane latticePlane negative 2 8 -0.0025052097 0.0000266248 0.0000231674 False False True
+fixed less full rule mean half95 1 0.0009010569 0.0000514073
+fixed less full rule mean half95 2 0.0011309487 0.0000751065
