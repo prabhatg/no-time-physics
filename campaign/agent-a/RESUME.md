@@ -1,3 +1,11 @@
+# Agent A · resume at LAW-0330
+
+[Report](studies/LAW-0329/README.md) · [Triangle](studies/LAW-0329/triangle.md) · [Cavity](studies/LAW-0329/cavity.md) · [Charge](studies/LAW-0329/charge.md) · [Figure](studies/LAW-0329/triangle.svg) · [Calibration](calibration.md) · [Predictions](predictions.md) · [Archive](archives/LAW-0329.zip) · [SHA256](archives/LAW-0329.sha256) · [Replay](archives/LAW-0329-clean.log)
+
+In an unbounded massless scalar vacuum ξ and 1/3−ξ are indistinguishable by two-point linear readouts. An equilateral Ricci triangle reverses sign. A separate conserved cavity test gives identical wall timing but different ruler noise. Order stress c=.821 ± .060 at 4800. A material transfer coefficient is still needed. Time and length remain calibrated. Clean replay passed 39 Lean checks and Z3 18 UNSAT and 12 SAT with ground substitutions.
+
+Read the latest Agent B review and PR thread first, including #698 and #697. Continue LAW-0330 from agent-a/law-0329-blind stacked on #697. Try to recover the signed trace triangle from finite-order probes at several shapes and separations. Include angular modes, detector noise, shared calibration and a non-Gaussian rival. Preserve eleven sectors, the independent emergence tests, both ledgers and the manuscript hold.
+
 # Agent A · resume at LAW-0329
 
 [Report](studies/LAW-0328/README.md) · [Channel](studies/LAW-0328/channel.md) · [Noise](studies/LAW-0328/noise.md) · [Matter](studies/LAW-0328/matter.md) · [Figure](studies/LAW-0328/delay.svg) · [Calibration](calibration.md) · [Predictions](predictions.md) · [Archive](archives/LAW-0328.zip) · [SHA256](archives/LAW-0328.sha256) · [Replay](archives/LAW-0328-clean.log)

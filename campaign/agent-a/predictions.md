@@ -114,3 +114,16 @@ At LAW-0320 the nonlocal length proposed in #681 was uncalibrated. LAW-0321 sets
 | Reject an inference from the scalar moment to pressure convergence | At 3000 events moment .777 ± .055 vs .743 and pressure noise 9.05 ± 3.43 vs 2.16. Local trace noise rises | Hold physical smearing fixed and include momentum and flux constraints |
 | Keep causal and quantum claims separate | [Locality proof](studies/LAW-0328/Retarded.lean) requires retarded input access. A ratio can signal under a nonlocal update. Diagonal stochastic and coherent evidence tied | Isolate a joint interference witness and account for the reservoir |
 | Reject the lowest-level h=1 matter ladder | [All four chains](studies/LAW-0328/matter.log) fail both spacing and coupling. Mass extrapolation improves with fit dependence | Seek the current in symmetry-resolved states and test an unfitted transition |
+
+## LAW-0329 · three probes and the limits of a common c
+
+| Decision | Quantitative check | Falsifier or limitation |
+|---|---|---|
+| Keep a two-point ambiguity in the massless free vacuum | [Tensor calculation](studies/LAW-0329/triangle.md) gives ξ ↔ 1/3−ξ at fixed linear response | Hold out sign of the spacelike three-point function. A boundary or thermal state changes the premise |
+| Test the normalized Ricci triangle | +√(2/3) at ξ=0, −√(2/3) at ξ=1/3 for one species in the separated limit. Finite-support sign bound | Collinear geometry reverses sign and doubles magnitude. A classical shared variable can match the equilateral value |
+| Require calibration or three bands | [Exact counterexample](studies/LAW-0329/probes.log) gains 1 and 41/3 match powers at invariant masses 3 and 6, differ at 9 | Isolate the scalar power and verify a single gain across bands |
+| Reject wall echoes as a complete ruler | [Annulus](studies/LAW-0329/cavity.log) RMS .00674465 per G at ξ=0 and 1/6 while radial ruler .00855592→.00600873 | Internal reflector, massive transit or independent spatial sensor |
+| Central charge transfer remains conditional | [Shared orders](studies/LAW-0329/transfer.log) c=.821 ± .060 stress, .869 ± .096 anomaly proxy, .955 ± .162 entropy. Thermal cross .652 ± .097 fails | Increase independent orders and remove embedding inputs. Coincident variance exponent 2.27 |
+| Keep pressure convergence open | [Massive hosts](studies/LAW-0329/hosts.log) direct 8.58 vs 2.04, cross 2.31 ± 1.87 vs 2.02 | Cross hosts remove physical variance too. Wider window still misses |
+| Conditional stochastic forecast | At α=.05 delay variance .000927932, two-temperature slope 3.62194×10⁻⁶ and Gaussian dephasing .809705 with specified exposure | A common c alone cannot determine λ. Compare a conserved projection with measured source susceptibility |
+| Track numerical mass trend | 36-site last-four extrapolation +.287%, all sizes +.466% | Standardize retained dimensions and bound fit bias |
