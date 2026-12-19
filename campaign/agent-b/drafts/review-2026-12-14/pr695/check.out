@@ -1,0 +1,10 @@
+1. Any phase flow d(theta)/dt = a(t)+b(t)cos(theta)+c(t)sin(theta) is a Riccati equation for tan(theta/2),
+   so it acts by Mobius maps and keeps the sine cross ratio of four phases.
+   first-harmonic flow 0: emitted 1.6859437882  received 1.6859437882
+   first-harmonic flow 1: emitted 1.6859437882  received 1.6859437882
+   first-harmonic flow 2: emitted 1.6859437882  received 1.6859437882
+   with an added cos(2 theta) term: received 1.3605843163
+   So the four-pulse relation tests that the phase equation has only first harmonics, whatever the gravity theory.
+
+2. Mean-geometry loss: TOV is nonlinear in p_r, so E[f(p)] != f(E[p]); the missing term is a variance (Jensen).
+   This is the standard limit of semiclassical gravity (stress fluctuations: stochastic gravity, Hu-Verdaguer).
