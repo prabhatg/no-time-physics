@@ -31,7 +31,7 @@ for b in (1,4,16):
         M=np.array([d[0][0] for d in s])
         dt=M[1:]/(48*a[:2].sum(1))*4/3
         v=trial(np.repeat(a,2,axis=1)*2/3,dt)
-        
+
         rows.append([b,j,*M,*v])
 save('slow.dat',rows)
 z=np.array(rows)[:,5:]

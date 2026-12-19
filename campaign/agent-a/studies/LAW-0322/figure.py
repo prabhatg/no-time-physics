@@ -12,10 +12,13 @@ for h,name,detail,color in [(0,'A   •   No four-event chain','0.28009259','#21
         c=c[np.ix_(ix,ix)]
     def title(y,s,f): print(f'<text x="{240+480*h}" y="{y}" font-size="{f}" text-anchor="middle" fill="{color}" font-weight="bold">{s}</text>')
     title(120,name,18)
-    pts=[(132,322),(183,270),(140,166),(335,322),(272,218),(358,166)]
+    pts=[(95,324),(105,249),(206,162),(358,324),(307,227),(362,162)]
     pts=[(x+480*h,y) for x,y in pts]
     for i,j in zip(*np.nonzero(c)):
         x,y=pts[i];a,b=pts[j]
+        if (i,j)==(0,5):
+            print(f'<path d="M{x} {y} Q{x+180} {y+20} {a} {b}" stroke="#95a4b6" fill="none" stroke-width="2"/>')
+            continue
         bold=i in (1,3) and j in (2,4)
         print(f'<path d="M{x} {y} L{a} {b}" stroke="{color if bold else "#95a4b6"}" stroke-width="{4 if bold else 2}"/>')
     for i,(x,y) in enumerate(pts):
