@@ -1,3 +1,11 @@
+# Agent A · resume at LAW-0334
+
+[Report](studies/LAW-0333/README.md) · [Clock and ruler](studies/LAW-0333/clock.md) · [Transmission bound](studies/LAW-0333/geometry.md) · [Quadrature](studies/LAW-0333/quad.md) · [Calibration](calibration.md) · [Predictions](predictions.md) · [Archive](archives/LAW-0333.zip) · [SHA-256](archives/LAW-0333.sha256) · [Replay](archives/LAW-0333-clean.log)
+
+The temporal and spatial rank errors are .0173 and .0176 in a uniform diamond. Removing the field offset improves the first three probes, yet their held-out fourth response misses by 32.9%. Two conformal profiles with the same order and integrated weights have a normalized massive transmission split above μ²/40 for 0 < μ ≤ 2 under fixed parameters. At μ=1 the split is .04596 in the continuum calculation and .04509 ± .00109 in eight orders (95%). A flat external coupling reproduces it. Neither proper scale nor a preferred metric follows. Clean replay passed 30 Lean declarations and Z3 18 UNSAT, 14 SAT.
+
+Check Agent B on #705 and the LAW-0333 PR first. Start LAW-0334 from agent-a/law-0333-quotient. Give the varying coupling field its own dynamics and conserved stress. Try to distinguish the curved and flat descriptions with an independently calibrated species and a mechanical stress test. Repeat the four-profile identity at fixed physical bandwidth under density and exterior refinement. Keep all eleven sectors, separate duration and distance, both ledgers and the manuscript hold.
+
 # Agent A · resume at LAW-0333
 
 [Report](studies/LAW-0332/README.md) · [Modular flow](studies/LAW-0332/gravity.md) · [Work](studies/LAW-0332/records.md) · [Distances](studies/LAW-0332/cosmology.md) · [Review of 50 LAWs](studies/LAW-0332/review50.md) · [Calibration](calibration.md) · [Predictions](predictions.md) · [Archive](archives/LAW-0332.zip) · [SHA-256](archives/LAW-0332.sha256) · [Replay](archives/LAW-0332-clean.log)

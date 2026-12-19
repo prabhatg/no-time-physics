@@ -160,3 +160,11 @@ At LAW-0320 the nonlocal length proposed in #681 was uncalibrated. LAW-0321 sets
 |[Nonlinear everpresent Λ](studies/LAW-0332/cosmology.md)|Close the specific pure zero-drift A=.7 benchmark as refuted by its typical-history criterion. Zero of 4096 survive in each independent seed ensemble. A=.01 pure walk survives but misses distances. No universal exclusion of stochastic vacuum energy. The separate additive model has no reliable upper limit or detection.|Retire these pure benchmarks. A new model must derive its source correlations and satisfy stress conservation before refitting.|
 |[Gauge-constrained pair](studies/LAW-0332/response.md)|Parity separation certified at 12 settings. Joint odd stiffness −.98741 vs positive uniform +.57954 at g=.1. A local energy assignment rival changes the lapse reading.|Constrain source localization from a stress identity.|
 |[Return work](studies/LAW-0332/records.md)|Nine idealized doubled protocols make the upper bound negative. An inserted hold misses. A finite 256-step drive gives −.69769 and positive cycle +.03292 at strain .0001. Finite bias and sampling cost remain limiting.|Bound nonlinear errors with measured higher responses before inferring instability from laboratory data.|
+
+## LAW-0333 · Shared local generator and conformal-weight test
+
+|Status|Prediction|What would change the decision|
+|---|---|---|
+|Reject at this resolution|[The restricted algebra](studies/LAW-0333/clock.md) suffices to predict the fourth field to .25. Actual .329 and .325 at the two cutoffs.|Demonstrate convergence at fixed bandwidth, including the projection of the displacements.|
+|Carry conditionally|[Two calibrated profiles](studies/LAW-0333/geometry.md) with constant parameters give a normalized ΔT above μ²/40 throughout 0 < μ ≤ 2. Tracking the count density removes the difference.|Hold out a second species and test stress exchange. Variable couplings in flat space can duplicate the entire curve.|
+|Reject as identification|Pair marginals determine singlet balance. A bounded invariant three-orbital correlation gives a 1.955-fold mean change at the primary threshold.|Measure triple transition strengths, then a nonlinear response that tests higher moments.|

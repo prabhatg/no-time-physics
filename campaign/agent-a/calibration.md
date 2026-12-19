@@ -184,3 +184,14 @@ Independent hot and cold preparations, the uniform heavy chains and the separate
 |Clamped and released matter|Two copies with interface gO⊗O, fixed supports, β=.25, imposed strain and gate, later classical unit inertia|Odd and common channels separate. Clock and mark gains still independent. Coupling to lapse is supplied.|
 |Return work|Repeatable symmetric arm, identical initial states and absolute work calibration|Control and reset must be priced. Finite strain and a deliberate pause break the linear identity.|
 |Dark spectator and records|Three-site one-particle mediator, optional fourth level, β=1|The pulse time can stay fixed when growth changes. No particle mass or dark abundance follows.|
+
+## LAW-0333 · What was held fixed?
+
+[Study](studies/LAW-0333/README.md) · [Reader](studies/LAW-0333/clock.md) · [Mass comparison](studies/LAW-0333/geometry.md)
+
+|Instrument|Supplied|Held out|
+|---|---|---|
+|Ranks|Oriented order, inner flags, dimension two, uniform null coordinates as a population law and unit half-height. Reflection allowed.|Embedded event positions. Both temporal and spatial RMSE below .05. Compensated proper density remains a rival.|
+|Local flow|SJ state, double cut, class of smearings, probe polynomials and three offsets learned on alternating rows.|Other rows and cubic response. Both cuts miss the .25 cubic criterion.|
+|Composite response|Three modular lines, additive gaps, degenerate color copies and product state.|All pair reductions still allow a different singlet transition ratio. Pulse duration and physical energies remain external.|
+|Tip transmission|Two specified conformal profiles, same mass integral and heat factors. Sample normalization matches first order. No retuning in the separate population check.|Higher ordered insertions. Positive split in eight of eight primary samples even under the population normalization. Local coupling field remains a rival.|
