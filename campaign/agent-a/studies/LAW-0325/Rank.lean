@@ -57,9 +57,19 @@ theorem constant (p : ℝ) (n : ℕ) : expected n (fun _ _ => p) = (n:ℝ)*p := 
   unfold expected
   simp_rw [eq]
   simp
+theorem envelope (B : ℝ) (n : ℕ) (f : ℕ → ℕ → ℝ)
+    (bd : ∀ j : ℕ, (∑ r ∈ range (j+1), f j r) ≤ B) :
+    expected n f ≤ B*H n := by
+  unfold expected H
+  rw [mul_sum]
+  apply sum_le_sum
+  intro j _
+  rw [← mul_div_assoc,mul_one]
+  exact div_le_div_of_nonneg_right (bd j) (by positivity)
 end Rank
 #print axioms Rank.rankMean
 #print axioms Rank.exactSum
 #print axioms Rank.cap
 #print axioms Rank.exclude
 #print axioms Rank.constant
+#print axioms Rank.envelope
