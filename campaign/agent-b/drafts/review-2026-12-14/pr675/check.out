@@ -1,0 +1,12 @@
+== 1. Opposite-insertion phase slope: -d/dt[arg C_F + arg C_-F] = g^2 sum a_i F_i^2 ==
+  numerical 1.020000  vs  g^2 sum a F^2 = 1.020000  (any state, any field-independent kinetic term)
+
+== 2. Quarter-charge failure already present on the regular chain ==
+a=0.5           no shift: tension q=1/4 0.013789, q=1/2 0.013289   (continuum targets 0.003199, 0.006397)
+a=0.5      shift m - a/8: tension q=1/4 -0.003071, q=1/2 -0.004050   (continuum targets 0.003199, 0.006397)
+a=0.5      shift m + a/8: tension q=1/4 0.017653, q=1/2 0.028995   (continuum targets 0.003199, 0.006397)
+  -> without a mass counterterm the regular staggered chain at a = 0.5 (12-14 sites) gives 0.0138 and 0.0133,
+     the same pattern as the shared-cut values 0.012148 and 0.010640. The LAW-0316 regular chain passed the light
+     test only with a mass counterterm. The known lattice correction is m_lat = m - e^2 a/8 (Dempsey, Klebanov,
+     Pufu and Sogaard, 2023); on an irregular cut the spacing varies, so the counterterm must vary link by link.
+     B's 12-14 site size-difference estimate is too small to fix the sign convention; larger chains are needed.
