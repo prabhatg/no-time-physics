@@ -1,0 +1,83 @@
+d N 3 480 eta CIs [-0.1128609 -0.2381521] [0.018913  0.0380529] paired -0.1252912 0.0245476 means S [[2.96895 2.62217 1.66706]
+ [6.39707 5.74964 3.64992]]
+conditional Arb eta [-0.1128609059599 +/- 2.64e-14] formal G if positive invalid
+conditional Arb eta [-0.2381521417130 +/- 4.52e-14] formal G if positive invalid
+d N 3 960 eta CIs [-0.105341  -0.2435406] [0.0217211 0.0347497] paired -0.1381996 0.01829 means S [[3.84135 3.56132 2.31037]
+ [8.27686 7.35881 4.73735]]
+conditional Arb eta [-0.1053409971135 +/- 2.87e-14] formal G if positive invalid
+conditional Arb eta [-0.2435406467722 +/- 6.61e-15] formal G if positive invalid
+d N 4 480 eta CIs [-0.0050802 -0.0370708] [0.0123446 0.0188038] paired -0.0319906 0.0169505 means S [[ 6.42515  7.95207  6.17368]
+ [19.72372 21.09353 17.16488]]
+conditional Arb eta [-0.005080225627242 +/- 1.26e-16] formal G if positive invalid
+conditional Arb eta [-0.03707083242975 +/- 3.06e-15] formal G if positive invalid
+descriptive slope score other cutoff -52.66742824491217
+descriptive slope score one loop -48.418062817994524
+descriptive slope score free -59.781771678427496
+d N 4 960 eta CIs [-0.011422  -0.0340018] [0.0101669 0.0316163] paired -0.0225797 0.0223203 means S [[ 9.6259  11.43064  8.60039]
+ [25.94258 29.44757 22.75145]]
+conditional Arb eta [-0.01142202301738 +/- 7.82e-16] formal G if positive invalid
+conditional Arb eta [-0.03400176798594 +/- 4.15e-15] formal G if positive invalid
+descriptive slope score other cutoff -54.25928291757694
+descriptive slope score one loop -46.73758582503905
+descriptive slope score free -51.467961461867134
+mR cutoff n 0.0 1.0 1000.0 fit and 95 [ 2.5189292 -2.3936995 -2.4499571] [0.1541021 0.3011223 0.2679936]
+rms Rfit Rcount detector_freq ratio [0.6256968 0.8018001 0.4956111 1.694966  0.1838748] [0.0783984 0.0490522 0.0139791 0.0483953 0.0088989]
+max KMS, clipped,total modes, stationarity 2.7755575615629e-17 0 200 1.075272381913e-14
+Arb mean intercept normalized [1.60360015653 +/- 1.70e-12]
+pass False
+mR cutoff n 0.0 1.0 2000.0 fit and 95 [ 2.7878185 -2.6381973 -2.6541965] [0.1226233 0.1538756 0.152579 ]
+rms Rfit Rcount detector_freq ratio [0.8008555 0.8873902 0.4964505 1.6281104 0.1964179] [0.0790232 0.0390322 0.0089123 0.030719  0.0061733]
+max KMS, clipped,total modes, stationarity 2.7755575615629e-17 0 298 1.3949590909762e-14
+Arb mean intercept normalized [1.77478035281 +/- 1.84e-12]
+pass False
+mR cutoff n 0.0 1.0 4000.0 fit and 95 [ 2.8549438 -2.8079479 -2.8151587] [0.1172263 0.1605358 0.1637896]
+rms Rfit Rcount detector_freq ratio [0.8259367 0.9087568 0.5006297 1.551916  0.2118798] [0.071057  0.0373143 0.0045748 0.0169653 0.003582 ]
+max KMS, clipped,total modes, stationarity 5.5511151231258e-17 0 437 1.0447888204076e-14
+Arb mean intercept normalized [1.81751366248 +/- 2.65e-12]
+pass False
+apparent c 1.2388263 0.2262622
+mR cutoff n 0.0 1.4 1000.0 fit and 95 [ 2.5404768 -2.4685015 -2.521005 ] [0.1867127 0.3274505 0.289458 ]
+rms Rfit Rcount detector_freq ratio [0.6321986 0.8086589 0.4956111 1.8472818 0.1578357] [0.102506  0.0594325 0.0139791 0.0417042 0.0065127]
+max KMS, clipped,total modes, stationarity 2.7755575615629e-17 0 146 1.148956035395e-14
+Arb mean intercept normalized [1.61731774334 +/- 2.05e-12]
+pass False
+mR cutoff n 0.0 1.4 2000.0 fit and 95 [ 2.8234797 -2.7174896 -2.7339595] [0.1398457 0.1953583 0.1863329]
+rms Rfit Rcount detector_freq ratio [0.8165015 0.8987415 0.4964505 1.7415716 0.1753895] [0.0840707 0.0445143 0.0089123 0.0361838 0.0064156]
+max KMS, clipped,total modes, stationarity 5.5511151231258e-17 0 217 1.2572698924693e-14
+Arb mean intercept normalized [1.79748300454 +/- 3.82e-12]
+pass False
+mR cutoff n 0.0 1.4 4000.0 fit and 95 [ 2.857908  -2.8044186 -2.8103498] [0.132724  0.19259   0.1922415]
+rms Rfit Rcount detector_freq ratio [0.8290359 0.9097004 0.5006297 1.6437395 0.1933059] [0.0789991 0.0422474 0.0045748 0.0203318 0.0039111]
+max KMS, clipped,total modes, stationarity 5.5511151231258e-17 0 318 1.5223671211375e-14
+Arb mean intercept normalized [1.81940075778 +/- 3.29e-12]
+pass False
+apparent c 1.2490495 0.1473425
+mR cutoff n 0.5 1.0 1000.0 fit and 95 [ 2.3999084 -2.2697664 -2.5757704] [0.1572449 0.2947559 0.2838117]
+rms Rfit Rcount detector_freq ratio [0.5489288 0.7639146 0.4956111 1.7003199 0.1828918] [0.0810009 0.0500526 0.0139791 0.0482971 0.0088291]
+max KMS, clipped,total modes, stationarity 5.5511151231258e-17 0 200 1.121704688265e-14
+Arb mean intercept normalized [1.52782911941 +/- 4.73e-12]
+mR cutoff n 0.5 1.0 2000.0 fit and 95 [ 2.6269484 -2.4823268 -2.7754964] [0.1160962 0.1548388 0.1567215]
+rms Rfit Rcount detector_freq ratio [0.6947894 0.8361836 0.4964505 1.630729  0.195893 ] [0.0733028 0.0369546 0.0089123 0.0291826 0.0058648]
+max KMS, clipped,total modes, stationarity 5.5511151231258e-17 0 298 1.5041614350612e-14
+Arb mean intercept normalized [1.67236726223 +/- 4.49e-12]
+mR cutoff n 0.5 1.0 4000.0 fit and 95 [ 2.6907594 -2.6446124 -2.9461785] [0.1062936 0.1457857 0.1482771]
+rms Rfit Rcount detector_freq ratio [0.7174773 0.8564953 0.5006297 1.5524782 0.211757 ] [0.0646221 0.0338343 0.0045748 0.0161169 0.0034061]
+max KMS, clipped,total modes, stationarity 2.7755575615629e-17 0 437 1.4165811800889e-14
+Arb mean intercept normalized [1.71299065829 +/- 2.01e-12]
+apparent c 1.2333539 0.2349344
+mR cutoff n 1.0 1.0 1000.0 fit and 95 [ 2.0391634 -1.8640672 -2.7566867] [0.1374885 0.2362009 0.2650413]
+rms Rfit Rcount detector_freq ratio [0.3268789 0.6490859 0.4956111 1.7381313 0.1761343] [0.0732088 0.043764  0.0139791 0.0510312 0.0089288]
+max KMS, clipped,total modes, stationarity 2.7755575615629e-17 0 200 1.2453187439699e-14
+Arb mean intercept normalized [1.29817175881 +/- 2.50e-12]
+mR cutoff n 1.0 1.0 2000.0 fit and 95 [ 2.1819315 -2.0065341 -2.9232519] [0.107953 0.18377  0.209792]
+rms Rfit Rcount detector_freq ratio [0.4136557 0.6945304 0.4964505 1.6599693 0.1902518] [0.0624237 0.0343625 0.0089123 0.0296858 0.0058147]
+max KMS, clipped,total modes, stationarity 2.7755575615629e-17 0 298 1.6255519258352e-14
+Arb mean intercept normalized [1.38906072900 +/- 1.65e-12]
+mR cutoff n 1.0 1.0 4000.0 fit and 95 [ 2.2102117 -2.0933117 -3.0488401] [0.0718591 0.1077434 0.1039799]
+rms Rfit Rcount detector_freq ratio [0.4170251 0.7035322 0.5006297 1.5772405 0.2065774] [0.0453366 0.0228735 0.0045748 0.0160194 0.0033061]
+max KMS, clipped,total modes, stationarity 2.7755575615629e-17 0 437 1.5697851589036e-14
+Arb mean intercept normalized [1.40706447192 +/- 4.39e-13]
+apparent c 1.2431873 0.2262371
+post-score shape radius 1000 0.5117751 0.015066 paired difference 0.016164 0.0274419
+post-score shape radius 2000 0.5135131 0.0083398 paired difference 0.0170626 0.0158814
+post-score shape radius 4000 0.5041436 0.006707 paired difference 0.0035139 0.0079746
