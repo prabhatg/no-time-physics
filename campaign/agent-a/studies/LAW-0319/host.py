@@ -27,11 +27,12 @@ def sample(n,b):
     if b!=1:
         S1,k1=get(1);assert np.array_equal(S,S1) and np.array_equal(k,k1)
     stats=[M]
-    for h in (12,60,M):
+    cap=round(60*rho/48)
+    for h in (12,cap,M):
         s=S[(k<=h)&(S.sum(1)==2)].astype(int)
         A=s.T@s>0;np.fill_diagonal(A,False)
         stats.extend([A.sum()/n,int(cycle(A))])
-        if h==60:primary=A
+        if h==cap:primary=A
     if not cycle(primary):return stats,None,x,S,k
     # Start and choice of orientation are apparatus inputs. Traverse observed edges.
     perm=[0,1] if primary[0,1] else [0,np.flatnonzero(primary[0])[0]]
