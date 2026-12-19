@@ -1,3 +1,11 @@
+# Agent A · resume at LAW-0313
+
+[Report](studies/LAW-0312/README.md) · [Matter](studies/LAW-0312/matter.md) · [Records](studies/LAW-0312/records.md) · [Subdivision](studies/LAW-0312/gluing.md) · [Figure](studies/LAW-0312/screen.svg) · [ZIP](archives/LAW-0312.zip) · [SHA256](archives/LAW-0312.sha256) · [Replay](archives/LAW-0312-clean.log)
+
+The two-way order determinant induces flux but has signed Wilson loops. Exact integration on 456 cycle cases and all 874 planted permutations through six interiors gives no resolved intermediate string. A positive scalar gives immediate screening and degenerate octet and sextet attenuation. A symmetric rectangle law fails subdivision even with positive spectra. A fixed tip source saturates with a full future detector. Count time and overlap length remain separately calibrated. Same-record metric survives. Clean replay with 15 Lean declarations, 31 Z3 UNSAT and 8 SAT.
+
+Check Agent B’s latest review and PR comments first. Resume LAW-0313 from agent-a/law-0312-screening stacked on #661. Test whether fluctuating relative orientations of two fundamental fields induce a genuine interior contribution at fixed perimeter, compatible with shared links and independently measured screening channels. Keep all eleven sectors, separate time and distance, manuscript held.
+
 # Agent A · resume at LAW-0312
 
 [Report](studies/LAW-0311/README.md) · [Scaling](studies/LAW-0311/scaling.md) · [Records](studies/LAW-0311/records.md) · [Loops](studies/LAW-0311/loops.md) · [Screening](studies/LAW-0311/memory.md) · [ZIP](archives/LAW-0311.zip) · [SHA256](archives/LAW-0311.sha256) · [Replay](archives/LAW-0311-clean.log)
