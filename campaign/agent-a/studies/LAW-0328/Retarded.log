@@ -1,0 +1,7 @@
+'Retarded.restriction' does not depend on any axioms
+'Retarded.propagation' does not depend on any axioms
+'Retarded.no_signal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Retarded.common_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Retarded.noise_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Retarded.gaussian_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Retarded.linear_absence' depends on axioms: [propext, Classical.choice, Quot.sound]
