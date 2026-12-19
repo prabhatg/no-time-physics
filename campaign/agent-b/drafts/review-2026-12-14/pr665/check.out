@@ -1,0 +1,21 @@
+== 1. Arithmetic in A's report ==
+  thin tension per fixed slot -log(1-3f/2) = 0.162519 (A .162519); per Poisson event 3f/2 = 0.15000000000000002 (A .15)
+  130 independent pair tests: 2^-130 = 7.347e-40 (A 7.35e-40)
+  rep 3: V=min(1.0R, R+6, 6); first kink at R=-; full screening at R=6  (A: 6, 7.5, 8)
+  rep 8: V=min(2.25R, R+6, 13.5); first kink at R=4.8; full screening at R=7.5  (A: 6, 7.5, 8)
+  rep 6: V=min(2.5R, R+6, 14); first kink at R=4.0; full screening at R=8  (A: 6, 7.5, 8)
+
+== 2. B's LAW-0312 strip model multiplied characters per vortex. That is wrong for a commuting family. ==
+  rep 3: commuting E[chi]=+0.2909   random-orientation E[chi]=+0.1703 +/- 0.0013   product of single-vortex chars=+0.1703
+  rep 8: commuting E[chi]=+0.5056   random-orientation E[chi]=+0.0139 +/- 0.0007   product of single-vortex chars=+0.0142
+  rep 6: commuting E[chi]=+0.2209   random-orientation E[chi]=+0.0071 +/- 0.0006   product of single-vortex chars=+0.0070
+  -> commuting octet stays >= 1/4 (A's theorem); random orientations restore the factorised product, so
+     B's 2.217/2.456 short-range ratios hold only for FGO-style random orientations, not the commuting family B wrote.
+     Random orientation is still one common link field: within a vortex the pieces share S_i and commute.
+
+== 3. Boost test of a count-based propagator on Poisson sprinklings (Johnston-type chain sum) ==
+  boost  1: U=2 V=2  mean chain sum +0.1756 +/- 0.0117   J0 prediction +0.1717
+  boost  4: U=8 V=0.5  mean chain sum +0.1835 +/- 0.0113   J0 prediction +0.1717
+  boost 16: U=32 V=0.125  mean chain sum +0.1802 +/- 0.0111   J0 prediction +0.1717
+  -> the mean depends only on U*V: a mass term a J0(m tau) with tau^2 = U V, no hop counting, no preferred frame.
+     LAW-0313's boost failure comes from the regular product grid, where hop counts p+q change under (p,q)->(lp,q/l).
