@@ -1,0 +1,16 @@
+== 1. Weyl/Dicke cancellation in 2D (symbolic)
+ mass coeff sqrt(-g) m^2 = alpha*rho0  gauge coeff sqrt(-g) g^ac g^bd/g^2 = 1/(beta*rho0)  vacuum = lambda*rho0
+== 2. Ordering coefficients C_k on the unit square, independent grid integration
+ flat      mean w 1.000000 C2 0.250416 C3 0.027917 T(mu=1) 0.224185
+ temporal  mean w 1.224000 C2 0.280120 C3 0.035878 T(mu=1) 0.246738
+ spatial   mean w 1.224000 C2 0.220720 C3 0.020972 T(mu=1) 0.200818
+ exact: mean w 153/125 = 1.224  C2 temporal 0.27969986106279837  spatial 0.2203001389372016  sum 0.5
+ flat C2 1/4, C3 1/36, T(1)=J0(2)= 0.22389077914123562
+ Delta T(1) grid: 0.045919477309465405  (A: .04595871)
+== 3. Number = volume separates the two universes
+ interval at t=0.6,x=0: proper volume temporal/flat 1.4820, spatial/flat 1.0020, ratio 1.4790
+ interval at t=0,x=0.6: proper volume temporal/flat 1.0020, spatial/flat 1.4820, ratio 0.6761
+ interval at t=0,x=0: proper volume temporal/flat 1.0020, spatial/flat 1.0020, ratio 1.0000
+ With Poisson sprinkling in proper volume (number = volume) the expected event counts in these
+ intervals differ by these ratios, so counting alone tells the universes apart. A's identical orders
+ need rho = rho0/Omega^2, i.e. giving up number = volume.
