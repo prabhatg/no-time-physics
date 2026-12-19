@@ -8,6 +8,10 @@ Keep the manuscript on hold. Preserve earlier negative results and identifiers. 
 
 See the [methodology and scope](AGENTS.md). Test whether each proposed principle can be removed while preserving independently measured predictions.
 
+## What unification must explain
+
+The long-term target includes deriving the allowed matter content, interactions and relative scales. A shared substrate and calibration are intermediate milestones. Count a field, its measure, its charges and its multiplicity as assumptions until a rule selects them or an independent observation fixes them. Seek a feedback test in both directions. Matter should change the probability of geometry, and the consistency of that geometry should restrict the matter it can support. Distinguish a finite graph selection effect from a continuum bound on species. [LAW-0337](campaign/agent-a/studies/LAW-0337/README.md) tests this distinction.
+
 ## What would count as progress
 
 An event rule should state what can happen locally, what is conserved, which records survive, and which configurations can be observed. Any update order is either an independently testable physical ordering or an implementation choice under which observable predictions agree. Specify every externally assigned time, metric, causal order, dimension, density, phase increment, energy, length standard, field law or background structure. Operational readings and an underlying law that generates them are separate claims.

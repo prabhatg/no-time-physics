@@ -231,3 +231,16 @@ Independent hot and cold preparations, the uniform heavy chains and the separate
 |[Lattice](studies/LAW-0336/lat.md)|Same areas, two masses, eight offsets, cubic regulator|Full primary −.003504 ± .000176 covers lattice plane −.003429. Low ranks miss. On the order the full inner rerun has unresolved sign. Prior ℓ/ℓ_P=.294 [.200,.365] or .233 [.179,.277] conditional on the entropy identification.|
 |[Clocks](studies/LAW-0336/match.md)|8,16,32 moments per chirality|Largest gain errors .511,.589,.597. A matched commutator still permits a 16.2% cubic response difference in a separate study.|
 |[Motion](studies/LAW-0336/motion.md)|Proper shell from τ/2 to τ, τ=1/m, conditional lengths, weak kicks|Proton k=3.34–6.23e−54 GeV³. 0.05 eV neutrino k=2.03–3.79e−112 GeV³. No prescribed photon law.|
+
+## LAW-0337 · Fluctuating orders, static sources and transport
+
+[Report](studies/LAW-0337/README.md) · [Two-dimensional measure](studies/LAW-0337/matter.md) · [Coefficient conventions](studies/LAW-0337/context.md)
+
+|Input|Value and domain|Outcome|
+|---|---|---|
+|Permutation ensemble|Uniform permutations times exp(−β action), ε=.5 primary, fixed n, real Gibbs measure|Transition calibration misses at 30 and 80. Volume term invisible. Monte Carlo index has no physical units.|
+|Scalar and gauge|One pin per component, normalized Gaussian and compact Haar per chord with unit Wilson coupling. Warm β at .4 of peak forecast.|Tree product predicts conditional order odds. Cycle normalization ambiguous. Direct n=30 two-copy geometry misses resemblance gate. Larger runs fail mixing.|
+|Weyl response|c=.975 ± .111 from LAW-0330 as nominal input. Periodic square, half-count correction, sine product mode. Pure continuum gauge local shift zero.|Scalar target +.00002960 at n=80 warm. Insufficient support, projection also requires realization marks. No physical continuation fixed.|
+|Gravity|4 and 192 layers from LAW-0336, homogeneous subtraction, supplied density and finite time slab|At D=262144 improved inverse error .01147. High-D homogeneous diagnostic fails. No map to the 2D ensemble.|
+|Clock and ruler|Retain previous clock failure until a state is selected. Separate finite diamond half-size 1, marked rank comparison at n=80.|Distinct temporal contrast, equal spatial contrasts for .56 and 1.44. No absolute unit.|
+|Motion|g=11.545 or 18.419, Compton horizon, free elementary kicks or independent constituent rule, linear matter-only perturbations in specified background|Heating and growth depend on one scaled mass. No inferred particle content or fitted astrophysical limit.|

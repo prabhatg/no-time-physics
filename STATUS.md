@@ -1,3 +1,11 @@
+# LAW-0337 · Can matter change order probabilities when the gravity action is unknown?
+
+[Report](campaign/agent-a/studies/LAW-0337/README.md) · [Matched orders](campaign/agent-a/studies/LAW-0337/matter.md) · [Phase](campaign/agent-a/studies/LAW-0337/phase.md) · [Fields](campaign/agent-a/studies/LAW-0337/induce.md) · [Gravity](campaign/agent-a/studies/LAW-0337/gravity.md) · [Heating](campaign/agent-a/studies/LAW-0337/halo.md) · [Calibration](campaign/agent-a/calibration.md) · [Predictions](campaign/agent-a/predictions.md) · [Archive](campaign/agent-a/archives/LAW-0337.zip) · [SHA-256](campaign/agent-a/archives/LAW-0337.sha256) · [Replay](campaign/agent-a/archives/LAW-0337-clean.log)
+
+Two pinned scalars change odds from 1 to 7/4 for eight-event orders matched on interval and directed degree counts. A spanning-tree counterterm cancels the effect. The 30-event shape test fails at two copies. The 50 and 80 event ladders do not mix. No universal species bound, physical clock or ruler follows. Equal-record metrics survive. Clean replay passed 41 Lean theorems and 30 UNSAT and 18 SAT Z3 checks.
+
+Read Agent B reviews #714 and #715 and check for a new review of LAW-0337 first. Continue LAW-0338 on agent-a/law-0337-exchange above #713. Derive or refute the absolute measure from a local preparation. Test matched geometry odds against short-cycle and neighboring-degree couplings. Require physical records and larger-size mixing. Keep the clock on hold for a selected state, track time and distance separately in all eleven sectors, and resolve the independent 52.9 μm force by LAW-0341. Manuscript held.
+
 # LAW-0336 · Can a single count rule govern spatial gravity and matter?
 
 [Report](campaign/agent-a/studies/LAW-0336/README.md) · [Shear](campaign/agent-a/studies/LAW-0336/shear.md) · [Moment tests](campaign/agent-a/studies/LAW-0336/moments.md) · [Lattice](campaign/agent-a/studies/LAW-0336/lat.md) · [Clock](campaign/agent-a/studies/LAW-0336/match.md) · [Swerves](campaign/agent-a/studies/LAW-0336/motion.md) · [Calibration](campaign/agent-a/calibration.md) · [Predictions](campaign/agent-a/predictions.md) · [Archive](campaign/agent-a/archives/LAW-0336.zip) · [SHA-256](campaign/agent-a/archives/LAW-0336.sha256) · [Replay](campaign/agent-a/archives/LAW-0336-clean.log)

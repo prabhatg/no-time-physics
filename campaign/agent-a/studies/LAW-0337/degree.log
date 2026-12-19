@@ -1,0 +1,14 @@
+n T Dcounts 6 4 [(28, 4), (30, 4)]
+n T Dcounts 6 6 [(24, 2)]
+n ratio H ordered-degree-pairs(out,in) 6 5/4 (6, 2, 0, 0, 0) ((0, 2), (0, 2), (1, 0), (1, 2), (2, 0), (2, 0))
+T multiplicity representative 4 2 410352
+T multiplicity representative 5 2 315024
+n T Dcounts 8 12 [(44, 4), (46, 4)]
+n T Dcounts 8 27 [(42, 1)]
+n ratio H ordered-degree-pairs(out,in) 8 7/4 (9, 3, 0, 0, 0, 0, 0) ((0, 2), (0, 2), (0, 2), (1, 0), (1, 1), (1, 2), (3, 0), (3, 0))
+T multiplicity representative 12 2 56104732
+T multiplicity representative 16 2 62057413
+T multiplicity representative 21 2 52607413
+verified local control 50476213 46072513 16 23
+verified local control 410352 315024 4 5
+verified local control 56104732 52607413 12 21
