@@ -71,7 +71,7 @@ def abelian(n):
     return -T/(2*h),diags(((L-.25*(-1.)**np.arange(n-1))**2).sum(1)*h/2),None
 def test(n,fn):
     T,V,C=fn(n);H=T+V
-    v=np.ones(H.shape[0]);v[0]+=1
+    v=np.random.default_rng(324700+n).normal(size=H.shape[0])
     E,Q=eigsh(H,k=2,which='SA',v0=v,tol=1e-12)
     x=Q[:,0];H=H-E[0]*eye(len(v))
     if C is not None:assert np.linalg.norm(C@x)<1e-7
