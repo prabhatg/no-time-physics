@@ -90,6 +90,29 @@ theorem formScale (e : a≠0) : (a^2*b)/(a^2*c)=b/c := by
 theorem noRate (f : x<y) : (2+x)*(2-y)<(2+y)*(2-x) := by linarith
 end
 end Layer
+namespace Layer
+noncomputable section
+variable (x y m t r s a b k : ℝ)
+
+theorem shellGap (ha : t/2 < a) (hb : t/2 < b)
+    (hr : a+b ≤ r) : t < r := by linarith
+theorem shellMean : ((1-(1/2:ℝ)^5)/5)/((1-(1/2:ℝ)^4)/4) = 62/75 := by norm_num
+theorem shellVolume : (1-(1/2:ℝ)^4)/3=5/16 := by norm_num
+theorem pointRate (e : 6*t*k=m^2*x) (h : t>0) (u : m>0) (v : x>0) : k>0 := by
+  have H : m^2*x>0 := by positivity
+  nlinarith
+theorem varianceBound (h : 0<k) (i : r≤s) : k*r ≤ k*s := mul_le_mul_of_nonneg_left i h.le
+theorem stripMoment (x : ℝ) :
+    1-9*x+8*x*(x+1)-4*x*(x+1)*(x+2)/3 = -(x-1)*(2*x-3)*(2*x-1)/3 := by ring
+theorem LatticeShift {ι : Type} (S : Finset ι) (w h g : ι → ℝ) :
+    (∑ i ∈ S, w i * (h i-g i)) = (∑ i ∈ S, w i*h i) - ∑ i ∈ S, w i*g i := by
+  simp only [mul_sub,Finset.sum_sub_distrib]
+theorem sameUnits (h : r>0) (e : r*x^2=1) (f : r*y^2=1) (u : x>0) (v : y>0) :
+    x=y := by
+  have z : x^2=y^2 := mul_left_cancel₀ h.ne' (e.trans f.symm)
+  nlinarith
+end
+end Layer
 #print axioms Layer.zeros
 #print axioms Layer.squared
 #print axioms Layer.sixZeros
@@ -113,3 +136,11 @@ end Layer
 #print axioms Layer.paired
 #print axioms Layer.formScale
 #print axioms Layer.noRate
+#print axioms Layer.shellGap
+#print axioms Layer.shellMean
+#print axioms Layer.shellVolume
+#print axioms Layer.pointRate
+#print axioms Layer.varianceBound
+#print axioms Layer.stripMoment
+#print axioms Layer.LatticeShift
+#print axioms Layer.sameUnits
