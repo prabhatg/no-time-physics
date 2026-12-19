@@ -1,0 +1,23 @@
+== 1. Dressed chain response = gamma mixture of squared masses ==
+  sigma = 1.2  a = m^2/(2 sigma) = 0.41666667
+  1F1(a;1;-sigma tau^2/2) = 0.4963961682   gamma-mixture quadrature = 0.4963961682   (A analytic 0.49640, sampled 0.49496 +/- 0.00287)
+  bare J0(m tau) = 0.2238907791 (A 0.22389, sampled 0.21668 +/- 0.00681)
+  sigma=0.001: 1F1 = 0.2242434583  -> J0(m tau) as sigma -> 0
+  sigma=1.0e-6: 1F1 = 0.223891132  -> J0(m tau) as sigma -> 0
+  gamma moments: mean = a*2sigma = 1.0  var = a*(2sigma)^2 = 2.4 = 2 sigma m^2 = 2.4
+  small tau: 1F1 - J0 ~ sigma m^2 tau^4/32 -> 0.999156 (ratio should be ~1)
+
+== 2. Clock and ruler formulas ==
+  diamond area T^2/2; clock sqrt(2N/rho) unbiased to O(1/(rho T^2)); bound 2/(rho T^2) at rho=32: 6.103515625e-05
+  overlap (T-L)^2/2; half the joint matches at L/T=1/4 gives L_hat/T = 1-(3/4)/sqrt2 = 0.46966991
+
+== 3. Why breaking failed: retarded matter has no loops ==
+  det(I - c C_U) for random U(1) links: (1+0j)
+  log det(1 + H^dag H): field A 83.953450, field B 86.954605  (depends on the links: two-way loops exist)
+    gauge-invariant: True
+  log det(1 + H^dag H): field A 83.953450, field B 85.141651  (depends on the links: two-way loops exist)
+    gauge-invariant: True
+  log det(1 + H^dag H): field A 83.953450, field B 84.569091  (depends on the links: two-way loops exist)
+    gauge-invariant: True
+  -> det(I - cC_U) = 1 always, but a positive two-way weight built from the same chain sums,
+     det(1 + H^dag H) with H = G_R - G_R^dag, is gauge invariant and link dependent: it can feed back.
