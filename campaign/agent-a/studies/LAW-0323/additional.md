@@ -1,0 +1,5 @@
+# Prospective extension after independent audits
+
+The physical reviewer supplied the candidate size-dependent proof. Test it for r≥100 and exactly 12 middle events at t=1/12, with arbitrary numbers of identical A and B receivers. The math reviewer supplied the ten-event matrices and sign average. Replicate the sign sum by independent orbit enumeration and explicit all-link sampling. Expect the direction under uniform binary gauge signs to reverse the direction of a tagged π insertion, with an all-positive cross polynomial. Treat these as reviewer predictions.
+
+Absolute survival in a large diamond may collapse with fixed per-event noise. Challenge both determinants on 512 new permutations of size 30,50,80,160 at density n, m=1 and seed 323690+n. Predict raw survival below 1% by 80. Independently test scaling K by 1/n (same unit total volume). Predict normalized local survival above .8, and a drop in the ordering fraction relative to uniform by less than .01. Require effective sample size above 10% for precision. Test the old interval pattern with the new cost at 80. This is a scaling challenge, not a fit or a physical density calibration.
