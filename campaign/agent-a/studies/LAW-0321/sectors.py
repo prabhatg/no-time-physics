@@ -73,3 +73,11 @@ target=.1200/.02237
 print('mirror factor, x limit, density benchmark',fmt([factor,((3.33-3.046)/factor)**.25,target]))
 for x in [.4,.5]:
     print('mirror x ratio delta_Neff Neff required_asymmetry',fmt([x,80*x**3,factor*x**4,3.046+factor*x**4,target/x**3]))
+# Exploratory sensitivity to the hidden thermal factor, separate from the 3+1 bookkeeping.
+for x in [1,.4,.5]:
+    hidden=logsumexp((-2/x)*E0,axis=1)
+    b=prior+S0[:,0]+hidden
+    nval=softmax(b)
+    aval=softmax(b+y[:,6])
+    print('two bath x, neutral count, shift, echo second line, length',
+          fmt([x,nval@counts[:,1],(aval-nval)@counts[:,1],aval@y[:,22],aval@np.sqrt(W[:,1])]))
