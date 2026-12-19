@@ -1,0 +1,3 @@
+# Additional local prediction
+
+After independent tensor summaries but before opening the order scores. Predict the fourth output locally by d=3(t²−x²)a+6xb, derived from the product rule, using the offsets learned from the first three on even rows. Center this predicted and actual cubic on the odd rows and normalize by centered geometric cubic norm. Gate .25 at the same primary settings. Use the geometric control and an explicit calibrated symplectic rival. Report a deviation on the projected profiles, not a rejection of every local continuum theory. Also include the physical reviewer's stronger bounded median tilt as a diagnostic, which preserves all pairs.
