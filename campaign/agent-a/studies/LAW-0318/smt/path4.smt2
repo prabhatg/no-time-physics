@@ -1,0 +1,71 @@
+; benchmark generated from python API
+(set-info :status unknown)
+(declare-fun p5 () Int)
+(declare-fun p4 () Int)
+(declare-fun p3 () Int)
+(declare-fun p2 () Int)
+(declare-fun p1 () Int)
+(declare-fun p0 () Int)
+(declare-fun set0 () Bool)
+(declare-fun set3 () Bool)
+(declare-fun set1 () Bool)
+(declare-fun set2 () Bool)
+(assert
+ (let ((?x89 (* p5 0)))
+ (let ((?x100 (* p4 0)))
+ (let ((?x69 (* p3 0)))
+ (let ((?x92 (+ (* p0 1) (* p1 1) (* p2 1) ?x69 ?x100 ?x89)))
+ (= ?x92 1))))))
+(assert
+ (let ((?x89 (* p5 0)))
+ (let ((?x59 (* p2 0)))
+ (let ((?x53 (* p1 0)))
+ (let ((?x88 (+ (* p0 (- 1)) ?x53 ?x59 (* p3 1) (* p4 1) ?x89)))
+ (= ?x88 0))))))
+(assert
+ (let ((?x100 (* p4 0)))
+ (let ((?x59 (* p2 0)))
+ (let ((?x34 (* p0 0)))
+ (let ((?x60 (+ ?x34 (* p1 (- 1)) ?x59 (* p3 (- 1)) ?x100 (* p5 1))))
+ (= ?x60 0))))))
+(assert
+ (let ((?x69 (* p3 0)))
+ (let ((?x53 (* p1 0)))
+ (let ((?x34 (* p0 0)))
+ (let ((?x85 (+ ?x34 ?x53 (* p2 (- 1)) ?x69 (* p4 (- 1)) (* p5 (- 1)))))
+ (= ?x85 (- 1)))))))
+(assert
+ set0)
+(assert
+ (not set3))
+(assert
+ (let (($x19 (<= p0 0)))
+ (let (($x16 (not set1)))
+ (let (($x17 (and set0 $x16)))
+ (ite $x17 $x19 (ite (and set1 (not set0)) (>= p0 0) true))))))
+(assert
+ (let (($x11 (<= p1 0)))
+ (let (($x8 (not set2)))
+ (let (($x14 (and set0 $x8)))
+ (ite $x14 $x11 (ite (and set2 (not set0)) (>= p1 0) true))))))
+(assert
+ (let (($x36 (<= p2 0)))
+ (let (($x49 (not set3)))
+ (let (($x37 (and set0 $x49)))
+ (ite $x37 $x36 (ite (and set3 (not set0)) (>= p2 0) true))))))
+(assert
+ (let (($x45 (<= p3 0)))
+ (let (($x8 (not set2)))
+ (let (($x40 (and set1 $x8)))
+ (ite $x40 $x45 (ite (and set2 (not set1)) (>= p3 0) true))))))
+(assert
+ (let (($x32 (<= p4 0)))
+ (let (($x49 (not set3)))
+ (let (($x74 (and set1 $x49)))
+ (ite $x74 $x32 (ite (and set3 (not set1)) (>= p4 0) true))))))
+(assert
+ (let (($x127 (<= p5 0)))
+(let (($x49 (not set3)))
+(let (($x130 (and set2 $x49)))
+(ite $x130 $x127 (ite (and set3 (not set2)) (>= p5 0) true))))))
+(check-sat)

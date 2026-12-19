@@ -1,0 +1,15 @@
+; benchmark generated from python API
+(set-info :status unknown)
+(declare-fun w4 () Bool)
+(declare-fun w3 () Bool)
+(declare-fun w2 () Bool)
+(declare-fun w0 () Bool)
+(declare-fun w1 () Bool)
+(assert
+ (let (($x206 (not w4)))
+(let (($x153 (not w3)))
+(let (($x145 (not w2)))
+(let (($x110 (and w1 w0 $x145 $x153 $x206)))
+(let (($x307 (and w0 w1 $x145 $x153 $x206)))
+(and (distinct $x307 $x110) true)))))))
+(check-sat)
