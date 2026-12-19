@@ -1,0 +1,42 @@
+# Does a forward action walk produce a viable expansion?
+
+[Protocol](sky-plan.md) · [Implementation](sky.py) · [All runs](sky.log) · [Agent B #704](https://github.com/prabhatg/no-time-physics/pull/704)
+
+## The hypothesis and the alternative
+
+Consider an explicit implementation of a [stochastic action per volume](https://arxiv.org/abs/astro-ph/0209274). Use $H_{\rm ref}=67.4$ km/s/Mpc for units, not a constraint on today's H. Write $M=\omega_m/h_{\rm ref}^2$, $R=\omega_r/h_{\rm ref}^2$. In reference Hubble units let
+
+$$E^2=M a^{-3}+R a^{-4}+L+S/V,\qquad \Delta S=A\sqrt{V_{\rm ref}\Delta V}\,Z,$$
+
+where the innovations Z are independent standard normals. V is the actual past-cone four-volume in each expanding flat FLRW realization. The reference volume at a=1 for the constant control with physical matter density .143 is about .12307. At fixed reference volume the unconditioned density RMS would be A. For **L=0** the declared natural-scale test is A=.7. Neither the mark scale nor the identification with a cosmological density follows from counting alone. A pure walk has to generate today's expansion. There is no endpoint subtraction or post hoc choice of seed. For an independent nested comparison set **L=1−M−R**, supplying the entire mean dark energy in advance. A=0 now gives ordinary flat expansion. These are different hypotheses. A constraint on fluctuations in the second cannot be used as a posterior for the first.
+
+Evolve from log a=−18 with an analytic radiation-era tail for the initial moments, Gaussian initial action, and flat radiation coefficient from ωr=.0000418. In conformal time define $J_k=\int a^4(\eta')(\eta-\eta')^k d\eta'$ for k=0 through 3. Then $V=4\pi J_3/3$. Each log step translates all four moments by the binomial rule and adds a midpoint weight $a^4\Delta\eta$ at displacement $\Delta\eta/2$. Compute the step from the matter and radiation at the midpoint and the preceding stochastic density. Feed back the updated volume and action at every node. Kill paths with nonpositive expansion square at tested midpoints or endpoints. Finite sampling can miss a crossing. A changing density with separately conserved matter and radiation cannot also be a separately conserved perfect fluid with p=−ρ. This is a nonlinear Friedmann background rule, lacking a covariant exchange or effective pressure prescription and perturbations.
+
+## Data and assumptions
+
+* [DESI DR2](https://arxiv.org/abs/2503.14738), all thirteen [entries](sky-bao.dat) and [covariance](sky-cov.dat) from the public [mean](https://github.com/CobayaSampler/bao_data/blob/master/desi_bao_dr2/desi_gaussian_bao_ALL_GCcomb_mean.txt) and [covariance](https://github.com/CobayaSampler/bao_data/blob/master/desi_bao_dr2/desi_gaussian_bao_ALL_GCcomb_cov.txt) files, blobs 8aff444fdb42c0946342aa0011ab287eda097c4c and fd8e5697ab61379b07b52efb781ea6713417a4d9. Includes DV/rd=7.94167639 at .295. The six other bins use DM and DH in sound-horizon units, with DH first in the last pair.
+* [Pantheon+ release](https://github.com/PantheonPlusSH0ES/DataRelease/blob/main/Pantheon%2B_Data/4_DISTANCES_AND_COVAR/Pantheon%2BSH0ES.dat), blob cce857db0c15e9ce7a0e0ce77452b6ff62af969a. [Extract](sky-sn.dat) consists of columns zHD, zHEL, m_b_corr, m_b_corr_err_DIAG in original order, retaining the first row per CID after zHD>.01, 1473 objects. Use corrected magnitudes with an arbitrary common intercept and $(1+z_{\rm HEL}) D_M(z_{\rm HD})$. Only diagonal uncertainties, no correlated systematics or Cepheid anchor. This is a reduced comparison.
+* [Planck 2018 distance priors, Chen et al., Table I](https://arxiv.org/abs/1808.05724). Use the ΛCDM block for shift parameter, acoustic scale and baryon density with correlations .46, −.66 and −.33, symmetrizing the acoustic uncertainty. Fix ωb=.02236. Compute shift $\sqrt{M}D_M(z_*)$ and acoustic scale $\pi D_M(z_*)/r_s(z_*)$ in dimensionless units. Integrate the sound horizon along each path using photon density .00002472 and the usual tightly coupled sound speed. Supply fixed decoupling and drag redshifts 1089.9 and 1059.9. This extrapolated compression is a stress test only. It is particularly suspect for strong early fluctuations. No recombination code, CMB spectrum, lensing or perturbation fit.
+
+## Scores and failure conditions
+
+With no constant term and A=.7, 0 of 4096 histories reach today on each of the 900- and 1800-step meshes using the same master seed. Zero survivors implies a one-sided 95% binomial upper bound of about .000731 on the mesh survival probability for one such ensemble. This fails the 1% viability gate. A prior conditioned on survival or a different starting epoch would answer a different question. There is no distance likelihood estimate for the rare surviving branch. At A=.01, 4096/4096 survive on both meshes. An exploratory independent 4096-path check at that smaller amplitude gives median present matter fraction .9993 and best combined compressed χ² above 91,000 compared with about 697 for the constant control. This is a failure of the declared zero-drift benchmarks. It does not exclude all amplitudes, correlated events, or models with selection effects.
+
+For the constant-plus-noise comparison integrate paths by averaging likelihoods, assigning failed paths zero likelihood and retaining the original denominator. At every mass and amplitude the diagonal SN likelihood of each surviving history is Gaussian in the offset with the same width. Flat offset integration therefore removes a common normalization. For profiling, maximize the mixture over one offset at each grid point by a local grid and bounded refinement near the best single path. Overlapping or distant secondary modes can challenge this approximation. Combine the five equally weighted ωm values .139 to .147 in steps of .002. Integrate by trapezoids over A on [0,.15] as specified in the script, optionally multiplying the density by A for a prior uniform in variance. The output includes the two independent half-sample estimates and inverse squared normalized-weight sums. A grid quantile with extremely few effective histories carries no robust confidence interpretation.
+
+### Apparent upper quantiles of the additive model
+
+The following are Monte Carlo diagnostics. The last ensemble triples the main draw count with a different seed after checking the first two runs for concentration on rare paths.
+
+|Steps and paths per point|Flat A, integrated offset|Flat A, profiled offset|Flat variance, integrated|Flat variance, profiled|
+|---|---:|---:|---:|---:|
+|900 × 256|.020|.020|.020|.020|
+|1800 × 512|.044|.045|.046|.047|
+|1800 × 1536|.045|.047|.059|.061|
+|1800 × 1536 without CMB compression|.050|.059|.061|.065|
+
+**The upper limit fails to converge reliably.** The expanded joint ensemble still has only 11–20 effective weighted contributions. Its two halves range from .033 to .054 for the flat-A integrated case, and .041 to .064 for the variance-prior profile. The primary mode shifts from A=.015 to .010 on tripling the sample with a new seed, with offset integrated. Nominal improvements of 20 to 22 deviance units relative to the zero-noise control cannot establish detection given rare-path sensitivity, the fixed reference H, narrow grid, diagonal SN errors and early-universe approximations. No precision upper bound follows. In the expanded run the best physical matter density changes from .145 to .143 for either treatment, at the grid resolution, while the primary run shifts it to .141 or .139. With baryons fixed this changes the inferred nonbaryonic density by the same amount. There is no reliable indication of replacing dark matter. The absolute shift and even the preference for noise depend on calibration.
+
+At z=.934 and ωm=.143, unweighted viable additive histories at A=.01 give SD of log H around .0084. An instrument with roughly .005 fractional precision over several redshift bins and known inter-bin covariance could probe this scale. A single redshift and an unmodeled ruler uncertainty cannot identify the source. Both the expansion time and the sound ruler are supplied by continuum dynamics and calibrations. A fundamental metric and a stochastic continuum source remain viable as explanations for the same record statistics.
+
+Replay with `OPENBLAS_NUM_THREADS=1 python sky.py` alongside the three data files. The final seed is 332706. All Gaussian fields in this test are synthetic, and the survey inputs are observational.
