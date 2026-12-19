@@ -1,0 +1,7 @@
+'Cycle.arm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycle.rotate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycle.sum_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycle.telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycle.estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycle.error_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cycle.low_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
