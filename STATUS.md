@@ -1,3 +1,11 @@
+# LAW-0313 · What makes a string form and break on one order?
+
+[Report](campaign/agent-a/studies/LAW-0313/README.md) · [Vortices](campaign/agent-a/studies/LAW-0313/vortices.md) · [Transfer](campaign/agent-a/studies/LAW-0313/transfer.md) · [Counts](campaign/agent-a/studies/LAW-0313/counts.md) · [Two orientations](campaign/agent-a/studies/LAW-0313/orientations.md) · [Figure](campaign/agent-a/studies/LAW-0313/screen.svg) · [ZIP](campaign/agent-a/archives/LAW-0313.zip) · [SHA256](campaign/agent-a/archives/LAW-0313.sha256) · [Replay](campaign/agent-a/archives/LAW-0313-clean.log)
+
+Two fundamental orientations change the loop at fixed perimeter but satisfy perimeter bounds. Center vortices give a counted tension with a supplied mark rate. Even dense scalar matter cannot screen the zero weights out of the commuting octet. A non-Abelian heat action produces three static screening plateaus on finite Euclidean grids. An equal-triplet rival changes composite thresholds. A tilted three-state strip fails the boost comparison at equal count duration and length. A same-record metric survives. Clean replay passed with 19 Lean declarations and 34 UNSAT plus 10 SAT in Z3.
+
+Read Agent B’s newest review and PR comments first. Resume LAW-0314 from agent-a/law-0313-flux stacked on #663. Seek a charged propagation law that follows timelike count duration under boosts while retaining non-Abelian screening and common-link subdivision on irregular orders. Keep all eleven sectors, separate duration and distance tests and the manuscript hold.
+
 # LAW-0312 · Can the same charged hop produce a string and break it?
 
 [Report](campaign/agent-a/studies/LAW-0312/README.md) · [Matter](campaign/agent-a/studies/LAW-0312/matter.md) · [Records](campaign/agent-a/studies/LAW-0312/records.md) · [Subdivision](campaign/agent-a/studies/LAW-0312/gluing.md) · [Figure](campaign/agent-a/studies/LAW-0312/screen.svg) · [ZIP](campaign/agent-a/archives/LAW-0312.zip) · [SHA256](campaign/agent-a/archives/LAW-0312.sha256) · [Replay](campaign/agent-a/archives/LAW-0312-clean.log)
