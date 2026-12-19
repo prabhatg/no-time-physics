@@ -206,3 +206,16 @@ Independent hot and cold preparations, the uniform heavy chains and the separate
 |[Clock](studies/LAW-0334/ir.md)|512 inner events, L=8, fitted infrared constant, true coordinates for the covariance study.|W residual .0568, centered denominator .1277. Gains .929/.895/.664/.663/.761/.762. Radius fraction .135 vs .125.|
 |[Area](studies/LAW-0334/area.md)|3+1, restricted radii at most one quarter and two ranks per cut.|ηℓ² .0404 to .0858. No calibrated Newton coefficient.|
 |[Distances](studies/LAW-0334/sky.md)|DESI DR2, Pantheon+ systematics, Planck distance priors, prescribed noise covariance.|Zero added noise in the tested fits. Unbinned smooth evolution gains 4.58 after penalty.|
+
+## LAW-0335 · Action, state and response
+
+**Standing Weinberg–Witten test.** Require every massless spin-two mechanism to address the existence of a conserved Lorentz-covariant total stress generating translations with covariant one-particle matrix elements. Under the theorem's premises it cannot carry the particle's energy. Identify which premise fails and demonstrate the gauge-invariant exchange. Statistical Lorentz symmetry of the order does not suffice to decide this. [Review #710](https://github.com/prabhatg/no-time-physics/pull/710) · [Analysis](studies/LAW-0335/order.md)
+
+|Reading|Supplied|Result|
+|---|---|---|
+|[Order action](studies/LAW-0335/geometric.md)|Mean proper density on a time slab, no boundary counterterm, coefficient of ε² normalized to bulk shear 1|.985290 versus 1 at ρT⁴=65536. The moving light cone contributes. Spacelike response remains unknown.|
+|[Trial inverse](studies/LAW-0335/order.md)|Original 4D layer symbol with ℓ=ρ₀^(−1/4) in both Einstein channels. G_resp/ℓ²=1 postulated.|The six-node formal endpoints coincide at 1.000521 and miss 1. Negative cut at 12 disallows the positive filter.|
+|[One real scalar](studies/LAW-0335/ar.md)|Eight hosts. Count-only cut A or B, supplied diamond memberships and area relation.|G_ent/ℓ²=11.545 [7.512,24.927] or 18.419 [13.075,31.152]. Neither gives 1.|
+|[One complex scalar](studies/LAW-0335/matter.md)|Twice the free real entropy. m²ℓ² grows by 1/16. Proper-time Λℓ=1.|Δηℓ² predicted −.002674 from the gauge response, sampled +.004549 ± .003450 or +.001160 ± .001201.|
+|[Clock](studies/LAW-0335/uv.md)|Three nested families at L=8, 500→2000 events. Coordinates supplied.|Cubic error .30575→.22559, gain .784. State residual .05691→.05732.|
+|[Coupling](studies/LAW-0335/order.md)|Previous ray, positive η, d=.001 times a scaling factor.|MICROSCOPE +1σ and +1.96σ limits .000119 and .000210. Cassini .434 and clock .000789 at 1.96σ, the latter on coupling times roll.|
