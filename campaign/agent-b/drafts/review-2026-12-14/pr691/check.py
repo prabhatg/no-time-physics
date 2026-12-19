@@ -1,0 +1,15 @@
+import numpy as np
+rng=np.random.default_rng(5)
+print("1. B's #690 density test is ill-posed: a monotone remap of u leaves every relation unchanged")
+n=400;u=rng.random(n);v=rng.random(n)
+def f(x,k=2.0):  # piecewise-linear compression near .25 fixing [0,1]
+    return np.interp(x,[0,.2,.3,1],[0,.2-.05/k*0+.0,.2+.1/k,1])
+C1=(u[:,None]<u[None,:])&(v[:,None]<v[None,:])
+u2=f(u);C2=(u2[:,None]<u2[None,:])&(v[:,None]<v[None,:])
+print("   relations identical:",bool((C1==C2).all()),"; so any order-only entropy is unchanged, as A found")
+print()
+print("2. Energy-transport response is antisymmetric to first order: -.13937 vs +.13872, mean",round((-.13937+.13872)/2,5),"(second-order term)")
+print("   It follows from the assumed LAW-0321 rule, so it tests the bookkeeping, not gravity.")
+print()
+print("3. Record bound delta*E[R] <= E_avail + W is energy conservation; finite fraction needs W growing with n.")
+print("4. History entropy n/2 bits: one fair binary choice per exchange pair; matches 510.4+-2.3 and 2051.7+-5.0.")
