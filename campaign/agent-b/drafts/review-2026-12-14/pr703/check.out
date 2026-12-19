@@ -1,0 +1,15 @@
+== 1. Stiffness difference = Grueneisen-mismatch relaxation (general spectra)
+Kpop 3.462505 Ksep 1.333088 Kshared -0.244245
+Ksep-Kshared 1.577332e+00  formula beta v1v2/(v1+v2)(z1-z2)^2 1.577338e+00  ratio 1.00000
+== 2. Two-gap control
+4vw/(v+w) 0.484007  half 0.242003 (A: K_pop +.242003, K_shared -.242003 by designed support)
+== 3. Independent everpresent-count distance fit
+q at DESI z: [  5.219  10.549  21.445  60.409  89.146 490.211] (A: 5.217 10.544 21.440 60.398 89.125 490.10)
+flat LCDM Om 0.298139 deviance 45.4664 (A: .298139, 45.467)
+A 0.0200 profiled Om 0.2996 deviance 48.590 delta +3.123  at Om=.298139: 48.597
+A 0.0500 profiled Om 0.3047 deviance 53.647 delta +8.180  at Om=.298139: 53.700
+A 0.0703 profiled Om 0.3105 deviance 56.441 delta +10.974  at Om=.298139: 56.553
+A 0.1100 profiled Om 0.3277 deviance 60.805 delta +15.339  at Om=.298139: 61.132
+A 0.2000 profiled Om 0.3880 deviance 67.967 delta +22.501  at Om=.298139: 69.308
+A 0.4000 profiled Om 0.4500 deviance 78.868 delta +33.402  at Om=.298139: 82.887
+A 0.7000 profiled Om 0.4500 deviance 91.830 delta +46.364  at Om=.298139: 97.338
