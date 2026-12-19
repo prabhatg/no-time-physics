@@ -1,0 +1,72 @@
+('ranks, lift correction, spill, phase closure, t,x', 1) mean 52.6666667 0.0102051 0.853576 0.0 0.0260084 0.0193182 half95 0.8568606 0.0008926 0.0014748 0.0 0.0124997 0.0064412
+largest lift discrepancy 7.60956665874e-15
+cut, extra, state, valid, min d, max d 1 0 0 6 1.99791946394 1.99820779203
+cov,comm,phase,d,minimum isotropic lift mean 0.0 0.0 1.0 1.9980417 0.0 half95 0.0 0.0 0.0 0.0001276 0.0
+identity,transfer,4 gains,field gap,absolute transfer gap mean 0.048426 0.3350964 0.8404632 0.913779 0.8547631 0.6846786 0.0 0.0 half95 0.0040746 0.0409835 0.0362532 0.0265273 0.0212198 0.0224745 0.0 0.0
+paired signed transfer and cubic gain mean 0.0 0.0 half95 0.0 0.0
+max floor response change 0.0
+cut, extra, state, valid, min d, max d 1 0 1 6 1.98548366489 1.98686658353
+cov,comm,phase,d,minimum isotropic lift mean 0.0308233 0.0 1.0 1.9861244 0.0 half95 0.0034639 0.0 0.0 0.0005545 0.0
+identity,transfer,4 gains,field gap,absolute transfer gap mean 0.0478228 0.3725253 0.8601446 0.8166936 0.814973 0.5344429 0.1622513 0.0374289 half95 0.0054151 0.0330235 0.0319488 0.0210551 0.0140067 0.0254692 0.013056 0.023847
+paired signed transfer and cubic gain mean 0.0374289 -0.1502357 half95 0.023847 0.0132114
+max floor response change 0.0
+field and transfer gates False True
+cut, extra, state, valid, min d, max d 1 0 2 6 1.96942247825 1.97584460024
+cov,comm,phase,d,minimum isotropic lift mean 0.0805712 0.0129006 1.0002066 1.9717782 0.0 half95 0.0074351 0.0007112 0.0008649 0.0025832 0.0
+identity,transfer,4 gains,field gap,absolute transfer gap mean 0.0489084 0.3991062 0.8364271 0.7399865 0.7462585 0.4329456 0.2739986 0.0640098 half95 0.0073033 0.0352124 0.0181895 0.0112101 0.0107785 0.0191868 0.0169289 0.0323216
+paired signed transfer and cubic gain mean 0.0640098 -0.251733 half95 0.0323216 0.0165452
+max floor response change 0.0
+cut, extra, state, valid, min d, max d 1 0 3 6 1.96814071684 1.97345558034
+cov,comm,phase,d,minimum isotropic lift mean 0.0805712 0.0 1.0 1.9712401 0.0 half95 0.0074351 0.0 0.0 0.0023096 0.0
+identity,transfer,4 gains,field gap,absolute transfer gap mean 0.0486412 0.3972421 0.837182 0.7388197 0.7457672 0.430237 0.2760928 0.0621456 half95 0.0071128 0.0326893 0.0199952 0.0104696 0.0129691 0.0178491 0.0147234 0.0321764
+paired signed transfer and cubic gain mean 0.0621456 -0.2544416 half95 0.0321764 0.013571
+max floor response change 0.0
+cut, extra, state, valid, min d, max d 1 0 4 0 2.1225564482 2.19869640193
+cov,comm,phase,d,minimum isotropic lift mean 0.0 0.0129006 1.0002066 2.1500235 0.0750117 half95 0.0 0.0007112 0.0008649 0.0285344 0.0142672
+cut, extra, state, valid, min d, max d 1 1 0 6 1.99778857969 1.99817637676
+cov,comm,phase,d,minimum isotropic lift mean 0.0 0.0 1.0 1.9979353 0.0 half95 0.0 0.0 0.0 0.000171 0.0
+identity,transfer,4 gains,field gap,absolute transfer gap mean 0.0658362 0.3903408 0.8316283 0.90231 0.8439746 0.6728524 0.0 0.0 half95 0.0169676 0.047569 0.0308651 0.0308093 0.0267354 0.0293268 0.0 0.0
+paired signed transfer and cubic gain mean 0.0 0.0 half95 0.0 0.0
+max floor response change 0.0
+cut, extra, state, valid, min d, max d 1 1 1 6 1.9854252431 1.9868481449
+cov,comm,phase,d,minimum isotropic lift mean 0.0306593 0.0 1.0 1.9860316 0.0 half95 0.0034563 0.0 0.0 0.0005446 0.0
+identity,transfer,4 gains,field gap,absolute transfer gap mean 0.0624854 0.4105752 0.8515796 0.8065751 0.8048622 0.5258702 0.1598826 0.0241173 half95 0.0136917 0.0426096 0.0285662 0.02519 0.0158438 0.0287561 0.0139828 0.0219459
+paired signed transfer and cubic gain mean 0.0202344 -0.1469822 half95 0.0266311 0.0149052
+max floor response change 0.0
+field and transfer gates False True
+('ranks, lift correction, spill, phase closure, t,x', 1.4) mean 38.0 0.0113758 0.8580573 0.0 0.0260084 0.0193182 half95 1.1495991 0.0020798 0.0016193 0.0 0.0124997 0.0064412
+largest lift discrepancy 3.95601532124e-15
+cut, extra, state, valid, min d, max d 1.4 0 0 6 1.99795154643 1.99864108454
+cov,comm,phase,d,minimum isotropic lift mean 0.0 0.0 1.0 1.9983722 0.0 half95 0.0 0.0 0.0 0.0002648 0.0
+identity,transfer,4 gains,field gap,absolute transfer gap mean 0.0495857 0.3145056 0.8126389 0.9135766 0.8522183 0.7039378 0.0 0.0 half95 0.0054744 0.0421189 0.0340308 0.0301812 0.0244189 0.0306984 0.0 0.0
+paired signed transfer and cubic gain mean 0.0 0.0 half95 0.0 0.0
+max floor response change 0.0
+cut, extra, state, valid, min d, max d 1.4 0 1 6 1.98546724326 1.98656590498
+cov,comm,phase,d,minimum isotropic lift mean 0.0296542 0.0 1.0 1.9859775 0.0 half95 0.0034466 0.0 0.0 0.0003833 0.0
+identity,transfer,4 gains,field gap,absolute transfer gap mean 0.0452108 0.3516464 0.8233796 0.8035483 0.8058536 0.5330666 0.1837437 0.0417484 half95 0.0053497 0.0259318 0.0318125 0.0165192 0.015212 0.0341226 0.019821 0.0220171
+paired signed transfer and cubic gain mean 0.0371408 -0.1708713 half95 0.0310666 0.020537
+max floor response change 0.0
+field and transfer gates False True
+cut, extra, state, valid, min d, max d 1.4 0 2 6 1.96589374006 1.97377004499
+cov,comm,phase,d,minimum isotropic lift mean 0.0765564 0.0112721 0.9998877 1.9691348 0.0 half95 0.0076178 0.0009332 0.0009972 0.0029174 0.0
+identity,transfer,4 gains,field gap,absolute transfer gap mean 0.0455808 0.3797372 0.7983518 0.7221413 0.7326311 0.4241322 0.3040134 0.0652315 half95 0.0066759 0.0314895 0.0135139 0.0133171 0.010899 0.0229349 0.0211712 0.0367614
+paired signed transfer and cubic gain mean 0.0652315 -0.2798056 half95 0.0367614 0.0177768
+max floor response change 0.0
+cut, extra, state, valid, min d, max d 1.4 0 3 6 1.96362967338 1.97163372771
+cov,comm,phase,d,minimum isotropic lift mean 0.0765564 0.0 1.0 1.9680234 0.0 half95 0.0076178 0.0 0.0 0.0028614 0.0
+identity,transfer,4 gains,field gap,absolute transfer gap mean 0.045218 0.3777154 0.7982131 0.7211322 0.7296147 0.419821 0.3085628 0.0632098 half95 0.005428 0.0300389 0.0154529 0.0124476 0.0132954 0.0202862 0.0231709 0.0362472
+paired signed transfer and cubic gain mean 0.0632098 -0.2841168 half95 0.0362472 0.0181871
+max floor response change 0.0
+cut, extra, state, valid, min d, max d 1.4 0 4 0 2.07368597168 2.12820014706
+cov,comm,phase,d,minimum isotropic lift mean 0.0 0.0112721 0.9998877 2.1073644 0.0536822 half95 0.0 0.0009332 0.0009972 0.022047 0.0110235
+cut, extra, state, valid, min d, max d 1.4 1 0 6 1.9978499131 1.99857555335
+cov,comm,phase,d,minimum isotropic lift mean 0.0 0.0 1.0 1.9983055 0.0 half95 0.0 0.0 0.0 0.0002883 0.0
+identity,transfer,4 gains,field gap,absolute transfer gap mean 0.0612366 0.3588293 0.7925562 0.9034816 0.8454962 0.6886602 0.0 0.0 half95 0.0110817 0.0463607 0.0445545 0.0342313 0.0231729 0.0334604 0.0 0.0
+paired signed transfer and cubic gain mean 0.0 0.0 half95 0.0 0.0
+max floor response change 0.0
+cut, extra, state, valid, min d, max d 1.4 1 1 6 1.98543112788 1.98639011951
+cov,comm,phase,d,minimum isotropic lift mean 0.0294674 0.0 1.0 1.9858409 0.0 half95 0.0034865 0.0 0.0 0.0003471 0.0
+identity,transfer,4 gains,field gap,absolute transfer gap mean 0.0590741 0.3854653 0.8032404 0.7945778 0.7995559 0.5212389 0.1811863 0.0314184 half95 0.0133713 0.0441802 0.0438224 0.0210041 0.0163085 0.0419903 0.0202434 0.019351
+paired signed transfer and cubic gain mean 0.026636 -0.1674213 half95 0.0272283 0.0200887
+max floor response change 0.0
+field and transfer gates False True

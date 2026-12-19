@@ -1,0 +1,47 @@
+host 0
+host 1
+host 2
+host 3
+host 4
+host 5
+host 6
+host 7
+both parent spectra replicated
+benchmark -0.0026743840389150016
+transport rule hostfreeze count drift min median max formMax entropyMax naiveViolations maxd fallback 0 0 48 0.0113273105137 0.03180294068185 0.0826835343446 3.75358299946e-15 2.26485497024e-14 0 1.92125217682 0
+transport rule hostfreeze count drift min median max formMax entropyMax naiveViolations maxd fallback 0 1 48 0.0308941379524 0.04234775800665 0.0512333513652 4.60646974657e-15 2.93098878501e-14 0 1.85625246131 0
+window 0 rule 0
+hostFixed 0 localFixed 0 mean half95 0.0045485201 0.0034496910
+hostFixed 0 localFixed 1 mean half95 0.0033843743 0.0035312586
+hostFixed 1 localFixed 0 mean half95 -0.0008242820 0.0007357327
+hostFixed 1 localFixed 1 mean half95 -0.0014327655 0.0009353510
+local freeze at moving host mean half95 -0.0011641458 0.0042717979
+outer freeze at fixed local mean half95 -0.0048171398 0.0034978815
+interaction mean half95 0.0005556623 0.0035242052
+window 3 rule 0
+hostFixed 0 localFixed 0 mean half95 0.0012721786 0.0011959698
+hostFixed 0 localFixed 1 mean half95 0.0030836649 0.0014030101
+hostFixed 1 localFixed 0 mean half95 -0.0005367811 0.0003406971
+hostFixed 1 localFixed 1 mean half95 -0.0006677285 0.0003936344
+local freeze at moving host mean half95 0.0018114863 0.0005796207
+outer freeze at fixed local mean half95 -0.0037513934 0.0015344993
+interaction mean half95 -0.0019424337 0.0008578280
+transport rule hostfreeze count drift min median max formMax entropyMax naiveViolations maxd fallback 1 0 48 0.00196370135634 0.02142761779215 0.0367183207044 4.2573654361e-15 1.44328993201e-14 0 1.79062047049 0
+transport rule hostfreeze count drift min median max formMax entropyMax naiveViolations maxd fallback 1 1 48 0.0256081781866 0.04212551897585 0.0521791379154 2.23870955148e-15 7.32747196253e-15 0 1.75365618571 0
+window 0 rule 1
+hostFixed 0 localFixed 0 mean half95 0.0011601435 0.0012006340
+hostFixed 0 localFixed 1 mean half95 0.0018961197 0.0011570452
+hostFixed 1 localFixed 0 mean half95 -0.0004749706 0.0010490359
+hostFixed 1 localFixed 1 mean half95 -0.0005391484 0.0007689545
+local freeze at moving host mean half95 0.0007359762 0.0016725755
+outer freeze at fixed local mean half95 -0.0024352681 0.0012875629
+interaction mean half95 -0.0008001541 0.0021711304
+window 3 rule 1
+hostFixed 0 localFixed 0 mean half95 0.0019346575 0.0007131494
+hostFixed 0 localFixed 1 mean half95 0.0028780744 0.0007710122
+hostFixed 1 localFixed 0 mean half95 -0.0003986473 0.0001322323
+hostFixed 1 localFixed 1 mean half95 -0.0005670557 0.0001399847
+local freeze at moving host mean half95 0.0009434169 0.0002561720
+outer freeze at fixed local mean half95 -0.0034451301 0.0007721288
+interaction mean half95 -0.0011118253 0.0002643083
+joint gate False
