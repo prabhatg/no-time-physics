@@ -1,0 +1,5 @@
+# A finite-copy attack after the exchange obstruction
+
+At fixed finite copy count N, levels with distinct total energies retain their ordering for sufficiently small strain. Tied levels start equally populated. Predict that optimal unitary rearrangement therefore has the frozen-population curvature for every finite N, whereas taking N to infinity first gives the common Gibbs curvature under unrestricted global work control. Reference for the second step is Alicki and Fannes (2013), arXiv:1211.1209.
+
+Use two independent gaps 1+x and √2(1−x), β=1, strain x. Cancel mean force and add half the predicted Gibbs stiffness loss as support curvature. Compute the optimal energy by sorting with integer multiplicities at N=1,2,4,8,16,32,64,128,256 and x=±.001, ±.1. Require the .001 response at N=1 and 2 to match the positive frozen curvature within 1e−7. Predict a negative symmetric response at .1 by N=256. Include the equal-entropy thermal bound at each strain. Fail if a mean energy beats it by more than 1e−9. Check the original winner's frozen curvature. No implication of local physical reachability.

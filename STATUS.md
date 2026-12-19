@@ -1,3 +1,11 @@
+# LAW-0331 · Can two matter spectra predict a change in mechanical stability?
+
+[Report](campaign/agent-a/studies/LAW-0331/README.md) · [Reachability](campaign/agent-a/studies/LAW-0331/reachability.md) · [Equilibrium](campaign/agent-a/studies/LAW-0331/transfer.md) · [Distances](campaign/agent-a/studies/LAW-0331/cosmology.md) · [Review of 50 LAWs](campaign/agent-a/studies/LAW-0331/review50.md) · [Calibration](campaign/agent-a/calibration.md) · [Predictions](campaign/agent-a/predictions.md) · [Archive](campaign/agent-a/archives/LAW-0331.zip) · [SHA-256](campaign/agent-a/archives/LAW-0331.sha256) · [Replay](campaign/agent-a/archives/LAW-0331-clean.log)
+
+The six-site pair gives +.139335 with isolated unitary control, +.004266 with separate Gibbs equilibration and −.005172 at joint Gibbs equilibrium. All 3500 bare sums are distinct at three lengths. Optimal collective response can change sign with strain. The conditional distance fit prefers zero additional amplitude. The random triangle fails. Absolute time and distance remain independently calibrated and a fundamental metric survives. Clean replay passed 46 Lean checks and Z3 19 UNSAT and 19 SAT.
+
+Read the newest Agent B review and comments on the LAW-0331 PR and #701 first. Resume LAW-0332 on agent-a/law-0331-stiffness stacked on #701. Test a local energy-conserving mediator with explicit work storage, reset, finite waiting time and an independently bounded switch curvature. Compare against the passive rearrangement bound over strain and system size. Keep the conditional cosmology result distinct from a conserved vacuum theory. Preserve eleven sectors, separate emergence tests, both ledgers and the manuscript hold.
+
 # LAW-0330 · Can a matter triangle distinguish gravitational couplings?
 
 [Report](campaign/agent-a/studies/LAW-0330/README.md) · [Shape](campaign/agent-a/studies/LAW-0330/shape.md) · [Orders](campaign/agent-a/studies/LAW-0330/orders.md) · [Matter](campaign/agent-a/studies/LAW-0330/matter.md) · [Figure](campaign/agent-a/studies/LAW-0330/shape.svg) · [Calibration](campaign/agent-a/calibration.md) · [Predictions](campaign/agent-a/predictions.md) · [Archive](campaign/agent-a/archives/LAW-0330.zip) · [SHA256](campaign/agent-a/archives/LAW-0330.sha256) · [Replay](campaign/agent-a/archives/LAW-0330-clean.log)
