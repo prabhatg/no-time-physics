@@ -1,0 +1,24 @@
+== A's first pair: 025413 vs 134052
+  025413: H [6, 2, 1] C 1 b 1 trees 4 sum deg^2 30 (out,in) [(0, 1), (0, 1), (0, 2), (1, 1), (2, 0), (3, 1)]
+  134052: H [6, 2, 1] C 1 b 1 trees 6 sum deg^2 24 (out,in) [(0, 2), (0, 2), (1, 1), (1, 1), (2, 0), (2, 0)]
+  same H: True  same degree multiset: False  odds with two scalars (T ratio): 3/2
+  retarded BD operator: det 0.015625 vs 0.015625 (lower triangular, constant diagonal: no geometry dependence)
+  symmetrised BD operator: det 0.375 vs -6.245e-17, negative modes 4 vs 3, |det| ratio 1.66533e-16
+== degree-matched 1: 410352 vs 315024
+  410352: H [6, 2] C 1 b 1 trees 4 sum deg^2 26 (out,in) [(0, 2), (0, 2), (1, 0), (1, 2), (2, 0), (2, 0)]
+  315024: H [6, 2] C 1 b 1 trees 5 sum deg^2 26 (out,in) [(0, 2), (0, 2), (1, 0), (1, 2), (2, 0), (2, 0)]
+  same H: True  same degree multiset: True  odds with two scalars (T ratio): 5/4
+  retarded BD operator: det 0.015625 vs 0.015625 (lower triangular, constant diagonal: no geometry dependence)
+  symmetrised BD operator: det 0.015625 vs 0.0625, negative modes 4 vs 4, |det| ratio 4
+== reviewer pair: 50476213 vs 46072513
+  50476213: H [9, 2, 1] C 1 b 2 trees 16 sum deg^2 42 (out,in) [(0, 2), (0, 2), (0, 2), (1, 1), (1, 1), (2, 0), (2, 1), (3, 0)]
+  46072513: H [9, 2, 1] C 1 b 2 trees 23 sum deg^2 42 (out,in) [(0, 2), (0, 2), (0, 2), (1, 1), (1, 1), (2, 0), (2, 1), (3, 0)]
+  same H: True  same degree multiset: True  odds with two scalars (T ratio): 23/16
+  retarded BD operator: det 0.00390625 vs 0.00390625 (lower triangular, constant diagonal: no geometry dependence)
+  symmetrised BD operator: det 0.0898437 vs -0.00390625, negative modes 6 vs 5, |det| ratio 0.0434783
+== degree-matched 7:4: 56104732 vs 52607413
+  56104732: H [9, 3] C 1 b 2 trees 12 sum deg^2 44 (out,in) [(0, 2), (0, 2), (0, 2), (1, 0), (1, 1), (1, 2), (3, 0), (3, 0)]
+  52607413: H [9, 3] C 1 b 2 trees 21 sum deg^2 44 (out,in) [(0, 2), (0, 2), (0, 2), (1, 0), (1, 1), (1, 2), (3, 0), (3, 0)]
+  same H: True  same degree multiset: True  odds with two scalars (T ratio): 7/4
+  retarded BD operator: det 0.00390625 vs 0.00390625 (lower triangular, constant diagonal: no geometry dependence)
+  symmetrised BD operator: det 0.0195312 vs -0.015625, negative modes 6 vs 5, |det| ratio 0.8
