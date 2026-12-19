@@ -21,7 +21,7 @@ print('IR constant, slope', (norm*(1-2*P*tab[0][1])).str(9),(-norm*2*P*tab[1][1]
 assert tab[0][0]==tab[1][0]==0
 print('Z^2 log Z, Z^2',(-norm*P*tab[2][0]).str(12),(-2*norm*P*(tab[2][1]-A(2).log()*tab[2][0])).str(12))
 def symbol(z):
-    assert A('.0001')<abs(z)<65
+    assert A('.000001')<abs(z)<=64
     lg=(C(z).log()/2-A(2).log())
     acc=C(0)
     for a,b in reversed(tab[:100]):acc=acc*z+a*lg+b
