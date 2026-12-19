@@ -1,0 +1,3 @@
+# Additional discriminator before compact scoring
+
+The absolute compact momentum spectrum per volume has a twin at (L,1/4) and (2L,1/2). Test fixed twist and a known .01 shift in turns, as well as the vacuum derivative. At nondegenerate labeled openings the threshold is quadratic in applied flux. With no integer assignment recover M from the vertex and L from the second derivative, using twists f−.01, f, f+.01 and hold out f+.02. This uses an independently normalized unit-charge phase. Allow a doubled charge or flux calibration as a rival. Assume exact data first, then give a deterministic error budget for 1% precision in L.
