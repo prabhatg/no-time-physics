@@ -1,0 +1,5 @@
+# Post-forecast orientation correction
+
+The initial plan and the first run used (0,1) as the first daughter of (2,0), with zero leading overlap. In the frozen graph this is distance two. The neighboring minimum is (1,0), a triplet. The first run stopped on the predicted 90% probability check. At κ=.004 the wrong-projector lower bound was 0. We retain this failed control in the executable tests. Fix only the projector and add a graph-distance assertion. The Hamiltonian, search, predicted thresholds and all settings remain unchanged. Extra virtual channels can reverse the second-order crossing shift relative to a binary model. Compare the sign with self-energy denominators separately. Quantify detuning needed by comparing conversion at the bare and tuned lengths.
+
+The fourth-order triangle check initially used the wrong sign for the difference. Direct multiplication with hopping −ε κ on the closing edge gives (H²)₁₂=−κ d₁+ε κ² in the corresponding initial-to-neighbor entry and the return difference coefficient is −κ³(d₁+d₂)/3. Preserve the failed positive sign here. No change to the rival.

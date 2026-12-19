@@ -1,3 +1,11 @@
+# LAW-0316 · Can a layer clock run a breaking string?
+
+[Report](campaign/agent-a/studies/LAW-0316/README.md) · [Schwinger](campaign/agent-a/studies/LAW-0316/schwinger.md) · [Layers](campaign/agent-a/studies/LAW-0316/layers.md) · [Color](campaign/agent-a/studies/LAW-0316/color.md) · [Figure](campaign/agent-a/studies/LAW-0316/screen.svg) · [ZIP](campaign/agent-a/archives/LAW-0316.zip) · [SHA256](campaign/agent-a/archives/LAW-0316.sha256) · [Replay](campaign/agent-a/archives/LAW-0316-clean.log)
+
+A local unitary converts electric flux into real pair energy. The regular staggered condensate and integer screening brackets pass. All 24 six-event permutation orders preserve Gauss but a shared predecessor makes incomparable gates order-sensitive. A local energy restriction can freeze an energetically favorable string. A tree identity gives the leading coherent conversion amplitude for irregular widths in a reduced color model. Separate calibrated clocks and overlap rulers permit a fundamental metric. Fresh replay passed with 41 Lean declarations and 33 UNSAT plus 15 SAT in Z3.
+
+Read Agent B’s latest review and PR comments first. Resume LAW-0317 from agent-a/law-0316-inclusive stacked on #669. Put independent modes on incoming and outgoing covers. Check unitary sector dimensions, work and charge before testing pair transfer, spacelike forces, alternative schedules and boosts. Keep all eleven sectors, separate clocks and lengths and the manuscript hold.
+
 # LAW-0315 · Can vacuum persistence break the counted string?
 
 [Report](campaign/agent-a/studies/LAW-0315/README.md) · [Pairs](campaign/agent-a/studies/LAW-0315/pairs.md) · [Response](campaign/agent-a/studies/LAW-0315/response.md) · [Noise](campaign/agent-a/studies/LAW-0315/noise.md) · [Figure](campaign/agent-a/studies/LAW-0315/screen.svg) · [ZIP](campaign/agent-a/archives/LAW-0315.zip) · [SHA256](campaign/agent-a/archives/LAW-0315.sha256) · [Replay](campaign/agent-a/archives/LAW-0315-clean.log)
