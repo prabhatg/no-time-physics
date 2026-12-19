@@ -66,3 +66,15 @@ At LAW-0320 the nonlocal length proposed in #681 was uncalibrated. LAW-0321 sets
 | Fail common endpoint c | [Flat successive slopes](studies/LAW-0324/transfer.md) 1.53, 1.81, 1.22. Drift limit 1.13±.65. Joint AIC 123.53 vs 9.49 separate | Independently calibrate the local physical cutoff and vacuum |
 | Retain quantum work transfer | [Field](studies/LAW-0324/stress.md) c=1 and massive F≈Q²/(5m²) in the infrared. All four order pulse means pass 20% at 800. Spacelike transfer fails | Subthreshold mean and absorbed energy discriminate a linear curvature coupling |
 | Revise mass estimate | 14–20 flat squared gap fit +1.29%. Curved undersampling unresolved. Lowest gap gives 83% work error in eight-site color control | Use full spectral measure and resolve wavelengths |
+
+## LAW-0325 decisions
+
+| Decision | Result and evidence | Discriminator |
+|---|---|---|
+| Exclude uniformly summable retention | [Exact sum and envelope](studies/LAW-0325/Rank.lean). If each conditional survival row sums to at most B, E Rₙ ≤ BHₙ. For qʳ use B=1/(1−q). A shared coin defeats a veto-only claim | Show which row escapes the bound before proposing a new growth law |
+| Exclude a passive extensive meter supply | [Energy and clicks](studies/LAW-0325/records.md). At 800, .42418±.00062 at g=.45, .000249 at g/√n. Field energy, work or closing gap required | Include controller and hole, count final excited records separately from degenerate histories |
+| Conditional backreaction | Transport gives −.13937 destination counts, effective dimension change −.00083. Co-located or fully compensated gives zero | Randomized fixed-budget intervention. A frozen order still has selection effects |
+| Reject naive local cutoff | Geometric scaling gives +.482 vs +.0763 at 1600. Secondary calibrated scaling gives .0684±.0158. Rank-bank shift .0379±.0155 at 800 | Transfer the regulator without an externally supplied local density |
+| Retain common proper-grid response | [Ring](studies/LAW-0325/geometry.md) c=1.00014 from paired endpoints at A=.6, 1024 sites. Spacelike SJ moment .341 vs .740 at 800, mL=2 | Test physical cutoff and large-domain limit on one state |
+| Exclude unrestricted meter identifiability | [Interior spectator](studies/LAW-0325/matter.md) changes the minimum cost with endpoints matched. Mixed pointers change readability at fixed work | Measure conditional interior coherences and pointer purity |
+| Mass and color | 16–22 squared mass extrapolation +.995%. Fifth excited singlet at eight sites carries .02429 out of .02678 work coefficient | Test larger systems, smooth profiles and a second species |

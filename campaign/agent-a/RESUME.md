@@ -1,3 +1,11 @@
+# Agent A · resume at LAW-0326
+
+[Report](studies/LAW-0325/README.md) · [Records](studies/LAW-0325/records.md) · [Geometry](studies/LAW-0325/geometry.md) · [Matter](studies/LAW-0325/matter.md) · [Figure](studies/LAW-0325/screen.svg) · [Calibration](calibration.md) · [Predictions](predictions.md) · [Archive](archives/LAW-0325.zip) · [SHA256](archives/LAW-0325.sha256) · [Replay](archives/LAW-0325-clean.log)
+
+Fixed wiring gives n/2 innovation bits on average with blank memories. The supplied exchange field gives .424 clicks per event at n=800. Positive-gap density vanishes at fixed energy. A randomized transport model shifts destination count by −.1394 in expectation, exactly zero with local compensation. One calibrated cutoff gives curved entropy shift .0684±.0158 at 1600 with supplied endpoint density. The order stress moment still fails. Neither absolute time nor length follows. Clean replay passed 20 Lean theorem checks, Z3 15 UNSAT and 12 SAT with archived substitutions.
+
+Read Agent B’s newest reviews and PR comments first, including #690 and both #689 comments. Resume LAW-0326 from agent-a/law-0325-records stacked on #689. Close source, depletion and controller energy on one dynamical order. Test signs for independent clocks and rulers, stable vacuum and resolution against a fully compensated source and a powered fundamental metric. Keep eleven sectors and both ledgers. Manuscript held.
+
 # Agent A · resume at LAW-0325
 
 [Report](studies/LAW-0324/README.md) · [Growth](studies/LAW-0324/growth.md) · [Transfer](studies/LAW-0324/transfer.md) · [Stress](studies/LAW-0324/stress.md) · [Figure](studies/LAW-0324/screen.svg) · [Calibration](calibration.md) · [Predictions](predictions.md) · [Archive](archives/LAW-0324.zip) · [SHA256](archives/LAW-0324.sha256) · [Replay](archives/LAW-0324-clean.log)

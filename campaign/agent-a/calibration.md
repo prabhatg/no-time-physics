@@ -76,3 +76,16 @@ Independent hot and cold preparations, the uniform heavy chains and the separate
 | Clock and ruler | Chain reports at 50%. Conditional RMS H⁻¹ᐟ². R from two mode frequencies with calibrated coordinates | R unavailable from ranks alone. Clock retrospective |
 | Interactions | U(1), SU(2) open chains length √2 and unit coupling. Quench twice the electric energy | No evolving gauge field on an arbitrary order |
 | Mirror | Same light field on same geometry doubles entropy | Unit endpoint law failed. Sample requirement conditional only |
+
+## LAW-0325 · Energy and record calibration
+
+[Report](studies/LAW-0325/README.md) · [Feedback](studies/LAW-0325/records.md) · [Endpoint](studies/LAW-0325/geometry.md) · [Gauge](studies/LAW-0325/matter.md)
+
+| Domain | Common input | Remaining freedom |
+|---|---|---|
+| Wire exchange | Two preassigned covers, Bernoulli half, π/4 pulse, sharp meters. Count outcomes and information separately | Blank registers, implementation, phase per unit action, external wiring |
+| Field and record | Unit diamond, m=2, n=100…800, g=.45, incoming charged cell and meter at each event, unit gap and oscillator energy | Scalar heats under switching. Passive vacuum cannot fund final positive gaps |
+| Later patch | Earlier joint clicks. Permutation average at n=3…7, rate 5, β=2, action .05. Source costs ±r√(n/5) | Controller response and depletion location determine even the sign |
+| Cutoff | Multiply both SJ thresholds by (F₁F₂) to power −.0340366 from one flat k=2, n=800 calibration, log jitter ±.02 | Geometric −.25 exponent failed. Label supplied F separately from estimated ranks |
+| Fermions | One proper circle, antiperiodic, N=1+A cos(4πx). Smooth .2 cos(2πx) pointer costs .04π | Unit velocity, lapse model, physical cutoff and vacuum subtraction. Static stiffness 6 only |
+| Interactions | Open U(1), SU(2), unit coupling, length √2, bare mass .3. R from calibrated hopping response, W from electric derivative | An extra energy scale, meter purity and an additive write law required |
