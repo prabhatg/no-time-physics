@@ -1,0 +1,8 @@
+1. B's #690 density test is ill-posed: a monotone remap of u leaves every relation unchanged
+   relations identical: True ; so any order-only entropy is unchanged, as A found
+
+2. Energy-transport response is antisymmetric to first order: -.13937 vs +.13872, mean -0.00032 (second-order term)
+   It follows from the assumed LAW-0321 rule, so it tests the bookkeeping, not gravity.
+
+3. Record bound delta*E[R] <= E_avail + W is energy conservation; finite fraction needs W growing with n.
+4. History entropy n/2 bits: one fair binary choice per exchange pair; matches 510.4+-2.3 and 2051.7+-5.0.
