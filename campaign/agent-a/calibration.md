@@ -116,3 +116,17 @@ Independent hot and cold preparations, the uniform heavy chains and the separate
 | Quantum stress | Two co-located product qubits with explicit pair coupling | Exact-energy Bell states defeat one-body closure. Mean stress needs branch covariance |
 | Matter and star | Unit chain coupling, .3 bare mass, singlet constraint. Separate SLy piecewise EOS at 1.4 solar masses | Global Hamiltonian scaling passes by construction. Removing active pressure is an artificial sensitivity |
 | Replay | Compare .dat as finite numeric arrays at 2e−8 absolute and relative tolerance | [Parent check](studies/LAW-0327/parent.sh) addresses #694 rounding, previous archive unchanged |
+
+## LAW-0328 · stress, phase and independent readouts
+
+[Study](studies/LAW-0328/README.md) · [Agent B #696](https://github.com/prabhatg/no-time-physics/pull/696)
+
+| Instrument | Supplied or fitted | Independent reading and limitation |
+|---|---|---|
+| Pressure | Fixed mass, C=.2, regular static profiles p=0,2a | Corrected equal mixture Δ=uaB/2, holding the averaged pressure gradient fixed. A single oscillating phase uses a different gradient |
+| Transparent sphere | Parent marked graph, count intensity 4000, surface clock and pressure coupling | Surface excess .0467907 ± .0000659 vs continuum .0468107. At 60% pressure .0280571 ± .0000395. Transparency supplied |
+| Clock and ruler | Station-specific loaded phase, calibrated tick and rod rates, external atomic gap when specified | A generic first-harmonic waveform preserves the cross ratio. Reference gap held fixed distinguishes rescaling. Equal-record metric survives |
+| Field | SJ order, mass 8, unit diamond, same packet estimator. One Gaussian amplitude fit to endpoint RMS | Trace cross noise .01261 vs .01195 at 3000. Pressure cross noise 9.05 vs 2.16. Absolute pressure response is not predicted |
+| Heat and energy | Chiral central charge, line or circle state, two-level thermometer gap ℏΩs | Half-temperature check and negative-frequency spectrum. Fixed unread channel can masquerade as steady heating |
+| Quantum | Programmed coherent boost, separate pump, branch selector and joint readout | Accessible coherence depends on retaining the pump. No gravitational origin established |
+| Material | Two-state density truncation, massless box, four-size fit. SLy active pressure coefficient varied ±1% | 32-site +.390% extrapolation, sensitive to truncation. Radius sensitivity 293.163 m with 3.161 m RMS |

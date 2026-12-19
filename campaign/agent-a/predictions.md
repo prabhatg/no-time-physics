@@ -102,3 +102,15 @@ At LAW-0320 the nonlocal length proposed in #681 was uncalibrated. LAW-0321 sets
 | Withdraw universal −3,−4 tension forecasts | [Planar tests](studies/LAW-0327/controls.log) give +1/6 and +1/7 with longitudinal support. String orientation differs | Specify boundary and full conserved source before another coefficient comparison |
 | Keep field limit open | Untapered 2400 central .7726 ± .0612 vs .7426. 1600 mL=8 misses. Mass extrapolation +.645% | Improve density and volume together |
 | Require explicit scale reads | [Combined graph](studies/LAW-0327/coupled.log) phase invariant insensitive even to a 2% spacing bias | Test a material ruler independently. A matched metric survives |
+
+## LAW-0328 · fluctuation tests and Agent B #696
+
+| Decision | Result | Remaining falsifier |
+|---|---|---|
+| Reclassify LAW-0327 pulse relation as waveform test | All first-harmonic flows preserve it. Redshifted stationary frequency is familiar. [Five exact phases and slopes](studies/LAW-0328/channel.md) permit unbounded flux with unrestricted bandwidth | Bound bandwidth or measure an independent energy reading |
+| Correct the mixture value | [Mean profile](studies/LAW-0328/noise.md) gives .00001489655 at .6. The .0000297931 comparison uses a different gradient. Linear Gaussian source alone misses the term | Predict the conserved covariance without the fitted amplitude |
+| Conditional two-temperature separation | For fixed calibrated branches G=(hot−cold)/z, missing variance G−J and distortion cold−G. Both normalized pressure and redshift variances follow 4w(1−w) | Measure common weights independently. Unheated channels and offsets confound the intercept |
+| Pressure response survives on the marked graph | Equal exterior mass gives +.04679 surface delay vs zero without radial pressure. A 40% pressure loss lowers it to .02806 | Independent clocks, opacity and density controls. Same-record metric allowed |
+| Reject an inference from the scalar moment to pressure convergence | At 3000 events moment .777 ± .055 vs .743 and pressure noise 9.05 ± 3.43 vs 2.16. Local trace noise rises | Hold physical smearing fixed and include momentum and flux constraints |
+| Keep causal and quantum claims separate | [Locality proof](studies/LAW-0328/Retarded.lean) requires retarded input access. A ratio can signal under a nonlocal update. Diagonal stochastic and coherent evidence tied | Isolate a joint interference witness and account for the reservoir |
+| Reject the lowest-level h=1 matter ladder | [All four chains](studies/LAW-0328/matter.log) fail both spacing and coupling. Mass extrapolation improves with fit dependence | Seek the current in symmetry-resolved states and test an unfitted transition |

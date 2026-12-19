@@ -1,0 +1,4 @@
+(define-fun e () Real (/ 9.0 10.0))
+(define-fun s () Real (/ 4.0 5.0))
+(define-fun x () Real (/ 3.0 5.0))
+(define-fun z () Real (root-obj (+ (* 20 (^ x 2)) (- 29)) 2))
