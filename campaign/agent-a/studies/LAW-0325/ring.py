@@ -34,7 +34,7 @@ def vacuum(n,A):
         return [(p%n,q%n,T[z%n]*w*N[b]*n/4) for z,w in [(b-1,1),(b,2),(b+1,1)] for p,q in [(z,z+1),(z+1,z)]]
     def stress(k):
         return -sum(a*b*C[i,l]*C[j,h] for i,j,a in dens(0) for h,l,b in dens(n//k))*4*np.sin(pi/k)**4/pi**2
-    return [n,A,S,e[n//2]/pi,bulk/n,E,d,E+pi/6-d,W/(.02*pi),stress(2),stress(4),np.sum(1/c)/pi,c.sum(),np.max(abs(c*pi/n/N-1))]
+    return [n,A,S,e[n//2]/pi,bulk/n,E,d,E+pi/6-d,W/(.04*pi),stress(2),stress(4),np.sum(1/c)/pi,c.sum(),np.max(abs(c*pi/n/N-1))]
 if __name__=='__main__':
     B=[]
     for n in (64,128,256,512,1024):
@@ -43,5 +43,5 @@ if __name__=='__main__':
         for A in [.2,.4,.6]:
             p,q=vacuum(n,A),vacuum(n,-A);B.extend([p,q])
             print('paired A c entropy, gap error, E residual, work, stress, ruler max errors',fmt(A,3*(p[2]-q[2])/np.log((1+A)/(1-A)),*[max(abs(p[j]-t),abs(q[j]-t)) for j,t in [(3,1),(7,0),(8,1),(9,1),(10,1),(11,1)]]))
-    B=np.array(B);save('ring.dat',B)
+    B=np.array(B);save('corrected.dat',B)
     print('flat c last3',fmt(3*np.polyfit(np.log(B[::7,0][-3:]),B[::7,2][-3:],1)[0]))
