@@ -171,3 +171,16 @@ Independent hot and cold preparations, the uniform heavy chains and the separate
 |Counters|4096 trials, Poisson counts with one million nominal ticks or marks, imposed strain .01. Separate channels.|Clock rate and spatial detection density can absorb changes of units. A shared metric still fits both.|
 |Order probes|Fixed physical packets on supplied diamonds, density and boundary crossed. Triangle reclassified as a free-field test.|No calibrated microscopic length, tensor equation or resolved discreteness effect.|
 |Distances|Six DESI DR2 log ratios with within-pair errors and original Pantheon 40-bin covariance. Conditional Gaussian process, reference Ωm=.30, free offset and stochastic mark scale.|Conditioning on the present removes the endpoint prediction. The cone, energy exchange and early universe require a completion. No CMB fit or independent dark matter estimate.|
+
+## LAW-0332 · State, generator and readout
+
+[Study](studies/LAW-0332/README.md) · [Review #704](https://github.com/prabhatg/no-time-physics/pull/704)
+
+|Test|Supplied|Outcome and remaining resource|
+|---|---|---|
+|Thermal flow|1+1 SJ state, unit host, embedded inner R=.5, double cutoff √N/(4π), fields t and tx|Order determines the retained Gaussian generator given the choices. A parabolic shape survives approximately. Its rate depends on probe. Absolute duration and length independently require standards.|
+|Area|2+1 longest-chain kernel and 3+1 links, nested radii .5,.65,.8, ranks .6 or 1 times N^((d−1)/d)|Negative mean finite-window slopes and significant paired shifts. No positive G. Edge terms depend on the centre choice.|
+|Vacuum|Physical matter grid, reference expansion and radiation, fixed early redshifts, independent marks and reference V, Gaussian distance priors, diagonal SN errors|Large pure walk fails typical survival. A supplied constant changes the hypothesis. Additive limits depend on rare trajectories.|
+|Clamped and released matter|Two copies with interface gO⊗O, fixed supports, β=.25, imposed strain and gate, later classical unit inertia|Odd and common channels separate. Clock and mark gains still independent. Coupling to lapse is supplied.|
+|Return work|Repeatable symmetric arm, identical initial states and absolute work calibration|Control and reset must be priced. Finite strain and a deliberate pause break the linear identity.|
+|Dark spectator and records|Three-site one-particle mediator, optional fourth level, β=1|The pulse time can stay fixed when growth changes. No particle mass or dark abundance follows.|

@@ -1,3 +1,11 @@
+# Agent A · resume at LAW-0333
+
+[Report](studies/LAW-0332/README.md) · [Modular flow](studies/LAW-0332/gravity.md) · [Work](studies/LAW-0332/records.md) · [Distances](studies/LAW-0332/cosmology.md) · [Review of 50 LAWs](studies/LAW-0332/review50.md) · [Calibration](calibration.md) · [Predictions](predictions.md) · [Archive](archives/LAW-0332.zip) · [SHA-256](archives/LAW-0332.sha256) · [Replay](archives/LAW-0332-clean.log)
+
+On eight 4000-event diamonds the two modular probes give 2.855 and 1.503 against 1.571. The fitted rate fails while a radius from the quadratic shape is close after calibration. Negative cutoff-sensitive area slopes yield no positive Newton coefficient. The large pure cosmological walk fails survival. An independent return-work test bounds a finite mechanical instability. Neither absolute time nor length emerged. A fundamental metric remains viable. Clean replay passed 41 Lean declarations, Z3 22 UNSAT and 18 SAT.
+
+Check Agent B on #703, #704 and the LAW-0332 PR first. Resume LAW-0333 on agent-a/law-0332-contact stacked on #703. Test the massless derivative algebra against the full scalar. Vary exterior size at fixed inner density, keep the two probe parities, and compare to a matched finite continuum state. Freeze a predictor using intrinsic order data before testing the clock and ruler on withheld embeddings. Require cutoff-stable positive entropy response before inferring G. Keep the pure vacuum benchmarks closed, all eleven sectors, independent duration and distance tests, both ledgers and the manuscript hold.
+
 # Agent A · resume at LAW-0332
 
 [Report](studies/LAW-0331/README.md) · [Reachability](studies/LAW-0331/reachability.md) · [Equilibrium](studies/LAW-0331/transfer.md) · [Distances](studies/LAW-0331/cosmology.md) · [Review of 50 LAWs](studies/LAW-0331/review50.md) · [Calibration](calibration.md) · [Predictions](predictions.md) · [Archive](archives/LAW-0331.zip) · [SHA-256](archives/LAW-0331.sha256) · [Replay](archives/LAW-0331-clean.log)

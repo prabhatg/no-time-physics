@@ -41,7 +41,7 @@ theorem cyclic (hw : ∀ i ∈ F, 0≤w i) (z : ι → ℝ) :
   intro i hi
   have hp := hw i hi
   positivity
-theorem near_conserved 
+theorem near_conserved
     (hq : 0<q) (hb : 0≤b)
     (tri : c≤b*q+g*t*a*v/4) :
     (max 0 (c-g*t*a*v/4))^2/q^2 ≤ b^2 := by
