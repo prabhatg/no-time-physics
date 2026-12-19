@@ -1,0 +1,43 @@
+; benchmark generated from python API
+(set-info :status unknown)
+(declare-fun p3 () Int)
+(declare-fun p2 () Int)
+(declare-fun p1 () Int)
+(declare-fun p0 () Int)
+(declare-fun q3 () Int)
+(declare-fun q2 () Int)
+(declare-fun q1 () Int)
+(declare-fun q0 () Int)
+(assert
+ (and (distinct p0 p1 p2 p3) true))
+(assert
+ (and (distinct q0 q1 q2 q3) true))
+(assert
+ (let (($x31 (>= p0 0)))
+ (and $x31 (< p0 4))))
+(assert
+ (let (($x58 (>= p1 0)))
+ (and $x58 (< p1 4))))
+(assert
+ (let (($x109 (>= p2 0)))
+ (and $x109 (< p2 4))))
+(assert
+ (let (($x202 (>= p3 0)))
+ (and $x202 (< p3 4))))
+(assert
+ (let (($x25 (>= q0 0)))
+ (and $x25 (< q0 4))))
+(assert
+ (let (($x73 (>= q1 0)))
+ (and $x73 (< q1 4))))
+(assert
+ (let (($x113 (>= q2 0)))
+ (and $x113 (< q2 4))))
+(assert
+ (let (($x151 (>= q3 0)))
+ (and $x151 (< q3 4))))
+(assert
+ (and (= (< p1 p0) (< q1 q0)) (= (< p2 p0) (< q2 q0)) (= (< p2 p1) (< q2 q1)) (= (< p3 p0) (< q3 q0)) (= (< p3 p1) (< q3 q1)) (= (< p3 p2) (< q3 q2))))
+(assert
+ (or (and (distinct p0 q0) true) (and (distinct p1 q1) true) (and (distinct p2 q2) true) (and (distinct p3 q3) true)))
+(check-sat)

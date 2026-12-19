@@ -1,0 +1,6 @@
+(define-fun z () Real
+  (root-obj (+ (* 4 (^ x 2)) (* 16 x) (- 1)) 2))
+(define-fun s () Real
+  (/ 1.0 10.0))
+(define-fun a () Real
+  1.0)
