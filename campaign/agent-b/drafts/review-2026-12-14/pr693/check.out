@@ -1,0 +1,9 @@
+1. Equal-mass pair: uniform density, m=M r^3/R^3, p_r = alpha rho (1-r^2/R^2); dlnN/dr=(m+4 pi r^3 p_r)/(r(r-2m))
+   surface 0.894427; central alpha=0 0.845897, alpha=.05 0.842496, ratio 0.99597964
+   proper radius 10.36748 (same for both, metric g_rr fixed)
+
+2. Min over PSD M of max |M-K|, K=[[1,1],[1,0]]: need (1+t)t >= (1-t)^2 -> t=1/3
+   numerical t* = 0.33334 ; eigenvalues of K: [-0.61803  1.61803]
+   K is indefinite: one negative eigenvalue, the trace (conformal) mode. A PSD response cannot match it.
+
+3. Null focusing: r''(lambda) = -4 pi G r T, so r is concave; phi=r^2 has phi''=2r'^2+2 r r'' which can stay positive.
