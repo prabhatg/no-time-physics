@@ -1,0 +1,43 @@
+== 1. Finite-memory SU(3) model: rates, weights, offsets, ratio 36 ==
+reset character means d_3,d_8,d_6 = {3: 0.0, 8: 0.5, 6: 0.083333333333}  (A: 0, 1/2, 1/12)
+sharp chars direct vs A formula: 8: 0.9997772385283303 0.9997772385283301  6: 0.9997524897044452 0.9997524897044452
+rep 8: a=2.237389727612 w=4.99409419e-6 force(2)=2.236409375 force(20)=1.6502984e-14 V(40)-b*40=12.20725451 -log w=12.20725451
+rep 6: a=2.48485297015 w=1.34205278e-7 force(2)=2.484849087 force(20)=1.0000014 V(40)-b*40=15.82389528 -log w=15.82389528
+offset ratio w8 a8^2/(w6 (a6^2-1)) = 36.0  = (d8/d6)^2 = 36.0
+Casimir targets 9/4, 5/2 ; model intermediate a/a3 = 2.237389728 2.48485297
+model a_r = lam + (1-lam)(1-chi_r)/(1-q): leading order in p gives C2(r)/C2(3) exactly for ANY near-identity class:
+  class diag(1,-1,0) eps=0.01: (1-chi8)/(1-chi3)=2.24996250 (1-chi6)/(1-chi3)=2.49995000
+  class diag(1,-1,0) eps=0.0001: (1-chi8)/(1-chi3)=2.24999995 (1-chi6)/(1-chi3)=2.49999997
+  class diag(1,1,-2) eps=0.01: (1-chi8)/(1-chi3)=2.24988750 (1-chi6)/(1-chi3)=2.49985001
+  class diag(1,1,-2) eps=0.0001: (1-chi8)/(1-chi3)=2.24999998 (1-chi6)/(1-chi3)=2.49999999
+  class diag(2,-1,-1) eps=0.01: (1-chi8)/(1-chi3)=2.24988750 (1-chi6)/(1-chi3)=2.49985001
+  class diag(2,-1,-1) eps=0.0001: (1-chi8)/(1-chi3)=2.24999998 (1-chi6)/(1-chi3)=2.49999999
+  => intermediate Casimir ratios are the heat-kernel property of any small conjugation-invariant walk;
+     at lam=0.01 the deviation from 9/4 is -0.005605 and from 5/2 is -0.006059
+  crossover (octet screened) where a8 x = -log w8: x = 5.45603 ; sextet slope change where (a6-1)x = -log w6: x = 10.6569
+  coupling bound e^{-x/2}+e^{-lam x/2} at x=1000: 0.00673794699909
+
+== 2. Gaussian probe exponent equals LAW-0302 threshold t1 ==
+A 311 exponent 1.510214644 vs LAW-0302 t1 1.51021464422: diff -2.2e-10
+  e^{-t1 S^2}/S^5 means rho(s) ~ (s-t1)^{3/2} at the edge: int_0^inf u^{3/2} e^{-u S^2} du * S^5 = 1.32934038818 (constant, so p=5 is the edge exponent)
+
+== 3. Readout criterion (coherent binary drive) ==
+  eta*a=0.1: Helstrom error 0.287121
+  eta*a=1: Helstrom error 0.0350633
+  eta*a=4: Helstrom error 8.38727e-5
+  eta*a=16: Helstrom error 3.16604e-15
+  eta*a=64: Helstrom error 0.0
+  -> P_err -> 0 iff eta*a -> infinity (Helstrom bound for overlap e^{-eta a}); records.md fixed-cost error rises .0245 -> .0320 so eta falls with size
+
+== 4. Induced gauge action: does a fundamental-matter loop expansion leave free links? ==
+  n=64: links per event 2.875; bridge fraction all 0.0013, interior 0.0000
+  n=128: links per event 3.562; bridge fraction all 0.0003, interior 0.0000
+  n=256: links per event 4.480; bridge fraction all 0.0000, interior 0.0000
+  n=512: links per event 4.922; bridge fraction all 0.0000, interior 0.0000
+  -> bridges sit only at the boundary; a matter-induced (hopping-loop) action couples essentially every
+     interior link, so the free-edge zero of loops.md need not recur. Caveat: Kazakov-Migdal adjoint
+     matter keeps a local Z3 symmetry and gives <W_fund>=0 identically; the induced matter must be
+     fundamental, and then the triplet string must break too (full QCD), unlike the model's x->inf slope 1.
+  Extra caveat (B, analytic): a retarded matter kernel on the order is strictly triangular, so det(1 - k M_ret[U]) = 1
+  and induces nothing; closed hopping loops need both directions (SJ or Feynman-type kernel), which the
+  undirected bridge count above assumes.
