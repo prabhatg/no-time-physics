@@ -1,0 +1,52 @@
+; benchmark generated from python API
+(set-info :status unknown)
+(declare-fun x5 () Int)
+(declare-fun x4 () Int)
+(declare-fun x3 () Int)
+(declare-fun x2 () Int)
+(declare-fun x1 () Int)
+(declare-fun x0 () Int)
+(assert
+ (and (distinct x0 x1 x2 x3 x4 x5) true))
+(assert
+ (let (($x612 (<= x0 6)))
+ (and (> x0 0) $x612)))
+(assert
+ (let (($x613 (<= x1 6)))
+ (and (> x1 0) $x613)))
+(assert
+ (let (($x916 (<= x2 6)))
+ (and (> x2 0) $x916)))
+(assert
+ (let (($x1352 (<= x3 6)))
+ (and (> x3 0) $x1352)))
+(assert
+ (let (($x272 (<= x4 6)))
+ (and (> x4 0) $x272)))
+(assert
+ (let (($x827 (<= x5 6)))
+ (and (> x5 0) $x827)))
+(assert
+ (let (($x7215 (or (and (< x0 x2) (< x2 x1)) (and (< x1 x2) (< x2 x0)))))
+(let ((?x1062 (- (* (- 0 x1) (- (- 7 x2) (- 7 x1))) (* (- 0 (- 7 x1)) (- x2 x1)))))
+(let ((?x425 (- 7 x1)))
+(let ((?x399 (- 7 x2)))
+(let (($x11227 (< ?x399 ?x425)))
+(let (($x55 (>= ?x399 0)))
+(let ((?x588 (ite (and (<= ?x425 ?x399) (< ?x399 0) (> ?x1062 0)) 1 (ite (and $x55 $x11227 (< ?x1062 0)) (- 1) 0))))
+(let ((?x11221 (- (* (- x1 7) (- ?x399 7)) (* (- ?x425 7) (- x2 7)))))
+(let (($x1038 (< ?x399 7)))
+(let (($x10897 (<= ?x425 ?x399)))
+(let ((?x660 (ite (and (>= ?x399 7) $x11227 (> ?x11221 0)) 1 (ite (and $x10897 $x1038 (< ?x11221 0)) (- 1) 0))))
+(let ((?x638 (- (* (- 7 x0) (- ?x399 (- 7 x0))) (* (- 7 (- 7 x0)) (- x2 x0)))))
+(let ((?x606 (- 7 x0)))
+(let (($x219 (< ?x399 ?x606)))
+(let (($x902 (>= ?x399 7)))
+(let ((?x11321 (ite (and (<= ?x606 ?x399) $x1038 (> ?x638 0)) 1 (ite (and $x902 $x219 (< ?x638 0)) (- 1) 0))))
+(let ((?x215 (- (* (- x0 0) (- ?x399 0)) (* (- ?x606 0) (- x2 0)))))
+(let (($x92 (< ?x399 0)))
+(let (($x223 (<= ?x606 ?x399)))
+(let ((?x697 (ite (and $x55 $x219 (> ?x215 0)) 1 (ite (and $x223 $x92 (< ?x215 0)) (- 1) 0))))
+(let ((?x665 (+ ?x697 ?x11321 ?x660 ?x588)))
+(and (distinct (and (distinct ?x665 0) true) $x7215) true)))))))))))))))))))))))
+(check-sat)

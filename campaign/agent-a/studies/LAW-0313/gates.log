@@ -1,0 +1,54 @@
+windingSwap3 unsat
+between3 unsat
+differentPair3 sat
+witness differentPair3 x0=1 x1=2 x2=3
+windingSwap4 unsat
+between4 unsat
+differentPair4 sat
+witness differentPair4 x0=1 x1=2 x2=3 x3=4
+windingSwap5 unsat
+between5 unsat
+differentPair5 sat
+witness differentPair5 x0=1 x1=2 x2=3 x3=4 x4=5
+windingSwap6 unsat
+between6 unsat
+differentPair6 sat
+witness differentPair6 x0=1 x1=2 x2=3 x3=5 x4=4 x5=6
+subdivision unsat
+triality unsat
+centerBlind unsat
+poissonFixed unsat
+mixedNull sat
+witness mixedNull x=0
+positiveMarks unsat
+octet unsat
+minimum unsat
+excess unsat
+durationSame sat
+witness durationSame p=1 q=4 r=2 s=2
+spatialSame sat
+witness spatialSame p=4 q=1 r=8 s=1/2
+metricTwin sat
+witness metricTwin p=1 q=1 t=2
+boostGap unsat
+compositeRival sat
+witness compositeRival a=3 b=3 x=6 y=7
+armRatio unsat
+twoCosts unsat
+phaseBound unsat
+chainMean unsat
+refine unsat
+cheaper1 unsat
+cheaper2 unsat
+cheaper3 unsat
+cheaper4 unsat
+cheaper5 unsat
+cheaper6 unsat
+degenerate sat
+witness degenerate s0=0 s1=0 s2=0 s3=0 s4=0 s5=0
+cheaper7 unsat
+cheaper8 unsat
+cheaper9 unsat
+cheaper10 unsat
+cheaper11 unsat
+cheaper12 unsat
