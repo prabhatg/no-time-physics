@@ -27,7 +27,7 @@ def stencils(p,right,h):
         A=np.zeros((3,len(p)));A[:,I]=L[:3]
         out.append(A);m.append(I.sum())
     return np.concatenate(out),m
-def evaluate(p,lib):
+def evaluate(p,lib,width=1.):
     n=len(p)
     t,x,y=p.T
     s=(x[:,None]-x)**2+(y[:,None]-y)**2-(t[:,None]-t)**2
@@ -39,7 +39,7 @@ def evaluate(p,lib):
     R=np.zeros(n,int)
     for j,row in enumerate(C):R[j]=1+max(R[row!=0],default=0)
     assert max(R)==d.max()
-    rho=n/(2*pi/3)
+    rho=n/(2*pi/3*width**3)
     # Finite nuisance scale m3=2 cancels in all normalized ratios.
     g=2*(pi*rho/12)**(1/3)/(2*pi)
     G=g*C/d.clip(1);D=G-G.T
