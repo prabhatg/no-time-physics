@@ -1,0 +1,3 @@
+# Follow-up after the 3000-event failure
+
+The forced point ratio is not recovered in the spatially random 2+1 data. Test a symmetry-based estimator. Average the six triangle isometries and time reflection at the derivative covariance level, then contract. Keep the eight orders as the independent units. This is a change of estimator using a supplied frame. Preserve raw failures. Vary the continuum 1+1 diamond half-width at fixed physical locations and width, with no new fitted parameter. Predict convergence of the apparent central charge to one. For the coherent test compare the massive and massless ranks and a two-point gain alias. A matched detector with its own phase dependence must still be able to fake the signal.

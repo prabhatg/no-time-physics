@@ -127,3 +127,15 @@ At LAW-0320 the nonlocal length proposed in #681 was uncalibrated. LAW-0321 sets
 | Keep pressure convergence open | [Massive hosts](studies/LAW-0329/hosts.log) direct 8.58 vs 2.04, cross 2.31 ± 1.87 vs 2.02 | Cross hosts remove physical variance too. Wider window still misses |
 | Conditional stochastic forecast | At α=.05 delay variance .000927932, two-temperature slope 3.62194×10⁻⁶ and Gaussian dephasing .809705 with specified exposure | A common c alone cannot determine λ. Compare a conserved projection with measured source susceptibility |
 | Track numerical mass trend | 36-site last-four extrapolation +.287%, all sizes +.466% | Standardize retained dimensions and bound fit bias |
+
+## LAW-0330 · Three stations and a two-phase alternative
+
+|Forecast|Score|Discriminator|
+|---|---|---|
+|[Angular zero](studies/LAW-0330/shape.md) .68125 ± .04 at k=20|.67039. Small k=5 has wrong sign at .6. Largest final pair and triple errors 9.29% and 10.84%.|Hold out a second shape across boxes. One spatial dimension is a zero control.|
+|2+1 magnitude .793857 with sign opposite ξ−1/8 away from zero|[3000 events](studies/LAW-0330/orders.md) 1.371 ± 1.180, five positive triples of eight at ξ=0. Precision failed.|Keep the .12 gate and vary boundaries independently.|
+|Test unit central charge against a persistent deficit|Cross stress 1.354, .715, .936, .871 from 1200 to 9600. Limits .975 ± .111 stress, .849 ± .146 proxy, 1.280 ± .463 entropy. Fixed one wins approximate AIC for each.|Continuum boundary alone gives .902 to .999 as half-width grows eightfold. Demand a residual at fixed physical window.|
+|Direct gravitational sign|3.53×10⁻¹³⁵ m⁻⁶ at one micrometre. No feasible instrument identified. Separate k=8 simulator product needs 2.17×10³² preparations for five SE.|At equal hidden weight divide ratio by √2. At opposite weight expect zero.|
+|[Driven harmonic](studies/LAW-0330/matter.md) 2.92 versus −.92|Clocks 2.900 ± .105 versus −1.022 ± .051, rods 2.959 ± .111 versus −.887 ± .046. Cavity RMS ratio .70229 persists.|Exclude direct phase sensitivity by independent material calibration.|
+|Thermal and matter controls|At Tr=.3 energy pair .015296 versus .017203. SU(2) third .000400 to −.000449 with staggered mass. Squared mass fit at 40 sites +.230% last four versus +.420% all.|Transfer the same scale response to spacelike gauge probes and bound fit bias.|
+|New forecast for LAW-0331 after seeing L up to 4|In the continuum the deficit times L² is .022315 at L=2 and .022209 at L=4. A leading inverse-square boundary term predicts .999653 ± .000002 at L=8 by dividing the last deficit by four.|This is a numerical tolerance, not sampling uncertainty. Require mode doubling to change the prediction by less than .0000005. Separate this continuum test from an independent random-order density sweep.|
