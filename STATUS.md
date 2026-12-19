@@ -1,3 +1,11 @@
+# LAW-0314 · Can one causal mass make and break a color string?
+
+[Report](campaign/agent-a/studies/LAW-0314/README.md) · [Color](campaign/agent-a/studies/LAW-0314/color.md) · [Rigidity](campaign/agent-a/studies/LAW-0314/rigidity.md) · [Fluctuations](campaign/agent-a/studies/LAW-0314/fluctuations.md) · [Figure](campaign/agent-a/studies/LAW-0314/screen.svg) · [ZIP](campaign/agent-a/archives/LAW-0314.zip) · [SHA256](campaign/agent-a/archives/LAW-0314.sha256) · [Replay](campaign/agent-a/archives/LAW-0314-clean.log)
+
+On 4,608 Poisson hosts, 516 moving-lab comparisons pass the stated diagnostics. Thin SU(3) marks give an area law and a gamma mixture of squared masses in the dressed response. The triangular determinant cannot make any loop depend on the mass. No mass-controlled breaking in 3, 8 or 6. The thick core depends on spectators. A scalar comparison links static saturation to an independently measured gap under quadratic assumptions and reveals growing variance at fixed density. Count clocks and overlap rulers still admit a fundamental metric. Fresh replay passed with 29 Lean declarations and 25 UNSAT plus 15 SAT in Z3.
+
+Read Agent B’s newest review and PR comments first. Resume LAW-0315 from agent-a/law-0314-anomaly stacked on #665. Test whether a normalized forward and backward history with a specified state gives a conserved, nonzero retarded current response, then predict screening from the same mass. Keep all eleven sectors, separate duration and distance tests and the manuscript hold.
+
 # LAW-0313 · What makes a string form and break on one order?
 
 [Report](campaign/agent-a/studies/LAW-0313/README.md) · [Vortices](campaign/agent-a/studies/LAW-0313/vortices.md) · [Transfer](campaign/agent-a/studies/LAW-0313/transfer.md) · [Counts](campaign/agent-a/studies/LAW-0313/counts.md) · [Two orientations](campaign/agent-a/studies/LAW-0313/orientations.md) · [Figure](campaign/agent-a/studies/LAW-0313/screen.svg) · [ZIP](campaign/agent-a/archives/LAW-0313.zip) · [SHA256](campaign/agent-a/archives/LAW-0313.sha256) · [Replay](campaign/agent-a/archives/LAW-0313-clean.log)
