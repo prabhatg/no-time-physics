@@ -1,0 +1,31 @@
+== 1. Diamond (p=q=2) Z3 loop mean from A's determinant formula ==
+  m=2: mean Re z = -150683/1349942  ; orders.log (n=2, '21') gives -150683/1349942 = True
+
+== 2. Fundamental scalar control: a3=I3/I2, a8=a6=I4/I2 ==
+  quadrature a3, a8: 0.519647675178172 0.220528487232742
+  Bessel     a3, a8: 0.519647675178172 0.220528487232742
+  2M3 = 1.30920849 (A 1.30920849);  2M8 = 2M6 = 3.023456797 (A 3.02345680)
+  kappa=0.001: M8/M3 = 2.0330687   (limits 2 and 12/5)
+  kappa=4.0: M8/M3 = 2.3093776   (limits 2 and 12/5)
+  kappa=1.0e+3: M8/M3 = 2.3999986   (limits 2 and 12/5)
+  kappa=1.0e+5: M8/M3 = 2.4   (limits 2 and 12/5)
+  8 W8 = 6 W6 because a8 = a6 and W_r = a_r^P/d_r: Casimir ratio 9/4 vs 5/2 cannot appear.
+
+== 3. Subdivision polynomial ==
+  H-1 factorises as -(s - 1)*(6*s - 1)*(43*s**2 + 7*s + 1)  ; matches (1-s)(6s-1)(43s^2+7s+1): True
+  old coefficient 172 at s=1/6: H_old-1 = -215/648  (negative => old bound false, as A says)
+
+== 4. 311 rotation test from the 311 transfer ==
+  W8(1,8) = 1.685222e-8  W8(8,1) = 5.010941e-6  ratio = 297.346 (A 297.346)
+
+== 5. B proposal: events as thick centre vortices (1+1 strip of width R, long side T) ==
+  f=0.1, rho=2. Force ratios dV_r/dV_3 (finite differences):
+   R= 0.25: F3= 0.0527599  F8/F3=   2.21671  F6/F3=   2.45587
+   R=  1.0: F3=  0.172739  F8/F3=   1.73275  F6/F3=   1.87264
+   R=  2.0: F3=  0.218924  F8/F3=  0.481265  F6/F3=  0.879291
+   R=  4.0: F3=  0.162519  F8/F3=-6.32593e-8  F6/F3=       1.0
+   R=  8.0: F3=  0.162519  F8/F3=       0.0  F6/F3=       1.0
+   R= 16.0: F3=  0.162519  F8/F3=       0.0  F6/F3=       1.0
+   R= 32.0: F3=  0.162519  F8/F3=       0.0  F6/F3=       1.0
+  thin-vortex limit: sigma3 = -log(1 - 3f/2) per unit area = 0.16251893
+  scale: if events sit at the Planck density, QCD's sigma3*l^2 ~ 1.3e-39 needs f ~ 1e-39 (hierarchy, not explained).
