@@ -1,0 +1,11 @@
+host 0 done
+host 1 done
+host 2 done
+host 3 done
+host 4 done
+host 5 done
+n=2000, 6 hosts, R=.5, cutoff z=1 (A's nominal). scale = best multiplicative rate vs conformal flow; rms before fitting; kept = fraction of the probe in retained modes
+t (even, zero-mode partner)        scale 1.695±0.022  rms 0.699±0.022  kept 1.000
+tx (odd)                           scale 0.978±0.010  rms 0.121±0.007  kept 1.000
+t^3+3tx^2 (even, no zero mode)     scale 1.589±0.028  rms 0.813±0.027  kept 1.000
+x^3+3t^2x (odd cubic)              scale 0.584±0.023  rms 0.455±0.020  kept 0.968
