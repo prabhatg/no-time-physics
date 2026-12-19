@@ -1,0 +1,3 @@
+# Removing the inner rank restriction after the lattice control
+
+On eight reused 12,288 hosts, retain the massless outer span with projection of both commutators as in fix.py. Re-evaluate paired 16,28,48 interior slopes keeping n/4 pairs and all n/2 pairs for both host rules. Invert only when the full restriction is nonsingular and physical in each case. Predict the correction could be unstable. Require the full inner paired t intervals to exclude zero and contain −.00267438 as an unchanged external stress test, report conditioning, no claim that the proper-time target is the order answer. Propagate every failure. The lattice used a spatial vacuum, these are spacetime algebras.
