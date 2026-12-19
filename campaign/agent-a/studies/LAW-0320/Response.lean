@@ -112,3 +112,44 @@ end Response
 #print axioms Response.echoed
 #print axioms Response.metric_loss
 #print axioms Response.same_offset
+
+-- Three observables of the same omitted spectrum. Factors of two correspond
+-- to variance 2s in the phase kick and the second derivative convention.
+theorem Response.heating_bound {ι : Type} [Fintype ι] (w z : ι → ℝ)
+    (hw : ∀ i, 0 ≤ w i) (hz : ∀ i, 0 < z i)
+    (h : 0 < ∑ i, w i*z i) :
+    (2*∑ i,w i)^2 ≤ (2*∑ i,w i*z i)*(2*∑ i,w i/z i) := by
+  have t := (div_le_iff₀ h).mp (Response.susceptibility w z hw hz _ rfl h)
+  nlinarith
+
+theorem Response.gauss_hop (x a : ℝ) : ((x-a)-x)^2=a^2 := by ring
+theorem Response.pair_distinction (a b : ℝ) (ha : 0<a) (hb : 0<b) :
+    (a-b)^2<a^2+b^2 ∧ a^2+b^2<(a+b)^2 := by
+  constructor <;> nlinarith [mul_pos ha hb]
+
+theorem Response.work_channel (x y t : ℝ) :
+    (1-t)*x+(1+t)*y-(x+y)=t*(y-x) := by ring
+
+open Finset
+theorem Response.entropy {ι : Type} [Fintype ι] (p d : ι → ℝ)
+    (h : ∑ i,p i=1) :
+    (∑ i, ∑ j,p i*p j*(d i-d j)^2)=
+      2*((∑ i,p i*(d i)^2)-(∑ i,p i*d i)^2) := by
+  have step (i : ι) : (∑ j,p i*p j*(d i-d j)^2) =
+      p i*(d i)^2*(∑ j,p j) + p i*(∑ j,p j*(d j)^2) -
+      (2*p i*d i)*(∑ j,p j*d j) := by
+    rw [mul_sum,mul_sum,mul_sum,←sum_add_distrib,←sum_sub_distrib]
+    apply sum_congr rfl
+    intro j _
+    ring
+  simp_rw [step,h,mul_one]
+  rw [sum_sub_distrib,sum_add_distrib,←sum_mul,←sum_mul,h]
+  have b : ∑ i,2*p i*d i=2*∑ i,p i*d i := by simp_rw [mul_assoc];rw [mul_sum]
+  rw [b]
+  ring
+
+#print axioms Response.heating_bound
+#print axioms Response.gauss_hop
+#print axioms Response.pair_distinction
+#print axioms Response.work_channel
+#print axioms Response.entropy

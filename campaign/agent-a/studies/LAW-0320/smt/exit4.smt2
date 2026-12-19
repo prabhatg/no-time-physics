@@ -1,0 +1,19 @@
+; benchmark generated from python API
+(set-info :status unknown)
+(declare-fun s0 () Real)
+(declare-fun s1 () Real)
+(declare-fun s2 () Real)
+(declare-fun s3 () Real)
+(assert
+ (>= s0 0.0))
+(assert
+ (>= s1 0.0))
+(assert
+ (>= s2 0.0))
+(assert
+ (>= s3 0.0))
+(assert
+ (= (+ s0 s1 s2 s3) 0.0))
+(assert
+ (or (> s0 0.0) (> s1 0.0) (> s2 0.0) (> s3 0.0)))
+(check-sat)
