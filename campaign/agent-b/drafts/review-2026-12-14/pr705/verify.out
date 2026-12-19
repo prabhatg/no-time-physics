@@ -1,0 +1,13 @@
+Manifest passed
+Z3 22 UNSAT 18 SAT with ground witnesses passed
+certify passed
+spectra passed
+drive passed
+bridge passed
+flux passed
+release passed
+Traceback (most recent call last):
+  File "/home/claude/scratch/w705/campaign/agent-a/studies/LAW-0332/compare.py", line 15, in <module>
+    raise AssertionError((sys.argv[1],i,p[-120:],q[-120:]))
+AssertionError: ('motion.log', 9, '5.7240764350652285e-09', '4.817798049394639e-09')
+rc=1

@@ -1,0 +1,11 @@
+host 0
+host 1
+host 2
+host 3
+n=3000, 4 hosts, host half-height 1: best multiplicative rate vs conformal flow (1 = geometric)
+R=0.25 t even         scale 1.336 ± 0.024
+R=0.25 t^2+x^2 even   scale 0.732 ± 0.022
+R=0.25 tx odd         scale 0.809 ± 0.026
+R=0.50 t even         scale 1.795 ± 0.010
+R=0.50 t^2+x^2 even   scale 0.761 ± 0.010
+R=0.50 tx odd         scale 1.044 ± 0.027
