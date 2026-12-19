@@ -23,7 +23,7 @@ done
 z3 -smt2 encoding-error.txt | diff -u encoding-error.log -
 echo 'Z3 18 UNSAT 14 SAT including ground substitutions. Separate superseded encoding reproduced.'
 cp *.py "$d/"
-(cd "$d"; python sample.py > progress; python quad.py >quad.dat; python medium.py >medium.log; python report.py >report.log; python plot.py)
+(cd "$d"; python sample.py > progress; python quad.py >quad.dat; python medium.py >medium.log; python fixed.py >fixed.log; python report.py >report.log; python plot.py)
 python - "$d" <<'PY'
 import numpy as np,sys
 from pathlib import Path
@@ -33,7 +33,7 @@ for name in ('profiles','lines','ranks','mass','quad'):
     a=np.loadtxt(p);b=np.loadtxt(d/p)
     np.testing.assert_allclose(a,b,rtol=2e-6,atol=3e-7)
     print(name,len(a),'rows passed')
-for f in ('medium.log','report.log','test.svg'):
+for f in ("medium.log","fixed.log","report.log","test.svg"):
     assert Path(f).read_bytes()==(d/f).read_bytes(),f
 print('Exact coefficient and aggregate logs, detector controls and figure matched')
 PY
