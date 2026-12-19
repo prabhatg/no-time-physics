@@ -1,0 +1,3 @@
+# Long-distance expansion after the shape scores
+
+Can the different responses be reconciled in the long-wave limit? Use Mellin moments in ρ, extracting the q² and q⁴ Taylor coefficients of the normalized action directly by polynomial angular integration. Before this extension we know the conformal q² limit from trace_limit.py and numerical signs. Predict limiting coefficients −1/2 and +3/2. Test whether the normalized log(ρ) q²/√ρ correction is common. A difference falsifies the single finite-scale multiplier even without extrapolating the numerical data. Require a check of the angular expansion against the full kernel. Estimate boundary contributions only where the Mellin representation supplies them.
