@@ -35,3 +35,17 @@ A common set of equations connects the tests, with different boundaries, tempera
 | Dark | Baseline equal copy. Sensitivity x=.4,.5 in spectator temperature. Separate mirror extrapolation with asymmetry ratio 80 | No derivation of asymmetry, 3+1 history or common two-temperature Gibbs equilibrium |
 
 Independent hot and cold preparations, the uniform heavy chains and the separate driven cylinder are control domains. One universal physical calibration across them remains open.
+
+## LAW-0322 domains and shared readings
+
+[Report](studies/LAW-0322/README.md) · [Controls](studies/LAW-0322/records.md) · [Gravity test](studies/LAW-0322/induced.md)
+
+| Trial | Fixed quantities | Cost of interpretation |
+|---|---|---|
+| Routing | Parent M=2 positive host, neutral spectator, independent 96-state visible replica at β=2. Pulse area 12/sum of counts. Unit ħ,c. | Bias, phase control, ordering of apparatus and allowed links supplied. Replica outside host weight. |
+| Future order | Lane diagnostic density 20r. Stronger pair density 30r with identical decorated modules. r=1,2,4. Raw W=n/5. | A programmed future graph. Regional smoothing keeps W, global smoothing can leak. |
+| Pair determinant | Six points in unit area, t=m²/(2ρ), primary m=1. Prescribed Gaussian strength one. | Absolute inclusive field cost varies by order. Independent of routing work. |
+| Random orders | n=30,50,80 in unit volume, equal-rank strip rule, ε=.2 and .05 action coefficient, masses squared 0,.5,1. | Fixed five-event nonlocality in count units. Physical scale changes with density. No universal continuum scale identified. |
+| Probes | Two-sided Pauli–Jordan cost, SJ mode entropy and separately projected regional entropy. Each strength one. | Three hypotheses, no field normalization fit. Independent oscillator conversion and readout supplied. |
+| Gauge and color | Central weight twice ordering fraction on random hosts, exterior weights one. Color probe k=.375 or 1, mixing .1. | Additional proposed coupling between laboratory and order. |
+| Ruler | W=Na and R=N/a for calibrated uniform interior hopping. | Requires energy unit, known normalization and dual-volume shape corrections on irregular cells. |

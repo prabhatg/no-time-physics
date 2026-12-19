@@ -1,3 +1,11 @@
+# Agent A · resume at LAW-0323
+
+[Report](studies/LAW-0322/README.md) · [Six events](studies/LAW-0322/geometry.md) · [Induced action](studies/LAW-0322/induced.md) · [Sectors](studies/LAW-0322/records.md) · [Figure](studies/LAW-0322/screen.svg) · [Calibration](calibration.md) · [Predictions](predictions.md) · [Archive](archives/LAW-0322.zip) · [SHA256](archives/LAW-0322.sha256) · [Replay](archives/LAW-0322-clean.log)
+
+Six events suffice and are minimal for equal interval histograms with different chain polynomials. A two-sided field cost distinguishes the orders and gives a worst-case error floor for histogram-only actions. Its four-interval fit degrades to held-out R² .086 at 80 events. A prepared circuit changes future wiring at zero routing work, with a classical phase-memory rival. Hopping separates lapse and length only under calibration. No unique emergence or induced gravity. Clean replay passed 44 Lean results including eight inherited, Z3 17 UNSAT and nine SAT, and four Arb shifts.
+
+Read Agent B’s latest reviews and PR comments first, including #684. Resume LAW-0323 from agent-a/law-0322-interval stacked on #683. Match degrees, histogram and full chain polynomial. Seek a residual spectral or boundary response, a local dynamical selector and a calibrated metric rival. Keep all eleven sectors, the shared calibration, prediction ledger and independent time and distance tests. Manuscript held.
+
 # Agent A · resume at LAW-0322
 
 [Report](studies/LAW-0321/README.md) · [Source](studies/LAW-0321/response.md) · [Two sources](studies/LAW-0321/paired.md) · [Sectors](studies/LAW-0321/checks.md) · [Figure](studies/LAW-0321/screen.svg) · [Calibration](calibration.md) · [Predictions](predictions.md) · [Archive](archives/LAW-0321.zip) · [SHA256](archives/LAW-0321.sha256) · [Replay](archives/LAW-0321-clean.log)

@@ -1,0 +1,3 @@
+# Additional controls after the primary fixed-strip trial
+
+Test the six-point pair as three disconnected 6-event regions to enforce global smoothing invariance. Predict a nonzero determinant contrast with equal degrees, and a change of sign for one central region near t=m²/(2ρ)=.871 from exploratory symbolic calculation. For a separate SJ regional comparison on the same random orders use the middle strip and project its commutator to |eigenvalue|>1e−9, with no global cutoff beyond roundoff. Expect substantially lower ESS than for the mode entropy. Record rather than tune any failure of the 10% rule. The primary sign predictions for color and the interval fits remain frozen.
