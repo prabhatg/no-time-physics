@@ -30,3 +30,16 @@ At LAW-0320 the nonlocal length proposed in #681 was uncalibrated. LAW-0321 sets
 | Carry conditionally | Full second-line 12-report echo 1 vs .97716. Work and coherence read W. | [Checks](studies/LAW-0321/checks.md). Rate and lapse inputs remain. |
 | Open | Conditional mirror pair 5.12 and .191, x=.4, asymmetry 80 | Test radiation and abundance jointly with a perturbation model. |
 | New null | At fixed three W the insertion cannot change residual order statistics when the ratio depends only on W. | [Next test](studies/LAW-0321/README.md). Compare interval-sensitive propagation with this null and a metric rival. |
+
+## LAW-0322 decisions
+
+| Decision | Rule or outcome | Discriminator and limitation |
+|---|---|---|
+| Sharpen B #684 | The response sign follows the source's energy per unit volume relative to the vacuum in the sense of a **marginal** insertion cost. Increasing conditional free energy lowers mean count. | A derivative at one point cannot fix a global sign without monotonicity. For shared background k(2P₁−P₀) is +.22804 or −.08252 at unit weights. The fixed neutral background loses the reversal. |
+| Proved | Fixed-count matter cancels after conditioning on counts. | Matching full conditional exponential work also removes equilibrium shifts. See [Spectral](studies/LAW-0322/Spectral.lean). |
+| Exclude globally | A function of the full interval histogram alone equals the proposed Pauli–Jordan determinant cost on every order. | [Six-event witness](studies/LAW-0322/geometry.md) gives a .002926 per-event worst-case error floor at t=1/12. Continuum approximation remains open. |
+| Fail at tested sizes | Scalar cost induces the local 2D action pattern. | [Held-out test](studies/LAW-0322/induced.md). At 80 the interval R² is .086. Local importance sampling fails ESS. |
+| Carry as an apparatus prediction | Same-direction two-pulse routing .3162 versus coherent inverse zero. An intervening unread record gives .1581 either way. | A classical phase memory survives. Calibrate by conditional total-energy spectroscopy and a half pulse. |
+| Conditional ruler | Coherence plus hopping separates the W=2 pair. | Requires an independent energy scale. No absolute length or time prediction. |
+| Conditional mirror test | x=.4, asymmetry 80 gives ratio 5.12 and extra radiation .191. | Radiation budget passes approximate Planck 2018 plus BAO comparison. No perturbation fit. |
+| New challenge | Match all chain counts and all interval counts before testing boundary transmission and spectral weight. | Require a causal selector without programmed future wiring. |
