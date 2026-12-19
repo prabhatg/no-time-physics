@@ -1,0 +1,20 @@
+== 1. Recovery theorem = irreducibility of signed permutations on C^n ==
+  n=2: commutant of swaps + independent sign flips has dimension 1 (1 = irreducible); swaps alone: 2 (the symmetric line splits off)
+  n=3: commutant of swaps + independent sign flips has dimension 1 (1 = irreducible); swaps alone: 2 (the symmetric line splits off)
+  n=4: commutant of swaps + independent sign flips has dimension 1 (1 = irreducible); swaps alone: 2 (the symmetric line splits off)
+  n=5: commutant of swaps + independent sign flips has dimension 1 (1 = irreducible); swaps alone: 2 (the symmetric line splits off)
+  n=6: commutant of swaps + independent sign flips has dimension 1 (1 = irreducible); swaps alone: 2 (the symmetric line splits off)
+  -> with independent phases the only stable subspaces are 0 and C^n (A's theorem); with common phases
+     the permutation representation splits into the symmetric line plus the rest, so compression is possible.
+
+== 2. Instruments ==
+  clock T = sqrt(2X/rho), ruler L = sqrt((X_A+X_B)/rho) - sqrt(2 X_AB/rho): for diamond T=3, L=1: N_A = rho T^2/2, N_AB = rho (T-L)^2/2 -> L = 1.0
+  halving the overlap weight at T=3, L=1: L_hat = 1.5858 (A 1.594 +/- 0.004)
+
+== 3. Gauss law makes the field a which-path record (1+1, flux eigenstates) ==
+  sites 0,1: flux differs on 1 links -> overlap of field states 0 in the electric basis
+  sites 0,3: flux differs on 3 links -> overlap of field states 0 in the electric basis
+  sites 2,7: flux differs on 5 links -> overlap of field states 0 in the electric basis
+  -> in the strong-coupling (flux-eigenstate) limit the field fully records the path; with hopping the
+     flux fluctuates and the overlap becomes a function of separation and coupling. That function is the
+     gauge-theory version of 'which information must survive'.
