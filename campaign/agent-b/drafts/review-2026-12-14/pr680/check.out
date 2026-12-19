@@ -1,0 +1,18 @@
+1. Contact-term scan of the central count response (feedback.py baseline and variants)
+ m=1 alpha=0.5: c=-1.00:+0.37133 c=-0.75:+0.19620 c=-0.50:+0.02163 c=-0.25:-0.14901 c=+0.00:-0.31270 c=+1.00:-0.85964  zero at c*=-0.46872; fixed total c*=-0.46396
+ m=0.02 alpha=0.5: c=-1.00:+0.46688 c=-0.75:+0.29025 c=-0.50:+0.11257 c=-0.25:-0.06256 c=+0.00:-0.23177 c=+1.00:-0.80371  zero at c*=-0.34004; fixed total c*=-0.33248
+ m=1 alpha=0: c=-1.00:+0.37079 c=-0.75:+0.19676 c=-0.50:+0.02122 c=-0.25:-0.15239 c=+0.00:-0.32078 c=+1.00:-0.89580  zero at c*=-0.46969; fixed total c*=-0.45444
+ m=1 alpha=1: c=-1.00:+0.37167 c=-0.75:+0.19408 c=-0.50:+0.02035 c=-0.25:-0.14631 c=+0.00:-0.30332 c=+1.00:-0.80888  zero at c*=-0.47012; fixed total c*=-0.47683
+ Net source energy coefficient per unit W is (1/2+c)q^2; it is negative for c<-1/2.
+
+2. Moment inequality m_-1 * m_1 >= m_0^2 (Pitaevskii-Stringari form) on random positive spectra
+ min ratio over 20000 spectra = 1.000000 (>=1, equality only for a single level)
+ chi=2 m_-1, W'=2 m_1, P'=2 m_0 gives chi W' >= P'^2; saturation fraction = m_0^2/(m_-1 m_1).
+
+3. Dark-to-baryon ratio from Planck 2018 (TT,TE,EE+lowE+lensing): 0.1200/0.02237 = 5.3643
+
+4. Dressed source free energy per unit middle weight vs the zero of the response
+ m=1 alpha=0.5: dressed tension (slope of dF in W_mid) = 0.47117; -c* would be the tension if the response tracks it
+ m=0.02 alpha=0.5: dressed tension (slope of dF in W_mid) = 0.33728; -c* would be the tension if the response tracks it
+ m=1 alpha=0: dressed tension (slope of dF in W_mid) = 0.46967; -c* would be the tension if the response tracks it
+ m=1 alpha=1: dressed tension (slope of dF in W_mid) = 0.47330; -c* would be the tension if the response tracks it
