@@ -1,0 +1,5 @@
+(define-fun a () Real 1.0)
+(define-fun b () Real (/ 1.0 3.0))
+(define-fun c () Real (/ 7.0 20.0))
+(define-fun e () Real (- (/ 1.0 10.0)))
+(define-fun r () Real 6.0)
