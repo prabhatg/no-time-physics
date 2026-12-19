@@ -1,0 +1,13 @@
+1. Six-event pair
+ comparable pairs 9 9  interval interiors A [0, 0, 0, 0, 0, 0, 1, 1, 2]  B [0, 0, 0, 0, 0, 0, 1, 1, 2]
+ degree lists A [(np.int64(0), np.int64(2)), (np.int64(0), np.int64(4)), (np.int64(1), np.int64(2)), (np.int64(2), np.int64(0)), (np.int64(2), np.int64(1)), (np.int64(4), np.int64(0))]  B [(np.int64(0), np.int64(2)), (np.int64(0), np.int64(4)), (np.int64(1), np.int64(2)), (np.int64(2), np.int64(0)), (np.int64(2), np.int64(1)), (np.int64(4), np.int64(0))]
+ chain counts by length A [6, 9, 4]  B [6, 9, 4, 1]
+ det(I+Delta) A: 4*t**4 - 16*t**3 + 144*t**2 - 176*t + 249  /64;  B: 5*t**4 - 20*t**3 + 40*t**2 - 40*t + 64 /16
+ t=1/12: P(B) under exp(-Gamma) = 0.4912242342, shift -0.0087757658, |log dA-log dB|/12 = 0.00292556
+ t=1: P(B) under exp(-Gamma) = 0.5112219451, shift +0.0112219451, |log dA-log dB|/12 = 0.00374128
+
+2. Antichain refinement: transmission difference 1/2 (h t)^4, ratio for doubled mass = 256
+
+3. In 2D the Einstein-Hilbert term is topological (Gauss-Bonnet), so the local BD action on flat 2D diamonds
+   is boundary-dominated; random 2D permutation orders are all flat, so an interval-only fit has little to explain.
+   The 2D induced action of a c=1 field is Polyakov's nonlocal term, (c/96 pi) int R box^-1 R, i.e. Liouville (c/24 pi) int (d sigma)^2 for g=e^{2 sigma} eta.
