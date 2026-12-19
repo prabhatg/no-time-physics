@@ -19,7 +19,7 @@ def infer(x):
 def metrics(y):
     S=np.log(y[0]*y[len(y)//2])/6
     d=np.diff(np.log(np.r_[y,y[0]]))*len(y)
-    return np.array([y[0]/y[512],y[:512].sum()/y[512:1024].sum(),S,-(d*d).mean()/(24*pi)])
+    return np.array([y[0]/y[512],(y[0]+2*y[1:256].sum()+y[256])/(y[256]+2*y[257:512].sum()+y[512]),S,-(d*d).mean()/(24*pi)])
 def chain(y,n=256):
     # midpoint integration for cumulative proper length
     a=np.r_[y,y[0]]
