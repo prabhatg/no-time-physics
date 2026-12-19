@@ -4,7 +4,7 @@
 
 ## The energy budget
 
-Take an open, fixed-site, fixed-charge chain. The [Hamiltonian components](chains.py) are inherited from LAW-0330. T is hopping, V electric energy after Gauss elimination and M staggered occupancy. HU(1) uses half filling with the alternating background of the parent. For SU(2) keep the null space of total color Casimir, check invariance of T,V,M and keep this space fixed during strain. In the joint system use their tensor sum, with no direct color to electric conversion. Length L is the physical span divided by its reference value. Site spacing is $\sqrt2 L/n$ in chain units. Use radians and $\hbar=k_B=1$. The input is
+Take an open, fixed-site, fixed-charge chain. The [Hamiltonian components](chains.py) are inherited from LAW-0330. T is hopping, V electric energy after Gauss elimination and M staggered occupancy. The U(1) chain uses half filling with the alternating background of the parent. For SU(2) keep the null space of total color Casimir, check invariance of T,V,M and keep this space fixed during strain. In the joint system use their tensor sum, with no direct color to electric conversion. Length L is the physical span divided by its reference value. Site spacing is $\sqrt2 L/n$ in chain units. Use radians and $\hbar=k_B=1$. The input is
 
 $$H(L)=T/L+LV+mM,\qquad E(L)=U(S,L)+\Lambda L+D/L+B.$$
 

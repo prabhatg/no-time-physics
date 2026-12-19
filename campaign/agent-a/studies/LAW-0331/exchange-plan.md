@@ -1,6 +1,6 @@
 # Thermal switch after the 648-case search
 
-One discovered case has both positive isolated isentropic curvatures and negative shared curvature at n=6, β=.25, masses 1 and .75. Freeze the sign forecast that this survives at β=.255 and that the joint curvature returns positive by β=.30, same masses and supports recalibrated to equilibrium each time. Independently verify both shared and separated curvatures using finite changes of length and fixed entropy. Keep the original discovery point separate. 
+One discovered case has both positive isolated isentropic curvatures and negative shared curvature at n=6, β=.25, masses 1 and .75. Freeze the sign forecast that this survives at β=.255 and that the joint curvature returns positive by β=.30, same masses and supports recalibrated to equilibrium each time. Independently verify both shared and separated curvatures using finite changes of length and fixed entropy. Keep the original discovery point separate.
 
 For the discovery point supply inertia I=1 and a heat relaxation time τ=2. With s the entropy transferred, let the mean potential be K_sep x²/2+g x s+h s²/2, g=T(z1−z2), h=T(1/C1+1/C2) at the common temperature T, x=L−1. Test the growing solution of the positive-inertia open mechanical response and the passive energy balance. A force measurement at ωτ=1 should recover half the stiffness loss in the out-of-phase component. Use a numerical integration of the first law for the response, test zero conductance and a hidden rest offset. This is a constitutive extension. No autonomous gravity claim.
 
