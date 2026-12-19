@@ -56,7 +56,7 @@ theorem insertion (c : ℝ) (hc : 0 < c) (es : List ℝ) (he : ∀ e ∈ es, 0 �
     have h := he e (by simp)
     have hu : 0 < e+c := by linarith
     rw [slots,ih (fun a ha => he a (by simp [ha]))]
-    have eq : 1/(e+c) + e/(e+c)*(1/c) = (c+e)/((e+c)*c) := by field_simp;ring
+    have eq : 1/(e+c) + e/(e+c)*(1/c) = (c+e)/((e+c)*c) := by field_simp
     rw [eq,add_comm c e,← div_div,div_self hu.ne']
 
 theorem bothSides (c d : ℝ) (hc : 0 < c) (hd : 0 < d) (es fs : List ℝ)
@@ -134,3 +134,55 @@ end Flux
 #print axioms Flux.boost
 #print axioms Flux.clock
 #print axioms Flux.ruler
+namespace Layer
+-- A chain is witnessed by the number of strict steps. Strict transitivity
+-- is not needed for the final-step argument.
+variable {α : Type*} (r : α → α → Prop) (root : α)
+inductive Reach : α → ℕ → Prop
+| start : Reach root 0
+| step {x y n} : Reach x n → r x y → Reach y (n+1)
+
+def Longest (x : α) (n : ℕ) : Prop :=
+  Reach r root x n ∧ ∀ m, Reach r root x m → m ≤ n
+
+theorem strict {x y : α} {n m : ℕ} (a : Longest r root x n)
+    (b : Longest r root y m) (e : r x y) : n < m :=
+  b.2 (n+1) (Reach.step a.1 e)
+
+theorem antichain {x y : α} {n : ℕ} (a : Longest r root x n)
+    (b : Longest r root y n) : ¬ r x y ∧ ¬ r y x := by
+  exact ⟨fun e => Nat.lt_irrefl n (strict r root a b e),fun e => Nat.lt_irrefl n (strict r root b a e)⟩
+
+-- Moving d from source to target decreases oriented flux by d.
+
+theorem localGauss (o i f x y d : ℤ) :
+    (o+(f-d)-(x-d)=o+f-x) ∧ (i-(f-d)-(y+d)=i-f-y) ∧
+    x-d+(y+d)=x+y := by omega
+
+theorem anyEvent (v u w : α) [DecidableEq α] (outflow charge d : ℤ) :
+    (outflow - (if v=u then d else 0) + (if v=w then d else 0))
+    -(charge - (if v=u then d else 0) + (if v=w then d else 0)) =
+    outflow-charge := by ring
+
+theorem pairWork (a m q : ℝ) (res : a*(q-1/2)=2*m) :
+    a*q^2/2 = a*(q-1)^2/2 + m + m := by linarith
+theorem twoSite : (4:ℝ)*1^2/2 = 4*(1-1)^2/2+1+1 := by norm_num
+theorem localBlock (a b u : ℝ) (comm : a*u=u*b) (hne : a ≠ b) : u=0 := by
+  have h : (a-b)*u=0 := by linarith
+  exact (mul_eq_zero.mp h).resolve_left (sub_ne_zero.mpr hne)
+theorem degenerate (m f h : ℝ) (hf : f=h+2*m) (u v : ℝ) (norm : u^2+v^2=1) :
+    u^2*f+v^2*(h+2*m)=f := by rw [← hf,← add_mul,norm,one_mul]
+theorem adjoint (u v t : ℝ) (n : u^2+v^2=1) :
+    (t*u)^2+(t*v)^2=t^2 := by rw [mul_pow,mul_pow,← mul_add,n,mul_one]
+theorem noise (p : ℝ) : p*(1-p) = 1/4-(p-1/2)^2 := by ring
+end Layer
+#print axioms Layer.strict
+#print axioms Layer.antichain
+#print axioms Layer.localGauss
+#print axioms Layer.anyEvent
+#print axioms Layer.pairWork
+#print axioms Layer.twoSite
+#print axioms Layer.localBlock
+#print axioms Layer.degenerate
+#print axioms Layer.adjoint
+#print axioms Layer.noise
