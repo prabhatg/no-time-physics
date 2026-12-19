@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="346" font-family="sans-serif" fill="#123247"><rect width="100%" height="100%" fill="#f8fafc"/>
+<text x="24" y="32" font-size="20">Blind tensor interval by number of scales</text>
+<text x="506" y="32" font-size="20">Fourth response at larger exterior size</text>
+<text x="24" y="60" font-size="14">Absolute error allowance 0.00001 per input</text>
+<text x="506" y="60" font-size="14">Mean relative transfer error and 95% interval</text>
+<path d="M70 85L70 260" stroke="#cedae0" stroke-width="1"/>
+<text x="61" y="283" font-size="14">0.0</text>
+<path d="M142 85L142 260" stroke="#cedae0" stroke-width="1"/>
+<text x="133" y="283" font-size="14">0.2</text>
+<path d="M214 85L214 260" stroke="#cedae0" stroke-width="1"/>
+<text x="205" y="283" font-size="14">0.4</text>
+<path d="M286 85L286 260" stroke="#cedae0" stroke-width="1"/>
+<text x="277" y="283" font-size="14">0.6</text>
+<path d="M358 85L358 260" stroke="#cedae0" stroke-width="1"/>
+<text x="349" y="283" font-size="14">0.8</text>
+<path d="M430 85L430 260" stroke="#cedae0" stroke-width="1"/>
+<text x="421" y="283" font-size="14">1.0</text>
+<path d="M352.85714285714283 85L352.85714285714283 260" stroke="#ba4b28" stroke-width="2"/>
+<text x="32" y="107" font-size="14">3</text>
+<path d="M113.89310134683244 102L419.660267817013 102" stroke="#006c64" stroke-width="7"/>
+<text x="32" y="153" font-size="14">4</text>
+<path d="M264.55000853774527 148L383.011409560875 148" stroke="#006c64" stroke-width="7"/>
+<text x="32" y="199" font-size="14">5</text>
+<path d="M331.5043432311084 194L362.5266142662961 194" stroke="#006c64" stroke-width="7"/>
+<text x="32" y="245" font-size="14">6</text>
+<path d="M349.6636432192002 240L354.78956685878853 240" stroke="#006c64" stroke-width="7"/>
+<text x="24" y="317" font-size="14">Orange line shows the hidden value 11/14.</text>
+<text x="506" y="267" font-size="14">0.25</text>
+<path d="M554 262L908 262" stroke="#ba4b28" stroke-width="2"/>
+<text x="506" y="238" font-size="14">0.30</text>
+<path d="M554 233L908 233" stroke="#cedae0" stroke-width="1"/>
+<text x="506" y="209" font-size="14">0.35</text>
+<path d="M554 204L908 204" stroke="#cedae0" stroke-width="1"/>
+<text x="506" y="180" font-size="14">0.40</text>
+<path d="M554 175L908 175" stroke="#cedae0" stroke-width="1"/>
+<text x="506" y="151" font-size="14">0.45</text>
+<path d="M554 146L908 146" stroke="#cedae0" stroke-width="1"/>
+<text x="506" y="122" font-size="14">0.50</text>
+<path d="M554 117L908 117" stroke="#cedae0" stroke-width="1"/>
+<text x="506" y="93" font-size="14">0.55</text>
+<path d="M554 88L908 88" stroke="#cedae0" stroke-width="1"/>
+<path d="M612 123.8474191274058L612 164.9107136861642" stroke="#006c64" stroke-width="3"/>
+<circle cx="612" cy="144.379066406785" r="4" fill="#006c64"/>
+<text x="583" y="287" font-size="14">2 times</text>
+<text x="621" y="149.379066406785" font-size="14">0.453</text>
+<path d="M730 184.96090255733833L730 221.44561089741666" stroke="#006c64" stroke-width="3"/>
+<circle cx="730" cy="203.2032567273775" r="4" fill="#006c64"/>
+<text x="701" y="287" font-size="14">4 times</text>
+<text x="739" y="208.2032567273775" font-size="14">0.351</text>
+<path d="M848 211.77646256246638L848 240.45920357199364" stroke="#006c64" stroke-width="3"/>
+<circle cx="848" cy="226.11783306723" r="4" fill="#006c64"/>
+<text x="819" y="287" font-size="14">8 times</text>
+<text x="857" y="231.11783306723" font-size="14">0.312</text>
+<text x="506" y="317" font-size="14">Orange line marks the 0.25 error threshold.</text>
+</svg>

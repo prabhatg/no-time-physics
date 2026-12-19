@@ -168,3 +168,14 @@ At LAW-0320 the nonlocal length proposed in #681 was uncalibrated. LAW-0321 sets
 |Reject at this resolution|[The restricted algebra](studies/LAW-0333/clock.md) suffices to predict the fourth field to .25. Actual .329 and .325 at the two cutoffs.|Demonstrate convergence at fixed bandwidth, including the projection of the displacements.|
 |Carry conditionally|[Two calibrated profiles](studies/LAW-0333/geometry.md) with constant parameters give a normalized ΔT above μ²/40 throughout 0 < μ ≤ 2. Tracking the count density removes the difference.|Hold out a second species and test stress exchange. Variable couplings in flat space can duplicate the entire curve.|
 |Reject as identification|Pair marginals determine singlet balance. A bounded invariant three-orbital correlation gives a 1.955-fold mean change at the primary threshold.|Measure triple transition strengths, then a nonlinear response that tests higher moments.|
+
+## LAW-0334 · Unit field, optical response and late vacuum
+
+|Status|Prediction or exclusion|Discriminator|
+|---|---|---|
+|Adopt as a postulate|[Count proportional to proper volume](studies/LAW-0334/count.md) separates the two geometries locally with one common scale. Constant λρ then stays constant.|Test on unlabeled interiors with independently read clocks and rods.|
+|Exclude specified unscreened benchmark|[Nonuniversal field](studies/LAW-0334/field.md) gives γ−1 ≈ −1.28×10⁻⁴, Ti/Pt η ≈ 8.76×10⁻⁸ at d=.001. Pure frame rewriting changes no readings.|Vary matching and source composition. The weakly coupled and universal cases remain.|
+|Carry conditionally|[Stress filters](studies/LAW-0334/tensor.md) preclude zero massless tensor in the blind data under the stated positive spectral and contact assumptions.|Add a longer wavelength and independently constrain higher derivatives.|
+|Reject at these sizes|[Clock universality](studies/LAW-0334/ir.md) misses 5% even with infrared fitting. The fourth error falls but remains .312. Area slopes fail rank stability.|Improve the vacuum and spatial regulator jointly.|
+|Refute the named pure count-driven model|LAW-0332 zero-drift A=.7 gives 0/4096 twice. The .01 case gives χ² above 91,000 per [review #707](https://github.com/prabhatg/no-time-physics/pull/707).|Keep this version closed.|
+|Retire a noise preference|[LAW-0334](studies/LAW-0334/sky.md) favors A=0 for the late linear alternative even with unbinned Pantheon+ covariance.|Require a new conserved source before further fitting.|

@@ -25,6 +25,9 @@ done
 echo 'Z3 19 UNSAT and 13 SAT with ground witnesses passed'
 python bound.py | diff -u bound.log -
 python cross.py | diff -u cross.log -
+cp figure.py bound.py blind.dat ir.dat "$d/"
+(cd "$d";python figure.py)
+cmp results.svg "$d/results.svg"
 echo 'Sealed data, exact bounds and countermodels passed'
 if [[ -n "${MAIN_REPLAY:-}" ]]; then
  while read -r f;do cmp "$f" "$MAIN_REPLAY/$f";done < main.inputs
