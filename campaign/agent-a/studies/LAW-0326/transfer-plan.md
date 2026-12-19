@@ -1,0 +1,3 @@
+# Secondary discriminator
+
+After finding near-clock fitted AICs within one unit, freeze a fresh radial-transfer challenge. Train one coefficient per candidate on clock.py near preparations at 6. Predict 8192 new independent trials split between transported and removed, at 12 and 24, half reporting, seed 32694. Normalize by the no-click rate at each radius, hold common prior slope and gravity conversion unchanged. Compare conditional log likelihood per row, sum each pair before computing SE, require a 5 SE preference. Generate from spherical GR as before. An old rule with a new free function of radius or a fundamental metric can still imitate it. This tests experimental design only.

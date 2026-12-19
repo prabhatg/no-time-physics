@@ -89,3 +89,17 @@ Independent hot and cold preparations, the uniform heavy chains and the separate
 | Cutoff | Multiply both SJ thresholds by (F₁F₂) to power −.0340366 from one flat k=2, n=800 calibration, log jitter ±.02 | Geometric −.25 exponent failed. Label supplied F separately from estimated ranks |
 | Fermions | One proper circle, antiperiodic, N=1+A cos(4πx). Smooth .2 cos(2πx) pointer costs .04π | Unit velocity, lapse model, physical cutoff and vacuum subtraction. Static stiffness 6 only |
 | Interactions | Open U(1), SU(2), unit coupling, length √2, bare mass .3. R from calibrated hopping response, W from electric derivative | An extra energy scale, meter purity and an additive write law required |
+
+## LAW-0326 · Stress, area and readout calibration
+
+[Report](studies/LAW-0326/README.md) · [Stress](studies/LAW-0326/response.md) · [Radius](studies/LAW-0326/radial.md) · [Chains](studies/LAW-0326/matter.md)
+
+| Model | Input | Status |
+|---|---|---|
+| Reciprocal kernel | Static equal transverse stresses, complete symmetric response incl. self terms, common coupling | Required for sharp 1/3 bound. Oriented chain and cross-only cases evade |
+| Detector | g=.04, hopping .25, supplied support coefficient and two phases | Autonomous exchange only within runs. Remote instantaneous extension fails causality |
+| Saturation | b=3, b=4 rival | Both share linear response. Operator bound requires positive offset on interacting chains |
+| Gravity | Spherical Einstein–Maxwell, advanced grid, initial φ, boundary mass 1, ΔM=.1 per net record in Killing units | Radial constraint and energy source imposed. Neither follows from unlabeled order |
+| Ticks | 500 mean incident ticks per unit exposure, half efficiency, radii 6,12,24 | Slope refit confined to training radius, 2% calibration bias larger than distance signal |
+| Curvature and stress | Supplied sprinkling intensity 4000, thinning .01,.02,.05, null axes and SJ taper | Insufficient curvature precision. Previous .0340366 exponent remains a calibrated match |
+| Matter | Open unit coupling, length √2 and mass .3 for pressure. Separate zero-bare-mass series | Singlet gap conversion .01 supplied. Prior 16–22 points from #691 |
