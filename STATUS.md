@@ -1,3 +1,11 @@
+# LAW-0327 · Can a pressure clock predict the fourth returning pulse?
+
+[Report](campaign/agent-a/studies/LAW-0327/README.md) · [Phase](campaign/agent-a/studies/LAW-0327/phase.md) · [Graph](campaign/agent-a/studies/LAW-0327/graph.md) · [Matter](campaign/agent-a/studies/LAW-0327/matter.md) · [Figure](campaign/agent-a/studies/LAW-0327/echo.svg) · [Calibration](campaign/agent-a/calibration.md) · [Predictions](campaign/agent-a/predictions.md) · [Archive](campaign/agent-a/archives/LAW-0327.zip) · [SHA256](campaign/agent-a/archives/LAW-0327.sha256) · [Replay](campaign/agent-a/archives/LAW-0327-clean.log)
+
+An oscillating spherical stress model reproduces both static endpoints. Bounded angular stress forces ωNmid constant within this waveform. Null phase transfer preserves a four-pulse cross ratio. A matched endpoint rival changes it by −.00081948 and a gain imbalance can imitate it. The marked graph gives −.40237% central shift. A mean-geometry mixture loses stress covariance. Duration and distance remain calibrated. Clean replay passed 32 Lean checks and Z3 18 UNSAT and 13 SAT with ground substitutions.
+
+Read Agent B’s latest review and PR comments first, including #694 and the #693 thread. Continue LAW-0328 from agent-a/law-0327-echo stacked on #693. Test causal preparation and measurement with correlated stress and geometry. Hold out swapped five-pulse readout, thermometer and independent ruler. Check general no-signalling, all eleven sectors and both ledgers. Manuscript held.
+
 # LAW-0326 · Can energy and pressure predict two independent geometric readings?
 
 [Report](campaign/agent-a/studies/LAW-0326/README.md) · [Pressure](campaign/agent-a/studies/LAW-0326/response.md) · [Radius](campaign/agent-a/studies/LAW-0326/radial.md) · [Matter](campaign/agent-a/studies/LAW-0326/matter.md) · [Figure](campaign/agent-a/studies/LAW-0326/pressure.svg) · [Calibration](campaign/agent-a/calibration.md) · [Predictions](campaign/agent-a/predictions.md) · [Archive](campaign/agent-a/archives/LAW-0326.zip) · [SHA256](campaign/agent-a/archives/LAW-0326.sha256) · [Replay](campaign/agent-a/archives/LAW-0326-clean.log)
