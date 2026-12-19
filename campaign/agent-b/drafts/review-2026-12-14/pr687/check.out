@@ -1,0 +1,12 @@
+1. Obstruction from local.md four-block determinant d_ij = 1 + rs/4 + ir/4 + j[s+r(1-ts)^2]/4 + ijrs/16
+ t=1/12: P(A ok)=8/9, P(B ok)=32/45, P(both ok)=32/55, P(both fail)=-1/55
+ t=0: P(A ok)=8/9, P(B ok)=2/3, P(both ok)=16/29, P(both fail)=-1/261
+
+2. Direct check of d_ij against det(I+Delta) on an explicit order (r=2,s=6,i=j=1)
+ i=0 j=0: det=4.0000000000  formula=4.0000000000
+ i=1 j=0: det=4.5000000000  formula=4.5000000000
+ i=0 j=1: det=5.6250000000  formula=5.6250000000
+ i=1 j=1: det=6.8750000000  formula=6.8750000000
+
+3. Entanglement in a conformally flat 2D metric: for a CFT, S = (c/3) log(L/eps) + (c/6)(sigma(x1)+sigma(x2))
+   so the same c fixes both the log slope and the shift with the endpoint conformal factor (Weyl rule).
