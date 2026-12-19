@@ -1,0 +1,42 @@
+<svg width="960" height="455" viewBox="0 0 960 455" xmlns="http://www.w3.org/2000/svg" font-family="DejaVu Sans,sans-serif" fill="#162a41">
+<title>Two orders with identical interval counts and different propagation</title>
+<rect width="960" height="455" rx="10" fill="#f7f9fc"/>
+<text x="38" y="43" font-weight="bold" font-size="23">A massive field distinguishes these two orders</text>
+<text x="38" y="73" font-size="15">Read upward. Each diagram shows all nine relations, including transitive ones.</text>
+<path d="M480 104V380" stroke="#ced5df"/>
+<text x="240" y="120" font-size="18" text-anchor="middle" fill="#217368" font-weight="bold">A   •   No four-event chain</text>
+<path d="M132 322 L183 270" stroke="#95a4b6" stroke-width="2"/>
+<path d="M132 322 L140 166" stroke="#95a4b6" stroke-width="2"/>
+<path d="M132 322 L272 218" stroke="#95a4b6" stroke-width="2"/>
+<path d="M132 322 L358 166" stroke="#95a4b6" stroke-width="2"/>
+<path d="M183 270 L140 166" stroke="#217368" stroke-width="4"/>
+<path d="M183 270 L358 166" stroke="#95a4b6" stroke-width="2"/>
+<path d="M335 322 L272 218" stroke="#217368" stroke-width="4"/>
+<path d="M335 322 L358 166" stroke="#95a4b6" stroke-width="2"/>
+<path d="M272 218 L358 166" stroke="#95a4b6" stroke-width="2"/>
+<circle cx="132" cy="322" r="14" fill="#217368"/><text x="132" y="327" fill="white" text-anchor="middle" font-size="14">0</text>
+<circle cx="183" cy="270" r="14" fill="#217368"/><text x="183" y="275" fill="white" text-anchor="middle" font-size="14">1</text>
+<circle cx="140" cy="166" r="14" fill="#217368"/><text x="140" y="171" fill="white" text-anchor="middle" font-size="14">2</text>
+<circle cx="335" cy="322" r="14" fill="#217368"/><text x="335" y="327" fill="white" text-anchor="middle" font-size="14">3</text>
+<circle cx="272" cy="218" r="14" fill="#217368"/><text x="272" y="223" fill="white" text-anchor="middle" font-size="14">4</text>
+<circle cx="358" cy="166" r="14" fill="#217368"/><text x="358" y="171" fill="white" text-anchor="middle" font-size="14">5</text>
+<text x="240" y="376" font-size="17" text-anchor="middle" fill="#217368" font-weight="bold">Retarded amplitude   0.28009259</text>
+<text x="720" y="120" font-size="18" text-anchor="middle" fill="#ac441c" font-weight="bold">B   •   One four-event chain</text>
+<path d="M612 322 L663 270" stroke="#95a4b6" stroke-width="2"/>
+<path d="M612 322 L620 166" stroke="#95a4b6" stroke-width="2"/>
+<path d="M612 322 L752 218" stroke="#95a4b6" stroke-width="2"/>
+<path d="M612 322 L838 166" stroke="#95a4b6" stroke-width="2"/>
+<path d="M663 270 L752 218" stroke="#ac441c" stroke-width="4"/>
+<path d="M663 270 L838 166" stroke="#95a4b6" stroke-width="2"/>
+<path d="M815 322 L620 166" stroke="#ac441c" stroke-width="4"/>
+<path d="M815 322 L838 166" stroke="#95a4b6" stroke-width="2"/>
+<path d="M752 218 L838 166" stroke="#95a4b6" stroke-width="2"/>
+<circle cx="612" cy="322" r="14" fill="#ac441c"/><text x="612" y="327" fill="white" text-anchor="middle" font-size="14">0</text>
+<circle cx="663" cy="270" r="14" fill="#ac441c"/><text x="663" y="275" fill="white" text-anchor="middle" font-size="14">1</text>
+<circle cx="620" cy="166" r="14" fill="#ac441c"/><text x="620" y="171" fill="white" text-anchor="middle" font-size="14">2</text>
+<circle cx="815" cy="322" r="14" fill="#ac441c"/><text x="815" y="327" fill="white" text-anchor="middle" font-size="14">3</text>
+<circle cx="752" cy="218" r="14" fill="#ac441c"/><text x="752" y="223" fill="white" text-anchor="middle" font-size="14">4</text>
+<circle cx="838" cy="166" r="14" fill="#ac441c"/><text x="838" y="171" fill="white" text-anchor="middle" font-size="14">5</text>
+<text x="720" y="376" font-size="17" text-anchor="middle" fill="#ac441c" font-weight="bold">Retarded amplitude   0.28011671</text>
+<text x="480" y="413" font-size="14" text-anchor="middle">Six empty intervals, two with one interior event and one with two in each order.</text>
+<text x="480" y="436" font-size="13" text-anchor="middle">Colored lines change partners. Amplitudes use five parallel events per vertex, m = 1 and density 30.</text></svg>

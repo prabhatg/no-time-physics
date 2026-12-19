@@ -90,17 +90,16 @@ def pair():
     print('reference transmission baseline, on, difference',fmt(X[(X[:,0]==1)&(X[:,1]==5)&(X[:,2]==0)&(X[:,3]==1)][0,4:7]))
     save('orders.dat',X)
     x=-1/60
-    mismatches=0;signs=[]
+    signs=[]
     for _ in range(200):
         Ds=[adj(rng.permutation(5)) for i in range(6)]
-        U,V=[decorate(c,Ds) for c in (M,N)]
-        mismatches+=hist(U)!=hist(V)
-        diff=[response(layers(c,1,1),1,30)[0,-1] for c in (U,V)]
+        U=decorate(M,Ds)
+        baseline=response(layers(U,1,1),1,30)[0,-1]
         a,b,c,d,e,f=[x*solve(np.eye(5)-x*D,np.ones(5)).sum() for D in Ds]
         # physical receiver and sender labels follow the degree correspondence
         order=[0,1,5,3,2,4]
         V=decorate(N,[Ds[i] for i in np.argsort(order)])
-        delta=response(layers(V,1,1),1,30)[0,-1]-diff[0]
+        delta=response(layers(V,1,1),1,30)[0,-1]-baseline
         assert abs(delta-((1+a)*b-d)*((1+f)*e-c)/2)<1e-12
         signs.append([hist(U)==hist(V),delta])
     print('unequal modules, histogram matches, min max',int(sum(t[0] for t in signs)),fmt([min(t[1] for t in signs),max(t[1] for t in signs)]))
