@@ -1,0 +1,17 @@
+; benchmark generated from python API
+(set-info :status unknown)
+(declare-fun J2 () Int)
+(declare-fun L2 () Int)
+(declare-fun J3 () Int)
+(declare-fun L3 () Int)
+(declare-fun J1 () Int)
+(declare-fun L1 () Int)
+(declare-fun J0 () Int)
+(declare-fun L0 () Int)
+(assert
+ (let ((?x41 (- (+ (- L3 L2) J2) J3)))
+(let ((?x47 (- (+ (- L2 L1) J1) J2)))
+(let ((?x39 (- (+ (- L1 L0) J0) J1)))
+(let ((?x95 (- (+ (- L0 L3) J3) J0)))
+(or (and (distinct ?x95 (- (- L0 J0) (- L3 J3))) true) (and (distinct ?x39 (- (- L1 J1) (- L0 J0))) true) (and (distinct ?x47 (- (- L2 J2) (- L1 J1))) true) (and (distinct ?x41 (- (- L3 J3) (- L2 J2))) true)))))))
+(check-sat)
