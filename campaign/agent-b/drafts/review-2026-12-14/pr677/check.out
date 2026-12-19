@@ -1,0 +1,23 @@
+== 1. Subdivision rule K = kappa/sqrt(V_i V_j) is the canonical cell normalisation of a first-order operator ==
+  ring n=64 trial 0 volume rule: low |E| [0.     0.1563 0.1571 0.3065]  continuum [0.     0.1571 0.3142 0.4712]
+  ring n=64 trial 0   link rule: low |E| [0.0111 0.121  0.142  0.2122]  continuum [0.     0.1571 0.3142 0.4712]
+  ring n=256 trial 0 volume rule: low |E| [0.     0.157  0.1571 0.3138]  continuum [0.     0.1571 0.3142 0.4712]
+  ring n=256 trial 0   link rule: low |E| [0.0003 0.0074 0.044  0.1767]  continuum [0.     0.1571 0.3142 0.4712]
+  ring n=64 trial 1 volume rule: low |E| [0.     0.156  0.1574 0.3076]  continuum [0.     0.1571 0.3142 0.4712]
+  ring n=64 trial 1   link rule: low |E| [0.0014 0.0648 0.1188 0.1961]  continuum [0.     0.1571 0.3142 0.4712]
+  ring n=256 trial 1 volume rule: low |E| [0.     0.1569 0.1572 0.3138]  continuum [0.     0.1571 0.3142 0.4712]
+  ring n=256 trial 1   link rule: low |E| [0.002  0.0588 0.0943 0.1757]  continuum [0.     0.1571 0.3142 0.4712]
+  -> with 1/sqrt(V_i V_j) the low modes follow 2 pi k/C on irregular rings; with 1/link-length they do not.
+     This is the standard rescaling psi_i = sqrt(V_i) phi(x_i) of a field on cells of volume V_i.
+
+== 2. Equal-count clock control ==
+  N = rho * T * C on a cylinder, so equal N with circumferences C and 2C means durations T and T/2:
+  relative duration difference 1 - 1/2 = 0.5 (A: 0.5068 +/- 0.0031 from counts and width; 0.5002 +/- 0.0086 clocks)
+
+== 3. Super-renormalisability: what refinement must leave fixed ==
+  spacing a=1.0   : e^2 a = 1.0    (dimensionless coupling -> 0); mass counterterm e^2 a/8 = 0.12500
+  spacing a=0.5   : e^2 a = 0.5    (dimensionless coupling -> 0); mass counterterm e^2 a/8 = 0.06250
+  spacing a=0.25  : e^2 a = 0.25   (dimensionless coupling -> 0); mass counterterm e^2 a/8 = 0.03125
+  spacing a=0.125 : e^2 a = 0.125  (dimensionless coupling -> 0); mass counterterm e^2 a/8 = 0.01562
+  -> in the Schwinger model only the mass needs the e^2 a/8 shift; holding m and e fixed in count units,
+     the spectrum must become independent of refinement. That is the cleanest test of LAW-0320.
