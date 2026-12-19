@@ -34,3 +34,8 @@
 'Exchange.massTrend' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Exchange.weightTwin' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Exchange.susceptibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exchange.pairedOdds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exchange.interventionOdds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exchange.treeCopies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exchange.forestLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exchange.commonHeating' depends on axioms: [propext, Classical.choice, Quot.sound]

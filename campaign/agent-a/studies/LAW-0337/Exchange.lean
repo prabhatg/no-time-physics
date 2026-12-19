@@ -200,3 +200,36 @@ end Exchange
 #print axioms Exchange.massTrend
 #print axioms Exchange.weightTwin
 #print axioms Exchange.susceptibility
+
+namespace Exchange
+noncomputable section
+variable (u v a b x y : ℝ)
+
+/-- A common geometry weight cancels in conditional cell odds. -/
+theorem pairedOdds (hu : u ≠ 0) (hv : v ≠ 0) (hb : b ≠ 0) :
+    (u * a / v) / (u * b / v) = a / b := by field_simp; ring
+
+/-- Without equal base weights the before/after odds ratio still cancels them. -/
+theorem interventionOdds (hu : u ≠ 0) (hv : v ≠ 0) (hb : b ≠ 0) :
+    ((u * a) / (v * b)) / (u / v) = a / b := by field_simp; ring
+
+theorem treeCopies (n : ℕ) (ha : a*a = 1/4) (hb : b*b = 1/6) :
+    (a/b)^(2*n) = (3/2 : ℝ)^n := by
+  rw [pow_mul, div_pow, sq, sq, ha, hb]
+  norm_num
+
+/-- x and y are total nonforest weights before and after a field is added. -/
+theorem forestLower (hu : 0 < u) (hy : 0 ≤ y) (h : 2*y ≤ x) :
+    2*u / (2*u+x) ≤ u / (u+y) := by
+  apply (div_le_div_iff₀ (by linarith) (by linarith)).mpr
+  nlinarith [mul_le_mul_of_nonneg_left h hu.le]
+
+theorem commonHeating (hu : u ≠ 0) (hv : v ≠ 0) (h : x*v = y*u) :
+    a * (x/u) = a * (y/v) := by rw [(div_eq_div_iff hu hv).mpr h]
+end
+end Exchange
+#print axioms Exchange.pairedOdds
+#print axioms Exchange.interventionOdds
+#print axioms Exchange.treeCopies
+#print axioms Exchange.forestLower
+#print axioms Exchange.commonHeating

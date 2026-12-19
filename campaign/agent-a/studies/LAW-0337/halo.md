@@ -52,3 +52,15 @@ Replay with python-flint, NumPy and SciPy.
 python -B halo.py > halo.log
 python -B halo_growth.py > halo_growth.log
 ```
+
+## Independent physical review and species dependence
+
+A second calculation [kinetic.py](kinetic.py) uses the same expansion and linear equation, with a velocity Fourier moment hierarchy in place of the displacement integral. Factor out the homogeneous Gaussian and expand the residual in $z=p a^2 E$, with p the conjugate momentum coordinate scaled by the spatial wave number, $E=H/H_0$, $h=a^4E^2$ and $d=q^2D$. With prime denoting log-scale differentiation and $J'=a^4/\sqrt h$, the coefficients obey
+
+$$c'_j=(j+1)c_{j+1}-(2dJ/h)c_{j-1}-jh'c_j/(2h)+\delta_{j1}3\Omega_m a c_0/(2h).$$
+
+Start $c_0=c_1=1$ and the rest zero, truncating beyond 12,20,32,48 terms. [Results](kinetic.log) give .17645617 at the two respective ceilings and .8047802 or .8899633 at 10 GeV, within .000003 of the fine integral. This corroborates the solver. The value at the ceilings is **one** prediction because substitution gives $d=q^2(v/c)^2/(6H_0T_E)$ at either ceiling. For a horizon $\eta/m$ the whole transport model depends on $m/(\eta g^{4/11})$. Ten times the mass with ten times the horizon has the same transfer. A mass determination requires separate evidence for that horizon.
+
+If each of N copies induces the same area coefficient, $g$ becomes $Ng$, the inverse spacing in Planck units becomes $3.398\sqrt N$ or $4.292\sqrt N$, and every tabulated mass threshold grows as $N^{4/11}$. The .001c A through 550 km/s B energy screens after formation become 94.3–155.6 GeV at N=100 and 100.8–166.3 GeV at N=120. The corresponding 90% linear power screens are 43.8–51.9 and 46.8–55.5 GeV. Do not identify this N with the two-dimensional graph field count.
+
+There is an explicit risk in counting polarizations. In a four-dimensional covariant proper-time example, measure the Einstein heat-kernel coefficient in units of a minimal real scalar. The signed curvature terms of [Solodukhin §§3.1–3.4](https://arxiv.org/pdf/1502.03758) give $1-6\xi$ for a real scalar, $-4(1-6/4)=2$ for a Dirac field and $4-6-2=-4$ for a gauge-fixed Maxwell field including ghosts. For the vector the two propagating modes alone would give +2. The surface contribution is essential. [Donnelly and Wall](https://arxiv.org/abs/1506.05792) relate the contact term to the electric flux edge modes in their regulated entropy calculation. These are scheme-specific coefficients of a curvature divergence. They do not measure entropy on the causal orders. Even one vector with two Dirac fields cancels in this example. An absolute area calibration for these fields on the same order regulator, with physical boundary algebra and any bare Einstein term specified, remains open.

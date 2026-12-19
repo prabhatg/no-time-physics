@@ -31,7 +31,7 @@ for d in [65536,262144]:
                 rows.append([d,n,q+1,p,*data])
         print('q8 dust, radiation',rows[-17][5:],rows[-1][5:])
 np.savetxt('sources.dat',rows,fmt='%.11g')
-# Relation records for local transverse pairs and independent Poisson marks.
+# Independent time and length marks, nested across drive strengths within each channel.
 rng=np.random.default_rng(337019)
 N=2**18;L=10**8
 margins=np.sort(rng.uniform(-.04,.04,N))
