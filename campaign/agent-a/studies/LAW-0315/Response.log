@@ -25,3 +25,5 @@
 'Response.thinning' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Response.boost' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Response.length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Selection.capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Selection.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]

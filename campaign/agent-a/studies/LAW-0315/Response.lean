@@ -122,3 +122,18 @@ end Response
 #print axioms Response.thinning
 #print axioms Response.boost
 #print axioms Response.length
+
+namespace Selection
+-- The prior is the mixture of the no-pair and rejected posteriors.
+theorem capacity (p a b w : ℝ) (hi : p ≤ 1)
+    (la : -(1/2:ℝ) ≤ a) (ua : a ≤ 1) (lb : -(1/2:ℝ) ≤ b) (ub : b ≤ 1)
+    (mix : w=p*a+(1-p)*b) : |a-w| ≤ (3/2)*(1-p) := by
+  rw [abs_le]
+  constructor
+  · nlinarith [mul_nonneg (sub_nonneg.mpr hi) (show 0 ≤ a-b+3/2 by linarith)]
+  · nlinarith [mul_nonneg (sub_nonneg.mpr hi) (show 0 ≤ b-a+3/2 by linarith)]
+theorem necessary (p a w : ℝ) (h : |a-w| ≤ (3/2)*(1-p)) :
+    p ≤ 1 - 2*|a-w|/3 := by linarith
+end Selection
+#print axioms Selection.capacity
+#print axioms Selection.necessary
