@@ -1,0 +1,12 @@
+1. Sign of the conditional cost slope d(F1-F0)/du = k(2P1-P0) at unit weights, zero mixing (response.md closed form)
+ fundamental: k=0.375 P0=0.8520 P1=0.7311 slope=+0.2288 -> predicted count shift sign -
+ adjoint: k=1.0 P0=0.1192 P1=0.0180 slope=-0.0832 -> predicted count shift sign +
+ Reported shifts: fundamental -0.110833, adjoint +0.0588405. Sign follows the slope (energy per unit volume), not the total cost.
+
+2. Mixed-source statistic D = log Z11 Z00/(Z10 Z01) = -beta (F11-F10-F01+F00): the connected interaction free energy;
+   any source term depending on one source alone cancels exactly (checked symbolically below).
+   F11-F10-F01+F00 = i
+n=40 m2=0.0 mu=1.0: R2=0.1938 coeffs N0..N3=[-0.00328  0.00763  0.00824  0.0086 ] ratio to -N0 coeff: [ 2.    -4.651 -5.022 -5.242] (BD 2D pattern -2,4,-2,0)
+   corr(Gamma, S_BD)= 0.19 corr(Gamma,N0 links)= -0.2308
+n=40 m2=0.5 mu=1.0: R2=0.3796 coeffs N0..N3=[0.01779 0.01081 0.00537 0.0007 ] ratio to -N0 coeff: [2.    1.216 0.604 0.079] (BD 2D pattern -2,4,-2,0)
+   corr(Gamma, S_BD)= -0.0904 corr(Gamma,N0 links)= 0.5096
