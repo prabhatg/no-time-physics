@@ -1,0 +1,18 @@
+== 1. Swerve rule: shell (tau/2,tau], invariant volume t^3 dt sinh^2 r dr dOmega
+ E[t]/tau = 0.826666666667  62/75 = 0.826666666667
+ count coefficient 4pi*int t^3 = 2.94524311274  = 3a/(tau/l)^4 with a=5pi/16: 2.94524311274
+ a=1.0e+6: E[Y^2] numeric 9.027691054e-5  Gamma(5/3) a^(-2/3) 9.02745293e-5
+ a=1.0e+12: E[Y^2] numeric 9.027452953e-9  Gamma(5/3) a^(-2/3) 9.02745293e-9
+== 2. Absolute rates, k = m^3 Gamma(5/3) a^(-2/3) / (6*62/75), tau=1/m
+ proton: k_A 6.23e-54  k_B 3.34e-54 GeV^3
+ electron: k_A 1.99e-72  k_B 1.07e-72 GeV^3
+ 100 GeV dark particle: k_A 1.92e-42  k_B 1.03e-42 GeV^3
+ scaling exponent d ln k / d ln m: 5.6666667  (17/3 = 5.6666667 )
+== 3. Free heating of an elementary dark particle over 10 Gyr: v^2 = 6 k t / m^2
+ m=100 GeV: v_rms/c A 0.02353  B 0.01724
+ largest elementary mass with v_rms < 1e-3 c (halo scale), length A: 17.9 GeV
+ largest elementary mass with v_rms < 1e-3 c (halo scale), length B: 21.2 GeV
+ largest elementary mass with v_rms < 1.8e-3 c (about 550 km/s, escape speed), length A: 24.6 GeV
+ largest elementary mass with v_rms < 1.8e-3 c (about 550 km/s, escape speed), length B: 29.2 GeV
+== 4. Whole-object rule for a 1 kg body (5.61e26 GeV), Compton horizon
+ k = 3.38e+98 GeV^3; v_rms after 1 s = 9.89e+34 c (whole-object rule cannot hold; composition must be additive)
