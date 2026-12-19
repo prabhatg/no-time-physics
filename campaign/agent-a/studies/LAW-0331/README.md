@@ -11,22 +11,27 @@ R indicates an order count or an instrument record. B identifies supplied backgr
 |Clocks|Weighted transition spectra predict loss of stiffness. Single clocks have poor sensitivity. Switch material.|R counts + B gate|B imposed strain|Yes|
 |Distance|A 1% strain is recovered independently. Cavity noise needs counting subtraction. Vary mark efficiency.|B preparation|R marks + B density|Yes|
 |QFT|The continuum forecast passes. Density sweep resolves no excess. A third derivative requires ordered correlations.|R order + B null coordinates|B detector windows|Yes|
-|Gauge and charge|A fixed-number U(1) chain participates in a thermal sign change. Check larger chains.|B Hamiltonian|B chain spacing|Yes|
+|Gauge and charge|The paired bare spectrum blocks exact exchange at three lengths. Test a mediator.|B Hamiltonian|B chain spacing|Yes|
 |Particles and masses|Mass can restore stiffness. Squared gap errors change with spacing and box. Check volume-first limit.|B energy scale|B box|Yes|
-|Quantum measurement|Gain tolerance and a matched dummy distinguish one phase rival. Test switch-sensitive rivals.|R clicks + B exposure|B supports|Yes|
-|Statistical mechanics|Contact loss equals a weighted variance of spectral slopes. Measure response at a second frequency.|B temperature and relaxation|B common strain|Yes|
-|Strong and nuclear|SU(2) singlet switches jointly with U(1). Its dilation cubic crosses at size-dependent mass. Nuclear binding unchanged.|B gap|B projected chain|Yes|
+|Quantum measurement|One phase rival fails the dummy test. An unmeasured switch curvature still reverses the sign.|R clicks + B exposure|B supports|Yes|
+|Statistical mechanics|The equilibrium loss equals a weighted variance of spectral slopes. Finite-copy and small-strain limits can disagree.|B temperature and relaxation|B common strain|Yes|
+|Strong and nuclear|SU(2) singlet shares a conditional Gibbs response with U(1). Its dilation cubic crosses at size-dependent mass. Nuclear binding unchanged.|B gap|B projected chain|Yes|
 |Dark matter|Another thermal copy changes the predicted stiffness. Best-fit matter fraction stays fixed. No particle identification.|B common temperature|B shared span|Yes|
 
 [Review of the last 50 LAWs](review50.md) · [Hamiltonian and proof](mechanism.md) · [Thermal switch](transfer.md) · [Distance data and cosmology](cosmology.md) · [Order and material controls](controls.md)
 
 ## Main result
 
+**The thermal equilibrium sign change cannot be implemented by the proposed isolated pair in the infinitesimal limit.** [Independent challenges and the reachability calculation](reachability.md) show why. The optimized closed-pair curvature stays at +.139335. All 3,500 bare joint energies are distinct at each of three tested lengths. An exactly bare-energy-conserving switch there cannot transfer heat. The Gibbs predictions below require additional resources.
+
+There is a measurable distinction between a finite-strain reading and local stability. In a two-gap control with 256 pairs the optimal unitary response is +.14056 at strain .001 but −.24147 at .1. Taking the large-system limit before differentiating gives the Gibbs answer. Taking the infinitesimal limit first preserves the initial populations. This test grants unrestricted collective work control.
+
+
 In two thermal sectors sharing a length, let v denote the energy variance and z the logarithmic response of a frozen-weight RMS transition energy to unit strain. Keeping all support energies identical while enabling reversible heat exchange gives
 
 $$K_{\rm sep}-K_{\rm shared}=\beta\frac{v_1v_2}{v_1+v_2}(z_1-z_2)^2.$$
 
-A six-site electric chain and a six-site color singlet each resist strain at β=.25 and masses 1 and .75. Heat exchange changes the joint restoring curvature from +.004266 to −.005172. Only **one of 648** searched combinations had two positive components and a negative shared result. At two new inverse temperatures the signed predictions both passed. The absolute sign depends on the supports. A hidden rest contribution changes it. The stiffness *difference* survives unchanged length-only backgrounds.
+A six-site electric chain and a six-site color singlet each resist strain at β=.25 and masses 1 and .75. Allowing shared Gibbs equilibrium changes the joint restoring curvature from +.004266 to −.005172. Only **one of 648** searched combinations had two positive components and a negative shared result. At two new inverse temperatures the signed predictions both passed. The absolute sign depends on the supports. A hidden rest contribution changes it. The stiffness *difference* survives unchanged length-only backgrounds.
 
 ![Thermal stiffness test](switch.svg)
 
@@ -43,6 +48,8 @@ This is a finite thermodynamic mechanism, compatible with ordinary quantum mecha
 |Self-review after the baseline scores|[Thermal comparison](transfer-plan.md) and then [temperature forecasts](exchange-plan.md). The original search remains exploratory. Finite entropy exchange requires thermalization.|
 |[Packet overlap guard](windows.md) before the draw|No cross-support violations in the realized sample. Also test a narrower guaranteed-spacelike control. [Random triangle](tri.log) fails.|
 |Agent B #702 arrived after the first chain and order tests|[Additional protocol](B-plan.md). Reclassify the triangle as free-field calibration. Compare conditional stochastic expansion with published distances. The input mark variance, cosmological conservation law and earlier universe remain open.|
+
+Independent reviewers of the recovered study saw its code and results. The physical review identified the sparse resonance problem and a switch-dependent support. The distance review reproduced the optimum and challenged the amplitude prior. [The modular certificate](audit.log) and [the copy test](limits.log) address the former. [The prior check](cosmology.md) moves the upper quantile from .07031 to .10979. These follow-ups came after the original scores. A separate review by Agent B of this checkpoint remains open.
 
 ## Broader program
 
@@ -69,8 +76,8 @@ python -m pip install -r requirements.txt
 bash verify.sh
 ~~~
 
-The default recomputes every numerical log and array, validates the [manifest](MANIFEST.sha256), compares the figure, rechecks 42 Lean theorem outputs and replays 38 SMT files including 19 ground witnesses. [Scale](Scale.lean), [Contact](Contact.lean) and [Sky](Sky.lean) prove finite identities and implications. The Gibbs variational premise, analytical differentiation, physical models and numerical results are separate. [Z3](gates.py) checks 19 exclusions and 19 satisfiable systems with no unknowns. No general continuum or empirical truth is implied.
+The default recomputes every numerical log and array, validates the [manifest](MANIFEST.sha256), compares the figure, rechecks 46 Lean theorem outputs and replays 38 SMT files including 19 ground witnesses. [Scale](Scale.lean), [Contact](Contact.lean), [Sky](Sky.lean) and [Exchange](Exchange.lean) prove finite identities and implications. The Gibbs variational premise, analytical differentiation, physical models and numerical results are separate. [Z3](gates.py) checks 19 exclusions and 19 satisfiable systems with no unknowns. No general continuum or empirical truth is implied.
 
 For the publication run the expensive [density calculation](density.py) was also started separately from the clean [input archive](density-input.zip). Setting DENSITY_REPLAY to that extraction after running python density.py into density.log lets the verifier compare every input and its independently regenerated log and arrays alongside the other clean jobs. Decimal log tolerances are 2e−8 relative and 2e−10 absolute, arrays 2e−8 for each. Optional --skip-lean omits fresh kernel execution.
 
-**Strongest next test.** Fix the mechanical supports independently of thermal contact. Predict the entire stiffness loss from measured spectra, then switch a local energy-conserving interaction with a measured work budget. Any direct length dependence of the switch itself must be included. Test whether the sign reversal survives at larger volume.
+**Strongest next test.** Bound the achievable stiffness change with local interactions, a finite mediator, measured switch work and an explicit reset. Vary strain, size and waiting time independently. Measure the support curvature with a matched dummy. The global optimal rearrangement gives a bound on the attainable energy.

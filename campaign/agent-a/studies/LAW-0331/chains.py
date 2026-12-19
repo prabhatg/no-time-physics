@@ -37,7 +37,7 @@ def graph(n,q,cut,first=0,charge=0):
     r=np.concatenate(r);s=np.concatenate(s)
     T=coo_matrix((np.ones(len(r)),(r,s)),shape=(len(code),len(code))).tocsr()
     return T+T.T,L,mass
-def setup(n,W):
+def setup(n,W,unit=False):
     h=n//2
     masks=[sum(1<<i for i in t) for t in combinations(range(n),h)]
     index={x:j for j,x in enumerate(masks)};d=len(masks)
@@ -61,11 +61,11 @@ def setup(n,W):
     assert np.linalg.norm((Cas[0]@Cas[0]-.75*Cas[0]).data)<1e-12
     H=sum(hop(i,i+1) for i in range(n-1))
     H=H+H.T
-    step=np.sqrt(2)/n
+    step=.5 if unit else np.sqrt(2)/n
     H=-(kron(H,eye(d),format='csr')+kron(eye(d),H,format='csr'))/(2*step)
     return H,step/2*sum(w*q for w,q in zip(W,Cas[:-1])),Cas[-1],u+v
-def abelian(n,W):
+def abelian(n,W,unit=False):
     T,L,_=graph(n,0,0)
-    h=np.sqrt(2)/n
+    h=.5 if unit else np.sqrt(2)/n
     return -T/(2*h),diags(((L-.25*(-1.)**np.arange(n-1))**2)@W*h/2),None,((np.array(sector(n,n//2)[1])[:,None]& (1<<np.arange(n)))>0).astype(int)
 from scipy.optimize import brentq

@@ -5,7 +5,7 @@ export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1
 sha256sum --quiet -c MANIFEST.sha256
 t=$(mktemp -d)
 trap 'rm -rf "$t"' EXIT
-for x in Scale Contact Sky;do
+for x in Scale Contact Sky Exchange;do
  if [[ " $* " != *" --skip-lean "* ]];then
    bash proof.sh "$x" >"$t/$x.log"
    diff -u "$x.log" "$t/$x.log"
@@ -13,7 +13,7 @@ for x in Scale Contact Sky;do
  fi
  if grep -E 'sorryAx|warning|error:' "$x.log";then exit 1;fi
 done
-test "$(cat Scale.log Contact.log Sky.log|grep -c 'axioms')" = 42
+test "$(cat Scale.log Contact.log Sky.log Exchange.log|grep -c 'axioms')" = 46
 python gates.py | diff -u gates.log -
 test "$(grep -c ' unsat$' gates.log)" = 19
 test "$(grep -c ' sat$' gates.log)" = 19
@@ -23,7 +23,7 @@ for f in smt/*.smt2;do
 done
 echo 'Z3 19 UNSAT 19 SAT, substituted witnesses passed'
 cp *.py longest.cpp sn.dat sncov.dat bao.dat "$t/"
-for mod in response displaced contact exchange records instrument mass sectors boundary tri sky;do
+for mod in response displaced contact exchange records instrument mass sectors boundary tri sky audit limits;do
  (cd "$t";python "$mod.py" >"$mod.log")
  python compare.py "$mod.log" "$t/$mod.log"
  echo "$mod passed"
