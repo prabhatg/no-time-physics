@@ -67,7 +67,11 @@ def local(t,x,Y,H):
     B=np.c_[-2*(t*t-x*x),-2*x,t]
     residual=(B*Y[:,:3]).sum(1)
     g=lstsq(B[tr],-residual[tr],rcond=None)[0]
-    return norm((residual+B@g)[~tr])/norm((B*H[:,:3])[~tr]),(Y[:,0]+g[0]-H[:,0]).mean()/pi
+    a,b=(Y[:,:2]+g[:2]).T
+    projected=3*(t*t-x*x)*a+6*x*b
+    center=lambda a:a[~tr]-a[~tr].mean()
+    cubic=norm(center(projected-Y[:,3]))/norm(center(H[:,3]))
+    return norm((residual+B@g)[~tr])/norm((B*H[:,:3])[~tr]),(Y[:,0]+g[0]-H[:,0]).mean()/pi,cubic
 
 def scores(t,x,alg):
     P,G,M,f,meta=alg
@@ -90,7 +94,7 @@ def scores(t,x,alg):
     center=lambda a:a-a.mean(0)
     raw=norm(Y-H,axis=0)/norm(H,axis=0)
     err=norm(center(Y-H),axis=0)/norm(center(H),axis=0)
-    assert local(t,x,H+[3.,-2.,1.,0.],H)[0]<1e-10
+    assert max(map(abs,local(t,x,H+[3.,-2.,1.,0.],H)))<1e-10
     assert local(t,x,H+np.outer(t*x,[1,0,0,0]),H)[0]>1e-4
     return [*meta,*co,*err,*raw,*local(t,x,Y,H),attack]
 
