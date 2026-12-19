@@ -1,3 +1,4 @@
+import Mathlib.Data.Fintype.Perm
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Data.Real.Sqrt
 import Mathlib.Tactic.LinearCombination
@@ -142,6 +143,67 @@ theorem filled (k n : ℕ) (f : ℕ → ℤ)
     sum_eq_zero (fun i hi => high i (mem_range.mp hi))
   rw [edgeTerm,a,b]
   simp
+variable {k : ℕ}
+abbrev Rank (k : ℕ) := Equiv.Perm (Fin k)
+def isChain (p : Rank k × Rank k) :=
+  ∀ i j, p.1 i ≤ p.1 j ↔ p.2 i ≤ p.2 j
+
+theorem rank_unique (p : Rank k × Rank k) : isChain p ↔ p.1 = p.2 := by
+  constructor
+  · intro h
+    apply Equiv.ext
+    intro i
+    have congr : univ.filter (fun j => p.1 j < p.1 i) =
+        univ.filter (fun j => p.2 j < p.2 i) := by
+      ext j
+      simp only [mem_filter,mem_univ,true_and,lt_iff_not_ge,h i j]
+    have count (a : Rank k) :
+        (univ.filter (fun j => a j < a i)).card = (a i).val := by
+      let f := fun j : Fin k => if j < a i then 1 else 0
+      have eq := Equiv.sum_comp a f
+      rw [show (∑ j : Fin k, f (a j)) = (univ.filter (fun j => a j < a i)).card by
+        simp [f,← sum_filter]] at eq
+      rw [eq]
+      have sub : (univ.filter (fun j => j < a i)).card = (a i).val := by
+        rw [← Finset.card_range (a i).val]
+        refine Finset.card_bij (fun j _ => j.val) ?_ ?_ ?_
+        · intro j hj
+          exact mem_range.mpr (mem_filter.mp hj).2
+        · exact fun _ _ _ _ he => Fin.ext he
+        · intro j hj
+          have h := mem_range.mp hj
+          exact ⟨⟨j,lt_trans h (a i).isLt⟩,mem_filter.mpr ⟨mem_univ _,h⟩,rfl⟩
+      simpa [f,← sum_filter] using sub
+    apply Fin.ext
+    rw [← count p.1,← count p.2,congr]
+  · intro h i j
+    rw [h]
+
+theorem orders : Fintype.card (Rank k × Rank k) = (Nat.factorial k)^2 := by
+  simp [Rank, Fintype.card_perm,pow_two]
+open Classical in
+theorem chains :
+    Fintype.card {p : Rank k × Rank k // isChain p} = Nat.factorial k := by
+  let e : Rank k ≃ {p : Rank k × Rank k // isChain p} :=
+    { toFun := fun a => ⟨(a,a), (rank_unique _).mpr rfl⟩
+      invFun := fun p => p.val.1
+      left_inv := fun _ => rfl
+      right_inv := by
+        intro p
+        apply Subtype.ext
+        exact Prod.ext rfl ((rank_unique p.val).mp p.property) }
+  rw [← Fintype.card_congr e]
+  simp [Rank,Fintype.card_perm]
+
+theorem subdivision {ι Z : Type} [CommGroup Z] (s : Finset ι) (z : ι → Z)
+    (w a b : ι → ℤ) (h : ∀ i ∈ s, w i = a i + b i) :
+    (∏ i ∈ s, z i^w i) = (∏ i ∈ s, z i^a i)*(∏ i ∈ s, z i^b i) := by
+  rw [←prod_mul_distrib]
+  exact prod_congr rfl (fun i hi => by rw [h i hi,zpow_add])
+theorem ribbon {G : Type} [Group G] (a b c : G) :
+    (a*b⁻¹)*(b*c⁻¹)=a*c⁻¹ := by simp [mul_assoc]
+theorem transported {G : Type} [Group G] (a b c d : G) :
+    (a*c)*(b*d)⁻¹ = (a*(c*d⁻¹)*a⁻¹)*(a*b⁻¹) := by simp [mul_inv_rev,mul_assoc]
 end Anomaly
 #print axioms Anomaly.cauchyLine
 #print axioms Anomaly.nullLine
@@ -166,3 +228,9 @@ end Anomaly
 #print axioms Anomaly.conditionalRisk
 #print axioms Anomaly.edgeTerm
 #print axioms Anomaly.filled
+#print axioms Anomaly.rank_unique
+#print axioms Anomaly.orders
+#print axioms Anomaly.chains
+#print axioms Anomaly.subdivision
+#print axioms Anomaly.ribbon
+#print axioms Anomaly.transported
