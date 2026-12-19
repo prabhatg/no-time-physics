@@ -1,0 +1,30 @@
+pair 6 m 0 old/local denominators then B probabilities 189/64 97/32 47/16 97/32 189/377 1/2
+pair 6 m 1 old/local denominators then B probabilities 6689/2304 6869/2304 1105/384 1141/384 6689/13319 6869/13715
+pair 6 m 2 old/local denominators then B probabilities 1601/576 823/288 131/48 271/96 1601/3173 823/1636
+refine n h, log ratios 6 1 0.008859581939 0.003353995124
+refine n h, log ratios 6 2 0.08229216106 0.009621492337
+refine n h, log ratios 6 4 0.4101806041 0.009241652918
+refine n h, log ratios 6 8 1.191595075 0.003980190852
+pair 7 m 0 old/local denominators then B probabilities 29/8 29/8 243/64 243/64 232/475 232/475
+pair 7 m 1 old/local denominators then B probabilities 29/8 29/8 243/64 243/64 232/475 232/475
+pair 7 m 2 old/local denominators then B probabilities 29/8 29/8 243/64 243/64 232/475 232/475
+refine n h, log ratios 7 1 -0.04632407167 -0.04632407167
+refine n h, log ratios 7 2 -0.2336148512 -0.2336148512
+refine n h, log ratios 7 4 -0.7703960329 -0.7703960329
+refine n h, log ratios 7 8 -1.750960717 -1.750960717
+pair 10 m 0 old/local denominators then B probabilities 1773/256 1773/256 1773/256 1773/256 1/2 1/2
+pair 10 m 1 old/local denominators then B probabilities 1773/256 1773/256 1773/256 1773/256 1/2 1/2
+pair 10 m 2 old/local denominators then B probabilities 1773/256 1773/256 1773/256 1773/256 1/2 1/2
+refine n h, log ratios 10 1 0 4.440892099e-16
+refine n h, log ratios 10 2 -8.881784197e-16 0
+refine n h, log ratios 10 4 0 -1.776356839e-15
+refine n h, log ratios 10 8 1.776356839e-15 1.776356839e-15
+fork m= 0 4 9/2 6 29/4 conditional failures -1/261
+fork m= 0 4 9/2 21/2 47/4 conditional failures 209/2961
+fork m= 1 4 9/2 45/8 55/8 conditional failures -1/55
+fork m= 1 4 9/2 81/8 91/8 conditional failures 499/7371
+fork m= 2 4 9/2 6 29/4 conditional failures -1/261
+fork m= 2 4 9/2 21/2 47/4 conditional failures 209/2961
+massless normalizer q variance 1 100 -0.3978086961998838
+massless normalizer q variance 1/2 200 -0.0969596491098313
+massless normalizer q variance 1/10 1000 -0.003798625166308784
