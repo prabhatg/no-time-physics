@@ -32,7 +32,7 @@ def shear():
     Y=[]
     for m in range(3):
         var=mean((1-mu**2)**2*ss(m)*mu**(2*m)/4)
-        path=-mean((4*mu**2*(1-mu**2)+(1-mu**2)**2/2)*ss(m)*mu**(2*m)) if m else 0
+        path=-mean((4*mu**2*(1-mu**2)+(1-mu**2)**2/2)*ss(m)*mu**(2*m-2)) if m else 0
         d2=((S.Rational(2,3) if m==0 else 0)-var-path/2)/2
         V=-2*d2*lens(a**(2*m+2)*b)
         A=a.subs(t,1);B=1-A

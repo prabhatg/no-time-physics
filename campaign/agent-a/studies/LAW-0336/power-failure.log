@@ -1,0 +1,7 @@
+TT m 0 kernel / pi 0
+TT m 1 kernel / pi w*(3*w - 1)/10
+TT m 2 kernel / pi -(8893*w**3 + 2155*w**2 - 1965*w + 5)/3024000
+shear q^2 and q^4 kernels / pi w*(3*w - 1)/10 -(8893*w**3 + 2155*w**2 - 1965*w + 5)/3024000
+shear lead, sub, log, relative log -1/2 6*sqrt(6)/(5*pi) sqrt(6)/(50*pi) -sqrt(6)/(25*pi)
+trace q^2 and q^4 kernels / pi 4*w*(p**2*w - 2*p**2 + 9*p*w + 2*p - 20*w)/15 w*(241*p**2*w**2 - 530*p**2*w + 505*p**2 - 1809*p*w**2 - 2830*p*w + 55*p + 16800*w**2)/63000
+trace lead, sub, log, relative log 3/2 24*sqrt(6)/(5*pi) -48*sqrt(6)/(25*pi) -32*sqrt(6)/(25*pi)
