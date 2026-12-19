@@ -4,10 +4,12 @@ Use exact Weyl correction to the second moment of each local operator.
 from field import *
 from functools import lru_cache
 from itertools import permutations
-def budget(f,pts,A,return_mc=False):
-    distances=np.linalg.norm(pts[:,None]-pts[None,:],axis=2)
-    assert distances[distances>0].min()>2*(f.radius+1.5 if f.radius else 1)
-    C=f.blocks(pts)
+def budget(f,pts,A,return_mc=False,packet=None):
+    if packet is None:
+        distances=np.linalg.norm(pts[:,None]-pts[None,:],axis=2)
+        assert distances[distances>0].min()>2*(f.radius+1.5 if f.radius else 1)
+        C=f.blocks(pts)
+    else:C,correction=packet
     G=[[a@c for c in row] for a,row in zip(A,C)]
     @lru_cache(None)
     def cumul(ids):
@@ -35,7 +37,7 @@ def budget(f,pts,A,return_mc=False):
         return centered(tuple(sorted(S*2)))
     signal=centered(ids)
     raw=second(ids)
-    corr=[f.corr(a) for a in A]
+    corr=[f.corr(a) for a in A] if packet is None else correction
     val=0.
     for m in range(2**len(A)):
         coeff=np.prod([corr[i] for i in ids if m>>i&1])

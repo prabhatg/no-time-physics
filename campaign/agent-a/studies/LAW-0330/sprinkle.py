@@ -27,7 +27,7 @@ def stencils(p):
         A=np.zeros((3,len(p)));A[:,I]=L[:3]
         out.append(A);m.append(I.sum())
     return np.concatenate(out),m
-def evaluate(p,lib):
+def evaluate(p,lib,probe=False):
     n=len(p);L,m=stencils(p)
     t,x,y=p.T
     s=(x[:,None]-x)**2+(y[:,None]-y)**2-(t[:,None]-t)**2
@@ -55,6 +55,17 @@ def evaluate(p,lib):
         assert sq.min()>0 and abs(A@D@B.T).max()<1e-10
         ref=A[:,u]@(1/(4*pi*np.sqrt(sq)))@B[:,v].T
         terms.append([eta@ref,eta@S[i:i+3,j:j+3]])
+    if probe:
+        from shots import budget
+        # One fixed order at a time, disjoint packets, corrected quadratic product.
+        J=L@D@L.T
+        local=[slice(3*i,3*i+3) for i in range(3)]
+        correction=[np.trace(eta@J[i,i]@eta@J[i,i])/2 for i in local]
+        cov=[[S[i,j] for j in local] for i in local]
+        z,v,_=budget(None,None,[eta]*3,True,(cov,correction))
+        assert np.isclose(z,8*statistic_point(np.array(terms)[:,1]))
+        assert v>0
+        print('fixed order sign, signal, SD, N5',np.sign(z),z,np.sqrt(v),25*v/z**2)
     return np.array(terms).transpose(1,0,2,3),m
 def statistic(A):
     # A is an ensemble of clockwise mixed-index derivative matrices.
@@ -93,7 +104,7 @@ if __name__=='__main__':
         lib.lengths.argtypes=[ct.c_int,ct.c_void_p,ct.c_void_p]
         lib.lengths.restype=None
         for n in (1500,3000):
-            A,M=zip(*(evaluate(draw(n,rng),lib) for i in range(8)))
+            A,M=zip(*(evaluate(draw(n,rng),lib,n==3000) for i in range(8)))
             np.savetxt('sprinkle%d.dat'%n,np.c_[M,np.array(A).reshape(8,-1)],fmt='%.15g')
             print(n,'window counts min mean max',np.min(M),np.mean(M),np.max(M))
             for name,B in zip(['continuum','SJ'],np.stack(A,axis=1)):

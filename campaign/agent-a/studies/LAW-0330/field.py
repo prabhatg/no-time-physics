@@ -82,6 +82,7 @@ def run():
         for s in ('eq','right','line'):
             pts=shape(k,s);t,y,z=target(pts)
             a,p,b,j=results(f,pts)
+            if k==8:print("all pair ratios",s,*(p/y))
             assert abs(results(f,pts,1/3)[0]+a)<1e-9
             print('size, shape, target, ratio, pair/ref, cubic/ref, mixed',16*k,s,t,a,p[0]/y[0],b/z,j)
             rows.append([16*k,t,a,p[0],y[0],b,z,j])
