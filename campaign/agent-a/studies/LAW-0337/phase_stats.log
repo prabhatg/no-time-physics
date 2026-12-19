@@ -1,0 +1,30 @@
+N eps 30.0 0.5 peak, expected, sigma, z, chain SE 1.1273 1.007 0.093169 1.2917 0.0023266
+individual [1.1263 1.1324 1.1248] round trips [13 16 17] ESS min peak S, C [ 38.32 425.93]
+uniform order, links first/last, capacity max, mean local acceptance at peak, min warm S ESS [4.9970000e-01 1.4661000e-01 4.5047000e-01 1.0094329e+02 4.2433000e-01
+ 2.6687604e+03]
+N eps 50.0 0.5 peak, expected, sigma, z, chain SE 1.2663 1.2682 0.060836 -0.031101 0.045349
+individual [1.3893 1.2407 1.271 ] round trips [0 0 0] ESS min peak S, C [16.78 42.22]
+uniform order, links first/last, capacity max, mean local acceptance at peak, min warm S ESS [4.9798000e-01 1.0572000e-01 4.7930000e-01 4.3480118e+02 5.0017000e-01
+ 1.6938417e+03]
+N eps 80.0 0.5 peak, expected, sigma, z, chain SE 1.7459 1.4151 0.044656 7.4067 0.18153
+individual [1.747  1.1189 1.407 ] round trips [0 0 0] ESS min peak S, C [3.79 6.09]
+uniform order, links first/last, capacity max, mean local acceptance at peak, min warm S ESS [5.00630000e-01 7.65900000e-02 4.49850000e-01 9.33483970e+02
+ 2.50250000e-01 1.43050774e+03]
+N eps 50.0 0.25 peak, expected, sigma, z, chain SE 1.4158 1.4318 0.070007 -0.22785 0.022567
+individual [1.4672 1.39   1.4183] round trips [0 0 0] ESS min peak S, C [26.38 80.25]
+uniform order, links first/last, capacity max, mean local acceptance at peak, min warm S ESS [4.99920000e-01 1.05530000e-01 4.83130000e-01 5.82554920e+02
+ 4.76530000e-01 1.33318103e+03]
+N eps 50.0 1.0 peak, expected, sigma, z, chain SE 1.1839 1.1864 0.058318 -0.042436 0.076372
+individual [1.3582 1.098  1.1864] round trips [0 0 0] ESS min peak S, C [ 8.38 58.44]
+uniform order, links first/last, capacity max, mean local acceptance at peak, min warm S ESS [4.9788000e-01 1.0569000e-01 3.0714000e-01 2.3290916e+02 2.9457000e-01
+ 6.9704212e+02]
+smeared 56.5805
+unsmeared 1706.4487
+rescaled 28.5751
+exploratory scale 1.1232923799108931
+ranks 30 0.0 [0.103094 0.102355 0.364948 0.147494 0.104541 0.104513] within 10% True
+ranks 30 0.053706666666667 [0.10715  0.106505 0.364405 0.15235  0.104519 0.104535] within 10% True
+ranks 50 0.0 [0.079503 0.082783 0.351281 0.133299 0.081242 0.081239] within 10% True
+ranks 50 0.0405824 [0.082579 0.079467 0.362168 0.132886 0.081236 0.081245] within 10% True
+ranks 80 0.0 [0.06457  0.064414 0.35212  0.122907 0.064348 0.064347] within 10% True
+ranks 80 0.0283025 [0.062558 0.06486  0.35902  0.124076 0.064348 0.064348] within 10% True
