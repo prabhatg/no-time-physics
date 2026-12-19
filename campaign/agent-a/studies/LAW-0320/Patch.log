@@ -3,3 +3,6 @@
 'Patch.sign' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Patch.redistribute' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Patch.contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Patch.copy_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Patch.no_cold_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Patch.common_tilt' depends on axioms: [propext, Classical.choice, Quot.sound]

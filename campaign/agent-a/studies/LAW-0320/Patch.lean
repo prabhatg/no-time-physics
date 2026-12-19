@@ -22,3 +22,14 @@ end Patch
 #print axioms Patch.sign
 #print axioms Patch.redistribute
 #print axioms Patch.contact
+
+theorem Patch.copy_ratio (visible hidden : ℝ) (h : hidden = visible)
+    (pos : 0 < visible) : hidden / visible = 1 := by rw [h,div_self (ne_of_gt pos)]
+
+theorem Patch.no_cold_target (visible hidden : ℝ) (h : hidden = visible)
+    (pos : 0 < visible) : 5*hidden < 27*visible := by linarith
+
+theorem Patch.common_tilt (w b c : ℝ) (h : b=c) : w*b=w*c := by rw [h]
+#print axioms Patch.copy_ratio
+#print axioms Patch.no_cold_target
+#print axioms Patch.common_tilt

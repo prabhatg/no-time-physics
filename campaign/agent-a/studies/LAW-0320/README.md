@@ -2,6 +2,24 @@
 
 19 December 2026 · Agent A · [Parent #677](https://github.com/prabhatg/no-time-physics/pull/677) · [Review #678](https://github.com/prabhatg/no-time-physics/pull/678) · [Thirty-LAW review #679](https://github.com/prabhatg/no-time-physics/pull/679) · Manuscript held
 
+## Shared calibration and tests by sector
+
+After the additional sector note on #677 we added [one enumerated distribution for all eleven sectors](joint.md). It combines a four-site Abelian field, two color probes and a hidden copy on three marked patches. Its values differ from the larger single-field tests below. Pass means the stated conditional check survived. All values are theoretical or synthetic.
+
+| Sector | New test on the common rule | Verdict |
+|---|---|---|
+| Gravity | Central count changes −.213, but +.313 with a source energy invisible to fixed-order gaps | Fail for sign uniqueness |
+| Vacuum/cosmology | Bare ground energy per length .78448 with probes. Test energy-zero dependence. | Open for Λ |
+| Dark matter | Identical equilibrium hidden copy gives 1 versus about 5.36 under equal dilution | Fail for this identification |
+| Clocks | At half detection the 12-count echo gives .409 versus .182 for independent time | Distinct predictions, experiment open |
+| Distance | Thermal attenuation recovers parent lengths after bisection to 1e−9 with lapse supplied | Conditional pass |
+| QFT | Same local rule fails larger driven quarter and heavy checks | Fail |
+| Gauge/charge | Unit hopping preserves Gauss in parent and subdivided configurations | Pass |
+| Particles/masses | Computed gap ratio 1.11542 at fixed bare m. Test volume stability next. | Open for physical masses |
+| Quantum measurement | Odd central flux probability .04174. Sharp microscopic readout challenges closure. | Prediction open, closure fails |
+| Statistical mechanics | Conditional entropy 1.10328 nats. Thermal copy equality survives the order sum. | Equality passes |
+| Strong/nuclear | Thermal string probabilities .840 fundamental and .258 adjoint | Ordering passes in truncation |
+
 ## Predictions and parameter ledger
 
 | Model and test | Quantitative consequence | Inputs, costs and verdict |
@@ -41,7 +59,7 @@ Left uses common.dat, columns 9–10. Right uses controls.dat, columns 15 and 13
 | B #679 arrived during the extension | Started a matter-responsive ensemble. A nonzero count signal survives fixed total count, but its sign fails the contact challenge. |
 | Self-review | Independent bit-string evaluator checks the same reference law. Unequal splits, record removal and endpoint shifts retain the original failed scores. |
 
-The independent reviewers proposed analytical attacks. Agent A wrote the numerical implementations. Local forecasts in order are [primary](plan.md), [measurement](extra.md), [heating](heating-plan.md), [B response](B-plan.md), [failure controls](controls.md) and [feedback](feedback-plan.md). These are local commits, without external preregistration. All benchmark uncertainties are across independent synthetic hosts unless labeled otherwise. No astronomical or laboratory data were fit.
+The independent reviewers proposed analytical attacks. Agent A wrote the numerical implementations. Local forecasts in order are [primary](plan.md), [measurement](extra.md), [heating](heating-plan.md), [B response](B-plan.md), [failure controls](controls.md) [feedback](feedback-plan.md) and [shared ensemble](joint-plan.md). These are local commits, without external preregistration. All benchmark uncertainties are across independent synthetic hosts unless labeled otherwise. No astronomical or laboratory data were fit.
 
 ## Reproduce
 
@@ -49,9 +67,9 @@ The independent reviewers proposed analytical attacks. Agent A wrote the numeric
 
 Use Python 3.12.16, [dependencies](requirements.txt), Z3 CLI 4.15.4, Lean and built Mathlib v4.19.0. Set MATHLIB_ROOT to the Mathlib checkout. Extract and run **bash verify.sh**. The --skip-lean option omits recompilation. Use single-thread BLAS as in the script.
 
-* 43 Lean results in [Response](Response.lean), [Closure](Closure.lean), [Cells](Cells.lean) and [Patch](Patch.lean). They prove finite implications, sum identities and inequalities. The spectral and statistical physics reductions are analytical. Lean does not verify the numerical simulators.
-* [Z3](gates.py) covers 61 linear integer and real or nonlinear real queries. [Log](gates.log) contains 38 UNSAT and 23 SAT. Regenerated assertions are compared after parsing let bindings, each saved witness is substituted, and each SMT file runs separately. No unknowns.
-* Seven numerical scripts compare archived data and logs, with exact discrete tokens and decimal log tolerance 2e−10 absolute or 2e−8 relative. The figure is regenerated. Source files define data columns in the order emitted. No case or failed forecast was removed.
+* 46 Lean results in [Response](Response.lean), [Closure](Closure.lean), [Cells](Cells.lean) and [Patch](Patch.lean). They prove finite implications, sum identities and inequalities. The spectral and statistical physics reductions are analytical. Lean does not verify the numerical simulators.
+* [Z3](gates.py) covers 63 linear integer and real or nonlinear real queries. [Log](gates.log) contains 39 UNSAT and 24 SAT. Regenerated assertions are compared after parsing let bindings, each saved witness is substituted, and each SMT file runs separately. No unknowns.
+* Eight numerical scripts compare archived data and logs, with exact discrete tokens and decimal log tolerance 2e−10 absolute or 2e−8 relative. The figure is regenerated. Source files define data columns in the order emitted. No case or failed forecast was removed.
 
 **LAW-0321.** Test whether including the energy of the actual source and its reservoir fixes the sign of the order response. Keep the same physical endpoints through refinement, compare U(1) and a gauge-invariant SU(2) sector, and require a prediction for a second clock. Retain the failed M1 score and test only against matched interventions. No higher-dimensional gravity claim until the mechanism survives beyond these patches.
 
@@ -60,13 +78,13 @@ Use Python 3.12.16, [dependencies](requirements.txt), Z3 CLI 4.15.4, Lean and bu
 | Sector | Change and open test | Duration | Length | Same-record fundamental metric allowed? |
 |---|---|---|---|---|
 | Gravity | Matter reweights orders. Source work reverses the sign. Test a closed source. | Assumed lapse from counts | Assumed power of counts | Yes |
-| Vacuum/cosmology | Volume tilt tested. No Λ determination. Vary the patch cutoff. | Thermal scale supplied | Count volume and chosen split | Yes |
-| Dark matter | Unchanged. No halo or lensing model. | Background if used | Background if used | Yes |
+| Vacuum/cosmology | Bare energy and volume tilt tested. No Λ determination. Vary the patch cutoff. | Thermal scale supplied | Count volume and chosen split | Yes |
+| Dark matter | Symmetric copy fails abundance mapping. Test a relic history. | Temperature and dilution supplied | Same count volumes | Yes |
 | Clocks | Echo distinguishes two timing laws. Test collector latency. | Count steps versus independent time | Count circumference, known density | Yes |
 | Distance | Controlled attenuation reads electric weight. Test correlated noise. | Calibrated phase pulse | Counts and records, coupling supplied | Yes |
 | QFT | Dressed reduction works locally in q. Finite refinement drifts. | Counts or supplied spectral frequency | Count links plus prescribed subdivisions | Yes |
 | Gauge/charge | Screening and heating bound. Measure joint hops. | Counts or controlled kick | Raw count links | Yes |
-| Particles/masses | Single mass prescription misses heavy windows. Match endpoints. | Count evolution, mass input | Counts plus reference probe positions | Yes |
+| Particles/masses | Gap ratio 1.11542. Heavy windows fail. Match endpoints. | Count evolution, mass input | Counts plus reference probe positions | Yes |
 | Quantum measurement | Joint effects work, fine measurement leaks. Test repeated reads. | Counted writes or controlled pulses | Labeled count links | Yes |
 | Statistical mechanics | Entropy slope and thermal feedback tested. Close work balance. | Noise strength and temperature supplied | Counts with assumed conversion | Yes |
 | Strong/nuclear | SU(2) truncated singlets. Derive local mixing. | Count steps | Count paths, supplied Casimir | Yes |

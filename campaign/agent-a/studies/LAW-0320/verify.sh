@@ -13,16 +13,16 @@ for x in Response Closure Cells Patch;do
  fi
  if grep -E 'sorryAx|warning|error:' "$x.log";then exit 1;fi
 done
-test "$(cat Response.log Closure.log Cells.log Patch.log|grep -c 'depends on axioms')" = 43
+test "$(cat Response.log Closure.log Cells.log Patch.log|grep -c 'depends on axioms')" = 46
 python gates.py | diff -u gates.log -
-test "$(grep -c ' unsat$' gates.log)" = 38
-test "$(grep -c ' sat$' gates.log)" = 23
-test "$(ls smt/*.smt2|wc -l)" = 61
+test "$(grep -c ' unsat$' gates.log)" = 39
+test "$(grep -c ' sat$' gates.log)" = 24
+test "$(ls smt/*.smt2|wc -l)" = 63
 for f in smt/*.smt2;do
  grep -Fxq "$(basename "$f" .smt2) $(z3 "$f")" gates.log
 done
-echo 'Z3 38 UNSAT 23 SAT, substituted witnesses passed'
-for mod in field audit instruments heating common controls feedback;do
+echo 'Z3 39 UNSAT 24 SAT, substituted witnesses passed'
+for mod in field audit instruments heating common controls feedback joint;do
  python "$mod.py" > "$t/$mod.log"
  name=$mod
  if [ "$mod" = instruments ];then name=echo;fi
