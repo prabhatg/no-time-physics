@@ -219,3 +219,15 @@ Independent hot and cold preparations, the uniform heavy chains and the separate
 |[One complex scalar](studies/LAW-0335/matter.md)|Twice the free real entropy. m²ℓ² grows by 1/16. Proper-time Λℓ=1.|Δηℓ² predicted −.002674 from the gauge response, sampled +.004549 ± .003450 or +.001160 ± .001201.|
 |[Clock](studies/LAW-0335/uv.md)|Three nested families at L=8, 500→2000 events. Coordinates supplied.|Cubic error .30575→.22559, gain .784. State residual .05691→.05732.|
 |[Coupling](studies/LAW-0335/order.md)|Previous ray, positive η, d=.001 times a scaling factor.|MICROSCOPE +1σ and +1.96σ limits .000119 and .000210. Cassini .434 and clock .000789 at 1.96σ, the latter on coupling times roll.|
+
+## LAW-0336 · Changes of geometry, state and particle velocity
+
+[Review #712](https://github.com/prabhatg/no-time-physics/pull/712) qualifies #711. G_resp/ℓ²=1 was an assumption. The Newton multiplier is independent. The prescription spread and failed mass transfer require calibration on a known algebra.
+
+|Reading|Supplied|Result|
+|---|---|---|
+|[Static geometry](studies/LAW-0336/shear.md)|Poisson slab, ρT⁴=65536, qT=1,2,4,8, no added end term|Shear .99171 to .97382, conformal .98346 to .02185. With [outward end terms](studies/LAW-0336/edge.md), .99646 to .97855 and .95502 to −.00421. No physical exchange residue.|
+|[Mellin tests](studies/LAW-0336/moments.md)|Original three zeros and Newton derivative, two static paths|Relative q⁴ log coefficients differ by 32. With a double zero at 2 and an extra zero at 5/2, the minimum-norm 192 weights pass at 262144 but fail at 65536.|
+|[Lattice](studies/LAW-0336/lat.md)|Same areas, two masses, eight offsets, cubic regulator|Full primary −.003504 ± .000176 covers lattice plane −.003429. Low ranks miss. On the order the full inner rerun has unresolved sign. Prior ℓ/ℓ_P=.294 [.200,.365] or .233 [.179,.277] conditional on the entropy identification.|
+|[Clocks](studies/LAW-0336/match.md)|8,16,32 moments per chirality|Largest gain errors .511,.589,.597. A matched commutator still permits a 16.2% cubic response difference in a separate study.|
+|[Motion](studies/LAW-0336/motion.md)|Proper shell from τ/2 to τ, τ=1/m, conditional lengths, weak kicks|Proton k=3.34–6.23e−54 GeV³. 0.05 eV neutrino k=2.03–3.79e−112 GeV³. No prescribed photon law.|
