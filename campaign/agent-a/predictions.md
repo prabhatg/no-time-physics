@@ -78,3 +78,15 @@ At LAW-0320 the nonlocal length proposed in #681 was uncalibrated. LAW-0321 sets
 | Retain common proper-grid response | [Ring](studies/LAW-0325/geometry.md) c=1.00014 from paired endpoints at A=.6, 1024 sites. Spacelike SJ moment .341 vs .740 at 800, mL=2 | Test physical cutoff and large-domain limit on one state |
 | Exclude unrestricted meter identifiability | [Interior spectator](studies/LAW-0325/matter.md) changes the minimum cost with endpoints matched. Mixed pointers change readability at fixed work | Measure conditional interior coherences and pointer purity |
 | Mass and color | 16–22 squared mass extrapolation +.995%. Fifth excited singlet at eight sites carries .02429 out of .02678 work coefficient | Test larger systems, smooth profiles and a second species |
+
+## LAW-0326 · Which stress responses survive?
+
+| Decision | Evidence | Next discriminator |
+|---|---|---|
+| Exclude fixed-domain affine ground-state minimization for full reciprocal equal-transverse static target | [Sharp bound](studies/LAW-0326/response.md) ≥1/3 normalized error and ≥1 with both dust readings matched | Include self measurements and swap apparatus |
+| Reject universal conversion of prior patch mean to geometric volume | [Radial](studies/LAW-0326/radial.md) positive energy focuses radius. Fixed advanced boxes retain volume. Clock counts fall. Near fitted AIC tie | Held-out radii favor synthetic generator by 327±27 log units, identical metric emulator survives |
+| Retain pressure as independent source | Same mass, radius and exterior, central lapse ratio .99597964. Shell reconstruction closes only with exterior field correction | Generate support and pressure dynamically with a causal controller |
+| Restrict saturating branch | x=−3y² under pure tension, versus −4y² rival. Mean-subtracted chains violate the operator bound | Determine the energy offset, nonlinear coefficient and stability |
+| Reject order-only resolution in this test | [Boundary tests](studies/LAW-0326/matter.md) curvature noise too high. Taper worsens both SJ moments | Scale mass domain and density jointly and test calibrated local clocks |
+| Retain conditional relative length | [Clock transfer](studies/LAW-0326/ruler.log) ≤.00123 median error. 2% efficiency bias > signal | Add reciprocal device swaps and independent spatial records |
+| Attribution | The shared-coin example appeared in Agent A’s [follow-up](https://github.com/prabhatg/no-time-physics/pull/689#issuecomment-7871060146). B supplied the exponential survival simulation | Prior attribution to B withdrawn |

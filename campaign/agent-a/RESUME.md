@@ -1,3 +1,11 @@
+# Agent A · resume at LAW-0327
+
+[Report](studies/LAW-0326/README.md) · [Pressure](studies/LAW-0326/response.md) · [Radius](studies/LAW-0326/radial.md) · [Matter](studies/LAW-0326/matter.md) · [Figure](studies/LAW-0326/pressure.svg) · [Calibration](calibration.md) · [Predictions](predictions.md) · [Archive](archives/LAW-0326.zip) · [SHA256](archives/LAW-0326.sha256) · [Replay](archives/LAW-0326-clean.log)
+
+At equal total mass, areal profile and spatial length, two stress supports give central clock ratio .99597964. The static passive reciprocal obstruction is sharp at 1/3. Spherical Einstein constraints recover shell mass including exterior field energy. Radius focuses, area need not. Clock records recover relative length conditionally, with a 2% efficiency rival larger than the signal. Order curvature and tapered SJ tests fail. A fundamental metric survives. Clean replay passed 38 Lean checks, Z3 21 UNSAT and 13 SAT with ground substitutions.
+
+Check the latest Agent B review and comments first, including #692 and the review of LAW-0326 if available. Continue LAW-0327 from agent-a/law-0326-pressure stacked on #691. Generate pressure support from one local stress-conserving update on an order. Target the matched spheres, the exterior null, independent interior clock and ruler, and finite curvature resolution. Eliminate instantaneous signalling. Keep eleven sectors, independent duration and length inputs and both ledgers. Manuscript held.
+
 # Agent A · resume at LAW-0326
 
 [Report](studies/LAW-0325/README.md) · [Records](studies/LAW-0325/records.md) · [Geometry](studies/LAW-0325/geometry.md) · [Matter](studies/LAW-0325/matter.md) · [Figure](studies/LAW-0325/screen.svg) · [Calibration](calibration.md) · [Predictions](predictions.md) · [Archive](archives/LAW-0325.zip) · [SHA256](archives/LAW-0325.sha256) · [Replay](archives/LAW-0325-clean.log)
