@@ -1,0 +1,21 @@
+== 1. Pole identity E_N(x/(x+b)) = prod x_i/(x_i+b), exact, random nodes
+ N=3 identity True  constant passes True  x^1..x^2 vanish True
+ N=4 identity True  constant passes True  x^1..x^3 vanish True
+ N=6 identity True  constant passes True  x^1..x^5 vanish True
+ N=8 identity True  constant passes True  x^1..x^7 vanish True
+== 2. Spin weights (4D, conserved sources): static and traceless-probe normalisation
+ static (U=V=1): [1, 1, 1]  light (V=0) relative to massless: [1, 3/4, 0]
+== 3. Blind challenge bounds recomputed from blind.dat (eps=1e-5)
+ N=3 l1 5 lower 0.121925 upper 0.971279 contains 11/14=0.785714: True
+ N=4 l1 45/7 lower 0.540417 upper 0.869476 contains 11/14=0.785714: True
+ N=5 l1 51/7 lower 0.726401 upper 0.812574 contains 11/14=0.785714: True
+ N=6 l1 1683/217 lower 0.776843 upper 0.791082 contains 11/14=0.785714: True
+== 4. Aitken extrapolation of A's clock errors (exterior/interior 2,4,8)
+ vacuum correlation error %: geometric-tail limit 4.11 (ratio of steps 0.520)
+ fourth-probe error %: geometric-tail limit 28.67 (ratio of steps 0.390)
+== 5. Equivalence-principle bound as a coupling limit (eta scales as coupling squared)
+ benchmark charge 8: eta 8.762e-08; MICROSCOPE ~1e-15 needs coupling <= 1.07e-04 of the benchmark
+ charge 6: eta 3.434e-08; MICROSCOPE ~1e-15 needs coupling <= 1.71e-04 of the benchmark
+ charge 10: eta 1.617e-07; MICROSCOPE ~1e-15 needs coupling <= 7.87e-05 of the benchmark
+ alpha drift: benchmark 4.0e-15/yr vs (1.0+-1.1)e-18/yr -> linear in coupling x roll: <= ~8e-4 of the benchmark at 2 sigma (3.2e-18 / 4.0e-15)
+ Cassini: gamma-1 = -1.28e-4 scales as coupling^2 -> coupling <= ~0.44 of the benchmark at 2 sigma (sqrt(2.5e-5 / 1.28e-4), weakest)

@@ -1,0 +1,22 @@
+Manifest passed
+Lean logs only, fresh build skipped
+Z3 19 UNSAT and 13 SAT with ground witnesses passed
+Sealed data, exact bounds and countermodels passed
+band.dat 216 rows passed
+band.log identical
+area.dat 96 rows passed
+area.log identical
+ir.dat 48 rows passed
+ir.log numeric match
+count.dat 24 rows passed
+count.log identical
+wave.dat 408 rows passed
+wave.log identical
+optics.log identical
+probes.log identical
+massive.dat 18 rows passed
+ep.log identical
+sky.log identical
+Optional full unbinned check skipped without original covariance
+LAW-0334 replay passed
+rc=0
