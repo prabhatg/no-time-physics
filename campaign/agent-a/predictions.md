@@ -15,6 +15,18 @@ Carry keeps a conditional hypothesis available for a new test. Retire removes it
 | Carry | Missing screening times missing heating slope bounds squared escape slope | Same source. Check the three responses with the same dipole operator. |
 | Refute under equal dilution | Identical thermal hidden and visible copies as the entire cold and baryonic inventories | [Joint study](studies/LAW-0320/joint.md). Predicted ratio 1 versus about 5.36 inferred under base ΛCDM. No general dark-sector exclusion. |
 | Retire as a universal claim | One finite-cut prescription passes M1 | [Common benchmark](studies/LAW-0320/comparison.md). Driven quarter and both heavy windows miss. Repeat with matched endpoints and closed source. |
-| Carry as a discrimination test | Sign of central count response | [Joint ensemble](studies/LAW-0320/joint.md). −.213 versus +.313 depending on work. Supply a physical source before assigning a unique sign. |
+| Superseded in LAW-0321 | Sign of central count response | [Joint ensemble](studies/LAW-0320/joint.md). −.213 versus +.313 depending on work. Supply a physical source before assigning a unique sign. |
 
-The shared nonlocal length proposed in #681 remains uncalibrated. Its universality across matter and gravity is a pending test.
+At LAW-0320 the nonlocal length proposed in #681 was uncalibrated. LAW-0321 sets a numerical scale. Universality remains open.
+
+## LAW-0321 decisions
+
+| Decision | Consequence and domain | Evidence and next discriminator |
+|---|---|---|
+| Proved conditionally | Increasing conditional insertion free energy lowers or preserves mean count. Positive cost alone fails. | [Response](studies/LAW-0321/response.md). Fundamental −.11083 and adjoint +.05884 despite positive costs at every geometry. Check full color dynamics. |
+| Reject magnitude proxy | Source-even shifts −.18421, −.31846, −.50090. Every error exceeds .2. | [Mobile data](studies/LAW-0321/mobile.log). Resolve endpoint occupancy before predicting tension from M. |
+| Carry | Mixed log partition sign follows relative orientation in the specified open height field, with separate scalar costs. | [Two probes](studies/LAW-0321/paired.md). Test conditional work against hidden correlated apparatus. |
+| Retain benchmark failure | Heavy brackets recovered with interior endpoints. Slowest marked drive still below matched static quarter. | [Bench](studies/LAW-0321/bench.log). Require a convergence test. |
+| Carry conditionally | Full second-line 12-report echo 1 vs .97716. Work and coherence read W. | [Checks](studies/LAW-0321/checks.md). Rate and lapse inputs remain. |
+| Open | Conditional mirror pair 5.12 and .191, x=.4, asymmetry 80 | Test radiation and abundance jointly with a perturbation model. |
+| New null | At fixed three W the insertion cannot change residual order statistics when the ratio depends only on W. | [Next test](studies/LAW-0321/README.md). Compare interval-sensitive propagation with this null and a metric rival. |

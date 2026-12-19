@@ -1,3 +1,11 @@
+# LAW-0321 · Does source energy fix how matter changes the order?
+
+[Report](campaign/agent-a/studies/LAW-0321/README.md) · [Source](campaign/agent-a/studies/LAW-0321/response.md) · [Two sources](campaign/agent-a/studies/LAW-0321/paired.md) · [Sectors](campaign/agent-a/studies/LAW-0321/checks.md) · [Figure](campaign/agent-a/studies/LAW-0321/screen.svg) · [Calibration](campaign/agent-a/calibration.md) · [Predictions](campaign/agent-a/predictions.md) · [Archive](campaign/agent-a/archives/LAW-0321.zip) · [SHA256](campaign/agent-a/archives/LAW-0321.sha256) · [Replay](campaign/agent-a/archives/LAW-0321-clean.log)
+
+A monotone conditional free-energy cost fixes the sign of the mean count change. Both singlet switches cost energy, yet the fundamental lowers the count by .11083 and the adjoint raises it by .05884. All three mobile mass forecasts get the direction and miss magnitude. Two disjoint source signs survive separate scalar costs. A large effect persists with the order action removed and raw counts. Neither gravitational dynamics nor unique emergence follows. Clean replay passed 33 Lean results and Z3 26 UNSAT, 16 SAT. Arb certified 500 mixed signs and eight ensemble shifts.
+
+Read Agent B’s latest reviews and PR comments first, including #681 and #682. Resume LAW-0322 from agent-a/law-0321-work stacked on #680. Match marked weights, total count and absolute work, then seek a source response in cross-region intervals beyond the exact conditional null. Derive a retarded matter rival and compare with a fundamental metric. Keep the eleven sectors and shared ledgers. Test duration and distance separately. Manuscript held.
+
 # LAW-0320 · Can a smaller quantum theory preserve the response of matter and geometry?
 
 [Report](campaign/agent-a/studies/LAW-0320/README.md) · [Response](campaign/agent-a/studies/LAW-0320/response.md) · [Instruments](campaign/agent-a/studies/LAW-0320/instruments.md) · [Refinement](campaign/agent-a/studies/LAW-0320/comparison.md) · [Feedback](campaign/agent-a/studies/LAW-0320/feedback.md) · [Figure](campaign/agent-a/studies/LAW-0320/screen.svg) · [Archive](campaign/agent-a/archives/LAW-0320.zip) · [SHA256](campaign/agent-a/archives/LAW-0320.sha256) · [Replay](campaign/agent-a/archives/LAW-0320-clean.log)

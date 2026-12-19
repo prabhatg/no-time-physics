@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="425" viewBox="0 0 960 425" font-family="DejaVu Sans, sans-serif" fill="#162b43">
+<title>Source cost versus central count, and the resulting mean count shifts</title>
+<rect width="960" height="425" rx="12" fill="#f6f8fa"/>
+<text x="36" y="43" font-size="23" font-weight="bold">Positive costs can push counts in opposite directions</text>
+<text x="36" y="75" font-size="15">Conditional free energy relative to count 3</text>
+<text x="510" y="75" font-size="15">Change in mean central count</text>
+<path d="M90.00 342.00L430.00 342.00" stroke="#c4ced9" stroke-width="1"/>
+<text x="79.00" y="347.00" font-size="14" fill="#162b43" text-anchor="end">-0.2</text>
+<path d="M90.00 287.00L430.00 287.00" stroke="#c4ced9" stroke-width="1"/>
+<text x="79.00" y="292.00" font-size="14" fill="#162b43" text-anchor="end">0.0</text>
+<path d="M90.00 232.00L430.00 232.00" stroke="#c4ced9" stroke-width="1"/>
+<text x="79.00" y="237.00" font-size="14" fill="#162b43" text-anchor="end">0.2</text>
+<path d="M90.00 177.00L430.00 177.00" stroke="#c4ced9" stroke-width="1"/>
+<text x="79.00" y="182.00" font-size="14" fill="#162b43" text-anchor="end">0.4</text>
+<path d="M90.00 122.00L430.00 122.00" stroke="#c4ced9" stroke-width="1"/>
+<text x="79.00" y="127.00" font-size="14" fill="#162b43" text-anchor="end">0.6</text>
+<text x="90.00" y="370.00" font-size="14" fill="#162b43" text-anchor="middle">3</text>
+<text x="175.00" y="370.00" font-size="14" fill="#162b43" text-anchor="middle">4</text>
+<text x="260.00" y="370.00" font-size="14" fill="#162b43" text-anchor="middle">5</text>
+<text x="345.00" y="370.00" font-size="14" fill="#162b43" text-anchor="middle">6</text>
+<text x="430.00" y="370.00" font-size="14" fill="#162b43" text-anchor="middle">7</text>
+<text x="260.00" y="400.00" font-size="14" fill="#162b43" text-anchor="middle">Central count</text>
+<path d="M827.00 102.00L827.00 357.00" stroke="#73879c" stroke-width="1"/>
+<circle cx="90" cy="287.00" r="5" fill="#117367"/>
+<path d="M90.00 287.00L175.00 272.62" stroke="#117367" stroke-width="3"/>
+<circle cx="175" cy="272.62" r="5" fill="#117367"/>
+<path d="M175.00 272.62L260.00 260.11" stroke="#117367" stroke-width="3"/>
+<circle cx="260" cy="260.11" r="5" fill="#117367"/>
+<path d="M260.00 260.11L345.00 249.76" stroke="#117367" stroke-width="3"/>
+<circle cx="345" cy="249.76" r="5" fill="#117367"/>
+<path d="M345.00 249.76L430.00 241.76" stroke="#117367" stroke-width="3"/>
+<circle cx="430" cy="241.76" r="5" fill="#117367"/>
+<text x="510.00" y="133.00" font-size="14" fill="#117367" text-anchor="start">Fundamental</text>
+<path d="M827.00 153.00L740.55 153.00" stroke="#117367" stroke-width="18"/>
+<text x="732.55" y="158.00" font-size="14" fill="#117367" text-anchor="end">-0.111</text>
+<circle cx="90" cy="287.00" r="5" fill="#b14221"/>
+<path d="M90.00 287.00L175.00 292.60" stroke="#b14221" stroke-width="3"/>
+<circle cx="175" cy="292.60" r="5" fill="#b14221"/>
+<path d="M175.00 292.60L260.00 299.45" stroke="#b14221" stroke-width="3"/>
+<circle cx="260" cy="299.45" r="5" fill="#b14221"/>
+<path d="M260.00 299.45L345.00 305.64" stroke="#b14221" stroke-width="3"/>
+<circle cx="345" cy="305.64" r="5" fill="#b14221"/>
+<path d="M345.00 305.64L430.00 310.59" stroke="#b14221" stroke-width="3"/>
+<circle cx="430" cy="310.59" r="5" fill="#b14221"/>
+<text x="510.00" y="218.00" font-size="14" fill="#b14221" text-anchor="start">Adjoint</text>
+<path d="M827.00 238.00L872.90 238.00" stroke="#b14221" stroke-width="18"/>
+<text x="880.90" y="243.00" font-size="14" fill="#b14221" text-anchor="start">+0.059</text>
+<circle cx="90" cy="287.00" r="5" fill="#2b55a2"/>
+<path d="M90.00 287.00L175.00 242.59" stroke="#2b55a2" stroke-width="3"/>
+<circle cx="175" cy="242.59" r="5" fill="#2b55a2"/>
+<path d="M175.00 242.59L260.00 205.06" stroke="#2b55a2" stroke-width="3"/>
+<circle cx="260" cy="205.06" r="5" fill="#2b55a2"/>
+<path d="M260.00 205.06L345.00 172.46" stroke="#2b55a2" stroke-width="3"/>
+<circle cx="345" cy="172.46" r="5" fill="#2b55a2"/>
+<path d="M345.00 172.46L430.00 143.56" stroke="#2b55a2" stroke-width="3"/>
+<circle cx="430" cy="143.56" r="5" fill="#2b55a2"/>
+<text x="510.00" y="303.00" font-size="14" fill="#2b55a2" text-anchor="start">Mobile M = 2 (+)</text>
+<path d="M827.00 323.00L583.31 323.00" stroke="#2b55a2" stroke-width="18"/>
+<text x="575.31" y="328.00" font-size="14" fill="#2b55a2" text-anchor="end">-0.312</text>
+<text x="827.00" y="380.00" font-size="14" fill="#162b43" text-anchor="middle">0</text>
+</svg>

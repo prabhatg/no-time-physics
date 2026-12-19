@@ -19,3 +19,19 @@ The field is a finite staggered Schwinger chain on cuts of a marked 1+1 causal o
 | Vacuum and source work | No geometry-dependent vacuum subtraction. Baseline extra contact zero, stress tests ±1 | Absolute convention open. Contact can reverse the geometry response |
 
 A common set of equations connects the tests, with different boundaries, temperatures and density conventions recorded above. The [joint calculation](studies/LAW-0320/joint.md) uses one calibration for every sector within its finite ensemble. No conversion to 3+1 or identification of ℓ with a Planck length has been made.
+
+## LAW-0321 additions
+
+[Source definition](studies/LAW-0321/response.md) · [Scale checks](studies/LAW-0321/checks.md) · [Forecast](studies/LAW-0321/B-plan.md)
+
+| Quantity | Fixed choice | What remains free |
+|---|---|---|
+| Joint patches | Retain LAW-0320 and add a projected mobile pair with M=1,2,4, no scalar contact. Main active comparison M=2 positive. | Rest masses and kinetic normalization |
+| Battery | Initial 128 or equal mixture at 96 and 160. Exact final energy tags | Spectrum, switch, memory and reset cost |
+| Single 2D orders | 36 or 54 events, action coefficient .05, ε=.2 from five events, ℓ_k=√5 ℓ. Three rank diamonds with one pseudocount each. | Supplied scale and frame. Weak ε=.1,.4 controls. No independently calibrated continuum propagator |
+| Shared rule in these orders | Kernel (1−ε)^k, k strict interior count, normalized per sender with self weight. Received count determines W, matter Hamiltonian, echo rate and electric ruler. | Lapse=length=√W imposed. Null-rank boosts test kinematics |
+| Detector | 12 reports per arm at p=1,.5 on patches, p=.2 on large orders. Gaussian kick variance 2 | Reference rate, loss, pulse and phase preparation |
+| Color | Raise central string diagonal by kW for k=.375,1 | Mixing .1, broken channel energy, two-state truncation |
+| Dark | Baseline equal copy. Sensitivity x=.4,.5 in spectator temperature. Separate mirror extrapolation with asymmetry ratio 80 | No derivation of asymmetry, 3+1 history or common two-temperature Gibbs equilibrium |
+
+Independent hot and cold preparations, the uniform heavy chains and the separate driven cylinder are control domains. One universal physical calibration across them remains open.
