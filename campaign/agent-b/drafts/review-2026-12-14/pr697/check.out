@@ -1,0 +1,6 @@
+1. Interior diameter delay (surface-clock units) relative to zero radial pressure, LAW-0326 star M=1, R=10
+   alpha=.05 (q=1): 0.04681072
+   alpha=.03 (q=.6): 0.02806914
+   A reports .04681072 (q=1) and .02806914 (q=.6)
+
+2. Variance correction: halving .0000297931 gives 1.489655e-05 ; stochastic .0000153560 +- .0000003383 -> 1.36 SE
