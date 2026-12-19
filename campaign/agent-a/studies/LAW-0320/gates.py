@@ -62,3 +62,16 @@ for N in (4,6,8,10,12):
     check('binary%d'%N,unsat,*half,separate,Sum([2**j*v for j,v in enumerate(diff)])==0,logic='QF_LIA')
     X=[Real('s%d'%j) for j in range(N)]
     check('exit%d'%N,unsat,*[t>=0 for t in X],Sum(X)==0,Or(*[t>0 for t in X]),logic='QF_LRA')
+check('volume_bond',unsat,a>0,b>0,a*b*(x*y)!=a*x*(b*y))
+check('uniform_shift',unsat,s*s==1,16*((x+q-s/4)**2-(x+q)**2)!=1-8*s*(x+q))
+check('visible',unsat,d!=0,e!=0,e*e*(a+d)==e*e*a)
+check('stagger_control',sat,a==1,b==1,d==Q(1,4),a+d+b-d==a+b,a+d!=a)
+check('crossing',unsat,j>0,m>0,j*(j+1)*r==4*m,j*(j+1)*r/2!=2*m)
+check('lapse',sat,v==1,w==2,v<w,1/v>1/w)
+def fuse(x,y,t):
+    return And(x>=0,y>=0,t>=0,x+y>=t,x+t>=y,y+t>=x,(x+y+t)%2==0)
+J,I,T=Ints('spin source line')
+for level in (1,2):
+    check('string%d'%level,sat,J==level,I==J,T==0,fuse(I,J,T),fuse(J,0,J),logic='QF_LIA')
+    check('broken%d'%level,sat,J==level,I==J,T==0,fuse(I,J,0),fuse(T,0,T),logic='QF_LIA')
+    check('bad%d'%level,unsat,J==level,I!=J,fuse(I,J,0),logic='QF_LIA')

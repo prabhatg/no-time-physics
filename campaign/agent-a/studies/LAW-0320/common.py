@@ -28,13 +28,13 @@ def opened(n):
     D=L-.25*(-1.)**np.arange(n-1)
     i,j=T.nonzero()
     return T,L,M,D,i,j,np.argmax(abs(L[i]-L[j]),axis=1)
-def run(seq,dt):
+def run(seq,dt,eta=.98):
     H,L,O=zip(*seq)
     x=ground(H[0])[1]
     for h,l,u in zip(H,L,dt):
         x=expm_multiply(-1j*u*h,x)
         parity=(l[:,0]%2)[:,None]
-        x=np.hstack([x*(1-.02*parity),x*parity*np.sqrt(1-.98**2)])
+        if eta<1:x=np.hstack([x*(1-(1-eta)*parity),x*parity*np.sqrt(1-eta**2)])
         assert abs(np.linalg.norm(x)-1)<1e-9
     E,y=ground(H[-1])
     return np.array([E[0],np.vdot(x,H[-1]@x).real]),np.array([y[:,0]**2@O[-1],np.sum(abs(x)**2,1)@O[-1]])
