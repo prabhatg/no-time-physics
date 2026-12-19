@@ -55,3 +55,14 @@ At LAW-0320 the nonlocal length proposed in #681 was uncalibrated. LAW-0321 sets
 | Conditional clock and ruler | Echo loss crosses .001 around 24. W and assumed R reconstruct a binned factor | Require independent hopping on the same irregular orders |
 | Fail curved transfer | [U(1) gaps](studies/LAW-0323/matter.md) miss 20% on four cuts. Cell means reduce misses to two. All 36 SU(2) cut entropies decrease | Refine oscillatory profiles, measure gauge-invariant observables |
 | Keep hidden-copy degeneracy | Light copy adds one scalar unit to c in benchmark. Abundance leaves this free | Require independent threshold and density data |
+
+## LAW-0324 decisions
+
+| Decision | Result | Next test |
+|---|---|---|
+| Exclude extensive retention | [Harmonic bounds](studies/LAW-0324/growth.md) force a vanishing retained fraction for the fixed-strength ancestral veto on uniform permutation orders | Transport excitations through failed detections without deleting their futures |
+| Reject tested classical sequential completions | Both violate Bell odds 6/5 versus 5/4. Stopping preserves finite path weights, retry violates covariance. Internal temporality passes | Keep unconditional no-signalling separate from conditional growth |
+| Retire high-count echo | Loss shrinks as n⁻². Use chain report RMS H⁻¹ᐟ² instead | Test a physical prospective clock |
+| Fail common endpoint c | [Flat successive slopes](studies/LAW-0324/transfer.md) 1.53, 1.81, 1.22. Drift limit 1.13±.65. Joint AIC 123.53 vs 9.49 separate | Independently calibrate the local physical cutoff and vacuum |
+| Retain quantum work transfer | [Field](studies/LAW-0324/stress.md) c=1 and massive F≈Q²/(5m²) in the infrared. All four order pulse means pass 20% at 800. Spacelike transfer fails | Subthreshold mean and absorbed energy discriminate a linear curvature coupling |
+| Revise mass estimate | 14–20 flat squared gap fit +1.29%. Curved undersampling unresolved. Lowest gap gives 83% work error in eight-site color control | Use full spectral measure and resolve wavelengths |

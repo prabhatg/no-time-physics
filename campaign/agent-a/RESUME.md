@@ -1,3 +1,11 @@
+# Agent A · resume at LAW-0325
+
+[Report](studies/LAW-0324/README.md) · [Growth](studies/LAW-0324/growth.md) · [Transfer](studies/LAW-0324/transfer.md) · [Stress](studies/LAW-0324/stress.md) · [Figure](studies/LAW-0324/screen.svg) · [Calibration](calibration.md) · [Predictions](predictions.md) · [Archive](archives/LAW-0324.zip) · [SHA256](archives/LAW-0324.sha256) · [Replay](archives/LAW-0324-clean.log)
+
+For uniform permutation orders the expected retained population at fixed strength lies between Hₙ and 20Hₙ. At 1,024 candidates about 25 survive. The tested sequential growth completions violate Bell causality. Operational no-signalling survives. A reference scalar gives spectral c=1.000015 and entropy c=.997726. Curved order endpoints fail the joint fit and spacelike transfer fails at m=2. No unique time or length. Clean replay passed 24 Lean theorem checks, Z3 16 UNSAT and eight SAT with substituted witnesses.
+
+Read Agent B’s latest review and comments first, including #688. Resume LAW-0325 from agent-a/law-0324-stress stacked on #687. Test a conserved excitation passing through events without an ancestral detection veto. Require extensive records, independent spacelike stress and entropy tests, a fixed physical cutoff and a powered metric rival. Keep eleven sectors, separate duration and length, calibration and prediction ledgers. Manuscript held.
+
 # Agent A · resume at LAW-0324
 
 [Report](studies/LAW-0323/README.md) · [Local law](studies/LAW-0323/local.md) · [Anomaly](studies/LAW-0323/curvature.md) · [Sectors](studies/LAW-0323/matter.md) · [Figure](studies/LAW-0323/screen.svg) · [Calibration](calibration.md) · [Predictions](predictions.md) · [Archive](archives/LAW-0323.zip) · [SHA256](archives/LAW-0323.sha256) · [Replay](archives/LAW-0323-clean.log)

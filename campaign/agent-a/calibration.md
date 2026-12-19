@@ -62,3 +62,17 @@ Independent hot and cold preparations, the uniform heavy chains and the separate
 | Ruler | W from 8×8 binned counts, R=1 in conformal coordinates | Density, axes and hopping ratio. No independent R measurement |
 | Charge and color | Frozen spatial length √2, common central F, unit e or g. Compare to free with same sites | External time, open chain, energy and gauge-fixed tensor split |
 | Mirror | Independent copy on identical host squares the weight | Light content adds to c. The 5.12 abundance calibration is separate |
+
+## LAW-0324 · Stress, events and geometry
+
+[Report](studies/LAW-0324/README.md) · [Stress](studies/LAW-0324/stress.md) · [Order tests](studies/LAW-0324/transfer.md)
+
+| Test | Calibration | Limitation |
+|---|---|---|
+| Conserved scalar | Unit m, ring length 32, 128–2048 sites. Minimal coupling, two subtractions. Trace sum c=1.000015, entropy .997726 | Supplied metric. A curvature improvement adds 12πλ² while retaining ordinary entropy. R² contact freedom |
+| Pulse | Square change 2εm² with ε=.001. Also Gaussian subthreshold tone. Order probes m=2 and static spacelike tests m=2,4,6 | Prescribed drive, no energy source in the order |
+| Curved entropy | n=200…1600. Double truncation √N/(4π), central half-side, F endpoints 1±.225 | Paired shifts fail .076306 expectation. Physical regulator open |
+| Growth | Unit complex Gaussian variance, t=1/12, fixed threshold. Transitive percolation p=.5 exact, .05 for scale | Externally supplied proposals. 1/n readout attenuation nearly disables selection |
+| Clock and ruler | Chain reports at 50%. Conditional RMS H⁻¹ᐟ². R from two mode frequencies with calibrated coordinates | R unavailable from ranks alone. Clock retrospective |
+| Interactions | U(1), SU(2) open chains length √2 and unit coupling. Quench twice the electric energy | No evolving gauge field on an arbitrary order |
+| Mirror | Same light field on same geometry doubles entropy | Unit endpoint law failed. Sample requirement conditional only |
