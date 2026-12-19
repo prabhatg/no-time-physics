@@ -58,3 +58,10 @@ for size in (4,6,8,10):
     ok=[Or(t==-(j%2),t==1-(j%2)) for j,t in enumerate(inc)]
     check('charge%d'%size,unsat,*ok,Sum(inc)!=0,logic='QF_LIA')
     check('ambiguous%d'%size,sat,*ok,L[0]==1,L[-1]==1,logic='QF_LIA')
+check('tilt2',unsat,p>=0,q>=0,a>=b,x<=y,(p*a*x+q*b*y)*(p+q)>(p*x+q*y)*(p*a+q*b))
+check('positive_reversal',sat,x==1,y==2,a==Q(1,4),b==Q(1,2),a<1,b<1,(x*a+y*b)*2>(x+y)*(a+b))
+check('product',unsat,p>=0,q>=0,a>=b,x>=y,p*a+q*x<p*b+q*y)
+check('covariance',unsat,d+x*(-b*y)==-b*z,d!=-b*(z-x*y))
+check('moment',unsat,a>0,b>0,p>0,q>0,(p+q)**2*a*b>(p*a+q*b)*(p*b+q*a))
+check('reservoir',unsat,a+b==x+y,a!=x,y==b)
+check('coupled',sat,a==1,b==Q(9,10),x==Q(1,5),y==Q(1,10),a>b,x>y,(a+9*x)<(9*b+y))
