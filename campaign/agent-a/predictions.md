@@ -43,3 +43,15 @@ At LAW-0320 the nonlocal length proposed in #681 was uncalibrated. LAW-0321 sets
 | Conditional ruler | Coherence plus hopping separates the W=2 pair. | Requires an independent energy scale. No absolute length or time prediction. |
 | Conditional mirror test | x=.4, asymmetry 80 gives ratio 5.12 and extra radiation .191. | Radiation budget passes approximate Planck 2018 plus BAO comparison. No perturbation fit. |
 | New challenge | Match all chain counts and all interval counts before testing boundary transmission and spectral weight. | Require a causal selector without programmed future wiring. |
+
+## LAW-0323 decisions
+
+| Decision | Result | Next discriminator |
+|---|---|---|
+| Retire unbiased routing | Zero prepared bias gives zero marginal shift for the parent controller. Keep the biased apparatus prediction | Account for work of the new noise and meter |
+| Exclude local reading | [Old inverse determinant](studies/LAW-0323/local.md) requires −1/55 for joint failure. No positive size normalization across all orders at t=1/12 | Terminal filters survive. Retarded alternative gives 499/7371 conditional on eight prefix successes |
+| Close pair search | Matrix chain expansion is sufficient. Global chain totals fail | Use endpoint and phase records. Tagged π favors B, binary ensemble favors A |
+| Fail common finite-scale target | [Old curvature](studies/LAW-0323/curvature.md) c=.092±.144 vs entropy 1.955±.158. Local curvature .208±.741 unresolved | Fix regulator and stress tensor. No massive decoupling claim |
+| Conditional clock and ruler | Echo loss crosses .001 around 24. W and assumed R reconstruct a binned factor | Require independent hopping on the same irregular orders |
+| Fail curved transfer | [U(1) gaps](studies/LAW-0323/matter.md) miss 20% on four cuts. Cell means reduce misses to two. All 36 SU(2) cut entropies decrease | Refine oscillatory profiles, measure gauge-invariant observables |
+| Keep hidden-copy degeneracy | Light copy adds one scalar unit to c in benchmark. Abundance leaves this free | Require independent threshold and density data |

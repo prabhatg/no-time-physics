@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="370" viewBox="0 0 920 370" font-family="sans-serif" fill="#183451">
+<title>Two probes with overlapping pasts</title>
+<rect width="920" height="370" fill="#f4f7fa"/>
+<text x="36" y="46" font-size="25" font-weight="bold">Can both probes fail?</text>
+<text x="36" y="77" font-size="16">Condition on success at all eight earlier events.</text>
+<path d="M100 282 V149 M100 282 L276 224 V149" stroke="#395974" stroke-width="3" fill="none"/>
+<rect x="47" y="109" width="106" height="42" rx="12" fill="#183451"/><text x="100" y="136" text-anchor="middle" font-size="18" fill="white">A</text>
+<rect x="223" y="109" width="106" height="42" rx="12" fill="#183451"/><text x="276" y="136" text-anchor="middle" font-size="18" fill="white">B</text>
+<rect x="223" y="198" width="106" height="42" rx="12" fill="#183451"/><text x="276" y="225" text-anchor="middle" font-size="18" fill="white">Y × 6</text>
+<rect x="47" y="276" width="106" height="42" rx="12" fill="#183451"/><text x="100" y="303" text-anchor="middle" font-size="18" fill="white">X × 2</text>
+<text x="414" y="130" font-size="19" font-weight="bold">Two-sided determinant</text><text x="414" y="163" font-size="18">1 − 8/9 − 32/45 + 32/55</text><text x="414" y="195" font-size="23" font-weight="bold" fill="#a63536">= -1/55  (-1.82%)</text>
+<text x="414" y="250" font-size="19" font-weight="bold">Retarded noise</text><text x="414" y="283" font-size="18">1 − 8/9 − 32/81 + 32/91</text><text x="414" y="315" font-size="23" font-weight="bold" fill="#006d64">= 499/7371  (+6.77%)</text>
+<text x="36" y="351" font-size="14">Causal links point upward. Each box groups mutually unrelated events. A and B share X.</text></svg>

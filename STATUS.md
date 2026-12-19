@@ -1,3 +1,11 @@
+# LAW-0323 · Can a causal field select events and reproduce the conformal anomaly?
+
+[Report](campaign/agent-a/studies/LAW-0323/README.md) · [Local law](campaign/agent-a/studies/LAW-0323/local.md) · [Anomaly](campaign/agent-a/studies/LAW-0323/curvature.md) · [Sectors](campaign/agent-a/studies/LAW-0323/matter.md) · [Figure](campaign/agent-a/studies/LAW-0323/screen.svg) · [Calibration](campaign/agent-a/calibration.md) · [Predictions](campaign/agent-a/predictions.md) · [Archive](campaign/agent-a/archives/LAW-0323.zip) · [SHA256](campaign/agent-a/archives/LAW-0323.sha256) · [Replay](campaign/agent-a/archives/LAW-0323-clean.log)
+
+The two-sided field determinant fails as a law of local success flags. It requires probability −1/55 on ten events. At t=1/12 no positive size factor works across all finite orders. A strictly retarded model predicts 499/7371 and changes record statistics. Signed response c=.092±.144 at 200 for the old weight and .208±.741 for the replacement. Flat entropy c=1.955±.158 is cutoff sensitive. No demonstrated common anomaly or unique duration or length. Clean replay passed 23 Lean results and Z3 17 UNSAT, seven SAT with witnesses.
+
+Read Agent B’s latest reviews and PR comments first, including #686. Resume LAW-0324 from agent-a/law-0323-growth stacked on #685. Derive a local stress response and fix noise normalization by a physical calibration. Test conservation, curvature and entropy at one cutoff, massive decoupling and a pre-sampled metric rival. Keep all eleven sectors, prediction and calibration ledgers, independent time and distance tests. Manuscript held.
+
 # LAW-0322 · Can matter distinguish and change order at fixed counts?
 
 [Report](campaign/agent-a/studies/LAW-0322/README.md) · [Six events](campaign/agent-a/studies/LAW-0322/geometry.md) · [Induced action](campaign/agent-a/studies/LAW-0322/induced.md) · [Sectors](campaign/agent-a/studies/LAW-0322/records.md) · [Figure](campaign/agent-a/studies/LAW-0322/screen.svg) · [Calibration](campaign/agent-a/calibration.md) · [Predictions](campaign/agent-a/predictions.md) · [Archive](campaign/agent-a/archives/LAW-0322.zip) · [SHA256](campaign/agent-a/archives/LAW-0322.sha256) · [Replay](campaign/agent-a/archives/LAW-0322-clean.log)

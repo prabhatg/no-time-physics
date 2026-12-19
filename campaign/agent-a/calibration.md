@@ -49,3 +49,16 @@ Independent hot and cold preparations, the uniform heavy chains and the separate
 | Probes | Two-sided Pauli–Jordan cost, SJ mode entropy and separately projected regional entropy. Each strength one. | Three hypotheses, no field normalization fit. Independent oscillator conversion and readout supplied. |
 | Gauge and color | Central weight twice ordering fraction on random hosts, exterior weights one. Color probe k=.375 or 1, mixing .1. | Additional proposed coupling between laboratory and order. |
 | Ruler | W=Na and R=N/a for calibrated uniform interior hopping. | Requires energy unit, known normalization and dual-volume shape corrections on irregular cells. |
+
+## LAW-0323 · Local flags and geometric response
+
+[Report](studies/LAW-0323/README.md) · [Curved protocol](studies/LAW-0323/B-plan.md) · [Results](studies/LAW-0323/curvature.md)
+
+| Shared test | Held fixed | What remains supplied |
+|---|---|---|
+| Flags | Candidate permutations, ρ=6, m=1, t=1/12. Complex noise variance one, exponential mark | Proposal process, reservoir, strength and detectors. No need for elapsed time in flag evolution |
+| Scalar | Unit null square with density n=50,100,200, F=exp(2σ), mirrored k=2,3 profiles, m=0,1,8. Test c=1 | Geometry of sampling, signed action hypothesis, normalization. No inferred decoupling scale. 1/8 exceeds 1/(2πk) and count spacing is about .071 at n=200 |
+| Entropy and echo | Two cuts at √N/(4π), central half side. Twelve reports, rate n, top mode divided by n | Cutoff, phase, efficiency and embedding. Varying cutoff changes c |
+| Ruler | W from 8×8 binned counts, R=1 in conformal coordinates | Density, axes and hopping ratio. No independent R measurement |
+| Charge and color | Frozen spatial length √2, common central F, unit e or g. Compare to free with same sites | External time, open chain, energy and gauge-fixed tensor split |
+| Mirror | Independent copy on identical host squares the weight | Light content adds to c. The 5.12 abundance calibration is separate |
