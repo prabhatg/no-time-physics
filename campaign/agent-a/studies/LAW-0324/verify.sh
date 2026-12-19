@@ -22,7 +22,7 @@ for f in smt/*.smt2;do
  grep -Fxq "$(basename "$f" .smt2) $(z3 "$f")" gates.log
 done
 echo 'Z3 16 UNSAT 8 SAT, substituted witnesses passed'
-for mod in spectrum csg growth loss device gauge resolve action comparison order spatial weyl;do
+for mod in spectrum extras csg growth loss device gauge resolve action comparison order spatial weyl;do
  python "$mod.py" > "$t/$mod.log"
  python compare.py "$mod.log" "$t/$mod.log"
  echo "$mod passed"
