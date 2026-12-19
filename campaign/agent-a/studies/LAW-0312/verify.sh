@@ -25,4 +25,5 @@ for mod in induced glue three fermion orders scalar rectangle source crossed aud
   python compare.py "$mod.log" "$t/$mod.log"
   echo "$mod passed"
 done
+python figure.py | diff -u screen.svg -
 echo 'LAW-0312 verification passed'
