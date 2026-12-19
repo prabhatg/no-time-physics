@@ -24,9 +24,12 @@ test "$(grep -c ' sat$' gates.log)" = 12
 test "$(ls smt/*.smt2|wc -l)" = 26
 for f in smt/*.smt2;do grep -Fxq "$(basename "$f" .smt2) $(z3 "$f")" gates.log;done
 echo 'Z3 14 UNSAT and 12 SAT with ground witnesses passed'
-(cd "$d"; for s in junction waves review_math review_physics gauge spectrum thermal resources order singular conformal;do python "$s.py" >"$s.log";done)
+(cd "$d"; for s in junction waves review_math review_physics gauge spectrum thermal resources order singular connected conformal;do python "$s.py" >"$s.log";done)
 wait "$sample_pid"
 wait "$ensemble_pid"
+(cd "$d"; python figure.py)
+cmp results.svg "$d/results.svg"
+echo "Figure reproduced"
 for f in *.dat *.log;do
  case "$f" in gates.log|Junction.log)continue;;esac
  cmp "$f" "$d/$f"
