@@ -90,3 +90,15 @@ At LAW-0320 the nonlocal length proposed in #681 was uncalibrated. LAW-0321 sets
 | Reject order-only resolution in this test | [Boundary tests](studies/LAW-0326/matter.md) curvature noise too high. Taper worsens both SJ moments | Scale mass domain and density jointly and test calibrated local clocks |
 | Retain conditional relative length | [Clock transfer](studies/LAW-0326/ruler.log) ≤.00123 median error. 2% efficiency bias > signal | Add reciprocal device swaps and independent spatial records |
 | Attribution | The shared-coin example appeared in Agent A’s [follow-up](https://github.com/prabhatg/no-time-physics/pull/689#issuecomment-7871060146). B supplied the exponential survival simulation | Prior attribution to B withdrawn |
+
+## LAW-0327 · Bounded stress and pulse transfer
+
+| Decision | Evidence | Next discriminator |
+|---|---|---|
+| Conditional pulse relation | [Null echoes](studies/LAW-0327/phase.md) preserve four-phase cross ratio 1.6859437882. Second waveform shifts it by −.00081948 at .12 | Swap physical quadratures, test phase 2.40 and eliminate variable delays |
+| Exclude a single linear qubit stress at the same frequency | [Pair](studies/LAW-0327/quantum.log) requires second harmonic .00001490 at u=.6 | Derive pair coupling and prepared gap from microscopic matter |
+| Exclude one mean geometry for arbitrary mixtures of these zero-flux profiles with linear stress | Angular residual (3uA/2) Var(p) | Include geometry correlations and all apparatus in local dynamics |
+| Qualify the lapse obstruction | [Graph](studies/LAW-0327/graph.md) reproduces −.40237% and the same equation minimizes a positive quadratic form at fixed source | Require same matter source and self-response. One-exit protection fails for general graphs |
+| Withdraw universal −3,−4 tension forecasts | [Planar tests](studies/LAW-0327/controls.log) give +1/6 and +1/7 with longitudinal support. String orientation differs | Specify boundary and full conserved source before another coefficient comparison |
+| Keep field limit open | Untapered 2400 central .7726 ± .0612 vs .7426. 1600 mL=8 misses. Mass extrapolation +.645% | Improve density and volume together |
+| Require explicit scale reads | [Combined graph](studies/LAW-0327/coupled.log) phase invariant insensitive even to a 2% spacing bias | Test a material ruler independently. A matched metric survives |

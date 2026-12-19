@@ -1,0 +1,3 @@
+# Follow-up on the four-phase observable
+
+Initial equal-efficiency and common visibility controls passed. Perturb Y gain relative to X by 2%, compute induced cross-ratio error on the original four returns at Ω=.12, find an uncalibrated gain that copies the rival cross ratio if one exists in [.9,1.1]. Test reciprocal quadrature swaps and the fourth-phase residual for a phase-dependent delay. Freeze a fifth phase 2.40 and report the out-of-fit discrepancy of the gain rival. Add a nonlinear basis change common to emitted and received phases. This addresses sufficiency of the discriminator. Do not treat it as a source-independent proof.

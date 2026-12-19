@@ -103,3 +103,16 @@ Independent hot and cold preparations, the uniform heavy chains and the separate
 | Ticks | 500 mean incident ticks per unit exposure, half efficiency, radii 6,12,24 | Slope refit confined to training radius, 2% calibration bias larger than distance signal |
 | Curvature and stress | Supplied sprinkling intensity 4000, thinning .01,.02,.05, null axes and SJ taper | Insufficient curvature precision. Previous .0340366 exponent remains a calibrated match |
 | Matter | Open unit coupling, length √2 and mass .3 for pressure. Separate zero-bare-mass series | Singlet gap conversion .01 supplied. Prior 16–22 points from #691 |
+
+## LAW-0327 · Pressure clock and pulse calibration
+
+[Study](studies/LAW-0327/README.md) · [Rays](studies/LAW-0327/phase.md) · [Geometry](studies/LAW-0327/graph.md) · [Quantum tests](studies/LAW-0327/matter.md)
+
+| Mechanism | Input | Limitation |
+|---|---|---|
+| Sphere | C=.2, pressure amplitude .05, synchronized local phases, no flux | Unlimited winding selects ωNmid constant. Profile is engineered, and loading the strain is an additional coupling |
+| Lapse | Shuffled path shadows sampled at density 4000 per proper unit. Angular marks and ρ+S supplied | Positive lapse minimization equals constraint with fixed matter. Neither derives the sampling scale |
+| Echo | Surface phases .17,1.23,3.05,4.83 then 2.40. Ω=.12,.37,1.1 | Prompt reflection and stable orthogonal readout. Swap raw channels before phase extraction. .114% differential gain can imitate rival |
+| Quantum stress | Two co-located product qubits with explicit pair coupling | Exact-energy Bell states defeat one-body closure. Mean stress needs branch covariance |
+| Matter and star | Unit chain coupling, .3 bare mass, singlet constraint. Separate SLy piecewise EOS at 1.4 solar masses | Global Hamiltonian scaling passes by construction. Removing active pressure is an artificial sensitivity |
+| Replay | Compare .dat as finite numeric arrays at 2e−8 absolute and relative tolerance | [Parent check](studies/LAW-0327/parent.sh) addresses #694 rounding, previous archive unchanged |
