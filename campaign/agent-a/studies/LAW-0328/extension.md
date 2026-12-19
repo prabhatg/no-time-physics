@@ -1,0 +1,5 @@
+# Additional test after the phase and pump scores
+
+The opposite-phase branches in the primary design predict two missing covariances with the same unknown mixture weight w. Normalize angular residuals at u=.6 and line residuals after subtraction of the mean redshift moment by their equal-weight values. Both should be 4w(1−w) for w=0,.1,.25,.5,.75,1 to absolute 1e−8. Invert the line excess with a second, thermal preparation at βℏΩs=2. Vary common central charge and add an unheated hidden species. Hold out half the incident temperature. Test which mixtures, deterministic maps and unseen baths are still degenerate. A steady calibrated heat source can mimic any positive intercept. This is a follow-up motivated by the hidden-map failure, separate from the primary tests.
+
+For material response use a weak sinusoidal drive for four cycles at the first gap and at 1.25 times that frequency, compare excitation, leakage and scaling under doubled box and halved energies. No assumed universal leakage threshold. Test the static length integral independently of the phase fit and double the mass unit at fixed dimensionless transfer.
