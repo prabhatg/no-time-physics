@@ -1,0 +1,34 @@
+twist C integral perTemperature3sigma 0 -0.0054569527042 -0.0054569527042 3.46349e+08
+cell 0 p E1 E2 volume 0.00149561789 -6.093719723 -1.387804827 27
+cell 1 p E1 E2 volume 0.001012815143 -6.559524571 -1.555464903 60
+cell 2 p E1 E2 volume 0.001012815143 -6.559524571 -1.555464903 60
+cell 3 p E1 E2 volume 0.000718216017 -6.991068673 -1.718080398 112
+cell 4 p E1 E2 volume 0.001012815143 -6.559524571 -1.555464903 60
+cell 5 p E1 E2 volume 0.000718216017 -6.991068673 -1.718080398 112
+cell 6 p E1 E2 volume 0.000718216017 -6.991068673 -1.718080398 112
+cell 7 p E1 E2 volume 0.0005272300578 -7.395512363 -1.876763869 192
+two-level beta residual 1.0 <1e-10
+two-level beta residual 1.5 -0.000516525898
+two-level beta residual 2.0 <1e-10
+two-level beta residual 3.0 <1e-10
+two-level beta residual 4.0 -0.00600756249
+levels grid_max_residual 4 0.0210769121
+levels grid_max_residual 16 0.00129736
+levels grid_max_residual 64 2.86886426e-09
+twist C integral perTemperature3sigma 1 -0.0031098297018 -0.0031098297018 1.6366e+09
+cell 0 p E1 E2 volume 0.001495002736 -6.093926409 -1.387838123 54
+cell 1 p E1 E2 volume 0.001010051289 -6.560921272 -1.555664013 144
+cell 2 p E1 E2 volume 0.001010051289 -6.560921272 -1.555664013 144
+cell 3 p E1 E2 volume 0.0007078920438 -6.998706171 -1.719033282 352
+cell 4 p E1 E2 volume 0.001010051289 -6.560921272 -1.555664013 144
+cell 5 p E1 E2 volume 0.0007078920438 -6.998706171 -1.719033282 352
+cell 6 p E1 E2 volume 0.0007078920438 -6.998706171 -1.719033282 352
+cell 7 p E1 E2 volume 0.0005113185249 -7.411835721 -1.878638889 768
+two-level beta residual 1.0 <1e-10
+two-level beta residual 1.5 -6.08290473e-05
+two-level beta residual 2.0 <1e-10
+two-level beta residual 3.0 <1e-10
+two-level beta residual 4.0 -0.000613636389
+levels grid_max_residual 4 0.00846553004
+levels grid_max_residual 16 0.000117935948
+levels grid_max_residual 64 1.42108547e-14
