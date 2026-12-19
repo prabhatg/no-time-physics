@@ -10,6 +10,6 @@
 (assert
  (= (- l flux) j))
 (assert
- (let ((?x56 (+ i j)))
-(and (distinct ?x56 (- l dq)) true)))
+ (let ((?x45 (+ i j)))
+(and (distinct ?x45 (- l dq)) true)))
 (check-sat)

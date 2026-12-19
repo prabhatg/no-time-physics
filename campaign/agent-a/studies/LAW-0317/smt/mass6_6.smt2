@@ -11,8 +11,8 @@
 (assert
  (< j 6))
 (assert
- (let ((?x124 (* i j)))
- (= ?x124 4)))
+ (let ((?x78 (* i j)))
+ (= ?x78 4)))
 (assert
  (= (* (- 6 i) (- 6 j)) 4))
 (check-sat)

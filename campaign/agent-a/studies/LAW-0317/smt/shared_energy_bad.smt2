@@ -3,8 +3,8 @@
 (declare-fun j () Int)
 (declare-fun i () Int)
 (assert
- (let ((?x60 (+ i j)))
- (= ?x60 4)))
+ (let ((?x92 (+ i j)))
+ (= ?x92 4)))
 (assert
  (= (+ (+ i j) 1) 4))
 (check-sat)

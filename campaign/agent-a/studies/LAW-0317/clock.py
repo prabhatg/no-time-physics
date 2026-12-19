@@ -19,6 +19,8 @@ def sample(t,L,boost):
 c=np.array([sample(2,0,1)[0] for _ in range(256)])
 scale=c.sum(axis=0)/c[:,0].sum()
 print('raw W null-cut covers per event',scale)
+scale_se=(c-c[:,0,None]*scale).std(axis=0,ddof=1)/16/c[:,0].mean()
+print('ratio SE',scale_se)
 def printrow(label,x):
     print(label,'mean',x.mean(axis=0),'se',x.std(axis=0,ddof=1)/np.sqrt(len(x)))
 for boost in (1,4,16):
@@ -31,6 +33,9 @@ for boost in (1,4,16):
     assert np.array_equal(saved,hosts.reshape(len(hosts),-1))
     print('boost',boost)
     printrow('T',T);printrow('L',R)
+    for x in (T,R):
+        print('propagated SE',np.hypot(x.std(axis=0,ddof=1)/16,x.mean(axis=0)*scale_se/(2*scale)))
+    print('test counts min max',hosts[:,:,0].min(axis=0),hosts[:,:,0].max(axis=0))
     printrow('half overlap weight only',np.sqrt((a+b)/rho)-np.sqrt(i/rho))
     assert np.allclose(np.sqrt((a+b)/(rho/4))-np.sqrt(2*i/(rho/4)),2*R)
     print('pass T,L',abs(T.mean(0)-3)<=.15,abs(R.mean(0)-1)<=.05)

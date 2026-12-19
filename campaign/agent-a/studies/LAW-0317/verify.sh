@@ -1,0 +1,31 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1
+sha256sum --quiet -c *.sha256
+t=$(mktemp -d)
+trap 'rm -rf "$t"' EXIT
+for p in Scatter Ports Recovery;do
+  if [[ " $* " != *" --skip-lean "* ]];then
+    bash proof.sh "$p" >"$t/$p.log"
+    diff -u "$p.log" "$t/$p.log"
+    echo "$p Lean recompiled"
+  fi
+  if grep -E 'warning|sorryAx|error:' "$p.log";then exit 1;fi
+done
+test "$(cat Scatter.log Ports.log Recovery.log|grep -c 'axioms')" = 36
+python gates.py|diff -u gates.log -
+test "$(grep -c ' unsat$' gates.log)" = 40
+test "$(grep -c ' sat$' gates.log)" = 20
+test "$(ls smt/*.smt2|wc -l)" = 60
+for f in smt/*.smt2;do
+  grep -Fxq "$(basename "$f" .smt2) $(z3 "$f")" gates.log
+done
+echo 'Z3 40 UNSAT, 20 SAT'
+for mod in capacity symmetry shell routes field rescue clock covers;do
+  python "$mod.py" > "$t/$mod.log"
+  python compare.py "$mod.log" "$t/$mod.log"
+  echo "$mod passed"
+done
+python figure.py | diff -u screen.svg -
+echo 'LAW-0317 verification passed'

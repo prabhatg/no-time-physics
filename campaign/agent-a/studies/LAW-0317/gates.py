@@ -15,7 +15,14 @@ def check(name,want,*args,logic='QF_NRA'):
     if out==sat:
         m=s.model()
         assert all(is_true(m.eval(a,model_completion=True)) for a in [*args,*old])
-        if '--write' in sys.argv:Path('smt',name+'.model').write_text(m.sexpr()+'\n')
+        witness=f.with_suffix('.model')
+        if '--write' in sys.argv:
+            vs=sorted(z3util.get_vars(And(*args)),key=str)
+            witness.write_text(''.join(f'(define-fun {z} () {z.sort()} {m.eval(z).sexpr()})\n' for z in vs))
+        # Replace declarations by archived ground definitions, including algebraic roots.
+        ground=witness.read_text()+'\n'.join(z for z in f.read_text().splitlines() if not z.startswith('(declare-fun'))
+        terms=parse_smt2_string(ground)
+        assert len(terms)==len(old) and all(is_true(simplify(t)) for t in terms),name
 a,b,c,d,e,f,g,h,k,m,p,q,r,s,t,u,v,w,x,y,z=Reals('a b c d e f g h k m p q r s t u v w x y z')
 def linear(name,out,*args):check(name,out,*args,logic='QF_LIA')
 i,j,l,n,o,ph,ch,dq,flux,ii,jj=Ints('i j l n o ph ch dq flux ii jj')
@@ -49,3 +56,19 @@ for N in [3,4,5,6,7,8]:
     vals=sorted({d*y for d in range(2*N+1,4*N) for y in range(2*N+1,4*N)})
     D=[a*(a-4*N*N) for a in vals]
     check('rational'+str(N),sat if any(isqrt(d)**2==d for d in D) else unsat,Or(*[i*i==d for d in D]),i>0,i<16*N*N,logic='QF_NIA')
+# Distinct unit-shell images, with the injection directed from large to small.
+for A,B in [(1,1),(1,2),(2,3),(3,5)]:
+    vs=Ints(' '.join('t%d'%z for z in range(2*B)))
+    linear('inject%d%d'%(A,B),sat if A==B else unsat,Distinct(*vs),*[And(z>=0,z<2*A) for z in vs])
+for K in range(1,6):
+    xs=Ints(' '.join('z%d'%z for z in range(K)))
+    check('shell%d'%K,unsat,Sum([z*z for z in xs])==1,
+        Not(And(Sum([If(z!=0,1,0) for z in xs])==1, *[Abs(z)<=1 for z in xs])),logic='QF_NIA')
+for K in [1,2,3]:
+    check('dim%d'%K,unsat,i>=2,i**K==i**(K+1),logic='QF_NIA')
+check('tensor',unsat,a*(c*x+d*y)+b*(c*z+d*w)!=c*(a*x+b*z)+d*(a*y+b*w))
+check('shared',sat,a==1,b==0,c==0,d==-1,x==0,y==1,z==1,w==0,a*y+b*w!=x*b+y*d)
+check('phase_loss',unsat,r*r+t*t==1,(1+r)**2+t*t+(1-r)**2+t*t!=4)
+check('repair',unsat,r<1,r>=-1,a*a==1,a*a*(1+r)==2)
+check('code',sat,r==1,t==0,a==1,a*a*(1+r)==2)
+check('null',sat,r==-1,t==0,(1+r)**2+t*t==0)

@@ -1,2 +1,1 @@
-(define-fun x () Real
-  (root-obj (+ (* 9 (^ x 2)) (* (- 9) x) 1) 1))
+(define-fun x () Real (root-obj (+ (* 9 (^ x 2)) (* (- 9) x) 1) 1))

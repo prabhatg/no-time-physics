@@ -1,10 +1,5 @@
-(define-fun n () Int
-  1)
-(define-fun o () Int
-  1)
-(define-fun j () Int
-  1)
-(define-fun i () Int
-  2)
-(define-fun l () Int
-  1)
+(define-fun i () Int 2)
+(define-fun j () Int 1)
+(define-fun l () Int 1)
+(define-fun n () Int 1)
+(define-fun o () Int 1)
