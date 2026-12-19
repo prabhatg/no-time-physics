@@ -1,0 +1,95 @@
+; benchmark generated from python API
+(set-info :status unknown)
+(declare-fun x0 () Int)
+(declare-fun x1 () Int)
+(declare-fun x2 () Int)
+(declare-fun x3 () Int)
+(declare-fun x4 () Int)
+(declare-fun x5 () Int)
+(declare-fun x6 () Int)
+(declare-fun x7 () Int)
+(declare-fun y0 () Int)
+(declare-fun y1 () Int)
+(declare-fun y2 () Int)
+(declare-fun y3 () Int)
+(declare-fun y4 () Int)
+(declare-fun y5 () Int)
+(declare-fun y6 () Int)
+(declare-fun y7 () Int)
+(assert
+ (let (($x95 (<= x0 1)))
+ (let (($x67 (>= x0 0)))
+ (and $x67 $x95))))
+(assert
+ (let (($x114 (<= x1 1)))
+ (let (($x111 (>= x1 0)))
+ (and $x111 $x114))))
+(assert
+ (let (($x65 (<= x2 1)))
+ (let (($x75 (>= x2 0)))
+ (and $x75 $x65))))
+(assert
+ (let (($x126 (<= x3 1)))
+ (let (($x143 (>= x3 0)))
+ (and $x143 $x126))))
+(assert
+ (let (($x297 (<= x4 1)))
+ (let (($x299 (>= x4 0)))
+ (and $x299 $x297))))
+(assert
+ (let (($x182 (<= x5 1)))
+ (let (($x255 (>= x5 0)))
+ (and $x255 $x182))))
+(assert
+ (let (($x298 (<= x6 1)))
+ (let (($x122 (>= x6 0)))
+ (and $x122 $x298))))
+(assert
+ (let (($x372 (<= x7 1)))
+ (let (($x374 (>= x7 0)))
+ (and $x374 $x372))))
+(assert
+ (let (($x34 (<= y0 1)))
+ (let (($x151 (>= y0 0)))
+ (and $x151 $x34))))
+(assert
+ (let (($x149 (<= y1 1)))
+ (let (($x125 (>= y1 0)))
+ (and $x125 $x149))))
+(assert
+ (let (($x249 (<= y2 1)))
+ (let (($x51 (>= y2 0)))
+ (and $x51 $x249))))
+(assert
+ (let (($x252 (<= y3 1)))
+ (let (($x251 (>= y3 0)))
+ (and $x251 $x252))))
+(assert
+ (let (($x358 (<= y4 1)))
+ (let (($x278 (>= y4 0)))
+ (and $x278 $x358))))
+(assert
+ (let (($x212 (<= y5 1)))
+ (let (($x85 (>= y5 0)))
+ (and $x85 $x212))))
+(assert
+ (let (($x435 (<= y6 1)))
+ (let (($x452 (>= y6 0)))
+ (and $x452 $x435))))
+(assert
+ (let (($x403 (<= y7 1)))
+ (let (($x517 (>= y7 0)))
+ (and $x517 $x403))))
+(assert
+ (= (+ x0 x1 x2 x3 x4 x5 x6 x7) 4))
+(assert
+ (= (+ y0 y1 y2 y3 y4 y5 y6 y7) 4))
+(assert
+ (or (and (distinct x0 y0) true) (and (distinct x1 y1) true) (and (distinct x2 y2) true) (and (distinct x3 y3) true) (and (distinct x4 y4) true) (and (distinct x5 y5) true) (and (distinct x6 y6) true) (and (distinct x7 y7) true)))
+(assert
+ (let ((?x453 (- (+ x0 x1 x2 x3 x4 x5 x6) (+ y0 y1 y2 y3 y4 y5 y6))))
+(let ((?x322 (- (+ x0 x1 x2 x3 x4 x5) (+ y0 y1 y2 y3 y4 y5))))
+(let ((?x166 (- (+ x0 x1 x2 x3 x4) (+ y0 y1 y2 y3 y4))))
+(let ((?x425 (+ (* 1 (- (+ x0) (+ y0))) (* 2 (- (+ x0 x1) (+ y0 y1))) (* 4 (- (+ x0 x1 x2) (+ y0 y1 y2))) (* 8 (- (+ x0 x1 x2 x3) (+ y0 y1 y2 y3))) (* 16 ?x166) (* 32 ?x322) (* 64 ?x453))))
+(= ?x425 0))))))
+(check-sat)
