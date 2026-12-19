@@ -110,3 +110,13 @@ end Transfer
 #print axioms Transfer.stagger
 #print axioms Transfer.active
 #print axioms Transfer.mismatch
+
+-- Same occupation correction c at both windings. Charge scale one.
+theorem Transfer.wind (a s c : ℝ) :
+    (a/2*((-1+s/2)^2-1)+c) - (a/2*(s/2)^2+c) = -a*s/2 := by ring
+
+theorem Transfer.width (m r a b : ℝ) (hm : 0<m) (hr : 0<r)
+    (ha : 0<a) (hab : a<b) : m/(r*b)<m/(r*a) :=
+  div_lt_div_of_pos_left hm (by positivity) (mul_lt_mul_of_pos_left hab hr)
+#print axioms Transfer.wind
+#print axioms Transfer.width

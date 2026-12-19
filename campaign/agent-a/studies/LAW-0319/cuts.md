@@ -60,3 +60,21 @@ For heavy tests on the open 12-site cut use **raw** weights, open dual hopping a
 | 192 | 240 | 2244–2389 | .084 ± .009 | .102 ± .011 | .044 ± .003 |
 
 All 24 rest samples per density admitted. At the highest density 20.4% of pairs were clipped. Agreement improves in this range. Both instruments inherit the cut construction, and the correlation state was generated using the count weights. A common metric background remains possible.
+
+## Post-review controls on #675
+
+[Forecast after #677 opened](followup-plan.md) · [Evaluator](followup.py) · [Exact and numerical values](followup.log) · [Readings](followup.dat)
+
+**Stronger obstruction.** Compare two sea configurations with every flux respectively 0 and 1. Reflection at q=0 replaces the effective uncentered flux k by $-k+s_i/2$. Any energy depending only on the occupations, fixed lengths and source changes by the same amount in both comparisons. The difference of reflection changes, winding 1 minus winding 0, is therefore
+$$-\tfrac12\sum_i s_i a_i.$$
+Transfer.wind checks each summand in Lean and the wind query checks it in Z3. Thus no occupation-only counterterm implements this configuration symmetry for arbitrary unequal links. For lengths $1+s_i/4$ and 4, 8, 12 sites we get −1/2, −1 and −3/2 for both the outgoing correction and an unrelated site energy $\sum_i i^2 n_i/7$, exactly by fractions. Uniform lengths give zero difference. The centered link energy gives zero change for each winding separately. The obstruction concerns this map. Other spectral symmetries have not been classified. In particular q=1/4 is a fixed point of reflection, so reflection cannot determine its energy relative to q=0.
+
+**Width and duration.** An equal count measures equal spacetime volume at fixed density in expectation. It cannot distinguish a narrow long slab from a wide short one. We pair independent spatial and clock draws conditional on the same Poisson count M in each pair (mean 576, observed 511–635). At ρ=48, cap 60, all 128 pairs gave two rings. True widths 8 and 12, true durations 1.5 and 1. The two clocks are independent Poisson counters given the supplied durations, calibrated at 256 ticks per unit. Errors below are one SE across pairs. Transfer.width proves the strict decrease with width for positive fixed M and ρ. Z3 checks that implication and exhibits equal volumes at unequal durations.
+
+| Observable | Narrow | Wide | Paired difference |
+|---|---:|---:|---:|
+| Inferred circumference | 8.010 ± .021 | 12.122 ± .034 | — |
+| Count divided by density and inferred circumference | 1.4942 ± .0033 | .9875 ± .0025 | .5068 ± .0031 |
+| Independent counter | 1.4993 ± .0072 | .9991 ± .0054 | .5002 ± .0086 |
+
+Any common function of M alone gives zero paired contrast. The normalized contrast minus independent clock contrast is .0066 ± .0089, inside the frozen tolerance. There is a detectable residual bias against the known generator duration on the wide ring, about −1.25%. Shared M makes the two duration estimates correlated. Their difference uses paired errors. The independent counter relies on the generator's background time and a prescribed rate, so this check supports a volume conversion with finite sampling bias. It does not derive the rate.
