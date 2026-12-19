@@ -76,3 +76,13 @@ for f in ['point','lab','sweep']:
     if f=='sweep':
         z=[float(s[-1]) for s in rows]
         log('relative host change',len(z),min(z),max(z))
+# Follow-up to the #665 comment. Two half-core matrices stripped of the same
+# scalar exp(i*pi/3), which cancels from every commutator. Negative eigendirections
+# are e1 and (e1+e2)/sqrt(2), both rotations of e3.
+from sympy import diag,Matrix,eye
+leftCore=diag(-1,1,1)
+B=Matrix([[0,-1,0],[-1,0,0],[0,0,1]])
+W=leftCore*B*leftCore.inv()*B.inv()
+assert W==diag(-1,-1,1) and leftCore*leftCore.inv()*B*B.inv()==eye(3)
+assert (leftCore*B.inv())*(B*eye(3))==leftCore
+log('interleaved exact trace vs regrouped trace',W.trace(),3)

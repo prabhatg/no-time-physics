@@ -59,3 +59,7 @@ Sum through $K-2$ and use the exponential tail for the constant factor thereafte
 ## Four-dimensional boundary
 
 Following [Johnston](https://arxiv.org/abs/0806.3083), use the future cover matrix L with $K_0=\sqrt{\rho/6}\,L/(2\pi)$, $K_m=K_0\sum_{j\ge0}(-m^2 K_0/\rho)^j$. In flat 3+1 the empty-interval weight is $e^{-\pi\rho(\tau^2)^2/24}$. Integrating the normalized half Gaussian in $\tau^2$ gives $1/(2\pi)$, checked numerically. The continuum retarded target is $\theta(t)[\delta(\tau^2)/(2\pi)-\theta(\tau^2)m J_1(m\tau)/(4\pi\tau)]$. A vortex would require a closed codimension-two flux sheet with oriented intersections against spanning surfaces, transport to a common frame and consistent changes of spanning surface. No intrinsic sheet ensemble or four-dimensional color result here.
+
+### Further exact control from the follow-up on #665
+
+After the primary tests, use two half cores with negative eigendirections $(1,0,0)$ and $(1,1,0)/\sqrt2$. Each SU(3) matrix is $e^{i\pi/3}(I-2P)$ for the corresponding rank-one projector P. Take the based loops in the order A, B, reverse A, reverse B on the same field. The common scalar cancels. Exact multiplication gives $ABA^{-1}B^{-1}=\mathrm{diag}(-1,-1,1)$, trace −1, while regrouping by zero net windings gives trace 3. The shared-edge cancellation remains exact. This challenges an extension to arbitrary closed words, leaving the nested Haar integration for two monotone paths intact. See controls.py.
