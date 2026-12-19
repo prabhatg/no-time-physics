@@ -144,3 +144,16 @@ Independent hot and cold preparations, the uniform heavy chains and the separate
 | Stellar projection | σ=1, c=1, λ=1 in chosen units | Linear delay variance .000927932 at α=.05, .000925650 at .03. Thermal slope 3.62193649×10⁻⁶. A doubled λ quadruples variance at fixed c |
 | Matter | Compact dilation coupling, first gap normalization, bare masses .3 and .4, supplied colored chain | Thermal singlet response changes. Two free colors double energy noise before interactions |
 | Scale | Poisson ticks, rod marks, four-volume rate and external rest mass | Calibrated massive flight and length break wall equivalence. Global scaling with compensating rates survives |
+
+## LAW-0330 · One trace, geometry and two independent counting instruments
+
+[Study](studies/LAW-0330/README.md) · [Agent B #700](https://github.com/prabhatg/no-time-physics/pull/700)
+
+|Instrument|Supplied or calibrated|Transferred test and limitation|
+|---|---|---|
+|Cubic order|Periodic cuts, leapfrog h=.4, spacing one, invariant Gaussian, Einstein trace, positive sign convention|Recover edges and persistent sites on shuffled cuts. One spatial dimension gives zero loop. Coupling reflection in the massless trace follows by construction.|
+|Flat 1+1 diamonds|Eight new orders at each n, fixed embedded windows and entropy double cutoff|At 1200, 2400, 4800, 9600 cross stress 1.354, .715, .936, .871. Proxy .910, .920, .993, .889. Entropy 1.987, 2.111, 2.238, 2.373. [Errors and estimator details](studies/LAW-0330/orders.md).|
+|Size law|Inverse-root correction, independent sizes, estimated errors treated as known|Stress .975 ± .111, proxy .849 ± .146, entropy 1.280 ± .463. Conditional Arb arithmetic. The half-width .5 continuum gives apparent stress .902.|
+|2+1 diamonds|Eight orders each at 1500, 3000. Longest-chain Green function, SJ state, supplied radius, times and signature|Within-order ratios .193 ± 3.187 and 1.371 ± 1.180. Matched continuum .879 and .852. Symmetry projection exploratory.|
+|Driven records|m=1, gain .012, baseline four million counts, 4096 preparations per phase and channel|Separate Poisson ticks, marks and volume, common imposed response. Compensating rates preserve the distributions. Independent duration and length scales remain open.|
+|Matter and temperature|Free scalar image sum, dual photon copy, charged and singlet chains, supplied gap and couplings|Thermal energy breaks vacuum degeneracy. Dilation is a finite interacting analogue. A hidden opposite copy cancels the third moment.|

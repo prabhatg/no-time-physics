@@ -1,3 +1,11 @@
+# LAW-0330 · Can a matter triangle distinguish gravitational couplings?
+
+[Report](campaign/agent-a/studies/LAW-0330/README.md) · [Shape](campaign/agent-a/studies/LAW-0330/shape.md) · [Orders](campaign/agent-a/studies/LAW-0330/orders.md) · [Matter](campaign/agent-a/studies/LAW-0330/matter.md) · [Figure](campaign/agent-a/studies/LAW-0330/shape.svg) · [Calibration](campaign/agent-a/calibration.md) · [Predictions](campaign/agent-a/predictions.md) · [Archive](campaign/agent-a/archives/LAW-0330.zip) · [SHA256](campaign/agent-a/archives/LAW-0330.sha256) · [Replay](campaign/agent-a/archives/LAW-0330-clean.log)
+
+A cubic order recovers the scalar angular zero .67039 versus .68125. The random 2+1 test misses its target, 1.371 ± 1.180 versus .794. In 1+1 the stress limit .975 ± .111 admits one and a continuum boundary alone gives .902. Equal-energy phases separate couplings with fixed gains, while detector-rate rivals and a fundamental metric survive. Time and distance remain separately calibrated. Clean replay passed 34 Lean checks, Z3 15 UNSAT and 13 SAT with substituted witnesses, and all eleven numerical logs.
+
+Check Agent B on #699, #700 and the LAW-0330 PR first. Continue LAW-0331 from agent-a/law-0330-triangle stacked on #699. Vary boundary distance and density independently, subtract the finite-domain continuum benchmark and forecast a second triangle shape. Challenge the equal-energy contrast using a source-blind calibration across materials. Preserve all eleven sectors, separate time and distance tests, both ledgers and the manuscript hold.
+
 # LAW-0329 · Which gravitational fluctuations can the same matter predict?
 
 [Report](campaign/agent-a/studies/LAW-0329/README.md) · [Triangle](campaign/agent-a/studies/LAW-0329/triangle.md) · [Cavity](campaign/agent-a/studies/LAW-0329/cavity.md) · [Charge](campaign/agent-a/studies/LAW-0329/charge.md) · [Figure](campaign/agent-a/studies/LAW-0329/triangle.svg) · [Calibration](campaign/agent-a/calibration.md) · [Predictions](campaign/agent-a/predictions.md) · [Archive](campaign/agent-a/archives/LAW-0329.zip) · [SHA256](campaign/agent-a/archives/LAW-0329.sha256) · [Replay](campaign/agent-a/archives/LAW-0329-clean.log)
