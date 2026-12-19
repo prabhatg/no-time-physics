@@ -157,3 +157,17 @@ Independent hot and cold preparations, the uniform heavy chains and the separate
 |2+1 diamonds|Eight orders each at 1500, 3000. Longest-chain Green function, SJ state, supplied radius, times and signature|Within-order ratios .193 ± 3.187 and 1.371 ± 1.180. Matched continuum .879 and .852. Symmetry projection exploratory.|
 |Driven records|m=1, gain .012, baseline four million counts, 4096 preparations per phase and channel|Separate Poisson ticks, marks and volume, common imposed response. Compensating rates preserve the distributions. Independent duration and length scales remain open.|
 |Matter and temperature|Free scalar image sum, dual photon copy, charged and singlet chains, supplied gap and couplings|Thermal energy breaks vacuum degeneracy. Dilation is a finite interacting analogue. A hidden opposite copy cancels the third moment.|
+
+## LAW-0331 · Which stiffness does a mechanical reading measure?
+
+[Eleven sectors](studies/LAW-0331/README.md) · [Physical audit](studies/LAW-0331/reachability.md) · [Review #702](https://github.com/prabhatg/no-time-physics/pull/702)
+
+|Experiment|Inputs fixed before comparison|What remains free|
+|---|---|---|
+|Length response|Open charged and color singlet chains with T/L + LV + mM, entropy, two mean constraints and initially B=0|Supports and absolute energy. The four-length operator removes the specified support family. A cubic support survives.|
+|Thermal switch|Six sites, masses 1 and .75, common initial β, independently calibrated supports per temperature. Hold supports fixed across protocols.|An unmeasured .006 change of switch curvature reverses the sign. Closed pairs cannot implement the shared Gibbs branch infinitesimally.|
+|Bare exchange|No work source at fixed length, exactly bare-energy-conserving unitary on 3500 states|Interactions that store energy, a finite linewidth or a third body relax the premise.|
+|Many copies|All global unitaries, product preparation, no auxiliary entropy reservoir, bare final energies, additive supports|Locality, duration, work storage and control cost. The limiting stiffness depends on the order of operations.|
+|Counters|4096 trials, Poisson counts with one million nominal ticks or marks, imposed strain .01. Separate channels.|Clock rate and spatial detection density can absorb changes of units. A shared metric still fits both.|
+|Order probes|Fixed physical packets on supplied diamonds, density and boundary crossed. Triangle reclassified as a free-field test.|No calibrated microscopic length, tensor equation or resolved discreteness effect.|
+|Distances|Six DESI DR2 log ratios with within-pair errors and original Pantheon 40-bin covariance. Conditional Gaussian process, reference Ωm=.30, free offset and stochastic mark scale.|Conditioning on the present removes the endpoint prediction. The cone, energy exchange and early universe require a completion. No CMB fit or independent dark matter estimate.|
