@@ -130,3 +130,17 @@ Independent hot and cold preparations, the uniform heavy chains and the separate
 | Heat and energy | Chiral central charge, line or circle state, two-level thermometer gap ℏΩs | Half-temperature check and negative-frequency spectrum. Fixed unread channel can masquerade as steady heating |
 | Quantum | Programmed coherent boost, separate pump, branch selector and joint readout | Accessible coherence depends on retaining the pump. No gravitational origin established |
 | Material | Two-state density truncation, massless box, four-size fit. SLy active pressure coefficient varied ±1% | 32-site +.390% extrapolation, sensitive to truncation. Radius sensitivity 293.163 m with 3.161 m RMS |
+
+## LAW-0329 · which records determine gravitational coupling?
+
+[Study](studies/LAW-0329/README.md) · [Agent B #698](https://github.com/prabhatg/no-time-physics/pull/698)
+
+| Instrument | Supplied or calibrated | Transfer and limitation |
+|---|---|---|
+| Vacuum tensor | Free 3+1 scalar, Minkowski state, fixed G and linear response | Orthogonal spin channels imply ξ ↔ 1/3−ξ at zero mass. Direction weighting, boundaries or medium can break it |
+| Curvature triangle | Three spacelike probes, matched positive responses and calibrated shape | Positive gains cancel. Zero trace gives undefined ratio. A second independent species alters magnitude |
+| Cavity | Two Dirichlet walls at 1 and 2, ideal fixed support, all signed mode pairs, causal filter τ=.12 | Conserved density, flux and pressures predict wall, ruler and interior reflector without a target amplitude fit. Coupling still free |
+| Orders | Eight hosts per n=1200,2400,4800, embedding, finite differences, entropy double cut | Largest stress c=.821 ± .060, anomaly proxy .869 ± .096, entropy slope .955 ± .162. Shared windows and cutoff systematics |
+| Stellar projection | σ=1, c=1, λ=1 in chosen units | Linear delay variance .000927932 at α=.05, .000925650 at .03. Thermal slope 3.62193649×10⁻⁶. A doubled λ quadruples variance at fixed c |
+| Matter | Compact dilation coupling, first gap normalization, bare masses .3 and .4, supplied colored chain | Thermal singlet response changes. Two free colors double energy noise before interactions |
+| Scale | Poisson ticks, rod marks, four-volume rate and external rest mass | Calibrated massive flight and length break wall equivalence. Global scaling with compensating rates survives |

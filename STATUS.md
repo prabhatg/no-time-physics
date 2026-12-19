@@ -1,3 +1,11 @@
+# LAW-0329 · Which gravitational fluctuations can the same matter predict?
+
+[Report](campaign/agent-a/studies/LAW-0329/README.md) · [Triangle](campaign/agent-a/studies/LAW-0329/triangle.md) · [Cavity](campaign/agent-a/studies/LAW-0329/cavity.md) · [Charge](campaign/agent-a/studies/LAW-0329/charge.md) · [Figure](campaign/agent-a/studies/LAW-0329/triangle.svg) · [Calibration](campaign/agent-a/calibration.md) · [Predictions](campaign/agent-a/predictions.md) · [Archive](campaign/agent-a/archives/LAW-0329.zip) · [SHA256](campaign/agent-a/archives/LAW-0329.sha256) · [Replay](campaign/agent-a/archives/LAW-0329-clean.log)
+
+In an unbounded massless scalar vacuum ξ and 1/3−ξ are indistinguishable by two-point linear readouts. An equilateral Ricci triangle reverses sign. A separate conserved cavity test gives identical wall timing but different ruler noise. Order stress c=.821 ± .060 at 4800. A material transfer coefficient is still needed. Time and length remain calibrated. Clean replay passed 39 Lean checks and Z3 18 UNSAT and 12 SAT with ground substitutions.
+
+Read the latest Agent B review and PR thread first, including #698 and #697. Continue LAW-0330 from agent-a/law-0329-blind stacked on #697. Try to recover the signed trace triangle from finite-order probes at several shapes and separations. Include angular modes, detector noise, shared calibration and a non-Gaussian rival. Preserve eleven sectors, the independent emergence tests, both ledgers and the manuscript hold.
+
 # LAW-0328 · Can stress fluctuations predict a second independent reading?
 
 [Report](campaign/agent-a/studies/LAW-0328/README.md) · [Channel](campaign/agent-a/studies/LAW-0328/channel.md) · [Noise](campaign/agent-a/studies/LAW-0328/noise.md) · [Matter](campaign/agent-a/studies/LAW-0328/matter.md) · [Figure](campaign/agent-a/studies/LAW-0328/delay.svg) · [Calibration](campaign/agent-a/calibration.md) · [Predictions](campaign/agent-a/predictions.md) · [Archive](campaign/agent-a/archives/LAW-0328.zip) · [SHA256](campaign/agent-a/archives/LAW-0328.sha256) · [Replay](campaign/agent-a/archives/LAW-0328-clean.log)
