@@ -75,3 +75,7 @@ for level in (1,2):
     check('string%d'%level,sat,J==level,I==J,T==0,fuse(I,J,T),fuse(J,0,J),logic='QF_LIA')
     check('broken%d'%level,sat,J==level,I==J,T==0,fuse(I,J,0),fuse(T,0,T),logic='QF_LIA')
     check('bad%d'%level,unsat,J==level,I!=J,fuse(I,J,0),logic='QF_LIA')
+check('tilt',unsat,k>0,v*z>u*u,-k*v*z+u*k*u>=0)
+check('redistribute',unsat,x<0,x+2*y==0,y<=0)
+check('contact',sat,v==1,w==2,c==-1,q==1,v<w,(Q(1,2)+c)*q*q*v>(Q(1,2)+c)*q*q*w)
+check('factorization',sat,a==1,n==4,b==2,m==2,a*n==b*m,n!=m)
