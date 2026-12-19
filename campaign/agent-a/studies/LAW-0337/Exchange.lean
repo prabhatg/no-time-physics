@@ -1,0 +1,148 @@
+import Mathlib.Tactic.Positivity
+import Mathlib.Data.Real.Basic
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.Ring
+import Mathlib.Tactic.LinearCombination
+namespace Exchange
+noncomputable section
+variable (x y z a c r s t u v k m p A B N M : ℝ)
+
+theorem basis :
+    3*B/16*(2*(a+c))^2+M*2*(a+c)*(c-a)+N*(c-a)^2 =
+    (3*B/4-2*M+N)*a^2+2*(3*B/4-N)*a*c+(3*B/4+2*M+N)*c^2 := by ring
+
+theorem proj :
+    (B*(a+2*c)^2-A*(a-c)^2)/3 =
+    (B-A)/3*a^2+2*((2*B+A)/3)*a*c+(4*B-A)/3*c^2 := by ring
+
+theorem detProj :
+    (B-A)/3*((4*B-A)/3)-((2*B+A)/3)^2 = -A*B := by ring
+
+theorem solve (h : x*a+y*c=u) (i : y*a+z*c=v) :
+    (x*z-y^2)*a=z*u-y*v ∧ (x*z-y^2)*c=x*v-y*u := by
+  constructor
+  · linear_combination z*h-y*i
+  · linear_combination x*i-y*h
+
+theorem delay (h : x*a+y*c=u) (i : y*a+z*c=v) :
+    (x*z-y^2)*(c-a)=(x+y)*v-(y+z)*u := by
+  linear_combination (x+y)*i-(y+z)*h
+
+theorem reciprocal (h : x*a+y*c=u) (i : y*a+z*c=v)
+    (j : x*r+y*s=t) (l : y*r+z*s=p) :
+    u*r+v*s=t*a+p*c := by
+  linear_combination -r*h-s*i+a*j+c*l
+
+theorem radiation (h : x*a+y*c=1) (i : y*a+z*c=0)
+    (j : x*r+y*s=1) (l : y*r+z*s= -1) :
+    r= -(c-a) := by
+  linarith [reciprocal x y z a c r s 1 1 0 (-1) h i j l]
+
+theorem null_iff (d : x*z-y^2 ≠ 0) (h : x*a+y*c=1) (i : y*a+z*c=2) :
+    c=a ↔ 2*x+y-z=0 := by
+  have e : (x*z-y^2)*(c-a)=2*x+y-z := by
+    linear_combination (x+y)*i-(y+z)*h
+  rw [← e, mul_eq_zero, or_iff_right d, sub_eq_zero]
+
+theorem invisible (h : 2*x+y=z) :
+    (x+y)*(v+2*t)-(y+z)*(u+t)=(x+y)*v-(y+z)*u := by
+  linear_combination t*h
+
+theorem projectorNull :
+    2*((B-A)/3)+(2*B+A)/3-(4*B-A)/3=0 := by ring
+
+theorem kgTrace :
+    (k+2*z-8*r*z)-(k+m+4*r*z)= -m+(2-12*r)*z := by ring
+
+theorem improved :
+    (k+m+4*r*z)*a-(k+2*z-8*r*z)*c =
+    (k+m)*a-(k+2*z)*c+4*r*z*(a+2*c) := by ring
+
+theorem kgEnergy (h : u+v=1) (i : x=k+m+z) :
+    (x+k+m)*u+z*v=x+(k+m)*(u-v) := by
+  rw [i]
+  linear_combination (k+m+z)*h
+
+theorem ward (h : u+v=1) (i : x=k+m+z) :
+    2*z*v+(x-k-m)*u-z*v=z := by
+  linear_combination u*i+z*h
+
+theorem einstein (h : c=1) (i : a+c= -r) :
+    a= -1-r ∧ c-a=2+r := by constructor <;> linarith
+
+theorem logTransfer :
+    (31*a^2+130*a*c+127*c^2) =
+    32*(a+2*c)^2-(a-c)^2 := by ring
+
+theorem logInverse :
+    31*(-u+v)^2+130*(-u+v)*u+127*u^2=28*u^2+68*u*v+31*v^2 := by ring
+
+theorem logBlind :
+    (34*(u+t)+31*(v+2*t))-(28*(u+t)+34*(v+2*t)) =
+    (34*u+31*v)-(28*u+34*v) := by ring
+
+theorem edgeSignal :
+    2*(3*t-31*s)+(1+t-65*s)-(1-t-127*s)=8*t := by ring
+
+theorem kineticTwin :
+    (a+t)-(c+t)=a-c := by ring
+
+theorem countScale (h : t*s=1) :
+    (r*t^4)*(p*s)^4=r*p^4 := by
+  calc
+    _ = r*p^4*(t*s)^4 := by ring
+    _ = _ := by rw [h];ring
+
+theorem mirror (i : a < t) : a < 2*t-a := by linarith
+
+theorem mirrorCos : (2*t-a)-2*t= -a := by ring
+
+theorem edgeNonzero (d : x*z-y^2 ≠ 0)
+    (h : x*a+y*c=1) (i : y*a+z*c=2)
+    (g : x=3*t-31*s) (j : y=1+t-65*s) (l : z=1-t-127*s)
+    (n : t ≠ 0) : c ≠ a := by
+  intro eq
+  have e := (null_iff x y z a c d h i).mp eq
+  apply n
+  linarith
+
+theorem boundDetector (g : 0 < m)
+    (h : 4*(m*a^2)^2*x ≤ 4*v*2*(3*m)^2*(4*t)*t^4) :
+    x*a^4 ≤ 72*v*t^5 := by
+  apply le_of_mul_le_mul_left _ (show 0 < 4*m^2 by positivity)
+  linarith
+
+theorem zDilation (h : 0 < t) (n : r ≠ 1) :
+    t*r ≠ t := by
+  intro ht
+  apply n
+  apply mul_left_cancel₀ (ne_of_gt h)
+  simpa using ht
+end
+end Exchange
+#print axioms Exchange.basis
+#print axioms Exchange.proj
+#print axioms Exchange.detProj
+#print axioms Exchange.solve
+#print axioms Exchange.delay
+#print axioms Exchange.reciprocal
+#print axioms Exchange.radiation
+#print axioms Exchange.null_iff
+#print axioms Exchange.invisible
+#print axioms Exchange.projectorNull
+#print axioms Exchange.kgTrace
+#print axioms Exchange.improved
+#print axioms Exchange.kgEnergy
+#print axioms Exchange.ward
+#print axioms Exchange.einstein
+#print axioms Exchange.logTransfer
+#print axioms Exchange.logInverse
+#print axioms Exchange.logBlind
+#print axioms Exchange.edgeSignal
+#print axioms Exchange.kineticTwin
+#print axioms Exchange.countScale
+#print axioms Exchange.mirror
+#print axioms Exchange.mirrorCos
+#print axioms Exchange.edgeNonzero
+#print axioms Exchange.boundDetector
+#print axioms Exchange.zDilation

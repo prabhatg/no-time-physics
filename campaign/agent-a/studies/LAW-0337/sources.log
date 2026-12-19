@@ -1,30 +1,30 @@
 D layers 65536 4
-min max det -0.96591533 -0.02839813
-max K, inverse, prior A/B drift, projector, windows 1.404118 15.230443 9.196028e-06 0.10864863 0.30375313
-p 0 max lapse, spatial, relative delay errors, signs reversed 15.23044 11.69388 1.768283 2 0 1
-p 0.5 max lapse, spatial, relative delay errors, signs reversed 9.383504 7.269527 0.8455909 1 0 0
-p 1 max lapse, spatial, relative delay errors, signs reversed 3.536565 2.845176 0.2304631 1 0 0
-q8 dust, radiation [np.float64(14.2304434932613), np.float64(12.693878273704797), np.float64(-1.5365652195565023)] [np.float64(1.5365652195565023), np.float64(3.8451759039267266), np.float64(2.3086106843702243)]
+min max det -0.96591558 -0.028398203
+max K, inverse, prior A/B drift, projector, windows 1.404118 15.230408 9.154269e-06 0.10864867 0.30375317
+p 0 max lapse, spatial, relative delay errors, signs reversed 15.23041 11.69385 1.76828 2 0 1
+p 0.5 max lapse, spatial, relative delay errors, signs reversed 9.383484 7.26951 0.8455897 1 0 0
+p 1 max lapse, spatial, relative delay errors, signs reversed 3.53656 2.845171 0.2304629 1 0 0
+q8 dust, radiation [np.float64(14.2304084396651), np.float64(12.693848552751971), np.float64(-1.5365598869131283)] [np.float64(1.5365598869131283), np.float64(3.8451710693597754), np.float64(2.308611182446647)]
 D layers 65536 192
-min max det -1.000028 -0.90267752
-max K, inverse, prior A/B drift, projector, windows 0.11275699 0.036429443 1.841257e-05 0.0055090268 0.10683867
-p 0 max lapse, spatial, relative delay errors, signs reversed 0.01709858 0.03642944 0.00966543 0 0 0
-p 0.5 max lapse, spatial, relative delay errors, signs reversed 0.001116138 0.01932226 0.008175359 0 0 0
-p 1 max lapse, spatial, relative delay errors, signs reversed 0.01933086 0.002215075 0.007181978 0 0 0
-q8 dust, radiation [np.float64(-0.9829014167378745), np.float64(1.0364294426616973), np.float64(2.019330859399572)] [np.float64(-2.019330859399572), np.float64(1.0022150750827001), np.float64(3.021545934482272)]
+min max det -1.0000283 -0.90267763
+max K, inverse, prior A/B drift, projector, windows 0.11275704 0.036429421 1.836064e-05 0.0055089782 0.10683898
+p 0 max lapse, spatial, relative delay errors, signs reversed 0.01709876 0.03642942 0.009665329 0 0 0
+p 0.5 max lapse, spatial, relative delay errors, signs reversed 0.001115948 0.01932228 0.008175292 0 0 0
+p 1 max lapse, spatial, relative delay errors, signs reversed 0.01933066 0.002215145 0.007181935 0 0 0
+q8 dust, radiation [np.float64(-0.9829012373567249), np.float64(1.036429420961781), np.float64(2.019330658318506)] [np.float64(-2.019330658318506), np.float64(1.0022151453835442), np.float64(3.0215458037020504)]
 D layers 262144 4
-min max det -0.98005693 -0.35055473
-max K, inverse, prior A/B drift, projector, windows 0.90435641 0.72716504 2.161275e-05 0.055341108 0.15403958
-p 0 max lapse, spatial, relative delay errors, signs reversed 0.727165 0.6483077 0.03942866 0 0 0
-p 0.5 max lapse, spatial, relative delay errors, signs reversed 0.4030112 0.3996167 0.01619279 0 0 0
-p 1 max lapse, spatial, relative delay errors, signs reversed 0.07885731 0.1509256 0.02607121 0 0 0
-q8 dust, radiation [np.float64(-0.27283496229935317), np.float64(1.648307727191303), np.float64(1.921142689490656)] [np.float64(-1.921142689490656), np.float64(1.1509256178718554), np.float64(3.0720683073625112)]
+min max det -0.98005884 -0.35055535
+max K, inverse, prior A/B drift, projector, windows 0.90435668 0.72716628 2.1306673e-05 0.055341378 0.15403985
+p 0 max lapse, spatial, relative delay errors, signs reversed 0.7271663 0.6483066 0.03942985 0 0 0
+p 0.5 max lapse, spatial, relative delay errors, signs reversed 0.403013 0.3996167 0.0161923 0 0 0
+p 1 max lapse, spatial, relative delay errors, signs reversed 0.07885969 0.1509268 0.02607091 0 0 0
+q8 dust, radiation [np.float64(-0.2728337172192739), np.float64(1.6483065907542687), np.float64(1.9211403079735425)] [np.float64(-1.9211403079735425), np.float64(1.1509267547789555), np.float64(3.072067062752498)]
 D layers 262144 192
-min max det -0.99999171 -0.96817841
-max K, inverse, prior A/B drift, projector, windows 0.037936679 0.011468904 4.0981807e-05 0.00076842375 0.0049452269
-p 0 max lapse, spatial, relative delay errors, signs reversed 0.006316075 0.0114689 0.002576415 0 0 0
-p 0.5 max lapse, spatial, relative delay errors, signs reversed 0.0006205464 0.006538692 0.002382828 0 0 0
-p 1 max lapse, spatial, relative delay errors, signs reversed 0.005152829 0.001608481 0.00225377 0 0 0
-q8 dust, radiation [np.float64(-0.9936839254425343), np.float64(1.0114689039037024), np.float64(2.005152829346237)] [np.float64(-2.005152829346237), np.float64(1.0016084808231522), np.float64(3.006761310169389)]
-records 57 baseline links 130515 max paired log error t,x,delay [1.01286885e-05 7.00539685e-06 3.17684336e-05]
+min max det -0.99999406 -0.96817931
+max K, inverse, prior A/B drift, projector, windows 0.037937072 0.01146874 4.0583021e-05 0.00076803086 0.004947536
+p 0 max lapse, spatial, relative delay errors, signs reversed 0.006317405 0.01146874 0.002575668 0 0 0
+p 0.5 max lapse, spatial, relative delay errors, signs reversed 0.0006219679 0.006538838 0.002382321 0 0 0
+p 1 max lapse, spatial, relative delay errors, signs reversed 0.005151335 0.001608936 0.002253424 0 0 0
+q8 dust, radiation [np.float64(-0.9936825953595784), np.float64(1.0114687398615518), np.float64(2.00515133522113)] [np.float64(-2.00515133522113), np.float64(1.0016089364625165), np.float64(3.0067602716836466)]
+records 57 baseline links 130515 max paired log error t,x,delay [1.01271515e-05 7.01332793e-06 3.17695717e-05]
 conformal rival [0, 1, 0, np.float64(0.001), np.int64(100084599), np.int64(100093256), np.int64(130515), np.int64(0)]

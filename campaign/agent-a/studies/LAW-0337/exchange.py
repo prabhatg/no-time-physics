@@ -1,3 +1,4 @@
+from refine import polished
 from scalar import *
 from pathlib import Path
 def evaluate(args,N,ds,controls=False):
@@ -5,7 +6,7 @@ def evaluate(args,N,ds,controls=False):
     rad=reduce(R,raw)
     K=regular(*args)
     w=Cheb([.5,.5])
-    t,a=GL(N)
+    t,a=polished(N)
     X=2*t*t-1;T=t[:,None]
     weight=a[:,None]*a*(1-T)*T**3
     z=g*T**4*(1-t*t)**2
