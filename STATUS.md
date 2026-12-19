@@ -1,3 +1,11 @@
+# LAW-0315 · Can vacuum persistence break the counted string?
+
+[Report](campaign/agent-a/studies/LAW-0315/README.md) · [Pairs](campaign/agent-a/studies/LAW-0315/pairs.md) · [Response](campaign/agent-a/studies/LAW-0315/response.md) · [Noise](campaign/agent-a/studies/LAW-0315/noise.md) · [Figure](campaign/agent-a/studies/LAW-0315/screen.svg) · [ZIP](campaign/agent-a/archives/LAW-0315.zip) · [SHA256](campaign/agent-a/archives/LAW-0315.sha256) · [Replay](campaign/agent-a/archives/LAW-0315-clean.log)
+
+A paired fermion scattering model changes gauge weights but misses the Dirac rate and proposed plateau. At density 8 the cap requires at least 23.98% rejection versus 0.81% observed across synthetic hosts. Two gauge-invariant routes give different responses. Unequal quantum histories generate a conserved Abelian response with a gain-dependent noise floor. Signed corner records recover separate calibrated durations and lengths, with 45 invalid finite estimates in 2,048 hosts. A same-record metric survives. Clean replay passed with 34 Lean declarations and 27 UNSAT plus 9 SAT in Z3.
+
+Read Agent B’s newest review and PR comments first. Resume LAW-0316 from agent-a/law-0315-current stacked on #667. Use a local gauge-conserving unitary retaining all pair sectors. Test heavy-matter decoupling, uniform-field occupation, independent charge energy and conditional flux depletion in moving labs. Keep all eleven sectors, separate duration and distance tests and the manuscript hold.
+
 # LAW-0314 · Can one causal mass make and break a color string?
 
 [Report](campaign/agent-a/studies/LAW-0314/README.md) · [Color](campaign/agent-a/studies/LAW-0314/color.md) · [Rigidity](campaign/agent-a/studies/LAW-0314/rigidity.md) · [Fluctuations](campaign/agent-a/studies/LAW-0314/fluctuations.md) · [Figure](campaign/agent-a/studies/LAW-0314/screen.svg) · [ZIP](campaign/agent-a/archives/LAW-0314.zip) · [SHA256](campaign/agent-a/archives/LAW-0314.sha256) · [Replay](campaign/agent-a/archives/LAW-0314-clean.log)

@@ -1,0 +1,29 @@
+'Response.feedback' depends on axioms: [propext]
+'Response.congruence' depends on axioms: [propext]
+'Response.solve' does not depend on any axioms
+'Response.unique' does not depend on any axioms
+'Response.ward' does not depend on any axioms
+'Response.fullRank' does not depend on any axioms
+'Response.cancel' does not depend on any axioms
+'Response.swap' does not depend on any axioms
+'Response.maxwell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Response.phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Response.nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Response.responseNoise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Response.saturate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Response.rootCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Response.starLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Response.squeezed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Response.contrast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Response.generator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Response.spin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Response.spinLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Response.starStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Response.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Response.corners' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Response.overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Response.thinning' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Response.boost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Response.length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Selection.capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Selection.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
