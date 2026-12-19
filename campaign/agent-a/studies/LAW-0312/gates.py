@@ -44,3 +44,9 @@ check('metricTwin',sat,a==1,b==2,x==a**4,y==b**4/16,x==y)
 i,j,l,N=Ints('i j l N')
 check('oddOctet',unsat,Distinct(i,j,l),*[And(u>=0,u<=2,(N-u)%2==0) for u in [i,j,l]],logic='QF_LIA')
 check('angleProduct',unsat,a>=0,b>=0,c>=0,a+b+c==3,a*b*c>1)
+# 3x3 triangular Leibniz minor and squared magnitude of an odd winding
+def det(u,v,w,x,y,z,a,b,c):
+    return u*(y*c-z*b)-v*(x*c-z*a)+w*(x*b-y*a)
+check('triangular',unsat,det(d,0,0,x,d,0,y,z,d)!=d**3)
+check('signOdd',unsat,a>0,b>0,x*x+y*y==1,
+      Or(a*a+4*b*b*y*y!=a*a+4*b*b*(1-x*x),And(x!=0,a*a+4*b*b*y*y>=a*a+4*b*b)))
