@@ -1,18 +1,18 @@
 import sympy as S
 import numpy as np
 from improve import rule,form,regular,Cheb,ch,pi,c,sqrt
-def opt(K):
+def opt(K,extra=False):
     rows=[]
-    for p in [S.Rational(1,2),S.Integer(1),S.Rational(3,2),S.Integer(2)]:
+    for p in [S.Rational(1,2),S.Integer(1),S.Rational(3,2),S.Integer(2)]+([S.Rational(5,2)] if extra else []):
         a,b=[S.Integer(1)],[S.Integer(0)]
         for i in range(1,K):
             b.append((a[-1]+b[-1]*(p+i-1))/i)
             a.append(a[-1]*(p+i-1)/i)
         if p==1:bulk=S.Matrix([b])
         rows.append(a)
-        if p>1:rows.append(b)
+        if 1<p<=2:rows.append(b)
     A=S.Matrix(rows)
-    target=S.Matrix([0,0,0,-S.Rational(2,3),0,0])
+    target=S.Matrix([0,0,0,-S.Rational(2,3),0,0]+([0] if extra else []))
     mult=(A*A.T).inv()*target
     v=A.T*mult
     assert A*v==target and (v.T*v)[0]==(mult.T*target)[0]
@@ -41,15 +41,17 @@ def evalWeights(z,vs):
     weights=np.zeros((len(vs),3,len(x)))
     allv=np.zeros((len(vs),len(vs[-1])+2))
     for j,v in enumerate(vs):allv[j,:len(v)]=v
-    for n in range(allv.shape[1]-2):
-        f=allv[:,n];g=allv[:,n+1];h=allv[:,n+2]
-        weights[:,0]+=f[:,None]*p
-        weights[:,1]+=(g-f)[:,None]*(x*p)
-        weights[:,2]+=(h-2*g+f)[:,None]*(x*x*p)
-        p*=x/(n+1)
+    for start in range(0,len(x),8192):
+        sl=slice(start,start+8192)
+        X=x[sl]
+        P=np.empty((allv.shape[1]-2,len(X)))
+        P[0]=p[sl]
+        for n in range(1,len(P)):P[n]=P[n-1]*X/n
+        weights[:,0,sl]=allv[:,:-2]@P
+        weights[:,1,sl]=(np.diff(allv)[:,:-1]@P)*X
+        weights[:,2,sl]=(np.diff(allv,n=2)@P)*(X*X)
     return i,weights
-def grid(N,vs):
-    rho=65536
+def grid(N,vs,rho=65536,qs=(1,2,4,8)):
     K=regular(22,19,17)
     w=Cheb([.5,.5])
     t,a=rule(N)
@@ -62,7 +64,7 @@ def grid(N,vs):
     measure=-4*rho**1.5/sqrt(6)*(T**3*(1-T)*a[:,None]*a)[mask]
     W,D,E=U.transpose(1,0,2)
     ans=[]
-    for q in (1,2,4,8):
+    for q in qs:
         tt=24*ch.chebval((q*t)**2/32-1,R).T[mask]
         y=rz*q*q/4
         C=np.cos(np.sqrt(y));f=form(y,y+q*q*B0/4)
