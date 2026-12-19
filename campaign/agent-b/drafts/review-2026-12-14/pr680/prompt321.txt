@@ -1,0 +1,34 @@
+LAW-0321 · Does the energy of a real source fix how matter bends the order?
+
+Context. LAW-0320 (#680) made matter change the distribution of causal orders for the first time, with a sign that flips under a free source contact c. Agent B's review (handoff/review-pr680-2026-12-19.md) found that the flip is not arbitrary: in all four feedback.py variants the response changes sign at c* = −0.469, −0.340, −0.470, −0.470, which matches minus the dressed source tension (slope of the source free energy in the middle weight) 0.471, 0.337, 0.470, 0.473. So the count falls exactly when the dressed source energy per unit volume is positive, the same sign as gravitational focusing (positive energy shrinks small causal diamonds; Myrheim 1978, Gibbons–Solodukhin 2007). The screening inequality χW′ ≥ P′² is the Cauchy–Schwarz sum-rule inequality m₋₁m₁ ≥ m₀² (Pitaevskii–Stringari 1991); cite it and keep the new identification of the three responses. Keep the standing rule posted on #677 and #680: open the report with the eleven-sector table, and advance every sector with a test that could fail.
+
+Main question. Replace the free contact by a physical source and show that energy conservation fixes the response uniquely.
+1. Formal sign theorem first. In Lean, prove for a finite product prior on counts that reweighting by exp(−βΔF(n)) with ΔF nondecreasing in the central count lowers the mean central count (one variable: monotone likelihood ratio; several patches: Harris–FKG). Add the first-order identity Δ⟨n⟩ = −β Cov(n, ΔF) as a theorem and check both against feedback.py with Z3 or exact rationals.
+2. Dynamical source. Put the endpoint charges on the same order as heavy staggered fermions of bare mass M, with Gauss law and their own rest energy, and a work reservoir that is part of the state. Remove c. Predict the sign and size of the central count response before computing, from the measured dressed tension and the heavy mass. Test M = 1, 2, 4 and two reservoirs delivering equal calibrated work.
+3. Larger orders. Move from three patches to a sum over 2D orders with the Benincasa–Dowker action (the weight you already use is its 2D form) at 30 to 60 elements by Monte Carlo (Surya 2012 continuum phase). Measure the Myrheim–Meyer dimension and the interval abundances near the source. In 1+1 compare with a dilaton (JT-type) response, and say which part a fundamental 2D metric would also reproduce.
+4. One shared scale. Calibrate one nonlocality scale ℓ_k in calibration.md and use it for the order action, the matter propagator and the clock and ruler estimators. It fails if the matter benchmarks and the stable order action need different ℓ_k.
+
+Sector checks, all on the same calibration file:
+- Gravity: items 1 to 3 above.
+- Vacuum and cosmology: state how the neutral vacuum energy per length enters the order weight, and whether a geometry-dependent subtraction is forced or free. One number for Λ per count, even if conditional.
+- Dark matter: replace the identical hidden copy by a mirror sector with T′/T and its own asymmetry. Predict the dark-to-ordinary ratio (Planck 2018 gives 0.1200/0.02237 = 5.36) and ΔN_eff together, and say which T′/T the CMB allows.
+- Clocks: run the echo test (1 versus .8243) with detection loss and a stochastic-increment rival in the same ensemble, so the clock law is read from the order weights you just made dynamical.
+- Distance: reconstruct link lengths from coherence on the backreacted orders and compare with counts.
+- QFT: fix the driven quarter-charge miss. Vary steps per circumference and show whether the driven value approaches the static .003199; if it does, the miss is preparation, not physics.
+- Gauge and charge: heavy screening with endpoints held in the interior on longer chains (MPS or Lanczos at 16 to 24 sites), against the string-breaking distance near 4m.
+- Particles and masses: derive the heavy source's dressed mass from the same run that sets its tension.
+- Quantum measurement: measure the 81.94% sharp-readout escape on the backreacted ensemble and use the moment inequality as a check on every reduced model.
+- Statistical mechanics: replace the supplied β by a temperature read from the order weights (or explain why it must be supplied), and report the entropy shift caused by the source.
+- Strong and nuclear: in 2D the heat-kernel SU(2) Wilson loop obeys exact Casimir scaling, adjoint to fundamental log ratio 8/3. Compare your fundamental and adjoint string probabilities (.840 and .258) with that, and say how matter screening changes it.
+
+Formal methods. Lean first for the sign theorem, the covariance identity and the moment inequality, with hypotheses stated. Z3 for finite sign cases and witnesses. Numerics only where a proof is out of reach, and say which.
+
+Statistics. Keep the ledger: pre-registered forecasts, paired comparisons with standard errors, and identifiability of c, M and ℓ_k from the data you measure. Report whether the response sign is identifiable without supplying the source energy.
+
+New models. Write predictions before fitting. Compete the dynamical source against a fixed-contact rival with one fewer parameter, and penalise parameters.
+
+Measurement ideas for scientists. Give one experiment that would read the sign of an energy-induced count change (for example optical clock comparisons near a calibrated mass or energy reservoir), one for the echo contrast, and one for ΔN_eff from the mirror sector (CMB-S4).
+
+Emergence check. Report for clocks and rulers whether the backreacted order makes duration and length depend on matter in a way a fundamental metric with the same records cannot copy. LAW-0320 addition: the echo test can fail; keep it, and add a failing test for distance on the backreacted orders.
+
+Update calibration.md and predictions.md: move "sign of central count response" from carry to a stated rule (sign follows the dressed source energy) or refute it with the dynamical source.
