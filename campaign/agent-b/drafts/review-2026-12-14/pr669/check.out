@@ -1,0 +1,27 @@
+== 1. Benchmarks in rates.log and capacity.log ==
+  sigma = 3 rho f/2 = 0.3  Schwinger rate -(s/2pi)log(1-e^{-pi m^2/s}) = 1.35215462e-6 (rates.log 1.35215461996e-6)
+  breaking count 2M/sigma = 6.666666667 (rates.log 6.666666667)
+  unbroken loop at area 0.25: e^{-sigma/4} = 0.92774348633 (rates.log cap 0.92774348633)
+  rejection bound: |E[W|S]-E[W]| = (1-P)|E[W|S]-E[W|not S]| <= (1-P)(1-(-1/2)) = (3/2)(1-P)
+   density 2: required rejection 0.04445681951 -> loop shift needed 0.066685229
+   density 4: required rejection 0.1847743253 -> loop shift needed 0.27716149
+   density 8: required rejection 0.2397664627 -> loop shift needed 0.35964969
+  route difference 0.49862 - (-0.03789) = 0.53651 (A 0.53651)
+
+== 2. Why B's no-pair weighting was backwards ==
+  Conditioning on no pairs keeps the histories in which the string did NOT break; breaking lives in the
+  pair sector. A's bound shows the selection is far too weak anyway (0.81% against 23.98% at density 8).
+
+== 3. Exact target for LAW-0316: the massive Schwinger model (1+1 QED, one Dirac flavour) ==
+  condensate Sigma = e^gamma/(2 pi^{3/2}) e = 0.1599288349 e
+   external charge q=0.25 e: small-m string tension m*Sigma*(1-cos 2 pi q) = 0.15992883 m e
+   external charge q=0.5 e: small-m string tension m*Sigma*(1-cos 2 pi q) = 0.31985767 m e
+   external charge q=1.0 e: small-m string tension m*Sigma*(1-cos 2 pi q) = 0.0 m e
+  integer charges are screened, fractional charges confined; at large m the tension tends to the bare e^2 q^2/2.
+
+== 4. A count-defined foliation that respects boosts ==
+  boost  1: mean longest chain 24.524 +/- 0.039  (2 sqrt(rho) tau = 28.28)
+  boost  4: mean longest chain 24.566 +/- 0.038  (2 sqrt(rho) tau = 28.28)
+  boost 16: mean longest chain 24.539 +/- 0.039  (2 sqrt(rho) tau = 28.28)
+  -> the layer index depends only on proper time from the root, so layer-by-layer evolution about a root
+     needs no preferred frame (the Ulam constant 2 is approached from below at finite size).
