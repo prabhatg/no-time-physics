@@ -48,6 +48,8 @@ else
 fi
 (cd "$t";python modcheck.py > modcheck.log)
 python compare.py modcheck.log "$t/modcheck.log"
+(cd "$t";python odd.py > odd.log)
+python compare.py odd.log "$t/odd.log"
 (cd "$t";python stats.py > stats.log)
 python compare.py stats.log "$t/stats.log"
 for f in thermal0.dat thermal5.dat thermal10.dat areas.dat;do python compare.py "$f" "$t/$f";done
