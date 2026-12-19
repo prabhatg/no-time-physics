@@ -1,0 +1,24 @@
+48 A2 c a shifted_a 0.002037586953 0.003056380429 163.5922005 81.79610026
+48 spin2 roots min max and residue sum 4.000001416 125.9577681 654.3688021
+48 scalar roots min max and residue sum 2.907446459 62.09059814 138.2123558
+48 filter x<=1 raw eps 0.999999982 1 0.9994570788 1.000077558
+48 filter x<=32 raw eps 0.9769528219 1.000027563 0.9764099187 1.00010512
+48 bad tensor pole and threshold contact 35.92377598 12.48263438
+48 bad filter x<=1 raw eps 0.9999976761 1 0.9994547729 1.000077558
+48 trace mirror u xi F0(x=32) baseline rival fractional_change -1.266429431 0.3777382385 0.0005444356533 0.0006151488858 0.1298835448
+48 two-match u xi d held_x8_fraction scalar_pole -1.315573173 0.3859288621 -0.0001233221635 0.03230456688 369.1675429
+mirror threshold True third mismatch True bad filter covers True
+relative inverse, photon and trace checks below 1e−9
+96 A2 c a shifted_a 0.002037586953 0.003056380429 163.5922005 81.79610026
+96 spin2 roots min max and residue sum 4.00000009 125.9577682 654.3688021
+96 scalar roots min max and residue sum 2.907446459 63.55543303 138.2123558
+96 filter x<=1 raw eps 0.999999982 1 0.9994570788 1.000077558
+96 filter x<=32 raw eps 0.9769528219 1.000027563 0.9764099187 1.00010512
+96 bad tensor pole and threshold contact 35.92377598 12.48263438
+96 bad filter x<=1 raw eps 0.9999976761 1 0.9994547729 1.000077558
+96 trace mirror u xi F0(x=32) baseline rival fractional_change -1.266429431 0.3777382385 0.0005444356533 0.0006151488858 0.1298835448
+96 two-match u xi d held_x8_fraction scalar_pole -1.315573173 0.3859288621 -0.0001233221635 0.03230456688 369.1675429
+mirror threshold True third mismatch True bad filter covers True
+relative inverse, photon and trace checks below 1e−9
+48 vs 96 node discrepancies at 1e-8 | min tensor mass squared | max scalar mass squared
+All except the two moving in-band edges meet tolerance

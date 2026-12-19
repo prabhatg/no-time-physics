@@ -1,0 +1,11 @@
+mean V2 / pi (-T + r)*(T + r)*(7*T**4 - 28*T**2*r**2 + 5*r**4)/2160
+integral V2 / pi^2 8*T**9/8505
+rho, shear epsilon^2, conformal epsilon^2
+0.0625 -0.000337953252 0.270142803
+1 -0.0203434881 0.970980318
+16 -0.35973503 1.98944773
+256 0.737050725 2.83858791
+4096 0.940010727 2.96066378
+65536 0.985289942 2.99023196
+node doubling below 1e-6 absolute True
+shear dilute negative True last within 5 percent True

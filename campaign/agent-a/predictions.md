@@ -179,3 +179,14 @@ At LAW-0320 the nonlocal length proposed in #681 was uncalibrated. LAW-0321 sets
 |Reject at these sizes|[Clock universality](studies/LAW-0334/ir.md) misses 5% even with infrared fitting. The fourth error falls but remains .312. Area slopes fail rank stability.|Improve the vacuum and spatial regulator jointly.|
 |Refute the named pure count-driven model|LAW-0332 zero-drift A=.7 gives 0/4096 twice. The .01 case gives χ² above 91,000 per [review #707](https://github.com/prabhatg/no-time-physics/pull/707).|Keep this version closed.|
 |Retire a noise preference|[LAW-0334](studies/LAW-0334/sky.md) favors A=0 for the late linear alternative even with unbinned Pantheon+ covariance.|Require a new conserved source before further fitting.|
+
+## LAW-0335 · Falsifiers across probes
+
+|Decision|Result|Next discriminator|
+|---|---|---|
+|Carry the action test|[Shear](studies/LAW-0335/geometric-limit.md) has leading correction −144/(5√6π√(ρT⁴)).|Use perturbations with fixed endpoints and vary the spatial momentum.|
+|Reject the universal scalar replacement|[Static and optical equality](studies/LAW-0335/order.md) gives formal endpoints 1.000521 at six nodes versus residue 1. The signed scalar cut precludes the positive filter.|Derive the tensor and trace inverses from a stationary order action.|
+|Reject this common normalization|[Entropy](studies/LAW-0335/ar.md) returns 11.545 and 18.419 versus assumed 1. [Mass transfer](studies/LAW-0335/matter.md) gives the opposite central sign for both cuts.|Keep the observation algebra fixed and measure charge on those links.|
+|Carry conditionally|[Current to shear](studies/LAW-0335/ruler.md) passes 108 synthetic cases. Identical spectra permit a doubled circle and a neutral field can change the shear.|Use independent flux and external curvature.|
+|Retain the clock discrepancy|[Paired data](studies/LAW-0335/uv.md) improve fourth transfer by .08016 ± .06819 but fail 5% gain tolerance.|Match the measured smearing functions between the order and exact vacuum.|
+|Bound the coupling|[Composition](studies/LAW-0335/order.md) constrains the fraction of the benchmark to .000119 at the positive +1σ edge or .000210 at +1.96σ, .000280 for the conservative unsigned envelope. Cassini permits .434. Clock drift permits .000789 of the reference coupling times roll at 1.96σ.|Include independent material charges and constrain the roll separately.|
