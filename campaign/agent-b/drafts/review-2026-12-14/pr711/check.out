@@ -1,0 +1,20 @@
+== 1. BD 4D nonlocality function and its Mellin moment
+ p=0.5: numeric -1.41170839399e-17  closed form 0.0
+ p=1.0: numeric 1.09838192141e-34  closed form 0.0
+ p=1.5: numeric 1.83870826356e-34  closed form 0.0
+ p=2.0: numeric -1.0  closed form -1.0
+ p=2.5: numeric -5.31736155272  closed form -5.31736155272
+== 2. H(y): closed form against direct integral
+ y=0.01: direct (-1.2909421321095 - 7.9778572624008e-20j) closed -1.2909421321095
+ y=0.2: direct -0.86671626731139 closed -0.86671626731139
+ y=0.7: direct 0.010316425744736 closed 0.010316425744736
+== 3. Shear coefficient from the integral formula, against A's table and the asymptote
+ rho=16: integral -0.35973503  A -0.35973503  asymptote 0.0643638385  (A2-asym)*rho -6.7856
+ rho=256: integral 0.737050725  A 0.737050725  asymptote 0.76609096  (A2-asym)*rho -7.4343
+ rho=4096: integral 0.94001073  A 0.940010727  asymptote 0.94152274  (A2-asym)*rho -6.1932
+ rho=65536: integral 0.985289724  A 0.985289942  asymptote 0.985380685  (A2-asym)*rho -5.9612
+== 4. Clock errors against inner resolution: per-doubling drop
+ drops 4.006 4.01  -> linear in log n, no geometric convergence to extrapolate
+== 5. Implied discreteness scale if the BD coupling is fixed by entanglement
+ prescription A: G/l^2 = 11.545 -> discreteness length l = l_P / 3.398
+ prescription B: G/l^2 = 18.419 -> discreteness length l = l_P / 4.292

@@ -1,0 +1,31 @@
+Running n=500 j=0
+Running n=2000 j=0
+Running n=500 j=1
+Running n=500 j=2
+Running n=1000 j=0
+Running n=2000 j=1
+Running n=1000 j=1
+Running n=1000 j=2
+Running n=2000 j=2
+pairs.csv identical
+ar.dat identical
+layer.dat identical
+ranks.dat identical
+response.dat identical
+uv.dat numerically equal, largest absolute difference 3.000044657142098e-12
+uv_bins.dat numerically equal, largest absolute difference 1.000088900582341e-12
+ar.log identical
+compact.log identical
+determinant.log identical
+geometric.log identical
+mink.log identical
+pencil.log identical
+response.log identical
+sample.log identical
+shift.log identical
+symbol.log identical
+tests.log identical
+uv_stats.log identical
+results.svg numerically equal, largest absolute difference 7.61815499572549e-10
+All outputs identical or numerically equal
+rc=0
