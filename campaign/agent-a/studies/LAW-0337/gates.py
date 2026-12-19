@@ -63,3 +63,21 @@ for row in Path('matrix792.dat').read_text().splitlines():
     box=[Abs(v-RealVal(q))<=tol for v,q in zip((x,y,z),(xx,yy,zz))]
     check('window'+k,unsat,*box,Or(D>=0,Abs(x)>=.05,Abs(y-1)>=.05,Abs(z-1)>=.05,
           Abs(I)>=-D*RealVal('1/200'),Abs(z+D)>=-D/20,Abs(y+D)>=-D/20,Abs(x)>=-D/20))
+from itertools import permutations
+# A nonempty proper invariant set containing identity is equivalent to disconnection.
+for n in (3,4,5):
+    states=list(permutations(range(n)))
+    mark={t:Bool('b'+str(i)) for i,t in enumerate(states)}
+    for restricted in (0,1):
+        edges=[]
+        for st in states:
+            for j in range(n-1-restricted):
+                dest=list(st)
+                dest[j],dest[j+1]=dest[j+1],dest[j]
+                edges.append(mark[st]==mark[tuple(dest)])
+        check('cut%d_%d'%(n,restricted),sat if restricted else unsat,mark[states[0]],Not(And(*mark.values())),*edges,logic='QF_FD')
+m=Real("m")
+check('variance',unsat,t>0,m>0,(t*m)**2*a==t*x,m*m*b==x,t*a!=b)
+check('correlated',sat,a>0,x==a,y==a,z==a,x+y+2*z!=x+y)
+check('gaugeTwin',unsat,a>0,b>a,x*(2+a)==2,y*(2+b)==2,x<=y)
+check('volumeFree',unsat,t>0,x>0,y>0,a*(x+y)==x,b*(t*x+t*y)==t*x,a!=b)

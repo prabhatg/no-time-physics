@@ -1,3 +1,5 @@
+import Mathlib.Tactic.FieldSimp
+import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Positivity
 import Mathlib.Data.Real.Basic
 import Mathlib.Tactic.Linarith
@@ -118,6 +120,48 @@ theorem zDilation (h : 0 < t) (n : r ≠ 1) :
   apply n
   apply mul_left_cancel₀ (ne_of_gt h)
   simpa using ht
+theorem balance (h : 0 < x) (i : 0 < y) (p : ℝ) :
+    x * (p * (min x y / x)) = y * (p * (min y x / y)) := by
+  rw [min_comm y x]
+  field_simp
+
+theorem replica (h : 0 < x) (i : 0 < y) (j : 0 < z) (l : 0 < u) :
+    x*y * (min (x*y) (z*u) / (x*y)) =
+      z*u * (min (z*u) (x*y) / (z*u)) := by
+  rw [min_comm (z*u) (x*y)]
+  field_simp
+
+theorem volumeCancels (h : x+y ≠ 0) (i : r ≠ 0) :
+    r*x / (r*x+r*y) = x/(x+y) := by
+  rw [← mul_add]
+  field_simp; ring
+
+theorem shell : (1-(1:ℝ)/2^5)/5 / ((1-(1:ℝ)/2^4)/4) = 62/75 := by norm_num
+
+theorem exponent (h : t*m=1) (i : k^3*t^11=m^6*x^8) :
+    k^3=m^17*x^8 := by
+  calc
+    _ = k^3*(t*m)^11 := by rw [h];ring
+    _ = (k^3*t^11)*m^11 := by ring
+    _ = _ := by rw [i];ring
+
+theorem independent :
+    (a+b)^2+(a-b)^2=2*(a^2+b^2) := by ring
+
+theorem additive (h : u=x+y+2*z) (i : z=0) : u=x+y := by linarith
+
+theorem massTrend (h : 0 < m) (i : 0 < t) :
+    (t*k)/(t*m)^2=(k/m^2)/t := by field_simp; ring
+
+theorem weightTwin (h : x+y ≠ 0) (i : t ≠ 0) :
+    (t*x*a+t*y*b)/(t*x+t*y)=(x*a+y*b)/(x+y) := by
+  rw [← mul_add, mul_assoc, mul_assoc t y b, ← mul_add]
+  field_simp; ring
+
+theorem susceptibility (h : 0 < r) (j : r < s) :
+    2/(2+s)<2/(2+r) := by
+  apply (div_lt_div_iff₀ (by linarith) (by linarith)).mpr
+  linarith
 end
 end Exchange
 #print axioms Exchange.basis
@@ -146,3 +190,13 @@ end Exchange
 #print axioms Exchange.edgeNonzero
 #print axioms Exchange.boundDetector
 #print axioms Exchange.zDilation
+#print axioms Exchange.balance
+#print axioms Exchange.replica
+#print axioms Exchange.volumeCancels
+#print axioms Exchange.shell
+#print axioms Exchange.exponent
+#print axioms Exchange.independent
+#print axioms Exchange.additive
+#print axioms Exchange.massTrend
+#print axioms Exchange.weightTwin
+#print axioms Exchange.susceptibility
