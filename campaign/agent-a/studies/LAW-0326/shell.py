@@ -78,3 +78,9 @@ if __name__=='__main__':
         print('e radial distance two areal radii ratio',e,dist,12/6)
     a=np.loadtxt('patch.dat')[:,-1]
     print('S before after increment records nats',4*pi,4*pi*1.1**2,4*pi*.21,-a@np.log(a))
+    # Secondary conditional comparison. Four interior registers transported with the front.
+    hits=np.loadtxt('patch.dat')[:,:4].sum(axis=1)
+    flag=(2*(1+.1*hits)>2.1)
+    b=a[flag]/a[flag].sum()
+    dS=4*pi*((1+.1*hits[flag])**2-1)
+    print('cross probability conditional Shannon mean horizon delta',a[flag].sum(),-b@np.log(b),b@dS)
