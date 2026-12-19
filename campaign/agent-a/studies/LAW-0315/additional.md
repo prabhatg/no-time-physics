@@ -1,0 +1,3 @@
+# Follow-up after the primary scores
+
+The zero-pair probability and the expected number of pairs differ at finite occupation. Compute both from the same singular values. Reuse all primary hosts, report the expected count per unit area per color against the Dirac mean, and verify equality only in the dilute limit. Add a four-site exact flux example, a flux-free two-site check of the unsubtracted determinant, an explicit phase ambiguity and a mass scan on the four-site example. Verify reweighting beyond linear response on that minimal order. Predictions are exploratory consequences of the graph ansatz. Do not use them to redefine the primary tests.
