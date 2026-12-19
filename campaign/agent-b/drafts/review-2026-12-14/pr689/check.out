@@ -1,0 +1,15 @@
+1. Population bound pieces
+ sum_r (9/10)^floor(r/2) = 20.000000000000004
+ n=64 q=0.5: simulated mean 8.285, formula 8.101, retained fraction 0.1266
+ n=64 q=0.9: simulated mean 24.395, formula 24.415, retained fraction 0.3815
+ n=256 q=0.5: simulated mean 10.840, formula 10.862, retained fraction 0.0424
+ n=256 q=0.9: simulated mean 37.870, formula 38.218, retained fraction 0.1493
+ (independent per-event survival q^past already shows the harmonic law; the all-ancestors veto only makes it stricter)
+
+2. Weyl endpoint target: c/6 * log(1.225/0.775) = 0.076306
+   Reported shift at n=1600: -0.030 +- 0.015, i.e. 7.1 SE below target
+   Cutoff diagnostic: in flat space, if the cutoff is a fixed proper length, raising the local density near one endpoint
+   by a factor k should add (c/12) log k to S (half of (c/6) log k per endpoint, since eps scales as k^-1/2).
+   k=1.5: expected +0.0338 nats for c=1
+   k=2: expected +0.0578 nats for c=1
+   k=4: expected +0.1155 nats for c=1
