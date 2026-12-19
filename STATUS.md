@@ -1,3 +1,11 @@
+# LAW-0334 · Does counting volume suffice, or must the unit field gravitate?
+
+[Report](campaign/agent-a/studies/LAW-0334/README.md) · [Counts](campaign/agent-a/studies/LAW-0334/count.md) · [Unit field](campaign/agent-a/studies/LAW-0334/field.md) · [Tensor test](campaign/agent-a/studies/LAW-0334/tensor.md) · [Vacuum](campaign/agent-a/studies/LAW-0334/ir.md) · [Cosmology](campaign/agent-a/studies/LAW-0334/sky.md) · [Calibration](campaign/agent-a/calibration.md) · [Predictions](campaign/agent-a/predictions.md) · [Archive](campaign/agent-a/archives/LAW-0334.zip) · [SHA-256](campaign/agent-a/archives/LAW-0334.sha256) · [Replay](campaign/agent-a/archives/LAW-0334-clean.log)
+
+Adopt constant proper sampling density as a working postulate. Local count ratios 1.508 and .669 distinguish the geometries. A specified nonuniversal scalar fails composition, light delay and clock tests. A six-scale blind synthetic test brackets the massless tensor residue 11/14 between .77684 and .79109 under positivity and contact bounds. The fourth clock response still misses by 31.2%. Entropy slopes depend on rank. The linear joint cosmology fit favors zero added noise. Neither proper unit is derived. A fundamental metric survives. Full verification includes 33 Lean declarations, 19 UNSAT and 13 SAT Z3 results and unbinned Pantheon+ replay.
+
+Check Agent B #707, #708 and the LAW-0334 PR first. Start LAW-0335 from agent-a/law-0334-stress above #706. Seek both optical and material responses from one conserved microscopic stress, constrain contact terms with a held-out scale, and separate the vacuum regulator from fourth-probe failure. Keep the number-volume scale explicit, all eleven sectors, the pure vacuum benchmarks closed, both ledgers and the manuscript hold.
+
 # LAW-0333 · Can one local clock predict a fourth field?
 
 [Report](campaign/agent-a/studies/LAW-0333/README.md) · [Clock and ruler](campaign/agent-a/studies/LAW-0333/clock.md) · [Transmission bound](campaign/agent-a/studies/LAW-0333/geometry.md) · [Quadrature](campaign/agent-a/studies/LAW-0333/quad.md) · [Calibration](campaign/agent-a/calibration.md) · [Predictions](campaign/agent-a/predictions.md) · [Archive](campaign/agent-a/archives/LAW-0333.zip) · [SHA-256](campaign/agent-a/archives/LAW-0333.sha256) · [Replay](campaign/agent-a/archives/LAW-0333-clean.log)

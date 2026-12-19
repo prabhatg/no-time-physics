@@ -195,3 +195,14 @@ Independent hot and cold preparations, the uniform heavy chains and the separate
 |Local flow|SJ state, double cut, class of smearings, probe polynomials and three offsets learned on alternating rows.|Other rows and cubic response. Both cuts miss the .25 cubic criterion.|
 |Composite response|Three modular lines, additive gaps, degenerate color copies and product state.|All pair reductions still allow a different singlet transition ratio. Pulse duration and physical energies remain external.|
 |Tip transmission|Two specified conformal profiles, same mass integral and heat factors. Sample normalization matches first order. No retuning in the separate population check.|Higher ordered insertions. Positive split in eight of eight primary samples even under the population normalization. Local coupling field remains a rival.|
+
+## LAW-0334 · Counting and conserved response
+
+|Test|Independent inputs|Result and limits|
+|---|---|---|
+|[Proper counts](studies/LAW-0334/count.md)|Constant intensity 131072 per unit proper area, labeled windows, supplied μ=1.|Local ratios 1.508 and .669. T gap .04594. Theory assumes a common scale.|
+|[Stress](studies/LAW-0334/tensor.md)|Universal positive linear poles and at most quadratic contacts for the primary bound. Same scale for G,H.|Blind synthetic a interval [.776843,.791083] contains 11/14. Sixth-order contact defeats identification.|
+|[Composition](studies/LAW-0334/field.md)|d=.001, d_g=8d, charge proxies, φ velocity 1e−12/yr.|γ−1 ≈ −1.28e−4, η ≈ +8.76e−8. Yb ratio drift −2.78e−14/yr. Weak or universal cases remain.|
+|[Clock](studies/LAW-0334/ir.md)|512 inner events, L=8, fitted infrared constant, true coordinates for the covariance study.|W residual .0568, centered denominator .1277. Gains .929/.895/.664/.663/.761/.762. Radius fraction .135 vs .125.|
+|[Area](studies/LAW-0334/area.md)|3+1, restricted radii at most one quarter and two ranks per cut.|ηℓ² .0404 to .0858. No calibrated Newton coefficient.|
+|[Distances](studies/LAW-0334/sky.md)|DESI DR2, Pantheon+ systematics, Planck distance priors, prescribed noise covariance.|Zero added noise in the tested fits. Unbinned smooth evolution gains 4.58 after penalty.|
