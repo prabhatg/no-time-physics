@@ -1,0 +1,3 @@
+# Exploratory comparison, before scoring the grids
+
+Independent physical review suggested the divisor count, an irrational extension and a finite linewidth rival. Test the open incoming box (2m,4m)² in steps Δ=m/n. All inputs equally likely. Count exact integer support, then any rational output, and all incoming channels reached by adding algebraic labels. Require exactly conserved total P± for the broadened gate and squared-mass error ≤2/n relative for n≥3. Print coverage, required register sizes and the worst excursion, not a fractional weight conditioned on successful collisions. Additional physical controls include the cost of recoil, the first common free return and a variable-valence coherent circuit.

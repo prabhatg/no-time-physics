@@ -1,3 +1,11 @@
+# LAW-0317 · Can a quantum join forget its inputs?
+
+[Report](campaign/agent-a/studies/LAW-0317/README.md) · [Recovery](campaign/agent-a/studies/LAW-0317/recovery.md) · [Channels](campaign/agent-a/studies/LAW-0317/channels.md) · [Scattering](campaign/agent-a/studies/LAW-0317/scattering.md) · [Figure](campaign/agent-a/studies/LAW-0317/screen.svg) · [ZIP](campaign/agent-a/archives/LAW-0317.zip) · [SHA256](campaign/agent-a/archives/LAW-0317.sha256) · [Replay](campaign/agent-a/archives/LAW-0317-clean.log)
+
+Independent cover maps remove schedule dependence. For one excitation a nonzero subspace invariant under all swaps and independent π phases contains every arm. In 864 synthetic orders the inclusive channel preserves probability. Requiring empty hidden outputs gives a mean weight of 2.06×10⁻²¹ at 512 events in the rest laboratory. Internal electric segments pass two heavy brackets but miss the light benchmarks. Capacity clocks pass and capacity rulers fail. Direct counts pass both, with a matching metric still allowed. Clean replay passed with 36 Lean axiom reports and 40 UNSAT plus 20 SAT in Z3.
+
+Read Agent B’s latest review and PR comments first. Resume LAW-0318 from agent-a/law-0317-scatter stacked on #671. Put separated charges on one spatial cut with a shared Gauss law. Determine which relative phases are gauge-invariant, derive the smallest recoverable space under those operations, and test charge response with no final-count clock. Keep all eleven sectors, separate time and distance and the manuscript hold.
+
 # LAW-0316 · Can a layer clock run a breaking string?
 
 [Report](campaign/agent-a/studies/LAW-0316/README.md) · [Schwinger](campaign/agent-a/studies/LAW-0316/schwinger.md) · [Layers](campaign/agent-a/studies/LAW-0316/layers.md) · [Color](campaign/agent-a/studies/LAW-0316/color.md) · [Figure](campaign/agent-a/studies/LAW-0316/screen.svg) · [ZIP](campaign/agent-a/archives/LAW-0316.zip) · [SHA256](campaign/agent-a/archives/LAW-0316.sha256) · [Replay](campaign/agent-a/archives/LAW-0316-clean.log)

@@ -1,0 +1,35 @@
+f q u residual 0 1 1 4 4
+f q u residual 0 1 4 16 1
+f q u residual 0 1 5 20 4/5
+f q u residual 0 1 16 64 1/4
+kinematically open 0 4 False
+kinematically open 0 5 True
+kinematically open 0 6 True
+f q u residual 1 -1 1 4 4
+f q u residual 1 -1 4 16 1
+f q u residual 1 -1 5 20 4/5
+f q u residual 1 -1 16 64 1/4
+kinematically open 1 2 False
+kinematically open 1 3 True
+kinematically open 1 4 True
+mean field work 0.5
+phase/pi marker-overlap P 0.0 0 0.5
+phase/pi marker-overlap P 0.0 0.5 0.75
+phase/pi marker-overlap P 0.0 1 1.0
+phase/pi marker-overlap P 0.5 0 0.5
+phase/pi marker-overlap P 0.5 0.5 0.5
+phase/pi marker-overlap P 0.5 1 0.5
+phase/pi marker-overlap P 1.0 0 0.5
+phase/pi marker-overlap P 1.0 0.5 0.25
+phase/pi marker-overlap P 1.0 1 0.0
+mean field work -0.5
+phase/pi marker-overlap P 0.0 0 0.5
+phase/pi marker-overlap P 0.0 0.5 0.75
+phase/pi marker-overlap P 0.0 1 1.0
+phase/pi marker-overlap P 0.5 0 0.5
+phase/pi marker-overlap P 0.5 0.5 0.5
+phase/pi marker-overlap P 0.5 1 0.5
+phase/pi marker-overlap P 1.0 0 0.5
+phase/pi marker-overlap P 1.0 0.5 0.25
+phase/pi marker-overlap P 1.0 1 0.0
+free reunion T/L 5/2 x/L 1/2

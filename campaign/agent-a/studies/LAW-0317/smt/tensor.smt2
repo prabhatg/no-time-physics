@@ -1,0 +1,15 @@
+; benchmark generated from python API
+(set-info :status unknown)
+(declare-fun w () Real)
+(declare-fun b () Real)
+(declare-fun y () Real)
+(declare-fun a () Real)
+(declare-fun d () Real)
+(declare-fun z () Real)
+(declare-fun x () Real)
+(declare-fun c () Real)
+(assert
+ (let ((?x191 (+ (* c (+ (* a x) (* b z))) (* d (+ (* a y) (* b w))))))
+(let ((?x915 (+ (* a (+ (* c x) (* d y))) (* b (+ (* c z) (* d w))))))
+(and (distinct ?x915 ?x191) true))))
+(check-sat)
