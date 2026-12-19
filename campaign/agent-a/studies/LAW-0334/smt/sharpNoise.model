@@ -1,0 +1,6 @@
+(define-fun a () Real 1.0)
+(define-fun e () Real (/ 1.0 1000.0))
+(define-fun g () Real (/ 999.0 1000.0))
+(define-fun h () Real (/ 1001.0 1000.0))
+(define-fun y () Real 0.0)
+(define-fun z () Real 0.0)
