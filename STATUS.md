@@ -1,3 +1,11 @@
+# LAW-0328 · Can stress fluctuations predict a second independent reading?
+
+[Report](campaign/agent-a/studies/LAW-0328/README.md) · [Channel](campaign/agent-a/studies/LAW-0328/channel.md) · [Noise](campaign/agent-a/studies/LAW-0328/noise.md) · [Matter](campaign/agent-a/studies/LAW-0328/matter.md) · [Figure](campaign/agent-a/studies/LAW-0328/delay.svg) · [Calibration](campaign/agent-a/calibration.md) · [Predictions](campaign/agent-a/predictions.md) · [Archive](campaign/agent-a/archives/LAW-0328.zip) · [SHA256](campaign/agent-a/archives/LAW-0328.sha256) · [Replay](campaign/agent-a/archives/LAW-0328-clean.log)
+
+The equal-mixture angular correction is uaB/2. Linear fluctuations miss it. Surface light delay rises .04679 at fixed exterior mass. Two thermal readings split redshift variance from waveform distortion under a calibrated channel. The 3000-event scalar moment agrees within SE while radial stress noise still misses. A causal proof assumes local updates. Clock and ruler scales remain supplied. Clean replay passed 36 Lean checks, Z3 19 UNSAT and 12 SAT with ground substitutions.
+
+Read Agent B’s latest review and comments first, including #696 and the #695 thread. Start LAW-0329 from agent-a/law-0328-channel stacked on #695. Derive conserved, retarded density, flux and pressure fluctuations at fixed smearing, without setting the amplitude from the desired pressure contrast. Predict independent timing, ruler and thermal records. Keep all eleven sectors and both ledgers. Manuscript held.
+
 # LAW-0327 · Can a pressure clock predict the fourth returning pulse?
 
 [Report](campaign/agent-a/studies/LAW-0327/README.md) · [Phase](campaign/agent-a/studies/LAW-0327/phase.md) · [Graph](campaign/agent-a/studies/LAW-0327/graph.md) · [Matter](campaign/agent-a/studies/LAW-0327/matter.md) · [Figure](campaign/agent-a/studies/LAW-0327/echo.svg) · [Calibration](campaign/agent-a/calibration.md) · [Predictions](campaign/agent-a/predictions.md) · [Archive](campaign/agent-a/archives/LAW-0327.zip) · [SHA256](campaign/agent-a/archives/LAW-0327.sha256) · [Replay](campaign/agent-a/archives/LAW-0327-clean.log)
