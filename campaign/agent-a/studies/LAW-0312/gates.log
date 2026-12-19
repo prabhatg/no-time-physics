@@ -1,0 +1,45 @@
+center4_0 unsat
+center4_1 unsat
+center4_2 unsat
+center4_3 unsat
+center5_0 unsat
+center5_1 unsat
+center5_2 unsat
+center5_3 unsat
+center5_4 unsat
+center6_0 unsat
+center6_1 unsat
+center6_2 unsat
+center6_3 unsat
+center6_4 unsat
+center6_5 unsat
+twists unsat
+twoTwists sat
+witness twoTwists a=1 b=-1 c=1
+boundOriginal sat
+witness boundOriginal x=1/6
+fourlow unsat
+fourhigh unsat
+foursharp sat
+witness foursharp x=1/6 y=0
+threelow unsat
+threehigh unsat
+threesharp sat
+witness threesharp x=1/6 y=-0.0680413817?
+triangle unsat
+gap unsat
+compensate unsat
+slope unsat
+match sat
+witness match b=1/40 d=39/40
+scalarSplit unsat
+matched unsat
+zeroAccess sat
+witness zeroAccess a=1 b=1 k=0 r=0
+durationLoss sat
+witness durationLoss x=1/2 y=1
+distanceLoss unsat
+metricTwin sat
+witness metricTwin a=1 b=2 x=1 y=1
+oddOctet unsat
+angleProduct unsat

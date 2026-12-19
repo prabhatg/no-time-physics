@@ -36,7 +36,7 @@ def moment(k,B,Z):
     return v/9**k
 def masks(B,Z):
     t=moment(3,B,Z);s=moment(4,B,Z)
-    return 3*s-2*t,173*t-172*s
+    return 3*s-2*t,259*t-258*s
 if __name__=='__main__':
     for k in [1,2,3,4]:print('coeff',k,coeff(k))
     for k in [3,4]:
