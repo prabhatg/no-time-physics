@@ -1,0 +1,33 @@
+; benchmark generated from python API
+(set-info :status unknown)
+(declare-fun p5 () Int)
+(declare-fun p4 () Int)
+(declare-fun p3 () Int)
+(declare-fun p2 () Int)
+(declare-fun p1 () Int)
+(declare-fun p0 () Int)
+(assert
+ (let ((?x89 (* p5 0)))
+ (let ((?x100 (* p4 0)))
+ (let ((?x69 (* p3 0)))
+ (let ((?x92 (+ (* p0 1) (* p1 1) (* p2 1) ?x69 ?x100 ?x89)))
+ (= ?x92 1))))))
+(assert
+ (let ((?x89 (* p5 0)))
+ (let ((?x59 (* p2 0)))
+ (let ((?x53 (* p1 0)))
+ (let ((?x88 (+ (* p0 (- 1)) ?x53 ?x59 (* p3 1) (* p4 1) ?x89)))
+ (= ?x88 0))))))
+(assert
+ (let ((?x100 (* p4 0)))
+ (let ((?x59 (* p2 0)))
+ (let ((?x34 (* p0 0)))
+ (let ((?x60 (+ ?x34 (* p1 (- 1)) ?x59 (* p3 (- 1)) ?x100 (* p5 1))))
+ (= ?x60 0))))))
+(assert
+ (let ((?x69 (* p3 0)))
+(let ((?x53 (* p1 0)))
+(let ((?x34 (* p0 0)))
+(let ((?x85 (+ ?x34 ?x53 (* p2 (- 1)) ?x69 (* p4 (- 1)) (* p5 (- 1)))))
+(= ?x85 (- 1)))))))
+(check-sat)

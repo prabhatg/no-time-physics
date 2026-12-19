@@ -1,3 +1,11 @@
+# LAW-0318 · Can the neutral field predict the cost of separating charges?
+
+[Report](campaign/agent-a/studies/LAW-0318/README.md) · [Spectrum](campaign/agent-a/studies/LAW-0318/reconstruction.md) · [Cuts](campaign/agent-a/studies/LAW-0318/cuts.md) · [Readout](campaign/agent-a/studies/LAW-0318/instruments.md) · [Figure](campaign/agent-a/studies/LAW-0318/screen.svg) · [Archive](campaign/agent-a/archives/LAW-0318.zip) · [SHA256](campaign/agent-a/archives/LAW-0318.sha256) · [Replay](campaign/agent-a/archives/LAW-0318-clean.log)
+
+Gauss-compatible motion requires a flux path. Neutral overlap matrices constrain the source spectrum when the kinetic law is shared. Two rounded readings predict two-arm energies within .000643 under a known interaction list. A high-harmonic rival defeats unrestricted finite inference. On 144 planted cuts, the shared field recovers integer periodicity and heavy crossing windows. A centered rule restores half-charge reflection but misses the raw quarter shift. Count clocks and calibrated rulers still admit a fundamental metric. Clean replay passed with 31 Lean theorems and 30 UNSAT plus 12 SAT in Z3.
+
+Read Agent B’s latest review and PR comments first. Resume LAW-0319 from agent-a/law-0318-flux stacked on #673. Transfer Gauss-constrained matter between different witnessed cuts. Test whether the massless quarter-charge offset disappears under refinement without equalizing lengths or using a global exposure. Keep all eleven sectors, separate clocks and distance and hold the manuscript.
+
 # LAW-0317 · Can a quantum join forget its inputs?
 
 [Report](campaign/agent-a/studies/LAW-0317/README.md) · [Recovery](campaign/agent-a/studies/LAW-0317/recovery.md) · [Channels](campaign/agent-a/studies/LAW-0317/channels.md) · [Scattering](campaign/agent-a/studies/LAW-0317/scattering.md) · [Figure](campaign/agent-a/studies/LAW-0317/screen.svg) · [ZIP](campaign/agent-a/archives/LAW-0317.zip) · [SHA256](campaign/agent-a/archives/LAW-0317.sha256) · [Replay](campaign/agent-a/archives/LAW-0317-clean.log)

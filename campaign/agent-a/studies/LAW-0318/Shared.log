@@ -1,0 +1,12 @@
+'Shared.string' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shared.selection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shared.orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shared.symmetric' does not depend on any axioms
+'Shared.relabel' depends on axioms: [propext, Quot.sound]
+'Shared.thickness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shared.div_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shared.reflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shared.original_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shared.periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shared.gradient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shared.elbow' depends on axioms: [propext, Classical.choice, Quot.sound]
