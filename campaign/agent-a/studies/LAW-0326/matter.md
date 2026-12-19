@@ -37,4 +37,3 @@ For the SJ comparison, let D be the discrete Pauli–Jordan matrix. Replace the 
 | 4 | .74062 | .96682 | 1.10507 | +.13825 ± .01719 |
 
 The state near the boundary matters, but tapering worsens both errors. Changing mL at fixed n also changes resolution. A joint domain and density limit is still missing. No SJ stress is inserted into the shell to conceal this failure.
-

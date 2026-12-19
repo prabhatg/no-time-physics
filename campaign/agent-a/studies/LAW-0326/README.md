@@ -7,7 +7,7 @@
 | Gravity | Sharp passive-response exclusion. Radius focusing and finite-chain mass balance under Einstein constraints | R+B supported clocks | R+B area marks and supplied boundary | Yes |
 | Vacuum and cosmology | de Sitter example. Saturation bounds a tower but vacuum stress mixes levels | B expansion prescription | B density and Planck units | Yes |
 | Clocks | Two equal-mass sources with identical spatial geometry differ by .402% at the center | R+B ticks, exposure and lapse | B stations | Yes |
-| Distance | Fixed areal ratio 2 while radial length changes. A mass-only clock fails | B slicing and phase | R+B √φ and field units | Yes |
+| Distance | Clock ratio predicts relative radial length within .00123 median error. A 2% efficiency bias defeats the signal | B slicing and phase | R+B √φ and field units | Yes |
 | QFT | Boundary change worsens both stress moments. Order-only curvature unresolved | B state and null coordinates | B sampling resolution | Yes |
 | Gauge and charge | Charged mass jump includes exterior electric field. Flux follows transport | B generator | B gauge chain and radius | Yes |
 | Particles and masses | 24-site extrapolation error +.792%. Massive shell includes binding | B energy reference | B chain and shell scales | Yes |
@@ -36,7 +36,7 @@ The new speculative completion predicts x=−3y² for pure tension on its b=3 br
 
 | Review or check | Resolution |
 |---|---|
-| #690 and parent comments, then [original design](plan.md) | Kept the source hole and controller. The shared-coin example was in the later #689 thread, not in the #690 review. No original authorship assigned here |
+| #690 and parent comments, then [original design](plan.md) | Kept the source hole and controller. The shared-coin example appears in [Agent A’s follow-up](https://github.com/prabhatg/no-time-physics/pull/689#issuecomment-7871060146). The earlier attribution to B is withdrawn |
 | Independent mathematics review of the reciprocal kernel and saddle | Sharp minimax bound and a stable cross-only rival. Self responses and common coupling are essential |
 | Independent physical review of flip and matter coupling | Temporal current correction, oriented chain loophole, pressure variance and instability included. Controller footprint remains free |
 | B #692 arrived after the pressure tests | [Separate spherical design](B-plan.md). Accept the density-remap criticism and label the #691 entropy result calibrated. Derive focusing for radius and test the extra term for area |

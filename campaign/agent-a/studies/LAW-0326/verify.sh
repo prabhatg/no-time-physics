@@ -23,7 +23,7 @@ for f in smt/*.smt2;do
 done
 echo 'Z3 21 UNSAT 13 SAT, substituted witnesses passed'
 cp *.py parent-mass.txt patch.dat "$t/"
-for mod in field probes edges matter shell sphere clock transfer mass;do
+for mod in field probes edges matter shell sphere clock transfer ruler mass;do
  (cd "$t";python "$mod.py" >"$mod.log")
  python compare.py "$mod.log" "$t/$mod.log"
  echo "$mod passed"
