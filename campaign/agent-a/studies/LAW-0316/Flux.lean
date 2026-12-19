@@ -186,3 +186,35 @@ end Layer
 #print axioms Layer.degenerate
 #print axioms Layer.adjoint
 #print axioms Layer.noise
+namespace Cover
+theorem cutoff (s p q : ℤ) : s+p-q+q = s+p := by omega
+theorem shiftGauss (l r p q u v : ℤ) (same : p-q=u-v) :
+    (l+p-u)-(r+q-v)=l-r := by omega
+theorem obstruction (a m g : ℝ) (hm : a < 4*m) (e : (a/2)*g=2*m*g) : g=0 := by
+  have h : (a/2-2*m)*g=0 := by linarith
+  exact (mul_eq_zero.mp h).resolve_left (by linarith)
+theorem noiseBound (x y c t : ℝ) (hx : 0<x)
+    (pos : ∀ s r : ℝ, 0 ≤ x*(s^2+r^2)+2*(c*s+t*r)+y) :
+    t^2 ≤ x*y-c^2 := by
+  have h := pos (-c/x) (-t/x)
+  have eq : x*((-c/x)^2+(-t/x)^2)+2*(c*(-c/x)+t*(-t/x))+y=(x*y-c^2-t^2)/x := by field_simp;ring
+  rw [eq] at h
+  have := (le_div_iff₀ hx).mp h
+  linarith
+theorem continuity {ι : Type} (s : Finset ι) (j : ι → ι → ℝ)
+    (antisymm : ∀ a b, j a b = - j b a) :
+    (∑ a ∈ s, ∑ b ∈ s, j a b)=0 := by
+  have e : (∑ a ∈ s, ∑ b ∈ s, j a b)= -(∑ b ∈ s, ∑ a ∈ s, j b a) := by
+    conv_lhs => rw [Finset.sum_comm]
+    rw [← Finset.sum_neg_distrib]
+    apply Finset.sum_congr rfl
+    intro b _
+    rw [← Finset.sum_neg_distrib]
+    exact Finset.sum_congr rfl fun a _ => antisymm a b
+  linarith
+end Cover
+#print axioms Cover.cutoff
+#print axioms Cover.shiftGauss
+#print axioms Cover.obstruction
+#print axioms Cover.noiseBound
+#print axioms Cover.continuity

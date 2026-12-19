@@ -34,3 +34,8 @@
 'Layer.degenerate' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Layer.adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Layer.noise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cover.cutoff' depends on axioms: [propext, Quot.sound]
+'Cover.shiftGauss' depends on axioms: [propext, Quot.sound]
+'Cover.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cover.noiseBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cover.continuity' depends on axioms: [propext, Classical.choice, Quot.sound]

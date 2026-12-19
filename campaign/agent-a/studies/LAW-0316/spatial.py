@@ -72,6 +72,7 @@ def dynamics(v,a):
         y=abs(U@init)**2
         assert abs(y@m-2)<1e-10 and abs(y@e)<1e-10
         log('resonance time field matter total',np.pi*a,y@e,y@m,y@V)
-test()
-for a in [1,4]:
-    for v in [(0,1),(0,2,1,3),(0,2,3,1,4)]:dynamics(v,a)
+if __name__=="__main__":
+    test()
+    for a in [1,4]:
+        for v in [(0,1),(0,2,1,3),(0,2,3,1,4)]:dynamics(v,a)

@@ -16,7 +16,7 @@ def order(v):
     h=np.array(h)
     assert (h[u]<h[w]).all()
     return h,list(zip(*np.where(D))),paths[-1]
-def build(v,cut=1):
+def build(v,cut=1,physical=None):
     h,edges,path=order(v)
     m=len(edges);n=len(h);sea=(h%2==0).astype(int)
     D=np.zeros((n,m),int)
@@ -27,6 +27,7 @@ def build(v,cut=1):
     z=np.arange((2*cut+1)**m)
     steps=(2*cut+1)**np.arange(m)
     L=(z[:,None]//steps)%(2*cut+1)-cut
+    if physical is not None:L=L-np.asarray(physical,dtype=int)
     N=sea+L@D.T
     mask=np.all((N==0)|(N==1),axis=1)
     N,L,z=N[mask],L[mask],z[mask]
@@ -35,7 +36,7 @@ def build(v,cut=1):
     gates=[]
     for j,(u,w) in enumerate(edges):
         rows=[];cols=[];signs=[]
-        for i in np.flatnonzero((N[:,u]==1)&(N[:,w]==0)&(L[:,j]>-cut)):
+        for i in np.flatnonzero((N[:,u]==1)&(N[:,w]==0)&(L[:,j]+(0 if physical is None else physical[j])>-cut)):
             k=table[z[i]-steps[j]]
             assert (N[k]-N[i]==-D[:,j]).all()
             signs.append((-1)**int(N[i,u+1:w].sum()))

@@ -54,39 +54,40 @@ def circle(n,q,cut=3):
     e,b=ground(T,L,mass,a,-a/8,q)
     f,_=ground(T,L,mass,a,.02-a/8,q)
     return e/8,f/8,(n/2-b@mass)/8
-S=np.exp(np.euler_gamma)/(2*np.pi**1.5)
-SL=S*np.exp(-2*k0(np.arange(1,100)*8/np.sqrt(np.pi)).sum())
-log('targets',S,SL)
-x=[];y=[]
-for n in [6,8,10,12,14]:
-    for q in [0,.25,.5,1]:
-        e,f,c=circle(n,q)
-        if q==0:e0,f0,c0=e,f,c
-        if q==1:assert max(abs(f-f0),abs(e-e0),abs(c-c0))<1e-9
-        coeff=c0-c
-        target=S*(1-np.cos(2*np.pi*q))
-        log('ring n q E0 E02 condensate d0 d02 subtracted derivative target',n,q,e,f,c,e-e0,f-f0,(f-f0)-(e-e0),coeff,target)
-        if n==14 and q!=1:
-            log('pass condensate and derivative',q,int(abs(c0/S-1)<.10),int(abs(coeff-target)<.15*S*max(1,1-np.cos(2*np.pi*q))))
-    x.append((8/n)**2);y.append(c0)
-log('three point intercept',np.polyfit(x[-3:],y[-3:],1)[1])
-for cut in [2,3,4]:
-    log('cutoff n10 q0',cut,*circle(10,0,cut))
-n=16;T,L,mass=graph(n,0,0)
-for m in [1,2,4]:
-    vac,b=ground(T,L,mass,1,m,0)
-    # one pinned incoming unit left at an odd end, zero outgoing
-    one=graph(n,0,0,1,-1);neutral=graph(n,0,0,1,0)
-    wall=ground(*one,1,m,1)[0]-ground(*neutral,1,m,0)[0]
-    log('single m energy twice predicted-crossing',m,wall,2*wall,4*wall)
-    curve=[]
-    for R in range(1,15,2):
-        j=min([i for i in range(1,n-R,2)],key=lambda i:abs(i+R/2-(n-1)/2))
-        h=np.zeros(n-1);h[j:j+R]=1
-        e,p=ground(T,L,mass,1,m,h)
-        flux=p@(L+h)[:,j:j+R].mean(1)
-        curve.append((R,flux))
-        log('external m R start E flux dm',m,R,j,e-vac,flux,(p-b)@mass)
-    high=[R for R,f in curve if f<.5]
-    if high:log('bracket',m,min(high)-2,min(high),int(min(high)-2<=4*m<=min(high)))
-    else:log('not crossed',m)
+if __name__=="__main__":
+    S=np.exp(np.euler_gamma)/(2*np.pi**1.5)
+    SL=S*np.exp(-2*k0(np.arange(1,100)*8/np.sqrt(np.pi)).sum())
+    log('targets',S,SL)
+    x=[];y=[]
+    for n in [6,8,10,12,14]:
+        for q in [0,.25,.5,1]:
+            e,f,c=circle(n,q)
+            if q==0:e0,f0,c0=e,f,c
+            if q==1:assert max(abs(f-f0),abs(e-e0),abs(c-c0))<1e-9
+            coeff=c0-c
+            target=S*(1-np.cos(2*np.pi*q))
+            log('ring n q E0 E02 condensate d0 d02 subtracted derivative target',n,q,e,f,c,e-e0,f-f0,(f-f0)-(e-e0),coeff,target)
+            if n==14 and q!=1:
+                log('pass condensate and derivative',q,int(abs(c0/S-1)<.10),int(abs(coeff-target)<.15*S*max(1,1-np.cos(2*np.pi*q))))
+        x.append((8/n)**2);y.append(c0)
+    log('three point intercept',np.polyfit(x[-3:],y[-3:],1)[1])
+    for cut in [2,3,4]:
+        log('cutoff n10 q0',cut,*circle(10,0,cut))
+    n=16;T,L,mass=graph(n,0,0)
+    for m in [1,2,4]:
+        vac,b=ground(T,L,mass,1,m,0)
+        # one pinned incoming unit left at an odd end, zero outgoing
+        one=graph(n,0,0,1,-1);neutral=graph(n,0,0,1,0)
+        wall=ground(*one,1,m,1)[0]-ground(*neutral,1,m,0)[0]
+        log('single m energy twice predicted-crossing',m,wall,2*wall,4*wall)
+        curve=[]
+        for R in range(1,15,2):
+            j=min([i for i in range(1,n-R,2)],key=lambda i:abs(i+R/2-(n-1)/2))
+            h=np.zeros(n-1);h[j:j+R]=1
+            e,p=ground(T,L,mass,1,m,h)
+            flux=p@(L+h)[:,j:j+R].mean(1)
+            curve.append((R,flux))
+            log('external m R start E flux dm',m,R,j,e-vac,flux,(p-b)@mass)
+        high=[R for R,f in curve if f<.5]
+        if high:log('bracket',m,min(high)-2,min(high),int(min(high)-2<=4*m<=min(high)))
+        else:log('not crossed',m)
