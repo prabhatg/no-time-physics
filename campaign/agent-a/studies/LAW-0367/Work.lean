@@ -171,27 +171,27 @@ variable {A : Type} [Ring A]
 def jetPower (P D : A) : ℕ → A
  | 0 => 0
  | n+1 => jetPower P D n * P + P^n * D
-theorem stationaryPowers (π P : A) (s : π*P=π) (n : ℕ) : π*P^n=π := by
+theorem stationaryPowers (pi0 P : A) (s : pi0*P=pi0) (n : ℕ) : pi0*P^n=pi0 := by
  induction n with
  | zero => simp
  | succ n ih => rw [pow_succ,← mul_assoc,ih,s]
-theorem stationaryJet (π P W D : A) (s : π*P=π) (h : W*P+π*D=W) (n : ℕ) :
- π * jetPower P D n=W-W*P^n := by
+theorem stationaryJet (pi0 P W D : A) (s : pi0*P=pi0) (h : W*P+pi0*D=W) (n : ℕ) :
+ pi0 * jetPower P D n=W-W*P^n := by
  induction n with
  | zero => simp [jetPower]
  | succ n ih =>
-   rw [jetPower,mul_add,← mul_assoc,ih,← mul_assoc,stationaryPowers π P s,
+   rw [jetPower,mul_add,← mul_assoc,ih,← mul_assoc,stationaryPowers pi0 P s,
      pow_succ,sub_mul,← mul_assoc]
-   have v : π*D=W-W*P := (eq_sub_iff_add_eq).mpr (by rw [add_comm,h])
+   have v : pi0*D=W-W*P := (eq_sub_iff_add_eq).mpr (by rw [add_comm,h])
    rw [v]
    abel
-theorem stepResponse (π P W D : A) (s : π*P=π) (h : W*P+π*D=W)
+theorem stepResponse (pi0 P W D : A) (s : pi0*P=pi0) (h : W*P+pi0*D=W)
  (readout : A →+ ℝ) (B β : ℝ) (C : ℕ → ℝ)
  (gibbs : ∀ n,readout (W*P^n)= -β*C n) (n : ℕ) :
- B+readout (π*jetPower P D n)=B-β*(C 0-C n) := by
+ B+readout (pi0*jetPower P D n)=B-β*(C 0-C n) := by
  have u := gibbs 0
  simp only [pow_zero,mul_one] at u
- rw [stationaryJet π P W D s h,map_sub,u,gibbs]
+ rw [stationaryJet pi0 P W D s h,map_sub,u,gibbs]
  ring
 end
 theorem cosStep (x : ℝ) : 0≤(Real.cos x)^2 ∧ (Real.cos x)^2≤1 := by
@@ -239,6 +239,20 @@ theorem carrier (k : ℕ) : (1:ℝ)/(k+1)≤1 := by
 theorem groundKernel (a b : ℝ) : (b*a-a*b)^2=0 := by rw [mul_comm b a,sub_self];norm_num
 theorem quenchPenalty (r s x : ℝ) :
  (x*r-1)^2+(x*s-1/2)^2=(r^2+s^2)*x^2-2*x*(r+s/2)+5/4 := by ring
+theorem witnessSign (a x : ℝ) (ha : 0<a) (hx : 0<x) : -(a*x)<0 :=
+ neg_neg_of_pos (mul_pos ha hx)
+theorem ratioWindow (x y l u v w : ℝ) (hy : 0<y)
+ (a : l≤x) (b : x≤u) (c : v≤y) (d : y≤w)
+ (s : 1.8*w<l) (t : u<2.2*v) : 1.8<x/y ∧ x/y<2.2 := by
+ rw [lt_div_iff₀ hy,div_lt_iff₀ hy]
+ constructor <;> linarith
+theorem sinRead (x y c s : ℝ) (h : c^2+s^2=1) :
+ ((1+s)*x+c*y)^2 + (c*x+(1-s)*y)^2 =
+ 2*((1+s)*x^2+2*c*x*y+(1-s)*y^2) := by
+ linear_combination (x^2+y^2)*h
+theorem splitHeat (d k s c : ℝ) (h : c^2+s^2=1) :
+ d*c^2/2+k^2/4=d*(1-s^2)/2+k^2/4 := by
+ rw [show c^2=1-s^2 by linarith]
 end W367
 #print axioms W367.pinching
 #print axioms W367.commutator
@@ -314,3 +328,7 @@ end W367
 #print axioms W367.carrier
 #print axioms W367.groundKernel
 #print axioms W367.quenchPenalty
+#print axioms W367.witnessSign
+#print axioms W367.ratioWindow
+#print axioms W367.sinRead
+#print axioms W367.splitHeat
