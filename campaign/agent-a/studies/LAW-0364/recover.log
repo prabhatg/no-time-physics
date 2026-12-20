@@ -1,0 +1,60 @@
+p N H time radar 1 1000000000 0.8345761876 1.5 0.2083333333
+relative_H bias var q99_abs 0.000326613871 0.000178593418 0.0324364745
+corrected_ray bias var q99_abs -0.000148159582 0.000178631575 0.0319841657
+duration bias var q99_abs -0.000224435106 0.000164670048 0.0316064437
+radar bias var q99_abs -7.46924776e-05 7.47814714e-07 0.00223282314
+m k R bare_err oracle_grid_drift count_vs_continuum_mean 6 0 0 -0.00806908407 -0.00455061905 -0.00443166527
+count_grid_err bias var q99_abs 0.00011949757 7.81991774e-06 0.00762481023
+m k R bare_err oracle_grid_drift count_vs_continuum_mean 6 0 1 -0.00806908407 -0.00455061905 -0.00443166527
+count_grid_err bias var q99_abs 0.00011949757 7.81991774e-06 0.00762481023
+m k R bare_err oracle_grid_drift count_vs_continuum_mean 8 4 0 -0.00442796475 -0.008220468 -0.00811276029
+count_grid_err bias var q99_abs 0.000108600454 6.78440661e-06 0.00713963664
+m k R bare_err oracle_grid_drift count_vs_continuum_mean 8 4 1 -0.00442796475 -0.008220468 -0.00811276029
+count_grid_err bias var q99_abs 0.000108600454 6.78440661e-06 0.00713963664
+loss oracle bare mean_count plus64 0 1.69434 0.2923227 64.29232 joint pass 505 1024
+99pct joint pass interval 0.45254158 0.53385097
+p N H time radar 1 1000000000000 0.8345761876 1.5 0.2083333333
+relative_H bias var q99_abs 1.39008418e-05 1.70824691e-07 0.00102470191
+corrected_ray bias var q99_abs -1.37299935e-05 1.708238e-07 0.001025753
+duration bias var q99_abs -1.96456814e-05 1.54802899e-07 0.000988347796
+radar bias var q99_abs 5.22005166e-06 7.32573413e-10 7.10005507e-05
+m k R bare_err oracle_grid_drift count_vs_continuum_mean 6 0 0 -0.00806908407 -0.00455061905 -0.004548866
+count_grid_err bias var q99_abs 1.76106122e-06 8.82582053e-09 0.000253450687
+m k R bare_err oracle_grid_drift count_vs_continuum_mean 6 0 1 -0.00806908407 -0.00455061905 -0.004548866
+count_grid_err bias var q99_abs 1.76106122e-06 8.82582053e-09 0.000253450687
+m k R bare_err oracle_grid_drift count_vs_continuum_mean 8 4 0 -0.00442796475 -0.008220468 -0.00821911308
+count_grid_err bias var q99_abs 1.36614919e-06 7.5297766e-09 0.000234365115
+m k R bare_err oracle_grid_drift count_vs_continuum_mean 8 4 1 -0.00442796475 -0.008220468 -0.00821911308
+count_grid_err bias var q99_abs 1.36614919e-06 7.5297766e-09 0.000234365115
+loss oracle bare mean_count plus64 0 1.69434 0.0003268919 64.00033 joint pass 1024 1024
+99pct joint pass interval 0.99483922 1.00000000
+p N H time radar 2 1000000000 0.6063306189 2.333333333 0.1696428571
+relative_H bias var q99_abs -0.00148659626 0.000158162678 0.0331642022
+corrected_ray bias var q99_abs 0.00164756934 0.000159248087 0.0336531651
+duration bias var q99_abs 0.00112666121 0.00015545144 0.0330951127
+radar bias var q99_abs -2.43499715e-05 3.58598437e-07 0.00149142812
+m k R bare_err oracle_grid_drift count_vs_continuum_mean 6 0 0 -0.0234747648 -0.00455061905 -0.00423456678
+count_grid_err bias var q99_abs 0.000317497078 5.2383131e-07 0.00202062714
+m k R bare_err oracle_grid_drift count_vs_continuum_mean 6 0 1 -0.0233014328 -0.00442896254 -0.00411430119
+count_grid_err bias var q99_abs 0.000316061169 5.24436643e-07 0.00202029516
+m k R bare_err oracle_grid_drift count_vs_continuum_mean 8 4 0 -0.0130535855 -0.008220468 -0.0079196909
+count_grid_err bias var q99_abs 0.000303270122 4.42320667e-07 0.00182932964
+m k R bare_err oracle_grid_drift count_vs_continuum_mean 8 4 1 -0.0129756656 -0.00811260765 -0.00781262349
+count_grid_err bias var q99_abs 0.000302437719 4.42712239e-07 0.00182916167
+loss oracle bare mean_count plus64 0 14.32785 0.02315553 64.02316 joint pass 580 1024
+99pct joint pass interval 0.52579006 0.60639652
+p N H time radar 2 1000000000000 0.6063306189 2.333333333 0.1696428571
+relative_H bias var q99_abs -0.0011556309 1.50192151e-07 0.00202481556
+corrected_ray bias var q99_abs 0.00115711849 1.50885814e-07 0.00202892376
+duration bias var q99_abs 0.000650124966 1.483341e-07 0.00152104822
+radar bias var q99_abs 6.75988364e-06 3.50824758e-10 4.89936182e-05
+m k R bare_err oracle_grid_drift count_vs_continuum_mean 6 0 0 -0.0234747648 -0.00455061905 -0.00425651696
+count_grid_err bias var q99_abs 0.00029544656 5.47108761e-10 0.000345599877
+m k R bare_err oracle_grid_drift count_vs_continuum_mean 6 0 1 -0.0233014328 -0.00442896254 -0.00413619789
+count_grid_err bias var q99_abs 0.000294067065 5.47962752e-10 0.000344282624
+m k R bare_err oracle_grid_drift count_vs_continuum_mean 8 4 0 -0.0130535855 -0.008220468 -0.00794065017
+count_grid_err bias var q99_abs 0.000282137126 4.60219424e-10 0.000330409739
+m k R bare_err oracle_grid_drift count_vs_continuum_mean 8 4 1 -0.0129756656 -0.00811260765 -0.0078335748
+count_grid_err bias var q99_abs 0.000281315049 4.60658899e-10 0.000329602789
+loss oracle bare mean_count plus64 0 14.32785 0.003345176 64.00335 joint pass 1024 1024
+99pct joint pass interval 0.99483922 1.00000000

@@ -1,0 +1,34 @@
+anchors 1/8 1/2 2 pole count incl massless 12
+contact 1 total weight 2 mass2 moment 338.5142917
+reference G at anchors 9.00495884 3.00494211 1.50487725
+bound on independent mass shift to signed coefficient [0.0007444155,0.0007444157]
+lambda signed_48moment independent heldout_relative_64 heldout_relative_512
+-1/2 [-0.3235119937,-0.3235119935] -0.323511994 -3.31473088e-06 -5.33744223e-06
+sign survives mass budget 1
+0 [-0.0000000001,0.0000000001] 0 0 0
+sign survives mass budget 0
+1/4 [0.1617554328,0.1617554330] 0.161755433 1.65736544e-06 2.66872112e-06
+sign survives mass budget 1
+1/2 [0.3235104899,0.3235104901] 0.32351049 3.31473088e-06 5.33744223e-06
+sign survives mass budget 1
+anchors 1/8 1/2 2 64 pole count incl massless 14
+contact 1 total weight 2 mass2 moment 1280.388657
+reference G at anchors 9.00138676 3.0013853 1.50137952 1.01682326
+bound on independent mass shift to signed coefficient [0.0007444155,0.0007444157]
+lambda signed_48moment independent heldout_relative_64 heldout_relative_512
+-1/2 [-0.2597112494,-0.2597112492] -0.259711249 0 -1.26414494e-06
+sign survives mass budget 1
+0 [-0.0000000001,0.0000000001] 0 0 0
+sign survives mass budget 0
+1/4 [0.1298555380,0.1298555382] 0.129855538 0 6.32072468e-07
+sign survives mass budget 1
+1/2 [0.2597110183,0.2597110185] 0.259711018 0 1.26414494e-06
+sign survives mass budget 1
+exploratory shared 13-heavy-pole calibration
+sign, step, signed 48moment, relative 64 -1 0.0049118414 [-0.0014828474,-0.0014828472] -2.22248816e-08
+sign, step, signed 48moment, relative 64 1 0.0049118414 [0.0014828471,0.0014828473] 2.22248816e-08
+axis swap 51/128 1285/4096 Mf [8.9391964309,8.9391964311]
+pair 1 2 prob 1/512 unscaled A B 4895/12288 23117/73728 signed 48difference [-0.0329676332,-0.0329676330]
+vector filter 1 10 100 [0.6504104724,0.6504104726] [0.2628408284,0.2628408286] [0.0029315225,0.0029315227]
+pair 16 32 prob 1/2 unscaled A B 305/768 23117/73728 signed 48difference [1.2819896589,1.2819896591]
+vector filter 1 10 100 [0.6449011325,0.6449011327] [0.2627587518,0.2627587520] [0.0029360354,0.0029360356]
