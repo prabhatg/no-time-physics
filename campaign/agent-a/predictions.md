@@ -290,3 +290,15 @@ At LAW-0320 the nonlocal length proposed in #681 was uncalibrated. LAW-0321 sets
 |Conditional|The curvature term can differ between gravity and propagation.|A separate R/3 matter improvement is necessary to shift 1/2 to 1/6. [Production](studies/LAW-0345/relic.md) breaks both old fits at 1/2.|
 |Conditional|Calibrated cone means recover scalar curvature.|[Shrinking stencil](studies/LAW-0345/curve.md) works on smooth flat FLRW with increasing dose. Single-width twins still survive.|
 |Exploratory|Additional charged species allow finite two-dimensional tension.|[Induced loops](studies/LAW-0345/charge.md) give limiting ratio 15/8 with tuned mass. Adjoint screening and 4D confinement remain open.|
+
+## LAW-0346 · Causality of the variational derivative
+
+|Status|Prediction or challenge|Evidence|
+|---|---|---|
+|Excluded in this role|Full density derivative gives a causal recorded source.|[Variation](studies/LAW-0346/variation.md). At μ=.1 with the same 30 prior e-folds it changes from +.974724 to −11.2577 as the future grows from 3 to 5. All 20 stress comparisons fail.|
+|Ordered limit|Homogeneous temporal tensor coefficient tends to one.|[Moving cones](studies/LAW-0346/tensor.md). Depth 128 gives 1.00023 sharp and .99977 averaged, with derivative first.|
+|Obstruction|Full flat fixed-k action has an unrestricted trace Hessian.|[Trace](studies/LAW-0346/trace.md). The mixed derivative grows linearly on separated probes. No inferred GW speed, Newton kernel or ghost verdict.|
+|No unique count|Induced G fixes the spectrum.|[Species](studies/LAW-0346/species.md). Minimal Higgs gives C=1. Nominal sharp target 4π/3 cannot be reached by volume-matched common smoothing.|
+|Conditional|κ=ℓ⁻² allows clock and ruler transfer.|[Transfer](studies/LAW-0346/transfer.md). Dense ideal reads across three backgrounds. A 15.7% rival survives until the additional small gate.|
+|Exact with severe precision costs|Mixed positive delays identify a visible bounded spectrum.|[Thermometer and timing](studies/LAW-0346/mixed.md). The 101-fold hard rival defeats finite displacement tolerance. A new acceleration observable can separate it.|
+|Conditional|Two charged species induce the usual heat kernel in two dimensions.|[Casimir test](studies/LAW-0346/casimir.md). Rejected. Sextet tension ratio 2 instead of 5/2. The matched center rival gives 9/4.|

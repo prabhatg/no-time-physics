@@ -317,3 +317,13 @@ Use the [nominal weak certificate](studies/LAW-0345/window.md) [1.40014e−26,7.
 Use stationary canonical ports with known kinetic sum and coherent force directions. Three work matrices are twice delivered energy for a compact pulse and its first two derivatives. Test the third derivative and lag four without refitting. Two separate incommensurate grids leave aliasing. For mixed delays use Δ=π(3−2√2), band [.5,4], calibrated additive error 1e−6. Ground state, ℏ and access to the drive reservoir are separate inputs.
 
 For [gravity](studies/LAW-0345/cosmos.md) take adiabatic subtraction, incoming de Sitter vacuum, fixed measured Newton scale and no extra constant. Compare ξ=1/6 and 1/2 in propagation and stress consistently. Test the local gravitational action matched to the mean row as a separate surrogate. Mass, k, history and initial state are assumptions. Formal checks do not cover the continuum variation.
+
+## LAW-0346 · Full variations, species and a calibrated signal rate
+
+[Study](studies/LAW-0346/README.md) · [100 reviews plus #733](studies/LAW-0346/review.md) · [Input assumptions](studies/LAW-0346/design.md)
+
+Preserve the four-layer function W, m=√6/k, μ=m/H=.1,.3, and the two rounded scalar stress tests at ξ=1/6 and 1/2. For each mark use the same 30 past e-folds and vary future support through 0,3,5,10,30. No added constant. Hold causal cones fixed only for the conformal derivative. Move them in the shear experiment. Log the past endpoint, future endpoint and interior terms. The response of a global scalar weight need not be a retarded force.
+
+Test κ=ℓ⁻² with ℓ=1.616255e−35/3 m as an added identification. One nominal flat shell B=1 fm to 2B fixes intensity by 2F/(3B²). Apply unchanged to expanding and static echoes. Report disclosure of any supplied coordinate ratios, gates and standards. Keep independent Poisson trials and a lost-efficiency control separate from exact population calculations. The regular clock-difference protocol requires mixed launches, common origin and bounded visible spectrum.
+
+Heat-kernel comparison uses a Euclidean continuation, scalar coupling, Maxwell ghosts, 45 Weyl fields, 12 gauge generators and four real Higgs components. Fix the per-field quartic moment to 1/2. Test G/ℓ²=1, 8πG/ℓ²=1 and G/ℓ²=9. The action coefficient λ=ℓ²/(8πG) is external. A contact-corrected Einstein term and polarization entropy count differ. Flat torsion and wave comparisons use the measured G only for normalization. No derived graviton pole prescription.
