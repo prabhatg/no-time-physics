@@ -154,6 +154,7 @@ theorem intervalBox (t x : ℝ) (ht : 0 < t) (hx : 1 ≤ x) :
  have h2 : t/x ≤ t := by rw [div_le_iff₀ hp]; exact h1
  rw [min_eq_left h1,min_eq_right h2]
  field_simp
+ ring
 
 theorem rapidityTwo (t a : ℝ) (ht : 0 < t) (ha : 0 ≤ a) :
  min t (t*Real.exp a) * min t (t/Real.exp a) / (t*t) = Real.exp (-a) := by
