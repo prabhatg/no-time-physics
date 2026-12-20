@@ -1,0 +1,13 @@
+1. Moving-clock slopes from A's closed forms (gamma=1 GR, gamma=-1 conformal; affine in gamma)
+   R=3 v=0.0: GR -0.333333  gamma=0 -0.333333  conformal -0.333333  split 0.0%
+   R=6 v=0.0: GR -0.166667  gamma=0 -0.166667  conformal -0.166667  split 0.0%
+   R=3 v=0.5: GR -0.560787  gamma=0 -0.447997  conformal -0.335208  split 40.23%
+   R=6 v=0.5: GR -0.278423  gamma=0 -0.222661  conformal -0.166899  split 40.06%
+   First order in v: GR/conformal -> (1+v^2)/(1-v^2) = 1.6666666666666667
+2. Radar round trip 3->6->3, slope (1+gamma) ln2 - 1: GR 0.386294  conformal -1
+3. What gamma = -1 means: light deflection is proportional to (1+gamma)/2, so a conformal (light-cone-preserving) model bends light by 0.
+   Cassini: gamma - 1 = (2.1 +- 2.3)e-5  ->  gamma = -1 is excluded by ~ 9e+04 standard deviations.
+4. Threshold crossing exponent in d dimensions: deficit ~ t^(-d/2), drop ~ t q^2 -> t^(1+d/2) ~ q^-2 -> t ~ lambda^(4/(d+2))
+   d=1 exponent 1.333
+   d=2 exponent 1.0
+   d=3 exponent 0.8
