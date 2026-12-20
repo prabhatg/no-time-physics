@@ -21,3 +21,15 @@ The 22-parameter reference before neutrinos survives. The fixed-volume equations
 |Plasma|No new plasma dynamics, thermal degrees assumed|Compute transport or screening before interpreting phase shifts|
 
 The charge, clock, gravity and thermal readings must ultimately arise from one conserved dynamics. The current study identifies what breaks that transfer.
+
+## Late check on fixed total versus signed cones
+
+[Additional #746 discussion](https://github.com/prabhatg/no-time-physics/pull/746#issuecomment-7888947209) raised the finite-count bridge during publication. This analytical supplement is outside the frozen replay. For subregions i inside j of a common host with fixed count N, write fᵢ≤fⱼ for volume fractions. Let Sᵢ be the sum of independent marks X in i, independent of placement. With m=E[X] and q=E[X²], each event contributes covariance q fᵢ − m² fᵢ fⱼ because the two region indicators multiply to the smaller indicator. Independent events therefore give
+
+$$
+\operatorname{Cov}(S_i,S_j\mid N)=N f_i(q-m^2 f_j).
+$$
+
+A constant unit mark gives the count bridge N fᵢ(1−fⱼ) and exactly zero endpoint variance. Independent signs of equal probability give N fᵢ and variance N at the endpoint even though the number of marks is fixed. For a direct check take fᵢ=1/4, fⱼ=1/2 and N=8. The two covariances are 1 and 2. Unconditioning a Poisson host adds Var(N) m² fᵢ fⱼ, restoring the unconditioned formula with mean N. Fixing total count, fixing signed sum and observing a density today are three different operations. The survey calculation uses independent centered marks in the Gaussian limit and explicitly conditions the signed density today. A pure count bridge cannot replace them without changing the hypothesis.
+
+**Strongest falsifier.** Derive the conditional two-window covariance from conserved matter including the boundary state. Test whether independent centered marks, the assumed pressure and the ratio prediction can hold simultaneously.
