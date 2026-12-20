@@ -1,0 +1,30 @@
+name: LAW-0350 ordering proof
+on:
+  push:
+    branches: ['agent-a/law-0350-chains']
+    paths: ['campaign/agent-a/studies/LAW-0350/Order.lean', '.github/workflows/law-0350-check.yml']
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /campaign/agent-a/archives/LAW-0350.*
+            /campaign/agent-a/studies/LAW-0350/
+      - name: Check order and response
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y elan
+          git clone --depth=1 --branch v4.19.0 https://github.com/leanprover-community/mathlib4.git /tmp/m350
+          cp campaign/agent-a/studies/LAW-0350/Order.lean /tmp/m350/
+          cd /tmp/m350
+          lake exe cache get
+          echo 'BEGIN350 LEAN'
+          lake env lean Order.lean
+          echo 'END350 LEAN'
