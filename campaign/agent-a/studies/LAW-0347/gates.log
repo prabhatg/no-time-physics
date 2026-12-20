@@ -1,0 +1,38 @@
+global-future sat
+witness r=3 x=1 y=2
+two-branch-future unsat
+single-Hessian unsat
+future-2 unsat
+future-3 unsat
+future-4 unsat
+future-5 unsat
+future-6 unsat
+future-7 unsat
+earlier-state-redrawn sat
+witness r=1 x=0 y=1
+bell unsat
+spectator-dependent sat
+witness a=1 b=2 x=1 y=1
+first-spin unsat
+same-TT-scalar-rival sat
+witness u=1 x=1 y=10/3
+TT-high unsat
+unknown-residue unsat
+contact-interpolation sat
+witness a=-1 b=1
+improvement unsat
+negative-weight-rival sat
+witness u=-1/6 x=1
+isolated-line unsat
+strict-transfer unsat
+casimir-six unsat
+extra-three-minimal unsat
+extra-nonminimal sat
+witness x=-145919347/400000000
+two-ways sat
+witness u=1 v=6 x=2 y=3
+isolated-vacuum-shift unsat
+missing-pilot unsat
+order-clock sat
+witness u=12 v=144 x=12 y=12
+totals 19 UNSAT 9 SAT
