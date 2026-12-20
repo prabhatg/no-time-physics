@@ -1,0 +1,8 @@
+# Independent link check before numerical comparison
+
+The main calculation supplied the conjectured transfer factor H, its radiation-era consequence and the flat spatial conformal ansatz. No numerical output was supplied. Check the conjecture using a rest-frame double integration over the boosted diamond at finite timelike separation. Normalize flat direct-link strength by the four-dimensional conformal scalar convention and integrate a weak radial shell response at fixed conformal time separation. Width variable is the squared timelike interval in conformal coordinates. Test the limit with density parameter πρT⁴/24 equal to 10², 10⁴, 10⁶ and require absolute error < .002 at the largest. Compare refinement in quadrature order to 1e−7. No claim about point variance or an embedding-independent state.
+
+Controls over u in [0,1] with conformal time span T=1:
+* Constant scale and reciprocal-affine scale 1/(1−u/2) should both give H=1.
+* Radiation a=1+u should give H<1 despite scalar curvature zero. Compare with a=1+u+8[u(1−u)]²(2u−1), matched on endpoints, endpoint slopes and integrated proper duration. Predict smaller H for the latter. Check an independent half-interval duration.
+* In radiation compare the direct transfer 0→1 to that for two successive equal conformal legs with an independently normalized relay. Predict nonmultiplicativity above 1%. Pure ratios of endpoint calibrations and conformal transfer predict closure. Check a matched propagation rival that can still pass. Supply impulse strengths, synchronized conformal frame, linear coherent detector with all triggers, geometric dilution calibration, and relay phase and gain. Include efficiency, physical interpretation and alternative clock and length standards.

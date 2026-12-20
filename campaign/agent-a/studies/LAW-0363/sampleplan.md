@@ -1,0 +1,9 @@
+# Independent same-order finite sample design
+
+I received the two profiles, source, domain, triangular layer and link definitions and target scales from the primary investigator. I read [the prior handoff](../../LAW-0362-handoff.md) and have no integrated scores. I will use a separate explicit order evaluator and retain the entire finite past cone per trial.
+
+Use the past of a fixed tip at conformal time zero down to −1 in 3+1 dimensions, conformal factor $a(η)=1+hη$ at h=0 and .6, and $f=(1+η)^6$. Generate a homogeneous Poisson process in physical four-volume with ℓ=.15 by thinning the flat cone, L=.30, seed 363178. Pair the flat and curved trials through this thinning. Use the same marks within each order for every operator. No early-event history outside the cone. A deterministic tip is added.
+
+Read the link propagation P f, the composition D P f, its signed residual from one, and the retarded triangular solve $D^{-1}f$ at the tip. Use the strict link normalization $ℓ^2/(2π\sqrt6)$ and the diagonal $4/(L^2\sqrt6)$ with thinned predecessor terms as supplied. Expect a negative mean residual even in flat space since the finite link lacks a contact, with smaller link response at h=.6. Expect the inverse to differ from P at both settings. Report all starts, empty cones, zeros, standard deviations, mean standard errors, and paired differences. Compare any separate analytical estimates with a five-standard-error screen. A deterministic check against direct dense matrices on small subsets must agree within 1e−10 absolute. Preserve failures.
+
+Target 2,048 paired preparations. If runtime to replay these dense orders exceeds a 25-second target on one thread, halve the sample in powers of two from that target until feasible. Determine speed on separate trial seeds. No trial may be selected on response. Geometry, density, conformal profile, launch and source phases are supplied externally. There is no measurement of a spacetime background.
