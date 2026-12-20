@@ -1,0 +1,116 @@
+host n c resolved flat 32 64 2048 T D oracle_clipped bare 1 0.25 1 1
+time bias rms q99abs 0.0041881286 0.050788117 0.14181588
+radar bias rms q99abs 4.043907e-05 0.0055839743 0.01462168
+lag bias rms q99abs 0.010251002 0.074816283 0.20862821
+lag pass failures unresolved 44 2004 0 99CI 0.0141073 0.0311686 loss_on_resolved 82.0809
+predict bias rms q99abs -0.019084251 0.078974951 0.20372202
+predict pass failures unresolved 28 2020 0 99CI 0.0079532 0.0217556 loss_on_resolved 88.47656
+host n c resolved rad 32 64 2048 T D oracle_clipped bare 1.5 0.20833333 1 0.83457619
+time bias rms q99abs 0.0040332556 0.051838444 0.14410342
+radar bias rms q99abs -0.00033860552 0.0033542047 0.0088626084
+lag bias rms q99abs -0.037717318 0.063501945 0.14310327
+lag pass failures unresolved 4 2044 0 99CI 0.0003284 0.0061366 loss_on_resolved 67.30972
+predict bias rms q99abs -0.004842971 0.054261834 0.13470834
+predict pass failures unresolved 148 1900 0 99CI 0.0582939 0.0882667 loss_on_resolved 56.42822
+host n c resolved dust 32 64 2048 T D oracle_clipped bare 2.3333333 0.16964286 1 0.60633062
+time bias rms q99abs 0.0055165778 0.053119274 0.15140049
+radar bias rms q99abs -0.0001769314 0.0022823918 0.0058520471
+lag bias rms q99abs -0.078153566 0.091981073 0.1757943
+lag pass failures unresolved 0 2048 0 99CI 0.0000000 0.0025837 loss_on_resolved 112.8738
+predict bias rms q99abs -0.0089076803 0.053209556 0.13233421
+predict pass failures unresolved 101 1947 0 99CI 0.0378085 0.0629714 loss_on_resolved 56.58123
+identical prefix 16 receipts 2048
+host n c resolved fall 32 64 0 T D oracle_clipped bare 0.9288826 0.33642572 1.1423996 0.11657174
+time unresolved
+radar unresolved
+lag unresolved
+lag pass failures unresolved 0 0 2048 99CI 0.0000000 0.0025837 loss_on_resolved -1
+predict unresolved
+predict pass failures unresolved 0 0 2048 99CI 0.0000000 0.0025837 loss_on_resolved -1
+host n c resolved flat 32 65536 2048 T D oracle_clipped bare 1 0.25 1 1
+time bias rms q99abs 5.653231e-05 0.001553096 0.0039167214
+radar bias rms q99abs -7.1122949e-07 0.00017122321 0.00043747456
+lag bias rms q99abs 4.9915357e-05 0.0022304905 0.005611118
+lag pass failures unresolved 2048 0 0 99CI 0.9974163 1.0000000 loss_on_resolved 0.07416512
+predict bias rms q99abs 1.9924011e-05 0.0023442017 0.0059055892
+predict pass failures unresolved 2048 0 0 99CI 0.9974163 1.0000000 loss_on_resolved 0.07936706
+host n c resolved rad 32 65536 2048 T D oracle_clipped bare 1.5 0.20833333 1 0.83457619
+time bias rms q99abs -1.8942691e-05 0.0015526035 0.0040726125
+radar bias rms q99abs 4.6002901e-06 0.00010189128 0.00026243441
+lag bias rms q99abs -0.04243668 0.04246421 0.045917866
+lag pass failures unresolved 0 2048 0 99CI 0.0000000 0.0025837 loss_on_resolved 18.0563
+predict bias rms q99abs -0.0028719717 0.0033016947 0.0065570212
+predict pass failures unresolved 2048 0 0 99CI 0.9974163 1.0000000 loss_on_resolved 0.1332215
+host n c resolved dust 32 65536 2048 T D oracle_clipped bare 2.3333333 0.16964286 1 0.60633062
+time bias rms q99abs 0.00064637382 0.0017167349 0.0042047552
+radar bias rms q99abs 3.9250806e-06 7.1327891e-05 0.00017392452
+lag bias rms q99abs -0.082628856 0.082641774 0.08601578
+lag pass failures unresolved 0 2048 0 99CI 0.0000000 0.0025837 loss_on_resolved 68.32615
+predict bias rms q99abs -0.011298966 0.011409036 0.014958831
+predict pass failures unresolved 455 1593 0 99CI 0.1989341 0.2467093 loss_on_resolved 1.331184
+identical prefix 16 receipts 2048
+host n c resolved fall 32 65536 2048 T D oracle_clipped bare 0.9288826 0.33642572 1.1423996 0.11657174
+time bias rms q99abs -8.9181762e-05 0.0016085861 0.0040851148
+radar bias rms q99abs 7.4997893e-05 0.00038754705 0.00095918314
+lag bias rms q99abs 0.17635529 0.18709005 0.33685279
+lag pass failures unresolved 0 2048 0 99CI 0.0000000 0.0025837 loss_on_resolved 350.0542
+predict bias rms q99abs 0.11544707 0.12974808 0.26756641
+predict pass failures unresolved 27 2021 0 99CI 0.0075833 0.0211531 loss_on_resolved 168.373
+host n c resolved flat 64 64 2048 T D oracle_clipped bare 1 0.25 1 1
+time bias rms q99abs 0.0011652188 0.050215715 0.13206831
+radar bias rms q99abs -0.00015682185 0.0039254551 0.0099567742
+lag bias rms q99abs 0.0075569572 0.073053158 0.20090172
+lag pass failures unresolved 48 2000 0 99CI 0.0156981 0.0334713 loss_on_resolved 78.73791
+predict bias rms q99abs -0.022086092 0.076233113 0.18755642
+predict pass failures unresolved 41 2007 0 99CI 0.0129258 0.0294304 loss_on_resolved 83.48515
+host n c resolved rad 64 64 2048 T D oracle_clipped bare 1.5 0.20833333 1 0.83457619
+time bias rms q99abs 0.0036646615 0.05202269 0.14236712
+radar bias rms q99abs -0.00034744146 0.0024020521 0.0058964342
+lag bias rms q99abs -0.01729316 0.05525021 0.13778242
+lag pass failures unresolved 62 1986 0 99CI 0.0213785 0.0414207 loss_on_resolved 57.64716
+predict bias rms q99abs -0.0042803177 0.054007301 0.14695421
+predict pass failures unresolved 117 1931 0 99CI 0.0447182 0.0716459 loss_on_resolved 56.28919
+host n c resolved dust 64 64 2048 T D oracle_clipped bare 2.3333333 0.16964286 1 0.60633062
+time bias rms q99abs 0.0044489338 0.052450429 0.14830382
+radar bias rms q99abs -0.00020269882 0.0016502495 0.0042690484
+lag bias rms q99abs -0.037713102 0.062865961 0.13798236
+lag pass failures unresolved 0 2048 0 99CI 0.0000000 0.0025837 loss_on_resolved 67.059
+predict bias rms q99abs -0.0011433197 0.052442688 0.14206325
+predict pass failures unresolved 223 1825 0 99CI 0.0918411 0.1277812 loss_on_resolved 55.04006
+identical prefix 32 receipts 2048
+host n c resolved fall 64 64 0 T D oracle_clipped bare 0.9288826 0.33642572 1.1423996 0.11657174
+time unresolved
+radar unresolved
+lag unresolved
+lag pass failures unresolved 0 0 2048 99CI 0.0000000 0.0025837 loss_on_resolved -1
+predict unresolved
+predict pass failures unresolved 0 0 2048 99CI 0.0000000 0.0025837 loss_on_resolved -1
+host n c resolved flat 64 65536 2048 T D oracle_clipped bare 1 0.25 1 1
+time bias rms q99abs 1.9940623e-05 0.0015552984 0.004112128
+radar bias rms q99abs 7.5989968e-07 0.00012183861 0.00033076315
+lag bias rms q99abs 4.6390419e-05 0.0022593401 0.005782045
+lag pass failures unresolved 2048 0 0 99CI 0.9974163 1.0000000 loss_on_resolved 0.07538416
+predict bias rms q99abs 2.1549238e-05 0.0023235691 0.0060271912
+predict pass failures unresolved 2048 0 0 99CI 0.9974163 1.0000000 loss_on_resolved 0.07832771
+host n c resolved rad 64 65536 2048 T D oracle_clipped bare 1.5 0.20833333 1 0.83457619
+time bias rms q99abs 5.7469188e-05 0.0015743295 0.0039237471
+radar bias rms q99abs 9.5283389e-07 7.3046821e-05 0.00019516174
+lag bias rms q99abs -0.021230195 0.021289261 0.024937582
+lag pass failures unresolved 0 2048 0 99CI 0.0000000 0.0025837 loss_on_resolved 4.557165
+predict bias rms q99abs -0.00070003914 0.0017839095 0.0046035483
+predict pass failures unresolved 2048 0 0 99CI 0.9974163 1.0000000 loss_on_resolved 0.05666182
+host n c resolved dust 64 65536 2048 T D oracle_clipped bare 2.3333333 0.16964286 1 0.60633062
+time bias rms q99abs 0.00011708668 0.0015584759 0.0039529362
+radar bias rms q99abs 1.2615797e-06 5.1485045e-05 0.00012809082
+lag bias rms q99abs -0.042012899 0.042039266 0.045483155
+lag pass failures unresolved 0 2048 0 99CI 0.0000000 0.0025837 loss_on_resolved 17.69731
+predict bias rms q99abs -0.0030558027 0.0034289152 0.0066733481
+predict pass failures unresolved 2048 0 0 99CI 0.9974163 1.0000000 loss_on_resolved 0.1418896
+identical prefix 32 receipts 2048
+host n c resolved fall 64 65536 2048 T D oracle_clipped bare 0.9288826 0.33642572 1.1423996 0.11657174
+time bias rms q99abs 3.1087112e-05 0.001587694 0.0039030232
+radar bias rms q99abs 2.7390689e-05 0.00027290538 0.00069763988
+lag bias rms q99abs 0.16409812 0.17632569 0.33182959
+lag pass failures unresolved 4 2044 0 99CI 0.0003284 0.0061366 loss_on_resolved 310.9334
+predict bias rms q99abs 0.14100079 0.1545286 0.30539038
+predict pass failures unresolved 12 2036 0 99CI 0.0024172 0.0117546 loss_on_resolved 238.8168
