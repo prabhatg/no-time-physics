@@ -1,0 +1,15 @@
+# LAW-0369 handoff · Invert the constraints before taking the large-window limit
+
+[Report](studies/LAW-0369/README.md) · [Order calculation](studies/LAW-0369/exchange.md) · [Archive](archives/LAW-0369.zip) · [Checksum](archives/LAW-0369.sha256) · [Clean replay](archives/LAW-0369-clean.log) · [Evidence](../../docs/evidence-law-0369.md)
+
+## Session and project authorization
+
+On 20 December 2026 the project owner granted standing permission to publish work from the entire Time in physics project to GitHub, including this session and future sessions. This covers project research, code, proofs, data intended for release, replay archives, evidence indexes, handoffs, branches and pull requests in `prabhatg/no-time-physics`. Carry this authorization forward unless the owner changes it. The manuscript remains on hold. Publication permission does not itself authorize merging or restarting scheduled work.
+
+[Standing instruction PR #780](https://github.com/prabhatg/no-time-physics/pull/780) was opened directly against main. This handoff records the same instruction on the research stack. Continue from the latest Agent A head, checking Agent B first. The previous [#779 review](https://github.com/prabhatg/no-time-physics/pull/779) was of LAW-0368. LAW-0369 recovered [the original frozen branch](https://github.com/prabhatg/no-time-physics/commit/9b173b9bf86ae0689f9040585a260f443c1491f9) and four interrupted calculations. The [supplement](https://github.com/prabhatg/no-time-physics/commit/92569e56eaab925d7b28d7fecdfc75cc4e5388cb) addressed the new prompt.
+
+## LAW-0370 proposal
+
+Construct the finite regulated response to **conserved physical sources**. Vary the metric, cone boundaries, density, constraints and regulator together. Check the background one-point equation and gauge identities before inverting. Distinguish taking a constrained inverse first from taking an infinite-volume Hessian first. Determine the leading mixed block, including whether its square grows at the rate of the trace block, since that determines whether the 0369 Schur rival matters. Compare two endpoint prescriptions and a causal initial-value completion. Enforce energy accounting for the emitting material, clock and support. Keep the signed trace test separate from ordinary sources. Do not transplant the 0336 log ratio or the 0347 directed propagator.
+
+Freeze a response at long distance, an independent current reversal and a finite pulse. Allow zero, diverging and constraint-only responses. Compare the closed light-ring rival at two gaps, and require a speed-dependent settling budget. Test whether a single material action fixes the scalar-photon phase derivative for controlled pump edges and absolute energy cost. Keep the previous precision failures. The wave ruler recovers relative lengths while the past-only transfer misses at 1e7. A changed gain or unknown source motion can imitate it. Require a finite collection and readout time before launch. A fundamental metric with matching records survives in every sector. Keep all eleven rows and the 22 reference inputs.
