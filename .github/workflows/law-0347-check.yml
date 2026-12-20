@@ -1,0 +1,30 @@
+name: LAW-0347 spectral proofs
+on:
+  push:
+    branches: ['agent-a/law-0347-spectrum']
+    paths: ['campaign/agent-a/studies/LAW-0347/Spectrum.lean', '.github/workflows/law-0347-check.yml']
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /campaign/agent-a/archives/LAW-0347.*
+            /campaign/agent-a/studies/LAW-0347/
+      - name: Check linear response identities
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y elan
+          git clone --depth=1 --branch v4.19.0 https://github.com/leanprover-community/mathlib4.git /tmp/m347
+          cp campaign/agent-a/studies/LAW-0347/Spectrum.lean /tmp/m347/
+          cd /tmp/m347
+          lake exe cache get
+          echo 'BEGIN347 LEAN'
+          lake env lean Spectrum.lean
+          echo 'END347 LEAN'
