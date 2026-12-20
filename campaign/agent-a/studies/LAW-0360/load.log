@@ -1,0 +1,26 @@
+offset, measured Re Im, truncation, total error -1 0.3998715573 0.3002614961 3.950429466e-06 0.0006030961953
+offset, measured Re Im, truncation, total error 1 0.5203189042 -0.3602905776 3.025586708e-06 0.000648005531
+pump low center high 0.595806791 0.5995696415 0.6033803231
+loss low center high 0.9860421072 0.9985850653 1.011287462
+detuning low center high 0.1928959824 0.2004297826 0.2080593478
+settings p d, worst |d|, time D+W 0.9985850653 -0.0004297825957 0.05762956521 8888888.889
+matched pump, other, stored, final conversion, pulse upper 0.1049576453 0.8950324414 9.913334123e-06 0.8950373957 0.9088776638
+no_wait pump, other, stored, final conversion, pulse upper 0.09040165507 0.8804902629 0.02910808203 0.8950373957 0.9088776638
+short pump, other, stored, final conversion, pulse upper 0.4791578466 0.5207519114 9.024199677e-05 0.520797011 0.5740681726
+detuned pump, other, stored, final conversion, pulse upper 0.4749184012 0.5250783274 3.271376438e-06 0.5250799623 0.9088776638
+overloaded pump, other, stored, final conversion, pulse upper 0.3748077068 0.6251922932 7.837975226e-12 0.6251922932 0.6262939493
+far pump, other, stored, final conversion, pulse upper 0.99008782 0.009912178662 1.289166863e-09 0.009912179306 0.9088776638
+asymptotic lower, late upper, certified gated, per attempt 0.8615578715 0.0003864060165 0.8585879511 0.8500020716
+mean energy, visible energy lower at carrier, leftover emitter 2 1.700004143 0.02
+unseen half at same elastic response, visible 0.4475162207
+T lower at .75 for given rates, physical 1.817232723 2692196.627
+T=1 upper optimizing pump 0.6213092938
+Chebyshev norm tail at |nu|>100 and E<0 6.168502751e-05 7.026310438e-14
+max emitter rate, residual probability 1.650048884 0.01
+tail after 0.1 0.9935489284
+tail after 0.5 0.5
+tail after 0.9 0.006451071621
+scan gate tail prior, aggregate disk, trials/quadrature 8.070582476e-05 0.002080786531 1332817643
+load-induced detuning, uncorrected conversion 0.1409211013 0.8922665759
+spectral cut, conversion, offset moment, converted energy 50 0.8950373952 6.894524034e-05 1.79007479
+spectral cut, conversion, offset moment, converted energy 100 0.8950373957 6.894524077e-05 1.790074791
