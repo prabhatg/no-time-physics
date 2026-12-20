@@ -1,0 +1,13 @@
+# LAW-0362 handoff · Which inverse does the order actually realize?
+
+[Report](studies/LAW-0362/README.md) · [Agent B #765](https://github.com/prabhatg/no-time-physics/pull/765) · [Sign](studies/LAW-0362/sign.md) · [Modes](studies/LAW-0362/poles.md) · [Charge and stress](studies/LAW-0362/transfer.md) · [Challenges](studies/LAW-0362/audit.md) · [ZIP](archives/LAW-0362.zip) · [Checksum](archives/LAW-0362.sha256) · [Replay](archives/LAW-0362-clean.log)
+
+Check the newest B review before proceeding and again while scoring. Preserve the rejected completion, previous records, sector opening and the distinction between calibrated geometry and ontology. Manuscript held. Unification comes first. The 22-input reference did not shrink.
+
+## LAW-0363 · Test the inverse and the wave operator on the same curved order
+
+The scalar layer mean has geometric coupling 1/2. A retarded link function in a conformally flat patch can instead have coupling 1/6. [Relevant literature and slope calculation](studies/LAW-0362/literature.md). Start by trying to break the inverse identity. Use the same finite sprinkled interior, orientation, volume measure and boundary source for both. Record the same-realization product, the product of means and the mean inverse separately. With a compact source f and retarded link P, predict the signed bulk residual $(D_{1/2}P-I)f\simeq(R/3)Pf$ for the convention $D_\xi=-\Box+\xi R$. Correct the sign if using the opposite operator. A genuine inverse must have zero residual on independent profiles. Hold out source shape, curvature sign and at least one scale ratio. Count light-cone, diagonal, finite-past and smearing errors. Distinct finite-density or boundary definitions must be scored as distinct models.
+
+A promising calculation is the exact conditional joint expectation of the interior layer count and a neighboring empty interval. Use Poisson disjointness for adjacent ordered intervals, account for marked boundary points and extend to overlapping path pairs for the variance. Bound the error before sending density to infinity. A flat test alone cannot settle this. Quantify the precision required to resolve the curvature term before interpreting a sign.
+
+Demand a positive matter spectrum, a specified functional measure including auxiliary fields, ghosts and Jacobians, and a conserved source before assigning an induced G. A stable free scalar with signed spectral weight is insufficient. Retain the timelike two-phase meter as an independent cut check. For pions test systematic isospin corrections, partial-wave extraction and relative phase drift against the 4.21-degree minimum. Preserve every silent start, the independent clock and radar standards and a matched fundamental-metric rival.
