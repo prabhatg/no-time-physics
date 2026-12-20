@@ -128,7 +128,7 @@ theorem ratioOrder (l t a : ℝ) (ha : a ≠ 0) :
 theorem aliasPair (x y : ℝ) : (x+y)^2-(x-y)^2=4*x*y := by ring
 theorem subOne (m s : ℝ) (p : m ≠ 0) (k : m-s ≠ 0) :
     kernel m s-kernel m 0=s/(m-s) := by
-  unfold kernel; rw [sub_zero];field_simp <;> ring
+  unfold kernel; rw [sub_zero];field_simp
 theorem dispersion (w m : ι → ℝ) (s : ℝ) (p : ∀ i, m i ≠ 0)
     (k : ∀ i, m i-s ≠ 0) :
     (∑ i, w i*kernel (m i) s)-(∑ i, w i*kernel (m i) 0) =
@@ -164,6 +164,29 @@ theorem clockDensity (n t r : ℝ) (h : 0<t) (k : 0<r) (b : ℝ) :
     div_le_iff₀ (by positivity : 0 < t^4)]
 theorem interiorCost (a b t : ℝ) :
     (b-t)*(t-a)=((b-a)/2)^2-(t-(a+b)/2)^2 := by ring
+theorem affineDiv (m c d : ℝ) (p : 16 ≤ m) :
+    ((c+kernel m 0)-2*(c-2*d+kernel m (-2))+(c-4*d+kernel m (-4)))/8
+      = 1/((m+2)*(m+4)) := by
+  have a : m ≠ 0 := by linarith
+  have b : m + 2 ≠ 0 := by linarith
+  have e : m + 4 ≠ 0 := by linarith
+  unfold kernel;rw [sub_zero,sub_neg_eq_add,sub_neg_eq_add];field_simp;ring
+theorem linearTarget (m c d : ℝ) (p : 16 ≤ m) :
+    (c+4*d+kernel m 4) - (2*(c+kernel m 0)-(c-4*d+kernel m (-4))) =
+       32/((m+4)*(m-4)) := by
+  have a : m ≠ 0 := by linarith
+  have b : m - 4 ≠ 0 := by linarith
+  have e : m + 4 ≠ 0 := by linarith
+  unfold kernel;rw [sub_zero,sub_neg_eq_add];field_simp;ring
+theorem sharpBand (m : ℝ) (p : 16 ≤ m) (q : m ≤ 64) :
+    11/10 ≤ (m+2)/(m-4) ∧ (m+2)/(m-4) ≤ 3/2 := by
+  have h : 0 < m-4 := by linarith
+  rw [le_div_iff₀ h, div_le_iff₀ h];constructor <;> linarith
+theorem metricSecant (x a b : ℝ) (p : a ≤ x) (q : x ≤ b) :
+    (1-a-b)*x+a*b ≤ x*(1-x) := by nlinarith [mul_nonneg (sub_nonneg.mpr p) (sub_nonneg.mpr q)]
+theorem metricUpper (x y : ℝ) : x*(1-x) ≤ x-2*x*y+y^2 := by nlinarith [sq_nonneg (x-y)]
+theorem rankReduce (x y z : ℝ) (p : 0 < x) (h : y^2 ≤ x*z) :
+    y^2/x ≤ z := by rw [div_le_iff₀ p,mul_comm z x];exact h
 end T358
 #print axioms T358.moments
 #print axioms T358.band
@@ -208,3 +231,9 @@ end T358
 #print axioms T358.elasticity
 #print axioms T358.clockDensity
 #print axioms T358.interiorCost
+#print axioms T358.affineDiv
+#print axioms T358.linearTarget
+#print axioms T358.sharpBand
+#print axioms T358.metricSecant
+#print axioms T358.metricUpper
+#print axioms T358.rankReduce
