@@ -1,0 +1,3 @@
+# Exploratory pole transfer after the link detector expansion
+
+The direct massless link passed the registered coherence tests. Now try to falsify its massive chain extension, which would allow the same internal matrix K to generate all free sectors. Use G₀ = ℓ² times the strict link matrix divided by 2π√6. Propagate by G₀(I+m²G₀)⁻¹. Predict a complex growing pole on the retarded sheet for sufficiently small positive η=m²ℓ² from the logarithm in detector.md. Test η≤10⁻⁸ by explicit remainder bound, and evaluate a conditional growth time using supplied reduced wavelengths 3.8616e−13, 2.1031e−16 m, and k/√6 for the three k. Distinguish a pole from a measurable instability and single-order growth. No retuning of a detector or field.
