@@ -1,0 +1,134 @@
+homogeneous 0 0 coefficient 1/3
+homogeneous 1 0 coefficient 0
+homogeneous 2 0 coefficient 1/3
+homogeneous 2 1 coefficient -2/3
+homogeneous 3 0 coefficient 0
+homogeneous 3 1 coefficient 0
+local exact -91286369076678125/709629852958048 decimal -128.6394148951831
+gains 8405.9056 20522.230
+species 1 3 logk -19
+logL bias linear residual normSD RMSupper pointFloor -18 2.0704080e+8 2.9025336e-24 3.0620446e-59 5.9566463e-20 2.0704080e+8 2.0317735e-31 unresolved tight
+logL bias linear residual normSD RMSupper pointFloor -15 637.91717 2.9025336e-24 5.3839946e-56 5.9566463e-20 637.91717 2.0317735e-22 unresolved tight
+logL bias linear residual normSD RMSupper pointFloor -12 0.0010687935 2.9025336e-24 6.9712752e-53 5.9566463e-20 0.0010687935 2.0317735e-13 pass tight
+logL bias linear residual normSD RMSupper pointFloor -6 1.9305463e-15 2.9025336e-24 9.3712987e-47 5.9566463e-20 1.9306059e-15 203177.35 pass tight
+logL bias linear residual normSD RMSupper pointFloor 0 2.7922991e-27 2.9025336e-24 1.1271371e-40 5.9566463e-20 5.9566466e-20 2.0317735e+23 pass tight
+species 1 3 logk -22
+logL bias linear residual normSD RMSupper pointFloor -18 637.91717 2.9025336e-18 5.3839946e-44 5.9566463e-14 637.91717 2.0317735e-16 unresolved tight
+logL bias linear residual normSD RMSupper pointFloor -15 0.0010687935 2.9025336e-18 6.9712752e-41 5.9566463e-14 0.0010687935 2.0317735e-7 pass tight
+logL bias linear residual normSD RMSupper pointFloor -12 1.4996699e-9 2.9025336e-18 8.2589320e-38 5.9566463e-14 1.4997295e-9 203.17735 pass tight
+logL bias linear residual normSD RMSupper pointFloor -6 2.3614227e-21 2.9025336e-18 1.0364966e-31 5.9566463e-14 5.9566466e-14 2.0317735e+20 pass tight
+logL bias linear residual normSD RMSupper pointFloor 0 3.2231754e-33 2.9025336e-18 1.2110123e-25 5.9566466e-14 5.9566466e-14 2.0317735e+38 pass tight
+species 1 3 logk -25
+logL bias linear residual normSD RMSupper pointFloor -18 0.0010687935 2.9025336e-12 6.9712752e-29 5.9566463e-8 0.0010688531 0.20317735 pass open
+logL bias linear residual normSD RMSupper pointFloor -15 1.4996699e-9 2.9025336e-12 8.2589320e-26 5.9566463e-8 6.1066133e-8 2.0317735e+8 pass open
+logL bias linear residual normSD RMSupper pointFloor -12 1.9305463e-15 2.9025336e-12 9.3712987e-23 5.9566463e-8 5.9566465e-8 2.0317735e+17 pass open
+logL bias linear residual normSD RMSupper pointFloor -6 2.7922991e-27 2.9025336e-12 1.1271371e-16 5.9568776e-8 5.9568776e-8 2.0317735e+35 pass open
+logL bias linear residual normSD RMSupper pointFloor 0 3.6540518e-39 2.9025336e-12 1.2894431e-10 2.7057914e-6 2.7057914e-6 2.0317735e+53 pass open
+species 1 3.40 logk -19
+logL bias linear residual normSD RMSupper pointFloor -18 2.0704080e+8 2.2597580e-24 1.8560123e-59 4.6375274e-20 2.0704080e+8 1.5818306e-31 unresolved tight
+logL bias linear residual normSD RMSupper pointFloor -15 637.91717 2.2597580e-24 3.2634275e-56 4.6375274e-20 637.91717 1.5818306e-22 unresolved tight
+logL bias linear residual normSD RMSupper pointFloor -12 0.0010687935 2.2597580e-24 4.2255338e-53 4.6375274e-20 0.0010687935 1.5818306e-13 pass tight
+logL bias linear residual normSD RMSupper pointFloor -6 1.9305463e-15 2.2597580e-24 5.6802720e-47 4.6375274e-20 1.9305927e-15 158183.06 pass tight
+logL bias linear residual normSD RMSupper pointFloor 0 2.7922991e-27 2.2597580e-24 6.8319721e-41 4.6375274e-20 4.6375277e-20 1.5818306e+23 pass tight
+species 1 3.40 logk -22
+logL bias linear residual normSD RMSupper pointFloor -18 637.91717 2.2597580e-18 3.2634275e-44 4.6375274e-14 637.91717 1.5818306e-16 unresolved tight
+logL bias linear residual normSD RMSupper pointFloor -15 0.0010687935 2.2597580e-18 4.2255338e-41 4.6375274e-14 0.0010687935 1.5818306e-7 pass tight
+logL bias linear residual normSD RMSupper pointFloor -12 1.4996699e-9 2.2597580e-18 5.0060276e-38 4.6375274e-14 1.4997163e-9 158.18306 pass tight
+logL bias linear residual normSD RMSupper pointFloor -6 2.3614227e-21 2.2597580e-18 6.2825685e-32 4.6375274e-14 4.6375276e-14 1.5818306e+20 pass tight
+logL bias linear residual normSD RMSupper pointFloor 0 3.2231754e-33 2.2597580e-18 7.3403692e-26 4.6375276e-14 4.6375276e-14 1.5818306e+38 pass tight
+species 1 3.40 logk -25
+logL bias linear residual normSD RMSupper pointFloor -18 0.0010687935 2.2597580e-12 4.2255338e-29 4.6375274e-8 0.0010688399 0.15818306 pass open
+logL bias linear residual normSD RMSupper pointFloor -15 1.4996699e-9 2.2597580e-12 5.0060276e-26 4.6375274e-8 4.7874944e-8 1.5818306e+8 pass open
+logL bias linear residual normSD RMSupper pointFloor -12 1.9305463e-15 2.2597580e-12 5.6802720e-23 4.6375274e-8 4.6375276e-8 1.5818306e+17 pass open
+logL bias linear residual normSD RMSupper pointFloor -6 2.7922991e-27 2.2597580e-12 6.8319721e-17 4.6376676e-8 4.6376676e-8 1.5818306e+35 pass open
+logL bias linear residual normSD RMSupper pointFloor 0 3.6540518e-39 2.2597580e-12 7.8157659e-11 1.6503448e-6 1.6503448e-6 1.5818306e+53 pass open
+species 1 4.29 logk -19
+logL bias linear residual normSD RMSupper pointFloor -18 2.0704080e+8 1.4194012e-24 7.3226346e-60 2.9129279e-20 2.0704080e+8 9.9358086e-32 unresolved tight
+logL bias linear residual normSD RMSupper pointFloor -15 637.91717 1.4194012e-24 1.2875392e-56 2.9129279e-20 637.91717 9.9358086e-23 unresolved tight
+logL bias linear residual normSD RMSupper pointFloor -12 0.0010687935 1.4194012e-24 1.6671247e-53 2.9129279e-20 0.0010687935 9.9358086e-14 pass tight
+logL bias linear residual normSD RMSupper pointFloor -6 1.9305463e-15 1.4194012e-24 2.2410711e-47 2.9129279e-20 1.9305754e-15 99358.086 pass tight
+logL bias linear residual normSD RMSupper pointFloor 0 2.7922991e-27 1.4194012e-24 2.6954581e-41 2.9129279e-20 2.9129282e-20 9.9358086e+22 pass tight
+species 1 4.29 logk -22
+logL bias linear residual normSD RMSupper pointFloor -18 637.91717 1.4194012e-18 1.2875392e-44 2.9129279e-14 637.91717 9.9358086e-17 unresolved tight
+logL bias linear residual normSD RMSupper pointFloor -15 0.0010687935 1.4194012e-18 1.6671247e-41 2.9129279e-14 0.0010687935 9.9358086e-8 pass tight
+logL bias linear residual normSD RMSupper pointFloor -12 1.4996699e-9 1.4194012e-18 1.9750575e-38 2.9129279e-14 1.4996991e-9 99.358086 pass tight
+logL bias linear residual normSD RMSupper pointFloor -6 2.3614227e-21 1.4194012e-18 2.4786986e-32 2.9129279e-14 2.9129282e-14 9.9358086e+19 pass tight
+logL bias linear residual normSD RMSupper pointFloor 0 3.2231754e-33 1.4194012e-18 2.8960390e-26 2.9129280e-14 2.9129280e-14 9.9358086e+37 pass tight
+species 1 4.29 logk -25
+logL bias linear residual normSD RMSupper pointFloor -18 0.0010687935 1.4194012e-12 1.6671247e-29 2.9129279e-8 0.0010688227 0.099358086 pass open
+logL bias linear residual normSD RMSupper pointFloor -15 1.4996699e-9 1.4194012e-12 1.9750575e-26 2.9129279e-8 3.0628949e-8 9.9358086e+7 pass open
+logL bias linear residual normSD RMSupper pointFloor -12 1.9305463e-15 1.4194012e-12 2.2410711e-23 2.9129279e-8 2.9129281e-8 9.9358086e+16 pass open
+logL bias linear residual normSD RMSupper pointFloor -6 2.7922991e-27 1.4194012e-12 2.6954581e-17 2.9129832e-8 2.9129832e-8 9.9358086e+34 pass open
+logL bias linear residual normSD RMSupper pointFloor 0 3.6540518e-39 1.4194012e-12 3.0836001e-11 6.6195279e-7 6.6195279e-7 9.9358086e+52 pass open
+species 100 3.40 logk -19
+logL bias linear residual normSD RMSupper pointFloor -18 2.0704080e+8 2.2597580e-22 1.8560123e-55 4.6375274e-18 2.0704080e+8 1.5818306e-29 unresolved tight
+logL bias linear residual normSD RMSupper pointFloor -15 637.91717 2.2597580e-22 3.2634275e-52 4.6375274e-18 637.91717 1.5818306e-20 unresolved tight
+logL bias linear residual normSD RMSupper pointFloor -12 0.0010687935 2.2597580e-22 4.2255338e-49 4.6375274e-18 0.0010687935 1.5818306e-11 pass tight
+logL bias linear residual normSD RMSupper pointFloor -6 1.9305463e-15 2.2597580e-22 5.6802720e-43 4.6375274e-18 1.9351838e-15 1.5818306e+7 pass tight
+logL bias linear residual normSD RMSupper pointFloor 0 2.7922991e-27 2.2597580e-22 6.8319721e-37 4.6375274e-18 4.6375274e-18 1.5818306e+25 pass tight
+species 100 3.40 logk -22
+logL bias linear residual normSD RMSupper pointFloor -18 637.91717 2.2597580e-16 3.2634275e-40 4.6375274e-12 637.91717 1.5818306e-14 unresolved open
+logL bias linear residual normSD RMSupper pointFloor -15 0.0010687935 2.2597580e-16 4.2255338e-37 4.6375274e-12 0.0010687936 1.5818306e-5 pass open
+logL bias linear residual normSD RMSupper pointFloor -12 1.4996699e-9 2.2597580e-16 5.0060276e-34 4.6375274e-12 1.5043075e-9 15818.306 pass open
+logL bias linear residual normSD RMSupper pointFloor -6 2.3614227e-21 2.2597580e-16 6.2825685e-28 4.6375274e-12 4.6375274e-12 1.5818306e+22 pass open
+logL bias linear residual normSD RMSupper pointFloor 0 3.2231754e-33 2.2597580e-16 7.3403692e-22 4.6375425e-12 4.6375425e-12 1.5818306e+40 pass open
+species 100 3.40 logk -25
+logL bias linear residual normSD RMSupper pointFloor -18 0.0010687935 2.2597580e-10 4.2255338e-25 4.6375274e-6 0.0010734311 15.818306 pass open
+logL bias linear residual normSD RMSupper pointFloor -15 1.4996699e-9 2.2597580e-10 5.0060276e-22 4.6375274e-6 4.6390271e-6 1.5818306e+10 pass open
+logL bias linear residual normSD RMSupper pointFloor -12 1.9305463e-15 2.2597580e-10 5.6802720e-19 4.6375274e-6 4.6375274e-6 1.5818306e+19 pass open
+logL bias linear residual normSD RMSupper pointFloor -6 2.7922991e-27 2.2597580e-10 6.8319721e-13 4.6515481e-6 4.6515481e-6 1.5818306e+37 pass open
+logL bias linear residual normSD RMSupper pointFloor 0 3.6540518e-39 2.2597580e-10 7.8157659e-7 0.016044333 0.016044333 1.5818306e+55 pass open
+species 100 4.29 logk -19
+logL bias linear residual normSD RMSupper pointFloor -18 2.0704080e+8 1.4194012e-22 7.3226346e-56 2.9129279e-18 2.0704080e+8 9.9358086e-30 unresolved tight
+logL bias linear residual normSD RMSupper pointFloor -15 637.91717 1.4194012e-22 1.2875392e-52 2.9129279e-18 637.91717 9.9358086e-21 unresolved tight
+logL bias linear residual normSD RMSupper pointFloor -12 0.0010687935 1.4194012e-22 1.6671247e-49 2.9129279e-18 0.0010687935 9.9358086e-12 pass tight
+logL bias linear residual normSD RMSupper pointFloor -6 1.9305463e-15 1.4194012e-22 2.2410711e-43 2.9129279e-18 1.9334592e-15 9935808.6 pass tight
+logL bias linear residual normSD RMSupper pointFloor 0 2.7922991e-27 1.4194012e-22 2.6954581e-37 2.9129279e-18 2.9129279e-18 9.9358086e+24 pass tight
+species 100 4.29 logk -22
+logL bias linear residual normSD RMSupper pointFloor -18 637.91717 1.4194012e-16 1.2875392e-40 2.9129279e-12 637.91717 9.9358086e-15 unresolved open
+logL bias linear residual normSD RMSupper pointFloor -15 0.0010687935 1.4194012e-16 1.6671247e-37 2.9129279e-12 0.0010687936 9.9358086e-6 pass open
+logL bias linear residual normSD RMSupper pointFloor -12 1.4996699e-9 1.4194012e-16 1.9750575e-34 2.9129279e-12 1.5025829e-9 9935.8086 pass open
+logL bias linear residual normSD RMSupper pointFloor -6 2.3614227e-21 1.4194012e-16 2.4786986e-28 2.9129279e-12 2.9129279e-12 9.9358086e+21 pass open
+logL bias linear residual normSD RMSupper pointFloor 0 3.2231754e-33 1.4194012e-16 2.8960390e-22 2.9129339e-12 2.9129339e-12 9.9358086e+39 pass open
+species 100 4.29 logk -25
+logL bias linear residual normSD RMSupper pointFloor -18 0.0010687935 1.4194012e-10 1.6671247e-25 2.9129279e-6 0.0010717065 9.9358086 pass open
+logL bias linear residual normSD RMSupper pointFloor -15 1.4996699e-9 1.4194012e-10 1.9750575e-22 2.9129279e-6 2.9144276e-6 9.9358086e+9 pass open
+logL bias linear residual normSD RMSupper pointFloor -12 1.9305463e-15 1.4194012e-10 2.2410711e-19 2.9129279e-6 2.9129279e-6 9.9358086e+18 pass open
+logL bias linear residual normSD RMSupper pointFloor -6 2.7922991e-27 1.4194012e-10 2.6954581e-13 2.9184596e-6 2.9184596e-6 9.9358086e+36 pass open
+logL bias linear residual normSD RMSupper pointFloor 0 3.6540518e-39 1.4194012e-10 3.0836001e-7 0.0063311480 0.0063311480 9.9358086e+54 pass open
+species 120 3.40 logk -19
+logL bias linear residual normSD RMSupper pointFloor -18 2.0704080e+8 2.7117096e-22 2.6726578e-55 5.5650329e-18 2.0704080e+8 1.8981967e-29 unresolved tight
+logL bias linear residual normSD RMSupper pointFloor -15 637.91717 2.7117096e-22 4.6993355e-52 5.5650329e-18 637.91717 1.8981967e-20 unresolved tight
+logL bias linear residual normSD RMSupper pointFloor -12 0.0010687935 2.7117096e-22 6.0847686e-49 5.5650329e-18 0.0010687935 1.8981967e-11 pass tight
+logL bias linear residual normSD RMSupper pointFloor -6 1.9305463e-15 2.7117096e-22 8.1795916e-43 5.5650329e-18 1.9361113e-15 1.8981967e+7 pass tight
+logL bias linear residual normSD RMSupper pointFloor 0 2.7922991e-27 2.7117096e-22 9.8380399e-37 5.5650329e-18 5.5650329e-18 1.8981967e+25 pass tight
+species 120 3.40 logk -22
+logL bias linear residual normSD RMSupper pointFloor -18 637.91717 2.7117096e-16 4.6993355e-40 5.5650329e-12 637.91717 1.8981967e-14 unresolved open
+logL bias linear residual normSD RMSupper pointFloor -15 0.0010687935 2.7117096e-16 6.0847686e-37 5.5650329e-12 0.0010687936 1.8981967e-5 pass open
+logL bias linear residual normSD RMSupper pointFloor -12 1.4996699e-9 2.7117096e-16 7.2086798e-34 5.5650329e-12 1.5052350e-9 18981.967 pass open
+logL bias linear residual normSD RMSupper pointFloor -6 2.3614227e-21 2.7117096e-16 9.0468986e-28 5.5650329e-12 5.5650329e-12 1.8981967e+22 pass open
+logL bias linear residual normSD RMSupper pointFloor 0 3.2231754e-33 2.7117096e-16 1.0570132e-21 5.5650546e-12 5.5650546e-12 1.8981967e+40 pass open
+species 120 3.40 logk -25
+logL bias linear residual normSD RMSupper pointFloor -18 0.0010687935 2.7117096e-10 6.0847686e-25 5.5650329e-6 0.0010743586 18.981967 pass open
+logL bias linear residual normSD RMSupper pointFloor -15 1.4996699e-9 2.7117096e-10 7.2086798e-22 5.5650329e-6 5.5665326e-6 1.8981967e+10 pass open
+logL bias linear residual normSD RMSupper pointFloor -12 1.9305463e-15 2.7117096e-10 8.1795916e-19 5.5650329e-6 5.5650329e-6 1.8981967e+19 pass open
+logL bias linear residual normSD RMSupper pointFloor -6 2.7922991e-27 2.7117096e-10 9.8380399e-13 5.5852227e-6 5.5852227e-6 1.8981967e+37 pass open
+logL bias linear residual normSD RMSupper pointFloor 0 3.6540518e-39 2.7117096e-10 1.1254703e-6 0.023102726 0.023102726 1.8981967e+55 pass open
+species 120 4.29 logk -19
+logL bias linear residual normSD RMSupper pointFloor -18 2.0704080e+8 1.7032815e-22 1.0544594e-55 3.4955135e-18 2.0704080e+8 1.1922970e-29 unresolved tight
+logL bias linear residual normSD RMSupper pointFloor -15 637.91717 1.7032815e-22 1.8540565e-52 3.4955135e-18 637.91717 1.1922970e-20 unresolved tight
+logL bias linear residual normSD RMSupper pointFloor -12 0.0010687935 1.7032815e-22 2.4006595e-49 3.4955135e-18 0.0010687935 1.1922970e-11 pass tight
+logL bias linear residual normSD RMSupper pointFloor -6 1.9305463e-15 1.7032815e-22 3.2271423e-43 3.4955135e-18 1.9340418e-15 1.1922970e+7 pass tight
+logL bias linear residual normSD RMSupper pointFloor 0 2.7922991e-27 1.7032815e-22 3.8814597e-37 3.4955135e-18 3.4955135e-18 1.1922970e+25 pass tight
+species 120 4.29 logk -22
+logL bias linear residual normSD RMSupper pointFloor -18 637.91717 1.7032815e-16 1.8540565e-40 3.4955135e-12 637.91717 1.1922970e-14 unresolved open
+logL bias linear residual normSD RMSupper pointFloor -15 0.0010687935 1.7032815e-16 2.4006595e-37 3.4955135e-12 0.0010687936 1.1922970e-5 pass open
+logL bias linear residual normSD RMSupper pointFloor -12 1.4996699e-9 1.7032815e-16 2.8440828e-34 3.4955135e-12 1.5031654e-9 11922.970 pass open
+logL bias linear residual normSD RMSupper pointFloor -6 2.3614227e-21 1.7032815e-16 3.5693260e-28 3.4955135e-12 3.4955135e-12 1.1922970e+22 pass open
+logL bias linear residual normSD RMSupper pointFloor 0 3.2231754e-33 1.7032815e-16 4.1702962e-22 3.4955221e-12 3.4955221e-12 1.1922970e+40 pass open
+species 120 4.29 logk -25
+logL bias linear residual normSD RMSupper pointFloor -18 0.0010687935 1.7032815e-10 2.4006595e-25 3.4955135e-6 0.0010722891 11.922970 pass open
+logL bias linear residual normSD RMSupper pointFloor -15 1.4996699e-9 1.7032815e-10 2.8440828e-22 3.4955135e-6 3.4970132e-6 1.1922970e+10 pass open
+logL bias linear residual normSD RMSupper pointFloor -12 1.9305463e-15 1.7032815e-10 3.2271423e-19 3.4955135e-6 3.4955135e-6 1.1922970e+19 pass open
+logL bias linear residual normSD RMSupper pointFloor -6 2.7922991e-27 1.7032815e-10 3.8814597e-13 3.5034791e-6 3.5034791e-6 1.1922970e+37 pass open
+logL bias linear residual normSD RMSupper pointFloor 0 3.6540518e-39 1.7032815e-10 4.4403841e-7 0.0091161541 0.0091161541 1.1922970e+55 pass open
