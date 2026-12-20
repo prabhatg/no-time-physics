@@ -9,11 +9,11 @@ trap 'rm -rf "$t"' EXIT
 cp *.py Transfer.lean "$t"
 (
 cd "$t"
-for p in gates source predict comp local bath order rapid loop score repair metric drift joint; do python "$p.py" > "$p.log";done
+for p in gates source predict comp local bath order rapid loop score repair metric drift joint rotation; do python "$p.py" > "$p.log";done
 python figure.py
 )
 for f in gates.log transfer.svg; do cmp "$f" "$t/$f";echo "$f exact";done
-for f in source.log predict.log comp.log local.log bath.log order.log rapid.log loop.log score.log repair.log metric.log drift.log joint.log cal.dat held.dat;do
+for f in source.log predict.log comp.log local.log bath.log order.log rapid.log loop.log score.log repair.log metric.log drift.log joint.log rotation.log cal.dat held.dat;do
  if cmp -s "$f" "$t/$f";then echo "$f exact";continue;fi
  python - "$f" "$t/$f" <<'PY'
 import math,re,sys
