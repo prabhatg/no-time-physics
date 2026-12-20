@@ -19,6 +19,7 @@ jobs:
             /campaign/agent-a/studies/LAW-0359/
       - name: Verify the archive and run all checks
         run: |
+          mkdir -p campaign/agent-a/archives
           cd campaign/agent-a/archives
           if test -f LAW-0359.zip; then
           sha256sum -c LAW-0359.sha256
