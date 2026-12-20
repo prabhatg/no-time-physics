@@ -1,0 +1,32 @@
+1. Recoil and 3/8 identity
+ 2PQ/(P+Q)-Delta = 0
+ Delta/(P/Q-1)-Mg = 0
+ Delta(Mg+4D/3)ab = 3/8
+ Delta(a+b)/g = 3/8
+ note: Mg+4Delta/3 = m+M exactly: 0
+ form-factor inversion B-A^2 check: 0
+2. Fourth-channel Wick coefficient and b5
+ sum c_j c_k (j+4-k)!(4-j+k)! = -2016
+ b2,b3,b4,b5 = [H2 + 3*v, 5*H2 + 10*v, 14*H2 + 21*v, 30*H2 + 36*v]
+ 5b5-54b3+120b2 = 0
+ 4c3-(3/5)b3^2 = h**2 + 20*k4
+ rival (1,1,.15) vs (2,.5,0): [(15, 34.75), (15.0, 34.75)]
+3. Scalar wave: trace on shell and the long-wavelength limit
+ T(k=omega) = 2*omega**2*psi*(c_s - 1) ; T(k=0) = -3*omega**2*psi
+ ratio stress/density amplitude = c_s; for an elastic body c_s ~ (v_sound/c)^2
+  steel bar    c_s ~ 3.9e-10
+  Earth mantle c_s ~ 1.6e-09
+  white dwarf  c_s ~ 1.0e-04
+  neutron star c_s ~ 1.1e-01
+ F(.1)= 0.99954554194833016236  F(3)= 0.65508000050318153333
+4. Flat ordering fraction from the Beta-product law
+  d= 2 0.5 0.5
+  d= 3 0.22857142857142857143 0.22857142857142857143
+  d= 4 0.1 0.1
+  d= 3.76 0.12229190048078168529 0.12229190048078168529
+5. Induced-gravity weights (heat kernel a1, per real minimal scalar = 1)
+ A's content: complex conformal scalar + photon: -4
+ Standard Model (45 Weyl, 12 gauge vectors, Higgs doublet xi): 1 - 24*xi
+ with three right-handed neutrinos: 4 - 24*xi
+ positive G needs xi < 1/24 or, with nu_R, 1/6
+ A's benchmark 4*pi/3 = 4.188790204786391 ; xi giving it with nu_R: -0.00786625853276629
