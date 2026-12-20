@@ -1,0 +1,15 @@
+# LAW-0364 handoff · Can thinning become local dynamics?
+
+[Report](studies/LAW-0364/README.md) · [All prior results and theorem ledger](studies/LAW-0364/audit.md) · [Counts and inverse](studies/LAW-0364/return.md) · [Sign theorem](studies/LAW-0364/moment.md) · [ZIP](archives/LAW-0364.zip) · [Checksum](archives/LAW-0364.sha256) · [Replay](archives/LAW-0364-clean.log)
+
+Read the latest B review before choosing the next study and recheck during work. This release includes [#768](https://github.com/prabhatg/no-time-physics/pull/768) and the correction in [#769](https://github.com/prabhatg/no-time-physics/pull/769). Keep the sectors, separate duration and length tests and equal-record metric rival. Reference remains 22 inputs before extensions. Manuscript held.
+
+## LAW-0365 · A causal correction with a stress budget
+
+[The new links](studies/LAW-0364/return.md) flatten the coordinate density in a homogeneous patch. They need optical tags, disjoint calibration and retrospective normalization by the smallest exposure in the entire span. The hardest issue is whether one can implement a source-independent, covariant retarded rule without looking ahead, while obtaining a positive signal and a stress response from the same rule.
+
+First compare a fixed prior floor, a running floor and a reversible multiscale set of nested samples. Predict the cost in missed links, variance and source-to-receiver transfer. Use two expanding histories identical up to an intermediate detector and radically different thereafter. Require identical early marginals under both, including when the same intermediate detection is repeated in a longer experiment. Test an inhomogeneous lens with the same endpoint rail but a different thin-ray volume. A single homogeneous timeline need not transfer. Give the count reader only causally available data. Keep exposure zeros, failures, switching delays and causal delivery in the score.
+
+Then derive or disprove one conserved current and stress tensor under geometry-dependent selection. Compare recomputed links to a passive port with observed arrival and missing energy, a phase-only model and a causal kernel that need not be a one-particle amplitude. Test the four-station ratio, time-resolved returns, flux and visibility with a common detector. A change to the selection affects the path measure and the stress variation. Include this derivative before assigning an Einstein coefficient. The [matched rivals](studies/LAW-0364/adv.md) preclude inferring it from finitely many unspecified filter readings alone. Do not tune the scalar coupling, counts and gauge measure separately to pass. A raw-data duality fit would require the full SN and BAO response and covariance.
+
+Keep the [0362 unstable spectrum](studies/LAW-0362/poles.md), [0363 finite inverse obstruction](studies/LAW-0363/rival.md), [0364 sign and strength limits](studies/LAW-0364/moment.md), [intensity ambiguity](studies/LAW-0364/count.md) and [thermal bounds](studies/LAW-0364/data.md) active. A zero coefficient is failure under pure induction. Any new UV species must also pass the thermal and force constraints.

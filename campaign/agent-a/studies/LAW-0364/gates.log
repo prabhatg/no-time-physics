@@ -1,0 +1,51 @@
+unsat gen 15 scalar 0
+unsat gen 15 scalar 4
+unsat gen 15 scalar -8
+sat gen 16 scalar 0
+unsat gen 16 scalar 4
+unsat gen 16 scalar -8
+unsat only three
+sat other spectrum
+unsat charged dark vector
+unsat volume and sign cancellation
+sat formal extra gravitino at zero
+sat AdS bookkeeping
+sat axion minimal
+unsat axion conformal
+unsat SU5
+unsat Spin10
+unsat MSSM layer
+unsat conf insufficient below 7
+unsat conf sufficient at 7
+sat conf nonempty
+unsat minimal insufficient below 3
+unsat minimal sufficient at 3
+sat minimal nonempty
+unsat layer insufficient below 15
+unsat layer sufficient at 15
+sat layer nonempty
+unsat BL insufficient below 11
+unsat BL sufficient at 11
+sat BL nonempty
+unsat common layer 8 extra beyond RH3
+sat common layer 9 extra beyond RH3
+unsat common minimum real scalar
+unsat common vector sign rescue
+unsat B-L with gauginos
+unsat B-L without
+unsat same argument mode loss
+unsat normalized equal slope
+unsat nonconstant diagonal
+sat smeared singular possible as real
+unsat conformal subtraction
+sat flat invisible term
+unsat jet nonaffine
+sat pair radar dwell
+unsat constant clock breaks scale
+sat co-scaled clock
+sat density rival
+unsat inaccessible loss
+sat visible and silent
+unsat dual calibration cancels
+unsat color identity transport
+total 50 unsat 34 sat 16
