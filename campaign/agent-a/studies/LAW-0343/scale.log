@@ -1,0 +1,56 @@
+bands alpha mean_pilots_partial mean_abs_a_partial 1 1 4 0.75
+bands alpha mean_pilots_partial mean_abs_a_partial 1 2 9 0.75
+bands alpha mean_pilots_partial mean_abs_a_partial 1 3 12.25 0.75
+bands alpha mean_pilots_partial mean_abs_a_partial 1 4 14.0625 0.75
+bands alpha mean_pilots_partial mean_abs_a_partial 2 1 24 3
+bands alpha mean_pilots_partial mean_abs_a_partial 2 2 29.25 3
+bands alpha mean_pilots_partial mean_abs_a_partial 2 3 25.265625 3
+bands alpha mean_pilots_partial mean_abs_a_partial 2 4 21.31347656 3
+bands alpha mean_pilots_partial mean_abs_a_partial 4 1 192 48
+bands alpha mean_pilots_partial mean_abs_a_partial 4 2 76.078125 48
+bands alpha mean_pilots_partial mean_abs_a_partial 4 3 35.70025635 48
+bands alpha mean_pilots_partial mean_abs_a_partial 4 4 23.65327477 48
+bands alpha mean_pilots_partial mean_abs_a_partial 8 1 3984 12288
+bands alpha mean_pilots_partial mean_abs_a_partial 8 2 172.0003052 12288
+bands alpha mean_pilots_partial mean_abs_a_partial 8 3 38.98125 12288
+bands alpha mean_pilots_partial mean_abs_a_partial 8 4 23.80891346 12288
+bands alpha mean_pilots_partial mean_abs_a_partial 12 1 65376 3145728
+bands alpha mean_pilots_partial mean_abs_a_partial 12 2 268.0000012 3145728
+bands alpha mean_pilots_partial mean_abs_a_partial 12 3 39.18632813 3145728
+bands alpha mean_pilots_partial mean_abs_a_partial 12 4 23.80952143 3145728
+L a D/L p RSD n 1 0.001 1 1.250625e-10 109517.1356 11994002997502562
+L a D/L p RSD n 1 0.001 2 3.1265625e-11 219034.2713 47976011993010248
+massive uniform ramp upper, lower mean 317635.7252 635271.4505 6.252733593e-11
+L a D/L p RSD n 1e-15 1e-15 1 0.1875 2.645751311 7000001
+L a D/L p RSD n 1e-15 1e-15 2 0.046875 5.567764363 31000000
+massive uniform ramp upper, lower mean 22.16109244 44.32218487 0.078125
+H BD conformal rel_diff 0.1 0.1024222158 0.1026858034 0.002573539402
+H BD conformal rel_diff 0.5 0.07491728637 0.07992381979 0.06682747947
+H BD conformal rel_diff 1 0.04489053004 0.05867126433 0.3069853325
+width arrangement score_rate accepted_volume RSD 0.1 past 10 0.09999546001 0.03162349446
+width arrangement score_rate accepted_volume RSD 0.1 overlap 10 0.09999546001 0.03162349446
+width arrangement score_rate accepted_volume RSD 0.1 chain 78.53981634 0.1 0.0316227766
+width arrangement score_rate accepted_volume RSD 0.01 past 100 0.01 0.1
+width arrangement score_rate accepted_volume RSD 0.01 overlap 100 0.01 0.1
+width arrangement score_rate accepted_volume RSD 0.01 chain 7853.981634 0.01 0.1
+width arrangement score_rate accepted_volume RSD 0.001 past 1000 0.001 0.316227766
+width arrangement score_rate accepted_volume RSD 0.001 overlap 1000 0.001 0.316227766
+width arrangement score_rate accepted_volume RSD 0.001 chain 785398.1634 0.001 0.316227766
+m p eta pole magnitude .000511 0 [1.94646282e-46 +/- 3.78e-55] [0.000511000000000 +/- 3e-20]
+m p eta pole magnitude .000511 6 [1.94646282e-46 +/- 3.78e-55] [6.00000002176 +/- 8.34e-14]
+m p eta pole magnitude .000511 1000 [1.94646282e-46 +/- 3.78e-55] [1000.00000000 +/- 1.31e-10]
+m p eta pole magnitude .105658 0 [8.32164307e-42 +/- 4.83e-51] [0.105658000000 +/- 3e-17]
+m p eta pole magnitude .105658 6 [8.32164307e-42 +/- 4.83e-51] [6.00093022897 +/- 1.62e-13]
+m p eta pole magnitude .105658 1000 [8.32164307e-42 +/- 4.83e-51] [1000.00000558 +/- 1.81e-9]
+m p eta pole magnitude .938272 0 [6.56238681e-40 +/- 3.71e-51] [0.938272000000 +/- 3e-17]
+m p eta pole magnitude .938272 6 [6.56238681e-40 +/- 3.71e-51] [6.07291975461 +/- 4.25e-12]
+m p eta pole magnitude .938272 1000 [6.56238681e-40 +/- 3.71e-51] [1000.00044018 +/- 2.93e-9]
+m p eta pole magnitude 80.37 0 [4.81495519e-36 +/- 1.51e-46] [80.3700000000 +/- 3e-14]
+m p eta pole magnitude 80.37 6 [4.81495519e-36 +/- 1.51e-46] [80.5936529759 +/- 1.29e-12]
+m p eta pole magnitude 80.37 1000 [4.81495519e-36 +/- 1.51e-46] [1003.22446985 +/- 2.90e-9]
+m p eta pole magnitude 125.1 0 [1.16659184e-35 +/- 4.93e-44] [125.100000000 +/- 3e-14]
+m p eta pole magnitude 125.1 6 [1.16659184e-35 +/- 4.93e-44] [125.243802242 +/- 1.33e-10]
+m p eta pole magnitude 125.1 1000 [1.16659184e-35 +/- 4.93e-44] [1007.79462690 +/- 4.23e-9]
+m p eta pole magnitude 173 0 [2.23098433e-35 +/- 2.71e-44] 173.000000000
+m p eta pole magnitude 173 6 [2.23098433e-35 +/- 2.71e-44] [173.104014974 +/- 3.44e-10]
+m p eta pole magnitude 173 1000 [2.23098433e-35 +/- 2.71e-44] [1014.85417672 +/- 2.98e-9]
