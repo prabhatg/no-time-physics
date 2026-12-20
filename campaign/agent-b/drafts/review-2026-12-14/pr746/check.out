@@ -1,0 +1,22 @@
+1. Elimination of the spacing: rho*G^2
+ rho G^2 = 9*V/(2*C**2) (= 9|V*|/(2 C*^2))
+2. Field weights (V = signed multiplicity, C = 6 x R coefficient)
+ SM: (-62, 1 - 24*xi)   SM+3 nu_R: (-68, 4 - 24*xi)
+ massless floor, 3 nu_R, C=4: 153/16 ; +1 Weyl, C=5: 63/10
+3. General floor (9/2)/(2401/b+w): [(0, 0.05810062265722615), (3, 0.05593408584691387), (4, 0.05524737223328872), (10, 0.0514568946186666)]
+ Cauchy step: (49+j)^2 <= (2401/b+w)(b+q) holds by Cauchy-Schwarz on (49/sqrt b,1..1),(sqrt b,J1..Jw)
+ reference rho_L G^2 = 1.1339e-123 ; floor/ref = 4.872e+121
+4. Minimum hidden content (s,f,v) with s+2v=68+2f and s+f>4v: (57, 46, 0, 11)
+5. Exact supersymmetry: chiral multiplet (2 real scalars + 1 Weyl), vector multiplet (vector + Weyl)
+ chiral: (0, 3 - 12*xi)  vector: (0, -3)
+  MSSM : V = 0  C = 111 - 588*xi  C(0) = 111  C(1/6) = 13  l/l_P bound sqrt(C/12pi) at xi=1/6: 0.587
+  MSSM + 3 nu_R : V = 0  C = 120 - 624*xi  C(0) = 120  C(1/6) = 16  l/l_P bound sqrt(C/12pi) at xi=1/6: 0.651
+6. Higgs-inflation sign (A's correction): BS conformal value is -1/6, so xi_here = -xi_BS
+ xi_BS = 1e4 -> C(SM+3nu_R) = 240004
+7. Order-of-magnitude residual after exact cancellation is broken at m_soft = 1 TeV, ~100 states
+ quadratic residual (STr m^2 != 0)  rho G^2 ~ (3/8pi)STr(m^2 G)/C ~ 6.16e-33
+ quartic-log residual (STr m^2 = 0) rho G^2 ~ STr(m^4 G^2)/(32 pi^2) ~ 1.43e-65
+8. Everpresent Lambda: rho_L G^2 ~ alpha/sqrt(N) with N = V4/l^4 ~ (H t_P)^-4 /(C/12pi)^2
+ 1/sqrt(N) ~ (H t_P)^2 = 1.387e-122  ; alpha needed for reference: 0.08177
+9. 1 keV thermal Majorana relic: Omega h^2 = (m/94 eV)(10.75/106.75) = 1.071
+10. Pulsar test power: largest predicted |Gdot/G| 1.66e-15/yr vs sigma 0.9e-12/yr -> 0.00184 sigma
