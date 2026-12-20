@@ -1,0 +1,5 @@
+# Flat homogeneous tensor test after review #733
+
+Use a homogeneous traceless diagonal spatial perturbation exp(2 ε D t) in a flat slab, tr D²=1. Derive the second variation of the full averaged gravitational row, including the moving cone and changes in interval volume. Compare the normalized temporal coefficient against one, the Einstein target. Expect the unweighted pair limit to have opposite sign at short depths. Test sharp depths L/k = 1, 2, 4, 8, 16, 32, 64, 128 and uniform slabs of the same duration. Require 1% recovery at long depth. A timing coefficient alone cannot establish wave speed, ghost absence or Newtonian response.
+
+The initial workspace disconnected while writing this plan. This reconstruction follows the original protocol. The following numerical checks are exploratory after the analytical derivation. Evaluate the exact cap integral at six radii against its polynomial reduction and compare quadratures with 64 and 96 nodes per panel. The electronic archive contains JavaScript for the replacement evaluator. No interval or Lean certification is claimed here.

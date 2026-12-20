@@ -1,0 +1,37 @@
+twice_g sign x2 x64 max_interaction 0 -1 0 0.00000000 0.00000000
+twice_g sign x2 x64 max_interaction 0 1 0 0.00000000 0.00000000
+twice_g sign x2 x64 max_interaction 1 -1 0.25 0.06831591 0.03513171
+twice_g sign x2 x64 max_interaction 1 1 -0.25 -0.06831591 0.03513171
+g occupation reduced_bracket noise_det var_x2 0 0 1 0 0.57735027
+g occupation reduced_bracket noise_det var_x2 0 1 1 0 0.57735027
+g occupation reduced_bracket noise_det var_x2 0.5 0 0.875 0.015625 0.67045258
+g occupation reduced_bracket noise_det var_x2 0.5 1 0.875 0.140625 0.98295258
+Pell j t sin 38 8.9469257e-15 0.7800167
+hard hidden relative_bound 0 0 2.061636e-6
+hard hidden relative_bound 0 1 2.020403e-8
+hard hidden relative_bound 1 0 1.325440e-6
+hard hidden relative_bound 1 1 1.298714e-3
+T L gap interval 64 1 0.25 0.9869620 1.0129711
+T L gap interval 64 1 0.5 0.9767956 1.0224607
+T L gap interval 64 1 1 0.7282389 1.1138891
+T L gap interval 64 256 0.25 0.9870367 1.0128972
+T L gap interval 64 256 0.5 0.9769306 1.0223343
+T L gap interval 64 256 1 0.7327041 1.1133546
+T L gap interval 256 1 0.25 0.9991917 1.0008081
+T L gap interval 256 1 0.5 0.9985805 1.0014166
+T L gap interval 256 1 1 0.9908947 1.0087616
+T L gap interval 256 256 0.25 0.9991918 1.0008080
+T L gap interval 256 256 0.5 0.9985807 1.0014165
+T L gap interval 256 256 1 0.9908955 1.0087608
+T L gap interval 1024 1 0.25 0.9999495 1.0000505
+T L gap interval 1024 1 0.5 0.9999114 1.0000886
+T L gap interval 1024 1 1 0.9994414 1.0005573
+T L gap interval 1024 256 0.25 0.9999495 1.0000505
+T L gap interval 1024 256 0.5 0.9999114 1.0000886
+T L gap interval 1024 256 1 0.9994414 1.0005573
+T L gap interval 4096 1 0.25 0.9999968 1.0000032
+T L gap interval 4096 1 0.5 0.9999945 1.0000055
+T L gap interval 4096 1 1 0.9999651 1.0000349
+T L gap interval 4096 256 0.25 0.9999968 1.0000032
+T L gap interval 4096 256 0.5 0.9999945 1.0000055
+T L gap interval 4096 256 1 0.9999651 1.0000349
