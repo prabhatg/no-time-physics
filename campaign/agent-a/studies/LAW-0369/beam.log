@@ -1,0 +1,68 @@
+targets 0.25 1.0 2.25 4.0
+W D deg forward backward mass-front mass-tail normalized-kick abs-refine 4 8 60 0.41206896231 0.017391044595 -0.030761155909 -0.004978815195 0.3937200358 9.0531980801e-09
+phase test absolute error 4.971911771e-12
+12 vs 24 pass 24 vs 48 abs 1.61e-14
+W D deg forward backward mass-front mass-tail normalized-kick abs-refine 4 8 90 0.927295218 0.0038948196434 -0.015509976145 -0.0066930643324 0.90898699717 1.3767375917e-07
+phase test absolute error 2.648614661e-11
+12 vs 24 FAIL 24 vs 48 abs 1.35e-13
+W D deg forward backward mass-front mass-tail normalized-kick abs-refine 4 8 120 1.4603001843 0.0006508287053 -0.01036906344 -0.010016511338 1.4405654382 6.1837367227e-08
+phase test absolute error 3.696642992e-11
+12 vs 24 pass 24 vs 48 abs 1.53e-12
+W D deg forward backward mass-front mass-tail normalized-kick abs-refine 4 8 180 2 0 -0.0077877485041 -0.021991289789 1.9702209617 1.2360468955e-06
+phase test absolute error 3.37321282e-11
+12 vs 24 FAIL 24 vs 48 abs 1.46e-11
+K60 K90 K120 K180 g m fourth-residual 0.238867806 0.980256319 2.219593116 3.940441923 -0.010051181 -0.027274155 0.005478757
+largest relative error 0.04452878 uncorrected K60 0.19686002
+W D deg forward backward mass-front mass-tail normalized-kick abs-refine 4 32 60 0.41206896231 0.0010978956346 -0.001951189594 -0.0001097722764 0.41110589608 9.053197636e-09
+12 vs 24 pass 24 vs 48 abs 1.63e-14
+W D deg forward backward mass-front mass-tail normalized-kick abs-refine 4 32 90 0.927295218 0.00024409592485 -0.00097611066676 -0.00012039497319 0.92644280829 1.3767375984e-07
+12 vs 24 FAIL 24 vs 48 abs 1.35e-13
+W D deg forward backward mass-front mass-tail normalized-kick abs-refine 4 32 120 1.4603001843 4.0689276072e-05 -0.0006508551631 -0.00013305276626 1.4595569657 6.1837367671e-08
+12 vs 24 pass 24 vs 48 abs 1.53e-12
+W D deg forward backward mass-front mass-tail normalized-kick abs-refine 4 32 180 2 0 -0.00048818440318 -0.00014892324202 1.9993628924 1.2360468948e-06
+12 vs 24 FAIL 24 vs 48 abs 1.46e-11
+K60 K90 K120 K180 g m fourth-residual 0.249415713 0.999080757 2.248854864 3.998725785 -0.000144351 -0.000814263 0.000004083
+largest relative error 0.00233715 uncorrected K60 0.20555295
+W D deg forward backward mass-front mass-tail normalized-kick abs-refine 4 128 60 0.41206896231 6.8661669607e-05 -0.00012206274593 -1.8587640524e-06 0.41201370247 9.0531967478e-09
+12 vs 24 pass 24 vs 48 abs 1.62e-14
+W D deg forward backward mass-front mass-tail normalized-kick abs-refine 4 128 90 0.927295218 1.525861444e-05 -6.1033390659e-05 -1.9040985674e-06 0.92724753913 1.376737625e-07
+12 vs 24 FAIL 24 vs 48 abs 1.34e-13
+W D deg forward backward mass-front mass-tail normalized-kick abs-refine 4 128 120 1.4603001843 2.5431282766e-06 -4.0689375502e-05 -1.950611296e-06 1.4602600874 6.1837371224e-08
+12 vs 24 pass 24 vs 48 abs 1.53e-12
+W D deg forward backward mass-front mass-tail normalized-kick abs-refine 4 128 180 2 0 -3.0517199778e-05 -1.9993252369e-06 1.9999674835 1.2360468913e-06
+12 vs 24 FAIL 24 vs 48 abs 1.47e-11
+K60 K90 K120 K180 g m fourth-residual 0.249966474 0.999948583 2.249938220 3.999934967 -0.000008246 -0.000044028 0.000000139
+largest relative error 0.00013410 uncorrected K60 0.20600685
+W D deg forward backward mass-front mass-tail normalized-kick abs-refine 0.2 8 60 0.22435097887 0.008998733222 -0.01592151741 -0.00053700331424 0.21689119137 3.5889730909e-09
+12 vs 24 pass 24 vs 48 abs 7.72e-15
+W D deg forward backward mass-front mass-tail normalized-kick abs-refine 0.2 8 90 0.59810891392 0.0024022351514 -0.0095682154908 -0.000379596806 0.59056333677 1.6479314158e-07
+12 vs 24 FAIL 24 vs 48 abs 1.27e-13
+W D deg forward backward mass-front mass-tail normalized-kick abs-refine 0.2 8 120 1.0806475185 0.00046776236985 -0.0074533985208 -0.00034391161326 1.0733179707 2.2316646087e-07
+12 vs 24 FAIL 24 vs 48 abs 1.05e-12
+W D deg forward backward mass-front mass-tail normalized-kick abs-refine 0.2 8 180 1.6723495134 0 -0.0064121250259 -0.00033930485162 1.6655980835 1.1124422064e-06
+12 vs 24 FAIL 24 vs 48 abs 1.32e-11
+K60 K90 K120 K180 g m fourth-residual 0.131586707 0.636866583 1.653745894 3.331196167 0.187563442 -0.301876806 -0.049657175
+largest relative error 0.47365317 uncorrected K60 0.10844560
+W D deg forward backward mass-front mass-tail normalized-kick abs-refine 0.2 32 60 0.2477225636 0.00063588272621 -0.0011301095527 -1.0350657334e-05 0.24721798611 3.5891853378e-09
+12 vs 24 pass 24 vs 48 abs 7.72e-15
+W D deg forward backward mass-front mass-tail normalized-kick abs-refine 0.2 32 90 0.6453747004 0.00016583452946 -0.00066315708591 -7.0964353056e-06 0.6448702814 1.647930965e-07
+12 vs 24 FAIL 24 vs 48 abs 1.26e-13
+W D deg forward backward mass-front mass-tail normalized-kick abs-refine 0.2 32 120 1.1521884866 3.1746274214e-05 -0.00050780672063 -6.2365408478e-06 1.1517061896 2.2316644954e-07
+12 vs 24 FAIL 24 vs 48 abs 1.05e-12
+W D deg forward backward mass-front mass-tail normalized-kick abs-refine 0.2 32 180 1.7685617147 0 -0.00043042203666 -5.9748465647e-06 1.7681253178 1.1124422055e-06
+12 vs 24 FAIL 24 vs 48 abs 1.32e-11
+K60 K90 K120 K180 g m fourth-residual 0.149985809 0.695431475 1.774524823 3.536250636 0.187849418 -0.221259249 -0.049661594
+largest relative error 0.40005677 uncorrected K60 0.12360899
+W D deg forward backward mass-front mass-tail normalized-kick abs-refine 0.2 128 60 0.25358946685 4.0839582602e-05 -7.2602294966e-05 -1.6920801156e-07 0.25355753493 3.5891853378e-09
+12 vs 24 pass 24 vs 48 abs 7.49e-15
+W D deg forward backward mass-front mass-tail normalized-kick abs-refine 0.2 128 90 0.65713395044 1.0602687241e-05 -4.2410021594e-05 -1.1535222798e-07 0.65710202775 1.6479309661e-07
+12 vs 24 FAIL 24 vs 48 abs 1.25e-13
+W D deg forward backward mass-front mass-tail normalized-kick abs-refine 0.2 128 120 1.1698632544 2.0220245083e-06 -3.235185785e-05 -1.0067002604e-07 1.1698328239 2.2316644666e-07
+12 vs 24 FAIL 24 vs 48 abs 1.05e-12
+W D deg forward backward mass-front mass-tail normalized-kick abs-refine 0.2 128 180 1.7921754011 0 -2.7327485585e-05 -9.5776117998e-08 1.7921479779 1.1124422066e-06
+12 vs 24 FAIL 24 vs 48 abs 1.32e-11
+K60 K90 K120 K180 g m fourth-residual 0.153831978 0.708622254 1.802453963 3.584295956 0.187739419 -0.202680029 -0.049656284
+largest relative error 0.38467209 uncorrected K60 0.12677877
+slow earliest time lower bound (even head-on) 11858.291220
+slow all-source lower bound 23588.582451
+fast fractional change -1/500000000000000 static parallel K 999.999998
