@@ -64,3 +64,12 @@ for n in [1,2,3,4]:
                 table.append((V,(1+5*V/8+(V*B-T*T)/16)**2+T*T/4))
     choose=lambda z,i:Or(*[And(i==idx,v==real(m),z==real(k)) for idx,(m,k) in enumerate(table)])
     check('sameVariance'+str(n),unsat if n==1 else sat,choose(x,a),choose(y,b),x<y,logic='QF_LRA')
+# Quantum-measure tests. x,y contracted coherent real and imaginary parts,
+# u the classical diagonal sum. Independent of class count.
+check('coarsePSD',unsat,r>=0,r<=1,u>=0,r*(x*x+y*y)+(1-r)*u<0)
+check('forbiddenTag',sat,r>1,x==0,y==0,u>0,r*(x*x+y*y)+(1-r)*u<0)
+# Actual three-class test with an arbitrary contracted complex amplitude per class.
+check('threeClassPSD',unsat,r>=0,r<=1,(a+c+x)**2+(b+g+y)**2>=0,a*a+b*b+c*c+g*g+x*x+y*y>=0,
+   r*((a+c+x)**2+(b+g+y)**2)+(1-r)*(a*a+b*b+c*c+g*g+x*x+y*y)<0)
+check('junctionPower',unsat,x>=2*y,t>=2*y,u>=2*y,w>=3,x+t+u+w<6*y+3)
+check('contact',sat,x!=0,y==0,x+y!=0,y*y==0)

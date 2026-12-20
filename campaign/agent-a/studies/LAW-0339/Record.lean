@@ -128,6 +128,39 @@ theorem phase_witness (x y u v w t : ℝ)
       mul_nonneg (add_nonneg (sq_nonneg (w+y)) (sq_nonneg (t-x)))
         (sub_nonneg.mpr h4)]
   nlinarith [sq_nonneg (y+v)]
+-- Quantitative steps in the closed-walk argument.
+theorem threshold (d i j k edits : ℕ)
+    (a : 2*d ≤ i) (b : 2*d ≤ j) (c : 2*d ≤ k) (e : 3 ≤ edits) :
+    6*d+3 ≤ i+j+k+edits := by omega
+theorem equality_case (d i j k edits : ℕ)
+    (a : 2*d ≤ i) (b : 2*d ≤ j) (c : 2*d ≤ k) (e : 3 ≤ edits)
+    (h : i+j+k+edits=6*d+3) : i=2*d ∧ j=2*d ∧ k=2*d ∧ edits=3 := by omega
+theorem rotations (d : ℕ) :
+    Fintype.card (Fin 2 × Fin 2 × Fin (6*d+3)) = 12*(2*d+1) := by simp;ring
+theorem junction_identity (x y z : ℝ) :
+    (x+y+z)^3-(x+y)^3-(x+z)^3-(y+z)^3+x^3+y^3+z^3=6*x*y*z := by ring
+
+-- If A and B have no common null vector, the SJ pencil has no null vector.
+-- The positivity identity and the retarded kernel implication enter explicitly.
+theorem pencil {V : Type*} [AddCommGroup V]
+    (H B J K : V → V) (q : V → ℝ)
+    (im : ∀ v, K v = 0 → q v = 0)
+    (psd : ∀ v, q v = 0 → B v = 0)
+    (skew : ∀ v, B v = 0 → J v = 0)
+    (realpart : ∀ v, B v = 0 → K v = H v)
+    (inj : ∀ v, H v + J v = 0 → v = 0)
+    (v : V) (h : K v = 0) : v = 0 := by
+  have b := psd v (im v h)
+  apply inj
+  rw [skew v b, add_zero, ← realpart v b, h]
+
+theorem gram_positive (hr : 0 ≤ r) (hr' : r ≤ 1) (hu : 0 ≤ u) :
+    0 ≤ r*(x^2+y^2)+(1-r)*u :=
+  add_nonneg (mul_nonneg hr (add_nonneg (sq_nonneg x) (sq_nonneg y))) (mul_nonneg (sub_nonneg.mpr hr') hu)
+theorem gaussian_pivot {K : Type*} [Field K] (a b d z : K) (ha : a ≠ 0)
+    (h : z^2 * (a*(d-b^2/a)) = 1) : z^2 * (a*d-b^2)=1 := by
+  rw [show a*d-b^2=a*(d-b^2/a) by field_simp; ring]
+  exact h
 #print axioms causaldet
 #print axioms sandwich
 #print axioms reduced
@@ -152,5 +185,12 @@ theorem phase_witness (x y u v w t : ℝ)
 #print axioms ruler
 #print axioms phase_rival
 #print axioms phase_witness
+#print axioms threshold
+#print axioms equality_case
+#print axioms rotations
+#print axioms junction_identity
+#print axioms pencil
+#print axioms gram_positive
+#print axioms gaussian_pivot
 end
 end Record
