@@ -19,7 +19,7 @@ theorem overlapDeriv (x y l : ℝ) (hl : 0 < l) (hx : l < x) (hy : l < y) :
   have b := (hasDerivAt_const l (x*y)).sub d
   have a := d.mul ((c.add d).sub ((id.const_mul 2).mul_const (x+y)))
   convert a.div b (ne_of_gt h) using 1
-  <;> first | rfl | ring
+  ring
 
 theorem strict (x y : ℝ) :
     StrictMonoOn (F x y) (Set.Ioo 0 (min x y)) := by
@@ -60,7 +60,8 @@ theorem boosted (a b c d t : ℝ) (h : 0 < t) :
     (a*t)*(d/t)=a*d ∧ (a*t)*(b/t)=a*b ∧ (c*t)*(d/t)=c*d := by
   constructor
   · field_simp
-  · constructor <;> field_simp
+    ring
+  · constructor <;> field_simp <;> ring
 
 theorem rootshift (q : ℝ) (hq : 0 < q) : 0 < (1+q/2)^2-1 := by nlinarith
 
@@ -111,6 +112,55 @@ theorem scalarPulse (e : ℝ) (h : 0 < e) :
     e^2 > 0 ∧ 3*e^2 - (3*e)^2/3 = 0 := by
   exact ⟨sq_pos_of_pos h, by ring⟩
 
+theorem gram {R : Type*} [Ring R] [StarRing R] (h y J P : R)
+    (hh : star h = h) (hy : star y = y) (hj : star J = -J) (comm : J*h=h*J) :
+    star (J*h*P-y*P)*P + star P*(J*h*P-y*P) = -(star P*y*P + star P*y*P) := by
+  simp only [star_sub, star_mul, hh, hy, hj, comm]
+  noncomm_ring
+
+theorem definite {V : Type*} [Zero V] (P : V ≃ V) (p0 : P 0 = 0)
+    (Q G : V → ℝ) (g : ∀ v, G v = -2 * Q (P v)) :
+    (∀ v, v ≠ 0 → G v < 0) ↔ (∀ w, w ≠ 0 → 0 < Q w) := by
+  constructor
+  · intro h w hw
+    obtain ⟨v, rfl⟩ := P.surjective w
+    have hv : v ≠ 0 := by intro t; exact hw (t ▸ p0)
+    linarith [h v hv, g v]
+  · intro h v hv
+    have hw : P v ≠ 0 := by intro t; exact hv (P.injective (t.trans p0.symm))
+    linarith [h (P v) hw, g v]
+
+open MeasureTheory in
+theorem unitJac (f : (Fin 8 → ℝ) →ₗ[ℝ] (Fin 8 → ℝ)) (h : LinearMap.det f = 1) :
+    Measure.map f volume = volume := by
+  rw [Real.map_linearMap_volume_pi_eq_smul_volume_pi (by rw [h]; norm_num)]
+  simp [h]
+
+theorem scaling (d : ℤ) (t : ℝ) (ht : t ≠ 0) :
+    (t^(d-2))^2 / t^d = t^(d-4) := by
+  rw [sq, ← zpow_add₀ ht, ← zpow_sub₀ ht]
+  congr 1
+  ring
+
+theorem curveSlope (x y l k : ℝ) (hl : 0 < l) (hx : l < x) (hy : l < y)
+    (hk : k*l < 1) :
+    0 < 3*x*y-l^2-2*k*l*x*y := by
+  have a := denom x y l hl hx hy
+  have b : 0 < x*y := by nlinarith [sq_nonneg l]
+  nlinarith [mul_pos (sub_pos.mpr hk) b]
+
+theorem curveDerivative (x y l k : ℝ) (h : 0 < x*y-l^2) (hk : k*l < 1) :
+    2*l/(1-k*l) + ((2*l*(x-l)*(y-l)*(3*x*y-l^2)/(x*y-l^2)^2-2*l)*(1-k*l)
+    + k*(F x y l-l^2))/(1-k*l)^2 =
+    2*l*(x-l)*(y-l)*(3*x*y-l^2-2*k*l*x*y)/((x*y-l^2)^2*(1-k*l)^2) := by
+  have hk' : 0 < 1-k*l := by linarith
+  unfold F
+  field_simp
+  ring
+
+theorem smear (r t a : ℝ) (ha : 0 < a) (ht : 0 < t) :
+    0 < 2*a*t / ((a^2+r^2-t^2)^2+(2*a*t)^2) := by positivity
+
 end L349
 #print axioms L349.denom
 #print axioms L349.overlapDeriv
@@ -134,3 +184,10 @@ end L349
 #print axioms L349.loop
 #print axioms L349.quadrature
 #print axioms L349.scalarPulse
+#print axioms L349.gram
+#print axioms L349.definite
+#print axioms L349.unitJac
+#print axioms L349.scaling
+#print axioms L349.curveSlope
+#print axioms L349.curveDerivative
+#print axioms L349.smear
