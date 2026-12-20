@@ -1,0 +1,30 @@
+name: LAW-0346 proof check
+on:
+  push:
+    branches: ['agent-a/law-0346-variation']
+    paths: ['campaign/agent-a/studies/LAW-0346/Variation.lean', 'campaign/agent-a/studies/LAW-0346/gates.py']
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: campaign/agent-a/studies/LAW-0346
+          persist-credentials: false
+      - name: Z3
+        run: |
+          python3 -m venv /tmp/z346
+          /tmp/z346/bin/pip install z3-solver==4.15.4.0
+          /tmp/z346/bin/python campaign/agent-a/studies/LAW-0346/gates.py
+      - name: Lean
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y elan
+          git clone --depth=1 --branch v4.19.0 https://github.com/leanprover-community/mathlib4.git /tmp/m346
+          cp campaign/agent-a/studies/LAW-0346/Variation.lean /tmp/m346/
+          cd /tmp/m346
+          lake exe cache get
+          lake env lean Variation.lean
