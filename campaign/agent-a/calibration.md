@@ -279,3 +279,15 @@ The [event preparation](studies/LAW-0339/matter.md) takes D with ε=.5 and μ=1/
 |Finite-layer spectra|[Mean stability](studies/LAW-0340/family.md) admits a continuum in both dimensions. The positive contact-subtracted scalar inverse fails in 4D. One derivative at a port is a different hypothesis.|
 |Nominal ℓ = Planck length / 3|[Minimal 4D point reading](studies/LAW-0340/scales.md) requires k ≥ 8.35e−15 m for the metre test. The short probe domain requires k ≤ 5e−19 m. No collider or magnetic moment mapping assumed.|
 |Patch amplitudes|[Matched shift](studies/LAW-0340/repair.md) fixes the main finite-density discrepancy, with residuals retained. The [incoming exterior](studies/LAW-0340/patch.md) is a separate preparation.|
+
+## LAW-0341 · Field, aperture and reciprocal detector
+
+[Report](studies/LAW-0341/README.md) · [Review #723](https://github.com/prabhatg/no-time-physics/pull/723)
+
+|Fixed inputs|Transfer test and limit|
+|---|---|
+|Minimal 4D layer list, same sprinkled sources, ranks and receivers. Nominal spacing one third Planck length.|[Finite aperture](studies/LAW-0341/weak.md) with k=1e−25 m clears .05 absolute RMS over the registered 18 decades. [Shared ranks](studies/LAW-0341/aperture.md) invalidate an independent-probes estimate. The original point failure stands.|
+|Positive shell and inserted detector, supplied L and a|[Links](studies/LAW-0341/link.md) pass relative SD .001 at all four physical-scale scenarios. [Minimal inverse](studies/LAW-0341/fields.md) precision unresolved, with [unstable pole](studies/LAW-0341/pole.md). [Massive link chain](studies/LAW-0341/mass.md) has a separate growing pair.|
+|Shared kinetic profile and internal mass block|[One-mode projection](studies/LAW-0341/bridge.md) gives relative diagonal response error below .000754 at probability above .99 per test. Full inversion is different. The [positive bath](studies/LAW-0341/reciprocal.md) uses background dynamics. [Link-only detection](studies/LAW-0341/detector.md) fails the universal linear factor.|
+|Five volume records and density, supplied true midpoint, curvature family|[Flat twin](studies/LAW-0341/records.md) defeats unique reconstruction. [de Sitter](studies/LAW-0341/ds.md) held-out clock RMS .41–.54%, spacelike ruler 1.60–3.75%, 192/192 correct rejections in the fifth case.|
+|Vacuum and entropy|[Relative heat trace](studies/LAW-0341/matter.md) leaves logarithmic vacuum sensitivity. Absolute continuum species trace diverges. Two-probe cost leaves the area entropy undetermined.|

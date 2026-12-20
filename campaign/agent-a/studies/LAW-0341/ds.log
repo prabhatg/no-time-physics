@@ -1,0 +1,60 @@
+case H a b eta cos(Hd) d 0 0.25 1 1 0.8 0.97846727 0.831585543
+predicted AC BC Z AP PC 4053.697112 4053.697112 1433.558782 255.334763 255.334763
+zscore -0.977594 -0.085514 0.404917 0.28567 -0.305144 pass True
+pooled H a 0.26185498 1.0000554 passH True
+held-out H a time_rms distance_rms available 0.25946025 1.00018154 0.00408773 0.01603094 192
+flat twin a b d AP mean 0.99740798 0.99740798 0.82274048 253.35606949
+flat AC avail misses bias rms half q025 q975 pass 384 0 -0.0028086 0.0046859 0.0002981 -0.0101637 0.0046067 True
+flat split avail misses bias rms half q025 q975 pass 384 0 -0.0010329 0.01112 0.0007581 -0.0228212 0.0207896 True
+flat d avail misses bias rms half q025 q975 pass 384 1 -0.0114911 0.0194648 0.0012722 -0.0439948 0.0198208 True
+calibrated AC avail misses bias rms half q025 q975 pass 384 0 -0.0002182 0.0037864 0.000259 -0.0076303 0.0072554 True
+calibrated split avail misses bias rms half q025 q975 pass 384 0 -0.0003829 0.0111001 0.0007639 -0.0222132 0.0214831 True
+calibrated d avail misses bias rms half q025 q975 pass 384 0 -0.0008674 0.0159724 0.0010945 -0.0338817 0.0309149 True
+case H a b eta cos(Hd) d 1 1.25 1 1 0.8 0.134093088 1.14903848
+predicted AC BC Z AP PC 3220.310082 3220.310082 1017.582497 240.186125 240.186125
+zscore -0.543218 1.860506 -0.575393 0.222354 -0.288024 pass True
+pooled H a 1.251472 1.0000101 passH True
+held-out H a time_rms distance_rms available 1.24718961 0.99900477 0.00510117 0.02156526 192
+flat twin a b d AP mean 0.941639 0.941639 0.85221604 201.26938015
+flat AC avail misses bias rms half q025 q975 pass 384 378 -0.058503 0.0586473 0.0004103 -0.0656202 -0.0510959 False
+flat split avail misses bias rms half q025 q975 pass 384 1 -0.0162154 0.019399 0.0010105 -0.038177 0.0048719 True
+flat d avail misses bias rms half q025 q975 pass 384 384 -0.2572464 0.257607 0.001364 -0.2843768 -0.2297831 False
+calibrated AC avail misses bias rms half q025 q975 pass 384 0 -0.0001657 0.0049168 0.0002882 -0.0086623 0.0086938 True
+calibrated split avail misses bias rms half q025 q975 pass 384 0 -0.0004079 0.0111731 0.0007968 -0.0234145 0.0217247 True
+calibrated d avail misses bias rms half q025 q975 pass 384 14 0.0020979 0.0230912 0.0016374 -0.0449817 0.0485741 True
+case H a b eta cos(Hd) d 2 1.25 1 0.6666666666666666 1.1 0.088705 1.18557967
+predicted AC BC Z AP PC 3220.310082 723.656811 289.289893 240.186125 240.186125
+zscore -0.959575 -1.428852 -1.111075 -0.327537 2.023495 pass True
+pooled H a 1.2628718 1.0010543 passH True
+held-out H a time_rms distance_rms available 1.25743623 1.00095452 0.00482631 0.03750102 192
+flat twin a b d AP mean 0.941639 0.64832561 0.91805605 201.26938015
+flat AC avail misses bias rms half q025 q975 pass 384 378 -0.0585898 0.0587264 0.0003968 -0.0654818 -0.0504643 False
+flat split avail misses bias rms half q025 q975 pass 384 1 -0.0154863 0.0186597 0.0010373 -0.0380548 0.0056492 True
+flat d avail misses bias rms half q025 q975 pass 384 384 -0.2250584 0.2262934 0.0023407 -0.2695812 -0.1793781 False
+calibrated AC avail misses bias rms half q025 q975 pass 384 0 -0.0002696 0.0047918 0.0003237 -0.0084973 0.0094508 True
+calibrated split avail misses bias rms half q025 q975 pass 384 0 0.0003563 0.010923 0.0008659 -0.023288 0.0225603 True
+calibrated d avail misses bias rms half q025 q975 pass 384 78 0.0013722 0.0383053 0.002616 -0.069938 0.0777401 True
+case H a b eta cos(Hd) d 3 1.5 1 1 0.65 0.00802814124 1.0418454
+predicted AC BC Z AP PC 2928.711685 2928.711685 1126.91261 233.732151 233.732151
+zscore -1.013016 -0.289761 -1.529953 0.213139 -1.349005 pass True
+pooled H a 1.4975352 0.99942806 passH True
+held-out H a time_rms distance_rms available 1.48610968 0.9979607 0.00539538 0.02463012 192
+flat twin a b d AP mean 0.91955809 0.91955809 0.70297165 183.04448032
+flat AC avail misses bias rms half q025 q975 pass 384 384 -0.080689 0.0807931 0.0004116 -0.0877611 -0.0727454 False
+flat split avail misses bias rms half q025 q975 pass 384 2 -0.0233508 0.0259119 0.0010711 -0.0453435 -0.0029343 True
+flat d avail misses bias rms half q025 q975 pass 384 384 -0.3242075 0.3244411 0.0012281 -0.3465435 -0.2983345 False
+calibrated AC avail misses bias rms half q025 q975 pass 384 0 -0.0003103 0.0052564 0.0003989 -0.0093514 0.0098746 True
+calibrated split avail misses bias rms half q025 q975 pass 384 0 -0.0008981 0.0120531 0.0007697 -0.0244026 0.0209804 True
+calibrated d avail misses bias rms half q025 q975 pass 384 16 0.0022449 0.0242172 0.0017821 -0.0425693 0.0523659 True
+case H a b eta cos(Hd) d 4 1.5 1 1 1 -1.46223582 nan
+predicted AC BC Z AP PC 2928.711685 2928.711685 626.336869 233.732151 233.732151
+zscore 0.640946 -0.745214 -0.355526 1.097686 -1.422439 pass True
+pooled H a 1.4963376 0.99974556 passH True
+held-out H a time_rms distance_rms available 1.49941084 1.00016496 0.00498918 nan 0
+flat twin a b d AP mean 0.91955809 0.91955809 1.08688955 183.04448032
+flat AC avail misses bias rms half q025 q975 pass 384 384 -0.0803282 0.0804243 0.0003918 -0.0877269 -0.0725063 False
+flat split avail misses bias rms half q025 q975 pass 384 4 -0.0230279 0.0255399 0.0010485 -0.0440271 -0.0023051 True
+flat d rejected 0 pass False
+calibrated AC avail misses bias rms half q025 q975 pass 384 0 0.0001511 0.0050357 0.0003477 -0.0093078 0.0101821 True
+calibrated split avail misses bias rms half q025 q975 pass 384 0 -0.0005522 0.0118344 0.0008227 -0.0230098 0.0216524 True
+calibrated d rejected 384 pass True

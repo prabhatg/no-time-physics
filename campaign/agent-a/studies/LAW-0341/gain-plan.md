@@ -1,0 +1,3 @@
+# Unit response before numerical evaluation
+
+Follow-up for the normalization check in plan.md. In box units take f=(1−|x|²/.34²)₊⁵ in Euclidean coordinate norm, g proportional to (1−|x|²/.15²)₊⁵ with integral one. Include a remote pair of the same smooth shape with radii .12 and centers at null displacement (.22,.22,0,0), local target zero. Forecast a nonzero negative box response in the first case and sufficient absolute RMS bounds <.05 for both across the five L with at least one common k at baseline spacing. The scales in plan.md are unchanged. Evaluate both unit normalized and small-amplitude screens. Require the bounds to include detector gain. No material map imposed.

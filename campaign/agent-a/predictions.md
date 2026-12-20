@@ -6,7 +6,7 @@ Carry keeps a conditional hypothesis available for a new test. Retire removes it
 
 | Status | Prediction or constraint | Origin, reason and discriminator |
 |---|---|---|
-| Carry as an independent branch | 52.9 μm force range tied to a dark relic | LAW-0262 and 0266. No refutation here. Require the same coupling and relic calibration in a short-range gravity comparison before joining the order model. |
+| Retired from the order model in [LAW-0341](studies/LAW-0341/force.md) | 52.9 μm force range tied to a dark relic | LAW-0262 and 0266. No refutation here. Require the same coupling and relic calibration in a short-range gravity comparison before joining the order model. |
 | Refute the restricted mechanism | Everpresent Λ from the campaign's signed white vacuum rule | LAW-0275–0278. Earlier sign and positivity failures exclude that implementation. New correlations or kernels require a fresh cosmological fit. |
 | Retire from physical predictions | Mirror window g/2 = 24–30 | LAW-0303. A regulator window is insufficient for a stable chiral continuum spectrum. Reopen on a scaling test. |
 | Carry conditionally | Dirac neutrinos and forbidden neutrinoless double beta decay under exact Z4 | LAW-0297–0301. The symmetry is unestablished here. A verified violating transition would challenge it. |
@@ -243,3 +243,13 @@ At LAW-0320 the nonlocal length proposed in #681 was uncalibrated. LAW-0321 sets
 |Revise finite running-mass predictions|[Fresh patch](studies/LAW-0340/repair.md) at areas .25,1,4 gives dark probabilities .003823,.042744,.259395 at n=512 and .003944,.044856,.273353 at 1024. Isolated limits unchanged. Macroscopic past kills uncompensated visibility.|Use a prescribed incident impulse to separate compensation from isolation.|
 |Reject broad geometry selection|[Running bilayers](studies/LAW-0340/layers.md) preserve leading unrestricted entropy. Bounded height is already rare in two ranks.|Test the coherent multilayer matter sum.|
 |Retain independent dark screens conditionally|[Species](studies/LAW-0340/scales.log) gives N^(−4/11) in the old heating model, with no k substitution. No abundance inference.|Decide the separate strength 1/3 at 52.9204 μm by LAW-0341.|
+
+## LAW-0341 · Decide the force and test what the detector sees
+
+|Decision|Prediction and scope|Discriminator|
+|---|---|---|
+|Retire the active 52.9204 μm, strength +1/3 claim|[Force audit](studies/LAW-0341/force.md) retains the old conditional benchmark. Neither a common pole, charge and abundance nor an experimental exclusion was established.|Require a shared derivation plus a directly applicable attractive likelihood.|
+|Retain a massless positive-source link test|[Link relative SD](studies/LAW-0341/link.md) scales as ℓ times the square root of 8L/(π√6 a³) in the narrow limit. No k fitted.|Challenge with a signed source or pulse interference.|
+|Reject the two tested unrestricted stability prescriptions|[Minimal inverse](studies/LAW-0341/pole.md) has a growing pair. [Ordinary mass insertion](studies/LAW-0341/mass.md) also fails at small nonzero mass in the infinite homogeneous mean.|Seek an explicitly stable kernel or causal mass vertex.|
+|Retain the controlled reciprocal model|[Hidden line](studies/LAW-0341/reciprocal.md) at squared mass six in k units. The Y weight is 6/(A+2), X sees zero. Its disappearance under detuning limits interpretation.|Calibrate both sources and a one-percent admixture with measured work.|
+|Reject abundance from the spectrum alone|[Conditional dark production](studies/LAW-0341/dark.md) becomes cold but requires extra data. One of 18 supplied examples lands within a factor of two of 5.4. The earlier N^(−4/11) branch stays conditional.|Fix a production model before fitting the relic, then test the power spectrum.|

@@ -1,0 +1,48 @@
+Jeffreys empty X Y Z U V, N=256 0 0 0.1434479
+case N 0 256 true d 1.04219061 shared predicted observed z-score pass 66.6666998 66.4140625 -0.6063293 True
+empty X Y Z U V 0 0 0 0 0
+AC bias rms half q025 q975 miss05 pass -0.0002122509 0.01587895 0.00101215 -0.03113659 0.02988357 0 True
+split bias rms half q025 q975 miss05 pass -0.008498244 0.04567814 0.003192596 -0.09623915 0.07566434 124 True
+d bias rms half q025 q975 miss05 pass 0.001140083 0.06449613 0.004664894 -0.1133325 0.1382238 169 False
+case N 0 4096 true d 1.04219061 shared predicted observed z-score pass 1066.6672 1063.83594 -1.698755 True
+empty X Y Z U V 0 0 0 0 0
+AC bias rms half q025 q975 miss05 pass -7.252409e-05 0.003701241 0.0002548663 -0.007200217 0.007603275 0 True
+split bias rms half q025 q975 miss05 pass 0.0001249421 0.01158103 0.0007525988 -0.02095046 0.02242715 0 True
+d bias rms half q025 q975 miss05 pass 0.001820032 0.01630337 0.001139174 -0.02744904 0.03505854 0 True
+case N 1 256 true d 0.984765443 shared predicted observed z-score pass 20.2685367 20.4296875 0.701434 True
+empty X Y Z U V 0 0 0 0 0
+AC bias rms half q025 q975 miss05 pass -0.001364603 0.01658701 0.001265811 -0.03483674 0.03026303 2 True
+split bias rms half q025 q975 miss05 pass -0.008731757 0.04562043 0.003408755 -0.1014972 0.08055483 105 True
+d bias rms half q025 q975 miss05 pass 0.002093038 0.1079726 0.008419612 -0.1860788 0.2326717 243 False
+case N 1 4096 true d 0.984765443 shared predicted observed z-score pass 324.296588 324.210938 -0.0932015 True
+empty X Y Z U V 0 0 0 0 0
+AC bias rms half q025 q975 miss05 pass 0.0003262553 0.003910237 0.0002989273 -0.007271937 0.008045986 0 True
+split bias rms half q025 q975 miss05 pass 0.0004051881 0.01151949 0.0008541392 -0.02476238 0.02078599 0 True
+d bias rms half q025 q975 miss05 pass 0.001675099 0.02845844 0.00199045 -0.05208864 0.05850443 30 True
+case N 2 256 true d 0.118602843 shared predicted observed z-score pass 50.4377058 50.0208333 -1.150247 True
+empty X Y Z U V 0 347 0 0 0
+AC bias rms half q025 q975 miss05 pass -0.001599272 0.01542312 0.001112643 -0.03068012 0.02847234 1 True
+split bias rms half q025 q975 miss05 pass -0.006325389 0.04661549 0.003684378 -0.1014972 0.08010425 110 True
+d bias rms half q025 q975 miss05 pass 0.4991491 0.5327788 0.02414786 0.2792161 1.047856 384 False
+case N 2 4096 true d 0.118602843 shared predicted observed z-score pass 807.003293 807.130208 0.08754694 True
+empty X Y Z U V 0 46 0 0 0
+AC bias rms half q025 q975 miss05 pass -0.0002458583 0.00390552 0.0002870705 -0.008360815 0.007073307 0 True
+split bias rms half q025 q975 miss05 pass -0.0003679644 0.0103619 0.0007202585 -0.02005966 0.02048466 0 True
+d bias rms half q025 q975 miss05 pass 0.01913347 0.1691021 0.01107457 -0.3199978 0.3103976 321 False
+case N 3 256 true d 8.46837424 shared predicted observed z-score pass 0.13886949 0.161458333 1.187835 True
+empty X Y Z U V 0 0 324 0 0
+AC bias rms half q025 q975 miss05 pass 0.0002890772 0.01613593 0.001178756 -0.03221215 0.03115488 1 True
+split bias rms half q025 q975 miss05 pass -0.007967956 0.0464907 0.004171068 -0.1012058 0.07489868 99 True
+d bias rms half q025 q975 miss05 pass -0.3132079 0.3212319 0.008352747 -0.4816393 -0.2506094 384 False
+case N 3 4096 true d 8.46837424 shared predicted observed z-score pass 2.22191184 2.15364583 -0.8974426 True
+empty X Y Z U V 0 0 42 0 0
+AC bias rms half q025 q975 miss05 pass 3.128639e-05 0.003907996 0.0002970446 -0.007307806 0.007480687 0 True
+split bias rms half q025 q975 miss05 pass 0.0001093972 0.01141633 0.0008371783 -0.02221649 0.02237838 0 True
+d bias rms half q025 q975 miss05 pass 0.01627153 0.1896947 0.01721485 -0.2147491 0.473408 281 False
+twin layers quadrature 1 64 factor min p duration prescribed path length ratio 0.56068124213 0.52684872784 1.017686608 1.0168439322 1.7320508076
+twin layers quadrature 1 128 factor min p duration prescribed path length ratio 0.56068124213 0.52684872784 1.017686608 1.0168439322 1.7320508076
+twin layers quadrature 1 256 factor min p duration prescribed path length ratio 0.56068124213 0.52684872784 1.017686608 1.0168439322 1.7320508076
+twin layers quadrature 2 64 factor min p duration prescribed path length ratio 0.56068124213 0.53272047224 1.0353470088 1.0336878644 1.7320508076
+twin layers quadrature 2 128 factor min p duration prescribed path length ratio 0.56068124213 0.53272047224 1.0353470088 1.0336878644 1.7320508076
+twin layers quadrature 2 256 factor min p duration prescribed path length ratio 0.56068124213 0.53272047224 1.0353470088 1.0336878644 1.7320508076
+additional tag subdiamond t=cut/2 volume ratio 1961/512 two means 0.0625 0.2393798828125 384-shot equal-prior error upper 8.4218609e-06
