@@ -1,0 +1,71 @@
+GitHub Actions clean replay of the published ZIP
+https://github.com/prabhatg/no-time-physics/actions/runs/50654522521
+Commit 59aba64c9c7c84c8c595d5fe59034fda5fafe9c4
+399adc5dd53cbb691128f9234745b7dc876a43e9e088198288a8dc1036bfe99f  LAW-0356.zip
+
+Manifest passed
+gates.log exact
+history.log exact
+test.svg exact
+motion.log exact
+bounds.log exact
+angular.log exact
+transfer.log exact
+rival.log exact
+physical.log exact
+records.log exact
+curvature.log exact
+curved.log exact
+color.log exact
+lines.csv exact
+totals 20 UNSAT 31 SAT
+'S356.iterate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S356.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S356.third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S356.zeroMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S356.cubicMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S356.singleGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S356.twoGaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S356.residualBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S356.split' depends on axioms: [propext, Quot.sound]
+'S356.leibniz' depends on axioms: [propext, Quot.sound]
+'S356.localFirst' depends on axioms: [propext, Quot.sound]
+'S356.localThird' depends on axioms: [propext, Quot.sound]
+'S356.aliasTerm' depends on axioms: [propext, Quot.sound]
+'S356.spectralScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S356.matched' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S356.oddPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S356.shifted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S356.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S356.inertial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S356.forceSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S356.source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S356.freeReference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S356.stiffness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S356.safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S356.poleZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S356.resonance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S356.work' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S356.paidKinetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S356.kineticDet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S356.localMismatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S356.timePower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S356.rulerDiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S356.cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S356.vonLaue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S356.cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S356.mixedPlane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S356.momentLoad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S356.supportSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S356.fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S356.splitNotUnique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S356.twoPhases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S356.insertionGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S356.energyGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S356.strictGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S356.sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S356.kineticRatio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S356.crossFirst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S356.polarization' depends on axioms: [propext, Classical.choice, Quot.sound]
+48 Lean declarations checked
+Replay passed
