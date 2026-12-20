@@ -376,3 +376,15 @@ At LAW-0320 the nonlocal length proposed in #681 was uncalibrated. LAW-0321 sets
 |Conditional|The two equations of state predict distinguishable leading scalar responses for a calibrated radial mode.|[Stellar trials](studies/LAW-0352/star.log) give .635 and .942 for power per static force scale per squared fractional displacement. Exterior tail bounded, interior numerical.|
 |Closed for this calibration|Nested site or pair restrictions restore a stable area coefficient.|[Results](studies/LAW-0352/regions.log) show a slope reversal on 11 of 11 common hosts at both 512 and 1,024 points.|
 |Conditional|A monitored fourth cumulant resolves the chosen current-spectrum alias.|The same coefficients (15,34.75) recover H⁴=1 or 4 given different measured switching powers.|
+
+## [LAW-0353](studies/LAW-0353/README.md) · Shift invariance and fluctuation power
+
+|Status|Claim|Evidence and scope|
+|---|---|---|
+|Conditional|Local fixed volume removes constant stress and retains curvature response.|[Variation](studies/LAW-0353/volume.md). Conserved matter still forces constant integration data.|
+|Failed|Uncentered action shot noise is invariant under a constant shift.|The second moment changes. Centered marks remove the pure constant entirely.|
+|Tension|A common zero-mean Gaussian accumulation explains today and the expansion history.|[Scores](studies/LAW-0353/sky.md). No tested α clears both checks. At .685 loss is 33.96 with 8 bins. Allowing a free offset avoids the level test.|
+|Conditional|One local spectral ratio and the gap bound the gravitating twist response.|[Theory](studies/LAW-0353/ring.md). 384/384 weighted tests pass. Matching paired spectra still permits different geometry.|
+|Failed|The positive chain is automatically stable and thermally viable.|The link opens and the smallest fully thermal ring adds .602 relativistic species equivalents.|
+|Nonunique|A Hermitian link spectrum selects a cutoff.|[Order test](studies/LAW-0353/ordercheck.md). Four maps disagree. Marked duration and length succeed in 12 and 9 of 12 at 1,024.|
+|Power correction|The previous drift test could decide whether to keep the scalar.|[Power](studies/LAW-0353/stars.md) near 5% on ordinary two-sided test. Conditional breathing peaks 1.68 and 1.79 times 10⁻²⁵ at 10 kpc for the example.|
