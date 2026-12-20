@@ -1,0 +1,58 @@
+GitHub Actions clean replay of the published ZIP
+https://github.com/prabhatg/no-time-physics/actions/runs/50650717783
+Commit 7d4558d68b11f2b8530a58bd3c6226f122c4ff19
+005a13a75d666ed67a72a52eed1efd99b5854508bb37fa3d518f828eb1ba55e3  LAW-0355.zip
+
+Manifest passed
+gates.log exact
+history.log exact
+network.log exact
+stress.log exact
+stress.csv exact
+response.log exact
+instrument.log exact
+interaction.log exact
+order.log exact
+order.csv exact
+totals 22 UNSAT 21 SAT
+'V355.noether' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V355.exactVariation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V355.integrated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V355.offShell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V355.exterior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V355.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V355.loopPhase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V355.phaseTerm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V355.diamond' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V355.detPositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V355.linkDerivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V355.statistic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V355.twoArm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V355.slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V355.meanScore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V355.varianceShift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V355.gateMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V355.deleteScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V355.poissonDelete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V355.scoreMean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V355.ensemble' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V355.traceMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V355.shearMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V355.curl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V355.notGradient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V355.stressControl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V355.white' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V355.orderBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V355.rmsBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V355.conservation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V355.doubleCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V355.gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V355.poleSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V355.poleSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V355.centralMode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V355.equalMean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V355.moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V355.completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'V355.compensation' depends on axioms: [propext, Classical.choice, Quot.sound]
+39 Lean declarations checked
+Replay passed

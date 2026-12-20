@@ -401,3 +401,16 @@ At LAW-0320 the nonlocal length proposed in #681 was uncalibrated. LAW-0321 sets
 |Mixed|An order-only inverse recovers unequal-time spacelike separation.|[Results](studies/LAW-0354/order.log) at 65,536 give 1.78% RMS for a boosted pair, .342% for duration. Near-null has 21 missing.|
 |Excluded kinematically|The prior stellar radial modes radiate the meV pole on shell.|[Frequency thresholds](studies/LAW-0354/channels.log) below 1.45×10⁻¹¹ eV.|
 |Conditional|Scalar and shear tidal projections separate stress components.|[Detector](studies/LAW-0354/detector.md) gives corrected ratio 3B/(4A) in one timelike bin. Unknown correlated support noise can exactly imitate it.|
+
+## [LAW-0355](studies/LAW-0355/README.md) · Calibrated mixed variation
+
+|Status|Claim|Evidence and scope|
+|---|---|---|
+|Proved conditionally|Gauge variation implies a zero finite divergence of the integrated current.|[Lean](studies/LAW-0355/Variation.lean) with differentiability and local invariance. Actual scalar and transported color residuals below 10⁻¹⁰.|
+|Excluded within assumptions|A localized phase change admits compact scalar-only exchange preserving the measured shape response.|[Mixed moment](studies/LAW-0355/variation.md) forces zero integrated anisotropy. Predicted per-axis phase slope divided by current is −.557932.|
+|Passed in synthetic trial|Statistical response has density exponent 2, divergence exponent 3 and nonzero mixed curl.|[384 hosts](studies/LAW-0355/stress.csv) give 1.928 and 2.928. No cosmological calibration.|
+|Failed at first order|The two free spectral moments remain equal to a finite vacuum difference with the chosen interaction.|[Quartic](studies/LAW-0355/interaction.md) gives a term linear in endpoint in both derivatives. Fixed-pole sensitivity 55.82% power.|
+|Exploratory|The relative vacuum correction equals three times the site tadpole difference times the sum of both pole shifts.|[Checks](studies/LAW-0355/response.log) under a common subtraction and without extra twist energy.|
+|Mixed|Pooled count ruler passes near-null gate at 65,536.|[Counts](studies/LAW-0355/order.md) give 108–112 successes of 128, below .90. At 262,144 all pass with curvature supplied. Clock constants differ.|
+|Conditional|An improved conserved source dephases the stated mass superposition.|[Transfer](studies/LAW-0355/instrument.md) gives 9.84 × 10⁻⁶⁹ at .1 s and unit coupling. Static calibration does not determine dynamic transfer.|
+|Insufficient|One thermal light mode supplies the dark matter.|[Range test](studies/LAW-0355/results.md) gives Ωh² below .000006 per real mode for the stated decoupling history.|
