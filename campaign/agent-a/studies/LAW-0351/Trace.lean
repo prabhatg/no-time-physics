@@ -143,7 +143,7 @@ theorem noChange (m s g : ℝ) (h : g>0) (hs : s>0) :
 theorem kinematicAlias (a b t : ℝ) : (t*a)*(t*b)=t^2*(a*b) := by ring
 
 theorem flatFraction (d : ℝ) (hd : 1 < d)
-    (g : 0 < Real.Gamma (3*d/2)) :
+    (_g : 0 < Real.Gamma (3*d/2)) :
     2 * (1/2 : ℝ) * ((d-1)*Real.Gamma (d/2+1)*Real.Gamma (d-1)/Real.Gamma (3*d/2))
       = Real.Gamma (d+1)*Real.Gamma (d/2)/(2*Real.Gamma (3*d/2)) := by
   have h : d - 1 ≠ 0 := by linarith
@@ -166,6 +166,7 @@ theorem projector {ι : Type} [Fintype ι] [DecidableEq ι] (p : ι → ℝ)
   rw [Matrix.diagonal_mul_diagonal]
   congr 1
   funext i
+  change p i * p i = p i
   rcases hp i with h|h <;> simp [h]
 
 theorem compression {ι : Type} [Fintype ι] [DecidableEq ι] (P W : Matrix ι ι ℂ)
