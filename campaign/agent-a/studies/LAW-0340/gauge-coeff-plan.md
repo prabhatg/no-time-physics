@@ -1,0 +1,3 @@
+# Supplementary curvature coefficient check
+
+After obtaining the analytic coefficient theorem, independently challenge the normalization and path reversal step. Use rank locations $i/(n+1)$ in the unit square and every permutation with n=0 through 6 interior events, both μ=0 and μ=1/8, ε=1/2. Compare reversal pairs with exact rational arithmetic. Extract U(1) linear and SU(2) quadratic terms by independently multiplying truncated edge series. Require equality with the area-marked scalar prediction after reversal pairing. Retain individual orders where the antisymmetric sum survives, and require at least one such order. This finite check cannot certify a continuum limit, and the rank grid is a supplied control geometry.
