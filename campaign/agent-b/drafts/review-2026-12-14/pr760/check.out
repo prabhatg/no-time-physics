@@ -1,0 +1,7 @@
+1. Return relation B = (dP + dM - dL)/(2 dP) in random reciprocal three-port networks
+  max error over 10,000 random symmetric unitary networks: 1.2279954830773931e-11
+2. It is classical: the same holds for a lossless reciprocal microwave or optical 3-port;
+   only reciprocity, closure of the three modes and flux bookkeeping enter.
+   holds for any symmetric non-negative transfer matrix (no unitarity, no phases): True
+3. A fourth unmeasured port breaks it
+   median and 90th percentile error with a hidden fourth port: 0.23 0.685
