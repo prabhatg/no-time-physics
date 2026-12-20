@@ -1,0 +1,10 @@
+1. Direct count clock: smallest Poisson mean passing 15% and 5% at >=95%
+  eps = 0.15 : first passing mean ~ 10.864
+  eps = 0.05 : first passing mean ~ 95.434
+  (A: first 10.863312 and 95.433487; uniform 12.098717 and 99.546999)
+2. Rapidity scaling
+  gamma(.9983) = 17.1572  cosh(26) = 9.78648e+10  (A: 9.7865e10)
+  chord expectation at eta=26 from the .9983 value: 3.729e-40  (A: 3.73e-40)
+  uniform host mean ratio eta=26 vs .9983: cosh^4 ratio = 1.05858e+39 ; A's ratio 3.4017e46/3.2134e7 = 1.0586e+39
+3. Stieltjes property of C(s) = sum_j v_j v_j^T/(1 - s/m_j^2)
+  monotone, positive and Pick-positive in 200 random spectra: True
