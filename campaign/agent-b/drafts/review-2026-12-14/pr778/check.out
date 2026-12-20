@@ -1,0 +1,10 @@
+1. Einstein exchange Q = T^{mn}T_{mn} - (1/2)T^2 in signature (-,+,+,+)
+   Q = TT - 2*j2 + rho**2/2 + rho*s - s**2/2
+   (A,B,C,D,E) = (1/2, 1/2, -1/2, -2, 1) (A: 1/2,1/2,-1/2,-2,1)
+2. Light-light exchange: T = k k for each null beam, trace 0, so Q ~ (k1.k2)^2 ~ (1-cos theta)^2
+   (k1.k2)^2 = (x - 1)**2 -> K(1)=0, K(1/2)=1/4, K(0)=1, K(-1/2)=9/4, K(-1)=4 (Tolman-Ehrenfest-Podolsky 1931)
+   At the Einstein point g=0 m=0 delta=0 -> bound g+delta+2m+3sqrt(gm) = 0, so L=0
+3. Data
+   GP-B frame dragging: |-37.2 - 0|/7.2 = 5.17 sigma (A 5.17)
+   GP-B geodetic: (-6601.8 - -6606.1)/18.3 = 0.23 sigma
+   MICROSCOPE: total sigma = sqrt(2.3^2+1.5^2) = 2.75 e-15, prediction 0 -> 0.55 sigma
