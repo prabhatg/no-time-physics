@@ -25,7 +25,7 @@ jobs:
           cp campaign/agent-a/studies/LAW-0350/*.lean /tmp/m350/
           cd /tmp/m350
           lake exe cache get
-          lake env lean -o Ports.olean Ports.lean
+          lake env lean -o .lake/build/lib/lean/Ports.olean Ports.lean
           echo 'BEGIN350 LEAN'
-          lake env bash -c 'LEAN_PATH=".:$LEAN_PATH" lean Order.lean'
+          lake env lean Order.lean
           echo 'END350 LEAN'

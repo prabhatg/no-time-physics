@@ -147,9 +147,13 @@ theorem insensitive (u v d : ℝ) :
 
 theorem oddKernel (w z : ℝ) (hz : z ≠ 0) (hne : z ≠ 1) :
     (-w)/(1/z-1)-w/(z-1)=w := by
-  have e : 1/z-1 = -(z-1)/z := by field_simp; ring
-  rw [e, div_div_eq_mul_div]
   have h : z-1 ≠ 0 := sub_ne_zero.mpr hne
+  have a : 1/z-1 ≠ 0 := by
+    intro t
+    have t' := (div_eq_iff hz).mp (sub_eq_zero.mp t)
+    apply hne
+    linarith
+  rw [sub_eq_iff_eq_add, div_eq_iff a]
   field_simp
   ring
 
