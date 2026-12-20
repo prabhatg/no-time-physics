@@ -61,3 +61,6 @@ base=[And(t>=0,t<=1) for t in [i,j,k,l,o,p]]+[i*l<=j,i*o<=k,j*p<=k,l*p<=o,k==1,i
 for name,trigger in [('parallel',l==0),('serial',l==1)]:
     check(name,sat,*base,trigger,logic='QF_NIA')
 check('link_count_cap',unsat,*base,o*(1-l*p)+p!=2-l,logic='QF_NIA')
+check('upper_sheet',unsat,x>=0,y>0,x*x-y*y<0,2*x*y>0,x==0)
+check('mass_bound',unsat,x>0,y>=Q(9,10),y<=Q(11,10),e>0,2*x*y>=e,2*x*y<=Q(14,10)*e,Or(x<Q(45,100)*e,x>Q(8,10)*e))
+check('cross_missed',sat,t==6,y==1,x==(1-t/6)*y,x==0)
