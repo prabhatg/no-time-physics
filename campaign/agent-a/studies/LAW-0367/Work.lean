@@ -35,6 +35,7 @@ theorem hyperbolic (x : ℝ) (hx : 0<x) : 2*x ≤ exp x-exp (-x) := by
 theorem ratio (r x : ℝ) (hr : 0<r) (hx : 0<x) (h : 2*x*r ≤ r^2-1) :
  1 ≤ (2*(r-1)/(x*(r+1)))*(1+x*(r-1)/(2*(r+1))) := by
  field_simp
+ rw [le_div_iff₀ (by positivity)]
  nlinarith
 theorem thermal (x : ℝ) (hx : 0<x) :
  1 ≤ (2*(exp x-1)/(x*(exp x+1)))*(1+x*(exp x-1)/(2*(exp x+1))) := by
@@ -59,7 +60,10 @@ theorem combine (v k w : ι → ℝ) (hv : ∀ i,0≤v i) (hk : ∀ i,0<k i)
 theorem aggregate (V K W : ℝ) (hp : 0<K)
  (h : ∀ a : ℝ,2*a*V≤V+W+a^2*K) : V^2≤K*(V+W) := by
  have z := h (V/K)
- field_simp at z
+ have q := mul_le_mul_of_nonneg_right z hp.le
+ have j : 2*(V/K)*V*K = 2*V^2 := by field_simp;ring
+ have l : (V+W+(V/K)^2*K)*K=(V+W)*K+V^2 := by field_simp;ring
+ rw [j,l] at q
  nlinarith
 theorem spectralBudget (v k w : ι → ℝ) (hv : ∀ i,0≤v i) (hk : ∀ i,0<k i)
  (h : ∀ i, 1≤k i*(1+w i)) (hp : 0<∑ i,v i*k i) :
@@ -126,9 +130,42 @@ theorem perTick (p r x : ℝ) (h : 0<p) (q : p*r=x) : x/p=r := by
  rw [← q,mul_div_cancel_left₀ _ h.ne']
 theorem dilation (s r t : ℝ) (h : s ≠ 0) : (s*r)*(t/s)=r*t := by field_simp;ring
 theorem budgetWidth (a b k : ℕ) (h : a≤b+k) : a-b≤k := by omega
-theorem antichain (a b k : ℕ) (h : k<min a b) : k<a ∧ k<b := lt_min_iff.mp h
+theorem antichain (a b k : ℕ) (h : k < min a b) : k<a ∧ k<b := lt_min_iff.mp h
 theorem timeRatio (a b r : ℝ) (h : r≠0) : a*r/(b*r)=a/b := by
  rw [mul_div_mul_right _ _ h]
+theorem pairParity (s q f j : ℝ) (e : j=s+q) (p : f=2*s+4*q) :
+ j=s/2+f/4 := by linarith
+theorem pairLower (s q f j : ℝ) (e : j=s+q) (p : f=2*s+4*q) (h : 0≤f) :
+ s/2≤j := by linarith
+theorem paritySharp (s q f j : ℝ) (e : j=s+q) (p : f=2*s+4*q) :
+ j=s/2 ↔ f=0 := by constructor <;>intro h <;>linarith
+theorem kick (c s w : ℝ) (h : c^2+s^2=1) :
+ ((c-1)^2+s^2)*w/2=(1-c)*w := by linear_combination (w/2)*h
+theorem phaseTrace (q p c s : ℝ) (h : c^2+s^2=1) :
+ (q+p*c)^2+(p*s)^2=q^2+p^2+2*q*p*c := by linear_combination p^2*h
+theorem frequency (w d t : ℝ) (h : d≠0) :
+ d^2*(w/d^2*(1-t))=w*(1-t) := by field_simp
+theorem shared (a b x y : ℝ) (h : a≠0) (j : b≠0) :
+ x/a=y/b ↔ x*b=y*a := div_eq_div_iff h j
+theorem traced (s j v b k : ℝ) (h : s/2≤j) (f : v^2≤k*(v+s/4))
+ (hb : 0<b) (hc : k<b) (hv : 0<v) (hs : 0≤s) : 4*v^2<b*(4*v+2*j) := by
+ nlinarith [floor v k s b hv f hs hc]
+theorem edge (a b w : ℝ) : w*a^2+w*b^2-2*w*a*b=w*(a-b)^2 := by ring
+theorem lineGauge (a b r : ℝ) : (a+r-(b+r))^2=(a-b)^2 := by ring
+theorem pathTriangle (a b w : ℝ) (ha : 0<a) (hb : 0<b) (hw : w<0) :
+ a+b+2*w<a+b ∧ w*a*b<0 := by
+ constructor
+ · linarith
+ · exact mul_neg_of_neg_of_pos (mul_neg_of_neg_of_pos hw ha) hb
+theorem ringDistance (i j L : ℝ) (hi : i<j) (hj : i+j<L) :
+ i*(L-i)<j*(L-j) := by nlinarith [mul_pos (sub_pos.mpr hi) (sub_pos.mpr hj)]
+theorem cycle (i L : ℝ) : (L-i)*(L-(L-i))=i*(L-i) := by ring
+theorem charge (n m : ℤ) : n-1+(m+1)=n+m := by omega
+theorem separation (a b c : ℝ) : (a+c)-(b+c)=a-b := by ring
+theorem distinctThird (x y z a b c : ℝ) :
+ (x-a)*(y-b)*(z-c)=x*y*z-a*y*z-x*b*z-x*y*c+a*b*z+x*b*c+a*y*c-a*b*c := by ring
+theorem disjoint (x y h : ℝ) (p : x≠y) : x+h≠y+h := by exact fun e => p (add_right_cancel e)
+theorem nonlinearHost (x y z : ℝ) : x+(z-x)=y+(z-y) := by ring
 end W367
 #print axioms W367.pinching
 #print axioms W367.commutator
@@ -171,3 +208,21 @@ end W367
 #print axioms W367.budgetWidth
 #print axioms W367.antichain
 #print axioms W367.timeRatio
+#print axioms W367.pairParity
+#print axioms W367.pairLower
+#print axioms W367.paritySharp
+#print axioms W367.kick
+#print axioms W367.phaseTrace
+#print axioms W367.frequency
+#print axioms W367.shared
+#print axioms W367.traced
+#print axioms W367.edge
+#print axioms W367.lineGauge
+#print axioms W367.pathTriangle
+#print axioms W367.ringDistance
+#print axioms W367.cycle
+#print axioms W367.charge
+#print axioms W367.separation
+#print axioms W367.distinctThird
+#print axioms W367.disjoint
+#print axioms W367.nonlinearHost
