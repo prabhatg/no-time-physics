@@ -1,0 +1,9 @@
+# Independent covariance audit, before scoring
+
+Fix a stationary null-cluster sample as in LAW-0343. Restrict the active commutator to a periodic spatial box and a temporal slab of length T ≤ D. Compress by a fixed partition of spacetime, take the positive spectral part, add scalar slack ε and extend by the prior Schur construction. Expect convergence of every Lipschitz detector in a bounded family to the finite-slab Sorkin–Johnston form as occupancy grows, cell diameter h shrinks, ε=h, with bounded trace per retained site at fixed T,D. Seek a cost obstruction to extending the slab. Expect a boundary mismatch against Minkowski vacuum on generic frequency windows even at infinite density, and a separate limit when the tested frequency has an integer number of half-periods in the slab. The observer does not select the cell partition. Frame, duration, spatial volume and sampler are inputs.
+
+Tests fixed in advance.
+
+* Compare even and odd time profiles with the same standing momentum ω=1,2,π on T=1. Compare their covariance ratios to vacuum by quadrature and rank-two algebra at 1e−10. The π control should match to 1%, generic frequencies should miss. Extend T=2,4,8 for ω=1. Keep one even and one odd test centered in |t|<.45 across all windows.
+* Use a two-block finite example to test the lift on an unresolved smooth remainder of size h. Keep one unit coupling to an unmeasured direction and a zero compressed commutator; let ε=h,h²,h³ for h=1/4,1/16,1/64. Expect the first to converge and the latter two to retain a positive variance floor or diverge. Check positivity and the exact commutator to 1e−10.
+* Compute the disjoint-edge trace lower bound at D/T=1,2,4 and T=1,2,4,8. Expect T²/12 regardless of D/T in the convention of LAW-0343. This is an ensemble bound on site variance, not an energy. No Monte Carlo or fitted clock.
