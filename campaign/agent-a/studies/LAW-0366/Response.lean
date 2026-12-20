@@ -127,20 +127,21 @@ def E : ℕ → ℝ → ℝ
  | 0 => fun _ => 0
  | n+1 => fun x => E n x + P n x
 def T (n : ℕ) (x : ℝ) := exp x - E n x
+theorem en (n : ℕ) (x : ℝ) : E (n+1) x=E n x+P n x := rfl
 theorem recur (n : ℕ) (x : ℝ) :
  ((n:ℝ)+1)*P (n+1) x=x*P n x := by
  unfold P
  rw [Nat.factorial_succ,pow_succ]
  push_cast
  have hp : 0 < (n.factorial:ℝ) := by positivity
- field_simp
+ field_simp; ring
 theorem dp (n : ℕ) (x : ℝ) : HasDerivAt (P (n+1)) (P n x) x := by
  unfold P
  convert (hasDerivAt_pow (n+1) x).div_const (((n+1).factorial:ℝ)) using 1
  rw [Nat.factorial_succ,Nat.add_sub_cancel]
  push_cast
  have hp : 0 < (n.factorial:ℝ) := by positivity
- field_simp
+ field_simp; ring
 theorem de (n : ℕ) (x : ℝ) : HasDerivAt (E (n+1)) (E n x) x := by
  induction n with
  | zero => simpa [E,P] using (hasDerivAt_const x (1:ℝ))
@@ -186,7 +187,7 @@ theorem tailLo (n : ℕ) (x : ℝ) (hx : 0<x) :
  push_cast at w
  have b := recur n x
  unfold T at *
- rw [E (n+2)] at w
+ rw [en (n+1)] at w
  nlinarith
 theorem headLo (n : ℕ) (x : ℝ) (hx : 0<x) :
  (x-n+1)*E n x≤(n:ℝ)*P n x := by
@@ -194,7 +195,7 @@ theorem headLo (n : ℕ) (x : ℝ) (hx : 0<x) :
  | zero => simp [E]
  | succ n ih =>
    push_cast
-   rw [recur,E]
+   rw [recur,en]
    have a : 0 ≤ E n x := by
      clear ih
      induction n with
@@ -228,7 +229,7 @@ theorem bounds (n : ℕ) (x : ℝ) (hx : 0<x) (hn : 0<n) :
    apply mul_lt_mul_of_pos_left _ (by positivity)
    have a := tp (n+2) x hx
    unfold T at *
-   rw [E (n+2)] at a
+   rw [en (n+1)] at a
    linarith
  have u : 0<U n x := by unfold U; positivity
  have z : U n x<1 := by
@@ -245,6 +246,105 @@ theorem bounds (n : ℕ) (x : ℝ) (hx : 0<x) (hn : 0<n) :
    unfold F
    nlinarith only [mul_pos hx aux,congrArg (fun y => (n:ℝ)*y) eq]
  linarith [(lt_div_iff₀ f).mpr w]
+theorem df (n : ℕ) (x : ℝ) (hn : 0<n) : HasDerivAt (F n) (E n x+F n x) x := by
+ cases n with
+ | zero => omega
+ | succ n =>
+   convert ((hasDerivAt_id' x).mul (de n x)).add ((dt (n+1) x).const_mul ((↑(n+1 : ℕ)):ℝ)) using 1
+   unfold F T
+   rw [en (n+1),en n]
+   push_cast
+   linarith [recur n x]
+theorem du (n : ℕ) (x : ℝ) (hx : 0<x) (hn : 0<n) :
+ HasDerivAt (U n) (U n x*L n x/x) x := by
+ have e := ep n x hx hn
+ have t := tp (n+1) x hx
+ have f : 0<F n x := by unfold F; positivity
+ convert (((dt n x).const_mul (n:ℝ)).div (df n x hn) f.ne') using 1
+ have g : T n x=T (n+1) x+P n x := by unfold T;rw [en];ring
+ unfold L R U
+ rw [g]
+ field_simp
+ unfold F
+ ring
+theorem limitZero (n : ℕ) (hn : 0<n) (x : ℝ) (hx : 0<x) :
+ U n x≤x/((n:ℝ)+1) ∧ |L n x-n|≤x := by
+ obtain ⟨u,_,r,s,_⟩ := bounds n x hx hn
+ have e := ep n x hx hn
+ have t := tp (n+1) x hx
+ have f : 0<F n x := by unfold F; positivity
+ have a := headLo n x hx
+ have b : (n:ℝ)*P n x≤x*E n x := by
+   cases n with
+   | zero => omega
+   | succ n =>
+     push_cast
+     rw [recur,en]
+     have : 0<P n x := by unfold P;positivity
+     nlinarith
+ have c := sub_pos.mp (tailLo n x hx)
+ have v : U n x≤x/((n:ℝ)+1) := by
+   apply (div_le_div_iff₀ f (by positivity : 0<(n:ℝ)+1)).mpr
+   unfold F
+   nlinarith only [mul_le_mul_of_nonneg_left b hx.le,mul_le_mul_of_nonneg_left c.le (Nat.cast_nonneg (α:=ℝ) n)]
+ refine ⟨v,abs_le.mpr ?_⟩
+ have w : U n x≤x := v.trans (div_le_self hx.le (by simp))
+ unfold L
+ constructor <;> linarith
+theorem limitLarge (n : ℕ) (hn : 0<n) (x : ℝ) (hx : 0<x) (h : (n:ℝ)<x) :
+ 0<1-U n x ∧ 1-U n x ≤ ((n:ℝ)+1)/(x-n+1) := by
+ have e := ep n x hx hn
+ have t := tp (n+1) x hx
+ have f : 0<F n x := by unfold F; positivity
+ have a := headLo n x hx
+ obtain ⟨_,b,_,s,_⟩ := bounds n x hx hn
+ have c := (div_lt_iff₀ t).mp s
+ refine ⟨by linarith,?_⟩
+ rw [show 1-U n x=x*E n x/F n x by unfold U;field_simp; unfold F;ring]
+ apply (div_le_div_iff₀ f (by linarith : 0<x-n+1)).mpr
+ unfold F
+ have d : 0<(n:ℝ) := by positivity
+ nlinarith only [mul_le_mul_of_nonneg_left a hx.le,mul_lt_mul_of_pos_left c d,
+   show 0<((n:ℝ)+1)*(x*E n x) by positivity]
+def Allowed (n : ℕ) (t : ℝ) : Prop :=
+ ∀ x : ℝ, 0<x → -1≤t*U n x ∧ t*U n x≤1 ∧
+ 0≤t*U n x*(1+t*U n x-t*L n x) ∧ t*U n x*(1+t*U n x-t*L n x)≤1+t*U n x
+theorem classification (n : ℕ) (hn : 0<n) (t : ℝ) :
+ Allowed n t ↔ 0≤t ∧ t*n≤1 := by
+ constructor
+ · intro a
+   have ht : 0≤t := by
+     by_contra! g
+     obtain ⟨h,_,b,_⟩ := a 1 one_pos
+     obtain ⟨u,_,_,_,l⟩ := bounds n 1 one_pos hn
+     exact (not_lt_of_ge b) (mul_neg_of_neg_of_pos (mul_neg_of_neg_of_pos g u)
+       (by linarith [mul_neg_of_neg_of_pos g l]))
+   refine ⟨ht,?_⟩
+   by_contra! bad
+   have pt : 0<t := by
+     by_contra! h
+     nlinarith [show (0:ℝ) < n by positivity]
+   let x := (t*n-1)/(4*t)
+   have hx : 0<x := div_pos (by linarith) (by positivity)
+   have eq : 4*t*x=t*n-1 := by unfold x;field_simp
+   have h := (a x hx).2.2.1
+   obtain ⟨u,_,r,_,_⟩ := bounds n x hx hn
+   have lhs : 1+t*U n x-t*L n x<0 := by
+     unfold L
+     nlinarith [mul_lt_mul_of_pos_left r pt]
+   exact (not_lt_of_ge h) (mul_neg_of_pos_of_neg (mul_pos pt u) lhs)
+ · rintro ⟨ht,k⟩ x hx
+   obtain ⟨u,v,_,r,l⟩ := bounds n x hx hn
+   have j : t≤1 := by
+     have q : (1:ℝ)≤n := by exact_mod_cast hn
+     nlinarith
+   have z := mul_nonneg ht u.le
+   have b : t*U n x ≤ 1 := by nlinarith
+   have w : 0≤1+t*U n x-t*L n x := by
+     unfold L
+     nlinarith [mul_le_mul_of_nonneg_left r.le ht]
+   exact ⟨by linarith,b,mul_nonneg z w,
+      (mul_le_of_le_one_left w b).trans (by linarith [mul_nonneg ht l.le])⟩
 end W366
 #print axioms W366.residual
 #print axioms W366.residualMin
@@ -287,6 +387,7 @@ end W366
 #print axioms W366.stableZero
 #print axioms W366.ppn
 #print axioms W366.bd
+#print axioms W366.en
 #print axioms W366.recur
 #print axioms W366.dp
 #print axioms W366.de
@@ -298,3 +399,8 @@ end W366
 #print axioms W366.headLo
 #print axioms W366.ep
 #print axioms W366.bounds
+#print axioms W366.df
+#print axioms W366.du
+#print axioms W366.limitZero
+#print axioms W366.limitLarge
+#print axioms W366.classification
