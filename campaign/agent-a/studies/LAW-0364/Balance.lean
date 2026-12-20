@@ -80,9 +80,56 @@ theorem cal (a b c d : ℝ) (hc : c≠0) : (a*c)*(b*c)/(d*c^2)=a*b/d := by
  by_cases h : d=0
  · simp [h]
  · field_simp
-   <;> ring
+   ring
 theorem dwell (x y t : ℝ) : 2*x=2*y+t ↔ x=y+t/2 := by constructor <;> intro h <;> linarith
 theorem change (x y t : ℝ) (h : t ≠ 0) : (x*t^4)*(y/t^4)=x*y := by field_simp;ring
+
+theorem primitive (a b u : ℝ) (hd : a+(b-a)*u ≠ 0) :
+ let d := a+(b-a)*u
+ let w := b*u/d
+ (6*w-6*w^2)*((b*d-b*u*(b-a))/d^2) = 6*u*(1-u)*a^2*b^2/d^4 := by
+ dsimp
+ field_simp
+ ring
+theorem ends (a b : ℝ) (hb : b ≠ 0) :
+ let w := fun u : ℝ => b*u/(a+(b-a)*u)
+ let F := fun u : ℝ => 3*(w u)^2-2*(w u)^3
+ F 1 - F 0 = 1 := by
+ dsimp
+ norm_num [hb]
+theorem jet (a p q : ℝ) :
+ a^2*(p^2+a*q)-(2*a^3*q+6*a^2*p^2)*(3/10) =
+ 2/5*a^2*(a*q-2*p^2) := by ring
+theorem affine (a p q : ℝ) (ha : 0<a)
+ (h : (2:ℝ)/5*a^2*(a*q-2*p^2)=0) :
+ (2*p^2-a*q)/a^3=0 := by
+ have t : 2/5*a^2 ≠ (0:ℝ) := by positivity
+ have j := (mul_eq_zero.mp h).resolve_left t
+ rw [show 2*p^2-a*q=0 by linarith, zero_div]
+theorem sharpen (x y : ℝ) (hx : 0<x) (hy : 0<y) :
+ 2*((1/x+1/y)/2-2/(x+y))^2 ≤ (1/x^2+1/y^2)/2-4/(x+y)^2 := by
+ rw [quadratic x y hx hy]
+ have h : 0 ≤ (1/x+1/y)/2-2/(x+y) := by
+   rw [midpoint x y hx hy]
+   positivity
+ have p : 0 ≤ 6/(x+y) := by positivity
+ nlinarith [mul_nonneg h p]
+theorem coupling (L R f ξ : ℝ) :
+ (L-R*f/2)-(1-2*ξ)*(-R/2)*f=L-ξ*R*f := by ring
+theorem mix (L R f a b : ℝ) (h : a+b=1) :
+ a*(L-R*f/2)+b*(L-R*f/2)=L-R*f/2 := by rw [← add_mul,h,one_mul]
+theorem tri (k : ℤ) : -1-2*k ≠ 0 := by omega
+theorem neutral (a b c : ℝ) : a*(c-b)+a*(b-c)=0 := by ring
+theorem ratio (m f g : ℝ) (hf : f≠0) (hg : g≠0) :
+ (m / f)/(g/f)=m/g := by field_simp
+theorem massScale (m l t : ℝ) :
+ m*(l*t)=m*l ↔ m*l=0 ∨ t=1 := by
+ rw [← mul_assoc]
+ constructor
+ · intro he
+   have v : m*l*(t-1)=0 := by linarith
+   simpa [sub_eq_zero] using mul_eq_zero.mp v
+ · rintro (e|e) <;> simp [e]
 
 end W364
 #print axioms W364.conformal
@@ -124,3 +171,14 @@ end W364
 #print axioms W364.cal
 #print axioms W364.dwell
 #print axioms W364.change
+#print axioms W364.primitive
+#print axioms W364.ends
+#print axioms W364.jet
+#print axioms W364.affine
+#print axioms W364.sharpen
+#print axioms W364.coupling
+#print axioms W364.mix
+#print axioms W364.tri
+#print axioms W364.neutral
+#print axioms W364.ratio
+#print axioms W364.massScale
