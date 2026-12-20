@@ -39,7 +39,7 @@ theorem scaleFree (v c l : ℝ) (hc : c ≠ 0) (hl : l ≠ 0) :
     (-v/(32*Real.pi^2*l^4))*(12*Real.pi*l^2/c)^2 = -9*v/(2*c^2) := by
   have hp := Real.pi_ne_zero
   field_simp
-  <;> ring
+  ring
 theorem onShell (k w a b : ℝ) (h : k^2=w^2) :
     k^2*a-3*w^2*a+2*k^2*b = -2*w^2*(a-b) := by rw [h]; ring
 theorem traceFactor (w a c : ℝ) :
@@ -73,6 +73,28 @@ theorem gate (h v k : ℝ) :
     4*(4*h^2+15*h*v+15*v^2+5*k)-3*(5*h+10*v)^2/5 = h^2+20*k := by ring
 theorem coordinate (a b : ℝ) : (a=0 ∨ a=1) → a*b*a=a*b := by
   rintro (rfl|rfl) <;> ring
+
+theorem rankFloor (w j q : ℝ) (h : j^2 ≤ w*q) (hw : 0 < w) : j^2/w ≤ q := by
+  rw [div_le_iff₀ hw,mul_comm q]
+  exact h
+theorem stop (w b g : ℝ) (hb : 0 < b) (hw : 0 ≤ w) (hg : 0 < g)
+    (h : 9*b/(2*(2401+b*w)) ≤ g) :
+    9/(2*g)-2401/b ≤ w := by
+  rw [div_le_iff₀ (by positivity)] at h
+  rw [sub_le_iff_le_add,div_le_iff₀ (by positivity)]
+  apply le_of_mul_le_mul_left _ hb
+  have v : b*(w+2401/b)=b*w+2401 := by field_simp
+  rw [← mul_assoc, v]
+  linarith
+theorem isotropic (l m r z : ℝ) (h : (l+2*m)*r=4*m*z) :
+    (l+2*m)*r-4*m*z=0 := by rw [h];ring
+theorem twoMass (u v a b : ℝ) (h : u+v=0) (h2 : a*u+b*v=0) (t : a ≠ b) :
+    u=0 ∧ v=0 := by
+  have eq : (a-b)*u=0 := by linear_combination h2-b*h
+  have hu := (mul_eq_zero.mp eq).resolve_left (sub_ne_zero.mpr t)
+  exact ⟨hu,by linarith⟩
+theorem factor (s f a c : ℝ) (h : s=2*f) :
+    (s-2*f)*a=0 ∧ (s+f-4*c)*a=(3*f-4*c)*a := by rw [h]; constructor <;> ring
 end
 end L352
 #print axioms L352.scalar
@@ -101,3 +123,8 @@ end L352
 #print axioms L352.gainExclusion
 #print axioms L352.gate
 #print axioms L352.coordinate
+#print axioms L352.rankFloor
+#print axioms L352.stop
+#print axioms L352.isotropic
+#print axioms L352.twoMass
+#print axioms L352.factor
