@@ -1,0 +1,3 @@
+# Additional conditional rate test
+
+Take matter that couples only through X. The hidden line has zero X residue, hence expect zero direct single production in the free block. Test a distinct minimal Einstein completion with one real hidden scalar and zero nongravitational portal. Compute tree-level quark and gluon pair-production upper bounds by momentum sum at 13.6 and 100 TeV, without selecting a parton fit. Anticipate a cross section below 10^−40 fb. No identification of a residue with a cross section. The same channel can be added to all prescriptions only if they support a positive asymptotic particle. Treat the local block as a conditional reference. Keep the external scalar expansion test independent.
