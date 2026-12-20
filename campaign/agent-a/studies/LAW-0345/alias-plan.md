@@ -1,0 +1,5 @@
+# Freeze · Can separated clocks and calorimetry determine a vacuum?
+
+Use one calibrated scalar port in a finite positive oscillator bath, unit kinetic coefficient, ground state with ℏ=1 and angular frequencies. Permit all impulse-response samples at lags nπ and nπ√2 separately for every positive integer n. No mixed lags. Seek exact indistinguishable positive rivals changing X. Start with the signed sine polynomial 4 sin(t) sin(t/√2) sin(t/2). Predict a nonzero difference in the continuous exponential work at rate 1. Test a mixed delay π(√2−1) independently.
+
+Attack the strengthened record containing both entire grids, kinetic coefficient and two exact work samples at rates 1 and 2. Raise the first two sine factors to sixth powers and apply (1−∂²)(4−∂²) before splitting signs. Use c=1/64 for the last sine frequency, with 3 as the held-out rate. Require exact normalization, work equality at calibrated rates, strictly different covariance and unequal held-out response. Cross-check both grids through n=128 at absolute tolerance 1e−12. Retain small or zero differences. Equal data are compared ideally with infinite resolution. Use no numerical fitting.
