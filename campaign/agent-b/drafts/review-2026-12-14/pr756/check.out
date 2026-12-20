@@ -1,0 +1,12 @@
+1. Ensemble response numbers
+ Q' = b q (p0 - 29/84) = 0.00383777958  (A: .00383777958)
+ Var of b I (n-1) = b^2 P(1-P) = 0.000243418  (A: .000243418)
+2. Memory relation for a +/- pair
+ H - s p A = 0
+ mu=.6, E=1, p=1/2: A = 0.879120879  H = 0.351648352  (A: .879120879, .351648352)
+3. Ten-tag decay test (reject when >= 8 mixed)
+ size at B = .44736: 0.02633 ; power at B = .8673: 0.86298  (A: .02633, .86298)
+4. Odds relation is algebraic: B/(1-B) = R  <=>  B = R/(1+R)
+  B = 0.44736  odds R = 0.8095
+  B = 0.8673  odds R = 6.5358
+  B = 0.76404  odds R = 3.23801
