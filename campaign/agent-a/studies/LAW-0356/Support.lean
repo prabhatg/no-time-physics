@@ -123,7 +123,7 @@ theorem rulerDiff (t l : ℝ) : (t+l)^2-(t-l)^2=4*t*l := by ring
 theorem cube (c a b : ℝ) :
     c*((a+b)^3-(a-b)^3)=2*c*b*(3*a^2+b^2) := by ring
 -- A finite collection of loaded edges in arbitrary dimension.
-variable {A V : Type} [DecidableEq A] [DecidableEq V]
+variable {A V : Type} [DecidableEq A]
 theorem vonLaue (position : V → A → ℝ) (start stop : ι → V) (dir : ι → A)
     (T : ι → A → ℝ)
     (unit : ∀ i k, position (stop i) k - position (start i) k =
@@ -135,7 +135,7 @@ theorem vonLaue (position : V → A → ℝ) (start stop : ι → V) (dir : ι �
   simp_rw [unit] at h
   exact h
 
-theorem cut (start stop : ι → V) (J : ι → ℝ)
+theorem cut [DecidableEq V] (start stop : ι → V) (J : ι → ℝ)
     (closed : ∀ f : V → ℝ, ∑ i, J i * (f (stop i) - f (start i)) = 0) (v : V) :
     ∑ i, J i * ((if stop i = v then 1 else 0) - (if start i = v then 1 else 0)) = 0 :=
   closed (fun w => if w=v then 1 else 0)
@@ -147,7 +147,7 @@ theorem momentLoad (a b c d : ι → ℝ) :
 theorem supportSplit (j h l r : ℝ) (sum : h*j + l*j + r=0) :
     r = -(h+l)*j := by linarith
 theorem fraction (j h l : ℝ) (hj : j≠0) (hh : h≠0) :
-    l*j/(-h*j)=l/(-h) := by field_simp
+    l*j/(-h*j)=l/(-h) := by field_simp; ring
 theorem splitNotUnique (j h u v : ℝ) :
     h*j+(u+v)*j+(-(h+u)*j-v*j)=0 := by ring
 theorem twoPhases (h l r s : ℝ) (hr : r≠s) (hh : h≠0)
