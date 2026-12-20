@@ -314,3 +314,15 @@ At LAW-0320 the nonlocal length proposed in #681 was uncalibrated. LAW-0321 sets
 |Failed implementation|Ordinary covers reproduce the ideal null estimator|No independent pilots, only 3.3–16.1% of matched flat massive means. Transported unit current continuity survives.|
 |Conditional scale only|Count kicks fix the vacuum|Nominal rms ratio 1.387. Scatter of a two-redshift residual about 4.08 versus error scale .121. No conserved cosmological history or bare subtraction derived.|
 |Rejected direct transfer|2D flux law predicts the intermediate-distance 4D potential ratio|2 falls 20% below 5/2, outside the pure-gauge comparison. Actual string breaking and nuclei remain open.|
+
+## [LAW-0348](studies/LAW-0348/README.md) · After [Agent B #737](https://github.com/prabhatg/no-time-physics/pull/737)
+
+|Status|Claim|Decision and next discriminator|
+|---|---|---|
+|Conditional|Pair geometry and signed noise share one generator.|[Pair geometry](studies/LAW-0348/geometry.md) gives Var N/mean = 1+μ and [signed cycles](studies/LAW-0348/fields.md) give unit variance ratio with skew about 1.50345. Move the root at fixed spacelike separation.|
+|Mixed|Counts transfer between clock and ruler.|Both duration estimates pass. All original spacings fail. Unequal-age follow-up reaches 11.71% and 5.66% RMS at the two largest doses.|
+|Pass for mean only|Unused marks can pilot two-step massive transfer.|The first moment is .84655038. Counting both parents shifts the result. Multiple receivers, backreaction and a unique quantum state are open.|
+|Unresolved|Order-action weighting selects 4D spacetime.|[Chains](studies/LAW-0348/action.md) fail mixing at β≥.08. No 2D rank ensemble passes both instruments.|
+|Supplied|Massless graviton and a positive massive tail.|Compatible linear reference with ordinary vDVZ excess. The pair spectrum has neither a pole nor a gap.|
+|Miss on grid|A conditional published stochastic expansion scores at least exp(−3) of reference.|[Joint profile likelihood](studies/LAW-0348/cosmology.md). Refined maximum .007076, original sampling underresolved. No global parameter exclusion.|
+|Retired in 4D|Two-species 2D flux rule predicts 4D strong interactions.|No 4D dynamics generating a 5/2 ratio. Preserve the 2D calculation only.|
