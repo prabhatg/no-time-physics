@@ -3,7 +3,7 @@ import Mathlib
 /- Real algebra and finite record checks, distinct from continuum arguments. -/
 namespace L348
 
-theorem degree (n b : ℕ) (hn : 2 ≤ n) (hb : 1 ≤ b)
+theorem degree (n b : ℕ) (hn : 2 ≤ n)
     (hr : n ≤ 2) (h : 2*b = b+2) : n = 2 ∧ b = 2 := by omega
 
 theorem detPair (a b c d e f g h : ℝ) :
@@ -27,13 +27,15 @@ theorem fluctuation (m : ℝ) : m^2/6+m^3/6 = m^2/6*(1+m) := by ring
 
 theorem nested (a b : ℝ) (h : 0 < b) :
     a^4*b^2*(2-a/b) = 2*a^4*b^2-a^5*b := by
-  field_simp <;> ring
+  field_simp
+  ring
 
 theorem cap (s x : ℝ) : (s^2-x^2)^2 = (s^2-x^2)*(s+x)*(s-x) := by ring
 
 theorem distance (s x n m : ℝ) (hs : 0 < s) (hn : 0 < n)
     (h : m*s=n*(s-x)) : 1-m/n=x/s := by
-  field_simp <;> nlinarith
+  field_simp
+  nlinarith
 
 theorem twoTips (a b c : ℝ) :
     (a+b)^2-(a-b)^2 + c^2 = 4*a*b+c^2 := by ring
@@ -71,8 +73,7 @@ theorem pairWard (u v : ℝ) : (u+v)*(u-v) = u^2-v^2 := by ring
 theorem improvement (a b : ℝ) (h : a+b= -2/3) :
     (1+3*a)^2=(1+3*b)^2 ∧ 1+3*a= -(1+3*b) := by
   have h1 : 1+3*a= -(1+3*b) := by linarith
-  rw [h1]
-  simp
+  exact ⟨by rw [h1]; ring, h1⟩
 
 theorem gauge (x y z a b c : ℝ) :
     (x+a-b)+(y+b-c)+(z+c-a) = x+y+z := by ring
