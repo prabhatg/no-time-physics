@@ -124,6 +124,13 @@ theorem conserving (rho derivative pressure : ℝ)
     (h : pressure = -rho-derivative/3) :
     derivative + 3*(rho+pressure) = 0 := by linarith
 
+theorem overlapRoot (A B H p u z : ℝ) (hp : p^2=A*B)
+    (hu : u^2=(A-H)*(B-H)) (hz : H*z=p+u) :
+    H*(H*z^2-2*p*z+A+B-H)=0 := by
+  calc
+    _ = (H*z-p)^2-p^2+H*(A+B-H) := by ring
+    _ = 0 := by\n      rw [show H*z-p = u by linarith, hp, hu]\n      ring
+
 end L348
 #print axioms L348.degree
 #print axioms L348.detPair
@@ -153,3 +160,4 @@ end L348
 #print axioms L348.bdUpdate
 #print axioms L348.bdLayers
 #print axioms L348.conserving
+#print axioms L348.overlapRoot
