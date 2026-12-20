@@ -115,7 +115,7 @@ theorem scalarPulse (e : ℝ) (h : 0 < e) :
 theorem gram {R : Type*} [Ring R] [StarRing R] (h y J P : R)
     (hh : star h = h) (hy : star y = y) (hj : star J = -J) (comm : J*h=h*J) :
     star (J*h*P-y*P)*P + star P*(J*h*P-y*P) = -(star P*y*P + star P*y*P) := by
-  simp only [star_sub, star_mul, hh, hy, hj, comm]
+  simp only [star_sub, star_mul, hh, hy, hj, mul_neg, comm]
   noncomm_ring
 
 theorem definite {V : Type*} [Zero V] (P : V ≃ V) (p0 : P 0 = 0)
