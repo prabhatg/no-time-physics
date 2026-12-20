@@ -13,8 +13,9 @@ theorem residual (w p s : ι → ℝ) (b : ℝ) (hw : ∀ i, 0 ≤ w i) :
 theorem response (v c l : ℝ) (hl : 0<l)
  (h : ∀ b : ℝ, 2*b*c-b^2*l ≤ v) : c^2 ≤ l*v := by
  have g := h (c/l)
- field_simp at g
- nlinarith
+ rw [show 2*(c/l)*c-(c/l)^2*l = c^2/l by field_simp;ring] at g
+ rw [div_le_iff₀ hl] at g
+ linarith
 
 theorem noise (v c l a r : ℝ) (hl : 0<l) (ha : 0<a)
  (h : c^2≤l*v) (e : c=a*(r-1)) : (1-r)^2/l ≤ v/a^2 := by
@@ -58,18 +59,19 @@ theorem twoLag (x y : ℝ) (h : x+y= -1) (j : x+2*y=0) :
 theorem twoBound (l v b c : ℝ) (hl : 0<l)
  (g : ∀ x y : ℝ, 2*(x*b+y*c)-l*(x^2+y^2) ≤ v) : b^2+c^2≤l*v := by
  have k := g (b/l) (c/l)
- field_simp at k
- nlinarith
+ rw [show 2*(b/l*b+c/l*c)-l*((b/l)^2+(c/l)^2)=(b^2+c^2)/l by field_simp;ring] at k
+ rw [div_le_iff₀ hl] at k
+ linarith
 
 theorem second (l a v : ℝ) (hl : 0<l)
  (h : a^2/l + 2*a^2/l^2 ≤ v) : a^2*(l+2) ≤ v*l^2 := by
- field_simp at h
- nlinarith
+ rw [show a^2/l+2*a^2/l^2=a^2*(l+2)/l^2 by field_simp;ring] at h
+ exact (div_le_iff₀ (by positivity : 0 < l^2)).mp h
 
 theorem step (w p q l k : ℝ) (h : l*w=p*(k+1)) :
  l*w*q=p*((k+1)*q) := by rw [h];ring
 theorem truncated (k m : ℕ) :
- min (k+1) m - min k m = if k<m then 1 else 0 := by split <;> omega
+ min (k+1) m - min k m = if k < m then 1 else 0 := by split <;> omega
 theorem selection (u v d : ℝ) :
  (u+d)*(v-d)-(u*v)=(v-u)*d-d^2 := by ring
 theorem support (x y : ℝ) (hx : 0<x) (hy : 0<y)
@@ -81,16 +83,16 @@ theorem plateau (y x : ℝ) (h : 0<y) (k : y≤x) :
  field_simp
 theorem clipped (y x : ℝ) (h : 0<x) (k : x<y) :
  x*min 1 (y/x)<y := by rw [min_eq_left ((le_div_iff₀ h).mpr (by linarith)),mul_one];exact k
-theorem prefix (x a b : ℝ) (h : x≤a) (e : a≤b) : x≤b := le_trans h e
+theorem ordered (x a b : ℝ) (h : x≤a) (e : a≤b) : x≤b := le_trans h e
 theorem incompatible (x y u : ℝ) (h : x<u) (k : u≤y) : ¬(u≤x ↔ u≤y) := by
  intro e
  exact (not_le.mpr h) (e.mpr k)
 theorem forecast (x y : ℝ) : 2*(x+y)-x=x+2*y := by ring
 theorem delayed (x y : ℝ) : 2*(x+y)^2-x^2-(x+2*y)^2= -2*y^2 := by ring
 theorem clock (x a b : ℝ) (h : a ≠ 0) (j : b ≠ 0) :
- x*a/(b*a)=x/b := by field_simp
+ x*a/(b*a)=x/b := by field_simp;ring
 theorem echo (x a b : ℝ) (h : a ≠ 0) (j : b ≠ 0) :
- x*a/(2*(b*a))=x/(2*b) := by field_simp
+ x*a/(2*(b*a))=x/(2*b) := by field_simp;ring
 theorem dwell (x y t : ℝ) (h : t≠0) (j : 2*x=2*y+t) : x≠y := by intro e;apply h;linarith
 theorem density (x y t : ℝ) (h : t≠0) : (x*t^4)*(y/t^4)=x*y := by field_simp;ring
 theorem exchange (a b : ℝ) : a+(-a+b)=b := by ring
@@ -110,7 +112,7 @@ theorem shear (d x : ℝ) : (1+d*x)*(1-d*x)=1-d^2*x^2 := by ring
 theorem cone (p q d : ℝ) (h : 0<d) (g : p+d<q-d)
  (k : |p-q|≤d) : False := by have := (abs_le.mp k).1; linarith
 theorem compressed (u v s : ℝ) (hs : s≠0) (h : v≠0) :
- (s*u)/(s*v)=u/v := by field_simp
+ (s*u)/(s*v)=u/v := by field_simp;ring
 end W365
 #print axioms W365.residual
 #print axioms W365.response
@@ -128,7 +130,7 @@ end W365
 #print axioms W365.support
 #print axioms W365.plateau
 #print axioms W365.clipped
-#print axioms W365.prefix
+#print axioms W365.ordered
 #print axioms W365.incompatible
 #print axioms W365.forecast
 #print axioms W365.delayed
@@ -155,7 +157,7 @@ theorem intervention (x p w m : ℝ) (h : 0≤(x-p)*(w*p-m)) :
  w*(x-p)^2 ≤ (w*x^2-2*m*x)-(w*p^2-2*m*p) := by nlinarith
 theorem optimum (x w m : ℝ) (h : x≤1) (k : 0<w) :
  0≤(x-min 1 (m/w))*(w*min 1 (m/w)-m) := by
- by_cases r : w≤m
+ by_cases r : w ≤ m
  · rw [min_eq_left ((le_div_iff₀ k).mpr (by linarith))]
    exact mul_nonneg_of_nonpos_of_nonpos (by linarith) (by linarith)
  rw [min_eq_right ((div_le_iff₀ k).mpr (by linarith)),mul_div_cancel₀ _ k.ne']
@@ -171,3 +173,35 @@ end W365
 #print axioms W365.optimum
 #print axioms W365.insert
 #print axioms W365.identifiable
+namespace W365
+theorem flatTrip (d x y : ℝ) (h : x=d) (g : y=d) : (x+y)/2=d := by linarith
+theorem gap (d x y e : ℝ) (hx : d ≤ x) (hy : d ≤ y)
+ (gx : x ≤ d+e) (gy : y ≤ d+e) : |(x+y)/2-d| ≤ e := by
+ rw [abs_le]
+ constructor <;> linarith
+theorem convergence (d : ℝ) (x y : ℕ → ℝ)
+ (hx : Filter.Tendsto x Filter.atTop (nhds d))
+ (hy : Filter.Tendsto y Filter.atTop (nhds d)) :
+ Filter.Tendsto (fun n => (x n + y n)/2) Filter.atTop (nhds d) := by
+ have t := (hx.add hy).div_const (2:ℝ)
+ rw [show (d+d)/2=d by ring] at t
+ exact t
+theorem exchangeWard (d q v l : ℝ) (h : d=l+q*v) :
+ d-q*v=l := by linarith
+theorem attraction (G M r : ℝ) (g : 0<G) (m : 0<M) (k : 0<r) :
+ -(G*M/r)<0 ∧ -(G*M/r^2)<0 := by constructor <;> apply neg_neg_of_pos <;> positivity
+theorem dustNEC (ρ k : ℝ) (h : 0<ρ) (s : k ≠ 0) : 0<ρ*k^2 :=
+ mul_pos h (sq_pos_of_ne_zero s)
+theorem vacuumCounter (ρ p : ℝ) (h : 0<ρ) (g : p= -ρ) :
+ ρ+p=0 ∧ ρ+3*p<0 := by constructor <;> linarith
+theorem passiveClock (x y : ℝ) (p : 0<x) (q : 0<y) :
+ x+y>0 := add_pos p q
+end W365
+#print axioms W365.flatTrip
+#print axioms W365.gap
+#print axioms W365.convergence
+#print axioms W365.exchangeWard
+#print axioms W365.attraction
+#print axioms W365.dustNEC
+#print axioms W365.vacuumCounter
+#print axioms W365.passiveClock
