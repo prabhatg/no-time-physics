@@ -1,0 +1,60 @@
+pair 025413 134052 degree match False T ratio 3/2 b 1 U1 SU2 0.46575961 0.41582083
+eps mu detA detB sigA sigB 1/2 0 1/2048 75/65536 -6 -6 two 75/32 2.34375 phase1/pi 0 visibility1 0.9156971
+eps mu detA detB sigA sigB 1/2 1/16 84357/16777216 88725/16777216 -6 -6 two 325/309 1.051779935 phase1/pi 0 visibility1 0.999681506
+eps mu detA detB sigA sigB 1/2 1/4 1299/16384 621/8192 -6 -6 two 414/433 0.9561200924 phase1/pi 0 visibility1 0.999748368
+eps mu detA detB sigA sigB 1 0 3/8 0 -2 -1 singular
+eps mu detA detB sigA sigB 1 1/16 6858801/16777216 757809/16777216 -2 -2 two 84201/762089 0.1104870953 phase1/pi 0 visibility1 0.598648995
+eps mu detA detB sigA sigB 1 1/4 1437/4096 525/4096 -2 -2 two 175/479 0.3653444676 phase1/pi 0 visibility1 0.885399003
+pair 410352 315024 degree match True T ratio 5/4 b 1 U1 SU2 0.46575961 0.41582083
+eps mu detA detB sigA sigB 1/2 0 0 1/1024 -5 -6 singular
+eps mu detA detB sigA sigB 1/2 1/16 66825/16777216 94409/16777216 -6 -6 two 94409/66825 1.412779648 phase1/pi 0 visibility1 0.985257047
+eps mu detA detB sigA sigB 1/2 1/4 621/8192 1313/16384 -6 -6 two 1313/1242 1.057165862 phase1/pi 0 visibility1 0.999613821
+eps mu detA detB sigA sigB 1 0 1/64 1/16 -2 -2 two 4 4 phase1/pi 0 visibility1 0.8
+eps mu detA detB sigA sigB 1 1/16 -370575/16777216 1210481/16777216 -4 -2 two 1210481/370575 3.266493962 phase1/pi -1/2 visibility1 0.847227005
+eps mu detA detB sigA sigB 1 1/4 -1215/4096 -31/4096 -4 -4 two 31/1215 0.02551440329 phase1/pi 0 visibility1 0.311516417
+pair 50476213 46072513 degree match True T ratio 23/16 b 2 U1 SU2 0.21693201 0.17290696
+eps mu detA detB sigA sigB 1/2 0 0 -1/262144 -7 -6 singular
+eps mu detA detB sigA sigB 1/2 1/16 1924965/4294967296 2536389/4294967296 -8 -8 two 281821/213885 1.317628632 phase1/pi 0 visibility1 0.990564273
+eps mu detA detB sigA sigB 1/2 1/4 7389/262144 30945/1048576 -8 -8 two 10315/9852 1.046995534 phase1/pi 0 visibility1 0.999736424
+eps mu detA detB sigA sigB 1 0 23/256 -1/256 -4 -2 two 1/23 0.04347826087 phase1/pi -1/2 visibility1 0.399652627
+eps mu detA detB sigA sigB 1 1/16 541778625/4294967296 57164481/4294967296 -4 -4 two 2117203/20065875 0.1055126178 phase1/pi 0 visibility1 0.587649662
+eps mu detA detB sigA sigB 1 1/4 11385/65536 8025/65536 -4 -4 two 535/759 0.7048748353 phase1/pi 0 visibility1 0.984903086
+pair 56104732 52607413 degree match True T ratio 7/4 b 2 U1 SU2 0.21693201 0.17290696
+eps mu detA detB sigA sigB 1/2 0 -3/4096 -21/262144 -6 -6 two 7/64 0.109375 phase1/pi 0 visibility1 0.596225648
+eps mu detA detB sigA sigB 1/2 1/16 -3907035/4294967296 1838533/4294967296 -6 -8 two 1838533/3907035 0.4705698823 phase1/pi 1/2 visibility1 0.932945754
+eps mu detA detB sigA sigB 1/2 1/4 5877/262144 29905/1048576 -8 -8 two 29905/23508 1.272120129 phase1/pi 0 visibility1 0.992802287
+eps mu detA detB sigA sigB 1 0 5/256 -1/64 -4 -2 two 4/5 0.8 phase1/pi -1/2 visibility1 0.99380799
+eps mu detA detB sigA sigB 1 1/16 159059457/4294967296 -48468479/4294967296 -4 -2 two 48468479/159059457 0.3047192535 phase1/pi -1/2 visibility1 0.846180226
+eps mu detA detB sigA sigB 1 1/4 2205/65536 3325/65536 -4 -4 two 95/63 1.507936508 phase1/pi 0 visibility1 0.979275718
+junction L 0 real logR phase2/pi 13.95374512 -2
+junction L 1 real logR phase2/pi 4.546209713 -1
+junction L 2 real logR phase2/pi -0.03353505319 0
+junction L 4 real logR phase2/pi -0.03020020917 1
+junction L 8 real logR phase2/pi -3.45032366 2
+n count classes singular minabs 1 1 1 0 9/16
+all S 1 absweight phase_average_re_im coherence 1.333333333 0.7071067812 -0.7071067812 1
+all S 2 absweight phase_average_re_im coherence 1.777777778 0 -1 1
+n count classes singular minabs 2 2 2 0 65/256
+all S 1 absweight phase_average_re_im coherence 3.762333531 0 -1 1
+all S 2 absweight phase_average_re_im coherence 7.098955366 -1 0 1
+n count classes singular minabs 3 6 4 0 441/4096
+all S 1 absweight phase_average_re_im coherence 16.71300256 -0.7071067812 -0.7071067812 1
+all S 2 absweight phase_average_re_im coherence 46.93151369 0 1 1
+n count classes singular minabs 4 24 12 0 1377/65536
+all S 1 absweight phase_average_re_im coherence 105.6051303 -1 0 1
+all S 2 absweight phase_average_re_im coherence 478.0728537 1 0 1
+n count classes singular minabs 5 120 38 0 243/65536
+all S 1 absweight phase_average_re_im coherence 909.4768638 -0.7071067812 0.6511163829 0.9612245024
+all S 2 absweight phase_average_re_im coherence 7529.773678 0 -0.8774255534 0.8774255534
+n count classes singular minabs 6 720 175 0 189/16777216
+all S 1 absweight phase_average_re_im coherence 12497.47307 -0.1104142038 0.8895857962 0.896411839
+all S 2 absweight phase_average_re_im coherence 756733.1742 -0.885316329 0 0.885316329
+n count classes singular minabs 7 5040 999 0 27/16777216
+all S 1 absweight phase_average_re_im coherence 163445.3505 0.2465533572 0.7071067812 0.7488581695
+all S 2 absweight phase_average_re_im coherence 16348823.61 0 0.03111761477 0.03111761477
+n count classes singular minabs 8 40320 7444 0 651/68719476736
+all S 1 absweight phase_average_re_im coherence 2241858.799 0.5563472495 0.4436527505 0.7115827605
+all S 2 absweight phase_average_re_im coherence 607501703.5 0.4431769287 0 0.4431769287
+n count classes singular minabs 9 362880 65322 0 3391/4398046511104
+all S 1 absweight phase_average_re_im coherence 32965129.88 0.6961816027 0.1112409222 0.7050130259
+all S 2 absweight phase_average_re_im coherence 1.774699345e+10 0 -0.2607504609 0.2607504609

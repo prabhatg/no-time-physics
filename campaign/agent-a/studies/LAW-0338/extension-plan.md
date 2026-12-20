@@ -1,0 +1,3 @@
+# Connected orders and an arithmetic control
+
+After finding the disconnected family, predict that two copies under a common maximum retain a zero mode by opposite signs. Test connected sizes 43,50,80 at the same parameters. Also predict that μ=1/15 avoids every exact pole at fixed n by the rational root theorem after clearing powers of two. Compute all four matched ratios exactly and compare the shift on the fourth pair with the response to damping δ=1/2. Predict the mass substitution changes the fourth ratio less, as it is small relative to the damping. Test nearest eigenvalues on the constructed connected orders at both masses. No size-uniform gap is predicted.
