@@ -1,0 +1,53 @@
+target 0.8465503845
+mu 24 name mean se target z pass
+count 96.4104 0.7622645 96 0.5383963 True
+variance 2379.557 75.72379 2400 -0.2699695 True
+signed -0.2956543 0.1488212 0 -1.986641 True
+signed2 90.78247 3.624664 96 -1.439452 True
+thirdResidual -434.0842 174.5438 0 -2.486965 True
+mass 0.845995 0.002334279 0.8465504 -0.2379206 True
+independent 0.8459998 0.002313155 0.8465504 -0.2380229 True
+included 0.8525494 0.00236331 0.8465504 2.5384 True
+shared 3.843506 0.03051709 3.822 0.7047152 True
+signed skew via triangles, empirical, pilots difference paired mean,se 1.5095161 1.0480209 0.0065544 5.06e-05
+bulk lost RMS p10 median p90 per-trial pass fraction 0 0.13089 0.80840 0.98399 1.13444 0.75024
+ray lost RMS p10 median p90 per-trial pass fraction 0 0.10185 0.86603 1.00000 1.11803 0.85400
+ruler lost RMS p10 median p90 per-trial pass fraction 4 0.63455 0.37037 0.98039 1.85185 0.25244
+pair usable meanH meanH/n^.25 related meanD absD triangleFails lin 61 4.95082 1.57902 0.07758 4.34123 0.35764 0.00000 41.62295
+flat usable meanH meanH/n^.25 related meanD absD triangleFails lin 61 5.77049 1.83993 0.10014 4.02368 0.18963 0.00000 36.00000
+abundance TV 0.104824
+mu 48 name mean se target z pass
+count 382.9263 2.128368 384 -0.5044852 True
+variance 18551.31 504.2883 18816 -0.5248821 True
+signed 0.5820312 0.3223777 0 1.805433 True
+signed2 425.9214 20.8062 384 2.01485 True
+thirdResidual 4620.26 2698.413 0 1.712213 True
+mass 0.8465312 0.001639859 0.8465504 -0.0116901 True
+independent 0.8465449 0.001624252 0.8465504 -0.003351184 True
+included 0.849797 0.001650259 0.8465504 1.967343 True
+shared 7.641113 0.04298124 7.644 -0.0671623 True
+signed skew via triangles, empirical, pilots difference paired mean,se 1.4968772 2.1108789 0.0032658 1.77e-05
+bulk lost RMS p10 median p90 per-trial pass fraction 0 0.09076 0.87099 0.99009 1.09892 0.90479
+ray lost RMS p10 median p90 per-trial pass fraction 0 0.07140 0.90139 1.00000 1.08972 0.96411
+ruler lost RMS p10 median p90 per-trial pass fraction 0 0.39887 0.55556 1.00000 1.55556 0.32959
+pair usable meanH meanH/n^.25 related meanD absD triangleFails lin 64 7.42188 1.68413 0.08758 4.16655 0.18131 0.00000 89.95312
+flat usable meanH meanH/n^.25 related meanD absD triangleFails lin 64 8.18750 1.86335 0.10049 4.00089 0.10729 0.00000 82.90625
+abundance TV 0.069410
+mu 96 name mean se target z pass
+count 1530.722 5.987965 1536 -0.8814474 True
+variance 146857 3442.84 148992 -0.6201172 True
+signed 0.5622559 0.617555 0 0.9104548 True
+signed2 1562.043 71.98888 1536 0.3617671 True
+thirdResidual 11561.2 19785.22 0 0.584335 True
+mass 0.8455362 0.001161154 0.8465504 -0.8733953 True
+independent 0.8455613 0.001149139 0.8465504 -0.8606753 True
+included 0.8471711 0.001164953 0.8465504 0.5328193 True
+shared 15.27002 0.06064545 15.288 -0.2964851 True
+signed skew via triangles, empirical, pilots difference paired mean,se 1.4949967 1.6870474 0.0016349 6.3e-06
+bulk lost RMS p10 median p90 per-trial pass fraction 0 0.06332 0.91144 0.99409 1.07213 0.98242
+ray lost RMS p10 median p90 per-trial pass fraction 0 0.05070 0.93541 1.00000 1.06066 0.99609
+ruler lost RMS p10 median p90 per-trial pass fraction 0 0.26922 0.69444 1.00000 1.36809 0.42163
+pair usable meanH meanH/n^.25 related meanD absD triangleFails lin 64 11.01562 1.77721 0.09186 4.10840 0.13337 0.00000 193.45312
+flat usable meanH meanH/n^.25 related meanD absD triangleFails lin 64 12.23438 1.97475 0.10039 3.99700 0.04719 0.00000 184.78125
+abundance TV 0.040361
+percolation usable absD triangleFails 58 1.455307 0

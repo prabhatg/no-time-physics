@@ -1,0 +1,35 @@
+two-leg-field unsat
+three-real sat
+checked 1 3
+cone-parent unsat
+distinct-rays-shared unsat
+trace-padding unsat
+shared-clock-twin sat
+checked 12 1
+matched-ruler unsat
+color-moments sat
+checked 1 1/2
+third-cumulant unsat
+closed-sign unsat
+random-edge sat
+checked -1 -1 -1
+unsigned-suppression unsat
+noise-floor unsat
+singlet-improvement sat
+checked -1 1/3
+TT-trace-bound unsat
+compact-variance unsat
+negative-rival sat
+checked 1
+same-contact unsat
+BD-gain unsat
+tower-of-ranks sat
+checked 4 2 4
+source-gap unsat
+abelian-loop unsat
+2D controls (-24, 16) (8, 16)
+better-than-control sat
+checked 1 7 6 4 2 5 3 0
+exhaustive 40320 minimum -34 multiplicity 1
+lower-than-min unsat
+totals 16 UNSAT 8 SAT
