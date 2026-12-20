@@ -1,0 +1,21 @@
+Manifest passed
+gates.log exact
+bounds.log exact
+likelihood.log exact
+Traceback (most recent call last):
+  File "<stdin>", line 14, in <module>
+AssertionError: (9, '8263', '8262')
+MISMATCH importance.log
+replicates.csv exact
+action.log exact
+experiment.log exact
+geometry.csv exact
+action.csv exact
+records.csv exact
+ranging.csv exact
+ranging.log exact
+triangle.log exact
+totals 16 UNSAT 8 SAT
+Lean rerun skipped
+Replay passed
+rc=0

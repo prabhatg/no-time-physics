@@ -1,0 +1,18 @@
+G =
+ [[-2.3113+0.j      2.0039-1.7632j]
+ [ 2.0039+1.7632j  0.7007+0.j    ]]
+2 Pi^dag y Pi =
+ [[ 2.3113+0.j     -2.0039+1.7632j]
+ [-2.0039-1.7632j -0.7007-0.j    ]]
+-2 Pi^dag y Pi =
+ [[-2.3113-0.j      2.0039-1.7632j]
+ [ 2.0039+1.7632j  0.7007+0.j    ]]
+Gram positive definite <=> y in one cone: 2000 / 2000
+p = P(pair in window) = 0.333387, q = P(triangle in window) = 0.102311
+standardised third moment q/(p/2)^(3/2) = 1.50330 +- 0.00068 (A: 1.50345 +- 0.00016)
+== Pair density homogeneity: null-cone measure in d dimensions has scaling dimension d-2 per record,
+ so the pair (sum) density scales as tau^(2(d-2)-d) = tau^(d-4): uniform only for d = 4
+  d=3: exponent -1
+  d=4: exponent 0
+  d=5: exponent 1
+  d=6: exponent 2
