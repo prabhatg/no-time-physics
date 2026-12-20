@@ -440,3 +440,18 @@ At LAW-0320 the nonlocal length proposed in #681 was uncalibrated. LAW-0321 sets
 |Underdetermined|The single-metric Hessian fixes the noise exponent and visibility.|[Two register extensions](studies/LAW-0357/hessian.md) match both Hessians. Conditional visibility .97688 and .99973.|
 |Failed fast case|Past duration and future radius recover moving tracks on a million-event host.|[β=.9983](studies/LAW-0357/ranging.md) gives 0/128 joint clock and 47/128 joint speed passes. Added null marks improve reading with latency risk.|
 |Conditional spectral transfer|A signed angular moment resolves the kinetic parameter using finite bands.|[Tail control](studies/LAW-0357/band.md) needs independent positive moments. Wrong signs in the shortest band.|
+
+## LAW-0358 · Does one exchange predict different instruments?
+
+|Status|Forecast|Outcome|
+|---|---|---|
+|Passed within family|Two matrices and a mass band constrain a held-out primary fraction to width under .10.|[Reference](studies/LAW-0358/exchange.md) .44264–.46698 at ε=.0001, direct .45442. Mirror .86544–.87343, direct .86932.|
+|Failed|A single-mass generator forces a unique extrapolation.|[Spectral completions](studies/LAW-0358/comp.md) allow .43685–.45787. Exact visibility saturation can fix the parent column.|
+|Exploratory|Two exact matrices and shared ideal qubit visibility jointly bound primary branching.|[Joint result](studies/LAW-0358/probes.md) .45165–.45760 for the synthetic reference. Gain, state and clamping are essential.|
+|Failed outside the class|Equal static and spacelike calibration fixes the fraction with a free contact.|[Local rival](studies/LAW-0358/local.md) .33360 versus .35243. [Third measurement](studies/LAW-0358/subtractions.md) permits a bounded affine contact class.|
+|Scalar approximation|Original 0357 vertex receives a two-body cut at s=4.|[One loop](studies/LAW-0358/loop.md) gives .43770 and .86941 without derivative interaction. The doubled reference vertex gives .75693. Two mirror warnings.|
+|Not excluded|Standard elastic positivity removes the old .76404 tree rival.|After pole subtraction the [tree remainder](studies/LAW-0358/subtractions.md) is affine. No independent sign or magnitude restriction on d.|
+|Conditional|The pulse deposit follows from spacelike work.|[Gaussian bath](studies/LAW-0358/bath.md) gives 1.73836, becoming 1.74025 with dynamical X.|
+|Failed tight instrument target|Relative count metrology supplies the required momentum accuracy by itself.|[Order tests](studies/LAW-0358/order.md) reach .503% period and .338% radius RMS at 2²⁰. At least 3983/4096 induced setting errors exceed .0001 in matrix norm.|
+|Closed in the current framework|The isolated gate predicts an absolute Λ fluctuation.|[Theorem ledger](studies/LAW-0358/theorems.md). No physical two-history normalization.|
+|Exploratory counterexample|All static masses determine a mixed vertex.|A [source-dependent rotation](studies/LAW-0358/rotation.md) keeps all masses but gives 0, .16831, .44736 or .76404. Including the kinetic connection restores the original answer for a pure coordinate change.|
