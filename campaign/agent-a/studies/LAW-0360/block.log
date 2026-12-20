@@ -1,0 +1,29 @@
+deficits; naive, weighted, direct uniform, original 0.692525858 0.460599132 0.526366193 0.547483470 0.761242006 0.761242006 0.816160955
+x, reconstructed, no bias reversal, no twirl, wrong analyzer 0.156040684 0.156040684 0.272529442 0.200632428 0.171074911
+x, reconstructed, no bias reversal, no twirl, wrong analyzer 0.421483306 0.421483306 0.374808046 0.478131028 0.482799875
+dimensions [2, 3, 4] trials 64 twirl, applicable trace, echo, unreversed products pass 1e-10
+deficits; naive, weighted, direct uniform, original 0.799607022 0.700586490 0.627312860 0.454181474 0.454181474 0.454181474 0.717751413
+x, reconstructed, no bias reversal, no twirl, wrong analyzer 0.454940120 0.454940120 0.376524373 0.642057787 0.391972311
+x, reconstructed, no bias reversal, no twirl, wrong analyzer 0.280755520 0.280755520 0.356626345 0.367682667 0.345221222
+dimensions [2, 2, 2] trials 64 twirl, applicable trace, echo, unreversed products pass 1e-10
+x, reconstructed, no bias reversal, no twirl, wrong analyzer 0.385221217 0.385221217 0.341850496 0.382301009 0.349438501
+x, reconstructed, no bias reversal, no twirl, wrong analyzer 0.056459796 0.056459796 0.086989755 0.093839769 0.103364859
+dimensions [2, 3, 4, 2] trials 64 twirl, applicable trace, echo, unreversed products pass 1e-10
+closed uniform and first-mode B 0.500000000 0.000000000
+closed uniform and first-mode B 0.500000000 1.000000000
+hidden block, mixed and delayed return 0.000000000 0.000000000
+hidden block, mixed and delayed return 1.000000000 1.000000000
+mixed probability, independent echo, same-label echo 0.500000000 0.250000000 0.500000000
+mixed probability, independent echo, same-label echo 0.100000000 0.010000000 0.100000000
+two energies, true, common-reflector echo, full-twirl echo 1.000000000 1.000000000 0.500000000
+two energies, true, common-reflector echo, full-twirl echo 1.000000000 0.000000000 0.500000000
+same incoherent echo, different average 0.340000000 0.500000000
+same incoherent echo, different average 0.340000000 0.583095189
+10000 ordinary 0.325785258 0.548070723 0.222285464
+10000 amplitude .01 0.299615822 0.570804400 0.271188578
+100000 ordinary 0.405071448 0.491752122 0.086680674
+100000 amplitude .01 0.380565068 0.514993286 0.134428219
+1000000 ordinary 0.426190690 0.473121212 0.046930522
+1000000 amplitude .01 0.402037725 0.496594529 0.094556804
+high rank 0.000000000 1.000000000 1.000000000
+unmatched old charged pump 0.000000000 1.000000000 1.000000000
