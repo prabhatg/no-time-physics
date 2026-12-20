@@ -254,3 +254,15 @@ The [interval test](studies/LAW-0338/order.md) fixes ε=1/2 to use the same coef
 [Two conformal profiles](studies/LAW-0338/conformal.md) defeat transfer of the proposed one-scalar anomaly. At n=8, β=.10 the bare log Z response divided by the common gradient reference gives .020 and −.687. Its absolute value can be shifted by a common normalization. No bare central charge can be inferred from normalized interval means alone. No clock retest until a physical state is selected. Rank errors use known axes and marginals. A fundamental equal-record metric is still allowed throughout the [eleven-sector audit](studies/LAW-0338/README.md).
 
 A [smooth remote field](studies/LAW-0338/null.md) rules out mean locality for the scalar-normalized positive cover kernel. The signed mean passes. This uses Poisson sampling and supplied axes. For [species scaling](studies/LAW-0338/context.md), the dimensionless area coefficient is proportional to N, so g = G/ℓ² falls as 1/N. The inverse spacing in Planck units is (3.40–4.29)/√N. This supersedes LAW-0337 for N greater than one.
+
+## LAW-0339 · One retarded operator and two state choices
+
+The [event preparation](studies/LAW-0339/matter.md) takes D with ε=.5 and μ=1/16 from the interval action, plus unit oscillator widths, a phase convention, marked controls and work. It gives the port covariance (GGᵀ+I)/2 and commutator i(G−Gᵀ) for G=D⁻¹. The [SJ state](studies/LAW-0339/johnston.md) uses the same commutator and its positive spectral part. It changes under an extension that leaves the old event records accessible. Both pass finite covariance positivity. Both fail the seven-gain clock and the SJ endpoint transfer fails the resistance test. A fixed incoming reference, physical gate energy, axes and null coordinates are still supplied. The [sector audit](studies/LAW-0339/README.md) leaves equal-record metrics open in all eleven sectors.
+
+|Held calibration|Transfer and cost|
+|---|---|
+|Old response and work|[2,955 extensions](studies/LAW-0339/records.log) transfer with the full two-control covariance. Translation-difference variance alone fails. A new link responds only via an explicit mixer and wire.|
+|Real diagonal contact|[SJ ratios](studies/LAW-0339/sjarb.md) use the full unit diagonal. The strict convention gives a singular 9,3,9 determinant. An all-return detector reverses the determinant preference. No unique amplitude follows from the source covariance.|
+|Uniform history bases|[Recorded and coherent classes](studies/LAW-0339/sjorders.md) compare graph, damped, determinant and bare gravity. [Volume and conformal channels](studies/LAW-0339/conformal.md) use a positive bare tilt separately. Inclusive probabilities keep the bare weights.|
+|Smooth-field locality|[Rank covariance](studies/LAW-0339/remote.md) rules out fixed smearing on individual orders. ε=ρ^(−3/4), μ=m²/(2ρε) gives a sufficient one-probe scaling, with no corresponding inverse proof.|
+|Patch boundary|[A/(ρε) causal rectangle](studies/LAW-0339/continuum.md) is fresh with no external inputs across the boundary. A field of fixed physical geometry and interacting exterior remains untested.|
