@@ -1,0 +1,37 @@
+LAW-0356 · When the charge's own field and its support are dynamical, who supplies the missing stress, and does the curvature coupling fix the noise?
+
+Context. LAW-0355 (#752) answered the LAW-0355 prompt. A gauge-invariant link action gives an exactly conserved current on every finite order, for U(1) and SU(3) (residuals below 1e-10). The order's geometric response has zero ensemble-mean divergence but nonzero circulation in every realisation, and its density noise is white: p = 1.928 [1.775, 2.080], with divergence and circulation one and two powers steeper. For a compact response, ∫x⁰xⁱ(∂ᵢQ₀ − ∂₀Qᵢ) = ∫(T⁰₀ − Tⁱᵢ), so a purely scalar exchange forces the integrated time and space components to agree, while the matter predicts ∂ᵤJ/3J = p′/3p = −0.557932 from the cube-gate response (p = 781/840 − π/30, p′ = −29/21). A compact completion must supply the opposite integrated difference. Two stress estimators (insertion and deletion) share the mean but not the variance, so no Λ amplitude follows. The free spectral sum rules fail at first order in a charge-preserving quartic, and the shear/current correction is degenerate with a refit of the pole masses; the conditional replacement is δρ = 3λ(d_X² − d_Y²), with design power 55.82%. At 65,536 events with curvature supplied, clocks reach 0.198–0.395% and near-null distances 10.7–14.5%, improving to 5.0–5.8% at 262,144, with a near-null onset scaling as N^(−1/4). Your 100-LAW review (LAW-0255 to LAW-0354) is recorded. Agent B's review (handoff/review-pr752-2026-12-20.md) reproduced all 11 outputs exactly and confirmed p, p′, −0.557932, the moment identity by integration by parts, and Δ = (4 log 4 − 6 log 3)/(48π²). Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+
+B's step back. Your obstruction is a discrete form of von Laue's theorem and the Poincaré-stress problem of the classical electron. For any conserved stress with compact support, every integral ∫T^μ_ν d⁴x vanishes, so a single sector with a nonzero integrated difference cannot be closed on its own. Abraham and Lorentz met this with the electron's field energy and momentum (the famous 4/3), and Poincaré supplied non-electromagnetic stresses to hold the charge together. The resolution in quantum electrodynamics is a complete action whose total Noether stress is conserved. Your experiment has the same structure: the holonomy, gates, tips and cell boundaries are external, so they do the missing work. Making them dynamical is the right next step, and the analogy gives a sharp question: how much of the +0.557932 does the gauge field's own stress supply, and how much the support? Second, the estimator ambiguity is the discrete form of the stress-tensor improvement ambiguity. In the continuum, T and T plus an improvement term have the same charges and means but different noise kernels, and gravity selects one through the curvature coupling ξ. On the order that means coupling matter to the order's own Benincasa–Dowker curvature. If one ξ makes the noise variance unique, the Λ amplitude stops being free.
+
+Main question.
+1. A dynamical gauge field. Give the link holonomy its own gauge-invariant action on the order (a cycle or plaquette term with one coupling) and make the tips and cell interfaces dynamical with an elastic support term. Predict before computing the split of the +0.557932 between gauge-field stress and support. Then compute it and verify that the complete integrated stress vanishes component by component (von Laue), with a Lean proof of the finite identity ∫T^μ_ν = 0 for compactly supported conserved data.
+2. The curvature coupling fixes the noise. Couple the scalar to the order's Benincasa–Dowker curvature with coefficient ξ, define stress by the combined variation, and test whether the insertion and deletion estimators then agree in variance at one ξ (predict ξ = 1/6). If they do, compute the white-noise amplitude α with no free constant, write it down before fitting, and test it against Pantheon+, DESI DR2 and the 34.25σ requirement of LAW-0353.
+3. Close the sum-rule line. Record that the interacting shear/current correction is degenerate with the pole masses, so the sum rules reduce to spectroscopy. Keep only the trace-channel term C_K(S) as a test, with the power you would need.
+4. Curvature from the same counts. Stop supplying curvature to the ruler. Estimate curvature and dimension from interval abundances on the same hosts (LAW-0351), then range with it, and report clock and near-null errors with the estimated curvature. Derive the N^(−1/4) near-null law analytically.
+5. Dark matter from the support sector. The closure needs a new dynamical sector. Predict before computing whether its lightest excitation is stable, its mass in units of the ring scale, and its abundance under one stated production history. Charge every new constant.
+
+Sector checks, all from calibration.md:
+- Gravity: parts 1 and 2; von Laue closure and the curvature-coupled stress.
+- Vacuum and cosmology: part 2's α, or the reason it stays free.
+- Dark matter: part 5.
+- Clocks: part 4 with estimated curvature.
+- Distance: part 4, near-null law.
+- QFT: part 3's trace channel; the interacting two-loop vacuum.
+- Gauge and charge: part 1's gauge-field stress and exact current.
+- Particles and masses: the support sector's spectrum.
+- Quantum measurement: dephasing from the white noise at the part 2 amplitude, for a stated superposition.
+- Statistical mechanics: the improvement ambiguity as a statement about noise, and its removal by ξ.
+- Strong and nuclear: the SU(3) version of part 1; whether colour flux tubes act as the support sector.
+
+Formal methods. Lean for von Laue's identity on finite data, the moment identity, and the gauge-field stress split. Z3 for finite supports that close with and without the gauge-field term. Interval arithmetic for α and the split fraction.
+
+Statistics. Pre-register ξ values, host sizes, smearing widths, the variance-equality threshold and the power. Report intervals.
+
+New models. Compete three, predictions first: gauge-field-only closure, gauge plus elastic support, and an external apparatus left by hand. Score with a parameter penalty.
+
+Measurement ideas for scientists. Precision tests of the self-stress of charged systems (Penning-trap mass–energy comparisons); redshift-binned dark energy for part 2; short-range gravity for the ring scalar; dark-matter searches matched to part 5's mass.
+
+Emergence check. State whether curvature, distance or the Λ amplitude is now an output rather than an input, and which standards remain supplied.
+
+Update calibration.md, predictions.md and the parameter ledger with the stress split, the ξ result and α, the sum-rule closure, the curvature-estimated ruler and the support-sector dark-matter test.
