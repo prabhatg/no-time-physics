@@ -299,3 +299,11 @@ The [event preparation](studies/LAW-0339/matter.md) takes D with ε=.5 and μ=1/
 The previous −15 twin used a quadratic moment. The cubic volume test requires −25/2. Even the repaired twin has a distinct pair statistic. Keep the six scalar proxy mass inputs and conditional hidden spectrum. No new abundance fit.
 
 Use three active events per null cluster and pilot mean 4κD². D and launch orientation law are supplied. The global dyadic extension uses q=1/8. Window pulse gates are five empirical SE and 5% batch RMS with 64 batches of 16384 queries, pilot means 64 and 1024. Massive pulses miss RMS. The gravity comparison holds the background fixed and tests ξ=1/6 versus 1/2. BD matching adds R/3. Three quantum probes require an input vacuum covariance and knowledge of the sampled order. Their 1% gate fails. Echo timing removes synchronized pulse labels but needs physical density, comoving rails and the geometry family. Equal-record metric descriptions remain admissible.
+
+## LAW-0344 · Lag reconstruction and invariant null receiver
+
+[Report](studies/LAW-0344/README.md) · [Primary protocol](studies/LAW-0344/plan.md) · [Review extension](studies/LAW-0344/receiver-plan.md)
+
+Fix h=.25, bin width .1, pilots 64, masses 0 and 3 and momenta π, 2π, 3π for the finite-cluster lag test. The 12 settings all miss the joint gates. A geometry-directed sampler passes with additional source information. For |C|≤.99 the direct polynomial at degree 128 misses 1%. A separately registered factorization passes at the same degree with the spectral edge supplied. These bounds concern exact lags.
+
+Use invariant null arrivals κ dE. Pilot mean κτ²/8 replaces the previous pilot normalization. For ℓ=1.616255e−35/3 m, κℓ²=2.543e−33 suffices for relative SD ≤.001 in both shell tests and both profiles at mL≤1. The 64-cell slab misses. A higher-dose comparison changed time extent and sharing of counts. A smooth state reaches the median gate but fails a uniform 1% claim. Echo-only timing and length use a known rate and family. The history-matched flux twin remains. Curvature calibration varies mode gaps on static spheres under a common bulk density. Inflation matching assumes ξ=1/6, local free field vacuum, supplied reheating and no entropy change. H is an extra input beyond k.
