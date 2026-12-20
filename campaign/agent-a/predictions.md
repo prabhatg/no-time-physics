@@ -340,3 +340,14 @@ At LAW-0320 the nonlocal length proposed in #681 was uncalibrated. LAW-0321 sets
 |Independent discriminator|The same variance and fitted skew allow different fourth cumulants.|[Quadratic modes](studies/LAW-0349/readout.log) give 3.53802 versus 3.92754. Two four-species Wick probes separate in a fourth compact measurement.|
 |Conditional|Conserved charge and spin cuts share one spectrum.|10 e² F₂=s F₁ at fixed normalization. No graviton pole or fixed mass. A supplied SU(3) phase changes a loop without a binding prediction.|
 |Limited|A sign transition occurs with an added all-pair interaction.|Curie–Weiss threshold 1, no claim for random spacetime geometry.|
+
+## [LAW-0350](studies/LAW-0350/README.md) · Independent channels and milestone score
+
+|Status|Prediction|Evidence and boundary|
+|---|---|---|
+|Pass in model|A single comparable-pair probability separates the two #740 geometries.|[Order](studies/LAW-0350/geometry.md) gives .101889 and .122199. At 1,024 points, 482/512 and 480/512 correct. Sparse lengths still fail. Unknown density leaves absolute units free.|
+|Certified within brackets|Two cross-root mean readings separate the same twins.|[All orientations](studies/LAW-0350/cross.log) exceed 3% relative difference on at least one channel. Absolute signal can approach zero.|
+|Conditional|5b₄=21b₃−35b₂ after separate gain normalization.|[Finite response](studies/LAW-0350/response.md) passes. Noncommon switching can fake closure. Wide gaps improve conditioning. No observed spectrum.|
+|Scoped exclusion|Calibrated flat vacuum reproduces all six array readings.|[No such flat geometry](studies/LAW-0350/array.md). A signed-scalar gain range of two plus separate clock scaling restores the replica.|
+|Rejected extrapolation|A global constant-H empty history explains survey distances.|[Data](studies/LAW-0350/data.md) give Δχ²=15248.29. Passive sampling on the reference history ties. Model 2 grid best relative .007076 with penalized loss 13.902.|
+|No new observed departure|The common mechanism fixes masses, dark matter, G and vacuum energy.|[Parameter count](studies/LAW-0350/candidate.md) retains independent inputs. Historical scalar, skew, flux and tail claims stay scoped.|
