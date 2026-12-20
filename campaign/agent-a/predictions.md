@@ -363,3 +363,16 @@ At LAW-0320 the nonlocal length proposed in #681 was uncalibrated. LAW-0321 sets
 |Conditional|b₅=30H²+36v for the specified neutral operator.|[Four settings](studies/LAW-0351/channels.csv) pass. All leading terms admit an affine variance alias. 4c₃−3b₃²/5=H⁴+20κ₄ tests it with monitored switching.|
 |Scoped|Two disjoint gain equalities exclude the signed flat array with spread ≤2.|[Z3](studies/LAW-0351/gates.log) retains a larger-spread determinant witness. Universal phase alone ties.|
 |Mixed|Open-interval populations separate curved cases from pair-matched flat means.|[Results](studies/LAW-0351/dimension.log) give 264 and 341 of 512 single comparisons at n=256. [Ranging](studies/LAW-0351/transfer.log) needs external curvature and many more events.|
+
+## [LAW-0352](studies/LAW-0352/README.md) · Joint vacuum, force and trace response
+
+|Status|Claim|Evidence and scope|
+|---|---|---|
+|Excluded in the stated class|The observed Einstein coefficient and vacuum energy arise together from the unsubtracted one-loop fermion extension.|[Threshold bound](studies/LAW-0352/spectrum.md) gives at least .055247 in G² units for four extra Weyls against 1.13×10⁻¹²³. A subtraction breaks the link.|
+|Failed|The three right-handed states with minimal Higgs coupling attain ℓ/ℓP=1/3.|Sharp ℓ²/G is low by 4.51%. Smoothing cannot increase it. [Weights](studies/LAW-0352/weights.log).|
+|Mixed|A minimal dark singlet keeps C positive over the band and supplies the matter abundance.|Positive sign passes. The thermal benchmark overproduces by 8.9 times and shifts the equality scale.|
+|Retired|Negative drift at two standard deviations would retain the tracker.|[Pulsar timing](studies/LAW-0352/records.md) does not support selection. No generic scalar exclusion.|
+|Conditional|A free ball transfers sound speeds and the independent optical radius to the clock and trace.|[Elastic tests](studies/LAW-0352/ball.log) show sound speed alone misses the shear correction. The uniform-scatterer frequency to momentum ratio is .00610607 in the example.|
+|Conditional|The two equations of state predict distinguishable leading scalar responses for a calibrated radial mode.|[Stellar trials](studies/LAW-0352/star.log) give .635 and .942 for power per static force scale per squared fractional displacement. Exterior tail bounded, interior numerical.|
+|Closed for this calibration|Nested site or pair restrictions restore a stable area coefficient.|[Results](studies/LAW-0352/regions.log) show a slope reversal on 11 of 11 common hosts at both 512 and 1,024 points.|
+|Conditional|A monitored fourth cumulant resolves the chosen current-spectrum alias.|The same coefficients (15,34.75) recover H⁴=1 or 4 given different measured switching powers.|
