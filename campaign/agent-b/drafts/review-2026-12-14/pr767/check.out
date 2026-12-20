@@ -1,0 +1,17 @@
+1. H(t,s)=1 for reciprocal-affine a: a=1/(alpha+beta*eta)
+   a(t)^2 a(s)^2 - 6*int u(1-u)a^4 = 0
+2. Radiation a=eta (zero scalar curvature), scale doubling s=1,t=2
+   6*int = 201/35  H^2 = 140/201  H = 0.8345761876 (A: amplitude .834576, arrival 140/201)
+   1-H^2 = 61/201 (A: 61/201 routed away)
+3. de Sitter a=-1/(H eta) is reciprocal-affine, so H(t,s)=1 there: residual only R/3 (A says de Sitter keeps the R/3 term)
+4. Four stations a=1+eta at 0,1/3,2/3,1: gain-cancelling ratios of H
+   H(0,2/3)H(1/3,1)/(H(0,1)H(1/3,2/3)) = 1.036064604
+   H(0,1/3)H(2/3,1)/(H(0,1)H(1/3,2/3)) = 1.167241470 (A: 1.0360646 vs 1)
+5. Reciprocal-affine a(eta)=1/(alpha+beta eta) in cosmic time: dt=a d eta gives a = exp(-beta t) (de Sitter) or constant (Minkowski)
+   t(eta) = log(alpha + beta*e)/beta -> a = 1/(alpha+beta eta) = exp(-beta t)
+6. If light used the bare link rule: flux factor H^2 for scale doubling (z=1)
+   radiation a=eta: H^2 = 0.696517
+   matter a=eta^2: H^2 = 0.758365
+   LCDM z=0.5: H^2 = 0.956443, implied distance-duality eta=d_L/((1+z)^2 d_A) = H^-1 = 1.02252
+   LCDM z=1.0: H^2 = 0.856668, implied distance-duality eta=d_L/((1+z)^2 d_A) = H^-1 = 1.08042
+   LCDM z=2.0: H^2 = 0.640965, implied distance-duality eta=d_L/((1+z)^2 d_A) = H^-1 = 1.24906
