@@ -69,3 +69,7 @@ The code uses conditional Poisson thinning for speed. A separate 300,000-ray che
 |40|−.0001674|1.38e7|704|
 
 Only the uniform massless pulse passes 5% RMS in the primary settings. The five-standard-error gate alone is weak. For m=40 and 64 pilots the empirical mean is 70.48 with SE 291.67. Agreement within five such errors gives no practical resolution. With D=2 the secondary rapidity .6 test is inside the common source window since $\exp(.6)<2$. That test changes the sampling frame, not the analytic mean. The pulse trials are independent query ensembles, not repeated instruments on one universe or an experimental limit. All pulse times, wave numbers, orientation and support are supplied.
+
+## Pilot expense in mass units
+
+At fixed κ all input masses use the same marked graph. To keep the simple uniform mark bound below $e^{1/2}$ through a prescribed maximum mass, it suffices to choose $\lambda\ge(m_{\max}D)^2$ once for the entire graph in a fixed window. For $\hbar c=1.973269804\,10^{-16}$ GeV m and $D=1$ fm this is about $7.69\,10^5$ pilots for 173 GeV and $2.40\,10^7$ for the 966.7 GeV hidden reference. For $D=1$ m both numbers grow by $10^{30}$. This is a sufficient budget for one mark bound only. The pulse cancellation and aperture costs remain. In applying the same mechanism to spin or gravity, polarization and the metric dynamics would require additional physics.
