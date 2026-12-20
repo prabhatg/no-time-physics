@@ -41,7 +41,7 @@ for L in (0,1,2,8):
         if B in [(0,0,0),(1,0,0),(1,1,1)]:
             print('L B height resistance firstTwoPeriods',L,B,length[-1],'%.8f %.8f %.8f'%(dist,2*pi/om[0],2*pi/om[1]))
 for N in [1,100,120]:
-    print('species',N,'energy and 90% power screens GeV',' '.join('%.5g'%(m*N**(4/11)) for m in [17.67144,29.16,8.208032,9.727712]))
+    print('species',N,'energy and 90% power screens GeV',' '.join('%.5g'%(m*N**(-4/11)) for m in [17.67144,29.16,8.208032,9.727712]))
 for x in [52.211,52.9204,53.645]:
     for y0,y1 in [(.419,.300),(.494,.350)]:
         u=log(x/50)/log(56/50)

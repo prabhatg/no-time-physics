@@ -4,13 +4,13 @@ The changes to order probabilities are finite-model predictions. No conversion f
 
 ## Species and dark matter
 
-Use [LAW-0337 transport](../LAW-0337/halo.md) and [its independent growth check](../LAW-0337/kinetic.log). With a fully induced area coefficient g, two calibrations give inverse spacing in Planck units 3.398 or 4.292. Equal positive contributions from N scalar equivalents multiply g by N. The assumed impulse diffusion goes as $m^{17/3}\ell^{8/3}$. Dividing by squared mass for velocity diffusion leaves $m^{11/3}N^{-4/3}$. Thus every fixed-diffusion mass threshold scales as $N^{4/11}$. The [new table calculation](resources.log) reuses earlier one-species transport outputs. It is a scaling check, with no new transport solution.
+Use [LAW-0337 transport](../LAW-0337/halo.md) and [its independent growth check](../LAW-0337/kinetic.log). With a fully induced area coefficient g, two calibrations give inverse spacing in Planck units 3.398 or 4.292. **Correction to the multi-species extrapolation in LAW-0337 and the first draft of this study.** The [late comment on #716](https://github.com/prabhatg/no-time-physics/pull/716#issuecomment-7877037825) prompted a check against [LAW-0336](../LAW-0336/motion.md). Write the area coefficient as $a_N=N a_1$ in regulator units, so $1/(4G)=a_N/\ell^2$. Therefore $g_N=G/\ell^2=1/(4a_N)=g_1/N$. At fixed measured G the spacing grows as $\sqrt N$. The earlier calculation multiplied g by N, inverting the dependence. The original output is retained in [the superseded table](species-first.txt). The assumed impulse diffusion goes as $m^{17/3}\ell^{8/3}$. Dividing by squared mass for velocity diffusion leaves $m^{11/3}N^{4/3}$. Thus every fixed-diffusion mass threshold scales as $N^{-4/11}$. The [new table calculation](resources.log) reuses earlier one-species transport outputs. It is a scaling check, with no new transport solution.
 
 |N|Halo energy screen, GeV|90% linear power screen, GeV|
 |---:|---:|---:|
 |1|17.67–29.16|8.21–9.73|
-|100|94.31–155.62|43.80–51.91|
-|120|100.77–166.29|46.81–55.47|
+|100|3.31–5.46|1.54–1.82|
+|120|3.10–5.11|1.44–1.71|
 
 These are upper screens under continuous heating. The first uses formation at z=1 and different velocity allowances. The second uses an arbitrary retained-power threshold in a single-species linear model. Different bare gravity, vector edge contributions, a different horizon η/m or a new recoil reservoir change the calculation. Only $m/(\eta g^{4/11})$ enters that model. The time interval, cosmic history, velocity budget and wavenumber are supplied. S in the order experiment counts real fields in two dimensions. It does not determine N.
 
