@@ -83,6 +83,7 @@ theorem firstLaw (p x y : ℝ) :
 theorem fourthScale (v d r : ℝ) (hr : r ≠ 0) :
  (v*r^4)*(d/r^4)=v*d := by
  field_simp
+ ring
 
 theorem variance (n p q : ℝ) :
  n*(p+q)-n*(p-q)^2=n*(p+q-(p-q)^2) := by ring
@@ -116,3 +117,51 @@ end T361
 #print axioms T361.fourthScale
 #print axioms T361.variance
 #print axioms T361.inputCount
+
+open Filter Topology
+namespace T361
+/-- Once the Laplace integral bound is known, this yields the low-momentum limit. -/
+theorem infrared (F : ℝ → ℝ) (C : ℝ)
+ (h : ∀ z : ℝ, 0 < z → 1 - C * Real.sqrt z ≤ F z / z ∧ F z / z ≤ 1) :
+ Tendsto (fun z => F z / z) (𝓝[>] (0 : ℝ)) (𝓝 1) := by
+ have hs : Tendsto Real.sqrt (𝓝[>] (0 : ℝ)) (𝓝 0) := by
+   simpa only [Real.sqrt_zero] using
+     (Real.continuous_sqrt.continuousWithinAt (x := (0 : ℝ)) (s := Set.Ioi 0)).tendsto
+ have hl : Tendsto (fun z : ℝ => 1 - C * Real.sqrt z) (𝓝[>] (0 : ℝ)) (𝓝 1) := by
+   simpa using (tendsto_const_nhds (x := (1 : ℝ))).sub (hs.const_mul C)
+ exact tendsto_of_tendsto_of_tendsto_of_le_of_le' hl tendsto_const_nhds
+   (eventually_mem_nhdsWithin.mono fun z hz => (h z hz).1)
+   (eventually_mem_nhdsWithin.mono fun z hz => (h z hz).2)
+
+theorem scalarWeight (ξ : ℝ) : 6*(1/6-ξ)=1-6*ξ := by ring
+theorem weylWeight : -6*(2/6-2/4 : ℝ)=1 := by norm_num
+theorem gaugeWeight : 6*(4/6-1-2/6 : ℝ) = -4 := by norm_num
+theorem sm (x n : ℝ) : 4*(1-6*x)+45+n-4*12=1+n-24*x := by ring
+theorem mssm (x : ℝ) : 98*(1-6*x)+61-4*12=111-588*x := by ring
+
+theorem scaleChange (x k m : ℝ) : k*(2*x)^2/m=4*(k*x^2/m) := by ring
+theorem masslessBound (z a G : ℝ) (hz : 0 < z) (ha : 0 < a)
+ (h : 1/a+1/z ≤ G) : a/(a+z) ≤ 1-1/(a*G) := by
+ have hg : 0 < G := lt_of_lt_of_le (by positivity) h
+ field_simp at h ⊢
+ nlinarith
+
+theorem ghost (a z : ℝ) (h : a ≠ 0) (hz : z ≠ 0) (hw : z+4*a ≠ 0) :
+ (z+2*a)^2/(a*z*(z+4*a))=1/a+1/z-1/(z+4*a) := by
+ field_simp
+ ring
+
+theorem finiteTail (a z : ℝ) (ha : 0 < a) (hz : 0 < z) :
+ 1-(z+2*a)^2 / ((z+2*a)^2+z^2) < 1 := by
+ exact sub_lt_self _ (by positivity)
+end T361
+#print axioms T361.infrared
+#print axioms T361.scalarWeight
+#print axioms T361.weylWeight
+#print axioms T361.gaugeWeight
+#print axioms T361.sm
+#print axioms T361.mssm
+#print axioms T361.scaleChange
+#print axioms T361.masslessBound
+#print axioms T361.ghost
+#print axioms T361.finiteTail
