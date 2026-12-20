@@ -112,8 +112,10 @@ theorem sharpen (x y : ℝ) (hx : 0<x) (hy : 0<y) :
  have h : 0 ≤ (1/x+1/y)/2-2/(x+y) := by
    rw [midpoint x y hx hy]
    positivity
- have p : 0 ≤ 6/(x+y) := by positivity
- nlinarith [mul_nonneg h p]
+ have p : 0 ≤ 2/(x+y) := by positivity
+ rw [sq, ← mul_assoc, mul_comm (2:ℝ), mul_assoc]
+ apply mul_le_mul_of_nonneg_left _ h
+ linarith
 theorem coupling (L R f ξ : ℝ) :
  (L-R*f/2)-(1-2*ξ)*(-R/2)*f=L-ξ*R*f := by ring
 theorem mix (L R f a b : ℝ) (h : a+b=1) :
