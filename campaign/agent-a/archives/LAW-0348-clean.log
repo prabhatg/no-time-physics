@@ -1,0 +1,62 @@
+LAW-0348 clean archive replay
+https://github.com/prabhatg/no-time-physics/actions/runs/50577825061/job/156064067241
+Source commit a0992f63b12c77f2116c325a887212c91c386733
+SHA-256 1a873055b2d8ab645f3047c844818b0e71272b69b92dcfb1a9610cc118616789  LAW-0348.zip
+The archive digest and recursive comparison to the study folder passed. The first transfer was truncated at the output limit. The full ZIP was uploaded using chunks and checked against the local blob. After a one-unit last-place discrepancy in the estimated relative error, the comparison uses separate tolerances for displayed uncertainty diagnostics. All decision rules and original trial files are unchanged. Local extraction matched 13 outputs exactly. The raw survey projection was separately reconstructed with hash-checked data. CI uses its archived normal equations.
+Ubuntu 24.04, CPython 3.12, dependencies pinned in requirements.txt, g++ C++17. After loading the v4.19.0 mathlib cache in /tmp/m348
+
+export LEAN_PATH="/tmp/m348/.lake/build/lib/lean:$(echo /tmp/m348/.lake/packages/*/.lake/build/lib/lean | tr ' ' ':')"
+export PATH="$(dirname "$(elan which lean)"):$PATH"
+set -o pipefail
+bash /tmp/check348/LAW-0348/verify.sh
+
+Runner output with timestamps removed
+
+BEGIN348 CLEAN
+Manifest passed
+gates.log exact
+bounds.log exact
+likelihood.log exact
+importance.log exact
+replicates.csv exact
+action.log exact
+experiment.log exact
+geometry.csv exact
+action.csv exact
+records.csv exact
+ranging.csv exact
+ranging.log exact
+triangle.log exact
+totals 16 UNSAT 8 SAT
+'L348.degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L348.detPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L348.boost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L348.shared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L348.causalPrefix' does not depend on any axioms
+'L348.volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L348.fluctuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L348.nested' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L348.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L348.distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L348.twoTips' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L348.signedCycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L348.triangleFloor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L348.colors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L348.stress' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L348.current' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L348.pairWard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L348.improvement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L348.gauge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L348.concentration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L348.pilot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L348.actionPhase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L348.vdvz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L348.spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L348.infrared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L348.bdUpdate' depends on axioms: [propext, Quot.sound]
+'L348.bdLayers' depends on axioms: [propext, Quot.sound]
+'L348.conserving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L348.overlapRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+29 Lean statements passed
+Replay passed
+END348 CLEAN
