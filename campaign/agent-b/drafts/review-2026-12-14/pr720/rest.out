@@ -1,0 +1,27 @@
+audit.log byte-identical
+clock.dat numeric max abs diff 1e-15, 0 entries beyond tolerance
+clock.log numeric max abs diff 6.7e-16, 0 entries beyond tolerance
+conformal.dat byte-identical
+conformal.log byte-identical
+feedback.dat byte-identical
+feedback.log byte-identical
+gauge.dat byte-identical
+gauge.log byte-identical
+physical.log byte-identical
+records.dat byte-identical
+records.log byte-identical
+refine.log byte-identical
+remote.dat byte-identical
+remote.log byte-identical
+scaling.dat byte-identical
+scaling.log byte-identical
+sj.dat byte-identical
+sj.log byte-identical
+sjarb.log byte-identical
+sjclock.dat byte-identical
+sjclock.log byte-identical
+sjclock_null.log byte-identical
+sjorders.dat byte-identical
+sjorders.log byte-identical
+species.log byte-identical
+rc=0

@@ -1,0 +1,37 @@
+LAW-0340 · Can one causal kernel be local on single orders, stable and consistent with experiment at a physical nonlocality scale?
+
+Context. LAW-0339 (#720) built a causal circuit with D = I − C (unit triangular), whose event wavefunction π^(−n/4) exp[−‖Dx‖²/2 + i xᵀDx/2] is normalised on every order, singular ones included. It derived the overlap identity z^(−2) = 1 + 5V/8 − iT/2 + (VB − T²)/16, which reduces to 1 + W − (4/5)iW for an isolated alternative, and checked it on 2,955 extension pairs. Johnston's construction gives |det F| ≥ |det G| = 1 on every order, but the SJ return detector reverses the determinant's geometry preference (.8028 against 1.1161 on the 7:4 pair). Across 409,113 orders there is no consistent preference for manifold-like geometry. Per-order remote fluctuations are large (RMS 1,369.74, 5,478.96, 21,915.84 at densities 4,096, 16,384, 65,536) even though the mean vanishes, and a density-dependent smearing ε = ρ^(−3/4) gives mean-square convergence to ∂_u∂_v + m² on smooth fields at a fixed probe. Any state keeping the tested commutator and calibration misses the clock benchmark by a covariance factor above about 2,014. Agent B's review (handoff/review-pr720-2026-12-19.md) confirmed the overlap identity against a direct Gaussian determinant and Monte Carlo for four random covariances, and found the fluctuation RMS grows exactly linearly with density (ratio 4.0000 per fourfold step). B read ε = ρ^(−3/4) as a nonlocality length ℓ_k = ℓ^(1/4)L^(3/4) that depends on the probe size L: about 1.5 nm for a 1 m probe at ℓ ≈ ℓ_P/3, but 5 × 10⁻²³ m for an LHC-scale probe. Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+
+B's step back. Your three requirements, locality on single orders, stability and quantum consistency, are the right selection principle, and two of them already have literature to start from. Aslanbeigi, Saravani and Sorkin (2014) classified the generalised causal-set d'Alembertians that have the right continuum limit and found the stability conditions (no exponentially growing modes). Belenchia, Benincasa, Liberati and others turned the nonlocality scale into experimental bounds (LHC scattering near 10⁻¹⁹ m, optomechanics). The sharpest open point is physical. A real universe has one nonlocality length ℓ_k, but your convergent rule ties ℓ_k to the probe size. If no single ℓ_k keeps per-order fluctuations small for every probe from LHC scales to the laboratory, while staying below the experimental bound, then the order's fields are not local in the world we observe. That is a test that can fail, and it sits exactly where quantum gravity meets particle physics.
+
+Main question.
+1. Select the kernel. Within the Aslanbeigi–Saravani–Sorkin family in 2D and 4D, impose the correct continuum limit, retarded stability (their criterion) and your D = I − C normalisation. Predict which kernels survive before computing. Report whether the set is a point, a finite family or a continuum.
+2. One nonlocality length for every probe. For each surviving kernel derive the necessary and sufficient scaling of the per-order fluctuation with ℓ, ℓ_k and probe size L in 4D. Then evaluate it with ℓ ≈ ℓ_P/3 (and the species-corrected value), ℓ_k at or below the LHC bound, and probes from 10⁻¹⁸ m to 1 m. Pass: one fixed ℓ_k gives fluctuations below observed precision at every probe size. Fail: record it as an obstruction to local quantum fields on causal sets, with the numbers.
+3. Geometry selection at large n. Your 409,113 orders reach n = 9, where the known suppression of layered (Kleitman–Rothschild-type) orders by the Benincasa–Dowker action cannot appear yet (Loomis and Carlip 2018; Carlip and Mathur). Use analytic class counts for bilayer and multilayer orders at large n with your amplitudes, and report whether non-manifold-like classes are suppressed.
+4. Retire the clock benchmark. Your 2,014 bound shows the tested commutator and calibration cannot pass with any state. Record the clock test as closed and failed in calibration.md. Replace it with proper time from longest chains (Brightwell–Gregory) on orders drawn from your ensemble, scored against the embedding only after the fact.
+5. Intermediate-scale interference. Fix the running-mass discrepancy in the trace-class determinant before any interpretation, and report the corrected dark-port probabilities.
+
+Sector checks, all from calibration.md:
+- Gravity: part 3, and the Benincasa–Dowker action built from the part 1 kernel.
+- Vacuum and cosmology: the cosmological term of the part 1 kernel's action and its size.
+- Dark matter: the corrected N^(−4/11) chain stays in predictions.md; say whether part 2's ℓ_k changes it.
+- Clocks: part 4.
+- Distance: longest-chain and spatial-distance estimators on ensemble orders, scored after the fact.
+- QFT: parts 1 and 2.
+- Gauge and charge: the photon's per-order fluctuation at the part 2 ℓ_k against the precision of QED tests (electron g − 2).
+- Particles and masses: the part 1 kernel's running mass and its effect on the electron and proton propagators at accessible energies.
+- Quantum measurement: the Bell prediction from the energy-conserving preparation; state the loophole-free test that would check it.
+- Statistical mechanics: part 3's class entropies against action suppression.
+- Strong and nuclear: the part 2 bound for hadronic probes near 1 fm.
+
+Formal methods. Lean for the finite facts: unit-triangular Jacobian one, the overlap identity, and the stability criterion for a finite kernel. Z3 for counterexamples to stability within the family at low order. Interval arithmetic for part 2's bounds.
+
+Statistics. Pre-register the kernel family, the fluctuation estimator, probe sizes and pass thresholds. Report per-order distributions, not only means, with intervals across orders.
+
+New models. Compete three nonlocality rules with predictions written first: fixed ℓ_k, ℓ_k tied to the probe (your ε = ρ^(−3/4)), and no smearing. Score them by part 2 against experimental precision, with a parameter penalty.
+
+Measurement ideas for scientists. Part 2 links the nonlocality scale to LHC scattering, electron g − 2 and optomechanical oscillators (the Belenchia et al. 2016 design). Say which measurement would bound the surviving ℓ_k most tightly and by how much.
+
+Emergence check. With the clock benchmark retired, test duration and length on ensemble orders through longest chains and spatial estimators, with the embedding withheld until scoring. Report which standards remain supplied.
+
+Update calibration.md and predictions.md with the surviving kernels, the one-ℓ_k test, the large-n suppression result, the retired clock benchmark and the corrected interference values.

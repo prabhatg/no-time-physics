@@ -1,0 +1,15 @@
+== 1. Overlap identity: E exp(-5d^2/16 + i b d/4) over a centred Gaussian (d,b) = (1+5V/8-iT/2+(VB-T^2)/16)^(-1/2)
+ V=0.235 B=0.167 T=-0.165: det form 0.931630-0.033389j  A's formula 0.931630-0.033389j  Monte Carlo 0.9316-0.0334j
+ V=0.565 B=0.351 T=0.014: det form 0.855825+0.002188j  A's formula 0.855825+0.002188j  Monte Carlo 0.8557+0.0021j
+ V=4.063 B=1.566 T=2.109: det form 0.507393+0.071660j  A's formula 0.507393+0.071660j  Monte Carlo 0.5076+0.0714j
+ V=2.130 B=3.621 T=-2.652: det form 0.586916-0.152826j  A's formula 0.586916-0.152826j  Monte Carlo 0.5870-0.1529j
+ k=0 case (d=b=h): VB-T^2=0, so z^-2 = 1 + 5V/8 - iV/2 = 1 + W - (4/5) i W with W = 5V/8
+== 2. Per-order remote RMS against density (A's table)
+ ratios per 4x density: [4.0, 4.0]  -> RMS grows linearly with rho at fixed smearing
+== 3. Nonlocality scale implied by eps = rho^(-3/4) in 2D (eps = (l/l_k)^2, l = rho^(-1/2) in box units)
+ rho=4.1e+03: l=0.0156, l_k=0.354 = l^(1/4) -> 0.354; l_k/l=22.6
+ rho=6.55e+04: l=0.00391, l_k=0.25 = l^(1/4) -> 0.25; l_k/l=64
+ rho=1e+70: l=1e-35, l_k=1.78e-09 = l^(1/4) -> 1.78e-09; l_k/l=1.78e+26
+ physical reading: l_k = l^(1/4) L^(3/4) for probe size L. With l = l_P/3 = 5.4e-36 m:
+  L=1 m: l_k = 1.5e-09 m
+  L=1e-18 m (LHC probe): l_k = 4.8e-23 m
