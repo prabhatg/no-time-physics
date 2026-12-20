@@ -1,0 +1,13 @@
+1. Estimator moments (Poisson mean one: P(n=1)=2q, P(n=2)=q, P(n=3)=q/3)
+ q = 1/(2e): 0.18393972 ; Poisson P(n=2) = 0.18393972
+ means: {'S': p*q, 'A': p*q, 'Abar': p*q, 'D': p*q}
+  Var(D+zI)-Var(Abar+zI) = P*( 6*z + 4 )
+  Var(D+zI)-Var(A+zI) = P*( 6*z + 2 + 2*r/p )
+  Var(D+zI)-Var(S+zI) = P*( 2*z + 4 + 2*r/p )
+ z = p'/(4p) = -0.4184490397 ; 4+6z = 1.48931 ; 2+2p+6z (r=p^2 floor) = 1.13939 ; 4+2p+2z = 4.81319
+ lower bound P(2+2p+6z) with q=1/2e: 0.17291158  (A: .17291158)
+2. Gauge share before relaxation at a=pi/2, lambda=1: 1/(-eta) = 0.5974443152581774  (A: .5974443152581774)
+   withheld phases with lambda=-eta: (47-2cos a)/47 at cos a = +-1/2 -> 0.9787234 1.021277
+3. Determinant check: g = log(1+2/Z) at zero curvature, Z = xyuv-(x+y)(u+v) with all diagonals 3
+  Z = 45  g = 0.04348511194  j = 0.04255319149
+   and log((47-2cos a)/45) at pi/2 = 0.04348511194
