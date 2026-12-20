@@ -295,6 +295,59 @@ theorem shearBudget (p : Pole) :
   constructor
   · nlinarith [mul_nonneg (sub_nonneg.mpr p.slow) p.tensor]
   · linarith [opticalBudget p,p.vector]
+-- No assumption of silent spherical sources in this section.
+structure Mode where
+  A : ℝ
+  B : ℝ
+  C : ℝ
+  D : ℝ
+  E : ℝ
+  w : ℝ
+  slow : w ≤ 1
+  speed : 0 < w
+  tensor : 0 ≤ E
+  vector : 0 ≤ D+2*w*E
+  positive : ∀ a s : ℝ, 0 ≤
+    (A+w^2*E/2*(-1)+w*(D+2*w*E))*a^2+2*(B-w*E/2)*a*s+(C+E/2)*s^2
+
+def Mode.g (p : Mode) := angular p.A p.B p.C p.D p.E 1
+def Mode.m (p : Mode) := p.C+p.E/2
+def Mode.h (p : Mode) := p.B-p.w*p.E/2+p.m
+def Mode.loss (p : Mode) := (1-p.w)*p.E/2+(p.D+2*p.w*p.E)
+
+theorem lossPositive (p : Mode) : 0 ≤ p.loss :=
+  add_nonneg (div_nonneg (mul_nonneg (sub_nonneg.mpr p.slow) p.tensor) (by norm_num)) p.vector
+
+theorem shiftedPSD (p : Mode) (x y : ℝ) :
+    0 ≤ p.g*x^2+2*p.h*x*y+p.m*y^2 := by
+  have ha := p.positive x (x+y)
+  have hb := mul_nonneg (mul_nonneg (sub_nonneg.mpr p.slow) (lossPositive p)) (sq_nonneg x)
+  unfold Mode.loss at hb
+  unfold Mode.g angular Mode.h Mode.m
+  linarith
+
+theorem lossEq (p : Mode) :
+    p.loss = p.g+(p.B-p.A)+2*p.m-3*p.h := by
+  unfold Mode.loss Mode.g angular Mode.h Mode.m
+  ring
+
+theorem robust {ι : Type} (s : Finset ι) (p : ι → Mode) :
+    ((∑ i ∈ s, (p i).g) + (∑ i ∈ s, ((p i).B-(p i).A)) +
+     2*(∑ i ∈ s, (p i).m) - (∑ i ∈ s, (p i).loss))^2 ≤
+     9*(∑ i ∈ s, (p i).g)*(∑ i ∈ s, (p i).m) := by
+  have sumEq : (∑ i ∈ s, (p i).loss) =
+      (∑ i ∈ s, (p i).g)+(∑ i ∈ s, ((p i).B-(p i).A))+
+      2*(∑ i ∈ s, (p i).m)-3*(∑ i ∈ s, (p i).h) := by
+    simp only [lossEq, Finset.sum_sub_distrib, Finset.sum_add_distrib, Finset.mul_sum]
+  have ps : ∀ a b : ℝ, 0 ≤ (∑ i ∈ s, (p i).g)*a^2+
+      2*(∑ i ∈ s, (p i).h)*a*b+(∑ i ∈ s, (p i).m)*b^2 := by
+    intro a b
+    simp only [Finset.mul_sum, Finset.sum_mul, ← Finset.sum_add_distrib]
+    exact Finset.sum_nonneg (fun i _ => shiftedPSD (p i) a b)
+  have h := determinant (∑ i ∈ s, (p i).g) (∑ i ∈ s, (p i).h) (∑ i ∈ s, (p i).m)
+    (by simpa using ps 1 0) (by simpa using ps 0 1) ps
+  rw [sumEq]
+  nlinarith
 end W368
 #print axioms W368.nullSplit
 #print axioms W368.basisExpansion
@@ -340,3 +393,7 @@ end W368
 #print axioms W368.opticalIdentity
 #print axioms W368.opticalPositive
 #print axioms W368.shearBudget
+#print axioms W368.lossPositive
+#print axioms W368.shiftedPSD
+#print axioms W368.lossEq
+#print axioms W368.robust
