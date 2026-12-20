@@ -351,3 +351,15 @@ At LAW-0320 the nonlocal length proposed in #681 was uncalibrated. LAW-0321 sets
 |Scoped exclusion|Calibrated flat vacuum reproduces all six array readings.|[No such flat geometry](studies/LAW-0350/array.md). A signed-scalar gain range of two plus separate clock scaling restores the replica.|
 |Rejected extrapolation|A global constant-H empty history explains survey distances.|[Data](studies/LAW-0350/data.md) give Δχ²=15248.29. Passive sampling on the reference history ties. Model 2 grid best relative .007076 with penalized loss 13.902.|
 |No new observed departure|The common mechanism fixes masses, dark matter, G and vacuum energy.|[Parameter count](studies/LAW-0350/candidate.md) retains independent inputs. Historical scalar, skew, flux and tail claims stay scoped.|
+
+## [LAW-0351](studies/LAW-0351/README.md) · Transfer a scalar calibration
+
+|Status|Forecast or discriminator|Evidence and scope|
+|---|---|---|
+|Failed|A stable entropy slope 1/36 fixes ℓ/ℓP=1/3.|[Independent cuts](studies/LAW-0351/scale.md) give −.3544 to +.1559 at 1,024 sites for four scalar copies. No physical Maxwell slope.|
+|Conditional|One exponent links slip, drift, growth and GW propagation. A universal Planck ratio would give count ratio R⁻⁴.|[Survey](studies/LAW-0351/gravity.md) selects zero. Cassini endpoint costs .00149 in profiled χ² at fixed luminosity and implies −33.38 ppm in counts at z=1 under the extra postulate.|
+|Conditional|Recoil and scattering give 3/8 across mass changes.|[Ion](studies/LAW-0351/matter.md) passes exactly. Finite momentum, nuclear structure and universal rescaling limit the inference.|
+|Rejected generalization|The density history fixes a scalar monopole.|[Independent stress rival](studies/LAW-0351/probes.log) removes the wave despite conserved energy and flux.|
+|Conditional|b₅=30H²+36v for the specified neutral operator.|[Four settings](studies/LAW-0351/channels.csv) pass. All leading terms admit an affine variance alias. 4c₃−3b₃²/5=H⁴+20κ₄ tests it with monitored switching.|
+|Scoped|Two disjoint gain equalities exclude the signed flat array with spread ≤2.|[Z3](studies/LAW-0351/gates.log) retains a larger-spread determinant witness. Universal phase alone ties.|
+|Mixed|Open-interval populations separate curved cases from pair-matched flat means.|[Results](studies/LAW-0351/dimension.log) give 264 and 341 of 512 single comparisons at n=256. [Ranging](studies/LAW-0351/transfer.log) needs external curvature and many more events.|

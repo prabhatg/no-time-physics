@@ -1,8 +1,8 @@
-name: LAW-0351 trace proof
+name: LAW-0351 clean replay
 on:
   push:
     branches: ['agent-a/law-0351-trace']
-    paths: ['campaign/agent-a/studies/LAW-0351/Trace.lean', '.github/workflows/law-0351-check.yml']
+    paths: ['campaign/agent-a/archives/LAW-0351.zip', '.github/workflows/law-0351-check.yml']
 permissions:
   contents: read
 jobs:
@@ -17,14 +17,20 @@ jobs:
           sparse-checkout: |
             /campaign/agent-a/archives/LAW-0351.*
             /campaign/agent-a/studies/LAW-0351/
-      - name: Check order and response
+      - name: Verify the archive and run all checks
         run: |
+          cd campaign/agent-a/archives
+          sha256sum -c LAW-0351.sha256
+          unzip -q LAW-0351.zip -d /tmp/check
+          diff -qr /tmp/check/LAW-0351 ../studies/LAW-0351
+          python3 -m venv /tmp/py351
+          source /tmp/py351/bin/activate
+          python -m pip install -q -r /tmp/check/LAW-0351/requirements.txt
           sudo apt-get update -qq
           sudo apt-get install -y elan
           git clone --depth=1 --branch v4.19.0 https://github.com/leanprover-community/mathlib4.git /tmp/m351
-          cp campaign/agent-a/studies/LAW-0351/*.lean /tmp/m351/
           cd /tmp/m351
           lake exe cache get
-          echo 'BEGIN351 LEAN'
-          lake env lean Trace.lean
-          echo 'END351 LEAN'
+          echo 'BEGIN351 CLEAN'
+          lake env bash /tmp/check/LAW-0351/verify.sh
+          echo 'END351 CLEAN'
