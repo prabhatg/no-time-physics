@@ -36,3 +36,21 @@ for r,q in ((.125,1),(.125,.64),(.25,1)):
     fixed=sqrt(.25-sqrt(u/q))
     print('radius, local density ratio, blind radius, corrected',r,q,est,fixed)
     assert abs(fixed-r)<1e-12
+# Exploratory determinant audit. Compare an identical observed Gaussian sector
+# before and after the auxiliary factor, with no change of probe coupling.
+for b in (1.,13/12):
+    worst=0
+    for z in np.logspace(-5,5,41):
+        K=np.array([[b,-b],[-b,z+b]]) # y, phi
+        F=b*z/(z+b)
+        G=1/z+1/b
+        errs=[abs(1-np.linalg.inv(K)[0,0]/G),abs(1-np.linalg.det(K)/(z*b)),
+              abs(log(F/b)+log(z+b)-log(z))]
+        worst=max(worst,*errs)
+    assert worst<1e-9
+    print('Schur test, b, 41 modes, relative and log errors below 1e-9',b)
+# Exact integration of normalized log at auxiliary-restored determinant
+for Rcut in [10,100,1000]:
+    marginal=52*integ(Rcut,1)-48*integ(Rcut,13/12)
+    restored=4*Rcut*(1-log(Rcut))
+    print('R, marginal, full sharp spectral integral in same reference units',Rcut,round(marginal,7),round(restored,7))

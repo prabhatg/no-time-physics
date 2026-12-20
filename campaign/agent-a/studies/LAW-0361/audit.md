@@ -14,7 +14,7 @@ Independent reviewers within the same project received the stated mechanisms and
 |[Gauge plan](colorplan.md), rails, phases and singlet traces|[Color](color.md) tests orientation at two settings. One fails the error allowance. Neither establishes confinement or dynamical gauge flux. The report records an orientation control correction.|
 |Positive-axis integral and proposed tail estimate|[Interval evaluator](moment.md) and separate signed and positive integrals agree. Numerical precision is resolved. Continuation, ghost and curvature prescriptions remain assumptions.|
 |Generalized rational path with a single candidate scale|[Physical reviewer](links.md) found a finite-density instability and certified two roots after numerical search. The rational continuum requires separate scales in this construction. Scope-limiting.|
-|Main author, all information|[Gravity](gravity.md) exhibits a continuous curved completion at identical flat calibration. [Transfer](transfer.py) exhibits background phase freedom. A cross-sector cancellation is mathematically possible at tuned relative contact. Physical normalization remains open.|
+|Main author, all information|[Gravity](gravity.md) exhibits a continuous curved completion at identical flat calibration. [Transfer](transfer.py) exhibits background phase freedom. A cross-sector cancellation is mathematically possible at tuned relative contact. The auxiliary-field test added after the initial replay invalidates uniqueness even at fixed Gaussian source response. Physical normalization remains open.|
 
 ## Theorem and parameter ledger
 
