@@ -1,0 +1,19 @@
+1. Uniform-ring vacuum constant
+ (6/pi^2)(31/32)zeta(5) = 0.61067721986  93 zeta5/(16 pi^2) = 0.61067721986
+  F_3 = 1.233970274  / (2n sin(pi/2n))^4 = 0.01523420091
+  F_4 = 0.8674497693  / (2n sin(pi/2n))^4 = 0.009874741728
+  F_10 = 0.6424184543  / (2n sin(pi/2n))^4 = 0.006704528791
+  F_100 = 0.6109814545  / (2n sin(pi/2n))^4 = 0.006273356619
+ limit 93 zeta5/(16 pi^6) = 0.006269201502
+ m0 bound = 7.9614 meV ; L bound = 77.866 um ; Yukawa range hbar c/m0 = 24.79 um
+ n=3: 6.377 meV, L = 92.84 um
+ rho_L^(1/4) = 2.24 meV
+2. Shift dependence of uncentered Poisson action noise
+ Var(sum over Poisson count of X+d) = d**2*nu + 2*d*m*nu + nu*q ; minus d -> -d: 4*d*m*nu
+ 0.685/0.02 = 34.25 sigma
+3. Noise kernel of a conserved, Lorentz-invariant stress: T00 component
+ P_00 = eta_00 - k_0k_0/k^2 = q**2/(k0**2 - q**2)  -> <T00 T00>(k) ~ q^4 x Pi(k^2), vanishing as q^4
+ smeared variance scales as L^-8 (scale-free Pi), so delta rho ~ 1/L^4
+ rho G^2 from conserved noise ~ (H t_P)^4 = 1.9230665917511237e-244 ; Sorkin white noise ~ (H t_P)^2 = 1.3867467655455786e-122 ; observed 1.13e-123
+ a white contact term eta^{mu nu}eta^{rho sigma}delta(x-y) has k_mu eta^{mu nu} != 0: not conserved
+4. alpha for SM+3 massless sharp cut: |V*|/(C* sqrt v0), V*=-34, C*=4, v0=.12308034: 24.228
