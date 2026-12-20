@@ -1,0 +1,15 @@
+r n q bound gridMax pass .95 2 [0.52409994 +/- 4.78e-9] [61.5378060 +/- 4.32e-9] 0.06788765 False
+r n q bound gridMax pass .95 8 [0.52409994 +/- 4.78e-9] [0.157566898 +/- 1.65e-10] 0.00054062742 False
+r n q bound gridMax pass .95 32 [0.52409994 +/- 4.78e-9] [2.76452154e-8 +/- 1.38e-17] 4.007914e-11 True
+r n q bound gridMax pass .95 128 [0.52409994 +/- 4.78e-9] [3.20165781e-35 +/- 3.24e-44] <1e-11 True
+r n q bound gridMax pass .95 512 [0.52409994 +/- 4.78e-9] [5.75963107e-143 +/- 3.30e-152] <1e-11 True
+r n q bound gridMax pass .99 2 [0.75274490 +/- 4.00e-9] [977868.937 +/- 3.40e-4] 0.38738749 False
+r n q bound gridMax pass .99 8 [0.75274490 +/- 4.00e-9] [126.330949 +/- 2.66e-7] 0.030685923 False
+r n q bound gridMax pass .99 32 [0.75274490 +/- 4.00e-9] [0.0114804695 +/- 2.63e-11] 1.626901e-05 False
+r n q bound gridMax pass .99 128 [0.75274490 +/- 4.00e-9] [1.64661960e-14 +/- 3.36e-23] <1e-11 True
+r n q bound gridMax pass .99 512 [0.75274490 +/- 4.00e-9] [7.06899579e-62 +/- 1.85e-71] <1e-11 True
+r n q bound gridMax pass .9999 2 [0.97211084 +/- 1.69e-9] [2.92609701e+20 +/- 4.18e+11] 7.4810687 False
+r n q bound gridMax pass .9999 8 [0.97211084 +/- 1.69e-9] [3.99746625e+19 +/- 6.09e+9] 2.8995957 False
+r n q bound gridMax pass .9999 32 [0.97211084 +/- 1.69e-9] [1.53662749e+16 +/- 2.60e+7] 0.74899326 False
+r n q bound gridMax pass .9999 128 [0.97211084 +/- 1.69e-9] [202513.447 +/- 4.24e-4] 0.02567706 False
+r n q bound gridMax pass .9999 512 [0.97211084 +/- 1.69e-9] [0.00223685374 +/- 7.74e-13] 2.4021432e-07 True
