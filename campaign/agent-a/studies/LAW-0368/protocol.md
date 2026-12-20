@@ -1,0 +1,21 @@
+# LAW-0368 · Can two spherical drives determine how light gravitates?
+
+[LAW-0367 handoff](../../LAW-0367-handoff.md) · [Physical protocol](physicalplan.md) · [Clock and spatial protocol](countplan.md) · [Rival protocol](rivalplan.md)
+
+Latest posted Agent B review at design is [#775](https://github.com/prabhatg/no-time-physics/pull/775). Recheck #776 before release. The physical reviewer suggested a spherical stress F. This protocol adds an independent spherical shear stress H. Analytic forecasts below precede primary code and scoring. They are consistency tests with known GR answers. The independent tests have separate freezes.
+
+## Generator and controls
+
+Take a positive canonical wave field with action density $(\dot\phi^2-|\nabla\phi|^2)/(8\pi G)$, retarded boundary and universal metric for matter $ds^2=-e^{-2\phi}dt^2+e^{2\phi}d\mathbf{x}^2$. This imports a clock, Euclidean space, units c=1, preferred slicing and the reciprocal exponents. It changes signal times. Compare flat recording, conformal recording from 0367, and linearized Einstein gravity. Test the exterior of a ball of radius 1, mass parameter μ=GM, with potential zero at infinity. Fix scale by the static slope at 3. The small source, fixed-coordinate tips and proper four-volume event density use the 0367 convention. Test R=3,6 and v=0,1/2. Predict both moving slopes match the GR first variations within 1e−8 and the fixed-cone rival misses by >30%. At fixed areal radii 3 and 6 predict the radar derivative positive for the candidate, negative for the rival. At fixed proper spacing predict degeneracy. Test a fixed radial pair with travel budget 3.01 at μ=0,.02. Predict changed reachability in the static matter sector. Check the front of the full coupled theory separately. Compare geodetic and current-induced precession with the published Gravity Probe B summaries, no refit, assume stationary Earth in the preferred frame, standard spin transport and no extra torque. This already-known comparison is a diagnostic, use 3 quoted errors as a rejection cut for each component separately.
+
+## Pole reconstruction
+
+Let energy a, spatial trace s, current j and spatial stress U denote the components of a conserved symmetric stress at spatial wave vector along z. Exchange shares one retarded unit-speed massless denominator with a constant parity-even isotropic quadratic numerator
+$$
+ Q=Aa^2+2Bas+Cs^2+D|j|^2+E\,U:U.
+$$
+Take A=B=1/2 from the Newtonian and static light response. No independent assumption of boost symmetry. For null transfer write t for transverse stress trace. Check two conserved spherical drives at a fixed nonzero frequency. One is the F of the physical review, with (a,t) proportional to (1,2). The second adds $(\partial_i\partial_j-\delta_{ij}\Delta)H$ to stress alone, giving independent (0,1). Include the sum as a check. Test if zero radiative weight for both plus positivity forces C,D,E to the GR values, and if a third reading can reconstruct D without measuring a moving source. Remove positivity, one drive, common denominator, or constant numerator. Demand counterexamples or a conditional proof. Test static transverse beams at six azimuths spaced π/3. Predict that no passive same-observable susceptibility pole can match all entries with maximum absolute error below 2. Require signed current and shear controls. Check general implications in Lean and alternate exact witnesses in Z3. Forecast no unique microscopic action.
+
+## Cross-sector transfer
+
+A constant patch at φ=0,.05 supplies the common laboratory. Compare scalar rest and finite momentum, massless gauge energy, two-body nonrelativistic Coulomb binding, externally fixed and freely equilibrated box modes and thermal radiation plus support. Fix intrinsic masses 1,2, α=1/10, ℏ=1, unit proper momentum. Check rest and relaxed transition redshift within 1e−10 in the effective equations. Hold coordinate wavelength fixed as an attack. Compare free and phase-locked action units across two transitions, allow a 1% ℏ mismatch as a rival without changing energy calibration. Test dark dust and constant vacuum as distinct stresses and retain the 22-input reference. No new microscopic spectrum, abundance or binding law is assumed derived. All numerical cases deterministic except the separately frozen count experiment.
