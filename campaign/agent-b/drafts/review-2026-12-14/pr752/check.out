@@ -1,0 +1,12 @@
+1. Cube difference distance density and the gate response
+ p = 781/840 - pi/30 = 0.825042149642  p' = -29/21  eta = -1.67379615884  eta/3 = -0.557932052947
+ Monte Carlo spacelike fraction 0.82465 (exact 0.82504 )
+2. Moment identity: integrate by parts on compact test data (2D, axis i=1)
+ lhs - rhs = 0
+ von Laue check: for conserved compact data every integral of T^mu_nu vanishes, so a nonzero matter value needs a second sector
+3. Interaction matching constant
+ mean x(log x - 1) difference /16pi^2 = -0.002209005053  A's Delta = -0.002209005053
+4. Exponent offsets in stress.log are fixed by differencing
+   1.0
+   1.0
+5. Near-null onset scaling N^-1/4 vs N^-1/2 from 65,536 to 262,144 events: 0.7071 vs 0.5
