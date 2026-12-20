@@ -1,0 +1,15 @@
+cap 0.05 -0.001600163466 OK
+cap 0.2 -0.001308444444 OK
+cap 0.6 0.0003602962963 OK
+cap 0.75 0.0007259227611 OK
+cap 0.9 0.0005453483796 OK
+cap 0.95 0.0003204289822 OK
+depth sharp slab sharp_pass slab_pass agreement_1e-5
+1 -0.13695 -0.02034 false false true
+2 -0.15847 -0.35974 false false true
+4 1.33771 0.73705 false false true
+8 1.06317 0.94001 false false true
+16 1.01489 0.98529 false false true
+32 1.00367 0.99634 true true true
+64 1.00091 0.99909 true true true
+128 1.00023 0.99977 true true true

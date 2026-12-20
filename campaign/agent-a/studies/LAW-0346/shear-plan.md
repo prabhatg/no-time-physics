@@ -1,0 +1,5 @@
+# Protocol recovery after workspace loss
+
+The initial forecast tested the four-layer mean action in volume-preserving homogeneous Bianchi I shear, t from −30 through 0,3,5,10,30, μ=.1 and .3, d=(1,1,−2), ε=±.12,±.17. Predict an opposite sign to the Einstein action in the leading pair term. Test the full kernel by cone bounds, ordered-triple factorization and a quadratic remainder bound. Only a strictly positive lower bound on the change of weighted pair measure counts. Include constant anisotropy as a null. Endpoint shapes differ, so there is no stability verdict.
+
+After three inconclusive bounds, refine the remainder by the interval duration and the integrated deficits of the two cones. Retain both estimates on the original 40 cases. The original Python/Arb run, numerical angular controls and pre-score files became inaccessible. This is a reconstruction. The replacement JavaScript evaluator checks the finite inequalities in floating point. It omits the numerical angular controls and does not supply interval arithmetic.

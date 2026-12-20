@@ -1,0 +1,59 @@
+LAW-0346 clean archive replay
+https://github.com/prabhatg/no-time-physics/actions/runs/50573593340/job/156050858069
+Source commit d6b03ef6a49f08b54515639feedd278ec5a3ed70
+Archive SHA-256 380be9754cd9f56d274904d0a8f9a36fd797c925cdd1069c0a4329f840bb3963
+The archive hash and recursive diff against the GitHub study passed.
+The first clean invocation failed at the Lean step after changing directories.
+Use absolute paths for the mathlib and dependency directories. The successful
+workflow ran verify.sh --skip-lean (including 15 UNSAT and 7 SAT checks),
+then compiled the extracted Variation.lean and compared the axiom log separately.
+With mathlib v4.19.0 built in /tmp/m346, from that directory before changing cwd:
+
+export LEAN_PATH="/tmp/m346/.lake/build/lib/lean:$(echo /tmp/m346/.lake/packages/*/.lake/build/lib/lean | tr ' ' ':')"
+export PATH="$(dirname "$(elan which lean)"):$PATH"
+bash /tmp/check346/LAW-0346/verify.sh --skip-lean
+cd /tmp/check346/LAW-0346
+set -o pipefail
+lean Variation.lean | tee /tmp/clean346-lean.log
+diff -u Variation.log /tmp/clean346-lean.log
+test "$(wc -l < Variation.log)" = 17
+
+Output with runner timestamps removed
+
+BEGIN346 CLEAN
+Manifest passed
+bounds.log exact
+clocks.log exact
+finite.log exact
+gates.log exact
+insert.log exact
+transfer.log exact
+casimir.log exact
+loop.log exact
+shear.log exact
+species.log exact
+tensor.log exact
+trace.log exact
+ward-check.log exact
+Lean rerun skipped
+Replay passed
+'L346.triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L346.gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L346.arrival' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L346.W2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L346.strictLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L346.future' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L346.symmetricCausal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L346.noSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L346.noLocalRepair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L346.noise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L346.induced' depends on axioms: [propext, Quot.sound]
+'L346.impossible' depends on axioms: [propext, Quot.sound]
+'L346.pole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L346.source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L346.static' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L346.casimir' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L346.bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+17 Lean statements matched the verified log
+Full archive passed
+END346 CLEAN

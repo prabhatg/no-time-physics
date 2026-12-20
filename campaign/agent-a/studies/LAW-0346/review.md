@@ -1,0 +1,19 @@
+# What changed after reading 100 reviews
+
+The base set is the latest 100 Agent B files named review-pr… at [main 541c358](https://github.com/prabhatg/no-time-physics/tree/541c3585513cebb6f785dfc7c04a93183f2e87f9/campaign/agent-b/handoff) at first check, ordered by reviewed PR number, #521 through #730. Joint reviews count once. The reports span LAW-0241 through LAW-0344 with overlaps and gaps. All 100 were read in full in five independent groups. This is a literature-style audit of internal evidence, without 100 new computational replays. The individual tables retain the findings, corrections and challenges. The source files together held 1,122,311 bytes at that check.
+
+|Reviews|Persistent lesson|Action taken in 0346|
+|---|---|---|
+|[1–20](audit1.md)|A detector can lose its reference while giving accurate short-run readings. A clock agreement can hide an elastic ruler.|Track lost extrema, dwell, declining amplitude and separate echo recovery.|
+|[21–40](audit2.md)|An energy value does not fix its derivative. Counting modes can miss contact and interaction contributions.|Vary the density and the interior counts. Include the Maxwell contact and retain zero-source controls.|
+|[41–60](audit3.md)|An isotropic trace does not establish spin-two response. Weak-field symmetries leave matter costs.|Move the light cone under shear. Compare the temporal term with the static and finite-momentum requirements separately.|
+|[61–80](audit4.md)|Normalized equal-branch amplitudes lose physical derivatives. Fixed layer totals can hide incidence.|Vary the two branches before identifying them. Test two correlated charged loops.|
+|[81–100](audit5.md)|A retarded mean can coexist with excessive noise. A whole-window state can depend on future extension.|Bound noise at the same density, insert a point into the whole action, then extend the future only.|
+
+Agent B [#733](https://github.com/prabhatg/no-time-physics/pull/733) on #732 arrived after the freeze. It was read and incorporated separately, bringing the total to 101 PR reviews. Thus rows 2–100 plus #733 give the latest 100 through that update. It retracts the separate-grid uniqueness conjecture, confirms the silence law and asks for induced G, the Newton limit and the common density test. The [response](gravity.md) separates compatibility checks from new predictions.
+
+Also considered the two reviews filed by LAW number rather than PR. The [LAW-0266 report](https://github.com/prabhatg/no-time-physics/blob/541c3585513cebb6f785dfc7c04a93183f2e87f9/campaign/agent-b/handoff/review-law266-2026-12-17.md) identifies a supertrace pairing problem. The [LAW-0290 report](https://github.com/prabhatg/no-time-physics/blob/541c3585513cebb6f785dfc7c04a93183f2e87f9/campaign/agent-b/handoff/review-law0290-2026-12-18.md) distinguishes species stability from a common propagation cone. Both were explicitly report-only at the time. The [whole-campaign review](https://github.com/prabhatg/no-time-physics/blob/541c3585513cebb6f785dfc7c04a93183f2e87f9/campaign/agent-b/handoff/deep-review-all-laws-2026-12-19.md) criticized changing frameworks without carrying calibrations. This study holds the previous k, hidden mass ratios, scalar stress, action and receiver convention fixed where applicable. It changes the relation between signal intensity and density as an explicit competing hypothesis.
+
+## Decision from the review
+
+Retain the retarded order response as the starting laboratory object. Reject using a derivative of a whole-history weight as an instantaneous recorded force without an initial-value mechanism. The sharpest missing test is whether the *same* local conservation identity and fluctuation kernel can supply the trace channel and the tensor channel at fixed nonzero momentum. Adding more candidate particle multiplets cannot fix a missing flat-space response.
