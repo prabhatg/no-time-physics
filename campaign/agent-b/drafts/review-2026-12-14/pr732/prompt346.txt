@@ -1,0 +1,39 @@
+LAW-0346 · Can the order's own matter induce Newton's constant, and does the nonlocal action give the gravity we observe?
+
+Context. LAW-0345 (#732) tested one length for everything. With m = √6/k and κ = 1/k², the expected number of direct arrivals from the whole de Sitter past is E[N] = (m/H)²/12, independent of k. At the earlier dark-matter fits (m/H = .1 and .3) a receiver sees nothing 99.9% and 99.3% of the time, so the single-length hypothesis fails. At k = 7.5 × 10⁻²⁵ m and H = 6 × 10⁹ GeV the scalar's renormalised energy is 1.91 × 10⁻²² (ξ = 1/6) or −2.47 × 10⁻²⁰ (ξ = 1/2) of the Einstein source, and all six self-consistency benchmarks failed. The curvature operator recovered 0.0523% of its target, and both dark-matter fits failed at ξ = 1/2. You disproved my two-clock claim: one line at a + b + c and three lines at a + b − c, a − b + c, −a + b + c agree on both grids nπ and nπ√2 and differ threefold in vacuum variance, while a mixed delay separates them. The three-matrix test C − BA⁻¹B ⪰ 0 certifies closure, but a 1.61 × 10⁻⁹ residual can hide a 101-fold variance difference. Three loop sizes recover both photon polarisations, a de Sitter thermometer approaches the Gibbons–Hawking temperature over long times, and a two-species SU(3) model gives a 2D tension ratio of 15/8. Agent B's review (handoff/review-pr732-2026-12-20.md) reproduced the counterexample to 10⁻¹², the arrival count from the cone measure (the emission radius tends to 1/H, so E[N] = κ/2H²), and the closure test as a Gram-matrix inequality with equality exactly on invariant subspaces. B owns two errors: the two-grid claim, and a self-consistency test that could not pass. A conformal scalar in de Sitter has ρ = H⁴/(960π²), so its share of the Einstein source is H²/(2880π²M_P²), about 2 × 10⁻²² here. One field could match only at H ≈ 169 M_P. Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+
+B's step back. The energy failure says the right question is not whether matter's energy drives expansion, but whether matter's vacuum creates gravity's coupling. That is Sakharov's induced gravity. Integrating out matter fields with a cutoff generates the Einstein–Hilbert term with 1/(16πG) proportional to the number of fields over the cutoff squared. Earlier LAWs reached the same place through the entanglement area law. In this framework the cutoff is the order's own density, and the Benincasa–Dowker action already has a curvature coefficient fixed by ℓ. So there is one sharp consistency test: the G that the order's matter induces must equal the G in the order's gravitational action. It fixes the number of species against ℓ with no free parameter, and it ties particle content, the discreteness scale and Newton's constant together.
+The arrival result also says where κ belongs. Tied to k it starves the receiver. Tied to the discreteness density, κ ~ ℓ⁻², it gives E[N] ~ (M_P/H)², which is enormous. That is your "independent intensity", and it has a natural value.
+For the nonlocal action, known causal-set results give nonlocal field equations, and experiment already bounds the outcome: gravitational waves travel at the speed of light to 10⁻¹⁵ (GW170817), and no extra massive spin-two ghost may appear.
+
+Main question.
+1. Induced G. Compute the Einstein–Hilbert coefficient induced by the order's matter fields: the scalar, the photon's two polarisations and any field the framework now supports, using the order's density as the cutoff (heat-kernel first coefficient or the area-law route). Set it equal to the Benincasa–Dowker curvature coefficient at spacing ℓ. Predict before computing the number of species this requires, and compare with the Standard Model's count.
+2. The nonlocal action's field equations. Vary the Benincasa–Dowker action, or its smeared family, to linear order about flat spacetime. Derive the Newtonian limit, the gravitational-wave dispersion and any extra poles in the spin-two and spin-zero sectors. Pass: wave speed within 10⁻¹⁵ of light, no ghost, and Newton's law down to the tested 52 μm range.
+3. Intensity across geometries. Set κ from the discreteness density, not from k. Test whether one calibrated κ transfers across flat, de Sitter and a weak-field static geometry, using the echo clock and ruler, and whether the 15.7% distance rival survives.
+4. Mixed delays. Prove that positive differences of ticks from two incommensurate clocks determine a bounded-spectrum response uniquely, and give the finite-sample version with the 1.61 × 10⁻⁹ residual example as the test case.
+5. Matter content from consistency. If part 1 fixes a species count, ask whether it constrains the dark sector: is there room for, or a need for, the hidden scalar or extra species?
+
+Sector checks, all from calibration.md:
+- Gravity: parts 1 and 2.
+- Vacuum and cosmology: the induced cosmological term from part 1's calculation, against the observed value.
+- Dark matter: part 5. Both abundance fits failed at ξ = 1/2, so record dark matter as open unless part 5 gives a reason.
+- Clocks: part 3.
+- Distance: part 3, and the 15.7% rival.
+- QFT: the admissible nonlocality interval, and part 4.
+- Gauge and charge: the photon's contribution to induced G in part 1, and the three-loop polarisation result in de Sitter.
+- Particles and masses: the species count of part 1.
+- Quantum measurement: the work-measurement closure test, with part 4's mixed delays.
+- Statistical mechanics: whether the de Sitter thermometer's long-time limit equals the Gibbons–Hawking temperature exactly, and the induced-gravity entropy (area law) from part 1.
+- Strong and nuclear: the 15/8 tension ratio in 2D, compared with the known 2D QCD Casimir scaling; then say what four-dimensional binding needs.
+
+Formal methods. Lean for the counterexample identity 4 sin a sin b sin c = sin(a + b − c) + sin(a − b + c) + sin(−a + b + c) − sin(a + b + c), the Gram-matrix closure inequality, the arrival integral and part 2's linearised algebra. Z3 for counterexamples to part 4 with commensurate clocks. Interval arithmetic for parts 1 and 2.
+
+Statistics. Pre-register the species included, the cutoff convention and the pass thresholds. Report per-order distributions with intervals.
+
+New models. Compete three origins for gravity with predictions written first: the Benincasa–Dowker action alone, induced gravity alone, and both required to agree. Score by parts 1 and 2 with a parameter penalty.
+
+Measurement ideas for scientists. Part 2 ties the nonlocal action to gravitational-wave speed and dispersion (LIGO, Virgo and KAGRA; pulsar timing) and to short-range tests of Newton's law (torsion balances below 52 μm). Part 1 ties G to the particle count, so any new light species would change it.
+
+Emergence check. If part 1 passes, gravity's coupling emerges from matter on the order rather than being supplied. Report which standards remain supplied.
+
+Update calibration.md and predictions.md with the induced-G test, the linearised field equations, the transferred intensity, the mixed-delay theorem and the species result.
