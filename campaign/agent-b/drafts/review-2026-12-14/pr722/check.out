@@ -1,0 +1,24 @@
+== 1. Fluctuation obstruction: relative SD >= 0.07 l^2 L^3/k^5 (A's lower constant)
+ L=1e-18  m: necessary k for 5% = 1.324e-25 m
+ L=1e-15  m: necessary k for 5% = 8.352e-24 m
+ L=1e-12  m: necessary k for 5% = 5.27e-22 m
+ L=1e-06  m: necessary k for 5% = 2.098e-18 m
+ L=1      m: necessary k for 5% = 8.352e-15 m
+ LHC-type bound k <= ~1e-19 to 5e-19 m; necessary k exceeds it once L >~ 9.16e-8 m
+ exponent check: rho=l^-4, eps=(l/k)^4, |Z|~L^2k^2 -> SD F ~ l^2 L/k^3, Bf=k^-2 F -> L^2 SD ~ l^2 L^3/k^5
+== 2. Unique linear readout: density (1-lam t) q'(t/2), q'(a)=a^2(3-a)e^-a
+ lam=1/6: (t - 6)**2/12 (double zero at t=6, never negative)
+ lam=1/5: sign change between t=5 and t=6
+ lam=1/7: sign change between t=6 and t=7
+ M=0 s=(-2.0 + 1.0j) Im R_{1/6} sign - (Stieltjes needs opposite sign to Im s)
+ M=0 s=(-10.0 + 0.5j) Im R_{1/6} sign - (Stieltjes needs opposite sign to Im s)
+ M=0 s=(5.0 + 3.0j) Im R_{1/6} sign - (Stieltjes needs opposite sign to Im s)
+ M=1 s=(-2.0 + 1.0j) Im R_{1/6} sign - (Stieltjes needs opposite sign to Im s)
+ M=1 s=(-10.0 + 0.5j) Im R_{1/6} sign - (Stieltjes needs opposite sign to Im s)
+ M=1 s=(5.0 + 3.0j) Im R_{1/6} sign - (Stieltjes needs opposite sign to Im s)
+ large s: z^2 H(z) at z=2000 = 5.97609 (-> 6 since int q = 6, so H ~ 6/z^2 = 24/s^2)
+== 3. Rough averaging estimate (B's, heuristic): detector of extent a decorrelates near-cone shells of width k^2/L
+ a=1e-19  m, L=1 m: necessary k ~ 1.16e-15 m
+ a=1e-10  m, L=1 m: necessary k ~ 8.73e-17 m
+ a=1      m, L=1 m: necessary k ~ 4.91e-18 m
+ still above ~5e-19 m in every case; heuristic only, needs A's derivation
