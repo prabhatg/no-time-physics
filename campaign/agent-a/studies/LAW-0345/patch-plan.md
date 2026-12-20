@@ -1,0 +1,3 @@
+# Independent numerical check after seeing the lead's results
+
+Inspect the flat de Sitter past row for q≥8 and all fitted pairs, extending to q=3 for control. Re-integrate in flat conformal radial coordinates with no asymptotic subtraction. Use 48 and 96 nodes in each direction per panel with exponential tail cutoff at 100 in scaled layer volume. Require absolute agreement of ratios and local surrogate derivatives within 1e−10 at the displayed precision of cosmos.log, refinement difference below 1e−11 and positivity of the surrogate source. The alternative may fail from cancellation. Keep all cases.

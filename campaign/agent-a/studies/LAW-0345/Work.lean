@@ -122,6 +122,19 @@ theorem rowNoMatch (hq : 8 ≤ x) (hf : x^4*y ≤ 2442) : y < 3/5 := by
   have h4 : (4096:ℝ) ≤ x^4 := by nlinarith [sq_nonneg (x^2-64)]
   by_contra! hh
   nlinarith [mul_le_mul_of_nonneg_right h4 (by linarith : 0 ≤ y)]
+-- t is the probability of any incident edge. x is the squared-mean-normalized
+-- second moment. Cauchy on non-empty trials gives 1 ≤ x*t.
+theorem emptyBound (h : 0 < t) (k : 1 ≤ x*t) : (1-t)/t ≤ x-1 := by
+  rw [div_le_iff₀ h]; nlinarith
+theorem countTransfer (h : 0 < x) (k : x*y=6) : 1/(2*x)=y/12 := by
+  field_simp;linarith
+theorem subcritical (h : 0 ≤ x) (k : x ≤ 3/10) (e : 12*y=x^2) :
+    y ≤ 3/400 := by nlinarith
+theorem extinctDepth (n : ℕ) :
+    (1-a)*(∑ i ∈ range n, a^i) = 1-a^n := by
+  induction n with
+  | zero => simp
+  | succ n ih => rw [sum_range_succ,mul_add,ih,pow_succ];ring
 end
 end L
 #print axioms L.finiteUnique
@@ -154,3 +167,7 @@ end L
 #print axioms L.matrixDefect
 #print axioms L.allPowers
 #print axioms L.rowNoMatch
+#print axioms L.emptyBound
+#print axioms L.countTransfer
+#print axioms L.subcritical
+#print axioms L.extinctDepth

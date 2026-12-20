@@ -28,3 +28,7 @@
 'L.matrixDefect' depends on axioms: [propext]
 'L.allPowers' depends on axioms: [propext]
 'L.rowNoMatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L.emptyBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L.countTransfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L.subcritical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L.extinctDepth' depends on axioms: [propext, Classical.choice, Quot.sound]
