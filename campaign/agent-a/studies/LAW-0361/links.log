@@ -1,0 +1,14 @@
+k 8 /sqrt6 .72524412 1.30186669 radius 1e-7, |h| < 1e-8, |derivative| > 1, one simple root
+k 16 /sqrt6 1.01398783 1.52696938 radius 1e-7, |h| < 1e-8, |derivative| > 1, one simple root
+d/L, finite density, formal continuum at Laplace frequency 1/L
+1.0 0.949338707 0.675856014
+0.5 0.783733231 0.675856014
+0.25 0.714681235 0.675856014
+0.125 0.688919556 0.675856014
+0.0625 0.680020389 0.675856014
+0.03125 0.677129009 0.675856014
+0.015625 0.676233013 0.675856014
+N=2, chain and antichain 0.031209799 -0.147072711
+mean N, 400 finite off-diagonal entries, sample mean, SD 8 -0.2639318 0.2129568
+mean N, 400 finite off-diagonal entries, sample mean, SD 32 0.2032062 0.4654992
+mean N, 400 finite off-diagonal entries, sample mean, SD 64 1.0034016 0.8195128
