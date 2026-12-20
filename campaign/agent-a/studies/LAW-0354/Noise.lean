@@ -83,11 +83,59 @@ theorem ratio (u a b : ℝ) (hu : 0 ≤ u) (ha : 0<a) :
     ((1+u)^2*3*b/4)/((1+u)^2*a)=3*b/(4*a) := by
   have hp : 0 < 1+u := by linarith
   field_simp
-  <;> ring
+  ring
 theorem shot (n p q m : ℝ) :
     n*p*(q-m^2)+n*p*(1-p)*m^2=n*p*(q-m^2*p) := by ring
 theorem conserved (r p dr : ℝ) (e : dr=3*(r+p)) (h0 : r+p=0) :
     dr=0 := by linarith
+-- Trace and shear eigenvalues of the isotropic rest-frame map.
+theorem isotropic (dij tij tr c d : ℝ) :
+    c*tij+d*dij*tr = c*(tij-dij*tr/3)+(c+3*d)*dij*tr/3 := by ring
+theorem traceFree (x y z : ℝ) :
+    x-(x+y+z)/3+(y-(x+y+z)/3)+(z-(x+y+z)/3)=0 := by ring
+theorem projector (w k s : ℝ) (hs : 0<s) (e : s=w^2-k^2) :
+    w^2/s-1=k^2/s := by field_simp;linarith
+theorem energy00 (k s A B : ℝ) :
+    A*((k^2/s)^2-(k^2/s)^2/3)+B*(k^2/s)^2/3 =
+    k^4/s^2*((2*A+B)/3) := by ring
+theorem localWhite (a t : ℝ) (ht : 0<t) (e : t*a=0) : a=0 :=
+  (mul_eq_zero.mp e).resolve_left ht.ne'
+theorem shift (m q d : ℝ) :
+    q+2*d*m+d^2-(m+d)^2=q-m^2 := by ring
+theorem oddLimit (Z p : ℝ) :
+    6/p^2*(Z-Z/2^5)=93*Z/(16*p^2) := by ring
+theorem tailCoeffs (j : ℝ) :
+    (2*j-3)*(2*j-5)-7*(2*j)*(2*j-5)+21*(2*j)*(2*j-2)=15*(4*j^2-2*j+1) ∧
+    (2*j-3)*(2*j-5)+3*(2*j)*(2*j-5)-4*(2*j)*(2*j-2)= -15*(2*j-1) := by
+  constructor <;> ring
+def ratioJ (j : ℝ) := 3/13*(2*j+1/(2*j-1))
+theorem higher (j : ℝ) (hj : 3≤j) : 1 < ratioJ j := by
+  have h0 : 0<2*j-1 := by linarith
+  unfold ratioJ
+  linarith [one_div_pos.mpr h0]
+theorem ratioMono (j k : ℝ) (hj : 3≤j) (hk : j≤k) : ratioJ j ≤ ratioJ k := by
+  have h0 : 0<2*j-1 := by linarith
+  have h1 : 0<2*k-1 := by linarith
+  unfold ratioJ
+  apply mul_le_mul_of_nonneg_left _ (by norm_num)
+  have eq : 2*k+1/(2*k-1)-(2*j+1/(2*j-1)) =
+      2*(k-j)*((2*j-1)*(2*k-1)-1)/((2*j-1)*(2*k-1)) := by
+    field_simp
+    ring
+  apply sub_nonneg.mp
+  rw [eq]
+  apply div_nonneg _ (by positivity)
+  rw [mul_assoc]
+  apply mul_nonneg (by norm_num)
+  exact mul_nonneg (sub_nonneg.mpr hk) (by nlinarith)
+
+theorem bracket (F H Z R : ℝ) (hR : 1<R) (h : R*(Z-H) ≤ Z-F) :
+    Z ≤ H+(H-F)/(R-1) := by
+  rw [← sub_le_iff_le_add',le_div_iff₀ (by linarith : 0<R-1)]
+  nlinarith
+theorem increment (a b c d : ℝ) (h1 : a≤b) (h2 : 0≤c) (h3 : d=b*c) :
+    a*c≤d := by rw [h3];exact mul_le_mul_of_nonneg_right h1 h2
+
 end
 end N354
 #print axioms N354.scalar
@@ -123,3 +171,15 @@ end N354
 #print axioms N354.ratio
 #print axioms N354.shot
 #print axioms N354.conserved
+#print axioms N354.isotropic
+#print axioms N354.traceFree
+#print axioms N354.projector
+#print axioms N354.energy00
+#print axioms N354.localWhite
+#print axioms N354.shift
+#print axioms N354.oddLimit
+#print axioms N354.tailCoeffs
+#print axioms N354.higher
+#print axioms N354.ratioMono
+#print axioms N354.bracket
+#print axioms N354.increment
