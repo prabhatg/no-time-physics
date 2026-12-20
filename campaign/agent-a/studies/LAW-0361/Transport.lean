@@ -144,6 +144,8 @@ theorem masslessBound (z a G : ℝ) (hz : 0 < z) (ha : 0 < a)
  (h : 1/a+1/z ≤ G) : a/(a+z) ≤ 1-1/(a*G) := by
  have hg : 0 < G := lt_of_lt_of_le (by positivity) h
  field_simp at h ⊢
+ rw [div_le_iff₀ (mul_pos ha hz)] at h
+ rw [div_le_div_iff₀ (add_pos ha hz) (mul_pos ha hg)]
  nlinarith
 
 theorem ghost (a z : ℝ) (h : a ≠ 0) (hz : z ≠ 0) (hw : z+4*a ≠ 0) :
