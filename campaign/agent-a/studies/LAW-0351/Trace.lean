@@ -72,8 +72,8 @@ theorem nullCost (b k u r : ℝ) (h : k^2 ≤ r) : (b*k)^2 ≤ b^2*r+u^2 := by
 
 theorem nullLimit (d s e : ℝ) (he : 0 < e) (h : 2*d^2 ≤ e*(2*s+2*d^2)) :
     (1/e-1)*d^2 ≤ s := by
-  field_simp
-  nlinarith
+  rw [sub_mul, one_mul, one_div, inv_mul_eq_div, sub_le_iff_le_add, div_le_iff₀ he]
+  linarith
 
 theorem flatRigidity (e d : ℝ) (h : 2*d^2 ≤ e*0) : d=0 := by nlinarith
 
@@ -142,6 +142,42 @@ theorem noChange (m s g : ℝ) (h : g>0) (hs : s>0) :
   ring
 theorem kinematicAlias (a b t : ℝ) : (t*a)*(t*b)=t^2*(a*b) := by ring
 
+theorem flatFraction (d : ℝ) (hd : 1 < d)
+    (g : 0 < Real.Gamma (3*d/2)) :
+    2 * (1/2 : ℝ) * ((d-1)*Real.Gamma (d/2+1)*Real.Gamma (d-1)/Real.Gamma (3*d/2))
+      = Real.Gamma (d+1)*Real.Gamma (d/2)/(2*Real.Gamma (3*d/2)) := by
+  have h : d - 1 ≠ 0 := by linarith
+  have a := Real.Gamma_add_one h
+  rw [sub_add_cancel] at a
+  rw [Real.Gamma_add_one (by linarith : d/2 ≠ 0), Real.Gamma_add_one (by linarith : d ≠ 0), a]
+  field_simp
+  ring
+
+theorem slopeSeries (m : ℝ) :
+    (m+1)*(m+2)*(2*(m+1)+1)/6 - m*(m+1)*(2*m+1)/6 = (m+1)^2 ∧
+    (m+1)*(2*(m+1)+1)-m*(2*m+1) = 4*m+3 := by constructor <;> ring
+
+theorem fifth (H v : ℝ) :
+    5*(30*H+36*v)=54*(5*H+10*v)-120*(H+3*v) := by ring
+
+theorem projector {ι : Type} [Fintype ι] [DecidableEq ι] (p : ι → ℝ)
+    (hp : ∀ i, p i = 0 ∨ p i = 1) :
+    Matrix.diagonal p * Matrix.diagonal p = Matrix.diagonal p := by
+  rw [Matrix.diagonal_mul_diagonal]
+  congr 1
+  funext i
+  rcases hp i with h|h <;> simp [h]
+
+theorem compression {ι : Type} [Fintype ι] [DecidableEq ι] (P W : Matrix ι ι ℂ)
+    (hp : P * P = P) : P * (P * W * P) * P = P * W * P := by
+  simp only [← mul_assoc, hp]
+  rw [mul_assoc (P * W), hp]
+
+theorem countTie (a g r : ℝ) (ha : 0 < a) :
+    (r/a^4)*(a^2*g)^2 = r*g^2 := by
+  field_simp
+  ring
+
 end
 end L351
 #print axioms L351.tracker
@@ -172,3 +208,9 @@ end L351
 #print axioms L351.improvement
 #print axioms L351.noChange
 #print axioms L351.kinematicAlias
+#print axioms L351.flatFraction
+#print axioms L351.slopeSeries
+#print axioms L351.fifth
+#print axioms L351.projector
+#print axioms L351.compression
+#print axioms L351.countTie
