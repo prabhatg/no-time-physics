@@ -457,3 +457,11 @@ For the original clamped class retain the full B,F, ideal exponential visibility
 * Scalar layer mean coupling 1/2. Spectral lift, ordinary squared Dirac and one-form plus minimal ghost operators, common positive moment and no bare Einstein term. Compare the local curvature expansion and conformal link alternative. A chosen spin curvature, free L/ℓ, additional determinant or fitted moment costs an input. Release no parameter from the baseline 22.
 * [Frequency and radar](studies/LAW-0362/clock.md) use two hosts calibrated to 512 reference cycles, phase resolution .002 and assumed null speed. [Rapidity](studies/LAW-0362/rapid.md) requires equal centered intervals, constant intensity and shared event IDs. A fundamental metric reproducing the records remains allowed.
 * [Modes](studies/LAW-0362/poles.md) use the principal sheet only. The branch endpoint and an isolated pole are distinguished. The stable path control is a continuum replacement. No rule fixing the fluctuation correction or smearing scale follows from the mean.
+
+## LAW-0363 · One sourced equation and its inverse
+
+[Protocol](studies/LAW-0363/protocol.md) · [100-study review and parameter ledger](studies/LAW-0363/audit.md) · [Formal dependencies](studies/LAW-0363/Inverse.log)
+
+* Primary 3+1 spatially flat FLRW drive on [−1,0] with n=6, k=0 and n=8, k=4. Supply a conformal history, intensity, clipping boundary, signal normalization and trigger. Apply strict integrated empty links P and the thinned layer equation D on one Poisson process. Check L/ℓ=1 and 2. Separately sample 2,048 coupled flat/radiation cones at L=.30 and ℓ=.15. Count the tip response per launch.
+* For the four-arm ratio require separable source and receiver factors, normalized conformal distance and calibrated signed means. A unitary projection additionally requires normalized matched emitting and receiving states. A common phase process that persists across stations differs from fresh noise.
+* Clock and radar use separate hosts with known family, density and reflection. Count records give ratios under these assumptions. Absolute durations and lengths remain supplied. The repaired equation requires external null-volume factors. Retain the 22-input baseline before additional fields.
