@@ -174,3 +174,25 @@ end W363
 #print axioms W363.intervalDerivative
 #print axioms W363.transport
 #print axioms W363.overlap
+
+namespace W363
+theorem gram (x y : ℝ) :
+ 1+2*x*y-x^2-y^2-1= -(x-y)^2 := by ring
+theorem gramFail (x y : ℝ) (hx : y<x) :
+ 1+2*x*y-x^2-y^2-1<0 := by
+ rw [gram]
+ exact neg_neg_of_pos (sq_pos_of_pos (by linarith : 0<x-y))
+theorem robust (x y z : ℝ) (hx : x≥0.5351) (hy : y≤0.5095)
+ (hz : z≥0.9999) : 2*(1-z)<(x-y)^2 := by
+ nlinarith [sq_nonneg (x-y-0.0256)]
+theorem phaseFactors (z s : ℝ) (hs : s^2=21) :
+ (1+4/5*z+z^2/7)*7=(z+(14+s)/5)*(z+(14-s)/5) := by
+ linear_combination (1/25)*hs
+theorem survival : (1:ℝ)-(140/201)=61/201 := by norm_num
+end W363
+
+#print axioms W363.gram
+#print axioms W363.gramFail
+#print axioms W363.robust
+#print axioms W363.phaseFactors
+#print axioms W363.survival
