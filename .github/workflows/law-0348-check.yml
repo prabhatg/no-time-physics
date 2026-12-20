@@ -1,8 +1,8 @@
-name: LAW-0348 spectral proofs
+name: LAW-0348 clean archive
 on:
   push:
     branches: ['agent-a/law-0348-gram']
-    paths: ['campaign/agent-a/studies/LAW-0348/Pairs.lean', '.github/workflows/law-0348-check.yml']
+    paths: ['campaign/agent-a/archives/LAW-0348.zip', '.github/workflows/law-0348-check.yml']
 permissions:
   contents: read
 jobs:
@@ -17,14 +17,27 @@ jobs:
           sparse-checkout: |
             /campaign/agent-a/archives/LAW-0348.*
             /campaign/agent-a/studies/LAW-0348/
-      - name: Check linear response identities
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Verify archive and compare with repository
+        run: |
+          cd campaign/agent-a/archives
+          sha256sum -c LAW-0348.sha256
+          unzip -q LAW-0348.zip -d /tmp/check348
+          diff -qr /tmp/check348/LAW-0348 ../studies/LAW-0348
+          cd /tmp/check348/LAW-0348
+          python -m pip install -r requirements.txt
+      - name: Full clean replay with built mathlib
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y elan
           git clone --depth=1 --branch v4.19.0 https://github.com/leanprover-community/mathlib4.git /tmp/m348
-          cp campaign/agent-a/studies/LAW-0348/Pairs.lean /tmp/m348/
           cd /tmp/m348
           lake exe cache get
-          echo 'BEGIN348 LEAN'
-          lake env lean Pairs.lean
-          echo 'END348 LEAN'
+          echo 'BEGIN348 CLEAN'
+          export LEAN_PATH="/tmp/m348/.lake/build/lib/lean:$(echo /tmp/m348/.lake/packages/*/.lake/build/lib/lean | tr ' ' ':')"
+          export PATH="$(dirname "$(elan which lean)"):$PATH"
+          set -o pipefail
+          bash /tmp/check348/LAW-0348/verify.sh
+          echo 'END348 CLEAN'

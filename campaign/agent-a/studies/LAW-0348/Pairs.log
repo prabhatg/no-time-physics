@@ -26,3 +26,4 @@
 'L348.bdUpdate' depends on axioms: [propext, Quot.sound]
 'L348.bdLayers' depends on axioms: [propext, Quot.sound]
 'L348.conserving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L348.overlapRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
