@@ -10,15 +10,18 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
           sparse-checkout: campaign/agent-a/studies/LAW-0346
           persist-credentials: false
-      - name: Z3
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Numerical, interval and Z3 tests
         run: |
-          python3 -m venv /tmp/z346
-          /tmp/z346/bin/pip install z3-solver==4.15.4.0
-          /tmp/z346/bin/python campaign/agent-a/studies/LAW-0346/gates.py
+          cd campaign/agent-a/studies/LAW-0346
+          python -m pip install -r requirements.txt
+          bash verify.sh --skip-lean
       - name: Lean
         run: |
           sudo apt-get update -qq
@@ -27,4 +30,6 @@ jobs:
           cp campaign/agent-a/studies/LAW-0346/Variation.lean /tmp/m346/
           cd /tmp/m346
           lake exe cache get
+          echo 'BEGIN346 Variation.lean'
           lake env lean Variation.lean
+          echo 'END346 Variation.lean'
