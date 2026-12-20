@@ -144,6 +144,7 @@ theorem gateCov (e : ι ≃ ι) (w v : ι → ℝ) (g h : ι → ι → ℝ)
   rw [m,m,k]
 theorem gateAction (u v r s c : ℝ) (h : r=s) (g : u=v) :
     Real.exp (-u)*r*c/2=Real.exp (-v)*s*c/2 := by rw [h,g]
+omit [Fintype ι] in
 theorem meanWard (A : ι → ℝ → ℝ) (div force : ι → ℝ)
     (cov : ∀ i t, A i t=A i 0)
     (der : ∀ i, HasDerivAt (A i) (div i+force i) 0) (i : ι) :
@@ -175,6 +176,35 @@ theorem nearEcho (v t : ℝ) : (t-t*v)*(t+t*v)=t^2*(1-v^2) := by ring
 theorem rigidity (x y t : ℝ) (h : t≠0) (e : t*x=t*y) : x=y := mul_left_cancel₀ h e
 theorem countVar (n p : ℝ) (h : n≠0) :
     n*(p-p^2)/n^2=p*(1-p)/n := by field_simp;ring
+-- A relabelled gated population including a volume-dependent occupancy weight.
+def Qgate (v cost : ℝ) (w : ι → ℝ) (g : ι → ι → ℝ) :=
+  Real.exp (-v)*pairGate w g * cost/2
+
+theorem gateWard (e : ℝ → ι ≃ ι) (v : ℝ → ℝ) (cost : ℝ)
+    (w : ℝ → ι → ℝ) (g : ℝ → ι → ι → ℝ)
+    (vol : ∀ t, v t=v 0)
+    (mass : ∀ t i, w t (e t i)=w 0 i)
+    (order : ∀ t i j, g t (e t i) (e t j)=g 0 i j)
+    (d b : ℝ) (hd : HasDerivAt (fun t => Qgate (v t) cost (w t) (g t)) (d+b) 0) :
+    d = -b := by
+  have h : (fun t => Qgate (v t) cost (w t) (g t)) =
+      (fun _ : ℝ => Qgate (v 0) cost (w 0) (g 0)) := by
+    funext t
+    unfold Qgate
+    rw [vol t,gateCov (e t) (w 0) (w t) (g 0) (g t) (mass t) (order t)]
+  rw [h] at hd
+  have k := hd.unique (hasDerivAt_const (0:ℝ) (Qgate (v 0) cost (w 0) (g 0)))
+  linarith
+theorem coneInverse (x y : ℝ) :
+    x^4-y^4=(x-y)*(x+y)*(x^2+y^2) := by ring
+theorem smallGate (n t v : ℝ) :
+    n*(t^2*(1-v^2))^2=n*t^4*(1-v)^2*(1+v)^2 := by ring
+theorem remnant (x y : ℝ) :
+    1-(1-x*y)^4=x*y*(4-6*x*y+4*(x*y)^2-(x*y)^3) := by ring
+theorem widthRatio (p t r s : ℝ) (hp : p≠0) (hr : r≠0) :
+    (2*t*(r*s))/(p*r^2)=2*t*s/(p*r) := by field_simp;ring
+theorem softNull (x y a b : ℝ) :
+    (x*a-y*b)^2+(x*b+y*a)^2=(x^2+y^2)*(a^2+b^2) := by ring
 end
 end R357
 #print axioms R357.kinetic
@@ -232,3 +262,9 @@ end R357
 #print axioms R357.nearEcho
 #print axioms R357.rigidity
 #print axioms R357.countVar
+#print axioms R357.gateWard
+#print axioms R357.coneInverse
+#print axioms R357.smallGate
+#print axioms R357.remnant
+#print axioms R357.widthRatio
+#print axioms R357.softNull
