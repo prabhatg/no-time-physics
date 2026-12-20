@@ -53,7 +53,7 @@ theorem nullDen (e p t : ℝ) (he : |p|<e) (ht : |t|≤1) : 0<e-p*t := by
 theorem chargeWard (d e q : ℝ) (a : d≠0) (b : e≠0) :
     d*(q/d)+e*((-q)/e)=0 := by field_simp;ring
 theorem tensorWard (d e f a b : ℝ) (h : d≠0) (i : e≠0) (j : f≠0) :
-    d*(a/d)+e*(b/e)-f*((a+b)/f)=0 := by field_simp;ring
+    d*(a/d)+e*(b/e)-f*((a+b)/f)=0 := by field_simp
 theorem pair (p : ℂ) (d e : ℂ) :
     p^2/d+(-p)^2/e=p*(p/d-(-p)/e) := by simp only [div_eq_mul_inv];ring
 theorem spin (x y u v : ℝ) :
@@ -64,7 +64,7 @@ theorem ratio (p d e : ℂ) (hp : p≠0) (hd : d≠0) (he : e≠0) (s : d+e≠0)
   have a : p/d+p/e=p*(d+e)/(d*e) := by field_simp;ring
   have b : p^2/d+p^2/e=p^2*(d+e)/(d*e) := by field_simp;ring
   rw [a,b]
-  field_simp
+  field_simp;ring
 theorem anglePolynomial (e f p c : ℝ) :
     (e-p*c)*(f+p*c)=e*f+p*(e-f)*c-p^2*c^2 := by ring
 theorem opposite (e f p c : ℝ) :
@@ -115,6 +115,66 @@ theorem edgeWork (a b u v : ℝ) :
    (a-b)*(u-v)=(a-b)*u+(b-a)*v := by ring
 theorem continuity (e f g a b : ℝ) (h : e-f=a-b) (k : f-g=b) : e-g=a := by linarith
 theorem completed (x y z : ℝ) : x*(y-z)+y*(z-x)+z*(x-y)=0 := by ring
+section Intensity
+open MeasureTheory
+variable {U W : Type} [MeasurableSpace U] [MeasurableSpace W]
+def prob (v : ℝ) (k : ℕ) := Real.exp (-v)*v^k/(Nat.factorial k : ℝ)
+theorem pushIntensity (μ : Measure U) (f : U → W) (hf : Measurable f)
+    (s : Set W) (hs : MeasurableSet s) :
+    (μ.map f) s = μ (f ⁻¹' s) := Measure.map_apply hf hs
+theorem jointLaw (μ : Measure U) (f : U → W) (hf : Measurable f)
+    (s : ι → Set W) (hs : ∀ i, MeasurableSet (s i)) (k : ι → ℕ) :
+    ∏ i, prob (((μ.map f) (s i)).toReal) (k i)
+    = ∏ i, prob ((μ (f ⁻¹' (s i))).toReal) (k i) := by
+  apply Finset.prod_congr rfl
+  intro i _
+  rw [pushIntensity μ f hf _ (hs i)]
+end Intensity
+
+def pairGate (w : ι → ℝ) (g : ι → ι → ℝ) :=
+  ∑ i, ∑ j, w i * w j * g i j
+theorem gateCov (e : ι ≃ ι) (w v : ι → ℝ) (g h : ι → ι → ℝ)
+    (m : ∀ i, v (e i)=w i) (k : ∀ i j, h (e i) (e j)=g i j) :
+    pairGate w g = pairGate v h := by
+  unfold pairGate
+  apply Fintype.sum_equiv e
+  intro i
+  apply Fintype.sum_equiv e
+  intro j
+  rw [m,m,k]
+theorem gateAction (u v r s c : ℝ) (h : r=s) (g : u=v) :
+    Real.exp (-u)*r*c/2=Real.exp (-v)*s*c/2 := by rw [h,g]
+theorem meanWard (A : ι → ℝ → ℝ) (div force : ι → ℝ)
+    (cov : ∀ i t, A i t=A i 0)
+    (der : ∀ i, HasDerivAt (A i) (div i+force i) 0) (i : ι) :
+    div i= -force i := by
+  have k : A i = fun _ => A i 0 := funext (cov i)
+  have m : div i+force i=0 := (der i).unique (k.symm ▸ hasDerivAt_const (0:ℝ) (A i 0))
+  linarith
+theorem weakDiv (d f : ι → ℝ) [DecidableEq ι]
+    (h : ∀ v : ι → ℝ, ∑ i, v i*(d i+f i)=0) (j : ι) (h0 : f j=0) :
+    d j=0 := by
+  have a := h (fun i => if i=j then 1 else 0)
+  simpa [ite_mul,h0] using a
+
+theorem anneal (p w : ℝ) : (1-p)*1+p*w=1+(w-1)*p := by ring
+theorem secondContact (a b w : ℝ) :
+    (w*a)^2+w*b = w*(b+w*a^2) := by ring
+theorem meanNotVariance (z s m : ℝ) :
+    (s+2*z*m+z^2)-(m+z)^2=s-m^2 := by ring
+theorem ttnull (a b : ℝ) (h : a=b) : a-b=0 := sub_eq_zero.mpr h
+theorem matchedWave (x w r : ℝ) :
+    x + r*(w^2-1) = x + r*w^2-r := by ring
+theorem scaleLaw (n c l : ℝ) : n*(c*l^4)=c*n*l^4 := by ring
+theorem areaScale (n c l : ℝ) (h : n*l^4=1) :
+    n*(c*l^4)=c := by rw [scaleLaw,mul_assoc,h,mul_one]
+theorem independent (a b p : ℝ) :
+    (1-p)^2=1-2*p+p^2 ∧ (a-b)^2=(a+b)^2-4*a*b := by constructor <;>ring
+theorem rare (u v : ℝ) : (u+v)^2-(u^2+2*u*v)=v^2 := by ring
+theorem nearEcho (v t : ℝ) : (t-t*v)*(t+t*v)=t^2*(1-v^2) := by ring
+theorem rigidity (x y t : ℝ) (h : t≠0) (e : t*x=t*y) : x=y := mul_left_cancel₀ h e
+theorem countVar (n p : ℝ) (h : n≠0) :
+    n*(p-p^2)/n^2=p*(1-p)/n := by field_simp;ring
 end
 end R357
 #print axioms R357.kinetic
@@ -154,3 +214,21 @@ end R357
 #print axioms R357.edgeWork
 #print axioms R357.continuity
 #print axioms R357.completed
+#print axioms R357.pushIntensity
+#print axioms R357.jointLaw
+#print axioms R357.gateCov
+#print axioms R357.gateAction
+#print axioms R357.meanWard
+#print axioms R357.weakDiv
+#print axioms R357.anneal
+#print axioms R357.secondContact
+#print axioms R357.meanNotVariance
+#print axioms R357.ttnull
+#print axioms R357.matchedWave
+#print axioms R357.scaleLaw
+#print axioms R357.areaScale
+#print axioms R357.independent
+#print axioms R357.rare
+#print axioms R357.nearEcho
+#print axioms R357.rigidity
+#print axioms R357.countVar
