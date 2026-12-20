@@ -1,0 +1,45 @@
+rh0-too-few unsat
+rh0-one-family sat
+  [('s', '0'), ('v', '0'), ('w', '4')]
+rh0-tied-scalar sat
+  [('s', '4'), ('v', '0'), ('w', '0')]
+rh0-no-scalar unsat
+rh0-balanced-min unsat
+rh0-balanced-witness sat
+  [('s', '44'), ('v', '9'), ('w', '0')]
+rh0-sign unsat
+rh3-too-few unsat
+rh3-one-family sat
+  [('s', '0'), ('v', '0'), ('w', '1')]
+rh3-tied-scalar sat
+  [('s', '1'), ('v', '0'), ('w', '0')]
+rh3-no-scalar unsat
+rh3-balanced-min unsat
+rh3-balanced-witness sat
+  [('s', '46'), ('v', '11'), ('w', '0')]
+rh3-sign unsat
+sharp-near-miss unsat
+positive-coupling-target sat
+  [('x', '81121/2400000')]
+signed-vacuum-tied unsat
+mass-pair unsat
+bare-terms sat
+  [('c', '4'), ('d', '-34'), ('e', '1'), ('f', '34')]
+endpoint-polynomial unsat
+root-survives sat
+  [('r', '2.0600230943?')]
+scalar-shell unsat
+spatial-term sat
+  [('k', '1'), ('w', '1'), ('x', '1')]
+equal-L-unequal-T sat
+  [('l', '1/2'), ('m', '1/4'), ('p', '1/5'), ('q', '2/5')]
+sound-and-lambda unsat
+non-gaussian-gate sat
+  [('h', '1'), ('k', '3/20'), ('x', '2')]
+corrected-gate unsat
+two-cycle unsat
+co-rescale sat
+  [('r', '1'), ('t', '1'), ('x', '2')]
+wrong-moment-control sat
+  [('a', '1/10'), ('b', '1/100'), ('c', '4'), ('d', '-17/25')]
+totals 16 UNSAT 14 SAT
