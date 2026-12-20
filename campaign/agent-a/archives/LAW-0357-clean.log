@@ -1,0 +1,84 @@
+GitHub Actions clean replay of the published ZIP
+https://github.com/prabhatg/no-time-physics/actions/runs/50657802339
+Commit 15ebed67a4e4a2b67ab70ab6276004e5508fd6d1
+ba40ddc878be082a046916364e917431ff9a0d54c310f6311743c061986442a6  LAW-0357.zip
+
+Manifest passed
+gates.log exact
+tests.svg exact
+band.log exact
+decay.log exact
+slopes.log exact
+secondary.log exact
+wave.log exact
+hessian.log exact
+improve.log exact
+hidden.log exact
+infrared.log exact
+tt.log exact
+ranging.log exact
+sky.csv exact
+totals 21 UNSAT 24 SAT
+'R357.kinetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R357.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R357.det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R357.roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R357.mirror' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R357.branches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R357.residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R357.cubicRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R357.crossCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R357.poleMix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R357.heavy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R357.twoBody' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R357.energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R357.nullDen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R357.chargeWard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R357.tensorWard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R357.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R357.spin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R357.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R357.anglePolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R357.opposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R357.secondDifference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R357.spinParity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R357.causal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R357.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R357.center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R357.disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R357.spread' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R357.boundaryPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R357.exactZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R357.signGate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R357.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R357.invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R357.duration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R357.edgeWork' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R357.continuity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R357.completed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R357.pushIntensity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R357.jointLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R357.gateCov' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R357.gateAction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R357.meanWard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R357.weakDiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R357.anneal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R357.secondContact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R357.meanNotVariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R357.ttnull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R357.matchedWave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R357.scaleLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R357.areaScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R357.independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R357.rare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R357.nearEcho' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R357.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R357.countVar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R357.gateWard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R357.coneInverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R357.smallGate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R357.remnant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R357.widthRatio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R357.softNull' depends on axioms: [propext, Classical.choice, Quot.sound]
+61 Lean declarations checked
+Replay passed

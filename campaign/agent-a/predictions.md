@@ -428,3 +428,15 @@ At LAW-0320 the nonlocal length proposed in #681 was uncalibrated. LAW-0321 sets
 |Passed within specified family|One host supplies dimension, curvature and separate clock and length estimates.|[Curved trial](studies/LAW-0356/curved.md) gives 124, 125 and 126 successes of 128 near the cone at 262,144.|
 |Open|Conserved total tensor is fixed by the elastic work and the orientation measurements.|[Signed wave](studies/LAW-0356/physical.md) differs at equal flat data. Scalar improvement and a full detector law still require inputs.|
 |Failed in control|A fixed-tension color string supplies the mixed response.|[SU(3)](studies/LAW-0356/color.md) leaves −.558062 even after static cancellation.|
+
+## LAW-0357 · Charged recoil and a metric derivative
+
+|Status|Prediction or rival|Decision|
+|---|---|---|
+|Primary synthetic comparison|Equal masses at κ=.25 and 1.736600773 imply different primary fractions in the proposed action.|[44.74% vs 86.73%](studies/LAW-0357/decay.log), exact power .863 at size .0263 for ten ideal tags. [Secondary decay](studies/LAW-0357/secondary.log) prevents a permanent mixed pair.|
+|Exploratory|One direction for mass shifts and decay predicts primary odds from slopes and recoil phase space.|[Five cases](studies/LAW-0357/slopes.log) agree internally. A derivative interaction gives 76.40% at .25 with the original shifts.|
+|Conditional identity|Closed stable opposite tracks fix the reduced tensor step from the electric step.|[240 projections](studies/LAW-0357/sky.csv). [Neutral deficit](studies/LAW-0357/hidden.md) or [delay](studies/LAW-0357/infrared.md) limits transfer.|
+|Positive and negative tests|The ensemble has an oblique linear response and predicts emission by itself.|[Positive incident slope](studies/LAW-0357/tt.md). Wall stress missing and [two matched curved couplings](studies/LAW-0357/improve.md) give opposite second-frequency signs.|
+|Underdetermined|The single-metric Hessian fixes the noise exponent and visibility.|[Two register extensions](studies/LAW-0357/hessian.md) match both Hessians. Conditional visibility .97688 and .99973.|
+|Failed fast case|Past duration and future radius recover moving tracks on a million-event host.|[β=.9983](studies/LAW-0357/ranging.md) gives 0/128 joint clock and 47/128 joint speed passes. Added null marks improve reading with latency risk.|
+|Conditional spectral transfer|A signed angular moment resolves the kinetic parameter using finite bands.|[Tail control](studies/LAW-0357/band.md) needs independent positive moments. Wrong signs in the shortest band.|
