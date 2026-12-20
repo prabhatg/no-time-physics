@@ -277,3 +277,16 @@ At LAW-0320 the nonlocal length proposed in #681 was uncalibrated. LAW-0321 sets
 |Open|Ray incidence alone fixes metric duration and distance.|[Rays](studies/LAW-0344/rays.md). Bare rooted tree loses κ. Echo and flux twins still admit 6.54% length bias.|
 |Conditional|Direct-only curvature selects ξ=1/6 at coincidence. BD adds R/3. No mass hierarchy or G determined.|[Bridge](studies/LAW-0344/bridge.md) uses two backgrounds plus an additional geometry to test a higher-curvature rival.|
 |No parameter-free fit|A conformal scalar can reproduce the dark ratio with multiple m,H pairs.|[Production](studies/LAW-0344/relic.md). The inferred masses 6.03e8 and 6.72e8 GeV are requirements for two parameter choices, not observations.|
+
+## LAW-0345 · Record availability and curvature
+
+|Status|Forecast or challenge|Disposition|
+|---|---|---|
+|Excluded for the proposed identification|One rate κ=1/k² supports the prior dense clock and ruler at the two abundance fits.|[Incidence](studies/LAW-0345/incidence.md). At μ=.1,.3 even the whole past has 99.917% and 99.253% silence. Transfer a measured flat-shell count to a curved patch next.|
+|Broad certificate|Weak equations and light noise fix k.|[Window](studies/LAW-0345/window.md). Both fits pass the two specific profiles. No unique length.|
+|Counterexample and repair|Separate incommensurate grids fix any bounded spectrum.|[One versus three modes](studies/LAW-0345/alias.md) gives threefold variance. [Mixed delays](studies/LAW-0345/check.md) recover the visible measure. For ≤d lines, 2d lags suffice under the band condition.|
+|Exact only|Three work matrices certify invariant dynamics.|[Gram equality](studies/LAW-0345/energy.md). Common nonzero defect 1.61139e−9 leaves a factor 101 in a ground moment.|
+|Failed|Scalar stress alone supports the prescribed de Sitter geometry.|[Six tests](studies/LAW-0345/cosmos.md) fail Einstein and matched local action closure. Full nonlocal gravitational variation remains open.|
+|Conditional|The curvature term can differ between gravity and propagation.|A separate R/3 matter improvement is necessary to shift 1/2 to 1/6. [Production](studies/LAW-0345/relic.md) breaks both old fits at 1/2.|
+|Conditional|Calibrated cone means recover scalar curvature.|[Shrinking stencil](studies/LAW-0345/curve.md) works on smooth flat FLRW with increasing dose. Single-width twins still survive.|
+|Exploratory|Additional charged species allow finite two-dimensional tension.|[Induced loops](studies/LAW-0345/charge.md) give limiting ratio 15/8 with tuned mass. Adjoint screening and 4D confinement remain open.|

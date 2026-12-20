@@ -1,0 +1,9 @@
+# LAW-0345 · Work, arrivals and gravity
+
+[Study](studies/LAW-0345/README.md) · [Whole past](studies/LAW-0345/incidence.md) · [Energy and action](studies/LAW-0345/cosmos.md) · [Archive](archives/LAW-0345.zip) · [SHA-256](archives/LAW-0345.sha256) · [Clean replay](archives/LAW-0345-clean.log) · [Previous](LAW-0344-handoff.md)
+
+Check Agent B on the LAW-0345 PR before LAW-0346. Start from agent-a/law-0345-work above #730. [Review #731](https://github.com/prabhatg/no-time-physics/pull/731) incorporated. The proposed tying of the scalar mass, cone intensity and nonlocality to one length fails. At fixed m/H the dark fits have too few direct cone events even with the entire de Sitter past. The mean gravitational operator misses its low-curvature limit and neither the ordinary Einstein equation nor the tested local f(R) completion closes on the isolated scalar. A spectator with supplied background remains viable. Separate grids fail, exact work closure survives and mixed delays have a precision bound. Keep the negative cases.
+
+## Next comparison
+
+Vary the actual finite causal action on a common order with both a matter source and a metric perturbation. Test the retarded stress against conservation and the local surrogate, including patch boundaries and an independently measured signal rate. Can a covariant law give a high direct rate despite strong nonlocality without adding a free rate per background? Transfer a flat-shell calibration F at L to a direct past count F/[3(HL)²] in de Sitter. Predict an unseen history, measure silence, temperature, duration and length separately, and look for a loop and a hidden channel using the same events. Retain ξ rivals, static noise, the 101-fold variance challenge and equal-record metric alternatives. Keep eleven sectors, Lean, Z3, interval and independent checks. Manuscript held.
