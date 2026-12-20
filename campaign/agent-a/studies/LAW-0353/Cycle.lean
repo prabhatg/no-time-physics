@@ -25,6 +25,7 @@ theorem traceOrder (u v : ℝ) (hu : 1 ≤ u) (hv : u ≤ v) :
   have hp : 0 < u := by linarith
   have hq : 0 < v := by linarith
   field_simp
+  rw [div_le_div_iff₀ hp hq]
   nlinarith [mul_nonneg (sub_nonneg.mpr hv) (show 0 ≤ u*v-1 by nlinarith)]
 theorem integralOrder (x y : ℝ) (hx : 2 < x) (hy : x ≤ y) :
     Real.log ((y+2)/(y-2)) ≤ Real.log ((x+2)/(x-2)) := by
@@ -33,7 +34,7 @@ theorem integralOrder (x y : ℝ) (hx : 2 < x) (hy : x ≤ y) :
   apply Real.log_le_log (div_pos (by linarith) b)
   rw [div_le_div_iff₀ b a]
   nlinarith
-theorem gapBound (m l p F v : ℝ) (hm : 0 < m) (hl : 0 < l) (hp : 0 < p)
+theorem gapBound (m l p F v : ℝ) (hm : 0 < m) (hl : 0 < l)
     (hf : 0 < F) (h : m*l < p) (e : F ≤ v*l^4) :
     F*m^4 < v*p^4 := by
   have h₀ : 0 < v := pos_of_mul_pos_left (lt_of_lt_of_le hf e) (by positivity)
@@ -55,22 +56,22 @@ def cyc (x a b c s : ℝ) : Matrix (Fin 3) (Fin 3) ℝ :=
 theorem seam (x a b c : ℝ) :
     (cyc x a b c (-1)).det - (cyc x a b c 1).det = 4*a*b*c := by
   simp [cyc,Matrix.det_fin_three]
-  <;> ring
+  ring
 theorem periodic (x a b c : ℝ) :
     (cyc x a b c 1).det = x*(x^2+2*(a+b+c)*x+3*(a*b+b*c+c*a)) := by
   simp [cyc,Matrix.det_fin_three]
-  <;> ring
+  ring
 theorem cofactor (a b c : ℝ) :
     (a+b)*(b+c)-b^2 = a*b+b*c+c*a := by ring
 theorem channel (a b c : ℝ) (ha : 0 < a) (hb : 0 < b) (hc : 0 < c) :
-    (c/a)/(c/b)=b/a := by field_simp
+    (c/a)/(c/b)=b/a := by field_simp; ring
 theorem static (r w z : ℝ) (hw : 0 < w) (hz : 0 < z) :
-    4*(z*r/4)/(z/w)=w*r := by field_simp
+    4*(z*r/4)/(z/w)=w*r := by field_simp; ring
 theorem traceGap (a b : ℝ) (ha : 0 < a) (hb : 0 < b) :
     1/(a+b)<1/a := by
   exact one_div_lt_one_div_of_lt ha (by linarith)
 theorem portGain (x y u v : ℝ) (hu : 0 < u) (hv : 0 < v) (hy : 0 < y) :
-    ((u*x)/(v*y))/(u/v)=x/y := by field_simp
+    ((u*x)/(v*y))/(u/v)=x/y := by field_simp; ring
 theorem phaseOrder (x t : ℝ) (ht : 0 < t) (h : 2 < x) (h1 : t ≤ 1) :
     1 < (x+2*t)/(x-2*t) := by
   rw [lt_div_iff₀ (by linarith : 0 < x-2*t)]
@@ -96,6 +97,38 @@ theorem energy (p m : ℝ) (hm : 0 < m) :
 theorem thermal (n : ℝ) (hn : 3 ≤ n) : 2/7 < n*(30/7)*(46/1000) := by linarith
 theorem contact (p q b f : ℝ) (h : b=f) :
     p*b-q*f=(p-q)*f := by rw [h]; ring
+def tf (t tr g : ℝ) := t-tr*g/4
+theorem dropOut (t tr g v : ℝ) : tf (t-v*g) (tr-4*v) g=tf t tr g := by
+  unfold tf
+  ring
+theorem fixedVariation (K R V dVol : ℝ) (h : dVol=0) :
+    K*R + V*dVol = K*R := by simp [h]
+theorem response (G C A L : ℝ) (h : C*A*G=12*Real.pi*L^2)
+    (hc : 0<C) (ha : 0<A) : G=12*Real.pi*L^2/(C*A) := by
+  rw [eq_div_iff (by positivity : C*A ≠ 0),mul_comm G]
+  exact h
+theorem bianchi (dR dT k : ℝ) (h : dR/2-dR/4=k*(0-dT/4)) :
+    dR+k*dT=0 := by linarith
+theorem floorScope (rho G V C b : ℝ) (hc : 0<C)
+    (ident : 2*C^2*(rho*G^2)=9*|V|) (prior : 2*C^2*b ≤ 9*|V|) :
+    b ≤ rho*G^2 := by
+  apply le_of_mul_le_mul_left _ (show 0 < 2*C^2 by positivity)
+  rw [ident]
+  exact prior
+theorem bypass (G b : ℝ) (hb : 0<b) :
+    ∃ rho : ℝ, rho*G^2 < b ∧ ∀ t tr g v : ℝ, tf (t-v*g) (tr-4*v) g=tf t tr g := by
+  exact ⟨0, by simpa using hb, dropOut⟩
+theorem chiral (x : ℝ) : (2:ℝ)-2=0 ∧ 2*(1-6*x)+1=3-12*x := by constructor <;> ring
+theorem vector : (2:ℝ)-2=0 ∧ (-4:ℝ)+1= -3 := by norm_num
+theorem mssm (x : ℝ) : 49*(3-12*x)-12*3=111-588*x ∧
+    52*(3-12*x)-12*3=120-624*x := by constructor <;> ring
+theorem countCov (a b v : ℝ) (ha : 0<a) (hb : 0<b) :
+    a*v/(a*b)=v/b := by field_simp <;> ring
+theorem bridge (x y z : ℝ) (h : x ≤ y) : x-z ≤ y-z := by linarith
+theorem noNoise (a b : ℝ) (h : a-b=0) : a=b := by linarith
+theorem clockRatio (m k : ℝ) (hk : 0<k) :
+    (k*m)/k=m := by field_simp
+
 end
 end L353
 #print axioms L353.unitDet
@@ -122,3 +155,16 @@ end L353
 #print axioms L353.energy
 #print axioms L353.thermal
 #print axioms L353.contact
+#print axioms L353.dropOut
+#print axioms L353.fixedVariation
+#print axioms L353.response
+#print axioms L353.bianchi
+#print axioms L353.floorScope
+#print axioms L353.bypass
+#print axioms L353.chiral
+#print axioms L353.vector
+#print axioms L353.mssm
+#print axioms L353.countCov
+#print axioms L353.bridge
+#print axioms L353.noNoise
+#print axioms L353.clockRatio
