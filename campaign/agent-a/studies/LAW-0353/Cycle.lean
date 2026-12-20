@@ -63,9 +63,9 @@ theorem periodic (x a b c : ℝ) :
   ring
 theorem cofactor (a b c : ℝ) :
     (a+b)*(b+c)-b^2 = a*b+b*c+c*a := by ring
-theorem channel (a b c : ℝ) (ha : 0 < a) (hb : 0 < b) (hc : 0 < c) :
+theorem channel (a b c : ℝ) (ha : 0 < a) (_hb : 0 < b) (hc : 0 < c) :
     (c/a)/(c/b)=b/a := by field_simp; ring
-theorem static (r w z : ℝ) (hw : 0 < w) (hz : 0 < z) :
+theorem static (r w z : ℝ) (_hw : 0 < w) (hz : 0 < z) :
     4*(z*r/4)/(z/w)=w*r := by field_simp; ring
 theorem traceGap (a b : ℝ) (ha : 0 < a) (hb : 0 < b) :
     1/(a+b)<1/a := by
@@ -123,11 +123,25 @@ theorem vector : (2:ℝ)-2=0 ∧ (-4:ℝ)+1= -3 := by norm_num
 theorem mssm (x : ℝ) : 49*(3-12*x)-12*3=111-588*x ∧
     52*(3-12*x)-12*3=120-624*x := by constructor <;> ring
 theorem countCov (a b v : ℝ) (ha : 0<a) (hb : 0<b) :
-    a*v/(a*b)=v/b := by field_simp <;> ring
+    a*v/(a*b)=v/b := by field_simp; ring
 theorem bridge (x y z : ℝ) (h : x ≤ y) : x-z ≤ y-z := by linarith
 theorem noNoise (a b : ℝ) (h : a-b=0) : a=b := by linarith
 theorem clockRatio (m k : ℝ) (hk : 0<k) :
     (k*m)/k=m := by field_simp
+
+-- Under a common additive shift in action per mark, the variance
+-- of the compound Poisson sum cannot be invariant for both signs.
+theorem poissonShift (m q d : ℝ) (hd : d ≠ 0)
+    (hp : q+2*d*m+d^2=q) (hn : q-2*d*m+d^2=q) : False := by
+  nlinarith [sq_pos_of_ne_zero hd]
+theorem innovation (x y r : ℝ) (h : y = r*x) :
+    y^2+x^2-2*x^2=(r^2-1)*x^2 := by rw [h]; ring
+theorem tension (mu sig a : ℝ) (h : 0 < a)
+    (h₁ : mu ≤ 2*sig) (h₂ : sig*a ≤ 1/10)
+    (h₃ : 1/5 < mu*a) : False := by
+  linarith [mul_le_mul_of_nonneg_right h₁ h.le]
+theorem pressure (rho p dr : ℝ) (h : dr=3*(rho+p)) (e : p= -rho) :
+    dr=0 := by linarith
 
 end
 end L353
@@ -168,3 +182,7 @@ end L353
 #print axioms L353.bridge
 #print axioms L353.noNoise
 #print axioms L353.clockRatio
+#print axioms L353.poissonShift
+#print axioms L353.innovation
+#print axioms L353.tension
+#print axioms L353.pressure
