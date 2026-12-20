@@ -1,0 +1,8 @@
+1. Reflected coupling: the j=1 covariance carries (d1+a)^2, the density response (d1+a).
+   a=0 -> (d1+a)^2=0.090, sign +; reflected a'=-2d1-a=-0.60 -> (d1+a')^2=0.090, sign -
+   So every stress covariance is blind to the sign, and only a count/density readout sees it (A: +/-0.450643).
+2. Crossing-time exponent at the uniform threshold, lazy walk (1/4,1/2,1/4), j=1 and j=2 terms only.
+   Threshold: B equals the long-time j>=2 drop, so M_q(t) = A1[1-cos^{2t}(q/2)] - kappa*S2(t) with S2(t)=sum_x P_t(x)^2 -> 0.
+   wavelengths [64, 128, 256, 512, 1024] first positive-crossing steps [31, 78, 194, 486, 1221]
+   fitted exponent t* ~ lambda^1.323 (A: 4/3 = 1.333; away from threshold the diffusive square law)
+   Analytic: A1 t q^2/4 ~ kappa/sqrt(2 pi t)  =>  t^{3/2} ~ q^-2  =>  t* ~ lambda^{4/3}
