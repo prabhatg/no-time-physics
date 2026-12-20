@@ -88,7 +88,7 @@ end
 theorem spectralScale (h b l j s c : ℝ) :
     -h^2*(l*j)*(-s)*(-b*c)*h^2 = -(h^4*b*l*(j*s*c)) := by ring
 theorem matched (q p dp j : ℝ) (hp : p≠0) :
-    q*dp*j = dp/p*(q*p*j) := by field_simp
+    q*dp*j = dp/p*(q*p*j) := by field_simp; ring
 theorem oddPair (j s : ℝ) : j+(-j)=0 ∧ (j*s+(-j)*(-s))/2=j*s := by
   constructor <;> ring
 theorem shifted (V : ℝ → ℝ) (x u d : ℝ) :
@@ -122,6 +122,49 @@ theorem timePower (a t : ℝ) : (a*t)^4=a^4*t^4 := by ring
 theorem rulerDiff (t l : ℝ) : (t+l)^2-(t-l)^2=4*t*l := by ring
 theorem cube (c a b : ℝ) :
     c*((a+b)^3-(a-b)^3)=2*c*b*(3*a^2+b^2) := by ring
+-- A finite collection of loaded edges in arbitrary dimension.
+variable {A V : Type} [DecidableEq A] [DecidableEq V]
+theorem vonLaue (position : V → A → ℝ) (start stop : ι → V) (dir : ι → A)
+    (T : ι → A → ℝ)
+    (unit : ∀ i k, position (stop i) k - position (start i) k =
+        if dir i = k then (1:ℝ) else 0)
+    (weak : ∀ (n : A) (f : V → ℝ), ∑ i, T i n * (f (stop i)-f (start i)) = 0)
+    (k n : A) :
+    ∑ i, T i n * (if dir i=k then (1:ℝ) else 0) = 0 := by
+  have h := weak n (fun v => position v k)
+  simp_rw [unit] at h
+  exact h
+
+theorem cut (start stop : ι → V) (J : ι → ℝ)
+    (closed : ∀ f : V → ℝ, ∑ i, J i * (f (stop i) - f (start i)) = 0) (v : V) :
+    ∑ i, J i * ((if stop i = v then 1 else 0) - (if start i = v then 1 else 0)) = 0 :=
+  closed (fun w => if w=v then 1 else 0)
+theorem mixedPlane (x t : ℝ) :
+    ((x+1)*(t+1)-x*(t+1))-((x+1)*t-x*t)=1 := by ring
+theorem momentLoad (a b c d : ι → ℝ) :
+    ∑ i, (a i * 1 + b i * 0 - c i * 0 - d i * 1) = (∑ i, a i) - ∑ i, d i := by
+  simp [Finset.sum_sub_distrib]
+theorem supportSplit (j h l r : ℝ) (sum : h*j + l*j + r=0) :
+    r = -(h+l)*j := by linarith
+theorem fraction (j h l : ℝ) (hj : j≠0) (hh : h≠0) :
+    l*j/(-h*j)=l/(-h) := by field_simp
+theorem splitNotUnique (j h u v : ℝ) :
+    h*j+(u+v)*j+(-(h+u)*j-v*j)=0 := by ring
+theorem twoPhases (h l r s : ℝ) (hr : r≠s) (hh : h≠0)
+    (a : h=l*r) (b : h=l*s) : False := by
+  have z : l*(r-s)=0 := by linarith
+  rcases mul_eq_zero.mp z with e|e
+  · exact hh (by rw [a,e,zero_mul])
+  · exact hr (sub_eq_zero.mp e)
+theorem insertionGap (p g C : ℝ) :
+    (4*p*g^2+C-(p*g)^2)-(C-(p*g)^2)=4*p*g^2 := by ring
+theorem energyGap (p g C h : ℝ) :
+    (4*p*g^2+C + h*(2*p*g^2)/2) - (C + h*(-p*g^2)/2)
+    = (4+3*h/2)*p*g^2 := by ring
+theorem strictGap (p g h : ℝ) (hp : 0<p) (hg : g≠0) (hh : -8<3*h) :
+    0 < (4+3*h/2)*p*g^2 := by
+  exact mul_pos (mul_pos (by linarith) hp) (sq_pos_of_ne_zero hg)
+theorem sparse (e x n : ℝ) : n*(e*x^4) = e*n*x^4 := by ring
 end
 end S356
 #print axioms S356.iterate
@@ -157,3 +200,15 @@ end S356
 #print axioms S356.timePower
 #print axioms S356.rulerDiff
 #print axioms S356.cube
+#print axioms S356.vonLaue
+#print axioms S356.cut
+#print axioms S356.mixedPlane
+#print axioms S356.momentLoad
+#print axioms S356.supportSplit
+#print axioms S356.fraction
+#print axioms S356.splitNotUnique
+#print axioms S356.twoPhases
+#print axioms S356.insertionGap
+#print axioms S356.energyGap
+#print axioms S356.strictGap
+#print axioms S356.sparse
