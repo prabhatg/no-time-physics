@@ -1,0 +1,30 @@
+name: LAW-0348 spectral proofs
+on:
+  push:
+    branches: ['agent-a/law-0348-gram']
+    paths: ['campaign/agent-a/studies/LAW-0348/Pairs.lean', '.github/workflows/law-0348-check.yml']
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /campaign/agent-a/archives/LAW-0348.*
+            /campaign/agent-a/studies/LAW-0348/
+      - name: Check linear response identities
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y elan
+          git clone --depth=1 --branch v4.19.0 https://github.com/leanprover-community/mathlib4.git /tmp/m348
+          cp campaign/agent-a/studies/LAW-0348/Pairs.lean /tmp/m348/
+          cd /tmp/m348
+          lake exe cache get
+          echo 'BEGIN348 LEAN'
+          lake env lean Pairs.lean
+          echo 'END348 LEAN'
