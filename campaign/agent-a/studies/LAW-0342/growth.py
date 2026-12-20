@@ -40,3 +40,22 @@ for mass in ['.000511','.105658','.938272','80.37','125.1','173']:
     if mass=='173':
         print('width time, ratio',fmt(hb/arb('1.4')),fmt(arb('1.4')/(m*J[0])))
         assert J[0]*g*age>10**9 and D[1]*g*age<1
+# Root enclosures for the full series. Analytic contraction and omitted-tail
+# proof in growth.md. Every printed bracket includes the truncation error.
+for name,b in [('J',[1,0,0]),('D',[2,-2,0]),('S',[3,-4,0]),('Q',[3,-7,4])]:
+    coeffs=[coeff(b,n) for n in range(18)]
+    for mass in ['.000511','.105658','.938272','80.37','125.1','173']:
+        m=arb(mass); t=(ell*m/hc)**2
+        def step(z):
+            log=t.log()+(-z).log()+acb(0,pi)
+            p=acb(0)
+            for a,c in coeffs[::-1]:p=p*(t*z)+a+c*log
+            return -1-t*z*p
+        z=acb(-1)
+        for _ in range(12):z=step(z)
+        err=2*(abs(z-step(z))+arb('1e-300'))
+        assert err<arb('1e-155')
+        rad=arb(0,err.upper()); root=z+acb(rad,rad)
+        gain=-(-root).sqrt().imag*age*m/hb
+        assert gain<0 if name=='S' else gain>0
+        print('enclosed',name,mass,'delta', (root+1).str(12),'e-folds',gain.str(12))
