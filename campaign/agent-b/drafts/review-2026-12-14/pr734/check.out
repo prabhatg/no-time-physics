@@ -1,0 +1,10 @@
+== 1. SU(3) quadratic Casimirs C2(b,c) = (b^2+bc+c^2+3b+3c)/3 and ratios to the triplet
+ triplet   C2 = 4/3, ratio = 1
+ sextet    C2 = 10/3, ratio = 5/2
+ octet     C2 = 3, ratio = 9/4
+ decuplet  C2 = 6, ratio = 9/2
+ A's flux model gives sextet/triplet = 2; Casimir scaling (exact in 2D Yang-Mills) gives 5/2
+== 2. Why the whole-action variation sees the future: toy action S = phi^T R phi with strictly retarded R
+ in-out gradient at z changes when only the future changes: -0.1696 -> -1.5348
+ retarded (in-in) response at z, (2R phi)_z: 1.2679 -> 1.2679 (unchanged)
+ the Schwinger-Keldysh (closed-time-path) variation replaces R + R^T by the retarded combination
