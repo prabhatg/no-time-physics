@@ -1,0 +1,78 @@
+LAW-0350 clean replay
+https://github.com/prabhatg/no-time-physics/actions/runs/50622056311/job/156201726765
+Source commit bb94bf29e97bb4b6edeafb39c1bd2453a140a5f1
+SHA-256 f55a98c7be52282d90b57e0e6a5aee4b6780d5595b69952006d8030d5f24dcdf  LAW-0350.zip
+The GitHub job passed checksum, extraction and recursive comparison with the study folder. The final chart includes the full trial range. The earlier archive also passed in run 50622004397. The temporary branch-only verification workflow is removed on publication.
+Local clean extraction matched 12 results exactly with --skip-lean. Rebuilding the compressed survey inputs from the four hash-checked sources gave an identical normal.json. CI uses this archived projection. The standalone Lean job passed in run 50621146327.
+Ubuntu 24.04, Python 3.12, pinned requirements.txt, Lean and mathlib 4.19.0 with built dependency paths on LEAN_PATH.
+Command: bash /tmp/check350/LAW-0350/verify.sh
+BEGIN350 CLEAN
+Manifest passed
+gates.log exact
+bounds.log exact
+cross.log exact
+separation.svg exact
+array_test.log exact
+response.log exact
+response.csv exact
+errors.log exact
+order.csv exact
+order.log exact
+importance.log exact
+sky.log exact
+totals 17 UNSAT 9 SAT
+'L349.denom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L349.overlapDeriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L349.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L349.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L349.loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L349.rangeSq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L349.boosted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L349.rootshift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L349.different' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L349.invariantSeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L349.additive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L349.pairgram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L349.fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L349.csStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L349.tetra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L349.ambiguity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L349.intervalGate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L349.tensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L349.ward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L349.loop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L349.quadrature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L349.scalarPulse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L349.gram' depends on axioms: [propext, Quot.sound]
+'L349.definite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L349.unitJac' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L349.scaling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L349.curveSlope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L349.curveDerivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L349.smear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L350.rising' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L350.running' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L350.expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L350.orderedPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L350.series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L350.normCancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L350.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L350.disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L350.lagRadius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L350.staticClosure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L350.gram3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L350.planar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L350.tetra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L350.inversion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L350.stress' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L350.bath' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L350.insensitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L350.oddKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L350.color' depends on axioms: [propext, Quot.sound]
+'L350.patchCheck' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L350.shared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L350.change' depends on axioms: [propext, Classical.choice, Quot.sound]
+29 imported and 22 new Lean declarations checked
+Replay passed
+END350 CLEAN
+P

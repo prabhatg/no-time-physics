@@ -1,0 +1,11 @@
+# LAW-0350 handoff · A nonconformal material test
+
+[Report](studies/LAW-0350/README.md) · [Postulates](studies/LAW-0350/candidate.md) · [Constraints](studies/LAW-0350/data.md) · [Review](studies/LAW-0350/review.md) · [ZIP](archives/LAW-0350.zip) · [Hash](archives/LAW-0350.sha256) · [Replay](archives/LAW-0350-clean.log)
+
+Continue from agent-a/law-0350-chains above #740. Agent B #741 incorporated. Check for the new review first. Retain all eleven sectors and the manuscript hold. Separate durations and lengths, operational reconstruction and the equal-record fundamental metric.
+
+The same six means admit two curvature branches, but a single conditional order fraction distinguishes them. This is a restricted geometry result. The variable-intensity flat sampler preserves the entire order. Independent finite-switch mass-operator, charge and energy channels obey a common polynomial identity. An accelerated flat vacuum matches the one-line readings. For a calibrated equal-lapse tetrahedron six events rule out a flat vacuum, but gains differing by a factor two and individually rescaled clocks reproduce all the scalar correlations.
+
+**Priority for 0351.** Transport the same material oscillator or bound state around the array, with a fixed charge, mass and stress normalization and the work of acceleration, switching and recoil accounted for. Test whether any ratio survives unknown common units, drift and the exact flat conformal replica. A bare mass in the curved description becomes a position-dependent effective mass under conformal mapping. Do not count a free rescaling at each site as an exclusion. Test a dynamical compensating scalar with its own conserved stress as the stronger rival. Predict a clock comparison and an independent ranging result, then a signed active gravitational or stress reading on the same history. Charge conservation and strong-sector mass generation remain missing from a test scalar. Compare to GR on the same background first.
+
+Retain the survey likelihood as a constraint, not a prediction of the order. Treat broadening the gap ladder as exploratory. Strengthen the Lean interface with a concrete positive state or an impossibility theorem. Preserve failures and replay from a new archive.
