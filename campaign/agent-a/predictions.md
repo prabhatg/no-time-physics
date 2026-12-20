@@ -388,3 +388,16 @@ At LAW-0320 the nonlocal length proposed in #681 was uncalibrated. LAW-0321 sets
 |Failed|The positive chain is automatically stable and thermally viable.|The link opens and the smallest fully thermal ring adds .602 relativistic species equivalents.|
 |Nonunique|A Hermitian link spectrum selects a cutoff.|[Order test](studies/LAW-0353/ordercheck.md). Four maps disagree. Marked duration and length succeed in 12 and 9 of 12 at 1,024.|
 |Power correction|The previous drift test could decide whether to keep the scalar.|[Power](studies/LAW-0353/stars.md) near 5% on ordinary two-sided test. Conditional breathing peaks 1.68 and 1.79 times 10⁻²⁵ at 10 kpc for the example.|
+
+## [LAW-0354](studies/LAW-0354/README.md) · Two spectral integrals and independent windows
+
+|Status|Claim|Evidence and scope|
+|---|---|---|
+|Excluded in the named class|Positive boost-invariant conserved vacuum stress without a zero atom gives four-volume white scaling.|[Dilation bound](studies/LAW-0354/ward.md) gives RMS ratio ≤1/8 when both widths double, versus white 1/4. Conformal massless matter gives 1/16.|
+|Resolved rival|A preferred timelike gradient mimics all concentric isotropic white comparisons.|Varying time alone gives variance ratio .16 versus .50. Its background enthalpy is an independent cost.|
+|Failed calibration|The finite SJ calculation supplies a robust conserved contact.|[Fitted slopes](studies/LAW-0354/sj.log) move from 2.30–2.46 to 3.77 and the local divergence diagnostic stays large.|
+|Conditional|Two independent spectral reductions bound the finite twist energy.|[Bands](studies/LAW-0354/bands.md) contain the signed-log result in 255/255 intervals. H alone is independent of scalar improvement. No absolute offset measured.|
+|Conditional|A unit-strength portal survives at the uniform inferred gap.|[Laboratory check](studies/LAW-0354/torsion.md) gives about 5.11–7.96 meV, with 11/80 disordered trials beyond the magnitude screen.|
+|Mixed|An order-only inverse recovers unequal-time spacelike separation.|[Results](studies/LAW-0354/order.log) at 65,536 give 1.78% RMS for a boosted pair, .342% for duration. Near-null has 21 missing.|
+|Excluded kinematically|The prior stellar radial modes radiate the meV pole on shell.|[Frequency thresholds](studies/LAW-0354/channels.log) below 1.45×10⁻¹¹ eV.|
+|Conditional|Scalar and shear tidal projections separate stress components.|[Detector](studies/LAW-0354/detector.md) gives corrected ratio 3B/(4A) in one timelike bin. Unknown correlated support noise can exactly imitate it.|

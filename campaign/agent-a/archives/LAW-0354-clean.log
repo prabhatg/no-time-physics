@@ -1,0 +1,70 @@
+GitHub Actions clean replay of the published ZIP
+https://github.com/prabhatg/no-time-physics/actions/runs/50645469195
+Commit 40c35c10209c6a46acfde1b4fa64dde90859eac3
+db69b05bfe0be981b3079d19e9d36a7e8800a72eb9371b022ad903a4b5657fb9  LAW-0354.zip
+
+Manifest passed
+gates.log exact
+tests.svg exact
+ward.log exact
+cut.log exact
+bands.csv exact
+bands.log exact
+windows.csv exact
+windows.log exact
+channels.log exact
+detector.log exact
+order.csv exact
+order.log exact
+torsion.log exact
+decohere.log exact
+sj.csv exact
+sj.log exact
+totals 21 UNSAT 11 SAT
+'N354.scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N354.dirac' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N354.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N354.onlyF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N354.gapPoly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N354.fpos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N354.hpos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N354.derivS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N354.derivF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N354.expansionF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N354.expansionH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N354.coeffF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N354.coeffH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N354.supertrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N354.sumF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N354.sumH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N354.endterm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N354.cancelTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N354.ward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N354.variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N354.connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N354.gauss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N354.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N354.fall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N354.anisotropic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N354.corr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N354.whiteFail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N354.whiteMix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N354.stiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N354.focus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N354.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N354.shot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N354.conserved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N354.isotropic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N354.traceFree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N354.projector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N354.energy00' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N354.localWhite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N354.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N354.oddLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N354.tailCoeffs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N354.higher' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N354.ratioMono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N354.bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'N354.increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+45 Lean declarations checked
+Replay passed
