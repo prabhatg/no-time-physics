@@ -132,7 +132,8 @@ theorem gram {ι : Type} (s : Finset ι) (p m w : ι → ℝ)
 theorem beam (x : ℝ) (hx : -1 ≤ x) (hx' : x ≤ 1) :
     |2-(1-x)^2| ≤ 2 := by
   rw [abs_le]
-  constructor <;> nlinarith [sq_nonneg (1-x)]
+  constructor 
+  nlinarith [sq_nonneg (1-x)]
 
 theorem reachChange (tau base delay : ℝ)
     (h : base ≤ tau) (hh : tau < base + delay) :
@@ -141,7 +142,7 @@ theorem reachChange (tau base delay : ℝ)
 theorem redshift (u m p : ℝ) (hu : u ≠ 0) :
     u^2*m^2 + u^4*(p/u)^2 = u^2*(m^2+p^2) := by
   field_simp
-  <;> ring
+  ring
 
 theorem supported (energy pressure wall : ℝ) (h : pressure + wall = 0) :
     energy + pressure + wall = energy := by linarith
@@ -152,7 +153,112 @@ theorem overlap (x : ℝ) :
 theorem densityRival (n t r : ℝ) (hr : r ≠ 0) :
     (n/r^4)*(r*t)^4 = n*t^4 := by
   field_simp
-  <;> ring
+  ring
+structure Pole where
+  A : ℝ
+  B : ℝ
+  C : ℝ
+  D : ℝ
+  E : ℝ
+  w : ℝ
+  slow : w ≤ 1
+  speed : 0 < w
+  tensor : 0 ≤ E
+  vector : 0 ≤ D+2*w*E
+  tt : C+E/2 = 0
+  atMix : B+C*w = 0
+  aa : A+(2*B+D)*w+(C+E)*w^2 = 0
+
+theorem speedIdentity (p : Pole) :
+    p.B-p.A = (1-p.w)*p.B + p.w*(p.D+2*p.w*p.E) := by
+  linear_combination -p.aa + 3*p.w*p.atMix - 2*p.w^2*p.tt
+
+theorem bPositive (p : Pole) : 0 ≤ p.B := by
+  have hb : p.B = p.w*p.E/2 := by
+    linear_combination p.atMix - p.w*p.tt
+  rw [hb]
+  exact div_nonneg (mul_nonneg p.speed.le p.tensor) (by norm_num)
+
+theorem diffPositive (p : Pole) : 0 ≤ p.B-p.A := by
+  rw [speedIdentity]
+  exact add_nonneg (mul_nonneg (sub_nonneg.mpr p.slow) (bPositive p))
+    (mul_nonneg p.speed.le p.vector)
+
+theorem rigidity (p : Pole) (heq : p.B-p.A = 0) :
+    p.A=p.B ∧ p.C= -p.B ∧ p.D= -4*p.B ∧ p.E=2*p.B ∧ (p.w=1 ∨ p.B=0) := by
+  have h1 := mul_nonneg (sub_nonneg.mpr p.slow) (bPositive p)
+  have h2 := mul_nonneg p.speed.le p.vector
+  have hz := speedIdentity p
+  have hv : p.D+2*p.w*p.E = 0 := by
+    apply (mul_eq_zero.mp (show p.w*(p.D+2*p.w*p.E) = 0 by linarith)).resolve_left
+    exact ne_of_gt p.speed
+  have hw : (1-p.w)*p.B = 0 := by linarith
+  have hb : p.B = p.w*p.E/2 := by
+    linear_combination p.atMix - p.w*p.tt
+  rcases mul_eq_zero.mp hw with h | h
+  · have hu : p.w=1 := by linarith
+    rw [hu] at hv hb
+    exact ⟨by linarith, by linarith [p.tt], by linarith, by linarith, Or.inl hu⟩
+  · have he : p.E=0 := by
+      exact (mul_eq_zero.mp (show p.w*p.E=0 by linarith)).resolve_left (ne_of_gt p.speed)
+    rw [he] at hv
+    exact ⟨by linarith, by linarith [p.tt], by linarith, by linarith, Or.inr h⟩
+
+theorem finitePoles {ι : Type} (s : Finset ι) (p : ι → Pole)
+    (a : (∑ i ∈ s, (p i).A) = 1/2) (b : (∑ i ∈ s, (p i).B) = 1/2)
+    (i : ι) (hi : i ∈ s) :
+    (p i).A=(p i).B ∧ (p i).C= -(p i).B ∧ (p i).D= -4*(p i).B ∧
+    (p i).E=2*(p i).B ∧ ((p i).w=1 ∨ (p i).B=0) := by
+  apply rigidity
+  have h : (∑ j ∈ s, ((p j).B-(p j).A)) = 0 := by
+    rw [Finset.sum_sub_distrib, b, a, sub_self]
+  exact (Finset.sum_eq_zero_iff_of_nonneg (fun j _ => diffPositive (p j))).mp h i hi
+-- First variations. Inputs are the two integrated responses in the exterior.
+def tilt (g m p : ℝ) := ((1-g)*m+(1+g)*p)/2
+def radar (g : ℝ) := (1+g)*Real.log 2 - 1
+def segment (r v : ℝ) := Real.log ((r+v)/(r-v))/v
+def lapse (r v : ℝ) := -(1+v^2)/(1-v^2)*segment r v/2
+def fixedCone (r v : ℝ) :=
+  -3/4*((1-r^2/v^2)*segment r v+2*r/v^2)
+theorem moments (r v i j k : ℝ) (hv : v ≠ 0)
+    (a : r*i+v*j=2) (b : r*j+v*k=0) :
+    i-k=(1-r^2/v^2)*i+2*r/v^2 := by
+  field_simp
+  
+  nlinarith [congrArg (fun x => r*x) a, congrArg (fun x => v*x) b]
+
+theorem lineGR (r v : ℝ) (h : 1-v^2 ≠ 0) (hv : v ≠ 0) :
+    lapse r v = -((1+v^2)*Real.log ((r+v)/(r-v)))/(2*v*(1-v^2)) := by
+  unfold lapse segment
+  field_simp
+  ring
+
+theorem lineFixed (r v j k : ℝ) (hv : v ≠ 0)
+    (a : r*segment r v + v*j = 2) (b : r*j + v*k = 0) :
+    -3/4*(segment r v - k) = fixedCone r v := by
+  rw [moments r v _ j k hv a b]
+  rfl
+
+theorem tiltAffine (g m p : ℝ) :
+    tilt g m p = (m+p)/2 + g*((p-m)/2) := by unfold tilt; ring
+theorem tiltRead (g m p : ℝ) (h : p ≠ m) :
+    (2*tilt g m p-m-p)/(p-m)=g := by
+  apply (div_eq_iff (sub_ne_zero.mpr h)).2
+  unfold tilt
+  ring
+theorem staticBlind (g m : ℝ) : tilt g m m = m := by unfold tilt; ring
+theorem radarAffine (g : ℝ) :
+    radar g = (Real.log 2 - 1)+g*Real.log 2 := by unfold radar; ring
+theorem radarRead (g : ℝ) :
+    (radar g + 1)/Real.log 2 - 1 = g := by
+  have h : Real.log 2 ≠ 0 := ne_of_gt (Real.log_pos (by norm_num))
+  unfold radar
+  rw [sub_add_cancel, mul_div_cancel_right₀ _ h]
+  ring
+
+theorem noReachOnThinning {α : Type} (R : α → α → Prop) (keep : α → Prop)
+    (x y : Subtype keep) :
+    (fun i j : Subtype keep => R i.val j.val) x y ↔ R x.val y.val := Iff.rfl
 end W368
 #print axioms W368.nullSplit
 #print axioms W368.basisExpansion
@@ -178,3 +284,17 @@ end W368
 #print axioms W368.supported
 #print axioms W368.overlap
 #print axioms W368.densityRival
+#print axioms W368.speedIdentity
+#print axioms W368.bPositive
+#print axioms W368.diffPositive
+#print axioms W368.rigidity
+#print axioms W368.finitePoles
+#print axioms W368.moments
+#print axioms W368.lineGR
+#print axioms W368.lineFixed
+#print axioms W368.tiltAffine
+#print axioms W368.tiltRead
+#print axioms W368.staticBlind
+#print axioms W368.radarAffine
+#print axioms W368.radarRead
+#print axioms W368.noReachOnThinning
