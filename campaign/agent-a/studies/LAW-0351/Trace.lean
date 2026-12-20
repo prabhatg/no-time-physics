@@ -164,10 +164,10 @@ theorem projector {ι : Type} [Fintype ι] [DecidableEq ι] (p : ι → ℝ)
     (hp : ∀ i, p i = 0 ∨ p i = 1) :
     Matrix.diagonal p * Matrix.diagonal p = Matrix.diagonal p := by
   rw [Matrix.diagonal_mul_diagonal]
-  congr 1
-  funext i
-  change p i * p i = p i
-  rcases hp i with h|h <;> simp [h]
+  have eq : (fun i => p i * p i) = p := by
+    funext i
+    rcases hp i with h|h <;> simp [h]
+  rw [eq]
 
 theorem compression {ι : Type} [Fintype ι] [DecidableEq ι] (P W : Matrix ι ι ℂ)
     (hp : P * P = P) : P * (P * W * P) * P = P * W * P := by
@@ -178,6 +178,18 @@ theorem countTie (a g r : ℝ) (ha : 0 < a) :
     (r/a^4)*(a^2*g)^2 = r*g^2 := by
   field_simp
   ring
+
+theorem affineAlias (n h v d : ℝ) :
+    n*h/6 + v+(n-2)*d = n*(h+6*d)/6 + (v-2*d) := by ring
+
+theorem recover (h v k : ℝ) :
+    4*(4*h^2+15*h*v+15*v^2+5*k)-3*(5*h+10*v)^2/5 = h^2+20*k := by ring
+
+theorem stressRival (w k a c : ℝ) (h : k^2=w^2) :
+    k^2*a-3*w^2*a+2*c*k^2*a = -2*(1-c)*w^2*a := by rw [h]; ring
+
+theorem capacity (K k pure mixed : ℕ) (h : k=pure+mixed)
+    (r : pure+2*mixed ≤ K) : mixed ≤ min k (K-k) ∧ 2*k-K ≤ pure := by omega
 
 end
 end L351
@@ -215,3 +227,8 @@ end L351
 #print axioms L351.projector
 #print axioms L351.compression
 #print axioms L351.countTie
+
+#print axioms L351.affineAlias
+#print axioms L351.recover
+#print axioms L351.stressRival
+#print axioms L351.capacity
