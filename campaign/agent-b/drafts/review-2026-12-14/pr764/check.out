@@ -1,0 +1,20 @@
+1. Overlap of two equal causal diamonds with common centre and relative rapidity eta
+  d=2 eta=0.6931  Monte Carlo 0.5001  e^-eta 0.5000
+  d=2 eta=1.0000  Monte Carlo 0.3682  e^-eta 0.3679
+  d=4 eta=0.6931  Monte Carlo 0.5005  e^-eta 0.5000
+  d=4 eta=1.0000  Monte Carlo 0.3683  e^-eta 0.3679
+  v = 0.6c has rapidity atanh(0.6) = 0.693147 = ln 2 = 0.693147
+2. g* from M: g* = 12 pi/(C M) at L = l
+  SM, xi=0      C=  1  g* in [5.518527, 5.518983]  l/l_P in [0.42567, 0.42569]
+  SM+3, xi=0    C=  4  g* in [1.379632, 1.379746]  l/l_P in [0.85133, 0.85137]
+  MSSM, xi=0    C=111  g* in [0.049716, 0.049721]  l/l_P in [4.48469, 4.48487]
+  MSSM, xi=1/6  C= 13  g* in [0.424502, 0.424537]  l/l_P in [1.53477, 1.53483]
+  L -> 2L multiplies g* by 4
+3. Jensen screen a*zeta(2) <= M with a = 4/sqrt6: 2.686166 <= 6.830807869
+4. Kallen-Lehmann: a positive spectral measure gives D(k^2) = int rho(s)ds/(k^2+s) >= rho-weight/k^2 asymptotically,
+   so a propagator falling faster than 1/k^2 (as 1/F with F saturating gives a contact, not decay) cannot be positive:
+   z*D(z) for a positive spectrum tends to total weight 2.0 : [1.9997 2.     2.    ]
+5. The order's own curvature coupling: B -> box - R/2 means xi = 1/2, so each real scalar has C = 1 - 6(1/2) = -2
+  SM    C(xi=1/2) = -11
+  SM+3  C(xi=1/2) = -8
+  MSSM  C(xi=1/2) = -183
