@@ -253,3 +253,15 @@ At LAW-0320 the nonlocal length proposed in #681 was uncalibrated. LAW-0321 sets
 |Reject the two tested unrestricted stability prescriptions|[Minimal inverse](studies/LAW-0341/pole.md) has a growing pair. [Ordinary mass insertion](studies/LAW-0341/mass.md) also fails at small nonzero mass in the infinite homogeneous mean.|Seek an explicitly stable kernel or causal mass vertex.|
 |Retain the controlled reciprocal model|[Hidden line](studies/LAW-0341/reciprocal.md) at squared mass six in k units. The Y weight is 6/(A+2), X sees zero. Its disappearance under detuning limits interpretation.|Calibrate both sources and a one-percent admixture with measured work.|
 |Reject abundance from the spectrum alone|[Conditional dark production](studies/LAW-0341/dark.md) becomes cold but requires extra data. One of 18 supplied examples lands within a factor of two of 5.4. The earlier N^(−4/11) branch stays conditional.|Fix a production model before fitting the relic, then test the power spectrum.|
+
+## LAW-0343 · Which spectrum is physical?
+
+[Previous constraints](LAW-0342-handoff.md) · [Report](studies/LAW-0343/README.md)
+
+|Status|Claim|Test|
+|---|---|---|
+|Exclude within class|Ordinary volume rows at fixed density reproduce a positive retarded scalar spectrum for all drives with finite RMS.|[Shrinking cone proof](studies/LAW-0343/audit.md) covers arbitrary correlated source-independent weights.|
+|Carry conditionally|Null incidence plus pilot counts gives exact massive KG mean. The fixed S list also passes the prior mass growth screen but fails positivity.|[Global spectrum](studies/LAW-0343/kernel.md) requires a preparation frame. The site covariance cost diverges in the global extension.|
+|Open|The BD action and matter share an operator.|[Curvature test](studies/LAW-0343/bridge.md) detects R/3 discrepancy. P(1/2)=1 and P(1)≤0 give an affine half-space. Direct BD weights violate normalization.|
+|Limit|A positive state on each cluster implies vacuum statistics.|[Silent probe](studies/LAW-0343/state.md) refutes this implication. Correlating clusters costs a shared preparation.|
+|Carry conditionally|All bulk order probabilities at fixed density identify a smooth diamond up to isometry.|[Theorem](studies/LAW-0343/geometry.md). Echo and flux summaries still admit inequivalent lengths. No ontological inference.|
