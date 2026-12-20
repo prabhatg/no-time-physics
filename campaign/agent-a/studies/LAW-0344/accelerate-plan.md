@@ -1,0 +1,3 @@
+# New preparation after the degree-128 miss at .99
+
+Keep the same depth and three shear circuit. Give it a certified upper edge r of the absolute spectrum. Set q=(1−√(1−r²))/(1+√(1−r²)). At z=c²=r²(1+cos θ)/2 approximate each fractional power by the squared modulus of the binomial factor (1−q exp(iθ))^±1/4 truncated through n, normalized by (1+q)^∓1/2. This is a Chebyshev polynomial of degree n in the original variable z. Bound both factor tails by q^(n+1)/(1−q), propagate into all quadrature variances. Predict 1% certified at .99 and 128, and test .9999 at the same degrees and 512. Track cost of the extra spectral bound, retain baseline miss. Use Arb.
