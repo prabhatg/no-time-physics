@@ -129,7 +129,9 @@ theorem overlapRoot (A B H p u z : ℝ) (hp : p^2=A*B)
     H*(H*z^2-2*p*z+A+B-H)=0 := by
   calc
     _ = (H*z-p)^2-p^2+H*(A+B-H) := by ring
-    _ = 0 := by\n      rw [show H*z-p = u by linarith, hp, hu]\n      ring
+    _ = 0 := by
+      rw [show H*z-p = u by linarith, hp, hu]
+      ring
 
 end L348
 #print axioms L348.degree
