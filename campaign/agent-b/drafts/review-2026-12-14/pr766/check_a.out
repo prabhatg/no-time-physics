@@ -1,0 +1,20 @@
+1. Curvature weights C=-2Ns+Nw-4Nv and g*=12pi/(C M)
+  SM: C(xi=1/2)=-11 g*=-0.501689 | C(xi=1/6)=-3 g*=-1.83953 | extra Weyls to reach C=+1: xi=1/2 -> 12  xi=1/6 -> 4
+  SM+3: C(xi=1/2)=-8 g*=-0.689823 | C(xi=1/6)=0 g* undefined (C=0) | extra Weyls to reach C=+1: xi=1/2 -> 9  xi=1/6 -> 1
+  MSSM: C(xi=1/2)=-183 g*=-0.0301562 | C(xi=1/6)=13 g*=0.424506 | extra Weyls to reach C=+1: xi=1/2 -> 184  xi=1/6 -> 0
+2. Zeros of F/a = 1-J on the principal sheet
+  |1-J(z0)| = 2.26919e-11 ; |1-J| at z0+0.05 = 0.00901607
+  root (findroot, first run): (-25.3840413101 + 3.79522481694j)
+  frequency w = (5.05224 - 0.375598j) (Im part is the growth/decay rate per L; A quotes .376)
+4. Short-range potential ratio for the path control
+  int rho = (-1.0 + 1.4028686e-15j)
+  ratio at x=0.1: (0.236454 + 1.04836e-15j)
+  ratio at x=1: (0.930738 + 7.61971e-17j)
+  ratio at x=2: (0.994829 + 4.13866e-18j)
+5. Rapidity estimator spread, eta=-log(K/N), N=16384
+  eta=3 delta-method sd = 0.03413
+  eta=6 delta-method sd = 0.1567
+6. Pion phases, independent GKPY 2011 (Garcia-Martin et al.) formulas at sqrt(s)=0.5 GeV
+  delta_1^1 = 5.687 deg  delta_2^0 = 0.3468 deg  sin^2(diff) = 0.0086619 (A central 0.0091-0.0097)
+7. Inverse residual: D=Box-R/2, P=(Box-R/6)^-1 at constant R => D P - I = -(R/3) P
+   0
