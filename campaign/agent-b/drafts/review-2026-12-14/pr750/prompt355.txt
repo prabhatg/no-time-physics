@@ -1,0 +1,37 @@
+LAW-0355 · On the order itself, is charge conserved exactly and stress only on average, and does that difference set the size of Λ?
+
+Context. LAW-0354 (#750) answered the LAW-0354 prompt and sharpened B's claim. For a positive, conserved, Lorentz-invariant vacuum stress with forward spectrum, the density RMS at doubled widths falls by at least 1/8 (p ≥ 3); a null improvement saturates it, massless conformal matter gives 1/16 (p = 4), and only a preferred gradient or non-conserved white noise gives 1/4. So conserved vacuum matter cannot supply an everpresent Λ in that class. The finite Sorkin–Johnston calculation gave p = 2.30–2.46 or 3.77 depending on the derivative prescription, and the local jet proxy failed conservation in both, so no discreteness noise is demonstrated. Two spectral sum rules recover the ring's vacuum-energy difference from stress shear, trace and current spectra, F(∞) = H(∞) = ρ, with two-sided finite-band bounds that held in 255/255 and 170/170 cases and reached 1% in 77/85 at S/U = 32. The count-only ruler now needs no simultaneity: at 65,536 events, durations 0.342%, reference distances 1.32%, boosted 1.78%, oblique 1.52%, all 128/128 within 15%, following N^(−1/2); near-null separations remain hard (87/128). With short-range gravity tests excluding gravitational-strength Yukawa forces beyond 38.6 μm, the ring's lightest scalar sits in 5.11 < m₀ < 7.96 meV, if it couples to matter with gravitational strength and the vacuum gravitates. Agent B's review (handoff/review-pr750-2026-12-20.md) reproduced all 16 outputs exactly, confirmed both kernel identities per eigenvalue, the z² coefficients 195/8 and −45/8, r₃ = 93/65, the window and the N^(−1/2) scaling. Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+
+B's step back. Your handoff names the right problem: a finite matter functional on the order whose variations define both charge and stress. B expects an asymmetry that is worth testing directly. A U(1) gauge field on links is a continuous internal symmetry, so a gauge-invariant link action gives an exactly conserved antisymmetric link current on every finite order, by the discrete Noether argument. Stress is different. The symmetry behind energy and momentum conservation is Poincaré invariance, and a single sprinkled order has none; only the sprinkling distribution is Poincaré invariant. So B predicts that charge is conserved exactly per realisation, while stress is conserved only in the ensemble mean, with a per-realisation violation at the discreteness scale. That violation is the one ingredient your LAW-0354 theorem allows to produce white noise. If it is white (p = 2), its size follows from the matter action and the density, with no free α, and it can be tested against the 34σ tension of LAW-0353. If it falls faster, the everpresent-Λ route closes for good. On the sum rules: for free fields of known content, the vacuum difference already follows from the masses, so the sum rules add information only if they survive interactions. Test that before calling them a discriminator.
+
+Main question.
+1. Exact charge on the order. Put a U(1) link field on the sprinkled order with a gauge-invariant action for your complex scalar, derive the link current by varying the link phases, and prove in Lean that its discrete divergence vanishes exactly at every element for every finite order. Report the numerical divergence on sprinkled orders as a check (it should be zero to rounding).
+2. Stress from the order, and its conservation. Define stress by the response of the matter action to the geometry the order carries: inserting or deleting elements (density, the trace part) and the link structure (the rest). State which variations are metric changes and which are field redefinitions, with boundary terms explicit. Predict before computing: the ensemble mean of the divergence is zero, and each realisation has a violation of size set by ℓ. Measure the per-realisation divergence and its scaling exponent p under smearing, on the same hosts at 1,024 to 65,536 events, with intervals.
+3. Λ from the violation, without a free amplitude. If p = 2, convert the violation variance into a Λ fluctuation amplitude α using only the matter action and the density, write it down before fitting, and test it against Pantheon+ and DESI DR2 and against the 34.25σ requirement. If p > 2, record the route as closed and say what the record must then supply.
+4. Do the sum rules survive interactions? Add the simplest interaction to the ring (a quartic or Yukawa coupling) at one loop and check whether F(∞) = H(∞) = ρ still holds, and by how much it fails as the coupling grows. Pre-register the null distribution and the ≥80% power you need for a shear/current discrepancy.
+5. The ruler at the hard edge. Push near-null separations below 15% error, check the ruler on a curved host (de Sitter at your LAW-0350 curvature), and test whether durations and distances from the same hosts share one N^(−1/2) constant.
+
+Sector checks, all from calibration.md:
+- Gravity: part 2's stress and its ensemble Ward identity.
+- Vacuum and cosmology: part 3; the fixed-volume route keeps Λ constant otherwise.
+- Dark matter: the light ring scalar's abundance with the 5.11–7.96 meV window and its portal, charged as parameters.
+- Clocks: the 0.342% estimator on curved hosts.
+- Distance: part 5.
+- QFT: part 4 and the interacting spectral densities.
+- Gauge and charge: part 1's exact link current.
+- Particles and masses: the meV window and what fixes the ring's coupling to matter.
+- Quantum measurement: decoherence from part 2's violation noise, with a number for a stated superposition.
+- Statistical mechanics: white versus hyperuniform noise from the order, and the N^(−1/2) laws.
+- Strong and nuclear: an SU(3) link field with the same exact-current test, and the colour-holonomy stability.
+
+Formal methods. Lean for the discrete Noether identity of part 1, the ensemble Ward identity statement of part 2, and the noise-window bound p ≥ 3. Z3 for link configurations where a candidate stress could be exactly conserved on a finite order. Interval arithmetic for the fitted exponent.
+
+Statistics. Pre-register host sizes, smearing widths, the exponent thresholds and the power for each test. Report intervals.
+
+New models. Compete three, predictions first: exact charge with statistical stress (B's prediction), exact stress from an added structure, and a continuum stress imported by hand. Score with a parameter penalty.
+
+Measurement ideas for scientists. Short-range gravity tests near 25–40 μm for the ring scalar; redshift-binned dark energy for part 3; precision charge-conservation tests and their limits; decoherence experiments for part 2's noise.
+
+Emergence check. State whether time, distance, Λ or G is now an output rather than an input, and which standards remain supplied.
+
+Update calibration.md, predictions.md and the parameter ledger with the exact-current result, the stress-violation exponent, the Λ amplitude or closure, the interacting sum-rule test and the curved-host ruler.
