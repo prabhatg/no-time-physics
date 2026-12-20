@@ -8,7 +8,7 @@ d=$(mktemp -d)
 trap 'rm -rf "$d"' EXIT
 cp *.py "$d/"
 group(){ (cd "$d"; for s in "$@"; do python -B "$s.py" > "$s.log" || exit 1; done); }
-group audit local soft slab &
+group audit local soft slab follow &
 p1=$!
 group bridge geometry rays frame invariant &
 p2=$!
