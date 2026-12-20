@@ -1,4 +1,4 @@
-import Mathlib
+import Ports
 open Finset Filter
 namespace L350
 noncomputable section
@@ -95,7 +95,9 @@ theorem series (a b : ℕ → ℝ) (bp : ∀ i, 0 < b i)
   exact lt_of_lt_of_le first (ge_of_tendsto tt (eventually_atTop.2 ⟨2,fun _ hn => m hn⟩))
 
 theorem normCancel (a b w : ℝ) (hb : 0 < b) (hw : 0 < w) :
-    (w*a)/(w*b)=a/b := by field_simp
+    (w*a)/(w*b)=a/b := by
+  field_simp
+  ring
 
 theorem scale (k x v : ℝ)  : (k*x)^2*v = k^2*(x^2*v) := by ring
 
@@ -145,15 +147,57 @@ theorem insensitive (u v d : ℝ) :
 
 theorem oddKernel (w z : ℝ) (hz : z ≠ 0) (hne : z ≠ 1) :
     (-w)/(1/z-1)-w/(z-1)=w := by
-  have hh : 1/z-1 ≠ 0 := by
-    intro h
-    have t := (div_eq_iff hz).mp (sub_eq_zero.mp h)
-    apply hne
-    linarith
+  have e : 1/z-1 = -(z-1)/z := by field_simp; ring
+  rw [e, div_div_eq_mul_div]
+  have h : z-1 ≠ 0 := sub_ne_zero.mpr hne
   field_simp
   ring
 
 theorem color (n : ℤ) : (3*n)%3=0 := by omega
+
+structure Patch where
+  Event : Type
+  before : Event → Event → Prop
+  irrefl : ∀ i, ¬before i i
+  trans : ∀ i j k, before i j → before j k → before i k
+  density : ℝ
+  H : ℝ
+  e : ℝ
+  G : ℝ
+  rate : 0 < density
+  expanding : 0 < H
+  gravity : 0 < G
+  -- Background and response assumptions. No field equation is inferred.
+  Lambda : ℝ
+  xi : ℝ
+  mass : ℝ
+  vacuum : Lambda = 3*H^2
+  conformal : xi = 1/6
+  massless : mass = 0
+  W : Event → Event → ℂ
+  herm : ∀ i j, W i j = star (W j i)
+  positive : ∀ (n : ℕ) (i : Fin n → Event) (v : Fin n → ℂ),
+    0 ≤ (∑ j, ∑ k, star (v j)*W (i j) (i k)*v k).re
+  b2 : ℝ
+  b3 : ℝ
+  b4 : ℝ
+  bandwidth : ℝ
+  switch : 0 ≤ bandwidth
+  densityProbe : b2 = H^2 + 3*bandwidth
+  currentProbe : b3 = 5*H^2 + 10*bandwidth
+  energyProbe : b4 = 14*H^2 + 21*bandwidth
+
+theorem patchCheck (p : Patch) :
+    (3*p.b3 - 10*p.b2)/5 = p.H^2 ∧ 5*p.b4 = 21*p.b3 - 35*p.b2 := by
+  rw [p.densityProbe,p.currentProbe,p.energyProbe]
+  exact ⟨(inversion _ _).1, stress _ _⟩
+
+theorem shared (x y l m : ℝ) (a : l ∈ Set.Ioo 0 (min x y))
+    (b : m ∈ Set.Ioo 0 (min x y)) (h : L349.F x y l = L349.F x y m) :
+    l=m := L349.unique x y l m a b h
+
+theorem change (x y l k : ℝ) (hl : 0 < l) (hx : l < x) (hy : l < y)
+    (hk : k*l < 1) : 0 < 3*x*y-l^2-2*k*l*x*y := L349.curveSlope x y l k hl hx hy hk
 
 end
 end L350
@@ -176,3 +220,6 @@ end L350
 #print axioms L350.insensitive
 #print axioms L350.oddKernel
 #print axioms L350.color
+#print axioms L350.patchCheck
+#print axioms L350.shared
+#print axioms L350.change
