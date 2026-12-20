@@ -1,0 +1,58 @@
+Local replay of a clean extraction of LAW-0351.zip under Python 3.12.16
+Manifest passed
+gates.log exact
+intervals.csv exact
+tests.svg exact
+dimension.log exact
+entropy.log exact
+entropy.csv exact
+reviewer.log exact
+gravity.log exact
+probes.log exact
+channels.csv exact
+transfer.log exact
+totals 18 UNSAT 11 SAT
+Lean rerun skipped
+Replay passed
+
+Separate Lean 4.19.0 verification of identical Trace.lean on GitHub Actions
+https://github.com/prabhatg/no-time-physics/actions/runs/50628826054
+fe3d208876e6062e06f59ca09a33cb1017b3e43c6cb2b25d2442bc549525f8cd  Trace.lean
+'L351.tracker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L351.decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L351.vacuumDefect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L351.uncompensated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L351.onBranch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L351.dustLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L351.slip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L351.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L351.growthMode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L351.matterGrowth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L351.growthSlip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L351.lensProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L351.traceRatio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L351.nullCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L351.nullLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L351.flatRigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L351.focus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L351.recoil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L351.ion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L351.form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L351.radiusUnique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L351.charges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L351.load' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L351.traceWave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L351.conserved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L351.improvement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L351.noChange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L351.kinematicAlias' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L351.flatFraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L351.slopeSeries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L351.fifth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L351.projector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L351.compression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L351.countTie' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L351.affineAlias' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L351.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L351.stressRival' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L351.capacity' depends on axioms: [propext, Classical.choice, Quot.sound]

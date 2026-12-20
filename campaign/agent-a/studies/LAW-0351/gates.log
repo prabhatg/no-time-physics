@@ -1,0 +1,41 @@
+Cassini unsat
+drift-without-slip unsat
+growth-and-lens unsat
+GR-two-epochs unsat
+free-clustering sat
+  [('a', '2'), ('b', '1'), ('c', '2'), ('d', '1')]
+count-link unsat
+constant-density unsat
+flat-scalar-NEC unsat
+negative-source sat
+  [('k', '1'), ('y', '-1')]
+pressure-kicks-tracker unsat
+improvement unsat
+two-percent sat
+  [('a', '1'), ('c', '1/50'), ('k', '1'), ('w', '1')]
+nuclear-radius unsat
+hidden-structure sat
+  [('a', '1'), ('d', '10'), ('x', '1'), ('y', '2')]
+closed-battery unsat
+gap-only sat
+  [('a', '2'), ('b', '1'), ('c', '2')]
+flat-replica sat
+  [('a', '2'), ('b', '1'), ('c', '1'), ('d', '1'), ('m', '2'), ('t', '1/2')]
+one-equality-insufficient sat
+  [('a', '1'), ('b', '1'), ('c', '2'), ('d', '1')]
+two-disjoint-equalities unsat
+two-equalities-larger-spread sat
+  [('a', '1'), ('b', '1'), ('c', '2.0600230943?'), ('d', '2.0600230943?')]
+co-scaled-work sat
+  [('g', '5'), ('m', '3'), ('u', '2'), ('x', '6'), ('y', '10')]
+fixed-work-unit unsat
+alias-all unsat
+alias-positive sat
+  [('d', '1/4'), ('h', '1'), ('v', '1')]
+fifth unsat
+gaussian-identifies unsat
+kurtosis-fakes sat
+  [('h', '1'), ('k', '3/20'), ('v', '1'), ('x', '2'), ('y', '1/2')]
+capacity unsat
+induced-sign unsat
+totals 18 UNSAT 11 SAT
