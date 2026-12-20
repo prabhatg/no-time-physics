@@ -1,0 +1,12 @@
+== 1. A's normalised causal volume G_K against a direct de Sitter diamond integral (planar slicing, eta<0, a=-1/(H eta))
+ H=0.8 tau=0.6: 24V/pi = 0.124776532883, G_K(x) with x=tanh^2(H tau/2)/K = 0.124776532883
+ H=0.8 tau=1.5: 24V/pi = 4.0506512612, G_K(x) with x=tanh^2(H tau/2)/K = 4.0506512612
+ H=2.0 tau=1.0: 24V/pi = 0.57507200516, G_K(x) with x=tanh^2(H tau/2)/K = 0.57507200516
+ H=0.3 tau=3.0: 24V/pi = 71.1688601021, G_K(x) with x=tanh^2(H tau/2)/K = 71.1688601021
+ flat limit K->0: G -> x^2 = tau^4 (pi tau^4/24 normalisation)
+== 2. The two-universe thermal ratios are Gibbons-Hawking Boltzmann factors exp(-2 pi E/H), H = 2 sqrt(K)
+ K=0.014589: H=0.24157, implied gap E = 0.19997
+ K=0.153369: H=0.783247, implied gap E = 0.2
+ ratio of the two factors: 36.48
+== 3. Gibbons-Hawking temperature of our universe: T = hbar H /(2 pi k_B)
+ with H_Lambda = H0 sqrt(Omega_L): T = 2.2e-30 K
