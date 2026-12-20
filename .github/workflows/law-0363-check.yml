@@ -1,0 +1,54 @@
+name: LAW-0363 clean replay
+on:
+  push:
+    branches: ['agent-a/law-0363-inverse']
+    paths: ['campaign/agent-a/studies/LAW-0363/Inverse.lean', 'campaign/agent-a/archives/LAW-0363.zip', '.github/workflows/law-0363-check.yml']
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /campaign/agent-a/archives/LAW-0363.*
+            /campaign/agent-a/studies/LAW-0363/
+      - name: Verify the archive and run all checks
+        run: |
+          mkdir -p campaign/agent-a/archives
+          cd campaign/agent-a/archives
+          if test -f LAW-0363.zip; then
+          sha256sum -c LAW-0363.sha256
+          unzip -q LAW-0363.zip -d /tmp/check
+          diff -qr /tmp/check/LAW-0363 ../studies/LAW-0363
+          else
+            mkdir -p /tmp/check
+            cp -r ../studies/LAW-0363 /tmp/check/
+          fi
+          python3 -m venv /tmp/py363
+          source /tmp/py363/bin/activate
+          python -m pip install -q -r /tmp/check/LAW-0363/requirements.txt
+          sudo apt-get update -qq
+          sudo apt-get install -y elan
+          git clone --depth=1 --branch v4.19.0 https://github.com/leanprover-community/mathlib4.git /tmp/m363
+          cd /tmp/m363
+          lake exe cache get
+          # verify.sh runs Lean from a fresh temporary directory.
+          leanbin=$(elan which lean)
+          paths=$(lake env printenv LEAN_PATH)
+          export LEAN_PATH=$(python -c 'import os,sys; print(os.pathsep.join(os.path.abspath(p) for p in sys.argv[1].split(os.pathsep) if p))' "$paths")
+          export PATH="$(dirname "$leanbin"):$PATH"
+          cd /tmp/check/LAW-0363
+          lean --version
+          lean Inverse.lean > /tmp/standalone.log || { cat /tmp/standalone.log; exit 1; }
+          cat /tmp/standalone.log
+          if ! test -f Inverse.log; then exit 0; fi
+          diff -u Inverse.log /tmp/standalone.log
+          echo 'BEGIN363 CLEAN'
+          bash verify.sh
+          echo 'END363 CLEAN'
+
