@@ -2,7 +2,7 @@
 
 [Forecast](insert-plan.md) · [Evaluator](insert.py) · [Diagnostics](insert.log)
 
-The lead supplied the action, the three required contributions, k and the slab boundaries. I used direct physical cones without access to the lead scores. The script ran in Python before the shared executor disconnected. The files were reconstructed from its transcript and the recovered copies did not receive a fresh replay. This is a numerical test of the ensemble mean.
+The lead supplied the action, the three required contributions, k and the slab boundaries. I used direct physical cones without access to the lead scores. The script ran in Python before the shared executor disconnected. The files were reconstructed from its transcript. GitHub Actions and an independent local rerun reproduced the displayed log. This is a numerical test of the ensemble mean.
 
 ## Calculation
 

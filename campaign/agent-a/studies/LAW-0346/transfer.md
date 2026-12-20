@@ -36,4 +36,4 @@ On this event each individual log error is below $1.00001u$. In de Sitter $|\del
 
 The shell calibration and supplied light speed set absolute duration here. Length uses the shell and an assumed geometric family. A fundamental metric with the same record statistics survives both transfers.
 
-The report was reconstructed from the trial outputs during workspace interruption. The recovered code and selected log are transcriptions. A clean rerun of the transcribed package is pending.
+The report was reconstructed from the trial outputs during workspace interruption. The transcribed code subsequently gave identical logs in GitHub Actions and a fresh local workspace.
