@@ -1,0 +1,21 @@
+g P Pt c Qprime Wprime Qsecond Wsecond markVariance
+0.04348511194 0.1517580225 0.1462446513 -0.3429761735 0.006599214595 0.006499762279 0 4.224690968e-05 0.0002434179521
+fixed, resampled, bare and auxiliary Hessians at both steps pass
+joint CI log slope halfwidth, guaranteed power floor if bias distance > 2 halfwidths
+0.02654579497 0.95
+model 0 L, expected and observed RMS, mean phase exponent, relative visibility
+4 0.0002162772036 0.0002171023694 0.0233879144 0.9768834631
+8 5.406930091e-05 5.47464255e-05 0.00146174465 0.9985393232
+16 1.351732523e-05 1.375892192e-05 9.135904064e-05 0.9999086451
+32 3.379331307e-06 3.441225212e-06 5.70994004e-06 0.9999942901
+predicted, fitted, 95pct simultaneous endpoints, ratio cov(4,8)/var(8)
+2 1.993103116 1.966557321 2.019648911 2.56
+Arb midpoint with enclosure radius below 1e-30 before printing 2
+model 1 L, expected and observed RMS, mean phase exponent, relative visibility
+4 2.311083423e-05 2.330374582e-05 0.0002670553294 0.9997329803
+8 1.458541816e-06 1.476538011e-06 1.063672114e-06 0.9999989363
+16 9.138145529e-08 9.093688049e-08 4.175285186e-09 0.9999999958
+32 5.714827023e-09 5.693925537e-09 1.632962395e-11 1
+predicted, fitted, 95pct simultaneous endpoints, ratio cov(4,8)/var(8)
+3.993857295 3.999616875 3.97307108 4.02616267 6.528105997
+Arb midpoint with enclosure radius below 1e-30 before printing 3.99385729525
