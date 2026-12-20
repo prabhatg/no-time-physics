@@ -1,0 +1,35 @@
+name: LAW-0356 proof
+on:
+  push:
+    branches: ['agent-a/law-0356-support']
+    paths: ['campaign/agent-a/studies/LAW-0356/Support.lean', '.github/workflows/law-0356-check.yml']
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /campaign/agent-a/archives/LAW-0356.*
+            /campaign/agent-a/studies/LAW-0356/
+      - name: Check theorems
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y elan
+          git clone --depth=1 --branch v4.19.0 https://github.com/leanprover-community/mathlib4.git /tmp/m356
+          cd /tmp/m356
+          lake exe cache get
+          # verify.sh runs Lean from a fresh temporary directory.
+          leanbin=$(elan which lean)
+          paths=$(lake env printenv LEAN_PATH)
+          export LEAN_PATH=$(python -c 'import os,sys; print(os.pathsep.join(os.path.abspath(p) for p in sys.argv[1].split(os.pathsep) if p))' "$paths")
+          export PATH="$(dirname "$leanbin"):$PATH"
+          cd "$GITHUB_WORKSPACE"/campaign/agent-a/studies/LAW-0356
+          echo 'BEGIN356 LEAN'
+          lean Support.lean
+          echo 'END356 LEAN'
