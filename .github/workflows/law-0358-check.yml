@@ -1,0 +1,34 @@
+name: LAW-0358 kernel check 1
+on:
+  push:
+    branches: ['agent-a/law-0358-transfer']
+    paths: ['campaign/agent-a/archives/LAW-0358.zip', '.github/workflows/law-0358-check.yml']
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /campaign/agent-a/studies/LAW-0358/Transfer.lean
+      - name: Kernel check
+        run: |
+          cp campaign/agent-a/studies/LAW-0358/Transfer.lean /tmp/
+          sudo apt-get update -qq
+          sudo apt-get install -y elan
+          git clone --depth=1 --branch v4.19.0 https://github.com/leanprover-community/mathlib4.git /tmp/m358
+          cd /tmp/m358
+          lake exe cache get
+          # verify.sh runs Lean from a fresh temporary directory.
+          leanbin=$(elan which lean)
+          paths=$(lake env printenv LEAN_PATH)
+          export LEAN_PATH=$(python -c 'import os,sys; print(os.pathsep.join(os.path.abspath(p) for p in sys.argv[1].split(os.pathsep) if p))' "$paths")
+          export PATH="$(dirname "$leanbin"):$PATH"
+          echo "BEGIN358 LEAN"
+          lean /tmp/Transfer.lean
+          echo "END358 LEAN"
