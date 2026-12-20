@@ -165,6 +165,19 @@ theorem strictGap (p g h : ℝ) (hp : 0<p) (hg : g≠0) (hh : -8<3*h) :
     0 < (4+3*h/2)*p*g^2 := by
   exact mul_pos (mul_pos (by linarith) hp) (sq_pos_of_ne_zero hg)
 theorem sparse (e x n : ℝ) : n*(e*x^4) = e*n*x^4 := by ring
+theorem kineticRatio (xy yy k eta js ss : ℝ) (scale : ℝ)
+    (h1 : xy = -scale*k*eta*js) (h2 : yy=scale*ss)
+    (hs : ss≠0) (hj : js≠0) (he : eta≠0) (hc : scale≠0) :
+    -xy*ss/(yy*eta*js) = k := by
+  rw [h1,h2]
+  field_simp; ring
+theorem crossFirst (d x y : ι → ℝ) (m : ℝ)
+    (h : ∑ i, (x i*(d i*y i)-(-d i*y i)*x i) = 2*m) :
+    moment d x y 1=m := by
+  simp_rw [first, ← Finset.mul_sum] at h
+  unfold moment
+  linarith
+theorem polarization (x y : ℝ) : (x+y)^2-(x-y)^2=4*x*y := by ring
 end
 end S356
 #print axioms S356.iterate
@@ -212,3 +225,6 @@ end S356
 #print axioms S356.energyGap
 #print axioms S356.strictGap
 #print axioms S356.sparse
+#print axioms S356.kineticRatio
+#print axioms S356.crossFirst
+#print axioms S356.polarization
