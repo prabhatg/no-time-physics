@@ -1,0 +1,48 @@
+GitHub Actions clean replay of the published ZIP
+https://github.com/prabhatg/no-time-physics/actions/runs/50638117608
+Commit 919091399c090f55a9f5b57a2b59a637c938db94
+39eb00b6964f8c13cd701d3c6894961eff2ab0731e9f3b4eb4829c048fa3021b  LAW-0352.zip
+
+Manifest passed
+gates.log exact
+tests.svg exact
+weights.log exact
+ball.log exact
+exchange.log exact
+star.log exact
+regions.log exact
+regions.csv exact
+totals 16 UNSAT 14 SAT
+'L352.scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L352.weyl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L352.dirac' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L352.vector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L352.visible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L352.signedVolume' depends on axioms: [propext, Quot.sound]
+'L352.positivityBand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L352.miss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L352.sectorMinimum' depends on axioms: [propext, Quot.sound]
+'L352.sectorUnique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L352.noFermionVector' depends on axioms: [propext, Quot.sound]
+'L352.rearrange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L352.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L352.vacuumFloor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L352.scaleFree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L352.onShell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L352.traceFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L352.covariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L352.elastic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L352.virial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L352.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L352.komar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L352.gainRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L352.gainExclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L352.gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L352.coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L352.rankFloor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L352.stop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L352.isotropic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L352.twoMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L352.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+31 Lean declarations checked
+Replay passed
