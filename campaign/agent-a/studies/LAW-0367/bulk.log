@@ -1,0 +1,72 @@
+raw 0 [('read', 122), ('tie', 6)] [('all_bulk', 0), ('all_line', 82200), ('bulk_admitted', 0), ('checked_hops', 2196), ('exact_pair', 128), ('exact_receipts', 122), ('line_lost', 0)]
+raw 8 [('odd', 85), ('read', 41), ('tie', 2)] [('all_bulk', 1046), ('all_line', 81915), ('bulk_admitted', 118), ('checked_hops', 738), ('exact_pair', 43), ('exact_receipts', 41), ('line_lost', 0)]
+raw 128 [('connect', 127), ('odd', 1)] [('all_bulk', 16269), ('all_line', 82154), ('bulk_admitted', 154), ('line_lost', 37404)]
+host rate clutter 0 200000 256 outcomes [('read', 255), ('tie', 1)]
+resolved rms 0.00018490 0.00958941 0.00595182 0.00721646
+ticks 255 1 0.9713378 0.9999804
+time 255 1 0.9713378 0.9999804
+radar 231 25 0.8448628 0.9442194
+width 220 36 0.7947627 0.9101423
+joint 199 57 0.7035296 0.8405448
+host rate clutter 0 20000 256 outcomes [('near', 46), ('read', 208), ('tie', 2)]
+resolved rms 0.00181122 0.02981296 0.01820485 0.02311768
+ticks 208 48 0.7420700 0.8709443
+time 141 115 0.4684100 0.6312204
+radar 87 169 0.2652571 0.4205330
+width 64 192 0.1835796 0.3259741
+joint 30 226 0.0709984 0.1781721
+host rate clutter 0 200000 4096 outcomes [('crowd', 256)]
+ticks 0 256 0.0000000 0.0204838
+time 0 256 0.0000000 0.0204838
+radar 0 256 0.0000000 0.0204838
+width 0 256 0.0000000 0.0204838
+joint 0 256 0.0000000 0.0204838
+host rate clutter 1 200000 256 outcomes [('read', 256)]
+resolved rms 0.00011899 0.00975726 0.00551696 0.00513139
+ticks 256 0 0.9795162 1.0000000
+time 255 1 0.9713378 0.9999804
+radar 241 15 0.8928041 0.9726897
+width 240 16 0.8878610 0.9700008
+joint 226 30 0.8218279 0.9290016
+host rate clutter 1 20000 256 outcomes [('near', 4), ('read', 251), ('tie', 1)]
+resolved rms 0.00120036 0.02937912 0.01625211 0.01660204
+ticks 251 5 0.9457080 0.9957651
+time 184 72 0.6407488 0.7884021
+radar 121 135 0.3914798 0.5548730
+width 103 153 0.3239142 0.4844905
+joint 48 208 0.1290557 0.2579300
+host rate clutter 1 200000 4096 outcomes [('crowd', 256)]
+ticks 0 256 0.0000000 0.0204838
+time 0 256 0.0000000 0.0204838
+radar 0 256 0.0000000 0.0204838
+width 0 256 0.0000000 0.0204838
+joint 0 256 0.0000000 0.0204838
+host rate clutter 2 200000 256 outcomes [('read', 255), ('tie', 1)]
+resolved rms 0.00008395 0.01273197 0.00498549 0.00419055
+ticks 255 1 0.9713378 0.9999804
+time 253 3 0.9577822 0.9986759
+radar 243 13 0.9028244 0.9779234
+width 250 6 0.9399753 0.9939554
+joint 238 18 0.8780909 0.9644990
+host rate clutter 2 20000 256 outcomes [('near', 2), ('read', 252), ('tie', 2)]
+resolved rms 0.00085641 0.03248226 0.01696996 0.01281362
+ticks 252 4 0.9516239 0.9973622
+time 159 97 0.5393337 0.6982431
+radar 105 151 0.3313413 0.4923906
+width 147 109 0.4918698 0.6537434
+joint 47 209 0.1257261 0.2536006
+host rate clutter 2 200000 4096 outcomes [('crowd', 256)]
+ticks 0 256 0.0000000 0.0204838
+time 0 256 0.0000000 0.0204838
+radar 0 256 0.0000000 0.0204838
+width 0 256 0.0000000 0.0204838
+joint 0 256 0.0000000 0.0204838
+recovery upper failure r M p k mean_peak_bound crowd near total 200000 256 0 128 18.101934 2.06973e-60 0.00120615 0.00120615
+recovery upper failure r M p k mean_peak_bound crowd near total 800000 4096 0 1536 289.630938 0 0.499353 0.499353
+exploratory 0 [('near', 5), ('read', 91)] ticks time radar width joint and 99 pct interval 91 91 91 91 91 0.8594947 0.9885967
+recovery upper failure r M p k mean_peak_bound crowd near total 200000 256 1 128 47.305044 1.45963e-19 0.00120615 0.00120615
+recovery upper failure r M p k mean_peak_bound crowd near total 800000 4096 1 1536 756.880704 2.96326e-132 0.499353 0.499353
+exploratory 1 [('read', 96)] ticks time radar width joint and 99 pct interval 96 96 96 96 96 0.9463046 1.0000000
+recovery upper failure r M p k mean_peak_bound crowd near total 200000 256 2 128 77.569692 5.10465e-05 0.00120615 0.0012572
+recovery upper failure r M p k mean_peak_bound crowd near total 800000 4096 2 1536 1241.115073 3.14156e-12 0.499353 0.499353
+exploratory 2 [('read', 96)] ticks time radar width joint and 99 pct interval 96 96 96 96 96 0.9463046 1.0000000
