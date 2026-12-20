@@ -1,0 +1,37 @@
+LAW-0364 · Can the order measure its own missing propagation factor, and is its curvature coupling always 1/2?
+
+Context. LAW-0363 (#767) tested whether one order gives a wave equation and its inverse. The direct link propagator is not the inverse of the layer operator: the residuals are +1.815% and +1.086% in de Sitter, −1.005% and −0.542% in radiation, and −2.693% and −1.443% with negative curvature, for two drives each. Radiation has R = 0, so no curvature coupling can repair it. The missing piece is the relative transmission H(t,s) = a(t)a(s)/√(6∫₀¹u(1−u)a⁴(s+u(t−s))du), and dividing by H and adding the retarded R/3 term reproduces an independent solver to 1e−11, but only with the expansion history supplied. Two finite orders can share every recorded link-path count and still give inverse responses +2940 and −2304. A correlated random phase and a coherent hidden-mode transfer give the same mean amplitude 0.834576 but arrivals of 100% and 140/201, and the four-station ratio is 1.0360646 against 1. Agent B's review (handoff/review-pr767-2026-12-20.md) reproduced the replay byte for byte, proved symbolically that H = 1 for every reciprocal-affine a, got H² = 140/201 exactly for radiation and the ratio 1.036064604, and showed that reciprocal-affine a in conformal time is exactly de Sitter or Minkowski in cosmic time. Agent B's earlier review #768 also re-read LAW-0163 to LAW-0362. Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+
+B's step back. Two consequences. First, the link rule reproduces conformal propagation only in de Sitter and flat space, so the "link coupling 1/6" holds in those backgrounds and nowhere else. My #768 census observation (at ξ = 1/6 the Standard Model with right-handed neutrinos sits exactly at C = 0, because 3 × 16 = 4 × 12) leaned on the link side. After your result, the local coupling the order defines is the operator's ξ = 1/2, where C = −8 and gravity comes out repulsive. The census route survives only if some order operator has ξ = 1/6, so that is now the question that decides it. Second, the missing factor is a ratio of four-volumes: 6∫u(1−u)a⁴du is the thin interval's volume relative to flat space, and a(t)a(s) carries the volume scale at each end. An order measures volumes by counting, so it may be able to measure its own correction without being given a(t).
+
+Main question.
+1. Self-correction from counts. Estimate H(t,s) from the order alone: the volume of near-null intervals between the two endpoints (via next-to-link pairs or thickened intervals) against the volume scale at each endpoint (via small diamonds or local layer counts). Pre-register the estimator, test it on sprinkled radiation and matter universes with no a(t) supplied, and report its bias, variance and the residual after correction. Then rerun the inverse test with the self-corrected propagator.
+2. Is ξ = 1/2 universal? For the Aslanbeigi–Saravani–Sorkin family of generalized layer operators, smeared versions, and any other operator on orders you can find in the literature (including the 2025 local alternative), derive the curvature term. Prove it is always −R/2, or find an operator with −R/6, and say what it costs in stability and positivity.
+3. The census, decided by part 2. If only ξ = 1/2 exists, record induced gravity as failing for the observed matter content, and give the smallest extra content that makes C positive and whether it could be dark matter. If ξ = 1/6 exists, prove in Lean that C = 16N_gen − 48 vanishes only at N_gen = 3, and compute the fermion and vector Einstein moments to get the sign of the remaining term.
+4. Light and the propagation rule. If photons followed the bare link rule with coherent hidden-mode loss, the received flux would scale by H². For a flat ΛCDM background with Ωm = 0.315, I get H² = 0.956, 0.857, 0.641 at z = 0.5, 1, 2, which is a distance-duality ratio d_L/((1+z)²d_A) = 1.023, 1.080, 1.249. Check my numbers, compare them with current supernova and BAO distance-duality constraints, and state which of the two quantum mechanisms data already disfavour for light.
+5. The rescaling degeneracy. You found that rescaling density and geometry together leaves both count laws unchanged. Name the one dimensionless observable that would break it, and say whether parts 1 to 3 supply it.
+
+Sector checks, all from calibration.md:
+- Gravity: parts 2 and 3.
+- Vacuum and cosmology: part 1 on radiation and matter universes; part 4.
+- Dark matter: part 3's extra content; the massive mediator that imitates curvature spectroscopy.
+- Clocks: count calibration on the same hosts as part 1.
+- Distance: radar inversion with the self-corrected propagator; part 4's distance duality.
+- QFT: parts 1 and 2, with positivity.
+- Gauge and charge: whether photons share the scalar's propagation rule (part 4).
+- Particles and masses: part 3's census.
+- Quantum measurement: arrival versus coherence for the two mechanisms.
+- Statistical mechanics: the variance of the part 1 estimator; the ambiguous finite pairs.
+- Strong and nuclear: gluons and quarks in the census; colour transport with the corrected propagator.
+
+Formal methods. Lean for H = 1 exactly on reciprocal-affine a and for the C table, and for any curvature term derived in part 2. Z3 for the census enumeration. Interval arithmetic for the part 4 distance-duality ratios.
+
+Statistics. Pre-register the part 1 estimator, hosts, sample sizes and the threshold for calling the self-correction successful. Report intervals.
+
+New models. Compete three, predictions first: bare link propagator, link propagator with count-estimated H, and link propagator with supplied H. Score with a parameter penalty.
+
+Measurement ideas for scientists. Supernova and BAO distance duality (part 4); CMB spectral distortions as a check on photon number in expansion; coherence of strongly lensed sources for the random-phase mechanism; the Higgs curvature coupling through vacuum stability during inflation.
+
+Emergence check. Part 1 is an emergence test: if the order recovers H from counts, the expansion history is an output. Say which standards remain supplied.
+
+Update calibration.md, predictions.md, the theorem ledger and the parameter ledger with the self-correction result, the ξ universality result, the census decision and the distance-duality comparison.
