@@ -280,7 +280,10 @@ theorem limitZero (n : ℕ) (hn : 0<n) (x : ℝ) (hx : 0<x) :
    | succ n =>
      push_cast
      rw [recur,en]
-     have : 0<P n x := by unfold P;positivity
+     have : 0≤E n x := by
+       by_cases q : n=0
+       · subst n; simp [E]
+       exact (ep n x hx (by omega)).le
      nlinarith
  have c := sub_pos.mp (tailLo n x hx)
  have v : U n x≤x/((n:ℝ)+1) := by
@@ -345,6 +348,77 @@ theorem classification (n : ℕ) (hn : 0<n) (t : ℝ) :
      nlinarith [mul_le_mul_of_nonneg_left r.le ht]
    exact ⟨by linarith,b,mul_nonneg z w,
       (mul_le_of_le_one_left w b).trans (by linarith [mul_nonneg ht l.le])⟩
+theorem sharp (n : ℕ) (x : ℝ) (hx : 0<x) (hn : 0<n) : L n x < n := by
+ have e := ep n x hx hn
+ have t := tp (n+1) x hx
+ have tt := tp (n+2) x hx
+ have f : 0<F n x := by unfold F; positivity
+ have d : (1:ℝ)≤n := by exact_mod_cast hn
+ have b : (n:ℝ)*P n x≤x*E n x := by
+   cases n with
+   | zero => omega
+   | succ n =>
+     push_cast
+     rw [recur,en]
+     have : 0≤E n x := by
+       by_cases q : n=0
+       · subst n; simp [E]
+       exact (ep n x hx (by omega)).le
+     nlinarith
+ have rp : 0<R n x := by unfold R P; positivity
+ have eq : R n x*T (n+1) x=x*P n x := div_mul_cancel₀ _ t.ne'
+ have z : U n x*(x+R n x)≤x := by
+   unfold U
+   rw [div_mul_eq_mul_div,div_le_iff₀ f]
+   unfold F
+   nlinarith only [mul_le_mul_of_nonneg_left b hx.le,congrArg (fun y => (n:ℝ)*y) eq]
+ obtain ⟨_,_,r,s,_⟩ := bounds (n+1) x hx (by omega)
+ push_cast at r s
+ have j : ((n:ℝ)+1-R n x)*(x+R (n+1) x)=((n:ℝ)+1)*x := by
+   have a : T (n+1) x=T (n+2) x+P (n+1) x := by unfold T;rw [en (n+1)];ring
+   have h : ((n:ℝ)+1-R n x)*T (n+1) x=((n:ℝ)+1)*T (n+2) x := by
+     linarith only [eq,recur n x,congrArg (fun y => ((n:ℝ)+1)*y) a]
+   have i : R (n+1) x*T (n+2) x=x*P (n+1) x := div_mul_cancel₀ _ tt.ne'
+   apply mul_right_cancel₀ t.ne'
+   rw [mul_right_comm,h]
+   linear_combination ((n:ℝ)+1)*i-((n:ℝ)+1)*x*a
+ have k : x+R (n+1) x < ((n:ℝ)+1)*(x+R n x) := by
+   by_cases v : x≥(n:ℝ)+2
+   · nlinarith
+   have w := (bounds n x hx hn).2.2.2.1
+   have c : ((n:ℝ)+1-R n x)*((n:ℝ)+2)<((n:ℝ)+1)*x := by
+     nlinarith only [j,mul_pos (sub_pos.mpr w) (show 0<x+R (n+1) x-(n+2) by linarith)]
+   have g : (n:ℝ)+2<((n:ℝ)+1)^2-x/(n+2) := by
+     have h : x/(n+2:ℝ)<1 := (div_lt_iff₀ (by positivity : 0<(n:ℝ)+2)).mpr (by linarith)
+     nlinarith
+   have m := (div_lt_iff₀ (by positivity : 0<(n:ℝ)+2)).mp (show x/(n+2:ℝ)<((n:ℝ)+1)^2-(n+2) by linarith)
+   have l := mul_lt_mul_of_pos_left c (show 0<(n:ℝ)+1 by positivity)
+   have o : ((n:ℝ)+2+x) < ((n:ℝ)+1)*(x+R n x) := by
+     apply lt_of_mul_lt_mul_right _ (show 0≤(n:ℝ)+2 by positivity)
+     linarith only [l,m]
+   linarith
+ have u := (bounds n x hx hn).1
+ have v : 0<x+R (n+1) x := by linarith
+ have y : U n x < (n:ℝ)+1-R n x := by
+   apply lt_of_mul_lt_mul_right _ v.le
+   rw [j]
+   nlinarith only [mul_lt_mul_of_pos_left k u,mul_le_mul_of_nonneg_left z (show 0≤(n:ℝ)+1 by positivity)]
+ unfold L
+ linarith
+theorem meanDeriv (n : ℕ) (x : ℝ) (hn : 0<n) :
+ HasDerivAt (fun y => F n y/exp y) (E n x/exp x) x := by
+ convert (df n x hn).div (Real.hasDerivAt_exp x) (Real.exp_pos x).ne' using 1
+ field_simp
+ ring
+theorem retentionSlope (n : ℕ) (x : ℝ) (hx : 0<x) (hn : 0<n) :
+ x * (E n x/exp x)/(F n x/exp x) = 1-U n x := by
+ have e := ep n x hx hn
+ have t := tp (n+1) x hx
+ have f : 0<F n x := by unfold F; positivity
+ unfold U
+ field_simp
+ unfold F
+ ring
 end W366
 #print axioms W366.residual
 #print axioms W366.residualMin
@@ -404,3 +478,6 @@ end W366
 #print axioms W366.limitZero
 #print axioms W366.limitLarge
 #print axioms W366.classification
+#print axioms W366.sharp
+#print axioms W366.meanDeriv
+#print axioms W366.retentionSlope
