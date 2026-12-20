@@ -1,0 +1,43 @@
+Z3 4.15.4
+positive-curvature--1 sat d=-1,e=1
+positive-curvature--0.25 sat d=-1/4,e=1
+positive-curvature-0 sat d=0,e=1
+positive-curvature-0.125 sat d=1/8,e=1
+positive-curvature-0.25 sat d=1/4,e=1
+positive-curvature-1 sat d=1,e=1
+negative-pole unsat
+pole-subtracted-negative unsat
+bad-local-coefficient sat d=1/4,e=-3
+full-step sat a=1,d=1/4,e=1/100
+invisible-zero sat a=1,d=-1/4
+affine-curvature unsat
+pole-residual unsat
+invalid-gram unsat
+zero-norm-mix unsat
+missed-cross sat x=1,y=1,z=2
+third-mass unsat
+constant unsat
+lost-gap sat m=129/32,x=193
+failed-affine-escape unsat
+quadratic-escape sat c=0,d=1/4,e=1
+quadratic-fit unsat
+cubic-escape sat a=0,b=1/24,c=1/32,d=1/192
+minimum-rank unsat
+collapsed-rival sat x=7/24,y=17/24
+contraction-sign unsat
+outside-projection unsat
+slope-sign-symmetry sat x=1,y=-1
+branch-error unsat
+metric-bound unsat
+gauge-phase unsat
+contact-noise sat e=0,f=0,x=1,y=1
+known-contact unsat
+uncharged-scale sat x=1/2,y=16
+clock-gradient sat a=1/5,b=2/5,r=8/7
+short-chord unsat
+unknown-efficiency sat p=11/25,q=19/25,r=133/33
+same-calibration-2 unsat
+same-calibration-3 sat w0=1/8,w1=-1/4,w2=1/8
+same-calibration-4 sat w0=1/16,w1=-1/8,w2=1/16,w3=0
+same-calibration-6 sat w0=1/8,w1=-5/32,w2=0,w3=0,w4=0,w5=1/32
+totals 19 UNSAT 22 SAT

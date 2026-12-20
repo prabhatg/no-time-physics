@@ -1,4 +1,4 @@
-name: LAW-0358 kernel check 3
+name: LAW-0358 clean replay
 on:
   push:
     branches: ['agent-a/law-0358-transfer']
@@ -15,10 +15,17 @@ jobs:
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /campaign/agent-a/studies/LAW-0358/Transfer.lean
-      - name: Kernel check
+            /campaign/agent-a/archives/LAW-0358.*
+            /campaign/agent-a/studies/LAW-0358/
+      - name: Verify the archive and run all checks
         run: |
-          cp campaign/agent-a/studies/LAW-0358/Transfer.lean /tmp/
+          cd campaign/agent-a/archives
+          sha256sum -c LAW-0358.sha256
+          unzip -q LAW-0358.zip -d /tmp/check
+          diff -qr /tmp/check/LAW-0358 ../studies/LAW-0358
+          python3 -m venv /tmp/py358
+          source /tmp/py358/bin/activate
+          python -m pip install -q -r /tmp/check/LAW-0358/requirements.txt
           sudo apt-get update -qq
           sudo apt-get install -y elan
           git clone --depth=1 --branch v4.19.0 https://github.com/leanprover-community/mathlib4.git /tmp/m358
@@ -29,6 +36,10 @@ jobs:
           paths=$(lake env printenv LEAN_PATH)
           export LEAN_PATH=$(python -c 'import os,sys; print(os.pathsep.join(os.path.abspath(p) for p in sys.argv[1].split(os.pathsep) if p))' "$paths")
           export PATH="$(dirname "$leanbin"):$PATH"
-          echo "BEGIN358 LEAN"
-          lean /tmp/Transfer.lean
-          echo "END358 LEAN"
+          cd /tmp/check/LAW-0358
+          lean --version
+          lean Transfer.lean > /tmp/standalone.log || { cat /tmp/standalone.log; exit 1; }
+          diff -u Transfer.log /tmp/standalone.log
+          echo 'BEGIN358 CLEAN'
+          bash verify.sh
+          echo 'END358 CLEAN'
