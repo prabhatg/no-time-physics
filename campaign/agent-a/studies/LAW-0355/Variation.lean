@@ -59,7 +59,7 @@ theorem linkDerivative (t : ℝ) :
   have h := detPositive _ (Real.cos_le_one t)
   have g : (47-2*Real.cos t)/45 ≠ 0 := by positivity
   convert ((((Real.hasDerivAt_cos t).const_mul 2).const_sub 47).div_const 45).log g using 1
-  <;> field_simp <;> ring
+  field_simp
 
 theorem statistic (v a d : ℝ) : (v+d)*a - v*a=d*a := by ring
 theorem twoArm (t r : ℝ) : 1-(1-t*r)^2=2*t*r-t^2*r^2 := by ring
@@ -99,6 +99,33 @@ theorem centralMode (u v n : ℝ) (h : 3*v*(n-1)=u*(n-2)) :
     (n-1)*(2*u-3*v)=n*u := by linarith
 theorem equalMean (x y a b : ℝ) (h : x+y=a+b) :
     x-a= -(y-b) := by linarith
+-- Time and one spatial coordinate after summing over the remaining axes.
+-- Test curl against x*y. D is the forward difference on a test function.
+abbrev Test := ℤ → ℤ → ℝ
+def dt (f : Test) : Test := fun x y => f (x+1) y - f x y
+def ds (f : Test) : Test := fun x y => f x (y+1) - f x y
+def quad : Test := fun x y => (x:ℝ)*y
+def pair {I : Type} [Fintype I] (x y : I → ℤ) (a b c d : I → ℝ) (f : Test) :=
+  ∑ i, (a i * dt (ds f) (x i) (y i) + b i * ds (ds f) (x i) (y i)
+      - c i * dt (dt f) (x i) (y i) - d i * ds (dt f) (x i) (y i))
+theorem moment {I : Type} [Fintype I] (x y : I → ℤ) (a b c d : I → ℝ) :
+    pair x y a b c d quad = (∑ i, a i) - ∑ i, d i := by
+  unfold pair
+  rw [← Finset.sum_sub_distrib]
+  apply Finset.sum_congr rfl
+  intro i _
+  simp only [dt,ds,quad,Int.cast_add,Int.cast_one]
+  ring
+theorem completion {I : Type} [Fintype I] (x y : I → ℤ) (a b c d : I → ℝ)
+    (closed : ∀ f, pair x y a b c d f = 0) :
+    ∑ i, a i = ∑ i, d i := by
+  exact sub_eq_zero.mp ((moment x y a b c d).symm.trans (closed quad))
+theorem compensation {I : Type} [Fintype I] (x y : I → ℤ) (a b c d r s : I → ℝ)
+    (closed : ∀ f, pair x y (fun i => a i + r i) b c (fun i => d i + s i) f = 0) :
+    (∑ i, r i) - ∑ i, s i = -((∑ i, a i) - ∑ i, d i) := by
+  have h := completion x y _ b c _ closed
+  simp only [Finset.sum_add_distrib] at h
+  linarith
 end
 end V355
 #print axioms V355.noether
@@ -138,3 +165,7 @@ end V355
 #print axioms V355.poleSplit
 #print axioms V355.centralMode
 #print axioms V355.equalMean
+
+#print axioms V355.moment
+#print axioms V355.completion
+#print axioms V355.compensation
