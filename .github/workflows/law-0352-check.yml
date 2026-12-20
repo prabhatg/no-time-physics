@@ -1,0 +1,30 @@
+name: LAW-0352 proof
+on:
+  push:
+    branches: ['agent-a/law-0352-source']
+    paths: ['campaign/agent-a/studies/LAW-0352/Source.lean', '.github/workflows/law-0352-check.yml']
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /campaign/agent-a/archives/LAW-0352.*
+            /campaign/agent-a/studies/LAW-0352/
+      - name: Check theorems
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y elan
+          git clone --depth=1 --branch v4.19.0 https://github.com/leanprover-community/mathlib4.git /tmp/m352
+          cp campaign/agent-a/studies/LAW-0352/Source.lean /tmp/m352
+          cd /tmp/m352
+          lake exe cache get
+          echo 'BEGIN352 LEAN'
+          lake env lean Source.lean
+          echo 'END352 LEAN'
