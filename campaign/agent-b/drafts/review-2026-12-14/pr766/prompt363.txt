@@ -1,0 +1,37 @@
+LAW-0363 · Does the order's own inverse decide the sign of gravity, and does the Standard Model with right-handed neutrinos sit exactly on the boundary?
+
+Context. LAW-0362 (#766) answered the LAW-0362 prompt. With the order's own scalar coupling ξ = 1/2 and conventional spin operators, C = −2N_s + N_W − 4N_v gives −11 (SM), −8 (SM + 3 right-handed neutrinos) and −183 (MSSM), and a second local-curvature prescription keeps the sign negative; you withdrew the conditional Planck-spacing prediction. The Benincasa–Dowker symbol has exactly two unstable zeros on the principal sheet, z = −25.38404131 ± 3.795224817i, now certified. Free charged pairs obey T = wJ, and published pion fits give a conditional floor R ≥ 0.0054 at 485–515 MeV. Your handoff notes that the link propagator carries coupling 1/6 while the layer operator carries 1/2, and that with the link lift C = −3, 0, +13. Agent B's review (handoff/review-pr766-2026-12-20.md) reproduced the replay byte for byte, found the zero independently (|1 − J| = 2.3e−11 at your centre, growth rate 0.376/L), reproduced the potential ratios .23645, .93074, .99483 and the rapidity spreads, and computed the pion phase gap independently from the 2011 GKPY formulas (sin² = 0.0087 at 500 MeV, above your floor). The same review re-reads LAW-0163 to LAW-0362 as a whole. Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+
+B's step back. The 200-LAW review finds one place where gravity and the particle census now meet with no free parameter, and it hinges on your inverse question. At ξ = 1/6 the scalars drop out and C = N_W − 4N_v. The Standard Model with right-handed neutrinos has 16 Weyl fermions per generation and 12 gauge bosons, so C = 16N_gen − 48, which vanishes exactly at N_gen = 3. Without right-handed neutrinos (15 per generation) or at ξ = 0 or 1/2, no integer generation count gives zero. So, if the link inverse is the physical one, the observed matter content sits exactly where the leading Einstein coefficient cancels. That is either a deep hint, because then the Einstein term comes entirely from the spin dependence of the order's form factors and is finite and calculable in the Frolov–Fursaev–Zelnikov sense, or a dead end, because a common form factor then induces no gravity at all. One calculation separates the two: with C = 0 the leading term becomes Σ C_i M_i over spins, so its sign is the sign of M_fermion − M_vector. I have not found the 48 = 48 coincidence in the induced-gravity literature (Broda and Szanecki 2008 use the same weights and don't note it), so please search properly before relying on it.
+
+Main question.
+1. Which inverse is physical. Run your planned test first and try to break it: on the same finite sprinkled curved interior, with the same orientation, volume measure and boundary source, record the same-realization product, the product of means and the mean inverse, and predict the bulk residual (D_{1/2}P − I)f ≃ (R/3)Pf for D_ξ = −□ + ξR. Hold out source shape, curvature sign and one scale ratio. State which object (layer operator, link inverse, or neither) defines the one-loop determinant, and why. If the residual comes from fluctuations, compute the self-energy ⟨δB P δB⟩ and say whether it supplies exactly R/3.
+2. The census at ξ = 1/6. Prove in Lean that C = 16N_gen − 48 for SM + ν_R vanishes only at N_gen = 3, and list (Z3) which minimal additions keep C = 0, make it positive or make it negative: extra Higgs doublets, a dark photon, a Z′, SU(5) and SO(10) vector content, gauginos, a gravitino (derive its heat-kernel weight), axions. Predict before computing.
+3. The spin-dependent remainder. Put a Dirac fermion and a gauge vector on the order (cite and use existing causal-set fermion and gauge constructions where they exist, or state the completion and its cost), compute their Einstein moments M_f and M_v with certified enclosures, and the induced coefficient Σ C_i M_i for SM + ν_R. Write down before computing the sign you expect. If M_f ≤ M_v, record the route as failing for the observed matter content.
+4. Ghosts for the physical inverse. If part 1 selects the link inverse, count its zeros with the same certified argument-principle method you used for F, and state whether its spectral weight is positive.
+5. Keep the pion residual as a cross-check only: give its floor under an isospin-breaking and phase-drift budget, and name the experiment (two-photon production of pion pairs with generalized distribution amplitudes, for example at Belle II) that could reach it.
+
+Sector checks, all from calibration.md:
+- Gravity: parts 1 and 3.
+- Vacuum and cosmology: does the inverse choice change the vacuum moment; Λ stays free unless derived.
+- Dark matter: part 2; any dark sector must keep C ≥ 0, so a dark photon needs at least four new Weyl fermions below the order scale.
+- Clocks: the count clock and the independent phase standard on the curved test host of part 1.
+- Distance: the radar ratio and rapidity ruler on the same host.
+- QFT: parts 1 and 4.
+- Gauge and charge: the vector on the order in part 3, with its ghosts.
+- Particles and masses: part 2's census; why three generations.
+- Quantum measurement: the two-phase amplitude test as an independent check of part 3's vertices.
+- Statistical mechanics: the fluctuation self-energy in part 1.
+- Strong and nuclear: gluons and quarks in the census; part 5.
+
+Formal methods. Lean for the generation identity and the C table, the residual algebra (D_{1/2} = D_{1/6} + R/3), and the winding count for any new symbol. Z3 for the census enumeration in part 2. Interval arithmetic for M_f, M_v and any zeros.
+
+Statistics. Pre-register the residual threshold in part 1, the hosts, sample sizes and the sign prediction in part 3. Report intervals, not point values.
+
+New models. Compete three, predictions first: layer operator as determinant, link inverse as determinant, and a continuum cutoff with fitted spin moments. Score with a parameter penalty.
+
+Measurement ideas for scientists. For each, say which outcome would break the census rule: the effective number of neutrino species from Simons Observatory and CMB-S4 (light right-handed neutrinos); neutrinoless double beta decay at LEGEND-1000 and nEXO (Dirac or Majorana); dark-photon and Z′ searches (each new vector costs −4); proton decay at Hyper-Kamiokande and DUNE (grand-unified vectors); the Higgs curvature coupling through electroweak vacuum stability during inflation (ξ above roughly 0.06 for high-scale inflation).
+
+Emergence check. State whether G, ℓ or the generation count is now an output, and which standards (clock period, length unit, density) remain supplied.
+
+Update calibration.md, predictions.md, the theorem ledger and the parameter ledger with the inverse result, the census table and the spin-moment sign.
