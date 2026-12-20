@@ -1,0 +1,15 @@
+# LAW-0344 · Prepare before choosing the probe
+
+Base PR #728 9deadde158d62200503cbe2eb2cafb96e3bb1d49. First checks found #727 and no review yet of #728. Manuscript held.
+
+## Mechanism before scores
+
+Ask whether two earlier commutator readings can supply the real covariance without importing the target vacuum. Start with equally spaced cuts, a quadratic stationary bosonic sector closed on the resolved variables, and full calibrated source and readout. B and G2 denote first and second positive-lag responses. Whiten B>0 and take C=B^(-1/2)G2 B^(-1/2)/2. Impose lossless second-order continuation with spectrum of C strictly inside (−1,1). Select the pure Gaussian ground state of the positive conserved quadratic form. Predict normalized variance (1−C²)^(-1/2)/2 from past information only. Attack uniqueness by relaxing closure and choosing a different occupation.
+
+Use three polynomial shears and an on-site rotation to prepare the approximation from independent canonical vacuum pairs before subsequent detector choice. Use truncated binomial series A=(1−C²)^(-1/4), Bp=(1−C²)^(1/4), degrees n in C². Demand exact symplecticity, no imported future data, finite energy density, 1% uniform relative error on normalized equal-time covariance at n=128 for |C|≤.99 and record failures at .9999. Compare n=2,8,32,128,512. Test unseen quadratures and a field-equation null. Require finite-depth locality only when C and the whitening are local. For constant first response and cubic spatial couplings test a finite gauge-ready lattice with a supplied clock and spatial graph. Compare continuum and sampled propagation, including high-frequency and unstable controls. Record dispersion, group speeds, mass inference, vacuum energy and a thermal rival. Do not claim evolution without external cuts.
+
+## Separate genuine record test
+
+Calibrate the first two lags directly on LAW-0343 massless and massive null clusters. Restrict to a scalar standing wave in 3+1 dimensions. Use masses 0,3 and momenta π,2π,3π with h=.25, two top-hat time bins of width .1, D=1 and pilot mean 64. Predict averaged lag responses with the same finite-bin transfer sinc², test next lag and vacuum variance against the free value. Use 64 independent draws with 4096 and 65536 active queries, retain nonpositive B and |C|≥1 as failures. Require 95% admissible, median relative covariance error <1%, third-lag absolute error below 1% of spectral amplitude. Expect precision failures at finite samples. Compare exact angular averaging and timing stratification with explicit additional information. No conditioning on a successful reading.
+
+The full-slab compressed positive-part rule is a second candidate. Independent challenges cover sampling convergence and state cost, future dependence, gravity and the missing curvature insertion, time/length reconstruction, gauge and strong transport, and spectra invisible at the first two lags. Freeze their separate scores before evaluation. Keep every failed gate and distinguish the old null graph from the new dynamical lattice. Updates to B's request receive a separate plan.

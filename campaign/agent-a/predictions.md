@@ -265,3 +265,15 @@ At LAW-0320 the nonlocal length proposed in #681 was uncalibrated. LAW-0321 sets
 |Open|The BD action and matter share an operator.|[Curvature test](studies/LAW-0343/bridge.md) detects R/3 discrepancy. P(1/2)=1 and P(1)≤0 give an affine half-space. Direct BD weights violate normalization.|
 |Limit|A positive state on each cluster implies vacuum statistics.|[Silent probe](studies/LAW-0343/state.md) refutes this implication. Correlating clusters costs a shared preparation.|
 |Carry conditionally|All bulk order probabilities at fixed density identify a smooth diamond up to isometry.|[Theorem](studies/LAW-0343/geometry.md). Echo and flux summaries still admit inequivalent lengths. No ontological inference.|
+
+## LAW-0344 · State, rays and curvature
+
+|Status|Claim|Test|
+|---|---|---|
+|Conditional|Two lags yield a matrix lower bound for ground covariance. The third tests saturation in band.|[Exact rival](studies/LAW-0344/rival.md). Positive alias models agree at every integer lag but differ by 50% in vacuum variance. Thermal occupation stays independent.|
+|Carry with cost|A factored local symplectic circuit meets 1% on a certified gapped graph with exact input.|[Preparation](studies/LAW-0344/preparation.md). Finite-cluster inputs miss the joint test. Check timing and gap uncertainty before physical extrapolation.|
+|Reject within class|Whole-slab state selection is independent of future extension.|[Same-past challenge](studies/LAW-0344/local.md) changes earlier covariance by 34.81% without changing the past response.|
+|Conditional|Invariant receiver removes the frame signal of the dyadic sampler.|[Boost test](studies/LAW-0344/frame.md). The spherical-shell relative SD reaches 5.32e28 at rapidity 26 for framed bands. Infinite-valence arrivals carry a rate and require a different budget.|
+|Open|Ray incidence alone fixes metric duration and distance.|[Rays](studies/LAW-0344/rays.md). Bare rooted tree loses κ. Echo and flux twins still admit 6.54% length bias.|
+|Conditional|Direct-only curvature selects ξ=1/6 at coincidence. BD adds R/3. No mass hierarchy or G determined.|[Bridge](studies/LAW-0344/bridge.md) uses two backgrounds plus an additional geometry to test a higher-curvature rival.|
+|No parameter-free fit|A conformal scalar can reproduce the dark ratio with multiple m,H pairs.|[Production](studies/LAW-0344/relic.md). The inferred masses 6.03e8 and 6.72e8 GeV are requirements for two parameter choices, not observations.|
