@@ -1,8 +1,8 @@
-name: LAW-0350 ordering proof
+name: LAW-0350 clean replay
 on:
   push:
     branches: ['agent-a/law-0350-chains']
-    paths: ['campaign/agent-a/studies/LAW-0350/Order.lean', '.github/workflows/law-0350-check.yml']
+    paths: ['campaign/agent-a/archives/LAW-0350.zip', '.github/workflows/law-0350-check.yml']
 permissions:
   contents: read
 jobs:
@@ -17,15 +17,27 @@ jobs:
           sparse-checkout: |
             /campaign/agent-a/archives/LAW-0350.*
             /campaign/agent-a/studies/LAW-0350/
-      - name: Check order and response
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Check hash and compare extraction
+        run: |
+          cd campaign/agent-a/archives
+          sha256sum -c LAW-0350.sha256
+          unzip -q LAW-0350.zip -d /tmp/check350
+          diff -qr /tmp/check350/LAW-0350 ../studies/LAW-0350
+          cd /tmp/check350/LAW-0350
+          python -m pip install -r requirements.txt
+      - name: Replay archive with Lean and mathlib
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y elan
           git clone --depth=1 --branch v4.19.0 https://github.com/leanprover-community/mathlib4.git /tmp/m350
-          cp campaign/agent-a/studies/LAW-0350/*.lean /tmp/m350/
           cd /tmp/m350
           lake exe cache get
-          lake env lean -o .lake/build/lib/lean/Ports.olean Ports.lean
-          echo 'BEGIN350 LEAN'
-          lake env lean Order.lean
-          echo 'END350 LEAN'
+          echo 'BEGIN350 CLEAN'
+          export LEAN_PATH="/tmp/m350/.lake/build/lib/lean:$(echo /tmp/m350/.lake/packages/*/.lake/build/lib/lean | tr ' ' ':')"
+          export PATH="$(dirname "$(elan which lean)"):$PATH"
+          set -o pipefail
+          bash /tmp/check350/LAW-0350/verify.sh
+          echo 'END350 CLEAN'

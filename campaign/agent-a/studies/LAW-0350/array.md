@@ -1,0 +1,23 @@
+# A fourth receiver, then six events
+
+Use −++++ in the de Sitter embedding. At fixed static radius $Hr=3/5$, $R=\sqrt{H^{-2}-r^2}$, let
+$$
+ Y_i(x)=(R\sinh x,r n_i,R\cosh x),\qquad x=\tau/R .
+$$
+The four vectors $n_i$ are unit tetrahedral directions. A single observer measures the stationary spectral ratio $e^{-2\pi ER}$, determining R only with a calibrated gap. It measures a combination of acceleration and curvature. The chord of two equal-time stations is $d_{ij}=r|n_i-n_j|$. The interval at lag t is $d_{ij}^2-4R^2\sinh^2(t/2R)$. An ideal prompt echo returns after twice the positive null lag. Thus no clock synchronization enters the length estimate. Repeated stationary probes, equal lapse, prompt reflection, a common speed convention and known delay remain inputs.
+
+For the common edge d, $r^2=3d^2/8$ and $H^{-2}=R^2+3d^2/8$. The [ideal inversion](array_test.log) recovers both H values. Compare the same H to the [geodesic clock and order relation](response.md) using separate observers. Thermal lag and echo are synthetic, independently evaluated formulas, not a measured transfer between apparatuses. The geodesic width tests do not establish precision of a stationary array.
+
+**Test 1.** An equal-lapse common-boost Minkowski array has only two transverse dimensions. It fits any three stations here and fails the fourth. Anchor one vertex. The three difference vectors have Gram diagonal $d^2$ and off-diagonal $d^2/2$, determinant $d^6/2$ versus zero for planar differences. When each of the six lags varies independently by ±1% at exact R, the relative squared sides lie in $[\sinh(.99w)/\sinh w,\sinh(1.01w)/\sinh w]^2$ with $w=\operatorname{asinh}(\sqrt6/4)$. Arb gives normalized Gram determinant between .25666 and .74381. A square on the equator is reproduced in the transverse plane. A flat tetrahedron at rest can reproduce the simultaneous spatial distances alone.
+
+**Test 2, exploratory.** Drop the common-boost restriction. Use four stations at x=0, then sample station 1 also at $x=\pm\log 2$. For these six events take the signed squared chord Q from the ideal conformal scalar W using $4\pi^2W=1/Q$, or its magnitude from the connected Wick-density covariance. Suppress a common gain. In units $D=25H^2 Q/4$, the six original sides have value 6. The additional two events have D equal to −2 relative to the anchor, −9 to each other and +4 relative to each remaining station.
+
+Every four-dimensional flat vacuum realization, even with arbitrary acceleration, requires rank at most four for $G_{ij}=D_{i0}+D_{0j}-D_{ij}$ with i,j=1 to 5. The observed matrix has eigenvalues $24,6,6,1,-9$, determinant −7776. A common rescaling does not affect rank. Absolute errors below 1/15 in these scaled signed D leave rank intact by the row-sum bound. [Integer enumeration](array_test.py) also tests all 4,096 choices of the twelve unknown cross signs, keeping only the same-line time order. Of these, 4,042 fail rank, 36 have a negative projected squared norm and 18 a negative two-by-two projected minor. Projection orthogonal to the timelike fifth direction requires $4G_{ij}+G_{i5}G_{j5}$ positive semidefinite on the other four. Thus even the calibrated magnitudes suffice. This ideal test assumes known sampling events, repeated identical preparations and separated correlation measurements. It is not inferred from six clicks. Finite detector drift or gate smearing changes the test.
+
+**Sharp calibration loophole for signed Q.** Let gains vary by station and let $U=(a,b,c,d,a,a)$ be the positive factors such that flat squared intervals are $D_{ij}/(U_iU_j)$. The bordered distance determinant must vanish for six flat events, so $U^TD^{-1}U=0$. Direct rational inversion gives
+$$
+ 150 U^T D^{-1}U=7(a+b+c+d)^2-25(a^2+b^2+c^2+d^2).
+$$
+Normalize the minimum to 1. The right hand side is strictly concave in each coordinate. Its minimum on $[1,2]^4$ occurs at a corner. With k twos the values are $12-19k+7k^2$, nonnegative and zero only with one two. Thus the ratio must reach at least two. Z3 checks the separate concavity identity and corners. The statement applies to constant per-station scalar gains with known signs of the chords.
+
+This bound is attained. Set $m=-n_1$, $u_i=1-Hr\,n_i\cdot m$, giving 1.6,.8,.8,.8. Define flat trajectories by dividing $(R\sinh x,r[n_i-m(m\cdot n_i)],R\cosh x)$ by $u_i$. The middle vector spans a two-plane. Squared intervals are exactly $Q_{ij}/(u_i u_j)$ at every offset. Scalar gains $1/u_i$ and clock rates $d\tau_{\rm flat}=d\tau/u_i$ reproduce the readings. The conformal weight changes the gain exponent for other operators. Independent identical material standards are a real cost. This rival and the variable-density flat order prevent an ontological claim.
