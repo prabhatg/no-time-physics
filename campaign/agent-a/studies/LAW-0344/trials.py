@@ -42,25 +42,26 @@ def draw(n):
         out.append(a)
     return np.array(out)
 def fmt(s):return ' '.join('%.10g'%x for x in s)
-with open('trials.dat','w') as f:
-    for n in [4096,65536]:
-        A=np.stack([draw(n) for _ in range(64)])
-        for i,row in enumerate(A):print(n,i,fmt(row.flatten()),file=f)
-        for a in range(3):
-            for b in range(2):
-                p=pi*(a+1);m=3*b
-                theory,amp=target(p,m)
-                G,H,I=A[:,:,a,b].T
-                C=H/(2*G)
-                ok=(G>0)&(abs(C)<1)
-                # Invalid estimates carry infinite loss, including for quantiles.
-                err=np.full(len(G),np.inf);future=err.copy()
-                err[ok]=abs(G[ok]/np.sqrt(1-C[ok]**2)/amp-1)
-                future[ok]=abs((4*C[ok]**2-1)*G[ok]-I[ok])/amp
-                oracle=abs((4*C**2-1)*G-theory[2])/amp
-                oracle[~ok]=np.inf
-                scores=[ok.mean(),np.median(err),np.quantile(err,.95,method='higher'),np.median(future),np.median(oracle)]
-                print('n p/pi m valid medX p95X medG3_meas medG3_exact pass',n,a+1,m,fmt(scores),scores[0]>=.95 and max(scores[1],scores[3],scores[4])<.01)
-                if n==65536:
-                    q=quad(p,m);c=q[1]/(2*q[0])
-                    print('exact quad medians std relXquad rel3quad',fmt([*theory,*q,*np.median(A[:,:,a,b],0),*A[:,:,a,b].std(0,ddof=1),abs(q[0]/sqrt(1-c*c)/amp-1),abs((4*c*c-1)*q[0]-theory[2])/amp]))
+if __name__=='__main__':
+    with open('trials.dat','w') as f:
+        for n in [4096,65536]:
+            A=np.stack([draw(n) for _ in range(64)])
+            for i,row in enumerate(A):print(n,i,fmt(row.flatten()),file=f)
+            for a in range(3):
+                for b in range(2):
+                    p=pi*(a+1);m=3*b
+                    theory,amp=target(p,m)
+                    G,H,I=A[:,:,a,b].T
+                    C=H/(2*G)
+                    ok=(G>0)&(abs(C)<1)
+                    # Invalid estimates carry infinite loss, including for quantiles.
+                    err=np.full(len(G),np.inf);future=err.copy()
+                    err[ok]=abs(G[ok]/np.sqrt(1-C[ok]**2)/amp-1)
+                    future[ok]=abs((4*C[ok]**2-1)*G[ok]-I[ok])/amp
+                    oracle=abs((4*C**2-1)*G-theory[2])/amp
+                    oracle[~ok]=np.inf
+                    scores=[ok.mean(),np.median(err),np.quantile(err,.95,method='higher'),np.median(future),np.median(oracle)]
+                    print('n p/pi m valid medX p95X medG3_meas medG3_exact pass',n,a+1,m,fmt(scores),scores[0]>=.95 and max(scores[1],scores[3],scores[4])<.01)
+                    if n==65536:
+                        q=quad(p,m);c=q[1]/(2*q[0])
+                        print('exact quad medians std relXquad rel3quad',fmt([*theory,*q,*np.median(A[:,:,a,b],0),*A[:,:,a,b].std(0,ddof=1),abs(q[0]/sqrt(1-c*c)/amp-1),abs((4*c*c-1)*q[0]-theory[2])/amp]))
