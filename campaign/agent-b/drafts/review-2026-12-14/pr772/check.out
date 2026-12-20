@@ -1,0 +1,19 @@
+1. Selection-stress model: K~Poisson(lam), p(K)=min(1,m/(K+1)), eps = mu n f(lam), lam ~ n^s
+   P = n d eps/dn - eps = mu s n lam f'; w = s lam f'/f; cs2 = s[lam f' + s lam(f' + lam f'')]/(f + s lam f')
+   m=4 lam=8 s=1     w=-0.914 cs2=-5.404
+   m=4 lam=8 s=-1    w=0.914 cs2=0.7121
+   m=4 lam=8 s=-1/m  w=0.2285 cs2=0.2088
+   m=4 lam=8 s=0     w=0.0 cs2=0.0
+2. Scan: is -1/m <= s <= 0 necessary and sufficient for 0<=cs2<=1 and |w|<=1 over lam in (0,200]?
+   m=1: passing s on grid step 1/(8m): from -0.875 to 0.0 (claim [-1/m,0] = [-1.0,0])
+   m=2: passing s on grid step 1/(8m): from -0.5 to 0.0 (claim [-1/m,0] = [-0.5,0])
+   m=3: passing s on grid step 1/(8m): from -0.3333 to 0.0 (claim [-1/m,0] = [-0.3333,0])
+   m=4: passing s on grid step 1/(8m): from -0.25 to 0.0 (claim [-1/m,0] = [-0.25,0])
+   m=6: passing s on grid step 1/(8m): from -0.1667 to 0.0 (claim [-1/m,0] = [-0.1667,0])
+3. Clock bound: 32 round trips = 63 or 64 independent hops each at most 1/2 -> 2^-63 = 1.084e-19
+1. Selection-stress model: K~Poisson(lam), p(K)=min(1,m/(K+1)), eps = mu n f(lam), lam ~ n^s
+   P = n d eps/dn - eps = mu s n lam f'; w = s lam f'/f; cs2 = s[lam f' + s lam(f' + lam f'')]/(f + s lam f')
+   m=4 lam=8 s=-4/3 (pilot tracks four-volume): w=1.219 cs2=0.9091 (A: 1.219, 0.909)
+4. m=1 at the claimed boundary s=-1: worst values over lam
+   max cs2 = 1.0 at lam=120 (w=1.0)
+   max w = 1.0 at lam=120
