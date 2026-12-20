@@ -1,0 +1,4 @@
+(define-fun a () Real 1.0)
+(define-fun b () Real (root-obj (+ (* 2 (^ x 2)) (- 1)) 2))
+(define-fun c () Real (/ 1.0 2.0))
+(define-fun x () Real (root-obj (+ (* 4 (^ x 2)) (* (- 12) x) 7) 2))

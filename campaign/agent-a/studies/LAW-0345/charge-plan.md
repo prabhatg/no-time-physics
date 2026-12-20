@@ -1,0 +1,12 @@
+# Frozen charged-sector transfer
+
+Use one complex three-color Gaussian oscillator on each vertex of each square, with shared SU(3) links and separate oscillators per incident face. A unit of time, a hopping of one in inverse squared time, square geometry and color phase references are inputs. Set the true bare mass squared to .09 and use only the flat diagonal inverse of the measured full response at drive rate .7 to infer it. Require the same mass and hopping throughout. Challenge a determinant-weighted two-dimensional Euclidean gauge model induced by these cells. The equilibrium measure, Euclidean interpretation, canonical normalization and quantum ground-state rule are separate hypotheses.
+
+* Predict the vacuum persistent current and equilibrium log-weight derivative in a diagonal twist after calibrating on flat links. Compare direct central differences in the full oscillator and determinant with mode sums at angles 0, .4 and 1.2 radians for diag(1,-1,0). Use steps 1e-4 and 1e-5 and absolute error below 1e-7. Test a noncommuting loop with four embedded SU(2) rotations X,Y,X inverse,Y inverse using .4 and .7 radians on color pairs 12 and 23. Require determinant and resolvent reduction to agree to 1e-10 relative.
+* Predict a normalized SU(3) fundamental rectangle average in lattice units from the same mass. Independently integrate the SU(3) class measure on periodic angular grids 96 and 192, check the one-plaquette factor within 1e-8 and calculate a 2 by 3 loop. Adjoint response alone should admit a center-mixture rival with identical center-blind records and a different static tension. Determine analytically whether tuning the mass permits a finite fixed tension as the spacing vanishes. Calculations concern exact expectations without detector noise, not an actual apparatus.
+
+## Exploratory follow-up frozen after the single species failed refinement
+
+Duplicate the charged multiplet with independent Gaussian weights and the same mass. Predict normalized factor (2q+q²)/3 at the same two grids to 1e-8. Test lattice spacings 1, 1/2, 1/4, 1/8 and 1/16 with α=3a²/16 targeting unit physical tension, within .1% by 1/16. Additional species and mass scaling are new inputs.
+
+Further exploratory adjoint check after the doublet factor test. Use the same Haar integration for both copies, absolute tolerance 1e-8. Predict p8=q²/8 for one species and p8 from the squared character norm in charge.md for two. Predict limiting ratio of tensions 15/8, within .001 at spacing 1/64.
