@@ -205,3 +205,47 @@ end W365
 #print axioms W365.dustNEC
 #print axioms W365.vacuumCounter
 #print axioms W365.passiveClock
+namespace W365
+theorem stable (m t u d : ℝ) (hm : 1 ≤ m) (ht : 0 ≤ t) (hb : t*m ≤ 1)
+ (hu : 0 ≤ u) (hj : u ≤ 1) (hd : 0 ≤ d) (hl : d ≤ m+u) :
+ 0 ≤ t*u*(1-t*d/(1+t*u)) ∧ t*u*(1-t*d/(1+t*u)) ≤ t*u ∧ t*u ≤ 1 := by
+ have t1 : t ≤ 1 := by nlinarith
+ have w0 := mul_nonneg ht hu
+ have den : 0 < 1+t*u := by linarith
+ have p : t*d/(1+t*u) ≤ 1 := by
+   rw [div_le_iff₀ den]
+   nlinarith [mul_le_mul_of_nonneg_left hl ht]
+ have q : 0 ≤ t*d/(1+t*u) := div_nonneg (mul_nonneg ht hd) den.le
+ exact ⟨mul_nonneg w0 (by linarith),by nlinarith [mul_nonneg w0 q],by nlinarith⟩
+
+theorem unstable (t u d : ℝ) (h : 0<t) (k : 0<u) (g : 1+t*u<t*d) :
+ t*u*(1-t*d/(1+t*u)) < 0 := by
+ have p : 0 < 1+t*u := by positivity
+ have q : 1 < t*d/(1+t*u) := (lt_div_iff₀ p).mpr (by linarith)
+ exact mul_neg_of_pos_of_neg (mul_pos h k) (by linarith)
+theorem positiveSlope (s u d : ℝ) (hs : 0<s) (hu : 0<u)
+ (hd : 0 ≤ d) (h : 0 < 1-s*u) : -s*u-s^2*u*d/(1-s*u)<0 := by
+ have p : 0 ≤ s^2*u*d/(1-s*u) := by positivity
+ have q : 0 < s*u := mul_pos hs hu
+ linarith
+theorem pressureBudget (s w l v u : ℝ) (h : w= -s*u) (g : u^2 ≤ l*v) :
+ w^2 ≤ s^2*l*v := by
+ rw [h]
+ nlinarith [mul_le_mul_of_nonneg_left g (sq_nonneg s)]
+theorem smallLimit (t m : ℝ) (h : 1 < t*m) :
+ ∃ ε : ℝ, 0 < ε ∧ 1+t*ε<t*(m-ε) := by
+ by_cases p : t ≤ 0
+ · exact ⟨1,by norm_num,by nlinarith⟩
+ have ht : 0<t := by linarith
+ refine ⟨(t*m-1)/(4*t), div_pos (by linarith) (by positivity), ?_⟩
+ have q : t*((t*m-1)/(4*t))=(t*m-1)/4 := by field_simp
+ rw [mul_sub, q]
+ linarith
+theorem lossOfDominance (r : ℝ) (h : r < 1/4) : 1 < 4/3*(1-r) := by linarith
+end W365
+#print axioms W365.stable
+#print axioms W365.unstable
+#print axioms W365.positiveSlope
+#print axioms W365.pressureBudget
+#print axioms W365.smallLimit
+#print axioms W365.lossOfDominance
