@@ -83,7 +83,7 @@ theorem stop (w b g : ℝ) (hb : 0 < b) (hw : 0 ≤ w) (hg : 0 < g)
   rw [div_le_iff₀ (by positivity)] at h
   rw [sub_le_iff_le_add,div_le_iff₀ (by positivity)]
   apply le_of_mul_le_mul_left _ hb
-  have v : b*(w+2401/b)=b*w+2401 := by field_simp
+  have v : b*(w+2401/b)=b*w+2401 := by field_simp; ring
   rw [← mul_assoc, v]
   linarith
 theorem isotropic (l m r z : ℝ) (h : (l+2*m)*r=4*m*z) :
