@@ -1,0 +1,173 @@
+import Mathlib
+noncomputable section
+namespace W367
+open Real
+
+section
+variable {A : Type} [Ring A]
+theorem pinching (H P : A) :
+ P*H*P + (1-P)*H*(1-P)-H = 2*P*H*P-P*H-H*P := by noncomm_ring
+theorem commutator (H P : A) (h : P*P=P) :
+ P*(H*P-P*H)-(H*P-P*H)*P = P*H*P + (1-P)*H*(1-P)-H := by
+ rw [pinching,mul_sub,sub_mul,← mul_assoc P P H,mul_assoc H P P,h]
+ noncomm_ring
+theorem idempotent (P : A) (h : P*P=P) : (1-P)*(1-P)=1-P := by
+ rw [sub_mul,mul_sub P,one_mul,mul_one,h,sub_self,sub_zero]
+end
+
+theorem hyperbolic (x : ℝ) (hx : 0<x) : 2*x ≤ exp x-exp (-x) := by
+ let f := fun t : ℝ => exp t-exp (-t)
+ let d := fun t : ℝ => exp t + exp (-t)
+ have h : ∀ t, HasDerivAt f (d t) t := by
+   intro t
+   convert (Real.hasDerivAt_exp t).sub (Real.hasDerivAt_exp (-t) |>.comp t (hasDerivAt_id' t).neg) using 1
+   simp [d]
+ obtain ⟨c,_,he⟩ := exists_hasDerivAt_eq_slope f d hx
+   (fun t _ => (h t).continuousAt.continuousWithinAt) (fun t _ => h t)
+ have m : exp c * exp (-c) = 1 := by rw [← exp_add]; simp
+ have ge : 2 ≤ d c := by
+   unfold d
+   nlinarith [sq_nonneg (exp c-exp (-c)),exp_pos c,exp_pos (-c)]
+ rw [he] at ge
+ simp [f] at ge
+ exact (le_div_iff₀ hx).mp ge
+
+theorem ratio (r x : ℝ) (hr : 0<r) (hx : 0<x) (h : 2*x*r ≤ r^2-1) :
+ 1 ≤ (2*(r-1)/(x*(r+1)))*(1+x*(r-1)/(2*(r+1))) := by
+ field_simp
+ nlinarith
+theorem thermal (x : ℝ) (hx : 0<x) :
+ 1 ≤ (2*(exp x-1)/(x*(exp x+1)))*(1+x*(exp x-1)/(2*(exp x+1))) := by
+ apply ratio _ _ (exp_pos x) hx
+ have q := mul_le_mul_of_nonneg_right (hyperbolic x hx) (exp_pos x).le
+ have m : exp x * exp (-x) = 1 := by rw [← exp_add];simp
+ nlinarith
+
+variable {ι : Type} [Fintype ι]
+theorem tangent (k w a : ℝ) (hk : 0<k) (h : 1≤k*(1+w)) :
+ 2*a ≤ (1+w)+a^2*k := by
+ apply le_of_mul_le_mul_right _ hk
+ nlinarith only [h,sq_nonneg (a*k-1)]
+theorem combine (v k w : ι → ℝ) (hv : ∀ i,0≤v i) (hk : ∀ i,0<k i)
+ (h : ∀ i, 1≤k i*(1+w i)) (a : ℝ) :
+ 2*a*(∑ i,v i) ≤ (∑ i,v i)+(∑ i,v i*w i)+a^2*(∑ i,v i*k i) := by
+ rw [Finset.mul_sum,Finset.mul_sum,← Finset.sum_add_distrib,← Finset.sum_add_distrib]
+ apply Finset.sum_le_sum
+ intro i _
+ have z := mul_le_mul_of_nonneg_left (tangent _ _ a (hk i) (h i)) (hv i)
+ linarith
+theorem aggregate (V K W : ℝ) (hp : 0<K)
+ (h : ∀ a : ℝ,2*a*V≤V+W+a^2*K) : V^2≤K*(V+W) := by
+ have z := h (V/K)
+ field_simp at z
+ nlinarith
+theorem spectralBudget (v k w : ι → ℝ) (hv : ∀ i,0≤v i) (hk : ∀ i,0<k i)
+ (h : ∀ i, 1≤k i*(1+w i)) (hp : 0<∑ i,v i*k i) :
+ (∑ i,v i)^2 ≤ (∑ i,v i*k i)*((∑ i,v i)+(∑ i,v i*w i)) :=
+ aggregate _ _ _ hp (combine v k w hv hk h)
+theorem floor (V K W b : ℝ) (v : 0<V) (h : V^2≤K*(V+W/4))
+ (w : 0≤W) (s : K<b) : 4*V^2<b*(4*V+W) := by
+ nlinarith only [h,mul_lt_mul_of_pos_right s (show 0<V+W/4 by linarith)]
+theorem obstruction (V K W b : ℝ) (v : 0<V) (h : V^2≤K*(V+W/4))
+ (w : 0≤W) (low : b*(4*V+W)≤4*V^2) : b≤K := by
+ by_contra! z
+ exact (not_lt_of_ge low) (floor _ _ _ _ v h w z)
+
+theorem twoLevel (p z t : ℝ) (h : p=(1-t)/2+t*z) :
+ p*(1-p)-z*(1-z)=(1-t^2)*(z-1/2)^2 := by rw [h];ring
+theorem jump (z r : ℝ) :
+ (z^2 + r^2-z = 0) ↔ r^2=z*(1-z) := by constructor <;> intro h <;> linarith
+theorem positivityGap (r x y : ℝ) (hr : r>0) (hy : 0≤y) (h : y≤r)
+ (e : y=r*x) : 0≤x ∧ x≤1 := by
+ constructor
+ · by_contra! q; nlinarith
+ · by_contra! q; nlinarith
+theorem absorption (x y z d : ℝ) :
+ d*((y+2*z*(1-z)*(x-y))-y)=2*d*(x-y)*z*(1-z) := by ring
+theorem oneGap (V R t D : ℝ) (ht : 0<t) (hd : 0<D) :
+ V-R+2*t*R/D=V-(1-2*t/D)/(2*D*t)*(2*D*t*R) := by
+ field_simp
+ ring
+theorem average (v r w : ι → ℝ) (c : ℝ) :
+ ∑ i, w i*(v i-c*r i)=(∑ i,w i*v i)-c*(∑ i,w i*r i) := by
+ rw [Finset.mul_sum,← Finset.sum_sub_distrib]
+ apply Finset.sum_congr rfl
+ intro i _
+ ring
+theorem heatPair (a b q : ℝ) :
+ q*(1-(1-2*a)*(1-2*b))=2*q*(a+b)-4*q*a*b := by ring
+theorem heatLoss (a b q : ℝ) (ha : 0<a) (hb : 0<b) (hq : 0<q) :
+ q*(1-(1-2*a)*(1-2*b))<2*q*(a+b) := by
+ rw [heatPair];exact sub_lt_self _ (by positivity)
+theorem energy (n m e : ℤ) : (n+e-m)+m=n+e := by omega
+theorem battery (a b q : ℝ) : (a-q)+(b+q)=a+b := by ring
+theorem heatReturn (b x y : ℝ) : (b+x-y)-(x-y)=b := by ring
+theorem gravity (m w r c : ℝ) :
+ (m+w/c^2)/r^2-m/r^2=w/(r^2*c^2) := by simp only [div_eq_mul_inv,mul_inv];ring
+theorem phase (a b h : ℝ) : (a+b)/h-a/h=b/h := by ring
+theorem closure (x y c s : ℝ) (h : c^2+s^2=1) :
+ (x*c-y*s)^2+(x*s+y*c)^2=x^2+y^2 := by linear_combination (x^2+y^2)*h
+
+theorem reflected (d a : ℝ) :
+ (d+a)^2=d^2 ↔ a=0 ∨ a= -2*d := by
+ rw [← sub_eq_zero,show (d+a)^2-d^2=a*(a+2*d) by ring,mul_eq_zero,add_eq_zero_iff_eq_neg,neg_mul]
+theorem static (B K V c x : ℝ) :
+ B-K-(V+c*(1-x))=B-(V+c*(1-x))-K := by ring
+theorem clamp (B K C : ℝ) : 0<B-K-C ↔ K<B-C := by constructor <;>intro h <;>linarith
+theorem monotone (B K x y : ℝ) (h : x≤y) : B-K-y≤B-K-x := by linarith
+theorem flux (n m i o : ℤ) (h : m=n+i-o) : m-n=i-o := by omega
+theorem relabel (x y n : ℝ) : (x+n)-(y+n)=x-y := by ring
+theorem shifted (a b c x y z : ℝ) :
+ (x+a-(y+a))*(y+b-(z+b))*(z+c-(x+c))=(x-y)*(y-z)*(z-x) := by ring
+theorem mixed (a b c : ℝ) : a*b*c-a*b*0-a*0*c-0*b*c=a*b*c := by ring
+theorem cancelPair (a b c d : ℝ) : a-b-c+d-(a-b-c+d)=0 := by ring
+theorem hold (p x y : ℝ) (h : p≠0) (e : p*x=p*y) : x=y := mul_left_cancel₀ h e
+theorem perTick (p r x : ℝ) (h : 0<p) (q : p*r=x) : x/p=r := by
+ rw [← q,mul_div_cancel_left₀ _ h.ne']
+theorem dilation (s r t : ℝ) (h : s ≠ 0) : (s*r)*(t/s)=r*t := by field_simp;ring
+theorem budgetWidth (a b k : ℕ) (h : a≤b+k) : a-b≤k := by omega
+theorem antichain (a b k : ℕ) (h : k<min a b) : k<a ∧ k<b := lt_min_iff.mp h
+theorem timeRatio (a b r : ℝ) (h : r≠0) : a*r/(b*r)=a/b := by
+ rw [mul_div_mul_right _ _ h]
+end W367
+#print axioms W367.pinching
+#print axioms W367.commutator
+#print axioms W367.idempotent
+#print axioms W367.hyperbolic
+#print axioms W367.ratio
+#print axioms W367.thermal
+#print axioms W367.tangent
+#print axioms W367.combine
+#print axioms W367.aggregate
+#print axioms W367.spectralBudget
+#print axioms W367.floor
+#print axioms W367.obstruction
+#print axioms W367.twoLevel
+#print axioms W367.jump
+#print axioms W367.positivityGap
+#print axioms W367.absorption
+#print axioms W367.oneGap
+#print axioms W367.average
+#print axioms W367.heatPair
+#print axioms W367.heatLoss
+#print axioms W367.energy
+#print axioms W367.battery
+#print axioms W367.heatReturn
+#print axioms W367.gravity
+#print axioms W367.phase
+#print axioms W367.closure
+#print axioms W367.reflected
+#print axioms W367.static
+#print axioms W367.clamp
+#print axioms W367.monotone
+#print axioms W367.flux
+#print axioms W367.relabel
+#print axioms W367.shifted
+#print axioms W367.mixed
+#print axioms W367.cancelPair
+#print axioms W367.hold
+#print axioms W367.perTick
+#print axioms W367.dilation
+#print axioms W367.budgetWidth
+#print axioms W367.antichain
+#print axioms W367.timeRatio
