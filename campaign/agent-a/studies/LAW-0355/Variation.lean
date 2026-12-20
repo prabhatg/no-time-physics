@@ -39,7 +39,7 @@ theorem exterior (tail head : E → V) (J : E → ℝ) (inside : V → Prop)
      div tail head J v = 0 := by
   apply h (fun i => if i = v then 1 else 0)
   intro i hi
-  exact if_neg (fun e => hi (e.symm ▸ h₀))
+  exact if_neg (fun (e : i = v) => hi (e.symm ▸ h₀))
 
 theorem mixed (tail head : E → V) (J K : E → ℝ) (v : V)
     (a : div tail head J v=0) (b : div tail head K v=0) :
@@ -59,7 +59,7 @@ theorem linkDerivative (t : ℝ) :
   have h := detPositive _ (Real.cos_le_one t)
   have g : (47-2*Real.cos t)/45 ≠ 0 := by positivity
   convert ((((Real.hasDerivAt_cos t).const_mul 2).const_sub 47).div_const 45).log g using 1
-  <;> ring
+  <;> field_simp <;> ring
 
 theorem statistic (v a d : ℝ) : (v+d)*a - v*a=d*a := by ring
 theorem twoArm (t r : ℝ) : 1-(1-t*r)^2=2*t*r-t^2*r^2 := by ring
@@ -67,7 +67,7 @@ theorem slope (r : ℝ) : (-4)*(2*r-2*r^2)= -8*r*(1-r) := by ring
 theorem meanScore (p h : ℝ) (hp : 0<p) : (h/p)*p=h := by field_simp
 theorem varianceShift (s x m : ℝ) : s+2*x*m+x^2-(m+x)^2=s-m^2 := by ring
 theorem gateMass (n : ℝ) : (n-1)*2=2*n-2 := by ring
-theorem deleteScale (p n : ℝ) : 2*p-3*(p/3)=p := by ring
+theorem deleteScale (p : ℝ) : 2*p-3*(p/3)=p := by ring
 theorem poissonDelete (u v g : ℝ) (h : 3*v=u) : (2*u-3*v)*g=u*g := by rw [← h];ring
 theorem scoreMean (a b : ℝ) : (a-b)+(b-a)=0 := by ring
 theorem ensemble {I : Type} [Fintype I] (w f g : I → ℝ)
@@ -87,11 +87,18 @@ theorem stressControl (a b x : ℝ) :
     a*(b^2*x)+b*(-a*b*x)=0 ∧ a*(-a*b*x)+b*(a^2*x)=0 := by constructor <;> ring
 theorem white (q s : ℝ) : (q/2)^2*(s/16)=q^2*s/64 := by ring
 theorem orderBound (v w : ℝ) (h : 8^3*w ≤ 2^3*v) : 64*w ≤ v := by linarith
-theorem rmsBound (v w : ℝ) (hv : 0≤v) (hw : 0≤w)
+theorem rmsBound (v w : ℝ) (hv : 0≤v)
     (h : 8^3*w^2 ≤ 2^3*v^2) : 8*w ≤ v := by nlinarith
 theorem conservation (a b d : ℝ) (hp : a+b=0) (h : d=3*(a+b)) : d=0 := by linarith
 theorem doubleCount (n x : ℝ) : 2*n*x*x-n*x^2=n*x^2 := by ring
-theorem gain (a b x : ℝ) (h : b≠0) : a+b*((x-a)/b)=x := by field_simp; ring
+theorem gain (a b x : ℝ) (h : b≠0) : a+b*((x-a)/b)=x := by field_simp
+theorem poleSum (x y c l : ℝ) :
+    3*l*((x-c)^2-(y-c)^2)=3*(x-y)*(l*(x-c)+l*(y-c)) := by ring
+theorem poleSplit (x y c l : ℝ) : l*(x-c)-l*(y-c)=l*(x-y) := by ring
+theorem centralMode (u v n : ℝ) (h : 3*v*(n-1)=u*(n-2)) :
+    (n-1)*(2*u-3*v)=n*u := by linarith
+theorem equalMean (x y a b : ℝ) (h : x+y=a+b) :
+    x-a= -(y-b) := by linarith
 end
 end V355
 #print axioms V355.noether
@@ -126,3 +133,8 @@ end V355
 #print axioms V355.conservation
 #print axioms V355.doubleCount
 #print axioms V355.gain
+
+#print axioms V355.poleSum
+#print axioms V355.poleSplit
+#print axioms V355.centralMode
+#print axioms V355.equalMean
