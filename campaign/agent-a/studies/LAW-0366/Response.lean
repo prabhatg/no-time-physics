@@ -25,7 +25,7 @@ theorem addLinear (v a d b : ℝ) (hd : 0 < d) :
 theorem reflect (a b d : ℝ) :
  (b+a*d)^2=b^2 ↔ a*d=0 ∨ a*d= -2*b := by
  have t : (b+a*d)^2-b^2=(a*d)*(a*d+2*b) := by ring
- rw [← sub_eq_zero,t,mul_eq_zero,add_eq_zero_iff_eq_neg]
+ rw [← sub_eq_zero,t,mul_eq_zero,add_eq_zero_iff_eq_neg,neg_mul]
 theorem sameUniform (k x : ι → ℝ) (a : ℝ) (h : ∑ i,k i=0) :
  ∑ i,(x i+a*k i)=∑ i,x i := by
  rw [Finset.sum_add_distrib,← Finset.mul_sum,h,mul_zero,add_zero]
@@ -79,6 +79,7 @@ theorem longMode (V D x : ℝ) (h : 0<V) (g : 0<D) :
  V/(1+x^2/D)>0 := by positivity
 theorem staticInstability (B d c : ℝ) (h : 0<d) :
  B-c^2/d>0 ↔ B*d>c^2 := by
+ change 0 < B-c^2/d ↔ c^2 < B*d
  rw [sub_pos,div_lt_iff₀ h]
 theorem schur (k d c x y : ℝ) (h : 0 < d) :
  k*x^2+2*c*x*y+d*y^2=(k-c^2/d)*x^2+d*(y+c*x/d)^2 := by
@@ -111,6 +112,139 @@ theorem pressure (e p t : ℝ) : (e+p)*t-p*t=e*t := by ring
 theorem work (x y f : ℝ) : f*y-f*x=f*(y-x) := by ring
 theorem signed (a b : ℝ) (p : a>0) (q : b>0) : -(a*b)<0 := by have := mul_pos p q; linarith
 theorem stableZero (x y : ℝ) : x-y=0 ↔ x=y := sub_eq_zero
+theorem ppn (a : ℝ) : (1-a^2)/(1+a^2)-1= -2*a^2/(1+a^2) := by
+ have : 0<1+a^2 := by positivity
+ field_simp
+ ring
+theorem bd (a w : ℝ) (h : a^2*(2*w+3)=1) :
+ (1-a^2)/(1+a^2)*(2+w) = 1+w := by
+ have : 0<1+a^2 := by positivity
+ field_simp
+ nlinarith
+open Real
+def P (n : ℕ) (x : ℝ) := x^n/(n.factorial : ℝ)
+def E : ℕ → ℝ → ℝ
+ | 0 => fun _ => 0
+ | n+1 => fun x => E n x + P n x
+def T (n : ℕ) (x : ℝ) := exp x - E n x
+theorem recur (n : ℕ) (x : ℝ) :
+ ((n:ℝ)+1)*P (n+1) x=x*P n x := by
+ unfold P
+ rw [Nat.factorial_succ,pow_succ]
+ push_cast
+ have hp : 0 < (n.factorial:ℝ) := by positivity
+ field_simp
+theorem dp (n : ℕ) (x : ℝ) : HasDerivAt (P (n+1)) (P n x) x := by
+ unfold P
+ convert (hasDerivAt_pow (n+1) x).div_const (((n+1).factorial:ℝ)) using 1
+ rw [Nat.factorial_succ,Nat.add_sub_cancel]
+ push_cast
+ have hp : 0 < (n.factorial:ℝ) := by positivity
+ field_simp
+theorem de (n : ℕ) (x : ℝ) : HasDerivAt (E (n+1)) (E n x) x := by
+ induction n with
+ | zero => simpa [E,P] using (hasDerivAt_const x (1:ℝ))
+ | succ n ih => exact ih.add (dp n x)
+theorem dt (n : ℕ) (x : ℝ) : HasDerivAt (T (n+1)) (T n x) x :=
+ (Real.hasDerivAt_exp x).sub (de n x)
+theorem tz (n : ℕ) : T (n+1) 0=0 := by
+ induction n with
+ | zero => norm_num [T,E,P]
+ | succ n ih => unfold T at *; rw [E];simp [P] at *;linarith
+theorem inc {f d : ℝ → ℝ} (hf : ∀ x,HasDerivAt f (d x) x)
+ (h : ∀ x,0<x → 0<d x) {x : ℝ} (hx : 0<x) : f 0 < f x := by
+ obtain ⟨c,hc,ce⟩ := exists_hasDerivAt_eq_slope f d hx
+    (fun y _ => (hf y).continuousAt.continuousWithinAt) (fun y _ => hf y)
+ have t := h c hc.1
+ rw [ce,sub_zero] at t
+ have tt := (lt_div_iff₀ hx).mp t
+ linarith
+theorem tp (n : ℕ) (x : ℝ) (hx : 0<x) : 0<T n x := by
+ induction n generalizing x with
+ | zero => simpa [T,E] using Real.exp_pos x
+ | succ n ih =>
+   have p := inc (dt n) ih hx
+   rwa [tz] at p
+theorem tailLo (n : ℕ) (x : ℝ) (hx : 0<x) :
+ 0 < x*P n x-((n:ℝ)+1-x)*T (n+1) x := by
+ have aux : ∀ m : ℕ, ∀ y : ℝ, 0<y → 0<y*T m y-(m:ℝ)*T (m+1) y := by
+   intro m
+   induction m with
+   | zero =>
+     intro y hy
+     simpa using mul_pos hy (tp 0 y hy)
+   | succ m ih =>
+     intro y hy
+     let f := fun a : ℝ => a*T (m+1) a-((m:ℝ)+1)*T (m+2) a
+     have der : ∀ a, HasDerivAt f (a*T m a-(m:ℝ)*T (m+1) a) a := by
+       intro a
+       convert ((hasDerivAt_id' a).mul (dt m a)).sub ((dt (m+1) a).const_mul ((m:ℝ)+1)) using 1
+       ring
+     have v := inc der ih hy
+     simpa [f,tz] using v
+ have w := aux (n+1) x hx
+ push_cast at w
+ have b := recur n x
+ unfold T at *
+ rw [E (n+2)] at w
+ nlinarith
+theorem headLo (n : ℕ) (x : ℝ) (hx : 0<x) :
+ (x-n+1)*E n x≤(n:ℝ)*P n x := by
+ induction n with
+ | zero => simp [E]
+ | succ n ih =>
+   push_cast
+   rw [recur,E]
+   have a : 0 ≤ E n x := by
+     clear ih
+     induction n with
+     | zero => simp [E]
+     | succ n h => rw [E];unfold P; positivity
+   nlinarith
+theorem ep (n : ℕ) (x : ℝ) (hx : 0<x) (hn : 0<n) : 0<E n x := by
+ induction n with
+ | zero => omega
+ | succ n ih =>
+   by_cases q : n=0
+   · subst n; norm_num [E,P]
+   have b := ih (by omega)
+   rw [E]
+   unfold P
+   positivity
+def F (n : ℕ) (x : ℝ) := x*E n x+n*T (n+1) x
+def U (n : ℕ) (x : ℝ) := n*T (n+1) x/F n x
+def R (n : ℕ) (x : ℝ) := x*P n x/T (n+1) x
+def L (n : ℕ) (x : ℝ) := R n x-1+U n x
+theorem bounds (n : ℕ) (x : ℝ) (hx : 0<x) (hn : 0<n) :
+ 0<U n x ∧ U n x<1 ∧ (n:ℝ)+1-x<R n x ∧ R n x<(n:ℝ)+1 ∧ 0<L n x := by
+ have e := ep n x hx hn
+ have t := tp (n+1) x hx
+ have p : 0 < (n:ℝ) := by positivity
+ have f : 0<F n x := by unfold F; positivity
+ have r : (n:ℝ)+1-x<R n x := (lt_div_iff₀ t).mpr (sub_pos.mp (tailLo n x hx))
+ have s : R n x<(n:ℝ)+1 := by
+   apply (div_lt_iff₀ t).mpr
+   rw [← recur n x]
+   apply mul_lt_mul_of_pos_left _ (by positivity)
+   have a := tp (n+2) x hx
+   unfold T at *
+   rw [E (n+2)] at a
+   linarith
+ have u : 0<U n x := by unfold U; positivity
+ have z : U n x<1 := by
+   apply (div_lt_iff₀ f).mpr
+   unfold F
+   nlinarith
+ refine ⟨u,z,r,s,?_⟩
+ have rp : 0<R n x := by unfold R P; positivity
+ have eq : R n x*T (n+1) x=x*P n x := div_mul_cancel₀ _ t.ne'
+ have aux : 0 < (R n x-1)*E n x+n*P n x := by
+   nlinarith [headLo n x hx,mul_lt_mul_of_pos_right r e]
+ unfold L U
+ have w : (1-R n x)*F n x < n*T (n+1) x := by
+   unfold F
+   nlinarith only [mul_pos hx aux,congrArg (fun y => (n:ℝ)*y) eq]
+ linarith [(lt_div_iff₀ f).mpr w]
 end W366
 #print axioms W366.residual
 #print axioms W366.residualMin
@@ -151,3 +285,16 @@ end W366
 #print axioms W366.work
 #print axioms W366.signed
 #print axioms W366.stableZero
+#print axioms W366.ppn
+#print axioms W366.bd
+#print axioms W366.recur
+#print axioms W366.dp
+#print axioms W366.de
+#print axioms W366.dt
+#print axioms W366.tz
+#print axioms W366.inc
+#print axioms W366.tp
+#print axioms W366.tailLo
+#print axioms W366.headLo
+#print axioms W366.ep
+#print axioms W366.bounds
