@@ -1,0 +1,30 @@
+pilot mean and outcome entropy given k 0.491906435921 0.625313488307
+D r chi nonuniform_modulus Q erase_given_i_and_k 64 1.60381089055e-28 0.0068980656574 0.00350977234581 28.2544769327 0.625313488307
+gap width conditional_trace_distance Q 64 1 0.5 32
+phase_pi 0.000000 probe_residual 0.00000000 battery_change 0.00000000
+phase_pi 0.333333 probe_residual 16.00000000 battery_change -16.00000000
+phase_pi 0.500000 probe_residual 32.00000000 battery_change -32.00000000
+phase_pi 1.000000 probe_residual 64.00000000 battery_change -64.00000000
+battery_dephase - probe_residual 32.00000000 battery_change -32.00000000
+gap width conditional_trace_distance Q 64 32 0.015625 32
+phase_pi 0.000000 probe_residual 0.00000000 battery_change 0.00000000
+phase_pi 0.333333 probe_residual 16.00000000 battery_change -16.00000000
+phase_pi 0.500000 probe_residual 32.00000000 battery_change -32.00000000
+phase_pi 1.000000 probe_residual 64.00000000 battery_change -64.00000000
+battery_dephase - probe_residual 32.00000000 battery_change -32.00000000
+D r chi nonuniform_modulus Q erase_given_i_and_k 128 2.57220937264e-56 0.0034490328287 0.00695880517451 56.5089538654 0.625313488307
+gap width conditional_trace_distance Q 128 1 0.5 64
+phase_pi 0.000000 probe_residual 0.00000000 battery_change 0.00000000
+phase_pi 0.333333 probe_residual 32.00000000 battery_change -32.00000000
+phase_pi 0.500000 probe_residual 64.00000000 battery_change -64.00000000
+phase_pi 1.000000 probe_residual 128.00000000 battery_change -128.00000000
+battery_dephase - probe_residual 64.00000000 battery_change -64.00000000
+gap width conditional_trace_distance Q 128 32 0.015625 64
+phase_pi 0.000000 probe_residual 0.00000000 battery_change 0.00000000
+phase_pi 0.333333 probe_residual 32.00000000 battery_change -32.00000000
+phase_pi 0.500000 probe_residual 64.00000000 battery_change -64.00000000
+phase_pi 1.000000 probe_residual 128.00000000 battery_change -128.00000000
+battery_dephase - probe_residual 64.00000000 battery_change -64.00000000
+extra control: gap, sharp slope, diagonal slope, sharp repeat, diagonal repeat
+64 -0.007812499999 0 1 0.5
+128 -0.00390625 0 1 0.5
