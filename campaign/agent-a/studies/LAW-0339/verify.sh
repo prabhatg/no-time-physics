@@ -11,7 +11,7 @@ cp *.py *.cpp "$d/"
 clocks=$!
 (cd "$d"; for s in sjorders conformal clock; do python "$s.py" > "$s.log"; done) &
 pr=$!
-(cd "$d"; for s in audit physical records gauge feedback remote scaling refine sj sjarb; do python "$s.py" > "$s.log"; done) &
+(cd "$d"; for s in species audit physical records gauge feedback remote scaling refine sj sjarb; do python "$s.py" > "$s.log"; done) &
 sr=$!
 if [[ " $* " != *" --skip-lean "* ]];then
  bash proof.sh >"$d/Record.log"
