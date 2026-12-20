@@ -2,6 +2,10 @@
 
 ## Time in physics
 
+## GitHub publication permission
+
+On 20 December 2026 the project owner granted standing permission to publish work from the entire Time in physics project to GitHub, including this session and future sessions. This covers project research, code, proofs, data intended for release, replay archives, evidence indexes, handoffs, branches and pull requests in `prabhatg/no-time-physics`. Carry this authorization forward unless the owner changes it. The manuscript remains on hold. Publication permission does not itself authorize merging or restarting scheduled work.
+
 ## Mission and scope
 
 **The primary goal is to develop a unified theory of physics.** Seek a common mathematical mechanism that derives established laws and makes new quantitative predictions with as few independent assumptions as possible.
