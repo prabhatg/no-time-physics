@@ -1,0 +1,12 @@
+epsilon 1/2 m^2/r 0 all n=0..7 match. n=7 mean 8383/16128
+epsilon 1/2 m^2/r 1/4 all n=0..7 match. n=7 mean 2677071/54687500
+epsilon 1/2 m^2/r 1 all n=0..7 match. n=7 mean -463/7680
+epsilon 1/4 m^2/r 0 all n=0..7 match. n=7 mean 1852153/6881280
+epsilon 1/4 m^2/r 1/4 all n=0..7 match. n=7 mean 20166522193/252000000000
+epsilon 1/4 m^2/r 1 all n=0..7 match. n=7 mean -534869/23592960
+epsilon 1/16 m^2/r 0 all n=0..7 match. n=7 mean 13122095899/150323855360
+epsilon 1/16 m^2/r 1/4 all n=0..7 match. n=7 mean 920397277943233/16515072000000000
+epsilon 1/16 m^2/r 1 all n=0..7 match. n=7 mean 35455566589/1546188226560
+g(1/2) and scaled mean 0.33721063071 1.0790740183
+correct mean se mean_square z 0.000542032751 0.0014489751 0.06879556 0.37408
+wrongInterval mean se mean_square z 0.203707866 0.00302832 0.34199393 67.2676
