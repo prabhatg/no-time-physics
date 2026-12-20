@@ -31,6 +31,15 @@ jobs:
           git clone --depth=1 --branch v4.19.0 https://github.com/leanprover-community/mathlib4.git /tmp/m351
           cd /tmp/m351
           lake exe cache get
+          # verify.sh runs Lean from a fresh temporary directory.
+          leanbin=$(elan which lean)
+          paths=$(lake env printenv LEAN_PATH)
+          export LEAN_PATH=$(python -c 'import os,sys; print(os.pathsep.join(os.path.abspath(p) for p in sys.argv[1].split(os.pathsep) if p))' "$paths")
+          export PATH="$(dirname "$leanbin"):$PATH"
+          cd /tmp/check/LAW-0351
+          lean --version
+          lean Trace.lean > /tmp/standalone.log || { cat /tmp/standalone.log; exit 1; }
+          diff -u Trace.log /tmp/standalone.log
           echo 'BEGIN351 CLEAN'
-          lake env bash /tmp/check/LAW-0351/verify.sh
+          bash verify.sh
           echo 'END351 CLEAN'
