@@ -1,8 +1,8 @@
-name: LAW-0354 proof
+name: LAW-0354 clean replay
 on:
   push:
     branches: ['agent-a/law-0354-noise']
-    paths: ['campaign/agent-a/studies/LAW-0354/Noise.lean', '.github/workflows/law-0354-check.yml']
+    paths: ['campaign/agent-a/archives/LAW-0354.zip', '.github/workflows/law-0354-check.yml']
 permissions:
   contents: read
 jobs:
@@ -17,8 +17,15 @@ jobs:
           sparse-checkout: |
             /campaign/agent-a/archives/LAW-0354.*
             /campaign/agent-a/studies/LAW-0354/
-      - name: Check theorems
+      - name: Verify the archive and run all checks
         run: |
+          cd campaign/agent-a/archives
+          sha256sum -c LAW-0354.sha256
+          unzip -q LAW-0354.zip -d /tmp/check
+          diff -qr /tmp/check/LAW-0354 ../studies/LAW-0354
+          python3 -m venv /tmp/py354
+          source /tmp/py354/bin/activate
+          python -m pip install -q -r /tmp/check/LAW-0354/requirements.txt
           sudo apt-get update -qq
           sudo apt-get install -y elan
           git clone --depth=1 --branch v4.19.0 https://github.com/leanprover-community/mathlib4.git /tmp/m354
@@ -29,7 +36,10 @@ jobs:
           paths=$(lake env printenv LEAN_PATH)
           export LEAN_PATH=$(python -c 'import os,sys; print(os.pathsep.join(os.path.abspath(p) for p in sys.argv[1].split(os.pathsep) if p))' "$paths")
           export PATH="$(dirname "$leanbin"):$PATH"
-          cd "$GITHUB_WORKSPACE"/campaign/agent-a/studies/LAW-0354
-          echo 'BEGIN354 LEAN'
-          lean Noise.lean
-          echo 'END354 LEAN'
+          cd /tmp/check/LAW-0354
+          lean --version
+          lean Noise.lean > /tmp/standalone.log || { cat /tmp/standalone.log; exit 1; }
+          diff -u Noise.log /tmp/standalone.log
+          echo 'BEGIN354 CLEAN'
+          bash verify.sh
+          echo 'END354 CLEAN'
