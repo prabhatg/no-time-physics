@@ -326,3 +326,17 @@ At LAW-0320 the nonlocal length proposed in #681 was uncalibrated. LAW-0321 sets
 |Supplied|Massless graviton and a positive massive tail.|Compatible linear reference with ordinary vDVZ excess. The pair spectrum has neither a pole nor a gap.|
 |Miss on grid|A conditional published stochastic expansion scores at least exp(−3) of reference.|[Joint profile likelihood](studies/LAW-0348/cosmology.md). Refined maximum .007076, original sampling underresolved. No global parameter exclusion.|
 |Retired in 4D|Two-species 2D flux rule predicts 4D strong interactions.|No 4D dynamics generating a 5/2 ratio. Preserve the 2D calculation only.|
+
+## [LAW-0349](studies/LAW-0349/README.md) · Tests of a shared observer law
+
+|Standing|Prediction|Result or decision|
+|---|---|---|
+|Rejected|One signed process has the rooted marginals at every origin.|[Three fixed cells](studies/LAW-0349/twistors.md) change from a positive triple to zero. Only detector-specific skew survives.|
+|Partial|Two shared twistors fix one translatable event.|[All fixture checks](studies/LAW-0349/tube.log) pass. Projected counts diverge even in finite invariant bands. A compact tube detector requires more input.|
+|Rejected|Analyticity fixes the norm and the finite commutator state.|A negative kernel remains analytic. A two-event example changes the variance by a factor of two.|
+|Conditional|One bulk order gives clocks and unequal-age rulers.|[All duration gates](studies/LAW-0349/cones.log) pass. Both largest doses pass all length gates. Density and geometry retained.|
+|Limited|Two roots identify curvature.|[Local near-flat result](studies/LAW-0349/geometry.md) for comparable roots. The incomparable twin survives six mean counts. At ν=24576 only 529/2048 nested H trials reach 15% accuracy.|
+|Open measurement|A calibrated thermal comparator separates the twin.|At E=.2, ratios .00551 and .20101 under fixed conformal vacuum and ideal geodesic response. No measured ratio.|
+|Independent discriminator|The same variance and fitted skew allow different fourth cumulants.|[Quadratic modes](studies/LAW-0349/readout.log) give 3.53802 versus 3.92754. Two four-species Wick probes separate in a fourth compact measurement.|
+|Conditional|Conserved charge and spin cuts share one spectrum.|10 e² F₂=s F₁ at fixed normalization. No graviton pole or fixed mass. A supplied SU(3) phase changes a loop without a binding prediction.|
+|Limited|A sign transition occurs with an added all-pair interaction.|Curie–Weiss threshold 1, no claim for random spacetime geometry.|
