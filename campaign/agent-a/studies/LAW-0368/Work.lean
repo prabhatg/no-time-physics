@@ -132,8 +132,7 @@ theorem gram {ι : Type} (s : Finset ι) (p m w : ι → ℝ)
 theorem beam (x : ℝ) (hx : -1 ≤ x) (hx' : x ≤ 1) :
     |2-(1-x)^2| ≤ 2 := by
   rw [abs_le]
-  constructor 
-  nlinarith [sq_nonneg (1-x)]
+  constructor <;> nlinarith [sq_nonneg (1-x)]
 
 theorem reachChange (tau base delay : ℝ)
     (h : base ≤ tau) (hh : tau < base + delay) :
@@ -224,7 +223,7 @@ theorem moments (r v i j k : ℝ) (hv : v ≠ 0)
     (a : r*i+v*j=2) (b : r*j+v*k=0) :
     i-k=(1-r^2/v^2)*i+2*r/v^2 := by
   field_simp
-  
+
   nlinarith [congrArg (fun x => r*x) a, congrArg (fun x => v*x) b]
 
 theorem lineGR (r v : ℝ) (h : 1-v^2 ≠ 0) (hv : v ≠ 0) :
