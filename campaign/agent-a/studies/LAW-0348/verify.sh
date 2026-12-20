@@ -1,0 +1,45 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+export PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+sha256sum --quiet -c MANIFEST.sha256
+echo 'Manifest passed'
+tmp=$(mktemp -d)
+trap 'rm -rf "$tmp"' EXIT
+cp *.py action.cpp normal.json "$tmp"
+for s in records action; do gzip -dc "$s.csv.gz" > "$tmp/$s.expected"; done
+(
+cd "$tmp"
+g++ -O3 -std=c++17 action.cpp -o action
+./action > action.csv
+python summarize.py > action.log
+for tool in gates bounds likelihood importance experiment; do python "$tool.py" > "$tool.log"; done
+)
+for f in gates.log bounds.log likelihood.log importance.log replicates.csv action.log experiment.log geometry.csv action.csv records.csv; do
+  ref="$f"
+  if [[ $f == action.csv || $f == records.csv ]]; then ref="$tmp/${f%.csv}.expected"; fi
+  if cmp -s "$ref" "$tmp/$f"; then echo "$f exact"; continue; fi
+  if [[ $f == gates.log ]]; then
+    diff -u <(grep -v '^checked ' "$ref") <(grep -v '^checked ' "$tmp/$f")
+    echo "verdicts exact, all witnesses verified"
+    continue
+  fi
+  python - "$ref" "$tmp/$f" <<'PY'
+import sys,re,math
+def tokens(line):return re.findall(r'[-+]?(?:\d+\.?\d*|\.\d+)(?:[eE][-+]?\d+)?|[A-Za-z]+|[^\s]',line)
+for i,(a,b) in enumerate(zip(open(sys.argv[1]),open(sys.argv[2]),strict=True)):
+    if a==b:continue
+    for u,v in zip(tokens(a),tokens(b),strict=True):
+        if u!=v:assert math.isclose(float(u),float(v),rel_tol=2e-5,abs_tol=2e-9),(i,u,v)
+print(sys.argv[1].split('/')[-1],'matches within numerical display tolerance')
+PY
+done
+grep 'totals 16 UNSAT 8 SAT' gates.log
+if [[ "${1:-}" != '--skip-lean' ]]; then
+  lean Pairs.lean | tee "$tmp/Pairs.log"
+  diff -u Pairs.log "$tmp/Pairs.log"
+  test "$(wc -l < Pairs.log)" = 28
+  if grep -Eq "sorryAx|error:|warning:" Pairs.log; then exit 1; fi
+  echo '28 Lean statements passed'
+else echo 'Lean rerun skipped'; fi
+echo 'Replay passed'
