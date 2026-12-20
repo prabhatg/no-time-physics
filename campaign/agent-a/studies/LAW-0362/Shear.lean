@@ -132,3 +132,103 @@ end W362
 #print axioms W362.thermal
 #print axioms W362.doppler
 #print axioms W362.entropyCount
+
+namespace W362
+
+theorem curvatureLimit (b ξ : ℝ) (h : b ≠ 0) (eq : -(ξ*b) = -b/2) : ξ = 1/2 := by
+ apply mul_right_cancel₀ h
+ linarith
+
+theorem scalarOrder : (1:ℝ)-6*(1/2) = -2 := by norm_num
+theorem ordinary (n : ℝ) : 4*(-2)+45+n-4*12 = n-11 := by ring
+theorem susy : (98:ℝ)*(-2)+61-4*12 = -183 := by norm_num
+theorem needTwelve (n : ℤ) : 0 < n-11 ↔ 12 ≤ n := by omega
+theorem ratio (a b : ℝ) (h : 40*a=48*b) : 6*b=5*a := by linarith
+theorem negGravity (a b c : ℝ) (ha : 0 < a) (hb : b < 0) (hc : 0 < c) :
+ a/(c*b)<0 := div_neg_of_pos_of_neg ha (mul_neg_of_pos_of_neg hc hb)
+
+theorem intervalBox (t x : ℝ) (ht : 0 < t) (hx : 1 ≤ x) :
+ min t (t*x) * min t (t/x) / (t*t) = 1/x := by
+ have hp : 0 < x := by linarith
+ have h1 : t ≤ t*x := by nlinarith
+ have h2 : t/x ≤ t := by rw [div_le_iff₀ hp]; exact h1
+ rw [min_eq_left h1,min_eq_right h2]
+ field_simp
+
+theorem rapidityTwo (t a : ℝ) (ht : 0 < t) (ha : 0 ≤ a) :
+ min t (t*Real.exp a) * min t (t/Real.exp a) / (t*t) = Real.exp (-a) := by
+ rw [intervalBox t (Real.exp a) ht (Real.one_le_exp_iff.mpr ha), Real.exp_neg, one_div]
+
+theorem fourVolume (x : ℝ) (h : x ≠ 0) :
+ 96*((1/(2*x))^2/8-x*(1/(2*x))^3/6)=1/x^2 := by
+ field_simp
+ ring
+
+theorem zeroSampling (p : ℝ) (n : ℕ) (h : p < 1) : 0 < (1-p)^n :=
+ pow_pos (sub_pos.mpr h) n
+
+theorem leakage (x y : ℝ) (hx : 0 < x) (hy : 0 < y) :
+ -Real.log (x*y) = -Real.log x - Real.log y := by
+ rw [Real.log_mul hx.ne' hy.ne']; ring
+
+/-- Assign each certified open half-plane its central angle in quarter-turn units. -/
+def delta (i j : ℤ) := (j-i+2)%4-2
+
+def turns : List ℤ → ℤ
+ | [] => 0
+ | [_] => 0
+ | i::j::rest => delta i j + turns (j::rest)
+
+def lip : List ℤ := [0,1,2,3,0,1,2]
+def inner : List ℤ := [2,1,0,3,2]
+def lower : List ℤ := [2,3,0,1,2,3,0]
+def outline : List ℤ := lip ++ inner ++ lower
+def square : List ℤ := [1,2,3,0,1]
+
+theorem lipTurn : turns lip = 6 := by decide
+theorem contourTurn : turns outline = 8 := by decide
+theorem boxTurn : turns square = 4 := by decide
+
+/-- Adjacent lifts differ by less than a half turn, so the indicated lift is unique. -/
+theorem liftUnique (i j a b : ℤ) (hi : a % 4 = i % 4) (hj : b % 4 = j % 4)
+ (h : -2 < b-a) (k : b-a < 2) : b-a=delta i j := by
+ unfold delta
+ omega
+
+theorem argumentCount (zeros poles : ℤ)
+ (arg : 4*(zeros-poles)=turns outline) (hp : poles=0) : zeros = 2 := by
+ rw [contourTurn] at arg
+ omega
+
+theorem isolate (n : ℤ) (arg : 4*n=turns square) : n = 1 := by
+ rw [boxTurn] at arg
+ omega
+
+theorem noOthers (a b rest : ℕ) (h : a+b+rest=2)
+ (ha : a≥1) (hb : b≥1) : rest=0 ∧ a=1 ∧ b=1 := by omega
+
+theorem sheetNull (a b z : ℂ) (ha : a ≠ 0) (hb : z+3*b ≠ 0)
+ (hz : z+b ≠ 0) : a^2*z^2*(z+3*b)/(z+b)^3=0 ↔ z=0 := by
+ simp [div_eq_zero_iff,ha,hb,hz]
+
+end W362
+#print axioms W362.curvatureLimit
+#print axioms W362.scalarOrder
+#print axioms W362.ordinary
+#print axioms W362.susy
+#print axioms W362.needTwelve
+#print axioms W362.ratio
+#print axioms W362.negGravity
+#print axioms W362.intervalBox
+#print axioms W362.rapidityTwo
+#print axioms W362.fourVolume
+#print axioms W362.zeroSampling
+#print axioms W362.leakage
+#print axioms W362.lipTurn
+#print axioms W362.contourTurn
+#print axioms W362.boxTurn
+#print axioms W362.liftUnique
+#print axioms W362.argumentCount
+#print axioms W362.isolate
+#print axioms W362.noOthers
+#print axioms W362.sheetNull
