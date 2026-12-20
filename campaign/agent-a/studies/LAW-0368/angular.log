@@ -1,0 +1,14 @@
+tensor parallel,60,90,120,180,delta,m,loss 0 0.25 1 2.25 4 0 0 0
+m offset for +.001 rad at 60: 0.0005780171282
+scalar parallel,60,90,120,180,delta,m,loss 2 2 2 2 2 0 0.5 0
+m offset for +.001 rad at 60: 0
+hidden parallel,60,90,120,180,delta,m,loss 999.999998 -499.75 -998.999998 -497.749996 1004.000006 9.99999999e-07 0 999.999999
+m offset for +.001 rad at 60: -1.153455083
+q/q0 0 parallel,orthogonal,m change 999.999998 -998.999998 0
+q/q0 1/2 parallel,orthogonal,m change 749.9999985 -748.9999985 0
+q/q0 1 parallel,orthogonal,m change 0 1 0
+fast parallel,60,90,120,180,delta,m,loss 0.25 0.125 0.75 2.125 4.25 0 0 0.25
+m offset for +.001 rad at 60: 0.0002895088526
+current parallel,60,90,120,180,delta,m,loss 0.1875 0.125 1.0625 3 5.9375 0.1875 0 0.375
+m offset for +.001 rad at 60: 0.0005063278118
+synthetic bounds at g,m <= 1e-4, delta<=4.5e-5 0.0006450000000000001
