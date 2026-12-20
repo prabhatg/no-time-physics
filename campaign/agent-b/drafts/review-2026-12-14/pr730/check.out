@@ -1,0 +1,12 @@
+== 1. Response-to-vacuum bridge on random stable quadratic systems H = p^2/2 + q^T K q/2, impulse response G(t)=sin(sqrt(K)t)/sqrt(K)
+ trial 0: max|X - vacuum <qq>| = 1.44e-15 ; max|G3 - G2 G1^-1 G2 + G1| = 2.50e-16
+ trial 1: max|X - vacuum <qq>| = 6.94e-15 ; max|G3 - G2 G1^-1 G2 + G1| = 5.07e-16
+ trial 2: max|X - vacuum <qq>| = 7.22e-16 ; max|G3 - G2 G1^-1 G2 + G1| = 2.50e-16
+ scalar identity: sin3x = sin x (4cos^2 x - 1), i.e. Chebyshev recursion G_{k+1} = 2C' G_k - G_{k-1}
+== 2. Aliasing: sampling at h only sees cos(Omega h); Omega and 2pi/h - Omega share C but B changes sign
+ Omega=1.0000: C = cos(Omega h) = 0.540302, G1 = 0.841471, vacuum <q^2> = 0.500000
+ Omega=5.2832: C = cos(Omega h) = 0.540302, G1 = -0.159273, vacuum <q^2> = 0.094640
+ incommensurate second interval h' = h*sqrt(2): cos values differ -> 0.155944 0.373175
+== 3. Dark-matter solutions -> nonlocality length l_k = sqrt6 hbar c / m and tensor ratio r = 2 H^2/(pi^2 A_s M_P^2)
+ m=6.03e+08 GeV, H=6.03e+09 GeV: l_k = 8.02e-25 m, r = 5.9e-10
+ m=6.72e+08 GeV, H=2.24e+09 GeV: l_k = 7.19e-25 m, r = 8.2e-11
