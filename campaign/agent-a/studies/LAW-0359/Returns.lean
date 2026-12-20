@@ -10,11 +10,11 @@ theorem recover (x y z : ℝ) :
 theorem fraction (x y z : ℝ) (h : x+y ≠ 0) :
     ((x+y)+(y+z)-(x+z))/(2*(x+y)) = y/(x+y) := by
   rw [recover]
-  field_simp <;> ring
+  field_simp; ring
 
 theorem commonGain (a b c g : ℝ) (hp : a ≠ 0) (hg : g ≠ 0) :
     (g*a+g*c-g*b)/(2*(g*a))=(a+c-b)/(2*a) := by
-  field_simp <;> ring
+  field_simp; ring
 
 theorem integrated {ι : Type} [Fintype ι] (x y z w : ι → ℝ) :
     (∑ i, w i * (x i+y i)) + (∑ i, w i * (y i+z i)) -
@@ -89,7 +89,7 @@ theorem optical (p l m d : ℝ) :
 theorem absorptive (p l m : ℝ) (h : p ≠ 0) (k : l+m ≠ 0) :
     (4*p*m)/(4*p*l+4*p*m) = m/(l+m) := by
   rw [← mul_add]
-  field_simp <;> ring
+  field_simp; ring
 
 theorem inverse (a b c : ℝ) :
     (a-(a+b+c)/2)^2+a*b+a*c=((a+b+c)/2)^2 := by ring
@@ -118,7 +118,7 @@ theorem strain (p l m dp dl dm : ℝ) :
     ((dm-dl)*p-(m-l)*dp)/(2*p^2) := by ring
 
 theorem scaleInvariant (n t k : ℝ) (hk : k ≠ 0) :
-    (n/k^4)*(k*t)^4=n*t^4 := by field_simp <;> ring
+    (n/k^4)*(k*t)^4=n*t^4 := by field_simp; ring
 
 
 -- The combined test index may include a momentum and a source label.
@@ -134,10 +134,10 @@ theorem pickGram {ι κ : Type} [Fintype ι] [Fintype κ]
     _ = ∑ j, c j * (∑ i, u i * v i j)^2 := by
       apply Finset.sum_congr rfl
       intro j _
-      rw [sq, ← mul_assoc, Finset.mul_sum, Finset.sum_mul]
+      rw [sq, Finset.sum_mul, Finset.mul_sum]
       apply Finset.sum_congr rfl
       intro i _
-      rw [Finset.mul_sum]
+      simp only [Finset.mul_sum, mul_assoc]
     _ ≥ 0 := by
       apply Finset.sum_nonneg
       intro j _
@@ -148,13 +148,13 @@ theorem pickDivided (t s z : ℝ) (a : t ≠ s) (b : t ≠ z) (c : s ≠ z) :
   have h1 := sub_ne_zero.mpr a
   have h2 := sub_ne_zero.mpr b
   have h3 := sub_ne_zero.mpr c
-  field_simp <;> ring
+  field_simp; ring
 
 theorem cutSum (p l m g : ℝ) :
     g*(p+l+m)=g*p+g*l+g*m := by ring
 
 theorem clockBudget (rho T gamma : ℝ) (hg : gamma ≠ 0) :
-    (rho*gamma^4)*(T/gamma)^4=rho*T^4 := by field_simp <;> ring
+    (rho*gamma^4)*(T/gamma)^4=rho*T^4 := by field_simp; ring
 
 theorem clockWindow (n mu e : ℝ) (h : 0 < mu) :
     ((1-e)^4 ≤ n/mu ∧ n/mu ≤ (1+e)^4) ↔
