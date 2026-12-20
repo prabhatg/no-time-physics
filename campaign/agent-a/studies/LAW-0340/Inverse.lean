@@ -122,5 +122,29 @@ theorem port : (1-x)/2+(1+x)/2=1 := by ring
 #print axioms bias
 #print axioms target
 #print axioms port
+
+theorem reweight : (1-s/6)*(3-s/2)=(3-s/2)^2/3 := by ring
+theorem portZero (h : ∀ t : ℝ, 0 < t → 0 ≤ (1-x*t)*(6-t)) : x=1/6 := by
+  have hx : 0 < x := by linarith [h 12 (by norm_num)]
+  have ht : 0 < (6*x+1)/(2*x) := by positivity
+  have e : ((1-x*((6*x+1)/(2*x)))*(6-(6*x+1)/(2*x)))*(4*x) = -(6*x-1)^2 := by
+    field_simp
+    ring
+  have p := mul_nonneg (h _ ht) (show 0 ≤ 4*x by positivity)
+  rw [e] at p
+  nlinarith [sq_nonneg (6*x-1)]
+theorem reciprocal (ha : 0 < a) (h : 0 < a-x) (hx : 0 < x) (hs : 0 < s) :
+    1/(s*(1/(a-x)-1/a))=a^2/(s*x)-a/s := by
+  rw [div_sub_div _ _ h.ne' ha.ne', show 1*a-(a-x)*1=x by ring]
+  field_simp
+  ring
+theorem markedPole (hy : 0 < y) (ha : 0 < a) (hu : 0 < u) (hv : 0 < v) :
+    0 < a^2*y/u + a*y/v := by positivity
+theorem sourceRank (h : a≠0) : (a*u)*(a*v)/a^2=u*v := by field_simp; ring
+#print axioms reweight
+#print axioms portZero
+#print axioms reciprocal
+#print axioms markedPole
+#print axioms sourceRank
 end
 end Inverse

@@ -20,3 +20,13 @@ for n,coeff in [(1,3),(1,'3.40'),(1,'4.29'),(100,'3.40'),(100,'4.29'),(120,'3.40
             assert lo<hi
             if exp==0:assert lo>arb('.05') or k>k0
             print(name,fmt(k),fmt(lo),fmt(hi),'above-ceiling' if k>k0 else 'within-ceiling',*['excluded' if lo>arb(t) else 'below' if hi<arb(t) else 'unresolved' for t in ['.05','1e-12']])
+I=-arb(-1).ei()*arb(1).exp()
+assert arb('.5963')<I<arb('.5964')
+print('exp(1) E1(1)',I)
+p=arb.pi()
+C=4/arb(6).sqrt()
+lower=C*arb('.65')*29/32*(p/512).sqrt()
+def A(x):return p*arb(6).sqrt()/4/arb(x).sqrt()
+upper=C*(64*A('.5').sqrt()+96*((4/arb(1).exp()+2304)*A('.25')).sqrt())
+assert lower>arb('.07') and upper<16000
+print('SD constants',lower,upper)

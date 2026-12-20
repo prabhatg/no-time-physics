@@ -18,3 +18,8 @@
 'Inverse.bias' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Inverse.target' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Inverse.port' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inverse.reweight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inverse.portZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inverse.reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inverse.markedPole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Inverse.sourceRank' depends on axioms: [propext, Classical.choice, Quot.sound]
