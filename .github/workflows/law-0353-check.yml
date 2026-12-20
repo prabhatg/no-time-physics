@@ -1,0 +1,30 @@
+name: LAW-0353 proof
+on:
+  push:
+    branches: ['agent-a/law-0353-cycle']
+    paths: ['campaign/agent-a/studies/LAW-0353/Cycle.lean', '.github/workflows/law-0353-check.yml']
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /campaign/agent-a/archives/LAW-0353.*
+            /campaign/agent-a/studies/LAW-0353/
+      - name: Check theorems
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y elan
+          git clone --depth=1 --branch v4.19.0 https://github.com/leanprover-community/mathlib4.git /tmp/m353
+          cp campaign/agent-a/studies/LAW-0353/Cycle.lean /tmp/m353
+          cd /tmp/m353
+          lake exe cache get
+          echo 'BEGIN353 LEAN'
+          lake env lean Cycle.lean
+          echo 'END353 LEAN'
