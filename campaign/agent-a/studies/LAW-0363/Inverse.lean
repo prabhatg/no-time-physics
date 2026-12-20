@@ -40,11 +40,11 @@ theorem linearNull (a b u : ℝ) :
  ((1-u)*a+u*b)^2-a*b = (a*(1-u)^2-b*u^2)*(a-b) := by ring
 
 theorem density (v rho c : ℝ) (hc : c ≠ 0) :
- (v*c^4)*(rho/c^4)=v*rho := by field_simp
+ (v*c^4)*(rho/c^4)=v*rho := by field_simp; ring
 
 theorem gauge (x y z g : ℝ) : (x+g-y)+(y-g-z)=x-z := by ring
 theorem curvature (a b : ℝ) (ha : a≠0) :
- a^2*(6*b/a^3)/3=2*b/a := by field_simp
+ a^2*(6*b/a^3)/3=2*b/a := by field_simp; ring
 theorem ricci (u v a : ℝ) :
  (u+v/2*a)-(u+v/6*a)=v/3*a := by ring
 
@@ -102,11 +102,11 @@ theorem third (p w b : ℝ) (a : p+w=b) (d : 4*p+16*w=b) :
 
 theorem mediator (m : ℝ) (h : m≠0) : m^2/(m^2+m^2)=1/2 := by
  field_simp
- <;> ring
+ ring
 
 theorem coneCounts (T v : ℝ) (hv : v ≠ 0) : (v*T^4)/v=T^4 := by field_simp
 theorem radar (out back delay : ℝ) : (out+delay+back-delay)/2=(out+back)/2 := by ring
-theorem scale (x r w : ℝ) (hr : r≠0) : (r*x)*(w/r)=x*w := by field_simp
+theorem scale (x r w : ℝ) (hr : r≠0) : (r*x)*(w/r)=x*w := by field_simp; ring
 
 theorem covariance (a b c : ℝ) : (a*b+c)-a*b=c := by ring
 theorem positivity (x y : ℝ) : 0≤x^2+y^2 := by positivity
@@ -143,3 +143,34 @@ end W363
 #print axioms W363.scale
 #print axioms W363.covariance
 #print axioms W363.positivity
+namespace W363
+
+theorem angleWeight (a b c d : ℝ) :
+ (a*c)*(b*d)=(a*d)*(b*c) := by ring
+
+theorem arm (a b c d x y z w : ℝ) (ha : a≠0) (hb : b≠0) (hc : c≠0) (hd : d≠0)
+ (hz : z≠0) (hw : w≠0) :
+ (a*c*x)*(b*d*y)/((a*d*z)*(b*c*w))=x*y/(z*w) := by
+ field_simp
+ ring
+
+theorem times (x t u v : ℝ) :
+ (x-t)*(u-x)-(x-t)*(v-x)=(x-t)*(u-v) := by ring
+
+theorem intervalDerivative (a b h : ℝ) :
+ (a+2*h*b)-(a+h*b)-(a+h*b)+a=0 := by ring
+
+theorem transport (x f a b w : ℝ) (h : x^2*w=(a*b)^2)
+ (hw : 0<w) (hf : f^2=(a*b)^2/w) : x^2=f^2 := by
+ rw [hf]
+ exact (eq_div_iff hw.ne').mpr h
+
+theorem overlap (x y e : ℝ) (he : 0<e) (h : 1+e<x) (j : y≤1) : y<x := by linarith
+end W363
+
+#print axioms W363.angleWeight
+#print axioms W363.arm
+#print axioms W363.times
+#print axioms W363.intervalDerivative
+#print axioms W363.transport
+#print axioms W363.overlap
