@@ -238,7 +238,7 @@ theorem smallLimit (t m : ℝ) (h : 1 < t*m) :
  · exact ⟨1,by norm_num,by nlinarith⟩
  have ht : 0<t := by linarith
  refine ⟨(t*m-1)/(4*t), div_pos (by linarith) (by positivity), ?_⟩
- have q : t*((t*m-1)/(4*t))=(t*m-1)/4 := by field_simp
+ have q : t*((t*m-1)/(4*t))=(t*m-1)/4 := by field_simp;ring
  rw [mul_sub, q]
  linarith
 theorem lossOfDominance (r : ℝ) (h : r < 1/4) : 1 < 4/3*(1-r) := by linarith
