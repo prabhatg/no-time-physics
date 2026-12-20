@@ -1,0 +1,15 @@
+; benchmark generated from python API
+(set-info :status unknown)
+(declare-fun y () Real)
+(declare-fun v () Real)
+(declare-fun u () Real)
+(declare-fun a () Real)
+(declare-fun x () Real)
+(declare-fun t () Real)
+(assert
+ (let ((?x49 (+ (* (- (* 2.0 t) 1.0) (+ (* x y) (* (* a u) v))) (* (* 2.0 u) y))))
+(let ((?x47 (* x y)))
+(let ((?x64 (+ ?x47 (* (* a u) v))))
+(let ((?x84 (- (* ?x64 (* (* (- (* 2.0 t) 1.0) u) v)) (* (* ?x49 u) v))))
+(and (distinct ?x84 (* (* (* (* (- 2.0) u) u) v) y)) true))))))
+(check-sat)

@@ -232,3 +232,14 @@ At LAW-0320 the nonlocal length proposed in #681 was uncalibrated. LAW-0321 sets
 |Retire the universal geometry preference|[Contact-retaining rule](studies/LAW-0339/johnston.md) gives matched magnitude 1.11608 with phase −.70035 for two fields. Recorded 6/5 odds 1.35351 while a normalized matter branch leaves inclusive odds unchanged. Strong positivity holds for all competitors.|Derive the contact and detector rather than select either from the data.|
 |Reject a state-only clock repair at this calibration|[SJ test](studies/LAW-0339/sjclock.md) fails all ranks and the observed commutator precludes the target covariance. [Two-shape transfer](studies/LAW-0339/conformal.md) also fails.|Change the kernel or measurement with a fresh calibration before scoring.|
 |Preserve the corrected #719 scaling|[N^(−4/11)](studies/LAW-0339/species.log) at fixed G, Compton horizon and expansion gives halo screens 17.67–29.16, 3.31–5.46, 3.10–5.11 GeV for N=1,100,120. Corresponding 90% power screens 8.21–9.73, 1.54–1.82, 1.44–1.71 GeV. No new astrophysical exclusion.|Resolve the independent species input and energy bath. Legacy force decision due by LAW-0341.|
+
+## LAW-0340 · Common causal response
+
+|Decision|Prediction and scope|Discriminator|
+|---|---|---|
+|Reject a universal minimal point rule on the tested range|[Bounds](studies/LAW-0340/four.md) give SD in source units proportional to ℓ²L³/k⁵ with explicit constants for the minimal 4D list. Fixed k fails. The running law requires L. No smearing fails.|Compute variance after physical aperture averaging including shared intervals.|
+|Reject the direct finite-layer 4D positive spectral reciprocal|[Every bounded profile in this class](studies/LAW-0340/family.md) falls too fast after contact removal. Stable families still exist.|The [smooth target](studies/LAW-0340/port.md) has a unique linear repair 1+s/6 with total mass 4/(1+M)². Derive its source and detector.|
+|Require quantum resources in the specified two-bank circuit|[Separable floor](studies/LAW-0340/split.md) 1/960 vs zero limiting SJ noise product. Matched rank controls pass at 1024.|Include calibration drift, losses and work.|
+|Revise finite running-mass predictions|[Fresh patch](studies/LAW-0340/repair.md) at areas .25,1,4 gives dark probabilities .003823,.042744,.259395 at n=512 and .003944,.044856,.273353 at 1024. Isolated limits unchanged. Macroscopic past kills uncompensated visibility.|Use a prescribed incident impulse to separate compensation from isolation.|
+|Reject broad geometry selection|[Running bilayers](studies/LAW-0340/layers.md) preserve leading unrestricted entropy. Bounded height is already rare in two ranks.|Test the coherent multilayer matter sum.|
+|Retain independent dark screens conditionally|[Species](studies/LAW-0340/scales.log) gives N^(−4/11) in the old heating model, with no k substitution. No abundance inference.|Decide the separate strength 1/3 at 52.9204 μm by LAW-0341.|

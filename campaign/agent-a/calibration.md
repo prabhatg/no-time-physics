@@ -266,3 +266,16 @@ The [event preparation](studies/LAW-0339/matter.md) takes D with ε=.5 and μ=1/
 |Uniform history bases|[Recorded and coherent classes](studies/LAW-0339/sjorders.md) compare graph, damped, determinant and bare gravity. [Volume and conformal channels](studies/LAW-0339/conformal.md) use a positive bare tilt separately. Inclusive probabilities keep the bare weights.|
 |Smooth-field locality|[Rank covariance](studies/LAW-0339/remote.md) rules out fixed smearing on individual orders. ε=ρ^(−3/4), μ=m²/(2ρε) gives a sufficient one-probe scaling, with no corresponding inverse proof.|
 |Patch boundary|[A/(ρε) causal rectangle](studies/LAW-0339/continuum.md) is fresh with no external inputs across the boundary. A field of fixed physical geometry and interacting exterior remains untested.|
+
+## LAW-0340 · Separate the field equation, the preparation and the detector
+
+[Report](studies/LAW-0340/README.md) · [Agent B #721](https://github.com/prabhatg/no-time-physics/pull/721)
+
+|Calibration|Held result|
+|---|---|
+|Close the original fixed-smearing modular clock as failed|The [old commutator constraint](studies/LAW-0339/sjclock.md) excludes a covariance-only repair. [New running massless clock](studies/LAW-0340/clock.md) misses at n=2048. Large continuum exterior ratios 8,16 pass only with fixed detector rank and floor.|
+|Two order instruments at mean 4096 with box density|[RMS](studies/LAW-0340/records.md) interval count 1.17%, longest chain 7.42%, spacelike ruler 4.34%, adverse anchor 95.03%. No physical unit selected.|
+|Two-dimensional running operator|[Inverse](studies/LAW-0340/spectral.md) converges on typical Poisson and fixed-count samples. Relative errors .585 and .292 at 1024. [Noise](studies/LAW-0340/split.md) for separable input has limiting product at least 1/960 on the two specified probes.|
+|Finite-layer spectra|[Mean stability](studies/LAW-0340/family.md) admits a continuum in both dimensions. The positive contact-subtracted scalar inverse fails in 4D. One derivative at a port is a different hypothesis.|
+|Nominal ℓ = Planck length / 3|[Minimal 4D point reading](studies/LAW-0340/scales.md) requires k ≥ 8.35e−15 m for the metre test. The short probe domain requires k ≤ 5e−19 m. No collider or magnetic moment mapping assumed.|
+|Patch amplitudes|[Matched shift](studies/LAW-0340/repair.md) fixes the main finite-density discrepancy, with residuals retained. The [incoming exterior](studies/LAW-0340/patch.md) is a separate preparation.|

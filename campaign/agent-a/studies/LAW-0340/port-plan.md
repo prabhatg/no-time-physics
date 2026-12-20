@@ -1,0 +1,3 @@
+# Exploratory response after the four-dimensional no-go
+
+For the Gaussian target in family.md let A=1+M, R=1/(A−H)−1/A. Test the revised response (1+s/6)R. Motivation comes from the sign reversal of the cut at −6 and the missing high-frequency power. Forecast that this is the unique linear multiplier 1+λs giving nonnegative spectral weight, with total 4/A² and atom one at zero only when M=0. Test independently by integrating the discontinuity, for M=0,.2,1, arguments .25,1,4,16, error 1e−7. Include wrong factors, the raw reciprocal and the unit-normalization constraint. Separate observable, microscopic realization and fixed-layer limit. No real data.
