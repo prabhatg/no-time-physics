@@ -56,7 +56,6 @@ theorem exclusion (a b c d : ℝ) :
 theorem odds (w g k : ℝ) (h : w ≠ 0) :
     (k*w-g)/w = k-g/w := by
   field_simp
-  ring
 
 theorem rankWitness (f r c d M R C : ℝ) (h1 : f = 16*M)
     (h2 : r = 12*R) (h3 : c = 12*C) (h4 : 2*d ≤ f)
@@ -126,6 +125,43 @@ theorem slip (p k : ℝ) (h : k ≠ 0) :
 theorem thermalVacuum (a b c z : ℝ) :
     (1+z*a)*(1+z*b)*(1+z*c)=1+(a+b+c)*z+(a*b+b*c+c*a)*z^2+a*b*c*z^3 := by ring
 
+theorem leakage (x y z a b c : ℝ) :
+    (x+y+a)+(y+z+c)-(x+z+b)-2*y=a+c-b := by ring
+
+theorem fourth (x y z u v w t : ℝ) :
+    (x+t)+(y-t)+u=x+y+u ∧ (x+t)+z+(v-t)=x+z+v ∧
+    (y-t)+z+(w+t)=y+z+w ∧ u+(v-t)+(w+t)=u+v+w := by
+  refine ⟨?_,?_,?_,?_⟩ <;> ring
+
+theorem ledger : 3+2+9+4+1+1+1+1 = (22 : ℕ) := by decide
+
+theorem jumpDisk (r a b : ℝ) (h : a^2+b^2 ≤ 1) :
+    (r*(1-a))^2+(r*b)^2 ≤ 2*r*(r*(1-a)) := by
+  nlinarith [mul_le_mul_of_nonneg_left h (sq_nonneg r)]
+
+theorem jumpFloor (g w r : ℝ) (hg : 0 < g)
+    (h : g^2+w^2 ≤ 2*r*g) : w^2/(2*g) ≤ r := by
+  apply (div_le_iff₀ (by positivity : 0 < 2*g)).mpr
+  nlinarith [sq_nonneg g]
+
+theorem pairFloor (g h w r : ℝ)
+    (a : w^2 ≤ 2*r*g) (b : w^2 ≤ 2*r*h) (k : 0 < g+h) :
+    w^2/(g+h) ≤ r := by
+  apply (div_le_iff₀ k).mpr
+  nlinarith
+
+theorem diamondSplit (t v : ℝ) (k : v ≠ 0) :
+    2 * ((t/2)^2/(v/16)) = 8 * (t^2/v) := by
+  field_simp
+  ring
+
+theorem crossGram (x y r : ℝ)
+    (h : r^2 ≤ x*y) : 0 ≤ x*y-r^2 :=
+  sub_nonneg.mpr h
+
+theorem chargeMass (a b x y : ℝ) :
+    (a-b)^2+(x-y)^2=(a^2+x^2)+(b^2+y^2)-2*(a*b+x*y) := by ring
+
 end E360
 #print axioms E360.available
 #print axioms E360.support
@@ -149,3 +185,12 @@ end E360
 #print axioms E360.poleMatch
 #print axioms E360.slip
 #print axioms E360.thermalVacuum
+#print axioms E360.leakage
+#print axioms E360.fourth
+#print axioms E360.ledger
+#print axioms E360.jumpDisk
+#print axioms E360.jumpFloor
+#print axioms E360.pairFloor
+#print axioms E360.diamondSplit
+#print axioms E360.crossGram
+#print axioms E360.chargeMass
