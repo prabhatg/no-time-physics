@@ -258,6 +258,43 @@ theorem radarRead (g : ℝ) :
 theorem noReachOnThinning {α : Type} (R : α → α → Prop) (keep : α → Prop)
     (x y : Subtype keep) :
     (fun i j : Subtype keep => R i.val j.val) x y ↔ R x.val y.val := Iff.rfl
+def angular (a b c d e x : ℝ) := a+2*b+c+d*x+e*x^2
+
+theorem twoAngles (a b : ℝ) :
+    (angular a b c d e (-1)+2*angular a b c d e (1/2))/3 - a - 2*b = c+e/2 := by
+  unfold angular
+  ring
+
+theorem experiment (a b : ℝ) :
+    (angular a b c d e 1 + 2*angular a b c d e (-1/2))/3 - a - 2*b = c+e/2 := by
+  unfold angular
+  ring
+
+def Pole.beam0 (p : Pole) := angular p.A p.B p.C p.D p.E 1
+
+theorem opticalBudget (p : Pole) :
+    p.beam0 + (p.B-p.A) = (p.E-2*p.B)/2+(p.D+2*p.w*p.E) := by
+  unfold Pole.beam0 angular
+  linear_combination 4*p.atMix + (1-4*p.w)*p.tt
+
+theorem opticalIdentity (p : Pole) :
+    p.w*p.beam0 = (1-p.w)*(p.B-p.A) := by
+  unfold Pole.beam0 angular
+  linear_combination p.aa + (p.w-1)*p.atMix + (2*p.w-2*p.w^2)*p.tt
+
+theorem opticalPositive (p : Pole) : 0 ≤ p.beam0 := by
+  by_contra! hn
+  have he := mul_neg_of_pos_of_neg p.speed hn
+  rw [opticalIdentity] at he
+  exact (not_lt_of_ge (mul_nonneg (sub_nonneg.mpr p.slow) (diffPositive p))) he
+
+theorem shearBudget (p : Pole) :
+    0 ≤ p.E-2*p.B ∧ p.E-2*p.B ≤ 2*(p.beam0 + (p.B-p.A)) := by
+  have hb : p.B = p.w*p.E/2 := by
+    linear_combination p.atMix - p.w*p.tt
+  constructor
+  · nlinarith [mul_nonneg (sub_nonneg.mpr p.slow) p.tensor]
+  · linarith [opticalBudget p,p.vector]
 end W368
 #print axioms W368.nullSplit
 #print axioms W368.basisExpansion
@@ -297,3 +334,9 @@ end W368
 #print axioms W368.radarAffine
 #print axioms W368.radarRead
 #print axioms W368.noReachOnThinning
+#print axioms W368.twoAngles
+#print axioms W368.experiment
+#print axioms W368.opticalBudget
+#print axioms W368.opticalIdentity
+#print axioms W368.opticalPositive
+#print axioms W368.shearBudget
