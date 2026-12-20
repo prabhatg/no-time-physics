@@ -1,0 +1,11 @@
+== 1. Moment polynomial P(x)=sum b_r (x)_r/r!; P(1/2) normalisation, P(1) sets the sign of the log (growth) term
+ Johnston link J (1)            P = 1 ; P(1/2),P(1),P(3/2),P(2) = [1, 1, 1, 1] ; roots []
+ A's signed S (3,-4)            P = 3 - 4*x ; P(1/2),P(1),P(3/2),P(2) = [1, -1, -3, -5] ; roots [3/4]
+ A's limit T (5,-25,36,-16)     P = -(x - 1)*(2*x - 3)*(4*x - 5)/3 ; P(1/2),P(1),P(3/2),P(2) = [1, 0, 0, -1] ; roots [1, 5/4, 3/2]
+ Benincasa-Dowker 4D (1,-9,16,-8) P = -(x - 1)*(2*x - 3)*(2*x - 1)/3 ; P(1/2),P(1),P(3/2),P(2) = [0, 0, 0, -1] ; roots [1/2, 1, 3/2]
+ P_T'(1) = -1/3 (A: -1/3)
+ T - BD = (4,-16,20,-8) = 4*(1,-4,5,-2); P(1,-4,5,-2) = -(x - 2)*(x - 1)*(2*x - 3)/6 -> T = BD + 4E: True
+ so the sharp-line kernel is the Benincasa-Dowker d'Alembertian layer list plus a normalised piece vanishing at 1, 3/2, 2
+ leading growth Re q/m = (pi/2) * 6 j P(1) * eta: J grows (P(1)=1), S decays (P(1)=-1), T and BD vanish at leading order
+== 2. Kallen-Lehmann: a positive measure mu has int dmu/(s+t) ~ mu_total/s; a response O(s^-2) forces mu_total = 0 -> mu = 0
+ example, mu = e^-t dt (total 1): s*int e^-t/(s+t) at s=1e4 = 0.99990002 -> 1
