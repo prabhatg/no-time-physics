@@ -1,0 +1,43 @@
+N phi density empty 32 0.0 1.0 0
+time 865 [0.19498,0.22806] median relative error 0.0000000
+length 205 [0.04168,0.05948] median relative error -0.0005577
+x 212 [0.04325,0.06133] median relative error 0.0033141
+reject fixed cone 19 [0.00236,0.00814]
+N phi density empty 32 0.05 1.0 0
+time 801 [0.17983,0.21199] median relative error -0.0019080
+length 266 [0.05541,0.07550] median relative error 0.0085089
+x 229 [0.04706,0.06581] median relative error 0.0107803
+reject fixed cone 91 [0.01672,0.02885]
+N phi density empty 4096 0.0 1.0 0
+time 4093 [0.99732,0.99992] median relative error -0.0000305
+length 2445 [0.57696,0.61667] median relative error -0.0000979
+x 2332 [0.54921,0.58930] median relative error -0.0001911
+reject fixed cone 34 [0.00510,0.01269]
+N phi density empty 4096 0.05 1.0 0
+time 4084 [0.99411,0.99879] median relative error 0.0000357
+length 2289 [0.53867,0.57887] median relative error -0.0001445
+x 2211 [0.51958,0.55992] median relative error -0.0003354
+reject fixed cone 4096 [0.99871,1.00000]
+N phi density empty 65536 0.0 1.0 0
+time 4096 [0.99871,1.00000] median relative error 0.0000048
+length 4091 [0.99655,0.99974] median relative error -0.0000674
+x 4087 [0.99512,0.99923] median relative error -0.0000312
+reject fixed cone 43 [0.00684,0.01533]
+N phi density empty 65536 0.05 1.0 0
+time 4096 [0.99871,1.00000] median relative error -0.0000121
+length 4090 [0.99618,0.99962] median relative error 0.0000049
+x 4087 [0.99512,0.99923] median relative error -0.0000251
+reject fixed cone 4096 [0.99871,1.00000]
+N phi density empty 65536 0.05 0.8 0
+time 0 [0.00000,0.00129] median relative error -0.0542491
+length 0 [0.00000,0.00129] median relative error -0.0542162
+x 4062 [0.98731,0.99490] median relative error -0.0000014
+reject fixed cone 4096 [0.99871,1.00000]
+lag match 0.2416059912 overlap 0.2504544806
+R intersection derivative duration fractional derivative inferred length derivative true length derivative ratio
+2 -2.3592029332 -0.5208333333 0.3494389286 0.4054651081 0.8618224394
+3 -1.5701206987 -0.3393665158 0.2519322098 0.2682639866 0.9391205023
+6 -0.7843581646 -0.1674107143 0.1315088316 0.1335313926 0.9848532917
+24 -0.1960387020 -0.0416782440 0.0333049072 0.0333364203 0.9990546942
+extra crossed 0.6473418296 0.6473418296 0.0000000000 0.4420683672
+extra crossed 1.2016530257 0.3757535189 0.1208029956 0.4000000000
