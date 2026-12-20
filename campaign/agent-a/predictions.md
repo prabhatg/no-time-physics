@@ -455,3 +455,12 @@ At LAW-0320 the nonlocal length proposed in #681 was uncalibrated. LAW-0321 sets
 |Failed tight instrument target|Relative count metrology supplies the required momentum accuracy by itself.|[Order tests](studies/LAW-0358/order.md) reach .503% period and .338% radius RMS at 2²⁰. At least 3983/4096 induced setting errors exceed .0001 in matrix norm.|
 |Closed in the current framework|The isolated gate predicts an absolute Λ fluctuation.|[Theorem ledger](studies/LAW-0358/theorems.md). No physical two-history normalization.|
 |Exploratory counterexample|All static masses determine a mixed vertex.|A [source-dependent rotation](studies/LAW-0358/rotation.md) keeps all masses but gives 0, .16831, .44736 or .76404. Including the kinetic connection restores the original answer for a pure coordinate change.|
+
+## LAW-0359 · Three elastic returns and the charged-cut failure
+
+[Study](studies/LAW-0359/README.md) · [Ledger](studies/LAW-0359/audit.md) · [Next milestone](LAW-0359-handoff.md)
+
+* For the [ideal 0358 calibration](studies/LAW-0359/sharp.md), the extrema are now bracketed to better than 7e−9 in fraction, at 45.2296% and 45.6945%. A positive total cut alone permits [nearly opposite branches](studies/LAW-0359/rival.md).
+* The closed reciprocal prediction is twice the mixed probability per P equal to the P and mixed deficits minus the LL deficit. At the primary calibration 44.52–45.46% survives, with 44.9994% held out. Even unitarity alone excludes 76.404% for these readings. The 100-tag test has power .99958 with reciprocity and .04127 against the same rival at the wider unitarity bound.
+* In the [loaded pair calculation](studies/LAW-0359/bubble.md) the old visibility fails. The branch is 45.47%, yet the doubled vertex at 76.95% survives the noisy returns. [Matching](studies/LAW-0359/match.log) restores a conditional 44.99–45.93% interval at a severe bandwidth cost. An unmeasured secondary decay can reverse the emitted plus sign at unchanged electric memory.
+* Counts at fixed proper duration have a boost-independent Poisson law. The independent radius and periods do not determine absolute units. All sectors retain a metric competitor. No empirical discovery or reference parameter removed.
