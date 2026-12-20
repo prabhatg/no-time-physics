@@ -1,0 +1,12 @@
+1. Subdivision of the count-phase clock (mu events in the diamond, halves mu/16 each)
+  Var(full)/v = 1.003  Var(halves)/v = 7.985  Var(mismatch)/v = 6.994 (A: 1, 8, 7)
+2. Milburn-type bound from |a+ib| <= 1 with gamma = r(1-a), Omega = r b
+  r^2(1-|a+ib|^2) = -Omega**2 - gamma**2 + 2*gamma*r  >= 0  <=>  Omega^2 + gamma^2 <= 2 r gamma
+3. Clock-field sign flip ratio
+  (215/148)/(-13/4) = -215/481  = -0.446985446985447 ; table ratio .06817/-.15260 = -0.44672
+4. Commutator identity -2 Tr(H L*H) = sum r_j ||[U_j,H]||^2 (random check)
+  lhs - rhs = -0.0
+5. A's target g* = G hbar/(c^3 l^2) = (l_P/l)^2 from LAW-0352 induced gravity: g* = 12 pi/(C A1), A1 <= 1
+  SM + 3 nu_R, xi=0    C =   4  g* >= 9.425  l/l_P <= 0.326
+  MSSM, xi=1/6         C =  13  g* >= 2.900  l/l_P <= 0.587
+  MSSM, xi=0           C = 111  g* >= 0.340  l/l_P <= 1.716
