@@ -166,6 +166,79 @@ theorem distinctThird (x y z a b c : ℝ) :
  (x-a)*(y-b)*(z-c)=x*y*z-a*y*z-x*b*z-x*y*c+a*b*z+x*b*c+a*y*c-a*b*c := by ring
 theorem disjoint (x y h : ℝ) (p : x≠y) : x+h≠y+h := by exact fun e => p (add_right_cancel e)
 theorem nonlinearHost (x y z : ℝ) : x+(z-x)=y+(z-y) := by ring
+section
+variable {A : Type} [Ring A]
+def jetPower (P D : A) : ℕ → A
+ | 0 => 0
+ | n+1 => jetPower P D n * P + P^n * D
+theorem stationaryPowers (π P : A) (s : π*P=π) (n : ℕ) : π*P^n=π := by
+ induction n with
+ | zero => simp
+ | succ n ih => rw [pow_succ,← mul_assoc,ih,s]
+theorem stationaryJet (π P W D : A) (s : π*P=π) (h : W*P+π*D=W) (n : ℕ) :
+ π * jetPower P D n=W-W*P^n := by
+ induction n with
+ | zero => simp [jetPower]
+ | succ n ih =>
+   rw [jetPower,mul_add,← mul_assoc,ih,← mul_assoc,stationaryPowers π P s,
+     pow_succ,sub_mul,← mul_assoc]
+   have v : π*D=W-W*P := (eq_sub_iff_add_eq).mpr (by rw [add_comm,h])
+   rw [v]
+   abel
+theorem stepResponse (π P W D : A) (s : π*P=π) (h : W*P+π*D=W)
+ (readout : A →+ ℝ) (B β : ℝ) (C : ℕ → ℝ)
+ (gibbs : ∀ n,readout (W*P^n)= -β*C n) (n : ℕ) :
+ B+readout (π*jetPower P D n)=B-β*(C 0-C n) := by
+ have u := gibbs 0
+ simp only [pow_zero,mul_one] at u
+ rw [stationaryJet π P W D s h,map_sub,u,gibbs]
+ ring
+end
+theorem cosStep (x : ℝ) : 0≤(Real.cos x)^2 ∧ (Real.cos x)^2≤1 := by
+ constructor
+ · positivity
+ · nlinarith [Real.cos_le_one x,Real.neg_one_le_cos x]
+theorem modeProduct {κ : Type} [Fintype κ] (x : κ → ℝ) :
+ 0≤∏ i,(Real.cos (x i))^2 ∧ (∏ i,(Real.cos (x i))^2)≤1 := by
+ constructor
+ · exact Finset.prod_nonneg (fun i _ => (cosStep (x i)).1)
+ · exact Finset.prod_le_one (fun i _ => (cosStep (x i)).1) (fun i _ => (cosStep (x i)).2)
+def spectrum (w z : ι → ℝ) (n : ℕ) := ∑ i,w i*z i^n
+theorem positiveSpectrum (w z : ι → ℝ) (hw : ∀ i,0≤w i)
+ (hz : ∀ i,0≤z i ∧ z i≤1) (n : ℕ) :
+ 0≤spectrum w z n ∧ spectrum w z (n+1)≤spectrum w z n := by
+ constructor
+ · exact Finset.sum_nonneg (fun i _ => mul_nonneg (hw i) (pow_nonneg (hz i).1 n))
+ · apply Finset.sum_le_sum
+   intro i _
+   rw [pow_succ]
+   exact mul_le_mul_of_nonneg_left (mul_le_of_le_one_right (pow_nonneg (hz i).1 n) (hz i).2) (hw i)
+theorem walkCovariance {κ : Type} [Fintype κ] (x : ι → κ → ℝ)
+ (w : ι → ℝ) (hw : ∀ i,0≤w i) (n : ℕ) :
+ let C := spectrum w (fun i => ∏ j,(Real.cos (x i j))^2)
+ 0≤C n ∧ C (n+1)≤C n := by
+ exact positiveSpectrum w _ hw (fun i => modeProduct (x i)) n
+theorem reflectionAll (d a r c : ℝ) :
+ c+r*(d+(-2*d-a))^2=c+r*(d+a)^2 ∧ d+(-2*d-a)= -(d+a) := by
+ constructor <;> ring
+theorem swapRules (v w : ι → ℝ) (σ : Equiv.Perm ι)
+ (h : ∀ i,v i=w (σ i)) : ∑ i,v i=∑ i,w i := by
+ simp_rw [h]
+ exact Equiv.sum_comp σ w
+theorem exteriorFail (x y : ℝ) (h : x=y) (p : y<0) : ¬ (x≤1.8*y ∧ 2.2*y≤x) := by
+ rintro ⟨a,b⟩
+ linarith
+theorem varyingOrder (a b s t : ℝ) (h : a≠b) (g : s≠t) :
+ s*a+(1-s)*b≠t*a+(1-t)*b := by
+ intro eq
+ apply mul_ne_zero (sub_ne_zero.mpr g) (sub_ne_zero.mpr h)
+ linarith
+theorem modeEnergy (a b r u : ℝ) : 0≤(a*r-b*u)^2 := by positivity
+theorem carrier (k : ℕ) : (1:ℝ)/(k+1)≤1 := by
+ exact div_le_self zero_le_one (by simp)
+theorem groundKernel (a b : ℝ) : (b*a-a*b)^2=0 := by rw [mul_comm b a,sub_self];norm_num
+theorem quenchPenalty (r s x : ℝ) :
+ (x*r-1)^2+(x*s-1/2)^2=(r^2+s^2)*x^2-2*x*(r+s/2)+5/4 := by ring
 end W367
 #print axioms W367.pinching
 #print axioms W367.commutator
@@ -226,3 +299,18 @@ end W367
 #print axioms W367.distinctThird
 #print axioms W367.disjoint
 #print axioms W367.nonlinearHost
+#print axioms W367.stationaryPowers
+#print axioms W367.stationaryJet
+#print axioms W367.stepResponse
+#print axioms W367.cosStep
+#print axioms W367.modeProduct
+#print axioms W367.positiveSpectrum
+#print axioms W367.walkCovariance
+#print axioms W367.reflectionAll
+#print axioms W367.swapRules
+#print axioms W367.exteriorFail
+#print axioms W367.varyingOrder
+#print axioms W367.modeEnergy
+#print axioms W367.carrier
+#print axioms W367.groundKernel
+#print axioms W367.quenchPenalty
