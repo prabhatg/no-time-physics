@@ -1,0 +1,223 @@
+width depth uniform gain lower per-event variance lower 5 1 4.44444444 4.44444444 1.97530864
+width depth uniform gain lower per-event variance lower 5 5 1789.9941 1734.15299 300728.66
+width depth uniform gain lower per-event variance lower 5 10 3234526.25 3007286.6 9.04377268e+11
+width depth uniform gain lower per-event variance lower 5 20 1.05615787e+13 9.04377268e+12 8.17898244e+24
+m 8 analytic consistency cubic gains 0.001266 0.076059 1.002623 0.954259 0.954259 0.868321 0.868321 0.901514 0.901514
+epsilon mode variant 0.5 0 0 max residual cond extension+method 1.09043e-09 62870.6 3.66963e-13
+mean relative C M, min d, max d, unreliable 9.801322e+11 431.4331 1.410171e-09 0.0003705029 0
+mean consistency cubic-error seven gains 0.007547 0.0405402 0.0062446 0.0017655 -0.0003122 -0.0027255 -0.0002934 0.0010227 -0.0005963
+half95 0.0088326 0.0544874 0.0128662 0.0025565 0.0051203 0.006969 0.015993 0.000855 0.0019644
+max abs relative pass 0.996378 1.003139 False
+diagnostic fit multiplier and rms mismatch 105.8313133 0.8772742
+epsilon mode variant 0.5 0 1 max residual cond extension+method 1.09043e-09 62870.6 3.66963e-13
+mean relative C M, min d, max d, unreliable 9.801322e+11 431.4254 1.410171e-09 0.0003705029 0
+mean consistency cubic-error seven gains 0.007547 0.0405402 -0.0062446 -0.0017655 0.0003122 0.0027255 0.0002934 -0.0010227 0.0005963
+half95 0.0088326 0.0544874 0.0128662 0.0025565 0.0051203 0.006969 0.015993 0.000855 0.0019644
+max abs relative pass 1.008868 1.006228 False
+diagnostic fit multiplier and rms mismatch -105.8313133 0.8772742
+epsilon mode variant 0.5 0 2 max residual cond extension+method 1.09043e-09 62859.5 1.4857e-12
+mean relative C M, min d, max d, unreliable 2.45033e+11 431.4331 5.640682e-09 0.001481456 0
+mean consistency cubic-error seven gains 0.0301775 0.162106 0.0249664 0.0070602 -0.0012489 -0.0108957 -0.0011728 0.0040893 -0.0023847
+half95 0.0353174 0.217873 0.0514418 0.0102224 0.0204712 0.027854 0.0639513 0.0034185 0.0078548
+max abs relative pass 0.977657 1.012548 False
+diagnostic fit multiplier and rms mismatch 26.47333 0.877264
+epsilon mode variant 0.5 1 0 max residual cond extension+method 1.36619e-09 100306 1.49564e-12
+mean relative C M, min d, max d, unreliable 9.090347e+11 408.3633 1.133909e-09 0.0003417525 0
+mean consistency cubic-error seven gains 0.0129936 0.0690394 0.0178376 0.0030532 -5.93e-05 -0.0086996 -0.008209 0.0013594 -0.0011664
+half95 0.0297139 0.1727588 0.0469713 0.0081613 0.0033725 0.0190656 0.0319663 0.0025953 0.0034935
+max abs relative pass 0.984785 1.010019 False
+diagnostic fit multiplier and rms mismatch 13.1559182 0.9163506
+epsilon mode variant 0.5 1 1 max residual cond extension+method 1.36619e-09 100306 1.49564e-12
+mean relative C M, min d, max d, unreliable 9.090347e+11 408.3587 1.133909e-09 0.0003417525 0
+mean consistency cubic-error seven gains 0.0129936 0.0690394 -0.0178376 -0.0030532 5.93e-05 0.0086996 0.008209 -0.0013594 0.0011664
+half95 0.0297139 0.1727588 0.0469713 0.0081613 0.0033725 0.0190656 0.0319663 0.0025953 0.0034935
+max abs relative pass 1.020461 1.017791 False
+diagnostic fit multiplier and rms mismatch -13.1559182 0.9163506
+epsilon mode variant 0.5 1 2 max residual cond extension+method 1.36619e-09 100270 5.97378e-12
+mean relative C M, min d, max d, unreliable 2.272587e+11 408.3633 4.535637e-09 0.001366487 0
+mean consistency cubic-error seven gains 0.0519424 0.2759784 0.0712985 0.0122047 -0.0002369 -0.0347735 -0.0328075 0.0054346 -0.0046628
+half95 0.1187638 0.6905174 0.1877441 0.0326212 0.0134817 0.0762045 0.1277788 0.0103727 0.0139643
+max abs relative pass 0.954496 1.040047 False
+diagnostic fit multiplier and rms mismatch 3.2922113 0.9163475
+epsilon mode variant 0.015625 0 0 max residual cond extension+method 4.92923e-16 1.9195 8.88178e-16
+mean relative C M, min d, max d, unreliable 0.8390009 1.048478 0.1473714 0.739018 0
+mean consistency cubic-error seven gains 0.0164777 0.1019469 -0.1677555 -0.1253568 -0.1283659 -0.0515845 -0.0764732 -0.0972848 -0.0922469
+half95 0.0037296 0.0165186 0.0596369 0.0144592 0.0039844 0.0339313 0.022147 0.0115616 0.0023718
+max abs relative pass 1.170379 1.167317 False
+diagnostic fit multiplier and rms mismatch -7.975092 0.2501854
+epsilon mode variant 0.015625 0 1 max residual cond extension+method 4.92923e-16 1.9195 6.38378e-16
+mean relative C M, min d, max d, unreliable 0.8390009 0.9515773 0.1473714 0.739018 0
+mean consistency cubic-error seven gains 0.0164777 0.1019469 0.1677555 0.1253568 0.1283659 0.0515845 0.0764732 0.0972848 0.0922469
+half95 0.0037296 0.0165186 0.0596369 0.0144592 0.0039844 0.0339313 0.022147 0.0115616 0.0023718
+max abs relative pass 0.834867 0.940593 False
+diagnostic fit multiplier and rms mismatch 7.975092 0.2501854
+epsilon mode variant 0.015625 0 2 max residual cond extension+method 4.92923e-16 2.5984 1.77636e-15
+mean relative C M, min d, max d, unreliable 0.7760823 1.048478 0.08413627 0.7180193 0
+mean consistency cubic-error seven gains 0.0288344 0.1697553 -0.3133026 -0.1123329 -0.1250301 0.0289572 -0.0041571 -0.0899717 -0.0861197
+half95 0.0054282 0.0225531 0.0656315 0.0057221 0.0142393 0.0312731 0.0211638 0.0098448 0.002614
+max abs relative pass 1.315926 1.312483 False
+diagnostic fit multiplier and rms mismatch -4.7475747 0.625845
+epsilon mode variant 0.015625 1 0 max residual cond extension+method 5.02207e-16 1.63163 9.99201e-16
+mean relative C M, min d, max d, unreliable 0.8422998 1.047976 0.1579331 0.7421938 0
+mean consistency cubic-error seven gains 0.0149551 0.0978608 -0.1657947 -0.1253214 -0.1288138 -0.0529688 -0.0770707 -0.0957378 -0.0936984
+half95 0.0040584 0.0200959 0.0521272 0.0070903 0.0033344 0.0322406 0.0245833 0.0036596 0.0031432
+max abs relative pass 1.168418 1.165361 False
+diagnostic fit multiplier and rms mismatch -8.0071647 0.2436169
+epsilon mode variant 0.015625 1 1 max residual cond extension+method 5.02207e-16 1.63163 6.66134e-16
+mean relative C M, min d, max d, unreliable 0.8422998 0.9520617 0.1579331 0.7421938 0
+mean consistency cubic-error seven gains 0.0149551 0.0978608 0.1657947 0.1253214 0.1288138 0.0529688 0.0770707 0.0957378 0.0936984
+half95 0.0040584 0.0200959 0.0521272 0.0070903 0.0033344 0.0322406 0.0245833 0.0036596 0.0031432
+max abs relative pass 0.836828 0.938999 False
+diagnostic fit multiplier and rms mismatch 8.0071647 0.2436169
+epsilon mode variant 0.015625 1 2 max residual cond extension+method 5.02207e-16 2.2304 1.33227e-15
+mean relative C M, min d, max d, unreliable 0.7782279 1.047976 0.09157584 0.7195493 0
+mean consistency cubic-error seven gains 0.0275316 0.166354 -0.3130103 -0.1123561 -0.1254371 0.0283876 -0.003877 -0.0887353 -0.0875732
+half95 0.0052416 0.0270902 0.0549333 0.0066026 0.0087397 0.0307405 0.0244978 0.0014997 0.0013468
+max abs relative pass 1.315633 1.312191 False
+diagnostic fit multiplier and rms mismatch -4.7541698 0.6250279
+m 16 analytic consistency cubic gains 0.000272 0.01795 1.001133 0.987413 0.987413 0.966553 0.966553 0.975873 0.975873
+epsilon mode variant 0.5 0 0 max residual cond extension+method 9.73033e-10 1.01673e+06 2.19715e-10
+mean relative C M, min d, max d, unreliable 1.645438e+12 739.5293 2.025503e-09 0.00974061 0
+mean consistency cubic-error seven gains 0.7075908 2.7561369 0.3373264 -0.0362043 0.0380143 -0.2176873 -0.3213561 -0.0733401 -0.0333044
+half95 0.5838251 1.3404542 0.7483871 0.2929638 0.2882288 0.4827082 1.0040317 0.2199795 0.0224966
+max abs relative pass 1.287909 1.332477 False
+diagnostic fit multiplier and rms mismatch -1.0434768 0.9582227
+epsilon mode variant 0.5 0 1 max residual cond extension+method 9.73033e-10 1.01673e+06 2.19861e-10
+mean relative C M, min d, max d, unreliable 1.645438e+12 739.5236 2.025503e-09 0.00974061 0
+mean consistency cubic-error seven gains 0.7075908 2.7561369 -0.3373264 0.0362043 -0.0380143 0.2176873 0.3213561 0.0733401 0.0333044
+half95 0.5838251 1.3404542 0.7483871 0.2929638 0.2882288 0.4827082 1.0040317 0.2199795 0.0224966
+max abs relative pass 1.33846 1.336944 False
+diagnostic fit multiplier and rms mismatch 1.0434768 0.9582227
+epsilon mode variant 0.5 0 2 max residual cond extension+method 9.73033e-10 995866 1.12681e-09
+mean relative C M, min d, max d, unreliable 4.113596e+11 739.5293 8.102012e-09 0.03783606 0
+mean consistency cubic-error seven gains 2.7416444 10.6271698 1.3041007 -0.1372988 0.1508041 -0.8338877 -1.2500958 -0.2844584 -0.1268785
+half95 2.3493954 5.4976901 2.9116658 1.1379952 1.1118173 1.8114938 3.9213129 0.8538924 0.0854646
+max abs relative pass 2.216648 2.293355 False
+diagnostic fit multiplier and rms mismatch -0.267677 0.9585524
+epsilon mode variant 0.5 1 0 max residual cond extension+method 9.62024e-10 1.07374e+06 1.51021e-10
+mean relative C M, min d, max d, unreliable 1.510771e+12 761.0689 1.561369e-09 0.009828656 0
+mean consistency cubic-error seven gains 0.474665 2.2164793 0.3626169 0.0024837 0.0291226 -0.1951738 -0.0916437 -0.0254662 -0.0245254
+half95 0.0975079 0.6571403 0.5160866 0.2012396 0.2501567 0.4032743 0.3977691 0.1075044 0.0408127
+max abs relative pass 1.161727 1.201928 False
+diagnostic fit multiplier and rms mismatch 0.3788545 0.9782998
+epsilon mode variant 0.5 1 1 max residual cond extension+method 9.62024e-10 1.07374e+06 1.51017e-10
+mean relative C M, min d, max d, unreliable 1.510771e+12 761.0646 1.561369e-09 0.009828656 0
+mean consistency cubic-error seven gains 0.474665 2.2164793 -0.3626169 -0.0024837 -0.0291226 0.1951738 0.0916437 0.0254662 0.0245254
+half95 0.0975079 0.6571403 0.5160866 0.2012396 0.2501567 0.4032743 0.3977691 0.1075044 0.0408127
+max abs relative pass 1.36375 1.362206 False
+diagnostic fit multiplier and rms mismatch -0.3788545 0.9782998
+epsilon mode variant 0.5 1 2 max residual cond extension+method 9.62024e-10 1.03699e+06 3.59406e-10
+mean relative C M, min d, max d, unreliable 3.776927e+11 761.0689 6.245476e-09 0.0381919 0
+mean consistency cubic-error seven gains 1.8037374 8.4764004 1.3983442 0.0150323 0.1068743 -0.7416001 -0.3705929 -0.0997658 -0.095422
+half95 0.3401017 2.5730749 2.0108813 0.7660189 0.9354973 1.4947748 1.5347005 0.4168088 0.1581675
+max abs relative pass 1.708153 1.767263 False
+diagnostic fit multiplier and rms mismatch 0.0953211 0.9784135
+epsilon mode variant 0.015625 0 0 max residual cond extension+method 4.05029e-16 4.06509 1.66533e-15
+mean relative C M, min d, max d, unreliable 0.788233 1.051676 0.02665241 0.7478568 0
+mean consistency cubic-error seven gains 0.018568 0.1077154 -0.170434 -0.1261377 -0.1295136 -0.0510533 -0.0758471 -0.0979878 -0.0927912
+half95 0.0014288 0.0147688 0.0577656 0.014945 0.0038649 0.0342349 0.0213489 0.0114595 0.0021104
+max abs relative pass 1.171568 1.170241 False
+diagnostic fit multiplier and rms mismatch -8.2883965 0.3068563
+epsilon mode variant 0.015625 0 1 max residual cond extension+method 4.05029e-16 4.06509 1.22125e-15
+mean relative C M, min d, max d, unreliable 0.788233 0.9484069 0.02665241 0.7478568 0
+mean consistency cubic-error seven gains 0.018568 0.1077154 0.170434 0.1261377 0.1295136 0.0510533 0.0758471 0.0979878 0.0927912
+half95 0.0014288 0.0147688 0.0577656 0.014945 0.0038649 0.0342349 0.0213489 0.0114595 0.0021104
+max abs relative pass 0.915499 0.94718 False
+diagnostic fit multiplier and rms mismatch 8.2883965 0.3068563
+epsilon mode variant 0.015625 0 2 max residual cond extension+method 4.05029e-16 5.55905 1.33227e-15
+mean relative C M, min d, max d, unreliable 0.7324417 1.051676 0.01302396 0.7229147 0
+mean consistency cubic-error seven gains 0.030633 0.1745848 -0.3140262 -0.1125399 -0.1251439 0.029657 -0.0032148 -0.0900236 -0.0861657
+half95 0.0029439 0.0185342 0.0615323 0.0055726 0.0139216 0.0306813 0.0205609 0.0095486 0.0029436
+max abs relative pass 1.31516 1.313671 False
+diagnostic fit multiplier and rms mismatch -4.8511989 0.6919488
+epsilon mode variant 0.015625 1 0 max residual cond extension+method 3.98744e-16 2.34991 6.66134e-16
+mean relative C M, min d, max d, unreliable 0.7822492 1.051212 0.04504217 0.7487397 0
+mean consistency cubic-error seven gains 0.0176011 0.1040267 -0.1711386 -0.1257634 -0.1298653 -0.0522453 -0.0763479 -0.0963021 -0.0941811
+half95 0.002366 0.018209 0.0507745 0.0069388 0.0035976 0.0324604 0.0241632 0.0039437 0.0029986
+max abs relative pass 1.172272 1.170945 False
+diagnostic fit multiplier and rms mismatch -8.276774 0.3049178
+epsilon mode variant 0.015625 1 1 max residual cond extension+method 3.98744e-16 2.34991 7.77156e-16
+mean relative C M, min d, max d, unreliable 0.7822492 0.9488345 0.04504217 0.7487397 0
+mean consistency cubic-error seven gains 0.0176011 0.1040267 0.1711386 0.1257634 0.1298653 0.0522453 0.0763479 0.0963021 0.0941811
+half95 0.002366 0.018209 0.0507745 0.0069388 0.0035976 0.0324604 0.0241632 0.0039437 0.0029986
+max abs relative pass 0.914307 0.945947 False
+diagnostic fit multiplier and rms mismatch 8.276774 0.3049178
+epsilon mode variant 0.015625 1 2 max residual cond extension+method 3.98744e-16 3.36585 6.66134e-16
+mean relative C M, min d, max d, unreliable 0.6624049 1.051212 0.02243211 0.7232823 0
+mean consistency cubic-error seven gains 0.0299843 0.1723106 -0.3176837 -0.112214 -0.1255888 0.0295524 -0.0029685 -0.0886891 -0.0875932
+half95 0.0037557 0.0232975 0.0495222 0.0065109 0.0089146 0.0298858 0.0240362 0.0014877 0.0012519
+max abs relative pass 1.318817 1.317324 False
+diagnostic fit multiplier and rms mismatch -4.7985557 0.6938763
+m 32 analytic consistency cubic gains 5.8e-05 0.00472 1.000315 0.996618 0.996618 0.991124 0.991124 0.993551 0.993551
+epsilon mode variant 0.5 0 0 max residual cond extension+method 1.03698e-09 1.31639e+07 2.87517e-08
+mean relative C M, min d, max d, unreliable 8.23487e+12 2044.221 4.52558e-10 0.1415475 0
+mean consistency cubic-error seven gains 40.6615421 165.7977849 0.5334354 2.325896 6.9469667 -9.2204785 2.338956 2.6261278 -0.6913888
+half95 75.4529934 286.8010497 31.7165564 3.9387769 20.5071102 23.2598363 12.956833 9.2520969 1.0813401
+max abs relative pass 10.211602 10.303056 False
+diagnostic fit multiplier and rms mismatch 0.0321237 0.9833906
+epsilon mode variant 0.5 0 1 max residual cond extension+method 1.03698e-09 1.31639e+07 2.87517e-08
+mean relative C M, min d, max d, unreliable 8.23487e+12 2044.224 4.52558e-10 0.1415475 0
+mean consistency cubic-error seven gains 40.6615421 165.7977849 -0.5334354 -2.325896 -6.9469667 9.2204785 -2.338956 -2.6261278 0.6913888
+half95 75.4529934 286.8010497 31.7165564 3.9387769 20.5071102 23.2598363 12.956833 9.2520969 1.0813401
+max abs relative pass 8.229355 8.303056 False
+diagnostic fit multiplier and rms mismatch -0.0321237 0.9833906
+epsilon mode variant 0.5 0 2 max residual cond extension+method 1.03698e-09 9.11464e+06 1.54753e-07
+mean relative C M, min d, max d, unreliable 2.058717e+12 2044.221 1.810232e-09 0.3379692 0
+mean consistency cubic-error seven gains 92.6474811 373.4500475 8.5276389 5.7481907 13.4272735 -18.7231492 4.1527514 6.2560772 -1.8327716
+half95 164.833335 594.2787414 55.1284635 7.9430637 46.1981054 44.6786609 25.6778964 22.3721731 2.0788626
+max abs relative pass 19.714273 19.890832 False
+diagnostic fit multiplier and rms mismatch 0.0252669 0.9622521
+epsilon mode variant 0.5 1 0 max residual cond extension+method 7.65905e-10 6.47508e+06 2.57322e-08
+mean relative C M, min d, max d, unreliable 2.803591e+12 1242.127 4.515785e-10 0.1430577 0
+mean consistency cubic-error seven gains 44.7732502 167.0954641 -0.0010161 0.5068025 2.0119515 -6.4167083 4.4502797 0.8108676 -1.1039377
+half95 80.8205881 303.6198371 33.4801028 2.771543 9.6635644 13.0555421 9.9255514 8.4084917 2.1606332
+max abs relative pass 7.407832 7.474176 False
+diagnostic fit multiplier and rms mismatch 0.0040063 0.9946275
+epsilon mode variant 0.5 1 1 max residual cond extension+method 7.65905e-10 6.47508e+06 2.56819e-08
+mean relative C M, min d, max d, unreliable 2.803591e+12 1242.126 4.515785e-10 0.1430577 0
+mean consistency cubic-error seven gains 44.7732502 167.0954641 0.0010161 -0.5068025 -2.0119515 6.4167083 -4.4502797 -0.8108676 1.1039377
+half95 80.8205881 303.6198371 33.4801028 2.771543 9.6635644 13.0555421 9.9255514 8.4084917 2.1606332
+max abs relative pass 5.441403 5.490136 False
+diagnostic fit multiplier and rms mismatch -0.0040063 0.9946275
+epsilon mode variant 0.5 1 2 max residual cond extension+method 7.65905e-10 4.42369e+06 2.79942e-08
+mean relative C M, min d, max d, unreliable 7.008978e+11 1242.127 1.806313e-09 0.3288024 0
+mean consistency cubic-error seven gains 106.0264325 375.1600741 2.5106592 1.6574358 1.470015 -11.6374322 3.0054576 1.4602858 -3.2641189
+half95 197.177299 722.848061 62.6121543 4.2138038 26.5430656 31.1244831 17.0605884 18.4753724 3.4805457
+max abs relative pass 12.628556 12.741656 False
+diagnostic fit multiplier and rms mismatch -0.0280138 0.9851658
+epsilon mode variant 0.015625 0 0 max residual cond extension+method 3.59159e-16 30.5743 8.88178e-16
+mean relative C M, min d, max d, unreliable 4.358378 1.05442 0.003317983 0.7639709 0
+mean consistency cubic-error seven gains 0.0206318 0.1125619 -0.1727074 -0.1270927 -0.1321984 -0.0511889 -0.075709 -0.0990527 -0.0942167
+half95 0.0032372 0.0179509 0.0603892 0.0152776 0.0037875 0.0350266 0.0227775 0.0115299 0.0021127
+max abs relative pass 1.173022 1.172653 False
+diagnostic fit multiplier and rms mismatch -8.2761748 0.3223694
+epsilon mode variant 0.015625 0 1 max residual cond extension+method 3.59159e-16 30.5743 7.77156e-16
+mean relative C M, min d, max d, unreliable 4.358378 0.9465351 0.003317983 0.7639709 0
+mean consistency cubic-error seven gains 0.0206318 0.1125619 0.1727074 0.1270927 0.1321984 0.0511889 0.075709 0.0990527 0.0942167
+half95 0.0032372 0.0179509 0.0603892 0.0152776 0.0037875 0.0350266 0.0227775 0.0115299 0.0021127
+max abs relative pass 0.939935 0.948353 False
+diagnostic fit multiplier and rms mismatch 8.2761748 0.3223694
+epsilon mode variant 0.015625 0 2 max residual cond extension+method 3.59159e-16 40.2021 1.11022e-15
+mean relative C M, min d, max d, unreliable 9.187813 1.05442 0.001582983 0.7291187 0
+mean consistency cubic-error seven gains 0.0330296 0.1802305 -0.3159234 -0.1125984 -0.1259795 0.0303181 -0.0028431 -0.0902339 -0.0865827
+half95 0.0044286 0.0213521 0.0623555 0.0058999 0.0143175 0.0304424 0.0211585 0.0097859 0.0028019
+max abs relative pass 1.316238 1.315824 False
+diagnostic fit multiplier and rms mismatch -4.8456074 0.7094555
+epsilon mode variant 0.015625 1 0 max residual cond extension+method 3.55334e-16 3.57454 5.82867e-16
+mean relative C M, min d, max d, unreliable 0.6807115 1.053302 0.01120269 0.7660514 0
+mean consistency cubic-error seven gains 0.0199703 0.108963 -0.1736585 -0.126734 -0.1319596 -0.0526569 -0.0760119 -0.0974042 -0.0953247
+half95 0.0035424 0.0209114 0.0523505 0.0070275 0.0041342 0.03253 0.0256265 0.0037908 0.0031802
+max abs relative pass 1.173973 1.173604 False
+diagnostic fit multiplier and rms mismatch -8.2698216 0.3205343
+epsilon mode variant 0.015625 1 1 max residual cond extension+method 3.55334e-16 3.57454 6.66134e-16
+mean relative C M, min d, max d, unreliable 0.6807115 0.9467649 0.01120269 0.7660514 0
+mean consistency cubic-error seven gains 0.0199703 0.108963 0.1736585 0.126734 0.1319596 0.0526569 0.0760119 0.0974042 0.0953247
+half95 0.0035424 0.0209114 0.0523505 0.0070275 0.0041342 0.03253 0.0256265 0.0037908 0.0031802
+max abs relative pass 0.938467 0.946872 False
+diagnostic fit multiplier and rms mismatch 8.2698216 0.3205343
+epsilon mode variant 0.015625 1 2 max residual cond extension+method 3.55334e-16 5.2133 1.11022e-15
+mean relative C M, min d, max d, unreliable 0.7084783 1.053302 0.00537882 0.7301467 0
+mean consistency cubic-error seven gains 0.0326355 0.1781119 -0.3202958 -0.1123137 -0.1260713 0.0302325 -0.0026252 -0.0889108 -0.0877991
+half95 0.0050357 0.0245594 0.0476559 0.0065482 0.0088297 0.0280339 0.0244594 0.0012113 0.0010088
+max abs relative pass 1.32061 1.320195 False
+diagnostic fit multiplier and rms mismatch -4.7833898 0.7119505
