@@ -302,3 +302,15 @@ At LAW-0320 the nonlocal length proposed in #681 was uncalibrated. LAW-0321 sets
 |Conditional|κ=ℓ⁻² allows clock and ruler transfer.|[Transfer](studies/LAW-0346/transfer.md). Dense ideal reads across three backgrounds. A 15.7% rival survives until the additional small gate.|
 |Exact with severe precision costs|Mixed positive delays identify a visible bounded spectrum.|[Thermometer and timing](studies/LAW-0346/mixed.md). The 101-fold hard rival defeats finite displacement tolerance. A new acceleration observable can separate it.|
 |Conditional|Two charged species induce the usual heat kernel in two dimensions.|[Casimir test](studies/LAW-0346/casimir.md). Rejected. Sextet tension ratio 2 instead of 5/2. The matched center rival gives 9/4.|
+
+## [LAW-0347](studies/LAW-0347/README.md) · Outcomes after [#735](https://github.com/prabhatg/no-time-physics/pull/735)
+
+|Status|Test|Outcome|
+|---|---|---|
+|Pass in linear model|Future padding and spacelike support|The difference port reads only the past. Depth 128 temporal and spatial coefficients are 1.000286 and 1.000095. A static inverse still has a nonuniform limit.|
+|Rejected in positive class|One spectral multiplier for gravitational probes|First contrast .025008 requires normalized slow response ≥.033344. The high-scale TT test alone also fails.|
+|Failed forecast|Single pole transfers to a fourth TT reading|Predicted .063459 versus .074774. Two poles can fit four readings but miss the next.|
+|Rejected on grid|Four-dimensional geometry from 16 growth settings|0 pass. Timing and massless controls have finite-size bias. 451/675 radius failures after simultaneous correction versus 0/675 flat.|
+|Failed implementation|Ordinary covers reproduce the ideal null estimator|No independent pilots, only 3.3–16.1% of matched flat massive means. Transported unit current continuity survives.|
+|Conditional scale only|Count kicks fix the vacuum|Nominal rms ratio 1.387. Scatter of a two-redshift residual about 4.08 versus error scale .121. No conserved cosmological history or bare subtraction derived.|
+|Rejected direct transfer|2D flux law predicts the intermediate-distance 4D potential ratio|2 falls 20% below 5/2, outside the pure-gauge comparison. Actual string breaking and nuclei remain open.|

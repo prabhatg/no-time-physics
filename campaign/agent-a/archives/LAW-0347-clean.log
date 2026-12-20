@@ -1,0 +1,51 @@
+LAW-0347 clean archive replay
+https://github.com/prabhatg/no-time-physics/actions/runs/50575410667/job/156056580580
+Source commit dc9a59e35e36d6be55be594098be254d558d9b0b
+Archive SHA-256 4c1defaefa2bd960d8195b393694c18b81a8f0eb3fe43c3232c3ce9ae7d9f567
+The checksum and recursive diff of the extracted study against the branch passed.
+Ubuntu 24.04, CPython 3.12.16, python-flint 0.8.0, z3-solver 4.15.4.0.
+Lean and mathlib v4.19.0. With mathlib built under /tmp/m347, from that directory:
+
+export LEAN_PATH="/tmp/m347/.lake/build/lib/lean:$(echo /tmp/m347/.lake/packages/*/.lake/build/lib/lean | tr ' ' ':')"
+export PATH="$(dirname "$(elan which lean)"):$PATH"
+set -o pipefail
+bash /tmp/check347/LAW-0347/verify.sh
+
+Output with timestamps removed
+
+BEGIN347 CLEAN
+Manifest passed
+past.log exact
+spectrum.log exact
+vacuum.log exact
+gates.log exact
+growth.log exact
+diagnostics.log exact
+orders.csv exact
+totals 19 UNSAT 9 SAT
+'L347.secant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L347.poleStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L347.spinGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L347.robust' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L347.improved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L347.polyDivide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L347.ratioNext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L347.tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L347.chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L347.mixture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L347.future' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L347.noise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L347.echo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L347.uvGate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L347.orderLimits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L347.globalEntry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L347.branchEntry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L347.pastOnly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L347.bell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L347.casimir' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L347.sextet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L347.kick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L347.poissonPilot' depends on axioms: [propext, Classical.choice, Quot.sound]
+23 Lean statements matched
+Replay passed
+END347 CLEAN
