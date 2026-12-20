@@ -28,7 +28,7 @@ b.axvline(1,c='#93a5b0',lw=1)
 for j,m in enumerate(x):
     color=blue if m<1 else red if m>1 else navy
     b.plot([1,m],[j,j],c=color,lw=2);b.plot(m,j,'o',color=color)
-    b.text(m+.055,j,f'{m:.3f}',va='center',fontsize=9)
+    b.text(m+.055 if m>=1 or m<.32 else m-.055,j,f'{m:.3f}',ha='left' if m>=1 or m<.32 else 'right',va='center',fontsize=9,bbox=dict(facecolor='white',edgecolor='none',pad=.6))
 b.set(yticks=range(8),yticklabels=labels,xlim=(0,2.1),ylim=(7.6,-.6),xlabel='Relative weight of 56104732 to 52607413',xticks=[0,.5,1,1.5,2])
 b.tick_params(axis='y',length=0)
 b.set_title('Matched pair  /  two real fields',loc='left',weight='bold')
