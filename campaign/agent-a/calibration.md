@@ -291,3 +291,11 @@ The [event preparation](studies/LAW-0339/matter.md) takes D with ε=.5 and μ=1/
 |Shared kinetic profile and internal mass block|[One-mode projection](studies/LAW-0341/bridge.md) gives relative diagonal response error below .000754 at probability above .99 per test. Full inversion is different. The [positive bath](studies/LAW-0341/reciprocal.md) uses background dynamics. [Link-only detection](studies/LAW-0341/detector.md) fails the universal linear factor.|
 |Five volume records and density, supplied true midpoint, curvature family|[Flat twin](studies/LAW-0341/records.md) defeats unique reconstruction. [de Sitter](studies/LAW-0341/ds.md) held-out clock RMS .41–.54%, spacelike ruler 1.60–3.75%, 192/192 correct rejections in the fifth case.|
 |Vacuum and entropy|[Relative heat trace](studies/LAW-0341/matter.md) leaves logarithmic vacuum sensitivity. Absolute continuum species trace diverges. Two-probe cost leaves the area entropy undetermined.|
+
+## LAW-0342 and LAW-0343 · Sampling and covariance
+
+[Prior calibration and correction](LAW-0342-handoff.md) · [Frozen model](studies/LAW-0343/plan.md) · [Agent B additions](studies/LAW-0343/review-plan.md)
+
+The previous −15 twin used a quadratic moment. The cubic volume test requires −25/2. Even the repaired twin has a distinct pair statistic. Keep the six scalar proxy mass inputs and conditional hidden spectrum. No new abundance fit.
+
+Use three active events per null cluster and pilot mean 4κD². D and launch orientation law are supplied. The global dyadic extension uses q=1/8. Window pulse gates are five empirical SE and 5% batch RMS with 64 batches of 16384 queries, pilot means 64 and 1024. Massive pulses miss RMS. The gravity comparison holds the background fixed and tests ξ=1/6 versus 1/2. BD matching adds R/3. Three quantum probes require an input vacuum covariance and knowledge of the sampled order. Their 1% gate fails. Echo timing removes synchronized pulse labels but needs physical density, comoving rails and the geometry family. Equal-record metric descriptions remain admissible.
