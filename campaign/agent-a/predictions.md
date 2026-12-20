@@ -414,3 +414,17 @@ At LAW-0320 the nonlocal length proposed in #681 was uncalibrated. LAW-0321 sets
 |Mixed|Pooled count ruler passes near-null gate at 65,536.|[Counts](studies/LAW-0355/order.md) give 108–112 successes of 128, below .90. At 262,144 all pass with curvature supplied. Clock constants differ.|
 |Conditional|An improved conserved source dephases the stated mass superposition.|[Transfer](studies/LAW-0355/instrument.md) gives 9.84 × 10⁻⁶⁹ at .1 s and unit coupling. Static calibration does not determine dynamic transfer.|
 |Insufficient|One thermal light mode supplies the dark matter.|[Range test](studies/LAW-0355/results.md) gives Ωh² below .000006 per real mode for the stated decoupling history.|
+
+## [LAW-0356](studies/LAW-0356/README.md) · Signed response to a moving reference
+
+|Status|Claim|Evidence and scope|
+|---|---|---|
+|Failed at 1%|The old frozen matter slope survives release of the frame.|[Stationary point](studies/LAW-0356/motion.log) gives −.576319 against −.557932.|
+|Conditional|Gauge and frame balance the equilibrium derivative.|[Intervals](studies/LAW-0356/bounds.log) give .5917 of the missing response in one unit-slope gauge model. With no direct coupling the spring supplies it all.|
+|Excluded for the tested class|All calibrated static spectra fix pulse work.|[Inertia rival](studies/LAW-0356/rival.md) changes the low-mode pulse energy by a factor 7.46 × 10⁻⁸ while keeping the clamped spectra.|
+|Passed numerically|The diagonal interacting angular Hamiltonian gives zero first and a nonzero cubic force-orientation moment.|[Angular calculation](studies/LAW-0356/angular.log) gives −.0000582103 for the cubic moment. First partial band gets the sign wrong.|
+|Exploratory|A ratio of released spectral moments measures the kinetic coupling.|[Four cases](studies/LAW-0356/transfer.log) match to 10⁻⁷. With simulated count calibration alone, unit coupling gives 1.010 [0.980,1.041].|
+|Excluded within the gate|Local curvature makes the two edit variances agree at ξ=1/6.|[Gap](studies/LAW-0356/curvature.md) is positive for any admissible nonzero relative cost.|
+|Passed within specified family|One host supplies dimension, curvature and separate clock and length estimates.|[Curved trial](studies/LAW-0356/curved.md) gives 124, 125 and 126 successes of 128 near the cone at 262,144.|
+|Open|Conserved total tensor is fixed by the elastic work and the orientation measurements.|[Signed wave](studies/LAW-0356/physical.md) differs at equal flat data. Scalar improvement and a full detector law still require inputs.|
+|Failed in control|A fixed-tension color string supplies the mixed response.|[SU(3)](studies/LAW-0356/color.md) leaves −.558062 even after static cancellation.|

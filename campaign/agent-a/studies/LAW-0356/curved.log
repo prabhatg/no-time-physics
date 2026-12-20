@@ -1,0 +1,217 @@
+dimension low high orderDifference referenceDifference 3 0.2285714 0.2645672 True True
+dimension low high orderDifference referenceDifference 4 0.1 0.1294066 True True
+dimension low high orderDifference referenceDifference 5 0.04262404 0.06243955 True True
+rejectAtOrBelow size powerAt75 107 0.01610522 0.9927292
+control d z n correct Wilson 3 0 16384 128 0.970862 1
+control d z n correct Wilson 3 0 1048576 128 0.970862 1
+control d z n correct Wilson 3 0.2 16384 128 0.970862 1
+control d z n correct Wilson 3 0.2 1048576 128 0.970862 1
+control d z n correct Wilson 3 0.4 16384 128 0.970862 1
+control d z n correct Wilson 3 0.4 1048576 128 0.970862 1
+control d z n correct Wilson 5 0 16384 128 0.970862 1
+control d z n correct Wilson 5 0 1048576 128 0.970862 1
+control d z n correct Wilson 5 0.2 16384 128 0.970862 1
+control d z n correct Wilson 5 0.2 1048576 128 0.970862 1
+control d z n correct Wilson 5 0.4 16384 128 0.970862 1
+control d z n correct Wilson 5 0.4 1048576 128 0.970862 1
+branch pair z trueClock trueD 0 0 0 0.5 0.2
+n correct zClipped zRMSifCorrect 16384 128 60 0.0758389
+instrument missing pass15 CI_low CI_high rmsInclMissing
+calT 0 128 0.970862 1 0.01350104
+calD 0 128 0.970862 1 0.03152975
+knownT 0 128 0.970862 1 0.009067903
+knownD 0 128 0.970862 1 0.03136076
+flatT 0 128 0.970862 1 0.009067903
+flatD 0 128 0.970862 1 0.03136076
+n correct zClipped zRMSifCorrect 65536 128 71 0.03871394
+instrument missing pass15 CI_low CI_high rmsInclMissing
+calT 0 128 0.970862 1 0.007061355
+calD 0 128 0.970862 1 0.01524314
+knownT 0 128 0.970862 1 0.004433062
+knownD 0 128 0.970862 1 0.01536899
+flatT 0 128 0.970862 1 0.004433062
+flatD 0 128 0.970862 1 0.01536899
+n correct zClipped zRMSifCorrect 262144 128 68 0.02027301
+instrument missing pass15 CI_low CI_high rmsInclMissing
+calT 0 128 0.970862 1 0.003272546
+calD 0 128 0.970862 1 0.007721103
+knownT 0 128 0.970862 1 0.002166976
+knownD 0 128 0.970862 1 0.007747616
+flatT 0 128 0.970862 1 0.002166976
+flatD 0 128 0.970862 1 0.007747616
+n correct zClipped zRMSifCorrect 1048576 128 64 0.0126082
+instrument missing pass15 CI_low CI_high rmsInclMissing
+calT 0 128 0.970862 1 0.00198736
+calD 0 128 0.970862 1 0.003873745
+knownT 0 128 0.970862 1 0.001109481
+knownD 0 128 0.970862 1 0.003810682
+flatT 0 128 0.970862 1 0.001109481
+flatD 0 128 0.970862 1 0.003810682
+branch pair z trueClock trueD 0 1 0 0.5 0.06244998
+rareMass leadingAtTrueLength asymptoticCoefficient halfHitN65536 8.261085e-05 9.238471e-05 6.073945 0.03903492
+n correct zClipped zRMSifCorrect 16384 128 63 0.07789614
+instrument missing pass15 CI_low CI_high rmsInclMissing
+calT 0 128 0.970862 1 0.01345342
+calD 55 45 0.2742716 0.4375038 0.6676379
+knownT 0 128 0.970862 1 0.007918568
+knownD 55 45 0.2742716 0.4375038 0.6679139
+flatT 0 128 0.970862 1 0.007918568
+flatD 55 45 0.2742716 0.4375038 0.6679139
+n correct zClipped zRMSifCorrect 65536 128 59 0.04505616
+instrument missing pass15 CI_low CI_high rmsInclMissing
+calT 0 128 0.970862 1 0.007722604
+calD 1 88 0.6027273 0.7613459 0.1641271
+knownT 0 128 0.970862 1 0.004647476
+knownD 1 88 0.6027273 0.7613459 0.1641973
+flatT 0 128 0.970862 1 0.004647476
+flatD 1 88 0.6027273 0.7613459 0.1641973
+n correct zClipped zRMSifCorrect 262144 128 60 0.02138677
+instrument missing pass15 CI_low CI_high rmsInclMissing
+calT 0 128 0.970862 1 0.003275736
+calD 0 124 0.9224012 0.9877819 0.0658603
+knownT 0 128 0.970862 1 0.002097916
+knownD 0 124 0.9224012 0.9877819 0.06579618
+flatT 0 128 0.970862 1 0.002097916
+flatD 0 124 0.9224012 0.9877819 0.06579618
+n correct zClipped zRMSifCorrect 1048576 128 58 0.01091668
+instrument missing pass15 CI_low CI_high rmsInclMissing
+calT 0 128 0.970862 1 0.001779823
+calD 0 128 0.970862 1 0.03382004
+knownT 0 128 0.970862 1 0.001036653
+knownD 0 128 0.970862 1 0.03380697
+flatT 0 128 0.970862 1 0.001036653
+flatD 0 128 0.970862 1 0.03380697
+branch pair z trueClock trueD 1 0 0.0346072 0.5467802 0.1977168
+n correct zClipped zRMSifCorrect 16384 128 54 0.07497969
+instrument missing pass15 CI_low CI_high rmsInclMissing
+calT 0 128 0.970862 1 0.01080942
+calD 0 128 0.970862 1 0.02970183
+knownT 0 128 0.970862 1 0.006983993
+knownD 0 128 0.970862 1 0.02975101
+flatT 0 128 0.970862 1 0.007955187
+flatD 0 128 0.970862 1 0.02984412
+n correct zClipped zRMSifCorrect 65536 128 42 0.04443806
+instrument missing pass15 CI_low CI_high rmsInclMissing
+calT 0 128 0.970862 1 0.006344232
+calD 0 128 0.970862 1 0.01395708
+knownT 0 128 0.970862 1 0.003558441
+knownD 0 128 0.970862 1 0.01382134
+flatT 0 128 0.970862 1 0.004945747
+flatD 0 128 0.970862 1 0.01378356
+n correct zClipped zRMSifCorrect 262144 128 22 0.02775221
+instrument missing pass15 CI_low CI_high rmsInclMissing
+calT 0 128 0.970862 1 0.00388697
+calD 0 128 0.970862 1 0.007768029
+knownT 0 128 0.970862 1 0.001965146
+knownD 0 128 0.970862 1 0.007676344
+flatT 0 128 0.970862 1 0.004351952
+flatD 0 128 0.970862 1 0.00767649
+n correct zClipped zRMSifCorrect 1048576 128 1 0.01347939
+instrument missing pass15 CI_low CI_high rmsInclMissing
+calT 0 128 0.970862 1 0.001901544
+calD 0 128 0.970862 1 0.003778485
+knownT 0 128 0.970862 1 0.0008412409
+knownD 0 128 0.970862 1 0.003778836
+flatT 0 128 0.970862 1 0.004135923
+flatD 0 128 0.970862 1 0.003888754
+branch pair z trueClock trueD 1 1 0.0346072 0.5467802 0.06176279
+rareMass leadingAtTrueLength asymptoticCoefficient halfHitN65536 8.558859e-05 9.563294e-05 6.572038 0.03827331
+n correct zClipped zRMSifCorrect 16384 128 35 0.09455306
+instrument missing pass15 CI_low CI_high rmsInclMissing
+calT 0 128 0.970862 1 0.0151088
+calD 52 49 0.3031849 0.4692693 0.6523123
+knownT 0 128 0.970862 1 0.006789725
+knownD 52 48 0.2959229 0.4613616 0.6523983
+flatT 0 128 0.970862 1 0.007802835
+flatD 52 48 0.2959229 0.4613616 0.6524867
+n correct zClipped zRMSifCorrect 65536 128 38 0.05158063
+instrument missing pass15 CI_low CI_high rmsInclMissing
+calT 0 128 0.970862 1 0.007232837
+calD 0 89 0.6108474 0.7683956 0.1330355
+knownT 0 128 0.970862 1 0.003588883
+knownD 0 89 0.6108474 0.7683956 0.1330804
+flatT 0 128 0.970862 1 0.005546784
+flatD 0 89 0.6108474 0.7683956 0.1331572
+n correct zClipped zRMSifCorrect 262144 128 16 0.02695508
+instrument missing pass15 CI_low CI_high rmsInclMissing
+calT 0 128 0.970862 1 0.003560071
+calD 0 125 0.9333551 0.9919977 0.05894658
+knownT 0 128 0.970862 1 0.001729967
+knownD 0 125 0.9333551 0.9919977 0.05890201
+flatT 0 128 0.970862 1 0.004555819
+flatD 0 125 0.9333551 0.9919977 0.0588613
+n correct zClipped zRMSifCorrect 1048576 128 2 0.01455789
+instrument missing pass15 CI_low CI_high rmsInclMissing
+calT 0 128 0.970862 1 0.00197039
+calD 0 128 0.970862 1 0.0289723
+knownT 0 128 0.970862 1 0.0008994725
+knownD 0 128 0.970862 1 0.02899192
+flatT 0 128 0.970862 1 0.004279418
+flatD 0 128 0.970862 1 0.02899479
+branch pair z trueClock trueD 2 0 0.324378 0.6515517 0.1764816
+n correct zClipped zRMSifCorrect 16384 128 23 0.07531282
+instrument missing pass15 CI_low CI_high rmsInclMissing
+calT 0 128 0.970862 1 0.01035615
+calD 0 128 0.970862 1 0.02646783
+knownT 0 128 0.970862 1 0.004779215
+knownD 0 128 0.970862 1 0.02633454
+flatT 0 128 0.970862 1 0.03701083
+flatD 0 128 0.970862 1 0.03180437
+n correct zClipped zRMSifCorrect 65536 128 3 0.04655199
+instrument missing pass15 CI_low CI_high rmsInclMissing
+calT 0 128 0.970862 1 0.006442567
+calD 0 128 0.970862 1 0.01440667
+knownT 0 128 0.970862 1 0.002242001
+knownD 0 128 0.970862 1 0.01451726
+flatT 0 128 0.970862 1 0.03625508
+flatD 0 128 0.970862 1 0.02155088
+n correct zClipped zRMSifCorrect 262144 128 0 0.01933009
+instrument missing pass15 CI_low CI_high rmsInclMissing
+calT 0 128 0.970862 1 0.00291118
+calD 0 128 0.970862 1 0.006672015
+knownT 0 128 0.970862 1 0.001128301
+knownD 0 128 0.970862 1 0.006618083
+flatT 0 128 0.970862 1 0.03621933
+flatD 0 128 0.970862 1 0.01792062
+n correct zClipped zRMSifCorrect 1048576 128 0 0.009989885
+instrument missing pass15 CI_low CI_high rmsInclMissing
+calT 0 128 0.970862 1 0.001464312
+calD 0 128 0.970862 1 0.003545367
+knownT 0 128 0.970862 1 0.0005671159
+knownD 0 128 0.970862 1 0.003574568
+flatT 0 128 0.970862 1 0.03625972
+flatD 0 128 0.970862 1 0.01595844
+branch pair z trueClock trueD 2 1 0.324378 0.6515517 0.05532336
+rareMass leadingAtTrueLength asymptoticCoefficient halfHitN65536 0.0001087025 0.0001207075 12.88546 0.03234417
+n correct zClipped zRMSifCorrect 16384 128 15 0.07589138
+instrument missing pass15 CI_low CI_high rmsInclMissing
+calT 0 128 0.970862 1 0.01007629
+calD 30 76 0.5071382 0.6748984 0.5019995
+knownT 0 128 0.970862 1 0.00433497
+knownD 30 77 0.5149808 0.6822255 0.5021879
+flatT 0 128 0.970862 1 0.03737209
+flatD 30 78 0.5228449 0.6895312 0.5003526
+n correct zClipped zRMSifCorrect 65536 128 6 0.04081125
+instrument missing pass15 CI_low CI_high rmsInclMissing
+calT 0 128 0.970862 1 0.005818585
+calD 0 109 0.7797712 0.9028661 0.1184095
+knownT 0 128 0.970862 1 0.002036284
+knownD 0 109 0.7797712 0.9028661 0.1183571
+flatT 0 128 0.970862 1 0.03643748
+flatD 0 100 0.7020141 0.8440958 0.1196714
+n correct zClipped zRMSifCorrect 262144 128 0 0.01985001
+instrument missing pass15 CI_low CI_high rmsInclMissing
+calT 0 128 0.970862 1 0.002994085
+calD 0 126 0.9448179 0.9957046 0.05692751
+knownT 0 128 0.970862 1 0.001269712
+knownD 0 126 0.9448179 0.9957046 0.0568828
+flatT 0 128 0.970862 1 0.03600607
+flatD 0 126 0.9448179 0.9957046 0.05938792
+n correct zClipped zRMSifCorrect 1048576 128 0 0.0101349
+instrument missing pass15 CI_low CI_high rmsInclMissing
+calT 0 128 0.970862 1 0.001523629
+calD 0 128 0.970862 1 0.03239262
+knownT 0 128 0.970862 1 0.0005808168
+knownD 0 128 0.970862 1 0.03240511
+flatT 0 128 0.970862 1 0.0361786
+flatD 0 128 0.970862 1 0.03720348

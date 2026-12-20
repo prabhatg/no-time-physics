@@ -1,0 +1,9 @@
+p theta a ap J 0.8250421496 1.570796327 1.564336853 1.000233273 0.01291885793
+h_m h_return_per_lambda h_mixed_m_over_3J -0.02195182068 4.172465779e-05 -0.5580622036
+lambda partial_load total_load partial_mixed total_mixed fd 0 0 -0.02195182068 -0 -0.5580622036 -0.5580622035
+lambda partial_load total_load partial_mixed total_mixed fd -1 -4.172465779e-05 -0.02199354534 7.775777726e-05 -0.5579844458 -0.5579844458
+lambda partial_load total_load partial_mixed total_mixed fd 2 8.344931558e-05 -0.02186837136 -0.0001555155545 -0.5582177192 -0.5582177189
+lambda_static lambda_mixed 526.1114612 -7176.931019
+area for static cancellation, remaining mixed/3J 0.01097591034 -0.5580622036
+8D local Hessian range 1.999491847 2.008823684
+all 12 frames balance <1e-10, min untransported divergence 0.0070459805
