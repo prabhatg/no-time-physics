@@ -28,7 +28,7 @@ theorem thinning (e r : ℝ) (he : e ≠ 0) (hr : r ≠ 0) (j : ℕ) (w : ℝ) :
     e^(j+1)/e*(w/(e*r))^j = (w/r)^j := by
   rw [pow_succ, mul_div_cancel_right₀ _ he, ← mul_pow]
   congr 1
-  field_simp
+  field_simp <;> ring
 
 theorem jensen (p u v : ℝ) (hp : 0 ≤ p) (hq : p ≤ 1) :
     (p*u+(1-p)*v)^2 ≤ p*u^2+(1-p)*v^2 := by
@@ -100,16 +100,60 @@ theorem radar (r b : ℝ) : (2*r+b-b)/2=r := by ring
 theorem metricRival (r a b : ℝ) : 2*(r+a)+(b-2*a) = 2*r+b := by ring
 
 theorem scale (r t a : ℝ) (ha : a ≠ 0) :
-    (r/a^4)*(a*t)^4 = r*t^4 := by field_simp
+    (r/a^4)*(a*t)^4 = r*t^4 := by field_simp <;> ring
 
 theorem gauge (p q r a b : ℂ) (hq : q ≠ 0) :
     (p*a/q)*(q*b/r) = p*(a*b)/r := by
   rw [← mul_div_assoc]
   congr 1
-  field_simp
+  field_simp <;> ring
 
 theorem interference (d k : ℝ) : (d+k)-(d-k)=2*k := by ring
 
+def mask {α : Type} (p : ℝ) (F : List α → ℝ) : List α → ℝ
+  | [] => F []
+  | x::xs => (1-p)*mask p F xs + p*mask p (fun ys => F (x::ys)) xs
+
+theorem mask_linear {α : Type} (p a b : ℝ) (F G : List α → ℝ) (xs : List α) :
+    mask p (fun ys => a*F ys+b*G ys) xs = a*mask p F xs + b*mask p G xs := by
+  induction xs generalizing F G with
+  | nil => simp [mask]
+  | cons x xs ih =>
+    simp only [mask]
+    rw [ih F G, ih (fun ys => F (x::ys)) (fun ys => G (x::ys))]
+    ring
+
+theorem tower {α : Type} (p q : ℝ) (xs : List α) (F : List α → ℝ) :
+    mask p (mask q F) xs = mask (p*q) F xs := by
+  induction xs generalizing F with
+  | nil => simp [mask]
+  | cons x xs ih =>
+    simp only [mask]
+    rw [mask_linear p (1-q) q (mask q F) (mask q (fun ys => F (x::ys))), ih, ih]
+    ring
+
+theorem countTower {α : Type} (p q : ℝ) (xs : List α) (w : ℕ → ℝ) :
+    mask p (mask q (fun ys => w ys.length)) xs =
+      mask (p*q) (fun ys => w ys.length) xs := tower p q xs _
+
+theorem conditionalMean {α : Type} (e p : ℝ) (hp : p ≠ 0) (F : List α → ℝ)
+    (xs : List α) : mask p (mask (e/p) F) xs = mask e F xs := by
+  rw [tower, mul_div_cancel₀ _ hp]
+
+theorem passive (x y v : ℝ) :
+    v*(1-x) + x*(v*(1-y)) = v*(1-x*y) := by ring
+
+theorem twoBath (x y v w : ℝ) :
+    v*(1-x)+x*(w*(1-y))-v*(1-x*y) = x*(1-y)*(w-v) := by ring
+
+theorem contact (p q w : ℝ) : (w/q)/p = w/(p*q) := by
+  simp only [div_eq_mul_inv, mul_inv_rev]; ring
+
+theorem variance (a b : ℝ) (ha : 0 < a) (hb : 0 < b) :
+    (a+b)^2 > a^2 := by nlinarith
+
+theorem nonunique (e w : ℝ) (he : e ≠ 0) :
+    1+e*((w-1)/e)=w := by rw [mul_div_cancel₀ _ he]; ring
 end L383
 #print axioms L383.overlap
 #print axioms L383.excess
@@ -135,3 +179,12 @@ end L383
 #print axioms L383.scale
 #print axioms L383.gauge
 #print axioms L383.interference
+#print axioms L383.mask_linear
+#print axioms L383.tower
+#print axioms L383.countTower
+#print axioms L383.conditionalMean
+#print axioms L383.passive
+#print axioms L383.twoBath
+#print axioms L383.contact
+#print axioms L383.variance
+#print axioms L383.nonunique
