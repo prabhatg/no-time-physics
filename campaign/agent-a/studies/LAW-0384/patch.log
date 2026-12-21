@@ -1,0 +1,19 @@
+W H2 H 201/35 140/201 [0.834576187616 +/- 2.00e-13]
+W H2 H 7181/165 2640/7181 [0.606330618874 +/- 2.97e-13]
+W H2 H 4 1 1.00000000000
+J even odd (z**2 + 27)/12 741/140 9/20
+J even odd (z**4 + 90*z**2 + 405)/80 30967/924 1401/140
+forward Matrix([[1/4, 3/4], [-3/2, -1/2]]) cross -3/4 n 9/32
+reversed Matrix([[-1/2, 3/4], [-3/2, 1/4]]) cross 15/16 n 9/32
+two-arm repeats per arm 141 single 71
+host, mean inferred redshift, mean H, mean mass 0 0.997849 1.001518 0.8869193
+host, mean inferred redshift, mean H, mean mass 1 1.707996 0.895022 0.4457388
+host, mean inferred redshift, mean H, mean mass 2 1.677807 0.9849568 0.7697863
+degree logBF cost-adjusted-delta 0 0 0
+degree logBF cost-adjusted-delta 1 -0.00026638788 2.0005328
+degree logBF cost-adjusted-delta 2 -0.00068386824 4.0013677
+degree logBF cost-adjusted-delta 3 -0.0011907372 6.0023815
+degree logBF cost-adjusted-delta 4 -0.0017588856 8.0035178
+degree logBF cost-adjusted-delta 5 -0.0023728814 10.004746
+degree logBF cost-adjusted-delta 6 -0.0030231851 12.006046
+conditional clock, independent annual units 2
