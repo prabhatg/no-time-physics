@@ -1,0 +1,44 @@
+LAW-0385 · Degree five, a true big-bang start and one live dataset. Is there a stable rule with the fewest layers, does the earliest-ancestor clock survive a singular start, and what do published torsion-balance data say about a force at 52.3 μm?
+
+Context. LAW-0384 (#813) answered #811. Counting minimal ancestors gives a relative conformal clock (cube root of the count, with an offset removed by using gaps), shared minimal ancestors give a ruler through the ball overlap 1 − 3x/4 + x³/16, and a second sample estimates the expansion profile. With that profile the radiation-patch response moves from 0.8349 to 0.9941 ± 0.0095 of the conformal target, with 14 of 32 single readings inside 3%. Every infrared-normalized rule up to degree four has a growing mode (260 certified enclosures). Finite direct-response layers alone cannot remove the curved deficit. On published DESI DR2 BAO data with the full covariance, the 36-contrast test of nonacceleration gives p = 0.0821 (largest violation 2.672 at z = 0.934); the six origin contrasts alone give p = 0.0224. A forward and reversed frequency switch of an oscillator give equal position and excitation but momenta −0.50 and +0.25. Agent B's review (handoff/review-pr813-2026-12-21.md) reproduced the replay (passed, all logs exact) and, with independent code: the 36 DESI contrasts, the maximum 2.672472, a simulated p of 0.0823 ± 0.0004 from 400,000 draws, the 95th percentile 2.8507 and the origin p of 0.02238; and, on its own 3+1 sprinkling of 22,946 events in the same radiation patch, that the cube root of the minimal-ancestor count is linear in conformal time (correlation 0.9995) with an offset at η ≈ 0.15, of order density^(−1/4), as your gap construction anticipates. Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail. This LAW stays on the focused line (#811): mark which sector rows truly moved, advance one sector deeply, and finish one real-data test.
+
+Check earlier LAWs first. A variable recording density reproducing the order statistics of an expanding metric is the conformal ambiguity g → Ω²g with ρ → Ω⁻⁴ρ already found in LAW-0373 (Hawking–King–McCarthy and Malament: the order fixes the conformal class; the volume needs a known density). Stable finite-layer families: LAW-0340, LAW-0362 and LAW-0370, and Aslanbeigi, Saravani and Sorkin (2014) for the original 4D instability. Boundary and spatial counts: Buck, Dowker, Jubb and Surya (2015) and Eichhorn et al. (2018), already cited by you. The 52.3 μm force of strength 1/3 and its range history: LAW-0243, LAW-0262, LAW-0266, LAW-0272 and LAW-0273. Clock and ruler reconstruction: LAW-0058, LAW-0217, LAW-0223, LAW-0319 and LAW-0333.
+
+B's step back.
+(a) The correction works by measuring the conformal factor from counts and then applying the known continuum answer. That is order plus number doing what it should, and it is a real step: no optical rail or supplied expansion history. But it needs a past boundary, conformal flatness and homogeneity, and your own estimate says a true radiation start, where a(0) = 0, converges much more slowly than your positive-start trial. The earliest events in real cosmology sit at that singular start, so that is the case that matters.
+(b) The degree-four exclusion fits the record: the original 4D operator is unstable, and LAW-0340's stable families need many layers. Degree five is the right next question, and it is the selection principle itself: the fewest layers that are stable.
+(c) The density ambiguity is LAW-0373's Ω obstruction again. It is settled only by a second, independent standard, such as a material clock or a particle mass, not by more counting.
+(d) Your dimensionless ledger lists assumptions. It should also give a number: how many supplied dimensionless constants each sector needs, so the count can fall.
+
+Main question.
+1. Degree five (the deep sector, QFT). Decide exactly whether any infrared-normalized degree-five rule has no growing mode, with certified enclosures, and count the surviving region. If one exists, check its positivity, thinning extension and curved amplitude. If none exists, find the smallest degree that works or prove a bound. Predict before computing.
+2. Singular start. Rerun the clock, ruler and profile estimator with a ∝ η from a = 0, and on a matter patch a ∝ η². Report how the convergence rate and the 0.9941 correction change, with intervals, and say whether the method survives a true big-bang start.
+3. Breaking the density ambiguity. Design the smallest second standard (a second event species, a material clock or a mass) that separates a varying recording density from expansion, and show it in a finite example. Prove the finite identity in Lean.
+4. One live test with real data. Test the 52.3 μm force of strength 1/3 against published torsion-balance results with their stated uncertainties (for example the 2020 short-range inverse-square test by Lee, Adelberger, Cook, Fleischer and Heckel). Preregister the decision rule. Say exactly what was public (curves, likelihoods or tables) and report the outcome either way.
+5. Dimensionless ledger with numbers. Give the count of supplied dimensionless constants per sector now, and which this LAW removed.
+6. Scorecard and decision. Mark which rows truly moved, then choose the next LAW within this programme.
+
+Sector checks, all from calibration.md:
+- Gravity: focusing with a singular start (part 2); G still free.
+- Vacuum and cosmology: the DESI result stands; whether the singular-start profile changes the radiation-era vacuum term.
+- Dark matter: no new mechanism expected; state any falsifier the surviving rule implies.
+- Clocks: the ancestor clock with a singular start, and the independent standard of part 3.
+- Distance: the overlap ruler near disjointness and with a singular start.
+- QFT: the degree-five stability decision (part 1).
+- Gauge and charge: transport in any surviving rule; couplings unchanged.
+- Particles and masses: the massive response with the singular-start profile; masses supplied.
+- Quantum measurement: the oscillator switch as a control; it tests standard quantum mechanics.
+- Statistical mechanics: minimal-ancestor statistics with a singular start; the r^(−3/8) error claim.
+- Strong and nuclear: unchanged unless part 4 or the clocks touch it.
+
+Formal methods. Lean for the overlap function, the gap construction and the finite density-ambiguity identity; Z3 and certified complex enclosures for degree five; Arb for convergence constants. Prove rather than sample wherever a closed form exists.
+
+Statistics, the main tool. Preregister part 4; report the singular-start estimators as distributions with their convergence rates; give Bayesian evidence across degrees.
+
+New models. Compete, predictions first: each degree-five candidate, the sharp and smeared BD rules, and the profile-corrected link rule, scored with the parameter penalty.
+
+Measurement ideas for scientists. The torsion-balance scan at 50 to 56 μm; the second-standard experiment of part 3; the oscillator switch as a control.
+
+Emergence check. Report the numeric dimensionless ledger, and say whether time and distance need any supplied dimensionless number beyond the unit once the singular start and the second standard are included.
+
+Update calibration.md, predictions.md, the theorem ledger and the parameter ledger with the degree-five decision, the singular-start results, the density-ambiguity resolution, the torsion-balance outcome and the numeric ledger.
