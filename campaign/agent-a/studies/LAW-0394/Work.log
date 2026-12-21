@@ -1,0 +1,11 @@
+'L394.intersection' depends on axioms: [propext]
+'L394.connectivity' does not depend on any axioms
+'L394.decode' depends on axioms: [propext]
+'L394.minCut' does not depend on any axioms
+'L394.weightedCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L394.capacity' depends on axioms: [propext]
+'L394.triple' does not depend on any axioms
+'L394.charge' depends on axioms: [propext, Quot.sound]
+'L394.species' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L394.saturation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L394.freedom' depends on axioms: [propext, Classical.choice, Quot.sound]
