@@ -1,0 +1,19 @@
+Python 3.13.18
+4.15.4 0.9.0 1.14.0
+exact gates.log
+exact exchange.log
+exact edge.log
+exact torque.log
+exact volume.log
+exact alternate.log
+--- enclose.log	2026-12-21 00:00:00.000000000 +0000
++++ /tmp/tmp.AnQd8kTaZx/enclose.log	2026-12-21 18:28:06.999046022 +0000
+@@ -8,7 +8,7 @@
+ reference 0.706 [0.0017930154230 +/- 2.36e-14] [0.15227178078 +/- 4.13e-12] [0.15406479621 +/- 2.90e-12]
+ reference 0.51 [0.0011849979504 +/- 4.10e-14] [0.10063591524 +/- 4.75e-12] [0.10182091320 +/- 4.82e-12]
+ reference 0.295 [0.00061032335273 +/- 3.29e-15] [0.051831692346 +/- 2.87e-13] [0.052442015698 +/- 4.48e-13]
+-reference 0 [+/- 1.23e-51] [+/- 1.05e-49] [+/- 1.06e-49]
++reference 0 [+/- 7.52e-51] [+/- 6.39e-49] [+/- 6.46e-49]
+ B contraction derivative [6.6909310088 +/- 1.87e-11] [0.33454655044 +/- 9.33e-13] [0.50273471519 +/- 2.78e-12]
+ Leo T k f and baryon fractional ceiling f [2.0586061641e-53 +/- 1.85e-64] [1.8537686568e-11 +/- 2.59e-22]
+ Leo T k f and baryon fractional ceiling f [4.2936642851e-53 +/- 1.56e-64] [3.8664317700e-11 +/- 4.90e-22]
