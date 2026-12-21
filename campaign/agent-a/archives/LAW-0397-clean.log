@@ -1,0 +1,30 @@
+https://github.com/prabhatg/no-time-physics/actions/runs/50916139512
+Commit 9910a83e2b5ee96f99e95be1a471f1a8d08fa989
+Archive SHA-256 6f76b12d7ef41ea1f0a39a53cc1242495cb0371ca0eb994b56e1437c1dff795d  LAW-0397.zip
+GitHub Actions clean archive replay with timestamps removed
+BEGIN397 CLEAN
+Python 3.12.3
+4.15.4 0.8.0 1.14.0
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Lean passed with 11 declarations
+matched probes.log
+matched profile.log
+matched shots.log
+matched rings.log
+matched bwparent.log
+matched target.log
+matched results.svg
+DMRG replay passed incl. thermodynamic and chi controls
+END397 CLEAN
+
+Local clean archive replay, --skip-lean
+Python 3.12.16
+4.15.4 0.8.0 1.14.0
+matched probes.log
+matched profile.log
+matched shots.log
+matched rings.log
+matched bwparent.log
+matched target.log
+matched results.svg
+DMRG replay passed incl. thermodynamic and chi controls
