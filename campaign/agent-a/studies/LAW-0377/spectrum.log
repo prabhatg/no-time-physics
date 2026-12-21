@@ -1,0 +1,16 @@
+n total trivial eligible C(free,equal,path,endpoint) L(same) 1 1 1 0 0 0 0 0 0 0 0 0
+n total trivial eligible C(free,equal,path,endpoint) L(same) 2 2 2 0 0 0 0 0 0 0 0 0
+n total trivial eligible C(free,equal,path,endpoint) L(same) 3 7 6 1 1 1 1 1 1 1 1 1
+n total trivial eligible C(free,equal,path,endpoint) L(same) 4 40 26 10 13 14 14 10 13 14 14 10
+n total trivial eligible C(free,equal,path,endpoint) L(same) 5 357 158 119 176 198 199 118 176 198 199 118
+n total trivial eligible C(free,equal,path,endpoint) L(same) 6 4824 1330 1930 3078 3474 3494 1914 3078 3474 3494 1914
+equal B, distinct K05 2 1
+D, type, ratio, truth, error, residual, bound 2 clean [0.8779296875 +/- 3e-15] 0.8779296875 [+/- 6.60e-70] [6.762357955e-68 +/- 4.15e-78] [3.039414047e-68 +/- 3.62e-78]
+D, type, ratio, truth, error, residual, bound 2 amplified [0.8779296875 +/- 1e-15] 0.8779296875 [+/- 6.60e-70] [6.086265018e-67 +/- 1.22e-77] [3.039485391e-68 +/- 2.53e-78]
+D, type, ratio, truth, error, residual, bound 2 white [0.8779296875 +/- 3e-15] 0.8779296875 [+/- 6.58e-70] [6.779217188e-68 +/- 1.68e-78] [3.030410530e-68 +/- 2.97e-78]
+D, type, ratio, truth, error, residual, bound 2 local [0.8779161425 +/- 4.44e-11] 0.8779296875 [1.354504434e-5 +/- 4.40e-15] [0.001318672358 +/- 3.18e-13] [0.004699731954 +/- 2.56e-13]
+D, type, ratio, truth, error, residual, bound 4 clean [0.0007915717472 +/- 5.77e-15] [0.0007915717472 +/- 5.77e-15] [+/- 1.12e-73] [1.976442792e-72 +/- 3.41e-82] [9.265623392e-73 +/- 2.04e-84]
+D, type, ratio, truth, error, residual, bound 4 amplified [0.0007915717472 +/- 5.77e-15] [0.0007915717472 +/- 5.77e-15] [+/- 1.12e-73] [1.780114006e-71 +/- 2.88e-81] [9.272475694e-73 +/- 9.87e-84]
+D, type, ratio, truth, error, residual, bound 4 white [0.0007915717472 +/- 5.77e-15] [0.0007915717472 +/- 5.77e-15] [+/- 1.12e-73] [1.987722060e-72 +/- 2.39e-82] [9.255626509e-73 +/- 7.88e-84]
+D, type, ratio, truth, error, residual, bound 4 local [0.0006939284331 +/- 4.17e-14] [0.0007915717472 +/- 5.77e-15] [9.764331406e-5 +/- 4.10e-15] [0.0005137971616 +/- 3.57e-14] [0.002869992341 +/- 2.60e-13]
+seven-event equal B, distinct threefold nonlink weights [6] [2, 5]

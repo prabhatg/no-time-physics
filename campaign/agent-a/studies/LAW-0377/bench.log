@@ -1,0 +1,16 @@
+plan 52ec2d25c7d5ab08c09d34e4c2940374fa1fe7d03f8aca6de2ffdb170bb268de
+force scale fN, stiffness fN/nm, drive fN [63.2974464615 +/- 3.85e-11] [0.973806868639 +/- 5.33e-14] [88.6164250462 +/- 4.62e-11]
+equilibrium y nm, force fN, cov dimensionless [-61.3815025365 +/- 1.62e-11] [-59.7737287774 +/- 4.49e-11] [0.152261541593 +/- 1.26e-13]
+h, predicted shift nm, force shift fN, direct fN, linear fN [1.40000000000 +/- 3e-16] [19.2307032246 +/- 3.45e-11] [18.7269908888 +/- 4.12e-11] [18.7269908888 +/- 4.12e-11] [13.4928734880 +/- 2.32e-11]
+alternate shift fN, discrepancy, susceptibility at target [-12.1251280392 +/- 3.46e-11] [30.8521189281 +/- 2.44e-11] [0.253446216845 +/- 2.65e-13]
+effective passive n, prediction SE, test SE, rival SE [11455.5895951 +/- 1.65e-8] [0.546803491055 +/- 4.43e-13] [0.244741118243 +/- 3.30e-13] [0.242886371605 +/- 1.41e-13]
+systematic, guard plus systematic plus three SE, resolves [1.23559465701 +/- 2.82e-12] [13.0328232054 +/- 1.25e-11] True
+worst Gaussian noise cross bias fN [0.0838972071443 +/- 1.24e-14]
+h, predicted shift nm, force shift fN, direct fN, linear fN [-1.40000000000 +/- 3e-16] [-1.14584586965 +/- 1.74e-12] [-1.11583257827 +/- 1.45e-12] [-1.11583257827 +/- 1.45e-12] [-13.4928734880 +/- 2.32e-11]
+alternate shift fN, discrepancy, susceptibility at target [39.2869304527 +/- 3.97e-11] [40.4027630310 +/- 8.25e-12] [-0.208968947059 +/- 4.07e-13]
+effective passive n, prediction SE, test SE, rival SE [4288.50445502 +/- 2.85e-9] [1.50588557673 +/- 1.58e-12] [0.311371416749 +/- 1.41e-13] [0.329597769039 +/- 3.46e-13]
+systematic, guard plus systematic plus three SE, resolves [0.589017408370 +/- 3.54e-14] [15.2136184221 +/- 2.20e-11] True
+worst Gaussian noise cross bias fN [0.0838972071443 +/- 1.24e-14]
+tau s, 50000 x 15 tau seconds, signed area derivative dimensionless [0.00483914124263 +/- 3.01e-15] [3629.35593197 +/- 2.46e-10] 1.00000000000
+restraint square mixed energy kT, odds, average force difference fN [0.255482158165 +/- 4.35e-13] [0.774542955705 +/- 1.94e-13] [-16.1713682283 +/- 1.26e-13]
+Gaussian readout noise weight factor [1.00092824120 +/- 3.36e-13]

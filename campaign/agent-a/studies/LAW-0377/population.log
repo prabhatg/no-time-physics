@@ -1,0 +1,14 @@
+plan 924535a066381929f86d25cc7abd3b4d8d99e799032bc7305a5611377a709991
+0376 inferred cross, excess -9/385 -9/1352
+full joint Gaussian identity, variance decomposition passed
+relative modes (squared frequencies) and port weights 1 64 5/21 16/21
+frozen True step, ramp, work, half cross per T 0 45/392 53/784 1/49
+1% timing bound 53/38808
+frozen False step, ramp, work, half cross per T 0 0 1/8 5/21
+1% timing bound 1/396
+Cp F, Cc F, Ls H, time s, energy scale J [2.5000000000000e-7 +/- 1e-25] [4.4444444444444e-8 +/- 4.45e-22] [0.014062500000000 +/- 3e-20] [0.00062831853071796 +/- 1.36e-18] [1.0000000000000e-12 +/- 3e-30]
+thermal rms V, ideal frozen V, timing upper V [1.2871591976131e-7 +/- 2.28e-23] [0.00045918367346939 +/- 2.25e-18] [1.0101010101010e-5 +/- 1.02e-19]
+loss gamma, R port and shunt ohm, frozen and mobile V 0 0 0 [0.00045918367346939 +/- 2.25e-18] [+/- 2.28e-80]
+loss gamma, R port and shunt ohm, frozen and mobile V [0.020000000000000 +/- 3e-20] [2.0000000000000 +/- 3e-18] [2.8125000000000 +/- 3e-18] [0.00045916543422741 +/- 1.81e-19] [5.1644150275180e-8 +/- 4.43e-23]
+loss gamma, R port and shunt ohm, frozen and mobile V [0.20000000000000 +/- 3e-19] [20.000000000000 +/- 3e-17] [28.125000000000 +/- 3e-17] [0.00045766974017320 +/- 2.57e-18] [4.3016555038899e-6 +/- 1.61e-20]
+all checks passed
