@@ -1,0 +1,19 @@
+1 z=1 closed 1.1770429580498 truncated(N=400) 1.177042958050 equal-weight pole 1.1666666666667
+1 z=2 closed 0.61410973973775 truncated(N=400) 0.614109739738 equal-weight pole 0.61111111111111
+1 continuum mass 0.333333333333, mean s 1.0, mean s^2 1.25, support [0.25,2.25]
+1 zero-mode weight from residue: 1.0
+1 potential multiplier R=1: spring 1.1306796, pole 1.1226265
+2 rival u 0.562002589 v 1.57077963 w 0.565813462; z=2 rival 0.61414748247 spring 0.61410973974 diff 3.774273e-5
+2 R= 1 correction P-1: spring 0.13068 rival 0.130449 ratio 1.0018
+2 R= 3 correction P-1: spring 0.023849 rival 0.0232686 ratio 1.0249
+2 R= 6 correction P-1: spring 0.0025584 rival 0.00217785 ratio 1.1747
+2 R=10 correction P-1: spring 0.000182377 rival 0.000105183 ratio 1.7339
+2 R=20 correction P-1: spring 4.80359e-7 rival 5.80804e-8 ratio 8.2706
+2 R=40 exact 8.15024e-12, band-edge asymptote 8.66761e-12
+2 band impulse-response envelope t=20,40,80: 0.020991 0.0090241 0.0035071 (t^-3/2 ratios would be 0.354)
+3 p=1.3: direct 3.58521438564, K1 form 3.58521438564
+4 alpha=-1 crossing log-log 26.9533 um, linear 27.1094 um; 18.15 mm / crossing = 673.4, 1.858 mm / crossing = 68.93
+5 E[sqrt s] = 0.96768751: Jensen gives (1/3)exp(-0.967688 R) <= P-1 <= (1/3)exp(-0.5 R); ranges L/0.967688 and 2L
+5 R=1 lower 0.126654 spring 0.13068 upper 0.202177
+5 R=3 lower 0.018285 spring 0.023849 upper 0.0743767
+5 R=10 lower 2.09057e-5 spring 0.000182377 upper 0.00224598
