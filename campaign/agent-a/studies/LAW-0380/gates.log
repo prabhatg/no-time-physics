@@ -1,0 +1,30 @@
+free-1 sat: h=1251309/10000 s=1189/10000 t=1721009/10000
+quartic-1 unsat: excluded
+both-1 unsat: excluded
+free-2 sat: h=625659/5000 s=599/5000 t=860509/5000
+quartic-2 sat: h=2507/20 s=599/5000 t=25771/150
+both-2 unsat: excluded
+scheme-scale-offset sat: d=48697/25000000 h=2507/20 s=599/5000 t=860509/5000
+independent-kinetic sat: r=1 x=2
+quartic-at-zero-field sat: x=0 y=1
+vacuum-free sat: a=2 b=2 c=3 d=4
+one-probe unsat: excluded
+weighted-equality unsat: excluded
+gauge-index unsat: excluded
+common-kinetic-at-cutoff unsat: excluded
+separate-kinetic-weights sat: D=367/60 E=0 H=0 a=67/25 b=387/100 c=207/50 l=899/200 q=649/600 u=0
+color-correction unsat: excluded
+color-only-repair sat: D=147/400 E=147/400 H=127/20 a=66/25 b=391/100 c=147/200 d=139/40 l=147/400 q=147/400 u=147/400
+test-unique unsat: excluded
+tide unsat: excluded
+curvature sat: a=106007/105000 b=-1007/56000 d=1007/120000 x=1 y=1 z=2007/1000
+positive-range unsat: excluded
+free-phase sat: a=1/1000 b=0 x=1 y=1001/1000
+matched-pilot unsat: excluded
+fixed-missing sat: x=49/100 y=51/100
+common-order unsat: excluded
+spatial-only sat: r=1 s=1/2 x=1 y=2
+no-return-calibration sat: a=1/2 b=0 x=0 y=1/4
+scaled-path unsat: excluded
+unseen-store sat: x=3/4 y=1/4
+{'sat': 15, 'unsat': 14}
