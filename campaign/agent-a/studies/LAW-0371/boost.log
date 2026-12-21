@@ -1,0 +1,20 @@
+case   alpha1   alpha2   retarded pair extraction
+GR 0 0 pass
+fast -1/4 0 pass
+single -1/4 1/32 pass
+mix -1/4 1/32 pass
+bound -99/25 -2109/1000 pass
+u parallel_fraction excess_in_GR_ratio
+0.01 1.0 0
+0.01 0.5 3.11907119533e-07
+0.01 0.0 1.27655352876e-06
+0.04 1.0 0
+0.04 0.5 6.03306383959e-06
+0.04 0.0 2.65944296147e-05
+0.11111111 1.0 0
+0.11111111 0.5 7.39375497052e-05
+0.11111111 0.0 0.000405532301754
+1e-10 1.0 0
+1e-10 0.5 2.92968750183e-23
+1e-10 0.0 1.171875001e-22
+retarded-time, PPN, PSD and fourth-order checks passed

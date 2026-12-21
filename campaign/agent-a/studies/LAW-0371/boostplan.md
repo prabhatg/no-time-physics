@@ -1,0 +1,7 @@
+# Translating-pair audit before evaluation
+
+I received the 0370 stationary coefficients, pole class and the question about the special case γ=1 and H=f. I derived the translating pair formulas and Jensen test before constructing these controls. The analytic extension is exploratory.
+
+* Use the normalized constant-numerator retarded exchange on two parallel point masses. Use c=1 and fixed leading G. Take GR as null. Preserve all five static coefficients in each comparison. The [PPN calibration](https://arxiv.org/abs/gr-qc/9311034) uses inertial coordinates of the preferred frame.
+* At γ=1,H=f,m=1/64 compare a scalar with squared speed 1, one at 1/2 and a half mixture at 1 and 1/3. Expect α₁=−1/4 throughout and α₂=0,1/32,1/32. The last two should agree through order v², with positive first difference at fourth order when transverse. Test u=v²=1/100,1/25,1/9 parallel, orthogonal and oblique (half parallel squared projection). Expect exact equality parallel, strict mixture excess otherwise. Demand agreement of retarded-time and reduced square-root expressions within 10⁻⁴⁰, and transverse excess above 10⁻⁷ even at the first speed. Test the small-u fourth-order coefficient at u=10⁻¹⁰ to 10⁻⁸ relative.
+* At γ=11/10,m=1/20,H=2f construct a control with negative α₂ saturating the analytic lower bound. Check positivity and static identities exactly. Test the full second-order extraction for both preferred-frame coefficients at u=10⁻¹⁶ to absolute 10⁻¹² in every case. No random inputs or astronomical data.
