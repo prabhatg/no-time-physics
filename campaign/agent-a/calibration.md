@@ -593,3 +593,21 @@ Keep the earlier baseline. This is the standing scorecard for [the eleven sector
 |Vacuum noise and offset|Independent statistics and subtraction|Gaussian tails and rare jumps differ at identical covariance. No dynamical closure.|
 
 No fundamental row moved. Keep the single earlier kinematic entry. [Gauge count](studies/LAW-0377/gauge.md) derives a quotient for assigned faces and measure. [Census](studies/LAW-0377/census.md) requires κ, ξ, threshold masses, species, the zero bare term and mark normalization. [Survey test](studies/LAW-0377/sky.md) conditions on today and assigns the volume history. [Laboratory proposal](studies/LAW-0377/bench.md) requires a calibrated conjugate drive, temperature and preparation.
+
+## LAW-0378 · Exchange current and conditional records
+
+[Report](studies/LAW-0378/README.md) · [Costs and formal scope](studies/LAW-0378/audit.md) · [B #798](https://github.com/prabhatg/no-time-physics/pull/798)
+
+|Quantity|Status|What was tested|
+|---|---|---|
+|Common speed|Supplied|Causal cones and lab wave fronts assume propagation laws.|
+|Newton coupling|Supplied|[Exact current](studies/LAW-0378/current.md) fixes a relative scalar potential with known G, if integrable.|
+|Quantum of action|Calibrated|An impulse needs a phase gradient. Unit action alone fixes neither width nor rate.|
+|Absolute duration and length|Supplied|Uniform volume intensity, dimension, frame, stops, physical standards required.|
+|Relative duration|Conditional record ratio|Count fourth root on truncated cones resolves 4% in the stated class.|
+|Relative length|Conditional overlap ratio|AB overlap and volume estimate resolve 5%. AC tests the sampling law. Independent conformal changes survive.|
+|Material coupling and charges|Assigned|Energy, electromagnetic coherence and two mechanical noise bands test distinct projections.|
+|Vacuum level and fluctuations|Supplied|Heating has the wrong sign for a positive level from zero. A free integration constant and conditioned variance remain.|
+|Measurement dynamics|Supplied|Two registered white-noise choices fail a radiation test. Neither a collapse law nor a rate is derived.|
+
+No fundamental row moved. The [spatial loop](studies/LAW-0378/current.md) requires momentum transfer in a nonuniform body. A total exchange that closes with a bath need not enter gravity as an uncancelled current. The [statistical test](studies/LAW-0378/bridge.md) excludes one symmetry assignment while leaving other non-Gaussian processes possible. Retain all previous negative results.
