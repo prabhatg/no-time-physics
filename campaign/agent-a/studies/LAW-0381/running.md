@@ -1,0 +1,48 @@
+# Is one matter inventory predictive?
+
+[Original forecast](protocol.md) · [Two-loop code](running.py) · [All trials](running.log) · [Outward bound](bound.log) · [Arb integration](interval.log) · [Additional benchmarks](bench.log)
+
+## Test at fixed ultraviolet scale
+
+Use [0380 matching and data](../LAW-0380/running.md) at $\mu=M_t=172.1\pm0.6$ GeV, $M_h=125.13\pm0.11$ GeV, $\alpha_s(M_Z)=.1180\pm.0009$, $U=1.22089\,10^{19}$ GeV. The gauge forecast fixes the Higgs at central value. Use MS-bar, $\hbar=c=1$, $K_i=1/g_i^2$, $g_1^2=5g_Y^2/3$. Keep $g_1$, matched top Yukawa and quartic supplied. This includes αs dependence through top matching. The two forecast coordinates are conditional tests against a known reference, with some information shared. They are not blind independent predictions of physical pole observables.
+
+A chiral anomaly uses an odd trace. Conjugate pairs and realistic zero-hypercharge adjoints can cancel or avoid it while contributing positively to an even trace. With $T(\mathrm{fund})=1/2$ and full Weyl counting, the SM contributes (6,6,6) and one weak and one color adjoint, denoted W and G here, add (0,2,0) and (0,0,3). Both have invariant Majorana masses. A sterile singlet has zero gauge indices. Postulate $K_i(U)=C[6+\sum_j T_{ij} f(x_j)]$, a fermion-only trace without finite kinetic supplements. Use $f=1$ below U unless noted. This assumption changes [0380's anomaly test](../LAW-0380/boundary.md) by changing the representations. Anomaly cancellation alone fixes no C.
+
+Write $L=1/(16\pi^2)$, $t=\ln(\mu/M_t)$. Then $\dot K_i=-2L[b_i+L(B_{ij}g_j^2-c_i y_t^2)]$. Above each threshold add $2T_i/3$ to b and $T_i[2C_2(j)+(10/3)C_2(G_i)\delta_{ij}]$ to B for a Weyl multiplet (sum pairs). Here $C_2(j)$ is its Casimir for group j. Thus the gauge increments for WG are $(0,4/3,2)$ and diagonal $(0,64/3,48)$. Use [SM polynomials](sm.py) from [Buttazzo et al.](https://arxiv.org/abs/1307.3536) and [general RGE conventions](https://arxiv.org/abs/hep-ph/0211440). Retain SM top-dominant two-loop spectator equations with the changed gauge solution. New two-loop terms in spectator equations, nonlogarithmic threshold corrections, extra Yukawas and gravity loops are absent. This is gauge running to two loops with continuous step matching.
+
+|Model|Change in weak K₂|Change in weak K₃|Decision at ±1% in both|
+|---|---:|---:|---|
+|Both at $\sqrt{vU}$, v=246.22 GeV|−2.318%|+36.664%|Fails|
+|Linked $m_W=\sqrt{vU}, m_G=\sqrt{m_W U}$|−2.326%|+0.915%|Fails|
+|Two free masses|0 by fit|0 by fit|No held-out gauge coordinate|
+|Independent kinetic offsets in the SM|0 by fit|0 by fit|Same cost in continuous corrections|
+
+The linked rule gives $\sin^2\theta_W=.22996$ at the top scale in these conventions. A ±.0009 αs input change moves its color error to +.218% through +1.616%. Top endpoints give +.586% to +1.245%. Halving or doubling U changes the color error to +16.59% or −14.88%. The four ±1% UV matching corners miss too. A **chosen** intermediate correction can repair a gap. There is no uniform exclusion with arbitrary matching terms. A single exponential or rational profile barely changes the linked forecast. The SM, sterile, single W, single G, Dirac Q and full vectorlike family show large high-scale residuals at the data. The bounded shooting box in log K ratios [−.55,2]×[−.75,2] finds no root for those six cases. A failed numerical search cannot prove nonexistence.
+
+### Why a common mass fails at every scale
+
+Use $P(K)=K_1/2-3K_2/2+K_3$. At common mass $P(K(U))=0$ for **any** common trace weight. For split masses use the flat UV trace. From weak data evolved with SM one-loop terms $P_0=-.40189088$. Above W or G denote occupancy by w,o respectively. The exact expression within the truncation is
+
+$$P(K(U))=P_0+4L\log(m_G/m_W)-2L^2\int[1.74g_1^2-(2.9+32w)g_2^2+(-39.6+48o)g_3^2-.6y_t^2]dt.$$
+
+Assume an existing trajectory with $0\le y_t^2\le4\pi$. Starting with $g_i^2\le(1,.5,1.5)$, the upper beta brackets for groups 2 and 3 are at most −1.62763 and −4.76981 even for independent threshold activations. Integrating the first bracket gives $K_1\ge2.60475$. These strict bounds prevent a first exit. Thus for each decreasing coupling, with d the corresponding positive bound magnitude, $\int g_i^2 dt \le \log(1+2LdT/K_i(0))/(2Ld)$ over $T=\log(U/M_t)$. Insert the unrounded [Arb bounds](bound.py) in the projection. The two-loop correction is at most .13800 at central data, .13875 in the ±1% K box. The initial projection can increase by at most .04312 in the box.
+
+Consequently exact matching requires $m_G/m_W>33,400$ at central inputs, **over 5,900** even in the box. This rules out equality throughout the interval, independently of the shooting algorithm. It assumes no UV offsets. With nonflat split profiles the target becomes $3C(f_G-f_W)$ and one must redo the bound. Balancing opposite fractional errors in the couplings g instead of K gives ±4.142% at log₁₀ mass 13.9913.
+
+### Wider inventory and sensitivity
+
+At one loop a common threshold gives $K^{SM}(U)=6C\mathbf1+T V$ with $V=Cf+4L\log(U/m)/3$. Enumerate all 329 nonempty multisets of size at most four from W,G and Dirac copies of Q,U,D,L,E. For the weak K tolerance, subtract the hypercharge equation and intersect the two admissible V intervals. Only GQQ passes this relaxed ray test. Its interval .22825–.23048 lies below the flat-profile minimum .41600, so **0 of 329** pass at flat weight and any common mass from 1 TeV through U. This enumeration is one-loop only. Different suppression at masses near U could reopen the ray.
+
+The two free masses at central inputs are $2.281701\,10^9$ and $1.045420\,10^{15}$ GeV, $C=.4406859$. At αs endpoints the latter moves from $8.68\,10^{14}$ to $1.26\,10^{15}$ GeV. One-loop masses are $1.16\,10^9,9.04\,10^{15}$ GeV. Matching corners span $3.05\,10^8$–$1.71\,10^{10}$ and $2.34\,10^{14}$–$4.69\,10^{15}$ GeV. See the [cutoff comparison](results.svg). The fitted high λ is −.00604 in the spectator truncation, so stability does not follow. [Interval integration](interval.py) uses Taylor terms through degree six, the seventh derivative coefficient over a box with .02 margin and a checked first-exit bound at every step. It encloses SM $K_3-K_1$ between 1.56 and 1.58 and both WG residual magnitudes below $10^{-6}$ at the rounded fit. It does not certify a root, observational input uncertainty or omitted corrections.
+
+## Continuum comparisons requested in #804
+
+The [1996 spectral action](https://arxiv.org/abs/hep-th/9606001) gives equal normalized gauge couplings and hence $\sin^2\theta_W=3/8$ at the boundary. The failure of the minimal SM crossing is established. [Neutrino mixing](https://arxiv.org/abs/hep-th/0610241) and [the 2012 singlet repair](https://arxiv.org/abs/1208.1030), eqs. 13–22, motivate the following comparison. For $n=y_\nu^2/y_t^2$, common g=.52, 
+$$3y_t^2+y_\nu^2=4g^2,\quad (\lambda_h,\lambda_{h\sigma},\lambda_\sigma)=4g^2((3+n^2)/(3+n)^2,2n/(3+n),2).$$
+With quartic convention $(\lambda_h h^4+2\lambda_{h\sigma}h^2\sigma^2+\lambda_\sigma\sigma^4)/4$, tree-level elimination subtracts $\lambda_{h\sigma}^2/\lambda_\sigma$ from $\lambda_h$ at the threshold. At the boundary the resulting sign would change at $n=\sqrt3$. Running to a lower threshold before matching matters.
+
+[Benchmark code](bench.py). Use weak proxies anchored to reference matching, adding $v\,\Delta y_t/\sqrt2$ to the top mass and $2v^2\Delta\lambda$ to squared Higgs mass. These are rough conversions, especially far from the anchor. With all three g=.52 at $10^{16}$–$10^{17}$ GeV the two endpoint top-only downward runs give Higgs 182.7 and 196.3, top 188.2 and 208.8 GeV and wrong low gauge couplings. If the measured gauge trajectory is restored separately, a heavy neutrino at U=$10^{17}$ with n=2 and no portal gives Higgs 169.62–170.13 and top 182.43–183.53 at αs endpoints. This illustrates the historical 160–180 GeV problem, with an explicit flavor choice. [0380's](../LAW-0380/running.md) 127.78 and 131.93 GeV used different zero-quartic conditions.
+
+With the portal, use two-loop SM plus one-loop new terms, one heavy neutrino and singlet removed together. At $10^4$ GeV threshold and U=$10^{16}$, fitting n=2.072335 to 125.13 gives Higgs 124.75–125.51, top 173.03–174.10 GeV across αs endpoints. The central top overshoots. A simple seesaw $m_\nu\simeq y_\nu^2v^2/(2M_R)$ with order-one Yukawa at that low threshold gives GeV-scale mass and fails. At $10^{14}$ GeV and the same U the top proxy rises to 179.03 at fitted n=2.06158. There is no joint flavor fit or demonstrated precision repair. The neutral singlet alone cannot eliminate the gauge gap. A field with a vacuum expectation value and mixing is not automatically stable dark matter.
+
+**Pati–Salam.** Use [Chamseddine, Connes and van Suijlekom](https://arxiv.org/abs/1507.08161), composite case (29), with complex $(2,2,1),(2,1,4)$ in R,L,4 order. Match $K_R=(5K_1-2K_3)/3,K_L=K_2,K_4=K_3$. Running slopes in our b convention are $(-7/3,-3,-31/3)$. Fit both scales to equality. One loop gives $4.60\,10^{13}$ and $2.46\,10^{15}$ GeV, near their $4.25\,10^{13},2.5\,10^{15}$. Two-loop SM plus two-loop gauge and matter terms above breaking gives $4.08\,10^{13},1.25\,10^{15}$, ranging over $3.97$–$4.20\,10^{13}$ and $1.17$–$1.35\,10^{15}$ at top and αs corners. The [log](bench.log) includes the mixed-order check. Heavy Yukawa contributions above breaking, scalar running and finite matching remain open. Crossing uses the gauge data. Neither fermion masses, proton lifetime nor a stable relic follows from this calculation. A complete two-loop singlet or Pati–Salam precision spectrum remains uncomputed.
