@@ -80,7 +80,7 @@ theorem normCov (f g h n j : ℝ) (hf : f≠0) (hg : g≠0)
   field_simp
   linear_combination (h-f*g)*hn
 theorem inverse (f g : ℝ) (hf : f≠0) (hg : g≠0) :
-    f/(f*g)-1=1/g-1 := by field_simp
+    f/(f*g)-1=1/g-1 := by field_simp; ring
 theorem rareCost (n a j : ℝ) (hn : 0<n) (h : 2*n*j^2=a^2)
     (k : j^2≤1) : a^2≤2*n := by
   nlinarith [mul_le_mul_of_nonneg_left k hn.le]
@@ -92,23 +92,23 @@ theorem collision (a b c : ℝ) :
     (a+b+c)^2-(a^2+b^2+c^2)=2*(a*b+a*c+b*c) := by ring
 theorem exchange (v m a x : ℝ) (ha : a≠0) :
     v+x+(m-a*x)/a=v+m/a := by field_simp; ring
-theorem terminal (v m a b c x y z t : ℝ) (ht : t≠0) (h : x+y+z=0) :
+theorem terminal (v m a b c x y z t : ℝ) (h : x+y+z=0) :
     v+x+y+z+(m-a*x-b*y-c*z)/t-(v+m/t)= -(a*x+b*y+c*z)/t := by
   rw [show v+x+y+z=v by linarith]
   ring
 theorem eventPair (a b x : ℝ) : (a+x)+(b-x)=a+b := by ring
 theorem half (a b c d : ℝ) :
     (a+b)+(a+c)+(a+d)=(a+b+c+d)+2*a := by ring
-theorem parity (a b c d : ℝ) :
+theorem parity (a b c : ℝ) :
     (a+b)+(a+c)+(b+c)=2*(a+b+c) := by ring
 theorem conjugate (s a b c : ℝ) :
     (s+2*a*b*c)+(s-2*a*b*c)=2*s := by ring
 theorem commonGain (p q r g : ℝ) (hg : g≠0) (hr : r≠0) :
-    (g*p-g*q)/(g*r)=(p-q)/r := by field_simp
+    (g*p-g*q)/(g*r)=(p-q)/r := by field_simp; ring
 theorem dilation (f x y : ℝ) :
     (f*x)^2-(f*y)^2=f^2*(x^2-y^2) := by ring
 theorem countScale (n a b : ℝ) (hb : b≠0) :
-    n/b^4*(a*b)^4=n*a^4 := by field_simp
+    n/b^4*(a*b)^4=n*a^4 := by field_simp; ring
 end L378
 #print axioms L378.rotate
 #print axioms L378.cyclic
@@ -152,3 +152,61 @@ end L378
 #print axioms L378.slope
 #print axioms L378.endLength
 #print axioms L378.simpson
+
+namespace L378
+-- Current integrated on directed edges. Reachability from a reference vertex
+-- is supplied. Summation uses no time stamps.
+variable {I : Type} (E : I → I → Prop) (w : I → I → ℝ) (r : I)
+inductive PathSum : I → ℝ → Prop where
+  | start : PathSum r 0
+  | step {i j : I} {s : ℝ} : PathSum i s → E i j → PathSum j (s+w i j)
+
+theorem integral (f : I → ℝ) (grad : ∀ i j, E i j → w i j=f j-f i)
+    (i : I) (s : ℝ) (path : PathSum E w r i s) : s=f i-f r := by
+  induction path with
+  | start => ring
+  | step _ h ih => rw [ih,grad _ _ h]; ring
+
+theorem pathIff (reach : ∀ i, ∃ s, PathSum E w r i s) :
+    (∀ i s t, PathSum E w r i s → PathSum E w r i t → s=t) ↔
+    (∃ f : I → ℝ, ∀ i j, E i j → w i j=f j-f i) := by
+  constructor
+  · intro same
+    choose f hf using reach
+    refine ⟨f, ?_⟩
+    intro i j h
+    have a := same j _ _ (PathSum.step (hf i) h) (hf j)
+    linarith
+  · rintro ⟨f,h⟩ i s t u v
+    exact (integral E w r f h i s u).trans (integral E w r f h i t v).symm
+
+theorem freeConstant (f : I → ℝ) (a : ℝ) (i j : I) :
+    (f j+a)-(f i+a)=f j-f i := by ring
+theorem bianchi (dR dT g J : ℝ) (traceFreeDiv : dR/2-dR/4=g*(J-dT/4)) :
+    (dR+g*dT)/4=g*J := by linarith
+theorem totalStress (dL J g : ℝ) (h : dL=g*J) : g*J-dL=0 := by linarith
+theorem sign (q g j l : ℝ) (hg : 0<g) (hq : 0≤q) (a : j= -q)
+    (b : l=g*j) : l≤0 := by
+  rw [b,a]
+  exact mul_nonpos_of_nonneg_of_nonpos hg.le (neg_nonpos.mpr hq)
+theorem sourceSign (s : Finset ℕ) (q dt : ℕ → ℝ) (h : ∀ i ∈ s,0≤q i)
+    (k : ∀ i ∈ s,0≤dt i) : (∑ i ∈ s,-q i*dt i)≤0 := by
+  exact sum_nonpos (fun i hi => mul_nonpos_of_nonpos_of_nonneg (neg_nonpos.mpr (h i hi)) (k i hi))
+theorem kick (p k m : ℝ) :
+    ((p+k)^2/(2*m)+(p-k)^2/(2*m))/2-p^2/(2*m)=k^2/(2*m) := by ring
+theorem commutes {R : Type} [Ring R] (a b : R) (h : a*b=b*a) : a*(a*b-b*a)-(a*b-b*a)*a=0 := by rw [h,sub_self,mul_zero,zero_mul,sub_self]
+theorem pinMoment (n m a f : ℝ) :
+    n*a^2*f*(1-f)+m^2*f^2=n*a^2*f+f^2*(m^2-n*a^2) := by ring
+theorem mixedPower (p a b x y : ℝ) : p*(a*x+b*y)=a*(p*x)+b*(p*y) := by ring
+end L378
+#print axioms L378.integral
+#print axioms L378.pathIff
+#print axioms L378.freeConstant
+#print axioms L378.bianchi
+#print axioms L378.totalStress
+#print axioms L378.sign
+#print axioms L378.sourceSign
+#print axioms L378.kick
+#print axioms L378.commutes
+#print axioms L378.pinMoment
+#print axioms L378.mixedPower
