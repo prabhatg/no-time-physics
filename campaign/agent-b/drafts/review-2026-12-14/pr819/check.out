@@ -1,0 +1,8 @@
+1 original BD: f(x) = x[G(x) - l] at x = 1e-4, 0.1, 1, 10, 100: ['1.00032', '1.06775', '1.16928', '0.836545', '0.150695']
+1 degree five: f(x) = x[G(x) - l] at x = 1e-4, 0.1, 1, 10, 100: ['1.00035', '1.07413', '1.19093', '0.885058', '0.16985']
+1 f falls from 1 to 0; a positive spectrum would make it nondecreasing, so negative weight is forced (sum rule 0 = 1 + integral of rho)
+2 u = 0.3: total mass after scaling -1.0 vs before -1.0
+2 u = 2: total mass after scaling -1.0 vs before -1.0
+2 u = 7: total mass after scaling -1.0 vs before -1.0
+3 one real scalar at full temperature: Delta N_eff = 0.5714, pull (3.044 + Delta - 2.99)/0.17 = 3.68 sigma
+3 one real scalar at half temperature: Delta N_eff = 0.03571, pull (3.044 + Delta - 2.99)/0.17 = 0.528 sigma
