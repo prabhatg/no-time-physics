@@ -200,7 +200,29 @@ theorem mirror (k t r h m n : ℝ) (hm : m≠0) (hn : n≠0) (hr : r=m/n) :
     h*k^2*t/(2*m)=(h*k/n)*k*t/(2*r) := by
   rw [hr]
   field_simp
-  <;> ring
+  <;> ring_nf <;> simp
+-- Exploratory single trace extension. Indices multiplied by ten.
+def I1 (q u d l e : ℝ) := q+8*u+2*d+3*l+6*e
+def I3 (q u d : ℝ) := 10*q+5*u+5*d
+theorem anomalySum (q u d l e : ℝ) :
+    I3 q u d-I1 q u d l e =
+    -(2*q-u-d)+8*(q-2*u+d)+9*(q-l)-6*(q-2*u+d-l+e) := by
+  unfold I1 I3
+  ring
+theorem commonTrace (q u d l e : ℝ)
+    (a : 2*q-u-d=0) (b : q-2*u+d=0) (c : q-l=0) (f : q-2*u+d-l+e=0) :
+    q=u ∧ u=d ∧ d=l ∧ l=e := by
+  refine ⟨?_,?_,?_,?_⟩ <;> linarith
+theorem positiveHiggs (q u d l e h : ℝ)
+    (a : 2*q-u-d=0) (b : q-2*u+d=0) (c : q-l=0) (f : q-2*u+d-l+e=0)
+    (p : 0≤h) : I3 q u d ≤ I1 q u d l e+3*h := by
+  have he := anomalySum q u d l e
+  linarith
+theorem defectBound (a b c d r : ℝ) (p : |a|≤r) (q : |b|≤r) (s : |c|≤r) (t : |d|≤r) :
+    | -a+8*b+9*c-6*d | ≤ 24*r := by
+  simp only [abs_le] at *
+  constructor <;> linarith
+theorem missing (i j k d : ℝ) (p : i≤j) (h : k=i+d) : k-j≤d := by linarith
 end L380
 #print axioms L380.scale
 #print axioms L380.action
@@ -270,3 +292,8 @@ end L380
 #print axioms L380.chain
 #print axioms L380.shiftPivot
 #print axioms L380.mirror
+#print axioms L380.anomalySum
+#print axioms L380.commonTrace
+#print axioms L380.positiveHiggs
+#print axioms L380.defectBound
+#print axioms L380.missing
