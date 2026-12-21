@@ -646,3 +646,13 @@ At LAW-0320 the nonlocal length proposed in #681 was uncalibrated. LAW-0321 sets
 * [Finite layers](studies/LAW-0384/selection.md). H=.83457619, .60633062 and 1 for direct radiation, matter and de Sitter profiles independently of normalized finite degree. The equation-first class fails instability checks for all normalized real degrees ≤4. Degree ≥5 unresolved. No Einstein coefficient selected.
 * [DESI](studies/LAW-0384/survey.md). Primary 36-test probability .082128 does not reject at .05. The narrower six-origin check rejects with .02238. A q≥1/2 throughout history fails within the Gaussian likelihood. No experimental detection of causal-set effects.
 * [Matter](studies/LAW-0384/physics.md). Reversal copies the scalar impulse, but normalized momentum changes from −.5 to .25 in the proposed analog. [Next](LAW-0384-handoff.md). Test the full two-parameter degree-five family, curvature and calibration rivals.
+
+## LAW-0385 · A forecast fails and a quantum obstruction survives
+
+[Protocol](studies/LAW-0385/protocol.md) · [Theorems](studies/LAW-0385/theorems.md) · [Inputs](studies/LAW-0385/parameters.md)
+
+* The prediction of an empty degree-five family failed. [The minimum degree is five](studies/LAW-0385/selection.md). Every survivor changes spectral sign. An additive nonnegative mass cannot create a growing flat mean mode for (.02,.03). Test a specified positive observable and demand that it retain some trace of the layer dynamics.
+* [Clock and ruler](studies/LAW-0385/clocks.md). Both analytic rate predictions survive. High-dose gap medians 1.88% and 6.37%, span-ratio medians 1.28% and 2.19%. The singular-start raw impulse forecasts pass. Radiation passes the corrected gate at three higher doses, matter fails at every dose. The ideal smoothing control predicts .95306 in matter. No change to the DESI result or inferred vacuum physics.
+* [Clock experiment](studies/LAW-0385/experiment.md). Integrated later-to-earlier tick ratios 7/5 and 37/19 against 1 with the fixed material standard. Drifting frequency can evade. The oscillator control reproduces momenta −.50 and +.25.
+* [Published force test](studies/LAW-0385/experiment.md). Both signed and absolute contours permit the chosen point under the two interpolations. An attractive upper limit below 1/3 at 52.300 μm rejects the fixed unscreened candidate. The positive limit would need to tighten about 23–24%. No detection.
+* [Decision for LAW-0386](LAW-0385-handoff.md). Prioritize the spectral obstruction, retain the zero-start matter challenge and require a held-out prediction.
