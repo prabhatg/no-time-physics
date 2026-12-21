@@ -730,3 +730,13 @@ Since LAW-0350 the classification ledger records 223 applications of established
 * [Planck VI](https://arxiv.org/abs/1807.06209) CMB plus BAO marginal, N_eff = 2.99 ± .17. Compare 3.046 + 4r⁴/7 at r = 1 and .5, one scalar-equivalent relativistic energy, two-sided 1.96 gate. No BBN product. Relative likelihood of a weight law requires an independent population model. The z = 2 test compares only the two frozen alternatives of 0386.
 * Seed 387, 32 trials per host and budget, half of N for pair calibration. N = 2²⁴ or 2²⁸, J = 8192 or 32768. No true redshift supplied. Additional conditional-binomial replication uses 100,000 preparations per record exposure and host for matter and the non-power stress test. Shot choices share records. Missing outcomes fail.
 * Counts in table order 3,3,1,0,0,3,1,0,1,1,1. They are test-specific. Shared inputs overlap. No dimensionless coupling removed.
+
+## LAW-0388 · Fixed base, moving cone and the repulsive contour
+
+[Prediction freeze](https://github.com/prabhatg/no-time-physics/commit/833f5bda43518aa30ca248952eecc6f449100ef4) · [Theorem ledger](studies/LAW-0388/theorems.md) · [Parameter ledger](studies/LAW-0388/parameters.md) · [Review report](LAW-0388-handoff.md)
+
+* Fix the four-dimensional Poisson pair law, endpoint quadrature, finite local expected absolute weight, common base b and all compact probes. The fixed-base mean has no null-cone measure. Compare with moving density r and pr at fixed p, both growing without bound. Marked lines change the pair law.
+* Five keeps coefficients .02 and .03. The parallel diagnostic gives equal massless and five components. The exploratory boundary field has one internal ratio a=.5, a half-infinite free chain and shared L, normalized to residue one. It matches the +1/3 pole at short and long distance coefficients.
+* Lee Table 11.4, negative signed contour for α=−1, one range at a time. Discrete uniform prior on 20,22,25,28,32 μm. The absolute torque envelope uses 95 runs, a gain bound and residual budget. Separately compare ratios of 120th harmonics 6373/6276 over 25,50,100,200,400 μm assuming coaxial annuli. No independent likelihood product.
+* Matter seed 388, counts and pulse only, split in half for order calibration. N=2²⁸ and 2³⁰ with 32,768 and 131,072 shots. Age .5 vs .6 and .8 comoving separation in the generative distance test. The exposure and host class matter.
+* Rows 3,3,1,0,0,3,1,0,1,1,1 for the named comparisons. Replacing the band ratio with a cone strength changes no count. A spring-only variant substitutes one ratio and an internal space. No elimination of a fundamental measured constant.
