@@ -57,7 +57,6 @@ theorem rival (k d : ℝ) (hk : 0 < k) (hd : 0 < d) :
     1/k - 1/(k+d) = d/(k*(k+d)) := by
   have hp : 0 < k+d := by linarith
   field_simp
-  <;> ring
 
 theorem shot (q n : ℝ) (hq : 0 < q) (hu : q < 1) (hn : 0 < n) :
     0 < (1-q)/(n*q) := div_pos (by linarith) (mul_pos hn hq)
@@ -74,4 +73,19 @@ theorem shot (q n : ℝ) (hq : 0 < q) (hu : q < 1) (hn : 0 < n) :
 #print axioms veto
 #print axioms rival
 #print axioms shot
+
+theorem finiteSpectralTest (w : ι → ℝ) :
+    (∀ i, 0 ≤ w i) ↔ (∀ f : ι → ℝ, 0 ≤ ∑ i, w i * (f i)^2) := by
+  classical
+  constructor
+  · exact fun hw f => testSquare w f hw
+  · intro h j
+    have hj := h (fun i => if i = j then 1 else 0)
+    rw [Finset.sum_eq_single j] at hj
+    · simpa using hj
+    · intro i _ hij
+      simp [hij]
+    · simp
+
+#print axioms finiteSpectralTest
 end L387
