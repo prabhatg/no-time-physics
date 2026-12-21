@@ -1,0 +1,25 @@
+rank 4 first determinant -1/192
+D2 [4, -156, 944, -2072, 1920, -640]
+anchor times 100 [108, -1292, 4168, -6696, 5632, -1920]
+IR-degree-0 unsat 
+IR-degree-1 unsat 
+IR-degree-2 unsat 
+IR-degree-3 sat w0=1 w1=-9 w2=16 w3=-8 w4=0 w5=0
+IR-degree-4 sat w0=31/32 w1=-269/32 w2=223/16 w3=-11/2 w4=-1 w5=0
+IR-degree-5 sat w0=20/41 w1=0 w2=-475/41 w3=695/41 w4=0 w5=-240/41
+complete unsat 
+converse unsat 
+anchor sat a=1/50 b=3/100 w0=27/25 w1=-323/25 w2=1042/25 w3=-1674/25 w4=1408/25 w5=-96/5
+box-slope unsat 
+degree-four-intersection unsat 
+missing-projective-face unsat 
+lip-positive-direction unsat 
+KL-positive unsat 
+lens-injective unsat 
+singular-clock unsat 
+copy sat a=1 b=2 r=1 s=1/16
+two-epochs unsat 
+drift sat a=1 b=2 r=1 s=1/2
+signed-exclusion unsat 
+absolute-monotone-rival sat x=3/10
+summary {'unsat': 14, 'sat': 7}
