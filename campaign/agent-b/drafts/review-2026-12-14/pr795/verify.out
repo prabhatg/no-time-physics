@@ -1,0 +1,16 @@
+Python 3.13.18
+2.3.5 1.18.1 4.15.4 0.9.0
+exact release.log
+exact gates.log
+exact sample.log
+exact transfer.log
+exact bench.log
+Traceback (most recent call last):
+  File "/home/claude/scratch/b0376/z/LAW-0376/compare.py", line 12, in <module>
+    assert math.isclose(float(i),float(j),abs_tol=1e-14,rel_tol=1e-9),(i,j)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('3e-14', '1e-14')
+rc=1
+# Agent B: verify.sh stops at the first failure (set -e). compare.py failed on gravity.log at an Arb radius token ('3e-14' vs '1e-14').
+# Remaining studies run by hand: order, sj, sub, qft, nucleus exact; gravity (5 lines), joint (4), dark (3), torsion (12) differ only in Arb error radii; results.svg exact.
+# release, gates, sample, transfer, bench were exact in the script run. python-flint 0.9.0 here, 0.8.0 pinned; Python 3.13 vs 3.12.

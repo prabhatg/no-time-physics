@@ -1,0 +1,10 @@
+1 grounded caps: [5 - 2*sqrt(2), 3 - 2*sqrt(2), 3 - 2*sqrt(2), 5 - 2*sqrt(2)]
+1 eigenvalues: [1, 3, 7, 9] (Chebyshev extrema of [1,9], d=3: 1,3,7,9)
+1 P = 65/189  r = 16/65  delta = 1/T3(5/4) = 16/65  saturated: True
+2 s=1 normalized target 0.07269231  weighted V (1 pC, 1 nF): 25.000 uV  rival (inner conductances doubled): 15.810 uV
+2 s=4 normalized target 0.00929532  weighted V (1 pC, 1 nF): 3.197 uV  rival (inner conductances doubled): 1.384 uV
+2 C_s r at s=1: 189/2600 = 0.0726923076923077
+2 thermal rms at 300 K: 1.1935 uV
+3 max |r|/delta over 20000 random tridiagonal [1,9] matrices: 0.990699 (bound says <= 1)
+4 released transfer of the Gaussian look-alike: -9/385 (A: -9/385; true frozen-label transfer 0)
+4 excess kurtosis: -9/1352 ; samples for 5 standard errors with var 24/N: 1.35e+07
