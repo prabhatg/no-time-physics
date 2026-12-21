@@ -213,7 +213,7 @@ theorem coverFails (a p : ℝ) (ha : 0 < a) (hp : p < 1) :
     p*a < a := by nlinarith
 
 theorem threeChain (p e : ℝ) (hp : p ≠ 0) :
-    (1-p)*1 + p*(1-9*e/p) = 1-9*e := by field_simp; ring
+    (1-p)*1 + p*(1-9*e/p) = 1-9*e := by field_simp
 
 theorem threeVar (p e : ℝ) (hp : p ≠ 0) :
     (1-p)*(1-(1-9*e))^2 + p*((1-9*e/p)-(1-9*e))^2 =
@@ -238,6 +238,17 @@ theorem ratioPower (x u : ℝ) : -4*(x+u/40) = -4*x-u/10 := by ring
 theorem aggregate (a b d : ℝ) (e : d = a+b) :
     d^2-a^2-b^2=2*a*b := by rw [e]; ring
 end Thinning
+theorem pairDilemma (p a : ℝ) (hp : p < 1) (ha : 0 < a) :
+    p*a-a < 0 := by nlinarith
+
+theorem liftNormalization (p e x : ℝ) (hp : p ≠ 0) (he : e ≠ 0) :
+    ((x/e^2)/p^2) = x/(p*e)^2 := by field_simp <;> ring
+
+theorem weightDiag (p x : ℝ) (hp : p ≠ 0) :
+    p*x/p^2=x/p := by field_simp <;> ring
+
+theorem weightedPositive (p x : ℝ) (hx : 0 ≤ x) : 0 ≤ x / p^2 :=
+  div_nonneg hx (sq_nonneg p)
 end L382
 #print axioms L382.eliminate
 #print axioms L382.precision
@@ -297,3 +308,7 @@ end L382
 #print axioms L382.projectedSM
 #print axioms L382.ratioPower
 #print axioms L382.aggregate
+#print axioms L382.pairDilemma
+#print axioms L382.liftNormalization
+#print axioms L382.weightDiag
+#print axioms L382.weightedPositive
