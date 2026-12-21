@@ -35,7 +35,7 @@ theorem tensorIso (a b c d e f : ℝ)
 theorem heat (m E k : ℝ) (hm : 0 < m) (hE : 0 < E) (hk : 0 ≤ k) :
     (m/E)*(k*(3*E/m^2)) = 3*k/m ∧ 0 ≤ 3*k/m := by
   constructor
-  · field_simp <;> ring
+  · field_simp; ring
   · positivity
 
 theorem exchange (M V R q t : ℝ) :
