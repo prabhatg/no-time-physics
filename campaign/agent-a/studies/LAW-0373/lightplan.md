@@ -1,0 +1,14 @@
+# Resolved two-photon and scalar radiation forecast
+
+I received the 0372 preferred stress coupling and the proposed scalar parent with its two-photon operator. Before numerical checks I obtained an analytic amplitude for S at rest. Put M=1, t=2k1·q, b=2k2·q, s=1−t−b, q the emitted scalar. For the two aligned transverse bases I predict A=s(t+b)/(2tb)−s²/(t+b) divided by the coupling product. The two mixed bases vanish. The photon stress contact should cancel the difference of aligned amplitudes. The graviton Ward contraction of the matter insertion vanishes only with the contact at generic points.
+
+* Compare the closed form with direct full tensors on a deterministic grid t=10⁻⁶, .001, .03, .2, .51 and x=s/(1−t)=.1,.25,.5,.75,.9. Require relative or absolute scaled error below 10⁻⁸. Check both external electromagnetic Ward tests, internal current conservation, momentum, mass shells, the stress Ward identity and photon interchange to the same scaled tolerance. Confirm a missing-contact failure at t=.2, x=.5. For t=10⁻⁶ require t²Σ|A|² relative to the polarization sum at Born level within .001 of x² in relative error.
+* Integrate the exact rate over x from .25 to .75 and t from T to 2T with T=.01,.001,.0001,.00001. Use 20- and 40-node Gaussian quadrature on each axis. Require relative agreement within 10⁻⁹. Normalize by the collinear residue integral. At T≤.001 expect agreement with that residue to 3%. Double the contact by a separate gauge-invariant scalar operator and test sensitivity at finite T. Check the soft limit along t=b=10⁻⁵ to .001. No assumption of a finite inclusive total.
+
+## Projection extension after the first checks
+
+Current amplitude algebra suggests a finite-bin null for local contamination. Put u=t+b, y=min(t,b)/u, z=y(1−y). Select u=.25 to .75 and four y bins with edges .02,.05,.15,.30,.50. The signed coefficient w is piecewise constant in y. Require integrals of w times powers 0,1,2,4 of z equal 1,0,0,0. Use w z² per event. Predict weighted yield divided by twice the Born rate times g²M²/(16π²) equal ln(3)−3/4, where the division includes the full prefactor. Check arbitrary common contact functions at fixed u and opposite diagonal contributions proportional to z by exact moments. Confirm yield with and without a specified large contamination D(u)=7+u and d(u)=2−u using 32-node quadratures to 1e−10. Report the variance cost for the uncontaminated kernel and challenge with a shape outside the projected span.
+
+## Tensor extension
+
+After the scalar checks, a numerical tensor projection at 24 settings suggested a simple exact function of u with no y dependence. Check the four independent polarization pairs by a symbolic tensor reduction, verify both electromagnetic and stress Ward identities and compute the variance from untagged ordinary gravitational radiation. Treat this as exploratory.
