@@ -166,8 +166,8 @@ theorem thermalShift (p v u : ℝ) : v*(1-p)+p*u=v+(u-v)*p := by ring
 
 theorem quantumFloor (p v : ℝ) (hp : p < 1)
     (h : (1-p)/2 ≤ v*(1-p)) : 1/2 ≤ v := by
-  apply (mul_le_mul_iff_left₀ (show 0 < 1-p by linarith)).mp
-  nlinarith
+  by_contra! e
+  nlinarith [mul_pos (sub_pos.mpr e) (sub_pos.mpr hp)]
 
 theorem vacuumDark (p : ℝ) : (1-p)/2+p/2=1/2 := by ring
 
@@ -182,6 +182,62 @@ theorem uniformBath (a b u v : ℝ) :
     u*a*b-v*a*b=(u-v)*a*b := by ring
 
 theorem bareShift (v u q : ℝ) : (v+q)-(u+q)=v-u := by ring
+section Thinning
+variable {ι Ω : Type}
+def massless (C : ι → ι → ℝ) (i j : ι) := C i j / 2
+
+theorem masslessKept (C : ι → ι → ℝ) (k : Ω → ι) (a b : Ω) :
+    massless C (k a) (k b) = massless (fun i j => C (k i) (k j)) a b := rfl
+
+theorem keepProduct (s : Finset ι) (p : ℝ) :
+    (∏ _i ∈ s, p) = p^s.card := by simp
+
+theorem chainCount (paths : Finset ι) (outcomes : Finset Ω)
+    (w : Ω → ℝ) (kept : ι → Ω → ℝ) (p : ℝ) (k : ℕ)
+    (h : ∀ i ∈ paths, ∑ o ∈ outcomes, w o * kept i o = p^k) :
+    (∑ o ∈ outcomes, w o * (∑ i ∈ paths, kept i o)) =
+      (paths.card : ℝ)*p^k := by
+  simp_rw [Finset.mul_sum]
+  rw [Finset.sum_comm]
+  calc
+    _ = ∑ _i ∈ paths, p^k := sum_congr rfl h
+    _ = _ := by simp
+
+theorem inversePath (k : ℕ) (p e r : ℝ) (hp : p ≠ 0) :
+    p^k * ((p*r)*(e/p)^(k+1)) = r*e^(k+1) := by
+  rw [div_pow,pow_succ p k]
+  field_simp
+  <;> ring
+
+theorem coverFails (a p : ℝ) (ha : 0 < a) (hp : p < 1) :
+    p*a < a := by nlinarith
+
+theorem threeChain (p e : ℝ) (hp : p ≠ 0) :
+    (1-p)*1 + p*(1-9*e/p) = 1-9*e := by field_simp; ring
+
+theorem threeVar (p e : ℝ) (hp : p ≠ 0) :
+    (1-p)*(1-(1-9*e))^2 + p*((1-9*e/p)-(1-9*e))^2 =
+    81*e^2*(1-p)/p := by field_simp; ring
+
+theorem chaosFactor (k : ℕ) (r e : ℝ) :
+    (e^k)^2*r^k = e^k*(e*r)^k := by rw [mul_pow]; ring
+
+theorem stability (e : ℝ) (he : 0 ≤ e) (h : e ≤ 1) (k : ℕ) :
+    e^(k+1) ≤ e := by
+  rw [pow_succ]
+  have ep : e^k ≤ 1 := pow_le_one₀ he h
+  nlinarith
+
+theorem mixing (a b t : ℝ) :
+    t*a^2 + (1-t)*b^2 - (t*a+(1-t)*b)^2 = t*(1-t)*(a-b)^2 := by ring
+
+theorem projectedSM : (41:ℝ)/20-3*(-19/6)/2-7= -1/5 := by norm_num
+
+theorem ratioPower (x u : ℝ) : -4*(x+u/40) = -4*x-u/10 := by ring
+
+theorem aggregate (a b d : ℝ) (e : d = a+b) :
+    d^2-a^2-b^2=2*a*b := by rw [e]; ring
+end Thinning
 end L382
 #print axioms L382.eliminate
 #print axioms L382.precision
@@ -228,3 +284,16 @@ end L382
 #print axioms L382.invariantPhase
 #print axioms L382.uniformBath
 #print axioms L382.bareShift
+#print axioms L382.masslessKept
+#print axioms L382.keepProduct
+#print axioms L382.chainCount
+#print axioms L382.inversePath
+#print axioms L382.coverFails
+#print axioms L382.threeChain
+#print axioms L382.threeVar
+#print axioms L382.chaosFactor
+#print axioms L382.stability
+#print axioms L382.mixing
+#print axioms L382.projectedSM
+#print axioms L382.ratioPower
+#print axioms L382.aggregate
