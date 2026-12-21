@@ -1,0 +1,11 @@
+# Everpresent Λ pre-score forecast
+
+Read LAW-0331 and 0332 cosmology, 0350 data, 0354 Ward audit, 0358 theorem ledger and the review on #791. Test the specific proposal that the varying vacuum energy history is the energy of the same canonical scalar that changes matter masses, with no other exchange and constant Einstein scale. Expect a bound on total positive variation by completing the square in the continuity equation, independent of scalar potential. Expect the unsmoothed Brownian density in past four-volume to fail, even with a smooth mean added. A stiff hidden reservoir or extra source will be outside the claim.
+
+Use Arb. Test a late interval within 0≤z≤1 on which H²/H₀²≤4 and the inverse past-cone volume relative to today visits [1,2]. Set absolute charge-weighted trace fraction before multiplying by d to .28 or 1. Use d=10⁻⁶, 2.44×10⁻⁶, 10⁻³ and amplitudes .7, .01 or 10⁻¹² in present critical units, all declared examples. Check 16, 64 and 256 independent increments, upper bounds on the joint event including the assumed geometric envelope, and minimum coupling for an upward .01 step. Expect probability below 10⁻¹⁶ at 64 for the first two amplitudes and charges at d≤2.44×10⁻⁶. Compare exact Brownian and finite-resolution readings without claiming data. Check whether the geometric example is consistent with a flat Ωm=.315 reference by bounding the ratio of light-cone volumes at z=1 if feasible.
+
+Test exact silent mark thinning on nested cells, using intensity factors 2 and 100 and symmetric signed marks. Expect identical action laws and different total count histories, and full distinction by fourth cumulants for rescaled non-silent marks. Verify a coupling change can also survive identical expansion and active-record histories in an explicit restricted sector. Keep the earlier pure-walk rejection in force. No refit, no prediction of unknown dark charges. Record current cosmology literature and failure modes.
+
+## Additional check after the exact matching calculation
+
+Noisy reported values do not match exact histories. For A=.01, n=64, trace bound 1 and d=2.44×10⁻⁶, allow a uniform absolute energy-density mismatch of 10⁻⁴ or 10⁻³ of the reference critical density. Test how much this weakens the necessary bound and where that particular upper bound reaches 5%. Use each increment separately for a conservative analytic ceiling.

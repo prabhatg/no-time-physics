@@ -1,0 +1,48 @@
+charges [Q,E] rows Be Si Ti Pt
+[[0.281169755 0.000718014]
+ [0.285315489 0.001918231]
+ [0.2867609   0.002275117]
+ [0.28896203  0.004277748]]
+m [eV] = 0.00019732698
+max z_body/(4pi R) for 1 ug, R=0.05 mm = 8.3735636e-07
+mR=0.05
+r/mm=0.5 H=7219.81577
+spectral, Euclidean, analytic F 0.60190723 0.60190723 0.60190723
+spectral, fd, analytic G 2.22674613 2.22674613 2.22674613
+minor rows 1,2 7.57098997e-05
+minor rows 1,3 -0.0294539039
+matrix, rows Be-Ti, Ti-Pt, fine/optical. Columns Si,Pt. Divide normalized observables by 2d^2.
+[[-0.049470561 -0.108555079]
+ [-0.062330135 -0.138303721]
+ [16.671956599 37.179272717]]
+held-out prediction -0.136773318 actual -0.138303721 fractional error 0.0110655237
+r/mm=1 H=1804.95394
+spectral, Euclidean, analytic F 0.279731764 0.279731764 0.279731764
+spectral, fd, analytic G 1.29477078 1.29477078 1.29477078
+minor rows 1,2 8.90033513e-06
+minor rows 1,3 -0.00276749339
+matrix, rows Be-Ti, Ti-Pt, fine/optical. Columns Si,Pt. Divide normalized observables by 2d^2.
+[[-0.008154063 -0.016755235]
+ [-0.00943968  -0.020488484]
+ [ 1.937040954  4.319695381]]
+held-out prediction -0.0193969628 actual -0.0204884843 fractional error 0.0532748752
+frozen test >1 percent: True
+1 ug true differential acceleration [m/s^2] -2.73565246e-27
+1 ug Pt ideal clock fractional shift -6.41745467e-45
+r/mm=2 H=451.238486
+spectral, Euclidean, analytic F 0.0499339955 0.0499339955 0.0499339955
+spectral, fd, analytic G 0.328356804 0.328356804 0.328356804
+minor rows 1,2 3.11383987e-07
+minor rows 1,3 -6.81518914e-05
+matrix, rows Be-Ti, Ti-Pt, fine/optical. Columns Si,Pt. Divide normalized observables by 2d^2.
+[[-0.001090235 -0.001642881]
+ [-0.000824164 -0.001527549]
+ [ 0.0864437    0.192773648]]
+held-out prediction -0.00124193708 actual -0.00152754885 fractional error 0.186973901
+All analytic controls pass.
+post-plan: single-scale exponential continuation (density cross derivative)
+normalized minor=1.142199e-87 fractional deficit=2.07949621e-81
+post-plan: two thin shells, r=1/m, radii/r=.1,.25, aligned charges
+[[0.663208395 0.708390019]
+ [0.708390019 0.765255827]]
+defect det/(diagonal product) = 0.0112461057
