@@ -1,0 +1,32 @@
+# Theorem ledger, modular time and physical checks
+
+[Proofs](Work.lean) · [Lean transcript](Work.log) · [Response and Z3](response.py) · [Graph algebra](wires.py) · [Numerical targets](targets.log)
+
+|Statement|Status and boundary|
+|---|---|
+|Entropy derivative|Standard finite first law. L395.term and firstLaw prove the derivative on a positive differentiable eigenvalue list with zero trace derivative. The basis-independent trace argument and the rotating-support exception are in [gravity.md](gravity.md).|
+|Transfer criterion|L395.gaps proves equivalence between matching all diagonal gaps and an affine energy. L395.blind proves the zero response of constant sector expectations. The erasure property and two-port lower bound are analytic code consequences.|
+|Stationarity|L395.response solves the conditional response equation when η is nonzero. It assumes stationarity. L395.equalEnergy proves the criterion for the second difference to vanish. Neither asserts Einstein dynamics.|
+|Resource count|L395.patch verifies the integer cost of the forced herald. The all-syndrome correction, rival construction and hidden leg tests use finite-field linear algebra and [full cut enumeration](wires.log).|
+|Joint geometry|[Arb](balls.log) validates Taylor integration and quadratic forms at stated points. Evidence and optimizer convergence use independent numerical methods, without an interval proof of the prior integral.|
+
+No unknown solver results. Z3 checks ordered positive integer populations with equal energy spacing. Gibbs requires $n_1^2=n_0n_2$. No strictly decreasing solution has sum below seven. The witness (4,2,1) at seven passes while (3,2,1) at six fails. This finite arithmetic observation supplies no physical population count.
+
+## Clocks and statistical mechanics
+
+On an authorized pair the support state decodes to $\mathrm{diag}(p)\otimes I/3$. In the convention $O(\tau)=e^{iK\tau}Oe^{-iK\tau}$ the operator $|i\rangle\langle j|$ has phase $\exp[i\tau\log(p_j/p_i)]$. Absolute modular frequencies referenced to sector zero are .4054651081 and 1.098612289. Periods are 15.49624 and 5.71920 in modular units. The ratio 2.70951129 is irrational, since a rational relation would equate powers of 3 and 3/2, impossible by factorization. There is no common period. Finite phase resolution admits near returns by the pigeonhole principle.
+
+The state itself commutes with K. Its one-time expectations are stationary. Read a phase with a coherent preparation, Ramsey reference or two-time apparatus. Under the additional hypothesis $K=\beta H_{\rm phys}+cI$, a calibrated physical gap $\Delta E_{10}$ gives $\tau=t_{\rm lab}\Delta E_{10}/[\hbar\log(3/2)]$. The second physical gap must then be 2.70951129 times the first. Equal spacing gives 2, and both choices preserve the static reduced state if it need not be thermal in that Hamiltonian. Precision below .2365 in the frequency ratio separates the point predictions at 3σ ignoring calibration covariance. This is no determination of ℏ.
+
+An independent record clock [LAW-0389](../LAW-0389/README.md) supplied the counting rate and roughly inverse-square-root sampling error. Nothing couples these arrivals to τ here. Even a 1/√N phase error from N independent shots would establish a sampling law only. Hold the first phase and arrival ratio fixed and transfer to the second resonant transition, across several cycle counts with a documented unwrapping rule. The apparatus is external. On the flat support both frequencies vanish.
+
+For a declared modular Gibbs family $p_i(\lambda)=p_i^\lambda/\sum_j p_j^\lambda$, $H=\log Z+\lambda\langle K\rangle$ and $dH/d\lambda=-\lambda\,\mathrm{Var}(K)$. The maximally mixed ancilla adds $\log3$. This is an ensemble identity. A physical bath and thermalization rate are missing. At fixed p the response to a linear population transfer has curvature $-(1/p_0+1/p_j)$, namely −5 or −8. The positive finite gap between modular energy and entropy is a relative entropy, even when physical energy vanishes.
+
+## Transfer to other sectors
+
+* **Dark matter.** Inferring matter from the entropy change while observing only one-site stress would give an apparent missing source. A pair observable diagonal in s reproduces the signal without new particles. A local stress and a separately predicted common response in dynamics and lensing are needed to claim effective dark matter. No halo profile, cold abundance or new thermal species is predicted.
+* **QFT.** The successful 12 filter and a remote bounded observable commute on the physical tensor product. For a complete instrument $\sum_a F_a^\dagger B F_a=B$ follows from completeness and disjoint support. Conditioning on a herald changes correlations but cannot deliver a message before the flag. With two contractive reconstructions intertwining the entire code to norm error ε, the two ordered products give logical commutator norm at most $4\epsilon$ by telescoping. A heralded state error can be amplified by normalization at low success. No unequal-time relativistic cone has been derived.
+* **Gauge and charge.** Use opposite logical charges on the two branches and electric flux e. Gauss requires $q_L-e=q_R+e=0$ mod 3. The diagonal filter commutes with the constraints. It reweights flagged sectors without driving a charged transition. If the flux register is physically present it is part of the state, and tracing it changes coherence. The baseline entropy calculation uses the original ungauged algebra. Z3 excludes leakage and a single-unit shift keeping e fixed. Real charged dynamics needs the accompanying link and source shift.
+* **Particles.** The transfer spectrum reads eigenvalue ratios of a density matrix. The physical second level α is arbitrary after one calibration. A dynamical pole would require a generator with dispersion and a physical time unit. Neither the modular gaps nor the area coefficient identify a rest mass.
+* **Strong and nuclear.** Take $N^2-1$ independent copies per adjoint multiplicity. Capacity and simultaneous entropy variation both scale quadratically. Change α in each copy while holding the first physical gap fixed. The second ratio $\log3/\alpha$ changes at every N, including the limit. No color dynamics, confinement, binding energy or nuclear transition is derived.
+* **Merger area.** A positive fixed η preserves the sign of an independently inferred area difference in GW150914. A filter is not a merger. Conditioning can increase or decrease bridge entropy with fixed wire count. No new ringdown fit is claimed.
