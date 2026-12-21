@@ -1,0 +1,15 @@
+4096 mass s m z2 P1 P3 (continuum) [0.333 +/- 6.63e-4] [0.333 +/- 7.03e-4] [0.323 +/- 7.73e-4] [0.114 +/- 2.43e-4] [0.131 +/- 4.88e-4] [0.0238 +/- 9.43e-5]
+32768 mass s m z2 P1 P3 (continuum) [0.3333 +/- 7.46e-5] [0.3333 +/- 7.95e-5] [0.3226 +/- 7.95e-5] [0.1141 +/- 2.64e-5] [0.1307 +/- 4.14e-5] [0.02385 +/- 6.67e-6]
+z 1 G [1.1770429580498 +/- 4.18e-14] equal-weight pole [1.1666666666667 +/- 3.34e-14]
+z 2 G [0.61410973973775 +/- 1.53e-15] equal-weight pole [0.61111111111111 +/- 1.12e-15]
+truncation 4 zero 1.0039215686 next 0.542893219 G2 0.614110527154 P1 1.1314921678
+truncation 16 zero 1.0000000002 next 0.269214720 G2 0.614109739738 P1 1.1306795525
+truncation 128 zero 1.0000000000 next 0.250301181 G2 0.614109739738 P1 1.1306795447
+line p 1/7 weighted triples 2070
+line p 1/2 weighted triples 2070
+line p 3/4 weighted triples 2070
+events 8 blank 1.966624e-14 RSD 0.2748846
+events 4 blank 2.579877e-11 RSD 0.3736956
+events 2 blank 3.210963e-05 RSD 0.5796012
+composed transporter (-0-1j) rebuilt identity 1
+quartic log coefficients [0.000699154895 +/- 4.80e-13] [0.00179650634 +/- 4.10e-12]

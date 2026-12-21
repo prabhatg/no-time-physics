@@ -1,0 +1,26 @@
+from z3 import *
+def test(name,expect,*rules):
+    s=SolverFor("QF_NRA")
+    s.add(*rules)
+    res=s.check()
+    print(name,res,str(sorted((k.name(),str(s.model()[k])) for k in s.model())) if res==sat else '',sep='|')
+    assert res==expect
+x,y,t,w,p,a,d,r,h,m,j,b,u,v=Reals('x y t w p a d r h m j b u v')
+test('monotonicity',unsat,x>0,y>=x,t>=0,w>=0,w*x*(y+t)>w*y*(x+t))
+test('soft deficit',unsat,w>=0,x>0,t>=0,x+t+w*x<x+t)
+test('sharp link at empty interval',unsat,p>0,p<1,r>0,x*x==r,y*y==p*r,x==y)
+test('fixed smearing',unsat,r>0,p>0,p<=1,t>0,t<=p*r,r*x==r-t,p*r*y==p*r-t,x!=1-p+p*y)
+test('marked triple',unsat,h>0,p>0,p<=1,p*p*p*(h**3)!=((p*h)**3))
+# Half-open branch cut excluded by the separate analytic and Arb checks.
+test('stable sum denominator',unsat,x*x+y*y>0,u*u+v*v>0,x*u-y*v==0,x*v+y*u==0)
+test('parallel negative cut',unsat,d<0,a>=0,(1+a)*t==d,t>=0)
+test('real equation change',unsat,d<0,t>=0,t*((x+a)**2+d**2)==d)
+test('mixed absorption',unsat,d<0,u>0,v>0,d*u*v>=0)
+test('spring power',unsat,a>0,a<1,(x-a*y)**2+(t-a*x)**2<0)
+test('band strictly gapped',unsat,a>0,a<1,x>=(1-a)**2,x<=0)
+test('massless atom',unsat,a>0,a<1,1-a*a<=0)
+test('real pole off zero outside band',unsat,a>0,a<1,x!=0,(x+a*a-1)**2==(x+1+a*a)**2-4*a*a)
+test('squared threshold only',sat,a==1/2,x==0,(x+a*a-1)**2==(x+1+a*a)**2-4*a*a)
+test('composition rival',sat,x+y==2,x>0,y>0,x!=y)
+test('transport phase loss',sat,x*x==1,y*y==1,x*y!=1)
+test('contact shift',sat,x==1,y==2,x*y!=x)

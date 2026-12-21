@@ -1,0 +1,32 @@
+20 exclude False quadratic gain 2.436880 actual 2.650000 LR− 0.776297395 LR+ 1.25775823
+22 exclude False quadratic gain 2.381099 actual 2.580000 LR− 0.645985052 LR+ 1.44600919
+25 exclude False quadratic gain 2.295225 actual 2.490000 LR− 0.41374725 LR+ 1.88231048
+28 exclude True quadratic gain 2.237198 actual 2.400000 LR− 0.193272245 LR+ 2.4921404
+32 exclude True quadratic gain 2.122510 actual 2.280000 LR− 0.0351394303 LR+ 2.88547097
+50 exclude True quadratic gain 1.589020 actual 1.690000 LR− 2.37477374e-15 LR+ 1.21973696e-07
+prior -1 evidence 0.4128882743
+prior 0 evidence 1.0000000000
+prior 1 evidence 1.9927378526
+rounding 0 linear 27.109375 log 26.953341
+rounding -1 linear 27.094862 log 26.938779
+rounding 1 linear 27.123552 log 26.967595
+25+50 (-0.5, -0.5) deviance 20.3596394 23.8558953
+25+50 (-0.2, -0.2) deviance 5.5698720 6.1292729
+25+50 (0.5, -0.25) deviance 5.9630095 7.7111374
+check C [29.98493108 +/- 2.19e-9]
+broad q [1.451719948e-5 +/- 4.21e-15]
+6276 1.10 limit mm [26.37879123 +/- 3.90e-9]
+6276 1.20 limit mm [28.90378678 +/- 1.27e-10]
+6373 1.10 limit mm [18.14956747 +/- 1.10e-9]
+10 mm profile upper 1.0000000
+20 mm profile upper [3.9839780e-25 +/- 2.85e-34]
+30 mm profile upper [4.7498890e-171 +/- 2.02e-179]
+6373 1.20 limit mm [19.38035978 +/- 4.41e-9]
+annulus q [1.520601460e-7 +/- 2.63e-17]
+6276 1.10 limit mm [2.699735206 +/- 1.28e-10]
+6276 1.20 limit mm [2.958155667 +/- 2.93e-11]
+6373 1.10 limit mm [1.857515981 +/- 1.98e-10]
+1 mm profile upper 1.0000000
+2 mm profile upper [9.2096474e-19 +/- 2.62e-27]
+3 mm profile upper [4.1523083e-163 +/- 1.89e-171]
+6373 1.20 limit mm [1.983481318 +/- 9.76e-12]

@@ -1,0 +1,5 @@
+# Exploratory extension after the signed table and first force calculation
+
+A different temporal rule can carry many fields without spectral clipping. Test the moving-density direct link kernel on smooth source and receiver records, composing it with the internal nearest-neighbor spring form Σ|v(j+1) − a v(j)|² on j≥0. Read and drive only site zero. Freeze a=1/2 to match the +1/3 total short-distance strength of the 0386 pole control after IR normalization. Predict a stable atom at zero and a positive gapped band, lower point potential than the equal-strength s=1 control near R=0 if the mean mass exceeds one, higher sufficiently far out. Check z=2, compact-probe convergence, pole and cut. This adds internal dynamics, abandons exact fixed-base consistency and makes no claim of uniqueness. Report failed predictions unchanged.
+
+After inspecting Lee Appendix A, test run6373 with 0386's simultaneous threshold, gain and residual assumptions. Compare a general harmonic bound and an ideal coaxial annulus bound. Neither was part of the frozen primary table analysis.
