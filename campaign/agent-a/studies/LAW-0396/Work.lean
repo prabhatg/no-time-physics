@@ -45,6 +45,7 @@ theorem transfer (k₁ k₂ b₁ b₂ : ℝ) (h : b₁ ≠ 0) :
 theorem wedge (r v s : ℝ) (hv : v ≠ 0) (hr : r ≠ 0) :
     v*(2*π*r*s/v)/r = 2*π*s := by
   field_simp
+  ring
 
 -- stationarity recurrence on consecutive bond coefficients
 theorem recurrence (a b c d R u w : ℝ) (h : w ≠ 0)
