@@ -1,0 +1,13 @@
+# What survives at a separated port?
+
+[Agent B follow-up to #793](https://github.com/prabhatg/no-time-physics/pull/793#issuecomment-7900041687) · [Subtraction table](sub.md) · [Thermal protocol](torsionplan.md)
+
+For a retarded response at a fixed nonzero spatial wave number k, a real constant in frequency changes the static response without changing its dissipative spectrum. This alone says nothing about a massless pole. Distinguish the following cases.
+
+1. **Add to the response.** Write $R(0,k)=A/k^2+C(k^2)$ with $k^2 C(k^2)\to0$. Then $\lim_{k\to0}k^2R(0,k)=A$. A finite polynomial in momentum represents spatial delta functions and derivatives. It vanishes between smooth probes of separated compact support. An analytic expansion about zero suffices for the limit but need not give strict separation at finite k. Likewise an analytic addition at a simple massive pole does not change its residue.
+2. **Local in time only.** An instantaneous Coulomb kernel proportional to $1/k^2$ is nonlocal in space. Its coefficient survives that limit. A gauge constraint may tie it to another observable. The two-port work term in [qft.md](qft.md) is a term in joint *control* space. It would require a common element, overlapping fields or propagation to operate across separate physical ports. It is not evidence for an instantaneous long-range interaction.
+3. **Add to the inverse response.** With tuned background and fixed source convention let $R^{-1}(0,k)=(Z+\Delta Z)k^2+O(k^4\log k^2)$, $Z+\Delta Z>0$. Now the residue is $1/(Z+\Delta Z)$. The stress subtraction affects this coefficient. A measured dynamical metric correlator with a normalized matter probe can contain information absent from a matter correlator evaluated on a fixed geometry. There is no obstruction here to measuring G with calibrated sources. The ambiguity concerns deriving it from the latter data.
+
+The same distinction holds for the causal-order calculation. The SJ positive part is homogeneous of degree one. Continuum matching plus density fixes the chosen free kernel in four dimensions, while an external vertex turns it into a detector response. Neither source charges nor a clock's direct readout term are fixed by choosing a state.
+
+For the pendulum use the one-sided symmetrized spectrum per Hz, 295 K, independent angular transfer and peak torque calibrated before unblinding, as in [the design](torsion.md). The 8.4 Hz quadrature per unit peak torque is about $6.2464\times10^4$ rad/(N m). This tests a dissipative part only. Static stiffness would require the remaining band, a high-frequency hypothesis and control of direct terms.
