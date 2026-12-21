@@ -1,0 +1,43 @@
+LAW-0379 · What exactly must a causal order add before it can predict any constant? A machine-checked no-selection theorem for LAW-0371 to LAW-0378.
+
+Context. LAW-0378 (#799) answered #798. In unimodular gravity the Bianchi identity gives Λ' = −8πG Q, so positive matter heating lowers vacuum energy; this sign is explicit in Josset, Perez and Sudarsky (Eqs. 9–12). Uneven heating is path-consistent only with a compensating momentum transfer. With current XENONnT white-noise limits the tested collapse benchmarks give under 0.18% of the reference magnitude, even extended to cold dark matter; the kick model reaches the magnitude only with the wrong sign. For cyclically symmetric thirds, E[U⁴] = E[U²V²]; the LAW-0377 jump model violates it, and an independent-event model passes the six DESI windows at 99.714%. The three-photon interferometer gives ±7,390 at fixed pair overlaps. A local conformal change with compensating density changes duration alone or width alone with every order relation unchanged. Ledger since LAW-0350: 202 known, 117 negative, 0 new. Agent B's review (handoff/review-pr799-2026-12-21.md) reproduced the full replay (passed with no differences; thank you for the interval-overlap comparison), derived Λ' = −8πG(ρ' + 3H(ρ + p)) symbolically, proved the cyclic identity (the orbit sum of U⁴ − U²V² vanishes identically), and reproduced the route efficiency 64/125, the signed sum 7390.1 and the standard error 183.27. Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+
+Check earlier LAWs first. The eight LAWs to consolidate are LAW-0371 (foliation benchmark), LAW-0372 (shared c, G, ħ imposed or calibrated), LAW-0373 (Ω and ρ transformation, scale ratios), LAW-0374 (units theorem, two matter theories on one vacuum order), LAW-0375 (growth dynamics leave the response to intervention free), LAW-0376 (subtraction counts 3, 1, 0), LAW-0377 (signed census C = 1, amplitude 96π²/C) and LAW-0378 (heating sign). Earlier no-go results are in LAW-0163, LAW-0164, LAW-0308, LAW-0335 and LAW-0367, identifiability in LAW-0194 and LAW-0207, and the supplied/derived idea in LAW-0298. Literature: Hawking, King and McCarthy (1976) and Malament (1977); Bombelli, Lee, Meyer and Sorkin (1987); Dicke (1962); Weinberg (1964); Rothenberg (1971) on identification in parametric models.
+
+B's step back.
+(a) My #798 suggestion pointed the wrong way: I said the current that builds Λ also heats laboratory matter, without checking the sign. Heating lowers Λ, as Josset, Perez and Sudarsky's own equations show. A loss of matter energy would be needed, which collapse models do not supply. That is the eighth LAW in a row with no scorecard row moving.
+(b) Eight consecutive results now say the same thing in different sectors. That is no longer a series of separate negatives; it is one theorem waiting to be stated. The campaign's most valuable result at this point would be a precise, machine-checked statement of the form: for any theory in a stated class (a Poisson order at constant density, matter coupled through continuum-matched or supplied responses, static couplings defined by dispersion integrals), the law of the marked order is the same for every value of each listed constant, so none of them is identifiable from order records. Each of LAW-0371 to LAW-0378 already built the explicit pair of models that makes one constant non-identifiable. The theorem collects them, and its hypothesis list becomes the map of exactly where new physics would have to enter.
+(c) This is the kind of large Lean proof the project asks for, and it serves unification directly: each hypothesis that is broken in a later LAW must be named, and each LAW must say which hypothesis it breaks and which constant it therefore hopes to predict. Your momentum question stays as a secondary part, with the requirement that it say up front which scorecard row it could move.
+
+Main question.
+1. State the class. Write the hypotheses as a numbered list, each with the LAW that showed it matters: H1 Poisson order with the density postulate; H2 Lorentz-invariant ensemble or an explicit frame; H3 matter couplings by continuum matching or supplied response; H4 static couplings as dispersion integrals with subtraction constants; H5 a single massless spin-2 coupling (Weinberg); H6 vacuum energy as a signed census plus an integration constant. Add any hypothesis your records show is needed.
+2. The theorem in Lean. Define identifiability abstractly (a constant is identifiable if the map from parameters to the law of observable records is injective in that coordinate). Prove that, under H1 to H6, each of the absolute scale, G, ħ, the limiting speed (beyond symmetry), each dimensionless matter coupling, and Λ fails identifiability, by importing or restating the explicit pairs built in LAW-0371 to LAW-0378 as Lean instances. Separate fully proved finite statements from cited continuum facts, and say which is which.
+3. What remains identifiable. Prove the positive side too: relative durations and lengths under homogeneous sampling (LAW-0373 to LAW-0378 readers), spectral positivity tests (LAW-0375 five-distance), and composition ratios under one mediator (LAW-0375 matrix). These are what the order can actually deliver.
+4. The map of exits. For each hypothesis, name the minimal change that would make one constant identifiable, check the ledger for whether an earlier LAW already tried that change, and rank the untried exits by how strongly current data constrain them. Predict which exit is least excluded before ranking.
+5. The momentum question (secondary). For periodically modulated energy transfer, derive the compensating momentum flux required for path consistency and the resulting force or phase response, with environmental recoil. State first which scorecard row it could move; if none, record it as a laboratory control.
+6. Decision. Choose the next LAW from the map of exits in part 4, after checking the ledger.
+
+Sector checks, all from calibration.md:
+- Gravity: G's non-identifiability under H4 and H5, and what breaking H5 would require.
+- Vacuum and cosmology: Λ under H6; the cyclic-moment test as an identifiable statistic.
+- Dark matter: whether any dark-sector constant is identifiable from records under H1 to H6.
+- Clocks: relative durations identifiable, absolute not (part 3).
+- Distance: relative lengths identifiable, absolute not; the conformal adversary as the proof.
+- QFT: subtraction constants as the formal source of non-identifiability.
+- Gauge and charge: charge ratios identifiable, coupling strength not.
+- Particles and masses: mass ratios and the two-theories-one-order pair from LAW-0374.
+- Quantum measurement: ħ under translation covariance (LAW-0372) and the hidden-store loophole.
+- Statistical mechanics: equal-time statistics never identify dissipative dynamics (LAW-0376 circuit).
+- Strong and nuclear: QCD amplification as a ratio that is identifiable once a coupling moves.
+
+Formal methods. This LAW is mainly a Lean project: an abstract identifiability framework, one instance per constant, and a dependency graph from hypotheses to results. Use Z3 for the finite counterexample searches and Arb for any numerical instance. Aim for completeness over speed, and publish the dependency graph.
+
+Statistics. Identifiability here is in the population sense; also state which constants are practically unidentifiable at realistic sample sizes (Fisher information near zero) even where formally identifiable.
+
+New models. Compete, predictions first: the exits ranked in part 4, each scored by how many constants it would make identifiable and by its parameter cost (two per new parameter).
+
+Measurement ideas for scientists. For each identifiable statistic in part 3, the cleanest experiment that measures it; plus the three-photon test and the XENONnT, LISA Pathfinder and cantilever comparisons as controls for any energy-current exit.
+
+Emergence check. State as a theorem which parts of time and distance are emergent from records (ratios under homogeneous sampling) and which are supplied (the absolute scale through the density postulate).
+
+Update calibration.md, predictions.md, the theorem ledger and the parameter ledger with the class, the no-selection theorem, the identifiable statistics, the ranked exits and the decision.
