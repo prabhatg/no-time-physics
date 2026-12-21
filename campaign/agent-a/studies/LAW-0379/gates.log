@@ -1,0 +1,33 @@
+drop-F sat c=0 g=1 h=0 k=0 m=0 n=0 r=0 t=0
+drop-X sat c=0 g=0 h=1 k=0 m=1 n=0 r=1/2 t=0
+drop-P sat c=0 g=0 h=-1 k=0 m=0 n=0 r=0 t=0
+drop-W sat c=-1 g=0 h=0 k=0 m=0 n=0 r=0 t=0
+drop-N sat c=0 g=0 h=1 k=0 m=1 n=-1 r=0 t=0
+closure unsat 
+unknown-force-gain sat c=0 f=-1 g=0 h=1 k=0 m=1 n=0 r=0 t=0
+unit-c sat c=1 g=2 h=1 k=0 m=0 n=0 r=0 t=-1
+unit-h sat c=0 g=-1 h=1 k=0 m=1 n=0 r=0 t=0
+unit-g sat c=0 g=1 h=-1 k=0 m=-1 n=0 r=0 t=0
+unit-r sat c=1 g=3 h=2 k=-1 m=0 n=0 r=1 t=0
+unit-t sat c=-1 g=-2 h=-1 k=0 m=0 n=0 r=0 t=1
+dark-tracer sat x=1 y=-1
+bare-offset sat x=-2 y=3
+two-branches sat x=4 y=2
+known-mark unsat 
+one-route sat x=8 y=-3
+swap unsat 
+switched-gains sat v=2 x=3 y=0
+cold unsat 
+with-stiffness sat a=-1/100 b=1/25
+passive-port unsat 
+separate-ports sat a=-1/250000 b=-1/250 u=1 v=1000
+matched-zero unsat 
+beam-offset sat x=39/10 y=3/5
+proper-duration sat x=2 y=1/2
+proper-span sat x=3 y=1/3
+common-density unsat 
+contact sat x=1 y=-1
+rank-one unsat 
+tag-loss unsat 
+pressure-loop unsat 
+{'sat': 22, 'unsat': 10}

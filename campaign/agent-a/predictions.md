@@ -599,3 +599,11 @@ At LAW-0320 the nonlocal length proposed in #681 was uncalibrated. LAW-0321 sets
 * [Experimental tests](studies/LAW-0378/optical.md). At fixed pair overlaps the signed three-photon excess reverses between ±7390 in 100000 trials. Test route-dependent vetoes. The [bead sign](studies/LAW-0378/thermal.md) survives extra heating. [Mechanical transfer](studies/LAW-0378/mechanics.md) remains conditional on a noise budget.
 * [Time and distance](studies/LAW-0378/order.md). Three-reader overlaps permit separate relative readings given common density and preparation. A compensated metric can change either alone. No absolute scale emerges.
 * [Decision](LAW-0378-handoff.md). Test a local mechanism for the spatial compensation, with independently measured energy and momentum. No hardware data or discovery claim.
+
+## LAW-0379 · Identification and held-out response
+
+* [Carry](studies/LAW-0379/selection.md) the joint-kernel criterion. Reject the unrestricted claim that all marks are blind under H1–H6. Any future proposal must exhibit a direction that it separates.
+* [Atom comparison](studies/LAW-0379/instrument.md). Ideal products agree in eight cases. Relative force gain remains degenerate with strength. Exploratory two-stream rival predicts −0.223% and −0.253% against the matched point prediction at double range.
+* [Pressure](studies/LAW-0379/pressure.md). Reject a nonzero pure delayed density response for frozen pressureless dust. Conditional on the passive completion and illustrative calorimetry, predict 4.672 MPa modulus change and 1.644 m/s speed change. No observed anomaly inferred.
+* [Order and tags](studies/LAW-0379/readers.md). Relative time and range pass under fixed sampling. Even-order triple probability 1/8 versus 1/4 per prepared triple when single-tag histories coincide.
+* [Decision](LAW-0379-handoff.md). Derive recoil calibration in a finite apparatus. Bound velocity and hidden momentum rivals before any claim about gravity or quantum action.

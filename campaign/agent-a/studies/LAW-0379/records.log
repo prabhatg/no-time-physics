@@ -1,0 +1,36 @@
+rows F X P W N ; columns G m hbar c k R T N ; log rank 5
+omit F witness [1, 0, 0, 0, 0, 0, 0, 0] target change 1
+omit X witness [-3, 2, 0, -1, 1, 0, 0, 0] target change 2
+omit P witness [-1, 1, 0, 0, 0, 0, 0, 0] target change 1
+omit W witness [0, 0, 0, 1, 0, 0, 0, 0] target change -1
+omit N witness [-1, 0, 0, 0, 0, 0, 0, 1] target change -1
+free gain F target visible False
+free gain common k target visible True
+free gain common time target visible True
+k R T F X P W estimate 2 4 1 3/8 8 4/3 20 9/2000
+k R T F X P W estimate 2 4 2/3 1/6 8 8/9 40/3 9/2000
+k R T F X P W estimate 2 8 1 3/32 16 4/3 20 9/2000
+k R T F X P W estimate 2 8 2/3 1/24 16 8/9 40/3 9/2000
+k R T F X P W estimate 3 4 1 9/16 12 3 30 9/2000
+k R T F X P W estimate 3 4 2/3 1/4 12 2 20 9/2000
+k R T F X P W estimate 3 8 1 9/64 24 3 30 9/2000
+k R T F X P W estimate 3 8 2/3 1/16 24 2 20 9/2000
+k R T F X P W estimate 2 4 1 303/800 8 4/3 20 909/200000
+k R T F X P W estimate 2 4 1 303/800 8 4/3 20 909/200000
+accepted each 100 odds 4 variance floor log 117/3200 sd 0.19121323
+accepted each 100 odds 100000000 variance floor log 10000000160000001/16000000000 sd 790.56942
+accepted each 10000 odds 4 variance floor log 117/320000 sd 0.019121323
+accepted each 10000 odds 100000000 variance floor log 10000000160000001/1600000000000 sd 79.056942
+accepted each 1000000 odds 4 variance floor log 117/32000000 sd 0.0019121323
+accepted each 1000000 odds 100000000 variance floor log 10000000160000001/160000000000000 sd 7.9056942
+counts 100000 100000 error bound below [2.352071357e-9 +/- 2.94e-19]
+counts 100000 105000 error bound below [2.352130170e-9 +/- 4.14e-19]
+counts 104000 100000 error bound below [3.927613893e-9 +/- 4.39e-20]
+counts 104000 105000 error bound below [3.927672705e-9 +/- 2.49e-19]
+per preparation uniform 1/3 recorded positive range 17/60 1/3
+per preparation FIFO 0 recorded positive range 0 0
+per preparation LIFO 2/3 recorded positive range 37/60 2/3
+joint tag eligible 1/4 even per prep 1/8 1/4 other 3/4
+inverse coupling 100 log Lambda/M -89.7597901026
+inverse coupling 101 log Lambda/M -90.6573880036
+step +1 ratio 0.407547454213

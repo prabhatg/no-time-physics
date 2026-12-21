@@ -1,0 +1,41 @@
+kcτ b a maxRe 0.1 0.0 -0.01 0.00995062
+kcτ b a maxRe 0.1 0.0 0.0 0.00000000
+kcτ b a maxRe 0.1 0.0 0.01 0.00004999
+kcτ b a maxRe 0.1 0.04 -0.01 -0.00004999
+kcτ b a maxRe 0.1 0.04 0.0 0.00000000
+kcτ b a maxRe 0.1 0.04 0.01 0.00004997
+kcτ b a maxRe 1.0 0.0 -0.01 0.09554014
+kcτ b a maxRe 1.0 0.0 0.0 0.00000000
+kcτ b a maxRe 1.0 0.0 0.01 0.00490336
+kcτ b a maxRe 1.0 0.04 -0.01 -0.00489957
+kcτ b a maxRe 1.0 0.04 0.0 0.00000000
+kcτ b a maxRe 1.0 0.04 0.01 0.00472155
+kcτ b a maxRe 10.0 0.0 -0.01 0.75487767
+kcτ b a maxRe 10.0 0.0 0.0 0.00000000
+kcτ b a maxRe 10.0 0.0 0.01 0.23278562
+kcτ b a maxRe 10.0 0.04 -0.01 -0.10837829
+kcτ b a maxRe 10.0 0.04 0.0 0.00000000
+kcτ b a maxRe 10.0 0.04 0.01 0.09251869
+barotropic slope and c_s/c 0.238211661692 0.488069320580
+bracket [0.238211661691532647608613073131 +/- 1.12e-31] [0.238211661691532647608613073132 +/- 3.23e-31]
+h t0 t A 8.98755178737e+19 1163400000.00 1158746400.00 1.00401606426
+eta_h eta_c ratio -0.00400000000000 -5.17782830085e-14 1.29445707521e-11
+D relaxed determinant 1.74417249538 1.73319580540
+K0 Pa, ΔK, speed gain m/s, Γf 2016400000.00 4672289.15663 1.64422031556 0.00401606425703
+omega*tau storage loss normalized 0 0 0
+Δpressure per unit compression (Pa) and loss 0 0
+omega*tau storage loss normalized 1/10 1/101 10/101
+Δpressure per unit compression (Pa) and loss 46260.2886795 462602.886795
+omega*tau storage loss normalized 1 1/2 1/2
+Δpressure per unit compression (Pa) and loss 2336144.57831 2336144.57831
+omega*tau storage loss normalized 2 4/5 2/5
+Δpressure per unit compression (Pa) and loss 3737831.32530 1868915.66265
+omega*tau storage loss normalized 10 100/101 10/101
+Δpressure per unit compression (Pa) and loss 4626028.86795 462602.886795
+equal mixture, two rates, loss 1 28/65
+equal mixture, two rates, loss 2 2/5
+extension -1/10000 switch pJ 1999900/9999
+extension 1/10000 switch pJ -2000100/10001
+pressure [0, 1, 2, 1, 0] forces [-1, -1, 1, 1] sum 0 dipole 4
+pressure [0, 1, 0, 2, 0] forces [-1, 1, -2, 2] sum 0 dipole 3
+T zero boxes degC 37/10 41/10 43/10 47/10 gap 1/5

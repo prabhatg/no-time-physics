@@ -611,3 +611,19 @@ No fundamental row moved. Keep the single earlier kinematic entry. [Gauge count]
 |Measurement dynamics|Supplied|Two registered white-noise choices fail a radiation test. Neither a collapse law nor a rate is derived.|
 
 No fundamental row moved. The [spatial loop](studies/LAW-0378/current.md) requires momentum transfer in a nonuniform body. A total exchange that closes with a bath need not enter gravity as an uncancelled current. The [statistical test](studies/LAW-0378/bridge.md) excludes one symmetry assignment while leaving other non-Gaussian processes possible. Retain all previous negative results.
+
+## LAW-0379 · What the observer can recover
+
+[Observation family](studies/LAW-0379/selection.md) · [Costs and dependency graph](studies/LAW-0379/audit.md) · [Next comparison](LAW-0379-handoff.md)
+
+|Input|Status|Challenge|
+|---|---|---|
+|c and ℏ|Supplied conversion and quantum dynamics|Optical cycles, recoil phase and unobserved stores require independent checks.|
+|G|Supplied, dimensionless product conditionally measurable|F X²/(2 P W N) identifies Gm²/(ℏc) only under the common calibration and point limit.|
+|Duration|Relative tick counts|Same-rate reading, 4% intervention. External endpoints remain.|
+|Length|Relative echo count|Reciprocal speed and turnaround supplied, 5% intervention.|
+|Material charges, masses and dark amplitude|Ratios or gain products|Known transition law, routing, binding, composition and tracer gains required.|
+|Vacuum|Scaled total conditional on geometry|Unresolved split, cold pure lag unstable.|
+|Measurement and thermal response|Conditional|Unlabeled records miss return rules. Reciprocal pressure transfer requires a hidden entropy store.|
+
+No fundamental constant moved from supplied to selected. In all sectors an equal-record metric remains possible.
