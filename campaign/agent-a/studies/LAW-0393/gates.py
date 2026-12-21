@@ -1,0 +1,26 @@
+"""QF_NRA sign checks. All rational inputs exact."""
+import z3 as z
+def test(tag,*constraints,sat=False):
+    s=z.SolverFor('QF_NRA')
+    s.add(*constraints)
+    result=s.check()
+    assert result==(z.sat if sat else z.unsat)
+    print(tag,result)
+    if sat:print('witness',sorted(str(k)+'='+str(s.model()[k]) for k in s.model()))
+a,b,c,p,v,k,n,w,x,y,t,u=z.Reals('a b c p v k n w x y t u')
+test('pair count cross',1+2*c+1==2,c!=0)
+test('count order twins',a==3,b==4,a>1,b>1,(a-1)*x==1,(b-1)*y==1,x!=y,sat=True)
+test('blocking fixed',b>1,b*b==b)
+test('cross positivity',128*t==1,1-17*t*t<=0)
+test('partner edge bound',u*u==17,u>=0,27*u>=128-u)
+test('negative heat',k>=0,n>=0,a>0,x*a==3*k*n,x<0)
+test('zero diffusion',k==0,n==1,a==1,x*a==3*k*n,x==0,sat=True)
+test('one finite rapidity packing',n>0,n*p<=1,p>0,x*p==1,n>x)
+test('anti funding',a>=0,p>=0,p<=1,z.Or(a*(1-p)<0,a*p>a))
+test('charge leak',u==x-a,t==y+a,x+y!=u+t)
+test('one-body spacelike kick',x>0,a>0,y*y==x*(2*a+x),y*y<=x*x)
+test('rigid heat',c==1,n>1,v>=0,w*n==v*(1-c)*(n-1),w!=0)
+test('thermal nonidentifiability',x==1,y==10,p==1,v*10==1,p*x==v*y,sat=True)
+test('ordered positive mass',b>a,a>0,c>0,p>=0,x*(a+c)==a*p,y*(b+c)==b*p,x>y)
+test('curvature with small errors',a>0,b>0,c>0,4*t<a*b*c,x>=-t,y<=t,u>=-t,
+     x<=t,u<=t,y>=-t,b*x+a*u-(a+b)*y>=a*b*c*(a+b)/2)
