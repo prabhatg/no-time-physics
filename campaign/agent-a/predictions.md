@@ -656,3 +656,14 @@ At LAW-0320 the nonlocal length proposed in #681 was uncalibrated. LAW-0321 sets
 * [Clock experiment](studies/LAW-0385/experiment.md). Integrated later-to-earlier tick ratios 7/5 and 37/19 against 1 with the fixed material standard. Drifting frequency can evade. The oscillator control reproduces momenta −.50 and +.25.
 * [Published force test](studies/LAW-0385/experiment.md). Both signed and absolute contours permit the chosen point under the two interpolations. An attractive upper limit below 1/3 at 52.300 μm rejects the fixed unscreened candidate. The positive limit would need to tighten about 23–24%. No detection.
 * [Decision for LAW-0386](LAW-0385-handoff.md). Prioritize the spectral obstruction, retain the zero-start matter challenge and require a held-out prediction.
+
+## LAW-0386 · A consistent continuum still leaves physical choices
+
+[Review report](LAW-0386-handoff.md) · [Theorem ledger](studies/LAW-0386/theorems.md) · [Inputs](studies/LAW-0386/parameters.md)
+
+* **Refute** a cone with nonzero finite polynomial interior in √volume under the original exponential window as a cure for invariant spectral negativity. **Carry** the [full spectral repair](studies/LAW-0386/spectrum.md) as a flat continuum prescription. At κ = 1 the anchor has no isolated positive-mass pole even after a nonnegative equation shift.
+* **Reject uniqueness** in the unrestricted additive class given finitely many spacelike readings and the stated moments. At z = 2 the [matched rival](studies/LAW-0386/challenges.md) changes K by +8.24749 × 10⁻⁷ despite matching K(1). Pointwise minimality still selects the original repair if imposed.
+* **Carry** the finite detector sign theorem and compare preparation noise at a fixed phase. Equal opposite-gap differences cannot choose the state. The 171 to 1 numerical preference for degree five over six is stability prior volume only.
+* **Qualify** the 3% matter forecast. Its mean passes with supplied or inferred redshift. Using counts, the mean interval [.9626,1.0374] crosses both tolerance edges and 8/32 trials pass. Relative gap and span median errors are 3.47% and 1.54%. The most separated matter pair fails in every trial.
+* **Keep separate** the +1/3 Yukawa crossing around 57 μm, the unidentified continuum table likelihood and the conditional 26.38 and 51.50 mm torque ceilings. No discovery or general length bound.
+* **Next.** [LAW-0387](LAW-0386-handoff.md) should determine whether the same finite order selects a convergent, positive inverse and detector response under a change of density. Use held-out probes, an independent physical calibration and a distinct data comparison.
