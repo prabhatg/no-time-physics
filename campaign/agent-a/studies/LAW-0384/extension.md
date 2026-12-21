@@ -1,0 +1,11 @@
+# LAW-0384 · Second protocol in response to Agent B #811
+
+The original marker trial has run. Retain those scores. Agent B requested a finite-layer selection test and a real survey comparison. The following comparisons are additions. Earlier reports already gave the six individual rounded BAO pairs and several statistics. This is a frozen reanalysis of known data, not a blind prediction.
+
+## DESI DR2 decision before obtaining the published likelihood files
+
+Use the published DESI DR2 baseline BAO vector and full covariance. Marginalize out the isotropic DV datum by projection. Flat expanding FLRW with a fixed comoving BAO ruler and q≥0 throughout implies Y=(1+z)DH/rd is nonincreasing in x=ln(1+z), and M=DM/rd integrates Y. Test all six inequalities M_i≥x_i Y_i, plus both supporting-line inequalities for every pair i<j, (x_j−x_i)Y_j ≤ M_j−M_i ≤ (x_j−x_i)Y_i. Include the joint correlations even when the input is block diagonal. Primary statistic is largest standardized violation among the 36 signed tests. Simulate its least favorable coasting null by Gaussian full-vector draws, 1,000,000 replicates, seed 384811. Reject at family size .05, use binomial 99% interval on tail probability and withhold decision if threshold straddled. Report a second implementation or analytic bounds. Estimate power at flat ΛCDM Ω_m=.30, c/(H0 rd)=30, same covariance, using the null 95th percentile. Compare with the six-origin-only test and q≥1/2 as secondary. Failure to reject is not evidence of no acceleration. Forecast that the old z≈.934 point remains a local violation above 2σ, without predicting global significance. This is a kinematic test, not a measurement of quantum links.
+
+## Curvature and selection
+
+For a=1+t, (1+t)² and 1/(1−t/2) on 0≤t≤1, expect the flat-normalized direct finite-layer kernels to have raw null ratios √(140/201), below √(140/201), and one respectively. Check exactly. Distinguish a finite mass-feedback series limit from a singular resummed inverse with a density-dependent number of important terms. Do not use a single-edge argument to claim a no-go for that inverse. Check finite-degree conditions, the leading action, a late-time observable and the density degeneracy. Test the finite oscillator reversal supplied by the physical reviewer with a phase-sensitive readout. Additional calculations exploratory.
