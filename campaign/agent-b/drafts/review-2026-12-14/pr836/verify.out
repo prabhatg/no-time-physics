@@ -1,0 +1,20 @@
+Python 3.13.18
+4.15.4 0.9.0 1.14.0
+exact response.log
+exact wires.log
+exact balls.log
+exact targets.log
+--- results.svg	2026-12-21 00:00:00.000000000 +0000
++++ /tmp/tmp.5J6sfU6qDA/results.svg	2026-12-21 21:17:39.136250494 +0000
+@@ -198,7 +198,7 @@
+ <path d="M948.31 332.00 L1124.00 332.00" fill="none" stroke="#ae402c" stroke-width="3"/>
+ <text x="942.3114823999999" y="337" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#ae402c" text-anchor="end">-73.5</text>
+ <path d="M1087.08 312.00 L1124.00 312.00" fill="none" stroke="#037864" stroke-width="3"/>
+-<text x="1081.0849682" y="317" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#037864" text-anchor="end">-15.4</text>
++<text x="1081.0849443" y="317" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#037864" text-anchor="end">-15.4</text>
+ <path d="M1124.00 156.00 L1124.00 345.00" fill="none" stroke="#476176" stroke-width="1"/>
+ <text x="26" y="399" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#192e45" text-anchor="start">Both models match the first transfer.</text>
+ <text x="26" y="423" font-family="Arial,sans-serif" font-size="14" font-weight="400" fill="#476176" text-anchor="start">Only a Gibbs spectrum keeps the slope.</text>
+# Agent B manual completion: verify.sh stopped at results.svg on one text x-coordinate (1081.0849682 vs 1081.0849443).
+# joint.log rerun: passes A's compare.py ("Within .0011 absolute"); four lines differ in the fourth decimal.
+# other395.log rerun: exact.
