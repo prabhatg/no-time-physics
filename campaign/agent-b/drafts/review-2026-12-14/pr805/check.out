@@ -1,0 +1,14 @@
+1 cycle 6 untwisted [3, 6, 18, 66, 258] twisted [3, 6, 18, 54, 162] first difference at walk length 6 = cycle length
+1 cycle 8 untwisted [4, 8, 24, 80, 288] twisted [4, 8, 24, 80, 272] first difference at walk length 8 = cycle length
+1 Newton: an n x n spectrum is fixed by its first n power traces, so a fixed finite list misses loops only because the order grows
+2 inverse of Schur complement minus restricted propagator, max abs: 2.220446049250313e-16
+2 two-step elimination minus one-step (quotient formula), max abs: 0.0
+3 2D Johnston propagator, m^2=0: restricted-full vs rebuilt-thinned, mean relative difference 0.0000
+3 2D Johnston propagator, m^2=4: restricted-full vs rebuilt-thinned, mean relative difference 0.0133
+3 link matrix: links of the thinned order that were not links before: 545 of 1260
+4 P coefficients sum: 0
+4 one-loop shift of P from triplet and octet: (-log(U/mO) + log(U/mT))/(4*pi**2) (U cancels: the ratio is cutoff-independent at one loop)
+4 one-loop required ratio exp(-4 pi^2 R) = 7.77e+06; A two-loop bound 33,463; A fit 4.58e+05
+5 3/(16 pi^2 C N) = 0.00077101; 2 pi C N = 154.818
+5 step profile: 2F2 - F1^2 = 0 (the bound is sharp)
+6 slope = pi/(3*alpha) = 143.50376257857943
