@@ -1,0 +1,19 @@
+# LAW-0378 · Can one physical source generate the conditional fluctuations?
+
+[Parent #797](https://github.com/prabhatg/no-time-physics/pull/797) gave two distributions with the same covariance and incompatible six-box probabilities. [B #796](https://github.com/prabhatg/no-time-physics/pull/796) was the latest public review at design. Check #797 again before release. This is a project design after analytical work and knowledge of the parent scores, before scoring the new cases. Additional reviewer tests have their own plans.
+
+## Mechanism
+
+On a finite record space each transfer puts an amount J on one ledger and −J on another. Sum the chosen ledger over each down-set. Use homogeneous independent positive and negative Poisson transfers in disjoint volume elements, or the Gaussian limit. Condition on the total in the largest region. Conditioning is an observer selection, never a command sent to the past. Compare a competing law with independent innovations in inverse volume q=1/f−1, f the physical volume fraction. Volume calibration, intensity, marks, an external background to evolve apparatus, and the conversion to gravity remain inputs. This tests a necessary consistency property. It does not posit that a centered action mark is itself a stress tensor.
+
+For equal thirds with integrated records X,Y,Z write U=X−Y and V=X+Y−2Z. Predict E[U⁴]=E[U²V²] and E[V⁴]=9E[U⁴] under cyclic relabelling, also after symmetric conditioning. Predict independent U,V must be Gaussian or degenerate. Test an exact characteristic function comparison and mixed fourth moment with the .0001 rate of #797, and Gaussian control. With physical-volume Poisson marks conditioned on zero total expect dependence but preserved covariance. For overlapping half-volume regions on four atoms hold out the third mixed moment or cumulant after calibrating every one- and two-region law. Check both a nonzero charge and a charge-symmetric rival. Resolve exact identities in Lean and Z3. Demand exact or interval enclosures for thresholds. Treat signed or asymmetrically selected counterexamples separately.
+
+## Conditional sky test
+
+Use the frozen LAW-0377 six DESI radial boxes ±3 marginal errors, a single arbitrary positive ruler and the same flat Ωm=.3 reference volumes, with the same large critical amplitudes from signed C=1,4. For the additive rival draw independent Poisson(.1) positive and negative counts over the full volume and pin their difference to zero. Match the covariance of the conditioned density by a single common jump size, report its cost and the changed unconditioned variance. Predict over 95% conditional acceptance by the no-jump branch. Classify all zero- and one-pair histories, bracket the unsolved remainder by its full probability, and count negative expansion as failure. Compare with a bounded jump, a vanishing noise control and the Gaussian history. Keep endpoint probability and conditional probability separate. No fitted likelihood. Include a separately conserved matter stress model and account for reservoir failures.
+
+## Laboratory and emergence tests
+
+Test the same cyclic contrast in a coherent three-channel apparatus. Require an observable missed by pair-only controls and distinguish a loss or orientation rival. Test a classical conserved charge split as a null. Use equal-count records to estimate a relative duration and a separate length from order overlap under independent interventions, with intensity and metric-copy rivals. Identify all prepared geometry, clocks, phase, work, detectors and failures. No hardware claims.
+
+Keep all eleven sectors including dark matter. Two cost units per additional adjustable number and one per missed scalar comparison, with failed identities vetoing exact claims. Review all earlier identifiers and relevant literature, report new choices as exploratory, archive and replay. No manuscript changes.
