@@ -667,3 +667,14 @@ At LAW-0320 the nonlocal length proposed in #681 was uncalibrated. LAW-0321 sets
 * **Qualify** the 3% matter forecast. Its mean passes with supplied or inferred redshift. Using counts, the mean interval [.9626,1.0374] crosses both tolerance edges and 8/32 trials pass. Relative gap and span median errors are 3.47% and 1.54%. The most separated matter pair fails in every trial.
 * **Keep separate** the +1/3 Yukawa crossing around 57 μm, the unidentified continuum table likelihood and the conditional 26.38 and 51.50 mm torque ceilings. No discovery or general length bound.
 * **Next.** [LAW-0387](LAW-0386-handoff.md) should determine whether the same finite order selects a convergent, positive inverse and detector response under a change of density. Use held-out probes, an independent physical calibration and a distinct data comparison.
+
+## LAW-0387 · Positive probabilities require more than changing resolution
+
+[Review](LAW-0387-handoff.md) · [Theorems](studies/LAW-0387/theorems.md) · [Parameters](studies/LAW-0387/parameters.md)
+
+* **Refute** scale averaging alone for either finite list at unit pole residue. Every stable-five mixture has ordinary continuum mass −1. A finite-mean broad law makes the original BD cut positive everywhere while off-axis growth remains. Uniform retention fails both real-cut tests at s = 15.
+* **Refute** the ordinary positive-particle interpretation for the finite-five interaction under the Feynman cut convention. At S = 36 the AB contribution to the universal cubic Im is between −8.731 and −8.359 times 10⁻⁸. The inclusive forward cut is infrared divergent. The separate projected interaction has a negative total for five and a positive total for the minimal repair. This does not establish all-order unitarity.
+* **Carry** minimal completion and matched rival as conditional alternatives. The calibrated z = 2 response shift in K is +8.247489145 × 10⁻⁷. A three-standard-deviation comparison needs combined error at most 2.74916 × 10⁻⁷ in K.
+* **Exclude conditionally** an extra ultrarelativistic scalar-equivalent energy population at the neutrino temperature by the Planck Gaussian test, 3.69σ. The half-temperature case remains allowed. No direct limit on L, occupation or dark-matter fraction follows.
+* **Carry with cost** the record-only reader. High-exposure matter reaches 18/32 within 3%. The integrated replicate estimates .730 versus .290 at baseline. Non-power expansion gives limiting .90793 and the matter wide ruler is empty with probability .99665 even at the higher exposure.
+* [LAW-0388](LAW-0387-handoff.md) should test whether a physical source and its conjugate readout can generate a positive observable through the order, including the necessary direct propagation term. A free spectral rule or pure local pole must remain a competitor.
