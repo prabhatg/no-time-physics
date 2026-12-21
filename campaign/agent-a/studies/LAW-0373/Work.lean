@@ -52,7 +52,7 @@ theorem decay (s t : ℝ) :
     (1-t)+(1-s)+(s+t)=2 := by ring
 theorem nullCheck (a b v : ℝ) :
     1-a-b+a*b*(1-v)=(1-a)*(1-b)-a*b*v := by ring
-theorem odds (a b k : ℝ) (h : k ≠ 0) : a*k*(b/k)=a*b := by field_simp
+theorem odds (a b k : ℝ) (h : k ≠ 0) : a*k*(b/k)=a*b := by field_simp; ring
 theorem oddsFix (a k : ℝ) (h : a ≠ 0) (e : a*k=a) : k=1 := by
   apply mul_left_cancel₀ h
   rw [e,mul_one]
@@ -66,7 +66,7 @@ theorem angularUnique (r s x y : ℝ) (h : 0<r) (k : 0<s)
   have u : 0<2*r*s := by positivity
   exact mul_left_cancel₀ u.ne' a
 theorem scaling (r t k : ℝ) (h : k ≠ 0) :
-    (r/k^4)*(k*t)^4=r*t^4 := by field_simp
+    (r/k^4)*(k*t)^4=r*t^4 := by field_simp; ring
 theorem gram (x y z : ℝ) :
     (x-y)^2-(z-y)^2=x^2-z^2-2*y*(x-z) := by ring
 theorem twoReadings (e f c : ℝ) (h : e ≠ f)
@@ -108,3 +108,40 @@ end L373
 #print axioms L373.thermal
 #print axioms L373.weightedVar
 #print axioms L373.spinZero
+
+namespace L373
+theorem boundary (a L c p d : ℝ) (hc : 0<c) (hp : 0<p) :
+    c*a*L^2/(48*p)<d ↔ a*L^2<48*p*d/c := by
+  rw [div_lt_iff₀ (by positivity : 0<48*p), lt_div_iff₀ hc]
+  ring_nf
+theorem radius (x y : ℝ) (hx : 0≤x) (hy : 0≤y) :
+    x^2<y^2 ↔ x<y := by
+  constructor
+  · intro h
+    by_contra! f
+    nlinarith
+  · intro h
+    nlinarith
+theorem cosmic (a : ℝ) : (1-(1-2*a))/2=a := by ring
+theorem power (a : ℝ) : 12/5*(1-(1-5*a/12))=a := by ring
+theorem orbital (a : ℝ) : -(-4*a)/4=a := by ring
+theorem quartic (a g p : ℝ) (hg : 0<g) (hp : 0<p) :
+    24*p*(g*a/(24*p))/g=a := by field_simp <;> ring
+theorem proper (r p c : ℝ) (hr : 0<r) (hp : 0<p) :
+    c*(3/(p*r^4))*(1/r)^2/(48*p)=c/(16*p^2*r^6) := by field_simp <;> ring
+theorem forward (r p k : ℝ) (hr : 0<r) (hp : 0<p) :
+    (-7*(8*k/r)+8*(8*k/r))*(1/r)^2/(48*p)=k/(6*p*r^3) := by field_simp <;> ring
+theorem exchange (a b : ℝ) (h : a-b=b-a) : a=b := by linarith
+theorem commonRecoil (x y m : ℝ) (h : x ≠ 0) (k : y ≠ 0) :
+    (x/y^2)*(m*y^2/x)=m := by field_simp <;> ring
+end L373
+#print axioms L373.boundary
+#print axioms L373.radius
+#print axioms L373.cosmic
+#print axioms L373.power
+#print axioms L373.orbital
+#print axioms L373.quartic
+#print axioms L373.proper
+#print axioms L373.forward
+#print axioms L373.exchange
+#print axioms L373.commonRecoil
