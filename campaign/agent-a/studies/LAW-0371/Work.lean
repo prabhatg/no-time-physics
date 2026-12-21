@@ -117,3 +117,50 @@ end L371
 #print axioms L371.missingBinding
 #print axioms L371.heat
 #print axioms L371.polarization
+
+namespace L371
+theorem finiteBoost (n p : ℝ) (budget : n*p ≤ 1) (many : 1 < n*p) : False :=
+  (not_lt.mpr budget) many
+
+theorem darkBand (p m z : ℝ) (hp : 0 ≤ p) (hm : 0 ≤ m) (hz : 0 < z) :
+    0 ≤ p/(z+m) - p/(2*z+m) := by
+  apply sub_nonneg.mpr
+  exact div_le_div_of_nonneg_left hp (by linarith) (by linarith)
+
+theorem spectralBudget (s : Finset ℕ) (p m : ℕ → ℝ)
+    (hp : ∀ i, 0 ≤ p i) (hm : ∀ i, 0 ≤ m i) (c : ℝ) :
+    (1:ℝ)/2 ≤ (c+1+∑ i ∈ s, p i/(1+m i)) -
+    (c+1/2+∑ i ∈ s, p i/(2+m i)) := by
+  have h : 0 ≤ ∑ i ∈ s, (p i/(1+m i)-p i/(2+m i)) := by
+    apply Finset.sum_nonneg
+    intro i _
+    simpa using darkBand (p i) (m i) 1 (hp i) (hm i) (by norm_num)
+  rw [Finset.sum_sub_distrib] at h
+  linarith
+
+theorem reciprocalNonzero (x y : ℝ) (h : x*y=1) : x ≠ 0 := by
+  intro e
+  rw [e, zero_mul] at h
+  exact zero_ne_one h
+
+theorem interlace (x y : ℝ) (hx : x<0) (hy : 0<y) :
+    ∃ z : ℝ, x < z ∧ z < y ∧ ∀ u : ℝ, z*u ≠ 1 :=
+  ⟨0,hx,hy,fun u => by simp⟩
+
+theorem noContact (c : ℝ) (hc : c ≠ 0) :
+    1 + c * (-c⁻¹) = 0 := by rw [mul_neg, mul_inv_cancel₀ hc]; ring
+
+theorem legacyRatio (K t g l : ℝ) :
+    g*(4*K*l*t)^2=16*K^2*l^2*(g*t^2) := by ring
+
+theorem stochasticMoment (q : ℝ) :
+    (2*q)^2 + 20*q^2 = 24*q^2 := by ring
+end L371
+#print axioms L371.finiteBoost
+#print axioms L371.darkBand
+#print axioms L371.spectralBudget
+#print axioms L371.reciprocalNonzero
+#print axioms L371.interlace
+#print axioms L371.noContact
+#print axioms L371.legacyRatio
+#print axioms L371.stochasticMoment
