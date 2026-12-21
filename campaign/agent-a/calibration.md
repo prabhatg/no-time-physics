@@ -797,3 +797,12 @@ Since LAW-0350 the classification ledger records 223 applications of established
 * Compare flat dust plus constant Λ against Li c=1 and c uniform [.4,1.6]. All use K uniform [22,38] with Ωm=.315 and equal uniform [.20,.40] sensitivity. Whiten the 36 DESI contrasts on rank 11. Score all 13 observations separately. Retain failed histories for the old unit stochastic control.
 * Holometer fits use all 2,413 released 2016 bins, their variances and neighbor coefficient .0287 with one common 10% gain. Keep the 25 MHz publication, later shear and rotation limits and the separated scalar model distinct.
 * New-line demonstration inventory D, b, Ωm, K, c and one independent detector amplitude. Six supplied, zero independently selected physical numbers. Structural choices and external calibration in the ledger. Preserve the retired 27-setting inventory separately.
+
+## LAW-0395 · First law, common stress and calibrated distance likelihood
+
+[Report](studies/LAW-0395/README.md) · [Freeze](https://github.com/prabhatg/no-time-physics/commit/554276c7ef6cd0aac9a87b11ccf2a598a5e26e70) · [Theorems](studies/LAW-0395/theorems.md) · [Numbers](studies/LAW-0395/parameters.md)
+
+* Prepare the 0394 code on a tilted central pair (3,2,1)/6 and its flat control. Fix the 12 success filter at .9 acceptance. Infer t there, predict 13 and include failures. Compare 0→1 with 0→2 at equal first-gap calibration. The first law is tested only on fixed supports. A cross pair stays I/9.
+* Compare seven-resource circuits including padded auxiliary sites, all twelve Bell outcomes and classical correction. The additional connected challenge uses nine resources and 16 readouts per patch. Probe at fixed phase, record addresses, gate slots, losses and classical flags. Equal counts do not guarantee equal physical costs.
+* DESI DR2 all 13, Planck correlated distance prior with model-dependent Ωm and unbinned Pantheon+ STAT+SYS. Integrate Ωm [.20,.40], h [.55,.85], free c [.4,1.6] with uniform densities. Reuse physical densities and redshifts from 0334. Eliminate one SN intercept. Compare separate 60-bin, original Pantheon and no-SN variants. No duplicate CMB matter prior.
+* D, b, two bridge probabilities, a physical gap ratio, Ωm, h and c give eight supplied settings under the earlier convention. Including five early inputs gives thirteen. No independently derived physical constant. Same-law time and space interpretations still tie.

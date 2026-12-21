@@ -1,0 +1,17 @@
+K43 resources 7 readouts 12 det -4 words [[1, 0], [0, 1], [1, 1], [1, 2]]
+wire 35 AB 2 1 Z survival 0
+wire 36 AB 0 0 Z survival 1
+padded resources 7 readouts 12 det -22 words [[1, 0], [0, 1], [1, 1], [1, 2]]
+wire 35 AB 0 0 Z survival 1
+short resources 9 readouts 16 det -16 words [[1, 0], [0, 1], [1, 1], [1, 2]]
+wire 15 AB 1 0 Z survival 0
+wire 25 AB 0 0 Z survival 1
+wire 07 AB 2 2 Z survival 0
+long resources 9 readouts 16 det 8 words [[1, 0], [0, 1], [1, 2], [2, 2]]
+wire 15 AB 2 0 Z survival 0
+wire 25 AB 0 2 Z survival 0
+retuned resources 9 readouts 16 det 8 words [[1, 0], [0, 1], [1, 1], [2, 1]]
+wire 15 AB 2 0 Z survival 0
+wire 25 AB 0 0 Z survival 1
+wire 07 AB 0 0 Z survival 1
+exclusive success 3.540706161e-12 expected trials 282429536481
