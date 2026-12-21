@@ -36,7 +36,7 @@ theorem kernel {V W Y : Type} [AddCommGroup V] [Module ℝ V] [AddCommGroup W] [
     Ident (fun x => K (A x)) f ↔ ∀ v, A v = 0 → f v = 0 := by
   constructor
   · intro h v hv
-    simpa using h v 0 (by rw [hv, map_zero])
+    simpa using h v 0 (by dsimp; rw [hv, map_zero])
   · intro h x y he
     have e := hi he
     have z := h (x-y) (by rw [map_sub,e,sub_self])
@@ -84,8 +84,7 @@ def read (x : Model) :=
   (fun i => x.charge i+x.detector i), x.dark+x.tracer, x.staticTerm+x.support)
 
 def units (x : Model) (l t m : ℝ) : Model :=
- {x with L:=x.L+l, T:=x.T+t, M:=x.M+m, speed:=x.speed+l-t,
-   action:=x.action+m+2*l-t, grav:=x.grav+3*l-m-2*t, density:=x.density-4*l}
+ {x with L:=x.L+l, T:=x.T+t, M:=x.M+m, speed:=x.speed+l-t, action:=x.action+m+2*l-t, grav:=x.grav+3*l-m-2*t, density:=x.density-4*l}
 
 theorem invariant (x : Model) (l t m : ℝ) : read (units x l t m) = read x := by
   simp only [read, units, Prod.mk.injEq]
@@ -108,9 +107,7 @@ def cosm (x : Model) := (x.signal+x.offset)*Real.exp (-2*x.L)
 theorem noLambda : ¬Ident read cosm := by
   let p := {ref with offset := 1}
   apply obstruction (invariant p 1 0 0)
-  have h : Real.exp (-2) < 1 := Real.exp_lt_one_iff.mpr (by norm_num)
   norm_num [cosm,units,p,ref]
-  exact ne_of_lt h
 
 theorem noOffset : ¬Ident read Model.offset := by
   let p := {ref with offset := 1, signal := -1}
@@ -145,7 +142,7 @@ theorem identifiedVac : Ident read (fun x => x.signal+x.offset) := by
   exact congrArg (fun z => z.2.2.2.2.1) h
 
 theorem poissonCell (d v k : ℝ) (h : k ≠ 0) : d/k^4 * (k^4*v) = d*v := by
-  field_simp
+  field_simp; ring
 theorem homogeneous (a b r : ℝ) (hr : r ≠ 0) : (r*a)/(r*b)=a/b := by
   simp [mul_div_mul_left _ _ hr]
 theorem powers (a b : ℝ) (ha : 0 ≤ a) (hb : 0 ≤ b) (h : a^4=b^4) : a=b := by
@@ -160,7 +157,7 @@ theorem thinning (a b : ℝ) (ha : 0<a) (hb : 0<b)
   nlinarith
 
 theorem contrast (a b c : ℝ) (ha : a≠0) (hb : b≠0) :
-    (a*c)/(a*b)=c/b := by field_simp
+    (a*c)/(a*b)=c/b := by field_simp; ring
 theorem rankOne (a b c d : ℝ) : (a*b)*(c*d)=(a*d)*(c*b) := by ring
 theorem composition (q x y : ℝ) : (q*x*x)*(q*y*y)=(q*x*y)^2 := by ring
 theorem slope (a b c x y z : ℝ) (h : x≠y) (j : y≠z) :
@@ -188,7 +185,7 @@ theorem five {ι : Type} (s : Finset ι) (w u v : ι → ℝ) (a d m : ℝ)
 theorem oneExit (k T m R G N h c : ℝ) (hm : m ≠ 0) (hr : R ≠ 0) :
   (k*(G*N*m/R^2)*T^2)*(k*R)^2*h*c =
     2*(h*k^2*T/(2*m))*(c*k*T)*N*(G*m^2) := by field_simp; ring
-theorem matched (x y b : ℝ) : (x+b)+(x-b)=2*x := by ring
+theorem matched (x b : ℝ) : (x+b)+(x-b)=2*x := by ring
 theorem blind (x b k : ℝ) : x+k+(b-k)=x+b := by ring
 theorem hidden (q z k : ℝ) : (q+k)+(z-k)=q+z := by ring
 theorem census (x y l : ℝ) : (x+l)+(y-l)=x+y := by ring
@@ -200,7 +197,7 @@ theorem cyclic (x y z : ℝ) :
     ((z-x)^4-(z-x)^2*(z+x-2*y)^2)=0 := by ring
 
 -- Stability, compensating momentum and the passive completion.
-theorem current (dx q ω : ℝ) (h : ω≠0) : ω*(-dx*q/ω) = -dx*q := by field_simp
+theorem current (dx q ω : ℝ) (h : ω≠0) : ω*(-dx*q/ω) = -dx*q := by field_simp; ring
 theorem pairWork (E x : ℝ) (h : x≠0) : (E/x-E*x)*x=E*(1-x^2) := by field_simp; ring
 theorem cubic (s b a k : ℝ) : (s+1)*(s^2+b*k^2)+a*k^2 =
    s^3+s^2+b*k^2*s+(b+a)*k^2 := by ring
@@ -226,6 +223,39 @@ theorem loss (x : ℝ) : 1+x^2-2*x=(x-1)^2 := by ring
 theorem single (x : ℝ) : (1-x^2)^2+(2*x)^2=(1+x^2)^2 := by ring
 theorem settle (q x : ℝ) : q*(1-x)+q*x=q := by ring
 theorem aliasing (p r a : ℝ) : (p+r)*a-p*a=r*a := by ring
+theorem oneMore {P Y : Type} {obs : P → Y} {f q : P → ℝ}
+    (bad : ¬Ident obs f) (r : ℝ)
+    (align : ∀ x y, obs x = obs y → q x - q y = r * (f x - f y)) :
+    Ident (fun x => (obs x,q x)) f ↔ r ≠ 0 := by
+  constructor
+  · intro h e
+    apply bad
+    intro x y he
+    have g := align x y he
+    rw [e,zero_mul] at g
+    exact h x y (Prod.ext he (sub_eq_zero.mp g))
+  · intro hr x y hh
+    have he : obs x = obs y := congrArg Prod.fst hh
+    have eq : q x = q y := congrArg Prod.snd hh
+    have g := align x y he
+    rw [eq,sub_self] at g
+    exact sub_eq_zero.mp ((mul_eq_zero.mp g.symm).resolve_left hr)
+
+theorem twoReaders (d e t u x y : ℝ) (hd : d≠0) (he : e≠0)
+    (h : d*t=e*u) (j : d*x=e*y) : t/x=u/y := by
+  calc
+    t/x = (d*t)/(d*x) := (homogeneous t x d hd).symm
+    _ = (e*u)/(e*y) := by rw [h,j]
+    _ = u/y := homogeneous u y e he
+
+theorem pin (a b h k : ℝ) (h1 : k ≠ 0)
+    (q : a/h=b/k) (e : h=k) : a=b := by
+  rw [e] at q
+  exact (div_left_inj' h1).mp q
+theorem genuine (x y z : ℝ) (h : x≠0) (e : x*y=x*z) : y=z := mul_left_cancel₀ h e
+theorem markGain (r q b : ℝ) (h : b≠0) : r*b*(q/b)=r*q := by field_simp <;> ring
+theorem transfer (h m c g u : ℝ) (hh : h≠0) (hc : c≠0) (hu : u≠0) :
+    (g/u)*(m*u)^2/((h*u)*c)=g*m^2/(h*c) := by field_simp <;> ring
 end L379
 #print axioms L379.factor
 #print axioms L379.obstruction
@@ -281,3 +311,9 @@ end L379
 #print axioms L379.single
 #print axioms L379.settle
 #print axioms L379.aliasing
+#print axioms L379.oneMore
+#print axioms L379.twoReaders
+#print axioms L379.pin
+#print axioms L379.genuine
+#print axioms L379.markGain
+#print axioms L379.transfer
