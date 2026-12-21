@@ -1,0 +1,30 @@
+rank 4 first determinant -1/192
+IR-degree-0 unsat 
+IR-degree-1 unsat 
+IR-degree-2 unsat 
+IR-degree-3 sat w0=1 w1=-9 w2=16 w3=-8 w4=0
+IR-degree-4 sat w0=31/32 w1=-269/32 w2=223/16 w3=-11/2 w4=-1
+degree3-unique unsat 
+degree4-complete unsat 
+compactification-gap unsat 
+ratio-flat-radiation unsat 
+any-direct-moment unsat 
+extra-layer-direction sat w0=32/33 w1=-278/33 w2=14 w3=-184/33 w4=-32/33
+lens-ambiguity unsat 
+disjoint-rival sat x=2 y=3
+clock-affine unsat 
+density-mimic sat a=1 b=2 r=1 s=1/16
+redshift-breaks-copy unsat 
+drifting-mass-restores sat a=1 b=2 k=1/2 r=1 s=1/16
+same-expansion-G sat /0=[(3, 1/2) -> 6, (3, 1) -> 3, else -> 0] a=1 u=1/2 v=6 x=1 y=3
+gain-ratio unsat 
+charge-cancellation sat x=1/2 y=0.8660254037?
+geometric-redshift-vs-drift sat a=1/2 x=1 y=2
+finite-prefix unsat 
+support-slope unsat 
+oscillator-impulse sat a=1/4 b=3/4 c=-3/2 d=-1/2
+oscillator-wronskian unsat 
+odd-shape unsat 
+clock-background sat k=26/25 x=100 y=104
+dwell sat q=4 x=40 y=42
+summary {'unsat': 16, 'sat': 12}
