@@ -1,0 +1,47 @@
+https://github.com/prabhatg/no-time-physics/actions/runs/50821223371
+Job 156844004501
+Commit 57d8b9ffb7c21dd8d9b916eeb5a686f6f20b7f84
+Archive SHA-256 07b040a7be5897b36899659377d84d49b5ce33965488a343d06d21c18fc561f7  LAW-0386.zip
+GitHub Actions clean archive replay, timestamp prefixes removed
+BEGIN386 CLEAN
+Python 3.12.3
+4.15.4 0.8.0 1.14.0
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Lean passed with 16 declarations
+exact gates.log
+exact anchor.log
+exact moments.log
+exact gaps.log
+exact detector.log
+exact static.log
+exact force.log
+exact torque.log
+exact six.log
+exact reconstruct.log
+exact challenge.log
+exact records.tsv
+exact trials.tsv
+exact stats.tsv
+exact results.svg
+LAW-0386 replay passed
+END386 CLEAN
+
+Independent clean extraction in the continuation workspace, Python-only
+Python 3.12.16
+4.15.4 0.8.0 1.14.0
+exact gates.log
+exact anchor.log
+exact moments.log
+exact gaps.log
+exact detector.log
+exact static.log
+exact force.log
+exact torque.log
+exact six.log
+exact reconstruct.log
+exact challenge.log
+exact records.tsv
+exact trials.tsv
+exact stats.tsv
+exact results.svg
+LAW-0386 replay passed

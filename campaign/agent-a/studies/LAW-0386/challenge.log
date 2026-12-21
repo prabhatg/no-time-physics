@@ -1,0 +1,31 @@
+additive rival: 188 Arb cells passed
+difference moment -2 0
+difference moment -1 0
+difference moment 0 0
+difference moment 1 0
+difference moment 2 0
+difference moment 3 0
+z .25 delta K [-2.021856917e-7 +/- 5.49e-18]
+z 1 delta K 0
+z 2 delta K [8.247489145e-7 +/- 1.63e-17]
+z 4 delta K [9.173980036e-7 +/- 1.88e-17]
+records 1 12 valid 14 mean 0.8233259 [0.7636068,0.8830449] hits 0 of 32 [0.0000,0.1089]
+records 1 16 valid 32 mean 1.0300596 [0.9936067,1.0665125] hits 7 of 32 [0.0928,0.3997]
+records 1 20 valid 32 mean 1.0034446 [0.9937392,1.0131500] hits 24 of 32 [0.5660,0.8854]
+records 1 24 valid 32 mean 0.9992764 [0.9907517,1.0078010] hits 25 of 32 [0.6003,0.9072]
+records 2 12 valid 0 mean nan [nan,nan] hits 0 of 32 [0.0000,0.1089]
+records 2 16 valid 1 mean 0.5032221 [nan,nan] hits 0 of 32 [0.0000,0.1089]
+records 2 20 valid 18 mean 0.9272248 [0.8655464,0.9889032] hits 5 of 32 [0.0528,0.3279]
+records 2 24 valid 32 mean 1.0000067 [0.9626203,1.0373931] hits 8 of 32 [0.1146,0.4340]
+Fisher n 20766 background 0 power 0.9466779
+Fisher n 25000 background 0 power 0.9824363
+Fisher n 30000 background 0 power 0.9956698
+Fisher n 40000 background 0 power 0.9998145
+Fisher n 20766 background 0.0001 power 0.8657558
+Fisher n 25000 background 0.0001 power 0.9379861
+Fisher n 30000 background 0.0001 power 0.9779451
+Fisher n 40000 background 0.0001 power 0.9979252
+Fisher n 20766 background 0.0005 power 0.5594823
+Fisher n 25000 background 0.0005 power 0.6910982
+Fisher n 30000 background 0.0005 power 0.8038477
+Fisher n 40000 background 0.0005 power 0.9312863

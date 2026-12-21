@@ -1,0 +1,19 @@
+outer, inner, witness inner [0.60314119 +/- 3.24e-9] [2.1275833e-21 +/- 2.08e-29] [0.0093934075 +/- 2.73e-11]
+reentry cells 815
+t 2.0 off-cut zeros 0
+t 3.5 off-cut zeros 2
+t 4.0 off-cut zeros 0
+t 4.5 off-cut zeros 2
+degree 5 numerical control 0.00064172038 returns 0
+zoom step 4 Z6 3.74722219e-06 returns 3
+zoom step 2 Z6 3.74722183e-06 returns 3
+zoom step 1 Z6 3.74722181e-06 returns 3
+scramble 0 Z6 3.74769347e-06 returns 24
+scramble 1 Z6 3.74781248e-06 returns 24
+scramble 2 Z6 3.74779448e-06 returns 23
+scramble 3 Z6 3.74767516e-06 returns 26
+scramble 4 Z6 3.7479329e-06 returns 23
+scramble 5 Z6 3.74793361e-06 returns 21
+scramble 6 Z6 3.74802111e-06 returns 26
+scramble 7 Z6 3.74779249e-06 returns 24
+degree 6 mean 3.74783196e-06 replicate SE 4.2971e-11 Z5/Z6 171.22
