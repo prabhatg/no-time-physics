@@ -1,0 +1,42 @@
+45 exclude False LR 2.225678
+50 exclude False LR 1.226156
+56 exclude False LR 0.2684946
+63 exclude True LR 0.01217161
+71 exclude True LR 5.184335e-05
+79 exclude True LR 2.705493e-08
+89 exclude True LR 1.689448e-13
+100 exclude True LR 1.438406e-20
+110 exclude True LR 9.699239e-28
+130 exclude True LR 7.019016e-44
+140 exclude True LR 2.818334e-52
+160 exclude True LR 4.499931e-69
+180 exclude True LR 1.392785e-85
+sign contour -1 pole 57.143098 half 28.571549
+sign contour -1 pole 56.945861 half 28.472931
+sign contour 0 pole 57.178451 half 28.589226
+sign contour 0 pole 56.976328 half 28.488164
+sign contour 1 pole 57.213805 half 28.606902
+sign contour 1 pole 57.006868 half 28.503434
+Kapner recasts 73.86888 73.08407
+bracket 25 0.0009059 0.0024758 0.0158573
+bracket 50 0.0158573 0.0246063 0.0868705
+bracket 100 0.0868705 0.1012149 0.2067868
+bracket 200 0.2067868 0.2137461 0.2901236
+bracket 400 0.2901236 0.2912585 0.3214192
+anchor diagnostic um 101.754
+anchor diagnostic um 92.491
+anchor diagnostic um 50.877
+R 10 band pair extra 0.0013327964 0.00089633096 0.00090826647
+R 20 band pair extra 5.9533618e-06 9.289205e-07 1.0859827e-06
+R 40 band pair extra 1.8290706e-10 5.541856e-13 1.4243035e-11
+bracket 25 0.0009059 0.0024758 0.0158573
+bracket 50 0.0158573 0.0246063 0.0868705
+bracket 100 0.0868705 0.1012149 0.2067868
+bracket 200 0.2067868 0.2137461 0.2901236
+bracket 400 0.2901236 0.2912585 0.3214193
+anchor diagnostic um 101.754
+anchor diagnostic um 92.491
+anchor diagnostic um 50.877
+R 10 band pair extra 0.0013327964 0.00089633096 0.00090826647
+R 20 band pair extra 5.9533618e-06 9.289205e-07 1.0859827e-06
+R 40 band pair extra 1.8290706e-10 5.541856e-13 1.4243035e-11
