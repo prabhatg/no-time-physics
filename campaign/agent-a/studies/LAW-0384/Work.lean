@@ -37,7 +37,7 @@ theorem clock_ratio (a b c u k : ℝ) (hk : k ≠ 0) :
   rw [clock_gap,clock_gap,mul_div_mul_left _ _ hk]
 
 theorem cubert_control (x y : ℝ) (hx : 0 ≤ x) (hy : 0 ≤ y) :
-    |x-y|*y^2 ≤ |x^3-y^3| := by
+    |x-y| *y^2 ≤ |x^3-y^3| := by
   rw [show x^3-y^3=(x-y)*(x^2+x*y+y^2) by ring, abs_mul]
   apply mul_le_mul_of_nonneg_left _ (abs_nonneg _)
   exact le_trans (by nlinarith : y^2 ≤ x^2+x*y+y^2) (le_abs_self _)
@@ -80,7 +80,7 @@ theorem moment_bound (x y : ℝ) : ((x+y)/2)^2 ≤ (x^2+y^2)/2 := by
   nlinarith [sq_nonneg (x-y)]
 
 theorem correction (a b w : ℝ) (ha : a ≠ 0) (hb : b ≠ 0) (hw : w ≠ 0) :
-    (w/(a*b))*(1/w)=1/(a*b) := by field_simp
+    (w/(a*b))*(1/w)=1/(a*b) := by field_simp <;> ring
 
 theorem charge_transport (a b c u v : ℂ) (hb : b ≠ 0) :
     (a*u/b)*(b*v/c)=a*(u*v)/c := by
@@ -153,6 +153,44 @@ theorem switch (s : ℝ) (hs : s^2=1/2) :
   simp only [prodM, Mat.mk.injEq]
   exact ⟨by nlinarith, by nlinarith, by nlinarith, by nlinarith⟩
 
+
+def primitive (x : ℝ) : ℝ :=
+  3*x^2+6*x^3+3*x^4-12*x^5/5-3*x^6-6*x^7/7
+theorem primitive_deriv (x : ℝ) :
+    HasDerivAt primitive (6*x*(1-x)*(1+x)^4) x := by
+  unfold primitive
+  convert (((((((hasDerivAt_id' x).pow 2).const_mul 3).add
+      (((hasDerivAt_id' x).pow 3).const_mul 6)).add
+      (((hasDerivAt_id' x).pow 4).const_mul 3)).sub
+      ((((hasDerivAt_id' x).pow 5).const_mul 12).div_const 5)).sub
+      (((hasDerivAt_id' x).pow 6).const_mul 3) |>.sub
+      ((((hasDerivAt_id' x).pow 7).const_mul 6).div_const 7)) using 1
+  <;> ring
+
+theorem radiation :
+    (∫ x : ℝ in (0:ℝ)..1, 6*x*(1-x)*(1+x)^4) = 201/35 := by
+  rw [intervalIntegral.integral_eq_sub_of_hasDerivAt
+    (f := primitive) (fun x _ => primitive_deriv x)
+    (by apply Continuous.intervalIntegrable; fun_prop)]
+  norm_num [primitive]
+
+theorem normalization : (2:ℝ)^2 / (201/35) = 140/201 := by norm_num
+
+theorem radiation_fail (w : ℝ) (h : w ≠ 0) :
+    (140:ℝ)*w^2 ≠ 201*w^2 := by
+  have hp : 0 < w^2 := sq_pos_of_ne_zero h
+  nlinarith
+
+theorem deformation (h d t : ℝ) : (1-(h+t*d))=(1-h)-t*d := by ring
+
+theorem transfer (s x r : ℝ) (hx : 0 < x) (h : r ≤ s) :
+    x*r ≤ x*s := mul_le_mul_of_nonneg_left h hx.le
+
+theorem friedmann (g n e a : ℝ) (ha : a ≠ 0) (hn : n ≠ 0)
+    (h : 3*a^2/n^2 = g*e/a^2) : 3*a^4=g*e*n^2 := by
+  field_simp at h
+  nlinarith
+
 end L384
 #print axioms L384.lens_factor
 #print axioms L384.lens_decreasing
@@ -182,3 +220,10 @@ end L384
 #print axioms L384.det_product
 #print axioms L384.wronskian
 #print axioms L384.switch
+#print axioms L384.primitive_deriv
+#print axioms L384.radiation
+#print axioms L384.normalization
+#print axioms L384.radiation_fail
+#print axioms L384.deformation
+#print axioms L384.transfer
+#print axioms L384.friedmann
