@@ -1,0 +1,11 @@
+1. Growing root vs LAW-0362: A's Laplace root 0.37559833144084+5.05223865397196i;
+   B's LAW-0362 check gave frequency 5.05224 -/+ 0.375598i per L from the zero -25.38404131+3.795224817i.
+   sqrt(-z0) = (5.05223865397 - 0.37559833144j) -> same growth rate and frequency: the instability is the LAW-0362 zero pair.
+2. Frame-dragging relation: 16K^2/(24 sqrt6/(5 pi)) with K=0.766271975028 = 2.51026099198 (A 2.510260992)
+   gamma-1 = 2 a0 at rho=2^32: 57.106699 ppm (A 57.1102570555)
+3. alpha1 scaling: fitted exponent d log alpha1 / d log rho = -0.2497 (rho^-1/4 is -0.25)
+   |alpha1| < 62 ppm needs log2 rho > 74.37, i.e. rho^(1/4) > 3.95e+05
+   |alpha1| < 43 ppm needs log2 rho > 76.48, i.e. rho^(1/4) > 5.7e+05
+   If rho is the density in smoothing units (as in LAW-0369), rho^(1/4) = l_k/l, so LAGEOS gives l_k/l > ~5e5.
+   At LAW-0347's l_k range (4e-26 to 2e-18 m) with l = l_P = 1.616e-35 m: l_k/l = 2.5e+09 to 1.2e+17 -> alpha1 ~ 0.0099 to 2e-10 ppm
+4. With Cassini 2-sigma gamma-1 < 6.7e-5 and the 2.510 relation: |1-D| < 0.0130 (Gravity Probe B measures D to about 19%)
