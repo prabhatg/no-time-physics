@@ -1,0 +1,22 @@
+sharp link logZ logBF vs sharp link -2logZ+2n -24.5363534 0 49.0727069
+sharp BD logZ logBF vs sharp link -2logZ+2n -3800.53635 -3776 7601.07271
+lift link logZ logBF vs sharp link -2logZ+2n -0.00255840025 24.533795 2.0051168
+lift BD logZ logBF vs sharp link -2logZ+2n -2.19978298 22.3365705 6.39956596
+free slope k 0..9 logZ logBF vs sharp link -2logZ+2n -0.933424589 23.6029289 5.86684918
+x, disagreement I, log s sd bound 100, full void I per check 0.224427247 0.21089377 0.217754994 0.200184651
+x, disagreement I, log s sd bound 100, full void I per check 2.39837261 0.922261531 0.104129301 0.574917173
+D se I log s, sd bound 100, N detect, N 1pct se D 0.015593936 0.00612372436 1.62113894 0.0785398163 7 1543
+Laplace n, independent per M sigma .01, nominal vs conservative 1 14
+clock corr residual se annual limit years 0 4.3137825 3.51465746 2
+clock corr residual se annual limit years -1 6.09979346 3.51465746 4
+clock corr residual se annual limit years 0.5 3.05112096 3.51465746 1
+hops runs threshold size power 100 247 12618 2.84838797e-07 0.90173826
+hops runs threshold size power 80 197 8094 2.82844304e-07 0.900174496
+e var ratio purity S n power 0.1 2.07856742 0.481444639 0.996155175 129 0.902767982
+e var ratio purity S n power 0.25 2.23570226 0.449793405 1.06983012 105 0.901493847
+e var ratio purity S n power 0.5 2.70710678 0.382683432 1.24183805 67 0.906091682
+e var ratio purity S n power 0.75 4.12132034 0.283009382 1.55544541 31 0.906594713
+e var ratio purity S n power 0.9 8.36396103 0.184252871 1.99258222 13 0.918009351
+photon joint vs product, known p q
+20490 10866 2.82425432e-07 0.900517969
+one bath, second bath twice T residual for x=.6 y=.4 2.16395341 0.69085251

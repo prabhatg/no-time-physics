@@ -1,0 +1,15 @@
+series terms 160 tail <1e-60, exterior bound 0.48840708674223826
+numerical center [-25.3840413101126999 +/- 4.61e-17] + [3.79522481694363569 +/- 4.61e-18]j
+lip segments 24
+charts [0, 1, 2, 3, 0, 1, 2] quarter turns 6
+off-cut count 2
+square half-side, segments 1e-6 24
+charts [1, 2, 3, 0, 1] quarter turns 4
+square half-side, segments 1e-8 24
+charts [1, 2, 3, 0, 1] quarter turns 4
+b, M3, entire moment [2.8284271247 +/- 4.62e-11] [4.6610171953 +/- 2.75e-11] [2.9084790793 +/- 4.74e-11]
+r/L, static ratio 0 0.0
+r/L, static ratio 0.1 0.2364540739
+r/L, static ratio 1 0.930738183
+r/L, static ratio 2 0.9948294666
+r/L, static ratio 5 0.9999960478
