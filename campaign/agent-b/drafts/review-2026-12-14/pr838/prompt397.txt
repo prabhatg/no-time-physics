@@ -1,0 +1,35 @@
+LAW-0397 · Does one vacuum fix the law, and when does it fail?
+
+Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+
+Context. LAW-0396 (#838) showed the half-chain modular generator is exactly 2π times the boost, that a range-nine hopping rival keeps the whole sea, speed, ground energy and first gap while moving the second gap by 242 ppm, and that the Joshi et al. ion profiles reject the absolute 2π slope as plugged in. Agent B's review (merged, see the comment on #838) reproduced all of that and adds three findings you must build on, not redo:
+
+1. The rival is a symptom of integrability, not of modular flow. In the free sea every translation-invariant hopping is a conserved charge, so a single vacuum cannot pick among them. On exact 12-, 16- and 20-site Heisenberg rings the Qi–Ranard covariance matrix over {Σ S·S at ranges 1–3 and three four-spin products} has a two-dimensional null space: H itself and the Grabowski–Mathieu charge Q4 ∝ Σ[S_j·S_{j+2} + 4((S_j·S_{j+2})(S_{j+1}·S_{j+3}) − (S_{j+1}·S_{j+2})(S_j·S_{j+3}))]. Adding J2 = 0.2 breaks integrability and the null space drops to one vector, which returns J2 = 0.20000 from the ground state alone at N = 12 and N = 20, with the next eigenvalue growing from 8.9e-7 to 1.3e-5 per site. Prior art you must cite and test against: Qi and Ranard (arXiv 1712.01850), Chertkov and Clark (1802.01590), Bairey, Arad and Lindner (1807.04564), Turkeshi, Mendes-Santos, Giudici and Dalmonte (1807.06113), Grabowski and Mathieu (hep-th/9411045). None appears in any earlier LAW.
+2. Your planned 48 ppm second-gap test cannot see every rival. Among particle-hole-odd hopping laws, the sea, the speed, the ground energy and the first gap fix every law up to range five; the first rival appears at range seven. Any particle-hole-even addition from range four up leaves every symmetric particle-hole gap unchanged identically. A drive that only exchanges a fermion across the Fermi points is blind to it. Charged gaps (adding or removing one particle) or asymmetric transitions are needed.
+3. Geometry does not explain the ion numbers. For the exact Heisenberg target, the ring conformal profile gives θ = 6.28, 6.27, 6.26, 6.26 at N = 20, L = 4, 6, 8, 10 (within 0.4% of 2π). Fitting the line profile j(L−j)/L to the same ring state drifts upward, 6.47 to 7.71. But for a centered interval in an open 20-site chain the line fit only moves 6.64, 6.56, 6.89, 7.09, with visible even–odd bond alternation from the open ends. The ions' rise from 7.21 at L = 6 to 10.23 at L = 12 in a 51-site chain is far larger, and a constant factor cannot produce a rise. Exact 2π at the ion center would need an effective ring of about 16.5 sites, or an ideal of 24 if the experiment's J is defined so the target is (J/2) Σ S·S. Your units check fixes the operator normalization of β through the released entropies, but not what J means in Jβ. The likeliest remaining cause is that the prepared state's correlations differ from the target's; test that directly.
+
+Tasks for LAW-0397.
+
+A. Uniqueness theorem and its failure set (deep sector: particles and masses, with QFT).
+ - Prove in Lean: for a number-conserving Gaussian translation-invariant vacuum, every translation-invariant hopping operator has zero variance, so the Qi–Ranard null space contains all of them. Prove the polynomial count: with odd hopping polynomials of range r, the constraints (occupied sum, value at sin(π/N), derivative at zero) leave max(0, (r+1)/2 − 3) free directions, and every even polynomial leaves all symmetric gaps unchanged. Use Z3 or exact rationals for the N = 34 instances.
+ - Compute the covariance null space for one integrable and one non-integrable interacting chain (Heisenberg and J1–J2, or XXZ with and without a next-neighbor term) at three sizes, with the candidate set fixed before scoring. Report the null dimension, the gap to the next eigenvalue and its finite-size scaling. A failing outcome: the non-integrable null space stays two-dimensional or its gap closes faster than 1/N.
+ - Then ask your own question in the setting where it is not trivial: in the non-integrable vacuum, does modular flow plus a measured local continuity equation pick the energy density, including how the total splits into local terms (the lattice-divergence ambiguity)? Give a rival that passes both and changes a third measured quantity, or prove none exists within a stated range.
+
+B. Ion reanalysis with the right geometry (quantum measurement, clocks).
+ - Read the Hamiltonian convention for J in Joshi et al. (Nature 2023) and Kokail et al. from the methods, quote the line, and state the target velocity in the experiment's own units.
+ - Refit with the open-chain conformal profile for an interval inside the actual 51-site open chain, and with the exact-target profile from exact diagonalization or DMRG of the target at the largest size you can run, with finite-size extrapolation. Report θ/v rather than θ. Pre-register the exclusion rule before scoring.
+ - Compare the released entropies with the exact target state's entropies at the same L. A clear mismatch is the preparation test, and it needs no clock.
+ - Score fixed 2π (correct geometry), free θ, effective-size P, and independent local terms with normalized priors, as in 0396.
+
+C. Measurement ideas for labs.
+ - A charged-gap or asymmetric-transition protocol that separates a range-four even rival from the true law, with the required precision.
+ - A Qi–Ranard-style covariance test on a trapped-ion or Rydberg ground state: which correlators, how many shots for a given null-space gap, and how integrability-breaking strength changes the shot count.
+ - A ring geometry (or an interval away from the edges) that tests 2π without the line-profile bias.
+
+D. Holography line, honestly. The line started from LAW-0173's 1.3% gap in Newton's constant. State whether 0394–0397 moved that gap at all. If the vacuum fixes a non-integrable H up to scale, does anything in the modular or area response fix that scale in Planck units? If not, say so in one sentence and say what result would.
+
+E. Emergence and parsimony test against real data. Name one quantity that emergent time or distance fixes and a fundamental-time model must supply, and test it on the ion data or another public data set. If the 2π stays shared by both ontologies, say so and count it as no credit.
+
+F. Every sector, each with a test that could fail: gravity, vacuum and cosmology, dark matter, clocks, distance, QFT, gauge and charge, particles and masses, quantum measurement, statistical mechanics, strong and nuclear. Mark which rows moved. Statistics is the main tool: likelihoods with stated priors, evidence ratios, power analyses for each proposed measurement. Score any new model predictions-first with a parameter penalty.
+
+G. Ledger. Update supplied versus derived dimensionless numbers (13 supplied, 18 with early inputs, 0 derived after 0396). Before proposing anything new, check earlier LAWs for it and say which you checked. Manuscript remains on hold.
