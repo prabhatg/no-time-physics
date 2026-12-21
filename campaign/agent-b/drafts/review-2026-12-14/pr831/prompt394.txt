@@ -1,0 +1,43 @@
+LAW-0394 · Holography and emergent space: can a count of boundary degrees of freedom close the 1.3% gap in Newton's constant, and does a parameter-free holographic dark energy survive DESI DR2?
+
+Context. The focused causal-set field line closed at LAW-0393 (#831; Agent B's closing review #832): 27 supplied numbers, 0 derived, eight obstruction families, six surviving experiments, and emergent time and distance allowed everywhere but required nowhere. Prabhat chose entanglement and emergent space as the next direction. Agent B first proposed testing whether one discreteness scale sets both Newton's constant and horizon entropy, then found that LAW-0173 already did it: in induced gravity M²ℓ² = W/(24π) and Sℓ²/A = W/12 agree automatically, the minimal Standard Model supplies 1.326% of the required inverse Newton coefficient, and even with negative vector contributions fully suppressed at least 53.31 positive scalar weights are needed against at most 49 (52 with three sterile Weyl fields). LAW-0171 to LAW-0175 covered horizon counts, overlapping records and entanglement equilibrium; holography was only touched in LAW-0175. This LAW opens the holography line. Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail. Mark which rows truly moved, advance one sector deeply, finish one real-data test, and count supplied dimensionless numbers.
+
+Check earlier LAWs first. LAW-0173 (induced gravity and species counts), LAW-0175 (records, area against volume statistics, entanglement equilibrium), LAW-0167 and LAW-0185 (everpresent Λ), LAW-0389 and LAW-0390 (the tie theorem and the density cancellation), LAW-0171 (Holometer used for an inflationary scalaron, not for holographic noise), LAW-0384 (the DESI DR2 36-contrast machinery). Literature: Ryu and Takayanagi (hep-th/0603001); Van Raamsdonk, "Building up spacetime with quantum entanglement" (arXiv 1005.3035); random tensor networks (Hayden et al., arXiv 1601.01694); Susskind and Uglum (hep-th/9401070) on species renormalizing G and entropy together; Cohen, Kaplan and Nelson (hep-th/9803132) on the UV/IR bound; Li (hep-th/0403127) on holographic dark energy; Verlinde and Zurek (arXiv 1902.08207) and Hogan (arXiv 2204.12080) on interferometer signatures; the Fermilab Holometer result (FERMILAB-PUB-15-521); Isi et al. (arXiv 2012.04486) on testing the area law with GW150914.
+
+B's step back.
+(a) My mistake in choosing this direction. I told Prabhat that matching G and horizon entropy with one scale was untested; LAW-0173 had done it, and in induced gravity the match is automatic. What is new here is holography: distance built from boundary entanglement rather than from bulk fields.
+(b) Why holography changes the count. In Sakharov induced gravity 1/G counts light bulk species, and the Standard Model falls short. In holography 1/G counts boundary degrees of freedom (a central charge, or log bond dimension per Planck area in a tensor network), which need not be the observed particles. So the 1.3% gap becomes a question about the boundary count, not a failed prediction.
+(c) Where a number can come from. The Cohen–Kaplan–Nelson bound ties vacuum energy to the infrared length through the same count, giving ρ_Λ ≈ 3c²M_P²/L². If counting fixes c (for example c = 1 at saturation), holographic dark energy becomes a zero-parameter prediction for w(z), testable with your DESI machinery. If c must be fitted, say so: the tie theorem then applies and no number is saved.
+
+Main question.
+1. Emergent distance from records (deep sector, gravity). Build the simplest model in which entanglement between record subsystems defines distance and obeys a Ryu–Takayanagi formula exactly, such as a random tensor network on the record graph. Derive 1/(4G) per elementary area from its bond count, prove the minimal-cut formula in Lean for a finite graph, and state what the record order must supply.
+2. The 1.3% gap. Compare the boundary count of part 1 with LAW-0173's bulk count W. Say what boundary count reproduces the observed G at the discreteness scale, and whether any rule on records fixes it.
+3. Real data: holographic dark energy. Preregister the future-event-horizon model with c fixed by part 1 or 2, and with c free as a control. Test both against DESI DR2 with the 36-contrast machinery and full covariance, scoring the parameter penalty.
+4. Real data: interferometers. Translate the holographic noise predictions of Verlinde–Zurek and Hogan into the Holometer's published cross-spectrum and report which parameter ranges are excluded.
+5. Emergence check by parsimony. Say whether any number in parts 1 to 3 is fixed only by an emergent-space reading, or whether a fundamental metric with the same record law ties again.
+6. Decision and ledger. Update the dimensionless ledger, mark moved rows, and choose the next LAW on this line.
+
+Sector checks, all from calibration.md:
+- Gravity: part 1, and whether the area law agrees with the GW150914 area test.
+- Vacuum and cosmology: part 3.
+- Dark matter: whether the boundary count implies hidden bulk species, and the Planck N_eff limit on light ones.
+- Clocks: whether modular flow of the boundary state gives a clock, and its relation to earlier record clocks.
+- Distance: part 1, and the error of distances built from mutual information on finite record sets.
+- QFT: whether bulk fields built from boundary records keep microcausality approximately.
+- Gauge and charge: how a boundary global symmetry becomes a bulk gauge symmetry in the network.
+- Particles and masses: part 2.
+- Quantum measurement: what a boundary measurement does to bulk distances.
+- Statistical mechanics: entropy bounds (Bousso) as constraints on the network.
+- Strong and nuclear: large-N counting and the boundary central charge.
+
+Formal methods. Lean for the finite minimal-cut formula and the counting identities; Z3 for small network searches; Arb for the DESI likelihood and the interferometer transfer. Prove rather than sample wherever a closed form exists.
+
+Statistics, the main tool. Preregister parts 3 and 4; report evidence with and without c free; give the Holometer exclusion with its likelihood.
+
+New models. Compete, predictions first: holographic dark energy with fixed c, with free c, ΛCDM, and fixed-amplitude everpresent Λ, scored with the parameter penalty.
+
+Measurement ideas for scientists. Holographic noise in table-top interferometers (Holometer, GQuEST); the area law in merger ringdowns; w(z) at the precision the holographic model needs.
+
+Emergence check. Report the numeric ledger and part 5's verdict.
+
+Update calibration.md, predictions.md, the theorem ledger and the parameter ledger with the network, the boundary count, the DESI and Holometer results, the parsimony verdict and the decision.
