@@ -643,3 +643,32 @@ No fundamental constant moved from supplied to selected. In all sectors an equal
 |Measurement and reservoirs|Shared optical modes allow differential parity|No unique quantum dynamics. Retain the reciprocal thermal test.|
 
 No new fundamental row moved. The assumed identity of cutoff and unreduced Planck scale was an extra input.
+
+## LAW-0381 · Finite spectrum and continuum thresholds
+
+[Sector table](studies/LAW-0381/README.md) · [Theorems and costs](studies/LAW-0381/audit.md) · [Selection test](studies/LAW-0381/order.md)
+
+|Question|Output|Still supplied|
+|---|---|---|
+|Does incidence determine transport?|First three trace coefficients given counting norm and unit links. The six-cycle admits two signs with the same three coefficients.|Operator, normalization, flux and profile, continuum limit|
+|Do gravity and vacuum determine color?|Positive matched profiles give a color difference of .10013 in K. The capped positive action has a bare vacuum floor.|Local terms, subtraction, moment prescription and scale|
+|Can a spectrum predict weak and strong response?|Common adjoint mass ruled out conditionally. Flat split needs ratio above 5900 even at ±1% K. Two fitted masses restore agreement.|C, cutoff, representations, thresholds and matching|
+|Can drift or scaled force identify the physics?|Conditional 143.50 slope. Ideal launch labels remove the two-stream selection error.|Scalar dynamics, sensitivities, interferometer and velocity calibration|
+|Time and distance|Independent relative mark and echo interventions pass under stated errors.|Reference, marker stability, propagation speed and turnaround. Equal-record metric survives.|
+
+No new fundamental selection. [Handoff](LAW-0381-handoff.md).
+
+### Additional signed acceptance calibration for LAW-0381
+
+This is a post-protocol design calculation from [controls.py](studies/LAW-0381/controls.py). Take attraction as positive after subtracting zero-source phase. Use the same positive normalization Φ* as in the report. The ideal two streams have normalized phases $P_s/\Phi_*$ and signed normalized contrast as follows, before any mixture.
+
+|Yukawa injection|Launch m/s|s=1|s=2|s=4|Contrast|
+|---|---:|---:|---:|---:|---:|
+|0|−.08|1.08601774|1.08601774|1.08601774|0|
+|0|+.08|.92524458|.92524458|.92524458|0|
+|.005|−.08|1.09009396|1.08834442|1.08658434|+.00174804|
+|.005|+.08|.92858119|.92702626|.92561827|+.00157593|
+|.00001|−.08|1.08602589|1.08602239|1.08601887|+.0000034961|
+|.00001|+.08|.92525126|.92524815|.92524533|+.0000031519|
+
+For a tag error probability e write $q=1-2e$. If the accepted true imbalance is δ, conditioning on each measured label gives mean signs $(\delta\pm q)/(1\pm\delta q)$. Equalizing the measured labels therefore leaves imbalance $d=\delta(1-q^2)/(1-\delta^2q^2)$. With δ=.01 reversed in the middle and D the positive unnormalized phase separation of the two Newtonian streams, the false contrast is $18\arctan[d\tan(D/2)]/(7\Phi_*)$. It reaches the small ideal injection .00000332396 at **e≈.00040213**, about four mistags per ten thousand. For a 10% systematic budget the crossover is **e≈.0000402**. These refer to residual symmetric errors without deconvolution, assuming exact velocity lines and no within-label bias. A real continuous cloud and correlated readout need a separate bound. This is an engineering criterion, not an observed tag accuracy.

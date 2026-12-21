@@ -615,3 +615,11 @@ At LAW-0320 the nonlocal length proposed in #681 was uncalibrated. LAW-0321 sets
 * [Three phases](studies/LAW-0380/instrument.md). Predict P4=9P2−8P1 for supported matched trajectories and an additive tide. A 1% selection change can imitate the injected violation. Continuous clouds can survive 0379's fixed-time doubled-range threshold.
 * [Operational scale](studies/LAW-0380/audit.md). Independent 4% time and 5% distance tests pass conditionally. Both retain a fundamental metric.
 * [Next](LAW-0380-handoff.md). Test kinetic and anomaly weights from one spectrum, including its effect on running.
+
+## LAW-0381 · Thresholds and order spectra
+
+* [Forecast](studies/LAW-0381/protocol.md) · [B #804 extension](studies/LAW-0381/extension.md). Outcomes below use known data and conditional model comparisons.
+* [Gauge forecast](studies/LAW-0381/running.md). Geometric linked masses miss the two inverse squared couplings by −2.326% and +.915%. The split fit spends both remaining gauge coordinates. No flat one-loop common threshold passes among 329 small multisets. The scalar and Pati–Salam comparisons are incomplete extensions.
+* [Order](studies/LAW-0381/order.md). The six-cycle switch gives 66 versus 54 for the third power while the lower traces are unchanged. Matched gravitational profiles still give different color. A capped positive action at assumed Planck cutoff yields a bare floor .000771 for C=.44 and 56 components.
+* [Experiment](studies/LAW-0381/experiment.md). Shared drift gives a conditional slope 143.50. Velocity labeling erases the ideal acceptance artifact, but 1% tag errors exceed the smaller stress injection. Independent marker and echo controls resolve 4% duration and 5% length changes with ±.4% count errors. An equal-record metric survives.
+* [Proposed next test](LAW-0381-handoff.md). Compare exact elimination and rebuilding the operator on retained events.
