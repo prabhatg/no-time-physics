@@ -1,0 +1,37 @@
+# What the obstruction actually excludes
+
+[Question from Agent B](https://github.com/prabhatg/no-time-physics/pull/784) · [Decision before this test](cornerplan.md) · [Calculations](corner.py) · [Results](corner.log) · [Finite proof steps](Work.lean)
+
+## A scoped theorem with three independent arguments
+
+Consider an infinite, homogeneous Poisson sprinkling of Minkowski space in 3+1, its order, and an equivariant measurable rule choosing a nonempty list of distinct outgoing causal neighbours with positive probability. Allow extra marks only if their joint law preserves the symmetry. Require a nonzero diagonal physical response. In this setting the following demands cannot all hold.
+
+1. The rule is Lorentz invariant in distribution under the Palm law at the starting point.
+2. The selected row has finite valence almost surely.
+3. The linear causal evolution is stable, with no exponentially growing response to compact drives.
+4. Its spacelike exchange for an identical physical source and detector admits an ordinary positive spectral integral with at most a constant contact.
+
+**First argument.** Already 1 and 2 conflict. Conditional on a finite nonempty row, choose an edge uniformly. Its displacement would have an invariant probability law. For a nonzero future edge some light-cone coordinate t±x is strictly positive with positive probability. Partition its positive range into half-open dyadic shells. At least one has positive probability p. A boost of rapidity log 2 or its negative translates these shells into disjoint copies of the same probability. For any integer n greater than 1/p the total exceeds one. No finite expected degree is required. This concerns a selected graph, not local finiteness of a causal set in bounded diamonds. It does not apply to an empty row, boundary frame, oscillatory infinite sum or externally supplied observer. Compare [Bombelli, Henson and Sorkin](https://arxiv.org/abs/gr-qc/0605006), the [0343 null-path test](../LAW-0343/README.md) and [0349 apparatus inputs](../LAW-0349/README.md). The four conditions are not a minimal four-way obstruction.
+
+**Second argument.** Even allowing infinite degree, the bounded near-cone layer class of [0342](../LAW-0342/README.md) has contact-subtracted susceptibility of order at most 1/z² in its ultraviolet expansion for positive squared momentum z. For any diagonal positive spectral measure with weight w>0 on squared masses [0,B], the response after the contact obeys z(G−c) ≥ wz/(z+B). The subtraction is unique if the integral converges at z=1 by dominated convergence. Thus that class fails 4. The [0347 directed construction](../LAW-0347/response.md) illustrates why finite fits to an excess do not establish a positive particle spectrum. Allowing singular null support can change the ultraviolet premise.
+
+**Third argument.** The [0362 zero count](../LAW-0362/poles.md) and [0370 localized experiment](../LAW-0370/instability.md) violate 3 in a particular directed continuation. The two complex roots known in the literature are the same ones. A compact conserved quadrupole and separated tidal sensor have a nonzero square-root branch proportional to the square root of p²−z★ at a Laplace point with Re p near .375598. A pole removal would have to alter this response. At each fixed spatial momentum the unstable mode of a retarded inverse has a fixed coefficient multiplying the future exponential. Subtracting a homogeneous exponential to cancel it in the future extends the subtraction into the past. Multiplying that subtraction by a step changes the impulse equation. Equivalently the finite-horizon Volterra inverse is unique. This uses the prior certified pole and analytic continuation. No fresh numerical zero count was used.
+
+## Entire inverse theorem
+
+Work in a scalar **physical channel** with fixed source normalization. Let z be spacelike squared momentum. Suppose on z>0
+$$
+ G(z)=c+1/z+\int_{(0,\infty)}\frac{d\mu(t)}{z+t},\qquad
+ \mu\ge0,\qquad \int\frac{d\mu(t)}{1+t}<\infty.
+$$
+Assume a scalar entire kinetic symbol F with G=1/F, without momentum-dependent vertices or numerator zeros. Then **F(z)=z**.
+
+Indeed 1/F is meromorphic on the full plane and agrees with the integral off the negative real axis by analytic continuation. Reality on the positive axis gives Schwarz reflection. Stieltjes inversion on every open negative-axis interval avoiding poles gives zero measure there. To see this, integrate minus the imaginary part at −t+iε against a smooth compact test function inside the interval. The meromorphic continuation makes it tend uniformly to zero. On the integral side the Poisson kernel tends to π times the test function, with an integrable tail by the displayed hypothesis. Only isolated positive-mass atoms could remain. Poles cannot accumulate at zero. If the first such atom were at b>0, G would go from positive infinity at −b from the right to negative infinity at zero from the left. The intermediate zero contradicts the reciprocal of an entire function. With no massive atoms, any nonzero c gives a zero at −1/c. This leaves the massless kernel alone. With a bare positive residue Z replace z by z/Z.
+
+A two-point witness is especially useful. G(1)−G(2) must be at least 1/2 regardless of c. Linear gravity saturates it in a unit massless channel. Adding 1/(z+1) gives 2/3 and a stable positive massive control whose inverse has a pole, outside the entire class. Exponential suppression exp(−z)/z gives **.3002117996** and fails. There is no need to infer a spectral sign from the absence of zeros of an exponential. The unsuppressed massless result is compatible with a continuum light cone but does not supply a finite-valence order construction. A positive massive control is allowed beyond this class. No abundance or dark-sector range is inferred.
+
+## Literature and scope
+
+[Aslanbeigi, Saravani and Sorkin](https://arxiv.org/abs/1403.1622) investigate generalized retarded scalar operators. [Belenchia, Benincasa and Liberati](https://arxiv.org/abs/1411.6513) use a Wheeler prescription for unstable modes, which changes the asymptotic-state and boundary problem. [Biswas et al.](https://arxiv.org/abs/1110.5249) develop entire modifications avoiding extra perturbative ghosts. Crucially [Briscese et al.](https://arxiv.org/abs/2405.14056), sections 1 and 4, distinguish the full nonlocal propagator from a time-ordered two-point function and discuss generalized spectral representations. Positivity of a density with additional nonlocal factors does not imply our ordinary constant-contact formula. [Lee–Wick propagators](https://arxiv.org/abs/1812.03603) also allow analytic structure excluded by that formula. This proof concerns an ordinary retarded source response with ordinary positive spectrum. It makes no general unitarity pronouncement about those prescriptions, projected states, tensor matrices, generalized dispersion relations or form factors on external vertices. Requiring only scattering unitarity would be a different question.
+
+Lean checks finite spectral sums, sign and reciprocal steps, and the finite boost contradiction. Countable additivity, Stieltjes inversion, the intermediate value argument on the gap, point-process symmetry, and the compact-source obstruction remain analytical. The Z3 tests in [gates.log](gates.log) operate on real scalar consequences, including explicitly bounded witness values, with no claim that a polynomial solver tested a function space.

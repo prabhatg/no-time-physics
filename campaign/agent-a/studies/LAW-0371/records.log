@@ -1,0 +1,12 @@
+nominal delivered 108 gate n/min/max abs ppm 108 0.000000 0.039001 linear ruler n/min/max abs ppm 108 0.000000 0.016601
+common delivered 108 gate n/min/max abs ppm 108 0.000000 0.044902 linear ruler n/min/max abs ppm 0 999.987125 1000.015544
+asymmetric delivered 108 gate n/min/max abs ppm 0 24.487495 25.512695 linear ruler n/min/max abs ppm 108 0.000000 0.016601
+drift delivered 108 gate n/min/max abs ppm 0 88.407126 91.589818 linear ruler n/min/max abs ppm 108 0.000000 0.016601
+missing 0 delivered 108 misses
+unrounded physical schedule invariant 108
+spatial 0.0 0.0 endpoints n/min/max abs ppm 108 0.000000 0.016601 midpoint n/min/max abs ppm 108 0.000000 0.016140
+spatial 0.003 0.0 endpoints n/min/max abs ppm 0 1956.936665 2036.670803 midpoint n/min/max abs ppm 108 0.000912 0.018118
+spatial 0.003 0.003 endpoints n/min/max abs ppm 0 3516.988346 3660.035308 midpoint n/min/max abs ppm 0 1563.100205 1626.691390
+indistinguishable quadratic and quartic 108
+triangle and routed substitution, starting-clock shift +0.12, 27/27
+exploratory eta=-8 n/min/max abs ppm 108 0.000000 0.037555 geometric edge on same target 36 0.000000 1592.384975
