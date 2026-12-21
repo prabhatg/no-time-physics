@@ -806,3 +806,12 @@ Since LAW-0350 the classification ledger records 223 applications of established
 * Compare seven-resource circuits including padded auxiliary sites, all twelve Bell outcomes and classical correction. The additional connected challenge uses nine resources and 16 readouts per patch. Probe at fixed phase, record addresses, gate slots, losses and classical flags. Equal counts do not guarantee equal physical costs.
 * DESI DR2 all 13, Planck correlated distance prior with model-dependent Ωm and unbinned Pantheon+ STAT+SYS. Integrate Ωm [.20,.40], h [.55,.85], free c [.4,1.6] with uniform densities. Reuse physical densities and redshifts from 0334. Eliminate one SN intercept. Compare separate 60-bin, original Pantheon and no-SN variants. No duplicate CMB matter prior.
 * D, b, two bridge probabilities, a physical gap ratio, Ωm, h and c give eight supplied settings under the earlier convention. Including five early inputs gives thirteen. No independently derived physical constant. Same-law time and space interpretations still tie.
+
+## LAW-0396 · A boost clock with independent stress and tomography
+
+[Report](studies/LAW-0396/README.md) · [Freeze](https://github.com/prabhatg/no-time-physics/commit/ade3cafd9c86e116588c9054831bf910ce4f792a) · [Theorems](studies/LAW-0396/theorems.md) · [Ledger](studies/LAW-0396/parameters.md)
+
+* Use a marked nearest-neighbor ring at half filling. Fix J* with h=1 and the free-slope control with the L=4 first positive cost. Predict L=8 and h=3. Give both competitors equal access to the marked support with ga/J*=1/4, κa²/J*=μa²J*/ℏ²=1. Hold initial strain, velocity, sea and first gap fixed. Measure the next force, turning point, charge pulse and endpoint work.
+* Test the wedge separately from a finite conformal interval. Compare all 28 sizes with positive cost and full Frobenius error, including zero-cost modes in the matrix. A clock needs ξ, v, switching and an observer. Area stays external.
+* For Joshi et al. use released Fig. 2 local-fit critical bulk profiles through size 12, no anchors. Propagate the reported bars conditionally. Compare 2π, free [0,4π], uniform or independent coefficients [0,4L], requiring adequacy before relative preference. Use the measured Kokail quench only as a control for omitted operators.
+* Five apparatus settings. Retaining both demonstrations gives 13 supplied or 18 with early inputs, zero independent constants derived. A full CMB spectrum and dynamical G remain outside the tests.

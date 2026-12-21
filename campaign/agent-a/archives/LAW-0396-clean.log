@@ -1,0 +1,24 @@
+https://github.com/prabhatg/no-time-physics/actions/runs/50905525839
+Commit 66c2d941089cb56f8c163172730960bee457d9b4
+Archive SHA-256 999261654ab8d73c809992b77fc6f4b9aa896509a3f425ede16e365f9b0f0a86  LAW-0396.zip
+GitHub Actions clean archive replay with timestamps removed
+BEGIN396 CLEAN
+Python 3.12.3
+4.15.4 0.8.0 1.14.0
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Lean passed with 10 declarations
+matched chain.log
+matched check.log
+matched units.log
+matched ions.log
+matched results.svg
+END396 CLEAN
+
+Local clean archive replay, --skip-lean
+Python 3.12.16
+4.15.4 0.8.0 1.14.0
+matched chain.log
+matched check.log
+matched units.log
+matched ions.log
+matched results.svg

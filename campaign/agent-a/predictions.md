@@ -758,3 +758,10 @@ At LAW-0320 the nonlocal length proposed in #681 was uncalibrated. LAW-0321 sets
 * All Bell strings correct. The 3⁻²⁴ rate describes a forced record only. At equal budgets the connected circuits have paths of two and four edges. Wire 25 separates the specified pair after wire 15 calibration. One port permutation passes both, with wire 07 a post-hoc discriminator.
 * Conditional on the compressed Planck geometry, DESI DR2 and unbinned Pantheon+, natural log evidence relative to ΛCDM is −80.42 at saturation and −32.00 for free c. Best Ωm is .33890 for saturation against .30441 for Λ. Without SN the same contrasts give −73.51 and −15.45. The early physics and CMB compression remain assumptions.
 * No parsimony gain. LAW-0396 should test a common Hamiltonian on overlapping regions with stress and mechanical strain measured independently. Manuscript on hold.
+
+## LAW-0396 · When a low gap can pass and the generator fails
+
+* [Clock](studies/LAW-0396/theorems.md). The infinite half-filled half-line gives exact 2π. All finite ring equalities fail, although 27/28 positive low costs pass 5%. L=4 to 8 underpredicts the cost by .915%. A fundamental time standard with the same record kernel ties.
+* [Material transfer](studies/LAW-0396/mechanics.md). At N=34 the second gap 1.094651960 and displacement .016097823 face a matching-vacuum rival at 1.094387135 and .016093929. Target 48 ppm ratio uncertainty. The second L=8 entropy changes by .554533 nats, while the mixture derivative is 1.106610.
+* [Ion measurements](studies/LAW-0396/ions.md). Effective θ=10.229±.137 for L=12 at the target velocity. The nominal fixed/free log evidence differences from independent local terms are −433.84/−23.01. Unknown error correlations and model discrepancy limit inference. A 10% floor reverses the free-profile ranking. The ideal wedge has no direct experimental exclusion.
+* LAW-0397 should test dispersion and a local energy pulse under fixed phase, propagation and strain calibrations. Try to preserve both transitions and change a third. Manuscript on hold.
