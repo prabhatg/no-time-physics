@@ -1,0 +1,19 @@
+tilt 1 inactive active rotating 16 32 16 slope 0.40546511 t .01 dS dK gap 0.003805456 0.004054651 0.000249196
+tilt 2 inactive active rotating 16 32 16 slope 1.09861229 t .01 dS dK gap 0.010591276 0.010986123 0.000394847
+flat 1 inactive active rotating 16 32 16 slope 0.00000000 t .01 dS dK gap -0.000300045 0.000000000 0.000300045
+flat 2 inactive active rotating 16 32 16 slope 0.00000000 t .01 dS dK gap -0.000300045 0.000000000 0.000300045
+K01 K02 ratio equal-energy excess clock periods
+0.40546510811 1.0986122887 2.7095112914 0.28768207245 15.496241678 5.7192017348
+H capacity fraction inverse calibrations per e-unit at gaps 1,2
+1.0114042647 0.92061983571 0.40546510811 0.54930614433
+hidden route common derivative and 13 rival
+0.25067956613 0.29862657820
+equal-spacing Gibbs total six unsat
+equal-spacing Gibbs below seven unsat
+equal-spacing Gibbs witness sat
+flux leakage unsat
+transfer with unchanged flux unsat
+CMI derivative -0.18453512 cross zero
+CMI derivative -0.50000000 cross zero
+routing (0, 1) 0.250679566 0.250679566
+routing (0, 2) 0.000000000 0.298626578

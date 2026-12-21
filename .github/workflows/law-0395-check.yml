@@ -51,4 +51,5 @@ jobs:
           if ! test -f MANIFEST.sha256; then exit 0; fi
           echo 'BEGIN395 CLEAN'
           bash verify.sh
+          bash rebuild.sh
           echo 'END395 CLEAN'

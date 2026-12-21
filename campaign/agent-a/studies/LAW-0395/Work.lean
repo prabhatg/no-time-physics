@@ -8,7 +8,7 @@ theorem term (f : ℝ → ℝ) (v : ℝ) (h : HasDerivAt f v 0) (hp : 0 < f 0) :
   have a := (h.mul (h.log hp.ne')).neg
   convert a using 1
   field_simp [hp.ne']
-  <;> ring
+  ring
 
 theorem firstLaw {n : ℕ} (f : Fin n → ℝ → ℝ) (v : Fin n → ℝ)
     (h : ∀ i, HasDerivAt (f i) (v i) 0) (hp : ∀ i, 0 < f i 0)
