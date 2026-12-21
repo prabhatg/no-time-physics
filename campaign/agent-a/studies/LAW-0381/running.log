@@ -1,0 +1,68 @@
+K target 4.677226 2.383406 0.736322
+UV residual at data bare 1.271479 1.568961
+unresolved outside search box bare
+UV residual at data S 1.271479 1.568961
+unresolved outside search box S
+UV residual at data W 0.05564891 1.568924
+unresolved outside search box W
+UV residual at data G 1.271372 -0.2628848
+unresolved outside search box G
+UV residual at data WG 0.05564303 -0.2628937
+forecast WG -2.318381 36.66421 0.441062 0.6553821 0.9968704 0.2299742
+UV residual at data Q -0.3773905 0.5059958
+unresolved outside search box Q
+UV residual at data QUDLE 1.256345 1.547721
+unresolved outside search box QUDLE
+UV residual at data linked 0.05564739 -0.006488818
+forecast linked -2.325977 0.9154304 0.4406915 0.6554076 1.160078 0.2299604
+split {} 2.281701e+09 1.04542e+15 0.4406859 0.3743794 -0.006043681
+sensitivity WG {} -2.318381 36.66421
+sensitivity linked {} -2.325977 0.9154304
+split {'order': 1} 1.162679e+09 9.036141e+15 0.443737 0.3704222 -0.003934206
+sensitivity WG {'order': 1} -2.730252 41.3245
+sensitivity linked {'order': 1} -2.730252 8.262905
+split {'f': 'heat'} 2.281701e+09 1.04542e+15 0.4406859 0.3743794 -0.006043681
+sensitivity WG {'f': 'heat'} -2.318381 36.66421
+sensitivity linked {'f': 'heat'} -2.325977 0.9154295
+split {'f': 'pole'} 2.281701e+09 1.04542e+15 0.4406859 0.3743794 -0.006043681
+sensitivity WG {'f': 'pole'} -2.318381 36.66421
+sensitivity linked {'f': 'pole'} -2.325977 0.9154295
+split {'z': 0.1171} 2.282313e+09 8.67542e+14 0.4406952 0.376972 -0.008339782
+sensitivity WG {'z': 0.1171} -2.318297 35.71918
+sensitivity linked {'z': 0.1171} -2.325921 0.2175911
+split {'z': 0.1189} 2.281098e+09 1.257292e+15 0.4406766 0.3718171 -0.003775208
+sensitivity WG {'z': 0.1189} -2.318464 37.61253
+sensitivity linked {'z': 0.1189} -2.326033 1.61569
+split {'t': 171.5} 2.518852e+09 1.141682e+15 0.4409398 0.3714851 -0.002280124
+sensitivity WG {'t': 171.5} -2.245886 37.00565
+sensitivity linked {'t': 171.5} -2.253324 1.244715
+split {'t': 172.7} 2.066896e+09 9.572554e+14 0.440432 0.3773092 -0.009825896
+sensitivity WG {'t': 172.7} -2.390885 36.32297
+sensitivity linked {'t': 172.7} -2.398643 0.5863073
+split {'U': 6.10445e+18} 8.740513e+10 4.239347e+16 0.4467342 0.3799872 -0.006971459
+sensitivity WG {'U': 6.10445e+18} 0.6052028 51.50505
+sensitivity linked {'U': 6.10445e+18} 0.5975799 16.59315
+split {'U': 2.44178e+19} 6.01336e+07 2.621342e+13 0.4346308 0.3676805 -0.004767977
+sensitivity WG {'U': 2.44178e+19} -5.241388 21.77114
+sensitivity linked {'U': 2.44178e+19} -5.248876 -14.87723
+split {'match': (-0.01, -0.01)} 3.055174e+08 2.341667e+14 0.4406792 0.3732668 -0.005536635
+sensitivity WG {'match': (-0.01, -0.01)} -3.794226 31.15337
+sensitivity linked {'match': (-0.01, -0.01)} -3.800373 -4.679417
+split {'match': (-0.01, 0.01)} 3.054918e+08 4.680841e+15 0.4406859 0.3744132 -0.005590223
+sensitivity WG {'match': (-0.01, 0.01)} -3.792209 42.17084
+sensitivity linked {'match': (-0.01, 0.01)} -3.798661 6.499414
+split {'match': (0.01, -0.01)} 1.708825e+10 2.341195e+14 0.4406848 0.3741574 -0.006422372
+sensitivity WG {'match': (0.01, -0.01)} -0.8447581 31.15225
+sensitivity linked {'match': (0.01, -0.01)} -0.8536149 -4.680673
+split {'match': (0.01, 0.01)} 1.708786e+10 4.680078e+15 0.4406915 0.3753067 -0.006476686
+sensitivity WG {'match': (0.01, 0.01)} -0.8419622 42.17013
+sensitivity linked {'match': (0.01, 0.01)} -0.8508875 6.498536
+common 3 10.75751 103.1099
+common 6 5.68218 77.23616
+common 9 0.6149123 51.53298
+common 12 -4.443545 25.88131
+common 14 -7.81102 8.753888
+common 16 -11.17478 -8.441397
+common 18 -14.53495 -25.76412
+common 19 -16.21372 -34.50238
+balanced gauge errors log10M |dg/g| 13.99128 0.04142005
