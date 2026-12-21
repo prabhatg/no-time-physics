@@ -191,7 +191,7 @@ theorem sign (q g j l : ℝ) (hg : 0<g) (hq : 0≤q) (a : j= -q)
   exact mul_nonpos_of_nonneg_of_nonpos hg.le (neg_nonpos.mpr hq)
 theorem sourceSign (s : Finset ℕ) (q dt : ℕ → ℝ) (h : ∀ i ∈ s,0≤q i)
     (k : ∀ i ∈ s,0≤dt i) : (∑ i ∈ s,-q i*dt i)≤0 := by
-  exact sum_nonpos (fun i hi => mul_nonpos_of_nonpos_of_nonneg (neg_nonpos.mpr (h i hi)) (k i hi))
+  exact Finset.sum_nonpos (fun i hi => mul_nonpos_of_nonpos_of_nonneg (neg_nonpos.mpr (h i hi)) (k i hi))
 theorem kick (p k m : ℝ) :
     ((p+k)^2/(2*m)+(p-k)^2/(2*m))/2-p^2/(2*m)=k^2/(2*m) := by ring
 theorem commutes {R : Type} [Ring R] (a b : R) (h : a*b=b*a) : a*(a*b-b*a)-(a*b-b*a)*a=0 := by rw [h,sub_self,mul_zero,zero_mul,sub_self]
@@ -210,3 +210,27 @@ end L378
 #print axioms L378.commutes
 #print axioms L378.pinMoment
 #print axioms L378.mixedPower
+
+namespace L378
+theorem stationaryCurrent (j₁ j₂ a b v w : ℝ)
+    (horizontal : a=b) (later : v=w)
+    (left : v-a=j₁) (right : w-b=j₂) : j₁=j₂ := by linarith
+theorem compensator (j₁ j₂ a b v w : ℝ)
+    (left : v-a=j₁) (right : w-b=j₂) :
+    (w-v)-(b-a)=j₂-j₁ := by linarith
+theorem heatMoment (m q r z : ℝ) (h : m+q=r*z)
+    (hz : 0<z) (hp : 0<m) (hq : 0≤q) : 0<r := by
+  exact pos_of_mul_pos_left (show 0<r*z by linarith) hz.le
+theorem burst (k p : ℝ) (hk : k≠0) (hp : p≠0) :
+    p*(k/p)=k ∧ 2*(1/(2*k))*k^2=k := by
+  constructor <;> field_simp
+theorem varODE (x y z a : ℝ) (h : 2*(y^2-x*z)=2*a*x^2)
+    (hx : x≠0) : (x*z-y^2)/x^2= -a := by
+  apply (div_eq_iff (pow_ne_zero 2 hx)).mpr
+  linarith
+end L378
+#print axioms L378.stationaryCurrent
+#print axioms L378.compensator
+#print axioms L378.heatMoment
+#print axioms L378.burst
+#print axioms L378.varODE
