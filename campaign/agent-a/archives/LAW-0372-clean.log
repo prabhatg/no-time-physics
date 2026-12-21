@@ -1,0 +1,24 @@
+https://github.com/prabhatg/no-time-physics/actions/runs/50703266141
+Commit 1a5d2a7412a36c64c820c0fc252028fbd476435b
+Archive SHA-256 7077cf4e1f8ffd6b92591ad040acc949c2d1e6a5efe5d871689892cca4878bf7
+GitHub Actions clean archive replay, timestamp prefixes removed
+BEGIN372 CLEAN
+Python 3.12.3
+2.3.5 1.17.0 4.15.4 0.8.0
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Lean passed with 28 declarations
+exact loop.log
+exact spin.log
+exact cut.log
+exact invariant.log
+exact shell.log
+exact leakage.log
+exact rg.log
+exact bound.log
+exact phase.log
+exact range.log
+exact transfer.log
+exact gates.log
+exact cut.svg
+LAW-0372 replay passed
+END372 CLEAN

@@ -1,0 +1,7 @@
+# Spin audit forecast
+
+The task specified a free massless scalar coupled linearly to the minimal Dirac and Maxwell Hilbert stresses through 2T⁰⁰−T. I received the previous stationary action and the coupling convention. This is an analytical prediction followed by a consistency check. It is not blind experimental validation.
+
+* The one-loop inverse-propagator logarithmic pole coefficient in units g²/(16π²ε) should be 17E⁴/3−13m²E²/2+31m⁴/12 for the Dirac squared-energy projection and 16E⁴/3 for either transverse photon. Compare UV poles only. Hold the matter speed equal to the scalar speed. At zero coupling both radiative shifts must vanish.
+* Check using rational four-component Clifford matrices with the unreduced and reduced Dirac vertices. Extract the logarithmic part by large-momentum tensor averages, independent of the Feynman-parameter reduction. Test (E,m,|p|)=(1,0,1),(1,1,0),(5,3,4),(5,4,3),(13,5,12). Check a moving massive pair with the same momentum but another mass if useful. Photons use E=1,2,7. No measurement data or fit. Compare the internal Ward contraction and both transverse polarizations. Every rational equality must hold exactly.
+* A difference from the projected result would suspend the spin claim until its source is identified. A dimension-six counterterm can cancel the difference at one subtraction scale. No estimate of a measurable speed follows from the UV coefficient alone.
