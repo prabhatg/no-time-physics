@@ -26,7 +26,7 @@ The zero-signal case gives no range. A contaminating force can give the same pos
 
 ## A physical experiment worth pursuing
 
-Use [two matched material comparisons against Earth and Sun](response.md), with a full covariance estimate. Present published data admit zero and rank one. At the nominal 0374 long-range coupling ceiling a deliberately sign-reversed channel is only 0.051 noise units away from the closest rank-one response. Under the [power assumptions](power.md), improving both source directions could reach the chosen signal. Improving Earth alone is insufficient. No existing apparatus in this study has that demonstrated joint sensitivity.
+Use [two matched material comparisons against Earth and Sun](response.md), with a full covariance estimate. Present published data admit zero and rank one. At the nominal 0374 long-range coupling ceiling a deliberately sign-reversed channel is only 0.051 noise units away from the closest rank-one response using the original table. Substituting the [2026 solar Be–Al measurement](https://arxiv.org/abs/2602.02815) gives 0.071 in an exploratory cross-campaign calculation. Under the [power assumptions](power.md), improving both source directions could reach the chosen signal. Improving Earth alone is insufficient. No existing apparatus in this study has that demonstrated joint sensitivity.
 
 A [rotating source](bench.md), [millimeter gold spheres](spectral.md), [atomic excitation test](state.md) and [distributed clock and force sensors](bath.md) expose independent obstacles. These are prospective calculations. No new measurements or new experimental bounds.
 

@@ -23,3 +23,23 @@ sh('zero distance',arb(sum((x/y)**2 for x,y in zip(obs,err))).sqrt())
 for rho in [Q(0),Q(1,2),Q(-1,2)]:
     sh('rank one distance rho '+str(rho),profile(obs,err,rho))
 sh('naive quotient and observed',arb(obs[1]*obs[2]/obs[0]),arb(obs[3]))
+# Late literature robustness check, Ross et al. 2602.02815 eqs 2 and 3.
+# Replace just the solar Be-Al record. Units here are 1e-13.
+from power import goal,flip,normal,dref,dmax
+se=Q(61,59)
+mean=Q(66,59)
+noise=(*err[:3],se)
+for sign in [1,-1]:
+    altobs=(*obs[:3],sign*mean)
+    sh('2026 solar sign '+str(sign)+' zero and rank distance',arb(sum((x/y)**2 for x,y in zip(altobs,noise))).sqrt(),profile(altobs,noise))
+qE,qS=Q('.28533517'),Q('.28')
+k,l=Q('.28116975495033')-Q('.28675752301669'),Q('.28116975495033')-Q('.28524611034903')
+ref=tuple(2*dref**2*t*10**13 for t in [k*qE,k*qS,l*qE,-l*qS])
+r=profile(ref,noise)
+s=profile(flip,noise)
+L=r*arb((dmax/dref)**2)
+sh('2026 Lmax power upper d5 d95 A5 A95',L,normal(5-L),arb(dref)*(5/r).sqrt(),
+   arb(dref)*(goal/r).sqrt(),5/s*R('1e-13'),goal/s*R('1e-13'))
+delta=arb(2*dmax**2*l*qS*Q('5.9e-3')*10**15)
+sh('2026 baseline at dmax in fm/s^2 and 2x separation / reported sigma',delta,-2*delta/R('.61'))
+assert L<1
