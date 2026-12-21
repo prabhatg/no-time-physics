@@ -2,7 +2,7 @@ name: LAW-0371 clean replay
 on:
   push:
     branches: ['agent-a/law-0371-proper']
-    paths: ['campaign/agent-a/studies/LAW-0371/Work.lean', 'campaign/agent-a/archives/LAW-0371.zip', '.github/workflows/law-0371-check.yml']
+    paths: ['campaign/agent-a/studies/LAW-0371/**', 'campaign/agent-a/archives/LAW-0371.zip', '.github/workflows/law-0371-check.yml']
 permissions:
   contents: read
 jobs:
