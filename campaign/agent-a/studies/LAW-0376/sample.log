@@ -1,0 +1,10 @@
+N guard invalid 1000 0.15 0
+shift hits narrow reject_double median_half 1 4096 0 2 0.0466242649
+centered guard interval [0.00370991061964 +/- 3.32e-15] [0.0973778297650 +/- 2.80e-14]
+shift hits narrow reject_double median_half 4 4096 4096 1 0.00979749219
+centered guard interval [-0.00337286049096 +/- 2.19e-16] [0.0162991649557 +/- 2.58e-14]
+N guard invalid 250000 0.012 0
+shift hits narrow reject_double median_half 1 4096 4096 4096 0.00875666402
+centered guard interval [0.0621664376704 +/- 2.33e-14] [0.0796744277142 +/- 7.86e-15]
+shift hits narrow reject_double median_half 4 4096 4096 4096 0.00220817711
+centered guard interval [0.00686118672463 +/- 2.56e-15] [0.0112763065513 +/- 2.23e-14]

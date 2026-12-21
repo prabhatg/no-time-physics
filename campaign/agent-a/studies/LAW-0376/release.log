@@ -1,0 +1,15 @@
+mixture survives entire grid, apparent transfer -9/385
+one-port excess kurtosis -9/1352
+contact, relaxed cross, released transfer, clamped cross work 1/3 0 0 0
+two stable pass, two drifting flag or miss, grid drifting pass, mixture alias True
+contact, relaxed cross, released transfer, clamped cross work -1/3 -2/3 2/15 2/3
+two stable pass, two drifting flag or miss, grid drifting pass, mixture alias False
+contact, relaxed cross, released transfer, clamped cross work 0 -1/3 1/16 1/3
+two stable pass, two drifting flag or miss, grid drifting pass, mixture alias False
+equal 2nF links, effective a b c 85/21 85/21 -8/21
+loads nF and r squared 0 0 64/7225
+loads nF and r squared 0 2 64/10795
+loads nF and r squared 1 0 32/4505
+loads nF and r squared 1 2 32/6731
+held-out initial microvolts per pC 8000/341
+support split Matrix([[829/210, -59/210], [-59/210, 829/210]])

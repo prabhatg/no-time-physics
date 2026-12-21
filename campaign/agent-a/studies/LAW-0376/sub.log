@@ -1,0 +1,15 @@
+plan 92973d92a34355a4833d3bcde04f4123e234120e6e4b5785c647d12a4077928e
+exact pole expansion 0
+exact pole expansion 1
+exact pole expansion 2
+exact pole expansion 3
+stress subtracted remainder at -1 [-0.693147180559945 +/- 3.10e-16]
+RG tail logmax 10 strict upper [0.1000000000 +/- 3e-15]
+RG tail logmax 100 strict upper [0.01000000000 +/- 3e-16]
+RG tail logmax 1000 strict upper [0.001000000000 +/- 3e-17]
+contact 0 DC, value at -1, difference 1/2 2/5 -1/10
+contact 1 DC, value at -1, difference 3/2 7/5 -1/10
+QED scaled slope 1/15 shift at -1 [-0.060429542837771046295389056193 +/- 4.38e-31] tail upper [5.50647390079e-33 +/- 2.04e-45]
+spacelike matrix t 0 [1/120, 1/60, 1/60, 1/30] det 0
+spacelike matrix t 1 [23/1680, 5/336, 5/336, 19/560] det 7/28800
+all checks pass

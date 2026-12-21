@@ -1,0 +1,24 @@
+P r rmsV [0.34391534391534 +/- 3.92e-15] [0.24615384615385 +/- 3.85e-15] [1.1935154489927e-6 +/- 5.00e-20]
+shift C M target doubleLoss gap 1pC_V double_V 1 [0.29531250000000 +/- 3e-19] [0.022360679774998 +/- 1.04e-16] [0.072692307692308 +/- 3.08e-16] [0.045971419884463 +/- 3.63e-16] [0.026720887807844 +/- 3.30e-16] [2.5000000000000e-5 +/- 3e-23] [1.5810276679842e-5 +/- 1.03e-19]
+shift C M target doubleLoss gap 1pC_V double_V 4 [0.037762237762238 +/- 2.38e-16] [0.0063442341767907 +/- 1.78e-17] [0.0092953200645508 +/- 3.38e-17] [0.0040255323114197 +/- 4.76e-17] [0.0052697877531312 +/- 1.87e-17] [3.1968031968032e-6 +/- 3.20e-21] [1.3844423293242e-6 +/- 1.91e-20]
+depth, delta, target at 4 1 0.8 0.11076923077
+depth, delta, target at 4 2 0.47058823529 0.036199095023
+depth, delta, target at 4 3 0.24615384615 0.0092953200646
+depth, delta, target at 4 4 0.12451361868 0.0022304863198
+depth, delta, target at 4 5 0.06243902439 0.00052597369342
+depth, delta, target at 4 6 0.031242372468 0.00012348763821
+depth, delta, target at 4 7 0.015624046384 2.8960496934e-05
+depth, delta, target at 4 8 0.0078123807925 6.7899920054e-06
+open, common scale and gains passed. depth 2 disguised as 3 (np.float64(0.4705882352941179), np.float64(0.17647058823529407))
+perturbation deficit error bound fraction 0.1 0.00019313698 0.000247745163 0.000439473526 0.563731712
+perturbation deficit error bound fraction 0.01 1.92392911e-06 2.45454025e-05 4.38626163e-05 0.559597319
+perturbation deficit error bound fraction 0.001 1.92316228e-08 2.45218543e-06 4.38538742e-06 0.559171902
+perturbation deficit error bound fraction 0.0001 1.92308391e-10 2.45194932e-07 4.38529807e-07 0.559129455
+random worst fraction 1 2.917006e-12
+random worst fraction 2 0.493981
+random worst fraction 3 0.5155655
+random worst fraction 4 0.522364
+random worst fraction 5 0.4989395
+random worst fraction 6 0.339245
+random worst fraction 7 0.3030119
+random worst fraction 8 0.241132

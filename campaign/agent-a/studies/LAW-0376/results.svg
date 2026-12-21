@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="550" viewBox="0 0 1050 550"><rect width="1050" height="550" fill="#f6f9fc"/>
+<text x="50" y="51" font-family="DejaVu Sans,sans-serif" font-size="30" fill="#182f48" font-weight="700" text-anchor="start">Same equilibrium noise, different voltage pulses</text>
+<text x="50" y="86" font-family="DejaVu Sans,sans-serif" font-size="18" fill="#4b6072" font-weight="400" text-anchor="start">Four-node design   /   1 pC input   /   100 µs exponential weighting   /   model predictions</text>
+<text x="50" y="142" font-family="DejaVu Sans,sans-serif" font-size="19" fill="#182f48" font-weight="700" text-anchor="start">Endpoint correlation</text>
+<text x="50" y="193" font-family="DejaVu Sans,sans-serif" font-size="38" fill="#126567" font-weight="700" text-anchor="start">0.246154</text>
+<text x="50" y="230" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#182f48" font-weight="400" text-anchor="start">Both networks have the same</text>
+<text x="50" y="256" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#182f48" font-weight="400" text-anchor="start">static voltage distribution.</text>
+<text x="50" y="311" font-family="DejaVu Sans,sans-serif" font-size="18" fill="#182f48" font-weight="700" text-anchor="start">Grounded resistors</text>
+<text x="50" y="344" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#126567" font-weight="400" text-anchor="start">Uniform      100 kΩ at all nodes</text>
+<text x="50" y="374" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#b54b22" font-weight="400" text-anchor="start">Altered        50 kΩ at inner nodes</text>
+<path d="M370 125 L370 450" stroke="#ccd8e4" stroke-width="1"/>
+<text x="409" y="142" font-family="DejaVu Sans,sans-serif" font-size="19" fill="#182f48" font-weight="700" text-anchor="start">Weighted voltage at the fourth node  (µV)</text>
+<path d="M430 182 L430 418" stroke="#ccd8e4" stroke-width="1"/>
+<text x="430" y="446" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#4b6072" font-weight="400" text-anchor="middle">0</text>
+<path d="M520 182 L520 418" stroke="#ccd8e4" stroke-width="1"/>
+<text x="520" y="446" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#4b6072" font-weight="400" text-anchor="middle">5</text>
+<path d="M610 182 L610 418" stroke="#ccd8e4" stroke-width="1"/>
+<text x="610" y="446" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#4b6072" font-weight="400" text-anchor="middle">10</text>
+<path d="M700 182 L700 418" stroke="#ccd8e4" stroke-width="1"/>
+<text x="700" y="446" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#4b6072" font-weight="400" text-anchor="middle">15</text>
+<path d="M790 182 L790 418" stroke="#ccd8e4" stroke-width="1"/>
+<text x="790" y="446" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#4b6072" font-weight="400" text-anchor="middle">20</text>
+<path d="M880 182 L880 418" stroke="#ccd8e4" stroke-width="1"/>
+<text x="880" y="446" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#4b6072" font-weight="400" text-anchor="middle">25</text>
+<path d="M970 182 L970 418" stroke="#ccd8e4" stroke-width="1"/>
+<text x="970" y="446" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#4b6072" font-weight="400" text-anchor="middle">30</text>
+<path d="M430 227 L880 227" stroke="#126567" stroke-width="29"/>
+<text x="892" y="234" font-family="DejaVu Sans,sans-serif" font-size="19" fill="#126567" font-weight="700" text-anchor="start">25.00</text>
+<path d="M430 317 L714.5850399999999 317" stroke="#b54b22" stroke-width="29"/>
+<text x="726.5850399999999" y="324" font-family="DejaVu Sans,sans-serif" font-size="19" fill="#b54b22" font-weight="700" text-anchor="start">15.81</text>
+<text x="430" y="382" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#4b6072" font-weight="400" text-anchor="start">Uniform prediction with ±0.012 correlation guard</text>
+<path d="M814.8398522428571 404 L923.2226477904761 404" stroke="#126567" stroke-width="4"/>
+<path d="M814.8398522428571 396 L814.8398522428571 412" stroke="#126567" stroke-width="3"/>
+<path d="M923.2226477904761 396 L923.2226477904761 412" stroke="#126567" stroke-width="3"/>
+<path d="M50 473 L995 473" stroke="#ccd8e4" stroke-width="1"/>
+<text x="50" y="513" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#4b6072" font-weight="400" text-anchor="start">The guard covers sampling uncertainty at the ideal center. Loss, charge and readout need separate checks.</text>
+</svg>

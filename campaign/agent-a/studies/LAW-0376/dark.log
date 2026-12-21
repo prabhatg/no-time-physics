@@ -1,0 +1,48 @@
+n 1 j 1 ring up down 2 1 FDT ratio 1
+n 1 j 1 binary up down 2 1 FDT ratio 1
+n 1 j 2 ring up down 7 1 FDT ratio 4/5
+n 1 j 2 binary up down 8 2 FDT ratio 1
+n 1 j 3 ring up down 34 1 FDT ratio 245/297
+n 1 j 3 binary up down 46 4 FDT ratio 25/27
+n 10 j 1 ring up down 11 10 FDT ratio 1
+n 10 j 1 binary up down 11 10 FDT ratio 1
+n 10 j 2 ring up down 142 100 FDT ratio 121/221
+n 10 j 2 binary up down 242 200 FDT ratio 1
+n 10 j 3 ring up down 2086 1000 FDT ratio 510733/1265733
+n 10 j 3 binary up down 5986 4000 FDT ratio 4993/6993
+n 1000000 j 1 ring up down 1000001 1000000 FDT ratio 1
+n 1000000 j 1 binary up down 1000001 1000000 FDT ratio 1
+n 1000000 j 2 ring up down 1000004000002 1000000000000 FDT ratio 1000002000001/2000002000001
+n 1000000 j 2 binary up down 2000004000002 2000000000000 FDT ratio 1
+n 1000000 j 3 ring up down 1000009000018000006 1000000000000000000 FDT ratio 3000016500041500040500018000003/9000031500046500040500018000003
+n 1000000 j 3 binary up down 4000018000018000006 4000000000000000000 FDT ratio 4000009000009000003/6000009000009000003
+rings 1 g2 1
+rings 2 g2 3/2
+rings 8 g2 15/8
+rings 1000 g2 1999/1000
+two radii, normalized intensity moment 0 [1.000000000 +/- 1e-14]
+two radii, normalized intensity moment 1 [1.000000000 +/- 1e-14]
+two radii, normalized intensity moment 2 [2.000000000 +/- 3e-14]
+two radii, normalized intensity moment 3 [6.000000000 +/- 3e-14]
+two radii, normalized intensity moment 4 [20.00000000 +/- 3e-13]
+rho eV4, inverse transfer [7.683505575e-8 +/- 4.02e-18] [5.102040816e+11 +/- 32.7]
+mass eV, clock Hz, cycles, strain of phase from v^2, H/omega [3.000000000e-24 +/- 3e-38] [7.253967727e-10 +/- 1.85e-20] [0.5654269955 +/- 1.87e-11] [3.552682590e-6 +/- 2.92e-16] [4.826887684e-10 +/- 6.67e-21]
+Y peak, Psi peak, ratio to EPTA, Earth residual s, local tilt Y/day max [1.878202989e-14 +/- 3.97e-24] [1.799819626e-16 +/- 2.86e-26] [0.9937654375 +/- 1.10e-11] [1.974437997e-8 +/- 4.87e-18] [7.396252978e-18 +/- 1.28e-28]
+first gravity phasor / reference [1.000000000 +/- 3e-15] [+/- 4.19e-65]
+interference gravity phasor / reference [3.000000000 +/- 3e-14] [4.000000000 +/- 3e-14]
+cancellation gravity phasor / reference 0 0
+mass eV, clock Hz, cycles, strain of phase from v^2, H/omega [1.000000000e-23 +/- 3e-37] [2.417989242e-9 +/- 2.72e-19] [1.884756652 +/- 3.96e-10] [1.184227530e-5 +/- 9.71e-16] [1.448066305e-10 +/- 1.81e-20]
+Y peak, Psi peak, ratio to EPTA, Earth residual s, local tilt Y/day max [5.634608966e-15 +/- 1.89e-25] [1.619837663e-17 +/- 1.43e-27] [0.9937654375 +/- 1.10e-11] [5.330982591e-10 +/- 4.13e-20] [7.396252978e-18 +/- 1.28e-28]
+first gravity phasor / reference [1.000000000 +/- 3e-15] [+/- 4.33e-65]
+interference gravity phasor / reference [3.000000000 +/- 3e-14] [4.000000000 +/- 3e-14]
+cancellation gravity phasor / reference 0 0
+mass eV, clock Hz, cycles, strain of phase from v^2, H/omega [1.000000000e-22 +/- 3e-36] [2.417989242e-8 +/- 2.72e-18] [18.84756652 +/- 3.96e-9] [0.0001184227530 +/- 9.71e-15] [1.448066305e-11 +/- 1.81e-21]
+Y peak, Psi peak, ratio to EPTA, Earth residual s, local tilt Y/day max [5.634608966e-16 +/- 1.89e-26] [1.619837663e-19 +/- 1.43e-29] [0.9937654375 +/- 1.10e-11] [5.330982591e-13 +/- 4.13e-23] [7.396252978e-18 +/- 1.28e-28]
+first gravity phasor / reference [1.000000000 +/- 3e-15] [+/- 4.22e-65]
+interference gravity phasor / reference [3.000000000 +/- 3e-14] [4.000000000 +/- 3e-14]
+cancellation gravity phasor / reference 0 0
+Sr conditional peak Hz [0.5136424434 +/- 3.60e-11]
+annual False window 0 fitted Hz, radius Hz, phase factor, ceiling Hz, d cap [0.2469213020 +/- 1.31e-11] [1.123275255 +/- 1.46e-10] 0 [1.370196557 +/- 1.32e-10] [2.667607739e-6 +/- 2.64e-16]
+annual False window 5 fitted Hz, radius Hz, phase factor, ceiling Hz, d cap [0.2469213020 +/- 1.31e-11] [1.123275255 +/- 1.46e-10] [0.1452511639 +/- 2.35e-11] [1.603039980 +/- 5.02e-11] [3.120925852e-6 +/- 2.52e-16]
+annual True window 0 fitted Hz, radius Hz, phase factor, ceiling Hz, d cap [0.1582801740 +/- 3.72e-11] [1.951928960 +/- 1.55e-10] 0 [2.110209134 +/- 1.92e-10] [4.108323137e-6 +/- 5.08e-17]
+Gaussian union bound coverage [0.9784016315 +/- 6.09e-12]
