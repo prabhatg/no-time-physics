@@ -1,0 +1,14 @@
+h gap deltaS8 1 0.3690734379 0.2656334376
+tol 1e-06 mean displacement 0.005427549539 closure True
+tol 1e-12 mean displacement 0.005427550557 closure True
+h gap deltaS8 3 1.0946519603 0.5545328890
+tol 1e-06 mean displacement 0.016097821794 closure False
+tol 1e-12 mean displacement 0.016097822945 closure True
+pulse current -0.25412403
+L 4 nonzero witness 0 1/2 2/3 1/2 0
+other tridiagonal shape unsat
+L 8 nonzero witness 0 1/2 6/7 15/14 8/7 15/14 6/7 1/2 0
+other tridiagonal shape unsat
+L 12 nonzero witness 0 1/2 10/11 27/22 16/11 35/22 18/11 35/22 16/11 27/22 10/11 1/2 0
+other tridiagonal shape unsat
+toy moment rival coefficients 17/24 -57/8 27/4 ratio 1/2
