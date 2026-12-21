@@ -12,9 +12,8 @@ theorem count {α : Type} [DecidableEq α] (μ : Finset α → ℝ)
     have h := add {x} s (Finset.disjoint_singleton_left.mpr hx)
     have e : ({x} : Finset α) ∪ s = insert x s := by ext i; simp
     rw [e, unit, ih] at h
-    rw [h, Finset.card_insert_of_notMem hx]
-    push_cast
-    ring
+    rw [h]
+    simp [hx, add_comm]
 
 theorem cross (a b c : ℝ) (u : a=1) (v : c=1) (pair : a+2*b+c=2) :
     b=0 := by linarith
