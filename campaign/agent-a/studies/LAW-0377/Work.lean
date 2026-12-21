@@ -23,7 +23,7 @@ theorem shellRecurrence (t c w : ℝ) (ht : t≠0) (hc : t+t⁻¹=2*c) :
     w*t=2*(w*c)-w/t := by
   rw [show 2*(w*c)=w*(2*c) by ring,←hc]
   field_simp
-  <;> ring
+  ring
 
 -- Weighted variance identity, used with c = cosh u and c = exp(-u).
 theorem variance (s : Finset ℕ) (w c : ℕ → ℝ) (m : ℝ) :
@@ -42,7 +42,9 @@ theorem gram (s : Finset ℕ) (w c : ℕ → ℝ) (hw : ∀ i ∈ s, 0 ≤ w i)
     sum_nonneg (fun i hi => mul_nonneg (hw i hi) (sq_nonneg _))
   rw [variance,hx,hy,hz] at a
   field_simp at a
-  nlinarith
+  have b := (le_div_iff₀ (show 0 < x*x^2 by positivity)).mp a
+  by_contra! bad
+  nlinarith only [b,mul_pos (sq_pos_of_pos p) (sub_pos.mpr bad)]
 theorem equality (s : Finset ℕ) (w c : ℕ → ℝ) (hw : ∀ i ∈ s, 0 ≤ w i)
     (h : (∑ i ∈ s, w i*(c i)^2)-2*(∑ i ∈ s, w i*c i)+(∑ i ∈ s, w i)=0)
     (j : ℕ) (hj : j ∈ s) (hp : 0<w j) : c j=1 := by
@@ -65,7 +67,7 @@ theorem reciprocalVariance (s : Finset ℕ) (w t : ℕ → ℝ) (p : ℝ)
   intro i hi
   have := ht i hi
   field_simp
-  <;> ring
+  ring
 theorem displaced (s : Finset ℕ) (w t : ℕ → ℝ)
     (hw : ∀ i ∈ s, 0 ≤ w i) (ht : ∀ i ∈ s, 0<t i)
     (x y f : ℝ) (hx : ∑ i ∈ s,w i=x) (hf : ∑ i ∈ s,w i*t i=f)
@@ -85,6 +87,7 @@ theorem displaced (s : Finset ℕ) (w t : ℕ → ℝ)
   field_simp at a
   apply le_of_not_gt
   intro b
+  have a := (le_div_iff₀ (sq_pos_of_pos h)).mp a
   nlinarith only [a,mul_pos p (sub_pos.mpr b)]
 theorem lowerBranch (x y f : ℝ) (h : x^2 ≤ f*(2*y-f)) :
     y - Real.sqrt (y^2-x^2) ≤ f := by
@@ -98,7 +101,7 @@ theorem forceOnly (t c a b : ℝ) (ht : t≠0) (hc : 2*c=t+t⁻¹) :
   have e : c=(t+t⁻¹)/2 := by linarith
   rw [e]
   field_simp
-  <;> ring
+  ring
 theorem forceReading (a u r : ℝ) : a*(1+r*u)-a=r*(a*u) := by ring
 theorem oddLoads (a b d x y : ℝ) :
     (a+x)*(b+y)+a*b-(a+x)*b-a*(b+y)+d=x*y+d := by ring
@@ -106,7 +109,7 @@ theorem shellWork (a b d : ℝ) : ((a+d)-(b+d))=a-b := by ring
 theorem switch (p q r s : ℝ) :
     (p-q)-(r-s)=(p-r)-(q-s) := by ring
 theorem optical (k f r : ℝ) (hk : k≠0) :
-    (k*f)*(r/k)=f*r := by field_simp
+    (k*f)*(r/k)=f*r := by field_simp; ring
 theorem width (p q x y : ℝ) : ((p+x)-(p-x))-((q+y)-(q-y))=2*(x-y) := by ring
 theorem oscillator (k m x : ℝ) :
     (m*x)^2*k=m^2*(k*x^2) := by ring
@@ -119,6 +122,68 @@ theorem projected (p q x y : ℝ) :
 theorem limitMix (x y a b : ℝ) (ha : 0≤a) (hb : 0≤b)
     (hx : 0≤x) (hy : 0≤y) : 0≤a*x+b*y :=
   add_nonneg (mul_nonneg ha hx) (mul_nonneg hb hy)
+
+-- Weinberg assumptions enter through conservation and the leading soft Ward identity.
+theorem exchange (g h p q : ℝ) (cons : p+q=0) (ward : g*p+h*q=0) (hp : p≠0) :
+    g=h := by
+  apply sub_eq_zero.mp
+  apply (mul_eq_zero.mp (show (g-h)*p=0 by
+    linear_combination ward - h*cons)).resolve_right hp
+theorem connected {I : Type} (E : I → I → Prop) (g : I → ℝ)
+    (edge : ∀ i j, E i j → ∃ p q : ℝ, p+q=0 ∧ g i*p+g j*q=0 ∧ p≠0)
+    (i j : I) (path : Relation.ReflTransGen E i j) : g i=g j := by
+  induction path with
+  | refl => rfl
+  | tail _ h ih =>
+    obtain ⟨p,q,a,b,c⟩ := edge _ _ h
+    exact ih.trans (exchange _ _ p q a b c)
+theorem freeStrength (g p q : ℝ) (h : p+q=0) : g*p+g*q=0 := by
+  rw [←mul_add,h,mul_zero]
+theorem composite (g a b bind : ℝ) :
+    g*a+g*b-g*bind=g*(a+b-bind) := by ring
+theorem clock (g a b : ℝ) (h : a≠b) : (g*a-g*b)/(a-b)=g := by
+  rw [←mul_sub,mul_div_cancel_right₀ _ (sub_ne_zero.mpr h)]
+theorem supported (k a b x : ℝ) : k*(a+x)+k*(b-x)=k*(a+b) := by ring
+
+def census (ns nw nv ξ : ℝ) := ns*(1-6*ξ)+nw-4*nv
+theorem quarks : (3:ℕ)*(2*3+3+3)=36 := by decide
+theorem species (n ξ : ℝ) :
+    census 4 (36+9+n) (8+3+1) ξ=1+n-24*ξ := by unfold census; ring
+theorem minimal : census 4 45 12 0=1 ∧ census 4 48 12 0=4 := by norm_num [census]
+theorem conformal : census 4 45 12 (1/6)= -3 ∧ census 4 48 12 (1/6)=0 := by norm_num [census]
+theorem ghost (v q : ℝ) :
+    v*(4-6)-2*q*v=v*(-2-2*q) := by ring
+theorem vectorModes (v : ℝ) : 4*v-2*v=2*v := by ring
+theorem modifiedGauge (q : ℝ) : 48+12*(-2-2*q)=24*(1-q) := by ring
+theorem countFreedom (n x g : ℝ) : (n+x)*g-n*g=x*g := by ring
+theorem spacing (g ℓ c π : ℝ) (hp : π≠0)
+    (h : 12*π*ℓ^2=g*c) : ℓ^2=g*c/(12*π) := by
+  apply (eq_div_iff (by positivity : (12:ℝ)*π≠0)).mpr
+  linarith
+theorem cross (g l c p σ α : ℝ) (hg : g≠0)
+    (h : 12*p*l^2=g*c) (k : α*l^2=8*p*g*σ) : α*c=96*p^2*σ := by
+  apply (mul_eq_zero.mp (show (α*c-96*p^2*σ)*g=0 by
+    linear_combination 12*p*k - α*h)).resolve_right hg
+theorem density (l p g c : ℝ) (h : 12*p*l^2=g*c) :
+    l^4*144*p^2=g^2*c^2 := by
+  calc
+    _ = (12*p*l^2)^2 := by ring
+    _ = _ := by rw [h]; ring
+theorem noSign (p g c l : ℝ) (hp : 0<p) (hg : 0<g) (hc : c≤0)
+    (hl : 0<l) : 12*p*l^2≠g*c := by
+  exact ne_of_gt (lt_of_le_of_lt (mul_nonpos_of_nonneg_of_nonpos hg.le hc) (by positivity))
+theorem amplitudeFloor (p c α : ℝ) (hp : 3<p) (hc : 0<c) (hb : c≤4)
+    (h : α*c=96*p^2) : 216<α := by
+  have k : 0 < 96*p^2 := by positivity
+  have r : 0<α := pos_of_mul_pos_left (by linarith : 0<α*c) hc.le
+  nlinarith [mul_le_mul_of_nonneg_left hb r.le]
+theorem scaleFreedom (p c σ α t : ℝ) (h : α*c=96*p^2*σ) :
+    α*(t*c)=96*p^2*(t*σ) := by linear_combination t*h
+theorem units (a v h : ℝ) (hv : v ≠ 0) (hh : h ≠ 0) :
+    (a/(3*h^2*v))*(3*h^2*v)=a := by field_simp
+theorem markVariance (n σ l : ℝ) : (n*σ^2)*l^4=n*l^4*σ^2 := by ring
+theorem thermalCount (ns nw nv : ℝ) :
+    ns+2*nw+2*nv-census ns nw nv 0 = nw+6*nv := by unfold census; ring
 end L377
 #print axioms L377.shell
 #print axioms L377.nullA
@@ -148,3 +213,26 @@ end L377
 #print axioms L377.stored
 #print axioms L377.projected
 #print axioms L377.limitMix
+#print axioms L377.exchange
+#print axioms L377.connected
+#print axioms L377.freeStrength
+#print axioms L377.composite
+#print axioms L377.clock
+#print axioms L377.supported
+#print axioms L377.quarks
+#print axioms L377.species
+#print axioms L377.minimal
+#print axioms L377.conformal
+#print axioms L377.ghost
+#print axioms L377.vectorModes
+#print axioms L377.modifiedGauge
+#print axioms L377.countFreedom
+#print axioms L377.spacing
+#print axioms L377.cross
+#print axioms L377.density
+#print axioms L377.noSign
+#print axioms L377.amplitudeFloor
+#print axioms L377.scaleFreedom
+#print axioms L377.units
+#print axioms L377.markVariance
+#print axioms L377.thermalCount
