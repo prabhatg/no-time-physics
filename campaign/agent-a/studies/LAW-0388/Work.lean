@@ -31,20 +31,20 @@ theorem spectralFloor (w s : ι → ℝ) (hw : ∀ i, 0 ≤ w i)
 theorem thinStep (p s r : ℝ) (hp : 0 < p) (hr : 0 < r) :
     (1-p)+p*(1-s/(p*r)) = 1-s/r := by
   field_simp
-  <;> ring
+  ring
 
 theorem thinInterval (p s r : ℝ) (hp : 0 < p) (hr : 0 < r) (n : ℕ) :
     ((1-p)+p*(1-s/(p*r)))^n = (1-s/r)^n := by
   rw [thinStep p s r hp hr]
 
-theorem triple (p h λ₀ a : ℝ) (hp : 0 < p) (hh : 0 < h) (hl : 0 < λ₀) :
-    p^2 * ((p*a)/(λ₀*(p*h)^3)) = a/(λ₀*h^3) := by
+theorem triple (p h lineRate a : ℝ) (hp : 0 < p) (hh : 0 < h) (hl : 0 < lineRate) :
+    p^2 * ((p*a)/(lineRate*(p*h)^3)) = a/(lineRate*h^3) := by
   field_simp
 
-theorem markedDeletion (p h λ₀ : ℝ) (a : ι → ℝ)
-    (hp : 0 < p) (hh : 0 < h) (hl : 0 < λ₀) :
-    (∑ i, p^2 * ((p*a i)/(λ₀*(p*h)^3))) = ∑ i, a i/(λ₀*h^3) := by
-  exact Finset.sum_congr rfl fun i _ => triple p h λ₀ (a i) hp hh hl
+theorem markedDeletion (p h lineRate : ℝ) (a : ι → ℝ)
+    (hp : 0 < p) (hh : 0 < h) (hl : 0 < lineRate) :
+    (∑ i, p^2 * ((p*a i)/(lineRate*(p*h)^3))) = ∑ i, a i/(lineRate*h^3) := by
+  exact Finset.sum_congr rfl fun i _ => triple p h lineRate (a i) hp hh hl
 
 theorem coneSign (d a : ℝ) (hd : d < 0) (ha : 0 ≤ a) :
     d/(1+a) < 0 := div_neg_of_neg_of_pos hd (by linarith)
