@@ -1,0 +1,34 @@
+https://github.com/prabhatg/no-time-physics/actions/runs/50850930540
+Commit 0ae213dd228db10850a12db478adeaa342901fdc
+Archive SHA-256 522618ee9c27c835f42977b9f34e3cf3335f4dc388b7618ba8afdc6dc2eee66b  LAW-0389.zip
+GitHub Actions clean archive replay with timestamps removed
+BEGIN389 CLEAN
+Python 3.12.3
+4.15.4 0.8.0 1.14.0
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Lean passed with 11 declarations
+exact gates.log
+exact source.log
+exact edge.log
+exact limits.log
+exact force.log
+exact survey.log
+exact volume.log
+exact records.log
+exact results.svg
+LAW-0389 replay passed
+END389 CLEAN
+
+Second clean extraction, local Python-only replay
+Python 3.12.16
+4.15.4 0.8.0 1.14.0
+exact gates.log
+exact source.log
+exact edge.log
+exact limits.log
+exact force.log
+exact survey.log
+exact volume.log
+exact records.log
+exact results.svg
+LAW-0389 replay passed
