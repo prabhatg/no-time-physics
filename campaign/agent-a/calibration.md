@@ -627,3 +627,19 @@ No fundamental row moved. The [spatial loop](studies/LAW-0378/current.md) requir
 |Measurement and thermal response|Conditional|Unlabeled records miss return rules. Reciprocal pressure transfer requires a hidden entropy store.|
 
 No fundamental constant moved from supplied to selected. In all sectors an equal-record metric remains possible.
+
+## LAW-0380 · Which inputs are selected?
+
+[Common trace and formal definitions](studies/LAW-0380/boundary.md) · [Threshold tests](studies/LAW-0380/running.md) · [Instrument](studies/LAW-0380/instrument.md)
+
+|Row|Measurable with specified apparatus|Selected by the order|
+|---|---|---|
+|Gravity|Gm²/(ℏc) from compensated phase, recoil, cycles, range and mass ratio|No. Fixed heavy thresholds require about 1% high-scale strong coupling precision for factor-two proton strength.|
+|Action and speed|Mirror or atom recoil plus independent mass and optical standards|No. A mirror replaces the recoil reading.|
+|Matter and charge|Couplings and masses in a specified scheme|No. Shared trace has wrong sign for K3−K1. Quartic and kinetic interactions are free in this class.|
+|Vacuum and dark sector|Background, tracer and threshold combinations|No. An additive term and unobserved neutral sector remain.|
+|Time|Relative cone counts pass the 4% intervention|No absolute clock, even with an imposed boundary.|
+|Distance|Relative overlap passes the 5% intervention|No absolute ruler. Equal-record metric survives.|
+|Measurement and reservoirs|Shared optical modes allow differential parity|No unique quantum dynamics. Retain the reciprocal thermal test.|
+
+No new fundamental row moved. The assumed identity of cutoff and unreduced Planck scale was an extra input.

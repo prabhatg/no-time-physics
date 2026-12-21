@@ -607,3 +607,11 @@ At LAW-0320 the nonlocal length proposed in #681 was uncalibrated. LAW-0321 sets
 * [Pressure](studies/LAW-0379/pressure.md). Reject a nonzero pure delayed density response for frozen pressureless dust. Conditional on the passive completion and illustrative calorimetry, predict 4.672 MPa modulus change and 1.644 m/s speed change. No observed anomaly inferred.
 * [Order and tags](studies/LAW-0379/readers.md). Relative time and range pass under fixed sampling. Even-order triple probability 1/8 versus 1/4 per prepared triple when single-tag histories coincide.
 * [Decision](LAW-0379-handoff.md). Derive recoil calibration in a finite apparatus. Bound velocity and hidden momentum rivals before any claim about gravity or quantum action.
+
+## LAW-0380 · Boundary conditions and a gravitational phase test
+
+* [Selection](studies/LAW-0380/boundary.md). Allowed finite gauge and Higgs terms leave the order-only exit open to different values. Reject the extra common anomaly and kinetic trace for the stated minimal spectrum at the Planck scale. An unknown color correction restores a fit.
+* [Thresholds](studies/LAW-0380/running.md). Two-loop QCD gives logarithmic sensitivity 69.824 at fixed heavy masses and fixed proton/Λ3. The exact upper factor-two shift slightly exceeds the forecast 1% tolerance. Externally imposed quartic zero at central inputs gives 127.78 GeV. Double zero gives 174.05 and 131.93 GeV in the truncation. No precision stability or theory exclusion.
+* [Three phases](studies/LAW-0380/instrument.md). Predict P4=9P2−8P1 for supported matched trajectories and an additive tide. A 1% selection change can imitate the injected violation. Continuous clouds can survive 0379's fixed-time doubled-range threshold.
+* [Operational scale](studies/LAW-0380/audit.md). Independent 4% time and 5% distance tests pass conditionally. Both retain a fundamental metric.
+* [Next](LAW-0380-handoff.md). Test kinetic and anomaly weights from one spectrum, including its effect on running.
