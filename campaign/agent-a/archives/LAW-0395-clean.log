@@ -1,0 +1,56 @@
+https://github.com/prabhatg/no-time-physics/actions/runs/50897598774
+Commit f0fe47a8ada038a576210d4dc59a001162363279
+Archive SHA-256 ccec3cd6d7f8311fe3351f64c9e37a0d7419b7b4cb5733643b0c871b41de8d7a  LAW-0395.zip
+GitHub Actions clean archive replay including original-covariance rebuild, timestamps removed
+BEGIN395 CLEAN
+Python 3.12.3
+4.15.4 0.8.0 1.14.0
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Lean passed with 7 declarations
+exact response.log
+exact wires.log
+exact balls.log
+exact targets.log
+exact results.svg
+exact joint.log
+exact other395.log
+LAW-0395 replay passed
+20 1590 verified
+32 1590 verified
+symmetry 0.0
+L 0.3044088 0.68313725 1422.1075
+n, logZ 13 -720.011472
+n, logZ 21 -720.011472
+fixed 0.33889776 0.62922262 1582.9678
+n, logZ 13 -800.433022
+n, logZ 21 -800.433022
+free 0.30033476 0.67940706 0.68972903 1480.1409
+n, logZ 13 -752.013546
+n, logZ 21 -752.013525
+exact direct.out
+END395 CLEAN
+
+Local clean archive replay, --skip-lean, plus separate original-covariance rebuild
+Python 3.12.16
+4.15.4 0.8.0 1.14.0
+exact response.log
+exact wires.log
+exact balls.log
+exact targets.log
+exact results.svg
+exact joint.log
+exact other395.log
+LAW-0395 replay passed
+20 1590 verified
+32 1590 verified
+symmetry 0.0
+L 0.3044088 0.68313725 1422.1075
+n, logZ 13 -720.011472
+n, logZ 21 -720.011472
+fixed 0.33889776 0.62922262 1582.9678
+n, logZ 13 -800.433022
+n, logZ 21 -800.433022
+free 0.30033476 0.67940706 0.68972903 1480.1409
+n, logZ 13 -752.013546
+n, logZ 21 -752.013525
+exact direct.out

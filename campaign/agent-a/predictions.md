@@ -749,3 +749,12 @@ At LAW-0320 the nonlocal length proposed in #681 was uncalibrated. LAW-0321 sets
 * At Ωm=.315, c=1 gives w₀=−.88510. The fixed and free horizon evidence ratios to Λ are .01814 and .01120 on rank 11. With the common matter prior they rise to 1.0164 and .58516. The data do not robustly exclude saturation.
 * Public-bin shear ceiling .42746 at 95%, compared with .44 in the full paper. The reduced scalar completion gives .97627 without and 1.02818 with an infrared factor. Excess scatter moves both above unity. No transfer to the original variance-only model or pure angular noise.
 * No unique emergence win. Test deterministic interventions and failure records in LAW-0395. Keep the manuscript on hold.
+
+## LAW-0395 · Modular response, corrected interventions and joint observations
+
+[Gravity](studies/LAW-0395/gravity.md) · [Interventions](studies/LAW-0395/interventions.md) · [Joint cosmology](studies/LAW-0395/cosmology.md) · [Agent B](LAW-0395-handoff.md)
+
+* Nonflat bridge slopes .405465 and 1.098612 on 32 active regions, 16 invariant, 16 supports rotating. One-site stress is blind. Two-site stress is sufficient but a Gibbs relation needs second/first gap ratio 2.709511. A purely modular frequency does not calibrate elapsed time. The information-distance area proxy misses the capacity coefficient by a factor 2.03969.
+* All Bell strings correct. The 3⁻²⁴ rate describes a forced record only. At equal budgets the connected circuits have paths of two and four edges. Wire 25 separates the specified pair after wire 15 calibration. One port permutation passes both, with wire 07 a post-hoc discriminator.
+* Conditional on the compressed Planck geometry, DESI DR2 and unbinned Pantheon+, natural log evidence relative to ΛCDM is −80.42 at saturation and −32.00 for free c. Best Ωm is .33890 for saturation against .30441 for Λ. Without SN the same contrasts give −73.51 and −15.45. The early physics and CMB compression remain assumptions.
+* No parsimony gain. LAW-0396 should test a common Hamiltonian on overlapping regions with stress and mechanical strain measured independently. Manuscript on hold.
