@@ -1,0 +1,40 @@
+== dimer.py (N=12 dense ED)
+sumP  |O d0| 4.33e-16 |O d1| 4.33e-16
+F     |O d0| 8.85e-16 |O d1| 8.85e-16
+Q     |O d0| 4.96e-16 |O d1| 4.96e-16
+[HMG,Q] norm 55.1362  [HMG,F] norm 70.7547
+gamma  0.00 eta  0.00 bracket  1.00  lowest -0.000000 0.000000 0.425512 0.425512
+gamma  0.20 eta  0.50 bracket  0.60  lowest -0.000000 0.000000 0.417456 0.417456
+gamma  0.40 eta -0.10 bracket  0.10  lowest -0.000000 0.000000 0.400222 0.400222
+gamma  0.45 eta  0.00 bracket  0.10  lowest 0.000000 0.000000 0.397939 0.397939
+gamma  0.60 eta  0.00 bracket -0.20  lowest -0.000000 0.000000 0.387843 0.387843
+gamma -0.40 eta  0.00 bracket  0.20  lowest -0.000000 -0.000000 0.440312 0.440312
+gamma  0.00 eta -0.50 bracket  0.50  lowest -0.000000 0.000000 0.421150 0.421150
+gamma  0.00 eta -1.20 bracket -0.20  lowest -2.400000 -2.400000 -2.400000 -2.400000
+edge of the exact-ground-space cone along gamma (eta=0) and eta (gamma=0), N=12
+gamma+ edge 2.9995 (A's sufficient bound 0.5)
+gamma- edge 0.4995 (A's sufficient bound 0.5)
+eta- edge 0.9995 (A's sufficient bound 1)
+eta+ still exact at 8
+
+== ent.py (N=20 Heisenberg ring)
+(a) entanglement entropy of L contiguous sites, Heisenberg ring N=20
+L  2 S 0.94970
+L  3 S 1.08583
+L  4 S 1.17446
+L  5 S 1.23713
+L  6 S 1.28259
+L  7 S 1.31511
+L  8 S 1.33706
+L  9 S 1.34977
+L 10 S 1.35394
+even L fit S=(c/3)ln chord + s0: c=1.0325 s0=0.7179 -> infinite chain S(12)=1.5732
+all L fit S=(c/3)ln chord + s0: c=1.0291 s0=0.7200 -> infinite chain S(12)=1.5724
+c fixed to 1: s0=0.7337 -> S(12)=1.5620
+(b) BW fit with true bond density h_b vs smoothed rival h'_b=3/4 h_b+1/8(h_{b-2}+h_{b+2})
+L  6 true  best 2pi/v-scale 3.98575 (ideal 4.00000)  D 0.00029 nats
+L  6 rival best 2pi/v-scale 3.99228 (ideal 4.00000)  D 0.01355 nats
+L  8 true  best 2pi/v-scale 3.98347 (ideal 4.00000)  D 0.00018 nats
+L  8 rival best 2pi/v-scale 3.80322 (ideal 4.00000)  D 0.01393 nats
+L 10 true  best 2pi/v-scale 3.98199 (ideal 4.00000)  D 0.00011 nats
+L 10 rival best 2pi/v-scale 3.67601 (ideal 4.00000)  D 0.01553 nats
