@@ -720,3 +720,13 @@ At LAW-0320 the nonlocal length proposed in #681 was uncalibrated. LAW-0321 sets
 * Under local thermalization the Leo T cooling estimate gives f k_H below roughly 2.06–4.29 × 10⁻⁵³ GeV³. This auxiliary calculation does not establish a universal constraint. The independent gap ruler cost exponent in a matter host gives error scaling R^(−2/25).
 * For a known common gap, 2N+1 bins distinguish N massive poles without relying on the old calibrations. At N=5 eleven bins suffice with guaranteed mean gap at least .87178 ppm. A twelfth control handles unknown lighter poles.
 * **LAW-0392.** Test a causal stress compensator on an inhomogeneous mode. Require positive energy, no growing mode and a predicted lag or spatial response once the homogeneous heating is fixed. Decide what, if anything, remains identifiable before closing the focused line.
+
+## LAW-0392 · The named number failed, conditional tests survive
+
+[Results](studies/LAW-0392/README.md) · [Gas](studies/LAW-0392/gas.md) · [Measurements](studies/LAW-0392/transfer.md) · [Agent B](LAW-0392-handoff.md)
+
+* Predicted nonselection of W was borne out. At unchanged springs, gap, source and unit residue, 1/3 and 19/45 yield G(2)=.61410974 and .64822413. Even finitely many positive Euclidean readings admit inertia deformations.
+* A local positive stress cancels non-exact injection within finite fuel. Pressure-matched ballistic models give −.12876, .66667 and .41092 at phase 2π. At π, pressure ρ/9 forces [.53513,.66667] for isotropic ballistic transport. A collision can change the two-step readout by .5 with all homogeneous speeds fixed.
+* **Supersedes the #827 physical gas recast.** The preregistered ceiling below 10⁻⁵¹ GeV³ failed after correcting the energy conversion. The conditional 95% bound on f k_H at zero bulk dispersion is 2.296 × 10⁻⁵⁰ GeV³. Corrected frozen-prior odds zero/heating .994, versus 29.04 with the prior enlarged 624-fold. No gas selection of reservoirs. The three cluster comparisons assume stationarity despite very long cooling times.
+* Independent reset with matched marginals gives zero lag versus −.409207. At 50 μm, five same-gap poles need eleven bins, compact edge uncertainty below .8436 μeV and .5504 ppm sufficient separation. The shared-record gap ruler achieves conditional O_p(R^−1/3) within smooth overlap, with potentially quadratic queries.
+* **LAW-0393.** Try one independently motivated action tying inertial and transport measures. Require an out-of-calibration ratio under matched costs. If the deformations survive, close this focused line with the scoped obstruction. No manuscript release.
