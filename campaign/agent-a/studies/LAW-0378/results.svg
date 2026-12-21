@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="365" viewBox="0 0 900 365" role="img" aria-labelledby="title desc">
+<title id="title">Three-photon outcome forecasts</title>
+<desc id="desc">The two preparations have the same pair overlaps. Reversing one internal phase swaps which cyclic group is more likely.</desc>
+<rect width="900" height="365" rx="12" fill="#f6f8fa"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#17354b">
+<text x="26" y="39" font-size="25" text-anchor="start" font-weight="700">Three photons reveal a phase that pairs miss</text>
+<text x="26" y="68" font-size="15" text-anchor="start" font-weight="400">Expected decoded counts per 100,000 heralded trials at each phase setting</text>
+<path d="M245 107V280" stroke="#cfdae2"/>
+<text x="245" y="101" font-size="13" text-anchor="middle" font-weight="400">0</text>
+<path d="M355 107V280" stroke="#cfdae2"/>
+<text x="355" y="101" font-size="13" text-anchor="middle" font-weight="400">5k</text>
+<path d="M465 107V280" stroke="#cfdae2"/>
+<text x="465" y="101" font-size="13" text-anchor="middle" font-weight="400">10k</text>
+<path d="M575 107V280" stroke="#cfdae2"/>
+<text x="575" y="101" font-size="13" text-anchor="middle" font-weight="400">15k</text>
+<path d="M685 107V280" stroke="#cfdae2"/>
+<text x="685" y="101" font-size="13" text-anchor="middle" font-weight="400">20k</text>
+<path d="M795 107V280" stroke="#cfdae2"/>
+<text x="795" y="101" font-size="13" text-anchor="middle" font-weight="400">25k</text>
+<text x="26" y="155" font-size="17" text-anchor="start" font-weight="700">Phase +π/2</text>
+<rect x="245" y="125" width="294.176" height="25" rx="2" fill="#bb562d"/>
+<text x="226" y="143" font-size="14" text-anchor="end" font-weight="400">210 group</text>
+<text x="549" y="143" font-size="15" text-anchor="start" font-weight="700">13,372</text>
+<rect x="245" y="157" width="456.758" height="25" rx="2" fill="#00766f"/>
+<text x="226" y="175" font-size="14" text-anchor="end" font-weight="400">201 group</text>
+<text x="712" y="175" font-size="15" text-anchor="start" font-weight="700">20,762</text>
+<text x="26" y="247" font-size="17" text-anchor="start" font-weight="700">Phase −π/2</text>
+<rect x="245" y="217" width="456.758" height="25" rx="2" fill="#bb562d"/>
+<text x="226" y="235" font-size="14" text-anchor="end" font-weight="400">210 group</text>
+<text x="712" y="235" font-size="15" text-anchor="start" font-weight="700">20,762</text>
+<rect x="245" y="249" width="294.176" height="25" rx="2" fill="#00766f"/>
+<text x="226" y="267" font-size="14" text-anchor="end" font-weight="400">201 group</text>
+<text x="549" y="267" font-size="15" text-anchor="start" font-weight="700">13,372</text>
+<text x="26" y="313" font-size="14" text-anchor="start" font-weight="400">Each group includes all three cyclic rotations. The predicted difference reverses by changing the phase.</text>
+<text x="26" y="340" font-size="14" text-anchor="start" font-weight="400">Other triples and incomplete detections remain in the trial total. No hardware data were collected.</text>
+</g></svg>
