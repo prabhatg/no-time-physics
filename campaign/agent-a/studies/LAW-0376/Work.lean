@@ -236,7 +236,7 @@ theorem convexFive (V : ℝ → ℝ) (c : ℝ)
   have one : 0 ≤ F 1 := by simpa [F,X,Y] using bad
   obtain ⟨z,hz',eq⟩ := intermediate_value_Icc (show (0:ℝ) ≤ 1 by norm_num) f
     (show (0:ℝ) ∈ Set.Icc (F 0) (F 1) from ⟨zero.le,one⟩)
-  have pos : 0<z := lt_of_le_of_ne hz'.1 (by intro e; rw [e,eq] at zero; exact (lt_irrefl _) zero)
+  have pos : 0<z := lt_of_le_of_ne hz'.1 (by intro e; subst z; exact (ne_of_lt zero) eq)
   exact nc (X z) (Y z) (mul_pos pos ha) (rel z hz').2.1 (rel z hz').2.2 eq
 end L376
 #print axioms L376.stability
