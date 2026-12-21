@@ -104,6 +104,66 @@ theorem delay (r d s : ℝ) : r*(2*d+s) = r*(2*(d+s/2)) := by ring
 
 theorem reversal (a b : ℝ) (h : a < b) : ¬ b < a := not_lt.mpr h.le
 
+open Finset
+variable {ι : Type} [Fintype ι]
+def gram (L : ι → ι → ℝ) (i j : ι) := ∑ k, L k i * L k j
+def tr (D : ι → ι → ℝ) := ∑ i, D i i
+def prodMat (D E : ι → ι → ℝ) (i j : ι) := ∑ k, D i k * E k j
+
+theorem first (L : ι → ι → ℝ) (h : ∀ i j, L i j = 0 ∨ L i j = 1) :
+    tr (gram L) = ∑ i, ∑ k, L k i := by
+  unfold tr gram
+  refine sum_congr rfl fun i _ => sum_congr rfl fun k _ => ?_
+  rcases h k i with e|e <;> simp [e]
+
+theorem second (L : ι → ι → ℝ) :
+    tr (prodMat (gram L) (gram L)) = ∑ i, ∑ j, (gram L i j)^2 := by
+  unfold tr prodMat
+  refine sum_congr rfl fun i _ => sum_congr rfl fun j _ => ?_
+  have e : gram L j i = gram L i j := by
+    unfold gram
+    exact sum_congr rfl fun k _ => mul_comm _ _
+  rw [e, sq]
+
+theorem constant [DecidableEq ι] :
+    tr (fun i j : ι => if i=j then 1 else 0) = (Fintype.card ι : ℝ) := by
+  simp [tr]
+
+theorem triangular (A B : ℕ → ℕ → ℝ) (h : ∀ i j, i ≤ j → A i j = 0)
+    (k : ∀ i j, i ≤ j → B i j = 0) (s : Finset ℕ) (i j : ℕ) (e : i ≤ j) :
+    ∑ a ∈ s, A i a * B a j = 0 := by
+  apply sum_eq_zero
+  intro a _
+  by_cases l : i ≤ a
+  · rw [h i a l, zero_mul]
+  · rw [k a j (by omega), mul_zero]
+
+theorem cycle (u v w : ℝ) (h : u^2 + v^2 = 1) (e : w = (1+u)^2+v^2) :
+    (4+4+2*w)/2 = 6+2*u := by nlinarith
+
+theorem third (s : ℝ) (h : s^2 = 1) :
+    3*2^3 + 6*2*(1+1+s^2) + 6*s = 60+6*s := by linarith
+
+theorem stratified (x y u v w : ℝ) :
+    8*(w*(x+u)+(1-w)*(y+v)) - 9*(w*(x+8*u)+(1-w)*(y+8*v))
+    + (w*(x+64*u)+(1-w)*(y+64*v)) = 0 := by ring
+
+theorem portal (g n : ℝ) (h : 0 < g) (hn : 0 ≤ n) :
+    4*g^2*(3+n^2)/(3+n)^2 - (8*g^2*n/(3+n))^2/(8*g^2) =
+      4*g^2*(3-n^2)/(3+n)^2 := by
+  have hg : g ≠ 0 := ne_of_gt h
+  have e : 3+n ≠ 0 := by linarith
+  field_simp
+  <;> ring
+
+theorem hypercharge (k : ℝ) :
+    (5*k-2*k)/3 = k := by ring
+
+theorem yukawa (g n : ℝ) (hn : 0 ≤ n) :
+    3*(4*g^2/(3+n))+n*(4*g^2/(3+n)) = 4*g^2 := by
+  have e : 3+n ≠ 0 := by linarith
+  field_simp
+  <;> ring
 end L381
 #print axioms L381.projection
 #print axioms L381.commonRay
@@ -127,3 +187,13 @@ end L381
 #print axioms L381.echo
 #print axioms L381.delay
 #print axioms L381.reversal
+#print axioms L381.first
+#print axioms L381.second
+#print axioms L381.constant
+#print axioms L381.triangular
+#print axioms L381.cycle
+#print axioms L381.third
+#print axioms L381.stratified
+#print axioms L381.portal
+#print axioms L381.hypercharge
+#print axioms L381.yukawa
