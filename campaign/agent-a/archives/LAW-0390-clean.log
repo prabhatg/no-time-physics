@@ -1,0 +1,38 @@
+https://github.com/prabhatg/no-time-physics/actions/runs/50857913986
+Commit ea7b9a525b934450e39910249a1dbc72720cf442
+Archive SHA-256 9506d0013b18abf440cb8ebb84485bcf92c34ba4b854787f5fc429e03b0752db  LAW-0390.zip
+GitHub Actions clean archive replay with timestamps removed
+BEGIN390 CLEAN
+Python 3.12.3
+4.15.4 0.8.0 1.14.0
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Lean passed with 7 declarations
+exact gates.log
+exact network.log
+exact edge.log
+exact rival.log
+exact torque.log
+exact volume.log
+exact certify.log
+exact independent.log
+exact clock.log
+exact reader.log
+exact results.svg
+LAW-0390 replay passed
+END390 CLEAN
+
+Local clean archive replay without Lean
+Python 3.12.16
+4.15.4 0.8.0 1.14.0
+exact gates.log
+exact network.log
+exact edge.log
+exact rival.log
+exact torque.log
+exact volume.log
+exact certify.log
+exact independent.log
+exact clock.log
+exact reader.log
+exact results.svg
+LAW-0390 replay passed

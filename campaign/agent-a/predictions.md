@@ -699,3 +699,13 @@ At LAW-0320 the nonlocal length proposed in #681 was uncalibrated. LAW-0321 sets
 * **Vacuum.** At the primary grid the one-sided 95% Monte Carlo upper limit on stochastic/constant evidence is .01185. The stochastic metric with identical observation law ties the emergent model exactly. No observation in the programme requires emergence.
 * **Clocks and ruler.** Median matter gap exponent −.50023. At T=.6 the single-power reader in the drifting host converges to −9.874% distance bias and has 0/100,000 successes per budget. A two-basis triple reader reaches 85,143/100,000 at the largest exposure.
 * **LAW-0390.** Seek a finite-energy common causal source that can excite the band and carry recoil without a supplied coherent leaf set. Require an interacting stability bound and an independent measurement of spectral width with calibrated linewidth.
+
+## LAW-0390 · Boundary selection and a finite energy budget
+
+[Study](studies/LAW-0390/README.md) · [Frozen before scoring](studies/LAW-0390/protocol.md) · [Review challenges](LAW-0390-handoff.md)
+
+* A passive acyclic network dynamically finds sealed ports and conserves total four-momentum including both recoils. Same-leaf pair probability in the target subspace is b^(−D). A nonzero summable causal routing row from one bare event is impossible under the invariant Palm law. No arity selection follows.
+* Spring onset coefficient 2.56089974 times ΔS^(5/2) versus a linear simple pole. At ppm precision a central-bin matched extra pole misses by 7.03 and 38.14σ in a simulated experiment. Five positive poles match all three bins and the older moments and resolvents. The first bin needs D≥28. The mean-squared-mass envelope gives a conditional 50.877–101.754 μm crossing in the ideal Newton test, with the band at 92.491. No table-only band limit.
+* Fixed unit Λ kicks leave 106,538 of 1,048,576 histories alive. Rank-11 evidence ratio to constant Λ has 95% Monte Carlo upper bounds .001504 overall and .01480 after selection. Some selected stresses are inconclusive. Diffusion at .05 eV needs d below roughly 3.28×10⁻⁶⁰ under the relic bound. A closed finite bath cannot heat forever. Matching record laws tie.
+* Matter slope −.49865. Finite forks fail under unrestricted drift. Increasing predecessor probes recover distance relative to a gap at high cost. An arbitrarily faint earlier epoch precludes a uniform finite-budget total-age guarantee.
+* **LAW-0391.** Require local depletion and momentum compensation from the same matter reservoir. Seek a transport-independent noise correlation, then try to break it with a metric bath having the same calibrated marginals. The manuscript remains on hold.
