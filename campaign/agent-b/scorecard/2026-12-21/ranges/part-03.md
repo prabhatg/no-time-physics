@@ -1,0 +1,19 @@
+# Part 03 scorecard: LAW-0097 to LAW-0144
+
+Overall: almost nothing in this range is new physics. Roughly LAW-0102 to LAW-0133 study engineered toy devices (clocks, ladders, finite stores, reversible motors). Those results are exact or synthetic statements about models the campaign built, not claims about nature. The later string and supergravity studies (LAW-0134 to LAW-0144) are real calculations in known frameworks, but they rest on chosen compactifications and give no lab-accessible numbers. Lean/Z3 only check reduced algebra. The main physical arguments are analytic or numerical.
+
+## Strongest candidates (new physics or falsifiable predictions)
+
+- **LAW-0114**: The closed relations L=1-q, B=(1+5L)/6 and R_V=15(1-L)/(1+5L) tie a scalar share of gravity to light delay, binary GW power and two-source decoherence. Using Cassini, q <= 1.25e-5 gives a concrete target, R_V < 3.1e-5. LAW-0115 shows that a finite source can fake q at the ppm level, so the test needs controlled source geometry.
+- **LAW-0136/0137**: Explicit open-string loop coefficients show that photons and a brane bending mode (ND) stop sharing one Born-Infeld cone: 2A - beta_ND = 2 Delta > 0, with a definite mass scaling (0.004 for a single D7, 0.033 with an O7). This is a real, checkable string-theory result, though it says nothing about lab electromagnetism.
+- **LAW-0141/0142**: A candidate two-loop coefficient, delta_N = -(N+1) * 32(1+2 ln 2)/(3 pi^2) * g^2, was reproduced by an independent crossed calculation in LAW-0142. Also in 0142, the 5D supergravity tidal splitting of 8 modes into 4+4, with shifts of +-sqrt(2 tr T^2/3). These are genuine calculations, but 0142's errata notes that the 1:1:4 conversion ratio follows from covariance alone. The superluminal branch is known territory (CEMZ, Reall et al.).
+- **LAW-0103/0104**: G = sH + cI on a broad graph class and on Z2 gauge lattices explains why one hbar serves all coupled subsystems in those models. It is a neat structural theorem. It leaves hbar's value free, and a nonlinear counterexample shows conservation alone is insufficient.
+- **LAW-0097**: Within its reflection-symmetric neutrino class it predicts theta23 = 45 deg and a CP phase of 270 deg, and it derives |m_mu-tau| > 2|m_e-mu|. The symmetry is known prior art (mu-tau reflection), so this is a consistency check that experiments can falsify, not a discovery.
+- **LAW-0144**: On the same Tian-Yau space with the same boundary sources, the anomaly condition allows both 3 net generations and 0. That makes generation number a bundle choice, not a gravitational prediction. Useful as a negative-leaning structural result, but per its errata the 144n formula only rewrites the index theorem.
+
+## Most important ruled-out ideas
+
+- **LAW-0097**: Identifying the Kaluza-Klein circle vector with ordinary electromagnetism fails by 42 orders of magnitude (Coulomb/Newton ratio 4 vs 4.17e42). A long-range radius modulus coupled to the electron gives an equivalence-principle violation of ~7e-7 against the MICROSCOPE 1e-15 null.
+- **LAW-0098 to LAW-0100**: Casimir-stabilized compact vacuum and boson-fermion spectral pairing for vacuum energy. The minimum turns unstable once omitted fields are added (-2889 restoring coefficient). The pairing fails spin-structure, curvature and particle-production tests and needs at least 93 extra chiral multiplets. Only the unimodular-type fixed-volume constraint survives, which is known prior art left unnamed in the report.
+- **LAW-0134**: Agent B's universal-clock / shared-metric theorem is refuted by an exact counterexample: a +0.5 cycle drift over 1,056 cycles while both fields share a local cone.
+- **LAW-0142**: A single corrected propagation cone for all modes requires spin-3 partners (Clifford-algebra obstruction). Unification with one universal cone is excluded in that class, though several cones remain allowed.
