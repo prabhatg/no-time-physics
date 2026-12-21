@@ -49,8 +49,8 @@ def results(n,kmax=1.e-51,f=1.,metal=False,vs=(0,2,4),Hmax=2.):
     z=integral(1.)
     ratio=z0.mean()/z.mean()
     q=brentq(lambda r:integral(r).mean()/z.mean()-.95,0,1)
-    print('n=%.10g f=%.10g prior=%.6g v=%s metal=%s hmax=%g k0=%.12g'%(n,f,kmax,vs,metal,Hmax,k0))
-    print('Z0=%.12g Z1=%.12g BF01=%.12g q95=%.12g caps='% (z0.mean(),z.mean(),ratio,kmax*q),endpoints)
+    print('n=%.10g f=%.10g prior=%.6g v=%s metal=%s hmax=%g k0=%.9g'%(n,f,kmax,vs,metal,Hmax,k0))
+    print('Z0=%.9g Z1=%.9g BF01=%.9g q95=%.9g caps='% (z0.mean(),z.mean(),ratio,kmax*q),endpoints)
 def extrapolation(n):
     K=1.e-51*3*n/(m*hbar*C0)
     def weight(t):
@@ -62,10 +62,10 @@ def extrapolation(n):
             return np.mean(x*q-l+l0)
         return (positive(H)-positive(H-2)-positive(H-K)+positive(H-2-K))/(2*K)
     z=weight(15000)
-    print("fractions below 6000, above 7552, above 8000",weight(6000)/z,1-weight(7552)/z,1-weight(8000)/z)
+    print("fractions below 6000, above 7552, above 8000 %.9g %.9g %.9g"%(weight(6000)/z,1-weight(7552)/z,1-weight(8000)/z))
 if __name__=='__main__':
-    np.set_printoptions(precision=12)
-    print('a,b=',a,b)
+    np.set_printoptions(precision=9)
+    print('a,b= %.9g %.9g'%(a,b))
     n=float(sys.argv[1]) if len(sys.argv)>1 else .07
     extrapolation(n)
     results(n)
