@@ -154,7 +154,7 @@ theorem attenuationUnique (p r y z : ℝ)
     y=z/(1-r)*(1-p) := by
   have e : 1-r ≠ 0 := by linarith
   field_simp
-  <;> linarith
+  linarith
 
 theorem balance (p q v : ℝ) :
     v*(1-p)+p*(v*(1-q))=v*(1-p*q) := by ring
@@ -207,7 +207,7 @@ theorem inversePath (k : ℕ) (p e r : ℝ) (hp : p ≠ 0) :
     p^k * ((p*r)*(e/p)^(k+1)) = r*e^(k+1) := by
   rw [div_pow,pow_succ p k]
   field_simp
-  <;> ring
+  ring
 
 theorem coverFails (a p : ℝ) (ha : 0 < a) (hp : p < 1) :
     p*a < a := by nlinarith
@@ -242,10 +242,10 @@ theorem pairDilemma (p a : ℝ) (hp : p < 1) (ha : 0 < a) :
     p*a-a < 0 := by nlinarith
 
 theorem liftNormalization (p e x : ℝ) (hp : p ≠ 0) (he : e ≠ 0) :
-    ((x/e^2)/p^2) = x/(p*e)^2 := by field_simp <;> ring
+    ((x/e^2)/p^2) = x/(p*e)^2 := by field_simp <;> ring <;> simp
 
 theorem weightDiag (p x : ℝ) (hp : p ≠ 0) :
-    p*x/p^2=x/p := by field_simp <;> ring
+    p*x/p^2=x/p := by field_simp ; ring
 
 theorem weightedPositive (p x : ℝ) (hx : 0 ≤ x) : 0 ≤ x / p^2 :=
   div_nonneg hx (sq_nonneg p)
