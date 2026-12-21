@@ -1,0 +1,9 @@
+all data se target z -20.6225000 0.2062032 -22.3976602 8.60879
+gain 0.9207435 se 0.0092065 lnZgain/ideal 33.286731
+outer12 data se target z -5.2150000 0.0870478 -5.4972040 3.24194
+middle38 data se target z -15.4075000 0.1811149 -16.9004561 8.24314
+outer minus same-gain expectation data se target z -0.1534851 0.0767723 -0.0000000 -1.99923
+dimer shape minus same-gain expectation data se target z -0.1079906 0.0155861 0.0000000 -6.92863
+central11 data se target z -4.5175000 0.0831744 -4.8647155 4.17455
+contrast bound 0.65985200 e-value 8.141096e+07 reciprocal 1.228336e-08
+separate axis contrast sums -0.032757 -0.037068 -0.038166

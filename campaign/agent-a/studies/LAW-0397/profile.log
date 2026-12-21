@@ -1,0 +1,34 @@
+cut 6 extras 0 1 theta/v 4.5505164 se 0.0762729 fixed 59.655583 free 7.560121 P 13.371673 cP 1.810797 target 72.353868
+lnZ fixed free P independent projected -26.29696 -3.98317 -1.56103 -15.89027 -32.64610
+pass5 fixed free P(approx) projected 0 1 1 0
+95sim maxlower minupper 4.295544 4.635544; max z fixed 4.1744 projected 4.2930
+projected beta free factor 1.156660 se 0.019386 chi2 7.048938
+cut 8 extras 0 1 theta/v 5.3730735 se 0.0758612 fixed 358.591030 free 30.987645 P 13.000000 cP 28.439961 target 408.872559
+lnZ fixed free P independent projected -177.19530 -17.13296 -17.90716 -24.26015 -202.33606
+pass5 fixed free P(approx) projected 0 0 0 0
+95sim maxlower minupper 5.617021 5.212828; max z fixed 9.3086 projected 9.6457
+projected beta free factor 1.380055 se 0.019479 chi2 28.204138
+cut 10 extras 0 1 theta/v 5.9406448 se 0.1005902 fixed 414.908499 free 42.704883 P 14.273422 cP 15.355094 target 477.214840
+lnZ fixed free P independent projected -210.28045 -27.63584 -15.79501 -33.19992 -241.43362
+pass5 fixed free P(approx) projected 0 0 1 0
+95sim maxlower minupper 6.205590 5.670951; max z fixed 8.4553 projected 8.9403
+projected beta free factor 1.541924 se 0.026124 chi2 46.902896
+cut 12 extras 0 1 theta/v 6.3116584 se 0.0844917 fixed 852.783995 free 104.237297 P 16.527172 cP 105.241538 target 1002.192082
+lnZ fixed free P independent projected -430.99718 -60.35544 -62.77267 -42.58321 -505.70122
+pass5 fixed free P(approx) projected 0 0 0 0
+95sim maxlower minupper 6.866360 5.622644; max z fixed 10.5033 projected 10.9949
+projected beta free factor 1.665828 se 0.022315 chi2 111.917089
+center 23.057186 1.053023 12.589396 11.677589
+shifted slopes 6.30712 6.31480
+doubled fixed chi2 503.530786
+reflection pair 1,11 conservative z 3.464716
+prior doubled logZ free, independent -61.04858 -50.20783
+cut 12 extras 0 2 theta/v 6.3116584 se 0.1689835 fixed 213.195999 free 26.059324 P 16.527172 cP 26.310384 target 250.548021
+lnZ fixed free P independent projected -118.82780 -28.19792 -30.22981 -42.58321 -137.50381
+pass5 fixed free P(approx) projected 0 0 0 0
+cut 12 extras 0.1 1 theta/v 6.4163963 se 0.2134417 fixed 143.883238 free 15.715759 P 16.500765 cP 18.590142 target 168.397833
+lnZ fixed free P independent projected -86.51698 -25.13813 -28.51487 -42.58321 -98.77427
+pass5 fixed free P(approx) projected 0 1 0 0
+cut 12 extras 0.2 1 theta/v 6.4291785 se 0.4005220 fixed 41.225160 free 4.440558 P 16.496481 cP 5.358804 target 48.223981
+lnZ fixed free P independent projected -42.08933 -25.77256 -28.12842 -42.58322 -45.58874
+pass5 fixed free P(approx) projected 0 1 1 0

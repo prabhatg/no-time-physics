@@ -1,0 +1,19 @@
+# Measurements with failure thresholds
+
+The [power calculations](probes.log) assume a calibrated, unbiased Gaussian estimate with combined standard error σ including reference uncertainty. For shifts δ the two-sided 5% power is Φ(−1.96−δ/σ)+Φ(δ/σ−1.96). For 90% power use σ≤|δ|/3.242. Treat these as design sensitivities. They do not describe noise in an unbuilt instrument.
+
+|Measurement|Prediction versus rival|Proposed σ|Power|
+|---|---|---:|---:|
+|N=34, charged addition at −u|.184536719 versus .183905458|.00018|93.9%|
+|Asymmetric exchange u→−w|.731862699 versus .727437975|.00125|94.3%|
+|N=20 density grating amplitude|1 versus .5|.15|91.5%|
+|Critical ring normalization|4 versus 4.2|.060|91.5%|
+|Repeated mean entropy|.05-nat difference|.015 nat|91.5%|
+
+**Dispersion.** Use −2t+.1(t⁴−3t²/4), t=cos k, u=sin(π/34), w=sin(3π/34). First calibrate the hopping unit with the unchanged first symmetric transition. Adding a particle at the first empty state −u requires an independently known reservoir chemical potential. The 90% precision target is .000195 hopping units, or about 1,055 ppm of the ideal gap. For a number-conserving device drive u→−w instead. The needed shift is .1[E₀(w)−E₀(u)] with E₀=t⁴−3t²/4. The unknown chemical potential cancels. Aim below .001365 in the same units. Measure both momentum directions to check parity. The old symmetric 48 ppm experiment has only size-level power for every λ in this even family, however small its error.
+
+**Energy density.** Fix the source amplitude independently on q=0 and π, then drive the one-magnon transition π/2→π at |ΔE|=.6. Read out the density amplitude or the initial resonant transfer probability. Control pulse bandwidth and coherence. The intensity ratio is four. Filtering can represent a change of the apparatus if the probe coupling has not been surveyed. See [the exact operator test](theorems.md).
+
+**Vacuum reconstruction.** The [spin analysis](rings.md) gives independent-state budgets at 95% power and size 5%. Use single-site Pauli rotations on a trapped-ion or Rydberg chain, read out products up to eight sites and subtract disconnected contributions on independent copies. For the smaller binary test measure the randomized Pauli expansion of i[X₀Y₁Z₃,B₁] with at most four-site strings. At j=.2 the 91,167 preparations test two predefined Hamiltonians. They do not resolve arbitrary competing couplings. For a check independent of the synthetic gap assume a lower threshold g*=10⁻⁵ per site, divide the error budget across 21 entries as specified and test at g*/2. A noisy mixed state need have no exact nulls. Bound preparation leakage and residual offsets separately before using a small eigenvalue as a uniqueness claim.
+
+**Clock and entropy.** Engineer a periodic N=20 or larger antiferromagnetic ring with a separately measured weak closing bond matched to all others. Time low-energy wave packets and determine J from spectroscopy. Use the finite-circle weight and publish coefficient resamples, held-out spin products and entropy estimates. At N=20,L=8 the exact-state true-ray fit gives 3.98347, an offset of .01653. Apply the numerical finite-size correction and independently vary N and L before using the 5% power target. A 1% velocity error uses .04 of the .06 total standard error budget, leaving .0447 for independent sources in quadrature. For entropy, compare disjoint experimental batches against the same finite-size and twirl convention. The 17 overlapping windows in the archive cannot be counted as 17 trials. A calibrated comparison of mean entropy at .015 nat precision would resolve even the .05-nat forecast threshold. For the raw contrast, divide randomized calibration sequences between preparation and readout and repeat after interchanging end and center ions. A signal following hardware labels would identify a detector alternative.
