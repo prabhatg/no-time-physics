@@ -1,0 +1,22 @@
+Python 3.13.18
+2.3.5 1.18.1 4.15.4 0.9.0
+exact five.log
+--- gold.log	2026-12-20 00:00:00.000000000 +0000
++++ /tmp/tmp.vnV4YCipgG/gold	2026-12-21 02:35:01.830176257 +0000
+@@ -1,9 +1,9 @@
+ Au charge form alpha [0.2889817419 +/- 4.83e-11] [1.057235860 +/- 4.47e-10] [1.866872143e-13 +/- 3.81e-24]
+ gap mm Newton N extra N relative equal-error gap m [2.600000000 +/- 3e-14] [8.247568761e-14 +/- 4.98e-24] [7.035155019e-27 +/- 3.69e-37] [8.529974376e-14 +/- 2.79e-24] [1.108896669e-16 +/- 8.38e-27]
+-gap mm Newton N extra N relative equal-error gap m [3.400000000 +/- 3e-14] [4.822972735e-14 +/- 3.81e-24] [2.816600263e-27 +/- 8.68e-38] [5.839967210e-14 +/- 4.47e-25] [9.927944257e-17 +/- 7.57e-28]
++gap mm Newton N extra N relative equal-error gap m [3.400000000 +/- 1e-14] [4.822972735e-14 +/- 3.81e-24] [2.816600263e-27 +/- 8.68e-38] [5.839967210e-14 +/- 4.47e-25] [9.927944257e-17 +/- 7.57e-28]
+ gap mm Newton N extra N relative equal-error gap m [4.200000000 +/- 3e-14] [3.160632926e-14 +/- 3.61e-24] [1.229020368e-27 +/- 4.14e-37] [3.888526118e-14 +/- 1.81e-24] [8.165904848e-17 +/- 1.81e-27]
+ gap mm Newton N extra N relative equal-error gap m 5.000000000 [2.230142593e-14 +/- 1.61e-24] [5.657558257e-28 +/- 2.44e-40] [2.536859426e-14 +/- 4.34e-24] [6.342148564e-17 +/- 8.52e-28]
+-gap mm Newton N extra N relative equal-error gap m [5.800000000 +/- 3e-14] [1.657359240e-14 +/- 3.75e-24] [2.700512236e-28 +/- 2.89e-39] [1.629406692e-14 +/- 3.92e-25] [4.725279407e-17 +/- 3.14e-27]
++gap mm Newton N extra N relative equal-error gap m [5.800000000 +/- 1e-14] [1.657359240e-14 +/- 3.75e-24] [2.700512236e-28 +/- 2.89e-39] [1.629406692e-14 +/- 3.92e-25] [4.725279407e-17 +/- 3.14e-27]
+ D0 D1 D2 in normalized force units [4.789149075e-15 +/- 3.34e-25] [2.746206801e-15 +/- 2.09e-25] [1.572422285e-15 +/- 3.95e-25]
+ Y-error 1e-2 weak
+ Y-error 1e-12 weak
+rc=1
+# Agent B: verify.sh stops at the first diff (set -e). All fourteen studies and the figure were then run by hand:
+# exact: five, power, state, growth, gates, results.svg; check, order, cut exact via compare.py; bath within floating tolerance
+# gold (2 lines), matrix (2), bench (11), ever (44), jacobi (2): differences only in Arb error radii; 0 differing lines after masking radii.
+# python-flint 0.9.0 here, 0.8.0 pinned; Python 3.13 vs 3.12.

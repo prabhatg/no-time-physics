@@ -1,0 +1,10 @@
+1 one .7                 mu_hat 0.700000  fifth-reading excess +6.88766e-41
+1 equal .35/1.4          mu_hat 0.768247  fifth-reading excess +5.11475e-05
+1 90/10                  mu_hat 0.423233  fifth-reading excess +1.84152e-05
+1 110/-10                mu_hat 0.280807  fifth-reading excess -2.25087e-05
+1 .69/.71 equal          mu_hat 0.699960  fifth-reading excess +2.31458e-08
+1 one .7 + 1/r^4 force   mu_hat 0.703209  fifth-reading excess +5.61251e-07
+2 u decreasing: True  V convex (secant slopes monotone): True
+3 histories 1024  distinct closures 357 (OEIS A006455 at n=5: 357)
+4 separation 0.0513 -> uniform error reduction for 5 noise units: 97x
+4 separation 0.0706 -> uniform error reduction for 5 noise units: 71x
