@@ -590,3 +590,12 @@ At LAW-0320 the nonlocal length proposed in #681 was uncalibrated. LAW-0321 sets
 * [Beads](studies/LAW-0377/bench.md). Predict +18.73 fN versus −12.13 fN after applying +88.62 fN. [Ramp](studies/LAW-0377/population.md) distinguishes two passive devices. No hardware result.
 * [Ticks and gaps](studies/LAW-0377/causal.md) separate 4% and 5% interventions. [Joint challenge](studies/LAW-0377/filters.md) keeps a metric rival. A calibrated 19-tone sweep tests nine fixed delays.
 * [Decision](LAW-0377-handoff.md). Close the fixed unit-mark identification. Derive a conserved source with independently testable increment statistics before inferring a variance from the expansion record.
+
+## LAW-0378 · Can one exchange explain vacuum energy and laboratory heating?
+
+* [Sign and magnitude](studies/LAW-0378/current.md). Positive heating cannot generate positive vacuum energy from zero in the tested unimodular model. A free offset passes the six radial boxes. Under the early reference extrapolation even extending the [xenon ceilings](studies/LAW-0378/ge.md) to all cold matter adds less than .18% of the target magnitude with negative sign.
+* [Statistical transfer](studies/LAW-0378/bridge.md). The independent q jump rival fails a cyclic three-cell identity. A physical-volume bridge passes the six-window test about 99.714% of the time given zero terminal residual. Conditioning reduces its variance. Coordinated bursts can hide that reduction. No survey likelihood.
+* [Reservoir](studies/LAW-0378/conserve.md). Two zero-net transfers can shift a future expansion reading in opposite directions. The surviving subset need not retain the symmetry.
+* [Experimental tests](studies/LAW-0378/optical.md). At fixed pair overlaps the signed three-photon excess reverses between ±7390 in 100000 trials. Test route-dependent vetoes. The [bead sign](studies/LAW-0378/thermal.md) survives extra heating. [Mechanical transfer](studies/LAW-0378/mechanics.md) remains conditional on a noise budget.
+* [Time and distance](studies/LAW-0378/order.md). Three-reader overlaps permit separate relative readings given common density and preparation. A compensated metric can change either alone. No absolute scale emerges.
+* [Decision](LAW-0378-handoff.md). Test a local mechanism for the spatial compensation, with independently measured energy and momentum. No hardware data or discovery claim.

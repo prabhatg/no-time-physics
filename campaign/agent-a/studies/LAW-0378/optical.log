@@ -1,0 +1,25 @@
+plan 26c7e1a734c67bb9f00dbbb82c73d54fbeb5d1f70d77c8a559ea1ed0ea2d2416
+det p300 p111 p210 p201 fourth H 1/4 7/108 5/36 1/9 - sqrt(3)/72 sqrt(3)/72 + 1/9 29/2 sqrt(3)/12
+det p300 p111 p210 p201 fourth H 1/4 7/108 5/36 sqrt(3)/72 + 1/9 1/9 - sqrt(3)/72 29/2 -sqrt(3)/12
+det p300 p111 p210 p201 fourth H 1/2 2/27 7/36 7/72 7/72 31/2 0
+det p300 p111 p210 p201 fourth H 1 1/27 2/9 1/9 1/9 10 0
+det p300 p111 p210 p201 fourth H 0 2/9 1/3 0 0 36 0
+plus fixed H, randomized H, total counted, fourth, second of H 1/36000 + 16*sqrt(3)/375 16*sqrt(3)/375 41/80 3733/500 128/375
+plus (0, 0, 3) ideal, detected per 100000 7/108 [3344.444444444 +/- 4.45e-10]
+plus (0, 1, 2) ideal, detected per 100000 sqrt(3)/72 + 1/9 [6920.569463160 +/- 9.06e-11]
+plus (0, 2, 1) ideal, detected per 100000 1/9 - sqrt(3)/72 [4457.208314618 +/- 3.13e-10]
+plus (0, 3, 0) ideal, detected per 100000 7/108 [3344.444444444 +/- 4.45e-10]
+plus (1, 0, 2) ideal, detected per 100000 1/9 - sqrt(3)/72 [4457.208314618 +/- 3.13e-10]
+plus (1, 1, 1) ideal, detected per 100000 5/36 [7083.333333333 +/- 3.34e-10]
+plus (1, 2, 0) ideal, detected per 100000 sqrt(3)/72 + 1/9 [6920.569463160 +/- 9.06e-11]
+plus (2, 0, 1) ideal, detected per 100000 sqrt(3)/72 + 1/9 [6920.569463160 +/- 9.06e-11]
+plus (2, 1, 0) ideal, detected per 100000 1/9 - sqrt(3)/72 [4457.208314618 +/- 3.13e-10]
+plus (3, 0, 0) ideal, detected per 100000 7/108 [3344.444444444 +/- 4.45e-10]
+minus fixed H, randomized H, total counted, fourth, second of H 1/36000 - 16*sqrt(3)/375 -16*sqrt(3)/375 41/80 3733/500 128/375
+mixture fixed H, randomized H, total counted, fourth, second of H 1/36000 0 41/80 3733/500 128/375
+real fixed H, randomized H, total counted, fourth, second of H 7/288000 0 41/80 998/125 112/375
+adaptive veto feasible for both signs and all routings
+210 efficiency, H mean, SE, simultaneous radius, guard 64/125 [0.07390083445627 +/- 2.10e-15] [0.001832681096099 +/- 3.74e-16] [0.01743663093552 +/- 4.31e-15] [0.03646420352075 +/- 2.22e-15]
+preparations, expected complete, incomplete, H sum, H SE in counts 100000 [51250.00000000 +/- 3e-13] [48750.00000000 +/- 1e-13] [7390.083445627 +/- 2.10e-10] [183.2681096099 +/- 3.74e-11]
+extra per-photon transmission at zero guard [0.7971666815121 +/- 3.95e-14]
+basis matrices in detector response check 100

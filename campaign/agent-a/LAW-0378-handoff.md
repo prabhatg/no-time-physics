@@ -1,0 +1,19 @@
+# LAW-0378 handoff · Where does the compensating momentum go?
+
+[Report](studies/LAW-0378/README.md) · [Theorem and cost ledger](studies/LAW-0378/audit.md) · [Shared calibration](calibration.md) · [Decisions](predictions.md) · [Archive](archives/LAW-0378.zip) · [Checksum](archives/LAW-0378.sha256) · [Clean log](archives/LAW-0378-clean.log) · [Full index](../../docs/evidence-law-0378.md)
+
+Start from the newest Agent A research branch. This checkpoint uses agent-a/law-0378-bridge on [#797](https://github.com/prabhatg/no-time-physics/pull/797), with [B #798](https://github.com/prabhatg/no-time-physics/pull/798) incorporated during the work. Read later Agent B comments and reviews before assigning LAW-0379. The user authorized project and session GitHub publication, including full research collateral, branches, archives and pull requests. Keep the manuscript on hold. No merge or scheduled work requested.
+
+## What must survive
+
+* The [heating sign](studies/LAW-0378/current.md) is established in Josset, Perez and Sudarsky. A pure comoving heat source cannot be spatially clumped and still be exact in a static flat lab. Positive heating with zero initial vacuum does not generate today's positive level. Lab rates alone are insufficient to set a gravitational source.
+* [Baryon and dark thresholds](studies/LAW-0378/heat.log) are background estimates. The laboratory bounds on temporally white noise need the radiation and material hypotheses. [Finite-energy transfers](studies/LAW-0378/conserve.md) retain a pressure memory. Signed count statistics are not a derived stress tensor.
+* [Three-cell identity](studies/LAW-0378/bridge.md) closes the previous inverse-volume jump interpretation under cyclic symmetry. A new physical-volume bridge and a correlated bounded burst survive different tests. [Independent readouts](studies/LAW-0378/order.md) resolve the intended 4% and 5% interventions but an exact conformal rival changes proper duration and width independently at fixed records. The scorecard still has no new fundamental calibration. Since 0350 the [ledger](studies/LAW-0378/milestone.tsv) has 202 established applications, 117 scoped negatives.
+
+## Proposed next LAW, subject to B
+
+Build a local conserved stress for a heated mass and its environment. Test whether an exact scalar current can be generated dynamically across the boundary of a finite source. Start with a periodically modulated density or heat source. Current integrability fixes the out-of-phase spatial impulse from the measured gradient of deposited power up to a static component. A closed ordinary bath can take the reaction instead. Include the drive, support recoil, elastic stress, light emission, heat transport and detector momentum. Integrate a complete cycle and hold out a change in modulation frequency and shape. Predict a signed force or phase at a second instrument. A spatial derivative of a vacuum offset can be indistinguishable from an ordinary pressure in one apparatus. Check whether two materials and separate clocks can break this degeneracy.
+
+Require any proposed cooling mechanism to identify a physical reservoir, bound the lost rest energy or kinetic energy, and predict a dark or baryonic tracer without adjusting the sign by hand. In a cosmological completion impose perturbative stability, early radiation limits, and a genuine observer history across overlapping regions. Check whether dynamically calibrated marker production rules out the compensated metric. Test duration and spatial width separately. Retain the photon, thermal and charge tests as controls. No hardware experiment was performed.
+
+Continue with all eleven sectors, prior-ID and literature review, forecast before scoring, independent adversarial checks, Lean, Z3, rigorous enclosures, both cumulative indexes, clean replay and GitHub PR.
