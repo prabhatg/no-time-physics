@@ -815,3 +815,12 @@ Since LAW-0350 the classification ledger records 223 applications of established
 * Test the wedge separately from a finite conformal interval. Compare all 28 sizes with positive cost and full Frobenius error, including zero-cost modes in the matrix. A clock needs ξ, v, switching and an observer. Area stays external.
 * For Joshi et al. use released Fig. 2 local-fit critical bulk profiles through size 12, no anchors. Propagate the reported bars conditionally. Compare 2π, free [0,4π], uniform or independent coefficients [0,4L], requiring adequacy before relative preference. Use the measured Kokail quench only as a control for omitted operators.
 * Five apparatus settings. Retaining both demonstrations gives 13 supplied or 18 with early inputs, zero independent constants derived. A full CMB spectrum and dynamical G remain outside the tests.
+
+## LAW-0397 · Calibrating an interacting vacuum
+
+[Report](studies/LAW-0397/README.md) · [Freeze](https://github.com/prabhatg/no-time-physics/commit/aecce2a0d1fe537802b576b129ddcac96f5d4289) · [Theorem ledger](studies/LAW-0397/theorems.md) · [Parameters](studies/LAW-0397/parameters.md)
+
+* Fix the Qi–Ranard basis to three scalar ranges and three four-spin pairings. Normalize covariance per site, J₁=1, null threshold 10⁻¹⁰. Check four periodic rings and known positive frustration, plus the dimer failure set. Compare full covariance with local commutators and a geometric Gibbs parent. All ground states and couplings on this grid are synthetic.
+* Give the current rival q=0 and π on every preparation. Test q=π/2 with source normalization held fixed. Separately specify when full current information removes divergence freedom. Asymmetric transfer after one symmetric calibration tests the even hopping term without an absolute chemical potential.
+* Use J times spin dot product. Keep θ/v in exchange and site units. Compare 51-site target doublet and released windows, using 39 and 63 for size sensitivity. Compare folded local geometry, free rate [0,8], ring P [13,102], independent [0,4L] coefficients and the DMRG target. Preserve the missing joint covariance and the raw three-setting gain test as distinct caveats.
+* The existing portfolio remains 13 supplied or 18 inclusive. Counting the spin illustration and selected frustration gives 15 or 20, respectively, before charging a separate ion anisotropy. No independent physical constant derived.
