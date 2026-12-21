@@ -1,0 +1,36 @@
+Python 3.13.18
+4.15.4 0.9.0 1.14.0
+exact gates.log
+exact anchor.log
+exact moments.log
+exact gaps.log
+exact detector.log
+exact static.log
+--- force.log	2026-12-21 00:00:00.000000000 +0000
++++ /tmp/tmp.Mmv8nqqiUA/force.log	2026-12-21 15:04:21.236658076 +0000
+@@ -1,5 +1,5 @@
+-L 45.000 mu sigma dchisq LR [0.2570000000 +/- 3e-15] [0.1940000000 +/- 3e-15] [-1.600122814 +/- 1.46e-10] [2.225677596 +/- 3.19e-10]
+-L 50.000 mu sigma dchisq LR [0.1790000000 +/- 3e-15] [0.1420000000 +/- 3e-15] [-0.4077674183 +/- 1.88e-11] [1.226155554 +/- 4.82e-10]
++L 45.000 mu sigma dchisq LR [0.2570000000 +/- 1e-15] [0.1940000000 +/- 3e-15] [-1.600122814 +/- 1.46e-10] [2.225677596 +/- 3.19e-10]
++L 50.000 mu sigma dchisq LR [0.1790000000 +/- 1e-15] [0.1420000000 +/- 3e-15] [-0.4077674183 +/- 1.88e-11] [1.226155554 +/- 4.82e-10]
+ L 56.000 mu sigma dchisq LR [0.1240000000 +/- 3e-15] [0.1040000000 +/- 3e-15] [2.629848784 +/- 3.06e-10] [0.2684946229 +/- 4.58e-11]
+ L 63.000 mu sigma dchisq LR [0.08620000000 +/- 3e-15] [0.07800000000 +/- 3e-15] [8.817298561 +/- 1.12e-10] [0.01217160766 +/- 2.02e-13]
+ L [52.300 +/- 3e-8] mu sigma dchisq LR [0.1579166667 +/- 3.34e-11] [0.1274333333 +/- 3.34e-11] [0.3592118932 +/- 1.16e-11] [0.8355994173 +/- 3.13e-11]
+rc=1
+
+# verify.sh stopped at force.log on Arb error radii only (python-flint 0.9.0 here, 0.8.0 pinned). Remaining outputs rerun by hand and compared with radii masked:
+exact gates.log
+exact anchor.log
+exact moments.log
+exact gaps.log
+exact detector.log
+exact static.log
+equal up to Arb radii force.log
+exact torque.log
+exact six.log
+exact reconstruct.log
+exact challenge.log
+exact records.tsv
+exact trials.tsv
+exact stats.tsv
+exact results.svg
