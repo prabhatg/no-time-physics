@@ -1,0 +1,7 @@
+1 W(n,e) - Benincasa-Dowker f(n,eps), n = 0..12, symbolic in e: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+2 thinning composition exact for interval sizes 0..8: True
+3 7-event interior, e=1/4 p=1/2: full -3085/16384, rebuilt mean -3085/16384, equal True
+3 7-event interior, e=2/5 p=2/5: full 694/78125, rebuilt mean 694/78125, equal True
+4 Y(X1X2) - [X1 Y(X2) X1^dagger + Y(X1)], max abs: 2.2e-16
+5 one-loop d ln(m_O/m_T)/d ln U = -4 pi^2 * 0.2/(8 pi^2) = -0.1 (B #806 wrongly said cutoff-independent)
+5 99.35/143.50 = 0.69233 ; 9/13 = 0.69231 ; pi/(3 alpha)*9/13 = 99.349
