@@ -162,6 +162,7 @@ theorem spacing (g ℓ c π : ℝ) (hp : π≠0)
   linarith
 theorem cross (g l c p σ α : ℝ) (hg : g≠0)
     (h : 12*p*l^2=g*c) (k : α*l^2=8*p*g*σ) : α*c=96*p^2*σ := by
+  apply sub_eq_zero.mp
   apply (mul_eq_zero.mp (show (α*c-96*p^2*σ)*g=0 by
     linear_combination 12*p*k - α*h)).resolve_right hg
 theorem density (l p g c : ℝ) (h : 12*p*l^2=g*c) :
@@ -184,6 +185,29 @@ theorem units (a v h : ℝ) (hv : v ≠ 0) (hh : h ≠ 0) :
 theorem markVariance (n σ l : ℝ) : (n*σ^2)*l^4=n*l^4*σ^2 := by ring
 theorem thermalCount (ns nw nv : ℝ) :
     ns+2*nw+2*nv-census ns nw nv 0 = nw+6*nv := by unfold census; ring
+
+-- Phase cost for count parameter, conditional on a quantum rotation and a common variance.
+theorem wrappedFloor (n c r : ℝ) (hn : 0≤n)
+    (robertson : c^2 ≤ 4*n*(1-c^2)) (wrapped : 1-c^2≤r) :
+    1 ≤ (4*n+1)*r := by
+  nlinarith [mul_le_mul_of_nonneg_left wrapped hn]
+theorem markFloor (n c r a : ℝ) (hn : 0≤n)
+    (robertson : c^2 ≤ 4*n*(1-c^2)) (wrapped : 1-c^2≤r)
+    (mark : a^2=n*r) : n≤(4*n+1)*a^2 := by
+  rw [mark]
+  nlinarith only [mul_le_mul_of_nonneg_left (wrappedFloor n c r hn robertson wrapped) hn]
+theorem graphCount (m : ℤ) : 2*m-((m+2)-1)=m-1 := by ring
+theorem rankOne (a b c d : ℝ) : (a*c)*(b*d)-(a*d)*(b*c)=0 := by ring
+theorem orderTag (q u v x : ℝ) : 2*u*(q^2*v)-(q*x)^2=q^2*(2*u*v-x^2) := by ring
+theorem scaleTag (q u v x : ℝ) (hq : 0<q) :
+    0<2*u*(q^2*v)-(q*x)^2 ↔ 0<2*u*v-x^2 := by
+  rw [orderTag,mul_pos_iff_of_pos_left (sq_pos_of_pos hq)]
+theorem resolution (c l n : ℝ) (h : l=c*n) (x : ℝ) :
+    x*l=c*(x*n) := by rw [h]; ring
+theorem cooling (x a b t : ℝ) (h : t≠0) :
+    (x+t*a)/t-(x+t*b)/t=a-b := by field_simp; ring
+theorem channel (p q a b s : ℝ) :
+    p*(a+q*s)-q*(b+p*s)=p*a-q*b := by ring
 end L377
 #print axioms L377.shell
 #print axioms L377.nullA
@@ -236,3 +260,12 @@ end L377
 #print axioms L377.units
 #print axioms L377.markVariance
 #print axioms L377.thermalCount
+#print axioms L377.wrappedFloor
+#print axioms L377.markFloor
+#print axioms L377.graphCount
+#print axioms L377.rankOne
+#print axioms L377.orderTag
+#print axioms L377.scaleTag
+#print axioms L377.resolution
+#print axioms L377.cooling
+#print axioms L377.channel
