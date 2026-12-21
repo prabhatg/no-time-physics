@@ -126,14 +126,14 @@ theorem cosmic (a : ℝ) : (1-(1-2*a))/2=a := by ring
 theorem power (a : ℝ) : 12/5*(1-(1-5*a/12))=a := by ring
 theorem orbital (a : ℝ) : -(-4*a)/4=a := by ring
 theorem quartic (a g p : ℝ) (hg : 0<g) (hp : 0<p) :
-    24*p*(g*a/(24*p))/g=a := by field_simp <;> ring
+    24*p*(g*a/(24*p))/g=a := by field_simp
 theorem proper (r p c : ℝ) (hr : 0<r) (hp : 0<p) :
-    c*(3/(p*r^4))*(1/r)^2/(48*p)=c/(16*p^2*r^6) := by field_simp <;> ring
+    c*(3/(p*r^4))*(1/r)^2/(48*p)=c/(16*p^2*r^6) := by field_simp; ring
 theorem forward (r p k : ℝ) (hr : 0<r) (hp : 0<p) :
-    (-7*(8*k/r)+8*(8*k/r))*(1/r)^2/(48*p)=k/(6*p*r^3) := by field_simp <;> ring
+    (-7*(8*k/r)+8*(8*k/r))*(1/r)^2/(48*p)=k/(6*p*r^3) := by field_simp; ring
 theorem exchange (a b : ℝ) (h : a-b=b-a) : a=b := by linarith
 theorem commonRecoil (x y m : ℝ) (h : x ≠ 0) (k : y ≠ 0) :
-    (x/y^2)*(m*y^2/x)=m := by field_simp <;> ring
+    (x/y^2)*(m*y^2/x)=m := by field_simp; ring
 end L373
 #print axioms L373.boundary
 #print axioms L373.radius
