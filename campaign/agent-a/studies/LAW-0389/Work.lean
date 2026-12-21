@@ -51,7 +51,7 @@ theorem boundary (a : ℝ) (v : ℕ → ℝ) :
     -a * Q a v 0 = a^2*v 0-a*v 1 := by unfold Q; ring
 
 theorem zeroMode (a : ℝ) (i : ℕ) : Q a (fun n => a^n) i = 0 := by
-  unfold Q
+  change a^(i+1)-a*a^i=0
   rw [pow_succ]
   ring
 
