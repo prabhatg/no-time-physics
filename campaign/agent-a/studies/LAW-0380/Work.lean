@@ -219,7 +219,7 @@ theorem positiveHiggs (q u d l e h : ℝ)
   have he := anomalySum q u d l e
   linarith
 theorem defectBound (a b c d r : ℝ) (p : |a|≤r) (q : |b|≤r) (s : |c|≤r) (t : |d|≤r) :
-    | -a+8*b+9*c-6*d | ≤ 24*r := by
+    abs (-a+8*b+9*c-6*d) ≤ 24*r := by
   simp only [abs_le] at *
   constructor <;> linarith
 theorem missing (i j k d : ℝ) (p : i≤j) (h : k=i+d) : k-j≤d := by linarith
