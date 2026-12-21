@@ -13,7 +13,7 @@ theorem diagonal (z : Fin n → ℂ) (hz : Function.Injective z)
 
 -- Number-conserving Gaussian contraction in this basis, allowing two different
 -- hoppings. The CAR Wick identity and vacuum projector are the physical hypotheses.
-def cov (C : Fin n → Fin n → ℂ) (a b : Fin n → ℂ) :=
+noncomputable def cov (C : Fin n → Fin n → ℂ) (a b : Fin n → ℂ) :=
   ∑ i, ∑ j, a i * b j * ((if j = i then C i i else 0) - C i j * C j i)
 
 theorem allHoppings (z : Fin n → ℂ) (hz : Function.Injective z)
@@ -122,4 +122,31 @@ theorem scale (x a b : ℝ) : (x+a)-(x+b)=a-b := by ring
 #print axioms count
 #print axioms continuity
 #print axioms scale
+
+-- Rank in the odd coefficient coordinates. S is any submodule given by
+-- the three homogeneous constraints. Projection to the tail is bijective.
+theorem kernelRank {m : ℕ} (u : ℝ) (hu : 0 < u) (t : Fin m → ℝ)
+    (hp : 0 < ∑ i, pivot u (t i))
+    (S : Submodule ℝ ((ℝ × ℝ × ℝ) × (Fin n → ℝ)))
+    (mem : ∀ p q, (p,q) ∈ S ↔ p.1 = 0 ∧ oddP u p.1 p.2.1 p.2.2 q u = 0 ∧
+        (∑ i, oddP u p.1 p.2.1 p.2.2 q (t i)) = 0) :
+    Module.finrank ℝ S = n := by
+  let f : S →ₗ[ℝ] (Fin n → ℝ) :=
+    { toFun := fun x => x.val.2
+      map_add' := by intros; rfl
+      map_smul' := by intros; rfl }
+  have inj : Function.Injective f := by
+    rintro ⟨⟨a,p⟩, ha⟩ ⟨⟨b,q⟩, hb⟩ he
+    change p = q at he
+    subst q
+    have e : a = b := (threePivots u hu t hp p).unique ((mem a p).mp ha) ((mem b p).mp hb)
+    subst b
+    rfl
+  have sur : Function.Surjective f := by
+    intro q
+    obtain ⟨p,he,_⟩ := threePivots u hu t hp q
+    exact ⟨⟨(p,q),(mem p q).mpr he⟩,rfl⟩
+  simpa using (LinearEquiv.ofBijective f ⟨inj,sur⟩).finrank_eq
+
+#print axioms kernelRank
 end L397
