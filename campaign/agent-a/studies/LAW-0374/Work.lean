@@ -4,9 +4,9 @@ namespace L374
 open Finset
 
 theorem volumeGauge (k r v : ℝ) (h : k ≠ 0) :
-    r/k^4*(k^4*v)=r*v := by field_simp <;> ring
+    r/k^4*(k^4*v)=r*v := by field_simp; ring
 theorem phaseGauge (m k t : ℝ) (h : k ≠ 0) :
-    m/k*(k*t)=m*t := by field_simp <;> ring
+    m/k*(k*t)=m*t := by field_simp; ring
 theorem threshold (x y : ℝ) (h : 9*y=7*x+2) :
     1-y=7/9*(1-x) := by linarith
 theorem trueCompensator (x : ℝ) (h : 9*x=7+2) : x=1 := by linarith
@@ -90,7 +90,7 @@ theorem shiftBlind (a b x : ℝ) :
 theorem phaseAlias (k m n : ℝ) :
     (k+m*n)-k=m*n := by ring
 theorem heat (r t k : ℝ) (h : k ≠ 0) :
-    (r*k^3)*(t/k)^3=r*t^3 := by field_simp <;> ring
+    (r*k^3)*(t/k)^3=r*t^3 := by field_simp; ring
 end L374
 #print axioms L374.volumeGauge
 #print axioms L374.phaseGauge
