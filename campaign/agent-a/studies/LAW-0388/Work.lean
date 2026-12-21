@@ -40,6 +40,7 @@ theorem thinInterval (p s r : ℝ) (hp : 0 < p) (hr : 0 < r) (n : ℕ) :
 theorem triple (p h lineRate a : ℝ) (hp : 0 < p) (hh : 0 < h) (hl : 0 < lineRate) :
     p^2 * ((p*a)/(lineRate*(p*h)^3)) = a/(lineRate*h^3) := by
   field_simp
+  ring
 
 theorem markedDeletion (p h lineRate : ℝ) (a : ι → ℝ)
     (hp : 0 < p) (hh : 0 < h) (hl : 0 < lineRate) :
