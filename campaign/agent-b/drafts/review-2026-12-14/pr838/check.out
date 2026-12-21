@@ -1,0 +1,66 @@
+== 1. half-line: C = g(T), k = -pi T, from a truncated Jacobi matrix
+M   200  C00 0.500000  max|C0d-exact| d<8: 1.59e-03
+M   800  C00 0.500000  max|C0d-exact| d<8: 3.98e-04
+M  3200  C00 0.500000  max|C0d-exact| d<8: 9.95e-05
+   (direct: truncate the Toeplitz C of the infinite line to sites 0..M-1, k=log((1-C)/C), compare row 0 with -pi T)
+M   100  k01/(-pi) 0.99009 (exact 1)  k12/(-pi) 1.96059 (exact 2)  k45/(-pi) 4.73133 (exact 5)  interval line form 5*(1-5/M)=4.75000
+M   400  k01/(-pi) 0.99751 (exact 1)  k12/(-pi) 1.99002 (exact 2)  k45/(-pi) 4.89066 (exact 5)  interval line form 5*(1-5/M)=4.93750
+M  1600  k01/(-pi) 0.99938 (exact 1)  k12/(-pi) 1.99748 (exact 2)  k45/(-pi) 4.93217 (exact 5)  interval line form 5*(1-5/M)=4.98438
+== 2. range-nine rival: same sea, same first gap, second gap moves
+d 0.8895226615  occupied sum change -8.0356e-41
+first gap 1.0  second gap ratio law 2.96594619937 rival 2.96522865781  split ppm 241.927
+A's numbers: 1.094651960 vs 1.094387135 split ppm 241.926
+Fermi velocity ratio rival/law (dt'/dt at t=0) 1.0
+sign of every occupied/empty t' unchanged: True
+== 3. which other dispersions keep the sea, the speed and the first gap? count of free polynomial directions
+range 3: 2 odd coefficients, 2 constraints, 0 free rival directions
+range 5: 3 odd coefficients, 3 constraints, 0 free rival directions
+range 7: 4 odd coefficients, 3 constraints, 1 free rival directions
+range 9: 5 odd coefficients, 3 constraints, 2 free rival directions
+== 4. ion center weight: which effective ring size P would make theta=2pi reproduce 23.06 at L=12?
+P_eff 16.4802 sites (ions: 51-site open chain)
+ideal center if H = J sum S.S: 12.0 ; if H = (J/2) sum S.S (v halves): 24.0
+== 3b. even (particle-hole-odd) directions: invisible to every symmetric particle-hole gap
+range 2: 1 even coefficients, 1 constraint (ground energy), 0 free directions; symmetric gaps t'(s)-t'(-s) unchanged identically
+range 4: 2 even coefficients, 1 constraint (ground energy), 1 free directions; symmetric gaps t'(s)-t'(-s) unchanged identically
+range 6: 3 even coefficients, 1 constraint (ground energy), 2 free directions; symmetric gaps t'(s)-t'(-s) unchanged identically
+== 5. exact diagonalization (ed.py): Bisognano-Wichmann fit of exact target ground states and Qi-Ranard covariance null space
+N 12 J2 0.0 E0/N -0.4489492431
+covariance eigenvalues per site: 3.463e-17 8.952e-16 1.344e-07 4.326e-04 2.245e-02 4.398e-01
+null vector 0 (h1=1): h1 1.00000 h2 -1.92202 h3 0.00000 P0 -0.00000 P1 -7.68807 P2 7.68807
+null vector 1 (h1=1): h1 1.00000 h2 0.01577 h3 0.00000 P0 -0.00000 P1 0.06307 P2 -0.06307
+L 4 iters 7 maxgrad 1.4e-15 D 0.00030 beta 3.1900 4.3792 3.1900 theta_line 6.7741 theta_ring 6.2224 center/ideal_ring 0.9929
+L 6 iters 11 maxgrad 5.1e-15 D 0.00014 beta 3.7721 6.5453 7.5544 6.5453 3.7721 theta_line 7.6576 theta_ring 6.2133 center/ideal_ring 0.9889
+N 12 J2 0.2 E0/N -0.4130731807
+covariance eigenvalues per site: -1.618e-15 8.870e-07 2.456e-04 1.425e-03 2.961e-02 4.584e-01
+null vector 0 (h1=1): h1 1.00000 h2 0.20000 h3 -0.00000 P0 -0.00000 P1 -0.00000 P2 -0.00000
+null vector 1 (h1=1): h1 1.00000 h2 -5.00000 h3 -5.24810 P0 -1.31456 P1 -3.65663 P2 -6.01525
+L 4 iters 6 maxgrad 2.5e-12 D 0.01805 beta 3.1196 4.2470 3.1196 theta_line 6.5984 theta_ring 6.0607 center/ideal_ring 0.9629
+L 6 iters 10 maxgrad 1.0e-13 D 0.05224 beta 3.5920 6.0449 6.9088 6.0449 3.5920 theta_line 7.0892 theta_ring 5.7493 center/ideal_ring 0.9044
+N 16 J2 0.0 ring E0/N -0.4463935225
+covariance eigenvalues per site: -3.594e-15 4.157e-17 2.231e-06 6.850e-04 2.340e-02 4.282e-01
+null vector 0 (h1=1): h1 1.00000 h2 0.01872 h3 -0.00000 P0 0.00000 P1 0.07488 P2 -0.07488
+null vector 1 (h1=1): h1 1.00000 h2 -1.61872 h3 0.00000 P0 -0.00000 P1 -6.47488 P2 6.47488
+L 4 iters 6 maxgrad 1.8e-12 D 0.00035 beta 3.1036 4.2170 3.1036 theta_line 6.5584 theta_ring 6.2616 center/ideal_ring 0.9995
+L 6 iters 10 maxgrad 6.5e-14 D 0.00023 beta 3.5540 5.9404 6.7743 5.9404 3.5540 theta_line 6.9706 theta_ring 6.2528 center/ideal_ring 0.9953
+L 8 iters 15 maxgrad 3.7e-15 D 0.00012 beta 3.8708 7.1592 9.3527 10.1249 9.3527 7.1592 3.8708 theta_line 7.6939 theta_ring 6.2446 center/ideal_ring 0.9940
+N 20 J2 0.0 ring E0/N -0.4452193265
+covariance eigenvalues per site: -2.509e-16 3.020e-15 5.063e-06 8.085e-04 2.391e-02 4.238e-01
+null vector 0 (h1=1): h1 1.00000 h2 -0.72552 h3 -0.00000 P0 0.00000 P1 -2.90209 P2 2.90209
+null vector 1 (h1=1): h1 1.00000 h2 0.04177 h3 0.00000 P0 -0.00000 P1 0.16707 P2 -0.16707
+L 4 iters 6 maxgrad 8.2e-13 D 0.00038 beta 3.0664 4.1480 3.0664 theta_line 6.4663 theta_ring 6.2800 center/ideal_ring 1.0027
+L 6 iters 10 maxgrad 1.9e-14 D 0.00029 beta 3.4699 5.7111 6.4793 5.7111 3.4699 theta_line 6.7098 theta_ring 6.2734 center/ideal_ring 0.9987
+L 8 iters 12 maxgrad 5.2e-15 D 0.00018 beta 3.7168 6.6733 8.5685 9.2229 8.5685 6.6733 3.7168 theta_line 7.0981 theta_ring 6.2634 center/ideal_ring 0.9970
+N 20 J2 0.0 open E0/N -0.4341236667
+L 4 iters 6 maxgrad 4.4e-16 D 0.00559 beta 3.4244 3.8458 3.4244 theta_line 6.6398 theta_ring 6.4460 center/ideal_ring 0.9296
+L 6 iters 10 maxgrad 3.7e-15 D 0.02045 beta 3.1323 5.9530 5.9644 5.9530 3.1323 theta_line 6.5592 theta_ring 6.1338 center/ideal_ring 0.9194
+L 8 iters 12 maxgrad 2.7e-15 D 0.03721 beta 3.9702 6.1711 8.6694 8.4513 8.6694 6.1711 3.9702 theta_line 6.8930 theta_ring 6.0800 center/ideal_ring 0.9136
+L 10 iters 17 maxgrad 3.9e-16 D 0.05741 beta 3.5082 7.3583 9.0629 11.4333 11.0671 11.4333 9.0629 7.3583 3.5082 theta_line 7.0916 theta_ring 5.7537 center/ideal_ring 0.8692
+N 20 J2 0.2 ring E0/N -0.4101458126
+covariance eigenvalues per site: 2.642e-16 1.304e-05 4.258e-04 1.555e-03 3.122e-02 4.419e-01
+null vector 0 (h1=1): h1 1.00000 h2 0.20000 h3 0.00000 P0 0.00000 P1 0.00000 P2 0.00000
+null vector 1 (h1=1): h1 1.00000 h2 -5.00000 h3 -5.54684 P0 -0.95575 P1 -3.88653 P2 -6.66857
+L 4 iters 6 maxgrad 1.9e-13 D 0.01784 beta 3.0029 4.0307 3.0029 theta_line 6.3091 theta_ring 6.1273 center/ideal_ring 0.9743
+L 6 iters 9 maxgrad 5.0e-12 D 0.04792 beta 3.3369 5.3538 6.0214 5.3538 3.3369 theta_line 6.3034 theta_ring 5.8926 center/ideal_ring 0.9281
+L 8 iters 11 maxgrad 1.3e-14 D 0.09131 beta 3.5004 6.0056 7.5026 8.0024 7.5026 6.0056 3.5004 theta_line 6.2861 theta_ring 5.5439 center/ideal_ring 0.8651
+L 10 iters 14 maxgrad 3.4e-15 D 0.15058 beta 3.5976 6.3941 8.3839 9.5767 9.9735 9.5767 8.3839 6.3941 3.5976 theta_line 6.2705 theta_ring 5.0824 center/ideal_ring 0.7833
