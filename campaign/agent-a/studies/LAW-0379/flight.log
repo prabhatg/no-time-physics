@@ -1,0 +1,22 @@
+R v F(rad) forward reverse mean residual ppm tail<1e-20 0.20000000000 0.012000000000 0.026854437750 0.98812471725 1.0121273095 126.01339348 True
+passes pair-only 1000 ppm True
+bounded full correction 1000 ppm True
+R v F(rad) forward reverse mean residual ppm tail<1e-20 0.20000000000 0.080000000000 0.026854437750 0.92524073152 1.0860124366 5626.5840547 True
+passes pair-only 1000 ppm False
+bounded full correction 1000 ppm True
+R v F(rad) forward reverse mean residual ppm tail<1e-20 0.40000000000 0.012000000000 0.0067136094375 0.99403133883 1.0060316628 31.500837023 True
+passes pair-only 1000 ppm True
+bounded full correction 1000 ppm True
+R v F(rad) forward reverse mean residual ppm tail<1e-20 0.40000000000 0.080000000000 0.0067136094375 0.96135359770 1.0414497130 1401.6553680 True
+passes pair-only 1000 ppm False
+bounded full correction 1000 ppm True
+source-G fractional reference 0.00014838329654
+x, per-shot fraction limit, drift bounds, amplitude range 0.0030000000000 0 0.0030000000000 0.0030000000000 1.0000000000 1.0000000000
+x, per-shot fraction limit, drift bounds, amplitude range 0.0030000000000 0.00010000000000 0.0029500011062 0.0030499988563 0.99980047116 1.0001995712
+x, per-shot fraction limit, drift bounds, amplitude range 0.0060000000000 0 0.0060000000000 0.0060000000000 1.0000000000 1.0000000000
+x, per-shot fraction limit, drift bounds, amplitude range 0.0060000000000 0.00010000000000 0.0059500044626 0.0060499954624 0.99980092108 1.0001991211
+x, per-shot fraction limit, drift bounds, amplitude range 0.020000000000 0 0.020000000000 0.020000000000 1.0000000000 1.0000000000
+x, per-shot fraction limit, drift bounds, amplitude range 0.020000000000 0.00010000000000 0.019950049890 0.020049949860 0.99980302119 1.0001970201
+x, per-shot fraction limit, drift bounds, amplitude range 0.040000000000 0 0.040000000000 0.040000000000 1.0000000000 1.0000000000
+x, per-shot fraction limit, drift bounds, amplitude range 0.040000000000 0.00010000000000 0.039950199986 0.040049799515 0.99980602435 1.0001940158
+two streams matched x, amplitude ratio, held-out true/point at double range 0.040199596073 1.0031748117 0.99776707122 0.99746749029
