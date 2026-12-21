@@ -686,3 +686,9 @@ For a tag error probability e write $q=1-2e$. If the accepted true imbalance is 
 |Can separate clocks and rulers survive?|With inherited counts, 4% duration and 5% radar changes survive decimation. Random thinning at half retention leaves 9.95% and 11.11% single-trial errors.|Reference chains, multiplicities or calibrated probabilities, propagation and turnaround. All sectors retain a fundamental metric rival.|
 
 Since LAW-0350 the classification ledger records 223 applications of established mathematics or physics and 140 scoped negatives. The weighted state proposal has no established physical validation.
+
+## LAW-0383 · Two distinct limits
+
+* [Mechanism](studies/LAW-0383/limit.md). Fixed 4D Minkowski diamond, Poisson sampling density ρ, physical density s ≤ ρ, e=s/ρ, unit signal speed, link amplitude √s/(2π√6), mass mT=0 or 3. Matrix includes volume 1/ρ. Global SJ prescription or lift. Keep probe profiles fixed, not point-normalized. 24 draws at each expected 64,192,512,2048, seed 383, paired e=1 and 1/4. No SJ at 2048.
+* [Statistics](studies/LAW-0383/experiment.md). Signed impulse, ranges 1,2 then 3, constant unknown gain within each range. Nominal s=10⁴, spatial width .04 per axis, temporal .03, gate 3.2. Design noise on A₁,B₁,B₂ .005,.010,.010. One-interval likelihood y=.72±.10 by design, e uniform, free k uniform 0 to 9. Unseen tails require further priors. No optomechanical conversion supplied.
+* [Emergence](studies/LAW-0383/sectors.md). Independent elementary reader paths, half retention, labeled endpoints, prompt reflection assumption. Drift and dwell controls. Clock drift illustration 10^−18/year in α with yearly errors .3 and 3 in those units, no common systematic floor assumed. One-sided 5σ size, 90% power. Inherit 0382 threshold assumptions without identifying them with s.
