@@ -49,6 +49,22 @@ theorem freedom (q x : ℝ) (hx : 0 < x) (hq : 0 < q) (hb : q < 1) :
     0 < q*x ∧ q*x < x := by
   exact ⟨by positivity, by nlinarith⟩
 
+abbrev word (x : Fin 3 × Fin 3 × Fin 3 × Fin 3) :=
+  x.2.2.1=x.1+x.2.1 ∧ x.2.2.2=x.1-x.2.1
+abbrev other (x : Fin 3 × Fin 3 × Fin 3 × Fin 3) :=
+  x.2.2.1=x.2.1-x.1 ∧ x.2.2.2=x.1+x.2.1
+theorem intersection (a b c d : Fin 3) (h : word (a,b,c,d))
+    (g : other (a,b,c,d)) : (a,b,c,d)=(0,0,0,0) := by
+  revert a b c d
+  simp only [word,other]
+  decide
+
+theorem connectivity : ∀ a : Fin 5, ∀ b : Fin 4,
+    a.val+b.val>0 → a.val+b.val<7 →
+    3 ≤ a.val*(3-b.val)+(4-a.val)*b.val := by decide
+
+#print axioms intersection
+#print axioms connectivity
 #print axioms decode
 #print axioms minCut
 #print axioms weightedCut
