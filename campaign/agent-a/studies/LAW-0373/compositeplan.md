@@ -1,0 +1,9 @@
+# Composite scalar audit before scoring
+
+The reviewer received the prior 0372 universal vertex and the question about binding and improvement. The following algebraic forecasts use a model chosen after deriving its stress. The numerical checks are consistency tests, not blind experimental predictions.
+
+Use signature +−−− and c=ℏ=1. Two equal spinless masses m=1 with relative oscillator frequencies .01 and .02 have offset −.05 and ground rest energy 2m+3ω/2−.05. Each constituent has point D term −1, compared with −1/2 and zero as improvement controls. Use a straight bond stress and a Gaussian ground state. In Breit units take momentum magnitudes Q times oscillator length 0,.125,.5,1,2,4. Check the straight bond by separate Gauss and analytic integrations at tolerance 1e−10. Require A(0)=1 and zero total integrated spatial stress after summing constituents and bond. Removing the bond must fail that stress test. For fixed m, ω, changing the common constituent D term must leave A(t) and forward mass unchanged while shifting the composite D(0) by 2M/m per unit change. Test the Breit form with boosts, including the full trace.
+
+For elastic lines use light-front momentum fractions .5,.8,.95,.99,1. Predict q²=−M²(1−x)²/x for zero relative transverse momentum even at arbitrarily large common boost, tolerance 1e−10. Expect the .5 case outside the nominal coherent region QL≤1 at both frequencies, and .99 inside both. No massive elastic one-particle vacuum decay is assumed.
+
+Separately compare the formal massless collinear polynomial to LAW-0372. For D=−1 predict 16/3. Test D=−1/2 and the two tuned improvements D=−1+(−5±2√10)/3. Both tuned weights should integrate to 17/3, yet differ from the Dirac profile in at least one half-interval. At D=−1/2 predict a Dirac-minus-scalar difference −(1−x)⁴/4. Require numerical error below 1e−10 and preserve failures. These controls do not extrapolate a nonrelativistic mass to zero.
