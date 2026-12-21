@@ -1,0 +1,16 @@
+1 F X^2/(2 P W N) = G*m**2/(c*hbar)
+2 rank of the five rows: 5  kernel dim: 3
+2 target in row space (ker A within ker b): True
+2   drop F -> identifiable: False
+2   drop X -> identifiable: False
+2   drop P -> identifiable: False
+2   drop W -> identifiable: False
+2   drop N -> identifiable: False
+3 B(0.05) closed form 0.908059413815658 vs quadrature 0.908059413815658
+3 fitted single drift x* = 0.0401996, strength excess 0.31748%
+3 at 2R, sign +1: actual vs fitted point prediction -0.2233%
+3 at 2R, sign -1: actual vs fitted point prediction -0.2533%
+4 one-loop alpha_s at the Planck mass: 0.01905 (1/alpha = 52.484)
+4 d ln(Lambda_QCD)/d ln(alpha_s at cutoff) = 47.1; alpha_G ~ (m_p/M_P)^2 so d ln alpha_G/d ln alpha = 94.2
+4 alpha_s at the cutoff needed to 0.74% to get alpha_G within a factor 2
+4 alpha_G for the proton = G m_p^2/(hbar c) = 5.906e-39
