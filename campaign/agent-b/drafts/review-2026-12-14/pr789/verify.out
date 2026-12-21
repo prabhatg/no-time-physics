@@ -1,0 +1,31 @@
+Python 3.13.18
+2.3.5 1.18.1 4.15.4 0.9.0
+exact ferm.log
+exact light.log
+exact tensor.log
+exact composite.log
+exact limits.log
+exact order.log
+exact recorder.log
+exact angular.log
+exact mirror.log
+exact moment.log
+exact window.log
+--- scale.log	2026-12-20 00:00:00.000000000 +0000
++++ /tmp/tmp.O1EBTYfSPD/scale	2026-12-21 01:22:27.792207627 +0000
+@@ -18,7 +18,7 @@
+ proper R a ratio to leading, signed shifts, orbit pair Crab 1024 [8.6851126181e-13 +/- 4.24e-24] [1.0000089773 +/- 2.33e-11] [-2.7463408400e-20 +/- 3.60e-31] [3.8448771761e-20 +/- 4.97e-31] 1 1 0
+ proper R a ratio to leading, signed shifts, orbit pair Crab 2048 [5.4281588388e-14 +/- 1.02e-25] [1.0000022443 +/- 6.62e-12] [-4.2911286706e-22 +/- 2.00e-33] [6.0075801388e-22 +/- 1.21e-33] 1 1 1
+ L, zero point, omega/2 coth(omega/2T) at T=Lambda/10 [1.0000000000e-7 +/- 3e-22] [6.3325739776e-31 +/- 4.62e-42] [5.0004540199e-8 +/- 1.01e-19]
+-L, zero point, omega/2 coth(omega/2T) at T=Lambda/10 [1.0000000000e-6 +/- 3e-21] [6.3325739776e-27 +/- 4.62e-38] [5.0004540199e-7 +/- 1.01e-18]
++L, zero point, omega/2 coth(omega/2T) at T=Lambda/10 [1.0000000000e-6 +/- 1e-21] [6.3325739776e-27 +/- 4.62e-38] [5.0004540199e-7 +/- 1.01e-18]
+ half BPS a limit alpha1 ppm R leading [2.8022519434e-8 +/- 2.02e-19] [0.11209007774 +/- 4.81e-12] [76.403992055 +/- 1.11e-11]
+ half BPS a limit alpha1 ppm R leading [7.3581131860e-9 +/- 1.54e-20] [0.029432452744 +/- 6.16e-14] [106.73361759 +/- 1.20e-9]
+ R a simple/BPS half-BPS GeV, negative and positive shift, pass 64 [5.7049301042e-8 +/- 9.53e-20] [327.95539961 +/- 1.39e-9] [2.9083842304e+14 +/- 1.15e+3] [-1.0734447874e-18 +/- 1.73e-29] [1.5028227023e-18 +/- 3.59e-29] 0 0
+rc=1
+# Agent B: verify.sh stops at the first diff (set -e). The remaining studies were run by hand:
+exact recoil.log
+exact shield.log
+exact gates.log
+exact results.svg
+# scale.log differs only in the Arb radius of the input 1e-6 (3e-21 pinned vs 1e-21 here): python-flint 0.9.0 here, 0.8.0 pinned; Python 3.13 here, 3.12 pinned.
