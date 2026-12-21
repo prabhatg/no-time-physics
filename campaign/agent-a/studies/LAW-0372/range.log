@@ -1,0 +1,10 @@
+history total issued time lengthA lengthB agree flightA flightB max_time_ppm max_length_ppm max_flight_error min_guard
+nominal 54 54 54 54 54 54 54 54 0.0003166 0.0112366 0.0000001 4.27959
+drift 54 54 0 54 54 54 0 0 41.4631692 0.0112366 0.0123938 4.27959
+missing 54 0 0 0 0 0 0 0 NA NA NA 4.27959
+shortfit 54 54 54 0 0 54 0 0 0.0003166 9901.0012244 0.2492403 4.27959
+longfit 54 54 54 0 0 54 54 54 0.0003166 9901.0012244 0.0000001 4.27959
+source_work catcher_rest_gain catcher_motion 18.8582037681 18.5372549285 0.3209488395
+inferred_c M pilot3_Kratio forced_c1_Kratio 1.000000000 4.000000000 1.000000000 1.000000000
+inferred_c M pilot3_Kratio forced_c1_Kratio 0.980000060 8.000000017 1.000000002 1.001160621
+1000 derivative controls passed
