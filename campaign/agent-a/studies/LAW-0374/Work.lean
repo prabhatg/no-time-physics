@@ -12,7 +12,7 @@ theorem threshold (x y : ℝ) (h : 9*y=7*x+2) :
 theorem trueCompensator (x : ℝ) (h : 9*x=7+2) : x=1 := by linarith
 theorem blind (a b q : ℝ) (h : a ≠ b) (p : a*q=b*q) : q=0 := by
   have e : (a-b)*q=0 := by rw [sub_mul,p,sub_self]
-  exact (mul_eq_zero.mp e).resolve_left h
+  exact (mul_eq_zero.mp e).resolve_left (sub_ne_zero.mpr h)
 theorem scaleWeights (q : ℝ) : 2/9+(1-2/9)*q=(2+7*q)/9 := by ring
 theorem forceClock (x q r t s : ℝ) :
     (2*x*q*s)*(r-t) = (2*x*q*(r-t))*s := by ring
@@ -36,7 +36,7 @@ theorem optical (b c d : ℝ) :
 theorem energy (a b c p q : ℝ)
     (x : a-b=p) (y : b-c=q) (k : q ≤ p) :
     0 ≤ a-2*b+c := by linarith
-theorem trial (v f e k : ℝ) (h : e ≤ v-k) (hv : 0<v) (he : 0<e) :
+theorem trial (v e k : ℝ) (h : e ≤ v-k) (he : 0<e) :
     v + k ≤ v^2 / e := by
   rw [le_div_iff₀ he]
   nlinarith [sq_nonneg (v-e),mul_le_mul_of_nonneg_right h he.le]
@@ -46,7 +46,7 @@ theorem traceDet (a b c t : ℝ) (ht : 0≤a+b) (h : a+b ≤ 2*t) :
     a*b-c^2 ≤ t^2 := by
   nlinarith [sq_nonneg (a-b),sq_nonneg c,
     mul_nonneg (sub_nonneg.mpr h) (show 0≤2*t+(a+b) by linarith)]
-theorem determinantArea (v x t : ℝ) (hv : 0<v) (hx : 0<x)
+theorem determinantArea (v x : ℝ) (hv : 0<v) (hx : 0<x)
     (ht : x^2 ≤ (1/v)^2) : v ≤ 1/x := by
   have h : x ≤ 1/v := by nlinarith [one_div_pos.mpr hv]
   rwa [le_div_iff₀ hx,mul_comm,← le_div_iff₀ hv]
@@ -128,3 +128,39 @@ end L374
 #print axioms L374.shiftBlind
 #print axioms L374.phaseAlias
 #print axioms L374.heat
+namespace L374
+def Lambda (u a b : ℝ) := u*Real.exp (-2*Real.pi/(b*a))
+theorem transmutation (u a b k : ℝ) :
+    Lambda (k*u) a b=k*Lambda u a b := by unfold Lambda; ring
+theorem higgs (u y v k : ℝ) : (k*u)*v*y/Real.sqrt 2 = k*(u*v*y/Real.sqrt 2) := by ring
+theorem numberScale (r u k : ℝ) (h : r=u^4) :
+    k^4*r=(k*u)^4 := by rw [h]; ring
+theorem allRatios {ι : Type} (w : ι → ℤ) (X : ι → ℝ) (u k : ℝ)
+    (hk : k ≠ 0) (F : (ι → ℝ) → ℝ) :
+    F (fun i => k^(w i)*X i/(k*u)^(w i))=F (fun i => X i/u^(w i)) := by
+  congr 1
+  funext i
+  rw [mul_zpow]
+  exact mul_div_mul_left _ _ (zpow_ne_zero (w i) hk)
+theorem arbitraryCharge (a b s : ℝ) :
+    (a+b*s)-a=b*s := by ring
+theorem nonselection (a b c : ℝ) (h : b ≠ c) :
+    a+b*0=a+c*0 ∧ a+b*1≠a+c*1 := by simp [h]
+theorem thermalInvariant (r s k : ℝ) (h : k ≠ 0) :
+    (s*k^3)/(r*k^4)*k=s/r := by
+  rw [div_mul_eq_mul_div,show s*k^3*k=s*k^4 by ring]
+  exact mul_div_mul_right s r (pow_ne_zero _ h)
+theorem opticalScalar (a v f : ℝ) (ha : 0<a) (hv : 0<v)
+    (h : a ≤ 1/v) (j : v ≥ f) : f ≤ 1/a := by
+  apply j.trans
+  rw [le_div_iff₀ ha,mul_comm]
+  exact (le_div_iff₀ hv).mp h
+end L374
+#print axioms L374.transmutation
+#print axioms L374.higgs
+#print axioms L374.numberScale
+#print axioms L374.allRatios
+#print axioms L374.arbitraryCharge
+#print axioms L374.nonselection
+#print axioms L374.thermalInvariant
+#print axioms L374.opticalScalar
