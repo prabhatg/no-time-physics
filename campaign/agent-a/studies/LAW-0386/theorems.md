@@ -14,6 +14,7 @@
 |Lee single-range crossing and missing continuum information|[Gaussian comparison](force.log), [Gram rival](torque.log)|No joint likelihood reconstructed|
 |Harmonic upper scales|[Fourier inequalities and conditional apparatus model](force.md)|Exploratory scenario sensitivity only|
 |Clock, ruler and rates|[Poisson and binomial proof](clocks.md), [trial-level distributions](stats.tsv)|Fixed interior and power hosts|
+|Positive rivals can preserve finitely many spacelike readings|[Cosine orthogonality, exact moments and Arb](challenges.md)|Post-protocol, unrestricted positive additive class. Pointwise minimality is extra.|
 |Clock drift and frequency windows|[Lean](Work.log)|Independent invariance required|
 
 Formal scope is 16 Lean declarations and 22 Z3 checks (16 unsat, six sat). No sorryAx. These are finite algebraic pieces of the arguments. Fourier continuation, spectral representation, probability limits and apparatus modeling are written arguments, with interval checks of the stated inequalities and numerical tests where indicated.

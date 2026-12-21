@@ -18,12 +18,12 @@ fi
 cp *.py force.tsv "$tmp/"
 (
  cd "$tmp"
- for name in gates anchor moments gaps detector static force torque six reconstruct; do
+ for name in gates anchor moments gaps detector static force torque six reconstruct challenge; do
    python "$name.py" >"$name.log"
  done
  python figure.py
 )
-for f in gates.log anchor.log moments.log gaps.log detector.log static.log force.log torque.log six.log reconstruct.log trials.tsv stats.tsv results.svg; do
+for f in gates.log anchor.log moments.log gaps.log detector.log static.log force.log torque.log six.log reconstruct.log challenge.log records.tsv trials.tsv stats.tsv results.svg; do
  diff -u "$f" "$tmp/$f"
  echo exact "$f"
 done

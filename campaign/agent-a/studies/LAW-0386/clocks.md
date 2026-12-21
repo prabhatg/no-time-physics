@@ -1,5 +1,7 @@
 # The whole past as a clock and a ruler
 
+**Scope correction.** The pulse uses the host redshift in its normalization. The [record-only comparison](challenges.md) removes it. The clock and ruler estimates below already infer the exponent from pairs.
+
 **Decision.** The high-dose matter mean passes the frozen criterion, .99920 with all 32 readings present. Individual reliability and near-disjoint distance remain weak. The change uses a homogeneous power-law prior in place of the fixed profile smoother. The expansion exponent is inferred, not delivered to the reader. No extension to general expansion histories has been demonstrated.
 
 ## Full-predecessor distribution
