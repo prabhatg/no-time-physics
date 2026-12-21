@@ -14,10 +14,8 @@ theorem eliminate (a b c d x y j k t : A)
   rw [mul_sub (b*t), e]
   noncomm_ring
 
-theorem precision (u v b q : A) (h : q*(1+v*b) = 1) :
+theorem precision (v b q : A) (h : q*(1+v*b) = 1) :
     (1-b*q*v)*(1+b*v) = 1 := by
-  have e := congrArg (fun z : A => b*z*v) h
-  dsimp only at e
   calc
     _ = 1+b*v-b*(q*(1+v*b))*v := by noncomm_ring
     _ = 1 := by rw [h]; simp
@@ -126,6 +124,64 @@ theorem returnMimic : 2*(40:ℕ)+4=2*42 := by decide
 
 theorem noSitePrediction (a b x : ℝ) (h : x ≠ 0) (e : a ≠ b) :
     a*x ≠ b*x := fun k => e (mul_right_cancel₀ h k)
+section Semigroup
+variable {M E : Type} [Monoid M] [AddCommGroup E]
+theorem central (N : M → E) (F : M → E → E)
+    (law : ∀ a b, N (a*b) = N a + F a (N b))
+    (r x : M) (comm : r*x=x*r) :
+    N x - F r (N x) = N r - F x (N r) := by
+  have e : N r + F r (N x) = N x + F x (N r) := by
+    rw [← law, comm, law]
+  rw [sub_eq_sub_iff_add_eq_add]
+  exact e.symm
+
+theorem reset (N : M → E) (F : M → E → E)
+    (law : ∀ a b, N (a*b) = N a + F a (N b))
+    (z x : M) (e : x*z=z) :
+    N x = N z - F x (N z) := by
+  apply eq_sub_iff_add_eq.mpr
+  rw [← law,e]
+
+theorem telescopes (F : M → E →+ E) (V : E)
+    (a b : M) (h : ∀ x, F (a*b) x=F a (F b x)) :
+    V-F (a*b) V = (V-F a V)+ F a (V-F b V) := by
+  rw [h, map_sub]
+  abel
+end Semigroup
+
+theorem attenuationUnique (p r y z : ℝ)
+    (h : z+r*y=y+p*z) (hr : r<1) :
+    y=z/(1-r)*(1-p) := by
+  have e : 1-r ≠ 0 := by linarith
+  field_simp
+  <;> linarith
+
+theorem balance (p q v : ℝ) :
+    v*(1-p)+p*(v*(1-q))=v*(1-p*q) := by ring
+
+theorem mismatched (p q v w : ℝ) :
+    w*(1-p)+p*v*(1-q)-v*(1-p*q)=(w-v)*(1-p) := by ring
+
+theorem thermalShift (p v u : ℝ) : v*(1-p)+p*u=v+(u-v)*p := by ring
+
+theorem quantumFloor (p v : ℝ) (hp : p < 1)
+    (h : (1-p)/2 ≤ v*(1-p)) : 1/2 ≤ v := by
+  apply (mul_le_mul_iff_left₀ (show 0 < 1-p by linarith)).mp
+  nlinarith
+
+theorem vacuumDark (p : ℝ) : (1-p)/2+p/2=1/2 := by ring
+
+theorem gainLaw (p v : ℝ) (hp : p>1) (hv : v>0) : v*(1-p)<0 :=
+  mul_neg_of_pos_of_neg hv (by linarith)
+
+theorem invariantPhase (a : ℂ) (h : a = -a) : a = 0 := by
+  have e : (2 : ℂ)*a = 0 := by rw [two_mul]; exact eq_neg_iff_add_eq_zero.mp h
+  exact (mul_eq_zero.mp e).resolve_left (by norm_num)
+
+theorem uniformBath (a b u v : ℝ) :
+    u*a*b-v*a*b=(u-v)*a*b := by ring
+
+theorem bareShift (v u q : ℝ) : (v+q)-(u+q)=v-u := by ring
 end L382
 #print axioms L382.eliminate
 #print axioms L382.precision
@@ -159,3 +215,16 @@ end L382
 #print axioms L382.radarDelay
 #print axioms L382.returnMimic
 #print axioms L382.noSitePrediction
+#print axioms L382.central
+#print axioms L382.reset
+#print axioms L382.telescopes
+#print axioms L382.attenuationUnique
+#print axioms L382.balance
+#print axioms L382.mismatched
+#print axioms L382.thermalShift
+#print axioms L382.quantumFloor
+#print axioms L382.vacuumDark
+#print axioms L382.gainLaw
+#print axioms L382.invariantPhase
+#print axioms L382.uniformBath
+#print axioms L382.bareShift
