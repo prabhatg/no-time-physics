@@ -623,3 +623,12 @@ At LAW-0320 the nonlocal length proposed in #681 was uncalibrated. LAW-0321 sets
 * [Order](studies/LAW-0381/order.md). The six-cycle switch gives 66 versus 54 for the third power while the lower traces are unchanged. Matched gravitational profiles still give different color. A capped positive action at assumed Planck cutoff yields a bare floor .000771 for C=.44 and 56 components.
 * [Experiment](studies/LAW-0381/experiment.md). Shared drift gives a conditional slope 143.50. Velocity labeling erases the ideal acceptance artifact, but 1% tag errors exceed the smaller stress injection. Independent marker and echo controls resolve 4% duration and 5% length changes with ±.4% count errors. An equal-record metric survives.
 * [Proposed next test](LAW-0381-handoff.md). Compare exact elimination and rebuilding the operator on retained events.
+
+## LAW-0382 · Conditional response under deletion
+
+* [Initial design](studies/LAW-0382/protocol.md) · [Passive extension](studies/LAW-0382/extension.md) · [B #806 thinning forecast](studies/LAW-0382/thinning-plan.md).
+* [Rebuilding](studies/LAW-0382/thinning.md). All 816 exact mean checks passed and all 814 cases with interior events had nonzero variance. RMS thinning mismatch for the 4D fixed-scale smeared inverse at 50% retention fell from .897 to .274 across the simulated 96–640 range. A different kernel also passed. No unique dynamics.
+* [Quantum records](studies/LAW-0382/state.md). Ordinary SJ fails. A proposed weighted state passed 407 finite checks at the cost of modifying point variance.
+* [Measurement](studies/LAW-0382/experiment.md). Shared sources passed the quiet-count gate in 1000/1000 simulations, independent sources in 0/1000, scrambled sources in 1000/1000. Separate fringes needed. The illustrative moving light threshold shifts the common-drift slope from 143.50 to 99.35.
+* [Transport](studies/LAW-0382/transport.md). With scalar nonzero covers and free local variances, all-subset rebuilding passes precisely for orders without future branching. A passive channel noise law follows conditionally. Changing the second bath breaks it.
+* [Next](LAW-0382-handoff.md). Seek a stable local 4D limit with finite physical detector response.
