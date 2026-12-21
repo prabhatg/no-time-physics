@@ -1,0 +1,39 @@
+arity 2 nodes 31 leaves 16 a 0.7071068 S_D 1.9375000 S_inf 2.0000000
+arity 3 nodes 121 leaves 81 a 0.5773503 S_D 1.4938272 S_inf 1.5000000
+arity 4 nodes 341 leaves 256 a 0.5000000 S_D 1.3320312 S_inf 1.3333333
+arity 5 nodes 781 leaves 625 a 0.4472136 S_D 1.2496000 S_inf 1.2500000
+rank 1 Hankel det 1
+rank 2 Hankel det 1/4
+rank 3 Hankel det 1/64
+rank 4 Hankel det 1/4096
+rank 5 Hankel det 1/1048576
+rank 6 Hankel det 1/1073741824
+rank 7 Hankel det 1/4398046511104
+rank 8 Hankel det 1/72057594037927936
+infinite P1 P6 P20 excess-cut impulse40 1.130679553 1.0025584 1.00000048 0.02805617849 -0.0004415165801
+sites 2 leaves 4^1 signed errors -0.04894908 -0.002253186 -4.803107e-07 -0.02805618 0.151062
+sites 3 leaves 4^2 signed errors -0.0136969 -0.001313513 -4.737862e-07 -0.02805618 0.01285598
+sites 4 leaves 4^3 signed errors -0.003607276 -0.0005482499 -4.194458e-07 -0.02805618 -0.1296834
+sites 5 leaves 4^4 signed errors -0.0009297484 -0.0001898804 -3.018325e-07 -0.003420359 0.2659679
+sites 8 leaves 4^7 signed errors -1.521439e-05 -4.911257e-06 -3.903772e-08 -0.002029314 -0.1242565
+sites 12 leaves 4^11 signed errors -6.10866e-08 -2.56281e-08 -6.971819e-10 4.596694e-05 -0.02043745
+sites 16 leaves 4^15 signed errors -2.422376e-10 -1.164522e-10 0 0.0004090484 -4.380809e-05
+sites 24 leaves 4^23 signed errors 0 0 0 0.000347641 0
+sites 32 leaves 4^31 signed errors 0 0 0 0.0001601682 0
+sites 48 leaves 4^47 signed errors 0 0 0 -0.0001309365 0
+sites 64 leaves 4^63 signed errors 0 0 0 1.882667e-05 0
+sites 128 leaves 4^127 signed errors 0 0 0 1.231405e-05 0
+sites 256 leaves 4^255 signed errors 0 0 0 -2.316037e-06 0
+sites 512 leaves 4^511 signed errors 0 0 0 3.559971e-07 0
+mass 0.0 emit 1.83333333 k 1.83333333 recoil 0.16666667 rest detuning 0.36666667
+mass 0.5 emit 1.84375000 k 1.77465886 recoil 0.15625000 rest detuning 0.34375000
+mass 1.0 emit 1.87500000 k 1.58607219 recoil 0.12500000 rest detuning 0.27500000
+mass 1.5 emit 1.92708333 k 1.20981411 recoil 0.07291667 rest detuning 0.16041667
+chain step 0 boundary 4
+chain step 1 boundary 65
+chain step 2 boundary 16882.75
+chain step 3 boundary 1.140105e+09
+chain step 4 boundary 5.199356e+18
+chain step 5 boundary 1.081332e+38
+chain step 6 boundary 4.677115e+76
+ordered SU3 transports Frobenius difference 2.828427

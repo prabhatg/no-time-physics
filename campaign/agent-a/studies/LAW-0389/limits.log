@@ -1,0 +1,32 @@
+45 exclude False LR 2.225678
+50 exclude False LR 1.226156
+56 exclude False LR 0.2684946
+63 exclude True LR 0.01217161
+71 exclude True LR 5.184335e-05
+79 exclude True LR 2.705493e-08
+89 exclude True LR 1.689448e-13
+100 exclude True LR 1.438406e-20
+110 exclude True LR 9.699239e-28
+130 exclude True LR 7.019016e-44
+140 exclude True LR 2.818334e-52
+160 exclude True LR 4.499931e-69
+180 exclude True LR 1.392785e-85
+sign contour -1 pole 57.143098 half 28.571549 mbar 55.296662
+sign contour -1 pole 56.945861 half 28.472931 mbar 55.105799
+sign contour 0 pole 57.178451 half 28.589226 mbar 55.330873
+sign contour 0 pole 56.976328 half 28.488164 mbar 55.135281
+sign contour 1 pole 57.213805 half 28.606902 mbar 55.365084
+sign contour 1 pole 57.006868 half 28.503434 mbar 55.164834
+Kapner recasts 73.86888 73.08407
+broad 1.7113 1 .05 mm [17.27621764 +/- 1.23e-10] at 20 mm upper LR [9.622615e-41 +/- 7.70e-49]
+broad 1.7113 1 0 mm [16.99670520 +/- 1.39e-9] at 20 mm upper LR [1.487904e-48 +/- 2.56e-55]
+broad 1.7113 1.10 .05 mm [18.14956747 +/- 1.10e-9] at 20 mm upper LR [3.983978e-25 +/- 2.87e-34]
+broad 0.808 1 .05 mm [25.06327027 +/- 8.41e-10] at 20 mm upper LR 1.000000
+broad 0.808 1 0 mm [24.23194183 +/- 2.01e-9] at 20 mm upper LR 1.000000
+broad 0.808 1.10 .05 mm [26.37879123 +/- 3.90e-9] at 20 mm upper LR 1.000000
+annulus 1.7113 1 .05 mm [1.768133065 +/- 2.18e-10] at 2 mm upper LR [3.584408e-33 +/- 2.93e-41]
+annulus 1.7113 1 0 mm [1.739526388 +/- 2.03e-10] at 2 mm upper LR [3.066603e-40 +/- 6.22e-48]
+annulus 1.7113 1.10 .05 mm [1.857515981 +/- 1.98e-10] at 2 mm upper LR [9.209647e-19 +/- 4.27e-26]
+annulus 0.808 1 .05 mm [2.565098322 +/- 3.60e-10] at 2 mm upper LR 1.000000
+annulus 0.808 1 0 mm [2.480016082 +/- 2.31e-10] at 2 mm upper LR 1.000000
+annulus 0.808 1.10 .05 mm [2.699735206 +/- 1.28e-10] at 2 mm upper LR 1.000000
