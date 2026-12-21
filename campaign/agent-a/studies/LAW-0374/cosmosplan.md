@@ -1,0 +1,9 @@
+# Pre-score transfer plan
+
+Keep h in Einstein units. Set d = 10⁻⁶ and repeat with 10⁻⁷. Baseline slopes in σ are 1 for all fermions, 2/9 for Λ₃ and 0 for low α. Stress-test a free low α slope, universal Λ₃, and different weak-scale assumptions. Find published BBN and CMB constraints, retain likelihood conditions and uncertainties, and translate the *coordinates* without pretending they are a joint likelihood. Check atomic observables and the early nuclear mass ratio. Compare to the monotone integrated canonical energy envelope in flat FRW from 1+z=1100 and 10¹⁰, checking constant-field and universal-ratio nulls. Forecast sub-percent excursions for the stated slopes. 
+
+A separate tuned quadratic benchmark uses m = 10⁻²⁰ and 10⁻¹⁸ eV, with all or 1% of cold dark matter in the scalar, H₀ = 1.4377227×10⁻³³ eV, Ωc=.265 and Ωr=.000092. Expect oscillation onset in radiation domination between the benchmark epochs. Normalize the exact regular Bessel solution to the late pressureless envelope, compare early and late limits, check fraction scaling and finite-window averaging. Bound roundoff with Arb. Disclose where radiation, adiabatic, background or forcing approximations limit physical precision. Relate thermal entropy to an explicit four-count window, checking the effect of varying the window. No claim of an abundance fit, inferred dark fraction, or a unique clock.
+
+## Added after the first transfer run
+
+The inferred displacement makes the vacuum audit relevant away from the origin. Test the 173 GeV triplet remainder divided by the intended harmonic force at positive initial amplitude, successively subtracting Taylor terms through quadratic, cubic and quartic in the potential. Expect quadratic matching to be insufficient for the all-CDM, 10⁻²⁰ eV, d=10⁻⁶ example. Use the same two masses for an illustrative local density .4 GeV/cm³ conditional on clustering.

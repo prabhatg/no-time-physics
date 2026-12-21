@@ -1,0 +1,57 @@
+R sigma power_subtracted_ratio
+2 -0.1 0.83009410671990
+2 0 0.80000000000000
+2 0.1 0.76607765868064
+10 -0.1 0.99187918011899
+10 0 0.99009900990099
+10 0.1 0.98793335475622
+100 -0.1 0.99991813362734
+100 0 0.99990000999900
+100 0.1 0.99987787464061
+1000 -0.1 0.99999918126992
+1000 0 0.99999900000100
+1000 0.1 0.99999877859873
+thermal fermion -0.035000000 -0.035000000
+thermal bosons -0.040000000 -0.040000000
+mass ceilings Earth AU Hubble, DE scale eV^4 3.0972686e-14 1.3190494e-18 1.4377227e-33 2.5186046e-11
+electron A, vacuum mismatch after tadpole / rhoLambda
+4.31777796e+20 8.57176617e+30
+d |mass| scale_m mass_squared_over_Earth AU Hubble ceiling
+1e-06 2.41366049e-23 8.17542407e+15 6.07287904e-19 3.34834535e-10 2.81839672e+20
+delta_sigma log_electron_to_Lambda3_change signed_curvature_change/H0sq
+1e-12 7.77777778e-13 -2.25471737e+09
+-1e-12 -7.77777778e-13 2.25471737e+09
+-3.5e-14 -2.72222222e-14 78915108
+-7.5e-14 -5.83333333e-14 169103803
+Hubble_budget_linear_sigma, equal_boson_fractional_mass_tolerance
+4.43514567e-22 8.87029135e-22
+d |mass| scale_m mass_squared_over_Earth AU Hubble ceiling
+1e-07 2.41366049e-24 8.17542407e+16 6.07287904e-21 3.34834535e-12 2.81839672e+18
+delta_sigma log_electron_to_Lambda3_change signed_curvature_change/H0sq
+1e-12 7.77777778e-13 -22547173.7
+-1e-12 -7.77777778e-13 22547173.7
+-3.5e-16 -2.72222222e-16 7891.5108
+-7.5e-16 -5.83333333e-16 16910.3803
+Hubble_budget_linear_sigma, equal_boson_fractional_mass_tolerance
+4.43514567e-20 8.87029135e-20
+heavy_triplet A, vacuum mismatch after tadpole / rhoLambda
+1.70171152e+43 3.37828239e+53
+d |mass| scale_m mass_squared_over_Earth AU Hubble ceiling
+1e-06 4.79169313e-12 41181.0554 23934.2744 1.31964124e+13 1.11077925e+43
+delta_sigma log_electron_to_Lambda3_change signed_curvature_change/H0sq
+1e-12 7.77777778e-13 -8.886234e+31
+-1e-12 -7.77777778e-13 8.88623399e+31
+-3.5e-14 -2.72222222e-14 3.1101819e+30
+-7.5e-14 -5.83333333e-14 6.6646755e+30
+Hubble_budget_linear_sigma, equal_boson_fractional_mass_tolerance
+1.12533611e-44 2.25067222e-44
+d |mass| scale_m mass_squared_over_Earth AU Hubble ceiling
+1e-07 4.79169313e-13 411810.554 239.342744 1.31964124e+11 1.11077925e+41
+delta_sigma log_electron_to_Lambda3_change signed_curvature_change/H0sq
+1e-12 7.77777778e-13 -8.886234e+29
+-1e-12 -7.77777778e-13 8.88623399e+29
+-3.5e-16 -2.72222222e-16 3.1101819e+26
+-7.5e-16 -5.83333333e-16 6.6646755e+26
+Hubble_budget_linear_sigma, equal_boson_fractional_mass_tolerance
+1.12533611e-42 2.25067222e-42
+all prescribed threshold tests passed

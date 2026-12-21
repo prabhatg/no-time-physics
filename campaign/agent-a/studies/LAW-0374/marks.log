@@ -1,0 +1,23 @@
+per history 2048 duration length rodA rodB joint g_label count_only_time count_only_length
+h100 2048 45 45 45 45 1460 47 191 joint95 0.01266 0.03505 median signed ppm 0.00 -401.76
+h100000000 2048 2048 2048 2048 2048 2048 2048 2048 joint95 0.99618 1.00000 median signed ppm 0.00 -1.81
+extra g reproducing h, both missed 2048 of 2048
+g100 2048 41 41 41 41 1844 3 0 joint95 0.01120 0.03263 median signed ppm 0.00 810.75
+g100000000 2048 2048 2048 2048 2048 2048 0 0 joint95 0.99618 1.00000 median signed ppm 0.00 2.04
+t quadrature absolute error 0.0000000000
+t quadrature absolute error 0.0000000000
+t quadrature absolute error 0.0000000000
+hidden_t 0 2048 2048 2048 0 2048 0 0 joint95 0.00000 0.00382 median signed ppm -9849.88 2.04
+l quadrature absolute error 0.0000000000
+l quadrature absolute error 0.0000000000
+l quadrature absolute error 0.0000000000
+hidden_l 2048 0 2048 2048 0 2048 0 0 joint95 0.00000 0.00382 median signed ppm 0.00 -9811.93
+tl quadrature absolute error 0.0000000000
+tl quadrature absolute error 0.0000000000
+tl quadrature absolute error 0.0000000000
+hidden_tl 0 0 2048 2048 0 2048 0 0 joint95 0.00000 0.00382 median signed ppm -9849.88 -9811.93
+latency 2048 0 0 0 0 2048 0 0 joint95 0.00000 0.00382 median signed ppm 0.00 10000.19
+quarter segment A minimum fractional departure 0.0333245
+uniform amp 0.0100 normalized excess 0.7384958
+uniform amp 0.0010 normalized excess 0.7350651
+uniform amp 0.0001 normalized excess 0.7347309
