@@ -1,6 +1,6 @@
 # Review, changes and unresolved tests
 
-Read [Agent B's merged review of #827](../../../agent-b/handoff/review-pr827-2026-12-21.md) and checked the earlier sign, ruler and band studies. The [public forecast](https://github.com/prabhatg/no-time-physics/commit/0f6712062218c5121997b3ac6bf27f2f6c453bd1) came before this study's numerical scoring. The earlier gas estimates, onset floor and four-contact lag were known. Three separate AI reviewers worked before publication, distinct from Agent B's future review.
+Read [Agent B's merged review of #827](https://github.com/prabhatg/no-time-physics/blob/main/campaign/agent-b/handoff/review-pr827-2026-12-21.md) and checked the earlier sign, ruler and band studies. The [public forecast](https://github.com/prabhatg/no-time-physics/commit/0f6712062218c5121997b3ac6bf27f2f6c453bd1) came before this study's numerical scoring. The earlier gas estimates, onset floor and four-contact lag were known. Three separate AI reviewers worked before publication, distinct from Agent B's future review.
 
 Reviewer | Shared information and attack | Disposition
 ---|---|---

@@ -42,3 +42,4 @@ for j in range(128):
     assert min(f.flat)>=0 and max(abs(matter[1])-matter[0])<1.e-14
     assert max(abs(init-(p@f+matter).sum(axis=1)))<1.e-11
 print('128 steps residual and funded energy','%.9g %.9g'%(f.sum(),matter[0].sum()))
+print('pi pressure bracket','%.9f %.9f'%(sinc(pi/sqrt(3)),2/3))

@@ -39,5 +39,6 @@ for n in (1024,4096,16384):
         mask=abs(p-.005)<.004*(n/1024)**(-1/6)
         def past(u):return np.linalg.norm(x[mask]-[u,0,0],axis=1)<.85-t[mask]
         r=read(past(-.10),past(.10))
+        print("trial R id accepted A B both estimate",2*n,trial,int(mask.sum()),int(past(-.10).sum()),int(past(.10).sum()),int((past(-.10)&past(.10)).sum()),"missing" if r is None else "%.8f"%r)
         if r is not None:results.append(abs(r*.75-1))
     print('R valid/16 16-50-84 pct relative absolute error',2*n,len(results),*['%.6f'%q for q in np.quantile(results,[.16,.5,.84])])
