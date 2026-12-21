@@ -1,0 +1,25 @@
+retained-chain-link unsat 
+retained-chain-BD unsat 
+sharp-BD-rebuild sat p=1/2
+path-vs-delete sat e=1/4 p=1/2 x=-5/4
+positive-variance-not-exact unsat 
+absolute-diagonal unsat 
+pair-SJ-noise unsat 
+unweighted-nonpositive sat e=1/4
+pole unsat 
+cone unsat 
+gain-rival sat g=893443/740599
+detector-unique unsat 
+range-offset-copy sat d=1/50 h=1/100 r=51/50
+echo-dwell sat t=4 x=42 y=40
+clock-rate sat t=26/25
+time-spacing unsat 
+density-scale sat p=1/16 t=2
+hidden-layer sat e=1/10 w=-14/5
+two-rules unsat 
+two-baths unsat 
+charge-cancellation sat x=0 y=1
+stable-and-decaying unsat 
+residual-power unsat 
+positive-cap unsat 
+summary {'unsat': 14, 'sat': 10}
