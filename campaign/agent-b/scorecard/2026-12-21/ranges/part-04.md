@@ -1,0 +1,17 @@
+# Part 04 scorecard: LAW-0145 to LAW-0192
+
+Caution: nearly all of this range is either (a) exact algebra on specific, hand-chosen heterotic compactifications (0145-0162), or (b) synthetic simulations of constructed toy models: causal orders, lattice gauge circuits, stochastic vacuum marks (0167-0192). Neither is new physics in nature. The few observational predictions (0163-0166, 0171) are conditional effective-theory relations, and the report's own microscopic mechanism for them was refuted.
+
+## Strongest candidates (falsifiable predictions or general results)
+- LAW-0164: a two-source consistency relation tying equivalence-principle violation in two materials to the drift of a mass ratio, for any single unscreened dark-energy field. Coupling and velocity drop out. It is the cleanest model-independent lab and cosmology test in the range, but no detection is claimed and nuclear-physics inputs matter.
+- LAW-0165/0166: if one field drives both dark energy and CMB birefringence, then (E_i beta'_i)^2 D'_j = (E_j beta'_j)^2 D'_i, independent of coupling. The fixed trial predicts 0.0095 degree and w0 about -0.86, which misses the reported 0.35 degree by 2.43 sigma. This is a testable single-field consistency check with DESI-type data plus CMB polarization data.
+- LAW-0163: conditional clock and equivalence-principle numbers after one Yb+ calibration: E3/Cs drift -8.59e-18 per year and Ti-Pt eta -9.7e-16. These are concrete targets for optical clocks and MICROSCOPE-class experiments, but LAW-0164 refuted the model's microscopic origin.
+- LAW-0170: a theorem that conserved, Poincare-invariant random stress averaged over a past cone falls at least as fast as L^-5/2. That rules out the L^-2 count-noise route to gravity or vacuum energy. This is a general, falsification-grade result and not a toy simulation.
+- LAW-0168: vacuum plus radiation in the homogeneous projection obeys 3J(1+w)=4R>=0, so downward vacuum jumps can never cross w=-1. This is a simple, general constraint that DESI-style phantom crossing would test against this class of models.
+- LAW-0189: a non-identifiability theorem. Two positive spectra can agree on every period-16 Euclidean reading yet have low-energy speeds 1 and sqrt2. This is a useful methodological result for lattice speed claims, not physics.
+
+## Most important ruled-out ideas
+- Heterotic three-family vacua by singlet lifting (0145-0151): in the Tian-Yau Z3 model every tested flat or jet direction leaves at least 10 extra vectorlike pairs, and the mixed 0111 direction fails at degree 7 even with moving geometry (conditional on the cyclic comparison).
+- A single light Higgs feeding both quark sectors with proton protection (0152-0158): 0 of 2,012 Oxford line-bundle models pass, and the best bicubic SU(4) model still has nonzero QQQL and uude dimension-five operators. No holomorphy or instanton mechanism selects the protected locus (0158-0162).
+- A light rolling modulus as dark energy that also shifts atomic constants (0163-0166): the electron two-loop vacuum correction ruins slow roll, the hidden-sector scale overshoots by more than 1e96, and an aligned axion gives at most 2.6e-22 degree of rotation.
+- Count, causal-set or record substrates deriving gravity (0169-0176, 0185): the entropy per horizon molecule is capped at 24.9 nats (5.76 in the wire model) against 36.3 needed. Finite-phase mixtures cannot give a retarded susceptibility, and the gauge contribution to G has the wrong sign. The fine-structure value near 137 did not survive (53.6 measured, 0182).
