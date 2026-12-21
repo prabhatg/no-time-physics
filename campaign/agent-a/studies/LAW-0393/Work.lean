@@ -10,7 +10,8 @@ theorem count {α : Type} [DecidableEq α] (μ : Finset α → ℝ)
   | empty => simp [zero]
   | @insert x s hx ih =>
     have h := add {x} s (Finset.disjoint_singleton_left.mpr hx)
-    rw [Finset.singleton_union, unit, ih] at h
+    have e : ({x} : Finset α) ∪ s = insert x s := by ext i; simp
+    rw [e, unit, ih] at h
     rw [h, Finset.card_insert_of_notMem hx]
     push_cast
     ring
@@ -41,10 +42,10 @@ theorem poleFloor {α : Type} (s : Finset α) (w m : α → ℝ)
     nlinarith [mul_le_mul_of_nonneg_right hxy (hm i)])
 
 theorem energy (f b : ℝ) (hf : 0 ≤ f) (hb : 0 ≤ b) (h : b ≤ 1) :
-    0 ≤ (1-b)*f ∧ (1-b)*f+b*f=f := by
-  exact ⟨mul_nonneg (by linarith) hf, by ring⟩
+    0 ≤ b*f ∧ 0 ≤ (1-b)*f ∧ (1-b)*f+b*f=f := by
+  exact ⟨mul_nonneg hb hf, mul_nonneg (by linarith) hf, by ring⟩
 
-theorem sign (k m n : ℝ) (hk : 0 ≤ k) (hm : 0<m) (hn : 0 ≤ n) :
+theorem sign (k m n : ℝ) (hk : 0 ≤ k) (hm : 0 < m) (hn : 0 ≤ n) :
     -(3*k*n/m) ≤ 0 := neg_nonpos.mpr (by positivity)
 
 theorem tie {α : Type} (s : Finset α) (p q : α → ℝ)
