@@ -672,3 +672,17 @@ This is a post-protocol design calculation from [controls.py](studies/LAW-0381/c
 |.00001|+.08|.92525126|.92524815|.92524533|+.0000031519|
 
 For a tag error probability e write $q=1-2e$. If the accepted true imbalance is δ, conditioning on each measured label gives mean signs $(\delta\pm q)/(1\pm\delta q)$. Equalizing the measured labels therefore leaves imbalance $d=\delta(1-q^2)/(1-\delta^2q^2)$. With δ=.01 reversed in the middle and D the positive unnormalized phase separation of the two Newtonian streams, the false contrast is $18\arctan[d\tan(D/2)]/(7\Phi_*)$. It reaches the small ideal injection .00000332396 at **e≈.00040213**, about four mistags per ten thousand. For a 10% systematic budget the crossover is **e≈.0000402**. These refer to residual symmetric errors without deconvolution, assuming exact velocity lines and no within-label bias. A real continuous cloud and correlated readout need a separate bound. This is an engineering criterion, not an observed tag accuracy.
+
+## LAW-0382 · Rebuilding at lower event density
+
+[All eleven sectors](studies/LAW-0382/README.md) · [Theorems, review and costs](studies/LAW-0382/audit.md) · [Next challenge](LAW-0382-handoff.md)
+
+|Question|Finding|Supplied or unresolved|
+|---|---|---|
+|Does rebuilding preserve the response?|Exact for massless 2D. Conditional mean and finite-window mean-square convergence for the off-diagonal smeared 4D inverse with fixed physical smoothing.|Density, boundary rule, smearing, preferred marks. Infinite volume, stability and the local limit are open.|
+|Does rebuilding preserve a state?|Usual positive part fails. Squared inverse retention averaging preserves positivity, commutator and composition.|Boundary state and a changed rule for point variance.|
+|What does passive closure demand?|One noise shape Y=v(I−XX†) under contraction-only homogeneous preparation. Hiding forks produces correlated records.|Transfer, v, independent environment, mode convention and energy standard.|
+|Do gravity and gauge constants follow?|No. Finite Gram moments do not determine continuum curvature coefficients. The adjoint mass ratio retains a one-loop cutoff power −1/10.|Cutoff, representations, gravitational response, absolute field normalizations and light thresholds.|
+|Can separate clocks and rulers survive?|With inherited counts, 4% duration and 5% radar changes survive decimation. Random thinning at half retention leaves 9.95% and 11.11% single-trial errors.|Reference chains, multiplicities or calibrated probabilities, propagation and turnaround. All sectors retain a fundamental metric rival.|
+
+Since LAW-0350 the classification ledger records 223 applications of established mathematics or physics and 140 scoped negatives. The weighted state proposal has no established physical validation.

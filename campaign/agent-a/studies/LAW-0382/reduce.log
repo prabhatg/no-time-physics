@@ -1,0 +1,14 @@
+n orders forests all-pass subsets unit-pass subsets-with-fill subsets-with-correlated-innovations
+1 1 1 1 1 1 0 0
+2 2 2 2 6 5 0 0
+3 7 6 6 49 33 0 1
+4 40 24 24 600 317 2 40
+5 357 120 120 11067 4467 134 1523
+seam 1 det, squared cross, information nats 2.00000000 0.25000000 0.11778304
+color det 9.03125
+seam 1j det, squared cross, information nats 2.12500000 0.12500000 0.05715841
+color det 9.5625
+seam -1 det, squared cross, information nats 2.25000000 0.00000000 0.00000000
+color det 10.160156
+four readers 1.0 0.0
+four readers 2.0 -1.0
