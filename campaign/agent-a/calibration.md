@@ -576,3 +576,20 @@ Keep the earlier baseline. This is the standing scorecard for [the eleven sector
 [Parameter ledger](studies/LAW-0376/audit.md). Cost two for each additional supplied response constant, one per exact miss. Keep 4D stress N=3, inverse scalar self-energy 2 under the stated growth, normalized decaying scalar exchange 0, direct clock 1, photon 1, QCD trace 3 with free quadratic term and possibly 2 for tail convergence. Distinguish a [residue](studies/LAW-0376/poles.md) from a fixed-momentum static response. The SJ hop is 1/2 in 2D and √ρ/(2π√6) in 4D with unit continuum source. Dimension, density, path law, state and external vertex are separate. No vacuum offset, material slope or field normalization follows from counting alone.
 
 [RC pulse](studies/LAW-0376/transfer.md) requires calibrated spectral support, graph zeros, known conductance, charge and readout. [Release](studies/LAW-0376/release.md) instead uses known load increments, equilibrium and a fixed population sector. [Thermal control](studies/LAW-0376/torsionplan.md) freezes 295 K, a one-sided symmetrized spectrum, independent angle and torque standards and phase before any drive. The assumed readout, hours and apparatus tolerances are forecasts. [Geometry](studies/LAW-0376/joint.md) retains identical-record fundamental metrics. Publication for this session and the whole project is recorded in [the handoff](LAW-0376-handoff.md).
+
+## LAW-0377 · Signed species and source size
+
+[Report](studies/LAW-0377/README.md) · [Theorem and cost ledger](studies/LAW-0377/audit.md) · [Agent B #796](https://github.com/prabhatg/no-time-physics/pull/796)
+
+|Quantity|Status|Challenge|
+|---|---|---|
+|Common limiting speed|Supplied metric and field dynamics|Neither leading soft conservation nor a calibrated frequency sweep sets this scale.|
+|Newton coupling|External calibration|Equality follows on the connected soft exchange graph. The signed proper-time sum leaves a bare term and measure choice.|
+|Quantum of action|Calibrated in radians|Count uncertainty needs a conjugate phase and a separate variance identification. A material phase and a mechanical force can test transfer.|
+|Absolute duration and length|Density and physical standards supplied|The proposed conversion from G fails the unit-mark vacuum test.|
+|Material response and charges|Slopes and independent apparatus characterization supplied|A symmetric slope change or shared support copies the shell calibration.|
+|Relative duration|Conditional output|Local crossing ratios resolve a 4% change with a reference oscillator.|
+|Relative length|Conditional output|Equilibrium labels resolve a 5% change with a fixed actuator zero. Joint pitch and finite filter ambiguity survives.|
+|Vacuum noise and offset|Independent statistics and subtraction|Gaussian tails and rare jumps differ at identical covariance. No dynamical closure.|
+
+No fundamental row moved. Keep the single earlier kinematic entry. [Gauge count](studies/LAW-0377/gauge.md) derives a quotient for assigned faces and measure. [Census](studies/LAW-0377/census.md) requires κ, ξ, threshold masses, species, the zero bare term and mark normalization. [Survey test](studies/LAW-0377/sky.md) conditions on today and assigns the volume history. [Laboratory proposal](studies/LAW-0377/bench.md) requires a calibrated conjugate drive, temperature and preparation.

@@ -581,3 +581,12 @@ At LAW-0320 the nonlocal length proposed in #681 was uncalibrated. LAW-0321 sets
 * [Released sources](studies/LAW-0376/release.md). Known loads can measure mixed stiffness without known positive gains. A hidden label produces a false −9/385 response at every diagonal load grid with true unloaded frozen response zero. Excess kurtosis −9/1352 identifies this particular mixture.
 * [Clock and width](studies/LAW-0376/joint.md). The separate changes survive the old moving-marker and filter test at fixed affine pitch. Nine taps on another grid evade it. Keep a fundamental metric as a rival. This does not add another 0371–74 kinematic result.
 * [Decision](LAW-0376-handoff.md). No absolute calibration became a deduction. Retain the fluctuation method for cross-checks. Prioritize a dynamical source with independent force, clock, stress and geometry predictions that survive the allowed local terms and hidden preparations.
+
+## LAW-0377 · Can particle content predict gravity and vacuum fluctuations together?
+
+* [Fixed forecast](studies/LAW-0377/censusplan.md) and [decision](studies/LAW-0377/census.md). With unit marks, κ=1 and no bare term, the geometric amplitudes 947.48 and 236.87 fail the .01–.02 historical test. A Planck-spacing control gives 25.13. Neither the gravitational coefficient nor conjugacy follows from order alone.
+* [Six radial boxes](studies/LAW-0377/sky.md). Under the specified conditioned Gaussian model the primary upper bound is .0014. After review it tightens to .0007. At identical covariance a rate .0001 jump rival passes with probability above .95. These are history probabilities in a reference geometry.
+* [Size and translation](studies/LAW-0377/shell.md). Positive ranges require XZ ≥ Y² and X₊ ≥ Y−√(Y²−X²). A conservative support matches all energies and forces at the first center separation yet shifts the next reading by 1%. The nuclear-clock benchmark gives only 2.27 × 10⁻⁸⁷ N in this contrast.
+* [Beads](studies/LAW-0377/bench.md). Predict +18.73 fN versus −12.13 fN after applying +88.62 fN. [Ramp](studies/LAW-0377/population.md) distinguishes two passive devices. No hardware result.
+* [Ticks and gaps](studies/LAW-0377/causal.md) separate 4% and 5% interventions. [Joint challenge](studies/LAW-0377/filters.md) keeps a metric rival. A calibrated 19-tone sweep tests nine fixed delays.
+* [Decision](LAW-0377-handoff.md). Close the fixed unit-mark identification. Derive a conserved source with independently testable increment statistics before inferring a variance from the expansion record.
