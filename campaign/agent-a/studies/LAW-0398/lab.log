@@ -1,0 +1,50 @@
+L D_bond D_smoothed 8 0.00018248 0.01392633
+log LR cutoff -0.02298679 event strings 74
+flip 0.00 p q target 0.62475303 0.58460249 0.62508299
+ nominal fixed slopes
+  n k size power target 1272 773 0.0498340 0.9003001 0.9045038
+ robust p_min q_max 0.62397721 0.58543798
+  n k size power target 1389 844 0.0490024 0.9004190 0.9145495
+  median target count lnZ_bond lnZ_smooth lnBF 868 -3.812591 -8.502861 4.690271
+  size and target power if flip .01 ignored 0.000505 0.306149
+  expected starts at .95 retention 1462.11
+flip 0.01 p q target 0.60028574 0.56369670 0.60059309
+ nominal fixed slopes
+  n k size power target 1565 915 0.0495596 0.9008332 0.9051040
+ robust p_min q_max 0.59957938 0.56445651
+  n k size power target 1697 992 0.0496968 0.9008467 0.9149415
+  median target count lnZ_bond lnZ_smooth lnBF 1019 -3.924346 -8.618632 4.694286
+  expected starts at .95 retention 1786.32
+ exploratory perfect readout, any nonnegative rival slope bound 0.5972199
+  n k size power target 2849 1745 0.0499292 0.9003464 0.9200906
+calibration number strings, count range, pass at r=.01 12500 848 1143 0.9999956
+ robust p_min q_max target_min 0.59488849 0.56854931 0.59588472
+  n k size power target 3016 1760 0.0497844 0.9007338 0.9188525
+ starts(.95 retention) if calibrated 16332.63
+L D_bond D_smoothed 10 0.00010567 0.01553016
+log LR cutoff -0.01019699 event strings 252
+flip 0.00 p q target 0.58471402 0.54285566 0.58495879
+ nominal fixed slopes
+  n k size power target 1210 686 0.0489959 0.9002010 0.9032022
+ robust p_min q_max 0.58384773 0.54379152
+  n k size power target 1318 747 0.0496117 0.9005939 0.9141822
+  median target count lnZ_bond lnZ_smooth lnBF 771 -3.804121 -8.537423 4.733302
+  size and target power if flip .01 ignored 0.000108 0.168568
+  expected starts at .95 retention 1387.37
+flip 0.01 p q target 0.55302358 0.51554607 0.55324312
+ nominal fixed slopes
+  n k size power target 1527 820 0.0492083 0.9005241 0.9035112
+ robust p_min q_max 0.55223861 0.51639393
+  n k size power target 1667 895 0.0493817 0.9004517 0.9141428
+  median target count lnZ_bond lnZ_smooth lnBF 922 -3.930355 -8.639034 4.708679
+  expected starts at .95 retention 1754.74
+ exploratory perfect readout, any nonnegative rival slope bound 0.5591624
+  n k size power target 3449 1977 0.0499138 0.9004518 0.9217159
+calibration number strings, count range, pass at r=.01 10000 848 1143 0.9999956
+ robust p_min q_max target_min 0.54627350 0.52167003 0.54725795
+  n k size power target 3532 1892 0.0495001 0.9000616 0.9191710
+ starts(.95 retention) if calibrated 14244.21
+lapse nominal p q 0.50000000 0.14644661
+  n k size power target 14 5 0.0426881 0.9102173 0.9102173
+lapse 2% area, .01 additive probability
+  n k size power target 20 7 0.0323435 0.9106061 0.9423409
