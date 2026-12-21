@@ -219,11 +219,11 @@ theorem compensator (j₁ j₂ a b v w : ℝ)
     (left : v-a=j₁) (right : w-b=j₂) :
     (w-v)-(b-a)=j₂-j₁ := by linarith
 theorem heatMoment (m q r z : ℝ) (h : m+q=r*z)
-    (hz : 0<z) (hp : 0<m) (hq : 0≤q) : 0<r := by
-  exact pos_of_mul_pos_left (show 0<r*z by linarith) hz.le
+    (hz : 0 < z) (hp : 0 < m) (hq : 0 ≤ q) : 0 < r := by
+  exact pos_of_mul_pos_left (show 0 < r*z by linarith) hz.le
 theorem burst (k p : ℝ) (hk : k≠0) (hp : p≠0) :
     p*(k/p)=k ∧ 2*(1/(2*k))*k^2=k := by
-  constructor <;> field_simp
+  constructor <;> field_simp <;> ring
 theorem varODE (x y z a : ℝ) (h : 2*(y^2-x*z)=2*a*x^2)
     (hx : x≠0) : (x*z-y^2)/x^2= -a := by
   apply (div_eq_iff (pow_ne_zero 2 hx)).mpr
