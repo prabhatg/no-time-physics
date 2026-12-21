@@ -739,3 +739,13 @@ At LAW-0320 the nonlocal length proposed in #681 was uncalibrated. LAW-0321 sets
 * Leo T and LGS 3 give a simultaneous conditional 95% endpoint f k_H ≤ 2.832 × 10⁻⁵⁰ GeV³ with a common retained fraction. The shared-rate alternative loses 14.54 to 1 under the broad prior, ties approximately on the narrow prior, and wins under a restricted zero-bulk assumption in LGS 3. The resolved map and gas cooling time challenge the one-zone model. No unconditional rate limit.
 * At that full-transfer envelope, mass-scaled diffusion over one static Hubble time gives rms speed .0003664. The .001 cold guarantee needs f above .13424 to the shown precision. Free H one-second clock deviation is bounded by 4.89 × 10⁻²⁶ within the model. A bounded four-contact memory test needs 10,268 complete preparations under its stated Hoeffding design.
 * The named pressure, onset, force, clock and ruler tests remain conditional. Neither time nor spatial emergence wins uniquely or saves a parameter. No empirical new physics established. The post-line recommendation for LAW-0394 is a held-out spatial gas test before using any further gas rates. Alternatives are cross-material clock transfer or a covariance-complete force comparison. No new line launched. Manuscript on hold.
+
+## LAW-0394 · Entanglement and the conditional horizon test
+
+[Network](studies/LAW-0394/gravity.md) · [DESI](studies/LAW-0394/survey.md) · [Holometer](studies/LAW-0394/noise.md) · [Agent B](LAW-0394-handoff.md)
+
+* The flat six-port tree has all pair informations zero. Whole-branch and mixed triple purities are 1/3 and 1/27. Conditional information recovers the tree metric. A simple bipartite replacement preserves the full normalized state and all cuts while two hops become four. It pays an extra preparation cost in the projection implementation.
+* The SM supplies 1.326% of the reduced inverse-G target. Matching it through entropy requires on average 5.71920 qutrit bonds per reduced cell. Neither this density nor horizon saturation follows from order alone.
+* At Ωm=.315, c=1 gives w₀=−.88510. The fixed and free horizon evidence ratios to Λ are .01814 and .01120 on rank 11. With the common matter prior they rise to 1.0164 and .58516. The data do not robustly exclude saturation.
+* Public-bin shear ceiling .42746 at 95%, compared with .44 in the full paper. The reduced scalar completion gives .97627 without and 1.02818 with an infrared factor. Excess scatter moves both above unity. No transfer to the original variance-only model or pure angular noise.
+* No unique emergence win. Test deterministic interventions and failure records in LAW-0395. Keep the manuscript on hold.

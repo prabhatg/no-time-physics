@@ -1,0 +1,16 @@
+rank 11 model K sigmaK chi2 boundedK p(fixed, scale fitted) Z
+Lambda 26.2706 1.98398 10.6111 0.388606 0.00151868
+saturation 25.5968 1.97861 18.5858 0.0458498 2.75551e-05
+best c,chi2 0.729421 16.7631
+n=32 OmFree=False Z_L BF_fixed/L BF_free/L BF_c>=1/L P(c<1) mean_c splitcheck 0.00151868 0.0181441 0.011203 0.00443292 0.802154 0.867298 1
+n=32 OmFree=True Z_L BF_fixed/L BF_free/L BF_c>=1/L P(c<1) mean_c splitcheck 0.000472965 1.0164 0.585158 0.760159 0.350467 1.09405 1
+n=64 OmFree=False Z_L BF_fixed/L BF_free/L BF_c>=1/L P(c<1) mean_c splitcheck 0.00151868 0.0181441 0.011203 0.00443292 0.802154 0.867298 1
+n=64 OmFree=True Z_L BF_fixed/L BF_free/L BF_c>=1/L P(c<1) mean_c splitcheck 0.000472965 1.0164 0.585158 0.760159 0.350467 1.09405 1
+rank 13 model K sigmaK chi2 boundedK p(fixed, scale fitted) Z
+Lambda 29.9207 0.0828804 14.1543 0.290966 1.09613e-05
+saturation 31.0745 0.0860821 31.929 0.0014191 1.57246e-09
+best c,chi2 0.907441 31.2699
+n=32 OmFree=False Z_L BF_fixed/L BF_free/L BF_c>=1/L P(c<1) mean_c splitcheck 1.09613e-05 0.000143455 4.48276e-05 2.34903e-05 0.737993 0.935088 1
+n=32 OmFree=True Z_L BF_fixed/L BF_free/L BF_c>=1/L P(c<1) mean_c splitcheck 8.14813e-06 1.02153 0.363211 0.312916 0.569236 0.990328 1
+n=64 OmFree=False Z_L BF_fixed/L BF_free/L BF_c>=1/L P(c<1) mean_c splitcheck 1.09613e-05 0.000143455 4.48276e-05 2.34903e-05 0.737993 0.935088 1
+n=64 OmFree=True Z_L BF_fixed/L BF_free/L BF_c>=1/L P(c<1) mean_c splitcheck 8.14813e-06 1.02153 0.363211 0.312917 0.569236 0.990328 1
