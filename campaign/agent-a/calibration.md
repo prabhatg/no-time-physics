@@ -824,3 +824,13 @@ Since LAW-0350 the classification ledger records 223 applications of established
 * Give the current rival q=0 and π on every preparation. Test q=π/2 with source normalization held fixed. Separately specify when full current information removes divergence freedom. Asymmetric transfer after one symmetric calibration tests the even hopping term without an absolute chemical potential.
 * Use J times spin dot product. Keep θ/v in exchange and site units. Compare 51-site target doublet and released windows, using 39 and 63 for size sensitivity. Compare folded local geometry, free rate [0,8], ring P [13,102], independent [0,4L] coefficients and the DMRG target. Preserve the missing joint covariance and the raw three-setting gain test as distinct caveats.
 * The existing portfolio remains 13 supplied or 18 inclusive. Counting the spin illustration and selected frustration gives 15 or 20, respectively, before charging a separate ion anisotropy. No independent physical constant derived.
+
+## LAW-0398 · Which density enters the source?
+
+[Report](studies/LAW-0398/README.md) · [Freeze](https://github.com/prabhatg/no-time-physics/commit/684434e454488b28fb6429c89c5869d61c244af6) · [Theorem ledger](studies/LAW-0398/theorems.md) · [Parameters](studies/LAW-0398/parameters.md) · [Audit](studies/LAW-0398/audit.md)
+
+* Use the conventional site split on J₂=.20 rings, N=16,18,20. Add the divergence of a three-site SU(2) scalar with four coefficients. Expand before tracing exterior strings. Charge θ to both sides. Calibrate at L=6 and transfer to 8 and, at N=20, 10. Test identity, operator equality and equal scalar losses separately.
+* In 3+1 dimensions use q=rφ, unit spacing, angular multiplicities 2ℓ+1, n through 64 and M=8n. Compare the surface-completed ball at 2π with fixed or fitted bulk improvement. Challenge the wall and angular cutoff. An ordinary flat measurement cannot calibrate an independent metric source.
+* In the dimer cone remove identity shifts, measure a triplet of P and use a timed spin response to set the scale. In the Heisenberg measurement design grant each model its precomputed slope ±1% and measure all-Z strings. Calibrate the detector on known strings separately.
+* For the 600 global strings from 0397 split 100/100 within each axis. Compare singleton and adjacent XOR errors with normalized rate priors, plus a homogeneous D3–D7 count model. Preserve whole-string covariance for the two held-out contrasts. The .001 per-particle fluorescence bound requires transfer to the tested settings.
+* Inherit 15 supplied settings or 20 inclusive, zero independent numbers derived. Adding a universal physical Higgs coupling fixed by hand at 1/6 would make 16 or 21. No such premise adopted.
