@@ -231,13 +231,19 @@ theorem convexFive (V : ℝ → ℝ) (c : ℝ)
     (((continuousOn_const.sub cx.continuousOn).mul vy).sub
       ((continuousOn_const.sub cy.continuousOn).mul vx)).sub
       ((cy.continuousOn.sub cx.continuousOn).mul continuousOn_const)
-  have zero : F 0 < 0 := by simp [F,X,Y,chord,hz] <;> linarith
+  have zero : F 0 < 0 := by simp [F,X,Y,chord,hz]; linarith
   by_contra! bad
   have one : 0 ≤ F 1 := by simpa [F,X,Y] using bad
   obtain ⟨z,hz',eq⟩ := intermediate_value_Icc (show (0:ℝ) ≤ 1 by norm_num) f
     (show (0:ℝ) ∈ Set.Icc (F 0) (F 1) from ⟨zero.le,one⟩)
   have pos : 0<z := lt_of_le_of_ne hz'.1 (by intro e; subst z; exact (ne_of_lt zero) eq)
   exact nc (X z) (Y z) (mul_pos pos ha) (rel z hz').2.1 (rel z hz').2.2 eq
+theorem released (a b h k : ℝ) :
+    (a+h)*(b+k)-(a+h)*b-a*(b+k)+a*b=h*k := by ring
+theorem falseLoad (a b t : ℝ) (ht : t ≠ 0) :
+    (t*a+1)*(t*b+1)=t^2*((a+1/t)*(b+1/t)) := by field_simp; ring
+theorem fourth (m v : ℝ) :
+    (m^4+6*m^2*v+3*v^2)-3*(m^2+v)^2= -2*m^4 := by ring
 end L376
 #print axioms L376.stability
 #print axioms L376.support
@@ -284,3 +290,6 @@ end L376
 #print axioms L376.sjBuild
 #print axioms L376.sjScale
 #print axioms L376.convexFive
+#print axioms L376.released
+#print axioms L376.falseLoad
+#print axioms L376.fourth
