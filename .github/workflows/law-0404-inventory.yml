@@ -1,0 +1,27 @@
+name: LAW-0404 public tables inventory
+on:
+  push:
+    branches: ['agent-a/law-0404-redshift']
+    paths: ['.github/workflows/law-0404-inventory.yml']
+permissions: {}
+jobs:
+  tables:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - run: |
+          python - <<'PY'
+          import re,subprocess,hashlib,concurrent.futures
+          urls=['https://dark.univ-lyon1.fr/data-releases/','https://cdsarc.cds.unistra.fr/ftp/J/MNRAS/503/1753/ReadMe','https://cdsarc.cds.unistra.fr/ftp/J/ApJ/944/78/ReadMe','https://content.cld.iop.org/journals/0004-637X/944/1/78/revision1/apjaca9cft3_mrt.txt','https://www.mpe.mpg.de/~saglia/journals_pdf/shachar2023.pdf','https://cdsarc.cds.unistra.fr/ftp/J/MNRAS/467/1965/ReadMe','https://vizier.cds.unistra.fr/viz-bin/asu-tsv?-source=J/MNRAS/503/1753&-out.max=1']
+          def check(url):
+              a=subprocess.run(['curl','--max-time','35','-LfSs',url],capture_output=True)
+              b=a.stdout
+              t=b.decode('utf-8','replace')
+              if b.startswith(b'%PDF'):
+                  t='published PDF'
+              if 'html' in t[:1500].lower():
+                  t=' '.join(x for x in re.findall('href="([^"]+)"',t) if any(w in x.lower() for w in ['zip','dat','csv','fit','cat','download','tar','release','zenodo']))
+              return 'URL '+url+' '+str(len(b))+' '+hashlib.sha256(b).hexdigest()+' '+str(a.stderr[:140])+'\n'+t[:5700]
+          with concurrent.futures.ThreadPoolExecutor(7) as pool:
+              for s in pool.map(check,urls):print(s)
+          PY
