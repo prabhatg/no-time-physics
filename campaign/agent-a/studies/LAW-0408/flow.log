@@ -1,0 +1,25 @@
+3221 reference DOP853 MI MU 1/alpha alpha 1.476501e+10 5.271353e+15 44.21033 0.02261915
+one-loop 6.185914e+09 1.414143e+16 44.90268 0.02227039
+steps 16 max relative difference 1.2e-05
+steps 32 max relative difference 8.1e-07
+steps 64 max relative difference 5.1e-08
+reference relative shifts -0.05955 0.01764
+3221 common k=1 DOP853 MI MU 1/alpha alpha 1.392777e+08 5.924317e+16 46.61267 0.0214534
+one-loop 4.887656e+07 1.962532e+17 47.53265 0.02103817
+steps 16 max relative difference 6.1e-06
+steps 32 max relative difference 3.9e-07
+steps 64 max relative difference 2.5e-08
+scale gate True
+421 reference DOP853 MI MU 1/alpha alpha 1.493068e+11 2.688009e+14 40.37867 0.02476555
+one-loop 1.286531e+11 4.598641e+14 41.0859 0.02433925
+steps 16 max relative difference 1.3e-05
+steps 32 max relative difference 8.6e-07
+steps 64 max relative difference 5.5e-08
+reference relative shifts -0.049 -0.00074
+421 common k=1 DOP853 MI MU 1/alpha alpha 1.220063e+11 2.042506e+14 43.77205 0.02284563
+one-loop 1.004684e+11 3.547217e+14 44.34953 0.02254815
+steps 16 max relative difference 1.2e-05
+steps 32 max relative difference 7.8e-07
+steps 64 max relative difference 5e-08
+scale gate True
+rounding diagnostic, fitted AFTER benchmark 59.00734 29.5825 log residuals 0.00128 -7e-05 -0.0017 0.00051
