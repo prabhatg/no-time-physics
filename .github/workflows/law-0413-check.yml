@@ -1,0 +1,55 @@
+name: LAW-0413 clean replay
+on:
+  push:
+    branches: ['agent-a/law-0413-record-flavour']
+    paths: ['campaign/agent-a/studies/LAW-0413/**', 'campaign/agent-a/archives/LAW-0413.zip', '.github/workflows/law-0413-check.yml']
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /campaign/agent-a/archives/LAW-0413.*
+            /campaign/agent-a/studies/LAW-0413/
+      - name: Verify the archive and run all checks
+        run: |
+          mkdir -p campaign/agent-a/archives
+          cd campaign/agent-a/archives
+          if test -f LAW-0413.zip; then
+            sha256sum -c LAW-0413.sha256
+            unzip -q LAW-0413.zip -d /tmp/check
+          else
+            mkdir -p /tmp/check
+            cp -r ../studies/LAW-0413 /tmp/check/
+          fi
+          python3 -m venv /tmp/py413
+          source /tmp/py413/bin/activate
+          python -m pip install -q -r /tmp/check/LAW-0413/requirements.txt
+          # Fetch only the Ubuntu index needed for elan. Unrelated feeds can fail.
+          apt_sources=(-o Dir::Etc::sourcelist=/etc/apt/sources.list.d/ubuntu.sources -o Dir::Etc::sourceparts=-)
+          sudo apt-get "${apt_sources[@]}" update -qq
+          sudo apt-get "${apt_sources[@]}" install -y elan
+          git clone --depth=1 --branch v4.19.0 https://github.com/leanprover-community/mathlib4.git /tmp/m413
+          cd /tmp/m413
+          lake exe cache get
+          # verify.sh runs Lean from a fresh temporary directory.
+          leanbin=$(elan which lean)
+          paths=$(lake env printenv LEAN_PATH)
+          export LEAN_PATH=$(python -c 'import os,sys; print(os.pathsep.join(os.path.abspath(p) for p in sys.argv[1].split(os.pathsep) if p))' "$paths")
+          export PATH="$(dirname "$leanbin"):$PATH"
+          cd "$GITHUB_WORKSPACE/campaign/agent-a/studies/LAW-0413"
+          lean --version
+          lean Work.lean > /tmp/standalone.log || { cat /tmp/standalone.log; exit 1; }
+          cat /tmp/standalone.log
+          if ! test -f verify.sh; then exit 0; fi
+          diff -qr /tmp/check/LAW-0413 .
+          cd /tmp/check/LAW-0413
+          echo 'BEGIN413 CLEAN'
+          bash verify.sh
+          echo 'END413 CLEAN'

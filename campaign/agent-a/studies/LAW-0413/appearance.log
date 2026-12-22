@@ -1,0 +1,22 @@
+background multipliers 1 1
+c 1 BF free/zero T2K 2.9713782e+08 NOvA 38.051228 joint 1.1306459e+10 inverse 8.8445021e-11 tails 1.1131121e-11 0.00063873044 reject True
+c 3/10 BF free/zero T2K 712109.77 NOvA 5.0634643 joint 3605742.4 inverse 2.773354e-07 tails 1.1131121e-11 0.00063873044 reject True
+c 3 BF free/zero T2K 1.6165481e+09 NOvA 113.15982 joint 1.8292829e+11 inverse 5.4666229e-12 tails 1.1131121e-11 0.00063873044 reject True
+c 10 BF free/zero T2K 1.4331951e+09 NOvA 104.48806 joint 1.4975177e+11 inverse 6.6777172e-12 tails 1.1131121e-11 0.00063873044 reject True
+background multipliers 1 2
+c 1 BF free/zero T2K 1655986.4 NOvA 28.514094 joint 47218953 inverse 2.1177937e-08 tails 2.3697313e-09 0.00089141633 reject True
+c 3/10 BF free/zero T2K 4954.8527 NOvA 4.1572871 joint 20598.745 inverse 4.8546647e-05 tails 2.3697313e-09 0.00089141633 reject True
+c 3 BF free/zero T2K 8853416.1 NOvA 83.617904 joint 7.403041e+08 inverse 1.3507963e-09 tails 2.3697313e-09 0.00089141633 reject True
+c 10 BF free/zero T2K 7834152.7 NOvA 77.082004 joint 6.0387219e+08 inverse 1.6559796e-09 tails 2.3697313e-09 0.00089141633 reject True
+background multipliers 2 2
+c 1 BF free/zero T2K 1343.3704 NOvA 4.1195255 joint 5534.0487 inverse 0.00018069953 tails 8.9555382e-06 0.017148733 reject True
+c 3/10 BF free/zero T2K 39.927088 NOvA 1.7701107 joint 70.675366 inverse 0.014149202 tails 8.9555382e-06 0.017148733 reject True
+c 3 BF free/zero T2K 3689.3499 NOvA 6.8789381 joint 25378.809 inverse 3.9402952e-05 tails 8.9555382e-06 0.017148733 reject True
+c 10 BF free/zero T2K 2585.2678 NOvA 5.0866237 joint 13150.284 inverse 7.6043983e-05 tails 8.9555382e-06 0.017148733 reject True
+threshold 10 size 0.033262 accepted signal at 90% 9.34062
+threshold 4 size 0.0191178 accepted signal at 90% 5.6941
+design b 1.0 10pct sd threshold 4 size 0.0196 signal90 5.68353
+design b 5.0 10pct sd threshold 10 size 0.035435 signal90 9.25126
+design b 20.0 10pct sd threshold 29 size 0.048663 signal90 16.5095
+design b 100.0 10pct sd threshold 125 size 0.047312 signal90 44.2189
+zero background SES/BR 0.43429448
