@@ -28,6 +28,7 @@ theorem fullDet (D R : Matrix n n ℂ) :
     _ = _ := by rw [hm]; ring
 
 -- Congruence alone cannot create a new rank from an outer product.
+omit [DecidableEq n] in
 theorem rankOne (u : Matrix n (Fin 1) ℂ) (G : Matrix n n ℂ) :
     Gᵀ * (u * uᵀ) * G = (Gᵀ * u) * (Gᵀ * u)ᵀ := by
   simp only [transpose_mul, transpose_transpose, Matrix.mul_assoc]
