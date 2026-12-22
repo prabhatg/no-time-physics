@@ -888,3 +888,23 @@ The same hypercharge and running-bottom anchors define the common and split cali
 ## LAW-0407 · A budget for selecting charge
 
 [Eleven-sector report](studies/LAW-0407/README.md) · [Orbit and stabilizer proofs](studies/LAW-0407/theorems.md) · [Supplied choices](studies/LAW-0407/parameters.md) · [Prior work](studies/LAW-0407/literature.md). The strict one-loop gauge sign in 4D Spin(10) with three chiral 16s demands real scalar Dynkin index below 152. All shifted 0406 embeddings need at least 232. The center-preserving conventional stabilizer needs exactly 3704 before a separate light Higgs. Thus the joint proposal is empty. A new bosonic reflection and 45 + 126 + 10 give a tree-level neutral example at 79 with the same light order-four action. Majorana Yukawa forbidden, realistic flavor open. The additional reflection and running rule are supplied. The cluster of comparisons leaves 15 supplied, 20 inclusive, one prior conditional, zero unconditional. Spacetime standards are external.
+
+## LAW-0408 · Two-stage Spin(10) and a common scalar stiffness
+
+[Eleven sectors](studies/LAW-0408/README.md) · [Potential and exact matching](studies/LAW-0408/model.md) · [Literature and flavor](studies/LAW-0408/links.md) · [Updated emergence table](studies/LAW-0408/emergence.md). Three calibrated gauge inputs solve for two scale ratios and a common coupling. A local effective potential correlates all heavy physical scalar masses with their stage vector scale by one ratio. The projected scalar sums (352/5,72,74) imply slopes −2/23 and −2/35. Index 79 fits. The ordinary hierarchy has a tree tachyon, and this prescription does not certify a renormalizable vacuum. Ordinary matter parity permits the Majorana term, while the extra 0407 reflection forbids it. The surviving 3221 scale needs an 83 MeV reference Dirac mass, in conflict with a generic top-like seesaw. No emergence-only comparison. Portfolio 15 supplied, 20 inclusive, one earlier conditional and zero unconditional.
+
+**LAW-0408 emergence audit by sector.** For all eleven rows below a fundamental metric can reproduce the same records, and a relational account can supply either standard only if it recovers the specified calibration. Neither was derived from order counts. The [updated LAW-0406 comparison table](studies/LAW-0408/emergence.md) retains historical results without rewriting the older archive.
+
+|Sector|Can duration be reconstructed without changing the test?|Can distance be reconstructed without changing the test?|
+|---|---|---|
+|Gravity|Yes, preserving the energy standard|Yes, preserving the Planck calibration|
+|Vacuum and cosmology|Yes, no thermal evolution fitted|Yes, preserving the local vacuum condition|
+|Dark matter|Yes, the parity test is algebraic|Yes, no spatial density inferred|
+|Clocks|Yes, preserving independent live-year calibration|Yes, preserving the reference apparatus|
+|Distance|Yes, preserving the phase reference|Yes, preserving the inverse-mass ruler|
+|QFT|Yes, preserving causal propagation|Yes, preserving local kinetic terms|
+|Gauge and charge|Yes, preserving spectroscopy|Yes, preserving energy ratios|
+|Particles and masses|Yes, preserving oscillation phase|Yes, preserving the reactor baseline|
+|Quantum measurement|Yes, preserving exposure and dead time|Yes, preserving containment geometry|
+|Statistical mechanics|Yes, preserving preparation and sampling|Yes, preserving the physical threshold prior|
+|Strong and nuclear|Yes, preserving decay times and vetoes|Yes, preserving nuclear and lattice scale setting|
