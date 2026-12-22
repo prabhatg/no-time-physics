@@ -1,0 +1,14 @@
+physical reversal fixed phases unsat
+pi branch sat
+[('c', '-1'), ('s', '0')]
+record-only CP unsat
+two CP domains same count sat
+[('a', '1/2'), ('b', '1'), ('d', '-1'), ('e', '1/2'), ('f', '-1/2')]
+finite ratio unsat
+area identity unsat
+one-edge optimum unsat
+z, weak cycle, phase rival 0 0 1
+z, weak cycle, phase rival 1/2 -9 -117/125 + 44*I/125
+z, weak cycle, phase rival -1/2 9 -117/125 - 44*I/125
+finite cycle -1, Schur cycle -1/36, det 6, inverse identity
+finite nonunitary test passed

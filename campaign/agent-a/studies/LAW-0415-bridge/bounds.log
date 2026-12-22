@@ -1,0 +1,45 @@
+marginal half-width 0
+J [3.6378883e-05, 3.6378883e-05]
+floor ||x|| [0.00011032626, 0.00011032626]
+tight D1/D2 [0.007791034, 0.0078358514]
+D1/D2 [0.0078125686, 0.0078125686]
+single pair floor ||x|| [0.002599567, 0.002599567]
+D2/D3 [0.0034387965, 0.0034387965]
+single pair floor ||x|| [0.00077201769, 0.00077201769]
+D3/D1 [37221.998, 37221.998]
+single pair floor ||x|| [0.0025945317, 0.0025945317]
+floor ||b Y^-1|| [1078.801, 1078.801]
+floor unit slope [2.2771091e-05, 2.2771091e-05]
+pair12 ||z|| exceeds 109256.9
+marginal half-width 1
+J [3.4647855e-05, 3.8090602e-05]
+floor ||x|| [9.9907945e-05, 0.00012162129]
+tight D1/D2 [0.0072999993, 0.0083554883]
+D1/D2 [0.0065265734, 0.0092371442]
+single pair floor ||x|| [0.0025632777, 0.0026343915]
+D2/D3 [0.002683756, 0.0043987033]
+single pair floor ||x|| [0.00074786789, 0.00079390512]
+D3/D1 [31252.749, 44959.464]
+single pair floor ||x|| [0.0025586531, 0.0026289802]
+floor ||b Y^-1|| [971.10808, 1194.0648]
+floor unit slope [2.0497932e-05, 2.5204053e-05]
+pair12 ||z|| exceeds 98938.881
+marginal half-width 5
+J [2.7032971e-05, 4.5242614e-05]
+floor ||x|| [5.2559634e-05, 0.00021542561]
+tight D1/D2 [0.0055742517, 0.010725815]
+D1/D2 [0.0016031975, 0.018949966]
+single pair floor ||x|| [0.0023783502, 0.0027753261]
+D2/D3 [0.00040800476, 0.022993458]
+single pair floor ||x|| [0.00055428461, 0.00088256367]
+D3/D1 [14737.515, 238073.33]
+single pair floor ||x|| [0.0023766033, 0.0027682542]
+floor ||b Y^-1|| [437.19565, 2073.0012]
+floor unit slope [9.2282281e-06, 4.3756447e-05]
+pair12 ||z|| exceeds 51212.701
+half-width 0 isolated row 1 hk-1 and b norm lower 33.281372 11.580936
+half-width 0 isolated row 2 hk-1 and b norm lower 122.5769 22.165413
+half-width 0 isolated row 3 hk-1 and b norm lower 86.689052 18.648146
+half-width 5 isolated row 1 hk-1 and b norm lower 23.647944 9.7765752
+half-width 5 isolated row 2 hk-1 and b norm lower 88.7916 18.872297
+half-width 5 isolated row 3 hk-1 and b norm lower 51.3729 14.369648

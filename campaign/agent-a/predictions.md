@@ -876,3 +876,7 @@ Central squared ub mixing ratio 5.35849 excludes equality at the same scale unde
 [First lock](https://github.com/prabhatg/no-time-physics/commit/33f6410fcf3de22809e30b5e685f095ad7989130) · [After B](https://github.com/prabhatg/no-time-physics/commit/4e27189547238bb240c74b0a50e1f49e2d3719ee) · [Results](studies/LAW-0415/tests.md) · [Higher terms](studies/LAW-0415/study.md)
 
 The single odd portal predicts zero weak CP and fails before fitting. Heavy first-row deficit ≤1.16 × 10⁻¹³ and static EDM tie the zero controls at present precision. Frozen one-log first-order comparison favors zero over reciprocal mixing uniform on ±10⁻⁶ by 10.73 or 37.23 separately. A width 100 times smaller removes the preference. Iteration changes the size and even the sign of some phases, so no physical neutron forecast is registered. Positive ratio vs parity predicts right ub squares .41522 vs .00001616 at matching. The exploratory two-contact example reverses the weak invariant at fixed tree determinant, with extra family structure. Preserve earlier waiting tests.
+
+## [LAW-0415 companion](studies/LAW-0415-bridge/README.md) · 22 December 2026
+
+With one isolated family the strength-two example fails even when arbitrary additional down singlets share that spectral norm. With one heavy state, leading pair 12 gives Δ₁/Δ₂ between .00557 and .01073 on the calibration box. Absolute losses are inaccessible at the supplied scale. No new waiting prediction or emergence preference.

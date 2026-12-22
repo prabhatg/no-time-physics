@@ -1052,3 +1052,7 @@ Scalar time order fails the reflection gate. A distinct reciprocal quark hypothe
 |Strong and nuclear|Deep. The apparent neutron preference depends on the admixture width. Additional sources could invalidate both conversions.|Laboratory exposure|Nuclear matrix elements external|
 
 Ten quark calibrations. Two reciprocal phases constrained by two real traces, four central branches. No canonical parity on any. A positive square root delays the strong phase, while the Hermitian control survives the restricted flow. Nine charged parameters in the single-memory test fail on the absent weak phase. Portfolio 15 supplied, 20 inclusive, one conditional, zero unconditional. No evidence preference for emergent time or distance. Manuscript on hold.
+
+## [LAW-0415 companion](studies/LAW-0415-bridge/README.md) · 22 December 2026
+
+Use the previous quark table and matching point. Grant real Y, one isolated row for the spectral test and a zero upper-right block. The neutron stress uses independent component vevs 100 M and a reduced cutoff 2.435×10¹⁸ GeV. The isotropic prior is exploratory. No added mass datum was predicted.
