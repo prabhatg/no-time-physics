@@ -1,0 +1,11 @@
+== 1. Identity check: equal-path model gives T = 1 exactly (random real Y with row 3 isolated)
+ max |T-1| over 3000 random models = 9.41e-11
+== 2. Data: central T for each isolated row (my own CKM)
+ isolated row 3: T = 0.179644  (A: 3 -> .179644, 1 -> .527169, 2 -> .108313)
+ isolated row 1: T = 0.527169  (A: 3 -> .179644, 1 -> .527169, 2 -> .108313)
+ isolated row 2: T = 0.108313  (A: 3 -> .179644, 1 -> .527169, 2 -> .108313)
+== 3. First-row cap from the PDG 2026 summaries A quotes
+ n=2.4 q=0.022: Delta1 < 0.000465
+ n=2.5 q=0.025: Delta1 < 0.000500
+ n=3.0 q=0.025: Delta1 < 0.000622
+ central-ratio version: 0.007813 x (0.009 + 2.4 x 0.010) = 0.000258
