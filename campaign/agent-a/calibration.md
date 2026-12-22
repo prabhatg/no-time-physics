@@ -1060,3 +1060,7 @@ Use the previous quark table and matching point. Grant real Y, one isolated row 
 ## [LAW-0416](studies/LAW-0416/README.md) · 22 December 2026
 
 Two record partitions, a primary exchange and a supplied coherent map to a hard-mass down singlet. Nine charged inputs with equal paths fail. Releasing the amplitude ratio consumes the tenth. The separate current comparison fixes 1 TeV Yukawas, uses equal weights over isolated rows and a log-uniform 2–20 TeV heavy mass. The high-scale test inherits M=513974356.2636227 GeV. The bounded common-vector series and the rotated scalar vertices entail different assumptions. No new unconditional parameter or scale was derived.
+
+## [LAW-0417](studies/LAW-0417/README.md) · 22 December 2026
+
+Use the same charged inputs, positive branch and one hard heavy mass. Hold out the two larger lepton singular values, leaving the smallest free. Free-scale controls spend one extra continuous input. A neutrino-only reflection requires charged-sector breaking. Solar parameters from JUNO, reactor and atmospheric calibration from NuFIT 7.0. A massless lightest state and light exchange are additional conditions. Eight source digests and derived grid scores archived. No common likelihood across overlapping summaries.

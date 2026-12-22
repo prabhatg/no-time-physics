@@ -1,0 +1,13 @@
+close pairs, common site, distant site (one-based) [1, 2] [2, 3] [2] [3]
+close pairs, common site, distant site (one-based) [2, 3] [1, 2] [2] [1]
+tilt 0 258 185 0.0479520 0.9009070
+pair 0 97 59 0.0472714 0.9066631
+both 0 192 116 false union 0.041641 success floor 0.900146 expected preparations at 90% efficiency 2844.44
+tilt 0.05 331 230 0.0479802 0.9004060
+pair 0.05 119 71 0.0486738 0.9049838
+both 0.05 240 142 false union 0.0468118 success floor 0.901482 expected preparations at 90% efficiency 3555.56
+events 1 2 3
+events 1 3 2
+three 0 223 134 accepted pairs 2007 preps 4955.56 null union 0.0487445 correct floor 0.9014655
+three 0.05 279 165 accepted pairs 2511 preps 6200.00 null union 0.0434591 correct floor 0.9024203
+matched all count outcomes LR 1.0
