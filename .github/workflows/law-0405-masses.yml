@@ -12,25 +12,14 @@ jobs:
       - run: |
           python - <<'PY'
           import re,hashlib,subprocess,io,zipfile,urllib.parse,concurrent.futures
-          url='https://amdc.impcas.ac.cn/web/masseval.html'
-          def fetch(u):
-              r=subprocess.run(['curl','-fLsS','--max-time','55',u],capture_output=True)
-              print(u,len(r.stdout),hashlib.sha256(r.stdout).hexdigest(),r.stderr[:130])
-              return r.stdout
-          data=fetch(url).decode('utf8','replace')
-          paths=[urllib.parse.urljoin(url,p) for p in re.findall('href=["\']([^"\']+)',data) if re.search(r'(mass\.mas26|covariance.*26|covariance.*zip)',p,re.I)]
-          paths=[p for p in paths if urllib.parse.urlparse(p).netloc=='amdc.impcas.ac.cn']
-          print(paths)
-          if not paths:paths=['https://amdc.impcas.ac.cn/masstables/Ame2026/'+x for x in ('mass.mas26','covariance.mas26.zip')]
-          def scan(p):
-              b=fetch(p)
-              if b.startswith(b'PK'):
-                  z=zipfile.ZipFile(io.BytesIO(b))
-                  print(z.namelist()[:6])
-                  b=z.read(max(z.infolist(),key=lambda a:a.file_size))
-              a=b.decode('ascii','replace').splitlines()
-              print('sample',str(a[:4])[:480],str(a[50:52])[:280])
-              print('targets',str([s for s in a if re.search(r'87 *Rb|133 *Cs|Rb *87|Cs *133',s,re.I)][:6])[:1000])
-              print('pairs',str([s for s in a if ('Rb' in s and 'Cs' in s and '87' in s and '133' in s) or ('37087' in s and '55133' in s)][:4])[:500])
-          with concurrent.futures.ThreadPoolExecutor(3) as pool:list(pool.map(scan,paths[:4]))
+          for f,h in [('mass.mas26','31b5d160f0680dc1df4eafa36f01bfcb7777d5144a7e37321244b42c330b2f39'),('covariance.zip','be0368c4bcd813916e2c1bb586feb9e285507dabe169a55203d252ea2f723f04')]:
+              b=subprocess.check_output(['curl','-fLsS','--retry','2','--max-time','90','https://amdc.impcas.ac.cn/masstables/Ame2026/'+f])
+              assert hashlib.sha256(b).hexdigest()==h
+              if f.endswith('zip'):
+                  b=zipfile.ZipFile(io.BytesIO(b)).read('covariance.mas26')
+              rows=b.decode('ascii','replace').splitlines()
+              print('BEGIN RECORDS', f)
+              for s in rows:
+                  if (' 87 Rb ' in s or ' 133 Cs ' in s) or (len(s.split())>=3 and set(s.split()[:2]) <= {'870370','1330550'}):print(s)
+              print('END RECORDS')
           PY
