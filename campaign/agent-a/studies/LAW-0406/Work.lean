@@ -1,31 +1,160 @@
 import Mathlib
+
 open Module
-#check Submodule.mem_dualAnnihilator
-#check Submodule.finrank_add_finrank_dualAnnihilator_eq
-#check Submodule.dualAnnihilator_le_dualAnnihilator_iff
-#check Submodule.dualAnnihilator_inj
-#check Submodule.eq_of_le_of_finrank_eq
-#check Submodule.finrank_mono
-#check Submodule.finrank_span_singleton
-#check finrank_span_singleton
-#check LinearMap.finrank_range_add_finrank_ker
-#check LinearMap.range_eq_top
-#check LinearMap.ker
-#check Submodule.mem_span_singleton
-#check Pi.single_apply
-#check Pi.basisFun
-#check Basis.sum_repr
-#check Module.Dual.exists_eq_one
-#check Module.finrank_pi
-#check Submodule.span_le
-#check Submodule.dualAnnihilator_antitone
-#check Submodule.dualAnnihilator_mono
-#check Submodule.finrank_top
-#check Submodule.dualCoannihilator_dualAnnihilator_eq
-#check Finset.mul_sum
-#check Finset.sum_mul
-#check LinearMap.smul_apply
-#check LinearMap.sum_apply
-#check Pi.basisFun_repr
-#check Pi.single_eq_same
-#check Submodule.quotientEquivOfEq
+open scoped BigOperators
+namespace L406
+noncomputable section
+
+variable {n : ℕ}
+abbrev V (n : ℕ) := Fin n → ℝ
+
+def total (n : ℕ) : Dual ℝ (V n) where
+  toFun x := ∑ i, x i
+  map_add' x y := by simp [Finset.sum_add_distrib]
+  map_smul' r x := by simp [Finset.mul_sum]
+
+def liftRow (z : Fin n → ℤ) : V n := fun i => z i
+
+def rows (A : Set (Fin n → ℤ)) : Submodule ℝ (V n) :=
+  Submodule.span ℝ (liftRow '' A)
+
+def closed (A : Set (Fin n → ℤ)) := ∀ z ∈ A, ∑ i, z i = 0
+
+def conserved (A : Set (Fin n → ℤ)) (w : V n) :=
+  ∀ z ∈ A, ∑ i, (z i : ℝ) * w i = 0
+
+def cost (w : V n) : Dual ℝ (V n) where
+  toFun x := ∑ i, x i * w i
+  map_add' x y := by simp [add_mul, Finset.sum_add_distrib]
+  map_smul' r x := by simp [Finset.mul_sum, mul_assoc]
+
+theorem within {A : Set (Fin n → ℤ)} (h : closed A) :
+    rows A ≤ LinearMap.ker (total n) := by
+  apply Submodule.span_le.mpr
+  rintro _ ⟨z,hz,rfl⟩
+  change ∑ i, (z i : ℝ) = 0
+  exact_mod_cast h z hz
+
+theorem basisExpansion (f : Dual ℝ (V n)) (x : V n) :
+    f x = ∑ i, x i * f (Pi.single i 1) := by
+  have h : (∑ i, x i • (Pi.single i 1 : V n)) = x := by
+    ext j
+    simp [Finset.sum_apply, Pi.single_apply]
+  calc
+    _ = f (∑ i, x i • (Pi.single i 1 : V n)) := congrArg f h.symm
+    _ = _ := by simp [map_sum]
+
+theorem total_one (i : Fin n) : total n (Pi.single i 1) = 1 := by
+  change ∑ j, (Pi.single i 1 : V n) j = 1
+  simp [Pi.single_apply]
+
+theorem dimension (i : Fin n) :
+    finrank ℝ (LinearMap.ker (total n)) + 1 = n := by
+  have ht : LinearMap.range (total n) = ⊤ := by
+    apply LinearMap.range_eq_top.mpr
+    intro t
+    exact ⟨t • Pi.single i 1, by rw [map_smul, total_one]; simp⟩
+  have hd := LinearMap.finrank_range_add_finrank_ker (total n)
+  rw [ht] at hd
+  simpa [V, finrank_pi, add_comm] using hd
+
+theorem criterion {A : Set (Fin n → ℤ)} (i : Fin n) (h : closed A) :
+    (∀ w : V n, conserved A w → ∃ c : ℝ, ∀ j, w j = c) ↔
+    rows A = LinearMap.ker (total n) := by
+  constructor
+  · intro only
+    apply le_antisymm (within h)
+    intro x hx
+    rw [← Submodule.ker_mkQ (rows A), LinearMap.mem_ker]
+    let B := Module.Free.chooseBasis ℝ (V n ⧸ rows A)
+    apply B.repr.injective
+    rw [map_zero]
+    apply Finsupp.ext
+    intro j
+    let g := B.coord j
+    let f := g.comp (rows A).mkQ
+    let w : V n := fun j => f (Pi.single j 1)
+    have hw : conserved A w := by
+      intro z hz
+      change (∑ j, liftRow z j * f (Pi.single j 1)) = 0
+      rw [← basisExpansion]
+      have hz' : liftRow z ∈ rows A :=
+        Submodule.subset_span (Set.mem_image_of_mem liftRow hz)
+      have hz0 : (rows A).mkQ (liftRow z) = 0 :=
+        LinearMap.mem_ker.mp (by rw [Submodule.ker_mkQ]; exact hz')
+      change g ((rows A).mkQ (liftRow z)) = 0
+      rw [hz0, map_zero]
+    obtain ⟨c,hc⟩ := only w hw
+    have eq : f x = 0 := by
+      rw [basisExpansion]
+      change (∑ j, x j * w j) = 0
+      simp_rw [hc]
+      rw [← Finset.sum_mul]
+      change total n x * c = 0
+      rw [LinearMap.mem_ker.mp hx, zero_mul]
+    exact eq
+  · intro he w hw
+    have hsub : rows A ≤ LinearMap.ker (cost w) := by
+      apply Submodule.span_le.mpr
+      rintro _ ⟨z,hz,rfl⟩
+      exact hw z hz
+    rw [he] at hsub
+    refine ⟨w i, fun j => ?_⟩
+    have mem : Pi.single j 1 - Pi.single i 1 ∈ LinearMap.ker (total n) := by
+      rw [LinearMap.mem_ker, map_sub, total_one, total_one, sub_self]
+    have hd := LinearMap.mem_ker.mp (hsub mem)
+    rw [map_sub, sub_eq_zero] at hd
+    simpa [cost, Pi.single_apply] using hd
+
+theorem twoShort {A : Set (Fin n → ℤ)} (hn : 2 ≤ n) (h : closed A)
+    (hr : finrank ℝ (rows A) ≤ n - 2) :
+    ∃ w : V n, conserved A w ∧ ¬ ∃ c : ℝ, ∀ j, w j = c := by
+  let i : Fin n := ⟨0, by omega⟩
+  by_contra hnw
+  have he := (criterion i h).mp (by
+    intro w hw
+    by_contra hn'
+    exact hnw ⟨w, hw, hn'⟩)
+  rw [he] at hr
+  have hd := dimension i
+  omega
+
+theorem rankCriterion {A : Set (Fin n → ℤ)} (i : Fin n) (h : closed A) :
+    (∀ w : V n, conserved A w → ∃ c : ℝ, ∀ j, w j = c) ↔
+    finrank ℝ (rows A) = n - 1 := by
+  rw [criterion i h]
+  have hd := dimension i
+  constructor
+  · intro he
+    rw [he]
+    omega
+  · intro hr
+    apply Submodule.eq_of_le_of_finrank_eq (within h)
+    omega
+
+theorem smallGap (r d : ℤ) (hd : 0 < d) (h : 2 ≤ |r - d|) :
+    |r+d| ≤ (d+1) * |r-d| := by
+  have ht : |r+d| ≤ |r-d| + 2*d := by
+    calc
+      _ = |r-d + 2*d| := by ring_nf
+      _ ≤ |r-d| + |2*d| := abs_add_le _ _
+      _ = _ := by rw [abs_of_pos (show 0 < 2*d by omega)]
+  nlinarith
+
+theorem broken (r d : ℤ) (h : 4 * (3*r - 3*d) = 0) : r = d := by omega
+
+theorem matched (p q : ℝ) (h : p = q) (hp : 0 < q) : p / q = 1 :=
+  (div_eq_one_iff_eq hp.ne').mpr h
+
+end
+end L406
+#print axioms L406.within
+#print axioms L406.basisExpansion
+#print axioms L406.total_one
+#print axioms L406.dimension
+#print axioms L406.criterion
+#print axioms L406.twoShort
+#print axioms L406.rankCriterion
+#print axioms L406.smallGap
+#print axioms L406.broken
+#print axioms L406.matched
