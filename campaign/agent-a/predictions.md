@@ -884,3 +884,7 @@ With one isolated family the strength-two example fails even when arbitrary addi
 ## [LAW-0416](studies/LAW-0416/README.md) · 22 December 2026
 
 Equal paths require T=1. Upper bounds for isolated 1, 2 and 3 are .894, .194 and .299. The 12 exchange implies Δ₁ below .000466 under the stated direct-current envelope, with small positive losses allowed. The calibrated mixture gives a conditional row Bayes factor of 1.0000001 against no loss. The five-operator implication forces sensitivity, leaving the coefficient free. Both matched emergence comparisons tie. No new waiting result. Counts remain 15 supplied, 20 inclusive, one conditional and zero unconditional. Manuscript held.
+
+## [LAW-0417](studies/LAW-0417/README.md) · 22 December 2026
+
+The shared exchange with CP predicts real quark mixing and fails. At the specified scale a circular row permits at most .5 on the muon direction against a floor above .5744. The separate neutrino residual leaves a conditional 270° branch near a nominal contour in NO. Double-beta central alternatives in meV are 1.428 or 3.674 in NO and 18.795 or 48.627 in IO under the massless-lightest assumption. No new waiting prediction. Close 0412–0417. Matched clock and metric LR one. Ledger 15 supplied, 20 inclusive, one conditional, zero unconditional.
