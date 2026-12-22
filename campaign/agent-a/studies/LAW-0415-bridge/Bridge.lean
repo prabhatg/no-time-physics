@@ -48,3 +48,32 @@ end Bridge415
 #print axioms Bridge415.floorBound
 #print axioms Bridge415.inverseCost
 #print axioms Bridge415.oneEdge
+
+namespace Bridge415
+-- a = mean eigenvalue, b = mean reciprocal eigenvalue.
+theorem spectralMean (a b L : ℝ) (h : a + L*b ≤ 1 + L)
+    (hp : 0 ≤ a + L*b) : 4*L*(a*b-1) ≤ (L-1)^2 := by
+  have hh : (a+L*b)^2 ≤ (1+L)^2 := by
+    nlinarith [mul_nonneg (sub_nonneg.mpr h) (show 0 ≤ 1+L+(a+L*b) by linarith)]
+  nlinarith [sq_nonneg (a-L*b)]
+
+theorem eigenEndpoint (u L : ℝ) (h1 : 1 ≤ u) (h2 : u ≤ L) :
+    u^2+L ≤ (1+L)*u := by
+  nlinarith [mul_nonneg (sub_nonneg.mpr h1) (sub_nonneg.mpr h2)]
+
+theorem couplingFloor (e x : ℝ) (he : 0 ≤ e) (hx : 0 ≤ x)
+    (h : 4*(1+x)*e ≤ x^2) :
+    2*(e+Real.sqrt (e*(1+e))) ≤ x := by
+  have hx2 : 0 ≤ x-2*e := by
+    by_contra! hn
+    have q := mul_nonpos_of_nonneg_of_nonpos hx (le_of_lt hn)
+    nlinarith [mul_nonneg hx he]
+  have hs := Real.sq_sqrt (show 0 ≤ e*(1+e) by positivity)
+  by_contra! hn
+  have t := mul_pos (show 0 < 2*Real.sqrt (e*(1+e))-(x-2*e) by linarith)
+    (show 0 < 2*Real.sqrt (e*(1+e))+(x-2*e) by linarith)
+  nlinarith
+end Bridge415
+#print axioms Bridge415.spectralMean
+#print axioms Bridge415.eigenEndpoint
+#print axioms Bridge415.couplingFloor
