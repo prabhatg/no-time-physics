@@ -1012,3 +1012,23 @@ Use the conditional information ruler of 0394, the charged matching table from 0
 |Quantum measurement|Moved. A muon beam cannot produce electron flavor. Both published samples reject this.|Detector live time|External near/far geometry|
 |Statistical mechanics|Moved. A thermal placement includes only two shapes. The second has degenerate masses.|No relaxation time derived|Discrete occupation energy|
 |Strong and nuclear|Control. Co-location gives no QQQL suppression. Inherited gauge-only floor clears Super-K.|Exposure supplied|Hadron calibration|
+
+## LAW-0414 · Does a directed record select chirality?
+
+[Law and prior work](studies/LAW-0414/study.md) · [Adversarial tests](studies/LAW-0414/math414.md) · [Ledger](studies/LAW-0414/register.md)
+
+Scalar time order fails the reflection gate. A distinct reciprocal quark hypothesis uses ten charged values at 5.13974×10⁸ GeV, a positive causal transfer and a supplied family identification. The qutrit loop tries to remove one weak phase. Neither route earns emergence credit.
+
+|Sector|Movement and test that could fail|Time source|Distance source|
+|---|---|---|---|
+|Gravity|Control. Reflect every spatial coordinate. Future cones survive while the volume sign flips. No new Newton or short-range force.|Time orientation only|Metric embedding paired with its reflection|
+|Vacuum and cosmology|Control. A uniform mixture across domains need not erase parity within one domain. No relic or neutrino sum to score against DESI.|Expansion history external|Domain size absent|
+|Dark matter|Control. A passive loss channel has no independently propagating sterile pole. No mirror abundance follows.|Decay history absent|No wall spacing|
+|Clocks|Moved. A causal arrow cannot fix parity. No tilt-to-mass law means the matched clock likelihood ratio is one.|Ordering plus supplied phase reference|No clock geometry derived|
+|Distance|Deep. Source and receiver distances can differ. The old common triangle cap tightens to 1.137. One free side defeats the mass-ratio theorem.|Contact order|Two internal Grams|
+|QFT|Moved. The new vertex preserves a positive tree determinant. The previous mirror problem remains.|Local continuum evolution|Four-dimensional EFT supplied|
+|Gauge and charge|Deep. The reciprocal right current contradicts symmetric common-scale matching. Ordinary family anomalies cancel.|Matching convention|Breaking scale supplied|
+|Particles and masses|Deep. Ten calibrated inputs permit the phase lift. A qutrit attempt to remove one is disfavored.|No new mass clock|Retarded internal transfer|
+|Quantum measurement|Moved. A per-event parity reset fails. Tilting the branch is detectable in 258 ideal SWAP pairs.|Calibrated apparatus|Triple records|
+|Statistical mechanics|Moved. Run-wide orientation and independent event signs have different predictions. The same-domain copy ties.|Domain persistence external|No correlation length derived|
+|Strong and nuclear|Deep. Neutron EDM constrains the positive filter under real admixture. A two-phase rival cancels the entire effect.|Ramsey time supplied|Hadronic conversion supplied|

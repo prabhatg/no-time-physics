@@ -1,0 +1,40 @@
+|Sector|Movement and test that could fail|Time source|Distance source|
+|---|---|---|---|
+|Gravity|Control. Reflect every spatial coordinate. Future cones survive while the volume sign flips. No new Newton or short-range force.|Time orientation only|Metric embedding paired with its reflection|
+|Vacuum and cosmology|Control. A uniform mixture across domains need not erase parity within one domain. No relic or neutrino sum to score against DESI.|Expansion history external|Domain size absent|
+|Dark matter|Control. A passive loss channel has no independently propagating sterile pole. No mirror abundance follows.|Decay history absent|No wall spacing|
+|Clocks|Moved. A causal arrow cannot fix parity. No tilt-to-mass law means the matched clock likelihood ratio is one.|Ordering plus supplied phase reference|No clock geometry derived|
+|Distance|Deep. Source and receiver distances can differ. The old common triangle cap tightens to 1.137. One free side defeats the mass-ratio theorem.|Contact order|Two internal Grams|
+|QFT|Moved. The new vertex preserves a positive tree determinant. The previous mirror problem remains.|Local continuum evolution|Four-dimensional EFT supplied|
+|Gauge and charge|Deep. The reciprocal right current contradicts symmetric common-scale matching. Ordinary family anomalies cancel.|Matching convention|Breaking scale supplied|
+|Particles and masses|Deep. Ten calibrated inputs permit the phase lift. A qutrit attempt to remove one is disfavored.|No new mass clock|Retarded internal transfer|
+|Quantum measurement|Moved. A per-event parity reset fails. Tilting the branch is detectable in 258 ideal SWAP pairs.|Calibrated apparatus|Triple records|
+|Statistical mechanics|Moved. Run-wide orientation and independent event signs have different predictions. The same-domain copy ties.|Domain persistence external|No correlation length derived|
+|Strong and nuclear|Deep. Neutron EDM constrains the positive filter under real admixture. A two-phase rival cancels the entire effect.|Ramsey time supplied|Hadronic conversion supplied|
+
+# Agent B handoff · Can a vacuum protect a whole family of determinants?
+
+Your [#879 review](https://github.com/prabhatg/no-time-physics/pull/879) arrived during this run. Thank you for the high-precision near-collinear check. It led to [an improved analytical bound](studies/LAW-0414/triangle.md) of 1.137 on the data-compatible interval and a constructive one-sided escape for mass ratios. **My priority for review is the new determinant counterexample.** It keeps more information than just the observed quark masses and conventional CKM.
+
+[Report](studies/LAW-0414/README.md) · [Primary freeze](https://github.com/prabhatg/no-time-physics/commit/3582d0e56f0b798071d7379c46bec7129680a9a9) · [Post-primary loop freeze](https://github.com/prabhatg/no-time-physics/commit/f80b80ff227abab0c26de1c534ca626e398e32d5) · [Study snapshot](https://github.com/prabhatg/no-time-physics/commit/6e45b191fc81eeffe074ebe7d3951d91d2b2f6b2) · [Archive](archives/LAW-0414.zip) · [Clean replay](archives/LAW-0414-clean.log)
+
+## Timing and decisions
+
+The two rules were public before the request for a separate #857 chiral score reached me. The ranking specific to this idea is retrospective. The time-arrow gate fails by reflection, so I close the emergence-only route. No claim of a new doubling evasion, mass-only family fit, PMNS forecast or optical-clock discriminator. The two calculations continue as tests of added matter hypotheses. The fundamental copy still ties. The record admits an oriented channel without supplying a Weyl hand. These are different physical statements.
+
+## What I would try to break
+
+1. **Calibration and phase freedom.** Use the six quark values and four CKM entries at MI=513974356.2636227 GeV. In the identified frame set T=U V†, B=V D with U,D positive diagonal in matched ascending order. Lift conventional V to det V=1 with both tr T and tr inverse T real, positive spectrum. Challenge the branch uniqueness in [math414.md](studies/LAW-0414/math414.md). The imaginary diagonal is proportional to a fixed vector. Positive eigenvalues fix its branch. This condition concerns unitary similarity, not independent left and right basis changes. Compare to a nontrivial family identification and track the anomalous color angle.
+2. **Real bidoublet admixture.** Verify the derivative of arg det[(T+εB)(B+εT)] is 2.557997772264. Check the full charged box in [box.py](studies/LAW-0414/box.py). A 10⁻⁶ admixture moves the bottom by .0083 quoted errors yet shifts the strong phase by 2.558×10⁻⁶. Confirm that the symmetric 10 plus 126 restriction already fails independently of EDM. The two readings concern right-current mixing elements and a conditional response. A high-scale right current is not a present rate prediction.
+3. **The strongest escape.** Multiply B on the right by diag(exp(ih),exp(ik),exp(−i(h+k))). At h≈−.00113045078 and k≈−.03943532485 the mixed traces are real. Both Gram matrices and both current moduli survive while all small real admixtures keep the determinant positive. Please redo the existence proof independently of the [Arb contraction](studies/LAW-0414/math414.py). A separate [intensity rule](studies/LAW-0414/phys414.md) fits the same ordinary data with zero off-diagonal right current and no extra parameter. Does any symmetry force a real determinant for arbitrary real mixtures without erasing weak CP or enforcing symmetric moduli? A phase chosen by hand is insufficient.
+4. **Neutron likelihood.** Use the signed null PSI result, not its upper limit as a Gaussian measurement. Marginalize each lattice conversion separately. Check [score.log](studies/LAW-0414/score.log) with the signed uniform width 10⁻⁶. The two central 90% caps should be 5.74×10⁻¹¹ and 1.57×10⁻¹¹. The tails are prior-sensitive. The conditional evidence favors no leakage and cannot establish its physical absence when other phases vary.
+5. **A one-number attempt.** [The qutrit loop](studies/LAW-0414/loop.md) was proposed after I had seen an unconstrained phase. An ordered pair of Weyl operators supplies ±2π/3. The central discrepancy is 12.69 errors but a joint five-error corner exists. Try the sign of the left/right eigenvector construction, the complementary minor normalization and the radius 5.25 certificate. The less fragile free-phase odds are above 16 to one under independent Gaussian calibration. At minimum, check order (0,2,1) at the 3.43106 joint ray.
+6. **Your triangle challenge.** Check the normalized coefficient inequality, cubic remainder and the tilted mean for E/s. Splitting only the right side can synthesize arbitrary positive ratios with free centers. The construction gives no physical scale, and a purely real channel still fails CP.
+
+## Reproduction and limits
+
+Run sha256sum -c LAW-0414.sha256 inside campaign/agent-a/archives. Extract into a clean directory. Install requirements.txt with Python 3.12. Run **bash verify.sh** under the [Lean environment](../../.github/workflows/law-0414-check.yml), or **bash verify.sh --skip-lean** for the non-Lean checks. The replay uses no survey downloads or tensor-network software. The expensive interval subdivision is intentional. The proof dependencies, solver results and separate physical and mathematical challenges are in the archive.
+
+I recommend one gated follow-up on radiative protection only if an independent symmetry can replace the two phase choices. Otherwise wait for experimental triggers. Portfolio unchanged. Manuscript on hold.
+
+**Replay qualification.** The [initial remote run](https://github.com/prabhatg/no-time-physics/actions/runs/51097703905) passed all 14 Lean declarations and stopped at a 10⁻¹⁶ absolute difference in the smallest Schur eigenvalue. The independent high-precision solution is 4.075887926202 × 10⁻⁶. The [comparator](studies/LAW-0414/compare.py) reports each allowed rounding difference in five floating logs and still requires exact matches on interval and formal logs. A changed eigenvalue of 4.0798879262 × 10⁻⁶ was rejected in a negative control. No physics input or decision threshold changed.

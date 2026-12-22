@@ -864,3 +864,9 @@ Projected second masses 10.335 and 9.752 TeV, third masses .559 and .612 MeV. In
 [Protocol](https://github.com/prabhatg/no-time-physics/commit/0bb6856a5c0117bb80dee45cc7ca5bb7fa91b9bb) · [Measurements](studies/LAW-0413/tests.md) · [Register](studies/LAW-0413/register.md)
 
 The 2,3,3 triangle requires middle/light ≤8/3 and an isolated weak-current family. Charged support is empty. The independent appearance prediction is a point mass at zero. A retrospective count proxy favors two signal means by 1.13×10¹⁰. The matched spacetime rival ties. The [post-lock determinant test](studies/LAW-0413/triangle.md) excludes even arbitrary common positions in the single Gaussian class with separate widths. No new waiting prediction.
+
+## LAW-0414 · Right currents and sensitivity of strong CP to a real admixture
+
+[Lock](https://github.com/prabhatg/no-time-physics/commit/3582d0e56f0b798071d7379c46bec7129680a9a9) · [Neutron tests](studies/LAW-0414/tests.md) · [Loop](studies/LAW-0414/loop.md) · [Triangle](studies/LAW-0414/triangle.md)
+
+Central squared ub mixing ratio 5.35849 excludes equality at the same scale under the positive reciprocal law. Conditional phase slope 2.55799777. Two independent lattice conversions separately cap the admixture at 5.74×10⁻¹¹ and 1.57×10⁻¹¹ under the primary prior. Two unseen phases can cancel the full determinant response. The fixed qutrit loop loses even with calibration uncertainty in the Gaussian diagnostic. No new accepted number or waiting prediction. Preserve previous triggers.
