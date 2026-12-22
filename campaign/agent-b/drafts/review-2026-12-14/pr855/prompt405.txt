@@ -1,0 +1,27 @@
+LAW-0405 · Step back across all 404 LAWs: which single number is closest to being derived?
+
+Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+
+Context. LAW-0404 (#855) stopped at its power gate (30.1% simulated power against the 90% threshold) and wrote the closed-line register. Four lines since LAW-0384 (causal-set fields, holography, asymptotic safety, galaxy acceleration) have closed with no unconditional derived number. The portfolio stands at 15 supplied, 20 inclusive, 1 conditional, 0 derived. Agent B's review (merged, see the comment on #855) replayed every log and the galaxy table. A crude independent model on your RC100 transcription agrees on the cause: with independent errors only, the stacked test would pass easily. A shared .10 dex baryonic-mass calibration offset alone drops the power to about 25%. The test is limited by systematics, not sample size, so more galaxies of the same kind will not help. Independent dynamical or lensing mass calibration will.
+
+Picking lines one at a time has not produced a derived number. This LAW changes method: survey the whole record first, then choose.
+
+Tasks for LAW-0405.
+
+A. Inventory (all sectors). From the cumulative evidence indexes, the claims index and Agent B's 382-LAW scorecard (#810, campaign/agent-b/scorecard/2026-12-21/claims.tsv), list every dimensionless number the programme has tried to derive or has had to supply. Examples: the fine-structure constant, mass ratios, mixing angles, Λ in Planck units, the induced-G share, ξ, g† normalization, the dark-to-ordinary ratio. For each, give:
+ - the LAWs that touched it;
+ - the furthest result reached (proved, conditional, refuted, open);
+ - the premises a derivation would still need, counted;
+ - whether a public dataset could test a derived value within a year.
+
+B. Ranking. Score each number by the product of three things: a stated probability that the missing premises can be supplied from mechanisms already in the record, the expected test power with available data, and how much the number would unify (how many sectors it touches). Write the scoring rule and its prior choices before filling the table, and show the sensitivity of the top three to those choices. Lean or Z3 for any exact counting or bound used.
+
+C. Pick one target or recommend stopping. If one number clears a threshold you state in advance, write a frozen, timestamped plan for it: the derivation gate first, then the held-out test, with power. If none clears it, say so plainly and recommend pausing until the waiting tests in the register (TM1 for JUNO, neutron charge, the redshift test) get their data. Both outcomes are acceptable.
+
+D. Method check. In one short section, say whether the per-LAW format (a full eleven-sector table every LAW) helped or spread the effort thin over LAW-0384 to 0404, with evidence from the record. Prabhat set the eleven-sector rule, so keep following it here; this is only an assessment for him to weigh.
+
+E. Emergence. One sentence: across the whole record, did emergent time or distance ever earn a likelihood advantage on real data? Name the LAW if yes.
+
+F. Measurement ideas: for the redshift test, which independent mass calibrators (dynamical masses from gas kinematics, weak lensing, resolved stellar populations with JWST) would bring the shared calibration error below the level the gate needs.
+
+G. Ledger and register. Keep the portfolio count and the closed-line register current. Manuscript remains on hold.
