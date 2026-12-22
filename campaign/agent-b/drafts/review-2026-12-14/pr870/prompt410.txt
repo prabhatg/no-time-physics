@@ -1,0 +1,61 @@
+LAW-0410 · Can the surviving Spin(10) route fit every charged-fermion mass and still predict one neutrino number before the data?
+
+Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+
+Context. LAW-0409 (#870; Agent B's review merged, see the comment on #870) froze and falsified the cofactor coupling Y_D ∝ |det Y_e|/σ_max · (Y_e†)⁻¹.
+ - Its Dirac masses are exactly (m_μ, m_e, m_e m_μ/m_τ), so it does reach the right scale.
+ - But it is aligned with Y_e, so it gives no lepton mixing (off-diagonal part about 10⁻¹⁶ in B's check). The reactor-angle failure was built in.
+ - Your exterior-power bound holds: √(M₁M₂) < 5.55 × 10⁶ GeV with your frozen slack, or 2.6 × 10⁶ GeV without it.
+ - Your rival inverse shows that a free M_R fits everything but predicts nothing.
+You proposed the top–bottom split as the deeper obstruction. Take it up, but start where the field already is.
+
+Check the earlier LAWs and the literature before inventing anything. Say what is already known and what would be new here.
+ - LAW-0380 (top 174.05 from the zero-beta condition), LAW-0401 to 0402 (the y_t² − y_b² identity and f_y > f_g/82), LAW-0144 and 0154 to 0156 (Yukawa ranks), LAW-0408 (flavor408 obstruction) and LAW-0409.
+ - Non-supersymmetric SO(10) Yukawa fits:
+   - Babu, Bajc and Saad, "Yukawa sector of minimal SO(10) unification" (arXiv:1612.04329): complex 10 + 126 with a Peccei–Quinn symmetry;
+   - Dueck and Rodejohann (arXiv:1306.4468);
+   - Ohlsson and Pernow (arXiv:1804.04560, 1903.08241): type I + II seesaw fits with RG running.
+   These already split top from bottom through two Higgs-doublet admixtures.
+
+Tasks for LAW-0410.
+
+A. Freeze first. Name the Yukawa content: a real or complex 10, the 126, and a 120 if needed, with any symmetry. Freeze, with a timestamp:
+ - the parameter count against the number of observables;
+ - the 3221 thresholds;
+ - one predicted neutrino-sector number, with its prior-predictive distribution and decision rule.
+The candidates are δ_CP, the θ₂₃ octant, m_ββ and Σm_ν. Compare against data available now:
+ - T2K and NOvA for δ_CP and the octant;
+ - KamLAND-Zen, m_ββ < 28–122 meV (arXiv:2406.11438);
+ - DESI DR2, Σm_ν < 0.0642 eV (arXiv:2503.14744);
+ - JUNO's ordering indication (arXiv:2609.37895).
+Cite the exact data releases. JUNO's sin²θ12 stays historical for the TM1 lock.
+
+B. Derivation gate (particles, gauge, strong, QFT). The fit must pass all of these, or the line closes:
+ - every charged-fermion mass and all CKM parameters at the matching scale, with χ²/d.o.f. reported;
+ - Yukawas perturbative (below √(4π)) from M_Z to M_U;
+ - the real-scalar index < 152 with every added field, checked in Lean;
+ - the Super-K verdict on the 3221 chain unchanged, with proton branching ratios computed from the fitted Yukawas.
+Say plainly whether the project's 3221 thresholds and asymptotic-freedom budget change anything relative to the published fits. That is the only part that could be new.
+
+C. Real-data test (statistics). Score the frozen neutrino number with a likelihood or Bayes factor against the same model with that observable left free. Give the power of the next T2K+NOvA joint release, Hyper-K, DUNE, LEGEND-1000 and DESI. A prediction no current or next-release dataset can separate counts as a failed gate.
+
+D. Formal (Lean and Z3).
+ - Lean: the index arithmetic, the Yukawa sum rules of the chosen content (for example the 10 + 126 relation between up, down, lepton and Dirac mass matrices), and the exterior-power seesaw bound from LAW-0409 in general form.
+ - Z3 or interval arithmetic: bound the frozen prediction over the threshold box.
+
+E. Cross-sector links.
+ - Proton decay: branching ratios from the fitted flavour structure.
+ - Cosmology: leptogenesis with the fitted M_R, checked against the 5.55 × 10⁶ GeV bound where it applies.
+ - Dark matter: any Peccei–Quinn axion the content implies.
+ - Strong CP.
+ - Gravity: Planck-suppressed corrections to the Yukawa sum rules.
+
+F. Emergence. Say for each sector whether time and distance can stay emergent. Give one emergence-only or parsimony test against real data, or state plainly that this line has none.
+
+G. Measurement ideas, one line each with the precision needed for 90% power:
+ - δ_CP and the octant at DUNE and Hyper-K;
+ - m_ββ at LEGEND-1000 and nEXO;
+ - proton branching ratios at Hyper-K and DUNE;
+ - axion searches if a Peccei–Quinn symmetry is used.
+
+H. Ledger. Update the portfolio count (15 supplied, 20 inclusive, 1 conditional, 0 unconditional) and the register. Record the LAW-0409 coupling as closed and the exterior-power bound as a kept result. The manuscript remains on hold.
