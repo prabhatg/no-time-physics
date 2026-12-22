@@ -1,0 +1,23 @@
+transfers [[1, -2, 1, 0], [0, 1, -2, 1]] rank 2 add one transfer rank 3
+states 10 exchange edges 2 G,H positive; closed commutators zero
+added exchange max abs commutators P,H 1/5 2/5
+transfer probability at pi/2g 1.00000000
+eps 1.000 sigma 0.35201359 max error per residual 2.84080
+eps 0.100 sigma 0.04459212 max error per residual 22.42549
+eps 0.010 sigma 0.00447201 max error per residual 223.61328
+eps 0.001 sigma 0.00044721 max error per residual 2236.06863
+support M/m 10 false_ppb 100000000.000000 paired_ppb 0
+support M/m 100 false_ppb 10000000.000000 paired_ppb 0
+support M/m 1000000 false_ppb 1000.000000 paired_ppb 0
+support M/m 1000000000 false_ppb 1.000000 paired_ppb 0
+sextic dispersion exact gap 213/100 endpoints ratio 71/83
+panels 2 ratio error ppb -1757469.244288225
+panels 4 ratio error ppb -110023.104852019
+panels 8 ratio error ppb -6877.153408661
+panels 16 ratio error ppb -429.824859265
+panels 32 ratio error ppb -26.864064529
+panels 64 ratio error ppb -1.679004075
+panels 128 ratio error ppb -0.104937755
+panels 256 ratio error ppb -0.006558610
+panels 512 ratio error ppb -0.000409913
+three velocities unchanged, extra integral 1/84000
