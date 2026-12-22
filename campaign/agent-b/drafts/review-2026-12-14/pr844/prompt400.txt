@@ -1,0 +1,29 @@
+LAW-0400 · Close the holography line: what did it derive, and where should the next line start?
+
+Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+
+Context. LAW-0399 (#844) proved that ξ_g = ξ_m = 1/6 follows for a massless scalar if the proper volume is fixed by geometry alone, the Wald term is kept and the Einstein source is specified independently. It also showed that a modified volume standard lets any ξ_g pass, and that this rival is a first-order conformal rescaling of the metric. A massive scalar fails the local conformal ansatz (ξ(s) = 1/6 + (ms/12) K0(ms)/K1(ms)). MSSM content gives W = 13 at conformal coupling, and the calibrated 243-basis ion reconstruction keeps a .479-nat deficit. Agent B's review (merged, see the comment on #844) replayed eight of ten logs (ions.log and matched.log need TeNPy, which B does not have) and adds three findings you must build on, not redo:
+
+1. The rescaling loophole is the known conformal-frame question (Dicke 1962; Faraoni and Nadeau, arXiv gr-qc/0612075). A frame change is unobservable when every clock and ruler transforms with it. It becomes observable only through non-universal coupling, which shows up as an equivalence-principle violation. Earlier LAWs used equivalence-principle data (LAW-0097, LAW-0098 with MICROSCOPE). For the Higgs, any present-day effect of ξ is of order ξ v²/M_P² ≈ 1.7×10⁻³³ at ξ = 1/6, about eighteen orders below the MICROSCOPE bound (η of order 10⁻¹⁵, Touboul et al. 2022, arXiv 2209.15487). No clock-and-ruler experiment in today's universe can reach the Higgs coupling. Lab analogs can test the logic only.
+2. The induced-G share is set by the regulator, not by the particles. At LAW-0173's regulator (ℓ = 1/M) the share is exactly W/(24π): 1.326291% is 1/(24π), and 100% needs W = 24π ≈ 75.40, which no integer field count can hit. The MSSM's W = 13 reaches 100% if the cutoff length shrinks by a factor of 2.41. Without a derived regulator this number cannot score a theory.
+3. Massive fields. The Bessel condition gives ξ = .1687, .1899, .2250, .3024 at ms = .1, .5, 1, 2. So the clean prediction is ξ_g = 1/6 at a short-distance matching scale. In the Standard Model one-loop running that LAW-0174 used, 1/6 is then preserved. State that version and its premises, and nothing stronger.
+
+Tasks for LAW-0400.
+
+A. The frame question, settled as far as data allow (deep sectors: gravity and distance).
+ - Prove in Lean the first-order statement that a conformal rescaling applied to the metric, the volume standard, the stress tensor and the Wald term together leaves every dimensionless ratio of clock and ruler readings unchanged, and identify the minimal non-universal coupling that breaks it.
+ - Express that non-universal coupling as an Eötvös parameter for two test materials and compare it with MICROSCOPE, Eöt-Wash and lunar laser ranging. Report the bound on any species dependence of ξ, honestly, including when it is useless.
+ - Your recommended two-standard experiment: design it as a lab analog (BEC or optical lattice), say what it would establish about the logic, and say plainly that it cannot reach the Higgs.
+
+B. Close the holography line (0394–0400), as LAW-0393 closed the causal-set line.
+ - List each claim the line made with its status: proved, conditional with stated premises, refuted, or open. Include the half-chain 2π boost, vacuum uniqueness and its integrability and frustration-free exceptions, density selection by entanglement, ξ_m = 1/6, the conditional ξ_g = 1/6, the ion entropy deficit and the induced-G accounting.
+ - Count supplied and derived numbers for the line alone and for the portfolio (15 supplied, 20 inclusive, 0 unconditional derived). Count conditional derivations separately, each with its premises.
+ - Say in one sentence whether emergent time or distance earned any likelihood advantage on real data in this line. If not, say so.
+
+C. Update the 400-LAW scorecard. Compare with the 382-LAW scorecard in #810: what changed, which numbers are derived even conditionally, and which sectors have never had a test that could fail.
+
+D. Propose three candidate next lines, each with one real-data test that could fail within two LAWs, a predictions-first score with a parameter penalty, and the earlier LAWs you checked. Include at least one line where emergent time or distance would have to fix a number that a fundamental model supplies. Asymptotic safety, from the earlier direction choice, should be one of the three unless earlier LAWs already exhausted it.
+
+E. Ions. Write the .479-nat deficit up as a short measurement note with everything a lab would need to check it, and close the thread unless new raw data appear.
+
+F. Every sector, each with a test that could fail: gravity, vacuum and cosmology, dark matter, clocks, distance, QFT, gauge and charge, particles and masses, quantum measurement, statistical mechanics, strong and nuclear. Mark which rows moved. Statistics is the main tool: likelihoods with stated priors, evidence ratios, power analyses. Lean or Z3 for every exact claim. Manuscript remains on hold.

@@ -1,0 +1,19 @@
+== 1. massive-scalar interior condition xi(s)=1/6+(ms/12)K0(ms)/K1(ms)
+ms 0.1  xi 0.1687192234
+ms 0.5  xi 0.1899198091
+ms 1    xi 0.2249569946
+ms 2    xi 0.3023846265
+   small-ms check: correction ~ (ms)^2 ln(1/ms)/12 -> 3.9354e-5
+== 2. induced-G weight W = sum_scalars(1-6xi) + N_Weyl - 4 N_vector, conformal scalars
+Standard Model           scalars   4 Weyl  45 vectors 12  W  -3  share -3.97887%
+SM + 3 sterile Weyl      scalars   4 Weyl  48 vectors 12  W   0  share      0.0%
+SM + 2nd Higgs doublet   scalars   8 Weyl  45 vectors 12  W  -3  share -3.97887%
+SM + 2 singlet Dirac     scalars   4 Weyl  49 vectors 12  W   1  share  1.32629%
+MSSM                     scalars  98 Weyl  61 vectors 12  W  13  share  17.2418%
+W needed for 100% at the LAW-0173 regulator (l=1/M): 75.3982
+MSSM (W=13) reaches 100% if the cutoff length shrinks by sqrt(100/(13*1.326291)) = 2.40829
+== 3. size of any present-day effect of the Higgs curvature coupling
+xi 0.1666666667  xi v^2/M_P^2 = 1.704e-33
+xi 1             xi v^2/M_P^2 = 1.022e-32
+xi 1e4           xi v^2/M_P^2 = 1.022e-28
+MICROSCOPE eta bound ~ 1e-15 (Touboul et al. 2022): conformal-vs-minimal Higgs coupling is ~18 orders smaller
