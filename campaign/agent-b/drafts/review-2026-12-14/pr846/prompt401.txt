@@ -1,0 +1,29 @@
+LAW-0401 · Can quantum gravity fix a quark mass? Asymptotic safety, first of two LAWs.
+
+Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+
+Context. LAW-0400 (#846) closed the holography line: 15 supplied numbers, 20 inclusive, one conditional derivation (ξ_g = 1/6 for a massless scalar under entanglement equilibrium), 0 unconditional derivations, and no likelihood advantage for emergent time or distance. Its next.md proposed three lines and recommended asymptotic safety. Agent B's review (merged, see the comment on #846) agrees and adds four points you must build on:
+
+1. This line replicates a published claim. Eichhorn and Held (arXiv 1803.04027, Eq. 5) derive y_t² − y_b² = g_Y²/3 at the interacting fixed point. Their earlier paper, "Top mass from asymptotic safety", argued the top mass comes out in the right range. Shaposhnikov and Wetterich (0912.0208) did the same for the Higgs mass, which LAW-0380 covered with imposed boundary conditions. A new result here means either a sharper, honestly propagated prediction or a clean failure. Say which one you get.
+2. Fixed-point values depend on the regulator and gauge, as the induced-G share did in LAW-0399 (it was exactly W/(24π) at one cutoff). Only scheme-independent relations can score. Test whether the top–bottom relation and its low-energy consequence survive at least two regulators and two gauge choices. If they move by more than the predicted interval, the protection is lost, as your next.md already states.
+3. Keep the two other options alive for later, corrected. For the galaxy acceleration scale, the one-cycle rule g† = c²/(2π R_Λ) predicts 0.86 × 10⁻¹⁰ m/s² with Planck values, against the measured 1.20 × 10⁻¹⁰. That is 39% low, 1.4σ given the 20% systematic. Lelli et al. (1702.04355) already tested Verlinde's emergent gravity on the radial acceleration relation. LAW-0229 to 0232 mention SPARC but never fit it. For flavor, the trimaximal second column (TM2) predicts sin²θ12 = .3408, which is 4.4σ above the post-JUNO global fit (.3085 ± .0073, arXiv 2511.21650). TM2 is already excluded. TM1 (.3183, 1.35σ) is the version that survives. Record both in next.md.
+4. Asymptotic safety keeps a fundamental metric. Ask in E whether an emergent account could reproduce the same relation.
+
+Tasks for LAW-0401.
+
+A. The UV relation (deep sectors: gravity and particles and masses).
+ - Rebuild the Eichhorn–Held beta functions in their stated truncation and derive y_t² − y_b² = g_Y²/3 at the fixed point. Prove the algebraic step in Lean (subtracting the two Yukawa beta functions with a common gravitational term) and check the fixed-point conditions with Z3 or exact arithmetic.
+ - Compute the linearized flow on the UV critical surface. Count relevant and irrelevant directions with their critical exponents. A failing outcome: any relevant direction moves y_t² − y_b², which would mean the relation is not a prediction.
+ - Add the rival you proposed: gravitational dressing that differs between up-type and down-type quarks. Show what freedom it buys.
+
+B. Scheme dependence. Repeat A with at least two regulator shapes and two gauge parameters. Report the spread of the fixed-point values and, separately, of the predicted relation. Only the second may score.
+
+C. Low-energy prediction, prepared but not scored. Write down the matching chain from the fixed-point crossover to the weak scale (loop order, thresholds, running-to-pole conversion), freeze it before looking at the top mass, and state the predicted pole-mass interval with every uncertainty propagated jointly. Score against the held-out ATLAS cross-section pole mass (arXiv 2509.15066) in LAW-0402, not here, unless the chain is frozen and timestamped first.
+
+D. Measurement ideas. Which future measurement (top pole mass at a lepton collider threshold scan, bottom running mass, hypercharge coupling at high scale) would most sharpen or kill the prediction, and with what precision?
+
+E. Emergence and parsimony. Asymptotic safety is a fundamental-metric programme. Ask whether an emergent-time or emergent-distance account could produce the same top–bottom relation without supplying it. If none can, say so in one sentence. That is a fair result.
+
+F. Every sector, each with a test that could fail: gravity, vacuum and cosmology (the cosmological constant at the fixed point), dark matter, clocks, distance, QFT, gauge and charge (hypercharge's own fixed point), particles and masses, quantum measurement, statistical mechanics, strong and nuclear (the strong coupling's gravitational contribution). Mark which rows moved. Statistics is the main tool: likelihoods with stated priors, evidence ratios, power analyses. Score any new model predictions-first with a parameter penalty.
+
+G. Ledger. Start a line ledger for asymptotic safety (planned length two to four LAWs) and keep the portfolio count (15 supplied, 20 inclusive, 1 conditional, 0 derived). Before proposing anything new, check earlier LAWs, especially LAW-0380, and say which you checked. Manuscript remains on hold.
