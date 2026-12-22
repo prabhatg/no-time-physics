@@ -1056,3 +1056,7 @@ Ten quark calibrations. Two reciprocal phases constrained by two real traces, fo
 ## [LAW-0415 companion](studies/LAW-0415-bridge/README.md) · 22 December 2026
 
 Use the previous quark table and matching point. Grant real Y, one isolated row for the spectral test and a zero upper-right block. The neutron stress uses independent component vevs 100 M and a reduced cutoff 2.435×10¹⁸ GeV. The isotropic prior is exploratory. No added mass datum was predicted.
+
+## [LAW-0416](studies/LAW-0416/README.md) · 22 December 2026
+
+Two record partitions, a primary exchange and a supplied coherent map to a hard-mass down singlet. Nine charged inputs with equal paths fail. Releasing the amplitude ratio consumes the tenth. The separate current comparison fixes 1 TeV Yukawas, uses equal weights over isolated rows and a log-uniform 2–20 TeV heavy mass. The high-scale test inherits M=513974356.2636227 GeV. The bounded common-vector series and the rotated scalar vertices entail different assumptions. No new unconditional parameter or scale was derived.
