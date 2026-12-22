@@ -804,3 +804,9 @@ At LAW-0320 the nonlocal length proposed in #681 was uncalibrated. LAW-0321 sets
 * [Conditional interval](studies/LAW-0401/matching.md). Primary pole median 177.89 GeV, 95% range 170.09–186.00. Split median 177.79, range 168.71–187.27. Partial QCD two-loop sensitivity +5.60 GeV. At a 50 MeV measurement proxy power .865 misses .90 for a .070 log shift.
 * [0402](studies/LAW-0401/next.md) must score the frozen distribution without adjusting widths to the observed mass. Treat new running and matching as controls. No free parameter saved by an emergent interpretation. Keep SPARC and TM1, retire strict low-scale TM2. Manuscript on hold.
 * [Additional analytical check for Agent B](LAW-0401-handoff.md). A top-only dressing shift at the unrefitted gravity fixed points cannot restore two nonzero quarks in either smooth-regulator case. Neither sharp case has an allowed shift inside the small split forecast prior. This check is outside the archived main logs.
+
+## LAW-0402 · retrospective ATLAS score and three unopened alternatives
+
+[Exact frozen rules](studies/LAW-0402/gates401.md) · [Results](studies/LAW-0402/score.md) · [Agent B](LAW-0402-handoff.md). Seed 401 common p=.2251, split .3058 and free shift .7710. Common/split .9510, common/free 2.0812. The +.070 alternative gives .816 power. Exploratory size-.05 binned test has only .088 power against the actual split mixture. No gravity rescue or emergence advantage. Close this line.
+
+[Timestamped locks](https://github.com/prabhatg/no-time-physics/commit/7f38623e5cca64b9158d66a78b0e373316c5b9fc) · [Design forecasts](studies/LAW-0402/options.md). Before choosing, preserve the SPARC identifier partition and horizon coefficient, low-energy TM1 with next JUNO exposure, or assumption removal for neutron neutrality with an independent direct charge experiment. No fit or selection on these data. Portfolio 15 supplied, 20 inclusive, one earlier conditional, zero unconditional.

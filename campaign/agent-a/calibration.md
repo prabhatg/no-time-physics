@@ -862,3 +862,9 @@ Since LAW-0350 the classification ledger records 223 applications of established
 * Compute actual gravity parameters in the leading proper-time approximation for SM and one extra neutral scalar, m=3 and sharp, gravitational α=0,1. Check existence before scoring any relation. Do not replace failed cells by fits.
 * Conditional model only. Calibrate f_g and f_y with hypercharge and five-flavor running bottom mass. Sample the strong and electroweak inputs, crossover, matching and truncation jointly. Use the frozen table in the report. Preserve ±.5 αs–bottom correlation sensitivities and the separate Δf prior. The published pole result was visible during 0400 planning. It is reserved for retrospective scoring in 0402.
 * Five numerical slots for the line, six for independent split, excluding the auxiliary MZ/v input. Separate portfolio 15 or 20 inclusive, one previous conditional result and zero unconditional constants.
+
+## LAW-0402 · close asymptotic safety
+
+[Eleven sectors and reproduction](studies/LAW-0402/README.md) · [ATLAS instrument](studies/LAW-0402/reverse.md) · [Matched control](studies/LAW-0402/matching.md) · [Ledger](studies/LAW-0402/parameters.md).
+
+The same hypercharge and running-bottom anchors define the common and split calibration. Replayed 8,192 joint draws per path. ATLAS Table 4 supplies one inferred pole mass (172.79 GeV, lower 1.70, upper 1.52). No double use of events, PDF, αs or luminosity. Keep separate the direct SMDR 1.3 grid at 200 GeV plus two-loop matter running and the one-loop UV trajectory. The matched median moves +4.01 GeV. The earlier positive joint branch misses gY and the bottom anchor throughout the crossover prior. Five primary line settings, six per flexible model. No portfolio change. Manuscript on hold.
