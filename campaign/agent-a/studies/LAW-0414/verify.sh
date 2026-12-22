@@ -18,7 +18,7 @@ fi
 cp *.py "$tmp/"
 for p in transfer box score math414 phys414 loop challenge design triangle holonomy; do
   (cd "$tmp"; python "$p.py" > "$p.log")
-  diff -u "$p.log" "$tmp/$p.log"
+  python compare.py "$p" "$p.log" "$tmp/$p.log"
   echo "matched $p.log"
 done
 (cd "$tmp"; python figure.py)

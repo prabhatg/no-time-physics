@@ -5,7 +5,7 @@ m,s=interp(513974356.2636227)
 body=['<svg xmlns="http://www.w3.org/2000/svg" width="940" height="480" viewBox="0 0 940 480" role="img" aria-label="Comparison of two predictions for the right current and susceptibility to admixture">',
       '<rect width="940" height="480" fill="#f8fafc"/>']
 def label(x,y,t,size=16,col="#182f4c",w=400):
-    body.append(f'<text x="{x}" y="{y}" font-family="Arial,sans-serif" font-size="{size}" font-weight="{w}" fill="{col}">{t}</text>')
+    body.append(f'<text x="{x:.3f}" y="{y}" font-family="Arial,sans-serif" font-size="{size}" font-weight="{w}" fill="{col}">{t}</text>')
 def bar(x,y,width,height,color):
     body.append(f'<rect x="{x:.2f}" y="{y}" width="{width:.2f}" height="{height}" rx="3" fill="{color}"/>')
 from transfer import mu,build,coefficients,spectra,lift
