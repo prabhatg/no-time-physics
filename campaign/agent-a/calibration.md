@@ -1084,3 +1084,7 @@ Use the same charged inputs, positive branch and one hard heavy mass. Hold out t
 ## LAW-0422 · Common marker and metric implementation
 
 [Plan](studies/LAW-0422/protocol.md) · [Gate](studies/LAW-0422/gate.md). One topology, one common traversal, Kirchhoff junctions, equal local couplers and readout. A single delay τ gives SI frequency units to both descriptions. The wiring-bit example uses two leads with full complex calibration. The five-site design adds trusted spatial bounds, timing, side-information constraints and write-once records. None is derived. No experimental comparison scored after the stop decision.
+
+## LAW-0423 · Fresh inputs and a finite latch
+
+[Plan](studies/LAW-0423/protocol.md) · [Benchmarks](studies/LAW-0423/evidence.md). Retain 17 perfect rounds in 24. Distinguish a path-independent per-history cap, an expected total population, and an interleaved random energy audit. Signal probabilities .01, .05, .10 with 6000 attempts, abort on any audit failure and no retries of aborted campaigns. Independent switch, protected timing, complementary qubit measurement and trusted records are explicit. Acoustic reset and Delft summaries are contextual comparisons only.

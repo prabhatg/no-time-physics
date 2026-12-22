@@ -908,3 +908,7 @@ The shared exchange with CP predicts real quark mixing and fails. At the specifi
 ## LAW-0422 · Passive tie and active wiring test
 
 [Study](studies/LAW-0422/README.md) · [Exploratory controls](studies/LAW-0422/experiment.md). Known cube route 3 with leading amplitude 8/9. Both origins give the same next line. Unknown two-sheet wiring can change the hidden distance 1→2 and shift the local beat at constant passive transfer. Reversing a single bond gives ideal order-seven probabilities 625/46656 and 2401/46656. The competing origins stay tied. The 17-of-24 design is a restricted flat-locality check with no predicted violation.
+
+## LAW-0423 · Adaptive source and conditional test
+
+[Study](studies/LAW-0423/README.md) · [Bounds](studies/LAW-0423/mechanism.md) · [Audit](studies/LAW-0423/audit.md). At expected population .0001, the worst adaptive 17/24 rejection probability is .050604318313 versus .039629559006 under the same conditional cap. Random energy tests at .05 signal fraction give .04283407667 for the trusted meter. Exterior signs can hide changed guessing at identical mean energy. No origin-specific prediction. The mixed audit with replacement states is exploratory.
