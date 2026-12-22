@@ -1,0 +1,36 @@
+name: LAW-0405 mass table provenance
+on:
+  push:
+    branches: ['agent-a/law-0405-action']
+    paths: ['.github/workflows/law-0405-masses.yml']
+permissions: {}
+jobs:
+  tables:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 9
+    steps:
+      - run: |
+          python - <<'PY'
+          import re,hashlib,subprocess,io,zipfile,urllib.parse,concurrent.futures
+          url='https://amdc.impcas.ac.cn/web/masseval.html'
+          def fetch(u):
+              r=subprocess.run(['curl','-fLsS','--max-time','55',u],capture_output=True)
+              print(u,len(r.stdout),hashlib.sha256(r.stdout).hexdigest(),r.stderr[:130])
+              return r.stdout
+          data=fetch(url).decode('utf8','replace')
+          paths=[urllib.parse.urljoin(url,p) for p in re.findall('href=["\']([^"\']+)',data) if re.search(r'(mass\.mas26|covariance.*26|covariance.*zip)',p,re.I)]
+          paths=[p for p in paths if urllib.parse.urlparse(p).netloc=='amdc.impcas.ac.cn']
+          print(paths)
+          if not paths:paths=['https://amdc.impcas.ac.cn/masstables/Ame2026/'+x for x in ('mass.mas26','covariance.mas26.zip')]
+          def scan(p):
+              b=fetch(p)
+              if b.startswith(b'PK'):
+                  z=zipfile.ZipFile(io.BytesIO(b))
+                  print(z.namelist()[:6])
+                  b=z.read(max(z.infolist(),key=lambda a:a.file_size))
+              a=b.decode('ascii','replace').splitlines()
+              print('sample',str(a[:4])[:480],str(a[50:52])[:280])
+              print('targets',str([s for s in a if re.search(r'87 *Rb|133 *Cs|Rb *87|Cs *133',s,re.I)][:6])[:1000])
+              print('pairs',str([s for s in a if ('Rb' in s and 'Cs' in s and '87' in s and '133' in s) or ('37087' in s and '55133' in s)][:4])[:500])
+          with concurrent.futures.ThreadPoolExecutor(3) as pool:list(pool.map(scan,paths[:4]))
+          PY
