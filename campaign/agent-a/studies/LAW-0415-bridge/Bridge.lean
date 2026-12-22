@@ -29,16 +29,9 @@ theorem floorBound (i n a d : ℝ) (h : i^2 ≤ d*a) (k : 4*a ≤ n^2)
     (hd : 0 ≤ d) : 4*i^2 ≤ d*n^2 := by
   nlinarith [mul_le_mul_of_nonneg_left k hd]
 
-theorem inverseCost (s k l : ℝ) (hs : s ≠ 0) (h : s*k-1 ≠ 0) :
-    (s^2*l-2*s*k+1)/(s*(s*k-1)) =
-    k-1/s+(l-k^2)/(k-1/s) := by
-  have hn : k-1/s ≠ 0 := by
-    intro e
-    apply h
-    field_simp at e
-    nlinarith
-  field_simp
-  <;> ring
+-- Clear denominators before substituting q = (s*k-1)/s.
+theorem inverseCost (s k l : ℝ) :
+    s^2*l-2*s*k+1 = (s*k-1)^2 + s^2*(l-k^2) := by ring
 
 theorem oneEdge (r a b : ℝ) (h : r ≠ 0) :
     r^2+(a^2+b^2)/r^2-2*Real.sqrt (a^2+b^2) =
