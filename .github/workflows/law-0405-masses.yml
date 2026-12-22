@@ -1,0 +1,25 @@
+name: LAW-0405 mass table provenance
+on:
+  push:
+    branches: ['agent-a/law-0405-action']
+    paths: ['.github/workflows/law-0405-masses.yml']
+permissions: {}
+jobs:
+  tables:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 9
+    steps:
+      - run: |
+          python - <<'PY'
+          import re,hashlib,subprocess,io,zipfile,urllib.parse,concurrent.futures
+          for f,h in [('mass.mas26','31b5d160f0680dc1df4eafa36f01bfcb7777d5144a7e37321244b42c330b2f39'),('covariance.zip','be0368c4bcd813916e2c1bb586feb9e285507dabe169a55203d252ea2f723f04')]:
+              b=subprocess.check_output(['curl','-fLsS','--retry','2','--max-time','90','https://amdc.impcas.ac.cn/masstables/Ame2026/'+f])
+              assert hashlib.sha256(b).hexdigest()==h
+              if f.endswith('zip'):
+                  b=zipfile.ZipFile(io.BytesIO(b)).read('covariance.mas26')
+              rows=b.decode('ascii','replace').splitlines()
+              print('BEGIN RECORDS', f)
+              for s in rows:
+                  if (' 87 Rb ' in s or ' 133 Cs ' in s) or (len(s.split())>=3 and set(s.split()[:2]) <= {'870370','1330550'}):print(s)
+              print('END RECORDS')
+          PY

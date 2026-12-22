@@ -1,0 +1,22 @@
+two-sided Gaussian 90% D, total SD in ppb 3.24151499 0.30849773
+rank additive diagonal / three / four, saturated four 2 3 3 4
+contrast 0 1/4 1/4 1/4 1/4
+contrast 1 -1/2 -1/2 1/2 1/2
+contrast 2 -1/2 1/2 -1/2 1/2
+contrast 3 1 -1 -1 1
+species systematic SD, max independent per cell three/four 0 0.207875 0.293980
+species systematic SD, max independent per cell three/four 0.1 0.195479 0.276450
+species systematic SD, max independent per cell three/four 0.2 0.152355 0.215463
+species systematic SD, max independent per cell three/four 0.3 impossible
+case total_SD_ppb power(1ppb) null/free_at_zero null/free_at_one [tau=.3,1,3]
+historical 0.434208 0.634242 1.21547 0.515931 2.51078 0.269623 6.98113 0.519762
+historical_scaled 1.085519 0.151442 1.03749 1.00671 1.35965 1.119 2.93901 2.01955
+three_Add 0.314240 0.889207 1.38254 0.123627 3.33571 0.0332493 9.59909 0.0641296
+four_mean 0.242377 0.984838 1.59123 0.00923075 4.24527 0.00136981 12.4178 0.00264041
+four_biased 0.372487 0.765682 1.284 0.311024 2.86485 0.120984 8.11582 0.233361
+rectangle 0.400000 0.705418 1.25 0.405816 2.69258 0.182052 7.56637 0.351094
+equal-prior species/lab BF: 1 for every contrast
+max cell SD for rectangle test 0.154249
+simulation n size power H1 SE 262144 0.05004 0.98466 0.24257
+matched integrated velocity and phase equal independent SD per arm 0.218141
+if log gains .2 ppb per arm, remaining common differential SD 0.123170

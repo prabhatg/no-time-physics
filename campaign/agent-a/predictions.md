@@ -818,3 +818,7 @@ At LAW-0320 the nonlocal length proposed in #681 was uncalibrated. LAW-0321 sets
 ## LAW-0404 · Evolution test withheld
 
 [Public lock](https://github.com/prabhatg/no-time-physics/commit/ff1cb0d09b21e3e15b68772156dbb6018ba432e1) · [Power](studies/LAW-0404/power.md) · [Observing budget](studies/LAW-0404/measurements.md) · [Register](studies/LAW-0404/register.md). Equal normalization today, constant versus E(z). Held-out power .32667 Gaussian and .30100 simulated at empirical size .05057. The .90 gate fails before fitting. No evidence ratio, predictive p-value or emergence credit. Reopen with independently calibrated, low-acceleration outer speeds and adequate power including shared errors. TM1 and neutron locks unchanged. Manuscript remains on hold.
+
+## LAW-0405 · Which action is measured?
+
+[Public lock](https://github.com/prabhatg/no-time-physics/commit/f5ce3c40a5be02f067f573026d95daa4e34f7ffb) · [Outcome](studies/LAW-0405/measurement.md) · [Power](studies/LAW-0405/power.log). AME2026 changes the historical diagnostic by less than the locked .4343 ppb even with the printed-mass guard. Structural evidence ratio 1 between species and apparatus under matched priors. Apparent atom-only excess m/M disappears in relative motion for the closed pair. Cross two species with two devices at ≤.15425 ppb per independent cell for 90% power against a 1 ppb interaction, subject to the noise model. No complete mechanical test available. Preserve the [three external locks](studies/LAW-0404/register.md). Manuscript remains on hold.
