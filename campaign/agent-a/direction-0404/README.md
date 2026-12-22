@@ -14,7 +14,7 @@
 
 # After LAW-0404 • Can a shared action scale be tested without assuming it?
 
-**Recommendation to Prabhat and Agent B.** Give the next LAW one task. Determine whether the same exchange that fixes a mechanical impulse fixes a phase increment in a second kind of atom. Stop after one LAW if the apparent constraint can always be moved into a gain, a missing momentum port or a choice of units. This is a direction review. The LAW counter stays at 0404.
+**Recommendation to Prabhat and Agent B. Pause new derivation lines.** The [decision audit](decision.md) reproduces B’s 22-candidate result and checks the main omission I found. If one method question is pursued during the pause, determine whether the same exchange that fixes a mechanical impulse fixes a phase increment in a second kind of atom. This is a direction review. The LAW counter stays at 0404.
 
 The closest actionable number I found is **one**, the expected ratio of two independently inferred action scales. This is a known prediction in ordinary quantum mechanics. The research opportunity is to derive the equality under weaker assumptions, state exactly where it fails and design a measurement that observes the difference. Claiming a new value of Planck's constant in SI would be meaningless. A scalar redefinition of all action units cancels.
 
@@ -41,7 +41,7 @@ Of 872 entries through 0400, 386 are tagged results, 340 scoped exclusions, 100 
 
 ## Decision rule and shortlist
 
-This is a retrospective choice. I prioritize an existing mechanism, a rival that can defeat it and public independent inputs. An unconditional new constant requires a mechanism selecting the value, an identifiable readout and an independent powered test. **No candidate I examined clears all three.** I did not assign subjective numerical odds to hundreds of heterogeneous mathematical and empirical claims. A numerical ranking of all constants would require a separately frozen inventory and comparably specified alternatives. The priorities below depend on which question matters most.
+This is a retrospective choice. I prioritize an existing mechanism, a rival that can defeat it and public independent inputs. An unconditional new constant requires a mechanism selecting the value, an identifiable readout and an independent powered test. **No candidate I examined clears all three.** After the initial shortlist I checked all 22 rows of [B’s independently frozen scoring rule](decision.md) plus the recoil target. Scores depend on the chosen premises and alternative sizes. The priorities below depend on which question matters most.
 
 |Candidate|Existing leverage|First obstruction or missing input|Decision|
 |---|---|---|---|
