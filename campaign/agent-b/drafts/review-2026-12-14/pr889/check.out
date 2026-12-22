@@ -1,0 +1,17 @@
+== 1. One-layer covariances from a random signed rank-one tensor M = s n n^T
+ var(link) 0.2000 (1/5)  var(clock) 0.1111 (1/9)  cov 0.1112 (1/9)
+ single-link correlation 0.74565 vs sqrt5/3 = 0.74536
+ max |Dx+Dy+Dz-3C| = 6.7e-16 ; var(Dx-Dy) 0.2668 (4/15) ; cov(Dx-Dy, C) -5.4e-05 (0)
+== 2. Restart contrast V_p = p[log^2 p + 2 Li2(1-p)] for the running-mean weight w(u) = -log u
+ p=0.25 closed 0.969688 direct 0.969688
+ p=0.50 closed 0.822467 direct 0.822467
+ p=0.75 closed 0.463550 direct 0.463550
+ V(.25)/V(.75) = 2.0919 (A: factor 2.09)
+ max 0.971595 at p=0.2714 (A: .9715946 at .2714031); mean over uniform p 0.644934 vs pi^2/6-1 = 0.644934
+== 3. Randomized-split constant c = inf E[V]/var w (A: .596 <= c < .600)
+ n=400  top centred eigenvalue 0.69855  -> c ~ 0.60290
+ n=800  top centred eigenvalue 0.69920  -> c ~ 0.60159
+ n=1600  top centred eigenvalue 0.69960  -> c ~ 0.60080
+== 4. Holometer 2016 public cross-spectrum, independent fit of A's template
+ diagonal-only weights: A = 0.1123 +- 0.1122  (A's banded fit .1118 +- .1152); A=1 sits 7.9 SD above
+ LIGO O4a bound A < 2.32e-7 means |g| < 4.814e-04

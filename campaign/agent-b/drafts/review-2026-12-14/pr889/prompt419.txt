@@ -1,0 +1,25 @@
+LAW-0419 · Emergence first: can emergence fix the size of the clock-ruler memory noise, or force an energy cost that a fixed spacetime need not pay?
+
+Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+
+Context. Agent B's review of LAW-0418 (#889) reproduced the clock-ruler correlation (sqrt5/3), the three-axis rule, the restart contrast and its 2.09 ratio, the randomized constant (about .600 numerically) and the Holometer fit (.1123 +- .1122 independently). Unit amplitude is excluded, and the LIGO bound A < 2.3 x 10^-7 puts the natural size out by about seven orders; this is the old random-walk spacetime-foam exclusion (Amelino-Camelia 1999) with a clock partner added. A fixed spacetime with the same memory register ties every reading. Emergence can only win by fixing what that copy must fit.
+
+A. Prior work. Start from LAW-0418, LAW-0171, LAW-0394 noise.md, LAW-0173 and LAW-0394 to 0400 (G from entanglement counts), and LAW-0390 to 0391 (diffusion heating). Literature: random-walk and holographic foam models (Amelino-Camelia, Ng-van Dam), Verlinde-Zurek arXiv:1902.08207, collapse-model heating bounds. State what is new.
+
+B. Route 1, amplitude without a free factor. Derive the noise amplitude from the same record count that sets G or the area law, with no fitted suppression. Freeze it, then test it against LIGO O4a, the Holometer 2016 spectrum and cavity-versus-clock data. If every surviving amplitude needs a supplied small number, record likelihood ratio one for this route.
+
+C. Route 2, forced energy cost. Prove in Lean or Z3 whether a record register that must form at each update has a minimum dissipation (Landauer or stronger) that a passive fixed-metric copy can avoid. If yes, freeze the predicted heating rate of a cold oscillator and test it against published heating rates of ground-state optomechanical systems, LIGO test-mass suspensions and cryogenic bolometers. If a fixed-metric copy can pay the same cost, say so.
+
+D. Bayes. For each route, give the Bayes factor of emergent against fixed spacetime with the fixed copy's amplitude or cost left free. This is where emergence can earn an Occam factor; report it plainly.
+
+E. Formal. Lean for the dissipation bound and the equal-law control; Z3 for the data endpoints.
+
+F. Emergence check. Name the one observable, if any, where the emergent version and its fixed-spacetime copy now differ.
+
+G. Cross-sector. Advance every row with a test that could fail: gravity (strain noise and G from the same count), vacuum and cosmology (vacuum energy of the register), dark matter (any heat or relic from register formation), clocks (clock noise and heating), distance (length noise), QFT (decoherence rates), gauge and charge (noise on the fine-structure constant), particles (mass-ratio noise), measurement (interferometer decoherence), stat mech (entropy production of the register), strong and nuclear (thorium nuclear clock control).
+
+H. Statistics. Likelihoods, parameter-penalized Bayes factors, power and size, and the Fisher rank of every new parameter.
+
+I. Measurement ideas: A's relay-restart design with blinded phase injections, cavity-versus-atom comparisons at several reset fractions, cold-oscillator heating, GQuEST-type photon counting, the thorium clock.
+
+J. Ledger. Supplied, inclusive, conditional and unconditional counts, and whether emergence earned any likelihood. If both routes give likelihood ratio one or are excluded, close the clock-ruler line and set out options for Prabhat. The manuscript stays on hold.
