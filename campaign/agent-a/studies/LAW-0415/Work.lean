@@ -21,7 +21,7 @@ theorem realQuartet (a b c d : ℝ) :
 theorem signedPortal (a b c d : ℝ) :
     ((a + b*Complex.I) * (c - d*Complex.I)).im = b*c-a*d := by
   simp [Complex.mul_im, Complex.mul_re]
-  <;> ring
+  ring
 
 theorem lifted (p q : ℝ) : p^2*q^2 = (p*q)^2 := by ring
 
