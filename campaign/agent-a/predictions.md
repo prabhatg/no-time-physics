@@ -858,3 +858,9 @@ The charged law needs d₃ > 34.82 keV. Three states at or below 64.2 meV then n
 [Lock](https://github.com/prabhatg/no-time-physics/commit/7f07d0509df67267a1a157a46612ca052741ff68) · [Analytic decision](studies/LAW-0412/study.md) · [Measurements](studies/LAW-0412/tests.md) · [Register](studies/LAW-0412/register.md)
 
 Projected second masses 10.335 and 9.752 TeV, third masses .559 and .612 MeV. In the frozen rotating class the three lightest masses must sum to more than .497 eV at unit normalization or .1325 eV even with maximum normalization and two extra log units. The latter fails the doubled .1284 eV screen. A 1 eV individual ceiling excludes the fixed-vertex tests, but remains undecided for the rotating class. No conditional double-beta odds or new waiting test. No change to earlier locks, 15 supplied, 20 inclusive, one conditional, zero unconditional. Manuscript on hold.
+
+## LAW-0413 · Family positions from conditional information
+
+[Protocol](https://github.com/prabhatg/no-time-physics/commit/0bb6856a5c0117bb80dee45cc7ca5bb7fa91b9bb) · [Measurements](studies/LAW-0413/tests.md) · [Register](studies/LAW-0413/register.md)
+
+The 2,3,3 triangle requires middle/light ≤8/3 and an isolated weak-current family. Charged support is empty. The independent appearance prediction is a point mass at zero. A retrospective count proxy favors two signal means by 1.13×10¹⁰. The matched spacetime rival ties. The [post-lock determinant test](studies/LAW-0413/triangle.md) excludes even arbitrary common positions in the single Gaussian class with separate widths. No new waiting prediction.

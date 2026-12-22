@@ -992,3 +992,23 @@ Two lepton vertices and a right triplet suffice for a two-dimensional leading co
 |Quantum measurement|Moved. Check whether the fixed-vertex mass floor could hide in a conventional beta endpoint.|Live time|Tritium column|
 |Statistical mechanics|Control. Even favorable orientations and noncommuting histories fail. No thermal abundance inferred.|Reheating history|Thermal volume|
 |Strong and nuclear|Control. Check that no new color multiplet runs. No fresh proton or double-beta prediction survives.|Nuclear exposure|Lattice scale|
+
+## LAW-0413 · Can a measured distance set family couplings?
+
+[Ranking](studies/LAW-0413/ranking.md) · [Freeze](studies/LAW-0413/freeze.md) · [Theorem and parameter ledger](studies/LAW-0413/register.md)
+
+Use the conditional information ruler of 0394, the charged matching table from 0412 and nominal MI=5.13974×10⁸ GeV. The primary adds three normalizations and one phase, the stress adds three independent widths. The placement and purity prescriptions are supplied. There is no accepted new number. Test emergent time and distance first in subsequent work, then their unifying consequence.
+
+|Sector|Movement and falsifiable test|Duration source|Distance source|
+|---|---|---|---|
+|Gravity|Control. A rescaling of all profile lengths and widths cancels. No induced G or new static force.|External clock|No radius in metres|
+|Vacuum and cosmology|Moved. Matching the top alone would put an active partner above 10 keV at tree level. Standard light-neutrino treatment fails.|Expansion history|BAO calibration external|
+|Dark matter|Control. The heavy-light candidate couples actively. No cold sterile population or stabilization predicted.|Thermal history supplied|Free streaming needs cosmology|
+|Clocks|Control. The appearance null survives arbitrary phases and time ordering. No rate follows from the ruler.|External phase standard|Beam baseline supplied|
+|Distance|Deep. All 64 reductions recover two distances. The common triangle fails even with movable vertices under single Gaussian overlaps.|No time in estimator|Internal CMI from triples|
+|QFT|Moved. A universal kinetic Gram would cancel the hierarchy. Independent canonical fields still fail.|Ordinary local evolution|Internal overlap only|
+|Gauge and charge|Moved. A universal current and common exchange force a unit CKM entry. Data forbid it.|Gauge calibration|Matching scale supplied|
+|Particles and masses|Deep. Three separate width choices still require every middle/light ratio ≤8/3.|Mass unit supplied|Family separations from records|
+|Quantum measurement|Moved. A muon beam cannot produce electron flavor. Both published samples reject this.|Detector live time|External near/far geometry|
+|Statistical mechanics|Moved. A thermal placement includes only two shapes. The second has degenerate masses.|No relaxation time derived|Discrete occupation energy|
+|Strong and nuclear|Control. Co-location gives no QQQL suppression. Inherited gauge-only floor clears Super-K.|Exposure supplied|Hadron calibration|
