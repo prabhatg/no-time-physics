@@ -1072,3 +1072,7 @@ Use the same charged inputs, positive branch and one hard heavy mass. Hold out t
 ## LAW-0419 · Cost, equilibrium and support
 
 [Study](studies/LAW-0419/README.md). A cut trit fixes 4 ln 3 ordinary Planck areas conditionally. A square, one draw per crossing, full gain and a shared schedule remain supplied. Distinguish preloaded marks, controlled displacements and measured heat. The one-stream 1 K reset comparison uses the Delić total 2π×20.6 kHz in the 305 kHz mode. The O4a pressure conversion assumes a white force on one free test mass. CUORE supplies refrigerator capacity. Neither estimates universal heating. Temporal gates, spatial support, reservoir and work meters are external.
+
+## LAW-0420 · Matched force and clock response
+
+[Protocol](studies/LAW-0420/protocol.md) and [applied trace](studies/LAW-0420/finite.md). Supply a reciprocal trace vertex, 3+1-dimensional invariant vacuum, physical phase and mass standards, point geometry and separate tensor calibration or two scales. A direct scalar prediction cancels G in SI but needs c, ℏ, the force source and sensor normalization. A shorter-radius upper bound controls ideal spectral tails. A finite-duration implementation needs an additional ultraviolet control, such as a compact-pulse variance limit. Pulse shaping does not remove unknown support or environment stress.
