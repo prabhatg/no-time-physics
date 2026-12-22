@@ -19,7 +19,7 @@ for i in range(4):
   t(x,y+5,label,14)
   color='#ae4328' if v>lim else '#007470'
   line(x+106,y,x+106+v*w,y,color,14)
-  t(x+114+v*w,y+5,(f'{100*v:.2f}%' if x==26 else f'{v:.3f}'),14,'bold',color)
+  t(x+114+(lim if v<lim and (lim-v)*w<55 else v)*w,y+5,(f'{100*v:.2f}%' if x==26 else f'{v:.3f}'),14,'bold',color)
 for x in [132+155,582+5.991*35]:line(x,162,x,340,'#152e48',2)
 t(26,366,'Line = 50% ceiling for circular mixing',14,'bold')
 t(476,366,'Line = 5.991 nominal two-parameter contour',14,'bold')
