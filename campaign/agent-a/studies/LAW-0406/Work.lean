@@ -53,7 +53,7 @@ theorem dimension (i : Fin n) :
   have ht : LinearMap.range (total n) = ⊤ := by
     apply LinearMap.range_eq_top.mpr
     intro t
-    exact ⟨t • Pi.single i 1, by rw [map_smul, total_one]; simp⟩
+    exact ⟨t • (Pi.single i 1 : V n), by rw [map_smul, total_one]; simp⟩
   have hd := LinearMap.finrank_range_add_finrank_ker (total n)
   rw [ht] at hd
   simpa [V, finrank_pi, add_comm] using hd
@@ -141,6 +141,19 @@ theorem smallGap (r d : ℤ) (hd : 0 < d) (h : 2 ≤ |r - d|) :
       _ = _ := by rw [abs_of_pos (show 0 < 2*d by omega)]
   nlinarith
 
+theorem winding (r d C : ℤ) (hd : 0 < d) (h : 2 ≤ |r - d|)
+    (ht : C * |r-d| < |r+d|) : C ≤ d := by
+  have H := smallGap r d hd h
+  by_contra hbad
+  have hle : d + 1 ≤ C := by omega
+  exact (not_le.mpr ht) (H.trans (mul_le_mul_of_nonneg_right hle (abs_nonneg _)))
+
+theorem sharp (t : ℤ) (ht : 0 ≤ t) :
+    |(6*t+7)+(6*t+5)| = ((6*t+5)+1) * |(6*t+7)-(6*t+5)| := by
+  rw [abs_of_pos (show 0 < 6*t+7+(6*t+5) by omega),
+      abs_of_pos (show 0 < 6*t+7-(6*t+5) by omega)]
+  ring
+
 theorem broken (r d : ℤ) (h : 4 * (3*r - 3*d) = 0) : r = d := by omega
 
 theorem matched (p q : ℝ) (h : p = q) (hp : 0 < q) : p / q = 1 :=
@@ -156,5 +169,7 @@ end L406
 #print axioms L406.twoShort
 #print axioms L406.rankCriterion
 #print axioms L406.smallGap
+#print axioms L406.winding
+#print axioms L406.sharp
 #print axioms L406.broken
 #print axioms L406.matched
