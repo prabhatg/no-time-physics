@@ -10,7 +10,7 @@ theorem cone (a : ℝ) (ha : 0 ≤ a) :
     (1+(1-a)/(1+a))*(1+a)=2 := by
   have hn : 1+a ≠ 0 := by linarith
   field_simp
-  <;> ring
+  ring
 
 theorem staticSign (k : ℝ) (hk : 0 < k) : 0 < k-Real.sin k :=
   sub_pos.mpr (Real.sin_lt hk)
@@ -34,8 +34,11 @@ theorem twoScale (a b h : ℝ) (hh : 1 ≤ h)
     (1-1/h)*a ≤ a-b/h^3 ∧ a-b/h^3 ≤ a := by
   have hp : 0 < h := by linarith
   constructor
-  · field_simp
-    <;> nlinarith
+  · have ht : b / h^3 ≤ (h^2*a)/h^3 :=
+      div_le_div_of_nonneg_right hu (by positivity)
+    have he : h^2*a/h^3 = 1/h*a := by field_simp
+    rw [he] at ht
+    linarith
   · exact sub_le_self _ (div_nonneg hb (by positivity))
 
 theorem cancelNewton (d e const q : ℝ) :
@@ -56,6 +59,7 @@ theorem conservation (x t : ℝ) :
 theorem supportAverage {ι : Type} [Fintype ι] (a b : ι → ℝ) :
     (∑ i, ∑ j, a i * b j) = (∑ i, a i)*(∑ j, b j) := by
   simp only [Finset.sum_mul, Finset.mul_sum]
+  exact Finset.sum_comm
 
 theorem instrument (auto cross delay : ℝ) :
     (auto-delay*cross)-(cross-delay*auto)=(1+delay)*(auto-cross) := by ring
