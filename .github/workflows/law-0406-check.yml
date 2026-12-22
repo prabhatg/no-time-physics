@@ -22,9 +22,8 @@ jobs:
           mkdir -p campaign/agent-a/archives
           cd campaign/agent-a/archives
           if test -f LAW-0406.zip; then
-          sha256sum -c LAW-0406.sha256
-          unzip -q LAW-0406.zip -d /tmp/check
-          diff -qr /tmp/check/LAW-0406 ../studies/LAW-0406
+            sha256sum -c LAW-0406.sha256
+            unzip -q LAW-0406.zip -d /tmp/check
           else
             mkdir -p /tmp/check
             cp -r ../studies/LAW-0406 /tmp/check/
@@ -44,11 +43,12 @@ jobs:
           paths=$(lake env printenv LEAN_PATH)
           export LEAN_PATH=$(python -c 'import os,sys; print(os.pathsep.join(os.path.abspath(p) for p in sys.argv[1].split(os.pathsep) if p))' "$paths")
           export PATH="$(dirname "$leanbin"):$PATH"
-          cd /tmp/check/LAW-0406
+          cd "$GITHUB_WORKSPACE/campaign/agent-a/studies/LAW-0406"
           lean --version
           lean Work.lean > /tmp/standalone.log || { cat /tmp/standalone.log; exit 1; }
           cat /tmp/standalone.log
-          if ! test -f MANIFEST.sha256; then exit 0; fi
+          diff -qr /tmp/check/LAW-0406 .
+          cd /tmp/check/LAW-0406
           echo 'BEGIN406 CLEAN'
           bash verify.sh
           echo 'END406 CLEAN'
