@@ -26,6 +26,7 @@ theorem determinant (L Li R Ri U D : Matrix n n ℂ)
     _ = U.det * D.det * (L.det*Li.det) * (Ri.det*R.det) := by ring
     _ = _ := by rw [h1,h2]; ring
 
+omit [DecidableEq n] in
 theorem reverse (L R : Matrix n n ℂ) :
     (Lᴴ * R)ᴴ = Rᴴ * L := by simp
 
@@ -106,7 +107,7 @@ theorem coefficient (x y c : ℝ) (hx : 0 ≤ x) (hy : 0 ≤ y) (h : x+y=1)
         _ ≤ x*y*(1/2) := by
           have t : y ≤ 1/2 := by linarith
           nlinarith [mul_le_mul_of_nonneg_right hxy (sq_nonneg y),
-            mul_le_mul_of_nonneg_left t (mul_nonneg x y)]
+            mul_le_mul_of_nonneg_left t (mul_nonneg hx hy)]
     have l := mul_le_mul_of_nonneg_left v (show 0 ≤ (n:ℝ)+4 by positivity)
     linarith [mul_nonneg p (pow_nonneg hc0 (n+4))]
   · have j : |2*c| ≤ 1 := abs_le.mpr ⟨hl, by linarith⟩
@@ -145,4 +146,31 @@ theorem tighter (q h : ℝ) (a : h ≤ 1) (b : 2*h ≤ q+1) :
 #print axioms tail
 #print axioms finiteTail
 #print axioms tighter
+end L414Triangle
+
+namespace L414Triangle
+theorem fourth (x y c : ℝ) (hy : 0 ≤ y) (h : x+y=1)
+    (hxy : y ≤ x) (hc : 2*c ≤ y) :
+    3 * coeff 4 x y c ≤ 4 * coeff 3 x y c := by
+  have a : y ≤ 2*x^2 := by nlinarith [sq_nonneg (x-1/2)]
+  have b : (2*c)^3 ≤ y^3 := by
+    by_cases h0 : 0 ≤ c
+    · exact pow_le_pow_left₀ (by positivity) hc 3
+    · have hh : 0 ≤ (-2*c)^3 := by
+        have : 0 ≤ -2*c := by linarith
+        positivity
+      linarith [pow_nonneg hy 3]
+  have c1 : 8*c^3 ≤ 2*(x*y)^2 := by
+    linarith [mul_le_mul_of_nonneg_right a (sq_nonneg y)]
+  have c2 : coeff 4 x y c = 4*x*y-2*(x*y)^2-14*c^4 := by
+    unfold coeff
+    rw [show y = 1-x by linarith]
+    ring
+  have c3 : coeff 3 x y c = 3*x*y-6*c^3 := by
+    unfold coeff
+    rw [show y = 1-x by linarith]
+    ring
+  rw [c2,c3]
+  linarith [sq_nonneg (c^2)]
+#print axioms fourth
 end L414Triangle
