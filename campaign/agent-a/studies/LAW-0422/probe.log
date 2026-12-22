@@ -1,0 +1,14 @@
+order 7 straight crossed difference -(6*g**2 - 36*g - 17)/216 -(12*g**2 - 48*g - 11)/216 (g - 1)**2/36
+power ratios 625/2209 2401/2209
+m k p_straight p_cross alpha_cond power_cond 60 20 0.2205363444 0.520824295 0.02954795201 0.998882857
+logLR at k -2.274544015
+N model eta r accept mean success wrong unresolved 6000 0 1 1 0.03037122771 182.2273663 0.970452048 0.02954795201 4.979509169e-27
+N model eta r accept mean success wrong unresolved 6000 1 1 1 0.04940414952 296.4248971 0.998882857 0.001117142993 8.75159041e-66
+N model eta r accept mean success wrong unresolved 6000 0 0.8 0.95 0.01184903027 71.09418163 0.8925426322 0.02717579598 0.08028157179
+N model eta r accept mean success wrong unresolved 6000 1 0.8 0.95 0.01927453407 115.6472044 0.9988828535 0.001117142989 3.471358704e-09
+N model eta r accept mean success wrong unresolved 6000 0 0.8 0.9 0.005558370183 33.3502211 1.894591407e-05 5.768579304e-07 0.9999804772
+N model eta r accept mean success wrong unresolved 6000 1 0.8 0.9 0.0090416678 54.2500068 0.2333406514 0.0002609664105 0.7663983822
+factor cutoff worst_cond_size power 1.1 21 0.03257793096 0.9923342807
+factor cutoff worst_cond_size power 1.5 25 0.03347743047 0.5708538129
+factor cutoff worst_cond_size power 1.96 29 0.02959595013 0.02959595013
+relative gain factor losing identification 1.96
