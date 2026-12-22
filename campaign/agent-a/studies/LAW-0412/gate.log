@@ -1,0 +1,22 @@
+Gram half unsat
+AMGM2 unsat
+AMGM3 unsat
+det floor GeV6 5.859640395730944e-07 L upper 22.3719245
+unit sum unsat
+unit tail ceiling 0.00540224873 required ratio 0.116649922 required sqrt(S) at same spread and length 2.11848307
+required extra tail GeV 2.89243949e+8 sum floor eV 0.497771565
+rotating product test alone rules out 1 eV each False
+combined sum unsat
+combined tail ceiling 0.00588708838 required ratio 0.0174767150 required sqrt(S) at same spread and length 1.31012174
+required extra tail GeV 1.06821588e+8 sum floor eV 0.132595525
+rotating product test alone rules out 1 eV each False
+linear upper r2 r3 GeV 3664757.65 7603.53243 m4 floor eV 1.30975982
+cross upper r2 r3 GeV 3658946.80 10507.0367 m4 floor eV 1.17816814
+JUNO + beta kinematics unsat
+any orientation row 4 sum lower eV unit and enhanced 0.304263007 0.0858287830
+any orientation row 8 sum lower eV unit and enhanced 0.270519226 0.0763100849
+design delta 0.0683 SD90 0.023339 power at .02 eV 0.9616486
+design delta 0.4328 SD90 0.147895 power at .02 eV 1.0
+design delta 0.0642 SD90 0.021938 power at .02 eV 0.9412257
+one-loop condition upper for trajectory ||f|| <= 1.00000000 1.64189577
+one-loop condition upper for trajectory ||f|| <= 3.54500000 19.1812755

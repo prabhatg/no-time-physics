@@ -972,3 +972,23 @@ The 13 charged inputs, linear interpolation in log scale, portal matching, canon
 |Quantum measurement|Moved. Counting three small masses can miscount weak states. Test their active weight.|Detector gate|Source geometry|
 |Statistical mechanics|Control. A fully thermalized extra light species fails the Planck proxy. A colder one need not.|Thermal history|Thermal volume|
 |Strong and nuclear|Control. Recheck the proton threshold only after neutral viability. No new lifetime or double-beta target.|Nuclear exposure|Hadron scale|
+
+## LAW-0412 · Radiative rank and the mass product
+
+[Study](studies/LAW-0412/README.md) · [Freeze](https://github.com/prabhatg/no-time-physics/commit/7f07d0509df67267a1a157a46612ca052741ff68) · [Physical derivation](studies/LAW-0412/physical412.md) · [Theorems](studies/LAW-0412/math412.md) · [Ledger](studies/LAW-0412/register.md)
+
+Two lepton vertices and a right triplet suffice for a two-dimensional leading correction in the empty subspace. The 0410 charged interpolation, scale interval, portal, projected field content, unit normalization and tree matching remain inputs. The rotating extension admits arbitrary histories with summed squared vertex norms at most one and differential transport factor at most three. These bounds are additional hypotheses. Fifteen charged coordinates interpolate thirteen inputs. The tests neither fit a new neutral direction nor earn credit for a new constant.
+
+|Sector|Falsifiable check and movement|Time input|Distance input|
+|---|---|---|---|
+|Gravity|Control. Remove the exact Planck relation but keep x ≤ .022. The charged bound survives.|Energy standard|Portal scale|
+|Vacuum and cosmology|Moved. Even doubling the .0642 eV mass screen fails under combined stress.|Expansion history|BAO ruler|
+|Dark matter|Control. A small right-block singular value could suggest a sterile line. The full spectrum supplies no viable relic.|Decay exposure|Halo column|
+|Clocks|Control. Rescaling every mass standard leaves the determinant test unchanged.|Frequency ratio|None for the invariant|
+|Distance|Control. A common baseline shift cannot alter the mass product at matching.|Phase readout|Reactor baseline|
+|QFT|Deep. Project the general triplet beta function. One loop preserves rank. Two loops can fill both directions.|Local evolution|Renormalization scales|
+|Gauge and charge|Moved. Check the weak multiplicity and scalar phases explicitly. No change in neutron charge.|Gauge calibration|Right-breaking scale|
+|Particles and masses|Deep. Joint determinant bound excludes the frozen radiative origin for every admitted charged fit.|Mass unit|Thresholds|
+|Quantum measurement|Moved. Check whether the fixed-vertex mass floor could hide in a conventional beta endpoint.|Live time|Tritium column|
+|Statistical mechanics|Control. Even favorable orientations and noncommuting histories fail. No thermal abundance inferred.|Reheating history|Thermal volume|
+|Strong and nuclear|Control. Check that no new color multiplet runs. No fresh proton or double-beta prediction survives.|Nuclear exposure|Lattice scale|
