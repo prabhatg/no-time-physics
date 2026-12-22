@@ -834,3 +834,9 @@ At LAW-0320 the nonlocal length proposed in #681 was uncalibrated. LAW-0321 sets
 ## LAW-0408 · Close aligned 421 and retain a conditional 3221 forecast
 
 [Timestamped specification](https://github.com/prabhatg/no-time-physics/commit/c9c586eb089badcd7090af02758ab4d83e0dd76b) · [Score and power](studies/LAW-0408/score.md) · [Updated waiting tests](studies/LAW-0408/register.md). The gauge-only p → e⁺π⁰ median for 3221 with common stiffness is 5.6785×10³⁸ years, central 95% interval [1.5822×10³⁸, 2.4394×10³⁹]. The aligned 421 median 7.0525×10²⁸ fails the Super-K gate. Shared/free BF 1.00025 on 3221, essentially no preference. Hyper-K decade discovery power about .000355 for the surviving spectrum. Preserve all four earlier tests and use only incremental future exposure for the fifth. No full-theory exclusion, no autonomous trigger and no manuscript change.
+
+## LAW-0409 · Paired flavor rule closed
+
+[Public specification](https://github.com/prabhatg/no-time-physics/commit/f904e5e2bbe3f94802bb20b9d3aea8ffdb3fc64a) · [Score](studies/LAW-0409/score.md) · [Register](studies/LAW-0409/register.md)
+
+The suppressed Dirac mass is 104.83 MeV at common matching, with yt/yμ=1013.93. The projected reactor strength X has a stressed ceiling 6.06×10⁻⁷ eV² there against a Daya Bay five-error lower corner 3.958×10⁻⁵. The one-summary log BF free/locked is 174.85. The higher reference also fails. Equal heavy masses fail a separate scale-free test even for free normalization. At fixed unit strength arbitrary rotations still need the geometric mean of the two lightest heavy masses below 5.55×10⁶ GeV. These last two results are exploratory. No new waiting lock. The conditional 3221 proton, direct neutron, crossed recoil, galaxy and TM1 rules remain unchanged. Portfolio 15 supplied, 20 inclusive, 1 conditional and 0 unconditional.

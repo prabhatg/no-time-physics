@@ -908,3 +908,25 @@ The same hypercharge and running-bottom anchors define the common and split cali
 |Quantum measurement|Yes, preserving exposure and dead time|Yes, preserving containment geometry|
 |Statistical mechanics|Yes, preserving preparation and sampling|Yes, preserving the physical threshold prior|
 |Strong and nuclear|Yes, preserving decay times and vetoes|Yes, preserving nuclear and lattice scale setting|
+
+## LAW-0409 · Can the neutral Dirac vertex come from complementary pairs?
+
+[Sector table](studies/LAW-0409/README.md) · [Matching and charged fit](studies/LAW-0409/model.md) · [Formal and analytic bounds](studies/LAW-0409/score.md) · [Previous work](studies/LAW-0409/prior.md) · [Decision](studies/LAW-0409/register.md)
+
+The 13 charged inputs saturate their calibration. A single additional nominal single-top check gives χ²/1=.08456. The single real bidoublet cannot do this with only its linear interaction. The orbit EFT can, but the normalized triplet Wilson coefficients raise a cutoff problem. A controlled continuation to unification remains unproved. The Meloni reference differs in spectrum and matching. Changing κ alone from .5 to 2 gives MI from 1.371 to 1.415 × 10⁸ GeV.
+
+**Emergence audit following LAW-0406.** Both standards could emerge if they reproduce the independently calibrated quantities below. A fundamental model with identical records ties each test.
+
+|Sector|Time to recover|Distance to recover|
+|---|---|---|
+|Gravity|Inertial reference|Planck length|
+|Vacuum and cosmology|Thermal and expansion history|Sound horizon|
+|Dark matter|Stability over cosmic ages|No newly predicted halo scale|
+|Clocks|Energy and frequency reference|Fixed baseline ratios|
+|Distance|Event synchronization|Surveyed detector geometry|
+|QFT|Unitary local evolution|Domain of the orbit action|
+|Gauge and charge|Energy comparison|Inverse matching scales|
+|Particles and masses|Oscillation phase|Independent L/E calibration|
+|Quantum measurement|Live time and efficiency windows|Source and detector separation|
+|Statistical mechanics|Washout rate against expansion|Thermal density standard|
+|Strong and nuclear|Exposure and lifetime|Lattice spacing and nuclear calibration|
