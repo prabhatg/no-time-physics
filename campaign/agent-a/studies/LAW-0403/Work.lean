@@ -20,7 +20,7 @@ theorem cycle_scale (a c h p κ η : ℝ)
     field_simp
   · intro eq
     rw [eq] at ha
-    exact (div_eq_iff hp.ne').mpr (mul_right_cancel₀ he.ne' ha)
+    exact (eq_div_iff hp.ne').mpr (mul_right_cancel₀ he.ne' ha)
 
 theorem fixed_lambda (h Ω l : ℝ) (hl : 0 ≤ l)
     (hf : h^2 * Ω = l^2) : Real.sqrt (h^2 * Ω) = l := by
@@ -67,7 +67,7 @@ theorem probe (m U f : ℝ) (hm : 0 < m) (h : m*f = -m*U) : f = -U := by
   ring
 
 theorem normalised (u z p : ℝ) (hu : 0 < u) (hz : 0 < z) :
-    (u*p)/(u*z) = p/z := by field_simp
+    (u*p)/(u*z) = p/z := by field_simp <;> ring
 
 #print axioms equal_temperature
 #print axioms cycle_scale
