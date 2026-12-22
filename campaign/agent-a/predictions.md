@@ -888,3 +888,7 @@ Equal paths require T=1. Upper bounds for isolated 1, 2 and 3 are .894, .194 and
 ## [LAW-0417](studies/LAW-0417/README.md) · 22 December 2026
 
 The shared exchange with CP predicts real quark mixing and fails. At the specified scale a circular row permits at most .5 on the muon direction against a floor above .5744. The separate neutrino residual leaves a conditional 270° branch near a nominal contour in NO. Double-beta central alternatives in meV are 1.428 or 3.674 in NO and 18.795 or 48.627 in IO under the massless-lightest assumption. No new waiting prediction. Close 0412–0417. Matched clock and metric LR one. Ledger 15 supplied, 20 inclusive, one conditional, zero unconditional.
+
+## LAW-0418 · Clock and optical relay
+
+[Prediction](studies/LAW-0418/model.md) and [pilot](studies/LAW-0418/experiment.md). The common mark fixes the simultaneous cross covariance to A tP T Vp/9 in seconds squared. Orthogonal links sum to three clocks for matched kernels. Quarter and three-quarter split variances differ by a factor of 2.09. The global unit prediction fails conditional optical tests. O4a HL gives A ≤ 2.318×10⁻⁷ at nominal one-sided 95%. No joint observation made. Continuous random splits guarantee at least .596 times the age-weight variance at full bandwidth. A fixed metric with identical registers ties. Independent backaction is open.

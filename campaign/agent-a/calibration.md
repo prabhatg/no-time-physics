@@ -1064,3 +1064,7 @@ Two record partitions, a primary exchange and a supplied coherent map to a hard-
 ## [LAW-0417](studies/LAW-0417/README.md) · 22 December 2026
 
 Use the same charged inputs, positive branch and one hard heavy mass. Hold out the two larger lepton singular values, leaving the smallest free. Free-scale controls spend one extra continuous input. A neutrino-only reflection requires charged-sector breaking. Solar parameters from JUNO, reactor and atmospheric calibration from NuFIT 7.0. A massless lightest state and light exchange are additional conditions. Eight source digests and derived grid scores archived. No common likelihood across overlapping summaries.
+
+## LAW-0418 · Matched split observations
+
+[Protocol](studies/LAW-0418/protocol.md) and [transfer audit](studies/LAW-0418/data.md). Compare retarded beats with surveyed relay latency, common atomic endpoints and measured pulse sensitivity. Supply tP, c, axes, synchronous marks, reference frequencies and preparation conventions. The one-sided round-trip displacement factor is 8 tP L²/15 before the squared age filter. Undo the LVK wave overlap before fitting synchronous cross strain. Free correlated power or unknown instrument history can remove identification. A matched metric copy survives all calibrated channels.
