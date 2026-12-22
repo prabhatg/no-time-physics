@@ -67,7 +67,9 @@ theorem probe (m U f : ℝ) (hm : 0 < m) (h : m*f = -m*U) : f = -U := by
   ring
 
 theorem normalised (u z p : ℝ) (hu : 0 < u) (hz : 0 < z) :
-    (u*p)/(u*z) = p/z := by field_simp <;> ring
+    (u*p)/(u*z) = p/z := by
+  field_simp
+  ring
 
 #print axioms equal_temperature
 #print axioms cycle_scale
