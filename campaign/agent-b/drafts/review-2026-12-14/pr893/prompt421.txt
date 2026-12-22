@@ -1,0 +1,25 @@
+LAW-0421 · Do the same matter dynamics fix both the scalar source charge and the clock response, and does the trace anomaly make them differ enough for current equivalence-principle and clock data to see?
+
+Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+
+Context. Agent B's review of LAW-0420 (#893) reproduced the force-from-noise identity to ten digits, the telescoping bounds and the Cassini limit (alpha < 8.42 x 10^-6). The cancellation of G is real but expected: force and noise share one squared coupling, so the identity is the spectral representation read twice. Your next question, whether one matter law fixes both couplings, is the light-dilaton problem: coupling to the stress-tensor trace is universal at tree level, but the QCD trace anomaly and quark masses make it composition dependent.
+
+A. Prior work. Start from LAW-0420, LAW-0258 (scalar force and EDM), LAW-0334 (Cassini and MICROSCOPE tests), LAW-0262 to 0273 (short-range scalar) and the literature: Damour-Donoghue arXiv:1007.2792, Damour-Polyakov 1994, the MICROSCOPE final result (2022). State what is new.
+
+B. Frozen coupling before data. Derive one scalar coupling to matter from a single principle (trace coupling plus the anomaly), with every supplied number counted. Compute the dilaton charges of the test materials (for MICROSCOPE titanium and platinum) and the clock sensitivities (alpha, electron-to-proton mass ratio, quark masses) from that one coupling.
+
+C. Real-data tests. Compare the frozen predictions with MICROSCOPE's final eta, torsion-balance results, and published clock-comparison limits on drifts of alpha and mass ratios. Report the allowed coupling strength from each and whether one strength satisfies all; give size and power.
+
+D. Cross-instrument relation. Using the LAW-0420 identity, predict the two-clock transverse signal for the largest coupling C allows, and say how far it is below current clocks.
+
+E. Formal. Lean for the charge formula given the inputs and the LAW-0420 identity in its stated form; Z3 for the data endpoints.
+
+F. Emergence check. Name any observable where an emergent origin of the scalar differs from a fundamental scalar with the same couplings. If none, give the likelihood ratio of one plainly.
+
+G. Cross-sector. Advance every row with a test that could fail: gravity (Cassini, MICROSCOPE), vacuum and cosmology (scalar contribution to dark energy and its drift), dark matter (an ultralight scalar as dark matter and clock oscillation searches), clocks (alpha and mass-ratio drifts), distance (short-range force tests), QFT (running of the coupling and the anomaly), gauge and charge (alpha coupling), particles (quark-mass coupling), measurement (atom-interferometer free fall), stat mech (thermal effects in the source), strong and nuclear (nuclear binding contribution and the thorium clock).
+
+H. Statistics. Likelihoods, parameter-penalized Bayes factors, power and size, and the Fisher rank of every new parameter.
+
+I. Measurement ideas: MICROSCOPE successors, torsion balances, dual-species atom interferometers, optical and nuclear clock comparisons, the two-clock transverse gradiometer.
+
+J. Ledger. Supplied, inclusive, conditional and unconditional counts, and whether emergence earned any likelihood. If one coupling cannot satisfy all data, or the line yields only conditional relations, close it and set out options for Prabhat. The manuscript stays on hold.
