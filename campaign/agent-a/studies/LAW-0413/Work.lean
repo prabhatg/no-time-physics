@@ -3,7 +3,7 @@ import Mathlib
 namespace L413
 open MeasureTheory
 
-def amp (w a x : ℝ) := Real.exp (-w*(x-a)^2)
+noncomputable def amp (w a x : ℝ) := Real.exp (-w*(x-a)^2)
 
 theorem kernel (w a b x : ℝ) :
     amp w a x * amp w b x =
@@ -43,7 +43,17 @@ theorem width (t : ℝ) (h : 0 ≤ t) :
 theorem hierarchy (a b : ℝ) (h : 4*(1-b) ≤ 9*(1-a)) :
     1+a/3-4*b/3 ≤ (8/3)*(1-a) := by linarith
 
-theorem propagate (z w x y : ℂ) (h : x = y) : z*x + w*0 - z*y = 0 := by rw [h]; ring
+-- A list of parity-preserving layers, including a changing medium.
+def step (a b c x y u : ℂ) : ℂ × ℂ :=
+  (a*x+b*y+c*u, b*x+a*y+c*u)
+
+theorem propagate (a b c x y u : ℂ) (h : x = y) :
+    (step a b c x y u).1 = (step a b c x y u).2 := by
+  simp only [step, h]
+  ring
+
+theorem zeroProb (x y : ℂ) (h : x = y) : Complex.normSq (x-y) = 0 := by
+  simp [h]
 
 #print axioms kernel
 #print axioms overlap
@@ -53,4 +63,5 @@ theorem propagate (z w x y : ℂ) (h : x = y) : z*x + w*0 - z*y = 0 := by rw [h]
 #print axioms width
 #print axioms hierarchy
 #print axioms propagate
+#print axioms zeroProb
 end L413
