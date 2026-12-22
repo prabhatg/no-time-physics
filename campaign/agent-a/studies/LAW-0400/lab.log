@@ -1,0 +1,19 @@
+common rescale unsat
+differential counterfeit sat
+interior four-step recurrence verified
+injected, recovered time, inverse length 0.000000 0.000000 0.000000
+injected, recovered time, inverse length 0.050000 0.050000 0.050000
+pairs ref noise x, SEt SEx SEcommon 95halfwidth P(.05) d90 200 0.003 1.0 0.0108628 0.0402244 0.0105886 0.0207532 0.9922637 0.0376660
+covariance 0.00011800 0.00001800 0.00161800
+95halfwidth time minus inverse length 0.0808114
+mean t,x ln Zcommon/Z0 ln Zsplit/Z0 0.000 0.000 -2.712752 -4.066087
+mean t,x ln Zcommon/Z0 ln Zsplit/Z0 0.050 0.050 8.436252 7.082821
+mean t,x ln Zcommon/Z0 ln Zsplit/Z0 0.050 0.000 7.163182 6.545141
+log ratio 95 halfwidth at +u 0.00103766
+pairs ref noise x, SEt SEx SEcommon 95halfwidth P(.05) d90 50 0.003 1.0 0.0204450 0.0801124 0.0198613 0.0389274 0.6091775 0.0706513
+pairs ref noise x, SEt SEx SEcommon 95halfwidth P(.05) d90 200 0.01 1.0 0.0173205 0.0424264 0.0171499 0.0336131 0.7452168 0.0610061
+pairs ref noise x, SEt SEx SEcommon 95halfwidth P(.05) d90 200 0.003 2.0 0.0204450 0.0801124 0.0198613 0.0389274 0.6091775 0.0706513
+nominal derivative d loggap / d signal
+Omega 0.30 time(dlogOmega/dy) -0.724832 R 1.803949 space(dlogz/dlogR) 1.012454
+Omega 0.50 time(dlogOmega/dy) -0.724832 R 3.689453 space(dlogz/dlogR) 0.535431
+exploratory power differential=.05 between channels 0.2282008 n90 1430
