@@ -1,0 +1,19 @@
+unit phase unsat
+bare order reversal with inert phase sat
+common phase unsat
+mixed trace exceptions unsat
+vector rephasing real, determinant factorized
+domain, det mass, weak test 1 6 -1728*I/5
+domain, det mass, weak test -1 6 1728*I/5
+row bound 1.15929295e-13 p 0.02227098, size .05 power 0.05
+width 1 BF zero/free 42.285521
+width 0.01 BF zero/free 0.42285521
+width 0.003 BF zero/free 0.12984379
+LR max/zero 1.000000000379 sigma90 at ceiling 3.576392e-14
+CKM phase pull 49.5217 log10 LR vs fitted -532.5325
+uniform delta BF zero/free -530.4951 log10
+Planck linear quadratic 2.1107776e-10 4.4553823e-20
+fixed slope theta ceiling, linear c, worst imaginary entry c at y=4e-6 1.216216e-10 0.5761934 2.304774e-06
+fixed slope theta ceiling, linear c, worst imaginary entry c at y=4e-6 3.6e-11 0.1705533 6.82213e-07
+SWAP pairs 258 threshold 185 size 0.047952 power 0.900907
+cubic product exceptional set unsat
