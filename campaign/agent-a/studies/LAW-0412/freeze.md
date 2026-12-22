@@ -1,0 +1,17 @@
+# LAW-0412 · Can existing interactions fill both missing Majorana directions?
+
+22 December 2026, timestamp by the first GitHub commit of this file. LAW-0411 and the published data are known. No new fit or candidate spectrum computed before this lock. The determinant and two-loop objections were identified in advance. Expect exclusion.
+
+## One test, no new adjustable family tensor
+
+Keep LAW-0411's canonical six Weyl fields, zero left mass, charged matching at MI, 13 five-error cuts, x=MU/(2.435×10¹⁸ GeV), 10⁷≤MI≤1.3×10⁹, 1.3×10¹⁶≤MU≤5.2×10¹⁶ GeV, x≤.022, .5≤gR≤.7, common scalar thresholds and real index 80. Start with rank one in the right-triplet Yukawa at MU. Use the one-complex-bidoublet 3221 interval with no left triplet or new propagating field. Extract the leading rank-changing projection from general Yukawa running (hep-ph/0211440, Eq. 35). Check the weak-index contraction independently. Compare 2006.13584 and 2012.11567. A singlet RGE may not be used as the unbroken theory.
+
+Write J=yyᵀ/(y†y), Y₁=H, Y₂=−3(A+yyᵀ) before the real portal rotation, Pab=Yₐ†Y_b. In downward log time test the crossed term −4 Σ Pabᵀ J Pba/(16π²)². Retain only the physical rank-changing part when claiming a loop order. Tangent renormalization is a congruence. If this projection is wrong, retain the forecast as failed, document the correction and label any changed model exploratory.
+
+Primary leading-log benchmark uses fixed vertices, log(MU/MI), original orientation and r₁=MI/gR after normalization. Compute the projection in the two-dimensional null space, and contrast exact integration of the crossed term alone with linear order, one vertex only, a commuting null and a deliberately misaligned control. No use of a tiny higher-order singular value as a controlled prediction. Evaluate both 0410 witnesses (rows 4,8) at nominal scales and gR=.57. Do not optimize the charged data again.
+
+## What could change the verdict?
+
+Use the exact full-block determinant, the charged box and singular-value bounds to attack **all** orientations. Include a rotating-vertex extension with Σ||Yₐ||²≤1 at every scale, two-leg congruence condition amplification exp(2∫ spectral spread of Hermitian generator)≤3 and the same crossed flow. These are supplied bounds, not consequences of perturbativity. Stress r₁ up to √(4π) MI/gR, an additional two log units of the same norm budget, and separately the mass ceiling doubled or each mass ≤1 eV. Report a necessary size for effects outside the envelope. No new flavor spurion, unrelated threshold, cancellation with a left mass, or arbitrarily long running.
+
+Require three mostly active light masses, sterile operator norm ≤.10 and sum <.0642 eV under the same conditional ΛCDM screen. Demand both JUNO splittings within the 0411 cuts, perturbativity, charged matching and the earlier Super-K test. Short-circuit on a proved failure. If viable, use 0411's conditional double-beta protocol, equal weights on the two charged rows, free observable uniform on [0,.0642] eV, both nuclear proxies and 10:1 rule. No score for empty support. The 15 charged coordinates, unit leading normalization, matching convention and flow envelope remain inputs. A surviving numerical example would need explicit running, thresholds and UV stability before credit. If excluded close this attempt, keep prior locks and the manuscript hold. Record all eleven sectors and time and distance separately.
