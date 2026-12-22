@@ -896,3 +896,7 @@ The shared exchange with CP predicts real quark mixing and fails. At the specifi
 ## LAW-0419 · Does an update force dissipation?
 
 [Area](studies/LAW-0419/area.md) · [Work](studies/LAW-0419/cost.md) · [Causal limit](studies/LAW-0419/locality.md). Saturated trits predict A=1.397529, which fails the synchronous fresh optical tests. A reversible witness survives. The reciprocal equilibrium alternative gives opposite delayed phases at identical zero symmetric overlap. A local white vacuum limits equal split-clock correlations to .00580 at R=4cT for point stations. The sign and bound are conditional. The matching fundamental mediator ties exactly. Close the identification claim. No new hardware data.
+
+## LAW-0420 · Two-scale transverse response
+
+[Study](studies/LAW-0420/README.md) · [Evidence](studies/LAW-0420/evidence.md). For a common positive scalar spectrum at s=r, the normalized near-minus-scaled-far difference lies between 1−1/√2 and 1 times the radial drop. A normalized unit-range pole predicts .22229456. All eight synthetic differences matched within .0001 after correction of the box weight. Conserved switching changes the active observable. A calibrated compact variance can bound lag truncation but the current costs are prohibitive. Cassini supplies a separate conditional long-range check. A fundamental spacetime with the same instrument ties.
