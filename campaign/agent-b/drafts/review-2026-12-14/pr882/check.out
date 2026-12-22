@@ -1,0 +1,16 @@
+== 1. Kantorovich step: (v'Qv)(v'Q^-1 v) <= (1+L)^2/(4L), Q=I+b'b, L=1+||b||^2
+ max 4Le/(L-1)^2 = 1.000000 (<=1)
+== 2. e_k from my own CKM (standard parametrisation) and the implied minimum ||b||
+ pair 12 isolated row 3: e=86.6891  min||b||=18.6481
+ pair 23 isolated row 1: e=33.2814  min||b||=11.5809
+ pair 31 isolated row 2: e=122.5770  min||b||=22.1654
+ (A: 18.648, 11.580, 22.165 central)
+== 3. Attainment: min over r of s(s k0-1)/r^2, s=h+r^2, equals the Kantorovich L
+ row 3: constructive 1+||b||^2=348.753340  bound L=348.753340
+ row 1: constructive 1+||b||^2=135.118089  bound L=135.118089
+ row 2: constructive 1+||b||^2=492.305797  bound L=492.305797
+== 4. Row-deficit ratio for one heavy singlet, pair 12 (leading order, A: ~0.00781)
+ D1/D2 = |H13|^2/|H23|^2 = 0.007813
+ if first-row deficit = 5.0e-04 then second-row deficit = 0.064
+ if first-row deficit = 1.0e-03 then second-row deficit = 0.128
+ if first-row deficit = 1.5e-03 then second-row deficit = 0.192
