@@ -23,11 +23,11 @@ theorem stationary (M d x n : ℝ) (h : M ≠ 0) (s : M*n+d*x=0) :
     nlinarith
   rw [p]
   field_simp
-  <;> ring
+  ring
 
 theorem schur (d M : ℝ) (h : M ≠ 0) : d*(1/M)*d = d^2/M := by
   field_simp
-  <;> ring
+  ring
 
 theorem project (a b p q : ℝ) (ha : 0 ≤ a) (hb : 0 ≤ b)
     (hp : 0 ≤ p) (hq : 0 ≤ q) (hs : p+q ≤ 1) :
