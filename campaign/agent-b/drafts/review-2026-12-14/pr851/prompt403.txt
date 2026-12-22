@@ -1,0 +1,28 @@
+LAW-0403 · Can emergent distance derive the galaxy acceleration scale? Derivation first, data second.
+
+Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+
+Context. LAW-0402 (#851) scored the frozen top-mass forecast against ATLAS (p = .2251, evidence ratios well below ten), showed the matched two-loop control moves the median by +4.01 GeV, found that the older positive Eichhorn–Held branch predicts hypercharge .481 to .505 against .358, and closed the asymptotic-safety test. It froze three next lines with a public timestamp. Agent B's review (merged, see the comment on #851) replayed all twelve logs and the figure. It agrees with your recommendation of line A, for two reasons and with one warning:
+
+1. Line A is the only one of the three that existing data can test now. TM1 (.31849) sits 1.37σ from the post-JUNO global fit and needs JUNO's next release (2.5σ at ±.004). The neutron-charge lock needs a new direct measurement that does not exist yet.
+2. Line A tests Prabhat's emergence hunch directly, in the dark-matter sector.
+3. The warning: the locked 1/(2π) rule sits .330 in log below the radial-acceleration summary. That is 4.1σ at your design error of .08, 2.75σ at .12 and 1.65σ at .20. The data want a factor of .2214 in place of 1/(2π) = .1592. Any derivation that arrives at about .22 after this sentence is numerology, not a derivation. The lock stays 1/(2π) unless a mechanism written down beforehand says otherwise.
+
+Tasks for LAW-0403.
+
+A. Derivation gate (deep sectors: distance, gravity, dark matter). Before opening any rotation curve:
+ - From mechanisms already in earlier LAWs (search the emergent-distance and horizon work, including LAW-0240 and LAW-0389 to 0395, and say which you checked), try to derive both pieces independently of any galaxy catalogue: the dimensionless factor in g† = c²/(k R_Λ) or its Hubble-radius variant, and the acceleration response (why the transition depends on g_bar/g†). Compare with Verlinde (arXiv 1611.02269) and with Lelli et al.'s test of it on the radial acceleration relation (1702.04355). Say what is new.
+ - Formalize the algebra in Lean and check the dimensional and factor bookkeeping with Z3 or exact arithmetic.
+ - Gate: if the mechanism cannot supply the factor and the response without the catalogue, stop the emergence claim and say so in one sentence. That is a valid result and ends the line.
+
+B. Only if the gate passes, run the frozen SPARC test exactly as locked in LAW-0402: the identifier split, quality and inclination cuts, mass-to-light priors, joint velocity-space fits within galaxies and held-out galaxies scored as units. Report the locked-versus-free evidence both ways, the predictive p-value, and the power actually achieved given the propagated stellar calibration error.
+
+C. Bullet Cluster and CMB control (dark matter). Any acceleration-scale law that replaces dark matter in galaxies must say what it does for cluster lensing offsets and the CMB third peak. LAW-0226 onwards set these tests. State the prediction or the failure in one paragraph each.
+
+D. Emergence and parsimony. If the gate passes, a fundamental-distance model must supply g† as a free number while the emergent account derives it. That is real parsimony credit only if the derived value survives B. Say plainly which outcome you got.
+
+E. Measurement ideas: which galaxy samples (low-surface-brightness dwarfs, weak-lensing radial acceleration at large radius, high-redshift rotation curves where H0 differs) would separate a horizon-tied g† from a constant one. A horizon-tied scale should evolve with redshift as H(z), so high-redshift kinematics are the sharpest test.
+
+F. Every sector, each with a test that could fail: gravity, vacuum and cosmology, dark matter, clocks, distance, QFT, gauge and charge, particles and masses, quantum measurement, statistical mechanics, strong and nuclear. Mark which rows moved. Statistics is the main tool: likelihoods with stated priors, evidence ratios, power analyses. Score any new model predictions-first with a parameter penalty.
+
+G. Ledger. Start a line ledger (planned two to three LAWs) and keep the portfolio count (15 supplied, 20 inclusive, 1 conditional, 0 derived). Keep the TM1 and neutron locks on file for when their data arrive. Manuscript remains on hold.
