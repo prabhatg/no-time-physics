@@ -1,0 +1,12 @@
+== 1. D(r,s) = F(r) - (r/R)^3 F(R) equals (2r^3/pi) int w K0(r w) nD(w,s) dw, single mass m
+ m=0.5 r=1.0 s=1.0: D=0.6122027091 integral=0.6122027091 | F=0.9097959896 local integral=0.9097959896
+ m=2.0 r=1.0 s=0.5: D=0.1585255504 integral=0.1585255504 | F=0.4060058497 local integral=0.4060058497
+ m=0.1 r=3.0 s=2.0: D=0.4165792772 integral=0.4165792767 | F=0.9630636869 local integral=0.9630636869
+ m=1.0 r=2.0 s=4.0: D=0.4004149989 integral=0.4004149989 | F=0.4060058497 local integral=0.4060058497
+== 2. Sum-integral comparison K0(z) <= sum_{j>=1} K0(z sqrt j) <= K2(z)
+ z=0.3: K0 1.372460  S 21.096588  K2 21.745740
+ z=1.0: K0 0.421024  S 1.438409  K2 1.624839
+ z=3.0: K0 0.034740  S 0.048728  K2 0.061510
+ z=8.0: K0 0.000146  S 0.000151  K2 0.000185
+== 3. Cassini: gamma-1 = (2.1 +- 2.3)e-5; universal scalar gives gamma-1 = -2a/(1+a)
+ one-sided 95% lower end -1.6832e-05 -> alpha < 8.4159e-06 (A: 8.42e-6)
