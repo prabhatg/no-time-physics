@@ -1088,3 +1088,7 @@ Use the same charged inputs, positive branch and one hard heavy mass. Hold out t
 ## LAW-0423 · Fresh inputs and a finite latch
 
 [Plan](studies/LAW-0423/protocol.md) · [Benchmarks](studies/LAW-0423/evidence.md). Retain 17 perfect rounds in 24. Distinguish a path-independent per-history cap, an expected total population, and an interleaved random energy audit. Signal probabilities .01, .05, .10 with 6000 attempts, abort on any audit failure and no retries of aborted campaigns. Independent switch, protected timing, complementary qubit measurement and trusted records are explicit. Acoustic reset and Delft summaries are contextual comparisons only.
+
+## LAW-0424 · Finite microwave band
+
+[Plan](studies/LAW-0424/protocol.md) · [Extension](studies/LAW-0424/extension.md) · [Data](studies/LAW-0424/sources.md). Measured 100 and 200 mm through S matrices at 201 frequencies, .50 to 2.50 GHz by .01 GHz. Padded by .90 in amplitude. Model shunt .3 pF, normalized conductance .01 and 5 ps each arm. Gaussian .01 quadrature SD on the difference and .005 RMS bias are assumed acceptance targets. Hidden choices committed before seed disclosure. No measured junction or switch, no hardware validation.

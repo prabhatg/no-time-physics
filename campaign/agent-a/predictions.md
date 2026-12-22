@@ -912,3 +912,7 @@ The shared exchange with CP predicts real quark mixing and fails. At the specifi
 ## LAW-0423 · Adaptive source and conditional test
 
 [Study](studies/LAW-0423/README.md) · [Bounds](studies/LAW-0423/mechanism.md) · [Audit](studies/LAW-0423/audit.md). At expected population .0001, the worst adaptive 17/24 rejection probability is .050604318313 versus .039629559006 under the same conditional cap. Random energy tests at .05 signal fraction give .04283407667 for the trusted meter. Exterior signs can hide changed guessing at identical mean energy. No origin-specific prediction. The mixed audit with replacement states is exploratory.
+
+## LAW-0424 · Microwave wiring and its failure controls
+
+[Study](studies/LAW-0424/README.md) · [Lab](studies/LAW-0424/lab.md). Paired loaded junctions give switched RMS separations .07444 and .05960. A 2 ps one-arm mismatch breaks exact passive equality. Ideal-node templates applied to loaded devices give power below 2 × 10⁻¹⁰. All 128 masked software calls passed within the original model. No advantage for either spacetime origin. Test a calibrated delay switch before constructing the full device.
