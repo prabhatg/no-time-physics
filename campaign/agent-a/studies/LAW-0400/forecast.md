@@ -1,0 +1,9 @@
+# LAW-0400 · decision sheet
+
+This is a secondary analysis. The published central values, B's review on #844 and prior uses in 0097–98 are known. Freeze the score before running it. Expect a pure frame tie, no significant differential free fall and no model-independent ξ bound. The [separate lab plan](lab-forecast.md) is a forecast.
+
+Keep the signed native MICROSCOPE Ti/Pt, terrestrial Eöt-Wash Be/Ti, and corrected INPOP17a Earth/Moon solar differential parameter. Treat summaries as independent Gaussian estimates with statistical and systematic errors in quadrature. Do not stack additional reductions of the same data. Compare exact zero with one independent shift per row, each normal with mean zero and rms 10⁻¹³. Show sensitivity at 10⁻¹⁵ and 10⁻¹². Report normalized marginal likelihood ratios, two-sided 95% intervals, simultaneous Bonferroni intervals, joint chi-square against zero, per-channel power for a two-sided size .05 test (target .9) and sensitivity to a tenfold larger signal. Joint p<.05 or a simultaneous interval excluding zero triggers investigation. Bayes factor above ten flags prior-specific preference. No inference of frame ontology.
+
+As a shape control only, give the first two rows means A and (.007601/.002984)A based on the long-range counterfactual of 0098. Same prior on A. Bracket the ratio by extreme nuclear response combinations. Keep LLR separate. Test the absolute unscreened template too. Report bounds conditional on known nonzero material and source response and test the zero-gradient counterexample.
+
+For the archive audit keep #810's original rows intact. Count new claim rows separately from sectors, tests and predictions. Require a specific potential failure with an external comparator in each historical sector. No new ion fits or synthetic laboratory data will be counted as independent observations.
