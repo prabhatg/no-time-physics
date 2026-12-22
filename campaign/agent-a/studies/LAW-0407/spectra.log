@@ -1,0 +1,27 @@
+labels (both chiralities), real index, complex irrep dimension, C2, absolute weights, center exponent
+00000 0 1 0 0 0 0 0 0 0
+00001 4 16 45/8 1/2 1/2 1/2 1/2 1/2 1
+00002 70 126 25/2 1 1 1 1 1 2
+00010 4 16 45/8 1/2 1/2 1/2 1/2 1/2 3
+00011 56 210 12 1 1 1 1 0 0
+00020 70 126 25/2 1 1 1 1 1 2
+00100 28 120 21/2 1 1 1 0 0 2
+01000 8 45 8 1 1 0 0 0 0
+10000 1 10 9/2 1 0 0 0 0 2
+10001 68 144 85/8 3/2 1/2 1/2 1/2 1/2 3
+10010 68 144 85/8 3/2 1/2 1/2 1/2 1/2 1
+11000 96 320 27/2 2 1 0 0 0 2
+20000 12 54 10 2 0 0 0 0 0
+30000 77 210 33/2 3 0 0 0 0 2
+including trivial 14
+ordinary n 1 dimension 16 real cost 4 z 1
+ordinary n 2 dimension 126 real cost 70 z 2
+ordinary n 3 dimension 672 real cost 616 z 3
+ordinary n 4 dimension 2772 real cost 3696 z 0
+through 3704 46 root lattice with l1 >= 10 [((0, 0, 0, 0, 4), 3696), ((0, 0, 0, 4, 0), 3696)]
+d r 1 1 VEV 4 chi real index 3696 unbroken dimension 12
+d r 3 1 VEV 4 chi real index 540596056 unbroken dimension 12
+d r 1 -5 VEV 4 chi real index 27494026560 unbroken dimension 12
+d r 5 7 VEV 4 chi real index 6780239737656 unbroken dimension 12
+d r 11 13 VEV 4 chi real index 14267842175747160 unbroken dimension 12
+shared sign candidates l1 >=5 [((0, 0, 0, 0, 2), 70), ((0, 0, 0, 2, 0), 70)]
