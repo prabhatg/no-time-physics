@@ -1,0 +1,52 @@
+https://github.com/prabhatg/no-time-physics/actions/runs/51066174432
+Commit f42db19a9ba085c2e70d006debe1418149230111
+Archive SHA-256 21f3f3428889403f6d42027bf70429e499e4450c56ed47fe027b96e0888c2462  LAW-0409.zip
+GitHub Actions clean replay
+BEGIN409 CLEAN
+Python 3.12.3
+4.15.4 0.8.0 1.14.0
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Lean passed with 8 declarations
+ran coeff408
+ran flavor408
+ran history
+ran bound409
+ran gate
+ran test
+ran audit409
+ran bounds
+ran rival
+matched coeff408.log
+matched flavor408.log
+matched history.log
+matched bound409.log
+matched gate.log
+matched test.log
+matched audit409.log
+matched bounds.log
+matched rival.log
+matched results.svg
+END409 CLEAN
+
+Local replay --skip-lean
+Python 3.12.16
+4.15.4 0.8.0 1.14.0
+ran coeff408
+ran flavor408
+ran history
+ran bound409
+ran gate
+ran test
+ran audit409
+ran bounds
+ran rival
+matched coeff408.log
+matched flavor408.log
+matched history.log
+matched bound409.log
+matched gate.log
+matched test.log
+matched audit409.log
+matched bounds.log
+matched rival.log
+matched results.svg
