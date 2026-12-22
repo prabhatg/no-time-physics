@@ -1,0 +1,5 @@
+== 1. Independent source, e = 1e-4 every round: per-round perfect prob 0.509999
+ P(>=17 of 24) = 3.96296% (A: 3.963%)
+== 2. Adaptive source: maximise P(>=17) with expected mean excitation <= 1e-4 (Lagrangian DP)
+ Lagrange multiplier 107.4825, mean excitation 1.000e-04, P(>=17) = 5.05276% (A: 5.06043%)
+ mean excitation where adaptive false rejection reaches 5%: 9.4729e-05 (A: ~9.403e-5)
