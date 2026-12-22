@@ -1,0 +1,16 @@
+box 0 minimum slack 9.7259514e-05 D-only defect floor x1e-9 46155 q floor x1e-6 117267
+box 5 minimum slack 7.6895281e-05 D-only defect floor x1e-9 36233 q floor x1e-6 101113
+box 10 minimum slack 5.4685373e-05 D-only defect floor x1e-9 25565 q floor x1e-6 85304
+box 15 minimum slack 3.0262578e-05 D-only defect floor x1e-9 14024 q floor x1e-6 69490
+box 20 minimum slack -1.7982998e-06 D-only defect floor x1e-9 0 q floor x1e-6 53091
+central M 1e+07 margin 0.000124889 defect x1e-9 59396 q x1e-6 118364
+central M 5.139744e+08 margin 0.000113603 defect x1e-9 53994 q x1e-6 119402
+central M 1e+09 margin 0.000111706 defect x1e-9 53087 q x1e-6 119599
+central M 1e+12 margin 9.82879e-05 defect x1e-9 46668 q x1e-6 121635
+bad trace sat
+correct trace unsat
+small root unique unsat
+Goldstone factor unsat
+sum bound unsat
+index unsat
+charge unsat

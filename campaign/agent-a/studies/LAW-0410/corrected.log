@@ -1,0 +1,37 @@
+b and B (L R X 3)
+-3 -7/3 11/2 -7
+8 3 3/2 12
+3 80/3 27/2 12
+9/2 81/2 61/2 4
+9/2 9/2 1/2 -26
+scalar U and I traces [72. 68. 63. 75.] [5.4 1.  0. ]
+0408 Meloni replay 1.476501e+10 5.271353e+15 44.21033 0.02261915
+k MI MU inverse alpha xportal xdata logSD pull 0.5 5.08555e+08 2.8348447e+16 44.410412 0.022517242 0.011642073 0.014149166 0.012727611 15.323393
+k MI MU inverse alpha xportal xdata logSD pull 1 5.1397436e+08 2.6796192e+16 45.72647 0.021869171 0.011004596 0.014147384 0.012729881 19.734411
+k MI MU inverse alpha xportal xdata logSD pull 2 5.1944562e+08 2.5328951e+16 47.042528 0.021257361 0.010402033 0.014145602 0.01273215 24.143799
+8192 log Z fixed free BF fixed/free ESS -3.399531 -2.080237 0.2673239 10.50357
+16384 log Z fixed free BF fixed/free ESS -3.546856 -2.080237 0.2307042 19.01064
+95% predictive quantiles of log residual, 2-sided tail at 0 -0.4066148 -0.09860389 0.00120857
+ratio, power+ 1 0.05 power- 0.05
+ratio, power+ 1.1 0.234012 power- 0.225247
+ratio, power+ 1.25 0.812782 power- 0.805704
+ratio, power+ 1.5 0.999352 power- 0.999362
+ratio, power+ 2 1.0 power- 1.0
+90% factor up and down 1.289532 1.291611
+aligned proton below SK 0.0
+MI 4.336821e+08 5.13976e+08 6.109698e+08
+MU 2.294974e+16 2.67994e+16 3.119043e+16
+inv 44.47634 45.72544 46.97882
+x 0.009424944 0.01100592 0.01280921
+x inferred 0.01411815 0.01414738 0.01417581
+aligned tau 6.528464e+36 2.273663e+37 9.720849e+37
+tilt in standard errors 0.14459 0.50463 3.5211
+fixed/free, two-sided p, ESS 0.2046428 0.001065059 1249.343
+fixed/free, two-sided p, ESS 0.204503 0.00106492 1248.289
+fixed/free, two-sided p, ESS 0.2044807 0.001064337 1243.715
+fixed/free, two-sided p, ESS 0.2044765 0.001065377 1255.661
+mean and replicate SD 0.204526 0.00106492 7.88963e-05 4.34899e-07
+free/fixed 4.88936
+grid M 1e+07 x 0.014739781 s 0.011992631 free prior tail min 251.26
+grid M 1e+09 x 0.014033133 s 0.012876026 free prior tail min 237.83
+grid M 1e+12 x 0.013144188 s 0.014177746 free prior tail min 220.61
