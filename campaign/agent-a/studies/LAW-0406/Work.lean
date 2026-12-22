@@ -154,6 +154,56 @@ theorem sharp (t : ℤ) (ht : 0 ≤ t) :
       abs_of_pos (show 0 < 6*t+7-(6*t+5) by omega)]
   ring
 
+-- Charges in W units, then divide by the measured magnitude of electron charge.
+def up (r d : ℝ) := (3*d+r)/(6*d)
+def down (r d : ℝ) := (r-3*d)/(6*d)
+def electron (r d : ℝ) := -(r+d)/(2*d)
+def ratio (r d : ℝ) := |(up r d + 2 * down r d) / electron r d|
+
+theorem chargeRatio (r d : ℝ) (hd : 0 < d) :
+    ratio r d = |r-d| / |r+d| := by
+  have hn : up r d + 2 * down r d = (r-d)/(2*d) := by
+    unfold up down
+    field_simp
+    <;> ring
+  unfold ratio electron
+  have he : ((r-d)/(2*d)) / (-(r+d)/(2*d)) = (r-d)/(-(r+d)) := by
+    by_cases h : r+d = 0
+    · simp [h]
+    · field_simp
+  rw [hn, he, abs_div, abs_neg]
+
+theorem latticeBound (r d : ℤ) (hd : 0 < d) (hr : r % 6 = 1) (ho : d % 2 = 1)
+    (hn : r ≠ d) (he : r+d ≠ 0) :
+    1 / ((d : ℝ)+1) ≤ ratio r d := by
+  have hd' : (0 : ℝ) < d := by exact_mod_cast hd
+  have he' : (r : ℝ) + d ≠ 0 := by exact_mod_cast he
+  have hgap : 2 ≤ |r-d| := by
+    rcases le_total 0 (r-d) with h | h
+    · rw [abs_of_nonneg h]; omega
+    · rw [abs_of_nonpos h]; omega
+  have h := smallGap r d hd hgap
+  rw [chargeRatio _ _ hd', div_le_div_iff₀ (by positivity) (abs_pos.mpr he'), one_mul, mul_comm]
+  exact_mod_cast h
+
+theorem firstMinimum (r : ℤ) (hr : r % 6 = 1) (hn : r ≠ 1) :
+    (3 : ℝ)/4 ≤ ratio r 1 := by
+  have hb : 3 * |r+1| ≤ 4 * |r-1| := by
+    rcases le_total 0 (r+1) with h | h
+    · rw [abs_of_nonneg h, abs_of_nonneg (show 0 ≤ r-1 by omega)]
+      omega
+    · rw [abs_of_nonpos h, abs_of_nonpos (show r-1 ≤ 0 by omega)]
+      omega
+  have hz : r + 1 ≠ 0 := by omega
+  have he : (r : ℝ) + 1 ≠ 0 := by exact_mod_cast hz
+  rw [chargeRatio _ _ (by norm_num), div_le_div_iff₀ (by norm_num) (abs_pos.mpr he),
+    mul_comm _ (4 : ℝ)]
+  exact_mod_cast hb
+
+theorem firstAttained : ratio 7 1 = 3 / 4 := by
+  rw [chargeRatio _ _ (by norm_num)]
+  norm_num
+
 theorem broken (r d : ℤ) (h : 4 * (3*r - 3*d) = 0) : r = d := by omega
 
 theorem matched (p q : ℝ) (h : p = q) (hp : 0 < q) : p / q = 1 :=
@@ -171,5 +221,9 @@ end L406
 #print axioms L406.smallGap
 #print axioms L406.winding
 #print axioms L406.sharp
+#print axioms L406.chargeRatio
+#print axioms L406.latticeBound
+#print axioms L406.firstMinimum
+#print axioms L406.firstAttained
 #print axioms L406.broken
 #print axioms L406.matched
