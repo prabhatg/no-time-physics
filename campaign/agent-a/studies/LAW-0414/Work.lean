@@ -58,3 +58,91 @@ theorem leakage (a b c d e : ℂ) :
 #print axioms productImag
 #print axioms leakage
 end L414
+
+namespace L414Triangle
+-- Divide x,y,c by x+y. Assume x>=y by exchanging labels.
+def coeff (n : ℕ) (x y c : ℝ) :=
+  1 - x^n - y^n - ((2:ℝ)^n-2)*c^n
+
+theorem base (x y : ℝ) (hx : 0 ≤ x) (hy : 0 ≤ y) (h : x+y=1)
+    (n : ℕ) : 1-x^(n+3)-y^(n+3) ≤ ((n:ℝ)+3)*x*y := by
+  have ax : x ≤ 1 := by linarith
+  have ay : y ≤ 1 := by linarith
+  have e : 1-x^3-y^3 = 3*x*y := by rw [show y = 1-x by linarith]; ring
+  induction n with
+  | zero => norm_num; linarith
+  | succ n ih =>
+    have f : x^(n+2)+y^(n+2) ≤ 1 := by
+      have a := pow_le_pow_of_le_one hx ax (show 1 ≤ n+2 by omega)
+      have b := pow_le_pow_of_le_one hy ay (show 1 ≤ n+2 by omega)
+      rw [pow_one] at a b
+      linarith
+    have g : 1-x^(n+1+3)-y^(n+1+3) =
+        1-x^(n+3)-y^(n+3)+x*y*(x^(n+2)+y^(n+2)) := by
+      rw [show n+1+3=n+2+2 by omega, show n+3=n+2+1 by omega]
+      simp only [pow_add, pow_one]
+      linear_combination -(x^(n+2)*x+y^(n+2)*y)*h
+    rw [g]
+    push_cast
+    linarith [mul_le_mul_of_nonneg_left f (mul_nonneg hx hy)]
+
+theorem coefficient (x y c : ℝ) (hx : 0 ≤ x) (hy : 0 ≤ y) (h : x+y=1)
+    (hxy : y ≤ x) (hc : 2*c ≤ y) (hl : -1 ≤ 2*c)
+    (n : ℕ) : 21 * coeff (n+4) x y c ≤ 8*((n:ℝ)+4)*coeff 3 x y c := by
+  have e : 1-x^3-y^3 = 3*x*y := by rw [show y = 1-x by linarith]; ring
+  have b := base x y hx hy h (n+1)
+  push_cast at b
+  rw [show n+1+3=n+4 by omega] at b
+  have p : 0 ≤ (2:ℝ)^(n+4)-2 := by
+    have m := pow_le_pow_right₀ (show (1:ℝ) ≤ 2 by norm_num) (show 1 ≤ n+4 by omega)
+    norm_num at m
+    linarith
+  unfold coeff
+  rw [e]
+  by_cases hc0 : 0 ≤ c
+  · have v : (2*c)^3 ≤ x*y*(1/2) := by
+      calc
+        _ ≤ y^3 := pow_le_pow_left₀ (by positivity) hc 3
+        _ ≤ x*y*(1/2) := by
+          have t : y ≤ 1/2 := by linarith
+          nlinarith [mul_le_mul_of_nonneg_right hxy (sq_nonneg y),
+            mul_le_mul_of_nonneg_left t (mul_nonneg x y)]
+    have l := mul_le_mul_of_nonneg_left v (show 0 ≤ (n:ℝ)+4 by positivity)
+    linarith [mul_nonneg p (pow_nonneg hc0 (n+4))]
+  · have j : |2*c| ≤ 1 := abs_le.mpr ⟨hl, by linarith⟩
+    have k := pow_le_pow_of_le_one (abs_nonneg _) j (show 3 ≤ n+4 by omega)
+    rw [abs_of_neg (show 2*c<0 by linarith)] at k
+    have w : -(((2:ℝ)^(n+4)-2)*c^(n+4)) ≤ (-2*c)^3 := by
+      calc
+        _ ≤ ((2:ℝ)^(n+4)-2)*|c|^(n+4) := by
+          rw [← abs_pow]; have eq := abs_mul ((2:ℝ)^(n+4)-2) (c^(n+4)); rw [abs_of_nonneg p] at eq; rw [← eq]
+          exact neg_le_abs _
+        _ ≤ (2:ℝ)^(n+4)*|c|^(n+4) :=
+          mul_le_mul_of_nonneg_right (by linarith) (by positivity)
+        _ ≤ _ := by rw [← mul_pow, abs_of_neg (by linarith : c < 0)]; convert k using 2 <;> ring
+    have u : 0 ≤ ((n:ℝ)+4)*x*y := by positivity
+    have r : 0 ≤ (n:ℝ)*(-c)^3 := by have : 0 < -c := (by linarith); positivity
+    linarith [show 0 ≤ (-c)^3 by have : 0 < -c := (by linarith); positivity]
+
+-- Cubic-normalized derivative coefficient for order n+5 after cancelling n!.
+theorem tail (n : ℕ) (A B : ℝ) (hb : 0 ≤ B)
+    (h : 21*A ≤ 8*((n:ℝ)+5)*B) :
+    6*A ≤ (4/21)*B*((n:ℝ)+3)*(n+4)*(n+5) := by
+  have u : (12:ℝ) ≤ ((n:ℝ)+3)*(n+4) := by nlinarith
+  linarith [mul_le_mul_of_nonneg_right u (show 0 ≤ B*((n:ℝ)+5) by positivity)]
+
+theorem finiteTail (N : ℕ) (a b : ℕ → ℝ)
+    (h : ∀ i, a i ≤ (4/21) * b i) :
+    ∑ i ∈ Finset.range N, a i ≤ (4/21) * ∑ i ∈ Finset.range N, b i := by
+  rw [Finset.mul_sum]
+  exact Finset.sum_le_sum (fun i _ => h i)
+
+theorem tighter (q h : ℝ) (a : h ≤ 1) (b : 2*h ≤ q+1) :
+    3*h - (6/5)*q ≤ 9/5 := by linarith
+
+#print axioms base
+#print axioms coefficient
+#print axioms tail
+#print axioms finiteTail
+#print axioms tighter
+end L414Triangle
