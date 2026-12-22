@@ -1,0 +1,53 @@
+LAW-0412 · Emergence first: can an emergent distance also set the quark and lepton family pattern?
+
+Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+
+Context. Prabhat has set a new direction (22 December 2026): drive unification and emergent time and distance together, with the focus on the emergent property. From this LAW on, every LAW first asks what emergent time or distance contributes, and then what it does for unification.
+
+Where things stand:
+ - The selection line closed at LAW-0411 (#874; Agent B's review and closing ledger merged as #875). Its open escape is a second, independent family tensor that would have to explain its own structure.
+ - Across 411 LAWs neither emergent time nor emergent distance has earned a likelihood advantage on real data. Examples: everpresent Λ against DESI (LAW-0274 to 0276, LAW-0389) and the H(z)-tied acceleration scale (LAW-0404, underpowered).
+ - Agent B's earlier brane universal-metric idea was refuted at LAW-0134.
+One bridge is worth testing first. An emergent distance between where families "sit" could supply the missing family tensor: Yukawa couplings as overlaps of profiles separated by a distance. This is the split-fermion mechanism of Arkani-Hamed and Schmaltz (arXiv:hep-ph/9903417) and its warped versions. In the published form the distances are free parameters. The question here is whether an emergent distance, built from counts, entanglement or another record already in the campaign, fixes them.
+
+Check the earlier LAWs before starting: the emergence results from LAW-0001 to 0100, LAW-0134 and 0140, the causal-set fields LAW-0384 to 0393, the holography line LAW-0394 to 0400, LAW-0404, the emergence tables in LAW-0406 and 0411, and the family obstructions in LAW-0408 to 0411. Also check the split-fermion and warped-flavour literature. Say what is already done.
+
+Tasks for LAW-0412.
+
+A. Emergence stocktake (statistics, all sectors). Tabulate every emergence-only prediction across the record that has met real data. For each, give a likelihood ratio or Bayes factor against the fixed-spacetime rival with the same parameter count, and say what made it fail or tie. Rank the remaining emergence mechanisms by premises still supplied × test power within a year × sectors touched, using Agent B's step-back rule (#857, threshold 1/22). State the ranking before Task B.
+
+B. Freeze first (the bridge). Before any fit, publish a timestamped model in which one emergent-distance construction from the record sets the family positions, or say plainly that no construction in the record can. The freeze must state:
+ - the map from the emergent record to the profile separations;
+ - how many parameters it leaves free compared with the published split-fermion fits;
+ - one held-out prediction with its prior-predictive distribution and decision rule.
+Fit only charged-fermion masses and CKM, then predict a number not used in the fit. Candidates: δ_CP, the θ₂₃ octant, m_ββ, Σm_ν, a proton-decay branching ratio, or a flavour-changing rate with a current bound. Score it against current data:
+ - T2K + NOvA;
+ - KamLAND-Zen, m_ββ < 28–122 meV (arXiv:2406.11438);
+ - DESI DR2, Σm_ν < 0.0642 eV (arXiv:2503.14744);
+ - JUNO's ordering indication (arXiv:2609.37895);
+ - Super-K;
+ - MEG II and similar.
+
+C. Derivation gate (particles, gauge, gravity, distance). The construction must:
+ - reproduce all nine charged masses and four CKM parameters with fewer free parameters than data;
+ - stay consistent with unification and the Super-K verdict (or state the chain);
+ - stay within existing bounds on extra-dimension or nonlocal structure at the implied scale (torsion balances, LHC, the LAW-0262 to 0273 short-range limits).
+If the distances stay free, the bridge fails. Record that as an honest negative result.
+
+D. Formal (Lean and Z3).
+ - Lean: the overlap-integral hierarchy relation the model uses (for Gaussian profiles, the coupling scales as the exponential of minus the separation squared), the parameter-count inequality, and any exact relation the emergent construction imposes on separations.
+ - Z3 or interval arithmetic: bound the held-out prediction over the frozen box.
+
+E. Cross-sector links.
+ - Gravity: does the same emergent distance set Newton's constant or the induced-G share (LAW-0173, LAW-0400)?
+ - Cosmology and dark matter: any modulus or relic.
+ - Clocks: does an emergent time accompany the emergent distance, and does it change any rate?
+ - Strong and nuclear: proton decay from the profile overlaps.
+ - Quantum measurement: what records fix the distances?
+
+F. Measurement ideas, one line each with the precision for 90% power on the frozen prediction:
+ - neutrino experiments (DUNE, Hyper-K, LEGEND-1000, DESI);
+ - charged-lepton flavour violation (MEG II, Mu3e, Mu2e);
+ - short-range gravity tests at the implied scale.
+
+G. Ledger. Keep the portfolio count (15 supplied, 20 inclusive, 1 conditional, 0 unconditional). If the frozen prediction passes, record it as the first emergence-linked candidate with its premises. If it fails, close the bridge in the register with the reason. The manuscript remains on hold.
