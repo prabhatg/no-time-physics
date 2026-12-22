@@ -1,0 +1,8 @@
+weights: {'Q': r, 'u': -3*d - r, 'd': 3*d - r, 'L': -3*r, 'e': 3*d + 3*r, 'N': -3*d + 3*r, 'H': 3*d}
+hydrogen p+e: 0  neutron: (-d + r)/(2*d)  electron: -(d + r)/(2*d)  nu: -(-d + r)/(2*d)
+{'SU3^2 X': 0, 'SU2^2 X': 0, 'grav X': 0, 'X^3': 0, 'Y^2 X (mixed with hypercharge)': 0}
+min nonzero |qn/qe| for d=1,3,5,7,13,19: ['3/4', '2/5', '1/6', '3/10', '3/16', '3/22']
+bound 1/(d+1) holds: True
+Weyl fermions per family 16 x3 families 48
+3 families * sum X^2 = 216*d**2 + 144*r**2
+(d,r) failing Z4-X-X mod 4 among nonstandard embeddings tested: 0 []
