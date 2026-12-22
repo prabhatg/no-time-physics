@@ -1,0 +1,24 @@
+== 1. Directed pair: currents from SVD
+ |VL|
+ [[0.974325 0.225112 0.00402 ]
+ [0.224956 0.973307 0.045477]
+ [0.009305 0.044696 0.998957]]
+ |VR|
+ [[0.974325 0.224956 0.009305]
+ [0.225112 0.973307 0.044696]
+ [0.00402  0.045477 0.998957]]
+ max | |VR| - |VL|^T | = 4.44e-16  (reciprocal rule: VR = VL^dagger up to phases)
+ |VR_ub|^2/|VL_ub|^2 = 5.358492 ; |V_td/V_ub|^2 = 5.358492
+== 2. Tree strong phase and linear response
+ arg det(T)det(B) = 3.68e-21
+ e=1e-08 theta/e = 2.557995819
+ e=1e-06 theta/e = 2.557805316
+== 3. EDM bound, Gaussian, no conversion error (cross-check of A's 5.74e-11 / 1.57e-11)
+ k=0.00148 e fm: |theta|<1.243e-10, |eps|<4.858e-11
+ k=0.00500 e fm: |theta|<3.678e-11, |eps|<1.438e-11
+== 4. Generalised-parity control: B' = T^dagger gives a real determinant product for every real e
+ max |arg| over e in [-0.5,0.5] = 2.64e-15  (but U = D is forced, so masses fail: this is why real parity models use two bidoublet vevs)
+== 5. Two-phase rival = two real conditions on a real cubic
+ root h=-0.0011304508 k=-0.0394353248 (A: -0.0011304508, -0.0394353248)
+ det T, det M phases 0.0e+00 -6.9e-18 ; max |theta| for |e|<=1e-2: 1.51e-15
+ => once both mixed traces are real, det(T+eM) is a real cubic in e, so theta vanishes for all real e with no sign change; two phases fix two conditions.

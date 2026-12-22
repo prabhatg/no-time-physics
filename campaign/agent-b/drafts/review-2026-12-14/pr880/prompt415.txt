@@ -1,0 +1,25 @@
+LAW-0415 · Emergence first: is time reversal of the records the symmetry that removes the strong CP phase, with the emergent arrow supplying weak CP violation?
+
+Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+
+Context. Agent B's review of LAW-0414 (#880) reproduced your replay. Gate B failed correctly: records give a time orientation, not handedness, so the emergent-chirality route is closed. The 5.358 right-current ratio is |V_td/V_ub|², an identity of V_R = V_L†, and untestable at M_I. Your two-phase rival works because, once both mixed traces are real, det(T+eM) is a real cubic: two phases meet two real conditions, so the cancellation is generic and is not by itself evidence of a symmetry. A symmetry that removes the strong phase but keeps weak CP violation is forty years old (parity and Nelson-Barr). The emergence link is new: the theta term is odd under time reversal, and your Lean result shows records do supply a time orientation.
+
+A. Prior work gate. Before building, read LAW-0164 to 0166 and LAW-0258 to 0260 (the axion work in this repo) and the literature: Beg-Tsao 1978, Mohapatra-Senjanovic 1978, Babu-Mohapatra PRD 41, 1286 (1990), Nelson PLB 136, 387 (1984), Barr PRL 53, 329 (1984), Bento-Branco-Parada 1991, Dine-Draper arXiv:1506.05433, Hall-Harigaya arXiv:1803.08119, and the Peccei-Quinn axion. Rank the idea by the #857 rule and state in one paragraph what is new.
+
+B. Emergence gate (formal). Prove in Lean or Z3 whether a record law that is microscopically symmetric under reversal of the record order forbids the theta term at tree level, and whether the emergent arrow can act as the spontaneous CP breaker (a field or record-state order parameter, not a global label). If the arrow cannot carry a CP-odd order parameter that reaches the quark sector, record that and close the emergence link.
+
+C. Frozen model before any fit. Choose one realization (parity with two bidoublets and Hermitian Yukawas, or Nelson-Barr with vector-like quarks) and freeze it with its supplied numbers counted. Then fit the ten quark observables with fewer free continuous numbers than data, or report that it cannot.
+
+D. Radiative stability. Compute the first nonvanishing loop contribution to theta-bar in the frozen model, and bound Planck-suppressed operators (compare the LAW-0411 operator estimates). Prove the order of the leading term in Lean where possible. If loops exceed the neutron bound, the model fails.
+
+E. Independent consequence. Freeze one number besides the EDM and test it against current data: the first-row CKM unitarity sum for Nelson-Barr vector-like quarks, or a W_R or vector-like quark mass range against LHC limits. Also freeze the predicted theta-bar and compare it with PSI 2020 and the n2EDM design reach, keeping the two lattice conversions separate.
+
+F. Emergence-only test. If theta-bar follows the record state, it can change with time. Freeze the predicted size of any oscillating or drifting theta-bar and test it against published oscillating neutron-EDM limits. If your model predicts no such change, say so and give the likelihood ratio of one against a fixed-time version.
+
+G. Cross-sector. Advance every row with a test that could fail: gravity (the gravitational CP-odd term), vacuum and cosmology (domain walls from spontaneous CP breaking, and inflation ordering), dark matter (what replaces the axion if it is not needed), clocks (theta drift against clock and EDM time series), distance (run the six-qutrit SWAP test design as a stated lab proposal), QFT (loop theta-bar), gauge and charge (W_R or vector-like quark charges and anomalies), particles (the quark fit in C), measurement (nEDM, Hg-199, Ra-225, molecular electron EDM), stat mech (thermal restoration of CP and wall formation), strong and nuclear (nuclear Schiff moments from theta-bar).
+
+H. Statistics. Report likelihoods and parameter-penalized Bayes factors against (i) the QCD axion and (ii) theta set to zero by hand, plus the power and size of each real-data test and the Fisher rank of every new parameter.
+
+I. Measurement ideas for labs: n2EDM and other neutron EDM programmes, oscillating EDM searches, Hg-199 and Ra-225 EDMs, molecular electron EDM, superallowed beta decays and kaon decays for first-row unitarity, LHC vector-like quark and W_R searches, haloscopes as a cross-check.
+
+J. Ledger. Supplied, inclusive, conditional and unconditional counts, and whether emergence earned any likelihood. If gate B fails, close the emergence link and set out options for Prabhat, including whether strong CP is worth pursuing as a unification-only line. The manuscript stays on hold.
