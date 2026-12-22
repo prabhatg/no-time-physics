@@ -1,0 +1,11 @@
+2022: 1e9 ln R = 2.3310 ppb, mass SD 0.0937, total SD 0.4342, pull 5.37, at 2.5x 2.15
+2026: 1e9 ln R = 2.3324 ppb, mass SD 0.0935, total SD 0.4342, pull 5.37, at 2.5x 2.15
+species mean SD 0.2424 power 0.9848; interaction SD 0.400 power 0.7054; s for 90% interaction 0.15425
+power to attribute the historical 2.33 ppb to species vs apparatus in the crossed design at s=.20: 1.000000
+four modes, one exchange: conserved dimension 3 weights (1,2,3,4) conserved: True
+plus (1,-1,0,0): dimension 2  ; plus a third independent row: 1 (only uniform weights left)
+random zero-sum exchange sets where 'uniform weight forced' == 'rank n-1': 2000 of 2000
+TM1 vs JUNO 207.2 d: 2.33 sigma (predates the lock, so not the held-out test)
+A's check: power at reported SD .0064 = 0.306; my statistics scaling at 207.2 d gave SD 0.00465, power 0.516
+SD for 90% power 0.00287; days scaling from .0064 at 207.2: 1033
+recoil 'consistency' row: 0.05765454545454545  physical-universality row: 0.028827272727272726  threshold 0.045454545454545456

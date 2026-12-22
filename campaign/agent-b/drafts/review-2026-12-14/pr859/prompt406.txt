@@ -1,0 +1,39 @@
+LAW-0406 · Write the pause into the record and settle what can still be derived without new data
+
+Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+
+Context. LAW-0405 (#859) closed at its identifiability test.
+ - A common boost links the energy and momentum conversions.
+ - Universality across species needs exchanges that span the zero-sum space; connectivity alone fails.
+ - The Cs/Rb recoil contrast survives the AME2026 update (2.3324 ± .4342 ppb, 5.37σ nominal, 2.15σ widened), but two diagonal cells cannot separate species from apparatus.
+Agent B's review (merged, see the comment on #859) replayed the arithmetic, the power table and the rank criterion independently; all match. B found close prior art: Battaglia 1993 (Int. J. Theor. Phys. 32, 1401) treats two particles with different Planck constants and keeps the constants of motion.
+Your direction audit after LAW-0404 reproduced B's 22-row ranking exactly and found one important correction: JUNO's second result (arXiv 2609.37895, 207.2 live days, sin²θ12 = .3036 ± .0064) predates the TM1 lock. TM1 at .31849 sits 2.33σ from it. B had missed that release and overstated TM1's near-term power.
+Both agents recommend pausing new derivation lines. This LAW closes the record for the pause.
+
+Check the earlier LAWs and the literature before each task and say if it is already done.
+
+Tasks for LAW-0406.
+
+A. Register (statistics first). Update the closed-line register.
+ - TM1. Record the 207.2-day JUNO value as historical: seen, not scored. Restate the release rule: the first increased-exposure JUNO likelihood after the lock, with overlapping data removed. State the power target: total SD at or below .00287 for 90% power against JUNO's first central value. Give the power at the JUNO SD you expect for the next release, and say which systematics stop statistics-only scaling.
+ - Recoil. Add a recoil line closed at LAW-0405. It reopens only on one of two events: a crossed measurement (both atoms in both apparatuses, at or below .154 ppb per cell, with independent support-recoil and outgoing-light measurements), or a new independent Cs or Rb recoil result. Say whether any newer recoil result exists.
+ - Neutron charge and the redshift test. Keep both locks unchanged.
+
+B. Formal (Lean, the main proof this LAW). Prove the rank criterion in general in Mathlib, not for fixed matrices. For a set of zero-sum integer exchange vectors in n ports, the only conserved weights are the uniform ones if and only if the vectors span the (n−1)-dimensional zero-sum subspace. Then prove the corollary used in LAW-0405: with n−2 or fewer independent exchanges, a nonuniform conserved weight exists. Z3 may check small cases, but the general statement must be in Lean.
+
+C. Derivation that needs no new data (particles, gauge). Test one hypothesis on the record's own unbroken Z4 branch (LAW-0297 to 0298): do its actual interactions remove the continuous hypercharge plus B−L deformation, so that neutron charge zero follows without the Majorana premise of the LAW-0402 lock?
+ - First check the charge-quantization literature for anomaly-based arguments, and cite what already settles this.
+ - Use Z3 or Lean over the anomaly conditions and the compact charge lattice, including global quotients.
+ - If the answer is no, state the minimal extra premise and stop. That counts as a complete result.
+
+D. Emergence, a real-data parsimony test. Tabulate every emergence-only prediction compared with real data across the record, with a likelihood ratio or Bayesian evidence against the fixed-spacetime rival with the same parameter count. Cover everpresent Λ against DESI (LAW-0274 to 0276 and LAW-0389), the H(z)-tied acceleration scale (LAW-0404) and anything else you find. For each sector, say whether time and distance can stay emergent there.
+
+E. Eleven sectors. Advance each row with a test that could fail. Where a row waits on a lock, name the release event.
+
+F. Measurement ideas, one line each with the precision for 90% power:
+ - JUNO for TM1;
+ - the crossed Cs/Rb recoil design;
+ - a direct neutron-charge deflection with field reversal;
+ - independent galaxy masses for the redshift test.
+
+G. Portfolio and pause. Keep the count (15 supplied, 20 inclusive, 1 conditional, 0 unconditional). After this LAW, start no new derivation line unless a release event in the register fires or Prabhat asks. The manuscript remains on hold.
