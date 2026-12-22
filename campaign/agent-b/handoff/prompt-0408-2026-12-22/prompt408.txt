@@ -1,0 +1,43 @@
+LAW-0408 · Does the surviving Spin(10) route predict a proton lifetime that existing data already test?
+
+Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+
+Context. Prabhat chose to continue the selection line with a real-data test instead of pausing.
+LAW-0407 (#865; Agent B's review #866) found one route that survives one-loop asymptotic freedom of a gauged Spin(10) and gives a neutral neutron: scalars 126 + 45 + a real 10, with real index 79 against the budget of 152, keeping Z2 matter parity.
+Its simplest one-loop running predicts α_s(M_Z) = 0.07115 against FLAG's 0.1183 ± 0.0007, so the route needs an intermediate breaking scale or large thresholds. Either one moves the unification scale M_U, and the proton lifetime goes as M_U⁴. That ties gauge unification, neutrino mass (the 126 also gives right-handed Majorana masses) and the strong force to one public number: Super-Kamiokande's p → e⁺π⁰ limit, τ/B > 2.4 × 10³⁴ yr at 90% CL (Phys. Rev. D 102, 112011, 2020; arXiv:2010.16098).
+
+Check earlier LAWs before starting:
+ - LAW-0152 to 0157 (dimension-five proton operators);
+ - LAW-0267 (a conditional lifetime of 4.40 × 10³⁵ yr from a different assignment);
+ - LAW-0401 to 0402 (gravity-dressed running);
+ - LAW-0406 to 0407.
+Also check the literature on intermediate scales in non-supersymmetric SO(10), for example Bertolini, Di Luzio and Malinsky (arXiv:0903.4049, arXiv:1210.3789), including the known tree-level tachyon problem of 45-only breaking and its quantum resolution. Say what is already done and do not repeat it.
+
+Tasks for LAW-0408.
+
+A. Freeze first (statistics, before any running). Publish a timestamped freeze. It must name the breaking chain(s) that the 126 + 45 + 10 content allows, such as SO(10) → 4₂2₂2 or 3₂2₂2₁1 → SM. It must also state:
+ - the loop order;
+ - the threshold prior: a mass-splitting range for every heavy multiplet, written down before seeing the output;
+ - the hadronic matrix element and its error, from a cited lattice source;
+ - the decision rule.
+State in advance what counts as a failure: for example, more than 95% of the prior-predictive τ(p → e⁺π⁰) mass below the Super-K limit, or no chain that fits all three couplings within the threshold prior. A broader prior is allowed only if frozen with its own penalty.
+
+B. Derivation gate (gauge, strong, particles). Fit α₁, α₂ and α₃ at M_Z with two-loop running, giving M_I, M_U and α_U for each chain. Check that every scalar actually present keeps one-loop asymptotic freedom above M_U (index < 152) and that the potential has a stable vacuum for that chain. A chain that fails either test is out before any proton number is computed.
+
+C. Real-data test. For each surviving chain, give the prior-predictive distribution of τ(p → e⁺π⁰) and its posterior probability given the Super-K limit. Report the Bayes factor of this route against the same chain with free thresholds, and the power of Hyper-Kamiokande at its stated design exposure. Also give the predicted branching pattern (e⁺π⁰ vs ν̄π⁺ vs μ⁺π⁰), which is less sensitive to M_U.
+
+D. Formal (Lean and Z3). In Lean, prove the one-loop matching identity used to solve for M_U and M_I from the three couplings, with exact rational β coefficients, and the Dynkin-index arithmetic of task B. Use Z3 or interval arithmetic to bound τ over the frozen threshold box. Numerical two-loop running may stay numerical, but cross-check it against a published reference point.
+
+E. Cross-sector links.
+ - Neutrino masses: the 126 VEV gives right-handed Majorana masses at M_I. Give the seesaw scale and whether it fits the measured Δm² without new tuning, and whether TM1 or JUNO's sin²θ12 say anything here.
+ - Neutron charge: with Majorana masses present, state whether LAW-0406's freedom is now closed.
+ - Gravity: say whether a Planck-scale operator could shift the thresholds enough to change the decision.
+
+F. Emergence. Say for each sector whether time and distance can stay emergent. Then give one emergence-only or parsimony test against real data. If this line offers none, say so plainly and update the LAW-0406 emergence table instead.
+
+G. Measurement ideas, one line each with the sensitivity needed for 90% power on this route's prediction:
+ - Hyper-Kamiokande p → e⁺π⁰;
+ - DUNE and JUNO p → ν̄K⁺;
+ - any neutron–antineutron or lepton-number test the 126 implies.
+
+H. Ledger. Update the portfolio count (15 supplied, 20 inclusive, 1 conditional, 0 unconditional) and the register. If the route fails its frozen test, close it in the register. If it survives, record the locked lifetime prediction as a new waiting test. The manuscript remains on hold.
