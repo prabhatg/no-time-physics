@@ -1,0 +1,19 @@
+# LAW-0409 · Pre-computation specification · 22 December 2026
+
+The GitHub commit fixes the test before running or fitting. Retrospective, since the published targets and LAW-0408 scales are known. The candidate was selected with the required order of suppression in mind. No claim of blind discovery.
+
+**One proposed matching law.** Use the existing LAW-0408 orbit EFT with effective charged Yukawas. At the 3221 lower threshold the neutral Dirac vertex is the antisymmetric two-family product of the charged-lepton vertex with its largest channel normalized out. In the charged Takagi basis
+
+$$D=174.1\,{\rm GeV}\,\lambda\,{\rm diag}(y_\mu,y_e,y_e y_\mu/y_\tau).$$
+
+Lock λ=1. This makes the largest Dirac singular value muon-sized and puts it on the **electron** row. No new multiplets. Keep three heavy singular values at the old reference $M_I$, with arbitrary relative orientation. No left triplet mass contribution or added singlets. The literal renormalizable one-real-bidoublet control fails charged matching and gets no neutrino score.
+
+**Gate.** Reproduce the LAW-0408 gauge-only two-loop 3221 root with κ=1, inspect 1/2 and 2, and repeat at the Meloni et al. reference spectrum and tree matching with their rounded input as a separate control (also evaluate published $1.57\times10^{10}$ GeV). Cross light spectrum and vector thresholds before attributing the shift. Require ordered scales, index below 152, and no 95% exclusion by the LAW-0408 gauge proton criterion (central scales with old hadron and evolution priors for the reference comparison). The reference is a scale sensitivity, not an alternative realization with identical light content.
+
+At each scale interpolate SM central values linearly in log scale in [Table 2](https://arxiv.org/abs/2510.01312). Match 9 charged eigenvalues and 4 CKM variables with symmetric effective matrices, aligned charged-lepton and down frames as for proton matching. This is saturated. Add a consistency check on $|V_{tb}|$ at weak scale using the same table's lowest angles and [ATLAS](https://arxiv.org/abs/2407.15594) .97±.10, unit left form factor. Require nominal χ² ≤6.635 for one extra datum. No claim of UV flavor predictivity. A gate failure stops the corresponding physical branch.
+
+**Second prediction.** Predict the reactor amplitude weighted by the atmospheric splitting,
+$X=\sin^2(2\theta_{13})|\Delta m^2_{32}|/4$.
+I expect it to be too small even when the absolute scale looks right. Score only X. Prior is the pushforward of $m=-F D V V^T D/M_I$ in eV, V Haar U(3), independent log-uniform F in [1/2,2] for common running uncertainty, charged central values and fixed thresholds separately. Use 65536 complex Gaussian QR draws, seed 409. Label the closest squared-mass pair 1,2 in increasing order and the isolated state 3. Record also the ordering, sum, beta and double-beta effective masses. Stress the bound over charged ±5 quoted errors, diagonal running factors within 1% on each side and any heavy spectrum with no mass below the tested scale.
+
+Compare to [Daya Bay](https://arxiv.org/abs/2211.14988) .0851±.0024 and (2.466±.060)×10⁻³ eV² using a Gaussian projected summary with the two first-order errors added linearly. Use this smaller splitting for the primary score and repeat with 2.571 for sensitivity. Also check the separate five-error rectangle. No event likelihood or JUNO solar holdout claim. Same priors for the rival except λ log-uniform [.01,1000], normalized. Reject the lock if five-error rectangle and theoretical support are disjoint and the rival wins by >10 on X. Require ≥90% design power for a one-sided size .05 test against the published central signal to call this discriminating. Do not interpret relative evidence as an absolute fit. No post-score repair enters the contest. Keep the manuscript on hold.
