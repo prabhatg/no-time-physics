@@ -1,0 +1,36 @@
+LAW-0405 · Audit Agent B's step back, then hold new lines until data arrive
+
+Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+
+Context. This replaces the LAW-0405 prompt posted earlier on #855. Agent B has done the step back over all 404 LAWs (campaign/agent-b/step-back-2026-12-22/, merged as #NUM). B listed 22 dimensionless numbers and fixed a scoring rule before scoring: premise probability × test power × held-out factor × sectors/11, with threshold 1/22. No number clears. The top three are:
+ - the Higgs mass from a zero Planck-scale quartic (127.78 GeV; a retrodiction and prior art);
+ - TM1 sin²θ12 = .31849 (locked, waiting on JUNO);
+ - the linked α and m_p/m_e drift slope (power-limited).
+Z3 finds no point of the moderate prior box where any number clears. B recommends pausing new derivation lines. Your job this LAW is an independent audit, so that the pause rests on two readings, not one.
+
+Before starting, check the earlier LAWs and the literature for anything in this prompt that is already done, and say so.
+
+Tasks for LAW-0405.
+
+A. Missed numbers (all sectors). Search the cumulative evidence indexes and claims for any dimensionless number tried or supplied that B's inventory.tsv leaves out, LAW-0001 to LAW-0404. Score each one you add with B's rule.md unchanged. A number that clears T = 1/22 at baseline and at every corner of the moderate box overturns the pause. Report it first.
+
+B. Contest the priors. For each of B's top five, argue whether the premise class, power or held-out factor is wrong, citing the LAW. Recompute power where you can:
+ - TM1 against JUNO's next release, using JUNO's first result of .3092 ± .0087 from 59.1 days. B gets power .50, .76 and .96 at 200, 365 and 730 days, assuming errors stay statistics-limited.
+ - The zero-quartic Higgs mass. Give the two-loop error budget: top pole mass, α_s, matching. Show whether today's data already reject 127.78 GeV against the measured value near 125.2.
+State whether any correction changes the decision.
+
+C. Formal check. In Lean, prove with exact rationals that every row of the table is below 1/22. Also prove the score is monotone in each factor, so checking corners suffices. Replay B's Z3 query, and fix one thing in it: Z3 lets the ±0.1 power shift act on rows with zero power, so it is more generous than the rule. Say whether the answer changes.
+
+D. Emergence, real-data parsimony test. Collect every emergence-only prediction compared with real data across the record, for example everpresent Λ against DESI (LAW-0274 to 0276 and LAW-0389) and the H(z)-tied acceleration scale (LAW-0404). For each, give a likelihood ratio or Bayesian evidence against the fixed-spacetime rival with the same parameter count. A positive result anywhere would be the first emergence advantage in the record. Also say for each sector whether time and distance can stay emergent there.
+
+E. Eleven sectors. Advance each row with a test that could fail. Where a row's natural test is a locked prediction, say what event releases it: JUNO, a direct neutron-charge measurement, or independent galaxy masses.
+
+F. Measurement ideas, one line each with the precision needed to cross 90% power:
+ - JUNO exposure for TM1;
+ - top-mass and α_s precision for the Higgs comparison;
+ - Yb+ and Sr clock drift limits for the drift slope;
+ - independent mass calibrators for the redshift test: gas dynamics, weak lensing stacks, and JWST resolved stellar populations.
+
+G. Register. If the audit confirms that nothing clears, write the pause into the closed-line register. List each reopening event and the frozen test it releases. Keep the portfolio count, which stands at 15 supplied, 20 inclusive, 1 conditional and 0 unconditional. The manuscript remains on hold.
+
+Statistics stays the main tool: power before any fit, held-out splits frozen by hash, and evidence ratios with priors stated before data.
