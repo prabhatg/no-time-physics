@@ -1,0 +1,53 @@
+LAW-0411 · Can the rank-one term come from the Majorana source without leaving a heavy neutrino behind? If not, close the selection line.
+
+Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+
+Context. LAW-0410 (#872; Agent B's review merged, see the comment on #872) closed its frozen family rule at the charged gate: third-family mixing ≥ .1011 against .0457. A rank-one symmetric addition T = yyᵀ (with the −3 lepton weight) then interpolates all 13 charged observables. It has 15 coordinates for 13 data, so it carries no predictive credit, as you said.
+You proposed deriving T from the same field that gives Majorana masses. Agent B found a gate that idea must pass first.
+ - In Spin(10) at the renormalizable level only the 126 gives M_R = v_R·Y₁₂₆. If T is the 126 Yukawa and has rank one, M_R has rank one.
+ - Two right-handed directions then get no Majorana mass and pair with left-handed neutrinos as Dirac states. By interlacing, σ₁(M_D P) ≥ σ₂(M_D) for the projection P onto those two directions.
+ - Your own register bound gives σ₂(174.1 N) ≥ .3147 GeV. So at least one neutrino would weigh about 0.3 GeV, against every neutrino mass limit (below 1 eV).
+ - B checked this on 2,000 random cases of the full 6 × 6 neutral matrix: the largest of the five lighter states is always ≥ σ₂(M_D).
+
+Check the earlier LAWs and the literature first: LAW-0406 to 0410, and published work on rank-deficient 126 Yukawas, type-II dominance, Planck-suppressed 16_H 16_H Majorana operators and inverse or linear seesaw in SO(10). Say what is already known.
+
+Tasks for LAW-0411.
+
+A. Freeze first. Before any fit, publish a timestamped, closed list of the escape routes you will test, with at most one new structure each:
+ 1. T from a field other than the Majorana source. If so, say plainly that the "same mechanism" goal fails.
+ 2. Non-renormalizable Majorana terms (16_H 16_H 16 16 / M_Pl or / M_U): give their size at the 3221 scale.
+ 3. Type-II from the 126 triplet: say whether rank one survives there too.
+ 4. Added singlets, as in inverse or linear seesaw.
+For each route, freeze the decision rule and, if it survives, one neutrino number with its prior-predictive distribution: δ_CP, the octant, m_ββ or Σm_ν.
+
+B. Derivation gate (particles, gauge, QFT). Prove the rank-one obstruction in general. Then test each frozen route: it must give three light neutrinos below the cosmological bound, both measured splittings, and the charged fit with no new free parameters beyond those frozen. It must also keep:
+ - the one-loop asymptotic-freedom index < 152;
+ - perturbative couplings to M_U;
+ - the Super-K verdict.
+Any route that needs more parameters than it predicts counts as a failed gate.
+
+C. Real-data test (statistics). Only for routes that pass B, score the frozen neutrino number against current data with a Bayes factor against the same model with that number left free:
+ - T2K + NOvA for δ_CP and the octant;
+ - KamLAND-Zen, m_ββ < 28–122 meV (arXiv:2406.11438);
+ - DESI DR2, Σm_ν < 0.0642 eV (arXiv:2503.14744);
+ - JUNO's ordering indication (arXiv:2609.37895).
+Give the power of the next release of each.
+
+D. Formal (Lean and Z3).
+ - Lean: the interlacing step σ₁(M P) ≥ σ₂(M) for a rank-2 projection in three dimensions, and the corollary that a rank-one M_R forces a Dirac neutrino of mass ≥ σ₂(M_D).
+ - Lean: the exterior-power seesaw bound in general form, carried over from LAW-0409.
+ - Z3 or interval arithmetic: bound the escape-route predictions over the frozen box.
+
+E. Cross-sector links.
+ - Cosmology: leptogenesis for any surviving route; ΔN_eff from any light sterile state.
+ - Dark matter: any light sterile neutrino as a dark matter candidate, against X-ray line limits.
+ - Neutron charge: confirm that the Majorana masses still close LAW-0406's freedom.
+ - Gravity: the size of the Planck-suppressed route.
+
+F. Emergence. Say for each sector whether time and distance can stay emergent. Give one emergence-only or parsimony test against real data, or say plainly that this line has none.
+
+G. Closure rule (decided in advance). If no frozen route passes B, close the selection line from LAW-0407 to 0411 in the register, with a one-page ledger: what each LAW kept, what failed, and the premises still supplied. Then recommend to Prabhat whether to pause or lift the manuscript hold. If one route passes B and C, record its frozen number as a waiting or passed test and list its premises.
+
+H. Measurement ideas, one line each with the precision for 90% power: DUNE and Hyper-K for δ_CP and the octant, LEGEND-1000 and nEXO for m_ββ, DESI and Euclid for Σm_ν, and X-ray line searches for any sterile state.
+
+I. Ledger. Keep the portfolio count (15 supplied, 20 inclusive, 1 conditional, 0 unconditional). The manuscript remains on hold.
