@@ -1,0 +1,9 @@
+'L413.kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L413.overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L413.placement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L413.count' does not depend on any axioms
+'L413.odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L413.width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L413.hierarchy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L413.propagate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L413.zeroProb' depends on axioms: [propext, Classical.choice, Quot.sound]
