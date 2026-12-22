@@ -1,0 +1,24 @@
+one-sided n, s/b cap, remainder, Rmax, D1cap, size ceiling 2.4 0.022 0.00016850764 0.014100883 0.00046532913 0.032790144
+one-sided n, s/b cap, remainder, Rmax, D1cap, size ceiling 2.5 0.025 0.00022267308 0.014694135 0.00049960061 0.024838661
+one-sided n, s/b cap, remainder, Rmax, D1cap, size ceiling 3 0.025 0.00024701581 0.015954274 0.00062221668 0.0053995921
+remainder endpoint unsat
+D1 endpoint unsat
+PDG 2026 SM relative to saturated, p 0.048935856 0.048935856
+k, LR2, BF, Fisher(log L) at 2, size .05 power 3 1.0000003 1.0000001 3.5115239e-13 0.05
+k, LR2, BF, Fisher(log L) at 2, size .05 power 1 1.0000003 1.0000001 2.4848865e-13 0.05
+k, LR2, BF, Fisher(log L) at 2, size .05 power 2 1.0000004 1.0000001 3.7984189e-13 0.05
+mixture BF 1.0000001
+PDG 2025 SM relative to saturated, p 0.073115337 0.073115337
+k, LR2, BF, Fisher(log L) at 2, size .05 power 3 1.0000001 1 2.451654e-13 0.05
+k, LR2, BF, Fisher(log L) at 2, size .05 power 1 1.0000001 1 1.7639518e-13 0.05
+k, LR2, BF, Fisher(log L) at 2, size .05 power 2 1.0000001 1 2.6621134e-13 0.05
+mixture BF 1
+k, shift Rb, pull, LR vs SM, power 3 -5.2462529e-07 0.62136543 0.99950703 0.050000072
+d or s 0 abs Xqb, ratio to lambda, direct mixing cap, CC stress 2.4833735e-08 2.8426554e-06 1.4216509e-05 0.00015786463
+d or s 1 abs Xqb, ratio to lambda, direct mixing cap, CC stress 1.1926484e-07 2.8421142e-06 1.4213802e-05 3.394939e-05
+k, shift Rb, pull, LR vs SM, power 1 -3.0985522e-07 0.62104036 0.99970889 0.050000025
+d or s 0 abs Xqb, ratio to lambda, direct mixing cap, CC stress 1.2219946e-08 1.3987866e-06 6.9947156e-06 9.2351424e-05
+d or s 1 abs Xqb, ratio to lambda, direct mixing cap, CC stress 1.4613768e-08 3.4825013e-07 1.7412992e-06 1.9860526e-05
+k, shift Rb, pull, LR vs SM, power 2 -5.0660079e-07 0.62133815 0.99952397 0.050000067
+d or s 0 abs Xqb, ratio to lambda, direct mixing cap, CC stress 2.9275583e-08 3.3511025e-06 1.6760005e-05 0.0001524874
+d or s 1 abs Xqb, ratio to lambda, direct mixing cap, CC stress 1.1573741e-07 2.7580545e-06 1.3793315e-05 3.2792996e-05

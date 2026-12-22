@@ -880,3 +880,7 @@ The single odd portal predicts zero weak CP and fails before fitting. Heavy firs
 ## [LAW-0415 companion](studies/LAW-0415-bridge/README.md) · 22 December 2026
 
 With one isolated family the strength-two example fails even when arbitrary additional down singlets share that spectral norm. With one heavy state, leading pair 12 gives Δ₁/Δ₂ between .00557 and .01073 on the calibration box. Absolute losses are inaccessible at the supplied scale. No new waiting prediction or emergence preference.
+
+## [LAW-0416](studies/LAW-0416/README.md) · 22 December 2026
+
+Equal paths require T=1. Upper bounds for isolated 1, 2 and 3 are .894, .194 and .299. The 12 exchange implies Δ₁ below .000466 under the stated direct-current envelope, with small positive losses allowed. The calibrated mixture gives a conditional row Bayes factor of 1.0000001 against no loss. The five-operator implication forces sensitivity, leaving the coefficient free. Both matched emergence comparisons tie. No new waiting result. Counts remain 15 supplied, 20 inclusive, one conditional and zero unconditional. Manuscript held.

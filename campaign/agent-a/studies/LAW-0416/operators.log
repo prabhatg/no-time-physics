@@ -1,0 +1,14 @@
+commutator -22*I/3
+31 words through length four, nonzero {'AARA': 3, 'ARAA': -3}
+degenerate skew checked
+distinct interpolation -(r - s)*(r - t)*(s - t)
+toy cycle -16*sqrt(2)/9
+toy cycle 0
+odd reversal alone sat
+[('a', '1'), ('b', '-1'), ('c', '0')]
+isolated area unsat
+nonzero slope required unsat
+degenerate counterexample sat
+[('a', '0'), ('b', '-1'), ('c', '1'), ('r', '1'), ('s', '1'), ('t', '2')]
+interpolation eliminate third unsat
+Kantorovich scalar unsat

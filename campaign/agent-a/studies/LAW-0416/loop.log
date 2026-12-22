@@ -1,0 +1,54 @@
+isolated 3
+A high 6.1415738e-14
+k, unit LR, power, free/zero BF 0.00148 0.99999965 0.05000008 0.99999988
+k, unit LR, power, free/zero BF 0.005 0.99999611 0.050000892 0.9999987
+A low, L, shift 2000 3.047603e-20
+k, unit LR, power, free/zero BF 0.00148 1 0.05 1
+k, unit LR, power, free/zero BF 0.005 1 0.05 1
+finite, log, rotated finite, rotated log 2.3280236e-18 0 2.6779854e-08 2.6840537e-08
+Eq39 kernel and rotated 1.9767135e-18 2.922828e-08
+loop LR power both 1 0.05 1 0.05
+loop LR power both 9.5190993e-07 0.99999851 7.6452842e-10 1
+A low, L, shift 20000 3.047603e-19
+k, unit LR, power, free/zero BF 0.00148 1 0.05 1
+k, unit LR, power, free/zero BF 0.005 1 0.05 1
+finite, log, rotated finite, rotated log 4.2443078e-20 0 2.6842065e-08 2.6840537e-08
+Eq39 kernel and rotated 3.8341469e-20 2.9700722e-08
+loop LR power both 1 0.05 1 0.05
+loop LR power both 9.4969779e-07 0.99999851 7.6275533e-10 1
+isolated 1
+A high 5.7972744e-09
+k, unit LR, power, free/zero BF 0.00148 4.5192839e-06 0.99999267 0.017402382
+k, unit LR, power, free/zero BF 0.005 3.5553905e-09 0.99999999 0.0050068779
+A low, L, shift 2000 4.0748131e-15
+k, unit LR, power, free/zero BF 0.00148 1 0.05 1
+k, unit LR, power, free/zero BF 0.005 0.99999998 0.050000004 0.99999999
+finite, log, rotated finite, rotated log 8.0221052e-15 0 2.2283174e-08 2.2333664e-08
+Eq39 kernel and rotated 6.8108041e-15 2.4320477e-08
+loop LR power both 0.99999999 0.050000001 0.99999993 0.050000015
+loop LR power both 1.1446891e-06 0.99999821 9.1894259e-10 1
+A low, L, shift 20000 4.0748131e-14
+k, unit LR, power, free/zero BF 0.00148 0.99999985 0.050000035 0.99999995
+k, unit LR, power, free/zero BF 0.005 0.99999829 0.050000393 0.99999943
+finite, log, rotated finite, rotated log 1.463215e-16 0 2.2334937e-08 2.2333664e-08
+Eq39 kernel and rotated 1.3217853e-16 2.4713588e-08
+loop LR power both 1 0.05 1 0.05
+loop LR power both 1.1420259e-06 0.99999821 9.1681086e-10 1
+isolated 2
+A high 5.2484602e-09
+k, unit LR, power, free/zero BF 0.00148 5.0233808e-06 0.99999179 0.019221594
+k, unit LR, power, free/zero BF 0.005 3.9332416e-09 0.99999999 0.0055304303
+A low, L, shift 2000 1.9435084e-15
+k, unit LR, power, free/zero BF 0.00148 1 0.05 1
+k, unit LR, power, free/zero BF 0.005 1 0.050000001 1
+finite, log, rotated finite, rotated log 1.9934559e-15 0 2.7491434e-08 2.7553727e-08
+Eq39 kernel and rotated 1.6924536e-15 3.0004917e-08
+loop LR power both 1 0.05 1 0.050000001
+loop LR power both 9.2720703e-07 0.99999855 7.4472707e-10 1
+A low, L, shift 20000 1.9435084e-14
+k, unit LR, power, free/zero BF 0.00148 0.99999997 0.050000008 0.99999999
+k, unit LR, power, free/zero BF 0.005 0.99999961 0.050000089 0.99999987
+finite, log, rotated finite, rotated log 3.6360214e-17 0 2.7555297e-08 2.7553727e-08
+Eq39 kernel and rotated 3.2845754e-17 3.0489912e-08
+loop LR power both 1 0.05 1 0.05
+loop LR power both 9.2505261e-07 0.99999855 7.4299999e-10 1
