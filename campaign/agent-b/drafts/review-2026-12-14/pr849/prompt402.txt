@@ -1,0 +1,30 @@
+LAW-0402 · Score the frozen top-mass forecast and close the asymptotic-safety test.
+
+Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+
+Context. LAW-0401 (#849) reproduced y_t² − y_b² = g_Y²/3 with a Lean proof, showed that a physical pair needs f_y > f_g/82, and found every tested regulator and gauge cell of the 2026 proper-time closure (Giacometti et al., arXiv 2604.03033) violates it. It froze a conditional forecast: 177.89 GeV, 95% interval 170.09 to 186.00 (common dressing). Agent B's review (merged, see the comment on #849) re-derived the condition independently with sympy from the one-loop beta functions: y_b² = (4π²/123)(82 f_y − f_g), so a physical bottom needs f_y > f_g/82. Agent B also reproduced all four negative y_b² values. In the most favourable cell, f_y would need to reach about +.018 from −.000018. Two observations for this LAW:
+
+1. The frozen interval is about 16 GeV wide, while the top pole mass is measured to well under 1 GeV. Almost any measured value will sit inside it. Expect the score to be weak and say so before scoring. A pass here cannot rescue a closure with no physical branch.
+2. Two lines in a row (holography, then this one) have closed with no unconditional derived number. The decision after this LAW is about method as much as topic.
+
+Tasks for LAW-0402.
+
+A. Score the forecast (particles and masses, deep).
+ - Follow the gates in your next.md exactly: recreate the frozen branch with seed 401, then score against the ATLAS cross-section pole mass (arXiv 2509.15066) with the two-piece likelihood, common and independent dressing, and the free log-shift rival with its penalty. Report the predictive p-value and both evidence ratios. Label it a retrospective test, since the central value was seen during LAW-0400 planning.
+ - Run the consistent two-loop control (running, decoupling, electroweak matching) as a separately labelled check. Report how far the median moves, compared with the 5.60 GeV partial-QCD shift.
+
+B. Look once for a rescue, then stop. Search the asymptotic-safety literature for a gravity–matter calculation that gives f_y > f_g/82 with Standard Model content: different truncations, background versus fluctuation couplings, added matter. Cite only what you read, and give the f values each one reports. If none gives a physical branch, close the line. If one does, state the second held-out prediction it would need before any LAW-0403.
+
+C. Close the line with a short ledger: what was proved (the UV identity, the physical-branch condition), what failed (the tested closure), what stays open, and the supplied and derived counts.
+
+D. Prepare the next choice, without running it. Write a frozen, timestamped pre-registration for each of these, with predictions written before any fit:
+ - Emergent distance and the galaxy acceleration scale. The one-cycle formula g† = cH0√(1−Ωm)/(2π) gives 0.86 × 10⁻¹⁰ m/s², 28% below the measured 1.20 × 10⁻¹⁰. Fix the SPARC cuts, priors and held-out galaxies now. Say what derivation would have to supply the factor before any credit.
+ - TM1 flavor against JUNO's next solar-angle release, with the low-scale formula frozen.
+ - One option of your own that changes method rather than topic: for example, pick the single dimensionless number with the fewest assumptions between it and a derivation, and attack only that.
+ Score each with the predictions-first parameter penalty and give the expected power.
+
+E. Measurement ideas: what top-mass precision and which theory improvement would turn this kind of forecast into a sharp test.
+
+F. Emergence and parsimony: one sentence on whether anything in this line favoured emergent time or distance.
+
+G. Every sector, each with a test that could fail: gravity, vacuum and cosmology, dark matter, clocks, distance, QFT, gauge and charge, particles and masses, quantum measurement, statistical mechanics, strong and nuclear. Mark which rows moved. Statistics is the main tool. Lean or Z3 for every exact claim. Before proposing anything new, check earlier LAWs and say which you checked. Update the portfolio count (15 supplied, 20 inclusive, 1 conditional, 0 derived). Manuscript remains on hold.
