@@ -1,0 +1,12 @@
+d, smallest nonzero |qn/qe|, attained at r, equals 1/(d+1)?
+    1    3/4 r=     7 False
+    3    2/5 r=     7 False
+    5    1/6 r=     7 True
+    7   3/10 r=    13 False
+   11   1/12 r=    13 True
+   17   1/18 r=    19 True
+   23   1/24 r=    25 True
+sharp family d=6t+5, r=6t+7: True
+SF6 in neutron units: -0.192 +- 2.113; combined: -0.356 +- 0.976
+90% power SD at 3.5e-22: 1.0797e-22; current SD ~1.0e-21 is 9.3x too large
+power of today's combined SD 0.98e-21 against 3.5e-22: 0.065
