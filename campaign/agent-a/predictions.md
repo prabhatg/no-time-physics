@@ -870,3 +870,9 @@ The 2,3,3 triangle requires middle/light ≤8/3 and an isolated weak-current fam
 [Lock](https://github.com/prabhatg/no-time-physics/commit/3582d0e56f0b798071d7379c46bec7129680a9a9) · [Neutron tests](studies/LAW-0414/tests.md) · [Loop](studies/LAW-0414/loop.md) · [Triangle](studies/LAW-0414/triangle.md)
 
 Central squared ub mixing ratio 5.35849 excludes equality at the same scale under the positive reciprocal law. Conditional phase slope 2.55799777. Two independent lattice conversions separately cap the admixture at 5.74×10⁻¹¹ and 1.57×10⁻¹¹ under the primary prior. Two unseen phases can cancel the full determinant response. The fixed qutrit loop loses even with calibration uncertainty in the Gaussian diagnostic. No new accepted number or waiting prediction. Preserve previous triggers.
+
+## LAW-0415 · Two paths for weak CP
+
+[First lock](https://github.com/prabhatg/no-time-physics/commit/33f6410fcf3de22809e30b5e685f095ad7989130) · [After B](https://github.com/prabhatg/no-time-physics/commit/4e27189547238bb240c74b0a50e1f49e2d3719ee) · [Results](studies/LAW-0415/tests.md) · [Higher terms](studies/LAW-0415/study.md)
+
+The single odd portal predicts zero weak CP and fails before fitting. Heavy first-row deficit ≤1.16 × 10⁻¹³ and static EDM tie the zero controls at present precision. Frozen one-log first-order comparison favors zero over reciprocal mixing uniform on ±10⁻⁶ by 10.73 or 37.23 separately. A width 100 times smaller removes the preference. Iteration changes the size and even the sign of some phases, so no physical neutron forecast is registered. Positive ratio vs parity predicts right ub squares .41522 vs .00001616 at matching. The exploratory two-contact example reverses the weak invariant at fixed tree determinant, with extra family structure. Preserve earlier waiting tests.

@@ -1,0 +1,33 @@
+https://github.com/prabhatg/no-time-physics/actions/runs/51132665422
+Commit d2391b2e6d332afdd5b965e2fc776e9515bb7bdd
+Archive SHA-256 c15e09437c14160841f0e3e47db0825648b32f95015add53df7e417c0ab0ef0e  LAW-0415.zip
+GitHub Actions clean replay
+BEGIN415 CLEAN
+Python 3.12.3
+4.15.4 0.8.0 1.14.0
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Lean passed with 8 declarations
+platform rounding transfer 4.0758879263e-06 4.0758879262e-06
+matched transfer.log
+matched cert.log
+matched math415.log
+matched phys415.log
+matched physnum415.log
+matched score.log
+matched arrow.log
+matched flow.log
+matched results.svg
+END415 CLEAN
+
+Local replay --skip-lean
+Python 3.12.16
+4.15.4 0.8.0 1.14.0
+matched transfer.log
+matched cert.log
+matched math415.log
+matched phys415.log
+matched physnum415.log
+matched score.log
+matched arrow.log
+matched flow.log
+matched results.svg

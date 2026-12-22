@@ -1032,3 +1032,23 @@ Scalar time order fails the reflection gate. A distinct reciprocal quark hypothe
 |Quantum measurement|Moved. A per-event parity reset fails. Tilting the branch is detectable in 258 ideal SWAP pairs.|Calibrated apparatus|Triple records|
 |Statistical mechanics|Moved. Run-wide orientation and independent event signs have different predictions. The same-domain copy ties.|Domain persistence external|No correlation length derived|
 |Strong and nuclear|Deep. Neutron EDM constrains the positive filter under real admixture. A two-phase rival cancels the entire effect.|Ramsey time supplied|Hadronic conversion supplied|
+
+## LAW-0415 · Reversal and radiative stability
+
+[Report](studies/LAW-0415/README.md) · [Prior work and mechanism](studies/LAW-0415/memory.md) · [Ledger](studies/LAW-0415/register.md) · [Agent B brief](LAW-0415-handoff.md)
+
+|Sector|What changed and what could fail|Time input|Distance input|
+|---|---|---|---|
+|Gravity|Control. A reversal of bare records leaves a gravitational Pontryagin term free. Test the assumed discrete symmetry on the Planck operators below.|A true microscopic reversal must be added|Metric, cutoff supplied|
+|Vacuum and cosmology|Control. Restoring the broken discrete symmetry after inflation risks walls. Reject an exact stable-wall history if its energy dominates.|Cooling history external|Domain size absent|
+|Dark matter|Control. No oscillating source or cold relic follows. A verified common oscillating EDM and halo signal requires another field.|Coherence time external|Halo distribution absent|
+|Clocks|Moved. Static conjugate domains predict zero drift. Independent reversals of order and the local memory test whether the signs lock.|Order alone, duration calibrated|No baseline inferred|
+|Distance|Control. 258 two-copy SWAP trials can detect the old tilt. Conjugating the phase at fixed purity defeats this ruler.|Pairing gate supplied|Internal entropic ruler only|
+|QFT|Deep. All four real reciprocal pencils acquire an angle. A positive ratio delays leakage. Test the next coefficient and matching terms.|RG scale independent of elapsed time|Local two-doublet EFT supplied|
+|Gauge and charge|Moved. The heavy down singlet is anomaly free. Test the row deficit and three distinct right-handed mixing patterns.|Decay exposure supplied|Heavy scale inherited|
+|Particles and masses|Deep. One odd amplitude predicts zero weak invariant. Two paths reverse its sign at fixed determinant. Demand the ten charged observables.|Order of contacts supplied|Family adjacency supplied|
+|Quantum measurement|Moved. Signed neutron EDM and beta/kaon unitarity tests have different nulls. Recheck power after marginalizing the slope.|Ramsey clock external|Hadronic matching external|
+|Statistical mechanics|Moved. A local ordered memory can be odd under true T. A common memory phase is removable. Test disorder and independent domain signs.|No arrow-to-duration conversion|Adjacency external|
+|Strong and nuclear|Deep. The apparent neutron preference depends on the admixture width. Additional sources could invalidate both conversions.|Laboratory exposure|Nuclear matrix elements external|
+
+Ten quark calibrations. Two reciprocal phases constrained by two real traces, four central branches. No canonical parity on any. A positive square root delays the strong phase, while the Hermitian control survives the restricted flow. Nine charged parameters in the single-memory test fail on the absent weak phase. Portfolio 15 supplied, 20 inclusive, one conditional, zero unconditional. No evidence preference for emergent time or distance. Manuscript on hold.
