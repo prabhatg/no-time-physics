@@ -1068,3 +1068,7 @@ Use the same charged inputs, positive branch and one hard heavy mass. Hold out t
 ## LAW-0418 · Matched split observations
 
 [Protocol](studies/LAW-0418/protocol.md) and [transfer audit](studies/LAW-0418/data.md). Compare retarded beats with surveyed relay latency, common atomic endpoints and measured pulse sensitivity. Supply tP, c, axes, synchronous marks, reference frequencies and preparation conventions. The one-sided round-trip displacement factor is 8 tP L²/15 before the squared age filter. Undo the LVK wave overlap before fitting synchronous cross strain. Free correlated power or unknown instrument history can remove identification. A matched metric copy survives all calibrated channels.
+
+## LAW-0419 · Cost, equilibrium and support
+
+[Study](studies/LAW-0419/README.md). A cut trit fixes 4 ln 3 ordinary Planck areas conditionally. A square, one draw per crossing, full gain and a shared schedule remain supplied. Distinguish preloaded marks, controlled displacements and measured heat. The one-stream 1 K reset comparison uses the Delić total 2π×20.6 kHz in the 305 kHz mode. The O4a pressure conversion assumes a white force on one free test mass. CUORE supplies refrigerator capacity. Neither estimates universal heating. Temporal gates, spatial support, reservoir and work meters are external.

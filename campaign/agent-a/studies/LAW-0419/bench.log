@@ -1,0 +1,28 @@
+cell ratio, area m2, time s, equivalent A 2.09629415 1.14795353e-69 1.13016395e-43 1.39752943
+Holometer logLR, power, upper on g -25.1735965 1 0.469456817
+top,m, free/null, log10 fixed/free 2.09629415 1 0.185896583 -10.2020254
+top,m, free/null, log10 fixed/free 1 1 0.389693917 -10.5234777
+top,m, free/null, log10 fixed/free 2.09629415 2 0.477477169 -10.6117067
+top,m, free/null, log10 fixed/free 1.39752943 2 0.584787713 -10.6997523
+O4a_HL logLR, power, upper on g -2.78545132e+13 1 0.000407229166
+top,m, free/null, log10 fixed/free 2.09629415 1 8.31789742e-08 -1.20970614e+13
+top,m, free/null, log10 fixed/free 1 1 1.74367597e-07 -1.20970614e+13
+top,m, free/null, log10 fixed/free 2.09629415 2 0.000270606622 -1.20970614e+13
+top,m, free/null, log10 fixed/free 1.39752943 2 0.000331424073 -1.20970614e+13
+clock design T rms power fixed/free 0.6 2.8447376e-22 0.0500000001 1
+clock design T rms power fixed/free 1 2.20352427e-22 0.05 1
+O4a median PSD ratios model / detector 382.109557 605.53691
+one trit each crossing at 1 K W, CUORE 12 mK W, allowable fraction 1.34210435e+20 1.61052522e+18 5.89869683e-24
+Delić power W, SD, U95, fraction, q90 (zero-known-background) 2.6157905e-23 2.92054279e-24 3.09617704e-23 2.30695701e-43 6.36812747e-44
+width, log10 BF full/free, zero/free, nominal power full 1 -4.58563768e+86 25.8438371 1
+width, log10 BF full/free, zero/free, nominal power full 1e-42 -4.58563768e+86 -16.1561629 1
+width, log10 BF full/free, zero/free, nominal power full 1e-45 -4.58563768e+86 -0.0922674976 1
+free/zero for background U[0,2y], width=1 1.9490217e-43
+Delić power W, SD, U95, fraction, q90 (zero-known-background) 2.66658254e-23 3.80940363e-24 3.29317368e-23 2.45373892e-43 8.30625322e-44
+width, log10 BF full/free, zero/free, nominal power full 1 -2.69533592e+86 32.5076246 1
+width, log10 BF full/free, zero/free, nominal power full 1e-42 -2.69533592e+86 -9.49237545 1
+width, log10 BF full/free, zero/free, nominal power full 1e-45 -2.69533592e+86 -0.0545573561 1
+free/zero for background U[0,2y], width=1 1.98686678e-43
+O4a h strain ASD F ASD P fraction 1.00193045e-23 1.0125985e-13 6.40847325e-29 4.7749441e-49
+O4a l strain ASD F ASD P fraction 7.82004449e-24 7.90330834e-14 3.90389267e-29 2.90878475e-49
+single contact uncompute carries trit, cost fraction free, equal model BF 1
