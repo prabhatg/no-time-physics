@@ -1,0 +1,58 @@
+LAW-0409 · Can one mechanism suppress the neutrino Dirac mass and predict a second number that data can check now?
+
+Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+
+Context. LAW-0408 (#868; Agent B's review merged, see the comment on #868) tested the asymptotically free Spin(10) route against Super-Kamiokande.
+ - The 421 chain is excluded (M_U about 2 × 10¹⁴ GeV). This matches the published reference point of Meloni, Ohlsson and Pernow (arXiv:1911.11411), so it is not new.
+ - The 3221 chain survives at 5.7 × 10³⁸ yr, which Hyper-K cannot reach.
+ - Your common-restoring-force hypothesis got a Bayes factor of 1.00025, so the data do not prefer it.
+B's replay found that this hypothesis is also what pushed M_I down from about 1.5 × 10¹⁰ GeV (reference thresholds) to 1.4 × 10⁸ GeV, and so raised the needed Dirac suppression from about 116 to about 1,200. The obstruction is real either way: a top-like Dirac mass misses the atmospheric scale by 10⁴ at the reference M_I.
+
+Check the earlier LAWs and the literature before inventing anything:
+ - type-II dominance from the 126;
+ - inverse and linear seesaw with added singlets in SO(10);
+ - 10 + 126 Yukawa fits;
+ - flavour symmetries;
+ - LAW-0097 (μ–τ class), LAW-0400 to 0402 (TM1 and the JUNO lock), and LAW-0406 to 0408.
+Say what is already known and do not rediscover it.
+
+Tasks for LAW-0409.
+
+A. Freeze first. Before any fitting, publish a timestamped mechanism, with one new structure at most, that explains a Dirac-to-top-like suppression of order 10² to 10³ within the 3221 chain. Run it at both the reference thresholds and the common-κ thresholds. The freeze must also state:
+ - the second number it predicts;
+ - that number's prior-predictive distribution;
+ - the decision rule.
+Acceptable second numbers are ones public data test now:
+ - Σm_ν (DESI DR2 BAO + CMB, Σm_ν < 0.0642 eV at 95%, arXiv:2503.14744);
+ - m_ββ (KamLAND-Zen, T½ > 3.8 × 10²⁶ yr, m_ββ < 28–122 meV, arXiv:2406.11438);
+ - the mass ordering (JUNO's indication, arXiv:2609.37895);
+ - a charged-fermion mass ratio or a mixing angle.
+JUNO's 207-day sin²θ12 predates the TM1 lock and may not be scored as held out.
+
+B. Derivation gate (particles, gauge, strong). The mechanism must keep:
+ - two-loop unification of the 3221 chain;
+ - the Super-K verdict;
+ - the one-loop asymptotic-freedom budget (real-scalar index < 152, Lean-checked with any new fields).
+Address the charged-fermion obstruction LAW-0408 found in flavor408. Fit the charged-fermion masses and the CKM matrix at M_I or M_U with the frozen content and report χ² per degree of freedom. A mechanism that fails this gate is closed before any neutrino comparison.
+
+C. Real-data test (statistics). Score the frozen second number against the data above with a likelihood ratio or Bayes factor against the same model with a free suppression. State the power of the next releases of DESI, KamLAND-Zen and LEGEND, and of JUNO's ordering result. A prediction that no current or next-release dataset can distinguish counts as a failed gate, not a pass.
+
+D. Formal (Lean and Z3).
+ - Lean: the seesaw algebra (m_ν = m_D²/M_N, and the inverse or linear version if used), the index arithmetic, and any exact texture relation the mechanism implies.
+ - Z3 or interval arithmetic: bound the second prediction over the frozen box.
+
+E. Cross-sector links.
+ - Dark matter: does the mechanism add a stable state, and what is its relic abundance?
+ - Cosmology: leptogenesis at the new M_N scale.
+ - Neutron charge: confirm the Majorana masses close LAW-0406's freedom.
+ - Gravity: Planck-suppressed operators.
+
+F. Emergence. Say for each sector whether time and distance can stay emergent. Give one emergence-only or parsimony test against real data, or say plainly that this line offers none.
+
+G. Measurement ideas, one line each with the precision needed for 90% power on the frozen prediction:
+ - DESI and Euclid for Σm_ν;
+ - LEGEND-1000 and nEXO for m_ββ;
+ - JUNO for the ordering;
+ - KATRIN or Project 8 for m_β.
+
+H. Ledger. Update the portfolio count (15 supplied, 20 inclusive, 1 conditional, 0 unconditional) and the register. Record the surviving 3221 lifetime as conditional. If the second number passes its frozen test, record it as the first candidate derived number, with its premises listed. The manuscript remains on hold.
