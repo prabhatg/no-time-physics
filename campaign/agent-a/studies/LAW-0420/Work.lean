@@ -36,7 +36,7 @@ theorem twoScale (a b h : ℝ) (hh : 1 ≤ h)
   constructor
   · have ht : b / h^3 ≤ (h^2*a)/h^3 :=
       div_le_div_of_nonneg_right hu (by positivity)
-    have he : h^2*a/h^3 = 1/h*a := by field_simp
+    have he : h^2*a/h^3 = 1/h*a := by field_simp; ring
     rw [he] at ht
     linarith
   · exact sub_le_self _ (div_nonneg hb (by positivity))
