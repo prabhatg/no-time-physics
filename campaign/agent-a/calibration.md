@@ -952,3 +952,23 @@ The polynomial 3221 portal with a complex 10 removes the specific high-energy gr
 |Quantum measurement|Exposure|Detector geometry|
 |Statistical mechanics|Cooling history|Thermal density|
 |Strong and nuclear|Livetime|Lattice and nuclear conversion|
+
+## LAW-0411 · Shared charged and Majorana direction
+
+[Study](studies/LAW-0411/README.md) · [Freeze](https://github.com/prabhatg/no-time-physics/commit/4a82b7bfc8c2c7a9dc1bb05ce5f3fe54d2e1b7ce) · [Theorem ledger](studies/LAW-0411/study.md) · [Selection ledger](studies/LAW-0411/register.md)
+
+The 13 charged inputs, linear interpolation in log scale, portal matching, canonical normalization and family assignment are supplied. Two charged points interpolate with 15 coordinates. Neither the equally weighted pair nor the coefficient stress box forms a posterior. The independent angular certificate covers every fit in the box. A light spinor doublet moves MI from 5.14×10⁸ to 1.74×10⁸ GeV at central gauge inputs. No viable arm earns an inferred mass, proton rate or new constant. Time and space can independently be emergent if their standards below are recovered.
+
+|Sector|Test and outcome|Time supplied|Distance supplied|
+|---|---|---|---|
+|Gravity|Moved. Two spinor insertions at the Planck cutoff give at most .62 GeV. The required second mass exceeds 124 TeV.|Energy reference|Reduced Planck length|
+|Vacuum and cosmology|Moved. Relax the mass screen to 1 eV. The operator still fails. No viable leptogenesis history follows.|Expansion history|Comoving volume|
+|Dark matter|Control. Test for a produced keV state with radiative decay. No abundance or line is predicted.|Decay exposure|Halo column|
+|Clocks|Control. Rescale every mass and frequency standard. The rank and splitting count stay fixed.|Spectroscopic second|None needed for rank|
+|Distance|Control. Shift a common baseline calibration. Two zero masses still give only one oscillation scale.|Phase reference|Reactor baseline|
+|QFT|Deep. A rank-one Majorana matrix need not leave exact Dirac pairs. A projection bound survives arbitrary left mass.|Canonical evolution|Local field basis|
+|Gauge and charge|Moved. Adding a spinor changes both running and parity. A neutral Majorana term still fixes neutron charge.|Coupling reference|Threshold scales|
+|Particles and masses|Deep. The full charged box forces a smallest Dirac mass above 34.82 keV. No frozen route passes.|Mass unit|Matching scale|
+|Quantum measurement|Moved. Counting three small masses can miscount weak states. Test their active weight.|Detector gate|Source geometry|
+|Statistical mechanics|Control. A fully thermalized extra light species fails the Planck proxy. A colder one need not.|Thermal history|Thermal volume|
+|Strong and nuclear|Control. Recheck the proton threshold only after neutral viability. No new lifetime or double-beta target.|Nuclear exposure|Hadron scale|

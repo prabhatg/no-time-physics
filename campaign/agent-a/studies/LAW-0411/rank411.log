@@ -1,0 +1,12 @@
+SymPy 1.14.0
+rank-one p(x) -3*t*x**5 + 28*t*x**3 - 49*t*x + x**6 - 14*x**4 + 49*x**2 - 36
+t 1 M^2 squarefree True
+t 1000000000 M^2 squarefree True
+three light, only two active combinations (x - 2)*(x + 2)*(100*x - 1)*(100*x + 1)*(x**2 - 100*x - 9)/10000
+full-rank aligned control (x**2 - 100*x - 9)*(x**2 - 100*x - 4)*(x**2 - 100*x - 1)
+squared triangular singular polynomial a**2*b**2 - a**2*x - b**2*x - e**2*x + x**2
+sharp example (x - 2)*(x - 1)*(x + 1)*(x + 2)*(x**2 - 20*x - 9)
+sharp example (x - 4)*(x + 4)*(2*x - 1)*(2*x + 1)*(x**2 - 20*x - 9)/4
+sharp example (x**2 - 10*x - 4)**2*(x**2 - 10*x - 1)
+illustrative lower bound eV 0.192677217899
+passed
