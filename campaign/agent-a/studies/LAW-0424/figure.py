@@ -34,8 +34,8 @@ for k,(label,tpl,obs) in enumerate([('Extra line, correct model',h,h),('Extra li
     x=projection(obs[1],tpl)
     y=467+35*k
     text(42,y+5,label)
-    stroke(612,y,612+760*x,y,blue if x>0 else red,14)
-    text(612+760*x+(12 if x>0 else -12),y+5,'%.3f'%x,15,ink,'start' if x>0 else 'end')
+    stroke(612,y,round(612+760*x,2),y,blue if x>0 else red,14)
+    text(round(612+760*x,2)+(12 if x>0 else -12),y+5,'%.3f'%x,15,ink,'start' if x>0 else 'end')
 stroke(612,450,612,555,ink,1.5)
 text(612,570,'0',13,align='middle')
 text(38,596,'Computed scores use the full band. Assumed noise SD along the score direction is 0.01.',14)
