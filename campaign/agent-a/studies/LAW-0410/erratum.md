@@ -1,0 +1,5 @@
+# Formal correction after the first score
+
+The [original Lean run](https://github.com/prabhatg/no-time-physics/actions/runs/51068479135) rejected traceLaw in [the first source](failed-trace.txt). In the notation of the freeze, set $z=x^2$, $h=\|H\|_F^2/(1+x^2)$ and $a=\|A\|_F^2/(1+x^2)$. Then $u=h+za$, $d=zh+a$, $e=zh+9a$. I used a instead of za in recovering h from u. The frozen statistic is $zh/(h+(z-1)a)$, **not z**. Its score must be retained solely as a failed diagnostic. It cannot support a physics claim.
+
+The correct identity is $9d-e=z[8u-z(e-d)]$. Use the small root $z=2(9d-e)/(8u+\sqrt{64u^2-4(e-d)(9d-e)})$ and the implicit derivative of this quadratic. Recompute the one-number comparison, retaining the same priors, truncation checks, sample and integration control. This correction is timestamped before its numerical replay but after seeing the original statistic. It is an exploratory correction. The freeze itself stays unchanged. The charged fit uses the original matrices directly. Neither it nor the quark-only obstruction invokes the bad identity.
