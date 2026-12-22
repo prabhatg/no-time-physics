@@ -1,0 +1,21 @@
+reset inferred mean and central95 8.262944746e-05 2.7378049147e-06 0.00025274366178
+size threshold Pr_under flat population prior 0.04 2.0214156694e-05 0.17629759014
+size threshold Pr_under flat population prior 0.05 9.4032898434e-05 0.64831299596
+e q iid17 adaptive17 adaptive18 adaptive19 .05switch_power_if_iid_bad=e 8.3e-05 0.50911005549 0.038891714413 0.048836481818 0.021975504889 0.0095929280608 0.75437397649
+e q iid17 adaptive17 adaptive18 adaptive19 .05switch_power_if_iid_bad=e 0.000252 0.51587250755 0.044790744182 0.062774431895 0.031275498437 0.015556586234 0.51638224717
+e q iid17 adaptive17 adaptive18 adaptive19 .05switch_power_if_iid_bad=e 0.0029 0.55377350649 0.092260091441 0.15925392263 0.10122271682 0.065067952199 0.0027298173002
+e q iid17 adaptive17 adaptive18 adaptive19 .05switch_power_if_iid_bad=e 0.0067 0.58157885756 0.14606815936 0.24651320853 0.16875389173 0.11612083351 7.5779682989e-06
+Bell ideal_size minimum_wins_at_05 power_q80 qstar 0.03907767139 196 0.53813193382 0.75328920057
+number_bounded_settings bias_threshold e_threshold 1 0.0065784011449 4.3277234542e-05
+counterfactual conditional e Bell local win tail 8.3e-05 0.75455502774 0.054822862497
+counterfactual conditional e Bell local win tail 0.0001 0.75499974999 0.056604766525
+counterfactual conditional e Bell local win tail 0.000252 0.75793625378 0.069582329788
+number_bounded_settings bias_threshold e_threshold 2 0.0033000911742 1.0890720366e-05
+counterfactual conditional e Bell local win tail 8.3e-05 0.75902706238 0.074968421826
+counterfactual conditional e Bell local win tail 0.0001 0.75989950999 0.079509012456
+counterfactual conditional e Bell local win tail 0.000252 0.76562057106 0.11480128805
+iid tally LR q=.8 vs .75 and BF flat q vs .75 5.5595442116 0.35531420009
+delta J, ground pinching J, blind unbiased kTln2 J, 79 gaps J 3.313035075e-24 1.6565175375e-24 1.9139859234e-25 2.6172977092e-22
+latched bits B/kT B[J] endpoint_error_per_bit 1 20.722765628 5.7221731284e-24 0.0009995
+latched bits B/kT B[J] endpoint_error_per_bit 600 27.119695284 7.4885560348e-24 1.6674977754e-06
+finite clock phase width for .001 write error per latch fraction of t_gate 0.020135041633

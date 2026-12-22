@@ -1,0 +1,10 @@
+doublets_isometry_reversal_and_averaged_instruments exact
+c sign_tilt p_guess_Z p_guess_Y work_ground_over_gap 0.999 0.044710177812 0.52235508891 0.5 0.5
+N battery_mean v w eig_error ground_bound 1 1 0 0 0.5 1
+N battery_mean v w eig_error ground_bound 16 8.5 0.98297309968 0.98199012658 0.0090049367079 0.59446611997
+N battery_mean v w eig_error ground_bound 128 64.5 0.99970346985 0.99870376638 0.00064811681235 0.52544988717
+N battery_mean v w eig_error ground_bound 156 78.5 0.99979980374 0.99880000394 0.00059999803045 0.52448750769
+N battery_mean v w eig_error ground_bound 157 79 0.99980232977 0.99880252744 0.00059873627985 0.52446176189
+N battery_mean v w eig_error ground_bound 255 128 0.99992470184 0.99892477714 0.00053761143135 0.52318021582
+visibility_for_q51_min_N_ideal 0.99979998 157
+independent_flagged_leakage_2pct_ground_q 0.51

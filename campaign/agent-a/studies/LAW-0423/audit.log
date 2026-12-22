@@ -1,0 +1,31 @@
+p cap envelope shortfall_bound imperfect_detection_90% 0.01 0.03394508384 0.033945084998 3.8006723705e-08 0.034169017429
+per_site_bad retained power unresolved_or_aborted 0 0.99999996199 0.91082870661 3.8006723657e-08
+per_site_bad retained power unresolved_or_aborted 1e-05 0.88824772622 0.80904155837 0.11175227378
+per_site_bad retained power unresolved_or_aborted 0.0001 0.31370372784 0.28573037155 0.68629627216
+per_site_bad retained power unresolved_or_aborted 0.001 6.5389646748e-05 5.9558769637e-05 0.99993461035
+expected_uncapped_attempts flag_entropy_bits 2400 193.90352615
+p cap envelope shortfall_bound imperfect_detection_90% 0.05 0.042834076673 0.042834076673 2.6902851971e-99 0.044117293945
+per_site_bad retained power unresolved_or_aborted 0 1 0.91082874123 0
+per_site_bad retained power unresolved_or_aborted 1e-05 0.97746898034 0.89030684095 0.022531019658
+per_site_bad retained power unresolved_or_aborted 0.0001 0.7970174992 0.72594644553 0.2029825008
+per_site_bad retained power unresolved_or_aborted 0.001 0.11372817172 0.10358688749 0.88627182828
+expected_uncapped_attempts flag_entropy_bits 480 137.47053942
+p cap envelope shortfall_bound imperfect_detection_90% 0.1 0.056242996853 0.056242996853 9.759062458e-233 0.059222270808
+per_site_bad retained power unresolved_or_aborted 0 1 0.91082874123 0
+per_site_bad retained power unresolved_or_aborted 1e-05 0.98926072737 0.90104710306 0.010739272625
+per_site_bad retained power unresolved_or_aborted 0.0001 0.89786439897 0.81780070031 0.10213560103
+per_site_bad retained power unresolved_or_aborted 0.001 0.34842222603 0.31735297755 0.65157777397
+expected_uncapped_attempts flag_entropy_bits 240 112.55894246
+two_tests size largest_sufficient_p 0 0.04 0.03798048758
+two_tests size largest_sufficient_p 0 0.05 0.077958885911
+two_tests size largest_sufficient_p 1 0.04 0.0086914905052
+two_tests size largest_sufficient_p 1 0.05 0.018394420489
+two_tests p envelope 0.005 0.036476387075
+two_tests p envelope 0.01 0.041286659334
+two_tests p envelope 0.02 0.051755329276
+two_tests p envelope 0.05 0.089374232063
+announced setting, N=6000 p=.05 reject 1
+p power max independent per-site bad rate 0.01 0.9 1.0069941781e-06
+p power max independent per-site bad rate 0.01 0.8 1.0950951735e-05
+p power max independent per-site bad rate 0.05 0.9 5.2470317765e-06
+p power max independent per-site bad rate 0.05 0.8 5.7065498872e-05
