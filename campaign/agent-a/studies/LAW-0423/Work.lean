@@ -64,6 +64,27 @@ theorem memory (r : ℝ) : (1-r)^2+r^2+2*r*(1-r)=1 := by ring
 theorem odds (x y : ℝ) (h : x=y) (hy : y ≠ 0) : x/y=1 := by
   rw [h, div_self hy]
 
+-- Components may be obtained by separating real and imaginary parts.
+-- v is the vector after acting with the exterior guess contraction.
+theorem guessing {ι : Type} [Fintype ι] (u v : ι → ℝ) (e p : ℝ)
+    (hu : ∑ i, (u i)^2 = 1-e)
+    (hv : ∑ i, (v i)^2 ≤ e)
+    (hp : p = 1/2 + ∑ i, u i * v i) :
+    p ≤ 1/2 + Real.sqrt (e*(1-e)) := by
+  let b := ∑ i, u i * v i
+  have hcs : b^2 ≤ (∑ i, (u i)^2)*(∑ i, (v i)^2) := by
+    unfold b
+    exact Finset.sum_mul_sq_le_sq_mul_sq Finset.univ u v
+  have hh : 0 ≤ 1-e := by rw [← hu]; positivity
+  rw [hu] at hcs
+  have he : b^2 ≤ e*(1-e) := by
+    rw [mul_comm e]
+    exact hcs.trans (mul_le_mul_of_nonneg_left hv hh)
+  rw [hp]
+  have hsq := Real.sqrt_le_sqrt he
+  rw [Real.sqrt_sq_eq_abs] at hsq
+  exact add_le_add (le_refl _) ((le_abs_self b).trans hsq)
+
 end L423
 #print axioms L423.circle
 #print axioms L423.pair
@@ -77,3 +98,4 @@ end L423
 #print axioms L423.eigen
 #print axioms L423.memory
 #print axioms L423.odds
+#print axioms L423.guessing
