@@ -900,3 +900,7 @@ The shared exchange with CP predicts real quark mixing and fails. At the specifi
 ## LAW-0420 · Two-scale transverse response
 
 [Study](studies/LAW-0420/README.md) · [Evidence](studies/LAW-0420/evidence.md). For a common positive scalar spectrum at s=r, the normalized near-minus-scaled-far difference lies between 1−1/√2 and 1 times the radial drop. A normalized unit-range pole predicts .22229456. All eight synthetic differences matched within .0001 after correction of the box weight. Conserved switching changes the active observable. A calibrated compact variance can bound lag truncation but the current costs are prohibitive. Cassini supplies a separate conditional long-range check. A fundamental spacetime with the same instrument ties.
+
+## LAW-0421 · Same-source clock comparison
+
+[Study](studies/LAW-0421/README.md) · [Inverse tests](studies/LAW-0421/inverse.md). T gives zero local ratio response and zero rescaled massless difference. Electromagnetic-only variation predicts solar η(Be−Al)=−.00101976 kα in the reference composition approximation. A fifth Earth Ti-46 minus Ti-50 test has conditional mean 4.54×10⁻¹² and propagated SD 1.08×10⁻¹¹ under independent errors and nominal measured-mass model. A surface-coefficient change moves the forecast. No detection or selected strength.
