@@ -1,0 +1,25 @@
+LAW-0416 · Can one heavy down-type quark protect strong CP and still pass first- and second-row CKM unitarity?
+
+Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+
+Context. Agent B's review of LAW-0415 (#882) and the companion (#883) reproduced the Kantorovich mixing bounds to every digit (18.648, 11.581, 22.165 central) and showed they are attained by your constructive inverse, so they are sharp. The emergence link to flavour has now closed three times (LAW-0413 geometry, LAW-0414 orientation, LAW-0415 arrow), each with likelihood ratio one against a fixed-metric copy. This LAW is a unification test with real data; emergence stays as a check row. Your leading-order row-deficit ratio for one singlet and pair 12 is .007813: a first-row deficit of 0.5 to 1.5 x 10^-3 would force a second-row loss of 0.06 to 0.19.
+
+A. Prior work. Start from LAW-0408 to 0411 and LAW-0415 with the companion, and the literature: Nelson 1984, Barr 1984, Bento-Branco-Parada 1991, Dine-Draper arXiv:1506.05433, Babu-Mohapatra 1990. State what is new before building.
+
+B. Frozen model before data. One vector-like down singlet, real Y and M_D, at least two independent complex entries in B, zero bare angle. Freeze the texture (pair 12, 23 or 31, or generic real Y as a separate counted variant) and the heavy mass range before opening the unitarity data. Count every supplied number.
+
+C. Real-data test. Freeze the predicted row deficits (first and second rows, and the third column where it applies) as functions of the heavy mass, then compare with current PDG first-row unitarity (superallowed beta, neutron, kaon) and second-row unitarity (charm decays). Also check Z to b b-bar, B-meson mixing and LHC vector-like quark mass limits. Report the likelihood against the Standard Model with a parameter penalty. If the pair-12 texture cannot produce any measured first-row deficit without breaking the second row, record that exclusion.
+
+D. Radiative stability. Compute theta-bar from the first loops at the required mixing strength (at least 9.77 for pair 23) and bound Planck-suppressed operators. Compare with PSI 2020 using both lattice conversions separately. If loops exceed the bound, the model fails.
+
+E. Formal. Prove in Lean with Mathlib the isolated-row identity, the Kantorovich step and the one-singlet row-deficit cross-product identity. Use Z3 for the interval endpoints.
+
+F. Emergence check. Run the equal-law control. Name any observable here where an emergent clock or ruler differs from a fixed metric; if none, write the likelihood ratio of one plainly. Keep the six-qutrit SWAP design as the standing lab proposal.
+
+G. Cross-sector. Advance every row with a test that could fail: gravity (Planck operators), vacuum and cosmology (domain walls from spontaneous CP breaking and inflation ordering), dark matter (no relic from the singlet; say what remains), clocks (zero drift prediction), distance (SWAP design), QFT (loop theta-bar), gauge and charge (anomalies and Z couplings), particles (the full ten-observable quark fit with the singlet), measurement (unitarity and EDM), stat mech (CP restoration and wall formation), strong and nuclear (Schiff moments from theta-bar).
+
+H. Statistics. Likelihoods, parameter-penalized Bayes factors against the Standard Model, the power and size of each real-data test, and the Fisher rank of every new parameter.
+
+I. Measurement ideas: next-generation superallowed beta and neutron decay measurements, kaon decays at NA62 and KLOE successors, charm decays at BESIII, Belle II and LHCb, LHC vector-like quark searches, n2EDM.
+
+J. Ledger. Supplied, inclusive, conditional and unconditional counts, and whether emergence earned any likelihood. If the singlet route is excluded, close it and set out options for Prabhat. The manuscript stays on hold.
