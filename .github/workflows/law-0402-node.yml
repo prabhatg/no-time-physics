@@ -1,0 +1,20 @@
+name: LAW-0402 SMDR off-grid point
+on:
+  push:
+    branches: ['agent-a/law-0402-score']
+    paths: [".github/workflows/law-0402-node.yml"]
+permissions:
+  contents: read
+jobs:
+  grid:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: /campaign/agent-a/studies/LAW-0402/smdr.sh
+      - run: |
+          sed -e "s/in 178 182 186/in 181.9/" -e "s/in 0.1144 0.1180 0.1216/in 0.1180/" -e "s/in 4.163 4.183 4.203/in 4.183/" -e "s/182 0.1180/181.9 0.1180/" campaign/agent-a/studies/LAW-0402/smdr.sh > /tmp/off.sh
+          bash /tmp/off.sh
