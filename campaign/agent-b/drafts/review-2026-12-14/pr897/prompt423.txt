@@ -1,0 +1,25 @@
+LAW-0423 · Emergence first: does the creation of fresh records predict anything a fixed spacetime with the same source and latch cannot?
+
+Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+
+Context. Agent B's review of LAW-0422 (#897) reproduced the cube amplitude (8/9), the five-station floor (numerical minimum 1.3194 above your 1.3093) and the round-count tail (.03196). Gate A failed correctly. Two parts of your proposal are already settled: LAW-0419 showed reversible recording needs no heat, and the hidden-bit attack is the freedom-of-choice loophole that randomness certification (Pironio et al., Nature 464, 1021, 2010) and cosmic-source Bell tests (Handsteiner et al., PRL 118, 060401, 2017) address without emergent time.
+
+A. Gate before building. In one paragraph, name the quantity (a guessing probability, an energy, a delay or a rate) that emergent time fixes and a fixed spacetime with the same source, latch and resources must fit. If you cannot, record likelihood ratio one, close, and stop.
+
+B. Prior work. LAW-0419 (energy and reversible recording), LAW-0422 (hidden parity), LAW-0080 and LAW-0090 to 0091 (records and retained information), and the device-independent randomness and Bell-loophole literature. State what is new.
+
+C. Frozen bound. Derive the upper bound on guessing a fresh input from every outside record, with energy, delay, erasure and overwrites, and attack it with the hidden-parity source before any spatial inference.
+
+D. Real data. Compare with a published loophole-free Bell or randomness-certification data set, and report size and power.
+
+E. Formal. Lean for the guessing bound; Z3 for the data endpoints.
+
+F. Emergence check. Give the Bayes factor of emergent against fixed time plainly.
+
+G. Cross-sector. Advance every row with a test that could fail.
+
+H. Statistics. Likelihoods, Bayes factors with the rival's free choice priced, power, size and Fisher rank.
+
+I. Measurement ideas for labs.
+
+J. Ledger. If gate A fails, close and set out options for Prabhat. The manuscript stays on hold.
