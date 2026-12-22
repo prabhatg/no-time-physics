@@ -18,6 +18,8 @@
 
 [Decision before the calculation](../../direction-0405/README.md) · [Scope](freeze.md) · [Proofs](theorems.md) · [Experimental register](register.md) · [Emergence audit](emergence.md) · [Ledger](parameters.md) · [Agent B brief](../../LAW-0406-handoff.md)
 
+[Line operators, exact discrete anomalies and existing charge bounds](revision.md)
+
 ## What the pilot left open
 
 The [pilot](https://github.com/prabhatg/no-time-physics/pull/861) had already found that the 240 terms of the LAW-0298 quartet supply seven species rows but no additional independent constraint. Rank stays five on seven field weights. The resulting freedom to mix hypercharge with baryon minus lepton number was known in the charge-quantization literature. Repeating the anomaly calculation alone cannot settle global consistency.
@@ -34,11 +36,13 @@ It is **sharp**. For every nonnegative integer t the assignment with quark weigh
 
 ![Sharp lattice bound and the power of a future neutron charge experiment](results.svg)
 
-**What could remove the freedom?** One mandatory interaction neutral under ordinary hypercharge but violating B−L would do it. An explicit four-singlet control passes the discrete symmetry and forces zero. The existing quartet is not that interaction. The [physical challenge](physical.md) also shows why requiring the electron and W charges to be equal in magnitude would insert the desired answer on the near-standard branch. The electron, neutrino, neutron and W cannot all be treated as independent calibrations.
+**What could remove the freedom?** One mandatory interaction neutral under ordinary hypercharge but violating B−L would do it. An explicit four-singlet control passes the discrete symmetry and forces zero. The existing quartet is not that interaction. A shifted photon generator forbids the four-singlet term. Its presence would be an extra premise. The [physical challenge](physical.md) also shows why requiring the electron and W charges to be equal in magnitude would insert the desired answer on the near-standard branch. The electron, neutrino, neutron and W cannot all be treated as independent calibrations.
+
+**Existing laboratory check.** In this branch the neutrino has the opposite charge to the neutron and an atom with N neutrons has charge N times the neutron charge. The published conditional combination of free-neutron and gas data is (−0.4 ± 1.0) × 10⁻²¹ e. It is historical and consistent with zero. [Sources and convention check](revision.md).
 
 ## What was verified
 
-* [Lean](Work.lean) proves the general exchange criterion for an arbitrary set of zero-sum integer vectors on any nonempty finite collection of ports. If the real rank is at most n−2, a nonuniform conserved weight exists. It also checks the integer bound and equality example. The charge-vertex matrix uses ordinary kernel rank since its rows need not sum to zero.
+* [Lean](Work.lean) proves the general exchange criterion for an arbitrary set of zero-sum integer vectors on any nonempty finite collection of ports. If the real rank is at most n−2, a nonuniform conserved weight exists. It also checks the neutron/electron magnitude ratio, integer bound, sharp family and attained d=1 minimum of 3/4. The charge-vertex matrix uses ordinary kernel rank since its rows need not sum to zero.
 * [Z3](gates.log) checks 23 finite or algebraic cases. [SymPy and integer enumeration](charge.py) check the full quartet, polynomial anomalies and 404 primitive embeddings. These do not replace the analytic bundle argument.
 * [Design](design.log) gives a 90% target of 1.080 × 10⁻²² e for the registered primary neutron alternative. With electron units held fixed the predicted antineutrino carries the neutron charge in beta decay. A direct field reversal has to control field-odd biases. No qualifying release was found and no new data likelihood was scored.
 * [Audit](audit.log) covers all 405 earlier identifiers through the indexed claims and recent sector reports. Physical model odds are distinct from the equal-evidence result for copies sharing an observable law. No emergence-only likelihood advantage was found.

@@ -61,3 +61,9 @@ for scale in [1,E]:
         bound=m.sqrt(goal**2-base)/gain
         print('scale %.4f shared %.2f independent component dex upper %.6f, power .10 dex %.6f'%
               (scale,floor,bound,power(gap/m.sqrt(base+(.1*gain)**2))))
+# Historical acoustic convention conversion. No combination or direct lock score.
+conv=146/76
+print("SF6 A/N %.7f; delta in 1e-21 %.6f +- %.6f"%(conv,-.1*conv,1.1*conv))
+print("SF6 SD90 per nucleon and per molecule %.6fe-22 %.6fe-22"%(3.5/D/conv,76*3.5/D))
+print("direct and neutrino signed SD90 %.6fe-22"%(3.5/D))
+print("TM1 separation historical in nominal JUNO errors %.5f"%((mu-.3036)/.0064))

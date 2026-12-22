@@ -165,7 +165,7 @@ theorem chargeRatio (r d : ℝ) (hd : 0 < d) :
   have hn : up r d + 2 * down r d = (r-d)/(2*d) := by
     unfold up down
     field_simp
-    <;> ring
+    ring
   unfold ratio electron
   have he : ((r-d)/(2*d)) / (-(r+d)/(2*d)) = (r-d)/(-(r+d)) := by
     by_cases h : r+d = 0

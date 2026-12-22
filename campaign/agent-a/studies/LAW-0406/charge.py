@@ -92,3 +92,25 @@ for d in range(1,42,2):
         assert out=={(d*i,i%3,i%2,0) for i in range(6)}
         total+=len(out)
 print('primitive center tests, kernel elements, extra intersections',cases,total,0)
+
+# Exact integer representatives of LAW-0297, not just residues.
+XF=[1,1,-3,-3,1,5]
+mult=[6,3,3,2,1,1]
+assert all((5*bi-2*yi)==3*xi for bi,yi,xi in zip(B,Y,XF+[-2]))
+def tr(val):return s.expand(sum(a*b for a,b in zip(mult,val)))
+x1=tr(XF)
+x3=tr([x**3 for x in XF])
+xww=tr([x*v**2 for x,v in zip(XF,W)])
+xxw=tr([x*x*v for x,v in zip(XF,W)])
+assert [x1,x3,xww,xxw]==[0]*4
+assert 2*XF[0]+XF[1]+XF[2]==3*XF[0]+XF[3]==0
+assert 3*tr([v**2 for v in W])==216*D**2+144*R**2
+print("one family exact TrX, TrX^3, Xww, XXw",x1,x3,xww,xxw)
+print("uniform lifts Xww three families",3*tr([v**2 for v in W]))
+# After-Higgs lift, equivalent up to gauge on invariants.
+assert tr([bi*v**2 for bi,v in zip(B,W)])==tr([bi**2*v for bi,v in zip(B,W)])==0
+print("bww, bbw vanish, all discrete fermion residues 1",all(x%4==1 for x in XF))
+# color triality, weak parity; 2t+3s+w modulo 6.
+for t0,p0,yi in zip([1,-1,-1,0,0,0,0],[1,0,0,1,0,0,1],Y):
+    assert (2*t0+3*p0+yi)%6==0
+print("electric lattice residues and primitive magnetic endpoint pairing passed")

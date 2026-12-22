@@ -11,3 +11,7 @@ r,d, N^c weight, ratio 6*t + 7 6*t + 5 6 1/(6*(t + 1))
 r,d, N^c weight, ratio 6*t + 1 6*t + 3 -6 -1/(2*(3*t + 1))
 exact quartet checks and local anomaly identities passed
 primitive center tests, kernel elements, extra intersections 404 2424 0
+one family exact TrX, TrX^3, Xww, XXw 0 0 0 0
+uniform lifts Xww three families 216*D**2 + 144*R**2
+bww, bbw vanish, all discrete fermion residues 1 True
+electric lattice residues and primitive magnetic endpoint pairing passed
