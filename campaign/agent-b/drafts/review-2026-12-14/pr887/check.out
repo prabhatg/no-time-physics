@@ -1,0 +1,12 @@
+== 1. Muon share bound f >= (1-s/m)(B-m)/(t-m), squared Yukawas, heavy mass -> infinity
+ central 0.6498 (A: exact central minimum .65435, a little above this simpler bound)
+ min over 5-error corners 0.5782 (A: > .5744 with finite heavy mass and the full box)
+ circular coupling (b b^T = 0): any real axis carries at most 1/2 -> excluded at this scale
+== 2. Interlacing gate: smallest Y value r must satisfy d <= r, but r is the electron here
+ y_e/y_d = 0.323 (below 1, so the electron value fails r >= d)
+== 3. NuFIT 7.0 scores carried in A's grid.txt (not re-extracted: raw NuFIT files not downloaded here)
+ 70off-NO min 0         d(90deg) 20.19274  d(270deg) 6.007618
+ 70off-IO min 4.996346  d(90deg) 68.891154 d(270deg) 4.003984
+ 70yes-NO min 0         d(90deg) 23.24435  d(270deg) 5.072228
+ 70yes-IO min 14.22913  d(90deg) 71.95555  d(270deg) 3.2636
+ nominal 2-parameter 95% cut 5.991; 270deg NO sits at 6.008 (no SK atm) and 5.072 (with SK atm)
