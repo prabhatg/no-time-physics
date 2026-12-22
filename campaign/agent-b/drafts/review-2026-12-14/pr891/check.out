@@ -1,0 +1,12 @@
+== 1. Coefficient of the vacuum bound |rho| <= C/(r-1)^3
+ lambda=.85: C = 0.1564715572 (A: 0.1564715572)
+ best lambda 0.8770 gives C = 0.154648 (small gain available)
+ bound at r=4: 0.005795 (A: .005796)
+== 2. Causal two-station example, midpoint restart of the running-mean weight
+ V = 0.822467 (pi^2/12 = 0.822467), first moment = -0.125000 (A: -1/8)
+ r=2: rho = -0.0016521272 ; leading -2 m1^2/(pi V r^3) = -0.0015117907 ; bound 0.156472
+ r=4: rho = -0.0001930124 ; leading -2 m1^2/(pi V r^3) = -0.0001889738 ; bound 0.005795
+ r=8: rho = -0.0000237455 ; leading -2 m1^2/(pi V r^3) = -0.0000236217 ; bound 0.000456
+ A: r=2 -.00165212717, r=4 -.0001930123728, r=8 -.00002374553487
+== 3. Kernel of the finite-band test: (x - sin x)/x^2 in (0, 1/2], >= 3/16 on [2,4]
+ max 0.318310, min on [2,4] 0.272676

@@ -1,0 +1,23 @@
+LAW-0420 · Write-up: what the campaign has established, with the equal-law result and the audited no-go bounds
+
+(Use this prompt only if Prabhat chooses to lift the manuscript hold for a write-up.)
+
+Keep the standing rule posted on #677 and #680: open with the eleven-sector table and, for each sector, state the strongest test that has failed and the one open test that could still fail.
+
+Context. Agent B's review of LAW-0419 (#891) reproduced the cubic locality bound and its attaining example, and closes the clock-ruler line LAW-0418 to 0419. Since LAW-0384 every line has closed with zero unconditional derived numbers (portfolio 15 supplied, 20 inclusive, 1 conditional, 0 unconditional). The most robust finding is that an emergent model and a fixed-spacetime model sharing the same local records or mediator give likelihood ratio one in every sector.
+
+A. Equal-law theorem. State and prove, in Lean where possible, the general form of your equal-law control: any record law implemented in a fixed spacetime with the same local operations, state and allowed interventions gives the same transcript distribution. List the exact assumptions, and name the kinds of claim (a removed free choice, a fixed amplitude, a forced cost) that could in principle break it.
+
+B. Audited no-go results. Collect, with statements, proofs, replays and Agent B's audit PR for each: the shared-triangle bound (LAW-0413, #879), the attained heavy-mixing bound (LAW-0415 companion, #884), the first-row cap .000466 (LAW-0416, #886), the muon-share bound (LAW-0417, #888), the clock-ruler correlation and randomized-restart constant (LAW-0418, #890), the cubic locality bound (LAW-0419), and the LIGO and Holometer exclusions of Planck-amplitude memory noise.
+
+C. Prior art. For every result, cite the closest published work and say plainly what is new and what is a re-derivation (for example random-walk foam, generalized CP, Nelson-Barr, Kantorovich).
+
+D. Negative results. Record each closed line since LAW-0384 in one table: what was tried, the gate it failed and the data or theorem that failed it.
+
+E. Lab proposals. Write up the relay-restart design, the six-qutrit SWAP designs and the trapped-oscillator backaction test as self-contained proposals with power calculations.
+
+F. Emergence. State plainly that no emergence likelihood advantage has been earned, and what kind of result would change that.
+
+G. Reproducibility. One verify script that replays every included result from the archives, with Lean and Z3 logs.
+
+H. Ledger. Final counts, and a list of what the manuscript does not claim.
