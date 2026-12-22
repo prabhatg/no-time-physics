@@ -1,0 +1,35 @@
+TM1 power, assuming statistics-limited scaling of JUNO's error
+   200 days: sigma 0.0047, separation 1.96 sigma, power 0.50
+   365 days: sigma 0.0035, separation 2.65 sigma, power 0.76
+   730 days: sigma 0.0025, separation 3.75 sigma, power 0.96
+
+Threshold T = 1/22 = 0.0455
+id        baseline  box min  generous  P needed  status
+higgs0     0.01364  0.00545    0.1462     0.667  imposed
+TM1        0.00636  0.00273    0.0543     0.714  locked
+higgs00    0.00545  0.00123    0.0836     0.333  refuted
+drift      0.00545  0.00000    0.1387   >1 (W)  conditional
+yuk        0.00364  0.00000    0.0362   >1 (W)  conditional
+gen        0.00182  0.00082    0.0171     0.500  no mechanism
+gdag       0.00173  0.00039    0.0241     0.263  refuted
+xi_m       0.00136  0.00000    0.1097   >1 (W)  conditional
+xi_g       0.00136  0.00000    0.1097   >1 (W)  conditional
+gdagz      0.00136  0.00023    0.0135     0.333  underpowered
+biref      0.00068  0.00000    0.0261   >1 (W)  disfavored
+qn         0.00055  0.00000    0.0230   >1 (W)  locked
+neff       0.00055  0.00007    0.0084     0.833  conditional
+dm         0.00027  0.00006    0.0042     0.333  refuted
+Lambda     0.00025  0.00005    0.0042     0.370  refuted
+top        0.00024  0.00000    0.0120   >1 (W)  refuted
+alpha      0.00007  0.00002    0.0010     0.250  refuted
+rho0       0.00000  0.00000    0.0000   no data  open
+probe      0.00000  0.00000    0.0000   no data  conditional
+mis169     0.00000  0.00000    0.0000   no data  derived
+log32      0.00000  0.00000    0.0000   no data  derived
+Gshare     0.00000  0.00000    0.0000   no data  conditional
+
+Items that clear the decision rule: none
+Items over T only at the generous corner (refuted items left out): ['higgs0', 'TM1', 'drift', 'xi_m', 'xi_g']
+
+Z3 check over the continuous moderate box
+  unsat for all 22 items: no point of the box reaches T
