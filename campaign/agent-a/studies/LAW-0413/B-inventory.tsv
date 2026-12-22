@@ -1,0 +1,23 @@
+id	number	LAWs	furthest	premises	W	h	sectors	note
+alpha	1/alpha = 137.036	0097,0205-0212,0279-0281	refuted	nogo,nogo	1.0	0.5	gauge,QFT,particles,gravity	induced 1/alpha 33-88; Kaluza-Klein circle off by 42 orders
+Lambda	Lambda in Planck units	0164-0168,0274-0276,0378,0381,0389	refuted	nogo,none	0.9	0.5	vacuum,gravity,distance	signed everpresent vacuum p<3e-100; floor 0.000771; heating has wrong sign
+Gshare	induced-G share 1/(24 pi)	0171-0175,0185,0394-0400	conditional	none,mech	0.0	0.5	gravity,QFT,stat-mech	regulator l=1/M supplied; no observable separates the induced share
+xi_g	gravity curvature coupling 1/6	0398-0400	conditional	mech	0.01	1.0	gravity,QFT,particles	needs entanglement equilibrium; Higgs xi effects ~1.7e-33
+xi_m	matter density coefficient 1/6	0397-0398	conditional	mech	0.01	1.0	QFT,stat-mech,distance	interval entanglement Hamiltonian under geometric volume
+top	top mass 177.89 GeV (AS)	0401-0402	refuted	failed,none	0.088	0.5	gravity,particles,gauge	physical bottom needs f_y>f_g/82, violated by every tested closure
+higgs0	Higgs 127.78 GeV from zero Planck quartic	0380 (imposed); prior art Shaposhnikov-Wetterich 0912.0208	imposed	failed	0.5	0.5	gravity,particles,QFT	measured ~125.2; theory error budget not recomputed by B
+higgs00	Higgs 131.93 and top 174.05 from zero quartic and zero beta	0380	refuted	failed,failed	1.0	0.5	gravity,particles,QFT	6.7 GeV off the measured Higgs mass
+TM1	sin2 theta12 = 0.31849 (TM1)	0097,0400-0402 lock	locked	none	0.7	1.0	particles	JUNO next release; power from check.py
+qn	neutron charge 0	0402 lock	locked	none	0.02	1.0	gauge,particles,strong	no new direct measurement expected within a year
+gdag	g-dagger normalization c^2/(2 pi R_Lambda)	0403-0404	refuted	none,none	0.95	0.5	gravity,dark-matter,distance,vacuum	4.1 sigma low at design error; derivation gate failed
+gdagz	H(z)-tied g-dagger evolution	0404	underpowered	none,none	0.30	1.0	gravity,dark-matter,distance,vacuum,clocks	power 30.1% from shared mass calibration
+dm	dark-to-ordinary ratio 5.36	0235-0253,0271	refuted	nogo,none	1.0	0.5	dark-matter,particles,vacuum	R^2 scalar overproduces 6.4e6-8.6e9; Majorana singlet fitted
+neff	Delta N_eff = 0.14055	0258-0261,0299	conditional	none,none	0.2	1.0	vacuum,particles,gauge	coupling 0.1 and scale 1e7 GeV imposed
+yuk	short-range strength 1/3 at 52.3 um	0243-0273	conditional	none	0.1	1.0	gravity,dark-matter,QFT,strong	rests on imposed f^2 = M m_p; needs a new torsion run
+drift	d ln mu / d ln alpha = 143.50 or 99.35	0381-0382	conditional	mech	0.03	1.0	clocks,gauge,strong,particles	needs a nonzero drift; clock drifts are consistent with zero
+biref	single-field birefringence relation	0164-0166	disfavored	none	0.05	0.5	vacuum,gauge,clocks	misses reported 0.35 degrees by 2.43 sigma; the relation bites only once an equivalence-principle violation is measured (W corrected from 0.5)
+gen	three generations	0144-0162	no mechanism	nogo	1.0	0.5	particles,gauge	no mechanism yields only three families (0151); 0 of 2,012 records pass
+log32	shear/conformal log ratio 32	0336	derived	-	0.0	1.0	gravity,stat-mech	exact; no data can see it
+mis169	order/gravity mismatch 16.90%	0213	derived	-	0.0	1.0	gravity,distance	exact no-go number
+probe	three-probe sign sqrt(2/3)	0329	conditional	mech	0.0	1.0	gravity,QFT	no experiment designed
+rho0	nonlocality scale rho0 in Planck units	0382-0393	open	nogo	0.0	1.0	gravity,distance,clocks	order selects no constant at its own scale (0379-0380)
