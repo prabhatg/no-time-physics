@@ -50,7 +50,7 @@ theorem gauge (p q a t : ℝ) :
 theorem endpoints (x y a b : ℝ) :
     (y-x)*((a*x+b)+(a*y+b)) = a*(y^2-x^2)+2*b*(y-x) := by ring
 
-theorem alias (d s l a b : ℝ) :
+theorem hiddenOffset (d s l a b : ℝ) :
     (s+d)*a+(l-d)*b = s*a+l*b+d*(a-b) := by ring
 
 end L405
@@ -67,4 +67,4 @@ end L405
 #print axioms L405.cross
 #print axioms L405.gauge
 #print axioms L405.endpoints
-#print axioms L405.alias
+#print axioms L405.hiddenOffset
