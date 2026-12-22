@@ -1,0 +1,18 @@
+name: LAW-0402 direct SMDR grid
+on:
+  push:
+    branches: ['agent-a/law-0402-score']
+    paths: ['campaign/agent-a/studies/LAW-0402/smdr.sh']
+permissions:
+  contents: read
+jobs:
+  grid:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: /campaign/agent-a/studies/LAW-0402/smdr.sh
+      - run: bash campaign/agent-a/studies/LAW-0402/smdr.sh
