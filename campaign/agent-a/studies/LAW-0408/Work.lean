@@ -23,7 +23,8 @@ theorem match421 (A B C x y g : ℚ)
     x = (13/2*(A-B)-19/5*(B-C))/(109/15*(13/2)-19/5*(23/6)) ∧
     y = (109/15*(B-C)-23/6*(A-B))/(109/15*(13/2)-19/5*(23/6)) ∧
     g = B + 19/6*(x+y) := by
-  refine ⟨?_,?_,?_⟩ <;> linarith
+  have z := inverse x y (109/15) (19/5) (23/6) (13/2) (A-B) (B-C) (by norm_num) (by linarith) (by linarith)
+  exact ⟨z.1, z.2, by linarith⟩
 
 theorem dynkin :
     (45*8:ℚ)/45 + 2*(126*(25/2))/45 + 10*(9/2)/45 = 79 ∧
