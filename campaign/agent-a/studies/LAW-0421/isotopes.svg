@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="578" viewBox="0 0 1040 578">
+<rect width="1040" height="578" fill="#f5f8fa"/>
+<text x="30" y="43" font-family="DejaVu Sans,sans-serif" font-size="29" fill="#122e40" font-weight="700">How well can free fall predict a clock signal?</text>
+<text x="30" y="75" font-family="DejaVu Sans,sans-serif" font-size="18" fill="#416070" font-weight="400">Uncertainty in the response of α to Earth’s potential, per unit Φ/c². Smaller is better.</text>
+<text x="30" y="116" font-family="DejaVu Sans,sans-serif" font-size="18" fill="#122e40" font-weight="700">Using published measurements</text>
+<path d="M346.0 153L346.0 246" stroke="#d1dee5" stroke-width="1"/>
+<path d="M346.0 342L346.0 486" stroke="#d1dee5" stroke-width="1"/>
+<text x="323.0" y="143" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#416070" font-weight="400">10⁻¹⁰</text>
+<path d="M502.0 153L502.0 246" stroke="#d1dee5" stroke-width="1"/>
+<path d="M502.0 342L502.0 486" stroke="#d1dee5" stroke-width="1"/>
+<text x="479.0" y="143" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#416070" font-weight="400">10⁻⁹</text>
+<path d="M658.0 153L658.0 246" stroke="#d1dee5" stroke-width="1"/>
+<path d="M658.0 342L658.0 486" stroke="#d1dee5" stroke-width="1"/>
+<text x="635.0" y="143" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#416070" font-weight="400">10⁻⁸</text>
+<path d="M814.0 153L814.0 246" stroke="#d1dee5" stroke-width="1"/>
+<path d="M814.0 342L814.0 486" stroke="#d1dee5" stroke-width="1"/>
+<text x="791.0" y="143" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#416070" font-weight="400">10⁻⁷</text>
+<path d="M970.0 153L970.0 246" stroke="#d1dee5" stroke-width="1"/>
+<path d="M970.0 342L970.0 486" stroke="#d1dee5" stroke-width="1"/>
+<text x="947.0" y="143" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#416070" font-weight="400">10⁻⁶</text>
+<text x="30" y="181" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#122e40" font-weight="400">Three pairs, equal mass factors</text>
+<path d="M346 175L447.1 175" stroke="#00695f" stroke-width="4"/>
+<circle cx="447.1" cy="175" r="6" fill="#00695f"/>
+<text x="460.1" y="181" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#00695f" font-weight="700">4.5e-10</text>
+<text x="30" y="227" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#122e40" font-weight="400">Four pairs, isotope masses</text>
+<path d="M346 221L813.0 221" stroke="#9b4114" stroke-width="4"/>
+<circle cx="813.0" cy="221" r="6" fill="#9b4114"/>
+<text x="826.0" y="227" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#9b4114" font-weight="700">9.9e-08</text>
+<text x="30" y="276" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#416070" font-weight="400">Measured masses remove an exact cancellation. The four-pair estimate relies on the noisy Rb pair.</text>
+<text x="30" y="318" font-family="DejaVu Sans,sans-serif" font-size="18" fill="#122e40" font-weight="700">Design study with a fourth pair measured to 10⁻¹⁵</text>
+<text x="30" y="371" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#122e40" font-weight="400">Rb-85 and Rb-87</text>
+<path d="M346 365L650.3 365" stroke="#9b4114" stroke-width="4"/>
+<circle cx="650.3" cy="365" r="6" fill="#9b4114"/>
+<text x="663.3" y="371" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#9b4114" font-weight="700">8.9e-09</text>
+<text x="30" y="426" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#122e40" font-weight="400">Rb-85 and Ti-49</text>
+<path d="M346 420L429.8 420" stroke="#00695f" stroke-width="4"/>
+<circle cx="429.8" cy="420" r="6" fill="#00695f"/>
+<text x="442.8" y="426" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#00695f" font-weight="700">3.4e-10</text>
+<text x="30" y="473" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#416070" font-weight="400">The second pair minimizes the largest propagated error in a 105-pair scan.</text>
+<path d="M30 498L1010 498" stroke="#d1dee5" stroke-width="1"/>
+<text x="30" y="528" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#416070" font-weight="400">Top uses independent statistical errors. Bottom allows arbitrary error correlations and three nuclear models.</text>
+<text x="30" y="553" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#416070" font-weight="400">Each design assumes its specified charges are correct. The comparison excludes apparatus and theory bias.</text>
+</svg>

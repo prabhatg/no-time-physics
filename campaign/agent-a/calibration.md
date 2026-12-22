@@ -1076,3 +1076,7 @@ Use the same charged inputs, positive branch and one hard heavy mass. Hold out t
 ## LAW-0420 · Matched force and clock response
 
 [Protocol](studies/LAW-0420/protocol.md) and [applied trace](studies/LAW-0420/finite.md). Supply a reciprocal trace vertex, 3+1-dimensional invariant vacuum, physical phase and mass standards, point geometry and separate tensor calibration or two scales. A direct scalar prediction cancels G in SI but needs c, ℏ, the force source and sensor normalization. A shorter-radius upper bound controls ideal spectral tails. A finite-duration implementation needs an additional ultraviolet control, such as a compact-pulse variance limit. Pulse shaping does not remove unknown support or environment stress.
+
+## LAW-0421 · Matter metric and isotope calibration
+
+[Plan](studies/LAW-0421/protocol.md) · [Inputs](studies/LAW-0421/inputs421.py) · [Published summaries](studies/LAW-0421/data.md). One massless unscreened scalar, either a common metric, just Λ₃ or just α. Unit nuclear mass factors first. Earth Fe/Si 1:2, solar H/He 3:1, nominal alloys. Cassini and the earlier null results were known. No independent drift limit on strength without a field velocity. Tabulated isotope masses, solar elimination, lunar and isotope design checks are retrospective extensions.
