@@ -1,0 +1,33 @@
+# Prior laws, literature and existing measurements
+
+The decision uses the LAW-0421 branch and [Agent B's merged review #896](https://github.com/prabhatg/no-time-physics/pull/896). The review accepts the full-trace correction and the null two-scale result, and asks which parameter a metric opponent would actually have to fit. One small reconciliation matters. The quoted 1.16×10⁻¹² and 1.41×10⁻⁹ match the **pure Ti/Pt** sensitivity check in [0421](../LAW-0421/fit421.log). The alloy calculation gives 1.15×10⁻¹² and 1.45×10⁻⁹. Material choice explains the small difference without needing to change the statistical convention.
+
+## Which failure is recurring?
+
+The cumulative evidence index and earlier campaign claims were used for orientation. The following reports were specifically revisited.
+
+|Studies|What carries over|
+|---|---|
+|[0384](../LAW-0384/README.md) and [0385](../LAW-0385/README.md)|Minimal ancestors and their overlaps can estimate clock and separation ratios under sampling and boundary promises. An inferred overlap is not a microscopic explanation for the sampling law.|
+|[0386](../LAW-0386/README.md), [0387](../LAW-0387/README.md), [0388](../LAW-0388/README.md)|Stability, positivity and deletion are separate requirements. A positive extra spectrum can still be chosen. A transfer channel need not specify its origin.|
+|[0389](../LAW-0389/README.md), [0390](../LAW-0390/README.md), [0391](../LAW-0391/README.md), [0392](../LAW-0392/README.md), [0393](../LAW-0393/README.md)|Branch count, physical source, compensator, inertia and material state matter. Common counts alone leave transport free. Here even a complete port transfer may miss a discrete wiring choice.|
+|[0394](../LAW-0394/README.md) and [0395](../LAW-0395/README.md)|Two networks give the same boundary state with different distances. No Newton coefficient follows from the modular first law alone.|
+|[0396](../LAW-0396/README.md), [0397](../LAW-0397/README.md), [0398](../LAW-0398/README.md), [0399](../LAW-0399/README.md), [0400](../LAW-0400/README.md)|The vacuum and selected probes can share a local parent without fixing its next gap or coupling. A normalized frame change is invisible. Internal modes and actual clock transitions must be distinguished.|
+|[0413](../LAW-0413/README.md)|A record distance alone can leave an unwanted interchange symmetry. Our symmetric lead sector has a similarly exact blindness.|
+|[0418](../LAW-0418/README.md) and [0419](../LAW-0419/README.md)|Replacement protocols detect memory. A matching physical register can copy work and noise. A comparison must account for controller, launch and loss.|
+|[0420](../LAW-0420/README.md) and [0421](../LAW-0421/README.md)|Two independent functions can be consequences of a common spectral measure. They still need a material vertex. An identical fixed-metric construction can share both functions.|
+
+The [pulse study](../../../../project/pulse_area_control_report.md) and finite-mirror work distinguish ideal capture, return timing, recoil memory and an irreversible detector. The cube explicitly checks that snapshot and first detection disagree. The new gate compares a whole transfer series, its internal resonances, and a named intervention. This extends the project beyond comparing one state or a few transfer moments. We claim no priority for the underlying graph theorems.
+
+## Research literature checked on 22 December 2026
+
+* **Orders.** [Causal overlaps](https://arxiv.org/abs/2401.17376) and the December 2026 preprint [Induced spatial geometry in continuum-like causal sets](https://arxiv.org/abs/2612.06899) study separation estimators in a continuum approximation. [A 2026 curvature reconstruction](https://arxiv.org/abs/2610.36695) specifies dimension and sampling density. These are serious positive reconstruction results in their respective domains. They do not enforce a unique material transition on the graph tested here.
+* **Entanglement.** [Cao, Carroll and Michalakis](https://authors.library.caltech.edu/records/957ax-76c67) use bulk entanglement to recover spatial geometry. [A real-space holographic construction](https://arxiv.org/abs/2505.08534) explicitly discusses gauge choice in metric reconstruction. [Conditional time and the preference problem](https://arxiv.org/abs/2608.16732) studies how a timeless state is resolved into clock readings. These papers use different hypotheses. Successful reconstruction given a state need not give a distribution over states.
+* **Graph propagation.** [Equilateral quantum graphs](https://arxiv.org/abs/0712.1501), the [spectral mapping theorem for a quantum walk](https://arxiv.org/abs/1506.06457) and [open scattering walks](https://arxiv.org/abs/2409.08428) are relevant established tools. The correspondence used here is conditional on equal phase, appropriate vertex conditions and mode accessibility.
+* **Physical localization.** [Schütte's ratio as reviewed by Swanepoel](https://arxiv.org/abs/1304.7033) supplies the five-point Euclidean bound. [Characterizing signalling](https://arxiv.org/abs/2403.00916) and [closed laboratories in spacetime](https://arxiv.org/abs/2605.08351) illustrate why spacetime embedding, localization of inputs and allowed operations need separate hypotheses. The binary trial here uses a direct no-signalling argument. It is not a test of indefinite causal order.
+
+## Existing measurements and stop condition
+
+* [Microwave network spectroscopy](https://arxiv.org/abs/nlin/0404006) measured spectra over a broad microwave band. The [Hul et al. isoscattering experiment](https://arxiv.org/abs/1207.6221) compares determinants in amplitude and phase for different microwave networks. Those data can challenge the equal-line approximation in a specified device. Agreement of determinants is weaker than equality of all labeled two-port entries. Their networks are not our new two-sheet example, and no reversal data from them are claimed.
+* [Hensen et al.](https://arxiv.org/abs/1508.05949) demonstrate spacelike station design and event-ready accounting with two separated sites. Their Bell data do not implement a five-source communication protocol. Shared nonclassical correlations by themselves do not send a fresh bit.
+* No experimental score was opened under the [stop decision](protocol.md). In the matched class any dataset, including nulls, carries the same likelihood for the two origins. Neither a measured microwave spectrum nor an atomic-frequency table supplies an independently selected incidence law or new atom in this model. No existing dataset is presented as a scored origin test. The calculated power in [the design](experiment.md) concerns a wiring intervention or a restricted flat-locality hypothesis only.

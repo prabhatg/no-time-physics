@@ -904,3 +904,7 @@ The shared exchange with CP predicts real quark mixing and fails. At the specifi
 ## LAW-0421 · Same-source clock comparison
 
 [Study](studies/LAW-0421/README.md) · [Inverse tests](studies/LAW-0421/inverse.md). T gives zero local ratio response and zero rescaled massless difference. Electromagnetic-only variation predicts solar η(Be−Al)=−.00101976 kα in the reference composition approximation. A fifth Earth Ti-46 minus Ti-50 test has conditional mean 4.54×10⁻¹² and propagated SD 1.08×10⁻¹¹ under independent errors and nominal measured-mass model. A surface-coefficient change moves the forecast. No detection or selected strength.
+
+## LAW-0422 · Passive tie and active wiring test
+
+[Study](studies/LAW-0422/README.md) · [Exploratory controls](studies/LAW-0422/experiment.md). Known cube route 3 with leading amplitude 8/9. Both origins give the same next line. Unknown two-sheet wiring can change the hidden distance 1→2 and shift the local beat at constant passive transfer. Reversing a single bond gives ideal order-seven probabilities 625/46656 and 2401/46656. The competing origins stay tied. The 17-of-24 design is a restricted flat-locality check with no predicted violation.

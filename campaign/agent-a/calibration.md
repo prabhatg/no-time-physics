@@ -1080,3 +1080,7 @@ Use the same charged inputs, positive branch and one hard heavy mass. Hold out t
 ## LAW-0421 · Matter metric and isotope calibration
 
 [Plan](studies/LAW-0421/protocol.md) · [Inputs](studies/LAW-0421/inputs421.py) · [Published summaries](studies/LAW-0421/data.md). One massless unscreened scalar, either a common metric, just Λ₃ or just α. Unit nuclear mass factors first. Earth Fe/Si 1:2, solar H/He 3:1, nominal alloys. Cassini and the earlier null results were known. No independent drift limit on strength without a field velocity. Tabulated isotope masses, solar elimination, lunar and isotope design checks are retrospective extensions.
+
+## LAW-0422 · Common marker and metric implementation
+
+[Plan](studies/LAW-0422/protocol.md) · [Gate](studies/LAW-0422/gate.md). One topology, one common traversal, Kirchhoff junctions, equal local couplers and readout. A single delay τ gives SI frequency units to both descriptions. The wiring-bit example uses two leads with full complex calibration. The five-site design adds trusted spatial bounds, timing, side-information constraints and write-once records. None is derived. No experimental comparison scored after the stop decision.

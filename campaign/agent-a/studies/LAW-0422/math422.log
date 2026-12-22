@@ -1,0 +1,6 @@
+sign 1 hop_distance 1 det x*(4*x + 1)*(4*x**2 - x - 2)/16
+angle_over_pi 0.1807457031 0.5000000000 0.7020844015 gap_over_pi 0.3192542969
+sign -1 hop_distance 2 det (4*x**2 - x - 1)*(4*x**2 + x - 1)/16
+angle_over_pi 0.3723407962 0.7212265163 gap_over_pi 0.3488857201
+even_unitaries_equal (16, 16)
+phase_break_first_hops 7 difference Matrix([[0, 1/9], [1/9, 0]])
