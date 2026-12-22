@@ -1,0 +1,8 @@
+== MICROSCOPE eta(Ti-Pt) = -1.50e-15 +- 2.75e-15; one-sided 95% ends -6.017e-15 / 3.017e-15
+ QCD-only: eta = 2.5983e-03 x d_g^2 -> d_g^2 < 1.161e-12 (A: ~1.15e-12; 1.1785e-12 in the updated run)
+ EM-only:  eta = -4.2811e-06 x d_e^2 -> d_e^2 < 1.405e-09 (A: ~1.45e-9)
+== Co-scaling: if every mass scale (quark masses, Lambda_QCD, electron, binding) moves together,
+ each body's charge is the same number d, so eta = (d-d) d = 0 exactly; non-universality needs
+ separate couplings to separate scales. A is right that the anomaly alone does not break it.
+== Massless scalar: its extra potential a*GM/r has exactly the Newtonian 1/r shape, so any
+ rescaled two-size subtraction that removes Newtonian gravity removes it too (zero signal), as A found.
