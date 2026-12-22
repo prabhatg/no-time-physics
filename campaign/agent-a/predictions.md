@@ -852,3 +852,9 @@ At every matching scale in the tested 10⁷–10¹² GeV range five-error inputs
 [Freeze](https://github.com/prabhatg/no-time-physics/commit/4a82b7bfc8c2c7a9dc1bb05ce5f3fe54d2e1b7ce) · [Mass inequalities](studies/LAW-0411/study.md) · [Power](studies/LAW-0411/tests.md) · [Register](studies/LAW-0411/register.md)
 
 The charged law needs d₃ > 34.82 keV. Three states at or below 64.2 meV then need the second right-handed singular value above 124 TeV under pure type I. Even 1 eV needs over 7.97 TeV. Both spinor operators fail, as do the common triplet, the separate identity rule and the tied inverse singlets. Exact Dirac pairing is false in general. The conditional double-beta prediction has empty support. No Bayes factor or new waiting lock. Retain prior triggers and only the older 0408 conditional proton test with its own spectrum. Portfolio 15 supplied, 20 inclusive, one conditional and zero unconditional. Manuscript held.
+
+## LAW-0412 · Rank is restored but the mass product fails
+
+[Lock](https://github.com/prabhatg/no-time-physics/commit/7f07d0509df67267a1a157a46612ca052741ff68) · [Analytic decision](studies/LAW-0412/study.md) · [Measurements](studies/LAW-0412/tests.md) · [Register](studies/LAW-0412/register.md)
+
+Projected second masses 10.335 and 9.752 TeV, third masses .559 and .612 MeV. In the frozen rotating class the three lightest masses must sum to more than .497 eV at unit normalization or .1325 eV even with maximum normalization and two extra log units. The latter fails the doubled .1284 eV screen. A 1 eV individual ceiling excludes the fixed-vertex tests, but remains undecided for the rotating class. No conditional double-beta odds or new waiting test. No change to earlier locks, 15 supplied, 20 inclusive, one conditional, zero unconditional. Manuscript on hold.
