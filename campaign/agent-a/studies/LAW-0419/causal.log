@@ -1,0 +1,19 @@
+T, temperature for theta=1, photons, power in .05T, optical K, mixed K 3.335640952e-06 2.289884521e-06 1.786669372e+14 200 2.612492916e-26 2.209840017e-26
+split, V, R/K, abs tail on V False 1.767118876 0.3267371257 2.244258104e-07
+normalized sine, phi, p, floor WL/hbarVariance, coefficients 0.09244910743 2.957218519 0.5042734187 1.491246692 1.558420934 -0.7266077874
+one-photon-equivalent mode work J, lower bound J, phase per photon, mean 1.094969143e-53 1.088271484e-54 7.220367753e-27 1.290040992e-12
+clock rad, pairs, yr at 8T per pair 1.290040992e-12 3.087543938e+20 261082921.4
+light rad, pairs, yr at 8T per pair 1.525098165e-12 4.121536246e+10 0.03485173799
+split, V, R/K, abs tail on V True 0.6386586243 -0.002719594792 2.244258104e-07
+normalized sine, phi, p, floor WL/hbarVariance, coefficients -0.002129145907 3.145850939 0.5000022666 1.5729326 1.570789193 -1.006697976
+one-photon-equivalent mode work J, lower bound J, phase per photon, mean 7.25388652e-54 4.148593519e-55 -6.0098694e-29 -1.073764959e-14
+clock rad, pairs, yr at 8T per pair -1.073764959e-14 4.456580068e+24 3.768487079e+12
+light rad, pairs, yr at 8T per pair -1.269414676e-14 5.949050977e+14 503.0521475
+R/cT, vacuum ceiling, causal example, example*r^3, truncation 2 0.1564715572 -0.00165212717 -0.01321701736 2.291609351e-16
+R/cT, vacuum ceiling, causal example, example*r^3, truncation 4 0.005795242858 -0.0001930123728 -0.01235279186 8.141431887e-32
+R/cT, vacuum ceiling, causal example, example*r^3, truncation 8 0.0004561852978 -2.374553487e-05 -0.01215771385 3.443354337e-47
+R/cT, vacuum ceiling, causal example, example*r^3, truncation 16 4.636194286e-05 -2.956566874e-06 -0.01211009792 1.51116643e-62
+R/cT, vacuum ceiling, causal example, example*r^3, truncation 128 7.63878421e-08 -5.767141093e-09 -0.01209457148 1.318407558e-108
+outside auto-mass required per unit in-band at rho=.9 x in [2,4] cold limit 0.3375
+analog q, accepted, threshold, size, power, expected issued at 80% 0.6856904233 62 37 0.04897722026 0.9129539948 77.5
+design count illustrative, fixed/null BF, fixed/uniform BF 43 116.7244944 6.828069004

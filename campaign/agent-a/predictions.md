@@ -892,3 +892,7 @@ The shared exchange with CP predicts real quark mixing and fails. At the specifi
 ## LAW-0418 · Clock and optical relay
 
 [Prediction](studies/LAW-0418/model.md) and [pilot](studies/LAW-0418/experiment.md). The common mark fixes the simultaneous cross covariance to A tP T Vp/9 in seconds squared. Orthogonal links sum to three clocks for matched kernels. Quarter and three-quarter split variances differ by a factor of 2.09. The global unit prediction fails conditional optical tests. O4a HL gives A ≤ 2.318×10⁻⁷ at nominal one-sided 95%. No joint observation made. Continuous random splits guarantee at least .596 times the age-weight variance at full bandwidth. A fixed metric with identical registers ties. Independent backaction is open.
+
+## LAW-0419 · Does an update force dissipation?
+
+[Area](studies/LAW-0419/area.md) · [Work](studies/LAW-0419/cost.md) · [Causal limit](studies/LAW-0419/locality.md). Saturated trits predict A=1.397529, which fails the synchronous fresh optical tests. A reversible witness survives. The reciprocal equilibrium alternative gives opposite delayed phases at identical zero symmetric overlap. A local white vacuum limits equal split-clock correlations to .00580 at R=4cT for point stations. The sign and bound are conditional. The matching fundamental mediator ties exactly. Close the identification claim. No new hardware data.
