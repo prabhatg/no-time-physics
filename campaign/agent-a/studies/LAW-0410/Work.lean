@@ -22,14 +22,13 @@ theorem heavy (h a x : ℂ) :
 theorem propagator (s m : ℝ) (h : m-s ≠ 0) :
     1 + s/(m-s) = m/(m-s) := by
   field_simp
-  <;> ring
 
 theorem transposeLaw (h a x : ℂ) :
   (1-x^2)*(x*h-a) = 2*x*(h+x*a)-(1+x^2)*(x*h+a) := by ring
 
 theorem traceLaw (H A x : ℝ) :
   9*(x^2*H+A)-(x^2*H+9*A) =
-    x^2*(8*(H+x^2*A)+(x^2*H+A)-(x^2*H+9*A)) := by ring
+    x^2*(8*(H+x^2*A)+x^2*((x^2*H+A)-(x^2*H+9*A))) := by ring
 
 -- Each pair of 2x2 minors indexed by (I,J) and (J,I).
 def minor (a b c d : ℂ) := a*d - b*c
