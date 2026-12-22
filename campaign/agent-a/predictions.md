@@ -814,3 +814,7 @@ At LAW-0320 the nonlocal length proposed in #681 was uncalibrated. LAW-0321 sets
 ## LAW-0403 · stopped at the derivation gate
 
 [Timestamp](https://github.com/prabhatg/no-time-physics/commit/5474890770c82b9dd8f4313cf9fbc2d610efb0d9) · [Forecasts](studies/LAW-0403/measurements.md) · [Agent B](LAW-0403-handoff.md). The locked Λ radius gives no evolution. A distinct H-tracking model at matched local normalization predicts a .245 log-speed contrast at z=2 and b/g†=.1. A total error of .0756 is needed for 90% power. A paired-tag experiment distinguishes shared versus separate exposures. These are design scores only. No SPARC data or split opened. The 0402 TM1 and neutron protocols remain unchanged. Manuscript on hold.
+
+## LAW-0404 · Evolution test withheld
+
+[Public lock](https://github.com/prabhatg/no-time-physics/commit/ff1cb0d09b21e3e15b68772156dbb6018ba432e1) · [Power](studies/LAW-0404/power.md) · [Observing budget](studies/LAW-0404/measurements.md) · [Register](studies/LAW-0404/register.md). Equal normalization today, constant versus E(z). Held-out power .32667 Gaussian and .30100 simulated at empirical size .05057. The .90 gate fails before fitting. No evidence ratio, predictive p-value or emergence credit. Reopen with independently calibrated, low-acceleration outer speeds and adequate power including shared errors. TM1 and neutron locks unchanged. Manuscript remains on hold.
