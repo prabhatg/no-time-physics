@@ -1,0 +1,13 @@
+LAW-0298 quartet.py SHA256 de31cdf54b235b271ce842d8267e5ce49f2f53954351f269439b3a7ef010587a
+quartet monomials, distinct rows, rank 240 7 4
+[[0, 0, 0, 2, 1, 1, 0], [0, 1, 2, 0, 0, 1, 0], [0, 2, 1, 0, 1, 0, 0], [1, 0, 1, 1, 0, 1, 0], [1, 1, 0, 1, 1, 0, 0], [2, 1, 1, 0, 0, 0, 0], [3, 0, 0, 1, 0, 0, 0]]
+rank before and after quartet 5 5
+local anomalies vanish for every linear combination
+rank with an extra four-singlet interaction 6
+charges, electron units for positive r+d
+p n e nu W+ 1 -(D - R)/(D + R) -1 (D - R)/(D + R) 2*D/(D + R)
+r,d, N^c weight, ratio 6*t + 7 6*t + 1 18 3/(2*(3*t + 2))
+r,d, N^c weight, ratio 6*t + 7 6*t + 5 6 1/(6*(t + 1))
+r,d, N^c weight, ratio 6*t + 1 6*t + 3 -6 -1/(2*(3*t + 1))
+exact quartet checks and local anomaly identities passed
+primitive center tests, kernel elements, extra intersections 404 2424 0
