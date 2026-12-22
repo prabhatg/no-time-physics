@@ -1,0 +1,7 @@
+== 1. Kirchhoff cube: launch on one bond from 000, amplitude reaching 111 after three traversals
+ shortest routes from bond 000->100 to 111: 2, each with two onward transmissions -> 2*(2/3)^2 = 0.888889 (A: 8/9 = 0.888889)
+== 2. Five points in R^3 with every separation >= 1: smallest possible largest separation
+ numerical minimum of (largest/smallest) over 400 starts: 1.31938 (A: >= 1.3093)
+ known shapes: square pyramid 1.4142, triangular bipyramid 1.6330
+== 3. Seventeen or more perfect rounds out of 24 at p <= 1/2 per round
+ P(X >= 17) = 0.03196 (A: .03196)
