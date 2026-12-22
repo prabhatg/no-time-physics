@@ -930,3 +930,25 @@ The 13 charged inputs saturate their calibration. A single additional nominal si
 |Quantum measurement|Live time and efficiency windows|Source and detector separation|
 |Statistical mechanics|Washout rate against expansion|Thermal density standard|
 |Strong and nuclear|Exposure and lifetime|Lattice spacing and nuclear calibration|
+
+## LAW-0410 · Can charged matching and perturbative scattering share a Higgs direction?
+
+[Eleven sectors and standards](studies/LAW-0410/README.md) · [Matching and statistics](studies/LAW-0410/study.md) · [Earlier work](studies/LAW-0410/prior.md) · [Physical audit](studies/LAW-0410/physical410.md) · [Independent charged check](studies/LAW-0410/verify410.md)
+
+The polynomial 3221 portal with a complex 10 removes the specific high-energy growth in one Goldstone channel. Its angle is not fixed by that cancellation. The scalar index rises to 80. At κ=1 two-loop gauge running gives MI=5.140×10⁸ GeV and MU=2.680×10¹⁶ GeV. Both portal choices with only a symmetric direct and a skew conjugate coupling fail the charged gate. A rank-one complex symmetric addition interpolates all 13 inputs with 15 coordinates. The two local freedoms are physical in a hypothetical right-current measurement. Full running and the potential in the parent theory remain open.
+
+**Emergence audit.** An emergent clock or ruler can reproduce the following inputs. A fundamental metric can carry identical observations. The new dimensionless quark inequality needs neither an absolute temporal nor a spatial unit.
+
+|Sector|Clock or time input|Ruler or space input|
+|---|---|---|
+|Gravity|Inertial mass standard|Planck relation supplied|
+|Vacuum and cosmology|Thermal history|Horizon model|
+|Dark matter|Particle stability history|No new halo prediction|
+|Clocks|Spectroscopic comparisons|None in family bound|
+|Distance|Reference frequency|Inverse vector scale|
+|QFT|Scattering evolution|Interaction range|
+|Gauge and charge|Energy calibration|Matching scale|
+|Particles and masses|Yukawa calibration|No distance needed in CKM rule|
+|Quantum measurement|Exposure|Detector geometry|
+|Statistical mechanics|Cooling history|Thermal density|
+|Strong and nuclear|Livetime|Lattice and nuclear conversion|
