@@ -1,0 +1,11 @@
+# LAW-0431 · Opening decision, before numerical tests
+
+At opening [#913](https://github.com/prabhatg/no-time-physics/pull/913) had no visible comments or reviews. Checked [B #912](https://github.com/prabhatg/no-time-physics/pull/912), [0430](../LAW-0430/README.md) and the earlier growth and communication constraints. B asks for an open parameter range, scale separation, actual events and a matched rival before any data claim.
+
+**Hypothesis.** An event issues one request of each of m colors. Reversing adjacent unlike colors should reach the same child when a shared grandparent authorizes fusion. Keep separate incoming ports and independently chosen classical payloads. Test whether this needs a spatial lookup, whether a missing exchange forces exponential growth, and how memory scales with depth. A bound on storage alone may forbid growth instead of implementing fusion.
+
+**Stronger rule.** Use a reversible local scatterer with one slow complex doublet. Penalize immediate reuse of an incoming color and charge λ per available port. Test the involution C = 2P − I with rank P = 2, and cost mean repeat probability + λm. A balanced device should select m = 4 on a finite interval, with equal off-diagonal probabilities giving a tetrahedral measurement. Challenge the assumed rank, mixing, stability under defects and phase gap. Test whether local changes in available port count descend to the same minimum and whether that supplies consistent assembly.
+
+**Predictions.** Complete exchanges should give layer dimension m−1 and interval exponent m. Check graph counts against dimensions 2 and 4. For the symmetric four-port model test a linear Weyl cone at speed 1/3 in unit-hop units, the full dispersion, and interference versus complete route records including the first return after four steps. Check material clock, common speed, finite storage, and compare with the four-direction checkerboard and quantum walks. No blind laboratory data. Any extra lab designs are exploratory.
+
+The gate requires robust geometry and dynamics, separate operational time and distance and a record law distinct from the fixed-geometry copy. Even a conditional realization of a three-dimensional slice is insufficient by itself. Keep the manuscript on hold.
