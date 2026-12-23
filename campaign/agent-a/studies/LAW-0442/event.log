@@ -1,0 +1,24 @@
+scan event bins 1236 shapes 225 models GR phase pair loss strong reverse
+case 0 logZ_GR 283.22250 delta 0.00000 -0.01579 -2.14436 -2.12891 -11.24213 -2.12080 winner GR
+flat delta 0.00000 -0.01443 -1.95160 -1.93929 -9.33755 -1.93576
+D 200 300 400 500 600
+fixed paired minus GR -0.44983 -0.83005 -1.29864 -1.84848 -2.47380
+GR distance mean 560.90 peak 600 30.0 1.0 -0.1 SNR times 19.987085 14.696543 2.428223 2.420898
+phase distance mean 560.62 peak 600 30.0 1.0 -0.1 SNR times 20.005032 14.655186 2.428223 2.421387
+pair distance mean 526.12 peak 500 30.0 1.0 -0.1 SNR times 19.957779 14.557080 2.428223 2.421387
+loss distance mean 526.77 peak 600 31.5 1.0 0.0 SNR times 19.943722 14.561853 2.428223 2.420898
+strong distance mean 216.75 peak 200 31.0 1.0 0.0 SNR times 19.837258 14.521752 2.428711 2.421387
+reverse distance mean 527.66 peak 600 30.0 1.0 -0.1 SNR times 19.910158 14.592956 2.427734 2.420898
+scan off bins 1236 shapes 225 models GR
+case 0 logZ_GR -7.12604 delta 0.00000 winner GR
+GR peak SNR 3.714 4.062
+case 1 logZ_GR -8.36928 delta 0.00000 winner GR
+GR peak SNR 3.349 3.101
+case 2 logZ_GR -2.23476 delta 0.00000 winner GR
+GR peak SNR 3.811 4.943
+case 3 logZ_GR -6.88592 delta 0.00000 winner GR
+GR peak SNR 3.388 3.921
+case 4 logZ_GR -6.12531 delta 0.00000 winner GR
+GR peak SNR 4.242 2.641
+case 5 logZ_GR -2.43942 delta 0.00000 winner GR
+GR peak SNR 4.901 3.865

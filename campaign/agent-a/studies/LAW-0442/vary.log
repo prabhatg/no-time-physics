@@ -1,0 +1,20 @@
+scan fine bins 1236 shapes 435 models GR phase pair
+case 0 logZ_GR 283.14137 delta 0.00000 -0.04228 -2.07532 winner GR
+flat delta 0.00000 -0.04023 -1.89033
+D 200 250 300 350 400 450 500 550 600
+fixed paired minus GR -0.46043 -0.64379 -0.85066 -1.07932 -1.32816 -1.59572 -1.88067 -2.18179 -2.50015
+GR distance mean 544.88 peak 600 30.0 1.0 -0.1 SNR times 19.987085 14.696543 2.428223 2.420898
+phase distance mean 544.51 peak 600 30.0 1.0 -0.1 SNR times 20.005032 14.655186 2.428223 2.421387
+pair distance mean 511.07 peak 550 30.0 1.0 -0.1 SNR times 19.945690 14.554004 2.428223 2.421387
+scan low35 bins 1216 shapes 225 models GR phase pair
+case 0 logZ_GR 288.40673 delta 0.00000 0.03633 -0.66352 winner phase
+scan to250 bins 845 shapes 225 models GR phase pair
+case 0 logZ_GR 274.12856 delta 0.00000 0.05223 -1.04374 winner phase
+scan small bins 1236 shapes 225 models GR phase pair
+case 0 logZ_GR 283.63592 delta 0.00000 0.02712 -2.06773 winner phase
+scan tiltUp bins 1236 shapes 225 models GR phase pair
+case 0 logZ_GR 283.22764 delta 0.00000 -0.01661 -1.00118 winner GR
+scan tiltDown bins 1236 shapes 225 models GR phase pair
+case 0 logZ_GR 282.70206 delta 0.00000 -0.01570 -3.22393 winner GR
+scan doubleRate bins 1236 shapes 225 models GR phase pair
+case 0 logZ_GR 283.26082 delta 0.00000 -0.03619 -2.17836 winner GR
