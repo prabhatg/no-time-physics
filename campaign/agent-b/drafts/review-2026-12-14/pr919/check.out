@@ -1,0 +1,5 @@
+== 1. det H = t**2 - x**2 - y**2 - z**2 ; H Hermitian: True
+   2x2 Hermitian over R, C, H, O gives space dimensions [2, 3, 5, 9] (A: real 2, complex 3, quaternion 5)
+== 2. labelled graphs on 6 vertices: 32768
+   all 32,768 six-vertex conflict graphs realised by Pauli strings: True
+== 3. trials 1656, size <= 0.009991, power >= 0.995074 (A: 1656, < 1%, > 99.5%)
