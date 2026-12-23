@@ -1,0 +1,17 @@
+kernel-at-given-shears unsat
+free-shear sat 1 -1 0 0 0 0
+free-shear sat 0 0 0 0 0 1
+all-screens unsat
+global-sum-rival sat 1 0 -1
+isotropy unsat
+screen-alpha unsat
+fixed-total-alpha unsat
+static-normalization unsat
+scalar-share unsat
+positive-scalars unsat
+gamma-cut unsat
+pole-splitting unsat
+unstable-endpoint unsat
+stable-repair unsat
+power-margin unsat
+two-pole-match sat 8585447/120000000 1814449/4800000
