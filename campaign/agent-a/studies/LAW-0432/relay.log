@@ -1,0 +1,20 @@
+steps 1 phase/pi 0.66667 initial configs 3 bit 0 p 0.0000000 0.0000000
+steps 1 phase/pi 0.66667 initial configs 3 bit 1 p 1.0000000 1.0000000
+steps 1 phase/pi 0.50000 initial configs 3 bit 0 p 0.0000000 0.1111111
+steps 1 phase/pi 0.50000 initial configs 3 bit 1 p 1.0000000 0.8293446
+steps 2 phase/pi 0.66667 initial configs 27 bit 0 p 0.0000000 0.0000000 0.0000000
+steps 2 phase/pi 0.66667 initial configs 27 bit 1 p 1.0000000 1.0000000 1.0000000
+steps 2 phase/pi 0.50000 initial configs 27 bit 0 p 0.0000000 0.1111111 0.1909148
+steps 2 phase/pi 0.50000 initial configs 27 bit 1 p 1.0000000 0.8293446 0.7067742
+steps 3 phase/pi 0.66667 initial configs 486 bit 0 p 0.0000000 0.0000000 0.0000000 0.0000000
+steps 3 phase/pi 0.66667 initial configs 486 bit 1 p 1.0000000 1.0000000 1.0000000 1.0000000
+steps 3 phase/pi 0.50000 initial configs 459 bit 0 p 0.0000000 0.1111111 0.1909148 0.2482325
+steps 3 phase/pi 0.50000 initial configs 459 bit 1 p 1.0000000 0.8293446 0.7067742 0.6187400
+theta/pi 0.000000 eta 0.000000000 contrast16 0.000000000
+theta/pi 0.166667 eta 0.413104558 contrast16 0.000000719
+theta/pi 0.500000 eta 0.942809042 contrast16 0.389744343
+theta/pi 0.666667 eta 1.000000000 contrast16 1.000000000
+theta/pi 1.000000 eta 0.942809042 contrast16 0.389744343
+guess n 24 reject at 19 size 0.003305376 power .8 0.655892432
+guess n 40 reject at 28 size 0.008294502 power .8 0.956758378
+guess n 80 reject at 51 size 0.009158049 power .8 0.999776723

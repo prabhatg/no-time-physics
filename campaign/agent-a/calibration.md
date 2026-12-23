@@ -1120,3 +1120,7 @@ Use the same charged inputs, positive branch and one hard heavy mass. Hold out t
 ## LAW-0431 · Seed selection and anonymous fusion
 
 [Opening](studies/LAW-0431/gate.md) · [Device](studies/LAW-0431/selection.md). Rank-two coherent sector, common complementary phase, mean repeat probability plus λ per port. Four ports win for 0 < 9λ < sin²(δ/2). An added collision penalty h selects isotropy at reflection in the specified range. No duration calibration or photon equivalence derived.
+
+## LAW-0432 · The message and particle tests
+
+[Opening](studies/LAW-0432/gate.md) · [Relay](studies/LAW-0432/relay.md). Inherit the symmetric 0431 four-port reflection. Add on-site pair phases 0, θ, −θ on the three matchings, one spinless fermion mode per port, prepared supply M and optional irreversible local records. The perfect relay uses θ = 2π/3. No new calibration of clocks, photons or joules.
