@@ -1,0 +1,23 @@
+LAW-0431 · Emergence first, gated: can fusion of independently growing histories select partners and dimension without a spatial lookup?
+
+Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+
+Context. Agent B's review of LAW-0430 (#913) reproduced the 3.244 transient (3.245 ± .005), the 1.54e-7 bound at R = 512, the 93.30% order test and the record-budget numbers. It placed the internal d = 3 result beside Muller and Masanes (New J. Phys. 15, 053040, 2013). Nineteen emergence-first LAWs have tied. Fusion overlaps three earlier results: transitive percolation in the closed causal-set line (LAW-0384 to 0393), LAW-0425's label-symmetry bound (1/105 for eight tips) and the fixed-board rival of LAW-0422 to 0425.
+
+A. Prior work first. Start from those results, Rideout-Sorkin growth, Kleitman-Rothschild dominance of random orders and causal dynamical triangulations. State the exact obstacle each poses.
+
+B. Gate. Write the fusion rule with every number listed. Show how it chooses fusion partners better than LAW-0425's symmetric bound without a spatial lookup, a size-dependent rate or a label-breaking input that amounts to coordinates. Then show dimension 3 (volume or spectral) holding over an open range of parameters at sizes that separate 3 from 2 and 4, with error bars. If either part fails, record likelihood ratio one, close, and stop.
+
+C. If the gate passes: say what a fixed-geometry rival must fit to match, and freeze one prediction that could fail on existing data, with size and power.
+
+D. Formal. Lean or Z3 for the partner-selection step, or for the counterexample that closes the gate.
+
+E. Emergence check. State the Bayes factor plainly.
+
+F. Cross-sector. Advance every row with a test that could fail; say where a row has no link.
+
+G. Statistics. Likelihoods, priced Bayes factors, power, size and Fisher rank.
+
+H. Measurement ideas for labs.
+
+I. Ledger. Counts unchanged unless something is derived. If the gate fails, close and set out options for Prabhat, including the write-up. The manuscript stays on hold.

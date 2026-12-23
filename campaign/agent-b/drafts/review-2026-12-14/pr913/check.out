@@ -1,0 +1,8 @@
+== 1. p=0.05, R=48: mean D 3.245 +- 0.005, fraction with D<=4: 0.924
+== 1. p=0.10, R=48: mean D 6.499 +- 0.003, fraction with D<=4: 0.005
+   R=512, p=.05: P[D<=4] upper bound 1.539e-07 (A: 1.54e-7)
+== 2. best probability of telling which quarter turn came first: 0.9330; (2+sqrt3)/4 = 0.9330
+== 3. u=1: rho*l needed 18.42
+== 3. u=2: rho*l needed 92.10
+== 3. u=4: rho*l needed 626.30
+== 4. spheres S^(d-1) with a symplectic structure, d=2..10: [3]
