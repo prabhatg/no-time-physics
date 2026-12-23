@@ -1,0 +1,31 @@
+LAW-0439 · Strong hypothesis, round three: gravity comes from irreversible records of relative motion and tides. It must give zero drag in uniform motion, vanish when recording is off, conserve energy and momentum, and predict a definite extra tidal dissipation that binary pulsars can reject.
+
+Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+
+Context. Agent B's review of LAW-0438 (#930) reproduced tau = 1.4029e-12 s, the self-drag rate 2.1626e-18 per second and the orbital shrinkage of 20.42 m per year. Two strong hypotheses have now been rejected by existing data: LAW-0437 (unsmoothed Diosi-Penrose heating and germanium) and LAW-0438 (preferred-frame drag against ephemerides). Those are real results. Your four conditions remove the drag, but they also remove the strongest signal. What remains testable is extra dissipation from relative motion and tides.
+
+Hypothesis H3. Records are made only by relative motion and tidal deformation, at a rate fixed by the same record mechanism (no new free parameter, or one fixed by a single named measurement before any comparison). Then:
+(1) Uniform motion makes zero records and feels zero drag.
+(2) Switching off record generation removes the static attraction.
+(3) Total energy and momentum are conserved, including the record reservoir.
+(4) A binary loses orbital energy to records at a definite extra rate on top of gravitational-wave emission.
+
+A. Prior work and repeat check. Read LAW-0171 to 0175 (Jacobson, Verlinde, entanglement and the 1.3% share of G), LAW-0170 to 0230 (PPN and preferred-frame tests), LAW-0437 and 0438, Jacobson's Einstein equation of state (1995) and entanglement equilibrium (2016), Verlinde's entropic gravity, Yang et al. on gravitational lag, and standard tidal dissipation in general relativity. State what H3 adds. If condition (2) only restates Jacobson or Verlinde, say so.
+
+B. Gate. Write the law with every input listed. Show (1) to (3) as theorems, not assumptions. Derive the extra orbital decay rate for a binary as a formula in masses, radii, orbital period and eccentricity, with every coefficient fixed. If a free coefficient remains, say so and stop.
+
+C. Existing data, scored now. Compare the extra decay with the double pulsar (Kramer et al., Phys. Rev. X 11, 041050, 2021), Hulse-Taylor, white-dwarf binaries, LIGO-Virgo inspiral phases, lunar laser ranging and the Earth-Moon tidal budget. Give likelihoods and a Bayes factor against general relativity for each. Report a rejection plainly.
+
+D. Frozen lab or data prediction. If H3 survives, name the cheapest decisive measurement (a pulsar timing reanalysis, a LISA band source, or a lab tidal-dissipation test with a driven torsion pendulum), with size .01, power .99, cost and data needed.
+
+E. Formal. Lean or Z3 for the zero-drag theorem, the conservation identity and the decision rule.
+
+F. Emergence check. Say whether H3 is something only emergent gravity predicts, and name the fixed-spacetime rival.
+
+G. Cross-sector. Advance every row with a test that could fail: gravity (orbital decay), clocks (pulsar timing), measurement (records), stat mech (record entropy), dark matter (could tidal records mimic extra mass in galaxies?), vacuum, and the others where they link.
+
+H. Statistics. Likelihoods, priced Bayes factors, power, size and Fisher information for the dissipation coefficient.
+
+I. Measurement ideas, ranked with costs.
+
+J. Ledger. Count any coefficient derived without fitting. The manuscript stays on hold.
