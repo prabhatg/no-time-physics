@@ -79,7 +79,7 @@ theorem sharedClock (r s q y : ℝ) (hr : 0 < r) (hs : 0 < s)
 theorem exponent (a y : ℝ) (h : 0 < -3*a/2+y) : a < 2*y/3 := by linarith
 
 theorem harmonic (x a b : ℝ) (h : x=a+b) :
-    x^2-a^2-b^2=2*a*b := by nlinarith
+    x^2-a^2-b^2=2*a*b := by rw [h]; ring
 
 theorem optimum (u : ℝ) (h : 0 < u) (k : u < 1) :
     4/u+4/(1-u)-16=4*(2*u-1)^2/(u*(1-u)) := by
@@ -130,3 +130,19 @@ end L453
 #print axioms L453.commutator
 #print axioms L453.volume
 #print axioms L453.contact
+
+theorem L453.weylTrace (x y z l : ℝ) (h : x+y+z=l) :
+    (x-l/3)+(y-l/3)+(z-l/3)=0 := by linarith
+
+theorem L453.ricciTrace (r t k l : ℝ) (h : -r+4*l=k*t) :
+    r=4*l-k*t := by linarith
+
+theorem L453.polarizations (x y z u v w : ℝ)
+    (hu : u=0) (hv : v=0) (hw : w=0) (ht : x+y+w=0) :
+    (x,y,z,u,v,w)=(x,-x,z,0,0,0) := by
+  have hy : y= -x := by linarith
+  rw [hu,hv,hw,hy]
+
+#print axioms L453.weylTrace
+#print axioms L453.ricciTrace
+#print axioms L453.polarizations
