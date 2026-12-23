@@ -1,0 +1,13 @@
+cell trial Jt=1
+u 0 p 0.0000000000
+u 4 p 0.0494380300
+u 6 p 0.1016256788
+u 8 p 0.1101443841
+u 10 p 0.0740561021
+u 12 p 0.0566406490
+null .010 alternative .100 n 200 k 7 size 0.004295542329 missed 0.0001481124826
+known simple hypotheses KL per shot 0.1444793475
+if t fixed error budget for extra Hamiltonian norm .01, probability shift at most .01
+delete revival 0.8421148402
+sham revival 1.0000000000
+flip revival 0.4950405907

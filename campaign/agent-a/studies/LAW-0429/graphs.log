@@ -1,0 +1,8 @@
+cells N 2048 components 64 ball sizes 17 32 32 32 32 32
+line N 2048 components 1 ball sizes 17 46 74 102 130 158
+plane N 2304 components 1 ball sizes 17 58 122 210 322 458
+space N 2048 components 1 ball sizes 17 70 182 378 682 1118
+lift N 2048 components 1 ball sizes 17 102 480 1294 1924 2048
+growth 1 ball sizes 46 102 158 214 270 326
+growth 2 ball sizes 58 210 458 802 1242 1752
+growth 3 ball sizes 70 378 1118 2482 4662 7850

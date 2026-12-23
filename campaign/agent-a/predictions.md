@@ -932,3 +932,7 @@ The shared exchange with CP predicts real quark mixing and fails. At the specifi
 ## LAW-0428 · Can matter drive a distant change after a cut?
 
 [Fermion law](studies/LAW-0428/matter.md) · [Monitoring](studies/LAW-0428/bound.md). At 12 switches, m = 0 and βJ = 20, agreement at offset five changes from .999429 for 12 fermions to .017200 for six. One hole flips the first pair energy sign. Independently, with κ/g ≥ 1 and a pinned seed, complete silent reversal has probability ≤ .018264 under the single-flip assumptions. Matched spacetime origins tie.
+
+## LAW-0429 · Do stable neighborhoods select three dimensions?
+
+[Counting](studies/LAW-0429/geometry.md) · [Pairs](studies/LAW-0429/pairs.md). At the signed optimum A² = 16 I, a lone particle cannot pass one hop. Interacting probes predict .11014438 coincidence on a different left site at Jt/ℏ = 1 on the 32-site cell. Uniform polynomial growth loses under the specified ensemble, including with connectivity imposed. Matched origins tie.
