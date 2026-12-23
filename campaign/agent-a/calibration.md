@@ -1136,3 +1136,7 @@ Use the same charged inputs, positive branch and one hard heavy mass. Hold out t
 ## LAW-0435 · Finite controller
 
 [Protocol](studies/LAW-0435/gate.md) · [Reference cost](studies/LAW-0435/controller.md). Independent additive occupations, exact basis transfer, arbitrary conserving unitaries, a pure controller, padding and a joint phase reference are explicit inputs. Distances are measured by retained interference. The 19-mode cycle ordering is supplied by correlated references. No clock or gate range derived.
+
+## LAW-0436 · Blinded mechanism comparisons
+
+[Eight fixed boundaries](studies/LAW-0436/gate.md) · [Three protocols](studies/LAW-0436/protocols.md) · [Decision script](studies/LAW-0436/decision.py). Single-design size .01, power .99 conditional on independent trials and calibrated rates. Unknown data have not been collected. Equipped-lab costs and schedules are assumptions. Neither time nor distance gains information against matched origins.
