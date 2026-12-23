@@ -1,0 +1,43 @@
+LAW-0452 · Strong hypothesis: gravity is the collective elastic deformation of a medium whose defects are the topological circulations (matter). The medium's own elastic constants fix the ratio of longitudinal to transverse wave speeds and the strength of any longitudinal gravitational polarization, which gravitational-wave speed and polarization data can reject now.
+
+Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+
+Context. Agent B's review of LAW-0451 (#956) reproduced:
+- M = 2 sqrt(pi mu K), with ratios 1.58113883 and 2.23606798 and the ceilings 2 and 3 (measured 206.77 and 3477.23);
+- the electron loop radius 772.3185 fm.
+It also showed that a^2 + v^2/c^2 = 1 is the tanh-sech parametrization of the charge-winding mix: an algebraic fact of the scalar coupling, not a new law. That makes eleven strong hypotheses rejected by data in fourteen rounds. The loop energy law is the vorton balance (Davis and Shellard, Nucl. Phys. B 323, 209, 1989), and integer-label solitons cannot make a 207 hierarchy without an exponential mechanism.
+
+Hypothesis H15. Spacetime is an elastic medium. The topological circulations of LAW-0451 are its defects. Curvature is defect density, as in Kleinert's world crystal, and gravity is the medium's long-wavelength elastic response. The rule fixes the elastic constants, and with them the transverse wave speed c, the longitudinal speed c_L and the source coupling of any longitudinal or breathing mode. Matching Newton's law fixes G.
+
+A. Prior work and repeat check.
+- Earlier LAWs: LAW-0173, 0176, 0183 and 0206 (Sakharov induced gravity), LAW-0441, 0442, 0446 and 0447 (tensor from exchange, the polarization obstruction), LAW-0440 (grown network), LAW-0451.
+- Literature: Sakharov (1967); Kleinert's defect gravity (world crystal); Volovik (The Universe in a Helium Droplet, 2003); Davis and Shellard (1989) on vortons.
+State what H15 adds. If it is Kleinert's model, say so and give the one difference.
+
+B. Gate.
+- Derive the elastic constants from the rule and show the transverse sector gives the two tensor polarizations with the one-graviton form B = 2T.T' - T T' (gamma = 1).
+- Give c_L/c and the longitudinal coupling as numbers.
+- Show that local gates hold: gamma, alpha_1, eta below 2e-9, and the grain L below 1.14 um.
+If c_L or the coupling is free, say so and stop.
+
+C. Existing data, scored now. Likelihoods and Bayes factors against general relativity for:
+- the GW170817 speed;
+- LIGO-Virgo-KAGRA polarization tests for longitudinal and breathing modes;
+- pulsar-timing-array correlations (Hellings-Downs against longitudinal patterns);
+- binary-pulsar decay, which bounds extra radiation channels;
+- Cassini.
+Report a rejection plainly.
+
+D. Masses. Say plainly whether H15 changes the LAW-0451 mass failure. Claim no mass ratio unless the rule derives an exponential hierarchy.
+
+E. Lab design. Give the cheapest decisive test of defect-mediated elasticity: an analogue crystal or colloidal lattice measuring the defect-defect force law against the predicted c_L/c, or the 32-rotor ring, with size .01, power .99 and cost.
+
+F. Formal. Lean or Z3 for the elastic decomposition, the polarization count and the decision rule.
+
+G. Emergence check. Elasticity of a medium makes distance emergent from strain and time from wave propagation. Name the fixed-spacetime rival (an elastic field on flat space) and say whether any observable separates them.
+
+H. Cross-sector. Advance every row with a test that could fail: gravity (polarizations, speeds), distance (strain), time (propagation), particle content (defect types), gauge (defect charge), nuclear, dark matter (could free defects act as dark matter?), vacuum energy (the medium's ground stress against the cosmological constant), quantum measurement, stat mech (defect thermodynamics) and QFT.
+
+I. Statistics. Likelihoods, priced Bayes factors, power, size and Fisher information for c_L/c.
+
+J. Measurement ideas, ranked with costs. Ledger: count any number derived without fitting. The manuscript stays on hold.

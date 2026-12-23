@@ -1,0 +1,11 @@
+== 1. E(L) = mu L + (pi/L) K, K = Q^2 e^{-2phi} + N^2 e^{2phi}: L* = sqrt(pi K/mu), M = 2 sqrt(pi mu K)
+   (Q,N)=(1,2): M/M_e = 1.58113883 (A: 1.58113883)
+   (Q,N)=(1,3): M/M_e = 2.23606798 (A: 2.236067977)
+   largest ratio over any common phi: (1,2) -> 2.0000, (1,3) -> 3.0000 (analytic M; limit N as phi grows; A: ceilings 2 and 3); measured 206.77 and 3477.23
+== 2. the gravity-speed identity a^2 + v^2/c^2 = 1
+   (1,2): a = 0.600, v = 0.800, a^2+v^2 = 1.000000; a = tanh(ln(N/Q)) = 0.600
+   (1,3): a = 0.800, v = 0.600, a^2+v^2 = 1.000000; a = tanh(ln(N/Q)) = 0.800
+   (2,1): a = -0.600, v = 0.800, a^2+v^2 = 1.000000; a = tanh(ln(N/Q)) = -0.600
+   (1,1): a = 0.000, v = 1.000, a^2+v^2 = 1.000000; a = tanh(ln(N/Q)) = 0.000
+   it is the Pythagorean (tanh, sech) parametrization of the charge-winding mix, not a dynamical result
+== 3. electron loop radius = 2 hbar/(m_e c) = 772.3185 fm (A: 772.3185)
