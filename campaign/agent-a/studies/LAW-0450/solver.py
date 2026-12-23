@@ -1,0 +1,33 @@
+"""Exact algebra, reals, no quantified or floating approximations."""
+import z3 as z
+print('Z3',z.get_version_string())
+def check(tag,*args,w=None):
+    s=z.SolverFor('QF_NRA')
+    s.set(timeout=15000)
+    s.add(*args)
+    if w:s.add(*[k==v for k,v in w.items()])
+    r=s.check()
+    print(tag,r,*([','.join(f'{k}={s.model()[k]}' for k in w)] if w and r==z.sat else []))
+    assert r==(z.sat if w else z.unsat)
+g,j,x,y,u,v,q,k,a,b,c,s,d,r,t,p,l,m=z.Reals('g j x y u v q k a b c s d r t p l m')
+check('positive',s*s+c*c==1,x*x+y*y-2*c*x*y<0)
+check('lock',g==j,g>0,4*j*g==1,2*g!=1)
+check('dark',g>0,x==0,y==2*g,2*(y-x)!=2*(y+x))
+check('twoScale',4*g*j==1,w={g:1,j:z.Q(1,4)})
+check('isolated',p<=b,q>=-b,p-q==r*t,r*t>2*b)
+check('work',g*(1-a)+x==g*(1-b)+y,y-x!=g*(b-a))
+check('recoil',u>=0,2*u+u*u==2,z.Or(u<=z.Q(732,1000),u>=z.Q(733,1000)))
+check('unique',u>=0,v>=0,2*u+u*u==2,2*v+v*v==2,u!=v)
+check('threshold',u>=m,m>1,2*u+u*u-m*m==2)
+check('phaseSilent',k*k==0,w={k:0})
+check('filtered',u>=0,2*u+u*u==2,(1-u*u/12)**2>=z.Q(913,1000))
+check('intraband',j*d==u,d==u*u,w={d:4,u:2,j:z.Q(1,2)})
+check('clock',d>0,g>0,j*d+2*g-j*d!=2*g)
+check('echo',4*(1-x)-(1-(2*x*x-1))!=2*(1-x)**2)
+check('calibration',x*r==1,(x*r)*b!=b)
+check('universality',a!=b,1+k*a==1+k*b,k!=0)
+# Sign and magnitude only. Deliberately widen both composition contrasts.
+check('joint',a>=z.Q(3,10000),a<=z.Q(4,10000),b>=z.Q(7,10000),b<=z.Q(8,10000),
+      -k*a>=z.Q(1,10**9),k*b>=-z.Q(1,10**13),k*b<=z.Q(1,10**13))
+check('margin',r<=z.Q(913,1000),b<=z.Q(1,100),(1-r)/2-b<=z.Q(3,100))
+check('sameRate',x!=y,x*x==y*y,w={x:1,y:-1})
