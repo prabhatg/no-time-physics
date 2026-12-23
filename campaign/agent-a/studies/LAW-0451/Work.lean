@@ -8,16 +8,17 @@ theorem varianceStep (x y : ℝ) :
 theorem lengthBound (a b r : ℝ) (hr : 0 < r) :
     2*a*b ≤ a^2*r+b^2/r := by
   field_simp
+  apply (le_div_iff₀ hr).mpr
   nlinarith [sq_nonneg (a*r-b)]
 
 theorem radialMinimum (a r s : ℝ) (hr : 0 < r) :
     a*r+a*s^2/r-2*a*s=a*(r-s)^2/r := by
-  field_simp <;> ring
+  field_simp; ring
 
 theorem derrick (a b r : ℝ) (hr : 0 < r) (h : a*r^2=b) :
     a*r+b/r=2*a*r := by
   rw [← h]
-  field_simp <;> ring
+  field_simp; ring
 
 theorem topological (x y : ℝ) : 2*|x*y| ≤ x^2+y^2 := by
   rw [abs_mul]
