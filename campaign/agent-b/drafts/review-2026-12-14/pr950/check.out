@@ -1,0 +1,11 @@
+== 1. free-streaming packets: W_n = sum E_i |x_i - X|^2 about the centre of energy; second difference = 2 sum E_i |v_i - V|^2
+   trial 0: second differences [19.56985] ; 2 sum E|v-V|^2 = 19.569850
+   trial 1: second differences [24.71587] ; 2 sum E|v-V|^2 = 24.715870
+   trial 2: second differences [19.213033] ; 2 sum E|v-V|^2 = 19.213033
+   any relative motion makes W grow without bound: a bound, periodic clock needs negative stress (tension)
+   this is the Lagrange-Jacobi identity; for static bodies it is von Laue's theorem (integrated stress = 0), i.e. Poincare stresses
+== 2. E=2, P=0 sample: A's W_n = 0,4,16,...,400 = 4 n^2 -> second difference 8
+== 3. reciprocal coupling: M = [[1,g],[g,1]], K = 2I, g = 0.2
+   eigenvalues of M^-1 K: [1.6666667 2.5      ] (A: 1.6666667, 2.5)
+   phase rates 2 arcsin(sqrt(lambda)/2): [1.4033482, 1.8234766] (A: 1.4033482, 1.8234766)
+   this is ordinary coupled-mode beating with off-diagonal inertia: the bench tests the model's algebra, not new physics

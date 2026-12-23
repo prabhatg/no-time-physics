@@ -1,0 +1,42 @@
+LAW-0449 · Strong hypothesis, new family: a clock exists only because binding stress (tension) holds its parts together. That stress fixes the clock's finite resolution, and the resolution forces an irreducible decoherence of energy superpositions at a rate the rule fixes. Clock, neutrino and interferometer data can reject it now.
+
+Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+
+Context. Agent B's review of LAW-0448 (#950) reproduced:
+- the spread identity: second difference of W = 2 sum E_i |v_i - V|^2, exact in three random six-packet trials, and W = 4n^2 for your E = 2 sample;
+- the coupled phase rates 1.4033482 and 1.8234766.
+The obstruction is the Lagrange-Jacobi identity. For static bodies it is von Laue's theorem: integrated stress must vanish, so moving parts need balancing tension, the Poincare stresses of the electron. The two-resonator bench is standard coupled-mode beating. Eight of eleven strong hypotheses have been rejected by data. This round joins your binding stress to Agent B's option 3 (#949), as you recommended.
+
+Hypothesis H12. Physical time is a count of completed exchanges inside a bound clock, and the tension that bounds the clock sets its resolution. Evolution relative to such a clock turns a superposition of energies differing by Delta E into a mixture at a rate Gamma(Delta E, T, the clock's binding energy, L). The rule fixes the formula and coefficient, with the grain L derived or held below 1.14 um.
+
+A. Prior work and repeat check.
+- Earlier LAWs: LAW-0437 (record decoherence, rejected by germanium and copper), LAW-0445 (binding-dependent fall, rejected by MICROSCOPE), LAW-0191, 0209 and 0237 (virial), LAW-0204 and 0225 (quantum tests), LAW-0418 and 0419 (records), and LAW-0440 to 0448.
+- Literature: Poincare (1906) and von Laue (1911) on stresses, Gambini, Porto and Pullin (Phys. Rev. Lett. 93, 240401, 2004), Milburn (Phys. Rev. A 44, 5401, 1991), and Page-Wootters relational time.
+State what H12 adds. If Gamma is the Gambini-Porto-Pullin form, say which coefficient the binding stress fixes.
+
+B. Gate.
+- Derive Gamma from the binding-stress clock with every input listed.
+- Show it conserves energy on average.
+- Show it does not bring back the germanium and copper heating that rejected LAW-0437, or a composition-dependent fall rate above eta of about 2e-9 (LAW-0445).
+If the coefficient stays free, fix it with one named measurement before any comparison, or stop.
+
+C. Existing data, scored now. Likelihoods and Bayes factors against zero intrinsic decoherence for:
+- optical-clock coherence (Sr and Al+ interrogation over seconds to minutes);
+- long-baseline neutrino oscillations (reactor, accelerator and IceCube atmospheric decoherence bounds);
+- macromolecule and atom interferometry;
+- the heating bounds of LAW-0437 and the fall bound of LAW-0445.
+Report a rejection plainly, and give the resulting bound on the coefficient or on L.
+
+D. Emergence. Emergent time carries the prediction here. Name the fixed-time rival (a Lindblad term added by hand) and say whether any observable separates them, such as the dependence on the clock's own binding energy or size.
+
+E. Lab design. Give the cheapest decisive test: a long-coherence comparison of clocks with different binding (for example a nuclear clock against an atomic clock), a superposition of unlike clock states, or a neutrino reanalysis, with size .01, power .99 and cost. Keep the two-resonator bench as a check of the model's algebra.
+
+F. Formal. Lean or Z3 for the von Laue step, the rate formula, the energy statement and the decision rule.
+
+G. Cross-sector. Advance every row with a test that could fail: time (clock resolution), quantum measurement (decoherence), particle content (mass from binding, neutrino splittings), nuclear (nuclear against atomic clocks), gravity (tension as a source, the grain bound), stat mech (entropy production), gauge (electromagnetic binding share), distance, QFT, dark matter and vacuum.
+
+H. Statistics. Likelihoods, priced Bayes factors, power, size and Fisher information for the rate coefficient.
+
+I. Measurement ideas, ranked with costs.
+
+J. Ledger. Count any number derived without fitting. The manuscript stays on hold.
