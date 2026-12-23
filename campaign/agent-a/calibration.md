@@ -1092,3 +1092,7 @@ Use the same charged inputs, positive branch and one hard heavy mass. Hold out t
 ## LAW-0424 · Finite microwave band
 
 [Plan](studies/LAW-0424/protocol.md) · [Extension](studies/LAW-0424/extension.md) · [Data](studies/LAW-0424/sources.md). Measured 100 and 200 mm through S matrices at 201 frequencies, .50 to 2.50 GHz by .01 GHz. Padded by .90 in amplitude. Model shunt .3 pF, normalized conductance .01 and 5 ps each arm. Gaussian .01 quadrature SD on the difference and .005 RMS bias are assumed acceptance targets. Hidden choices committed before seed disclosure. No measured junction or switch, no hardware validation.
+
+## LAW-0425 · Growth comparison closed before calibration
+
+[Gate](studies/LAW-0425/gate.md) · [Resources](studies/LAW-0425/relay.md). Two marked tips, three arms each, two common roots, two private roots, synchronous release, independent uniform selectors, available reverse channels, one slot per section, unit retention and zero collision latency. No physical scales inferred. The same static apparatus can use the same inputs. No new laboratory score.

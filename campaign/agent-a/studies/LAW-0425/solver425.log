@@ -1,0 +1,27 @@
+overlap_fails_to_identify_delay sat
+slot_latency unsat
+collision_condition unsat
+minimal_slot unsat
+equal_cell_0_0 unsat
+equal_cell_0_1 unsat
+equal_cell_0_2 unsat
+equal_cell_1_0 unsat
+equal_cell_1_1 unsat
+equal_cell_1_2 unsat
+equal_cell_1_3 unsat
+two_cell_chord_free sat
+selector_witness sat
+selector_factor unsat
+strength_alone_not_selector sat
+exclusive_cannot_favor_overlapping unsat
+exclusive_can_favor_disjoint sat
+tip_swap_0 unsat
+tip_swap_1 unsat
+tip_swap_2 unsat
+tip_swap_3 unsat
+tip_swap_4 unsat
+tip_swap_5 unsat
+tip_swap_6 unsat
+matching_cap unsat
+one_indistinguishable_choice sat
+totals {'sat': 6, 'unsat': 20}

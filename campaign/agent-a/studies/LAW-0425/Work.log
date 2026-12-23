@@ -1,0 +1,12 @@
+'L425.path' depends on axioms: [propext]
+'L425.copy' depends on axioms: [propext]
+'L425.observation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L425.first' does not depend on any axioms
+'L425.second' does not depend on any axioms
+'L425.splitClock' depends on axioms: [propext, Quot.sound]
+'L425.reweight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L425.equivariant' depends on axioms: [propext, Quot.sound]
+'L425.massBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L425.matchings' does not depend on any axioms
+'L425.extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L425.likelihood' depends on axioms: [propext, Classical.choice, Quot.sound]
