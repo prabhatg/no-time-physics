@@ -1132,3 +1132,7 @@ Use the same charged inputs, positive branch and one hard heavy mass. Hold out t
 ## LAW-0434 · Independent displacement records
 
 [Opening](studies/LAW-0434/gate.md) · [Composition](studies/LAW-0434/composition.md). Each sector supplies homogeneous continuous labels and an infinitesimal discrimination norm. A fixed channel transfers the full family. Sublinear repeated bias spread over the whole domain is the new hypothesis. The spectral extension separately requires positive energy and localized probes. No action unit, clock or ruler fixed.
+
+## LAW-0435 · Finite controller
+
+[Protocol](studies/LAW-0435/gate.md) · [Reference cost](studies/LAW-0435/controller.md). Independent additive occupations, exact basis transfer, arbitrary conserving unitaries, a pure controller, padding and a joint phase reference are explicit inputs. Distances are measured by retained interference. The 19-mode cycle ordering is supplied by correlated references. No clock or gate range derived.
