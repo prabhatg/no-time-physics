@@ -1,0 +1,41 @@
+name: LAW-0429 geometry and pair spectrum
+on:
+  push:
+    branches: ['agent-a/law-0429-neighbors']
+    paths: ['campaign/agent-a/studies/LAW-0429/**', '.github/workflows/law-0429-check.yml', 'campaign/agent-a/archives/LAW-0429.zip']
+permissions:
+  contents: read
+jobs:
+  proof:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /campaign/agent-a/archives/LAW-0429.*
+            /campaign/agent-a/studies/LAW-0429/
+      - name: Check Lean and replay the archive when present
+        run: |
+          d="$GITHUB_WORKSPACE/campaign/agent-a/studies/LAW-0429"
+          apt_sources=(-o Dir::Etc::sourcelist=/etc/apt/sources.list.d/ubuntu.sources -o Dir::Etc::sourceparts=-)
+          sudo apt-get "${apt_sources[@]}" update -qq
+          sudo apt-get "${apt_sources[@]}" install -y elan
+          git clone --depth=1 --branch v4.19.0 https://github.com/leanprover-community/mathlib4.git /tmp/m429
+          cd /tmp/m429
+          lake exe cache get
+          lake env lean "$d/Work.lean" | tee /tmp/bridge.log
+          test "$(grep -c "^'L429" /tmp/bridge.log)" -eq 14
+          ! grep -q sorryAx /tmp/bridge.log || exit 1
+          if ! test -f "$d/verify.sh"; then exit 0; fi
+          cd "$d/../../archives"
+          sha256sum -c LAW-0429.sha256
+          unzip -q LAW-0429.zip -d /tmp/archive
+          cd /tmp/archive/LAW-0429
+          diff -qr "$d" .
+          python3 -m venv /tmp/replay
+          source /tmp/replay/bin/activate
+          python -m pip install -q -r requirements.txt
+          bash verify.sh --skip-lean
