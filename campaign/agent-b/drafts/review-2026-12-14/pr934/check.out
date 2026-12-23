@@ -1,0 +1,15 @@
+== 1. return sums S_d(t) = sum_k P(walk at origin after k steps) on Z^d, threshold 1
+   d=1: first reaches 1 at depth 6, S = 1.1875000000
+   d=2: first reaches 1 at depth 38, S = 1.0158898281
+   d=3: S(16) = 0.3587216373 (A: 0.3587216373)
+   d=3: total expected returns u-1 = 0.516386 < 1, Polya return probability 1-1/u = 0.3405373 (A: 0.3405373)
+   d=4: total expected returns 0.239467; so the stop at 3 needs a threshold above 0.5164 (A uses 1)
+== 2. scalar radiation / GR quadrupole radiation, orbit-averaged, own Kepler integration
+   e=0           ratio 0.1666666668 (A: 1/6)
+   e=0.087777023 ratio 0.1667321419 (A: 0.1667321416)
+   e=0.617133    ratio 0.1683018293 (A: 0.1683018291)
+   e=0.9         ratio 0.1689426913 (A: 0.1689416030)
+   J0737: scalar predicts 0.1667 of GR decay; observed 0.999963, z = -13226
+   B1913: scalar predicts 0.1683 of GR decay; observed 0.998300, z = -519
+== 3. grain length relative to the Planck length
+   A's grain 3.3881459e-35 m = 2.0963 Planck lengths; 52 um force anisotropy ~ (grain/52um)^2 = 4.2e-61
