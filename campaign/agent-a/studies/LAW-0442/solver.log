@@ -1,0 +1,18 @@
+kinetic-closure unsat
+source-closure unsat
+connected unsat
+separate-charge sat 1 2
+faster-tensor sat 1 4 1/2
+alpha-if-silent unsat
+trace-active unsat
+quadratic-TT unsat
+quadratic-passive unsat
+TT-row-degree-0 unsat
+TT-row-degree-1 unsat
+TT-row-degree-2 unsat
+TT-row-degree-3 sat
+minimal-degree-for-factor unsat
+front unsat
+cut unsat
+odds unsat
+instantaneous-cancellation unsat
