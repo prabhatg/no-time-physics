@@ -1,0 +1,9 @@
+== bypass (s=+1): plain transfer at pi 1.000000; two phase flips 0.862889
+== cut (s=-1): plain transfer at pi 1.000000; two phase flips 0.007254
+   closed form |w -+ 27/64|^2: 0.862889 0.007254
+   spectra equal: True [-1.5 -1.  -0.5  0.5  1.   1.5]
+   removed-mode chain, s=-1: middle coupling -0.000 -> chain cut
+   removed-mode chain, s=1: middle coupling 1.000 -> link survives
+== 22 shots, reject when >=6 hits: size 0.00549, power 0.99242 (A: .00549, .99242)
+== smallest robust bypass test: n=14, k=5 (A: 14)
+== 682 trials, k=269 at .36125 vs .418125: size 0.0395, power 0.9023 (A: .0395, .9023)
