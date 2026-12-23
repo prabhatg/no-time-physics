@@ -1,0 +1,43 @@
+ports 2 matchings 2 patterns 2 specified new partner 1.0
+kept 0 bias 0.000000 lower 0.000000 used 0.000000
+kept 1 bias 0.500000 lower 0.188722 used 1.000000
+kept 2 bias 1.000000 lower 1.000000 used 1.000000
+ports 4 matchings 24 patterns 6 specified new partner 0.16666666666666666
+kept 0 bias 0.000000 lower 0.000000 used 0.000000
+kept 1 bias 0.250000 lower 0.261385 used 2.000000
+kept 2 bias 0.500000 lower 0.978580 used 3.584963
+kept 3 bias 0.750000 lower 2.203636 used 4.584963
+kept 4 bias 1.000000 lower 4.584963 used 4.584963
+ports 6 matchings 720 patterns 20 specified new partner 0.06666666666666667
+kept 0 bias 0.000000 lower 0.000000 used 0.000000
+kept 1 bias 0.166667 lower 0.304798 used 2.584963
+kept 2 bias 0.333333 lower 1.075331 used 4.906891
+kept 3 bias 0.500000 lower 2.236005 used 6.906891
+kept 4 bias 0.666667 lower 3.812754 used 8.491853
+kept 5 bias 0.833333 lower 5.952027 used 9.491853
+kept 6 bias 1.000000 lower 9.491853 used 9.491853
+graphs 2 16 minimizers 2
+graphs 3 512 minimizers 6
+graphs 4 65536 minimizers 24
+90% accuracy: ports weak chain prefix perfect
+4 1.19462 2.53383 4.58496 4.58496
+8 6.01678 9.05836 15.29921 15.29921
+16 21.39007 27.78862 41.66518 44.25014
+32 64.25123 77.30910 108.17141 117.66326
+64 174.88085 201.19932 267.15969 295.99514
+128 446.64375 499.42392 632.48021 716.16172
+256 1091.87137 1197.51491 1464.11572 1683.99629
+1024 5984.44035 6407.02340 7492.97861 8769.00614
+four-level ceiling 0.8581019306 size 0.0099142640 power 0.9915397063
+quantum 2 pure bias 0.1897855 bound 0.1546585 chi 0.9925799
+quantum 2 mixed bias 0.1259628 bound 0.0704329 chi 0.5321520
+quantum 2 labels bias 0.1666667 bound 0.1206385 chi 1.0000000
+quantum 4 pure bias 0.3034191 bound 0.3774975 chi 1.9128643
+quantum 4 mixed bias 0.2474312 bound 0.2563055 chi 1.1447709
+quantum 4 labels bias 0.2222222 bound 0.2089346 chi 2.0000000
+quantum 8 pure bias 0.4610613 bound 0.8371637 chi 2.8026881
+quantum 8 mixed bias 0.3331096 bound 0.4506478 chi 2.0128154
+quantum 8 labels bias 0.4444444 bound 0.7802890 chi 3.0000000
+quantum 24 pure bias 0.7501036 bound 2.2042830 chi 3.8817320
+quantum 24 mixed bias 0.5581956 bound 1.2121074 chi 3.2749253
+quantum 24 labels bias 1.0000000 bound 4.5849625 chi 4.5849625

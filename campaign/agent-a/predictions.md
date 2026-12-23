@@ -960,3 +960,7 @@ The shared exchange with CP predicts real quark mixing and fails. At the specifi
 ## LAW-0435 · Cost-to-speed gate closed
 
 [Pair shift](studies/LAW-0435/shortcut.md) · [Cycle](studies/LAW-0435/geometry.md) · [Test](studies/LAW-0435/laboratory.md). Two layers on 19 modes give a ratio above 173 between optimal pair visibilities at shifts one and seven. A prepared neutral mark passes at fixed action. The seven-sector laboratory alternatives agree on both axial directions and predict 2/7 versus zero on the third. No external data score.
+
+## LAW-0436 · Reusing a pairing
+
+[Selection](studies/LAW-0436/selection.md) · [Independent controller replay](studies/LAW-0436/replay.md) · [Lab portfolio](studies/LAW-0436/portfolio.md). Four-level memory, four uniform hidden partners and fresh balanced queries give a numerical ceiling .858102 with no side access. Exploratory test 245/267 against conservative .87. Two-layer 19-mode visibility ratio 174.19674 rounded. First lab decision 35/52 at true order accuracy .80. These are conditional device predictions. The unconstrained exchange update fails strict locality.
