@@ -1,0 +1,6 @@
+History I: P(connect)=2/9, path law {3: Fraction(1, 2), 4: Fraction(1, 2)}, mean path 7/2, arrival law {2: Fraction(1, 1)}, mean delay 2
+History II: P(connect)=2/9, path law {3: Fraction(1, 2), 4: Fraction(1, 2)}, mean path 7/2, arrival law {2: Fraction(1, 2), 3: Fraction(1, 2)}, mean delay 5/2
+Delay ratio II/I = 5/4 -> 25% longer at identical success and path law
+Static rival with the same cable lengths reproduces both rows identically (same arithmetic) -> likelihood ratio 1
+Perfect matchings on 8 tips = 105 -> a permutation-symmetric future-only reader recovers a given pairing with probability <= 1/105
+Relabelling check: 1/105
