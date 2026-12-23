@@ -1,0 +1,22 @@
+wave recoil A coefficient 0.7320508076 0.2679491924 1.072365081 0.121443902
+separate one-mass benchmarks a(m) eps lifetime(yr) 3.861592674e-13 2.201388615e-44 1.91857697e+17
+separate one-mass benchmarks a(m) eps lifetime(yr) 2.103089101e-16 7.421886264e-38 30992232.33
+offset 1 0 0 Rstatic cross continuum 0.9246276518 0.8333333333 0.8414709848
+offset 2 0 0 Rstatic cross continuum 1.85541486 0.4334354012 0.4546487134
+offset 3 0 0 Rstatic cross continuum 2.888985133 0.02904437279 0.04704000269
+offset 4 0 0 Rstatic cross continuum 3.922223477 -0.1814635955 -0.1892006238
+offset 5 0 0 Rstatic cross continuum 4.942369991 -0.154989763 -0.1917848549
+offset 3 4 0 Rstatic cross continuum 5.005205481 -0.1803573328 -0.1917848549
+offset 6 0 0 Rstatic cross continuum 5.954303742 -0.005433541435 -0.0465692497
+offset 7 0 0 Rstatic cross continuum 6.961947419 0.1060325122 0.09385522839
+offset 8 0 0 Rstatic cross continuum 7.967270127 0.09602789007 0.1236697808
+offset 4 4 4 Rstatic cross continuum 6.952513639 0.1050414144 0.08677758732
+filtered ratio, threshold, z, size, power 0.9126779572 0.9563389786 3.808309837 6.995994371e-05 0.9979300401
+information ratio, expected log BF at closest means 12800 29.00644763
+N 8 coupling splitRatio Pdark1 wave recoil interaction 1 0.9999999534 0.999999812 0.7320507297 0.2679491653 -8.29929083e-08
+N 8 coupling splitRatio Pdark1 wave recoil interaction 0.9553418013 0.9553417632 0.9999997991 0.7320507198 0.2679491616 -8.227364769e-08
+N 14 coupling splitRatio Pdark1 wave recoil interaction 1 0.9999999534 0.999999812 0.7320507297 0.2679491653 -8.299290826e-08
+N 14 coupling splitRatio Pdark1 wave recoil interaction 0.9553418013 0.9553417632 0.9999997991 0.7320507198 0.2679491616 -8.227364757e-08
+T chiRamsey chiHahn Efield per epsilon 1 0.07320711808 0.02841042708 0.3008680677
+T chiRamsey chiHahn Efield per epsilon 5 0.09696949162 0.217895557 0.2465801475
+T chiRamsey chiHahn Efield per epsilon 20 0.08220971377 0.2682847481 0.2388154054

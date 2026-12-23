@@ -1,0 +1,33 @@
+mass share Be 0.006880906508
+mass share O 0.008492787608
+mass share Al 0.008871006504
+mass share Si 0.008994864057
+mass share Ti 0.00928761026
+mass share V 0.009307899882
+mass share Fe 0.009359372718
+mass share Rh 0.009139631223
+mass share Pt 0.0084392279
+mass share Rb85 0.00926023372
+mass share Rb87 0.009274575449
+mass share Cs 0.008954007407
+mass share Ta 0.009263435553
+mass share Pa 0.008509312787
+mass share Earth 0.008929551255
+mass share Moon 0.008739805543
+Ta-Pa eta z lnBF10 sigma_k -0.0007608842684 -2.77097707e+11 -3.839156962e+22 3.641192346e-12
+Be-Ti eta z lnBF10 sigma_k 0.00242631874 1.347954855e+10 -9.08491146e+19 7.479109128e-11
+Earth-Moon eta z lnBF10 sigma_k -0.0001914369967 -8088887185 -3.271504794e+19 1.247283344e-10
+Rb85-Rb87 eta z lnBF10 sigma_k 1.447588357e-05 3762826.343 -7.079431043e+12 2.682435726e-07
+fall local Fisher mean sigma conservative95 7.566760664e+22 -2.182273999e-12 3.635339717e-12 9.307408916e-12
+rest ppb z lnBF10 323516.6703 745068.4118 -2.775634691e+11
+inertial ppb z lnBF10 0 -5.371653851 0
+counterfactual k_needed eta_TiPt max_ppb_fall95 -7.27587362e-06 -5.486902295e-09 2.983657855e-06
+Rainville shift z lnBF10 1 2272727.591 -2.582645351e+12
+inverse alpha offset mean chi2_2dof 176.840134 31.36163087
+pulls Cs-e Rb-e Cs-Rb -3.788014863 2.311694321 -5.487954725
+optical C, conditional emission scale per s before DOS 2.114044889e-56 5.701408018e-41
+pinned diagonal optical chi upper 2.082038221e-54
+Li beta 0.338 dilation discrepancy 0.06253427558
+Al corrected H12 per s 5814.76602
+pinned optical rate ceiling, log loss estimate, fraction H12, first order time shift 3.291709454e-41 2.139611145e-40 5.949880962e-44 2.781494489e-39
+Sr f, SD for size .01 power .99, factor over .2 0.009268544275 0.001992080458 100.3975513
