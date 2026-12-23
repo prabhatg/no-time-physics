@@ -15,7 +15,7 @@ theorem midpoint (x y a b : ℝ) :
     (x + b - b/2) - (x-a/2) + y = (a+b)/2 + y := by
   constructor <;> ring
 
-theorem paired (a b q : ℝ) (ha : a ≠ 0) (hb : b ≠ 0)
+theorem paired (a b q : ℝ)
     (h : a*b = 1) (hq : a^2+b^2=2*q) :
     (a-b)^2=2*(q-1) := by nlinarith
 
@@ -26,7 +26,8 @@ theorem twoRoots (x y : ℝ) (hx : 2*x = -1) (hy : 4*y^2 = 3) :
   constructor <;> nlinarith
 
 theorem oneHop (s : ℝ) (hs : s=0 ∨ s=1) :
-    (1-s)*0 + s*1 = s := by ring
+    ((1-s)*0 + s*1)^2 = s ∧ s*(1-s)=0 := by
+  rcases hs with h | h <;> subst s <;> norm_num
 
 def pass (p a b : ℝ) := (1-p)*a + p*b
 theorem response (p q a b : ℝ) :
@@ -63,8 +64,14 @@ theorem detuning (x : ℝ) :
 theorem productInterval (r : ℝ) (hr : 0 < r) :
     2*((r+2)/(2*(r+1)))^4 - 1/(r+1)^4 > (1:ℝ)/10 := by
   have hp : 0 < r+1 := by linarith
-  field_simp
-  <;> nlinarith [sq_nonneg r, pow_pos hr 3, pow_pos hr 4]
+  have e : 2*((r+2)/(2*r+2))^4 - 1/(r+1)^4 =
+      ((r+2)^4-8)/(8*(r+1)^4) := by
+    rw [show 2*r+2 = 2*(r+1) by ring, div_pow, mul_pow]
+    field_simp
+    <;> ring
+  rw [e]
+  apply (lt_div_iff₀ (by positivity : 0 < 8*(r+1)^4)).mpr
+  nlinarith [sq_nonneg r, pow_pos hr 3, pow_pos hr 4]
 
 end L432
 #print axioms L432.outside
