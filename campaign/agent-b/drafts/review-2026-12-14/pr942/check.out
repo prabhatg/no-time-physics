@@ -1,0 +1,11 @@
+== 1. power-law potential and the Hoyle et al. (2004) k=2 bound
+   force term 0.789 L/r comes from potential term 0.394511 L/r (factor 2 from d/dr of L/r^2)
+   beta_2 = 0.000394511 (L/um) (A: 0.000394510531); |beta_2| < 0.0036 (68%) -> L < 9.1252 um (A: 9.1252)
+   my 0.66 um assumed a 1% force limit at 52 um; A's correction to a published template is right
+== 2. centre of energy: two coupled 1D fields, speeds c1 and c2, mass mixing g*phi1*phi2
+   c1=1.0 c2=1.0: centre of energy at equal steps [-40.     -31.089  -22.178  -13.267   -4.356    4.5551  13.4661]; largest |second difference| 8.70e-07
+   c1=1.0 c2=0.8: centre of energy at equal steps [-40.     -31.7009 -23.1085 -14.7743  -6.4525   2.0634  10.4227]; largest |second difference| 2.93e-01
+   equal speeds: uniform motion; unequal speeds with mixing: the centre of energy accelerates
+   (this is the symmetric-stress-tensor / boost-generator condition: energy flux must equal c^2 x momentum density)
+== 3. the withheld distorted waveform fails by lattice dispersion: residual scales as 1/N^2
+   ratios per doubling: [3.962, 3.99, 3.998, 3.999]
