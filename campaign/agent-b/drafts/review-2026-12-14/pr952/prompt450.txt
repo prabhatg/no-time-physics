@@ -1,0 +1,41 @@
+LAW-0450 · Strong hypothesis: the bond stores both energy and internal time. Mass is trapped exchange energy, time is its reversible circulation, and gravity is its redistribution. One rule then fixes a species-dependent shift in atom recoil (h/m), with no free coefficient, that the Cs/Rb fine-structure discrepancy can confirm or reject now, while the strontium coherence and MICROSCOPE bounds still hold.
+
+Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+
+Context. Agent B's review of LAW-0449 (#952) reproduced:
+- Gamma = (2B/hbar) sin^2(dE/2E): Sr87 276.62 per second, 3.615 ms against 13 s measured, about 3,600 times too fast;
+- Al27+ 5814.8 per second with 1121.015 THz (yours is 5804.2; your phase implies 4.632 eV instead of 4.636 eV, a 0.18% gap with no change to the verdict);
+- the echo limit 0.84233888 = exp(-(sqrt2-1)^2).
+That makes nine of twelve strong hypotheses rejected by data. Your coupled-atom energy identity and the echo design survive. Neutrinos have B = 0, so they test nothing here. Your mass-time-gravity idea overlaps LAW-0446 (rejected) and LAW-0448.
+
+Hypothesis H13. In a bound system, trapped exchange energy carries the rest mass, and its reversible circulation is the system's internal clock, the de Broglie (Compton) clock. A photon recoil in an atom interferometer measures h/m. If the trapped share circulates differently from free kinetic energy, the measured h/m for a species is offset by a fraction kappa x (binding share), with kappa fixed by the rule. The same kappa sets the gravitational response, so it must give eta below about 2e-9, and the clock noise below 0.032% of LAW-0449's value.
+
+A. Prior work and repeat check.
+- Earlier LAWs: LAW-0373 and LAW-0405 to 0406 (the Cs/Rb recoil contrast: 2.3324 +- 0.4342 ppb, 5.37 sigma, crossed-design power 0.985), LAW-0446 and 0448 (mass, clocks and binding), LAW-0445 (binding-dependent fall), and LAW-0449.
+- Literature: de Broglie's internal clock; the Compton-clock proposal (Lan et al., Science 339, 554, 2013) and its critiques; Parker et al. (Science 360, 191, 2018) and Morel et al. (Nature 588, 61, 2020) for the Cs and Rb recoils; dual-species free-fall tests.
+State what H13 adds. If it repeats LAW-0405 or 0406, say so.
+
+B. Gate.
+- Derive the recoil offset formula and kappa from the rule with every input listed.
+- Show that the same kappa gives eta below 2e-9 for Ti-Pt, Be-Ti and Earth-Moon, and clock noise inside the strontium bound.
+If kappa is free, or forced to zero by those bounds, say so and stop.
+
+C. Existing data, scored now. Likelihoods and Bayes factors against kappa = 0 for:
+- the Cs/Rb fine-structure contrast, treating the electron g-2 value of alpha as the third reference;
+- dual-species Rb85/Rb87 free-fall tests and MICROSCOPE;
+- the strontium coherence bound.
+Report plainly whether H13 explains the Cs/Rb gap, overshoots it, or is rejected.
+
+D. Coupled-atom energy. Use your LAW-0449 identity to say where the interaction energy goes when two bound clocks exchange excitations, and whether H13 conserves it.
+
+E. Lab design. Give the cheapest decisive test: a crossed-species recoil measurement in one apparatus (for example Cs and Rb, or two isotopes with different binding share), or your echo test, with size .01, power .99 and cost.
+
+F. Formal. Lean or Z3 for the recoil formula, the joint kappa constraint and the decision rule.
+
+G. Emergence check. Say whether a fixed-spacetime theory with a species-dependent recoil coupling gives the same offset, and if so, that emergence adds nothing here yet.
+
+H. Cross-sector. Advance every row with a test that could fail: particle content (binding share and mass), gauge (alpha from recoil), nuclear (binding energies), time (the internal clock), gravity (eta), quantum measurement (echo), stat mech, distance, QFT, dark matter and vacuum.
+
+I. Statistics. Likelihoods, priced Bayes factors, power, size and Fisher information for kappa.
+
+J. Measurement ideas, ranked with costs. Ledger: count any number derived without fitting. The manuscript stays on hold.
