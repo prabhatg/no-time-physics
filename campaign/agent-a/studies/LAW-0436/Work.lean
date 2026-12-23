@@ -13,7 +13,7 @@ theorem cut435 (x : ℕ) : callHigh 6642 x = true ↔ 6642 ≤ x := by simp [cal
 
 theorem strictSum (x : ℤ) : 22115 < 49*x ↔ 452 ≤ x := by omega
 
-def energy (A B d : ℝ) := A*d*(d-1)/2 - B*d
+noncomputable def energy (A B d : ℝ) := A*d*(d-1)/2 - B*d
 theorem empty (A B : ℝ) (h : 0 < B) : energy A B 1 < energy A B 0 := by
   unfold energy
   linarith
