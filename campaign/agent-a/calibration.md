@@ -1116,3 +1116,7 @@ Use the same charged inputs, positive branch and one hard heavy mass. Hold out t
 ## LAW-0430 · Growth and control inputs
 
 [Opening](studies/LAW-0430/gate.md) · [Assumptions](studies/LAW-0430/README.md). Affine ball and positive dose, optional nonzero covariant generator, one or two children with split probability p, independent marks. Poisson design ρℓ = 16 at u = 1, 2, 4. Tree scales added after B's draft. No data fit.
+
+## LAW-0431 · Seed selection and anonymous fusion
+
+[Opening](studies/LAW-0431/gate.md) · [Device](studies/LAW-0431/selection.md). Rank-two coherent sector, common complementary phase, mean repeat probability plus λ per port. Four ports win for 0 < 9λ < sin²(δ/2). An added collision penalty h selects isotropy at reflection in the specified range. No duration calibration or photon equivalence derived.

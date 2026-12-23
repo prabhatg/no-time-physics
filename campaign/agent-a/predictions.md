@@ -940,3 +940,7 @@ The shared exchange with CP predicts real quark mixing and fails. At the specifi
 ## LAW-0430 · Records and histories
 
 [Growth](studies/LAW-0430/history.md) · [Resolution](studies/LAW-0430/resolution.md) · [Lab](studies/LAW-0430/lab.md). At p ≥ .05 the chance of a rooted volume exponent at most 4 at R = 512 is below 1.54 × 10⁻⁷ in the one-parent family. Shared Poisson inclusion probabilities .018316, .449329 and .889010 at fixed invariant length. Orthogonal quarter turns give .933013 optimal order success. No origin forecast.
+
+## LAW-0431 · Local fusion
+
+[Births](studies/LAW-0431/fusion.md) · [Probe](studies/LAW-0431/waves.md) · [Fermi](studies/LAW-0431/sky.md). Four-port interior shells have 10R²+2 events. Coherent four-step return 4/9 versus 1/9, fully tagged 2/9 for both. The ordering fraction 1/8 fails the flat Lorentz 1/10 test. Published burst endpoints constrain the extra photon hypothesis only.

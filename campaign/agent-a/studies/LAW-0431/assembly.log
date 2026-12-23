@@ -1,0 +1,26 @@
+ports 2 depth 64 shell 65 events 2145 tags 4160 last fan-in [(1, 2), (2, 63)]
+ports 3 depth 60 shell 1891 events 39711 tags 113460 last fan-in [(1, 3), (2, 177), (3, 1711)]
+ports 4 depth 36 shell 9139 events 91390 tags 329004 last fan-in [(1, 4), (2, 210), (3, 2380), (4, 6545)]
+ports 5 depth 18 shell 7315 events 33649 tags 131670 last fan-in [(1, 5), (2, 170), (3, 1360), (4, 3400), (5, 2380)]
+ports 6 depth 12 shell 6188 events 18564 tags 74256 last fan-in [(1, 6), (2, 165), (3, 1100), (4, 2475), (5, 1980), (6, 462)]
+bfs 3 10 331
+m 3 radius 16 ball 817 D 1.955619676
+m 3 radius 64 ball 12481 D 1.988772970
+m 3 radius 256 ball 197377 D 1.997184988
+m 3 radius 1024 ball 3148801 D 1.999295731
+bfs 4 10 3871
+m 4 radius 16 ball 14993 D 2.932545541
+m 4 radius 64 ball 894529 D 2.983101093
+m 4 radius 256 ball 56252673 D 2.995773784
+m 4 radius 1024 ball 3584386049 D 2.998943365
+bfs 5 10 35751
+m 5 radius 16 ball 216921 D 3.908249376
+m 5 radius 64 ball 50492001 D 3.977348325
+m 5 radius 256 ball 12625320321 D 3.994357454
+m 5 radius 1024 ball 3213179840001 D 3.998590677
+layer 6 ideal 84 missing pair 247
+layer 16 ideal 969 missing pair 262125
+layer 64 ideal 47905 missing pair 73786976294838206397
+depth 4 unfused 256 total fused 70 balanced diamond 16
+depth 8 unfused 65536 total fused 495 balanced diamond 81
+depth 16 unfused 4294967296 total fused 4845 balanced diamond 625

@@ -1,0 +1,23 @@
+dispersion and unitarity 600 points
+branch 0 speed 0.33333333 0.33333333 0.33333333 oriented 0.03703704
+branch 1 speed 0.33333333 0.33333333 0.33333333 oriented -0.03703704
+branch 0 speed 0.44721360 0.31622777 0.18257419 oriented 0.02581989
+branch 1 speed 0.44721360 0.31622777 0.18257419 oriented -0.02581989
+branch 0 speed 0.57735027 0.00000000 0.00000000 oriented 0.00000000
+branch 1 speed 0.57735027 0.00000000 0.00000000 oriented 0.00000000
+400 phase-gap checks
+overlap 0.00 aligned 0.222222222 winding 0.222222222
+overlap 0.25 aligned 0.236111111 winding 0.215277778
+overlap 0.50 aligned 0.277777778 winding 0.194444444
+overlap 0.75 aligned 0.347222222 winding 0.159722222
+overlap 1.00 aligned 0.444444444 winding 0.111111111
+steps 4 mean square coherent 1.77777778 tagged 2.37037037 normalized 0.11111111
+steps 8 mean square coherent 5.26748971 tagged 4.37494284 normalized 0.08230453
+steps 16 mean square coherent 18.67610516 tagged 8.37499999 normalized 0.07295354
+steps 32 mean square coherent 72.40063614 tagged 16.37500000 normalized 0.07070375
+steps 64 mean square coherent 287.27409515 tagged 32.37500000 normalized 0.07013528
+n 60 fisher power 0.96101411 conservative 0.73224796
+n 100 fisher power 0.99888365 conservative 0.94231294
+n 160 fisher power 0.99999765 conservative 0.99648402
+calibrated n 100 k 33 size 0.00863525 power 0.99250094
+calibrated n 160 k 49 size 0.00849474 power 0.99987309
