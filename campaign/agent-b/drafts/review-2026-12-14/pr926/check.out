@@ -1,0 +1,5 @@
+== 1. N=4 senders, D=4 levels: largest bias 0.716204, accuracy ceiling 0.858102 (A: .858102)
+   N=64 at 90% accuracy: chain bound 201.199 bits (A: 201.199)
+== 2. polarization order, 35 of 52, null p=1/2: size 0.008767, power at .80 0.990140 (A: .008767, .990140)
+   four-port witness, 245 of 267: size at .87 0.009914, power at .95 0.991540 (A: .009915, .99154)
+== 3. Gamma * dVar(p)/dt = Delta_F**2/8 (A: Delta_F^2/8); independent of the gain k
