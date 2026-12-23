@@ -35,7 +35,7 @@ theorem step (z : ℝ) :
     1+(z+3*z^2)/2-(1+z/2+7*z^2/8)=5*z^2/8 := by ring
 
 theorem stress (w e t : ℝ) (h : 2*w*e=1) (ht : t=e+w) :
-    2*e*t=2*e^2+1 := by nlinarith
+    2*e*t=2*e^2+1 := by linear_combination 2*e*ht + h
 
 theorem escape (x e t m : ℝ) (h : e^2=1+x^2) (ht : 2*e*t=2*e^2+1) :
     4*e^2*(m^2+x^2-t^2)=4*e^2*(m^2-2)-1 := by
@@ -52,7 +52,7 @@ theorem support (e t k z : ℝ) (h : e*z= -k) (hr : 4*t=5*e) :
 theorem recoil (z d e t k : ℝ) (h : e*z= -k) (he : t*d= -k) :
     t*(z-d)= (t-e)*z := by linarith
 
-theorem cp (m p : ℝ) : (m+p)*(m-p)+2*p^2=m^2+p^2 := by ring
+theorem cp (m p : ℝ) : m*m-p*(-p)=m^2+p^2 := by ring
 
 theorem detImag (m p : ℝ) : m*(-p)+p*m=0 := by ring
 
@@ -68,11 +68,21 @@ theorem clock (e a l p : ℝ) (h : e^2=l^2+p^2)
   linarith
 
 theorem rescale (e t a : ℝ) (ha : a≠0) : (e/a)*(a*t)=e*t := by
-  field_simp
+  field_simp <;> ring
 
 theorem rival (d x y : ℝ) (h : x+d=y+d) : x=y := by linarith
 
 theorem odd (p x : ℝ) : ((p+x)-(-p+x))/2=p := by ring
+
+theorem winding (n q f w j : ℝ) (hq : q=w*f^2) (hj : j=n*w*f^2) : j=n*q := by rw [hq,hj]; ring
+
+theorem traces (u : ℝ) : 3*u^3+3*(-u)^3+u^3+(-u)^3=0 ∧ 4*u-u-3*u=0 ∧ 2*u^2-(-u)^2-(-u)^2=0 := by
+  constructor
+  · ring
+  constructor <;> ring
+
+theorem decision (d b s : ℝ) (hd : 1≤d) (hb : b≤1/10) (hs : s≤1/10) :
+    (258/100+269/100)*s+2*b<d := by linarith
 
 end L457
 #print axioms L457.mixed
@@ -99,3 +109,6 @@ end L457
 #print axioms L457.rescale
 #print axioms L457.rival
 #print axioms L457.odd
+#print axioms L457.winding
+#print axioms L457.traces
+#print axioms L457.decision

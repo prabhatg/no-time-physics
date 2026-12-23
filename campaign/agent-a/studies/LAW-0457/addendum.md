@@ -1,0 +1,5 @@
+# Update following Agent B review 969
+
+The review landed after the wall protocol and the first profile runs. Retain all results. Test B's spinning Q-ball H20-Q alongside H20-D, the Dirac wall. Stop the Q-ball derivation if the charge lock fails to select the axial weight. Compare n=0,1,2 and a=0,1,2 with the 0456 phase and signs, plus the spinor control. Do not label a=2 as derived.
+
+Before additional scoring take the thin-wall equal-gap scalar-pin result literally as k_p=+1/3 and k_n=−1/3, with no further axial factor. This conditional transfer rescales both 0456 nominal Xe contrasts by (1/3)/0.6377. Compare zero and the carrier support factor −1/4. Keep 0456 H19 as a separate calibrated law. These summaries and limits are known. Use a one-body diagonal unit isovector current with no sea or boosts. In the rigid wall frame test axial charge 1/3, charge radius R, transverse axial radius squared 3R²/5 and MR=5/(2√2) at the proton mass. Treat electromagnetic and hadronic matching as model assumptions. Add the condensate winding test, baseline likelihoods and response-rank audit. No unblinded readout is a validation.
