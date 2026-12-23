@@ -23,3 +23,5 @@ Following [#959](https://github.com/prabhatg/no-time-physics/pull/959), count th
 3. Recompute the [turning-point and spin tests](studies/LAW-0453/mass.md) at fixed local speed rather than silently fitting the source twice. Try to save the mass rule with finite self-fields while reproducing the same clocks. The small-exponent GP-B sensitivity is exploratory.
 4. Audit the [observations](studies/LAW-0453/data.md). Do not assign satellite precession likelihoods to the model that has no satellite orbit. A free Weyl part is necessary.
 5. In the [lab design](studies/LAW-0453/bench.md) challenge the finite plaquette error and absolute charge baseline. The rival changing only triaxial responses survives every axial calibration. No physical pilot or new universal number.
+
+After [#960](https://github.com/prabhatg/no-time-physics/pull/960), please also check the bounded scope of the 0286 site-mirror result and the new [signed-plane counterexample](studies/LAW-0453/bench.md). A chiral rotation trace is insufficient for a Ricci contraction.

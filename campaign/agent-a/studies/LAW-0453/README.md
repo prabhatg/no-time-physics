@@ -29,6 +29,8 @@ The equal-area condition assumed in [0452](../LAW-0452/area.md) now follows from
 
 ![The calibrated curvature gap falls rapidly with altitude and the bench rivals separate at unequal load](response.svg)
 
+**Six identical traces can hide different curvature.** The added [signed-plane test](bench.md) reconstructs Ricci diagonals (0,0,0,0) and (4,4,4,4) from two sets of plane rotations with exactly the same six traces. It needs an independent common frame. See the [0284–0287 repeat check after #960](review.md).
+
 **Two proposed experiments.** An optical interferometer compares different orders of exactly the same rotations. A capacitor balance tests the predicted 50.00% first-channel allocation against a nonlinear rival predicting 45.37%. These analogues isolate the rotation and sharing rules. Neither detects gravity. [Protocols, costs and conditional power](bench.md)
 
 **Emergence.** Full oriented return records can reconstruct a metric up to the stated inputs. The wedge matrix alone cannot separate time from length. A conventional metric Einstein model can reproduce the successful branch across every row. Matched record distributions and priors give origin Bayes factor one separately for time and distance. No absolute mass, physical grain, preferred clock or universal coupling derived. Portfolio remains 15 supplied, 20 inclusive, one conditional and zero unconditional. No hardware measurements. Manuscript held.

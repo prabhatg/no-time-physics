@@ -87,3 +87,27 @@ def main():
     assert 6-np.linalg.matrix_rank(np.c_[g[:,:,2],np.trace(g,axis1=1,axis2=2)])==2
     print('spatial TT dimension 2')
 if __name__=='__main__':main()
+
+def planes():
+    # Supplement after #960. Euclidean algebraic curvature, six disjoint
+    # interrogations of one point in a fixed labelled coframe.
+    pairs=list(it.combinations(range(4),2))
+    def record(ks):
+        h=.025
+        traces=[];signed=[]
+        Ric=np.zeros((4,4))
+        for (a,b),k in zip(pairs,ks):
+            J=np.zeros((4,4))
+            J[a,b]=1;J[b,a]=-1
+            U=np.eye(4)+np.sin(h*k)*J+(1-np.cos(h*k))*(J@J)
+            traces.append(np.trace(U))
+            z=np.arctan2(U[a,b],U[a,a])/h
+            signed.append(z)
+            Ric[a,a]+=z;Ric[b,b]+=z
+        return np.array(traces),np.array(signed),np.diag(Ric)
+    a=record([2,-1,-1,-1,-1,2]);b=record([2,1,1,1,1,2])
+    assert np.allclose(a[0],b[0],rtol=0,atol=1e-13)
+    assert abs(a[2]).max()<1e-12 and abs(b[2]-4).max()<1e-12
+    assert np.allclose(a[1]**2,b[1]**2)
+    for x in (a,b):print('matched traces, signed planes and Ricci',*np.rint(x[1]).astype(int),*np.rint(x[2]+0.0).astype(int))
+if __name__=='__main__':planes()

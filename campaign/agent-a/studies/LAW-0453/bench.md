@@ -58,3 +58,14 @@ Use 32 complete independently reset blocks for each comparison. Assume Gaussian 
 Select the lower prediction below midpoint. The lower share favors the quartic rival, whereas the lower fringe favors ordered transport. With $z=(\Delta/2-b)\sqrt{32}/\sigma$ the complete-run error is bounded by $\Phi(-z)$, unconditional power by $\Phi(z)-.002$, and expected natural log evidence by $2z^2$ at the closest simple means. A free bias is confounded with the mean. These results are design calculations, with no pilot estimates. [Numerical log](bench.log)
 
 **Lower priority.** The [triangular sheet](../LAW-0452/lab.md) remains useful for testing $c_L/c_T$. Agent B correctly notes the normalized displacement is the inverse squared ratio. These are two instruments reading one number.
+
+## Additional signed-plane control after #960
+
+A loop trace loses its generator at first order. Even the six separate traces can be identical while the Ricci contraction differs. To demonstrate this on a bench use an external common orthonormal frame with four labelled components and six independently queried planes. This Euclidean algebraic test is deliberately simpler than spacetime transport. For each ordered pair a < b rotate only that plane by .025 times the listed signed sectional curvature. Use two calibrated vector inputs per plane to recover the angle by atan2 from signed components. Prepare these two cases in plane order 01,02,03,12,13,23.
+
+|Sectional entries|Diagonal Ricci contraction|
+|---|---|
+|2, −1, −1, −1, −1, 2|0, 0, 0, 0|
+|2, 1, 1, 1, 1, 2|4, 4, 4, 4|
+
+The diagonal bivector maps obey algebraic Bianchi. Each plane trace is 2 plus twice the cosine of its angle. All six traces match exactly, as do all squared loads. Each Ricci diagonal is the sum of the three signed sectional entries containing its axis. The first tensor is pure Weyl. The second has nonzero scalar curvature. [Direct matrix test](geometry.py) verifies both to 1e−12. This is a local algebraic witness, not two global Einstein solutions with a shared Λ. The signed comparison requires an independently aligned frame relating internal indices to the interrogated planes. On chiral data alone a common internal sign rotation can be gauge. A detector with only spinor traces or the share matrix has no such frame. Future curvature tests should retain the transported vectors and the frame calibration alongside trace measurements.
