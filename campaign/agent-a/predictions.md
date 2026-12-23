@@ -964,3 +964,7 @@ The shared exchange with CP predicts real quark mixing and fails. At the specifi
 ## LAW-0436 · Reusing a pairing
 
 [Selection](studies/LAW-0436/selection.md) · [Independent controller replay](studies/LAW-0436/replay.md) · [Lab portfolio](studies/LAW-0436/portfolio.md). Four-level memory, four uniform hidden partners and fresh balanced queries give a numerical ceiling .858102 with no side access. Exploratory test 245/267 against conservative .87. Two-layer 19-mode visibility ratio 174.19674 rounded. First lab decision 35/52 at true order accuracy .80. These are conditional device predictions. The unconstrained exchange update fails strict locality.
+
+## LAW-0437 · A gravity noise forecast under pressure
+
+[Proof](studies/LAW-0437/derivation.md) · [Observations](studies/LAW-0437/data.md) · [Review](studies/LAW-0437/rivals.md). Conditional f=1.00114887 times DP strength. The tested band through 5×10¹¹ per meter gives at least 84.03 pW/kg recovered under stated assumptions, in conflict with the 10–15 budget. No calibrated heat significance. White MeV extension fails Ge counts independently under the stated detector model. The collective channel can entangle. Matched origin odds unchanged.

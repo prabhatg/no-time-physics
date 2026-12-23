@@ -1140,3 +1140,7 @@ Use the same charged inputs, positive branch and one hard heavy mass. Hold out t
 ## LAW-0436 · Blinded mechanism comparisons
 
 [Eight fixed boundaries](studies/LAW-0436/gate.md) · [Three protocols](studies/LAW-0436/protocols.md) · [Decision script](studies/LAW-0436/decision.py). Single-design size .01, power .99 conditional on independent trials and calibrated rates. Unknown data have not been collected. Equipped-lab costs and schedules are assumptions. Neither time nor distance gains information against matched origins.
+
+## LAW-0437 · Ternary gravity records
+
+[Opening commitment](studies/LAW-0437/gate.md) · [Copper protocol](studies/LAW-0437/lab.md) · [Rule](studies/LAW-0437/decision.py). Three positive faces per crossing and unit redshift bias are supplied. An unbiased positive measurement and instantaneous feedback impose a local noise floor. Sixteen independent copper blocks, worst-case Gaussian SD 40 pW/kg, means at most 15 versus at least 80, high above 45. No hardware data. Verify thermal recovery and residual bias independently.
