@@ -952,3 +952,7 @@ The shared exchange with CP predicts real quark mixing and fails. At the specifi
 ## LAW-0433 · Conditional rank and laboratory response
 
 [Rank](studies/LAW-0433/rank.md) · [Boundary](studies/LAW-0433/sharpness.md) · [Design](studies/LAW-0433/window.md) · [Siren](studies/LAW-0433/siren.md). Positive excited probes exclude three independent primitive shifts under uniform isolation. One calibrated setting pair requires response ≥ .32021 versus isolation zero. The ideal test needs 1,656 trials plus calibration. With extra lossless spreading the 3+1 branch predicts inverse-distance strain, consistent with existing GW170817 summaries. No origin preference.
+
+## LAW-0434 · A finite test of return bias
+
+[Calculation](studies/LAW-0434/composition.md) · [Checks](studies/LAW-0434/loops.log) · [Observation](studies/LAW-0434/observations.md). One-lap spread multiplies by n on the unbounded domain if finite. Four specified half-unit offsets predict an eight-lap difference of at least 7.27941. The full range experiment is pending. The many-body bypass rules out inferring an all-state speed. Common propagation is consistent with the existing GW170817 lag under the stated priors.
