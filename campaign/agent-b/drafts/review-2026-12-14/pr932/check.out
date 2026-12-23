@@ -1,0 +1,17 @@
+== 1. energy law W = C(N q^2/4 - q)
+   q* = 2/N   W_min = -C/N
+   exported Q (q frozen at q*(N0), then relaxed at N1) = C*(N0 - N1)**2/(N0**2*N1)
+== 2. unit square, four unit conductances
+   R side 0.750000, R diag 1.000000, diag/side 1.333333 (A: 1.33333); sqrt-resistance ratio 1.154701; Euclid 1.414214
+== 3. cubic-lattice Green function G(x)=int e^{-6t} I_x I_y I_z (2t) dt, own integral
+   control: G(0,0,0) = 0.252731 (Watson 0.252731)
+   spacing 4: G_side/G_diag 1.444533 (A: 1.444533), 4 pi n G_side 1.019829 (A: 1.019830)
+   spacing 8: G_side/G_diag 1.420686 (A: 1.420686), 4 pi n G_side 1.004108 (A: 1.004108)
+   spacing 16 and up: my integral did not converge reliably; not confirmed
+== 4. pulsar ratios A (area) and V (volume) from timing.md formulas, own inputs
+   J0737: area 1+A = 1.00235991, volume 1+V = 1.0000000104 (A: 1.00235991 / 1.0000000104); area residual 38.05 SD, volume 0.587 SD
+   B1913: area 1+A = 1.05888281, volume 1+V = 1.0000002392 (A: 1.05888281 / 1.0000002392); area residual 37.86 SD, volume 1.063 SD
+== 5. the 1/eta lever: extra loss per unit mass of the light body is independent of its mass
+   EMRI 1e6+10, e .35, 1 mHz GW: x 0.0621, eta 1.000e-05, area A 7.156e+02, volume V 53.65 x GR
+   S2: area amplitude 6.205e+03 x GR; extra dP/dt -1.945e-08; extra de/dt -9.985e-11 per yr; over 30 yr de -3.00e-09
+   S2: volume amplitude 1.545e+00 x GR; extra dP/dt -4.843e-12; extra de/dt -2.487e-14 per yr; over 30 yr de -7.46e-13
