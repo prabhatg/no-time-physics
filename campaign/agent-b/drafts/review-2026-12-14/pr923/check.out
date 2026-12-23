@@ -1,0 +1,8 @@
+== 1. n=   4 copies, shift k= 2: overlap 0.5561862178; Gaussian law exp(-k^2/(2n)) = 0.6065306597
+== 1. n=  16 copies, shift k= 4: overlap 0.6021457055; Gaussian law exp(-k^2/(2n)) = 0.6065306597
+== 1. n=  64 copies, shift k= 8: overlap 0.6056837876; Gaussian law exp(-k^2/(2n)) = 0.6065306597
+== 1. n= 256 copies, shift k=16: overlap 0.6063298113; Gaussian law exp(-k^2/(2n)) = 0.6065306597
+== 1. n=1024 copies, shift k=32: overlap 0.6064810893; Gaussian law exp(-k^2/(2n)) = 0.6065306597
+   A's capacity.log: .5561862178 ... .6064810893 (same numbers)
+== 2. 3D Gaussian check: Monte Carlo overlap 0.9635 vs exp(-D^2/8) = 0.9634
+== 3. exp(-i pi/2 SWAP) equals SWAP up to a phase: True
