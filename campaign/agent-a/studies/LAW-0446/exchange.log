@@ -1,0 +1,48 @@
+gaps 6 1 1.7320508076 2
+N,j,clock,continuum length,lattice length,relative miss 1 1 1 1 1.0390434606 0.039043460618
+axes,frequency 1 1.2592801267
+axes,frequency 3 1.2674197764
+N,j,clock,continuum length,lattice length,relative miss 1 2 1.7320508076 0.57735026919 0.63824386456 0.10547080104
+axes,frequency 1 1.8936172891
+axes,frequency 3 1.8990399915
+N,j,clock,continuum length,lattice length,relative miss 1 3 2 0.5 0.56729632855 0.13459265711
+axes,frequency 1 2.1414449415
+axes,frequency 3 2.146241573
+N,j,clock,continuum length,lattice length,relative miss 1.25 1 1.25 1.25 1.2819351855 0.025548148397
+axes,frequency 1 1.7299256256
+axes,frequency 3 1.7443777498
+N,j,clock,continuum length,lattice length,relative miss 1.25 2 2.1650635095 0.72168783649 0.77306657524 0.071192468764
+axes,frequency 1 2.4733868824
+axes,frequency 3 2.483516405
+N,j,clock,continuum length,lattice length,relative miss 1.25 3 2.5 0.625 0.68243710011 0.09189936018
+axes,frequency 1 2.7713070328
+axes,frequency 3 2.7803513688
+N,j,clock,continuum length,lattice length,relative miss 0.8 1 0.8 0.8 0.84725129159 0.059064114482
+axes,frequency 1 0.93805017182
+axes,frequency 3 0.94252965128
+N,j,clock,continuum length,lattice length,relative miss 0.8 2 1.3856406461 0.46188021535 0.53273935843 0.15341454498
+axes,frequency 1 1.4696727952
+axes,frequency 3 1.4725359566
+N,j,clock,continuum length,lattice length,relative miss 0.8 3 1.6 0.4 0.47728458854 0.19321147135
+axes,frequency 1 1.6733015642
+axes,frequency 3 1.6758168586
+gaps 8 1 1.7320508076 2.1010029896
+end s,u,y,p,k,H 20 -0.45658987508 -0.029972213719 -0.14441845987 0.16537706218 0.005
+cubic,background,pair,target 0 0.2 1 1
+epsilon,connected,ratio 0.01 1.7680408708e-06 0.97032140299
+epsilon,connected,ratio 0.005 2.2433692586e-07 0.98494972255
+epsilon,connected,ratio 0.0025 2.8254826064e-08 0.99242094846
+cubic,background,pair,target 0 -0.2 1 1
+epsilon,connected,ratio 0.01 5.3779164641e-07 0.97992026962
+epsilon,connected,ratio 0.005 6.7906107418e-08 0.9898639599
+epsilon,connected,ratio 0.0025 8.5315133716e-09 0.99490757826
+cubic,background,pair,target 1 0.2 1 1.3698224852
+epsilon,connected,ratio 0.01 2.7807645939e-06 1.2941357153
+epsilon,connected,ratio 0.005 3.5748536122e-07 1.3309564562
+epsilon,connected,ratio 0.0025 4.532916434e-08 1.3501228408
+cubic,background,pair,target 1 -0.2 1 0.63017751479
+epsilon,connected,ratio 0.01 3.9128176561e-07 0.61433788371
+epsilon,connected,ratio 0.005 4.9532604643e-08 0.62215535066
+epsilon,connected,ratio 0.0025 6.2312337408e-09 0.62614036811
+separation,cut,conditional tail,unconditional power 0.10100298962 2.0505014948 1.2535862978e-08 0.99799998749
+cell m, dimensionless first mass in Planck units 5.7294747976e-35 0.28209479177

@@ -1,0 +1,34 @@
+# Experiments ranked by what they can decide
+
+## 1. Test the fixed clock law with existing records
+
+No incremental equipment cost. [The comparison](clocks.md) already rejects H10. The cleanest clock-only falsifier is the annual Yb⁺ E3/E2 comparison, which cancels the common Rydberg frequency and most material inputs. MICROSCOPE is much more sensitive to the same slope in the specified model. Repeating these at the predicted size has little discovery value.
+
+## 2. Test the link between the clock and its moving atoms
+
+Use the Sr and Yb clock transitions in separate ensembles at two heights. [NIST and JILA's clock network](https://tf.nist.gov/general/pdf/3104.pdf) demonstrates the species comparison. [Sr clock-transition interferometry](https://arxiv.org/abs/1708.05116) demonstrates a relevant readout. These are candidate collaborators. A combined two-height, two-species state-resolved instrument has not been assumed available.
+
+1. Fit the difference of local log Sr/Yb frequency ratios over a 10 m vertical change, with height determined by separate surveying and round-trip optical range. Alternate upper and lower ensembles in ABBA order. Transfer phase by stabilized links. Keep a third reference for drift, log cycle slips and use blinded height-sign tags.
+2. Alternate matched free launches of ground and excited atoms of each species. Reverse effective wave vectors and launch order, record optical phases, and compare local vertical accelerations at the same trajectories. Map the vertical gravity gradient. Bound recoil, wavefront curvature, magnetic gradients, radiation pressure, excited-state decay, light shifts and thermal changes. Monitor the laser, shields, launch source, recoil supports and returned light in the energy ledger.
+3. Estimate both the ordinary Sr–Yb ground-state acceleration contrast and the much smaller change on exciting each atom. With $r_i=h\nu_i/(m_{e,i}c^2)$ using the **excited atom** mass, the fractional change in gravitational charge per unit mass between excited and ground states relative to the bare field is $r_i(\beta_i-d Q_i)$. This follows by differentiating $m_e-m_g=h\nu/c^2$. The same parameters predict the independent ratio and both acceleration changes. This is the [LAW-0445 closure](../LAW-0445/lab.md) with explicit couplings. Compare phase in radians with $2\pi\nu$ times the independently timed interrogation. Cross-check $h$ by recoil through $2m_i\nu_{{\rm rec},i}\lambda_i^2/h=1$ for both species with independently calibrated masses and wavelengths. Shared calibration of mass via recoil would defeat this check.
+
+|Channel|H10 prediction|Maximum Gaussian standard error for .01 size and .99 power against zero|
+|---|---:|---:|
+|Change of log Sr/Yb over +10 m|−5.46 × 10⁻¹⁶|1.17 × 10⁻¹⁶|
+|Sr minus Yb ground-state η|−.002160|.000464|
+|Sr excited minus ground, relative to bare field|+9.01 × 10⁻¹¹|1.94 × 10⁻¹¹|
+|Yb excited minus ground, relative to bare field|+6.20 × 10⁻¹¹|1.33 × 10⁻¹¹|
+
+The clock ratio is primary. For a preassigned sign use a threshold 2.32635 standard errors from zero, with $|\Delta|/\sigma\ge4.6527$ for .99 power. The others are secondary one-channel requirements, without a joint discovery claim. Compare the full closure residual with the covariance of shared ground measurements, clock links, gravitational calibration and survey. The estimates use 429 and 518 THz, masses 87 and 171 atomic mass units, and $g=9.81$ m/s². They presume negligible bias and complete data. Incomplete blocks, unsuccessful launches and phase wraps must be reported. Budget the maximum bias on both alternatives by reducing separation by twice that bias before computing power.
+
+A representative **planning allowance**, assuming existing clock, vacuum and interferometer systems, is $50k–250k for transfer optics, readout and integration, excluding staff, new shafts and new instruments. A facility assessment and quotes would be necessary. The conditional surviving Sr/Yb slope after the Ti/Pt bound would give at most about $1.4\times10^{-27}$ over 10 m. This proposal tests the strong point and different coupling patterns, with no credible sensitivity to that tiny residual. A future anomaly in which free fall and clock shifts violate the closure would be more informative.
+
+## 3. Test the exchange mechanism for $100–500 incremental
+
+Use an existing computer and oscilloscope with a real-time oscillator array, two-channel digitizer, DAC and passive coupling/readout components. Conceal the port count from the analysis by exposing only calibrated mode drives and two pickup channels. Use sine sweeps, compare resonance peaks with ringdown fits and reverse the excitation. Keep damping small and measure unloaded frequencies. This analogue checks the equations and instrumentation, without measuring gravitational attraction.
+
+* Calibrate the first frequency and verify the second ratio $\sqrt3$ for both networks. Do not reveal topology. Randomize six- and eight-cycle implementations across reset blocks. Use the third frequency ratio as the sole discriminator. Expect **2 versus 2.101003**. For each unknown require 24 independent paired first/third readings. Assign the eight-cycle above 2.0505015. At conditional Gaussian block SD ≤.04 and total absolute bias ≤.005, the error tail is $1.25\times10^{-8}$. With ≥.998 probability of a complete record and no decision otherwise, power is at least .99799998. Audit the bounds on known controls. Reject ambiguous aliasing, mode confusion or clipping before opening labels and record each loss. These are design calculations.
+* Apply a static spatial drive and measure amplitude ratios in successive cells independently of the frequency fit. Test the 3.90% discrepancy on mode one at zero mean field. Use both directions and increase the chain length to bound reflections. Then free the mean port and compare its reaction with [the trajectory](motion.csv). A replayed waveform can imitate the clock while returning no work. Integrate supply, feedback and dissipation independently.
+* Exploratory discriminator for two calibrated gravitational response functions. Use three weak programmable loads and measure the quasistatic work to switch each subset on from the same reset state. Subtract pair and single contributions by inclusion-exclusion. Reverse switching order and vary drive duration and load amplitude. Average both directions to control hysteresis. Normalize by the product of pair energies divided by single-source energies as in [the theory](theory.md). The weak-limit predictions for the two models at positive .2 background are **1 and 1.370**. At negative .2 they are **1 and .630**. Demand convergence with load and report unresolved subtraction noise. The cubic signal decreases faster than the pair term. A programmable three-body contact is a remaining rival.
+
+No apparatus was run, no facility was contacted, and no vendor quote was obtained.
