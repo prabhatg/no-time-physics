@@ -1,7 +1,7 @@
 |Sector|Result and next falsifier|Clock input or record|Ruler input or record|
 |---|---|---|---|
 |Gravity|Shared shift fixes a quadratic principal speed. Compare the predicted force and wave quadrature. Stationary curl screening conflicts with gyro data.|Local lapse and detector phase|Weak spatial gradient and calibrated range|
-|Vacuum and cosmology|Test whether the gapless massive spectrum can stay stable on an expanding background. No vacuum energy derived.|Expansion history supplied|Flat propagation here|
+|Vacuum and cosmology|Unchanged spectrum fails the de Sitter mass bound. Test a shifted band with evolving curvature. No vacuum energy derived.|Expansion history supplied|Flat propagation here|
 |Dark matter|The positive tail gives an extra force falling as inverse distance cubed. Compare with flat rotation curves. No halo abundance predicted.|Orbital clock|Tracer radius|
 |Clocks|Delayed route gives 40 versus 32 mean ticks. Vary waiting and packet overlap at fixed edge count.|Completed actions plus common reference|Surveyed ports|
 |Distance|Shortest paths and static visits disagree off axis. Compare diagonal and axial markers.|Depth tags and arrival records|Hop norm versus visit radius|
@@ -19,3 +19,5 @@
 The counts-only hypothesis fails. A shared displacement condition would lock the leading speeds, but it remains an input. Time and distance still admit fixed-metric rivals. The old front and passivity failures motivated an internal flux model with a different propagation law. Its physical effect is too small to detect at the assumed grain. The bench is a simulated forecast.
 
 Please attack the clock counterexample and the common displacement postulate separately. Verify the pole and tail normalization, in particular the factor of Z after Newton calibration. Try to invalidate the static-to-wave ratio with a conserved source. Test the t=10 prediction without sharing the eigensolver. Check whether the positive spin-two continuum survives background curvature, matter loops and the scalar constraint. Keep the old attenuation and the new projected wave amplitude separate.
+
+[Exploratory curvature failure and repair](studies/LAW-0443/curvature.md) · Challenge the extra component when H changes.

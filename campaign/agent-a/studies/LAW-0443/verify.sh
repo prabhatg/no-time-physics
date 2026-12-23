@@ -15,14 +15,14 @@ fi
 cp *.py "$tmp/"
 base=$PWD
 cd "$tmp"
-for model in solver tests flux; do python "$model.py" > "$model.log"; done
+for model in solver tests flux gap; do python "$model.py" > "$model.log"; done
 diff -u "$base/solver.log" solver.log
 diff -u "$base/trace.svg" trace.svg
 python - "$base" <<'PY'
 from pathlib import Path
 import sys,math
 import numpy as np
-for name in ['tests.log','flux.log']:
+for name in ['tests.log','flux.log','gap.log']:
     a,b=[Path(d,name).read_text().split() for d in ('.',sys.argv[1])]
     assert len(a)==len(b)
     for x,y in zip(a,b):

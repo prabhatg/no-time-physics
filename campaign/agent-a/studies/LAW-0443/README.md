@@ -1,7 +1,7 @@
 |Sector|Result and next falsifier|Clock input or record|Ruler input or record|
 |---|---|---|---|
 |Gravity|Shared shift fixes a quadratic principal speed. Compare the predicted force and wave quadrature. Stationary curl screening conflicts with gyro data.|Local lapse and detector phase|Weak spatial gradient and calibrated range|
-|Vacuum and cosmology|Test whether the gapless massive spectrum can stay stable on an expanding background. No vacuum energy derived.|Expansion history supplied|Flat propagation here|
+|Vacuum and cosmology|Unchanged spectrum fails the de Sitter mass bound. Test a shifted band with evolving curvature. No vacuum energy derived.|Expansion history supplied|Flat propagation here|
 |Dark matter|The positive tail gives an extra force falling as inverse distance cubed. Compare with flat rotation curves. No halo abundance predicted.|Orbital clock|Tracer radius|
 |Clocks|Delayed route gives 40 versus 32 mean ticks. Vary waiting and packet overlap at fixed edge count.|Completed actions plus common reference|Surveyed ports|
 |Distance|Shortest paths and static visits disagree off axis. Compare diagonal and axial markers.|Depth tags and arrival records|Hop norm versus visit radius|
@@ -19,6 +19,8 @@
 **What works conditionally.** Require that reversing the order of two local clock advances displaces every field by the same spatial shift. For the quadratic class this forces the matrix product of kinetic and gradient coefficients to be a single constant times the identity. The rule already assumes a common spatial action. Its origin in event dynamics, exact discrete implementation and quantum protection remain open. An upper speed, a signal front, a low-frequency wave speed and a detector threshold are four different readings.
 
 **What changes in gravity.** Retire both the fast-front curl proposal and the old paired attenuation as a passive, unit-transmission law with equal front and zero-frequency speeds. A [new internal flux model](flux.md) lets energy leave the visible mode without violating the common continuum front. Its massless state exists because the three-dimensional return sum converges. A continuum of massive modes predicts a specific relation between extra static force, wave phase and emitted power. At the inherited microscopic length the point force excess at 52 μm is only $5.14\times10^{-31}$. There is no detection.
+
+**Cosmological limit.** The unchanged linear spectrum fails the spin-two mass bound on exact de Sitter space. An [exploratory modification](curvature.md) opens a gap while preserving the massless state. The new coefficient is supplied.
 
 ![Frozen impulse test](trace.svg)
 
