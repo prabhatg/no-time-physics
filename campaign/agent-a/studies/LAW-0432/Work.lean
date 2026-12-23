@@ -62,7 +62,7 @@ theorem detuning (x : ℝ) :
     1 - ((1+2*x)/3)^2 = 4*(1-x)*(2+x)/9 := by ring
 
 theorem productInterval (r : ℝ) (hr : 0 < r) :
-    2*((r+2)/(2*(r+1)))^4 - 1/(r+1)^4 > (1:ℝ)/10 := by
+    2*((r+2)/(2*r+2))^4 - 1/(r+1)^4 > (1:ℝ)/10 := by
   have hp : 0 < r+1 := by linarith
   have e : 2*((r+2)/(2*r+2))^4 - 1/(r+1)^4 =
       ((r+2)^4-8)/(8*(r+1)^4) := by
