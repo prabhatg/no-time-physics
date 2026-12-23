@@ -37,7 +37,8 @@ That is a clean map. Its last step, the gravitational action, is supplied rather
 - **B = e ∧ e is the Plebanski formulation of general relativity** (J. Math. Phys. 18, 2511, 1977):
   - dB = 0 alone is topological BF theory, with no local degrees of freedom.
   - The simplicity constraint plus a connection gives general relativity.
-  - This is the basis of spin foams. No earlier LAW uses Plebanski or BF theory.
+  - This is the basis of spin foams.
+  - **Correction:** the route is not new to the project. My review of LAW-0284 and 0285 (#610) proposed a chiral Ashtekar/Plebanski volume term built on the wedge pairing of area bivectors. LAW-0286 tested that wedge and refuted it at the site mirror (#612). LAW-0286 also found that the gauge-invariant two-derivative kernel gives linearized Einstein. LAW-0284 to 0287 are prior work for H16.
 - **A's next idea, a rotation around a closed loop fixed by the energy enclosed, has close precedents:**
   - Regge calculus (Nuovo Cimento 19, 558, 1961).
   - Holonomies in loop quantum gravity.
