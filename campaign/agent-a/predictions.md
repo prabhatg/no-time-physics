@@ -916,3 +916,7 @@ The shared exchange with CP predicts real quark mixing and fails. At the specifi
 ## LAW-0424 · Microwave wiring and its failure controls
 
 [Study](studies/LAW-0424/README.md) · [Lab](studies/LAW-0424/lab.md). Paired loaded junctions give switched RMS separations .07444 and .05960. A 2 ps one-arm mismatch breaks exact passive equality. Ideal-node templates applied to loaded devices give power below 2 × 10⁻¹⁰. All 128 masked software calls passed within the original model. No advantage for either spacetime origin. Test a calibrated delay switch before constructing the full device.
+
+## LAW-0425 · Equal route distributions and unequal arrival laws
+
+[Rule](studies/LAW-0425/relay.md) · [Growth](studies/LAW-0425/growth.md). Either supplied preparation predicts success 2/9 with conditional route lengths 3 or 4 equally likely. Mean successful slot changes from 2 to 5/2. A static board copies every draw. In the specified marked-frontier growth family the chance of a future-only equivariant rule recovering the past matching is at most 1/105 for eight tips. No origin score opened.
