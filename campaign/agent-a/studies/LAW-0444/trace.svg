@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 790 350" font-family="sans-serif" font-size="14" fill="#202f41"><title>Current slope and distorted waveform residual</title><rect width="790" height="350" fill="white"/>
+<text x="193" y="28" font-size="18" text-anchor="middle">A. Loop orientation</text>
+<text x="592" y="28" font-size="18" text-anchor="middle">B. Distorted loop, equal speeds</text>
+<text x="193" y="54" font-size="14" text-anchor="middle">Normalized slope at 32 sites</text>
+<text x="592" y="54" font-size="14" text-anchor="middle">Absolute error after calibration</text>
+<path d="M50 178H350" stroke="#6a768a"/>
+<rect x="70" y="97.00001125" width="48" height="80.99998875" fill="#007674"/>
+<text x="94" y="87.00001125" font-size="14" text-anchor="middle">0.36</text>
+<text x="94" y="307" font-size="14" text-anchor="middle">Forward</text>
+<rect x="170" y="178" width="48" height="80.99998875" fill="#007674"/>
+<text x="194" y="277.99998875" font-size="14" text-anchor="middle">-0.36</text>
+<text x="194" y="307" font-size="14" text-anchor="middle">Reverse</text>
+<rect x="270" y="178.0" width="48" height="2" fill="#505869"/>
+<text x="294" y="168.0" font-size="14" text-anchor="middle">0.00</text>
+<text x="294" y="307" font-size="14" text-anchor="middle">Equal</text>
+<path d="M466 80H758" stroke="#d8e1eb"/>
+<text x="450" y="85" font-size="13" text-anchor="end">1e−1</text>
+<path d="M466 127H758" stroke="#d8e1eb"/>
+<text x="450" y="132" font-size="13" text-anchor="end">1e−2</text>
+<path d="M466 174H758" stroke="#d8e1eb"/>
+<text x="450" y="179" font-size="13" text-anchor="end">1e−3</text>
+<path d="M466 221H758" stroke="#d8e1eb"/>
+<text x="450" y="226" font-size="13" text-anchor="end">1e−4</text>
+<path d="M466 268H758" stroke="#b54313"/>
+<text x="450" y="273" font-size="13" text-anchor="end">1e−5</text>
+<circle cx="483" cy="118.42" r="4" fill="#154e86"/>
+<text x="483" y="298" font-size="14" text-anchor="middle">16</text>
+<circle cx="547" cy="146.52" r="4" fill="#154e86"/>
+<text x="547" y="298" font-size="14" text-anchor="middle">32</text>
+<circle cx="611" cy="174.77" r="4" fill="#154e86"/>
+<text x="611" y="298" font-size="14" text-anchor="middle">64</text>
+<circle cx="675" cy="203.05" r="4" fill="#154e86"/>
+<text x="675" y="298" font-size="14" text-anchor="middle">128</text>
+<circle cx="739" cy="231.35" r="4" fill="#154e86"/>
+<text x="739" y="298" font-size="14" text-anchor="middle">256</text>
+<polyline stroke="#154e86" stroke-width="2.5" fill="none" points="483,118.42 547,146.52 611,174.77 675,203.05 739,231.35"/>
+<text x="604" y="258" font-size="13" text-anchor="middle">Preselected tolerance</text>
+<text x="606" y="328" font-size="14" text-anchor="middle">Sites on the ring</text>
+</svg>
