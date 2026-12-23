@@ -948,3 +948,7 @@ The shared exchange with CP predicts real quark mixing and fails. At the specifi
 ## LAW-0432 · Fusion line closed
 
 [Wave](studies/LAW-0432/front.md) · [Bit](studies/LAW-0432/relay.md) · [Order](studies/LAW-0432/interval.md). An unassisted two-step intervention gives clicks 1/3 versus zero beyond the speed-1/3 material cone. A tuned occupation relay has maximum contrast min(1,M/N) for a mean supply M over N stages. Complete occupation measurements give a random derangement process. Product order 1/8 versus restricted effective cone 1/10. No new timing forecast.
+
+## LAW-0433 · Conditional rank and laboratory response
+
+[Rank](studies/LAW-0433/rank.md) · [Boundary](studies/LAW-0433/sharpness.md) · [Design](studies/LAW-0433/window.md) · [Siren](studies/LAW-0433/siren.md). Positive excited probes exclude three independent primitive shifts under uniform isolation. One calibrated setting pair requires response ≥ .32021 versus isolation zero. The ideal test needs 1,656 trials plus calibration. With extra lossless spreading the 3+1 branch predicts inverse-distance strain, consistent with existing GW170817 summaries. No origin preference.
