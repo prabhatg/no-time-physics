@@ -1,0 +1,23 @@
+empty_cut unsat
+fair_pad_unconditional unsat
+fair_pad_keep_equal sat
+rotating_identity unsat
+angular_bound unsat
+sharp_unit unsat
+tangent unsat
+regularization unsat
+record_threshold unsat
+return_threshold unsat
+hierarchy unsat
+peak_support_identity unsat
+cap_cost unsat
+cap_dual unsat
+block_peak unsat
+return_peak unsat
+peak_vs_endpoint sat
+phase_signal unsat
+erasure unsat
+erasure_small unsat
+overlap_budget unsat
+opposite_phases_distinguishable sat
+totals {'unsat': 19, 'sat': 3}

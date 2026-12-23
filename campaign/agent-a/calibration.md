@@ -1096,3 +1096,7 @@ Use the same charged inputs, positive branch and one hard heavy mass. Hold out t
 ## LAW-0425 · Growth comparison closed before calibration
 
 [Gate](studies/LAW-0425/gate.md) · [Resources](studies/LAW-0425/relay.md). Two marked tips, three arms each, two common roots, two private roots, synchronous release, independent uniform selectors, available reverse channels, one slot per section, unit retention and zero collision latency. No physical scales inferred. The same static apparatus can use the same inputs. No new laboratory score.
+
+## LAW-0426 · Coupling across a disconnected graph
+
+[Decision](studies/LAW-0426/gate.md) · [Model](studies/LAW-0426/bounds.md). Independent fair bit, fixed initial P sector, no signalling from its isolated block, any Q dynamics and charged off-diagonal operator norm integrated in units of ℏ. Constant-H examples supply amplitudes, detunings and named readout. No measured sector or spacetime calibration. No empirical origin score.

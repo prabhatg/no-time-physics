@@ -1,0 +1,23 @@
+phase threshold 0.7853981634
+fraction success endpoint_Q 0.10 0.5782172325 0.0061558297
+fraction success endpoint_Q 0.25 0.6913417162 0.0380602337
+fraction success endpoint_Q 0.50 0.8535533906 0.1464466094
+fraction success endpoint_Q 0.75 0.9619397663 0.3086582838
+fraction success endpoint_Q 1.00 1.0000000000 0.5000000000
+record threshold 1.3603495232
+fraction success endpoint_Q 0.10 0.5116928501 0.0149036752
+fraction success endpoint_Q 0.25 0.5702365743 0.0900373538
+fraction success endpoint_Q 0.50 0.7428535418 0.3183658036
+fraction success endpoint_Q 0.75 0.9218942580 0.5788638364
+fraction success endpoint_Q 1.00 1.0000000000 0.7500000000
+return threshold 2.0779682205
+fraction success endpoint_Q 0.10 0.5068795498 0.0000000000
+fraction success endpoint_Q 0.25 0.5431952485 0.0000000000
+fraction success endpoint_Q 0.50 0.6731195256 0.0000000000
+fraction success endpoint_Q 0.75 0.8681667187 0.0000000000
+fraction success endpoint_Q 1.00 1.0000000000 0.0000000000
+return_midpoint_dephase final_Q block_readout_success 0.4921875000 1.0000000000
+budget and three optima 0.100 0.5993346654 0.5063404336 0.5015919501
+budget and three optima 0.250 0.7397127693 0.5387898979 0.5099623225
+budget and three optima 0.500 0.9207354924 0.6435986405 0.5400011498
+budget and three optima 1.000 1.0000000000 0.9130953031 0.6605113254
