@@ -1,0 +1,24 @@
+"""Rebuild the prior-law screen in a checkout containing the earlier reports."""
+from pathlib import Path
+import hashlib,re
+here=Path(__file__).resolve().parent
+topics={"ray":r"lattice gas|collision|streaming|staggered|CFL|Ward identity|Cherenkov|pulse stress|conserved source|worldline","helicity":r"helicity|fracton|symmetric curl|double copy|Weyl tensor|Cotton tensor|transverse.trace|rank.two gauge|polarizations|Bianchi","drift":r"position invariance|redshift|clock drift|fine.structure|Yb\+|Lange et|Ashby","exchange":r"exchange rule|compact dimension|clockwork|mass gap|Kaluza|scalar gravity|frame.dragging|gravitomagnetic|dilatation|scale symmetry","affine":r"affine.connection|purely affine|eddington|palatini|metric.affine|ricci.determinant","feedback":r"backreaction|improvement|nonminimal|non.minimal|curvature coupling|field redefinition","metric":r"disformal|scalar.tensor|relational clock|conformal frame|clock rate|operational metric",'order':r'order.independen|causal invarian|refoliat|commuting update|path.independen|confluen|update order|causal order',
+        'current':r'energy.current|energy flux|energy dipole|boost law|moment of energy|current conserv|conserved current',
+        'cone':r'limiting speed|common speed|shared speed|characteristic cone|light cone|birefringen|born.infeld|common cone|common geometry',
+        'gravity':r'higuchi|yukawa|randall.sundrum|inverse.square|torsion.balance|graviton|spin.two|spin.2',
+        'clocks':r'phase scale|clock rate|time dilation|distance.*relay|reciprocal pulse|synchroni'}
+exceptions={14:'../../proposals/LAW-0014/README.md',29:'../LAW-0029/localization/README.md',31:'../LAW-0031/report.md'}
+rows=['law\tsource\tsha256\ttopics']
+for i in range(1,448):
+    if i==30:
+        rows.append('0030\thttps://github.com/prabhatg/no-time-physics/issues/65\tissue only\tthermal forecast')
+        continue
+    path=exceptions.get(i,'../LAW-%04d/README.md'%i)
+    if not (here/path).is_file():
+        path='../LAW-%04d/result.md'%i
+    data=(here/path).read_bytes()
+    hits=','.join(n for n,rx in topics.items() if re.search(rx,data.decode(),re.I)) or '-'
+    rows.append('%04d\t%s\t%s\t%s'%(i,path,hashlib.sha256(data).hexdigest(),hits))
+Path('prior.tsv').write_text('\n'.join(rows)+'\n')
+for name in topics:
+    print(name,sum(name in line.split('\t')[-1].split(',') for line in rows[1:]))
