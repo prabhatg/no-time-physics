@@ -44,6 +44,7 @@ theorem reversible (a b : ℝ) (ha : 0 < a) (hb : 0 < b) :
 
 theorem area (n t : ℝ) (h : 0 < n) : t*n/n^2 = t/n := by
   field_simp
+  ring
 
 theorem series (x y : ℝ) : x^2/4 + y^2/4 - (x+y)^2/8 = (x-y)^2/8 := by ring
 
@@ -55,6 +56,24 @@ theorem reject (y z s : ℝ) (hs : 0 < s) :
     5 < (z-y)/s ↔ y+5*s < z := by
   rw [lt_div_iff₀ hs]
   constructor <;> intro h <;> linarith
+theorem groundedMinor (a b s t u v : ℝ) :
+    2*b*(s+u-a)-(s+b-t)*(u+b-v) =
+    b*(s+t+u+v-2*a-b)-(s-t)*(u-v) := by ring
+
+theorem diagonal (a b : ℝ) (ha : 0 < a) (hb : 0 < b)
+    (p : 0 ≤ b*(4-2*a-b)) (q : 0 ≤ a*(4-2*b-a)) : a+b ≤ 8/3 := by
+  have r := nonneg_of_mul_nonneg_right p hb
+  have s := nonneg_of_mul_nonneg_right q ha
+  linarith
+
+theorem squareImpossible (d : ℝ) (hp : 0 < d) (he : d^2 = 2)
+    (h : 0 ≤ d*(4-2*d-d)) : False := by
+  have r := diagonal d d hp hp h h
+  nlinarith
+
+theorem volumeClock (n t : ℝ) (h : 0 < n) : t*n/n^3 = t/n^2 := by
+  field_simp <;> ring
+
 end L439
 #print axioms L439.cost
 #print axioms L439.minimum
@@ -71,3 +90,7 @@ end L439
 #print axioms L439.series
 #print axioms L439.zeroRecord
 #print axioms L439.reject
+#print axioms L439.groundedMinor
+#print axioms L439.diagonal
+#print axioms L439.squareImpossible
+#print axioms L439.volumeClock
