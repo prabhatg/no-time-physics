@@ -1,0 +1,19 @@
+1. spin-gravity
+  hbar g/c = 2.15311e-23 eV
+  k=0.5 free gap 5.20619 nHz
+  k=1.0 free gap 10.41238 nHz
+  neutron limit 5.3e-22 eV / k=1/2 gap = 24.62
+2. chiral algebra: m=2(l+r)=4 s sinh(eta), Lambda=-12 l r=12 s^2
+   0.9103004422074401 0.9103004422074401 1.0799999999999998 1.0799999999999998
+  -1/2 sum(g^a g_a Q + g_a Q g^a) = [-0.9103 -0.9103 -0.9103 -0.9103] x I  (expect -2(l+r)=-0.910300)
+3. masses: equal spacing in eta -> m_tau ~ m_mu^2/m_e (geometric) for huge eta
+  eta_e=88.9514 eta_mu=94.2830 -> m_tau=21.847 GeV (A 21.85; mmu^2/me=21.847 GeV)
+4. swapped return C=1+m^2L^2/8 sinc^2(sL)
+  numeric 1.0418450306 formula 1.0418450306
+5. GP-B coefficient and likelihood
+  coef 0.9490 +- 0.1837; L(1)/L(0)=6.024e+05
+6. strong-CP consequence if the same chiral phase reaches quarks
+  Phi_sun/c^2 at 1 AU 9.8706e-09; annual amplitude 1.649e-10
+  d_n amplitude = 2.4e-16 * 1.649e-10 = 3.96e-26 e cm (nEDM 2020: 0.0 +- 1.1 +- 0.2 e-26)
+  galactic |Phi|/c^2 ~ v^2/c^2 = 5.89e-07 -> d_n 1.4e-22 e cm if referenced to infinity
+  Earth surface GM/(c^2 R) = 6.961e-10 -> d_n 1.7e-25
