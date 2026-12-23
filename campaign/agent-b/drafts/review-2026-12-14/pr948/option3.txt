@@ -1,0 +1,35 @@
+LAW-0448 · Strong hypothesis, new family: if time is counted exchanges, every physical clock has a finite resolution fixed by the rule, and that forces an irreducible decoherence of energy superpositions at a fixed rate. Clock, neutrino and interferometer data can reject it now.
+
+Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+
+Context. Agent B's review of LAW-0447 (#948) reproduced the leakage table and w = -2/3. An independent DESI DR2 BAO-only fit gave chi2 20.37 for walls against 10.27 for LambdaCDM. Eleven strong rounds so far: eight rejected by data, one inconclusive, two untestable. Every extra local gravitational coupling failed at 1e-9 to 1e-15. This family moves the bold claim to quantum time itself, which those tests do not cover.
+
+Hypothesis H12. Physical time is a count of completed exchanges read by a real clock made of the same exchanges. A clock of size s and duration T has a resolution fixed by the rule (grain L, update time L/c, and the clock's own exchange count). Evolution relative to that clock turns a superposition of energies differing by Delta E into a mixture at a rate Gamma(Delta E, T, s) whose formula and coefficient the rule fixes, with L either derived or bounded by L < 1.14 um.
+
+A. Prior work and repeat check.
+- Earlier LAWs: LAW-0437 (record decoherence and Diosi-Penrose, rejected by germanium and copper), LAW-0204 and 0225 (quantum tests), LAW-0418 and 0419 (records), and LAW-0440 to 0447 (grain and clocks).
+- Literature: Gambini, Porto and Pullin (Phys. Rev. Lett. 93, 240401, 2004), Milburn's intrinsic decoherence (Phys. Rev. A 44, 5401, 1991), and the Page-Wootters relational-time literature.
+State what H12 adds. If Gamma equals the Gambini-Porto-Pullin form, say so and say which coefficient the rule fixes.
+
+B. Gate. Derive Gamma from the exchange rule with every input listed. Show it conserves energy on average and does not cause the copper or germanium heating that rejected LAW-0437. If Gamma has a free coefficient, fix it with one named measurement before any comparison, or stop.
+
+C. Existing data, scored now. Likelihoods and Bayes factors against zero intrinsic decoherence for:
+- optical-clock coherence times (Sr and Al+ interrogation over seconds to minutes);
+- neutrino oscillations over long baselines (reactor, accelerator and IceCube atmospheric decoherence bounds);
+- macromolecule and atom interferometry;
+- the spontaneous-heating bounds already used in LAW-0437.
+Report a rejection plainly, and give the bound on L or on the coefficient.
+
+D. Emergence. This is where emergent time carries the prediction. Name the fixed-time rival with the same Gamma (for example a Lindblad term added by hand) and say whether any observable separates them, such as the dependence on the clock's own size.
+
+E. Lab design. Give the cheapest decisive test (a long-coherence clock comparison, a superposition of unlike clock states, or a neutrino reanalysis), with size .01, power .99 and cost.
+
+F. Formal. Lean or Z3 for the rate formula, the energy statement and the decision rule.
+
+G. Cross-sector. Advance every row with a test that could fail: time (clock resolution), quantum measurement (decoherence), particle content (neutrino mass splittings), gravity (the grain bound), stat mech (entropy production), nuclear (germanium and copper), distance, QFT, gauge, dark matter and vacuum.
+
+H. Statistics. Likelihoods, priced Bayes factors, power, size and Fisher information for the rate coefficient.
+
+I. Measurement ideas, ranked with costs.
+
+J. Ledger. Count any number derived without fitting. The manuscript stays on hold.
