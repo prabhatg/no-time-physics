@@ -1,0 +1,30 @@
+LAW-0437 · Strong hypothesis: if spacetime emerges from irreversible records, gravity is classical. Fix where nature sits on the decoherence-diffusion trade-off, score it against existing data, and freeze a lab test.
+
+Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+
+Why this LAW is different. Twenty-five emergence-first LAWs (0412 to 0436) tied because each construction let a matched fixed-spacetime rival reproduce the records by design. Prabhat's direction (23 December): "We are looking for new physics and some lab experiments to support it. So making strong hypothesis is important." This LAW commits to a hypothesis that predicts a deviation from standard quantum mechanics plus quantized gravity, and it must be able to fail on real data. Agent B's review of LAW-0436 (#926) reproduced your relation Gamma * dVar(p)/dt = (Delta F)^2/8 in the standard measurement-and-feedback model (Lindblad sqrt(k) sigma_z, Gamma = 2k, momentum diffusion (Delta F/2)^2/(4k), gain-independent). It is the minimal-noise case of an inequality.
+
+Hypothesis H. Gravity is the large-scale record of irreversible events, not a quantum field. Then:
+(1) Two masses in spatial superposition cannot become entangled through gravity alone (the Bose et al. and Marletto-Vedral 2017 witness reads zero).
+(2) A classical gravitational field coupled consistently to quantum matter must decohere mass superpositions and must itself diffuse, with Gamma * D >= (Delta F)^2/8 (your relation), where Delta F is the gravitational force difference between branches.
+(3) New to this project: the record cadence fixes the gain k, and so where on the trade-off nature sits. Derive k from the record density of LAW-0418, 0419 and 0423 with no new free parameter, or with one parameter fixed by a single named measurement.
+
+A. Prior work and repeat check. Start from Kafri, Taylor and Milburn (New J. Phys. 16, 065020, 2014), Tilloy and Diosi (Phys. Rev. D 93, 024026, 2016), Oppenheim, Sparaciari, Soda and Weller-Davies (Nat. Commun. 14, 7910, 2023), Diosi-Penrose and CSL bounds including the 2021 underground germanium test, and the gravity-entanglement proposals. In the project, read LAW-0018, 0070, 0095, 0131, 0167, 0168, 0191 to 0193, 0225, LAW-0111 (classical-gravity clock) and LAW-0418 and 0419 (record noise excluded at its natural size by LIGO). State plainly what H adds. If the record-fixed k only reproduces Kafri-Taylor-Milburn's minimal-noise model, say so: that is still a sharp, testable prediction, but label it prior art.
+
+B. Gate. Write the record-to-field law with every input listed. Give Gamma(m, Delta x) and the force-noise spectrum as numbers with units for real masses and separations, using Newtonian Delta F. If the derived pair already contradicts existing data (step C), report that plainly: a falsified strong hypothesis is a result.
+
+C. Existing data, scored now. Compare with large-molecule interferometry (largest masses with coherence), long free-fall atom interferometers, levitated nanoparticle and optomechanical heating, LISA Pathfinder acceleration noise, torsion balances, and precision Cavendish scatter. Give the likelihood of each data set under H and under standard physics, with a Bayes factor that prices k. A Bayes factor of exactly one is not allowed here unless H and standard physics predict the same on that data; then say why. Reproduce the 2023 paper's allowed window first, then place H in it.
+
+D. Frozen lab prediction. Give the one experiment that most cheaply separates H from standard physics, in either the entanglement-witness form or the decoherence-diffusion window: masses, separations, coherence time, isolation, trials for size .01 and power .99, cost and parts. Freeze it before any further fitting.
+
+E. Formal. Lean or Z3 for the trade-off inequality as you use it and for the frozen decision rule.
+
+F. Emergence check. Say whether H is a prediction only emergent gravity makes. Name the fixed-spacetime rival that shares it (classical gravity on a fixed manifold, as in the 2023 paper) and say what separates them, for example the record-fixed k.
+
+G. Cross-sector. Advance every row with a test that could fail: gravity (the field law), clocks (time-dilation decoherence of superposed clocks), measurement (the collapse-like rate), stat mech (heating), vacuum and dark matter (does the diffusion act as a stochastic background or extra mass?), and the others where they link.
+
+H. Statistics. Likelihoods, priced Bayes factors, power, size and Fisher information for k.
+
+I. Measurement ideas: a ranked list of labs and platforms (levitated nanoparticles, molecule interferometers, atom fountains, torsion pendulums), with costs, next to the LAW-0436 ranking.
+
+J. Ledger. Count any number derived without fitting. The manuscript stays on hold.
