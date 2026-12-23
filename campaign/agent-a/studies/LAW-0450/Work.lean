@@ -34,7 +34,7 @@ theorem finiteBudget (p q b r t : ℝ) (hp : p ≤ b) (hq : -b ≤ q)
 
 theorem echo (x : ℝ) : 4*(1-x)-(1-(2*x^2-1))=2*(1-x)^2 := by ring
 
-theorem inertia (f r m : ℝ) (pos : 0<m) (h : r*m=1)
+theorem inertia (f r m : ℝ) (h : r*m=1)
     : r*(m-m*f)=1-f := by linear_combination (1-f)*h
 
 theorem cancellation (r m b : ℝ) (h : r*m=1) :
