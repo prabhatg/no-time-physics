@@ -1,0 +1,28 @@
+R 128 p 0.05 99pct D strictly above 0 Pr[D<=4] upper 1.000000e+00
+R 128 p 0.1 99pct D strictly above 3 Pr[D<=4] upper 1.921417e-02
+R 128 p 0.25 99pct D strictly above 27 Pr[D<=4] upper 5.948854e-12
+R 128 p 0.5 99pct D strictly above 62 Pr[D<=4] upper 4.964435e-33
+R 256 p 0.05 99pct D strictly above 2 Pr[D<=4] upper 3.704379e-02
+R 256 p 0.1 99pct D strictly above 19 Pr[D<=4] upper 5.763170e-08
+R 256 p 0.25 99pct D strictly above 67 Pr[D<=4] upper 1.472885e-27
+R 256 p 0.5 99pct D strictly above 136 Pr[D<=4] upper 4.739163e-71
+R 512 p 0.05 99pct D strictly above 19 Pr[D<=4] upper 1.538936e-07
+R 512 p 0.1 99pct D strictly above 53 Pr[D<=4] upper 2.390985e-19
+R 512 p 0.25 99pct D strictly above 149 Pr[D<=4] upper 3.722575e-59
+R 512 p 0.5 99pct D strictly above 285 Pr[D<=4] upper 1.334016e-147
+R 1024 p 0.05 99pct D strictly above 54 Pr[D<=4] upper 1.252374e-18
+R 1024 p 0.1 99pct D strictly above 123 Pr[D<=4] upper 1.918864e-42
+R 1024 p 0.25 99pct D strictly above 313 Pr[D<=4] upper 9.766808e-123
+R 1024 p 0.5 99pct D strictly above 584 Pr[D<=4] upper 3.248467e-301
+R 48 p 0.05 mean D 3.244099 SE 0.004687 <=4 18492/20000
+R 48 p 0.1 mean D 6.500790 SE 0.002997 <=4 86/20000
+R 48 p 0.25 mean D 15.451935 SE 0.000103 <=4 0/20000
+R 48 p 0.5 mean D 28.078200 SE 0.000001 <=4 0/20000
+grid d 2 R 48 D 1.9849738
+grid d 2 R 512 D 1.9985911
+grid d 3 R 48 D 2.9770598
+grid d 3 R 512 D 2.9978831
+grid d 4 R 48 D 3.9685737
+grid d 4 R 512 D 3.9971699
+path R 48 D 0.9852030
+path R 512 D 0.9985932

@@ -936,3 +936,7 @@ The shared exchange with CP predicts real quark mixing and fails. At the specifi
 ## LAW-0429 · Do stable neighborhoods select three dimensions?
 
 [Counting](studies/LAW-0429/geometry.md) · [Pairs](studies/LAW-0429/pairs.md). At the signed optimum A² = 16 I, a lone particle cannot pass one hop. Interacting probes predict .11014438 coincidence on a different left site at Jt/ℏ = 1 on the 32-site cell. Uniform polynomial growth loses under the specified ensemble, including with connectivity imposed. Matched origins tie.
+
+## LAW-0430 · Records and histories
+
+[Growth](studies/LAW-0430/history.md) · [Resolution](studies/LAW-0430/resolution.md) · [Lab](studies/LAW-0430/lab.md). At p ≥ .05 the chance of a rooted volume exponent at most 4 at R = 512 is below 1.54 × 10⁻⁷ in the one-parent family. Shared Poisson inclusion probabilities .018316, .449329 and .889010 at fixed invariant length. Orthogonal quarter turns give .933013 optimal order success. No origin forecast.

@@ -1,0 +1,15 @@
+d 2 isotropic positive visibility 0.500000000
+d 3 isotropic positive visibility 0.333333333
+d 4 isotropic positive visibility 0.250000000
+d 7 isotropic positive visibility 0.142857143
+300 weighted histories, exact reconstruction on signed axes
+axes questions 6 largest speed 1.732050808
+cube questions 8 largest speed 1.732050808
+400 ordered probe comparisons match
+forced fork n 8 trials 20000 false inclusions 19153 Markov lower 0.62500000
+forced fork n 16 trials 20000 false inclusions 19985 Markov lower 0.81250000
+forced fork n 32 trials 20000 false inclusions 20000 Markov lower 0.90625000
+forced fork n 64 trials 20000 false inclusions 20000 Markov lower 0.95312500
+forced fork n 128 trials 20000 false inclusions 20000 Markov lower 0.97656250
+forced fork n 256 trials 20000 false inclusions 20000 Markov lower 0.98828125
+union weight 1.500000000 minimum legal merge weight 2
