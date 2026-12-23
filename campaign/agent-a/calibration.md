@@ -1124,3 +1124,7 @@ Use the same charged inputs, positive branch and one hard heavy mass. Hold out t
 ## LAW-0432 · The message and particle tests
 
 [Opening](studies/LAW-0432/gate.md) · [Relay](studies/LAW-0432/relay.md). Inherit the symmetric 0431 four-port reflection. Add on-site pair phases 0, θ, −θ on the three matchings, one spinless fermion mode per port, prepared supply M and optional irreversible local records. The perfect relay uses θ = 2π/3. No new calibration of clocks, photons or joules.
+
+## LAW-0433 · Positive translations and isolation
+
+[Gate](studies/LAW-0433/gate.md) · [Inputs](studies/LAW-0433/algebra.md) · [Laboratory design](studies/LAW-0433/window.md). Additive Hermitian controls, invariant ground state, nonnegative generators and a uniform localization margin are supplied. The one-pair design assumes filtered mass ≥ .4, mean ≤ .1 and margin < 1 in control units. No absolute clock or ruler.

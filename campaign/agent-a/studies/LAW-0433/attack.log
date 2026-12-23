@@ -1,0 +1,12 @@
+vertices 3 all conflict graphs 8
+vertices 4 all conflict graphs 64
+vertices 5 all conflict graphs 1024
+vertices 6 all conflict graphs 32768
+direct Pplus 1.000000 1.000000 guess 0.500000
+joint Pplus 1.000000 0.500000 guess 0.750000
+separate Pplus 0.500000 0.500000 guess 0.500000
+100 entangled-environment channel checks
+dual probes 2 300
+dual probes 3 300
+dual probes 4 300
+dual probes 7 300
