@@ -1,0 +1,7 @@
+# Second-stage theory check
+
+After the first algebraic and circuit checks and the arrival of Agent B [#908](https://github.com/prabhatg/no-time-physics/pull/908), test whether ordinary mobile matter itself can *select* the balancing rule instead of enforcing the final constraint by hand. This extends the [initial decision](gate.md). No new origin test.
+
+Give every selected source–receiver link hopping energy J. Use one spinless fermionic orbital per vertex with staggered energies ±m. At zero chemical potential the sector with n incoming links has paired levels ±sqrt(m²+nJ²), counting unmatched modes globally. Predict per-defect energy sqrt(m²+J²) − (m+sqrt(m²+2J²))/2. The fourth moment should recover the total defect count even without location labels. A classical switch ensemble in grand canonical equilibrium then weights a domain wall by exp(−βΔβ) using the grand potential instead of the ground energy. Test the conditional remote response after deleting one interaction, the probability of total repair, the large-size limit and the failure of this argument away from half filling.
+
+Use N=12, m/J=0 and 1, βJ=5, 10, 20, 40. Verify by diagonalizing every sector and summing their statistical weights. These are mathematical test points, not fits to observations. Keep the equilibrium experiment separate from the monitored dynamics. A free fermion model on fixed hardware can reproduce this mechanism.
