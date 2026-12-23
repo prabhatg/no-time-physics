@@ -9,6 +9,7 @@ theorem feedback (a b : ℝ) :
 
 theorem optimum (r : ℝ) (hr : 0 < r) : 1 ≤ (r+1/r)/2 := by
   field_simp
+  rw [le_div_iff₀ (by positivity : (0 : ℝ) < r * 2)]
   nlinarith [sq_nonneg (r-1)]
 
 theorem dual (r : ℝ) : (r+1/r)/2 = (1/r+1/(1/r))/2 := by
@@ -16,7 +17,7 @@ theorem dual (r : ℝ) : (r+1/r)/2 = (1/r+1/(1/r))/2 := by
 
 theorem pair (S C U : ℝ) (hs : 0 < S) :
     U/(8*S)*(S*C) = U*C/8 := by
-  field_simp
+  field_simp <;> ring
 
 theorem tradeoff (U C F : ℝ) (h : F^2 ≤ U*C) : F^2/8 ≤ U*C/8 := by linarith
 
