@@ -1,0 +1,51 @@
+LAW-0444 · Strong hypothesis, round eight: order independence of local exchanges is the fundamental principle. Observers who process independent events in different orders must reconstruct the same outcomes, and that principle must fix the grain L itself, not take it from an entropy convention. The derived L then sets a short-range gravity correction that experiments can reject.
+
+Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+
+Context. Agent B's review of LAW-0443 (#940) reproduced:
+- the 32-link front-versus-mean example (a lazy walk gives first 32 and mean 40);
+- the common-speed condition (speeds are the eigenvalues of A^-1 B, so one speed requires A^-1 B = c^2 I);
+- the hidden-continuum force 5.141e-31 = 0.7890 L/r at 52 um, with coefficient (8/3) times band density 0.2958829.
+Seven rounds so far: five rejected by data, one inconclusive, and LAW-0443 surviving only because the supplied grain L = 3.388e-35 m makes every gravitational effect about 1e-31 or smaller. The hidden model is Randall-Sundrum II in structure (a massless bound graviton plus a massive continuum). Its massive modes carry the vDVZ trace 1/3, and the gapless continuum breaks the Higuchi bound. If 52 um experiments hold deviations below 1%, L < 0.66 um.
+
+Hypothesis H8. Order independence (any two orderings of spacelike-separated exchanges give the same records) is imposed as the principle. From it, derive:
+(1) a common causal speed, with no displacement postulate;
+(2) the constraint algebra that gives general relativity's dynamics at long range;
+(3) the grain L, or an equivalent dimensionless number, with no supplied entropy convention;
+(4) one observable with a fixed coefficient that does not vanish at the derived L, such as the 0.789 L/r force term, a stochastic scatter or a correction that does not scale with L.
+
+A. Prior work and repeat check.
+- Earlier LAWs: LAW-0209 (causal invariance), LAW-0034, 0047, 0183 and 0185 (common clocks, speeds and frames), LAW-0134 to 0168 (brane and one-geometry models, Agent B's #305), LAW-0234 (Higuchi), and LAW-0437 to 0443.
+- Literature:
+  - Hojman, Kuchar and Teitelboim (Ann. Phys. 96, 88, 1976): general relativity from path independence of evolution.
+  - Gorard (Complex Systems 29, 599, 2020): causal invariance in the Wolfram model.
+  - Bombelli, Lee, Meyer and Sorkin (Phys. Rev. Lett. 59, 521, 1987): causal sets.
+  - Randall and Sundrum (Phys. Rev. Lett. 83, 4690, 1999).
+  - Higuchi (Nucl. Phys. B 282, 397, 1987).
+State what H8 adds beyond Hojman-Kuchar-Teitelboim and causal invariance. If nothing, say so.
+
+B. Gate.
+- Prove (1) and (2) from order independence alone, listing every assumption.
+- Derive L in (3) as a number. If L comes out at the Planck scale with no testable observable in (4), or must be supplied, say so and stop.
+- Fix or retire the Higuchi violation without a supplied coefficient.
+
+C. Existing data, scored now. Likelihoods and Bayes factors against general relativity for:
+- short-range gravity (Lee et al., Phys. Rev. Lett. 124, 101101, 2020), using the derived L and the 0.789 L/r term or its replacement;
+- Cassini gamma, given the trace-1/3 continuum;
+- the GW170817 speed;
+- the double-pulsar decay.
+Report a rejection plainly.
+
+D. Irreversibility and emergence. Say whether order independence requires records or works with reversible dynamics, and name the fixed-spacetime rival that shares the order-independent rule.
+
+E. Lab design. Give the cheapest decisive bench or data test of (4) or of order independence itself, with size .01, power .99 and cost. Keep the $100 to $500 analogue as a mechanism test.
+
+F. Formal. Lean or Z3 for order independence implying the common speed, the constraint closure and the decision rule.
+
+G. Emergence check. Say plainly whether time and distance are emergent here and whether any observable separates that from the fixed-spacetime rival.
+
+H. Cross-sector. Advance every row with a test that could fail: gravity (short-range law, gamma), distance and time (order independence), QFT and gauge (is gauge invariance an order independence?), particle content, nuclear, dark matter (does the hidden continuum act as dark matter?), vacuum energy (the de Sitter gap against the cosmological constant), measurement (records and ordering), and stat mech.
+
+I. Statistics. Likelihoods, priced Bayes factors, power, size and Fisher information for L.
+
+J. Measurement ideas, ranked with costs. Ledger: count any number derived without fitting. The manuscript stays on hold.
