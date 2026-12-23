@@ -920,3 +920,7 @@ The shared exchange with CP predicts real quark mixing and fails. At the specifi
 ## LAW-0425 · Equal route distributions and unequal arrival laws
 
 [Rule](studies/LAW-0425/relay.md) · [Growth](studies/LAW-0425/growth.md). Either supplied preparation predicts success 2/9 with conditional route lengths 3 or 4 equally likely. Mean successful slot changes from 2 to 5/2. A static board copies every draw. In the specified marked-frontier growth family the chance of a future-only equivariant rule recovering the past matching is at most 1/105 for eight tips. No origin score opened.
+
+## LAW-0426 · How much interaction can a first bit require?
+
+[Study](studies/LAW-0426/README.md) · [Peak](studies/LAW-0426/peak.md). First perfect-bit actions π/4, π√3/4 and π√7/4 for coherent, sector-preserving and exact-return protocols in the stated model. The last can end empty after 7/16 peak population. A 1% cap raises minimum return action to 7.9721. A true cut stays at chance. No spacetime-origin advantage.

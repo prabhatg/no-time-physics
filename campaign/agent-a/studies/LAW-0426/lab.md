@@ -1,0 +1,27 @@
+# Experimental distinction between an absent link and a transient link
+
+**Proposal only.** No apparatus, laboratory observation or spacetime-origin likelihood is reported. The [gate](gate.md) closed before fitting data. These are engineering checks of a specified coupling budget.
+
+## A first physical implementation
+
+Use a coherently controlled multilevel system or a small quantum processor with a sender qubit, a receiver with two computational states and four orthogonal auxiliary states, an independently timed drive and a receiver-only detector. Three receiver qubits can encode six levels with two reserved leakage states. Characterize all unwanted levels. Use the six-level matrices in [channels.py](channels.py) for the return case. Controls implementing this Hamiltonian are the physical interaction. Synthetic time in a compiled digital circuit is not an independently measured Hamiltonian norm.
+
+1. Initialize B in the equal superposition of its two computational states. Confirm the auxiliary manifold Q is empty. Independently choose a fresh random X and encode it only at A. Fix the same pulse for both X values. Do not let the waveform generator or a readout register supply the label to B.
+2. Independently calibrate the full transition block, including spectator channels and controller mediation. The largest singular value sets the bound. A single Rabi rate does not certify a multilevel operator norm. Verify a sector-preserving detector by testing sensitivity to P–Q phase on separate states. Check for a direct P-block coupling, label leakage, hidden postselection, residual occupation and input-dependent clock shifts.
+3. Set the dimensionless detuning parameter $w=3/\sqrt7$ for the first perfect return. Sweep the interaction duration on fresh preparations. If the transition norm is $\hbar g$ and $g/(2\pi)=1$ MHz, the three optimal durations for their respective controls are 125.00, 216.51 and 330.72 ns. These frequency and duration choices are illustrative. The phase, separated-sector and return cases use different controls.
+4. For the return pulse, compare the final unconditional receiver guess with independently stopped occupation samples. At the ideal optimum,
+$P_Q(t)=(7/16)\sin^2(\pi t/T)$.
+The endpoint is empty and the middle is occupied with probability .4375. Repeat with intentional full P–Q dephasing halfway through. The ideal matrices predict .4921875 final occupation with the bit still perfectly readable by a sector-preserving detector. A different experimental signature may be caused by calibration or by decoherence. Include an interaction-off control and preserve all failed attempts.
+5. Keep physical separation and intervention time externally surveyed. The LAW-0424 microwave board could illustrate closure and transient paths with classical waves. Its passive trace cannot certify a quantum sector budget. Agent B's low-loss resonance warning requires recording worst-case frequency-resolved leakage as well as averages.
+
+## What a finite-error falsifier would cost
+
+A separate conservative design challenges the joint hypotheses of a calibrated bound $S\le2$, a peak population at most .01, a correct no-signal reference and a sector-preserving readout. It is not the ideal perfect-return sequence above.
+
+Use 41 complete stop settings across an interval with **upper** integrated action 2, spaced .05 in that upper-bound coordinate. Take 2,000 independent trials at each, with a fair message on each trial. With ideal occupation detection and zero observed Q hits at every setting, the one-sided Bonferroni upper bound at the sample points is
+$1-(.025/41)^{1/2000}=.0036944$.
+The [interpolation argument](peak.md) with maximum half-step .025 gives .0073469 or less between them. Round up to .01. With nonzero hits use a simultaneous binomial interval for each count and recompute, or mark this particular design inconclusive. A detector incapable of seeing the active level invalidates the exercise. Split calibration trials from signal trials, randomly interleave their prefixes, and ensure the stopping instruction cannot affect the earlier dynamics.
+
+The finite-error formula gives at most .742843 success. Round the ceiling up to .743. On 200 independent, uninterrupted, fully counted runs, 161 or more successes have probability at most .024608 under that ceiling. At true success .90 the **signal stage alone** has power .999983. The joint rejection requires the zero-hit audit and this signal threshold. Under the stated calibration and independence promises the overall false exclusion probability is below .05, using .025 for the occupation claim and the signal tail for the other part. Full power also depends on the probability of obtaining the audit records. In particular, even low occupation can defeat the zero-hit criterion. The count design needs 82,000 interrupted runs and 200 signal runs. Input independence, engineering uncertainties, misclassification, timing and drift need additional controls before laboratory use. [Exact tails](lab.py) · [Output](lab.log).
+
+A failure would identify an inconsistent set of assumptions. Examples include a direct interaction in P, a misidentified active sector, excessive control strength or a detector that mixes sectors. An additional physical principle would be needed to infer emergent spacetime. At equal resources the origin comparison has zero Fisher rank and power equal to its size for any sample count.
