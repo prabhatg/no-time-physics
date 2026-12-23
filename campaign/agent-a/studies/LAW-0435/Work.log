@@ -1,0 +1,15 @@
+'L435.scaledShift' depends on axioms: [propext]
+'L435.invertible' does not depend on any axioms
+'L435.twoLayers' depends on axioms: [propext, Quot.sound]
+'L435.involution' depends on axioms: [propext, Quot.sound]
+'L435.invariantCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L435.neutral' does not depend on any axioms
+'L435.noBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L435.compensation' depends on axioms: [propext, Quot.sound]
+'L435.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L435.varianceBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L435.telescopeEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L435.sixMoves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L435.modeBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L435.dimensionCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'L435.exchangeReadout' depends on axioms: [propext, Classical.choice, Quot.sound]

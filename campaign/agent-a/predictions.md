@@ -956,3 +956,7 @@ The shared exchange with CP predicts real quark mixing and fails. At the specifi
 ## LAW-0434 · A finite test of return bias
 
 [Calculation](studies/LAW-0434/composition.md) · [Checks](studies/LAW-0434/loops.log) · [Observation](studies/LAW-0434/observations.md). One-lap spread multiplies by n on the unbounded domain if finite. Four specified half-unit offsets predict an eight-lap difference of at least 7.27941. The full range experiment is pending. The many-body bypass rules out inferring an all-state speed. Common propagation is consistent with the existing GW170817 lag under the stated priors.
+
+## LAW-0435 · Cost-to-speed gate closed
+
+[Pair shift](studies/LAW-0435/shortcut.md) · [Cycle](studies/LAW-0435/geometry.md) · [Test](studies/LAW-0435/laboratory.md). Two layers on 19 modes give a ratio above 173 between optimal pair visibilities at shifts one and seven. A prepared neutral mark passes at fixed action. The seven-sector laboratory alternatives agree on both axial directions and predict 2/7 versus zero on the third. No external data score.
