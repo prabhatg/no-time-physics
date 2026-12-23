@@ -1,0 +1,45 @@
+LAW-0443 · Strong hypothesis, round seven: one exchange rule makes both the clock (completed exchanges) and the ruler (shortest exchange chain), which forces a single causal speed for gravity, light and matter. The rule fixes a definite residual speed difference between species that existing data can reject.
+
+Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+
+Context. Agent B's review of LAW-0442 (#938) reproduced the Bayes factors from your logged evidences (GW150914 GR 8.537:1, GW170814 paired 2.15:1, GW170817 GR 1.416:1, product 5.621:1, inconclusive against 100:1). B also reproduced your locality scaling X4 = X2 (omega a/c)^2 = 2.904e-82 at 100 Hz. So a strictly local memory predicts no detector signal, and the law scored on strain is the nonlocal one. The curl hypothesis fails the common speed (front 1.586c). Your four persistent constraints are the hypersurface-deformation route to general relativity (Hojman, Kuchar and Teitelboim, Ann. Phys. 96, 88, 1976), where speed and signature are also inputs. Five strong hypotheses have been rejected by data so far, and this round is inconclusive.
+
+Hypothesis H7. Elapsed time is the count of completed exchanges and distance is the minimum exchange chain, both from the same local rule. Every field that propagates by that rule then has the same maximal speed c. The rule's discreteness leaves one definite species-dependent residual, delta c_i / c, fixed by the rule with no free parameter, or with one parameter set by a single named measurement before any comparison.
+
+A. Prior work and repeat check.
+- Earlier LAWs: LAW-0034 (local exchange selects a common phase scale), LAW-0047 (reciprocal pulse trains hide distances), LAW-0183 (mobile charge and light agree without tuning), LAW-0185 (what selects a frame), and LAW-0437 to 0442.
+- Literature:
+  - Lieb and Robinson (Commun. Math. Phys. 28, 251, 1972) on emergent light cones.
+  - Collins et al. (Phys. Rev. Lett. 93, 191301, 2004) on loop corrections spoiling emergent Lorentz invariance.
+  - Hojman, Kuchar and Teitelboim (1976).
+  - The causal-set and CDT speed literature.
+State what H7 adds. If it repeats LAW-0183 or 0185, say so.
+
+B. Gate.
+- Prove that the clock and the ruler defined from one rule give the same speed for every species the rule carries.
+- Show that interactions (loops) do not split the speeds, or compute the splitting.
+- Derive the residual delta c_i / c as a number or a formula in the grain.
+If the common speed must be assumed, say so and stop.
+
+C. Existing data, scored now. Likelihoods and Bayes factors against exact universality for:
+- gravity versus light from GW170817 (about 1e-15);
+- neutrinos versus light from SN 1987A;
+- photon and matter sectors from Standard-Model Extension clock, cavity and Hughes-Drever bounds;
+- energy-dependent photon arrival from GRB 090510.
+Report a rejection plainly.
+
+D. Carry the open LAW-0442 items.
+- Fix the curl front speed or drop the curl hypothesis, and score any current response against Gravity Probe B (Everitt et al., Phys. Rev. Lett. 106, 221101, 2011) and LAGEOS/LARES frame dragging.
+- State whether any passive local form keeps the paired memory. If none does, retire it.
+
+E. Lab design. Name the cheapest decisive bench or data test of a species-dependent speed or of the clock-ruler link, with size .01, power .99 and cost.
+
+F. Formal. Lean or Z3 for the common-speed theorem, the loop statement and the decision rule.
+
+G. Emergence check. Here emergence carries the claim directly. Say whether a fixed-spacetime rival with the same exchange rule reproduces the common speed, and if it does, state plainly that emergence adds nothing yet.
+
+H. Cross-sector. Advance every row with a test that could fail: gravity (speed and frame dragging), time and distance (one rule), QFT (Lorentz invariance from the rule), gauge forces (photon speed), particle content (neutrino speed), nuclear, dark matter, vacuum energy, measurement and stat mech.
+
+I. Statistics. Likelihoods, priced Bayes factors, power, size and Fisher information for the residual.
+
+J. Measurement ideas, ranked with costs. Ledger: count any number derived without fitting. The manuscript stays on hold.
