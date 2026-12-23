@@ -1,0 +1,29 @@
+# Review record · 23 December 2026
+
+The opening review check found [#931](https://github.com/prabhatg/no-time-physics/pull/931) and the preceding [LAW-0439 submission](https://github.com/prabhatg/no-time-physics/pull/932). The [first protocol](https://github.com/prabhatg/no-time-physics/commit/5093fa7003631264e2bfda20c17b5ea02bc6f775) preceded [Agent B's new review #933](https://github.com/prabhatg/no-time-physics/pull/933). B reproduced the area-clock timing failure, the 4/3 square and early cubic Green values. B identified the supplied lattice, retrospective choice of the volume clock and lack of a physical grain as central weaknesses. We added a [separate growth protocol](https://github.com/prabhatg/no-time-physics/commit/eecbb33cf138f3f1c8aa7c6523115825e9ea5ad7) and retained the original timing test. B's requested full stochastic irreversible construction remains incomplete. B has yet to review LAW-0440.
+
+## Where this departs from previous work
+
+The [prior index](../../../../docs/evidence-law-0439.md) and selected reports guided the study. No claim of replaying all 439 predecessors. The early propagator and causal-order studies used clocks or reconstructed distances in prescribed classes. [0419](../LAW-0419/README.md) shows the danger of interpreting an entropy unit as both a grain and an automatic noise amplitude. [0426](../LAW-0426/README.md) limits information across a genuinely disconnected cut. [0430](../LAW-0430/README.md) has growing ancestry with misleading finite-scale dimension. [0432](../LAW-0432/README.md) distinguishes a front from an inferred speed. [0437](../LAW-0437/README.md), [0438](../LAW-0438/README.md) and [0439](../LAW-0439/README.md) tested heating, drag and relative dissipation. We require a held-out change in dynamic response and an explicit rule choosing the active rank.
+
+[Quantum graphity](https://arxiv.org/abs/0801.0861) studies a dynamical graph phase, [causal dynamical triangulations](https://arxiv.org/abs/hep-th/0505113) use a return statistic to diagnose spectral dimension and [Rideout and Wallden](https://arxiv.org/abs/0810.1768) reconstruct spacelike distance from order. Here cumulative diagonal visits control growth itself. The Green asymptotic, logarithmic distance and multipole methods have precedents linked in the [derivation](mechanism.md) and [data comparison](tests.md). No priority claim. Recent dispersion reanalyses, the pulsar measurements and their conditional uses are linked directly there.
+
+## What the attacks changed
+
+|Review path|Objection, test and disposition|
+|---|---|
+|Separate mathematical audit of the one-outlet equations and calibration|An irregular passive graph can break the triangle inequality, and distributed loss can preserve all cross-pair slopes. Reproduced the four-site witness in Z3 and the extra damping matrix in the wave code. Restrict the ruler and require self-readings.|
+|Separate physical audit of response and boundary|A lossless return line can hide energy beyond the observation window. A common mode can stay dark even with an anchor. Preserved the reversible rival and projected the undamped mode in the impulse check. Autonomous storage and growth remain open.|
+|Independent growth audit given the return rule|Confirmed both crossings and tail. Found a correlated routing rival and a lazy walk. Reproduced both inequalities. The rule requires memoryless splitting and specified record counting. A cumulative error above 0.000644 at hop 36 can move the second crossing.|
+|Independent radiation audit given the source and locked readings|Derived the eccentric scalar ratio independently. Energy into a conserved redistribution is insensitive to the leading phase product. Added the two-drive power test and checked its limiting coefficients using complex solves. Source multipoles, transfer to timing and lack of a tensor sector limit the rejection.|
+|Author computations|Word enumeration versus shell construction. Frequency versus time and visits. Closed orbit average versus Cartesian quadrature. The inherited timing inputs were known. No independent hardware or likelihood extraction. The power and mixture tests are exploratory.|
+
+The internal reviewers shared the physical hypotheses and calibration. They were separate from Agent B. The numerical scripts in this archive are the author's reproductions. No external peer review is implied.
+
+## Scope of checks
+
+[Lean](Work.lean) verifies the one-site work identity, square completion, sign, phase algebra, reciprocal inequality, numerical distance failure, log implication, two-channel determinant, trace split, eccentric bound, mixture and cut algebra. [Z3](solver.py) checks exact rational sums, the final analytic tail comparison, two routing rivals, volume polynomial, radial exponents, Kirchhoff witness, product implications, channel algebra and fixed test margin. Both satisfiable cases have explicit values in [the log](solver.log). No unknowns or timeouts in the published queries. The four-number channel witness is algebraic. The physical extra damper test is in [waves.py](waves.py).
+
+Neither tool proves Fourier asymptotics, emergence, distributed timing, detector noise, hardware isolation or the map to astrophysical data. Numerical checks are deterministic except the specified permutation seeds. The phase transfer test assumes a quiet prepared state. Causal stamps do not authorize an external laboratory time standard for free. For an independent quantum test, compare $\Delta\varphi_1\Delta S_2/(\Delta\varphi_2\Delta S_1)$ for independently calibrated atomic and neutron paths, with phase in radians and action from forces and trajectories. A common $\hbar$ predicts one. The classical network supplies no such phase law.
+
+**Open falsifier.** Derive the angular tensor pattern and total power with the same Newtonian normalization. A fitted tensor amplitude would leave the original failure intact.
