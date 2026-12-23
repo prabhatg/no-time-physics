@@ -1,0 +1,18 @@
+1. allocation: min tr(X P^-1), trP=1 -> P=sqrtX/tr sqrtX, value (tr sqrtX)^2
+  200 random X: value=s^2, P^-1XP^-1=s^2 I; min perturbation gain 0
+  diag(4,1,1) first share 0.5 cost 16.0
+  quartic lam=64: u=0.453709 cost=16.31974  check reduced form 16.319741566448315
+2. optical commutator: W=1-2 sin^4(th/2) sin^2 g
+  gamma=1.571  Re tr/2=0.500000  formula=0.500000
+  gamma=0.785  Re tr/2=0.750000  formula=0.750000
+  gamma=0.000  Re tr/2=1.000000  formula=1.000000
+3. constants
+  G Lam hbar/c^3=2.8735e-122; 1/(16pi)=0.0198944; ratio needed 6.9234e+119
+  Earth-surface gap 9.7181e-19 eV (A 9.7181e-19)
+  q=-1.500000  dlnOmega/dr=-2.3544e-07 per m (A -2.3544e-7)
+  circular beta^2=(q+y)/(1+q)=3.00000
+  crossing w=H at r=4.945e+16 m (A 4.95e16)
+  alpha bound at GP-B: (mu/r)/1.5=4.2160e-10 (A 4.22e-10)
+  GP-B geodetic (q=0, circular, r=R+642km): 6637.8 mas/yr (measured 6601.8+-18.3)
+  shares M/Lambda at Earth: first 3.118e+29, others -1.559e+29 (two negative)
+  trace-free part of M at Earth ~ w*diag(2,-1,-1): type D Weyl
