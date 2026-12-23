@@ -1112,3 +1112,7 @@ Use the same charged inputs, positive branch and one hard heavy mass. Hold out t
 ## LAW-0429 · Fermions with all pairs eligible
 
 [Opening decision](studies/LAW-0429/gate.md) · [Law](studies/LAW-0429/selection.md). Labelled equilibrium, real signs, hopping J, zero chemical potential and τ/J = 1/8 chosen to test degree 16. No valence or adjacency imposed in the main comparison. Separate probe attraction u/J = 8. No data fit.
+
+## LAW-0430 · Growth and control inputs
+
+[Opening](studies/LAW-0430/gate.md) · [Assumptions](studies/LAW-0430/README.md). Affine ball and positive dose, optional nonzero covariant generator, one or two children with split probability p, independent marks. Poisson design ρℓ = 16 at u = 1, 2, 4. Tree scales added after B's draft. No data fit.
