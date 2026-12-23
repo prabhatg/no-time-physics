@@ -1,0 +1,11 @@
+4 optima, 12 single changes, 24 near-cage checks, 4 susceptibilities
+cost delete add flip 0.0647503241 0.0627422517 0.2540333076
+betaJ 1 16 window 0.1189346035 0.1221506201
+betaJ 2 16 window 0.1230324351 0.1269196703
+betaJ 4 16 window 0.1231056037 0.1270166165
+betaJ 10 16 window 0.1231056256 0.1270166538
+zero T window 0.1231056256 0.1270166538
+L 64 N 2048 log10 lower count over N! -1617.2594
+L 1024 N 32768 log10 lower count over N! -7026.7324
+L 65536 N 2097152 log10 lower count over N! 1438657.3937
+L 1000000 N 32000000 log10 lower count over N! 40886647.9880

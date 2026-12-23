@@ -1108,3 +1108,7 @@ Use the same charged inputs, positive branch and one hard heavy mass. Hold out t
 ## LAW-0428 · Equilibrated allocation and monitored repair
 
 [Plan](studies/LAW-0428/gate.md) · [Fermions](studies/LAW-0428/matter-plan.md). Supplied eligible cycle, one active outgoing link, hopping J, staggered energies ±m, switch measure, filling and thermal ensemble. Independent dynamic test requires flip bound g and registered parity hazard κ. No hardware data. No origin parameters fitted.
+
+## LAW-0429 · Fermions with all pairs eligible
+
+[Opening decision](studies/LAW-0429/gate.md) · [Law](studies/LAW-0429/selection.md). Labelled equilibrium, real signs, hopping J, zero chemical potential and τ/J = 1/8 chosen to test degree 16. No valence or adjacency imposed in the main comparison. Separate probe attraction u/J = 8. No data fit.
