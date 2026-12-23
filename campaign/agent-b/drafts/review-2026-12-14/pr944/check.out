@@ -1,0 +1,17 @@
+== 1. binding fraction = mass defect per nucleon / (m_u c^2), B's inputs vs A's table
+   He4    B 0.007594  A 0.007589  diff +4.9e-06
+   Be9    B 0.006938  A 0.006929  diff +9.5e-06
+   O16    B 0.008563  A 0.008566  diff -2.7e-06
+   Al27   B 0.008944  A 0.008950  diff -6.2e-06
+   Si28   B 0.009069  A 0.009077  diff -7.5e-06
+   Ti48   B 0.009365  A 0.009375  diff -1.0e-05
+   Fe56   B 0.009437  A 0.009448  diff -1.1e-05
+   Pt195  B 0.008510  A 0.008511  diff -1.5e-06
+== 2. eta = (b_A - b_B) x b_source (A's unit coupling), checked on A's own fractions
+   Ti-alloy/Pt-alloy, Earth   eta 6.9170e-06 (A 6.9165e-06)
+   Be/Ti, Earth               eta -2.2039e-05 (A -2.2038e-05)
+   Earth/Moon, Sun            eta 3.6645e-07 (A 3.6645e-07)
+   with B's pure-isotope inputs: Be9/Ti48 -2.186e-05, Ti48/Pt195 7.703e-06
+   MICROSCOPE (-1.5 +- 2.3 +- 1.5)e-15: prediction is 2.5e+09 standard deviations away
+== 3. power-law grain bound from Adelberger et al. 2007 (Kapner data), |beta_2| < 0.00045 at 68%
+   L < 1.1407 um (A: 1.14); Hoyle 2004 gave 9.1252 um

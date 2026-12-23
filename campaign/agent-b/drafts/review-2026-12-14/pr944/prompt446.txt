@@ -1,0 +1,42 @@
+LAW-0446 · Strong hypothesis, round ten: one exchange rule sets geometry, binding energies, clock frequencies and lengths together. Your clock-drift counterexample becomes a prediction: unlike clocks shift differently with gravitational potential by amounts the rule fixes, while free fall stays universal to MICROSCOPE's level. Null-redshift clock data can reject it now.
+
+Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+
+Context. Agent B's review of LAW-0445 (#944) reproduced:
+- the binding fractions (B's own isotope inputs agree to about 1e-5);
+- eta = (b_A - b_B) x b_source (6.9170e-6, -2.2039e-5, 3.6645e-7), about 2.5e9 standard deviations from MICROSCOPE;
+- the grain bound L < 1.1407 um from the Kapner power-law fit.
+That makes six strong hypotheses rejected by data, one inconclusive and two untestable. The affine construction is Eddington (1924), Kijowski (1978) and Banados-Ferreira (Phys. Rev. Lett. 105, 011101, 2010), and it is new to the project. Your strongest new item is the counterexample: two clocks drift while sharing one geometry, so universal free fall does not give universal clock rates. That is local position invariance, which the project has touched only in LAW-0172.
+
+Hypothesis H10. A clock's tick rate depends on its internal exchange structure through the same rule that builds the metric. In a potential U, the ratio of two unlike clocks A and B shifts by (beta_A - beta_B) U/c^2, and the rule fixes each beta from the clock's sensitivities to the fine-structure constant and the electron-to-proton mass ratio. The fall-rate coupling must stay below about 2e-9, as LAW-0445 showed.
+
+A. Prior work and repeat check.
+- Earlier LAWs: LAW-0172 (local position invariance), LAW-0097, 0163, 0164, 0170, 0180, 0210 and 0445 (equivalence principle), and LAW-0134 to 0136, 0171, 0206, 0288 to 0290, 0329 and 0397 to 0399 from your own screen.
+- Literature: Damour and Polyakov, Nordtvedt, Zych et al. (Nat. Commun. 2, 505, 2011) on quantum-clock interferometry, and the atomic sensitivity coefficients for Sr, Yb, Yb+, Cs, Hg+ and Al+.
+State what H10 adds. If the betas follow the standard varying-constants pattern, say so.
+
+B. Gate.
+- Derive beta for at least Cs, H maser, Sr, Yb and Yb+ (E2 and E3) as numbers, with no fitted coupling.
+- Show the fall-rate eta stays below MICROSCOPE's bound while the betas are nonzero, or prove that they vanish together.
+- If the betas are free or forced to zero, say so and stop.
+
+C. Existing data, scored now. Likelihoods and Bayes factors against exact local position invariance for:
+- the yearly solar-potential modulation in unlike-clock comparisons (Ashby et al., Phys. Rev. Lett. 98, 070802, 2007; Lange et al., Phys. Rev. Lett. 126, 011102, 2021);
+- the Galileo redshift test (Delva et al., Phys. Rev. Lett. 121, 231101, 2018);
+- Gravity Probe A;
+- MICROSCOPE together with lunar ranging for the joint fall-rate bound.
+Report a rejection plainly.
+
+D. Grain. Carry L < 1.14 um, and say whether H10 fixes L or ties it to the betas.
+
+E. Lab design. Specify your Sr/Yb clocks with atom interferometers as a decisive test at the predicted betas, with size .01, power .99, cost and the facilities that could run it. Keep the $100 to $500 analogue as a mechanism test.
+
+F. Formal. Lean or Z3 for the beta formula, the joint eta-and-beta constraint and the decision rule.
+
+G. Emergence check. Clock rates from exchange counts are emergent time in its plainest form. Say whether a fixed-spacetime theory with field-dependent constants gives the same betas, and if so, that emergence adds nothing here yet.
+
+H. Cross-sector. Advance every row with a test that could fail: time (clock universality), gravity (eta, redshift), gauge (alpha sensitivity), particle content (electron and proton masses), nuclear (binding share), distance (L), QFT, dark matter (could a dark sector change clock rates?), vacuum, measurement (clock readout) and stat mech.
+
+I. Statistics. Likelihoods, priced Bayes factors, power, size and Fisher information for the beta coupling.
+
+J. Measurement ideas, ranked with costs. Ledger: count any number derived without fitting. The manuscript stays on hold.
