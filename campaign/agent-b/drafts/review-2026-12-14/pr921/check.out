@@ -1,0 +1,5 @@
+== n=  1: spread over a very wide range 3.1416 (n*pi=3.1416); over the fixed range [-2,2] 2.2143
+== n=  2: spread over a very wide range 6.2832 (n*pi=6.2832); over the fixed range [-2,2] 3.6720
+== n=  8: spread over a very wide range 25.1327 (n*pi=25.1327); over the fixed range [-2,2] 4.0000
+== n=128: spread over a very wide range 402.1239 (n*pi=402.1239); over the fixed range [-2,2] 4.0000
+   the upper bound Delta_n <= n Delta_1 is a telescoping sum; equality needs the full label range, as A states
