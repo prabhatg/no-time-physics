@@ -1,0 +1,13 @@
+swap angle/pi 0.00 clicks 0.000000000 0.000000000
+swap angle/pi 0.25 clicks 0.000000000 0.500000000
+swap angle/pi 0.50 clicks 0.000000000 1.000000000
+ring 19 odd tests 19 pair shift 7 click without and with bypass 0.0 1.0
+perfect transfer on pinned pair 1.000000000000
+ideal triggers 2995 size 0 power 0.950038297
+baseline .01 cut 44 size 0.009161118 power 0.036296127
+matched null loss 0.010990000000000055
+coherent gain .99 1 fixed diameter 0.040000000
+coherent gain .99 2 fixed diameter 0.079600000
+coherent gain .99 8 fixed diameter 0.309021222
+coherent gain .99 32 fixed diameter 1.100078656
+coherent gain .99 128 fixed diameter 2.894993329

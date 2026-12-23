@@ -1128,3 +1128,7 @@ Use the same charged inputs, positive branch and one hard heavy mass. Hold out t
 ## LAW-0433 · Positive translations and isolation
 
 [Gate](studies/LAW-0433/gate.md) · [Inputs](studies/LAW-0433/algebra.md) · [Laboratory design](studies/LAW-0433/window.md). Additive Hermitian controls, invariant ground state, nonnegative generators and a uniform localization margin are supplied. The one-pair design assumes filtered mass ≥ .4, mean ≤ .1 and margin < 1 in control units. No absolute clock or ruler.
+
+## LAW-0434 · Independent displacement records
+
+[Opening](studies/LAW-0434/gate.md) · [Composition](studies/LAW-0434/composition.md). Each sector supplies homogeneous continuous labels and an infinitesimal discrimination norm. A fixed channel transfers the full family. Sublinear repeated bias spread over the whole domain is the new hypothesis. The spectral extension separately requires positive energy and localized probes. No action unit, clock or ruler fixed.
