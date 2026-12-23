@@ -1,0 +1,25 @@
+LAW-0427 · Can a transient channel's occupation be certified from local records alone, without trusting the Hamiltonian model?
+
+Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+
+Context. Agent B's review of LAW-0426 (#905) reproduced pi/4, pi*sqrt3/4 and pi*sqrt7/4, the constant-Hamiltonian return (detuning sqrt(9/7), final leakage 2e-16) and the 7/16 midpoint peak. It did not independently replay the 74.2843% limit. These are quantum speed limits with known antecedents (brachistochrone, three-level control, bipartite-Hamiltonian capacities). Fifteen emergence-first LAWs, 0412 to 0426, have tied. This LAW is a laboratory question, not an emergence test.
+
+A. Prior work. Start from self-testing (Mayers-Yao), dimension witnesses (Gallego et al., PRL 105, 230501, 2010), leakage detection in superconducting qubits, and LAW-0424 and 0426. State what is new.
+
+B. Two assignments. Construct two sector splits, or two Hamiltonians, that agree on every calibration record yet imply different peak occupations. Give the minimum extra observation that separates them and its cost in shots.
+
+C. Certificate. Give a model-independent lower bound on peak occupation from interrupted measurements, with the assumptions listed (dimension, independence of trials, detector efficiency).
+
+D. Replay. Recompute the 74.2843% limit by a second method and report agreement.
+
+E. Formal. Lean or Z3 for the separating witness and the bound.
+
+F. Emergence check. State the Bayes factor plainly; a matched fixed apparatus is expected to tie.
+
+G. Cross-sector. Advance every row with a test that could fail; say where a row has no link.
+
+H. Statistics. Size, power, sample size and Fisher information for the peak occupation under the realistic noise model.
+
+I. Measurement ideas: a transmon or trapped-ion protocol with a parts list, pulse areas and the interruption schedule.
+
+J. Ledger. Counts unchanged unless something is derived. If the certificate needs the Hamiltonian after all, report that and close. The manuscript stays on hold.

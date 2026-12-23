@@ -1,0 +1,8 @@
+== 1. Closed forms: pi/4=0.7854, pi*sqrt3/4=1.3603, pi*sqrt7/4=2.0780
+   return row: S^2 >= a(2pi-a) at a=pi/4 gives S^2=7pi^2/16 -> True
+== 2. coherent, S=0.3927: overlap 0.707, Helstrom success 0.8536, sin^2(pi/4+S) 0.8536
+== 2. coherent, S=0.7854: overlap 0.000, Helstrom success 1.0000, sin^2(pi/4+S) 1.0000
+== 3. constant H, S=T=pi*sqrt7/4, best w=1.133893: final Q occupation 1.51e-16, |<P-state0|P-state1>| = 2.17e-08 (perfect bit)
+   occupation at midpoint 0.4375 (7/16=0.4375), max 0.4375
+== 4. at 0.95x threshold: min final Q 5.27e-14 with overlap 0.175 (not both)
+== 5. cap asymptote pi/(4 sqrt r) at r=1%: 7.8540 (A's 7.9721 with return, 7.8934 sector-preserving)
