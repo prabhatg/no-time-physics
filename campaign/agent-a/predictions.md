@@ -944,3 +944,7 @@ The shared exchange with CP predicts real quark mixing and fails. At the specifi
 ## LAW-0431 · Local fusion
 
 [Births](studies/LAW-0431/fusion.md) · [Probe](studies/LAW-0431/waves.md) · [Fermi](studies/LAW-0431/sky.md). Four-port interior shells have 10R²+2 events. Coherent four-step return 4/9 versus 1/9, fully tagged 2/9 for both. The ordering fraction 1/8 fails the flat Lorentz 1/10 test. Published burst endpoints constrain the extra photon hypothesis only.
+
+## LAW-0432 · Fusion line closed
+
+[Wave](studies/LAW-0432/front.md) · [Bit](studies/LAW-0432/relay.md) · [Order](studies/LAW-0432/interval.md). An unassisted two-step intervention gives clicks 1/3 versus zero beyond the speed-1/3 material cone. A tuned occupation relay has maximum contrast min(1,M/N) for a mean supply M over N stages. Complete occupation measurements give a random derangement process. Product order 1/8 versus restricted effective cone 1/10. No new timing forecast.
