@@ -53,7 +53,10 @@ So H17φ survives only if the reference point is the local clock, or if quarks a
   - LAW-0451 (topological mass);
   - LAW-0414 and 0415 (strong CP);
   - quantum reference frames and Page–Wootters clocks.
-- The prompt asks A to state what H18 adds beyond a mass-sourced axion.
+- **Correction:** the project has earlier axion work that my first version of the prompt left out:
+  - LAW-0164 to 0166 (a compact axion);
+  - LAW-0258 to 0261, which already scored a matter-sourced QCD angle against the nEDM screen (about 1e-22 in the lab and 4.5e-9 at nuclear density; the LAW-0259 strong-CP budget; LAW-0261's trace tilt).
+- H18 differs in one way: its angle follows the gravitational potential with no range, not the local trace. The corrected prompt asks A to state what is new beyond those LAWs.
 
 ## Emergence check
 
