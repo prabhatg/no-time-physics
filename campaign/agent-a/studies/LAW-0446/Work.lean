@@ -3,13 +3,13 @@ namespace L446
 
 theorem mass (t x m : ℝ) (ht : t ≠ 0) : (t^2)^2*(x+m/t^2)=t^4*x+t^2*m := by field_simp <;> ring
 theorem scale (a b : ℝ) (ha : a ≠ 0) (hb : b ≠ 0) :
-    (a*b^2)/(a*b)=b := by field_simp
+    (a*b^2)/(a*b)=b := by field_simp <;> ring
 theorem three (k h : ℝ) (hk : k ≠ 0) :
     (k^2+h)/k^2=1+h/k^2 := by field_simp
 theorem rigidity (k h : ℝ) (hk : k ≠ 0) (e : (k^2+h)/k^2=1) : h=0 := by
   have H := (div_eq_iff (pow_ne_zero 2 hk)).mp e
   linarith
-theorem em (n : ℝ) (hn : n ≠ 0) : n^4/n^2=n^2 := by field_simp
+theorem em (n : ℝ) (hn : n ≠ 0) : n^4/n^2=n^2 := by field_simp <;> ring
 theorem ratio (a b q d : ℝ) : d*(q+a)-d*(q+b)=d*(a-b) := by ring
 theorem universal (a b d : ℝ) (hab : a ≠ b) (h : 1+d*a=1+d*b) : d=0 := by
   have p : d*(a-b)=0 := by linarith
