@@ -1100,3 +1100,7 @@ Use the same charged inputs, positive branch and one hard heavy mass. Hold out t
 ## LAW-0426 · Coupling across a disconnected graph
 
 [Decision](studies/LAW-0426/gate.md) · [Model](studies/LAW-0426/bounds.md). Independent fair bit, fixed initial P sector, no signalling from its isolated block, any Q dynamics and charged off-diagonal operator norm integrated in units of ℏ. Constant-H examples supply amplitudes, detunings and named readout. No measured sector or spacetime calibration. No empirical origin score.
+
+## LAW-0427 · Certifying a named channel
+
+[Study](studies/LAW-0427/README.md) · [Detector](studies/LAW-0427/lab.md). Illustrative false positives .01–.03, true positives .90–.96 and .005 residual allowance. Requires independent readout calibration and stable trials. The time scale, ports, sign controls and retained-block rule are supplied. No data score.
