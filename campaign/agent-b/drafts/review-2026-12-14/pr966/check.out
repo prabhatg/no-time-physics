@@ -1,0 +1,18 @@
+1. minimum of j^2/(2F^2)+lam F^4/4
+  j=1 lam=1 numeric F0=1.00000001 formula 1.00000000
+  j=3 lam=0.2 numeric F0=1.88597277 formula 1.88597277
+  j=0.4 lam=5 numeric F0=0.56345382 formula 0.56345382
+  identity: 0
+2. Derrick/Q-ball: dilation F_b=b^{3/2}F(bx): rot fixed, grad ~b^2, quartic ~b^3 -> b->0 lowers energy (spreads)
+3. gap relation from two-mode dispersion (w^2-k^2-K)(w^2-k^2)=(2 mu f' w)^2
+  k=0 roots: [K + 4*fp**2*mu**2]
+  cs^2: [K/(K + 4*fp**2*mu**2)]
+  Delta^2(1-cs^2) - 2 alpha (rho+p)/M^2 = 0
+  numeric small-k Goldstone w^2/k^2=0.392905 vs K/Delta^2=0.392905
+4. closed-universe ratio u/(U-u)=alpha(6-x)/(x+d+alpha(x-8))
+   0
+  n=2 (x=8) d=2 a=1: k=-0.1000 ; x->inf k->-0.2500
+5. nEDM: six phases 6x3.96e-26=2.3760e-25; /6.8e-26 = 3.49
+6. force range: F0=sqrt2 M, alpha=2M^2/F0^2=1, K=36 X/F0^2, X^1/4=75.44 MeV
+  alpha=1.000  range = 19.900 km ; equivalent axion f_a=F0/6=5.739e+17 GeV, m=9.916e-12 eV
+k_p=+0.6377 k_n=-0.6377; neutron gap 2.746e-23 eV = 6.640 nHz; neutron limit/gap 19.3; proton bound 3e-18/gap 1.09e+05
