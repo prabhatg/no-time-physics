@@ -77,6 +77,24 @@ theorem gaugeClock (a b t : ℝ) : (a+t)-(b+t)=a-b := by ring
 theorem trial (g h : ℝ) (hp : g>0) (hh : h>0) : (g*h)^2>0 :=
   sq_pos_of_ne_zero (mul_pos hp hh).ne'
 
+theorem telescoping (n : ℕ) (f : ℕ → ℝ) (h : f n = f 0) :
+    ∑ i ∈ Finset.range n, (f (i+1)^2-f i^2)=0 := by
+  have step : ∀ j : ℕ, ∑ i ∈ Finset.range j, (f (i+1)^2-f i^2)=f j^2-f 0^2 := by
+    intro j
+    induction j with
+    | zero => simp
+    | succ j ih => rw [Finset.sum_range_succ, ih]; ring
+  rw [step n,h,sub_self]
+
+theorem conservedWeight (n q a b w : ℝ) (hq : n*q=w*a^2)
+    (ha : a≠0) : n*q*(b/a)=w*a*b := by
+  rw [hq]
+  field_simp
+  ring
+
+theorem boundary (n m f g : ℝ) :
+    (n+m)/2*(g^2-f^2)+(m-n)/2*(g^2+f^2)=m*g^2-n*f^2 := by ring
+
 end L456
 #print axioms L456.threshold
 #print axioms L456.aligned
@@ -103,3 +121,6 @@ end L456
 #print axioms L456.margin
 #print axioms L456.gaugeClock
 #print axioms L456.trial
+#print axioms L456.telescoping
+#print axioms L456.conservedWeight
+#print axioms L456.boundary
