@@ -31,7 +31,6 @@ theorem flux (x u v : ℝ) :
 theorem schur (s l : ℝ) (h : s+l ≠ 0) :
     1-l/(s+l)=s/(s+l) := by
   field_simp
-  ring
 theorem norm (w : ℝ) (h : 0<w) : 0<1/(1+w) ∧ 1/(1+w)<1 := by
   have h1 : 0 < 1+w := by linarith
   exact ⟨by positivity, (div_lt_iff₀ h1).mpr (by linarith)⟩
