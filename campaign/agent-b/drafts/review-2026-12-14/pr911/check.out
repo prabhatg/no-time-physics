@@ -1,0 +1,13 @@
+== 1. cell: A^2=16I, energy+N = 0.000e+00; identity sum(|l|-4)^2/16 holds: True
+   300 random one-link edits (insert, remove or flip sign): all raise the energy: True
+
+== 2. cells: A^2=16I True, components 64, sites within 6 hops 32
+== 2. line : A^2=16I True, components 1, sites within 6 hops 158
+== 2. plane: A^2=16I True, components 1, sites within 6 hops 458
+== 2. space: A^2=16I True, components 1, sites within 6 hops 1118
+== 2. lift : A^2=16I True, components 1, sites within 6 hops 2048
+== 3. single particle returns at J t = pi/4: probability 1.000000000000
+   u=8, c=16 bright roots [-12.944272   4.944272] found in two-body spectrum: True
+   c=-16 bright root E=-u: True
+== 4. u=0: coincidence probability on sites 1..15 at Jt=1: 0.00000000
+== 4. u=8: coincidence probability on sites 1..15 at Jt=1: 0.11014438
