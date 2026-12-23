@@ -1,0 +1,6 @@
+== 1. Passive, matched sheets: max |S_straight - S_crossed| over 400 wavenumbers = 3.55e-15
+== 2. Passive, bond 0m-1m longer by 0.0008 on one sheet: RMS 5.50e-03, median 3.16e-05, max 6.81e-02
+== 2. Passive, bond 0m-1m longer by 0.0020 on one sheet: RMS 7.19e-02, median 1.92e-04, max 1.35e+00
+   (lossless ideal junctions: near sharp resonances a tiny mismatch leaks strongly; A's lossy loaded model gives RMS ~6e-6 at 2 ps)
+== 3. Intervention: phase pi on bond 1p-2p in both: RMS 0.746, median 0.437, max 1.932 (large signal)
+== 4. Reversing both copies of the bond: max difference = 4.03e-15 (equality restored)
