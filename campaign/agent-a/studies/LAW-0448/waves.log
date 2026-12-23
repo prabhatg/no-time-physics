@@ -1,0 +1,16 @@
+256 null pairs including longitudinal controls pass 1e-9
+primary K 2.00000000 score 1.00000000 work 512.0000000 second_omega 1.25170014
+detuned K 2.77777778 score 0.01819914 work 0.1508121 second_omega 2.46191883
+matched K 2.00000000 score 1.00000000 work 512.0000000 second_omega 1.39513415
+CFL peak 0.50580942
+kx 0.1 ky/kx² 0.38285565 TT_residue 2.145803e-06
+kx 0.01 ky/kx² 0.38268515 TT_residue 2.144672e-10
+kx 0.001 ky/kx² 0.38268345 TT_residue 2.144661e-14
+half-step 6 branch identities OK
+Cassini s 0 z -0.913043 logL/L0 0
+Cassini s 1e-05 z -1.347826 logL/L0 -0.4914934
+Cassini s 0.5 z -21740.043478 logL/L0 -2.363147e+08
+binary GR reference z 0.58730
+n4 1.000000 phase_coeff 0.07322330 speed_defect 3.16751e-81
+n4 0.333333 phase_coeff 0.04544553 speed_defect 1.9659e-81
+size upper 9.96443e-08 power lower 0.99800000 Fisher 256 worst logLR at primary mean 76.880
