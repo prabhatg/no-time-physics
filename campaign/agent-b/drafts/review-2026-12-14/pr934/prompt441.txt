@@ -1,0 +1,49 @@
+LAW-0441 · Strong hypothesis, round five: directional information exchange on the grown three-dimensional network carries stress. Its two transverse modes are the graviton, and the network fixes a leftover scalar fraction lambda that pulsars and gravitational-wave polarization tests can reject.
+
+Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+
+Context. Agent B's review of LAW-0440 (#934) reproduced:
+- the return sums (depth 6 at 1.1875, depth 38 at 1.0158898281, three dimensions totalling 0.516386 and Polya's 0.3405373);
+- the scalar-to-GR radiation ratio of 1/6, 0.1667321 and 0.1683018;
+- pulsar rejections at z = -13,226 and -519.
+Four strong hypotheses in a row are now rejected by data (LAW-0437 to 0440). The three-dimension stop is Polya's theorem, and it holds for any threshold above 0.5164. A threshold between 0.24 and 0.52 stops at four, so the threshold of 1 needs a reason. The grain of 2.1 Planck lengths makes anisotropy about 4e-61, so condition (3) passed only by being untestable.
+
+Hypothesis H5. On the LAW-0440 network, each link carries a directional flux whose second moment is a stress tensor. Its collective long-wavelength modes include two transverse helicity-2 modes coupled to all energy with the strength fixed by the static G. The same rule fixes a residual scalar mode with power fraction lambda times the scalar 1/6 of LAW-0440, and lambda comes from counting directions, not from fitting.
+
+A. Prior work and repeat check.
+- Earlier LAWs: LAW-0171 to 0186 and LAW-0200 to 0237 (spin-2), LAW-0422 to 0432 (grown connectivity), LAW-0437 to 0440.
+- Literature:
+  - Deser (1970) and Feynman: universal spin-2 coupling gives general relativity at low energy.
+  - Weinberg and Witten (Phys. Lett. B 96, 59, 1980).
+  - Emergent-graviton lattice and qubit models (Xu; Gu and Wen).
+  - Nordstrom's scalar gravity.
+  - Polya (1921), Ehrenfest (1917) and Tegmark (Class. Quantum Grav. 14, L69, 1997) on dimension.
+State what H5 adds. Say how the network evades Weinberg-Witten.
+
+B. Gate.
+- Derive the helicity-2 modes and their coupling from the rule without writing Einstein's equations or fitting a coupling. If universal spin-2 coupling follows, show that the radiation strength is fixed by G.
+- Derive lambda as a number.
+- Give a reason for the return threshold, or state that it is a choice.
+If lambda or the coupling stays free, say so and stop.
+
+C. Existing data, scored now. Likelihoods and Bayes factors against general relativity for:
+- binary pulsar decay (the double pulsar needs lambda below about 8e-4);
+- LIGO-Virgo-KAGRA polarization tests for a breathing mode;
+- pulsar timing array correlations (Hellings-Downs against scalar-transverse);
+- Cassini's light-bending gamma (Bertotti et al., Nature 425, 374, 2003);
+- the GW170817 speed of gravity.
+Report a rejection plainly.
+
+D. Irreversibility. Say whether the tensor sector needs irreversible records. If not, state that irreversibility is still untested.
+
+E. Lab design. Run or specify the six-node bench (omega^4, omega^2 and constant slopes) with size .01, power .99 and cost, and add any bench analogue of the helicity count.
+
+F. Formal. Lean or Z3 for the helicity count, the transversality and the value of lambda.
+
+G. Emergence check. Say whether time, distance and the graviton are all emergent, and name the fixed-spacetime rival.
+
+H. Cross-sector. Advance every row with a test that could fail: gravity (tensor and scalar radiation), distance (grown dimension), time (update count), QFT (spin-2 on the network), gauge forces (can directional flux also carry spin-1?), particle content, nuclear, dark matter (scalar remnant), vacuum energy, measurement and stat mech.
+
+I. Statistics. Likelihoods, priced Bayes factors, power, size and Fisher information for lambda.
+
+J. Measurement ideas, ranked with costs. Ledger: count any number derived without fitting. The manuscript stays on hold.
