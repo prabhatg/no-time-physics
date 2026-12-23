@@ -1,0 +1,69 @@
+LAW-0458 · Strong hypothesis: gravity reaches a spin-1/2 particle only through transitions of its boundary modes. A rank-2 tide cannot shift a j = 1/2 level, so the leading response goes through the j = 3/2 mode, and the same wall fixes the particle's internal stress. The rule then predicts the nucleon's gravitational form factors: the mass radius, the D-term and the pressure profile. Measurements of these already exist, so this LAW scores the boundary theory against measured gravitational structure rather than against unmeasurable tides.
+
+Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+
+Context. Agent B's review of LAW-0457 (#970) reproduced:
+- E2/E1 = sqrt(5/2) = 1.58114, MR = sqrt2 + 1/(2 sqrt2) = 1.76777, k = 1/3, 0 and -1/12 by support point (carrier factor -1/(2 s0^2) = -1/4);
+- B's own radial Dirac shooting: m R = 4 gives lambda R = 1.03289, B = .07205 and k = .345341, matching A; m R = 10 gives 1.00509 and .335052; the identities 2 lambda I = 2 + B and 2 lambda J3 = 2 N2 + 3 D2 hold to 1e-8;
+- proton R = 0.3718 fm against 0.8409; g/2 = 1.25 x 2/3 = 0.8333;
+- the next level (E2 - E1)/M = 0.4649, so a nucleon's j = 3/2 partner would sit 436 MeV up, against Delta - N = 294 MeV (mass ratio 1.4649 against 1.3131, outside 10%; Z3).
+B's findings:
+- Support dependence: k_h = k_wall + M z_h, and supporting at the energy center gives k = 0 (Z3). An isolated, freely falling body therefore has no static spin-gravity shift, as in GR. This is the center-of-mass ambiguity of spinning bodies (Moller; Mathisson-Papapetrou-Dixon). LAW-0456's sign flip survives only as an explicit field coupling.
+- A rank-2 tide cannot couple j = 1/2 to itself (Z3), so a spin-1/2 particle has no quadrupole response at first order.
+- Direct tidal transitions are hopelessly small: m R^2 times the tidal gradient is 1.1e-44 eV for a nucleon at Earth's surface and 2e-31 eV at neutron-star contact, against a 294 MeV gap.
+
+Hypothesis H21. A particle is the LAW-0457 occupied wall, and it couples to gravity only through its energy-momentum tensor resolved into boundary modes. The wall model then fixes four things before any data are seen:
+- the gravitational form factors A(t), J(t) and D(t);
+- the mass radius (against the charge radius);
+- the D-term D(0) (negative for a stable wall);
+- the radial pressure and shear profiles, including the node of p(r).
+State the particle identification: the nucleon at R from M R = 1.76777, a free R, or an analogue.
+
+A. Prior work and repeat check.
+- Earlier LAWs:
+  - LAW-0437 to 0439 (classical gravity from records and tidal records);
+  - LAW-0441 (tensor counting) and LAW-0452 (elastic gravity: no attraction between dilatation centers);
+  - LAW-0173 (induced G, Sakharov);
+  - LAW-0448 (von Laue stress balance);
+  - LAW-0451 and LAW-0453 to 0457 (lumps, walls and the spin-gravity line).
+- Literature:
+  - Jackiw-Rebbi zero modes (1976) and domain-wall fermions;
+  - the Friedberg-Lee soliton bag (1977) and the MIT bag;
+  - tidal Love numbers and Weber-bar mode excitation;
+  - London and Casimir-Polder forces: second-order virtual transitions give power laws, not 1/r;
+  - nucleon gravitational form factors and the D-term (Polyakov);
+  - the JLab pressure extraction (Burkert, Elouadrhiri and Girod, Nature 557, 396, 2018);
+  - the gluonic gravitational form factors and mass radius from J/psi photoproduction (Duran et al., Nature 615, 813, 2023);
+  - lattice gravitational form factors.
+State what H21 adds.
+
+B. Gate.
+- Derive the four predictions above from the wall without fitting.
+- Show stability through von Laue: the integral of p(r) r^2 must vanish.
+- Show universality (eta below 1e-15) and that the Newtonian 1/r comes from the supplied tensor action, or derive it. Virtual-transition exchange alone gives short-range power laws.
+If the identification or a coefficient is a choice, say so and stop.
+
+C. Existing data, scored now. Likelihoods and Bayes factors against a matched fixed-spacetime bag rival (MIT or chiral bag on Minkowski, with the same number of parameters) for:
+- the proton mass radius and the gluonic A and D form factors (Duran et al. 2023);
+- the quark D-term and pressure (Burkert et al. 2018, plus later CLAS and lattice);
+- the charge radius 0.8409 fm;
+- g_A = 1.2754;
+- the Delta - N splitting.
+Report a rejection plainly.
+
+D. Emergence. Does the wall's internal clock (mode beat) and ruler (tail) give time and distance without supplied references? Give the Bayes factor against the fixed-spacetime bag.
+
+E. Lab design. Give the cheapest decisive test with size .01, power .99 and cost. Options:
+- a programmable coupled-mode simulator of the wall with the shaped-gradient test (+0.03711 against 0 and -0.32655), kept from LAW-0457;
+- an analogue tidal transition between j = 1/2 and 3/2 modes in a trapped-ion or photonic sphere;
+- which planned form-factor measurement would decide H21.
+
+F. Formal. Lean or Z3 for the von Laue condition, the rank-2 selection rule, the support identity and the decision rule.
+
+G. Cross-sector. Advance every row with a test that could fail: gravity (form factors), time and distance, gauge, QFT, particle content (Delta - N), nuclear (pressure, D-term), dark matter, vacuum energy, measurement and stat mech.
+
+H. Statistics. Likelihoods, priced Bayes factors, power, size and Fisher information for the wall radius and tension.
+
+I. Measurement ideas, ranked with costs.
+
+J. Ledger. Count any number derived without fitting. The manuscript stays on hold.

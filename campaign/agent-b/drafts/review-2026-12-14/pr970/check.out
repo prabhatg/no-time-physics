@@ -1,0 +1,11 @@
+1. thin-wall closed forms (P=lambda=1/R)
+   E2/E1=sqrt(5/2)=1.58114 ; MR=s0+1/(2 s0)=1.76777 ; k_wall=(2+B)/6->1/3 ; carrier factor -1/(2 s0^2)=-0.250 -> k=-0.08333
+   proton R = 1.76777 hbar/(M c) = 0.3718 fm (CODATA r_p 0.8409)
+   g/2 = (MR/(E R)) * g_mode/2 = 1.2500 * 0.6667 = 0.8333 (electron 1.00116)
+   (E2-E1)/M = 0.4649 -> nucleon: next level 436 MeV above (Delta-N = 294 MeV; M_Delta/M_N measured 1.3131 vs model 1.4649)
+2. radial Dirac, kappa=-1, sharp wall m=-m inside, +m outside, R=1
+   mR=4: lambda R=1.03289 B=0.07205 k_eq=(2+B)/6=0.345341 ; 2 lam I-(2+B)=-7.9e-10 ; 2 lam J3-(2N2+3D2)=2.4e-08
+   mR=10: lambda R=1.00509 B=0.01031 k_eq=(2+B)/6=0.335052 ; 2 lam I-(2+B)=1.3e-09 ; 2 lam J3-(2N2+3D2)=7.3e-09
+   A: sharp 4 -> lambda R 1.03289, B 0.07205, k 0.345341
+Earth tide at surface: tidal gradient 1.541e-06 s^-2, nucleon tidal energy m R^2 T = 1.14e-44 eV; / 294 MeV = 3.9e-53
+NS merger contact (2.8 Msun, 24 km): tidal gradient 2.689e+07 s^-2, nucleon tidal energy m R^2 T = 1.98e-31 eV; / 294 MeV = 6.7e-40
