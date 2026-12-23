@@ -1104,3 +1104,7 @@ Use the same charged inputs, positive branch and one hard heavy mass. Hold out t
 ## LAW-0427 · Certifying a named channel
 
 [Study](studies/LAW-0427/README.md) · [Detector](studies/LAW-0427/lab.md). Illustrative false positives .01–.03, true positives .90–.96 and .005 residual allowance. Requires independent readout calibration and stable trials. The time scale, ports, sign controls and retained-block rule are supplied. No data score.
+
+## LAW-0428 · Equilibrated allocation and monitored repair
+
+[Plan](studies/LAW-0428/gate.md) · [Fermions](studies/LAW-0428/matter-plan.md). Supplied eligible cycle, one active outgoing link, hopping J, staggered energies ±m, switch measure, filling and thermal ensemble. Independent dynamic test requires flip bound g and registered parity hazard κ. No hardware data. No origin parameters fitted.

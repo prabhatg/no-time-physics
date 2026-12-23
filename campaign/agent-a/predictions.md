@@ -928,3 +928,7 @@ The shared exchange with CP predicts real quark mixing and fails. At the specifi
 ## LAW-0427 · Can the channel be identified?
 
 [Occupation](studies/LAW-0427/occupation.md) · [Bypass](studies/LAW-0427/deletion.md). Equal scalar coupling budgets allow peaks .64255009 and .546875. In another pair two flips give .862889 versus .007254. At action 2, a 1% cap with an empty start limits sector-preserving success to .73774237, or .73259194 with exact return. Matched origins tie.
+
+## LAW-0428 · Can matter drive a distant change after a cut?
+
+[Fermion law](studies/LAW-0428/matter.md) · [Monitoring](studies/LAW-0428/bound.md). At 12 switches, m = 0 and βJ = 20, agreement at offset five changes from .999429 for 12 fermions to .017200 for six. One hole flips the first pair energy sign. Independently, with κ/g ≥ 1 and a pinned seed, complete silent reversal has probability ≤ .018264 under the single-flip assumptions. Matched spacetime origins tie.
