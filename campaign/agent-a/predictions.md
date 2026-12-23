@@ -924,3 +924,7 @@ The shared exchange with CP predicts real quark mixing and fails. At the specifi
 ## LAW-0426 · How much interaction can a first bit require?
 
 [Study](studies/LAW-0426/README.md) · [Peak](studies/LAW-0426/peak.md). First perfect-bit actions π/4, π√3/4 and π√7/4 for coherent, sector-preserving and exact-return protocols in the stated model. The last can end empty after 7/16 peak population. A 1% cap raises minimum return action to 7.9721. A true cut stays at chance. No spacetime-origin advantage.
+
+## LAW-0427 · Can the channel be identified?
+
+[Occupation](studies/LAW-0427/occupation.md) · [Bypass](studies/LAW-0427/deletion.md). Equal scalar coupling budgets allow peaks .64255009 and .546875. In another pair two flips give .862889 versus .007254. At action 2, a 1% cap with an empty start limits sector-preserving success to .73774237, or .73259194 with exact return. Matched origins tie.
