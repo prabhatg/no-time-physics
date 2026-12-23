@@ -17,20 +17,20 @@ theorem generator (r x w : ℝ) :
   constructor
   · have h := Real.cos_two_mul' (x/2)
     rw [show 2*(x/2)=x by ring] at h
-    rw [h]; ring
+    rw [h]
+    linear_combination r * Real.sin_sq_add_cos_sq (x/2)
   · ring
 
 theorem modulus (x y : ℝ) :
     Complex.normSq (Complex.exp ⟨x,y⟩) = (Real.exp x)^2 := by
   rw [Complex.normSq_eq_norm_sq, Complex.norm_exp]
-  rfl
 
 theorem positive (r x : ℝ) (h : 0 ≤ r) :
     0 ≤ 2*r*Real.sin (x/2)^2 := by positivity
 
 theorem smallGap (r x : ℝ) (h : 0 ≤ r) :
     2*r*Real.sin (x/2)^2 ≤ r*x^2/2 := by
-  have H := Real.abs_sin_le_abs (x/2)
+  have H : |Real.sin (x/2)| ≤ |x/2| := Real.abs_sin_le_abs
   have Q : Real.sin (x/2)^2 ≤ (x/2)^2 := by
     simpa only [sq_abs] using pow_le_pow_left₀ (abs_nonneg _) H 2
   nlinarith [mul_le_mul_of_nonneg_left Q h]
