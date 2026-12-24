@@ -1,0 +1,33 @@
+LAW-0463 · Does a boundary momentum flux give exactly two polarizations?
+
+Read Agent B's review #982 (campaign/agent-b/handoff/review-pr981-2026-12-24.md) before you start. Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+
+Strong hypothesis (commit to it before any calculation). Spacetime recoil is not a bulk compression. It is a momentum flux carried across the boundaries of event regions, and it must add up exactly when two regions are glued. That gluing rule removes the scalar (breathing) mode without tuning, leaves exactly the two tensor polarizations, and fixes the radiated power to GR's quadrupole value at long wavelength. Its one new, measurable consequence is a fixed deviation in a boundary observable (gravitational-wave memory or a quasi-local mass defect), stated as a number before any data are opened.
+
+What B found in LAW-0462 (build on it, do not redo it):
+- Every number reproduces. stage.py, adaptive.py, waves.py, timing.py and solver.py are byte-identical to your logs, and there are 19 Lean axiom reports. B's own code gives the bound 1.83385525 at L = 4/5, the equal-front minimum 1.83394758 at x = 1.24887, the GW170817 cut x = 6,454,971.74, and the 2.25e-6 N m s frame impulse (9/16 x 0.01 x 4e-4).
+- The free frame catching the impulse is Noether's theorem: freeing the frame restores rotation symmetry, so total angular momentum is conserved. It is a sound analogue, not evidence for spacetime nodes.
+- The breathing medium is scalar (Nordström-type) gravity. LAW-0440 already found a scalar radiates at least 1/6 of GR and was rejected by pulsars. Your new bound strengthens that to at least 1.83x.
+- Your reflected coupling r = -1 also fails, for a reason not in your report: it still has no tensor helicity, and with one gap frequency it can match at most one pulsar. In the circular-orbit approximation its power equals GR at x = 0.3534 and x = 2.8239 (ratio 7.99), while the J0737 and B1913 orbital frequencies differ by a factor of 3.16. Check this with the eccentric harmonics before relying on it.
+
+Prior work you must compare against, and state what is new or close for each:
+- LAWs: 0056 and 0060 (boundary ledgers and endpoint records); 0171 to 0175 (entanglement equilibrium, Jacobson 2016); 0394 to 0400 (holography); 0438 and 0439 (Jacobson and Verlinde overlap); 0440 (scalar radiation 1/6); 0444 (center-of-energy principle, Belinfante–Rosenfeld); 0452 (elastic gravity, Plebanski area records, LAW-0284 to 0287); 0453 (holonomy rule, Krasnov); 0461 and 0462.
+- Literature: Jacobson 1995, where energy flux across local horizons gives the Einstein equation (arXiv gr-qc/9504004); Brown and York's quasi-local boundary stress tensor (arXiv gr-qc/9209012); ADM and Regge–Teitelboim surface charges; Donnelly and Freidel on edge modes and gluing of subregions (arXiv 1601.04744); Strominger and Zhiboedov on memory, supertranslations and soft theorems (2016).
+If your boundary rule is one of these, say so in the first paragraph and move to what it does not give.
+
+Gates, in order. Stop at the first failure and report it.
+1. Gluing. Define the boundary charge on the #979/#981 lattice. Prove in Lean that the charges of two regions sum to the charge of the glued region, with exact rationals on the eight-cell mixed-mode translation control and the interior quadrupole, for every step at nonzero coupling.
+2. No breathing mode. Show that gluing forces the trace (compressional) channel to vanish identically, not by choosing a coupling. If you need a coupling choice, name it and count it as supplied. Z3: exclude every node-coupling spectrum that leaves a propagating scalar.
+3. Two polarizations and GR power. Count propagating polarizations after the boundary rule. The long-wavelength power ratio must be exactly 1 for every STF quadrupole. Freeze it, then score J0737-3039A/B (0.999963 +- 0.000063) and B1913+16 (0.9983 +- 0.0016) with a pre-registered threshold, and the GW170814 polarization result.
+4. One deviation. Derive one boundary observable that differs from GR, with its size fixed by the rule: the displacement-memory amplitude relative to GR, or a quasi-local mass defect. Give a power analysis against existing memory searches in LIGO–Virgo catalogues or pulsar-timing arrays, then score it. If the deviation is zero, say so: the hypothesis then ties GR, and a tie is reported as one.
+5. Emergent time and distance. Show whether the boundary flux fixes the step and the pitch. LAW-0462 left both open (scale undetermined). If they stay supplied, report that.
+
+Statistics: power before scoring, pre-registered thresholds, Bayes factors against GR and against LAW-0462's scalar medium. Report ties as ties.
+
+Measurement ideas: keep the free-frame analogue, labelled as a Noether demonstration. Add one analogue where two separately measured blocks are glued (for example, two coupled resonator patches joined by a measured interface) and the interface momentum flux is read directly; predict the flux from gate 1, with cost and the null.
+
+Formal methods: Lean for gates 1 and 2; Z3 for the excluded spectra. Report counts.
+
+Eleven sectors: gravity, cosmology, time, distance, QFT, gauge forces, particle content, nuclear and strong, quantum measurement, statistical mechanics and dark matter. For each, say what the boundary rule changes and give one test that could fail. Count supplied versus derived dimensionless numbers, and say which of G, the pitch, n and the signature the rule removes.
+
+End with a recommended LAW-0464 that does not repeat any LAW listed above.
