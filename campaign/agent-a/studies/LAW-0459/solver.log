@@ -1,0 +1,29 @@
+edge unsat
+cost unsat
+shift unsat
+pin sat
+witness a=1 h=1 x=1
+same-stiffness sat
+witness k=1 v=1 x=101/100 y=101/100
+axial-triple unsat
+triad-transverse unsat
+WW-premises unsat
+WW-no-local-stress sat
+witness energy=True lor=True spin=True stress=False
+WW-no-guarantee sat
+witness energy=True lor=False spin=False stress=True
+derivative unsat
+positive-virial unsat
+tangential unsat
+inertia unsat
+slope unsat
+different-effective unsat
+improvement sat
+witness d=-4 m=1 q=1 u=1
+forward unsat
+cusp unsat
+orientation unsat
+radiation unsat
+loss sat
+witness p=3 r=1 u=24 w=1
+margin unsat
