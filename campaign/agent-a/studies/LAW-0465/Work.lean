@@ -38,10 +38,13 @@ theorem chargeMassRadius (m v R Q M : ℝ) (q : Q=4*Real.pi*m*v^2*R^3/3)
     (e : M=m*Q) : 3*M=4*Real.pi*m^2*v^2*R^3 := by rw [e,q];ring
 theorem physical (v m q e Q M : ℝ) (a : m≠0) (h : Q=v^2*q/m^2) (g : M=v^2*e/m) :
     M*q=Q*m*e := by rw [g,h];field_simp <;> ring
-theorem belowFree (e q m : ℝ) (u : 0<q) (h : 0<m) (a : 2*m^2=3)
-    (r : 2*e^2<3*q^2) : e/q<m := by
+theorem belowFree (e q m : ℝ) (u : 0<q) (h : 0 < m) (a : 2*m^2=3)
+    (r : 2*e^2<3*q^2) : e/q < m := by
   apply (div_lt_iff₀ u).mpr
-  have g : e^2 < (m*q)^2 := by rw [mul_pow]; nlinarith [congrArg (fun t : ℝ => t*q^2) a]
+  have g : e^2 < (m*q)^2 := by
+    rw [mul_pow]
+    have s : 2*m^2*q^2=3*q^2 := by rw [a]
+    linarith
   nlinarith [mul_pos h u]
 theorem dilation (G V T : ℝ) (h : G+3*(V-T)=0) :
     G+V+T-2*T=2*G/3 := by linarith
@@ -49,7 +52,7 @@ theorem falling (e q w G : ℝ) (g : 0<G) (h : e-w*q=2*G/3) :
     w*q-e<0 := by linarith
 theorem energyBudget (e q u rad : ℝ) (cost : u*q<e) (r : 0≤rad) :
     e+rad≠u*q := by linarith
-theorem fission (e f q r u : ℝ) (a : u*q<e) (b : u*r<f) : u*(q+r)<e+f := by
+theorem fission (e f q r u : ℝ) (a : u*q<e) (b : u*r < f) : u*(q+r)<e+f := by
   linarith
 theorem expansion (x : ℝ) : 4*W x+2*x*(-2+3*x)=4*W x-B x := by unfold B;ring
 theorem onset : -12*(2/3)*W (2/3)/(4*W (2/3)-B (2/3)) = -2 := by
@@ -64,8 +67,8 @@ theorem optimum (b : ℝ) : 256*(b/4)*(b-b/4)^3=27*b^4 := by ring
 theorem cellRatio (x y : ℝ) (a : x^2=2*y^2) : (x^3)^2=8*(y^3)^2 := by
   linear_combination (x^4+2*x^2*y^2+4*y^4)*a
 theorem sameYield (x y c : ℝ) (h : x=y) : c*x=c*y := by rw [h]
-theorem abundance (m f a b : ℝ) (p : 0<m) (q : 0<f) (h : a<b) :
-    m*f*a<m*f*b := mul_lt_mul_of_pos_left h (mul_pos p q)
+theorem abundance (m f a b : ℝ) (p : 0 < m) (q : 0 < f) (h : a<b) :
+    m*f*a < m*f*b := mul_lt_mul_of_pos_left h (mul_pos p q)
 end L465
 #print axioms L465.frequency
 #print axioms L465.restoring
