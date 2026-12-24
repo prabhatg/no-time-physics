@@ -65,6 +65,7 @@ theorem clusterParity (n : ℕ) : (-1:ℤ)^(n*n) = (-1:ℤ)^n := by
       rw [h, pow_add, pow_mul]
       norm_num
     rw [hn]
+    exact hn
 
 theorem moveParity (a b : ℕ) :
     (-1:ℤ)^(a+b) = (-1:ℤ)^a * (-1:ℤ)^b := pow_add _ _ _
@@ -111,3 +112,25 @@ end L482
 #print axioms L482.rival
 #print axioms L482.singlet
 #print axioms L482.determinant
+
+namespace L482
+
+-- An occupation ceiling at k supplies a line for the two descendant paths.
+-- No spatial group is used. The representation-theory step giving the
+-- scalar identities is derived in model.md.
+theorem onlyOne (k : ℕ) (hk : 1 ≤ k)
+    (paths : 1 < k → ∃ x y u v : ℝ,
+      x*x+y*y=2*((k:ℝ)-1) ∧ u*u+v*v=(k:ℝ) ∧
+      x*u+y*v=(k:ℝ)-1 ∧ x*v-y*u=0) : k = 1 := by
+  by_contra h
+  have h2 : 1 < k := by omega
+  obtain ⟨x,y,u,v,a,b,c,d⟩ := paths h2
+  exact impossible k x y u v (by exact_mod_cast h2) a b c d
+
+theorem turnAndExchange (n : ℕ) (r : ℂ × ℂ) (h : ℂ) (hh : h*h=1) :
+    X (Z (X (Z r))) = (h*(-1)*h) • r ∧
+    (-1:ℤ)^(n*n) = (-1:ℤ)^n := ⟨equalWords r h hh, clusterParity n⟩
+
+end L482
+#print axioms L482.onlyOne
+#print axioms L482.turnAndExchange
