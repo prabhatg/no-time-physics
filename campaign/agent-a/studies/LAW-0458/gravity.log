@@ -1,0 +1,54 @@
+wall R MIT x R charge energy D gA node_fm 0.37177714076495905 2.0427869427384877 1.7184651800146094 1.252703423603803 1.2727599093583648 -1.1451979511579302 1.0883159237440927 1.2958692067428823
+wall Q2 A J D 0 1.0 0.5 0
+wall Q2 A J D 0.1 0.942516490479049 0.48247500258552684 0
+wall Q2 A J D 0.5 0.7422957068560597 0.41670131878247973 0
+wall Q2 A J D 1.0 0.5452439146245736 0.34359439689312765 0
+wall Q2 A J D 2.0 0.27227321728780535 0.22410405949543893 0
+charge data sigma wall bag lnLwall/peak lnLbag/peak lnBF 0.84075 0.00064 0.3717771 1.2527034 -268476.0042713 -207160.1845934 -61315.819678
+axial data sigma wall bag lnLwall/peak lnLbag/peak lnBF 1.2754 0.0013 0.3333333 1.0883159 -262570.8888889 -10355.1631919 -252215.725697
+gap10percent data sigma wall bag lnLwall/peak lnLbag/peak lnBF 293.72791 29.372791 436.2130757 0.0 -11.76573 -50.0 38.23427
+gapRelax data sigma wall bag lnLwall/peak lnLbag/peak lnBF 293.72791 29.372791 352.1841121 0.0 -1.9803446 -50.0 48.0196554
+dipole data sigma wall bag lnLwall/peak lnLbag/peak lnBF -3.87 0.97 0.0 -1.145198 -7.958816 -3.9454491 -4.0133669
+z data sigma wall bag lnLwall/peak lnLbag/peak lnBF -3.35 0.58 0.0 -1.145198 -16.6802913 -7.2252558 -9.4550356
+dispersion data sigma wall bag lnLwall/peak lnLbag/peak lnBF -3.38 0.35 0.0 -1.145198 -46.6302041 -20.385062 -26.2451421
+dispTrace data sigma wall bag lnLwall/peak lnLbag/peak lnBF 0.97 0.03 0.3717771 1.3311174 -198.8169941 -72.4476555 -126.3693385
+latticeDg data sigma wall bag lnLwall/peak lnLbag/peak lnBF -2.57 0.84 0.0 -0.572599 -4.680343 -2.8271052 -1.8532378
+latticeDq data sigma wall bag lnLwall/peak lnLbag/peak lnBF -1.3 0.49 0.0 -0.572599 -3.5193669 -1.1018581 -2.4175088
+BEGd1 data sigma wall bag lnLwall/peak lnLbag/peak lnBF -2.04 0.358469 0.0 -0.7157487 -16.1929961 -6.8235076 -9.3694885
+holoRM data sigma wall bag lnLwall/peak lnLbag/peak lnBF 0.755 0.035 0.3717771 1.2727599 -59.9427591 -109.4184995 49.4757404
+holomA data sigma wall bag lnLwall/peak lnLbag/peak lnBF 1.575 0.059 2.251853 0.6737636 -65.8043673 -116.6657713 50.861404
+holoCg data sigma wall bag lnLwall/peak lnLbag/peak lnBF -0.45 0.132 0.0 -0.1431497 -5.8109504 -2.7019364 -3.109014
+GPDRM data sigma wall bag lnLwall/peak lnLbag/peak lnBF 0.472 0.042 0.3717771 1.2727599 -2.8471149 -181.7506895 178.9035745
+GPDmA data sigma wall bag lnLwall/peak lnLbag/peak lnBF 2.71 0.19 2.251853 0.6737636 -2.9071836 -57.4274071 54.5202235
+GPDCg data sigma wall bag lnLwall/peak lnLbag/peak lnBF -0.2 0.11 0.0 -0.1431497 -1.6528926 -0.1335517 -1.5193408
+tension GeV^3 0.004206844930920957
+Fisher logR logsigma independent 1pct 10000.0 0.0 0.0 400.00000000000006
+Ward range R upper95 lnLR lnBFflex 0 45.0 50.5146 0.699 -1.479391 -0.841462
+Ward range R upper95 lnLR lnBFflex 0 50.0 56.1273 0.494 -5.384726 -1.236454
+Ward range R upper95 lnLR lnBFflex 0 56.0 62.8626 0.35 -13.487276 -1.631602
+Ward range R upper95 lnLR lnBFflex 0 63.0 70.7204 0.251 -28.19102 -2.019429
+Ward range R upper95 lnLR lnBFflex 0 71.0 79.7007 0.183 -52.559743 -2.390779
+Ward range R upper95 lnLR lnBFflex 0 79.0 88.6811 0.14 -85.168448 -2.699299
+Ward range R upper95 lnLR lnBFflex 0 89.0 99.9066 0.106 -135.551206 -3.016387
+Ward range R upper95 lnLR lnBFflex 0 100.0 112.2546 0.0813 -202.992699 -3.295001
+Ward range R upper95 lnLR lnBFflex 0 110.0 123.48 0.0666 -270.524931 -3.49653
+Ward range R upper95 lnLR lnBFflex 0 130.0 145.9309 0.048 -421.319581 -3.792837
+Ward range R upper95 lnLR lnBFflex 0 140.0 157.1564 0.042 -499.259514 -3.899307
+Ward range R upper95 lnLR lnBFflex 0 160.0 179.6073 0.0336 -654.60797 -4.054744
+Ward range R upper95 lnLR lnBFflex 0 180.0 202.0582 0.0282 -806.981263 -4.158498
+Ward range R upper95 lnLR lnBFflex 1 45.0 37.9902 0.699 0.342972 0.037774
+Ward range R upper95 lnLR lnBFflex 1 50.0 42.2114 0.494 0.421912 0.048543
+Ward range R upper95 lnLR lnBFflex 1 56.0 47.2767 0.35 0.499667 0.047323
+Ward range R upper95 lnLR lnBFflex 1 63.0 53.1863 0.251 0.537765 0.002436
+Ward range R upper95 lnLR lnBFflex 1 71.0 59.9401 0.183 0.499786 -0.11695
+Ward range R upper95 lnLR lnBFflex 1 79.0 66.6939 0.14 0.371542 -0.293474
+Ward range R upper95 lnLR lnBFflex 1 89.0 75.1362 0.106 0.08002 -0.548023
+Ward range R upper95 lnLR lnBFflex 1 100.0 84.4227 0.0813 -0.382728 -0.810815
+Ward range R upper95 lnLR lnBFflex 1 110.0 92.865 0.0666 -0.910581 -1.010204
+Ward range R upper95 lnLR lnBFflex 1 130.0 109.7495 0.048 -2.179046 -1.306208
+Ward range R upper95 lnLR lnBFflex 1 140.0 118.1918 0.042 -2.872542 -1.412675
+Ward range R upper95 lnLR lnBFflex 1 160.0 135.0764 0.0336 -4.297997 -1.568111
+Ward range R upper95 lnLR lnBFflex 1 180.0 151.9609 0.0282 -5.720197 -1.671866
+tidal rate bound_eV 3.1e-06 4.473160199056329e-45
+tidal rate bound_eV 1000000000.0 1.4429549029213965e-30
+MICROSCOPE eta=1e-15 logLR -0.26525198938992045
