@@ -73,7 +73,11 @@ theorem noFilter (q v : ℚ) (h : q*v=1) : q≠0 := by
 theorem angle (a b : ℚ) : (2*a+b)-(a+b)=a := by ring
 theorem ratio : ((2/3+2/5)/((2+6*(2/3)+2/5)/4):ℚ)=2/3 := by norm_num
 theorem scale (a t r : ℚ) (h : a≠0) (u : t≠0) : (a*r)/(a*t)=r/t := by
-  field_simp
+  field_simp <;> ring
+theorem linkProduct (x y l r u v : ℚ) :
+    (x*v+y*r)/2-(x*u+y*l)/2=x*((v-u)/2)+y*((r-l)/2) := by ring
+theorem localFlux (a b x y : ℚ) :
+    (a*b+b*a)/2-(x*y+y*x)/2=a*b-x*y := by ring
 end L463
 #print axioms L463.glue
 #print axioms L463.face8
@@ -100,3 +104,5 @@ end L463
 #print axioms L463.angle
 #print axioms L463.ratio
 #print axioms L463.scale
+#print axioms L463.linkProduct
+#print axioms L463.localFlux
