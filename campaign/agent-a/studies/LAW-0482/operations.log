@@ -1,0 +1,26 @@
+33 angles; commutator and full turn -1, two turns +1
+K 1 exterior occupied-pair swap -1
+K 2 det 3 normalized overlap 0.5000000
+K 3 det 8 normalized overlap 0.5773503
+K 4 det 15 normalized overlap 0.6123724
+K 5 det 24 normalized overlap 0.6324555
+K 6 det 35 normalized overlap 0.6454972
+K 7 det 48 normalized overlap 0.6546537
+K 8 det 63 normalized overlap 0.6614378
+U(3) lift composition and unitarity every sector: pass
+exterior
+middle occupied 0 commutator/direct 1
+middle occupied 1 commutator/direct 1
+polarized raw sign -1
+singlet raw sign 1
+one endpoint commutator -1
+commuting sites
+middle occupied 0 commutator/direct 1
+middle occupied 1 commutator/direct -1
+polarized raw sign 1
+singlet raw sign -1
+one endpoint commutator -1
+p 0.658771 launches 51 threshold 26 size 0.0096481 power 0.9903519
+filling 1/3 winding 0.3333333 exchange 0.1666667 cycles
+filling 2/5 winding -0.4000000 exchange 0.3000000 cycles
+filling 3/7 winding -0.2857143 exchange 0.3571429 cycles
