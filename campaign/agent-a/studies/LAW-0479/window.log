@@ -1,0 +1,32 @@
+stable anchor with zero eigenvalue unsat
+fixed mass lighter than matched 0478 unsat
+fixed mass lighter than nominal KSVZ proton comparison unsat
+necessary conditional floor violated unsat
+tiny mass with finite spin projection sat
+nonzero area mismatch unsat
+break area with additional curvature sat
+diagonal calibration hides sign sat
+mixed violates strict log concavity unsat
+positive mixture can be strictly concave in log unsat
+fixed SN old HESS joint unsat
+fixed SN only sat
+SN tenfold unsat
+mass subwindow if anchor free sat
+mass subwindow if anchor frozen unsat
+HB and RGB unit coefficients unsat
+HB and RGB suppressed electron coefficient sat
+k 0.00000000 sign -1 anchor 1.00 kinetic 0.00 scalar 1.0008046 spin 1.0008046 relative error 0
+k 0.00000000 sign -1 anchor 0.25 kinetic 0.00 scalar 4.7696392 spin 4.7696392 relative error 0
+k 0.00000000 sign -1 anchor 4.00 kinetic 0.00 scalar 0.077590672 spin 0.077590672 relative error 0
+k 0.00000000 sign 1 anchor 1.00 kinetic 0.00 scalar 1.0008046 spin 0.86523439 relative error -0.13546125
+k 0.00000000 sign -1 anchor 1.00 kinetic 0.10 scalar 1.0268886 spin 1.0767416 relative error 0.048547585
+k 0.00628319 sign -1 anchor 1.00 kinetic 0.00 scalar 0.93358152 spin 0.93358152 relative error 0
+k 0.00628319 sign -1 anchor 0.25 kinetic 0.00 scalar 4.1694972 spin 4.1694972 relative error 0
+k 0.00628319 sign -1 anchor 4.00 kinetic 0.00 scalar 0.074305775 spin 0.074305775 relative error 0
+k 0.00628319 sign 1 anchor 1.00 kinetic 0.00 scalar 0.93358152 spin 0.80099415 relative error -0.14202013
+k 0.00628319 sign -1 anchor 1.00 kinetic 0.10 scalar 0.9540286 spin 1.0010419 relative error 0.04927872
+subintervals 4 residual -0.031405938 scalar 2.7857607e-12 norms 0.58723814 1.3931017
+subintervals 8 residual -0.0022132357 scalar 2.7075534e-12 norms 0.44485209 1.2126791
+subintervals 16 residual -0.00014590355 scalar 2.7005596e-12 norms 0.3149636 0.90407605
+subintervals 32 residual -9.2583558e-06 scalar 2.7000777e-12 norms 0.22271763 0.65039055
+subintervals 64 residual -5.8091539e-07 scalar 2.7000468e-12 norms 0.1574852 0.46294359
