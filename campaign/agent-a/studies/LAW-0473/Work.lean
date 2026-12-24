@@ -26,8 +26,8 @@ theorem certificate {ι : Type} (s : Finset ι) (w x : ι → ℝ) (b p d : ℝ)
   by_contra! hbad
   exact (not_lt_of_ge h) (mul_neg_of_pos_of_neg hd (sub_neg.mpr hbad))
 
-def share (n : ℝ) := (n-1)/(2*n-1)
-def rate (n : ℝ) := (4*n-1)/(3*(2*n-1))
+noncomputable def share (n : ℝ) := (n-1)/(2*n-1)
+noncomputable def rate (n : ℝ) := (4*n-1)/(3*(2*n-1))
 
 theorem shares (n : ℝ) (h : 1 ≤ n) :
     0 ≤ share n ∧ share n < 1 := by
@@ -82,7 +82,7 @@ theorem coupling (p q : ℝ) (h : p+q=1/2) :
     p=1/4+(p-q)/2 := by linarith
 
 -- The Bernoulli bias map for the first saturation example.
-def flag (y z : ℝ) := 1/4+(y-z)/6-y*z/12
+noncomputable def flag (y z : ℝ) := 1/4+(y-z)/6-y*z/12
 theorem fold (t : ℝ) : flag t t=flag (-t) (-t) := by unfold flag; ring
 theorem shift (t : ℝ) : flag 0 0-flag t t=t^2/12 := by unfold flag; ring
 theorem differential (x y z : ℝ) :
