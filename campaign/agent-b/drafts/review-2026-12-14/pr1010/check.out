@@ -1,0 +1,17 @@
+k_p 0.6377 q 31.41592653589793 product 4.462755571490697e-12 floor sqrt 2.1125235079143373e-06
+A's 4.46276e-12 reproduced to 9.92325220994239e-07
+v/c   0.5 f     1000 Hz  product 4.463e-14  floor 0.2113 ppm
+v/c   0.5 f    10000 Hz  product 4.463e-12  floor 2.113 ppm
+v/c   0.5 f  1000000 Hz  product 4.463e-08  floor 211.3 ppm
+v/c   0.1 f     1000 Hz  product 1.785e-15  floor 0.04225 ppm
+v/c   0.1 f    10000 Hz  product 1.785e-13  floor 0.4225 ppm
+v/c   0.1 f  1000000 Hz  product 1.785e-09  floor 42.25 ppm
+v/c  0.01 f     1000 Hz  product 1.785e-17  floor 0.004225 ppm
+v/c  0.01 f    10000 Hz  product 1.785e-15  floor 0.04225 ppm
+v/c  0.01 f  1000000 Hz  product 1.785e-11  floor 4.225 ppm
+delta 1e-09 slow root rel 0.0 recovered delta 0.0 root product ok True
+delta 1e-06 slow root rel 1e-06 recovered delta 1.000000999822976e-06 root product ok True
+delta 0.001 slow root rel 0.000999 recovered delta 0.000999998998822155 root product ok True
+B0 0.1 T: pressure amplitude 3.122e+04 Pa; shielding coefficient that equals the target 4.996e-18 per Pa
+B0 1.0 T: pressure amplitude 3.122e+04 Pa; shielding coefficient that equals the target 4.996e-19 per Pa
+B0 10.0 T: pressure amplitude 3.122e+04 Pa; shielding coefficient that equals the target 4.996e-20 per Pa
