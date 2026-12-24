@@ -1,0 +1,11 @@
+# LAW-0473 · Frozen protocol
+
+Parent #1002, latest review #1001 at intake. Reviewed the previous campaign, grouped process work, causal-set reconstructions and information geometry before formulating this test. No data unblinded.
+
+**Hypothesis.** Three freely coupled copies of the masked junction suffice to remove the violation of the three-setting inequality, even with arbitrary hidden correlations. Stronger physical conjecture to test separately: the same response fixes an intrinsic three-dimensional geometry and a measure of time distinguishable from a fixed-metric controller.
+
+Keep LAW-0472 binary settings and references, three labs, one or zero flags per slot, the full matched one- and two-site open law, independent uniform open references, the reference mask, identical single-use marginals and no own-setting dependence of each marginal flag at fixed logical inputs. Permit every joint stochastic local response at the three slots. Optimize the mean success on 100,010,001, with respective targets B,C,A. Causal benchmark 2/3. Above 2/3 requires an exact table. A ceiling for one statistic does not prove causality of the entire table.
+
+Test removing two slots jointly while preserving one, then require removal of any one to preserve the entire remaining pair as well. Retain the private-reference and fixed-reference distinctions. Controls are LAW-0472's two-use 7/10 and 2/3 under prior references, plus uniform noise. Use slot permutations, cyclic laboratory permutations and exact parity tests. Seek primal and dual certificates. No rounding of a near-tie into a discovery. Any additional inequalities, noise directions or changes of termination scope are exploratory.
+
+Geometry. Compare the categorical Fisher metric and the simplicial complexes built by thresholding all pairs of setting-conditioned response distributions. Independently vary the three setting biases in the logical mixture. Test rank and uniform shifts at the unbiased preparation and away from it. Reject identification of three physical axes if a lower-dimensional fixed metric or hidden controller realizes the same statistics with the same parameters. Require a separate prediction of duration. No credit for conditional probability geometry alone. The manuscript stays on hold.
