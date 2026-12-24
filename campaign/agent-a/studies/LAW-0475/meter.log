@@ -1,0 +1,16 @@
+N 2 variance in gap squared 20/3
+swaps 0 pV pE pairV pairE VgivenPair 5/6 2/3 0 1/4 0
+swaps 1 pV pE pairV pairE VgivenPair 3/4 5/6 1/8 0 1
+N 3 variance in gap squared 63/5
+swaps 0 pV pE pairV pairE VgivenPair 7/9 2/3 0 1/4 0
+swaps 2 pV pE pairV pairE VgivenPair 19/27 7/9 1/6 0 1
+N 4 variance in gap squared 144/7
+swaps 0 pV pE pairV pairE VgivenPair 3/4 2/3 0 1/4 0
+swaps 3 pV pE pairV pairE VgivenPair 11/16 3/4 3/16 0 1
+N 5 variance in gap squared 275/9
+swaps 0 pV pE pairV pairE VgivenPair 11/15 2/3 0 1/4 0
+swaps 4 pV pE pairV pairE VgivenPair 17/25 11/15 1/5 0 1
+all permutations by overlap count and three deficits checked at N=2..32
+P(V|00) 0 observed 1/100 P(<=1/12) 0.9938254622
+P(V|00) 3/5 observed 299/500 P(<=1/12) 0.0003357694543
+P(V|00) 1 observed 99/100 P(<=1/12) 1.189e-21
