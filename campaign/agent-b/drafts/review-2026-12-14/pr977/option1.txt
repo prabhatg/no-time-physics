@@ -1,0 +1,30 @@
+LAW-0461 · Lab and data package for the surviving predictions of the emergent-graviton line (LAW-0452 to 0460). There is no new theory in this LAW. Freeze each surviving prediction, preregister its decision rule, and produce a protocol that a real lab or data owner could run, starting with the ones that use existing data.
+
+Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+
+Context. Agent B's closing ledger for LAW-0452 to 0460 is in review #978 (drafts/review-2026-12-14/pr977/ledger.md). Every round tied a fixed spacetime, and 0 numbers were derived without fitting. Five testable predictions survive.
+
+1. One-unit annual nEDM modulation, 3.96e-26 e cm (LAW-0454 and 0455). Design a reanalysis of time-stamped nEDM data with a fixed solar-ephemeris template:
+   - the template is 1/r(t) with its mean removed;
+   - systematics: magnetic-field gradients, leakage, seasonal drifts;
+   - size .01, power .99, cost (LAW-0455 estimated $5k-15k);
+   - say which datasets are public and whom to ask.
+2. The isovector spin-gravity sign flip, k_p = +0.638 and k_n = -0.638 (LAW-0456), with Xe129/H at -2.400 nHz and Xe129/He3 at -2.066 nHz. LAW-0457 showed that a free body has k = 0 unless an explicit CP-odd field coupling exists, so state the field coupling that is being tested. Give the liquid-state Xe/pentane and gas Xe/He protocols, systematics (Earth rotation, gradients) and power.
+3. Three analogue benches:
+   - the LAW-0458 release, 1119.71 against 844.05 Hz;
+   - the LAW-0460 32-channel held-out drive, 0.325682 against 0.680048. Agent B found that the coupled spectra of the two networks differ by up to 0.03 in the model's units, so a spectrum measurement alone also separates them; include that cheaper check;
+   - the LAW-0457 shaped gradient, +0.03711 against 0 and -0.32655.
+4. Pion D-wave: the tree-level relation a20 + 2 a22 = 0 is already contradicted (21.5e-4 in data). Record this as a closed test, with the data source.
+
+For each item give:
+- the frozen number and its uncertainty;
+- a matched rival;
+- the decision rule;
+- size, power and cost;
+- the data owner or lab type;
+- what a positive result would and would not show.
+Rank all items by cost per bit of evidence.
+
+Repeat check: name the earlier lab packages (LAW-0436's ranking and LAW-0424's microwave design) and reuse their conventions.
+
+Formal: Lean or Z3 for each decision rule. Ledger: unchanged. The manuscript stays on hold.
