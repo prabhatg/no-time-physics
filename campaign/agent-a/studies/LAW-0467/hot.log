@@ -1,0 +1,63 @@
+bulk x,s2,omega,ratio of Tc to v 2.186140662 3.558421985 0.8591351352 3.464101615
+N n sum coeff_without_pi 6 2 53/240 477/16
+N n sum coeff_without_pi 6 3 23/72 1035/8
+N n sum coeff_without_pi 6 4 53/240 477/16
+total and pi exponent 189 -9
+classical rate 6 0.006340345875
+N n sum coeff_without_pi 7 2 11/75 99/8
+N n sum coeff_without_pi 7 3 11/40 4455/32
+N n sum coeff_without_pi 7 4 11/40 4455/32
+N n sum coeff_without_pi 7 5 11/75 99/8
+total and pi exponent 4851/16 -11
+classical rate 7 0.001030534872
+incoherent floor fraction 0.393992378
+Tc/Ts coherent real-S depth coefficient 0 0.0001761207188 0.0001145038747 3.390716988e+34
+supplied cutoff T_rate depth r 2000 69.93118307 33.11247059 0.9334867664
+supplied cutoff T_rate depth r 4000 151.0597106 0.03233639706 0.02970277028
+supplied cutoff T_rate depth r 8000 326.3070233 3.157851275e-05 2.947765832e-05
+Tc/Ts coherent real-S depth coefficient 0.25 0.000161968353 0.0001145038747 3.225601343e+34
+supplied cutoff T_rate depth r 2000 71.02379878 31.50001312 0.9334867664
+supplied cutoff T_rate depth r 4000 151.5476038 0.03076173156 0.02827849171
+supplied cutoff T_rate depth r 8000 326.5311815 3.004075348e-05 2.804222462e-05
+Tc/Ts coherent real-S depth coefficient 0.5 0.0001196087694 0.0001145038747 2.731392102e+34
+supplied cutoff T_rate depth r 2000 74.9982492 26.673751 0.9334867664
+supplied cutoff T_rate depth r 4000 153.0695728 0.02604858496 0.02400204256
+supplied cutoff T_rate depth r 8000 327.2092321 2.543807125e-05 2.374580085e-05
+Tc/Ts coherent real-S depth coefficient 0.75 5.252597577e-05 0.0001145038747 1.948737183e+34
+supplied cutoff T_rate depth r 2000 77.55622703 19.03063655 0.9334867613
+supplied cutoff T_rate depth r 4000 155.8173485 0.018584606 0.01718827043
+supplied cutoff T_rate depth r 8000 328.3582368 1.81490293e-05 1.694172494e-05
+Tc/Ts coherent real-S depth coefficient 1 0 0.0001145038747 1.335916649e+34
+supplied cutoff T_rate depth r 2000 77.55622703 13.04606103 0.9334847514
+supplied cutoff T_rate depth r 4000 160.1717493 0.01274029397 0.01181745704
+supplied cutoff T_rate depth r 8000 330.0077742 1.244169333e-05 1.161408383e-05
+Tc/Ts coherent real-S depth coefficient 1.5 0 0.0001145038747 1.335916649e+34
+supplied cutoff T_rate depth r 2000 77.55622703 13.04606103 0.9334847514
+supplied cutoff T_rate depth r 4000 167.5307166 0.01274029397 0.01181745704
+supplied cutoff T_rate depth r 8000 335.0010722 1.244169333e-05 1.161408383e-05
+inverse only extra branch R required depth; cutoff at Tc/Ts .5 and 1 0 marginal 5.26 0.244709573 3197.225801 2976.547657
+inverse only extra branch R required depth; cutoff at Tc/Ts .5 and 1 0 marginal 5.36 0.249486271 3191.05096 2970.799014
+inverse only extra branch R required depth; cutoff at Tc/Ts .5 and 1 0 marginal 5.46 0.2540701048 3185.246508 2965.395195
+inverse only extra branch R required depth; cutoff at Tc/Ts .5 and 1 0 changed 5.26 0.2803149893 3154.087758 2936.387077
+inverse only extra branch R required depth; cutoff at Tc/Ts .5 and 1 0 changed 5.36 0.2843006123 3149.637883 2932.244341
+inverse only extra branch R required depth; cutoff at Tc/Ts .5 and 1 0 changed 5.46 0.2881278573 3145.428952 2928.325918
+inverse only extra branch R required depth; cutoff at Tc/Ts .5 and 1 1 marginal 5.26 0.2388524676 3323.164745 3093.794073
+inverse only extra branch R required depth; cutoff at Tc/Ts .5 and 1 1 marginal 5.36 0.2435003545 3316.766401 3087.837354
+inverse only extra branch R required depth; cutoff at Tc/Ts .5 and 1 1 marginal 5.46 0.247960014 3310.752227 3082.238289
+inverse only extra branch R required depth; cutoff at Tc/Ts .5 and 1 1 changed 5.26 0.2734831754 3278.474301 3052.188242
+inverse only extra branch R required depth; cutoff at Tc/Ts .5 and 1 1 changed 5.36 0.2773575757 3273.865564 3047.897608
+inverse only extra branch R required depth; cutoff at Tc/Ts .5 and 1 1 changed 5.46 0.2810776113 3269.50661 3043.839517
+inferred history Ti/Ts Tc/Ts optical loss 1.1 0.5 0.3391684303
+inferred history Ti/Ts Tc/Ts optical loss 1.1 1 0.365749535
+inferred history Ti/Ts Tc/Ts optical loss 1.5 0.5 9.919348389
+inferred history Ti/Ts Tc/Ts optical loss 1.5 1 14.72448114
+inferred history Ti/Ts Tc/Ts optical loss 2 0.5 140.5829187
+inferred history Ti/Ts Tc/Ts optical loss 2 1 243.5647299
+depth endpoints 0466 corrected w mass fixed 0.2803149893 0.2881278573
+dimensionless rate shape inverse limits 0.0002906245934 0.0001145038747
+N cutoff high-s tail at Ts 6 2000 0.08341157844
+N cutoff high-s tail at Ts 6 3163 0.0006649984544
+N cutoff high-s tail at Ts 6 4000 9.596894193e-06
+N cutoff high-s tail at Ts 7 2000 0.2085017941
+N cutoff high-s tail at Ts 7 3163 0.003633557409
+N cutoff high-s tail at Ts 7 4000 8.089912191e-05
