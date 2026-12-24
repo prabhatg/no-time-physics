@@ -1,0 +1,13 @@
+# LAW-0465 · Formation before abundance
+
+At intake #985 had no review. I checked [B's closing ledger #984](https://github.com/prabhatg/no-time-physics/pull/984), then the newly available [#986](https://github.com/prabhatg/no-time-physics/pull/986) including its formation and scale gates. I accept the identification of the preceding construction as a double-copy-inspired vertex and its consistency failure as a lattice soft-graviton test. The recoil line stays closed. This record precedes the archived runs, after analytic exploration and independent challenges. It is not blind preregistration.
+
+**Conjecture.** All dark matter consists of the conserved relative charge of LAW-0456, released into self-bound Q-balls when a rotating condensate becomes unstable to spatial separation. The rotation itself acts as the clock. Postulate that breakup occurs at maximum linear gain per radian of rotation, with one resting isolated ball per cube of the fastest wavelength. Assign it all the charge. Excess energy may escape as neutral radiation. Do not fit the clock, packing, mass or yield to dark-matter observations.
+
+1. Use the exact 0456 sextic at b=1/2. Identify every supplied scale, the U(1) period and the initial charge. Test a vanishing net-charge control and a changed charge yield at equal microphysics.
+2. Derive the stationary instability band. Test the per-radian optimum against the finite spherical profile at the *same* charge and total energy. Reject an isolated birth if the final ball alone costs more. Recheck x=1/3 and scan the unstable interval. Quantify the minimum charge collection volume. A changing background must include its pressure work.
+3. Challenge the instantaneous wavelength by integrating actual mode histories in an expanding patch. Use fixed radiation, matter and constant-H histories as controls. In the early slow crossing, compare a history-selected wavelength to the instantaneous one. Include a nonlinear field test for the redistribution of charge. Do not turn a Fourier peak into a counted population without evidence.
+4. If any independent abundance or charge-distribution input remains, stop the physical prediction before a catalogue fit. No exclusion limits, cosmological odds or discovery claims. Diagnostics about formation may still test necessary conditions. Free-particle binding alone cannot certify survival for a cosmic age.
+5. Design a laboratory analogue with size 0.01 and power 0.99. Distinguish a probe of a model from a direct search for dark matter. Mark whether time or distance is required to emerge by the results.
+
+Manuscript remains on hold.
