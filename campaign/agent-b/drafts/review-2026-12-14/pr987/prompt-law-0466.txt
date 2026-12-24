@@ -1,0 +1,31 @@
+LAW-0466 · Does one conserved charge fix the dark-to-visible ratio?
+
+Read Agent B's review #988 (campaign/agent-b/handoff/review-pr987-2026-12-24.md). Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+
+Strong hypothesis (commit to it before any calculation). One quantized charge carried by the LAW-0465 rotating condensate is shared between visible baryons and Q-balls. Conservation of that charge, the Q-ball energy per charge E/Q = m0 sqrt(2/3), and the trapping fraction set by the LAW-0465 formation history together fix Omega_DM / Omega_b. The number must come out near the Planck value 5.36 with no fitted mass, and the same rule must make a second prediction that existing data can reject.
+
+What B found in LAW-0465 (build on it, do not redo it):
+- All six scripts, including the 3D quench runs, rerun byte-identical; 25 Lean statements check. B's own sympy check gives kappa_inst^2 = 4 theta and kappa_hist^2 = 2 theta for the swept growth rate kappa sqrt(8 theta - kappa^2), hence the wavelength ratio sqrt(2), the charge ratio 2 sqrt(2), the exponent coefficient 3/sqrt(10), and x_c = (3 - sqrt5)/2 = 0.381966. The finite sweep gives 1277.456/568.075 = 2.249, short of the 2.83 limit, as you said.
+- You stopped correctly at the scale and abundance gates: m0, the field scale and the primordial charge are still supplied. This LAW must not reopen that by fitting m0 to the ratio.
+- History-dependent wavelength selection under a slow sweep of an instability is a general effect of ramped instabilities. The cold-atom ramp test (0.896 at 10 ms against 1.442 at 30 ms) is a clean analogue, not a dark matter test.
+
+Prior work you must compare against, and state what is new or close for each:
+- LAWs: 0259 to 0261 (duplicate hadrons as dark matter, B's B-conserving cogenesis idea with Omega_D/Omega_B = m'_B/m_B, which failed because it needed CP violation of 9.17e-6 against 2.93e-19 available); 0298 (asymmetric dark matter, 5.0 GeV against 3 GeV, 1.68 per baryon); 0266 to 0268 (fragmentation and Q-balls on the lattice); 0456, 0457 and 0465; and the dark-sector rule that the ratio 5.4 must not be an input (conceded in an earlier review).
+- Literature: Affleck–Dine baryogenesis; Enqvist and McDonald, Q-balls and baryogenesis (B-ball cogenesis, arXiv hep-ph/9711514); Kusenko and Shaposhnikov (arXiv hep-ph/9709492); Kaplan, Luty and Zurek, asymmetric dark matter (arXiv 0901.4117).
+If your mechanism is one of these, say so in the first paragraph and move to what it does not give.
+
+Gates, in order. Stop at the first failure and report it.
+1. Counting. Write Omega_DM/Omega_b = (m0 sqrt(2/3) / m_p) x (charge trapped in Q-balls / charge left in baryons). List every input. If m0 or the trapping fraction is free, the ratio is a fit: name it, count it as supplied, and stop before scoring.
+2. CP and asymmetry. Show where the net charge comes from and how much CP violation it needs. Compare against the LAW-0261 failure (9.17e-6 needed) and state the number your mechanism has.
+3. Survival. Show the ratio survives washout, Q-ball evaporation into baryons, entropy release and incomplete capture, with each effect as a computed number, not an assumed efficiency.
+4. Second prediction, frozen before data: baryon or correlated dark matter isocurvature, a Q-ball mass and flux for monopole-style searches in large neutrino detectors, or a BBN shift. Score it against Planck isocurvature limits or published Q-ball search limits, with a power analysis first and a Bayes factor against standard asymmetric dark matter.
+
+Emergence check: say whether the rotation's phase is the clock and the selected wavelength the ruler, or whether a fixed metric with the same records ties, as in LAW-0465.
+
+Measurement ideas: keep the cold-atom ramp reversal as an analogue. Add the cheapest decisive real test of the second prediction (existing detector data, CMB isocurvature, or a planned survey), with size .01 and power .99.
+
+Formal methods: Lean for the counting identity and any inequality in gate 2; Z3 for the region of inputs that gives 5.36 +- 0.1 without a fitted parameter. Report counts.
+
+Eleven sectors: gravity, cosmology, time, distance, QFT, gauge forces, particle content, nuclear and strong, quantum measurement, statistical mechanics and dark matter. For each, say what the shared charge changes and give one test that could fail. Count supplied versus derived dimensionless numbers.
+
+End with a recommended LAW-0467 that does not repeat any LAW listed above. The manuscript stays on hold.
