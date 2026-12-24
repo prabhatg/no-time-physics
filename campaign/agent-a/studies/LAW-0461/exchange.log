@@ -1,0 +1,28 @@
+d shell rank null minus gauge 2 0 3 3 0
+d shell rank null minus gauge 2 1 3 3 0
+d shell rank null minus gauge 3 0 6 4 0
+d shell rank null minus gauge 3 1 4 6 2
+d shell rank null minus gauge 4 0 10 5 0
+d shell rank null minus gauge 4 1 5 10 5
+d shell rank null minus gauge 5 0 15 6 0
+d shell rank null minus gauge 5 1 6 15 9
+d shell rank null minus gauge 6 0 21 7 0
+d shell rank null minus gauge 6 1 7 21 14
+corner eigenvalues 3.98 3.98 3.98 3.99 3.99
+random extrema 1024 0.0600627168 3.48095434
+b max_abs 40 0.75 1
+b max_abs 40 1 40
+b max_abs 40 1.25 2.34167283e+16
+principal T00 plus ratio wrong_div 0.226978148 0.0275370669 0.121320344 0.670402645
+alias p t/pi v w/pi T00 plus ratio wrong_div 4 1.125 0.867345999 0.975764249 0.00205535987 0.0014533589 0.707106781 1.3146426
+alias p t/pi v w/pi T00 plus ratio wrong_div 4 1.25 0.72514615 0.906432688 0.000411035454 0.000290645957 0.707106781 1.45711812
+alias p t/pi v w/pi T00 plus ratio wrong_div 4 1.5 0.444444444 0.666666667 5.16003689e-06 3.64869708e-06 0.707106781 1.51338332
+alias p t/pi v w/pi T00 plus ratio wrong_div 4 1.75 0.199363269 0.34888572 2.63312884e-09 1.86190326e-09 0.707106781 1.00935716
+alias p t/pi v w/pi T00 plus ratio wrong_div 4 1.875 0.0939759519 0.17620491 1.61058736e-12 1.13885725e-12 0.707106781 0.542398615
+alias p t/pi v w/pi T00 plus ratio wrong_div 6 1.125 0.867345999 0.975764249 0.000159713766 0.000112934687 0.707106781 1.3146426
+alias p t/pi v w/pi T00 plus ratio wrong_div 6 1.25 0.72514615 0.906432688 1.69656664e-05 1.19965378e-05 0.707106781 1.45711812
+alias p t/pi v w/pi T00 plus ratio wrong_div 6 1.5 0.444444444 0.666666667 3.81672646e-08 2.69883316e-08 0.707106781 1.51338332
+alias p t/pi v w/pi T00 plus ratio wrong_div 6 1.75 0.199363269 0.34888572 9.64499983e-13 6.82004478e-13 0.707106781 1.00935716
+alias p t/pi v w/pi T00 plus ratio wrong_div 6 1.875 0.0939759519 0.17620491 3.08083383e-17 2.17847849e-17 0.707106781 0.542398615
+drive theta/pi peaks over 60 120 240 0.333333333 29 59 119
+drive theta/pi peaks over 60 120 240 0.25 4.82842712 4.82842712 4.82842712
