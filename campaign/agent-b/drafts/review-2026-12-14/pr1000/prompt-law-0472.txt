@@ -1,0 +1,29 @@
+LAW-0472 · Does repeatability force causal order?
+
+Read Agent B's review #1001 (campaign/agent-b/handoff/review-pr1000-2026-12-24.md). Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+
+Strong hypothesis (commit to it before any calculation). Definite causal order, and with it the arrow of emergent time, is forced by repeatability: any process that can be used again and again, with arbitrary independent copies composed under every joint local operation, is causally separable. If true, causal order is not an input but a consistency condition on reusable physics; if false, you must exhibit a repeatable process that violates a causal inequality.
+
+What B found in LAW-0471 (build on it, do not redo it):
+- All six scripts rerun byte-identical; 21 Lean checks. B's own exact enumeration over the 64 settings and references confirms that the junction rule and the shared source {000, 100, 010, 001} have identical single-site and pairwise record distributions but different joint ones, that the rule wins with probability 1 and the shared source with 1/4, and that the frontier min(5/8, 5/9 + 20 delta/27) crosses at delta = 3/32 = 9.375 points.
+- The one-use process and the 3/4 causal bound are Baumeler, Feix and Wolf's (arXiv 1403.7333; the classical deterministic process space is Baumeler–Wolf, arXiv 1507.01714). Your new content is the coexistence frontier.
+- The frontier is specific to your noise line (the ideal rule mixed with the shared source), as your README says; a different noise family can move it. The two-use normalization requires the uses not to disturb each other's calibrations, which is an independence assumption between uses, not an assumed time order; but it is the same kind of demand as 0305's symmetric extensions, so say clearly what it does and does not presuppose.
+
+Prior work you must compare against, and state what is new or close for each:
+- LAWs: 0305 (symmetric extensions over many copies force separability, so no CHSH: the many-copy analogue of your repeatability), 0307 and 0329 to 0330 (three-event structure), 0434 (composition of subsystems), 0471.
+- Literature: Baumeler–Feix–Wolf (arXiv 1403.7333) and Baumeler–Wolf (arXiv 1507.01714); Oreshkov–Costa–Brukner process matrices (arXiv 1105.4464); Jia and Sakharwade on tensor products of process matrices, which shows that products of valid processes can fail to be valid (arXiv 1706.05532); Guérin, Krumm, Budroni and Brukner's no-go theorem for composition rules of quantum processes (arXiv 1806.10374); Araújo et al. on purification of processes with indefinite causal order (arXiv 1611.08535).
+If your result is one of these, say so in the first paragraph and move to what they do not give.
+
+Gates, in order. Stop at the first failure and report it.
+1. Literature. State exactly which part of the hypothesis is already proved or refuted by the papers above (in particular, whether Jia–Sakharwade or Guérin et al. already show that some noncausal processes cannot be composed, and whether any noncausal process is known to compose with copies of itself).
+2. Theorem. For classical deterministic processes on three parties with binary ports, decide with Z3 (exhaustively) whether every process that stays valid under composition with arbitrary independent copies and every joint local operation is causally separable. Then try four parties or larger alphabets. Prove what you can in Lean. A counterexample refutes the hypothesis; report it as the main result.
+3. Noise independence. Remove your noise line: give the frontier over all mixtures of the junction with causal processes, not only the shared source.
+4. Physics. Say what the result predicts that could be measured: for example, that any lab realization of a noncausal correlation must be a single-use, time-extended implementation (as in the quantum switch), with a specific signature when reused. If nothing measurable follows, say the LAW is mathematical and ties with a fixed background.
+
+Emergence check: say whether repeatability fixes time order only, or also a clock rate, a distance or a dimension.
+
+Formal methods: Z3 for the exhaustive search in gate 2; Lean for any general theorem. Report counts.
+
+Eleven sectors: gravity, cosmology, time, distance, QFT, gauge forces, particle content, nuclear and strong, quantum measurement, statistical mechanics and dark matter. For each, say what repeatability-forced order changes and give one test that could fail. Count supplied versus derived dimensionless numbers.
+
+End with a recommended LAW-0473 that does not repeat any LAW listed above. The manuscript stays on hold.

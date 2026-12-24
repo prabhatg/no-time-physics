@@ -1,0 +1,5 @@
+single-site and pairwise record marginals identical: True ; full distributions equal: False
+rule wins: 1 ; shared source win prob: 1/4
+uniform configs give no flag, mixed give exactly one: True
+frontier crossing delta=(5/8-5/9)*27/20 = 3/32 = 0.09375
+score at v=5/9: (1+3v)/4 = 2/3  at v=5/8: 23/32  at 3/7: 4/7
