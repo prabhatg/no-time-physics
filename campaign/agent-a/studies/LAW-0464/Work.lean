@@ -23,7 +23,7 @@ theorem flux (x y u v : ℝ) : ((x*y+u*v)+(x*y-u*v))/2=x*y := by ring
 theorem pulse (x y z : ℝ) (q : 2*y=x+z) : (y^2-z*x)*4=(z-x)^2 := by
   linear_combination (2*y+x+z)*q
 theorem quotient (k w x : ℝ) (h : w ≠ 0) (p : w*x=k) :
-    w*k/(w*w)=x := by rw [←p]; field_simp
+    w*k/(w*w)=x := by rw [←p]; field_simp <;> ring
 theorem doubleGauge (a b u v : ℝ) (p : u= -b) (q : v=a) :
     (u*v+v*u)/4= -a*b/2 := by rw [p,q]; ring
 theorem offshell (r : ℝ) (h : r^2=3) (p : 0<r) :
@@ -51,7 +51,7 @@ theorem collision (x : ℝ) : Real.sin (3*x)-3*Real.sin x= -4*Real.sin x^3 := by
 theorem spatialMismatch : (1:ℚ)-1/2-2*(1/2)= -1/2 := by norm_num
 theorem timeMismatch (x y : ℝ) (a : 0<x) (b : y<1) : 4*x*(y-1)<0 :=
   mul_neg_of_pos_of_neg (by positivity) (by linarith)
-theorem softPole (d m : ℝ) (h : d ≠ 0) : d*m/(2*d)=m/2 := by field_simp
+theorem softPole (d m : ℝ) (h : d ≠ 0) : d*m/(2*d)=m/2 := by field_simp <;> ring
 theorem hardPole (t x u y : ℝ) (a : 0<t) (b : 0<x) (c : 0<u) (d : 0<y) :
     0 < (t*u+x*y)^2-(t^2-x^2)*(u^2-y^2)/2 := by
   have id : (t*u+x*y)^2-(t^2-x^2)*(u^2-y^2)/2 =
@@ -67,7 +67,7 @@ theorem residual (a b d n : ℝ) (h : a<b) (p : 0<d) (q : 0<n) :
     d*(a-b)*n<0 := mul_neg_of_neg_of_pos (mul_neg_of_pos_of_neg p (by linarith)) q
 theorem contact (a b c : ℝ) : a*(b+0*c)=a*b := by ring
 theorem ratio (a b t : ℝ) (x : b≠0) (y : t≠0) :
-    (a*t)/(b*t)=a/b := by field_simp
+    (a*t)/(b*t)=a/b := by field_simp <;> ring
 end L464
 #print axioms L464.sineDiff
 #print axioms L464.leg
