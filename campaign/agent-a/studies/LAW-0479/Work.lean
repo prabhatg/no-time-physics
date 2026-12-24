@@ -74,3 +74,30 @@ end L479
 #print axioms L479.tile
 #print axioms L479.equalAreas
 #print axioms L479.spatial
+
+namespace L479
+
+theorem noFloor (l : ℝ) (hl : 0 < l) :
+    ∃ x d : ℝ, 0 < x ∧ x < l ∧ x < 1/2 ∧ 0 < d ∧ (1-x)*(1+d-x)=1 := by
+  let x := min (l/2) (1/4)
+  have hx : 0 < x := lt_min (by linarith) (by norm_num)
+  have h1 : x ≤ l/2 := min_le_left _ _
+  have h2 : x ≤ 1/4 := min_le_right _ _
+  have hn : 0 < 1-x := by linarith
+  refine ⟨x, x*(2-x)/(1-x), hx, by linarith, by linarith, ?_, ?_⟩
+  · exact div_pos (mul_pos hx (by linarith)) hn
+  · field_simp
+    <;> ring
+
+theorem anchoredFloor (x d b : ℝ) (hx : 0 < x) (hd : b ≤ d)
+    (h : (1-x)*(1+d-x)=1) (hs : x < 1) :
+    b ≤ x*(2+b) := by
+  nlinarith [mul_nonneg (sub_nonneg.mpr hd) (sub_nonneg.mpr hs.le), sq_nonneg x]
+
+theorem fixedTooHeavy (x p : ℝ) (hx : x < 1) (h : (1-x)*(2-x)=1)
+    (hp : p ≤ 1) : p/4 < x := by nlinarith [sq_nonneg x]
+
+end L479
+#print axioms L479.noFloor
+#print axioms L479.anchoredFloor
+#print axioms L479.fixedTooHeavy

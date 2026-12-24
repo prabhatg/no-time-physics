@@ -28,7 +28,7 @@ jobs:
           cd /tmp/m479
           lake exe cache get
           lake env lean "$d/Work.lean" | tee /tmp/bridge.log
-          test "$(grep -c "^'L479" /tmp/bridge.log)" -eq 14
+          test "$(grep -c "^'L479" /tmp/bridge.log)" -eq 17
           ! grep -q sorryAx /tmp/bridge.log || exit 1
           if ! test -f "$d/verify.sh"; then exit 0; fi
           cd "$d/../../archives"
