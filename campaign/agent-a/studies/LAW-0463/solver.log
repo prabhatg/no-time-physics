@@ -1,0 +1,24 @@
+mass unsat
+momentum unsat
+pressure unsat
+shift unsat
+stress unsat
+contact sat a=2/3 d=-1 l=1
+static_response unsat
+scalar_survives sat x=1 y=0 w=1
+massive_scalar sat x=1 y=1 w=2
+screen_trace unsat
+tracefree_tensor unsat
+longitudinal unsat
+plus_cross sat x=2 y=-2 u=3
+cone_not_selected sat q=1 w=4
+improvement sat y=1 z=5
+two_tones unsat
+memory_forced_within_mixture unsat
+zero_frequency unsat
+stationary_drift unsat
+centered_nyquist unsat
+no_hidden_recoil unsat
+nonzero_spin unsat
+common_unit sat a=1 b=3 t=2 u=6
+excluded 16 witnesses 7

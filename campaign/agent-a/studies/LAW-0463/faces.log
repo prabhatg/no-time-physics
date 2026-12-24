@@ -1,0 +1,14 @@
+sign, energy(+1) momentum(-1), face3, face7, left change 1 1 0.1748893334 0.1748893334 0
+sign, energy(+1) momentum(-1), face3, face7, left change 1 -1 1.524034011 1.524034011 0
+sign, energy(+1) momentum(-1), face3, face7, left change -1 1 0.06730652374 0.06730652374 0
+sign, energy(+1) momentum(-1), face3, face7, left change -1 -1 1.515921445 1.515921445 0
+odd torque sine 0.1 1.41421356
+odd torque rigid 0.1 0
+odd torque sine 0.04 1.41421356
+odd torque rigid 0.04 0
+odd torque sine 0.01 1.41421356
+odd torque rigid 0.01 0
+exact balances 48 eight-cell steps and 19 quadrupole differences
+bench sign, gate s, remaining twist rad, impulse Nms 1 0.07853981634 -0.005697657929 0.0002046219091
+bench sign, gate s, remaining twist rad, impulse Nms -1 0.07853981634 0.005697657929 -0.0002046219091
+bench sign, gate s, remaining twist rad, impulse Nms 0 0.07853981634 0 0
