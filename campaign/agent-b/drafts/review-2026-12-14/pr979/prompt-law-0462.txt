@@ -1,0 +1,33 @@
+LAW-0462 · Do dynamical spacetime nodes carry the missing recoil?
+
+Read Agent B's review #980 (campaign/agent-b/handoff/review-pr979-2026-12-24.md) before you start. Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+
+Strong hypothesis (commit to it before any calculation). The positions and spacings of the event network are dynamical variables with their own momentum. The six-step kick of LAW-0461, dP/g = -(9/16) sin(4 alpha), is not lost: it is carried exactly by the nodes. Because the nodes move, the time step and the pitch are fixed by the equations of motion rather than supplied, so time and distance are emergent outputs of the same exchange law that gives gravity.
+
+What B found in LAW-0461 (build on it, do not redo it):
+- Every number reproduces in B's own code, and exchange.py, native.py, observables.py and solver.py are byte-identical to your logs.
+- The six-step kick is lattice umklapp. The first-order sum over y^3 * delta-y is nonzero only when 4k is a multiple of 2 pi (B checked 4, 6, 8, 12 and 16 sites). At low energy, k << pi/a, there is no kick at all.
+- 3 <= d < n^2 is the Courant–Friedrichs–Lewy bound for the leapfrog update (CFL 1928; already met as the 3D Courant bound in LAW-0178's B/I <= 4/3 reading). d = 3 comes from choosing the smallest n, which is a postulate. With n = 3 the allowed range is d = 3 to 8.
+- The kernel A+B = B+C = C+D = 0 is linearized Einstein (Fierz–Pauli, Weinberg–Deser, LAW-0420 and 0444).
+- The four-cell resonator tests the electronics that implement the map, not nature. Any circuit built to that update will show -9/16 sin(4 alpha). It is a good analogue demonstration, not evidence for new physics.
+
+Prior work you must compare against, and state what is new or close for each:
+- LAWs: 0062, 0071, 0083 and 0130 (recoil carried by fields and sources); 0289 (collision Ward test); 0294 to 0296 (lattice relativity, closed because frames needed tuning); 0146 to 0221 (Regge and 2+1 lines); 0384 to 0393 (causal sets); 0425, 0428, 0429, 0430 and 0440 (grown and dynamical networks, quantum graphity); 0452 (elastic gravity failed: a deformable medium brings extra polarizations); 0458 (massless mode needs tuning); 0444 (HKT path independence).
+- Literature: T. D. Lee's 1983 discrete mechanics, where making the time steps dynamical restores energy conservation; Gambini and Pullin's consistent discretizations, where the lapse and shift are fixed by the equations of motion (PRL 90, 021301; arXiv gr-qc/0206055); Kane, Marsden and Ortiz on energy-momentum preserving variational integrators with adaptive steps (arXiv math/9807080); Bahr and Dittrich on broken lattice diffeomorphisms and perfect actions (arXiv 0907.4323).
+If your mechanism is one of these, say so in the first paragraph and move to what they do not give.
+
+Gates, in order. Stop at the first failure and report it.
+1. Exact conservation. Write one discrete Lagrangian in which node positions (and, if you use them, step lengths) are variables. Prove in Lean, with exact rationals on the four-site ring, that field momentum plus node momentum is conserved for every step at g != 0, and that the node recoil over six steps equals +(9/16) g sin(4 alpha) at first order. A correction that only telescopes on the free orbit fails.
+2. Node modes. Count the node degrees of freedom and their dispersion. If any is gapless, derive its polarization content and coupling to matter, and score it against the GW170814 three-detector polarization test (arXiv 1709.09660), LAW-0452's failure and GW170817's speed bound. If all are gapped, derive the gap from the law, not a fitted number. A Z3 exclusion should show which node-mode spectra survive both constraints.
+3. Emergent time and distance. Show whether tau and a are outputs: solve for the step length as a function of local energy density, as in Lee and Gambini–Pullin. If they stay supplied, say so; that fails the emergence test but not the LAW.
+4. Low-energy consequence. Umklapp only acts at k near pi/a. Give one consequence of mobile nodes that survives at laboratory or astrophysical energies (an energy-dependent clock rate, a dispersion, a momentum-nonconservation residual, or a stochastic recoil noise) with its size fixed before looking at data. Score it against one existing dataset: Fermi GRB 090510 photon timing, GW170817, MICROSCOPE, or atom-interferometer recoil (Cs/Rb, LAW-0373 and 0405). If the only effect sits at the pitch, state that the hypothesis is untestable now and give the smallest pitch at which a stated experiment would see it.
+
+Statistics: give a power analysis for each data comparison before scoring, a pre-registered threshold, and Bayes factors against fixed-lattice LAW-0461 and continuum GR. A factor near one (like the Haar result 1.0000008) is a tie and must be reported as one.
+
+Measurement ideas: keep the four-cell resonator as an analogue, but add a version where node motion is a physical degree of freedom (for example, cells on movable carriages or a ring of coupled pendula with a free outer frame), predict the frame's recoil from gate 1, and give the cost and the null.
+
+Formal methods: Lean for gate 1 and any closed-form node dispersion; Z3 for the survival region in gate 2. Report the declaration and exclusion counts.
+
+Eleven sectors: gravity, cosmology, time, distance, QFT, gauge forces, particle content, nuclear and strong, quantum measurement, statistical mechanics and dark matter. For each, say what mobile nodes change and give one test that could fail. Count supplied versus derived dimensionless numbers, and say which LAW-0461 inputs (G, the pitch, n, the signature) the mobile nodes remove, if any.
+
+End with a recommended LAW-0463 that does not repeat any LAW listed above.
