@@ -1,0 +1,17 @@
+# Verification map
+
+The archive is self-contained except for the historical report scan and the specified dependencies. Install [requirements.txt](requirements.txt), then use [verify.sh](verify.sh) with the option documented in the report. Without the skip option it expects Lean with Mathlib 4.19.0. The separate workflow builds that environment. All main results use enumeration or deterministic optimization. There are no observational data files.
+
+|Source|Check|
+|---|---|
+|[deterministic.py](deterministic.py)|Enumerates all 744 satisfying binary three-party tables with Z3 then excludes further models. Checks three shortest-cycle queries and the acyclic control at four parties. Truth words are in site order and lexicographic order of all other bits.|
+|[solver.py](solver.py)|Ten supplementary Z3 queries including explicit inverting loops. Across both scripts 749 SAT and 10 UNSAT outcomes counting each distinct search stage and enumerated model once.|
+|[search.py](search.py), [causal.py](causal.py)|Integer matrices for the logical table and two-use constraints, adaptive strategies. For the score programs the first 1,024 variables are W in logical-word pair then flag pair order, followed by 32 single-use entries.|
+|[certify.py](certify.py)|Each .cert stores two lines. Each begins with a common denominator and gives zero-based index=numerator entries, with omitted entries zero. For $Ap=b,p\ge0$ and objective $c$ equal to negative score or negative ideal weight, verify $A^Ty\le c$ and $b^Ty=c^Tp$ in integers. The sparse matrices are regenerated. No floating tolerance in these equalities. The narrower strong lower witness is checked separately.|
+|[audit.py](audit.py)|Independent response-basis contraction for term0 after cyclic averaging, unused-slot terminations and fixed references. The response operation is a map from 16 incoming words to four outgoing words. The 49 affine basis elements suffice by linearity in each lab.|
+|[contam.py](contam.py), [unmasked.py](unmasked.py)|Causal contamination. The columns for noise weights follow the sorted deterministic strategy lists. The final coordinate is the ideal weight. The bare order search includes eight outcomes.|
+|[design.py](design.py), [plot.py](plot.py)|Finite proof identities, prospective probabilities and the SVG. The plotted high-N curve is an upper bound. The horizontal comparison line does not claim attainability between its endpoints.|
+
+**Numerical cautions.** An initial simplex dual for two of the programs did not rationalize at the denominator cap. Interior-point optimization supplied alternatives and the stored certificates passed integer verification. Fresh optimization is an auxiliary check against those certificates. The initial Lean attempt used a lemma name absent from the pinned version. It was replaced by ordered multiplication and the [corrected run](https://github.com/prabhatg/no-time-physics/actions/runs/51613533040) passed. A cyclic label error in the draft finite-witness script was caught by the pointwise assertions and corrected before publication.
+
+**Formal scope.** The 17 statements in [Work.lean](Work.lean) cover path copying and inversion, abstract peeling and obstruction, probability identities, the resampling inequality, scalar bounds and the zero-product implication. The process-to-support translation, de Finetti step and moment generating function argument are analytical. The matrix optimizations are checked by Python. Neither tool turns a mathematical process into a physical device.
