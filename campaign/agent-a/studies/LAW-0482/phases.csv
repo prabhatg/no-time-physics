@@ -1,0 +1,11 @@
+test,unit,observed,error,target,other
+neutron,deg,704,38,720,360
+photon,rad95,-.04,.07,0,3.141592653589793
+photon_conservative,rad,-.04,.07,0,3.141592653589793
+third,cycles,.31,.04,.3333333333333333,0
+fifths,cycles,-.43,.05,-.4,0
+fifths_v_third,cycles,-.43,.05,-.4,.3333333333333333
+raw_no_correction,cycles,.53,.05,.4,0
+raw_predicted,cycles,.53,.05,.502,.102
+raw_measured_charge,cycles,.53,.05,.473695,.073695
+raw_stronger_interedge,cycles,.53,.05,.448,.048

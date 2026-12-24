@@ -1,0 +1,26 @@
+# Historical checks and novelty boundary
+
+At intake the most recent A entry was [0481](../LAW-0481/README.md) on #1022. Its [handoff](../../LAW-0481-handoff.md) asks for a rival with the same rotation and reversed exchange. B's latest merged review was then #1021. [B's review #1023](https://github.com/prabhatg/no-time-physics/blob/8849444bb79b397a7e14cf1ff5c61d20af9740d7/campaign/agent-b/handoff/review-pr1022-2026-12-24.md) appeared after the original protocol. I read it and added the dimension and full-braid challenge. Main still had an older A index, so this is stacked on #1022.
+
+**Correction carried forward.** B confirmed that the 0481 Gram family is exactly ordinary partial distinguishability with n internal tag dimensions for n equally overlapping pure tags, outside the fully identical endpoint. The entropy theorem for that family is linear algebra about hidden records. It gave no empirical evidence for a new microscopic law. This study drops the independent subdivision condition and asks instead whether a one-body mixer composes identically with an occupied spectator.
+
+## Earlier laws
+
+|Earlier test|What changes here|
+|---|---|
+|[0428](../LAW-0428/README.md), [0432](../LAW-0432/README.md), [0454](../LAW-0454/README.md)|Spinless orbitals and occupation phase gates used the signs. The rotation program left spin-statistics open. Now exterior exchange follows in a restricted representation class.|
+|[0451](../LAW-0451/README.md), [0459](../LAW-0459/model.md)|Circulation, stabilization and Skyrme-type texture stress require a separate quantization prescription. A winding number alone does not specify a wavefunction on configuration space. No soliton is assumed here.|
+|[0453](../LAW-0453/README.md), [0473](../LAW-0473/README.md)|Order-sensitive triples can reveal information missed by pair calibrations. Here the obstruction uses two paths in three mode labels. Information dimension in 0473 depended on the alphabet.|
+|[0430](../LAW-0430/README.md), [0431](../LAW-0431/README.md), [0433](../LAW-0433/README.md)|A response triad, seed ports, rank and amplitude field affect counting. A two-mode complex system again gives three internal quadratures. No spatial network follows.|
+|[0440](../LAW-0440/README.md), [0461](../LAW-0461/README.md)|Return and cost rules and graph stencils supplied geometric information. The same finite representation can be run on different embeddings, closing the dimension claim here.|
+|[0480](../LAW-0480/README.md), [0481](../LAW-0481/README.md)|Changing the apparatus can imitate an interference law, and a detector can distort visibility. Accompany the paired sign test with actual spectator calibration, branch reversal and erasure records.|
+
+## Literature
+
+* [Pauli (1940)](https://doi.org/10.1103/PhysRev.58.716) uses relativistic field structure. Our mode algebra does not recover Lorentz locality, energy positivity in a relativistic vacuum or a theorem for all physical species.
+* [Finkelstein and Rubinstein (1968)](https://doi.org/10.1063/1.1664510) connect exchanges and rotations through topology in field configurations. The present swap computation uses conjugation by a mixer. No equality of framed paths is postulated.
+* [Berry and Robbins (1997)](https://doi.org/10.1098/rspa.1997.0096) transport an orientation basis as particle positions change. Our input has no positions, and physical orientation remains to be identified. [Berry's later assessment](https://michaelberryphysics.wordpress.com/wp-content/uploads/2013/07/berry401.pdf#page=5) illustrates the risk of building the answer into the transport.
+* [Leinaas and Myrheim (1977)](https://doi.org/10.1007/BF02727953) analyze identical-particle configuration space. For supplied spatial rotations the group SO(2) has fundamental group Z, while SO(d) for d≥3 has fundamental group Z₂. This is not by itself a statement about the available exchange histories. In the plane the braid group admits both ordinary signs and other phases. [Levin and Wen](https://arxiv.org/abs/cond-mat/0302460) use ordered hopping to identify statistics. The star test follows this strategy, with explicit analyzer signs and a competing finite-site model.
+* [Medina Sánchez and Dakić](https://arxiv.org/abs/2306.05919) reconstruct statistics via unitary transformations and local phase characters for all mode counts, allowing hidden degeneracies. The closest part here is the restriction to just three modes, finite capacity and a unique one-quantum state. The lowering obstruction, tolerance and finite two-mode counterexample make those costs explicit.
+* [Wang and Hazzard (2025)](https://doi.org/10.1038/s41586-024-08262-7) allow richer exchange structure. [A 2026 analysis](https://arxiv.org/abs/2607.26351) addresses observables under generalized exchange. Such operations need not factor through ordinary single-mode permutations. [December 2026 work on geometric phases](https://arxiv.org/abs/2612.26784) studies collective rotations with partial overlap. It is a reason to separate geometry, overlap and exchange phase. Our [surface calculation](surface.md) also identifies what extra assumptions enable fractional exchange.
+* VIP-2 and Borexino in [0481](../LAW-0481/data.md) constrain specific forbidden channels. This model adds exactly zero such signal. They cannot adjudicate the two conditional descriptions of the spin sign.

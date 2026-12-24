@@ -1,0 +1,57 @@
+neutron x1 z 0.42105 9.0526 log10B 17.75675 vsMix 2 size 0.01 power 1 chooseFirst True
+neutron x1.414 z 0.29773 6.4012 log10B 8.878375 vsMix 2 size 0.01 power 0.9999813 chooseFirst True
+neutron x2 z 0.21053 4.5263 log10B 4.439187 vsMix 1.999927 size 0.01 power 0.9846528 chooseFirst True
+photon x1 z 1.12 86.843 log10B 1637.388 vsMix 2 size 0.01 power 1 chooseFirst True
+  orientation averaged log10B 1637.388 excess offset to 99% threshold 3.0096 radians
+photon x1.414 z 0.79195 61.407 log10B 818.6942 vsMix 2 size 0.01 power 1 chooseFirst True
+photon x2 z 0.55999 43.421 log10B 409.3471 vsMix 2 size 0.01 power 1 chooseFirst True
+photon_conservative x1 z 0.57143 44.308 log10B 426.2413 vsMix 2 size 0.01 power 1 chooseFirst True
+  orientation averaged log10B 426.2413 excess offset to 99% threshold 2.92128 radians
+photon_conservative x1.414 z 0.40406 31.331 log10B 213.1206 vsMix 2 size 0.01 power 1 chooseFirst True
+photon_conservative x2 z 0.28571 22.154 log10B 106.5603 vsMix 2 size 0.01 power 1 chooseFirst True
+third x1 z 0.58333 7.75 log10B 12.96852 vsMix 2 size 0.01 power 1 chooseFirst True
+  orientation averaged log10B 12.66749 excess offset to 99% threshold 1.30041 radians
+third x1.414 z 0.41248 5.4801 log10B 6.484258 vsMix 1.999999 size 0.01 power 0.9995446 chooseFirst True
+third x2 z 0.29167 3.875 log10B 3.242129 vsMix 1.998855 size 0.01 power 0.9441769 chooseFirst False
+fifths x1 z 0.6 8.6 log10B 15.98204 vsMix 2 size 0.01 power 1 chooseFirst True
+  orientation averaged log10B 15.68261 excess offset to 99% threshold 1.89255 radians
+fifths x1.414 z 0.42426 6.0811 log10B 7.991018 vsMix 2 size 0.01 power 0.9989686 chooseFirst True
+fifths x2 z 0.3 4.3 log10B 3.995113 vsMix 1.999798 size 0.01 power 0.9224931 chooseFirst False
+fifths_v_third x1 z 0.6 4.7333 log10B 4.78689 vsMix 1.999967 size 0.01 power 0.9970878 chooseFirst True
+  orientation averaged log10B 0.7350397 excess offset to 99% threshold 0.6778 radians
+fifths_v_third x1.414 z 0.42426 3.347 log10B 2.393445 vsMix 1.991949 size 0.01 power 0.8840359 chooseFirst False
+fifths_v_third x2 z 0.3 2.3667 log10B 1.196723 vsMix 1.880453 size 0.01 power 0.5361882 chooseFirst False
+raw_no_correction x1 z 2.6 9.4 log10B 17.71921 vsMix 2 size 0.01 power 1 chooseFirst False
+  orientation averaged log10B 18.4982 excess offset to 99% threshold 2.14388 radians
+raw_no_correction x1.414 z 1.8385 6.6468 log10B 8.858532 vsMix 2 size 0.01 power 0.9989686 chooseFirst True
+raw_no_correction x2 z 1.3 4.7 log10B 4.408702 vsMix 1.999922 size 0.01 power 0.9224931 chooseFirst False
+raw_predicted x1 z 0.56 8.56 log10B 15.84306 vsMix 2 size 0.01 power 1 chooseFirst True
+  orientation averaged log10B 11.98538 excess offset to 99% threshold 1.87998 radians
+raw_predicted x1.414 z 0.39598 6.0528 log10B 7.921531 vsMix 2 size 0.01 power 0.9989686 chooseFirst True
+raw_predicted x2 z 0.28 4.28 log10B 3.960442 vsMix 1.999781 size 0.01 power 0.9224931 chooseFirst False
+raw_measured_charge x1 z 1.1261 9.1261 log10B 17.8099 vsMix 2 size 0.01 power 1 chooseFirst True
+  orientation averaged log10B 13.82588 excess offset to 99% threshold 2.05783 radians
+raw_measured_charge x1.414 z 0.79627 6.4531 log10B 8.904878 vsMix 2 size 0.01 power 0.9989686 chooseFirst True
+raw_measured_charge x2 z 0.56305 4.5631 log10B 4.447011 vsMix 1.999929 size 0.01 power 0.9224931 chooseFirst False
+raw_stronger_interedge x1 z 1.64 9.64 log10B 19.59504 vsMix 2 size 0.01 power 1 chooseFirst True
+  orientation averaged log10B 15.53574 excess offset to 99% threshold 2.21927 radians
+raw_stronger_interedge x1.414 z 1.1597 6.8165 log10B 9.785976 vsMix 2 size 0.01 power 0.9989686 chooseFirst True
+raw_stronger_interedge x2 z 0.82 4.82 log10B 4.832404 vsMix 1.999971 size 0.01 power 0.9224931 chooseFirst False
+gas D approximate 0.00769231 exact convolution 0.00769140
+scintillator D approximate 0.02878788 exact convolution 0.02874028
+uniform offset B=1
+coupling 0.17 charge 0.20 raw target 0.502000 corrected -0.428000 residual 0.5600
+coupling 0.17 charge 0.17 raw target 0.473695 corrected -0.456305 residual 1.1261
+coupling 0.08 charge 0.20 raw target 0.448000 corrected -0.482000 residual 1.6400
+injected fit x1 z 0 15.708 log10B 53.2779 vsMix 2 size 0.01 power 1 chooseFirst True
+  orientation averaged log10B 53.2779 excess offset to 99% threshold 2.62643 radians
+injected fit x1.414 z 0 11.107 log10B 26.48844 vsMix 2 size 0.01 power 1 chooseFirst True
+injected fit x2 z 0 7.854 log10B 13.0937 vsMix 2 size 0.01 power 0.9999999 chooseFirst True
+injected reversal x1 z 15.708 0 log10B -53.2779 vsMix 1.054693e-53 size 0.01 power 1 chooseFirst False
+  orientation averaged log10B -53.2779 excess offset to 99% threshold 0 radians
+injected reversal x1.414 z 11.107 0 log10B -26.48844 vsMix 6.495206e-27 size 0.01 power 1 chooseFirst False
+injected reversal x2 z 7.854 0 log10B -13.0937 vsMix 1.611857e-13 size 0.01 power 0.9999999 chooseFirst False
+midpoint x1 z 7.854 7.854 log10B 0 vsMix 1 size 0.01 power 1 chooseFirst False
+  orientation averaged log10B 0 excess offset to 99% threshold 1.05563 radians
+midpoint x1.414 z 5.5536 5.5536 log10B 0 vsMix 1 size 0.01 power 1 chooseFirst False
+midpoint x2 z 3.927 3.927 log10B 0 vsMix 1 size 0.01 power 0.9999999 chooseFirst False
