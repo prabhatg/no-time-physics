@@ -75,3 +75,22 @@ end L470
 #print axioms L470.reward
 #print axioms L470.drift
 #print axioms L470.scale
+
+namespace L470
+theorem unalias (x y a b u v : ℝ) (h : u=x+a*y) (g : v=y+b*x) :
+    u-a*v=(1-a*b)*x := by rw [h,g]; ring
+
+theorem alias_unique (x y X Y a b : ℝ) (h : x+a*y=X+a*Y)
+    (g : y+b*x=Y+b*X) (k : 1-a*b ≠ 0) : x=X := by
+  have p : (1-a*b)*x=(1-a*b)*X := by linear_combination h-a*g
+  exact mul_left_cancel₀ k p
+
+theorem fold (m k : ℕ) (h : k ≤ m) (r : ℝ) :
+    r^(m-k)*r^k=r^m := by rw [← pow_add,Nat.sub_add_cancel h]
+
+theorem ambiguity (x y a : ℝ) (h : x+y=a) (d : ℝ) : x+d+(y-d)=a := by linarith
+end L470
+#print axioms L470.unalias
+#print axioms L470.alias_unique
+#print axioms L470.fold
+#print axioms L470.ambiguity
