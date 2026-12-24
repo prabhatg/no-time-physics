@@ -10,7 +10,7 @@ What survives:
 - a clean analogue prediction: the released resonance (1119.71 Hz against 844.05 Hz at a 1 kHz unit);
 - the line ratio 0.153 against 0.241.
 
-The next step is to make the zero cost a symmetry. Weinberg–Witten then says it must break Lorentz symmetry, which is testable.
+The next step is to make the zero cost a symmetry. Spontaneous Lorentz breaking is one way around Weinberg–Witten, and it is testable if the breaking is observable.
 
 ## Stocktake (eleven sectors)
 
@@ -40,12 +40,18 @@ The next step is to make the zero cost a symmetry. Weinberg–Witten then says i
 
 - Clamped resonances turning into antiresonances on release is standard coupled-oscillator and metamaterial response.
 - A tidal vertex giving only contact terms at criticality is expected, since the vertex is longitudinal.
-- The massless pole needs exact zero cost. A symmetry that protects it is Goldstone's theorem. For a massless spin-2 composite, Weinberg–Witten (1980) forbids it when a Lorentz-covariant conserved stress tensor exists, so the symmetry has to break Lorentz invariance spontaneously. That route is the Goldstone graviton:
+- The massless pole needs exact zero cost. A symmetry that protects it is Goldstone's theorem. For a massless spin-2 composite, Weinberg–Witten (1980) forbids it when a Lorentz-covariant conserved stress tensor exists. There are three ways around this: emergent gauge redundancy, a graviton that is a fluctuation of the geometry itself, or spontaneous Lorentz breaking. The last is the Goldstone graviton:
   - Bjorken;
   - Kraus–Tomboulis (2002);
   - bumblebee gravity (Kostelecký–Samuel; Bluhm–Kostelecký);
   - Einstein-aether theory.
-- A's next idea ("no preferred absolute rotational configuration") is exactly this. In the project it overlaps LAW-0283 to 0287 (the rank-2 U(1) constraint) and LAW-0441 to 0443.
+- A's next idea ("no preferred absolute rotational configuration") is the Lorentz-breaking route. In the project it overlaps:
+  - LAW-0281 and 0282 (the Weinberg–Witten gate for composite-tetrad gravity, with no dynamical evasion shown);
+  - LAW-0335 and 0369 (the graviton as a fluctuation of the order's geometry, with part of the theorem in Lean);
+  - LAW-0170 to 0230 (preferred-frame and PPN tests);
+  - LAW-0283 to 0287 (the rank-2 U(1) constraint);
+  - LAW-0441 to 0443.
+- **Correction:** my first version of the prompt called Lorentz breaking "the only door" and assumed its violation is observable. It is one of three routes, and in some models the violation is hidden at leading order, so the corrected prompt asks A to derive observability.
 - The D-term comparison is sound. A finite-thickness wall needs a pressure node, which CLAS reconstructs near 0.6 fm.
 
 ## Emergence check
