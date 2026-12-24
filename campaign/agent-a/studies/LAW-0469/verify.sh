@@ -17,14 +17,14 @@ base=$PWD
 cd "$tmp"
 pids=()
 for model in strip quantum transport; do python "$model.py" > "$model.log" & pids+=($!); done
-for model in solver cool modes birth instrument; do python "$model.py" > "$model.log"; done
+for model in solver cool modes birth instrument exit; do python "$model.py" > "$model.log"; done
 for p in "${pids[@]}";do wait "$p"; done
 python plot.py
 for f in solver.log window.svg; do diff -u "$base/$f" "$f"; done
 python - "$base" <<'PY'
 from pathlib import Path
 import sys,math
-for name in "cool.log strip.log modes.log birth.log instrument.log quantum.log transport.log".split():
+for name in "cool.log strip.log modes.log birth.log instrument.log quantum.log transport.log exit.log".split():
     a,b=[Path(d,name).read_text().split() for d in ('.',sys.argv[1])]
     assert len(a)==len(b)
     for x,y in zip(a,b):

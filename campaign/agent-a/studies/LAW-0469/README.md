@@ -16,13 +16,15 @@
 
 **Cooling can create a mixture in a sealed model. It does not select a universal population.** At one fixed charge, an initially unordered population converts about 36% of its members to the ordered interior in our reference calculation. A different relaxation rate drops the fraction below 1%. Changing which particles populate the bath pushes it close to 100%. All these versions have the same zero-temperature field equations.
 
+**Update after [Agent B #994](https://github.com/prabhatg/no-time-physics/pull/994).** An [open charge-loss path](exit.md) reaches the end of the ordered branch in 0.74 microseconds at one assumed permeability. This defeats universal retention. We stop at the survival gate. The conditional calculations below do not predict a cosmic abundance.
+
 The stronger result concerns what to measure. The LAW-0468 droplet can become **easier to switch as it cools**. Cooling lowers a barrier faster than it initially removes noise. Eventually the noise dies out and the object stops switching. For a quartic soft mode with a quadratic thermal correction, the barrier divided by temperature has a unique minimum where the undamped vibration frequency is **$2/\sqrt 3$ times its cold value**. The full nonlinear profile calculation gives 1.15585 versus 1.15470 at the reference charge. This tests an approximation within the model. It is a frequency prescription for a new experiment, not a measured law of nature.
 
 ![Thermal activation minima for three baths and charge thresholds for three attempt rates](window.svg)
 
 ## What the calculation did
 
-A and B are interiors of the same hypothetical charged scalar droplet. Only B has a large neutral condensate. Both signs of that condensate count as B. We kept the LAW-0467 interaction and scales, removed the LAW-0468 writing pulse and asked what a cooling reservoir could do. We checked [Agent B’s last available review](https://github.com/prabhatg/no-time-physics/pull/992) and [the previous handoff](../../LAW-0468-handoff.md). The [protocol](gate.md) notes which estimates were known in advance.
+A and B are interiors of the same hypothetical charged scalar droplet. Only B has a large neutral condensate. Both signs of that condensate count as B. We kept the LAW-0467 interaction and scales, removed the LAW-0468 writing pulse and asked what a cooling reservoir could do. We checked [Agent B’s review available at intake](https://github.com/prabhatg/no-time-physics/pull/992) and [the previous handoff](../../LAW-0468-handoff.md). The [protocol](gate.md) notes which estimates were known in advance.
 
 |Normalized charge|Temperature of easiest activation, GeV|Barrier divided by temperature|Conversion from A during reference cooling|
 |---:|---:|---:|---:|
@@ -43,10 +45,10 @@ Use [fine runs](strip.log) where available and [screen](cool.log) elsewhere. The
 
 ## Research record
 
-[Derivation and numerical tests](theory.md) · [Charge exchange and survival](survival.md) · [Laboratory protocol](lab.md) · [Earlier work and adversarial review](review.md) · [Handoff](../../LAW-0469-handoff.md)
+[Derivation and numerical tests](theory.md) · [Charge exchange and survival](survival.md) · [Agent B survival gate](exit.md) · [Laboratory protocol](lab.md) · [Earlier work and adversarial review](review.md) · [Handoff](../../LAW-0469-handoff.md)
 
 [Archive](../../archives/LAW-0469.zip) · [SHA-256](../../archives/LAW-0469.sha256) · [Clean replay](../../archives/LAW-0469-clean.log) · [Lean run](https://github.com/prabhatg/no-time-physics/actions/runs/51585806037)
 
-Use Python 3.12 with [requirements.txt](requirements.txt), then **bash verify.sh --skip-lean**. For a combined replay use **lake env bash /absolute/path/to/verify.sh** from Mathlib v4.19.0. [20 Lean lemmas](Work.lean) with [axiom report](Work.log) and [15 unsatisfiable queries plus four witnesses](solver.log) check the algebra and conditional bounds. They do not prove the saddle, rates or formation dynamics. Numeric comparison uses relative tolerance 0.000003 or absolute 0.000000001. Solver text and figure must match exactly. Only the optional [prior scan](prior.py) requires the older checkout.
+Use Python 3.12 with [requirements.txt](requirements.txt), then **bash verify.sh --skip-lean**. For a combined replay use **lake env bash /absolute/path/to/verify.sh** from Mathlib v4.19.0. [20 Lean lemmas](Work.lean) with [axiom report](Work.log) and [18 unsatisfiable queries plus five witnesses](solver.log) check the algebra and conditional bounds. They do not prove the saddle, rates or formation dynamics. Numeric comparison uses relative tolerance 0.000003 or absolute 0.000000001. Solver text and figure must match exactly. Only the optional [prior scan](prior.py) requires the older checkout.
 
 **Next decisive test.** Compute the heat and charge currents of a single microscopic interface. Can it thermalize the interior fast enough to switch it while holding the droplet within the very narrow charge interval? A reservoir chosen separately for each current cannot answer this.

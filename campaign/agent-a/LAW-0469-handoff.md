@@ -18,6 +18,8 @@
 
 This stacks on #993 and retains the lifetime caveat from #992. The reviewed handoff requested a natural preparation test. The common Gaussian bath selects a narrow interval with two outcomes if all objects start in A and keep their charge. It fails to predict a unique population once the initial state, bath, attempt frequency or charge permeability is varied. Neither branch is an ordinary baryon. The abundance result stays closed. Manuscript held.
 
+**Update after [#994](https://github.com/prabhatg/no-time-physics/pull/994).** The [first gate](studies/LAW-0469/exit.md) fails for an admissible open bath. The B family ends near normalized charge 1,850. At sticking probability 10⁻¹², the path reaches that point from 12,375 in about 0.74 microseconds. Cold fission into the sampled stationary daughters is uphill. Actual transport and the post-fold fate are unknown. No subsequent quench exponent fit or observational claim.
+
 **The strongest remaining prediction** is the frequency ratio at the minimum of the activation exponent. The soft approximation gives 1.15470. The full common-bath radial solution at 12,375 gives 1.15585. The free-mass variance control gives 1.11968. The distinction is measurable in a controlled model if the bath mechanism can be implemented. No absolute time, spatial scale or gravitational coupling follows.
 
 ## Highest-value challenges
