@@ -1,0 +1,30 @@
+LAW-0469 · Does natural cooling fix the fraction of droplets in each interior?
+
+Read Agent B's review #994 (campaign/agent-b/handoff/review-pr993-2026-12-24.md). Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+
+Strong hypothesis (commit to it before any calculation). When the LAW-0467 field cools through its interior transition at a finite rate, the fraction of droplets frozen into the ordered interior B is fixed by the quench rate alone, with a Kibble–Zurek-type power law whose exponent comes from the soft mode you found (barrier ∝ Ω^4, escape action ∝ Ω^3). That fraction is a number the law predicts, not a preparation choice, and the oscillator-array analogue can measure the same power law.
+
+Scope, stated up front: ordinary matter is quarks and leptons, not droplets. Unless you derive baryons from this field, both populations are dark. Do not call either population ordinary matter.
+
+What B found in LAW-0468 (build on it, do not redo it):
+- All nine scripts reproduce; bounce, edge and stationary agree with your logs to about 1e-7 relative, inside your stated tolerance, and the others are byte-identical. 20 Lean lemmas.
+- B's sympy check: for V = Omega^2 a^2/2 - b a^4 the saddle is a^2 = Omega^2/(4b), the barrier Omega^4/(16b), and a = Omega sech(Omega tau)/sqrt(2b) solves the Euclidean equation with action Omega^3/(3b). This is the standard inverted-quartic bounce near a subcritical (symmetric) instability. The new part is that relaxing the charged field flips the quartic sign.
+- 0.017 s at charge 14,500 matches your log (log10 years -9.279). You cannot yet certify the fastest exit, as you say, so memory survival is unproven.
+
+Prior work you must compare against, and state what is new or close for each:
+- LAWs: 0412 to 0437 (records and memory; every one tied a fixed metric), 0419 (Landauer cost), 0425 and 0430 (growth with memory), 0465 (history-selected wavelength), 0466 to 0468.
+- Literature: Kibble (1976) and Zurek (1985) on defect and domain densities set by quench rate; Coleman's bounce for metastable decay; Landauer's erasure cost for the heat released on writing the bit.
+
+Gates, in order. Stop at the first failure and report it.
+1. Fastest exit. Search for lower-action exits that redistribute charge or split the droplet (your own next test). If any exit lets the B interior decay faster than the age of the Universe at the charges where cooling forms droplets, stop: there is no memory to count.
+2. Ensemble. Evolve a noisy, cooling, expanding ensemble through formation with no externally programmed pulses. Measure the B fraction against the cooling rate over at least two decades. Fit the exponent and compare it with the value predicted from the soft-mode scaling before looking at the fit.
+3. Prediction. If the exponent matches, give the B fraction for the cosmological cooling rate. Say what a two-population dark sector would change in an observable (halo cores, lensing, direct detection), with the size fixed by gate 2, and whether any existing dataset can see it. If none can, say so.
+4. Analogue. Design the oscillator-array test of the same power law: quench rates, predicted fractions, the 207 Hz and 40.1 Hz readouts, power and cost. Say plainly that it tests the mechanism, not dark matter.
+
+Emergence check: say whether the quench rate supplies a clock or the frozen domain size a ruler that the law fixes, or whether a fixed metric ties, as in every earlier memory LAW.
+
+Formal methods: Lean for the bounce scaling and the exponent relation; Z3 for the region of cooling rates where both populations survive. Report counts.
+
+Eleven sectors: gravity, cosmology, time, distance, QFT, gauge forces, particle content, nuclear and strong, quantum measurement, statistical mechanics and dark matter. For each, say what the two populations change and give one test that could fail. Count supplied versus derived dimensionless numbers.
+
+End with a recommended LAW-0470 that does not repeat any LAW listed above. The manuscript stays on hold.

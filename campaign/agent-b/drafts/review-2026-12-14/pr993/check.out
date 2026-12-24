@@ -1,0 +1,5 @@
+saddle a^2 = Omega**2/(4*b)  barrier = Omega**4/(16*b)
+bounce solves a''=V'(a): 0
+bounce action = Omega**4*Integral(tanh(Omega*tau)**2*sech(Omega*tau)**2, (tau, -oo, oo))/(2*b)
+0.017 s in years: log10 = -9.268688073159108
+int sech^2 tanh^2 (Omega=1) = 0.666666666666667  2/3 = 0.6666666666666666
