@@ -1,0 +1,9 @@
+early uniform word [3, 1, 1, 1] mixed 001 [1, 2, 2, 1] over 6
+late uniform word [6, 0, 0, 0] mixed 001 [0, 3, 3, 0] over 6
+early cos 0 p 2/3 2/3 2/3 empty pair 1/10
+late cos 0 p 11/15 11/15 11/15 empty pair 1/10
+early cos 1 p 2/3 2/3 2/3 empty pair 1/10
+late cos 1 p 4/5 2/3 11/15 empty pair 1/10
+early cos -1 p 2/3 2/3 2/3 empty pair 1/10
+late cos -1 p 2/3 4/5 11/15 empty pair 1/10
+all 64 flag patterns agree for each phase after averaging logical words
