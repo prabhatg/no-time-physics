@@ -1,0 +1,17 @@
+1. six-step momentum kick on a 4-site ring (m^2=2, tau=1/2)
+   alpha=+0.3927: dP/g (g=1e-6) -0.562500  formula -9/16 sin4a = -0.562500 ; g=0.01 -> -0.562554
+   alpha=-0.3927: dP/g (g=1e-6) 0.562500  formula -9/16 sin4a = 0.562500 ; g=0.01 -> 0.562554
+   alpha=+0.1963: dP/g (g=1e-6) -0.397748  formula -9/16 sin4a = -0.397748 ; g=0.01 -> -0.397785
+   alpha=+0.0000: dP/g (g=1e-6) 0.000000  formula -9/16 sin4a = -0.000000 ; g=0.01 -> 0.000000
+   free return after 6 steps (g=0): |dP| = 1.1102230246251565e-16
+2. stability: sin^2(w tau/2)=X/n^2, X<=d -> positive energy needs d<n^2 (leapfrog CFL c tau/a<1/sqrt d)
+   n=1: allowed d with 3<=d<n^2: []
+   n=2: allowed d with 3<=d<n^2: [3]
+   n=3: allowed d with 3<=d<n^2: [3, 4, 5, 6, 7, 8]
+3. TT polarizations (d+1)(d-2)/2: [0, 2, 5, 9, 14]
+4. kernel: A+B=B+C=C+D=0 with A=1 gives (A,B,C,D)=(1,-1,1,-1) = linearized Einstein (Fierz-Pauli massless)
+5. off-axis: at 22.5 deg in a coordinate plane t_theta=-1/4 ; (kr)^2 g_perp/(GM/r^2) = -15 v_perp/c
+   C=0.750000 t_theta=-0.250000 ; 5/2 t = -0.6250 ; -1/6 t = 0.04167 ; ratio -15.0
+   LLR circular: 19X+8Y=15/32, 8X+16Y=20/32 -> [0.01041667 0.03385417] (X=1/96=0.010417)
+6. lab initialization y=cos(pi i/2+a), previous x=y/2:
+   g=0.01, Y=[dP(+pi/8)-dP(-pi/8)]/(2g) = -0.562564 (A -0.562564)
