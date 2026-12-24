@@ -1,0 +1,30 @@
+from z3 import Real,RealVal,SolverFor,sat,unsat
+v,p,L,w,b,A,x,t,s,q=map(Real,'v p L w b A x t s q'.split())
+def R(a,b=1):return RealVal('%d/%d'%(a,b))
+def test(label,expected,*conditions):
+    z=SolverFor("QF_NRA")
+    z.set(timeout=10000)
+    z.add(*conditions)
+    outcome=z.check()
+    print(label,outcome)
+    assert outcome==expected
+    if expected==sat:
+        model=z.model()
+        for f in conditions:assert bool(model.eval(f,model_completion=True))
+small=[L==R(247,10**45),w>=L/10,w<=L,w==(1-p)/2,p>0,p<=1]
+test('VIP_window_endpoint',unsat,*small,p==1)
+test('VIP_window_if_tuned',sat,*small,w==L)
+test('positive_nonzero_defect_cost',unsat,*small,v>=0,v<=1,v*v==p,1-v<w)
+test('entropy_budget_implies_bound',unsat,x>0,(1-v)*x<=s,s<=b,(1-v)*x>b)
+test('sign_mixture_breaks_cluster',unsat,p>0,p<1,p*p==1)
+test('same_pair_diffuse',sat,p==R(16,25),v==R(4,5),v*v==p,t==v**3,t==R(64,125))
+test('same_pair_binary',sat,q>0,q<1,q*q+(1-q)**2==R(16,25),q**3+(1-q)**3==R(23,50))
+test('binary_cannot_bunch_three',unsat,p==q*q+(1-q)**2,t==q**3+(1-q)**3,1-3*p+2*t!=0)
+test('positive_three_gap',unsat,v>0,v<1,1-3*v*v+2*v**3<=0)
+test('negative_norm_S3_trivial_excluded',unsat,1-3*p+2*t>=0,p==R(16,25),t<R(23,50))
+test('Li_half_three_sigma',unsat,p<=R(1,2),p>=0,A>=0,A<=1,A*p>=R(79,100)-3*R(2,100))
+test('Li_visibility_calibration_tie',sat,p==R(4,5),A==R(79,80),A*p==R(79,100))
+test('Li_absent_additive_ceiling',sat,p==R(1,2),A==1,b==R(29,100),A*p+b==R(79,100))
+test('endpoint_symmetric_weight',unsat,p==1,w==(1-p)/2,w!=0)
+test('selection_mimic',sat,A==R(179,150)*R(4,5),b==R(21,50)*R(4,5),A<=1,b<=1,3*A+b==R(16,5),(3*A-b)*100==79*(3*A+b))
+test('continuity_edge',unsat,x==A-b,t==b-A,x+t!=0)
