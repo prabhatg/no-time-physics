@@ -1,0 +1,18 @@
+n ranks (diffuse sign zero binary parity) S lower S actual S upper (nats)
+2 [2, 1, 2, 2, 2] 0.2495330 0.4713935 1.2503378
+3 [6, 1, 6, 5, 2] 0.6082101 1.1624084 2.1094174
+all exit together 0.01155556 0.00000000 0.11111111 0.00000000 0.12000000
+4 [24, 1, 24, 14, 2] 1.0359509 1.9798093 3.0375606
+5 [120, 1, 120, 42, 2] 1.5145541 2.8803418 4.0165662
+trials 777 threshold 2 size 0.00286343 power 0.99007137 alt 0.008523158
+conditional common tag survival .8^3 0.512
+v 0.80 asymptotic entropy coefficient 0.20
+v 0.95 asymptotic entropy coefficient 0.05
+v 0.99 asymptotic entropy coefficient 0.01
+D=2 v=.8 n 5 j 0 upper bound (rounded) 1
+D=2 v=.8 n 50 j 10 upper bound (rounded) 0.4739448
+D=2 v=.8 n 100 j 16 upper bound (rounded) 0.1735229
+D=2 v=.8 n 200 j 28 upper bound (rounded) 0.0113857
+D=2 v=.8 n 500 j 59 upper bound (rounded) 4.770141e-07
+D=2 v=.8 n 1000 j 107 upper bound (rounded) 9.609235e-16
+D=2 v=.8 n 2000 j 195 upper bound (rounded) 5.004491e-36

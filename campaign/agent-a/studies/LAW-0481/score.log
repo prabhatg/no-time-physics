@@ -1,0 +1,27 @@
+A low 0.0 log10 B1/half 46.916677 B1/free 4.236514 log10 B1/zero 337.504103
+A low 0.7 log10 B1/half 46.916675 B1/free 4.236500 log10 B1/zero 338.026980
+lower 99% 0.7434730, profiled log10 ratio 45.655207
+sigma 0.0200 threshold 0.5515166 size 0.005 powers at .8 and 1 1 1 bias to fail 0.2384834
+sigma 0.0400 threshold 0.6030332 size 0.005 powers at .8 and 1 0.9999996 1 bias to fail 0.1869668
+sigma 0.0800 threshold 0.7060696 size 0.004999403 powers at .8 and 1 0.8798284 0.9998807 bias to fail 0.0839304
+sigma 0.1200 threshold 0.8115790 size 0.004709064 powers at .8 and 1 0.4615652 0.9418128 bias to fail -0.0215790
+input 0.00 sigma 0.02 reject half False log10 B -0.301030
+input 0.50 sigma 0.02 reject half False log10 B -0.000000
+input 0.75 sigma 0.02 reject half True log10 B 35.126963
+input 0.80 sigma 0.02 reject half True log10 B 50.134190
+input 0.79 sigma 0.02 reject half True log10 B 46.916677
+input 0.82 sigma 0.04 reject half True log10 B 14.905111
+input 0.78 sigma 0.05 reject half True log10 B 7.668871
+He3_0.5uK signed z 26.000 two-sided Gaussian log10 tail -148.305
+He3_1uK signed z 13.500 two-sided Gaussian log10 tail -40.806
+He3_1.4uK signed z 13.333 two-sided Gaussian log10 tail -39.829
+He4_0.5uK signed z -11.000 two-sided Gaussian log10 tail -27.418
+He3_lens signed z 36.000 two-sided Gaussian log10 tail -283.078
+Common transfer + unit magnitudes: He3 minus abs(He4) at .5 uK, independent z 10.6066
+Distinct zero extra signals, not pooled
+VIP2Bayes upper 2.47e-43 ratio 0
+VIP2CLs upper 2.57e-43 ratio 0
+RS upper 1.7e-26 ratio 0
+C12gamma_per_year upper 2e-32 ratio 0
+VIP2 first run z 0.621212 p_two 0.534460 Lzero/Lbest 0.824521
+conditional acceptance range 0.336000 0.954667, total retained 0.800000 contrast 0.790000
