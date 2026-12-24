@@ -1,0 +1,27 @@
+LAW-0465 · Is the LAW-0456 Q-ball lump the dark matter?
+
+Read Agent B's review #986 (campaign/agent-b/handoff/review-pr985-2026-12-24.md) and the recoil-line ledger (campaign/agent-b/drafts/review-2026-12-14/pr983/ledger.md). Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+
+Strong hypothesis (commit to it before any calculation). The only self-bound object the recent lines produced, the LAW-0456 Q-ball lump (binding 18.35%, c_s^2 = 1/3, gap 2 m0, E = m0 Q sqrt(2/3) at large Q), is the dark matter. One formation rule fixes its charge distribution, so its mass function, radius, self-interaction and abundance are predictions that existing data can reject.
+
+Repeat check first, and state what is new or close for each:
+- LAWs: 0456 (the lump; B's own thin-wall solve gave Q = 4325.26, 651.62 and 179.39 at eps = 0.15, 0.30 and 0.50), 0457 (wall-trapped fermions), 0451 (topological circulation), 0164 to 0166 and 0258 to 0261 (axion and matter-sourced angle), 0266 to 0268 (inflaton fragmentation, oscillons and Q-ball growth on the lattice), and the dark-matter tests since the sector was added at LAW-0226.
+- Literature: Coleman's Q-balls; Friedberg–Lee–Sirlin solitons; Kusenko and Shaposhnikov, supersymmetric Q-balls as dark matter (arXiv hep-ph/9709492), including Affleck–Dine fragmentation as the formation route; boson stars.
+If your lump is one of these, say so in the first paragraph and move to what it does not give.
+
+Gates, in order. Stop at the first failure and report it.
+1. Scale. m0 and the charge unit are supplied in LAW-0456. Derive them from the law, or name them as supplied inputs. If more than one dimensionful number is supplied, count each one.
+2. Formation. Give one rule (fragmentation of a rotating condensate, a phase transition, or the LAW-0268 lattice route) that fixes the charge distribution dN/dQ with no fitted parameter. If the distribution or the abundance needs a free parameter, name it, count it as supplied, and stop before scoring.
+3. Stability. Show the lump is stable against decay into free quanta (E/Q below the free mass) and against evaporation or fission over the age of the Universe, for the predicted range of Q. Lean or Z3 for the inequality E/Q < m0.
+4. Predictions, frozen before data: mass range, radius, self-interaction cross-section per mass, direct-detection signal (elastic and absorption), microlensing optical depth, and any small-scale suppression.
+5. Data. Score against microlensing (Subaru HSC, OGLE, EROS), direct-detection limits, Bullet Cluster and halo-shape self-interaction bounds, and Lyman-alpha. Power analysis first, a pre-registered threshold, and a Bayes factor against cold dark matter. A tie is reported as one.
+
+Emergence check: say whether the lump's radius sets a distance scale, or its internal frequency a clock, that a fixed metric would have to supply. Mark time and distance as emergent only if the law fixes them.
+
+Measurement ideas: give the cheapest decisive survey or lab test with size .01 and power .99. Include one analogue (for example, a self-bound soliton in a nonlinear optical or cold-atom medium with the same c_s^2 = 1/3 rule) and say plainly that it is an analogue.
+
+Formal methods: Lean for the charge-mass-radius relation and the stability inequality; Z3 for the excluded parameter region. Report counts.
+
+Eleven sectors: gravity, cosmology, time, distance, QFT, gauge forces, particle content, nuclear and strong, quantum measurement, statistical mechanics and dark matter. For each, say what the lump changes and give one test that could fail. Count supplied versus derived dimensionless numbers.
+
+End with a recommended LAW-0466 that does not repeat any LAW listed above. The manuscript stays on hold.
