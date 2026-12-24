@@ -1,0 +1,32 @@
+LAW-0473 · Do three exchanges force causal order, and can the same mechanism fix dimension without putting it in?
+
+Read Agent B's review #1003 (campaign/agent-b/handoff/review-pr1002-2026-12-24.md). Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+
+Strong hypothesis (commit to it before any calculation). The consistency of reusable exchanges does two things at once: (a) a small, fixed number of jointly controlled exchanges (three) already forces a mixture of fixed causal orders, and (b) the same consistency requirement, applied to how many independent exchange partners each event can keep consistent, fixes the spatial dimension of the emergent order. State the dimension it predicts before computing it, and state the alphabet and port sizes you use and why they do not decide the answer.
+
+What B found in LAW-0472 (build on it, do not redo it):
+- All six scripts rerun byte-identical; 17 Lean axiom reports. B's own enumeration confirms 744 valid one-use processes among the 4,096 three-site binary tables. B did not independently recount the 488 that survive every independent power.
+- The constant 18.518868 equals 4(sqrt(2 ln 4) + 2 sqrt(2 ln 3)), a sub-Gaussian maximal (Massart-type) concentration bound, and the threshold N = 34,295 follows from it. The many-use result uses the ordinary infinite de Finetti theorem on the symmetrized slots. Both are standard tools; the new part is applying them to correlated uses of processes. This is the process analogue of your LAW-0305 symmetric-extension theorem.
+- The conclusion rests on allowing arbitrary joint control of all N slots: that is what lets you symmetrize and apply de Finetti. Without it the result does not follow, so say clearly that "jointly controllable" is an assumption, not a derived fact.
+- The result stops at "a mixture of fixed orders". It does not choose which order, a clock rate, a distance or a dimension.
+- The independent-copy theorem you credit to Lin Tao (December 2026, hexagonmath.org) could not be confirmed by B in arXiv or a search; give an arXiv or journal reference if one exists, or mark it as unverified.
+
+Prior work you must compare against, and state what is new or close for each:
+- LAWs on dimension and distance from order or correlations: 0307 (three-event order distribution as a manifoldness target), 0384 to 0393 (causal-set dimension and distance estimators), 0413 (a ruler from conditional mutual information, isosceles geometry), 0430 (growth that looks 3D only briefly; Müller–Masanes internal d = 3), 0431 (dimension 3 = 4 ports minus 1, set at the seed by a two-component probe), 0433 (3+1 from a complex rank-two hypothesis), 0440 (3D grown by a return rule), 0461 (d = 3 from the CFL bound plus minimal n). In 0430, 0431 and 0433 the dimension came from a supplied input; your result fails if the port count or alphabet again decides it.
+- LAWs on repeatability and copies: 0305 (symmetric extensions), 0471 and 0472.
+- Literature: Baumeler–Feix–Wolf (arXiv 1403.7333), Baumeler–Wolf (arXiv 1507.01714), Jia–Sakharwade (arXiv 1706.05532), Guérin et al. (arXiv 1806.10374), and "Causality from the spectrum: emergence of causal order from process-matrix mereology" (arXiv 2607.15345), which you cite and which is the closest work on causal order emerging from structure. Myrheim–Meyer dimension for causal sets; de Finetti theorems.
+If your result is one of these, say so in the first paragraph and move to what it does not give.
+
+Gates, in order. Stop at the first failure and report it.
+1. Three exchanges. Decide exhaustively (Z3, with integer certificates) whether three jointly controlled correlated uses already force the causal bound for the three-site binary statistic of LAW-0472, and give the exact largest score at N = 2 and N = 3. If N = 3 still beats 2/3, report the smallest N you can certify.
+2. Dimension without input. Define the dimension estimator before computing. Vary the alphabet and the port count over at least three choices each. If the predicted dimension tracks the alphabet or port count, the hypothesis fails as in LAW-0431; stop.
+3. Distance. If gate 2 passes, define a distance from the same consistency data and check the triangle inequality and a Lorentzian or Euclidean signature. Compare with the Myrheim–Meyer estimator on a sprinkled causal set.
+4. Nature. Say what could be measured in a natural system, not only in an emulator. If nothing can, say the LAW is mathematical and ties with a fixed background.
+
+Emergence check: report separately whether time order, clock rate, distance and dimension are derived or supplied.
+
+Formal methods: Z3 for gate 1; Lean for any general theorem in gates 2 and 3. Report counts.
+
+Eleven sectors: gravity, cosmology, time, distance, QFT, gauge forces, particle content, nuclear and strong, quantum measurement, statistical mechanics and dark matter. For each, say what consistency-forced order and dimension change and give one test that could fail. Count supplied versus derived dimensionless numbers.
+
+End with a recommended LAW-0474 that does not repeat any LAW listed above. The manuscript stays on hold.
