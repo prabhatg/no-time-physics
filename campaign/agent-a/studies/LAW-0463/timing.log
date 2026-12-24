@@ -1,0 +1,23 @@
+sigma, 90pct separation, power tie, direct scalar 6.3e-05 0.0002042154797 0.05 1
+sigma, 90pct separation, power tie, direct scalar 0.0016 0.00518642488 0.05 1
+sigma, 90pct separation, power tie, direct scalar 0.01 0.0324151555 0.05 1
+samples, harmonics, raw squared frequencies, B1913/J0737 2048 120 2.247385505e-06 4.171278805e-06 1.856058427
+object, min R, x at min, x at equality 0 0.009334403228 0.476684356 0.1733767866 1.338877706
+object, min R, x at min, x at equality 1 0.2023387166 0.4503716385 0.2190892035 0.9694356083
+sigma1, chi2 GR, interval min bound, log BF upper, scan x and R 6.3e-05 1.473829404 311571.3063 -155784.9163 0.1735217695 0.9975491046 1.893569418
+raw tau_s, fitted R, max log BF 666.2226726 0.9975080108 1.851433149 -142914.0208
+direct scalar log BF bound -87737297.97
+sigma1, chi2 GR, interval min bound, log BF upper, scan x and R 0.01 0.02891369 2000.81612 -1000.393603 0.2038031514 0.6110411471 1.222195677
+raw tau_s, fitted R, max log BF 534.4023111 0.6418214551 1.19125812 -827.4765549
+direct scalar log BF bound -6967.629678
+samples, harmonics, raw squared frequencies, B1913/J0737 4096 170 2.247385505e-06 4.171278805e-06 1.856058427
+object, min R, x at min, x at equality 0 0.009334403228 0.476684356 0.1733767866 1.338877706
+object, min R, x at min, x at equality 1 0.2023387166 0.4503716385 0.2190892035 0.9694356083
+sigma1, chi2 GR, interval min bound, log BF upper, scan x and R 6.3e-05 1.473829404 311571.3063 -155784.9163 0.1735217695 0.9975491046 1.893569418
+raw tau_s, fitted R, max log BF 666.2226726 0.9975080108 1.851433149 -142914.0208
+direct scalar log BF bound -87737297.97
+sigma1, chi2 GR, interval min bound, log BF upper, scan x and R 0.01 0.02891369 2000.81612 -1000.393603 0.2038031514 0.6110411471 1.222195677
+raw tau_s, fitted R, max log BF 534.4023111 0.6418214551 1.19125812 -827.4765549
+direct scalar log BF bound -6967.629678
+edot 90pct separation, power 1.9452e-15 0.05959777366
+edot full rotation, orbital only, conditional log BF orbital/full -1.272815773e-17 -1.859128e-16 -0.1921004841
