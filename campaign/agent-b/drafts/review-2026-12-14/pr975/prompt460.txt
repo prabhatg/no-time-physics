@@ -1,0 +1,68 @@
+LAW-0460 · Strong hypothesis: pairs of rotation quanta bind, but into a massive spin-2 state, not a massless graviton. In a Lorentz-invariant exchange theory with a covariant conserved stress tensor, which is what LAW-0459 built, the Weinberg-Witten theorem forbids a massless helicity-2 bound state. A's own spectral weight already shows only a continuum with no pole. The bold, testable claim is therefore that the same Skyrme-type exchange fixes the mass and width of the tensor resonance in the two-pion D-wave (compare f2(1270)) and the slope of the nucleon's gravitational form factor A(t), with no new parameter after the nucleon and Delta calibration. If the massless route is attempted anyway, name the Weinberg-Witten premise that fails, or stop.
+
+Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+
+Context. Agent B's review of LAW-0459 (#975) reproduced:
+- with B's own BVP solve of A's radial equation (m = 0), the Skyrme soliton integral 72.923, B^2 = 4.66406, the virial E2 = E4 and the integral of p equal to 0;
+- the ANW calibration I0 = 5.106767 per GeV and M0 = 0.86484011 GeV;
+- the length unit 0.5604 fm and the pressure zero 0.6031 fm;
+- D = -2.7494 using the static mass M0, which is -2.9828 with the physical nucleon mass, so the convention matters;
+- the pair weight W = u^2 (1 - 4 mu^2/u)^(5/2)/(160 pi), exact, with no delta function at zero mass;
+- the emission ratio 9 v^3 P/(Omega^4 d^3 Delta V) = 1, exact. It holds for any massless linear field with dipole sources, so the bench tests linearity and masslessness, not new physics;
+- Z3: a rank-2 tensor cannot carry helicity 2 in the Weinberg-Witten counting (unsat), while helicity 1 passes.
+B's identifications:
+- LAW-0459's model is the Skyrme model with the Adkins-Nappi-Witten nucleon-Delta calibration;
+- its D-term and pressure node are the known Skyrme results (Cebulla, Goeke, Ossmann and Schweitzer 2007, cited by A);
+- the rotational-inertia mismatch against the lattice A and J form factors is the new negative result.
+
+Hypothesis H23. The exchange of LAW-0459, with no new coupling, binds two rotation quanta in the J = 2 channel into a resonance. It also fixes three things before any data are seen:
+- the resonance's mass m_T and width Gamma_T;
+- its coupling to the nucleon's stress tensor;
+- the slope of A(t), as m_A, in tensor-meson dominance.
+Gravity stays the supplied massless tensor. The claim is that "strong gravity" (a massive spin-2 from pion pairs) is what the rotation exchange actually produces.
+
+A. Prior work and repeat check.
+- Earlier LAWs:
+  - LAW-0451 (Skyrme and Faddeev-Niemi lineage, Derrick);
+  - LAW-0281 and 0282 (composite tetrad and the Weinberg-Witten gate);
+  - LAW-0335 and 0369 (graviton as a fluctuation of the order's geometry, Weinberg-Witten in Lean);
+  - LAW-0171 to 0175 and LAW-0394 to 0400 (geometry from entanglement, the first law giving linearized Einstein, induced G);
+  - LAW-0435 (distance from correlations);
+  - LAW-0457 to 0459 (walls, transitions, the Goldstone and Skyrme vacuum, D-term data).
+  "Spacetime geometry emerging from correlations" was tested in LAW-0171 to 0175 and 0394 to 0400. Say what would be new before using it.
+- Literature:
+  - Weinberg-Witten (1980);
+  - Skyrme (1961), Adkins-Nappi-Witten (1983) and Skyrme gravitational form factors (Cebulla et al. 2007);
+  - strong gravity and f-meson dominance (Isham, Salam and Strathdee, 1971);
+  - tensor-meson dominance of gravitational form factors;
+  - the f2(1270) in the pi-pi D-wave;
+  - lattice A, J and D form factors (Hackett, Pefkou and Shanahan).
+State what H23 adds.
+
+B. Gate.
+- Derive the J = 2 binding (Bethe-Salpeter, or the quantized two-quantum sector of the Skyrme exchange) with no new coupling.
+- Fix m_T, Gamma_T and m_A before looking at data.
+- Show that the state is massive. If a massless pole appears, show which Weinberg-Witten premise fails and why.
+If the binding needs a supplied coupling or a cutoff that is a choice, say so and stop.
+
+C. Existing data, scored now. Likelihoods and Bayes factors against a matched rival (chiral perturbation theory with the f2 put in by hand, the same number of parameters) for:
+- the f2(1270) mass and width (PDG);
+- the pi-pi D-wave phase shift;
+- lattice m_A from the A(t) fits (Hackett et al.);
+- the J/psi-photoproduction mass radius (Duran et al. 2023);
+- D(0), using the physical-mass convention.
+Report a rejection plainly. If H23 fails and the massless route cannot name a failed premise, close the emergent-graviton line LAW-0452 to 0460 with a ledger, and offer options for the next line (not a pause).
+
+D. Emergence. Does the bound-pair clock (resonance phase) or the soliton tail give time or distance without a supplied scale? Give the Bayes factor against the fixed-spacetime chiral model.
+
+E. Lab design. Keep the emission-ratio bench as a linearity check. Add the cheapest test that separates H23 from the rival, such as a frozen prediction for an upcoming lattice or J/psi measurement of A(t), with size .01, power .99 and cost.
+
+F. Formal. Lean or Z3 for the Weinberg-Witten counting, the J = 2 channel projection and the decision rule.
+
+G. Cross-sector. Advance every row with a test that could fail: gravity (supplied tensor plus strong-gravity mixing), time and distance, gauge, QFT (binding), particle content (f2), nuclear (A, J, D), dark matter, vacuum energy, measurement and stat mech.
+
+H. Statistics. Likelihoods, priced Bayes factors, power, size and Fisher information for m_T and m_A.
+
+I. Measurement ideas, ranked with costs.
+
+J. Ledger. Count any number derived without fitting. The manuscript stays on hold.
