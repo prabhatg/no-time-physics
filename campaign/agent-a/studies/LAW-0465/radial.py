@@ -8,17 +8,27 @@ def lump(t,eps,points):
     w=sqrt(1+b*t)
     R=1/(sqrt(b)*t)
     outer=R+(34 if points==401 else 45)/sqrt(b*(1-t))
-    r=np.linspace(0,outer,points)
+    r0=1.e-3
+    r=np.linspace(r0,outer,points)
     f=(1+np.exp(2*sqrt(b)*(r-R)))**(-.5)
     def ode(r,Y):
         y,p=Y
-        return np.array([p,b*y*((1-y*y)*(1-3*y*y)-t)])
+        return np.array([p,b*y*((1-y*y)*(1-3*y*y)-t)-2*p/r])
     def bc(left,right):
-        return [left[1],right[0]]
-    sol=solve_bvp(ode,bc,r,[f,-sqrt(b)*f*(1-f*f)],S=np.diag([0.,-2.]),tol=eps,max_nodes=50000)
-    assert sol.success,sol.message
+        # Regular series in the value at r0, avoiding singular mesh refinement.
+        y=left[0]
+        g=b*y*((1-y*y)*(1-3*y*y)-t)
+        gp=b*(1-12*y*y+15*y**4-t)
+        return [left[1]-r0*g*(1/3-r0*r0*gp/45),right[0]]
+    seed=solve_bvp(ode,bc,r,[f,-sqrt(b)*f*(1-f*f)],tol=1.e-5,max_nodes=50000)
+    assert seed.success,(t,seed.message)
+    sol=solve_bvp(ode,bc,seed.x,seed.y,tol=eps,max_nodes=50000)
+    assert sol.success,(t,eps,sol.message)
     x=np.linspace(0,outer,16001)
-    y,dy=sol.sol(x)
+    y,dy=sol.sol(np.maximum(x,r0))
+    f0,p0=sol.sol(r0)
+    y[x<r0]=f0+.5*p0/r0*(x[x<r0]**2-r0**2)
+    dy[x<r0]=p0*x[x<r0]/r0
     assert y[0]>.1 and y.min()>-1e-7 and max(dy)<1e-7
     def integral(u):
         return 4*pi*simpson(u*x*x,x=x)
