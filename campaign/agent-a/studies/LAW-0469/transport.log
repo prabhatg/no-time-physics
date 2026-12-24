@@ -1,0 +1,19 @@
+q A to B MeV 3000 15.68801237
+A curv10 curv20 drift/q per a a_max1pct rms at a=1e-16 in q -8.16517432e-10 -8.165322266e-10 1.869305719e+13 5.349579739e-16 0.1168210963
+B curv10 curv20 drift/q per a a_max1pct rms at a=1e-16 in q -2.894580303e-09 -2.894660105e-09 1.090641382e+13 9.168916718e-16 0.09113200779
+q A to B MeV 10000 29.12582813
+A curv10 curv20 drift/q per a a_max1pct rms at a=1e-16 in q -1.580636007e-10 -1.580638544e-10 1.288804212e+13 7.759130448e-16 0.1784246749
+B curv10 curv20 drift/q per a a_max1pct rms at a=1e-16 in q -5.283013132e-10 -5.28302164e-10 7.467057387e+12 1.339215635e-15 0.1413950415
+q A to B MeV 12375 30.91813947
+A curv10 curv20 drift/q per a a_max1pct rms at a=1e-16 in q -1.18361971e-10 -1.183620949e-10 1.204545702e+13 8.301885084e-16 0.1920833123
+B curv10 curv20 drift/q per a a_max1pct rms at a=1e-16 in q -3.960581015e-10 -3.960585142e-10 6.965127214e+12 1.435723956e-15 0.1524731738
+bins a P_B q_end_A conditional mean q_end_B 1024 0 0.3530200304 12375 12375
+bins a P_B q_end_A conditional mean q_end_B 1024 1e-17 0.345493808 12373.5096 12373.75997
+bins a P_B q_end_A conditional mean q_end_B 1024 3e-17 0.330797673 12370.5288 12371.28024
+bins a P_B q_end_A conditional mean q_end_B 1024 1e-16 0.2831061062 12360.09599 12362.60544
+bins a P_B q_end_A conditional mean q_end_B 1024 3e-16 0.1772016717 12330.28797 12337.87302
+bins a P_B q_end_A conditional mean q_end_B 4096 0 0.3530200304 12375 12375
+bins a P_B q_end_A conditional mean q_end_B 4096 1e-17 0.3454990936 12373.50957 12373.76025
+bins a P_B q_end_A conditional mean q_end_B 4096 3e-17 0.3308130386 12370.52871 12371.28106
+bins a P_B q_end_A conditional mean q_end_B 4096 1e-16 0.2831515918 12360.0957 12362.60819
+bins a P_B q_end_A conditional mean q_end_B 4096 3e-16 0.1772935752 12330.2871 12337.88127
