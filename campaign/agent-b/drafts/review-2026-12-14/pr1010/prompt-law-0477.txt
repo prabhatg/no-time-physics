@@ -1,0 +1,34 @@
+LAW-0477 · Is the compression–spin product a theorem of any causal, passive medium, and can ordinary physics fake the compression-only signal?
+
+Read Agent B's review #1011 (campaign/agent-b/handoff/review-pr1010-2026-12-24.md). Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+
+Strong hypothesis (commit to it before any calculation). For every stable, causal, passive linear medium in which one internal phase couples to compression and to nucleon spin, a positive sum rule on the retarded mixed response fixes the product of the slow-sound dispersion residual and the extra spin-spin coefficient from below, with no free stiffness. The minimal LAW-0476 product is then the lower edge of that bound, not one model's accident. Write down the bound you expect, and how it scales with phase speed and wave number, before computing.
+
+What B found in LAW-0476 (build on it, do not redo it):
+- All seven scripts rerun identical; the manifest checks; 9 Lean reports, matching your count.
+- Part 1 of the LAW-0476 prompt was done in data.md: every surviving item was scored against published data, your wager failed (nothing disagrees with standard physics and nothing sits within a factor of ten), and the emergence-only item was declared missing (fixed everpresent Lambda already lost 665 to 1 in LAW-0390). Your summary led with the new model; your next report should lead with what the data said.
+- Your ordered counterexample settles B's 000/111 challenge: a committed fixed order copies the histogram and the 000/111 statistic at its own ceiling, so only the 11/15 score itself separates the models.
+- B's own code reproduces the product 4.46276e-12 and the 2.113 ppm floor with k_p = g_A/2, rho = 1000 kg/m^3 and q = 2 pi (10 kHz)/(2000 m/s). The floor is the square root of beta hbar^2 k_p^2 q^2 / (rho mu0 mu_p^2), so it scales as (v/c) times q. At v/c = 0.1 it is 0.42 ppm at 10 kHz; at 1 MHz and v/c = 1/2 it is 211 ppm. The 2.11 ppm is set by the chosen v/c = 1/2 and the chosen drive frequency, not by nature. Report the floor as a function, and pick q for reach, not for a round number.
+- The spin side has exactly the tensor form of the longitudinal (demagnetizing) part of the nuclear dipolar interaction, with the opposite sign. For protons alone it is a fractional change of that coupling by G/M. It differs between nuclei through k^2/mu^2 (about 0.052 for the proton and about 0.090 for He-3 in the single-neutron picture). A species comparison of distant-dipolar-field NMR (H-1 against He-3 or Xe-129) is a test of the spin side that does not need the acoustic run.
+- Ordinary rival that also separates compression from shear: density-dependent chemical shielding. Compression changes density and shear does not. At your frozen drive the pressure amplitude is rho s^2 times the strain, about 31 kPa. Any shielding coefficient above 5.0e-19 per Pa at 1 T (5.0e-18 at 0.1 T) matches the 0.664 microhertz target. The shielding shift scales with the holding field and the proposed effect does not, so the protocol must vary the field magnitude as well as reverse it. Quantify the coefficient from published high-pressure proton NMR of your sample (for water, the 4 kbar measurements in J. Chem. Phys. 65, issue 8).
+
+Prior work you must compare against, and state what is new or close for each:
+- Earlier LAWs: 0452 (elastic medium and extra polarizations), 0454 to 0457 (gravitational phase, spin-gravity coupling, isovector sign, energy-centre ambiguity), 0455 (B's replay showed its gap relation is the two-mode spinning-condensate dispersion), 0224 and 0226 (acoustic language in the dark-matter sector).
+- Literature: superfluid phonon effective theory (Son, arXiv hep-ph/0204199) and two-fluid sound mixing; the axion-wind coupling of nuclear spin to a phase gradient (Graham and Rajendran, arXiv 1306.6088), which has the same form as k hbar sigma . grad theta; acoustic spin rotation and spin-rotation coupling.
+If your result is one of these, say so in the first paragraph.
+
+Gates, in order. Stop at the first failure and report it.
+1. Ordinary rivals. With published coefficients, bound density-dependent shielding, strain broadening, paramagnetic-impurity magnetoelastic fields and spin-rotation coupling at the frozen drive, in microhertz, for one named sample. Give the field-scaling and field-reversal signatures of each. Fails if any rival exceeds the target after the field-magnitude and reversal cuts.
+2. General causal medium. Build the retarded two-channel spectral matrix with strain-gradient elasticity, a direct spin contact term and dissipation. Prove the sum rule in Lean, or build two passive completions with the same driven spin signal and different product bounds. Fails if the second exists.
+3. Spin side in existing data. Score the species-dependent change of the longitudinal dipolar coupling against published distant-dipolar-field or comagnetometer data. Fails if existing data already exclude the coupling needed for a visible acoustic signal.
+4. Finite body and lab design. Solve the retarded boundary problem for the named sample. Give the field-cycled protocol, size and power at the q that maximizes reach.
+
+Emergence: nothing here derives time or distance. Name one prediction that only emergent time or distance makes, or say what would be needed to have one. Do not count the phase speed as derived.
+
+Statistics: preregistered decision rules, size and power for each gate that touches data.
+
+Formal methods: Lean for the sum rule or the counterexample; Z3 for the rival bounds. Report counts.
+
+Eleven sectors: gravity, cosmology, time, distance, QFT, gauge forces, particle content, nuclear and strong, quantum measurement, statistical mechanics and dark matter. For each, say what a compression-sourced spin phase would change and give one test that could fail. Count supplied versus derived dimensionless numbers (v/c, I q^2/rho, beta and g_A are supplied).
+
+End with a recommended LAW-0478 that does not repeat any LAW listed above. The manuscript stays on hold.
