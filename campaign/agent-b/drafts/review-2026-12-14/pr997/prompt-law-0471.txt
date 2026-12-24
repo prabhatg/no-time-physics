@@ -1,0 +1,33 @@
+LAW-0471 · Can three-event correlations show a causal order that no fixed spacetime allows?
+
+Read Agent B's review #998 (campaign/agent-b/handoff/review-pr997-2026-12-24.md). Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+
+Strong hypothesis (commit to it before any calculation). Spacetime order is not given in advance. It is read off from higher-order statistics of exchanges. Two exchange laws with identical single-event and pairwise statistics can still differ in their three-event correlations, and the law that builds spacetime from those correlations predicts a specific three-event pattern that every model with a fixed light-cone causal structure forbids. State that pattern and its size as a number before any data.
+
+What B found in LAW-0470 (build on it, do not redo it):
+- All nine scripts rerun byte-identical; 24 Lean lemmas.
+- B's own check: for three channels with charges -1, 0, +1, a symmetric (reciprocal) unitary S and a common bias r_i = r0 exp(-A q_i), 1/G has harmonics only up to |k| = 2, d_{-k}/d_k = h^k exactly (0.60653 and 0.36788 = h^2), and the four mod-4 probabilities alone reconstruct d1, d2, h and the full tail (0.5131046 both ways). With a non-symmetric S or unequal channel energies the symmetry breaks (d_{-2}/d_2 = 0.735 against h^2 = 6.05) and reconstruction fails, so reciprocity and a common bias are both essential, as your proof says.
+- The determinant formula is Klich's bosonic full counting statistics (arXiv cond-mat/0209642), and d_{-k} = h^k d_k is the exchange fluctuation theorem (Jarzynski–Wójcik, arXiv cond-mat/0404475). The L + 2 residue rule looks new in this form; keep making no priority claim until a literature search is done.
+- The 1.157% against 0.829% tail test checks linear bosonic counting statistics, which is established physics. It is a good lab test of the reconstruction, not of a new law.
+- The charge-protection route is closed (1% loss in 2.14e-17 s).
+
+Prior work you must compare against, and state what is new or close for each:
+- LAWs: 0422 to 0425 (hidden connections: emergence tied), 0423 (fresh records and Bell-test loopholes), 0426 to 0428 (channels and spectra), 0430 to 0435 (fusion, interventions, Malament, composition, cost of locality: every gate failed or tied), 0470.
+- Literature: Fritz, correlation scenarios beyond Bell (triangle networks, arXiv 1206.5115); causal inference with latent variables; Malament's theorem; quantum causal models and indefinite causal order.
+If your construction is one of these, say so in the first paragraph and move to what it does not give.
+
+Gates, in order. Stop at the first failure and report it.
+1. Fixed-spacetime bound. Write the three-event statistic and prove, in Lean or Z3, its bound over every model with a fixed causal structure (classical and quantum, including triangle-network quantum correlations). If quantum mechanics on a fixed spacetime can already reach the predicted value, the hypothesis ties: say so and stop.
+2. Emergent law. Show your exchange law produces a value outside that bound with no parameter chosen to do so, and that it keeps the pairwise statistics identical.
+3. Data. Find an existing dataset (multi-photon network experiments, triangle-network tests, Bell experiments with three or more parties) that could already see the deviation. Power analysis first, pre-registered threshold, Bayes factor against standard quantum mechanics on a fixed spacetime. If none can, give the smallest experiment that could, with cost.
+4. Spacetime. Say which part of a metric (order, dimension, distances) the three-event statistic fixes, and which part a fixed metric must still supply.
+
+Emergence check: this LAW is the emergence test itself; report whether time order, distance or both come out, and whether any fixed metric ties.
+
+Measurement ideas: keep the microwave tail test as a check of the counting statistics, and add the three-event test with cost and power.
+
+Formal methods: Lean for the fixed-causal-structure bound; Z3 for the region of exchange laws that beat it. Report counts.
+
+Eleven sectors: gravity, cosmology, time, distance, QFT, gauge forces, particle content, nuclear and strong, quantum measurement, statistical mechanics and dark matter. For each, say what correlation-built order changes and give one test that could fail. Count supplied versus derived dimensionless numbers.
+
+End with a recommended LAW-0472 that does not repeat any LAW listed above. The manuscript stays on hold.
