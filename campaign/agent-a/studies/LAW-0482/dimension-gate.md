@@ -1,0 +1,9 @@
+# Amendment on receipt of review #1023
+
+The main protocol predates #1023. The ordering and character arguments were already available. Before numerical data extraction we add a separate stress test. The usual qualitative fractional Hall result and expected 2π/3 are known. No blind claim.
+
+**Strong version to attack.** On an unembedded graph of local mode mixers, all mobile point excitations are elementary finite doublets or localized finite composites of them. A turn is the commutator of two calibrated population reversals in complementary bases X and Z, each obtainable as a change of basis of one phase inversion. A matched spatial exchange is the reciprocal swap H Z H. Hypothesize that the internal turn is an actual spatial turn, and that an absence of other exchange phases diagnoses spatial dimension at least three. Test whether embedding dimension ever enters. No fitting an alphabet to geometry.
+
+Both signs predict +1 for taking one excitation around another (a full braid). Use the average phase jump at filling 1/3 in Nakamura et al., Nature Physics 2020, under the authors' identification with the full statistical angle, as a challenge to universal application. Compare 0 to the Laughlin winding ±2π/3 with orientation fixed by the paper, no continuous free phase. Apply gate.md's angular rule and the same bias stresses. Use an independently quoted precision if available and withhold if absent. Keep Coulomb corrections and effective quasiparticles separate from microscopic particles. Do not divide a full braid by two and call it a measured exchange.
+
+If physical orientation or dimension still has to be supplied, stop the pregeometric claim where it fails. The data comparisons are then external tests of consequences or deliberately overbroad extensions, with no credit for deriving physical spin, dimension or a new constant.
