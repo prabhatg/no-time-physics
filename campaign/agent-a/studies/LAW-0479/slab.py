@@ -107,3 +107,14 @@ def output():
     print('HB, red giant illustrative unit photon and electron coeff')
     fmt(1/137.036/(2*pi*f),.000511/f,1.3e-13*f/.000511)
 if __name__=='__main__':output()
+
+if __name__=='__main__':
+    Z=NormalDist()
+    z=Z.inv_cdf(.995)
+    def detect(x):return Z.cdf(x-z)+Z.cdf(-x-z)
+    print("late prospective 1% two-sided absolute rule: null, uniform 25 um and modulated 25/75/100/150 um at 1e-20 T SE")
+    print(*["%.9g"%detect(s) for s in [0,abs(result(25)[1])/gamma/1e-20]+[
+        abs(result(t,k=2*pi/1000)[1])*.5/gamma/1e-20 for t in (25,75,100,150)]])
+    print("late hypothetical linear Lee matched test power range for arbitrary correlation")
+    ratios=[(w/3)/.318771502,((1-w)/3)/42.543742]
+    print(*["%.9g"%detect(s) for s in (ratios[0]-ratios[1],sum(ratios))])
