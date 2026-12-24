@@ -1,0 +1,23 @@
+negative_frequency_squared unsat
+lower_below_both unsat
+upper_above_both unsat
+positive_gap unsat
+zero_gap_healthy unsat
+slow_1 unsat
+fast_1 sat x=6454974
+TT_required_1 unsat
+slow_-1 unsat
+fast_-1 sat x=6454974
+TT_required_-1 unsat
+tensor_added sat t=2 x=7000000
+lower_weight unsat
+sub_GR_floor unsat
+static_twin unsat
+dark_outgoing sat r=-1
+dilation_dark unsat
+uniform_force unsat
+newton_fixed sat g=2 b=4
+scale_pair sat a=1 b=2 u=2 v=1
+phase_not_translation unsat
+energy_derivative unsat
+exclusions 16 witnesses 6
