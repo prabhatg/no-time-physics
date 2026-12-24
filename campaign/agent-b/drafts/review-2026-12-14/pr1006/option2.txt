@@ -1,0 +1,13 @@
+LAW-0475 · Lab and data package for every surviving prediction from LAW-0452 to 0474. There is no new theory in this LAW.
+
+Read Agent B's review #1007 and the ledgers in pr977/ledger.md, pr983/ledger.md, pr991/ledger.md, pr995/ledger.md and pr1006/ledger.md. Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+
+Freeze each prediction, preregister its decision rule, and write a protocol a real lab or data owner could run. Put the tests on nature first, then the analogues:
+1. Three-node committed-record test (LAW-0473 and 0474): block sizes 1 to 4, predicted majority scores 1, 7/9, 11/15, 5/7 against 2/3, and pair-empty rate lambda/4. Close the timing loophole with spacelike separation of record commitment and setting choice, as in Bell freedom-of-choice tests. State that standard quantum theory with localized records predicts 2/3 (Vilasini and Renner, arXiv 2408.13387), so a null result bounds the exceptional-exchange rate; give that bound.
+2. Annual nEDM modulation, 3.96e-26 e cm (LAW-0454 and 0455), from time-stamped nEDM data.
+3. Isovector spin-gravity sign flip (LAW-0456): Xe129/H -2.400 nHz, Xe129/He3 -2.066 nHz; state the CP-odd coupling being tested (LAW-0457).
+4. Tagged-photon deuteron missing mass (LAW-0466 and 0467): onset at or below 1.151 GeV versus at or above 1.601 GeV; name an existing facility and the coupling reach.
+5. Analogues, labelled as analogues: LAW-0458 release (1119.71 vs 844.05 Hz); LAW-0460 32-channel drive; LAW-0461 four-cell resonator (Y = -0.562564); LAW-0462 free frame (±2.25e-6 N m s); LAW-0463 two rotors (±204.622 vs 200 μN m s); LAW-0465 cold-atom ramp (0.896 vs 1.442); LAW-0467 oscillator softening (35.5%); LAW-0468 oscillator memory (207 Hz, 40.1 Hz split); LAW-0469 switching probabilities and the 2/sqrt3 frequency.
+6. Closed tests on record: the pion D-wave relation (LAW-0460); Q-ball nucleon destruction at the illustrative coupling.
+
+For each: frozen number and uncertainty, matched rival, decision rule, size, power, cost, data owner or lab type, and what a positive result would and would not show. Rank by cost per bit of evidence. Reuse the conventions of LAW-0424 and 0436. Lean or Z3 for each decision rule. The manuscript stays on hold.

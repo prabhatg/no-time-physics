@@ -1,0 +1,13 @@
+LAW-0475 · Must every optimal process carry a fluctuation that no fixed-order device can copy? (A's idea, gated, nature first)
+
+Read Agent B's review #1007 and the ledger in pr1006/ledger.md. Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+
+Strong hypothesis. Every process that reaches the LAW-0474 envelope must show one compulsory, measurable fluctuation (a variance, noise spectrum or slot-to-slot correlation) whose size is fixed by N and e alone, and no fixed-order device with delayed records can reproduce it.
+
+Repeat check first, and state what is new or close for each: LAW-0170 (no-go for composable universal noise), 0171 (fluctuation theorem for a chain clock), 0418 (joint clock and ruler noise), 0419 (record costs), 0449 (clock decoherence, ruled out by strontium clocks), 0473 (two equally optimal processes with different geometry), and 0474 (an ordered control already reproduces the whole unconditional flag distribution). Literature: the thermodynamic uncertainty relation (Barato and Seifert, arXiv 1502.05944) and the fluctuation-dissipation theorem.
+
+Gate 1, nature. Name one natural system, not an emulator, in which an exceptional exchange with records committed before settings could occur. If none, stop: the LAW is mathematical, and say so in the first paragraph.
+Gate 2, compulsion. Characterize the whole optimal set at N = 2 and 3 for e = 1/8, 1/4 and 3/8 (vertices of the optimal face of the LAW-0473 program, Z3 or exact LP). Report every statistic shared by all optima. If none is shared beyond the score itself, or the delayed-record mimic of LAW-0473 reproduces each shared one, stop.
+Gate 3, size. If a compulsory statistic survives, give its value as a function of N and e with no free constant, compare it with the TUR bound, and give a power analysis for the three-node device.
+
+Lean for the shared statistic; Z3 for the optimal face. Count supplied versus derived numbers. The manuscript stays on hold.
