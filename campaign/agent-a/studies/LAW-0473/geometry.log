@@ -1,0 +1,45 @@
+partners 2 alphabet 2 full and restricted ranks 2 2
+partners 2 alphabet 3 full and restricted ranks 4 2
+partners 2 alphabet 4 full and restricted ranks 6 2
+partners 3 alphabet 2 full and restricted ranks 3 3
+partners 3 alphabet 3 full and restricted ranks 6 3
+partners 3 alphabet 4 full and restricted ranks 9 3
+partners 4 alphabet 2 full and restricted ranks 4 4
+partners 4 alphabet 3 full and restricted ranks 8 4
+partners 4 alphabet 4 full and restricted ranks 12 4
+fixed order witness /6 [[3, 1, 1, 1], [1, 4, 0, 1], [1, 0, 1, 4], [1, 1, 0, 4], [1, 1, 4, 0], [1, 4, 1, 0], [1, 0, 4, 1], [3, 1, 1, 1]]
+primary saturation sat
+primary
+distinct 7 Fisher-Rao radians and Betti(0,1,2)
+0.000000000 7 0 0
+1.171371087 2 1 0
+1.324290471 1 0 0
+2.094395102 1 0 0
+2.461918835 1 0 0
+bias 0 rank 2 eigenvalues 0.000000000 0.333333333 0.333333333
+bias 0.5 rank 3 eigenvalues 0.096969697 0.371212121 0.371212121
+bias -0.5 rank 3 eigenvalues 0.096969697 0.371212121 0.371212121
+alternate
+distinct 7 Fisher-Rao radians and Betti(0,1,2)
+0.000000000 7 0 0
+0.428617693 4 0 0
+0.472689473 2 1 0
+0.784214741 2 0 1
+0.907144058 2 0 0
+1.093642593 1 0 0
+bias 0 rank 2 eigenvalues 0.000000000 0.030000000 0.030000000
+bias 0.5 rank 3 eigenvalues 0.049371069 0.049371069 0.182622874
+bias -0.5 rank 3 eigenvalues 0.049371069 0.049371069 0.182622874
+symmetric
+distinct 4 Fisher-Rao radians and Betti(0,1,2)
+0.000000000 4 0 0
+0.683219349 2 0 0
+1.077336253 1 0 0
+bias 0 rank 0 eigenvalues 0.000000000 0.000000000 0.000000000
+bias 0.5 rank 3 eigenvalues 0.015408805 0.015408805 0.182622874
+bias -0.5 rank 3 eigenvalues 0.015408805 0.015408805 0.182622874
+threshold eligible 851 1200
+p 0.666666667 rejection 0.000890711983
+p 0.733333333 rejection 0.972108058
+p 0.726000000 rejection 0.909240353
+point likelihood ratio at 880 259632.33
