@@ -45,8 +45,8 @@ theorem matching (s m a j d da dj dd f i : ℝ)
     d=(8*m^2+2*s)*da+2*a-4*j-4*s*dj+4*m*i*j := by
   linear_combination 2*h-g
 
-theorem slope (m i d a : ℝ) (h : d=8*m^2*a+2*m*i) (hm : 0<m) (hd : d<0) :
-    4*m*a+i<0 := by
+theorem slope (m i d a : ℝ) (h : d=8*m^2*a+2*m*i) (hm : 0 < m) (hd : d < 0) :
+    4*m*a+i < 0 := by
   by_contra hn
   have hp := mul_nonneg hm.le (le_of_not_gt hn)
   nlinarith
