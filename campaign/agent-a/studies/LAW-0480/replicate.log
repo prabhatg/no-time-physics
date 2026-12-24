@@ -1,0 +1,11 @@
+assumed transfer only. b, prediction, observed, SD, z0, z1, power, log10BF01, log10BF0free, numerical gate
+laser 1 -0.002100806 0.0073 0.0018 4.055556 5.22267 0.07955072 2.351434 3.376029 low-power
+attenuated 1 -0.002100806 0.0034 0.0038 0.8947368 1.447581 0.02241531 0.2811917 2.579029 low-power
+heralded 1 -0.002100806 0.0064 0.0119 0.5378151 0.7143535 0.01117173 0.04800165 1.992214 low-power
+23C-raw -0.3816767 0.0008018288 -0.0014 8e-05 -17.5 -27.52286 1 97.9894 4.92305 undecided
+23C-geometry -0.3681274 0.0007733644 -0.0014 8e-05 -17.5 -27.16706 1 93.76394 4.907353 undecided
+30C-raw -0.06601636 0.0001386876 0.0011 0.0004 2.75 2.403281 0.01463918 -0.3879858 0.1776217 low-power
+30C-geometry -0.05835517 0.0001225929 0.0011 0.0004 2.75 2.443518 0.01359746 -0.3456379 0.1240494 low-power
+bias SD 0 full rule correct, wrong under either point 0.99 0
+bias SD 10 full rule correct, wrong under either point 0.99 1.54091593e-05
+bias SD 15 full rule correct, wrong under either point 0 0
