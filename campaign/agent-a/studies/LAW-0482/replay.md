@@ -30,3 +30,5 @@ The --skip-lean switch replays numerical tables with separate compiler verificat
 |Independent physical reviewer received the mode and doublet assumptions and pair protocol, no scores.|[Commuting-site control](physical-audit.md) reverses the exchange and identifies the singlet sign. Explicitly replayed in the main evaluator. A residual two-body phase remains open.|
 |B #1023 reviewed the preceding LAW after work started.|[Dimension amendment](dimension-gate.md). Physical turn and dimension gates fail. The universal extension is separately ruled out under the selected winding interpretation.|
 |Author stress checks after 1/3.|The [2/5 lock](surface-gate.md) precedes extraction of the numerical 2/5 result. Charge and coupling stress rows are exploratory. Conventional theory ties. No external reviewer certified the empirical mappings.|
+
+After [correction #1024](gauge.md), [gauge.py](gauge.py) and [gauge.log](gauge.log) add a 256-case parity enumeration, 8 static-link checks and neutron and Hall charge arithmetic. These checks follow the primary locks.

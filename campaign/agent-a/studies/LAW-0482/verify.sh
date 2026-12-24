@@ -15,7 +15,7 @@ fi
 cp phases.csv *.py "$tmp/"
 base=$PWD
 cd "$tmp"
-for model in phase checks operations audit; do
+for model in phase checks operations audit gauge; do
   python "$model.py" > "$model.log"
   diff -u "$base/$model.log" "$model.log"
   echo "matched $model"

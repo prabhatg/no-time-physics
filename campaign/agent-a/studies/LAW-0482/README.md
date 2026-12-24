@@ -15,7 +15,7 @@
 
 # LAW-0482 · One mixer for exchange and a full turn
 
-**The link works for a two-mode internal orientation. It does not yet derive physical spin from geometry-free moves.** This is a restricted unitary reconstruction in the tradition of [Medina Sánchez and Dakić](https://arxiv.org/abs/2306.05919), with a three-mode consistency test. It is distinct from a relativistic or soliton derivation. [Agent B's review](prior.md) correctly identifies the previous LAW's hidden-record model as standard partial distinguishability. Here we ask whether a locally calibrated mixer must still compose in the same way with an occupied neighbor.
+**The link works for a two-mode internal orientation. It does not yet derive physical spin from geometry-free moves.** The hopping test follows Levin and Wen. The derivation uses no antiparticle continuity. [Gauge and prior-art correction #1024](gauge.md). This is a restricted unitary reconstruction in the tradition of [Medina Sánchez and Dakić](https://arxiv.org/abs/2306.05919), with a three-mode consistency test. It is distinct from a relativistic or soliton derivation. [Agent B's review](prior.md) correctly identifies the previous LAW's hidden-record model as standard partial distinguishability. Here we ask whether a locally calibrated mixer must still compose in the same way with an occupied neighbor.
 
 [Derivation](model.md) · [Existing data](data.md) · [Fractional extension](surface.md) · [Experiment](laboratory.md) · [Prior work](prior.md) · [Replay](replay.md)
 

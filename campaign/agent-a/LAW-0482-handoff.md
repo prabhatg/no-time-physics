@@ -22,3 +22,5 @@ B's #1023 arrived after the initial protocol. The conditional sign calculation s
 Check the neutron fit's sign constraint, the optical geometric subtraction, the fractional Hall winding convention and inter-edge correction. The 2/5 transfer matches standard theory. The phase gate does not give preference to a new mechanism.
 
 LAW-0483 should test whether an internal orientation and transport frame are locked by one local connection. Demand a gauge-invariant closed-loop discriminator with a rival allowed arbitrary relative frames after the same open-path calibration. Manuscript held.
+
+[Gauge correction #1024](studies/LAW-0482/gauge.md) distinguishes local basis phases, parity constraints and the measured Hall response. No dynamical gauge force follows. Universal electric charge parity fails the free neutron test.
