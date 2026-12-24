@@ -1,0 +1,10 @@
+Analytic design and synthetic checks only. Units 1e-26 e cm.
+36-window injected coefficient -3.960000 SE 0.643724 residual df 32
+threshold 1.924289 worst size 0.005411324
+one: nominal amplitude 3.96 net power lower bound 0.9949951
+six: nominal amplitude 23.76 net power lower bound 0.9980000
+half_transfer: nominal amplitude 1.98 net power lower bound 0.3805058
+Blum_extrapolation: nominal amplitude 8.25 net power lower bound 0.9980000
+all months AR1 SE 0.841827, misses target
+remove first quarter yearly SE 0.840127, misses target
+Collinear annual nuisance correctly rejected.
