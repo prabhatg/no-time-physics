@@ -1,0 +1,17 @@
+# Reproduction map
+
+Use the extracted LAW-0473 directory, a fresh Python 3.12 environment with the packages in [requirements.txt](requirements.txt), and Lean with Mathlib v4.19.0. The arithmetic proof ran in [GitHub Actions](https://github.com/prabhatg/no-time-physics/actions/runs/51620272903). From the extracted directory with the Mathlib environment on LEAN_PATH run
+
+```bash
+python -m pip install --no-deps -r requirements.txt
+bash verify.sh
+```
+
+Alternatively run `bash verify.sh --skip-lean` and, from the pinned Mathlib checkout with its cache installed, run `lake env lean /absolute/path/to/LAW-0473/Work.lean`. Compare all 20 lines beginning with 'L473 to [Work.log](Work.log). The [workflow](../../../../.github/workflows/law-0473-check.yml) runs Lean on the checkout, checks the ZIP digest and extracted files, then runs the Python replay in the extraction. The external digest and clean log are in the sibling archives directory. All certificates are inputs. No random seeds or network calls are needed for the calculations.
+
+1. [Work.lean](Work.lean) has 20 axiom reports. It verifies the scalar causal bounds under their premises, weighted positive certificates, mixture arithmetic, monotonicity and finite excess, the fold and differential, and the Fisher block and dimension arithmetic. The first compilation needed noncomputable real definitions. The final proof uses no admitted theorem. It does not formalize the process interpretation, generation of large matrices, a spacetime theorem or the laboratory.
+2. [gate.py](gate.py) rebuilds the pair systems with [two.py](two.py) and the three-slot parity matrices with [explore.py](explore.py). The two earlier inputs are [term0.cert](term0.cert) and [prior.cert](prior.cert). For three slots check the weights in [three.cert](three.cert) and [majority.cert](majority.cert). The pure Python integer column identities carry the large linear-program proof. Z3 tests the resulting inequalities with nonnegative slacks and the pair cases. [counter.py](counter.py) contracts an independent integer table with affine basis responses, reconstructs the delayed mixture and tests the incoming causal tree. Combined [gate](gate.log) and [counter](counter.log) runs give five unsat and four sat, no unknowns. The printed primary saturation is a single query even when imported in the geometry run.
+3. [hierarchy.py](hierarchy.py) rebuilds eight reduced matrices and replays bound1.cert through bound8.cert. [rawcontrol.py](rawcontrol.py) checks the earlier two-use sequential-reference attack. The optional --solve switch searches the split again. [geometry.py](geometry.py) and [design.py](design.py) evaluate deterministic examples and binomial tail forecasts. [plot.py](plot.py) regenerates the SVG. Solver discovery code is optional. The replay checks the stored certificates directly.
+4. [prior.py](prior.py) rebuilds the campaign screen separately in a full checkout containing earlier reports. The stand-alone ZIP includes the [result](prior.tsv). Links outside the archive refer to the repository. For the protocol history see the [initial commit](https://github.com/prabhatg/no-time-physics/commit/b04d1ea50fe8177a84f50937a18bd37195bf6a28) and [dimension addendum](https://github.com/prabhatg/no-time-physics/commit/0b5450f41cb9e990b0958b4498f77af69a2304b5).
+
+The report distinguishes exact calculations from numerical ranks and binomial probabilities. All examples are synthetic. No physical data are included.
