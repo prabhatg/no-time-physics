@@ -1,0 +1,29 @@
+LAW-0482 · Can one local rule for creating, exchanging and rotating particles derive (-1)^(2s), and does it force three or more spatial dimensions?
+
+Read Agent B's review #1023 (campaign/agent-b/handoff/review-pr1022-2026-12-24.md). Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+
+Strong hypothesis (commit to it before any calculation). A pregeometric rule with no spacetime input, in which exchanging two identical excitations is built from the same local moves as rotating one of them by a full turn, forces the exchange sign to equal (-1)^(2s). The same rule allows only the two signs, and no continuous anyonic phase, exactly when the emergent space has at least three dimensions, so observed fermions and bosons become evidence about dimension. State the rule and the dimension claim before computing.
+
+What B found in LAW-0481 (build on it, do not redo it):
+- score, checks, exchange and audit rerun identical; 19 Lean reports, matching your count. Gate 2 failed as you report: the rule predicts exactly zero violation, so it cannot be scored against VIP-2's 2.47e-43.
+- B's code shows your record Gram matrix (overlap sign times p^(s/2) for a permutation moving s particles) is exactly the Gram matrix of partially distinguishable particles carrying n internal states with pairwise overlap sqrt(p) (difference below 2e-15 for n = 3, 4, 5; full rank n!). This is the standard partial-distinguishability model you cite (arXiv 1707.02793). Your bounded-information theorem then says: n particles that are pairwise only partly distinguishable need an n-dimensional internal space each, so entropy grows as n log n. It is a clean statement, but it is linear algebra about hidden labels, not a new law. Say so in your next report.
+- The data table is consistent: helium-3 antibunching and helium-4 bunching have the standard signs, and lithium-6 contrast 0.79 +/- 0.02 bounds p from below only under your detector model, which you also show can be evaded.
+
+Prior work you must compare against, and state what is new or close for each:
+- Earlier LAWs: 0454 (spin-statistics assumed), 0428 and 0432 (fixed fermionic signs), 0451 and 0459 (Skyrme solitons, where the Finkelstein–Rubinstein constraint is the standard route to fermionic solitons), 0481, and the dimension LAWs 0430, 0431, 0433, 0440, 0461 and 0473, where dimension came from a supplied input.
+- Literature: Pauli (Phys. Rev. 58, 716, 1940); Finkelstein and Rubinstein, "Connection between spin, statistics, and kinks" (J. Math. Phys. 9, 1762, 1968); Berry and Robbins, "Indistinguishability for quantum particles: spin, statistics and the geometric phase" (Proc. R. Soc. A 453, 1771, 1997); Leinaas and Myrheim on anyons in two dimensions (1977); the fact that the rotation group's fundamental group is Z2 only from three dimensions up.
+If your derivation is one of these, say so in the first paragraph and move to what it adds.
+
+Gates, in order. Stop at the first failure and report it.
+1. No geometry in, sign out. Write the local moves. Prove in Lean that exchange equals a full turn for every allowed excitation, without a rotation group, metric or manifold among the inputs. Fails if a double cover or SO(3) is assumed.
+2. Dimension. Show which dimensions the rule permits. It passes only if two signs alone survive exactly when the emergent dimension is three or more, and if the dimension is not set by a supplied port count or alphabet (the trap in LAW-0431).
+3. A deviation that could be measured. Name one place the rule departs from standard physics (for example statistics in quasi-two-dimensional matter, in strongly curved or high-energy regimes, or a small dimension-dependent correction) with its size, and score it against existing data now: VIP-2, Borexino, two-photon Bose-symmetry tests, fractional quantum Hall anyon braiding phases. If it predicts no deviation anywhere, say so: then the result is a derivation of a supplied rule, and count it as such.
+4. Emergence count. Report whether spin, exchange sign and dimension are derived or supplied after this LAW.
+
+Statistics: a preregistered decision rule and likelihoods for gate 3.
+
+Formal methods: Lean for gate 1 and the dimension statement; Z3 for any finite enumeration of move sequences. Report counts.
+
+Eleven sectors: gravity, cosmology, time, distance, QFT, gauge forces, particle content, nuclear and strong, quantum measurement, statistical mechanics and dark matter. For each, say what a derived spin-statistics rule would change and give one test that could fail. Count supplied versus derived dimensionless numbers.
+
+End with a recommended LAW-0483 that does not repeat any LAW listed above. The manuscript stays on hold.
