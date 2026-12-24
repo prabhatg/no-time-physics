@@ -74,7 +74,7 @@ theorem weight (r t L : ℝ) (hr : 0 < r) (ht : 0 < t)
   have at' : t/(1+t) ≤ L/(1+L) := by
     apply (div_le_div_iff₀ (by positivity) (by positivity)).mpr
     nlinarith
-  linarith
+  exact (add_le_add ar at').trans_eq (by ring)
 theorem floorPoly (z : ℝ) (hz : 0 ≤ z) :
     9^9*z^4 ≤ (5+4*z)^9 := by
   have h : (5+4*z)^9 - 9^9*z^4 = (z-1)^2*
