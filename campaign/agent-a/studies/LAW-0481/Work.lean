@@ -37,7 +37,7 @@ theorem entropy (v l b s : ℝ) (hl : 0 < l)
 theorem bounded (v b : ℝ) (hv : v ≤ 1)
     (h : ∀ l : ℝ, 0 < l → (1-v)*l ≤ b) : v = 1 := by
   by_contra hn
-  have hp : 0 < 1-v := by linarith
+  have hp : 0 < 1-v := sub_pos.mpr (lt_of_le_of_ne hv hn)
   have h0 := h 1 (by norm_num)
   have hp' : 0 < b+1 := by linarith
   have h1 := h ((b+1)/(1-v)) (div_pos hp' hp)
@@ -76,3 +76,39 @@ end L481
 #print axioms L481.lift
 #print axioms L481.tritter
 #print axioms L481.transfer
+
+namespace L481
+-- Split complex amplitudes into real and imaginary parts.
+theorem gram {I K : Type} [Fintype I] [Fintype K]
+    (u : I → K → ℝ) (a : I → ℝ) :
+    (∑ i, ∑ j, a i * a j * ∑ k, u i k * u j k) =
+    ∑ k, (∑ i, a i * u i k)^2 := by
+  simp only [Finset.mul_sum, pow_two, Finset.sum_mul]
+  have aux (i : I) :
+      (∑ j, ∑ k, a i * a j * (u i k * u j k)) =
+      ∑ k, ∑ j, a i * a j * (u i k * u j k) := Finset.sum_comm
+  simp_rw [aux]
+  rw [Finset.sum_comm]
+  apply Finset.sum_congr rfl
+  intro k _
+  rw [Finset.sum_comm]
+  apply Finset.sum_congr rfl
+  intro j _
+  apply Finset.sum_congr rfl
+  intro i _
+  ring
+
+theorem positive {I K : Type} [Fintype I] [Fintype K]
+    (u : I → K → ℝ) (a b : I → ℝ) :
+    0 ≤ (∑ i, ∑ j, a i * a j * ∑ k, u i k * u j k)
+      + (∑ i, ∑ j, b i * b j * ∑ k, u i k * u j k) := by
+  rw [gram u a, gram u b]
+  exact add_nonneg (Finset.sum_nonneg fun _ _ => sq_nonneg _)
+    (Finset.sum_nonneg fun _ _ => sq_nonneg _)
+
+theorem window (p L : ℝ) (h : p = 1) (hL : 0 < L) :
+    ¬ L/10 ≤ (1-p)/2 := by linarith
+end L481
+#print axioms L481.gram
+#print axioms L481.positive
+#print axioms L481.window
