@@ -1,0 +1,32 @@
+sites (0,) TV 0 atoms 8 8
+sites (1,) TV 0 atoms 8 8
+sites (2,) TV 0 atoms 8 8
+sites (0, 1) TV 0 atoms 48 48
+sites (0, 2) TV 0 atoms 48 48
+sites (1, 2) TV 0 atoms 48 48
+sites (0, 1, 2) TV 3/4 atoms 64 256
+joint wins 1
+joint wins 1/4
+8 reference sectors x 64 deterministic maps: unique fixed point
+boundary truth tables [(0, 0, 1, 0), (0, 1, 0, 0)]
+XYZ flag adaptive
+000 0 0
+001 1 0
+010 3 3
+011 3 3
+100 2 2
+101 1 0
+110 2 2
+111 0 0
+product private False flip 0 visibilities 1 1 mass 0
+product private False flip 0 visibilities 1/2 2/3 mass 2/3
+product private False flip 0 visibilities 0 1 mass 1
+product private False flip 1 visibilities 1 1 mass 2
+product private False flip 1 visibilities 1/2 2/3 mass 4/3
+product private False flip 1 visibilities 0 1 mass 1
+product private True flip 0 visibilities 1 1 mass 5/4
+product private True flip 0 visibilities 1/2 2/3 mass 13/12
+product private True flip 0 visibilities 0 1 mass 1
+product private True flip 1 visibilities 1 1 mass 3/4
+product private True flip 1 visibilities 1/2 2/3 mass 11/12
+product private True flip 1 visibilities 0 1 mass 1
