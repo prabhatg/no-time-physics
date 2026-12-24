@@ -1,0 +1,23 @@
+cross_cancel unsat
+TT unsat
+soft_ratio unsat
+gauge_failure unsat
+divergence_repair_example sat x=1/2
+alternating unsat
+alternating_incidence sat x=1/2
+boost_side_jump unsat
+boost_bracket unsat
+rotation_zero unsat
+angle_distinct unsat
+spin_norm sat z=2/3
+filter_rival sat a=1/4
+four_legs unsat
+special_legs sat x=1/2 y=1 y - 3*x=-1/2
+time_defect unsat
+hard_pole unsat
+positive_shift unsat
+forward unsat
+analytic_contact unsat
+extra_pole sat p=-2
+unit_pair sat x=1/2 y=3/2
+exclusions 15 witnesses 7
