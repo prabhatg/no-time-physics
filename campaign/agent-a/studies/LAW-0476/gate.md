@@ -1,0 +1,15 @@
+# LAW-0476 prospectus, 24 December 2026
+
+The new physics candidate is an extra axial coupling to the local vertical with the traceless proton–neutron sign reversal of LAW-0456. The energy-centre alternative of LAW-0457 predicts zero. I expect the helium–neon instrument to come closest by random noise. I expect **no** live prediction to clear a tenfold test including demonstrated systematic control. Test B's contrary bet on surviving natural hypotheses using the published limit divided by the absolute prediction for the same observable, or a demonstrated total error on a comparable signal. Count a discrepancy only against the conventional null, with the predicted direction and independent control of nuisances. No credit for a failed new model.
+
+**Timing disclosure.** This is prospective for new lab records, the joint contrast computation and the ranking. Previous laws, reviews including #1009, literature and separate exploratory calculations for xenon, neon, the dipole and the tagged beam have already been seen. A blind bet on those published values is impossible. Annual EDM remains a closed-branch diagnostic. Reopening requires a physical cancellation mechanism with an independent prediction.
+
+## Test of a common physical source
+
+Use the same helium response (p,n) = (−.030,.870) in all arms. Set H=(1,0), Xe=(.020,.658), Ne=(.013,.196), signed ratios h=−11.777/42.577, y=11.777/32.434 and z=.337/3.24 for Xe/H, Xe/He and Ne/He. Use signed vertical half differences x,u,v, respectively, in nHz. Before combining, test injected frequency, axis and magnetic response in each arm. A rigid residual rotation adds (1−ratio) times the same unknown angular frequency in cycles/s.
+
+Test C=x−u−(y−h)v/(1−z) at (kp,kn)=(.6377,−.6377) against zero. Stress (.638,−.583), (.6445,−.6045), (.5,.5), (1/3,−1/3) and common He p=−.027. Require full projected SE ≤.004 nHz and total absolute bias ≤.003 nHz. Two-sided cutoff .003+2.576×.004. Report compatibility with the signed prediction separately. Repeat at Ne neutron fraction ±.02. Do not tune fractions to a signal. No independence credit for combinations of recycled records.
+
+## Cost ceilings for conditional comparisons
+
+Select a single primary experiment before taking data. Equal prior odds on the listed point alternatives, one binary verdict, charge upper incremental planning thousands of USD at equipped labs. Rank conservative projected bits per test dollar within class only. No acquisition has been commissioned. Natural tests: Xe pilot 40 plus replication 220, Ne pilot 100, joint qualification 650, three-node programme 80 if source supplied, CLAS archive 25 per accessible scan at design signal, annual archive 15 as closed control. Analogues in LAW order: 0457 gradient 60, 0458 release 30, 0460 drive 25, 0461 ring 12, 0462 frame 9 and bright 3, 0463 rotors 7.5 and frequency 2, 0464 angle 5, 0465 ramp 90, 0467 softening 10, 0468 memory 15, 0469 switching 20 and curvature 8, 0470 tail 35. Unavailable sources, invalid calibrations and unknown systematics do not receive an operational ranking.
