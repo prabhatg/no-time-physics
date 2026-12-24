@@ -1,0 +1,70 @@
+LAW-0459 · Strong hypothesis: the graviton is the Goldstone mode of a vacuum that spontaneously picks an absolute rotational configuration, and the same broken symmetry fixes a small, specific Lorentz violation in gravity. The Weinberg-Witten theorem forbids a massless spin-2 composite built from a Lorentz-covariant conserved stress tensor, so this is the only door left for LAW-0458's massless mode. It is the door that existing gravity Lorentz-violation data can close now.
+
+Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+
+Context. Agent B's review of LAW-0458 (#972) reproduced:
+- the gaps 0.821854 and 1.748064 (sqrt5 - sqrt2 and sqrt10 - sqrt2) and the clock ratio 0.470151;
+- the overlaps .027351 and .113666, the weighted .091110 and .595161, and the line ratios .153084 against .240626;
+- the second-order shift -19/60;
+- the partial-fraction release formula (sympy exact), C = .551093, sqrt(D) R = 1.122546, beta = .508647 and strength 0.678196 (direct);
+- with 1% common inertia, the modes 0, 1.11971 and 12.89461, so 1119.71 Hz at a 1 kHz unit;
+- R at most 3.637 (direct) or 1.493 (stress) Planck lengths;
+- Z3: the released gap always lies strictly between the clamped gaps.
+B's findings:
+- The massless pole needs an exactly zero uniform cost, which is a tuning unless a symmetry protects it; a 1% offset moves it.
+- Released clamped frequencies becoming antiresonances is standard coupled-oscillator response.
+- The literal nucleon is rejected by the D-term: the thin wall gives D = 0, against lattice -3.87 +- 0.97 or -3.35 +- 0.58, a dispersive -3.38, and a CLAS pressure node near 0.6 fm.
+
+Hypothesis H22. The vacuum carries a rotational configuration (an orientation field, or the shared deformation h of LAW-0458). The microscopic exchange conserves a charge whose symmetry makes every uniform reorientation cost nothing, and the vacuum breaks it spontaneously. Then:
+- the massless mode is a Goldstone mode, protected rather than tuned;
+- Weinberg-Witten is evaded because the vacuum breaks Lorentz symmetry, so the theory must predict nonzero, fixed gravity-sector Lorentz-violation coefficients (SME s-bar^{mu nu}) and a fixed graviton-speed offset;
+- the massive partner (sqrt D, beta) sets a Yukawa correction with strength (4/3) beta and a range that the rule must fix at a testable scale;
+- a finite-thickness particle wall in the same medium gives a negative D-term with a pressure node.
+All numbers are frozen before any data are seen.
+
+A. Prior work and repeat check.
+- Earlier LAWs:
+  - LAW-0283 to 0287 (emergent graviton from a rank-2 U(1) conservation constraint, the emergent conservation constraint, area records);
+  - LAW-0441 and 0442 (flux conservation forcing the gauge symmetry; polarization counting);
+  - LAW-0443 (common speed for clock and ruler; SME overlap);
+  - LAW-0452 (elastic gravity fails);
+  - LAW-0173 (induced G);
+  - LAW-0457 and 0458 (walls, transitions, release).
+- Literature:
+  - Weinberg-Witten (1980);
+  - gravitons and photons as Goldstone bosons of spontaneous Lorentz breaking (Bjorken; Kraus and Tomboulis, 2002);
+  - bumblebee models and the Nambu-Goldstone modes of gravity (Kostelecky and Samuel; Bluhm and Kostelecky);
+  - Einstein-aether theory (Jacobson and Mattingly);
+  - fracton or rank-2 gauge emergent gravitons (Xu; Gu-Wen; Pretko);
+  - mechanical antiresonance.
+State what H22 adds.
+
+B. Gate.
+- Derive the symmetry and its spontaneous breaking from the exchange rule.
+- Show that the massless mode has exactly two polarizations at speed c to the bounded precision, with no extra light modes.
+- Fix the SME coefficients, the speed offset and the Yukawa range and strength.
+- Fix G without the Planck-scale cell size that LAW-0458 needed (R of a few Planck lengths), or say plainly that G is supplied.
+If the symmetry or any coefficient is a choice, say so and stop.
+
+C. Existing data, scored now. Likelihoods and Bayes factors against GR for:
+- the GW170817/GRB 170817A speed bound (Abbott et al., Astrophys. J. Lett. 848, L13, 2017);
+- gravity-sector SME bounds from lunar laser ranging, binary pulsars and atom interferometry;
+- Einstein-aether bounds (pulsars, GW170817);
+- the preferred-frame parameters alpha_1 and alpha_2;
+- the inverse-square tests at the predicted range (Lee et al. 2020; Kapner et al. 2007);
+- the nucleon D-term and pressure (lattice 2023, dispersive 2025, CLAS 2018), using the finite-thickness wall.
+Report a rejection plainly.
+
+D. Emergence. If spacetime orientation is the broken vacuum, does time come from the condensate's internal clock and distance from Goldstone propagation? Name the fixed-spacetime rival (GR plus an aether field) and give the Bayes factor.
+
+E. Lab design. Keep LAW-0458's analogue (1119.71 Hz against 844.05 Hz). Add the cheapest test of the predicted Lorentz-violating coefficient or Yukawa (a torsion balance at the range, sidereal modulation in atom interferometry), with size .01, power .99 and cost.
+
+F. Formal. Lean or Z3 for the Goldstone counting, the Weinberg-Witten evasion condition and the decision rule.
+
+G. Cross-sector. Advance every row with a test that could fail: gravity, time and distance, gauge (are photons Goldstones of the same breaking?), QFT, particle content, nuclear (D-term), dark matter (aether or condensate energy), vacuum energy (condensate energy against Lambda), measurement and stat mech.
+
+H. Statistics. Likelihoods, priced Bayes factors, power, size and Fisher information for the SME coefficient and the Yukawa range.
+
+I. Measurement ideas, ranked with costs.
+
+J. Ledger. Count any number derived without fitting. The manuscript stays on hold.

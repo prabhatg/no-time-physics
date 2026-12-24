@@ -1,0 +1,9 @@
+1. gaps x R: 0.821854 1.748064 ; clock ratio 0.470151
+2. scalar overlaps 0.027351 0.113666 ; weighted 0.091110 0.595161 ; ratios weighted 0.153084 scalar 0.240626
+   second-order shift -(14+5x^2)/60 = -0.316667
+3. partial fractions identity: 0
+   direct: C=0.551093 sqrtD R=1.122546 beta=0.508647 range/R=0.89083 strength 4/3 beta=0.678196
+   1% common inertia modes (x R): [ 0.       1.11971 12.89461] -> relative resonance 1119.71 Hz at 1 kHz unit
+4. Planck consistency: N_v R^3=(R/lP)^2/(32 pi C0) <= 3/(4 pi) -> R/lP <= sqrt(24 C0)
+   direct: R <= 3.637 Planck lengths
+   stress: R <= 1.493 Planck lengths
