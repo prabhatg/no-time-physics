@@ -71,10 +71,13 @@ theorem minBound (s a b c t : ℝ) (p : s ≤ a+t) (q : s ≤ b+t) (r : s ≤ c+
 theorem expBound (x t n L : ℝ) (ht : 0 < t) (hn : 0 < n)
     (h : t*x ≤ L + 8*t^2/n) (opt : L = 8*t^2/n) :
     x ≤ 16*t/n := by
-  apply (mul_le_mul_iff_right₀ ht).mp
   rw [opt] at h
-  convert h using 1
-  ring
+  have aux : t*x ≤ t*(16*t/n) := by
+    calc
+      _ ≤ 8*t^2/n + 8*t^2/n := h
+      _ = _ := by ring
+  by_contra! hbad
+  exact (not_lt_of_ge aux) (mul_lt_mul_of_pos_left hbad ht)
 theorem gapBound (x K n : ℝ) (hx : x ≤ 2+K/n) (h : 0 < n)
     (hg : 21/10 ≤ x) : n ≤ 10*K := by
   have t : 1/10 ≤ K/n := by linarith
