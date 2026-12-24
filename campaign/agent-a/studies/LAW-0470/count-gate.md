@@ -1,0 +1,5 @@
+# Secondary forecast after the classical scattering screen
+
+The frequencies and classical probabilities are known. The following is a new statistical test before numerical count evaluation. For one resolved bosonic mode with a reciprocal passive unitary on exterior charges +1, 0 and −1, let J be total outgoing minus incoming charge. Both signs share a thermal bath with no charge potential. Test whether recording only J modulo four suffices to reconstruct the whole thermal law and the ratio of rotation energy to temperature when odd conversion is present.
+
+At q=12375, T=0.75 GeV and rotating energies 1.5 and 2.5, infer coefficients of 1/G from G(−1), G(i) alone. Target rotation energy over temperature, full mean, variance, and held-out characteristic values at phases pi/3 and pi/5 to absolute error below 1e-7 in the population, with no calibration on those values. Check against direct occupation counts. Stress with two pooled modes, missing events, unobserved correlations, and the even-only A case. Treat practical power studies as design calculations.
