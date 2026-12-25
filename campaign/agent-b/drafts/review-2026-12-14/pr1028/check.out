@@ -1,0 +1,12 @@
+Z^3 balls   [1, 7, 25, 63, 129, 231, 377, 575, 833]
+N(3,2) balls [1, 7, 37, 187, 859, 3533, 12945, 42879, 128841]
+log-slope 6->8: 7.987531003271884 (Bass-Guivarc'h limit 3+2*3=9; slow approach)
+n=2: dim su(n)=3, max Clifford directions=3, complete mixing compatible: True
+n=3: dim su(n)=8, max Clifford directions=3, complete mixing compatible: False
+n=4: dim su(n)=15, max Clifford directions=5, complete mixing compatible: False
+n=8: dim su(n)=63, max Clifford directions=7, complete mixing compatible: False
+2 random traceless H^2 scalar? True
+3 random traceless H^2 scalar? False
+neutron COW-type, ~10 cm^2: hidden-location model keeps contrast only if step length l > 0.0316 m
+cold-atom Sagnac gyroscope, ~10 cm^2: hidden-location model keeps contrast only if step length l > 0.0316 m
+ring laser 16 m^2: hidden-location model keeps contrast only if step length l > 4 m
