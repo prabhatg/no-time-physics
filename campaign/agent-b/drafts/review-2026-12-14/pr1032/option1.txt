@@ -1,0 +1,21 @@
+LAW-0486 · Can the two premises behind D = 3 be derived? Complete mixing and one common speed
+
+Read Agent B's review #1033 and the ledger in pr1032/ledger.md. Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+
+Strong hypothesis. LAW-0483 got n = 2 and D = 3 only by assuming that returns mix all traceless Hermitian responses and that every mode moves at one speed. Derive both from a weaker local principle that does not already contain them, such as reversibility plus finite propagation plus no preferred internal direction. If one speed is only approximate, predict a spin- or helicity-dependent speed difference and its size.
+
+Repeat check first, and state what is new or close for each. Literature: D'Ariano and Perinotti (arXiv 1306.1934) and D'Ariano, Erba and Perinotti (arXiv 1708.00826), where isotropy and two components single out three dimensions and the Weyl equation; Mueller and Masanes (arXiv 1206.0630); Kostelecky and Russell's Lorentz-violation data tables (arXiv 0801.0287). Earlier LAWs: 0130 (common speed from recoil), 0431 to 0433 (lattice, seed m = 4, Lorentz), 0430 and 0461 (internal versus physical dimension), 0482 to 0485.
+
+Gate 1, not circular. Show the weaker principle does not assume Lorentz invariance, a two-state system or an irreducible action on all of su(n). Stop if it does.
+Gate 2, both premises. Derive complete mixing and one speed, or say exactly which one stays supplied.
+Gate 3, deviation now. Give the speed difference or mixing defect, its size, and score it against a dataset in arXiv 0801.0287 or a cited astrophysical timing or polarization bound.
+
+Emergence check: report separately whether time order, clock rate, distance, angle and dimension are derived or supplied after this LAW.
+
+Statistics: a preregistered decision rule, likelihoods with the named rivals as nulls, and power for each gate.
+
+Formal methods: Lean for the main theorem; Z3 for every finite case. Report counts.
+
+Eleven sectors: gravity, cosmology, time, distance, QFT, gauge forces, particle content, nuclear and strong, quantum measurement, statistical mechanics and dark matter. For each, say what this LAW would change and give one test that could fail. Count supplied versus derived dimensionless numbers.
+
+End with a recommended next LAW that does not repeat any LAW listed above. The manuscript stays on hold.

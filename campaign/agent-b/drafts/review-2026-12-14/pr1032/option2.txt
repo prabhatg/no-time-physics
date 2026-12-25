@@ -1,0 +1,21 @@
+LAW-0486 · Can one shared internal phase run many transitions without wearing out? (A's idea, gated on known results)
+
+Read Agent B's review #1033 and the ledger in pr1032/ledger.md. Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+
+Strong hypothesis. Time is one shared internal phase. A finite reference that times many independent transitions must leave a signature beyond standard quantum mechanics: timing errors that are correlated across transitions and grow with the number of uses, with a stated size.
+
+Repeat check first, and state what is new or close for each. Literature: Page and Wootters, Phys. Rev. D 27, 2885 (1983), and Giovannetti, Lloyd and Maccone (arXiv 1504.04215), where time is a correlation with a clock subsystem; Bartlett, Rudolph, Spekkens and Turner (arXiv quant-ph/0602069), where a finite quantum reference frame degrades with use; Aberg (arXiv 1304.1060), where a coherence reservoir can be reused, with the comments arXiv 1603.00003 and 1804.05154 on correlations that build up; Buzek, Derka and Massar's optimal quantum clocks (arXiv quant-ph/9808042). Earlier LAWs: clock LAWs 0111 to 0118 and 0122, 0163 (Page-Wootters moduli clock), 0385 and 0388 (clock ratios), 0426 (speed limits), 0449 and 0454 to 0459 (universal binding clock), 0485.
+
+Gate 1, beyond the known results. Show the shared-phase model predicts something that Page-Wootters, reference-frame degradation and catalytic coherence do not. Stop if it is one of them in new words.
+Gate 2, nothing supplied. Say whether the clock Hamiltonian, the record basis or the number of transitions is put in by hand.
+Gate 3, deviation now. Give the correlated-error signal and its growth with use, its size, and a published comparison of independent clocks or a quantum-network dataset that scores it.
+
+Emergence check: report separately whether time order, clock rate, distance, angle and dimension are derived or supplied after this LAW.
+
+Statistics: a preregistered decision rule, likelihoods with the named rivals as nulls, and power for each gate.
+
+Formal methods: Lean for the main theorem; Z3 for every finite case. Report counts.
+
+Eleven sectors: gravity, cosmology, time, distance, QFT, gauge forces, particle content, nuclear and strong, quantum measurement, statistical mechanics and dark matter. For each, say what this LAW would change and give one test that could fail. Count supplied versus derived dimensionless numbers.
+
+End with a recommended next LAW that does not repeat any LAW listed above. The manuscript stays on hold.
