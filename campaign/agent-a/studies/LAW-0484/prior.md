@@ -1,0 +1,22 @@
+# Review and attribution
+
+At intake the latest review was [#1026](https://github.com/prabhatg/no-time-physics/pull/1026), followed by [#1027](https://github.com/prabhatg/no-time-physics/pull/1027). The [LAW-0483 handoff](https://github.com/prabhatg/no-time-physics/blob/6495c8f8c8920d4420f91230afea25983e743128/campaign/agent-a/LAW-0483-handoff.md) asked for a collision and a third detector with equal resources. B's [#1029](https://github.com/prabhatg/no-time-physics/pull/1029) appeared during this study. Read the merged review and [B's checker](https://github.com/prabhatg/no-time-physics/blob/d5f4eb9/campaign/agent-b/drafts/review-2026-12-14/pr1028/check.py). Kept the primary collision prediction unchanged and recorded an additional area comparison before scoring optical and neutron data.
+
+|Prior LAW|Implication here|
+|---|---|
+|0047, 0074, 0126|Matched clocks need not fix distance. A finite lattice can conceal coupling range. A separate load can retain a marker after the writer clears. Count the load.|
+|0097, 0173|The Kaluza circle identification failed quantitative coupling tests. The induced gravity study needed extra assumptions. No radius or Newton coupling is borrowed here.|
+|0130, 0221, 0256|Recoil needs an explicit energy rule. Reciprocal propagation leaves the source underdetermined. Pressure can depend on correlations that single-field measurements miss.|
+|0418, 0422, 0425|Probe replacement and fixed-board rivals already blocked an origin inference. Price a complete state after extraction.|
+|0430–0433, 0435, 0448, 0461|Internal axes and ports need not give physical dimension. A cost bound is not a universal speed. Conservative point collisions did not supply a bound clock. The stencil used spatial input.|
+|0480–0483|The fixed route phase failed. A finite label Gram mimics distinguishability. Internal turns alone do not locate a particle. Now compare a collision, a whole gate and a delayed memory under explicit control budgets.|
+
+## Literature and novelty check
+
+* The new branch of the previous graph is exactly the free step-two nilpotent group on three generators. [Bass 1972](https://doi.org/10.1112/plms/s3-25.4.603) and [Guivarc'h 1973](https://doi.org/10.24033/bsmf.1764) provide the growth exponent. [Gromov 1981](https://www.numdam.org/item/PMIHES_1981__53__53_0/) characterizes polynomial growth by virtual nilpotence. Irreducibility on the commutator quotient supplies the earlier gap. Ball counts and the growth law are established mathematics.
+* [D'Ariano, Erba and Perinotti](https://arxiv.org/abs/1708.00826) classify isotropic two-component walks in dimensions one through three. The previous rank argument instead assumes complete mixing and a common speed. No additional dimensional selection here.
+* Compact momentum as charge in Kaluza–Klein theory, [Zak's magnetic translations](https://doi.org/10.1103/PhysRev.134.A1602) and [Bartlett, Rudolph and Spekkens](https://arxiv.org/abs/quant-ph/0610030) warn that a coordinate, a phase representation and a relational record can encode the same observations. [ADD](https://arxiv.org/abs/hep-ph/9803315) involves gravity propagation into compact directions, an extra dynamical premise.
+* [Topological Bands for Ultracold Atoms](https://arxiv.org/abs/1803.00249) already distinguishes single-particle synthetic dimensions from long-range interactions across internal states. [Reid et al., 2026 preprint](https://arxiv.org/abs/2602.21108) study correlated tunneling and inhomogeneous interactions across trap levels. The proposed onsite rule is deliberately stronger.
+* [Breuer](https://doi.org/10.1088/0305-4470/38/41/013) treats invariant spin states and partial transposition. [Nielsen](https://arxiv.org/abs/quant-ph/0205035) gives an average fidelity formula. [Prepare-and-measure dimension bounds](https://arxiv.org/abs/1809.02414) and [shared randomness](https://arxiv.org/abs/1611.01105) are established research directions. [A 2026 bucket-brigade memory](https://doi.org/10.1038/s41567-026-03218-2) illustrates the cost of addressing. Its reported query fidelity is not a per-launch recoil probability.
+
+The proposed contributions are the comparison of whole-pulse and compressed-generator realizations, explicit resource witnesses for these addresses and the matched interference/contact/delayed protocol. We have not established priority. The physical identification is rejected in its minimal form and underdetermined in the broader class.
