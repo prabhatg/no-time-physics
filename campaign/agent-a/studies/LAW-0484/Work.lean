@@ -98,3 +98,52 @@ end L484
 #print axioms L484.noBridge
 #print axioms L484.tracePrice
 #print axioms L484.recoil
+
+namespace L484
+-- Oriented edges (dx,dy) of an axis walk in units of one step.
+def walk (x y c : ℤ) : List (ℤ × ℤ) → ℤ
+  | [] => c
+  | (u,v)::w => walk (x+u) (y+v) (c+x*v) w
+
+def pathArea (x : ℤ) : List (ℤ × ℤ) → ℤ
+  | [] => 0
+  | (u,v)::w => x*v + pathArea (x+u) w
+
+theorem area (w : List (ℤ × ℤ)) (x y c : ℤ) :
+    walk x y c w = c + pathArea x w := by
+  induction w generalizing x y c with
+  | nil => simp [walk, pathArea]
+  | cons a w ih =>
+    obtain ⟨u,v⟩ := a
+    simp only [walk, pathArea, ih]
+    ring
+
+theorem rectangle (x y a b : ℤ) :
+    walk x y 0 [(a,0),(0,b),(-a,0),(0,-b)] = a*b := by
+  rw [area]
+  simp only [pathArea]
+  ring
+
+theorem disjoint (x u : ℝ) (a : -1/2 < x) (b : x < 1/2)
+    (c : -1/2 < x-u) (d : x-u < 1/2) : |u| < 1 := by
+  rw [abs_lt]
+  constructor <;> linarith
+
+theorem overlap (u : ℝ) : 0 < Real.exp (-(u^2)/8) ∧ Real.exp (-(u^2)/8) ≤ 1 := by
+  exact ⟨Real.exp_pos _, Real.exp_le_one_iff.mpr (by nlinarith [sq_nonneg u])⟩
+
+theorem contact (u : ℝ) : Real.exp (-(u^2)/4) = (Real.exp (-(u^2)/8))^2 := by
+  rw [pow_two (Real.exp _), ← Real.exp_add]
+  congr 1
+  ring
+
+theorem gram (x y u v : ℝ) :
+    (x^2+y^2)*(u^2+v^2) - (x*u+y*v)^2 = (x*v-y*u)^2 := by ring
+
+end L484
+#print axioms L484.area
+#print axioms L484.rectangle
+#print axioms L484.disjoint
+#print axioms L484.overlap
+#print axioms L484.contact
+#print axioms L484.gram
