@@ -1,0 +1,25 @@
+walk 1 7 7
+ball 1 central True sat 7 unsat 1
+ball 1 central False sat 7 unsat 1
+walk 2 25 37
+ball 2 central True sat 37 unsat 1
+ball 2 central False sat 25 unsat 1
+walk 3 63 187
+ball 3 central True sat 187 unsat 1
+ball 3 central False sat 63 unsat 1
+walk 4 129 859
+walk 5 231 3533
+walk 6 377 12945
+walk 7 575 42879
+walk 8 833 128841
+rectangle mismatch unsat
+nonzero split below six unsat
+rank screen for six sat
+absolute near-equal contacts below nine unsat
+positive contact leakage unsat
+frozen trace budget unsat
+three area inputs two real labels unsat
+three area inputs three real labels sat
+memory D=3 cannot fit h>=.96 f<=.04 unsat
+D=2 sharp Fourier point sat
+additional sat unsat 3 7

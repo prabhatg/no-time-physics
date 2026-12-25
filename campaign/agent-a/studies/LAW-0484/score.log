@@ -1,0 +1,41 @@
+Rb_f1_a2-a0 quad 0.0640312 null errors 16.71059 sum errors 11.88889 profiled 99.00000 old theory nominal 4.84139
+nominal 95% interval for d 0.944501 1.195499
+sd 0.064031 prior 0.30 log10 BF 57.31464
+sd 0.064031 prior 1.00 log10 BF 59.19495
+sd 0.064031 prior 3.00 log10 BF 58.93860
+shift 0.10 power 0.34544606
+shift 0.20 power 0.87768912
+shift 1.07 power 1.00000000
+nominal 95% interval for d 0.893603 1.246397
+sd 0.090000 prior 0.30 log10 BF 27.61696
+sd 0.090000 prior 1.00 log10 BF 29.39870
+sd 0.090000 prior 3.00 log10 BF 29.14215
+shift 0.10 power 0.19904803
+shift 0.20 power 0.60345326
+shift 1.07 power 1.00000000
+profiled interval 0.970400 1.169600
+Rb_f2_a2-a0 quad 0.3130495 null errors 11.21228 sum errors 6.50000 profiled 15.85000 old theory nominal 0.51110
+Rb_f2_a4-a2 quad 0.2700000 null errors 25.74074 sum errors 19.85714 profiled 331.00000 old theory nominal -2.77778
+Cs_contrast area 0.0011 hard >0.0331662 gaussian >=0.0147231
+photon_net area 55.0 hard >7.4161985 gaussian >=14.7299273
+net v lower 0.98542059 nominal ell lower 12.6671090
+ell 5 V 0.54607443 relative profile logL -6214.0505305
+ell 10 V 0.96289347 relative profile logL -26.4746967
+ell 12 V 0.98193006 relative profile logL -3.1688652
+ell 13 V 0.98684805 relative profile logL -0.8294573
+ell 14 V 0.99020538 relative profile logL -0.1006458
+ell 15 V 0.99255869 relative profile logL -0.0000000
+ell 20 V 0.99763951 relative profile logL -0.0000000
+ell 100 V 0.99999622 relative profile logL -0.0000000
+atom maximum loss at optical lower 5.8747e-12
+contact at ell lower for optical area 0.97105373
+neutron corrected z 0.858974
+neutron wavelength 4.00 projected 7.9435469e-06 sqrt 0.00281843
+neutron wavelength 12.75 projected 8.0707678e-05 sqrt 0.00898375
+N 64 critical 44 size 0.00577438 power 0.98904730
+N 128 critical 78 size 0.00833537 power 1.00000000
+phase test n=64 at most 42 size 0.0050856 power 0.9929564
+power visibility vs 1 under unit baseline assumed se 0.04 0.9996034 if V 0.8
+power visibility vs 1 under unit baseline assumed se 0.04 0.8037649 if V 0.9
+power visibility vs 1 under unit baseline assumed se 0.04 0.3464755 if V 0.95
+probability of correct equal/not-equal with h=.85 f=.15 0.8500000000000001
