@@ -79,7 +79,6 @@ theorem distanceDual (x y z u v w : ℝ) (h : sq x y z = 1) :
 theorem countAngle (m : ℝ) (hm : 0 < m) :
     1 - m/(m+2) = 2/(m+2) := by
   field_simp
-  ring
 
 end L483
 
@@ -95,3 +94,32 @@ end L483
 #print axioms L483.witness
 #print axioms L483.distanceDual
 #print axioms L483.countAngle
+
+namespace L483
+
+-- Scaled relocation gives approximants inside the linear image.
+theorem relocation {V W : Type} [AddCommGroup V] [Module ℝ V]
+    [NormedAddCommGroup W] [NormedSpace ℝ W] [FiniteDimensional ℝ W]
+    (A : V →ₗ[ℝ] W)
+    (h : ∀ w : W, ∃ x : ℕ → V, Filter.Tendsto (fun i => A (x i)) Filter.atTop (nhds w)) :
+    Function.Surjective A := by
+  intro w
+  obtain ⟨x, hx⟩ := h w
+  have hw : w ∈ LinearMap.range A :=
+    (LinearMap.range A).closed_of_finiteDimensional.mem_of_tendsto hx
+      (Filter.Eventually.of_forall fun i => ⟨x i, rfl⟩)
+  exact hw
+
+theorem dimension {V W : Type} [AddCommGroup V] [Module ℝ V]
+    [AddCommGroup W] [Module ℝ W]
+    (A : V →ₗ[ℝ] W) (inj : Function.Injective A) (sur : Function.Surjective A)
+    (n : ℕ) (nmin : 2 ≤ n) (size : Module.finrank ℝ W + 1 = n^2)
+    (speed : 3 ≤ n → ∃ q : ℝ, (1:ℝ)^2 = q ∧ (0:ℝ)^2 = q) :
+    n = 2 ∧ Module.finrank ℝ V = 3 := by
+  have he := (LinearEquiv.ofBijective A ⟨inj, sur⟩).finrank_eq
+  rw [he]
+  exact rank n _ nmin size speed
+
+end L483
+#print axioms L483.relocation
+#print axioms L483.dimension
