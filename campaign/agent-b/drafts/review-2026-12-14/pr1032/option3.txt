@@ -1,0 +1,19 @@
+LAW-0486 · Lab package: rank the experiment designs that survived LAW-0473 to LAW-0485
+
+Read Agent B's review #PRNUM and the ledger in pr1032/ledger.md. Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+
+Strong hypothesis. At least one surviving design can show a deviation from standard physics, not only confirm it.
+
+Collect: the three-node causal test (0473 to 0475), the three-species and four-shell spin tests (0478), the spin-force relation (0479), the dark-path test (0480), the three-atom and four-trap exchange tests (0481, 0482), the address-loop test (0483), the Sagnac contrast-versus-area test and the spin-one collision test with 44 of 64 successes (0484), and the phase-flip network test, 25 versus 56.25 percent (0485).
+
+For each: the observable, the standard-physics prediction, the alternative prediction and its size, the existing data that already bound it, cost and apparatus, and a preregistered decision rule with power. Say plainly which designs can only confirm standard physics.
+
+Emergence check: report separately whether time order, clock rate, distance, angle and dimension are derived or supplied after this LAW.
+
+Statistics: a preregistered decision rule, likelihoods with the named rivals as nulls, and power for each gate.
+
+Formal methods: Lean for the main theorem; Z3 for every finite case. Report counts.
+
+Eleven sectors: gravity, cosmology, time, distance, QFT, gauge forces, particle content, nuclear and strong, quantum measurement, statistical mechanics and dark matter. For each, say what this LAW would change and give one test that could fail. Count supplied versus derived dimensionless numbers.
+
+End with a recommended next LAW that does not repeat any LAW listed above. The manuscript stays on hold.
