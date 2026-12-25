@@ -1,0 +1,51 @@
+GPB_NS benchmark residual 0.234973
+zero z -360.754098 GR two-sided p 0.814230
+fixed GR over a~N(1,0.1^2) 35.130202
+fixed GR over a~N(1,1.0^2) 351.161297
+power for 1 percent scale departure 0.9505211
+GPB_WE benchmark residual 0.277778
+zero z -5.166667 GR two-sided p 0.781183
+fixed GR over a~N(1,0.1^2) 1.128605
+fixed GR over a~N(1,1.0^2) 5.332735
+power for 1 percent scale departure 0.0503396
+Delft benchmark residual 2.100000
+reported local-null p 0.039 reject False
+Munich benchmark residual 6.656627
+reported local-null p 2.569e-09 reject True
+plus 5000 3876 S 2.203917 se 0.047080
+minus 5000 3899 S 2.239913 se 0.046774
+event winning score 2.220000 ideal uniform local p 6.84065e-11
+conditional setting bias at most 0
+M 7 cap 2.00000000 tail 6.84065e-11 crit 7586 power.at.775 0.999954
+M 8 cap 2.00936304 tail 3.81871e-10 crit 7597 power.at.775 0.999869
+M 9 cap 2.06501514 tail 2.64352e-06 crit 7666 power.at.775 0.978147
+M 10 cap 2.11341708 tail 0.00082935 crit 7726 power.at.775 0.721783
+M 11 cap 2.15595382 tail 0.0290715 crit 7778 power.at.775 0.255492
+M 12 cap 2.19366105 tail 0.219281 crit 7825 power.at.775 0.036810
+conditional setting bias at most 0.001
+M 7 cap 2.00000000 tail 2.98963e-10 crit 7596 power.at.775 0.999880
+M 8 cap 2.00936304 tail 1.57683e-09 crit 7607 power.at.775 0.999679
+M 9 cap 2.06501514 tail 7.75665e-06 crit 7676 power.at.775 0.962411
+M 10 cap 2.11341708 tail 0.00180188 crit 7736 power.at.775 0.636517
+M 11 cap 2.15595382 tail 0.0486928 crit 7788 power.at.775 0.184698
+M 12 cap 2.19366105 tail 0.296201 crit 7835 power.at.775 0.021153
+conditional setting bias at most 0.005
+M 7 cap 2.00000000 tail 6.87216e-08 crit 7635 power.at.775 0.997036
+M 8 cap 2.00936304 tail 2.87968e-07 crit 7647 power.at.775 0.993198
+M 9 cap 2.06501514 tail 0.000355811 crit 7716 power.at.775 0.795848
+M 10 cap 2.11341708 tail 0.024784 crit 7775 power.at.775 0.279184
+M 11 cap 2.15595382 tail 0.241902 crit 7828 power.at.775 0.031344
+M 12 cap 2.19366105 tail 0.666991 crit 7874 power.at.775 0.001465
+iid width 0.02 upper .80 vs .75 BF 4.1007e+09
+iid width 0.10 upper .80 vs .75 BF 1.5166e+10
+M 1 heat 0.32098765 kernel 0.33333333 N 15300 threshold 5025 exact power 0.902420 filter 0.25000000
+M 2 heat 0.29166667 kernel 0.30000000 N 31600 threshold 9376 exact power 0.900314 filter 0.12500000
+M 4 heat 0.23456790 kernel 0.23809524 N 152400 threshold 36074 exact power 0.899136 filter 0.05468750
+M 8 heat 0.16266667 kernel 0.16363636 N 1525100 threshold 248978 exact power 0.899575 filter 0.02182007
+M 11 heat 0.13139129 kernel 0.13186813 N 5280600 threshold 695348 exact power 0.899779 filter 0.01401567
+M 12 heat 0.12342080 kernel 0.12380952 N 7531100 threshold 931265 exact power 0.899831 filter 0.01239848
+M 20 heat 0.08289507 kernel 0.08300395 N 67406900 threshold 5592138 exact power 0.899914 filter 0.00597003
+M 32 heat 0.05543117 kernel 0.05546218 N 572013900 threshold 31718127 exact power 0.899966 filter 0.00301051
+rectangle 6 3 alpha 0.00222984 power 0.98304000
+mixed 60 43 alpha 0.00608310 power 0.99998542
+GWTC-3 exponent, lower, upper 0.975 0.94 1.02

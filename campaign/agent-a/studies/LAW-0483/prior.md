@@ -1,0 +1,23 @@
+# Review before construction
+
+Read Agent B's [review #1026](https://github.com/prabhatg/no-time-physics/pull/1026), [closing ledger](https://github.com/prabhatg/no-time-physics/blob/75399463bf296a71b3f77b72db88096f52c05966/campaign/agent-b/drafts/review-2026-12-14/pr1025/ledger.md) and option 1 before setting the protocol. Rechecked [#1027](https://github.com/prabhatg/no-time-physics/pull/1027). The statistics line closes. The internal sign and composite parity in 0482 leave a planar realization. A new comparison must survive arbitrary relative basis choices. This is a targeted review of B's list plus adjacent checkpoints.
+
+|Previous study|Constraint carried forward|
+|---|---|
+|0146, 0176|Bundle deformations and compact link records do not fix a spatial metric. The 0146 report specifically studies neutral fields and mass ranks. A basis gauge is insufficient.|
+|0284–0286|Short-edge singlets and their projected products encountered reflected-norm failures. A positive wave norm here does not repair those gravity models.|
+|0290–0291|A dispersion fit can hide a threshold continuum or instability. The group velocity need not be a front.|
+|0422, 0425|Fixed networks can copy the same order and connection tests. Retain that rival with identical parameters.|
+|0430–0431|Three internal axes and a four-port seed carried the answer. Both the number of internal states and the phase rank now vary.|
+|0432–0433|Prepared matter can spoil a signal cone. Translation assumptions and the scalar field mattered in the rank proof. Here the field is explicitly complex. The new test compares actual endpoint growth to the character sector.|
+|0445, 0453, 0461|A regular response, aligned area channels and a linear stencil can each presuppose geometry. Require independent spin and kick calibrations. No nonlinear gravity inference.|
+|0473, 0480–0482|Control alphabet and composition constraints matter. The rejected route phase, zero exclusion deviation and internal parity supply no spatial angles.|
+
+## Overlap with the literature
+
+* Penrose, *Angular momentum: an approach to combinatorial space-time* (1971), [Ruiz](https://arxiv.org/abs/1206.3457), [Szabados on empirical angles](https://arxiv.org/abs/2112.14538) and [on empirical distance](https://arxiv.org/abs/2203.04827) already develop combinatorial angle reconstruction and, with Euclidean symmetry, relative distance. [Rovelli and Smolin](https://arxiv.org/abs/gr-qc/9411005) compute quantum area and volume spectra. This study predicts no such spectra. Its ruler is the dual of a measured linear dispersion.
+* [Müller and Masanes](https://arxiv.org/abs/1206.0630) connect dimensionality and directional information. [Geometry from quantum temporal correlations](https://arxiv.org/abs/2502.13293) reconstructs three-space from Pauli measurements. Starting with a qubit risks putting the desired dimension into the experiment. Here complete defect response or adjoint mixing and a speed condition select the qubit in a specified complex class.
+* [Froggatt and Nielsen](https://arxiv.org/abs/hep-ph/0211106) already argue for low-energy three-space per particle from generic fields. [Emergent Weyl spinors](https://arxiv.org/abs/1402.5700), [Weyl tetrads](https://arxiv.org/abs/1702.04624) and [lattice chirality](https://arxiv.org/abs/2310.18485) precede the local cone and doubling arguments. [Connes distance in discrete-time walks](https://arxiv.org/abs/2609.31488), a 2026 preprint, relates an operator distance to wave spread. Its setup assumes a lattice dimension. [Phase-space wave-packet corrections](https://arxiv.org/abs/2603.21262) also caution against identifying one linear metric with all transport. The Gram here is a frequency-slope form, not the Bloch eigenstate quantum metric.
+* [Bounded reference frames](https://arxiv.org/abs/0902.0935) already modify Bell tests. [Berezin-transform spectra](https://arxiv.org/abs/2106.07498) and [equivariant channels](https://arxiv.org/abs/2404.04133) cover the mathematics of coherent references. The spin multipliers, crystallographic restriction and nilpotent growth formula are established ingredients.
+
+**Research contribution proposed here.** Combine the dimension test with a comparison of independent return maps, the resulting gap in accessible growth for nilpotent translations, and the actual finite comparison law tested on triplets. The same alignment of three phase directions permits vastly different sets of locations. A hidden finite angular error need not occur at all. These are conditional deductions and a falsified physical extension. This review cannot certify priority for individual lemmas.
