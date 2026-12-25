@@ -1,0 +1,5 @@
+HZH = Pauli X: True
+X Z X^-1 Z^-1 = [[-1.0, 0.0], [0.0, -1.0]] -> -I because X and Z anticommute
+(-1)^(n^2) = (-1)^n for n=0..20: True (n^2 and n have the same parity)
+det G = (K - 1)*(K + 1) -> rank 1 needs K = 1 (K >= 1)
+the doublet supplies su(2): 3 generators = 3 -> three internal axes come from choosing a two-state system

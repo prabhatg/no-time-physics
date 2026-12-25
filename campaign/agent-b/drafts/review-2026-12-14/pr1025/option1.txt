@@ -1,0 +1,13 @@
+LAW-0483 · Can spatial angles and distance emerge from consistency between internal rotation and transport? (A's idea, gated on known results)
+
+Read Agent B's review #1026 and the ledger in pr1025/ledger.md. Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+
+Strong hypothesis. Requiring that internal SU(2) rotations and particle transport commute consistently on a graph with no geometry fixes the large-spin limit of angles to those of three-dimensional Euclidean space and fixes one curvature or distance relation that a background rival does not, with a measurable deviation at small spin.
+
+Repeat check first, and state what is new or close for each. Literature: Penrose's spin networks and spin-geometry theorem, which already recover three-dimensional angles from combinatorial angular momentum ("Angular momentum: an approach to combinatorial space-time", 1971; see also arXiv 2112.14538 and 1206.3457); Mueller and Masanes, "Three-dimensionality of space and the quantum bit" (NJP 15, 053040, 2013, arXiv 1206.0630), which B's notes already list against LAW-0430 with the remark "internal dimension, not physical space"; loop quantum gravity's area and volume spectra. Earlier LAWs: 0430 to 0433 and 0461, 0473, 0482 (dimension from a supplied input; three axes from choosing a two-state system is the LAW-0431 trap); holonomy and connection LAWs 0146, 0176, 0290, 0291, 0422, 0425 and 0453; Ashtekar and Plebanski LAWs 0284 to 0286.
+
+Gate 1, beyond Penrose. State what your construction derives that the spin-geometry theorem does not. If it is the theorem, stop and say so.
+Gate 2, dimension not supplied. Show that the internal system's size is not chosen to make three. Stop if it is.
+Gate 3, deviation. Give the small-spin or curvature deviation with its size and the existing dataset that scores it now.
+
+Emergence check, statistics, Lean for the angle theorem and Z3 for finite graphs, eleven sectors and the supplied-versus-derived count as usual. The manuscript stays on hold.
