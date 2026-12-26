@@ -1,0 +1,34 @@
+A, SE, fitted lifetime and SE 0.4 0.04 19.0 11.0
+cap  SE  bias  z  upper tail  log(Lcap/Lbest)  power if true A=.40 (no bias)
+0.125 0.04 0 6.875 3.09949295e-12 -23.6328125 0.999999556
+0.125 0.08 0 3.4375 0.00029355536 -5.90820312 0.930233994
+0.125 0.08 0.1 2.1875 0.0143530216 -2.39257813 0.589996516
+0.25 0.04 0 3.75 8.84172852e-05 -7.03125 0.963275939
+0.25 0.08 0 1.875 0.0303963618 -1.7578125 0.466145012
+Minimum offset to erase rejection at nominal SE, inflation alone, q lower under iid equal harmonics
+0.19660144 3.50771752 0.80199930
+independent relative likelihood 1.92874985e-22
+renew relative likelihood 5.45004313e-11
+common ideal relative likelihood 0.0439369336
+common profiled relative likelihood 1
+parity including two loss levels with losses counted as failures
+256 threshold 160
+9/16 tail 0.02487088706 miss 0.9751291129
+3/4 tail 0.9999964926 miss 3.507376945e-06
+7/10 tail 0.9958360715 miss 0.004163928513
+133/200 tail 0.9215331855 miss 0.07846681452
+63/100 tail 0.5931553852 miss 0.4068446148
+exploratory return loop, random stabilizer
+256 threshold 206
+3/4 tail 0.02346678861 miss 0.9765332114
+1 tail 1 miss 0
+9/10 tail 0.9999985116 miss 1.488448524e-06
+17/20 tail 0.9801330976 miss 0.01986690237
+transfers with common order vs independently shuffled pulse order
+2 0.1250000000 0.1250000000
+3 0.0937500000 0.0868055556
+4 0.0742187500 0.0627170139
+8 0.0396826608 0.0230190121
+16 0.0203703704 0.0068055852
+32 0.0103046595 0.0018291493
+64 0.0051807760 0.0004729033

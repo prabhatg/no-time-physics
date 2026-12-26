@@ -1,0 +1,26 @@
+# Independent check of the two-clock mapping
+
+I received the hidden serial-copy rule, the one-gap first harmonic and the proposed Al⁺ comparison, without the scoring program or its results. My check uses [Clements et al., arXiv:2007.02193v1](https://arxiv.org/pdf/2007.02193) and a separate [binary calculation](physicalcheck.py).
+
+## Which phase is observable?
+
+For each ion let the binary sign denote a transition (+) or no transition (−) relative to its prepared state. The product is the observed parity. Given the field and independent ideal preparations, use the two conditional means $\cos\theta$ and $\cos(\theta+x+v-u)$, where $x$ is the controlled relative Ramsey phase including detuning, and $u,v$ are the branch differences on the preparation and analysis pulses in radians. This convention absorbs the previous projective measurement into the transition label. Each clock sees a uniform marginal if the common phase is uniform.
+
+For independent additive kicks, independent also of $\theta$, take $E e^{iu}=E e^{iv}=1/2$. The second conditional mean averaged over kicks is $\cos(\theta+x)/4$. Removing the second harmonic of the common phase then gives parity $\cos(x)/8$, in agreement with the product normalization of Eqs. (2) and (3) after applying the two kicks. A shared offset alone gives $\cos(x)/2$. These are cosine amplitudes on a ±1 scale. The amplitude of the probability of equal outcomes is half as large. Spontaneous decay contributes another factor $e^{-T/(20.6\,\mathrm{s})}$ under Eq. (3).
+
+Without complete washout a one-arm scan has amplitude bounded by $(1+|E e^{2i\theta}|)/8\le1/4$ under the same independent additive model, with phase statistics fixed during the scan. This bound applies at each physical duration. Inferring a bound on an extrapolated intercept also requires a justified decay model. Randomly alternating a common analysis phase between 0 and π/2 would cancel this harmonic by design. The experiment instead relies on laser decoherence, with a reported single-ion coherence time of 0.46 ± 0.03 s and scans starting at 0.5 s.
+
+## Two challenges to the physical rule
+
+1. **Geometry and feedback.** Figure 1 shows synchronous independent traps on tables roughly 3 m apart, sharing a laser. Trigger pulses, programmed delays, path stabilization, magnetic control and the probe interval are supplied. No record identifies an order of two serial clock uses. A source-local ordering before distribution is possible. An order depending on subsequent remote detection would require additional causal dynamics. A differential optical disturbance at the source might be measured and corrected by the path servo. The cap requires an untracked residual at the ions even after feedback. Counting a split pulse as one broadcast or confining the hypothesis to serial matter contacts evades this test. No reference energy bandwidth is measured here. Passive splitting redistributes optical power and the experiment supplies laser energy, cooling, readout and reset. A mathematical phase kick can commute with the free energy, but fresh noise records and the means of resetting them are extra resources.
+2. **Identical calibration.** Take independent signs of ±π/3 for each relative kick, or repeat the first sign on the second pulse. Either case gives the same first harmonic per pulse and the same single-clock marginals under common washout. Repetition cancels the error and restores amplitude 1/2. The example matches the first harmonic only. The same cancellation holds if one draws and repeats an entire covariant phase sample. Ordinary differential phase modulation can reproduce independent kicks too. A useful control is to record both optical phase differences out of loop, vary pulse separation at fixed number of branches, then vary the number of branches at fixed separation and delivered intensity.
+
+## How strong is the comparison?
+
+Figure 3(a) gives a fitted intercept $0.40\pm0.04$ and decay time $19\pm11$ s for the less field-sensitive transition. This is an exponential fit, with a free contrast and decay time, rather than a raw parity at time zero. The supplement describes resampling from phase-bin distributions. Multiple runs, state reuse across cycles and possible drift limit the interpretation of a Gaussian tail calculated from the fit. A fresh sequence-level test needs independent reference preparations or an explicit dependence model.
+
+Table I reports retention between 24% and 71%. Filters include asynchronous trials, collision records and extended periods without observed transitions. The paper gives physical reasons for the cuts. To test robustness, let $x$ now denote the cosine of the scan phase, optionally multiplied by a common decay envelope. For raw parity $s=\pm1$ distributed as $(1+0.125sx)/2$, accept with probability
+
+$$r\frac{1+0.40sx}{1+0.125sx}.$$
+
+The retained fraction is exactly $r$ at every setting and the accepted parity mean is $0.40x$. This is feasible for $r\le45/56$, covering every tabulated retention fraction. This adversarial filter is a mathematical sensitivity example. There is no evidence the authors used it. The fit challenges the irreducible independent-kick hypothesis conditional on fair sampling, the stated phase model and the fit errors. A general bound per emitted pair needs missing-outcome records or a validated acceptance model.
