@@ -72,7 +72,30 @@ theorem selection (x r : ℝ) (h : |x| ≤ 1) (hr : 0 ≤ r) (hmax : r ≤ 45/56
   exact ⟨mul_nonneg hr u, (mul_le_mul_of_nonneg_right hmax u).trans (by linarith)⟩
 
 theorem scale (E t a : ℝ) (ha : a ≠ 0) : (a*E) * (t/a) = E*t := by
-  field_simp <;> ring
+  field_simp
+  ring
+
+-- An occupied coherence at displacement m requires both populations.
+theorem span (p : ℕ → ℝ) (k W m : ℕ)
+    (down : ∀ i, 0 < p i → k ≤ i) (up : ∀ i, 0 < p i → i+k ≤ W)
+    (coh : ∃ i, 0 < p i ∧ 0 < p (i+m)) : 2*k+m ≤ W := by
+  obtain ⟨i, hlo, hhi⟩ := coh
+  have a := down i hlo
+  have b := up (i+m) hhi
+  omega
+
+theorem reachable (k W m j i : ℕ) (room : 2*k+m ≤ W)
+    (hj : j ≤ k) (lo : k ≤ i+j) (hi : i ≤ k+m+j) :
+    k-j ≤ i ∧ i ≤ W ∧ i+(k-j) ≤ W := by omega
+
+-- If both extremal tests have small failure they cannot cover the population.
+theorem shortfall (down up ε : ℝ) (covered : 1 ≤ down + up)
+    (hd : down ≤ ε) (hu : up ≤ ε) : 1/2 ≤ ε := by linarith
+
+theorem returnWork (p a b w : ℝ) (energy : a+w = b+p)
+    (returned : a=b) : w=p := by linarith
+
+theorem busPhase (a b r : ℤ) : b*(r+a) - b*r = a*b := by ring
 
 end L486
 #print axioms L486.history
@@ -84,3 +107,8 @@ end L486
 #print axioms L486.deletion
 #print axioms L486.selection
 #print axioms L486.scale
+#print axioms L486.span
+#print axioms L486.reachable
+#print axioms L486.shortfall
+#print axioms L486.returnWork
+#print axioms L486.busPhase
