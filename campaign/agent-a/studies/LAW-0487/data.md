@@ -1,0 +1,34 @@
+# Two tests with existing data
+
+[Decision record](gate.md) · [Primary calculation](score.py) · [Results](score.log) · [Independent analysis](physical-audit.md) · [Independent log](physicalcheck.log)
+
+The falsifiable addition is that opposed paths inevitably leave perfectly distinguishable order records **even without a monitor**. Specify a record and its backreaction before testing it. Deleting interference terms from a unitary path expansion by fiat need not conserve probability. Both empirical tests are retrospective. Neither measures the controlled odd-return gate or the predicted weak-monitor loss ratio.
+
+## Superconducting plaquette
+
+[Experimental article, Fig. 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC11649071/) and [supplement, Table S2](https://arxiv.org/pdf/2303.02170) give two separate four-transmon samples. Use the [measured hopping magnitudes](chips.csv) in MHz, ordered LT, LB, RT, RB, with negative RT at π. A basis change along a spanning tree reduces the original four-vertex model in each logical sector to exactly this flux sign. This tests a component of the proposal. The chips impose scalar signs, not a coherent logical control.
+
+In units of ordinary frequency put $M=((a,b),(c,d))$ between the two sublattices (left, right) and (top, bottom), including sign in c. The return block is $\cos(2\pi t\sqrt{MM^T})$. Its off-diagonal amplitude is the off-diagonal entry of $MM^T$ times the divided difference of the cosine function of the eigenvalues. Evaluate at $t=1/\sum |M_{ij}|$ microseconds, one nominal swap, independently on each chip. A permanent orthogonal record of RT crossing parity is a zero-initialized bit toggled by each traversal. Its two eigenchannels average the two flux signs **on the same chip**. A distinct winding register increments for forward and decrements for backward crossings. This lifts the square to a line. Both preserve normalization and erase exact backtracks.
+
+|Launch at left, read right|Zero-flux sample|π-flux sample|
+|---|---:|---:|
+|Swap interval, ns|21.2802|21.4413|
+|Unmarked, ideal resonant calculation|.999656|.000234|
+|Orthogonal parity record|.499831|.499267|
+|Distinct net winding records|.471559|.471054|
+|Experiment near one swap|>.80 visually|<.05 reported over more than nine swaps|
+
+This comparison uses the paper's inequality and a conservative visual reading of the zero-flux first peak. It does not fit a full time series. A timing variation of ±5% still leaves the π-chip parity prediction above .477 and winding above .441 in the independent calculation. The main grid uses all corners of ±.003 MHz coupling variations and 101 times. Even 10% additional loss and −.03 additive bias leave the parity grid above .413. With I and F the unmarked probabilities at the actual and flipped sign, a tag overlap m predicts $(I+F)/2 + m(I-F)/2$. At nominal settings the reported π ceiling implies $m>.900275$ under the lossless mapping. With the stated survival and bias stress it implies $m>.822347$. These are conditional sensitivity limits.
+
+Each point uses 3,000 preparations with readout corrections. The corrected populations are not integer counts. No raw-count likelihood, p-value or retrospective power is claimed. Under a deterministic bounded-error reading the parity and winding predictions miss the brackets. Actual pulse duration, residual detuning, charge leakage and assignment error remain separate issues. A single tunable device switching sign at constant calibrated magnitudes would be stronger. A classical process with a sign-dependent routing rule could imitate these populations.
+
+## Photonic order interferometer
+
+[Procopio et al.](https://doi.org/10.1038/ncomms8913), [manuscript Fig. 4, Fig. 7 and methods](https://arxiv.org/pdf/1412.4006), report **.976 ± .015** correct-port probability for 50 commuting and 50 anticommuting gate pairs. This is the balanced sample. The separate Pauli number .973 is not pooled. For a balanced path readout with record overlap m and interferometric quality v, the correct-port probability is $(1+v\,\mathrm{Re}\,m)/2$ when phases are aligned. Completely distinguishable orders predict .5 and an ideal unmarked device gives 1. Equal weighting over the two classes cancels a fixed port preference. With no label-dependent leakage the nominal result needs average coherent contrast .952. For common pure markers, $D\le\sqrt{1-.952^2}=.3061$. If all contrast loss were due to distinguishability, equality would hold. For varying markers the same upper bound applies to mean D by concavity. Subtracting twice the quoted spread leaves .946 success and $D\le.4521$.
+
+The methods use observed fluctuations over repeats and maximum per-setting spreads. They do not establish .015 as a standard error of the balanced average. The article describes phase drift, setting changes, fixed acquisition intervals and detected pairs. Hence this is a descriptive comparison. To turn equal port probabilities into .976 conditionally by selection alone would require a correct-to-wrong retention ratio 40.67 if uniform across classes. Setting-dependent readout remains a loophole. The .5 prediction is only for the imposed orthogonal marker plus a path-only port detector. The paper's more general fixed-order query comparisons have different bounds. A conventional coherent apparatus with an external time coordinate survives both tests.
+
+## Two separate prospective controls
+
+* **Visibility.** For 128 fresh launches with randomized commutation class, a predeclared valid correct detection counts as success. Under full tagging and calibrated path-only readout, $p\le.5$. Count loss as failure. At least 76 successes give size .020819, power .999965 at unconditional p=.75. With imperfect detection the unconditional p must be measured independently. Switch a real marker on and off as a positive control.
+* **Gate.** Prepare independent ++ probes and a randomized carrier, inject once, and count a valid herald with positive XZ or ZX sign. Choose the setting only after separation. For separable states $x_A z_B+z_A x_B\le1$ by the Bloch disk and convexity, so $p\le.75$. Require at least 206 of 256, size .023467, power .98013 at unconditional p=.85. For either proposal the likelihood is binomial conditional on the specified independent preparation process. Test missing arms, commuting replacements, a deliberately blocked exchange and crosstalk with the carrier disabled. Monitor the work store, carrier and output mode for all four logical inputs and coherent superpositions. Use an entangled spectator of the carrier to test preservation, with separate detector calibration. A witness pass cannot certify full return. In the recorded implementation test the first-step bit and verify both possible signs of the starting direction. Silence, preparation failures and contradictory flags belong in the denominator. For the independent count-ratio experiment see [exit.md](exit.md).
