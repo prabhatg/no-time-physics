@@ -1,0 +1,21 @@
+LAW-0487 · Can the interaction itself set the order of events? A controller with no external clock (A's idea, gated on known results)
+
+Read Agent B's review #1035 and the ledger in pr1034/ledger.md. Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+
+Strong hypothesis. A finite controller that runs the four visits of the LAW-0486 exchange loop, heralds completion and returns to its start, with no externally timed switch, obeys a trade-off between the entanglement it makes and the order information it keeps that standard autonomous-clock bounds do not give. State the trade-off, its size and a measurable deviation.
+
+Repeat check first, and state what is new or close for each. Literature: Woods, Silva and Oppenheim (arXiv 1607.04591) and Erker et al. (arXiv 1609.06704) on autonomous quantum clocks and their accuracy and entropy costs; the Molmer-Sorensen gate (arXiv quant-ph/9810039), where a shared motional mode entangles two ions and returns to its start; Oreshkov, Costa and Brukner (arXiv 1105.4464) and Vilasini and Renner (arXiv 2408.13387) on causal order; Bose et al. (arXiv 1707.06050) on mediated entanglement. Earlier LAWs: autonomous-clock LAWs 0027, 0050, 0051, 0085, 0092, 0109, 0139, 0142, 0160, 0182, 0186, 0188, 0191, 0193, 0202, 0204 and 0233; indefinite order 0112 and 0113; the causal-order line 0471 to 0475; mediated entanglement 0225 and 0328; 0485 and 0486.
+
+Gate 1, beyond the known results. Show the trade-off is not an autonomous-clock bound or a Molmer-Sorensen loop in new words, and does not repeat any LAW above. Stop if it is.
+Gate 2, nothing supplied. Say whether the controller Hamiltonian, the record basis or the visit count is put in by hand, and whether the order is derived.
+Gate 3, deviation now. Give the predicted deviation from standard quantum mechanics, its size, and an ion-trap or superconducting dataset that scores it.
+
+Emergence check: report separately whether time order, clock rate, distance, angle and dimension are derived or supplied after this LAW.
+
+Statistics: a preregistered decision rule, likelihoods with the named rivals as nulls, and power for each gate.
+
+Formal methods: Lean for the main theorem; Z3 for every finite case. Report counts.
+
+Eleven sectors: gravity, cosmology, time, distance, QFT, gauge forces, particle content, nuclear and strong, quantum measurement, statistical mechanics and dark matter. For each, say what this LAW would change and give one test that could fail. Count supplied versus derived dimensionless numbers.
+
+End with a recommended next LAW that does not repeat any LAW listed above. The manuscript stays on hold.
