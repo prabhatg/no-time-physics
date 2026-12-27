@@ -1,0 +1,25 @@
+1. A fixed spacetime with proper-time clocks against the count formulas
+2000 random pairs: reverse ratio, relay, radar map and round-trip loss agree with the count formulas, relative error below 1e-9
+the fixed spacetime and the exchange rule give the same records in every case tried
+2. A free rate function on the same worldlines
+2000 random pairs with random clock rates: the scale is the quotient of the two rates, the map is the scale times the symmetric map, and the two-beam product is the scale squared
+absolute counters at speed 0.338: two-beam excess 0.128979; formula 0.128979
+3. Carriers that keep the motion of their emitter
+2000 random triples: the two directions agree and relay fails by the stated amount
+4. Boosts in three space dimensions
+500 random pairs: the product of two boosts is a boost times a rotation; perpendicular boosts turn by the stated cosine; small boosts turn by half the cross product, error below 1e-11 at speeds of 1e-3
+constant +1.00: turn over half the product of the speeds = +1.0000
+constant +0.25: turn over half the product of the speeds = +0.2500
+constant +0.00: turn over half the product of the speeds = +0.0000
+constant -1.00: turn over half the product of the speeds = -1.0000
+the turn carries the same constant as the clock offset, and vanishes with it
+5. A gyroscope carried round a circle
+speed 0.2: turn per orbit over 2 pi = 0.020621 modulo 1; rate factor minus one = 0.020621
+speed 0.548: turn per orbit over 2 pi = 0.195488 modulo 1; rate factor minus one = 0.195488
+speed 0.9: turn per orbit over 2 pi = 0.294157 modulo 1; rate factor minus one = 1.294157
+the carried gyroscope lags the orbit by the rate factor minus one per turn, which is the term the readout formula uses
+6. A clock on a rod bound by a second carrier
+2000 random cases agree with the two-carrier ratio; at the speed of the Sun through the microwave background, a carrier mismatch d changes the ratio by 1.523e-06 times d
+7. Route against delay
+2000 random cases: two carriers and two positions return the speed ratio and the common delay, error below 1e-8
+all checks passed

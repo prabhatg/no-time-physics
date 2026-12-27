@@ -1,0 +1,35 @@
+1. Units
+clock constant in SI units 1/c^2 = 1.11265E-17 s^2/m^2; in carrier ticks it is 1 and carries no number
+7Li+ at 0.338 c: rate factor 1.062534; a shift of 1 m gives a loop offset of 1.1980E+0 ns
+carrier ticks across one Bohr radius, in Rydberg periods: alpha/(4 pi) = 5.80705E-4; this pure number is measured and not derived here
+2. The gyroscope reading
+free minus trapped anomaly = 5.519E-9 +- 3.500E-9
+100 keV: rate factor 1.19570, lever (g - 1)/g = 0.16367, one minus coefficient = 3.372E-8 +- 2.138E-8, 1.58 standard errors
+    commuting boosts predict a difference of 0.16367, which is 4.676E+7 standard errors from the reading
+110 keV: rate factor 1.21526, lever (g - 1)/g = 0.17713, one minus coefficient = 3.116E-8 +- 1.976E-8, 1.58 standard errors
+    commuting boosts predict a difference of 0.17713, which is 5.061E+7 standard errors from the reading
+muon ring: rate factor at the momentum where electric fields drop out 29.303, lever 0.96587
+ring minus theory = 3.850E-10 +- 6.367E-10; one minus coefficient = 3.986E-10 +- 6.592E-10, 0.60 standard errors
+3. The weak-decay clock
+positive: flight over rest minus one = -1.731E-4 +- 9.103E-4, -0.19 standard errors; scale minus one = 1.731E-4
+negative: flight over rest minus one = -1.000E-3 +- 4.554E-4, -2.20 standard errors; scale minus one = 1.001E-3
+negative, rest value taken from the positive muon: flight over rest minus one = -9.924E-4 +- 4.552E-4, -2.18 standard errors; scale minus one = 9.934E-4
+absolute counters predict flight over rest minus one = -0.96590, 1.06E+3 standard errors from the positive reading
+proper acceleration in a ring of 7 m radius: 1.10E+19 m/s^2 = 1.13E+18 g; the count formulas assume it does not change the tick
+4. The two-beam calibration
+scale squared minus one = 1.50E-9 +- 2.30E-9; scale minus one = 7.50E-10 +- 1.15E-9 for an optical clock at 0.338 c
+absolute counters predict 0.128979, 5.61E+7 standard errors away
+photon recoil over ion rest energy for a 2.26 eV photon: 1.73E-10, below the quoted error and handled by the experiment, not here
+5. Mass, ruler and relay
+mass coefficient over clock coefficient minus one = 1.40E-7 +- 4.40E-7
+ruler: v/c = 1.2342E-3, (v/c)^2 = 1.5232E-6; carrier mismatch (4 +- 8)e-12 gives a tick ratio change of 6.09E-18 +- 1.22E-17
+relay: added fraction of source speed -3e-5 +- 13e-5 from 6 GeV pions; below 2e-9 from binary pulsars, a limit
+6. What each reading assumes
+ - gyroscope, electron: uniform magnetic field, no electric field, point magnetic moment, energy 100 to 110 keV
+ - gyroscope, muon: the Standard Model anomaly; ring momentum chosen so that electric focusing drops out
+ - weak clock: rate factor 29.327 from the orbit, exponential decay, losses from the ring corrected by the experiment
+ - weak clock, negative: a rest lifetime that is not measured in vacuum
+ - mass: the SI value of c and the lattice-spacing chain for wavelengths
+ - ruler: the solid is held by the same interaction whose carrier is light
+ - all: rate factors were computed with the standard kinematics, so agreement tests consistency between instruments
+all checks passed
