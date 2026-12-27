@@ -1,0 +1,63 @@
+length closed odd 0 1 0
+length closed odd 2 2 0
+length closed odd 4 8 2
+length closed odd 6 32 12
+length closed odd 8 128 56
+length closed odd 10 512 240
+length closed odd 12 2048 992
+exit by jumps [(4, 0.125), (8, 0.359375), (16, 0.6599121), (32, 0.9041843), (64, 0.9923945)]
+hop survival 0.95 eventual hit 0.51082036
+hop survival 0.98 eventual hit 0.74434463
+hop survival 0.99 eventual hit 0.85783125
+hop survival 1.00 eventual hit 1.00000000
+sink 0.500000 yield 1.0000000 mean 10.5000000
+sink 1.000000 yield 1.0000000 mean 6.0000000
+sink 2.000000 yield 1.0000000 mean 4.5000000
+sink 2.236068 yield 1.0000000 mean 4.4721360
+sink 3.000000 yield 1.0000000 mean 4.6666667
+sink 5.000000 yield 1.0000000 mean 6.0000000
+sink 10.000000 yield 1.0000000 mean 10.5000000
+monitor 0 loss 0 hit 1.0000000 duration 4.4721360
+monitor 0 loss 0.01 hit 0.9570272 duration 4.2972839
+monitor 0 loss 0.05 hit 0.8133203 duration 3.7335944
+monitor 0.0001 loss 0 hit 1.0000000 duration 7.4911450
+monitor 0.0001 loss 0.01 hit 0.9568878 duration 4.3112174
+monitor 0.0001 loss 0.05 hit 0.8132107 duration 3.7357855
+monitor 0.01 loss 0 hit 1.0000000 duration 7.5232047
+monitor 0.01 loss 0.01 hit 0.9476817 duration 5.2318335
+monitor 0.01 loss 0.05 hit 0.8033333 duration 3.9333332
+monitor 0.1 loss 0 hit 1.0000000 duration 7.8536768
+monitor 0.1 loss 0.01 hit 0.9313758 duration 6.8624224
+monitor 0.1 loss 0.05 hit 0.7547242 duration 4.9055166
+monitor 1 loss 0 hit 1.0000000 duration 11.3324724
+monitor 1 loss 0.01 hit 0.8973046 duration 10.2695367
+monitor 1 loss 0.05 hit 0.6264589 duration 7.4708214
+monitor 10 loss 0 hit 1.0000000 duration 45.9265904
+monitor 10 loss 0.01 hit 0.6698832 duration 33.0116790
+monitor 10 loss 0.05 hit 0.2369944 duration 15.2601128
+one edge defect 0.001 loss .01 yield 0.95705676
+one edge defect 0.010 loss .01 yield 0.95718631
+one edge defect 0.050 loss .01 yield 0.95573014
+one edge defect 0.100 loss .01 yield 0.95334650
+wide band 0.10 min pass 0.9999999691
+wide band 0.25 min pass 0.9999928401
+wide band 0.50 min pass 0.9996264390
+x=.001 imbalance 0.000 pass 1.00000000
+x=.001 imbalance 0.001 pass 0.99999950
+x=.001 imbalance 0.010 pass 0.99504976
+x=.001 imbalance 0.050 pass 0.56875593
+x=.001 imbalance 0.100 pass 0.50488432
+ratio 0.0 d 0.0001 mean 7.4911450 limiting 7.4908277
+ratio 0.0 d 1e-05 mean 7.4908594 limiting 7.4908277
+ratio 0.0 d 1e-06 mean 7.4908309 limiting 7.4908277
+ratio 0.5 d 0.0001 mean 5.9800003 limiting 5.9814818
+ratio 0.5 d 1e-05 mean 5.9813336 limiting 5.9814818
+ratio 0.5 d 1e-06 mean 5.9814670 limiting 5.9814818
+ratio 1.0 d 0.0001 mean 5.4757329 limiting 5.4783665
+ratio 1.0 d 1e-05 mean 5.4781030 limiting 5.4783665
+ratio 1.0 d 1e-06 mean 5.4783402 limiting 5.4783665
+ratio 10.0 d 0.0001 mean 4.5964969 limiting 4.6158832
+ratio 10.0 d 1e-05 mean 4.6139355 limiting 4.6158832
+ratio 10.0 d 1e-06 mean 4.6156883 limiting 4.6158832
+loss ratio 1.217474473 => 1.225000000 as rates vanish together
+discord 0.09079464 expected pairs 11278.199 q 0.55146502 t 544 size 0.02446442 power 0.90846143
