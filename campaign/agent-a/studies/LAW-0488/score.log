@@ -1,0 +1,34 @@
+Mark fraction mu: every odd closure leaves an orthogonal mark with probability mu.
+Ordinary quantum mechanics without a supplied register has mu = 0. The compulsory version has mu = 1.
+ion gate, Bell-state infidelity (primary, more conservative): 1 - F = 0.0025 +- 0.0007
+  mu central 0.0050, one-sided 95% upper limit 0.0073
+  mu = 1 predicts F <= 0.5: 711 reported standard errors away, log10 likelihood ratio to mu = 0 about -109684
+ion gate, isolated gate error: 1 - F = 0.0011 +- 0.0007
+  mu central 0.0022, one-sided 95% upper limit 0.0045
+  mu = 1 predicts F <= 0.5: 713 reported standard errors away, log10 likelihood ratio to mu = 0 about -110302
+giant atom, extended mapping (propagation phase, not a commutator), no uncertainties published:
+  residual over largest rate from T1: 6.316e-04, mu <= 1.262e-03
+  residual over largest rate from the quoted gamma_nr: 3.750e-03, mu <= 7.472e-03
+  the two published numbers disagree by a factor of six; the looser one is carried; descriptive only
+carried from LAW-0487, not rescored: plaquette chip mu < 0.0997; photonic order interferometer mu <= 0.108
+neutron spinor rotation: source gives a period, no contrast at 0 and at one full turn; not scored
+forbidden lines: no mapping from order parity to spatial parity without a supplied double-well register; not scored
+
+Prospective matched-word test, odd pair ABAB, BABA against even pair ABBA, BAAB, every launch counted
+Frozen design: two-sided pooled two-proportion test at size .05, 50000 launches per arm (normal approximation)
+  background 0.001: size 0.0500, 90% power at mark fraction times efficiency 0.00076, power at 0.01 1.0000
+  background 0.01: size 0.0500, 90% power at mark fraction times efficiency 0.00217, power at 0.01 1.0000
+  background 0.05: size 0.0500, 90% power at mark fraction times efficiency 0.00480, power at 0.01 1.0000
+Later refinement, labelled: exact test on randomized pairs of launches in which exactly one arm emits
+  collect 1024 such pairs; reject equal rates at 544 or more with the odd arm emitting; size 0.024464 one-sided
+  90% power needs the odd arm to be the emitting one in 0.55069 of those pairs, an odds ratio of 1.2256
+  background 0.001: detects mark fraction times efficiency 0.00023, about 460656 pairs
+  background 0.01: detects mark fraction times efficiency 0.00225, about 46579 pairs
+  background 0.05: detects mark fraction times efficiency 0.01116, about 9795 pairs
+positive control with the one-qubit record read in its own basis: odd words emit with probability eta, even words with the transient leak
+
+Clock deficit of a moving ion against special relativity
+beta 0.338: 1/gamma = 0.941146, clock deficit 1 - 1/gamma = 0.058854, coefficient 7.9956
+kappa - 1 = -1.20e-08 +- 1.84e-08
+Galilean kinematics, kappa = 0: 5.4e+07 reported standard errors away
+emergent and fundamental accounts both use kappa = 1: likelihood ratio one

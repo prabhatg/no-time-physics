@@ -1,0 +1,10 @@
+key,value,sigma,unit,source
+ion_bell_infidelity,0.0025,0.0007,1,"Ballance et al. PRL 117 060504 (2016), arXiv:1512.04600: Bell-state infidelity after SPAM correction, 100 us gate"
+ion_gate_error,0.0011,0.0007,1,"same source: gate error after also subtracting the spin-echo error; abstract 99.9(1)%"
+giant_t1_us,31.5,,us,"Kannan et al. Nature 583 775 (2020), arXiv:1912.12233: T1 at the decoherence-free frequency 4.645 GHz, Table S1"
+giant_gamma_nr_mhz,0.03,,MHz,"same source: gamma_nr/2pi quoted in the discussion of Fig. 2b"
+giant_gamma0_mhz,2,,MHz,"same source: fitted gamma_0/2pi; Eq. 4 gives a largest rate 4 gamma_0"
+law0487_chip_overlap_floor,0.900275,,1,"LAW-0487 data.md: tag overlap implied by the reported pi-chip ceiling, lossless mapping"
+law0487_photon_success,0.946,,1,"LAW-0487 data.md: Procopio et al. balanced success after subtracting twice the quoted spread"
+ives_stilwell_epsilon,1.5e-9,2.3e-9,1,"Botermann et al. PRL 113 120405 (2014), arXiv:1409.7951: nu_a nu_p/(nu_1 nu_2) - 1"
+ives_stilwell_beta,0.338,,1,"same source: ion velocity over c"

@@ -1,0 +1,21 @@
+1. Both interactions conserve the two probe labels. S is a function of those labels.
+   carrier doublet: 5 integer matrices in the box commute with both gates, all multiples of 1
+2. Energy ledger of the one-qubit record, level spacing 1
+   closed words through length 12: 1302 odd, 1429 even
+   work by A events exactly zero; work by B events equals the order bit within 1e-12
+   largest single-event exchange over all words: [0.0, 0.5]
+3. Nothing local to the carrier or the probes separately beats the stated ceilings
+   spectator entangled with the probes: its state changes by less than 1e-12 between odd and even
+   no coherence between the 11 branch and the rest (a superselected label): gap below 1e-12 for any observable
+   instrument that respects the label (commutes with S): gap below 1e-12 for any state
+4. Mark model against direct simulation
+   mu 0.0: gate fidelity 1.0000 (formula 1.0000); two-point dark over bright 0.0000 (formula 0.0000)
+   mu 0.25: gate fidelity 0.8750 (formula 0.8750); two-point dark over bright 0.1429 (formula 0.1429)
+   mu 1.0: gate fidelity 0.5000 (formula 0.5000); two-point dark over bright 1.0000 (formula 1.0000)
+5. Data arithmetic repeated in 40-digit decimals
+   ion gate: mu 95% limit 0.0073030; distance of F = 0.5 in standard errors 710.7
+   ion gate, isolated error: mu 95% limit 0.0045030
+   giant atom: ratios 6.3157e-4 and 3.7500e-3; mu bounds 1.2623e-3 and 7.4720e-3
+   moving ion: 1/gamma 0.941146110, coefficient 7.995615, kappa - 1 = -1.199e-8 +- 1.839e-8
+   strontium half period: a v = 104.6944 m^2/s
+audit complete

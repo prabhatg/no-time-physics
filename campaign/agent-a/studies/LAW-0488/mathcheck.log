@@ -1,0 +1,14 @@
+random first-passage histories accepted 3996, longest 80, gate or carrier failures 0
+Bloch-vector record: wrong readings at idle or at acceptance 0
+commuting three-level meter, words through length 8: spread within every count class below 1e-12
+20000 random pure probe states and effects: largest gap over the ceiling 0.826702
+optimal projector: reaches the ceiling within 1e-12 on 200 states
+5000 random mixed probe states: largest gap over twice the block norm 0.702031
+5000 single-probe instruments: largest gap over q1 times twice the coherence 0.918577
+rate times dwell 0.001: emitted before the end / excited at the end: AABB 0.000500/0.000250  ABBA 0.000500/0.000250  BBAA 0.000500/0.000249  BAAB 0.001498/0.000749  ABAB 0.000999/0.999500  BABA 0.001998/0.998501
+rate times dwell 0.01: emitted before the end / excited at the end: AABB 0.004975/0.002494  ABBA 0.005000/0.002469  BBAA 0.005024/0.002444  BAAB 0.014777/0.007444  ABAB 0.009901/0.995025  BABA 0.019801/0.985124
+rate times dwell 0.1: emitted before the end / excited at the end: AABB 0.047581/0.024385  ABBA 0.049902/0.022065  BBAA 0.052002/0.019965  BAAB 0.129591/0.069646  ABAB 0.090635/0.952419  BABA 0.181269/0.861784
+first order in rate times dwell, even words: before the end 1/2, 1/2, 1/2, 3/2; left excited 1/4, 1/4, 1/4, 3/4; mean total 9/8
+2000 random loops: relative miss in the time shift and in the space shift below 1e-9
+half-period clock offset for the strontium optical clock needs a v = c^2/(2 nu) = 104.694 m^2/s
+that offset is 1.1649e-15 s; ten metres at ten metres per second gives 1.1127e-15 s
