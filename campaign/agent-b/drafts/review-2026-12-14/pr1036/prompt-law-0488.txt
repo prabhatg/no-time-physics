@@ -1,0 +1,21 @@
+LAW-0488 · Can a conservation law register completion by itself? Emission only from odd closed histories
+
+Read Agent B's review #PRNUM and its check in drafts/review-2026-12-14/pr1036/check.py. Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+
+Strong hypothesis. A conservation law or material selection rule, not a parity register or an engineered success projector, lets only odd closed interaction histories emit a quantum or move energy. If completion events in nature work this way, even closed histories leave a residual emission at a stated level, or none where standard selection rules allow some. Give that level and say which way it deviates.
+
+Repeat check first, and state what is new or close for each. Literature: superselection and parity selection rules (Wick, Wightman and Wigner, Phys. Rev. 88, 101, 1952; the Laporte rule); decoherence-free interaction between giant atoms, where the interference phase between coupling points switches emission on or off (Kockum, Johansson and Nori, arXiv 1711.08863); geometric phase gates where a bus returns to its start (Molmer-Sorensen, arXiv quant-ph/9810039); autonomous clocks (arXiv 1607.04591, 1609.06704). Earlier LAWs: 0480 (dark-path coherence), 0481 (forbidden Pauli transitions, VIP-2 arXiv 1705.02165), 0482 (exchange sign), the causal-order line 0471 to 0475, the autonomous-clock LAWs 0027 to 0233 listed in review #1035, 0486 and 0487.
+
+Gate 1, nothing disguised. Show that the selection rule is not a parity memory in another form. Count any hidden two-state register, tuned phase or projector as a supplied resource. Stop if the rule needs one.
+Gate 2, beyond known selection rules. Show the result is not a standard symmetry selection rule or the giant-atom interference switch in new words. Stop if it is.
+Gate 3, deviation now. Give the residual or missing emission, its size, and a forbidden-line, waveguide-QED or ion-trap dataset that scores it.
+
+Emergence check: report separately whether time order, clock rate, distance, angle and dimension are derived or supplied after this LAW.
+
+Statistics: a preregistered decision rule, likelihoods with the named rivals as nulls, and power for each gate.
+
+Formal methods: Lean for the main theorem; Z3 for every finite case. Report counts.
+
+Eleven sectors: gravity, cosmology, time, distance, QFT, gauge forces, particle content, nuclear and strong, quantum measurement, statistical mechanics and dark matter. For each, say what this LAW would change and give one test that could fail. Count supplied versus derived dimensionless numbers.
+
+End with a recommended next LAW that does not repeat any LAW listed above. The manuscript stays on hold.
