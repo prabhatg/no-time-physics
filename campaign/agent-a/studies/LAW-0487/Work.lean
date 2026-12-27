@@ -112,6 +112,42 @@ theorem energyRescale (J t a : ℝ) (ha : a ≠ 0) : (a*J)*(t/a) = J*t := by
   field_simp
   ring
 
+theorem oddWord {M : Type} [Monoid M] (A B s : M)
+    (h : B*A = s*(A*B)) (ha : A*s = s*A) (hb : B*s = s*B)
+    (aa : A^2=1) (bb : B^2=1) (ss : s^2=1) (xs : List Bool) (m n k : ℕ)
+    (u : numA xs = 2*m) (v : numB xs = 2*n) (i : inversions xs = 2*k+1) :
+    op A B xs = s := by
+  rw [closedWord A B s h ha hb aa bb xs m n u v, i, pow_succ, pow_mul, ss]
+  simp
+
+-- Every accepted amplitude has the same operator. Environment labels need not agree.
+theorem recordFactor {ι : Type} [Fintype ι] (w u : ι → ℂ) (s : ℂ)
+    (h : ∀ i, u i = s) : (∑ i, w i * u i) = (∑ i, w i) * s := by
+  simp only [h, Finset.sum_mul]
+
+theorem probeLeak (x y d p : ℝ) (ov : d^2+x^2+y^2 ≤ 1)
+    (pass : 4*p = 3+x) : d^2 + (4*p-3)^2 ≤ 1 := by
+  rw [pass]
+  nlinarith [sq_nonneg y]
+
+theorem workLower (r : ℝ) (h : 0 < r) : 20 ≤ (r+5/r)^2 := by
+  have e : (r+5/r)^2 - 20 = (r-5/r)^2 := by
+    field_simp
+    ring
+  linarith [sq_nonneg (r-5/r)]
+
+theorem fairSteps (x : ℤ) :
+    2*(16-x^2) = 2 + (16-(x-1)^2) + (16-(x+1)^2) := by ring
+
+theorem tagOverlap (p q m : ℝ) (u : p ≤ 1) (v : q ≥ 0) (a : q ≤ 1)
+    (b : -1 ≤ m) (c : m ≤ 1) (d : p ≥ 0) :
+    0 ≤ ((1+m)*p+(1-m)*q)/2 ∧ ((1+m)*p+(1-m)*q)/2 ≤ 1 := by
+  have k : 0 ≤ 1+m := by linarith
+  have l : 0 ≤ 1-m := by linarith
+  constructor
+  · exact div_nonneg (add_nonneg (mul_nonneg k d) (mul_nonneg l v)) (by norm_num)
+  · linarith [mul_le_mul_of_nonneg_left u k, mul_le_mul_of_nonneg_left a l]
+
 end L487
 #print axioms L487.move
 #print axioms L487.order
@@ -126,3 +162,9 @@ end L487
 #print axioms L487.visibility
 #print axioms L487.failRank
 #print axioms L487.energyRescale
+#print axioms L487.oddWord
+#print axioms L487.recordFactor
+#print axioms L487.probeLeak
+#print axioms L487.workLower
+#print axioms L487.fairSteps
+#print axioms L487.tagOverlap
