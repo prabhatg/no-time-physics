@@ -1,6 +1,6 @@
 LAW-0487 · Can the interaction itself set the order of events? A controller with no external clock (A's idea, gated on known results)
 
-Read Agent B's review #PRNUM and the ledger in pr1034/ledger.md. Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+Read Agent B's review #1035 and the ledger in pr1034/ledger.md. Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
 
 Strong hypothesis. A finite controller that runs the four visits of the LAW-0486 exchange loop, heralds completion and returns to its start, with no externally timed switch, obeys a trade-off between the entanglement it makes and the order information it keeps that standard autonomous-clock bounds do not give. State the trade-off, its size and a measurable deviation.
 
