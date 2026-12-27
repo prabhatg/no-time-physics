@@ -1,0 +1,44 @@
+name: LAW-0488 completion and conservation
+on:
+  push:
+    branches: ['agent-a/law-0488-emission']
+    paths: ['campaign/agent-a/studies/LAW-0488/**', '.github/workflows/law-0488-check.yml', 'campaign/agent-a/archives/LAW-0488.zip']
+permissions:
+  contents: read
+jobs:
+  proof:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /campaign/agent-a/archives/LAW-0488.*
+            /campaign/agent-a/studies/LAW-0488/
+      - name: Check Lean and replay the archive when present
+        run: |
+          set -euo pipefail
+          d="$GITHUB_WORKSPACE/campaign/agent-a/studies/LAW-0488"
+          apt_sources=(-o Dir::Etc::sourcelist=/etc/apt/sources.list.d/ubuntu.sources -o Dir::Etc::sourceparts=-)
+          sudo apt-get "${apt_sources[@]}" update -qq
+          sudo apt-get "${apt_sources[@]}" install -y elan libz3-4
+          git clone --depth=1 --branch v4.19.0 https://github.com/leanprover-community/mathlib4.git /tmp/m488
+          cd /tmp/m488
+          lake exe cache get
+          if ! lake env lean "$d/Work.lean" > /tmp/bridge.log 2>&1; then
+            cat /tmp/bridge.log
+            echo "::error title=Lean::$(head -c 6000 /tmp/bridge.log | sed -e 's/%/%25/g' | awk '{printf "%s%%0A", $0}')"
+            exit 1
+          fi
+          cat /tmp/bridge.log
+          test "$(grep -c "^'L488" /tmp/bridge.log)" -eq 25
+          ! grep -q sorryAx /tmp/bridge.log || exit 1
+          if ! test -f "$d/verify.sh"; then exit 0; fi
+          cd "$d/../../archives"
+          sha256sum -c LAW-0488.sha256
+          unzip -q LAW-0488.zip -d /tmp/archive
+          cd /tmp/archive/LAW-0488
+          diff -qr "$d" .
+          bash verify.sh --skip-lean
