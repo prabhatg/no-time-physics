@@ -1,0 +1,62 @@
+1. Controller, counts and order parity
+words through length 14: 32767, closed odd 5334, closed even 5589, failures 0
+2. Odd fraction among words with fixed even counts
+brute force, lengths 0 to 16: 45 count pairs agree
+recurrence, lengths 0 to 60: 496 count pairs agree
+counts 2,2: odd fraction 1/3 = 0.333333333, advantage over a coin 1.667e-01
+counts 2,4: odd fraction 2/5 = 0.400000000, advantage over a coin 1.000e-01
+counts 4,4: odd fraction 16/35 = 0.457142857, advantage over a coin 4.286e-02
+counts 6,6: odd fraction 113/231 = 0.489177489, advantage over a coin 1.082e-02
+counts 10,10: odd fraction 23063/46189 = 0.499318019, advantage over a coin 6.820e-04
+counts 20,20: odd fraction 120495056/240990435 = 0.499999330, advantage over a coin 6.702e-07
+3. The LAW-0487 device
+closed words through length 14: 10923 act as 1 or S and restore the carrier
+4. Records with commuting updates
+energy ledger 3 nA + 5 nB: 2047 words, record fixed by the two counts in 66 classes
+two cyclic counters: 2047 words, record fixed by the two counts in 66 classes
+lossy multipliers mod 12: 2047 words, record fixed by the two counts in 66 classes
+contrast, noncommuting doubling and shift mod 12: ABAB gives 2, AABB gives 4
+5. One-qubit record, every word
+reachable controller and register pairs: 8, register rays: 4
+idle always pairs with |0>, odd closure always pairs with |1>
+AABB in time order: excited population after each event ['0', '0', '1/2', '0'], exposure before the last event 1/2
+ABBA in time order: excited population after each event ['0', '1/2', '0', '0'], exposure before the last event 1/2
+BBAA in time order: excited population after each event ['1/2', '0', '0', '0'], exposure before the last event 1/2
+BAAB in time order: excited population after each event ['1/2', '1/2', '1/2', '0'], exposure before the last event 3/2
+ABAB in time order: excited population after each event ['0', '1/2', '1/2', '1'], exposure before the last event 1
+BABA in time order: excited population after each event ['1/2', '1/2', '1', '1'], exposure before the last event 2
+mean exposure of the four even words 3/4
+6. Classical records, every word
+2 states: 0 working triples, 0 of them reversible
+3 states: 0 working triples, 0 of them reversible
+4 states: 96 working triples, 96 of them reversible, first reversible example TA=(0, 1, 3, 2) TB=(2, 3, 0, 1) start 0 mark 1
+7. Emission ceiling for two branches
+effects on the grid: 289, saturating ones: 2, all with diagonal 1/2
+ceiling squared at p = 1/4: 3/4  (difference at most sqrt(3)/2)
+8. Where the sign is visible in the LAW-0487 device, ++ probes
+probe a alone, even: [['1/2', '1/2'], ['1/2', '1/2']], odd: [['1/2', '0'], ['0', '1/2']]
+probability of the minus outcome on probe a alone: even 0, odd 1/2, difference 1/2
+overlap of the two probe states 1/2, so the two-probe ceiling squared is 3/4
+carrier and unmarked controller: identical by check 3
+9. Mistuned one-qubit record
+axis angle pi/8 + 0.0: ABAB:1.000000 AABB:0.000000 ABABABAB:0.000000 ABABABABABAB:1.000000
+axis angle pi/8 + 0.01: ABAB:0.998401 AABB:0.000000 ABABABAB:0.006386 ABABABABABAB:0.985669
+axis angle pi/8 + 0.05: ABAB:0.960530 AABB:0.000000 ABABABAB:0.151647 ABABABABABAB:0.681179
+10. Boost and translation, exact
+loops checked: 36. Relativity: time shift -gamma a v, space shift -(gamma - 1) a. Galilei: none.
+example v = 3/5, a = 1: time shift -3/4, space shift -1/4
+11. Matched words: where the controller dwells and which edges it crosses
+ABAB: dwell at 10, 11, 01, 00 = [1, 1, 1, 0]; crossings of A at y=0, A at y=1, B at x=0, B at x=1 = [1, 1, 1, 1]
+BABA: dwell at 10, 11, 01, 00 = [1, 1, 1, 0]; crossings of A at y=0, A at y=1, B at x=0, B at x=1 = [1, 1, 1, 1]
+AABB: dwell at 10, 11, 01, 00 = [1, 0, 1, 1]; crossings of A at y=0, A at y=1, B at x=0, B at x=1 = [2, 0, 2, 0]
+ABBA: dwell at 10, 11, 01, 00 = [2, 1, 0, 0]; crossings of A at y=0, A at y=1, B at x=0, B at x=1 = [2, 0, 0, 2]
+BAAB: dwell at 10, 11, 01, 00 = [0, 1, 2, 0]; crossings of A at y=0, A at y=1, B at x=0, B at x=1 = [0, 2, 2, 0]
+BBAA: dwell at 10, 11, 01, 00 = [1, 0, 1, 1]; crossings of A at y=0, A at y=1, B at x=0, B at x=1 = [2, 0, 2, 0]
+odd pair ABAB, BABA and even pair ABBA, BAAB: equal mean dwell ['1', '1', '1', '0'] and equal mean crossings ['1', '1', '1', '1']
+the frozen pair ABAB, AABB is matched on counts only: AABB dwells once at 10, once at 00 and once at 01
+closed words through length 14: 10923; the crossing count of each single edge has the order parity
+one-edge emitter, quanta per word: ABAB 1, BABA 1, AABB 0, ABBA 0, BAAB 2, BBAA 0
+state-dependent loss, unit rate times dwell 0.001: odd pair minus even pair 1.988e-06 (second order, 2 g^2 = 2.0e-06); frozen pair ABAB minus AABB 1.990e-03 (first order)
+state-dependent loss, unit rate times dwell 0.01: odd pair minus even pair 1.884e-04 (second order, 2 g^2 = 2.0e-04); frozen pair ABAB minus AABB 1.902e-02 (first order)
+state-dependent loss, unit rate times dwell 0.1: odd pair minus even pair 1.101e-02 (second order, 2 g^2 = 2.0e-02); frozen pair ABAB minus AABB 1.215e-01 (first order)
+all checks passed
