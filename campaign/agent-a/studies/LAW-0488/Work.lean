@@ -189,6 +189,35 @@ theorem matchedWords :
     ctrl [true,false,true,false] = (0,0,1) ∧
     ctrl [true,true,false,false] = (0,0,0) := by decide
 
+-- Quanta from an emitter on one edge of the controller square: one per A event
+-- that happens while the B parity is odd.
+def edgeA : List Bool → ℕ
+ | [] => 0
+ | true :: xs => edgeA xs + numB xs % 2
+ | false :: xs => edgeA xs
+
+-- The emitted number has the parity of the order bit. It never exceeds the A count.
+theorem edgeParity (xs : List Bool) : edgeA xs % 2 = coinv xs % 2 := by
+  induction xs with
+  | nil => rfl
+  | cons b xs ih =>
+    cases b
+    · simpa only [edgeA, coinv] using ih
+    · simp only [edgeA, coinv]
+      omega
+
+theorem edgeAtMost (xs : List Bool) : edgeA xs ≤ numA xs := by
+  induction xs with
+  | nil => exact Nat.le_refl 0
+  | cons b xs ih =>
+    cases b
+    · simpa only [edgeA, numA] using ih
+    · simp only [edgeA, numA]
+      omega
+
+theorem edgeMark (xs : List Bool) : (ctrl xs).2.2 = edgeA xs % 2 := by
+  rw [ctrlCounts, edgeParity]
+
 -- Any additive quantity moved per event is fixed by the two counts.
 def charge {Q : Type} [AddCommMonoid Q] (u v : Q) : List Bool → Q
  | [] => 0
@@ -252,26 +281,86 @@ theorem galileiLoop (t x a v : ℝ) : ((x + a) - v*t - a) + v*t = x := by ring
 
 theorem massPhase (m v x a : ℝ) : m*v*(x + a) - m*v*x = m*v*a := by ring
 
--- One-qubit record. A is Z, B is the Hadamard reflection, h is 1/sqrt 2.
-def regA : ℝ × ℝ → ℝ × ℝ
+-- One-qubit record over any field holding h with 2 h^2 = 1. A is Z, B is the Hadamard reflection.
+def regA {K : Type} [Field K] : K × K → K × K
  | (u, d) => (u, -d)
-def regB (h : ℝ) : ℝ × ℝ → ℝ × ℝ
+def regB {K : Type} [Field K] (h : K) : K × K → K × K
  | (u, d) => (h*(u+d), h*(u-d))
+def reg {K : Type} [Field K] (h : K) : List Bool → K × K
+ | [] => (1, 0)
+ | true :: xs => regA (reg h xs)
+ | false :: xs => regB h (reg h xs)
+def ray {K : Type} [Field K] (h : K) (b m : ℕ) : K × K :=
+  if b = 0 then (if m = 0 then (1, 0) else (0, 1)) else (if m = 0 then (h, h) else (h, -h))
 
-theorem registerOdd (h : ℝ) (hh : 2*h^2 = 1) :
+theorem registerRay {K : Type} [Field K] (h : K) (hh : 2*h^2 = 1) (xs : List Bool) :
+    ∃ ε : K, (ε = 1 ∨ ε = -1) ∧
+      reg h xs = (ε * (ray h (numB xs % 2) (coinv xs % 2)).1,
+                  ε * (ray h (numB xs % 2) (coinv xs % 2)).2) := by
+  induction xs with
+  | nil => exact ⟨1, Or.inl rfl, by simp [reg, ray, numB, coinv]⟩
+  | cons e xs ih =>
+    obtain ⟨ε, hε, eq⟩ := ih
+    rcases Nat.mod_two_eq_zero_or_one (numB xs) with hb | hb <;>
+    rcases Nat.mod_two_eq_zero_or_one (coinv xs) with hm | hm <;>
+    cases e
+    all_goals
+      first
+      | (have hb' : (numB xs + 1) % 2 = 1 := by omega)
+      | (have hb' : (numB xs + 1) % 2 = 0 := by omega)
+    all_goals
+      first
+      | (have hm' : (coinv xs + numB xs) % 2 = 0 := by omega)
+      | (have hm' : (coinv xs + numB xs) % 2 = 1 := by omega)
+    all_goals
+      simp only [reg, numB, coinv, eq, hb, hm, hb', hm', ray, regA, regB, if_true, if_false,
+        one_ne_zero, Nat.one_ne_zero, reduceIte]
+    all_goals
+      first
+      | (refine ⟨ε, hε, ?_⟩
+         rw [Prod.mk.injEq]
+         constructor <;> first | ring1 | linear_combination ε * hh)
+      | (refine ⟨-ε, ?_, ?_⟩
+         · rcases hε with r | r <;> simp [r]
+         · rw [Prod.mk.injEq]
+           constructor <;> ring1)
+
+-- At odd closure the record reads one. At even closure it reads zero. Every word.
+theorem registerAccept {K : Type} [Field K] (h : K) (hh : 2*h^2 = 1) (xs : List Bool)
+    (hc : ctrl xs = (0, 0, 1)) :
+    (reg h xs).1 = 0 ∧ ((reg h xs).2 = 1 ∨ (reg h xs).2 = -1) := by
+  rw [ctrlCounts] at hc
+  have hb : numB xs % 2 = 0 := congrArg (fun p => p.2.1) hc
+  have hm : coinv xs % 2 = 1 := congrArg (fun p => p.2.2) hc
+  obtain ⟨ε, hε, eq⟩ := registerRay h hh xs
+  rw [eq, hb, hm]
+  simp only [ray, if_true, one_ne_zero, if_false, mul_zero, mul_one, reduceIte]
+  exact ⟨trivial, hε⟩
+
+theorem registerIdle {K : Type} [Field K] (h : K) (hh : 2*h^2 = 1) (xs : List Bool)
+    (hc : ctrl xs = (0, 0, 0)) :
+    ((reg h xs).1 = 1 ∨ (reg h xs).1 = -1) ∧ (reg h xs).2 = 0 := by
+  rw [ctrlCounts] at hc
+  have hb : numB xs % 2 = 0 := congrArg (fun p => p.2.1) hc
+  have hm : coinv xs % 2 = 0 := congrArg (fun p => p.2.2) hc
+  obtain ⟨ε, hε, eq⟩ := registerRay h hh xs
+  rw [eq, hb, hm]
+  simp only [ray, if_true, mul_zero, mul_one, reduceIte]
+  exact ⟨hε, trivial⟩
+
+theorem registerOdd {K : Type} [Field K] (h : K) (hh : 2*h^2 = 1) :
     regB h (regA (regB h (regA (1, 0)))) = (0, 1) := by
   simp only [regA, regB, Prod.mk.injEq]
   constructor
   · ring
   · linear_combination hh
 
-theorem registerEven (h : ℝ) (hh : 2*h^2 = 1) :
+theorem registerEven {K : Type} [Field K] (h : K) (hh : 2*h^2 = 1) :
     regB h (regB h (regA (regA (1, 0)))) = (1, 0) := by
   simp only [regA, regB, Prod.mk.injEq]
   constructor
   · linear_combination hh
   · ring
-
 end L488
 #print axioms L488.ctrlCounts
 #print axioms L488.pairCount
@@ -286,6 +375,9 @@ end L488
 #print axioms L488.countsOnly
 #print axioms L488.orderBlind
 #print axioms L488.matchedWords
+#print axioms L488.edgeParity
+#print axioms L488.edgeAtMost
+#print axioms L488.edgeMark
 #print axioms L488.chargeCounts
 #print axioms L488.effectCorner
 #print axioms L488.emissionGap
@@ -296,5 +388,8 @@ end L488
 #print axioms L488.boostLoopSpace
 #print axioms L488.galileiLoop
 #print axioms L488.massPhase
+#print axioms L488.registerRay
+#print axioms L488.registerAccept
+#print axioms L488.registerIdle
 #print axioms L488.registerOdd
 #print axioms L488.registerEven

@@ -33,7 +33,7 @@ jobs:
             exit 1
           fi
           cat /tmp/bridge.log
-          test "$(grep -c "^'L488" /tmp/bridge.log)" -eq 25
+          test "$(grep -c "^'L488" /tmp/bridge.log)" -eq 31
           ! grep -q sorryAx /tmp/bridge.log || exit 1
           if ! test -f "$d/verify.sh"; then exit 0; fi
           cd "$d/../../archives"
