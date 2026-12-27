@@ -1,0 +1,39 @@
+LAW-0489 score. Rule frozen in gate.md: a held-out reading passes within two combined standard errors of the prediction.
+Every reading was already known to agree with special relativity. None is blind. None was used to fix the constant.
+
+Calibration, already used in LAW-0488
+  two-beam excess 1.5e-09 +- 2.3e-09: scale squared minus one. z = +0.65
+
+Held-out readings, prediction 0 in each case
+  reading                                          value      error       z  verdict
+  gyroscope, electron, no theory input         3.372e-08   2.14e-08   +1.58  pass
+  gyroscope, muon, conditional on theory       3.986e-10   6.59e-10   +0.60  pass
+  weak clock, positive muon                   -1.731e-04   9.10e-04   -0.19  pass
+  weak clock, negative muon                   -1.000e-03   4.55e-04   -2.20  FAIL
+  mass coefficient                            -1.400e-07   4.40e-07   -0.32  pass
+  ruler against clock carrier                  4.000e-12   8.00e-12   +0.50  pass
+  relay, source independence                  -3.000e-05   1.30e-04   -0.23  pass
+
+6 of 7 readings pass. The frozen rule requires all of them.
+TRANSFER VERDICT: FAIL under the frozen rule
+Largest departure: weak clock, negative muon, -2.20 standard errors.
+Chance that at least one of 7 independent true readings misses a two-standard-error gate: 0.278.
+The rule set no allowance for this. That is a flaw in the frozen design and is reported, not repaired.
+Two-sided chance of a departure this large in one reading: 0.0280; times 7 readings: 0.196.
+No pooled significance is formed.
+
+Rivals, natural log of Gaussian likelihood ratio in favour of the exchange rule
+  gyroscope, electron, no theory input       commuting boosts   predicts +1.00000: ln LR = 1.093e+15
+  gyroscope, muon, conditional on theory     commuting boosts   predicts +1.00000: ln LR = 1.151e+18
+  weak clock, positive muon                  absolute counters  predicts -0.96590: ln LR = 5.627e+05
+  weak clock, negative muon                  absolute counters  predicts -0.96590: ln LR = 2.245e+06
+  mass coefficient                           absolute counters  predicts +1.00000: ln LR = 2.583e+12
+  relay, source independence                 absolute counters  predicts +1.00000: ln LR = 2.959e+07
+  a fixed spacetime gives the same prediction for every reading: ln LR = 0
+  a medium with a free rate function for each kind of clock makes no prediction for these readings
+
+Sensitivity
+  electron energy 110 keV in place of 100 keV: 3.116e-08 +- 1.98e-08, z unchanged at +1.58
+  negative muon with the positive rest lifetime: -9.924e-04 +- 4.55e-04, z = -2.18
+  positive against negative muon in flight: +0.80 standard errors apart
+  relay limit from binary pulsars, below 2e-09: consistent, not scored

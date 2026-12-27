@@ -1,0 +1,41 @@
+1. Event-by-event exchange in a medium, clocks built from the carrier
+carrier clocks, wave carriers: 10 ordered pairs of probes moving through the medium, both count ratios equal e_B/e_A
+relay: 10 triples compose, and approach is the inverse of recession
+radar coordinates from counts: 80 event and probe-pair cases obey the Lorentz map with gamma = (s + 1/s)/2
+simultaneity offset: b assigns (0, 5), a assigns time 15/4 = gamma beta a = 15/4
+2. A counter carried out and back, by counting ticks
+10 round trips at different speeds through the medium: lost ticks = 2 a (s - 1)/(s + 1), ratio 2s/(1 + s^2)
+example s = 2: home counts 48, traveller counts 192/5, radar distance 72/5
+3. Counters that are not built from the carrier
+absolute counters, beta 5/13: k+ 13/8, k- 18/13, rho^2 = 169/144, two-beam product 169/144, gamma^2 169/144
+absolute counters, beta 3/5: k+ 5/2, k- 8/5, rho^2 = 25/16, two-beam product 25/16, gamma^2 25/16
+absolute counters, beta 4/5: k+ 5, k- 9/5, rho^2 = 25/9, two-beam product 25/9, gamma^2 25/9
+a carrier clock beside an absolute counter in common motion: constant ratio 4/5, no dependence on the pair
+4. Carriers that keep the motion of their emitter
+emission rule, speeds 1/5 and 1/4: reciprocal ratios 5/4, relay defect -5/33, approach times recession 25/24
+emission rule, speeds 1/10 and 3/10: reciprocal ratios 10/9, relay defect -5/63, approach times recession 100/99
+emission rule, speeds 1/3 and 1/3: reciprocal ratios 3/2, relay defect -3/4, approach times recession 9/8
+5. A clock whose rod is bound by a second carrier of speed c2
+beta 3/5, rod carrier speed 1: longitudinal over transverse tick, squared = 1
+beta 3/5, rod carrier speed 5/4: longitudinal over transverse tick, squared = 481/400
+beta 5/13, rod carrier speed 13/12: longitudinal over transverse tick, squared = 24961/24336
+6. One constant for the clock and the gyroscope
+boost, shift, time shift and rotation fields with constant K = 1, 1/4, 0, -1: the five bracket relations hold and Jacobi holds on all 216 triples
+independent constants on a 13 by 13 grid: Jacobi holds on exactly the 13 diagonal pairs; residue for (K1, K2, P1) at mu 3, nu 2 is {'P2': Fraction(1, 1)} = (mu - nu) P2
+7. The turn of a gyroscope carried through two perpendicular boosts
+boosts 3/5 then 3/5: turn with sine 9/41 = 0.219512195; one half of the product of the speeds is 0.180000000; ratio 1.219512
+boosts 5/13 then 4/5: turn with sine 20/101 = 0.198019802; one half of the product of the speeds is 0.153846154; ratio 1.287129
+boosts 21/221 then 41/841: turn with sine 861/370661 = 0.002322877; one half of the product of the speeds is 0.002316247; ratio 1.002862
+boosts 201/20201 then 201/20201: turn with sine 40401/816120401 = 0.000049504; one half of the product of the speeds is 0.000049501; ratio 1.000050
+8. Precession readout with a free gyroscope coefficient
+electron, 100 keV: (gamma - 1)/gamma = 0.163666; coefficient 1 gives a measured anomaly 0.001159652
+electron, 100 keV: (gamma - 1)/gamma = 0.163666; coefficient 0 gives a measured anomaly 0.164826041
+muon, magic momentum: (gamma - 1)/gamma = 0.965870; coefficient 1 gives a measured anomaly 0.001165920
+muon, magic momentum: (gamma - 1)/gamma = 0.965870; coefficient 0 gives a measured anomaly 0.967036227
+9. Inertia of the energy carried away
+two opposite carriers of total energy e are seen with energy gamma e by a probe with count ratio s; kinetic energy falls by (gamma - 1) e, so the central charge falls by e in carrier units
+10. Radar, routes and delays
+one carrier: distance 5 with no delay, 3 with delay 4 and 9/2 with delay 1 return the same echo count
+two carriers, two reflector positions, one common delay: speed ratio 5/2 and delay 3 recovered with no known speed or length
+a delay that scales with each carrier as an extra route would: route 12 with delays 3, 3 and route 10 with delays 5, 19/5 give identical records
+all checks passed

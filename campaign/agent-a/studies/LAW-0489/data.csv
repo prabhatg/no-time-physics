@@ -1,0 +1,14 @@
+id,role,instrument,quantity,value,sigma,prediction,source,note
+li-two-beam,calibration,7Li+ ions at 0.338 c with two laser beams,product of beam frequencies over product of rest frequencies minus one,1.5e-9,2.3e-9,0,"Botermann et al. 2014, Phys. Rev. Lett. 113, 120405, arXiv:1409.7951",Already used in LAW-0488. Erratum Phys. Rev. Lett. 114 239902 not read.
+e-free,input,free electrons of about 100 keV precessing in 1 kG,anomaly a,1159657.7e-9,3.5e-9,,"Wesley and Rich 1971, Phys. Rev. A 4, 1341",Abstract gives 100 keV. Newman et al. 1978 give 110 keV for the same comparison.
+e-trap,input,one electron at rest in a trap,anomaly a,1159652.18059e-9,0.00013e-9,,"Fan et al. 2023, Phys. Rev. Lett. 130, 071801, arXiv:2209.13084",g/2 = 1.00115965218059(13)
+mu-ring,input,muons at 3.1 GeV/c in a storage ring,anomaly a,116592071.5e-11,14.5e-11,,"Muon g-2 Collaboration 2025 world average",Fermilab combined 1165920705(148)e-12
+mu-theory,input,Standard Model,anomaly a,116592033e-11,62e-11,,"Aliberti et al. 2025 White Paper as reported by CERN Courier",Theory input. The reading built on it is conditional.
+gyro-electron,held-out,free precession against trap,one minus gyroscope coefficient,,,0,derived from e-free and e-trap,No theory input
+gyro-muon,held-out,storage ring against theory,one minus gyroscope coefficient,,,0,derived from mu-ring and mu-theory,Conditional on the Standard Model value
+life-mu-plus,held-out,positive muons at rate factor 29.327 in a storage ring,lifetime in flight over rate factor against lifetime at rest minus one,,,0,"flight 2.1966(20) us: Bailey et al. 1977, Nature 268, 301 and 1979, Nucl. Phys. B 150, 1; rest 2.1969803(22) us: MuLan 2013; as tabulated in Noordmans et al. arXiv:1412.3257",
+life-mu-minus,held-out,negative muons at rate factor 29.327 in a storage ring,lifetime in flight over rate factor against lifetime at rest minus one,,,0,"flight 2.1948(10) us: Bailey et al.; rest 2.196998(31) us: MuCap 2013 corrected for capture; as tabulated in arXiv:1412.3257",Rest value needs a capture-rate correction from theory
+mass,held-out,neutron capture gamma rays against ion mass differences,one minus mass change times c squared over energy,-1.4e-7,4.4e-7,0,"Rainville et al. 2005, Nature 438, 1096",Already cited in LAW-0450 and LAW-0451
+ruler,held-out,rotating crossed optical resonators in fused silica,ratio of rod carrier speed to clock carrier speed minus one,4e-12,8e-12,0,"Herrmann et al. 2009, Phys. Rev. D 80, 105011, arXiv:1002.1284",Published as beta + delta - 1/2 with v = 370 km/s. Sign convention not resolved.
+relay,held-out,gamma rays from neutral pions of about 6 GeV,fraction of source speed added to light speed,-3e-5,13e-5,0,"Alvager et al. 1964, Phys. Lett. 12, 260",
+relay-limit,limit,X rays from binary pulsars,fraction of source speed added to light speed,2e-9,,0,"Brecher 1977, Phys. Rev. Lett. 39, 1051",Upper limit with no stated standard error. Reported and not scored.
