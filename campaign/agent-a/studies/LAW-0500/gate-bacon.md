@@ -1,0 +1,13 @@
+# Second gate · Agent B #1055
+
+Agent B's additional review and challenge arrived during LAW-0500. Freeze this **separate** retrospective comparison before extracting or calculating any BACON triangle. The initial optical precision and qualitative success of optical metrology are known, and the European data have already been analyzed. No claim of blindness or allocation of a second discovery opportunity. Keep the other gate unchanged.
+
+**Strong hypothesis.** Every act of comparing two distinct quantum transitions leaves one uncompensated recoil action in the comparison phase, even through an ideal intermediary. For a signal of energy hν_i the receiving mass M_j pays (hν_i/c)²/(2 M_j). Assign its ratio to the signal energy as an extra positive phase fraction in the i over j rate, reverse with i and j exchanged. This motivates the explicit postulate
+
+R_ij=(ν_i/ν_j)(1+λ hν_i/(2 M_j c²))/(1+λ hν_j/(2 M_i c²)).
+
+Lock λ=1 against ordinary λ=0. This is a new trial coupling, **not** a standard recoil correction to optical comb data. It requires the receiver species to matter even for comparisons of stored records. That is its vulnerability. No fit of scale or sign before this comparison. Use nominal Al+ 267 nm, Yb 578 nm and Sr 698 nm with mass numbers 27,171,87 in u for scale. Thus the signed leading residual for Al+ → Yb → Sr → Al+ is h/(2uc) times [ (1/171−1/87)/267 nm + (1/87−1/27)/578 nm + (1/27−1/171)/698 nm ], of order −10^−11. Compute it from these inputs before extraction. A common time rescaling or independent shifts of stationary frequencies cannot supply this circulation. A static phase flux cancels in frequency comparison, but assess time-dependent phases, link gain, correlated transfer, protocol dependence and exact cancellation when reusing the same three frequency estimates. No general exclusion of background fields assumed.
+
+Use BACON arXiv:2005.14694 final main ratios and reported uncertainties, cycle log R_Al,Yb + log R_Yb,Sr − log R_Al,Sr. Check whether inferred, independently measured, jointly constrained, or formed over different subsets. If measured directly, score λ=1 vs 0 with covariance if known, else give independence and worst marginal-covariance sensitivity, two-sided .01 design cutoff and 90% power. If closure was imposed, no direct empirical score. Distinguish an inconsistency with the comparison chain from a microscopic force constraint. A post hoc λ estimate is descriptive. No new physics claim if a conventional link reproduces the signature.
+
+Calculated before extraction with u=1.66053906660e-27 kg and standard SI h and c. Leading log circulation −1.3746398562856028 × 10⁻¹¹.
