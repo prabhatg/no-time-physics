@@ -10,7 +10,7 @@ theorem loop : (a*(p+q)^2+b*(r-q)^2)+(a*(p-q)^2+b*(r+q)^2)-
     2*(a*p^2+b*r^2) = 2*(a+b)*q^2 := by ring
 theorem peak : (2*a*(p+q)-2*b*(r-q))*t-(2*a*p-2*b*r)*t =
     2*(a+b)*q*t := by ring
-theorem scale : (h : a*t=b*u) : a*q^2*t=b*q^2*u := by
+theorem scale (h : a*t=b*u) : a*q^2*t=b*q^2*u := by
   linear_combination q^2*h
 theorem recoil4 : (p+q)^4+(p-q)^4-2*p^4=12*p^2*q^2+2*q^4 := by ring
 theorem energyLift : a+(w+p-a)=p+w := by ring
@@ -27,7 +27,7 @@ theorem mixture (hc : x^2+y^2=1) :
 theorem variance (hc : x^2+y^2=1) :
     (x-u)^2+(y-v)^2=1-2*(x*u+y*v)+u^2+v^2 := by
   linear_combination hc
-theorem score (hf : 0 ≤ f) (hs : u^2+v^2 ≤ f*(1-x^2-y^2))
+theorem score (hs : u^2+v^2 ≤ f*(1-x^2-y^2))
     (hx : u^2+v^2=t^2+(x^2+y^2)*q^2) :
     (x^2+y^2)*(q^2+f) ≤ f := by nlinarith [sq_nonneg t]
 theorem chord (hs : x^2+y^2 ≤ 1) :
