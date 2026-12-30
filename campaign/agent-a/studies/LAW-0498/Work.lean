@@ -136,6 +136,31 @@ theorem tensor (u v : ℝ) :
     (u*a+v*b)^2*x^2 + 2*(u*a+v*b)*(u*b+v*c)*x*y + (u*b+v*c)^2*y^2 := by ring
 theorem echoReadout (hp : 0 < p) :
     ((a+v*b)^2/p+(a-v*b)^2/p)/2-a^2/p=v^2*(b^2/p) := by field_simp <;> ring
+-- Exact normalized sector probabilities a,b. Homogeneous inequality, no division by zero.
+theorem sectorLoss (ha : 0 ≤ a) (hb : 0 ≤ b) (hz : 0 < a+b) :
+    (a+b)/2-2*a*b/(a+b)=(a-b)^2/(2*(a+b)) := by
+  field_simp <;> ring
+theorem reference (wt D X : ι → ℝ)
+    (hw : ∀ i ∈ s, 0 ≤ wt i)
+    (hn : ∑ i ∈ s, wt i * (D i)^2 = 1-f)
+    (hx : ∑ i ∈ s, wt i * (X i)^2 = 4*v+1)
+    (hc : ∑ i ∈ s, wt i * (D i * X i) = 1)
+    (hv : 0 ≤ v) : (4*v+1)*f ≤ 4*v := by
+  let t := 4*v+1
+  have h : 0 ≤ ∑ i ∈ s, (t^2 * (wt i * (D i)^2) - (2*t) * (wt i * (D i * X i)) + wt i * (X i)^2) := by
+    apply sum_nonneg
+    intro i hi
+    have hp := mul_nonneg (hw i hi) (sq_nonneg (t * D i-X i))
+    linarith
+  rw [sum_add_distrib, sum_sub_distrib, ← mul_sum, ← mul_sum, hn,hx,hc] at h
+  dsimp [t] at h
+  apply le_of_mul_le_mul_left _ (show 0 < 4*v+1 by linarith)
+  linarith
+theorem binomialEquality (ht : 0 < a+b) (hn : 0 < v+1)
+    (he : k*a=(v+1-k)*b) :
+    (b-a)/(a+b)=(2*k-(v+1))/(v+1) := by
+  field_simp
+  linarith
 end L498
 
 #print axioms L498.transfer
@@ -171,3 +196,6 @@ end L498
 #print axioms L498.oddBound
 #print axioms L498.tensor
 #print axioms L498.echoReadout
+#print axioms L498.sectorLoss
+#print axioms L498.reference
+#print axioms L498.binomialEquality
