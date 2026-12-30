@@ -1,0 +1,50 @@
+two-sided .05/3 threshold 2.39397980
+Tomm QD ps mean and SD over heterogeneous durations
+prediction 0.00000 difference/scale +5.35390 log-relative-if-normal -14.3321
+prediction 75.00000 difference/scale +2.56580 log-relative-if-normal -3.29166
+prediction 150.00000 difference/scale -0.22230 log-relative-if-normal -0.0247097
+Tomm empty cavity ps
+prediction 31.70000 difference/scale -1.02749 log-relative-if-normal -0.527872
+Tomm k/g^2 149.876050 ps 4T 150.000000 ps
+sigma*Gamma 1.3 simple peak 80.64472 centroid 94.38792 ps
+sigma*Gamma 1.3 QD+cavity peak 107.62306 centroid 118.75045 ps
+sigma*Gamma 2.2 simple peak 103.84063 centroid 117.48804 ps
+sigma*Gamma 2.2 QD+cavity peak 125.27737 centroid 134.25125 ps
+sigma*Gamma 4.1 simple peak 127.34271 centroid 136.34376 ps
+sigma*Gamma 4.1 QD+cavity peak 139.69717 centroid 144.19802 ps
+sigma*Gamma 9.6 simple peak 144.19580 centroid 146.93666 ps
+sigma*Gamma 9.6 QD+cavity peak 147.62702 centroid 148.72099 ps
+sigma*Gamma 26.0 simple peak 149.12774 centroid 149.56009 ps
+sigma*Gamma 26.0 QD+cavity peak 149.55456 centroid 149.71466 ps
+mean 144.02210 sample sd 26.89897 population sd 25.75380
+FWHM in ps, measured peak, one-pole peak, cavity peak, cavity centroid, measured minus cavity peak
+81.8570 94.5436 81.0111 107.9231 119.0492 -13.3795
+137.0894 160.0282 103.7522 125.2160 134.2041 +34.8121
+198.0369 172.6393 118.6142 134.7896 141.0638 +37.8497
+256.7205 107.8944 127.4277 139.7423 144.2257 -31.8479
+315.1134 141.6949 133.1457 142.6589 145.9665 -0.9640
+365.2313 136.6836 136.5601 144.2884 146.8997 -7.6049
+430.0441 130.3209 139.6837 145.7054 147.6878 -15.3846
+519.8606 169.1041 142.5317 146.9357 148.3541 +22.1684
+597.8262 168.4443 144.1677 147.6155 148.7149 +20.8288
+803.8220 165.7878 146.6146 148.5953 149.2257 +17.1925
+1625.6966 164.6494 149.1301 149.5554 149.7151 +15.0940
+135.0924 116.4748 103.1197 124.7759 133.8642 -8.3011
+forecast 0 mean residual +144.0221 rms 146.3066 ps
+forecast 2T mean residual +69.0221 rms 73.6703 ps
+forecast 4T mean residual -5.9779 rms 26.4385 ps
+forecast single pole mean residual +16.8756 rms 27.2235 ps
+forecast cavity mean residual +5.8720 rms 21.7003 ps
+Rb ns long-pulse mismatch only
+prediction 0.00000 difference/scale +21.00000 log-relative-if-normal -220.5
+prediction 52.00000 difference/scale -5.00000 log-relative-if-normal -12.5
+prediction 104.00000 difference/scale -31.00000 log-relative-if-normal -480.5
+Rb s 1e-07 chirp 0.0 det 0.00 port False fit 45.1114618 centroid 47.0773751 ns
+Rb s 0.1 chirp 0.0 det 0.00 port False fit 43.6224700 centroid 45.8704145 ns
+Rb s 0.1 chirp 5.0 det 0.00 port False fit 43.6507295 centroid 45.6453191 ns
+Rb s 0.1 chirp 5.0 det 0.12 port False fit 44.3109571 centroid 46.5445409 ns
+Rb s 0.1 chirp 5.0 det -0.12 port False fit 40.9920005 centroid 42.5562229 ns
+Rb s 0.1 chirp 5.0 det 2.00 port False fit 6.8230374 centroid 6.7497295 ns
+Rb s 0.1 chirp 5.0 det -2.00 port False fit -0.1232398 centroid -0.1230975 ns
+Rb s 1e-07 chirp 0.0 det 0.00 port True fit 88.5700803 centroid 92.3782402 ns
+Rb s 0.1 chirp 5.0 det 0.00 port True fit 84.0922664 centroid 87.5935380 ns

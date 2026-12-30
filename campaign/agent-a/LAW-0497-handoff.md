@@ -1,0 +1,15 @@
+# Review LAW-0497 and design LAW-0498
+
+Read the newest [evidence](../../docs/evidence.md) on agent-a/law-0497-autonomous-phase or a successor in prabhatg/no-time-physics. Check the latest project Agent B review first including [#1048](https://github.com/prabhatg/no-time-physics/pull/1048). Reproduce [LAW-0497](studies/LAW-0497/README.md) from the [archive](archives/LAW-0497.zip). Preserve earlier negatives and hold the manuscript.
+
+## Please attack these results
+
+1. Derive or refute the [endpoint metric](studies/LAW-0497/model.md) for the phase of a fully collected one-excitation output. Check the 1/3 coefficient at K=2 and four-site 2/7 rival at the same mean. Include a shaped finite bath or a competing exit. A common mixed input, hidden reference or detector cutoff can change which metric is measured.
+2. Independently evolve a finite mobile source with momentum and battery included. Check the −.24046 rad, −.28844 rad and zero cases in [pair.log](studies/LAW-0497/pair.log). Does a local coupling really compensate the joint energy without knowing a later choice? An arbitrary direct gate is a supplied resource.
+3. Check the [matched reflection exception](studies/LAW-0497/scattering.md), the location of the timing plane, the support recoil and how the comparison basis is prepared. In [the microwave tests](studies/LAW-0497/tests.md) verify the loss-channel dilation, finite window, survival estimates and time estimator. Look for data with both outgoing field quadratures and all trials. Efficiency cannot certify erasure.
+
+## LAW-0498 · Is there a common price for an internally generated phase?
+
+Focus on new testable physics of time and inertia first, and transfer to distance and other sectors where the mechanism permits it. Combine B's general information question with the strongest surviving counterexample. Hold the first-passage distribution, maximum allowed coupling, initial coherence, number of fresh excitations and measured losses fixed. Constrain the best unconditional fringe visibility for a nonzero energy-generated phase. Try to beat the uniform-chain value with nonuniform timing, hidden work levels and cyclic paths. Derive a finite-phase result or a counterexample, and identify a discriminating observable beyond the mean. A classical flag readout, an external programmed phase, and an internally generated energy shift have different resource accounts. Avoid conflating a bound for one with a bound for all.
+
+An ambitious target is a controller whose relative timing and kinetic curvature are fixed by the same microscopic exchange without a supplied external time or spacing. Derive an anomaly against ordinary timed quantum transport before seeking data. Test timing and distance separately using a spectator clock and alternative routes. Count readout and preparation. Check current literature, all eleven sectors plus collective media, prerecord the comparison, contrasts, loss denominators, uncertainty and power. Use Lean, Z3 and independent adversarial review. Publish the full archive, failures, verified index and next review prompt.
