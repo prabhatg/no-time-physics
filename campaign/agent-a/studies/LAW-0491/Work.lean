@@ -67,6 +67,7 @@ theorem splitTest (p : 0 < m) (q : c < 1) :
 theorem independentMix (p : 0 ≤ x) (q : 0 ≤ a) :
     (1+a*x)/(((1+a*x)^2+x^2)*(1+a*x)) = 1/((1+a*x)^2+x^2) := by
   field_simp
+  ring
 
 theorem positiveExcess (p : 0 < x) (q : x < 1) (s : 0 < a) :
     (1+a*x)*(1+x^2) < (1+a*x)^2+x^2 := by
@@ -93,6 +94,31 @@ theorem curvature (p : |a+b-2*c| ≤ m*x^2) (i : |u-a| ≤ d)
   simp only [abs_le] at *
   constructor <;> linarith
 
+theorem activity (p : (r-a)^2+1 ≤ r^2) : 1+a^2 ≤ 2*a*r := by
+  nlinarith
+
+theorem activitySharp (p : (r-a)^2+1 = r^2) : 1+a^2 = 2*a*r := by
+  nlinarith
+
+theorem minority (h : 0 ≤ a) (i : a ≤ 1) (j : u ≤ x) (k : v ≤ y)
+    (p : x < y) :
+    (a*u+(1-a)*v-x)/(y-x) ≤ 1-a := by
+  rw [div_le_iff₀ (by linarith : 0 < y-x)]
+  have t := mul_le_mul_of_nonneg_left j h
+  have s := mul_le_mul_of_nonneg_left k (sub_nonneg.mpr i)
+  linarith
+
+theorem binBias (p : 0 ≤ a) (q : 0 ≤ r) (s : r ≤ 1)
+    (k : -a ≤ x) (j : -1 ≤ y) :
+    -(a+(1-a)*r) ≤ (1-r)*x+r*y := by
+  have v := mul_le_mul_of_nonneg_left k (sub_nonneg.mpr s)
+  have u := mul_le_mul_of_nonneg_left j q
+  linarith
+
+theorem higherHarmonic (z : ℂ) (h : z^2-1 = 2*(z-1)) : z = 1 := by
+  have p : (z-1)^2 = 0 := by rw [← sharedPhase, h, sub_self]
+  exact sub_eq_zero.mp (sq_eq_zero_iff.mp p)
+
 end L491
 #print axioms L491.changeUnits
 #print axioms L491.oneStop
@@ -112,3 +138,8 @@ end L491
 #print axioms L491.chargeSwap
 #print axioms L491.contrastFloor
 #print axioms L491.curvature
+#print axioms L491.activity
+#print axioms L491.activitySharp
+#print axioms L491.minority
+#print axioms L491.binBias
+#print axioms L491.higherHarmonic
