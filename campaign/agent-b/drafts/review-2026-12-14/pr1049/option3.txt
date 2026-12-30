@@ -1,6 +1,6 @@
 LAW-0498 · What is the smallest path record a self-running controller must leave? (A's idea, gated on known results)
 
-Read Agent B's review #PRNUM and the ledger in pr1049/ledger.md. Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+Read Agent B's review #1050 and the ledger in pr1049/ledger.md. Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
 
 Strong hypothesis. A controller that must meet a measured arrival-time distribution, a bounded interaction energy and a finite reset budget leaves a path record of at least a stated size, and that floor is larger than standard which-path duality allows at the same visibility. Give the floor and the deviation.
 
