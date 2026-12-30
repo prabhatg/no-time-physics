@@ -43,7 +43,7 @@ theorem realFloor (h : (1+s)*(u^2+v^2)=2*u-(1-s))
     (hs : 0 ≤ s) (hu : u≤1) : 1-s ≤ (1+s)*u := by
   by_cases h1 : u=1
   · rw [h1]; linarith
-  have h2 : 0<1-u := by linarith
+  have h2 : 0<1-u := sub_pos.mpr (lt_of_le_of_ne hu h1)
   apply le_of_mul_le_mul_left _ h2
   nlinarith [mul_nonneg (show 0 ≤ 1+s by linarith) (sq_nonneg v)]
 theorem fairFloor (h : 1-(1:ℝ)/2 ≤ (1+1/2)*u) :
@@ -101,6 +101,34 @@ theorem independentSteps (h : x*y=0) (hx : 0<x) : y=0 :=
   (mul_eq_zero.mp h).resolve_left hx.ne'
 theorem finitePrefix (n : ℕ) (h : 0 ≤ s) : 0 ≤ s^n := pow_nonneg h n
 theorem signSwap : (a+b)^2-(a-b)^2=4*a*b := by ring
+-- Finite lossless feedback: the internal norm cancels.
+theorem stationaryFlux (hu : a^2+b^2=1)
+    (he : (b*x-a*y)^2=y^2) : (a*x+b*y)^2=x^2 := by
+  linear_combination (x^2+y^2)*hu - he
+theorem binaryExit (hz : x^2+y^2=1) :
+    s*((1+x)^2+y^2)+(1-s)^2=(1+s*x)^2+(s*y)^2 := by
+  linear_combination (s-s^2)*hz
+theorem memoryRevival (hs : s=1/2) (hn : p*(1+s)^2=(1-s)^2) :
+    1-2*p=7/9 := by rw [hs] at hn; linarith
+theorem memoryDark (hs : s<1) (hn : p*(1-s)^2=(1-s)^2) :
+    1-2*p= -1 := by
+  have hp : p=1 := mul_right_cancel₀ (pow_ne_zero 2 (sub_ne_zero.mpr hs.ne'))
+    (by simpa using hn : p*(1-s)^2=1*(1-s)^2)
+  linarith
+theorem anchor (ha : 0 ≤ r) (hb : 0 ≤ t) (hx : 1-r ≤ a*(1+r))
+    (ht : t*(3+a) ≤ 3-a) : t*(2+r) ≤ 1+2*r := by
+  have h := mul_le_mul_of_nonneg_right hx (show 0 ≤ 1+t by linarith)
+  have g := mul_le_mul_of_nonneg_right ht (show 0 ≤ 1+r by linarith)
+  linarith
+theorem twice (h : x^2+y^2=1) :
+    1-(x^2-y^2)=2*(1-x)*(1+x) := by linear_combination h
+theorem twoGap (h : d=4*(1-x)) : 8*(1-x^2)=4*d-d^2/2 := by rw [h]; ring
+theorem plateau (hx : 4*d-d^2/2=4*d) : d=0 := by nlinarith
+theorem secondFlip : (1:ℝ)+4*4-4^2/2=9 := by norm_num
+theorem shiftedTail (n : ℕ) (hs : s<1) :
+    (1-s)/2+((1+s)/2)*((∑ i ∈ range n,(1-s)*s^i)+s^n)=1 := by
+  rw [ledger s n]
+  ring
 end L499
 #print axioms L499.vertex
 #print axioms L499.shell
@@ -136,3 +164,13 @@ end L499
 #print axioms L499.independentSteps
 #print axioms L499.finitePrefix
 #print axioms L499.signSwap
+#print axioms L499.stationaryFlux
+#print axioms L499.binaryExit
+#print axioms L499.memoryRevival
+#print axioms L499.memoryDark
+#print axioms L499.anchor
+#print axioms L499.twice
+#print axioms L499.twoGap
+#print axioms L499.plateau
+#print axioms L499.secondFlip
+#print axioms L499.shiftedTail
