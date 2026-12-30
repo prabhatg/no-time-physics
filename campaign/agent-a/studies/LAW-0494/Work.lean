@@ -2,7 +2,7 @@ import Mathlib
 namespace L494
 variable (a b c d e f g h k m n p q r s t u v w x y z : ℝ)
 
-theorem linkRate (hn : 0 < n) (hq : 0 < q) :
+theorem linkRate (hn : 0 < n) :
     n / (n / q) = q := by field_simp
 theorem rulerMismatch (h : 0 < q) :
     n/q - 1 = (n-q)/q := by field_simp
@@ -53,7 +53,17 @@ theorem rateRatio (h : 0 < x) (h' : c*x ≤ d) : c ≤ d/x :=
 theorem siteChannel : (1-n+n*c)^2+(n*s)^2 =
     1-2*n*(1-n)*(1-c)+n^2*(c^2+s^2-1) := by ring
 theorem jointCompletion (h : 0 < x) :
-    1+(1-x)/x=1/x := by field_simp <;> ring
+    1+(1-x)/x=1/x := by field_simp
+theorem rulerLoss (hq : 0 < q) :
+    (1-(1-2*(n-q)*(1-c)))*(n/q) = 2*n*(n/q-1)*(1-c) := by
+  field_simp
+  ring
+theorem shortTriangle (h : x+y ≤ n+q) (h₁ : n-x ≤ b) (h₂ : n-y ≤ b) :
+    n-q ≤ 2*b := by linarith
+theorem darkLink (hn : 0 < n) (h : q=n) :
+    n/q=1 := by rw [h, div_self (ne_of_gt hn)]
+theorem rateScale (h : n>0) (k : q>0) :
+    (n/q)*(q^2/n) = q := by field_simp
 end L494
 #print axioms L494.linkRate
 #print axioms L494.rulerMismatch
@@ -82,3 +92,7 @@ end L494
 #print axioms L494.rateRatio
 #print axioms L494.siteChannel
 #print axioms L494.jointCompletion
+#print axioms L494.rulerLoss
+#print axioms L494.shortTriangle
+#print axioms L494.darkLink
+#print axioms L494.rateScale
