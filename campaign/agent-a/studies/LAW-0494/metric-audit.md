@@ -1,0 +1,39 @@
+# Independent physical audit · What the contact graph needs
+
+I used [the gate](gate.md), the cited measurements and the earlier Cs framing, without the primary scores. [metriccheck.py](metriccheck.py) reproduces my numbers. The dynamical completion, frame-dragging check and atom-retention diagnostic below are exploratory.
+
+## Mean propagation and source
+
+An independent layer allows a directed packet one attempted hop. The mean waiting time is $1/Q$ layers. A static local clock counts N ticks per layer on average. With pitch $a=c\delta$, radar distance per hop in a locally uniform region is $aN/Q$. This is a local distance element. A distant radar observer at lapse $N_o$ instead measures $N_o\int dl/Q$ on a reciprocal retraced route, with dl in graph-coordinate units. This requires delayed return records, calibrated paths, a rest frame and geometric-optics propagation. A fixed nearest-neighbor cubic routing alone gives anisotropic Manhattan distance. The statistical law of link failures does not select an isotropic graph, three dimensions, an interval or synchronization.
+
+Assuming all low-energy signals obey this mean metric, set $B=N/Q=e^{\gamma u}$ with $\gamma=1-f$. A compatible massive Hamiltonian is
+$$
+H^2=N^2m^2c^4+Q^2c^2|\mathbf p|^2 .
+$$
+From rest $\dot{\mathbf p}=-mc^2\nabla N$, so $\ddot{\mathbf x}=c^2 Q^2\nabla u$ at that instant. For $u=GM/(rc^2)$ the acceleration is inward, vanishing at zero source. The coefficient of $\mathbf p^2/(2m)$ must be $Q^2/N$. A naive nonrelativistic hopping term that simply fires on open links scales as Q, missing a factor $N/Q$ relative to the required coefficient. First-order Dirac hopping with speed cQ and rest gap $Nmc^2$ gives the desired symbol, assuming an appropriate continuum limit. Neither dispersion nor a universal coupling follows from photon counting. A stochastic wait distribution can also create dispersion. The fastest causal graph front can move at c even when the mean is cQ.
+
+A clock's rest energy in a static field is $Nmc^2$. For a material source to recoil and exchange energy reciprocally, consider a continuum completion on a supplied background with field Lagrangian density $c^4[(\partial_t u/v)^2-|\nabla u|^2]/(8\pi G)$ and these particle Hamiltonians. Translational invariance permits total momentum balance, including field momentum. Variation gives active source charge
+$$
+-\partial_u H/c^2=(H/c^2)\,[1+\gamma|\dot{\mathbf x}|^2/(Q^2c^2)] .
+$$
+It is $Nm$ at rest and $(1+\gamma)H/c^2$ for light. A fixed bare-mass Poisson source reproduces only the leading slow, weak limit. A real model still needs binding stresses, energy for opening and closing links, recoil from noisy phases, boundary conditions and causal propagation of changes. A static Poisson solution alone cannot be updated instantaneously. To keep the front inside the optical cone one would have to restrict v appropriately or change the field dynamics. Matched layers can be implemented with locally stored labels and acknowledgments, at a cost in waiting and resources. Same-layer readout may use a common past seed. Changing a remote detector cannot change an already sampled local opening.
+
+The static $f=0$ line element is the known [exponential metric](https://arxiv.org/abs/1805.03781). Its exterior has $R_{ij}=-2\partial_i u\,\partial_j u$ in harmonic-potential Cartesian isotropic coordinates, so it is not a vacuum Einstein solution. A scalar-only continuation insensitive to the sign of source rotation, with conventional gyroscope transport and no shift vector, has no spin-odd frame dragging. [Gravity Probe B](https://arxiv.org/abs/1105.3456) gives −37.2 ± 7.2 mas/year against the standard −39.2, a 5.17-error discrepancy for zero under that mapping. A strictly static candidate makes no spin prediction. A new vector or tensor response would be an additional ingredient.
+
+## Measurements
+
+* [Zheng et al.](https://doi.org/10.1038/s41467-023-40629-8) report −12.4 ± .7 statistical ± 2.5 systematic, versus −10.9 in units of $10^{-19}$/cm with their sign. The expected gradient from 9.803 m/s² is −10.907 in those units. Using their rounded prediction gives −.578 combined errors. A slope of zero differs by 4.78 errors. Their ten pair comparisons share five clocks. Four independent site differences span all ideal means. The alternative pair analysis gives −11.9 ± 2.6 from the same measurements. No pooling. [Bothwell et al.](https://arxiv.org/pdf/2109.12238#page=6) give −9.8 ± 2.3 in units of $10^{-20}$/mm against −10.9, a +.48 error residual. Upward clocks advance faster. Neither gradient identifies the relay factor.
+* [Cassini](https://doi.org/10.1038/nature01997) measures conjunction Doppler delay with $\gamma-1=(2.1\pm2.3)\times10^{-5}$. The f=0 prediction differs by .913 errors. An unrestricted Gaussian lower endpoint at the specified .0125 tail gives $\gamma\ge .9999694477$, hence $0\le f\le3.05523\times10^{-5}$ within the postulated geometry. This assumes the ordinary weak-field propagation template and independent calibration of the solar source. It measures no microscopic veto rate.
+
+## Conditional survivor loophole and a second check
+
+At f=0 in an equal-load patch the independent single-site phases act exactly as the mixture
+$$
+\rho\mapsto \lambda\rho+(1-\lambda)\operatorname{diag}_{\rm site}\rho,\quad
+\lambda=1-4N(1-N)\sin^2(\theta/2),\quad\theta=mc^2\delta/\hbar .
+$$
+This gives $D=-\ln\lambda/\delta=1.3247944$/s for Cs using Earth only. A momentum filter can reject the site-diagonal population. With a fixed hold, distinct arms, no regeneration and a phase-independent retained fraction s, the conditional fringe amplitude can then be as high as $\min(1,e^{-Dt}/s)$. Matching .06757 at 20 s through this loophole needs $s\le4.61\times10^{-11}$ if s is normalized to prepared coherent atoms and initial contrast is at most one. Normalized fringe data alone do not fix s.
+
+For the literal point-site realization, however, such filtering predicts enormous trap losses. Assume a periodic cubic patch, resolved pitch $c\delta$, a retained low-momentum subspace of at most ±10 recoil momenta along each axis, no recooling, and evolution preserving that subspace between phase screens. Every position diagonal has uniform momentum probabilities. Conditional on at least one site-diagonal operation, apply this observation at the last such operation. In the large-box limit the retained fraction is at most $(20c\delta/\lambda_L)^3$ for recoil $h/\lambda_L$. A generous window at 943 nm gives $4.03\times10^{-83}$. At 70 s total survival cannot exceed $5.32\times10^{-41}$ including untouched trajectories. Even one expected survivor would require over $4\times10^{15}$ kg of Cs per launch. [Panda et al., p. 4](https://arxiv.org/pdf/2210.07289#page=4) report several hundred detected atoms per 70 s cycle at seven recoil energies and an improved lifetime of order 14 s. Their reported tapering of losses calls for detector-level accounting. This discrepancy is a scale check under explicit band and retention assumptions, independent of declaring the 70 s fringe significant. The exact Planck-site filter is an extrapolation. Smoothing over matter constituents, different high-momentum propagation, a site unresolved by a physical atom or cooling back into the trap requires a new calculation.
+
+A definite rival replaces independent veto draws by nearly balanced counts over large blocks or evolves phase continuously on the same static metric. It can preserve clock and delay means while reducing phase noise. Suppressing temporal fluctuations must be checked against packet waiting statistics. The stronger alternative of ordinary general relativity with calibrated support noise and a rotating source also accommodates frame dragging. There is no exclusive observation of emergent geometry here.

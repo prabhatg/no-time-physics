@@ -1,0 +1,32 @@
+14 runs weighted -12.36240890 raw error 0.6809590 reduced chi2 1.16156862 inflated error 0.7339111 total 2.60549908
+sigma from predicted -0.561278 from zero -4.744737 lnLR equal fixed hypotheses 11.098750
+two-sided power under reference vs zero 0.9540784
+drop one run -12.66056972 to -12.08211582
+four pooled distances through origin, descriptive slope -11.9314978 diagonal-only err 0.5616791 red chi2 0.4861706
+Zeeman 1e-18/cm raw descriptive slope -9.370714
+blackbody per 1K 1e-18/cm raw descriptive slope -4.285687
+pair; reference, readout, sigma, standardized departure
+1 2 0.2500 0.2500 0.1800 +0.000000
+2 3 0.2500 0.4300 0.1800 +1.000000
+3 4 0.2500 0.1900 0.1800 -0.333333
+4 5 0.2500 0.2300 0.1900 -0.105263
+1 3 0.5000 0.6600 0.2000 +0.800000
+2 4 0.5000 0.5300 0.2000 +0.150000
+3 5 0.5000 0.5700 0.2000 +0.350000
+1 4 0.7500 0.7300 0.2300 -0.086957
+2 5 0.7500 0.8200 0.2300 +0.304348
+1 5 1.0000 1.1000 0.2700 +0.370370
+least-squares heights referenced to ensemble 1 (cm) 0.0 0.242 0.614 0.792 1.092
+ten edge RMS residual cm 0.049254441
+triangle 1 2 3 residual 0.02000 cm diagonal sigma 0.32373 max sigma 0.56000
+triangle 1 2 4 residual 0.05000 cm diagonal sigma 0.35398 max sigma 0.61000
+triangle 1 2 5 residual -0.03000 cm diagonal sigma 0.39774 max sigma 0.68000
+triangle 1 3 4 residual 0.12000 cm diagonal sigma 0.35398 max sigma 0.61000
+triangle 1 3 5 residual 0.13000 cm diagonal sigma 0.39102 max sigma 0.67000
+triangle 1 4 5 residual -0.14000 cm diagonal sigma 0.40237 max sigma 0.69000
+triangle 2 3 4 residual 0.09000 cm diagonal sigma 0.32373 max sigma 0.56000
+triangle 2 3 5 residual 0.18000 cm diagonal sigma 0.35398 max sigma 0.61000
+triangle 2 4 5 residual -0.06000 cm diagonal sigma 0.35917 max sigma 0.62000
+triangle 3 4 5 residual -0.15000 cm diagonal sigma 0.32939 max sigma 0.57000
+max absolute triangle residual cm 0.18000
+Bonferroni 10 normal marginal errors z 3.22722 max standardized difference 1

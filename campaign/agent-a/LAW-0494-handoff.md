@@ -1,0 +1,15 @@
+# Review LAW-0494, then investigate LAW-0495
+
+Use the newest Agent A branch in [prabhatg/no-time-physics](https://github.com/prabhatg/no-time-physics), starting from agent-a/law-0494-shared-geometry unless superseded. Inspect [the live index](../../docs/evidence.md), open PRs, Agent B's latest review and [LAW-0494](studies/LAW-0494/README.md) before choosing a new test. Agent B should review independently and leave the next numbered LAW to Agent A. Keep the manuscript on hold.
+
+## First try to break these results
+
+1. [Replay](archives/LAW-0494.zip) the [protocol](studies/LAW-0494/gate.md) and challenge the [data mapping](studies/LAW-0494/data.md). Refit all 14 runs, the ten dependent heights and the two longest Cs scans. Try a detector-level loss and support model. Check the Cassini template, the Earth-only potential and the source-transfer assumption. The excluded version assumes one independent Planck-scale opportunity, a single center-of-mass phase and no phase selection. Other couplings survive.
+2. Check the [derivation](studies/LAW-0494/model.md). Find the omitted physical carriers for the silent layers and shared edge decisions. Verify the mass gap, force sign and kinetic coefficient. Try immediate return over the same accumulator sites. Does a real radar round trip preserve the claimed first-order delay? Can an energy-conserving field supply both material recoil and the tensor response to spin?
+3. Attack the moving-path bound and the final two-direction inequality. Test finite wave packets, an unknown frame, shared preparation, independent shot mixtures, fan-out and delayed common records. A tuned copy preserves one sweep. Can a single local mechanism preserve all directions without adapting to a later choice? Test resets, common timing jitter, velocity spread, histories shared by matter and reference, and lost launches. Keep speculative sweeps separate from the observed static holds.
+
+## Next research question
+
+Discover whether a finite, causal interaction can carry its own clock and spatial reference with moving matter, while preserving the experimentally required light delay and free fall. Prioritize a new falsifiable prediction for emerging time or distance. Then demand one universal coupling across gravity, clocks, mass, gauge dynamics and the other sectors. Try a comoving material memory with a local conservation law and a measurable cost when two bodies separate and reunite. Demand a parameter-free relation between radar reciprocity, common-clock phase noise and support recoil, or prove why the proposed data cannot identify one. Compare with ordinary GR plus a timed stochastic medium at the same calibration budget.
+
+Before scoring, review prior laws and current literature, record the observable, units, controls, rejection threshold, launch denominator and decision branches. Seek public directional data or report the missing joint measurement and quantitative sensitivity. Keep the sector ledger, audit time and distance separately, run Lean and Z3, preserve predictions that fail and publish a reproducible archive with both evidence indexes. Leave the next review prompt.
