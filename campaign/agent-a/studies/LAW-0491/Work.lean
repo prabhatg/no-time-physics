@@ -119,6 +119,29 @@ theorem higherHarmonic (z : ℂ) (h : z^2-1 = 2*(z-1)) : z = 1 := by
   have p : (z-1)^2 = 0 := by rw [← sharedPhase, h, sub_self]
   exact sub_eq_zero.mp (sq_eq_zero_iff.mp p)
 
+theorem exchangeConversion (ab ac bc abc h k : ℝ)
+    (p : c+ac+bc+abc=2*r) :
+    h*(a+b+ac+bc)+(h*(a+b+c+abc)+k*ab) =
+      2*r*h+2*(a+b)*h+k*ab := by
+  linear_combination h*p
+
+theorem totalFloor (ab ac bc abc h k : ℝ)
+    (p : c+ac+bc+abc=2*r)
+    (ha : 0 ≤ a) (hb : 0 ≤ b) (hab : 0 ≤ ab)
+    (hh : 0 ≤ h) (hk : 0 ≤ k) :
+    2*r*h ≤ h*(a+b+ac+bc)+(h*(a+b+c+abc)+k*ab) := by
+  rw [exchangeConversion a b c r ab ac bc abc h k p]
+  have i : 0 ≤ 2*(a+b)*h := by positivity
+  have j : 0 ≤ k*ab := by positivity
+  linarith
+
+theorem jointCeiling (p : 0 ≤ x) (q : 0 ≤ y)
+    (s : a ≤ x+y) (h : 0 ≤ a) :
+    1/(1+x)*(1/(1+y)) ≤ 1/(1+a) := by
+  rw [div_mul_div_comm, one_mul]
+  apply one_div_le_one_div_of_le (by positivity)
+  nlinarith
+
 end L491
 #print axioms L491.changeUnits
 #print axioms L491.oneStop
@@ -143,3 +166,6 @@ end L491
 #print axioms L491.minority
 #print axioms L491.binBias
 #print axioms L491.higherHarmonic
+#print axioms L491.exchangeConversion
+#print axioms L491.totalFloor
+#print axioms L491.jointCeiling
