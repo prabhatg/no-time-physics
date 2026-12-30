@@ -1,0 +1,20 @@
+id,reading,error,unit,reference
+li,1.5e-9,2.3e-9,sqrt(P)-1,Botermann Eq 4 preprint
+beta,0.338,,v/c,Botermann
+mu0,2.1969803,0.0000022,us,MuLan
+plus,2.1966,0.0020,us,Noordmans I
+minus,2.1948,0.0010,us,Noordmans I
+ring,29.327,0.004,gamma,Noordmans IV
+eg,144,14,ns,Hafele Keating
+ek,-184,18,ns,Hafele Keating
+eo,-59,10,ns,Hafele Keating
+wg,179,18,ns,Hafele Keating
+wk,96,10,ns,Hafele Keating
+wo,273,7,ns,Hafele Keating
+Fe,0.5003,0.006,k,Kundig as quoted by reanalysts
+Fe_alt,0.596,0.006,k,reanalysis
+EC,0.00219,0.00006,/s,Litvinov Table I
+pos,0.00161,0.00010,/s,Litvinov Table I
+boost,1.43,,gamma,Litvinov
+R,1.36,0.09,EC/pos,Ivanov Eq and text
+theory,1.40,0.04,EC/pos,Ivanov
