@@ -116,6 +116,26 @@ theorem tangent (ha : 0 < a) :
   linarith
 theorem sameBudget (hx : 0 < x) (ha : 0 < a) :
     (x+a)*(x+a)-4*x*a=(x-a)^2 := by ring
+theorem signedTransfer (wt P H : ι → ℝ) :
+    (∑ i ∈ s, wt i * (H i + v * P i)^2) +
+    (∑ i ∈ s, wt i * (H i - v * P i)^2) -
+    2 * (∑ i ∈ s, wt i * H i^2) =
+    (2*v^2) * ∑ i ∈ s, wt i * P i^2 := by
+  rw [Finset.mul_sum, Finset.mul_sum, ← Finset.sum_add_distrib, ← Finset.sum_sub_distrib]
+  apply Finset.sum_congr rfl
+  intro i hi
+  ring
+theorem echoWork (hm : 0 < m) :
+    ((p+q)^2/(2*m)+(p-q)^2/(2*m))/2-p^2/(2*m)=q^2/(2*m) := by
+  field_simp <;> ring
+theorem oddBound (hc : c^2 ≤ a*b) :
+    ((a+2*v*c+v^2*b)-(a-2*v*c+v^2*b))^2 ≤ 16*a*(v^2*b) := by
+  nlinarith [mul_le_mul_of_nonneg_left hc (sq_nonneg v)]
+theorem tensor (u v : ℝ) :
+    (u*(a*x+b*y)+v*(b*x+c*y))^2 =
+    (u*a+v*b)^2*x^2 + 2*(u*a+v*b)*(u*b+v*c)*x*y + (u*b+v*c)^2*y^2 := by ring
+theorem echoReadout (hp : 0 < p) :
+    ((a+v*b)^2/p+(a-v*b)^2/p)/2-a^2/p=v^2*(b^2/p) := by field_simp <;> ring
 end L498
 
 #print axioms L498.transfer
@@ -146,3 +166,8 @@ end L498
 #print axioms L498.independent
 #print axioms L498.tangent
 #print axioms L498.sameBudget
+#print axioms L498.signedTransfer
+#print axioms L498.echoWork
+#print axioms L498.oddBound
+#print axioms L498.tensor
+#print axioms L498.echoReadout
