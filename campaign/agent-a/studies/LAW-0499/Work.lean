@@ -152,6 +152,89 @@ theorem withinSector (h : x^2+y^2+z^2=r^2) :
     x^2+y^2 ≤ r^2 := by nlinarith
 theorem finiteGapCost (h : x>0) (n : ℕ) (hn : (n:ℝ)*x ≤ b) :
     (n:ℝ) ≤ b/x := (le_div_iff₀ h).mpr hn
+-- Finite real Gram representation. Weight square roots and real/imaginary
+-- parts are absorbed into the coordinates. A Gram witness is a model input.
+def Gram (A B C : ℝ) : Prop :=
+  ∃ n : ℕ, ∃ X Y : Fin n → ℝ,
+  A = ∑ i, X i ^ 2 ∧ B = ∑ i, X i * Y i ∧ C = ∑ i, Y i ^ 2
+
+theorem residual {A B C : ℝ} (h : Gram A B C) (t : ℝ) :
+    0 ≤ A - 2*t*B + t^2*C := by
+  obtain ⟨n,X,Y,rfl,rfl,rfl⟩ := h
+  rw [mul_sum,mul_sum,← sum_sub_distrib,← sum_add_distrib]
+  apply sum_nonneg
+  intro i hi
+  nlinarith [sq_nonneg (X i-t*Y i)]
+
+theorem project {A B C : ℝ} (h : Gram A B C) (hc : 0<C) : B^2 ≤ A*C := by
+  have v := mul_nonneg (residual h (B/C)) (le_of_lt hc)
+  have e : (A-2*(B/C)*B+(B/C)^2*C)*C = A*C-B^2 := by field_simp <;> ring
+  rw [e] at v
+  linarith
+
+theorem twoReadings {A B C D E F : ℝ}
+    (h : ∀ x y : ℝ, Gram A (x*B+y*D) (x^2*C+2*x*y*E+y^2*F))
+    (hd : 0<C*F-E^2) :
+    F*B^2-2*E*B*D+C*D^2 ≤ A*(C*F-E^2) := by
+  let x := F*B-E*D
+  let y := C*D-E*B
+  let z := C*F-E^2
+  have hz : 0<z := hd
+  have r0 := mul_nonneg (residual (h x y) (1/z)) (sq_nonneg z)
+  have e : (A-2*(1/z)*(x*B+y*D)+(1/z)^2*(x^2*C+2*x*y*E+y^2*F))*z^2 =
+      A*z^2 - 2*z*(x*B+y*D)+(x^2*C+2*x*y*E+y^2*F) := by
+    field_simp <;> ring
+  rw [e] at r0
+  apply le_of_mul_le_mul_left _ hd
+  dsimp [x,y,z] at r0
+  linarith
+
+theorem cor492 {J R T : ℝ} (hc : 2*J ≤ 5*R)
+    (h : Gram (16*J-6*R) (13*R+9*T) (16*J-6*R)) :
+    2*R ≤ 3*(3*R-T) := by
+  have h1 := residual h 1
+  linarith
+theorem cor494 {P M A B C D : ℝ}
+    (hr : Gram (1-P) M M)
+    (hp : Gram A C A) (hm : Gram B D B) :
+    (2*P ≤ 1 ∧ C ≤ A) ∨ (2*M ≤ 1 ∧ D ≤ B) := by
+  have h1 := residual hr 1
+  have h2 := residual hp 1
+  have h3 := residual hm 1
+  by_cases e : 2*P ≤ 1
+  · exact Or.inl ⟨e,by linarith⟩
+  · exact Or.inr ⟨by linarith,by linarith⟩
+theorem cor495arm {A V I H : ℝ}
+    (h : Gram A (H*V) I) (hi : 0<I) (ha : A ≤ 1-V^2) :
+    (1+H^2/I)*V^2 ≤ 1 := by
+  have hb := project h hi
+  have hc := mul_le_mul_of_nonneg_right ha hi.le
+  field_simp
+  nlinarith
+theorem cor495 {A D V W I H : ℝ} (hi : 0<I)
+    (h : Gram A (H*V) I) (ha : A ≤ 1-V^2)
+    (g : Gram D (H*W) I) (hd : D ≤ 1-W^2) :
+    (1+H^2/I)*(V*W) ≤ 1 := by
+  have v1 := cor495arm h hi ha
+  have v2 := cor495arm g hi hd
+  have h0 : 0 ≤ 1+H^2/I := by positivity
+  nlinarith [mul_nonneg h0 (sq_nonneg (V-W))]
+theorem cor497 {L P : ℝ} (h : Gram L (P/3) (1/3)) : P^2 ≤ 3*L := by
+  have h1 := residual h P
+  linarith
+theorem cor498 {L V : ℝ} (hv : 0 ≤ V)
+    (h : Gram (1-L) 1 (4*V+1)) : (4*V+1)*L ≤ 4*V := by
+  have h1 := project h (by linarith)
+  linarith
+theorem cor499 {A R : ℝ} (h : Gram A R 1) (ha : A ≤ 1) :
+    R^2 ≤ 1 := by
+  have h1 := project h (by norm_num)
+  linarith
+theorem simultaneous {A B D : ℝ}
+    (h : ∀ x y : ℝ, Gram A (x*B+y*D) (x^2*1+2*x*y*0+y^2*1)) :
+    B^2+D^2 ≤ A := by
+  have ht := twoReadings (C:=1) (E:=0) (F:=1) h (by norm_num)
+  linarith
 end L499
 #print axioms L499.vertex
 #print axioms L499.shell
@@ -203,3 +286,14 @@ end L499
 #print axioms L499.populationBound
 #print axioms L499.withinSector
 #print axioms L499.finiteGapCost
+#print axioms L499.residual
+#print axioms L499.project
+#print axioms L499.twoReadings
+#print axioms L499.cor492
+#print axioms L499.cor494
+#print axioms L499.cor495arm
+#print axioms L499.cor495
+#print axioms L499.cor497
+#print axioms L499.cor498
+#print axioms L499.cor499
+#print axioms L499.simultaneous

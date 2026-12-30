@@ -21,5 +21,5 @@ else
   grep "^.L499\." "$temp/full" > "$temp/proof"
   if grep -q sorryAx "$temp/full"; then exit 1; fi
   diff -u Work.log "$temp/proof"
-  echo "50 declarations verified"
+  echo "61 declarations verified"
 fi
