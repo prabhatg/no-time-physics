@@ -1,0 +1,14 @@
+span 1 paths at 20 2 entropy ceiling 0.000000000
+span 2 paths at 20 3072 entropy ceiling 0.500000000
+span 3 paths at 20 57314 entropy ceiling 0.694241914
+span 4 paths at 20 275562 entropy ceiling 0.792481250
+span 5 paths at 20 714388 entropy ceiling 0.849549161
+m 1 states 2 matched words 4 odd cycle 001 variance/contact of output count 1/12
+m 2 states 4 matched words 8 odd cycle 00101 variance/contact of output count 1/24
+m 3 states 6 matched words 16 odd cycle 00101 variance/contact of output count 1/40
+m 4 states 10 matched words 32 odd cycle 0010101 variance/contact of output count 1/64
+m 5 states 14 matched words 64 odd cycle 0010101 variance/contact of output count 1/96
+m 6 states 22 matched words 128 odd cycle 001010101 variance/contact of output count 1/144
+m 7 states 30 matched words 256 odd cycle 001010101 variance/contact of output count 1/208
+anchor 1/32 continuation exact 1 surrogate 3/4 all 16 0.010022596
+16 anchors mean fresh resets 512

@@ -1,0 +1,23 @@
+18 stopping and 150 fixed checks pass at 1e-12
+x 0.773484 sigma 0.01467529 [0.01238892, 0.01665061]
+comparison chi, propagated sd, z, p two sided, power against smooth
+            smooth 0.18716321 0.01961493 +0.55248 0.580622 0.0125000
+             fresh 0.30622948 0.01937485 -5.58608 2.3225e-08 0.9998677
+              paid 0.18441895 0.01948154 +0.69712 0.485725 0.0133784
+           pending 0.39132629 0.01927627 -10.02924 1.13389e-23 1.0000000
+        stationary 0.30943061 0.01937822 -5.75030 8.90838e-09 0.9999310
+   slow pole fresh 0.32393077 0.01936582 -6.50273 7.88731e-11 0.9999975
+    slow pole paid 0.20594677 0.01951078 -0.40730 0.683787 0.0626642
+initial slope fresh 0.37843563 0.01930078 -9.34862 8.87987e-21 1.0000000
+rho -1 z -5.608416 log LR smooth/fresh (profile) 15.572264
+rho 0 z -5.586082 log LR smooth/fresh (profile) 15.449541
+rho 1 z -5.564013 log LR smooth/fresh (profile) 15.328723
+ARGUS 1992 direct ratio 0.206000 prediction 0.4413988 z -3.347563
+ARGUS 1994 direct ratio 0.194000 prediction 0.4413988 z -2.999087
+Belle II 2021 delta observed minus predicted (no independence) -0.11922948
+independent paid probability for CLEO central value 0.91055430
+calibration multiplier to fit fresh
+0.51761856
+early Re >= -0.534626735 late norm <= 0.529886322 tails 5,4 0.654280166 1.630346833
+Belle -0.961 Bonferroni upper -0.725991 residual 0.190991
+Belle -0.974 Bonferroni upper -0.729835 residual 0.194835

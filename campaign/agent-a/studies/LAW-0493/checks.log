@@ -1,0 +1,32 @@
+three local heights, empty at 1, F=2, pending=0 sat
+cannot branch on two heights unsat
+bounded lag on closed path unsat
+odd cycle length 1 unsat
+odd cycle length 3 unsat
+odd cycle length 5 unsat
+odd cycle length 7 unsat
+odd cycle length 9 unsat
+odd cycle length 11 unsat
+gap pair witness 000 sat
+gap pair witness 001 sat
+gap pair witness 010 sat
+gap pair witness 011 sat
+gap pair witness 100 sat
+gap pair witness 101 sat
+gap pair witness 110 sat
+gap pair witness 111 sat
+two long gaps impossible unsat
+iid can realize two long gaps sat
+two identical successive gaps can hide fresh offsets sat
+nonnegative branch coefficients unsat
+frozen low contact floor unsat
+fixed response incompatible with no damping unsat
+weak transfer squared norm unsat
+iid first interval matched sat
+echo one-bit lag escape sat
+positive diffusion for two independent references unsat
+shared clock variance vanishes sat
+quarter variance requires high sharing unsat
+ABAB mass difference sign unsat
+eight-label TV check unsat
+{'sat': 14, 'unsat': 17}
