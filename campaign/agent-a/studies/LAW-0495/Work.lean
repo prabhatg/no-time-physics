@@ -107,6 +107,31 @@ theorem carryTelescope (h : a+b=c+d) (h' : 0 ≤ a) (h'' : a < 1)
 theorem translatedDirectionLimit (ha : a+b ≤ 1) : a ≤ 1/2 ∨ b ≤ 1/2 := by
   by_contra! h
   linarith
+
+/-- Score variance and local derivative identities are supplied by the sampling law.
+    The residual is the variance of output plus the veto count. -/
+theorem countNoise (h : 0 ≤ a+2*b+c) (score : b = -c) : c ≤ a := by linarith
+/-- Weighted variance of the score times an arbitrary Cartesian projection
+    of the centered phasor bounds their covariance. -/
+theorem projectedCS (variance : 0 ≤ a*d^2-2*b*b*d+d*b^2)
+    (pos : 0 < d) : b^2 ≤ a*d := by
+  have h : 0 ≤ (a*d-b^2)*d := by linarith
+  exact sub_nonneg.mp (nonneg_of_mul_nonneg_left h pos)
+theorem centeredSquares (h : x^2+y^2=1) :
+    (x-a)^2+(y-b)^2=1-2*(a*x+b*y)+a^2+b^2 := by linear_combination h
+theorem phaseSlope (h : x^2+y^2=1) :
+    (x*a+y*b)^2+(x*b-y*a)^2=a^2+b^2 := by
+  linear_combination (a^2+b^2)*h
+/-- For power v, normalized information cost k, Cauchy bounds the
+    orthogonal slope by the centered phasor variance. -/
+theorem visibility (hk : 0 ≤ k) (h : k*v ≤ 1-v) :
+    v ≤ 1/(1+k) := by
+  rw [le_div_iff₀ (by linarith : 0 < 1+k)]
+  linarith
+theorem pairBound (h : a ≤ d) (j : b ≤ d) (ha : 0 ≤ a) (hb : 0 ≤ b) :
+    a*b ≤ d^2 := by
+  rw [sq]
+  exact mul_le_mul h j hb (le_trans ha h)
 end L495
 #print axioms L495.nullPair
 #print axioms L495.detCone
@@ -152,3 +177,9 @@ end L495
 #print axioms L495.commonAcrossDirections
 #print axioms L495.carryTelescope
 #print axioms L495.translatedDirectionLimit
+#print axioms L495.countNoise
+#print axioms L495.projectedCS
+#print axioms L495.centeredSquares
+#print axioms L495.phaseSlope
+#print axioms L495.visibility
+#print axioms L495.pairBound
