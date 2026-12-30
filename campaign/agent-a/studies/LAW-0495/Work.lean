@@ -63,6 +63,50 @@ theorem cutBand (h : l ≤ p) (k : l ≤ q) (hl : 0 ≤ l) (h₁ : 0 ≤ d) :
   exact mul_le_mul h k hl (le_trans hl h)
 theorem kernelFloor (h : x ≤ y) (hx : 0 ≤ x) :
     x*(1+y) ≤ y*(1+x) := by nlinarith
+
+/-- Arbitrary internal memory and path are included in the finite histories.
+    No amplification on an open slot, zero on a closed slot, no other phase.
+    Matching the opening mean forces exactly the raw record. -/
+theorem exactOnSupport {I : Type} [Fintype I] (wt gate out : I → ℝ)
+    (pos : ∀ i, 0 < wt i) (cap : ∀ i, out i ≤ gate i)
+    (eq : ∑ i, wt i * out i = ∑ i, wt i * gate i) :
+    ∀ i, out i = gate i := by
+  intro i
+  apply le_antisymm (cap i)
+  by_contra! h
+  have lt : ∑ j, wt j * out j < ∑ j, wt j * gate j := by
+    apply Finset.sum_lt_sum
+    · intro j _
+      exact mul_le_mul_of_nonneg_left (cap j) (pos j).le
+    · exact ⟨i, Finset.mem_univ i, mul_lt_mul_of_pos_left h (pos i)⟩
+  exact (ne_of_lt lt) eq
+theorem firstOpen (hr : 0 ≤ r) :
+    (1-r)*(2/(1+r)) + r*(1-r)*(2/(1+r)) = 2*(1-r) := by
+  have hn : 1+r ≠ 0 := by linarith
+  field_simp <;> ring
+theorem amplified (hr : 0 ≤ r) (hl : r < 1) : 1 < 2/(1+r) := by
+  rw [lt_div_iff₀ (by linarith : 0 < 1+r)]
+  linarith
+theorem pairContrast (h : c^2+s^2=1) :
+    (r^2+(1-r^2)*c)^2+((1-r^2)*s)^2=1-2*r^2*(1-r^2)*(1-c) := by
+  linear_combination (1-r^2)^2*h
+theorem commonAcrossDirections {D : Type} (gain : D → ℝ) (loss : ℝ)
+    (h : ∀ d, gain d = 1-loss) (p : 0 ≤ loss) (q : loss ≤ 1)
+    (n : ℕ) : ∀ d, 1-(n:ℝ)*loss ≤ (gain d)^n := by
+  intro d
+  rw [h d]
+  induction n with
+  | zero => simp
+  | succ n ih =>
+    rw [pow_succ, Nat.cast_succ]
+    have k := mul_le_mul_of_nonneg_right ih (by linarith : 0 ≤ 1-loss)
+    have hz : 0 ≤ (n:ℝ)*loss^2 := by positivity
+    nlinarith
+theorem carryTelescope (h : a+b=c+d) (h' : 0 ≤ a) (h'' : a < 1)
+    (h₁ : 0 ≤ d) (h₂ : d < 1) : -1 < c-b ∧ c-b < 1 := by constructor <;> linarith
+theorem translatedDirectionLimit (ha : a+b ≤ 1) : a ≤ 1/2 ∨ b ≤ 1/2 := by
+  by_contra! h
+  linarith
 end L495
 #print axioms L495.nullPair
 #print axioms L495.detCone
@@ -101,3 +145,10 @@ end L495
 #print axioms L495.torqueRepair
 #print axioms L495.cutBand
 #print axioms L495.kernelFloor
+#print axioms L495.exactOnSupport
+#print axioms L495.firstOpen
+#print axioms L495.amplified
+#print axioms L495.pairContrast
+#print axioms L495.commonAcrossDirections
+#print axioms L495.carryTelescope
+#print axioms L495.translatedDirectionLimit
