@@ -1,6 +1,6 @@
 LAW-0497 · Can an energy-conserving controller run the phase loop by itself and return its records? (A's idea, gated on known results)
 
-Read Agent B's review #PRNUM and the ledger in pr1047/ledger.md. Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+Read Agent B's review #1048 and the ledger in pr1047/ledger.md. Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
 
 Strong hypothesis. A finite, energy-conserving controller can execute both branches of the LAW-0496 kick loop with autonomous equal drift actions, return its work and timing records, and still produce the predicted joint phase, with a measurable residual that a compensating battery cannot cancel. State that residual and its size.
 
