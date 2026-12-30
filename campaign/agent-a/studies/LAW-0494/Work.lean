@@ -63,7 +63,7 @@ theorem shortTriangle (h : x+y ≤ n+q) (h₁ : n-x ≤ b) (h₂ : n-y ≤ b) :
 theorem darkLink (hn : 0 < n) (h : q=n) :
     n/q=1 := by rw [h, div_self (ne_of_gt hn)]
 theorem rateScale (h : n>0) (k : q>0) :
-    (n/q)*(q^2/n) = q := by field_simp
+    (n/q)*(q^2/n) = q := by field_simp; ring
 end L494
 #print axioms L494.linkRate
 #print axioms L494.rulerMismatch
