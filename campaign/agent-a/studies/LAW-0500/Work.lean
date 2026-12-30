@@ -84,7 +84,7 @@ theorem fourFailure (h : x=1-(1/4)*(47/128)) (hy : y≠0) :
 
 -- Affine maps between unsynchronized labels
 theorem rate (ha : 0<a) (hb : 0<b) :
-    (b/a)*(c/b)=c/a := by field_simp
+    (b/a)*(c/b)=c/a := by field_simp <;> ring
 theorem incidence : (y-x)+(z-y)+(x-z)=0 := by ring
 theorem twoWay : (a+y-x)+(b+x-y)=a+b := by ring
 theorem threeWay : (a+y-x)+(b+z-y)+(c+x-z)=a+b+c := by ring
@@ -123,6 +123,7 @@ theorem allOffsets (D : ι → ι → ℝ) (i j : ι)
     ∃ o, Feas D o ∧ o j-o i=x := by
   refine ⟨fun k => min (D i k) (x+D j k), ?_, ?_⟩
   · intro a b
+    change min (D i b) (x+D j b) - min (D i a) (x+D j a) ≤ D a b
     apply sub_le_iff_le_add.mpr
     rcases le_total (D i a) (x+D j a) with h|h
     · rw [min_eq_left h]
@@ -138,6 +139,35 @@ theorem lowerBound (h : x>0) (hr : 0<r) (hs : r≤x) : 1≤x/r := by
   apply (le_div_iff₀ hr).mpr;linarith
 theorem feedbackCycle (ht : x+y+z=0) (hx : 0≤x) (hy : 0≤y) (hz : 0≤z) :
     x=0 ∧ y=0 ∧ z=0 := by constructor; linarith; constructor <;> linarith
+-- Resonant conversions and side reservoirs
+theorem resonant (ha : 0<a) (hb : 0<b) (hc : 0<c)
+    (h1 : x*b=a) (h2 : y*c=b) (h3 : z*a=c) : x*y*z=1 := by
+  apply mul_right_cancel₀ (show a*b*c ≠ 0 by positivity)
+  calc
+    _ = (x*b)*(y*c)*(z*a) := by ring
+    _ = _ := by rw [h1,h2,h3]; ring
+theorem workCycle (ha : 0<a) (hb : 0<b) (hc : 0<c)
+    (h1 : x*b=a*(1+p)) (h2 : y*c=b*(1+q)) (h3 : z*a=c*(1+r)) :
+    x*y*z=(1+p)*(1+q)*(1+r) := by
+  apply mul_right_cancel₀ (show a*b*c ≠ 0 by positivity)
+  calc
+    _ = (x*b)*(y*c)*(z*a) := by ring
+    _ = _ := by rw [h1,h2,h3]; ring
+theorem leakBudget (ha : |a|≤k) (hb : |b|≤k) (hc : |c|≤k) :
+    |a+b+c|≤3*k := by
+  rw [abs_le] at *
+  constructor <;> linarith
+theorem wedge :
+    a*(y-z)+b*(z-x)+c*(x-y)=(a-c)*(y-z)-(b-c)*(x-z) := by ring
+theorem equalMass : a*(x-x)+b*(x-x)+c*(x-x)=0 := by ring
+theorem indistinguishable : (a+x)-(b+x)=a-b := by ring
+theorem velocityLoop (h : v ≠ 0) : (a/v+b/v+c/v)-(b/v+c/v+a/v)=0 := by ring
+theorem twoGap (h : d=4*(1-x)) : 8*(1-x^2)=4*d-d^2/2 := by rw [h]; ring
+theorem independentScores : (1:ℝ)-(4/5)^2 < (1/2)^2+(1/2)^2 := by norm_num
+theorem equalRamp (ha : 0<a) (hs : a<1) : 0<(1-a)^2*(1+2*a) := by
+  have : 0<1-a := by linarith
+  positivity
+theorem scaleAmbiguity (h : u ≠ 0) : (a/u)*(u*x)=a*x := by field_simp <;> ring
 end L500
 #print axioms L500.vertex
 #print axioms L500.tail
@@ -180,3 +210,14 @@ end L500
 #print axioms L500.reciprocalUnique
 #print axioms L500.lowerBound
 #print axioms L500.feedbackCycle
+#print axioms L500.resonant
+#print axioms L500.workCycle
+#print axioms L500.leakBudget
+#print axioms L500.wedge
+#print axioms L500.equalMass
+#print axioms L500.indistinguishable
+#print axioms L500.velocityLoop
+#print axioms L500.twoGap
+#print axioms L500.independentScores
+#print axioms L500.equalRamp
+#print axioms L500.scaleAmbiguity
