@@ -4,7 +4,7 @@ variable (a b c d e f g h i j k l m n p q r s t u v w x y z : ℝ)
 
 theorem nullPair : ((a+b)/2)^2 - ((a-b)/2)^2 = a*b := by ring
 theorem detCone : (t+z)*(t-z) - (x*x+y*y) = t^2-(x^2+y^2+z^2) := by ring
-theorem reciprocal (hp : p ≠ 0) : (a*p)*(b/p)=a*b := by field_simp
+theorem reciprocal (hp : p ≠ 0) : (a*p)*(b/p)=a*b := by field_simp; ring
 theorem excess (hb : b > 0) (ha : a > 0) :
     a/b+b/a-2=(a-b)^2/(a*b) := by field_simp; ring
 theorem update (h : a+b=1) : a*x+b*x=x := by rw [← add_mul,h,one_mul]
@@ -24,7 +24,7 @@ theorem clockBudget (h : t ≠ 0) : t*(m*(r-1)/t)=m*(r-1) := by field_simp
 theorem pulse (h : a+b=1) : (g-1)*a + (g-1)*b=g-1 := by rw [← mul_add,h,mul_one]
 theorem lap (h : g^2=1+b) : g^2-b*c-1=b*(1-c) := by rw [h]; ring
 theorem pole (h : 1+z^2 ≠ 0) :
-    1-1/(1+z^2)=z^2/(1+z^2) := by field_simp; ring
+    1-1/(1+z^2)=z^2/(1+z^2) := by field_simp
 theorem response (h : 1+z^2 ≠ 0) :
     (1/(1+z^2))^2+(z/(1+z^2))^2=1/(1+z^2) := by field_simp; ring
 theorem forceTime (h : g^2=1+b) : g^2*(1-c)-b*(1-c)=1-c := by rw [h]; ring
@@ -51,6 +51,18 @@ theorem unitBound (h : a^2+b^2 ≤ 1) : b^2 ≤ 2*(1-a) := by nlinarith [sq_nonn
 theorem twoScale (h : a+b=1) :
     a*t^2+b*s^2-(a*t+b*s)^2=a*b*(t-s)^2 := by
   rw [show b=1-a by linarith]; ring
+
+theorem delayedCenter (h : t*y=u-v) : c*u-c*t*y=c*v := by linear_combination -c*h
+theorem centerClock (h : t*d=2*(r-y)) : r=y+t*d/2 := by linarith
+theorem centerOrbit : (x-t*p)*q-(y-t*q)*p=x*q-y*p := by ring
+theorem torqueRepair : (x-t*p)*b-(y-t*q)*a-(x*b-y*a)=t*(q*a-p*b) := by ring
+theorem cutBand (h : l ≤ p) (k : l ≤ q) (hl : 0 ≤ l) (h₁ : 0 ≤ d) :
+    l^2*d ≤ p*q*d := by
+  apply mul_le_mul_of_nonneg_right _ h₁
+  rw [sq]
+  exact mul_le_mul h k hl (le_trans hl h)
+theorem kernelFloor (h : x ≤ y) (hx : 0 ≤ x) :
+    x*(1+y) ≤ y*(1+x) := by nlinarith
 end L495
 #print axioms L495.nullPair
 #print axioms L495.detCone
@@ -83,3 +95,9 @@ end L495
 #print axioms L495.sumRule
 #print axioms L495.unitBound
 #print axioms L495.twoScale
+#print axioms L495.delayedCenter
+#print axioms L495.centerClock
+#print axioms L495.centerOrbit
+#print axioms L495.torqueRepair
+#print axioms L495.cutBand
+#print axioms L495.kernelFloor
