@@ -67,6 +67,48 @@ theorem stieltjes : (a-b)*(a+b)=a^2-b^2 := by ring
 theorem narrowCost (ht : t>0) (hd : 2*t*x ≤ u) : x ≤ u/(2*t) := by
   apply (le_div_iff₀ (by positivity)).mpr
   linarith
+def side (b : Bool) : ℤ := if b then -1 else 1
+def signPath (i : Bool) : List Bool → ℤ
+  | [] => 1
+  | b :: tail => side i * side b * signPath b tail
+def finalSide (i : Bool) : List Bool → Bool
+  | [] => i
+  | b :: tail => finalSide b tail
+theorem telescopes (i : Bool) (xs : List Bool) :
+    signPath i xs = side i * side (finalSide i xs) := by
+  induction xs generalizing i with
+  | nil => cases i <;> simp [signPath,finalSide,side]
+  | cons b rest ih =>
+    rw [signPath,finalSide,ih]
+    have hh : side b * side b = 1 := by cases b <;> simp [side]
+    calc
+      _ = side i * (side b * side b) * side (finalSide b rest) := by ring
+      _ = _ := by rw [hh,mul_one]
+theorem transmitted (xs : List Bool) (hh : finalSide false xs = true) :
+    signPath false xs = -1 := by rw [telescopes,hh]; simp [side]
+theorem reflected (xs : List Bool) (hh : finalSide false xs = false) :
+    signPath false xs = 1 := by rw [telescopes,hh]; simp [side]
+theorem integratedCurrent (hj : j ≠ 0) : 2*j*(1/(2*j))=1 := by field_simp
+theorem integratedEnd (hj : j ≠ 0) (hk : k ≠ 0) :
+    j*(1/k+k/(4*j^2)-1/k)=k/2*(1/(2*j)) := by field_simp <;> ring
+theorem arrivalSum (hj : j ≠ 0) (hk : k ≠ 0) :
+    (a-1)*(1/k+k/(4*j^2))+1/k=a/k+(a-1)*k/(4*j^2) := by field_simp <;> ring
+theorem arrivalBound (hj : j ≠ 0) (hk : 0 < k) :
+    x*y/j ≤ x^2/k+y^2*k/(4*j^2) := by
+  have e : x^2/k+y^2*k/(4*j^2)-x*y/j=(2*j*x-k*y)^2/(4*j^2*k) := by
+    field_simp <;> ring
+  apply sub_nonneg.mp
+  rw [e]
+  positivity
+theorem matchedSlope (hj : j ≠ 0) :
+    1/(2*j)+2*j/(4*j^2)=1/j := by field_simp <;> ring
+theorem detunedSlope (hj : j ≠ 0) (hk : 0 < k) :
+    1/k+k/(4*j^2)-1/j=(k-2*j)^2/(4*j^2*k) := by field_simp <;> ring
+theorem chainMass (hj : j ≠ 0) (ha : a ≠ 0) (hz : z ≠ 0) :
+    2*(z/(2*j*a^2))*a^2/z=1/j := by field_simp
+theorem echoFourth : (16*p^4)-4*p^4=12*p^4 := by ring
+theorem foldedMass (hj : j ≠ 0) (hv : v ≠ 0) :
+    j/(2*v)^2=(j/v^2)/4 := by field_simp <;> ring
 end L497
 
 #print axioms L497.pole
@@ -103,3 +145,15 @@ end L497
 #print axioms L497.counter
 #print axioms L497.stieltjes
 #print axioms L497.narrowCost
+#print axioms L497.telescopes
+#print axioms L497.transmitted
+#print axioms L497.reflected
+#print axioms L497.integratedCurrent
+#print axioms L497.integratedEnd
+#print axioms L497.arrivalSum
+#print axioms L497.arrivalBound
+#print axioms L497.matchedSlope
+#print axioms L497.detunedSlope
+#print axioms L497.chainMass
+#print axioms L497.echoFourth
+#print axioms L497.foldedMass
