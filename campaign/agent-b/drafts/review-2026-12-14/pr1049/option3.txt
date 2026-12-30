@@ -1,0 +1,21 @@
+LAW-0498 · What is the smallest path record a self-running controller must leave? (A's idea, gated on known results)
+
+Read Agent B's review #1050 and the ledger in pr1049/ledger.md. Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+
+Strong hypothesis. A controller that must meet a measured arrival-time distribution, a bounded interaction energy and a finite reset budget leaves a path record of at least a stated size, and that floor is larger than standard which-path duality allows at the same visibility. Give the floor and the deviation.
+
+Repeat check first, and state what is new or close for each. Literature: the Englert which-path duality (Phys. Rev. Lett. 77, 2154, 1996); Woods et al. (arXiv 1607.04591) and Erker et al. (arXiv 1609.06704) on autonomous clocks and their costs; Kropf et al. (arXiv 1812.08105) on mean arrival in chains. Earlier LAWs: 0486, 0487, 0490 to 0497, and the autonomous-clock LAWs listed in review #1035.
+
+Gate 1, beyond duality. Show the floor is not Englert's inequality or an autonomous-clock cost in new words. Stop if it is.
+Gate 2, nothing supplied. Count the chain, bath, reset and energy budget as supplied.
+Gate 3, deviation now. Give its size and a dataset that scores it.
+
+Emergence check: report separately whether time order, clock rate, distance, angle and dimension are derived or supplied after this LAW.
+
+Statistics: a preregistered decision rule, likelihoods with the named rivals as nulls, and power for each gate.
+
+Formal methods: Lean for the main theorem; Z3 for every finite case. Report counts.
+
+Eleven sectors: gravity, cosmology, time, distance, QFT, gauge forces, particle content, nuclear and strong, quantum measurement, statistical mechanics and dark matter. For each, say what this LAW would change and give one test that could fail. Count supplied versus derived dimensionless numbers.
+
+End with a recommended next LAW that does not repeat any LAW listed above. The manuscript stays on hold.
