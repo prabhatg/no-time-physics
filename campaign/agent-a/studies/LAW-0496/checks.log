@@ -1,0 +1,54 @@
+relative kick unsat
+relative return unsat
+curvature unsat
+unknown inertia sat
+pulse mistime sat
+loss by flag sat
+coherent perfect uniform program unsat
+ellipse f .8 phase pi/2 V .74 unsat
+ellipse V .72 sat
+herald f .8 pi/2 p .42 unsat
+herald f .8 pi/2 p .4 g 1 sat
+program peak rational cap unsat
+Li velocity at unit step unsat
+mass difference order unsat
+walk curvature ratio unsat
+period 3 unsat
+half turn 3 unsat
+period 4 unsat
+half turn 4 sat
+period 5 unsat
+half turn 5 unsat
+period 6 unsat
+half turn 6 sat
+period 7 unsat
+half turn 7 unsat
+period 8 unsat
+half turn 8 sat
+period 9 unsat
+half turn 9 unsat
+period 10 unsat
+half turn 10 sat
+period 11 unsat
+half turn 11 unsat
+period 12 unsat
+half turn 12 sat
+period 13 unsat
+half turn 13 unsat
+period 14 unsat
+half turn 14 sat
+period 15 unsat
+half turn 15 unsat
+period 16 unsat
+half turn 16 sat
+period 17 unsat
+half turn 17 unsat
+period 18 unsat
+half turn 18 sat
+same action cross unsat
+lag zero unsat
+lag sign reversal sat
+notch from five energies unsat
+nonzero quartic notch sat
+sodium conversion unsat
+{'sat': 15, 'unsat': 38}
