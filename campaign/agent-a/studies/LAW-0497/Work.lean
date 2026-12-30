@@ -105,10 +105,23 @@ theorem matchedSlope (hj : j ≠ 0) :
 theorem detunedSlope (hj : j ≠ 0) (hk : 0 < k) :
     1/k+k/(4*j^2)-1/j=(k-2*j)^2/(4*j^2*k) := by field_simp <;> ring
 theorem chainMass (hj : j ≠ 0) (ha : a ≠ 0) (hz : z ≠ 0) :
-    2*(z/(2*j*a^2))*a^2/z=1/j := by field_simp
+    2*(z/(2*j*a^2))*a^2/z=1/j := by field_simp <;> ring
 theorem echoFourth : (16*p^4)-4*p^4=12*p^4 := by ring
-theorem foldedMass (hj : j ≠ 0) (hv : v ≠ 0) :
-    j/(2*v)^2=(j/v^2)/4 := by field_simp <;> ring
+theorem gramA (hk : 0 < k) :
+    ((1/k+k/4)^2-1/2)*(2*k/(k^2+2))+(1/k^2-1/4)*(k^3/(2*(k^2+2))) =
+    2/(k^2+2)*(1/k+k/4) := by field_simp <;> ring
+theorem gramB (hk : 0 < k) :
+    (1/k^2-1/4)*(2*k/(k^2+2))+(1/k^2)*(k^3/(2*(k^2+2))) =
+    2/(k^2+2)*(1/k) := by field_simp <;> ring
+theorem slopeOne (hk : 0 < k) :
+    (1/k+k/4)*(2*k/(k^2+2))+(1/k)*(k^3/(2*(k^2+2)))=1 := by field_simp <;> ring
+theorem bestCost (h : 0 ≤ a-2*b*x+c*x^2) (hw : b=c*x) :
+    c*x^2 ≤ a := by rw [hw] at h; linarith
+theorem matchedCost : (2:ℝ)/(2^2+2)=1/3 := by norm_num
+theorem endpointBound (u v : ℝ) (h : 0 ≤ a-2*u*v+v^2/3) (ht : u=v/3) :
+    v^2/3 ≤ a := by rw [ht] at h; linarith
+theorem impulseSum (h : q ≠ 0) :
+    ((p+q)^2-p^2+(p-q)^2-p^2)/(2*q^2)=1 := by field_simp <;> ring
 end L497
 
 #print axioms L497.pole
@@ -156,4 +169,10 @@ end L497
 #print axioms L497.detunedSlope
 #print axioms L497.chainMass
 #print axioms L497.echoFourth
-#print axioms L497.foldedMass
+#print axioms L497.gramA
+#print axioms L497.gramB
+#print axioms L497.slopeOne
+#print axioms L497.bestCost
+#print axioms L497.matchedCost
+#print axioms L497.endpointBound
+#print axioms L497.impulseSum
