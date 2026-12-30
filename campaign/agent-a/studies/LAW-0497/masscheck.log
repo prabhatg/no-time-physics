@@ -1,0 +1,19 @@
+fixed zero-density mass 0.03429699
+sample A nearest hole n 3.3361345 mass 0.0508148
+n fixed reduced_e reduced_h h/e
+0.890000 0.0393829 0.0293383 0.0389680 1.328229
+1.950000 0.0446913 0.0344004 0.0439746 1.278316
+3.260000 0.0504864 0.0397761 0.0494669 1.243632
+3.336134 0.0508029 0.0400664 0.0497674 1.242124
+4.100000 0.0538753 0.0428699 0.0526882 1.229025
+15 numerical derivatives within 1e-8 relative tolerance
+e reported_or_read 0.0410000 residual_fixed -0.0094864 residual_reduced +0.0012239
+h_low reported_or_read 0.0360000 residual_fixed -0.0033829 residual_reduced -0.0029680
+h_near reported_or_read 0.0508148 residual_fixed +0.0000119 residual_reduced +0.0010474
+raw near ratio 1.239386 raw difference 0.0098148 corrected_for_fixed_density 0.0094983
+conditional Gaussian cut 2.3939798
+pad 3 ratio_max 1.0200079 gap_min 0.0080400 sigma_max 0.0030300 z_floor 2.653469 p_envelope 0.007967 surplus 0.0007863
+common individual sigma sufficient for boundary 0.0016626
+central ratio requires density ratio >= 1.536077
+pad 5 ratio_max 1.0250575 gap_min 0.0075342 sigma_max 0.0030376 z_floor 2.480321 p_envelope 0.013126 surplus 0.0002623
+pad 8 ratio_max 1.0325856 gap_min 0.0067773 sigma_max 0.0030489 z_floor 2.222892 p_envelope 0.026223 surplus -0.0005216

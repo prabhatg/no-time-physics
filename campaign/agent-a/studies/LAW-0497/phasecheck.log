@@ -1,0 +1,20 @@
+factorizations 2412 shared delays and curvatures checked n=1..12
+n  A/g  max-error-rad(B=g)  min-visibility  min-after-4-common-uses
+1 1.41421356 0.927295218 0.89442719100 0.00000000000
+2 2.61312593 0.0428866443 0.99977010078 0.99632372619
+3 3.86370331 0.000601183934 0.99999995482 0.99999927716
+4 5.12583090 4.1967761e-06 1.00000000000 0.99999999996
+sharp common and fresh examples 300
+spacing 0.25 correlated 1.0000000 product 0.9904102
+spacing 0.50 correlated 1.0000000 product 0.8930117
+spacing 1.00 correlated 1.0000000 product 0.4824904
+spacing 2.00 correlated 1.0000000 product 0.1072442
+off-shell differential delay checked
+n=1 T=1 wrong-port simple >= 0.30174599 density-relaxed >= 0.5134532
+n=1 T=2 wrong-port simple >= 0.043431559 density-relaxed >= 0.17489443
+n=1 T=4 wrong-port simple >= 0.0029551202 density-relaxed >= 0.018081514
+n=1 T=8 wrong-port simple >= 0.00018572408 density-relaxed >= 0.0011851644
+n=2 T=1 wrong-port simple >= 0.008381173 density-relaxed >= 0.17612726
+n=2 T=2 wrong-port simple >= 3.3294877e-05 density-relaxed >= 0.0018773339
+n=2 T=4 wrong-port simple >= 1.3006674e-07 density-relaxed >= 7.3990932e-06
+n=2 T=8 wrong-port simple >= 5.0807334e-10 density-relaxed >= 2.8903723e-08
