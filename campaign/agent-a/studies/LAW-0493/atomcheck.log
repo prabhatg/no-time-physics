@@ -1,0 +1,21 @@
+DFT vs direct Poisson sum 300 cases error below 1e-12
+output energy 1.2524454e-25 J, frequency per single quantum 1.8901782e+08 Hz
+Xu phi 3.089986125e-05 D 0.6178931672 Omega/Omega0 0.99999999996 cap 4.241244858e-06 exact 4.241244858e-06
+Xu w0 upper p 0.00242223187 lower amplitude 0.00496894205
+k threshold charged0 5
+k threshold charged1 21
+Xu w1 upper p 7.56621762e-06 lower amplitude 0.0168020248
+k threshold charged0 7
+k threshold charged1 30
+Xu .5/e crossing at most 2.74019405s
+k 2 uncharged and charged D 0.61789317 0.61789317 /s
+k 4 uncharged and charged D 0.30894658 0.61789317 /s
+k 8 uncharged and charged D 0.15447329 0.46341988 /s
+k 16 uncharged and charged D 0.077236646 0.30894658 /s
+k 32 uncharged and charged D 0.038618323 0.19309161 /s
+k 64 uncharged and charged D 0.019309161 0.11585497 /s
+Panda phi 1.505377856e-05 D 0.1466531449 Omega/Omega0 0.999999999991 cap 3.444690336e-05 exact 3.444690336e-05
+Panda w0 upper p 0.0478748579 lower amplitude 0
+Panda w1 upper p 0.101884823 lower amplitude 0
+repeat0 leading gap counts [2, 4, 2] two gaps sum to 4 0.5
+repeat1 leading gap counts [2, 4, 2] two gaps sum to 4 1.0

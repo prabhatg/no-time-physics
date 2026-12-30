@@ -1,0 +1,39 @@
+name: LAW-0493 correlated histories
+on:
+  push:
+    branches: ['agent-a/law-0493-correlated-histories']
+    paths: ['campaign/agent-a/studies/LAW-0493/**', '.github/workflows/law-0493-check.yml', 'campaign/agent-a/archives/LAW-0493.zip']
+permissions:
+  contents: read
+jobs:
+  proof:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /campaign/agent-a/archives/LAW-0493.*
+            /campaign/agent-a/studies/LAW-0493/
+      - name: Check Lean and replay the archive when present
+        run: |
+          set -euo pipefail
+          d="$GITHUB_WORKSPACE/campaign/agent-a/studies/LAW-0493"
+          apt_sources=(-o Dir::Etc::sourcelist=/etc/apt/sources.list.d/ubuntu.sources -o Dir::Etc::sourceparts=-)
+          sudo apt-get "${apt_sources[@]}" update -qq
+          sudo apt-get "${apt_sources[@]}" install -y elan libz3-4
+          git clone --depth=1 --branch v4.19.0 https://github.com/leanprover-community/mathlib4.git /tmp/m493
+          cd /tmp/m493
+          lake exe cache get
+          lake env lean "$d/Work.lean" | tee /tmp/bridge.log
+          test "$(grep -c "^'L493" /tmp/bridge.log)" -eq 27
+          ! grep -q sorryAx /tmp/bridge.log || exit 1
+          if ! test -f "$d/verify.sh"; then exit 0; fi
+          cd "$d/../../archives"
+          sha256sum -c LAW-0493.sha256
+          unzip -q LAW-0493.zip -d /tmp/archive
+          cd /tmp/archive/LAW-0493
+          diff -qr "$d" .
+          bash verify.sh --skip-lean
