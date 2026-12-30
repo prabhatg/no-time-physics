@@ -73,6 +73,15 @@ theorem positiveGram (ha : 0 ≤ a) (hb : 0 ≤ b) (hc : 0 ≤ c) :
 theorem rigidity (ht : 0 < t) (he : t*(x+z-2*y)=t*k) : z-y=y-x+k := by
   have eq := mul_left_cancel₀ (ne_of_gt ht) he
   linarith
+theorem finiteNotch :
+    (a-2*b+c)+2*(c-b-d+c)+(e-2*d+c) =
+    (a+e-2*c)-4*(b+d-2*c) := by ring
+theorem quarticNotch : (p+2*q)^4+(p-2*q)^4-4*(p+q)^4-4*(p-q)^4+6*p^4 =
+    24*q^4 := by ring
+theorem sodiumTransfer (hr : a+2*b=2*b*r) :
+    a-4*b=2*b*(r-3) := by linear_combination hr
+theorem adjointNotch (hn : a+e-2*c=4*(b+d-2*c)) :
+    (a-2*b+c)+2*(c-b-d+c)+(e-2*d+c)=0 := by linear_combination hn
 end L496
 
 #print axioms L496.momentum
@@ -111,3 +120,7 @@ end L496
 #print axioms L496.mobile
 #print axioms L496.positiveGram
 #print axioms L496.rigidity
+#print axioms L496.finiteNotch
+#print axioms L496.quarticNotch
+#print axioms L496.sodiumTransfer
+#print axioms L496.adjointNotch
