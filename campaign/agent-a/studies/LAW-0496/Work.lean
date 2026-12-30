@@ -57,6 +57,22 @@ theorem suppression (hv : h^2+v^2*(1+t^2)=1) :
 theorem massContrast : (a+b-c-d)-(p+b-r-d)=a-c-p+r := by ring
 theorem atanOrder (h1 : 0 < a) (h2 : 0 < b) (he : x*b < y*a) :
     x/a < y/b := (div_lt_div_iff₀ h1 h2).mpr he
+theorem common : a*p^2+b*q^2+c*(p+q)^2-(a+c)*p^2-(b+c)*q^2 = 2*c*p*q := by ring
+theorem lag1 : (t-x)-x+(t-x)=2*t-3*x := by ring
+theorem nullLag : 2*t-3*(2*t/3)=0 := by ring
+theorem lag2 : -(2*t-x)=x-2*t := by ring
+theorem noPrivate (ha : 0 < a) (hb : 0 < b) (hc : 0 < c) :
+    c^2 < (a+c)*(b+c) := by nlinarith [mul_pos ha hb, mul_pos ha hc, mul_pos hb hc]
+theorem transfer (ha : 0 < a) (hb : 0 < b)
+    (he : a*c=b*d) : c/b=d/a := by
+  apply (div_eq_div_iff (ne_of_gt hb) (ne_of_gt ha)).mpr
+  linear_combination he
+theorem mobile (he : 1-v^2=x^2) : x^2*h=h*(1-v^2) := by rw [he]; ring
+theorem positiveGram (ha : 0 ≤ a) (hb : 0 ≤ b) (hc : 0 ≤ c) :
+    0 ≤ a*p^2+b*q^2+c*(p+q)^2 := by positivity
+theorem rigidity (ht : 0 < t) (he : t*(x+z-2*y)=t*k) : z-y=y-x+k := by
+  have eq := mul_left_cancel₀ (ne_of_gt ht) he
+  linarith
 end L496
 
 #print axioms L496.momentum
@@ -86,3 +102,12 @@ end L496
 #print axioms L496.suppression
 #print axioms L496.massContrast
 #print axioms L496.atanOrder
+#print axioms L496.common
+#print axioms L496.lag1
+#print axioms L496.nullLag
+#print axioms L496.lag2
+#print axioms L496.noPrivate
+#print axioms L496.transfer
+#print axioms L496.mobile
+#print axioms L496.positiveGram
+#print axioms L496.rigidity
