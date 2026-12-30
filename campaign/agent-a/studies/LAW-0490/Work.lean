@@ -7,6 +7,7 @@ theorem labelGauge (h : a+b ≠ 0) (k : c ≠ 0) :
     (c*a)/(c*a+c*b) = a/(a+b) := by
   rw [← mul_add]
   field_simp
+  ring
 
 theorem labelsDetermineRatio (u : a+b ≠ 0) (v : c+d ≠ 0) :
     a/(a+b) = c/(c+d) ↔ a*d = c*b := by
@@ -16,7 +17,8 @@ theorem labelsDetermineRatio (u : a+b ≠ 0) (v : c+d ≠ 0) :
 theorem raceGap (h : (1-w)*a+w*b ≠ 0) :
     w*a+(1-w)*b-a*b/((1-w)*a+w*b) =
       w*(1-w)*(a-b)^2/((1-w)*a+w*b) := by
-  field_simp <;> ring
+  field_simp
+  ring
 
 theorem reversible (h : x ≠ 0) (p : x*a=x*b) : a=b :=
   mul_left_cancel₀ h p
@@ -44,15 +46,17 @@ theorem localGate (p : 0 ≤ x) : (1+x)/(1+x) = 1 := by
 theorem eliminateGate (p : x+a ≠ 0) (q : x+b ≠ 0) (h : c ≠ 0) :
     (c/(x+b))/(c/(x+a)) = (x+a)/(x+b) := by
   field_simp
+  ring
 
-theorem inverseOdds (h : d ≠ 0) (p : x+a ≠ 0) (q : x+b ≠ 0) (r : x+c ≠ 0) :
+theorem inverseOdds (h : d ≠ 0) :
     (1/(d/(x+c)) - 1/(d/(x+a)))*(b-a) =
     (1/(d/(x+b)) - 1/(d/(x+a)))*(c-a) := by
-  field_simp <;> ring
+  field_simp
+  ring
 
 theorem estimator (h : y ≠ 1) (p : x+a=y*(x+b)) :
     x=(y*b-a)/(1-y) := by
-  rw [eq_div_iff (by linarith : 1-y ≠ 0)]
+  rw [eq_div_iff (sub_ne_zero.mpr (Ne.symm h))]
   nlinarith
 
 theorem commonLoss (h : a+b+c ≠ 0) (p : b ≠ 0) :
@@ -71,10 +75,12 @@ theorem logCross :
 
 theorem pathGauge (h : c ≠ 0) : (a/c)*(c*x)=a*x := by
   field_simp
+  ring
 
 theorem numberOfPairs (h : x ≠ 0) :
     (a*x)*(b*x)/x = a*b*x := by
-  field_simp <;> ring
+  field_simp
+  ring
 
 end L490
 #print axioms L490.labelGauge
