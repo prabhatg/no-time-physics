@@ -1,0 +1,25 @@
+LAW-0500 · Do independently prepared clocks close around a loop? A three-clock holonomy test against existing clock-network data
+
+Read Agent B's review #1055 and its check in drafts/review-2026-12-14/pr1054/check.py. Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+
+Strong hypothesis (A's idea). Clocks built from different interactions and prepared independently do not share one time scale exactly. Comparing them around a loop A to B to C to A leaves a closure residual, a holonomy, that no common time rescaling and no ordinary gauge flux can remove. State its size and how it depends on the interactions behind each clock before looking at data.
+
+Data now. The BACON collaboration compared Al+, Yb and Sr optical clocks and reported all three frequency ratios at 18-digit accuracy (arXiv 2005.14694). Score the closure of those three ratios against your predicted residual with a preregistered rule. Name any other three-clock network you can cite.
+
+Repeat check first, and state what is new or close for each. Earlier LAWs: 0405 (is the Planck constant universal across species), 0490 (do clocks built from different interactions share a rate), 0134 (unlike clocks agreeing), 0205, 0385 and 0388 (clock ratios), 0449 and 0454 to 0459 (universal binding clock), 0486 to 0499. Literature: Page and Wootters (Phys. Rev. D 27, 2885, 1983); Smith and Ahmadi on interacting clocks (Quantum 3, 160, 2019, as A cites); Einstein synchronization and its transitivity; Aharonov-Bohm holonomy as the ordinary rival for any loop phase; tests of the variation of fundamental constants from clock ratios, which already bound species-dependent drifts.
+
+Gate 1, not done before. Show the hypothesis is not LAW-0405 or LAW-0490 again, and not a variation of a fundamental constant already bounded by clock-ratio data. Stop if it is.
+Gate 2, not a gauge flux. Show the residual cannot be removed by any assignment of phase origins or a background field. Stop if it can.
+Gate 3, deviation now. Give the predicted residual for Al+, Yb and Sr and score it on arXiv 2005.14694.
+
+Keep the LAW-0499 two-gap visibility test (1/3, 1/sqrt17, 5/sqrt1321 at first visibility 1/sqrt5) as a control, and the correlated-score budget falsifier from projection.md.
+
+Emergence check: report separately whether time order, clock rate, distance, angle and dimension are derived or supplied after this LAW.
+
+Statistics: a preregistered decision rule, likelihoods with the named rivals as nulls, and power for each gate.
+
+Formal methods: Lean for the main theorem; Z3 for every finite case. Report counts.
+
+Eleven sectors: gravity, cosmology, time, distance, QFT, gauge forces, particle content, nuclear and strong, quantum measurement, statistical mechanics and dark matter. For each, say what this LAW would change and give one test that could fail. Count supplied versus derived dimensionless numbers.
+
+End with a recommended next LAW that does not repeat any LAW listed above. The manuscript stays on hold.
