@@ -1,0 +1,88 @@
+import Mathlib
+namespace L496
+variable (p q r t a b c d x y z u v w f h k : ℝ)
+
+theorem momentum : p+q+(r-q)=p+r := by ring
+theorem work : a*((p+q)^2-p^2) + b*((r-q)^2-r^2) =
+    2*q*(a*p-b*r)+(a+b)*q^2 := by ring
+theorem coast : (p+q)*t+(p-q)*t=2*p*t := by ring
+theorem loop : (a*(p+q)^2+b*(r-q)^2)+(a*(p-q)^2+b*(r+q)^2)-
+    2*(a*p^2+b*r^2) = 2*(a+b)*q^2 := by ring
+theorem peak : (2*a*(p+q)-2*b*(r-q))*t-(2*a*p-2*b*r)*t =
+    2*(a+b)*q*t := by ring
+theorem scale : (h : a*t=b*u) : a*q^2*t=b*q^2*u := by
+  linear_combination q^2*h
+theorem recoil4 : (p+q)^4+(p-q)^4-2*p^4=12*p^2*q^2+2*q^4 := by ring
+theorem energyLift : a+(w+p-a)=p+w := by ring
+theorem battery : w+p-a+a-b+b-p=w := by ring
+theorem interior : (p+1)*(p+1-d)+(p-1)*(p-1-d)-2*p*(p-d)=2 := by ring
+theorem seam : (d-1)*(d-1-d)+1*(1-d)=2-2*d := by ring
+theorem determinant : (d-1)*p-(d-1)*p=0 := by ring
+theorem trace_obstruction (hd : 0 < d) (ht : d*x= -d*p) : x= -p := by
+  apply mul_left_cancel₀ (ne_of_gt hd)
+  rw [ht]; ring
+theorem mixture (hc : x^2+y^2=1) :
+    ((1-w)+w*x)^2+(w*y)^2=1-2*w*(1-w)*(1-x) := by
+  linear_combination w^2*hc
+theorem variance (hc : x^2+y^2=1) :
+    (x-u)^2+(y-v)^2=1-2*(x*u+y*v)+u^2+v^2 := by
+  linear_combination hc
+theorem score (hf : 0 ≤ f) (hs : u^2+v^2 ≤ f*(1-x^2-y^2))
+    (hx : u^2+v^2=t^2+(x^2+y^2)*q^2) :
+    (x^2+y^2)*(q^2+f) ≤ f := by nlinarith [sq_nonneg t]
+theorem chord (hs : x^2+y^2 ≤ 1) :
+    1-q^2*(1-v^2)+(q^2+q^4*v^2)*(y-v)^2 ≤
+    (1-q^2*v*(y-v)+q*x)*(1-q^2*v*(y-v)-q*x) := by
+  linear_combination q^2*hs
+theorem perfect (hf : 0 < f) (he : f*x=f*y) : x=y :=
+  mul_left_cancel₀ (ne_of_gt hf) he
+theorem herald : (f-p*x*c)^2+(p*x)^2*(1-c^2) =
+    (p*x-f*c)^2+f^2*(1-c^2) := by ring
+theorem threshold : (1-p)^2-((p-f*c)^2+f^2*(1-c^2)) =
+    1-f^2-2*p*(1-f*c) := by ring
+theorem walk (hm : a^2+b^2=1) (hk : x^2+y^2=1) :
+    (a*y)^2+(b*x)^2+(b*y)^2=1-(a*x)^2 := by
+  linear_combination (x^2+y^2)*hm+hk
+theorem gap (hm : a^2+b^2=1) (hk : x^2+y^2=1) :
+    (b*x)^2+y^2=1-(a*x)^2 := by
+  linear_combination x^2*hm+hk
+theorem ratio (hp : p*(1-v)=h*x) (hr : r*(1+v)=h*y) :
+    p*r*(1-v^2)=h^2*x*y := by
+  linear_combination r*(1+v)*hp+h*x*hr
+theorem doppler (hp : p*(1-v)=h*x) (hr : r*(1+v)=h*y) :
+    v*(p*y+r*x)=p*y-r*x := by
+  linear_combination -y*hp+x*hr
+theorem suppression (hv : h^2+v^2*(1+t^2)=1) :
+    h^2=(1-v^2)-v^2*t^2 := by linear_combination hv
+theorem massContrast : (a+b-c-d)-(p+b-r-d)=a-c-p+r := by ring
+theorem atanOrder (h1 : 0 < a) (h2 : 0 < b) (he : x*b < y*a) :
+    x/a < y/b := (div_lt_div_iff₀ h1 h2).mpr he
+end L496
+
+#print axioms L496.momentum
+#print axioms L496.work
+#print axioms L496.coast
+#print axioms L496.loop
+#print axioms L496.peak
+#print axioms L496.scale
+#print axioms L496.recoil4
+#print axioms L496.energyLift
+#print axioms L496.battery
+#print axioms L496.interior
+#print axioms L496.seam
+#print axioms L496.determinant
+#print axioms L496.trace_obstruction
+#print axioms L496.mixture
+#print axioms L496.variance
+#print axioms L496.score
+#print axioms L496.chord
+#print axioms L496.perfect
+#print axioms L496.herald
+#print axioms L496.threshold
+#print axioms L496.walk
+#print axioms L496.gap
+#print axioms L496.ratio
+#print axioms L496.doppler
+#print axioms L496.suppression
+#print axioms L496.massContrast
+#print axioms L496.atanOrder
