@@ -210,7 +210,8 @@ theorem cor495arm {A V I H : ℝ}
   have hb := project h hi
   have hc := mul_le_mul_of_nonneg_right ha hi.le
   field_simp
-  nlinarith
+  apply (div_le_iff₀ hi).mpr
+  linarith
 theorem cor495 {A D V W I H : ℝ} (hi : 0<I)
     (h : Gram A (H*V) I) (ha : A ≤ 1-V^2)
     (g : Gram D (H*W) I) (hd : D ≤ 1-W^2) :
