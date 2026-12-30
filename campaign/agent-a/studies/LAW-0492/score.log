@@ -1,0 +1,43 @@
+F N 2.16286e-24 P W 3.24204558e-16 record cap per s 2588572455
+d um 3.9 nominal Hz 12730.25158057 floor /s 1.000986931 at full 1.235786335
+1MHz label-free coherent countermodel
+rate 4.8928633e+11 loss 0.00653793543 response 1
+d um 1.9 nominal Hz 6201.91743669 floor /s 0.2375780948 at full 0.2933062898
+1MHz label-free coherent countermodel
+rate 4.8928633e+11 loss 0.00155173878 response 1
+Xu fitted crossing C0 1.00 tau_max 1.69147781 z 16.77131 lnLR smooth/cap 140.638 reference power 1.0000000
+Jmin Kmin max eta bits at lower endpoint (11655254953.198095, 21, 0.4241424915030518, 0.2220948803758342)
+Xu fitted crossing C0 0.50 tau_max 0.999014042 z 18.50246 lnLR smooth/cap 171.171 reference power 1.0000000
+Jmin Kmin max eta bits at lower endpoint (19734062062.59214, 59, 0.3259600887027721, 0.13117281411044482)
+late scan fixed-frequency tests. Unknown common error scale.
+Xu w=0 t 20.0208 amplitude 0.06757014 p upper 0.002418454 cap 1.979426e-09 C lower 0.007468832
+conditional Jmin Kmin max eta bits from lower amplitude (10593425221.400564, 17, 0.44489187005300634, 0.24435651363744115)
+Xu w=1 t 20.0208 amplitude 0.08807812 p upper 7.54703e-06 cap 1.979426e-09 C lower 0.01924831
+conditional Jmin Kmin max eta bits from lower amplitude (13132105618.110523, 26, 0.3995816065512389, 0.19711785222093192)
+illustrative point requirement, Panda archive or Xu rounded refit (19251966916.519222, 56, 0.3300160932763575, 0.1344575578072101)
+Panda w=0 t 70.0709 amplitude 0.02666521 p upper 0.04713234 cap 5.890922e-08 C lower 0
+Panda w=1 t 70.0709 amplitude 0.02285247 p upper 0.1004468 cap 5.890922e-08 C lower 0
+illustrative point requirement, Panda archive or Xu rounded refit (11936849689.831757, 22, 0.41910979377331764, 0.21685557930627378)
+Xu panel B last contrast (separate check, no pooling)
+t_ms 15050.7 C 0.06257461 err 0.0192485 cap 2.864923e-07 conditional z 3.2509
+Xu Fig2c distances (um) tau(s) cap floor(/s) min rate(/s) Kmin max eta bits, at fitted point, transfer assumed
+3.91702 8.38721 1.0097428 1.2947742e+10 26 0.402416 0.1999246
+7.79177 5.33343 3.9955028 3.2579441e+10 159 0.253689 0.07945417
+15.56945 3.47659 15.953124 8.4794036e+10 1074 0.15725 0.03052777
+35.50680 2.28629 82.970225 2.9001386e+11 12553 0.0850283 0.008925685
+54.95100 1.22178 198.72404 3.7120153e+11 20564 0.0751567 0.006973496
+82.70830 1.00001 450.19163 6.8828419e+11 70700 0.0551936 0.003760906
+early short scan, band search .6 to 1.4 nominal, free phases offsets
+Xu 0.2107s 12709Hz response 0.998331
+Xu 1.0507s 12824Hz response 1.00736
+Xu 5.0407s 12791Hz response 1.00477
+Panda 0.2107s 6191Hz response 0.99824
+Panda 1.0507s 6169Hz response 0.994692
+Panda 5.1107s 6158Hz response 0.992919
+Controls. Regular impulses at random offset. Visibility deficit at half period
+Xu 3.0899861e-05 at cap, delta 1.193501782e-10
+quarter turn 0.5 regular 0.70710678 Poisson 0.60653066
+quarter turn 1.0 regular 1 Poisson 0.36787944
+B=3r witness k 1 (Re,Im) -1.00000 1.00000
+B=3r witness k 2 (Re,Im) -2.00000 2.00000
+B=3r witness k 3 (Re,Im) -3.00000 3.00000
