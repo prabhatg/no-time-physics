@@ -1,0 +1,16 @@
+key,value,spread1,spread2,unit,reference
+zheng,-12.4,.7,2.5,1e-19/cm,https://doi.org/10.1038/s41467-023-40629-8
+zheng_pair,-11.9,2.6,0,1e-19/cm,same data Fig 3b
+zheng_ref,-10.9,0,0,1e-19/cm,same laboratory prediction
+bothwell,-9.8,2.3,0,1e-20/mm,https://arxiv.org/pdf/2109.12238#page=6
+cassini,2.1,2.3,0,1e-5 on gamma minus one,https://doi.org/10.1038/nature01997
+xu,12700,0,0,Hz,https://arxiv.org/pdf/1907.03054#page=2
+panda,38700,0,0,rad/s,Zenodo 15227841 Fig2 fit coefficient per ms
+GMe_solar,1.3271244e20,0,0,m3/s2,IAU 2015 nominal solar mass parameter
+AU,149597870700,0,0,m,IAU 2012 astronomical unit
+planck,5.391247e-44,0,0,s,2022 CODATA central calibration
+m,2.207e-25,0,0,kg,frozen Cs mass rounded
+g,9.8,0,0,m/s2,illustrative surface
+R,6.37e6,0,0,m,illustrative source radius
+h,6.62607015e-34,0,0,J s,SI
+c,299792458,0,0,m/s,SI

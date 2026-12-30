@@ -1,0 +1,27 @@
+clock echo, one-layer variance and independent two-layer blocks
+veto 6.94582924e-10 differential count variance 1.38916585e-09 min mean Ramsey ratio 0.499999999 maximally balanced echo ratio 1.5
+veto 0.01 differential count variance 0.0198 min mean Ramsey ratio 0.49 maximally balanced echo ratio 1.51
+veto 0.2 differential count variance 0.32 min mean Ramsey ratio 0.3 maximally balanced echo ratio 1.7
+read retention 1 mean 4/5 variance 4/25 cross covariance 4/25
+read retention 3/4 mean 4/5 variance 32/75 cross covariance 4/25
+read retention 1/2 mean 4/5 variance 24/25 cross covariance 4/25
+1m local scale fractional change 6.94582924e-10 far one-way excess s 4.63375849e-18 single-path timing sd s 4.99817333e-31
+veto 0.1 difference per edge iid minus accumulator 0.02456790123
+veto 0.01 difference per edge iid minus accumulator 0.0002040506071
+veto 0.001 difference per edge iid minus accumulator 2.004005006e-06
+veto 0.0001 difference per edge iid minus accumulator 2.00040005e-08
+veto 6.9458292e-10 difference per edge iid minus accumulator 9.648908773e-19
+copy tuned v 1 m/s k 8.048853e+20 lag 1.30089997e-14 s fwd deficit 1.72342501e-14 backward C 3.02741664e-12
+copy tuned v 300.0001 m/s k 2.414656e+23 lag 1.30089997e-14 s fwd deficit 1.72342501e-14 backward C 3.02741664e-12
+36 finite route reversals passed
+12 same-site delays below one residence passed
+3.9 micrometre light time 1.300899971e-14 s, one-site residence at 1m/s 1.61625519e-35 s
+pieces 1 D 1.32479441 C(20.0207) 3.02741664e-12
+pieces 5 D 0.264958882 C(20.0207) 0.00496837581
+pieces 7 D 0.189256344 C(20.0207) 0.0226172024
+pieces 133 D 0.00996086023 C(20.0207) 0.819202974
+Omega negative displacement -79986.5296 positive 79986.5296 rad/s
+fixed-site phase error bound 2.028088036e-17 rad, visibility deficit <= 2.05657054e-34
+direction disjointness 3857
+two translated streams exact enumerations 32
+at least one direction, 20 s contrast at most 1.76396912e-06, 20.0207 s 1.73994731e-06
