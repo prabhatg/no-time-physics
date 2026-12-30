@@ -129,6 +129,29 @@ theorem shiftedTail (n : ℕ) (hs : s<1) :
     (1-s)/2+((1+s)/2)*((∑ i ∈ range n,(1-s)*s^i)+s^n)=1 := by
   rw [ledger s n]
   ring
+-- Every real or imaginary component of a product of block preserving matrices stays block preserving.
+theorem blockProduct (E : ι → ℝ) (U V : ι → ι → ℝ)
+    (hu : ∀ i j, E i ≠ E j → U i j = 0)
+    (hv : ∀ i j, E i ≠ E j → V i j = 0)
+    (i j : ι) (h : E i ≠ E j) :
+    (∑ k ∈ S, U i k * V k j) = 0 := by
+  apply sum_eq_zero
+  intro k hk
+  by_cases ht : E i = E k
+  · rw [hv k j (by intro hkj; exact h (ht.trans hkj)), mul_zero]
+  · rw [hu i k ht, zero_mul]
+theorem marginalZero (h : a ≠ b) (H : a+x ≠ b+x → c=0) : c=0 := by
+  apply H
+  intro hh
+  exact h (add_right_cancel hh)
+theorem jointGain (h : a+b=1) : 4*a*b+(a-b)^2=1 := by
+  linear_combination (a+b+1)*h
+theorem populationBound (h : x^2+y^2 ≤ a*b) :
+    4*(x^2+y^2) ≤ (a+b)^2-(a-b)^2 := by linarith
+theorem withinSector (h : x^2+y^2+z^2=r^2) :
+    x^2+y^2 ≤ r^2 := by nlinarith
+theorem finiteGapCost (h : x>0) (n : ℕ) (hn : (n:ℝ)*x ≤ b) :
+    (n:ℝ) ≤ b/x := (le_div_iff₀ h).mpr hn
 end L499
 #print axioms L499.vertex
 #print axioms L499.shell
@@ -174,3 +197,9 @@ end L499
 #print axioms L499.plateau
 #print axioms L499.secondFlip
 #print axioms L499.shiftedTail
+#print axioms L499.blockProduct
+#print axioms L499.marginalZero
+#print axioms L499.jointGain
+#print axioms L499.populationBound
+#print axioms L499.withinSector
+#print axioms L499.finiteGapCost
