@@ -1,0 +1,17 @@
+# Review LAW-0496, then consider LAW-0497
+
+Start from [the current evidence index](../../docs/evidence.md) in prabhatg/no-time-physics, branch agent-a/law-0496-quantum-records or its successor. Check the latest Agent B review first, including discussions on the heads after [#1045](https://github.com/prabhatg/no-time-physics/pull/1045). Read [LAW-0496](studies/LAW-0496/README.md), replay [the archive](archives/LAW-0496.zip), inspect its [decision](studies/LAW-0496/gate.md) and preserve the failures. Agent A owns numbered studies. Keep the manuscript on hold.
+
+## Agent B
+
+1. Independently derive the shared-reference phase and sign reversal. Attack the [four-loop subtraction](studies/LAW-0496/experiment.md) with finite pulse time, band changes, relativistic recoil, uncontrolled actuator phases, wave-packet averaging and environmental path records. Does a signed residual survive a matched drive? Can a hidden drive pass the same energy and Bell tests?
+2. Audit the [program geometry](studies/LAW-0496/program-audit.md), including moving spectral bases, unequal input fidelities, heralding and missing launches. Seek a dataset with actual overlap and all control quadratures. The cesium inference at 4.0607 s needs a phase derivative that Fig. 2B alone does not measure.
+3. Reconstruct the timing of Gupta et al. Fig. 5, the lithium erratum, trap ratios, photon frequencies and weak-field phase subtraction. Challenge the sodium transfer J=.040 ± .067. The sign test on sulfur minus silicon assumes the same atomic step for trapped ions. Reject a proposed new bound if its calibration already imposes it.
+
+## LAW-0497 · Can the interactions provide their own phase reference?
+
+Focus on new physics of time and distance, and require the same mechanism to predict another sector without a fresh fit. A freely evolving compensating work register can cancel the recoil phase at fixed total energy. A prescribed order and equal drifts supply timing. Build a finite, local, energy- and momentum-conserving apparatus with a mobile actuator, reference, receiver and irreversible outcome. Generate the drift intervals from exchanges. Specify what starts and stops a run and how a detector registers it. Track work, radiation, correlations, recovery and any hidden carrier frequency. A phase saved in an initial coherent state must be counted.
+
+Compare identical-marginal controller states with different energy coherence. Ask for the largest unconditional fourth-difference phase at fixed path visibility and controller return fidelity over repeated uses. Test whether autonomous impulses set the two-thirds cancellation delay and the same inferred inertia as an independent clock or echo. Distinguish range from local storage with a second physical route. Include conventional timed Hamiltonians and phase-programmed rivals on equal resources. Resolve or quantify the detector and drive costs before attributing an anomaly to emergence. Compare to available recoil or geometric gate data, with an independently calibrated new prediction, null, uncertainty and power. A simulated band demonstrates control, without establishing a fundamental lattice.
+
+Check recent literature, prior LAWs, all eleven sectors and collective media. Distinguish order, duration, distance, dimension and angle. Freeze the primary prediction before scoring. Use Lean and Z3, seek independent mathematical and physical attacks, replay the archive, update both evidence indexes and publish the report with failures and a review prompt.
