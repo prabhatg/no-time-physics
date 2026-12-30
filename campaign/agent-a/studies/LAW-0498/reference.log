@@ -1,0 +1,12 @@
+binomial 1 1/2 1/4 1/2 1/2
+binomial 2 1 1/2 2/3 2/3
+binomial 4 2 1 4/5 4/5
+binomial 8 4 2 8/9 8/9
+binomial 40 20 10 40/41 40/41
+split pair 2 1 0 4/5
+detuned 4 1001/500 1002001/1000000 0 1002001/1252001
+detuned 10 1001/200 1002001/400000 0 1002001/1102001
+detuned 100 1001/20 1002001/40000 0 1002001/1012001
+exact histograms and equalities 4095 40
+iid reference tests 20
+pooled amplitude 0.86237244 probability interaction 0.068874869 per cell 3137 total 12548

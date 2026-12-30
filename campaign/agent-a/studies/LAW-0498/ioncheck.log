@@ -1,0 +1,18 @@
+Normal reference, two comparisons cutoff 2.63825727
+equal FI independent diff 3.010000 sd 0.697782 z 4.313667 p2 1.605688e-05
+equal FI maximum sd diff 3.010000 sd 0.930000 z 3.236559 p2 0.0012098016
+n1 vs 4 diff 1.370000 sd 0.630000 z 2.174603 p2 0.029659866
+descriptive n1 vs 3*n0 indep diff -1.710000 sd 1.098590 z -1.556541 p2 0.11957958
+FI ratio 2.275424, Allan minima ratio 1.611111
+n=0 F_a^Q 4 F_binary^ideal 3.344109866 F_T^Q(1.6) 1.44405356e+15 s^-2
+n=1 F_a^Q 12 F_binary^ideal 9.877095852 F_T^Q(1.6) 4.33216068e+15 s^-2
+Fig3a center minus plus [(0.9612518628912071, 0.5946348733233979, 0.65424739195231), (0.7868852459016393, 0.21758569299552907, 0.19076005961251863)]
+Mirrored means 0.624441 0.204173
+eps 0.00 r0>=0.608929 r1<=0.259470 gap 0.349459
+eps 0.04 r0>=0.516792 r1<=0.326922 gap 0.189870
+eps 0.08 r0>=0.444440 r1<=0.402007 gap 0.042433
+b0 0.00 r0 0.649612 r1(ideal) 0.210039 implied b1 0.049238
+b0 0.04 r0 0.634399 r1(ideal) 0.188379 implied b1 0.068924
+b0 0.08 r0 0.617804 r1(ideal) 0.166038 implied b1 0.088157
+eps 0.00 red max F_f lower bound 2.41884682e-06 Hz^-2
+eps 0.08 red max F_f lower bound 1.1906021e-06 Hz^-2

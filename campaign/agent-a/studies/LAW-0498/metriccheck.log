@@ -1,0 +1,19 @@
+exact Fock distributions 4095
+nbar 0 R 1 thermal A 1 A/R 1
+nbar 0.1 R 1.2 thermal A 0.83333333 A/R 0.69444444
+nbar 0.5 R 2 thermal A 0.5 A/R 0.25
+nbar 1 R 3 thermal A 0.33333333 A/R 0.11111111
+nbar 2 R 5 thermal A 0.2 A/R 0.04
+nbar 5 R 11 thermal A 0.090909091 A/R 0.0082644628
+nbar 10 R 21 thermal A 0.047619048 A/R 0.0022675737
+two-displacement echo checks at two cutoffs 168
+ring analyzer checks 225
+p q c mean-work variance-work F_X F_T Pplus(t=pi/4)
+1 1 0 0.5 1 0 0 0.5
+1 1 0.5 0.5 1 1 1 0.5
+1 1 1 0.5 1 4 4 0.5
+invisible parity offsets 3240 true odd energy 5/6 quadratic 1/2
+p=q=0.1 mc relativistic timing ratio 0.98048641
+p=q=0.5 mc relativistic timing ratio 0.6862915
+p=q=1 mc relativistic timing ratio 0.38196601
+p=q=2 mc relativistic timing ratio 0.15240295

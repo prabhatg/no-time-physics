@@ -1,0 +1,32 @@
+n   dn(-/+)   V   dV   pred-width   pred-freq   resid-width   Fphi   Fkin
+0.1290 hidden 0.8354 0.0139 0.7822 0.7683 +0.0532 0.3105 0.4914
+0.3997 hidden 0.7113 0.0338 0.7037 0.6859 +0.0076 0.2171 0.7029
+0.7008 0.083/0.087 0.6696 0.0288 0.6256 0.6046 +0.0441 0.1626 0.9382
+0.7659 0.136/0.137 0.6839 0.0298 0.6099 0.5884 +0.0740 0.1543 0.9890
+0.9338 0.176/0.170 0.5019 0.0318 0.5712 0.5484 -0.0692 0.1362 1.1202
+1.3372 0.245/0.223 0.4657 0.0219 0.4879 0.4631 -0.0222 0.1063 1.4353
+2.0447 0.594/0.574 0.4081 0.0333 0.3701 0.3443 +0.0380 0.0768 1.9881
+2.6555 0.961/0.785 0.2824 0.0219 0.2915 0.2666 -0.0091 0.0619 2.4652
+Fphi lower floors conditional on exact V, attenuation only, transfer
+n 0.1290 lower at V 0.35243, at V minus bar 0.31662
+n 0.3997 lower at V 0.15627, at V minus bar 0.12947
+n 0.7008 lower at V 0.12405, at V minus bar 0.10632
+n 0.7659 lower at V 0.13406, at V minus bar 0.11407
+n 0.9338 lower at V 0.05139, at V minus bar 0.04329
+n 1.3372 lower at V 0.04227, at V minus bar 0.03744
+n 2.0447 lower at V 0.03049, at V minus bar 0.02493
+n 2.6555 lower at V 0.01323, at V minus bar 0.01111
+max abs discrepancy closed vs spectral, depths 128/256 < 1e-8
+eta width 0.3125000 eta freq 0.3236510 width implies f=38.61504 kHz
+width RMS 0.04626 largest signed residual +0.07399 (row 4)
+freq RMS 0.05587 largest signed residual +0.09551 (row 4)
+ground RMS 0.30596 largest signed residual -0.54016 (row 8)
+pure_gaussian_from_total_dp RMS 0.41171 largest signed residual -0.68711 (row 8)
+width_95pct_contrast RMS 0.06308 largest signed residual +0.10449 (row 4)
+reference-only loss 0.000136
+row 1 V-range 0.8215 0.8493 width-pred-range 0.7638 0.8010
+row 5 V-range 0.4701 0.5337 width-pred-range 0.5344 0.6119
+row 8 V-range 0.2605 0.3043 width-pred-range 0.2146 0.4244
+3px coordinate stress max residual shift 0.00858
+n=1 Fock V 0.501258 Fphi 1.171875
+nbar=1 thermal V 0.556584 Fphi 0.130208 kinetic 1.171875
