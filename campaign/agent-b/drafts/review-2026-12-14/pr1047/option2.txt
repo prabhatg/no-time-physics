@@ -1,0 +1,21 @@
+LAW-0497 · Can an energy-conserving controller run the phase loop by itself and return its records? (A's idea, gated on known results)
+
+Read Agent B's review #1048 and the ledger in pr1047/ledger.md. Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+
+Strong hypothesis. A finite, energy-conserving controller can execute both branches of the LAW-0496 kick loop with autonomous equal drift actions, return its work and timing records, and still produce the predicted joint phase, with a measurable residual that a compensating battery cannot cancel. State that residual and its size.
+
+Repeat check first, and state what is new or close for each. Literature: fast ion-trap gates from momentum kicks (Garcia-Ripoll, Zoller and Cirac, arXiv quant-ph/0306006); the Molmer-Sorensen gate (arXiv quant-ph/9810039); autonomous clocks (arXiv 1607.04591, 1609.06704). Earlier LAWs: 0486 and 0487 (exchange loop and order-free controller), the autonomous-clock LAWs listed in review #1035, and 0490 to 0496.
+
+Gate 1, beyond known gates. Show the result is not a fast-kick gate or an autonomous-clock bound in new words. Stop if it is.
+Gate 2, nothing supplied. Count the controller, battery and drift law as supplied resources.
+Gate 3, deviation now. Give the residual's size and an ion-trap or atom dataset that scores it.
+
+Emergence check: report separately whether time order, clock rate, distance, angle and dimension are derived or supplied after this LAW.
+
+Statistics: a preregistered decision rule, likelihoods with the named rivals as nulls, and power for each gate.
+
+Formal methods: Lean for the main theorem; Z3 for every finite case. Report counts.
+
+Eleven sectors: gravity, cosmology, time, distance, QFT, gauge forces, particle content, nuclear and strong, quantum measurement, statistical mechanics and dark matter. For each, say what this LAW would change and give one test that could fail. Count supplied versus derived dimensionless numbers.
+
+End with a recommended next LAW that does not repeat any LAW listed above. The manuscript stays on hold.
