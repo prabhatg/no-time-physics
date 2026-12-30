@@ -57,10 +57,22 @@ theorem blockError (h₁ : 0 ≤ w) (h₂ : |x| ≤ 1) : |w*x| ≤ w := by
 theorem ratioBound (h₁ : 0 ≤ a-e) (h₂ : a-e ≤ x)
     (h₃ : y ≤ b+e) (h₄ : 0 ≤ y) : (a-e)*y ≤ x*(b+e) := by
   exact mul_le_mul h₂ h₃ h₄ (le_trans h₁ h₂)
-theorem twoBudget (h₁ : 0 < n) (h₂ : 0 < m)
+theorem twoBudget (h₁ : 0 < n)
     (h₃ : n*m=1) : m = 1/n := by
   apply (eq_div_iff (ne_of_gt h₁)).2
   rw [mul_comm, h₃]
+theorem sharedVariance :
+    p*(1-p)+(1-p)*(2-p) = 2*(1-p) := by ring
+theorem sharedGain :
+    (1-p+p*x)^2+(p*y)^2 - (1-2*p*(1-p)*(1-x)) =
+      p^2*(x^2+y^2-1) := by ring
+theorem sharedDenom :
+    (1+(1-p)*(1-x))^2+((1-p)*y)^2 - (1+2*(1-p)*(2-p)*(1-x)) =
+      (1-p)^2*(x^2+y^2-1) := by ring
+theorem twoGaps : (2+y-x)+(2+z-y)=4+z-x := by ring
+theorem repeated (h₁ : x=z) : (2+y-x)+(2+z-y)=4 := by linarith
+theorem independentFloor :
+    (1-p)^2 + p^2 ≥ 1/2 := by nlinarith [sq_nonneg (2*p-1)]
 end L493
 #print axioms L493.conserve
 #print axioms L493.advance
@@ -83,3 +95,9 @@ end L493
 #print axioms L493.blockError
 #print axioms L493.ratioBound
 #print axioms L493.twoBudget
+#print axioms L493.sharedVariance
+#print axioms L493.sharedGain
+#print axioms L493.sharedDenom
+#print axioms L493.twoGaps
+#print axioms L493.repeated
+#print axioms L493.independentFloor
