@@ -1,0 +1,42 @@
+Fig 3b: S F horiz_bar vert_bar x
+0.0000 0.9599 0.2880 0.0106 0.0000
+0.4869 0.9418 0.3497 0.0106 0.1783
+1.4331 0.8616 0.3429 0.0106 0.5247
+2.6400 0.7617 0.3703 0.0106 0.9666
+4.8960 0.6354 0.2126 0.0106 1.7926
+zero calibrated p 0.945333 max offset 18.2136 deg
+fair exploratory floor 0.639333 with white bg 0.641167 measured/f0 0.662566
+endpoint C fair, modulus, continuum, modulus
+0.452128 +0.255117i 0.519138
+0.237329 +0.425446i 0.487165
+model | F in order | rms last four
+fair background only 0.98350 0.97265 0.90743 0.81343 0.71559 0.05514
+continuum background only 0.98350 0.96844 0.87792 0.74730 0.61055 0.02124
+fair static 0.95900 0.94851 0.88547 0.79461 0.70004 0.03833
+continuum static 0.95900 0.94444 0.85695 0.73069 0.59851 0.02425
+fair spin 0.95900 0.94962 0.89208 0.80544 0.71030 0.04614
+continuum spin 0.95900 0.94537 0.86228 0.73869 0.60443 0.01939
+fair offset limit 0.95900 0.93041 0.84365 0.74655 0.66552 0.01992
+fair half step 0.95900 0.94414 0.85479 0.72572 0.58992 0.02923
+fair one step 0.95900 0.93802 0.81195 0.63021 0.44108 0.11993
+s=0.9 static 0.95900 0.94518 0.86214 0.74230 0.61685 0.01354
+continuum offset -9 deg 0.95900 0.95738 0.88805 0.76889 0.63172 0.01589
+continuum offset +9 deg 0.95900 0.93162 0.82670 0.69438 0.56828 0.05089
+constant low, incoherent white mixture: rms last four
+0.95900 0.19585
+0.48633 0.33402
+endpoint one-at-a-time changes from fair static
+S +0.005509 -0.005026
+tau +0.005254 -0.004813
+low 0.9520 change -0.004443
+low 0.9660 change +0.004443
+residual S 0.10 inferred p 0.94594 change +0.000290
+residual S 0.25 inferred p 0.94912 change +0.001804
+k 0.9740 offset limit endpoint 0.667458
+k 0.9780 offset limit endpoint 0.665521
+k 0.9820 offset limit endpoint 0.663729
+origin solving last point 0.325268
+other 3 predictions 0.94586 0.86695 0.75328
+contrast multiplier at endpoint only 0.697536
+design x 4.532360 S 12.378646 continuum 0.215454 zcrit 2.241403 power 0.993315
+series 512/1024, Simpson 4096/8192 vs closed: abs errors < 1e-8

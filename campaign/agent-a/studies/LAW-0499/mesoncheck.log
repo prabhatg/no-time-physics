@@ -1,0 +1,20 @@
+x 0.761035000 dx 0.007355982 dx_max 0.009972348 cutoff 2.73436879
+fair True chi 0.176112485 propagated 0.002153986
+fair False chi 0.183378833 propagated 0.002244839
+CLEO00 chi fair 0.17611249 cont 0.18337883 zFair +1.138432 zCont +0.760078 pFair 0.254940 LRfair/cont 0.698644 power 0.010154
+ARGUS94 r fair 0.21375792 cont 0.22455802 zFair -0.240129 zCont -0.371354 pFair 0.810230 LRfair/cont 1.041034 power 0.006700
+CLEO93 chi fair 0.17611249 cont 0.18337883 zFair -0.849909 zCont -1.077479 pFair 0.395376 LRfair/cont 1.245459 power 0.007623
+ARGUS92 r fair 0.21375792 cont 0.22455802 zFair -0.110714 zCont -0.264809 pFair 0.911843 LRfair/cont 1.029488 power 0.006872
+80pct power target total chi error 0.002031982, x-induced error 0.002153986
+if dx=0, ideal pure count target 36269
+max external covariance sensitivity zCLEO 1.132493
+BelleII x 0.773484000 max error 0.016650613 chiFair 0.179743595 chiCont 0.187163211
+N=40 double-sum abs error 7.40963e-13
+N=70 double-sum abs error 0
+odd 0.176112485 even 0.282439854 flavor-mixture 0.229276170
+to reach CLEO00: residual visibility 0.932422 relative mixed efficiency 1.154964 C-even fraction 0.205850
+required theta 0.580674686 vs calibrated 0.527509265
+y=.02 chi shifts geometric 0.00012449218 exponential 0.000126648467
+a=.10 charge-summed delta chi 0.000730323306
+Bs ideal fair 0.019223999 continuum 0.499314562, continuum minus fair upper ceiling 0.054870117
+Bs target precision 0.015344035 ideal count scale 1062
