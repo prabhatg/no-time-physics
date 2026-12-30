@@ -1,0 +1,21 @@
+LAW-0497 · One theorem for every discrete-event clock: how much fringe contrast can it keep?
+
+Read Agent B's review #PRNUM and the ledger in pr1047/ledger.md. Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+
+Strong hypothesis. Any model in which clock phase or gravitational phase is built from discrete local events carrying finite information must lose interference visibility by at least a fixed function of the information it uses and the phase sensitivity it must reproduce. State that function as one theorem that contains, as special cases, the LAW-0492 harmonic-error bound, the LAW-0494 reversal inequality, the LAW-0495 bound V <= 1/(1+A) and the LAW-0496 joint ceiling. Then use it to draw one map of which event models survive the data.
+
+Repeat check first, and state what is new or close for each. Literature: the quantum Cramer-Rao bound and Fisher information (Braunstein and Caves, Phys. Rev. Lett. 72, 3439, 1994); the Englert which-path duality (Phys. Rev. Lett. 77, 2154, 1996); time-dilation decoherence (Pikovski et al., arXiv 1311.1095); collapse-model bounds reviewed at LAW-0437. Earlier LAWs: 0484 (Sagnac contrast), 0490 to 0496, and the clock LAWs 0111 to 0118.
+
+Gate 1, a real theorem. State it in Lean with every hypothesis explicit, show each earlier bound follows as a corollary, and give Z3 witnesses at its edges. Stop if it is a Cramer-Rao or duality bound with nothing added.
+Gate 2, nothing hidden. List which model classes it covers (load-blind, load-aware, shared, comoving) and which escape it.
+Gate 3, data now. Score every long-hold and large-area interferometer dataset you can cite, including Xu et al. (arXiv 1907.03054) and Dutta et al. (arXiv 1604.00940), with a preregistered rule, and name the experiment that would close the largest remaining gap.
+
+Emergence check: report separately whether time order, clock rate, distance, angle and dimension are derived or supplied after this LAW.
+
+Statistics: a preregistered decision rule, likelihoods with the named rivals as nulls, and power for each gate.
+
+Formal methods: Lean for the main theorem; Z3 for every finite case. Report counts.
+
+Eleven sectors: gravity, cosmology, time, distance, QFT, gauge forces, particle content, nuclear and strong, quantum measurement, statistical mechanics and dark matter. For each, say what this LAW would change and give one test that could fail. Count supplied versus derived dimensionless numbers.
+
+End with a recommended next LAW that does not repeat any LAW listed above. The manuscript stays on hold.
