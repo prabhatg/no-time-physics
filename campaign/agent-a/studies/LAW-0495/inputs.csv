@@ -1,0 +1,22 @@
+id,value,err,err2,unit,source
+c,299792458,,,m/s,SI
+e,1.602176634e-19,,,C,SI
+h,6.62607015e-34,,,J s,SI
+alphaInv,137.035999177,,,dimensionless,CODATA 2022
+electron,510998.95069,,,eV,CODATA 2022
+muon,105658375.5,,,eV,CODATA 2022
+track,1.61,.04,,fW,Asner 1408.5362 p4 longest segment of Fig 2
+reference,1.74,,,fW,Asner p4 perpendicular free space comparator
+beam,91,,,GeV,hep-ex/0410026 Table 20 fill 5128
+bend,3026,,,m,hep-ex/0410026 Eq 3
+rf,3.666,,,GV,JACoW MPPH123 sec 5 record
+band,.0006,,,fraction,0905.4346 recast
+boost,29.327,.004,,ratio,Noordmans 1412.3257
+muR,7,,,m,rounded ring scale for sensitivity
+mu0,2.1969803,.0000022,,us,MuLan 1010.0991
+plus,2.1966,.0020,,us,Noordmans Table I
+minus,2.1948,.0010,,us,Noordmans Table I
+mass,-1.4e-7,4.4e-7,,1-dmc2/E,Rainville Nature 438 (2005)
+baseline,731221.95,.09,,m,ICARUS 1208.2629 p15
+rotation,2.2,,,ns,ICARUS Sagnac
+lead,.10,.67,2.39,ns,ICARUS tofc minus tofnu

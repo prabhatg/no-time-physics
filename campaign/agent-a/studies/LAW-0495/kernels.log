@@ -1,0 +1,22 @@
+track +3 errors b 1.6569844e+11/s width 6.03505982e-12 s short fraction of lag <= 0.005261003662 long fraction >= 0.9947389963
+conditional tune band b 1.76430296e+10/s width 5.66796078e-11 s short fraction of lag <= 0.005294588936 long fraction >= 0.9947054111
+retained 1 us tail weight 1.281822242e-15
+b 1.656984405e+11 ratio to Lienard 1.000000007 R-1 1.549258597e-16
+b 1.764302962e+10 ratio to Lienard 1.000000657 R-1 4.065093785e-05
+b 100000 ratio to Lienard 203.5287116 R-1 3.807392797e-17
+bTc 1e-05 w 0.00486490171 relative power 1 normalized shift 4.86490171e-13
+bTc 1e-05 w 1 relative power 1 normalized shift 2.36672686e-15
+bTc 0.1 w 0.00486490171 relative power 0.99009901 normalized shift 4.81673437e-05
+bTc 0.1 w 1 relative power 0.999999763 normalized shift 2.3667263e-07
+bTc 1 w 0.00486490171 relative power 0.5 normalized shift 0.00243245085
+bTc 1 w 1 relative power 0.999976333 normalized shift 2.36667085e-05
+bTc 10 w 0.00486490171 relative power 0.0099009901 normalized shift 0.00481673437
+bTc 10 w 1 relative power 0.997638861 normalized shift 0.00236113869
+dissipative integral 1.57079633 recovered weight 1
+dissipative integral 0.267035376 recovered weight 0.17
+dissipative integral 0.00157079633 recovered weight 0.001
+box check b 1 radial -3.898171833e-17 fractional loss 1.519574364e-33
+box check b 1.4142136 radial 0.05776523986 fractional loss 0.04706916585
+L/(qTc) 0.1 H/(2A) short 0.095162582 box 0.05 mixed 2.3661513e-06
+L/(qTc) 1 H/(2A) short 0.63212056 box 0.5 mixed 2.3609792e-05
+L/(qTc) 4 H/(2A) short 0.98168436 box 1 mixed 9.3753909e-05

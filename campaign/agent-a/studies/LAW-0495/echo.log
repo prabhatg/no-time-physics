@@ -1,0 +1,28 @@
+L=1 unit eta 0.1 abrupt H_A H_B delta 0.03496477864 0.03493429827 3.048036786e-05
+ramp .05 steps 100 H_A 0.035171319515 H_B 0.035173852308 diff -2.5327923921e-06
+ramp .05 steps 200 H_A 0.035171362396 H_B 0.035173895183 diff -2.5327877433e-06
+ramp .05 steps 400 H_A 0.035171373116 H_B 0.035173905902 diff -2.5327865811e-06
+ramp .05 steps 800 H_A 0.035171375796 H_B 0.035173908582 diff -2.5327862905e-06
+L=1 unit eta 0.6 abrupt H_A H_B delta 1.379730758 1.378499414 0.001231344039
+ramp .05 steps 100 H_A 1.3857523893 H_B 1.3860189015 diff -0.00026651219478
+ramp .05 steps 200 H_A 1.3857542385 H_B 1.3860207442 diff -0.00026650572843
+ramp .05 steps 400 H_A 1.3857547007 H_B 1.3860212048 diff -0.00026650411182
+ramp .05 steps 800 H_A 1.3857548163 H_B 1.38602132 diff -0.00026650370767
+coasting electron reference T_C 1.288088666e-21 tail weight 1.281822242e-15
+eta 0.001 |beta| 0.000999999667 half-leg mismatch m 0.149896254 time difference s -3.077723883e-31 radar equivalent m -4.61339204e-23 phase rad -2.389372691e-10 rest energy diff eV -1.572713675e-19
+eta 0.01 |beta| 0.00999966668 half-leg mismatch m 1.49898727 time difference s -3.079393226e-29 radar equivalent m -4.61589432e-21 phase rad -2.390668675e-08 rest energy diff eV -1.573566707e-17
+eta 0.1 |beta| 0.0996679946 half-leg mismatch m 15.0146181 time difference s -3.246581801e-27 radar equivalent m -4.86650369e-19 phase rad -2.520464534e-06 rest energy diff eV -1.658999893e-15
+eta 0.6 |beta| 0.537049567 half-leg mismatch m 95.4319711 time difference s -3.4161038e-25 radar equivalent m -5.12061077e-17 phase rad -0.0002652071933 rest energy diff eV -1.745625457e-13
+time scale 0.2 lag units, delta H -2.470482196e-05
+time scale 0.5 lag units, delta H -0.0001334822477
+time scale 1 lag units, delta H -2.532786291e-06
+time scale 2 lag units, delta H 0.001146752187
+time scale 5 lag units, delta H 0.0009845344832
+time scale 10 lag units, delta H 8.202528541e-05
+analytic scale 0.2 H delta -2.4704821955e-05 two-pole phase -2.4584635424e-05 rad
+analytic scale 0.5 H delta -0.00013348224769 two-pole phase -0.00013283286968 rad
+analytic scale 1 H delta -2.5327861937e-06 two-pole phase -2.5204644378e-06 rad
+analytic scale 2 H delta 0.0011467521844 two-pole phase 0.0011411733478 rad
+analytic scale 5 H delta 0.0009845344673 two-pole phase 0.00097974480389 rad
+analytic scale 10 H delta 8.2025280087e-05 two-pole phase 8.1626235161e-05 rad
+phase zero bracketed near 1.003077716 for eta=.1 and .05 ramp
