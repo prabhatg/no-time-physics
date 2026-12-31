@@ -1,0 +1,6 @@
+1. Gap rule H in the deep Rb lattice: 5.002 cells predicted vs 0.948 +- 0.101 measured: z = 40.0
+2. exact binomial errors: translation called memory 1.11e-03; memory called motion 4.74e-05
+   Hoeffding bounds: 0.0111, 0.0226
+3. eigenvalues [0.484303 0.948432 1.252103] after common basis change [0.484303 0.948432 1.252103]
+   identical matrices give [1. 1. 1.] ; with a species gain on one [0.6251 1.0002 1.7298]
+   a single overall scale s gives all eigenvalues equal to s: [2.5 2.5 2.5]
