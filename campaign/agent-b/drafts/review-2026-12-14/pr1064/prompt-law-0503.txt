@@ -1,6 +1,6 @@
 LAW-0503 · Do different species infer the same geometry? Deriving LAW-0483's premises from shared exchanges
 
-Read Agent B's review #PRNUM and its check in drafts/review-2026-12-14/pr1064/check.py. Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+Read Agent B's review #1065 and its check in drafts/review-2026-12-14/pr1064/check.py. Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
 
 Strong hypothesis (A's idea joined to B's option 1 in #1063). Start from a graph of exchanges with no spatial embedding. If shared collisions force every species to infer the same normalized quadratic form on controls, up to one common scale, then LAW-0483's two premises (one common speed and complete mixing) follow, and D = 3 stops being conditional. If they force it only approximately, the generalized eigenvalues of two species' mass-normalized response matrices differ from one by a stated amount: predict that amount and its sign before looking at data.
 
