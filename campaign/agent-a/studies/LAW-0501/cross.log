@@ -1,0 +1,29 @@
+example assignments [(-1, -1), (-1, 1), (1, 1), (1, -1)]
+cell and paired differences ranks 8 4
+nullity (G,B,Y transport,S transport), remaining after each independent measurement
+0 8 8 4
+1 9 9 3
+2 10 10 2
+3 11 11 1
+4 12 12 0
+single uncalibrated extra tap rank and columns 9 13
+300 hidden linear-drift recovery and exact alias cases
+quadratic drift aliases in first four channels [21.0, -16.0, -4.0, 8.0]
+supplement critical 2.7729213
+old air-fiber z -0.73770 p 0.460694 abs_endpoint 2.14148 design90 2.47323
+fixed net -103.68 logLvs0 -14319.041
+fixed net 103.68 logLvs0 -14569.812
+old fiber loop z -0.40000 p 0.689157 abs_endpoint 1.58646 design90 2.02724
+fixed net -103.68 logLvs0 -21416.141
+fixed net 103.68 logLvs0 -21582.029
+new loop z 0.56250 p 0.573775 abs_endpoint 0.53367 design90 0.64872
+fixed net -103.68 logLvs0 -210316.500
+fixed net 103.68 logLvs0 -209587.500
+Sagnac equivalent area rate m2/s (one-way half of loop) 63892.943
+differential phase stored delay per day ps 8.957952
+prospective cut 2.807034
+0 17 blocks, power 0.905925
+1 21 blocks, power 0.912918
+2 51 blocks, power 0.901276
+2.5 no finite blocks
+loss of one configuration matrix rank 6
