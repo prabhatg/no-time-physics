@@ -28,7 +28,7 @@ theorem tag : (a-(b-d))-(a-b)=d := by ring
 theorem pathBlind : (a-(b-d))-(a-(b-d))=0 := by ring
 theorem dwell : (a+d)+(b-d)=a+b := by ring
 theorem calScale (hv : v≠0) (hx : x≠0) : x*a/(x*v)=a/v := by
-  field_simp
+  field_simp <;> ring
 -- Local mixing and sensitivity in the two-channel block.
 theorem secular (h : s^2=(a-b)^2+4*g^2) :
     ((a+b-s)/2-a)*((a+b-s)/2-b)=g^2 := by linear_combination h/4
