@@ -46,8 +46,8 @@ theorem besselPair (i j a b : ℝ) (h : i < j) (z : 0 < a) (w : 0 < b) :
     positivity
   linarith
 
-def K (a p c : ℝ) := a*c/6+p*(1/4+c/12)
-def L (a p c d : ℝ) := -a*(c/45+d/30)-p*(1/48+29*c/720+d/20)
+noncomputable def K (a p c : ℝ) := a*c/6+p*(1/4+c/12)
+noncomputable def L (a p c d : ℝ) := -a*(c/45+d/30)-p*(1/48+29*c/720+d/20)
 theorem low (a p c d : ℝ) :
     L a p c d + K a p c/3 =
     a*((c-d)/30)+p*((1-c)/16+(c-d)/20) := by
@@ -98,6 +98,26 @@ theorem running (n : ℕ) (h : 2 ≤ n) :
     4*(n:ℝ)*0.0009368 > 0.005933 := by
   have t : (2:ℝ) ≤ n := by exact_mod_cast h
   linarith
+theorem axisWeight (c : ℝ) (h : c < 1) : 0 < (3-c)/24 := by linarith
+
+theorem selective (c t p : ℝ) (hc : c < 1) (ht : c < t) :
+    p/4 + ((3-c)/24)*c < p/4 + ((3-c)/24)*t := by
+  linarith [mul_lt_mul_of_pos_left ht (axisWeight c hc)]
+
+theorem selectedSpeed (B E v : ℝ) (hb : 0 < B) (he : B < E) (hv : E*v^2=B) :
+    v < 1 := by
+  by_contra! h
+  have t : 1 ≤ v^2 := by nlinarith
+  have p : 0 < E := by linarith
+  nlinarith
+
+theorem bias (x : ℝ) (n : ℕ) :
+    Real.exp x ^n * Real.exp (-x) ^n = 1 := by
+  rw [← mul_pow, ← Real.exp_add, add_neg_cancel, Real.exp_zero, one_pow]
+
+theorem axisSum (w f : ℝ) (h : 0 < w) (a : f < 1) :
+    w*f < w := by nlinarith
+
 end L505
 
 #print axioms L505.cutNegative
@@ -120,3 +140,8 @@ end L505
 #print axioms L505.heavyScale
 #print axioms L505.tastes
 #print axioms L505.running
+#print axioms L505.axisWeight
+#print axioms L505.selective
+#print axioms L505.selectedSpeed
+#print axioms L505.bias
+#print axioms L505.axisSum
