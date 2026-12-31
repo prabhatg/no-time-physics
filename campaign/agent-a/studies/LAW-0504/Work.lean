@@ -79,6 +79,21 @@ theorem lowering (x p q : ℝ) (h : p^2-q^2=2*x-1) (hp : 0 < p) (hq : 0 < q)
 theorem threshold (m v E : ℝ) (h : E^2*(1-v^2)>m^2) :
     E^2-m^2 > E^2*v^2 := by linarith
 
+theorem moment (u : ℝ) :
+    (3/8+u*(1/2))*(2-1/2-1/2)+(1/2)*(2*(3/8)-2*(1/2)^2)=(1+u)/2 := by ring
+
+theorem integratedFloor (D u : ℝ) (h : 0 ≤ u)
+    (bound : (1+u)/2 ≤ 512*D) : 1/1024 ≤ D := by linarith
+
+theorem noDilution (D v Z : ℝ) (gap : 1/1024 ≤ D)
+    (coupling : Z ≤ 11) (sub : v ≤ 1) (rel : v*D=Z*(1-v^2)) :
+    v < 24999/25000 := by
+  by_contra! a
+  have t : 0 ≤ 1-v^2 := by nlinarith
+  have b : 0 ≤ (11-Z)*(1-v^2) := mul_nonneg (by linarith) t
+  have c : 0 ≤ v*(D-1/1024) := mul_nonneg (by linarith) (by linarith)
+  nlinarith [sq_nonneg (v-24999/25000)]
+
 end L504
 
 #print axioms L504.dual
@@ -98,3 +113,6 @@ end L504
 #print axioms L504.dimer
 #print axioms L504.lowering
 #print axioms L504.threshold
+#print axioms L504.moment
+#print axioms L504.integratedFloor
+#print axioms L504.noDilution
