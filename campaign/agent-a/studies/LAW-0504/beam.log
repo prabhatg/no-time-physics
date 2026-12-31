@@ -1,0 +1,13 @@
+HUSIR area=4.5114 duty=0.0819 load_W=85.995 efficiency=0.605885747 load_per_m2=19.0617103 RF_per_m2=31.4608991 cycles=17199000 cap=5.56104816e-11
+ratios load_avg=3.42771898e+11 RF_avg=5.65736856e+11 load_in_pulse=4.18524906e+12 allowance=1.05830687 avg_after_allowance=3.23887057e+11
+HUSIR per_pulse_J=1.7199 quanta_per_sec=1.23602676e+25 absorbed_P_over_c=2.86848444e-07 load_W_allowed=2.50881127e-10 load_W_allowed_finite=2.65509221e-10
+HUSIR evasions required_area=1.54638114e+12 min_states=1.29554823e+12 min_freq=8.03416231e+12 min_energy_factor=6998.44794 cancel_fraction=0.999857111 max_pair_count_fraction=0.00130691908
+instrument stress larger_area_1km2=1546381.14 thousandfold_power_cut=342771898 compound=267.790545
+controls zero=0 dilute_over_cap=0.01 measured_RF_ratio_to_load=1.65047619 max_SE_W_normal_design=22.7544724
+Blossom-illustrative area=4.4472 duty=0.000604 load_W=0.995996 efficiency=0.72803532 load_per_m2=0.223960245 RF_per_m2=0.307622774 cycles=9730 cap=4.10063223e-11
+ratios load_avg=5.4616028e+09 RF_avg=7.50183768e+09 load_in_pulse=9.04238873e+12 allowance=1.0641453 avg_after_allowance=5.13238444e+09
+Blossom horizontal_efficiency=0.709286676 typical_max_duty=0.000604 max_duty_for_P=1.10590247e-13
+Fermi control bins=16 number_integral=0.333007812 mean=0.749266862
+Fermi control bins=256 number_integral=0.333332062 mean=0.749997139
+Fermi control bins=4096 number_integral=0.333333328 mean=0.749999989
+Fermi control bins=8192 number_integral=0.333333332 mean=0.749999997
