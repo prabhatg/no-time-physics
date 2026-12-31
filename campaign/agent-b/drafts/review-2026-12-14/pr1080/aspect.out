@@ -1,0 +1,7 @@
+barriers 50.0 to 400.0 V; a_true -0.10687 ; check no loss -> -0.10687
+max proton energy 752.2 eV
+loss flat                        : fitted a -0.10687, shift -0.00000
+loss 1/sqrt(T)                   : fitted a -0.09927, shift +0.00760
+loss proportional to T           : fitted a -0.12189, shift -0.01502
+loss linear to zero at endpoint  : fitted a -0.09327, shift +0.01360
+observed aSPECT minus PERKEO-implied a: -0.10402 - (-0.10687) = +0.00285, aSPECT error 0.00082
