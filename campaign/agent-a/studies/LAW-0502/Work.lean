@@ -90,6 +90,12 @@ theorem twoCharges : (q*a-q*b)+(q*b-q*c)+(q*c-q*a)=0 := by ring
 theorem noPhase (ha : a=0) : q*a=0 := by simp [ha]
 theorem priorHalf : ((4:ℝ)/3)^2 ≠ 2 := by norm_num
 theorem populationGap : (1:ℝ)/3≠1/2 := by norm_num
+theorem tagCancel : (x+2*a*y+a^2*z) - 2*a*(y+a*z) + a^2*z=x := by ring
+theorem uniqueAxis (h : a*d-b*c ≠ 0)
+    (h1 : a*x+b*y=0) (h2 : c*x+d*y=0) : x=0 ∧ y=0 := by
+  have hx : (a*d-b*c)*x=0 := by linear_combination d*h1 - b*h2
+  have hy : (a*d-b*c)*y=0 := by linear_combination a*h2 - c*h1
+  exact ⟨(mul_eq_zero.mp hx).resolve_left h, (mul_eq_zero.mp hy).resolve_left h⟩
 end L502
 
 #print axioms L502.relative
@@ -140,3 +146,5 @@ end L502
 #print axioms L502.noPhase
 #print axioms L502.priorHalf
 #print axioms L502.populationGap
+#print axioms L502.tagCancel
+#print axioms L502.uniqueAxis
