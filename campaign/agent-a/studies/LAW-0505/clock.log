@@ -1,0 +1,9 @@
+open 2 x periodic 4, t=1/2. Normalized one-slice transfer T / t^(2N)
+N  m  dim  negative  min-square  abs(T)_full,full  tr(T^4) matched determinant
+1 0.00 4 2 0.381966 0.8944272 9
+1 0.25 4 2 0.4017093 0.8582596 22.81640625
+2 0.00 36 16 0.05159005 0.6486543 177
+2 0.25 36 16 0.05694126 0.6118792 695.1352692
+3 0.00 400 200 0.001785303 0.3999564 5409
+3 0.25 400 200 0.002076016 0.3643254 28034.41289
+6/6 determinant comparisons within 1e-10 relative; squared transfer identical to positive rival.

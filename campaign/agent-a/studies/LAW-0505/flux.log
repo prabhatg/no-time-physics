@@ -1,0 +1,16 @@
+L    m=0 lower coefficient   m=.3 lower coefficient per squared plaquette defect
+4 8.128842e-06 1.233254e-05
+6 5.172955e-06 6.857989e-06
+8 4.736655e-06 5.367692e-06
+10 4.374538e-06 5.506291e-06
+12 4.463648e-06 5.464305e-06
+16 4.338598e-06 5.430745e-06
+32 4.307558e-06 5.394863e-06
+64 4.313051e-06 5.388573e-06
+L=4 log det per flavor. m, AP, one link pi loss, random loss, conservative lower bound for random
+0.00 88.72283911 0.57536414 122.71327277 0.025482206
+0.01 88.72923895 0.57528638 118.91593512 0.025540679
+0.30 94.35700045 0.51187927 76.63993093 0.037656861
+2.00 229.34521206 0.04983237 5.71559055 0.082410295
+48 random challenges, 12 link kicks, four planar decompositions and four flat twist competitors passed
+maximal-cut reflection lower bounds checked 96
