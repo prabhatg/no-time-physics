@@ -1,0 +1,61 @@
+pair sum M=1 unsat
+plane order M=2 unsat
+pair sum M=2 unsat
+plane order M=4 unsat
+pair sum M=3 unsat
+plane order M=6 unsat
+pair sum M=4 unsat
+plane order M=8 unsat
+pair sum M=5 unsat
+plane order M=10 unsat
+pair sum M=6 unsat
+plane order M=12 sat
+pair sum M=7 unsat
+plane order M=14 unsat
+pair sum M=8 unsat
+plane order M=16 unsat
+pair sum M=9 unsat
+plane order M=18 unsat
+pair sum M=10 unsat
+plane order M=20 unsat
+pair sum M=11 unsat
+plane order M=22 unsat
+pair sum M=12 unsat
+plane order M=24 sat
+pair sum M=13 unsat
+plane order M=26 unsat
+pair sum M=14 unsat
+plane order M=28 unsat
+pair sum M=15 unsat
+plane order M=30 unsat
+pair sum M=16 unsat
+plane order M=32 unsat
+residue 0 unsat
+residue 1 unsat
+residue 2 unsat
+residue 3 unsat
+residue 4 unsat
+residue 5 unsat
+unit flux block 1 sat
+unit flux block 2 unsat
+unit flux block 3 unsat
+unit flux block 4 unsat
+unit flux block 5 unsat
+unit flux block 6 unsat
+unit flux block 7 unsat
+unit flux block 8 unsat
+unit flux block 9 unsat
+spin 3/2 allowed sat
+gain rescales sat
+positive scalar bracket unsat
+diagonal contact unsat
+dark pair unsat
+commuting pencil unsat
+signed traces unsat
+rational witness sat
+visible shear unsat
+blind quadrupole sat
+envelope unsat
+lower modes projected unsat
+0502 cutoff unsat
+{'sat': 7, 'unsat': 53}
