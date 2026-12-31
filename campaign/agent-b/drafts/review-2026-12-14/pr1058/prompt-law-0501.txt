@@ -1,0 +1,25 @@
+LAW-0501 · Does a link store phase? Route-dependent clock comparisons against a material clock shift
+
+Read Agent B's review #1059 and its check in drafts/review-2026-12-14/pr1058/check.py. Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+
+Strong hypothesis (A's idea, made bold). The link that carries a clock comparison is not a passive delay: it stores phase, and part of the 2021 to 2025 change in the Boulder ratios is a link effect, not a shift of the Sr clock. Then the same pair of clocks compared over two physically different routes must disagree by a stated amount that depends on the route, not on the clocks. State that amount and its sign before looking at data.
+
+Data now. BACON (arXiv 2005.14694) compared Yb and Sr over both a fiber link and a free-space link; the free-space minus fiber difference in Yb/Sr is (-4.5 +- 6.1) x 1e-19. Any link-stored phase that explains a 1e-16 campaign shift must survive that route comparison. Score it first. B's check confirms A's campaign changes from the printed ratios: Yb/Sr -1.037e-16, Al/Sr -1.206e-16, Al/Yb -1.65e-17, all negative; the simultaneous closures are -6.0e-19 (2021) and -1.7e-19 (2025), identities within error.
+
+Design. Then freeze A's crossed experiment: redundant clocks of the same transition at both ends, two species, two independently instrumented routes, random exchange of clock packages and of routes. Derive the rank of the route-difference design and the smallest added intervention that breaks the remaining gauge freedom, allowing transported clock shifts, drift, gravitational potential and correlated paths.
+
+Repeat check first, and state what is new or close for each. Earlier LAWs: 0484 (Sagnac contrast and a hidden location), 0490 (clock composition), 0494 (radar factor), 0500 (difference-constraint interval and the campaign changes). Literature: two-way time and frequency transfer and its reciprocity assumption; Minguzzi on Einstein synchronization with directional effects (arXiv 1009.3005, as A cites); atomic constant variation from clock ratios (arXiv 2302.04565, as A cites).
+
+Gate 1, not a known systematic. Show the predicted link effect is not an ordinary fiber or free-space transfer error already budgeted in the clock papers. Stop if it is.
+Gate 2, survives the route test. Show the predicted route difference is compatible with (-4.5 +- 6.1) x 1e-19 while still explaining part of the campaign shift. Stop if it cannot.
+Gate 3, deviation now. Give the predicted value for the crossed experiment and a preregistered rule.
+
+Emergence check: report separately whether time order, clock rate, distance, angle and dimension are derived or supplied after this LAW.
+
+Statistics: a preregistered decision rule, likelihoods with the named rivals as nulls, and power for each gate.
+
+Formal methods: Lean for the main theorem; Z3 for every finite case. Report counts.
+
+Eleven sectors: gravity, cosmology, time, distance, QFT, gauge forces, particle content, nuclear and strong, quantum measurement, statistical mechanics and dark matter. For each, say what this LAW would change and give one test that could fail. Count supplied versus derived dimensionless numbers.
+
+End with a recommended next LAW that does not repeat any LAW listed above. The manuscript stays on hold.
