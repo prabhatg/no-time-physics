@@ -1,0 +1,65 @@
+cyclic translation 3 0 -1 unsat
+cyclic translation 3 0 +1 unsat
+cyclic translation 3 1 -1 unsat
+cyclic translation 3 1 +1 unsat
+cyclic translation 3 2 -1 unsat
+cyclic translation 3 2 +1 unsat
+unwrap impossible 3 unsat
+cyclic translation 5 0 -1 unsat
+cyclic translation 5 0 +1 unsat
+cyclic translation 5 1 -1 unsat
+cyclic translation 5 1 +1 unsat
+cyclic translation 5 2 -1 unsat
+cyclic translation 5 2 +1 unsat
+cyclic translation 5 3 -1 unsat
+cyclic translation 5 3 +1 unsat
+cyclic translation 5 4 -1 unsat
+cyclic translation 5 4 +1 unsat
+unwrap impossible 5 unsat
+cyclic translation 9 0 -1 unsat
+cyclic translation 9 0 +1 unsat
+cyclic translation 9 1 -1 unsat
+cyclic translation 9 1 +1 unsat
+cyclic translation 9 2 -1 unsat
+cyclic translation 9 2 +1 unsat
+cyclic translation 9 3 -1 unsat
+cyclic translation 9 3 +1 unsat
+cyclic translation 9 4 -1 unsat
+cyclic translation 9 4 +1 unsat
+cyclic translation 9 5 -1 unsat
+cyclic translation 9 5 +1 unsat
+cyclic translation 9 6 -1 unsat
+cyclic translation 9 6 +1 unsat
+cyclic translation 9 7 -1 unsat
+cyclic translation 9 7 +1 unsat
+cyclic translation 9 8 -1 unsat
+cyclic translation 9 8 +1 unsat
+unwrap impossible 9 unsat
+reindex unsat
+telescoping unsat
+support recoil unsat
+boost unsat
+internal phase unsat
+position and support sat
+response aliases sat
+reference separates unsat
+rescaled length sat
+relative action unsat
+universal lock unsat
+gap-only change unsat
+dimer 2g times 2 = 1 sat
+dimer 2g times 2 = 4 sat
+dimer 2g times 2 = 16 sat
+Gram unsat
+spectral cross unsat
+trace curvature unsat
+tag contamination sat
+invisible internal sector sat
+sharp response unsat
+fractional average sat
+nonzero miss unsat
+0501 control unsat
+unique rigid direction unsat
+tag cancellation unsat
+sliding ambiguity sat
+{'sat': 10, 'unsat': 54}

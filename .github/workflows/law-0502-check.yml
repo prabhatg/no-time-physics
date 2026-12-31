@@ -1,0 +1,39 @@
+name: LAW-0502 relative displacement
+on:
+  push:
+    branches: ['agent-a/law-0502-relative-displacement']
+    paths: ['campaign/agent-a/studies/LAW-0502/**', '.github/workflows/law-0502-check.yml', 'campaign/agent-a/archives/LAW-0502.zip']
+permissions:
+  contents: read
+jobs:
+  proof:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /campaign/agent-a/archives/LAW-0502.*
+            /campaign/agent-a/studies/LAW-0502/
+      - name: Check Lean and replay the archive when present
+        run: |
+          set -euo pipefail
+          d="$GITHUB_WORKSPACE/campaign/agent-a/studies/LAW-0502"
+          apt_sources=(-o Dir::Etc::sourcelist=/etc/apt/sources.list.d/ubuntu.sources -o Dir::Etc::sourceparts=-)
+          sudo apt-get "${apt_sources[@]}" update -qq
+          sudo apt-get "${apt_sources[@]}" install -y elan libz3-4 python3-numpy
+          git clone --depth=1 --branch v4.19.0 https://github.com/leanprover-community/mathlib4.git /tmp/m502
+          cd /tmp/m502
+          lake exe cache get
+          lake env lean "$d/Work.lean" | tee /tmp/bridge.log
+          test "$(grep -c "^'L502" /tmp/bridge.log)" -eq 50
+          ! grep -q sorryAx /tmp/bridge.log || exit 1
+          if ! test -f "$d/verify.sh"; then exit 0; fi
+          cd "$d/../../archives"
+          sha256sum -c LAW-0502.sha256
+          unzip -q LAW-0502.zip -d /tmp/archive
+          cd /tmp/archive/LAW-0502
+          diff -qr "$d" .
+          PATH=/usr/bin:/bin bash verify.sh --skip-lean

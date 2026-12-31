@@ -1,0 +1,30 @@
+Fermion pump displacements, d=532 nm, recoil in 174Yb units
+working critical 2.865260
+cRM20 nm 500.080 +/- 37.240  residual(unit)/sd -0.857  sd90(ZERO v ONE) 0.24115
+slide nm 500.080 +/- 21.280  residual(unit)/sd -1.500  sd90(ZERO v ONE) 0.24115
+Fig3a position/d after 1..5 cycles, per-cycle from origin at 5
+forward 0.870 1.976 3.115 3.462 4.759  endpoint/5 0.9518
+reverse -1.186 -1.913 -2.862 -3.968 -5.075  endpoint/5 -1.0150
+modified 0.870 1.976 2.893 3.684 4.190  endpoint/5 0.8379
+zero -0.237 -0.269 -0.237 -0.490 -0.079  endpoint/5 -0.0158
+Fig4a time scan (2 cycles), Fig4b temperature scan (5 cycles)
+4a 0.5106 0.5585 0.7926 0.7739 0.9654 0.9840 0.9335 0.9867 1.0213
+4b 0.9707 0.8878 0.6610 0.6293 0.3707 0.4220 0.4146
+author Dmin, pitchH/d, pitchH (nm), implied kinetic/gap ratio
+1.60 1.594948 848.512 2.54386
+2.40 1.302270 692.807 1.69591
+Fig4 exploratory endpoints, conditional fixed readouts. H uses modeled gaps.
+60ms raw 1.02128 +/- 0.10106 z1 0.2105 z0 10.1053 zH -5.6763
+zero conditional logL1/L_alt 51.0360 sd90 0.24115
+gap conditional logL1/L_alt 16.0882 sd90 0.14347
+33nK raw 0.97073 +/- 0.07561 z1 -0.3871 z0 12.8387 zH -4.3849
+zero conditional logL1/L_alt 82.3413 sd90 0.24115
+gap conditional logL1/L_alt 9.5386 sd90 0.07289
+Landau-Zener 6ms rescaled 0.92718 ms, compensation factor 5.5005
+Gap H=4.0701754
+Vs Vl  min(6,9,13) max(9) pitchH/d, min(equal mass), +/-10pct grid extrema
+20 30 3.4469397 3.4469246 3.4469246 17.1806785 1.0866525 3.3804261 2.6260860 4.3939445
+0 40 11.6263539 11.6263537 11.6263537 11.6263537 0.5916772 11.5374101 10.9574604 12.2593757
+30 30 1.6917579 1.6918033 1.6918033 20.4745300 1.5510708 1.6412297 1.1637661 2.4125041
+25 30 2.4328791 2.4328683 2.4328683 18.8650817 1.2934429 2.3731718 1.7518202 3.2897294
+gap grid refinement 16/64 and cutoff 9/13 agree at 1e-8
