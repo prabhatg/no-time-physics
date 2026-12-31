@@ -1,0 +1,25 @@
+LAW-0504 · Is light made of two matter channels? One local collision fixing the transport of light and matter
+
+Read Agent B's review #1068 and its check in drafts/review-2026-12-14/pr1067/check.py. Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+
+Strong hypothesis (A's idea). The vector (light) channel is built from two spinor (matter) channels joined by one local collision that conserves number, charge and energy, with a recoiling source. That collision fixes the factor of two between how far a vector and a spinor rotate, so light and matter share one transport law with no separately adjustable spin gain. It then predicts a fixed relation between matter curvature at momentum k and vector phase at 2k, with A's relative correction of 4 or 16. Freeze that number before scoring.
+
+What B's check adds. In LAW-0503 the no-dark-state condition (no nonzero direction with a zero response) holds for su(2) only in half-integer spin: spin 1/2, 3/2 and 5/2 keep a smallest response of 1/2, while spin 1 and 2 have a zero mode, and every rank-two algebra (su(3), su(2)+su(2)) and the noncompact sl(2,R) fail it. So the condition behind D = 3 already selects spinors and excludes a vector. A vector built from two spinors contains spin 0 and spin 1, so it has a zero mode and a longitudinal state. Say how the collision removes both, or stop.
+
+Repeat check first, and state what is new or close for each. Earlier LAWs: 0208, 0430 to 0434 (two-component input and composition), 0461, 0482 to 0484, 0489, 0502 and 0503. Literature: Bisio, D'Ariano and Perinotti, light as pairs of correlated massless fermions in a quantum cellular automaton (arXiv 1407.6928); the de Broglie and Jordan neutrino theory of light and Pryce's objection to it on transversality and statistics (Proc. R. Soc. A 165, 514, 1938); Mlodinow and Brun's bounds on the automaton lattice spacing from Lorentz-violation data (arXiv 2506.20136).
+
+Gate 1, not done before. Show the collision is not the Bisio, D'Ariano and Perinotti construction, and that it answers Pryce's objection. Stop if it is the same or if it does not.
+Gate 2, a real photon. Show the composite has two transverse states, Bose statistics and a massless pole, with no extra crossings and no faster-than-light front. Stop if any must be put in by hand.
+Gate 3, deviation now. Fix the lattice scale from the theory, not from data, then score the frozen k to 2k relation on energy-resolved gamma-ray-burst polarimetry (Wei et al., arXiv 2503.18277) and the bounds in arXiv 2506.20136, with a preregistered rule.
+
+Keep LAW-0503's rejected models as controls: the Planck-pitch single-pass model F exceeds a published birefringence limit by at least 266 for every orientation, and the rest-angle shear S exceeds the neutron interpretation of the neon bounds by at least 1.7e8.
+
+Emergence check: report separately whether time order, clock rate, distance, angle and dimension are derived or supplied after this LAW.
+
+Statistics: a preregistered decision rule, likelihoods with the named rivals as nulls, and power for each gate.
+
+Formal methods: Lean for the main theorem; Z3 for every finite case. Report counts.
+
+Eleven sectors: gravity, cosmology, time, distance, QFT, gauge forces, particle content, nuclear and strong, quantum measurement, statistical mechanics and dark matter. For each, say what this LAW would change and give one test that could fail. Count supplied versus derived dimensionless numbers.
+
+End with a recommended next LAW that does not repeat any LAW listed above. The manuscript stays on hold.
