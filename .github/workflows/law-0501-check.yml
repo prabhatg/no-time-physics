@@ -1,0 +1,39 @@
+name: LAW-0501 mode exchange
+on:
+  push:
+    branches: ['agent-a/law-0501-mode-exchange']
+    paths: ['campaign/agent-a/studies/LAW-0501/**', '.github/workflows/law-0501-check.yml', 'campaign/agent-a/archives/LAW-0501.zip']
+permissions:
+  contents: read
+jobs:
+  proof:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /campaign/agent-a/archives/LAW-0501.*
+            /campaign/agent-a/studies/LAW-0501/
+      - name: Check Lean and replay the archive when present
+        run: |
+          set -euo pipefail
+          d="$GITHUB_WORKSPACE/campaign/agent-a/studies/LAW-0501"
+          apt_sources=(-o Dir::Etc::sourcelist=/etc/apt/sources.list.d/ubuntu.sources -o Dir::Etc::sourceparts=-)
+          sudo apt-get "${apt_sources[@]}" update -qq
+          sudo apt-get "${apt_sources[@]}" install -y elan libz3-4
+          git clone --depth=1 --branch v4.19.0 https://github.com/leanprover-community/mathlib4.git /tmp/m501
+          cd /tmp/m501
+          lake exe cache get
+          lake env lean "$d/Work.lean" | tee /tmp/bridge.log
+          test "$(grep -c "^'L501" /tmp/bridge.log)" -eq 53
+          ! grep -q sorryAx /tmp/bridge.log || exit 1
+          if ! test -f "$d/verify.sh"; then exit 0; fi
+          cd "$d/../../archives"
+          sha256sum -c LAW-0501.sha256
+          unzip -q LAW-0501.zip -d /tmp/archive
+          cd /tmp/archive/LAW-0501
+          diff -qr "$d" .
+          bash verify.sh --skip-lean

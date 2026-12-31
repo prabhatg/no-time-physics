@@ -1,0 +1,22 @@
+Units 1e-18, old and later vs Bodine axis, change log 78.980978 -24.703718 -103.684696
+date air air_bar air_minus_old air_minus_later paired paired_bar
+Feb28 80.135 6.405 1.154 104.839 -2.059 4.508
+Mar01 71.486 2.703 -7.494 96.190 -1.395 1.495
+Mar05 85.533 3.920 6.552 110.237 -3.293 2.349
+Mar06 70.000 1.579 -8.981 94.704 0.835 0.987
+Mar09 83.400 2.933 4.419 108.104 -0.446 1.993
+Apr03 76.579 2.368 -2.402 101.283 -1.015 1.210
+air approx inverse variance mean, se, Q5 74.54640 1.04147 28.03601
+paired approx inverse variance mean, se, Q5 -0.48162 0.61551 3.90356
+air minimum under pixel shifts minus later 92.598
+paired: z -0.737705 p 0.460694 cutoff 2.393980 CI -1.910328 1.010328
+90% threshold 2.242074 power at 2 0.811843 and at 103.68 1.000000
+log L(-103.68)/L(0) -14319.041118
+log L(+103.68)/L(0) -14569.812416
+target fractional upper envelope 0.0184252
+uncertainty giving 90% at target 28.208166
+old and later loopback |z| 1.333333 0.562500
+one way delay ps/day, vacuum-equivalent mm/day, 698nm cycles/day 8.957952 2.6855264 3845.0038589
+two way nonreciprocal ps/day 17.9159040
+ranks plain/5, independent local/5, local with new free bias/6 [4, 5, 5]
+matched swap witness in 1e-20 [-5184, -5184, 5184, 5184]
