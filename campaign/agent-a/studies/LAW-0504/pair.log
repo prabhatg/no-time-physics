@@ -1,0 +1,19 @@
+Equal split. M, r, pair speed, one spinor speed, error ratio
+2 0.05 0.999861094 0.999444167 4.00150
+2 0.1 0.999444167 0.997773342 4.00598
+12 0.05 1.000000298 1.000004624 15.51925
+12 0.1 1.000004624 1.000064617 13.97417
+200 arbitrary-direction phase tests under 1e-11
+L, total K index, collinear count, local fraction, shell count delta=.01, shell fraction
+32 8 9 0.0002746582 9 0.0002746582
+64 16 17 6.4849854e-05 45 0.00017166138
+128 32 33 1.5735626e-05 349 0.00016641617
+256 64 65 3.8743019e-06 2861 0.00017052889
+512 128 129 9.611249e-07 22221 0.00016555935
+continuum shell fraction 0.00016608717
+Mode retention at t=pi/(2 delta): delta, largest transverse relative k/K, carrier cycles, A, B
+0.01 0.1428286 25 0.00000 0.25000
+0.0001 0.01414355 2500 0.00000 0.25000
+1e-06 0.001414215 250000 0.00000 0.25000
+57 equal-Schmidt ladder ratios verified including saturation
+Tuned bound pair kinetic 10/3, interaction -7/3, total 1: 729 rational form checks
