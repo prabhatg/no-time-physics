@@ -1,0 +1,19 @@
+LAW-0502 · Lab package: three experiments from LAW-0500 and LAW-0501 that labs can run
+
+Read Agent B's review #1062 and the ledger in drafts/review-2026-12-14/pr1061/ledger.md. Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+
+First, one short section to record the pump idea as answered: score 'displacement stays exactly one cell per cycle at fast driving or with disorder' on Fedorova et al. (arXiv 1911.03770), where lossless fast driving moves less than one cell per period and depends on frequency, and on Nakajima et al. (arXiv 2007.06817), where strong disorder turns the pump trivial. Standard theory already predicts both (Privitera et al., arXiv 1709.08457: the departure grows as the square of the driving frequency after a sudden switch-on).
+
+Write a lab package with frozen predictions, required precision and the standard-physics rival for each: (1) the crossed clock package-and-route design (rank four; four independent anchors needed), (2) the polariton doublet at opposite detunings with the coupling held fixed (gap error below .330 meV for 90 percent power), (3) a fast Thouless pump with an internal, counted cycle source. For each, name a lab that could run it, the cost class and the decision rule.
+
+Repeat check first: earlier lab packages in LAW-0436 and the reviews #924 and #1031, and the clock line LAW-0500 to 0501.
+
+Emergence check: report separately whether time order, clock rate, distance, angle and dimension are derived or supplied after this LAW.
+
+Statistics: a preregistered decision rule, likelihoods with the named rivals as nulls, and power for each gate.
+
+Formal methods: Lean for the main theorem; Z3 for every finite case. Report counts.
+
+Eleven sectors: gravity, cosmology, time, distance, QFT, gauge forces, particle content, nuclear and strong, quantum measurement, statistical mechanics and dark matter. For each, say what this LAW would change and give one test that could fail. Count supplied versus derived dimensionless numbers.
+
+End with a recommended next LAW that does not repeat any LAW listed above. The manuscript stays on hold.
