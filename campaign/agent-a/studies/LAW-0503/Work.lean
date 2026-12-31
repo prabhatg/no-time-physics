@@ -90,14 +90,8 @@ theorem echoScale (hp : p≠0) (hq : q≠0) (hr : r≠0) :
 theorem scalarMetric (ha : a^2=b^2) (hb : c^2=d^2) (hc : (a+c)^2=(b+d)^2) :
     a*c=b*d := by nlinarith
 theorem travel (hp : p>0) (hr : r>0) : (p/r)*(r/p)=1 := by field_simp
-theorem centralizer (ha : a≠0) : b*a-a*b=0 := by ring
-theorem silent (ha : a≠0) : b*a-a*b=0 ∧ a*(b/a)-b=0 := by
-  constructor
-  · ring
-  · field_simp
-    <;> ring
-theorem suBracket : (x*y-y*x)+(y*z-z*y)+(z*x-x*z)=0 := by ring
-theorem innerTriple : (x*y-z*a)*b+(z*b)*a=x*y*b := by ring
+theorem commutingKernel (ha : a≠0) : b*a-a*b=0 ∧ (b≠0 ∨ a≠0) := by
+  exact ⟨by ring, Or.inr ha⟩
 theorem crossSkew : x*(b*z-c*y)+y*(c*x-a*z)+z*(a*y-b*x)=0 := by ring
 theorem crossNorm : (b*z-c*y)^2+(c*x-a*z)^2+(a*y-b*x)^2 =
     (a^2+b^2+c^2)*(x^2+y^2+z^2)-(a*x+b*y+c*z)^2 := by ring
@@ -117,6 +111,40 @@ theorem singleUnit (N K : ℕ) (hN : N>0) (h : N^2 + K = 1) :
   have : N ≤ 1 := by nlinarith
   simp [show N=1 by omega] at h
   exact ⟨by omega,by omega⟩
+theorem traceShape (ht : x+y+z=0) :
+    (x-y)^2+4*(a^2+b^2+c^2) =
+    2*(x^2+y^2+z^2+2*(a^2+b^2+c^2))-3*z^2 := by
+  have hz : z= -x-y := by linarith
+  rw [hz]
+  ring
+theorem visible (hr : 4*z^2 ≤ s^2) (ht : x+y+z=0)
+    (hn : 2*(x^2+y^2+z^2+2*(a^2+b^2+c^2))=s^2) :
+    s^2 ≤ 4*((x-y)^2+4*(a^2+b^2+c^2)) := by
+  rw [traceShape a b c x y z ht,hn]
+  linarith
+theorem bracketCost (ha : a≠0) (hb : b≠0) (hc : c≠0)
+    (hp : p=b*c/a) (hq : q=c*a/b) (hr : r=a*b/c) :
+    p*q=c^2 ∧ q*r=a^2 ∧ r*p=b^2 := by
+  rw [hp,hq,hr]
+  refine ⟨?_,?_,?_⟩ <;> field_simp <;> ring
+theorem singletLeak :
+    ((x-a)^2+(y-b)^2+(z-c)^2) = x^2+y^2+z^2+(a^2+b^2+c^2)-2*(x*a+y*b+z*c) := by ring
+theorem matched (h1 : (x-a)^2+(y-b)^2+(z-c)^2=0) :
+    x=a ∧ y=b ∧ z=c := by
+  have hx : (x-a)^2=0 := by nlinarith [sq_nonneg (y-b),sq_nonneg (z-c)]
+  have hy : (y-b)^2=0 := by nlinarith [sq_nonneg (z-c)]
+  have hz : (z-c)^2=0 := by linarith
+  exact ⟨sub_eq_zero.mp (sq_eq_zero_iff.mp hx),sub_eq_zero.mp (sq_eq_zero_iff.mp hy),sub_eq_zero.mp (sq_eq_zero_iff.mp hz)⟩
+theorem oneOrder (h : a^2+b^2=1) :
+    (a*x)^2+(b*x+y)^2+z^2=x^2+y^2+z^2+2*b*x*y := by
+  linear_combination x^2*h
+theorem twoOrder (h : a^2+b^2=1) :
+    (a*x)^2+y^2+z^2=x^2+y^2+z^2-b^2*x^2 := by
+  linear_combination x^2*h
+theorem tripleAxis (h : x^2+y^2+z^2=1) :
+    3*(x^2*y^2+y^2*z^2+z^2*x^2) ≤ 1 := by
+  have hh : (x^2+y^2+z^2)^2=1 := by rw [h]; norm_num
+  nlinarith [sq_nonneg (x^2-y^2), sq_nonneg (y^2-z^2), sq_nonneg (z^2-x^2)]
 end L503
 #print axioms L503.evenGap
 #print axioms L503.wordBound
@@ -138,12 +166,17 @@ end L503
 #print axioms L503.echoScale
 #print axioms L503.scalarMetric
 #print axioms L503.travel
-#print axioms L503.centralizer
-#print axioms L503.silent
-#print axioms L503.suBracket
-#print axioms L503.innerTriple
+#print axioms L503.commutingKernel
 #print axioms L503.crossSkew
 #print axioms L503.crossNorm
 #print axioms L503.noKernelPlane
 #print axioms L503.weightSum
 #print axioms L503.singleUnit
+#print axioms L503.traceShape
+#print axioms L503.visible
+#print axioms L503.bracketCost
+#print axioms L503.singletLeak
+#print axioms L503.matched
+#print axioms L503.oneOrder
+#print axioms L503.twoOrder
+#print axioms L503.tripleAxis
