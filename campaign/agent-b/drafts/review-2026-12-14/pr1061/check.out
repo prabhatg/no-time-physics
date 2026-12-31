@@ -1,0 +1,8 @@
+1. Route test: a stable old-fiber error explaining the change predicts -103.68 vs measured -0.45 +- 0.61 (1e-18): z = 169
+2. detuning 0.0: gap 1.000000 x splitting, lower-branch photon fraction 0.500000
+2. detuning 1.0: gap 1.414214 x splitting, lower-branch photon fraction 0.146447
+   half-transfer rule: gap 4/3 = 1.333333, fraction (1-1/sqrt3)/2 = 0.211325
+3. squared-splitting identity, recovered detuning: 0.37 true 0.37 ; with coupling changed by 5% between settings: 0.1535
+4. photon fraction 0.5: coherent mass 1.9998 mC, additive mass 5000.5 mC
+4. photon fraction 0.3: coherent mass 3.3326 mC, additive mass 7000.3 mC
+5. Rice-Mele pump: cells moved per full cycle (Chern number) = +1.000000; frozen Hamiltonian (no cycle) moves 0 by construction of a stationary state
