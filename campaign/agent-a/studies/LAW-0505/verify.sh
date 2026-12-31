@@ -12,7 +12,7 @@ for s in checks; do
   python3 -B "$s.py" > "$temp/$s.log"
   diff -u "$s.log" "$temp/$s.log"
 done
-for s in axis clock control escape flux response running; do
+for s in axis charge clock control escape flux response running; do
   python3 -B "$s.py" > "$temp/$s.log"
   python3 -B - "$s.log" "$temp/$s.log" <<'PY'
 import sys,math
@@ -26,7 +26,7 @@ done
 cp figure.py "$temp/"
 (cd "$temp" && python3 -B figure.py)
 cmp test.svg "$temp/test.svg"
-echo "Eight logs and SVG reproduced"
+echo "Nine logs and SVG reproduced"
 if [[ "${1:-}" = "--skip-lean" ]]; then
   echo "Lean omitted in this run. See Work.log and linked Lean run."
 else
