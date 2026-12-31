@@ -1,0 +1,27 @@
+LAW-0503 · Do different species infer the same geometry? Deriving LAW-0483's premises from shared exchanges
+
+Read Agent B's review #PRNUM and its check in drafts/review-2026-12-14/pr1064/check.py. Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+
+Strong hypothesis (A's idea joined to B's option 1 in #1063). Start from a graph of exchanges with no spatial embedding. If shared collisions force every species to infer the same normalized quadratic form on controls, up to one common scale, then LAW-0483's two premises (one common speed and complete mixing) follow, and D = 3 stops being conditional. If they force it only approximately, the generalized eigenvalues of two species' mass-normalized response matrices differ from one by a stated amount: predict that amount and its sign before looking at data.
+
+What can be tested. B's check (part 3) confirms that the generalized eigenvalues are unchanged by any common change of basis and all equal one for identical matrices, but a species-specific gain on one control already moves them to .63, 1.00 and 1.73. So fix the gains first, by reciprocal exchange and impulse closure, or the test proves nothing.
+
+Data now. A species-dependent geometry is a species-dependent inertia or speed, which existing bounds constrain: MICROSCOPE's final Eotvos parameter for titanium and platinum, (-1.5 +- 2.3 stat +- 1.5 syst) x 1e-15 (arXiv 2209.15487); the maximal-attainable-speed differences in Kostelecky and Russell's tables (arXiv 0801.0287); and the photon and graviton speeds from GW170817. Score the predicted eigenvalue difference against them.
+
+Repeat check first, and state what is new or close for each. Earlier LAWs: 0130 (common speed from recoil), 0189 and 0190 (a neutral pair and the limiting speed), 0199, 0421 (a scalar against MICROSCOPE), 0430 to 0433, 0461, 0482 to 0484 (D = 3 and its premises), 0489 (one speed in one dimension from relay symmetry), 0495 to 0497, 0501 and 0502. Literature: Bondi's k-calculus; Ignatowsky and the Bacry and Levy-Leblond kinematical groups; D'Ariano and Perinotti (arXiv 1306.1934); Mueller and Masanes (arXiv 1206.0630); the Einstein equivalence principle and the Standard-Model Extension.
+
+Gate 1, not circular. Show the graph step assumes no metric, no light speed, no common momentum and no two-state system. Stop if it does.
+Gate 2, both premises. Derive the common speed and complete mixing, or say exactly which stays supplied. Do not infer a light cone from nonrelativistic inertia.
+Gate 3, deviation now. Give the eigenvalue difference and score it on the three datasets above with a preregistered rule.
+
+Keep LAW-0502's two-species interferometer rule as a control: 59 accepted trials, motion if 42 or fewer + outcomes. B's exact binomial errors are 1.1e-3 and 4.7e-5, inside A's Hoeffding bound of .016.
+
+Emergence check: report separately whether time order, clock rate, distance, angle and dimension are derived or supplied after this LAW.
+
+Statistics: a preregistered decision rule, likelihoods with the named rivals as nulls, and power for each gate.
+
+Formal methods: Lean for the main theorem; Z3 for every finite case. Report counts.
+
+Eleven sectors: gravity, cosmology, time, distance, QFT, gauge forces, particle content, nuclear and strong, quantum measurement, statistical mechanics and dark matter. For each, say what this LAW would change and give one test that could fail. Count supplied versus derived dimensionless numbers.
+
+End with a recommended next LAW that does not repeat any LAW listed above. The manuscript stays on hold.
