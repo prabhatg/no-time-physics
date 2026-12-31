@@ -1,0 +1,27 @@
+F rms GeV^-1 3.99667486e-21 peak 7.8815491e-21
+Table IV box rms 1.2028755e-26 ratio 332260.07 enlarged 1.4865951 normal design ratio 223504.08
+group I 27
+singular values 1.604289e+07 9399317 4888488 4310280 3549390 2817132 1764387
+lower modes False min peak/limit 339556.3 gain cap 2.945019e-06 LOO 270150.5
+normal design max statistic lower 665530.4 crit 3.31212 amplitude for 90pct 6.902268e-06
+excise rows 15,26 274982.5
+singular values 3361605 2994968 1544114 1069039 851697.9 491191.2 400178.2
+lower modes True min peak/limit 77014.34 gain cap 1.29846e-05 LOO 44408.53
+normal design max statistic lower 150948.1 crit 3.31212 amplitude for 90pct 3.043211e-05
+excise rows 15,26 65766.83
+group II 36
+singular values 17457.96 12750.86 9262.808 6584.656 5202.634 2437.184 1596.459
+lower modes False min peak/limit 266.0766 gain cap 0.003758317 LOO 161.7836
+normal design max statistic lower 521.5101 crit 3.39176 amplitude for 90pct 0.008961121
+worst two removals 134.8706
+singular values 6152.712 3838.228 2236.218 1235.463 1018.301 568.327 457.0689
+lower modes True min peak/limit 76.17815 gain cap 0.01312712 LOO 52.91937
+normal design max statistic lower 149.3092 crit 3.39176 amplitude for 90pct 0.03129958
+worst two removals 35.73482
+critical 3.19695 min P 0.003504575
+TV min flat False lower modes False 25.46989 LOO 16.86488
+TV min flat False lower modes True 4.223609 LOO 3.406759
+TV min flat True lower modes False 25.82635 LOO 17.12845
+TV min flat True lower modes True 4.298253 LOO 3.459397
+P lower fractions 0.0070273 0.0055288 0.011106 0.010426 0.10529 0.009044 0.0086667 0.0046046 0.01377 0.050805 0.018067 0.0047243 0.006147 0.0036046 0.2184 0.0073061 0.0036652 0.0058849 0.0045864 0.0035046 0.030149 0.0045455 0.0055076 0.0041667 0.0075698 0.0097879 0.037255 0.14109 0.028588 0.0089091 0.089206 0.042526 0.025909 0.0075879 0.0072304 0.034806
+2020 marginal box rms 2.3542665e-25 ratio 16976.306
