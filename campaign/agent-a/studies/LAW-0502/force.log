@@ -1,0 +1,32 @@
+mass kg 2.20694695e-25 q/g 4.32855127e-29 cycles/g/shift -0.0141430943 cutoff 2.772921
+n 4 total nonzero 10
+ acceleration/phase cycles 0.4725/-0.0114 0.9390/-0.0367 1.4055/-0.0975 1.8780/-0.1127 2.3445/-0.1190 2.8170/-0.1367 3.2835/-0.1342 3.7560/-0.1962 4.2225/-0.2278 4.6890/-0.2405
+ predict -0.0565724 fit -0.0513827 fixed-origin -0.0509747 fit/predict 0.908266
+ RMS cycles no response 0.071040 mechanical 0.017485 fitted 0.016027
+ ±1 pixel conservative slope [-0.0549709,-0.0479684]
+ nominal separation and implied separation um 0.866000 0.786558
+ prospective slope SE for 10 percent relative error 0.0013953 cycles/g
+n 12 total nonzero 6
+ acceleration/phase cycles 0.4725/-0.0975 0.9390/-0.1557 1.4055/-0.2380 1.8780/-0.2975 2.3445/-0.3747 2.8170/-0.4620
+ predict -0.1697171 fit -0.1547301 fixed-origin -0.1629462 fit/predict 0.911694
+ RMS cycles no response 0.124124 mechanical 0.014056 fitted 0.007317
+ ±1 pixel conservative slope [-0.1660798,-0.1441239]
+ nominal separation and implied separation um 2.598000 2.368581
+ prospective slope SE for 10 percent relative error 0.0041859 cycles/g
+n 20 total nonzero 8
+ acceleration/phase cycles 0.2273/-0.0532 0.4725/-0.1316 0.7057/-0.1924 0.9390/-0.2392 1.1722/-0.2975 1.4055/-0.3975 1.6447/-0.4038 1.8780/-0.5101
+ predict -0.2828619 fit -0.2649597 fixed-origin -0.2638077 fit/predict 0.936710
+ RMS cycles no response 0.143683 mechanical 0.019100 fitted 0.016487
+ ±1 pixel conservative slope [-0.2892695,-0.2427777]
+ nominal separation and implied separation um 4.330000 4.055956
+ prospective slope SE for 10 percent relative error 0.0069765 cycles/g
+calibrate at 4 shifts only
+12 observed ratio 3.01132 predicts slope -0.1541482 fit minus forecast -0.0005819
+20 observed ratio 5.15659 predicts slope -0.2569137 fit minus forecast -0.0080460
+one relative cell first return g 35.352943, frequency E*/h 8006.788308 Hz
+shared grid slope 4 -0.0778100
+shared grid slope 12 -0.1456797
+shared grid slope 20 -0.2762254
+ideal first complete phase turn g 4 17.67647
+ideal first complete phase turn g 12 5.89216
+ideal first complete phase turn g 20 3.53529
