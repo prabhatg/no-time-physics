@@ -145,6 +145,55 @@ theorem tripleAxis (h : x^2+y^2+z^2=1) :
     3*(x^2*y^2+y^2*z^2+z^2*x^2) ≤ 1 := by
   have hh : (x^2+y^2+z^2)^2=1 := by rw [h]; norm_num
   nlinarith [sq_nonneg (x^2-y^2), sq_nonneg (y^2-z^2), sq_nonneg (z^2-x^2)]
+theorem modCube (j : ℤ) : 6 ∣ j^3-j := by
+  have hh : ∀ x : ZMod 6, x^3-x=0 := by decide
+  apply (ZMod.intCast_zmod_eq_zero_iff_dvd (j^3-j) 6).mp
+  push_cast
+  exact hh _
+theorem prefixEven (j : ℤ) : 2 ∣ j-j^2 := by
+  have hh : ∀ x : ZMod 2, x-x^2=0 := by decide
+  apply (ZMod.intCast_zmod_eq_zero_iff_dvd (j-j^2) 2).mp
+  push_cast
+  exact hh _
+def parityScore (j : ℤ) (s : State) := (j-1)*s.x*s.y
+def triples (j : ℤ) : List Move → ℤ
+  | [] => 0
+  | .x q :: w => triples j w + q*(score w).y*(j-(score w).y)
+  | .y q :: w => triples j w + q*(score w).x*(j-(score w).x)
+  | .z _ :: w => triples j w
+theorem tripleParity (j : ℤ) (w : List Move) :
+    ∃ t : ℤ, triples j w - parityScore j (score w) = 2*t := by
+  induction w with
+  | nil => exact ⟨0, by simp [triples, parityScore,score]⟩
+  | cons a w ih =>
+    obtain ⟨t,ht⟩ := ih
+    change ∃ u : ℤ, triples j (a::w) - parityScore j (add a (score w)) = 2*u
+    unfold parityScore at ht
+    cases a with
+    | x q =>
+      obtain ⟨p,hp⟩ := prefixEven (score w).y
+      refine ⟨t+q*p,?_⟩
+      simp only [triples, parityScore, add]
+      linear_combination ht + q*hp
+    | y q =>
+      obtain ⟨p,hp⟩ := prefixEven (score w).x
+      refine ⟨t+q*p,?_⟩
+      simp only [triples, parityScore, add]
+      linear_combination ht + q*hp
+    | z q => exact ⟨t,ht⟩
+theorem twelve (j : ℤ) (w : List Move)
+    (hx : (score w).x=j) (hy : (score w).y=j)
+    (cancel : j^3=3*triples j w) : 12 ∣ 2*j := by
+  obtain ⟨t,ht⟩ := tripleParity j w
+  unfold parityScore at ht
+  rw [hx,hy] at ht
+  obtain ⟨p,hp⟩ := prefixEven j
+  obtain ⟨v,hv⟩ := modCube j
+  refine ⟨t-j*p-v,?_⟩
+  linear_combination 6*ht - 6*j*hp - 2*hv + 2*cancel
+theorem realized : triples 6 (List.flatten (List.replicate 4
+    [Move.x 1,.y 1,.z 1,.z 1,.y 1,.x 1]) ++ [.x (-2),.y (-2),.z (-2)]) = 72 := by
+  decide
 end L503
 #print axioms L503.evenGap
 #print axioms L503.wordBound
@@ -180,3 +229,8 @@ end L503
 #print axioms L503.oneOrder
 #print axioms L503.twoOrder
 #print axioms L503.tripleAxis
+#print axioms L503.modCube
+#print axioms L503.prefixEven
+#print axioms L503.tripleParity
+#print axioms L503.twelve
+#print axioms L503.realized
