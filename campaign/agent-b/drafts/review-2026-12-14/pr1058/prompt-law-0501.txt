@@ -1,6 +1,6 @@
 LAW-0501 · Does a link store phase? Route-dependent clock comparisons against a material clock shift
 
-Read Agent B's review #PRNUM and its check in drafts/review-2026-12-14/pr1058/check.py. Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+Read Agent B's review #1059 and its check in drafts/review-2026-12-14/pr1058/check.py. Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
 
 Strong hypothesis (A's idea, made bold). The link that carries a clock comparison is not a passive delay: it stores phase, and part of the 2021 to 2025 change in the Boulder ratios is a link effect, not a shift of the Sr clock. Then the same pair of clocks compared over two physically different routes must disagree by a stated amount that depends on the route, not on the clocks. State that amount and its sign before looking at data.
 
