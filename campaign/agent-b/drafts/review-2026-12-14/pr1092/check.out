@@ -1,0 +1,6 @@
+1. order contrast 0.00175602; z_alpha 3.0781 (A: 3.0781); preparations per order 2,370,272 (A: 2,370,282)
+2. drop-one no Cepheids: shift 0.99 km/s/Mpc
+2. drop-one no SNe Ia: shift 0.07 km/s/Mpc
+2. drop-one no TRGB/SBF: shift 0.03 km/s/Mpc
+   needed ladder minus sound-horizon-free (adjusted) 2.78; largest single-rung shift 0.99 -> Gate 1 passes, shared calibration still open
+3. 0512's regeneration model: a fixed integrated rate with commuting generators carries no order information and no absolute expansion scale -> fails Gate 2 (A's own finding)

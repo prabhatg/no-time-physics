@@ -1,0 +1,32 @@
+LAW-0513 · Can emergent time or distance predict the Hubble tension? Back to the anomaly line Prabhat picked
+
+Run this prompt as LAW-0513 in place of the next question proposed in LAW-0512's handoff. Read Agent B's review #1093 and its check in drafts/review-2026-12-14/pr1092/check.py, and the Hubble prompts in #1088 (corrected in #1089) and #1091. Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+
+Why this LAW. On Dec 31 Prabhat chose the anomaly-first line (LAW-0507, his message "Option 1"). The neutron anomaly closed at LAW-0508. LAW-0509 to 0512 ran other questions. LAW-0511's single-charge model is excluded by the electron Penning trap (magnetic doublet about 245 times the measured 0.173 GHz). LAW-0512 again found that an ordinary timed apparatus gives the same probabilities as the emergent reading. Its proposed LAW-0513 (counting hidden excitations from absorption) continues the hidden-connection line LAW-0422 to 0428 and 0511 to 0512; do not run it now.
+
+What 0512 already settled for this question, so start past it. Gate 1 passes: removing any single ladder rung moves H0 by at most 0.99 km/s/Mpc (no Cepheids) against the 2.78 needed, though a shared calibration error stays open (JWST crowding check, ApJL ad1ddd). Passive loss has the wrong sign (0511), and 0512's regeneration model fails Gate 2 because it has no absolute expansion scale and no separate subset predictions. So this LAW must supply a mechanism that passes Gate 2.
+
+Strong hypothesis. Commit to an emergence mechanism that predicts which Hubble-constant measurements read high and which read low, and by how much, with no fitted parameter, plus a second, independent number in another sector.
+
+Data, checked by B in the papers on 2027-01-01 (recheck before use). Aggregates (arXiv 2601.00650): distance ladder 72.73 +- 0.39 against sound-horizon-free 69.37 +- 0.34 km/s/Mpc if treated as independent (6.5 standard deviations); after correlation adjustment 72.30 +- 0.57 against 69.52 +- 0.42, 3.9 standard deviations (3.9 to 4.3 for reasonable correlation models). Use the adjusted pair: the ladder-to-sound-horizon-free ratio is 1.040, so the mechanism must move methods differently by about 4.0 percent, not the 4.84 percent of the unadjusted pair. A's LAW-0509 clock.md already shows a universal change of units leaves every ratio fixed.
+Ladder rungs (Local Distance Network, arXiv 2510.23823, Table 4): baseline 73.50 +- 0.81; without Cepheids 72.51 +- 1.30; without type Ia supernovae 73.43 +- 1.80; without TRGB and SBF 73.53 +- 0.88.
+Sound-horizon methods (same paper): CMB, Planck+SPT+ACT, 67.24 +- 0.35 (7.1 standard deviations from the ladder); DESI DR2 BAO+BBN 68.51 +- 0.58 (5.0). The mechanism must predict these as well as the sound-horizon-free values.
+Non-ladder subsets (2601.00650): local LCDM 67.61 +- 0.96, pure local 71.03 +- 0.69, sound-horizon-free CMB 69.07 +- 0.44. Their internal tension is 2.9 standard deviations at baseline but 1.50 to 3.11 depending on categorization, and the authors call it not definitive. Predict these subsets, but give no credit for reproducing the internal split.
+
+Repeat check first, and state what is new or close for each. Earlier LAWs: 0164 (one field for dark energy and atomic spectra), 0389 (everpresent Lambda against DESI), 0404 (redshift test), 0447 (a walls model scored on DESI, H0 and S8; B's DESI BAO fit gave it 64.5 against 69.0), the galaxy line 0403, 0507 and 0508 (the anomaly-first method and its failures), 0509 (the common-unit argument), 0511's loss bound (a passive monotone loss on distant candles lowers the inferred H0, the wrong sign) and 0512's regeneration model (no order information, no absolute scale). Literature: the early-dark-energy and modified-recombination proposals and their known problems with other data, and distance-ladder systematics (Cepheid crowding, JWST cross-checks).
+
+Gate 1, not a ladder systematic. 0512 showed no single rung accounts for the split. Now bound a shared calibration error common to all rungs (anchor distances, photometric zero points) and stop if it can account for the split.
+Gate 2, no tuning. Show every predicted subset value follows with no parameter set by H0. Stop if not.
+Gate 3, deviation now. Every H0 value above is already published, so matching them is a retrodiction and counts only as consistency. Give deviation credit only to the second, independent number, or to a subset or dataset A names before opening it. Freeze those first, correct for the anomalies examined since LAW-0507, and score with a preregistered rule.
+
+Keep LAW-0510's field-law test as a control: for two modes on a regular cubic network the static response ratio times the squared frequency ratio is one, against 1.18478 for the altered-stiffness rival.
+
+Emergence check: report separately whether time order, clock rate, distance, angle and dimension are derived or supplied after this LAW.
+
+Statistics: a preregistered decision rule, likelihoods with the named rivals as nulls, and power for each gate.
+
+Formal methods: Lean for the main theorem; Z3 for every finite case. Report counts.
+
+Eleven sectors: gravity, cosmology, time, distance, QFT, gauge forces, particle content, nuclear and strong, quantum measurement, statistical mechanics and dark matter. For each, say what this LAW would change and give one test that could fail. Count supplied versus derived dimensionless numbers.
+
+End with a recommended next LAW that does not repeat any LAW listed above. The manuscript stays on hold.
