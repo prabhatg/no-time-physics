@@ -21,7 +21,7 @@ theorem sumWeight (N : ℕ) (q w : Fin N → ℝ) (δ : ℝ)
   intro i _
   rcases hq i with hz | hb
   · simp [hz]
-  have t := mul_le_mul_of_nonneg_right hb (mul_nonneg (abs_nonneg _) (hw i))
+  have t := mul_le_mul_of_nonneg_right hb (mul_nonneg (abs_nonneg (q i)) (hw i))
   rwa [← mul_assoc |q i| |q i|, ← pow_two, sq_abs] at t
 
 theorem leakage (r δ j a b l s h : ℝ) (ha : r*δ*|j| ≤ a)
@@ -72,7 +72,7 @@ theorem evenGauge (r : ℝ) : ((r^4)^2)^2 = r^16 := by ring
 theorem speedCost (a r : ℝ) : (a*r^16)^2=a^2*r^24*r^8 := by ring
 
 theorem ratios (s t r : ℝ) (hr : r ≠ 0) (ht : t ≠ 0) :
-    (s*r)/(t*r)=s/t := by field_simp
+    (s*r)/(t*r)=s/t := by field_simp <;> ring
 
 theorem overlap (p q h : ℝ) (hp : 0 < p) (h1 : q ≤ p)
     (h2 : h^2*p=q) : h ≤ 1 := by
@@ -99,6 +99,21 @@ theorem lost (f g : ℝ) (hf : f=0) (hg : g=1) :
 theorem loopControl (x y : ℝ) (a : x ≠ 0) (b : y ≠ 0) :
     (x/y)*(y/x)=1 := by field_simp
 
+theorem chargeFactor (c j f z b t : ℝ) (e : j=z*f) (g : t*c=b*z*f^2) :
+    b*j^2=t*z*c := by rw [e]; linear_combination -z*g
+
+theorem contrast (F A D : ℝ) (a : 0 < A) (d : 0 < D) (h : F*(A+D)=A) :
+    F < 1 := by
+  by_contra! k
+  nlinarith [mul_le_mul_of_nonneg_right k (by linarith : 0 ≤ A+D)]
+
+theorem doublet (x d : ℝ) : (x+d)*(x-d)=x^2-d^2 := by ring
+
+theorem parityCost (n k : ℝ) (hn : 1 ≤ n) (hk : 0 < k) :
+    0 < 2*n*k^3 := by
+  have : 0 < n := by linarith
+  positivity
+
 end L511
 #print axioms L511.normalized
 #print axioms L511.weight
@@ -123,3 +138,7 @@ end L511
 #print axioms L511.hyperfineBound
 #print axioms L511.lost
 #print axioms L511.loopControl
+#print axioms L511.chargeFactor
+#print axioms L511.contrast
+#print axioms L511.doublet
+#print axioms L511.parityCost
