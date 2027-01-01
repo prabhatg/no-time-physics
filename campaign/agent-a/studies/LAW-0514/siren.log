@@ -1,0 +1,35 @@
+critical 3.54633789
+z06 signal 0.0291344541 factor 1.02956301
+floor 0.0 count-power-expectedLogLR 539 0.9006152 11.671226
+floor 0.01 count-power-expectedLogLR unreachable
+z35 signal 0.150052296 factor 1.161895
+floor 0.0 count-power-expectedLogLR 21 0.9139169 12.061978
+floor 0.01 count-power-expectedLogLR 23 0.9059869 11.823308
+ratio signal 0.0392207132 factor 1.04
+floor 0.0 count-power-expectedLogLR 297 0.9000163 11.654707
+floor 0.01 count-power-expectedLogLR unreachable
+two-bin signal 0.120917842 factor 1.12853219
+floor 0.0 count-power-expectedLogLR 63 0.9033982 11.749118
+floor 0.01 count-power-expectedLogLR 75 0.9031017 11.740732
+template-upper-two-bin signal 0.0257045021 factor 1.02603771
+floor 0.0 count-power-expectedLogLR 1383 0.9000389 11.655328
+floor 0.01 count-power-expectedLogLR unreachable
+3-sigma-only count 115
+legacy z=.01 B and H factors 1.00498756 1
+scale 69.33053 1.03696 z 0.0600 normalized 71.20237 1.06496
+scale 69.33053 1.03696 z 0.0050 normalized 69.33053 1.03696
+scale 69.33053 1.03696 z 0.1500 normalized 74.16354 1.10925
+maser propagated pull 1.43958
+z 0.000 exactB 1.0000000 exactH 1 Xi-tangent 1.0000000 q 1.366806
+z 0.060 exactB 1.0295630 exactH 1 Xi-tangent 1.0280045 q 1.366806
+z 0.350 exactB 1.1618950 exactH 1 Xi-tangent 1.1230871 q 1.366806
+z 0.450 exactB 1.2041595 exactH 1 Xi-tangent 1.1456736 q 1.366806
+z 1.000 exactB 1.3658164 exactH 1 Xi-tangent 1.2239715 q 1.366806
+z 2.000 exactB 1.3658164 exactH 1 Xi-tangent 1.2843214 q 1.366806
+field rival 1.18477591 SE90 0.03827261
+density fraction 0 naive H ratio 1 compensated 1
+density fraction 1e-06 naive H ratio 1.000000175 compensated 1
+density fraction 0.01 naive H ratio 1.001748471 compensated 1
+det 1.000 miss 0.00000000 one 0.74074074 many 0.25925926 variance 0.47250000 entropy 0.77257894
+det 0.800 miss 0.15625000 one 0.65917969 many 0.18457031 variance 0.51840000 entropy 0.77257894
+det 0.200 miss 0.74766355 one 0.23582846 many 0.01650799 variance 0.23490000 entropy 0.77257894
