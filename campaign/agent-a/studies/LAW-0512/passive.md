@@ -1,0 +1,24 @@
+# A passive superconducting ring tests the premise
+
+[Pre-score decision](gate.md) · [Digitized heights](pixels.csv) · [Reconstruction](passive.py) · [Results](passive.log) · [Model](ports.md)
+
+I used the two measured settings of [Navarathna et al., Figs. 3 and 9](https://arxiv.org/pdf/2208.13339#page=10). The full matrix plots give magnitudes. The authors' circuit has a passive bias, a much smaller directional effect than the [pumped comparison](circuit.md) and substantial imperfections. The plotted scattering matrix describes a microwave measurement. Its squared coherent amplitudes need not exhaust the probability of all final configurations. There is no single-photon counting likelihood here.
+
+**Decision and departure.** The gate asks for the best reported operating point. The authors give traces at opposite settings without specifying a unique simultaneous optimum of this particular three-pair score. After inspecting the figure I used the largest oriented mean among complete windows in the main feature for each setting. These are selected estimates within that scan, vulnerable to peak selection and missingness. They cannot be used as independent predictions. At the nominal 6.5 GHz marker the magenta mean is .0197, and the green window has an incomplete reading. The choice matters. Do not infer a matched reversal at identical frequency from the peak table.
+
+For green take the three powers 12, 23 and 31 minus the reverse powers 21, 32 and 13, respectively. For magenta reverse all signs. This reports each setting relative to its circulation direction. The green sign convention is opposite to D in the formula for 21. Square the amplitudes before subtraction. The common mean is dimensionless.
+
+| Setting | Approx. GHz | Pair 12 | Pair 23 | Pair 31 | Mean | Mean range for ±3 px |
+|---|---:|---:|---:|---:|---:|---:|
+| Green | 6.538 | .178 | .057 | .027 | .087 | .064–.111 |
+| Magenta | 6.583 | .288 | .038 | −.004 | .107 | .081–.134 |
+
+A reciprocal ideal apparatus gives zero. A perfectly matched cyclic router gives one. These traces lie far from both under the stated plotting stresses. More importantly, **any lossless three-port unitary has equal cyclic differences**, by subtracting the norm of each row from the norm of the corresponding column. Even allowing ±6 pixels independently and one pixel in the amplitude scale, the three intervals have no common point at either selected window. For example on magenta the first contrast exceeds .20 while the last stays below .024. The sums of displayed squared amplitudes also fall well below unity. The lossless single-matrix interpretation fails for these displayed responses. Unequal unobserved losses, fluctuating quasiparticle sectors during averaging, dephasing and port normalization can all matter. The calibration uses an off-resonant lossless assumption. Plot errors do not cover these effects.
+
+A direction signal survives this reading. The paper does not supply the independent deembedded delay matrix, known loop product and calibrated uniform extra absorption scan needed here. Thus neither determinant relation has been confirmed experimentally or refuted by this failure of its prerequisites. Fitting three port losses and inferring the determinant from the very contrast being tested would be circular. [A more recent annular-junction proposal](https://arxiv.org/abs/2512.02264) uses moving fluxons and adds dynamical degrees of freedom. It supplies another physical origin of nonreciprocity, without providing this missing dataset.
+
+## Reading and replay
+
+The input was the 1224 by 1584 pixel JPEG rendering of PDF page 10, SHA-256 9bb0f656a76a0d8c2da424932d493dc388db43e5773d8f510631322c6a76e72a. Renderers can shift individual pixels. Only numerical heights are redistributed. Use zero-based image coordinates from the top left. At column x equal to 241, 381 or 521 plus integer d from −8 to 37, take each panel row baseline y equal to 665, 791 or 917. Search inclusive rows y−111 to y+2. Take the first maximum of green minus red for green, red minus green for magenta. Require the maximum above 24, else enter −99. Store baseline minus selected row, nine entries in panel row order per d. Green occupies rows 1 through 46 of the CSV. Magenta follows.
+
+Take the three-column median at d, reject any window with a missing entry, use 108 pixels per unit amplitude and approximately 423 pixels per GHz about 6.5. This yields 18 and 44 usable windows out of 44. With the ±3 pixel stress, including a one-column shift in common gives mean envelopes .051–.111 and .078–.134. These are sensitivity ranges. There is no correction for line overlap, axis misregistration between panels, correlated errors or selection. The separate device and frequency scales preclude pooling with the ideal packet experiment.

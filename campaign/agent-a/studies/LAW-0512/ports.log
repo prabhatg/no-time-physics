@@ -1,0 +1,30 @@
+asymmetric matrix checks 320
+E 0 contrast 1 determinant 0.5 trace 3
+E 0.25 contrast 0.955878707 determinant 0.477939353 trace 2.91384315
+E 0.5 contrast 0.849792531 determinant 0.424896266 trace 2.72863071
+E 1 contrast 0.615384615 determinant 0.307692308 trace 2.53846154
+E 2 contrast 0.2 determinant 0.1 trace 2.4
+packet reflection forward reverse contrast prediction dwell 0.0122629657 0.9738247012 0.0139123332 0.9599123680 0.9599123680 0.9750436948
+time-domain confirmed both signs and residual occupation below 1e-20
+efficiency 1.0 success 0.979956184 missing 0 contrast 0.959912368
+efficiency 0.8 success 0.883964947 missing 0.2 contrast 0.767929894
+efficiency 0.25 success 0.619989046 missing 0.75 contrast 0.239978092
+design SE vs zero 0.22018159
+common in+out delay 1 apparent product 13.50000000
+trace integral none 3.0
+none E 0.0 ratio -1 contrast 1
+none E 0.13 ratio -1 contrast 0.98753557
+none E 0.73 ratio -1 contrast 0.73752476
+none E 1.43 ratio -1 contrast 0.43781713
+trace integral local 4.0
+local E 0.0 ratio -0.339328317 contrast 0.85089738
+local E 0.13 ratio -0.2 contrast 0.68965806
+local E 0.73 ratio -0.2 contrast 0.71991435
+local E 1.43 ratio -0.735294118 contrast 0.47915177
+trace integral mask 4.0
+mask E 0.0 ratio 1 contrast -1
+mask E 0.13 ratio 1 contrast -0.98743377
+mask E 0.73 ratio 1 contrast -0.63736439
+mask E 1.43 ratio 1 contrast -0.22770899
+matched local side mode and shifted diagonal at carrier
+static-mode control 1 alternate 1.18477591
