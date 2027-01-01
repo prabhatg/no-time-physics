@@ -1,0 +1,40 @@
+Inset pi pair R center 150.0 ns, p~0.676
+
+Flux 0  J=11.7480 MHz, tau=21.2802 ns
+single period 42.5604 ns, f=23.4960 MHz, calibration sd 0.00100 MHz
+read period ns [center,low,high] [42.4772 41.4235 43.5459] MHz [23.542  22.9643 24.1409]
+pair first peak 142.8870 ns calibration sd 0.0259 ns
+read pair half-period ns [center,low,high] [150.2825 142.4299 158.2543]
+ratio pair/single periods predicted 6.7145, measured 7.0759
+single R through 9 swaps 21.259 ns, p=0.99965 Markov 21.259 ns, p=0.99323
+capacitor mean |U| 157.765 MHz, full R 139.711 ns, p=0.99280 local maxima 11 near-tied (95%) ns [133.6601 139.7114 145.7876]
+full R at inset center 0.9397
+pair-band half-period ns 143.105
+cosine mean |U| 172.236 MHz, full R 162.266 ns, p=0.97998 local maxima 13 near-tied (95%) ns [140.1615 145.9377 156.6399 162.2661 167.8673]
+full R at inset center 0.9523
+pair-band half-period ns 156.147
+phase 2 closed 142.837 ns, p=0.99840 Markov 142.812 ns, p=0.90717 at 150 ns 0.8965
+phase 1 closed 142.837 ns, p=0.99840 Markov 142.812 ns, p=0.90717 at 150 ns 0.8965
+
+Flux pi  J=11.6597 MHz, tau=21.4413 ns
+single period 30.3226 ns, f=32.9788 MHz, calibration sd 0.00141 MHz
+read period ns [center,low,high] [29.7281 28.9319 30.5357] MHz [33.6382 32.7485 34.5639]
+pair first peak 145.3133 ns calibration sd 0.0248 ns
+read pair half-period ns [center,low,high] [155.838  146.2617 165.5598]
+ratio pair/single periods predicted 9.5845, measured 10.4842
+single R through 9 swaps 192.972 ns, p=0.02391 Markov 192.972 ns, p=0.03773
+capacitor mean |U| 158.042 MHz, full R 150.933 ns, p=0.97146 local maxima 14 near-tied (95%) ns [140.1511 145.2879 150.9333 157.0619 163.6228]
+full R at inset center 0.9609
+pair-band half-period ns 150.872
+cosine mean |U| 172.568 MHz, full R 168.302 ns, p=0.97283 local maxima 16 near-tied (95%) ns [150.5773 156.2736 162.3513 168.3019 173.8965 179.0841]
+full R at inset center 0.9352
+pair-band half-period ns 163.750
+phase 2 closed 144.957 ns, p=0.99033 Markov 144.932 ns, p=0.89914 at 150 ns 0.8940
+phase 1 closed 157.240 ns, p=0.00201 Markov 196.173 ns, p=0.06750 at 150 ns 0.0437
+Z2 0 blue occupation swing 0.329 to 0.748
+Z2 pi blue occupation swing -0.287 to 0.287
+U(1) link sd=0.0 minimum short escape 0.500000
+U(1) link sd=0.5 minimum short escape 0.146447
+U(1) link sd=1.0 minimum short escape 0.052786
+U(1) link sd=2.0 minimum short escape 0.014929
+U(1) link sd=5.0 minimum short escape 0.002481
