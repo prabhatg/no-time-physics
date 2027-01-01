@@ -1,0 +1,40 @@
+name: LAW-0515 spectra
+on:
+  push:
+    branches: ['agent-a/law-0515-lines']
+    paths: ['campaign/agent-a/studies/LAW-0515/**', '.github/workflows/law-0515-check.yml', 'campaign/agent-a/archives/LAW-0515.zip']
+permissions:
+  contents: read
+jobs:
+  proof:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /campaign/agent-a/archives/LAW-0515.*
+            /campaign/agent-a/studies/LAW-0515/
+      - name: Check Lean and replay
+        run: |
+          set -euo pipefail
+          d="$GITHUB_WORKSPACE/campaign/agent-a/studies/LAW-0515"
+          apt_sources=(-o Dir::Etc::sourcelist=/etc/apt/sources.list.d/ubuntu.sources -o Dir::Etc::sourceparts=-)
+          sudo apt-get "${apt_sources[@]}" update -qq
+          sudo apt-get "${apt_sources[@]}" install -y elan libz3-4 python3-numpy python3-scipy
+          git clone --depth=1 --branch v4.19.0 https://github.com/leanprover-community/mathlib4.git /tmp/m515
+          cd /tmp/m515
+          lake exe cache get
+          lake env lean "$d/Work.lean" | tee /tmp/kernel.log
+          test "$(grep -c "^'L515" /tmp/kernel.log)" -eq 16
+          ! grep -q sorryAx /tmp/kernel.log || exit 1
+          if ! test -f "$d/verify.sh"; then exit 0; fi
+          cd "$d/../../archives"
+          sha256sum -c LAW-0515.sha256
+          unzip -q LAW-0515.zip -d /tmp/archive
+          cd /tmp/archive/LAW-0515
+          diff -qr "$d" .
+          PATH=/usr/bin:/bin bash verify.sh --skip-lean
+          grep "^'L515" /tmp/kernel.log | diff Work.log -
