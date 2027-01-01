@@ -90,6 +90,32 @@ theorem shape (x y : ℝ) (a : x ≠ 0) (b : y ≠ 0) : x/y*(y/x)=1 := by field_
 theorem telescope (x y z : ℝ) (b : y ≠ 0) (c : z ≠ 0) :
     (x/y)*(y/z)=x/z := by field_simp
 
+theorem sink (p q r y t δ : ℝ) (hy : y ≠ 0)
+    (hd : δ = -16*p*q*(y+r)*t) :
+    δ = -2*(1+r/y)*(8*p*q*y*t) := by
+  rw [hd]
+  field_simp
+  <;> ring
+
+theorem passiveCoherences (a b c d : ℝ) :
+    let m := (a+b+2*c)/2
+    let n := (a+b-2*d)/2
+    m-(a+b)/2 = c ∧ (a+b)/2-n = d := by
+  dsimp
+  constructor <;> ring
+
+theorem gramProduct (x y z : ℝ) (hx : 0 ≤ x) (hy : 0 ≤ y) (hz : 0 ≤ z) :
+    27*x*y*z ≤ (x+y+z)^3 := by
+  have h := mul_nonneg (sq_nonneg (x-y)) (by linarith : 0 ≤ z)
+  have k := mul_nonneg (sq_nonneg (x+y-2*z)) (by linarith : 0 ≤ 4*x+4*y+z)
+  linarith only [k,h]
+
+theorem visible (x y z r d : ℝ) (hz : 27*x*y*z ≤ r^3) (e : d=2*x*y*z) :
+    27*d ≤ 2*r^3 := by linarith
+
+theorem noRef (u v w : ℝ) (h : v=w) (k : u≠0) :
+    v/u = w/u := by rw [h]
+
 end L512
 #print axioms L512.cofactor
 #print axioms L512.delay
@@ -118,3 +144,8 @@ end L512
 #print axioms L512.ratio
 #print axioms L512.shape
 #print axioms L512.telescope
+#print axioms L512.sink
+#print axioms L512.passiveCoherences
+#print axioms L512.gramProduct
+#print axioms L512.visible
+#print axioms L512.noRef
