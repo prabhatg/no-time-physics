@@ -1,0 +1,15 @@
+m 0 weak curvature 4 regular 0 Z 2 derivative 1
+log cutoff 1 unnormalized second 1
+log cutoff 8 unnormalized second 8
+log cutoff 32 unnormalized second 32
+m 1/10 weak curvature 21/5 regular 0 Z 21/10 derivative 1
+log cutoff 1 unnormalized second 1
+log cutoff 8 unnormalized second 8
+log cutoff 32 unnormalized second 32
+m 2 weak curvature 8 regular 0 Z 4 derivative 1
+log cutoff 1 unnormalized second 1
+log cutoff 8 unnormalized second 8
+log cutoff 32 unnormalized second 32
+pole 1 direct 36 exchange 24 difference 12
+pole 10 direct 2511 exchange 2400 difference 111
+pole 1000000 direct 24000011000001 exchange 24000000000000 difference 11000001

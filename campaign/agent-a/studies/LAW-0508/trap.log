@@ -1,0 +1,31 @@
+max table correction residual 0.064309428
+primary tau 886.59101 se 1.198961 slope 6.5394333 se 1.145417 chi2 7.6674928 df 11 gof 0.7427433 delta 32.595148 p 1.134977e-08
+relative slope 0.737593
+train tau 884.24915 se 1.705068 slope 7.8423085 se 1.4210067 chi2 3.2259735 df 6 gof 0.779997 delta 30.457593 p 3.41245e-08
+held-out 1 Q 6.5790747 df 5 p 0.2538733
+held-out 2 Q 4.4415193 df 5 p 0.4877459
+series 140 obs 889.3 pred 887.98993 se_diff 3.2677103
+series 142 obs 891.8 pred 887.98993 se_diff 2.727257
+series 143 obs 892.2 pred 887.98993 se_diff 2.6396838
+series 151 obs 897.4 pred 898.51431 se_diff 3.1477821
+series 155 obs 889.4 pred 885.68429 se_diff 2.9286496
+slope power90 4.0352518
+drop0 tau 887.1675 se 1.665825 slope 6.1960933 se 1.3434831 chi2 6.2426998 df 8 gof 0.6200662 delta 21.270197 p 3.988853e-06
+drop20 tau 885.97645 se 1.641772 slope 6.8437151 se 1.2138292 chi2 1.4830635 df 4 gof 0.8296373 delta 31.788402 p 1.719162e-08
+drop40 tau 886.59625 se 1.199071 slope 6.4679534 se 1.1667849 chi2 7.5640783 df 10 gof 0.6713327 delta 30.729266 p 2.966567e-08
+drop60 tau 886.39391 se 1.72644 slope 7.1120351 se 3.2671059 chi2 7.4072101 df 9 gof 0.594802 delta 4.7387233 p 0.02949095
+sensitivity0 tau 886.58337 se 1.265848 slope 6.5572427 se 1.4022582 chi2 7.5899957 df 11 gof 0.7494922 delta 21.866865 p 2.922367e-06
+held-out 2 Q 4.3806619 df 5 p 0.4960074
+sensitivity1 tau 886.59234 se 1.292118 slope 6.5512125 se 1.514415 chi2 7.5719139 df 11 gof 0.75106 delta 18.713438 p 1.519082e-05
+held-out 2 Q 4.369756 df 5 p 0.4974964
+within layer slope 5.327979 se 6.0311484 delta 0.78041387 p 0.37701459
+extra loss per ms slope -0.58293213 se 0.49771457
+wave slope 84.021301 se 68.68444
+slope power90 within 21.24746
+monitor update 887.7 required loss 0.011152416 sigma 0.0025842627
+linear loss at 5 ms tau 882.72224, 10 ms 887.7 difference 4.977757
+TableVII diagnostic 886.29484 se_stat 1.198961
+H2 1pct uniform -0.0951829995 range -0.284922742 0.189739743
+corners 8192 required uniform 1.0401017 required minimum peak 0.34746261
+rounding worst down -0.28971503
+H2 signed count contrast 0.00122925629 SE90 0.000348927687
