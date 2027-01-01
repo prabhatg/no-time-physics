@@ -1,10 +1,10 @@
 import numpy as np, json
-from astropy.io import fits
 E=8208.
 o,O,n,N=4960.295,5008.239,6549.86,6585.27
 x=E/np.sqrt(N/n)
 edges=[(o,O,x),(n,N,x*O/o),(n,N,x),(o,O,x*N/n)]
 def reduce_plate(typ,i,p,pfile,zfile):
+    from astropy.io import fits
     with fits.open(pfile) as f:
         h=f[0].header
         w=10**(h['COEFF0']+np.arange(h['NAXIS1'])*h['COEFF1'])

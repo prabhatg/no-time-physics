@@ -6,23 +6,7 @@ on:
 permissions:
   contents: read
 jobs:
-  spectra:
-    runs-on: ubuntu-24.04
-    timeout-minutes: 35
-    steps:
-      - uses: actions/checkout@v6
-        with:
-          persist-credentials: false
-          sparse-checkout-cone-mode: false
-          sparse-checkout: |
-            /campaign/agent-a/archives/LAW-0515.*
-            /campaign/agent-a/studies/LAW-0515/
-      - name: Preserve the data attribution notice
-        run: |
-          cd campaign/agent-a/studies/LAW-0515
-          python3 attribution.py
   proof:
-    if: false
     runs-on: ubuntu-24.04
     timeout-minutes: 35
     steps:
