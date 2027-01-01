@@ -114,6 +114,23 @@ theorem parityCost (n k : ℝ) (hn : 1 ≤ n) (hk : 0 < k) :
   have : 0 < n := by linarith
   positivity
 
+theorem clock_current (b t z f j k : ℝ)
+    (hb : b ≠ 0) (ht : t ≠ 0) (hk : k ≠ 0)
+    (hop : t*k=b*z*f^2) (pair : j=z*f) :
+    j^2/k = z*t/b := by
+  apply (div_eq_div_iff hk hb).mpr
+  rw [pair]
+  linear_combination -z*hop
+
+theorem spectralBounds (b A L U P : ℝ) (l : L*P ≤ A) (u : A ≤ U*P) :
+    L*(2*b^2*P) ≤ 2*b^2*A ∧ 2*b^2*A ≤ U*(2*b^2*P) := by
+  constructor
+  · nlinarith only [mul_le_mul_of_nonneg_left l (sq_nonneg b)]
+  · nlinarith only [mul_le_mul_of_nonneg_left u (sq_nonneg b)]
+
+theorem scaleConflict (n : ℕ) (h : 0 < n) :
+    2*n < 2*(4*n) := by omega
+
 end L511
 #print axioms L511.normalized
 #print axioms L511.weight
@@ -142,3 +159,6 @@ end L511
 #print axioms L511.contrast
 #print axioms L511.doublet
 #print axioms L511.parityCost
+#print axioms L511.clock_current
+#print axioms L511.spectralBounds
+#print axioms L511.scaleConflict
