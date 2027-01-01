@@ -1,0 +1,64 @@
+PERKEO a -0.106871268 SE 0.000164382 critical 3.2790243
+pitch n 32 a -0.101893078
+pitch n 64 a -0.101893056
+pitch n 128 a -0.101893059
+aSPECT ordinary a -0.106871268 shift 0.000000000 se 0.000836314 z 3.409327 logL -5.811755 adj 0.01563 goal 0.00000000
+aSPECT veto a -0.101893059 shift 0.004978209 se 0.000836372 z -2.543056 logL -3.233568 adj 0.26373 goal 0.00109157
+B-step -0.103386361
+B-pitch -0.102286720
+average-first -0.104233504
+step -0.104219666
+narrow -0.101912841
+wide -0.101941289
+disk 12 8 a -0.098721716 loss 0.00546027 peak 0.11303932
+disk 18 10 a -0.098721290 loss 0.00546051 peak 0.11289526
+band 100 parallel 0 opposite 9.836576e-14
+band 110 parallel 0 opposite 2.203793e-13
+band 120 parallel 0 opposite 5.332401e-13
+band 130 parallel 0 opposite 1.43785e-12
+band 140 parallel 0 opposite 4.507172e-12
+band 150 parallel 0 opposite 1.775258e-11
+band 160 parallel 0 opposite 1.033483e-10
+band 170 parallel 0 opposite 1.393279e-09
+band 180 parallel 0 opposite 4.158614e-07
+band 190 parallel 0 opposite 0.002569417
+band 200 parallel 0 opposite 0.02026797
+band 210 parallel 0 opposite 0.04893545
+band 220 parallel 0 opposite 0.08464039
+band 230 parallel 0 opposite 0.1129285
+band 240 parallel 0 opposite 0.02501866
+band 250 parallel 0 opposite 5.325794e-06
+band 260 parallel 0 opposite 2.484593e-08
+band 270 parallel 0 opposite 1.444052e-09
+band 280 parallel 0 opposite 1.98037e-10
+band 290 parallel 0 opposite 4.232259e-11
+band 300 parallel 0 opposite 1.190914e-11
+band 310 parallel 0 opposite 4.047318e-12
+band 320 parallel 0 opposite 1.57907e-12
+band 330 parallel 0 opposite 6.846745e-13
+band 340 parallel 0 opposite 3.226308e-13
+band 350 parallel 0 opposite 1.627587e-13
+band 360 parallel 0 opposite 8.670842e-14
+band 370 parallel 0 opposite 4.840572e-14
+migration 15 a -0.098402187 peak 0.0611308
+migration 30 a -0.098073692 peak 0.0362272
+migration 50 a -0.097647314 peak 0.0226706
+disk 24 12 a -0.098721421 loss 0.00546043 peak 0.11292853
+disk 32 16 a -0.098721418 loss 0.00546043 peak 0.11292277
+aCORN ordinary a -0.106871268 shift 0.000000000 se 0.001825793 z -0.519627 logL -0.135006 adj 1 goal 0.00000000
+aCORN veto a -0.098721418 shift 0.008149850 se 0.001825796 z -4.983350 logL -12.416887 adj 1.4998e-05 goal 0.00178702
+radius 0.0001 a -0.099203412
+radius 0.6 a -0.099042885
+radius 0.9 a -0.098826851
+radius 1.05 a -0.098659126
+region 100 190 a -0.106871228
+region 190 280 a -0.081874850
+region 280 380 a -0.106871268
+residual 887.7 minimum 0.01082927 se 0.002585938 z 4.143165
+adjusted residual z 4.143165 p24 0.000822108
+adjusted residual z 2.104205 p24 0.848653
+common invisible after shift z -2.076336
+residual 888.1 minimum 0.01104101 se 0.002253875 z 4.845788
+adjusted residual z 4.845788 p24 3.02664e-05
+adjusted residual z 2.507204 p24 0.292057
+common invisible after shift z -2.173754
