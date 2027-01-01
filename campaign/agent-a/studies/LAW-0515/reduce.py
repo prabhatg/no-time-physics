@@ -12,6 +12,9 @@ def reduce_plate(typ,i,p,pfile,zfile):
         w=w[cut]
         data,iv,mask=[f[j].data[:,cut].astype(float) for j in (0,1,2)]
     ztab=fits.getdata(zfile,1)
+    tabular(typ,i,p,w,data,iv,mask,ztab)
+
+def tabular(typ,i,p,w,data,iv,mask,ztab):
     assert len(ztab)==len(data)
     good=np.isfinite(data)&np.isfinite(iv)&(iv>0)&(mask==0)
     groups=[[],[]]

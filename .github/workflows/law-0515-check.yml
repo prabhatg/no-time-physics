@@ -7,7 +7,6 @@ permissions:
   contents: read
 jobs:
   spectra:
-    if: false
     runs-on: ubuntu-24.04
     timeout-minutes: 35
     steps:
@@ -18,12 +17,13 @@ jobs:
           sparse-checkout: |
             /campaign/agent-a/archives/LAW-0515.*
             /campaign/agent-a/studies/LAW-0515/
-      - name: Read SDSS
+      - name: Read DESI DR1
         run: |
           cd campaign/agent-a/studies/LAW-0515
           pip install -q astropy scipy
-          OPENBLAS_NUM_THREADS=1 python -u fetch.py
+          OPENBLAS_NUM_THREADS=1 python -u desi.py
   proof:
+    if: false
     runs-on: ubuntu-24.04
     timeout-minutes: 35
     steps:
