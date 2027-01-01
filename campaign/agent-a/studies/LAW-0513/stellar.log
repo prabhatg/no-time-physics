@@ -1,0 +1,32 @@
+N fixedSlopeSD fixedSlopeRMScentered slopeOLS rmsOLS 70 0.085966517 0.085350261 -3.331285357 0.083585375
+N fixedSlopeSD fixedSlopeRMScentered slopeOLS rmsOLS 68 0.075528971 0.074971554 -3.315485590 0.073840850
+oneTail 0.0001953125 ratio 1.03998849 minSD 0.429982508
+r 6 logBias magBias SD Hratio densityCap 0.0856418008 0.09298440377 0.4623285519 1.043750943 0.8876362804
+n rank pool 70 2 70 upperP 1.13449178e-33
+criticalRMS sd90 0.232785666 0.213384149
+sigma 0.0865 power 1 logLRupper -75.3310742
+sigma 0.1000 power 1 logLRupper -73.3420335
+sigma 0.1500 power 1 logLRupper -59.4855178
+n rank pool 70 2 100 upperP 3.33226781e-08
+criticalRMS sd90 0.098271532 0.090081093
+sigma 0.0865 power 0.963680239 logLRupper -16.6889785
+sigma 0.1000 power 0.509158076 logLRupper -14.6999379
+sigma 0.1500 power 1.78749643e-05 logLRupper -0.843422159
+n rank pool 70 4 100 upperP 1.70282427e-05
+n rank pool 68 2 100 upperP 2.0054732e-10
+r 7 logBias magBias SD Hratio densityCap 0.07312581396 0.07939534372 0.4254440076 1.037239552 0.960656422
+n rank pool 70 2 70 upperP 2.45159343e-31
+criticalRMS sd90 0.215091471 0.197164676
+sigma 0.0865 power 1 logLRupper -69.9553506
+sigma 0.1000 power 1 logLRupper -67.9663099
+sigma 0.1500 power 0.999999776 logLRupper -54.1097942
+n rank pool 70 2 100 upperP 7.20090353e-06
+criticalRMS sd90 0.090801847 0.083233969
+sigma 0.0865 power 0.790283114 logLRupper -11.3132549
+sigma 0.1000 power 0.191374832 logLRupper -9.32421429
+sigma 0.1500 power 6.74233671e-07 logLRupper 4.53230144
+n rank pool 70 4 100 upperP 0.00314159962
+n rank pool 68 2 100 upperP 3.69996713e-08
+common offset leaves scatter unchanged
+minimum conditional inclusion for cap test 0.88021422
+bound at 90 percent inclusion 4.30773775e-05

@@ -1,0 +1,24 @@
+mag lower gamma 0.42998251 general 0.33306302
+population proxy SD=.086: ratio bound 1.00261761
+tail p 1e-05 low 0.924493391 high 7551.58537 sd-mag 0.0309279828
+antipodal pairs 2 ratio 1.0219355 magSD 0.33362517
+antipodal pairs 8 ratio 1.0383101 magSD 0.43466226
+antipodal pairs 128 ratio 1.0434112 magSD 0.46066448
+antipodal pairs 4096 ratio 1.0437403 magSD 0.46227667
+length words sites closed 1 6 6 0
+length words sites closed 2 36 19 6
+length words sites closed 3 216 44 0
+length words sites closed 4 1296 85 90
+length words sites closed 5 7776 146 0
+axis theta 0.0 estimates 0.5773502 0.5773503 0.5773503 limit 0.5773503 rest-to-inertial 1.0000000
+axis theta 0.05 estimates 6.6602238 6.6608885 6.6610548 limit 6.6611102 rest-to-inertial 0.9991665
+axis theta 0.2 estimates 1.6443716 1.6443816 1.6443841 limit 1.6443850 rest-to-inertial 0.9866310
+axis theta 0.5 estimates 0.6101619 0.6101624 0.6101625 limit 0.6101626 rest-to-inertial 0.9152439
+diagonal theta 0.0 estimates 0.5773503 0.5773503 0.5773503 limit 0.5773503 rest-to-inertial 1.0000000
+diagonal theta 0.05 estimates 6.6602230 6.6608883 6.6610547 limit 6.6611102 rest-to-inertial 0.9991665
+diagonal theta 0.2 estimates 1.6443714 1.6443816 1.6443841 limit 1.6443850 rest-to-inertial 0.9866310
+diagonal theta 0.5 estimates 0.6101618 0.6101624 0.6101625 limit 0.6101626 rest-to-inertial 0.9152439
+rescaling 1 T X proper 12 0 12
+rescaling 2 T X proper 15 9 12
+rescaling 3 T X proper 20 16 12
+rescaling 6 T X proper 37 35 12
