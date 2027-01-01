@@ -1,0 +1,45 @@
+README.md: OK
+Work.lean: OK
+Work.log: OK
+bands.log: OK
+bands.md: OK
+bands.py: OK
+checks.log: OK
+checks.py: OK
+checks.smt2: OK
+compress.py: OK
+duality.log: OK
+duality.md: OK
+duality.py: OK
+envelope.log: OK
+envelope.py: OK
+extension.md: OK
+figure.py: OK
+gate.md: OK
+quantum.log: OK
+quantum.md: OK
+quantum.py: OK
+rawcheck.py: OK
+reduced.json: OK
+shape.log: OK
+shape.md: OK
+shape.py: OK
+siren.log: OK
+siren.md: OK
+siren.py: OK
+test.svg: OK
+verify.sh: OK
+Python 3.12.16
+4.13.3.0
+mpmath 1.3.0
+SciPy 1.17.0
+NumPy 2.3.5
+checks.log reproduced
+shape.log reproduced
+envelope.log reproduced
+quantum.log reproduced
+bands.log reproduced
+duality.log reproduced
+siren.log reproduced
+Seven logs and SVG reproduced
+Lean omitted in this run. See Work.log and linked Lean run.

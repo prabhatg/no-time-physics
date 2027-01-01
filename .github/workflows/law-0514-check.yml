@@ -1,0 +1,46 @@
+name: LAW-0514 duality
+on:
+  push:
+    branches: ['agent-a/law-0514-duality']
+    paths: ['campaign/agent-a/studies/LAW-0514/**', '.github/workflows/law-0514-check.yml', 'campaign/agent-a/archives/LAW-0514.zip']
+permissions:
+  contents: read
+jobs:
+  proof:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /campaign/agent-a/archives/LAW-0514.*
+            /campaign/agent-a/studies/LAW-0514/
+      - name: Check Lean and replay the archive when present
+        run: |
+          set -euo pipefail
+          d="$GITHUB_WORKSPACE/campaign/agent-a/studies/LAW-0514"
+          apt_sources=(-o Dir::Etc::sourcelist=/etc/apt/sources.list.d/ubuntu.sources -o Dir::Etc::sourceparts=-)
+          sudo apt-get "${apt_sources[@]}" update -qq
+          sudo apt-get "${apt_sources[@]}" install -y elan libz3-4 python3-numpy python3-scipy python3-mpmath
+          git clone --depth=1 --branch v4.19.0 https://github.com/leanprover-community/mathlib4.git /tmp/m514
+          cd /tmp/m514
+          lake exe cache get
+          lake env lean "$d/Work.lean" | tee /tmp/bridge.log
+          test "$(grep -c "^'L514" /tmp/bridge.log)" -eq 27
+          ! grep -q sorryAx /tmp/bridge.log || exit 1
+          if ! test -f "$d/verify.sh"; then exit 0; fi
+          cd "$d/../../archives"
+          sha256sum -c LAW-0514.sha256
+          unzip -q LAW-0514.zip -d /tmp/archive
+          cd /tmp/archive/LAW-0514
+          diff -qr "$d" .
+          PATH=/usr/bin:/bin bash verify.sh --skip-lean
+          u='https://raw.githubusercontent.com/PantheonPlusSH0ES/DataRelease/82af1443540fa9e046c317545c9b93cbbad573f8/Pantheon%2B_Data/4_DISTANCES_AND_COVAR/Pantheon%2BSH0ES'
+          curl -fsSL --retry 3 "$u.dat" -o /tmp/pan.dat
+          curl -fsSL --retry 3 "${u}_STAT%2BSYS.cov" -o /tmp/pan.cov
+          test "$(git hash-object /tmp/pan.dat)" = cce857db0c15e9ce7a0e0ce77452b6ff62af969a
+          test "$(git hash-object /tmp/pan.cov)" = d1a1498154e7ba826df14bdbef35ebcb7f5efba1
+          OPENBLAS_NUM_THREADS=1 /usr/bin/python3 -B compress.py /tmp/pan.dat /tmp/pan.cov > /tmp/regenerated.json
+          /usr/bin/python3 -B rawcheck.py /tmp/regenerated.json
