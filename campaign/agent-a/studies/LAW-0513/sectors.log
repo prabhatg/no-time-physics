@@ -1,0 +1,18 @@
+launch 0.10681391 0.11000370 0.11000370 0.45317130 0.11000370 0.11000370 nats 1.56880431
+six-mode angular entropy deficit nats 0.08102487
+refinement 1 inertia/continuum 1.0135501775
+refinement 2 inertia/continuum 1.0033467209
+refinement 4 inertia/continuum 1.0008341675
+refinement 8 inertia/continuum 1.0002083854
+refinement 16 inertia/continuum 1.0000520866
+relative matter -0.1666667 rate 0.9748932 volume slope change -0.07532053
+relative matter 0.0000000 rate 1.0000000 volume slope change 0.00000000
+relative matter 0.1000000 rate 1.0147660 volume slope change 0.04429795
+relative matter 0.1666667 rate 1.0244917 volume slope change 0.07347523
+clock proper fraction 0.8 directed ruler before and after 6 4.800000000000001
+tick detection 1 mean 12 variance 0
+tick detection 0.9 mean 10.8 variance 1.08
+tick detection 0.5 mean 6 variance 3
+U1 local conservation and gradient rephasing steps 12 electric squared 0.10155153
+SU3 overlap 1 ideal bright 1 unconditioned selected-channel probability 0.00532453708
+SU3 overlap 0.66666667 ideal bright 0.83333333 unconditioned selected-channel probability 0.00443711423
