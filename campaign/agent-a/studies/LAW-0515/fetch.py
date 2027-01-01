@@ -6,7 +6,7 @@ base='https://data.sdss.org/sas/dr17/'
 def get(paths):
     for p in paths:
         dst='/tmp/'+p.split('/')[-1]
-        if subprocess.call(['curl','-fsSL','--max-time','100','--retry','1',base+p,'-o',dst])==0:
+        if subprocess.call(['curl','-fsSL','--connect-timeout','8','--max-time','75','--retry','3','--retry-all-errors',base+p,'-o',dst])==0:
             print('SOURCE',p,hashlib.sha256(open(dst,'rb').read()).hexdigest(),flush=True)
             return dst
     raise RuntimeError(paths)
