@@ -1,0 +1,56 @@
+up fit -0.1083023 SE 0.0019701 chi2 13.93663
+up low -0.1052769 mid -0.1064495 high -0.1090988 contrast 0.0007383
+up SE 0.00461964
+down fit -0.1069700 SE 0.0018675 chi2 17.44882
+down low -0.0982388 mid -0.1111218 high -0.1059107 contrast -0.0090470
+down SE 0.00442608
+ng6 fit -0.1087406 SE 0.0029927 chi2 19.92950
+ng6 low -0.1220000 mid -0.0989310 high -0.1107069 contrast 0.0174224
+ng6 SE 0.00682819
+critical 2.497705
+NG-C contrast -0.00415436 SE 0.00319888 maxSE 0.01639184 centers2px 0.00183364 SEplus2px 0.00354503 maxSEplus2px 0.01822548
+NG-6 contrast 0.01742241 SE 0.00682819 maxSE 0.02487069 centers2px 0.00344828 SEplus2px 0.00775658 maxSEplus2px 0.02831897
+convergence 10 1.0 0.01770837 0.03533678
+convergence 16 0.5 0.01770708 0.03533501
+convergence 22 0.5 0.01770682 0.03533465
+prediction 30 all 0 low 0.00269715 mid 0.01932054 high 0.00053029 contrast 0.01770682 peak 0.03533465 parallel 1.248079e-17
+keV 100 delta 0.00000866 groupII 0.00000860
+keV 120 delta 0.00009515 groupII 0.00010200
+keV 140 delta 0.00067425 groupII 0.00076668
+keV 160 delta 0.00312252 groupII 0.00371672
+keV 180 delta 0.00958517 groupII 0.01180574
+keV 200 delta 0.01973847 groupII 0.02491576
+keV 220 delta 0.02743188 groupII 0.03533465
+keV 240 delta 0.02578445 groupII 0.03393729
+keV 260 delta 0.01646383 groupII 0.02216845
+keV 280 delta 0.00718409 groupII 0.00985960
+keV 300 delta 0.00214653 groupII 0.00298249
+keV 320 delta 0.00043802 groupII 0.00061215
+keV 340 delta 0.00006082 groupII 0.00008499
+keV 360 delta 0.00000573 groupII 0.00000796
+keV 380 delta 0.00000037 groupII 0.00000050
+SE90 0.0046852655
+NG-C model 0.0000000 z -1.298692 logL -0.8433001 p2 0.3880995 softened 0.654640 arbitrary 0.127334
+NG-6 model 0.0000000 z 2.551542 logL -3.255183 p2 0.02144948 softened 1.801584 arbitrary 0.493455
+NG-C model 0.0177068 z -6.834012 logL -23.35186 p2 1.651443e-11 softened 5.649471 arbitrary 1.098876
+NG-6 model 0.0177068 z -0.041652 logL -0.0008674506 p2 1 softened 0.000000 arbitrary 0.000000
+residual_SE -6.83401 -0.04165
+prediction 15 all 0 low 0.00050466 mid 0.02224103 high 0.00000342 contrast 0.02198699 peak 0.05555347 parallel 1.237115e-17
+residual_SE -8.17203 -0.66849
+prediction 50 all 0 low 0.00515833 mid 0.01480843 high 0.00240783 contrast 0.01102535 peak 0.02252542 parallel 1.274462e-17
+residual_SE -4.74532 0.93686
+prediction 20.6 all 0 low 0.00120965 mid 0.02137669 high 0.00006531 contrast 0.02073921 peak 0.04659730 parallel 1.240348e-17
+residual_SE -7.78196 -0.48575
+prediction 30 cut 0 low 0.00269949 mid 0.01932761 high 0.00054173 contrast 0.01770699 peak 0.03533501 parallel 1.147601e-17
+residual_SE -6.83407 -0.04168
+prediction 30 upper 0 low 0.00269715 mid 0.01932400 high 0.00053688 contrast 0.01770699 peak 0.03533480 parallel 1.248079e-17
+residual_SE -6.83406 -0.04168
+prediction 30 all -5 low 0.00348323 mid 0.01870249 high 0.00036216 contrast 0.01677979 peak 0.03627350 parallel 1.202655e-17
+residual_SE -6.54421 0.09411
+prediction 30 all 5 low 0.00204463 mid 0.01974362 high 0.00075978 contrast 0.01834141 peak 0.03554671 parallel 1.298185e-17
+residual_SE -7.03239 -0.13459
+run mismatch z 2.8615047
+min coherent nonglobal bin error NG-C 0.01093059
+Fierz only -0.02 contrast 2.7615018e-05
+Fierz only 0.02 contrast -2.5412209e-05
+minimum slow gain to mimic veto 0.96466535 maximum slow loss 0.03533465

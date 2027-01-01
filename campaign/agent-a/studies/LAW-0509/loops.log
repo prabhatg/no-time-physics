@@ -1,0 +1,28 @@
+two histories multiplicity 16 8 one orientation amplitude 20
+cut 2 g 0.01 gap 0.48010154 Keff/K 0.998641 even/g4 -0.00002 hop/g 1.0395438
+cut 2 g 0.025 gap 0.45066184 Keff/K 0.991529 even/g4 -0.00075 hop/g 1.0999871
+cut 2 g 0.05 gap 0.40295819 Keff/K 0.966470 even/g4 -0.01135 hop/g 1.1889224
+cut 2 g 0.1 gap 0.31585820 Keff/K 0.871589 even/g4 -0.14515 hop/g 1.2437879
+cut 3 g 0.01 gap 0.48010154 Keff/K 0.998641 even/g4 -0.00002 hop/g 1.0395438
+cut 3 g 0.025 gap 0.45066173 Keff/K 0.991530 even/g4 -0.00075 hop/g 1.0999873
+cut 3 g 0.05 gap 0.40295641 Keff/K 0.966477 even/g4 -0.01135 hop/g 1.1889280
+cut 3 g 0.1 gap 0.31582990 Keff/K 0.871677 even/g4 -0.14512 hop/g 1.2439096
+cut 4 g 0.01 gap 0.48010154 Keff/K 0.998641 even/g4 -0.00002 hop/g 1.0395438
+cut 4 g 0.025 gap 0.45066173 Keff/K 0.991530 even/g4 -0.00075 hop/g 1.0999873
+cut 4 g 0.05 gap 0.40295641 Keff/K 0.966477 even/g4 -0.01135 hop/g 1.1889280
+cut 4 g 0.1 gap 0.31582988 Keff/K 0.871677 even/g4 -0.14512 hop/g 1.2439097
+inertial eV 510998.950924 eta 0.999991881 err 0.000006262 Ps proxy 0.999924183
+r 0.01 K 4e-07 u 3.36364673e-09 photon 3.66804947e-08 eta 1.52893033e-13 band/M 2.88784002e-07 switching 2e-05
+required bare hopping suppression factor 1.5289427e-13 required K multiplier 2557433.7278427
+r 0.025 K 1.5625e-05 u 1.31392451e-07 photon 1.43283183e-06 eta 1.17314688e-10 band/M 1.41813573e-05 switching 0.0003125
+required bare hopping suppression factor 1.1731564e-10 required K multiplier 92325.5794437
+r 0.05 K 0.00025 u 2.10227921e-06 photon 2.29253092e-05 eta 2.62784901e-08 band/M 0.000397078003 switching 0.0025
+required bare hopping suppression factor 2.6278703e-08 required K multiplier 6168.7622556
+stress eta 5.25569802e-05
+Hubbard implied U/h Hz 1549.5868 freq-only SE 28.6961
+Hubbard implied U/h Hz 1573.3507 freq-only SE 54.2535
+measured rate ratio 7.448276 SE 0.291531 same-U prediction 7.562500
+box 32 G0 0.24567655 V1/u 0.16666158 potential ratio 1.25896599 phase ratio 1.99036945
+box 64 G0 0.24920328 V1/u 0.16666603 potential ratio 1.25903970 phase ratio 1.99759091
+box 128 G0 0.25096709 V1/u 0.16666659 potential ratio 1.25904886 phase ratio 1.99939764
+simulator K(.05)/K(.025) leading 16 endpoint leading 2
