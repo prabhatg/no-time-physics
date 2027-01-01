@@ -1,0 +1,35 @@
+dimer .01 half 8.00299812e-16 scaled 8.00299812
+dimer .025 half 1.223552929e-12 scaled 8.018676478
+dimer .05 half 3.153835788e-10 scaled 8.073819618
+spin-register hoppings 256 80/3
+square costs and counts [((9, 8, 9), 16), ((9, 10, 9), 16), ((9, 18, 9), 16)] K 404/3645
+bare curvature coefficient 1152 harmonic eta proxy 8.96737997e-08
+r 0.01 static onsite overlap 0.0199960012 direct hop ratio 0.998601259 photon band/rest 3.5208672e-10
+r 0.025 static onsite overlap 0.0499376169 direct hop ratio 0.991298994 photon band/rest 1.3753388e-08
+r 0.05 static onsite overlap 0.099503719 direct hop ratio 0.965773294 photon band/rest 2.200542e-07
+f-negative S 4.27273 elastic probability 0.0139437
+absolute voltage steps mV 1.548 1.667 1.786 1.548 1.071
+n 3 observed 30 range 27 33
+oscillator center 66.94 interval 56.12 80.84
+geometric center 100.4 interval 84.17 121.3
+n 4 observed 32 range 29 35
+oscillator center 71.5 interval 51.91 102.1
+geometric center 214.5 interval 155.7 306.3
+n 5 observed 17 range 14 20
+oscillator center 61.1 interval 38.21 103.2
+geometric center 458.3 interval 286.6 773.9
+n 6 observed 8 range 5 11
+oscillator center 43.51 interval 23.43 86.9
+geometric center 979 interval 527.3 1955
+g-positive S 4.33333 elastic probability 0.0131237
+absolute voltage steps mV 1.786 1.667 2.024 1.548
+n 4 observed 46 range 43 49
+oscillator center 42.25 interval 34.71 50.88
+geometric center 56.33 interval 46.29 67.85
+n 5 observed 40 range 37 43
+oscillator center 36.62 interval 26.78 50
+geometric center 81.37 interval 59.51 111.1
+n 6 observed 64 range 61 67
+oscillator center 26.45 interval 17.22 41.67
+geometric center 117.5 interval 76.51 185.2
+thermal minus spacing normalized 0.470588
