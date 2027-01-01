@@ -1,0 +1,22 @@
+mode 1 potential 1.000000000 omega 1.000000000 product 1.000000000 rival 1.000000000 target 0.000000000
+mode 2 potential 0.259891532 omega 1.961570561 product 1.000000000 rival 1.043354550 target 0.009944526
+mode 3 potential 0.123308642 omega 2.847759065 product 1.000000000 rival 1.108239220 target 0.024827561
+mode 4 potential 0.076120467 omega 3.624509785 product 1.000000000 rival 1.184775907 target 0.042383298
+mode 6 potential 0.044590337 omega 4.735650251 product 1.000000000 rival 1.326197263 target 0.074822070
+mode 8 potential 0.038060234 omega 5.125830895 product 1.000000000 rival 1.384775907 target 0.088258649
+mismatch 0.0 commutator 0.000000000 stationary XX 1.000000000 ZZ -1.000000000
+mismatch 0.02 commutator 0.014142136 stationary XX 0.000000000 ZZ -1.000000000
+mismatch 0.2 commutator 0.141421356 stationary XX 0.000000000 ZZ -1.000000000
+links 0 phase pair 1.0 0.0 1.0 0.0
+links 1 phase pair 0.9238795 0.3826834 0.0 1.0
+links 2 phase pair 0.7071068 0.7071068 -1.0 0.0
+links 3 phase pair 0.3826834 0.9238795 -0.0 -1.0
+links 5 phase pair -0.3826834 0.9238795 0.0 1.0
+links 7 phase pair -0.9238795 0.3826834 -0.0 -1.0
+links 8 phase pair -1.0 0.0 1.0 -0.0
+summary ladder 72.73 0.39 null ratio 1
+summary nonladder 69.37 0.34 null ratio 1
+summary local LCDM 67.61 0.96 null ratio 1
+summary pure local 71.03 0.69 null ratio 1
+summary CMB 69.07 0.44 null ratio 1
+required fractional shift 0.04843592 equivalent modulus magnitude 0.1027095 diagonal z 6.49404
