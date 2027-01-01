@@ -12,7 +12,7 @@ theorem idler (g b : ℝ) (hc : g-b=1) : b=g-1 := by linarith
 
 theorem step (x y : ℝ) : Real.exp (x+y)=Real.exp x*Real.exp y := Real.exp_add _ _
 
-theorem pump (n e g : ℝ) (hg : g ≠ 0) : (n*g)*(e/g)=n*e := by field_simp
+theorem pump (n e g : ℝ) (hg : g ≠ 0) : (n*g)*(e/g)=n*e := by field_simp <;> ring
 
 theorem second (g : ℝ) : 2*g^2-g-g^2=g*(g-1) := by ring
 
@@ -26,7 +26,7 @@ theorem reciprocal (x y : ℝ) (h : x*y=1) (a : 1 < x) (b : 0 < y) :
     y < 1 := by nlinarith
 
 theorem ladder (g h a b : ℝ) (hg : g ≠ 0) (hh : h ≠ 0) :
-    a/g*(g/h)*(h*b)=a*b := by field_simp
+    a/g*(g/h)*(h*b)=a*b := by field_simp <;> ring
 
 theorem intercept (x y c : ℝ) : (x+c)-(y+c)=x-y := by ring
 
