@@ -7,7 +7,7 @@ theorem interval (a b : ℝ) : (a+b)^2-(a-b)^2=4*a*b := by ring
 theorem boost (a b r : ℝ) (h : r ≠ 0) :
     (r*a+b/r)^2-(r*a-b/r)^2=4*a*b := by
   rw [interval]
-  field_simp
+  field_simp <;> ring
 
 theorem diamond (a b c d : ℝ) :
     (a+c)*(b+d)-(a*b+c*d)=a*d+c*b := by ring
@@ -44,7 +44,7 @@ theorem squareGain (x y g : ℝ) (hy : 0<y) (h : g*y=x) :
 
 theorem dust (b m : ℝ) (h : m=6*b) : m-b=5*b := by linarith
 
-theorem hubble (b m h : ℝ) (hm : 0<m) (z : h^2*m=6*b) :
+theorem hubble (b m h : ℝ) (hm : 0 < m) (z : h^2*m=6*b) :
     (100*h)^2=60000*b/m := by
   rw [eq_div_iff hm.ne']
   linarith
@@ -98,7 +98,7 @@ theorem direction (a b : ℝ) (h : a≤b) : (a-b)/2≤0 := by linarith
 theorem host (x y z : ℝ) : (x+z)-(y+z)=x-y := by ring
 
 theorem twoBins (p r : ℝ) (hp : 0<p) :
-    (1-p)*r+p*((1-(1-p)*r)/p)=1 := by field_simp; ring
+    (1-p)*r+p*((1-(1-p)*r)/p)=1 := by field_simp <;> ring
 
 theorem lattice (x y : ℝ) (a : x≠0) (b : y≠0) :
     x/y*(y/x)=1 := by field_simp
