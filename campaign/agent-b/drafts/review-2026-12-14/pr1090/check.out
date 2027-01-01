@@ -1,0 +1,9 @@
+1. B=5.3 T: cyclotron 148.4 GHz, anomaly a*fc 0.1720 GHz
+1. B=5.36 T: cyclotron 150.0 GHz, anomaly a*fc 0.1740 GHz
+   A's doublet 42-43 GHz vs measured 0.173 GHz: 243 to 249 times too large
+2. pure two-band t=0.5 v=1.0: lhs 1.000000, rhs 1.000000
+2. pure two-band t=0.3 v=0.7: lhs 1.000000, rhs 1.000000
+   Both sides are 1 when all curvature comes from the one pair channel; A's .96093 and .21691 measure how much of the curvature the moved edge leaves in that channel (a k.p effective-mass sum rule, model-specific).
+3. survival 0.95: H_inferred/H_true = 0.9747 (lowers H; ladder reads high, so loss has the wrong sign)
+3. survival 0.9: H_inferred/H_true = 0.9487 (lowers H; ladder reads high, so loss has the wrong sign)
+   needed differential shift with adjusted values 72.30/69.52 = 1.0400
