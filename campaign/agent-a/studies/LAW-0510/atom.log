@@ -1,0 +1,37 @@
+inertial eV 510998.950924 eta 0.999991881 err 0.000006262 Ps proxy 0.999924183
+critical 3.0780881 design 4.3596396
+pred 0.53 vs 1 SE 6.2621421e-06 logLratio -2.8164684e+09 designSE 0.10780708 power 1
+pred 0.000941 vs 1 SE 6.2621421e-06 logLratio -1.2726219e+10 designSE 0.22916091 power 1
+pred 2.63e-08 vs 1 SE 6.2621421e-06 logLratio -1.2750203e+10 designSE 0.22937675 power 1
+pred 1.373605639 vs 1 SE 3.1311092e-06 logLratio -7.118541e+09 designSE 0.08569645 power 1
+pred 0.53 vs 1 SE 0.01 logLratio -1104.4618 designSE 0.10780708 power 1
+pred 0.000941 vs 1 SE 0.01 logLratio -4990.5133 designSE 0.22916091 power 1
+pred 2.63e-08 vs 1 SE 0.01 logLratio -4999.9185 designSE 0.22937675 power 1
+pred 1.373605639 vs 1 SE 0.0050000609 logLratio -2791.4948 designSE 0.08569645 power 1
+Bohr MeV 0.692989228
+Dirac 205.00737912 scalar 32.15875491
+threshold to z 1.25 scalar 1.11660275
+threshold to z 1.5 scalar 3.87752067
+threshold to z 1.8 scalar 7.66088686
+threshold to z 2 scalar 10.03811242
+threshold to z 3 scalar 18.63241791
+threshold to z 10 scalar 30.28234397
+QED 202.37300480 rest -2.63437433 SE 0.0136316956 residual/SE -0.1764123
+n 1 full 32.15875 partial 10.03811 retention cap 22.91267
+pred 29.52438058 vs 202.3730048 SE 0.013631696 logLratio -80387776 designSE 39.647457 power 1
+pred 7.403738099 vs 202.3730048 SE 100 logLratio -1.9006039 designSE 44.721418 power 0.129576732
+n 128 full 4116.321 partial 1284.878 retention cap 0.1790053
+pred 4113.686254 vs 202.3730048 SE 0.013631696 logLratio -4.1163849e+10 designSE 897.16435 power 1
+pred 1282.244016 vs 202.3730048 SE 100 logLratio -58.30633 designSE 247.69731 power 1
+pred 639.8048208 vs 202.3730048 SE 100 logLratio -9.5674349 designSE 100.33669 power 0.902551887
+n 256 full 8232.641 partial 2569.757 retention cap 0.08950263
+pred 8230.006882 vs 202.3730048 SE 0.013631696 logLratio -1.7339861e+11 designSE 1841.3526 power 1
+pred 2567.122406 vs 202.3730048 SE 100 logLratio -279.60256 designSE 542.41855 power 1
+pred 1282.244016 vs 202.3730048 SE 100 logLratio -58.30633 designSE 247.69731 power 1
+n 512 full 16465.28 partial 5139.514 retention cap 0.04475132
+pred 16462.64814 vs 202.3730048 SE 0.013631696 logLratio -7.1142014e+11 designSE 3729.7292 power 1
+pred 5136.879187 vs 202.3730048 SE 100 logLratio -1217.4687 designSE 1131.861 power 1
+pred 2567.122406 vs 202.3730048 SE 100 logLratio -279.60256 designSE 542.41855 power 1
+annihilation mass alternate 10.0380485
+window 1.3 1.8 numeric 6.07406472 monotone bound 3.28290717
+window 1.2 2 numeric 9.32587001 monotone bound 3.01965448
