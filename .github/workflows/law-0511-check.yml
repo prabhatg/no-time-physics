@@ -1,0 +1,39 @@
+name: LAW-0511 current
+on:
+  push:
+    branches: ['agent-a/law-0511-current']
+    paths: ['campaign/agent-a/studies/LAW-0511/**', '.github/workflows/law-0511-check.yml', 'campaign/agent-a/archives/LAW-0511.zip']
+permissions:
+  contents: read
+jobs:
+  proof:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /campaign/agent-a/archives/LAW-0511.*
+            /campaign/agent-a/studies/LAW-0511/
+      - name: Check Lean and replay the archive when present
+        run: |
+          set -euo pipefail
+          d="$GITHUB_WORKSPACE/campaign/agent-a/studies/LAW-0511"
+          apt_sources=(-o Dir::Etc::sourcelist=/etc/apt/sources.list.d/ubuntu.sources -o Dir::Etc::sourceparts=-)
+          sudo apt-get "${apt_sources[@]}" update -qq
+          sudo apt-get "${apt_sources[@]}" install -y elan libz3-4 python3-numpy python3-scipy python3-mpmath
+          git clone --depth=1 --branch v4.19.0 https://github.com/leanprover-community/mathlib4.git /tmp/m511
+          cd /tmp/m511
+          lake exe cache get
+          lake env lean "$d/Work.lean" | tee /tmp/bridge.log
+          test "$(grep -c "^'L511" /tmp/bridge.log)" -eq 30
+          ! grep -q sorryAx /tmp/bridge.log || exit 1
+          if ! test -f "$d/verify.sh"; then exit 0; fi
+          cd "$d/../../archives"
+          sha256sum -c LAW-0511.sha256
+          unzip -q LAW-0511.zip -d /tmp/archive
+          cd /tmp/archive/LAW-0511
+          diff -qr "$d" .
+          PATH=/usr/bin:/bin bash verify.sh --skip-lean

@@ -1,0 +1,43 @@
+README.md: OK
+Work.lean: OK
+Work.log: OK
+checks.log: OK
+checks.py: OK
+checks.smt2: OK
+data.log: OK
+data.md: OK
+data.py: OK
+field.log: OK
+field.md: OK
+field.py: OK
+figure.py: OK
+flux.log: OK
+flux.md: OK
+flux.py: OK
+gate.md: OK
+memo-gate.md: OK
+memo.log: OK
+memo.md: OK
+memo.py: OK
+model.md: OK
+return.log: OK
+return.py: OK
+spin.log: OK
+spin.md: OK
+spin.py: OK
+test.svg: OK
+verify.sh: OK
+Python 3.12.16
+4.13.3.0
+mpmath 1.3.0
+SciPy 1.17.0
+NumPy 2.3.5
+checks.log reproduced
+return.log reproduced
+field.log reproduced
+data.log reproduced
+flux.log reproduced
+spin.log reproduced
+memo.log reproduced
+Seven logs and SVG reproduced
+Lean omitted in this run. See Work.log and linked Lean run.
