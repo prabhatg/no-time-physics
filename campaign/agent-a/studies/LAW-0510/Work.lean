@@ -40,7 +40,12 @@ theorem extraFlight (r d m t h : ℝ) (e : 2*t*d^7*h=m*r^8) :
 theorem leakage (r d e : ℝ) (hr : 0 < r) :
     r*e*d^7 ≤ 64*r^8 ↔ e*d^7 ≤ 64*r^7 := by
   rw [show r*e*d^7=r*(e*d^7) by ring,show 64*r^8=r*(64*r^7) by ring]
-  exact mul_le_mul_iff_right₀ hr
+  constructor
+  · intro h
+    by_contra! h1
+    exact (not_lt_of_ge h) (mul_lt_mul_of_pos_left h1 hr)
+  · intro h
+    exact mul_le_mul_of_nonneg_left h hr.le
 
 theorem pole (a k m r : ℝ) (u : ℝ) (eu : u=a^2*k) (ek : k=m*r^4) :
     u*k=a^2*m^2*r^8 := by rw [eu,ek]; ring
@@ -80,7 +85,7 @@ theorem squaredShift (a b d : ℝ) (ha : 0<a) (hb : 0<b) (hd : 0<d) (h : b≠d) 
 theorem spectral (x : ℝ) :
     2*(1+x)^2-4*(1+x)+3-1=2*x^2 := by ring
 
-theorem budget (n f i : ℝ) (hn : 128≤n) (hf : 0.5≤f) (hi : 4≤i) :
+theorem budget (n f i : ℝ) (hn : 128≤n) (hf : 0.5≤f) (hi : 4 ≤ i) :
     230<n*f*i := by
   have t : 128*0.5 ≤ n*f := mul_le_mul hn hf (by norm_num) (by linarith)
   nlinarith [mul_le_mul t hi (by norm_num) (by linarith : 0≤n*f)]
