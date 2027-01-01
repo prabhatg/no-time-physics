@@ -1,0 +1,24 @@
+name: LAW-0515 spectra
+on:
+  push:
+    branches: ['agent-a/law-0515-lines']
+    paths: ['campaign/agent-a/studies/LAW-0515/**', '.github/workflows/law-0515-check.yml', 'campaign/agent-a/archives/LAW-0515.zip']
+permissions:
+  contents: read
+jobs:
+  spectra:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /campaign/agent-a/archives/LAW-0515.*
+            /campaign/agent-a/studies/LAW-0515/
+      - name: Read SDSS
+        run: |
+          cd campaign/agent-a/studies/LAW-0515
+          pip install -q astropy scipy
+          OPENBLAS_NUM_THREADS=1 python -u fetch.py
