@@ -1,0 +1,5 @@
+# Agent B check of LAW-0510 (#1087)
+print(f"1. kinetic-mass ratio 0.513 vs 0.999992 +- 0.000006: {(0.999992-0.513)/0.000006:.0f} standard errors")
+print(f"2. vacuum polarization 1285 meV vs the whole measured 202.37 meV muonic-hydrogen interval: {1285/202.37:.2f} times")
+print("3. minimal tag counts 128, 256, 512 are 2^7, 2^8, 2^9; a universal unit change multiplies all five H0 values by one factor, so every ratio stays fixed (A, LAW-0509 clock.md)")
+r=72.73/69.37; print(f"   ladder / sound-horizon-free ratio = {r:.4f}; any mechanism must move methods differently by {100*(r-1):.2f} percent")
