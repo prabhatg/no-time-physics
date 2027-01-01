@@ -7,6 +7,7 @@ permissions:
   contents: read
 jobs:
   spectra:
+    if: false
     runs-on: ubuntu-24.04
     timeout-minutes: 35
     steps:
@@ -23,7 +24,6 @@ jobs:
           pip install -q astropy scipy
           OPENBLAS_NUM_THREADS=1 python -u fetch.py
   proof:
-    if: false
     runs-on: ubuntu-24.04
     timeout-minutes: 35
     steps:

@@ -60,9 +60,9 @@ theorem common (a b c d k m : ℝ) :
     (a+k-(b+m))-(c+k-(d+m)) = a-b-(c-d) := by ring
 theorem pump (n e g : ℝ) : n*e + (g-1)*n*e = g*n*e := by ring
 theorem partition (x y : ℝ) : Real.exp (x+y)=Real.exp x*Real.exp y := Real.exp_add _ _
-theorem counting (q : ℝ) (hq : q ≠ 0) : (1/q)*(1-1/q)=(q-1)/q^2 := by
-  field_simp
-  <;> ring
+theorem counting (q : ℝ) : (1/q)*(1-1/q)=(q-1)/q^2 := by
+  simp only [div_eq_mul_inv, inv_pow]
+  ring
 theorem support (g : ℝ) (h : 1 < g) : 0 < g-1 := by linarith
 #print axioms absorb
 #print axioms epoch
