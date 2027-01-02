@@ -1,0 +1,36 @@
+README.md: OK
+Work.lean: OK
+Work.log: OK
+audit.md: OK
+checks.log: OK
+checks.py: OK
+checks.smt2: OK
+counts.md: OK
+donor.md: OK
+donor_review.log: OK
+donor_review.py: OK
+figure.py: OK
+gate.md: OK
+lab.log: OK
+lab.md: OK
+lab.py: OK
+law.log: OK
+law.py: OK
+packet_review.log: OK
+packet_review.py: OK
+sky.log: OK
+sky.md: OK
+sky.py: OK
+test.svg: OK
+verify.sh: OK
+Python 3.12.16
+4.13.3.0
+2.3.5 1.17.0
+checks.log reproduced
+law.log reproduced
+donor_review.log reproduced
+packet_review.log reproduced
+sky.log reproduced
+lab.log reproduced
+Figure reproduced
+Lean checked separately. See Work.log and run linked from report.
