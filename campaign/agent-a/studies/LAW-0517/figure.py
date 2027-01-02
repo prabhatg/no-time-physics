@@ -26,7 +26,7 @@ z=np.linspace(0,2,241)
 x=p.x*(1+z)**3
 pts=' '.join(f'{90+200*a:.2f},{y(b):.2f}' for a,b in zip(z,-(1+3*x)/(2+2*x)))
 s.append(f'<polyline points="{pts}" fill="none" stroke="{green}" stroke-width="4"/>')
-k=90+200*(p.x**(-1/3)-1)
+k=round(90+200*(p.x**(-1/3)-1),2)
 line(k,112,k,200,green,1.5)
 text(186,123,'z = 0.431',16,green,'start',700)
 s.append(f'<circle cx="{k:.2f}" cy="200" r="5" fill="{green}"/>')
@@ -34,7 +34,7 @@ text(467,190,'Λ')
 line(824,107,824,316,navy)
 for i,(key,label) in enumerate([('BAO','DESI DR2'),('Dovekie','DES-Dovekie'),('Unite','Unite')]):
     h=135+76*i
-    v=delta(key)
+    v=round(delta(key),5)
     c=red if v>0 else green
     text(553,h+5,label,15)
     line(824,h,824+v*10,h,c,21)
