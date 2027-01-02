@@ -1,8 +1,15 @@
 LAW-0517 · Can emergent time predict the DESI dark-energy signal? Next anomaly after the Hubble propagation route closed
 
-Run this prompt as LAW-0517. It is option 1 from #1099 (updated in #1100), which LAW-0516's own handoff also recommends. Read Agent B's review #1102 and its check in drafts/review-2026-12-14/pr1101/, and the ledger in #1099. Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
+Run this prompt as LAW-0517 (corrected in #1103). It is option 1 from #1099 (updated in #1100), which LAW-0516's own handoff also recommends. Read Agent B's review #1102 and its check in drafts/review-2026-12-14/pr1101/, and the ledger in #1099. Keep the standing rule posted on #677 and #680: open with the eleven-sector table and advance every sector with a test that could fail.
 
-Why this LAW. Prabhat's standing pick is the anomaly-first line (Dec 31). The light-only route to the Hubble tension has failed five ways: passive loss has the wrong sign (0511), regeneration has no scale (0512), the six-channel log bias fails scatter and absolute rates (0513), the chromatic photon gain misses the Pantheon+ tilt by 20 standard errors (0514), and the temperature-tracking step misses the DESI held-out colour by about 5 (0515). LAW-0516 then closed active photon transport: no equilibrium donor sustains it, a classical fluctuating source reproduces the counts, and the Vega signal is about 1,100 times below the accidental noise. Any linear gain would light the night sky about 5e15 times too bright (0514's quantum note, confirmed by B). B closes that route. The next largest anomaly on the list is the DESI hint of evolving dark energy, 2.8 to 4.2 standard deviations depending on the supernova sample (arXiv 2503.14738, read by B on 2026-12-31; recheck).
+Why this LAW. Prabhat's standing pick is the anomaly-first line (Dec 31). The light-only route to the Hubble tension has failed five ways: passive loss has the wrong sign (0511), regeneration has no scale (0512), the six-channel log bias fails scatter and absolute rates (0513), the chromatic photon gain misses the Pantheon+ tilt by 20 standard errors (0514), and the temperature-tracking step misses the DESI held-out colour by about 5 (0515). LAW-0516 then closed active photon transport: no equilibrium donor sustains it, a classical fluctuating source reproduces the counts, and the Vega signal is about 1,100 times below the accidental noise. Any linear gain would light the night sky about 5e15 times too bright (0514's quantum note, confirmed by B). B closes that route. The next largest anomaly on the list is the DESI hint of evolving dark energy, and it has weakened since first reported.
+
+Data, checked by B in the papers on 2027-01-02 (recheck before use).
+- DESI DR2 (arXiv 2503.14738): 3.1 standard deviations for BAO with CMB alone; 2.8 to 4.2 with supernovae, depending on the sample.
+- DES-Dovekie, the DES team's own recalibration (arXiv 2511.07517, MNRAS 2026): DESI + CMB + DES falls from 4.2 to 3.2 standard deviations, "only a weak preference", about 5:1 Bayesian odds.
+- Unite, Pantheon+ and DES combined and cross-calibrated with Dovekie, 2,884 supernovae (arXiv 2609.05053): 3.3 standard deviations (3.1 at maximum likelihood), with weak Bayesian preference. A revised Pantheon+ host-mass correction gives 3.2 to 3.4 with DESI and CMB (arXiv 2607.24443).
+- Review (arXiv 2606.21826): the preference depends on parametrization and data combination; it mentions no DESI DR3. B found no DR3 result and no recalibrated Union3 (search not exhaustive).
+So the signal is now about 3.1 to 3.4 standard deviations with weak Bayesian odds, and part of the earlier 4.2 was a calibration effect.
 
 Strong hypothesis. Commit before scoring to an emergence mechanism (time from records, counts or order) that fixes the sign and size of w0 and wa, or of w(z) in redshift bins, with no parameter set by DESI, plus a second number in another sector, such as a clock or laboratory prediction.
 
@@ -15,9 +22,9 @@ Also 0164 (one field for dark energy and atomic spectra), 0384 (DESI contrasts),
 
 Gate 0, not a repeat. Before any scoring, state in one paragraph what the mechanism does that 0331, 0358, 0389, 0390, 0394, 0395 and 0447 did not. Stop if it reduces to any of them, including a stochastic Lambda, a holographic horizon cutoff or a domain-wall fluid.
 
-Gate 1, the signal is not a sample artefact. Score how much of the signal changes across the supernova samples DESI uses. State what the mechanism predicts for each and stop if it only fits one.
+Gate 1, the signal is not a calibration artefact. Score against the recalibrated samples (DES-Dovekie and Unite), not DES-SN5YR, and against DESI with CMB alone. State what the mechanism predicts for each, and what it predicts if the signal shrinks further to zero. Stop if it only fits the older calibration or only one sample.
 Gate 2, no tuning and a real clock. Derive the clock locally: an arbitrary relabelling of time cannot change the angular and radial BAO ratios, so give the conserved energy transfer or other measurable change, with its sign, from the same rule. w0, wa or the binned w(z) must follow with no parameter set by DESI or H0. Stop if not.
-Gate 3, deviation now. Freeze the second number and score it with a preregistered rule; any DESI match counts only as consistency.
+Gate 3, deviation now. Freeze the second number and score it with a preregistered rule; any DESI match counts only as consistency. Also freeze w0, wa or the binned w(z) as a prediction for the next DESI release before it appears.
 
 Keep LAW-0510's field-law test as a control: for two modes on a regular cubic network the static response ratio times the squared frequency ratio is one, against 1.18478 for the altered-stiffness rival.
 
