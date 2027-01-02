@@ -57,7 +57,24 @@ def process(name):
         for k in ['n','name','sha256','logmax']: assert old[k]==result[k]
         for k in ['direct','upper']: np.testing.assert_allclose(old[k],result[k],rtol=1e-7,atol=2e-6)
         print(name,'verified')
-    else:
-        print('RECORD',json.dumps(result,separators=(',',':')),flush=True)
+    # Additional raw-array and sample-selection checks, outside the decision rule.
+    from geometry import Curve,sn
+    models=[Curve(k) for k in ['Lambda','record','roll']]
+    _,whiten=sn(name)
+    diff=np.column_stack([y-5*np.log10(p.I(z)/z) for p in models])
+    for cut in (0,.01,.0233):
+        keep=z>cut
+        if cut and keep.all(): continue
+        W=w[np.ix_(keep,keep)]
+        if not keep.all():
+            cross=w[np.ix_(keep,~keep)]
+            W-=cross@np.linalg.solve(w[np.ix_(~keep,~keep)],cross.T)
+        A=diff[keep]
+        P=W@A
+        scores=(P*A).sum(axis=0)-P.sum(axis=0)**2/W.sum()
+        if not cut:
+            target=[r@r for r in (whiten(p.I) for p in models)]
+            np.testing.assert_allclose(scores,target,rtol=0,atol=1e-6)
+        print('DIRECT',name,cut,keep.sum(),*scores)
 if __name__=='__main__':
     for survey in sources: process(survey)
