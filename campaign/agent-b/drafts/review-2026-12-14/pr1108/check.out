@@ -1,0 +1,7 @@
+1. ground energy f(1) = 0.29289322 (closed form 0.29289322); f' 0.146447; f'' -0.176777 (closed -0.176777)
+   sound speed squared x f''/(1+f') = -0.1541953 (A: -0.1541953)
+2. active density x - 2f + 3x f' > 0 on (0.01, 50): True -> the medium always decelerates
+3. fidelity metric g_xx 0.062500 (A: 1/16 = 0.0625); -f''/(2 gap g_xx) = 1.000000 (A: 1)
+4. lab control: prepare x=2 ground, measure orthogonal to x=1 ground: 0.02565835 (A: 0.02565835)
+5. data: 0518 minus Lambda chi-squared 3047.76 (DESI), 917.05 (Dovekie), 1792.90 (Unite); conditional H0 about 45 km/s/Mpc. Gate 1 fails; the record-clock line closes.
+6. BEST (arXiv 2109.11482): inner 0.79 +- 0.05, outer 0.77 +- 0.05; naive mean 0.780 +- 0.035 (6.2 SE below 1, ignoring shared systematics); inner/outer ratio 1.026 +- 0.093 (no distance dependence seen)
