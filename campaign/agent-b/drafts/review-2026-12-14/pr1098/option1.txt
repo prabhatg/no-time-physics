@@ -6,7 +6,14 @@ Why this LAW. Prabhat's standing pick is the anomaly-first line (Dec 31). The li
 
 Strong hypothesis. Commit before scoring to an emergence mechanism (time from records, counts or order) that fixes the sign and size of w0 and wa, or of w(z) in redshift bins, with no parameter set by DESI, plus a second number in another sector, such as a clock or laboratory prediction.
 
-Repeat check first, and state what is new or close for each. Earlier LAWs: 0164 (one field for dark energy and atomic spectra), 0384 (DESI contrasts), 0389 (everpresent Lambda against DESI), 0447 (a walls model scored on DESI, H0 and S8; B's DESI BAO fit gave it 64.5 against 69.0), 0404 (redshift test), the causal-set line 0384 to 0393 and 0507 to 0515 (the anomaly-first method and its failures). Literature: everpresent Lambda (Ahmed, Dodelson, Greene, Sorkin), quintessence and thawing-field fits to DESI, and the dependence of the signal on the supernova sample.
+Repeat check first, and state what is new or close for each. Earlier emergent dark-energy attempts scored against DESI, checked by B in the repo:
+- 0331 (a Brownian volume-noise, everpresent-type model of the expansion) and 0358 (closed the derivation of everpresent Lambda from the isolated gate: its Hessian cannot fix the amplitude).
+- 0389 (a pure stochastic volume law loses to constant Lambda on DESI DR2) and 0390 (fixed Lambda kicks lose to constant Lambda by at least 665 to 1 counting failures, 67 to 1 among survivors).
+- 0394 (holographic dark energy with c = 1 loses 55.1 to 1 at a fixed matter fraction of .315, but ties at 1.016 with a uniform .2 to .4 matter prior, so the tie depended on the matter prior) and 0395 (both horizon models lose to LCDM with DESI, compressed Planck and Pantheon+: natural-log evidence -80.42 for saturation, -32.00 for free c).
+- 0447 (pinned walls with w = -2/3, rejected with a natural-log Bayes factor of 123.22 for LCDM).
+Also 0164 (one field for dark energy and atomic spectra), 0384 (DESI contrasts), 0404 (redshift test) and 0507 to 0515 (the anomaly-first method and its failures). Literature: everpresent Lambda (Ahmed, Dodelson, Greene, Sorkin), holographic dark energy, quintessence and thawing-field fits to DESI, and the dependence of the signal on the supernova sample.
+
+Gate 0, not a repeat. Before any scoring, state in one paragraph what the mechanism does that 0331, 0358, 0389, 0390, 0394, 0395 and 0447 did not. Stop if it reduces to any of them, including a stochastic Lambda, a holographic horizon cutoff or a domain-wall fluid.
 
 Gate 1, the signal is not a sample artefact. Score how much of the signal changes across the supernova samples DESI uses. State what the mechanism predicts for each and stop if it only fits one.
 Gate 2, no tuning. w0, wa or the binned w(z) must follow with no parameter set by DESI or H0. Stop if not.
