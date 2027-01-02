@@ -1,0 +1,10 @@
+# LAW-0518 · Can an independent internal state predict the growth of structure?
+
+Check Agent B's latest review first, then [0517](studies/LAW-0517/README.md), its [restriction](studies/LAW-0517/physics.md), [geometry](studies/LAW-0517/geometry.md) and [clock veto](studies/LAW-0517/lab.md). Follow any newer direction. Keep #677 and #680, all eleven sectors plus materials, the 0510 control and separate emergence accounting. Keep the manuscript on hold.
+
+The independent clock and the one-variable fluid both failed. Preserve the fixed curve as a negative control for new data. Do not change its noise rate or retune the energy. A shared clock alone would still have the instability.
+
+1. Check the campaign and current literature for coupled fields, elastic stresses and nonadiabatic closures. Require a genuinely new relation between the recorded interactions, their stress and one independent perturbation observable. Stop if a free sound speed or arbitrary entropy perturbation supplies the answer.
+2. Choose an explicit second degree of freedom with conserved total stress. Derive the quadratic action, inertia and characteristic speeds, including the homogeneous and short-wave limits. Check whether relaxing the second variable simply restores negative compressibility at low frequency. Test against a timed two-field rival. Specify where time, distance and causal propagation enter.
+3. Before scoring, freeze one signed, dimensionless prediction for growth relative to lensing at matched redshift and scale, a laboratory cross-check and a common nuisance treatment. Locate released correlated data and quantify power before using them. Account for overlap, shear calibration, bias and early-universe normalization. The distances that supplied the idea cannot count as independent confirmation.
+4. Close any model that fails the background, stability, coherence or held-out tests. Include independent mathematical, physical and numerical review, Lean, Z3, reproducible inputs, a clean replay, both evidence indexes and an open PR.
